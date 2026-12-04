@@ -5,7 +5,7 @@
 
 export const content = `# 📿 أَذْكَارُ النَّوْمِ — Invocations du Sommeil
 
-> **Le Prophète ﷺ a dit** : « Lorsque tu vas te coucher, récite Āyat al-Kursī. Allah te protégera et aucun démon ne t'approchera jusqu'au matin » [Al-Bukhārī: 2311]
+> **Parole confirmée par le Prophète ﷺ** : « Lorsque tu vas te coucher, récite Āyat al-Kursī jusqu'à la fin du verset : un gardien venu d'Allah restera auprès de toi, et aucun démon ne t'approchera jusqu'au matin » [Al-Bukhārī: 2311]
 
 ---
 
@@ -67,7 +67,7 @@ D'après Ḥudhayfah — qu'Allah l'agrée :
 
 Le démon dit à Abū Hurayrah — qu'Allah l'agrée :
 
-> **« Lorsque tu vas te coucher, récite Āyat al-Kursī. Allah te protégera et aucun démon ne t'approchera jusqu'au matin. »**
+> **« Lorsque tu vas te coucher, récite Āyat al-Kursī jusqu'à la fin du verset : un gardien venu d'Allah restera auprès de toi, et aucun démon ne t'approchera jusqu'au matin. »**
 
 Le Prophète ﷺ dit : **« Il t'a dit la vérité alors qu'il est menteur. »**
 

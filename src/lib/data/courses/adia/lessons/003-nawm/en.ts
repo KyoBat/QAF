@@ -5,7 +5,7 @@
 
 export const content = `# 📿 أَذْكَارُ النَّوْمِ — Sleep Invocations
 
-> **The Prophet ﷺ said**: « When you go to your bed, recite Āyat al-Kursī. A guardian from Allah will remain with you, and no devil will approach you until morning » [Al-Bukhārī: 2311]
+> **Words confirmed by the Prophet ﷺ**: « When you go to your bed, recite Āyat al-Kursī until the end of the verse. A guardian from Allah will remain with you, and no devil will approach you until morning » [Al-Bukhārī: 2311]
 
 ---
 
@@ -75,7 +75,7 @@ From Ḥudhayfah — may Allah be pleased with him — who said:
 
 The devil said to Abū Hurayrah — may Allah be pleased with him:
 
-> **« When you go to your bed, recite Āyat al-Kursī. A guardian from Allah will remain with you, and no devil will approach you until morning. »**
+> **« When you go to your bed, recite Āyat al-Kursī until the end of the verse. A guardian from Allah will remain with you, and no devil will approach you until morning. »**
 
 The Prophet ﷺ said: **« He spoke the truth to you, though he is a liar. »**
 

@@ -32,7 +32,7 @@ export const content = `# 📿 أَذْكَارُ الْمَسَاءِ — Eveni
 
 From Abū Hurayrah — may Allah be pleased with him — in the long hadith about the devil:
 
-> **« When you go to your bed, recite Āyat al-Kursī. Allah will appoint a guardian for you, and no devil will approach you until morning. »**
+> **« When you go to your bed, recite Āyat al-Kursī until the end of the verse. A guardian from Allah will remain with you, and no devil will approach you until morning. »**
 
 [Reported by al-Bukhārī: 2311]
 

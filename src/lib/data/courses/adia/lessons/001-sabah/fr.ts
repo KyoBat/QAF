@@ -41,7 +41,7 @@ Le Prophète ﷺ a dit :
 
 Dans le hadith d'Abū Hurayrah — qu'Allah l'agrée — concernant le démon :
 
-> **« Lorsque tu vas te coucher, récite Āyat al-Kursī. Allah te protégera et aucun démon ne t'approchera jusqu'au matin. »**
+> **« Lorsque tu vas te coucher, récite Āyat al-Kursī jusqu'à la fin du verset : un gardien venu d'Allah restera auprès de toi, et aucun démon ne t'approchera jusqu'au matin. »**
 
 [Rapporté par al-Bukhārī: 2311]
 
