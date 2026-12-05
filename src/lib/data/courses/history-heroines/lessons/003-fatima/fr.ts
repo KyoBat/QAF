@@ -84,9 +84,6 @@ Avant 'Alī, plusieurs Compagnons illustres demandèrent sa main :
 
 > Le Prophète ﷺ invoqua pour eux : « *Ô Allah, bénis-les et bénis leur union.* »
 
-> Le Prophète ﷺ dit : « *Si 'Alī n'existait pas, Fāṭima n'aurait pas de pareil.* »
-> — **[Al-Ḥākim]**
-
 ---
 
 ## 🏠 Sa Vie Conjugale : Modèle de Patience

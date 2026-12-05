@@ -13,9 +13,12 @@ export const content = `# 📜 صَلَاةُ الْكُسُوفِ — The Eclip
 
 ### Prophetic Hadith
 
-> On the authority of **Al-Mughira ibn Shu'ba** رضي الله عنه who said: The sun eclipsed on the day Ibrahim died, and people said: It eclipsed because of Ibrahim's death! So the Prophet ﷺ said:
-> **"The sun and moon are two signs among the signs of Allah. They do not eclipse for the death or life of anyone. When you see that, invoke Allah, make takbir, pray and give in charity"**
-> — Al-Bukhari (1044)
+> On the authority of **'A'isha** رضي الله عنها: after the eclipse prayer, the Prophet ﷺ addressed the people, praised Allah and said:
+> **« إِنَّ الشَّمْسَ وَالْقَمَرَ آيَتَانِ مِنْ آيَاتِ اللَّهِ، لَا يَنْخَسِفَانِ لِمَوْتِ أَحَدٍ وَلَا لِحَيَاتِهِ، فَإِذَا رَأَيْتُمْ ذَلِكَ فَادْعُوا اللَّهَ وَكَبِّرُوا، وَصَلُّوا وَتَصَدَّقُوا »**
+> *"The sun and moon are two signs among the signs of Allah. They do not eclipse for the death or life of anyone. When you see that, invoke Allah, make takbir, pray and give in charity."*
+> — Al-Bukhari (1044), Muslim (901)
+
+> 💡 That day Ibrahim, the Prophet's ﷺ son, had died, and people were saying the sun had eclipsed because of his death (al-Mughira ibn Shu'ba, al-Bukhari 1043).
 
 ### 📚 Referencing (التخريج)
 

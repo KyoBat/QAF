@@ -7,7 +7,9 @@ export const content = `# Zakat on Trade Goods (زكاة عروض التجارة
 
 Trade goods (عروض التجارة) represent a major category of wealth subject to Zakat. This includes any goods acquired with the intention of reselling them for profit.
 
-> The Prophet ﷺ said: **"Pay Zakat on your wealth that is prepared for sale."** — Reported by Ad-Daraqutni and Al-Bayhaqi
+> Samura ibn Jundub رضي الله عنه said: "The Messenger of Allah ﷺ used to order us to give the charity (zakat) from what we prepare for sale." **« كَانَ يَأْمُرُنَا أَنْ نُخْرِجَ الصَّدَقَةَ مِنَ الَّذِي نُعِدُّ لِلْبَيْعِ »** — Abu Dawud 1562
+>
+> ⚠️ The chain of this hadith is weak (al-Albani). Zakat on trade goods is upheld by the great majority of scholars, including the four schools, on other evidence.
 
 ---
 

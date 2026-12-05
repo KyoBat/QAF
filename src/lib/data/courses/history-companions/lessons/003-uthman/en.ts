@@ -67,10 +67,10 @@ Because he successively married **two daughters** of the Prophet ﷺ:
 1. **Ruqayya** — who died during the Battle of Badr
 2. **Umm Kulthūm** — who died in 9 AH
 
-The Prophet ﷺ said:
+And the Prophet ﷺ said of him:
 
-> **"لَوْ كَانَ لِي أَرْبَعُونَ بِنْتًا لَزَوَّجْتُهُ وَاحِدَةً بَعْدَ وَاحِدَةٍ حَتَّى لَا تَبْقَى مِنْهُنَّ وَاحِدَةٌ"**
-> "If I had forty daughters, I would have married them to him one after another until none remained."
+> **"أَلاَ أَسْتَحِي مِنْ رَجُلٍ تَسْتَحِي مِنْهُ الْمَلاَئِكَةُ"**
+> "Should I not feel shy before a man before whom the angels feel shy?" [Muslim 2401]
 
 ---
 
@@ -226,7 +226,6 @@ He died at **82 years old**, fasting, reading the Quran.
 | *"لَوْ طَهُرَتْ قُلُوبُنَا مَا شَبِعْنَا مِنْ كَلَامِ اللهِ"* | "If our hearts were pure, we would never be satiated from the Words of Allah" |
 | *"مَا أُحِبُّ أَنَّ لِي الدُّنْيَا ذَهَبًا أُنْفِقُهُ فِي سَبِيلِ اللهِ"* | "I would not love to have the world in gold to spend in Allah's cause" (because the reward would be finite) |
 | *"إِنَّ اللهَ لَيَزَعُ بِالسُّلْطَانِ مَا لَا يَزَعُ بِالْقُرْآنِ"* | "Allah restrains through authority what He does not restrain through the Quran" |
-| *"الْحَيَاءُ مِنَ الْإِيمَانِ"* | "Modesty is part of faith" |
 
 ---
 

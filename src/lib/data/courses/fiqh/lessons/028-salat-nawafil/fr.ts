@@ -370,13 +370,13 @@ Les **Rawatib** sont les prières surérogatoires rattachées aux cinq prières 
 
 <div class="scene-box">
 
-**📜 Le Commandement de l'Ange Jibril**
+**📜 L'appel aux gens du Coran**
 
-*Jibril عليه السلام descendit vers le Prophète ﷺ et lui dit :*
+*'Alî رضي الله عنه rapporte que le Prophète ﷺ a dit :*
 
-**Jibril :** **« يَا مُحَمَّدُ، الْوِتْرَ الْوِتْرَ »** — « Ô Muhammad ! Le Witr, le Witr ! »
+**« يَا أَهْلَ الْقُرْآنِ أَوْتِرُوا، فَإِنَّ اللَّهَ وِتْرٌ يُحِبُّ الْوِتْرَ »** — « Ô gens du Coran, priez le Witr, car Allah est Unique (Witr) et Il aime le Witr. »
 
-*C'est-à-dire : ne l'abandonne jamais.*
+*(Abû Dâwûd 1416 ; jugé authentique par al-Albânî)*
 
 </div>
 

@@ -7,10 +7,10 @@
 
 export const content = `# 📜 عَائِشَةُ بِنْتُ أَبِي بَكْر — 'Āisha bint Abī Bakr, La Savante de l'Umma
 
-> **« خُذُوا نِصْفَ دِينِكُمْ عَنْ هَذِهِ الحُمَيْرَاء »**
-> 
-> « Prenez la moitié de votre religion de cette Humayrā'. »
-> — **Parole des Compagnons**
+> **« مَا أَشْكَلَ عَلَيْنَا أَصْحَابَ رَسُولِ اللَّهِ ﷺ حَدِيثٌ قَطُّ فَسَأَلْنَا عَائِشَةَ إِلَّا وَجَدْنَا عِنْدَهَا مِنْهُ عِلْمًا »**
+>
+> « Jamais un hadith ne nous a posé de difficulté, à nous les Compagnons du Messager d'Allah ﷺ, sans que nous trouvions auprès de 'Āisha, en l'interrogeant, une science à son sujet. »
+> — **Abū Mūsā al-Ash'arī** رضي الله عنه [at-Tirmidhī 3883, ṣaḥīḥ]
 
 ---
 
@@ -264,9 +264,10 @@ Après la mort du Prophète ﷺ, 'Āisha vécut **47 ans** durant lesquels elle 
 
 'Āisha رضي الله عنها a laissé un **héritage intellectuel** sans égal dans l'histoire des femmes. Plus de 2 000 hadiths, des fatāwā innombrables, et une génération de savants formés par elle — sa contribution est inestimable.
 
-> **« خُذُوا نِصْفَ دِينِكُمْ عَنْ هَذِهِ الحُمَيْرَاء »**
-> 
-> « Prenez la moitié de votre religion de cette Humayrā'. »
+> **« فَضْلُ عَائِشَةَ عَلَى النِّسَاءِ كَفَضْلِ الثَّرِيدِ عَلَى الطَّعَامِ »**
+>
+> « La supériorité de 'Āisha sur les femmes est comme celle du tharīd sur les autres mets. »
+> — **Le Prophète ﷺ** [al-Bukhārī 3770, Muslim 2446]
 
 ---
 

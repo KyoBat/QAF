@@ -216,7 +216,7 @@ Basé sur le hadith de 'Uthman ibn 'Affan رضي الله عنه :
 | **Tatouage/Henné** | Empêchent-ils le wudu ? | ✅ Non, car ils ne forment pas de couche |
 | **Pansement/Plâtre** | Comment faire le wudu ? | ✅ Essuyer dessus (al-jabirah) |
 | **Robinet à capteur** | L'eau qui coule par capteur | ✅ Valide, l'intention compte |
-| **Économie d'eau** | Peut-on limiter l'eau ? | ✅ Oui, le gaspillage est interdit même au bord d'une rivière |
+| **Économie d'eau** | Peut-on limiter l'eau ? | ✅ Oui, le gaspillage est à éviter (« ne gaspillez pas », al-A‘râf 31) |
 
 ---
 
@@ -242,7 +242,7 @@ Basé sur le hadith de 'Uthman ibn 'Affan رضي الله عنه :
 > 🟣 Les Hanbalites considèrent que c'est obligatoire si on s'en souvient.
 
 **Q2 : Combien d'eau faut-il utiliser pour le wudu ?**
-> Le Prophète ﷺ faisait ses ablutions avec un **mudd** (environ 700 ml). Il est interdit de gaspiller l'eau même au bord d'une rivière, comme rapporté dans le hadith.
+> Le Prophète ﷺ faisait ses ablutions avec un **mudd** (environ 700 ml). Le Coran dit : « ne gaspillez pas » (al-A‘râf 31), et la modération dans l'eau est une Sunnah. (Le hadith « même si tu es au bord d'une rivière qui coule », Ibn Mâjah 425, a une chaîne faible.)
 
 **Q3 : Les chaussettes fines ou trouées permettent-elles l'essuyage ?**
 > ✅ Selon l'avis le plus fort (Ibn Taymiyyah et autres), oui, tant qu'elles sont encore appelées « chaussettes ». La condition d'épaisseur n'est pas établie par un texte authentique.

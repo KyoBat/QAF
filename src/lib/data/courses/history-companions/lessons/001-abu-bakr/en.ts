@@ -96,8 +96,9 @@ Then he goes to see his closest friend: **Abū Bakr**.
 
 **No doubt. No question. No hesitation.**
 
-> "I never invited anyone to Islam without them hesitating, except Abū Bakr."
-> — **The Prophet ﷺ**
+> **"إِنَّ اللَّهَ بَعَثَنِي إِلَيْكُمْ فَقُلْتُمْ كَذَبْتَ، وَقَالَ أَبُو بَكْرٍ: صَدَقَ، وَوَاسَانِي بِنَفْسِهِ وَمَالِهِ"**
+> "Allah sent me to you and you said: 'You are lying,' while Abū Bakr said: 'He speaks the truth,' and he supported me with himself and his wealth."
+> — **The Prophet ﷺ** [al-Bukhārī 3661]
 
 It is for this **immediate** and **absolute** faith that he received the title of **al-Ṣiddīq** — the one who believes instantly and completely.
 
@@ -243,9 +244,9 @@ The death of the Prophet ﷺ was the greatest trial of his life. But he bore it 
 
 | Hadith | Source |
 |--------|--------|
-| *"مَا نَفَعَنِي مَالٌ قَطُّ مَا نَفَعَنِي مَالُ أَبِي بَكْرٍ"* | "No wealth has ever benefited me as much as Abū Bakr's wealth" — Tirmidhī |
+| *"مَا نَفَعَنِي مَالٌ قَطُّ مَا نَفَعَنِي مَالُ أَبِي بَكْرٍ"* | "No wealth has ever benefited me as much as Abū Bakr's wealth" — Ibn Mājah 94, Tirmidhī 3661 |
 | *"أَرْحَمُ أُمَّتِي بِأُمَّتِي أَبُو بَكْرٍ"* | "The most merciful of my community towards my community is Abū Bakr" — Tirmidhī |
-| *"لَوْ وُزِنَ إِيمَانُ أَبِي بَكْرٍ بِإِيمَانِ الْأُمَّةِ لَرَجَحَ"* | "If Abū Bakr's faith were weighed against the faith of the Umma, Abū Bakr's would outweigh it" — Bayhaqī |
+| *"وَلَوْ كُنْتُ مُتَّخِذًا خَلِيلاً غَيْرَ رَبِّي لاَتَّخَذْتُ أَبَا بَكْرٍ"* | "If I were to take an intimate friend (khalīl) other than my Lord, I would have taken Abū Bakr" — al-Bukhārī 3654 |
 
 ### The Farewell
 

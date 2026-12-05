@@ -96,8 +96,9 @@ Puis il va voir son ami le plus proche : **Abū Bakr**.
 
 **Pas de doute. Pas de question. Pas d'hésitation.**
 
-> « Je n'ai jamais invité quelqu'un à l'Islam sans qu'il hésite, sauf Abū Bakr. »
-> — **Le Prophète ﷺ**
+> **« إِنَّ اللَّهَ بَعَثَنِي إِلَيْكُمْ فَقُلْتُمْ كَذَبْتَ، وَقَالَ أَبُو بَكْرٍ: صَدَقَ، وَوَاسَانِي بِنَفْسِهِ وَمَالِهِ »**
+> « Allah m'a envoyé vers vous et vous avez dit : "Tu mens", alors qu'Abū Bakr a dit : "Il dit vrai", et il m'a soutenu de sa personne et de ses biens. »
+> — **Le Prophète ﷺ** [al-Bukhārī 3661]
 
 C'est pour cette foi **immédiate** et **absolue** qu'il reçut le titre de **al-Ṣiddīq** — celui qui croit instantanément et totalement.
 
@@ -243,9 +244,9 @@ La mort du Prophète ﷺ fut la plus grande épreuve de sa vie. Mais il la porta
 
 | Hadith | Source |
 |--------|--------|
-| *« مَا نَفَعَنِي مَالٌ قَطُّ مَا نَفَعَنِي مَالُ أَبِي بَكْرٍ »* | "Aucun bien ne m'a été aussi utile que celui d'Abū Bakr" — Tirmidhī |
+| *« مَا نَفَعَنِي مَالٌ قَطُّ مَا نَفَعَنِي مَالُ أَبِي بَكْرٍ »* | "Aucun bien ne m'a été aussi utile que celui d'Abū Bakr" — Ibn Mājah 94, Tirmidhī 3661 |
 | *« أَرْحَمُ أُمَّتِي بِأُمَّتِي أَبُو بَكْرٍ »* | "Le plus miséricordieux de ma communauté envers ma communauté est Abū Bakr" — Tirmidhī |
-| *« لَوْ وُزِنَ إِيمَانُ أَبِي بَكْرٍ بِإِيمَانِ الْأُمَّةِ لَرَجَحَ »* | "Si la foi d'Abū Bakr était pesée contre celle de la Umma, celle d'Abū Bakr l'emporterait" — Bayhaqī |
+| *« وَلَوْ كُنْتُ مُتَّخِذًا خَلِيلاً غَيْرَ رَبِّي لاَتَّخَذْتُ أَبَا بَكْرٍ »* | "Si je devais prendre un ami intime (khalīl) autre que mon Seigneur, j'aurais pris Abū Bakr" — al-Bukhārī 3654 |
 
 ### L'Adieu
 

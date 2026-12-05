@@ -368,13 +368,13 @@ The **Rawatib** are the voluntary prayers linked to the five obligatory prayers.
 
 <div class="scene-box">
 
-**📜 The Command of Angel Jibril**
+**📜 The Call to the People of the Qur'an**
 
-*Jibril peace be upon him descended to the Prophet ﷺ and said:*
+*'Ali رضي الله عنه reported that the Prophet ﷺ said:*
 
-**Jibril:** **"O Muhammad! The Witr, the Witr!"**
+**« يَا أَهْلَ الْقُرْآنِ أَوْتِرُوا، فَإِنَّ اللَّهَ وِتْرٌ يُحِبُّ الْوِتْرَ »** — "O people of the Qur'an, pray Witr, for Allah is One (Witr) and He loves Witr."
 
-*Meaning: never abandon it.*
+*(Abu Dawud 1416; graded authentic by al-Albani)*
 
 </div>
 
@@ -703,9 +703,6 @@ The **Rawatib** are the voluntary prayers linked to the five obligatory prayers.
 
 ## 📝 Memo Card — For Printing
 
-\`\`\`
-┌─────────────────────────────────────┐
-│   MY DAILY NAWAFIL                  │
 ### MY DAILY NAWAFIL
 
 | Prayer | Status | Importance |

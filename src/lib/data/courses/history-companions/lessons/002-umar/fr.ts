@@ -315,7 +315,7 @@ Calife sur la moitié du monde connu — et pourtant :
 
 Il punit son propre fils pour avoir bu de l'alcool. Il destitua des gouverneurs qui opprimaient.
 
-« Si Fāṭima fille de Muḥammad volait, je lui couperais la main. »
+Il suivait la parole du Prophète ﷺ : « Si Fāṭima fille de Muḥammad volait, je lui couperais la main. » [al-Bukhārī 3475, Muslim 1688]
 
 **La justice n'a pas d'exceptions.**
 

@@ -4,8 +4,10 @@
 
 export const content = `# 👩‍⚖️ Les Femmes Juristes de l'Âge d'Or
 
-> **« Prenez la moitié de votre religion de cette Humayra »**
-> — **Parole attribuée aux savants à propos de 'Ā'isha رضي الله عنها**
+> **« مَا أَشْكَلَ عَلَيْنَا أَصْحَابَ رَسُولِ اللَّهِ ﷺ حَدِيثٌ قَطُّ فَسَأَلْنَا عَائِشَةَ إِلَّا وَجَدْنَا عِنْدَهَا مِنْهُ عِلْمًا »**
+>
+> « Jamais un hadith ne nous a posé de difficulté, à nous les Compagnons du Messager d'Allah ﷺ, sans que nous trouvions auprès de 'Āisha, en l'interrogeant, une science à son sujet. »
+> — **Abū Mūsā al-Ash'arī** رضي الله عنه [at-Tirmidhī 3883, ṣaḥīḥ]
 
 ---
 

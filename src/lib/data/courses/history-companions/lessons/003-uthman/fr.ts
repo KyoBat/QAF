@@ -67,10 +67,10 @@ Parce qu'il épousa successivement **deux filles** du Prophète ﷺ :
 1. **Ruqayya** — décédée pendant la bataille de Badr
 2. **Umm Kulthūm** — décédée en 9 H
 
-Le Prophète ﷺ dit :
+Et le Prophète ﷺ disait de lui :
 
-> **« لَوْ كَانَ لِي أَرْبَعُونَ بِنْتًا لَزَوَّجْتُهُ وَاحِدَةً بَعْدَ وَاحِدَةٍ حَتَّى لَا تَبْقَى مِنْهُنَّ وَاحِدَةٌ »**
-> "Si j'avais quarante filles, je les lui aurais mariées l'une après l'autre jusqu'à ce qu'il n'en reste aucune."
+> **« أَلاَ أَسْتَحِي مِنْ رَجُلٍ تَسْتَحِي مِنْهُ الْمَلاَئِكَةُ »**
+> "Comment ne serais-je pas pudique devant un homme devant qui les anges sont pudiques ?" [Muslim 2401]
 
 ---
 
@@ -226,7 +226,6 @@ Il mourut à **82 ans**, en jeûnant, en lisant le Coran.
 | *« لَوْ طَهُرَتْ قُلُوبُنَا مَا شَبِعْنَا مِنْ كَلَامِ اللهِ »* | "Si nos cœurs étaient purs, nous ne serions jamais rassasiés de la Parole d'Allah" |
 | *« مَا أُحِبُّ أَنَّ لِي الدُّنْيَا ذَهَبًا أُنْفِقُهُ فِي سَبِيلِ اللهِ »* | "Je n'aimerais pas posséder le monde en or pour le dépenser dans le chemin d'Allah" (car la récompense serait finie) |
 | *« إِنَّ اللهَ لَيَزَعُ بِالسُّلْطَانِ مَا لَا يَزَعُ بِالْقُرْآنِ »* | "Allah retient par l'autorité ce qu'Il ne retient pas par le Coran" |
-| *« الْحَيَاءُ مِنَ الْإِيمَانِ »* | "La pudeur fait partie de la foi" |
 
 ---
 

@@ -198,8 +198,7 @@ In another version (Ibn Majah 793, authenticated):
 > **Imam Ahmad ibn Hanbal** رحمه الله said:
 > *"Congregational prayer is **Fard 'Ayn** (individual obligation) for every capable man. One who abandons it without excuse — his prayer is valid but he has committed a sin."*
 
-> **Ibn Qudama** رحمه الله in *Al-Mughni*:
-> *"This is the view of Ibn Mas'ud, Abu Hurayra, Ibn 'Umar, and chosen by Ibn al-Qayyim. The hadith of the blind man is explicit."*
+> **Ibn Qudama** رحمه الله, in *Al-Mughni*, holds this obligation according to the Hanbali school and relies in particular on the hadith of the blind man (Muslim 653).
 
 ---
 

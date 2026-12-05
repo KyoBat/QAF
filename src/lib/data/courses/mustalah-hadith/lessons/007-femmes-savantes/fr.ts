@@ -6,10 +6,10 @@
 
 export const content = `# 👩‍🎓 المحدثات من النساء — Les Femmes Savantes du Hadith
 
-> **« خُذُوا شَطْرَ دِينِكُمْ عَنْ هَذِهِ الْحُمَيْرَاءِ »**
-> — **Athar attribué à Abu Musa al-Ash'ari et d'autres Sahaba concernant 'Aisha** رضي الله عنها (chaînes discutées)
-
-> « Prenez la moitié de votre religion de cette Humayra (la rousse). »
+> **« مَا أَشْكَلَ عَلَيْنَا أَصْحَابَ رَسُولِ اللَّهِ ﷺ حَدِيثٌ قَطُّ فَسَأَلْنَا عَائِشَةَ إِلَّا وَجَدْنَا عِنْدَهَا مِنْهُ عِلْمًا »**
+>
+> « Jamais un hadith ne nous a posé de difficulté, à nous les Compagnons du Messager d'Allah ﷺ, sans que nous trouvions auprès de 'Āisha, en l'interrogeant, une science à son sujet. »
+> — **Abū Mūsā al-Ash'arī** رضي الله عنه [at-Tirmidhī 3883, ṣaḥīḥ]
 
 ---
 

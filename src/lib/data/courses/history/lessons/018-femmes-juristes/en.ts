@@ -4,8 +4,10 @@
 
 export const content = `# 👩‍⚖️ Women Jurists of the Golden Age
 
-> **"Take half of your religion from this Humayra"**
-> — **Statement attributed to scholars about 'Ā'isha رضي الله عنها**
+> **« مَا أَشْكَلَ عَلَيْنَا أَصْحَابَ رَسُولِ اللَّهِ ﷺ حَدِيثٌ قَطُّ فَسَأَلْنَا عَائِشَةَ إِلَّا وَجَدْنَا عِنْدَهَا مِنْهُ عِلْمًا »**
+>
+> "Never was a hadith unclear to us, the Companions of the Messenger of Allah ﷺ, and we asked 'Āisha, without finding that she had knowledge of it."
+> — **Abū Mūsā al-Ash'arī** رضي الله عنه [at-Tirmidhī 3883, ṣaḥīḥ]
 
 ---
 

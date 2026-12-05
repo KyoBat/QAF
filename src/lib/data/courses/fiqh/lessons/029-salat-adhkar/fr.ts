@@ -219,7 +219,9 @@ export const content = `# 📜 أَذْكَارُ الصَّلَاةِ — Les I
 > **سُبْحَانَ رَبِّيَ الْعَظِيمِ**
 > *Gloire à mon Seigneur, l'Immense*
 
-**📍 Source :** Muslim (772) — « Quand ce verset fut révélé (فَسَبِّحْ بِاسْمِ رَبِّكَ الْعَظِيمِ), le Prophète ﷺ dit : "Mettez-le dans votre ruku'." »
+**📍 Source :** Muslim (772) — Hudhayfa رضي الله عنه rapporte que le Prophète ﷺ, en ruku', disait : « سُبْحَانَ رَبِّيَ الْعَظِيمِ ».
+
+> ⚠️ Le récit « Quand fut révélé (فَسَبِّحْ بِاسْمِ رَبِّكَ الْعَظِيمِ), il dit : "Mettez-le dans votre ruku'" » (Abû Dâwûd 869, Ibn Mâjah 887) a une chaîne faible selon al-Albânî.
 
 #### Dhikr Supplémentaire (Sunna)
 

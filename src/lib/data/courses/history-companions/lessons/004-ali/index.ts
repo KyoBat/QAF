@@ -18,9 +18,9 @@ export const lesson004 = {
     en: '\'Alī ibn Abī Ṭālib — The Lion of Allah'
   },
   description: {
-    fr: 'Le premier enfant musulman, la porte du savoir, le gendre du Prophète ﷺ.',
-    ar: 'أول طفل مسلم، باب العلم، صهر النبي ﷺ.',
-    en: 'The first Muslim child, the gate of knowledge, the son-in-law of the Prophet ﷺ.'
+    fr: 'Le premier enfant musulman, le meilleur juge des Compagnons, le gendre du Prophète ﷺ.',
+    ar: 'أول طفل مسلم، أقضى الصحابة، صهر النبي ﷺ.',
+    en: 'The first Muslim child, the best judge among the Companions, the son-in-law of the Prophet ﷺ.'
   },
   content: {
     fr: frContent,

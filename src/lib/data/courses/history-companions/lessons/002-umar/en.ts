@@ -315,7 +315,7 @@ Caliph over half the known world — and yet:
 
 He punished his own son for drinking alcohol. He dismissed governors who oppressed.
 
-"If Fāṭima daughter of Muḥammad stole, I would cut off her hand."
+He followed the words of the Prophet ﷺ: "If Fāṭima daughter of Muḥammad stole, I would cut off her hand." [al-Bukhārī 3475, Muslim 1688]
 
 **Justice has no exceptions.**
 

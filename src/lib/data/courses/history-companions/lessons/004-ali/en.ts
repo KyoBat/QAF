@@ -7,10 +7,10 @@
 
 export const content = `# 🦁 'Alī ibn Abī Ṭālib — The Lion of Allah
 
-> **"أَنَا مَدِينَةُ الْعِلْمِ وَعَلِيٌّ بَابُهَا"**
+> **"أَمَا تَرْضَى أَنْ تَكُونَ مِنِّي بِمَنْزِلَةِ هَارُونَ مِنْ مُوسَى"**
 >
-> "I am the city of knowledge and 'Alī is its gate."
-> — **The Prophet ﷺ** [Tirmidhī 3723]
+> "Are you not pleased to be to me as Hārūn was to Mūsā?"
+> — **The Prophet ﷺ to 'Alī** [al-Bukhārī 3706, Muslim 2404]
 
 ---
 
@@ -22,7 +22,7 @@ He slept in the Prophet's ﷺ bed on the night **the assassins** were waiting.
 
 He was the **son-in-law** of the Prophet ﷺ, the father of his descendants.
 
-He was **the gate** to the city of knowledge.
+He was the **best judge** among the Companions: "أَقْضَانَا عَلِيٌّ", 'Umar used to say [al-Bukhārī 4481].
 
 His name: **'Alī ibn Abī Ṭālib** — Asadullāh, the Lion of Allah.
 
@@ -264,7 +264,7 @@ Would we sacrifice at this level? Or do we calculate everything?
 
 ### 2. Strength and Wisdom: A Rare Balance
 
-"Lion of Allah" on the battlefield. "Gate to the city of knowledge" in jurisprudence.
+"Lion of Allah" on the battlefield. "The best judge among us" in jurisprudence.
 
 'Alī proves that **strength without knowledge is dangerous**, and knowledge without courage is helpless.
 

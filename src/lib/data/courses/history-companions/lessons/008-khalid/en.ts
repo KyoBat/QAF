@@ -178,13 +178,11 @@ Khālid broke **9 swords** that day. ⚔️
 
 **🔴 Some Medinans:** "Deserters!"
 
-*The Prophet ﷺ intervenes and defends them:*
+*According to a report by Ibn Isḥāq (weak chain), the Prophet ﷺ defended them: "They are kurrār (those who return to fight), not furrār (deserters)."*
 
-**🟢 The Prophet ﷺ:** **"No! They are kurrār (those who return to fight), not furrār (deserters)!"**
+*But it was during the battle itself, while announcing it to the people of Medina, that the Prophet ﷺ had given Khālid his nickname:*
 
-*Then he gives Khālid his eternal nickname:*
-
-**🟢 The Prophet ﷺ:** **"سَيْفُ اللهِ الْمَسْلول"** — *The Drawn Sword of Allah*
+**🟢 The Prophet ﷺ:** **"…حَتَّى أَخَذَ الرَّايَةَ سَيْفٌ مِنْ سُيُوفِ اللَّهِ"** — *"…until the banner was taken by a sword among the swords of Allah"* [al-Bukhārī 4262]
 
 </div>
 

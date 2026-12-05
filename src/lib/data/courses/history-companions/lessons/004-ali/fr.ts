@@ -7,10 +7,10 @@
 
 export const content = `# 🦁 عَلِيُّ بْنُ أَبِي طَالِبٍ — Le Lion d'Allah
 
-> **« أَنَا مَدِينَةُ الْعِلْمِ وَعَلِيٌّ بَابُهَا »**
+> **« أَمَا تَرْضَى أَنْ تَكُونَ مِنِّي بِمَنْزِلَةِ هَارُونَ مِنْ مُوسَى »**
 >
-> "Je suis la cité du savoir et 'Alī en est la porte."
-> — **Le Prophète ﷺ** [Tirmidhī 3723]
+> "N'es-tu pas satisfait d'être, par rapport à moi, comme Hārūn par rapport à Mūsā ?"
+> — **Le Prophète ﷺ à 'Alī** [al-Bukhārī 3706, Muslim 2404]
 
 ---
 
@@ -22,7 +22,7 @@ Il dormit dans le lit du Prophète ﷺ la nuit où **les assassins** l'attendaie
 
 Il était le **gendre** du Prophète ﷺ, le père de sa descendance.
 
-Il était **la porte** de la cité du savoir.
+Il était le **meilleur juge** des Compagnons : « أَقْضَانَا عَلِيٌّ », disait 'Umar [al-Bukhārī 4481].
 
 Son nom : **'Alī ibn Abī Ṭālib** — Asadullāh, le Lion d'Allah.
 
@@ -258,7 +258,7 @@ Sacrifierions-nous à ce niveau ? Ou calculons-nous tout ?
 
 ### 2. Force et Sagesse : un Équilibre Rare
 
-« Lion d'Allah » sur le champ de bataille. « Porte de la cité du savoir » en jurisprudence.
+« Lion d'Allah » sur le champ de bataille. « Le meilleur juge d'entre nous » en jurisprudence.
 
 'Alī prouve que la **force sans savoir est dangereuse**, et le savoir sans courage est impuissant.
 

@@ -275,7 +275,7 @@ Selon l'école Malikite, la règle fondamentale est que **l'eau dans son état n
 3. **Pratiquez** — Faites au moins un wudu cette semaine en étant pleinement conscient de la valeur de l'eau
 4. **Enseignez** — Partagez une règle apprise avec un membre de votre famille
 
-> 💡 **Conseil** : Le Prophète ﷺ a interdit le gaspillage de l'eau même si l'on fait le wudu dans une rivière. La modération est une Sunnah.
+> 💡 **Conseil** : Le Prophète ﷺ faisait ses ablutions avec un mudd d'eau (al-Bukhârî 201) : la modération est une Sunnah, et le Coran dit « ne gaspillez pas » (al-A‘râf 31). (Le hadith « même au bord d'une rivière », Ibn Mâjah 425, a une chaîne faible.)
 
 ---
 

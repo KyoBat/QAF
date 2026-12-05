@@ -83,9 +83,6 @@ Before 'Alī, several illustrious Companions asked for her hand:
 
 > The Prophet ﷺ prayed for them: "*O Allah, bless them and bless their union.*"
 
-> The Prophet ﷺ said: "*Had 'Alī not existed, there would be no equal for Fāṭima.*"
-> — **[Al-Ḥākim]**
-
 ---
 
 ## 🏠 Her Married Life: A Model of Patience

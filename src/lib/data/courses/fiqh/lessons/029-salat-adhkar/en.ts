@@ -215,7 +215,9 @@ export const content = `# 📜 ADHKĀR AL-ṢALĀH — The Invocations of Prayer
 
 *(Glory be to my Lord, the Magnificent)*
 
-**📍 Source:** Muslim (772) — "When the verse 'Glorify the name of your Lord, the Magnificent' was revealed, the Prophet ﷺ said: 'Make this in your rukū''"
+**📍 Source:** Muslim (772) — Hudhayfa رضي الله عنه reported that in rukū' the Prophet ﷺ would say: « سُبْحَانَ رَبِّيَ الْعَظِيمِ ».
+
+> ⚠️ The report "When 'Glorify the name of your Lord, the Magnificent' was revealed, he said: 'Make this in your rukū''" (Abu Dawud 869, Ibn Majah 887) has a weak chain according to al-Albani.
 
 #### Additional Dhikr (Sunnah)
 

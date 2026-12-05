@@ -7,10 +7,10 @@
 
 export const content = `# 📜 عَائِشَةُ بِنْتُ أَبِي بَكْرٍ — 'Āisha bint Abī Bakr, The Scholar of the Ummah
 
-> **« خُذُوا نِصْفَ دِينِكُمْ عَنْ هَذِهِ الحُمَيْرَاء »**
-> 
-> "Take half of your religion from this Ḥumayrā'."
-> — **Statement of the Companions**
+> **« مَا أَشْكَلَ عَلَيْنَا أَصْحَابَ رَسُولِ اللَّهِ ﷺ حَدِيثٌ قَطُّ فَسَأَلْنَا عَائِشَةَ إِلَّا وَجَدْنَا عِنْدَهَا مِنْهُ عِلْمًا »**
+>
+> "Never was a hadith unclear to us, the Companions of the Messenger of Allah ﷺ, and we asked 'Āisha, without finding that she had knowledge of it."
+> — **Abū Mūsā al-Ash'arī** رضي الله عنه [at-Tirmidhī 3883, ṣaḥīḥ]
 
 ---
 
@@ -264,9 +264,10 @@ After the death of the Prophet ﷺ, 'Āisha lived **47 years** during which she:
 
 'Āisha رضي الله عنها left an **intellectual legacy** without equal in the history of women. Over 2,000 hadiths, countless fatāwā, and a generation of scholars she trained — her contribution is priceless.
 
-> **« خُذُوا نِصْفَ دِينِكُمْ عَنْ هَذِهِ الحُمَيْرَاء »**
-> 
-> "Take half of your religion from this Ḥumayrā'."
+> **« فَضْلُ عَائِشَةَ عَلَى النِّسَاءِ كَفَضْلِ الثَّرِيدِ عَلَى الطَّعَامِ »**
+>
+> "The superiority of 'Āisha over women is like the superiority of tharīd over other food."
+> — **The Prophet ﷺ** [al-Bukhārī 3770, Muslim 2446]
 
 ---
 

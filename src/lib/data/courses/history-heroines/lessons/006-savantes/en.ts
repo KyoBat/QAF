@@ -6,11 +6,10 @@
 export const content = `
 # 📜 The Learned Women — Transmitters of Knowledge رضي الله عنهن
 
-> **خُذُوا نِصْفَ دِينِكُمْ عَنْ هَذِهِ الْحُمَيْرَاء**
+> **« مَا أَشْكَلَ عَلَيْنَا أَصْحَابَ رَسُولِ اللَّهِ ﷺ حَدِيثٌ قَطُّ فَسَأَلْنَا عَائِشَةَ إِلَّا وَجَدْنَا عِنْدَهَا مِنْهُ عِلْمًا »**
 >
-> *"Take half of your religion from this Ḥumayra' (reddish one)."*
->
-> — **[Attributed to the Companions regarding 'Āisha رضي الله عنها]**
+> "Never was a hadith unclear to us, the Companions of the Messenger of Allah ﷺ, and we asked 'Āisha, without finding that she had knowledge of it."
+> — **Abū Mūsā al-Ash'arī** رضي الله عنه [at-Tirmidhī 3883, ṣaḥīḥ]
 
 ---
 
@@ -298,11 +297,10 @@ After the death of the Prophet ﷺ, then Abū Bakr:
 
 The learned women of Islam — from 'Āisha to the muḥaddithāt of Damascus — prove that Islamic knowledge has always been transmitted by both genders. Their contribution is **indispensable** to our religion.
 
-> **خُذُوا نِصْفَ دِينِكُمْ عَنْ هَذِهِ الْحُمَيْرَاء**
+> **« مَا أَشْكَلَ عَلَيْنَا أَصْحَابَ رَسُولِ اللَّهِ ﷺ حَدِيثٌ قَطُّ فَسَأَلْنَا عَائِشَةَ إِلَّا وَجَدْنَا عِنْدَهَا مِنْهُ عِلْمًا »**
 >
-> *"Take half of your religion from this Ḥumayra'."*
->
-> — **[Attributed to the Companions regarding 'Āisha]**
+> "Never was a hadith unclear to us, the Companions of the Messenger of Allah ﷺ, and we asked 'Āisha, without finding that she had knowledge of it."
+> — **Abū Mūsā al-Ash'arī** رضي الله عنه [at-Tirmidhī 3883, ṣaḥīḥ]
 
 ---
 

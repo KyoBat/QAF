@@ -179,13 +179,11 @@ Khālid cassa **9 épées** ce jour-là. ⚔️
 
 **🔴 Certains Médinois :** « Fuyards ! »
 
-*Le Prophète ﷺ intervient et les défend :*
+*Selon un récit d'Ibn Isḥāq (chaîne faible), le Prophète ﷺ les défendit : « Ce sont des كُرَّار (ceux qui reviennent combattre), pas des فُرَّار (fuyards). »*
 
-**🟢 Le Prophète ﷺ :** **« Non ! Ce sont des كُرَّار (ceux qui reviennent combattre), pas des فُرَّار (fuyards) ! »**
+*Mais c'est pendant la bataille même, en l'annonçant aux gens de Médine, que le Prophète ﷺ avait donné à Khālid son surnom :*
 
-*Puis il donne à Khālid son surnom éternel :*
-
-**🟢 Le Prophète ﷺ :** **« سَيْفُ اللهِ الْمَسْلول »** — *L'Épée d'Allah Dégainée*
+**🟢 Le Prophète ﷺ :** **« …حَتَّى أَخَذَ الرَّايَةَ سَيْفٌ مِنْ سُيُوفِ اللَّهِ »** — *« …jusqu'à ce que l'étendard soit pris par une épée parmi les épées d'Allah »* [al-Bukhārī 4262]
 
 </div>
 

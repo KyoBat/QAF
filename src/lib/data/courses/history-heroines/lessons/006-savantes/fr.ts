@@ -6,11 +6,10 @@
 export const content = `
 # 📜 النساء العالمات — Les Femmes Savantes رضي الله عنهن, Gardiennes de la Science Islamique
 
-> **خُذُوا نِصْفَ دِينِكُمْ عَنْ هَذِهِ الْحُمَيْرَاء**
+> **« مَا أَشْكَلَ عَلَيْنَا أَصْحَابَ رَسُولِ اللَّهِ ﷺ حَدِيثٌ قَطُّ فَسَأَلْنَا عَائِشَةَ إِلَّا وَجَدْنَا عِنْدَهَا مِنْهُ عِلْمًا »**
 >
-> *« Prenez la moitié de votre religion de cette Ḥumayra' (rougeaude). »*
->
-> — **[Attribué aux Compagnons sur 'Āisha رضي الله عنها]**
+> « Jamais un hadith ne nous a posé de difficulté, à nous les Compagnons du Messager d'Allah ﷺ, sans que nous trouvions auprès de 'Āisha, en l'interrogeant, une science à son sujet. »
+> — **Abū Mūsā al-Ash'arī** رضي الله عنه [at-Tirmidhī 3883, ṣaḥīḥ]
 
 ---
 
@@ -298,11 +297,10 @@ Après la mort du Prophète ﷺ, puis d'Abū Bakr :
 
 Les femmes savantes de l'Islam — de 'Āisha aux muḥaddithāt de Damas — prouvent que la science islamique a toujours été transmise par les deux genres. Leur contribution est **indispensable** à notre religion.
 
-> **خُذُوا نِصْفَ دِينِكُمْ عَنْ هَذِهِ الْحُمَيْرَاء**
+> **« مَا أَشْكَلَ عَلَيْنَا أَصْحَابَ رَسُولِ اللَّهِ ﷺ حَدِيثٌ قَطُّ فَسَأَلْنَا عَائِشَةَ إِلَّا وَجَدْنَا عِنْدَهَا مِنْهُ عِلْمًا »**
 >
-> *« Prenez la moitié de votre religion de cette Ḥumayra'. »*
->
-> — **[Attribué aux Compagnons sur 'Āisha]**
+> « Jamais un hadith ne nous a posé de difficulté, à nous les Compagnons du Messager d'Allah ﷺ, sans que nous trouvions auprès de 'Āisha, en l'interrogeant, une science à son sujet. »
+> — **Abū Mūsā al-Ash'arī** رضي الله عنه [at-Tirmidhī 3883, ṣaḥīḥ]
 
 ---
 

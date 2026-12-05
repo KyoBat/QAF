@@ -198,8 +198,7 @@ Dans une autre version (Ibn Majah 793, authentifié) :
 > **Imam Ahmad ibn Hanbal** رحمه الله a dit :
 > *« La prière en groupe est **Fard 'Ayn** (obligation individuelle) pour tout homme capable. Celui qui l'abandonne sans excuse, sa prière est valide mais il a commis un péché. »*
 
-> **Ibn Qudama** رحمه الله dans *Al-Mughni* :
-> *« C'est l'avis d'Ibn Mas'ud, Abu Hurayra, Ibn 'Umar, et choisi par Ibn al-Qayyim. Le hadith de l'aveugle est explicite. »*
+> **Ibn Qudama** رحمه الله, dans *Al-Mughni*, retient cette obligation selon l'école hanbalite et s'appuie notamment sur le hadith de l'aveugle (Muslim 653).
 
 ---
 

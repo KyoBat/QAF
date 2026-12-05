@@ -6,8 +6,10 @@
 
 export const content = `# 👩‍🎓 المحدثات من النساء — Women Scholars of Hadith
 
-> **"Take half of your religion from this Humayra (the reddish one)."**
-> — **Athar attributed to Abu Musa al-Ash'ari and others regarding 'Aisha** رضي الله عنها (chains are discussed)
+> **« مَا أَشْكَلَ عَلَيْنَا أَصْحَابَ رَسُولِ اللَّهِ ﷺ حَدِيثٌ قَطُّ فَسَأَلْنَا عَائِشَةَ إِلَّا وَجَدْنَا عِنْدَهَا مِنْهُ عِلْمًا »**
+>
+> "Never was a hadith unclear to us, the Companions of the Messenger of Allah ﷺ, and we asked 'Āisha, without finding that she had knowledge of it."
+> — **Abū Mūsā al-Ash'arī** رضي الله عنه [at-Tirmidhī 3883, ṣaḥīḥ]
 
 ---
 

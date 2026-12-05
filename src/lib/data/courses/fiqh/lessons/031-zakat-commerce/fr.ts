@@ -7,7 +7,9 @@ export const content = `# Zakat du Commerce (زكاة عروض التجارة)
 
 Les biens commerciaux (عروض التجارة) représentent une catégorie majeure de richesse soumise à la Zakat. Cela inclut tout bien acquis dans l'intention de le revendre avec profit.
 
-> Le Prophète ﷺ a dit : **« Ordonnez la Zakat sur ce que vous destinez au commerce. »** — Rapporté par Ad-Daraqutni et Al-Bayhaqi
+> Samura ibn Jundub رضي الله عنه a dit : « Le Messager d'Allah ﷺ nous ordonnait de sortir l'aumône (zakat) de ce que nous préparons à la vente. » **« كَانَ يَأْمُرُنَا أَنْ نُخْرِجَ الصَّدَقَةَ مِنَ الَّذِي نُعِدُّ لِلْبَيْعِ »** — Abû Dâwûd 1562
+>
+> ⚠️ La chaîne de ce hadith est faible (al-Albânî). La zakat des marchandises est retenue par la grande majorité des savants, dont les quatre écoles, sur d'autres preuves.
 
 ---
 
