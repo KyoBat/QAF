@@ -28,7 +28,7 @@ Louange à Allah qui a établi une réparation pour toute défaillance dans la p
 | Type d'ajout | Statut | Preuve |
 |--------------|--------|--------|
 | **Ajout d'un pilier pratique** (comme une inclinaison ou prosternation supplémentaire) | Prosternation de l'oubli après le salam | Hadith d'Ibn Mas'ud sur l'ajout — Al-Bukhari (1226) |
-| **Ajout d'une rak'a complète** | S'il s'en rend compte avant de la terminer, il revient, s'assoit, fait le tashahhud et se prosterne | Hadith de Dhu al-Yadayn — Al-Bukhari (1229) |
+| **Ajout d'une rak'a complète** | S'il s'en rend compte avant de la terminer, il revient, s'assoit, fait le tashahhud et se prosterne | Hadith d'Ibn Mas'ud (il pria cinq rak'a au Ẓuhr) — Al-Bukhari (1226) |
 | **Ajout d'une parole à un mauvais endroit** (comme réciter la Fatiha en prosternation) | Pas de prosternation selon l'avis correct | Car c'est un dhikr légiféré dans l'ensemble |
 | **Parole par oubli** | Prosternation de l'oubli après le salam | Hadith de Dhu al-Yadayn — Muslim (573) |
 

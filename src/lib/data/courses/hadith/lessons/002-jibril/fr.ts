@@ -370,7 +370,7 @@ Pose-toi cette question dans chaque situation :
 
 ---
 
-## �� Résumé des Points Clés
+## 📌 Résumé des Points Clés
 
 | # | Point Clé |
 |---|-----------|

@@ -90,9 +90,11 @@ When Abū Bakr was told he paid too much, he replied:
 
 In Medina, the Prophet ﷺ sought a way to call people to prayer.
 
-After 'Abd Allāh ibn Zayd's vision about the adhān, the Prophet ﷺ said:
+'Umar suggested sending someone to call to prayer, and the Prophet ﷺ said:
 
-> **"Rise, O Bilāl, and call to prayer!"**
+> **"O Bilāl, rise and call to prayer!"** [al-Bukhārī 604]
+
+Then, after 'Abd Allāh ibn Zayd's dream, the Prophet ﷺ told him to teach the adhān to Bilāl, "for his voice carries further than yours" [Abū Dāwūd 499].
 
 His beautiful voice rang out **for the first time** across Medina's sky.
 

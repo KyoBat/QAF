@@ -38,15 +38,17 @@ export const content = `# 📜 الغُسْلُ — Les Grandes Ablutions (Al-Gh
 > *« Lorsqu'il s'assoit entre ses quatre membres puis la pénètre, le Ghusl devient obligatoire. »*
 > — Sahih Al-Bukhari (291) & Sahih Muslim (348)
 
-> عَنْ **أُمِّ سَلَمَةَ** رَضِيَ اللهُ عَنْهَا قَالَتْ:
+> عَنْ **أَبِي سَعِيدٍ الخُدْرِيِّ** رَضِيَ اللهُ عَنْهُ أَنَّ النَّبِيَّ ﷺ قَالَ:
 > **« إِنَّمَا الْمَاءُ مِنَ الْمَاءِ »**
 > *« L'eau (le Ghusl) n'est due qu'à cause de l'eau (l'émission du sperme). »*
 > — Sahih Muslim (343)
+>
+> ⚠️ Ce hadith est **abrogé** : la règle retenue est celle du hadith d'Abū Hurayra cité ci-dessus (Muslim 348, « même s'il n'y a pas d'éjaculation »).
 
-> عَنْ **فَاطِمَةَ بِنْتِ أَبِي حُبَيْشٍ** رَضِيَ اللهُ عَنْهَا أَنَّ النَّبِيَّ ﷺ قَالَ لَهَا:
+> عَنْ **عَائِشَةَ** رَضِيَ اللهُ عَنْهَا: جَاءَتْ فَاطِمَةُ بِنْتُ أَبِي حُبَيْشٍ إِلَى النَّبِيِّ ﷺ فَقَالَ لَهَا:
 > **« فَإِذَا أَقْبَلَتِ الْحَيْضَةُ فَدَعِي الصَّلَاةَ، وَإِذَا أَدْبَرَتْ فَاغْسِلِي عَنْكِ الدَّمَ وَصَلِّي »**
 > *« Quand les menstrues arrivent, laisse la prière. Et quand elles s'en vont, lave le sang de toi-même et prie. »*
-> — Sahih Al-Bukhari (306)
+> — Sahih Muslim (333) ; proche chez Al-Bukhari (228)
 
 ### 📚 Référencement (التخريج)
 
@@ -54,15 +56,13 @@ export const content = `# 📜 الغُسْلُ — Les Grandes Ablutions (Al-Gh
 |--------|--------|--------|
 | **Sahih Al-Bukhari** | 248, 291, 306 | ✅ Sahih |
 | **Sahih Muslim** | 316, 343, 348 | ✅ Sahih |
-| **Al-Muwatta'** | 120 | ✅ Sahih |
 
 ---
 
 ## 🎓 Paroles des Savants (أقوال العلماء)
 
-> **Imam Malik ibn Anas** رحمه الله a dit :
-> *« Le Ghusl est de faire parvenir l'eau à tout le corps, y compris le rinçage de la bouche et du nez, car ils font partie du visage. »*
-> — *Al-Mudawwana* (1/45)
+> **L'école de l'Imam Malik ibn Anas** رحمه الله :
+> le Ghusl consiste à faire parvenir l'eau à tout le corps en le frottant (dalk) ; le rinçage de la bouche et du nez y est une sunna.
 
 > **Ibn Rushd Al-Hafid** رحمه الله a dit :
 > *« Les savants sont unanimes sur l'obligation du Ghusl après la Janabah, mais ils ont divergé sur ses modalités et ses piliers. »*

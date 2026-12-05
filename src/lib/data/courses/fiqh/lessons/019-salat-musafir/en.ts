@@ -5,7 +5,7 @@
 
 export const content = `# 📜 صَلَاةُ الْمُسَافِرِ — The Traveler's Prayer
 
-> *"Allah loves that His dispensations be taken just as He dislikes that His prohibitions be committed"* — Travel is a situation that deserves special facilitations in worship.
+> *"Allah loves that His dispensations be taken just as He dislikes that He be disobeyed" (hadith reported by Ahmad and Ibn Hibban, authenticated by al-Albani)* — Travel is a situation that deserves special facilitations in worship.
 
 ---
 
@@ -22,7 +22,7 @@ export const content = `# 📜 صَلَاةُ الْمُسَافِرِ — The T
 > Narrated by **Aisha** رضي الله عنها:
 > **« فُرِضَتِ الصَّلَاةُ رَكْعَتَيْنِ رَكْعَتَيْنِ، فَأُقِرَّتْ صَلَاةُ السَّفَرِ وَزِيدَ فِي صَلَاةِ الْحَضَرِ »**
 > *"The prayer was prescribed as two rak'at two rak'at. The traveler's prayer was maintained thus and the resident's prayer was increased."*
-> — Sahih Al-Bukhari (350), Sahih Muslim (685)
+> — Sahih Muslim (685); similar wording in Al-Bukhari (350)
 
 > Narrated by **Ibn 'Umar** رضي الله عنهما:
 > **« صَحِبْتُ النَّبِيَّ ﷺ فَلَمْ يَزِدْ فِي السَّفَرِ عَلَى رَكْعَتَيْنِ، وَأَبَا بَكْرٍ وَعُمَرَ وَعُثْمَانَ كَذَلِكَ »**
@@ -51,8 +51,7 @@ export const content = `# 📜 صَلَاةُ الْمُسَافِرِ — The T
 > **Ibn Rushd** رحمه الله wrote in *Bidayat Al-Mujtahid*:
 > *"The cause of the difference on distance is that the Prophet ﷺ shortened without specifying an exact distance."*
 
-> **Ibn Qudama** رحمه الله mentioned in *Al-Mughni*:
-> *"The majority of scholars say that shortening begins at approximately 80 km."*
+> **Ibn Qudama** رحمه الله, in *Al-Mughni*, reports that the distance held by the majority is 4 burud (16 farsakh, 48 miles), i.e. about 80 km.
 
 ---
 

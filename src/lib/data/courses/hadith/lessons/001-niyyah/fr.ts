@@ -132,7 +132,7 @@ L'emploi de **إنَّما** (particule de restriction) indique que :
 
 | École | Position |
 |-------|----------|
-| �� **Maliki** | ❌ **Bidah** — La prononciation n'est pas légiférée |
+| 📌 **Maliki** | ❌ **Bidah** — La prononciation n'est pas légiférée |
 | 🟢 **Hanafi** | ⚪ Permis mais non recommandé |
 | 🔵 **Shafii** | ⚪ Recommandé pour certains pour aider à la concentration |
 | 🟣 **Hanbali** | ❌ Non légiféré |

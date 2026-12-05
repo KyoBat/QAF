@@ -5,8 +5,8 @@
 
 export const content = `# 📜 Etiquettes of Relieving Oneself and Istinja
 
-> **"The Messenger of Allah ﷺ taught us everything, even how to relieve ourselves."**
-> — Salman Al-Farisi, Sahih Muslim
+> **"It was said to him: 'Your Prophet ﷺ has taught you everything, even how to relieve yourselves!' He said: 'Yes.'"**
+> — Salman Al-Farisi, Sahih Muslim (262)
 
 ---
 
@@ -72,7 +72,7 @@ export const content = `# 📜 Etiquettes of Relieving Oneself and Istinja
 2. **Say supplication:**
    > *"(I seek) Your forgiveness"*
    
-   Or: *"Praise be to Allah who has removed harm from me and granted me wellbeing."*
+   (The supplication "Praise be to Allah who has removed harm from me and granted me wellbeing" comes from a weak hadith, Ibn Majah 301.)
 
 ### 🔷 Istinja and Istijmar
 
@@ -115,7 +115,7 @@ export const content = `# 📜 Etiquettes of Relieving Oneself and Istinja
 | Issue | 🟡 Maliki | 🟢 Hanafi | 🔵 Shafi'i | 🟣 Hanbali |
 |-------|-----------|-----------|------------|------------|
 | **Facing Qiblah in buildings** | Disliked | Permissible | Permissible | Permissible |
-| **Minimum wipes** | 3 | Until clean | 3 | 3 |
+| **Minimum wipes** | No fixed number: cleanliness counts (odd number recommended) | Until clean | 3 | 3 |
 | **Water vs. stones** | Both valid | Both valid | Both valid | Both valid |
 
 ---

@@ -90,8 +90,8 @@ Congregational prayer means performing the prayer behind an imam while following
 
 #### 1️⃣ The Hadith of the 27 Degrees
 
-> Narrated by **Abu Hurayra** رضي الله عنه that the Messenger of Allah ﷺ said:
-> **« صَلَاةُ الْجَمَاعَةِ أَفْضَلُ مِنْ صَلَاةِ أَحَدِكُمْ وَحْدَهُ بِسَبْعٍ وَعِشْرِينَ دَرَجَةً »**
+> Narrated by **'Abdullah ibn 'Umar** رضي الله عنهما that the Messenger of Allah ﷺ said:
+> **« صَلَاةُ الْجَمَاعَةِ تَفْضُلُ صَلَاةَ الْفَذِّ بِسَبْعٍ وَعِشْرِينَ دَرَجَةً »**
 > *"Congregational prayer is superior to individual prayer by **twenty-seven degrees**."*
 > — Sahih Al-Bukhari (645), Sahih Muslim (650)
 
@@ -143,9 +143,9 @@ Congregational prayer means performing the prayer behind an imam while following
 > *"Do you hear the call to prayer? — Yes. — **Then respond to it**."*
 > — Sahih Muslim (653)
 
-In another version (Ibn Majah 793, authenticated):
+In another version (Ibn Majah 792 and Abu Dawud 552 — authenticated by al-Albani, chain graded weak by al-Arna'ut):
 
-> **« لَا أَجِدُ لَكَ رُخْصَةً »** — "I find no dispensation for you"
+> **« مَا أَجِدُ لَكَ رُخْصَةً »** — "I find no dispensation for you"
 
 ---
 
@@ -156,7 +156,7 @@ In another version (Ibn Majah 793, authenticated):
 | **Sahih Al-Bukhari** | 644, 645, 646, 647 | ✅ Sahih |
 | **Sahih Muslim** | 650, 651, 653, 654 | ✅ Sahih |
 | **Sunan Abu Dawud** | 547, 552, 553 | ✅ Sahih |
-| **Sunan Ibn Majah** | 793 | ✅ Sahih (Al-Albani) |
+| **Sunan Ibn Majah** | 792 | ✅ Sahih (Al-Albani); weak (al-Arna'ut) |
 
 ---
 
@@ -262,17 +262,17 @@ It is the effacement of the individual ego in the ocean of the community. You ar
 
 <div class="scene-box">
 
-**📜 The Empty Mosque — Medinan Scene**
+**📜 The Empty Mosque — Illustrative (fictional) scene**
 
 *In Medina, a man always prayed alone at home...*
 
-*One day, Malik ibn Anas رحمه الله saw him and asked:*
+*One day, a scholar saw him and asked:*
 
-**Malik:** "Why don't you come to the mosque?"
+**The scholar:** "Why don't you come to the mosque?"
 
 **The Man:** "My prayer at home is valid, isn't it?"
 
-**Malik:** "Valid, yes. But are you satisfied losing 27 times the reward? Are you satisfied resembling the hypocrites whom Allah described: **﴿ وَإِذَا قَامُوا إِلَى الصَّلَاةِ قَامُوا كُسَالَىٰ ﴾** (They rise lazily to prayer)?"
+**The scholar:** "Valid, yes. But are you satisfied losing 27 times the reward? Are you satisfied resembling the hypocrites whom Allah described: **﴿ وَإِذَا قَامُوا إِلَى الصَّلَاةِ قَامُوا كُسَالَىٰ ﴾** (They rise lazily to prayer)?"
 
 </div>
 
@@ -311,7 +311,7 @@ It is the effacement of the individual ego in the ocean of the community. You ar
 
 **Hanbali Arguments for Fard 'Ayn:**
 
-1. ✅ Hadith of the blind man: **« لَا أَجِدُ لَكَ رُخْصَةً »**
+1. ✅ Hadith of the blind man: **« مَا أَجِدُ لَكَ رُخْصَةً »**
 2. ✅ Threat to burn houses
 3. ✅ Ibn Mas'ud: only hypocrites were absent
 4. ✅ Allah commands it even in wartime (Salat al-Khawf)
@@ -427,7 +427,7 @@ It is the effacement of the individual ego in the ocean of the community. You ar
 | **First row = best** | For men | « خَيْرُ صُفُوفِ الرِّجَالِ أَوَّلُهَا » (Muslim 440) | Proximity to imam |
 | **Last row = best** | For women (if mixed) | « خَيْرُ صُفُوفِ النِّسَاءِ آخِرُهَا » (Muslim 440) | Preservation |
 | **Right of the imam** | If only one Ma'mum | Prophet ﷺ placed Ibn 'Abbas on his right | Honor of the right |
-| **Forbidden to pray alone behind** | If place exists in the row | « لَا صَلَاةَ لِمُنْفَرِدٍ خَلْفَ الصَّفِّ » (Ibn Majah 1003) | No exception |
+| **Forbidden to pray alone behind** | If place exists in the row | « لَا صَلَاةَ لِلَّذِي خَلْفَ الصَّفِّ » (Ibn Majah 1003) | No exception |
 
 #### 📌 Quick positioning guide
 
@@ -554,7 +554,7 @@ It is the effacement of the individual ego in the ocean of the community. You ar
 | Situation | Rule | View |
 |-----------|------|------|
 | **Woman → Men** | ❌ Forbidden | Consensus 4 schools |
-| **Woman → Women** | ✅ Permitted (Hanafi, Shafi'i, Hanbali) / Makruh (Maliki) | Minor divergence |
+| **Woman → Women** | ✅ Permitted (Shafi'i, Hanbali; Makruh for the Hanafis) / Not valid (Maliki) | Minor divergence |
 | **Position if she leads women** | In the middle of the row, not in front | Ash-Shafi'i |
 
 **Hadith:** "A people will never succeed if they entrust their affairs to a woman" (Bukhari 4425)

@@ -43,7 +43,7 @@ La Zakat n'est obligatoire que sur le **musulman**. Le non-musulman n'est pas re
 
 ### 📌 Preuves
 
-> Le Prophète ﷺ a dit à Mu'adh : **« Tu vas rencontrer des gens du Livre. Invite-les d'abord à témoigner qu'il n'y a de divinité qu'Allah... puis informe-les qu'Allah leur a prescrit la Zakat... »** — Al-Bukhari (1395)
+> Le Prophète ﷺ a dit à Mu'adh : **« Tu vas rencontrer des gens du Livre. Invite-les d'abord à témoigner qu'il n'y a de divinité qu'Allah... puis informe-les qu'Allah leur a prescrit la Zakat... »** — Al-Bukhari (1496), Muslim (19)
 
 L'ordre des obligations montre que l'Islam est un prérequis à la Zakat.
 
@@ -217,7 +217,7 @@ La dette diminue-t-elle le Nisab pour la Zakat ?
 
 | École | Dette et Zakat |
 |-------|----------------|
-| 🟡 **Maliki** | La dette **diminue le Nisab** pour les biens apparents (bétail, récoltes) mais **pas** pour les biens cachés (or, argent, commerce) |
+| 🟡 **Maliki** | La dette **diminue le Nisab** pour l'or, l'argent, la monnaie et le commerce, mais **pas** pour les biens apparents (bétail, récoltes) |
 | 🟢 Hanafi | La dette diminue le Nisab pour tous les biens |
 | 🔵 Shafi'i | La dette **ne diminue pas** le Nisab |
 | 🟣 Hanbali | La dette diminue le Nisab pour tous les biens |
@@ -226,16 +226,16 @@ La dette diminue-t-elle le Nisab pour la Zakat ?
 
 | Type de bien | Arabe | Dette déduite ? |
 |--------------|-------|-----------------|
-| **Biens apparents** (bétail, récoltes) | الأموال الظاهرة | ✅ Oui |
-| **Biens cachés** (or, argent, commerce) | الأموال الباطنة | ❌ Non |
+| **Biens apparents** (bétail, récoltes) | الأموال الظاهرة | ❌ Non |
+| **Or, argent, monnaie, commerce** | العين وعروض التجارة | ✅ Oui (sauf si d'autres biens couvrent la dette) |
 
-> 💡 **Explication Malikite :** Les biens cachés (or, argent) sont difficiles à vérifier par le collecteur de Zakat, donc on ne déduit pas les dettes. Les biens apparents (troupeaux, récoltes) sont visibles, donc les dettes peuvent être vérifiées et déduites.
+> 💡 **Explication Malikite :** La dette fait tomber la Zakat de l'or, de l'argent, de la monnaie et des marchandises (sauf si l'on possède d'autres biens, hors nécessités, qui la couvrent). Elle ne diminue pas la Zakat des biens apparents (troupeaux, récoltes), que le collecteur prélevait sans tenir compte des dettes.
 
 ### 📌 Exemple pratique
 
 > **Scénario :** Ahmed possède 10 000€ en épargne et doit 3 000€ à la banque.
 > 
-> - **🟡 Malikite :** La Zakat est due sur 10 000€ (dette non déduite car bien caché)
+> - **🟡 Malikite :** La Zakat est due sur 7 000€ (la dette est déduite de la monnaie), sauf si Ahmed possède d'autres biens hors nécessités couvrant la dette
 > - **🟢 Hanafi :** La Zakat est due sur 7 000€ (10 000 - 3 000)
 > - **🔵 Shafi'i :** La Zakat est due sur 10 000€
 > - **🟣 Hanbali :** La Zakat est due sur 7 000€
@@ -284,7 +284,7 @@ Quand deux personnes mélangent leurs biens (troupeaux, commerce en société) :
 |--------|------------|
 | Calculer en année solaire | Utiliser l'**année lunaire** (354 jours) |
 | Oublier de vérifier le Nisab | Calculer d'abord si on atteint le seuil |
-| Déduire toutes les dettes (Malikite) | Ne déduire que pour les biens apparents |
+| Oublier la dette (Malikite) | Déduire la dette de l'or, de l'argent et de la monnaie, pas du bétail ni des récoltes |
 | Ignorer les biens de ses enfants | Le tuteur doit payer la Zakat de leurs biens |
 | Attendre pour les récoltes | Pas de Hawl pour les récoltes — Zakat immédiate |
 | Mélanger Nisab or et argent | Chaque métal a son propre Nisab |
@@ -300,7 +300,7 @@ Quand deux personnes mélangent leurs biens (troupeaux, commerce en société) :
 | **Propriété complète** | Pouvoir de disposition | Créances : Zakat à récupération |
 | **Nisab** | Seuil minimum de richesse | Variable selon le bien |
 | **Hawl** | 1 année lunaire | Pas pour récoltes/mines |
-| **Pas de dette (biens apparents)** | Dette déduite pour bétail/récoltes | Pas pour or/argent/commerce |
+| **Dette et biens apparents** | Dette déduite pour or/argent/monnaie/commerce | Pas pour bétail/récoltes |
 
 ---
 

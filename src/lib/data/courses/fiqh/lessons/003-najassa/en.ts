@@ -111,7 +111,7 @@ The general rule for purification is to use **pure water** (Mutlaq), which remov
 | Issue | 🟡 Maliki | 🟢 Hanafi | 🔵 Shafi'i | 🟣 Hanbali |
 |-------|-----------|-----------|------------|------------|
 | **Dog saliva** | Major impurity | Major impurity | Major impurity | Major impurity |
-| **Amount for dog purification** | 7 washes + soil | Disputed | 7 washes + soil | 7 washes + soil |
+| **Amount for dog purification** | Dog is pure; washing the vessel 7 times is a recommended act of devotion, without soil | 3 washes | 7 washes + soil | 7 washes + soil |
 | **Small blood amount** | Excused | Excused | Not excused | Excused |
 
 ---

@@ -150,7 +150,7 @@ export const content = `# 📜 السِّوَاكُ وَخِصَالُ الفِ�
 
 | N° | Acte | Description | Statut |
 |----|------|-------------|--------|
-| 1 | **الخِتَان** (Circoncision) | Ablation du prépuce | Obligatoire pour les hommes |
+| 1 | **الخِتَان** (Circoncision) | Ablation du prépuce | Hommes : obligatoire (Shafiites, Hanbalites), sunna mu'akkada (Malikites, Hanafites) |
 | 2 | **إِعْفَاء اللِّحْيَة** (Barbe) | Laisser pousser la barbe | Obligatoire |
 | 3 | **قَصُّ الشَّارِب** (Moustache) | Tailler la moustache | Sunna mu'akkada |
 | 4 | **الِاسْتِحْدَاد** (Pubis) | Raser les poils pubiens | Sunna mu'akkada |
@@ -160,6 +160,8 @@ export const content = `# 📜 السِّوَاكُ وَخِصَالُ الفِ�
 | 8 | **اسْتِنْشَاق المَاء** (Nez) | Aspirer l'eau dans le nez | Sunna/Wajib selon les avis |
 | 9 | **غَسْل البَرَاجِم** (Articulations) | Laver les plis des doigts | Sunna |
 | 10 | **الِاسْتِنْجَاء** (Istinja) | Se nettoyer avec l'eau | Obligatoire |
+
+> ℹ️ Le hadith des dix actes (Muslim 261) n'en cite que neuf : le rapporteur dit avoir oublié le dixième, « peut-être la madmada ». La circoncision figure dans un autre hadith (al-Bukhārī 5889, Muslim 257).
 
 ---
 
@@ -195,7 +197,7 @@ D'après le hadith d'Anas رضي الله عنه, un délai maximum de **quarant
 |----------|-------------|-------------|-------------|--------------|
 | **Pour les hommes** | **Sunna mu'akkada** (proche de l'obligatoire) | Sunna mu'akkada | **Wajib** (obligatoire) | **Wajib** (obligatoire) |
 | **Pour les femmes** | Makruma (honorable) | Makruma | Sunna | Makruma |
-| **Moment recommandé** | 7ᵉ jour de naissance | Avant la puberté | 7ᵉ jour | 7ᵉ jour |
+| **Moment recommandé** | Vers 7-10 ans ; Mālik déconseillait le 7ᵉ jour | Avant la puberté | 7ᵉ jour | 7ᵉ jour |
 
 ### La Barbe
 

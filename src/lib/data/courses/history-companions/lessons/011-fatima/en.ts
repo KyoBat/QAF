@@ -90,7 +90,7 @@ Several prominent Companions asked for Fāṭima's hand:
 - Abū Bakr — refused
 - 'Umar — refused
 
-The Prophet ﷺ would say: "I await Allah's command."
+The Prophet ﷺ answered them: "إِنَّهَا صَغِيرَةٌ" — "She is young." [an-Nasā'ī 3221]
 
 ### 'Alī Comes Forward
 
@@ -102,7 +102,7 @@ When he finally came, the Prophet ﷺ smiled:
 
 ### The Modest Dowry
 
-'Alī only had his **armor**. He sold it for ~500 dirhams.
+'Alī only had his **armor**. He sold it for 400 to 500 dirhams, according to the reports.
 
 The Prophet ﷺ bought with that:
 - A simple bed

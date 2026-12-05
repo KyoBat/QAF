@@ -64,8 +64,7 @@ Fāṭima grew up amidst **trials**:
 ### 1️⃣ Suitors Refused
 
 Before 'Alī, several illustrious Companions asked for her hand:
-- **Abū Bakr** — The Prophet ﷺ replied: "*I await Allah's command.*"
-- **'Umar** — Same response
+- **Abū Bakr** and **'Umar** — The Prophet ﷺ replied: "إِنَّهَا صَغِيرَةٌ" — "*She is young.*" [an-Nasā'ī 3221]
 
 ### 2️⃣ 'Alī's Proposal
 
@@ -167,7 +166,7 @@ When the Prophet ﷺ received servants as spoils of war, Fāṭima came to ask f
 > After the death of the Prophet ﷺ, 'Āisha asked: "*What did he tell you?*"
 >
 > Fāṭima replied: "*The first time, he told me he was going to die. So I wept. The second time, he told me I would be the first of his family to join him and that I would be the lady of the women of Paradise. So I smiled.*"
-> — **[Al-Bukhārī 3625]**
+> — **[Al-Bukhārī 3623-3626]**
 
 ### 2️⃣ Fāṭima's Mourning
 
@@ -194,8 +193,6 @@ Fāṭima lived only **6 months** after the death of her father.
 ### 2️⃣ Fāṭima's Death
 
 > She asked to be washed by Asmā' bint 'Umays and buried at night with few people present.
-
-> Anas narrates: "*When Fāṭima died, Abū Bakr wept greatly.*"
 
 ---
 

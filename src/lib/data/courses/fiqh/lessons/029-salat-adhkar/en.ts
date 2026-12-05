@@ -366,7 +366,7 @@ export const content = `# 📜 ADHKĀR AL-ṢALĀH — The Invocations of Prayer
 
 *You raise the index finger of your right hand...*
 
-*You recite the words that Jibrīl taught our Prophet ﷺ...*
+*You recite the words that the Prophet ﷺ taught Ibn Mas'ud as one teaches a surah of the Qur'an...*
 
 </div>
 
@@ -437,7 +437,7 @@ export const content = `# 📜 ADHKĀR AL-ṢALĀH — The Invocations of Prayer
 
 **📍 Source:** Al-Bukhārī (1377), Muslim (588)
 
-> ⚠️ **The Prophet ﷺ used to teach this like he taught a surah of the Qur'an** — Sa'īd ibn al-Musayyib said: It is close to being obligatory.
+> ⚠️ **The Prophet ﷺ used to teach this like he taught a surah of the Qur'an** — Ṭāwūs ordered his son to repeat his prayer because he had omitted this supplication (Muslim 590).
 
 #### Forgiveness Supplication
 

@@ -6,7 +6,7 @@
 
 export const content = `# 📜 النَّجَاسَةُ وَأَحْكَامُهَا — Les Impuretés et leurs Règles
 
-> *« L'Islam est bâti sur la propreté »* — La purification est la clé de la prière, et connaître les impuretés est essentiel pour préserver cette pureté.
+> *« La purification est la moitié de la foi » (Muslim 223)* — La purification est la clé de la prière, et connaître les impuretés est essentiel pour préserver cette pureté.
 
 ---
 
@@ -24,9 +24,9 @@ export const content = `# 📜 النَّجَاسَةُ وَأَحْكَامُه
 
 ### La Sunnah
 
-> عَنْ **أَنَسِ بْنِ مَالِكٍ** رَضِيَ اللهُ عَنْهُ قَالَ: جَاءَ أَعْرَابِيٌّ فَبَالَ فِي طَائِفَةِ الْمَسْجِدِ، فَزَجَرَهُ النَّاسُ، فَنَهَاهُمُ النَّبِيُّ ﷺ، فَلَمَّا قَضَى بَوْلَهُ، أَمَرَ النَّبِيُّ ﷺ بِذَنُوبٍ مِنْ مَاءٍ فَأُهْرِيقَ عَلَيْهِ.
-> **« أَهْرِيقُوا عَلَى بَوْلِهِ ذَنُوبًا مِنْ مَاءٍ »**
-> *« Versez un seau d'eau sur son urine. »*
+> عَنْ **أَبِي هُرَيْرَةَ** رَضِيَ اللهُ عَنْهُ قَالَ: قَامَ أَعْرَابِيٌّ فَبَالَ فِي الْمَسْجِدِ فَتَنَاوَلَهُ النَّاسُ، فَقَالَ لَهُمُ النَّبِيُّ ﷺ:
+> **« دَعُوهُ وَهَرِيقُوا عَلَى بَوْلِهِ سَجْلًا مِنْ مَاءٍ، أَوْ ذَنُوبًا مِنْ مَاءٍ، فَإِنَّمَا بُعِثْتُمْ مُيَسِّرِينَ، وَلَمْ تُبْعَثُوا مُعَسِّرِينَ »**
+> *« Laissez-le, et versez sur son urine un seau d'eau : vous avez été envoyés pour faciliter, non pour compliquer. »*
 > — Sahih Al-Bukhari (220)
 
 > عَنْ **أَبِي هُرَيْرَةَ** رَضِيَ اللهُ عَنْهُ أَنَّ رَسُولَ اللهِ ﷺ قَالَ:
@@ -45,7 +45,7 @@ export const content = `# 📜 النَّجَاسَةُ وَأَحْكَامُه
 |--------|--------|--------|
 | **Sahih Al-Bukhari** | 220 | ✅ Sahih |
 | **Sahih Muslim** | 279 | ✅ Sahih |
-| **Sunan Ibn Majah** | 3314 | ✔️ Hasan |
+| **Sunan Ibn Majah** | 3314 | ✔️ Sahih selon al-Albānī (parole d'Ibn 'Umar ayant valeur de hadith prophétique) |
 
 ---
 
@@ -57,8 +57,7 @@ export const content = `# 📜 النَّجَاسَةُ وَأَحْكَامُه
 > **Ibn Rushd Al-Hafid** رحمه الله a écrit dans *Bidayat Al-Mujtahid* :
 > *« Les savants sont unanimes sur l'impureté de l'urine humaine, des excréments, du sang répandu, de la chair du porc et de la bête morte. Ils ont divergé sur d'autres choses. »*
 
-> **Ibn Juzayy Al-Kalbi** رحمه الله a mentionné dans *Al-Qawanin Al-Fiqhiyyah* :
-> *« Les impuretés se divisent en légères (mukhaffafa) et lourdes (mughallaza). La légère est l'urine du garçon qui ne mange pas encore, et la lourde est ce qui nécessite le lavage à l'eau. »*
+> **Ibn Juzayy Al-Kalbi** رحمه الله, dans *Al-Qawanin Al-Fiqhiyyah*, expose l'avis malikite : l'urine du nourrisson, garçon ou fille, est impure et se lave ; la simple aspersion pour le garçon qui ne mange pas encore est l'avis d'ash-Shāfi'ī et d'Aḥmad (hadith d'Umm Qays, al-Bukhārī 223).
 
 > **An-Nawawi** رحمه الله a expliqué dans *Al-Majmu'* :
 > *« La purification de l'impureté est une condition de validité de la prière selon le consensus (ijma') des savants. »*
@@ -113,7 +112,7 @@ C'est le sang qui coule en grande quantité. Les petites quantités de sang sont
 Elle est impure dans toutes ses parties, comme l'indique clairement le verset d'Al-An'am.
 
 #### 6. Le Chien
-La salive du chien est impure. Sa purification nécessite sept lavages, dont un avec de la terre.
+Selon la majorité, la salive du chien est impure et le récipient qu'il a léché se lave sept fois, dont une avec de la terre. Pour les Malikites (avis retenu), le chien est pur : laver sept fois le récipient est un acte de dévotion recommandé, sans terre ; pour les Hanafites, trois lavages suffisent.
 
 #### 7. La Bête Morte (المَيْتَة)
 C'est ce qui meurt naturellement sans abattage légal. **Exceptions** : le poisson, les sauterelles et les insectes sans sang fluide.
@@ -140,17 +139,17 @@ C'est ce qui meurt naturellement sans abattage légal. **Exceptions** : le poiss
 
 | Question | 🟡 Malikite | 🟢 Hanafite | 🔵 Shafiite | 🟣 Hanbalite |
 |----------|-------------|-------------|-------------|--------------|
-| **Urine du nourrisson** | **Impure, doit être lavée** | Légère pour le garçon | Aspersion pour le garçon | Aspersion pour le garçon |
-| **Salive du chien** | **Impure, 7 lavages avec terre** | Impure, 7 lavages | Impure, 7 lavages avec terre | Impure, 7 lavages avec terre |
+| **Urine du nourrisson** | **Impure, doit être lavée** | Impure, doit être lavée | Aspersion pour le garçon | Aspersion pour le garçon |
+| **Salive du chien** | **Pure ; lavage du récipient 7 fois par dévotion (recommandé), sans terre** | Impure, 3 lavages | Impure, 7 lavages avec terre | Impure, 7 lavages avec terre |
 | **Excréments des animaux licites** | **Purs (vache, mouton)** | Impurs | Impurs | Purs |
 | **Vin transformé en vinaigre** | **Pur si naturel** | Pur même provoqué | Pur si naturel | Pur si naturel |
 | **Petite quantité de sang** | **Excusée** | Excusée (moins d'un dirham) | Excusée (petite) | Excusée (petite) |
 
 ### 📌 Position Malikite Détaillée
 
-Les Malikites distinguent entre :
-- **Najassa Mughallaza** (lourde) : porc, alcool, bête morte → lavage obligatoire
-- **Najassa Mukhaffafa** (légère) : urine du nourrisson garçon qui ne mange pas encore → aspersion suffisante selon certains avis
+Les Malikites n'emploient pas la division « lourde / légère » (mughallaza / mukhaffafa) des autres écoles :
+- Toute impureté se lave, y compris l'urine du nourrisson (garçon ou fille)
+- Certaines impuretés difficiles à éviter sont **pardonnées** (ma'fuww 'anhu), comme une petite quantité de sang
 
 > 💡 **Particularité Malikite** : Les excréments des animaux dont la chair est consommée (vache, mouton, chameau) sont considérés **purs**, contrairement aux Hanafites et Shafiites.
 

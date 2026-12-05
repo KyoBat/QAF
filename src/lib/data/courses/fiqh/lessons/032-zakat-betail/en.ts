@@ -42,20 +42,20 @@ Livestock (الأنعام) includes camels, cattle, and sheep/goats. It is one o
 |---|-----------|-------------|
 | 1 | **Nisab** | Minimum number required |
 | 2 | **Hawl** | One complete lunar year |
-| 3 | **Free grazing** (السوم) | Fed by pasture most of the year |
+| 3 | **Free grazing** (السوم) | Condition for the majority, **not for the Malikis** |
 | 4 | **Complete ownership** | Full possession |
-| 5 | **Not for work** | Not for plowing or transport |
+| 5 | **Not for work** | Condition for the majority, **not for the Malikis** |
 
 ### 📌 The Grazing Condition (السوم)
 
 | School | Rule |
 |--------|------|
-| 🟡 **Maliki** | Must be **سائم** (free-grazing) most of the year |
+| 🟡 **Maliki** | **No such condition**: Zakat is also due on fodder-fed livestock (معلوفة) and working animals (عوامل) |
 | 🟢 Hanafi | Same condition |
 | 🔵 Shafi'i | Same condition |
 | 🟣 Hanbali | Same condition |
 
-> 💡 **Maliki Position:** If the breeder buys fodder to feed their livestock most of the year (معلوف), there is no Zakat because it is considered a productive investment, not hoarding.
+> 💡 **Divergence:** For the Hanafis, Shafi'is and Hanbalis, livestock fed on fodder most of the year (معلوف) is not subject to livestock Zakat. For the Malikis it is, like grazing livestock and working animals.
 
 ---
 

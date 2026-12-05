@@ -141,7 +141,7 @@ Used for **Istinja** to remove what exits from the private parts.
 
 ### 3. Tanning (Dibagha)
 Purifies the skins of dead animals (except pig and dog according to the correct opinion).
-The Prophet ﷺ said: **"Any skin that is tanned has become pure."** (Narrated by Muslim).
+The Prophet ﷺ said: **"Any skin that is tanned has become pure."** (Narrated by an-Nasa'i 4241 and at-Tirmidhi 1728; Muslim 366 has: "When the skin is tanned, it becomes pure").
 
 ---
 

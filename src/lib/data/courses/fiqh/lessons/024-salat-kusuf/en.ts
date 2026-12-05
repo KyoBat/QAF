@@ -25,7 +25,7 @@ export const content = `# 📜 صَلَاةُ الْكُسُوفِ — The Eclip
 | Source | Number | Ruling |
 |--------|--------|--------|
 | **Sahih Al-Bukhari** | 1044 | ✅ Authentic |
-| **Sahih Muslim** | Book of Eclipses | ✅ Authentic |
+| **Sahih Muslim** | 901 | ✅ Authentic |
 
 ---
 
@@ -310,7 +310,7 @@ Each rak'a contains: **2 standings + 2 recitations + 2 ruku' + sujud**
 ## 📚 Sources and References (المصادر والمراجع)
 
 1. **Sahih Al-Bukhari** — Hadith: 1044
-2. **Sahih Muslim** — Book of Eclipses
+2. **Sahih Muslim** — Hadith: 901
 3. **Al-Mudawwana** — Imam Malik
 4. **Bidayat Al-Mujtahid** — Ibn Rushd
 

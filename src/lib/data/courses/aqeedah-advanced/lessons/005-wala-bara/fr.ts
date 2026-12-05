@@ -243,7 +243,7 @@ const content = `
 
 ---
 
-## � Récit des Salaf : Abu Bakr et son fils 'Abd ar-Rahmân à Badr
+## 📌 Récit des Salaf : Abu Bakr et son fils 'Abd ar-Rahmân à Badr
 
 Lors de la bataille de Badr, **'Abd ar-Rahmân ibn Abî Bakr** était encore mécréant. Il sortit avec les polythéistes pour combattre les musulmans.
 
@@ -327,7 +327,7 @@ Rappelle-toi : Le Prophète ﷺ avait le meilleur comportement envers tous, et m
 
 ---
 
-## �📚 Sources
+## 📚 Sources
 
 | Ouvrage | Auteur |
 |---------|--------|

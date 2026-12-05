@@ -6,7 +6,7 @@
 export const content = `# 📜 The Siwak and Acts of Natural Disposition (Fitra)
 
 > **"The Siwak is purifying for the mouth and pleasing to the Lord."**
-> — Sahih Al-Bukhari
+> — An-Nasa'i (5); Al-Bukhari without chain (mu'allaq)
 
 ---
 
@@ -20,7 +20,7 @@ export const content = `# 📜 The Siwak and Acts of Natural Disposition (Fitra)
 
 > The Prophet ﷺ said:
 > **"The Siwak is purifying for the mouth and pleasing to the Lord."**
-> — Sahih Al-Bukhari
+> — An-Nasa'i (5); Al-Bukhari without chain (mu'allaq)
 
 > Abu Hurayrah (may Allah be pleased with him) narrated:
 > **"Five things are from the Fitra: circumcision, shaving the pubic hair, trimming the nails, plucking the armpit hair, and trimming the mustache."**

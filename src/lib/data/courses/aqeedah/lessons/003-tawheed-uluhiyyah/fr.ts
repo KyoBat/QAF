@@ -439,7 +439,7 @@ Le Prophète ﷺ a dit :
 
 ---
 
-## � Récits des Salaf : Sa'id ibn Jubayr et la sincérité dans l'adoration
+## 📌 Récits des Salaf : Sa'id ibn Jubayr et la sincérité dans l'adoration
 
 <div class="story-box">
 
@@ -552,7 +552,7 @@ Le Prophète ﷺ a dit dans le hadith Qudsi : **« Je suis le plus en mesure de 
 
 ---
 
-## �💎 Paroles des Savants sur Tawheed Al-Uluhiyyah
+## 💎 Paroles des Savants sur Tawheed Al-Uluhiyyah
 
 ### Sheikh Al-Islam Ibn Taymiyyah رحمه الله
 

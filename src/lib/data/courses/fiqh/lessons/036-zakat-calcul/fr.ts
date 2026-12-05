@@ -192,9 +192,9 @@ Cette leçon synthétise tout ce que nous avons appris sur la Zakat en fournissa
 
 | Type de Bien | Déduction des Dettes (Maliki) |
 |--------------|------------------------------|
-| **Or/Argent/Monnaie** | **Non** (amwal batina) |
-| **Commerce** | **Non** (amwal batina) |
-| **Bétail/Agriculture** | **Oui** (amwal zahira) |
+| **Or/Argent/Monnaie** | **Oui** (sauf si d'autres biens couvrent la dette) |
+| **Commerce** | **Oui** |
+| **Bétail/Agriculture** | **Non** (biens apparents) |
 
 ### 📋 Bijoux en Or
 

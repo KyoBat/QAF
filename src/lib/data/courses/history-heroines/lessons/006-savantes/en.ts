@@ -100,7 +100,11 @@ Umm Salama was consulted on:
 
 ### 3️⃣ Important Hadiths
 
-> Umm Salama narrated: "*The Prophet ﷺ would visit me while I was menstruating. He would sit near me and talk to me, and he was the most compassionate and gentle of people.*"
+Umm Salama narrated:
+
+> **« بَيْنَا أَنَا مَعَ النَّبِيِّ ﷺ مُضْطَجِعَةً فِي خَمِيصَةٍ إِذْ حِضْتُ، فَانْسَلَلْتُ فَأَخَذْتُ ثِيَابَ حِيضَتِي، قَالَ: أَنُفِسْتِ؟ قُلْتُ: نَعَمْ. فَدَعَانِي فَاضْطَجَعْتُ مَعَهُ فِي الْخَمِيلَةِ »**
+>
+> "*I was lying with the Prophet ﷺ under a blanket when my period started. I slipped out and took my menstruation clothes. He said: 'Has your period come?' I said: 'Yes.' He called me and I lay down with him under the blanket.*" [al-Bukhārī 298]
 
 ---
 

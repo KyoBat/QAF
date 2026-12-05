@@ -170,13 +170,13 @@ The Prophet ﷺ said:
 | **Quran** | He knew the time and context of every revelation |
 | **Fiqh** | The Companions consulted him for complex questions |
 | **Arabic Language** | He established the foundations of Arabic grammar |
-| **Eloquence** | His sermons are masterpieces (Nahj al-Balāgha) |
+| **Eloquence** | Renowned for his sermons and wisdom |
 | **Justice** | 'Umar said: "Without 'Alī, 'Umar would have perished" |
 
-The Prophet ﷺ said:
+'Umar said:
 
-> **"أَقْضَاكُمْ عَلِيٌّ"**
-> "The best of you in judgment is 'Alī."
+> **"أَقْضَانَا عَلِيٌّ"**
+> "The best of us in judgment is 'Alī." [al-Bukhārī 4481]
 
 ---
 
@@ -203,7 +203,7 @@ On 17 Ramaḍān 40 AH, as he was going to the Fajr prayer, a Khārijite named *
 'Alī said:
 
 > **"فُزْتُ وَرَبِّ الْكَعْبَةِ"**
-> "I have succeeded, by the Lord of the Ka'ba!"
+> "I have succeeded, by the Lord of the Ka'ba!" *(reported by the historians)*
 
 He died two days later, at **63 years old** — the same age as the Prophet ﷺ.
 
@@ -288,7 +288,7 @@ Justice even toward **his killer**. Are we just toward those who harm us?
 
 ### 5. Words That Cross Centuries
 
-*Nahj al-Balāgha* — his sermons are studied 14 centuries later.
+*Nahj al-Balāgha* — a collection compiled in the 4th century AH without chains of transmission: its attribution to 'Alī is disputed.
 
 **True words survive. False words die.**
 
@@ -314,7 +314,7 @@ Justice even toward **his killer**. Are we just toward those who harm us?
 |------|--------|
 | *Ṣaḥīḥ al-Bukhārī* | Al-Bukhārī |
 | *Ṣaḥīḥ Muslim* | Muslim |
-| *Nahj al-Balāgha* | Compiled by al-Sharīf al-Raḍī |
+| *Nahj al-Balāgha* | Compiled by al-Sharīf al-Raḍī (attribution disputed) |
 | *Siyar A'lām an-Nubalā'* | Adh-Dhahabī |
 | *Al-Bidāya wa-n-Nihāya* | Ibn Kathīr |
 | *Faḍā'il al-Ṣaḥāba* | Aḥmad ibn Ḥanbal |

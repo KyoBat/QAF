@@ -104,7 +104,7 @@ Blood that exits from the uterus due to childbirth.
 | **Prayer** | "She neither prays nor fasts" |
 | **Fasting** | Same hadith |
 | **Circumambulating Ka'bah** | "Do what the pilgrim does except Tawaf" |
-| **Staying in mosque** | "I do not permit the mosque for menstruating woman" |
+| **Staying in mosque** | "I do not permit the mosque for menstruating woman" (Abu Dawud 232, authenticity disputed: weak according to al-Albani) |
 | **Sexual intercourse** | "Keep away from women during menstruation" |
 | **Touching Mushaf** | Majority opinion |
 

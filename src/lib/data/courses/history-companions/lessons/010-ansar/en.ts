@@ -211,13 +211,12 @@ Sa'd ibn 'Ubāda was their candidate for the caliphate.
 
 ### Abū Bakr's Response
 
-Abū Bakr arrived with 'Umar and said:
+The Anṣār proposed: "One leader from us, one leader from you."
 
-> "The Arabs will only accept a Qurayshite. But we will not forget you—one leader from you, one from us."
+Abū Bakr arrived with 'Umar and Abū 'Ubayda, and replied:
 
-'Umar intervened:
-
-> "No! One leader only!"
+> **"لاَ، وَلَكِنَّا الأُمَرَاءُ وَأَنْتُمُ الْوُزَرَاءُ"**
+> "No: we will be the leaders, and you the ministers." [al-Bukhārī 3668]
 
 Finally, Abū Bakr was elected.
 

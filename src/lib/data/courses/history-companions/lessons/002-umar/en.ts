@@ -226,7 +226,7 @@ On several occasions, Allah revealed verses **in agreement** with 'Umar's opinio
 
 | Subject | What 'Umar Said | What Allah Revealed |
 |---------|-----------------|---------------------|
-| The Veil | "Cover your wives, O Prophet" | Verse of Ḥijāb [Aḥzāb: 59] |
+| The Veil | "Cover your wives, O Prophet" | Verse of Ḥijāb [Aḥzāb: 53] |
 | Maqām Ibrāhīm | "What if we prayed behind the Maqām?" | [Baqara: 125] |
 | Prisoners of Badr | "They should be executed" | Quranic confirmation |
 

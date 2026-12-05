@@ -124,7 +124,7 @@ Pour que le masbuq soit considéré comme ayant rattrapé la rak'a en rattrapant
 
 #### 1. Attendre le salam de l'imam
 - Le masbuq ne se lève pas avant que l'imam ait fait au moins le premier salam
-- **Preuve :** Sa parole ﷺ : **« Ne me devancez pas dans l'inclinaison, la prosternation et le lever »** — Muslim (414)
+- **Preuve :** Sa parole ﷺ : **« Ne me devancez pas dans l'inclinaison, ni dans la prosternation, ni dans le lever, ni dans la sortie »** — Muslim (426)
 
 #### 2. Se lever pour compléter
 - Il se lève en faisant le takbir après le salam de l'imam

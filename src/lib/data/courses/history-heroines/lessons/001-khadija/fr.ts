@@ -40,9 +40,9 @@ Khadīja était issue de la **noblesse mecquoise** :
 - **Clan** : Banū Asad de Quraysh
 - **Lignée** : Descendante de Quṣayy, comme le Prophète ﷺ
 
-> **« خَدِيجَةُ بِنْتُ خُوَيْلِدٍ خَيْرُ نِسَاءِ زَمَانِهَا، وَمَرْيَمُ بِنْتُ عِمْرَانَ خَيْرُ نِسَاءِ زَمَانِهَا »**
+> **« خَيْرُ نِسَائِهَا مَرْيَمُ ابْنَةُ عِمْرَانَ، وَخَيْرُ نِسَائِهَا خَدِيجَةُ »**
 > 
-> « Khadīja bint Khuwaylid est la meilleure des femmes de son époque, et Maryam bint 'Imrān est la meilleure des femmes de son époque. »
+> « La meilleure des femmes de son temps fut Maryam fille de 'Imrān, et la meilleure des femmes de son temps est Khadīja. »
 > — **[Al-Bukhārī 3432]**
 
 ### 2️⃣ Une Femme d'Affaires Remarquable
@@ -138,9 +138,9 @@ Cette réponse de Khadīja est un **chef-d'œuvre de psychologie** et de foi :
 
 Khadīja emmena le Prophète ﷺ chez son cousin **Waraqa**, un savant chrétien qui confirma la prophétie.
 
-> **« هَذَا النَّامُوسُ الَّذِي أُنْزِلَ عَلَى مُوسَى، يَا لَيْتَنِي فِيهَا جَذَعًا حِينَ يُخْرِجُكَ قَوْمُكَ »**
+> **« هَذَا النَّامُوسُ الَّذِي نَزَّلَ اللَّهُ عَلَى مُوسَى، يَا لَيْتَنِي فِيهَا جَذَعًا، لَيْتَنِي أَكُونُ حَيًّا إِذْ يُخْرِجُكَ قَوْمُكَ »**
 > 
-> « C'est le Nāmūs (l'Ange) qui est venu à Mūsā. Ah, si seulement je pouvais être jeune quand ton peuple te chassera ! »
+> « C'est le Nāmūs (l'Ange) qu'Allah a fait descendre sur Mūsā. Ah, si j'étais jeune ! Si seulement je pouvais être en vie quand ton peuple te chassera ! »
 > — **[Al-Bukhārī 3]**
 
 ### 3️⃣ La Première à Croire
@@ -177,7 +177,7 @@ Khadīja mit **toute sa fortune** au service de l'Islam :
 
 Un **honneur unique** dans toute l'histoire de l'humanité :
 
-> **« إِنَّ اللَّهَ يُقْرِئُهَا السَّلَامَ وَأَنَا أُقْرِئُهَا السَّلَامَ »**
+> **« فَاقْرَأْ عَلَيْهَا السَّلاَمَ مِنْ رَبِّهَا وَمِنِّي، وَبَشِّرْهَا بِبَيْتٍ فِي الْجَنَّةِ مِنْ قَصَبٍ، لاَ صَخَبَ فِيهِ وَلاَ نَصَبَ »**
 > 
 > Jibrīl dit au Prophète ﷺ : « Voici Khadīja qui vient avec un plat. Quand elle arrivera, transmets-lui le salām de son Seigneur et de moi-même, et annonce-lui une maison au Paradis faite de perles (qaṣab), où il n'y aura ni bruit ni fatigue. »
 > — **[Al-Bukhārī 3820, Muslim 2432]**
@@ -205,7 +205,7 @@ Khadīja mourut **trois ans avant l'Hégire**, quelques jours après la mort d'A
 
 > **« آمَنَتْ بِي حِينَ كَفَرَ بِي النَّاسُ، وَصَدَّقَتْنِي حِينَ كَذَّبَنِي النَّاسُ، وَوَاسَتْنِي بِمَالِهَا حِينَ حَرَمَنِي النَّاسُ »**
 > 
-> « Elle m'a cru quand les gens m'ont traité de menteur. Elle m'a soutenu de ses biens quand les gens m'ont privé. Et Allah m'a accordé des enfants d'elle alors qu'Il m'en a privé des autres femmes. »
+> « Elle a cru en moi quand les gens m'ont renié, elle m'a cru quand les gens m'ont traité de menteur, et elle m'a soutenu de ses biens quand les gens m'ont privé. »
 > — **[Aḥmad 24864]**
 
 ---
@@ -232,7 +232,7 @@ Même après son mariage avec d'autres épouses, le Prophète ﷺ **n'oublia jam
 > **« كَانَ إِذَا ذَبَحَ الشَّاةَ يَقُولُ : أَرْسِلُوا بِهَا إِلَى أَصْدِقَاءِ خَدِيجَةَ »**
 > 
 > 'Āisha rapporte : « Quand le Prophète ﷺ égorgeait un mouton, il disait : "Envoyez ceci aux amies de Khadīja." »
-> — **[Al-Bukhārī 3816]**
+> — **[Muslim 2435 ; même sens chez al-Bukhārī 3816]**
 
 ### 3️⃣ Défense de Son Honneur
 

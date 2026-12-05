@@ -135,7 +135,7 @@ Paper money (banknotes) and coins follow gold and silver rules as they substitut
 
 | School | Is debt deducted from Nisab? |
 |--------|------------------------------|
-| 🟡 **Maliki** | Debt is **not deducted** for hidden wealth (money) |
+| 🟡 **Maliki** | Debt **is deducted** from money (unless other non-essential assets cover it) |
 | 🟢 Hanafi | Debt is deducted |
 | 🔵 Shafi'i | Debt is not deducted |
 | 🟣 Hanbali | Debt is deducted |
@@ -173,7 +173,7 @@ Paper money (banknotes) and coins follow gold and silver rules as they substitut
 | **Worn jewelry** | No Zakat |
 | **Stored jewelry** | Zakat obligatory |
 | **Currency** | Same rule as gold/silver |
-| **Debts** | Not deducted (hidden wealth) |
+| **Debts** | Deducted from money (unless other assets cover the debt) |
 
 ---
 

@@ -138,11 +138,13 @@ export const content = `# Common Mistakes in Prayer — Correction and Perfectio
 
 *The Prophet ﷺ said:*
 
-**"Whoever catches the rukū' has caught the rak'a."**
+**« إِذَا جِئْتُمْ إِلَى الصَّلَاةِ وَنَحْنُ سُجُودٌ فَاسْجُدُوا وَلَا تَعُدُّوهَا شَيْئًا، وَمَنْ أَدْرَكَ الرَّكْعَةَ فَقَدْ أَدْرَكَ الصَّلَاةَ »**
+
+*"If you come to the prayer while we are in prostration, prostrate and do not count it; and whoever catches the rak'a (the rukū') has caught the prayer."*
 
 </div>
 
-**Source:** Abū Dāwūd (893), an-Nasā'ī — *Classified as ḍaʿīf by al-Albānī, but accepted by other scholars based on the practice of the Salaf and supporting chains.*
+**Source:** Abū Dāwūd (893) — *hasan according to al-Albānī, weak according to al-Arna'ūṭ.* The rule "catching the rukū' means catching the rak'a" is that of the four schools.
 
 | Situation | Rak'a Counted? |
 |-----------|----------------|
@@ -233,7 +235,7 @@ export const content = `# Common Mistakes in Prayer — Correction and Perfectio
 
 *The Prophet ﷺ said:*
 
-**"That is a snatching that Shayṭān steals from the servant's prayer."**
+**"It is a snatching that Shayṭān steals from the servant's prayer."**
 
 </div>
 

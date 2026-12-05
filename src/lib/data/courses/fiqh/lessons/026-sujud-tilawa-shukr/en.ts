@@ -36,10 +36,10 @@ The **prostration of recitation** is a prostration performed when reading or hea
 
 | School | Number | Detail |
 |--------|--------|--------|
-| 🟡 **Maliki** | **11 positions** | Exclude Al-Hajj (2nd), Sad, An-Najm, Al-Inshiqaq |
+| 🟡 **Maliki** | **11 positions** | Include Sad; exclude Al-Hajj (2nd), An-Najm, Al-Inshiqaq, Al-'Alaq |
 | 🟢 Hanafi | **14 positions** | Include all except 2nd of Al-Hajj |
 | 🔵 Shafi'i | **14 positions** | Include Al-Hajj (2nd) |
-| 🟣 Hanbali | **15 positions** | Include the Mufassal |
+| 🟣 Hanbali | **14 positions** | Sad is a prostration of gratitude for them |
 
 ### 📋 The 11 positions according to Malikis
 
@@ -54,8 +54,8 @@ The **prostration of recitation** is a prostration performed when reading or hea
 | 7 | **Al-Furqan** (25) | 60 |
 | 8 | **An-Naml** (27) | 26 |
 | 9 | **As-Sajdah** (32) | 15 |
-| 10 | **Fussilat** (41) | 38 |
-| 11 | **Al-'Alaq** (96) | 19 |
+| 10 | **Sad** (38) | 24 |
+| 11 | **Fussilat** (41) | 37 (end of the verse) |
 
 ---
 

@@ -5,7 +5,7 @@
 
 export const content = `# 📜 صَلَاةُ الْجَنَازَةِ — La Prière Funéraire
 
-> *« Priez sur vos morts »* — La prière funéraire est une invocation pour le défunt et une obligation collective pour la communauté.
+> *« Priez sur votre compagnon » (al-Bukhārī 2289)* — La prière funéraire est une invocation pour le défunt et une obligation collective pour la communauté.
 
 ---
 
@@ -34,7 +34,7 @@ export const content = `# 📜 صَلَاةُ الْجَنَازَةِ — La Pr
 |--------|--------|--------|
 | **Sahih Al-Bukhari** | 1245, 1315, 1325 | ✅ Sahih |
 | **Sahih Muslim** | 963 | ✅ Sahih |
-| **Sunan Ibn Majah** | 1458 | ✔️ Hasan |
+| **Sunan Ibn Majah** | 1458 | ✅ Sahih (al-Albānī) |
 
 ---
 

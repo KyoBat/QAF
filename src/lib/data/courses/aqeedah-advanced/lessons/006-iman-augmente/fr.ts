@@ -266,7 +266,7 @@ const content = `
 
 ---
 
-## � Récit des Salaf : Handhala, Abu Bakr et la fluctuation de la foi
+## 📌 Récit des Salaf : Handhala, Abu Bakr et la fluctuation de la foi
 
 <div class="story-box">
 
@@ -330,7 +330,7 @@ Ibn al-Qayyim a dit : **« Le péché engendre une obscurité dans le cœur et u
 
 ---
 
-## �📚 Sources
+## 📚 Sources
 
 | Ouvrage | Auteur |
 |---------|--------|

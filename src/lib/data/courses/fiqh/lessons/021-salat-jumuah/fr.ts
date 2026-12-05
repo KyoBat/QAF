@@ -21,7 +21,7 @@ export const content = `# 📜 صَلَاةُ الْجُمُعَةِ — La Pri�
 
 > عَنْ **أَبِي هُرَيْرَةَ وَابْنِ عُمَرَ** رَضِيَ اللهُ عَنْهُمَا أَنَّهُمَا سَمِعَا رَسُولَ اللهِ ﷺ يَقُولُ عَلَى أَعْوَادِ مِنْبَرِهِ:
 > **« لَيَنْتَهِيَنَّ أَقْوَامٌ عَنْ وَدْعِهِمُ الْجُمُعَاتِ، أَوْ لَيَخْتِمَنَّ اللهُ عَلَى قُلُوبِهِمْ، ثُمَّ لَيَكُونُنَّ مِنَ الْغَافِلِينَ »**
-> *« Des gens cesseront de délaisser les prières du vendredi, ou Allah scellera leurs cœurs et ils seront parmi les insouciants. »*
+> *« Que des gens cessent de délaisser les prières du vendredi, ou bien Allah scellera leurs cœurs et ils seront parmi les insouciants. »*
 > — Sahih Muslim (865)
 
 > عَنْ **أَبِي هُرَيْرَةَ** رَضِيَ اللهُ عَنْهُ أَنَّ رَسُولَ اللهِ ﷺ قَالَ:
@@ -30,7 +30,7 @@ export const content = `# 📜 صَلَاةُ الْجُمُعَةِ — La Pri�
 > — Sahih Muslim (854)
 
 > عَنْ **أَبِي هُرَيْرَةَ** رَضِيَ اللهُ عَنْهُ أَنَّ رَسُولَ اللهِ ﷺ قَالَ:
-> **« إِنَّ فِي الْجُمُعَةِ لَسَاعَةً لَا يُوَافِقُهَا عَبْدٌ مُسْلِمٌ وَهُوَ قَائِمٌ يُصَلِّي يَسْأَلُ اللَّهَ شَيْئًا إِلَّا أَعْطَاهُ إِيَّاهُ »**
+> **« فِيهِ سَاعَةٌ لَا يُوَافِقُهَا عَبْدٌ مُسْلِمٌ، وَهُوَ قَائِمٌ يُصَلِّي، يَسْأَلُ اللَّهَ تَعَالَى شَيْئًا إِلَّا أَعْطَاهُ إِيَّاهُ »**
 > *« Il y a le vendredi une heure où tout serviteur musulman qui prie et demande quelque chose à Allah, Il la lui accorde. »*
 > — Sahih Al-Bukhari (935)
 
@@ -40,7 +40,7 @@ export const content = `# 📜 صَلَاةُ الْجُمُعَةِ — La Pri�
 |--------|--------|--------|
 | **Sahih Al-Bukhari** | 858, 880, 881, 935 | ✅ Sahih |
 | **Sahih Muslim** | 854, 865, 878, 879 | ✅ Sahih |
-| **Sunan Abu Dawud** | 1067 | ✔️ Hasan |
+| **Sunan Abu Dawud** | 1067 | ✅ Sahih (al-Albānī) |
 
 ---
 
@@ -148,7 +148,7 @@ La prière du vendredi est une **obligation individuelle (فرض عين)** pour 
 | **Se parfumer** | « Et qu'il se parfume s'il en trouve » — Al-Bukhari (880) |
 | **Porter ses meilleurs habits** | De préférence blancs |
 | **Arriver tôt** | « Celui qui vient à la première heure, c'est comme s'il offrait un chameau » — Al-Bukhari (881) |
-| **Réciter Sourate Al-Kahf** | « Celui qui lit Al-Kahf le vendredi, une lumière l'éclairera » |
+| **Réciter Sourate Al-Kahf** | « Celui qui lit Al-Kahf le vendredi, une lumière l'éclairera » (al-Hākim, al-Bayhaqī ; authentifié par al-Albānī) |
 
 ---
 

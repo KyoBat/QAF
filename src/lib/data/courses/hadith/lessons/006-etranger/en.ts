@@ -103,7 +103,7 @@ The stranger may stay for a while, but the traveler only passes through.
 
 ## 📚 Detailed Explanation (الشرح المفصل)
 
-### �� The Prophet's Gesture ﷺ
+### 📌 The Prophet's Gesture ﷺ
 
 The Prophet ﷺ took Ibn 'Umar by the shoulder (أَخَذَ بِمَنْكِبِي). This gesture indicates:
 
@@ -114,7 +114,7 @@ The Prophet ﷺ took Ibn 'Umar by the shoulder (أَخَذَ بِمَنْكِب�
 | **Attention** | "Listen carefully to what I am about to say" |
 | **Transmission** | Like a father to his son |
 
-### �� The Two Images
+### 📌 The Two Images
 
 | Image | Characteristics | Application |
 |-------|-----------------|-------------|

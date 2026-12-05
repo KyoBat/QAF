@@ -164,7 +164,7 @@ Le Prophète ﷺ lui dit à Uḥud :
 > **« ارْمِ سَعْدُ، فِدَاكَ أَبِي وَأُمِّي »**
 > "Tire, Sa'd ! Que mon père et ma mère soient sacrifiés pour toi !"
 
-C'est le **seul Compagnon** pour qui le Prophète ﷺ réunit ses parents dans cette expression d'honneur.
+'Alī dit ne l'avoir entendu réunir ses parents ainsi que pour Sa'd [al-Bukhārī 4059] ; az-Zubayr reçut lui aussi cet honneur [al-Bukhārī 3720].
 
 ### Le Conquérant de la Perse
 

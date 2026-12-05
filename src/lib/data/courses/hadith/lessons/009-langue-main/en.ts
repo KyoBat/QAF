@@ -227,7 +227,7 @@ The hadith adds: *"The emigrant is the one who abandons what Allah has forbidden
 
 ---
 
-## �� Contemporary Applications
+## 📌 Contemporary Applications
 
 ### 📱 The Tongue on Social Media
 

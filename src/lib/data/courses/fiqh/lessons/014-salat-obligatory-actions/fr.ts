@@ -79,13 +79,13 @@ Louange à Allah qui a parachevé pour nous la religion. Que la paix et les bén
 
 | N° | Obligation | Preuve authentique | Notes pratiques |
 |----|------------|-------------------|-----------------|
-| 1 | **Tous les takbirs autres que le takbir d'ouverture** | Hadith de Wa'il ibn Hujr : « Le Prophète ﷺ, quand il se levait pour la prière, disait : Allahu Akbar... » — Abu Dawud (734) | Inclut les transitions entre les piliers |
+| 1 | **Tous les takbirs autres que le takbir d'ouverture** | Hadith d'Abū Hurayra : « Quand il se levait pour la prière, il faisait le takbīr en se levant, puis en s'inclinant… » — Al-Bukhari (789) | Inclut les transitions entre les piliers |
 | 2 | **Dire : Sami'a Allahu liman hamidah** pour l'imam et celui qui prie seul | Hadith d'Abu Hurayra sur la description de la prière — Al-Bukhari (789) | Le suiveur dit : Rabbana wa laka al-hamd |
 | 3 | **Dire : Rabbana wa laka al-hamd** pour tous | Unanimement reconnu — Al-Bukhari (795) | On peut ajouter les formules rapportées |
 | 4 | **Le tasbih de l'inclinaison** (une fois) | « Quant à l'inclinaison, glorifiez-y le Seigneur » — Muslim (479) | Au minimum : Subhana rabbi al-'azim |
 | 5 | **Le tasbih de la prosternation** (une fois) | « Quant à la prosternation, efforcez-vous dans l'invocation » — Muslim (479) et le sens du tasbih est établi dans plusieurs hadiths | Au minimum : Subhana rabbi al-a'la |
 | 6 | **Dire : Rabbi ghfir li** entre les deux prosternations | Hadith de Hudhayfa : « Et il disait entre les deux prosternations : Rabbi ghfir li, Rabbi ghfir li » — Abu Dawud (874) | On peut ajouter les formules rapportées comme : warhamni |
-| 7 | **Le premier tashahhud** | Hadith d'Ibn Mas'ud : « Nous disions avant que le tashahhud ne nous soit imposé... » — Muslim (402) | Son omission par oubli est compensée par la prosternation de l'oubli |
+| 7 | **Le premier tashahhud** | Hadith d'Ibn Mas'ud : « Nous disions avant que le tashahhud ne nous soit imposé... » — An-Nasa'i (1277) ; le texte du tashahhud : Muslim (402) | Son omission par oubli est compensée par la prosternation de l'oubli |
 | 8 | **L'assise pour le premier tashahhud** | C'est une conséquence du tashahhud lui-même, il en prend donc le statut | S'asseoir avec une légère sérénité |
 
 > **Remarque :** Certaines écoles diffèrent dans le nombre et les détails, mais cette liste est choisie pour ce qui convient aux jeunes tout en respectant les preuves.

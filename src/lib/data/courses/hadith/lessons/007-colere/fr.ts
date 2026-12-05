@@ -277,7 +277,7 @@ Deux hommes s'insultaient devant le Prophète ﷺ ; l'un d'eux avait le visage r
 
 ## 💊 Remèdes Prophétiques contre la Colère
 
-### �� Remèdes Pratiques
+### 📌 Remèdes Pratiques
 
 | # | Remède | Source |
 |---|--------|--------|

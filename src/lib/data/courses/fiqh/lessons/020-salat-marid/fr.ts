@@ -31,27 +31,26 @@ export const content = `# 📜 صَلَاةُ الْمَرِيضِ — La Prièr
 > عَنْ **عَائِشَةَ** رَضِيَ اللهُ عَنْهَا قَالَتْ:
 > **« رَأَيْتُ النَّبِيَّ ﷺ يُصَلِّي مُتَرَبِّعًا »**
 > *« J'ai vu le Prophète ﷺ prier en tailleur. »*
-> — Sunan An-Nasa'i (authentifié)
+> — Sunan An-Nasa'i (1661) — authentifié par al-Albānī ; an-Nasā'ī lui-même doutait de cette version
 
 ### 📚 Référencement (التخريج)
 
 | Source | Numéro | Statut |
 |--------|--------|--------|
 | **Sahih Al-Bukhari** | 1117 | ✅ Sahih |
-| **Sunan An-Nasa'i** | — | ✅ Sahih |
+| **Sunan An-Nasa'i** | 1661 | ⚠️ Disputé (sahih selon al-Albānī, faible selon d'autres) |
 
 ---
 
 ## 🎓 Paroles des Savants (أقوال العلماء)
 
-> **Imam Malik** رحمه الله a dit dans *Al-Mudawwana* :
-> *« Le malade prie selon sa capacité et sa prière est valide. La maladie n'exempte jamais de la prière tant que l'esprit est présent. »*
+> *Résumés de leurs positions (et non citations textuelles) :*
 
-> **Ibn Qudama** رحمه الله a écrit dans *Al-Mughni* :
-> *« Celui qui ne peut pas se prosterner fait signe avec sa tête, et sa prosternation doit être plus basse que son inclinaison. »*
+> **Imam Malik** رحمه الله (*Al-Mudawwana*) : le malade prie selon sa capacité — debout, assis ou couché — et sa prière est valide.
 
-> **An-Nawawi** رحمه الله a mentionné dans *Al-Majmu'* :
-> *« La prière ne tombe jamais. Même celui qui ne peut bouger que ses yeux ou son cœur doit prier. »*
+> **Ibn Qudama** رحمه الله (*Al-Mughni*) : la prière ne tombe pas à cause de la maladie tant que la raison est présente ; celui qui ne peut se prosterner fait signe de la tête, plus bas pour la prosternation que pour l'inclinaison.
+
+> **An-Nawawi** رحمه الله (*Al-Majmu'*) : selon l'école shafiite, même celui qui ne peut bouger que les yeux prie par signes et par le cœur.
 
 ---
 
@@ -384,7 +383,7 @@ Les Malikites considèrent que :
 4. **L'adaptation est une sunna :** Le Prophète ﷺ lui-même a prié assis quand il était malade
 5. **Ne jamais désespérer :** La prière ne tombe jamais — c'est un lien permanent avec Allah
 
-> 🤲 *« Allah aime qu'on use des facilités qu'Il a accordées, comme Il déteste qu'on Lui désobéisse. »*
+> 🤲 *« Allah aime qu'on use des facilités qu'Il a accordées, comme Il déteste qu'on Lui désobéisse. »* (Aḥmad, Ibn Ḥibbān ; authentifié par al-Albānī)
 
 ---
 

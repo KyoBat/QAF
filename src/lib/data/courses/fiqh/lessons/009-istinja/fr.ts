@@ -26,9 +26,9 @@ Ce verset fut révélé concernant les gens de Quba qui utilisaient l'eau pour s
 
 #### Hadith 1 : L'exhaustivité de l'enseignement prophétique
 
-> عَنْ **سَلْمَانَ الفَارِسِيِّ** رَضِيَ اللهُ عَنْهُ قَالَ:
-> **« قَدْ عَلَّمَنَا رَسُولُ اللهِ ﷺ كُلَّ شَيْءٍ حَتَّى الخِرَاءَةَ »**
-> *« Le Messager d'Allah ﷺ nous a tout enseigné, même comment faire nos besoins. »*
+> عَنْ **سَلْمَانَ الفَارِسِيِّ** رَضِيَ اللهُ عَنْهُ:
+> **« قِيلَ لَهُ: قَدْ عَلَّمَكُمْ نَبِيُّكُمْ ﷺ كُلَّ شَيْءٍ حَتَّى الْخِرَاءَةَ، قَالَ: فَقَالَ: أَجَلْ »**
+> *« On lui dit : « Votre Prophète ﷺ vous a tout enseigné, même la manière de faire vos besoins ! » Il répondit : « Oui. » »*
 > — Sahih Muslim (262)
 
 #### Hadith 2 : L'invocation d'entrée aux toilettes
@@ -48,7 +48,7 @@ Ce verset fut révélé concernant les gens de Quba qui utilisaient l'eau pour s
 #### Hadith 4 : Les deux maudits
 
 > عَنْ **أَبِي هُرَيْرَةَ** رَضِيَ اللهُ عَنْهُ أَنَّ رَسُولَ اللهِ ﷺ قَالَ:
-> **« اتَّقُوا اللَّاعِنَيْنِ »** قَالُوا: وَمَا اللَّاعِنَانِ يَا رَسُولَ اللهِ؟ قَالَ: **« الَّذِي يَتَخَلَّى فِي طَرِيقِ النَّاسِ أَوْ فِي ظِلِّهِمْ »**
+> **« اتَّقُوا اللَّعَّانَيْنِ »** قَالُوا: وَمَا اللَّعَّانَانِ يَا رَسُولَ اللهِ؟ قَالَ: **« الَّذِي يَتَخَلَّى فِي طَرِيقِ النَّاسِ أَوْ فِي ظِلِّهِمْ »**
 > *« Prenez garde aux deux maudits. » Ils dirent : « Quels sont les deux maudits, ô Messager d'Allah ? » Il dit : « Celui qui fait ses besoins sur le chemin des gens ou dans leur ombre. »*
 > — Sahih Muslim (269)
 
@@ -64,7 +64,7 @@ Ce verset fut révélé concernant les gens de Quba qui utilisaient l'eau pour s
 > عَنِ **ابْنِ عَبَّاسٍ** رَضِيَ اللهُ عَنْهُمَا قَالَ: قَالَ رَسُولُ اللهِ ﷺ:
 > **« اسْتَنْزِهُوا مِنَ البَوْلِ، فَإِنَّ عَامَّةَ عَذَابِ القَبْرِ مِنْهُ »**
 > *« Préservez-vous de l'urine, car la plupart du châtiment de la tombe en provient. »*
-> — Sunan Ad-Daraqutni (authentifié par Al-Albani)
+> — Sunan Ad-Daraqutni (la version d'Abū Hurayra est authentifiée par al-Albānī)
 
 ---
 
@@ -76,7 +76,7 @@ Ce verset fut révélé concernant les gens de Quba qui utilisaient l'eau pour s
 | **Sahih Muslim** | 262, 264, 269, 375 | ✅ Sahih |
 | **Sunan Abu Dawud** | 4, 7, 30 | ✅ Sahih |
 | **Sunan At-Tirmidhi** | 5, 7 | ✅ Sahih |
-| **Sunan Ad-Daraqutni** | 1/128 | ✔️ Hasan |
+| **Sunan Ad-Daraqutni** | 1/128 | ✔️ Sahih selon al-Albānī (version d'Abū Hurayra) |
 
 ---
 
@@ -116,7 +116,7 @@ Ce verset fut révélé concernant les gens de Quba qui utilisaient l'eau pour s
 
 ### 💡 Point de Balaghah
 
-> 💡 **Point de Balaghah** : Dans le hadith « اتَّقُوا اللَّاعِنَيْنِ » (Prenez garde aux deux maudits), l'expression « اللَّاعِنَيْنِ » désigne les deux actes qui attirent la malédiction des gens. C'est une métonymie (مجاز مرسل) où la cause (l'acte) est désignée par son effet (la malédiction). Cette tournure rhétorique amplifie la gravité de ces comportements.
+> 💡 **Point de Balaghah** : Dans le hadith « اتَّقُوا اللَّعَّانَيْنِ » (Prenez garde aux deux choses qui attirent la malédiction), l'expression « اللَّعَّانَيْنِ » désigne les deux actes qui attirent la malédiction des gens. C'est une métonymie (مجاز مرسل) où la cause (l'acte) est désignée par son effet (la malédiction). Cette tournure rhétorique amplifie la gravité de ces comportements.
 
 ---
 
@@ -154,7 +154,7 @@ Ce verset fut révélé concernant les gens de Quba qui utilisaient l'eau pour s
 
 1. **Sortir avec le pied droit** : Inverse de l'entrée
 2. **Dire l'invocation** : « غُفْرَانَكَ » (Je demande Ton pardon)
-3. **On peut ajouter** : « الحَمْدُ للهِ الَّذِي أَذْهَبَ عَنِّي الأَذَى وَعَافَانِي » (Louange à Allah qui a éloigné de moi le mal et m'a accordé le bien-être)
+3. ⚠️ L'invocation « الحَمْدُ للهِ الَّذِي أَذْهَبَ عَنِّي الأَذَى وَعَافَانِي » est rapportée par un hadith **faible** (Ibn Mājah 301) : la sunna établie est « غُفْرَانَكَ » (Abū Dāwūd 30, at-Tirmidhī 7)
 
 ### 🔷 Conditions de Validité de l'Istijmar
 
@@ -196,7 +196,7 @@ Ce verset fut révélé concernant les gens de Quba qui utilisaient l'eau pour s
 | **Statut de l'Istinja** | Obligatoire avant la prière | Obligatoire avant la prière | Obligatoire après chaque besoin | Obligatoire avant la prière |
 | **Istijmar seul** | ✅ Suffisant si conditions remplies | ✅ Suffisant | ✅ Suffisant avec 3 pierres | ✅ Suffisant avec nombre impair |
 | **Face à la Qibla (bâtiment)** | ✅ Permis (makruh pour certains) | ✅ Permis | ⚠️ Makruh | ✅ Permis |
-| **Nombre de pierres** | 3 minimum | Pas de minimum strict | 3 minimum obligatoire | 3 minimum (nombre impair préféré) |
+| **Nombre de pierres** | Pas de nombre fixe : c'est la propreté qui compte (impair recommandé) | Pas de minimum strict | 3 minimum obligatoire | 3 minimum (nombre impair préféré) |
 | **L'Istibra'** | Recommandé | Obligatoire pour les hommes | Recommandé | Recommandé fortement |
 
 ### Détails par École

@@ -119,10 +119,10 @@ Le Prophète ﷺ dit à leur sujet :
 
 Le Prophète ﷺ dit :
 
-> **« مَنْ يَشْتَرِي بِئْرَ رُومَةَ فَيَجْعَلَهَا لِلْمُسْلِمِينَ، وَلَهُ الْجَنَّةُ »**
-> "Qui achètera le puits de Rūma pour les musulmans ? Le Paradis sera pour lui."
+> **« مَنْ يَشْتَرِي بِئْرَ رُومَةَ فَيَجْعَلُ فِيهَا دَلْوَهُ مَعَ دِلاَءِ الْمُسْلِمِينَ بِخَيْرٍ لَهُ مِنْهَا فِي الْجَنَّةِ »**
+> "Qui achètera le puits de Rūma, pour y puiser avec son seau parmi les seaux des musulmans, en échange de mieux que lui au Paradis ?" [an-Nasā'ī 3608]
 
-'Uthmān l'acheta pour **35 000 dirhams** et en fit un bien public.
+'Uthmān l'acheta **de ses propres biens** et en fit un bien public.
 
 ---
 

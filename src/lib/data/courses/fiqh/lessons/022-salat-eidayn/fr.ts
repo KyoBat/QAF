@@ -34,7 +34,7 @@ export const content = `# 📜 صَلَاةُ الْعِيدَيْنِ — La Pr
 |--------|--------|--------|
 | **Sahih Al-Bukhari** | 953, 974, 986 | ✅ Sahih |
 | **Sahih Muslim** | 890 | ✅ Sahih |
-| **Sunan Abu Dawud** | 1134 | ✔️ Hasan |
+| **Sunan Abu Dawud** | 1134 | ✅ Sahih (al-Albānī) |
 
 ---
 

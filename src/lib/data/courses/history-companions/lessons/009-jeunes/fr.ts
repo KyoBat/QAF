@@ -8,7 +8,7 @@ export const content = `# 📚 LES JEUNES COMPAGNONS — Ibn 'Abbās et Ibn 'Uma
 > **« اللهم فقهه في الدين وعلمه التأويل »**
 > *"Ô Allah, donne-lui la compréhension de la religion et enseigne-lui l'interprétation."*
 >
-> — **Le Prophète ﷺ pour Ibn 'Abbās** [al-Bukhārī]
+> — **Le Prophète ﷺ pour Ibn 'Abbās** [al-Bukhārī 143 pour « اللهم فقهه في الدين » ; l'ajout « وعلمه التأويل » est chez Aḥmad]
 
 ---
 
@@ -149,13 +149,9 @@ Quand Ibn al-Zubayr, jeune et impétueux, lui demanda conseil, Ibn 'Abbās dit :
 
 ### Trop Jeune pour Badr
 
-À 14 ans, Ibn 'Umar voulut combattre à Badr. Le Prophète ﷺ le renvoya :
+Trop jeune pour Badr, Ibn 'Umar se présenta à Uḥud, à **14 ans** : le Prophète ﷺ ne l'autorisa pas à combattre.
 
-> « Tu es trop jeune. »
-
-À Uhud (15 ans), même refus.
-
-C'est à **Khandaq** (17 ans) qu'il fut enfin accepté.
+C'est au **Khandaq**, à **15 ans**, qu'il fut enfin accepté [al-Bukhārī 2664, 4097].
 
 ### L'Ombre du Père
 

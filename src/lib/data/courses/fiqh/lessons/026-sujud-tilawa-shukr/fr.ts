@@ -38,10 +38,10 @@ La **prosternation de récitation** est une prosternation effectuée lors de la 
 
 | École | Nombre | Détail |
 |-------|--------|--------|
-| 🟡 **Maliki** | **11 positions** | Excluent Al-Hajj (2ème), Sad, An-Najm, Al-Inshiqaq |
+| 🟡 **Maliki** | **11 positions** | Incluent Sad ; excluent Al-Hajj (2ème), An-Najm, Al-Inshiqaq, Al-'Alaq |
 | 🟢 Hanafi | **14 positions** | Incluent toutes sauf la 2ème d'Al-Hajj |
 | 🔵 Shafi'i | **14 positions** | Incluent Al-Hajj (2ème) |
-| 🟣 Hanbali | **15 positions** | Incluent les Mufassal |
+| 🟣 Hanbali | **14 positions** | Sad y est une prosternation de gratitude |
 
 ### 📋 Les 11 positions selon les Malikites
 
@@ -56,15 +56,15 @@ La **prosternation de récitation** est une prosternation effectuée lors de la 
 | 7 | **Al-Furqan** (25) | 60 | وَإِذَا قِيلَ لَهُمُ اسْجُدُوا |
 | 8 | **An-Naml** (27) | 26 | اللَّهُ لَا إِلَٰهَ إِلَّا هُوَ |
 | 9 | **As-Sajdah** (32) | 15 | إِنَّمَا يُؤْمِنُ بِآيَاتِنَا |
-| 10 | **Fussilat** (41) | 38 | فَإِنِ اسْتَكْبَرُوا |
-| 11 | **Al-'Alaq** (96) | 19 | كَلَّا لَا تُطِعْهُ وَاسْجُدْ |
+| 10 | **Sad** (38) | 24 | وَظَنَّ دَاوُودُ أَنَّمَا فَتَنَّاهُ |
+| 11 | **Fussilat** (41) | 37 (fin du verset) | وَمِنْ آيَاتِهِ اللَّيْلُ وَالنَّهَارُ |
 
 ### 📌 Les positions exclues par les Malikites
 
 | Sourate | Verset | Raison |
 |---------|--------|--------|
 | **Al-Hajj** (22) | 77 (2ème) | C'est un ordre aux croyants, pas une prosternation |
-| **Sad** (38) | 24 | C'est une prosternation de gratitude, pas de récitation |
+| **Al-'Alaq** (96) | 19 | Dans le Mufassal |
 | **An-Najm** (53) | 62 | Dans le Mufassal, considéré abrogé |
 | **Al-Inshiqaq** (84) | 21 | Dans le Mufassal, considéré abrogé |
 
@@ -93,11 +93,11 @@ La **prosternation de récitation** est une prosternation effectuée lors de la 
 
 ### 📌 Invocation du Sujud
 
-> **سَجَدَ وَجْهِيَ لِلَّذِي خَلَقَهُ وَصَوَّرَهُ، وَشَقَّ سَمْعَهُ وَبَصَرَهُ، بِحَوْلِهِ وَقُوَّتِهِ**
+> **سَجَدَ وَجْهِيَ لِلَّذِي خَلَقَهُ، وَشَقَّ سَمْعَهُ وَبَصَرَهُ، بِحَوْلِهِ وَقُوَّتِهِ** — Abu Dawud (1414), at-Tirmidhi (580)
 
-*Sajada wajhiya lilladhi khalaqahu wa sawwarahu, wa shaqqa sam'ahu wa basarahu, bi hawlihi wa quwwatih*
+*Sajada wajhiya lilladhi khalaqahu, wa shaqqa sam'ahu wa basarahu, bi hawlihi wa quwwatih*
 
-(Mon visage se prosterne devant Celui qui l'a créé et façonné, qui lui a donné l'ouïe et la vue, par Sa puissance et Sa force)
+(Mon visage se prosterne devant Celui qui l'a créé, qui lui a donné l'ouïe et la vue, par Sa puissance et Sa force)
 
 ---
 

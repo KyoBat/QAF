@@ -7,7 +7,7 @@ export const content = `# 📚 THE YOUNG COMPANIONS — Ibn 'Abbās and Ibn 'Uma
 
 > **"O Allah, give him understanding of the religion and teach him interpretation."**
 >
-> — **The Prophet ﷺ for Ibn 'Abbās** [al-Bukhārī]
+> — **The Prophet ﷺ for Ibn 'Abbās** [al-Bukhārī 143 for "O Allah, give him understanding of the religion"; the addition "and teach him interpretation" is in Aḥmad]
 
 ---
 
@@ -147,13 +147,9 @@ When Ibn al-Zubayr, young and impetuous, sought his counsel, Ibn 'Abbās said:
 
 ### Too Young for Badr
 
-At 14, Ibn 'Umar wanted to fight at Badr. The Prophet ﷺ turned him away:
+Too young for Badr, Ibn 'Umar presented himself at Uḥud, at **14**: the Prophet ﷺ did not allow him to fight.
 
-> "You are too young."
-
-At Uhud (15 years old), same refusal.
-
-It was at **Khandaq** (17 years old) that he was finally accepted.
+It was at **Khandaq**, at **15**, that he was finally accepted [al-Bukhārī 2664, 4097].
 
 ### In His Father's Shadow
 

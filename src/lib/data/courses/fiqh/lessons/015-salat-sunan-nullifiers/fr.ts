@@ -11,7 +11,7 @@ Louange à Allah qui nous a légiféré la prière de la manière la plus parfai
 
 ---
 
-## � Scène : La prière interrompue
+## 📌 Scène : La prière interrompue
 
 <div class="scene-box">
 
@@ -59,14 +59,14 @@ Louange à Allah qui nous a légiféré la prière de la manière la plus parfai
 
 ---
 
-## �🌟 Premièrement : Les Sunan de la Prière
+## 🌟 Premièrement : Les Sunan de la Prière
 
 ### 1. Sunan verbales et pratiques confirmées (Sunan Mu'akkadah)
 
 | Sunna | Preuve ou Trace | Bénéfices pratiques |
 |-------|-----------------|---------------------|
 | Lever les mains avec les quatre takbirs (l'ouverture, l'inclinaison, le relèvement, après s'être levé du premier tashahhud) | Hadith d'Ibn 'Umar : « Le Messager d'Allah ﷺ levait ses mains à hauteur de ses épaules quand il ouvrait la prière... » — Al-Bukhari (735) | Aide à la présence du cœur et montre le suivi de la Sunna |
-| Placer la main droite sur la gauche sur la poitrine | Hadith de Wa'il ibn Hujr — An-Nasa'i (889) | Symbolise l'humilité et la discipline |
+| Placer la main droite sur la gauche (sur la poitrine selon une version d'Ibn Khuzayma, à la chaîne discutée) | Hadith de Wa'il ibn Hujr — An-Nasa'i (889) : « il posa sa main droite sur le dos de sa main gauche, le poignet et l'avant-bras » | Symbolise l'humilité et la discipline |
 | L'invocation d'ouverture | « Allahumma ba'id bayni wa bayna khatayaya... » — Unanimement reconnu | Prépare le cœur à entrer dans la prière |
 | L'isti'adha (refuge) et la basmala avant la Fatiha | Parole du Très-Haut : **﴿ Lorsque tu récites le Coran, cherche refuge auprès d'Allah ﴿** (An-Nahl : 98) | Invoquer le refuge repousse les suggestions |
 | Réciter une sourate après la Fatiha dans les deux premières rak'at | Pratique mutawatir du Prophète ﷺ | Nourrit l'âme avec des versets variés |
@@ -92,7 +92,7 @@ Louange à Allah qui nous a légiféré la prière de la manière la plus parfai
 | Annulatif | Preuve | Exemples |
 |-----------|--------|----------|
 | Omettre un pilier ou une condition délibérément | Mentionné précédemment | Ne pas se prosterner, ou faire le takbir sans intention |
-| Rire aux éclats et parler pour autre chose que l'intérêt de la prière | Hadith de Zayd ibn Arqam : « Cette prière ne convient pas pour les paroles des gens » — Muslim (537) | Rire à voix haute |
+| Rire aux éclats et parler pour autre chose que l'intérêt de la prière | Hadith de Mu'āwiya ibn al-Ḥakam as-Sulamī : « Cette prière ne convient pas pour les paroles des gens » — Muslim (537) | Rire à voix haute |
 | Manger et boire délibérément | Consensus des savants | Même en petite quantité |
 | Découvrement flagrant de la 'awra | Couvrir la 'awra est une condition | Déchirure du vêtement sans se couvrir |
 | Hadath mineur ou majeur | Parole du Prophète ﷺ : « La prière n'est pas acceptée sans purification » — Muslim | Flatulence, ou annulation du wudu |
@@ -117,8 +117,8 @@ Louange à Allah qui nous a légiféré la prière de la manière la plus parfai
 |-------|-----------------|--------|
 | 🟡 **Malikite** | Le relâchement (sadl) est l'avis reconnu, le croisement (qabḍ) est permis | Pratique des Compagnons رضي الله عنهم |
 | 🟢 **Hanafite** | Sous le nombril pour les hommes, sur la poitrine pour les femmes | Hadith de Wail ibn Hujr (selon leur interprétation) |
-| 🔵 **Shafiite** | Sur la poitrine, la droite sur la gauche | Hadith de Wail ibn Hujr — An-Nasa'i |
-| 🟣 **Hanbalite** | Sur la poitrine ou sous la poitrine au-dessus du nombril | Les hadiths rapportés sur le sujet |
+| 🔵 **Shafiite** | Sous la poitrine, au-dessus du nombril, la droite sur la gauche | Hadith de Wail ibn Hujr — An-Nasa'i |
+| 🟣 **Hanbalite** | Sous le nombril (avis retenu de l'école) | Les hadiths rapportés sur le sujet |
 
 > 📌 **Note :** La divergence sur la position des mains concerne la préférence, et toutes les positions sont permises.
 

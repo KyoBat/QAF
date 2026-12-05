@@ -164,7 +164,7 @@ The Prophet ﷺ said to him at Uḥud:
 > **"ارْمِ سَعْدُ، فِدَاكَ أَبِي وَأُمِّي"**
 > "Shoot, Sa'd! May my father and mother be sacrificed for you!"
 
-He is the **only Companion** for whom the Prophet ﷺ combined his parents in this expression of honor.
+'Alī said he never heard the Prophet ﷺ combine his parents in this way except for Sa'd [al-Bukhārī 4059]; az-Zubayr also received this honor [al-Bukhārī 3720].
 
 ### The Conqueror of Persia
 

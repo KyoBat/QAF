@@ -5,7 +5,7 @@
 
 export const content = `# 📜 صَلَاةُ الْجَنَازَةِ — The Funeral Prayer
 
-> *"Pray over your dead"* — The funeral prayer is a supplication for the deceased and a collective obligation on the community.
+> *"Pray over your companion" (al-Bukhari 2289)* — The funeral prayer is a supplication for the deceased and a collective obligation on the community.
 
 ---
 

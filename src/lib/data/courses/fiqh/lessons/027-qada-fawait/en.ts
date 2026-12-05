@@ -9,7 +9,7 @@ export const content = `# 📜 Fiqh of Special Prayers
 
 All praise be to Allah who prescribed prayer at fixed times. May peace and blessings be upon our Prophet Muhammad ﷺ. A Muslim must perform prayers on time, but if one is missed, it must be made up.
 
-> The Prophet ﷺ said: **"Whoever forgets a prayer or sleeps through it, its expiation is to pray it when he remembers"** — Al-Bukhari (597)
+> The Prophet ﷺ said: **"Whoever forgets a prayer or sleeps through it, its expiation is to pray it when he remembers"** — Muslim (684); without "or sleeps" in Al-Bukhari (597)
 
 ---
 

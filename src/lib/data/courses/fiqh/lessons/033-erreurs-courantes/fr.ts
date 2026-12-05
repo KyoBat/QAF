@@ -142,13 +142,13 @@ export const content = `# Les Erreurs Courantes dans la Salat — التصحيح
 
 *Le Prophète ﷺ a dit :*
 
-**« مَنْ أَدْرَكَ الرُّكُوعَ فَقَدْ أَدْرَكَ الرَّكْعَةَ »**
+**« إِذَا جِئْتُمْ إِلَى الصَّلَاةِ وَنَحْنُ سُجُودٌ فَاسْجُدُوا وَلَا تَعُدُّوهَا شَيْئًا، وَمَنْ أَدْرَكَ الرَّكْعَةَ فَقَدْ أَدْرَكَ الصَّلَاةَ »**
 
-*« Celui qui atteint le rukū' a atteint la rak'a. »*
+*« Si vous venez à la prière alors que nous sommes en prosternation, prosternez-vous sans compter cela ; et celui qui atteint la rak'a (le rukū') a atteint la prière. »*
 
 </div>
 
-**Source :** Abū Dāwūd (893), an-Nasā'ī — *Ḍaʿīf selon al-Albānī, mais accepté par d'autres savants via les pratiques des Salaf et chaînes de soutien.*
+**Source :** Abū Dāwūd (893) — *hasan selon al-Albānī, faible selon al-Arna'ūṭ.* La règle « atteindre le rukū', c'est atteindre la rak'a » est celle des quatre écoles.
 
 | Situation | Rak'a Comptée ? |
 |-----------|-----------------|
@@ -239,7 +239,7 @@ export const content = `# Les Erreurs Courantes dans la Salat — التصحيح
 
 *Le Prophète ﷺ a dit :*
 
-**« ذَلِكَ اخْتِلَاسٌ يَخْتَلِسُهُ الشَّيْطَانُ مِنْ صَلَاةِ الْعَبْدِ »**
+**« هُوَ اخْتِلَاسٌ يَخْتَلِسُهُ الشَّيْطَانُ مِنْ صَلَاةِ الْعَبْدِ »**
 
 *« C'est un vol que le Shayṭān dérobe de la prière du serviteur. »*
 

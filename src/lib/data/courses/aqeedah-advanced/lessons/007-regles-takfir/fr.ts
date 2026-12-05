@@ -266,7 +266,7 @@ const content = `
 
 ---
 
-## � Récit des Salaf : La prudence de l'Imam Ahmad dans le takfir
+## 📌 Récit des Salaf : La prudence de l'Imam Ahmad dans le takfir
 
 Un homme vint voir **l'Imam Ahmad ibn Hanbal** رحمه الله et lui dit :
 
@@ -352,7 +352,7 @@ Médite sur ces raisons :
 
 ---
 
-## �📚 Sources
+## 📚 Sources
 
 | Ouvrage | Auteur |
 |---------|--------|

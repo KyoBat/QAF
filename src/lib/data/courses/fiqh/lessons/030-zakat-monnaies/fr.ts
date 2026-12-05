@@ -165,7 +165,7 @@ La monnaie papier (billets) et les pièces suivent les règles de l'or et de l'a
 
 ### 📌 Exemple pratique
 
-> **Scénario :** Ahmed a 15 000€ sur son compte courant et 8 000€ sur son livret. Nisab = 5 000€ (argent).
+> **Scénario :** Ahmed a 15 000€ sur son compte courant et 8 000€ sur son livret. Nisab = 535 € (argent, voir le calcul ci-dessus).
 >
 > - Total = 23 000€ ✅ (> Nisab)
 > - Zakat = 23 000 × 2.5% = **575€**
@@ -186,12 +186,12 @@ La monnaie papier (billets) et les pièces suivent les règles de l'or et de l'a
 
 | École | L'argent emprunté est-il soumis à la Zakat ? |
 |-------|---------------------------------------------|
-| 🟡 **Maliki** | La dette **n'est pas déduite** du Nisab pour les biens cachés (monnaie) |
+| 🟡 **Maliki** | La dette **est déduite** de la monnaie (sauf si d'autres biens hors nécessités la couvrent) |
 | 🟢 Hanafi | La dette est déduite |
 | 🔵 Shafi'i | La dette n'est pas déduite |
 | 🟣 Hanbali | La dette est déduite |
 
-> 💡 **Position Malikite :** Si vous avez 20 000€ en banque et 5 000€ de dettes, vous payez la Zakat sur 20 000€ (pas sur 15 000€).
+> 💡 **Position Malikite :** Si vous avez 20 000€ en banque et 5 000€ de dettes, vous payez la Zakat sur 15 000€, sauf si vous possédez d'autres biens (hors nécessités) qui couvrent la dette.
 
 ### 📋 Dettes qu'on vous doit (الدائن)
 
@@ -227,7 +227,7 @@ La monnaie papier (billets) et les pièces suivent les règles de l'or et de l'a
 
 | Situation | Règle Malikite |
 |-----------|----------------|
-| **Épargne + dette immobilière** | La dette n'est pas déduite de l'épargne |
+| **Épargne + dette immobilière** | La dette diminue l'épargne soumise à la Zakat, sauf si d'autres biens hors nécessités la couvrent |
 | **Résidence principale** | Pas de Zakat sur la valeur de la maison |
 | **Bien immobilier à revendre** | Zakat comme commerce (valeur × 2.5%) |
 
@@ -242,7 +242,7 @@ La monnaie papier (billets) et les pièces suivent les règles de l'or et de l'a
 | Oublier les bijoux stockés | Les bijoux non portés sont zakatable |
 | Utiliser le Nisab de l'or quand l'argent est plus favorable aux pauvres | Vérifier les deux seuils |
 | Calculer sur l'année solaire | Utiliser l'**année lunaire** (354 jours) |
-| Déduire les dettes (Malikite) | La dette n'est pas déduite pour l'argent |
+| Oublier la dette (Malikite) | La dette est déduite de l'argent, sauf si d'autres biens la couvrent |
 | Ignorer les crypto-monnaies | Elles sont assimilées à de la monnaie |
 | Payer en valeur monétaire quand on possède de l'or | Préférable de payer en or si on le possède |
 
@@ -258,7 +258,7 @@ La monnaie papier (billets) et les pièces suivent les règles de l'or et de l'a
 | **Bijoux portés** | Pas de Zakat |
 | **Bijoux stockés** | Zakat obligatoire |
 | **Monnaie** | Même règle que l'or/argent |
-| **Dettes** | Non déduites (biens cachés) |
+| **Dettes** | Déduites de la monnaie (sauf autres biens couvrant la dette) |
 | **Hawl** | 1 année lunaire |
 
 ---

@@ -13,11 +13,11 @@ export const content = `# 📜 صَلَاةُ الْمَرِيضِ — Prayer of
 
 ### Qur'anic Verses
 
-> **﴾ Fear Allah as much as you are able ﴿**
+> *"Fear Allah as much as you are able"*
 > *So fear Allah as much as you can*
 > — [At-Taghabun: 16]
 
-> **﴾ Allah does not burden a soul beyond that it can bear ﴿**
+> *"Allah does not burden a soul beyond that it can bear"*
 > *Allah does not charge a soul except [with that within] its capacity*
 > — [Al-Baqarah: 286]
 
@@ -37,11 +37,11 @@ export const content = `# 📜 صَلَاةُ الْمَرِيضِ — Prayer of
 
 ## 🎓 Scholarly Sayings (أقوال العلماء)
 
-> **Imam Malik** رحمه الله said in *Al-Mudawwana*:
-> *"The sick person prays according to his ability: standing, sitting, or lying down."*
+> *Summaries of their positions (not verbatim quotations):*
 
-> **Ibn Qudama** رحمه الله said in *Al-Mughni*:
-> *"Prayer does not fall away due to illness as long as the mind is present."*
+> **Imam Malik** رحمه الله (*Al-Mudawwana*): the sick person prays according to his ability — standing, sitting or lying down — and his prayer is valid.
+
+> **Ibn Qudama** رحمه الله (*Al-Mughni*): prayer does not fall away due to illness as long as the mind is present; whoever cannot prostrate makes a sign with the head, lower for prostration than for bowing.
 
 ---
 

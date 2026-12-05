@@ -90,8 +90,8 @@ La prière en groupe consiste à accomplir la prière derrière un imam, en le s
 
 #### 1️⃣ Le Hadith des 27 Degrés
 
-> عَنْ **أَبِي هُرَيْرَةَ** رَضِيَ اللهُ عَنْهُ قَالَ: قَالَ رَسُولُ اللهِ ﷺ:
-> **« صَلَاةُ الْجَمَاعَةِ أَفْضَلُ مِنْ صَلَاةِ أَحَدِكُمْ وَحْدَهُ بِسَبْعٍ وَعِشْرِينَ دَرَجَةً »**
+> عَنْ **عَبْدِ اللهِ بْنِ عُمَرَ** رَضِيَ اللهُ عَنْهُمَا قَالَ: قَالَ رَسُولُ اللهِ ﷺ:
+> **« صَلَاةُ الْجَمَاعَةِ تَفْضُلُ صَلَاةَ الْفَذِّ بِسَبْعٍ وَعِشْرِينَ دَرَجَةً »**
 > *« La prière en groupe est supérieure à la prière individuelle de **vingt-sept degrés**. »*
 > — Sahih Al-Bukhari (645), Sahih Muslim (650)
 
@@ -143,9 +143,9 @@ La prière en groupe consiste à accomplir la prière derrière un imam, en le s
 > *« Entends-tu l'appel à la prière ? — Oui. — **Alors réponds-y**. »*
 > — Sahih Muslim (653)
 
-Dans une autre version (Ibn Majah 793, authentifié) :
+Dans une autre version (Ibn Majah 792 et Abu Dawud 552 — authentifiée par al-Albānī, chaîne jugée faible par al-Arna'ūṭ) :
 
-> **« لَا أَجِدُ لَكَ رُخْصَةً »** — « Je ne trouve pas de dispense pour toi »
+> **« مَا أَجِدُ لَكَ رُخْصَةً »** — « Je ne trouve pas de dispense pour toi »
 
 ---
 
@@ -156,7 +156,7 @@ Dans une autre version (Ibn Majah 793, authentifié) :
 | **Sahih Al-Bukhari** | 644, 645, 646, 647 | ✅ Sahih |
 | **Sahih Muslim** | 650, 651, 653, 654 | ✅ Sahih |
 | **Sunan Abu Dawud** | 547, 552, 553 | ✅ Sahih |
-| **Sunan Ibn Majah** | 793 | ✅ Sahih (Al-Albani) |
+| **Sunan Ibn Majah** | 792 | ✅ Sahih (Al-Albani) ; faible (al-Arna'ūṭ) |
 
 ---
 
@@ -262,17 +262,17 @@ C'est l'effacement de l'ego individuel dans l'océan de la communauté. Tu n'es 
 
 <div class="scene-box">
 
-**📜 La Mosquée Vide — Scène Médinoise**
+**📜 La Mosquée Vide — Scène illustrative (fictive)**
 
 *À Médine, un homme priait toujours seul chez lui...*
 
-*Un jour, Malik ibn Anas رحمه الله le vit et lui demanda :*
+*Un jour, un savant le vit et lui demanda :*
 
-**Malik :** « Pourquoi ne viens-tu pas à la mosquée ? »
+**Le savant :** « Pourquoi ne viens-tu pas à la mosquée ? »
 
 **L'homme :** « Ma prière chez moi est valide, n'est-ce pas ? »
 
-**Malik :** « Valide, oui. Mais es-tu satisfait de perdre 27 fois la récompense ? Es-tu satisfait d'être ressemblant aux hypocrites dont Allah a dit : **﴿ وَإِذَا قَامُوا إِلَى الصَّلَاةِ قَامُوا كُسَالَىٰ ﴾** (Ils se lèvent paresseusement pour la prière) ? »
+**Le savant :** « Valide, oui. Mais es-tu satisfait de perdre 27 fois la récompense ? Es-tu satisfait d'être ressemblant aux hypocrites dont Allah a dit : **﴿ وَإِذَا قَامُوا إِلَى الصَّلَاةِ قَامُوا كُسَالَىٰ ﴾** (Ils se lèvent paresseusement pour la prière) ? »
 
 </div>
 
@@ -311,7 +311,7 @@ C'est l'effacement de l'ego individuel dans l'océan de la communauté. Tu n'es 
 
 **Arguments Hanbalites pour Fard 'Ayn :**
 
-1. ✅ Hadith de l'aveugle : **« لَا أَجِدُ لَكَ رُخْصَةً »**
+1. ✅ Hadith de l'aveugle : **« مَا أَجِدُ لَكَ رُخْصَةً »**
 2. ✅ Menace de brûler les maisons
 3. ✅ Ibn Mas'ud : seuls les hypocrites s'absentaient
 4. ✅ Allah ordonne en temps de guerre (Salat al-Khawf)
@@ -427,7 +427,7 @@ C'est l'effacement de l'ego individuel dans l'océan de la communauté. Tu n'es 
 | **Premier rang = meilleur** | Pour les hommes | « خَيْرُ صُفُوفِ الرِّجَالِ أَوَّلُهَا » (Muslim 440) | Proximité de l'imam |
 | **Dernier rang = meilleur** | Pour les femmes (si mixte) | « خَيْرُ صُفُوفِ النِّسَاءِ آخِرُهَا » (Muslim 440) | Préservation |
 | **Droite de l'imam** | Si un seul Ma'mum | Le Prophète ﷺ plaçait Ibn 'Abbas à sa droite | Honneur de la droite |
-| **Interdit de prier seul derrière** | Si place existe dans le rang | « لَا صَلَاةَ لِمُنْفَرِدٍ خَلْفَ الصَّفِّ » (Ibn Majah 1003) | Pas d'exception |
+| **Interdit de prier seul derrière** | Si place existe dans le rang | « لَا صَلَاةَ لِلَّذِي خَلْفَ الصَّفِّ » (Ibn Majah 1003) | Pas d'exception |
 
 #### 📌 Placement rapide selon la situation
 
@@ -554,7 +554,7 @@ C'est l'effacement de l'ego individuel dans l'océan de la communauté. Tu n'es 
 | Situation | Règle | Avis |
 |-----------|-------|------|
 | **Femme → Hommes** | ❌ Interdit | Consensus 4 écoles |
-| **Femme → Femmes** | ✅ Permis (Hanafi, Shafi'i, Hanbali) / Makruh (Maliki) | Divergence mineure |
+| **Femme → Femmes** | ✅ Permis (Shafi'i, Hanbali ; Makruh chez les Hanafites) / Non valide (Maliki) | Divergence mineure |
 | **Position si elle dirige femmes** | Au milieu du rang, pas devant | Ash-Shafi'i |
 
 **Hadith :** « Ne reviendra jamais à la réussite un peuple qui confie ses affaires à une femme » (Bukhari 4425)

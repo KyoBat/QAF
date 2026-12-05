@@ -23,7 +23,7 @@ export const content = `# 📜 صَلَاةُ الْكُسُوفِ وَالْخ�
 > عَنْ **عَائِشَةَ** رَضِيَ اللهُ عَنْهَا قَالَتْ:
 > **« صَلَّى رَسُولُ اللهِ ﷺ صَلَاةَ الْكُسُوفِ، فَقَامَ فَأَطَالَ الْقِيَامَ، ثُمَّ رَكَعَ فَأَطَالَ الرُّكُوعَ، ثُمَّ قَامَ فَأَطَالَ الْقِيَامَ وَهُوَ دُونَ الْقِيَامِ الْأَوَّلِ، ثُمَّ رَكَعَ فَأَطَالَ الرُّكُوعَ وَهُوَ دُونَ الرُّكُوعِ الْأَوَّلِ »**
 > *« Le Messager d'Allah ﷺ pria la prière de l'éclipse. Il se leva et prolongea la station debout, puis s'inclina et prolongea l'inclinaison, puis se leva et prolongea — moins que la première fois —, puis s'inclina — moins que la première inclinaison. »*
-> — Sahih Al-Bukhari (1046), Sahih Muslim (901)
+> — Sahih Al-Bukhari (1044), Sahih Muslim (901)
 
 ### 📚 Référencement (التخريج)
 
@@ -361,7 +361,7 @@ Les Malikites considèrent que :
 ## 📚 Sources et Références
 
 1. **Sahih Al-Bukhari** — Hadiths n° 1044, 1046
-2. **Sahih Muslim** — Livre de l'éclipse
+2. **Sahih Muslim** — Hadith n° 901
 3. **Al-Mudawwana** — Imam Malik
 4. **Mukhtasar Khalil**
 5. **Bidayat Al-Mujtahid** — Ibn Rushd

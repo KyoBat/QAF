@@ -44,9 +44,9 @@ export const content = `# 📜 عَائِشَةُ بِنْتُ أَبِي بَك
 
 ### 2️⃣ Marriage to the Prophet ﷺ
 
-> **« أُرِيتُكِ فِي المَنَامِ مَرَّتَيْنِ، أَرَى مَلَكًا يَحْمِلُكِ فِي سَرَقَةٍ مِنْ حَرِيرٍ »**
+> **« أُرِيتُكِ فِي الْمَنَامِ مَرَّتَيْنِ، أَرَى أَنَّكِ فِي سَرَقَةٍ مِنْ حَرِيرٍ، وَيَقُولُ: هَذِهِ امْرَأَتُكَ، فَاكْشِفْ عَنْهَا، فَإِذَا هِيَ أَنْتِ »**
 > 
-> The Prophet ﷺ said: "You were shown to me in a dream twice. An angel was carrying you in a piece of silk and said, 'This is your wife.' I uncovered your face and it was you."
+> The Prophet ﷺ said: "You were shown to me in a dream twice: I saw you in a piece of silk, and it was said: 'This is your wife, uncover her,' and it was you." [al-Bukhārī 3895]
 > — **[Al-Bukhārī 3895, Muslim 2438]**
 
 | Detail | Information |
@@ -156,7 +156,7 @@ She corrected the mistakes of senior Companions:
 | Ibn 'Abbās | Fiqh issues |
 | Abū Hurayra | Misunderstood hadiths |
 
-> 💡 Imam al-Dhahabī said: "If the knowledge of 'Āisha were gathered with that of all the other wives of the Prophet ﷺ and all women, 'Āisha's knowledge would be superior."
+> 💡 Imam az-Zuhrī said: "If the knowledge of 'Āisha were gathered with that of all the other wives of the Prophet ﷺ and all women, 'Āisha's knowledge would be superior."
 
 ---
 
@@ -164,7 +164,7 @@ She corrected the mistakes of senior Companions:
 
 ### 1️⃣ Eloquence and Intelligence
 
-> 'Urwa ibn al-Zubayr (her nephew) said: "I have not seen anyone more eloquent than 'Āisha."
+> Mūsā ibn Ṭalḥa said: "I have not seen anyone more eloquent than 'Āisha." [at-Tirmidhī 3884]
 
 ### 2️⃣ Exceptional Generosity
 

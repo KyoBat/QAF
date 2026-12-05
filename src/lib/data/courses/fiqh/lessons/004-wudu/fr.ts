@@ -30,13 +30,13 @@ export const content = `# 📜 الوُضُوءُ — Les Ablutions Rituelles
 > *« Celui qui fait ses ablutions de manière parfaite, ses péchés sortent de son corps, jusqu'à ce qu'ils sortent de sous ses ongles. »*
 > — Sahih Muslim (245)
 
-> عَنْ **أَبِي هُرَيْرَةَ** رَضِيَ اللهُ عَنْهُ أَنَّ رَسُولَ اللهِ ﷺ قَالَ:
+> عَنْ **عَبْدِ اللهِ بْنِ عُمَرَ** رَضِيَ اللهُ عَنْهُمَا أَنَّ رَسُولَ اللهِ ﷺ قَالَ:
 > **« لَا تُقْبَلُ صَلَاةٌ بِغَيْرِ طُهُورٍ »**
 > *« La prière n'est pas acceptée sans purification. »*
 > — Sahih Muslim (224)
 
 > عَنْ **عُثْمَانَ بْنِ عَفَّانَ** رَضِيَ اللهُ عَنْهُ أَنَّ النَّبِيَّ ﷺ قَالَ:
-> **« مَنْ تَوَضَّأَ هَكَذَا ثُمَّ صَلَّى رَكْعَتَيْنِ لَا يُحَدِّثُ فِيهِمَا نَفْسَهُ، غُفِرَ لَهُ مَا تَقَدَّمَ مِنْ ذَنْبِهِ »**
+> **« مَنْ تَوَضَّأَ نَحْوَ وُضُوئِي هَذَا، ثُمَّ صَلَّى رَكْعَتَيْنِ لَا يُحَدِّثُ فِيهِمَا نَفْسَهُ، غُفِرَ لَهُ مَا تَقَدَّمَ مِنْ ذَنْبِهِ »**
 > *« Celui qui fait ses ablutions ainsi, puis prie deux rak'ahs sans y laisser errer ses pensées, ses péchés passés lui seront pardonnés. »*
 > — Sahih Al-Bukhari (159) et Sahih Muslim (226)
 
@@ -56,8 +56,7 @@ export const content = `# 📜 الوُضُوءُ — Les Ablutions Rituelles
 > **L'Imam Malik ibn Anas** رحمه الله a dit dans *Al-Muwatta'* :
 > *« La continuité (al-muwalah) dans les ablutions est obligatoire, et celui qui laisse sécher un membre avant de laver le suivant doit recommencer ses ablutions. »*
 
-> **Ibn Rushd Al-Hafid** رحمه الله a dit dans *Bidayat Al-Mujtahid* :
-> *« Les savants sont unanimes sur le fait que l'intention est une condition de validité des ablutions, car le Prophète ﷺ a dit : "Les actes ne valent que par les intentions." »*
+> **Ibn Rushd Al-Hafid** رحمه الله, dans *Bidayat Al-Mujtahid*, expose la divergence : pour la majorité (Mālik, ash-Shāfi'ī, Aḥmad), l'intention est une condition de validité des ablutions, en vertu du hadith « Les actes ne valent que par les intentions » ; pour Abū Ḥanīfa, elle ne l'est pas.
 
 > **Ibn Juzayy Al-Kalbi** رحمه الله a dit dans *Al-Qawanin Al-Fiqhiyyah* :
 > *« Les obligations des ablutions sont au nombre de sept selon les Malikites : l'intention, laver le visage, laver les mains jusqu'aux coudes, essuyer la tête, laver les pieds jusqu'aux chevilles, la continuité et le frottement. »*
@@ -192,7 +191,7 @@ Basé sur le hadith de 'Uthman ibn 'Affan رضي الله عنه :
 | **L'Ordre (Tartib)** | **Sunnah** (pas obligatoire) | Sunnah | Obligatoire | Obligatoire |
 | **La Continuité (Muwalah)** | **Obligatoire** | Sunnah | Sunnah | Obligatoire |
 | **Essuyer toute la tête** | **Obligatoire** | 1/4 suffit | 1 cheveu suffit | Obligatoire |
-| **Bouche et nez** | **Sunnah** | Obligatoires | Sunnah | Obligatoires |
+| **Bouche et nez** | **Sunnah** | Sunnah (obligatoires dans le ghusl) | Sunnah | Obligatoires |
 
 ### 📌 Références des Madhahib
 
@@ -228,7 +227,7 @@ Basé sur le hadith de 'Uthman ibn 'Affan رضي الله عنه :
 | **Négliger les coudes/chevilles** | Laver juste avant | Les coudes et chevilles font partie des membres à laver |
 | **Essuyer partiellement la tête** | Essuyer seulement le dessus | Essuyer toute la tête (obligatoire chez les Malikites) |
 | **Oublier les oreilles** | Les ignorer complètement | Essuyer l'intérieur et l'extérieur (font partie de la tête) |
-| **Gaspiller l'eau** | Laisser couler abondamment | Le Prophète ﷺ faisait le wudu avec un mudd (~700ml) |
+| **Gaspiller l'eau** | Laisser couler abondamment | Le Prophète ﷺ faisait le wudu avec un mudd (environ 0,5 à 0,75 L) |
 | **Ne pas frotter (dalk)** | Laisser l'eau couler sans frotter | Frotter les membres (obligatoire chez les Malikites) |
 | **Longues pauses** | S'arrêter longuement entre les membres | Maintenir la continuité (muwalah) |
 | **Parler pendant le wudu** | Conversations non nécessaires | Garder le silence et se concentrer sur l'adoration |
@@ -242,7 +241,7 @@ Basé sur le hadith de 'Uthman ibn 'Affan رضي الله عنه :
 > 🟣 Les Hanbalites considèrent que c'est obligatoire si on s'en souvient.
 
 **Q2 : Combien d'eau faut-il utiliser pour le wudu ?**
-> Le Prophète ﷺ faisait ses ablutions avec un **mudd** (environ 700 ml). Le Coran dit : « ne gaspillez pas » (al-A‘râf 31), et la modération dans l'eau est une Sunnah. (Le hadith « même si tu es au bord d'une rivière qui coule », Ibn Mâjah 425, a une chaîne faible.)
+> Le Prophète ﷺ faisait ses ablutions avec un **mudd** (environ 0,5 à 0,75 L). Le Coran dit : « ne gaspillez pas » (al-A‘râf 31), et la modération dans l'eau est une Sunnah. (Le hadith « même si tu es au bord d'une rivière qui coule », Ibn Mâjah 425, a une chaîne faible.)
 
 **Q3 : Les chaussettes fines ou trouées permettent-elles l'essuyage ?**
 > ✅ Selon l'avis le plus fort (Ibn Taymiyyah et autres), oui, tant qu'elles sont encore appelées « chaussettes ». La condition d'épaisseur n'est pas établie par un texte authentique.

@@ -32,7 +32,7 @@ export const content = `# 📜 الطَّهَارَةُ — La Purification (Tah
 
 ### La Sunnah
 
-> عَنْ أَبِي هُرَيْرَةَ رَضِيَ اللهُ عَنْهُ أَنَّ النَّبِيَّ ﷺ قَالَ:
+> عَنْ عَلِيِّ بْنِ أَبِي طَالِبٍ رَضِيَ اللهُ عَنْهُ أَنَّ النَّبِيَّ ﷺ قَالَ:
 > **« مِفْتَاحُ الصَّلَاةِ الطُّهُورُ »**
 > *« La clé de la prière est la purification. »*
 > — Rapporté par Abu Dawud (61) et At-Tirmidhi (3)
@@ -191,7 +191,7 @@ L'eau dont le goût, la couleur ou l'odeur a changé à cause d'une impureté.
 > عَنِ ابْنِ عَبَّاسٍ رَضِيَ اللهُ عَنْهُمَا أَنَّ النَّبِيَّ ﷺ قَالَ:
 > **« أَيُّمَا إِهَابٍ دُبِغَ فَقَدْ طَهُرَ »**
 > *« Toute peau qui est tannée est devenue pure. »*
-> — Rapporté par Muslim (366)
+> — Rapporté par an-Nasā'ī (4241) et at-Tirmidhī (1728) ; chez Muslim (366) : « إِذَا دُبِغَ الإِهَابُ فَقَدْ طَهُرَ »
 
 ---
 
@@ -200,8 +200,8 @@ L'eau dont le goût, la couleur ou l'odeur a changé à cause d'une impureté.
 | Question | 🟡 Malikite | 🟢 Hanafite | 🔵 Shafiite | 🟣 Hanbalite |
 |----------|-------------|-------------|-------------|--------------|
 | **Eau mélangée à du pur sans changement** | **Tahur** si l'eau domine | Tahur tant que le nom "eau" subsiste | Tahur si quantité ajoutée est faible | Tahur si changement minime |
-| **Petite quantité + impureté sans changement** | **Najis** | Najis | Tahur (si moins de 2 qullas) | Najis |
-| **Eau utilisée (musta'mal)** | **Tahur** (préférable de l'éviter) | Tahir (non purifiante) | Tahir | Tahur |
+| **Petite quantité + impureté sans changement** | **Tahur avec karâha** (avis retenu) | Najis | Najis (si moins de 2 qullas) | Najis (si moins de 2 qullas) |
+| **Eau utilisée (musta'mal)** | **Tahur** (préférable de l'éviter) | Tahir (non purifiante) | Tahir | Tahir (avis retenu) ; Tahur selon Ibn Taymiyya |
 | **Eau chauffée au soleil** | **Tahur sans répréhension** | Tahur (légère répréhension) | Tahur (répréhension) | Tahur sans répréhension |
 | **Eau de Zamzam pour istinja** | **Makruh** (déconseillé) | Makruh | Makruh | Makruh |
 
@@ -210,7 +210,7 @@ L'eau dont le goût, la couleur ou l'odeur a changé à cause d'une impureté.
 Selon l'école Malikite, la règle fondamentale est que **l'eau dans son état naturel est purifiante**. Les Malikites considèrent :
 
 1. **L'eau change de statut** si une impureté altère l'une de ses trois caractéristiques : goût, couleur ou odeur
-2. **La petite quantité d'eau** touchée par une impureté sans changement est considérée **najis** par précaution
+2. **La petite quantité d'eau** touchée par une impureté sans changement reste **tahur**, mais son usage est **déconseillé** (makrûh) — avis retenu de l'école
 3. **L'eau musta'mal** (utilisée) reste **tahur** mais il est préférable de l'éviter
 
 > **Imam Malik** رحمه الله a dit : *« L'eau ne devient impure que si elle change. »*
@@ -240,7 +240,7 @@ Selon l'école Malikite, la règle fondamentale est que **l'eau dans son état n
 | **Eau chaude** | Croire que l'eau chauffée perd son statut | L'eau chauffée (soleil ou feu) reste parfaitement tahur |
 | **Eau stagnante** | Éviter toute eau stagnante | Seule l'eau dont les caractéristiques ont changé est impure |
 | **Couleur de l'eau** | S'inquiéter de la couleur naturelle | L'eau peut être naturellement colorée et rester tahur |
-| **Gaspillage** | Utiliser beaucoup d'eau par précaution excessive | Le Prophète ﷺ faisait le wudu avec un mudd (≈500ml) |
+| **Gaspillage** | Utiliser beaucoup d'eau par précaution excessive | Le Prophète ﷺ faisait le wudu avec un mudd (environ 0,5 à 0,75 L) |
 
 ---
 

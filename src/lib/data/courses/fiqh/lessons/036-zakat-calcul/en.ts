@@ -192,9 +192,9 @@ This lesson synthesizes everything we've learned about Zakat by providing a prac
 
 | Wealth Type | Debt Deduction (Maliki) |
 |-------------|------------------------|
-| **Gold/Silver/Currency** | **No** (amwal batina) |
-| **Trade** | **Yes** (commercial debts) |
-| **Livestock/Agriculture** | **No** |
+| **Gold/Silver/Currency** | **Yes** (unless other assets cover the debt) |
+| **Trade** | **Yes** |
+| **Livestock/Agriculture** | **No** (apparent wealth) |
 
 ### 📋 Gold Jewelry
 

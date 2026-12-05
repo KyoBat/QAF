@@ -40,7 +40,7 @@ Khadīja was from **Meccan nobility**:
 - **Clan**: Banū Asad of Quraysh
 - **Lineage**: Descendant of Quṣayy, like the Prophet ﷺ
 
-> **Hadith**: The Prophet ﷺ said: "*Khadīja bint Khuwaylid is the best woman of her time, and Maryam bint 'Imrān is the best woman of her time.*"
+> **Hadith**: The Prophet ﷺ said: "*The best of the women of her time was Maryam daughter of 'Imrān, and the best of the women of her time is Khadīja.*"
 > — *Reported by Al-Bukhārī (3432)*
 
 ### B. A Remarkable Businesswoman

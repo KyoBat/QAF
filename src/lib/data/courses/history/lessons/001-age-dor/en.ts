@@ -53,7 +53,7 @@ In just **161 years** (80-241 AH), four men laid the foundations of Islamic Fiqh
 | **Capital** | Damascus | Baghdad |
 | **Focus** | Military expansion | Knowledge and sciences |
 | **Language** | Arabization of state | Massive translations |
-| **Imams concerned** | �� Abū Ḥanīfa, 🟡 Mālik | 🔵 Shāfi'ī, 🟣 Aḥmad |
+| **Imams concerned** | 📌 Abū Ḥanīfa, 🟡 Mālik | 🔵 Shāfi'ī, 🟣 Aḥmad |
 
 ---
 
@@ -140,7 +140,7 @@ In this context:
 
 ## 📊 The 4 Imams Side by Side
 
-| Aspect | �� Abū Ḥanīfa | 🟡 Mālik | 🔵 Shāfi'ī | 🟣 Aḥmad |
+| Aspect | 📌 Abū Ḥanīfa | 🟡 Mālik | 🔵 Shāfi'ī | 🟣 Aḥmad |
 |--------|--------------|----------|------------|----------|
 | **City** | Kufa (Iraq) | Medina | Gaza → Egypt | Baghdad |
 | **Origin** | Persian | Arab (Yemeni) | Quraysh | Arab (Shaybān) |
@@ -177,7 +177,7 @@ In that era, there were **many** other schools:
 | Region | Dominant School | Historical Reason |
 |--------|-----------------|-------------------|
 | 🇹🇷 Turkey, 🇵🇰 Pakistan, 🇮🇳 India | 🟢 **Hanafi** | Ottoman Empire, Delhi Sultanate |
-| ��🇦 Maghreb, 🇲🇱 West Africa | 🟡 **Maliki** | Merchants and scholars from Kairouan |
+| 📌🇦 Maghreb, 🇲🇱 West Africa | 🟡 **Maliki** | Merchants and scholars from Kairouan |
 | 🇪🇬 Egypt, 🇮🇩 Indonesia, 🇲🇾 Malaysia | 🔵 **Shafi'i** | Shāfi'ī died in Egypt, Yemeni merchants |
 | 🇸🇦 Saudi Arabia | 🟣 **Hanbali** | Reform movement (18th century) |
 

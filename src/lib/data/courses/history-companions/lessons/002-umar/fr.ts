@@ -226,7 +226,7 @@ Son serviteur dit : *« Laisse-moi le porter, ô Commandeur des Croyants. »*
 
 | Sujet | Ce que 'Umar dit | Ce qu'Allah révéla |
 |-------|------------------|-------------------|
-| Le voile | « Couvre tes épouses, ô Prophète » | Verset du Ḥijāb [Aḥzāb : 59] |
+| Le voile | « Couvre tes épouses, ô Prophète » | Verset du Ḥijāb [Aḥzāb : 53] |
 | Maqām Ibrāhīm | « Et si on priait derrière le Maqām ? » | [Baqara : 125] |
 | Les captifs de Badr | « Il faut les exécuter » | Confirmation coranique |
 

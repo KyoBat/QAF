@@ -140,7 +140,7 @@ Le Prophète ﷺ établit une **corrélation directe** entre :
 
 ---
 
-## �� Preuves Complémentaires (الشواهد)
+## 📌 Preuves Complémentaires (الشواهد)
 
 ### Du Coran (من القرآن)
 

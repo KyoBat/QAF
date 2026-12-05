@@ -37,12 +37,12 @@ export const content = `# 📜 الحَيْضُ وَالنِّفَاسُ — Les
 > عَنْ **أُمِّ سَلَمَةَ** رَضِيَ اللهُ عَنْهَا قَالَتْ:
 > **« كَانَتِ النُّفَسَاءُ تَجْلِسُ عَلَى عَهْدِ رَسُولِ اللهِ ﷺ أَرْبَعِينَ يَوْمًا »**
 > *« La femme en lochies s'abstenait (de la prière) pendant quarante jours à l'époque du Messager d'Allah ﷺ. »*
-> — Abu Dawud, At-Tirmidhi
+> — Abu Dawud (287), At-Tirmidhi (128) — hasan selon al-Albānī chez at-Tirmidhī, degré discuté
 
 > عَنْ **فَاطِمَةَ بِنْتِ أَبِي حُبَيْشٍ** رَضِيَ اللهُ عَنْهَا أَنَّ النَّبِيَّ ﷺ قَالَ:
 > **« تَوَضَّئِي لِكُلِّ صَلَاةٍ »**
 > *« Fais le Wudu pour chaque prière. »*
-> — Al-Bukhari
+> — Al-Bukhari (228)
 
 ### 📚 Référencement (التخريج)
 
@@ -51,7 +51,7 @@ export const content = `# 📜 الحَيْضُ وَالنِّفَاسُ — Les
 | **Sahih Al-Bukhari** | 294, 305 | ✅ Sahih |
 | **Sahih Muslim** | 1211 | ✅ Sahih |
 | **Sunan Abu Dawud** | 287, 311 | ✔️ Hasan |
-| **Sunan At-Tirmidhi** | 139 | ✔️ Hasan |
+| **Sunan At-Tirmidhi** | 128, 139 | ✔️ Hasan |
 | **Musnad Ahmad** | 27474 | ✔️ Hasan |
 
 ---
@@ -200,7 +200,7 @@ La femme atteinte d'Istihada est **rituellement pure**. Elle doit :
 | **La Prière** | « N'est-ce pas que quand elle a ses menstrues, elle ne prie ni ne jeûne ? » |
 | **Le Jeûne** | Même hadith |
 | **Le Tawaf** | « Fais ce que fait le pèlerin sauf le Tawaf » |
-| **Rester à la Mosquée** | « Je ne permets pas la mosquée à la femme en menstrues » |
+| **Rester à la Mosquée** | « Je ne permets pas la mosquée à la femme en menstrues » (Abū Dāwūd 232, authenticité discutée : faible selon al-Albānī) |
 | **Les Rapports Intimes** | ﴿ فَاعْتَزِلُوا النِّسَاءَ فِي الْمَحِيضِ ﴾ |
 | **Toucher le Mushaf** | Consensus de la majorité |
 

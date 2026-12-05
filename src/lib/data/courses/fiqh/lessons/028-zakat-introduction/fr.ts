@@ -54,7 +54,7 @@ La Zakat est une **obligation individuelle** (فرض عين) sur tout musulman r
 
 > **« Accomplissez la prière et acquittez-vous de la Zakat »** — Al-Baqarah : 43
 > 
-> Ce verset apparaît sous différentes formes **environ 30 fois** dans le Coran, démontrant l'importance capitale de la Zakat.
+> La zakat est associée à la prière **environ 30 fois** dans le Coran, démontrant l'importance capitale de la Zakat.
 
 > **« Ceux qui thésaurisent l'or et l'argent et ne les dépensent pas dans le sentier d'Allah, annonce-leur un châtiment douloureux. Le jour où ces trésors seront portés à incandescence dans le feu de l'Enfer et qu'ils en seront marqués au front, aux flancs et au dos... »** — At-Tawba : 34-35
 
@@ -68,7 +68,7 @@ La Zakat est une **obligation individuelle** (فرض عين) sur tout musulman r
 
 Les savants sont **unanimes** sur l'obligation de la Zakat depuis l'époque des Compagnons رضي الله عنهم. Celui qui nie son obligation tout en connaissant les preuves est considéré comme **apostat** (كافر) par consensus.
 
-> Abu Bakr As-Siddiq رضي الله عنه a dit lors des guerres de la Ridda : **« Par Allah ! Je combattrai quiconque distingue entre la prière et la Zakat. Car la Zakat est le droit dû sur les biens. Par Allah ! S'ils me refusent une corde de chameau qu'ils payaient au Messager d'Allah ﷺ, je les combattrai pour cela »** — Al-Bukhari (1400), Muslim (20)
+> Abu Bakr As-Siddiq رضي الله عنه a dit lors des guerres de la Ridda : **« Par Allah ! Je combattrai quiconque distingue entre la prière et la Zakat. Car la Zakat est le droit dû sur les biens. Par Allah ! S'ils me refusent une chevrette (une corde de chameau, dans la version de Muslim) qu'ils payaient au Messager d'Allah ﷺ, je les combattrai pour cela »** — Al-Bukhari (1400), Muslim (20)
 
 ---
 
@@ -244,7 +244,7 @@ Ce verset parle de la Zakat obligatoire mais utilise le terme Sadaqat. Le contex
 |-------|-------|
 | **Définition** | Droit obligatoire sur des biens spécifiques pour des bénéficiaires précis |
 | **Statut** | 3ème pilier de l'Islam, fard 'ayn |
-| **Preuves** | Coran (82 versets), Sunna, Ijma' |
+| **Preuves** | Coran (une trentaine de versets l'associant à la prière), Sunna, Ijma' |
 | **Sagesse** | Purification de l'âme, solidarité, baraka |
 | **Types** | Zakat Al-Mal (biens) + Zakat Al-Fitr (Ramadan) |
 | **Conditions** | Islam, propriété, Nisab, Hawl |

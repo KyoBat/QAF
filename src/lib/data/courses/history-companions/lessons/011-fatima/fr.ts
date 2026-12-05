@@ -92,7 +92,7 @@ Plusieurs Compagnons éminents demandèrent Fāṭima en mariage :
 - Abū Bakr — refusé
 - 'Umar — refusé
 
-Le Prophète ﷺ disait : « J'attends l'ordre d'Allah. »
+Le Prophète ﷺ leur répondit : « إِنَّهَا صَغِيرَةٌ » — « Elle est jeune. » [an-Nasā'ī 3221]
 
 ### 'Alī se Présente
 
@@ -104,7 +104,7 @@ Quand il vint finalement, le Prophète ﷺ sourit :
 
 ### La Dot Modeste
 
-'Alī n'avait que son **armure**. Il la vendit pour ~500 dirhams.
+'Alī n'avait que son **armure**. Il la vendit pour 400 à 500 dirhams selon les récits.
 
 Le Prophète ﷺ acheta avec cela :
 - Un lit simple

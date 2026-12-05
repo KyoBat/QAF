@@ -21,14 +21,14 @@ Cette série constitue les premières leçons sur le **fiqh de la prière**. Nou
 |--------------------------|-------------------|-------------------------|
 | **Deuxième pilier de l'Islam** | Le Prophète ﷺ a dit : « L'Islam est bâti sur cinq piliers... et l'accomplissement de la prière » — Unanimement reconnu | L'Islam ne peut tenir sans une prière établie |
 | **Première chose jugée le Jour du Jugement** | Le Prophète ﷺ a dit : « La première chose dont le serviteur sera jugé le Jour de la Résurrection est la prière » — Rapporté par At-Tirmidhi | Sa validité est signe de la validité de toutes les œuvres |
-| **Lien entre le serviteur et son Seigneur** | Allah تعالى dit : **﴾ Et accomplis la prière pour Mon rappel ﴿** (Ta-Ha : 14) | Elle remplit le cœur de la présence d'Allah et de la sérénité |
-| **Protection contre la turpitude** | Allah تعالى dit : **﴾ Certes, la prière préserve de la turpitude et du blâmable ﴿** (Al-Ankabut : 45) | Elle purifie le caractère et le comportement |
+| **Lien entre le serviteur et son Seigneur** | Allah تعالى dit : *« Et accomplis la prière pour Mon rappel »* (Ta-Ha : 14) | Elle remplit le cœur de la présence d'Allah et de la sérénité |
+| **Protection contre la turpitude** | Allah تعالى dit : *« Certes, la prière préserve de la turpitude et du blâmable »* (Al-Ankabut : 45) | Elle purifie le caractère et le comportement |
 
 ---
 
 ## ⚠️ Le châtiment de l'abandon de la prière et le danger de la négliger
 
-- **Menace coranique sévère :** Allah تعالى dit : **﴾ Puis leur succédèrent des générations qui délaissèrent la prière et suivirent leurs passions. Ils trouveront bientôt la perdition (Ghayy) ﴿** (Maryam : 59).
+- **Menace coranique sévère :** Allah تعالى dit : *« Puis leur succédèrent des générations qui délaissèrent la prière et suivirent leurs passions. Ils trouveront bientôt la perdition (Ghayy) »* (Maryam : 59).
 - **Avertissement prophétique :** Le Prophète ﷺ a dit : **« Le pacte entre nous et eux, c'est la prière ; celui qui l'abandonne a mécru »** — Rapporté par Ahmad et les auteurs des Sunan.
 - **Consensus des Salaf sur sa gravité :** L'Imam Ibn Hanbal a dit : *"Celui qui abandonne délibérément la prière jusqu'à ce que son temps soit passé a mécru"* — Rapporté par Ibn al-Qayyim.
 
@@ -88,7 +88,7 @@ La sérénité consiste à rester immobile dans chaque pilier de la prière le t
 
 **📚 Source :** Rapporté par Ahmad et Ad-Darimi — ✅ Authentifié par Al-Albani
 
-Le Prophète ﷺ a dit : **« La prière n'est pas acceptée si l'homme ne redresse pas son dos dans l'inclinaison et la prosternation »** — Rapporté par Abu Dawud et At-Tirmidhi, authentifié.
+Le Prophète ﷺ a dit : **« La prière n'est pas valable si l'homme ne redresse pas son dos dans l'inclinaison et la prosternation »** — Rapporté par Abu Dawud et At-Tirmidhi, authentifié.
 
 #### 3. L'avertissement contre le non-redressement
 
@@ -102,16 +102,16 @@ Le Prophète ﷺ a dit : **« Allah ne regarde pas la prière d'un homme qui ne 
 
 | Verset | Sourate | Signification |
 |--------|---------|---------------|
-| **﴾ Bienheureux sont les croyants, ceux qui sont humbles dans leur prière ﴿** | Al-Mu'minun : 1-2 | L'humilité est signe de réussite et première qualité des croyants |
-| **﴾ Cherchez secours dans la patience et la prière ; certes elle est difficile, sauf pour les humbles ﴿** | Al-Baqara : 45 | La prière est lourde sauf pour celui dont le cœur est humble |
-| **﴾ N'est-il pas temps pour ceux qui ont cru que leurs cœurs s'humilient au rappel d'Allah ﴿** | Al-Hadid : 16 | Reproche divin à celui qui tarde à s'humilier |
-| **﴾ Et tenez-vous debout devant Allah avec dévotion ﴿** | Al-Baqara : 238 | Le Qunut : le calme et la soumission dans la prière |
+| *« Bienheureux sont les croyants, ceux qui sont humbles dans leur prière »* | Al-Mu'minun : 1-2 | L'humilité est signe de réussite et première qualité des croyants |
+| *« Cherchez secours dans la patience et la prière ; certes elle est difficile, sauf pour les humbles »* | Al-Baqara : 45 | La prière est lourde sauf pour celui dont le cœur est humble |
+| *« N'est-il pas temps pour ceux qui ont cru que leurs cœurs s'humilient au rappel d'Allah »* | Al-Hadid : 16 | Reproche divin à celui qui tarde à s'humilier |
+| *« Et tenez-vous debout devant Allah avec dévotion »* | Al-Baqara : 238 | Le Qunut : le calme et la soumission dans la prière |
 
 #### Preuves de la Sunna sur l'humilité
 
 - Le Prophète ﷺ a dit : **« Tout musulman qui fait ses ablutions correctement, puis se lève pour prier deux rak'at en y étant présent de cœur et de visage, le Paradis lui est garanti »** — Rapporté par Muslim.
 
-- Le Prophète ﷺ a dit : **« Le serviteur accomplit la prière et ne lui est inscrit que son dixième, son neuvième, son huitième, son septième, son sixième, son cinquième, son quart, son tiers, sa moitié »** — Rapporté par Abu Dawud, authentifié par Al-Albani.
+- Le Prophète ﷺ a dit : **« L'homme termine sa prière et il ne lui en est inscrit que le dixième, le neuvième, le huitième, le septième, le sixième, le cinquième, le quart, le tiers, la moitié »** — Abu Dawud (796), jugé hasan par Al-Albani.
 
 > 📌 **Bénéfice :** La récompense de la prière dépend de l'humilité et de la présence du cœur. Celui qui prie avec son corps seulement perd la majeure partie de la récompense.
 

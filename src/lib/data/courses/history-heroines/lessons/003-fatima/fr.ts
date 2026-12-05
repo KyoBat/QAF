@@ -65,8 +65,7 @@ Fāṭima grandit dans les **épreuves** :
 ### 1️⃣ Les Prétendants Refusés
 
 Avant 'Alī, plusieurs Compagnons illustres demandèrent sa main :
-- **Abū Bakr** — Le Prophète ﷺ répondit : « *J'attends l'ordre d'Allah.* »
-- **'Umar** — Même réponse
+- **Abū Bakr** et **'Umar** — Le Prophète ﷺ répondit : « إِنَّهَا صَغِيرَةٌ » — « *Elle est jeune.* » [an-Nasā'ī 3221]
 
 ### 2️⃣ La Demande de 'Alī
 
@@ -168,7 +167,7 @@ Quand le Prophète ﷺ reçut des esclaves comme butin, Fāṭima vint en demand
 > Après la mort du Prophète ﷺ, 'Āisha demanda : « *Que t'a-t-il dit ?* »
 >
 > Fāṭima répondit : « *La première fois, il m'a dit qu'il allait mourir. Alors j'ai pleuré. La deuxième fois, il m'a dit que je serais la première de sa famille à le rejoindre et que je serais la dame des femmes du Paradis. Alors j'ai souri.* »
-> — **[Al-Bukhārī 3625]**
+> — **[Al-Bukhārī 3623-3626]**
 
 ### 2️⃣ Le Deuil de Fāṭima
 
@@ -195,8 +194,6 @@ Fāṭima ne vécut que **6 mois** après la mort de son père.
 ### 2️⃣ La Mort de Fāṭima
 
 > Elle demanda à être lavée par Asmā' bint 'Umays et enterrée de nuit, avec peu de gens présents.
-
-> Anas rapporte : « *Quand Fāṭima mourut, Abū Bakr pleura beaucoup.* »
 
 ---
 

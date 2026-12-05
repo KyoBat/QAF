@@ -13,7 +13,7 @@ export const content = `# 📜 صَلَاةُ الْعِيدَيْنِ — The T
 
 ### Qur'anic Verses
 
-> **﴾ He has certainly succeeded who purifies himself. And mentions the name of his Lord and prays ﴿**
+> *"He has certainly succeeded who purifies himself. And mentions the name of his Lord and prays"*
 > *Indeed successful is the one who purifies themselves, remembers the name of their Lord, and prays*
 > — [Al-A'la: 14-15]
 

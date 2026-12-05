@@ -260,7 +260,7 @@ const content = `
 
 ---
 
-## � Récit des Salaf : La position d'Ibn Mas'ûd sur le dhikr collectif
+## 📌 Récit des Salaf : La position d'Ibn Mas'ûd sur le dhikr collectif
 
 'Abdullah ibn Mas'ûd رضي الله عنه entra dans la mosquée et trouva des gens assis en cercles. Chacun avait des cailloux dans la main, et un homme disait : « Faites le tasbîh cent fois, le takbîr cent fois, le tahlîl cent fois. »
 
@@ -331,7 +331,7 @@ Il dit : **« Combien de gens veulent le bien sans l'atteindre. »**
 
 ---
 
-## �📚 Sources
+## 📚 Sources
 
 | Ouvrage | Auteur |
 |---------|--------|

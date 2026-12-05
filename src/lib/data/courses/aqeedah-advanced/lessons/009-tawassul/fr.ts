@@ -259,7 +259,7 @@ const content = `
 
 ---
 
-## � Récit des Compagnons : La demande de pluie de 'Umar par al-'Abbâs
+## 📌 Récit des Compagnons : La demande de pluie de 'Umar par al-'Abbâs
 
 Lorsque les gens furent frappés par la sécheresse à l'époque de 'Umar ibn al-Khattâb رضي الله عنه, il sortit avec les gens pour demander la pluie.
 
@@ -331,7 +331,7 @@ L'un d'eux dit : **« Seul le fait d'invoquer Allah par vos bonnes œuvres peut 
 
 ---
 
-## �📚 Sources
+## 📚 Sources
 
 | Ouvrage | Auteur |
 |---------|--------|

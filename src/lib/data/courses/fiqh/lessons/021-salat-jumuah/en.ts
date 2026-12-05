@@ -13,7 +13,7 @@ export const content = `# 📜 صَلَاةُ الْجُمُعَةِ — Friday 
 
 ### Qur'anic Verses
 
-> **﴾ O you who believe! When the call is proclaimed for the prayer on Friday, hasten to the remembrance of Allah and leave off business ﴿**
+> *"O you who believe! When the call is proclaimed for the prayer on Friday, hasten to the remembrance of Allah and leave off business"*
 > *O you who have believed, when the call to prayer is made on Friday, hasten to the remembrance of Allah and leave trade*
 > — [Al-Jumu'ah: 9]
 
@@ -118,7 +118,7 @@ Friday prayer is an **individual obligation (fard 'ayn)** upon every free, resid
 | **Wearing perfume** | "And apply perfume if he has it" — Al-Bukhari (880) |
 | **Wearing best clothes** | Preferably white |
 | **Arriving early** | "Whoever comes at the first hour, it's as if he offered a camel" — Al-Bukhari (881) |
-| **Reciting Surah Al-Kahf** | "Whoever reads Al-Kahf on Friday, a light will illuminate him" |
+| **Reciting Surah Al-Kahf** | "Whoever reads Al-Kahf on Friday, a light will illuminate him" (al-Hakim, al-Bayhaqi; authenticated by al-Albani) |
 
 ---
 

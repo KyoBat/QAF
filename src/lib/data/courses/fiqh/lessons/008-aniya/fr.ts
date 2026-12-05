@@ -49,7 +49,7 @@ Ce verset établit le **principe fondamental de permission** (الإباحة ا�
 > عَنِ **ابْنِ عَبَّاسٍ** رَضِيَ اللهُ عَنْهُمَا أَنَّ النَّبِيَّ ﷺ قَالَ:
 > **« أَيُّمَا إِهَابٍ دُبِغَ فَقَدْ طَهُرَ »**
 > *« Toute peau qui est tannée est devenue pure. »*
-> — Rapporté par Muslim
+> — Rapporté par an-Nasā'ī (4241) et at-Tirmidhī (1728) ; chez Muslim (366) : « إِذَا دُبِغَ الإِهَابُ فَقَدْ طَهُرَ »
 
 #### Hadith sur la purification du récipient léché par un chien
 
@@ -62,8 +62,8 @@ Ce verset établit le **principe fondamental de permission** (الإباحة ا�
 
 | Source | Numéro | Statut |
 |--------|--------|--------|
-| **Sahih Al-Bukhari** | 5426, 5632, 5633 | ✅ Sahih |
-| **Sahih Muslim** | 2067, 279, 280 | ✅ Sahih |
+| **Sahih Al-Bukhari** | 5426, 5632, 5633, 5634 | ✅ Sahih |
+| **Sahih Muslim** | 2065, 2067, 279, 280 | ✅ Sahih |
 | **Sunan Abu Dawud** | 3839 | ✅ Sahih |
 | **Sunan An-Nasa'i** | 4241 | ✅ Sahih |
 
@@ -193,7 +193,7 @@ Les chats sont **purs** et leur eau restante est pure.
 | **Wudu avec récipient d'or** | ❌ Interdit | Permis avec karaha | ❌ Interdit | ❌ Interdit |
 | **Petite pièce d'argent** | ✅ Permis si nécessité | ✅ Permis | ✅ Permis | ✅ Permis |
 | **Tannage des peaux** | ✅ Purifie (sauf porc) | ✅ Purifie toutes | ✅ Purifie (sauf porc) | ✅ Purifie (sauf porc/chien) |
-| **Lavage après chien** | 7 fois dont 1 avec terre | 3 fois suffisent | 7 fois dont 1 avec terre | 7 fois dont 1 avec terre |
+| **Lavage après chien** | 7 fois par dévotion (recommandé), sans terre | 3 fois suffisent | 7 fois dont 1 avec terre | 7 fois dont 1 avec terre |
 | **Récipients des mécréants** | ✅ Purs par défaut | ✅ Purs par défaut | ✅ Purs par défaut | ✅ Purs par défaut |
 
 ### 🟡 Position Malikite (Détaillée)

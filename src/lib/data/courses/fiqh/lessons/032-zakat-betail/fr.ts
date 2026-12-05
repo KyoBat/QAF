@@ -42,20 +42,20 @@ Le bétail (الأنعام) comprend les chameaux, les bovins et les ovins/capri
 |---|-----------|-------------|
 | 1 | **Nisab** | Nombre minimum requis |
 | 2 | **Hawl** | Une année lunaire complète |
-| 3 | **Pâturage naturel** (السوم) | Nourri au pâturage la majeure partie de l'année |
+| 3 | **Pâturage naturel** (السوم) | Condition chez la majorité, **pas chez les Malikites** |
 | 4 | **Propriété complète** | Pleine possession |
-| 5 | **Non destiné au travail** | Pas pour labour ou transport |
+| 5 | **Non destiné au travail** | Condition chez la majorité, **pas chez les Malikites** |
 
 ### 📌 Condition du Pâturage (السوم)
 
 | École | Règle |
 |-------|-------|
-| 🟡 **Maliki** | Le bétail doit être **سائم** (pâturant) la majeure partie de l'année |
+| 🟡 **Maliki** | **Pas de condition** : la Zakat est due aussi sur le bétail nourri (معلوفة) et sur les bêtes de travail (عوامل) |
 | 🟢 Hanafi | Même condition |
 | 🔵 Shafi'i | Même condition |
 | 🟣 Hanbali | Même condition |
 
-> 💡 **Consensus des quatre écoles :** Si l'éleveur achète du fourrage pour nourrir son bétail la majeure partie de l'année (معلوف), il n'y a pas de Zakat du bétail car la condition de pâturage n'est pas remplie. Toutefois, les profits de leur vente restent soumis à la Zakat monétaire.
+> 💡 **Divergence :** Pour les Hanafites, les Shafiites et les Hanbalites, le bétail nourri au fourrage la majeure partie de l'année (معلوف) n'est pas soumis à la Zakat du bétail. Pour les Malikites, il l'est, comme le bétail de pâturage et les bêtes de travail.
 
 ---
 

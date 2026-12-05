@@ -166,7 +166,7 @@ Does debt reduce Nisab for Zakat?
 
 | School | Debt and Zakat |
 |--------|----------------|
-| 🟡 **Maliki** | Debt **reduces Nisab** for apparent wealth (livestock, crops) but **not** for hidden wealth (gold, silver, trade) |
+| 🟡 **Maliki** | Debt **reduces Nisab** for gold, silver, money and trade goods, but **not** for apparent wealth (livestock, crops) |
 | 🟢 Hanafi | Debt reduces Nisab for all wealth |
 | 🔵 Shafi'i | Debt does **not reduce** Nisab |
 | 🟣 Hanbali | Debt reduces Nisab for all wealth |
@@ -175,8 +175,8 @@ Does debt reduce Nisab for Zakat?
 
 | Type of Wealth | Arabic | Debt Deducted? |
 |----------------|--------|----------------|
-| **Apparent wealth** (livestock, crops) | الأموال الظاهرة | ✅ Yes |
-| **Hidden wealth** (gold, silver, trade) | الأموال الباطنة | ❌ No |
+| **Apparent wealth** (livestock, crops) | الأموال الظاهرة | ❌ No |
+| **Gold, silver, money, trade goods** | العين وعروض التجارة | ✅ Yes (unless other assets cover the debt) |
 
 ---
 
@@ -204,7 +204,7 @@ Does debt reduce Nisab for Zakat?
 | **Complete Ownership** | Power of disposition | Debts: Zakat upon recovery |
 | **Nisab** | Minimum wealth threshold | Varies by wealth type |
 | **Hawl** | 1 lunar year | Not for crops/mines |
-| **No Debt (apparent wealth)** | Debt deducted for livestock/crops | Not for gold/silver/trade |
+| **Debt and apparent wealth** | Debt deducted for gold/silver/money/trade | Not for livestock/crops |
 
 ---
 

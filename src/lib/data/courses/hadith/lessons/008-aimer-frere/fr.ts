@@ -10,7 +10,7 @@ export const content = `# 📜 لا يُؤْمِنُ أَحَدُكُمْ حَت
 
 ---
 
-## �� Texte du Hadith (متن الحديث)
+## 📌 Texte du Hadith (متن الحديث)
 
 ### 🔷 Texte Arabe avec Tashkil
 
@@ -299,7 +299,7 @@ C'est comme dire « il n'est pas homme » pour signifier « il n'est pas un vrai
 
 ## 🎯 Action Concrète
 
-### �� Défi de la Semaine
+### 📌 Défi de la Semaine
 
 **Pendant 7 jours :**
 

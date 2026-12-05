@@ -84,13 +84,13 @@ export const content = `# 🕌 Les Conditions de la Prière — Les Clés de la 
 
 | Condition | Définition résumée | Preuve authentique | Vérification pratique |
 |-----------|-------------------|-------------------|----------------------|
-| **1. L'Islam** | La prière n'est pas acceptée d'un mécréant | Allah تعالى dit : **﴾ Quiconque recherche une religion autre que l'Islam, elle ne sera pas acceptée de lui ﴿** (Al-Imran : 85) | Renouveler l'attestation de foi, rester ferme sur la croyance correcte |
+| **1. L'Islam** | La prière n'est pas acceptée d'un mécréant | Allah تعالى dit : *« Quiconque recherche une religion autre que l'Islam, elle ne sera pas acceptée de lui »* (Al-Imran : 85) | Renouveler l'attestation de foi, rester ferme sur la croyance correcte |
 | **2. La raison** | L'obligation tombe pour le fou | Hadith « La plume est levée pour trois... et le fou jusqu'à ce qu'il retrouve la raison » — Abu Dawud (4403) | S'assurer de la santé mentale lors de la prière |
-| **3. Le discernement** | Atteindre l'âge de la compréhension (environ 7 ans) | Suite du hadith précédent : « et l'enfant jusqu'à la puberté » | Enseigner les enfants et les préparer dès l'âge de sept ans (hadith Bukhari 587) |
-| **4. La purification du hadath et du khabath** | Les ablutions ou le bain rituel et l'élimination des impuretés | Le Prophète ﷺ a dit : « Aucune prière n'est acceptée sans purification » — Muslim (224) ; Allah dit : **﴾ Et tes vêtements, purifie-les ﴿** (Al-Muddathir : 4) | Ablutions correctes, vérification des vêtements et de l'emplacement |
-| **5. Couvrir la 'awra** | Couvrir ce qui doit être couvert pendant la prière | Allah تعالى dit : **﴾ Ô fils d'Adam, prenez votre parure à chaque mosquée ﴿** (Al-A'raf : 31) ; hadith « Allah n'accepte pas la prière d'une femme pubère sans voile » — Abu Dawud (641) | Vêtement couvrant non transparent respectant les normes légales |
-| **6. L'entrée du temps** | Accomplir la prière après l'entrée de son temps prescrit | Allah تعالى dit : **﴾ La prière demeure pour les croyants une prescription à temps déterminé ﴿** (An-Nisa : 103) ; hadith de Jibril sur les horaires — Tirmidhi (149) | Se fier au calendrier de référence ou observer les signes cosmiques |
-| **7. S'orienter vers la Qibla** | Se tourner vers la Ka'ba pour qui en est capable | Allah تعالى dit : **﴾ Tourne ton visage vers la Mosquée Sacrée ﴿** (Al-Baqara : 144) ; hadith de celui qui a mal prié : « Quand tu te lèves pour la prière, parfais tes ablutions puis oriente-toi vers la Qibla et prononce le takbir » — Bukhari (724) | Utiliser la boussole ou des applications fiables, aligner les rangs en groupe |
+| **3. Le discernement** | Atteindre l'âge de la compréhension (environ 7 ans) | Suite du hadith précédent : « et l'enfant jusqu'à la puberté » | Enseigner les enfants et les préparer dès l'âge de sept ans (hadith d'Abu Dawud 495 : « Ordonnez à vos enfants la prière à sept ans ») |
+| **4. La purification du hadath et du khabath** | Les ablutions ou le bain rituel et l'élimination des impuretés | Le Prophète ﷺ a dit : « Aucune prière n'est acceptée sans purification » — Muslim (224) ; Allah dit : *« Et tes vêtements, purifie-les »* (Al-Muddathir : 4) | Ablutions correctes, vérification des vêtements et de l'emplacement |
+| **5. Couvrir la 'awra** | Couvrir ce qui doit être couvert pendant la prière | Allah تعالى dit : *« Ô fils d'Adam, prenez votre parure à chaque mosquée »* (Al-A'raf : 31) ; hadith « Allah n'accepte pas la prière d'une femme pubère sans voile » — Abu Dawud (641) | Vêtement couvrant non transparent respectant les normes légales |
+| **6. L'entrée du temps** | Accomplir la prière après l'entrée de son temps prescrit | Allah تعالى dit : *« La prière demeure pour les croyants une prescription à temps déterminé »* (An-Nisa : 103) ; hadith de Jibril sur les horaires — Tirmidhi (149) | Se fier au calendrier de référence ou observer les signes cosmiques |
+| **7. S'orienter vers la Qibla** | Se tourner vers la Ka'ba pour qui en est capable | Allah تعالى dit : **« Tourne ton visage vers la Mosquée Sacrée »** (Al-Baqara : 144) ; hadith de celui qui a mal prié : « Quand tu te lèves pour la prière, parfais tes ablutions puis oriente-toi vers la Qibla et prononce le takbir » — Bukhari (6251), Muslim (397) | Utiliser la boussole ou des applications fiables, aligner les rangs en groupe |
 
 ---
 
@@ -100,12 +100,12 @@ export const content = `# 🕌 Les Conditions de la Prière — Les Clés de la 
 2. **La couverture de la 'awra diffère selon le sexe :**
    - L'homme : ce qui est entre le nombril et les genoux, avec les épaules en prière collective.
    - La femme : tout le corps sauf le visage et les mains, en évitant les vêtements serrés et transparents.
-3. **L'incapable de s'orienter vers la Qibla :** Comme le voyageur en bateau ou le malade alité, il prie selon sa capacité car Allah تعالى dit : **﴾ Craignez Allah autant que vous le pouvez ﴿** (At-Taghabun : 16).
+3. **L'incapable de s'orienter vers la Qibla :** Comme le voyageur en bateau ou le malade alité, il prie selon sa capacité car Allah تعالى dit : *« Craignez Allah autant que vous le pouvez »* (At-Taghabun : 16).
 4. **Le temps est la condition la plus critique :** La prière n'est pas valide avant son entrée par consensus. Exception pour le dormeur et l'oublieux qui rattrapent au réveil ou au souvenir (hadith Muslim 684).
 
 ---
 
-## � Cas Contemporains
+## 📌 Cas Contemporains
 
 ### 🧭 Cas 1 : Erreur de direction de la Qibla
 
@@ -222,7 +222,7 @@ export const content = `# 🕌 Les Conditions de la Prière — Les Clés de la 
 
 ---
 
-## �🎓 Comparaison des écoles sur la couverture de la 'Awra
+## 🎓 Comparaison des écoles sur la couverture de la 'Awra
 
 ### 📌 La 'awra de l'homme dans la prière
 
@@ -284,7 +284,7 @@ export const content = `# 🕌 Les Conditions de la Prière — Les Clés de la 
 
 ---
 
-## � Réflexion
+## 📌 Réflexion
 
 > **L'Imam Ibn Taymiyya** — qu'Allah lui fasse miséricorde — a dit :
 >
@@ -294,7 +294,7 @@ export const content = `# 🕌 Les Conditions de la Prière — Les Clés de la 
 
 ---
 
-## �📝 Résumé de la leçon
+## 📝 Résumé de la leçon
 
 - Les conditions de la prière sont au nombre de sept ; la prière n'est valide qu'avec elles.
 - Leurs preuves proviennent du Coran et de la Sunna authentique.

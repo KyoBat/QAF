@@ -124,7 +124,7 @@ For the masbuq to be considered as having caught the rak'a by catching the bowin
 
 #### 1. Wait for the imam's salam
 - The masbuq does not stand until the imam makes at least the first salam
-- **Proof:** His statement ﷺ: **"Do not precede me in bowing, prostration, or standing"** — Muslim (414)
+- **Proof:** His statement ﷺ: **"Do not precede me in bowing, nor in prostration, nor in standing, nor in leaving"** — Muslim (426)
 
 #### 2. Stand to make up
 - He stands while making takbir after the imam's salam

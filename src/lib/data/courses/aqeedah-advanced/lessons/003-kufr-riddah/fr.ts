@@ -246,7 +246,7 @@ const content = `
 
 ---
 
-## � Récit des Salaf : L'histoire d'Al-Fudayl ibn 'Iyâd
+## 📌 Récit des Salaf : L'histoire d'Al-Fudayl ibn 'Iyâd
 
 **Al-Fudayl ibn 'Iyâd** était un brigand qui dévalisait les caravanes. Les marchands le craignaient !
 
@@ -323,7 +323,7 @@ Rappelle-toi :
 
 ---
 
-## �📚 Sources
+## 📚 Sources
 
 | Ouvrage | Auteur |
 |---------|--------|

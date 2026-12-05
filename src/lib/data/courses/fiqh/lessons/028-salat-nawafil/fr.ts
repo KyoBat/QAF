@@ -42,7 +42,7 @@ export const content = `# 📜 صَلَاةُ النَّوَافِلِ — Les P
 
 ## 🎓 Paroles des Savants (أقوال العلماء)
 
-> **Imam Malik** رحمه الله rapporte dans *Al-Muwatta'* d'après Umm Habiba رضي الله عنها que le Prophète ﷺ a dit :
+> D'après **Umm Ḥabība** رضي الله عنها, le Prophète ﷺ a dit :
 > *« Tout musulman qui prie pour Allah douze rak'at par jour — en dehors des obligatoires — Allah lui bâtit une maison au Paradis. »* — Muslim (728)
 
 > **Ibn al-Qayyim** رحمه الله a écrit dans *Zad al-Ma'ad* :
@@ -232,7 +232,7 @@ Les **Rawatib** sont les prières surérogatoires rattachées aux cinq prières 
 | 🔵 **Shafi'i** | 2 | 2 | 2 | 2 | 2 |
 | 🟣 **Hanbali** | 2 | 2 (ou 4) | 2 | 2 | 2 |
 
-> 💡 **Précision Malikite :** Imam Malik rapporte lui-même le hadith des 12 Rawatib dans *Al-Muwatta'*. Les 6 rak'at (2+2+2) sont les plus insistées, mais les 12 restent recommandées. Le ⭐ indique les plus mu'akkada, les (parenthèses) les recommandées sans insistance particulière.
+> 💡 **Précision Malikite :** Le hadith des 12 Rawatib est rapporté par Muslim (728) ; il ne figure pas dans *Al-Muwatta'*. Les 6 rak'at (2+2+2) sont les plus insistées, mais les 12 restent recommandées. Le ⭐ indique les plus mu'akkada, les (parenthèses) les recommandées sans insistance particulière.
 
 ---
 
@@ -288,7 +288,7 @@ Les **Rawatib** sont les prières surérogatoires rattachées aux cinq prières 
 
 </div>
 
-**📍 Source :** Bukhari (1147), Muslim (730)
+**📍 Source :** Bukhari (1147) pour les onze rak'at ; Bukhari (4837), Muslim (2820) pour le dialogue
 
 ---
 
@@ -308,8 +308,8 @@ Les **Rawatib** sont les prières surérogatoires rattachées aux cinq prières 
 | Mérite | Hadith | Source |
 |--------|--------|--------|
 | **Meilleure prière après les obligatoires** | « أَفْضَلُ الصَّلَاةِ بَعْدَ الْفَرِيضَةِ صَلَاةُ اللَّيْلِ » | Muslim 1163 |
-| **Honneur du croyant** | « شَرَفُ الْمُؤْمِنِ قِيَامُ اللَّيْلِ » | Al-Hakim (authentifié) |
-| **Cause d'expiation** | « عَلَيْكُمْ بِقِيَامِ اللَّيْلِ فَإِنَّهُ دَأْبُ الصَّالِحِينَ قَبْلَكُمْ » | Tirmidhi 3549 |
+| **Honneur du croyant** | « شَرَفُ الْمُؤْمِنِ قِيَامُ اللَّيْلِ » | Fragment d'un hadith de Sahl ibn Sa'd — al-Hākim, aṭ-Ṭabarānī ; hasan selon al-Albānī |
+| **Cause d'expiation** | « عَلَيْكُمْ بِقِيَامِ اللَّيْلِ فَإِنَّهُ دَأْبُ الصَّالِحِينَ قَبْلَكُمْ » | Tirmidhi 3549 — faible selon al-Albānī |
 
 ---
 
@@ -329,7 +329,7 @@ Les **Rawatib** sont les prières surérogatoires rattachées aux cinq prières 
 
 </div>
 
-**📍 Source :** Muslim (720)
+**📍 Source :** Abu Dawud (5242, hadith de Burayda : les 360 articulations et la question des Compagnons) ; sens proche chez Muslim (720)
 
 ---
 
@@ -352,7 +352,7 @@ Les **Rawatib** sont les prières surérogatoires rattachées aux cinq prières 
 | Modéré | Majorité | 4 rak'at |
 | Maximum | Ibn Umar | 8 rak'at |
 
-**Hadith :** « لَا يُحَافِظُ عَلَى صَلَاةِ الضُّحَى إِلَّا أَوَّابٌ » — « Seul celui qui se repent beaucoup préserve Salat ad-Duha » (Ibn Maja, authentifié)
+**Hadith :** « لَا يُحَافِظُ عَلَى صَلَاةِ الضُّحَى إِلَّا أَوَّابٌ » — « Seul celui qui se repent beaucoup préserve Salat ad-Duha » (Ibn Khuzayma, al-Hākim ; jugé hasan par al-Albānī)
 
 ---
 
@@ -438,7 +438,7 @@ Les **Rawatib** sont les prières surérogatoires rattachées aux cinq prières 
 
 </div>
 
-**📍 Source :** Abu Dawud (1425), Tirmidhi (464), Nasa'i (1746) — ✅ Sahih
+**📍 Source :** Abu Dawud (1425), Tirmidhi (464), Nasa'i (1745) — ✅ Sahih
 
 ---
 
@@ -520,7 +520,7 @@ Les **Rawatib** sont les prières surérogatoires rattachées aux cinq prières 
 
 </div>
 
-**📍 Source :** Bukhari (1162)
+**📍 Source :** Bukhari (1166)
 
 ---
 

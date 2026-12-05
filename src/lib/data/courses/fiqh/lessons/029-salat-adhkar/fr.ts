@@ -226,6 +226,8 @@ export const content = `# 📜 أَذْكَارُ الصَّلَاةِ — Les I
 #### Dhikr Supplémentaire (Sunna)
 
 > **سُبْحَانَ رَبِّيَ الْعَظِيمِ وَبِحَمْدِهِ** (3 fois ou plus)
+>
+> ⚠️ L'ajout « وَبِحَمْدِهِ » vient d'Abu Dawud (870), jugé faible par al-Albānī et al-Arna'ūṭ : la forme sûre est « سُبْحَانَ رَبِّيَ الْعَظِيمِ » (Muslim 772).
 
 > **سُبُّوحٌ قُدُّوسٌ، رَبُّ الْمَلَائِكَةِ وَالرُّوحِ**
 > *Très Saint, Très Pur, Seigneur des anges et de l'Esprit (Jibril)*
@@ -310,6 +312,8 @@ export const content = `# 📜 أَذْكَارُ الصَّلَاةِ — Les I
 #### Dhikr Supplémentaire
 
 > **سُبْحَانَ رَبِّيَ الْأَعْلَى وَبِحَمْدِهِ** (3 fois ou plus)
+>
+> ⚠️ Même remarque : « وَبِحَمْدِهِ » vient d'Abu Dawud (870), jugé faible ; la forme sûre est « سُبْحَانَ رَبِّيَ الْأَعْلَى » (Muslim 772).
 
 > **سُبْحَانَكَ اللَّهُمَّ رَبَّنَا وَبِحَمْدِكَ، اللَّهُمَّ اغْفِرْ لِي**
 
@@ -363,7 +367,7 @@ export const content = `# 📜 أَذْكَارُ الصَّلَاةِ — Les I
 
 *Tu lèves l'index de ta main droite...*
 
-*Tu récites les paroles que Jibril enseigna à notre Prophète ﷺ...*
+*Tu récites les paroles que le Prophète ﷺ enseigna à Ibn Mas'ud comme on enseigne une sourate du Coran...*
 
 </div>
 
@@ -436,7 +440,7 @@ export const content = `# 📜 أَذْكَارُ الصَّلَاةِ — Les I
 
 **📍 Source :** Bukhari (1377), Muslim (588)
 
-> ⚠️ **Le Prophète ﷺ enseignait ce du'a comme il enseignait une sourate du Coran** — Sa'id ibn al-Musayyab disait que c'est presque obligatoire.
+> ⚠️ **Le Prophète ﷺ enseignait ce du'a comme il enseignait une sourate du Coran** — Ṭāwūs ordonna à son fils de refaire sa prière parce qu'il avait omis cette invocation (Muslim 590).
 
 #### Du'a du Pardon
 

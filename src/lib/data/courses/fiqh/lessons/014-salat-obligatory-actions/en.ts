@@ -79,7 +79,7 @@ All praise be to Allah who perfected the religion for us. May peace and blessing
 
 | No. | Obligation | Authentic Proof | Practical Notes |
 |-----|------------|-----------------|-----------------|
-| 1 | **All takbirs other than the opening takbir** | Hadith of Wa'il ibn Hujr: "The Prophet ﷺ, when he stood for prayer, would say: Allahu Akbar..." — Abu Dawud (734) | Includes transitions between pillars |
+| 1 | **All takbirs other than the opening takbir** | Hadith of Abu Hurayra: "When he stood for prayer, he would say the takbir when standing, then when bowing…" — Al-Bukhari (789) | Includes transitions between pillars |
 | 2 | **Saying: Sami'a Allahu liman hamidah** for the imam and one praying alone | Hadith of Abu Hurayra on the description of prayer — Al-Bukhari (789) | The follower says: Rabbana wa laka al-hamd |
 | 3 | **Saying: Rabbana wa laka al-hamd** for everyone | Agreed upon — Al-Bukhari (795) | Additional reported phrases are permissible |
 | 4 | **Tasbih of bowing** (once) | "As for bowing, glorify the Lord in it" — Muslim (479) | Minimum: Subhana rabbi al-'azim |
@@ -279,7 +279,7 @@ All praise be to Allah who perfected the religion for us. May peace and blessing
 — From the teachings of the scholars
 
 ---
-## �� Practical Workshop
+## 📌 Practical Workshop
 
 1. **Vocal Exercise:** Repeat the obligations aloud during a practice prayer.
 2. **Worksheet:** Write a real situation (forgetting the first tashahhud) and determine the correct procedure.

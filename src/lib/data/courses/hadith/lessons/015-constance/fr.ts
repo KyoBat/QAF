@@ -110,7 +110,7 @@ Ibn Hajar explique :
 
 ---
 
-## �� Explication Détaillée
+## 📌 Explication Détaillée
 
 ### 🔷 Le Principe Fondamental
 

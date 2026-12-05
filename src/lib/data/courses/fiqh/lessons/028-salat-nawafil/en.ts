@@ -40,8 +40,8 @@ export const content = `# 📜 صَلَاةُ النَّوَافِلِ — Volun
 
 ## 🎓 Scholars' Statements (أقوال العلماء)
 
-> **Imam Malik** may Allah have mercy on him said in *Al-Muwatta'*:
-> *"Whoever prays the 12 rak'at of Rawatib consistently, Allah will build a house for him in Paradise."*
+> According to **Umm Habiba** (may Allah be pleased with her), the Prophet ﷺ said:
+> *"No Muslim servant prays twelve voluntary rak'at for Allah every day, other than the obligatory, without Allah building for him a house in Paradise."* — Muslim (728)
 
 > **Ibn al-Qayyim** may Allah have mercy on him wrote in *Zad al-Ma'ad*:
 > *"The night prayer is the secret of the righteous. It is the time when Allah descends to the lowest heaven and says: 'Who is calling upon Me that I may answer him?'"*
@@ -230,7 +230,7 @@ The **Rawatib** are the voluntary prayers linked to the five obligatory prayers.
 | 🔵 **Shafi'i** | 2 | 2 | 2 | 2 | 2 |
 | 🟣 **Hanbali** | 2 | 2 (or 4) | 2 | 2 | 2 |
 
-> 💡 **Maliki Clarification:** Imam Malik himself narrated the hadith of the 12 Rawatib in *Al-Muwatta'*. The 6 rak'at (2+2+2) are the most emphasized, but all 12 remain recommended. The ⭐ indicates the most mu'akkada, and (parentheses) indicate recommended without special emphasis.
+> 💡 **Maliki Clarification:** The hadith of the 12 Rawatib is narrated by Muslim (728); it is not in *Al-Muwatta'*. The 6 rak'at (2+2+2) are the most emphasized, but all 12 remain recommended. The ⭐ indicates the most mu'akkada, and (parentheses) indicate recommended without special emphasis.
 
 ---
 
@@ -286,7 +286,7 @@ The **Rawatib** are the voluntary prayers linked to the five obligatory prayers.
 
 </div>
 
-**📍 Source:** Bukhari (1147), Muslim (730)
+**📍 Source:** Bukhari (1147) for the eleven rak'at; Bukhari (4837), Muslim (2820) for the dialogue
 
 ---
 
@@ -306,8 +306,8 @@ The **Rawatib** are the voluntary prayers linked to the five obligatory prayers.
 | Merit | Hadith | Source |
 |-------|--------|--------|
 | **Best prayer after obligatory** | "The best prayer after the obligatory is the night prayer" | Muslim 1163 |
-| **Honor of the believer** | "The honor of the believer is Qiyam al-Layl" | Al-Hakim (authenticated) |
-| **Cause of expiation** | "Practice Qiyam al-Layl, for it was the practice of the righteous before you" | Tirmidhi 3549 |
+| **Honor of the believer** | "The honor of the believer is Qiyam al-Layl" | Part of a hadith of Sahl ibn Sa'd — al-Hakim, at-Tabarani; hasan according to al-Albani |
+| **Cause of expiation** | "Practice Qiyam al-Layl, for it was the practice of the righteous before you" | Tirmidhi 3549 — weak according to al-Albani |
 
 ---
 
@@ -327,7 +327,7 @@ The **Rawatib** are the voluntary prayers linked to the five obligatory prayers.
 
 </div>
 
-**📍 Source:** Muslim (720)
+**📍 Source:** Abu Dawud (5242, hadith of Burayda: the 360 joints and the Companions' question); similar meaning in Muslim (720)
 
 ---
 
@@ -350,7 +350,7 @@ The **Rawatib** are the voluntary prayers linked to the five obligatory prayers.
 | Moderate | Majority | 4 rak'at |
 | Maximum | Ibn Umar | 8 rak'at |
 
-**Hadith:** "None preserves Salat ad-Duha except an Awwab (one who constantly repents)" (Ibn Majah, authentic)
+**Hadith:** "None preserves Salat ad-Duha except an Awwab (one who constantly repents)" (Ibn Khuzayma, al-Hakim; graded hasan by al-Albani)
 
 ---
 
@@ -436,7 +436,7 @@ The **Rawatib** are the voluntary prayers linked to the five obligatory prayers.
 
 </div>
 
-**📍 Source:** Abu Dawud (1425), Tirmidhi (464), Nasa'i (1746) — ✅ Sahih
+**📍 Source:** Abu Dawud (1425), Tirmidhi (464), Nasa'i (1745) — ✅ Sahih
 
 ---
 
@@ -516,7 +516,7 @@ The **Rawatib** are the voluntary prayers linked to the five obligatory prayers.
 
 </div>
 
-**📍 Source:** Bukhari (1162)
+**📍 Source:** Bukhari (1166)
 
 ---
 

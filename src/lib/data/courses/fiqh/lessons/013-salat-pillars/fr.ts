@@ -20,7 +20,7 @@ Louange à Allah qui nous a enseigné comment nous tenir devant Lui. Que la paix
 | 1 | **Se tenir debout pour celui qui en est capable dans la prière obligatoire** | Parole du Prophète ﷺ à 'Imran ibn Husayn : « Prie debout, si tu ne peux pas, assis » — Al-Bukhari (1117) | Tiens-toi droit, ne te hâte pas de t'incliner avant d'être serein |
 | 2 | **Le takbir d'ouverture (takbirat al-ihram)** | Le Prophète ﷺ a dit : « Son interdiction est le takbir » — Abu Dawud (618), authentifié par Al-Albani | Commence la prière par « Allahu Akbar » en levant les mains selon la Sunna |
 | 3 | **La récitation de la Fatiha** | « Pas de prière pour celui qui ne récite pas la Fatiha » — Al-Bukhari (756) | Récite-la posément et médite ses sens |
-| 4 | **L'inclinaison (ruku')** | Allah تعالى dit : **﴾ Ô vous qui croyez, inclinez-vous et prosternez-vous ﴿** (Al-Hajj : 77) et hadith de celui qui a mal prié — Al-Bukhari (757) | Incline-toi jusqu'à ce que tes mains atteignent les genoux, le dos droit |
+| 4 | **L'inclinaison (ruku')** | Allah تعالى dit : *« Ô vous qui croyez, inclinez-vous et prosternez-vous »* (Al-Hajj : 77) et hadith de celui qui a mal prié — Al-Bukhari (757) | Incline-toi jusqu'à ce que tes mains atteignent les genoux, le dos droit |
 | 5 | **Le redressement de l'inclinaison** | Dans le hadith de celui qui a mal prié : « Puis relève-toi jusqu'à te tenir droit debout » — Al-Bukhari (757) | Relève la tête et le dos jusqu'à être complètement droit |
 | 6 | **Se tenir droit après l'inclinaison** | Même hadith, Muslim (397) ajoute : « jusqu'à te tenir droit debout » | Ne te précipite pas vers la prosternation, reste un instant |
 | 7 | **La prosternation sur les sept membres** | « Il m'a été ordonné de me prosterner sur sept os » — Al-Bukhari (812), Muslim (490) | Le front avec le nez, les deux mains, les deux genoux, les extrémités des pieds |
@@ -29,8 +29,8 @@ Louange à Allah qui nous a enseigné comment nous tenir devant Lui. Que la paix
 | 10 | **La sérénité dans tous les piliers** | Dans le hadith de celui qui a mal prié : « Retourne prier car tu n'as pas prié » pour avoir omis la sérénité — Al-Bukhari (757) | Chaque position a un temps suffisant pour son dhikr obligatoire |
 | 11 | **Le dernier tashahhud** | Hadith d'Ibn Mas'ud : « Quand l'un de vous s'assoit dans la prière, qu'il dise : At-tahiyyatu lillah... » — Muslim (402) | Mémorise la formule du tashahhud rapportée |
 | 12 | **L'assise pour le dernier tashahhud** | Déduit du même hadith, car le tashahhud ne se réalise qu'assis | Assieds-toi de manière stable en posant les mains comme rapporté |
-| 13 | **La prière sur le Prophète ﷺ après le dernier tashahhud** | Le Prophète ﷺ a dit : « Quand l'un de vous fait le tashahhud, qu'il prie sur moi » — Al-Bukhari (6357) | Le minimum : Allahumma salli 'ala Muhammad wa 'ala ali Muhammad |
-| 14 | **Le salam dans l'ordre** | « Sa permission de sortie est le salam » — Abu Dawud (618), et hadith d'Ibn Mas'ud « Il saluait à sa droite et à sa gauche » — Muslim (582) | Fais au moins un salam en respectant l'ordre des piliers comme le Prophète priait |
+| 13 | **La prière sur le Prophète ﷺ après le dernier tashahhud** | Aux Compagnons qui demandaient comment prier sur lui, le Prophète ﷺ dit : « Dites : Allāhumma ṣalli 'alā Muḥammad… » — Al-Bukhari (6357) | Le minimum : Allahumma salli 'ala Muhammad wa 'ala ali Muhammad |
+| 14 | **Le salam dans l'ordre** | « Sa permission de sortie est le salam » — Abu Dawud (618), et hadith de Sa'd ibn Abī Waqqāṣ « Il saluait à sa droite et à sa gauche » — Muslim (582) | Fais au moins un salam en respectant l'ordre des piliers comme le Prophète priait |
 
 > **Note :** Le pilier de « l'ordre » entre dans le respect de la séquence prophétique, un pilier ne doit pas précéder l'autre. Cela est indiqué par sa parole ﷺ : **« Priez comme vous m'avez vu prier »**.
 
@@ -95,7 +95,7 @@ C'est le calme dans chaque pilier, le temps que les membres se stabilisent et qu
 |--------|--------|
 | **« La prière n'est pas acceptée si l'homme ne redresse pas son dos dans l'inclinaison et la prosternation »** | Abu Dawud et At-Tirmidhi ✅ |
 | **« Allah ne regarde pas la prière d'un homme qui ne redresse pas son dos entre son inclinaison et sa prosternation »** | Ahmad ✅ |
-| **« Ne picorez pas comme le corbeau, et ne vous étalez pas comme les fauves »** | Ahmad ✅ |
+| **« Il interdit de picorer comme le corbeau et de s'étaler comme les fauves »** | Abu Dawud (862) — hasan selon al-Albānī, faible selon al-Arna'ūṭ |
 
 ---
 
@@ -138,7 +138,7 @@ Divise les piliers en trois étapes pour que la séquence se fixe dans l'esprit.
 | École | Statut pour l'imam | Statut pour le suiveur | Preuve retenue |
 |-------|-------------------|----------------------|----------------|
 | 🟡 **Malikite** | Pilier, la prière est invalide si omise intentionnellement | Elle n'est pas obligatoire pour le suiveur dans la prière à voix haute | L'écoute attentive de l'imam est obligatoire |
-| 🟢 **Hanafite** | Obligatoire mais non pilier, compensée par la prosternation de l'oubli | Non obligatoire pour le suiveur du tout | « Celui qui a un imam, la récitation de celui-ci lui suffit » — faible mais ils l'ont appliqué |
+| 🟢 **Hanafite** | Obligatoire mais non pilier, compensée par la prosternation de l'oubli | Non obligatoire pour le suiveur du tout | « Celui qui a un imam, la récitation de celui-ci lui suffit » — Ibn Mājah (850) : degré discuté (hasan selon al-Albānī) |
 | 🔵 **Shafiite** | Pilier sans lequel la prière n'est pas valide | Obligatoire pour le suiveur dans chaque rak'a | « Pas de prière pour celui qui ne récite pas la Fatiha » — Bukhari |
 | 🟣 **Hanbalite** | Pilier dans chaque rak'a | Elle n'est pas obligatoire pour le suiveur dans la prière à voix haute | Conciliation entre les preuves |
 

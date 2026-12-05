@@ -119,10 +119,10 @@ In Medina, Muslims suffered from lack of water. A Jew owned the well of Rūma an
 
 The Prophet ﷺ said:
 
-> **"مَنْ يَشْتَرِي بِئْرَ رُومَةَ فَيَجْعَلَهَا لِلْمُسْلِمِينَ، وَلَهُ الْجَنَّةُ"**
-> "Who will buy the well of Rūma for the Muslims? Paradise will be for him."
+> **"مَنْ يَشْتَرِي بِئْرَ رُومَةَ فَيَجْعَلُ فِيهَا دَلْوَهُ مَعَ دِلاَءِ الْمُسْلِمِينَ بِخَيْرٍ لَهُ مِنْهَا فِي الْجَنَّةِ"**
+> "Who will buy the well of Rūma and put his bucket in it alongside the buckets of the Muslims, for something better than it in Paradise?" [an-Nasā'ī 3608]
 
-'Uthmān bought it for **35,000 dirhams** and made it a public endowment.
+'Uthmān bought it **with his own wealth** and made it a public endowment.
 
 ---
 

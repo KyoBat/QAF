@@ -20,7 +20,7 @@ All praise be to Allah who taught us how to stand before Him. May peace and bles
 | 1 | **Standing for the one who is able in obligatory prayer** | The Prophet's ﷺ statement to 'Imran ibn Husayn: "Pray standing, if you cannot, then sitting" — Al-Bukhari (1117) | Stand upright, don't rush to bow before you are settled |
 | 2 | **The opening takbir (takbirat al-ihram)** | The Prophet ﷺ said: "Its prohibition is the takbir" — Abu Dawud (618), authenticated by Al-Albani | Begin the prayer with "Allahu Akbar" while raising your hands according to the Sunnah |
 | 3 | **Recitation of Al-Fatiha** | "There is no prayer for the one who does not recite Al-Fatiha" — Al-Bukhari (756) | Recite it slowly and reflect on its meanings |
-| 4 | **Bowing (ruku')** | Allah تعالى says: **﴾ O you who believe, bow and prostrate ﴿** (Al-Hajj: 77) and the hadith of the one who prayed badly — Al-Bukhari (757) | Bow until your hands reach your knees, with your back straight |
+| 4 | **Bowing (ruku')** | Allah تعالى says: *"O you who believe, bow and prostrate"* (Al-Hajj: 77) and the hadith of the one who prayed badly — Al-Bukhari (757) | Bow until your hands reach your knees, with your back straight |
 | 5 | **Rising from bowing** | In the hadith of the one who prayed badly: "Then raise up until you stand straight" — Al-Bukhari (757) | Raise your head and back until you are completely upright |
 | 6 | **Standing straight after bowing** | Same hadith, Muslim (397) adds: "until you stand straight" | Don't rush to prostration, pause for a moment |
 | 7 | **Prostrating on seven limbs** | "I was ordered to prostrate on seven bones" — Al-Bukhari (812), Muslim (490) | The forehead with the nose, both hands, both knees, the tips of both feet |
@@ -29,8 +29,8 @@ All praise be to Allah who taught us how to stand before Him. May peace and bles
 | 10 | **Tranquility (tuma'ninah) in all pillars** | In the hadith of the one who prayed badly: "Go back and pray, for you have not prayed" for neglecting tranquility — Al-Bukhari (757) | Each position has sufficient time for its obligatory dhikr |
 | 11 | **The final tashahhud** | Hadith of Ibn Mas'ud: "When one of you sits in prayer, let him say: At-tahiyyatu lillah..." — Muslim (402) | Memorize the transmitted tashahhud formula |
 | 12 | **Sitting for the final tashahhud** | Deduced from the same hadith, as tashahhud cannot be performed except while sitting | Sit in a stable manner, placing your hands as reported |
-| 13 | **Sending prayers upon the Prophet ﷺ after the final tashahhud** | The Prophet ﷺ said: "When one of you makes tashahhud, let him send prayers upon me" — Al-Bukhari (6357) | The minimum: Allahumma salli 'ala Muhammad wa 'ala ali Muhammad |
-| 14 | **The salam in order** | "Its permission to exit is the salam" — Abu Dawud (618), and hadith of Ibn Mas'ud "He would give salam to his right and to his left" — Muslim (582) | Give at least one salam while respecting the order of pillars as the Prophet prayed |
+| 13 | **Sending prayers upon the Prophet ﷺ after the final tashahhud** | When the Companions asked how to send prayers upon him, the Prophet ﷺ said: "Say: Allahumma salli 'ala Muhammad…" — Al-Bukhari (6357) | The minimum: Allahumma salli 'ala Muhammad wa 'ala ali Muhammad |
+| 14 | **The salam in order** | "Its permission to exit is the salam" — Abu Dawud (618), and hadith of Sa'd ibn Abi Waqqas "He would give salam to his right and to his left" — Muslim (582) | Give at least one salam while respecting the order of pillars as the Prophet prayed |
 
 > **Note:** The pillar of "order" is included in following the Prophetic sequence — no pillar should precede another. This is indicated by his statement ﷺ: **"Pray as you have seen me pray."**
 
@@ -95,7 +95,7 @@ It is calmness in each pillar, sufficient time for the limbs to settle and for t
 |--------|--------|
 | **"The prayer is not accepted if the person does not straighten his back in bowing and prostration"** | Abu Dawud and At-Tirmidhi ✅ |
 | **"Allah does not look at the prayer of a man who does not straighten his back between his bowing and prostration"** | Ahmad ✅ |
-| **"Do not peck like a crow, and do not spread out like wild beasts"** | Ahmad ✅ |
+| **"He forbade pecking like a crow and spreading out like wild beasts"** | Abu Dawud (862) — hasan according to al-Albani, weak according to al-Arna'ut |
 
 ---
 
@@ -138,7 +138,7 @@ Divide the pillars into three stages so the sequence becomes fixed in your mind.
 | School | Ruling for Imam | Ruling for Follower | Proof Relied Upon |
 |--------|----------------|---------------------|-------------------|
 | 🟡 **Maliki** | Pillar, prayer invalid if omitted intentionally | Not obligatory for follower in audible prayers | Listening attentively to imam is obligatory |
-| 🟢 **Hanafi** | Obligatory but not pillar, compensated by prostration of forgetfulness | Not obligatory for follower at all | "Whoever has an imam, the imam's recitation is his recitation" — weak but they applied it |
+| 🟢 **Hanafi** | Obligatory but not pillar, compensated by prostration of forgetfulness | Not obligatory for follower at all | "Whoever has an imam, the imam's recitation is his recitation" — Ibn Majah (850): grade disputed (hasan according to al-Albani) |
 | 🔵 **Shafi'i** | Pillar without which prayer is invalid | Obligatory for follower in every rak'a | "No prayer for one who does not recite Al-Fatiha" — Bukhari |
 | 🟣 **Hanbali** | Pillar in every rak'a | Not obligatory for follower in audible prayers | Reconciling the proofs |
 

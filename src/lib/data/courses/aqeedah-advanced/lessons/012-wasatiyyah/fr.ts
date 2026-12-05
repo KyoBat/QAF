@@ -267,7 +267,7 @@ const content = `
 
 ---
 
-## � Récit des Salaf : La modération de 'Umar ibn 'Abd al-'Azîz
+## 📌 Récit des Salaf : La modération de 'Umar ibn 'Abd al-'Azîz
 
 Lorsque **'Umar ibn 'Abd al-'Azîz** رحمه الله devint calife, il voulut tout réformer immédiatement et rendre les droits à leurs ayants droit.
 
@@ -351,7 +351,7 @@ La balance : **Ce qui s'accorde avec le Coran, la Sunnah et la compréhension de
 
 ---
 
-## �📚 Sources
+## 📚 Sources
 
 | Ouvrage | Auteur |
 |---------|--------|

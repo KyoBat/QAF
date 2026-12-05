@@ -228,7 +228,7 @@ export const content = `# 📜 ĀDĀB AL-ṢALĀH — Les Convenances de la Pri�
 
 *Lequel a vraiment prié ?*
 
-**Le Prophète ﷺ :** « كَمْ مِنْ قَائِمٍ لَيْسَ لَهُ مِنْ قِيَامِهِ إِلَّا السَّهَرُ »
+**Le Prophète ﷺ :** « رُبَّ قَائِمٍ لَيْسَ لَهُ مِنْ قِيَامِهِ إِلَّا السَّهَرُ »
 
 *« Combien de gens veillent en prière sans en tirer que l'insomnie ! »*
 

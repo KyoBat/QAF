@@ -161,8 +161,8 @@ Intelligente dès l'enfance, elle mémorisait tout ce qu'elle entendait.
 
 Le Prophète ﷺ la vit en **rêve** avant de la demander en mariage. Il dit :
 
-> **« أُرِيتُكِ فِي الْمَنَامِ مَرَّتَيْنِ، يَجِيئُنِي بِكِ الْمَلَكُ فِي سَرَقَةٍ مِنْ حَرِيرٍ، فَيَقُولُ: هَذِهِ امْرَأَتُكَ »**
-> "Je t'ai vue en rêve deux fois. L'ange te présentait à moi dans un tissu de soie en disant : 'Voici ton épouse.'"
+> **« أُرِيتُكِ فِي الْمَنَامِ مَرَّتَيْنِ، أَرَى أَنَّكِ فِي سَرَقَةٍ مِنْ حَرِيرٍ، وَيَقُولُ: هَذِهِ امْرَأَتُكَ، فَاكْشِفْ عَنْهَا، فَإِذَا هِيَ أَنْتِ »**
+> "Tu m'as été montrée en rêve deux fois : je te voyais dans un morceau de soie, et l'on me disait : 'Voici ton épouse, découvre-la', et c'était toi." [al-Bukhārī 3895]
 
 ---
 

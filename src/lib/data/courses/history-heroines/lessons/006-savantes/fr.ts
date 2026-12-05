@@ -100,7 +100,11 @@ Umm Salama était consultée sur :
 
 ### 3️⃣ Hadiths Importants
 
-> Umm Salama rapporte : « *Le Prophète ﷺ me visitait alors que j'étais en période menstruelle. Il s'asseyait près de moi et me causait, et il était le plus affable des gens.* »
+Umm Salama rapporte :
+
+> **« بَيْنَا أَنَا مَعَ النَّبِيِّ ﷺ مُضْطَجِعَةً فِي خَمِيصَةٍ إِذْ حِضْتُ، فَانْسَلَلْتُ فَأَخَذْتُ ثِيَابَ حِيضَتِي، قَالَ: أَنُفِسْتِ؟ قُلْتُ: نَعَمْ. فَدَعَانِي فَاضْطَجَعْتُ مَعَهُ فِي الْخَمِيلَةِ »**
+>
+> « *J'étais allongée avec le Prophète ﷺ sous une couverture quand mes règles survinrent. Je me glissai dehors et pris mes vêtements de règles. Il dit : « Tu as tes règles ? » — « Oui. » Il m'appela et je me rallongeai avec lui sous la couverture.* » [al-Bukhārī 298]
 
 ---
 

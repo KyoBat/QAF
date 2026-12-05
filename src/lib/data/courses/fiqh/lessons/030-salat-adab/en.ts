@@ -217,7 +217,7 @@ export const content = `# 📜 ĀDĀB AL-ṢALĀH — The Etiquettes of Prayer
 
 *Which one truly prayed?*
 
-**The Prophet ﷺ:** "كَمْ مِنْ قَائِمٍ لَيْسَ لَهُ مِنْ قِيَامِهِ إِلَّا السَّهَرُ"
+**The Prophet ﷺ:** "رُبَّ قَائِمٍ لَيْسَ لَهُ مِنْ قِيَامِهِ إِلَّا السَّهَرُ"
 
 *"How many people stand in night prayer getting nothing from it but sleeplessness!"*
 

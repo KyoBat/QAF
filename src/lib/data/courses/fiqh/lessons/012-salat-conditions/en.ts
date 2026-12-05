@@ -84,13 +84,13 @@ export const content = `# 🕌 The Conditions of Prayer — Keys to Validity
 
 | Condition | Brief Definition | Authentic Proof | Practical Verification |
 |-----------|-----------------|-----------------|----------------------|
-| **1. Islam** | Prayer is not accepted from a disbeliever | Allah تعالى says: **﴾ Whoever seeks a religion other than Islam, it will never be accepted from him ﴿** (Al-Imran: 85) | Renew the testimony of faith, remain firm upon correct belief |
+| **1. Islam** | Prayer is not accepted from a disbeliever | Allah تعالى says: *"Whoever seeks a religion other than Islam, it will never be accepted from him"* (Al-Imran: 85) | Renew the testimony of faith, remain firm upon correct belief |
 | **2. Sanity** | The obligation falls from the insane | Hadith "The pen is lifted from three... and the insane until he regains sanity" — Abu Dawud (4403) | Ensure mental soundness at the time of prayer |
-| **3. Discernment** | Reaching the age of understanding (around 7 years) | Continuation of previous hadith: "and the child until puberty" | Teach children and prepare them from age seven (hadith Bukhari 587) |
-| **4. Purification from hadath and khabath** | Ablution or ritual bath and removal of impurities | The Prophet ﷺ said: "No prayer is accepted without purification" — Muslim (224); Allah says: **﴾ And your garments, purify them ﴿** (Al-Muddathir: 4) | Correct ablution, checking clothes and location |
-| **5. Covering the 'awra** | Covering what must be covered during prayer | Allah تعالى says: **﴾ O children of Adam, take your adornment at every mosque ﴿** (Al-A'raf: 31); hadith "Allah does not accept the prayer of a woman who has reached puberty without a head covering" — Abu Dawud (641) | Covering garment that is not transparent, respecting legal standards |
-| **6. Entry of time** | Performing prayer after the entry of its prescribed time | Allah تعالى says: **﴾ Indeed, prayer has been decreed upon the believers at specified times ﴿** (An-Nisa: 103); hadith of Jibril on prayer times — Tirmidhi (149) | Rely on the approved calendar or observe cosmic signs |
-| **7. Facing the Qibla** | Turning toward the Ka'ba for one who is able | Allah تعالى says: **﴾ Turn your face toward the Sacred Mosque ﴿** (Al-Baqara: 144); hadith of the one who prayed badly: "When you stand for prayer, perfect your ablution then face the Qibla and say the takbir" — Bukhari (724) | Use compass or reliable applications, align rows in congregation |
+| **3. Discernment** | Reaching the age of understanding (around 7 years) | Continuation of previous hadith: "and the child until puberty" | Teach children and prepare them from age seven (hadith of Abu Dawud 495: "Command your children to pray at seven") |
+| **4. Purification from hadath and khabath** | Ablution or ritual bath and removal of impurities | The Prophet ﷺ said: "No prayer is accepted without purification" — Muslim (224); Allah says: *"And your garments, purify them"* (Al-Muddathir: 4) | Correct ablution, checking clothes and location |
+| **5. Covering the 'awra** | Covering what must be covered during prayer | Allah تعالى says: *"O children of Adam, take your adornment at every mosque"* (Al-A'raf: 31); hadith "Allah does not accept the prayer of a woman who has reached puberty without a head covering" — Abu Dawud (641) | Covering garment that is not transparent, respecting legal standards |
+| **6. Entry of time** | Performing prayer after the entry of its prescribed time | Allah تعالى says: *"Indeed, prayer has been decreed upon the believers at specified times"* (An-Nisa: 103); hadith of Jibril on prayer times — Tirmidhi (149) | Rely on the approved calendar or observe cosmic signs |
+| **7. Facing the Qibla** | Turning toward the Ka'ba for one who is able | Allah تعالى says: **"Turn your face toward the Sacred Mosque"** (Al-Baqara: 144); hadith of the one who prayed badly: "When you stand for prayer, perfect your ablution then face the Qibla and say the takbir" — Bukhari (6251), Muslim (397) | Use compass or reliable applications, align rows in congregation |
 
 ---
 
@@ -100,7 +100,7 @@ export const content = `# 🕌 The Conditions of Prayer — Keys to Validity
 2. **Covering the 'awra differs by gender:**
    - Man: what is between the navel and knees, with shoulders in congregational prayer.
    - Woman: the entire body except face and hands, avoiding tight and transparent clothing.
-3. **One unable to face the Qibla:** Like a traveler on a ship or a patient in bed, prays according to his ability as Allah تعالى says: **﴾ Fear Allah as much as you can ﴿** (At-Taghabun: 16).
+3. **One unable to face the Qibla:** Like a traveler on a ship or a patient in bed, prays according to his ability as Allah تعالى says: *"Fear Allah as much as you can"* (At-Taghabun: 16).
 4. **Time is the most critical condition:** Prayer is not valid before its entry by consensus. Exception for the sleeper and forgetful who make it up upon waking or remembering (hadith Muslim 684).
 
 ---
@@ -284,7 +284,7 @@ export const content = `# 🕌 The Conditions of Prayer — Keys to Validity
 
 ---
 
-## � Reflection
+## 📌 Reflection
 
 > **Imam Ibn Taymiyyah** — may Allah have mercy on him — said:
 >
@@ -294,7 +294,7 @@ export const content = `# 🕌 The Conditions of Prayer — Keys to Validity
 
 ---
 
-## �📝 Lesson summary
+## 📝 Lesson summary
 
 - The conditions of prayer are seven; prayer is only valid with them.
 - Their proofs are from the Quran and authentic Sunnah.

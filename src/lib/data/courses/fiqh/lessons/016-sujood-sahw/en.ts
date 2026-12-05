@@ -28,7 +28,7 @@ All praise be to Allah who established a remedy for every deficiency in prayer. 
 | Type of Addition | Ruling | Proof |
 |------------------|--------|-------|
 | **Adding a physical pillar** (like an extra bowing or prostration) | Prostration of forgetfulness after salam | Hadith of Ibn Mas'ud on addition — Al-Bukhari (1226) |
-| **Adding a complete rak'a** | If he realizes before completing it, he returns, sits, makes tashahhud and prostrates | Hadith of Dhu al-Yadayn — Al-Bukhari (1229) |
+| **Adding a complete rak'a** | If he realizes before completing it, he returns, sits, makes tashahhud and prostrates | Hadith of Ibn Mas'ud (he prayed five rak'as of Dhuhr) — Al-Bukhari (1226) |
 | **Adding a statement in the wrong place** (like reciting Al-Fatiha in prostration) | No prostration according to the correct view | Because it is a legislated dhikr in general |
 | **Speaking out of forgetfulness** | Prostration of forgetfulness after salam | Hadith of Dhu al-Yadayn — Muslim (573) |
 

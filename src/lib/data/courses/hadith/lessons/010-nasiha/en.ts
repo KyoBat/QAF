@@ -114,7 +114,7 @@ This is an **exclusive nominal sentence** (جملة اسمية حصرية). It m
 
 ---
 
-## �� Detailed Explanation
+## 📌 Detailed Explanation
 
 ### 🔷 The Five Recipients of Naṣīḥa
 

@@ -44,10 +44,10 @@ export const content = `# 📜 عَائِشَةُ بِنْتُ أَبِي بَك
 
 ### 2️⃣ Le Mariage avec le Prophète ﷺ
 
-> **« أُرِيتُكِ فِي المَنَامِ مَرَّتَيْنِ، أَرَى مَلَكًا يَحْمِلُكِ فِي سَرَقَةٍ مِنْ حَرِيرٍ »**
+> **« أُرِيتُكِ فِي الْمَنَامِ مَرَّتَيْنِ، أَرَى أَنَّكِ فِي سَرَقَةٍ مِنْ حَرِيرٍ، وَيَقُولُ: هَذِهِ امْرَأَتُكَ، فَاكْشِفْ عَنْهَا، فَإِذَا هِيَ أَنْتِ »**
 > 
-> Le Prophète ﷺ dit : « Tu m'as été montrée en rêve deux fois. Je vis un ange qui te portait dans un morceau de soie et me dit : "Voici ton épouse." Je découvris ton visage et c'était toi. »
-> — **[Al-Bukhārī 3895, Muslim 2438]**
+> Le Prophète ﷺ dit : « Tu m'as été montrée en rêve deux fois : je te voyais dans un morceau de soie, et l'on me disait : "Voici ton épouse, découvre-la", et c'était toi. »
+> — **[Al-Bukhārī 3895 ; chez Muslim 2438 : « trois nuits », l'ange t'apportait]**
 
 | Détail | Information |
 |--------|-------------|
@@ -156,7 +156,7 @@ Elle corrigeait les erreurs des plus grands Compagnons :
 | Ibn 'Abbās | Questions de fiqh |
 | Abū Hurayra | Hadiths mal compris |
 
-> 💡 L'Imam al-Dhahabī dit : « Si on réunissait le savoir de 'Āisha avec celui de toutes les autres épouses du Prophète ﷺ et de toutes les femmes, le savoir de 'Āisha serait supérieur. »
+> 💡 L'Imam az-Zuhrī dit : « Si on réunissait le savoir de 'Āisha avec celui de toutes les autres épouses du Prophète ﷺ et de toutes les femmes, le savoir de 'Āisha serait supérieur. »
 
 ---
 
@@ -164,7 +164,7 @@ Elle corrigeait les erreurs des plus grands Compagnons :
 
 ### 1️⃣ Éloquence et Intelligence
 
-> 'Urwa ibn al-Zubayr (son neveu) dit : « Je n'ai vu personne de plus éloquent que 'Āisha. »
+> Mūsā ibn Ṭalḥa dit : « Je n'ai vu personne de plus éloquent que 'Āisha. » [at-Tirmidhī 3884]
 
 ### 2️⃣ Générosité Exceptionnelle
 

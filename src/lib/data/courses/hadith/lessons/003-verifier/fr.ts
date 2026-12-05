@@ -177,7 +177,7 @@ Le Prophète ﷺ nous enseigne une vérité profonde :
 | Hadith avec belle image | Partager car « c'est islamique » | Vérifier l'authenticité du hadith |
 | Info « urgente » | Partager dans la panique | Prendre du recul, chercher confirmation |
 
-### �� Face aux Fake News
+### 📌 Face aux Fake News
 
 | Type de Contenu | Signes d'Alerte 🚨 | Action Recommandée |
 |-----------------|-------------------|-------------------|

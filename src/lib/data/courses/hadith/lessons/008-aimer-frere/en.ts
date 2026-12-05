@@ -281,7 +281,7 @@ Like saying "he is not a man" meaning "he is not a real man."
 
 ---
 
-## �� Practical Action Step
+## 📌 Practical Action Step
 
 ### 📌 Weekly Challenge
 

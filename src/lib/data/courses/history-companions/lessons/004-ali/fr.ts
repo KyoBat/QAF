@@ -164,13 +164,13 @@ Le Prophète ﷺ dit :
 | **Coran** | Il connaissait le moment et le contexte de chaque révélation |
 | **Fiqh** | Les Compagnons le consultaient pour les questions complexes |
 | **Langue arabe** | Il établit les bases de la grammaire arabe |
-| **Éloquence** | Ses sermons sont des chefs-d'œuvre (Nahj al-Balāgha) |
+| **Éloquence** | Réputé pour ses sermons et sa sagesse |
 | **Justice** | 'Umar disait : « Sans 'Alī, 'Umar aurait péri » |
 
-Le Prophète ﷺ dit :
+'Umar dit :
 
-> **« أَقْضَاكُمْ عَلِيٌّ »**
-> "Le meilleur d'entre vous en jugement est 'Alī."
+> **« أَقْضَانَا عَلِيٌّ »**
+> "Le meilleur d'entre nous en jugement est 'Alī." [al-Bukhārī 4481]
 
 ---
 
@@ -197,7 +197,7 @@ Le 17 Ramaḍān 40 H, alors qu'il se rendait à la prière du Fajr, un Khāriji
 'Alī dit :
 
 > **« فُزْتُ وَرَبِّ الْكَعْبَةِ »**
-> "J'ai réussi, par le Seigneur de la Ka'ba !"
+> "J'ai réussi, par le Seigneur de la Ka'ba !" *(rapporté par les historiens)*
 
 Il mourut deux jours plus tard, à **63 ans** — le même âge que le Prophète ﷺ.
 
@@ -282,7 +282,7 @@ Justice même envers **son meurtrier**. Faisons-nous preuve de justice envers ce
 
 ### 5. La Parole qui Traverse les Siècles
 
-*Nahj al-Balāgha* — ses sermons sont étudiés 14 siècles plus tard.
+*Nahj al-Balāgha* — recueil compilé au IVᵉ siècle de l'hégire, sans chaînes de transmission : son attribution à 'Alī est discutée.
 
 **La parole vraie survit. La parole fausse meurt.**
 
@@ -308,7 +308,7 @@ Justice même envers **son meurtrier**. Faisons-nous preuve de justice envers ce
 |---------|--------|
 | *Ṣaḥīḥ al-Bukhārī* | Al-Bukhārī |
 | *Ṣaḥīḥ Muslim* | Muslim |
-| *Nahj al-Balāgha* | Compilé par al-Sharīf al-Raḍī |
+| *Nahj al-Balāgha* | Compilé par al-Sharīf al-Raḍī (attribution discutée) |
 | *Siyar A'lām an-Nubalā'* | Adh-Dhahabī |
 | *Al-Bidāya wa-n-Nihāya* | Ibn Kathīr |
 | *Faḍā'il al-Ṣaḥāba* | Aḥmad ibn Ḥanbal |

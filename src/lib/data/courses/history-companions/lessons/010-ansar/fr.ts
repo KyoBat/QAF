@@ -213,13 +213,12 @@ Sa'd ibn 'Ubāda était leur candidat au califat.
 
 ### La Réponse d'Abū Bakr
 
-Abū Bakr arriva avec 'Umar et dit :
+Les Anṣār proposèrent : « Un émir de chez nous, un émir de chez vous. »
 
-> « Les Arabes n'accepteront qu'un Qurayshite. Mais nous ne vous oublierons pas — un émir de chez vous, un de chez nous. »
+Abū Bakr arriva avec 'Umar et Abū 'Ubayda, et répondit :
 
-'Umar intervint :
-
-> « Non ! Un seul émir ! »
+> **« لاَ، وَلَكِنَّا الأُمَرَاءُ وَأَنْتُمُ الْوُزَرَاءُ »**
+> « Non : nous serons les émirs, et vous les ministres. » [al-Bukhārī 3668]
 
 Finalement, Abū Bakr fut élu.
 

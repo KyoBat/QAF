@@ -114,7 +114,7 @@ export const content = `# 📜 Rulings on Vessels (Al-Aniya)
 
 | Issue | 🟡 Maliki | 🟢 Hanafi | 🔵 Shafi'i | 🟣 Hanbali |
 |-------|-----------|-----------|------------|------------|
-| **Dog licking** | 7 washes + earth | Disputed | 7 washes + earth | 7 washes + earth |
+| **Dog licking** | 7 washes as an act of devotion (recommended), without earth | 3 washes | 7 washes + earth | 7 washes + earth |
 | **Tanning purifies** | Yes | Yes | Yes | Yes |
 | **Pig skin after tanning** | Impure | Impure | Pure | Impure |
 

@@ -5,7 +5,7 @@
 
 export const content = `# 📜 صَلَاةُ الْمُسَافِرِ — La Prière du Voyageur
 
-> *« Allah aime qu'on prenne Ses dispenses comme Il déteste qu'on commette Ses interdits »* — Le voyage est une situation qui mérite des facilités particulières dans l'adoration.
+> *« Allah aime qu'on prenne Ses dispenses comme Il déteste qu'on Lui désobéisse » (hadith rapporté par Aḥmad et Ibn Ḥibbān, authentifié par al-Albānī)* — Le voyage est une situation qui mérite des facilités particulières dans l'adoration.
 
 ---
 
@@ -22,10 +22,10 @@ export const content = `# 📜 صَلَاةُ الْمُسَافِرِ — La Pr
 > عَنْ **عَائِشَةَ** رَضِيَ اللهُ عَنْهَا قَالَتْ:
 > **« فُرِضَتِ الصَّلَاةُ رَكْعَتَيْنِ رَكْعَتَيْنِ، فَأُقِرَّتْ صَلَاةُ السَّفَرِ وَزِيدَ فِي صَلَاةِ الْحَضَرِ »**
 > *« La prière a été prescrite deux rak'at deux rak'at. La prière de voyage a été maintenue ainsi et celle du résident a été augmentée. »*
-> — Sahih Al-Bukhari (350), Sahih Muslim (685)
+> — Sahih Muslim (685) ; formulation proche chez Al-Bukhari (350)
 
 > عَنْ **ابْنِ عُمَرَ** رَضِيَ اللهُ عَنْهُمَا قَالَ:
-> **« صَحِبْتُ النَّبِيَّ ﷺ فَلَمْ يَزِدْ فِي السَّفَرِ عَلَى رَكْعَتَيْنِ، وَأَبَا بَكْرٍ وَعُمَرَ وَعُثْمَانَ كَذَلِكَ »**
+> **« صَحِبْتُ رَسُولَ اللَّهِ ﷺ فَكَانَ لَا يَزِيدُ فِي السَّفَرِ عَلَى رَكْعَتَيْنِ، وَأَبَا بَكْرٍ وَعُمَرَ وَعُثْمَانَ كَذَلِكَ »**
 > *« J'ai accompagné le Prophète ﷺ et il ne priait que deux rak'at en voyage, ainsi qu'Abu Bakr, 'Umar et 'Uthman. »*
 > — Sahih Al-Bukhari (1102)
 
@@ -51,8 +51,7 @@ export const content = `# 📜 صَلَاةُ الْمُسَافِرِ — La Pr
 > **Ibn Rushd** رحمه الله a écrit dans *Bidayat Al-Mujtahid* :
 > *« La cause de la divergence sur la distance est que le Prophète ﷺ a raccourci sans préciser une distance exacte. »*
 
-> **Ibn Qudama** رحمه الله a mentionné dans *Al-Mughni* :
-> *« La majorité des savants dit que le raccourcissement commence à environ 80 km. »*
+> **Ibn Qudama** رحمه الله, dans *Al-Mughni*, rapporte que la distance retenue par la majorité est de 4 burud (16 farsakh, 48 milles), soit environ 80 km.
 
 ---
 

@@ -11,7 +11,7 @@ All praise be to Allah who legislated prayer for us in the most perfect manner. 
 
 ---
 
-## � Scene: The Interrupted Prayer
+## 📌 Scene: The Interrupted Prayer
 
 <div class="scene-box">
 
@@ -59,14 +59,14 @@ All praise be to Allah who legislated prayer for us in the most perfect manner. 
 
 ---
 
-## �🌟 First: The Sunan of Prayer
+## 🌟 First: The Sunan of Prayer
 
 ### 1. Confirmed Verbal and Practical Sunan (Sunan Mu'akkadah)
 
 | Sunnah | Proof or Trace | Practical Benefits |
 |--------|----------------|-------------------|
 | Raising the hands with the four takbirs (opening, bowing, rising from it, after standing from the first tashahhud) | Hadith of Ibn 'Umar: "The Messenger of Allah ﷺ used to raise his hands level with his shoulders when he opened the prayer..." — Al-Bukhari (735) | Helps with presence of heart and shows following of the Sunnah |
-| Placing the right hand over the left on the chest | Hadith of Wa'il ibn Hujr — An-Nasa'i (889) | Symbolizes humility and discipline |
+| Placing the right hand over the left (on the chest according to a version in Ibn Khuzayma, whose chain is disputed) | Hadith of Wa'il ibn Hujr — An-Nasa'i (889): "he placed his right hand on the back of his left hand, the wrist and the forearm" | Symbolizes humility and discipline |
 | The opening supplication | "Allahumma ba'id bayni wa bayna khatayaya..." — Agreed upon | Prepares the heart to enter the prayer |
 | Seeking refuge (isti'adha) and basmala before Al-Fatiha | The Most High says: **﴿ When you recite the Quran, seek refuge in Allah ﴿** (An-Nahl: 98) | Invoking refuge repels whispers |
 | Reciting a surah after Al-Fatiha in the first two rak'at | Mutawatir practice of the Prophet ﷺ | Nourishes the soul with varied verses |
@@ -92,7 +92,7 @@ All praise be to Allah who legislated prayer for us in the most perfect manner. 
 | Nullifier | Proof | Examples |
 |-----------|-------|----------|
 | Deliberately omitting a pillar or condition | Mentioned previously | Not prostrating, or making takbir without intention |
-| Laughing out loud and speaking for other than the prayer's benefit | Hadith of Zayd ibn Arqam: "This prayer is not suitable for people's speech" — Muslim (537) | Loud laughter |
+| Laughing out loud and speaking for other than the prayer's benefit | Hadith of Mu'awiya ibn al-Hakam as-Sulami: "This prayer is not suitable for people's speech" — Muslim (537) | Loud laughter |
 | Eating and drinking deliberately | Consensus of scholars | Even if a small amount |
 | Flagrant exposure of the 'awra | Covering the 'awra is a condition | Torn clothing without covering |
 | Minor or major hadath (ritual impurity) | The Prophet's ﷺ statement: "Prayer is not accepted without purification" — Muslim | Passing wind, or breaking wudu |
@@ -117,8 +117,8 @@ All praise be to Allah who legislated prayer for us in the most perfect manner. 
 |--------|----------------|-------|
 | 🟡 **Maliki** | Releasing (sadl) is the recognized view, clasping (qabḍ) is permissible | Practice of the Companions رضي الله عنهم |
 | 🟢 **Hanafi** | Below the navel for men, on the chest for women | Hadith of Wail ibn Hujr (according to their interpretation) |
-| 🔵 **Shafi'i** | On the chest, right over left | Hadith of Wail ibn Hujr — An-Nasa'i |
-| 🟣 **Hanbali** | On the chest or below the chest above the navel | The hadiths reported on the subject |
+| 🔵 **Shafi'i** | Below the chest, above the navel, right over left | Hadith of Wail ibn Hujr — An-Nasa'i |
+| 🟣 **Hanbali** | Below the navel (the school's adopted view) | The hadiths reported on the subject |
 
 > 📌 **Note:** The disagreement on hand position concerns preference, and all positions are permissible.
 

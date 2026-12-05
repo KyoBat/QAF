@@ -21,14 +21,14 @@ This series constitutes the first lessons on the **fiqh of prayer**. We lay here
 |---------------------|-----------------|----------------------|
 | **Second pillar of Islam** | The Prophet ﷺ said: "Islam is built upon five pillars... and the establishment of prayer" — Agreed upon | Islam cannot stand without established prayer |
 | **First thing judged on the Day of Judgment** | The Prophet ﷺ said: "The first thing the servant will be judged for on the Day of Resurrection is the prayer" — Reported by At-Tirmidhi | Its validity is a sign of the validity of all deeds |
-| **Connection between servant and Lord** | Allah تعالى says: **﴾ And establish prayer for My remembrance ﴿** (Ta-Ha: 14) | It fills the heart with Allah's presence and tranquility |
-| **Protection from immorality** | Allah تعالى says: **﴾ Indeed, prayer prohibits immorality and wrongdoing ﴿** (Al-Ankabut: 45) | It purifies character and behavior |
+| **Connection between servant and Lord** | Allah تعالى says: *"And establish prayer for My remembrance"* (Ta-Ha: 14) | It fills the heart with Allah's presence and tranquility |
+| **Protection from immorality** | Allah تعالى says: *"Indeed, prayer prohibits immorality and wrongdoing"* (Al-Ankabut: 45) | It purifies character and behavior |
 
 ---
 
 ## ⚠️ The punishment for abandoning prayer and the danger of neglecting it
 
-- **Severe Quranic warning:** Allah تعالى says: **﴾ Then there came after them successors who neglected prayer and followed desires; so they will meet Ghayy (perdition) ﴿** (Maryam: 59).
+- **Severe Quranic warning:** Allah تعالى says: *"Then there came after them successors who neglected prayer and followed desires; so they will meet Ghayy (perdition)"* (Maryam: 59).
 - **Prophetic warning:** The Prophet ﷺ said: **"The covenant between us and them is the prayer; whoever abandons it has disbelieved"** — Reported by Ahmad and the authors of the Sunan.
 - **Consensus of the Salaf on its gravity:** Imam Ibn Hanbal said: *"Whoever deliberately abandons prayer until its time passes has disbelieved"* — Reported by Ibn al-Qayyim.
 
@@ -102,16 +102,16 @@ The Prophet ﷺ said: **"Allah does not look at the prayer of a man who does not
 
 | Verse | Surah | Meaning |
 |-------|-------|---------|
-| **﴾ Successful indeed are the believers, those who are humble in their prayers ﴿** | Al-Mu'minun: 1-2 | Humility is a sign of success and the first quality of believers |
-| **﴾ Seek help through patience and prayer; indeed it is difficult except for the humble ﴿** | Al-Baqara: 45 | Prayer is heavy except for those whose hearts are humble |
-| **﴾ Has the time not come for those who believe that their hearts should be humbled at the remembrance of Allah ﴿** | Al-Hadid: 16 | Divine reproach to those who delay in humility |
-| **﴾ And stand before Allah devoutly ﴿** | Al-Baqara: 238 | Qunut: calmness and submission in prayer |
+| *"Successful indeed are the believers, those who are humble in their prayers"* | Al-Mu'minun: 1-2 | Humility is a sign of success and the first quality of believers |
+| *"Seek help through patience and prayer; indeed it is difficult except for the humble"* | Al-Baqara: 45 | Prayer is heavy except for those whose hearts are humble |
+| *"Has the time not come for those who believe that their hearts should be humbled at the remembrance of Allah"* | Al-Hadid: 16 | Divine reproach to those who delay in humility |
+| *"And stand before Allah devoutly"* | Al-Baqara: 238 | Qunut: calmness and submission in prayer |
 
 #### Proofs from the Sunnah on humility
 
 - The Prophet ﷺ said: **"Any Muslim who performs ablution well, then stands to pray two rak'at being fully present in heart and face, Paradise is guaranteed for him"** — Reported by Muslim.
 
-- The Prophet ﷺ said: **"The servant prays and only a tenth is recorded for him, a ninth, an eighth, a seventh, a sixth, a fifth, a quarter, a third, half"** — Reported by Abu Dawud, authenticated by Al-Albani.
+- The Prophet ﷺ said: **"A man finishes his prayer and only a tenth of it is recorded for him, a ninth, an eighth, a seventh, a sixth, a fifth, a quarter, a third, half"** — Abu Dawud (796), graded hasan by Al-Albani.
 
 > 📌 **Benefit:** The reward of prayer depends on humility and presence of heart. One who prays with his body only loses most of the reward.
 

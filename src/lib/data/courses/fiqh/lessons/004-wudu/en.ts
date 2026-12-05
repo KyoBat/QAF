@@ -38,9 +38,8 @@ export const content = `# 📜 Ablution (Wudu) — The Key to Prayer
 > *"Wudu is a simple act with great reward; it is the key to prayer."*
 > — *Al-Muwatta*
 
-> **Ibn Rushd** (may Allah have mercy on him) said:
-> *"The obligatory acts of Wudu according to the Malikis are six: washing the face, washing the hands, wiping the head, washing the feet, order, and continuity."*
-> — *Bidayat Al-Mujtahid*
+> **Summary of the Maliki school:**
+> The obligatory acts of Wudu are seven: intention, washing the face, washing the arms up to the elbows, wiping the whole head, washing the feet up to the ankles, rubbing (dalk), and continuity (muwalah); order (tartib) is a Sunnah.
 
 ---
 
@@ -124,12 +123,12 @@ export const content = `# 📜 Ablution (Wudu) — The Key to Prayer
 | Issue | 🟡 Maliki | 🟢 Hanafi | 🔵 Shafi'i | 🟣 Hanbali |
 |-------|-----------|-----------|------------|------------|
 | **Intention** | Pillar | Not a pillar | Pillar | Pillar |
-| **Order** | Obligatory | Sunnah | Obligatory | Obligatory |
+| **Order** | Sunnah | Sunnah | Obligatory | Obligatory |
 | **Continuity** | Obligatory | Sunnah | Sunnah | Obligatory |
-| **Mouth & nose rinsing** | Sunnah | Obligatory | Sunnah | Obligatory |
+| **Mouth & nose rinsing** | Sunnah | Sunnah (obligatory in Ghusl) | Sunnah | Obligatory |
 | **Touching woman** | Nullifies with desire | Doesn't nullify | Nullifies absolutely | Nullifies with desire |
 
-> 💡 **Maliki Position:** Order and continuity are obligations because the Prophet ﷺ said: **"Begin with what Allah began with."**
+> 💡 **Maliki Position:** Continuity is obligatory when one remembers and is able; order is a Sunnah. The hadith "Begin with what Allah began with" concerns the sa'y between Safa and Marwa (an-Nasa'i 2962).
 
 ---
 

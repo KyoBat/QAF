@@ -93,10 +93,12 @@ Quand on dit à Abū Bakr qu'il avait payé trop cher, il répondit :
 
 À Médine, le Prophète ﷺ chercha comment appeler les gens à la prière.
 
-Après le rêve de 'Abdullāh ibn Zayd sur l'adhān, le Prophète ﷺ dit :
+'Umar proposa d'envoyer quelqu'un appeler à la prière, et le Prophète ﷺ dit :
 
-> **« قُمْ يَا بِلَالُ فَنَادِ بِالصَّلَاةِ »**
-> "Lève-toi, ô Bilāl, et appelle à la prière."
+> **« يَا بِلاَلُ قُمْ فَنَادِ بِالصَّلاَةِ »**
+> "Ô Bilāl, lève-toi et appelle à la prière." [al-Bukhārī 604]
+
+Puis, après le rêve de 'Abdullāh ibn Zayd, le Prophète ﷺ lui demanda d'enseigner l'adhān à Bilāl, « car sa voix porte plus que la tienne » [Abū Dāwūd 499].
 
 Sa voix magnifique résonna pour la **première fois** dans le ciel de Médine.
 
