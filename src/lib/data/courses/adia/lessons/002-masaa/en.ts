@@ -88,24 +88,33 @@ From 'Ā'ishah — may Allah be pleased with her:
 
 ---
 
-## 🤲 ④ Invocation 4: Ḥasbiya Allāh
+## 🤲 ④ Invocation 4: A'ūdhu bi-kalimāti Allāh at-tāmmāt (I seek refuge in the perfect words of Allah)
 
-> **🟡 ﴿ حَسْبِيَ اللَّهُ لَا إِلَٰهَ إِلَّا هُوَ عَلَيْهِ تَوَكَّلْتُ وَهُوَ رَبُّ الْعَرْشِ الْعَظِيمِ ﴾ 🟡**
+> **🟢 « أَعُوذُ بِكَلِمَاتِ اللَّهِ التَّامَّاتِ مِنْ شَرِّ مَا خَلَقَ » 🟢**
 >
-> **📖 Reference:** [At-Tawbah: 129]
->
-> **🔢 Repetitions:** 🟡 **Seven times (×7) — number reported from Abū ad-Dardā', not established from the Prophet ﷺ**
+> **🔢 Repetitions:** 🟢 **Once (×1) — the hadith in Muslim sets no number**
+
+#### English Translation
+
+**« I seek refuge in the perfect words of Allah from the evil of what He has created. »**
 
 #### 📚 Source
 
 | Reference | Number | Authenticity |
 |-----------|--------|--------------|
-| **The Noble Qur'an** | At-Tawbah: 129 | ✅ Qur'an |
-| **Sunan Abī Dāwūd** | 5081 | ⚠️ Saying of Abū ad-Dardā', graded fabricated (mawḍū') by al-Albānī |
+| **Ṣaḥīḥ Muslim** | 2709 | ✅ Authentic |
 
-#### 💎 Merit of Ḥasbiya Allāh
+#### 💎 A Protection for the Night
 
-⚠️ **Clarification**: these words are a verse of the Qur'an (At-Tawbah 129) and are good to repeat. However, the merit of saying them seven times morning and evening is not an established saying of the Prophet ﷺ: Abū Dāwūd (5081) reports it from Abū ad-Dardā', and al-Albānī grades it fabricated (mawḍū').
+Abū Hurayra رضي الله عنه reported:
+
+> **« جَاءَ رَجُلٌ إِلَى النَّبِيِّ ﷺ فَقَالَ: يَا رَسُولَ اللَّهِ، مَا لَقِيتُ مِنْ عَقْرَبٍ لَدَغَتْنِي الْبَارِحَةَ! قَالَ: « أَمَا لَوْ قُلْتَ حِينَ أَمْسَيْتَ: أَعُوذُ بِكَلِمَاتِ اللَّهِ التَّامَّاتِ مِنْ شَرِّ مَا خَلَقَ، لَمْ تَضُرَّكَ » »**
+
+*A man came to the Prophet ﷺ and said: "O Messenger of Allah, what pain I suffered from a scorpion that stung me last night!" He said: "Had you said when evening came: 'I seek refuge in the perfect words of Allah from the evil of what He has created', it would not have harmed you."*
+
+[Muslim 2709]
+
+💡 The same words are also said when stopping at a place: "Nothing will harm him until he leaves that place" [Muslim 2708, from Khawla bint Ḥakīm].
 
 ---
 
@@ -151,24 +160,36 @@ The Prophet ﷺ said: "Whoever recites this invocation during the day with firm 
 
 ---
 
-## 🤲 ⑦ Invocation 7: Raḍītu billāhi Rabbā
+## 🤲 ⑦ Invocation 7: The last two verses of Sūrat al-Baqarah
 
-> **🔵 « رَضِيتُ بِاللَّهِ رَبًّا وَبِالْإِسْلَامِ دِينًا وَبِمُحَمَّدٍ نَبِيًّا » 🔵**
+> **🔵 ﴿ آمَنَ الرَّسُولُ بِمَا أُنْزِلَ إِلَيْهِ مِنْ رَبِّهِ وَالْمُؤْمِنُونَ ۚ كُلٌّ آمَنَ بِاللَّهِ وَمَلَائِكَتِهِ وَكُتُبِهِ وَرُسُلِهِ لَا نُفَرِّقُ بَيْنَ أَحَدٍ مِنْ رُسُلِهِ ۚ وَقَالُوا سَمِعْنَا وَأَطَعْنَا ۖ غُفْرَانَكَ رَبَّنَا وَإِلَيْكَ الْمَصِيرُ ۝ لَا يُكَلِّفُ اللَّهُ نَفْسًا إِلَّا وُسْعَهَا ۚ لَهَا مَا كَسَبَتْ وَعَلَيْهَا مَا اكْتَسَبَتْ ۗ رَبَّنَا لَا تُؤَاخِذْنَا إِنْ نَسِينَا أَوْ أَخْطَأْنَا ۚ رَبَّنَا وَلَا تَحْمِلْ عَلَيْنَا إِصْرًا كَمَا حَمَلْتَهُ عَلَى الَّذِينَ مِنْ قَبْلِنَا ۚ رَبَّنَا وَلَا تُحَمِّلْنَا مَا لَا طَاقَةَ لَنَا بِهِ ۖ وَاعْفُ عَنَّا وَاغْفِرْ لَنَا وَارْحَمْنَا ۚ أَنْتَ مَوْلَانَا فَانْصُرْنَا عَلَى الْقَوْمِ الْكَافِرِينَ ﴾ 🔵**
 >
-> **📖 Reference:** [Sunan Abī Dāwūd: 5072; Sunan at-Tirmidhī: 3389]
+> **📖 Reference:** [Al-Baqarah: 285-286]
 >
-> **🔢 Repetitions:** 🔵 **Three times (×3)**
+> **🔢 Repetitions:** 🔵 **Once (×1), during the night**
+
+#### English Translation
+
+**« The Messenger has believed in what was revealed to him from his Lord, and [so have] the believers. All of them have believed in Allah and His angels and His books and His messengers, [saying], "We make no distinction between any of His messengers." And they say, "We hear and we obey. [We seek] Your forgiveness, our Lord, and to You is the [final] destination." Allah does not charge a soul except [with that within] its capacity. It will have [the consequence of] what [good] it has gained, and it will bear [the consequence of] what [evil] it has earned. "Our Lord, do not impose blame upon us if we have forgotten or erred. Our Lord, and lay not upon us a burden like that which You laid upon those before us. Our Lord, and burden us not with that which we have no ability to bear. And pardon us; and forgive us; and have mercy upon us. You are our protector, so give us victory over the disbelieving people." »** (Saheeh International)
 
 #### 📚 Source
 
 | Reference | Number | Authenticity |
 |-----------|--------|--------------|
-| **Sunan Abī Dāwūd** | 5072 | ⚠️ Weak according to al-Albānī |
-| **Sunan at-Tirmidhī** | 3389 | ⚠️ Weak according to al-Albānī and Shākir; good (ḥasan) according to Bashshār 'Awwād and Zubair 'Alī Zaī |
+| **Ṣaḥīḥ al-Bukhārī** | 5009 | ✅ Authentic |
+| **Ṣaḥīḥ Muslim** | 808 | ✅ Authentic |
 
-#### 💎 Allah's Pleasure on Judgment Day
+#### 💎 Merit of These Two Verses
 
-⚠️ **Disputed authenticity**: al-Albānī grades this hadith weak, other specialists grade it good (ḥasan). The number "three times" appears neither in Abū Dāwūd nor in at-Tirmidhī. Its meaning is confirmed by an authentic hadith: "He has tasted the sweetness of faith who is pleased with Allah as Lord, Islam as religion and Muhammad as Messenger" (Muslim 34).
+Abū Mas'ūd al-Anṣārī رضي الله عنه reported that the Prophet ﷺ said:
+
+> **« مَنْ قَرَأَ بِالْآيَتَيْنِ مِنْ آخِرِ سُورَةِ الْبَقَرَةِ فِي لَيْلَةٍ كَفَتَاهُ »**
+
+*"Whoever recites the last two verses of Sūrat al-Baqarah at night, they will suffice him."*
+
+[al-Bukhārī 5009; Muslim 808]
+
+💡 **"They will suffice him"**: an-Nawawī reports several explanations from the scholars (they take the place of the night prayer, or protect him from Satan and from harm) and concludes that the meaning can include all of them.
 
 ---
 
@@ -214,9 +235,9 @@ This invocation encompasses all types of well-being in this life and the Hereaft
 
 ## 🤲 ⑩ Invocation 10: Allāhumma 'ālim al-ghayb
 
-> **🟢 ﴿ اللَّهُمَّ عَالِمَ الْغَيْبِ وَالشَّهَادَةِ، فَاطِرَ السَّمَاوَاتِ وَالْأَرْضِ، رَبَّ كُلِّ شَيْءٍ وَمَلِيكَهُ، أَشْهَدُ أَنْ لَا إِلَٰهَ إِلَّا أَنْتَ، أَعُوذُ بِكَ مِنْ شَرِّ نَفْسِي، وَمِنْ شَرِّ الشَّيْطَانِ وَشِرْكِهِ، وَأَنْ أَقْتَرِفَ عَلَىٰ نَفْسِي سُوءًا، أَوْ أَجُرَّهُ إِلَىٰ مُسْلِمٍ ﴾ 🟢**
+> **🟢 « اللَّهُمَّ عَالِمَ الْغَيْبِ وَالشَّهَادَةِ، فَاطِرَ السَّمَاوَاتِ وَالْأَرْضِ، رَبَّ كُلِّ شَيْءٍ وَمَلِيكَهُ، أَشْهَدُ أَنْ لَا إِلَٰهَ إِلَّا أَنْتَ، أَعُوذُ بِكَ مِنْ شَرِّ نَفْسِي، وَمِنْ شَرِّ الشَّيْطَانِ وَشِرْكِهِ » 🟢**
 >
-> **📖 Reference:** [Sunan Abī Dāwūd: 5067]
+> **📖 Reference:** [Sunan at-Tirmidhī: 3392; Sunan Abī Dāwūd: 5067]
 >
 > **🔢 Repetitions:** 🟢 **Once (×1)**
 
@@ -226,7 +247,6 @@ This invocation encompasses all types of well-being in this life and the Hereaft
 |-----------|--------|--------------|
 | **Sunan Abī Dāwūd** | 5067 | ✅ Authentic |
 | **Sunan at-Tirmidhī** | 3392 | ✅ Good and authentic |
-| **Musnad Ahmad** | 23033 | ✅ Authentic |
 
 #### 💎 The Triple Refuge
 
@@ -416,10 +436,10 @@ According to Abū Hurayrah — may Allah be pleased with him — the Prophet ﷺ
 | 1️⃣ | **Āyat al-Kursī** | 1 | Protection from devils all night |
 | 2️⃣ | **Al-Mu'awwidhāt + Al-Ikhlāṣ** | 3 | Suffice for everything |
 | 3️⃣ | **Amsaynā wa amsā al-mulku lillāh** | 1 | Good of the night and protection |
-| 4️⃣ | **Ḥasbiya Allāh...** | — | Verse At-Tawbah 129 (the ×7 is not established) |
+| 4️⃣ | **A'ūdhu bi-kalimāti Allāh at-tāmmāt** | 1 | Protection from the evil of creatures for the night |
 | 5️⃣ | **Bismillāhi alladhī lā yaḍurru** | 3 | Protection from all harm |
 | 6️⃣ | **Sayyid al-Istighfār** | 1 | Paradise for one who dies believing in it |
-| 7️⃣ | **Raḍītu billāhi Rabbā** | — | Disputed authenticity (weak according to al-Albānī) |
+| 7️⃣ | **Last two verses of al-Baqarah** | 1 | They suffice him for the night |
 | 8️⃣ | **Subḥān Allāh wa biḥamdih** | 100 | Erasure of sins |
 | 9️⃣ | **Allāhumma innī as'aluka al-'āfiyah** | 1 | Comprehensive well-being |
 | 🔟 | **Allāhumma 'ālim al-ghayb** | 1 | Protection from soul and Satan |

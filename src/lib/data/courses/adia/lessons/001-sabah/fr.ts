@@ -136,38 +136,38 @@ D'après 'Ā'ishah — qu'Allah l'agrée :
 
 ---
 
-## 🤲 ④ Invocation 4 : Hasbiya Allāh (Allah Me Suffit)
+## 🤲 ④ Invocation 4 : Allāhumma 'ālim al-ghayb (l'invocation enseignée à Abū Bakr)
 
-> **🟡 « حَسْبِيَ اللَّهُ لَا إِلَٰهَ إِلَّا هُوَ، عَلَيْهِ تَوَكَّلْتُ، وَهُوَ رَبُّ الْعَرْشِ الْعَظِيمِ » 🟡**
+> **🟢 « اللَّهُمَّ عَالِمَ الْغَيْبِ وَالشَّهَادَةِ، فَاطِرَ السَّمَاوَاتِ وَالْأَرْضِ، رَبَّ كُلِّ شَيْءٍ وَمَلِيكَهُ، أَشْهَدُ أَنْ لَا إِلَٰهَ إِلَّا أَنْتَ، أَعُوذُ بِكَ مِنْ شَرِّ نَفْسِي، وَمِنْ شَرِّ الشَّيْطَانِ وَشِرْكِهِ » 🟢**
 >
-> **🔢 Répétitions:** 🟡 **Sept fois (×7) — nombre rapporté d'Abū ad-Dardā', non établi du Prophète ﷺ**
+> **🔢 Répétitions:** 🟢 **Une fois (×1) — le matin, le soir et au coucher**
 
 #### Traduction Française
 
-**« Allah me suffit. Il n'y a de divinité digne d'adoration que Lui. En Lui je place ma confiance, et Il est le Seigneur du Trône Immense. »**
+**« Ô Allah, Connaisseur de l'invisible et du visible, Créateur des cieux et de la terre, Seigneur et Souverain de toute chose ! J'atteste qu'il n'y a de divinité digne d'adoration que Toi. Je cherche refuge auprès de Toi contre le mal de mon âme, contre le mal de Satan et contre l'association (shirk) à laquelle il appelle. »**
 
 #### 📚 Source
 
 | Référence | Numéro | Authenticité |
 |-----------|--------|--------------|
-| **Le Coran** | at-Tawba, 129 | ✅ Verset du Coran |
-| **Sunan Abī Dāwūd** | 5081 | ⚠️ Parole d'Abū ad-Dardā', jugée inventée (mawḍū') par al-Albānī |
+| **Jāmi' at-Tirmidhī** | 3392 | ✅ « Ḥasan ṣaḥīḥ » selon at-Tirmidhī |
+| **Sunan Abī Dāwūd** | 5067 | ✅ Authentique (ṣaḥīḥ selon al-Albānī) |
 
-⚠️ **Mise au point** : ces mots sont un verset du Coran (at-Tawba, 129), qu'il est bon de répéter. En revanche, le mérite « sept fois, matin et soir » n'est pas une parole établie du Prophète ﷺ : Abū Dāwūd (5081) le rapporte comme parole d'Abū ad-Dardā', et al-Albānī le juge inventé (mawḍū').
+#### 💎 Une Invocation Demandée par Abū Bakr
 
-#### 💎 Mérite de Cette Invocation
+Abū Hurayra رضي الله عنه rapporte qu'**Abū Bakr aṣ-Ṣiddīq** demanda au Prophète ﷺ de lui enseigner des paroles à dire le matin et le soir :
 
-Abū Dāwūd rapporte cette parole d'**Abū ad-Dardā'**, et non du Prophète ﷺ :
+> **« قَالَ أَبُو بَكْرٍ: يَا رَسُولَ اللَّهِ، مُرْنِي بِشَيْءٍ أَقُولُهُ إِذَا أَصْبَحْتُ وَإِذَا أَمْسَيْتُ، قَالَ: « قُلِ: اللَّهُمَّ عَالِمَ الْغَيْبِ وَالشَّهَادَةِ، فَاطِرَ السَّمَاوَاتِ وَالْأَرْضِ، رَبَّ كُلِّ شَيْءٍ وَمَلِيكَهُ، أَشْهَدُ أَنْ لَا إِلَٰهَ إِلَّا أَنْتَ، أَعُوذُ بِكَ مِنْ شَرِّ نَفْسِي، وَمِنْ شَرِّ الشَّيْطَانِ وَشِرْكِهِ »، قَالَ: « قُلْهُ إِذَا أَصْبَحْتَ وَإِذَا أَمْسَيْتَ وَإِذَا أَخَذْتَ مَضْجَعَكَ » »**
 
-> **« Celui qui dit le matin et le soir : "Hasbiya Allāh lā ilāha illā huwa 'alayhi tawakkaltu wa huwa rabbu al-'arshi al-'aẓīm" sept fois, Allah lui suffira dans ses préoccupations de ce monde et de l'au-delà. »**
+*« Ô Messager d'Allah, enseigne-moi quelque chose à dire le matin et le soir. » Il répondit : « Dis : […] », puis : « Dis-le le matin, le soir et quand tu te couches. »*
 
-[Abū Dāwūd 5081 — jugée inventée (mawḍū') par al-Albānī : ce mérite ne doit pas être attribué au Prophète ﷺ]
+[at-Tirmidhī 3392 ; Abū Dāwūd 5067]
 
-#### 🌟 Dans le Coran
-
-Allah Le Très-Haut dit par la bouche des croyants :
-
-**﴿ حَسْبُنَا اللَّهُ وَنِعْمَ الْوَكِيلُ ﴾** « Allah nous suffit, et quel excellent garant ! » [Āl 'Imrān: 173]
+| Refuge | Sens |
+|--------|------|
+| **Contre le mal de l'âme** | Ses penchants et ses passions |
+| **Contre le mal de Satan** | Ses suggestions et ses tentations |
+| **Contre son association (shirk)** | Ce à quoi il appelle : associer autre chose à Allah |
 
 ---
 
@@ -248,38 +248,39 @@ Le Prophète ﷺ a dit :
 
 ---
 
-## 🤲 ⑦ Invocation 7 : Raḍītu billāhi Rabbā (J'agrée Allah comme Seigneur)
+## 🤲 ⑦ Invocation 7 : Lā ilāha illā Allāh waḥdahu lā sharīka lah (cent fois)
 
-> **🔵 « رَضِيتُ بِاللَّهِ رَبًّا، وَبِالْإِسْلَامِ دِينًا، وَبِمُحَمَّدٍ ﷺ نَبِيًّا » 🔵**
+> **🔵 « لَا إِلَٰهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ، وَهُوَ عَلَىٰ كُلِّ شَيْءٍ قَدِيرٌ » 🔵**
 >
-> **🔢 Répétitions:** 🔵 **Trois fois (×3)**
+> **🔢 Répétitions:** 🔵 **Cent fois (×100) dans la journée — idéalement le matin, puisque sa protection dure « jusqu'au soir »**
 
 #### Traduction Française
 
-**« J'agrée Allah comme Seigneur, l'Islam comme religion, et Muhammad ﷺ comme Prophète. »**
+**« Il n'y a de divinité digne d'adoration qu'Allah, Seul, sans associé. À Lui la royauté, à Lui la louange, et Il est capable de toute chose. »**
 
 #### 📚 Source
 
 | Référence | Numéro | Authenticité |
 |-----------|--------|--------------|
-| **Sunan Abī Dāwūd** | 5072 | ⚠️ Faible selon al-Albānī |
-| **Sunan at-Tirmidhī** | 3389 | ⚠️ Faible selon al-Albānī et Shākir ; bon (ḥasan) selon Bashshār 'Awwād et Zubair 'Alī Zaī |
-
-⚠️ **Authenticité discutée** : al-Albānī juge ce hadith faible, d'autres spécialistes le jugent bon (ḥasan). Le nombre « trois fois » ne figure ni chez Abū Dāwūd ni chez at-Tirmidhī. Le sens est, lui, confirmé par un hadith authentique : « Il a goûté la saveur de la foi, celui qui agrée Allah comme Seigneur, l'Islam comme religion et Muhammad comme Messager » (Muslim 34).
+| **Ṣaḥīḥ al-Bukhārī** | 3293 | ✅ Authentique |
+| **Ṣaḥīḥ Muslim** | 2691 | ✅ Authentique |
 
 #### 💎 Mérite de Cette Invocation
 
-D'après Abū Dāwūd et at-Tirmidhī (authenticité discutée) :
+Abū Hurayra رضي الله عنه rapporte que le Messager d'Allah ﷺ a dit :
 
-> **« Celui qui dit le matin : "Raḍītu billāhi Rabbā, wa bil-islāmi dīnā, wa bi-Muḥammadin ﷺ nabiyyā", il sera du devoir d'Allah de le satisfaire le Jour de la Résurrection. »**
+> **« مَنْ قَالَ: لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ، وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ، فِي يَوْمٍ مِائَةَ مَرَّةٍ، كَانَتْ لَهُ عَدْلَ عَشْرِ رِقَابٍ، وَكُتِبَتْ لَهُ مِائَةُ حَسَنَةٍ، وَمُحِيَتْ عَنْهُ مِائَةُ سَيِّئَةٍ، وَكَانَتْ لَهُ حِرْزًا مِنَ الشَّيْطَانِ يَوْمَهُ ذَلِكَ حَتَّى يُمْسِيَ، وَلَمْ يَأْتِ أَحَدٌ بِأَفْضَلَ مِمَّا جَاءَ بِهِ، إِلَّا أَحَدٌ عَمِلَ أَكْثَرَ مِنْ ذَلِكَ »**
 
-[Abū Dāwūd 5072, at-Tirmidhī 3389 — faible selon al-Albānī, bon selon d'autres]
+*« Celui qui dit cent fois dans une journée : "Lā ilāha illā Allāh waḥdahu lā sharīka lah, lahu al-mulk wa lahu al-ḥamd, wa huwa 'alā kulli shay'in qadīr", cela équivaut pour lui à l'affranchissement de dix esclaves ; cent bonnes actions lui sont inscrites, cent mauvaises actions lui sont effacées, et ce sera pour lui une protection contre Satan ce jour-là jusqu'au soir. Personne ne viendra avec mieux que lui, sauf celui qui en aura fait davantage. »*
 
-#### 🌟 Les Trois Piliers de l'Agrément
+[al-Bukhārī 3293 ; Muslim 2691]
 
-1. **L'agrément d'Allah comme Seigneur** : Pas d'association avec Lui
-2. **L'agrément de l'Islam comme religion** : Pas de recherche d'autre religion
-3. **L'agrément de Muhammad ﷺ comme Prophète** : Pas de suivi d'un autre
+| Récompense | Pour cent fois |
+|------------|----------------|
+| **Affranchissement** | L'équivalent de dix esclaves |
+| **Bonnes actions** | Cent inscrites |
+| **Mauvaises actions** | Cent effacées |
+| **Protection** | Contre Satan, ce jour-là jusqu'au soir |
 
 ---
 
@@ -389,10 +390,10 @@ D'après Abū Hurayrah — qu'Allah l'agrée — le Prophète ﷺ a dit :
 |---------|----------|
 | **Semaine 1** | Mémoriser Āyat al-Kursī + Al-Mu'awwidhāt |
 | **Semaine 2** | Ajouter : « Aṣbaḥnā wa aṣbaḥa al-mulku lillāh » |
-| **Semaine 3** | Ajouter : « Ḥasbiya Allāh » (verset at-Tawba 129) |
+| **Semaine 3** | Ajouter : « Allāhumma 'ālim al-ghayb » (l'invocation d'Abū Bakr) |
 | **Semaine 4** | Ajouter : « Bismillāhi alladhī lā yaḍurru » (3 fois) |
 | **Semaine 5** | Ajouter : Sayyid al-Istighfār |
-| **Semaine 6** | Ajouter : « Raḍītu billāhi Rabbā » (authenticité discutée) |
+| **Semaine 6** | Ajouter : « Lā ilāha illā Allāh waḥdahu… » (×100) |
 | **Semaine 7** | Ajouter : « Subḥān Allāh wa biḥamdih » (100 fois) |
 
 ---
@@ -506,10 +507,10 @@ L'essentiel : **La régularité**.
 | 1️⃣ | **Āyat al-Kursī** | 1 | Protection contre le démon |
 | 2️⃣ | **Al-Mu'awwidhāt + Al-Ikhlāṣ** | 3 | Suffisent contre toute chose |
 | 3️⃣ | **Aṣbaḥnā wa aṣbaḥa al-mulku lillāh** | 1 | Bien du jour et protection |
-| 4️⃣ | **Ḥasbiya Allāh...** | — | Verset at-Tawba 129 (le ×7 n'est pas établi) |
+| 4️⃣ | **Allāhumma 'ālim al-ghayb...** | 1 | Refuge contre le mal de l'âme et de Satan |
 | 5️⃣ | **Bismillāhi alladhī lā yaḍurru** | 3 | Protection complète |
 | 6️⃣ | **Sayyid al-Istighfār** | 1 | Le Paradis pour qui meurt en y croyant fermement |
-| 7️⃣ | **Raḍītu billāhi Rabbā** | — | Authenticité discutée (faible selon al-Albānī) |
+| 7️⃣ | **Lā ilāha illā Allāh waḥdahu...** | 100 | Protection contre Satan jusqu'au soir |
 | 8️⃣ | **Subḥān Allāh wa biḥamdih** | 100 | Effacement des péchés |
 
 **⏱️ Durée totale** : Environ 10-15 minutes

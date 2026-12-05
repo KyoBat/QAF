@@ -112,34 +112,33 @@ D'après 'Ā'ishah — qu'Allah l'agrée :
 
 ---
 
-## 🤲 ④ Invocation 4 : Hasbiya Allāh (Allah Me Suffit)
+## 🤲 ④ Invocation 4 : A'ūdhu bi-kalimāti Allāh at-tāmmāt (Je cherche refuge dans les paroles parfaites d'Allah)
 
-#### Texte Arabe avec Tashkīl Complet
-
-> **🟡 « حَسْبِيَ اللَّهُ لَا إِلَٰهَ إِلَّا هُوَ، عَلَيْهِ تَوَكَّلْتُ، وَهُوَ رَبُّ الْعَرْشِ الْعَظِيمِ » 🟡**
+> **🟢 « أَعُوذُ بِكَلِمَاتِ اللَّهِ التَّامَّاتِ مِنْ شَرِّ مَا خَلَقَ » 🟢**
 >
-> **🔢 Répétitions:** 🟡 **Sept fois (×7) — nombre rapporté d'Abū ad-Dardā', non établi du Prophète ﷺ**
+> **🔢 Répétitions:** 🟢 **Une fois (×1) — le hadith de Muslim ne fixe pas de nombre**
 
 #### Traduction Française
 
-**« Allah me suffit. Il n'y a de divinité digne d'adoration que Lui. En Lui je place ma confiance, et Il est le Seigneur du Trône Immense. »**
+**« Je cherche refuge dans les paroles parfaites d'Allah contre le mal de ce qu'Il a créé. »**
 
 #### 📚 Source
 
 | Référence | Numéro | Authenticité |
 |-----------|--------|--------------|
-| **Le Coran** | at-Tawba, 129 | ✅ Verset du Coran |
-| **Sunan Abī Dāwūd** | 5081 | ⚠️ Parole d'Abū ad-Dardā', jugée inventée (mawḍū') par al-Albānī |
+| **Ṣaḥīḥ Muslim** | 2709 | ✅ Authentique |
 
-⚠️ **Mise au point** : ces mots sont un verset du Coran (at-Tawba, 129), qu'il est bon de répéter. En revanche, le mérite « sept fois, matin et soir » n'est pas une parole établie du Prophète ﷺ : Abū Dāwūd (5081) le rapporte comme parole d'Abū ad-Dardā', et al-Albānī le juge inventé (mawḍū').
+#### 💎 Une Protection pour la Nuit
 
-#### 💎 Mérite du Tawakkul
+Abū Hurayra رضي الله عنه rapporte :
 
-Abū Dāwūd rapporte cette parole d'**Abū ad-Dardā'**, et non du Prophète ﷺ :
+> **« جَاءَ رَجُلٌ إِلَى النَّبِيِّ ﷺ فَقَالَ: يَا رَسُولَ اللَّهِ، مَا لَقِيتُ مِنْ عَقْرَبٍ لَدَغَتْنِي الْبَارِحَةَ! قَالَ: « أَمَا لَوْ قُلْتَ حِينَ أَمْسَيْتَ: أَعُوذُ بِكَلِمَاتِ اللَّهِ التَّامَّاتِ مِنْ شَرِّ مَا خَلَقَ، لَمْ تَضُرَّكَ » »**
 
-> **« Celui qui dit le matin et le soir : "Hasbiya Allāh lā ilāha illā huwa 'alayhi tawakkaltu wa huwa rabbu al-'arshi al-'aẓīm" sept fois, Allah lui suffira dans ses préoccupations de ce monde et de l'au-delà. »**
+*Un homme vint au Prophète ﷺ et dit : « Ô Messager d'Allah, quelle douleur m'a causée un scorpion qui m'a piqué cette nuit ! » Il répondit : « Si tu avais dit en entrant dans le soir : "Je cherche refuge dans les paroles parfaites d'Allah contre le mal de ce qu'Il a créé", il ne t'aurait pas nui. »*
 
-[Abū Dāwūd 5081 — jugée inventée (mawḍū') par al-Albānī : ce mérite ne doit pas être attribué au Prophète ﷺ]
+[Muslim 2709]
+
+💡 Les mêmes paroles se disent aussi en s'arrêtant dans un lieu : « Rien ne lui nuira jusqu'à ce qu'il quitte cet endroit » [Muslim 2708, d'après Khawla bint Ḥakīm].
 
 ---
 
@@ -209,34 +208,36 @@ Le Prophète ﷺ a dit :
 
 ---
 
-## 🤲 ⑦ Invocation 7 : Raḍītu billāhi rabbā (J'agrée Allah comme Seigneur)
+## 🤲 ⑦ Invocation 7 : Les deux derniers versets de sourate al-Baqara
 
-#### Texte Arabe avec Tashkīl Complet
-
-> **🔵 « رَضِيتُ بِاللَّهِ رَبًّا، وَبِالْإِسْلَامِ دِينًا، وَبِمُحَمَّدٍ ﷺ نَبِيًّا » 🔵**
+> **🔵 ﴿ آمَنَ الرَّسُولُ بِمَا أُنْزِلَ إِلَيْهِ مِنْ رَبِّهِ وَالْمُؤْمِنُونَ ۚ كُلٌّ آمَنَ بِاللَّهِ وَمَلَائِكَتِهِ وَكُتُبِهِ وَرُسُلِهِ لَا نُفَرِّقُ بَيْنَ أَحَدٍ مِنْ رُسُلِهِ ۚ وَقَالُوا سَمِعْنَا وَأَطَعْنَا ۖ غُفْرَانَكَ رَبَّنَا وَإِلَيْكَ الْمَصِيرُ ۝ لَا يُكَلِّفُ اللَّهُ نَفْسًا إِلَّا وُسْعَهَا ۚ لَهَا مَا كَسَبَتْ وَعَلَيْهَا مَا اكْتَسَبَتْ ۗ رَبَّنَا لَا تُؤَاخِذْنَا إِنْ نَسِينَا أَوْ أَخْطَأْنَا ۚ رَبَّنَا وَلَا تَحْمِلْ عَلَيْنَا إِصْرًا كَمَا حَمَلْتَهُ عَلَى الَّذِينَ مِنْ قَبْلِنَا ۚ رَبَّنَا وَلَا تُحَمِّلْنَا مَا لَا طَاقَةَ لَنَا بِهِ ۖ وَاعْفُ عَنَّا وَاغْفِرْ لَنَا وَارْحَمْنَا ۚ أَنْتَ مَوْلَانَا فَانْصُرْنَا عَلَى الْقَوْمِ الْكَافِرِينَ ﴾ 🔵**
 >
-> **🔢 Répétitions:** 🔵 **Trois fois (×3)**
+> **📖 Référence :** [al-Baqara : 285-286]
+>
+> **🔢 Répétitions:** 🔵 **Une fois (×1), dans la nuit**
 
 #### Traduction Française
 
-**« J'agrée Allah comme Seigneur, l'Islam comme religion, et Muhammad ﷺ comme Prophète. »**
+**« Le Messager a cru en ce qu'on a fait descendre vers lui venant de son Seigneur, et aussi les croyants : tous ont cru en Allah, en Ses anges, à Ses livres et en Ses messagers ; (en disant) : « Nous ne faisons aucune distinction entre Ses messagers. » Et ils ont dit : « Nous avons entendu et obéi. Seigneur, nous implorons Ton pardon. C'est à Toi que sera le retour. » Allah n'impose à aucune âme une charge supérieure à sa capacité. Elle sera récompensée du bien qu'elle aura fait, punie du mal qu'elle aura fait. Seigneur, ne nous châtie pas s'il nous arrive d'oublier ou de commettre une erreur. Seigneur ! Ne nous charge pas d'un fardeau lourd comme Tu as chargé ceux qui vécurent avant nous. Seigneur ! Ne nous impose pas ce que nous ne pouvons supporter, efface nos fautes, pardonne-nous et fais-nous miséricorde. Tu es notre Maître, accorde-nous donc la victoire sur les peuples mécréants. »** (trad. Hamidullah)
 
 #### 📚 Source
 
 | Référence | Numéro | Authenticité |
 |-----------|--------|--------------|
-| **Sunan Abī Dāwūd** | 5072 | ⚠️ Faible selon al-Albānī |
-| **Sunan at-Tirmidhī** | 3389 | ⚠️ Faible selon al-Albānī et Shākir ; bon (ḥasan) selon Bashshār 'Awwād et Zubair 'Alī Zaī |
+| **Ṣaḥīḥ al-Bukhārī** | 5009 | ✅ Authentique |
+| **Ṣaḥīḥ Muslim** | 808 | ✅ Authentique |
 
-⚠️ **Authenticité discutée** : al-Albānī juge ce hadith faible, d'autres spécialistes le jugent bon (ḥasan). Le nombre « trois fois » ne figure ni chez Abū Dāwūd ni chez at-Tirmidhī. Le sens est, lui, confirmé par un hadith authentique : « Il a goûté la saveur de la foi, celui qui agrée Allah comme Seigneur, l'Islam comme religion et Muhammad comme Messager » (Muslim 34).
+#### 💎 Mérite de Ces Deux Versets
 
-#### 💎 La Récompense de l'Agrément
+Abū Mas'ūd al-Anṣārī رضي الله عنه rapporte que le Prophète ﷺ a dit :
 
-D'après Abū Dāwūd et at-Tirmidhī (authenticité discutée) :
+> **« مَنْ قَرَأَ بِالْآيَتَيْنِ مِنْ آخِرِ سُورَةِ الْبَقَرَةِ فِي لَيْلَةٍ كَفَتَاهُ »**
 
-> **« Celui qui dit le matin et le soir : "Raḍītu billāhi rabbā, wa bil-islāmi dīnā, wa bi-Muḥammadin ﷺ nabiyyā", il sera du devoir d'Allah de le satisfaire le Jour de la Résurrection. »**
+*« Celui qui récite les deux derniers versets de sourate al-Baqara dans une nuit, ils lui suffisent. »*
 
-[Abū Dāwūd 5072, at-Tirmidhī 3389 — faible selon al-Albānī, bon selon d'autres]
+[al-Bukhārī 5009 ; Muslim 808]
+
+💡 **« Ils lui suffisent »** : an-Nawawī rapporte plusieurs explications des savants (ils lui tiennent lieu de prière de nuit, ou le protègent de Satan et des malheurs) et conclut que le sens peut englober le tout.
 
 ---
 
@@ -419,7 +420,10 @@ Cette invocation magnifique englobe :
 | 1️⃣ | **Āyat al-Kursī** | 1 | Protection toute la nuit |
 | 2️⃣ | **Al-Mu'awwidhāt + Al-Ikhlāṣ** | 3 | Suffisent contre toute chose |
 | 3️⃣ | **Amsaynā wa amsā al-mulku lillāh** | 1 | Bien de la nuit et protection |
-| 4-8 | *Comme le matin* | Variable | Voir leçon 1 |
+| 4️⃣ | **A'ūdhu bi-kalimāti Allāh at-tāmmāt** | 1 | Protection contre le mal des créatures pour la nuit |
+| 5-6 | *Comme le matin* | Variable | Voir leçon 1 |
+| 7️⃣ | **Les deux derniers versets d'al-Baqara** | 1 | Ils lui suffisent pour la nuit |
+| 8️⃣ | *Comme le matin* | 100 | Voir leçon 1 |
 | 9️⃣ | **Allāhumma innī as'aluka al-'āfiyah** | 1 | Bien-être global |
 
 **⏱️ Durée totale** : Environ 12-15 minutes
