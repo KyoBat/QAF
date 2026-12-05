@@ -125,7 +125,7 @@ Islamic history is full of **women scholar jurists** who contributed to the tran
 | Scholar | Those she authorized |
 |---------|---------------------|
 | **Karima al-Marwaziyya** | Al-Khatib al-Baghdadi |
-| **Zaynab bint al-Kamal** | Al-Dhahabi, Ibn Hajar |
+| **Zaynab bint al-Kamal** | Al-Dhahabi |
 | **Umm al-Darda** | 'Abd al-Malik ibn Marwan |
 
 ### 2. Teaching in Mosques

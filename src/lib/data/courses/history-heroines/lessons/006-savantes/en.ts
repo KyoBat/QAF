@@ -207,7 +207,7 @@ After the death of the Prophet ﷺ, then Abū Bakr:
 | **Location** | Damascus |
 | **Specialty** | Hadith, ijāzāt |
 | **Rank** | Final link in precious chains |
-| **Students** | Al-Dhahabī, Ibn Ḥajar, Al-Sakhāwī learned from her or her peers |
+| **Students** | Ibn Ḥajar al-‘Asqalānī received from her |
 
 ---
 

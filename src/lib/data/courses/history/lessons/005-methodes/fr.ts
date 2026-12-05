@@ -97,7 +97,7 @@ Médine était la ville du Prophète ﷺ. Les descendants des Compagnons y vivai
 
 Si les habitants de Médine pratiquent quelque chose **de génération en génération**, c'est une preuve aussi forte qu'un hadith.
 
-> **Exemple** : L'adhān de Médine ne contient pas "الصلاة خير من النوم" dans l'iqāma, contrairement à certains hadiths. Mālik suit la pratique médinoise.
+> **Exemple** : dans l'iqāma, Mālik ne dit « قد قامت الصلاة » qu'une seule fois, comme on le faisait à Médine, alors que les hanafites et d'autres la répètent deux fois en s'appuyant sur d'autres hadiths. Mālik suit la pratique médinoise.
 
 **Raisonnement** : Des milliers de personnes ont vu le Prophète ﷺ prier. Cette transmission collective est plus fiable qu'un hadith isolé.
 
@@ -270,9 +270,10 @@ Si les imams avaient tous copié les uns les autres, on pourrait douter. Leurs d
 ### 3. Profondeur du Fiqh
 Les débats entre écoles ont **approfondi** la compréhension des textes.
 
-> « اخْتِلَافُ أُمَّتِي رَحْمَةٌ »
-> "La divergence de ma communauté est une miséricorde."
-> — (Attribué au Prophète ﷺ, débattu)
+> « إِذَا حَكَمَ الْحَاكِمُ فَاجْتَهَدَ ثُمَّ أَصَابَ فَلَهُ أَجْرَانِ، وَإِذَا حَكَمَ فَاجْتَهَدَ ثُمَّ أَخْطَأَ فَلَهُ أَجْرٌ »
+> « Si le juge fait l'effort d'interprétation et tombe juste, il a deux récompenses ; s'il se trompe, il a une récompense. » — [al-Bukhārī 7352]
+>
+> *La parole « اخْتِلَافُ أُمَّتِي رَحْمَةٌ » n'a pas de chaîne connue : on ne l'attribue pas au Prophète ﷺ.*
 
 ---
 

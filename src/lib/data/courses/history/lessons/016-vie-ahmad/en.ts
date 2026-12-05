@@ -84,7 +84,7 @@ He is **the Imam of Ahl al-Sunna wal-Jama'a**, the author of the great Musnad, a
 
 **Ahmad** *(with faith)*: "For a single hadith from the Messenger of Allah ﷺ, I would cross the desert."
 
-*According to chroniclers, he collected hundreds of thousands of hadiths, and selected around 30,000 for his Musnad.*
+*According to chroniclers, he collected hundreds of thousands of hadiths, and selected about 27,000 for his Musnad (over 30,000 with repetitions).*
 
 </div>
 
@@ -113,7 +113,7 @@ He is **the Imam of Ahl al-Sunna wal-Jama'a**, the author of the great Musnad, a
 | Information | Details |
 |-------------|---------|
 | **Name** | Al-Musnad |
-| **Number of hadiths** | Over 30,000 hadiths |
+| **Number of hadiths** | About 27,000 (over 30,000 with repetitions) |
 | **Method** | Arranged by Companions' names |
 | **Sources** | Selected from hundreds of thousands of hadiths |
 

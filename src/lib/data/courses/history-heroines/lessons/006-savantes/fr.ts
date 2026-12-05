@@ -207,7 +207,7 @@ Après la mort du Prophète ﷺ, puis d'Abū Bakr :
 | **Lieu** | Damas |
 | **Spécialité** | Hadith, ijāzāt |
 | **Rang** | Dernier maillon de chaînes précieuses |
-| **Élèves** | Al-Dhahabī, Ibn Ḥajar, Al-Sakhāwī apprirent d'elle ou de ses pairs |
+| **Élèves** | Ibn Ḥajar al-‘Asqalānī reçut d'elle |
 
 ---
 

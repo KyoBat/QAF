@@ -7,10 +7,10 @@
 
 export const content = `# 🔗 شُيُوخُهُمُ الْمُشْتَرَكُونَ — Leurs Maîtres Communs
 
-> **« الْعِلْمُ سِلْسِلَةٌ، فَانْظُرُوا عَمَّنْ تَأْخُذُونَ »**
+> **« إِنَّ هَذَا الْعِلْمَ دِينٌ، فَانْظُرُوا عَمَّنْ تَأْخُذُونَ دِينَكُمْ »**
 > 
-> "La science est une chaîne [de transmission]. Regardez de qui vous prenez votre savoir."
-> — **Imam Mālik ibn Anas**
+> « Cette science est une religion : regardez donc de qui vous prenez votre religion. »
+> — **Muḥammad ibn Sīrīn** (introduction du Ṣaḥīḥ de Muslim), parole que l'Imam Mālik reprenait
 
 ---
 
@@ -149,7 +149,7 @@ Ce qui rend notre histoire encore plus fascinante, c'est que **les imams eux-mê
 
 🟡 **Mālik** fut le maître principal de 🔵 **al-Shāfi'ī**.
 
-Al-Shāfi'ī arriva à Médine à l'âge de 20 ans, ayant **déjà mémorisé le Muwaṭṭa'** ! Il étudia avec Mālik pendant environ **9 ans** jusqu'à la mort de ce dernier.
+Al-Shāfi'ī arriva jeune à Médine (vers 163 H selon le récit retenu dans ce cours), ayant **déjà mémorisé le Muwaṭṭa'** ! Il étudia avec Mālik jusqu'à la mort de ce dernier, en **179 H**.
 
 > « مَا لِأَحَدٍ عَلَيَّ مِنَّةٌ بَعْدَ رَسُولِ اللَّهِ ﷺ مِثْلُ مَا لِمَالِكٍ »
 > 
@@ -177,7 +177,7 @@ Al-Shāfi'ī a passé **deux ans** à Bagdad avec al-Shaybānī, étudiant en pr
 
 🔵 **Al-Shāfi'ī** fut l'un des maîtres de 🟣 **Aḥmad ibn Ḥanbal**.
 
-Quand al-Shāfi'ī arriva à Bagdad, le jeune Aḥmad (alors âgé d'environ 20 ans) fut ébloui par sa méthodologie. Il devint son élève assidu.
+Quand al-Shāfi'ī arriva à Bagdad, Aḥmad (alors âgé d'environ 31 ans) fut ébloui par sa méthodologie. Il devint son élève assidu.
 
 > « كَانَ الشَّافِعِيُّ كَالشَّمْسِ لِلدُّنْيَا وَكَالْعَافِيَةِ لِلْبَدَنِ »
 > 

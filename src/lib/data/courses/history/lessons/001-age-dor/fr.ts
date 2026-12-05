@@ -39,7 +39,7 @@ En l'espace de **161 ans** (80-241 H), quatre hommes ont posé les fondations du
 | **41 H** | Début du califat Omeyyade (Mu'āwiya) |
 | **80 H** | 🟢 Naissance d'Abū Ḥanīfa à Koufa |
 | **93 H** | 🟡 Naissance de Mālik à Médine |
-| **95 H** | Mort du dernier Compagnon (Anas ibn Mālik) |
+| **~100-110 H** | Mort du dernier Compagnon, Abū aṭ-Ṭufayl (Anas ibn Mālik meurt vers 93 H) |
 | **132 H** | Chute des Omeyyades, début des Abbassides |
 | **150 H** | 🟢 Mort d'Abū Ḥanīfa / 🔵 Naissance de Shāfi'ī |
 | **164 H** | 🟣 Naissance d'Aḥmad à Bagdad |
@@ -69,7 +69,7 @@ En l'espace de **161 ans** (80-241 H), quatre hommes ont posé les fondations du
 | 🔵 **Shāfi'ī** | Élève de **Mālik** (2 générations) |
 | 🟣 **Aḥmad** | Élève de **Shāfi'ī** (3 générations) |
 
-> 💡 En 95 H, le dernier Compagnon meurt. Abū Ḥanīfa a **15 ans**. Il a vu la génération bénie !
+> 💡 Vers 100-110 H meurt le dernier Compagnon. Abū Ḥanīfa, né en 80 H, a connu la fin de la génération bénie !
 
 ### 2️⃣ L'Expansion de l'Islam
 
@@ -89,7 +89,7 @@ L'Empire s'étend de l'Espagne à la Chine. Chaque région apporte ses questions
 C'est dans ce contexte que :
 - 🟡 **Mālik** compile le **Muwaṭṭa'** (premier livre de Fiqh/Hadith)
 - 🔵 **Shāfi'ī** écrit **Ar-Risāla** (première codification des Uṣūl)
-- 🟣 **Aḥmad** compile le **Musnad** (30 000 hadiths)
+- 🟣 **Aḥmad** compile le **Musnad** (environ 27 000 hadiths, plus de 30 000 avec les répétitions)
 
 ---
 
@@ -152,7 +152,7 @@ C'est dans ce contexte que :
 | **Profession** | Marchand | Savant/Mufti | Savant voyageur | Muhaddith |
 | **Époque** | Omeyyades | Omeyyades/Abbassides | Abbassides | Abbassides |
 | **Durée de vie** | 70 ans | 86 ans | 54 ans | 77 ans |
-| **Hadiths compilés** | — | 1 700 (Muwaṭṭa') | — | 30 000 (Musnad) |
+| **Hadiths compilés** | — | 1 700 (Muwaṭṭa') | — | ~27 000 (Musnad) |
 
 ---
 

@@ -5,8 +5,9 @@
 
 export const content = `# 👩‍🏫 Women in the Lives of the Imams
 
-> **"Paradise is under the feet of mothers"**
-> — **Hadith [Nasāʾī 3104, ḥasan]**
+> **"فَالْزَمْهَا فَإِنَّ الْجَنَّةَ تَحْتَ رِجْلَيْهَا"**
+> "Stay with her, for Paradise is beneath her feet." — the Prophet ﷺ, to a man who wanted to go to battle while his mother was alive
+> — **[an-Nasāʾī 3104, hasan sahih]**
 
 ---
 

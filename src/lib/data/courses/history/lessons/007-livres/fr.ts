@@ -7,8 +7,9 @@
 
 export const content = `# 📚 Leurs Livres — مُؤَلَّفَاتُهُمُ العَظِيمَةُ
 
-> **«L'encre des savants pèsera plus lourd que le sang des martyrs le Jour du Jugement.»**
-> — **Parole attribuée** aux pieux prédécesseurs
+> **﴿ يَرْفَعِ اللَّهُ الَّذِينَ آمَنُوا مِنْكُمْ وَالَّذِينَ أُوتُوا الْعِلْمَ دَرَجَاتٍ ﴾**
+> « Allah élèvera en degrés ceux d'entre vous qui ont cru et ceux qui ont reçu le savoir. »
+> — [Al-Mujādila : 11]
 
 ---
 
@@ -204,7 +205,7 @@ Pourtant, son école a produit une littérature juridique immense.
 | Aspect | Détail |
 |--------|--------|
 | **Type** | Collection de hadiths |
-| **Taille** | ~27,000 hadiths |
+| **Taille** | ~27 000 hadiths (plus de 30 000 avec les répétitions) |
 | **Organisation** | Par Compagnon (pas par sujet) |
 | **Éditeur final** | Son fils 'Abdullāh |
 

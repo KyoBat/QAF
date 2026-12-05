@@ -125,7 +125,7 @@ L'histoire islamique regorge de **femmes juristes savantes** qui ont contribué 
 | Savante | Ceux qu'elle a autorisés |
 |---------|-------------------------|
 | **Karima al-Marwaziyya** | Al-Khatib al-Baghdadi |
-| **Zaynab bint al-Kamal** | Al-Dhahabi, Ibn Hajar |
+| **Zaynab bint al-Kamal** | Al-Dhahabi |
 | **Umm al-Darda** | 'Abd al-Malik ibn Marwan |
 
 ### 2. Enseignement dans les Mosquées

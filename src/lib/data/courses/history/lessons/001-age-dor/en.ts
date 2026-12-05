@@ -38,7 +38,7 @@ In just **161 years** (80-241 AH), four men laid the foundations of Islamic Fiqh
 | **41 AH** | Beginning of Umayyad Caliphate (Mu'āwiya) |
 | **80 AH** | 🟢 Birth of Abū Ḥanīfa in Kufa |
 | **93 AH** | 🟡 Birth of Mālik in Medina |
-| **95 AH** | Death of the last Companion (Anas ibn Mālik) |
+| **~100-110 AH** | Death of the last Companion, Abū aṭ-Ṭufayl (Anas ibn Mālik died around 93 AH) |
 | **132 AH** | Fall of Umayyads, beginning of Abbasids |
 | **150 AH** | 🟢 Death of Abū Ḥanīfa / 🔵 Birth of Shāfi'ī |
 | **164 AH** | 🟣 Birth of Aḥmad in Baghdad |
@@ -68,7 +68,7 @@ In just **161 years** (80-241 AH), four men laid the foundations of Islamic Fiqh
 | 🔵 **Shāfi'ī** | Student of **Mālik** (2 generations) |
 | 🟣 **Aḥmad** | Student of **Shāfi'ī** (3 generations) |
 
-> 💡 In 95 AH, the last Companion died. Abū Ḥanīfa was **15 years old**. He saw the blessed generation!
+> 💡 Around 100-110 AH the last Companion died. Abū Ḥanīfa, born in 80 AH, knew the end of the blessed generation!
 
 ### 2️⃣ The Expansion of Islam
 
@@ -88,7 +88,7 @@ The Empire stretched from Spain to China. Each region brought its questions:
 In this context:
 - 🟡 **Mālik** compiled the **Muwaṭṭa'** (first book of Fiqh/Hadith)
 - 🔵 **Shāfi'ī** wrote **Ar-Risāla** (first codification of Uṣūl)
-- 🟣 **Aḥmad** compiled the **Musnad** (30,000 hadiths)
+- 🟣 **Aḥmad** compiled the **Musnad** (about 27,000 hadiths, over 30,000 with repetitions)
 
 ---
 
@@ -147,7 +147,7 @@ In this context:
 | **Profession** | Merchant | Scholar/Mufti | Traveling scholar | Muhaddith |
 | **Era** | Umayyad | Umayyad/Abbasid | Abbasid | Abbasid |
 | **Lifespan** | 70 years | 86 years | 54 years | 77 years |
-| **Hadiths compiled** | — | 1,700 (Muwaṭṭa') | — | 30,000 (Musnad) |
+| **Hadiths compiled** | — | 1,700 (Muwaṭṭa') | — | ~27,000 (Musnad) |
 
 ---
 

@@ -5,8 +5,9 @@
 
 export const content = `# 👩‍🏫 Les Femmes dans la Vie des Imams
 
-> **« Le Paradis est sous les pieds des mères »**
-> — **Hadith [Nasāʾī 3104, ḥasan]**
+> **« فَالْزَمْهَا فَإِنَّ الْجَنَّةَ تَحْتَ رِجْلَيْهَا »**
+> « Reste auprès d'elle, car le Paradis est sous ses pieds. » — le Prophète ﷺ, à un homme qui voulait partir combattre et qui avait encore sa mère
+> — **[an-Nasāʾī 3104, hasan sahih]**
 
 ---
 

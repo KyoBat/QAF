@@ -7,8 +7,9 @@
 
 export const content = `# ⚔️ Critiques et Défenses — انْتِقَادَاتٌ وَدِفَاعَات
 
-> **« La divergence de ma communauté est une miséricorde. »**
-> — **Hadith** rapporté par al-Bayhaqī (authenticité débattue)
+> **﴿ فَإِنْ تَنَازَعْتُمْ فِي شَيْءٍ فَرُدُّوهُ إِلَى اللَّهِ وَالرَّسُولِ ﴾**
+> « Puis, si vous vous disputez en quoi que ce soit, renvoyez-le à Allah et au Messager. »
+> — [An-Nisā' : 59]
 
 ---
 

@@ -253,7 +253,7 @@ Son *Mukhtaṣar* est un **résumé magistral** du fiqh shafi'i, devenu la base 
 
 L'élève le plus **proche** d'al-Shāfi'ī en Égypte. Il lui succéda à la tête du cercle d'étude.
 
-**Son martyre** : Lors de la *Miḥna*, il refusa de dire que le Coran était créé. Il mourut **enchaîné** dans une prison de Bagdad, comme son condisciple Aḥmad ibn Ḥanbal.
+**Son martyre** : Lors de la *Miḥna*, il refusa de dire que le Coran était créé. Il mourut **enchaîné** dans une prison de Bagdad, éprouvé comme son condisciple Aḥmad ibn Ḥanbal, qui fut, lui, libéré.
 
 ---
 

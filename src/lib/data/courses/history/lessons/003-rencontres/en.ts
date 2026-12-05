@@ -28,10 +28,10 @@ In this lesson, we will relive these **historic moments**, understand what happe
 |---------|----------|--------|-------------|
 | 🟢 Abū Ḥanīfa ↔ 🟡 Mālik | Medina / Mecca | ~150 AH | ✅ Yes |
 | 🟢 Abū Ḥanīfa ↔ 🔵 Al-Shāfi'ī | — | — | ❌ No (Abū Ḥanīfa died when Shāfi'ī was 4) |
-| 🟡 Mālik ↔ 🔵 Al-Shāfi'ī | Medina | 163-179 AH | ✅ Yes (9 years of study) |
+| 🟡 Mālik ↔ 🔵 Al-Shāfi'ī | Medina | 163-179 AH | ✅ Yes (until Mālik's death in 179 AH) |
 | 🟡 Mālik ↔ 🟣 Aḥmad | — | — | ❌ No (no direct meeting documented) |
 | 🔵 Al-Shāfi'ī ↔ 🟣 Aḥmad | Baghdad | 195-199 AH | ✅ Yes (several years) |
-| 🟢 Abū Ḥanīfa ↔ 🟣 Aḥmad | — | — | ❌ No (64 years apart) |
+| 🟢 Abū Ḥanīfa ↔ 🟣 Aḥmad | — | — | ❌ No (84 years apart: Abū Ḥanīfa died 14 years before Aḥmad was born) |
 
 ---
 
@@ -129,7 +129,7 @@ These two giants met, debated, then **parted with mutual respect**. Neither accu
 
 ### The Years of Study (163-179 AH)
 
-Al-Shāfi'ī stayed with Mālik for about **9 years**, until the master's death. During these years:
+Al-Shāfi'ī stayed with Mālik **until the master's death** (179 AH). During these years:
 
 - He studied the *Muwaṭṭa'* in depth with its author
 - He absorbed the Medinan methodology
@@ -204,15 +204,15 @@ It was the meeting of two worlds:
 
 *Someone raised the question of testimony in court...*
 
-**🔵 Al-Shāfi'ī:** "The hadith of the Prophet ﷺ requires two Muslim witnesses. Less than that is not permissible."
+**🔵 Al-Shāfi'ī:** "The Prophet ﷺ judged on the basis of a single witness together with the claimant's oath [Muslim 1712]."
 
-**🟢 Al-Shaybānī:** "But in Abū Ḥanīfa's school, we have cases where one witness with an oath suffices."
+**🟢 Al-Shaybānī:** "For us, in Abū Ḥanīfa's school, two witnesses are required: that is the number set by the Qur'an (al-Baqara 282)."
 
-**🔵 Al-Shāfi'ī:** "Show me your hadith."
+**🔵 Al-Shāfi'ī:** "The hadith does not contradict the Qur'an: it adds another means of proof."
 
-**🟢 Al-Shaybānī:** "It's based on *qiyās* and the practice of Iraq. We have an *athar* from 'Alī, may Allah be pleased with him."
+**🟢 Al-Shaybānī:** "Adding to the text of the Qur'an by a hadith reported by a single narrator amounts to changing it."
 
-**🔵 Al-Shāfi'ī:** "*Qiyās* cannot override an explicit text."
+**🔵 Al-Shāfi'ī:** "An authentic Sunna is applied, even if reported by one narrator: it explains the Qur'an."
 
 **🟢 Al-Shaybānī:** "But the text requires interpretation in some cases..."
 
@@ -413,7 +413,7 @@ Al-Shāfi'ī developed what Mālik taught him. Aḥmad refined what al-Shāfi'ī
 | Encounter | Duration | Impact |
 |-----------|----------|--------|
 | 🟢 Abū Ḥanīfa ↔ 🟡 Mālik | A few days | Mutual respect despite methodological differences |
-| 🟡 Mālik → 🔵 Al-Shāfi'ī | ~9 years | Formation of the Shafi'i foundation |
+| 🟡 Mālik → 🔵 Al-Shāfi'ī | until 179 AH | Formation of the Shafi'i foundation |
 | 🔵 Al-Shāfi'ī ↔ Al-Shaybānī | ~2 years | Medina-Kufa synthesis |
 | 🔵 Al-Shāfi'ī → 🟣 Aḥmad | ~4 years | Transmission of methodology |
 

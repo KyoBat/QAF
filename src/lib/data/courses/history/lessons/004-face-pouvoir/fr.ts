@@ -40,7 +40,7 @@ Il a vu la révolution abbasside renverser les Omeyyades — un bouleversement s
 
 *Le calife al-Manṣūr convoqua Abū Ḥanīfa dans son palais impérial. Les courtisans s'écartèrent respectueusement pour laisser passer le savant.*
 
-**👑 Al-Manṣūr :** « Ô Abū Ḥanīfa ! Je te nomme Qāḍī al-Quḍāt de tout l'empire. Tu seras le juge suprême de Bagdad — le poste judiciaire le plus élevé. »
+**👑 Al-Manṣūr :** « Ô Abū Ḥanīfa ! Je te nomme juge de Bagdad, la capitale de l'empire. »
 
 *Un honneur immense. Mais le visage d'Abū Ḥanīfa resta impassible.*
 
@@ -255,7 +255,7 @@ Mais **Aḥmad refusa**.
 
 Le calife **al-Mu'taṣim** (successeur d'al-Ma'mūn) ordonna qu'on fouette Aḥmad jusqu'à ce qu'il cède ou meure.
 
-Pendant **deux ans** (de 220 à 222 H), Aḥmad fut emprisonné et fouetté régulièrement.
+Pendant **environ vingt-huit mois** (jusqu'en 221 H), Aḥmad fut emprisonné ; sous al-Mu'taṣim, il fut fouetté jusqu'à perdre connaissance.
 
 Un témoin raconta :
 
@@ -269,7 +269,7 @@ Certains disent qu'il reçut **plus de 80 coups** en une seule session.
 
 **⛓️ Dans les Cachots — Deux Ans de Torture**
 
-*Pendant deux ans, Aḥmad fut fouetté régulièrement. On lui donna tant de coups qu'il s'évanouissait. Quand il reprenait conscience, on recommençait.*
+*Sous al-Mu'taṣim, Aḥmad fut fouetté. On lui donna tant de coups qu'il s'évanouissait. Quand il reprenait conscience, on recommençait.*
 
 *Un jour, un bourreau s'approcha :*
 
@@ -287,7 +287,7 @@ Certains disent qu'il reçut **plus de 80 coups** en une seule session.
 
 ### La Libération
 
-En **222 H**, le calife al-Mu'taṣim, peut-être honteux ou craignant l'opinion publique, libéra Aḥmad.
+En **221 H**, le calife al-Mu'taṣim, peut-être honteux ou craignant l'opinion publique, libéra Aḥmad.
 
 La Miḥna continua sous le calife suivant, mais Aḥmad fut laissé tranquille.
 

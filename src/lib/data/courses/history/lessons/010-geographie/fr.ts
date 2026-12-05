@@ -7,8 +7,11 @@
 
 export const content = `# 🗺️ La Géographie des Écoles — جُغْرَافِيَةُ المَذَاهِبِ
 
-> **«Voyagez à la recherche du savoir, même jusqu'en Chine.»**
-> — **Parole attribuée** au Prophète ﷺ
+> **« مَنْ سَلَكَ طَرِيقًا يَلْتَمِسُ فِيهِ عِلْمًا سَهَّلَ اللَّهُ لَهُ بِهِ طَرِيقًا إِلَى الْجَنَّةِ »**
+> « Celui qui emprunte un chemin pour y chercher un savoir, Allah lui facilite par là un chemin vers le Paradis. »
+> — **Le Prophète ﷺ** [Muslim 2699]
+>
+> *La parole souvent citée « Cherchez le savoir, même jusqu'en Chine » est sans fondement : on ne l'attribue pas au Prophète ﷺ.*
 
 ---
 

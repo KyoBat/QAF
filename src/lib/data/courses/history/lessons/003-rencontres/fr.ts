@@ -30,10 +30,10 @@ Dans cette leçon, nous allons revivre ces **moments historiques**, comprendre c
 |-----------|------|---------|------------|
 | 🟢 Abū Ḥanīfa ↔ 🟡 Mālik | Médine / La Mecque | ~150 H | ✅ Oui |
 | 🟢 Abū Ḥanīfa ↔ 🔵 Al-Shāfi'ī | — | — | ❌ Non (Abū Ḥanīfa mort quand Shāfi'ī avait 4 ans) |
-| 🟡 Mālik ↔ 🔵 Al-Shāfi'ī | Médine | 163-179 H | ✅ Oui (9 ans d'études) |
+| 🟡 Mālik ↔ 🔵 Al-Shāfi'ī | Médine | 163-179 H | ✅ Oui (jusqu'à la mort de Mālik en 179 H) |
 | 🟡 Mālik ↔ 🟣 Aḥmad | — | — | ❌ Non (pas de rencontre directe attestée) |
 | 🔵 Al-Shāfi'ī ↔ 🟣 Aḥmad | Bagdad | 195-199 H | ✅ Oui (plusieurs années) |
-| 🟢 Abū Ḥanīfa ↔ 🟣 Aḥmad | — | — | ❌ Non (64 ans d'écart) |
+| 🟢 Abū Ḥanīfa ↔ 🟣 Aḥmad | — | — | ❌ Non (84 ans d'écart : Abū Ḥanīfa mourut 14 ans avant la naissance d'Aḥmad) |
 
 ---
 
@@ -131,7 +131,7 @@ Ces deux géants se sont rencontrés, ont débattu, puis **sont repartis en se r
 
 ### Les Années d'Études (163-179 H)
 
-Al-Shāfi'ī resta auprès de Mālik pendant environ **9 ans**, jusqu'à la mort du maître. Pendant ces années :
+Al-Shāfi'ī resta auprès de Mālik **jusqu'à la mort du maître** (179 H). Pendant ces années :
 
 - Il étudia le *Muwaṭṭa'* en profondeur avec son auteur
 - Il absorba la méthodologie médinoise
@@ -207,15 +207,15 @@ C'était la rencontre de deux mondes :
 
 *Quelqu'un posa la question du témoignage en justice...*
 
-**🔵 Al-Shāfi'ī :** « Le hadith du Prophète ﷺ exige deux témoins musulmans. Moins que cela n'est pas permis. »
+**🔵 Al-Shāfi'ī :** « Le Prophète ﷺ a jugé sur la base d'un seul témoin accompagné du serment du demandeur [Muslim 1712]. »
 
-**🟢 Al-Shaybānī :** « Mais dans l'école d'Abū Ḥanīfa, nous avons des cas où un seul témoin avec serment suffit. »
+**🟢 Al-Shaybānī :** « Chez nous, dans l'école d'Abū Ḥanīfa, il faut deux témoins : c'est le nombre fixé par le Coran (al-Baqara 282). »
 
-**🔵 Al-Shāfi'ī :** « Montre-moi ton hadith. »
+**🔵 Al-Shāfi'ī :** « Le hadith ne contredit pas le Coran : il ajoute un autre moyen de preuve. »
 
-**🟢 Al-Shaybānī :** « C'est basé sur le *qiyās* et la pratique d'Irak. Nous avons un *athar* de 'Alī, qu'Allah l'agrée. »
+**🟢 Al-Shaybānī :** « Ajouter au texte du Coran par un hadith rapporté par un seul, c'est le modifier. »
 
-**🔵 Al-Shāfi'ī :** « Le *qiyās* ne peut pas primer sur le texte explicite. »
+**🔵 Al-Shāfi'ī :** « Une Sunna authentique s'applique, même rapportée par un seul : elle explique le Coran. »
 
 **🟢 Al-Shaybānī :** « Mais le texte nécessite une interprétation dans certains cas... »
 
@@ -428,7 +428,7 @@ Al-Shāfi'ī a développé ce que Mālik lui a enseigné. Aḥmad a affiné ce q
 | Rencontre | Durée | Impact |
 |-----------|-------|--------|
 | 🟢 Abū Ḥanīfa ↔ 🟡 Mālik | Quelques jours | Respect mutuel malgré différences méthodologiques |
-| 🟡 Mālik → 🔵 Al-Shāfi'ī | ~9 ans | Formation de la base shafi'ite |
+| 🟡 Mālik → 🔵 Al-Shāfi'ī | jusqu'en 179 H | Formation de la base shafi'ite |
 | 🔵 Al-Shāfi'ī ↔ Al-Shaybānī | ~2 ans | Synthèse Médine-Koufa |
 | 🔵 Al-Shāfi'ī → 🟣 Aḥmad | ~4 ans | Transmission de la méthodologie |
 

@@ -4,7 +4,8 @@
 
 export const content = `# 🤝 Au-delà des Madhahib : L'Unité de la Oumma
 
-> **« La divergence de ma communauté est une miséricorde »**
+> **﴿ وَاعْتَصِمُوا بِحَبْلِ اللَّهِ جَمِيعًا وَلَا تَفَرَّقُوا ﴾**
+> « Et cramponnez-vous tous ensemble au câble d'Allah et ne soyez pas divisés. » — [Āl 'Imrān : 103]
 
 ---
 
@@ -22,7 +23,7 @@ Les quatre madhabs ne sont pas des sectes en conflit, mais des interprétations 
 
 **Allah dit :**
 
-﴾ Et si ton Seigneur l'avait voulu, Il aurait fait des gens une seule communauté. Or, ils ne cessent de diverger ﴿
+« Et si ton Seigneur l'avait voulu, Il aurait fait des gens une seule communauté. Or, ils ne cessent de diverger »
 
 *[Hud: 118]*
 
@@ -113,7 +114,6 @@ Puis Malik dit à ses élèves : **« Je n'ai jamais vu quelqu'un de plus savant
 |-----------|---------------|
 | **Abu Hanifa pria dans la mosquée du Prophète ﷺ** | Derrière des imams médinois (malikites) |
 | **Al-Shafi'i abandonna le qunut au fajr** | Pria derrière un hanafite à Bagdad |
-| **Ahmad pria derrière al-Ma'mun** | Malgré leur désaccord sur la création du Coran |
 
 ### La Règle Pratique
 

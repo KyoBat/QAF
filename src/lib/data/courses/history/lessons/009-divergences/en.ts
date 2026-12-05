@@ -7,8 +7,9 @@
 
 export const content = `# ⚖️ Scholarly Perspectives — آراء المَذَاهِب
 
-> **"The difference of opinion in my community is a mercy."**
-> — **Saying attributed** (authenticity debated, but the meaning is true)
+> **"إِذَا حَكَمَ الْحَاكِمُ فَاجْتَهَدَ ثُمَّ أَصَابَ فَلَهُ أَجْرَانِ، وَإِذَا حَكَمَ فَاجْتَهَدَ ثُمَّ أَخْطَأَ فَلَهُ أَجْرٌ"**
+> "When a judge strives to reach a ruling and is right, he has two rewards; when he strives and errs, he has one reward."
+> — **The Prophet ﷺ** [al-Bukhārī 7352, Muslim 1716]
 
 ---
 

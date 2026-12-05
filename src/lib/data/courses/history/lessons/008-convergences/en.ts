@@ -8,7 +8,7 @@
 export const content = `# 🤝 Points of Convergence — نِقَاطُ الاتِّفَاقِ
 
 > **"My community will never agree upon error."**
-> — **The Prophet ﷺ** (reported by al-Tirmidhī and Ibn Mājah)
+> — **The Prophet ﷺ** [at-Tirmidhī 2167] — each chain is weak on its own; some scholars consider them strengthened together
 
 ---
 

@@ -7,8 +7,9 @@
 
 export const content = `# ⚔️ Criticisms and Defenses — انْتِقَادَاتٌ وَدِفَاعَات
 
-> **"The divergence of my community is a mercy."**
-> — **Hadith** reported by al-Bayhaqī (authenticity debated)
+> **﴿ فَإِنْ تَنَازَعْتُمْ فِي شَيْءٍ فَرُدُّوهُ إِلَى اللَّهِ وَالرَّسُولِ ﴾**
+> "And if you disagree over anything, refer it to Allah and the Messenger."
+> — [An-Nisā': 59]
 
 ---
 

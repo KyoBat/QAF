@@ -95,7 +95,7 @@ Medina was the city of the Prophet ﷺ. Descendants of the Companions still live
 
 If the people of Medina practice something **generation after generation**, it's proof as strong as a hadith.
 
-> **Example**: The Medinan adhān doesn't include "prayer is better than sleep" in the iqāma, despite some hadiths. Mālik follows Medinan practice.
+> **Example**: in the iqāma, Mālik says "qad qāmati ṣ-ṣalāh" only once, as was done in Medina, while the Hanafis and others repeat it twice based on other hadiths. Mālik follows Medinan practice.
 
 **Reasoning**: Thousands of people saw the Prophet ﷺ pray. This collective transmission is more reliable than an isolated hadith.
 

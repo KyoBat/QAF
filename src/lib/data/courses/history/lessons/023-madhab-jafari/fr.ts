@@ -49,7 +49,7 @@ Ja'far al-Sadiq ← Muhammad al-Baqir ← Ali Zayn al-'Abidin ← Al-Husayn ← 
 | **Abu Hanifa** | L'a fréquenté et rapporté de lui, dit : « Je n'ai vu personne de plus savant en fiqh que lui » |
 | **Malik** | A rapporté de lui, dit : « Aucun œil n'a vu ni aucune oreille n'a entendu quelqu'un de meilleur que Ja'far al-Sadiq » |
 | **Ahmad ibn Hanbal** | A rapporté de lui dans le Musnad |
-| **Al-Bukhari et Muslim** | Ont rapporté de lui dans les Sahihs |
+| **Muslim** | A rapporté de lui dans son Sahih (al-Bukhārī, dans al-Adab al-Mufrad) |
 
 ---
 
@@ -192,8 +192,8 @@ Ja'far al-Sadiq ← Muhammad al-Baqir ← Ali Zayn al-'Abidin ← Al-Husayn ← 
 
 **Les Sunnites aiment Ahl al-Bayt :**
 
-« Je vous laisse deux choses précieuses : le Livre d'Allah et ma famille, les gens de ma maison. »
-*[Rapporté par Muslim]*
+« Je laisse parmi vous deux choses de poids : la première est le Livre d'Allah, où se trouvent la guidée et la lumière ; prenez le Livre d'Allah et attachez-vous-y… Et les gens de ma maison : je vous rappelle Allah au sujet des gens de ma maison. » (trois fois)
+*[Muslim 2408]*
 
 Les Sunnites :
 - Aiment Ahl al-Bayt

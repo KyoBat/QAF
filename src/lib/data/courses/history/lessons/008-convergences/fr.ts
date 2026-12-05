@@ -8,7 +8,7 @@
 export const content = `# 🤝 Points de Convergence — نِقَاطُ الاتِّفَاقِ
 
 > **«Ma communauté ne s'accordera jamais sur l'erreur.»**
-> — **Le Prophète ﷺ** (rapporté par al-Tirmidhī et Ibn Mājah)
+> — **Le Prophète ﷺ** [at-Tirmidhī 2167] — chaînes faibles prises une à une, que des savants jugent renforcées par leur ensemble
 
 ---
 

@@ -253,7 +253,7 @@ His *Mukhtaṣar* is a **masterful summary** of Shafi'i fiqh, becoming the basis
 
 The student **closest** to al-Shāfi'ī in Egypt. He succeeded him as head of the study circle.
 
-**His martyrdom**: During the *Miḥna*, he refused to say the Quran was created. He died **in chains** in a Baghdad prison, like his fellow student Aḥmad ibn Ḥanbal.
+**His martyrdom**: During the *Miḥna*, he refused to say the Quran was created. He died **in chains** in a Baghdad prison, tried like his fellow student Aḥmad ibn Ḥanbal, who, unlike him, was released.
 
 ---
 

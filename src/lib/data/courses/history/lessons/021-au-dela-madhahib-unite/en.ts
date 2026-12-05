@@ -4,7 +4,8 @@
 
 export const content = `# 🤝 Beyond the Madhabs: Unity of the Ummah
 
-> **"The divergence of my community is a mercy"**
+> **﴿ وَاعْتَصِمُوا بِحَبْلِ اللَّهِ جَمِيعًا وَلَا تَفَرَّقُوا ﴾**
+> "And hold firmly to the rope of Allah all together and do not become divided." — [Āl 'Imrān: 103]
 
 ---
 
@@ -22,7 +23,7 @@ The four madhabs are not warring sects, but complementary interpretations of one
 
 **Allah says:**
 
-﴾ And if your Lord had willed, He would have made mankind one community. But they will not cease to differ ﴿
+"And if your Lord had willed, He would have made mankind one community. But they will not cease to differ"
 
 *[Hud: 118]*
 
@@ -113,7 +114,6 @@ Then Malik told his students: **"I have never seen anyone more knowledgeable in 
 |-----------|--------------|
 | **Abu Hanifa prayed in the Prophet's Mosque ﷺ** | Behind Medinan (Maliki) imams |
 | **Al-Shafi'i left the qunut in fajr** | Prayed behind a Hanafi in Baghdad |
-| **Ahmad prayed behind al-Ma'mun** | Despite their disagreement on the creation of the Quran |
 
 ### The Practical Rule
 

@@ -7,8 +7,8 @@
 
 export const content = `# 🔗 Their Common Teachers — شُيُوخُهُمُ الْمُشْتَرَكُونَ
 
-> **"Knowledge is a chain [of transmission]. Look at whom you take your knowledge from."**
-> — **Imam Mālik ibn Anas**
+> **"This knowledge is religion, so look at whom you take your religion from."**
+> — **Muḥammad ibn Sīrīn** (introduction to Ṣaḥīḥ Muslim), words Imam Mālik also used
 
 ---
 
@@ -145,7 +145,7 @@ What makes our story even more fascinating is that **the imams themselves taught
 
 🟡 **Mālik** was the main teacher of 🔵 **al-Shāfi'ī**.
 
-Al-Shāfi'ī arrived in Medina at age 20, having **already memorized the Muwaṭṭa'**! He studied with Mālik for about **9 years** until the latter's death.
+Al-Shāfi'ī arrived in Medina young (around 163 AH, the account followed in this course), having **already memorized the Muwaṭṭa'**! He studied with Mālik until the latter's death in **179 AH**.
 
 > "After the Prophet ﷺ, no man has more merit upon me than Mālik."
 > — **Imam al-Shāfi'ī**
@@ -169,7 +169,7 @@ Al-Shāfi'ī spent **two years** in Baghdad with al-Shaybānī, studying in dept
 
 🔵 **Al-Shāfi'ī** was one of the teachers of 🟣 **Aḥmad ibn Ḥanbal**.
 
-When al-Shāfi'ī arrived in Baghdad, the young Aḥmad (then about 20 years old) was dazzled by his methodology. He became his dedicated student.
+When al-Shāfi'ī arrived in Baghdad, Aḥmad (then about 31 years old) was dazzled by his methodology. He became his dedicated student.
 
 > "Al-Shāfi'ī was like the sun for the world and like health for the body."
 > — **Imam Aḥmad**

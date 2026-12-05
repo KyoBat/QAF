@@ -84,7 +84,7 @@ Il est **l'Imam des Gens de la Sunna et de la Communauté**, l'auteur du grand M
 
 **Ahmad** *(avec foi)* : « Pour un seul hadith du Messager d'Allah ﷺ, je traverserais le désert. »
 
-*Selon les chroniqueurs, il collecta des centaines de milliers de hadiths, et en sélectionna environ 30 000 pour son Musnad.*
+*Selon les chroniqueurs, il collecta des centaines de milliers de hadiths, et en sélectionna environ 27 000 pour son Musnad (plus de 30 000 avec les répétitions).*
 
 </div>
 
@@ -113,7 +113,7 @@ Il est **l'Imam des Gens de la Sunna et de la Communauté**, l'auteur du grand M
 | Information | Détails |
 |-------------|---------|
 | **Nom** | Al-Musnad |
-| **Nombre de hadiths** | Plus de 30 000 hadiths |
+| **Nombre de hadiths** | Environ 27 000 (plus de 30 000 avec les répétitions) |
 | **Méthode** | Classé par noms des Compagnons |
 | **Sources** | Sélectionné parmi des centaines de milliers de hadiths |
 

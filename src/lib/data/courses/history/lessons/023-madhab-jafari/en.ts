@@ -49,7 +49,7 @@ Ja'far al-Sadiq ← Muhammad al-Baqir ← Ali Zayn al-'Abidin ← Al-Husayn ← 
 | **Abu Hanifa** | Learned from and narrated from him, said: "I have not seen anyone more knowledgeable in fiqh than him" |
 | **Malik** | Narrated from him, said: "No eye has seen nor ear heard of anyone better than Ja'far al-Sadiq" |
 | **Ahmad ibn Hanbal** | Narrated from him in the Musnad |
-| **Al-Bukhari and Muslim** | Narrated from him in the Sahihs |
+| **Muslim** | Narrated from him in his Sahih (al-Bukhārī, in al-Adab al-Mufrad) |
 
 ---
 
@@ -192,8 +192,8 @@ Ja'far al-Sadiq ← Muhammad al-Baqir ← Ali Zayn al-'Abidin ← Al-Husayn ← 
 
 **Sunnis love Ahl al-Bayt:**
 
-"I leave among you two weighty things: the Book of Allah and my family, the people of my household."
-*[Reported by Muslim]*
+"I leave among you two weighty things: the first is the Book of Allah, in which there is guidance and light, so take hold of the Book of Allah and adhere to it… And the people of my household: I remind you of Allah concerning the people of my household." (three times)
+*[Muslim 2408]*
 
 Sunnis:
 - Love Ahl al-Bayt

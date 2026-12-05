@@ -344,7 +344,7 @@ Avant de chercher le fiqh, il voulut maîtriser la langue arabe.
 | Période | Années | Événements Majeurs |
 |---------|--------|-------------------|
 | **Enfance** | 150-160 H | Naissance orphelin, déménagement à La Mecque |
-| **Formation** | 160-175 H | Hudhayl, Malik, mémorisation du Muwatta |
+| **Formation** | 160-179 H | Hudhayl, Malik, mémorisation du Muwatta |
 | **Voyages** | 175-199 H | Yémen, Bagdad, La Mecque |
 | **Installation** | 199-204 H | Égypte, le nouveau madhab |
 | **Décès** | 204 H | Le Caire, 54 ans |

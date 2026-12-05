@@ -38,7 +38,7 @@ He witnessed the Abbasid revolution overthrow the Umayyads — a bloody upheaval
 
 *The caliph al-Manṣūr summoned Abū Ḥanīfa to his imperial palace. The courtiers stepped aside respectfully to let the scholar pass.*
 
-**👑 Al-Manṣūr:** "O Abū Ḥanīfa! I appoint you Qāḍī al-Quḍāt over the entire empire. You will be the Chief Justice of Baghdad — the highest judicial position."
+**👑 Al-Manṣūr:** "O Abū Ḥanīfa! I appoint you judge of Baghdad, the capital of the empire."
 
 *An immense honor. But Abū Ḥanīfa's face remained impassive.*
 
@@ -251,7 +251,7 @@ But **Aḥmad refused**.
 
 Caliph **al-Mu'taṣim** (al-Ma'mūn's successor) ordered that Aḥmad be flogged until he yielded or died.
 
-For **two years** (from 220 to 222 AH), Aḥmad was imprisoned and regularly flogged.
+For **about twenty-eight months** (until 221 AH), Aḥmad was imprisoned; under al-Mu'taṣim he was flogged until he lost consciousness.
 
 A witness recounted:
 
@@ -265,7 +265,7 @@ Some say he received **more than 80 lashes** in a single session.
 
 **⛓️ In the Dungeons — Two Years of Torture**
 
-*For two years, Aḥmad was flogged regularly. He was given so many lashes that he fainted. When he regained consciousness, they started again.*
+*Under al-Mu'taṣim, Aḥmad was flogged. He was given so many lashes that he fainted. When he regained consciousness, they started again.*
 
 *One day, a torturer approached:*
 
@@ -283,7 +283,7 @@ Some say he received **more than 80 lashes** in a single session.
 
 ### The Liberation
 
-In **222 AH**, caliph al-Mu'taṣim, perhaps ashamed or fearing public opinion, freed Aḥmad.
+In **221 AH**, caliph al-Mu'taṣim, perhaps ashamed or fearing public opinion, freed Aḥmad.
 
 The Miḥna continued under the next caliph, but Aḥmad was left alone.
 

@@ -7,8 +7,9 @@
 
 export const content = `# ⚖️ Points de vue — آراء المَذَاهِب
 
-> **«La différence d'avis de ma communauté est une miséricorde.»**
-> — **Parole attribuée** (authenticité débattue, mais le sens est vrai)
+> **« إِذَا حَكَمَ الْحَاكِمُ فَاجْتَهَدَ ثُمَّ أَصَابَ فَلَهُ أَجْرَانِ، وَإِذَا حَكَمَ فَاجْتَهَدَ ثُمَّ أَخْطَأَ فَلَهُ أَجْرٌ »**
+> « Si le juge fait l'effort d'interprétation et tombe juste, il a deux récompenses ; s'il fait l'effort et se trompe, il a une récompense. »
+> — **Le Prophète ﷺ** [al-Bukhārī 7352, Muslim 1716]
 
 ---
 

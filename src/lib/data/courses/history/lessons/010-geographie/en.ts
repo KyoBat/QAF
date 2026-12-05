@@ -7,8 +7,11 @@
 
 export const content = `# 🗺️ The Geography of the Schools — جُغْرَافِيَةُ المَذَاهِبِ
 
-> **"Seek knowledge even unto China."**
-> — **Saying attributed** to the Prophet ﷺ
+> **"مَنْ سَلَكَ طَرِيقًا يَلْتَمِسُ فِيهِ عِلْمًا سَهَّلَ اللَّهُ لَهُ بِهِ طَرِيقًا إِلَى الْجَنَّةِ"**
+> "Whoever takes a path in search of knowledge, Allah makes easy for him a path to Paradise."
+> — **The Prophet ﷺ** [Muslim 2699]
+>
+> *The often-quoted saying "Seek knowledge even unto China" has no basis: it is not attributed to the Prophet ﷺ.*
 
 ---
 

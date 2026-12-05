@@ -101,8 +101,7 @@ When the Prophet ﷺ descended from the cave of Ḥirā', **terrified** by his f
 
 ### B. The First to Believe
 
-> **Hadith**: "*Khadīja was the first person to believe in Allah and His Messenger.*"
-> — *Reported by Ibn Isḥāq*
+> Ibn Isḥāq reports in his *Sīra*: "*Khadīja was the first person to believe in Allah and His Messenger.*"
 
 She **never hesitated**, **never doubted**.
 

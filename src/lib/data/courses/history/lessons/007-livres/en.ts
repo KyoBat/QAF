@@ -7,8 +7,9 @@
 
 export const content = `# 📚 Their Books — مُؤَلَّفَاتُهُمُ العَظِيمَةُ
 
-> **"The ink of scholars will be weighed against the blood of martyrs on the Day of Judgment."**
-> — **Saying attributed** to the pious predecessors
+> **﴿ يَرْفَعِ اللَّهُ الَّذِينَ آمَنُوا مِنْكُمْ وَالَّذِينَ أُوتُوا الْعِلْمَ دَرَجَاتٍ ﴾**
+> "Allah will raise those who have believed among you and those who were given knowledge, by degrees."
+> — [Al-Mujādilah: 11]
 
 ---
 
@@ -204,7 +205,7 @@ Yet his school produced an immense legal literature.
 | Aspect | Detail |
 |--------|--------|
 | **Type** | Hadith collection |
-| **Size** | ~27,000 hadiths |
+| **Size** | ~27,000 hadiths (over 30,000 with repetitions) |
 | **Organization** | By Companion (not by subject) |
 | **Final editor** | His son 'Abdullāh |
 
