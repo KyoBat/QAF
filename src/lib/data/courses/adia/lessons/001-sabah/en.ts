@@ -140,7 +140,7 @@ According to 'Ā'ishah — may Allah be pleased with her:
 
 > **🟡 « حَسْبِيَ اللَّهُ لَا إِلَٰهَ إِلَّا هُوَ، عَلَيْهِ تَوَكَّلْتُ، وَهُوَ رَبُّ الْعَرْشِ الْعَظِيمِ » 🟡**
 >
-> **🔢 Repetitions:** 🟡 **Seven times (×7)**
+> **🔢 Repetitions:** 🟡 **Seven times (×7) — number reported from Abū ad-Dardā', not established from the Prophet ﷺ**
 
 #### English Translation
 
@@ -150,18 +150,18 @@ According to 'Ā'ishah — may Allah be pleased with her:
 
 | Reference | Number | Authenticity |
 |-----------|--------|--------------|
-| **Sunan Abī Dāwūd** | 5081 | ✅ Good |
-| **Musnad Ahmad** | 3712 | ✅ Good |
+| **The Noble Qur'an** | At-Tawbah: 129 | ✅ Qur'an |
+| **Sunan Abī Dāwūd** | 5081 | ⚠️ Saying of Abū ad-Dardā', graded fabricated (mawḍū') by al-Albānī |
 
-Authenticated as good (ḥasan) by al-Albānī in *Ṣaḥīḥ Abī Dāwūd*.
+⚠️ **Clarification**: these words are a verse of the Qur'an (At-Tawbah 129) and are good to repeat. However, the merit of saying them seven times morning and evening is not an established saying of the Prophet ﷺ: Abū Dāwūd (5081) reports it from Abū ad-Dardā', and al-Albānī grades it fabricated (mawḍū').
 
 #### 💎 Merit of This Supplication
 
-The Prophet ﷺ said:
+Abū Dāwūd reports this as a saying of **Abū ad-Dardā'**, not of the Prophet ﷺ:
 
 > **« Whoever says in the morning and in the evening: "Ḥasbiya Allāh lā ilāha illā huwa 'alayhi tawakkaltu wa huwa rabbu al-'arshi al-'aẓīm" seven times, Allah will suffice him concerning the affairs of this world and the Hereafter. »**
 
-[Reported by Abū Dāwūd and authenticated by al-Albānī]
+[Abū Dāwūd 5081 — graded fabricated (mawḍū') by al-Albānī: this merit must not be attributed to the Prophet ﷺ]
 
 #### 🌟 From the Noble Qur'an
 
@@ -262,19 +262,18 @@ The Prophet ﷺ said:
 
 | Reference | Number | Authenticity |
 |-----------|--------|--------------|
-| **Sunan Abī Dāwūd** | 5072 | ✅ Authentic |
-| **Sunan at-Tirmidhī** | 3389 | ✅ Good and authentic |
-| **Musnad Ahmad** | 15154 | ✅ Authentic |
+| **Sunan Abī Dāwūd** | 5072 | ⚠️ Weak according to al-Albānī |
+| **Sunan at-Tirmidhī** | 3389 | ⚠️ Weak according to al-Albānī and Shākir; good (ḥasan) according to Bashshār 'Awwād and Zubair 'Alī Zaī |
 
-Authenticated by al-Albānī in *Ṣaḥīḥ Abī Dāwūd*.
+⚠️ **Disputed authenticity**: al-Albānī grades this hadith weak, other specialists grade it good (ḥasan). The number "three times" appears neither in Abū Dāwūd nor in at-Tirmidhī. Its meaning is confirmed by an authentic hadith: "He has tasted the sweetness of faith who is pleased with Allah as Lord, Islam as religion and Muhammad as Messenger" (Muslim 34).
 
 #### 💎 Merit of This Supplication
 
-The Prophet ﷺ said:
+According to Abū Dāwūd and at-Tirmidhī (disputed authenticity):
 
 > **« Whoever says in the morning: "Raḍītu billāhi rabbā, wa bil-islāmi dīnā, wa bi-Muḥammadin ﷺ nabiyyā", it becomes a right upon Allah to please him on the Day of Resurrection. »**
 
-[Reported by at-Tirmidhī and authenticated by al-Albānī]
+[Abū Dāwūd 5072, at-Tirmidhī 3389 — weak according to al-Albānī, good according to others]
 
 #### 🌟 The Three Pillars of Contentment
 
@@ -390,10 +389,10 @@ According to Abū Hurayrah — may Allah be pleased with him — the Prophet ﷺ
 |------|------|
 | **Week 1** | Memorize Āyat al-Kursī + Al-Mu'awwidhāt |
 | **Week 2** | Add: Aṣbaḥnā wa aṣbaḥa al-mulku lillāh |
-| **Week 3** | Add: Ḥasbiya Allāh (7 times) |
+| **Week 3** | Add: Ḥasbiya Allāh (verse At-Tawbah 129) |
 | **Week 4** | Add: Bismillāhi alladhī lā yaḍurru (3 times) |
 | **Week 5** | Add: Sayyid al-Istighfār |
-| **Week 6** | Add: Raḍītu billāhi Rabbā (3 times) |
+| **Week 6** | Add: Raḍītu billāhi Rabbā (disputed authenticity) |
 | **Week 7** | Add: Subḥān Allāh wa biḥamdih (100 times) |
 
 ---
@@ -505,10 +504,10 @@ The most important thing: **Consistency**.
 | 1️⃣ | **Āyat al-Kursī** | 1 | Protection from devils |
 | 2️⃣ | **Al-Mu'awwidhāt + Al-Ikhlāṣ** | 3 | Suffice for everything |
 | 3️⃣ | **Aṣbaḥnā wa aṣbaḥa al-mulku lillāh** | 1 | Good of the day and protection |
-| 4️⃣ | **Ḥasbiya Allāh...** | 7 | Sufficiency from worries |
+| 4️⃣ | **Ḥasbiya Allāh...** | — | Verse At-Tawbah 129 (the ×7 is not established) |
 | 5️⃣ | **Bismillāhi alladhī lā yaḍurru** | 3 | Comprehensive protection |
 | 6️⃣ | **Sayyid al-Istighfār** | 1 | Paradise for one who dies believing in it |
-| 7️⃣ | **Raḍītu billāhi Rabbā** | 3 | Allah's pleasure on the Day of Judgment |
+| 7️⃣ | **Raḍītu billāhi Rabbā** | — | Disputed authenticity (weak according to al-Albānī) |
 | 8️⃣ | **Subḥān Allāh wa biḥamdih** | 100 | Erasure of sins |
 
 **⏱️ Total time**: About 10-15 minutes

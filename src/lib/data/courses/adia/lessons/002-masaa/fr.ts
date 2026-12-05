@@ -118,7 +118,7 @@ D'après 'Ā'ishah — qu'Allah l'agrée :
 
 > **🟡 « حَسْبِيَ اللَّهُ لَا إِلَٰهَ إِلَّا هُوَ، عَلَيْهِ تَوَكَّلْتُ، وَهُوَ رَبُّ الْعَرْشِ الْعَظِيمِ » 🟡**
 >
-> **🔢 Répétitions:** 🟡 **Sept fois (×7)**
+> **🔢 Répétitions:** 🟡 **Sept fois (×7) — nombre rapporté d'Abū ad-Dardā', non établi du Prophète ﷺ**
 
 #### Traduction Française
 
@@ -128,18 +128,18 @@ D'après 'Ā'ishah — qu'Allah l'agrée :
 
 | Référence | Numéro | Authenticité |
 |-----------|--------|--------------|
-| **Sunan Abī Dāwūd** | 5081 | ✅ Bon |
-| **Musnad Ahmad** | 3712 | ✅ Bon |
+| **Le Coran** | at-Tawba, 129 | ✅ Verset du Coran |
+| **Sunan Abī Dāwūd** | 5081 | ⚠️ Parole d'Abū ad-Dardā', jugée inventée (mawḍū') par al-Albānī |
 
-Authentifié comme bon (hasan) par al-Albānī dans *Sahīh Abī Dāwūd*.
+⚠️ **Mise au point** : ces mots sont un verset du Coran (at-Tawba, 129), qu'il est bon de répéter. En revanche, le mérite « sept fois, matin et soir » n'est pas une parole établie du Prophète ﷺ : Abū Dāwūd (5081) le rapporte comme parole d'Abū ad-Dardā', et al-Albānī le juge inventé (mawḍū').
 
 #### 💎 Mérite du Tawakkul
 
-Le Prophète ﷺ a dit :
+Abū Dāwūd rapporte cette parole d'**Abū ad-Dardā'**, et non du Prophète ﷺ :
 
 > **« Celui qui dit le matin et le soir : "Hasbiya Allāh lā ilāha illā huwa 'alayhi tawakkaltu wa huwa rabbu al-'arshi al-'aẓīm" sept fois, Allah lui suffira dans ses préoccupations de ce monde et de l'au-delà. »**
 
-[Rapporté par Abū Dāwūd et authentifié par al-Albānī]
+[Abū Dāwūd 5081 — jugée inventée (mawḍū') par al-Albānī : ce mérite ne doit pas être attribué au Prophète ﷺ]
 
 ---
 
@@ -225,19 +225,18 @@ Le Prophète ﷺ a dit :
 
 | Référence | Numéro | Authenticité |
 |-----------|--------|--------------|
-| **Sunan Abī Dāwūd** | 5072 | ✅ Authentique |
-| **Sunan at-Tirmidhī** | 3389 | ✅ Bon et authentique |
-| **Musnad Ahmad** | 15154 | ✅ Authentique |
+| **Sunan Abī Dāwūd** | 5072 | ⚠️ Faible selon al-Albānī |
+| **Sunan at-Tirmidhī** | 3389 | ⚠️ Faible selon al-Albānī et Shākir ; bon (ḥasan) selon Bashshār 'Awwād et Zubair 'Alī Zaī |
 
-Authentifié par al-Albānī dans *Sahīh Abī Dāwūd*.
+⚠️ **Authenticité discutée** : al-Albānī juge ce hadith faible, d'autres spécialistes le jugent bon (ḥasan). Le nombre « trois fois » ne figure ni chez Abū Dāwūd ni chez at-Tirmidhī. Le sens est, lui, confirmé par un hadith authentique : « Il a goûté la saveur de la foi, celui qui agrée Allah comme Seigneur, l'Islam comme religion et Muhammad comme Messager » (Muslim 34).
 
 #### 💎 La Récompense de l'Agrément
 
-Le Prophète ﷺ a dit :
+D'après Abū Dāwūd et at-Tirmidhī (authenticité discutée) :
 
 > **« Celui qui dit le matin et le soir : "Raḍītu billāhi rabbā, wa bil-islāmi dīnā, wa bi-Muḥammadin ﷺ nabiyyā", il sera du devoir d'Allah de le satisfaire le Jour de la Résurrection. »**
 
-[Rapporté par at-Tirmidhī et authentifié par al-Albānī]
+[Abū Dāwūd 5072, at-Tirmidhī 3389 — faible selon al-Albānī, bon selon d'autres]
 
 ---
 

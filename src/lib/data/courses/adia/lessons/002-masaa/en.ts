@@ -80,9 +80,9 @@ From 'Ā'ishah — may Allah be pleased with her:
 
 ## 🤲 ③ Invocation 3: Amsaynā wa amsā al-mulku lillāh
 
-> **🟣 ﴿ أَمْسَيْنَا وَأَمْسَى الْمُلْكُ لِلَّهِ، وَالْحَمْدُ لِلَّهِ، لَا إِلَٰهَ إِلَّا هُوَ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ، وَهُوَ عَلَىٰ كُلِّ شَيْءٍ قَدِيرٌ ﴾ 🟣**
+> **🟣 « أَمْسَيْنَا وَأَمْسَى الْمُلْكُ لِلَّهِ، وَالْحَمْدُ لِلَّهِ، لَا إِلَٰهَ إِلَّا هُوَ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ، وَهُوَ عَلَىٰ كُلِّ شَيْءٍ قَدِيرٌ » 🟣**
 >
-> **📖 Reference:** [Ṣaḥīḥ al-Bukhārī: 3293]
+> **📖 Reference:** [Ṣaḥīḥ Muslim: 2723]
 >
 > **🔢 Repetitions:** 🟣 **Once (×1)**
 
@@ -94,26 +94,26 @@ From 'Ā'ishah — may Allah be pleased with her:
 >
 > **📖 Reference:** [At-Tawbah: 129]
 >
-> **🔢 Repetitions:** 🟡 **Seven times (×7)**
+> **🔢 Repetitions:** 🟡 **Seven times (×7) — number reported from Abū ad-Dardā', not established from the Prophet ﷺ**
 
 #### 📚 Source
 
 | Reference | Number | Authenticity |
 |-----------|--------|--------------|
-| **The Noble Qur'an** | Surah At-Tawbah: 129 | ✅ Qur'an |
-| **Sunan Abī Dāwūd** | 5081 | ✅ Authentic |
+| **The Noble Qur'an** | At-Tawbah: 129 | ✅ Qur'an |
+| **Sunan Abī Dāwūd** | 5081 | ⚠️ Saying of Abū ad-Dardā', graded fabricated (mawḍū') by al-Albānī |
 
 #### 💎 Merit of Ḥasbiya Allāh
 
-This invocation brings sufficiency from the worries of this world and the Hereafter. It is a fortress against anxiety and distress.
+⚠️ **Clarification**: these words are a verse of the Qur'an (At-Tawbah 129) and are good to repeat. However, the merit of saying them seven times morning and evening is not an established saying of the Prophet ﷺ: Abū Dāwūd (5081) reports it from Abū ad-Dardā', and al-Albānī grades it fabricated (mawḍū').
 
 ---
 
 ## 🤲 ⑤ Invocation 5: Bismillāhi alladhī lā yaḍurru
 
-> **🔵 ﴿ بِسْمِ اللَّهِ الَّذِي لَا يَضُرُّ مَعَ اسْمِهِ شَيْءٌ فِي الْأَرْضِ وَلَا فِي السَّمَاءِ وَهُوَ السَّمِيعُ الْعَلِيمُ ﴾ 🔵**
+> **🔵 « بِسْمِ اللَّهِ الَّذِي لَا يَضُرُّ مَعَ اسْمِهِ شَيْءٌ فِي الْأَرْضِ وَلَا فِي السَّمَاءِ وَهُوَ السَّمِيعُ الْعَلِيمُ » 🔵**
 >
-> **📖 Reference:** [Ṣaḥīḥ al-Bukhārī: 3293]
+> **📖 Reference:** [Sunan Abī Dāwūd: 5088]
 >
 > **🔢 Repetitions:** 🔵 **Three times (×3)**
 
@@ -121,8 +121,8 @@ This invocation brings sufficiency from the worries of this world and the Hereaf
 
 | Reference | Number | Authenticity |
 |-----------|--------|--------------|
-| **Ṣaḥīḥ al-Bukhārī** | 3293 | ✅ Authentic |
-| **Ṣaḥīḥ Muslim** | 2708 | ✅ Authentic |
+| **Sunan Abī Dāwūd** | 5088 | ✅ Authentic (al-Albānī) |
+| **Sunan at-Tirmidhī** | 3388 | ✅ Ḥasan ṣaḥīḥ |
 
 #### 💎 Protection from All Harm
 
@@ -132,7 +132,7 @@ This invocation provides comprehensive protection from all types of harm in the 
 
 ## 🤲 ⑥ Invocation 6: Sayyid al-Istighfār
 
-> **🟠 ﴿ اللَّهُمَّ أَنْتَ رَبِّي لَا إِلَٰهَ إِلَّا أَنْتَ، خَلَقْتَنِي وَأَنَا عَبْدُكَ، وَأَنَا عَلَىٰ عَهْدِكَ وَوَعْدِكَ مَا اسْتَطَعْتُ، أَعُوذُ بِكَ مِنْ شَرِّ مَا صَنَعْتُ، أَبُوءُ لَكَ بِنِعْمَتِكَ عَلَيَّ وَأَبُوءُ بِذَنْبِي، فَاغْفِرْ لِي فَإِنَّهُ لَا يَغْفِرُ الذُّنُوبَ إِلَّا أَنْتَ ﴾ 🟠**
+> **🟠 « اللَّهُمَّ أَنْتَ رَبِّي لَا إِلَٰهَ إِلَّا أَنْتَ، خَلَقْتَنِي وَأَنَا عَبْدُكَ، وَأَنَا عَلَىٰ عَهْدِكَ وَوَعْدِكَ مَا اسْتَطَعْتُ، أَعُوذُ بِكَ مِنْ شَرِّ مَا صَنَعْتُ، أَبُوءُ لَكَ بِنِعْمَتِكَ عَلَيَّ وَأَبُوءُ بِذَنْبِي، فَاغْفِرْ لِي فَإِنَّهُ لَا يَغْفِرُ الذُّنُوبَ إِلَّا أَنْتَ » 🟠**
 >
 > **📖 Reference:** [Ṣaḥīḥ al-Bukhārī: 6306]
 >
@@ -143,7 +143,7 @@ This invocation provides comprehensive protection from all types of harm in the 
 | Reference | Number | Authenticity |
 |-----------|--------|--------------|
 | **Ṣaḥīḥ al-Bukhārī** | 6306 | ✅ Authentic |
-| **Ṣaḥīḥ Muslim** | 771 | ✅ Authentic |
+| **Sunan at-Tirmidhī** | 3393 | ✅ Authentic |
 
 #### 💎 Paradise for the Believer
 
@@ -153,9 +153,9 @@ The Prophet ﷺ said: "Whoever recites this invocation during the day with firm 
 
 ## 🤲 ⑦ Invocation 7: Raḍītu billāhi Rabbā
 
-> **🔵 ﴿ رَضِيتُ بِاللَّهِ رَبًّا وَبِالْإِسْلَامِ دِينًا وَبِمُحَمَّدٍ نَبِيًّا ﴾ 🔵**
+> **🔵 « رَضِيتُ بِاللَّهِ رَبًّا وَبِالْإِسْلَامِ دِينًا وَبِمُحَمَّدٍ نَبِيًّا » 🔵**
 >
-> **📖 Reference:** [Ṣaḥīḥ Muslim: 34]
+> **📖 Reference:** [Sunan Abī Dāwūd: 5072; Sunan at-Tirmidhī: 3389]
 >
 > **🔢 Repetitions:** 🔵 **Three times (×3)**
 
@@ -163,11 +163,12 @@ The Prophet ﷺ said: "Whoever recites this invocation during the day with firm 
 
 | Reference | Number | Authenticity |
 |-----------|--------|--------------|
-| **Ṣaḥīḥ Muslim** | 34 | ✅ Authentic |
+| **Sunan Abī Dāwūd** | 5072 | ⚠️ Weak according to al-Albānī |
+| **Sunan at-Tirmidhī** | 3389 | ⚠️ Weak according to al-Albānī and Shākir; good (ḥasan) according to Bashshār 'Awwād and Zubair 'Alī Zaī |
 
 #### 💎 Allah's Pleasure on Judgment Day
 
-This testimony brings Allah's pleasure and satisfaction on the Day of Judgment.
+⚠️ **Disputed authenticity**: al-Albānī grades this hadith weak, other specialists grade it good (ḥasan). The number "three times" appears neither in Abū Dāwūd nor in at-Tirmidhī. Its meaning is confirmed by an authentic hadith: "He has tasted the sweetness of faith who is pleased with Allah as Lord, Islam as religion and Muhammad as Messenger" (Muslim 34).
 
 ---
 
@@ -415,10 +416,10 @@ According to Abū Hurayrah — may Allah be pleased with him — the Prophet ﷺ
 | 1️⃣ | **Āyat al-Kursī** | 1 | Protection from devils all night |
 | 2️⃣ | **Al-Mu'awwidhāt + Al-Ikhlāṣ** | 3 | Suffice for everything |
 | 3️⃣ | **Amsaynā wa amsā al-mulku lillāh** | 1 | Good of the night and protection |
-| 4️⃣ | **Ḥasbiya Allāh...** | 7 | Sufficiency from worries of world and Hereafter |
+| 4️⃣ | **Ḥasbiya Allāh...** | — | Verse At-Tawbah 129 (the ×7 is not established) |
 | 5️⃣ | **Bismillāhi alladhī lā yaḍurru** | 3 | Protection from all harm |
 | 6️⃣ | **Sayyid al-Istighfār** | 1 | Paradise for one who dies believing in it |
-| 7️⃣ | **Raḍītu billāhi Rabbā** | 3 | Allah's pleasure on the Day of Judgment |
+| 7️⃣ | **Raḍītu billāhi Rabbā** | — | Disputed authenticity (weak according to al-Albānī) |
 | 8️⃣ | **Subḥān Allāh wa biḥamdih** | 100 | Erasure of sins |
 | 9️⃣ | **Allāhumma innī as'aluka al-'āfiyah** | 1 | Comprehensive well-being |
 | 🔟 | **Allāhumma 'ālim al-ghayb** | 1 | Protection from soul and Satan |

@@ -147,7 +147,6 @@ The Prophet ﷺ said:
 |--------|--------|
 | Say "A'udhu billah min ash-shaytani ar-rajim" | Bukhari no. 6115 |
 | Sit down if standing, lie down if sitting | Abu Dawud no. 4782 |
-| Perform wudu | Abu Dawud no. 4784 |
 | Remain silent | Ahmad no. 2136 |
 
 ---

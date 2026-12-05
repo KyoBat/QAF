@@ -147,7 +147,6 @@ Le Prophète ﷺ a dit :
 |--------|--------|
 | Dire « A'udhu billah min ash-shaytani ar-rajim » | Bukhari n°6115 |
 | S'asseoir si on est debout, se coucher si on est assis | Abu Dawud n°4782 |
-| Faire les ablutions | Abu Dawud n°4784 |
 | Se taire | Ahmad n°2136 |
 
 ---

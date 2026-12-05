@@ -60,16 +60,21 @@ Cela signifie réciter avec conviction, compréhension et sincérité.
 |--------------------|---------------------------------------------|
 | Astaghfirullah     | Demande de pardon à Allah                   |
 | Atubu ilayh        | Repentir et retour vers Allah               |
-| 100 fois           | Nombre prescrit chaque jour                 |
-| Soulagement & Miséricorde | Allah accorde soulagement et miséricorde |
+| 100 fois           | Le Prophète ﷺ se repentait cent fois par jour |
+| Plus de 70 fois    | Le Prophète ﷺ disait ces mots chaque jour   |
 
 #### 📚 Source
 | Source           | Référence | Statut      |
 |------------------|-----------|-------------|
-| Tirmidhi         | 3577      | 🟡 Hasan     |
+| Sahih Al-Bukhari | 6307      | ✅ Sahih     |
+| Sahih Muslim     | 2702      | ✅ Sahih     |
 
 #### 💎 Mérite
-Le Prophète ﷺ a dit : « Quiconque demande pardon à Allah, Allah lui accorde une issue à toute détresse et un soulagement à toute angoisse, et lui accorde une subsistance d’où il ne s’attendait pas. »
+Abû Hurayra رضي الله عنه rapporte que le Prophète ﷺ a dit : « Par Allah, je demande pardon à Allah et je me repens à Lui plus de soixante-dix fois par jour. » (al-Bukhârî 6307)
+
+Et selon al-Agharr al-Muzanî رضي الله عنه, le Prophète ﷺ a dit : « Ô gens, repentez-vous à Allah, car je me repens à Lui cent fois par jour. » (Muslim 2702)
+
+> ⚠️ La parole souvent citée « Celui qui s’attache à l’istighfâr, Allah lui accorde une issue à toute détresse… » (Abû Dâwûd 1518) a une chaîne **faible** (al-Albânî, Shu‘ayb al-Arna’ûṭ). Le mérite de l’istighfâr reste établi par le Coran (Nûḥ 10-12) et par les hadiths authentiques ci-dessus.
 
 ---
 

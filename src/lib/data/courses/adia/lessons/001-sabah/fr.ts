@@ -140,7 +140,7 @@ D'après 'Ā'ishah — qu'Allah l'agrée :
 
 > **🟡 « حَسْبِيَ اللَّهُ لَا إِلَٰهَ إِلَّا هُوَ، عَلَيْهِ تَوَكَّلْتُ، وَهُوَ رَبُّ الْعَرْشِ الْعَظِيمِ » 🟡**
 >
-> **🔢 Répétitions:** 🟡 **Sept fois (×7)**
+> **🔢 Répétitions:** 🟡 **Sept fois (×7) — nombre rapporté d'Abū ad-Dardā', non établi du Prophète ﷺ**
 
 #### Traduction Française
 
@@ -150,18 +150,18 @@ D'après 'Ā'ishah — qu'Allah l'agrée :
 
 | Référence | Numéro | Authenticité |
 |-----------|--------|--------------|
-| **Sunan Abī Dāwūd** | 5081 | ✅ Bon |
-| **Musnad Ahmad** | 3712 | ✅ Bon |
+| **Le Coran** | at-Tawba, 129 | ✅ Verset du Coran |
+| **Sunan Abī Dāwūd** | 5081 | ⚠️ Parole d'Abū ad-Dardā', jugée inventée (mawḍū') par al-Albānī |
 
-Authentifié comme bon (hasan) par al-Albānī dans *Sahīh Abī Dāwūd*.
+⚠️ **Mise au point** : ces mots sont un verset du Coran (at-Tawba, 129), qu'il est bon de répéter. En revanche, le mérite « sept fois, matin et soir » n'est pas une parole établie du Prophète ﷺ : Abū Dāwūd (5081) le rapporte comme parole d'Abū ad-Dardā', et al-Albānī le juge inventé (mawḍū').
 
 #### 💎 Mérite de Cette Invocation
 
-Le Prophète ﷺ a dit :
+Abū Dāwūd rapporte cette parole d'**Abū ad-Dardā'**, et non du Prophète ﷺ :
 
 > **« Celui qui dit le matin et le soir : "Hasbiya Allāh lā ilāha illā huwa 'alayhi tawakkaltu wa huwa rabbu al-'arshi al-'aẓīm" sept fois, Allah lui suffira dans ses préoccupations de ce monde et de l'au-delà. »**
 
-[Rapporté par Abū Dāwūd et authentifié par al-Albānī]
+[Abū Dāwūd 5081 — jugée inventée (mawḍū') par al-Albānī : ce mérite ne doit pas être attribué au Prophète ﷺ]
 
 #### 🌟 Dans le Coran
 
@@ -262,19 +262,18 @@ Le Prophète ﷺ a dit :
 
 | Référence | Numéro | Authenticité |
 |-----------|--------|--------------|
-| **Sunan Abī Dāwūd** | 5072 | ✅ Authentique |
-| **Sunan at-Tirmidhī** | 3389 | ✅ Bon et authentique |
-| **Musnad Ahmad** | 15154 | ✅ Authentique |
+| **Sunan Abī Dāwūd** | 5072 | ⚠️ Faible selon al-Albānī |
+| **Sunan at-Tirmidhī** | 3389 | ⚠️ Faible selon al-Albānī et Shākir ; bon (ḥasan) selon Bashshār 'Awwād et Zubair 'Alī Zaī |
 
-Authentifié par al-Albānī dans *Sahīh Abī Dāwūd*.
+⚠️ **Authenticité discutée** : al-Albānī juge ce hadith faible, d'autres spécialistes le jugent bon (ḥasan). Le nombre « trois fois » ne figure ni chez Abū Dāwūd ni chez at-Tirmidhī. Le sens est, lui, confirmé par un hadith authentique : « Il a goûté la saveur de la foi, celui qui agrée Allah comme Seigneur, l'Islam comme religion et Muhammad comme Messager » (Muslim 34).
 
 #### 💎 Mérite de Cette Invocation
 
-Le Prophète ﷺ a dit :
+D'après Abū Dāwūd et at-Tirmidhī (authenticité discutée) :
 
 > **« Celui qui dit le matin : "Raḍītu billāhi Rabbā, wa bil-islāmi dīnā, wa bi-Muḥammadin ﷺ nabiyyā", il sera du devoir d'Allah de le satisfaire le Jour de la Résurrection. »**
 
-[Rapporté par at-Tirmidhī et authentifié par al-Albānī]
+[Abū Dāwūd 5072, at-Tirmidhī 3389 — faible selon al-Albānī, bon selon d'autres]
 
 #### 🌟 Les Trois Piliers de l'Agrément
 
@@ -390,10 +389,10 @@ D'après Abū Hurayrah — qu'Allah l'agrée — le Prophète ﷺ a dit :
 |---------|----------|
 | **Semaine 1** | Mémoriser Āyat al-Kursī + Al-Mu'awwidhāt |
 | **Semaine 2** | Ajouter : « Aṣbaḥnā wa aṣbaḥa al-mulku lillāh » |
-| **Semaine 3** | Ajouter : « Ḥasbiya Allāh » (7 fois) |
+| **Semaine 3** | Ajouter : « Ḥasbiya Allāh » (verset at-Tawba 129) |
 | **Semaine 4** | Ajouter : « Bismillāhi alladhī lā yaḍurru » (3 fois) |
 | **Semaine 5** | Ajouter : Sayyid al-Istighfār |
-| **Semaine 6** | Ajouter : « Raḍītu billāhi Rabbā » (3 fois) |
+| **Semaine 6** | Ajouter : « Raḍītu billāhi Rabbā » (authenticité discutée) |
 | **Semaine 7** | Ajouter : « Subḥān Allāh wa biḥamdih » (100 fois) |
 
 ---
@@ -507,10 +506,10 @@ L'essentiel : **La régularité**.
 | 1️⃣ | **Āyat al-Kursī** | 1 | Protection contre le démon |
 | 2️⃣ | **Al-Mu'awwidhāt + Al-Ikhlāṣ** | 3 | Suffisent contre toute chose |
 | 3️⃣ | **Aṣbaḥnā wa aṣbaḥa al-mulku lillāh** | 1 | Bien du jour et protection |
-| 4️⃣ | **Ḥasbiya Allāh...** | 7 | Suffisance face aux soucis |
+| 4️⃣ | **Ḥasbiya Allāh...** | — | Verset at-Tawba 129 (le ×7 n'est pas établi) |
 | 5️⃣ | **Bismillāhi alladhī lā yaḍurru** | 3 | Protection complète |
 | 6️⃣ | **Sayyid al-Istighfār** | 1 | Le Paradis pour qui meurt en y croyant fermement |
-| 7️⃣ | **Raḍītu billāhi Rabbā** | 3 | Satisfaction d'Allah au Jour du Jugement |
+| 7️⃣ | **Raḍītu billāhi Rabbā** | — | Authenticité discutée (faible selon al-Albānī) |
 | 8️⃣ | **Subḥān Allāh wa biḥamdih** | 100 | Effacement des péchés |
 
 **⏱️ Durée totale** : Environ 10-15 minutes

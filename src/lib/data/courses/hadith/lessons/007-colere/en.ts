@@ -223,13 +223,17 @@ The repetition shows:
 >
 > — **[Al-Bukhari (6114) and Muslim (2609)]**
 
-#### Anger Is from Shaytan
+#### Seeking Refuge with Allah from Shaytan
 
-> **« إِنَّ الْغَضَبَ مِنَ الشَّيْطَانِ، وَإِنَّ الشَّيْطَانَ خُلِقَ مِنَ النَّارِ، وَإِنَّمَا تُطْفَأُ النَّارُ بِالْمَاءِ، فَإِذَا غَضِبَ أَحَدُكُمْ فَلْيَتَوَضَّأْ »**
+Two men were insulting each other in front of the Prophet ﷺ; one of them was red in the face with anger. The Prophet ﷺ said:
+
+> **« إِنِّي لأَعْلَمُ كَلِمَةً لَوْ قَالَهَا لَذَهَبَ عَنْهُ مَا يَجِدُ، لَوْ قَالَ: أَعُوذُ بِاللَّهِ مِنَ الشَّيْطَانِ الرَّجِيمِ »**
 >
-> *"Anger is from Shaytan, and Shaytan was created from fire, and fire is extinguished with water. So if one of you becomes angry, let him make wudu."*
+> *"I know a word which, if he said it, what he feels would leave him: if he said 'I seek refuge with Allah from Shaytan the accursed.'"*
 >
-> — **[Abu Dawud (4784)]**
+> — **[Al-Bukhari (6115) and Muslim (2610)]**
+
+> ⚠️ The hadith "Anger is from Shaytan… so if one of you becomes angry, let him make wudu" (Abu Dawud 4784) has a **weak** chain (al-Albani, Shu'ayb al-Arna'ut). It is therefore not attributed to the Prophet ﷺ as a remedy.
 
 #### Sit Down If Standing
 
@@ -265,7 +269,7 @@ The repetition shows:
 
 | Situation | Consequence of Anger | Solution |
 |-----------|---------------------|----------|
-| **Marital dispute** | Divorce, regretted words | Pause, wudu, talk later |
+| **Marital dispute** | Divorce, regretted words | Pause, isti'adha, talk later |
 | **Child makes a mistake** | Trauma, fear | Correction with love |
 | **Conflict between siblings** | Family break-up | Mediation, forgiveness |
 
@@ -278,10 +282,9 @@ The repetition shows:
 | # | Remedy | Source |
 |---|--------|--------|
 | 1️⃣ | **Say أَعُوذُ بِاللهِ مِنَ الشَّيْطَانِ الرَّجِيمِ** | Al-Bukhari, Muslim |
-| 2️⃣ | **Make wudu (ablutions)** | Abu Dawud |
-| 3️⃣ | **Change position**: standing → sitting → lying | Abu Dawud |
-| 4️⃣ | **Stay silent**: say nothing while angry | Ahmad |
-| 5️⃣ | **Leave the room**: move away | Wisdom of the Salaf |
+| 2️⃣ | **Change position**: standing → sitting → lying | Abu Dawud |
+| 3️⃣ | **Stay silent**: say nothing while angry | Ahmad |
+| 4️⃣ | **Leave the room**: move away | Wisdom of the Salaf |
 
 ### 🧠 Cognitive Remedies
 
@@ -345,7 +348,7 @@ The repetition shows:
 | 2️⃣ | **Breathe**: 3 deep breaths |
 | 3️⃣ | **Isti'adha**: أَعُوذُ بِاللهِ مِنَ الشَّيْطَانِ الرَّجِيمِ |
 | 4️⃣ | **Move**: Sit down or leave |
-| 5️⃣ | **Wudu**: Make your ablutions |
+| 5️⃣ | **Stay silent**: wait for the anger to settle before speaking |
 
 ---
 
@@ -359,7 +362,7 @@ The repetition shows:
 |-----|--------|
 | **Day 1** | Identify what makes you most angry |
 | **Day 2** | Practice the STOP technique at every irritation |
-| **Day 3** | Make wudu as soon as you feel anger rising |
+| **Day 3** | Say "a'udhu billahi mina sh-shaytani r-rajim" as soon as you feel anger rising |
 | **Day 4** | Note each time you successfully control yourself |
 | **Day 5** | Practice empathy: Why did the other person act that way? |
 | **Day 6** | Forgive someone who hurt you |
@@ -390,7 +393,7 @@ The repetition shows:
 | 2️⃣ | The repetition shows the importance and sufficiency of this advice |
 | 3️⃣ | Anger is the key to many sins and problems |
 | 4️⃣ | The truly strong person controls himself when angry |
-| 5️⃣ | Prophetic remedies exist: wudu, isti'adha, changing position |
+| 5️⃣ | Prophetic remedies exist: isti'adha, changing position, staying silent |
 | 6️⃣ | Anger for Allah is permitted, anger for ego should be avoided |
 
 ---

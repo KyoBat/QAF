@@ -60,16 +60,21 @@ It means reciting with conviction, understanding, and sincerity.
 |-----------------|-----------------------------------|
 | Astaghfirullah  | Seeking forgiveness from Allah     |
 | Atubu ilayh     | Repenting and returning to Allah   |
-| 100 times       | Prescribed daily count             |
-| Relief & Mercy  | Allah grants relief and mercy      |
+| 100 times       | The Prophet ﷺ repented 100 times a day |
+| Over 70 times   | The Prophet ﷺ said these words daily |
 
 #### 📚 Source
 | Source   | Reference | Status |
 |----------|-----------|--------|
-| Tirmidhi | 3577      | 🟡 Hasan |
+| Sahih al-Bukhari | 6307 | ✅ Sahih |
+| Sahih Muslim     | 2702 | ✅ Sahih |
 
 #### 💎 Merit
-The Prophet ﷺ said: "Whoever seeks forgiveness from Allah, Allah will make for him a way out of every distress and a relief from every anxiety, and will provide for him from where he does not expect." (Tirmidhi)
+Abu Hurayra رضي الله عنه reported that the Prophet ﷺ said: "By Allah, I seek Allah's forgiveness and repent to Him more than seventy times a day." (al-Bukhari 6307)
+
+And al-Agharr al-Muzani رضي الله عنه reported that the Prophet ﷺ said: "O people, repent to Allah, for I repent to Him a hundred times a day." (Muslim 2702)
+
+> ⚠️ The often-quoted saying "Whoever holds fast to seeking forgiveness, Allah will make for him a way out of every distress…" (Abu Dawud 1518) has a **weak** chain (al-Albani, Shu'ayb al-Arna'ut). The merit of istighfar remains established by the Qur'an (Nuh 10-12) and by the authentic hadiths above.
 
 ---
 

@@ -106,17 +106,18 @@ From 'Ā'ishah — may Allah be pleased with her — the Messenger of Allah ﷺ 
 
 | Reference | Number | Authenticity |
 |-----------|--------|--------------|
-| **Sunan Abī Dāwūd** | 3850 | ✅ Authentic |
-| **Sunan at-Tirmidhī** | 3456 | ✅ Good and authentic |
-| **Musnad Ahmad** | 17763 | ✅ Authentic |
+| **Sunan Abī Dāwūd** | 3850 | ⚠️ Weak (al-Albānī, al-Arna'ūṭ, Zubair 'Alī Zaī) |
+| **Sunan at-Tirmidhī** | 3457 | ⚠️ Weak (al-Albānī, Shākir) |
+
+⚠️ **Weak hadith**: this wording is not authentically established. To thank Allah after a meal, the next invocation (al-Bukhārī 5458) is authentic.
 
 #### 💎 Gratitude for the Blessing
 
-From Abū Umāmah — may Allah be pleased with him:
+From Abū Sa'īd al-Khudrī — may Allah be pleased with him (weak chain):
 
-> The Prophet ﷺ, when his meal was cleared away, would say: **« Al-ḥamdu lillāhi alladhī aṭ'amanā wa saqānā, wa ja'alanā muslimīn »**
+> The Prophet ﷺ, when he finished his meal, would say: **« Al-ḥamdu lillāhi alladhī aṭ'amanā wa saqānā, wa ja'alanā muslimīn »**
 
-[Reported by Abū Dāwūd, at-Tirmidhī, and authenticated by al-Albānī]
+[Reported by Abū Dāwūd (3850) and at-Tirmidhī (3457) — graded weak by al-Albānī]
 
 ---
 

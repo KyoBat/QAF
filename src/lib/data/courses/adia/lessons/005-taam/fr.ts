@@ -104,17 +104,18 @@ Cette invocation permet de **rattraper** la Basmala oubliée, comme si on avait 
 
 | Référence | Numéro | Authenticité |
 |-----------|--------|------------|
-| **Sunan Abī Dāwūd** | 3850 | ✅ Authentique |
-| **Sunan at-Tirmidhī** | 3456 | ✅ Bon et authentique |
-| **Musnad Ahmad** | 17763 | ✅ Authentique |
+| **Sunan Abī Dāwūd** | 3850 | ⚠️ Faible (al-Albānī, al-Arna'ūṭ, Zubair 'Alī Zaī) |
+| **Sunan at-Tirmidhī** | 3457 | ⚠️ Faible (al-Albānī, Shākir) |
+
+⚠️ **Hadith faible** : cette formule n'est pas établie de façon authentique. Pour remercier Allah après le repas, l'invocation suivante (al-Bukhārī 5458) est authentique.
 
 #### 💎 Gratitude pour le Bienfait
 
-D'après Abū Umāmah — qu'Allah l'agrée :
+D'après Abū Sa'īd al-Khudrī — qu'Allah l'agrée (chaîne faible) :
 
-> Le Prophète ﷺ, lorsqu'on enlevait sa table, disait : **« Al-ḥamdu lillāhi alladhī aṭ'amanā wa saqānā, wa ja'alanā muslimīn »**
+> Le Prophète ﷺ, lorsqu'il terminait son repas, disait : **« Al-ḥamdu lillāhi alladhī aṭ'amanā wa saqānā, wa ja'alanā muslimīn »**
 
-[Rapporté par Abū Dāwūd, at-Tirmidhī et authentifié par al-Albānī]
+[Rapporté par Abū Dāwūd (3850) et at-Tirmidhī (3457) — jugé faible par al-Albānī]
 
 ---
 

@@ -223,13 +223,17 @@ La répétition montre :
 >
 > — **[Al-Bukhari (6114) et Muslim (2609)]**
 
-#### La colère vient de Shaytan
+#### Chercher refuge auprès d'Allah contre Shaytan
 
-> **« إِنَّ الْغَضَبَ مِنَ الشَّيْطَانِ، وَإِنَّ الشَّيْطَانَ خُلِقَ مِنَ النَّارِ، وَإِنَّمَا تُطْفَأُ النَّارُ بِالْمَاءِ، فَإِذَا غَضِبَ أَحَدُكُمْ فَلْيَتَوَضَّأْ »**
+Deux hommes s'insultaient devant le Prophète ﷺ ; l'un d'eux avait le visage rouge de colère. Le Prophète ﷺ dit :
+
+> **« إِنِّي لأَعْلَمُ كَلِمَةً لَوْ قَالَهَا لَذَهَبَ عَنْهُ مَا يَجِدُ، لَوْ قَالَ: أَعُوذُ بِاللَّهِ مِنَ الشَّيْطَانِ الرَّجِيمِ »**
 >
-> *« La colère vient de Shaytan, et Shaytan a été créé de feu, et le feu s'éteint avec l'eau. Donc si l'un de vous se met en colère, qu'il fasse ses ablutions. »*
+> *« Je connais une parole qui, s'il la disait, ferait partir ce qu'il ressent : s'il disait « Je cherche refuge auprès d'Allah contre Shaytan le maudit ». »*
 >
-> — **[Abu Dawud (4784)]**
+> — **[Al-Bukhari (6115) et Muslim (2610)]**
+
+> ⚠️ Le hadith « La colère vient de Shaytan… si l'un de vous se met en colère, qu'il fasse ses ablutions » (Abu Dawud 4784) a une chaîne **faible** (al-Albânî, Shu‘ayb al-Arna’ûṭ). On ne l'attribue donc pas au Prophète ﷺ comme un remède.
 
 #### Assieds-toi si tu es debout
 
@@ -265,7 +269,7 @@ La répétition montre :
 
 | Situation | Conséquence de la Colère | Solution |
 |-----------|-------------------------|----------|
-| **Dispute conjugale** | Divorce, paroles regrettées | Pause, wudu, parler après |
+| **Dispute conjugale** | Divorce, paroles regrettées | Pause, istiʿadha, parler après |
 | **Enfant qui fait une bêtise** | Traumatisme, peur | Correction avec amour |
 | **Conflit entre frères** | Rupture familiale | Médiation, pardon |
 
@@ -278,10 +282,9 @@ La répétition montre :
 | # | Remède | Source |
 |---|--------|--------|
 | 1️⃣ | **Dire أَعُوذُ بِاللهِ مِنَ الشَّيْطَانِ الرَّجِيمِ** | Al-Bukhari, Muslim |
-| 2️⃣ | **Faire le wudu (ablutions)** | Abu Dawud |
-| 3️⃣ | **Changer de position** : debout → assis → couché | Abu Dawud |
-| 4️⃣ | **Se taire** : ne rien dire sous la colère | Ahmad |
-| 5️⃣ | **Sortir de la pièce** : s'éloigner | Sagesse des Salaf |
+| 2️⃣ | **Changer de position** : debout → assis → couché | Abu Dawud |
+| 3️⃣ | **Se taire** : ne rien dire sous la colère | Ahmad |
+| 4️⃣ | **Sortir de la pièce** : s'éloigner | Sagesse des Salaf |
 
 ### 🧠 Remèdes Cognitifs
 
@@ -345,7 +348,7 @@ La répétition montre :
 | 2️⃣ | **Respire** : 3 grandes respirations |
 | 3️⃣ | **Istiʿadha** : أَعُوذُ بِاللهِ مِنَ الشَّيْطَانِ الرَّجِيمِ |
 | 4️⃣ | **Bouge** : assieds-toi ou sors |
-| 5️⃣ | **Wudu** : fais tes ablutions |
+| 5️⃣ | **Tais-toi** : attends que la colère retombe avant de parler |
 
 ---
 
@@ -359,7 +362,7 @@ La répétition montre :
 |------|--------|
 | **Jour 1** | Identifie ce qui te met le plus en colère |
 | **Jour 2** | Pratique la technique STOP à chaque irritation |
-| **Jour 3** | Fais wudu dès que tu sens la colère monter |
+| **Jour 3** | Dis « a‘ûdhu billâhi mina sh-shayṭâni r-rajîm » dès que tu sens la colère monter |
 | **Jour 4** | Note chaque fois que tu réussis à te contrôler |
 | **Jour 5** | Pratique l'empathie : pourquoi l'autre agit-il ainsi ? |
 | **Jour 6** | Pardonne à quelqu'un qui t'a blessé |
@@ -390,7 +393,7 @@ La répétition montre :
 | 2️⃣ | La répétition montre l'importance et la suffisance du conseil |
 | 3️⃣ | La colère est la source de nombreux péchés et problèmes |
 | 4️⃣ | Le vrai fort est celui qui se domine au moment de la colère |
-| 5️⃣ | Des remèdes prophétiques existent : wudu, istiʿadha, changer de position |
+| 5️⃣ | Des remèdes prophétiques existent : istiʿadha, changer de position, se taire |
 | 6️⃣ | La colère pour Allah est permise, celle pour l'ego est à éviter |
 
 ---
