@@ -103,29 +103,42 @@ D'après 'Ā'ishah — qu'Allah l'agrée :
 
 ## 🤲 ③ Invocation 3 : Invocation du Matin
 
-> **🟣 « أَصْبَحْنَا وَأَصْبَحَ الْمُلْكُ لِلَّهِ، وَالْحَمْدُ لِلَّهِ، لَا إِلَٰهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ وَهُوَ عَلَىٰ كُلِّ شَيْءٍ قَدِيرٌ، رَبِّ أَسْأَلُكَ خَيْرَ مَا فِي هَٰذَا الْيَوْمِ وَخَيْرَ مَا بَعْدَهُ، وَأَعُوذُ بِكَ مِنْ شَرِّ مَا فِي هَٰذَا الْيَوْمِ وَشَرِّ مَا بَعْدَهُ، رَبِّ أَعُوذُ بِكَ مِنَ الْكَسَلِ وَسُوءِ الْكِبَرِ، رَبِّ أَعُوذُ بِكَ مِنْ عَذَابٍ فِي النَّارِ وَعَذَابٍ فِي الْقَبْرِ » 🟣**
+> **🟣 « أَصْبَحْنَا وَأَصْبَحَ الْمُلْكُ لِلَّهِ، وَالْحَمْدُ لِلَّهِ » 🟣**
 >
 > **🔢 Répétitions:** 🟢 **Une fois (×1)**
 
 #### Traduction Française
 
-**« Nous voici au matin et le règne appartient à Allah. Louange à Allah. Il n'y a de divinité digne d'adoration qu'Allah, Seul sans associé. À Lui appartient la royauté, à Lui la louange, et Il est Capable de toute chose. Seigneur, je Te demande le bien de ce jour et le bien de ce qui vient après. Je cherche refuge auprès de Toi contre le mal de ce jour et le mal de ce qui vient après. Seigneur, je cherche refuge auprès de Toi contre la paresse et les maux de la vieillesse. Seigneur, je cherche refuge auprès de Toi contre un châtiment dans le Feu et un châtiment dans la tombe. »**
+**« Nous voici au matin et le règne appartient à Allah ; louange à Allah. »**
 
 #### 📚 Source
 
 | Référence | Numéro | Authenticité |
 |-----------|--------|--------------|
 | **Sahih Muslim** | 2723 | ✅ Authentique |
+| **Sunan Abī Dāwūd** | 5071 | ✅ Authentique |
+| **Sunan at-Tirmidhī** | 3390 | ✅ Authentique |
+
+#### 💎 Le texte du hadith
+
+D'après ‘Abdullāh ibn Mas‘ūd — qu'Allah l'agrée —, lorsque le Prophète ﷺ entrait dans le soir, il disait :
+
+> **« أَمْسَيْنَا وَأَمْسَى الْمُلْكُ لِلَّهِ، وَالْحَمْدُ لِلَّهِ، لَا إِلَٰهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ وَهُوَ عَلَىٰ كُلِّ شَيْءٍ قَدِيرٌ، رَبِّ أَسْأَلُكَ خَيْرَ مَا فِي هَٰذِهِ اللَّيْلَةِ وَخَيْرَ مَا بَعْدَهَا، وَأَعُوذُ بِكَ مِنْ شَرِّ مَا فِي هَٰذِهِ اللَّيْلَةِ وَشَرِّ مَا بَعْدَهَا، رَبِّ أَعُوذُ بِكَ مِنَ الْكَسَلِ وَسُوءِ الْكِبَرِ، رَبِّ أَعُوذُ بِكَ مِنْ عَذَابٍ فِي النَّارِ وَعَذَابٍ فِي الْقَبْرِ »**
+
+**« Nous voici au soir et le règne appartient à Allah. Louange à Allah. Il n'y a de divinité digne d'adoration qu'Allah, Seul sans associé. À Lui appartient la royauté, à Lui la louange, et Il est Capable de toute chose. Seigneur, je Te demande le bien de cette nuit et le bien de ce qui vient après. Je cherche refuge auprès de Toi contre le mal de cette nuit et le mal de ce qui vient après. Seigneur, je cherche refuge auprès de Toi contre la paresse et les maux de la vieillesse. Seigneur, je cherche refuge auprès de Toi contre un châtiment dans le Feu et un châtiment dans la tombe. »**
+
+Et le matin, il disait la même chose : **« أَصْبَحْنَا وَأَصْبَحَ الْمُلْكُ لِلَّهِ »** (Nous voici au matin et le règne appartient à Allah).
+
+[Rapporté par Muslim : 2723 et Abū Dāwūd : 5071]
+
+⚠️ Pour le matin, seul le début est rapporté mot pour mot : « Aṣbaḥnā wa aṣbaḥa al-mulku lillāh », auquel at-Tirmidhī (3390) ajoute « wa al-ḥamdu lillāh ». Pour la suite, le narrateur dit seulement « il disait la même chose » : sa formulation du matin n'est pas rapportée, et nous ne donnons pas de texte qui ne l'est pas. Le texte complet est celui du soir (leçon 2).
 
 #### 💎 Signification de l'Invocation
 
 | Expression | Signification | Bénéfice |
 |------------|---------------|----------|
-| **أَصْبَحْنَا وَأَصْبَحَ الْمُلْكُ لِلَّهِ** | Nous entrons dans le matin et la royauté appartient à Allah | Tawhīd ar-Rubūbiyyah |
-| **لَا إِلَٰهَ إِلَّا اللَّهُ وَحْدَهُ** | Nulle divinité digne d'adoration sauf Allah Seul | Tawhīd al-Ulūhiyyah |
-| **رَبِّ أَسْأَلُكَ خَيْرَ مَا فِي هَٰذَا الْيَوْمِ** | Je Te demande le bien de ce jour | S'en remettre à Allah |
-| **أَعُوذُ بِكَ مِنَ الْكَسَلِ** | Je cherche refuge contre la paresse | Protection des maux du cœur |
-| **أَعُوذُ بِكَ مِنْ عَذَابٍ فِي النَّارِ** | Je cherche refuge contre le châtiment du Feu | Crainte pieuse |
+| **أَصْبَحْنَا وَأَصْبَحَ الْمُلْكُ لِلَّهِ** | Nous entrons dans le matin et la royauté appartient à Allah seul | Tawhīd ar-Rubūbiyyah |
+| **وَالْحَمْدُ لِلَّهِ** | Louer Allah au début du jour | Remercier pour le bienfait du matin |
 
 ---
 
@@ -495,7 +508,7 @@ L'essentiel : **La régularité**.
 |---|------------|--------|--------|
 | 1️⃣ | **Āyat al-Kursī** | 1 | Protection contre le démon |
 | 2️⃣ | **Al-Mu'awwidhāt + Al-Ikhlāṣ** | 3 | Suffisent contre toute chose |
-| 3️⃣ | **Aṣbaḥnā wa aṣbaḥa al-mulku lillāh** | 1 | Bien du jour et protection |
+| 3️⃣ | **Aṣbaḥnā wa aṣbaḥa al-mulku lillāh** | 1 | Le règne est à Allah, louange à Allah |
 | 4️⃣ | **Allāhumma 'ālim al-ghayb...** | 1 | Refuge contre le mal de l'âme et de Satan |
 | 5️⃣ | **Bismillāhi alladhī lā yaḍurru** | 3 | Protection complète |
 | 6️⃣ | **Sayyid al-Istighfār** | 1 | Le Paradis pour qui meurt en y croyant fermement |

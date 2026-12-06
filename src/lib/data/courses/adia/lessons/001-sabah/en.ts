@@ -103,29 +103,42 @@ According to 'Ā'ishah — may Allah be pleased with her:
 
 ## 🤲 ③ Invocation 3: The Morning Supplication
 
-> **🟣 « أَصْبَحْنَا وَأَصْبَحَ الْمُلْكُ لِلَّهِ، وَالْحَمْدُ لِلَّهِ، لَا إِلَٰهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ وَهُوَ عَلَىٰ كُلِّ شَيْءٍ قَدِيرٌ، رَبِّ أَسْأَلُكَ خَيْرَ مَا فِي هَٰذَا الْيَوْمِ وَخَيْرَ مَا بَعْدَهُ، وَأَعُوذُ بِكَ مِنْ شَرِّ مَا فِي هَٰذَا الْيَوْمِ وَشَرِّ مَا بَعْدَهُ، رَبِّ أَعُوذُ بِكَ مِنَ الْكَسَلِ وَسُوءِ الْكِبَرِ، رَبِّ أَعُوذُ بِكَ مِنْ عَذَابٍ فِي النَّارِ وَعَذَابٍ فِي الْقَبْرِ » 🟣**
+> **🟣 « أَصْبَحْنَا وَأَصْبَحَ الْمُلْكُ لِلَّهِ، وَالْحَمْدُ لِلَّهِ » 🟣**
 >
 > **🔢 Repetitions:** 🟣 **Once (×1)**
 
 #### English Translation
 
-**« We have reached the morning and at this very time the dominion belongs to Allah, and all praise is due to Allah. There is no deity worthy of worship except Allah, alone, without partner. To Him belongs all sovereignty and to Him belongs all praise, and He is over all things competent. My Lord, I ask You for the good of this day and the good of what follows it, and I seek refuge in You from the evil of this day and the evil of what follows it. My Lord, I seek refuge in You from laziness and the evil of old age. My Lord, I seek refuge in You from punishment in the Fire and punishment in the grave. »**
+**« We have reached the morning and the dominion belongs to Allah, and all praise is due to Allah. »**
 
 #### 📚 Source
 
 | Reference | Number | Authenticity |
 |-----------|--------|--------------|
 | **Sahih Muslim** | 2723 | ✅ Authentic |
+| **Sunan Abī Dāwūd** | 5071 | ✅ Authentic |
+| **Sunan at-Tirmidhī** | 3390 | ✅ Authentic |
+
+#### 💎 The text of the hadith
+
+From ‘Abdullāh ibn Mas‘ūd — may Allah be pleased with him —, when the Prophet ﷺ reached the evening, he would say:
+
+> **« أَمْسَيْنَا وَأَمْسَى الْمُلْكُ لِلَّهِ، وَالْحَمْدُ لِلَّهِ، لَا إِلَٰهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ وَهُوَ عَلَىٰ كُلِّ شَيْءٍ قَدِيرٌ، رَبِّ أَسْأَلُكَ خَيْرَ مَا فِي هَٰذِهِ اللَّيْلَةِ وَخَيْرَ مَا بَعْدَهَا، وَأَعُوذُ بِكَ مِنْ شَرِّ مَا فِي هَٰذِهِ اللَّيْلَةِ وَشَرِّ مَا بَعْدَهَا، رَبِّ أَعُوذُ بِكَ مِنَ الْكَسَلِ وَسُوءِ الْكِبَرِ، رَبِّ أَعُوذُ بِكَ مِنْ عَذَابٍ فِي النَّارِ وَعَذَابٍ فِي الْقَبْرِ »**
+
+**« We have reached the evening and the dominion belongs to Allah, and all praise is due to Allah. There is no deity worthy of worship except Allah, alone, without partner. To Him belongs all sovereignty and to Him belongs all praise, and He is over all things competent. My Lord, I ask You for the good of this night and the good of what follows it, and I seek refuge in You from the evil of this night and the evil of what follows it. My Lord, I seek refuge in You from laziness and the evil of old age. My Lord, I seek refuge in You from punishment in the Fire and punishment in the grave. »**
+
+And in the morning he would say the same: **« أَصْبَحْنَا وَأَصْبَحَ الْمُلْكُ لِلَّهِ »** (We have reached the morning and the dominion belongs to Allah).
+
+[Reported by Muslim: 2723 and Abū Dāwūd: 5071]
+
+⚠️ For the morning, only the opening is reported word for word: « Aṣbaḥnā wa aṣbaḥa al-mulku lillāh », to which at-Tirmidhī (3390) adds « wa al-ḥamdu lillāh ». For the rest, the narrator only says "he would say the same": its morning wording is not reported, and we do not give a text that is not. The complete text is the evening one (Lesson 2).
 
 #### 💎 Meanings of the Supplication
 
 | Phrase | Meaning | Benefit |
 |--------|---------|---------|
-| **أَصْبَحْنَا وَأَصْبَحَ الْمُلْكُ لِلَّهِ** | All sovereignty belongs to Allah alone | Tawhīd ar-Rubūbiyyah |
-| **لَا إِلَٰهَ إِلَّا اللَّهُ وَحْدَهُ** | No deity worthy of worship except Allah alone | Tawhīd al-Ulūhiyyah |
-| **رَبِّ أَسْأَلُكَ خَيْرَ مَا فِي هَٰذَا الْيَوْمِ** | I ask You for all the good of this day | Reliance upon Allah |
-| **أَعُوذُ بِكَ مِنَ الْكَسَلِ** | I seek refuge from laziness | Protection from ailments of the heart |
-| **أَعُوذُ بِكَ مِنْ عَذَابٍ فِي النَّارِ** | I seek refuge from punishment in the Fire | Humble submission to Allah |
+| **أَصْبَحْنَا وَأَصْبَحَ الْمُلْكُ لِلَّهِ** | We have entered the morning and all sovereignty belongs to Allah alone | Tawhīd ar-Rubūbiyyah |
+| **وَالْحَمْدُ لِلَّهِ** | Praising Allah at the start of the day | Gratitude for the blessing of the morning |
 
 ---
 
@@ -493,7 +506,7 @@ The most important thing: **Consistency**.
 |---|------------|--------|-------|
 | 1️⃣ | **Āyat al-Kursī** | 1 | Protection from devils |
 | 2️⃣ | **Al-Mu'awwidhāt + Al-Ikhlāṣ** | 3 | Suffice for everything |
-| 3️⃣ | **Aṣbaḥnā wa aṣbaḥa al-mulku lillāh** | 1 | Good of the day and protection |
+| 3️⃣ | **Aṣbaḥnā wa aṣbaḥa al-mulku lillāh** | 1 | Dominion belongs to Allah, praise to Allah |
 | 4️⃣ | **Allāhumma 'ālim al-ghayb...** | 1 | Refuge from the evil of the soul and of Satan |
 | 5️⃣ | **Bismillāhi alladhī lā yaḍurru** | 3 | Comprehensive protection |
 | 6️⃣ | **Sayyid al-Istighfār** | 1 | Paradise for one who dies believing in it |
