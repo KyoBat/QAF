@@ -179,21 +179,6 @@ Taslim is **a pillar of the prayer**. Without it, the prayer is invalid.
 
 ---
 
-## 🎓 Importance of Tashahhud and the Abrahamic prayer
-
-### 📌 Scholars’ statements
-
-**Ibn al-Qayyim:**
-> "Tashahhud is praise of Allah, greeting the Prophet ﷺ, supplication for the believers, and testimony to the oneness and message. It gathers the foundations of faith."
-
-**Imam Nawawi:**
-> "Sending blessings upon the Prophet ﷺ in the Tashahhud is obligatory according to Shafi‘i and Ahmad, and is among the greatest acts of worship."
-
-**Shaykh Ibn ‘Uthaymin:**
-> "Seeking protection from the four is a confirmed Sunnah, not to be neglected in any prayer."
-
----
-
 ## 🌍 Practical application
 
 ### 📱 How to master Tashahhud and the Abrahamic prayer?

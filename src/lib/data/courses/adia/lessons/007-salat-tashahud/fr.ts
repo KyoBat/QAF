@@ -179,21 +179,6 @@ Le Taslim est **un pilier de la prière**. Sans lui, la prière n’est pas vali
 
 ---
 
-## 🎓 Importance du Tashahhud et de la prière sur le Prophète ﷺ
-
-### 📌 Paroles de savants
-
-**Ibn al-Qayyim** :
-> « Le Tashahhud est une louange à Allah, un salut au Prophète ﷺ, une invocation pour les croyants, et une attestation de l’unicité et du message. Il regroupe les fondements de la foi. »
-
-**Imam Nawawi** :
-> « La prière sur le Prophète ﷺ dans le Tashahhud est obligatoire selon Shafi‘i et Ahmad, et c’est l’un des plus grands actes d’adoration. »
-
-**Cheikh Ibn ‘Uthaymin** :
-> « La demande de protection contre les quatre est une sunna confirmée, à ne pas délaisser dans chaque prière. »
-
----
-
 ## 🌍 Application pratique
 
 ### 📱 Comment maîtriser le Tashahhud et la prière Ibrahimique ?

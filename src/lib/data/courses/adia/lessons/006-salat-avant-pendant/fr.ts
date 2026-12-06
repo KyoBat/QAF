@@ -260,19 +260,6 @@ Entre les deux prosternations, on dit :
 
 ## 🎓 Importance de ces invocations
 
-### 📌 Paroles de savants
-
-**Imam Nawawi** :
-> « Les invocations et évocations dans la prière sont parmi les meilleures œuvres pour se rapprocher d’Allah et favorisent la concentration et l’humilité. »
-
-**Ibn al-Qayyim** :
-> « L’invocation d’ouverture est l’une des meilleures pour commencer la prière, elle exalte Allah et prépare à la concentration. »
-
-**Cheikh Ibn Baz** :
-> « La prosternation est le moment où le serviteur est le plus proche de son Seigneur. Il faut y multiplier les invocations, pour le bien d’ici-bas et de l’au-delà. »
-
----
-
 ### 📌 Sagesse de ces invocations
 
 1. **Invocation de l’Adhan** : relie le cœur à la prière dès l’appel

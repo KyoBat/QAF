@@ -222,16 +222,11 @@ Puis compléter par la formule longue une fois.
 
 ## 🎓 Importance des évocations après la prière
 
-### 📌 Paroles de savants
+### 📌 Parole de savant
 
-**Ibn al-Qayyim** :
-> « Les évocations après la prière sont parmi les meilleures causes pour préserver la prière et parfaire sa lumière et sa bénédiction. »
+L'imam **an-Nawawī** رحمه الله écrit dans *al-Adhkār* (chapitre des évocations après la prière) :
 
-**Imam Nawawi** :
-> « Il est fortement recommandé de faire le dhikr après la prière, et le Prophète ﷺ et ses compagnons y étaient assidus. »
-
-**Cheikh Ibn Baz** :
-> « Le musulman doit préserver ces évocations après chaque prière, car elles recèlent un immense mérite et une grande récompense. »
+> « Les savants sont unanimes sur le caractère recommandé du dhikr après la prière, et de nombreux hadiths authentiques sont rapportés à ce sujet, sous plusieurs formes. »
 
 ---
 

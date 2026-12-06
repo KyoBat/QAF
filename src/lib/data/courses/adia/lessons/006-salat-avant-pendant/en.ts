@@ -260,19 +260,6 @@ Between the two prostrations, say:
 
 ## 🎓 Importance of these invocations
 
-### 📌 Scholars’ statements
-
-**Imam Nawawi:**
-> "The invocations and remembrances in prayer are among the greatest means of drawing near to Allah and are causes of humility and submission."
-
-**Ibn al-Qayyim:**
-> "The opening supplication is among the best ways to begin prayer; it exalts Allah and prepares for humility."
-
-**Shaykh Ibn Baz:**
-> "Prostration is the closest a servant is to his Lord. One should increase supplications in it, for the good of this world and the next."
-
----
-
 ### 📌 Wisdom of these invocations
 
 1. **Adhan invocation:** Connects the heart to prayer from the call

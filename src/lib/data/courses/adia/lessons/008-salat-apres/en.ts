@@ -222,16 +222,11 @@ Then complete with the long formula once.
 
 ## 🎓 Importance of remembrances after prayer
 
-### 📌 Scholars’ statements
+### 📌 A scholar’s statement
 
-**Ibn al-Qayyim:**
-> "The remembrances after prayer are among the greatest means to preserve the prayer and perfect its light and blessing."
+**Imam an-Nawawī** رحمه الله writes in *al-Adhkār* (chapter on remembrances after prayer):
 
-**Imam Nawawi:**
-> "It is strongly recommended to do dhikr after prayer, and the Prophet ﷺ and his companions were consistent in it."
-
-**Shaykh Ibn Baz:**
-> "A Muslim should maintain these remembrances after every prayer, for they have great merit and reward."
+> "The scholars are unanimous that dhikr after prayer is recommended, and many authentic hadiths have come concerning it, in several forms."
 
 ---
 

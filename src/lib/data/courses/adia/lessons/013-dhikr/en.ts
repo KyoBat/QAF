@@ -102,10 +102,6 @@ Dhikr is the nourishment of the heart. These invocations bring tranquility, forg
 
 ---
 
-## 📌 Scholars' Statements
-- Ibn al-Qayyim: "Dhikr is the life of the heart."
-- Al-Nawawi: "Short formulas of dhikr are the most powerful."
-
 ## 📌 Context and Times to Use
 - After prayer
 - Morning and evening
