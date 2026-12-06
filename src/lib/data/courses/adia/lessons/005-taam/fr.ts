@@ -92,44 +92,47 @@ Cette invocation permet de **rattraper** la Basmala oubliée, comme si on avait 
 
 #### Texte Arabe avec Tashkīl Complet
 
-> **🟢 « الْحَمْدُ لِلَّهِ الَّذِي أَطْعَمَنَا وَسَقَانَا، وَجَعَلَنَا مُسْلِمِينَ » 🟢**
+> **🟢 « الْحَمْدُ لِلَّهِ الَّذِي كَفَانَا وَأَرْوَانَا، غَيْرَ مَكْفِيٍّ وَلَا مَكْفُورٍ » 🟢**
 >
 > **🔢 Répétitions:** 🟢 **Une fois (×1)**
 
 #### Traduction Française
 
-**« Louange à Allah qui nous a nourris et abreuvés, et qui a fait de nous des musulmans. »**
+**« Louange à Allah qui a pourvu à nos besoins et nous a désaltérés ; Son bienfait ne peut être rendu, et il n'est pas renié. »**
 
 #### 📚 Source
 
 | Référence | Numéro | Authenticité |
 |-----------|--------|------------|
-| **Sunan Abī Dāwūd** | 3850 | ⚠️ Faible (al-Albānī, al-Arna'ūṭ, Zubair 'Alī Zaī) |
-| **Sunan at-Tirmidhī** | 3457 | ⚠️ Faible (al-Albānī, Shākir) |
+| **Sahih al-Bukhārī** | 5459 | ✅ Authentique |
 
-⚠️ **Hadith faible** : cette formule n'est pas établie de façon authentique. Pour remercier Allah après le repas, l'invocation suivante (al-Bukhārī 5458) est authentique.
+D'après Abū Umāmah — qu'Allah l'agrée :
+
+> Le Prophète ﷺ, lorsqu'il terminait son repas, disait : **« Al-ḥamdu lillāhi alladhī kafānā wa arwānā, ghayra makfiyyin wa lā makfūr »**
+
+[Rapporté par al-Bukhārī: 5459]
 
 #### 💎 Gratitude pour le Bienfait
 
-D'après Abū Sa'īd al-Khudrī — qu'Allah l'agrée (chaîne faible) :
+D'après Anas ibn Mālik — qu'Allah l'agrée — le Messager d'Allah ﷺ a dit :
 
-> Le Prophète ﷺ, lorsqu'il terminait son repas, disait : **« Al-ḥamdu lillāhi alladhī aṭ'amanā wa saqānā, wa ja'alanā muslimīn »**
+> **« Allah agrée le serviteur qui mange un repas et L'en loue, ou qui boit une boisson et L'en loue. »**
 
-[Rapporté par Abū Dāwūd (3850) et at-Tirmidhī (3457) — jugé faible par al-Albānī]
+[Rapporté par Muslim: 2734]
 
 ---
 
-## 🤲 ④ Invocation 4 : Al-ḥamdu lillāhi ḥamdan kathīran
+## 🤲 ④ Invocation 4 : Al-ḥamdu lillāhi kathīran
 
 #### Texte Arabe avec Tashkīl Complet
 
-> **🟢 « الْحَمْدُ لِلَّهِ حَمْدًا كَثِيرًا طَيِّبًا مُبَارَكًا فِيهِ، غَيْرَ مَكْفِيٍّ وَلَا مُوَدَّعٍ وَلَا مُسْتَغْنًى عَنْهُ رَبَّنَا » 🟢**
+> **🟢 « الْحَمْدُ لِلَّهِ كَثِيرًا طَيِّبًا مُبَارَكًا فِيهِ، غَيْرَ مَكْفِيٍّ وَلَا مُوَدَّعٍ وَلَا مُسْتَغْنًى عَنْهُ، رَبَّنَا » 🟢**
 >
 > **🔢 Répétitions:** 🟢 **Une fois (×1)**
 
 #### Traduction Française
 
-**« Louange à Allah, louange abondante, pure et bénie. [Louange] dont on ne peut se passer, que l'on ne délaisse pas, et dont on ne peut se passer, ô notre Seigneur. »**
+**« Louange à Allah, abondante, pure et bénie ; [Son bienfait] ne peut être rendu, on ne s'en détourne pas et l'on ne peut s'en passer, ô notre Seigneur. »**
 
 #### 📚 Source
 
@@ -139,7 +142,7 @@ D'après Abū Sa'īd al-Khudrī — qu'Allah l'agrée (chaîne faible) :
 
 D'après Abū Umāmah — qu'Allah l'agrée :
 
-> Le Prophète ﷺ, lorsqu'on enlevait sa table, disait : **« Al-ḥamdu lillāhi ḥamdan kathīran ṭayyiban mubārakan fīhi, ghayra makfiyyin wa lā muwadda'in wa lā mustaghnan 'anhu rabbanā »**
+> Le Prophète ﷺ, lorsqu'on enlevait sa table, disait : **« Al-ḥamdu lillāhi kathīran ṭayyiban mubārakan fīhi, ghayra makfiyyin wa lā muwadda'in wa lā mustaghnan 'anhu, rabbanā »**
 
 [Rapporté par al-Bukhārī: 5458]
 
@@ -347,8 +350,8 @@ D'après Ibn 'Umar — qu'Allah les agrée :
 |---|------------|--------|--------|
 | 1️⃣ | **Bismillāh** | Avant le repas | Protection du démon |
 | 2️⃣ | **Bismillāhi awwalahu wa ākhirahu** | Si oubli | Rattrapage |
-| 3️⃣ | **Al-ḥamdu lillāh...** | Après le repas | Gratitude |
-| 4️⃣ | **Al-ḥamdu lillāhi ḥamdan kathīran** | Après le repas | Louange abondante |
+| 3️⃣ | **Al-ḥamdu lillāhi alladhī kafānā wa arwānā** | Après le repas | Gratitude |
+| 4️⃣ | **Al-ḥamdu lillāhi kathīran** | Après le repas | Louange abondante |
 | 5️⃣ | **Allāhumma bārik lahum...** | Pour l'hôte | Invocation pour celui qui offre |
 | 6️⃣ | **Allāhumma bārik lanā fīhi** | Pour le lait | Barakah et augmentation |
 | 7️⃣ | **Dhahaba aẓ-ẓama'** | En rompant le jeûne | Récompense établie |

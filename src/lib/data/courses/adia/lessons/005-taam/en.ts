@@ -88,42 +88,45 @@ From 'Ā'ishah — may Allah be pleased with her — the Messenger of Allah ﷺ 
 
 ## 🤲 ③ Invocation 3: Al-ḥamdu lillāh (After Eating)
 
-> **🟡 الْحَمْدُ لِلَّهِ الَّذِي أَطْعَمَنَا وَسَقَانَا، وَجَعَلَنَا مُسْلِمِينَ 🟡**
+> **🟢 الْحَمْدُ لِلَّهِ الَّذِي كَفَانَا وَأَرْوَانَا، غَيْرَ مَكْفِيٍّ وَلَا مَكْفُورٍ 🟢**
 >
-> **📖 Reference:** [Sunan Abī Dāwūd: 3850]
+> **📖 Reference:** [Ṣaḥīḥ al-Bukhārī: 5459]
 >
-> **🔢 Repetitions:** 🟡 **Once (×1)**
+> **🔢 Repetitions:** 🟢 **Once (×1)**
 
 #### Arabic Text with Complete Tashkīl
 
-**« الْحَمْدُ لِلَّهِ الَّذِي أَطْعَمَنَا وَسَقَانَا، وَجَعَلَنَا مُسْلِمِينَ »**
+**« الْحَمْدُ لِلَّهِ الَّذِي كَفَانَا وَأَرْوَانَا، غَيْرَ مَكْفِيٍّ وَلَا مَكْفُورٍ »**
 
 #### English Translation
 
-**« Praise be to Allah who fed us and gave us drink, and made us Muslims. »**
+**« Praise be to Allah who has sufficed us and quenched our thirst; His favour cannot be repaid, and it is not denied. »**
 
 #### 📚 Source
 
 | Reference | Number | Authenticity |
 |-----------|--------|--------------|
-| **Sunan Abī Dāwūd** | 3850 | ⚠️ Weak (al-Albānī, al-Arna'ūṭ, Zubair 'Alī Zaī) |
-| **Sunan at-Tirmidhī** | 3457 | ⚠️ Weak (al-Albānī, Shākir) |
+| **Sahih al-Bukhārī** | 5459 | ✅ Authentic |
 
-⚠️ **Weak hadith**: this wording is not authentically established. To thank Allah after a meal, the next invocation (al-Bukhārī 5458) is authentic.
+From Abū Umāmah — may Allah be pleased with him:
+
+> The Prophet ﷺ, when he finished his meal, would say: **« Al-ḥamdu lillāhi alladhī kafānā wa arwānā, ghayra makfiyyin wa lā makfūr »**
+
+[Reported by al-Bukhārī: 5459]
 
 #### 💎 Gratitude for the Blessing
 
-From Abū Sa'īd al-Khudrī — may Allah be pleased with him (weak chain):
+From Anas ibn Mālik — may Allah be pleased with him — the Messenger of Allah ﷺ said:
 
-> The Prophet ﷺ, when he finished his meal, would say: **« Al-ḥamdu lillāhi alladhī aṭ'amanā wa saqānā, wa ja'alanā muslimīn »**
+> **« Allah is pleased with the servant who eats a meal and praises Him for it, or drinks a drink and praises Him for it. »**
 
-[Reported by Abū Dāwūd (3850) and at-Tirmidhī (3457) — graded weak by al-Albānī]
+[Reported by Muslim: 2734]
 
 ---
 
-## 🤲 ④ Invocation 4: Al-ḥamdu lillāhi ḥamdan kathīran
+## 🤲 ④ Invocation 4: Al-ḥamdu lillāhi kathīran
 
-> **🟣 الْحَمْدُ لِلَّهِ حَمْدًا كَثِيرًا طَيِّبًا مُبَارَكًا فِيهِ، غَيْرَ مَكْفِيٍّ وَلَا مُوَدَّعٍ وَلَا مُسْتَغْنًى عَنْهُ رَبَّنَا 🟣**
+> **🟣 الْحَمْدُ لِلَّهِ كَثِيرًا طَيِّبًا مُبَارَكًا فِيهِ، غَيْرَ مَكْفِيٍّ وَلَا مُوَدَّعٍ وَلَا مُسْتَغْنًى عَنْهُ، رَبَّنَا 🟣**
 >
 > **📖 Reference:** [Ṣaḥīḥ al-Bukhārī: 5458]
 >
@@ -131,11 +134,11 @@ From Abū Sa'īd al-Khudrī — may Allah be pleased with him (weak chain):
 
 #### Arabic Text with Complete Tashkīl
 
-**« الْحَمْدُ لِلَّهِ حَمْدًا كَثِيرًا طَيِّبًا مُبَارَكًا فِيهِ، غَيْرَ مَكْفِيٍّ وَلَا مُوَدَّعٍ وَلَا مُسْتَغْنًى عَنْهُ، رَبَّنَا »**
+**« الْحَمْدُ لِلَّهِ كَثِيرًا طَيِّبًا مُبَارَكًا فِيهِ، غَيْرَ مَكْفِيٍّ وَلَا مُوَدَّعٍ وَلَا مُسْتَغْنًى عَنْهُ، رَبَّنَا »**
 
 #### English Translation
 
-**« Praise be to Allah, abundant, good, and blessed praise. [A praise that is] not to be parted with nor dispensed with, nor forgotten, O our Lord. »**
+**« Praise be to Allah, abundant, good and blessed; [His favour] cannot be repaid, nor turned away from, nor dispensed with, O our Lord. »**
 
 #### 📚 Source
 
@@ -145,9 +148,9 @@ From Abū Sa'īd al-Khudrī — may Allah be pleased with him (weak chain):
 
 #### 💎 Blessed Praise
 
-From Abū Umāhah — may Allah be pleased with him — who said:
+From Abū Umāmah — may Allah be pleased with him — who said:
 
-> The Prophet ﷺ, when his meal was cleared away, would say: **« Al-ḥamdu lillāhi ḥamdan kathīran ṭayyiban mubārakan fīhi, ghayra makfiyyin wa lā muwadda'in wa lā mustaghnan 'anhu rabbanā »**
+> The Prophet ﷺ, when his meal was cleared away, would say: **« Al-ḥamdu lillāhi kathīran ṭayyiban mubārakan fīhi, ghayra makfiyyin wa lā muwadda'in wa lā mustaghnan 'anhu, rabbanā »**
 
 [Reported by al-Bukhārī: 5458]
 
@@ -403,8 +406,8 @@ From Anas ibn Mālik — may Allah be pleased with him — the Messenger of Alla
 |---|------------|--------|
 | 1️⃣ | **Bismillāh** | Before eating |
 | 2️⃣ | **Bismillāhi fī awwalihi wa ākhirihi** | If forgotten |
-| 3️⃣ | **Al-ḥamdu lillāhi alladhī aṭ'amanā** | After eating |
-| 4️⃣ | **Al-ḥamdu lillāhi ḥamdan kathīran** | After the meal is cleared |
+| 3️⃣ | **Al-ḥamdu lillāhi alladhī kafānā wa arwānā** | After eating |
+| 4️⃣ | **Al-ḥamdu lillāhi kathīran** | After the meal is cleared |
 | 5️⃣ | **Allāhumma bārik lahum** | For the host |
 | 6️⃣ | **Afṭara 'indakumu aṣ-ṣā'imūn** | Fasting person at host's |
 | 7️⃣ | **Allāhumma bārik lanā fīhi wa zidnā minhu** | When drinking milk |
