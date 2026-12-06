@@ -13,7 +13,7 @@ export const content = `# 👨‍👩‍👧‍👦 Invocations pour la Famille 
 
 ## 🤲 ① Invocation du mariage
 
-> **🟢 « Ô Allah, bénis-les, accorde-leur Ta bénédiction et rassemble-les dans le bien. » 🟢**
+> **🟢 « Qu’Allah te bénisse, qu’Il répande Sa bénédiction sur toi et qu’Il vous réunisse dans le bien. » 🟢**
 >
 > **🔢 Nombre de fois :** 🟢 Lors du mariage
 
@@ -240,6 +240,7 @@ Allah dit :
 | Source              | Référence | Statut      |
 |---------------------|-----------|-------------|
 | **Sahih Al-Bukhari** | 3371     | ✅ Authentique |
+| **Sunan At-Tirmidhi** | 2060    | ✅ Authentique |
 
 #### 💎 Hadith et mérite
 

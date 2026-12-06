@@ -33,12 +33,6 @@ export const content = `# 📿 أَذْكَارُ الصَّبَاحِ — Invoc
 
 #### 💎 Mérite d'Āyat al-Kursī
 
-Le Prophète ﷺ a dit :
-
-> **« Celui qui récite Āyat al-Kursī après chaque prière obligatoire, rien ne l'empêchera d'entrer au Paradis si ce n'est la mort. »**
-
-[Rapporté par an-Nasā'ī et authentifié par al-Albānī]
-
 Dans le hadith d'Abū Hurayrah — qu'Allah l'agrée — concernant le démon :
 
 > **« Lorsque tu vas te coucher, récite Āyat al-Kursī jusqu'à la fin du verset : un gardien venu d'Allah restera auprès de toi, et aucun démon ne t'approchera jusqu'au matin. »**

@@ -88,12 +88,6 @@ Ibn 'Abbās — qu'Allah les agrée — a dit :
 
 [Rapporté par al-Bukhārī: 183]
 
-'Ā'ishah — qu'Allah l'agrée — a dit :
-
-> **« Malheur à celui qui récite ces versets sans méditer sur leur sens ! »**
-
-[Rapporté par Ibn Ḥibbān]
-
 ---
 
 ## 🤲 ④ Invocation 4 : Lā ilāha illā Allāh waḥdahu
@@ -124,29 +118,65 @@ Le Prophète ﷺ a dit :
 
 ---
 
-## 🤲 ⑤ Invocation 5 : Invocation en Cas de Rêve
+## 🤲 ⑤ Invocation 5 : En voyant un bon rêve
 
-#### A. En Cas de Bon Rêve
+Quand le musulman voit un bon rêve :
 
-> **🟢 Louer Allah et raconter le rêve 🟢**
->
-> **🔢 Répétitions:** 🟢 **Une fois (×1)**
+#### Texte arabe
 
-#### B. En Cas de Cauchemar
+**« الْحَمْدُ لِلَّهِ »**
 
-> **🔵 Protection contre le démon 🔵**
->
-> **🔢 Répétitions:** 🔵 **Trois fois (×3)**
+Puis il le raconte **à quelqu’un qu’il aime**.
+
+#### 📚 Source
+
+| Référence | Numéro | Authenticité |
+|-----------|--------|--------------|
+| **Sahih al-Bukhārī** | 6985, 7044 | ✅ Authentique |
+| **Sahih Muslim** | 2261 | ✅ Authentique |
+
+#### 💎 Que faire après un bon rêve
+
+Le Prophète ﷺ a dit :
+
+> **« الرُّؤْيَا الْحَسَنَةُ مِنَ اللَّهِ، فَإِذَا رَأَى أَحَدُكُمْ مَا يُحِبُّ فَلَا يُحَدِّثْ بِهِ إِلَّا مَنْ يُحِبُّ »**
+
+> **« Le bon rêve vient d’Allah. Si l’un de vous voit ce qu’il aime, qu’il ne le raconte qu’à celui qu’il aime. »**
+
+[Rapporté par al-Bukhārī : 7044]
 
 ---
 
-## 🤲 ⑥ Invocation 6 : Invocation pour les Ablutions
+## 🤲 ⑥ Invocation 6 : En voyant un cauchemar
 
-#### Texte Arabe avec Tashkīl Complet
+Quand le musulman voit un cauchemar ou un rêve qui lui déplaît :
 
-> **🟢 « الْحَمْدُ لِلَّهِ الَّذِي أَحْيَانَا بَعْدَ مَا أَمَاتَنَا وَإِلَيْهِ النُّشُورُ » 🟢**
->
-> **🔢 Répétitions:** 🟢 **Une fois (×1)**
+#### Que faire
+
+1. **Souffler légèrement vers sa gauche trois fois** (un souffle, sans salive)
+2. **Chercher refuge auprès d’Allah contre le diable**
+3. **Se retourner** sur l’autre côté
+4. **Ne le raconter à personne**
+5. **S’il le veut, se lever et prier**
+
+#### 📚 Source
+
+| Référence | Numéro | Authenticité |
+|-----------|--------|--------------|
+| **Sahih Muslim** | 2261, 2262, 2263 | ✅ Authentique |
+| **Sahih al-Bukhārī** | 3292, 7044 | ✅ Authentique |
+
+#### 💎 Il ne lui nuira pas
+
+Le Prophète ﷺ a dit :
+
+> **« الرُّؤْيَا الصَّالِحَةُ مِنَ اللَّهِ، وَالْحُلْمُ مِنَ الشَّيْطَانِ، فَإِذَا رَأَى أَحَدُكُمْ شَيْئًا يَكْرَهُهُ، فَلْيَنْفُثْ عَنْ يَسَارِهِ ثَلَاثَ مَرَّاتٍ، وَلْيَتَعَوَّذْ بِاللَّهِ مِنَ الشَّيْطَانِ، فَإِنَّهَا لَا تَضُرُّهُ »**
+
+> **« Le bon rêve vient d’Allah et le mauvais rêve vient du diable. Si l’un de vous voit quelque chose qui lui déplaît, qu’il souffle trois fois vers sa gauche et qu’il cherche refuge auprès d’Allah contre le diable : il ne lui nuira pas. »**
+
+[Rapporté par Muslim : 2261]
+
+Et dans une autre version : **« Et qu’il se retourne sur l’autre côté. »** [Muslim : 2262] ; et : **« Qu’il se lève et prie. »** [Muslim : 2263]
 
 ---
 

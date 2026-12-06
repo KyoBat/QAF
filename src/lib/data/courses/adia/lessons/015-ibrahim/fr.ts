@@ -1,287 +1,241 @@
 /**
- * Les Invocations Authentiques - Leçon 015 : Invocations Complètes et Globales
- * Contenu en français (charte UX)
+ * Les Invocations Authentiques - Leçon 015 : Invocations du prophète Ibrāhīm
+ * Contenu en français (charte UX), aligné sur les versions arabe et anglaise
  */
 
-export const content = `# 🤲 Les Invocations Complètes d'Ibrahim (AS)
+export const content = `# 🕋 Invocations du prophète Ibrāhīm
 
-> « Et parmi eux, il y a ceux qui disent : “Seigneur, accorde-nous une belle part ici-bas, une belle part dans l’au-delà, et protège-nous du châtiment du Feu.” » (Coran 2:201)
+> **Allah dit :** ﴿ Certes, vous avez eu un bel exemple [à suivre] en Abraham et en ceux qui étaient avec lui ﴾ [Al-Mumtaḥana : 4]
 
 ---
 
-## 🤲 ① Invocation : Rabbana atina fi ad-dunya hasana
+## 📖 Invocations de cette leçon
 
-> 🟢 **« Rabbana atina fi ad-dunya hasanah wa fil-akhirati hasanah wa qina ‘adhab an-nar » 🟢**
+## 🤲 ① « Notre Seigneur, accepte de nous »
+
+> **🟢 « رَبَّنَا تَقَبَّلْ مِنَّا إِنَّكَ أَنْتَ السَّمِيعُ الْعَلِيمُ » 🟢**
 >
-> 🏷️ **Répétitions :** 🟢 **Selon le besoin**
+> **📖 Référence :** [Al-Baqara : 127]
+>
+> **🔢 Nombre de fois :** 🟢 Selon le besoin
 
-| Élément         | Explication                                 |
-|-----------------|---------------------------------------------|
-| Rabbana         | Appel à Allah en tant que Seigneur          |
-| Atina fi ad-dunya hasana | Demande du bien ici-bas             |
-| Fil-akhirati hasana | Demande du bien dans l’au-delà          |
-| Qina ‘adhab an-nar | Protection contre l’Enfer                |
+#### Traduction
+
+**« Ô notre Seigneur, accepte ceci de notre part ! Car c’est Toi l’Audient, l’Omniscient. »**
 
 #### 📚 Source
-| Source | Référence | Statut      |
-|--------|-----------|-------------|
-| Coran  | 2:201     | 📗 Coran    |
 
-#### 💎 Mérite
-Recommandée par le Prophète ﷺ, notamment pendant le Hajj, la prière et après toute bonne action.
+| Source | Référence | Statut |
+|--------|-----------|--------|
+| **Coran** | Al-Baqara : 127 | ✅ Coran |
 
-#### ❓ Questions fréquentes
-<details>
-<summary><strong>Quand dire cette invocation ?</strong></summary>
+#### 💎 Contexte du verset
 
-Après toute bonne action :
-- Après la prière
-- Après une aumône
-- Après la lecture du Coran
-- Après toute obéissance
-</details>
-
-<details>
-<summary><strong>Pourquoi Ibrahim (AS) demande-t-il l’acceptation malgré son statut de prophète ?</strong></summary>
-
-Pour nous enseigner l’humilité et la crainte d’Allah, et que l’acceptation vient d’Allah seul.
-</details>
+L’invocation d’Ibrāhīm et d’Ismā‘īl en élevant les fondations de la Ka‘ba : demander qu’Allah accepte l’œuvre accomplie.
 
 ---
 
-## 🤲 ② Invocation : Allahumma inni as’aluka min al-khayr kullihi
+## 🤲 ② « Notre Seigneur, fais de nous Tes soumis »
 
-> 🟠 **« Allahumma inni as’aluka min al-khayr kullihi... » 🟠**
+> **🟠 « رَبَّنَا وَاجْعَلْنَا مُسْلِمَيْنِ لَكَ وَمِن ذُرِّيَّتِنَا أُمَّةً مُّسْلِمَةً لَّكَ وَأَرِنَا مَنَاسِكَنَا وَتُبْ عَلَيْنَا إِنَّكَ أَنتَ التَّوَّابُ الرَّحِيمُ » 🟠**
 >
-> 🏷️ **Répétitions :** 🟠 **Selon le besoin**
+> **📖 Référence :** [Al-Baqara : 128]
+>
+> **🔢 Nombre de fois :** 🟢 Selon le besoin
 
-| Élément         | Explication                                 |
-|-----------------|---------------------------------------------|
-| Tout le bien    | Immédiat et futur, connu et inconnu         |
-| Tout le mal     | Demande de protection contre tout mal       |
-| Globalité       | Englobe tous les aspects de la vie          |
+#### Traduction
+
+**« Notre Seigneur ! Fais de nous Tes soumis, et de notre descendance une communauté soumise à Toi. Montre-nous nos rites et accepte de nous le repentir. Car c’est Toi, certes, l’Accueillant au repentir, le Miséricordieux. »**
 
 #### 📚 Source
-| Source           | Référence | Statut      |
-|------------------|-----------|-------------|
-| Ibn Majah        | 3846      | 🟡 Hasan     |
 
-#### 💎 Mérite
-Invocation globale pour demander tout bien et se protéger de tout mal, recommandée pour les moments de besoin et d’incertitude.
+| Source | Référence | Statut |
+|--------|-----------|--------|
+| **Coran** | Al-Baqara : 128 | ✅ Coran |
+
+#### 💎 Contexte du verset
+
+Ibrāhīm et Ismā‘īl demandent la soumission à Allah pour eux et pour leur descendance, la connaissance des rites et le repentir.
 
 ---
 
-## 🤲 ③ Invocation : Allahumma inni as’aluka al-huda wa at-tuqa wa al-‘afafa wa al-ghina
+## 🤲 ③ « Notre Seigneur, envoie parmi eux un messager »
 
-> 🟣 **« Allahumma inni as’aluka al-huda wa at-tuqa wa al-‘afafa wa al-ghina » 🟣**
+> **🟠 « رَبَّنَا وَابْعَثْ فِيهِمْ رَسُولًا مِّنْهُمْ يَتْلُو عَلَيْهِمْ آيَاتِكَ وَيُعَلِّمُهُمُ الْكِتَابَ وَالْحِكْمَةَ وَيُزَكِّيهِمْ إِنَّكَ أَنتَ الْعَزِيزُ الْحَكِيمُ » 🟠**
 >
-> 🏷️ **Répétitions :** 🟣 **Selon le besoin**
+> **📖 Référence :** [Al-Baqara : 129]
+>
+> **🔢 Nombre de fois :** 🟢 Selon le besoin
 
-| Élément         | Explication                                 |
-|-----------------|---------------------------------------------|
-| Guidée          | Droiture dans la foi                        |
-| Piété           | Crainte d’Allah                             |
-| Chasteté        | Pureté et retenue                           |
-| Richesse        | Contentement et suffisance                  |
+#### Traduction
+
+**« Notre Seigneur ! Envoie l’un des leurs comme messager parmi eux, pour leur réciter Tes versets, leur enseigner le Livre et la Sagesse, et les purifier. Car c’est Toi, certes, le Puissant, le Sage ! »**
 
 #### 📚 Source
-| Source           | Référence | Statut      |
-|------------------|-----------|-------------|
-| Muslim           | 2721      | 🟢 Sahih    |
 
-#### 💎 Mérite
-Le Prophète ﷺ multipliait cette invocation pour demander la droiture et la suffisance.
+| Source | Référence | Statut |
+|--------|-----------|--------|
+| **Coran** | Al-Baqara : 129 | ✅ Coran |
+
+#### 💎 Contexte du verset
+
+Ibrāhīm demande qu’un messager soit envoyé à sa descendance : Allah l’a exaucé en envoyant Muhammad ﷺ.
 
 ---
 
-## 🤲 ④ Invocation : Rabbana waj’alna muslimayni laka
+## 🤲 ④ « Seigneur, fais de cette cité un lieu de sécurité »
 
-> 🟠 **« Rabbana waj’alna muslimayni laka wa min dhurriyyatina ummatan muslimatan laka wa arina manasikana wa tub ‘alayna innaka anta at-tawwabu ar-raheem » 🟠**
+> **🟢 « رَبِّ اجْعَلْ هَٰذَا بَلَدًا آمِنًا وَارْزُقْ أَهْلَهُ مِنَ الثَّمَرَاتِ مَنْ آمَنَ مِنْهُم بِاللَّهِ وَالْيَوْمِ الْآخِرِ » 🟢**
 >
-> 🏷️ **Répétitions :** 🟠 **Selon le besoin**
+> **📖 Référence :** [Al-Baqara : 126]
+>
+> **🔢 Nombre de fois :** 🟢 Selon le besoin
 
-| Élément         | Explication                                 |
-|-----------------|---------------------------------------------|
-| Soumission      | Demande du véritable Islam pour soi et la descendance |
-| Rites           | Apprentissage des rites religieux            |
-| Repentir        | Demande du pardon d’Allah                   |
+#### Traduction
+
+**« Ô mon Seigneur, fais de cette cité un lieu de sécurité, et fais attribution des fruits à ceux qui, parmi ses habitants, auront cru en Allah et au Jour dernier. »**
 
 #### 📚 Source
-| Source | Référence | Statut      |
-|--------|-----------|-------------|
-| Coran  | 2:128     | 📗 Coran    |
+
+| Source | Référence | Statut |
+|--------|-----------|--------|
+| **Coran** | Al-Baqara : 126 | ✅ Coran |
+
+#### 💎 Contexte du verset
+
+Ibrāhīm demande pour La Mecque la sécurité et la subsistance de ses habitants croyants.
 
 ---
 
-## 🤲 ⑤ Invocation : Rabbana wab’ath fihim rasulan
+## 🤲 ⑤ « Seigneur, accorde-moi un enfant vertueux »
 
-> 🟠 **« Rabbana wab’ath fihim rasulan minhum yatlu ‘alayhim ayatika wa yu’allimuhum al-kitab wa al-hikmah wa yuzakkihim innaka anta al-aziz al-hakim » 🟠**
+> **🟢 « رَبِّ هَبْ لِي مِنَ الصَّالِحِينَ » 🟢**
 >
-> 🏷️ **Répétitions :** 🟠 **Selon le besoin**
+> **📖 Référence :** [Aṣ-Ṣāffāt : 100]
+>
+> **🔢 Nombre de fois :** 🟢 Selon le besoin
 
-| Élément         | Explication                                 |
-|-----------------|---------------------------------------------|
-| Messager        | Demande d’un prophète parmi la descendance  |
-| Enseignement    | Coran et sagesse                            |
-| Purification    | Purification spirituelle                     |
+#### Traduction
+
+**« Seigneur, fais-moi don d’une [progéniture] d’entre les vertueux. »**
 
 #### 📚 Source
-| Source | Référence | Statut      |
-|--------|-----------|-------------|
-| Coran  | 2:129     | 📗 Coran    |
+
+| Source | Référence | Statut |
+|--------|-----------|--------|
+| **Coran** | Aṣ-Ṣāffāt : 100 | ✅ Coran |
+
+#### 💎 Contexte du verset
+
+Ibrāhīm, âgé, demande un enfant vertueux : ﴿ Nous lui fîmes donc la bonne annonce d’un garçon longanime ﴾ [Aṣ-Ṣāffāt : 101].
 
 ---
 
-## 🤲 ⑥ Invocation : Rabbi ij’al hadha baladan aminan
+## 🤲 ⑥ « Seigneur, fais que j’accomplisse la prière »
 
-> 🟢 **« Rabbi ij’al hadha baladan aminan wa arzuq ahlahu mina al-thamarat man amana minhum billahi wa al-yawm al-akhir » 🟢**
+> **🟢 « رَبِّ اجْعَلْنِي مُقِيمَ الصَّلَاةِ وَمِن ذُرِّيَّتِي رَبَّنَا وَتَقَبَّلْ دُعَاءِ » 🟢**
 >
-> 🏷️ **Répétitions :** 🟢 **Selon le besoin**
+> **📖 Référence :** [Ibrāhīm : 40]
+>
+> **🔢 Nombre de fois :** 🟢 Selon le besoin
 
-| Élément         | Explication                                 |
-|-----------------|---------------------------------------------|
-| Sécurité        | Demande de sécurité pour le pays             |
-| Subsistance     | Demande de subsistance                       |
-| Foi             | Pour ceux qui croient                        |
+#### Traduction
+
+**« Ô mon Seigneur ! Fais que j’accomplisse assidûment la Ṣalāt ainsi qu’une partie de ma descendance ; exauce ma prière, ô notre Seigneur ! »**
 
 #### 📚 Source
-| Source | Référence | Statut      |
-|--------|-----------|-------------|
-| Coran  | 2:126     | 📗 Coran    |
+
+| Source | Référence | Statut |
+|--------|-----------|--------|
+| **Coran** | Ibrāhīm : 40 | ✅ Coran |
+
+#### 💎 Contexte du verset
+
+Ibrāhīm demande d’accomplir la prière, pour lui puis pour une partie de sa descendance, et qu’Allah exauce sa prière.
 
 ---
 
-## 🤲 ⑦ Invocation : Rabbi hab li min as-salihin
+## 🤲 ⑦ « Notre Seigneur, pardonne-moi ainsi qu’à mes parents »
 
-> 🟢 **« Rabbi hab li min as-salihin » 🟢**
+> **🟢 « رَبَّنَا اغْفِرْ لِي وَلِوَالِدَيَّ وَلِلْمُؤْمِنِينَ يَوْمَ يَقُومُ الْحِسَابُ » 🟢**
 >
-> 🏷️ **Répétitions :** 🟢 **Selon le besoin**
+> **📖 Référence :** [Ibrāhīm : 41]
+>
+> **🔢 Nombre de fois :** 🟢 Selon le besoin
 
-| Élément         | Explication                                 |
-|-----------------|---------------------------------------------|
-| Enfant pieux    | Demande d’une descendance vertueuse         |
-| Bonne nouvelle  | Allah accorde un fils doux                  |
+#### Traduction
+
+**« Ô notre Seigneur ! Pardonne-moi, ainsi qu’à mes père et mère et aux croyants, le jour de la reddition des comptes. »**
 
 #### 📚 Source
-| Source | Référence | Statut      |
-|--------|-----------|-------------|
-| Coran  | 37:100    | 📗 Coran    |
+
+| Source | Référence | Statut |
+|--------|-----------|--------|
+| **Coran** | Ibrāhīm : 41 | ✅ Coran |
+
+#### 💎 Contexte du verset
+
+Ibrāhīm demande le pardon pour lui, ses parents et tous les croyants. Il priait pour son père avant qu’il ne lui apparaisse clairement que celui-ci était un ennemi d’Allah ; il le désavoua alors : ﴿ Abraham ne demanda pardon en faveur de son père qu’à cause d’une promesse qu’il lui avait faite ﴾ [At-Tawba : 114].
 
 ---
 
-## 🤲 ⑧ Invocation : Rabbi ij’alni muqima as-salat
+## 🤲 ⑧ « Seigneur, préserve-moi de l’adoration des idoles »
 
-> 🟢 **« Rabbi ij’alni muqima as-salat wa min dhurriyati rabbana wa taqabbal du’a » 🟢**
+> **🟠 « رَبِّ اجْعَلْ هَٰذَا الْبَلَدَ آمِنًا وَاجْنُبْنِي وَبَنِيَّ أَن نَّعْبُدَ الْأَصْنَامَ » 🟠**
 >
-> 🏷️ **Répétitions :** 🟢 **Selon le besoin**
+> **📖 Référence :** [Ibrāhīm : 35]
+>
+> **🔢 Nombre de fois :** 🟢 Selon le besoin
 
-| Élément         | Explication                                 |
-|-----------------|---------------------------------------------|
-| Prière          | Demande de persévérance dans la prière       |
-| Descendance     | Demande de piété pour la descendance         |
-| Acceptation     | Demande à Allah d’accepter l’invocation      |
+#### Traduction
+
+**« Ô mon Seigneur, fais de cette cité un lieu sûr, et préserve-moi ainsi que mes enfants de l’adoration des idoles. »**
 
 #### 📚 Source
-| Source | Référence | Statut      |
-|--------|-----------|-------------|
-| Coran  | 14:40     | 📗 Coran    |
+
+| Source | Référence | Statut |
+|--------|-----------|--------|
+| **Coran** | Ibrāhīm : 35 | ✅ Coran |
+
+#### 💎 Contexte du verset
+
+Ibrāhīm demande la sécurité pour La Mecque et que lui et ses enfants soient préservés de l’associationnisme : même les prophètes craignaient le shirk.
 
 ---
 
-## 🤲 ⑨ Invocation : Rabbana ighfir li wa li-walidayya
+## 📝 Récapitulatif rapide
 
-> 🟢 **« Rabbana ighfir li wa li-walidayya wa lil-mu’minina yawma yaqumu al-hisab » 🟢**
->
-> 🏷️ **Répétitions :** 🟢 **Selon le besoin**
-
-| Élément         | Explication                                 |
-|-----------------|---------------------------------------------|
-| Pardon          | Demande de pardon pour soi, ses parents et les croyants |
-| Jour du Jugement| Demande de miséricorde au Jour du Jugement  |
-
-#### 📚 Source
-| Source | Référence | Statut      |
-|--------|-----------|-------------|
-| Coran  | 14:41     | 📗 Coran    |
-
----
-
-## 🤲 ⑩ Invocation : Rabbi ij’al hadha al-balad aminan wa ajnubni wa baniyya an na’bud al-asnam
-
-> 🟠 **« Rabbi ij’al hadha al-balad aminan wa ajnubni wa baniyya an na’bud al-asnam » 🟠**
->
-> 🏷️ **Répétitions :** 🟠 **Selon le besoin**
-
-| Élément         | Explication                                 |
-|-----------------|---------------------------------------------|
-| Sécurité        | Demande de protection contre l’idolâtrie     |
-| Protection      | Demande de protection pour soi et ses enfants|
-| Crainte du shirk| Même les prophètes craignent le polythéisme  |
-
-#### 📚 Source
-| Source | Référence | Statut      |
-|--------|-----------|-------------|
-| Coran  | 14:35     | 📗 Coran    |
-
-#### ❓ Questions fréquentes
-<details>
-<summary><strong>Pourquoi Ibrahim (AS) craint-il l’idolâtrie alors qu’il est prophète ?</strong></summary>
-
-Pour nous enseigner l’humilité et la vigilance contre le shirk ; nul n’est à l’abri de l’épreuve.
-</details>
-
----
-
-## 📝 Tableau récapitulatif rapide
-| # | Invocation | Thème | Référence |
-|---|------------|-------|-----------|
-| ① | Rabbana taqabbal minna | Acceptation des œuvres | 2:127 |
-| ② | Waj’alna muslimayni laka | Islam & descendance   | 2:128 |
-| ③ | Wab’ath fihim rasulan   | Envoi d’un Messager   | 2:129 |
-| ④ | Ij’al hadha baladan aminan | Sécurité & subsistance | 2:126 |
-| ⑤ | Hab li min as-salihin   | Descendance pieuse    | 37:100 |
-| ⑥ | Ij’alni muqima as-salat | Prière                | 14:40 |
-| ⑦ | Ighfir li wa li-walidayya | Pardon                | 14:41 |
-| ⑧ | Ijnubni ‘ibadat al-asnam | Protection contre le shirk | 14:35 |
+| N° | Invocation | Usage | Référence |
+|----|------------|-------|-----------|
+| ① | « Notre Seigneur, accepte de nous » | Après chaque œuvre pieuse | Al-Baqara : 127 |
+| ② | « Notre Seigneur, fais de nous Tes soumis » | Pour soi et sa descendance | Al-Baqara : 128 |
+| ③ | « Notre Seigneur, envoie parmi eux un messager » | Pour la communauté | Al-Baqara : 129 |
+| ④ | « Seigneur, fais de cette cité un lieu de sécurité » | Pour son pays et sa subsistance | Al-Baqara : 126 |
+| ⑤ | « Seigneur, accorde-moi un enfant vertueux » | Pour avoir un enfant | Aṣ-Ṣāffāt : 100 |
+| ⑥ | « Seigneur, fais que j’accomplisse la prière » | Pour soi et ses enfants | Ibrāhīm : 40 |
+| ⑦ | « Notre Seigneur, pardonne-moi ainsi qu’à mes parents » | Pour soi, ses parents et les croyants | Ibrāhīm : 41 |
+| ⑧ | « Seigneur, préserve-moi de l’adoration des idoles » | Contre le shirk | Ibrāhīm : 35 |
 
 ---
 
 ## 💡 Conseils pratiques
 
-### 🎯 Quand utiliser ces invocations ?
-- Après une bonne action : « Rabbana taqabbal minna » (Acceptation)
-- Pour la descendance pieuse : « Hab li min as-salihin », « Ij’alni muqima as-salat »
-- Pour la sécurité et la subsistance : « Ij’al hadha baladan aminan », « Ijnubni ‘ibadat al-asnam »
-- Pour le pardon : « Ighfir li wa li-walidayya »
+### 🌟 Leçons des invocations d’Ibrāhīm
 
-### 🌟 Leçons des invocations d’Ibrahim
-1. Commencer par soi-même avant autrui
-2. Crainte du shirk même pour les prophètes
-3. Demander la piété pour la descendance
-4. Demander l’acceptation, ne pas se reposer sur ses œuvres
-5. Globalité : dunya & akhirah
+1. **Commencer par soi-même** avant les autres (Ibrāhīm : 40-41)
+2. **Craindre l’associationnisme**, même quand on est croyant (Ibrāhīm : 35)
+3. **Prier pour sa descendance**, en lui demandant d’abord la prière
+4. **Demander l’acceptation de l’œuvre** sans s’en enorgueillir (Al-Baqara : 127)
 
 ---
 
-## ✅ Checklist
-- [x] Contenu narratif et immersif
-- [x] Sources authentiques citées
-- [x] Multilingue (ar/fr/en)
-- [x] Scènes et Q&A
-- [x] Tableaux et blocs couleurs
-- [x] Citations coraniques et hadiths
-- [x] Leçons pratiques
-- [x] Mindmap/visualisation (suggestion)
-- [x] Quiz de compréhension (suggestion)
-- [x] Durée respectée (30 min)
+## 🔗 Références complémentaires
+
+- **Tafsīr Ibn Kathīr** (versets cités)
+- **Tafsīr as-Sa‘dī** (sourates Al-Baqara et Ibrāhīm)
 
 ---
 
-## 📚 Sources et Références
-- Hisnul Muslim
-- Sahih Muslim
-- Ibn Majah
-- Tafsir Ibn Kathir
+> **✨ En conclusion :** Ibrāhīm, l’ami intime du Tout-Miséricordieux, nous apprend par ses invocations l’unicité d’Allah, la crainte du shirk et l’invocation pour sa descendance.
 
-**اللهم اجعلنا من عبادك الشاكرين والداعين**
 `;

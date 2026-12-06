@@ -1,184 +1,285 @@
 /**
  * Authentic Supplications - Lesson 013: Dhikr and Glorification
- * English content (UX charter compliant)
+ * English content (UX charter), aligned with the French and Arabic versions
  */
 
-export const content = `# 🙏 Dhikr and Glorification
+export const content = `# 📿 Dhikr and Glorification
 
-> "Those who have believed and whose hearts are assured by the remembrance of Allah. Unquestionably, by the remembrance of Allah hearts are assured." (Qur'an 13:28)
+> **Allah says:** ﴿ So remember Me; I will remember you. And be grateful to Me and do not deny Me ﴾ [Al-Baqarah: 152]
 
 ---
 
-## 🙏 ① Invocation 1: Subhan Allah wa bi-hamdih
+## 📖 Supplications in this lesson
 
-> 🟥 **« Subhan Allah wa bi-hamdih » 🟥**
+## 🤲 ① “Glory and praise be to Allah”
+
+> **🔴 “Subḥān Allāh wa bi-ḥamdih” 🔴**
 >
-> 🏷️ **Repetitions:** 🟥 **100 times (×100)**
-
-| Element         | Explanation                       |
-|-----------------|-----------------------------------|
-| Subhan Allah    | Declaring Allah free from defects  |
-| wa bi-hamdih    | Affirming His perfect praise       |
-| 100 times       | Prescribed daily count             |
-| Sins forgiven   | Even if as much as sea foam        |
+> **🔢 Repetitions:** 🔴 One hundred times (×100)
 
 #### 📚 Source
-| Source   | Reference | Status |
-|----------|-----------|--------|
-| Bukhari  | 6405      | ✅ Sahih |
-| Muslim   | 2691      | ✅ Sahih |
 
-#### 💎 Merit
-The Prophet ﷺ said: "Whoever says: 'Subhan Allah wa bi-hamdih' one hundred times a day, his sins will be forgiven even if they are as much as the foam of the sea." (Agreed upon)
+| Source              | Reference | Status      |
+|---------------------|-----------|-------------|
+| **Sahih Al-Bukhari**| 6405      | ✅ Authentic |
+| **Sahih Muslim**    | 2691      | ✅ Authentic |
 
-#### ❓ Common Questions
+#### 💎 Merit of this dhikr
+
+From Abū Hurayrah (may Allah be pleased with him), the Prophet ﷺ said:
+
+> **“Whoever says ‘Subḥān Allāh wa bi-ḥamdih’ one hundred times a day, his sins will be wiped away even if they are as much as the foam of the sea.”**
+
+[Agreed upon]
+
+#### 🔍 Explanation and benefits
+
+| Element                | Explanation |
+|------------------------|-------------|
+| **Subḥān Allāh**       | Declaring Allah’s perfection |
+| **wa bi-ḥamdih**       | Affirming His praise |
+| **One hundred times**  | The number given in the hadith, each day |
+| **Sins wiped away**    | Sins are forgiven |
+| **Foam of the sea**    | An image of abundance |
+
+#### ❓ Frequently asked questions
+
 <details>
 <summary><strong>When should I say this dhikr?</strong></summary>
 
-Any time of day, but especially:
-- After Fajr prayer
-- After Maghrib prayer
-- During free moments
+At any time of the day (al-Bukhārī 6405), and especially in the morning and evening: “Whoever says ‘Subḥān Allāh wa bi-ḥamdih’ one hundred times in the morning and in the evening, no one will come on the Day of Resurrection with anything better, except someone who said the same or more.” (Muslim 2692)
+
 </details>
 
 <details>
 <summary><strong>Must it be said all at once?</strong></summary>
 
-No, it can be distributed throughout the day, but best to do consecutively.
+No, it can be spread over the day, but saying it in one sitting is better.
+
 </details>
 
 ---
 
-## 🙏 ② Invocation 2: Subhan Allah wa bi-hamdih, Subhan Allah al-‘Azim
+## 🤲 ② “Glory and praise be to Allah, glory be to Allah the Magnificent”
 
-> 🟠 **« Subhan Allah wa bi-hamdih, Subhan Allah al-‘Azim » 🟠**
+> **🟠 “Subḥān Allāh wa bi-ḥamdih, Subḥān Allāh al-‘Aẓīm” 🟠**
 >
-> 🏷️ **Repetitions:** 🟠 **As needed**
-
-| Element         | Explanation                       |
-|-----------------|-----------------------------------|
-| Subhan Allah    | Declaring Allah free from defects  |
-| al-‘Azim        | The Most Great                    |
-| wa bi-hamdih    | Affirming His perfect praise       |
-| Flexible count  | No fixed number, as needed         |
+> **🔢 Repetitions:** 🟢 As needed
 
 #### 📚 Source
-| Source   | Reference | Status |
-|----------|-----------|--------|
-| Bukhari  | 6406      | ✅ Sahih |
-| Muslim   | 2694      | ✅ Sahih |
 
-#### 💎 Merit
-The Prophet ﷺ said: "Two phrases are light on the tongue, heavy in the balance, and beloved to the Most Merciful: 'Subhan Allah wa bi-hamdih, Subhan Allah al-‘Azim.'" (Agreed upon)
+| Source              | Reference | Status      |
+|---------------------|-----------|-------------|
+| **Sahih Al-Bukhari**| 6406      | ✅ Authentic |
+| **Sahih Muslim**    | 2694      | ✅ Authentic |
+
+#### 💎 Merit of this dhikr
+
+From Abū Hurayrah (may Allah be pleased with him), the Prophet ﷺ said:
+
+> **“Two words are light on the tongue, heavy in the balance and beloved to the Most Merciful: ‘Subḥān Allāh wa bi-ḥamdih, Subḥān Allāh al-‘Aẓīm’.”**
+
+[Agreed upon]
+
+#### 🔍 Explanation and benefits
+
+| Element                | Explanation |
+|------------------------|-------------|
+| **Light on the tongue** | Easy to say |
+| **Heavy in the balance** | A great reward on the Day of Judgement |
+| **Beloved to the Most Merciful** | Loved by Allah |
+| **al-‘Aẓīm**           | Affirming Allah’s greatness |
 
 ---
 
-## 🙏 ③ Invocation 3: Tasbih, Tahmid, Takbir after prayer
+## 🤲 ③ “There is no deity except Allah, alone, without partner…”
 
-> 🟦 **« Subhan Allah (33x) — Al-hamdu lillah (33x) — Allahu akbar (33x) — La ilaha illa Allah wahdahu… (1x) » 🟦**
+> **🔴 “Lā ilāha illā Allāh waḥdahu lā sharīka lah, lahu l-mulk wa lahu l-ḥamd wa huwa ‘alā kulli shay’in qadīr” 🔴**
 >
-> 🏷️ **Repetitions:** 🟦 **33 + 33 + 33 + 1 (after each prayer)**
-
-| Element         | Explanation                       |
-|-----------------|-----------------------------------|
-| Subhan Allah    | 33 times after prayer              |
-| Al-hamdu lillah | 33 times after prayer              |
-| Allahu akbar    | 33 times after prayer              |
-| Completion      | La ilaha illa Allah… once, making 100 |
+> **🔢 Repetitions:** 🔴 One hundred times (×100)
 
 #### 📚 Source
-| Source   | Reference | Status |
-|----------|-----------|--------|
-| Muslim   | 597       | ✅ Sahih |
 
-#### 💎 Merit
-The Prophet ﷺ said: "Whoever glorifies Allah after every obligatory prayer thirty-three times, praises Him thirty-three times, and magnifies Him thirty-three times, making ninety-nine, and completes the hundred by saying: 'La ilaha illa Allah wahdahu la sharika lah, lahu-l-mulk wa lahu-l-hamd wa huwa ‘ala kulli shay’in qadir,' his sins will be forgiven even if they are as much as the foam of the sea." (Muslim)
+| Source              | Reference | Status      |
+|---------------------|-----------|-------------|
+| **Sahih Al-Bukhari**| 6403      | ✅ Authentic |
+| **Sahih Muslim**    | 2691      | ✅ Authentic |
 
----
+#### 💎 Merit of this dhikr
 
-## 🎓 Importance of These Supplications
+From Abū Hurayrah (may Allah be pleased with him), the Prophet ﷺ said:
 
-Dhikr is the nourishment of the heart. These invocations bring tranquility, forgiveness, and closeness to Allah. They are easy, yet their reward is immense.
+> **“Whoever says ‘Lā ilāha illā Allāh waḥdahu lā sharīka lah, lahu l-mulk wa lahu l-ḥamd wa huwa ‘alā kulli shay’in qadīr’ one hundred times a day will have the reward of freeing ten slaves, one hundred good deeds will be written for him, one hundred bad deeds will be erased, and he will be protected from the devil for that whole day.”**
 
----
+[Agreed upon]
 
-## 📌 Context and Times to Use
-- After prayer
-- Morning and evening
-- Any time of the day
+#### 🔍 Explanation and benefits
 
----
-
-## 📚 Additional Evidences
-### From the Qur'an
-- "O you who have believed, remember Allah with much remembrance." (Qur'an 33:41)
-### From the Sunnah
-- "Keep your tongue moist with the remembrance of Allah." (Tirmidhi)
+| Element                | Explanation |
+|------------------------|-------------|
+| **Allah’s oneness**    | Affirming tawḥīd |
+| **Without partner**    | Rejecting all association |
+| **Lahu l-mulk**        | All dominion belongs to Allah |
+| **Lahu l-ḥamd**        | All praise is His |
+| **Freeing slaves**     | A reward equal to freeing ten slaves |
+| **Protection**         | Kept safe from the devil |
 
 ---
 
-## 🌍 Modern Practical Application
-- Use these supplications to calm the heart
-- Memorize and recite them during stressful moments
-- Integrate them into your daily routine
+## 🤲 ④ Tasbīḥ, Taḥmīd and Takbīr after the prayer
+
+> **🟢 “Subḥān Allāh” (33 times) 🟢**
+>
+> **🟢 “Al-ḥamdu lillāh” (33 times) 🟢**
+>
+> **🟢 “Allāhu akbar” (33 times) 🟢**
+>
+> **🟢 “Lā ilāha illā Allāh waḥdahu lā sharīka lah, lahu l-mulk wa lahu l-ḥamd wa huwa ‘alā kulli shay’in qadīr” (once) 🟢**
+>
+> **🔢 Repetitions:** 🔴 One hundred in total
+
+#### 📚 Source
+
+| Source              | Reference | Status      |
+|---------------------|-----------|-------------|
+| **Sahih Muslim**    | 597       | ✅ Authentic |
+
+#### 💎 Merit of this dhikr
+
+From Abū Hurayrah (may Allah be pleased with him), the Prophet ﷺ said:
+
+> **“Whoever glorifies Allah after every prayer thirty-three times, praises Him thirty-three times and magnifies Him thirty-three times, that is ninety-nine, and completes the hundred with ‘Lā ilāha illā Allāh waḥdahu lā sharīka lah, lahu l-mulk wa lahu l-ḥamd wa huwa ‘alā kulli shay’in qadīr’, his sins will be forgiven even if they are as much as the foam of the sea.”**
+
+[Reported by Muslim: 597]
+
+#### 🔍 Explanation and benefits
+
+| Element                | Explanation |
+|------------------------|-------------|
+| **Subḥān Allāh**       | Declaring Allah’s perfection |
+| **Al-ḥamdu lillāh**    | Praising Allah |
+| **Allāhu akbar**       | Magnifying Allah |
+| **After every prayer** | After the obligatory prayers |
+| **Sins forgiven**      | Sins are wiped away |
 
 ---
 
-## ⚠️ Common Mistakes to Avoid
-- Reciting mechanically without reflecting on the meaning
-- Limiting dhikr to times of hardship
-- Neglecting regularity
+## 🤲 ⑤ “There is no power and no strength except with Allah”
+
+> **🟠 “Lā ḥawla wa lā quwwata illā billāh” 🟠**
+>
+> **🔢 Repetitions:** 🟢 As needed
+
+#### 📚 Source
+
+| Source              | Reference | Status      |
+|---------------------|-----------|-------------|
+| **Sahih Al-Bukhari**| 4205      | ✅ Authentic |
+| **Sahih Muslim**    | 2704      | ✅ Authentic |
+
+#### 💎 Merit of this dhikr
+
+From Abū Mūsā al-Ash‘arī (may Allah be pleased with him), the Prophet ﷺ said:
+
+> **“Shall I not direct you to a treasure from the treasures of Paradise? Say: ‘Lā ḥawla wa lā quwwata illā billāh’.”**
+
+[Agreed upon]
+
+#### 🔍 Explanation and benefits
+
+| Element                | Explanation |
+|------------------------|-------------|
+| **Lā ḥawla**           | No change of state except by Allah |
+| **Lā quwwata**         | No strength except by Allah |
+| **illā billāh**        | Everything depends on Allah |
+| **Treasure of Paradise** | A great reward |
+| **Use**                | In difficulties and trials |
 
 ---
 
-## ❓ Frequently Asked Questions
-**Q1: Can dhikr be done in English?**
-Yes, but it is preferable to do it in Arabic while understanding the meaning.
+## 🤲 ⑥ Prayer upon the Prophet ﷺ
 
-**Q2: Is there a specific number of repetitions?**
-Yes, for some formulas (e.g., 100 times for "Subhan Allah wa bi-hamdih").
+> **🟢 “Allāhumma ṣalli ‘alā Muḥammad wa ‘alā āli Muḥammad, kamā ṣallayta ‘alā Ibrāhīm wa ‘alā āli Ibrāhīm, innaka ḥamīdun majīd. Allāhumma bārik ‘alā Muḥammad wa ‘alā āli Muḥammad, kamā bārakta ‘alā Ibrāhīm wa ‘alā āli Ibrāhīm, innaka ḥamīdun majīd” 🟢**
+>
+> **🔢 Repetitions:** 🟢 As needed
 
----
+#### 📚 Source
 
-## 🎯 Concrete Action
-### 📌 Weekly Challenge
-Recite "Subhan Allah wa bi-hamdih" 100 times every morning.
+| Source              | Reference | Status      |
+|---------------------|-----------|-------------|
+| **Sahih Al-Bukhari**| 3370      | ✅ Authentic |
+| **Sahih Muslim**    | 406       | ✅ Authentic |
 
-### 📝 Memorization
-- Learn the Arabic version and the translation
-- Repeat daily for a week
+#### 💎 Merit of prayer upon the Prophet ﷺ
 
----
+From Abū Hurayrah (may Allah be pleased with him), the Prophet ﷺ said:
 
-## 📝 Key Supplications Summary
-| Supplication | Time | Source |
-|--------------|------|--------|
-| Subhan Allah wa bi-hamdih | Morning/Evening | Bukhari, Muslim |
-| Subhan Allah wa bi-hamdih, Subhan Allah al-‘Azim | As needed | Bukhari, Muslim |
-| Tasbih, Tahmid, Takbir | After prayer | Muslim |
+> **“Whoever prays upon me once, Allah prays upon him ten times.”**
 
----
+[Reported by Muslim: 408]
 
-## ✅ Checklist
-- [x] Narrative and immersive content
-- [x] Authentic sources cited
-- [x] Multilingual structure (ar/fr/en)
-- [x] Dramatic scenes and Q&A
-- [x] Tables and colored blocks
-- [x] Quranic and hadith citations
-- [x] Practical lessons
-- [x] Mindmap/visualization (suggested)
-- [x] Comprehension quiz (suggested)
-- [x] Duration respected (30 min)
+#### 🔍 Explanation and benefits
+
+| Element                | Explanation |
+|------------------------|-------------|
+| **Allāhumma ṣalli**    | Asking Allah to raise the Prophet’s rank |
+| **wa ‘alā ālihi**      | Including his family |
+| **kamā ṣallayta ‘alā Ibrāhīm** | As He did for the family of Ibrāhīm |
+| **ḥamīdun majīd**      | Allah is worthy of praise and glory |
+| **Reward**             | Ten blessings for each prayer |
 
 ---
 
-## 📚 Sources and References
-- Hisnul Muslim
-- Sahih Al-Bukhari
-- Sahih Muslim
-- Tirmidhi
-- Tafsir Ibn Kathir
+## 📚 Quick summary of the dhikr
 
-**O Allah, make our tongues moist with Your remembrance.**
+| No. | Dhikr                                  | Use           | Count  |
+|-----|----------------------------------------|---------------|--------|
+| ①   | Subḥān Allāh wa bi-ḥamdih              | Daily         | ×100   |
+| ②   | Subḥān Allāh wa bi-ḥamdih, Subḥān Allāh al-‘Aẓīm | As needed | As needed |
+| ③   | Lā ilāha illā Allāh waḥdahu…           | Daily         | ×100   |
+| ④   | Tasbīḥ, Taḥmīd, Takbīr, then tahlīl (after prayer) | After prayer | 33+33+33+1 |
+| ⑤   | Lā ḥawla wa lā quwwata illā billāh     | As needed     | As needed |
+| ⑥   | Prayer upon the Prophet ﷺ             | Always        | As needed |
+
+---
+
+## 💡 Practical tips
+
+### 🎯 Daily dhikr plan
+
+**Morning and evening:**
+- Subḥān Allāh wa bi-ḥamdih (100, Muslim 2692)
+
+**After every obligatory prayer:**
+- Tasbīḥ, Taḥmīd, Takbīr, then tahlīl (100, Muslim 597)
+
+**During the day:**
+- Lā ilāha illā Allāh waḥdahu… (100)
+- Prayer upon the Prophet ﷺ (often)
+- Lā ḥawla wa lā quwwata illā billāh (when needed)
+
+**Before sleeping:**
+- Tasbīḥ 33, Taḥmīd 33, Takbīr 34 (hadith of Fāṭimah, al-Bukhārī 3705, Muslim 2727)
+
+### 🌟 Benefits of keeping up dhikr
+
+- Cleanses the heart of heedlessness and sins
+- Protection from the devil for the whole day
+- A great reward, like freeing slaves
+- Light on the tongue, heavy in the balance
+- Allah remembers those who remember Him
+
+---
+
+## 🔗 Further references
+
+- **Sahih Al-Bukhari** (Book of Supplications)
+- **Sahih Muslim** (Book of Dhikr and Supplication)
+- **Fortress of the Muslim** – Sa‘īd al-Qaḥṭānī
+- **Al-Kalim aṭ-Ṭayyib** – Ibn Taymiyyah
+
+---
+
+> **✨ In conclusion:** Dhikr is the life of the heart. Do not let your tongue abandon the remembrance of Allah; make it a daily habit, for Allah says: ﴿ So remember Me; I will remember you ﴾.
+
 `;

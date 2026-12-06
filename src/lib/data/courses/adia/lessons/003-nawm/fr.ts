@@ -139,7 +139,6 @@ D'après 'Ā'ishah — qu'Allah l'agrée :
 |-----------|--------|------------|
 | **Sunan Abī Dāwūd** | 5045 | ✅ Authentique |
 | **Sunan at-Tirmidhī** | 3398 | ✅ Bon et authentique |
-| **Musnad Ahmad** | 27634 | ✅ Authentique |
 
 #### 💎 Sunna Prophétique
 
@@ -282,7 +281,7 @@ Le Prophète ﷺ a dit :
 |----------|--------|
 | 🛡️ **Protection des démons** | « Aucun démon ne t'approchera jusqu'au matin » |
 | 💤 **Sommeil paisible** | Tranquillité psychologique et sérénité |
-| ✨ **Sur la Fiṭrah** | « Si tu meurs, tu meurs dans la Fiṭrah » |
+| ✨ **Sur la Fiṭrah** | « Si tu meurs cette nuit-là, tu meurs dans la Fiṭrah » |
 | 🌟 **Récompense du dhikr** | Évocation d'Allah dans tes dernières paroles |
 | 🤲 **Exaucement** | Moment d'exaucement avant le sommeil |
 

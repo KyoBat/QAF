@@ -1,285 +1,241 @@
 /**
- * Authentic Supplications - Lesson 015: Comprehensive and Global Supplications
+ * Authentic Supplications - Lesson 015: Supplications of the Prophet Ibrāhīm
+ * English content (UX charter), aligned with the Arabic and French versions
  */
-export const content = `# 🤲 Comprehensive Supplications of Ibrahim (AS)
 
-> "And among them are those who say, 'Our Lord, give us in this world [that which is] good and in the Hereafter [that which is] good and protect us from the punishment of the Fire.'" (Qur'an 2:201)
+export const content = `# 🕋 Supplications of the Prophet Ibrāhīm
+
+> **Allah says:** ﴿ There has already been for you an excellent pattern in Abraham and those with him ﴾ [Al-Mumtaḥanah: 4]
 
 ---
 
-## 🤲 ① Supplication: Rabbana atina fi ad-dunya hasana
+## 📖 Supplications in this lesson
 
-> 🟢 **« Rabbana atina fi ad-dunya hasanah wa fil-akhirati hasanah wa qina ‘adhab an-nar » 🟢**
+## 🤲 ① “Our Lord, accept from us”
+
+> **🟢 « رَبَّنَا تَقَبَّلْ مِنَّا إِنَّكَ أَنْتَ السَّمِيعُ الْعَلِيمُ » 🟢**
 >
-> 🏷️ **Repetitions:** 🟢 **As needed**
+> **📖 Reference :** [Al-Baqara: 127]
+>
+> **🔢 Number of times :** 🟢 As needed
 
-| Element         | Explanation                       |
-|-----------------|-----------------------------------|
-| Rabbana         | Calling upon Allah as Lord        |
-| Atina fi ad-dunya hasana | Asking for good in this world |
-| Fil-akhirati hasana | Asking for good in the Hereafter |
-| Qina ‘adhab an-nar | Protection from Hellfire        |
+#### Translation
+
+**“Our Lord, accept [this] from us. Indeed, You are the Hearing, the Knowing.”**
 
 #### 📚 Source
+
 | Source | Reference | Status |
 |--------|-----------|--------|
-| Qur'an | 2:201     | 📗 Qur'an |
+| **Qur’an** | Al-Baqara: 127 | ✅ Qur’an |
 
-#### 💎 Merit
-Recommended by the Prophet ﷺ, especially during Hajj, prayer, and after any good deed.
+#### 💎 Context of the verse
 
-#### ❓ Common Questions
-<details>
-<summary><strong>When should I say this supplication?</strong></summary>
-
-After any good deed:
-- After prayer
-- After charity
-- After reading Qur'an
-- After any act of worship
-</details>
-
-<details>
-<summary><strong>Why did Ibrahim (AS) ask for acceptance despite being a prophet?</strong></summary>
-
-To teach us humility and fear of Allah, and that acceptance is from Allah alone.
-</details>
+The supplication of Ibrāhīm and Ismā‘īl as they raised the foundations of the Ka‘bah: asking Allah to accept the deed.
 
 ---
 
-## 🤲 ② Supplication: Allahumma inni as’aluka min al-khayr kullihi
+## 🤲 ② “Our Lord, make us submit to You”
 
-> 🟠 **« Allahumma inni as’aluka min al-khayr kullihi... » 🟠**
+> **🟠 « رَبَّنَا وَاجْعَلْنَا مُسْلِمَيْنِ لَكَ وَمِن ذُرِّيَّتِنَا أُمَّةً مُّسْلِمَةً لَّكَ وَأَرِنَا مَنَاسِكَنَا وَتُبْ عَلَيْنَا إِنَّكَ أَنتَ التَّوَّابُ الرَّحِيمُ » 🟠**
 >
-> 🏷️ **Repetitions:** 🟠 **As needed**
+> **📖 Reference :** [Al-Baqara: 128]
+>
+> **🔢 Number of times :** 🟢 As needed
 
-| Element         | Explanation                       |
-|-----------------|-----------------------------------|
-| All good        | Immediate and future, known and unknown |
-| All evil        | Seeking protection from all evil   |
-| Comprehensive   | Covers every aspect of life        |
+#### Translation
+
+**“Our Lord, and make us Muslims [in submission] to You and from our descendants a Muslim nation [in submission] to You. And show us our rites and accept our repentance. Indeed, You are the Accepting of repentance, the Merciful.”**
 
 #### 📚 Source
-| Source   | Reference | Status |
-|----------|-----------|--------|
-| Ibn Majah| 3846      | 🟡 Hasan |
 
-#### 💎 Merit
-Comprehensive supplication for all good and protection from all evil, recommended for times of need and uncertainty.
-
----
-
-## 🤲 ③ Supplication: Allahumma inni as’aluka al-huda wa at-tuqa wa al-‘afafa wa al-ghina
-
-> 🟣 **« Allahumma inni as’aluka al-huda wa at-tuqa wa al-‘afafa wa al-ghina » 🟣**
->
-> 🏷️ **Repetitions:** 🟣 **As needed**
-
-| Element         | Explanation                       |
-|-----------------|-----------------------------------|
-| Guidance        | Uprightness in faith               |
-| Piety           | God-consciousness                  |
-| Chastity        | Purity and self-restraint          |
-| Richness        | Contentment and sufficiency        |
-
-#### 📚 Source
-| Source   | Reference | Status |
-|----------|-----------|--------|
-| Muslim   | 2721      | 🟢 Sahih |
-
-#### 💎 Merit
-Frequently recited by the Prophet ﷺ for uprightness and sufficiency.
-
----
-
-## 🤲 ④ Supplication: Rabbana waj’alna muslimayni laka
-
-> 🟠 **« Rabbana waj’alna muslimayni laka wa min dhurriyyatina ummatan muslimatan laka wa arina manasikana wa tub ‘alayna innaka anta at-tawwabu ar-raheem » 🟠**
->
-> 🏷️ **Repetitions:** 🟠 **As needed**
-
-| Element         | Explanation                       |
-|-----------------|-----------------------------------|
-| Submission      | Asking for true Islam for oneself and descendants |
-| Rituals         | Learning religious rites           |
-| Repentance      | Seeking Allah’s forgiveness        |
-
-#### 📚 Source
 | Source | Reference | Status |
 |--------|-----------|--------|
-| Qur'an | 2:128     | 📗 Qur'an |
+| **Qur’an** | Al-Baqara: 128 | ✅ Qur’an |
+
+#### 💎 Context of the verse
+
+Ibrāhīm and Ismā‘īl ask for submission to Allah for themselves and their descendants, knowledge of the rites, and repentance.
 
 ---
 
-## 🤲 ⑤ Supplication: Rabbana wab’ath fihim rasulan
+## 🤲 ③ “Our Lord, send among them a messenger”
 
-> 🟠 **« Rabbana wab’ath fihim rasulan minhum yatlu ‘alayhim ayatika wa yu’allimuhum al-kitab wa al-hikmah wa yuzakkihim innaka anta al-aziz al-hakim » 🟠**
+> **🟠 « رَبَّنَا وَابْعَثْ فِيهِمْ رَسُولًا مِّنْهُمْ يَتْلُو عَلَيْهِمْ آيَاتِكَ وَيُعَلِّمُهُمُ الْكِتَابَ وَالْحِكْمَةَ وَيُزَكِّيهِمْ إِنَّكَ أَنتَ الْعَزِيزُ الْحَكِيمُ » 🟠**
 >
-> 🏷️ **Repetitions:** 🟠 **As needed**
+> **📖 Reference :** [Al-Baqara: 129]
+>
+> **🔢 Number of times :** 🟢 As needed
 
-| Element         | Explanation                       |
-|-----------------|-----------------------------------|
-| Messenger       | Asking for a prophet among descendants |
-| Teaching        | Qur'an and wisdom                  |
-| Purification    | Spiritual cleansing                |
+#### Translation
+
+**“Our Lord, and send among them a messenger from themselves who will recite to them Your verses and teach them the Book and wisdom and purify them. Indeed, You are the Exalted in Might, the Wise.”**
 
 #### 📚 Source
+
 | Source | Reference | Status |
 |--------|-----------|--------|
-| Qur'an | 2:129     | 📗 Qur'an |
+| **Qur’an** | Al-Baqara: 129 | ✅ Qur’an |
+
+#### 💎 Context of the verse
+
+Ibrāhīm asks that a messenger be sent to his descendants: Allah answered him by sending Muhammad ﷺ.
 
 ---
 
-## 🤲 ⑥ Supplication: Rabbi ij’al hadha baladan aminan
+## 🤲 ④ “My Lord, make this a secure city”
 
-> 🟢 **« Rabbi ij’al hadha baladan aminan wa arzuq ahlahu mina al-thamarat man amana minhum billahi wa al-yawm al-akhir » 🟢**
+> **🟢 « رَبِّ اجْعَلْ هَٰذَا بَلَدًا آمِنًا وَارْزُقْ أَهْلَهُ مِنَ الثَّمَرَاتِ مَنْ آمَنَ مِنْهُم بِاللَّهِ وَالْيَوْمِ الْآخِرِ » 🟢**
 >
-> 🏷️ **Repetitions:** 🟢 **As needed**
+> **📖 Reference :** [Al-Baqara: 126]
+>
+> **🔢 Number of times :** 🟢 As needed
 
-| Element         | Explanation                       |
-|-----------------|-----------------------------------|
-| Safety          | Praying for safety of the land     |
-| Provision       | Praying for sustenance             |
-| Faith           | For those who believe              |
+#### Translation
+
+**“My Lord, make this a secure city and provide its people with fruits — whoever of them believes in Allah and the Last Day.”**
 
 #### 📚 Source
+
 | Source | Reference | Status |
 |--------|-----------|--------|
-| Qur'an | 2:126     | 📗 Qur'an |
+| **Qur’an** | Al-Baqara: 126 | ✅ Qur’an |
+
+#### 💎 Context of the verse
+
+Ibrāhīm asks for security for Makkah and provision for its believing people.
 
 ---
 
-## 🤲 ⑦ Supplication: Rabbi hab li min as-salihin
+## 🤲 ⑤ “My Lord, grant me a righteous child”
 
-> 🟢 **« Rabbi hab li min as-salihin » 🟢**
+> **🟢 « رَبِّ هَبْ لِي مِنَ الصَّالِحِينَ » 🟢**
 >
-> 🏷️ **Repetitions:** 🟢 **As needed**
+> **📖 Reference :** [Aṣ-Ṣāffāt: 100]
+>
+> **🔢 Number of times :** 🟢 As needed
 
-| Element         | Explanation                       |
-|-----------------|-----------------------------------|
-| Righteous child | Praying for righteous offspring    |
-| Glad tidings    | Allah grants a gentle son          |
+#### Translation
+
+**“My Lord, grant me [a child] from among the righteous.”**
 
 #### 📚 Source
+
 | Source | Reference | Status |
 |--------|-----------|--------|
-| Qur'an | 37:100    | 📗 Qur'an |
+| **Qur’an** | Aṣ-Ṣāffāt: 100 | ✅ Qur’an |
+
+#### 💎 Context of the verse
+
+Ibrāhīm, in old age, asks for a righteous child: ﴿ So We gave him good tidings of a forbearing boy ﴾ [Aṣ-Ṣāffāt: 101].
 
 ---
 
-## 🤲 ⑧ Supplication: Rabbi ij’alni muqima as-salat
+## 🤲 ⑥ “My Lord, make me an establisher of prayer”
 
-> 🟢 **« Rabbi ij’alni muqima as-salat wa min dhurriyati rabbana wa taqabbal du’a » 🟢**
+> **🟢 « رَبِّ اجْعَلْنِي مُقِيمَ الصَّلَاةِ وَمِن ذُرِّيَّتِي رَبَّنَا وَتَقَبَّلْ دُعَاءِ » 🟢**
 >
-> 🏷️ **Repetitions:** 🟢 **As needed**
+> **📖 Reference :** [Ibrāhīm: 40]
+>
+> **🔢 Number of times :** 🟢 As needed
 
-| Element         | Explanation                       |
-|-----------------|-----------------------------------|
-| Prayer          | Asking to be steadfast in prayer   |
-| Descendants     | Praying for offspring’s piety      |
-| Acceptance      | Asking Allah to accept supplication|
+#### Translation
+
+**“My Lord, make me an establisher of prayer, and [many] from my descendants. Our Lord, and accept my supplication.”**
 
 #### 📚 Source
+
 | Source | Reference | Status |
 |--------|-----------|--------|
-| Qur'an | 14:40     | 📗 Qur'an |
+| **Qur’an** | Ibrāhīm: 40 | ✅ Qur’an |
+
+#### 💎 Context of the verse
+
+Ibrāhīm asks to establish the prayer, for himself and then for some of his descendants, and that Allah accept his supplication.
 
 ---
 
-## 🤲 ⑨ Supplication: Rabbana ighfir li wa li-walidayya
+## 🤲 ⑦ “Our Lord, forgive me and my parents”
 
-> 🟢 **« Rabbana ighfir li wa li-walidayya wa lil-mu’minina yawma yaqumu al-hisab » 🟢**
+> **🟢 « رَبَّنَا اغْفِرْ لِي وَلِوَالِدَيَّ وَلِلْمُؤْمِنِينَ يَوْمَ يَقُومُ الْحِسَابُ » 🟢**
 >
-> 🏷️ **Repetitions:** 🟢 **As needed**
+> **📖 Reference :** [Ibrāhīm: 41]
+>
+> **🔢 Number of times :** 🟢 As needed
 
-| Element         | Explanation                       |
-|-----------------|-----------------------------------|
-| Forgiveness     | Praying for forgiveness for oneself, parents, and believers |
-| Day of Judgment | Praying for mercy on the Day of Reckoning |
+#### Translation
+
+**“Our Lord, forgive me and my parents and the believers the Day the account is established.”**
 
 #### 📚 Source
+
 | Source | Reference | Status |
 |--------|-----------|--------|
-| Qur'an | 14:41     | 📗 Qur'an |
+| **Qur’an** | Ibrāhīm: 41 | ✅ Qur’an |
+
+#### 💎 Context of the verse
+
+Ibrāhīm asks forgiveness for himself, his parents and all believers. He prayed for his father before it became clear to him that his father was an enemy of Allah; he then disassociated himself from him: ﴿ And the request of forgiveness of Abraham for his father was only because of a promise he had made to him ﴾ [At-Tawbah: 114].
 
 ---
 
-## 🤲 ⑩ Supplication: Rabbi ij’al hadha al-balad aminan wa ajnubni wa baniyya an na’bud al-asnam
+## 🤲 ⑧ “My Lord, keep me away from worshipping idols”
 
-> 🟠 **« Rabbi ij’al hadha al-balad aminan wa ajnubni wa baniyya an na’bud al-asnam » 🟠**
+> **🟠 « رَبِّ اجْعَلْ هَٰذَا الْبَلَدَ آمِنًا وَاجْنُبْنِي وَبَنِيَّ أَن نَّعْبُدَ الْأَصْنَامَ » 🟠**
 >
-> 🏷️ **Repetitions:** 🟠 **As needed**
+> **📖 Reference :** [Ibrāhīm: 35]
+>
+> **🔢 Number of times :** 🟢 As needed
 
-| Element         | Explanation                       |
-|-----------------|-----------------------------------|
-| Safety          | Praying for safety from idolatry   |
-| Protection      | Asking for protection for oneself and children |
-| Fear of shirk   | Even prophets fear falling into idolatry |
+#### Translation
+
+**“My Lord, make this city secure and keep me and my sons away from worshipping idols.”**
 
 #### 📚 Source
+
 | Source | Reference | Status |
 |--------|-----------|--------|
-| Qur'an | 14:35     | 📗 Qur'an |
+| **Qur’an** | Ibrāhīm: 35 | ✅ Qur’an |
 
-#### ❓ Common Questions
-<details>
-<summary><strong>Why did Ibrahim (AS) fear idolatry despite being a prophet?</strong></summary>
+#### 💎 Context of the verse
 
-To teach us humility and vigilance against shirk; no one is safe from trials.
-</details>
+Ibrāhīm asks for security for Makkah and that he and his sons be kept away from associating partners with Allah: even the prophets feared shirk.
 
 ---
 
-## 📝 Quick Summary Table
-| # | Supplication | Theme | Reference |
-|---|--------------|-------|-----------|
-| ① | Rabbana taqabbal minna | Acceptance of deeds | 2:127 |
-| ② | Waj’alna muslimayni laka | Islam & offspring | 2:128 |
-| ③ | Wab’ath fihim rasulan | Sending a Messenger | 2:129 |
-| ④ | Ij’al hadha baladan aminan | Safety & provision | 2:126 |
-| ⑤ | Hab li min as-salihin | Righteous children | 37:100 |
-| ⑥ | Ij’alni muqima as-salat | Prayer | 14:40 |
-| ⑦ | Ighfir li wa li-walidayya | Forgiveness | 14:41 |
-| ⑧ | Ijnubni ‘ibadat al-asnam | Protection from shirk | 14:35 |
+## 📝 Quick summary
+
+| No. | Supplication | Use | Reference |
+|-----|--------------|-----|-----------|
+| ① | “Our Lord, accept from us” | After every good deed | Al-Baqara: 127 |
+| ② | “Our Lord, make us submit to You” | For oneself and one’s descendants | Al-Baqara: 128 |
+| ③ | “Our Lord, send among them a messenger” | For the community | Al-Baqara: 129 |
+| ④ | “My Lord, make this a secure city” | For one’s land and provision | Al-Baqara: 126 |
+| ⑤ | “My Lord, grant me a righteous child” | To have a child | Aṣ-Ṣāffāt: 100 |
+| ⑥ | “My Lord, make me an establisher of prayer” | For oneself and one’s children | Ibrāhīm: 40 |
+| ⑦ | “Our Lord, forgive me and my parents” | For oneself, one’s parents and the believers | Ibrāhīm: 41 |
+| ⑧ | “My Lord, keep me away from worshipping idols” | Against shirk | Ibrāhīm: 35 |
 
 ---
 
-## 💡 Practical Tips
+## 💡 Practical tips
 
-### 🎯 When to use these supplications?
-- After good deeds: "Rabbana taqabbal minna" (Acceptance)
-- For righteous offspring: "Hab li min as-salihin", "Ij’alni muqima as-salat"
-- For safety and provision: "Ij’al hadha baladan aminan", "Ijnubni ‘ibadat al-asnam"
-- For forgiveness: "Ighfir li wa li-walidayya"
+### 🌟 Lessons from Ibrāhīm’s supplications
 
-### 🌟 Lessons from Ibrahim’s Supplications
-1. Start with oneself before others
-2. Fear of shirk even for prophets
-3. Praying for righteous descendants
-4. Asking for acceptance, not relying on deeds
-5. Comprehensiveness: dunya & akhirah
+1. **Begin with yourself** before others (Ibrāhīm: 40-41)
+2. **Fear associating partners with Allah**, even as a believer (Ibrāhīm: 35)
+3. **Pray for your descendants**, asking first that they establish the prayer
+4. **Ask for your deeds to be accepted** without being proud of them (Al-Baqarah: 127)
 
 ---
 
-## ✅ Checklist
-- [x] Narrative and immersive content
-- [x] Authentic sources cited
-- [x] Multilingual structure (ar/fr/en)
-- [x] Dramatic scenes and Q&A
-- [x] Tables and colored blocks
-- [x] Quranic and hadith citations
-- [x] Practical lessons
-- [x] Mindmap/visualization (suggested)
-- [x] Comprehension quiz (suggested)
-- [x] Duration respected (30 min)
+## 🔗 Further references
+
+- **Tafsīr Ibn Kathīr** (verses cited)
+- **Tafsīr as-Sa‘dī** (Sūrat al-Baqarah and Sūrat Ibrāhīm)
 
 ---
 
-## 📚 Sources and References
-- Hisnul Muslim
-- Sahih Muslim
-- Ibn Majah
-- Tafsir Ibn Kathir
+> **✨ In conclusion:** Ibrāhīm, the intimate friend of the Most Merciful, teaches us through his supplications Allah’s oneness, the fear of shirk and praying for one’s descendants.
 
-**O Allah, make us among Your grateful and supplicating servants.**
 `;

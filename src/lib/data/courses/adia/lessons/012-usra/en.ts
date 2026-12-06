@@ -13,7 +13,7 @@ export const content = `# 👨‍👩‍👧‍👦 Supplications for Family and
 
 ## 🤲 ① Supplication for Marriage
 
-> **🟢 “O Allah, bless them, and bless upon them, and unite them in goodness.” 🟢**
+> **🟢 “May Allah bless you, shower His blessings upon you, and unite you both in goodness.” 🟢**
 >
 > **🔢 Number of times:** 🟢 At the time of marriage
 
@@ -240,6 +240,7 @@ Allah says:
 | Source              | Reference | Status      |
 |---------------------|-----------|-------------|
 | **Sahih Al-Bukhari** | 3371     | ✅ Authentic |
+| **Sunan At-Tirmidhi** | 2060    | ✅ Authentic |
 
 #### 💎 Hadith and merit
 

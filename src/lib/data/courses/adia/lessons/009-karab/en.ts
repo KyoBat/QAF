@@ -25,7 +25,6 @@ export const content = `# 🤲 Supplications in Times of Hardship
 |----------------------|-----------------------|------------|
 | **Qur'an**           | Surah Al-Anbiya: 87   | ✅ Qur'an   |
 | **Sunan At-Tirmidhi**| 3505                  | ✅ Authentic |
-| **Musnad Ahmad**     | 1462                  | ✅ Authentic |
 
 #### 💎 Merit of this supplication
 
@@ -137,6 +136,44 @@ From Ibn 'Abbas (may Allah be pleased with them), the Prophet ﷺ would say in t
 | **Lord of the Throne** | Master of the Great Throne and all creation |
 | **Lord of the heavens and the earth** | Creator and manager of all things |
 | **The Noble Throne** | Throne of honor and majesty |
+
+---
+
+## 🤲 ④ “O Allah, I seek refuge in You from worry and grief”
+
+> **🟢 “O Allah, I seek refuge in You from worry and grief, from incapacity and laziness, from cowardice and miserliness, from the burden of debt and from being overpowered by men.” 🟢**
+>
+> **🔢 Number of times:** 🟢 As needed
+
+#### Arabic text
+
+**« اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْهَمِّ وَالْحَزَنِ، وَالْعَجْزِ وَالْكَسَلِ، وَالْجُبْنِ وَالْبُخْلِ، وَضَلَعِ الدَّيْنِ، وَغَلَبَةِ الرِّجَالِ »**
+
+#### 📚 Source
+
+| Source            | Reference            | Status     |
+|------------------|---------------------|------------|
+| **Sahih Al-Bukhari** | 6369              | ✅ Authentic |
+| **Sahih Al-Bukhari** | 2893              | ✅ Authentic |
+
+#### 💎 Merit of this supplication
+
+From Anas ibn Mālik (may Allah be pleased with him), the Prophet ﷺ used to say:
+
+> **“Allāhumma innī a‘ūdhu bika min al-hammi wal-ḥazan, wal-‘ajzi wal-kasal, wal-jubni wal-bukhl, wa ḍala‘i ad-dayn, wa ghalabati ar-rijāl”**
+
+[Reported by al-Bukhārī: 6369]
+
+#### 🔍 Explanation and benefits
+
+| Element      | Explanation |
+|--------------|-------------|
+| **Worry (al-hamm)** | Anxiety about what has not yet happened |
+| **Grief (al-ḥazan)** | Sorrow over what has already happened |
+| **Incapacity and laziness** | Being unable to do good, or neglecting it while able |
+| **Cowardice and miserliness** | Holding back where one should step forward or give |
+| **The burden of debt** | Debt that overwhelms |
+| **Being overpowered by men** | Oppression and injustice from people |
 
 ---
 

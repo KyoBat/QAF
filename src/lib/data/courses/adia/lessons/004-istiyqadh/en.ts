@@ -53,56 +53,63 @@ export const content = `# 📿 أَدْعِيَةُ الِاسْتِيقَاظِ
 
 ## 🤲 ⑤ Invocation 5: Upon Seeing a Good Dream
 
-> **🟡 الْحَمْدُ لِلَّهِ 🟡**
->
-> **📖 Reference:** [Ṣaḥīḥ al-Bukhārī: 6985]
->
-> **🔢 Repetitions:** 🟡 **Once (×1)**
+When a Muslim sees a good dream:
 
----
+#### Arabic text
 
-## 🤲 ⑥ Invocation 6: Upon Seeing a Nightmare
+**« الْحَمْدُ لِلَّهِ »**
 
-> **🔴 Spit lightly to your left three times and seek refuge in Allah from the devil and the evil of what you saw. 🔴**
->
-> **📖 Reference:** [Ṣaḥīḥ Muslim: 2261]
->
-> **🔢 Repetitions:** 🔴 **Three times (×3)**
-
----
-
-### 🔷 The Complete Method When Seeing a Nightmare
-
-If a Muslim sees a nightmare or a dream he dislikes:
-
-#### What to Do
-
-1. **Spit lightly to his left three times** (gentle breath without saliva)
-2. **Seek refuge in Allah from the devil three times**
-3. **Turn over to the other side** from which he was lying
-4. **Do not tell it to anyone**
-5. **If he wishes, he may get up and pray**
+Then he tells it **to someone he loves**.
 
 #### 📚 Source
 
 | Reference | Number | Authenticity |
 |-----------|--------|--------------|
-| **Sahih Muslim** | 2261, 2262 | ✅ Authentic |
+| **Sahih al-Bukhārī** | 6985, 7044 | ✅ Authentic |
+| **Sahih Muslim** | 2261 | ✅ Authentic |
+
+#### 💎 What to Do After a Good Dream
+
+The Prophet ﷺ said:
+
+> **« الرُّؤْيَا الْحَسَنَةُ مِنَ اللَّهِ، فَإِذَا رَأَى أَحَدُكُمْ مَا يُحِبُّ فَلَا يُحَدِّثْ بِهِ إِلَّا مَنْ يُحِبُّ »**
+
+> **« A good dream is from Allah. If one of you sees what he likes, let him tell it only to someone he loves. »**
+
+[Reported by al-Bukhārī: 7044]
+
+---
+
+## 🤲 ⑥ Invocation 6: Upon Seeing a Nightmare
+
+When a Muslim sees a nightmare or a dream he dislikes:
+
+#### What to Do
+
+1. **Spit lightly to the left three times** (a gentle breath without saliva)
+2. **Seek refuge in Allah from the devil**
+3. **Turn over** to the other side
+4. **Do not tell it to anyone**
+5. **If he wishes, get up and pray**
+
+#### 📚 Source
+
+| Reference | Number | Authenticity |
+|-----------|--------|--------------|
+| **Sahih Muslim** | 2261, 2262, 2263 | ✅ Authentic |
 | **Sahih al-Bukhārī** | 3292, 7044 | ✅ Authentic |
 
 #### 💎 It Will Not Harm Him
 
 The Prophet ﷺ said:
 
-> **« A righteous dream is from Allah, and a bad dream (ḥulm) is from the devil. So if one of you sees something he dislikes, let him spit lightly to his left three times and seek refuge in Allah from the devil. Then it will not harm him. »**
+> **« الرُّؤْيَا الصَّالِحَةُ مِنَ اللَّهِ، وَالْحُلْمُ مِنَ الشَّيْطَانِ، فَإِذَا رَأَى أَحَدُكُمْ شَيْئًا يَكْرَهُهُ، فَلْيَنْفُثْ عَنْ يَسَارِهِ ثَلَاثَ مَرَّاتٍ، وَلْيَتَعَوَّذْ بِاللَّهِ مِنَ الشَّيْطَانِ، فَإِنَّهَا لَا تَضُرُّهُ »**
+
+> **« A good dream is from Allah and a bad dream is from the devil. If one of you sees something he dislikes, let him spit lightly to his left three times and seek refuge in Allah from the devil: it will not harm him. »**
 
 [Reported by Muslim: 2261]
 
-And in another narration:
-
-> **« And let him turn over to the other side from which he was lying. »**
-
-[Reported by Muslim: 2262]
+And in another narration: **« And let him turn over to the other side. »** [Muslim: 2262]; and: **« Let him get up and pray. »** [Muslim: 2263]
 
 ---
 
@@ -126,9 +133,9 @@ And in another narration:
 The Prophet ﷺ said:
 
 > **« Dreams are of three types:**
-> **1. A dream from Allah,**
-> **2. A dream from one's own thoughts (what one talks to himself about),**
-> **3. A frightening dream from the devil. »**
+> **1. The good dream, glad tidings from Allah,**
+> **2. A distressing dream from the devil,**
+> **3. A dream from what a person tells himself. »**
 
 [Reported by at-Tirmidhī and authenticated by al-Albānī]
 
@@ -227,9 +234,11 @@ The Prophet ﷺ said:
 
 ### « Is it permissible to interpret dreams? »
 
-**Answer**: Yes, but only by trustworthy and knowledgeable scholars. Ibn Sīrīn — may Allah have mercy on him — said:
+**Answer**: Yes, but only by trustworthy and knowledgeable scholars. the Prophet ﷺ said:
 
-> **« Do not tell your dream except to a scholar or a sincere advisor. »**
+> **« A dream should only be told to a scholar or a sincere advisor. »**
+
+[Reported by at-Tirmidhī: 2280]
 
 ---
 

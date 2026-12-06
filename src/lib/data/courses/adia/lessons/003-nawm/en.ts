@@ -137,7 +137,6 @@ From 'Ā'ishah — may Allah be pleased with her:
 |-----------|--------|--------------|
 | **Sunan Abī Dāwūd** | 5045 | ✅ Authentic |
 | **Sunan at-Tirmidhī** | 3398 | ✅ Good and authentic |
-| **Musnad Ahmad** | 27634 | ✅ Authentic |
 
 #### 💎 A Prophetic Sunnah
 
@@ -288,7 +287,7 @@ The Prophet ﷺ said:
 |---------|----------|
 | 🛡️ **Protection from devils** | « No devil will approach you until morning » |
 | 💤 **Peaceful sleep** | Psychological tranquility and serenity |
-| ✨ **Dying upon Fiṭrah** | « If you die, you die upon the Fiṭrah » |
+| ✨ **Dying upon Fiṭrah** | « If you should die that night, you will die upon the Fiṭrah » |
 | 🌟 **Reward of dhikr** | Remembering Allah in one's last conscious words |
 | 🤲 **Answered supplications** | A time of acceptance before sleep |
 

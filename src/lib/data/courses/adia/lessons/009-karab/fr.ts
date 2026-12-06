@@ -25,7 +25,6 @@ export const content = `# 🤲 Invocations en cas de difficulté
 |----------------------|-----------------------|------------|
 | **Coran**            | Sourate Al-Anbiyâ' : 87| ✅ Coran    |
 | **Sunan At-Tirmidhi**| 3505                  | ✅ Authentique |
-| **Musnad Ahmad**     | 1462                  | ✅ Authentique |
 
 #### 💎 Mérite de cette invocation
 
@@ -137,6 +136,44 @@ D'après Ibn 'Abbas (رضي الله عنهما), le Prophète ﷺ disait lors d
 | **Seigneur du Trône** | Maître du Trône immense et de tout l'univers |
 | **Seigneur des cieux et de la terre** | Créateur et gestionnaire de toute chose |
 | **Le Trône noble** | Trône d'honneur et de majesté |
+
+---
+
+## 🤲 ④ « Ô Allah, je cherche refuge auprès de Toi contre le souci et la tristesse »
+
+> **🟢 « Ô Allah, je cherche refuge auprès de Toi contre le souci et la tristesse, contre l'incapacité et la paresse, contre la lâcheté et l'avarice, contre le poids de la dette et la domination des hommes. » 🟢**
+>
+> **🔢 Nombre de fois :** 🟢 Selon le besoin
+
+#### Texte arabe
+
+**« اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْهَمِّ وَالْحَزَنِ، وَالْعَجْزِ وَالْكَسَلِ، وَالْجُبْنِ وَالْبُخْلِ، وَضَلَعِ الدَّيْنِ، وَغَلَبَةِ الرِّجَالِ »**
+
+#### 📚 Source
+
+| Source            | Référence            | Statut     |
+|------------------|---------------------|------------|
+| **Sahih Al-Bukhari** | 6369              | ✅ Authentique |
+| **Sahih Al-Bukhari** | 2893              | ✅ Authentique |
+
+#### 💎 Mérite de cette invocation
+
+D'après Anas ibn Mālik (رضي الله عنه), le Prophète ﷺ disait :
+
+> **« Allāhumma innī a‘ūdhu bika min al-hammi wal-ḥazan, wal-‘ajzi wal-kasal, wal-jubni wal-bukhl, wa ḍala‘i ad-dayn, wa ghalabati ar-rijāl »**
+
+[Rapporté par al-Bukhārī : 6369]
+
+#### 🔍 Explications et bienfaits
+
+| Élément      | Explication |
+|--------------|-------------|
+| **Le souci (al-hamm)** | L'inquiétude pour ce qui n'est pas encore arrivé |
+| **La tristesse (al-ḥazan)** | La peine pour ce qui est déjà arrivé |
+| **L'incapacité et la paresse** | Ne pas pouvoir faire le bien, ou le négliger alors qu'on le peut |
+| **La lâcheté et l'avarice** | Reculer là où il faut avancer, retenir là où il faut donner |
+| **Le poids de la dette** | La dette qui accable |
+| **La domination des hommes** | L'oppression et l'injustice des gens |
 
 ---
 

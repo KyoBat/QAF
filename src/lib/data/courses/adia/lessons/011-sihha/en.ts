@@ -23,7 +23,6 @@ export const content = `# 💊 Supplications for Health and Protection
 |-------------------|---------------|------------|
 | **Sunan Abi Dawud** | 5074        | ✅ Authentic |
 | **Sunan Ibn Majah** | 3871        | ✅ Authentic |
-| **Musnad Ahmad**   | 2572         | ✅ Authentic |
 
 #### 💎 Merit of this supplication
 
@@ -136,6 +135,85 @@ From Aisha (may Allah be pleased with her), the Prophet ﷺ would recite these s
 | **3. Recitation** | Recite the surahs three times |
 | **4. Wiping** | Wipe the hands over the body (head, face, etc.) |
 | **5. Repeat** | Do this three times |
+
+---
+
+## 🤲 ④ “I seek refuge in the perfect words of Allah”
+
+> **🟢 “I seek refuge in the perfect words of Allah from the evil of what He has created.” 🟢**
+>
+> **🔢 Number of times:** 🟢 When settling somewhere, and in the evening
+
+#### Arabic text
+
+**« أَعُوذُ بِكَلِمَاتِ اللَّهِ التَّامَّاتِ مِنْ شَرِّ مَا خَلَقَ »**
+
+#### 📚 Source
+
+| Source            | Reference      | Status     |
+|-------------------|---------------|------------|
+| **Sahih Muslim**     | 2708        | ✅ Authentic |
+| **Sahih Muslim**     | 2709        | ✅ Authentic |
+
+#### 💎 Merit of this supplication
+
+From Khawlah bint Ḥakīm (may Allah be pleased with her), the Prophet ﷺ said:
+
+> **“Whoever stops at a place and says: ‘A‘ūdhu bi-kalimāti Allāhi at-tāmmāti min sharri mā khalaq’, nothing will harm him until he leaves that place.”**
+
+[Reported by Muslim: 2708]
+
+In the evening: to a man stung by a scorpion, the Prophet ﷺ said that had he said it at nightfall, it would not have harmed him (Muslim 2709).
+
+---
+
+## 🤲 ⑤ “In the name of Allah, with whose name nothing can harm”
+
+> **🔵 “In the name of Allah, with whose name nothing on earth or in the heaven can cause harm, and He is the All-Hearing, the All-Knowing.” 🔵**
+>
+> **🔢 Number of times:** 🔵 Three times, morning and evening
+
+#### Arabic text
+
+**« بِسْمِ اللَّهِ الَّذِي لَا يَضُرُّ مَعَ اسْمِهِ شَيْءٌ فِي الْأَرْضِ وَلَا فِي السَّمَاءِ وَهُوَ السَّمِيعُ الْعَلِيمُ »**
+
+#### 📚 Source
+
+| Source            | Reference      | Status     |
+|-------------------|---------------|------------|
+| **Sunan Abi Dawud**   | 5088       | ✅ Authentic |
+| **Sunan At-Tirmidhi** | 3388       | ✅ Authentic |
+| **Sunan Ibn Majah**   | 3869       | ✅ Authentic |
+
+#### 💎 Merit of this supplication
+
+From ‘Uthmān ibn ‘Affān (may Allah be pleased with him), the Prophet ﷺ said: “No servant says, in the morning of every day and the evening of every night, three times: ‘Bismi Allāhi alladhī lā yaḍurru ma‘a ismihi shay’un fī al-arḍi wa lā fī as-samā’, wa huwa as-samī‘u al-‘alīm’, and is then harmed by anything.”
+
+[Reported by at-Tirmidhī (3388) and Abū Dāwūd, authenticated by al-Albānī]
+
+---
+
+## 🤲 ⑥ When visiting the sick
+
+> **🟢 “No harm: it is a purification, if Allah wills.” 🟢**
+>
+> **🔢 Number of times:** 🟢 When visiting the sick
+
+#### Arabic text
+
+**« لَا بَأْسَ، طَهُورٌ إِنْ شَاءَ اللَّهُ »**
+
+#### 📚 Source
+
+| Source            | Reference      | Status     |
+|-------------------|---------------|------------|
+| **Sahih Al-Bukhari** | 3616        | ✅ Authentic |
+
+#### 💎 Merit of this supplication
+
+From Ibn ‘Abbās (may Allah be pleased with them both), the Prophet ﷺ visited a Bedouin who was ill and said to him: **“Lā ba’s, ṭahūrun in shā’ Allāh”** — illness wipes away sins.
+
+[Reported by al-Bukhārī: 3616]
 
 ---
 

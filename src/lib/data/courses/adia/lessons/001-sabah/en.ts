@@ -33,12 +33,6 @@ export const content = `# 📿 أَذْكَارُ الصَّبَاحِ — Morni
 
 #### 💎 Merit of Āyat al-Kursī
 
-The Prophet ﷺ said:
-
-> **« Whoever recites Āyat al-Kursī after every prescribed prayer, nothing will prevent him from entering Paradise except death. »**
-
-[Reported by an-Nasā'ī and authenticated by al-Albānī]
-
 And in the hadith of Abū Hurayrah — may Allah be pleased with him — about the devil:
 
 > **« When you go to your bed, recite Āyat al-Kursī until the end of the verse. A guardian from Allah will remain with you, and no devil will approach you until morning. »**

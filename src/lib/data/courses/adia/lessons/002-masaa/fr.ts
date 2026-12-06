@@ -284,7 +284,6 @@ Le Prophète ﷺ a dit :
 |-----------|--------|------------|
 | **Sunan Abī Dāwūd** | 5074 | ✅ Authentique |
 | **Sunan Ibn Mājah** | 3871 | ✅ Authentique |
-| **Musnad Ahmad** | 4785 | ✅ Authentique |
 
 #### 💎 Invocation Globale
 
@@ -297,6 +296,37 @@ Cette invocation magnifique englobe :
 | **Couvrir les défauts** | Préservation des secrets et des péchés |
 | **Apaiser les frayeurs** | Sérénité face à la peur |
 | **Protection des six directions** | Protection complète |
+
+---
+
+## 🤲 ⑩ Invocation 10 : Allāhumma ‘ālim al-ghayb (Ô Allah, Connaisseur de l’invisible)
+
+#### Texte Arabe avec Tashkīl Complet
+
+> **🟢 « اللَّهُمَّ عَالِمَ الْغَيْبِ وَالشَّهَادَةِ، فَاطِرَ السَّمَاوَاتِ وَالْأَرْضِ، رَبَّ كُلِّ شَيْءٍ وَمَلِيكَهُ، أَشْهَدُ أَنْ لَا إِلَٰهَ إِلَّا أَنْتَ، أَعُوذُ بِكَ مِنْ شَرِّ نَفْسِي، وَمِنْ شَرِّ الشَّيْطَانِ وَشِرْكِهِ » 🟢**
+>
+> **🔢 Répétitions:** 🟢 **Une fois (×1)**
+
+#### Traduction Française
+
+**« Ô Allah, Connaisseur de l’invisible et du visible, Créateur des cieux et de la terre, Seigneur et Souverain de toute chose, j’atteste qu’il n’y a de divinité que Toi. Je cherche refuge auprès de Toi contre le mal de mon âme, et contre le mal du diable et de son associationnisme. »**
+
+#### 📚 Source
+
+| Référence | Numéro | Authenticité |
+|-----------|--------|------------|
+| **Sunan Abī Dāwūd** | 5067 | ✅ Authentique |
+| **Sunan at-Tirmidhī** | 3392 | ✅ Authentique |
+
+#### 💎 Le triple refuge
+
+Abū Bakr demanda au Prophète ﷺ une formule à dire le matin et le soir ; il lui enseigna celle-ci, à dire aussi au moment de se coucher.
+
+| Refuge | Signification |
+|--------|---------------|
+| **Contre le mal de l’âme** | Contre les passions et les désirs |
+| **Contre le mal du diable** | Contre ses insinuations |
+| **Contre son associationnisme** | Contre le fait de tomber dans le shirk |
 
 ---
 
@@ -415,6 +445,7 @@ Cette invocation magnifique englobe :
 | 7️⃣ | **Les deux derniers versets d'al-Baqara** | 1 | Ils lui suffisent pour la nuit |
 | 8️⃣ | *Comme le matin* | 100 | Voir leçon 1 |
 | 9️⃣ | **Allāhumma innī as'aluka al-'āfiyah** | 1 | Bien-être global |
+| 🔟 | **Allāhumma ‘ālim al-ghayb** | 1 | Protection contre le mal de l’âme et du diable |
 
 **⏱️ Durée totale** : Environ 12-15 minutes
 

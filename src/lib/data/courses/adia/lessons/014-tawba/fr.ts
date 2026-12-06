@@ -1,188 +1,312 @@
 /**
- * Les Invocations Authentiques - Leçon 014 : Invocations du Repentir
- * Contenu en français (charte UX)
+ * Les Invocations Authentiques - Leçon 014 : Repentir et demande de pardon
+ * Contenu en français (charte UX), aligné sur les versions arabe et anglaise
  */
 
-export const content = `# 🤲 Invocations du Repentir
+export const content = `# 🤲 Repentir et demande de pardon
 
-> « Ô vous qui avez cru ! Repentez-vous à Allah d’un repentir sincère… » (Coran 66:8)
+> **Allah dit :** ﴿ Et repentez-vous tous devant Allah, ô croyants, afin que vous récoltiez le succès. ﴾ [An-Nūr : 31]
 
 ---
 
-## 🤲 ① Invocation 1 : Sayyid al-Istighfar
+## 📖 Invocations de cette leçon
 
-> 🟠 **« Allahumma anta rabbi la ilaha illa anta... » 🟠**
+## 🤲 ① Sayyid al-Istighfār
+
+> **🟠 « Ô Allah, Tu es mon Seigneur, il n’y a de divinité que Toi. Tu m’as créé et je suis Ton serviteur ; je reste fidèle à Ton engagement et à Ta promesse autant que je le peux. Je cherche refuge auprès de Toi contre le mal que j’ai commis. Je reconnais Ton bienfait envers moi et je reconnais mon péché : pardonne-moi, car nul ne pardonne les péchés en dehors de Toi. » 🟠**
 >
-> 🏷️ **Répétitions :** 🟢 **Une fois par jour (×1)**
+> **🔢 Répétitions :** 🟢 Une fois le jour, une fois la nuit
 
-| Élément                | Explication                                 |
-|------------------------|---------------------------------------------|
-| Sayyid al-Istighfar    | Meilleure formule pour demander pardon      |
-| Allahumma anta rabbi   | Affirmation de la Seigneurie d’Allah        |
-| Khalaqtani wa ana abduka | Reconnaissance de la servitude            |
-| Abou’u bini’matika     | Reconnaissance des bienfaits d’Allah        |
-| Abou’u bidhanbi        | Reconnaissance de ses péchés                |
-| Paradis                | Pour celui qui le récite avec conviction    |
+#### Texte arabe
+
+**« اللَّهُمَّ أَنْتَ رَبِّي لَا إِلَٰهَ إِلَّا أَنْتَ، خَلَقْتَنِي وَأَنَا عَبْدُكَ، وَأَنَا عَلَىٰ عَهْدِكَ وَوَعْدِكَ مَا اسْتَطَعْتُ، أَعُوذُ بِكَ مِنْ شَرِّ مَا صَنَعْتُ، أَبُوءُ لَكَ بِنِعْمَتِكَ عَلَيَّ، وَأَبُوءُ بِذَنْبِي، فَاغْفِرْ لِي فَإِنَّهُ لَا يَغْفِرُ الذُّنُوبَ إِلَّا أَنْتَ »**
 
 #### 📚 Source
-| Source            | Référence | Statut      |
-|-------------------|-----------|-------------|
-| Sahih Al-Bukhari  | 6306      | ✅ Sahih     |
+
+| Source | Référence | Statut |
+|--------|-----------|--------|
+| **Sahih Al-Bukhari** | 6306 | ✅ Authentique |
 
 #### 💎 Mérite
-Le Prophète ﷺ a dit : « Celui qui dit Sayyid al-Istighfar le matin en croyant fermement à ses paroles et meurt dans la journée, entrera au Paradis. Et s’il le dit le soir et meurt dans la nuit, il entrera au Paradis. »
 
-#### ❓ Questions fréquentes
-<details>
-<summary><strong>Quand dire Sayyid al-Istighfar ?</strong></summary>
+D’après Shaddād ibn Aws (رضي الله عنه), le Prophète ﷺ a dit : « Le maître de la demande de pardon est de dire : “Allāhumma anta rabbī…”. Celui qui le dit pendant la journée, convaincu, et meurt ce jour-là avant le soir, sera parmi les gens du Paradis ; et celui qui le dit pendant la nuit, convaincu, et meurt avant le matin, sera parmi les gens du Paradis. »
 
-Le matin et le soir, notamment :
-- Après la prière du Fajr
-- Avant de dormir
-- En prosternation (sujood)
-</details>
+[Rapporté par al-Bukhārī : 6306]
 
-<details>
-<summary><strong>Que signifie « en croyant fermement » ?</strong></summary>
+#### 🔍 Explications et bienfaits
 
-Cela signifie réciter avec conviction, compréhension et sincérité.
-</details>
+| Élément | Explication |
+|--------|-------------|
+| **Sayyid al-Istighfār** | La meilleure formule de demande de pardon |
+| **Anta rabbī** | Reconnaître la seigneurie d’Allah |
+| **Khalaqtanī wa anā ‘abduk** | Reconnaître sa condition de serviteur |
+| **Abū’u laka bi-ni‘matik** | Reconnaître les bienfaits d’Allah |
+| **Abū’u bi-dhanbī** | Reconnaître son péché |
+| **Convaincu** | Le dire en croyant fermement à ses paroles |
 
 ---
 
-## 🤲 ② Invocation 2 : Repentir général
+## 🤲 ② « Je demande pardon à Allah et je me repens à Lui »
 
-> 🟢 **« Astaghfirullaha wa atubu ilayh » 🟢**
+> **🟢 « Astaghfiru Allāha wa atūbu ilayh » 🟢**
 >
-> 🏷️ **Répétitions :** 🔴 **100 fois par jour (×100)**
+> **🔢 Répétitions :** 🔴 Cent fois par jour (×100)
 
-| Élément            | Explication                                 |
-|--------------------|---------------------------------------------|
-| Astaghfirullah     | Demande de pardon à Allah                   |
-| Atubu ilayh        | Repentir et retour vers Allah               |
-| 100 fois           | Le Prophète ﷺ se repentait cent fois par jour |
-| Plus de 70 fois    | Le Prophète ﷺ disait ces mots chaque jour   |
+#### Texte arabe
+
+**« أَسْتَغْفِرُ اللَّهَ وَأَتُوبُ إِلَيْهِ »**
 
 #### 📚 Source
-| Source           | Référence | Statut      |
-|------------------|-----------|-------------|
-| Sahih Al-Bukhari | 6307      | ✅ Sahih     |
-| Sahih Muslim     | 2702      | ✅ Sahih     |
+
+| Source | Référence | Statut |
+|--------|-----------|--------|
+| **Sahih Al-Bukhari** | 6307 | ✅ Authentique |
+| **Sahih Muslim** | 2702 | ✅ Authentique |
 
 #### 💎 Mérite
-Abû Hurayra رضي الله عنه rapporte que le Prophète ﷺ a dit : « Par Allah, je demande pardon à Allah et je me repens à Lui plus de soixante-dix fois par jour. » (al-Bukhârî 6307)
 
-Et selon al-Agharr al-Muzanî رضي الله عنه, le Prophète ﷺ a dit : « Ô gens, repentez-vous à Allah, car je me repens à Lui cent fois par jour. » (Muslim 2702)
+D’après Abū Hurayra (رضي الله عنه), le Prophète ﷺ a dit : « Par Allah, je demande pardon à Allah et je me repens à Lui plus de soixante-dix fois par jour. » [al-Bukhārī : 6307]
 
-> ⚠️ La parole souvent citée « Celui qui s’attache à l’istighfâr, Allah lui accorde une issue à toute détresse… » (Abû Dâwûd 1518) a une chaîne **faible** (al-Albânî, Shu‘ayb al-Arna’ûṭ). Le mérite de l’istighfâr reste établi par le Coran (Nûḥ 10-12) et par les hadiths authentiques ci-dessus.
+Et d’après al-Agharr al-Muzanī (رضي الله عنه) : « Ô gens, repentez-vous à Allah, car je me repens à Lui cent fois par jour. » [Muslim : 2702]
+
+> ⚠️ La parole souvent citée « Celui qui s’attache à l’istighfār, Allah lui accorde une issue à toute détresse… » (Abū Dāwūd 1518) a une chaîne **faible**. Le mérite de l’istighfār reste établi par le Coran (Nūḥ 10-12) et par les hadiths authentiques ci-dessus.
+
+#### 🔍 Explications et bienfaits
+
+| Élément | Explication |
+|--------|-------------|
+| **Astaghfiru Allāh** | Demander pardon à Allah |
+| **Wa atūbu ilayh** | Revenir à Allah avec regret |
+| **Cent fois** | Le Prophète ﷺ se repentait cent fois par jour |
+| **Usage** | À tout moment de la journée |
 
 ---
 
-## 🤲 ③ Invocation 3 : Repentir coranique
+## 🤲 ③ « Seigneur, pardonne-moi et accepte mon repentir »
 
-> 🟣 **« Rabbana zalamna anfusana... » 🟣**
+> **🟢 « Rabbi ighfir lī wa tub ‘alayya, innaka anta at-tawwābu ar-raḥīm » 🟢**
 >
-> 🏷️ **Répétitions :** 🟣 **Selon le besoin**
+> **🔢 Répétitions :** 🔴 Cent fois dans une même assise (×100)
 
-| Élément            | Explication                                 |
-|--------------------|---------------------------------------------|
-| Rabbana zalamna    | Reconnaissance de ses erreurs               |
-| Taghfir lana       | Demande de pardon                           |
-| Tarhamna           | Demande de miséricorde                      |
-| Coran 7:23         | Invocation d’Adam & Hawwa                   |
+#### Texte arabe
+
+**« رَبِّ اغْفِرْ لِي وَتُبْ عَلَيَّ إِنَّكَ أَنْتَ التَّوَّابُ الرَّحِيمُ »**
 
 #### 📚 Source
-| Source | Référence | Statut      |
-|--------|-----------|-------------|
-| Coran  | 7:23      | 📗 Coran    |
+
+| Source | Référence | Statut |
+|--------|-----------|--------|
+| **Sunan Abi Dawud** | 1516 | ✅ Authentique |
+| **Sunan At-Tirmidhi** | 3434 | ✅ Authentique |
+| **Sunan Ibn Majah** | 3814 | ✅ Authentique |
 
 #### 💎 Mérite
-Invocation d’Adam et Hawwa après leur faute, recommandée pour tout repentir sincère.
+
+D’après Ibn ‘Umar (رضي الله عنهما) : « Nous comptions que le Messager d’Allah ﷺ disait, dans une même assise, cent fois : “Rabbi ighfir lī wa tub ‘alayya, innaka anta at-tawwābu ar-raḥīm”. »
+
+[Rapporté par Abū Dāwūd et at-Tirmidhī, authentifié par al-Albānī]
+
+#### 🔍 Explications et bienfaits
+
+| Élément | Explication |
+|--------|-------------|
+| **Rabbi** | Appeler Allah en tant que Seigneur |
+| **Ighfir lī** | Demander le pardon |
+| **Tub ‘alayya** | Demander qu’Il accepte le repentir |
+| **At-Tawwāb** | Celui qui accepte sans cesse le repentir |
+| **Ar-Raḥīm** | Le Très Miséricordieux |
 
 ---
 
-## 🎓 Importance de Ces Invocations
+## 🤲 ④ « Ô Allah, je me suis fait beaucoup de tort »
 
-Le repentir est le début du cheminement spirituel. Ces invocations apportent le pardon, le soulagement et la proximité d’Allah. La sincérité est la clé.
+> **🟠 « Ô Allah, je me suis fait beaucoup de tort à moi-même, et nul ne pardonne les péchés en dehors de Toi. Accorde-moi un pardon venant de Toi et fais-moi miséricorde, Tu es certes le Pardonneur, le Très Miséricordieux. » 🟠**
+>
+> **🔢 Répétitions :** 🟢 Selon le besoin, notamment dans la prière
 
----
+#### Texte arabe
 
-## 📌 Contexte et Moments d’Usage
-- Après un péché ou une négligence
-- Après la prière
-- En tout temps, surtout à l’aube et au crépuscule
+**« اللَّهُمَّ إِنِّي ظَلَمْتُ نَفْسِي ظُلْمًا كَثِيرًا، وَلَا يَغْفِرُ الذُّنُوبَ إِلَّا أَنْتَ، فَاغْفِرْ لِي مَغْفِرَةً مِنْ عِنْدِكَ وَارْحَمْنِي، إِنَّكَ أَنْتَ الْغَفُورُ الرَّحِيمُ »**
 
----
+#### 📚 Source
 
-## 📚 Preuves Complémentaires
-### Du Coran
-- « Et repentez-vous tous devant Allah, ô croyants, afin que vous récoltiez le succès. » (Coran 24:31)
-### De la Sunna
-- « Par Allah, je demande pardon à Allah et je me repens à Lui plus de soixante-dix fois par jour. » (Bukhari)
+| Source | Référence | Statut |
+|--------|-----------|--------|
+| **Sahih Al-Bukhari** | 834 | ✅ Authentique |
+| **Sahih Muslim** | 2705 | ✅ Authentique |
 
----
+#### 💎 Mérite
 
-## 🌍 Application Pratique Moderne
-- Utiliser ces invocations après chaque prière
-- Les mémoriser et les réciter lors des moments de faiblesse
-- Tenir un carnet de repentir pour noter ses progrès
+Abū Bakr (رضي الله عنه) demanda au Prophète ﷺ : « Enseigne-moi une invocation que je dirai dans ma prière. » Il répondit : « Dis : “Allāhumma innī ẓalamtu nafsī ẓulman kathīran…” »
 
----
+[Muttafaq ‘alayh]
 
-## ⚠️ Erreurs Fréquentes à Éviter
-- Repousser le repentir
-- Réciter sans comprendre le sens
-- Négliger la sincérité
+#### 🔍 Explications et bienfaits
 
----
-
-## ❓ Questions Fréquentes
-**Q1 : Puis-je me repentir pour le même péché plusieurs fois ?**
-Oui, tant que le repentir est sincère.
-
-**Q2 : Faut-il des conditions pour que le repentir soit accepté ?**
-Oui : regret, arrêt du péché, résolution de ne pas y retourner, et demander pardon.
+| Élément | Explication |
+|--------|-------------|
+| **Ẓalamtu nafsī** | Reconnaître sa faute |
+| **Ẓulman kathīran** | Reconnaître le nombre de ses péchés |
+| **Nul ne pardonne en dehors de Toi** | Le pardon n’appartient qu’à Allah |
+| **Maghfiratan min ‘indik** | Un pardon venant d’Allah Lui-même |
 
 ---
 
-## 🎯 Action Concrète
-### 📌 Défi de la Semaine
-Réciter Sayyid al-Istighfar chaque matin et soir.
+## 🤲 ⑤ Le repentir d’un péché précis
 
-### 📝 Mémorisation
-- Apprendre la version arabe et la traduction
-- Répéter chaque jour pendant une semaine
+> **🟢 « Astaghfiru Allāha alladhī lā ilāha illā huwa al-ḥayyu al-qayyūmu wa atūbu ilayh » 🟢**
+>
+> **🔢 Répétitions :** 🟢 Selon le besoin, après une faute
+
+#### Texte arabe
+
+**« أَسْتَغْفِرُ اللَّهَ الَّذِي لَا إِلَٰهَ إِلَّا هُوَ الْحَيُّ الْقَيُّومُ وَأَتُوبُ إِلَيْهِ »**
+
+#### 📚 Source
+
+| Source | Référence | Statut |
+|--------|-----------|--------|
+| **Sunan Abi Dawud** | 1517 | ✅ Authentique |
+| **Sunan At-Tirmidhi** | 3577 | ✅ Authentique |
+
+#### 💎 Mérite
+
+D’après Zayd, l’affranchi du Prophète ﷺ, le Prophète ﷺ a dit : « Celui qui dit : “Astaghfiru Allāha alladhī lā ilāha illā huwa al-ḥayyu al-qayyūmu wa atūbu ilayh” sera pardonné, même s’il a fui le combat. »
+
+[Rapporté par Abū Dāwūd et at-Tirmidhī, authentifié par al-Albānī]
+
+#### 🔍 Explications et bienfaits
+
+| Élément | Explication |
+|--------|-------------|
+| **Lā ilāha illā huwa** | Affirmer l’unicité d’Allah |
+| **Al-Ḥayy al-Qayyūm** | Le Vivant qui ne meurt pas, qui veille sur toute chose |
+| **Même s’il a fui le combat** | Même pour un grand péché |
+| **Usage** | Juste après la faute |
 
 ---
 
-## 📝 Résumé des Invocations Clés
-| Invocation | Moment | Source |
-|------------|--------|--------|
-| Sayyid al-Istighfar | Matin/Soir | Bukhari |
-| Repentir général | Après un péché | Tirmidhi |
-| Repentir coranique | Après une faute | Coran |
+## 🤲 ⑥ « Ô Allah, pardonne-moi tous mes péchés »
+
+> **🟢 « Ô Allah, pardonne-moi tous mes péchés, les petits et les grands, les premiers et les derniers, les apparents et les cachés. » 🟢**
+>
+> **🔢 Répétitions :** 🟢 Selon le besoin, notamment en prosternation
+
+#### Texte arabe
+
+**« اللَّهُمَّ اغْفِرْ لِي ذَنْبِي كُلَّهُ، دِقَّهُ وَجِلَّهُ، وَأَوَّلَهُ وَآخِرَهُ، وَعَلَانِيَتَهُ وَسِرَّهُ »**
+
+#### 📚 Source
+
+| Source | Référence | Statut |
+|--------|-----------|--------|
+| **Sahih Muslim** | 483 | ✅ Authentique |
+
+#### 💎 Mérite
+
+D’après Abū Hurayra (رضي الله عنه), le Prophète ﷺ disait dans sa prosternation : « Allāhumma ighfir lī dhanbī kullahu, diqqahu wa jillahu, wa awwalahu wa ākhirahu, wa ‘alāniyatahu wa sirrah. »
+
+[Rapporté par Muslim : 483]
+
+#### 🔍 Explications et bienfaits
+
+| Élément | Explication |
+|--------|-------------|
+| **Dhanbī kullahu** | Tous les péchés |
+| **Diqqahu wa jillahu** | Les petits et les grands |
+| **Awwalahu wa ākhirahu** | Les anciens et les récents |
+| **‘Alāniyatahu wa sirrah** | Les apparents et les cachés |
 
 ---
 
-## ✅ Checklist
-- [x] Contenu narratif et immersif
-- [x] Sources authentiques citées
-- [x] Multilingue (ar/fr/en)
-- [x] Scènes et Q&A
-- [x] Tableaux et blocs couleurs
-- [x] Citations coraniques et hadiths
-- [x] Leçons pratiques
-- [x] Mindmap/visualisation (suggestion)
-- [x] Quiz de compréhension (suggestion)
-- [x] Durée respectée (30 min)
+## 🤲 ⑦ « Notre Seigneur, nous nous sommes fait du tort »
+
+> **🟣 ﴿ Ô notre Seigneur, nous avons fait du tort à nous-mêmes. Et si Tu ne nous pardonnes pas et ne nous fais pas miséricorde, nous serons très certainement du nombre des perdants. ﴾ 🟣**
+>
+> **🔢 Répétitions :** 🟢 Selon le besoin
+
+#### Texte arabe
+
+**« رَبَّنَا ظَلَمْنَا أَنْفُسَنَا وَإِنْ لَمْ تَغْفِرْ لَنَا وَتَرْحَمْنَا لَنَكُونَنَّ مِنَ الْخَاسِرِينَ »**
+
+#### 📚 Source
+
+| Source | Référence | Statut |
+|--------|-----------|--------|
+| **Coran** | Al-A‘rāf : 23 | ✅ Coran |
+
+#### 💎 Mérite
+
+L’invocation d’Adam et de Ḥawwā’ après avoir mangé de l’arbre : Allah accepta leur repentir. Elle réunit l’aveu de la faute, la demande de pardon et la demande de miséricorde.
+
+#### 🔍 Explications et bienfaits
+
+| Élément | Explication |
+|--------|-------------|
+| **Ẓalamnā anfusanā** | Reconnaître sa faute |
+| **Taghfir lanā** | Demander le pardon |
+| **Tarḥamnā** | Demander la miséricorde |
 
 ---
 
-## 📚 Sources et Références
-- Hisnul Muslim
-- Sahih Al-Bukhari
-- Tirmidhi
-- Tafsir Ibn Kathir
+## 📚 Récapitulatif rapide
 
-**اللهم تب علينا إنك أنت التواب الرحيم**
+| N° | Invocation | Moment | Nombre |
+|----|------------|--------|--------|
+| ① | Sayyid al-Istighfār | Le jour et la nuit | ×1 |
+| ② | Astaghfiru Allāha wa atūbu ilayh | Chaque jour | ×100 |
+| ③ | Rabbi ighfir lī wa tub ‘alayya | Dans une assise | ×100 |
+| ④ | Allāhumma innī ẓalamtu nafsī | Dans la prière | Selon le besoin |
+| ⑤ | Astaghfiru Allāha … al-Ḥayy al-Qayyūm | Après une faute | Selon le besoin |
+| ⑥ | Allāhumma ighfir lī dhanbī kullahu | En prosternation | Selon le besoin |
+| ⑦ | Rabbanā ẓalamnā anfusanā | Après une faute | Selon le besoin |
+
+---
+
+## 💡 Conseils pratiques
+
+### 🎯 Programme quotidien de demande de pardon
+
+**Le jour et la nuit :**
+- Sayyid al-Istighfār (×1)
+- Astaghfiru Allāha wa atūbu ilayh (×100)
+
+**Dans la prière :**
+- Allāhumma innī ẓalamtu nafsī (avant le salām)
+- Allāhumma ighfir lī dhanbī kullahu (en prosternation)
+
+**Après une faute :**
+- Astaghfiru Allāha alladhī lā ilāha illā huwa al-ḥayyu al-qayyūmu wa atūbu ilayh
+- Rabbanā ẓalamnā anfusanā
+
+**Dans une assise :**
+- Rabbi ighfir lī wa tub ‘alayya (×100)
+
+### 🌟 Les conditions d’un repentir sincère
+
+1. **Cesser** le péché sans attendre
+2. **Regretter** ce qui a été commis
+3. **Être résolu** à ne pas y revenir
+4. **Rendre leurs droits** aux personnes lésées, si le péché les concerne
+
+### ⚠️ Erreurs fréquentes
+
+- ❌ Demander pardon de la langue sans le cœur
+- ❌ Persister dans le péché tout en demandant pardon
+- ❌ Désespérer de la miséricorde d’Allah
+- ✅ Se repentir sincèrement et cesser aussitôt
+
+---
+
+## 🔗 Références complémentaires
+
+- **Sahih Al-Bukhari** (Livre des invocations)
+- **Sahih Muslim** (Livre du repentir)
+- **Al-Kalim aṭ-Ṭayyib** – Ibn Taymiyya
+- **Madārij as-Sālikīn** – Ibn al-Qayyim (chapitre du repentir)
+
+---
+
+> **✨ En conclusion :** La porte du repentir reste ouverte jusqu’à la mort : ne désespère pas de la miséricorde d’Allah. ﴿ Allah aime ceux qui se repentent, et Il aime ceux qui se purifient ﴾ [Al-Baqara : 222].
+
 `;

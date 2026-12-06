@@ -80,11 +80,19 @@ From 'Ā'ishah — may Allah be pleased with her:
 
 ## 🤲 ③ Invocation 3: Amsaynā wa amsā al-mulku lillāh
 
-> **🟣 « أَمْسَيْنَا وَأَمْسَى الْمُلْكُ لِلَّهِ، وَالْحَمْدُ لِلَّهِ، لَا إِلَٰهَ إِلَّا هُوَ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ، وَهُوَ عَلَىٰ كُلِّ شَيْءٍ قَدِيرٌ » 🟣**
+> **🟣 « أَمْسَيْنَا وَأَمْسَى الْمُلْكُ لِلَّهِ، وَالْحَمْدُ لِلَّهِ، لَا إِلَٰهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ وَهُوَ عَلَىٰ كُلِّ شَيْءٍ قَدِيرٌ، رَبِّ أَسْأَلُكَ خَيْرَ مَا فِي هَٰذِهِ اللَّيْلَةِ وَخَيْرَ مَا بَعْدَهَا، وَأَعُوذُ بِكَ مِنْ شَرِّ مَا فِي هَٰذِهِ اللَّيْلَةِ وَشَرِّ مَا بَعْدَهَا، رَبِّ أَعُوذُ بِكَ مِنَ الْكَسَلِ وَسُوءِ الْكِبَرِ، رَبِّ أَعُوذُ بِكَ مِنْ عَذَابٍ فِي النَّارِ وَعَذَابٍ فِي الْقَبْرِ » 🟣**
 >
 > **📖 Reference:** [Ṣaḥīḥ Muslim: 2723]
 >
 > **🔢 Repetitions:** 🟣 **Once (×1)**
+
+#### 📚 Source
+
+| Reference | Number | Authenticity |
+|-----------|--------|--------------|
+| **Ṣaḥīḥ Muslim** | 2723 | ✅ Authentic |
+
+Ibn Mas‘ūd reports that in the evening the Prophet ﷺ said: “Amsaynā wa amsā al-mulku lillāh…”, and in the morning he said the same with “Aṣbaḥnā wa aṣbaḥa al-mulku lillāh”.
 
 ---
 
@@ -197,7 +205,7 @@ Abū Mas'ūd al-Anṣārī رضي الله عنه reported that the Prophet ﷺ 
 
 > **🔴 سُبْحَانَ اللَّهِ وَبِحَمْدِهِ 🔴**
 >
-> **📖 Reference:** [Ṣaḥīḥ Muslim: 597]
+> **📖 Reference:** [Ṣaḥīḥ al-Bukhārī: 6405; Ṣaḥīḥ Muslim: 2691]
 >
 > **🔢 Repetitions:** 🔴 **One hundred times (×100)**
 
@@ -205,19 +213,20 @@ Abū Mas'ūd al-Anṣārī رضي الله عنه reported that the Prophet ﷺ 
 
 | Reference | Number | Authenticity |
 |-----------|--------|--------------|
-| **Ṣaḥīḥ Muslim** | 597 | ✅ Authentic |
+| **Ṣaḥīḥ al-Bukhārī** | 6405 | ✅ Authentic |
+| **Ṣaḥīḥ Muslim** | 2691 | ✅ Authentic |
 
 #### 💎 Erasing Sins Like Sea Foam
 
-The Prophet ﷺ said: "Two words are light on the tongue, weigh heavily in the balance, are loved by the Most Merciful: Subḥān Allāh wa biḥamdih, Subḥān Allāh al-'Aẓīm (Glory and praise be to Allah, Glory be to Allah the Almighty)."
+The Prophet ﷺ said: "Whoever says 'Subḥān Allāh wa biḥamdih' one hundred times a day, his sins will be wiped away even if they are like the foam of the sea."
 
 ---
 
 ## 🤲 ⑨ Invocation 9: Allāhumma innī as'aluka al-'āfiyah
 
-> **🟢 اللَّهُمَّ إِنِّي أَسْأَلُكَ الْعَافِيَةَ 🟢**
+> **🟢 « اللَّهُمَّ إِنِّي أَسْأَلُكَ الْعَافِيَةَ فِي الدُّنْيَا وَالْآخِرَةِ، اللَّهُمَّ إِنِّي أَسْأَلُكَ الْعَفْوَ وَالْعَافِيَةَ فِي دِينِي وَدُنْيَايَ وَأَهْلِي وَمَالِي، اللَّهُمَّ اسْتُرْ عَوْرَاتِي وَآمِنْ رَوْعَاتِي، اللَّهُمَّ احْفَظْنِي مِنْ بَيْنِ يَدَيَّ وَمِنْ خَلْفِي، وَعَنْ يَمِينِي وَعَنْ شِمَالِي، وَمِنْ فَوْقِي، وَأَعُوذُ بِعَظَمَتِكَ أَنْ أُغْتَالَ مِنْ تَحْتِي » 🟢**
 >
-> **📖 Reference:** [Sunan Ibn Mājah: 3847]
+> **📖 Reference:** [Sunan Abī Dāwūd: 5074; Sunan Ibn Mājah: 3871]
 >
 > **🔢 Repetitions:** 🟢 **Once (×1)**
 
@@ -225,11 +234,12 @@ The Prophet ﷺ said: "Two words are light on the tongue, weigh heavily in the b
 
 | Reference | Number | Authenticity |
 |-----------|--------|--------------|
-| **Sunan Ibn Mājah** | 3847 | ✅ Good and authentic |
+| **Sunan Abī Dāwūd** | 5074 | ✅ Authentic |
+| **Sunan Ibn Mājah** | 3871 | ✅ Authentic |
 
 #### 💎 Comprehensive Well-being
 
-This invocation encompasses all types of well-being in this life and the Hereafter.
+Ibn ‘Umar reports that the Prophet ﷺ never left these words in the morning and the evening. They ask for well-being in this world and the Hereafter, in one’s religion, worldly life, family and wealth, and for protection on every side.
 
 ---
 

@@ -47,10 +47,7 @@ D’après Abou Hourayra (qu’Allah l’agrée), le Prophète ﷺ a dit :
 <details>
 <summary><strong>Quand dire ce dhikr ?</strong></summary>
 
-À tout moment de la journée, mais il est recommandé :
-- Après la prière du Fajr
-- Après la prière du Maghrib
-- Lorsqu’on est libre
+À tout moment de la journée (al-Bukhārī 6405), et en particulier le matin et le soir : « Celui qui dit, le matin et le soir, “Subḥān Allāh wa bi-ḥamdih” cent fois, personne ne viendra au Jour de la Résurrection avec mieux que cela, sauf celui qui en aura dit autant ou davantage. » (Muslim 2692)
 
 </details>
 
@@ -184,7 +181,7 @@ D’après Abou Hourayra (qu’Allah l’agrée), le Prophète ﷺ a dit :
 
 D’après Abou Moussa Al-Ash‘ari (qu’Allah l’agrée), le Prophète ﷺ a dit :
 
-> **« Lā ḥawla wa lā quwwata illā billāh est un trésor parmi les trésors du Paradis. »**
+> **« Ne t’indiquerai-je pas un trésor parmi les trésors du Paradis ? Dis : “Lā ḥawla wa lā quwwata illā billāh”. »**
 
 [Muttafaq ‘alayh]
 
@@ -219,7 +216,7 @@ D’après Abou Hourayra (qu’Allah l’agrée), le Prophète ﷺ a dit :
 
 > **« Celui qui prie sur moi une fois, Allah prie sur lui dix fois. »**
 
-[Sahih Muslim]
+[Sahih Muslim : 408]
 
 #### 🔍 Explications et bienfaits
 
@@ -250,9 +247,11 @@ D’après Abou Hourayra (qu’Allah l’agrée), le Prophète ﷺ a dit :
 
 ### 🎯 Tableau des dhikrs quotidiens
 
-**Après le Fajr :**
-- Tasbīḥ, Taḥmīd, Takbīr (100)
-- Subḥān Allāh wa bi-ḥamdih (100)
+**Le matin et le soir :**
+- Subḥān Allāh wa bi-ḥamdih (100, Muslim 2692)
+
+**Après chaque prière obligatoire :**
+- Tasbīḥ, Taḥmīd, Takbīr, puis tahlīl (100, Muslim 597)
 
 **Dans la journée :**
 - Lā ilāha illā Allāh waḥdahu… (100)
@@ -260,8 +259,7 @@ D’après Abou Hourayra (qu’Allah l’agrée), le Prophète ﷺ a dit :
 - Lā ḥawla wa lā quwwata illā billāh (en cas de besoin)
 
 **Avant de dormir :**
-- Subḥān Allāh wa bi-ḥamdih (100)
-- Tasbīḥ, Taḥmīd, Takbīr
+- Tasbīḥ 33, Taḥmīd 33, Takbīr 34 (hadith de Fāṭima, al-Bukhārī 3705, Muslim 2727)
 
 ### 🌟 Bienfaits de la persévérance dans le dhikr
 

@@ -70,7 +70,6 @@ D'après 'Umar ibn Abī Salamah — qu'Allah l'agrée :
 |-----------|--------|------------|
 | **Sunan Abī Dāwūd** | 3767 | ✅ Authentique |
 | **Sunan at-Tirmidhī** | 1858 | ✅ Authentique |
-| **Musnad Ahmad** | 26049 | ✅ Authentique |
 
 Authentifié par al-Albānī dans *Ṣaḥīḥ Abī Dāwūd*.
 

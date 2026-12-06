@@ -23,7 +23,6 @@ export const content = `# 💊 Invocations pour la Santé et la Protection
 |-------------------|---------------|------------|
 | **Sunan Abi Dawud** | 5074        | ✅ Authentique |
 | **Sunan Ibn Majah** | 3871        | ✅ Authentique |
-| **Musnad Ahmad**   | 2572         | ✅ Authentique |
 
 #### 💎 Mérite de cette invocation
 
@@ -136,6 +135,85 @@ D’après Aïcha (رضي الله عنها), le Prophète ﷺ récitait ces sou
 | **3. Lecture** | Réciter les sourates trois fois |
 | **4. Passer sur le corps** | Passer les mains sur le corps (tête, visage, etc.) |
 | **5. Répéter** | Faire cela trois fois |
+
+---
+
+## 🤲 ④ « Je cherche refuge auprès des paroles parfaites d’Allah »
+
+> **🟢 « Je cherche refuge auprès des paroles parfaites d’Allah contre le mal de ce qu’Il a créé. » 🟢**
+>
+> **🔢 Nombre de fois :** 🟢 En s’installant quelque part, et le soir
+
+#### Texte arabe
+
+**« أَعُوذُ بِكَلِمَاتِ اللَّهِ التَّامَّاتِ مِنْ شَرِّ مَا خَلَقَ »**
+
+#### 📚 Source
+
+| Source            | Référence      | Statut     |
+|-------------------|---------------|------------|
+| **Sahih Muslim**     | 2708        | ✅ Authentique |
+| **Sahih Muslim**     | 2709        | ✅ Authentique |
+
+#### 💎 Mérite de cette invocation
+
+D’après Khawla bint Ḥakīm (رضي الله عنها), le Prophète ﷺ a dit :
+
+> **« Celui qui s’installe en un lieu puis dit : “A‘ūdhu bi-kalimāti Allāhi at-tāmmāti min sharri mā khalaq”, rien ne lui nuira jusqu’à ce qu’il quitte ce lieu. »**
+
+[Rapporté par Muslim : 2708]
+
+Le soir : à un homme piqué par un scorpion, le Prophète ﷺ dit que s’il l’avait dite en entrant dans la soirée, elle ne lui aurait pas nui (Muslim 2709).
+
+---
+
+## 🤲 ⑤ « Au nom d’Allah, avec le nom de qui rien ne nuit »
+
+> **🔵 « Au nom d’Allah, avec le nom de qui rien ne nuit, ni sur la terre ni dans le ciel, et Il est Celui qui entend tout et sait tout. » 🔵**
+>
+> **🔢 Nombre de fois :** 🔵 Trois fois, matin et soir
+
+#### Texte arabe
+
+**« بِسْمِ اللَّهِ الَّذِي لَا يَضُرُّ مَعَ اسْمِهِ شَيْءٌ فِي الْأَرْضِ وَلَا فِي السَّمَاءِ وَهُوَ السَّمِيعُ الْعَلِيمُ »**
+
+#### 📚 Source
+
+| Source            | Référence      | Statut     |
+|-------------------|---------------|------------|
+| **Sunan Abi Dawud**   | 5088       | ✅ Authentique |
+| **Sunan At-Tirmidhi** | 3388       | ✅ Authentique |
+| **Sunan Ibn Majah**   | 3869       | ✅ Authentique |
+
+#### 💎 Mérite de cette invocation
+
+D’après ‘Uthmān ibn ‘Affān (رضي الله عنه), le Prophète ﷺ a dit : « Aucun serviteur ne dit, au matin de chaque jour et au soir de chaque nuit, trois fois : “Bismi Allāhi alladhī lā yaḍurru ma‘a ismihi shay’un fī al-arḍi wa lā fī as-samā’, wa huwa as-samī‘u al-‘alīm”, sans que rien ne lui nuise. »
+
+[Rapporté par at-Tirmidhī (3388) et Abū Dāwūd, authentifié par al-Albānī]
+
+---
+
+## 🤲 ⑥ En visitant un malade
+
+> **🟢 « Ce n’est rien : une purification, si Allah le veut. » 🟢**
+>
+> **🔢 Nombre de fois :** 🟢 En visitant le malade
+
+#### Texte arabe
+
+**« لَا بَأْسَ، طَهُورٌ إِنْ شَاءَ اللَّهُ »**
+
+#### 📚 Source
+
+| Source            | Référence      | Statut     |
+|-------------------|---------------|------------|
+| **Sahih Al-Bukhari** | 3616        | ✅ Authentique |
+
+#### 💎 Mérite de cette invocation
+
+D’après Ibn ‘Abbās (رضي الله عنهما), le Prophète ﷺ entra chez un Bédouin pour lui rendre visite et lui dit : **« Lā ba’s, ṭahūrun in shā’ Allāh »** — la maladie efface les péchés.
+
+[Rapporté par al-Bukhārī : 3616]
 
 ---
 

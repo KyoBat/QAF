@@ -70,7 +70,6 @@ From 'Umar ibn Abī Salamah — may Allah be pleased with him — who said:
 |-----------|--------|--------------|
 | **Sunan Abī Dāwūd** | 3767 | ✅ Authentic |
 | **Sunan at-Tirmidhī** | 1858 | ✅ Authentic |
-| **Musnad Ahmad** | 26049 | ✅ Authentic |
 
 Authenticated by al-Albānī in *Ṣaḥīḥ Abī Dāwūd*.
 
