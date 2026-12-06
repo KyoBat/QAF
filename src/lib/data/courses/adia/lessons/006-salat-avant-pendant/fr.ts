@@ -37,8 +37,8 @@ Quand on entend le muezzin, il est recommandé de **répéter ce qu’il dit**, 
 
 | Source | Référence | Statut |
 |--------|-----------|--------|
-| **Sahih al-Bukhārī** | 611 | ✅ Authentique |
-| **Sahih Muslim** | 383 | ✅ Authentique |
+| **Sahih al-Bukhārī** | 611, 613 | ✅ Authentique |
+| **Sahih Muslim** | 383, 385 | ✅ Authentique |
 
 #### 💎 Mérite de répéter après le muezzin
 

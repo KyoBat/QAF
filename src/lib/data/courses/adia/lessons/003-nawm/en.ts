@@ -193,7 +193,7 @@ From 'Alī — may Allah be pleased with him:
 
 | Reference | Number | Authenticity |
 |-----------|--------|--------------|
-| **Sahih al-Bukhārī** | 6313, 6315 | ✅ Authentic |
+| **Sahih al-Bukhārī** | 247, 6313, 6315 | ✅ Authentic |
 | **Sahih Muslim** | 2710 | ✅ Authentic |
 
 #### 💎 Immense Merit
@@ -204,7 +204,7 @@ The Prophet ﷺ said to Al-Barā' ibn 'Āzib — may Allah be pleased with him:
 
 Then the Prophet ﷺ said: **« If you should die that night, you will die upon the Fiṭrah (primordial Islamic nature). Make these the last words you speak [before sleeping]. »**
 
-[Reported by al-Bukhārī: 6313, Muslim: 2710]
+[Reported by al-Bukhārī: 247, Muslim: 2710]
 
 ---
 

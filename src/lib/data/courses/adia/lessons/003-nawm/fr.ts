@@ -195,7 +195,7 @@ D'après 'Alī — qu'Allah l'agrée :
 
 | Référence | Numéro | Authenticité |
 |-----------|--------|------------|
-| **Sahih al-Bukhārī** | 6313, 6315 | ✅ Authentique |
+| **Sahih al-Bukhārī** | 247, 6313, 6315 | ✅ Authentique |
 | **Sahih Muslim** | 2710 | ✅ Authentique |
 
 #### 💎 Mérite Immense
@@ -206,7 +206,7 @@ Le Prophète ﷺ dit à Al-Barā' ibn 'Āzib — qu'Allah l'agrée :
 
 Puis le Prophète ﷺ dit : **« Si tu meurs cette nuit-là, tu meurs dans la Fiṭrah (religion primordiale). Fais-en les dernières paroles que tu prononces. »**
 
-[Rapporté par al-Bukhārī: 6313, Muslim: 2710]
+[Rapporté par al-Bukhārī: 247, Muslim: 2710]
 
 ---
 

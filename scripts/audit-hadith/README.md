@@ -7,14 +7,34 @@ Abū Ghudda) et le Coran (api.alquran.cloud).
 
 ```bash
 cd scripts/audit-hadith
-python3 fetch_corpus.py                          # une fois (≈ 60 Mo, dans .corpus/)
-python3 refs_grades.py ../../src/lib/data/courses/siyam/lessons
-python3 arabic_text.py ../../src/lib/data/courses/siyam/lessons
-python3 structure.py   ../../src/lib/data/courses/siyam/lessons --sections
-python3 find.py "إنما الأعمال بالنيات" bukhari muslim
+python3 fetch_corpus.py                 # une fois (≈ 60 Mo, dans .corpus/)
+L=../../src/lib/data/courses/adia/lessons
+
+# Authenticité
+python3 refs_grades.py   $L             # degrés des références des Sunan
+python3 arabic_text.py   $L             # chaque texte arabe cité existe-t-il dans le corpus ?
+python3 check_numbers.py $L [--tout]    # le numéro cité contient-il le texte cité ?
+
+# Alignement fr / en / ar
+python3 align_blocks.py  $L [--court]   # mêmes sections et mêmes blocs
+python3 align_refs.py    $L             # mêmes références, invocation par invocation
+python3 align_arabic.py  $L             # l'arabe cité en fr/en figure dans l'ar
+
+# Outils
+python3 find.py "إنما الأعمال بالنيات" bukhari muslim   # chercher un texte
+python3 ayah.py 2:255 7:205             # verset + Hamidullah + Saheeh International
+python3 structure.py $L --sections      # inventaire des sections (ancien)
 ```
+
+`patch_text.py` : remplacements exacts (chaque ancien texte doit apparaître
+une seule fois), pour les éditions par script.
+
+Une leçon est « propre » quand les six contrôles ne laissent que des faux
+positifs connus : graphies (السموات / السماوات), « و{قل » entre accolades dans
+le corpus, maximes et paroles de savants vérifiées à la main.
 
 Règle appliquée : une chaîne discutée (un seul vérificateur la juge faible,
 rapporteur non nommé ou seulement « maqbūl », combinaison critiquée) est
-retirée, même si al-Albānī la juge bonne. Une citation hors corpus doit être
-vérifiée à la main avant d'être gardée. Numérotation de Muslim : ‘Abd al-Bāqī.
+retirée, même si al-Albānī la juge bonne. En cas de doute, ou pour toute
+information sans source (hadith, parole de savant, règle de fiqh, conseil
+présenté comme établi), on retire. Numérotation de Muslim : ‘Abd al-Bāqī.

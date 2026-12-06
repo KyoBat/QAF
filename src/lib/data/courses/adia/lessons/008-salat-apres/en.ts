@@ -37,7 +37,7 @@ The first thing said after the final salutation:
 
 From Thawbān — may Allah be pleased with him:
 
-> **"When the Messenger of Allah ﷺ finished his prayer, he would seek forgiveness three times and say: 'Allāhumma anta-s-salām wa minka-s-salām, tabārakta yā dha-l-jalāli wa-l-ikrām.'"**
+> **"When the Messenger of Allah ﷺ finished his prayer, he would seek forgiveness three times and say: 'Allāhumma anta-s-salām wa minka-s-salām, tabārakta dha-l-jalāli wa-l-ikrām.'"**
 
 [Reported by Muslim: 591]
 
@@ -57,7 +57,7 @@ From Thawbān — may Allah be pleased with him:
 
 | Source | Reference | Status |
 |--------|-----------|--------|
-| **Sahih Muslim** | 591 | ✅ Authentic |
+| **Sahih Muslim** | 591, 592 | ✅ Authentic |
 
 #### 💡 Explanation of the meanings
 

@@ -5,7 +5,7 @@
 
 export const content = `# 📿 أَدْعِيَةُ الطَّعَامِ — Invocations des Repas
 
-> **Le Prophète ﷺ a dit** : « Lorsque l'un de vous mange, qu'il mentionne le Nom d'Allah. S'il oublie de mentionner le Nom d'Allah au début, qu'il dise : "Bismillāhi awwalahu wa ākhirahu" » [Abū Dāwūd: 3767]
+> **Le Prophète ﷺ a dit** : « Ô jeune garçon, mentionne le Nom d'Allah, mange de ta main droite, et mange de ce qui est près de toi. » [Al-Bukhārī: 5376, Muslim: 2022]
 
 ---
 
@@ -29,7 +29,6 @@ export const content = `# 📿 أَدْعِيَةُ الطَّعَامِ — Inv
 |-----------|--------|------------|
 | **Sahih al-Bukhārī** | 5376 | ✅ Authentique |
 | **Sahih Muslim** | 2017 | ✅ Authentique |
-| **Sunan Abī Dāwūd** | 3767 | ✅ Authentique |
 
 #### 💎 Mérite de la Basmala
 
@@ -52,42 +51,7 @@ D'après 'Umar ibn Abī Salamah — qu'Allah l'agrée :
 
 ---
 
-## 🤲 ② Invocation 2 : Si On Oublie la Basmala
-
-#### Texte Arabe avec Tashkīl Complet
-
-> **🟢 « بِسْمِ اللَّهِ أَوَّلَهُ وَآخِرَهُ » 🟢**
->
-> **🔢 Répétitions:** 🟢 **Une fois (×1)**
-
-#### Traduction Française
-
-**« Au nom d'Allah, au début et à la fin »**
-
-#### 📚 Source
-
-| Référence | Numéro | Authenticité |
-|-----------|--------|------------|
-| **Sunan Abī Dāwūd** | 3767 | ✅ Authentique |
-| **Sunan at-Tirmidhī** | 1858 | ✅ Authentique |
-
-Authentifié par al-Albānī dans *Ṣaḥīḥ Abī Dāwūd*.
-
-#### 💎 Sagesse
-
-D'après 'Ā'ishah — qu'Allah l'agrée — le Messager d'Allah ﷺ a dit :
-
-> **« Lorsque l'un de vous mange, qu'il mentionne le Nom d'Allah Le Très-Haut. S'il oublie de mentionner le Nom d'Allah Le Très-Haut au début, qu'il dise : "Bismillāhi awwalahu wa ākhirahu" (Au nom d'Allah, au début et à la fin). »**
-
-[Rapporté par Abū Dāwūd et authentifié par al-Albānī]
-
-#### 🌟 Explication
-
-Cette invocation permet de **rattraper** la Basmala oubliée, comme si on avait mentionné le Nom d'Allah depuis le début.
-
----
-
-## 🤲 ③ Invocation 3 : Al-ḥamdu lillāh (Après le Repas)
+## 🤲 ② Invocation 2 : Al-ḥamdu lillāh (Après le Repas)
 
 #### Texte Arabe avec Tashkīl Complet
 
@@ -123,7 +87,7 @@ D'après Anas ibn Mālik — qu'Allah l'agrée — le Messager d'Allah ﷺ a dit
 
 ---
 
-## 🤲 ④ Invocation 4 : Al-ḥamdu lillāhi kathīran
+## 🤲 ③ Invocation 3 : Al-ḥamdu lillāhi kathīran
 
 #### Texte Arabe avec Tashkīl Complet
 
@@ -159,7 +123,7 @@ D'après Abū Umāmah — qu'Allah l'agrée :
 
 ---
 
-## 🤲 ⑤ Invocation 5 : Pour Celui Qui Offre le Repas
+## 🤲 ④ Invocation 4 : Pour Celui Qui Offre le Repas
 
 #### Texte Arabe avec Tashkīl Complet
 
@@ -187,7 +151,7 @@ D'après 'Abdullāh ibn Busr — qu'Allah l'agrée :
 
 ---
 
-## 🤲 ⑥ Invocation 6 : Pour Celui Qui Nous Donne à Manger ou à Boire
+## 🤲 ⑤ Invocation 5 : Pour Celui Qui Nous Donne à Manger ou à Boire
 
 #### Texte Arabe avec Tashkīl Complet
 
@@ -224,7 +188,7 @@ D'après al-Miqdād ibn al-Aswad — qu'Allah l'agrée (récit résumé) : une n
 | **Dire Bismillāh** | « Mentionne le Nom d'Allah » |
 | **Manger de la main droite** | « Et mange de ta main droite » |
 | **Manger de ce qui est devant soi** | « Et mange de ce qui est près de toi » |
-| **Ne pas critiquer la nourriture** | « Le Prophète ﷺ n'a jamais critiqué une nourriture » |
+| **Ne pas critiquer la nourriture** | « Le Prophète ﷺ n'a jamais critiqué une nourriture » (al-Bukhārī 5409) |
 
 ### 📌 Pendant le Repas
 
@@ -305,7 +269,6 @@ D'après Anas ibn Mālik — qu'Allah l'agrée — le Messager d'Allah ﷺ a dit
 
 | Situation | Conseil |
 |-----------|---------|
-| **Basmala oubliée** | Dire aussitôt : « Bismillāhi awwalahu wa ākhirahu » |
 | **Au restaurant** | Dire la Basmala discrètement ou à voix basse |
 | **Repas avec un non-musulman** | Dire la Basmala, même à voix basse |
 | **Nourriture douteuse** | Être prudent : « Laisse ce qui te fait douter pour ce qui ne te fait pas douter » (at-Tirmidhī 2518) |
@@ -338,7 +301,7 @@ D'après Anas ibn Mālik — qu'Allah l'agrée — le Messager d'Allah ﷺ a dit
 
 ### « Dois-je dire Bismillāh pour chaque bouchée ? »
 
-**Réponse** : Non, **une seule fois au début du repas suffit**. Si on l'oublie, on dit : « Bismillāhi awwalahu wa ākhirahu ».
+**Réponse** : Non, **une seule fois au début du repas suffit**.
 
 ---
 
@@ -391,11 +354,10 @@ D'après Anas ibn Mālik — qu'Allah l'agrée — le Messager d'Allah ﷺ a dit
 | # | Invocation | Moment |
 |---|------------|--------|
 | 1️⃣ | **Bismillāh** | Avant le repas |
-| 2️⃣ | **Bismillāhi awwalahu wa ākhirahu** | En cas d'oubli |
-| 3️⃣ | **Al-ḥamdu lillāhi alladhī kafānā wa arwānā** | Après le repas |
-| 4️⃣ | **Al-ḥamdu lillāhi kathīran** | Quand on enlève la table |
-| 5️⃣ | **Allāhumma bārik lahum** | Pour l'hôte |
-| 6️⃣ | **Allāhumma aṭ'im man aṭ'amanī** | Pour qui nous nourrit ou nous abreuve |
+| 2️⃣ | **Al-ḥamdu lillāhi alladhī kafānā wa arwānā** | Après le repas |
+| 3️⃣ | **Al-ḥamdu lillāhi kathīran** | Quand on enlève la table |
+| 4️⃣ | **Allāhumma bārik lahum** | Pour l'hôte |
+| 5️⃣ | **Allāhumma aṭ'im man aṭ'amanī** | Pour qui nous nourrit ou nous abreuve |
 
 ---
 

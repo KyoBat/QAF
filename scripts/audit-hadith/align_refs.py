@@ -69,28 +69,33 @@ def sections(text):
     for i, (st, k) in enumerate(starts):
         yield k, text[st:starts[i + 1][0] if i + 1 < len(starts) else len(text)]
 
-root = sys.argv[1]
-only = sys.argv[2:]
-for les in sorted(os.listdir(root)):
-    if only and not any(les.startswith(o) for o in only): continue
-    by = {}
-    for l in ('fr', 'en', 'ar'):
-        t = strip(open(f"{root}/{les}/{l}.ts", encoding='utf-8').read())
-        by[l] = collections.defaultdict(collections.Counter)
-        for k, body in sections(t):
-            for line in body.split('\n'):
-                by[l][k].update(refs_of_line(line))
-    keys = list(dict.fromkeys(k for l in by for k in by[l]))
-    tot = {l: sum((c for c in by[l].values()), collections.Counter()) for l in by}
-    ninv = {l: sum(k.startswith('inv') for k in by[l]) for l in by}
-    lines = []
-    if len(set(ninv.values())) > 1: lines.append(f"   nombre d'invocations : {ninv}")
-    for k in keys:
-        allk = sorted(set().union(*(by[l][k] for l in by)))
-        for x in allk:
-            has = [l for l in ('fr', 'en', 'ar') if by[l][k][x]]
-            if len(has) < 3:
-                lines.append(f"   [{k}] {x:22} " + ' '.join(l if l in has else '--' for l in ('fr', 'en', 'ar'))
-                             + ('' if len([l for l in by if tot[l][x]]) == 3 else '  (absent de la leçon)'))
-    print(f"== {les} : {'aligné' if not lines else str(len(lines)) + ' écarts'}")
-    for x in lines: print(x)
+def main():
+  root = sys.argv[1]
+  only = sys.argv[2:]
+  for les in sorted(os.listdir(root)):
+      if only and not any(les.startswith(o) for o in only): continue
+      by = {}
+      for l in ('fr', 'en', 'ar'):
+          t = strip(open(f"{root}/{les}/{l}.ts", encoding='utf-8').read())
+          by[l] = collections.defaultdict(collections.Counter)
+          for k, body in sections(t):
+              for line in body.split('\n'):
+                  by[l][k].update(refs_of_line(line))
+      keys = list(dict.fromkeys(k for l in by for k in by[l]))
+      tot = {l: sum((c for c in by[l].values()), collections.Counter()) for l in by}
+      ninv = {l: sum(k.startswith('inv') for k in by[l]) for l in by}
+      lines = []
+      if len(set(ninv.values())) > 1: lines.append(f"   nombre d'invocations : {ninv}")
+      for k in keys:
+          allk = sorted(set().union(*(by[l][k] for l in by)))
+          for x in allk:
+              has = [l for l in ('fr', 'en', 'ar') if by[l][k][x]]
+              if len(has) < 3:
+                  lines.append(f"   [{k}] {x:22} " + ' '.join(l if l in has else '--' for l in ('fr', 'en', 'ar'))
+                               + ('' if len([l for l in by if tot[l][x]]) == 3 else '  (absent de la leçon)'))
+      print(f"== {les} : {'aligné' if not lines else str(len(lines)) + ' écarts'}")
+      for x in lines: print(x)
+
+
+if __name__ == '__main__':
+    main()

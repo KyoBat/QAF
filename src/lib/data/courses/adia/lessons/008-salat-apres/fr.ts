@@ -37,7 +37,7 @@ La première chose que l’on dit après le salut final :
 
 D’après Thawbān — qu’Allah l’agrée :
 
-> **« Quand le Messager d’Allah ﷺ terminait sa prière, il demandait pardon trois fois et disait : “Allāhumma anta-s-salām wa minka-s-salām, tabārakta yā dha-l-jalāli wa-l-ikrām.” »**
+> **« Quand le Messager d’Allah ﷺ terminait sa prière, il demandait pardon trois fois et disait : “Allāhumma anta-s-salām wa minka-s-salām, tabārakta dha-l-jalāli wa-l-ikrām.” »**
 
 [Rapporté par Muslim : 591]
 
@@ -57,7 +57,7 @@ D’après Thawbān — qu’Allah l’agrée :
 
 | Source | Référence | Statut |
 |--------|-----------|--------|
-| **Sahih Muslim** | 591 | ✅ Authentique |
+| **Sahih Muslim** | 591, 592 | ✅ Authentique |
 
 #### 💡 Explication des sens
 

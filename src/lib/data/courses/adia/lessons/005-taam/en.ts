@@ -5,7 +5,7 @@
 
 export const content = `# 📿 أَدْعِيَةُ الطَّعَامِ — Meal Invocations
 
-> **The Prophet ﷺ said**: « When one of you eats, let him mention the name of Allah. If he forgets to mention the name of Allah at the beginning, let him say: "Bismillāhi awwalahu wa ākhirahu" » [Abū Dāwūd: 3767]
+> **The Prophet ﷺ said**: « O young boy, mention the name of Allah, eat with your right hand, and eat from what is nearest to you. » [Al-Bukhārī: 5376, Muslim: 2022]
 
 ---
 
@@ -29,7 +29,6 @@ export const content = `# 📿 أَدْعِيَةُ الطَّعَامِ — Mea
 |-----------|--------|--------------|
 | **Sahih al-Bukhārī** | 5376 | ✅ Authentic |
 | **Sahih Muslim** | 2017 | ✅ Authentic |
-| **Sunan Abī Dāwūd** | 3767 | ✅ Authentic |
 
 #### 💎 Merit of Mentioning Allah's Name
 
@@ -52,42 +51,7 @@ From 'Umar ibn Abī Salamah — may Allah be pleased with him — who said:
 
 ---
 
-## 🤲 ② Invocation 2: If One Forgets the Basmala
-
-> **🟢 بِسْمِ اللَّهِ أَوَّلَهُ وَآخِرَهُ 🟢**
->
-> **📖 Reference:** [Sunan Abī Dāwūd: 3767]
->
-> **🔢 Repetitions:** 🟢 **Once (×1)**
-
-#### English Translation
-
-**« In the name of Allah, at its beginning and at its end. »**
-
-#### 📚 Source
-
-| Reference | Number | Authenticity |
-|-----------|--------|--------------|
-| **Sunan Abī Dāwūd** | 3767 | ✅ Authentic |
-| **Sunan at-Tirmidhī** | 1858 | ✅ Authentic |
-
-Authenticated by al-Albānī in *Ṣaḥīḥ Abī Dāwūd*.
-
-#### 💎 The Wisdom
-
-From 'Ā'ishah — may Allah be pleased with her — the Messenger of Allah ﷺ said:
-
-> **« When one of you eats, let him mention the name of Allah the Most High. If he forgets to mention the name of Allah the Most High at the beginning, let him say: "Bismillāhi awwalahu wa ākhirahu" (In the name of Allah, at its beginning and at its end). »**
-
-[Reported by Abū Dāwūd and authenticated by al-Albānī]
-
-#### 🌟 Explanation
-
-This invocation **makes up** for the forgotten Basmala, as though one had mentioned the name of Allah from the start of the meal.
-
----
-
-## 🤲 ③ Invocation 3: Al-ḥamdu lillāh (After Eating)
+## 🤲 ② Invocation 2: Al-ḥamdu lillāh (After Eating)
 
 > **🟢 الْحَمْدُ لِلَّهِ الَّذِي كَفَانَا وَأَرْوَانَا، غَيْرَ مَكْفِيٍّ وَلَا مَكْفُورٍ 🟢**
 >
@@ -123,7 +87,7 @@ From Anas ibn Mālik — may Allah be pleased with him — the Messenger of Alla
 
 ---
 
-## 🤲 ④ Invocation 4: Al-ḥamdu lillāhi kathīran
+## 🤲 ③ Invocation 3: Al-ḥamdu lillāhi kathīran
 
 > **🟢 الْحَمْدُ لِلَّهِ كَثِيرًا طَيِّبًا مُبَارَكًا فِيهِ، غَيْرَ مَكْفِيٍّ وَلَا مُوَدَّعٍ وَلَا مُسْتَغْنًى عَنْهُ، رَبَّنَا 🟢**
 >
@@ -159,7 +123,7 @@ From Abū Umāmah — may Allah be pleased with him — who said:
 
 ---
 
-## 🤲 ⑤ Invocation 5: For the Host
+## 🤲 ④ Invocation 4: For the Host
 
 > **🟢 اللَّهُمَّ بَارِكْ لَهُمْ فِيمَا رَزَقْتَهُمْ، وَاغْفِرْ لَهُمْ، وَارْحَمْهُمْ 🟢**
 >
@@ -187,7 +151,7 @@ From 'Abdullāh ibn Busr — may Allah be pleased with him:
 
 ---
 
-## 🤲 ⑥ Invocation 6: For Whoever Gives Us Food or Drink
+## 🤲 ⑤ Invocation 5: For Whoever Gives Us Food or Drink
 
 > **🟢 اللَّهُمَّ أَطْعِمْ مَنْ أَطْعَمَنِي، وَأَسْقِ مَنْ أَسْقَانِي 🟢**
 >
@@ -224,7 +188,7 @@ From al-Miqdād ibn al-Aswad — may Allah be pleased with him (summarised): one
 | **Say the Basmala** | « Mention the name of Allah » |
 | **Eat with the right hand** | « And eat with your right hand » |
 | **Eat from what is nearest** | « And eat from what is nearest to you » |
-| **Do not criticize food** | « The Prophet ﷺ never criticized food » |
+| **Do not criticize food** | « The Prophet ﷺ never criticized food » (al-Bukhārī 5409) |
 
 ### 📌 Etiquettes During Eating
 
@@ -305,7 +269,6 @@ From Anas ibn Mālik — may Allah be pleased with him — the Messenger of Alla
 
 | Situation | Advice |
 |-----------|---------|
-| **Forgot the Basmala** | Say immediately: « Bismillāhi awwalahu wa ākhirahu » |
 | **At a restaurant** | Say the Basmala quietly or in a low voice |
 | **Eating with a non-Muslim** | Say the Basmala, even silently |
 | **Doubtful food** | Be cautious: « Leave what makes you doubt for what does not make you doubt » (at-Tirmidhī 2518) |
@@ -338,7 +301,7 @@ From Anas ibn Mālik — may Allah be pleased with him — the Messenger of Alla
 
 ### « Must I say Bismillāh for every bite? »
 
-**Answer**: No, **it suffices at the beginning of the meal**, but if you forget, then say: « Bismillāhi awwalahu wa ākhirahu ».
+**Answer**: No, **it suffices at the beginning of the meal**.
 
 ---
 
@@ -391,11 +354,10 @@ From Anas ibn Mālik — may Allah be pleased with him — the Messenger of Alla
 | # | Invocation | Timing |
 |---|------------|--------|
 | 1️⃣ | **Bismillāh** | Before eating |
-| 2️⃣ | **Bismillāhi awwalahu wa ākhirahu** | If forgotten |
-| 3️⃣ | **Al-ḥamdu lillāhi alladhī kafānā wa arwānā** | After eating |
-| 4️⃣ | **Al-ḥamdu lillāhi kathīran** | After the meal is cleared |
-| 5️⃣ | **Allāhumma bārik lahum** | For the host |
-| 6️⃣ | **Allāhumma aṭ'im man aṭ'amanī** | For whoever gives us food or drink |
+| 2️⃣ | **Al-ḥamdu lillāhi alladhī kafānā wa arwānā** | After eating |
+| 3️⃣ | **Al-ḥamdu lillāhi kathīran** | After the meal is cleared |
+| 4️⃣ | **Allāhumma bārik lahum** | For the host |
+| 5️⃣ | **Allāhumma aṭ'im man aṭ'amanī** | For whoever gives us food or drink |
 
 ---
 
