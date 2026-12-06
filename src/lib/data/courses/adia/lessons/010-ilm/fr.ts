@@ -61,78 +61,99 @@ La science utile qui rapproche d’Allah : le Coran, la Sunna, la science reli
 
 ---
 
-## 🤲 ② « Ô Allah, je Te demande une science utile »
+## 🤲 ② « Ô Allah, je Te demande la guidance et la piété »
 
-> **🟢 « Ô Allah, je Te demande une science utile, une subsistance pure et une œuvre acceptée. » 🟢**
->
-> **🔢 Nombre de fois :** 🟢 Une ou plusieurs fois
-
-#### 📚 Source
-
-| Source            | Référence      | Statut     |
-|-------------------|---------------|------------|
-| **Sunan Ibn Majah** | 925         | ✅ Authentique |
-| **Musnad Ahmad**   | 27324        | ✅ Authentique |
-
-#### 💎 Mérite de cette invocation
-
-D’après Oum Salama (رضي الله عنها), le Prophète ﷺ disait après la prière du Fajr :
-
-> **« Ô Allah, je Te demande une science utile, une subsistance pure et une œuvre acceptée. »**
-
-[Sunan Ibn Majah, authentifié par Al-Albani]
-
-#### 🔍 Explications et bienfaits
-
-| Élément      | Explication |
-|--------------|-------------|
-| **Science utile** | Un savoir qui profite dans la religion et la vie |
-| **Subsistance pure** | Un revenu licite et pur |
-| **Œuvre acceptée** | Une action agréée par Allah |
-| **Trilogie** | Trois besoins essentiels du croyant |
-| **Moment**   | Après la prière du Fajr (moment béni) |
-
-#### ❓ Questions fréquentes
-
-<details>
-<summary><strong>Quel est le meilleur moment pour cette invocation ?</strong></summary>
-
-Le meilleur moment est après la prière du Fajr, mais elle peut être dite à tout moment.
-
-</details>
-
----
-
-## 🤲 ③ « Ô Allah, fais-moi profiter de ce que Tu m’as appris »
-
-> **🟢 « Ô Allah, fais-moi profiter de ce que Tu m’as appris, apprends-moi ce qui me sera utile et augmente-moi en science. » 🟢**
+> **🟢 « Ô Allah, je Te demande la guidance, la piété, la chasteté et la suffisance. » 🟢**
 >
 > **🔢 Nombre de fois :** 🟢 Selon le besoin
 
+#### Texte arabe
+
+**« اللَّهُمَّ إِنِّي أَسْأَلُكَ الْهُدَى، وَالتُّقَى، وَالْعَفَافَ، وَالْغِنَى »**
+
 #### 📚 Source
 
 | Source            | Référence      | Statut     |
 |-------------------|---------------|------------|
-| **Sunan At-Tirmidhi** | 3599      | ✅ Bon      |
-| **Sunan Ibn Majah**   | 251       | ✅ Bon      |
+| **Sahih Muslim**  | 2721          | ✅ Authentique |
 
 #### 💎 Mérite de cette invocation
 
-Le Prophète ﷺ disait :
+D’après ‘Abdullāh ibn Mas‘ūd (رضي الله عنه), le Prophète ﷺ disait :
 
-> **« Ô Allah, fais-moi profiter de ce que Tu m’as appris, apprends-moi ce qui me sera utile, et augmente-moi en science. Louange à Allah en toute circonstance. »**
+> **« Allāhumma innī as’aluka al-hudā, wa at-tuqā, wa al-‘afāfa, wa al-ghinā »**
 
-[At-Tirmidhi, Ibn Majah, authentifié par Al-Albani]
+[Rapporté par Muslim : 2721]
 
 #### 🔍 Explications et bienfaits
 
 | Élément      | Explication |
 |--------------|-------------|
-| **Profiter de la science** | Demander à Allah de tirer profit du savoir acquis |
-| **Apprendre ce qui est utile** | Demander à Allah d’enseigner ce qui est bénéfique |
-| **Augmente-moi en science** | Demander l’accroissement du savoir |
-| **Ordre logique** | Profiter → apprendre → augmenter |
-| **Globalité** | Invocation complète pour l’étudiant |
+| **La guidance (al-hudā)** | Connaître la vérité et la suivre |
+| **La piété (at-tuqā)** | Se préserver de ce qui déplaît à Allah |
+| **La chasteté (al-‘afāf)** | S’abstenir de l’illicite |
+| **La suffisance (al-ghinā)** | Se contenter de ce qu’Allah donne, sans dépendre des gens |
+
+---
+
+## 🤲 ③ « Ô Allah, je cherche refuge auprès de Toi contre une science qui ne profite pas »
+
+> **🟢 « Ô Allah, je cherche refuge auprès de Toi contre une science qui ne profite pas, contre un cœur qui ne s’humilie pas, contre une âme qui ne se rassasie pas, et contre une invocation qui n’est pas exaucée. » 🟢**
+>
+> **🔢 Nombre de fois :** 🟢 Selon le besoin
+
+#### Texte arabe
+
+**« اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ عِلْمٍ لَا يَنْفَعُ، وَمِنْ قَلْبٍ لَا يَخْشَعُ، وَمِنْ نَفْسٍ لَا تَشْبَعُ، وَمِنْ دَعْوَةٍ لَا يُسْتَجَابُ لَهَا »**
+
+#### 📚 Source
+
+| Source            | Référence      | Statut     |
+|-------------------|---------------|------------|
+| **Sahih Muslim**  | 2722          | ✅ Authentique |
+
+#### 💎 Mérite de cette invocation
+
+D’après Zayd ibn Arqam (رضي الله عنه), qui a dit : « Je ne vous dis que ce que disait le Messager d’Allah ﷺ. » Parmi ses invocations :
+
+> **« Allāhumma innī a‘ūdhu bika min ‘ilmin lā yanfa‘, wa min qalbin lā yakhsha‘, wa min nafsin lā tashba‘, wa min da‘watin lā yustajābu lahā »**
+
+[Rapporté par Muslim : 2722]
+
+#### 🔍 Explications et bienfaits
+
+| Élément      | Explication |
+|--------------|-------------|
+| **Une science qui ne profite pas** | Un savoir que l’on ne met pas en pratique, ou qui ne rapproche pas d’Allah |
+| **Un cœur qui ne s’humilie pas** | Un cœur dur, qui ne craint pas Allah |
+| **Une âme qui ne se rassasie pas** | Une âme avide, jamais satisfaite |
+| **Une invocation non exaucée** | Une invocation repoussée par ce qui l’empêche |
+
+---
+
+## 🤲 ④ « Ô Allah, guide-moi parmi ceux que Tu as guidés »
+
+> **🟢 « Ô Allah, guide-moi parmi ceux que Tu as guidés, accorde-moi le salut parmi ceux à qui Tu l’as accordé, prends-moi en charge parmi ceux que Tu as pris en charge, bénis-moi dans ce que Tu m’as donné, et préserve-moi du mal de ce que Tu as décrété. C’est Toi qui décrètes, et rien n’est décrété contre Toi. Celui que Tu prends pour allié n’est pas humilié, et celui que Tu prends pour ennemi n’est pas honoré. Béni sois-Tu, notre Seigneur, et exalté. » 🟢**
+>
+> **🔢 Nombre de fois :** 🟢 Dans le qunūt du witr
+
+#### Texte arabe
+
+**« اللَّهُمَّ اهْدِنِي فِيمَنْ هَدَيْتَ، وَعَافِنِي فِيمَنْ عَافَيْتَ، وَتَوَلَّنِي فِيمَنْ تَوَلَّيْتَ، وَبَارِكْ لِي فِيمَا أَعْطَيْتَ، وَقِنِي شَرَّ مَا قَضَيْتَ، إِنَّكَ تَقْضِي وَلَا يُقْضَى عَلَيْكَ، وَإِنَّهُ لَا يَذِلُّ مَنْ وَالَيْتَ، وَلَا يَعِزُّ مَنْ عَادَيْتَ، تَبَارَكْتَ رَبَّنَا وَتَعَالَيْتَ »**
+
+#### 📚 Source
+
+| Source              | Référence      | Statut     |
+|---------------------|---------------|------------|
+| **Sunan Abī Dāwūd** | 1425          | ✅ Authentique |
+| **Sunan At-Tirmidhi** | 464         | ✅ Authentique |
+| **Sunan An-Nasā’ī** | 1745          | ✅ Authentique |
+
+#### 💎 Mérite de cette invocation
+
+D’après al-Ḥasan ibn ‘Alī (رضي الله عنهما) : « Le Messager d’Allah ﷺ m’a appris des paroles que je dis dans le qunūt du witr. »
+
+[Rapporté par Abū Dāwūd, at-Tirmidhī et an-Nasā’ī, authentifié par Al-Albani]
 
 ---
 

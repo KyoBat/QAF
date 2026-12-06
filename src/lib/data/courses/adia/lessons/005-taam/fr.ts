@@ -21,7 +21,7 @@ export const content = `# 📿 أَدْعِيَةُ الطَّعَامِ — Inv
 
 #### Traduction Française
 
-**« Au nom d'Allah »** ou **« Au nom d'Allah, le Tout-Miséricordieux, le Très-Miséricordieux »**
+**« Au nom d'Allah »**
 
 #### 📚 Source
 
@@ -174,31 +174,29 @@ D'après 'Abdullāh ibn Busr — qu'Allah l'agrée :
 
 ---
 
-## 🤲 ⑥ Invocation 6 : Pour la Boisson (Lait)
+## 🤲 ⑥ Invocation 6 : Pour Celui Qui Nous Donne à Manger ou à Boire
 
 #### Texte Arabe avec Tashkīl Complet
 
-> **🟢 « اللَّهُمَّ بَارِكْ لَنَا فِيهِ وَزِدْنَا مِنْهُ » 🟢**
+> **🟢 « اللَّهُمَّ أَطْعِمْ مَنْ أَطْعَمَنِي، وَأَسْقِ مَنْ أَسْقَانِي » 🟢**
 >
 > **🔢 Répétitions:** 🟢 **Une fois (×1)**
 
 #### Traduction Française
 
-**« Ô Allah, bénis-le nous et augmente-le nous. »**
+**« Ô Allah, nourris celui qui m'a nourri, et donne à boire à celui qui m'a donné à boire. »**
 
 #### 📚 Source
 
 | Référence | Numéro | Authenticité |
 |-----------|--------|------------|
-| **Sunan Abī Dāwūd** | 3730 | ✅ Bon |
-| **Sunan at-Tirmidhī** | 3455 | ✅ Bon |
-| **Sunan Ibn Mājah** | 3322 | ✅ Bon |
+| **Sahih Muslim** | 2055 | ✅ Authentique |
 
-D'après Ibn 'Abbās — qu'Allah les agrée :
+D'après al-Miqdād ibn al-Aswad — qu'Allah l'agrée (récit résumé) : une nuit, il avait bu la part de lait réservée au Prophète ﷺ et craignait que celui-ci n'invoque contre lui. Le Prophète ﷺ trouva son récipient vide, leva la tête vers le ciel et dit :
 
-> Le Prophète ﷺ a dit : **« Celui qui mange de la nourriture qu'il dise : "Allāhumma bārik lanā fīhi wa aṭ'imnā khayran minhu" (Ô Allah, bénis-la nous et nourris-nous de meilleur qu'elle). Et celui qui boit du lait qu'il dise : "Allāhumma bārik lanā fīhi wa zidnā minhu" (Ô Allah, bénis-le nous et augmente-le nous), car rien ne remplace la nourriture et la boisson si ce n'est le lait. »**
+> **« Allāhumma aṭ'im man aṭ'amanī, wa asqi man asqānī »**
 
-[Rapporté par Abū Dāwūd et authentifié par al-Albānī]
+[Rapporté par Muslim: 2055]
 
 ---
 
@@ -234,11 +232,10 @@ D'après Ibn 'Umar — qu'Allah les agrée :
 
 | Bienfait | Preuve |
 |----------|--------|
-| 🛡️ **Protection du démon** | « Le démon ne mange pas avec celui qui mentionne Allah » |
-| 📈 **Augmentation de la barakah** | « Ô Allah, bénis-le nous et augmente-le nous » |
+| 🛡️ **Protection contre le diable** | « Le diable s'autorise la nourriture sur laquelle le nom d'Allah n'est pas mentionné » [Muslim: 2017] |
 | 🙏 **Transformation en adoration** | Manger devient une adoration avec l'intention |
-| 💖 **Gratitude** | « Celui qui remercie, J'augmenterai pour lui » |
-| ⚖️ **Balance des bonnes actions** | Chaque Basmala et Ḥamd est une récompense |
+| 💖 **Gratitude** | « Si vous êtes reconnaissants, très certainement J'augmenterai [Mes bienfaits] pour vous » [Ibrāhīm: 7] |
+| 🤍 **Agrément d'Allah** | « Allah agrée le serviteur qui mange un repas et L'en loue » [Muslim: 2734] |
 
 ---
 
@@ -312,7 +309,7 @@ D'après Ibn 'Umar — qu'Allah les agrée :
 
 ### « Que dire si je bois de l'eau ? »
 
-**Réponse** : Dire « Bismillāh » avant et « Al-ḥamdu lillāh » après. Pour le lait spécifiquement : « Allāhumma bārik lanā fīhi wa zidnā minhu ».
+**Réponse** : Dire « Bismillāh » avant et « Al-ḥamdu lillāh » après : Allah agrée le serviteur qui boit une boisson et L'en loue [Muslim: 2734].
 
 ---
 
@@ -345,7 +342,7 @@ D'après Ibn 'Umar — qu'Allah les agrée :
 | 3️⃣ | **Al-ḥamdu lillāhi alladhī kafānā wa arwānā** | Après le repas | Gratitude |
 | 4️⃣ | **Al-ḥamdu lillāhi kathīran** | Après le repas | Louange abondante |
 | 5️⃣ | **Allāhumma bārik lahum...** | Pour l'hôte | Invocation pour celui qui offre |
-| 6️⃣ | **Allāhumma bārik lanā fīhi** | Pour le lait | Barakah et augmentation |
+| 6️⃣ | **Allāhumma aṭ'im man aṭ'amanī** | Pour qui nous nourrit ou abreuve | Invocation prophétique pour le bienfaiteur |
 | 7️⃣ | **Dhahaba aẓ-ẓama'** | En rompant le jeûne | Récompense établie |
 
 **⏱️ Durée totale** : Moins d'une minute par repas

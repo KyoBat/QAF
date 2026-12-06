@@ -18,9 +18,9 @@ export const lesson010 = {
     en: 'Supplications for Guidance and Knowledge',
   },
   description: {
-    ar: 'تعلّم أدعية طلب العلم والهداية: رب زدني علماً، اللهم إني أسألك علماً نافعاً، ودعاء قنوت الوتر',
-    fr: 'Apprenez les invocations pour la science et la guidance : Rabbi zidnī ʿilmā, demande de science bénéfique et invocation du qunūt',
-    en: 'Learn supplications for knowledge and guidance: Rabbi zidnī ʿilmā, beneficial knowledge request and qunūt supplication',
+    ar: 'تعلّم أدعية طلب العلم والهداية: رب زدني علماً، اللهم إني أسألك الهدى والتقى، ودعاء قنوت الوتر',
+    fr: 'Apprenez les invocations pour la science et la guidance : Rabbi zidnī ʿilmā, demande de guidance et de piété, refuge contre la science inutile et invocation du qunūt',
+    en: 'Learn supplications for knowledge and guidance: Rabbi zidnī ʿilmā, asking for guidance and piety, refuge from useless knowledge and the qunūt supplication',
   },
   duration: '15 دقيقة',
   content: {

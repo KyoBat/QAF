@@ -19,11 +19,9 @@ export const content = `# 📿 أَدْعِيَةُ الطَّعَامِ — Mea
 >
 > **🔢 Repetitions:** 🟢 **Once (×1)**
 
-And if one adds: **« بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ »** (Bismillāhi ar-Raḥmāni ar-Raḥīm), it is good.
-
 #### English Translation
 
-**« In the name of Allah »** or **« In the name of Allah, the Most Merciful, the Most Compassionate »**
+**« In the name of Allah »**
 
 #### 📚 Source
 
@@ -192,11 +190,11 @@ From 'Abdullāh ibn Busr — may Allah be pleased with him:
 
 ---
 
-## 🤲 ⑥ Invocation 6: For the Fasting Person When Present at a Meal Without Breaking Fast
+## 🤲 ⑥ Invocation 6: For the Host After Eating at Their Home
 
-> **🔵 السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ 🔵**
+> **🔵 أَفْطَرَ عِندَكُمُ الصَّائِمُونَ، وَأَكَلَ طَعَامَكُمُ الأَبْرَارُ، وَصَلَّتْ عَلَيْكُمُ الْمَلَائِكَةُ 🔵**
 >
-> **📖 Reference:** [Ṣaḥīḥ Muslim: 2043]
+> **📖 Reference:** [Sunan Abī Dāwūd: 3854]
 >
 > **🔢 Repetitions:** 🔵 **Once (×1)**
 
@@ -218,13 +216,45 @@ From 'Abdullāh ibn Busr — may Allah be pleased with him:
 
 Authenticated by al-Albānī in *Ṣaḥīḥ Abī Dāwūd*.
 
-#### 💎 The Fasting Person's Supplication for the Host
+#### 💎 The Prophet's ﷺ Supplication for His Host
 
 From Anas ibn Mālik — may Allah be pleased with him:
 
 > The Prophet ﷺ came to Sa'd ibn 'Ubādah who brought bread and olive oil. He ate, then the Prophet ﷺ said: **« Afṭara 'indakumu aṣ-ṣā'imūn, wa akala ṭa'āmakumu al-abrār, wa ṣallat 'alaykumu al-malā'ikah »**
 
 [Reported by Abū Dāwūd and authenticated by al-Albānī]
+
+---
+
+## 🤲 ⑦ Invocation 7: For Whoever Gives Us Food or Drink
+
+> **🟢 اللَّهُمَّ أَطْعِمْ مَنْ أَطْعَمَنِي، وَأَسْقِ مَنْ أَسْقَانِي 🟢**
+>
+> **📖 Reference:** [Ṣaḥīḥ Muslim: 2055]
+>
+> **🔢 Repetitions:** 🟢 **Once (×1)**
+
+#### Arabic Text with Complete Tashkīl
+
+**« اللَّهُمَّ أَطْعِمْ مَنْ أَطْعَمَنِي، وَأَسْقِ مَنْ أَسْقَانِي »**
+
+#### English Translation
+
+**« O Allah, feed the one who fed me, and give drink to the one who gave me drink. »**
+
+#### 📚 Source
+
+| Reference | Number | Authenticity |
+|-----------|--------|--------------|
+| **Sahih Muslim** | 2055 | ✅ Authentic |
+
+#### 💎 The Prophet's ﷺ Supplication for His Benefactor
+
+From al-Miqdād ibn al-Aswad — may Allah be pleased with him (summarised): one night he had drunk the share of milk kept for the Prophet ﷺ, and feared that he would supplicate against him. The Prophet ﷺ found his vessel empty, raised his head towards the sky and said:
+
+> **« Allāhumma aṭ'im man aṭ'amanī, wa asqi man asqānī »**
+
+[Reported by Muslim: 2055]
 
 ---
 
@@ -409,8 +439,8 @@ From Anas ibn Mālik — may Allah be pleased with him — the Messenger of Alla
 | 3️⃣ | **Al-ḥamdu lillāhi alladhī kafānā wa arwānā** | After eating |
 | 4️⃣ | **Al-ḥamdu lillāhi kathīran** | After the meal is cleared |
 | 5️⃣ | **Allāhumma bārik lahum** | For the host |
-| 6️⃣ | **Afṭara 'indakumu aṣ-ṣā'imūn** | Fasting person at host's |
-| 7️⃣ | **Allāhumma bārik lanā fīhi wa zidnā minhu** | When drinking milk |
+| 6️⃣ | **Afṭara 'indakumu aṣ-ṣā'imūn** | For the host, after eating at their home |
+| 7️⃣ | **Allāhumma aṭ'im man aṭ'amanī** | For whoever gives us food or drink |
 
 ---
 
