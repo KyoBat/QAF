@@ -152,14 +152,6 @@ Le Prophète ﷺ a dit :
 
 ## 🎓 Importance des Invocations du Réveil
 
-### 📌 Paroles des Savants
-
-| Savant | Citation |
-|--------|----------|
-| **Ibn al-Qayyim** رحمه الله | *« Le réveil est une résurrection après la mort du sommeil. Celui qui se réveille en évoquant Allah commence sa journée avec Allah. »* |
-| **Ibn Bāz** رحمه الله | *« Celui qui se réveille avec le dhikr d'Allah passe sa journée sous Sa protection. »* |
-| **Ibn 'Uthaymīn** رحمه الله | *« Le réveil avec les invocations prophétiques purifie le cœur et prépare le musulman pour une journée bénie. »* |
-
 ### 📌 Sagesses des Invocations du Réveil
 
 | Sagesse | Explication |

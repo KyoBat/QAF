@@ -319,14 +319,11 @@ And the Prophet ﷺ also said:
 
 ## 🎓 Importance of Morning Invocations
 
-### 📌 Scholars' Statements
+### 📌 A Scholar's Statement
 
-| Scholar | Statement |
-|---------|-----------|
-| **Ibn al-Qayyim** رحمه الله | *« Dhikr (remembrance) is to the heart what water is to the fish. What would be the state of the fish outside water? »* |
-| **Ibn Bāz** رحمه الله | *« Morning and evening invocations are among the greatest means of Allah's protection for the servant. »* |
-| **Ibn 'Uthaymīn** رحمه الله | *« Whoever preserves the morning and evening invocations is in a fortified fortress. »* |
-| **An-Nawawī** رحمه الله | *« Invocations are a cause for obtaining blessings and warding off evil. »* |
+In *al-Wābil aṣ-Ṣayyib*, Ibn al-Qayyim reports that he heard his teacher **Ibn Taymiyyah** رحمه الله say:
+
+> *« Dhikr is to the heart what water is to the fish. What would become of the fish if it left the water? »*
 
 ### 📌 Benefits of Preserving Morning Invocations
 

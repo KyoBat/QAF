@@ -319,14 +319,11 @@ Et le Prophète ﷺ a également dit :
 
 ## 🎓 Importance des Invocations du Matin
 
-### 📌 Paroles des Savants
+### 📌 Parole de Savant
 
-| Savant | Citation |
-|--------|----------|
-| **Ibn al-Qayyim** رحمه الله | *« L'évocation (dhikr) est pour le cœur ce que l'eau est pour le poisson. Quel serait l'état du poisson hors de l'eau ? »* |
-| **Ibn Bāz** رحمه الله | *« Les invocations du matin et du soir font partie des plus grandes causes de la protection d'Allah pour le serviteur. »* |
-| **Ibn 'Uthaymīn** رحمه الله | *« Celui qui préserve les invocations du matin et du soir est dans une forteresse protégée. »* |
-| **An-Nawawī** رحمه الله | *« Les invocations sont une cause d'obtention de la bénédiction et d'éloignement du mal. »* |
+Ibn al-Qayyim rapporte dans *al-Wābil aṣ-Ṣayyib* avoir entendu son maître **Ibn Taymiyya** رحمه الله dire :
+
+> *« Le dhikr est pour le cœur ce que l'eau est pour le poisson. Quel serait l'état du poisson s'il quittait l'eau ? »*
 
 ### 📌 Bienfaits de la Préservation des Invocations du Matin
 

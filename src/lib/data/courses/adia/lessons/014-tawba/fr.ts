@@ -107,10 +107,6 @@ Le repentir est le début du cheminement spirituel. Ces invocations apportent le
 
 ---
 
-## 📌 Paroles des Savants
-- Ibn al-Qayyim : « Le repentir sincère est le début du cheminement spirituel. »
-- Ibn Kathir : « Cette invocation coranique est la meilleure formule pour demander pardon. »
-
 ## 📌 Contexte et Moments d’Usage
 - Après un péché ou une négligence
 - Après la prière

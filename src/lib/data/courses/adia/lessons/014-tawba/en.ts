@@ -107,10 +107,6 @@ Repentance is the beginning of the spiritual journey. These invocations bring fo
 
 ---
 
-## 📌 Scholars' Statements
-- Ibn al-Qayyim: "Sincere repentance is the beginning of the spiritual journey."
-- Ibn Kathir: "This Qur’anic supplication is the best formula for seeking forgiveness."
-
 ## 📌 Context and Times to Use
 - After a sin or negligence
 - After prayer

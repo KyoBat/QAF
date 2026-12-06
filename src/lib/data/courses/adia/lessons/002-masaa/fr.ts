@@ -304,14 +304,6 @@ Cette invocation magnifique englobe :
 
 ## 🎓 Importance des Invocations du Soir
 
-### 📌 Paroles des Savants
-
-| Savant | Citation |
-|--------|----------|
-| **Ibn al-Qayyim** رحمه الله | *« Les invocations du soir sont une forteresse pour le musulman contre les démons de la nuit. »* |
-| **Ibn Bāz** رحمه الله | *« Celui qui préserve les invocations du soir dort en sécurité et en sérénité. »* |
-| **Ibn 'Uthaymīn** رحمه الله | *« La nuit est plus dangereuse que le jour, sa forteresse est donc dans les invocations. »* |
-
 ### 📌 Différence entre Invocations du Matin et du Soir
 
 | Élément | Invocations du Matin | Invocations du Soir |

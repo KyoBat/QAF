@@ -230,14 +230,6 @@ D'après Ibn 'Umar — qu'Allah les agrée :
 
 ## 🎓 Importance des Invocations des Repas
 
-### 📌 Paroles des Savants
-
-| Savant | Citation |
-|--------|----------|
-| **Ibn al-Qayyim** رحمه الله | *« La Basmala avant le repas est une protection contre le démon qui mange avec celui qui ne mentionne pas Allah. »* |
-| **Ibn Bāz** رحمه الله | *« La gratitude après le repas augmente les bienfaits et éloigne leur disparition. »* |
-| **Ibn 'Uthaymīn** رحمه الله | *« Celui qui mentionne Allah avant et après le repas transforme son repas en adoration. »* |
-
 ### 📌 Bienfaits des Invocations des Repas
 
 | Bienfait | Preuve |

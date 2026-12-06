@@ -282,14 +282,6 @@ The Prophet ﷺ said:
 
 ## 🎓 Importance of Sleep Invocations
 
-### 📌 Scholars' Statements
-
-| Scholar | Statement |
-|---------|-----------|
-| **Ibn al-Qayyim** رحمه الله | *« Sleep is a minor death. Whoever remembers Allah before sleeping will be resurrected upon remembrance of Him. »* |
-| **Ibn Bāz** رحمه الله | *« Sleep invocations are a fortress for the sleeper against the evil of devils and nightmares. »* |
-| **Ibn 'Uthaymīn** رحمه الله | *« Whoever sleeps while remembering Allah will wake up remembering Him. »* |
-
 ### 📌 Benefits of Sleep Invocations
 
 | Benefit | Evidence |

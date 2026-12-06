@@ -276,14 +276,6 @@ Le Prophète ﷺ a dit :
 
 ## 🎓 Importance des Invocations du Sommeil
 
-### 📌 Paroles des Savants
-
-| Savant | Citation |
-|--------|----------|
-| **Ibn al-Qayyim** رحمه الله | *« Le sommeil est une petite mort. Celui qui évoque Allah avant de dormir sera ressuscité en Son évocation. »* |
-| **Ibn Bāz** رحمه الله | *« Les invocations du sommeil sont une forteresse pour le dormeur contre les maux des démons et les cauchemars. »* |
-| **Ibn 'Uthaymīn** رحمه الله | *« Celui qui dort en évoquant Allah se réveille en L'évoquant. »* |
-
 ### 📌 Bienfaits des Invocations du Sommeil
 
 | Bienfait | Preuve |

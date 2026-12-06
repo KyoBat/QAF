@@ -260,14 +260,6 @@ This invocation encompasses all types of well-being in this life and the Hereaft
 
 ## 🎓 Importance of Evening Invocations
 
-### 📌 Scholars' Statements
-
-| Scholar | Statement |
-|---------|-----------|
-| **Ibn al-Qayyim** رحمه الله | *« Evening invocations are a fortress for the Muslim from the devils of the night. »* |
-| **Ibn Bāz** رحمه الله | *« Whoever preserves the evening invocations sleeps in security and tranquility. »* |
-| **Ibn 'Uthaymīn** رحمه الله | *« The night is more dangerous than the day, so its fortress is in the invocations. »* |
-
 ### 📌 Difference Between Morning and Evening Invocations
 
 | Element | Morning Invocations | Evening Invocations |
