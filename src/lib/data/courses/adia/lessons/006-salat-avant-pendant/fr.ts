@@ -240,20 +240,7 @@ Entre les deux prosternations, on dit :
 | Source | Référence | Statut |
 |--------|-----------|--------|
 | **Abu Dawud** | 874 | ✅ Authentique |
-| **Ibn Majah** | 898 | ✅ Authentique |
-
----
-
-### 📖 Formule complète
-
-> **🟢 « Allahumma ighfir li, warhamni, wahdini, wajburni, wa‘afini, warzuqni, warfa‘ni » 🟢**
->
-> **🔢 Répétitions:** 🟢 **Une fois (×1)**
-
-| Source | Référence | Statut |
-|--------|-----------|--------|
-| **Abu Dawud** | 850 | ✅ Bon |
-| **Tirmidhi** | 284 | ✅ Bon |
+| **Ibn Majah** | 897 | ✅ Authentique |
 
 ---
 
@@ -326,7 +313,7 @@ Entre les deux prosternations, on dit :
 
 **Q4 : Combien de fois dire « Rabbi ighfir li » entre les deux prosternations ?**
 
-**R :** Deux fois au minimum. On peut ajouter la formule complète mentionnée plus haut.
+**R :** Ḥudhayfa rapporte que le Prophète ﷺ disait : « Rabbi ighfir lī, Rabbi ighfir lī » (Abū Dāwūd 874, an-Nasā’ī 1145).
 
 ---
 

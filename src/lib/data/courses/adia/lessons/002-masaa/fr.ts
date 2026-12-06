@@ -99,7 +99,6 @@ D'après 'Ā'ishah — qu'Allah l'agrée :
 | Référence | Numéro | Authenticité |
 |-----------|--------|------------|
 | **Sahih Muslim** | 2723 | ✅ Authentique |
-| **Sunan Abī Dāwūd** | 5084 | ✅ Authentique |
 
 #### 💎 Différence entre Matin et Soir
 
@@ -194,7 +193,6 @@ D'après 'Uthmān ibn 'Affān — qu'Allah l'agrée — le Prophète ﷺ a dit :
 |-----------|--------|--------------|
 | **Sahih al-Bukhārī** | 6306 | ✅ Authentique |
 | **Sunan at-Tirmidhī** | 3393 | ✅ Authentique |
-| **Sunan an-Nasā'ī** | 10840 | ✅ Authentique |
 
 #### 💎 Le Maître de l'Istighfār
 

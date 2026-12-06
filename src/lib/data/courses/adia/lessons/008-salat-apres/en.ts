@@ -160,26 +160,7 @@ From Zayd ibn Thābit: a man of the Anṣār saw in a dream that he was advised 
 
 ---
 
-## 🤲 ⑥ Ayat al-Kursi
-
-> **🟢 "Allahu la ilaha illa huwa-l-hayyul-qayyum..." 🟢**
->
-> **📖 Reference:** [Al-Baqara: 255]
->
-> **🔢 Repetitions:** 🟢 **Once (×1)** — after every obligatory prayer
-
-| Source | Reference | Status |
-|--------|-----------|--------|
-| **Qur'an** | Al-Baqara: 255 | ✅ Qur'an |
-| **Nasa’i** | 9928 | ✅ Authentic |
-
-#### 💎 Merit
-
-> "Whoever recites Ayat al-Kursi after every obligatory prayer, nothing prevents him from entering Paradise except death." [Nasa’i, authenticated by Al-Albani]
-
----
-
-## 🤲 ⑦ The three protective surahs (al-Mu‘awwidhat)
+## 🤲 ⑥ The three protective surahs (al-Mu‘awwidhat)
 
 > **🔵 "Qul huwa Allahu ahad..." 🔵**
 >
@@ -213,7 +194,7 @@ From Zayd ibn Thābit: a man of the Anṣār saw in a dream that he was advised 
 
 ---
 
-## 🤲 ⑧ Comprehensive supplication
+## 🤲 ⑦ Comprehensive supplication
 
 > **🟢 "Allahumma a‘inni ‘ala dhikrika wa shukrika wa husni ‘ibadatik" 🟢**
 >
@@ -258,7 +239,6 @@ From Zayd ibn Thābit: a man of the Anṣār saw in a dream that he was advised 
    - [ ] "La ilaha illa Allah..." (×1) — to complete the hundred
 
 3. **Qur'an:**
-   - [ ] Ayat al-Kursi (×1)
    - [ ] Protective surahs (×1) or (×3 after Maghrib and Fajr)
 
 4. **Supplication:**
@@ -272,12 +252,11 @@ From Zayd ibn Thābit: a man of the Anṣār saw in a dream that he was advised 
 |-------------|---------------|
 | Seeking forgiveness + Allahumma anta-s-salam | 30 sec |
 | Tasbih, Tahmid, Takbir (99+1) | 2-3 min |
-| Ayat al-Kursi | 30-45 sec |
 | Protective surahs | 30-45 sec |
 | Comprehensive supplication | 10 sec |
-| **Total** | **4-5 min only** |
+| **Total** | **3-4 min only** |
 
-**5 minutes** = **forgiveness of sins** + **entry to Paradise** + **protection from all evil**!
+**A few minutes** = **forgiveness of sins, even as much as the foam of the sea** (Muslim 597)!
 
 ---
 
@@ -288,13 +267,12 @@ From Zayd ibn Thābit: a man of the Anṣār saw in a dream that he was advised 
 - Rushing → lack of reflection
 - Being distracted by people → lack of focus
 - Incorrect counting → insufficient number
-- Neglecting Ayat al-Kursi → missing entry to Paradise!
 
 ### ✅ Good practices
 - ✅ Remain in your place until you finish the remembrances
 - ✅ Use your fingers or a counter to keep track
 - ✅ Reflect on the meanings of the remembrances
-- ✅ Be consistent with Ayat al-Kursi and the protective surahs
+- ✅ Be consistent with the protective surahs
 - ✅ Focus and avoid distractions
 
 ---
@@ -357,7 +335,6 @@ From Zayd ibn Thābit: a man of the Anṣār saw in a dream that he was advised 
 - [ ] Apply them after every prayer
 
 #### Week 3: Add Qur'an
-- [ ] Learn Ayat al-Kursi (if not memorized)
 - [ ] Review the protective surahs
 - [ ] Apply them after every prayer
 
@@ -380,7 +357,6 @@ From Zayd ibn Thābit: a man of the Anṣār saw in a dream that he was advised 
 | Al-hamdu lillah | ×33 | Forgiveness of sins | Muslim: 597 |
 | Allahu Akbar | ×33 | Forgiveness of sins | Muslim: 597 |
 | La ilaha illa Allah (completing 100) | ×1 | Forgiveness of sins | Muslim: 597 |
-| Ayat al-Kursi | ×1 | Entry to Paradise | Nasa’i: 9928 |
 | Protective surahs | ×1 or ×3 | Protection from evil | Abu Dawud: 1523 |
 | Allahumma a‘inni ‘ala dhikrika... | ×1 | Help in worship | Abu Dawud: 1522 |
 

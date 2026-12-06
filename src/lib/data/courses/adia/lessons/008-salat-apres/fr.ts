@@ -160,26 +160,7 @@ D’après Zayd ibn Thābit : un homme des Anṣār vit en rêve qu’on lui con
 
 ---
 
-## 🤲 ⑥ Ayat al-Kursi
-
-> **🟢 « Allahu la ilaha illa huwa-l-hayyul-qayyum... » 🟢**
->
-> **📖 Référence :** [Al-Baqara : 255]
->
-> **🔢 Répétitions:** 🟢 **Une fois (×1)** — après chaque prière obligatoire
-
-| Source | Référence | Statut |
-|--------|-----------|--------|
-| **Coran** | Al-Baqara : 255 | ✅ Coran |
-| **Nasa’i** | 9928 | ✅ Authentique |
-
-#### 💎 Mérite
-
-> « Celui qui récite Ayat al-Kursi après chaque prière obligatoire, rien ne l’empêche d’entrer au Paradis si ce n’est la mort. » [Nasa’i, authentifié par Al-Albani]
-
----
-
-## 🤲 ⑦ Les trois sourates protectrices (al-Mu‘awwidhat)
+## 🤲 ⑥ Les trois sourates protectrices (al-Mu‘awwidhat)
 
 > **🔵 « Qul huwa Allahu ahad... » 🔵**
 >
@@ -213,7 +194,7 @@ D’après Zayd ibn Thābit : un homme des Anṣār vit en rêve qu’on lui con
 
 ---
 
-## 🤲 ⑧ Invocation globale
+## 🤲 ⑦ Invocation globale
 
 > **🟢 « Allahumma a‘inni ‘ala dhikrika wa shukrika wa husni ‘ibadatik » 🟢**
 >
@@ -258,7 +239,6 @@ L'imam **an-Nawawī** رحمه الله écrit dans *al-Adhkār* (chapitre des �
    - [ ] « La ilaha illa Allah... » (×1) — pour compléter la centaine
 
 3. **Coran :**
-   - [ ] Ayat al-Kursi (×1)
    - [ ] Sourates protectrices (×1) ou (×3 après Maghrib et Fajr)
 
 4. **Invocation :**
@@ -272,12 +252,11 @@ L'imam **an-Nawawī** رحمه الله écrit dans *al-Adhkār* (chapitre des �
 |-----------|--------------|
 | Demande de pardon + Allahumma anta-s-salam | 30 sec |
 | Tasbih, Tahmid, Takbir (99+1) | 2-3 min |
-| Ayat al-Kursi | 30-45 sec |
 | Sourates protectrices | 30-45 sec |
 | Invocation globale | 10 sec |
-| **Total** | **4-5 min seulement** |
+| **Total** | **3-4 min seulement** |
 
-**5 minutes** = **pardon des péchés** + **entrée au Paradis** + **protection contre tout mal** !
+**Quelques minutes** = **le pardon des péchés, même nombreux comme l’écume de la mer** (Muslim 597) !
 
 ---
 
@@ -288,13 +267,12 @@ L'imam **an-Nawawī** رحمه الله écrit dans *al-Adhkār* (chapitre des �
 - Se précipiter → manque de recueillement
 - Être distrait par les gens → manque de concentration
 - Mal compter → nombre insuffisant
-- Oublier Ayat al-Kursi → rater l’entrée au Paradis !
 
 ### ✅ Bonnes pratiques
 - ✅ Rester à sa place jusqu’à la fin des évocations
 - ✅ Utiliser ses doigts ou un chapelet pour compter
 - ✅ Méditer sur le sens des évocations
-- ✅ Être assidu à Ayat al-Kursi et aux sourates protectrices
+- ✅ Être assidu aux sourates protectrices
 - ✅ Se concentrer et éviter les distractions
 
 ---
@@ -357,7 +335,6 @@ L'imam **an-Nawawī** رحمه الله écrit dans *al-Adhkār* (chapitre des �
 - [ ] Applique-les après chaque prière
 
 #### Semaine 3 : Ajoute le Coran
-- [ ] Apprends Ayat al-Kursi (si tu ne la connais pas)
 - [ ] Révise les sourates protectrices
 - [ ] Applique-les après chaque prière
 
@@ -380,7 +357,6 @@ L'imam **an-Nawawī** رحمه الله écrit dans *al-Adhkār* (chapitre des �
 | Al-hamdu lillah | ×33 | Pardon des péchés | Muslim : 597 |
 | Allahu Akbar | ×33 | Pardon des péchés | Muslim : 597 |
 | La ilaha illa Allah (compléter 100) | ×1 | Pardon des péchés | Muslim : 597 |
-| Ayat al-Kursi | ×1 | Entrée au Paradis | Nasa’i : 9928 |
 | Sourates protectrices | ×1 ou ×3 | Protection contre le mal | Abu Dawud : 1523 |
 | Allahumma a‘inni ‘ala dhikrika... | ×1 | Aide à l’adoration | Abu Dawud : 1522 |
 

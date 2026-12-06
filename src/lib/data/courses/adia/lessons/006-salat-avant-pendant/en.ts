@@ -240,20 +240,7 @@ Between the two prostrations, say:
 | Source | Reference | Status |
 |--------|-----------|--------|
 | **Abu Dawud** | 874 | ✅ Authentic |
-| **Ibn Majah** | 898 | ✅ Authentic |
-
----
-
-### 📖 Complete formula
-
-> **🟢 "Allahumma ighfir li, warhamni, wahdini, wajburni, wa‘afini, warzuqni, warfa‘ni" 🟢**
->
-> **🔢 Repetitions:** 🟢 **Once (×1)**
-
-| Source | Reference | Status |
-|--------|-----------|--------|
-| **Abu Dawud** | 850 | ✅ Good |
-| **Tirmidhi** | 284 | ✅ Good |
+| **Ibn Majah** | 897 | ✅ Authentic |
 
 ---
 
@@ -326,7 +313,7 @@ Between the two prostrations, say:
 
 **Q4: How many times to say "Rabbi ighfir li" between the two prostrations?**
 
-**A:** Twice at minimum. You may add the complete formula mentioned above.
+**A:** Ḥudhayfah reports that the Prophet ﷺ would say: "Rabbi ighfir lī, Rabbi ighfir lī" (Abū Dāwūd 874, an-Nasā’ī 1145).
 
 ---
 

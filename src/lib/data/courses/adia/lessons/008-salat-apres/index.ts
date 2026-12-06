@@ -17,9 +17,9 @@ export const lesson008 = {
     en: 'Supplications After Salat',
   },
   description: {
-    ar: 'تعلّم الأذكار المشروعة بعد السلام من الصلاة: الاستغفار، التسبيح، آية الكرسي والمعوذات',
-    fr: 'Apprenez les invocations après la prière : istighfar, tasbih, Ayat al-Kursi et les Mu\'awwidhat',
-    en: 'Learn the post-prayer supplications: istighfar, tasbih, Ayat al-Kursi and Mu\'awwidhat',
+    ar: 'تعلّم الأذكار المشروعة بعد السلام من الصلاة: الاستغفار، التسبيح والمعوذات',
+    fr: 'Apprenez les invocations après la prière : istighfar, tasbih et les Mu\'awwidhat',
+    en: 'Learn the post-prayer supplications: istighfar, tasbih and Mu\'awwidhat',
   },
   duration: '15 دقيقة',
   content: {

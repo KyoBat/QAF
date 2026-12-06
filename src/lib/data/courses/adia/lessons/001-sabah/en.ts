@@ -122,7 +122,6 @@ According to 'Ā'ishah — may Allah be pleased with her:
 | Reference | Number | Authenticity |
 |-----------|--------|--------------|
 | **Sahih Muslim** | 2723 | ✅ Authentic |
-| **Sunan Abī Dāwūd** | 5084 | ✅ Authentic |
 
 #### 💎 Meanings of the Supplication
 
@@ -224,7 +223,6 @@ According to 'Uthmān ibn 'Affān — may Allah be pleased with him — the Prop
 |-----------|--------|--------------|
 | **Sahih al-Bukhārī** | 6306 | ✅ Authentic |
 | **Sunan at-Tirmidhī** | 3393 | ✅ Authentic |
-| **Sunan an-Nasā'ī** | 10840 | ✅ Authentic |
 
 #### 💎 Merit of Sayyid al-Istighfār
 
