@@ -49,9 +49,9 @@ No, it can be distributed throughout the day, but best to do consecutively.
 
 ---
 
-## 🙏 ② Invocation 2: Subhan Allah al-‘Azim wa bi-hamdih
+## 🙏 ② Invocation 2: Subhan Allah wa bi-hamdih, Subhan Allah al-‘Azim
 
-> 🟠 **« Subhan Allah al-‘Azim wa bi-hamdih » 🟠**
+> 🟠 **« Subhan Allah wa bi-hamdih, Subhan Allah al-‘Azim » 🟠**
 >
 > 🏷️ **Repetitions:** 🟠 **As needed**
 
@@ -75,16 +75,16 @@ The Prophet ﷺ said: "Two phrases are light on the tongue, heavy in the balance
 
 ## 🙏 ③ Invocation 3: Tasbih, Tahmid, Takbir after prayer
 
-> 🟦 **« Subhan Allah (33x) — Al-hamdu lillah (33x) — Allahu akbar (34x) » 🟦**
+> 🟦 **« Subhan Allah (33x) — Al-hamdu lillah (33x) — Allahu akbar (33x) — La ilaha illa Allah wahdahu… (1x) » 🟦**
 >
-> 🏷️ **Repetitions:** 🟦 **33 + 33 + 34 (after each prayer)**
+> 🏷️ **Repetitions:** 🟦 **33 + 33 + 33 + 1 (after each prayer)**
 
 | Element         | Explanation                       |
 |-----------------|-----------------------------------|
 | Subhan Allah    | 33 times after prayer              |
 | Al-hamdu lillah | 33 times after prayer              |
-| Allahu akbar    | 34 times after prayer              |
-| Completion      | 100 total, then special dhikr      |
+| Allahu akbar    | 33 times after prayer              |
+| Completion      | La ilaha illa Allah… once, making 100 |
 
 #### 📚 Source
 | Source   | Reference | Status |
@@ -92,7 +92,7 @@ The Prophet ﷺ said: "Two phrases are light on the tongue, heavy in the balance
 | Muslim   | 597       | ✅ Sahih |
 
 #### 💎 Merit
-The Prophet ﷺ said: "Whoever glorifies Allah after every obligatory prayer thirty-three times, praises Him thirty-three times, and magnifies Him thirty-four times, making a hundred, and completes by saying: 'La ilaha illa Allah wahdahu la sharika lah, lahu-l-mulk wa lahu-l-hamd wa huwa ‘ala kulli shay’in qadir,' his sins will be forgiven even if they are as much as the foam of the sea." (Muslim)
+The Prophet ﷺ said: "Whoever glorifies Allah after every obligatory prayer thirty-three times, praises Him thirty-three times, and magnifies Him thirty-three times, making ninety-nine, and completes the hundred by saying: 'La ilaha illa Allah wahdahu la sharika lah, lahu-l-mulk wa lahu-l-hamd wa huwa ‘ala kulli shay’in qadir,' his sins will be forgiven even if they are as much as the foam of the sea." (Muslim)
 
 ---
 
@@ -154,7 +154,7 @@ Recite "Subhan Allah wa bi-hamdih" 100 times every morning.
 | Supplication | Time | Source |
 |--------------|------|--------|
 | Subhan Allah wa bi-hamdih | Morning/Evening | Bukhari, Muslim |
-| Subhan Allah al-‘Azim wa bi-hamdih | As needed | Bukhari, Muslim |
+| Subhan Allah wa bi-hamdih, Subhan Allah al-‘Azim | As needed | Bukhari, Muslim |
 | Tasbih, Tahmid, Takbir | After prayer | Muslim |
 
 ---

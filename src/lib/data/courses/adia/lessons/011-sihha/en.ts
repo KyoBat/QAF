@@ -64,7 +64,7 @@ In the morning and evening; it is one of the most comprehensive for protection a
 
 > **🟠 “O Allah, Lord of mankind, remove the harm, cure [him/her], You are the Healer, there is no healing except Your healing, a healing that leaves no illness behind.” 🟠**
 >
-> **🔢 Number of times:** 🔵 Three times (×3)
+> **🔢 Number of times:** 🔵 No fixed number in the hadith
 
 #### 📚 Source
 
@@ -93,7 +93,7 @@ From Aisha (may Allah be pleased with her), the Prophet ﷺ would recite this su
 <details>
 <summary><strong>How to use this for a sick person?</strong></summary>
 
-Place your hand on the affected area (if possible) and recite the supplication three times.
+Pass your right hand over the sick person, then say the supplication, as the Prophet ﷺ did (Muslim 2191). The hadith sets no number.
 
 </details>
 

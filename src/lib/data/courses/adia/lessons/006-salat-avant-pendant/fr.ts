@@ -133,12 +133,11 @@ Dans l’inclinaison, on dit le tasbih obligatoire + invocation recommandée :
 
 > **🔵 « Subhana Rabbiyal ‘Azim » 🔵**
 >
-> **🔢 Répétitions:** 🔵 **Trois fois au minimum (×3)**
+> **🔢 Répétitions:** 🔵 **Sans nombre fixé : le Prophète ﷺ la répétait (Muslim 772)**
 
 | Source | Référence | Statut |
 |--------|-----------|--------|
-| **Abu Dawud** | 869 | ✅ Authentique |
-| **Ibn Majah** | 888 | ✅ Authentique |
+| **Muslim** | 772 | ✅ Authentique |
 
 ---
 
@@ -193,11 +192,11 @@ La prosternation est **le moment où le serviteur est le plus proche de son Seig
 
 > **🔵 « Subhana Rabbiyal A‘la » 🔵**
 >
-> **🔢 Répétitions:** 🔵 **Trois fois au minimum (×3)**
+> **🔢 Répétitions:** 🔵 **Sans nombre fixé : le Prophète ﷺ la répétait (Muslim 772)**
 
 | Source | Référence | Statut |
 |--------|-----------|--------|
-| **Abu Dawud** | 869 | ✅ Authentique |
+| **Muslim** | 772 | ✅ Authentique |
 
 ---
 
@@ -293,14 +292,13 @@ Entre les deux prosternations, on dit :
 ### ❌ Erreurs
 - Ne pas répéter après le muezzin → perte d’un grand mérite
 - Oublier l’invocation d’ouverture → manquer une sunna confirmée
-- Se limiter à un seul tasbih → la sunna est d’en dire trois au minimum
 - Ne pas invoquer en prosternation → rater le meilleur moment pour invoquer
 - Se précipiter dans les mouvements → nuit à la concentration
 
 ### ✅ Bonnes pratiques
 - ✅ Répéter après le muezzin avec attention
 - ✅ Mémoriser au moins la courte invocation d’ouverture
-- ✅ Dire le tasbih trois fois dans le rukū‘ et le sujūd
+- ✅ Répéter le tasbih dans le rukū‘ et le sujūd sans se presser
 - ✅ Invoquer ce que tu veux en prosternation
 - ✅ Prendre son temps dans chaque position
 
@@ -367,9 +365,9 @@ Entre les deux prosternations, on dit :
 | Invocation de l’Adhan | Après l’Adhan | ×1 | Bukhari : 614 |
 | Invocation d’ouverture | Après le takbir | ×1 | Abu Dawud : 776 |
 | Demande de protection | Avant la lecture | ×1 | Coran |
-| Subhana Rabbiyal ‘Azim | Rukū‘ | ×3 | Abu Dawud : 869 |
+| Subhana Rabbiyal ‘Azim | Rukū‘ | Répété | Muslim : 772 |
 | Sami‘a Allahu liman hamidah | Relèvement du rukū‘ | ×1 | Bukhari : 799 |
-| Subhana Rabbiyal A‘la | Sujūd | ×3 | Abu Dawud : 869 |
+| Subhana Rabbiyal A‘la | Sujūd | Répété | Muslim : 772 |
 | Rabbi ighfir li | Entre les deux sujūd | ×2 | Abu Dawud : 874 |
 
 ---

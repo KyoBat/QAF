@@ -7,7 +7,7 @@ export const content = `# 🔔 Remembrances after Salat
 
 > **Allah says:** 🟢 "When you have finished the prayer, remember Allah standing, sitting, or lying on your sides." 🟢 [An-Nisa: 103]
 >
-> **The Prophet ﷺ said:** "Whoever glorifies Allah after every prayer thirty-three times... will never be disappointed." [Bukhari & Muslim]
+> **The Prophet ﷺ said:** "Formulas said one after another, whose sayer after every obligatory prayer is never disappointed: thirty-three tasbīḥ, thirty-three taḥmīd and thirty-four takbīr." [Muslim: 596]
 
 ---
 
@@ -89,7 +89,7 @@ Right after the final salutation:
 
 ---
 
-## 🤲 ⑤ Tasbih, Tahmid, Takbir (33-33-34)
+## 🤲 ⑤ Tasbih, Tahmid, Takbir (33-33-33, then the tahlil)
 
 This is one of the greatest remembrances after prayer, with immense merit:
 
@@ -113,7 +113,7 @@ This is one of the greatest remembrances after prayer, with immense merit:
 
 > **🔵 "Allahu Akbar" 🔵**
 >
-> **🔢 Repetitions:** 🔵 **Thirty-four times (×34)**
+> **🔢 Repetitions:** 🔵 **Thirty-three times (×33)**
 
 ---
 
@@ -133,20 +133,30 @@ This is one of the greatest remembrances after prayer, with immense merit:
 
 ---
 
-### 📖 Alternative (25-25-25)
+### 📖 Alternative 1: 33-33-34, without the tahlil
 
-It is also permissible to say:
-
-> **🔵 "Subhana Allah, al-hamdu lillah, Allahu Akbar" 🔵**
->
-> **🔢 Repetitions:** 🔵 **Twenty-five times each (×25)** — all three together
-
-Then complete with the long formula once.
+> **🔵 "Subhana Allah" ×33, "Al-hamdu lillah" ×33, "Allahu Akbar" ×34 🔵**
 
 | Source | Reference | Status |
 |--------|-----------|--------|
-| **Abu Dawud** | 1505 | ✅ Authentic |
-| **Al-Albani** | Sahih Abu Dawud | ✅ Authentic |
+| **Muslim** | 596 | ✅ Authentic |
+
+> "Formulas said one after another, whose sayer after every obligatory prayer is never disappointed: thirty-three tasbīḥ, thirty-three taḥmīd and thirty-four takbīr." [Muslim, from Ka‘b ibn ‘Ujra]
+
+---
+
+### 📖 Alternative 2: twenty-five of each formula
+
+> **🔵 "Subhana Allah", "Al-hamdu lillah", "Allahu Akbar" and "La ilaha illa Allah" 🔵**
+>
+> **🔢 Repetitions:** 🔵 **Twenty-five times each (×25)**, making a hundred
+
+| Source | Reference | Status |
+|--------|-----------|--------|
+| **An-Nasa’i** | 1350 | ✅ Authentic |
+| **At-Tirmidhi** | 3413 | ✅ Authentic |
+
+From Zayd ibn Thābit: a man of the Anṣār saw in a dream that he was advised to say each formula twenty-five times and to add the tahlil. When told of it, the Prophet ﷺ said: "Do it that way."
 
 ---
 

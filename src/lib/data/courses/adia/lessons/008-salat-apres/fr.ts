@@ -7,7 +7,7 @@ export const content = `# 🔔 Évocations après la Salat
 
 > **Allah dit** : 🟢 « Lorsque vous avez accompli la prière, invoquez Allah debout, assis ou couchés sur vos côtés. » 🟢 [An-Nisa : 103]
 >
-> **Le Prophète ﷺ a dit** : « Celui qui glorifie Allah après chaque prière trente-trois fois... ne sera jamais déçu. » [Bukhari & Muslim]
+> **Le Prophète ﷺ a dit** : « Des formules qui se suivent, dont celui qui les dit après chaque prière prescrite n’est jamais déçu : trente-trois tasbīḥ, trente-trois taḥmīd et trente-quatre takbīr. » [Muslim : 596]
 
 ---
 
@@ -89,7 +89,7 @@ Juste après le salut final :
 
 ---
 
-## 🤲 ⑤ Tasbih, Tahmid, Takbir (33-33-34)
+## 🤲 ⑤ Tasbih, Tahmid, Takbir (33-33-33, puis le tahlil)
 
 C’est l’une des plus grandes évocations après la prière, avec un immense mérite :
 
@@ -113,7 +113,7 @@ C’est l’une des plus grandes évocations après la prière, avec un immense 
 
 > **🔵 « Allahu Akbar » 🔵**
 >
-> **🔢 Répétitions:** 🔵 **Trente-quatre fois (×34)**
+> **🔢 Répétitions:** 🔵 **Trente-trois fois (×33)**
 
 ---
 
@@ -133,20 +133,30 @@ C’est l’une des plus grandes évocations après la prière, avec un immense 
 
 ---
 
-### 📖 Variante (25-25-25)
+### 📖 Variante 1 : 33-33-34, sans le tahlil
 
-Il est aussi permis de dire :
-
-> **🔵 « Subhana Allah, al-hamdu lillah, Allahu Akbar » 🔵**
->
-> **🔢 Répétitions:** 🔵 **Vingt-cinq fois chacun (×25)** — les trois ensemble
-
-Puis compléter par la formule longue une fois.
+> **🔵 « Subhana Allah » ×33, « Al-hamdu lillah » ×33, « Allahu Akbar » ×34 🔵**
 
 | Source | Référence | Statut |
 |--------|-----------|--------|
-| **Abu Dawud** | 1505 | ✅ Authentique |
-| **Al-Albani** | Sahih Abu Dawud | ✅ Authentique |
+| **Muslim** | 596 | ✅ Authentique |
+
+> « Des formules qui se suivent, dont celui qui les dit après chaque prière prescrite n’est jamais déçu : trente-trois tasbīḥ, trente-trois taḥmīd et trente-quatre takbīr. » [Muslim, d’après Ka‘b ibn ‘Ujra]
+
+---
+
+### 📖 Variante 2 : vingt-cinq de chaque formule
+
+> **🔵 « Subhana Allah », « Al-hamdu lillah », « Allahu Akbar » et « La ilaha illa Allah » 🔵**
+>
+> **🔢 Répétitions:** 🔵 **Vingt-cinq fois chacune (×25)**, soit cent
+
+| Source | Référence | Statut |
+|--------|-----------|--------|
+| **An-Nasa’i** | 1350 | ✅ Authentique |
+| **At-Tirmidhi** | 3413 | ✅ Authentique |
+
+D’après Zayd ibn Thābit : un homme des Anṣār vit en rêve qu’on lui conseillait de dire vingt-cinq fois chaque formule et d’y ajouter le tahlil. Informé, le Prophète ﷺ dit : « Faites-le ainsi. »
 
 ---
 

@@ -63,9 +63,9 @@ Non, on peut le répartir sur la journée, mais il est préférable de le faire 
 
 ---
 
-## 🤲 ② « Gloire au Très Grand Allah et louange à Lui »
+## 🤲 ② « Gloire et louange à Allah, gloire à Allah le Très Grand »
 
-> **🟠 « Subḥān Allāh al-‘Aẓīm wa bi-ḥamdih » 🟠**
+> **🟠 « Subḥān Allāh wa bi-ḥamdih, Subḥān Allāh al-‘Aẓīm » 🟠**
 >
 > **🔢 Répétitions :** 🟢 Selon le besoin
 
@@ -135,7 +135,9 @@ D’après Abou Hourayra (qu’Allah l’agrée), le Prophète ﷺ a dit :
 >
 > **🟢 « Al-ḥamdu lillāh » (33 fois) 🟢**
 >
-> **🟢 « Allāhu akbar » (34 fois) 🟢**
+> **🟢 « Allāhu akbar » (33 fois) 🟢**
+>
+> **🟢 « Lā ilāha illā Allāh waḥdahu lā sharīka lah, lahu l-mulk wa lahu l-ḥamd wa huwa ‘alā kulli shay’in qadīr » (1 fois) 🟢**
 >
 > **🔢 Répétitions :** 🔴 Total : 100 fois
 
@@ -236,9 +238,9 @@ D’après Abou Hourayra (qu’Allah l’agrée), le Prophète ﷺ a dit :
 | N°  | Dhikr                                 | Usage         | Nombre |
 |-----|----------------------------------------|---------------|--------|
 | ①   | Subḥān Allāh wa bi-ḥamdih             | Quotidien     | ×100   |
-| ②   | Subḥān Allāh al-‘Aẓīm wa bi-ḥamdih    | Selon besoin  | Selon besoin |
+| ②   | Subḥān Allāh wa bi-ḥamdih, Subḥān Allāh al-‘Aẓīm | Selon besoin  | Selon besoin |
 | ③   | Lā ilāha illā Allāh waḥdahu…          | Quotidien     | ×100   |
-| ④   | Tasbīḥ, Taḥmīd, Takbīr (après prière) | Après prière  | 33+33+34|
+| ④   | Tasbīḥ, Taḥmīd, Takbīr, puis tahlīl (après prière) | Après prière  | 33+33+33+1|
 | ⑤   | Lā ḥawla wa lā quwwata illā billāh     | Selon besoin  | Selon besoin |
 | ⑥   | Ṣalāt sur le Prophète                 | Toujours      | Selon besoin |
 

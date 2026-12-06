@@ -312,11 +312,11 @@ The Prophet ﷺ said:
 
 ### From the Prophetic Sunnah
 
-From Ibn 'Umar — may Allah be pleased with them both — the Messenger of Allah ﷺ said:
+From Abū Hurayrah — may Allah be pleased with him — the Prophet ﷺ said:
 
-> **« When one of you goes to his bed, let him shake out his bedding with the inside of his lower garment, for he does not know what may have fallen onto it after him. Then let him lie on his right side. »**
+> **« When one of you goes to his bed, let him shake out his bedding with the inside of his lower garment, for he does not know what has come onto it after him. Then let him say: “In Your name, my Lord, I lay down my side, and by You I raise it. If You take my soul, have mercy on it; and if You send it back, protect it as You protect Your righteous servants.” »**
 
-[Reported by al-Bukhārī: 6320, Muslim: 2714]
+[Reported by al-Bukhārī: 6320; similar wording in Muslim: 2714]
 
 ---
 
@@ -424,9 +424,9 @@ From Ibn 'Umar — may Allah be pleased with them both — the Messenger of Alla
 
 **واللهُ أعلم**
 
-**اللَّهُمَّ اجْعَلْ نَوْمَنَا رَاحَةً لَنَا وَقُوَّةً عَلَى طَاعَتِكَ**
+**بِاسْمِكَ رَبِّ وَضَعْتُ جَنْبِي، وَبِكَ أَرْفَعُهُ، إِنْ أَمْسَكْتَ نَفْسِي فَارْحَمْهَا، وَإِنْ أَرْسَلْتَهَا فَاحْفَظْهَا بِمَا تَحْفَظُ بِهِ عِبَادَكَ الصَّالِحِينَ**
 
-**« O Allah, make our sleep a rest for us and a strength for obedience to You »**
+**« In Your name, my Lord, I lay down my side, and by You I raise it. If You take my soul, have mercy on it; and if You send it back, protect it as You protect Your righteous servants. »** [al-Bukhārī: 6320]
 
 ---
 

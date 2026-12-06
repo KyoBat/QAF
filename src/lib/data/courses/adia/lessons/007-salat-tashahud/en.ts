@@ -59,7 +59,7 @@ Tashahhud is recited in **every sitting** of the prayer, whether in the **first 
 | Source | Reference | Status |
 |--------|-----------|--------|
 | **Muslim** | 403 | ✅ Authentic |
-| **Abu Dawud** | 968 | ✅ Authentic |
+| **Abu Dawud** | 974 | ✅ Authentic |
 
 ---
 

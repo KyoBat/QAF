@@ -59,7 +59,7 @@ Le Tashahhud se dit à **chaque assise** de la prière, que ce soit au **premier
 | Source | Référence | Statut |
 |--------|-----------|--------|
 | **Muslim** | 403 | ✅ Authentique |
-| **Abu Dawud** | 968 | ✅ Authentique |
+| **Abu Dawud** | 974 | ✅ Authentique |
 
 ---
 

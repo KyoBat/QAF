@@ -392,9 +392,9 @@ Le Prophète ﷺ a dit :
 
 **واللهُ أعلم**
 
-**اللَّهُمَّ اجْعَلْ نَوْمَنَا رَاحَةً لَنَا مِنْ كُلِّ خَيْرٍ**
+**بِاسْمِكَ رَبِّ وَضَعْتُ جَنْبِي، وَبِكَ أَرْفَعُهُ، إِنْ أَمْسَكْتَ نَفْسِي فَارْحَمْهَا، وَإِنْ أَرْسَلْتَهَا فَاحْفَظْهَا بِمَا تَحْفَظُ بِهِ عِبَادَكَ الصَّالِحِينَ**
 
-**« Ô Allah, fais que notre sommeil soit un repos pour nous de tout bien »**
+**« En Ton nom, mon Seigneur, je pose mon flanc, et par Toi je le relève. Si Tu retiens mon âme, fais-lui miséricorde ; et si Tu la renvoies, protège-la comme Tu protèges Tes serviteurs vertueux. »** [al-Bukhārī : 6320]
 
 ---
 

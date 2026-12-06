@@ -133,12 +133,11 @@ In bowing, say the obligatory tasbih + recommended invocation:
 
 > **🔵 "Subhana Rabbiyal ‘Azim" 🔵**
 >
-> **🔢 Repetitions:** 🔵 **Three times minimum (×3)**
+> **🔢 Repetitions:** 🔵 **No fixed number: the Prophet ﷺ repeated it (Muslim 772)**
 
 | Source | Reference | Status |
 |--------|-----------|--------|
-| **Abu Dawud** | 869 | ✅ Authentic |
-| **Ibn Majah** | 888 | ✅ Authentic |
+| **Muslim** | 772 | ✅ Authentic |
 
 ---
 
@@ -193,11 +192,11 @@ Prostration is **the closest a servant is to his Lord**. It is recommended to in
 
 > **🔵 "Subhana Rabbiyal A‘la" 🔵**
 >
-> **🔢 Repetitions:** 🔵 **Three times minimum (×3)**
+> **🔢 Repetitions:** 🔵 **No fixed number: the Prophet ﷺ repeated it (Muslim 772)**
 
 | Source | Reference | Status |
 |--------|-----------|--------|
-| **Abu Dawud** | 869 | ✅ Authentic |
+| **Muslim** | 772 | ✅ Authentic |
 
 ---
 
@@ -293,14 +292,13 @@ Between the two prostrations, say:
 ### ❌ Mistakes
 - Not repeating after the muezzin → missing great merit
 - Neglecting the opening supplication → missing a confirmed Sunnah
-- Limiting to one tasbih → Sunnah is three times minimum
 - Not supplicating in prostration → missing the best time for supplication
 - Rushing through the movements → harms concentration
 
 ### ✅ Good practices
 - ✅ Repeat after the muezzin attentively
 - ✅ Memorize at least the short opening supplication
-- ✅ Say tasbih three times in bowing and prostration
+- ✅ Repeat the tasbih in bowing and prostration without rushing
 - ✅ Supplicate as you wish in prostration
 - ✅ Take your time in every position
 
@@ -367,9 +365,9 @@ Between the two prostrations, say:
 | Adhan invocation | After Adhan | ×1 | Bukhari: 614 |
 | Opening supplication | After takbir | ×1 | Abu Dawud: 776 |
 | Seeking protection | Before recitation | ×1 | Qur'an |
-| Subhana Rabbiyal ‘Azim | Bowing | ×3 | Abu Dawud: 869 |
+| Subhana Rabbiyal ‘Azim | Bowing | Repeated | Muslim: 772 |
 | Sami‘a Allahu liman hamidah | Rising from bowing | ×1 | Bukhari: 799 |
-| Subhana Rabbiyal A‘la | Prostration | ×3 | Abu Dawud: 869 |
+| Subhana Rabbiyal A‘la | Prostration | Repeated | Muslim: 772 |
 | Rabbi ighfir li | Between prostrations | ×2 | Abu Dawud: 874 |
 
 ---

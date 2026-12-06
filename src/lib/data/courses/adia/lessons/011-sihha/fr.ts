@@ -64,7 +64,7 @@ Le matin et le soir, c’est l’une des plus complètes pour la préservation e
 
 > **🟠 « Ô Allah, Seigneur des gens, fais disparaître le mal, guéris, Tu es le Guérisseur, il n’y a de guérison que Ta guérison, une guérison qui ne laisse aucune maladie. » 🟠**
 >
-> **🔢 Nombre de fois :** 🔵 Trois fois (×3)
+> **🔢 Nombre de fois :** 🔵 Sans nombre fixé dans le hadith
 
 #### 📚 Source
 
@@ -93,7 +93,7 @@ D’après Aïcha (رضي الله عنها), le Prophète ﷺ récitait cette i
 <details>
 <summary><strong>Comment l’utiliser pour un malade ?</strong></summary>
 
-Poser la main sur la zone douloureuse (si possible) et réciter l’invocation trois fois.
+Passer la main droite sur le malade, puis dire l’invocation, comme le faisait le Prophète ﷺ (Muslim 2191). Le hadith ne fixe pas de nombre.
 
 </details>
 
