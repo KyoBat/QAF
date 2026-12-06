@@ -5,7 +5,7 @@
 
 export const content = `# 📜 أَرْكَانُ الصِّيَامِ وَشُرُوطُ صِحَّتِهِ — Piliers et Conditions de Validité du Jeûne
 
-> *« Le jeûne repose sur des piliers sans lesquels il n'existe pas, et des conditions sans lesquelles il n'est pas valide. »*
+> Le jeûne repose sur des piliers sans lesquels il n'existe pas, et sur des conditions sans lesquelles il n'est pas valide.
 
 ---
 
@@ -20,10 +20,10 @@ export const content = `# 📜 أَرْكَانُ الصِّيَامِ وَشُ�
 
 ### Hadiths
 
-> **« مَنْ لَمْ يُبَيِّتِ الصِّيَامَ قَبْلَ الْفَجْرِ فَلَا صِيَامَ لَهُ »**
+> **« لَا صِيَامَ لِمَنْ لَمْ يُجْمِعِ الصِّيَامَ قَبْلَ الْفَجْرِ »**
 >
-> *« Celui qui n'a pas formé l'intention de jeûner avant le Fajr n'a pas de jeûne. »*
-> — [Abu Dawud (2454), An-Nasai, At-Tirmidhi — Authentifié]
+> *« Pas de jeûne pour celui qui n'a pas résolu de jeûner avant l'aube. »* — parole de Ḥafṣa, la mère des croyants
+> — [An-Nasa'i (2338), authentique comme parole de Ḥafṣa ; sa version attribuée au Prophète ﷺ (Abū Dāwūd 2454) est discutée]
 
 > **« إِنَّمَا الْأَعْمَالُ بِالنِّيَّاتِ، وَإِنَّمَا لِكُلِّ امْرِئٍ مَا نَوَى »**
 >
@@ -39,30 +39,6 @@ export const content = `# 📜 أَرْكَانُ الصِّيَامِ وَشُ�
 >
 > *« Les gens ne cesseront d'être dans le bien tant qu'ils hâteront la rupture du jeûne. »*
 > — [Al-Bukhari (1957) et Muslim (1098)]
-
----
-
-## 🎓 Paroles des Savants
-
-> **Imam Malik ibn Anas** رحمه الله :
-> *« Le jeûne de Ramadan requiert une seule intention au début du mois, et elle suffit pour l'ensemble du mois si rien ne l'interrompt. Car Ramadan est une adoration continue. »*
-> — [Al-Mudawwana, Kitab As-Siyam]
-
-> **Ibn Rushd Al-Jadd** رحمه الله :
-> *« Les piliers du jeûne sont deux : l'intention et l'abstention. Quant aux conditions de validité, elles sont distinctes des conditions d'obligation. »*
-> — [Al-Muqaddimât Al-Mumahhadât]
-
-> **Khalil ibn Ishaq** رحمه الله :
-> *« Le jeûne : abstention avec intention. Les conditions de validité sont : l'Islam, la distinction, la pureté des menstrues et lochies, et le temps valide. »*
-> — [Mukhtasar Khalil]
-
-> **Ad-Dardir** رحمه الله :
-> *« L'intention est le pilier premier du jeûne. Elle se fait dans le cœur, et la prononcer n'est pas prescrit. Une seule intention suffit pour tout Ramadan chez nous. »*
-> — [Ach-Charh As-Saghir]
-
-> **Ibn Juzayy** رحمه الله :
-> *« L'abstention dure du Fajr véridique au coucher complet du soleil. La fausse aube ne compte pas. »*
-> — [Al-Qawanin Al-Fiqhiyya]
 
 ---
 
@@ -96,7 +72,7 @@ L'**intention** est la détermination du cœur à accomplir le jeûne pour Allah
 |---------------|----------------------|
 | Ramadan | Obligatoirement la nuit, avant le Fajr |
 | Jeûne obligatoire (vœu, expiation) | Obligatoirement la nuit, avant le Fajr |
-| Jeûne surérogatoire | Possible avant le Zawâl (midi) |
+| Jeûne surérogatoire | 🟡 Malikites : la nuit, avant le Fajr ; les autres écoles l'acceptent dans la journée |
 
 **Règles importantes :**
 - L'intention se fait **dans le cœur**, non sur la langue
@@ -130,7 +106,7 @@ L'**abstention** des choses qui rompent le jeûne depuis l'aube jusqu'au coucher
 
 | École | Position |
 |-------|----------|
-| 🟢 **Hanafite** | Une seule intention au début du mois suffit |
+| 🟢 **Hanafite** | Une intention pour chaque jour |
 | 🟡 **Malikite** | Une seule intention au début du mois suffit (**الراجح**) |
 | 🔵 **Shafi'ite** | Renouveler l'intention chaque nuit |
 | 🟣 **Hanbalite** | Renouveler l'intention chaque nuit |
@@ -142,7 +118,7 @@ L'**abstention** des choses qui rompent le jeûne depuis l'aube jusqu'au coucher
 | 🟢 **Hanafite** | Possible en journée avant le Zawâl |
 | 🟡 **Malikite** | Avant l'aube comme l'obligatoire (plus strict) |
 | 🔵 **Shafi'ite** | Possible en journée avant le Zawâl |
-| 🟣 **Hanbalite** | Possible en journée avant le Zawâl |
+| 🟣 **Hanbalite** | Possible en journée, même après le Zawâl (avis retenu) |
 
 ### Le réveil en état de Janaba
 
@@ -166,7 +142,7 @@ L'**abstention** des choses qui rompent le jeûne depuis l'aube jusqu'au coucher
 | Manger pendant l'adhan | Interdit dès le début de l'adhan du Fajr |
 | Travailleur de nuit dormant le jour | L'intention avant de dormir suffit |
 | Voyageur traversant plusieurs fuseaux horaires | Suit l'heure locale du lieu où il se trouve |
-| Pays avec très longues journées | Suit l'horaire du pays le plus proche avec horaires normaux |
+| Pays avec très longues journées | Horaires locaux tant que le jour et la nuit se distinguent ; qui ne le supporte pas rompt et rattrape |
 
 ---
 
@@ -187,9 +163,9 @@ L'**abstention** des choses qui rompent le jeûne depuis l'aube jusqu'au coucher
 
 | Question | Réponse |
 |----------|--------|
-| Que faire si j'oublie l'intention avant le Fajr ? | Pour Ramadan, le jeûne n'est pas valide. S'abstenir par respect et rattraper ce jour |
+| Que faire si j'oublie l'intention avant le Fajr ? | 🟡 Malikites : l'intention faite au début du mois couvre tout Ramadan. Sans aucune intention, le jeûne n'est pas valide : s'abstenir par respect et rattraper ce jour |
 | L'intention de rompre sans acte annule-t-elle le jeûne ? | 🟡 Malikites : l'avis prépondérant est que l'intention ferme annule le jeûne |
-| Puis-je faire une intention conditionnelle ? | Oui, en cas de doute sur le jour (29 ou 30 Sha'ban) |
+| Puis-je jeûner le jour du doute (30 Sha'bān) au cas où ce serait Ramadan ? | Non : « Que nul d'entre vous ne devance Ramadan d'un jour ou deux de jeûne, sauf celui qui a l'habitude de jeûner ce jour-là » (al-Bukhārī 1914, Muslim 1082) |
 | Le jeûne d'un enfant de 8 ans est-il valide ? | Oui, car il a la distinction. Valide mais non obligatoire |
 
 ---
@@ -235,10 +211,10 @@ L'**abstention** des choses qui rompent le jeûne depuis l'aube jusqu'au coucher
 |---------|-------------|
 | Manger après le Fajr | Rompt normalement le jeûne |
 | Ignorance/Erreur | Divergence des savants |
-| Avis Malikite | L'erreur sincère peut être excusée |
+| Avis malikite | Rattrapage obligatoire, sans expiation ni péché |
 | Position prudente | Rattraper ce jour par précaution |
 
-> 💡 **Règle :** La position prépondérante chez les Malikites est qu'Omar doit rattraper ce jour par précaution, car il a mangé après le début du temps interdit. Cependant, il n'y a pas de péché car l'erreur était sincère.
+> 💡 **Règle :** Chez les Malikites, Omar doit rattraper ce jour, car il a mangé après le début du temps de l'abstention. Il n'a ni péché ni expiation, car l'erreur était sincère.
 
 </details>
 
@@ -268,7 +244,7 @@ L'**abstention** des choses qui rompent le jeûne depuis l'aube jusqu'au coucher
 
 ---
 
-### 🔄 Cas 4 : Changer l'intention du Nafl vers le Fard
+### 🔄 Cas 4 : Changer d'intention en cours de journée
 
 > **Situation :** Youssef commence sa journée avec l'intention de jeûner un jour de rattrapage (Qada). À midi, il apprend qu'on est le jour de 'Arafat et veut changer son intention pour le jeûne surérogatoire de 'Arafat.
 
@@ -282,11 +258,11 @@ L'**abstention** des choses qui rompent le jeûne depuis l'aube jusqu'au coucher
 | Critère | Application |
 |---------|-------------|
 | Intention initiale | Qada (obligatoire) |
-| Changement vers Nafl | Non autorisé (on ne dégrade pas) |
-| Cas inverse | Du Nafl vers le Fard est possible avant Zawâl |
-| Ce jour | Compléter comme Qada, puis jeûner 'Arafat séparément |
+| Changement vers Nafl | Non : l'intention du jeûne obligatoire est fixée dès l'aube |
+| Cas inverse | Un jeûne surérogatoire ne devient pas obligatoire en cours de journée : l'obligatoire exige l'intention avant l'aube |
+| Ce jour | Compléter comme Qada |
 
-> 💡 **Règle :** On ne peut pas « rétrograder » d'un jeûne obligatoire vers un surérogatoire. Youssef complète son Qada et, s'il veut, il jeûne un autre jour pour 'Arafat l'année prochaine ou ajoute l'intention que ce Qada coïncide avec un jour béni.
+> 💡 **Règle :** L'intention d'un jeûne obligatoire se fixe avant l'aube et ne se change pas en cours de journée. Youssef complète son Qada ; le jeûne de 'Arafat se fait avec sa propre intention, formée la veille.
 
 </details>
 
@@ -336,13 +312,15 @@ L'**abstention** des choses qui rompent le jeûne depuis l'aube jusqu'au coucher
 
 <div dir="rtl">
 
-**اللَّهُمَّ إِنِّي نَوَيْتُ صِيَامَ رَمَضَانَ إِيمَانًا وَاحْتِسَابًا، فَتَقَبَّلْهُ مِنِّي وَاغْفِرْ لِي مَا تَقَدَّمَ مِنْ ذَنْبِي**
+**﴿ رَبَّنَا تَقَبَّلْ مِنَّا ۖ إِنَّكَ أَنْتَ السَّمِيعُ الْعَلِيمُ ﴾**
 
 </div>
 
-*Allâhumma innî nawaytou ṣiyâma Ramaḍâna îmânan waḥtisâban, fataqabbalhu minnî waghfir lî mâ taqaddama min dhanbî.*
+*Rabbanâ taqabbal minnâ, innaka anta-s-samî'u-l-'alîm.*
 
-*Ô Allah, j'ai l'intention de jeûner Ramadan avec foi et espérance de récompense, accepte-le de moi et pardonne mes péchés passés.*
+*« Ô notre Seigneur, accepte ceci de notre part ! Car c'est Toi l'Audient, l'Omniscient. »* [Al-Baqara : 127]
+
+*L'intention se forme dans le cœur : aucune formule d'intention n'est à prononcer. Aucune formule propre à la rupture du jeûne n'a de chaîne sans discussion : on dit Bismillāh, comme avant tout repas.*
 
 ---
 

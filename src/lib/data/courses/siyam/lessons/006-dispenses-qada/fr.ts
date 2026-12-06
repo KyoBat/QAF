@@ -5,7 +5,7 @@
 
 export const content = `# 📜 الرُّخَصُ وَالقَضَاءُ — Les Dispenses et le Rattrapage
 
-> *« Allah a légiféré des dispenses pour ceux qui ne peuvent jeûner, manifestant Sa miséricorde envers Ses serviteurs. »*
+> Allah a légiféré des dispenses pour ceux qui ne peuvent pas jeûner, par miséricorde envers Ses serviteurs.
 
 ---
 
@@ -25,45 +25,21 @@ export const content = `# 📜 الرُّخَصُ وَالقَضَاءُ — Les
 
 ### Hadiths
 
-> **« إِنَّ اللَّهَ يُحِبُّ أَنْ تُؤْتَى رُخَصُهُ كَمَا يَكْرَهُ أَنْ تُؤْتَى مَعْصِيَتُهُ »**
+> **« هِيَ رُخْصَةٌ مِنَ اللَّهِ، فَمَنْ أَخَذَ بِهَا فَحَسَنٌ، وَمَنْ أَحَبَّ أَنْ يَصُومَ فَلَا جُنَاحَ عَلَيْهِ »**
 >
-> *« Allah aime qu'on prenne Ses dispenses comme Il déteste qu'on commette Ses interdits. »*
-> — [Ahmad et Ibn Hibban — Authentifié par Al-Albani]
+> *« C'est une dispense d'Allah : celui qui la prend fait bien, et celui qui préfère jeûner n'a pas de reproche. »* — réponse du Prophète ﷺ à Ḥamza ibn 'Amr, qui l'interrogeait sur le jeûne en voyage
+> — [Muslim (1121)]
 
-> **'Aisha رضي الله عنها a dit :** « كُنَّا نُؤْمَرُ بِقَضَاءِ الصَّوْمِ وَلاَ نُؤْمَرُ بِقَضَاءِ الصَّلاَةِ »
+> **'Aisha رضي الله عنها a dit :** « كَانَ يُصِيبُنَا ذَلِكَ، فَنُؤْمَرُ بِقَضَاءِ الصَّوْمِ، وَلَا نُؤْمَرُ بِقَضَاءِ الصَّلَاةِ »
 >
-> *« Nous recevions l'ordre de rattraper le jeûne mais non de rattraper la prière. »*
-> — [Al-Bukhari (321) et Muslim (335)]
+> *« Cela (les menstrues) nous arrivait : on nous ordonnait de rattraper le jeûne, et on ne nous ordonnait pas de rattraper la prière. »*
+> — [Muslim (335)]
 
 > **D'après Anas ibn Malik Al-Ka'bi رضي الله عنه**, le Prophète ﷺ a dit :
-> **« إِنَّ اللَّهَ وَضَعَ عَنِ الْمُسَافِرِ الصَّوْمَ وَشَطْرَ الصَّلاَةِ، وَعَنِ الْحُبْلَى وَالْمُرْضِعِ الصَّوْمَ »**
+> **« إِنَّ اللَّهَ تَعَالَى وَضَعَ عَنِ الْمُسَافِرِ الصَّوْمَ وَشَطْرَ الصَّلَاةِ، وَعَنِ الْحَامِلِ أَوِ الْمُرْضِعِ الصَّوْمَ أَوِ الصِّيَامَ »**
 >
 > *« Allah a dispensé le voyageur du jeûne et de la moitié de la prière, et la femme enceinte et celle qui allaite du jeûne. »*
-> — [At-Tirmidhi (715), An-Nasai et Ibn Majah]
-
----
-
-## 🎓 Paroles des Savants
-
-> **Imam Malik ibn Anas** رحمه الله :
-> *« Le voyageur a le choix entre jeûner et rompre, mais s'il jeûne sans difficulté, cela est préférable pour lui. »*
-> — [Al-Mudawwana, Kitab As-Siyam]
-
-> **Ibn Rushd Al-Jadd** رحمه الله :
-> *« Les dispenses sont de deux types : celle qui suspend l'obligation temporairement (avec rattrapage), et celle qui la supprime définitivement (avec fidya). »*
-> — [Al-Muqaddimât Al-Mumahhadât]
-
-> **Khalil ibn Ishaq** رحمه الله :
-> *« La femme enceinte et l'allaitante qui rompent par crainte pour elles-mêmes ou leur enfant ne doivent que le rattrapage, sans fidya additionnelle. »*
-> — [Mukhtasar Khalil]
-
-> **Ad-Dardir** رحمه الله :
-> *« Le retard du rattrapage sans excuse jusqu'au Ramadan suivant oblige le qada accompagné de la fidya, car c'est un manquement blâmable. »*
-> — [Ach-Charh Al-Kabir]
-
-> **Ibn Juzayy** رحمه الله :
-> *« Le vieillard incapable et le malade chronique donnent la fidya : nourrir un pauvre par jour. C'est la compensation définitive. »*
-> — [Al-Qawanin Al-Fiqhiyya]
+> — [At-Tirmidhi (715), jugé bon par tous les vérificateurs]
 
 ---
 
@@ -94,8 +70,8 @@ export const content = `# 📜 الرُّخَصُ وَالقَضَاءُ — Les
 | Le malade temporaire | Espoir de guérison | Coran 2:185 |
 | La femme en menstrues | Période des règles | Hadith 'Aisha |
 | La femme en lochies | Après l'accouchement | Consensus |
-| La femme enceinte | Si elle craint pour elle ou l'enfant | Hadith |
-| La femme allaitante | Si elle craint pour elle ou l'enfant | Hadith |
+| La femme enceinte | Si elle craint pour elle ou l'enfant | At-Tirmidhī 715 |
+| La femme allaitante | Si elle craint pour elle ou l'enfant (🟡 + fidya chez les malikites) | At-Tirmidhī 715 |
 
 #### Dispense avec Fidya uniquement (sans Qada)
 
@@ -103,6 +79,8 @@ export const content = `# 📜 الرُّخَصُ وَالقَضَاءُ — Les
 |-----------|--------|
 | Le vieillard très âgé | Incapable de jeûner définitivement |
 | Le malade chronique | Sans espoir de guérison |
+
+> 🟡 Chez les malikites, cette fidya est **recommandée** ; elle est obligatoire chez les hanafites, les shafiites et les hanbalites.
 
 ### Le Voyage (As-Safar)
 
@@ -133,7 +111,7 @@ export const content = `# 📜 الرُّخَصُ وَالقَضَاءُ — Les
 | Lochies | ❌ Interdit de jeûner + Qada obligatoire |
 | Grossesse/allaitement | Dispense possible + Qada |
 
-**Position Malikite 🟡 :** La femme enceinte et l'allaitante ne doivent que le Qada, sans fidya additionnelle.
+**Position Malikite 🟡 :** La femme enceinte ne doit que le Qada ; la femme qui allaite doit le Qada et la fidya (nourrir un pauvre par jour).
 
 ### Modalités du Rattrapage (Qada)
 
@@ -169,7 +147,7 @@ export const content = `# 📜 الرُّخَصُ وَالقَضَاءُ — Les
 | École | Position |
 |-------|----------|
 | 🟢 **Hanafite** | Qada seulement |
-| 🟡 **Malikite** | Qada seulement (pas de fidya) |
+| 🟡 **Malikite** | Enceinte : Qada seulement ; allaitante : Qada + Fidya |
 | 🔵 **Shafi'ite** | Qada + Fidya si rupture pour l'enfant |
 | 🟣 **Hanbalite** | Qada + Fidya si rupture pour l'enfant |
 
@@ -177,10 +155,12 @@ export const content = `# 📜 الرُّخَصُ وَالقَضَاءُ — Les
 
 | École | Position |
 |-------|----------|
-| 🟢 **Hanafite** | Fidya, pas de jeûne à sa place |
-| 🟡 **Malikite** | Fidya, pas de jeûne à sa place |
-| 🔵 **Shafi'ite** | Le tuteur peut jeûner à sa place |
-| 🟣 **Hanbalite** | Le tuteur peut jeûner à sa place |
+| 🟢 **Hanafite** | Pas de jeûne à sa place ; fidya s'il l'a léguée |
+| 🟡 **Malikite** | Pas de jeûne à sa place ; fidya s'il l'a léguée |
+| 🔵 **Shafi'ite** | Le tuteur peut jeûner à sa place, ou nourrir un pauvre par jour |
+| 🟣 **Hanbalite** | Ramadan : nourrir un pauvre par jour ; le tuteur jeûne les jours voués |
+
+> Hadith : « Celui qui meurt en devant des jours de jeûne, son proche jeûne à sa place » (al-Bukhārī 1952, Muslim 1147). Les hanafites et les malikites l'interprètent autrement et ne font pas jeûner pour autrui.
 
 ---
 
@@ -203,7 +183,7 @@ export const content = `# 📜 الرُّخَصُ وَالقَضَاءُ — Les
 | Erreur | Correction |
 |--------|------------|
 | Croire que le voyageur doit obligatoirement rompre | Il a le choix |
-| Penser que la femme enceinte doit payer une fidya | Pas de fidya chez les Malikites |
+| Penser que la femme enceinte doit payer une fidya | Pas de fidya pour elle chez les Malikites (mais oui pour celle qui allaite) |
 | Attendre le dernier moment pour rattraper | Rattraper régulièrement après Ramadan |
 | Oublier la fidya pour retard sans excuse | Qada + Fidya obligatoires |
 | Croire que le jeûneur fatigué peut rompre | La fatigue n'est pas une excuse |
@@ -216,7 +196,7 @@ export const content = `# 📜 الرُّخَصُ وَالقَضَاءُ — Les
 |----------|--------|
 | Je voyage pendant 3 jours, puis-je rompre tous les jours ? | Oui, le voyageur peut rompre chaque jour. Malikites : jeûner préférable si pas de difficulté |
 | Je suis enceinte de 7 mois, dois-je jeûner ? | Si crainte pour santé (vous ou bébé), vous pouvez rompre et rattraper plus tard |
-| J'ai 80 ans et ne peux plus jeûner, que faire ? | Fidya : nourrir un pauvre par jour (~750g de nourriture de base) |
+| J'ai 80 ans et ne peux plus jeûner, que faire ? | Fidya : nourrir un pauvre par jour (un mudd de nourriture de base). 🟡 Recommandée chez les malikites, obligatoire chez les autres écoles |
 | J'ai oublié de rattraper avant le Ramadan suivant, que faire ? | Qada après ce Ramadan + fidya par jour pour retard injustifié |
 
 ---
@@ -265,7 +245,7 @@ La dispense est accordée en cas de **crainte réelle** pour la santé de la mè
 
 La femme allaitante peut rompre si elle craint pour elle-même ou pour son enfant. La diminution du lait affectant le nourrisson est une crainte légitime.
 
-> 💡 **Règle :** Elle rompt et **rattrape après le sevrage**. Chez les Malikites, pas de fidya en plus du Qada.
+> 💡 **Règle :** Elle rompt et **rattrape plus tard**. Chez les Malikites, la femme qui allaite donne aussi la **fidya** : nourrir un pauvre pour chaque jour rompu.
 
 </details>
 
@@ -379,13 +359,13 @@ Maryam peut encore rattraper 10 jours en 14 jours. Elle doit commencer immédiat
 
 <div dir="rtl">
 
-**اللَّهُمَّ أَعِنِّي عَلَى قَضَاءِ مَا فَاتَنِي، وَتَقَبَّلْ مِنِّي صِيَامِي وَقِيَامِي**
+**﴿ رَبَّنَا آتِنَا فِي الدُّنْيَا حَسَنَةً وَفِي الْآخِرَةِ حَسَنَةً وَقِنَا عَذَابَ النَّارِ ﴾**
 
 </div>
 
-*Allâhumma a'innî 'alâ qaḍâ'i mâ fâtanî, wa taqabbal minnî ṣiyâmî wa qiyâmî.*
+*Rabbanâ âtinâ fi-d-dunyâ ḥasanatan wa fi-l-âkhirati ḥasanatan wa qinâ 'adhâba-n-nâr.*
 
-*Ô Allah, aide-moi à rattraper ce que j'ai manqué, et accepte de moi mon jeûne et mes prières nocturnes.*
+*« Seigneur ! Accorde-nous belle part ici-bas, et belle part aussi dans l'au-delà ; et protège-nous du châtiment du Feu ! »* [Al-Baqara : 201] — l'invocation que le Prophète ﷺ faisait le plus souvent (al-Bukhārī 6389, Muslim 2690)
 
 ---
 

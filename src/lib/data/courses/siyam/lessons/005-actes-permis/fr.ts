@@ -5,7 +5,7 @@
 
 export const content = `# 📜 مَا يُبَاحُ لِلصَّائِمِ — Ce qui est Permis pendant le Jeûne
 
-> *« Allah a rendu le jeûne obligatoire tout en accordant des facilités à Ses serviteurs, car Il veut pour eux la facilité. »*
+> Allah a rendu le jeûne obligatoire tout en accordant des facilités à Ses serviteurs, car Il veut pour eux la facilité.
 
 ---
 
@@ -42,30 +42,6 @@ export const content = `# 📜 مَا يُبَاحُ لِلصَّائِمِ — 
 
 ---
 
-## 🎓 Paroles des Savants
-
-> **Imam Malik ibn Anas** رحمه الله :
-> *« Le jeûneur peut se rincer la bouche et aspirer l'eau dans le nez sans exagérer, et utiliser le siwak à tout moment de la journée. »*
-> — [Al-Mudawwana, Kitab As-Siyam]
-
-> **Ibn Rushd Al-Jadd** رحمه الله :
-> *« Ce qui est permis au jeûneur englobe tout ce qui ne parvient pas à l'estomac par une voie normale, et ce qui est involontaire ou inévitable. »*
-> — [Al-Muqaddimât Al-Mumahhadât]
-
-> **Khalil ibn Ishaq** رحمه الله :
-> *« Le baiser est permis à celui qui se maîtrise, makruh pour celui qui craint de perdre le contrôle. Le kohl, les gouttes et les parfums sont permis. »*
-> — [Mukhtasar Khalil]
-
-> **Ad-Dardir** رحمه الله :
-> *« Le jeûneur peut goûter la nourriture pour vérifier le sel à condition de ne rien avaler et de recracher immédiatement. C'est permis pour un besoin. »*
-> — [Ach-Charh As-Saghir]
-
-> **Ibn Juzayy** رحمه الله :
-> *« Tout ce qui entre par les yeux, les oreilles ou les pores de la peau n'annule pas le jeûne, car ce ne sont pas des voies normales d'alimentation. »*
-> — [Al-Qawanin Al-Fiqhiyya]
-
----
-
 ## 🔍 Analyse Linguistique
 
 | Terme Arabe | Translittération | Sens Littéral | Sens Technique |
@@ -98,18 +74,18 @@ export const content = `# 📜 مَا يُبَاحُ لِلصَّائِمِ — 
 | École | Position |
 |-------|----------|
 | 🟢 **Hanafite** | Permis à tout moment |
-| 🟡 **Malikite** | Permis à tout moment, makruh avec siwak humide après le Zawâl |
+| 🟡 **Malikite** | Permis toute la journée ; makruh avec un siwak humide qui laisse un goût |
 | 🔵 **Shafi'ite** | Makruh après le Zawâl (changement d'haleine) |
-| 🟣 **Hanbalite** | Makruh avec siwak humide |
+| 🟣 **Hanbalite** | Makruh après le Zawâl (avis retenu) |
 
 #### Le Kohl et les Gouttes
 
 | Application | Statut 🟡 |
 |-------------|-----------|
-| Kohl dans les yeux | ✅ Permis — n'annule pas |
-| Gouttes pour les yeux | ✅ Permis — n'annule pas |
-| Gouttes pour les oreilles | ✅ Permis — n'annule pas |
-| Gouttes nasales | ⚠️ Makruh — peut atteindre le gosier |
+| Kohl dans les yeux | 🟡 Makruh dans la journée ; rattrapage si le goût atteint la gorge |
+| Gouttes pour les yeux | 🟡 Rattrapage si le goût atteint la gorge ; n'annule pas pour beaucoup de savants contemporains |
+| Gouttes pour les oreilles | 🟡 Rattrapage si le produit atteint la gorge |
+| Gouttes nasales | ⚠️ Makruh ; rattrapage si le produit atteint la gorge |
 
 ### 2. Actes Liés à la Nourriture
 
@@ -174,18 +150,18 @@ export const content = `# 📜 مَا يُبَاحُ لِلصَّائِمِ — 
 | École | Position |
 |-------|----------|
 | 🟢 **Hanafite** | Permis à tout moment |
-| 🟡 **Malikite** | Makruh avec siwak humide après le Zawâl |
+| 🟡 **Malikite** | Permis ; makruh avec un siwak humide qui laisse un goût |
 | 🔵 **Shafi'ite** | Makruh après le Zawâl |
-| 🟣 **Hanbalite** | Makruh avec siwak humide |
+| 🟣 **Hanbalite** | Makruh après le Zawâl (avis retenu) |
 
 ### Le Kohl
 
 | École | Position |
 |-------|----------|
 | 🟢 **Hanafite** | N'annule pas le jeûne |
-| 🟡 **Malikite** | N'annule pas le jeûne |
+| 🟡 **Malikite** | Makruh dans la journée ; rattrapage si le goût atteint la gorge |
 | 🔵 **Shafi'ite** | N'annule pas le jeûne |
-| 🟣 **Hanbalite** | Certains disent qu'il annule si le goût atteint la gorge |
+| 🟣 **Hanbalite** | Annule si le goût atteint la gorge |
 
 ---
 
@@ -211,7 +187,7 @@ export const content = `# 📜 مَا يُبَاحُ لِلصَّائِمِ — 
 |--------|------------|
 | Croire que le siwak est interdit après midi | Permis chez les Hanafites, makruh seulement chez d'autres |
 | Éviter totalement de goûter la nourriture | Permis pour un besoin légitime |
-| Penser que les gouttes oculaires annulent | N'annulent pas le jeûne |
+| Penser que toutes les gouttes oculaires annulent | Divergence : 🟡 chez les malikites, seulement si le goût atteint la gorge |
 | Refuser tout contact avec l'épouse | Permis si on se maîtrise |
 | Croire que le parfum annule le jeûne | Le parfum est permis |
 | Éviter le bain par crainte | Le bain est totalement permis |
@@ -244,12 +220,12 @@ export const content = `# 📜 مَا يُبَاحُ لِلصَّائِمِ — 
 
 | Critère | Application |
 |---------|-------------|
-| Se baigner | ✅ Permis pour le jeûneur |
+| Se baigner | ✅ Permis ; 🟡 plonger est makruh chez les malikites, par crainte que l'eau n'atteigne la gorge |
 | Eau sur la peau | N'annule pas le jeûne |
 | Précaution | Éviter d'avaler de l'eau |
 | Conseil | Fermer la bouche et le nez en plongeant |
 
-> 💡 **Règle :** Nager est permis pendant le jeûne. Le Prophète ﷺ se versait de l'eau sur la tête à cause de la chaleur pendant qu'il jeûnait. La seule précaution est d'éviter d'avaler de l'eau intentionnellement.
+> 💡 **Règle :** Se rafraîchir est permis : le Prophète ﷺ se versait de l'eau sur la tête, en jeûnant, à cause de la soif ou de la chaleur (Al-Muwaṭṭa' 18, 24 ; Abū Dāwūd 2365). Les malikites déconseillent de plonger, car l'eau pourrait atteindre la gorge ; si elle l'atteint, on rattrape ce jour.
 
 </details>
 
@@ -292,11 +268,11 @@ export const content = `# 📜 مَا يُبَاحُ لِلصَّائِمِ — 
 
 | Type | Statut | Raison |
 |------|--------|--------|
-| Gouttes oculaires | ✅ N'annulent pas | L'œil n'est pas une voie digestive |
-| Gouttes auriculaires | ✅ N'annulent pas | L'oreille n'est pas une voie digestive |
-| Goût dans la gorge | N'invalide pas | Effet secondaire, pas d'ingestion |
+| Gouttes oculaires | Divergence | Beaucoup de savants contemporains : l'œil n'est pas une voie digestive |
+| Gouttes auriculaires | Divergence | Même raisonnement |
+| Goût dans la gorge | 🟡 Rattrapage chez les malikites | Ce qui atteint la gorge par l'œil, l'oreille ou le nez compte chez eux |
 
-> 💡 **Règle :** Selon la majorité des savants, y compris les Malikites, les gouttes pour les yeux et les oreilles n'annulent pas le jeûne car ce ne sont pas des voies normales vers l'estomac. Même si un goût est ressenti, cela n'invalide pas.
+> 💡 **Règle :** Pour beaucoup de savants contemporains, les gouttes pour les yeux et les oreilles n'annulent pas le jeûne. 🟡 Chez les malikites, si leur goût atteint la gorge, on rattrape ce jour : mieux vaut les mettre après le Maghrib quand c'est possible.
 
 </details>
 
@@ -367,13 +343,13 @@ export const content = `# 📜 مَا يُبَاحُ لِلصَّائِمِ — 
 
 <div dir="rtl">
 
-**اللَّهُمَّ اجْعَلْ صِيَامِي يَسِيرًا لاَ عَسِيرًا، وَأَعِنِّي عَلَى إِتْمَامِهِ بِرَحْمَتِكَ**
+**﴿ رَبِّ اشْرَحْ لِي صَدْرِي ۝ وَيَسِّرْ لِي أَمْرِي ﴾**
 
 </div>
 
-*Allâhumma-j'al ṣiyâmî yasîran lâ 'asîran, wa a'innî 'alâ itmâmihi biraḥmatik.*
+*Rabbi-shraḥ lî ṣadrî, wa yassir lî amrî.*
 
-*Ô Allah, rends mon jeûne facile et non difficile, et aide-moi à l'accomplir par Ta miséricorde.*
+*« Seigneur, ouvre-moi ma poitrine, et facilite ma mission. »* — invocation de Moïse [Ṭā-Hā : 25-26]
 
 ---
 

@@ -5,7 +5,7 @@
 
 export const content = `# 📜 لَيْلَةُ القَدْرِ وَالاعْتِكَاف — Laylat al-Qadr et l'I'tikaf
 
-> *« Parmi les trésors du mois de Ramadan, Laylat al-Qadr et l'I'tikaf occupent une place centrale pour atteindre les plus hauts degrés de spiritualité. »*
+> Parmi les trésors du mois de Ramadan, Laylat al-Qadr et l'I'tikaf occupent une place centrale.
 
 ---
 
@@ -35,39 +35,10 @@ export const content = `# 📜 لَيْلَةُ القَدْرِ وَالاعْ�
 > *« Cherchez Laylat al-Qadr dans les dix dernières nuits de Ramadan. »*
 > — [Al-Bukhari (2017) et Muslim (1169)]
 
-> **'Aisha رضي الله عنها demanda :** « يَا رَسُولَ اللَّهِ، أَرَأَيْتَ إِنْ عَلِمْتُ أَيُّ لَيْلَةٍ لَيْلَةُ الْقَدْرِ، مَا أَقُولُ فِيهَا؟ قَالَ: قُولِي: اللَّهُمَّ إِنَّكَ عَفُوٌّ تُحِبُّ الْعَفْوَ فَاعْفُ عَنِّي »
->
-> *« Ô Messager d'Allah ! Si je sais quelle nuit est Laylat al-Qadr, que dois-je dire ? Il dit : Dis : Ô Allah, Tu es Pardonneur et Tu aimes le pardon, alors pardonne-moi. »*
-> — [At-Tirmidhi (3513) et Ibn Majah]
-
-> **'Aisha رضي الله عنها a dit :** « كَانَ رَسُولُ اللَّهِ ﷺ يَعْتَكِفُ الْعَشْرَ الأَوَاخِرَ مِنْ رَمَضَانَ حَتَّى تَوَفَّاهُ اللَّهُ »
+> **'Aisha رضي الله عنها a dit :** « أَنَّ النَّبِيَّ ﷺ كَانَ يَعْتَكِفُ الْعَشْرَ الأَوَاخِرَ مِنْ رَمَضَانَ حَتَّى تَوَفَّاهُ اللَّهُ »
 >
 > *« Le Prophète ﷺ faisait l'I'tikaf les dix derniers jours de Ramadan jusqu'à ce qu'Allah le rappelle à Lui. »*
 > — [Al-Bukhari (2026) et Muslim (1172)]
-
----
-
-## 🎓 Paroles des Savants
-
-> **Imam Malik ibn Anas** رحمه الله :
-> *« Laylat al-Qadr est dans les dix dernières nuits de Ramadan, et elle est plus probable dans les nuits impaires. Elle peut varier d'une année à l'autre. »*
-> — [Al-Mudawwana, Kitab As-Siyam]
-
-> **Ibn Rushd Al-Jadd** رحمه الله :
-> *« L'I'tikaf est une sunna mu'akkada (confirmée) dans les dix derniers jours de Ramadan. Sa condition est de rester dans la mosquée avec l'intention de se consacrer à l'adoration. »*
-> — [Al-Muqaddimât Al-Mumahhadât]
-
-> **Khalil ibn Ishaq** رحمه الله :
-> *« L'I'tikaf valide requiert : l'Islam, la raison, l'intention, la mosquée (préférablement où se fait la Jumu'a), et l'abstention de ce qui l'annule. »*
-> — [Mukhtasar Khalil]
-
-> **Ad-Dardir** رحمه الله :
-> *« La durée minimale de l'I'tikaf chez nous est d'un jour et une nuit. Le rapport intime l'annule absolument. »*
-> — [Ach-Charh Al-Kabir]
-
-> **Ibn Juzayy** رحمه الله :
-> *« L'I'tikaf des dix derniers jours commence après le Fajr du 21 Ramadan et se termine au coucher du soleil du dernier jour, pour compter dix nuits complètes. »*
-> — [Al-Qawanin Al-Fiqhiyya]
 
 ---
 
@@ -118,17 +89,15 @@ export const content = `# 📜 لَيْلَةُ القَدْرِ وَالاعْ�
 
 | Signe | Description |
 |-------|-------------|
-| Nuit calme | Ni trop chaude ni trop froide |
-| Lune brillante | La lune ressemble à un plateau |
-| Soleil le matin | Se lève sans rayons forts |
-| Paix intérieure | Sérénité dans le cœur |
+| Soleil le matin | Se lève blanc, sans rayons (Muslim 762) |
+| Lune | Se lève comme la moitié d'un plat (Muslim 1170) |
 
 #### Actes recommandés cette nuit
 
 | Acte | Priorité |
 |------|----------|
 | Prière de nuit (Qiyam) | ⭐⭐⭐ |
-| Du'a spécifique | ⭐⭐⭐ |
+| Invocations | ⭐⭐⭐ |
 | Récitation du Coran | ⭐⭐⭐ |
 | Repentir sincère | ⭐⭐⭐ |
 | Dhikr | ⭐⭐ |
@@ -194,16 +163,16 @@ L'**I'tikaf** est la retraite spirituelle dans une mosquée avec l'intention de 
 
 | École | Position |
 |-------|----------|
-| 🟢 **Hanafite** | Dans la mosquée uniquement |
-| 🟡 **Malikite** | Dans la mosquée, permis à la maison avec divergence |
-| 🔵 **Shafi'ite** | Dans la mosquée uniquement |
-| 🟣 **Hanbalite** | Permis dans un coin de la maison réservé à la prière |
+| 🟢 **Hanafite** | De préférence dans le coin de prière de sa maison |
+| 🟡 **Malikite** | Dans la mosquée uniquement |
+| 🔵 **Shafi'ite** | Dans la mosquée (avis retenu) |
+| 🟣 **Hanbalite** | Dans la mosquée uniquement |
 
 ### Entrée et sortie de l'I'tikaf
 
 | École | Entrée | Sortie |
 |-------|--------|--------|
-| 🟡 **Malikite** | Après le Fajr du 21 | Après Maghrib du dernier jour |
+| 🟡 **Malikite** | Avant le coucher du soleil du 20, pour inclure la 21ᵉ nuit | Au coucher du soleil du dernier jour ; il est recommandé de rester jusqu'à la prière de l'Aïd |
 
 ---
 
@@ -237,8 +206,8 @@ L'**I'tikaf** est la retraite spirituelle dans une mosquée avec l'intention de 
 |----------|--------|
 | Comment savoir si j'ai vécu Laylat al-Qadr ? | Vous ne le saurez peut-être pas. L'important est de l'avoir cherchée avec foi et espérance |
 | Puis-je faire l'I'tikaf un seul jour ? | 🟡 Malikites : durée minimale = 1 jour + 1 nuit. Moins est récompensé mais pas l'I'tikaf complet |
-| Une femme peut-elle faire l'I'tikaf chez elle ? | Divergence. Plupart : mosquée. Certains Hanbalites : coin de la maison |
-| Que dire pendant Laylat al-Qadr ? | اللَّهُمَّ إِنَّكَ عَفُوٌّ تُحِبُّ الْعَفْوَ فَاعْفُ عَنِّي |
+| Une femme peut-elle faire l'I'tikaf chez elle ? | Hanafites : de préférence dans le coin de prière de sa maison. 🟡 Malikites, shafiites et hanbalites : à la mosquée |
+| Que dire pendant Laylat al-Qadr ? | Multiplier les invocations, la prière et la demande de pardon. L'invocation « Allāhumma innaka 'afuwwun… » (at-Tirmidhī 3513) a une chaîne discutée |
 
 ---
 
@@ -300,17 +269,17 @@ C'est une question classique avec divergence :
 
 | École | Position |
 |-------|----------|
-| 🟡 **Malikite** | Mosquée uniquement (sauf divergence interne) |
-| 🟢 Hanafite | Mosquée uniquement |
-| 🔵 Shafi'ite | Mosquée uniquement |
-| 🟣 **Hanbalite** | Permis dans un **coin de la maison** dédié à la prière |
+| 🟡 **Malikite** | Mosquée uniquement |
+| 🟢 **Hanafite** | Permis, de préférence, dans le **coin de prière de la maison** |
+| 🔵 Shafi'ite | Mosquée (avis retenu) |
+| 🟣 Hanbalite | Mosquée uniquement |
 
 Options pour Aisha :
-1. **Suivre l'avis Hanbalite** : Désigner un coin de la maison pour l'adoration exclusive
+1. **Suivre l'avis hanafite** : Désigner un coin de prière de la maison et y rester
 2. **I'tikaf partiel** : Quelques heures par jour à la mosquée quand possible
 3. **Intensifier l'adoration à la maison** : Sans l'appeler I'tikaf
 
-> 💡 **Règle :** La majorité exige la mosquée. Mais l'avis Hanbalite permet à la femme de faire l'I'tikaf dans un **endroit dédié** de sa maison. Elle doit y rester et ne le quitter que pour les besoins essentiels.
+> 💡 **Règle :** La majorité, dont les malikites, exige la mosquée. Mais l'avis hanafite permet à la femme de faire l'I'tikaf dans le **coin de prière** de sa maison. Elle doit y rester et ne le quitter que pour les besoins essentiels.
 
 </details>
 
@@ -335,10 +304,8 @@ Les signes mentionnés dans les hadiths :
 
 | Signe | Description |
 |-------|-------------|
-| **Nuit calme** | Ni trop chaude ni trop froide |
-| **Soleil du matin** | Se lève blanc, sans rayons forts |
-| **Sérénité** | Paix intérieure particulière |
-| **Lune** | Ressemble à un demi-plateau |
+| **Soleil du matin** | Se lève blanc, sans rayons (Muslim 762) |
+| **Lune** | Se lève comme la moitié d'un plat (Muslim 1170) |
 
 Important à comprendre :
 - Ces signes sont **indicatifs**, pas définitifs
@@ -437,17 +404,17 @@ Pour Fatima :
 
 ---
 
-## 📝 Invocation de Laylat al-Qadr
+## 📝 Invocation
 
 <div dir="rtl">
 
-**اللَّهُمَّ إِنَّكَ عَفُوٌّ تُحِبُّ الْعَفْوَ فَاعْفُ عَنِّي**
+**﴿ رَبَّنَا إِنَّنَا آمَنَّا فَاغْفِرْ لَنَا ذُنُوبَنَا وَقِنَا عَذَابَ النَّارِ ﴾**
 
 </div>
 
-*Allâhumma innaka 'Afuwwun tuḥibbu-l-'afwa fa'fu 'annî.*
+*Rabbanâ innanâ âmannâ faghfir lanâ dhunûbanâ wa qinâ 'adhâba-n-nâr.*
 
-*Ô Allah, Tu es Pardonneur et Tu aimes le pardon, alors pardonne-moi.*
+*« Ô notre Seigneur, nous avons la foi ; pardonne-nous donc nos péchés, et protège-nous du châtiment du Feu. »* [Âl 'Imrân : 16] — l'invocation de « ceux qui implorent pardon juste avant l'aube » (Âl 'Imrân : 17)
 
 ---
 

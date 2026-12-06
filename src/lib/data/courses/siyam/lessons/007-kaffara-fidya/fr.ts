@@ -5,7 +5,7 @@
 
 export const content = `# 📜 الكَفَّارَةُ وَالفِدْيَةُ — L'Expiation et la Compensation
 
-> *« Allah a légiféré la kaffara pour purifier le péché et la fidya pour compenser l'incapacité, alliant justice et miséricorde. »*
+> La kaffara répare la rupture délibérée du jeûne ; la fidya compense l'incapacité de jeûner.
 
 ---
 
@@ -33,30 +33,6 @@ export const content = `# 📜 الكَفَّارَةُ وَالفِدْيَةُ
 
 ---
 
-## 🎓 Paroles des Savants
-
-> **Imam Malik ibn Anas** رحمه الله :
-> *« La kaffara est due pour le rapport intime volontaire en Ramadan. Celui qui mange ou boit intentionnellement ne doit que le rattrapage sans kaffara. »*
-> — [Al-Mudawwana, Kitab As-Siyam]
-
-> **Ibn Rushd Al-Jadd** رحمه الله :
-> *« Les savants ont divergé sur la kaffara pour autre que le rapport intime. Chez Malik, elle n'est due que pour le jimâ' (rapport). Chez Abu Hanifa, elle englobe tout annulatif intentionnel. »*
-> — [Bidayat Al-Mujtahid]
-
-> **Khalil ibn Ishaq** رحمه الله :
-> *« La kaffara est ordonnée : affranchir, puis jeûner deux mois consécutifs, puis nourrir soixante pauvres. Chaque jour rompu intentionnellement a sa propre kaffara. »*
-> — [Mukhtasar Khalil]
-
-> **Ad-Dardir** رحمه الله :
-> *« La fidya est d'un mudd par jour, soit environ 750 grammes de nourriture de base. Elle est due par celui qui ne peut jeûner et ne pourra jamais rattraper. »*
-> — [Ach-Charh Al-Kabir]
-
-> **Ibn Juzayy** رحمه الله :
-> *« La sagesse de la kaffara est de faire goûter à l'âme la difficulté pour l'empêcher de récidiver, tout en purifiant le péché commis. »*
-> — [Al-Qawanin Al-Fiqhiyya]
-
----
-
 ## 🔍 Analyse Linguistique
 
 | Terme Arabe | Translittération | Sens Littéral | Sens Technique |
@@ -77,24 +53,26 @@ export const content = `# 📜 الكَفَّارَةُ وَالفِدْيَةُ
 
 #### Définition
 
-La **kaffara** est une expiation obligatoire pour celui qui rompt intentionnellement le jeûne de Ramadan par un rapport intime, sans excuse valable.
+La **kaffara** est une expiation obligatoire pour celui qui rompt intentionnellement le jeûne de Ramadan sans excuse valable : par un rapport intime (toutes les écoles), ou en mangeant ou buvant volontairement (🟡 malikites et hanafites).
 
 #### Cas nécessitant la Kaffara
 
 | Acte | Kaffara requise ? |
 |------|-------------------|
 | Rapport intime intentionnel | ✅ Oui (unanimité) |
-| Manger/boire intentionnellement | 🟡 Non (Malikite) / Oui (Hanafite) |
+| Manger/boire intentionnellement | 🟡 Oui chez les malikites et les hanafites ; non chez les shafiites et les hanbalites |
 | Rupture par oubli | ❌ Non |
 | Rupture sous contrainte | ❌ Non |
 
-#### Les Trois Niveaux de la Kaffara (dans l'ordre)
+#### Les Trois Formes de la Kaffara
 
 | Niveau | Action | Détails |
 |--------|--------|---------|
 | **1er** | Affranchir un esclave | Inapplicable aujourd'hui |
 | **2ème** | Jeûner 60 jours consécutifs | Le plus courant |
 | **3ème** | Nourrir 60 pauvres | Si incapable de jeûner |
+
+> 🟡 Chez les malikites, le choix est libre entre ces trois formes, et nourrir soixante pauvres est la meilleure ; les autres écoles suivent l'ordre du hadith (al-Bukhārī 1936, Muslim 1111).
 
 **Règles du jeûne de 60 jours :**
 - Les jours doivent être **consécutifs**
@@ -117,8 +95,8 @@ La **fidya** est une compensation alimentaire due par celui qui ne peut pas jeû
 
 | Catégorie | Obligation |
 |-----------|------------|
-| Vieillard très âgé | Fidya uniquement |
-| Malade chronique incurable | Fidya uniquement |
+| Vieillard très âgé | Fidya uniquement (🟡 recommandée chez les malikites) |
+| Malade chronique incurable | Fidya uniquement (🟡 recommandée chez les malikites) |
 | Retard de Qada sans excuse | Fidya + Qada |
 
 #### Montant de la Fidya
@@ -144,7 +122,7 @@ La **fidya** est une compensation alimentaire due par celui qui ne peut pas jeû
 | École | Position |
 |-------|----------|
 | 🟢 **Hanafite** | Kaffara obligatoire |
-| 🟡 **Malikite** | Pas de Kaffara (Qada seulement) |
+| 🟡 **Malikite** | Kaffara obligatoire |
 | 🔵 **Shafi'ite** | Pas de Kaffara |
 | 🟣 **Hanbalite** | Pas de Kaffara |
 
@@ -154,17 +132,17 @@ La **fidya** est une compensation alimentaire due par celui qui ne peut pas jeû
 |-------|----------|
 | 🟢 **Hanafite** | 1 seule Kaffara pour le même Ramadan |
 | 🟡 **Malikite** | 1 Kaffara par jour rompu |
-| 🔵 **Shafi'ite** | 1 seule Kaffara pour le même Ramadan |
-| 🟣 **Hanbalite** | 1 seule Kaffara pour le même Ramadan |
+| 🔵 **Shafi'ite** | 1 Kaffara par jour rompu |
+| 🟣 **Hanbalite** | 1 Kaffara par jour rompu (avis retenu) |
 
 ### La fidya en argent
 
 | École | Position |
 |-------|----------|
 | 🟢 **Hanafite** | Argent permis |
-| 🟡 **Malikite** | Nourriture préférable, argent permis |
+| 🟡 **Malikite** | Nourriture ; la valeur en argent ne suffit pas selon l'avis de l'école |
 | 🔵 **Shafi'ite** | Nourriture obligatoire |
-| 🟣 **Hanbalite** | Nourriture préférable |
+| 🟣 **Hanbalite** | Nourriture obligatoire |
 
 ---
 
@@ -185,7 +163,7 @@ La **fidya** est une compensation alimentaire due par celui qui ne peut pas jeû
 
 | Erreur | Correction |
 |--------|------------|
-| Croire que manger intentionnellement nécessite la kaffara | Non chez les Malikites, seulement le Qada |
+| Croire que manger intentionnellement en Ramadan n'oblige qu'au rattrapage | 🟡 Chez les Malikites, il faut aussi la kaffara |
 | Penser qu'une seule kaffara suffit pour plusieurs jours | Chez les Malikites, 1 kaffara par jour |
 | Oublier que la kaffara est ordonnée (3 niveaux) | Suivre l'ordre : affranchir → jeûner → nourrir |
 | Confondre fidya et kaffara | Fidya = incapacité ; Kaffara = péché |
@@ -199,7 +177,7 @@ La **fidya** est une compensation alimentaire due par celui qui ne peut pas jeû
 |----------|--------|
 | Combien coûte la fidya aujourd'hui ? | Environ 5-7 € par jour (valeur d'un repas). Pour 30 jours : 150-210 € |
 | Puis-je donner la fidya à un membre de ma famille pauvre ? | Oui, tant qu'il n'est pas à votre charge |
-| J'ai rompu 3 jours par rapport intime, combien de kaffara ? | 🟡 Malikites : 3 kaffara (1/jour). Autres : 1 seule kaffara |
+| J'ai rompu 3 jours par rapport intime, combien de kaffara ? | 🟡 Malikites, shafiites et hanbalites : 3 kaffara (1 par jour). Hanafites : 1 seule kaffara |
 | Je suis trop pauvre pour payer la kaffara, que faire ? | En incapacité totale, la kaffara tombe (hadith de l'homme) |
 
 ---
@@ -223,14 +201,15 @@ La **fidya** est une compensation alimentaire due par celui qui ne peut pas jeû
 | Excuse valable | Aucune |
 | École concernée | Malikite vs autres |
 
-Chez les **Malikites**, manger intentionnellement sans excuse est un péché grave mais **n'entraîne pas la kaffara** (expiation majeure). Seuls les rapports intimes nécessitent la kaffara.
+Chez les **Malikites** et les **Hanafites**, manger intentionnellement en Ramadan sans excuse est un péché grave qui **entraîne la kaffara**, en plus du rattrapage. Chez les Shafi'ites et les Hanbalites, seul le rapport intime entraîne la kaffara.
 
 | École | Conséquence |
 |-------|-------------|
-| 🟡 Malikite | Qada + repentir sincère |
-| 🟢 Hanafite | Kaffara (selon certains avis) |
+| 🟡 Malikite | Qada + kaffara + repentir sincère |
+| 🟢 Hanafite | Qada + kaffara |
+| 🔵 Shafi'ite / 🟣 Hanbalite | Qada + repentir sincère |
 
-> 💡 **Règle :** Karim doit **rattraper ce jour** + faire un **repentir sincère** (tawba). Pas de kaffara chez les Malikites pour avoir mangé.
+> 💡 **Règle :** Chez les Malikites, Karim doit **rattraper ce jour**, accomplir la **kaffara** (de préférence nourrir soixante pauvres) et faire un **repentir sincère** (tawba).
 
 </details>
 
@@ -248,7 +227,7 @@ Chez les **Malikites**, manger intentionnellement sans excuse est un péché gra
 | Critère | Application |
 |---------|-------------|
 | Âge | 85 ans, incapacité permanente |
-| Type d'obligation | Fidya définitive |
+| Type d'obligation | Fidya (🟡 recommandée chez les malikites, obligatoire chez les autres écoles) |
 | Calcul | 1 mudd par jour |
 
 Pour calculer la fidya :
@@ -261,7 +240,7 @@ Pour calculer la fidya :
 | En nourriture | 30 × 750g = 22,5 kg de riz/blé |
 | En argent | 30 × 6-7 € = 180-210 € |
 
-> 💡 **Règle :** Hajja Aicha peut donner **22,5 kg de nourriture** ou l'équivalent en argent à des pauvres. Peut être donné à un seul pauvre ou réparti.
+> 💡 **Règle :** Hajja Aicha donne **22,5 kg de nourriture** à des pauvres, à un seul ou réparti. 🟡 Chez les malikites, la fidya se donne en nourriture ; l'équivalent en argent n'est accepté que chez les hanafites.
 
 </details>
 
@@ -288,8 +267,8 @@ C'est une question où les écoles divergent fortement :
 |-------|-------------------|
 | 🟡 **Malikite** | **3 kaffara** (1 par jour) |
 | 🟢 Hanafite | 1 seule kaffara |
-| 🔵 Shafi'ite | 1 seule kaffara |
-| 🟣 Hanbalite | 1 seule kaffara |
+| 🔵 Shafi'ite | 3 kaffara (1 par jour) |
+| 🟣 Hanbalite | 3 kaffara (1 par jour, avis retenu) |
 
 > 💡 **Règle Malikite :** Omar doit **3 kaffara** + rattraper les 3 jours. Chaque kaffara = jeûner 60 jours consécutifs OU nourrir 60 pauvres.
 
@@ -380,13 +359,13 @@ Pour Salma :
 
 <div dir="rtl">
 
-**اللَّهُمَّ اغْفِرْ لِي ذُنُوبِي، وَتَقَبَّلْ تَوْبَتِي وَكَفَّارَتِي، إِنَّكَ أَنْتَ الغَفُورُ الرَّحِيم**
+**اللَّهُمَّ إِنِّي ظَلَمْتُ نَفْسِي ظُلْمًا كَثِيرًا، وَلَا يَغْفِرُ الذُّنُوبَ إِلَّا أَنْتَ، فَاغْفِرْ لِي مَغْفِرَةً مِنْ عِنْدِكَ وَارْحَمْنِي، إِنَّكَ أَنْتَ الْغَفُورُ الرَّحِيمُ**
 
 </div>
 
-*Allâhumma-ghfir lî dhunûbî, wa taqabbal tawbatî wa kaffâratî, innaka anta-l-Ghafûru-r-Raḥîm.*
+*Allâhumma innî ẓalamtu nafsî ẓulman kathîran, wa lâ yaghfiru-dh-dhunûba illâ ant, faghfir lî maghfiratan min 'indika warḥamnî, innaka anta-l-Ghafûru-r-Raḥîm.*
 
-*Ô Allah, pardonne mes péchés, accepte mon repentir et mon expiation, Tu es certes le Pardonneur, le Miséricordieux.*
+*« Ô Allah, je me suis fait beaucoup de tort à moi-même, et nul ne pardonne les péchés en dehors de Toi. Accorde-moi un pardon venant de Toi et fais-moi miséricorde : Tu es le Pardonneur, le Très Miséricordieux. »* — enseignée par le Prophète ﷺ à Abū Bakr [al-Bukhārī (834), Muslim (2705)]
 
 ---
 

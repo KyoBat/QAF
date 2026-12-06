@@ -6,7 +6,7 @@
 
 export const content = `# 📜 الصِّيَامُ — Introduction au Jeûne
 
-> Le jeûne du mois de Ramadan est l'un des **cinq piliers de l'Islam**. Il purifie l'âme, élève le croyant vers la piété et forge sa volonté. Imam Malik رحمه الله a dit : *« Le jeûne est une école de patience et de maîtrise de soi. »*
+> Le jeûne du mois de Ramadan est l'un des **cinq piliers de l'Islam**. Il purifie l'âme, élève le croyant vers la piété et forge sa volonté.
 
 ---
 
@@ -48,21 +48,8 @@ export const content = `# 📜 الصِّيَامُ — Introduction au Jeûne
 
 | Source | Numéro | Statut |
 |--------|--------|--------|
-| **Ṣaḥīḥ Al-Bukhārī** | 8, 38, 1904, 1909 | ✅ Ṣaḥīḥ |
-| **Ṣaḥīḥ Muslim** | 16, 760, 1081, 1151 | ✅ Ṣaḥīḥ |
-| **Al-Muwaṭṭa'** | Kitāb aṣ-Ṣiyām | ✅ Ṣaḥīḥ |
-
----
-
-## 🎓 Paroles des Savants (أقوال العلماء)
-
-| Savant | Citation |
-|--------|----------|
-| **Imam Mālik** رحمه الله | *« Le jeûne est une adoration secrète entre le serviteur et son Seigneur, c'est pourquoi Allah l'a attribué à Lui-même. »* — *Al-Muwaṭṭa'* |
-| **Ibn Rushd al-Ḥafīd** رحمه الله | *« Le jeûne de Ramadan est un des piliers de l'Islam par consensus (ijmā') de la Ummah. »* — *Bidāyat al-Mujtahid* |
-| **Al-Qāḍī 'Iyāḍ** رحمه الله | *« Le jeûne est une école de patience (ṣabr) et de maîtrise de l'âme (mujāhadat an-nafs). »* — *Ikmāl al-Mu'lim* |
-| **Khalīl ibn Isḥāq** رحمه الله | *« Le jeûne est l'abstention avec intention des choses qui le rompent, de l'aube au coucher du soleil. »* — *Al-Mukhtaṣar* |
-| **Ibn 'Abd al-Barr** رحمه الله | *« Le consensus des savants s'est établi sur l'obligation du jeûne de Ramadan dès l'an 2 de l'Hégire. »* — *Al-Istidhkār* |
+| **Ṣaḥīḥ Al-Bukhārī** | 8, 38 | ✅ Ṣaḥīḥ |
+| **Ṣaḥīḥ Muslim** | 16, 760 | ✅ Ṣaḥīḥ |
 
 ---
 
@@ -128,9 +115,9 @@ Ici, le jeûne signifie l'abstention de **parler**.
 | Type | Statut | Exemples |
 |------|--------|----------|
 | **Obligatoire (فَرْض)** | Wājib | Ramadan, rattrapage (Qaḍā'), vœu (Nadhr) |
-| **Recommandé (مُسْتَحَبّ)** | Sunnah | Lundi/jeudi, jours blancs (13-14-15), 'Arafah |
+| **Recommandé (مُسْتَحَبّ)** | Sunnah | Lundi et jeudi, jours blancs (13-14-15), 'Arafah |
 | **Interdit (حَرَام)** | Ḥarām | Les deux 'Eids, jours de Tashrīq |
-| **Détestable (مَكْرُوه)** | Makrūh | Vendredi seul, samedi seul |
+| **Détestable (مَكْرُوه)** | Makrūh | Le vendredi seul (al-Bukhārī 1985, Muslim 1144) |
 
 ---
 
@@ -138,10 +125,10 @@ Ici, le jeûne signifie l'abstention de **parler**.
 
 | Question | 🟡 Malikite | 🟢 Hanafite | 🔵 Shafiite | 🟣 Hanbalite |
 |----------|-------------|-------------|-------------|--------------|
-| **Intention pour Ramadan** | Une seule pour tout le mois | Une seule suffit | Chaque nuit obligatoire | Chaque nuit obligatoire |
-| **Moment de l'intention** | Avant le Fajr | Avant le Fajr (obligatoire) / Avant Zawāl (Nafl) | Avant le Fajr | Avant le Fajr |
-| **Eau avalée involontairement** | N'annule pas | Annule le jeûne | Annule le jeûne | Annule le jeûne |
-| **Kaffāra pour manger volontairement** | Oui | Non (Qaḍā' seul) | Non (Qaḍā' seul) | Non (Qaḍā' seul) |
+| **Intention pour Ramadan** | Une seule pour tout le mois | Une pour chaque jour | Chaque nuit obligatoire | Chaque nuit (avis retenu) |
+| **Moment de l'intention** | Avant le Fajr | De la veille jusqu'avant la mi-journée | Avant le Fajr | Avant le Fajr |
+| **Eau avalée involontairement (ablutions)** | Rattrapage (Qaḍā') | Rattrapage (Qaḍā') | N'annule pas, sans excès | N'annule pas |
+| **Kaffāra pour manger volontairement** | Oui | Oui | Non (Qaḍā' seul) | Non (Qaḍā' seul) |
 
 > 💡 **Spécificité Malikite** : Une seule intention au début de Ramadan suffit pour tout le mois, car le jeûne de Ramadan est considéré comme une adoration continue (عبادة متصلة).
 
@@ -155,7 +142,7 @@ Ici, le jeûne signifie l'abstention de **parler**.
 | ✈️ **Voyage en avion** | Jour très court/long | Suivre les horaires de la ville de départ/arrivée |
 | 🏥 **Prises de sang** | Rompt le jeûne ? | 🟡 Non selon les Malikites (n'est pas nourriture) |
 | 💉 **Injections médicales** | Intraveineuse/intramusculaire ? | 🟡 N'annule pas si non nutritive |
-| 🌍 **Pays nordiques** | Journée de 20h+ | Suivre le pays le plus proche ou La Mecque |
+| 🌍 **Pays nordiques** | Journée de 20h+ | Jeûner selon les horaires locaux ; qui ne le supporte pas rompt et rattrape plus tard |
 
 ---
 
@@ -176,9 +163,9 @@ Ici, le jeûne signifie l'abstention de **parler**.
 | Question | Réponse |
 |----------|---------|
 | Peut-on jeûner sans avoir mangé au Suhūr ? | Oui, le Suhūr est **recommandé** (Sunnah) mais pas obligatoire. Le jeûne reste valide sans lui |
-| Si j'oublie de faire l'intention la nuit, mon jeûne est-il valide ? | 🟡 Selon les **Malikites** : Non, l'intention avant le Fajr est obligatoire pour Ramadan. Pour le surérogatoire, elle peut être faite avant le Zawāl |
-| Le jeûne est-il valide si on se réveille en état de Janāba ? | Oui, à l'unanimité. Le Prophète ﷺ se réveillait parfois en état de Janāba puis faisait le Ghusl et jeûnait |
-| Les enfants doivent-ils jeûner ? | Non obligatoire avant la puberté, mais **recommandé** de les habituer progressivement dès 7 ans |
+| Si j'oublie de faire l'intention la nuit, mon jeûne est-il valide ? | 🟡 Selon les **Malikites** : oui si l'intention a été faite au début du mois, car elle couvre tout Ramadan ; sans aucune intention avant l'aube, le jeûne de Ramadan n'est pas valide |
+| Le jeûne est-il valide si on se réveille en état de Janāba ? | Oui. L'aube surprenait parfois le Prophète ﷺ en état de Janāba ; il faisait le Ghusl et jeûnait (al-Bukhārī 1926, Muslim 1109) |
+| Les enfants doivent-ils jeûner ? | Non obligatoire avant la puberté, mais **recommandé** de les y habituer progressivement : les Compagnons faisaient jeûner leurs enfants le jour de 'Āshūrā' (al-Bukhārī 1960) |
 
 ---
 
@@ -246,7 +233,7 @@ Ici, le jeûne signifie l'abstention de **parler**.
 | Critère | Application |
 |---------|-------------|
 | Obligation | Le jeûne n'est obligatoire qu'après la puberté |
-| Éducation | L'habituer progressivement dès 7 ans est recommandé |
+| Éducation | L'habituer progressivement, comme les Compagnons (al-Bukhārī 1960) |
 | Santé | Adapter selon sa capacité (demi-journée, quelques heures) |
 | Récompense | L'enfant est récompensé pour son jeûne même s'il n'est pas obligatoire |
 
@@ -269,12 +256,11 @@ Ici, le jeûne signifie l'abstention de **parler**.
 
 | Critère | Application |
 |---------|-------------|
-| Avis 1 | Suivre les horaires locaux (position majoritaire) |
-| Avis 2 | Suivre les horaires du pays musulman le plus proche |
-| Avis 3 | Suivre les horaires de La Mecque |
-| Fatwa | Les assemblées de fiqh contemporaines permettent l'adaptation |
+| Avis majoritaire | Suivre les horaires locaux tant que le jour et la nuit se distinguent |
+| Difficulté réelle | Celui qui ne peut pas tenir rompt le jeûne et rattrape plus tard |
+| Avis minoritaire | Suivre les horaires de La Mecque ou du pays le plus proche |
 
-> 💡 **Règle :** Si les journées sont extrêmement longues (18h+) et causent une difficulté réelle, les savants contemporains autorisent de suivre les horaires de La Mecque ou du pays musulman le plus proche à latitude modérée.
+> 💡 **Règle :** Selon la majorité des savants contemporains, on jeûne selon les horaires locaux dès lors que le jour et la nuit se distinguent. Celui que la longueur du jour met réellement en difficulté rompt son jeûne et le rattrape à une période plus courte, comme le malade.
 
 </details>
 
@@ -327,6 +313,8 @@ Ici, le jeûne signifie l'abstention de **parler**.
 > **اللَّهُمَّ أَعِنَّا عَلَى ذِكْرِكَ وَشُكْرِكَ وَحُسْنِ عِبَادَتِكَ**
 >
 > *« Ô Allah, aide-nous à T'évoquer, Te remercier et T'adorer de la meilleure façon. »*
+>
+> — Invocation enseignée par le Prophète ﷺ à Mu'ādh, ici au pluriel [Abū Dāwūd (1522)]
 
 > **اللَّهُمَّ بَلِّغْنَا رَمَضَانَ وَأَعِنَّا عَلَى صِيَامِهِ وَقِيَامِهِ**
 >

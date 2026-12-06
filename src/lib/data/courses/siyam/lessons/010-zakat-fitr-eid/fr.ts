@@ -1,9 +1,9 @@
 export const content = `
 # 📜 زَكَاةُ الْفِطْرِ وَصَلَاةُ الْعِيدِ — Zakat Al-Fitr et Fête de l'Aïd
 
-> « طَهُورًا لِلصَّائِمِ مِنَ اللَّغْوِ وَالرَّفَثِ وَطُعْمَةً لِلْمَسَاكِينِ »
-> *« Une purification pour le jeûneur des paroles futiles et indécentes, et une nourriture pour les pauvres »*
-> — Hadith rapporté par Abou Dawoud
+> « فَرَضَ رَسُولُ اللَّهِ ﷺ زَكَاةَ الْفِطْرِ طُهْرَةً لِلصَّائِمِ مِنَ اللَّغْوِ وَالرَّفَثِ، وَطُعْمَةً لِلْمَسَاكِينِ »
+> *« Le Messager d'Allah ﷺ a prescrit la Zakat al-Fitr comme purification pour le jeûneur des paroles futiles et indécentes, et comme nourriture pour les pauvres »* — Ibn 'Abbās
+> — Abou Dawoud (1609), jugé bon par tous les vérificateurs
 
 ---
 
@@ -32,34 +32,6 @@ export const content = `
 > عَنْ أَنَسٍ رَضِيَ اللَّهُ عَنْهُ: « قَدِمَ رَسُولُ اللَّهِ ﷺ الْمَدِينَةَ وَلَهُمْ يَوْمَانِ يَلْعَبُونَ فِيهِمَا فَقَالَ: مَا هَذَانِ الْيَوْمَانِ؟ قَالُوا: كُنَّا نَلْعَبُ فِيهِمَا فِي الْجَاهِلِيَّةِ. فَقَالَ: إِنَّ اللَّهَ قَدْ أَبْدَلَكُمْ بِهِمَا خَيْرًا مِنْهُمَا: يَوْمَ الْأَضْحَى وَيَوْمَ الْفِطْرِ »
 > *Anas rapporte : « Le Prophète ﷺ arriva à Médine alors que les gens y célébraient deux jours. Il demanda : "Que sont ces deux jours ?" Ils répondirent : "Nous les célébrions à l'époque préislamique." Il dit : "Allah vous les a remplacés par deux jours meilleurs : le jour d'Al-Adha et le jour d'Al-Fitr" »*
 > — Abou Dawoud (1134)
-
----
-
-## 🎓 Paroles des Savants
-
-### Imam Malik ibn Anas (m. 179 H)
-*« La Zakat Al-Fitr est obligatoire pour tout musulman qui possède un sa' au-delà de sa nourriture et celle de sa famille pour le jour et la nuit de l'Aïd. Elle doit être acquittée avant la prière de l'Aïd. »*
-— Al-Muwatta', Kitab Az-Zakat
-
-### Ibn Al-Qasim (m. 191 H)
-*« Malik m'a dit : la Zakat Al-Fitr se donne des aliments du pays. Si le blé est la nourriture principale, on donne du blé. Si ce sont les dattes, on donne des dattes. C'est un sa' par personne, et cela concerne aussi le fœtus selon l'avis préféré. »*
-— Al-Mudawwana
-
-### Ibn Rushd Al-Jadd (m. 520 H)
-*« La Zakat Al-Fitr a deux sagesses : purifier le jeûneur des manquements, et réjouir les pauvres le jour de l'Aïd afin qu'ils ne mendient pas. C'est pourquoi il est recommandé de la donner la veille ou le matin de l'Aïd avant la prière. »*
-— Al-Muqaddimat Al-Mumahhadat
-
-### Al-Qadi 'Iyad (m. 544 H)
-*« Le jour de l'Aïd est un jour de joie, de gratitude et de rappel d'Allah. Le musulman y manifeste sa reconnaissance pour avoir pu accomplir le jeûne. Le Takbir commence dès le coucher du soleil de la nuit de l'Aïd jusqu'à la prière. »*
-— Ikmal Al-Mu'lim
-
-### Ibn Juzayy Al-Kalbi (m. 741 H)
-*« La Zakat Al-Fitr est obligatoire par consensus. Sa quantité est d'un sa' prophétique qui équivaut à quatre mudds. Elle est due pour soi-même et pour ceux dont on a la charge : épouse, enfants, parents indigents et serviteurs. »*
-— Al-Qawanin Al-Fiqhiyya
-
-### Cheikh Ahmad Zarruq (m. 899 H)
-*« Le sens profond de Zakat Al-Fitr est de clôturer le mois béni par un acte de générosité qui unit la communauté. Le riche et le pauvre partagent ensemble la joie de l'Aïd, manifestant l'égalité devant Allah. »*
-— Sharh Risalat Ibn Abi Zayd
 
 ---
 
@@ -105,7 +77,7 @@ La **Zakat Al-Fitr** (زكاة الفطر) est une aumône **obligatoire** presc
 2. **L'épouse** : selon la majorité des savants
 3. **Les enfants** : y compris les tout-petits
 4. **Les parents indigents** : s'ils sont à charge
-5. **Le fœtus** : recommandé chez les Malikites (obligatoire chez les Hanbalites)
+5. **Le fœtus** : non obligatoire dans les quatre écoles ; les hanbalites le recommandent
 6. **Les domestiques** : si musulmans et à charge
 
 ### La Quantité Prescrite
@@ -137,8 +109,8 @@ La quantité est d'**un sa' prophétique** par personne :
 
 | Période | Statut |
 |---------|--------|
-| **Avant le Ramadan** | Non valide |
-| **Pendant le Ramadan** | Permis (jusqu'à 2 jours avant chez les Malikites) |
+| **Avant le Ramadan** | Non valide (sauf chez les hanafites) |
+| **Pendant le Ramadan** | 🟡 Malikites et hanbalites : seulement un ou deux jours avant l'Aïd, comme le faisaient les Compagnons (al-Bukhārī 1511) ; shafiites : dès le début du mois |
 | **La nuit de l'Aïd** | Recommandé |
 | **Avant la prière de l'Aïd** | Obligatoire (temps optimal) |
 | **Après la prière** | Péché mais reste due (sadaqa ordinaire) |
@@ -159,9 +131,9 @@ L'**Aïd Al-Fitr** (عيد الفطر) est l'une des deux fêtes prescrites en I
 
 ### Le Takbir de l'Aïd
 
-Le Takbir commence **au coucher du soleil** de la nuit de l'Aïd et se poursuit jusqu'à l'arrivée de l'imam pour la prière.
+🟡 Chez les malikites, le Takbir commence **en sortant vers le lieu de prière**, le matin de l'Aïd ; chez les shafiites et les hanbalites, **dès le coucher du soleil** la veille. Il se poursuit jusqu'au début de la prière. Allah dit : ﴿ afin que vous en complétiez le nombre et que vous proclamiez la grandeur d'Allah pour vous avoir guidés ﴾ [Al-Baqara : 185]
 
-**Formule du Takbir :**
+**Formule du Takbir** (aucune formule n'est fixée par un hadith ; celle-ci est rapportée de Compagnons comme Ibn Mas'ūd) :
 > « اللهُ أَكْبَرُ اللهُ أَكْبَرُ، لَا إِلَهَ إِلَّا اللهُ، وَاللهُ أَكْبَرُ اللهُ أَكْبَرُ، وَلِلَّهِ الْحَمْدُ »
 > *« Allah est le plus Grand, Allah est le plus Grand. Nulle divinité sauf Allah. Allah est le plus Grand, Allah est le plus Grand, et à Allah appartient la louange »*
 
@@ -174,8 +146,8 @@ Le Takbir commence **au coucher du soleil** de la nuit de l'Aïd et se poursuit 
 **Lieu :** En plein air (مصلى) de préférence, ou à la mosquée si nécessaire.
 
 **Description :**
-1. **Première Rak'a** : 7 Takbirat (en plus du Takbir d'ouverture) avant la Fatiha
-2. **Deuxième Rak'a** : 5 Takbirat (en plus du Takbir de relèvement) avant la Fatiha
+1. **Première Rak'a** : 7 Takbirat avant la Fatiha ; 🟡 chez les malikites, le Takbir d'ouverture compris (chez les shafiites, en plus de lui)
+2. **Deuxième Rak'a** : 5 Takbirat avant la Fatiha, en plus du Takbir de relèvement
 3. **Khutba** : Deux sermons **après** la prière (contrairement au Jumu'a)
 
 **Sourates recommandées :**
@@ -191,9 +163,8 @@ Le Takbir commence **au coucher du soleil** de la nuit de l'Aïd et se poursuit 
 | **Se parfumer** | Utiliser du parfum (pour les hommes) |
 | **Beaux vêtements** | Porter ses plus beaux habits |
 | **Manger avant la prière** | Quelques dattes (nombre impair) |
-| **Aller à pied** | Se rendre au Mussalla en marchant |
 | **Changer de chemin** | Revenir par un autre itinéraire |
-| **Félicitations** | Dire « تَقَبَّلَ اللهُ مِنَّا وَمِنْكُمْ » |
+| **Félicitations** | Dire « تَقَبَّلَ اللهُ مِنَّا وَمِنْكُمْ », comme le faisaient les Compagnons |
 | **Visiter la famille** | Maintenir les liens de parenté |
 
 ---
@@ -206,17 +177,15 @@ Le Takbir commence **au coucher du soleil** de la nuit de l'Aïd et se poursuit 
 |--------|-----------|-----------|------------|------------|
 | **Statut** | Wajib (obligatoire) | Sunna Mu'akkada | Sunna Mu'akkada | Fard Kifaya |
 | **Pour les femmes** | Permis sans obligation | Permis | Recommandé | Permis |
-| **Rattrapage individuel** | Non | Non | Oui (recommandé) | Oui (recommandé) |
-| **Sans imam** | Non valide | Non valide | Valide seul | Valide seul |
 
 ### Sur le Nombre de Takbirat
 
 | École | 1ère Rak'a | 2ème Rak'a | Total |
 |-------|------------|------------|-------|
-| 🟢 Hanafi | 3 (avant Fatiha) | 3 (après sourate) | 6 |
-| 🟡 Maliki | 7 (avant Fatiha) | 5 (avant Fatiha) | 12 |
-| 🔵 Shafi'i | 7 (avant Fatiha) | 5 (avant Fatiha) | 12 |
-| 🟣 Hanbali | 6 (après Fatiha) | 5 (après Fatiha) | 11 |
+| 🟢 Hanafi | 3 en plus de l'ouverture (avant la Fatiha) | 3 (après la récitation) | 6 |
+| 🟡 Maliki | 7, ouverture comprise (avant la Fatiha) | 5 en plus du relèvement (avant la Fatiha) | 11 + ouverture |
+| 🔵 Shafi'i | 7 en plus de l'ouverture (avant la Fatiha) | 5 en plus du relèvement (avant la Fatiha) | 12 |
+| 🟣 Hanbali | 6 en plus de l'ouverture (avant la Fatiha) | 5 en plus du relèvement (avant la Fatiha) | 11 |
 
 ### Sur la Valeur Monétaire de Zakat Al-Fitr
 
@@ -254,7 +223,7 @@ Permis si les pauvres du pays d'origine sont plus nécessiteux, à condition que
 Permis en cas de nécessité (grande affluence, plusieurs communautés).
 
 **4. La femme peut-elle prier l'Aïd seule à la maison ?**
-Selon l'avis Shafi'ite et Hanbalite, oui c'est recommandé. Selon les Malikites et Hanafites, non car c'est une prière communautaire.
+Les écoles divergent : les shafiites le recommandent à qui a manqué la prière en groupe ; chez les hanafites, elle ne se prie qu'en groupe. La Sunna est que les femmes assistent à la prière de l'Aïd (al-Bukhārī 324, Muslim 890).
 
 ---
 
@@ -266,7 +235,7 @@ Selon l'avis Shafi'ite et Hanbalite, oui c'est recommandé. Selon les Malikites 
 | Oublier de compter certains membres de la famille | Inclure tous : enfants, épouse, parents à charge, même le nouveau-né |
 | Donner moins d'un sa' par personne | Chaque personne nécessite **un sa' complet** (~2,5 kg) |
 | Prier l'Aïd sans Ghusl | Le Ghusl est une Sunna fortement recommandée |
-| Faire le Takbir seulement le matin de l'Aïd | Le Takbir commence **dès le coucher du soleil** la veille |
+| Ne pas faire le Takbir | 🟡 Chez les malikites, il commence en sortant vers la prière ; chez les shafiites et les hanbalites, dès le coucher du soleil la veille |
 | Prononcer le Takbir silencieusement | Le Takbir se prononce **à voix haute** |
 | Jeûner le jour de l'Aïd | Le jeûne est **strictement interdit** (haram) le jour de l'Aïd |
 | Manger avant la prière de l'Aïd Al-Adha | Sunna de manger **avant** pour Fitr, **après** pour Adha |
@@ -284,7 +253,7 @@ Selon l'avis Shafi'ite et Hanbalite, oui c'est recommandé. Selon les Malikites 
 | Le père doit-il payer pour ses enfants adultes ? | Non, sauf s'ils sont encore à sa charge |
 | Peut-on regrouper plusieurs Zakat pour un seul pauvre ? | Oui, un pauvre peut recevoir la Zakat de plusieurs personnes |
 | La prière de l'Aïd remplace-t-elle le Fajr ? | Non, le Fajr reste obligatoire et distinct |
-| Que faire si on manque la prière de l'Aïd ? | Malikites : ne se rattrape pas. Shafi'ites/Hanbalites : on peut la prier seul |
+| Que faire si on manque la prière de l'Aïd ? | Divergence : les shafiites et les hanbalites permettent de la prier seul ; les hanafites ne la prient qu'en groupe |
 | Les enfants doivent-ils assister à la prière ? | Recommandé pour les habituer, même s'ils ne prient pas encore |
 
 ---
@@ -376,13 +345,13 @@ Solution pratique :
 | Validité | Toujours due |
 
 Ce que dit le hadith :
-> « Celui qui l'acquitte avant la prière, c'est une Zakat acceptée. Celui qui l'acquitte après, c'est une aumône ordinaire. » (Abu Dawud)
+> « Celui qui l'acquitte avant la prière, c'est une Zakat acceptée. Celui qui l'acquitte après, c'est une aumône ordinaire. » (Abū Dāwūd 1609, jugé bon)
 
 | Situation | Statut |
 |-----------|--------|
 | Avant la prière | ✅ Zakat al-Fitr complète |
-| Après la prière (oubli) | ⚠️ Reste due mais avec péché |
-| Après l'Aïd (volontaire) | ❌ Péché + sadaqa ordinaire |
+| Après la prière (oubli) | ⚠️ Reste due ; c'est une aumône ordinaire (Abū Dāwūd 1609) |
+| Retard volontaire | ❌ Péché, et elle reste due |
 
 Pour Karim :
 - Il doit **payer immédiatement**
@@ -461,7 +430,7 @@ Le Prophète ﷺ a interdit le jeûne ces deux jours, qu'il soit obligatoire ou 
 
 ## 💭 Réflexion
 
-> *L'Aïd al-Fitr est une récompense divine pour un mois de jeûne. La Zakat al-Fitr unit la communauté : les riches partagent avec les pauvres pour que tous puissent célébrer ensemble. Le Prophète ﷺ a voulu que personne ne mendie ce jour-là. Cette sagesse sociale de l'Islam montre que la spiritualité et la solidarité sont inséparables. Donnons généreusement et célébrons la miséricorde d'Allah.*
+> *L'Aïd al-Fitr est une récompense divine pour un mois de jeûne. La Zakat al-Fitr unit la communauté : les riches partagent avec les pauvres pour que tous puissent célébrer ensemble. Cette sagesse sociale de l'Islam montre que la spiritualité et la solidarité sont inséparables. Donnons généreusement et célébrons la miséricorde d'Allah.*
 
 ---
 
@@ -478,7 +447,7 @@ Le Prophète ﷺ a interdit le jeûne ces deux jours, qu'il soit obligatoire ou 
 
 - [ ] **Acquitter** la Zakat Al-Fitr (peut être fait 1-2 jours avant)
 - [ ] **S'assurer** qu'elle parviendra aux pauvres avant la prière
-- [ ] **Commencer** le Takbir dès le coucher du soleil
+- [ ] **Commencer** le Takbir : dès le coucher du soleil (shafiites, hanbalites) ; 🟡 en sortant vers la prière le lendemain (malikites)
 - [ ] **Préparer** ses vêtements pour le lendemain
 
 ### Le Matin de l'Aïd
@@ -487,7 +456,6 @@ Le Prophète ﷺ a interdit le jeûne ces deux jours, qu'il soit obligatoire ou 
 - [ ] **Revêtir** ses plus beaux habits
 - [ ] **Manger** quelques dattes (nombre impair) avant de sortir
 - [ ] **Partir tôt** au lieu de prière en disant le Takbir
-- [ ] **Aller à pied** si possible
 - [ ] **Accomplir** la prière avec l'imam
 - [ ] **Écouter** les deux Khutbas
 - [ ] **Revenir** par un chemin différent
@@ -500,24 +468,15 @@ Le Prophète ﷺ a interdit le jeûne ces deux jours, qu'il soit obligatoire ou 
 
 <div style="text-align: center; font-size: 1.3em; margin: 20px 0;">
 
-**دُعَاءُ يَوْمِ الْعِيدِ**
+**﴿ وَلِتُكْمِلُوا الْعِدَّةَ وَلِتُكَبِّرُوا اللَّهَ عَلَىٰ مَا هَدَاكُمْ وَلَعَلَّكُمْ تَشْكُرُونَ ﴾**
 
-اللَّهُمَّ تَقَبَّلْ مِنَّا صِيَامَنَا وَقِيَامَنَا وَصَالِحَ أَعْمَالِنَا
-
-اللَّهُمَّ اجْعَلْنَا مِنَ الْفَائِزِينَ فِي هَذَا الشَّهْرِ الْكَرِيمِ
-
-وَمِنَ الْمَقْبُولِينَ الَّذِينَ غُفِرَ لَهُمْ ذُنُوبُهُمْ
-
-اللَّهُمَّ أَعِدْهُ عَلَيْنَا وَنَحْنُ فِي صِحَّةٍ وَعَافِيَةٍ وَإِيمَانٍ وَأَمَانٍ
-
-تَقَبَّلَ اللهُ مِنَّا وَمِنْكُمْ، وَكُلُّ عَامٍ وَأَنْتُمْ بِخَيْرٍ
+تَقَبَّلَ اللهُ مِنَّا وَمِنْكُمْ
 
 </div>
 
-*Ô Allah, accepte de nous notre jeûne, nos prières nocturnes et nos œuvres pieuses.*
-*Ô Allah, fais de nous des gagnants en ce mois béni, et de ceux dont les péchés sont pardonnés.*
-*Ô Allah, fais-nous revivre ce mois dans la santé, la foi et la sécurité.*
-*Qu'Allah accepte de nous et de vous. Bonne fête à tous.*
+*« Afin que vous en complétiez le nombre et que vous proclamiez la grandeur d'Allah pour vous avoir guidés, et afin que vous soyez reconnaissants ! »* [Al-Baqara : 185]
+
+*« Qu'Allah accepte de nous et de vous » : la salutation que les Compagnons échangeaient le jour de l'Aïd.*
 
 ---
 

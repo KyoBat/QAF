@@ -5,7 +5,7 @@
 
 export const content = `# 📜 صِيَامُ التَّطَوُّعِ — Le Jeûne Surérogatoire
 
-> *« Le jeûne volontaire rapproche le serviteur de son Seigneur et multiplie ses récompenses au-delà de toute mesure. »*
+> Le jeûne volontaire rapproche le serviteur de son Seigneur.
 
 ---
 
@@ -42,30 +42,6 @@ export const content = `# 📜 صِيَامُ التَّطَوُّعِ — Le Je
 
 ---
 
-## 🎓 Paroles des Savants
-
-> **Imam Malik ibn Anas** رحمه الله :
-> *« Le jeûne volontaire est parmi les meilleures adorations. Les jours les plus méritoires sont : 'Arafat, 'Achoura et les six jours de Shawwal. »*
-> — [Al-Mudawwana, Kitab As-Siyam]
-
-> **Ibn Rushd Al-Jadd** رحمه الله :
-> *« Les jeûnes recommandés sont nombreux et leurs mérites sont attestés par les hadiths authentiques. Le serviteur doit en accomplir selon sa capacité. »*
-> — [Al-Muqaddimât Al-Mumahhadât]
-
-> **Khalil ibn Ishaq** رحمه الله :
-> *« Le jeûne surérogatoire requiert l'intention depuis la nuit chez nous (Malikites), contrairement aux autres écoles qui permettent l'intention en journée. »*
-> — [Mukhtasar Khalil]
-
-> **Ad-Dardir** رحمه الله :
-> *« Il est permis de rompre un jeûne surérogatoire, mais il est recommandé de le rattraper. C'est une différence avec l'obligatoire. »*
-> — [Ach-Charh As-Saghir]
-
-> **Ibn Juzayy** رحمه الله :
-> *« Le meilleur jeûne après Ramadan est le mois de Muharram, et le meilleur rythme de jeûne est celui de Dawud : un jour sur deux. »*
-> — [Al-Qawanin Al-Fiqhiyya]
-
----
-
 ## 🔍 Analyse Linguistique
 
 | Terme Arabe | Translittération | Sens Littéral | Sens Technique |
@@ -83,6 +59,8 @@ export const content = `# 📜 صِيَامُ التَّطَوُّعِ — Le Je
 
 ### Les Six Jours de Shawwal
 
+> 🟡 **Position malikite :** Mālik ne les jeûnait pas et rapporte dans Al-Muwaṭṭa' n'avoir vu aucun savant de Médine les jeûner ; il craignait qu'on les rattache à Ramadan. Al-Qāḍī 'Iyāḍ explique que cette réserve vise les jours accolés à l'Aïd ; jeûnés séparément, ils restent conformes au hadith (Muslim 1164).
+
 **Mérite exceptionnel :**
 - Ramadan (30 jours) × 10 = 300 jours
 - 6 jours de Shawwal × 10 = 60 jours
@@ -93,7 +71,7 @@ export const content = `# 📜 صِيَامُ التَّطَوُّعِ — Le Je
 | Moment | N'importe quand en Shawwal |
 | Consécutivité | Non obligatoire |
 | Avant le Qada | Qada d'abord recommandé |
-| Premier jour | Après l'Eid (2ème Shawwal) |
+| Premier jour | Jamais le jour de l'Aïd ; 🟡 chez les malikites, mieux vaut ne pas les accoler à l'Aïd |
 
 ### Le Jour de 'Arafat (9 Dhul-Hijja)
 
@@ -104,17 +82,18 @@ export const content = `# 📜 صِيَامُ التَّطَوُّعِ — Le Je
 
 ### Le Jour de 'Achoura (10 Muharram)
 
-**Mérite :** Expie les péchés de l'année précédente.
+**Mérite :** Expie les péchés de l'année précédente (Muslim 1162).
 
 | Option | Jours jeûnés | Niveau |
 |--------|--------------|--------|
-| **Meilleure** | 9, 10 et 11 Muharram | Complet |
-| **Recommandée** | 9 et 10 Muharram | Sunna confirmée |
-| **Acceptable** | 10 Muharram seul | Permis mais déconseillé |
+| **Recommandée** | 9 et 10 Muharram | « Si je suis encore en vie l'an prochain, je jeûnerai le neuvième » (Muslim 1134) |
+| **Valable** | 10 Muharram seul | Le mérite est acquis (Muslim 1162) |
 
 ### Les Jours Blancs (13, 14, 15 de chaque mois)
 
-> **Le Prophète ﷺ a dit :** « Le jeûne de trois jours par mois équivaut au jeûne de toute l'année. » [Al-Bukhari (1979)]
+> **Le Prophète ﷺ a dit :** « Jeûne trois jours par mois, car la bonne action vaut dix fois autant : c'est comme jeûner toute l'année. » [Al-Bukhari (1976)]
+>
+> Les 13, 14 et 15 du mois : at-Tirmidhī (761), an-Nasā'ī (2422), jugés bons par tous les vérificateurs.
 
 **Calcul :** 3 jours × 10 = 30 jours/mois × 12 = 360 jours = 1 année
 
@@ -124,7 +103,7 @@ export const content = `# 📜 صِيَامُ التَّطَوُّعِ — Le Je
 
 ### Le Jeûne de Dawud عليه السلام
 
-> **Le Prophète ﷺ a dit :** « Le jeûne le plus aimé d'Allah est le jeûne de Dawud : il jeûnait un jour et mangeait un jour. » [Al-Bukhari (1979)]
+> **Le Prophète ﷺ a dit :** « Le jeûne le plus aimé d'Allah est le jeûne de Dawud : il jeûnait un jour et mangeait un jour. » [Al-Bukhari (1131), Muslim (1159)]
 
 ### Les Jours Interdits au Jeûne
 
@@ -134,7 +113,7 @@ export const content = `# 📜 صِيَامُ التَّطَوُّعِ — Le Je
 | 'Eid Al-Adha | ❌ Haram |
 | Jours de Tashriq (11-13 Dhul-Hijja) | ❌ Haram (sauf pèlerin sans sacrifice) |
 | Vendredi seul | ⚠️ Makruh |
-| Jour du doute (30 Sha'ban) | ❌ Interdit |
+| Jour du doute (30 Sha'ban) | ❌ Interdit de le jeûner pour Ramadan ; permis à qui a l'habitude de jeûner ce jour (al-Bukhārī 1914) |
 
 ---
 
@@ -153,10 +132,10 @@ export const content = `# 📜 صِيَامُ التَّطَوُّعِ — Le Je
 
 | École | Position | Rattrapage ? |
 |-------|----------|--------------|
-| 🟢 **Hanafite** | Permis | Rattrapage obligatoire |
-| 🟡 **Malikite** | Permis | Rattrapage recommandé |
-| 🔵 **Shafi'ite** | Permis | Pas de rattrapage |
-| 🟣 **Hanbalite** | Permis sans excuse | Pas de rattrapage |
+| 🟢 **Hanafite** | Pas sans excuse | Rattrapage obligatoire |
+| 🟡 **Malikite** | Interdit sans excuse | Rattrapage obligatoire si rompu sans excuse |
+| 🔵 **Shafi'ite** | Permis | Rattrapage recommandé |
+| 🟣 **Hanbalite** | Permis | Rattrapage recommandé |
 
 ---
 
@@ -189,7 +168,7 @@ export const content = `# 📜 صِيَامُ التَّطَوُّعِ — Le Je
 | Question | Réponse |
 |----------|--------|
 | Puis-je jeûner les 6 de Shawwal avant de rattraper Ramadan ? | 🟡 Recommandé de faire le Qada d'abord, mais certains permettent Shawwal d'abord |
-| Si je commence un jeûne surérogatoire et suis invité, puis-je rompre ? | Oui, permis. Malikites : recommandé de rattraper ce jour |
+| Si je commence un jeûne surérogatoire et suis invité, puis-je rompre ? | On répond à l'invitation sans rompre : « S'il jeûne, qu'il invoque pour ses hôtes » (Muslim 1431). 🟡 Chez les malikites, rompre sans excuse n'est pas permis et oblige au rattrapage |
 | Le jeûne du lundi compte-t-il avec intention de rattrapage ? | Divergence. Mieux de séparer les intentions |
 | Combien de jours pour avoir la récompense de l'année ? | 3 jours/mois (jours blancs) ou Ramadan + 6 de Shawwal |
 
@@ -212,18 +191,18 @@ export const content = `# 📜 صِيَامُ التَّطَوُّعِ — Le Je
 |---------|-------------|
 | Type de jeûne | Surérogatoire (non obligatoire) |
 | Raison de rupture | Invitation sociale/professionnelle |
-| Conséquence | Permis de rompre |
+| Sunna | Répondre à l'invitation et invoquer pour ses hôtes, sans rompre (Muslim 1431) |
 
-Le jeûne surérogatoire peut être rompu pour une raison valable, contrairement au jeûne obligatoire.
+« Si l'un de vous est invité, qu'il réponde ; s'il jeûne, qu'il invoque (pour ses hôtes), et s'il ne jeûne pas, qu'il mange » (Muslim 1431). Les écoles divergent sur la rupture elle-même :
 
 | École | Règle si rupture |
 |-------|------------------|
-| 🟡 **Malikite** | Permis, **rattrapage recommandé** |
-| 🟢 Hanafite | Permis, rattrapage obligatoire |
-| 🔵 Shafi'ite | Permis, pas de rattrapage |
-| 🟣 Hanbalite | Permis, pas de rattrapage |
+| 🟡 **Malikite** | Pas permis sans excuse ; **rattrapage obligatoire** |
+| 🟢 Hanafite | Pas sans excuse ; rattrapage obligatoire |
+| 🔵 Shafi'ite | Permis ; rattrapage recommandé |
+| 🟣 Hanbalite | Permis ; rattrapage recommandé |
 
-> 💡 **Règle :** Youssef peut accepter l'invitation. Chez les Malikites, il est **recommandé** (pas obligatoire) de rattraper ce jour plus tard.
+> 💡 **Règle :** Youssef accepte l'invitation, garde son jeûne et invoque pour son hôte. Chez les Malikites, une invitation n'est pas une excuse pour rompre ; s'il rompt, il doit rattraper ce jour.
 
 </details>
 
@@ -308,22 +287,16 @@ Calcul pour Khadija :
 
 | Critère | Application |
 |---------|-------------|
-| Jour | 'Achoura (10 Muharram) |
-| Jour de la semaine | Samedi |
-| Conflit apparent | Makruh de jeûner samedi seul |
+| Le hadith sur le samedi | Abū Dāwūd (2421) le rapporte, puis le dit lui-même abrogé ; Mālik le rejetait |
+| La pratique du Prophète ﷺ | Il permettait de jeûner le vendredi avec la veille ou le lendemain (al-Bukhārī 1985) |
+| 'Āshūrā' | Se jeûne quel que soit le jour de la semaine |
+| La Sunna | Ajouter le 9 Muharram (Muslim 1134) |
 
-Le hadith sur le samedi concerne le jeûne du samedi **sans raison particulière**. Quand le samedi coïncide avec un jour méritoire, il est exclu de l'interdiction.
-
-| Situation | Statut |
-|-----------|--------|
-| Samedi sans occasion | Makruh de le jeûner seul |
-| Samedi = 'Arafat | ✅ Permis et recommandé |
-| Samedi = 'Achoura | ✅ Permis et recommandé |
-| Samedi = jour blanc | ✅ Permis |
-
-> 💡 **Règle :** Ali peut et **devrait** jeûner 'Achoura même s'il tombe un samedi. L'interdiction du samedi ne s'applique pas quand il coïncide avec un jour de jeûne recommandé. Mieux encore : jeûner vendredi et samedi (9 et 10 Muharram).
+> 💡 **Règle :** Ali jeûne 'Āshūrā' sans hésiter, et de préférence aussi le 9 Muharram, ici le vendredi.
 
 </details>
+
+---
 
 ### 💑 Cas 5 : Le conjoint mécontent du jeûne volontaire
 
@@ -382,13 +355,13 @@ Pour Fatima :
 
 <div dir="rtl">
 
-**اللَّهُمَّ اجْعَلْنِي مِنَ الصَّائِمِينَ القَائِمِينَ، وَتَقَبَّلْ صِيَامِي تَطَوُّعًا لِوَجْهِكَ الكَرِيم**
+**اللَّهُمَّ إِنِّي أَسْأَلُكَ الْهُدَى، وَالتُّقَى، وَالْعَفَافَ، وَالْغِنَى**
 
 </div>
 
-*Allâhumma-j'alnî mina-ṣ-ṣâ'imîna-l-qâ'imîn, wa taqabbal ṣiyâmî taṭawwu'an liwajhika-l-karîm.*
+*Allâhumma innî as'aluka-l-hudâ, wa-t-tuqâ, wa-l-'afâfa, wa-l-ghinâ.*
 
-*Ô Allah, fais de moi parmi ceux qui jeûnent et prient, et accepte mon jeûne volontaire pour Ta Noble Face.*
+*« Ô Allah, je Te demande la guidance, la piété, la chasteté et la suffisance. »* [Muslim (2721)]
 
 ---
 

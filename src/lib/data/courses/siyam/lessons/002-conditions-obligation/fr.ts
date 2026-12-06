@@ -5,7 +5,7 @@
 
 export const content = `# 📜 شُرُوطُ وُجُوبِ الصِّيَامِ — Les Conditions d'Obligation du Jeûne
 
-> *« Le jeûne n'est obligatoire que pour celui qui en est capable, et Allah n'impose à aucune âme une charge supérieure à sa capacité. »*
+> Le jeûne n'est obligatoire que pour celui qui en est capable : ﴿ Allah n'impose à aucune âme une charge supérieure à sa capacité ﴾ [Al-Baqara : 286]
 
 ---
 
@@ -25,39 +25,15 @@ export const content = `# 📜 شُرُوطُ وُجُوبِ الصِّيَام�
 
 ### Hadiths
 
-> **« رُفِعَ الْقَلَمُ عَنْ ثَلاَثَةٍ: عَنِ النَّائِمِ حَتَّى يَسْتَيْقِظَ، وَعَنِ الصَّبِيِّ حَتَّى يَحْتَلِمَ، وَعَنِ الْمَجْنُونِ حَتَّى يَعْقِلَ »**
+> **« رُفِعَ الْقَلَمُ عَنْ ثَلاَثَةٍ: عَنِ النَّائِمِ حَتَّى يَسْتَيْقِظَ، وَعَنِ الصَّبِيِّ حَتَّى يَشِبَّ، وَعَنِ الْمَعْتُوهِ حَتَّى يَعْقِلَ »**
 >
-> *« La plume est levée pour trois personnes : le dormeur jusqu'à ce qu'il se réveille, l'enfant jusqu'à ce qu'il atteigne la puberté, et le fou jusqu'à ce qu'il recouvre la raison. »*
-> — [Abu Dawud (4403), An-Nasai, Ibn Majah — Authentifié par Al-Albani]
+> *« La plume est levée pour trois personnes : le dormeur jusqu'à ce qu'il se réveille, l'enfant jusqu'à ce qu'il grandisse, et celui qui a perdu la raison jusqu'à ce qu'il la recouvre. »*
+> — [At-Tirmidhi (1423) — jugé authentique par Shākir et al-Albānī]
 
-> **« الإِسْلاَمُ يَجُبُّ مَا كَانَ قَبْلَهُ »**
+> **« أَمَا عَلِمْتَ أَنَّ الإِسْلاَمَ يَهْدِمُ مَا كَانَ قَبْلَهُ »**
 >
-> *« L'Islam efface ce qui l'a précédé. »*
+> *« Ne sais-tu pas que l'Islam efface ce qui l'a précédé ? »* — paroles du Prophète ﷺ à 'Amr ibn al-'Āṣ lors de sa conversion
 > — [Muslim (121)]
-
----
-
-## 🎓 Paroles des Savants
-
-> **Imam Malik ibn Anas** رحمه الله :
-> *« Le jeûne n'incombe qu'à celui qui est en capacité de l'accomplir. Celui qui voyage ou qui est malade a reçu d'Allah une dispense, et la meilleure des guidées est celle du Prophète ﷺ. »*
-> — [Al-Mudawwana, Kitab As-Siyam]
-
-> **Ibn Rushd Al-Jadd** رحمه الله :
-> *« Les conditions d'obligation du jeûne sont au nombre de six : l'Islam, la puberté, la raison, la capacité, la résidence et l'absence d'empêchements. Leur réunion rend le jeûne obligatoire. »*
-> — [Al-Muqaddimât Al-Mumahhadât]
-
-> **Khalil ibn Ishaq** رحمه الله :
-> *« Le jeûne du Ramadan est obligatoire pour tout musulman pubère, doué de raison, capable, résident, exempt des empêchements légaux. »*
-> — [Mukhtasar Khalil]
-
-> **Ad-Dardir** رحمه الله :
-> *« L'obligation du jeûne est conditionnée par la capacité. Celui qui ne peut supporter le jeûne sans préjudice grave est dispensé, mais doit rattraper ou donner la fidya selon son cas. »*
-> — [Ach-Charh Al-Kabir]
-
-> **Ibn Juzayy** رحمه الله :
-> *« Quiconque réunit les conditions d'obligation et n'a pas d'empêchement, le jeûne lui devient obligatoire sans délai à l'entrée de Ramadan. »*
-> — [Al-Qawanin Al-Fiqhiyya]
 
 ---
 
@@ -298,7 +274,7 @@ Le voyageur a le choix entre jeûner ou rompre :
 | Médicaments nécessaires | Peut prendre et rattraper si nécessaire |
 | Consultation | Demander l'avis d'un médecin et d'un savant |
 
-> 💡 **Règle :** Le hadith dit : « La plume est levée pour trois : le dormeur, l'enfant et le fou. » Yasmine n'est responsable que des jours où elle a pleine conscience. Elle consulte un médecin musulman pour évaluer sa capacité.
+> 💡 **Règle :** Le hadith dit : « La plume est levée pour trois : le dormeur, l'enfant et celui qui a perdu la raison » (at-Tirmidhī 1423). Yasmine n'est responsable que des jours où elle a pleine conscience. Elle consulte un médecin musulman pour évaluer sa capacité.
 
 </details>
 
@@ -350,13 +326,13 @@ Le voyageur a le choix entre jeûner ou rompre :
 
 <div dir="rtl">
 
-**اللَّهُمَّ أَعِنَّا عَلَى صِيَامِكَ وَقِيَامِكَ، وَاجْعَلْنَا مِنْ عِبَادِكَ الصَّالِحِينَ**
+**﴿ رَبَّنَا وَلَا تُحَمِّلْنَا مَا لَا طَاقَةَ لَنَا بِهِ ۖ وَاعْفُ عَنَّا وَاغْفِرْ لَنَا وَارْحَمْنَا ﴾**
 
 </div>
 
-*Allâhumma a'innâ 'alâ ṣiyâmika wa qiyâmika, waj'alnâ min 'ibâdika-ṣ-ṣâliḥîn.*
+*Rabbanâ wa lâ tuḥammilnâ mâ lâ ṭâqata lanâ bih, wa'fu 'annâ waghfir lanâ warḥamnâ.*
 
-*Ô Allah, aide-nous à accomplir Ton jeûne et Tes prières nocturnes, et fais de nous de Tes serviteurs vertueux.*
+*« Seigneur ! Ne nous impose pas ce que nous ne pouvons supporter, efface nos fautes, pardonne-nous et fais-nous miséricorde. »* [Al-Baqara : 286]
 
 ---
 
