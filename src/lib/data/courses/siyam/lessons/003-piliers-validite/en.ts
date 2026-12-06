@@ -113,10 +113,9 @@ From the appearance of true dawn until sunset.
 | Sunnah | Evidence |
 |--------|----------|
 | **Suhur (pre-dawn meal)** | "Have suhur, for in suhur there is blessing" |
-| **Delaying suhur** | "My Ummah will remain upon goodness as long as they delay suhur" |
+| **Delaying suhur** | "We took suhur with the Prophet ﷺ, then he stood for the prayer… [the interval was] the length of fifty verses" (al-Bukhārī 1921) |
 | **Hastening iftar** | "The people will remain upon goodness as long as they hasten iftar" |
-| **Breaking fast with fresh or dry dates** | "When one of you breaks fast, let him break it with dates" |
-| **Supplication at iftar** | "The fasting person has a supplication at iftar that is not rejected" |
+| **Breaking fast with fresh or dry dates** | "The Messenger of Allah ﷺ would break his fast with fresh dates before praying; if there were none, with dry dates; if there were none, with a few sips of water" (Abū Dāwūd 2356) |
 | **Abundant Quran recitation** | Ramadan is the month of Quran |
 | **Night prayer (Qiyam)** | "Whoever stands in Ramadan with faith and seeking reward..." |
 
@@ -192,7 +191,6 @@ From the appearance of true dawn until sunset.
 | Skipping suhur | Suhur is an emphasized Sunnah with blessing |
 | Delaying iftar | Sunnah is to hasten it after confirming sunset |
 | Breaking fast with stomach-harming foods | Recommended to start with dates and water |
-| Neglecting supplication at iftar | Iftar time is among times of response |
 | Excessive eating | Contradicts the objectives of fasting |
 
 ---
@@ -343,7 +341,7 @@ From the appearance of true dawn until sunset.
 |-------|-------|
 | **Daily Preparation** | Confirm imsak/iftar times • Prepare suhur and iftar • Set alarm for suhur |
 | **At Suhur** | Delay until just before Fajr • Eat moderately • Make dhikr • Stop minutes before adhan |
-| **At Iftar** | Hasten after sunset confirmed • Begin with dates/water • Supplicate • Pray Maghrib • Be moderate |
+| **At Iftar** | Hasten after sunset confirmed • Begin with dates/water • Say Bismillāh • Pray Maghrib • Be moderate |
 
 ---
 
@@ -351,20 +349,13 @@ From the appearance of true dawn until sunset.
 
 <div style="text-align: center; font-size: 1.3em; margin: 20px 0;">
 
-**دُعَاءُ الإِفْطَار**
-
-ذَهَبَ الظَّمَأُ وَابْتَلَّتِ الْعُرُوقُ
-
-وَثَبَتَ الأَجْرُ إِنْ شَاءَ اللَّهُ
-
-اللَّهُمَّ لَكَ صُمْتُ وَعَلَى رِزْقِكَ أَفْطَرْتُ
-
-فَتَقَبَّلْ مِنِّي إِنَّكَ أَنْتَ السَّمِيعُ الْعَلِيم
+**﴿ رَبَّنَا تَقَبَّلْ مِنَّا ۖ إِنَّكَ أَنتَ السَّمِيعُ الْعَلِيمُ ﴾**
 
 </div>
 
-*The thirst has gone, the veins have been moistened, and the reward is confirmed, if Allah wills.*
-*O Allah, for You I fasted and with Your provision I break my fast. Accept from me, for You are the All-Hearing, All-Knowing.*
+*"Our Lord, accept [this] from us. Indeed, You are the Hearing, the Knowing."* [Al-Baqarah: 127]
+
+*No formula specific to breaking the fast has an undisputed chain: at iftar, say Bismillāh, as before any meal.*
 
 ---
 
