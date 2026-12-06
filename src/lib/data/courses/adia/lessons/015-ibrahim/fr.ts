@@ -33,6 +33,44 @@ export const content = `# 🕋 Invocations du prophète Ibrāhīm
 
 L’invocation d’Ibrāhīm et d’Ismā‘īl en élevant les fondations de la Ka‘ba : demander qu’Allah accepte l’œuvre accomplie.
 
+Allah dit :
+
+> **﴿ وَإِذْ يَرْفَعُ إِبْرَاهِيمُ الْقَوَاعِدَ مِنَ الْبَيْتِ وَإِسْمَاعِيلُ رَبَّنَا تَقَبَّلْ مِنَّا إِنَّكَ أَنْتَ السَّمِيعُ الْعَلِيمُ ﴾**
+
+**« Et quand Abraham et Ismaël élevaient les assises de la Maison : « Ô notre Seigneur, accepte ceci de notre part ! Car c'est Toi l'Audient, l'Omniscient. » »**
+
+[Al-Baqara : 127]
+
+#### 🔍 Explications et bienfaits
+
+| Élément | Explication |
+|---------|-------------|
+| **Rabbanā** | L’appel à Allah en tant que Seigneur |
+| **Taqabbal minnā** | Demander qu’Allah accepte l’œuvre |
+| **As-Samī‘** | Celui qui entend notre invocation |
+| **Al-‘Alīm** | Celui qui connaît nos intentions |
+| **Usage** | Après chaque œuvre pieuse |
+
+#### ❓ Questions fréquentes
+
+<details>
+<summary><strong>Quand dire cette invocation ?</strong></summary>
+
+Après chaque œuvre pieuse :
+- après la prière
+- après une aumône
+- après la lecture du Coran
+- après toute obéissance
+
+</details>
+
+<details>
+<summary><strong>Pourquoi Ibrāhīm demande-t-il l’acceptation alors qu’il est prophète ?</strong></summary>
+
+Pour nous apprendre à craindre Allah et à ne pas nous enorgueillir de nos œuvres : l’acceptation vient d’Allah seul.
+
+</details>
+
 ---
 
 ## 🤲 ② « Notre Seigneur, fais de nous Tes soumis »
@@ -56,6 +94,16 @@ L’invocation d’Ibrāhīm et d’Ismā‘īl en élevant les fondations de la
 #### 💎 Contexte du verset
 
 Ibrāhīm et Ismā‘īl demandent la soumission à Allah pour eux et pour leur descendance, la connaissance des rites et le repentir.
+
+#### 🔍 Explications et bienfaits
+
+| Élément | Explication |
+|---------|-------------|
+| **Muslimayni laka** | Soumis et dociles envers Allah |
+| **Wa min dhurriyyatinā** | Et parmi notre descendance |
+| **Ummatan muslimatan** | Une communauté soumise |
+| **Wa arinā manāsikanā** | Enseigne-nous les rites de notre religion |
+| **At-Tawwāb ar-Raḥīm** | Celui qui accepte sans cesse le repentir, à la miséricorde immense |
 
 ---
 
@@ -81,6 +129,16 @@ Ibrāhīm et Ismā‘īl demandent la soumission à Allah pour eux et pour leur 
 
 Ibrāhīm demande qu’un messager soit envoyé à sa descendance : Allah l’a exaucé en envoyant Muhammad ﷺ.
 
+#### 🔍 Explications et bienfaits
+
+| Élément | Explication |
+|---------|-------------|
+| **Wab‘ath fīhim rasūlan** | Un messager issu de notre descendance |
+| **Yatlū ‘alayhim āyātik** | Qui leur récite le Coran |
+| **Wa yu‘allimuhumu al-kitāba wal-ḥikma** | Le Coran et la Sunna |
+| **Wa yuzakkīhim** | Qui les purifie du shirk et des péchés |
+| **L’exaucement** | Allah l’a exaucé en envoyant Muhammad ﷺ |
+
 ---
 
 ## 🤲 ④ « Seigneur, fais de cette cité un lieu de sécurité »
@@ -105,6 +163,16 @@ Ibrāhīm demande qu’un messager soit envoyé à sa descendance : Allah l’a 
 
 Ibrāhīm demande pour La Mecque la sécurité et la subsistance de ses habitants croyants.
 
+#### 🔍 Explications et bienfaits
+
+| Élément | Explication |
+|---------|-------------|
+| **Baladan āminan** | La Mecque |
+| **Warzuq ahlahu** | Accorde à ses habitants la sécurité et le bien |
+| **Mina ath-thamarāt** | Toutes sortes de biens et de subsistances |
+| **Man āmana minhum** | Il réserve l’invocation aux croyants |
+| **L’exaucement** | Allah l’a exaucé en faisant de La Mecque un sanctuaire sûr |
+
 ---
 
 ## 🤲 ⑤ « Seigneur, accorde-moi un enfant vertueux »
@@ -127,7 +195,23 @@ Ibrāhīm demande pour La Mecque la sécurité et la subsistance de ses habitant
 
 #### 💎 Contexte du verset
 
-Ibrāhīm, âgé, demande un enfant vertueux : ﴿ Nous lui fîmes donc la bonne annonce d’un garçon longanime ﴾ [Aṣ-Ṣāffāt : 101].
+Ibrāhīm, âgé, demande un enfant vertueux. Allah dit :
+
+> **﴿ رَبِّ هَبْ لِي مِنَ الصَّالِحِينَ ۝ فَبَشَّرْنَاهُ بِغُلَامٍ حَلِيمٍ ﴾**
+
+**« Seigneur, fais-moi don d’une [progéniture] d’entre les vertueux. » Nous lui fîmes donc la bonne annonce d’un garçon longanime. »**
+
+[Aṣ-Ṣāffāt : 100-101]
+
+#### 🔍 Explications et bienfaits
+
+| Élément | Explication |
+|---------|-------------|
+| **Rabbi** | L’appel à Allah en tant que Seigneur |
+| **Hab lī** | Accorde-moi, sans contrepartie |
+| **Mina aṣ-ṣāliḥīn** | Un enfant vertueux |
+| **L’exaucement** | Allah lui annonça Ismā‘īl, le longanime |
+| **Usage** | Pour demander une descendance vertueuse |
 
 ---
 
@@ -153,6 +237,16 @@ Ibrāhīm, âgé, demande un enfant vertueux : ﴿ Nous lui fîmes donc la bonne
 
 Ibrāhīm demande d’accomplir la prière, pour lui puis pour une partie de sa descendance, et qu’Allah exauce sa prière.
 
+#### 🔍 Explications et bienfaits
+
+| Élément | Explication |
+|---------|-------------|
+| **Muqīma aṣ-ṣalāt** | Assidu à la prière |
+| **Wa min dhurriyyatī** | Et une partie de ma descendance (pas tous) |
+| **Wa taqabbal du‘ā’** | Accepte mon invocation |
+| **La priorité** | Il commence par lui-même, puis sa descendance |
+| **La prière** | La plus grande chose à demander pour ses enfants |
+
 ---
 
 ## 🤲 ⑦ « Notre Seigneur, pardonne-moi ainsi qu’à mes parents »
@@ -175,7 +269,31 @@ Ibrāhīm demande d’accomplir la prière, pour lui puis pour une partie de sa 
 
 #### 💎 Contexte du verset
 
-Ibrāhīm demande le pardon pour lui, ses parents et tous les croyants. Il priait pour son père avant qu’il ne lui apparaisse clairement que celui-ci était un ennemi d’Allah ; il le désavoua alors : ﴿ Abraham ne demanda pardon en faveur de son père qu’à cause d’une promesse qu’il lui avait faite ﴾ [At-Tawba : 114].
+Ibrāhīm demande le pardon pour lui, ses parents et tous les croyants.
+
+#### 🔍 Explications et bienfaits
+
+| Élément | Explication |
+|---------|-------------|
+| **Ighfir lī** | Il commence par lui-même |
+| **Wa li-wālidayya** | Puis ses parents |
+| **Wa lil-mu’minīn** | Puis tous les croyants |
+| **Yawma yaqūmu al-ḥisāb** | Le Jour de la Résurrection |
+| **L’ordre** | Soi-même, puis les parents, puis les croyants |
+
+#### ⚠️ Remarque importante
+
+Ibrāhīm priait pour son père avant qu’il ne lui apparaisse clairement que celui-ci était un ennemi d’Allah ; il le désavoua alors.
+
+Allah dit :
+
+> **﴿ وَمَا كَانَ اسْتِغْفَارُ إِبْرَاهِيمَ لِأَبِيهِ إِلَّا عَن مَّوْعِدَةٍ وَعَدَهَا إِيَّاهُ فَلَمَّا تَبَيَّنَ لَهُ أَنَّهُ عَدُوٌّ لِّلَّهِ تَبَرَّأَ مِنْهُ ﴾**
+
+**« Abraham ne demanda pardon en faveur de son père qu’à cause d’une promesse qu’il lui avait faite. Mais, dès qu’il lui apparut clairement qu’il était un ennemi d’Allah, il le désavoua. »**
+
+[At-Tawba : 114]
+
+**Le bénéfice** : il n’est pas permis d’invoquer le pardon pour un mécréant après sa mort.
 
 ---
 
@@ -201,9 +319,28 @@ Ibrāhīm demande le pardon pour lui, ses parents et tous les croyants. Il priai
 
 Ibrāhīm demande la sécurité pour La Mecque et que lui et ses enfants soient préservés de l’associationnisme : même les prophètes craignaient le shirk.
 
+#### 🔍 Explications et bienfaits
+
+| Élément | Explication |
+|---------|-------------|
+| **Āminan** | Préservée de la peur et des combats |
+| **Wajnubnī** | Éloigne-moi |
+| **Wa baniyya** | Et mes enfants |
+| **An na‘buda al-aṣnām** | L’associationnisme |
+| **La crainte du shirk** | Même les prophètes craignaient le shirk |
+
+#### ❓ Questions fréquentes
+
+<details>
+<summary><strong>Pourquoi Ibrāhīm craint-il l’adoration des idoles alors qu’il est prophète ?</strong></summary>
+
+Pour nous apprendre à craindre le shirk et à ne jamais nous croire à l’abri de l’épreuve.
+
+</details>
+
 ---
 
-## 📝 Récapitulatif rapide
+## 📚 Récapitulatif rapide des invocations
 
 | N° | Invocation | Usage | Référence |
 |----|------------|-------|-----------|
@@ -220,12 +357,29 @@ Ibrāhīm demande la sécurité pour La Mecque et que lui et ses enfants soient 
 
 ## 💡 Conseils pratiques
 
+### 🎯 Quand utiliser ces invocations ?
+
+**Après une œuvre pieuse :**
+- « Notre Seigneur, accepte de nous » (n° ①)
+
+**Pour une descendance vertueuse :**
+- « Seigneur, accorde-moi un enfant vertueux » (n° ⑤)
+- « Seigneur, fais que j’accomplisse la prière » (n° ⑥)
+
+**Pour la sécurité et la protection :**
+- « Seigneur, fais de cette cité un lieu de sécurité » (n° ④)
+- « وَاجْنُبْنِي وَبَنِيَّ أَنْ نَعْبُدَ الْأَصْنَامَ » (n° ⑧)
+
+**Pour le pardon :**
+- « Notre Seigneur, pardonne-moi ainsi qu’à mes parents » (n° ⑦)
+
 ### 🌟 Leçons des invocations d’Ibrāhīm
 
 1. **Commencer par soi-même** avant les autres (Ibrāhīm : 40-41)
 2. **Craindre l’associationnisme**, même quand on est croyant (Ibrāhīm : 35)
 3. **Prier pour sa descendance**, en lui demandant d’abord la prière
 4. **Demander l’acceptation de l’œuvre** sans s’en enorgueillir (Al-Baqara : 127)
+5. **Invoquer de façon complète**, pour ce monde et pour l’au-delà
 
 ---
 
@@ -236,6 +390,6 @@ Ibrāhīm demande la sécurité pour La Mecque et que lui et ses enfants soient 
 
 ---
 
-> **✨ En conclusion :** Ibrāhīm, l’ami intime du Tout-Miséricordieux, nous apprend par ses invocations l’unicité d’Allah, la crainte du shirk et l’invocation pour sa descendance.
+> **✨ En conclusion :** Ibrāhīm, l’ami intime du Tout-Miséricordieux, nous apprend par ses invocations l’unicité d’Allah, la crainte du shirk et l’invocation pour sa descendance. ﴿ Abraham était un guide parfait. Il était soumis à Allah, voué exclusivement à Lui et il n’était point du nombre des associateurs. ﴾ [An-Naḥl : 120]
 
 `;

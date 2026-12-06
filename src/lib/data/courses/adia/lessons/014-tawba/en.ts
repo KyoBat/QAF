@@ -42,7 +42,23 @@ From Shaddād ibn Aws (may Allah be pleased with him), the Prophet ﷺ said: “
 | **Khalaqtanī wa anā ‘abduk** | Acknowledging one’s servitude |
 | **Abū’u laka bi-ni‘matik** | Acknowledging Allah’s favours |
 | **Abū’u bi-dhanbī** | Acknowledging one’s sin |
-| **With firm faith** | Saying it while believing its words |
+| **Merit** | Paradise for whoever says it with firm faith and then dies |
+
+#### ❓ Frequently Asked Questions
+
+<details>
+<summary><strong>When should Sayyid al-Istighfār be said?</strong></summary>
+
+During the day and during the night, as in the hadith: whoever says it with firm faith and dies that day or that night is among the people of Paradise.
+
+</details>
+
+<details>
+<summary><strong>What does “with firm faith” mean?</strong></summary>
+
+That is, believing in one’s heart the truth of what one says, with faith in its meanings.
+
+</details>
 
 ---
 
@@ -69,7 +85,7 @@ From Abū Hurayrah (may Allah be pleased with him), the Prophet ﷺ said: “By 
 
 And from al-Agharr al-Muzanī (may Allah be pleased with him): “O people, repent to Allah, for I repent to Him one hundred times a day.” [Muslim: 2702]
 
-> ⚠️ The often-quoted saying “Whoever holds fast to seeking forgiveness, Allah will make for him a way out of every distress…” (Abū Dāwūd 1518) has a **weak** chain. The merit of seeking forgiveness is established by the Qur’an (Nūḥ 10-12) and by the authentic hadiths above.
+> ⚠️ The often-quoted saying “Whoever holds fast to seeking forgiveness, Allah will make for him a way out of every distress…” (Abū Dāwūd 1518) has a **weak** chain. The merit of seeking forgiveness is established by the Qur’an (Nūḥ: 10-12) and by the authentic hadiths above.
 
 #### 🔍 Explanation and benefits
 
@@ -149,6 +165,7 @@ Abū Bakr (may Allah be pleased with him) asked the Prophet ﷺ: “Teach me a s
 | **Ẓulman kathīran** | Admitting how many one’s sins are |
 | **None forgives except You** | Forgiveness belongs to Allah alone |
 | **Maghfiratan min ‘indik** | Forgiveness from Allah Himself |
+| **Use** | In prostration and in the prayer |
 
 ---
 
@@ -216,6 +233,7 @@ From Abū Hurayrah (may Allah be pleased with him), the Prophet ﷺ would say in
 | **Diqqahu wa jillahu** | Small and great |
 | **Awwalahu wa ākhirahu** | Earlier and later |
 | **‘Alāniyatahu wa sirrah** | Open and hidden |
+| **Comprehensiveness** | A supplication covering all sins |
 
 ---
 

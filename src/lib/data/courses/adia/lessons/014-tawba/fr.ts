@@ -42,7 +42,23 @@ D’après Shaddād ibn Aws (رضي الله عنه), le Prophète ﷺ a dit : �
 | **Khalaqtanī wa anā ‘abduk** | Reconnaître sa condition de serviteur |
 | **Abū’u laka bi-ni‘matik** | Reconnaître les bienfaits d’Allah |
 | **Abū’u bi-dhanbī** | Reconnaître son péché |
-| **Convaincu** | Le dire en croyant fermement à ses paroles |
+| **Le mérite** | Le Paradis pour qui la dit avec conviction puis meurt |
+
+#### ❓ Questions fréquentes
+
+<details>
+<summary><strong>Quand dire Sayyid al-Istighfār ?</strong></summary>
+
+Le jour et la nuit, comme dans le hadith : celui qui la dit avec conviction et meurt ce jour-là ou cette nuit-là fait partie des gens du Paradis.
+
+</details>
+
+<details>
+<summary><strong>Que signifie « avec conviction » ?</strong></summary>
+
+C’est-à-dire en croyant de tout son cœur à la vérité de ce que l’on dit, avec foi en ses sens.
+
+</details>
 
 ---
 
@@ -69,7 +85,7 @@ D’après Abū Hurayra (رضي الله عنه), le Prophète ﷺ a dit : « Pa
 
 Et d’après al-Agharr al-Muzanī (رضي الله عنه) : « Ô gens, repentez-vous à Allah, car je me repens à Lui cent fois par jour. » [Muslim : 2702]
 
-> ⚠️ La parole souvent citée « Celui qui s’attache à l’istighfār, Allah lui accorde une issue à toute détresse… » (Abū Dāwūd 1518) a une chaîne **faible**. Le mérite de l’istighfār reste établi par le Coran (Nūḥ 10-12) et par les hadiths authentiques ci-dessus.
+> ⚠️ La parole souvent citée « Celui qui s’attache à l’istighfār, Allah lui accorde une issue à toute détresse… » (Abū Dāwūd 1518) a une chaîne **faible**. Le mérite de l’istighfār reste établi par le Coran (Nūḥ : 10-12) et par les hadiths authentiques ci-dessus.
 
 #### 🔍 Explications et bienfaits
 
@@ -149,6 +165,7 @@ Abū Bakr (رضي الله عنه) demanda au Prophète ﷺ : « Enseigne-moi un
 | **Ẓulman kathīran** | Reconnaître le nombre de ses péchés |
 | **Nul ne pardonne en dehors de Toi** | Le pardon n’appartient qu’à Allah |
 | **Maghfiratan min ‘indik** | Un pardon venant d’Allah Lui-même |
+| **Usage** | En prosternation et dans la prière |
 
 ---
 
@@ -216,6 +233,7 @@ D’après Abū Hurayra (رضي الله عنه), le Prophète ﷺ disait dans s
 | **Diqqahu wa jillahu** | Les petits et les grands |
 | **Awwalahu wa ākhirahu** | Les anciens et les récents |
 | **‘Alāniyatahu wa sirrah** | Les apparents et les cachés |
+| **Globalité** | Une invocation qui englobe tous les péchés |
 
 ---
 
