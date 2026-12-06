@@ -190,43 +190,7 @@ From 'Abdullāh ibn Busr — may Allah be pleased with him:
 
 ---
 
-## 🤲 ⑥ Invocation 6: For the Host After Eating at Their Home
-
-> **🔵 أَفْطَرَ عِندَكُمُ الصَّائِمُونَ، وَأَكَلَ طَعَامَكُمُ الأَبْرَارُ، وَصَلَّتْ عَلَيْكُمُ الْمَلَائِكَةُ 🔵**
->
-> **📖 Reference:** [Sunan Abī Dāwūd: 3854]
->
-> **🔢 Repetitions:** 🔵 **Once (×1)**
-
-#### Arabic Text with Complete Tashkīl
-
-**« أَفْطَرَ عِندَكُمُ الصَّائِمُونَ، وَأَكَلَ طَعَامَكُمُ الأَبْرَارُ، وَصَلَّتْ عَلَيْكُمُ الْمَلَائِكَةُ »**
-
-#### English Translation
-
-**« May those who are fasting break their fast with you, may the righteous eat your food, and may the angels send prayers upon you. »**
-
-#### 📚 Source
-
-| Reference | Number | Authenticity |
-|-----------|--------|--------------|
-| **Sunan Abī Dāwūd** | 3854 | ✅ Authentic |
-| **Sunan Ibn Mājah** | 1747 | ✅ Authentic |
-| **Musnad Ahmad** | 11811 | ✅ Authentic |
-
-Authenticated by al-Albānī in *Ṣaḥīḥ Abī Dāwūd*.
-
-#### 💎 The Prophet's ﷺ Supplication for His Host
-
-From Anas ibn Mālik — may Allah be pleased with him:
-
-> The Prophet ﷺ came to Sa'd ibn 'Ubādah who brought bread and olive oil. He ate, then the Prophet ﷺ said: **« Afṭara 'indakumu aṣ-ṣā'imūn, wa akala ṭa'āmakumu al-abrār, wa ṣallat 'alaykumu al-malā'ikah »**
-
-[Reported by Abū Dāwūd and authenticated by al-Albānī]
-
----
-
-## 🤲 ⑦ Invocation 7: For Whoever Gives Us Food or Drink
+## 🤲 ⑥ Invocation 6: For Whoever Gives Us Food or Drink
 
 > **🟢 اللَّهُمَّ أَطْعِمْ مَنْ أَطْعَمَنِي، وَأَسْقِ مَنْ أَسْقَانِي 🟢**
 >
@@ -439,8 +403,7 @@ From Anas ibn Mālik — may Allah be pleased with him — the Messenger of Alla
 | 3️⃣ | **Al-ḥamdu lillāhi alladhī kafānā wa arwānā** | After eating |
 | 4️⃣ | **Al-ḥamdu lillāhi kathīran** | After the meal is cleared |
 | 5️⃣ | **Allāhumma bārik lahum** | For the host |
-| 6️⃣ | **Afṭara 'indakumu aṣ-ṣā'imūn** | For the host, after eating at their home |
-| 7️⃣ | **Allāhumma aṭ'im man aṭ'amanī** | For whoever gives us food or drink |
+| 6️⃣ | **Allāhumma aṭ'im man aṭ'amanī** | For whoever gives us food or drink |
 
 ---
 

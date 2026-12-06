@@ -200,32 +200,6 @@ D'après al-Miqdād ibn al-Aswad — qu'Allah l'agrée (récit résumé) : une n
 
 ---
 
-## 🤲 ⑦ Invocation 7 : En Rompant le Jeûne
-
-#### Texte Arabe avec Tashkīl Complet
-
-> **🟢 « ذَهَبَ الظَّمَأُ، وَابْتَلَّتِ الْعُرُوقُ، وَثَبَتَ الْأَجْرُ إِنْ شَاءَ اللَّهُ » 🟢**
->
-> **🔢 Répétitions:** 🟢 **Une fois (×1)**
-
-#### Traduction Française
-
-**« La soif est partie, les veines sont humidifiées, et la récompense est établie si Allah le veut. »**
-
-#### 📚 Source
-
-| Référence | Numéro | Authenticité |
-|-----------|--------|------------|
-| **Sunan Abī Dāwūd** | 2357 | ✅ Bon |
-
-D'après Ibn 'Umar — qu'Allah les agrée :
-
-> Le Prophète ﷺ, lorsqu'il rompait son jeûne, disait : **« Dhahaba aẓ-ẓama', wabtallat al-'urūq, wa thabata al-ajru in shā' Allāh »**
-
-[Rapporté par Abū Dāwūd et jugé bon par al-Albānī]
-
----
-
 ## 🎓 Importance des Invocations des Repas
 
 ### 📌 Bienfaits des Invocations des Repas
@@ -343,7 +317,6 @@ D'après Ibn 'Umar — qu'Allah les agrée :
 | 4️⃣ | **Al-ḥamdu lillāhi kathīran** | Après le repas | Louange abondante |
 | 5️⃣ | **Allāhumma bārik lahum...** | Pour l'hôte | Invocation pour celui qui offre |
 | 6️⃣ | **Allāhumma aṭ'im man aṭ'amanī** | Pour qui nous nourrit ou abreuve | Invocation prophétique pour le bienfaiteur |
-| 7️⃣ | **Dhahaba aẓ-ẓama'** | En rompant le jeûne | Récompense établie |
 
 **⏱️ Durée totale** : Moins d'une minute par repas
 
