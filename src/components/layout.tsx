@@ -182,10 +182,10 @@ export function Footer() {
             locale === 'ar' ? 'text-lg leading-loose' : 'text-sm italic'
           )}>
             {locale === 'ar' 
-              ? '« اللَّهُمَّ انْفَعْنِي بِمَا عَلَّمْتَنِي، وَعَلِّمْنِي مَا يَنْفَعُنِي، وَزِدْنِي عِلْمًا »'
+              ? '﴿ وَقُل رَّبِّ زِدْنِي عِلْمًا ﴾ [طه: 114]'
               : locale === 'en'
-              ? '"O Allah, benefit me with what You have taught me, teach me what will benefit me, and increase me in knowledge"'
-              : '« Ô Allah, fais-moi bénéficier de ce que Tu m\'as enseigné, enseigne-moi ce qui me sera utile, et augmente ma science »'
+              ? '﴿ And say: “My Lord, increase me in knowledge.” ﴾ [Ṭā-Hā: 114]'
+              : '﴿ Et dis : « Seigneur, augmente-moi en science ! » ﴾ [Ṭā-Hā : 114]'
             }
           </p>
         </div>
