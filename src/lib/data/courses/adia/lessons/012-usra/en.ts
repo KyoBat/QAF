@@ -145,6 +145,15 @@ Allah says:
 | **Example for the righteous** | Being a model in piety |
 | **Comprehensiveness**    | A supplication encompassing the whole family |
 
+#### ❓ Frequently Asked Questions
+
+<details>
+<summary><strong>What does “comfort to our eyes” (qurrata a‘yun) mean?</strong></summary>
+
+What delights the soul and gladdens the heart when one sees them in obedience and righteousness, so that the eye longs for no one else.
+
+</details>
+
 ---
 
 ## 🤲 ⑤ Supplication for parents

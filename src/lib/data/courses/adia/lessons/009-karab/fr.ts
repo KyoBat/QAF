@@ -170,11 +170,72 @@ D'après Anas ibn Mālik (رضي الله عنه), le Prophète ﷺ disait :
 |--------------|-------------|
 | **Le souci (al-hamm)** | L'inquiétude pour ce qui n'est pas encore arrivé |
 | **La tristesse (al-ḥazan)** | La peine pour ce qui est déjà arrivé |
-| **L'incapacité et la paresse** | Ne pas pouvoir faire le bien, ou le négliger alors qu'on le peut |
-| **La lâcheté et l'avarice** | Reculer là où il faut avancer, retenir là où il faut donner |
-| **Le poids de la dette** | La dette qui accable |
-| **La domination des hommes** | L'oppression et l'injustice des gens |
+| **L'incapacité (al-‘ajz)** | Ne pas pouvoir faire le bien |
+| **La paresse (al-kasal)** | Négliger le bien alors qu'on en est capable |
+| **L'avarice (al-bukhl)** | Retenir ses biens là où il faut donner |
+| **La lâcheté (al-jubn)** | Avoir peur là où il faut avancer |
+| **Le poids de la dette** | La lourdeur de la dette qui accable |
+| **La domination des hommes** | L'emprise et l'injustice des gens |
+
+#### ❓ Questions fréquentes
+
+<details>
+<summary><strong>Quelle différence entre le souci et la tristesse ?</strong></summary>
+
+- **Le souci (al-hamm)** : l'inquiétude pour une chose à venir qui n'est pas encore arrivée
+- **La tristesse (al-ḥazan)** : la peine pour une chose passée qui est déjà arrivée
+
+</details>
+
+<details>
+<summary><strong>Quelle différence entre l'incapacité et la paresse ?</strong></summary>
+
+- **L'incapacité (al-‘ajz)** : ne pas pouvoir faire le bien (empêchement physique ou mental)
+- **La paresse (al-kasal)** : négliger et remettre à plus tard alors qu'on en est capable
+
+</details>
 
 ---
+
+## 📚 Récapitulatif rapide des invocations
+
+| N° | Invocation | Usage | Couleur |
+|----|------------|-------|---------|
+| ① | L'invocation de Dhū an-Nūn | Dans la grande détresse | 🟠 |
+| ② | Ḥasbunā Allāh | Face à la peur et à la menace | 🟢 |
+| ③ | Lā ilāha illā Allāh al-‘Aẓīm | Dans l'angoisse et la détresse | 🟢 |
+| ④ | Je cherche refuge contre le souci | Pour se prémunir des soucis | 🟢 |
+
+---
+
+## 💡 Conseils pratiques
+
+### 🎯 Quand dire ces invocations ?
+
+1. **Dans la grande détresse** : commence par l'invocation de Dhū an-Nūn
+2. **Quand tu as peur de quelque chose** : dis « Ḥasbunā Allāhu wa ni‘ma al-wakīl »
+3. **Dans l'angoisse et l'oppression** : dis l'invocation « Lā ilāha illā Allāh al-‘Aẓīm al-Ḥalīm »
+4. **Pour te prémunir** : dis la quatrième invocation
+
+### 🌟 Comment profiter de ces invocations ?
+
+- **Apprends-les par cœur** : garde-les dans ton cœur pour t'en souvenir au besoin
+- **Comprends leur sens** : plus tu comprends, plus ton recueillement grandit
+- **Répète-les en méditant** : ce n'est pas la quantité qui compte, mais la manière
+- **Enseigne-les à ta famille** : répands le bien autour de toi
+
+---
+
+## 🔗 Références complémentaires
+
+- **Ḥiṣn al-Muslim** — Sa‘īd ibn ‘Alī al-Qaḥṭānī
+- **Al-Kalim aṭ-Ṭayyib** — Ibn Taymiyya
+- **Al-Wābil aṣ-Ṣayyib** — Ibn al-Qayyim
+- **Ṣaḥīḥ al-Kalim aṭ-Ṭayyib** — Cheikh al-Albānī
+
+---
+
+> **✨ Pour conclure** : Allah est proche et répond aux invocations : invoque-Le en toute situation. Le Prophète ﷺ a dit : « Il n'est pas sur terre un musulman qui invoque Allah sans qu'Allah ne lui accorde ce qu'il demande, ou n'écarte de lui un mal équivalent, tant qu'il n'invoque pas pour un péché ou pour la rupture des liens de parenté. » [Rapporté par at-Tirmidhī : 3573]
+
 
 `;

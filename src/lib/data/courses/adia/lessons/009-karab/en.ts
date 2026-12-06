@@ -170,11 +170,72 @@ From Anas ibn Mālik (may Allah be pleased with him), the Prophet ﷺ used to sa
 |--------------|-------------|
 | **Worry (al-hamm)** | Anxiety about what has not yet happened |
 | **Grief (al-ḥazan)** | Sorrow over what has already happened |
-| **Incapacity and laziness** | Being unable to do good, or neglecting it while able |
-| **Cowardice and miserliness** | Holding back where one should step forward or give |
-| **The burden of debt** | Debt that overwhelms |
-| **Being overpowered by men** | Oppression and injustice from people |
+| **Incapacity (al-‘ajz)** | Being unable to do good |
+| **Laziness (al-kasal)** | Neglecting good while being able to do it |
+| **Miserliness (al-bukhl)** | Withholding wealth where one should give |
+| **Cowardice (al-jubn)** | Fear where one should step forward |
+| **The burden of debt** | The weight of debt that overwhelms |
+| **Being overpowered by men** | People's domination and injustice |
+
+#### ❓ Frequently Asked Questions
+
+<details>
+<summary><strong>What is the difference between worry and grief?</strong></summary>
+
+- **Worry (al-hamm)**: anxiety about something to come that has not yet happened
+- **Grief (al-ḥazan)**: sorrow over something past that has already happened
+
+</details>
+
+<details>
+<summary><strong>What is the difference between incapacity and laziness?</strong></summary>
+
+- **Incapacity (al-‘ajz)**: being unable to do good (a physical or mental impediment)
+- **Laziness (al-kasal)**: neglecting and postponing while being able to act
+
+</details>
 
 ---
+
+## 📚 Quick summary of the supplications
+
+| No. | Supplication | Use | Colour |
+|-----|--------------|-----|--------|
+| ① | The supplication of Dhū an-Nūn | In great distress | 🟠 |
+| ② | Ḥasbunā Allāh | In fear and under threat | 🟢 |
+| ③ | Lā ilāha illā Allāh al-‘Aẓīm | In anguish and distress | 🟢 |
+| ④ | I seek refuge from worry | To guard against worries | 🟢 |
+
+---
+
+## 💡 Practical tips
+
+### 🎯 When to say these supplications?
+
+1. **In severe distress**: begin with the supplication of Dhū an-Nūn
+2. **When you fear something**: say « Ḥasbunā Allāhu wa ni‘ma al-wakīl »
+3. **In anguish and oppression**: say « Lā ilāha illā Allāh al-‘Aẓīm al-Ḥalīm »
+4. **To guard yourself**: say the fourth supplication
+
+### 🌟 How to benefit from these supplications?
+
+- **Learn them by heart**: keep them in your heart to recall them when needed
+- **Understand their meanings**: the more you understand, the greater your humility
+- **Repeat them with reflection**: what matters is not the quantity but the manner
+- **Teach them to your family**: spread good around you
+
+---
+
+## 🔗 Further references
+
+- **Ḥiṣn al-Muslim** — Sa‘īd ibn ‘Alī al-Qaḥṭānī
+- **Al-Kalim aṭ-Ṭayyib** — Ibn Taymiyya
+- **Al-Wābil aṣ-Ṣayyib** — Ibn al-Qayyim
+- **Ṣaḥīḥ al-Kalim aṭ-Ṭayyib** — Shaykh al-Albānī
+
+---
+
+> **✨ In closing**: Allah is near and answers supplication, so call upon Him in every situation. The Prophet ﷺ said: "There is no Muslim on earth who calls upon Allah with a supplication but Allah grants it to him or averts from him an evil like it, as long as he does not supplicate for a sin or for cutting the ties of kinship." [Reported by at-Tirmidhī: 3573]
+
 
 `;

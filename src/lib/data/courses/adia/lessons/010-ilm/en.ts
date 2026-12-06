@@ -27,6 +27,12 @@ export const content = `# 📖 Supplications for Guidance and Knowledge
 
 #### 💎 Merit of this supplication
 
+Allah says:
+
+> **﴿ وَقُل رَّبِّ زِدْنِي عِلْمًا ﴾**
+
+[Ṭā-Hā: 114]
+
 Allah only commanded His Prophet ﷺ to ask for an increase in knowledge.
 
 #### 🔍 Explanation and benefits
@@ -111,6 +117,7 @@ From ‘Abdullāh ibn Mas‘ūd (may Allah be pleased with him), the Prophet ﷺ
 | Source            | Reference      | Status     |
 |-------------------|---------------|------------|
 | **Sahih Muslim**  | 2722          | ✅ Authentic |
+| **Sunan at-Tirmidhī** | 3482      | ✅ Authentic |
 
 #### 💎 Merit of this supplication
 
@@ -128,6 +135,7 @@ From Zayd ibn Arqam (may Allah be pleased with him), who said: “I only tell yo
 | **A heart that does not humble itself** | A hard heart that does not fear Allah |
 | **A soul that is never satisfied** | A greedy soul, never content |
 | **An unanswered supplication** | A supplication turned back by what prevents its answer |
+| **The four** | Four afflictions from which one seeks refuge in Allah |
 
 ---
 
@@ -139,7 +147,7 @@ From Zayd ibn Arqam (may Allah be pleased with him), who said: “I only tell yo
 
 #### Arabic text
 
-**« اللَّهُمَّ اهْدِنِي فِيمَنْ هَدَيْتَ، وَعَافِنِي فِيمَنْ عَافَيْتَ، وَتَوَلَّنِي فِيمَنْ تَوَلَّيْتَ، وَبَارِكْ لِي فِيمَا أَعْطَيْتَ، وَقِنِي شَرَّ مَا قَضَيْتَ، إِنَّكَ تَقْضِي وَلَا يُقْضَى عَلَيْكَ، وَإِنَّهُ لَا يَذِلُّ مَنْ وَالَيْتَ، وَلَا يَعِزُّ مَنْ عَادَيْتَ، تَبَارَكْتَ رَبَّنَا وَتَعَالَيْتَ »**
+**« اللَّهُمَّ اهْدِنِي فِيمَنْ هَدَيْتَ، وَعَافِنِي فِيمَنْ عَافَيْتَ، وَتَوَلَّنِي فِيمَنْ تَوَلَّيْتَ، وَبَارِكْ لِي فِيمَا أَعْطَيْتَ، وَقِنِي شَرَّ مَا قَضَيْتَ، فَإِنَّكَ تَقْضِي وَلَا يُقْضَىٰ عَلَيْكَ، وَإِنَّهُ لَا يَذِلُّ مَنْ وَالَيْتَ، وَلَا يَعِزُّ مَنْ عَادَيْتَ، تَبَارَكْتَ رَبَّنَا وَتَعَالَيْتَ »**
 
 #### 📚 Source
 
@@ -151,10 +159,64 @@ From Zayd ibn Arqam (may Allah be pleased with him), who said: “I only tell yo
 
 #### 💎 Merit of this supplication
 
-From al-Ḥasan ibn ‘Alī (may Allah be pleased with them both): “The Messenger of Allah ﷺ taught me words to say in the qunūt of witr.”
+From al-Ḥasan ibn ‘Alī (may Allah be pleased with them both):
+
+> **“The Messenger of Allah ﷺ taught me words to say in the qunūt of witr…”**
 
 [Reported by Abū Dāwūd, at-Tirmidhī and an-Nasā’ī, authenticated by Al-Albani]
 
+#### 🔍 Explanation and benefits
+
+| Element | Explanation |
+|---------|-------------|
+| **Guide me (ihdinī)** | Asking to be guided to the truth |
+| **Grant me well-being (‘āfinī)** | Asking to be kept safe from trials |
+| **Take me into Your care (tawallanī)** | Asking Allah for His protection and care |
+| **Bless me (bārik lī)** | Asking for blessing in what one is given |
+| **Protect me from the evil of what You have decreed** | Asking for protection from the evil of the decree |
+| **When** | In the qunūt of witr (before or after bowing) |
+
 ---
+
+## 📚 Quick summary of the supplications
+
+| No. | Supplication | Use | Colour |
+|-----|--------------|-----|--------|
+| ① | Rabbi zidnī ‘ilmā | Asking for knowledge | 🟠 |
+| ② | I ask You for guidance and piety | Guidance and piety | 🟢 |
+| ③ | Refuge from knowledge that does not benefit | Protection | 🟢 |
+| ④ | Guide me among those You have guided | Qunūt of witr | 🟢 |
+
+---
+
+## 💡 Practical tips
+
+### 🎯 How to seek knowledge through supplication?
+
+1. **Before studying**: begin with « Rabbi zidnī ‘ilmā »
+2. **To ask for guidance**: « Allāhumma innī as’aluka al-hudā wa at-tuqā wa al-‘afāfa wa al-ghinā »
+3. **To guard yourself**: « Allāhumma innī a‘ūdhu bika min ‘ilmin lā yanfa‘ »
+4. **In the qunūt of witr**: say the complete qunūt supplication
+
+### 🌟 The student's etiquette in supplication
+
+- **Sincerity**: seek knowledge for the sake of Allah
+- **Humility**: acknowledge your ignorance and your need of Allah
+- **Certainty**: be certain that Allah will answer
+- **Action**: combine supplication with taking the means
+- **Patience**: do not be hasty for the fruit
+
+---
+
+## 🔗 Further references
+
+- **Al-Kalim aṭ-Ṭayyib** — Ibn Taymiyya
+- **Al-Wābil aṣ-Ṣayyib** — Ibn al-Qayyim
+- **Jāmi‘ al-‘Ulūm wa al-Ḥikam** — Ibn Rajab
+- **Miftāḥ Dār as-Sa‘āda** — Ibn al-Qayyim
+
+---
+
+> **✨ In closing**: knowledge is a light and supplication is a key: combine them and the doors of good will open for you. Remember that the best knowledge is the one that benefits its owner in his religion and his worldly life.
 
 `;

@@ -3,211 +3,279 @@
  * Contenu en français (charte UX)
  */
 
-export const content = `# 🔔 Évocations après la Salat
+export const content = `# 🕌 Les évocations après la Salat
 
-> **Allah dit** : 🟢 « Lorsque vous avez accompli la prière, invoquez Allah debout, assis ou couchés sur vos côtés. » 🟢 [An-Nisa : 103]
+> **Allah dit** : ﴿ Quand vous avez accompli la Salât, invoquez le nom d’Allah, debout, assis ou couchés sur vos côtés. ﴾ [An-Nisā’ : 103]
 >
-> **Le Prophète ﷺ a dit** : « Des formules qui se suivent, dont celui qui les dit après chaque prière prescrite n’est jamais déçu : trente-trois tasbīḥ, trente-trois taḥmīd et trente-quatre takbīr. » [Muslim : 596]
+> **Le Prophète ﷺ a dit** : « Des formules qui se suivent, dont celui qui les dit — ou les accomplit — après chaque prière prescrite n’est jamais déçu : trente-trois tasbīḥ, trente-trois taḥmīd et trente-quatre takbīr. » [Rapporté par Muslim : 596]
 
 ---
 
-## 📚 Invocations de cette leçon
+## 📖 Invocations de cette leçon
 
-Cette leçon regroupe les **évocations à dire après la prière obligatoire**. Elles font partie des plus grandes évocations pour se rapprocher d’Allah, et le Prophète ﷺ y était assidu.
+Cette leçon regroupe les **évocations prescrites après le salut final de la prière**. Elles font partie des plus grandes évocations par lesquelles on se rapproche d’Allah, et le Prophète ﷺ y était assidu après chaque prière.
 
 ---
 
-## 🤲 ① Demande de pardon (trois fois)
+## 🤲 ① Invocation 1 : La demande de pardon (trois fois)
 
-Juste après le salut final :
+La première chose que l’on dit après le salut final :
 
-> **🔵 « Astaghfirullah » 🔵**
+> **🔵 « أَسْتَغْفِرُ اللَّهَ » 🔵**
 >
-> **🔢 Répétitions:** 🔵 **Trois fois (×3)**
+> **🔢 Répétitions :** 🔵 **Trois fois (×3)**
+
+**« Je demande pardon à Allah. »**
+
+#### 📚 Source
 
 | Source | Référence | Statut |
 |--------|-----------|--------|
-| **Muslim** | 591 | ✅ Authentique |
+| **Sahih Muslim** | 591 | ✅ Authentique |
 
-#### 💎 Mérite
+#### 💎 Mérite de la demande de pardon après la prière
 
-> « Quand le Prophète ﷺ terminait sa prière, il demandait pardon trois fois puis disait : Allahumma anta-s-salam... » [Muslim]
+D’après Thawbān — qu’Allah l’agrée :
 
-**Sagesse** : Demander pardon pour les manquements ou oublis dans la prière.
+> **« Quand le Messager d’Allah ﷺ terminait sa prière, il demandait pardon trois fois et disait : “Allāhumma anta-s-salām wa minka-s-salām, tabārakta yā dha-l-jalāli wa-l-ikrām.” »**
+
+[Rapporté par Muslim : 591]
+
+**Sagesse** : demander pardon pour les manquements dans la prière et les oublis ou imperfections qui ont pu s’y glisser.
 
 ---
 
-## 🤲 ② « Allahumma anta-s-salam »
+## 🤲 ② Invocation 2 : « Allāhumma anta-s-salām »
 
-> **🟢 « Allahumma anta-s-salam wa minka-s-salam, tabarakta ya dhal-jalali wa-l-ikram » 🟢**
+> **🟠 « اللَّهُمَّ أَنْتَ السَّلَامُ، وَمِنْكَ السَّلَامُ، تَبَارَكْتَ يَا ذَا الْجَلَالِ وَالْإِكْرَامِ » 🟠**
 >
-> **🔢 Répétitions:** 🟢 **Une fois (×1)**
+> **🔢 Répétitions :** 🟢 **Une fois (×1)**
+
+**« Ô Allah, Tu es la Paix, et de Toi vient la paix ; béni sois-Tu, ô Détenteur de la majesté et de la générosité. »**
+
+#### 📚 Source
 
 | Source | Référence | Statut |
 |--------|-----------|--------|
-| **Muslim** | 591 | ✅ Authentique |
+| **Sahih Muslim** | 591 | ✅ Authentique |
 
-#### 💡 Explication
+#### 💡 Explication des sens
 
 | Mot | Sens |
 |-----|------|
-| **Anta-s-salam** | Tu es exempt de tout défaut |
-| **Wa minka-s-salam** | De Toi proviennent la paix et la bénédiction |
-| **Tabarakta** | Béni et exalté sois-Tu |
-| **Ya dhal-jalali wa-l-ikram** | Ô Détenteur de majesté et de générosité |
+| **اللَّهُمَّ أَنْتَ السَّلَامُ** | Tu es exempt de tout défaut et de toute imperfection |
+| **وَمِنْكَ السَّلَامُ** | De Toi viennent la sécurité et la bénédiction |
+| **تَبَارَكْتَ** | Ta grandeur est immense, Ton bien et Ta bénédiction abondants |
+| **يَا ذَا الْجَلَالِ وَالْإِكْرَامِ** | Ô Détenteur de la grandeur et de la perfection |
 
 ---
 
-## 🤲 ③ « La ilaha illa Allah wahdahu la sharika lah... »
+## 🤲 ③ Invocation 3 : « Lā ilāha illā Allāh waḥdahu »
 
-> **🟢 « La ilaha illa Allah wahdahu la sharika lah, lahu-l-mulku wa lahu-l-hamdu, wa huwa ‘ala kulli shay’in qadir... » 🟢**
+> **🟠 « لَا إِلَٰهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ، وَهُوَ عَلَىٰ كُلِّ شَيْءٍ قَدِيرٌ. اللَّهُمَّ لَا مَانِعَ لِمَا أَعْطَيْتَ، وَلَا مُعْطِيَ لِمَا مَنَعْتَ، وَلَا يَنْفَعُ ذَا الْجَدِّ مِنْكَ الْجَدُّ » 🟠**
 >
-> **🔢 Répétitions:** 🟢 **Une fois (×1)**
+> **🔢 Répétitions :** 🟢 **Une fois (×1)**
+
+**« Il n’y a de divinité qu’Allah, Seul, sans associé ; à Lui la royauté, à Lui la louange, et Il est capable de toute chose. Ô Allah, nul ne peut retenir ce que Tu donnes, nul ne peut donner ce que Tu retiens, et la fortune du fortuné ne lui sert à rien auprès de Toi. »**
+
+#### 📚 Source
 
 | Source | Référence | Statut |
 |--------|-----------|--------|
-| **Bukhari** | 844, 6330 | ✅ Authentique |
-| **Muslim** | 593 | ✅ Authentique |
+| **Sahih al-Bukhārī** | 844, 6330 | ✅ Authentique |
+| **Sahih Muslim** | 593 | ✅ Authentique |
 
-#### 💎 Mérite
+#### 💎 Mérite de ce dhikr
 
-> « Le Prophète ﷺ disait cette évocation après chaque prière obligatoire. » [Bukhari & Muslim]
+D’après al-Mughīra ibn Shu‘ba — qu’Allah l’agrée :
 
-**Explication** : L’essentiel est de proclamer l’unicité d’Allah et Sa souveraineté.
+> **Le Messager d’Allah ﷺ disait à la fin de chaque prière prescrite : « Lā ilāha illā Allāhu waḥdahu lā sharīka lah… »**
+
+[Bukhari & Muslim]
+
+#### 💡 Explication de « وَلَا يَنْفَعُ ذَا الْجَدِّ مِنْكَ الْجَدُّ »
+
+**Le sens** : la richesse et la puissance de celui qui les possède ne lui servent à rien auprès de Toi ; seules lui sont utiles **les bonnes œuvres et la foi**.
 
 ---
 
-## 🤲 ④ Unicité et louange (une fois)
+## 🤲 ④ Invocation 4 : L’unicité et la louange (une fois)
 
-> **🟢 « La ilaha illa Allah wahdahu la sharika lah... la na‘budu illa iyyah... » 🟢**
+> **🟠 « لَا إِلَٰهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ، وَهُوَ عَلَىٰ كُلِّ شَيْءٍ قَدِيرٌ. لَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللَّهِ، لَا إِلَٰهَ إِلَّا اللَّهُ، وَلَا نَعْبُدُ إِلَّا إِيَّاهُ، لَهُ النِّعْمَةُ وَلَهُ الْفَضْلُ، وَلَهُ الثَّنَاءُ الْحَسَنُ. لَا إِلَٰهَ إِلَّا اللَّهُ، مُخْلِصِينَ لَهُ الدِّينَ وَلَوْ كَرِهَ الْكَافِرُونَ » 🟠**
 >
-> **🔢 Répétitions:** 🟢 **Une fois (×1)**
+> **🔢 Répétitions :** 🟢 **Une fois (×1)**
+
+**« Il n’y a de divinité qu’Allah, Seul, sans associé ; à Lui la royauté, à Lui la louange, et Il est capable de toute chose. Il n’y a de force ni de puissance qu’en Allah. Il n’y a de divinité qu’Allah, et nous n’adorons que Lui ; à Lui le bienfait, à Lui la grâce, à Lui la belle louange. Il n’y a de divinité qu’Allah ; nous Lui vouons un culte exclusif, dussent les mécréants le détester. »**
+
+#### 📚 Source
 
 | Source | Référence | Statut |
 |--------|-----------|--------|
-| **Muslim** | 594 | ✅ Authentique |
+| **Sahih Muslim** | 594 | ✅ Authentique |
 
 ---
 
-## 🤲 ⑤ Tasbih, Tahmid, Takbir (33-33-33, puis le tahlil)
+## 🤲 ⑤ Invocation 5 : Tasbīḥ, taḥmīd et takbīr (33-33-33, puis le tahlīl)
 
-C’est l’une des plus grandes évocations après la prière, avec un immense mérite :
+C’est l’une des plus grandes évocations après la prière, au **mérite immense** :
 
-### 📖 Tasbih
+### 📿 Le tasbīḥ
 
-> **🔵 « Subhana Allah » 🔵**
+> **🔵 « سُبْحَانَ اللَّهِ » 🔵**
 >
-> **🔢 Répétitions:** 🔵 **Trente-trois fois (×33)**
+> **🔢 Répétitions :** 🔵 **Trente-trois fois (×33)**
+
+**« Gloire à Allah. »**
 
 ---
 
-### 📖 Tahmid
+### 📿 Le taḥmīd
 
-> **🔵 « Al-hamdu lillah » 🔵**
+> **🔵 « الْحَمْدُ لِلَّهِ » 🔵**
 >
-> **🔢 Répétitions:** 🔵 **Trente-trois fois (×33)**
+> **🔢 Répétitions :** 🔵 **Trente-trois fois (×33)**
+
+**« Louange à Allah. »**
 
 ---
 
-### 📖 Takbir
+### 📿 Le takbīr
 
-> **🔵 « Allahu Akbar » 🔵**
+> **🔵 « اللَّهُ أَكْبَرُ » 🔵**
 >
-> **🔢 Répétitions:** 🔵 **Trente-trois fois (×33)**
+> **🔢 Répétitions :** 🔵 **Trente-trois fois (×33)**
+
+**« Allah est le plus grand. »**
 
 ---
 
-### 📖 Compléter la centaine
+### 📿 Compléter la centaine
 
-> **🟢 « La ilaha illa Allah wahdahu la sharika lah, lahu-l-mulku wa lahu-l-hamdu, wa huwa ‘ala kulli shay’in qadir » 🟢**
+> **🟢 « لَا إِلَٰهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ، وَهُوَ عَلَىٰ كُلِّ شَيْءٍ قَدِيرٌ » 🟢**
 >
-> **🔢 Répétitions:** 🟢 **Une fois (×1)** — pour compléter la centaine
+> **🔢 Répétitions :** 🟢 **Une fois (×1)** — pour compléter la centaine
+
+**« Il n’y a de divinité qu’Allah, Seul, sans associé ; à Lui la royauté, à Lui la louange, et Il est capable de toute chose. »**
+
+#### 📚 Source
 
 | Source | Référence | Statut |
 |--------|-----------|--------|
-| **Muslim** | 597 | ✅ Authentique |
+| **Sahih Muslim** | 597 | ✅ Authentique |
 
-#### 💎 Mérite
+#### 💎 Mérite de ce dhikr
 
-> « Celui qui glorifie Allah 33 fois, Le loue 33 fois, Le magnifie 33 fois, puis complète par : La ilaha illa Allah... verra ses péchés pardonnés même s’ils sont aussi nombreux que l’écume de la mer. » [Muslim]
+D’après Abū Hurayrah — qu’Allah l’agrée — le Messager d’Allah ﷺ a dit :
+
+> **« Celui qui, à la fin de chaque prière, glorifie Allah trente-trois fois, Le loue trente-trois fois et proclame Sa grandeur trente-trois fois — cela fait quatre-vingt-dix-neuf — puis dit pour compléter la centaine : “Lā ilāha illā Allāhu waḥdahu lā sharīka lah, lahu-l-mulku wa lahu-l-ḥamdu wa huwa ‘alā kulli shay’in qadīr”, ses fautes lui sont pardonnées, seraient-elles comme l’écume de la mer. »**
+
+[Rapporté par Muslim : 597]
+
+**La récompense** : **le pardon des péchés**, seraient-ils **comme l’écume de la mer** !
 
 ---
 
-### 📖 Variante 1 : 33-33-34, sans le tahlil
+### 📿 Deuxième formule : 33-33-34 sans le tahlīl
 
-> **🔵 « Subhana Allah » ×33, « Al-hamdu lillah » ×33, « Allahu Akbar » ×34 🔵**
+> **🔵 « سُبْحَانَ اللَّهِ » ×33، « الْحَمْدُ لِلَّهِ » ×33، « اللَّهُ أَكْبَرُ » ×34 🔵**
+
+#### 📚 Source
 
 | Source | Référence | Statut |
 |--------|-----------|--------|
-| **Muslim** | 596 | ✅ Authentique |
+| **Sahih Muslim** | 596 | ✅ Authentique |
 
-> « Des formules qui se suivent, dont celui qui les dit après chaque prière prescrite n’est jamais déçu : trente-trois tasbīḥ, trente-trois taḥmīd et trente-quatre takbīr. » [Muslim, d’après Ka‘b ibn ‘Ujra]
+D’après Ka‘b ibn ‘Ujra — qu’Allah l’agrée — le Messager d’Allah ﷺ a dit :
+
+> **« Des formules qui se suivent, dont celui qui les dit — ou les accomplit — après chaque prière prescrite n’est jamais déçu : trente-trois tasbīḥ, trente-trois taḥmīd et trente-quatre takbīr. »**
+
+[Rapporté par Muslim : 596]
 
 ---
 
-### 📖 Variante 2 : vingt-cinq de chaque formule
+### 📿 Troisième formule : vingt-cinq de chaque évocation
 
-> **🔵 « Subhana Allah », « Al-hamdu lillah », « Allahu Akbar » et « La ilaha illa Allah » 🔵**
+> **🔵 « سُبْحَانَ اللَّهِ »، « الْحَمْدُ لِلَّهِ »، « اللَّهُ أَكْبَرُ »، « لَا إِلَٰهَ إِلَّا اللَّهُ » 🔵**
 >
-> **🔢 Répétitions:** 🔵 **Vingt-cinq fois chacune (×25)**, soit cent
+> **🔢 Répétitions :** 🔵 **Vingt-cinq fois chacune (×25)**, soit cent
+
+#### 📚 Source
 
 | Source | Référence | Statut |
 |--------|-----------|--------|
-| **An-Nasa’i** | 1350 | ✅ Authentique |
-| **At-Tirmidhi** | 3413 | ✅ Authentique |
+| **Sunan an-Nasā’ī** | 1350 | ✅ Authentique |
+| **Sunan at-Tirmidhī** | 3413 | ✅ Authentique |
 
-D’après Zayd ibn Thābit : un homme des Anṣār vit en rêve qu’on lui conseillait de dire vingt-cinq fois chaque formule et d’y ajouter le tahlil. Informé, le Prophète ﷺ dit : « Faites-le ainsi. »
+D’après Zayd ibn Thābit — qu’Allah l’agrée : on leur avait ordonné de glorifier Allah trente-trois fois après chaque prière, de Le louer trente-trois fois et de proclamer Sa grandeur trente-quatre fois. Un homme des Anṣār vit en rêve qu’on lui disait : « … Faites-en vingt-cinq et ajoutez-y le tahlīl. » Le matin, il vint au Prophète ﷺ et le lui raconta ; il dit : « Faites-le ainsi. »
+
+[Rapporté par an-Nasā’ī : 1350]
 
 ---
 
-## 🤲 ⑥ Les trois sourates protectrices (al-Mu‘awwidhat)
+## 🤲 ⑥ Invocation 6 : Les sourates protectrices (al-Mu‘awwidhāt)
 
-> **🔵 « Qul huwa Allahu ahad... » 🔵**
+> **🔵 ﴿ قُلْ هُوَ اللَّهُ أَحَدٌ • اللَّهُ الصَّمَدُ • لَمْ يَلِدْ وَلَمْ يُولَدْ • وَلَمْ يَكُن لَّهُ كُفُوًا أَحَدٌ ﴾ 🔵**
 >
-> **📖 Référence :** [Al-Ikhlas : 1-4]
+> **📖 Référence :** [Al-Ikhlāṣ : 1-4]
 
 ---
 
-> **🔵 « Qul a‘oudhu bi-Rabbi-l-falaq... » 🔵**
+> **🔵 ﴿ قُلْ أَعُوذُ بِرَبِّ الْفَلَقِ • مِن شَرِّ مَا خَلَقَ • وَمِن شَرِّ غَاسِقٍ إِذَا وَقَبَ • وَمِن شَرِّ النَّفَّاثَاتِ فِي الْعُقَدِ • وَمِن شَرِّ حَاسِدٍ إِذَا حَسَدَ ﴾ 🔵**
 >
 > **📖 Référence :** [Al-Falaq : 1-5]
 
 ---
 
-> **🔵 « Qul a‘oudhu bi-Rabbi-n-nas... » 🔵**
+> **🔵 ﴿ قُلْ أَعُوذُ بِرَبِّ النَّاسِ • مَلِكِ النَّاسِ • إِلَٰهِ النَّاسِ • مِن شَرِّ الْوَسْوَاسِ الْخَنَّاسِ • الَّذِي يُوَسْوِسُ فِي صُدُورِ النَّاسِ • مِنَ الْجِنَّةِ وَالنَّاسِ ﴾ 🔵**
 >
-> **📖 Référence :** [An-Nas : 1-6]
+> **📖 Référence :** [An-Nās : 1-6]
 >
-> **🔢 Répétitions:** 🟢 **Une fois après chaque prière (×1)** | 🔵 **Trois fois après Maghrib et Fajr (×3)**
+> **🔢 Répétitions :** 🟢 **Une fois après chaque prière (×1)**
+
+#### 📚 Source
 
 | Source | Référence | Statut |
 |--------|-----------|--------|
-| **Coran** | Sourates 112, 113, 114 | ✅ Coran |
-| **Abu Dawud** | 1523 | ✅ Authentique |
-| **Nasa’i** | 1336 | ✅ Authentique |
+| **Le Saint Coran** | Sourates 112, 113, 114 | ✅ Coran |
+| **Sunan Abī Dāwūd** | 1523 | ✅ Authentique |
+| **Sunan an-Nasā’ī** | 1336 | ✅ Authentique |
 
-#### 💎 Mérite
+#### 💎 Mérite des sourates protectrices après la prière
 
-> « Le Prophète ﷺ m’a ordonné de réciter les sourates protectrices après chaque prière. » [Abu Dawud, Nasa’i, authentifié par Al-Albani]
+D’après ‘Uqba ibn ‘Āmir — qu’Allah l’agrée :
 
-**Sagesse** : Protection contre tout mal et contre les démons et envieux.
+> **« Le Messager d’Allah ﷺ m’a ordonné de réciter les sourates protectrices à la fin de chaque prière. »**
+
+[Rapporté par Abū Dāwūd et an-Nasā’ī, authentifié par al-Albānī]
+
+**Sagesse** : **la protection contre tout mal**, contre les démons et les envieux.
+
+💡 Les réciter **trois fois** fait partie des invocations du matin et du soir : « Dis “Qul huwa Allāhu aḥad” et les deux sourates protectrices, le soir et le matin, trois fois : elles te suffiront contre toute chose » (Abū Dāwūd 5082). Celui qui les récite trois fois après le Fajr et le Maghrib réunit donc les deux sunnas.
 
 ---
 
-## 🤲 ⑦ Invocation globale
+## 🤲 ⑦ Invocation 7 : L’invocation qui réunit tout
 
-> **🟢 « Allahumma a‘inni ‘ala dhikrika wa shukrika wa husni ‘ibadatik » 🟢**
+> **🟢 « اللَّهُمَّ أَعِنِّي عَلَىٰ ذِكْرِكَ وَشُكْرِكَ وَحُسْنِ عِبَادَتِكَ » 🟢**
 >
-> **🔢 Répétitions:** 🟢 **Une fois (×1)** — après chaque prière
+> **🔢 Répétitions :** 🟢 **Une fois (×1)** — après chaque prière
+
+**« Ô Allah, aide-moi à T’évoquer, à Te remercier et à T’adorer de la meilleure façon. »**
+
+#### 📚 Source
 
 | Source | Référence | Statut |
 |--------|-----------|--------|
-| **Abu Dawud** | 1522 | ✅ Authentique |
-| **Nasa’i** | 1303 | ✅ Authentique |
+| **Sunan Abī Dāwūd** | 1522 | ✅ Authentique |
+| **Sunan an-Nasā’ī** | 1303 | ✅ Authentique |
 
-#### 💎 Recommandation du Prophète ﷺ à Mu‘adh
+#### 💎 Recommandation du Prophète ﷺ à Mu‘ādh
 
-> « Ô Mu‘adh, je t’aime ! Ne laisse pas à la fin de chaque prière de dire : Allahumma a‘inni ‘ala dhikrika wa shukrika wa husni ‘ibadatik. » [Abu Dawud, Nasa’i, authentifié par Al-Albani]
+Comme vu dans la leçon précédente, le Prophète ﷺ a dit à Mu‘ādh :
+
+> **« Ô Mu‘ādh, par Allah, je t’aime… Je te recommande, ô Mu‘ādh : ne manque pas de dire à la fin de chaque prière : “Allāhumma a‘innī ‘alā dhikrika wa shukrika wa ḥusni ‘ibādatik.” »**
+
+[Rapporté par Abū Dāwūd et an-Nasā’ī]
 
 ---
 
@@ -215,7 +283,7 @@ D’après Zayd ibn Thābit : un homme des Anṣār vit en rêve qu’on lui con
 
 ### 📌 Parole de savant
 
-L'imam **an-Nawawī** رحمه الله écrit dans *al-Adhkār* (chapitre des évocations après la prière) :
+L’imam **an-Nawawī** رحمه الله écrit dans *al-Adhkār* (chapitre des évocations après la prière) :
 
 > « Les savants sont unanimes sur le caractère recommandé du dhikr après la prière, et de nombreux hadiths authentiques sont rapportés à ce sujet, sous plusieurs formes. »
 
@@ -223,57 +291,59 @@ L'imam **an-Nawawī** رحمه الله écrit dans *al-Adhkār* (chapitre des �
 
 ## 🌍 Application pratique
 
-### 📱 Comment appliquer ces évocations après la prière ?
+### 📱 Comment appliquer les évocations après la prière ?
 
-#### ✅ Ordre pratique
+#### ✅ L’ordre pratique
 
-1. **Juste après le salut final :**
-   - [ ] « Astaghfirullah » (×3)
-   - [ ] « Allahumma anta-s-salam... »
-   - [ ] « La ilaha illa Allah wahdahu la sharika lah... » (longue)
+**1. Juste après le salut final :**
+- [ ] « أَسْتَغْفِرُ اللَّهَ » (×3)
+- [ ] « اللَّهُمَّ أَنْتَ السَّلَامُ… »
+- [ ] « لَا إِلَٰهَ إِلَّا اللَّهُ وَحْدَهُ… » (la longue)
 
-2. **Évocations numériques :**
-   - [ ] « Subhana Allah » (×33)
-   - [ ] « Al-hamdu lillah » (×33)
-   - [ ] « Allahu Akbar » (×33)
-   - [ ] « La ilaha illa Allah... » (×1) — pour compléter la centaine
+**2. Les évocations de la centaine :**
+- [ ] « سُبْحَانَ اللَّهِ » (×33)
+- [ ] « الْحَمْدُ لِلَّهِ » (×33)
+- [ ] « اللَّهُ أَكْبَرُ » (×33)
+- [ ] « لَا إِلَٰهَ إِلَّا اللَّهُ… » (×1) — pour compléter la centaine
 
-3. **Coran :**
-   - [ ] Sourates protectrices (×1) ou (×3 après Maghrib et Fajr)
+**3. Le Coran :**
+- [ ] Les trois sourates protectrices (×1)
 
-4. **Invocation :**
-   - [ ] « Allahumma a‘inni ‘ala dhikrika... »
+**4. L’invocation :**
+- [ ] « اللَّهُمَّ أَعِنِّي عَلَىٰ ذِكْرِكَ… »
 
 ---
 
 ### ⏱️ Combien de temps cela prend-il ?
 
-| Évocation | Temps estimé |
-|-----------|--------------|
-| Demande de pardon + Allahumma anta-s-salam | 30 sec |
-| Tasbih, Tahmid, Takbir (99+1) | 2-3 min |
-| Sourates protectrices | 30-45 sec |
-| Invocation globale | 10 sec |
-| **Total** | **3-4 min seulement** |
+| Évocation | Temps approximatif |
+|-----------|--------------------|
+| Demande de pardon + Allāhumma anta-s-salām | 30 secondes |
+| Tasbīḥ, taḥmīd et takbīr (99+1) | 2-3 minutes |
+| Sourates protectrices | 30-45 secondes |
+| L’invocation qui réunit tout | 10 secondes |
+| **Total** | **3-4 minutes seulement** |
 
-**Quelques minutes** = **le pardon des péchés, même nombreux comme l’écume de la mer** (Muslim 597) !
+**Quelques minutes** = **le pardon des péchés, seraient-ils comme l’écume de la mer** (Muslim 597) !
 
 ---
 
 ## ⚠️ Erreurs à éviter
 
-### ❌ Erreurs
-- Négliger les évocations après la prière → perte d’un immense mérite
-- Se précipiter → manque de recueillement
-- Être distrait par les gens → manque de concentration
-- Mal compter → nombre insuffisant
+### ❌ Les erreurs
 
-### ✅ Bonnes pratiques
+- **Délaisser les évocations après la prière** → se priver d’un immense mérite
+- **La précipitation** → absence de méditation
+- **Se laisser distraire par les gens** → manque de concentration
+- **Mal compter** → nombre incomplet
+
+### ✅ Les bonnes pratiques
+
 - ✅ Rester à sa place jusqu’à la fin des évocations
-- ✅ Utiliser ses doigts ou un chapelet pour compter
-- ✅ Méditer sur le sens des évocations
+- ✅ Compter sur ses doigts ou avec un chapelet
+- ✅ Méditer le sens des évocations
 - ✅ Être assidu aux sourates protectrices
-- ✅ Se concentrer et éviter les distractions
+- ✅ Rester concentré, sans se laisser distraire
 
 ---
 
@@ -281,65 +351,67 @@ L'imam **an-Nawawī** رحمه الله écrit dans *al-Adhkār* (chapitre des �
 
 **Q1 : Faut-il dire ces évocations dans l’ordre ?**
 
-**R :** Il est préférable de suivre l’ordre, mais il n’y a pas de mal à en inverser certaines.
+**R :** **Le mieux** est de suivre l’ordre rapporté, mais il n’y a pas de mal à en avancer certaines.
 
 ---
 
-**Q2 : Peut-on dire ces évocations en marchant ou après avoir quitté la mosquée ?**
+**Q2 : Peut-on les dire en marchant ou après avoir quitté la mosquée ?**
 
-**R :** Oui, mais il est préférable de les dire à sa place de prière avant de partir.
-
----
-
-**Q3 : Que faire si j’oublie les évocations après la prière ?**
-
-**R :** Si tu t’en souviens rapidement, dis-les. Sinon, ne les rattrape pas, mais veille à les faire à l’avenir.
+**R :** **C’est permis**, mais **le mieux** est de les dire à sa place avant de partir.
 
 ---
 
-**Q4 : Faut-il dire ces évocations après les prières surérogatoires ?**
+**Q3 : Et si j’oublie les évocations après la prière ?**
 
-**R :** Non, elles sont réservées aux prières obligatoires.
+**R :** Si tu t’en souviens **peu après**, dis-les : elles sont prescrites à la fin de la prière, et plus on en est proche, mieux c’est. Veille à les préserver dans les prières suivantes.
+
+---
+
+**Q4 : Dit-on ces évocations après les prières surérogatoires régulières ?**
+
+**R :** **Non**, ces évocations concernent **les prières prescrites (obligatoires)** seulement, et non les prières surérogatoires régulières.
 
 ---
 
 **Q5 : Peut-on utiliser une application pour compter ?**
 
-**R :** Oui, mais il est préférable d’utiliser ses doigts ou un chapelet pour plus de recueillement.
+**R :** **Oui, c’est permis**, mais **le mieux** est de compter sur ses doigts ou avec un chapelet : cela favorise le recueillement et évite d’être absorbé par le téléphone.
 
 ---
 
-**Q6 : Faut-il dire les sourates protectrices trois fois après chaque prière ?**
+**Q6 : Faut-il réciter les sourates protectrices trois fois après chaque prière ?**
 
-**R :**
-- **Une fois** après Dhuhr, Asr, Isha
-- **Trois fois** après Maghrib et Fajr (car ce sont les deux extrémités du jour)
+**R :** Après chaque prière, on les récite **une fois** (Abū Dāwūd 1523). Les réciter **trois fois** fait partie des invocations du matin et du soir (Abū Dāwūd 5082) : celui qui les récite trois fois après le Fajr et le Maghrib réunit les deux sunnas.
 
 ---
 
-## 📝 Plan d’action
+## 🎯 Plan d’action
 
-### 📌 Défi du mois : Sois assidu aux évocations après la prière
+### 📌 Défi du mois : sois assidu aux évocations après la prière
 
-**Objectif** : Réciter toutes les évocations après chaque prière obligatoire.
+**Objectif** : préserver toutes les évocations après chaque prière prescrite.
 
-#### Semaine 1 : Apprends les évocations courtes
-- [ ] Apprends « Astaghfirullah » (×3)
-- [ ] Apprends « Allahumma anta-s-salam »
-- [ ] Apprends « La ilaha illa Allah wahdahu la sharika lah... »
+#### Semaine 1 : apprends les évocations courtes
+
+- [ ] Apprends la demande de pardon (×3)
+- [ ] Apprends « Allāhumma anta-s-salām »
+- [ ] Apprends « Lā ilāha illā Allāhu waḥdahu… »
 - [ ] Applique-les après chaque prière
 
-#### Semaine 2 : Entraîne-toi au tasbih et au tahmid
-- [ ] Compte 33 sur tes doigts
-- [ ] Apprends la formule pour compléter la centaine
+#### Semaine 2 : entraîne-toi au tasbīḥ et au taḥmīd
+
+- [ ] Entraîne-toi à compter 33 sur tes doigts
+- [ ] Apprends la formule qui complète la centaine
 - [ ] Applique-les après chaque prière
 
-#### Semaine 3 : Ajoute le Coran
+#### Semaine 3 : ajoute le Coran
+
 - [ ] Révise les sourates protectrices
 - [ ] Applique-les après chaque prière
 
-#### Semaine 4 : Maîtrise complète
-- [ ] Apprends « Allahumma a‘inni ‘ala dhikrika... »
+#### Semaine 4 : la maîtrise complète
+
+- [ ] Apprends « Allāhumma a‘innī ‘alā dhikrika »
 - [ ] Révise toutes les évocations
 - [ ] Sois assidu à l’ordre correct
 - [ ] Fais-en une habitude quotidienne
@@ -350,38 +422,42 @@ L'imam **an-Nawawī** رحمه الله écrit dans *al-Adhkār* (chapitre des �
 
 | Évocation | Nombre | Mérite | Source |
 |-----------|--------|--------|--------|
-| Astaghfirullah | ×3 | Expiation des manquements | Muslim : 591 |
-| Allahumma anta-s-salam | ×1 | Louange à Allah | Muslim : 591 |
-| La ilaha illa Allah wahdahu... | ×1 | Unicité et louange | Bukhari : 844 |
-| Subhana Allah | ×33 | Pardon des péchés | Muslim : 597 |
-| Al-hamdu lillah | ×33 | Pardon des péchés | Muslim : 597 |
-| Allahu Akbar | ×33 | Pardon des péchés | Muslim : 597 |
-| La ilaha illa Allah (compléter 100) | ×1 | Pardon des péchés | Muslim : 597 |
-| Sourates protectrices | ×1 ou ×3 | Protection contre le mal | Abu Dawud : 1523 |
-| Allahumma a‘inni ‘ala dhikrika... | ×1 | Aide à l’adoration | Abu Dawud : 1522 |
+| Astaghfiru-llāh | ×3 | Réparer les manquements | Muslim : 591 |
+| Allāhumma anta-s-salām | ×1 | Louange à Allah | Muslim : 591 |
+| Lā ilāha illā Allāhu waḥdahu… | ×1 | Unicité et louange | Bukhari : 844 |
+| Subḥāna-llāh | ×33 | Pardon des péchés | Muslim : 597 |
+| Al-ḥamdu lillāh | ×33 | Pardon des péchés | Muslim : 597 |
+| Allāhu akbar | ×33 | Pardon des péchés | Muslim : 597 |
+| Lā ilāha illā Allāh (compléter la centaine) | ×1 | Pardon des péchés | Muslim : 597 |
+| Sourates protectrices | ×1 | Protection contre le mal | Abu Dawud : 1523 |
+| Allāhumma a‘innī ‘alā dhikrika… | ×1 | Aide à l’obéissance | Abu Dawud : 1522 |
 
 ---
 
 ## 📚 Références principales
 
 ### Livres d’invocations
-- **La Citadelle du Musulman** — Sa‘id ibn Wahf al-Qahtani
-- **Les Évocations de l’Imam Nawawi**
-- **Al-Wabil as-Sayyib** — Ibn al-Qayyim
+
+- **La Citadelle du Musulman (Ḥiṣn al-Muslim)** — Sa‘īd ibn Wahf al-Qaḥṭānī
+- **Al-Adhkār** — l’Imām an-Nawawī
+- **Al-Wābil aṣ-Ṣayyib** — Ibn al-Qayyim
 
 ### Livres de hadith
+
 - **Sahih Bukhari** — Livre des invocations
 - **Sahih Muslim** — Livre des mosquées (chapitre du dhikr après la prière)
 - **Sunan Abu Dawud** — Livre de la prière
-- **Sunan Nasa’i** — Livre de l’oubli
+- **Sunan an-Nasā’ī** — Livre de l’oubli
 
 ---
 
 **Et Allah sait mieux**
 
-**Subhana Allah, al-hamdu lillah, Allahu Akbar, la ilaha illa Allah wahdahu la sharika lah, lahu-l-mulku wa lahu-l-hamdu, wa huwa ‘ala kulli shay’in qadir**
+**سُبْحَانَ اللَّهِ، وَالْحَمْدُ لِلَّهِ، وَاللَّهُ أَكْبَرُ، وَلَا إِلَٰهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ، وَهُوَ عَلَىٰ كُلِّ شَيْءٍ قَدِيرٌ**
+
+**« Gloire à Allah, louange à Allah, Allah est le plus grand ; il n’y a de divinité qu’Allah, Seul, sans associé ; à Lui la royauté, à Lui la louange, et Il est capable de toute chose. »**
 
 ---
 
-*« Lorsque vous avez accompli la prière, invoquez Allah debout, assis ou couchés sur vos côtés. »* [An-Nisa : 103]
+**﴿ Quand vous avez accompli la Salât, invoquez le nom d’Allah, debout, assis ou couchés sur vos côtés. ﴾** [An-Nisā’ : 103]
 `;

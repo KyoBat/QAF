@@ -3,385 +3,461 @@
  * English content (UX charter compliant)
  */
 
-export const content = `# 🔔 Remembrances after Salat
+export const content = `# 🕌 The remembrances after Salat
 
-> **Allah says:** 🟢 "When you have finished the prayer, remember Allah standing, sitting, or lying on your sides." 🟢 [An-Nisa: 103]
+> **Allah says**: ﴿ And when you have completed the prayer, remember Allah standing, sitting, or [lying] on your sides. ﴾ [An-Nisā’: 103]
 >
-> **The Prophet ﷺ said:** "Formulas said one after another, whose sayer after every obligatory prayer is never disappointed: thirty-three tasbīḥ, thirty-three taḥmīd and thirty-four takbīr." [Muslim: 596]
+> **The Prophet ﷺ said**: "There are formulas following one another whose sayer — or doer — after every prescribed prayer is never disappointed: thirty-three tasbīḥ, thirty-three taḥmīd and thirty-four takbīr." [Reported by Muslim: 596]
 
 ---
 
-## 📚 Invocations in this lesson
+## 📖 Invocations in this lesson
 
-This lesson gathers the **remembrances to say after the obligatory prayer**. They are among the greatest ways to draw near to Allah, and the Prophet ﷺ was consistent in them.
+This lesson gathers the **remembrances prescribed after the final salutation of the prayer**. They are among the greatest remembrances by which one draws closer to Allah, and the Prophet ﷺ was constant in them after every prayer.
 
 ---
 
-## 🤲 ① Seeking forgiveness (three times)
+## 🤲 ① Invocation 1: Seeking forgiveness (three times)
 
-Right after the final salutation:
+The first thing said after the final salutation:
 
-> **🔵 "Astaghfirullah" 🔵**
+> **🔵 « أَسْتَغْفِرُ اللَّهَ » 🔵**
 >
 > **🔢 Repetitions:** 🔵 **Three times (×3)**
 
+**"I seek Allah's forgiveness."**
+
+#### 📚 Source
+
 | Source | Reference | Status |
 |--------|-----------|--------|
-| **Muslim** | 591 | ✅ Authentic |
+| **Sahih Muslim** | 591 | ✅ Authentic |
 
-#### 💎 Merit
+#### 💎 Merit of seeking forgiveness after prayer
 
-> "When the Prophet ﷺ finished his prayer, he would seek forgiveness three times, then say: Allahumma anta-s-salam..." [Muslim]
+From Thawbān — may Allah be pleased with him:
 
-**Wisdom:** Seeking forgiveness for shortcomings or forgetfulness in prayer.
+> **"When the Messenger of Allah ﷺ finished his prayer, he would seek forgiveness three times and say: 'Allāhumma anta-s-salām wa minka-s-salām, tabārakta yā dha-l-jalāli wa-l-ikrām.'"**
+
+[Reported by Muslim: 591]
+
+**Wisdom**: seeking forgiveness for shortcomings in the prayer and for any lapse or deficiency that may have occurred in it.
 
 ---
 
-## 🤲 ② "Allahumma anta-s-salam"
+## 🤲 ② Invocation 2: « Allāhumma anta-s-salām »
 
-> **🟢 "Allahumma anta-s-salam wa minka-s-salam, tabarakta ya dhal-jalali wa-l-ikram" 🟢**
+> **🟠 « اللَّهُمَّ أَنْتَ السَّلَامُ، وَمِنْكَ السَّلَامُ، تَبَارَكْتَ يَا ذَا الْجَلَالِ وَالْإِكْرَامِ » 🟠**
 >
 > **🔢 Repetitions:** 🟢 **Once (×1)**
 
+**"O Allah, You are Peace, and from You comes peace; blessed are You, O Possessor of majesty and honour."**
+
+#### 📚 Source
+
 | Source | Reference | Status |
 |--------|-----------|--------|
-| **Muslim** | 591 | ✅ Authentic |
+| **Sahih Muslim** | 591 | ✅ Authentic |
 
-#### 💡 Explanation
+#### 💡 Explanation of the meanings
 
 | Word | Meaning |
 |------|---------|
-| **Anta-s-salam** | You are free from all defects |
-| **Wa minka-s-salam** | From You comes peace and blessing |
-| **Tabarakta** | Blessed and exalted are You |
-| **Ya dhal-jalali wa-l-ikram** | O Possessor of majesty and honor |
+| **اللَّهُمَّ أَنْتَ السَّلَامُ** | You are free of every defect and imperfection |
+| **وَمِنْكَ السَّلَامُ** | From You come safety and blessing |
+| **تَبَارَكْتَ** | Your greatness is immense, Your goodness and blessing abundant |
+| **يَا ذَا الْجَلَالِ وَالْإِكْرَامِ** | O Possessor of greatness and perfection |
 
 ---
 
-## 🤲 ③ "La ilaha illa Allah wahdahu la sharika lah..."
+## 🤲 ③ Invocation 3: « Lā ilāha illā Allāh waḥdahu »
 
-> **🟢 "La ilaha illa Allah wahdahu la sharika lah, lahu-l-mulku wa lahu-l-hamdu, wa huwa ‘ala kulli shay’in qadir..." 🟢**
+> **🟠 « لَا إِلَٰهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ، وَهُوَ عَلَىٰ كُلِّ شَيْءٍ قَدِيرٌ. اللَّهُمَّ لَا مَانِعَ لِمَا أَعْطَيْتَ، وَلَا مُعْطِيَ لِمَا مَنَعْتَ، وَلَا يَنْفَعُ ذَا الْجَدِّ مِنْكَ الْجَدُّ » 🟠**
 >
 > **🔢 Repetitions:** 🟢 **Once (×1)**
 
+**"There is no deity but Allah, alone, without partner; His is the dominion and His is the praise, and He is over all things competent. O Allah, none can withhold what You give, none can give what You withhold, and the wealth of the wealthy does not avail him against You."**
+
+#### 📚 Source
+
 | Source | Reference | Status |
 |--------|-----------|--------|
-| **Bukhari** | 844, 6330 | ✅ Authentic |
-| **Muslim** | 593 | ✅ Authentic |
+| **Sahih al-Bukhārī** | 844, 6330 | ✅ Authentic |
+| **Sahih Muslim** | 593 | ✅ Authentic |
 
-#### 💎 Merit
+#### 💎 Merit of this dhikr
 
-> "The Prophet ﷺ would say this remembrance after every obligatory prayer." [Bukhari & Muslim]
+From al-Mughīra ibn Shu‘ba — may Allah be pleased with him:
 
-**Explanation:** The essence is to proclaim Allah’s oneness and sovereignty.
+> **The Messenger of Allah ﷺ would say at the end of every prescribed prayer: "Lā ilāha illā Allāhu waḥdahu lā sharīka lah…"**
+
+[Bukhari & Muslim]
+
+#### 💡 Explanation of « وَلَا يَنْفَعُ ذَا الْجَدِّ مِنْكَ الْجَدُّ »
+
+**Meaning**: the wealth and power of the one who has them do not avail him with You; only **righteous deeds and faith** benefit him.
 
 ---
 
-## 🤲 ④ Oneness and praise (once)
+## 🤲 ④ Invocation 4: Oneness and praise (once)
 
-> **🟢 "La ilaha illa Allah wahdahu la sharika lah... la na‘budu illa iyyah..." 🟢**
+> **🟠 « لَا إِلَٰهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ، وَهُوَ عَلَىٰ كُلِّ شَيْءٍ قَدِيرٌ. لَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللَّهِ، لَا إِلَٰهَ إِلَّا اللَّهُ، وَلَا نَعْبُدُ إِلَّا إِيَّاهُ، لَهُ النِّعْمَةُ وَلَهُ الْفَضْلُ، وَلَهُ الثَّنَاءُ الْحَسَنُ. لَا إِلَٰهَ إِلَّا اللَّهُ، مُخْلِصِينَ لَهُ الدِّينَ وَلَوْ كَرِهَ الْكَافِرُونَ » 🟠**
 >
 > **🔢 Repetitions:** 🟢 **Once (×1)**
 
+**"There is no deity but Allah, alone, without partner; His is the dominion and His is the praise, and He is over all things competent. There is no might nor power except in Allah. There is no deity but Allah, and we worship none but Him; His is the blessing, His is the bounty, and His is the excellent praise. There is no deity but Allah; we are sincere to Him in religion, even if the disbelievers dislike it."**
+
+#### 📚 Source
+
 | Source | Reference | Status |
 |--------|-----------|--------|
-| **Muslim** | 594 | ✅ Authentic |
+| **Sahih Muslim** | 594 | ✅ Authentic |
 
 ---
 
-## 🤲 ⑤ Tasbih, Tahmid, Takbir (33-33-33, then the tahlil)
+## 🤲 ⑤ Invocation 5: Tasbīḥ, taḥmīd and takbīr (33-33-33, then the tahlīl)
 
-This is one of the greatest remembrances after prayer, with immense merit:
+This is one of the greatest remembrances after prayer, with an **immense merit**:
 
-### 📖 Tasbih
+### 📿 The tasbīḥ
 
-> **🔵 "Subhana Allah" 🔵**
+> **🔵 « سُبْحَانَ اللَّهِ » 🔵**
 >
 > **🔢 Repetitions:** 🔵 **Thirty-three times (×33)**
 
+**"Glory be to Allah."**
+
 ---
 
-### 📖 Tahmid
+### 📿 The taḥmīd
 
-> **🔵 "Al-hamdu lillah" 🔵**
+> **🔵 « الْحَمْدُ لِلَّهِ » 🔵**
 >
 > **🔢 Repetitions:** 🔵 **Thirty-three times (×33)**
 
+**"Praise be to Allah."**
+
 ---
 
-### 📖 Takbir
+### 📿 The takbīr
 
-> **🔵 "Allahu Akbar" 🔵**
+> **🔵 « اللَّهُ أَكْبَرُ » 🔵**
 >
 > **🔢 Repetitions:** 🔵 **Thirty-three times (×33)**
 
+**"Allah is the Greatest."**
+
 ---
 
-### 📖 Completing the hundred
+### 📿 Completing the hundred
 
-> **🟢 "La ilaha illa Allah wahdahu la sharika lah, lahu-l-mulku wa lahu-l-hamdu, wa huwa ‘ala kulli shay’in qadir" 🟢**
+> **🟢 « لَا إِلَٰهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ، وَهُوَ عَلَىٰ كُلِّ شَيْءٍ قَدِيرٌ » 🟢**
 >
 > **🔢 Repetitions:** 🟢 **Once (×1)** — to complete the hundred
 
-| Source | Reference | Status |
-|--------|-----------|--------|
-| **Muslim** | 597 | ✅ Authentic |
+**"There is no deity but Allah, alone, without partner; His is the dominion and His is the praise, and He is over all things competent."**
 
-#### 💎 Merit
-
-> "Whoever glorifies Allah 33 times, praises Him 33 times, magnifies Him 33 times, then completes with: La ilaha illa Allah... will have his sins forgiven even if they are as much as the foam of the sea." [Muslim]
-
----
-
-### 📖 Alternative 1: 33-33-34, without the tahlil
-
-> **🔵 "Subhana Allah" ×33, "Al-hamdu lillah" ×33, "Allahu Akbar" ×34 🔵**
+#### 📚 Source
 
 | Source | Reference | Status |
 |--------|-----------|--------|
-| **Muslim** | 596 | ✅ Authentic |
+| **Sahih Muslim** | 597 | ✅ Authentic |
 
-> "Formulas said one after another, whose sayer after every obligatory prayer is never disappointed: thirty-three tasbīḥ, thirty-three taḥmīd and thirty-four takbīr." [Muslim, from Ka‘b ibn ‘Ujra]
+#### 💎 Merit of this dhikr
+
+From Abū Hurayrah — may Allah be pleased with him — the Messenger of Allah ﷺ said:
+
+> **"Whoever glorifies Allah at the end of every prayer thirty-three times, praises Him thirty-three times and declares His greatness thirty-three times — that is ninety-nine — and completes the hundred by saying: 'Lā ilāha illā Allāhu waḥdahu lā sharīka lah, lahu-l-mulku wa lahu-l-ḥamdu wa huwa ‘alā kulli shay’in qadīr', his sins are forgiven even if they are like the foam of the sea."**
+
+[Reported by Muslim: 597]
+
+**The reward**: **forgiveness of sins**, even if they are **like the foam of the sea**!
 
 ---
 
-### 📖 Alternative 2: twenty-five of each formula
+### 📿 Second formula: 33-33-34 without the tahlīl
 
-> **🔵 "Subhana Allah", "Al-hamdu lillah", "Allahu Akbar" and "La ilaha illa Allah" 🔵**
+> **🔵 « سُبْحَانَ اللَّهِ » ×33، « الْحَمْدُ لِلَّهِ » ×33، « اللَّهُ أَكْبَرُ » ×34 🔵**
+
+#### 📚 Source
+
+| Source | Reference | Status |
+|--------|-----------|--------|
+| **Sahih Muslim** | 596 | ✅ Authentic |
+
+From Ka‘b ibn ‘Ujra — may Allah be pleased with him — the Messenger of Allah ﷺ said:
+
+> **"There are formulas following one another whose sayer — or doer — after every prescribed prayer is never disappointed: thirty-three tasbīḥ, thirty-three taḥmīd and thirty-four takbīr."**
+
+[Reported by Muslim: 596]
+
+---
+
+### 📿 Third formula: twenty-five of each remembrance
+
+> **🔵 « سُبْحَانَ اللَّهِ »، « الْحَمْدُ لِلَّهِ »، « اللَّهُ أَكْبَرُ »، « لَا إِلَٰهَ إِلَّا اللَّهُ » 🔵**
 >
-> **🔢 Repetitions:** 🔵 **Twenty-five times each (×25)**, making a hundred
+> **🔢 Repetitions:** 🔵 **Twenty-five times each (×25)**, making one hundred
+
+#### 📚 Source
 
 | Source | Reference | Status |
 |--------|-----------|--------|
-| **An-Nasa’i** | 1350 | ✅ Authentic |
-| **At-Tirmidhi** | 3413 | ✅ Authentic |
+| **Sunan an-Nasā’ī** | 1350 | ✅ Authentic |
+| **Sunan at-Tirmidhī** | 3413 | ✅ Authentic |
 
-From Zayd ibn Thābit: a man of the Anṣār saw in a dream that he was advised to say each formula twenty-five times and to add the tahlil. When told of it, the Prophet ﷺ said: "Do it that way."
+From Zayd ibn Thābit — may Allah be pleased with him: they had been commanded to glorify Allah thirty-three times after every prayer, to praise Him thirty-three times and to declare His greatness thirty-four times. A man of the Anṣār saw in a dream that he was told: "… Make them twenty-five and add the tahlīl to them." In the morning he came to the Prophet ﷺ and told him; he said: "Do it that way."
+
+[Reported by an-Nasā’ī: 1350]
 
 ---
 
-## 🤲 ⑥ The three protective surahs (al-Mu‘awwidhat)
+## 🤲 ⑥ Invocation 6: The protecting surahs (al-Mu‘awwidhāt)
 
-> **🔵 "Qul huwa Allahu ahad..." 🔵**
+> **🔵 ﴿ قُلْ هُوَ اللَّهُ أَحَدٌ • اللَّهُ الصَّمَدُ • لَمْ يَلِدْ وَلَمْ يُولَدْ • وَلَمْ يَكُن لَّهُ كُفُوًا أَحَدٌ ﴾ 🔵**
 >
-> **📖 Reference:** [Al-Ikhlas: 1-4]
+> **📖 Reference:** [Al-Ikhlāṣ: 1-4]
 
 ---
 
-> **🔵 "Qul a‘udhu bi-Rabbi-l-falaq..." 🔵**
+> **🔵 ﴿ قُلْ أَعُوذُ بِرَبِّ الْفَلَقِ • مِن شَرِّ مَا خَلَقَ • وَمِن شَرِّ غَاسِقٍ إِذَا وَقَبَ • وَمِن شَرِّ النَّفَّاثَاتِ فِي الْعُقَدِ • وَمِن شَرِّ حَاسِدٍ إِذَا حَسَدَ ﴾ 🔵**
 >
 > **📖 Reference:** [Al-Falaq: 1-5]
 
 ---
 
-> **🔵 "Qul a‘udhu bi-Rabbi-n-nas..." 🔵**
+> **🔵 ﴿ قُلْ أَعُوذُ بِرَبِّ النَّاسِ • مَلِكِ النَّاسِ • إِلَٰهِ النَّاسِ • مِن شَرِّ الْوَسْوَاسِ الْخَنَّاسِ • الَّذِي يُوَسْوِسُ فِي صُدُورِ النَّاسِ • مِنَ الْجِنَّةِ وَالنَّاسِ ﴾ 🔵**
 >
-> **📖 Reference:** [An-Nas: 1-6]
+> **📖 Reference:** [An-Nās: 1-6]
 >
-> **🔢 Repetitions:** 🟢 **Once after every prayer (×1)** | 🔵 **Three times after Maghrib and Fajr (×3)**
+> **🔢 Repetitions:** 🟢 **Once after every prayer (×1)**
+
+#### 📚 Source
 
 | Source | Reference | Status |
 |--------|-----------|--------|
-| **Qur'an** | Surahs 112, 113, 114 | ✅ Qur'an |
-| **Abu Dawud** | 1523 | ✅ Authentic |
-| **Nasa’i** | 1336 | ✅ Authentic |
+| **The Noble Qur'an** | Surahs 112, 113, 114 | ✅ Qur'an |
+| **Sunan Abī Dāwūd** | 1523 | ✅ Authentic |
+| **Sunan an-Nasā’ī** | 1336 | ✅ Authentic |
 
-#### 💎 Merit
+#### 💎 Merit of the protecting surahs after prayer
 
-> "The Prophet ﷺ ordered me to recite the protective surahs after every prayer." [Abu Dawud, Nasa’i, authenticated by Al-Albani]
+From ‘Uqba ibn ‘Āmir — may Allah be pleased with him:
 
-**Wisdom:** Protection from all evil, from devils and the envious.
+> **"The Messenger of Allah ﷺ commanded me to recite the protecting surahs at the end of every prayer."**
+
+[Reported by Abū Dāwūd and an-Nasā’ī, authenticated by al-Albānī]
+
+**Wisdom**: **protection from every evil**, from devils and from the envious.
+
+💡 Reciting them **three times** belongs to the morning and evening remembrances: "Say 'Qul huwa Allāhu aḥad' and the two protecting surahs in the evening and in the morning, three times: they will suffice you against everything" (Abū Dāwūd 5082). Whoever recites them three times after Fajr and Maghrib therefore combines both sunnahs.
 
 ---
 
-## 🤲 ⑦ Comprehensive supplication
+## 🤲 ⑦ Invocation 7: The comprehensive supplication
 
-> **🟢 "Allahumma a‘inni ‘ala dhikrika wa shukrika wa husni ‘ibadatik" 🟢**
+> **🟢 « اللَّهُمَّ أَعِنِّي عَلَىٰ ذِكْرِكَ وَشُكْرِكَ وَحُسْنِ عِبَادَتِكَ » 🟢**
 >
 > **🔢 Repetitions:** 🟢 **Once (×1)** — after every prayer
 
+**"O Allah, help me to remember You, to thank You and to worship You in the best way."**
+
+#### 📚 Source
+
 | Source | Reference | Status |
 |--------|-----------|--------|
-| **Abu Dawud** | 1522 | ✅ Authentic |
-| **Nasa’i** | 1303 | ✅ Authentic |
+| **Sunan Abī Dāwūd** | 1522 | ✅ Authentic |
+| **Sunan an-Nasā’ī** | 1303 | ✅ Authentic |
 
-#### 💎 The Prophet’s ﷺ advice to Mu‘adh
+#### 💎 The Prophet’s ﷺ advice to Mu‘ādh
 
-> "O Mu‘adh, I love you! Do not leave, after every prayer, to say: Allahumma a‘inni ‘ala dhikrika wa shukrika wa husni ‘ibadatik." [Abu Dawud, Nasa’i, authenticated by Al-Albani]
+As seen in the previous lesson, the Prophet ﷺ said to Mu‘ādh:
+
+> **"O Mu‘ādh, by Allah, I love you… I advise you, O Mu‘ādh: never fail to say at the end of every prayer: 'Allāhumma a‘innī ‘alā dhikrika wa shukrika wa ḥusni ‘ibādatik.'"**
+
+[Reported by Abū Dāwūd and an-Nasā’ī]
 
 ---
 
-## 🎓 Importance of remembrances after prayer
+## 🎓 Importance of the remembrances after prayer
 
-### 📌 A scholar’s statement
+### 📌 A scholar’s words
 
-**Imam an-Nawawī** رحمه الله writes in *al-Adhkār* (chapter on remembrances after prayer):
+Imam **an-Nawawī** رحمه الله writes in *al-Adhkār* (chapter on the remembrances after prayer):
 
-> "The scholars are unanimous that dhikr after prayer is recommended, and many authentic hadiths have come concerning it, in several forms."
+> "The scholars agree that remembrance after prayer is recommended, and many authentic hadiths have been reported about it, in several forms."
 
 ---
 
 ## 🌍 Practical application
 
-### 📱 How to apply these remembrances after prayer?
+### 📱 How to apply the remembrances after prayer?
 
-#### ✅ Practical order
+#### ✅ The practical order
 
-1. **Right after the final salutation:**
-   - [ ] "Astaghfirullah" (×3)
-   - [ ] "Allahumma anta-s-salam..."
-   - [ ] "La ilaha illa Allah wahdahu la sharika lah..." (long)
+**1. Right after the final salutation:**
+- [ ] « أَسْتَغْفِرُ اللَّهَ » (×3)
+- [ ] « اللَّهُمَّ أَنْتَ السَّلَامُ… »
+- [ ] « لَا إِلَٰهَ إِلَّا اللَّهُ وَحْدَهُ… » (the long one)
 
-2. **Numeric remembrances:**
-   - [ ] "Subhana Allah" (×33)
-   - [ ] "Al-hamdu lillah" (×33)
-   - [ ] "Allahu Akbar" (×33)
-   - [ ] "La ilaha illa Allah..." (×1) — to complete the hundred
+**2. The remembrances of the hundred:**
+- [ ] « سُبْحَانَ اللَّهِ » (×33)
+- [ ] « الْحَمْدُ لِلَّهِ » (×33)
+- [ ] « اللَّهُ أَكْبَرُ » (×33)
+- [ ] « لَا إِلَٰهَ إِلَّا اللَّهُ… » (×1) — to complete the hundred
 
-3. **Qur'an:**
-   - [ ] Protective surahs (×1) or (×3 after Maghrib and Fajr)
+**3. The Qur'an:**
+- [ ] The three protecting surahs (×1)
 
-4. **Supplication:**
-   - [ ] "Allahumma a‘inni ‘ala dhikrika..."
+**4. The supplication:**
+- [ ] « اللَّهُمَّ أَعِنِّي عَلَىٰ ذِكْرِكَ… »
 
 ---
 
 ### ⏱️ How long does it take?
 
-| Remembrance | Estimated time |
-|-------------|---------------|
-| Seeking forgiveness + Allahumma anta-s-salam | 30 sec |
-| Tasbih, Tahmid, Takbir (99+1) | 2-3 min |
-| Protective surahs | 30-45 sec |
-| Comprehensive supplication | 10 sec |
-| **Total** | **3-4 min only** |
+| Remembrance | Approximate time |
+|-------------|------------------|
+| Seeking forgiveness + Allāhumma anta-s-salām | 30 seconds |
+| Tasbīḥ, taḥmīd and takbīr (99+1) | 2-3 minutes |
+| Protecting surahs | 30-45 seconds |
+| The comprehensive supplication | 10 seconds |
+| **Total** | **Only 3-4 minutes** |
 
-**A few minutes** = **forgiveness of sins, even as much as the foam of the sea** (Muslim 597)!
+**A few minutes** = **forgiveness of sins, even if they are like the foam of the sea** (Muslim 597)!
 
 ---
 
 ## ⚠️ Mistakes to avoid
 
 ### ❌ Mistakes
-- Neglecting remembrances after prayer → loss of great merit
-- Rushing → lack of reflection
-- Being distracted by people → lack of focus
-- Incorrect counting → insufficient number
+
+- **Leaving the remembrances after prayer** → deprived of an immense merit
+- **Rushing** → no reflection
+- **Getting distracted by people** → lack of focus
+- **Miscounting** → an incomplete number
 
 ### ✅ Good practices
-- ✅ Remain in your place until you finish the remembrances
-- ✅ Use your fingers or a counter to keep track
+
+- ✅ Stay in your place until you finish the remembrances
+- ✅ Count on your fingers or with prayer beads
 - ✅ Reflect on the meanings of the remembrances
-- ✅ Be consistent with the protective surahs
-- ✅ Focus and avoid distractions
+- ✅ Be regular with the protecting surahs
+- ✅ Stay focused, without distraction
 
 ---
 
 ## ❓ Frequently asked questions
 
-**Q1: Should these remembrances be said in order?**
+**Q1: Must these remembrances be said in order?**
 
-**A:** It is best to follow the order, but there is no harm in changing it sometimes.
+**A:** **It is best** to follow the reported order, but there is no harm in bringing some forward.
 
 ---
 
-**Q2: Can these remembrances be said while walking or after leaving the mosque?**
+**Q2: May I say them while walking or after leaving the mosque?**
 
-**A:** Yes, but it is best to say them in your prayer place before leaving.
+**A:** **It is permissible**, but **it is best** to say them in your place before leaving.
 
 ---
 
 **Q3: What if I forget the remembrances after prayer?**
 
-**A:** If you remember soon after, say them. If a long time passes, do not make them up, but be diligent in the future.
+**A:** If you remember **shortly afterwards**, say them: they are prescribed at the end of the prayer, and the closer to it, the better. Be careful to keep them in the following prayers.
 
 ---
 
-**Q4: Should these remembrances be said after voluntary prayers?**
+**Q4: Are these remembrances said after the regular voluntary prayers?**
 
-**A:** No, they are for obligatory prayers only.
-
----
-
-**Q5: Can I use an app to count?**
-
-**A:** Yes, but it is better to use your fingers or a counter for more focus.
+**A:** **No**, these remembrances are for **the prescribed (obligatory) prayers** only, not for the regular voluntary prayers.
 
 ---
 
-**Q6: Should the protective surahs be recited three times after every prayer?**
+**Q5: May I use an app to count?**
 
-**A:**
-- **Once** after Dhuhr, Asr, Isha
-- **Three times** after Maghrib and Fajr (as they are the two ends of the day)
+**A:** **Yes, it is permissible**, but **it is best** to count on your fingers or with prayer beads: this helps humility and avoids being absorbed by the phone.
 
 ---
 
-## 📝 Action plan
+**Q6: Should the protecting surahs be recited three times after every prayer?**
 
-### 📌 Monthly challenge: Be consistent with remembrances after prayer
+**A:** After every prayer they are recited **once** (Abū Dāwūd 1523). Reciting them **three times** belongs to the morning and evening remembrances (Abū Dāwūd 5082): whoever recites them three times after Fajr and Maghrib combines both sunnahs.
 
-**Goal:** Recite all remembrances after every obligatory prayer.
+---
 
-#### Week 1: Learn the short remembrances
-- [ ] Learn "Astaghfirullah" (×3)
-- [ ] Learn "Allahumma anta-s-salam"
-- [ ] Learn "La ilaha illa Allah wahdahu la sharika lah..."
+## 🎯 Action plan
+
+### 📌 Monthly challenge: be constant in the remembrances after prayer
+
+**Goal**: keep all the remembrances after every prescribed prayer.
+
+#### Week 1: learn the short remembrances
+
+- [ ] Learn seeking forgiveness (×3)
+- [ ] Learn « Allāhumma anta-s-salām »
+- [ ] Learn « Lā ilāha illā Allāhu waḥdahu… »
 - [ ] Apply them after every prayer
 
-#### Week 2: Practice tasbih and tahmid
-- [ ] Practice counting 33 on your fingers
-- [ ] Learn the formula to complete the hundred
+#### Week 2: practise tasbīḥ and taḥmīd
+
+- [ ] Practise counting 33 on your fingers
+- [ ] Learn the formula that completes the hundred
 - [ ] Apply them after every prayer
 
-#### Week 3: Add Qur'an
-- [ ] Review the protective surahs
+#### Week 3: add the Qur'an
+
+- [ ] Review the protecting surahs
 - [ ] Apply them after every prayer
 
-#### Week 4: Mastery
-- [ ] Learn "Allahumma a‘inni ‘ala dhikrika..."
-- [ ] Review all remembrances
-- [ ] Be consistent with the correct order
+#### Week 4: complete mastery
+
+- [ ] Learn « Allāhumma a‘innī ‘alā dhikrika »
+- [ ] Review all the remembrances
+- [ ] Keep to the correct order
 - [ ] Make it a daily habit
 
 ---
 
-## 📝 Essential remembrances summary
+## 📝 Summary of the essential remembrances
 
-| Remembrance | Count | Merit | Source |
-|-------------|-------|-------|--------|
-| Astaghfirullah | ×3 | Expiation for shortcomings | Muslim: 591 |
-| Allahumma anta-s-salam | ×1 | Praise of Allah | Muslim: 591 |
-| La ilaha illa Allah wahdahu... | ×1 | Oneness and praise | Bukhari: 844 |
-| Subhana Allah | ×33 | Forgiveness of sins | Muslim: 597 |
-| Al-hamdu lillah | ×33 | Forgiveness of sins | Muslim: 597 |
-| Allahu Akbar | ×33 | Forgiveness of sins | Muslim: 597 |
-| La ilaha illa Allah (completing 100) | ×1 | Forgiveness of sins | Muslim: 597 |
-| Protective surahs | ×1 or ×3 | Protection from evil | Abu Dawud: 1523 |
-| Allahumma a‘inni ‘ala dhikrika... | ×1 | Help in worship | Abu Dawud: 1522 |
+| Remembrance | Number | Merit | Source |
+|-------------|--------|-------|--------|
+| Astaghfiru-llāh | ×3 | Making up for shortcomings | Muslim: 591 |
+| Allāhumma anta-s-salām | ×1 | Praise of Allah | Muslim: 591 |
+| Lā ilāha illā Allāhu waḥdahu… | ×1 | Oneness and praise | Bukhari: 844 |
+| Subḥāna-llāh | ×33 | Forgiveness of sins | Muslim: 597 |
+| Al-ḥamdu lillāh | ×33 | Forgiveness of sins | Muslim: 597 |
+| Allāhu akbar | ×33 | Forgiveness of sins | Muslim: 597 |
+| Lā ilāha illā Allāh (completing the hundred) | ×1 | Forgiveness of sins | Muslim: 597 |
+| Protecting surahs | ×1 | Protection from evil | Abu Dawud: 1523 |
+| Allāhumma a‘innī ‘alā dhikrika… | ×1 | Help in obedience | Abu Dawud: 1522 |
 
 ---
 
 ## 📚 Main references
 
 ### Books of invocations
-- **Fortress of the Muslim** — Sa‘id ibn Wahf al-Qahtani
-- **The Remembrances of Imam Nawawi**
-- **Al-Wabil as-Sayyib** — Ibn al-Qayyim
 
-### Hadith books
+- **Fortress of the Muslim (Ḥiṣn al-Muslim)** — Sa‘īd ibn Wahf al-Qaḥṭānī
+- **Al-Adhkār** — Imām an-Nawawī
+- **Al-Wābil aṣ-Ṣayyib** — Ibn al-Qayyim
+
+### Books of hadith
+
 - **Sahih Bukhari** — Book of Supplications
 - **Sahih Muslim** — Book of Mosques (chapter on dhikr after prayer)
 - **Sunan Abu Dawud** — Book of Prayer
-- **Sunan Nasa’i** — Book of Forgetfulness
+- **Sunan an-Nasā’ī** — Book of Forgetfulness (as-Sahw)
 
 ---
 
 **And Allah knows best**
 
-**Subhana Allah, al-hamdu lillah, Allahu Akbar, la ilaha illa Allah wahdahu la sharika lah, lahu-l-mulku wa lahu-l-hamdu, wa huwa ‘ala kulli shay’in qadir**
+**سُبْحَانَ اللَّهِ، وَالْحَمْدُ لِلَّهِ، وَاللَّهُ أَكْبَرُ، وَلَا إِلَٰهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ، وَهُوَ عَلَىٰ كُلِّ شَيْءٍ قَدِيرٌ**
+
+**"Glory be to Allah, praise be to Allah, Allah is the Greatest; there is no deity but Allah, alone, without partner; His is the dominion and His is the praise, and He is over all things competent."**
 
 ---
 
-*"When you have finished the prayer, remember Allah standing, sitting, or lying on your sides."* [An-Nisa: 103]
+**﴿ And when you have completed the prayer, remember Allah standing, sitting, or [lying] on your sides. ﴾** [An-Nisā’: 103]
 `;

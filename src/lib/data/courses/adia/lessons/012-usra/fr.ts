@@ -145,6 +145,15 @@ Allah dit :
 | **Guide pour les pieux** | Être un exemple dans la piété |
 | **Globalité**            | Invocation englobant toute la famille |
 
+#### ❓ Questions fréquentes
+
+<details>
+<summary><strong>Que signifie « joie des yeux » (qurrata a‘yun) ?</strong></summary>
+
+Ce qui réjouit l’âme et le cœur quand on les voit dans l’obéissance et la droiture, au point que l’œil n’aspire à personne d’autre.
+
+</details>
+
 ---
 
 ## 🤲 ⑤ Invocation pour les parents
