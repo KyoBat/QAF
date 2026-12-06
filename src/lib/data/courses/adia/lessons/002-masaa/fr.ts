@@ -100,6 +100,8 @@ D'après 'Ā'ishah — qu'Allah l'agrée :
 |-----------|--------|------------|
 | **Sahih Muslim** | 2723 | ✅ Authentique |
 
+Ibn Mas‘ūd rapporte que le soir, le Prophète ﷺ disait : « Amsaynā wa amsā al-mulku lillāh… », et que le matin il disait la même chose avec « Aṣbaḥnā wa aṣbaḥa al-mulku lillāh ».
+
 #### 💎 Différence entre Matin et Soir
 
 | Moment | Formule | Signification |
@@ -264,6 +266,8 @@ Le Prophète ﷺ a dit :
 
 > **« Celui qui dit cent fois par jour : "Subḥān Allāh wa biḥamdih", ses péchés seront effacés même s'ils étaient comme l'écume de la mer. »**
 
+[Rapporté par al-Bukhārī: 6405, Muslim: 2691]
+
 ---
 
 ## 🤲 ⑨ Invocation 9 : Allāhumma innī as'aluka al-'āfiyah (Ô Allah, je Te demande le bien-être)
@@ -285,9 +289,11 @@ Le Prophète ﷺ a dit :
 | **Sunan Abī Dāwūd** | 5074 | ✅ Authentique |
 | **Sunan Ibn Mājah** | 3871 | ✅ Authentique |
 
+Authentifié par al-Albānī dans *Ṣaḥīḥ Abī Dāwūd*.
+
 #### 💎 Invocation Globale
 
-Cette invocation magnifique englobe :
+Ibn ‘Umar rapporte que le Prophète ﷺ ne délaissait jamais ces paroles, le soir comme le matin. Cette invocation magnifique englobe :
 
 | Demande | Signification |
 |---------|---------------|
@@ -316,7 +322,9 @@ Cette invocation magnifique englobe :
 | Référence | Numéro | Authenticité |
 |-----------|--------|------------|
 | **Sunan Abī Dāwūd** | 5067 | ✅ Authentique |
-| **Sunan at-Tirmidhī** | 3392 | ✅ Authentique |
+| **Sunan at-Tirmidhī** | 3392 | ✅ Bon et authentique |
+
+Authentifié par al-Albānī dans *Ṣaḥīḥ Abī Dāwūd*.
 
 #### 💎 Le triple refuge
 
@@ -356,6 +364,14 @@ Abū Bakr demanda au Prophète ﷺ une formule à dire le matin et le soir ; il 
 **﴿ Ô vous qui avez cru ! Évoquez Allah d'une façon abondante, et glorifiez-Le à la pointe et au déclin du jour ﴾**
 [Al-Aḥzāb: 41-42]
 
+### De la Sunna Prophétique
+
+D'après Abū Hurayrah — qu'Allah l'agrée — le Prophète ﷺ a dit :
+
+> **« Celui qui dit cent fois dans une journée : "Lā ilāha illā Allāh waḥdahu lā sharīka lah, lahu al-mulku wa lahu al-ḥamdu wa huwa 'alā kulli shay'in qadīr", cela équivaut pour lui à l'affranchissement de dix esclaves ; cent bonnes actions lui sont inscrites, cent mauvaises actions lui sont effacées, et ce sera pour lui une protection contre Satan ce jour-là jusqu'au soir. »**
+
+[Rapporté par al-Bukhārī: 3293, Muslim: 2691]
+
 ---
 
 ## 🌍 Application Pratique Moderne
@@ -377,6 +393,15 @@ Abū Bakr demanda au Prophète ﷺ une formule à dire le matin et le soir ; il 
 | **Assistant vocal** | « Ok Google, rappelle-moi les invocations du soir » |
 | **Fond d'écran** | Mettre un rappel visuel |
 
+### 🏡 Les Invocations du Soir en Famille
+
+| Méthode | Bénéfice |
+|---------|----------|
+| **Se réunir après le 'Aṣr** | Renforcer les liens familiaux |
+| **Réciter avec les enfants** | Les leur enseigner |
+| **Lire à tour de rôle** | Chacun participe |
+| **Expliquer un sens chaque jour** | Une compréhension profonde |
+
 ---
 
 ## ⚠️ Précautions et Erreurs Courantes
@@ -390,6 +415,15 @@ Abū Bakr demanda au Prophète ﷺ une formule à dire le matin et le soir ; il 
 | ❌ Lire trop rapidement | ✅ Lire avec recueillement |
 | ❌ Les abandonner en voyage | ✅ Les invocations sont requises partout |
 | ❌ Se contenter d'écouter | ✅ Les réciter soi-même est meilleur |
+
+### 📊 Tableau Comparatif
+
+| Aspect | Sans les invocations | Avec les invocations |
+|--------|----------------------|----------------------|
+| **Le sommeil** | Un sommeil ordinaire | Un sommeil protégé de Satan |
+| **La nuit** | Une nuit ordinaire | Une nuit bénie |
+| **La protection** | Sans forteresse | Dans la forteresse d'Allah |
+| **La quiétude** | Inquiétude et trouble | Sérénité et quiétude |
 
 ---
 
@@ -413,6 +447,37 @@ Abū Bakr demanda au Prophète ﷺ une formule à dire le matin et le soir ; il 
 
 ---
 
+### « Si j'oublie les invocations du soir, puis-je les dire après minuit ? »
+
+**Réponse** : Oui, on les dit dès qu'on s'en souvient, sans en faire une habitude : **le mieux** est de les dire à leur moment. Pour la lecture de la nuit manquée (le ḥizb), le Prophète ﷺ a indiqué qu'on la rattrape :
+
+> **« Celui qui s'endort sans avoir lu son ḥizb, ou une partie, et le lit entre la prière du Fajr et celle du Ẓuhr, cela lui est inscrit comme s'il l'avait lu pendant la nuit. »**
+
+[Rapporté par Muslim: 747]
+
+---
+
+### « Les invocations du soir se disent-elles à voix haute ou à voix basse ? »
+
+**Réponse** : À voix basse, comme Allah l'enseigne pour l'évocation du matin et du soir :
+
+**﴿ Et invoque ton Seigneur en toi-même, en humilité et crainte, à mi-voix, le matin et le soir, et ne sois pas du nombre des insouciants. ﴾**
+[Al-A'rāf: 205]
+
+On peut les dire à voix haute pour les enseigner, par exemple à ses enfants.
+
+---
+
+### « Faut-il souffler dans ses paumes en récitant les trois sourates ? »
+
+**Réponse** : Le souffle dans les paumes et le passage des mains sur le corps sont établis **au moment du coucher** (al-Bukhārī 5017 ; voir la leçon 3). Pour les invocations du soir, le hadith demande de réciter les trois sourates **trois fois**, sans mentionner de souffle :
+
+> **« Dis "Qul huwa Allāhu aḥad" et les deux sourates protectrices, le soir et le matin, trois fois : elles te suffiront contre toute chose. »**
+
+[Rapporté par Abū Dāwūd: 5082, at-Tirmidhī: 3575]
+
+---
+
 ## 🎯 Application Hebdomadaire
 
 ### 📌 Défi de Cette Semaine
@@ -431,19 +496,26 @@ Abū Bakr demanda au Prophète ﷺ une formule à dire le matin et le soir ; il 
 | Vendredi | ☐ | __:__ | |
 | Samedi | ☐ | __:__ | |
 
+### 📝 Invocation de Clôture
+
+**اللَّهُمَّ أَعِنَّا عَلَىٰ ذِكْرِكَ وَشُكْرِكَ وَحُسْنِ عِبَادَتِكَ**
+
+**« Ô Allah, aide-nous à T'évoquer, Te remercier et T'adorer de la meilleure façon »**
+
 ---
 
-## 📝 Récapitulatif
+## 📝 Récapitulatif des Invocations du Soir
 
 | # | Invocation | Nombre | Mérite |
 |---|------------|--------|--------|
-| 1️⃣ | **Āyat al-Kursī** | 1 | Protection toute la nuit |
+| 1️⃣ | **Āyat al-Kursī** | 1 | Protection contre le démon toute la nuit |
 | 2️⃣ | **Al-Mu'awwidhāt + Al-Ikhlāṣ** | 3 | Suffisent contre toute chose |
 | 3️⃣ | **Amsaynā wa amsā al-mulku lillāh** | 1 | Bien de la nuit et protection |
 | 4️⃣ | **A'ūdhu bi-kalimāti Allāh at-tāmmāt** | 1 | Protection contre le mal des créatures pour la nuit |
-| 5-6 | *Comme le matin* | Variable | Voir leçon 1 |
+| 5️⃣ | **Bismillāhi alladhī lā yaḍurru** | 3 | Protection contre tout mal |
+| 6️⃣ | **Sayyid al-Istighfār** | 1 | Le Paradis pour qui meurt avec certitude |
 | 7️⃣ | **Les deux derniers versets d'al-Baqara** | 1 | Ils lui suffisent pour la nuit |
-| 8️⃣ | *Comme le matin* | 100 | Voir leçon 1 |
+| 8️⃣ | **Subḥān Allāh wa biḥamdih** | 100 | Effacement des péchés |
 | 9️⃣ | **Allāhumma innī as'aluka al-'āfiyah** | 1 | Bien-être global |
 | 🔟 | **Allāhumma ‘ālim al-ghayb** | 1 | Protection contre le mal de l’âme et du diable |
 
@@ -453,19 +525,37 @@ Abū Bakr demanda au Prophète ﷺ une formule à dire le matin et le soir ; il 
 
 ## 📚 Sources et Références
 
+### Ouvrages de Référence
+
 1. **Ḥiṣn al-Muslim** — Sa'īd ibn 'Alī al-Qaḥṭānī
 2. **Ṣaḥīḥ al-Kalim aṭ-Ṭayyib** — Al-Albānī
 3. **Al-Adhkār** — L'Imām an-Nawawī
-4. **Ṣaḥīḥ al-Bukhārī** — Livre des invocations
-5. **Ṣaḥīḥ Muslim** — Livre de l'évocation et de l'invocation
+4. **Al-Wābil aṣ-Ṣayyib min al-Kalim aṭ-Ṭayyib** — Ibn al-Qayyim
+5. **Ṣaḥīḥ al-Bukhārī** — Livre des invocations
+6. **Ṣaḥīḥ Muslim** — Livre de l'évocation et de l'invocation
+7. **Fatḥ al-Bārī** — Ibn Ḥajar al-'Asqalānī
+
+### Savants Contemporains
+
+- **Sheikh Muḥammad Nāṣir ad-Dīn al-Albānī** رحمه الله — Authentification des hadiths
+- **Sheikh 'Abd al-'Azīz ibn Bāz** رحمه الله — Fatwas sur les invocations
+- **Sheikh Muḥammad ibn Ṣāliḥ al-'Uthaymīn** رحمه الله — Explication des invocations
 
 ---
 
-**واللهُ أعلم**
+**واللهُ أعلم** — **Et Allah sait mieux**
 
-**اللَّهُمَّ أَعِنَّا عَلَىٰ ذِكْرِكَ وَشُكْرِكَ وَحُسْنِ عِبَادَتِكَ**
+**﴿ وَقُل رَّبِّ زِدْنِي عِلْمًا ﴾** [Ṭā-Hā : 114]
 
-**« Ô Allah, aide-nous à T'évoquer, Te remercier et T'adorer de la meilleure façon »**
+**« Et dis : "Seigneur, augmente-moi en science !" »**
+
+**رَبَّنَا تَقَبَّلْ مِنَّا إِنَّكَ أَنْتَ السَّمِيعُ الْعَلِيمُ**
+
+**« Notre Seigneur, accepte de nous, car c'est Toi l'Audient, l'Omniscient »**
+
+**وَصَلَّى اللهُ عَلَىٰ نَبِيِّنَا مُحَمَّدٍ وَعَلَىٰ آلِهِ وَصَحْبِهِ وَسَلَّمَ**
+
+**« Que la prière et le salut d'Allah soient sur notre Prophète Muhammad, sur sa famille et ses compagnons »**
 
 ---
 

@@ -105,6 +105,8 @@ Cette invocation permet de **rattraper** la Basmala oubliée, comme si on avait 
 |-----------|--------|------------|
 | **Sahih al-Bukhārī** | 5459 | ✅ Authentique |
 
+#### 💎 La Louange du Prophète ﷺ après le Repas
+
 D'après Abū Umāmah — qu'Allah l'agrée :
 
 > Le Prophète ﷺ, lorsqu'il terminait son repas, disait : **« Al-ḥamdu lillāhi alladhī kafānā wa arwānā, ghayra makfiyyin wa lā makfūr »**
@@ -139,11 +141,21 @@ D'après Anas ibn Mālik — qu'Allah l'agrée — le Messager d'Allah ﷺ a dit
 |-----------|--------|------------|
 | **Sahih al-Bukhārī** | 5458 | ✅ Authentique |
 
+#### 💎 Une Louange Bénie
+
 D'après Abū Umāmah — qu'Allah l'agrée :
 
 > Le Prophète ﷺ, lorsqu'on enlevait sa table, disait : **« Al-ḥamdu lillāhi kathīran ṭayyiban mubārakan fīhi, ghayra makfiyyin wa lā muwadda'in wa lā mustaghnan 'anhu, rabbanā »**
 
 [Rapporté par al-Bukhārī: 5458]
+
+#### 📖 Sens de l'Invocation
+
+| Expression | Sens |
+|------------|------|
+| **غَيْرَ مَكْفِيٍّ** | Nous ne nous contentons pas de Te louer en délaissant Ton obéissance |
+| **وَلَا مُوَدَّعٍ** | Nous ne faisons pas nos adieux à Ta louange pour la délaisser |
+| **وَلَا مُسْتَغْنًى عَنْهُ** | Nous ne pouvons jamais nous passer de Ta grâce |
 
 ---
 
@@ -165,9 +177,11 @@ D'après Abū Umāmah — qu'Allah l'agrée :
 |-----------|--------|------------|
 | **Sahih Muslim** | 2042 | ✅ Authentique |
 
+#### 💎 Invocation pour l'Hôte
+
 D'après 'Abdullāh ibn Busr — qu'Allah l'agrée :
 
-> Le Prophète ﷺ descendit chez mon père. Nous lui présentâmes de la nourriture et un mélange (de dattes, de beurre et de fromage). Il en mangea. Puis on lui apporta des dattes. Il les mangeait en mettant le noyau entre ses deux doigts, et il réunissait l'index et le majeur. Puis on lui apporta une boisson, il but puis la passa à celui qui était à sa droite. Lorsqu'il se leva pour partir, mon père prit la bride de sa monture et dit : « Invoque Allah en notre faveur. » Il dit : **« Allāhumma bārik lahum fīmā razaqtahum, waghfir lahum, warḥamhum »**
+> Le Prophète ﷺ descendit chez mon père. Nous lui présentâmes de la nourriture et un mélange (de dattes, de beurre et de fromage). Il en mangea. Puis on lui apporta des dattes. Il les mangeait en mettant le noyau entre ses deux doigts. Puis on lui apporta une boisson, il but puis la passa à celui qui était à sa droite. Mon père, tenant la bride de sa monture, dit : « Invoque Allah en notre faveur. » Il dit : **« Allāhumma bārik lahum fīmā razaqtahum, waghfir lahum, warḥamhum »**
 
 [Rapporté par Muslim: 2042]
 
@@ -191,6 +205,8 @@ D'après 'Abdullāh ibn Busr — qu'Allah l'agrée :
 |-----------|--------|------------|
 | **Sahih Muslim** | 2055 | ✅ Authentique |
 
+#### 💎 L'Invocation du Prophète ﷺ pour son Bienfaiteur
+
 D'après al-Miqdād ibn al-Aswad — qu'Allah l'agrée (récit résumé) : une nuit, il avait bu la part de lait réservée au Prophète ﷺ et craignait que celui-ci n'invoque contre lui. Le Prophète ﷺ trouva son récipient vide, leva la tête vers le ciel et dit :
 
 > **« Allāhumma aṭ'im man aṭ'amanī, wa asqi man asqānī »**
@@ -199,44 +215,100 @@ D'après al-Miqdād ibn al-Aswad — qu'Allah l'agrée (récit résumé) : une n
 
 ---
 
-## 🎓 Importance des Invocations des Repas
+## 🎓 Les Bonnes Manières du Repas dans la Sunna
 
-### 📌 Bienfaits des Invocations des Repas
+### 📌 Avant de Manger
 
-| Bienfait | Preuve |
-|----------|--------|
-| 🛡️ **Protection contre le diable** | « Le diable s'autorise la nourriture sur laquelle le nom d'Allah n'est pas mentionné » [Muslim: 2017] |
-| 🙏 **Transformation en adoration** | Manger devient une adoration avec l'intention |
-| 💖 **Gratitude** | « Si vous êtes reconnaissants, très certainement J'augmenterai [Mes bienfaits] pour vous » [Ibrāhīm: 7] |
-| 🤍 **Agrément d'Allah** | « Allah agrée le serviteur qui mange un repas et L'en loue » [Muslim: 2734] |
+| Bonne manière | Preuve |
+|---------------|--------|
+| **Dire Bismillāh** | « Mentionne le Nom d'Allah » |
+| **Manger de la main droite** | « Et mange de ta main droite » |
+| **Manger de ce qui est devant soi** | « Et mange de ce qui est près de toi » |
+| **Ne pas critiquer la nourriture** | « Le Prophète ﷺ n'a jamais critiqué une nourriture » |
+
+### 📌 Pendant le Repas
+
+| Bonne manière | Explication |
+|---------------|-------------|
+| 🍽️ **Manger de la main droite** | Sunna fortement recommandée |
+| 👄 **Prendre de petites bouchées** | Bien mâcher |
+| 🤐 **Ne pas parler la bouche pleine** | Une question de politesse |
+| 👥 **Manger avec les autres** | « La nourriture d'un seul suffit à deux » (Muslim 2059) |
+| 🧹 **Se lécher les doigts** | « Car il ne sait pas dans lequel se trouve la bénédiction » |
+
+D'après Abū Hurayrah — qu'Allah l'agrée — le Prophète ﷺ a dit :
+
+> **« Lorsque l'un de vous mange, qu'il se lèche les doigts, car il ne sait pas dans lequel se trouve la bénédiction. »**
+
+[Rapporté par Muslim: 2035]
+
+### 📌 Après le Repas
+
+| Bonne manière | Bénéfice |
+|---------------|----------|
+| **Louer Allah** | Remercier pour le bienfait |
+| **Nettoyer le plat** | La bénédiction |
+| **Se laver les mains** | La propreté |
+| **Se rincer la bouche** | Enlever les restes de nourriture |
 
 ---
 
-## 🌍 Application Pratique Moderne
+## 📚 Preuves du Coran et de la Sunna
 
-### 🍽️ Étiquette Islamique du Repas
+### Du Saint Coran
 
-| Règle | Détail |
-|-------|--------|
-| 1️⃣ **Bismillāh** | Avant de commencer |
-| 2️⃣ **Main droite** | Manger de la main droite |
-| 3️⃣ **Ce qui est proche** | Manger devant soi |
-| 4️⃣ **Pas de critique** | Ne jamais critiquer la nourriture |
-| 5️⃣ **Al-ḥamd** | Après avoir terminé |
-| 6️⃣ **Lécher les doigts** | Avant de les essuyer |
-| 7️⃣ **Invocation pour l'hôte** | Remercier celui qui offre |
+**﴿ فَكُلُوا مِمَّا رَزَقَكُمُ اللَّهُ حَلَالًا طَيِّبًا وَاشْكُرُوا نِعْمَتَ اللَّهِ إِن كُنتُمْ إِيَّاهُ تَعْبُدُونَ ﴾**
+
+**« Mangez donc de ce qu'Allah vous a attribué de licite et de bon. Et soyez reconnaissants pour les bienfaits d'Allah, si c'est Lui que vous adorez. »**
+
+[An-Naḥl: 114]
+
+**﴿ يَا أَيُّهَا الَّذِينَ آمَنُوا كُلُوا مِن طَيِّبَاتِ مَا رَزَقْنَاكُمْ وَاشْكُرُوا لِلَّهِ إِن كُنتُمْ إِيَّاهُ تَعْبُدُونَ ﴾**
+
+**« Ô les croyants ! Mangez des (nourritures) licites que Nous vous avons attribuées. Et remerciez Allah, si c'est Lui que vous adorez. »**
+
+[Al-Baqarah: 172]
+
+### De la Sunna Prophétique
+
+D'après Anas ibn Mālik — qu'Allah l'agrée — le Messager d'Allah ﷺ a dit :
+
+> **« Allah agrée le serviteur qui mange un repas et L'en loue, ou qui boit une boisson et L'en loue. »**
+
+[Rapporté par Muslim: 2734]
 
 ---
 
-### 📱 Rappels Pratiques
+## 🌍 Application Pratique
 
-| Situation | Solution |
-|-----------|----------|
-| 🍴 **Au restaurant** | Dire Bismillāh discrètement |
-| 👨‍👩‍👧‍👦 **En famille** | Dire Bismillāh à voix haute |
-| 🎉 **En groupe** | L'hôte dit Bismillāh pour tous |
-| 🏃 **Repas rapide** | Ne jamais oublier la Basmala |
-| 🥤 **Boire de l'eau** | Dire Bismillāh et Al-ḥamd |
+### 📋 Liste de Contrôle pour Chaque Repas
+
+| ✅ | Action |
+|----|--------|
+| ☐ | **Je me suis lavé les mains** |
+| ☐ | **J'ai dit Bismillāh** |
+| ☐ | **J'ai mangé de la main droite** |
+| ☐ | **J'ai mangé de ce qui était devant moi** |
+| ☐ | **Je me suis léché les doigts** |
+| ☐ | **J'ai loué Allah** |
+
+### 🏡 Enseigner aux Enfants
+
+| Âge | Ce qu'on enseigne |
+|-----|-------------------|
+| **2-3 ans** | Dire « Bismillāh » |
+| **4-5 ans** | Manger de la main droite |
+| **6-7 ans** | Toutes les bonnes manières du repas |
+| **8 ans et plus** | Les invocations complètes |
+
+### 💡 Conseils Pratiques
+
+| Situation | Conseil |
+|-----------|---------|
+| **Basmala oubliée** | Dire aussitôt : « Bismillāhi awwalahu wa ākhirahu » |
+| **Au restaurant** | Dire la Basmala discrètement ou à voix basse |
+| **Repas avec un non-musulman** | Dire la Basmala, même à voix basse |
+| **Nourriture douteuse** | Être prudent : « Laisse ce qui te fait douter pour ce qui ne te fait pas douter » (at-Tirmidhī 2518) |
 
 ---
 
@@ -246,23 +318,19 @@ D'après al-Miqdād ibn al-Aswad — qu'Allah l'agrée (récit résumé) : une n
 
 | Erreur | Correction |
 |--------|------------|
-| ❌ Manger sans Bismillāh | ✅ Toujours commencer par Bismillāh |
-| ❌ Oublier Al-ḥamd | ✅ Remercier Allah après le repas |
-| ❌ Manger de la main gauche | ✅ Utiliser la main droite |
-| ❌ Critiquer la nourriture | ✅ Si on n'aime pas, on s'abstient sans critiquer |
-| ❌ Manger debout | ✅ S'asseoir pour manger (sauf nécessité) |
-| ❌ Trop manger | ✅ Remplir 1/3 pour la nourriture, 1/3 pour la boisson, 1/3 pour respirer |
+| ❌ Manger sans Bismillāh | ✅ « Bismillāh » |
+| ❌ Manger de la main gauche | ✅ Manger de la main droite |
+| ❌ Ne pas louer Allah après le repas | ✅ « Al-ḥamdu lillāh » |
+| ❌ Jeter la nourriture | ✅ Respecter le bienfait |
+| ❌ L'excès de nourriture | ✅ La modération |
 
----
+### 📖 Allah le Très-Haut dit
 
-## 📚 Preuves du Coran et de la Sunna
+**﴿ وَكُلُوا وَاشْرَبُوا وَلَا تُسْرِفُوا ۚ إِنَّهُ لَا يُحِبُّ الْمُسْرِفِينَ ﴾**
 
-### Du Saint Coran
+**« Et mangez et buvez ; et ne commettez pas d'excès, car Il n'aime pas ceux qui commettent des excès. »**
 
-**﴿ فَكُلُوا مِمَّا رَزَقَكُمُ اللَّهُ حَلَالًا طَيِّبًا ۚ وَاشْكُرُوا نِعْمَتَ اللَّهِ إِن كُنتُمْ إِيَّاهُ تَعْبُدُونَ ﴾**
-
-**« Mangez donc de ce qu'Allah vous a attribué de licite et de bon, et soyez reconnaissants pour les bienfaits d'Allah, si c'est Lui que vous adorez. »**
-[An-Naḥl: 114]
+[Al-A'rāf: 31]
 
 ---
 
@@ -270,19 +338,31 @@ D'après al-Miqdād ibn al-Aswad — qu'Allah l'agrée (récit résumé) : une n
 
 ### « Dois-je dire Bismillāh pour chaque bouchée ? »
 
-**Réponse** : Non, une seule fois au début du repas suffit. Si on oublie et qu'on s'en souvient en cours de repas, on dit : « Bismillāhi awwalahu wa ākhirahu ».
+**Réponse** : Non, **une seule fois au début du repas suffit**. Si on l'oublie, on dit : « Bismillāhi awwalahu wa ākhirahu ».
 
 ---
 
-### « Puis-je dire Bismillāh mentalement ? »
+### « Si je mange avec un non-musulman, dois-je dire la Basmala ? »
 
-**Réponse** : Il est préférable de la dire à voix audible (pour soi-même au minimum). Si on est dans une situation où on ne peut pas parler, la dire mentalement est accepté.
+**Réponse** : ✅ Oui, dis la Basmala, même à voix basse.
 
 ---
 
-### « Que dire si je bois de l'eau ? »
+### « Peut-on manger de la main gauche pour une excuse ? »
 
-**Réponse** : Dire « Bismillāh » avant et « Al-ḥamdu lillāh » après : Allah agrée le serviteur qui boit une boisson et L'en loue [Muslim: 2734].
+**Réponse** : Oui, **pour une excuse** (blessure, maladie) ; sinon, on mange de la main droite.
+
+---
+
+### « Que dire si on me sert une nourriture que je n'aime pas ? »
+
+**Réponse** :
+
+- **Le mieux** : ne pas critiquer la nourriture : « Le Prophète ﷺ n'a jamais critiqué une nourriture »
+- **Si elle te plaît** : tu la manges
+- **Si elle ne te plaît pas** : tu la laisses sans commentaire
+
+[Rapporté par al-Bukhārī: 5409, Muslim: 2064]
 
 ---
 
@@ -290,34 +370,32 @@ D'après al-Miqdād ibn al-Aswad — qu'Allah l'agrée (récit résumé) : une n
 
 ### 📌 Défi de Cette Semaine
 
-**Objectif** : Ne jamais manger ni boire sans Bismillāh pendant **7 jours** consécutifs.
+**Objectif** : Préserver les invocations des repas pendant **21 repas** (3 par jour × 7 jours).
 
 ### 📋 Tableau de Suivi
 
-| Jour | ✅ Bismillāh | ✅ Al-ḥamd | Note |
-|------|--------------|------------|------|
-| Dimanche | ☐ | ☐ | |
-| Lundi | ☐ | ☐ | |
-| Mardi | ☐ | ☐ | |
-| Mercredi | ☐ | ☐ | |
-| Jeudi | ☐ | ☐ | |
-| Vendredi | ☐ | ☐ | |
-| Samedi | ☐ | ☐ | |
+| Jour | Petit-déjeuner | Déjeuner | Dîner |
+|------|----------------|----------|-------|
+| Dimanche | ☐ | ☐ | ☐ |
+| Lundi | ☐ | ☐ | ☐ |
+| Mardi | ☐ | ☐ | ☐ |
+| Mercredi | ☐ | ☐ | ☐ |
+| Jeudi | ☐ | ☐ | ☐ |
+| Vendredi | ☐ | ☐ | ☐ |
+| Samedi | ☐ | ☐ | ☐ |
 
 ---
 
-## 📝 Récapitulatif
+## 📝 Récapitulatif des Invocations des Repas
 
-| # | Invocation | Moment | Mérite |
-|---|------------|--------|--------|
-| 1️⃣ | **Bismillāh** | Avant le repas | Protection du démon |
-| 2️⃣ | **Bismillāhi awwalahu wa ākhirahu** | Si oubli | Rattrapage |
-| 3️⃣ | **Al-ḥamdu lillāhi alladhī kafānā wa arwānā** | Après le repas | Gratitude |
-| 4️⃣ | **Al-ḥamdu lillāhi kathīran** | Après le repas | Louange abondante |
-| 5️⃣ | **Allāhumma bārik lahum...** | Pour l'hôte | Invocation pour celui qui offre |
-| 6️⃣ | **Allāhumma aṭ'im man aṭ'amanī** | Pour qui nous nourrit ou abreuve | Invocation prophétique pour le bienfaiteur |
-
-**⏱️ Durée totale** : Moins d'une minute par repas
+| # | Invocation | Moment |
+|---|------------|--------|
+| 1️⃣ | **Bismillāh** | Avant le repas |
+| 2️⃣ | **Bismillāhi awwalahu wa ākhirahu** | En cas d'oubli |
+| 3️⃣ | **Al-ḥamdu lillāhi alladhī kafānā wa arwānā** | Après le repas |
+| 4️⃣ | **Al-ḥamdu lillāhi kathīran** | Quand on enlève la table |
+| 5️⃣ | **Allāhumma bārik lahum** | Pour l'hôte |
+| 6️⃣ | **Allāhumma aṭ'im man aṭ'amanī** | Pour qui nous nourrit ou nous abreuve |
 
 ---
 
@@ -327,16 +405,14 @@ D'après al-Miqdād ibn al-Aswad — qu'Allah l'agrée (récit résumé) : une n
 2. **Ṣaḥīḥ Muslim** — Livre des boissons
 3. **Sunan Abī Dāwūd** — Livre de la nourriture
 4. **Ḥiṣn al-Muslim** — Sa'īd al-Qaḥṭānī
-5. **Al-Adhkār** — An-Nawawī
-6. **Sharḥ Riyāḍ aṣ-Ṣāliḥīn** — Ibn 'Uthaymīn
 
 ---
 
 **واللهُ أعلم**
 
-**اللَّهُمَّ بَارِكْ لَنَا فِيمَا رَزَقْتَنَا وَقِنَا عَذَابَ النَّارِ**
+**﴿ لَئِن شَكَرْتُمْ لَأَزِيدَنَّكُمْ ﴾** [Ibrāhīm: 7]
 
-**« Ô Allah, bénis-nous dans ce que Tu nous as accordé comme subsistance et préserve-nous du châtiment du Feu »**
+**« Si vous êtes reconnaissants, très certainement J'augmenterai [Mes bienfaits] pour vous. »**
 
 ---
 

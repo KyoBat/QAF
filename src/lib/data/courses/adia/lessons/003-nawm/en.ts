@@ -36,13 +36,9 @@ From Ḥudhayfah — may Allah be pleased with him — who said:
 
 #### 🌟 Meanings of the Invocation
 
-| Expression | Meaning |
-|------------|---------|
-| **Bismika** | I begin my sleep by invoking Your name |
-| **Amūtu** | Sleep is similar to death |
-| **Wa aḥyā** | Awakening resembles resurrection |
-
----
+- **Bismika**: I begin my sleep by invoking Your name
+- **Amūtu**: Sleep is similar to death
+- **Wa aḥyā**: Awakening resembles resurrection
 
 ---
 
@@ -89,13 +85,21 @@ The Prophet ﷺ said: **« He spoke the truth to you, though he is a liar. »**
 
 > **🔵 ﴿ قُلْ هُوَ اللَّهُ أَحَدٌ • اللَّهُ الصَّمَدُ • لَمْ يَلِدْ وَلَمْ يُولَدْ • وَلَمْ يَكُن لَّهُ كُفُوًا أَحَدٌ ﴾ 🔵**
 >
+> **📖 Reference:** [Al-Ikhlāṣ: 1-4]
+
+---
+
 > **🔵 ﴿ قُلْ أَعُوذُ بِرَبِّ الْفَلَقِ • مِن شَرِّ مَا خَلَقَ • وَمِن شَرِّ غَاسِقٍ إِذَا وَقَبَ • وَمِن شَرِّ النَّفَّاثَاتِ فِي الْعُقَدِ • وَمِن شَرِّ حَاسِدٍ إِذَا حَسَدَ ﴾ 🔵**
 >
+> **📖 Reference:** [Al-Falaq: 1-5]
+
+---
+
 > **🔵 ﴿ قُلْ أَعُوذُ بِرَبِّ النَّاسِ • مَلِكِ النَّاسِ • إِلَٰهِ النَّاسِ • مِن شَرِّ الْوَسْوَاسِ الْخَنَّاسِ • الَّذِي يُوَسْوِسُ فِي صُدُورِ النَّاسِ • مِنَ الْجِنَّةِ وَالنَّاسِ ﴾ 🔵**
 >
-> **📖 Reference:** [Surahs 112-114]
+> **📖 Reference:** [An-Nās: 1-6]
 >
-> **🔢 Repetitions:** 🔵 **Three times (×3)**
+> **🔢 Repetitions:** 🔵 **Three times (×3)** - All three surahs together
 
 #### 📚 Source
 
@@ -118,8 +122,6 @@ From 'Ā'ishah — may Allah be pleased with her:
 3. Recite the three surahs
 4. Wipe the hands over the body, starting from the head
 5. Repeat this entire process three times
-
----
 
 ---
 
@@ -179,8 +181,6 @@ From 'Alī — may Allah be pleased with him:
 
 ---
 
----
-
 ## 🤲 ⑥ Invocation 6: Allāhumma aslamtu nafsī ilayka
 
 > **🟢 اللَّهُمَّ أَسْلَمْتُ نَفْسِي إِلَيْكَ، وَفَوَّضْتُ أَمْرِي إِلَيْكَ، وَوَجَّهْتُ وَجْهِي إِلَيْكَ، وَأَلْجَأْتُ ظَهْرِي إِلَيْكَ، رَغْبَةً وَرَهْبَةً إِلَيْكَ، لَا مَلْجَأَ وَلَا مَنْجَا مِنْكَ إِلَّا إِلَيْكَ، آمَنْتُ بِكِتَابِكَ الَّذِي أَنْزَلْتَ، وَبِنَبِيِّكَ الَّذِي أَرْسَلْتَ 🟢**
@@ -205,8 +205,6 @@ The Prophet ﷺ said to Al-Barā' ibn 'Āzib — may Allah be pleased with him:
 Then the Prophet ﷺ said: **« If you should die that night, you will die upon the Fiṭrah (primordial Islamic nature). Make these the last words you speak [before sleeping]. »**
 
 [Reported by al-Bukhārī: 6313, Muslim: 2710]
-
----
 
 ---
 
@@ -289,7 +287,6 @@ The Prophet ﷺ said:
 | 💤 **Peaceful sleep** | Psychological tranquility and serenity |
 | ✨ **Dying upon Fiṭrah** | « If you should die that night, you will die upon the Fiṭrah » |
 | 🌟 **Reward of dhikr** | Remembering Allah in one's last conscious words |
-| 🤲 **Answered supplications** | A time of acceptance before sleep |
 
 ---
 

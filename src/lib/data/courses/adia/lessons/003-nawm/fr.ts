@@ -173,7 +173,7 @@ D'après Ḥafṣah — qu'Allah l'agrée :
 
 D'après 'Alī — qu'Allah l'agrée :
 
-> Fāṭimah — qu'Allah l'agrée — se plaignit de ce que sa main subissait à cause de la meule. Le Prophète ﷺ vint et s'assit entre eux, puis dit : **« Ne vous indiquerai-je pas quelque chose de meilleur que ce que vous m'avez demandé ? Lorsque vous allez vous coucher, glorifiez Allah 33 fois, louez-Le 33 fois et proclamez Sa grandeur 34 fois. Cela vaut mieux pour vous qu'un serviteur. »**
+> Fāṭimah — qu'Allah l'agrée — se plaignit de ce que sa main subissait à cause de la meule. Des captifs avaient été amenés au Prophète ﷺ ; elle alla le voir mais ne le trouva pas, et en parla à 'Ā'ishah. Quand le Prophète ﷺ arriva, 'Ā'ishah l'en informa. Il vint chez nous alors que nous étions déjà couchés ; nous voulûmes nous lever, mais il dit : **« Restez à votre place. »** Il vint s'asseoir entre nous, au point que je sentis la fraîcheur de ses pieds sur ma poitrine, et dit : **« Ne vous indiquerai-je pas quelque chose de meilleur que ce que vous m'avez demandé ? Lorsque vous allez vous coucher, glorifiez Allah 33 fois, louez-Le 33 fois et proclamez Sa grandeur 34 fois. Cela vaut mieux pour vous qu'un serviteur. »**
 
 [Rapporté par al-Bukhārī: 5361, Muslim: 2727]
 
@@ -283,7 +283,32 @@ Le Prophète ﷺ a dit :
 | 💤 **Sommeil paisible** | Tranquillité psychologique et sérénité |
 | ✨ **Sur la Fiṭrah** | « Si tu meurs cette nuit-là, tu meurs dans la Fiṭrah » |
 | 🌟 **Récompense du dhikr** | Évocation d'Allah dans tes dernières paroles |
-| 🤲 **Exaucement** | Moment d'exaucement avant le sommeil |
+
+---
+
+## 📚 Preuves du Coran et de la Sunna
+
+### Du Saint Coran
+
+**﴿ اللَّهُ يَتَوَفَّى الْأَنفُسَ حِينَ مَوْتِهَا وَالَّتِي لَمْ تَمُتْ فِي مَنَامِهَا ۖ فَيُمْسِكُ الَّتِي قَضَىٰ عَلَيْهَا الْمَوْتَ وَيُرْسِلُ الْأُخْرَىٰ إِلَىٰ أَجَلٍ مُّسَمًّى ۚ إِنَّ فِي ذَٰلِكَ لَآيَاتٍ لِّقَوْمٍ يَتَفَكَّرُونَ ﴾**
+
+**« Allah reçoit les âmes au moment de leur mort ainsi que celles qui ne meurent pas au cours de leur sommeil. Il retient celles à qui Il a décrété la mort, tandis qu'Il renvoie les autres jusqu'à un terme fixé. Il y a certainement là des preuves pour des gens qui réfléchissent. »**
+
+[Az-Zumar: 42]
+
+**﴿ وَهُوَ الَّذي يَتَوَفَّاكُم بِاللَّيْلِ وَيَعْلَمُ مَا جَرَحْتُم بِالنَّهَارِ ﴾**
+
+**« Et, la nuit, c'est Lui qui prend vos âmes, et Il sait ce que vous avez acquis pendant le jour. »**
+
+[Al-An'ām: 60]
+
+### De la Sunna Prophétique
+
+D'après Abū Hurayrah — qu'Allah l'agrée — le Prophète ﷺ a dit :
+
+> **« Lorsque l'un de vous se rend à son lit, qu'il l'époussette avec le bord intérieur de son pagne, car il ne sait pas ce qui s'y est déposé après lui. Puis qu'il dise : “En Ton nom, mon Seigneur, je pose mon flanc, et par Toi je le relève. Si Tu retiens mon âme, fais-lui miséricorde ; et si Tu la renvoies, protège-la comme Tu protèges Tes serviteurs vertueux.” »**
+
+[Rapporté par al-Bukhārī: 6320 ; formulation voisine chez Muslim: 2714]
 
 ---
 

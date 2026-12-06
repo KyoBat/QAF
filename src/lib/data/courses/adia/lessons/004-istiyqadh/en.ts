@@ -19,25 +19,81 @@ export const content = `# 📿 أَدْعِيَةُ الِاسْتِيقَاظِ
 >
 > **🔢 Repetitions:** 🟢 **Once (×1)**
 
+#### English Translation
+
+**« Praise be to Allah who gave us life after He had caused us to die, and to Him is the resurrection. »**
+
+#### 📚 Source
+
+| Reference | Number | Authenticity |
+|-----------|--------|--------------|
+| **Sahih al-Bukhārī** | 6312, 6314 | ✅ Authentic |
+| **Sahih Muslim** | 2711 | ✅ Authentic |
+
+#### 💎 Meaning of the Invocation
+
+| Expression | Meaning |
+|------------|---------|
+| **Aḥyānā** | He returned our souls to us after sleep |
+| **Amātanā** | Sleep is a lesser death |
+| **An-Nushūr** | The resurrection and the return to Allah |
+
+From Ḥudhayfah — may Allah be pleased with him:
+
+> When the Prophet ﷺ went to bed, he would say: **« Bismika Allāhumma amūtu wa aḥyā »**, and when he got up, he would say: **« Al-ḥamdu lillāhi alladhī aḥyānā ba'da mā amātanā wa ilayhi an-nushūr »**
+
+[Reported by al-Bukhārī: 6312]
+
 ---
 
 ## 🤲 ② Invocation 2: Wiping the Traces of Sleep
 
-> **🔵 The Prophet ﷺ spent the night at my aunt Maymūnah's house. The Prophet ﷺ got up, wiped the traces of sleep from his face with his hand, then recited the ten final verses of Sūrat Āl 'Imrān. 🔵**
+> **🟢 Wiping the traces of sleep from the face with the hand 🟢**
 >
-> **📖 Reference:** [Ṣaḥīḥ al-Bukhārī: 183]
->
-> **🔢 Repetitions:** 🔵 **Once (×1)**
+> **🔢 Repetitions:** 🟢 **Once (×1)**
+
+#### 📚 Source
+
+| Reference | Number | Authenticity |
+|-----------|--------|--------------|
+| **Sahih al-Bukhārī** | 183 | ✅ Authentic |
+| **Sahih Muslim** | 763 | ✅ Authentic |
+
+From Ibn 'Abbās — may Allah be pleased with them both:
+
+> The Prophet ﷺ spent the night at my aunt Maymūnah's house. The Prophet ﷺ got up, **wiped the traces of sleep from his face with his hand**, then recited the ten final verses of Sūrat Āl 'Imrān.
+
+[Reported by al-Bukhārī: 183, Muslim: 763]
 
 ---
 
 ## 🤲 ③ Invocation 3: Looking at the Sky and Reciting the End of Āl 'Imrān
 
-> **🟣 The Prophet ﷺ recited the ten final verses of Sūrat Āl 'Imrān while looking at the sky. 🟣**
+> **🟢 ﴿ إِنَّ فِي خَلْقِ السَّمَاوَاتِ وَالْأَرْضِ وَاخْتِلَافِ اللَّيْلِ وَالنَّهَارِ لَآيَاتٍ لِّأُولِي الْأَلْبَابِ • الَّذِينَ يَذْكُرُونَ اللَّهَ قِيَامًا وَقُعُودًا وَعَلَىٰ جُنُوبِهِمْ وَيَتَفَكَّرُونَ فِي خَلْقِ السَّمَاوَاتِ وَالْأَرْضِ رَبَّنَا مَا خَلَقْتَ هَٰذَا بَاطِلًا سُبْحَانَكَ فَقِنَا عَذَابَ النَّارِ ﴾ 🟢**
 >
-> **📖 Reference:** [Ṣaḥīḥ al-Bukhārī: 183]
+> **📖 Reference:** [Āl 'Imrān: 190-191... to the end of the surah]
 >
-> **🔢 Repetitions:** 🟣 **Once (×1)**
+> **🔢 Repetitions:** 🟢 **Once (×1)**
+
+#### English Translation (190-191)
+
+**« Indeed, in the creation of the heavens and the earth and the alternation of the night and the day are signs for those of understanding. Who remember Allah while standing or sitting or [lying] on their sides and give thought to the creation of the heavens and the earth, [saying], "Our Lord, You did not create this aimlessly; exalted are You [above such a thing]; then protect us from the punishment of the Fire." »** (Saheeh International)
+
+#### 📚 Source
+
+| Reference | Number | Authenticity |
+|-----------|--------|--------------|
+| **The Noble Qur'an** | Āl 'Imrān: 190-200 | ✅ Qur'an |
+| **Sahih al-Bukhārī** | 183, 4569 | ✅ Authentic |
+| **Sahih Muslim** | 256, 763 | ✅ Authentic |
+
+#### 💎 Looking at the Sky
+
+Ibn 'Abbās — may Allah be pleased with them both —, who spent the night with the Prophet ﷺ, reports:
+
+> **« In the last third of the night, he sat up, looked at the sky and recited: ﴿ Indeed, in the creation of the heavens and the earth and the alternation of the night and the day are signs for those of understanding ﴾, then he got up, performed ablution and cleaned his teeth. »**
+
+[Reported by al-Bukhārī: 4569]
 
 ---
 
@@ -47,7 +103,29 @@ export const content = `# 📿 أَدْعِيَةُ الِاسْتِيقَاظِ
 >
 > **📖 Reference:** [Ṣaḥīḥ al-Bukhārī: 1154]
 >
-> **🔢 Repetitions:** 🟢 **Once (×1)**
+> **🔢 Repetitions:** 🟢 **Once (×1)** — when waking at night
+
+#### English Translation
+
+**« There is no deity worthy of worship except Allah, alone, without partner. His is the dominion and His is the praise, and He is over all things competent. Glory be to Allah, praise be to Allah, there is no deity worthy of worship except Allah, Allah is the Greatest, and there is no might nor power except in Allah. »**
+
+Then he says: **« Allāhumma ighfir lī »** (O Allah, forgive me) or supplicates: **he is answered**; and if he performs ablution and prays, **his prayer is accepted**.
+
+#### 📚 Source
+
+| Reference | Number | Authenticity |
+|-----------|--------|--------------|
+| **Sahih al-Bukhārī** | 1154 | ✅ Authentic |
+
+#### 💎 Immense Merit
+
+From 'Ubādah ibn aṣ-Ṣāmit — may Allah be pleased with him —, the Prophet ﷺ said:
+
+> **« Whoever wakes up at night and says: "Lā ilāha illā Allāh waḥdahu lā sharīka lah, lahu al-mulku wa lahu al-ḥamdu, wa huwa 'alā kulli shay'in qadīr, al-ḥamdu lillāh, wa subḥān Allāh, wa lā ilāha illā Allāh, wa Allāhu akbar, wa lā ḥawla wa lā quwwata illā billāh", then says: "Allāhumma ighfir lī" (O Allah, forgive me), or supplicates, he will be answered. And if he performs ablution and prays, his prayer will be accepted. »**
+
+[Reported by al-Bukhārī: 1154]
+
+**Ta'ārra**: to wake up during the night
 
 ---
 
@@ -87,7 +165,7 @@ When a Muslim sees a nightmare or a dream he dislikes:
 #### What to Do
 
 1. **Spit lightly to the left three times** (a gentle breath without saliva)
-2. **Seek refuge in Allah from the devil**
+2. **Seek refuge in Allah from the devil three times**
 3. **Turn over** to the other side
 4. **Do not tell it to anyone**
 5. **If he wishes, get up and pray**
@@ -119,12 +197,12 @@ And in another narration: **« And let him turn over to the other side. »** [Mu
 
 | Order | Action | Evidence |
 |-------|--------|----------|
-| 1️⃣ | **Wipe the sleep from the face** | The action of the Prophet ﷺ |
-| 2️⃣ | **Say: Al-ḥamdu lillāhi alladhī aḥyānā** | Hadith of Ḥudhayfah |
-| 3️⃣ | **Look at the sky** | Hadith of Ibn 'Abbās |
-| 4️⃣ | **Recite the last ten verses of Āl 'Imrān** | Hadith of Ibn 'Abbās |
-| 5️⃣ | **Perform ablutions** | The Sunnah |
-| 6️⃣ | **Use the siwāk** | « Were it not that I would be overburdening my ummah... » |
+| 1️⃣ | **Wipe the sleep from the face** | The action of the Prophet ﷺ (al-Bukhārī 183) |
+| 2️⃣ | **Say: Al-ḥamdu lillāhi alladhī aḥyānā** | Hadith of Ḥudhayfah (al-Bukhārī 6312) |
+| 3️⃣ | **Look at the sky** | Hadith of Ibn 'Abbās (al-Bukhārī 4569) |
+| 4️⃣ | **Recite the last ten verses of Āl 'Imrān** | Hadith of Ibn 'Abbās (al-Bukhārī 183) |
+| 5️⃣ | **Perform ablution** | Hadith of Ibn 'Abbās (al-Bukhārī 4569) |
+| 6️⃣ | **Use the siwāk** | « When he got up at night, he would clean his mouth with the siwāk » (al-Bukhārī 245, Muslim 255) |
 
 ---
 
@@ -137,7 +215,7 @@ The Prophet ﷺ said:
 > **2. A distressing dream from the devil,**
 > **3. A dream from what a person tells himself. »**
 
-[Reported by at-Tirmidhī and authenticated by al-Albānī]
+[Reported by Muslim: 2263]
 
 | Type | Source | What to Do |
 |------|--------|------------|
@@ -151,7 +229,7 @@ The Prophet ﷺ said:
 
 ### From the Noble Qur'an
 
-**﴿ وَهُوَ الَّذي يَتَوَفَّاكُم بِاللَّيْلِ وَيَعْلَمُ مَا جَرَحْتُم بِالنَّهَارِ ثُمَّ يَبْعَثُكُمْ فِيهِ لِيُقْضَىٰ أَجَلٌ مُّسَمًّى ۖ ثُمَّ إِلَيْهِ مَرْجِعُكُمْ ثُمَّ يُنَبِّئُكُم بِمَا كُنتُمْ تَعْمَلُونَ ﴾**
+**﴿ وَهُوَ الَّذِي يَتَوَفَّاكُم بِاللَّيْلِ وَيَعْلَمُ مَا جَرَحْتُم بِالنَّهَارِ ثُمَّ يَبْعَثُكُمْ فِيهِ لِيُقْضَىٰ أَجَلٌ مُّسَمًّى ۖ ثُمَّ إِلَيْهِ مَرْجِعُكُمْ ثُمَّ يُنَبِّئُكُم بِمَا كُنتُمْ تَعْمَلُونَ ﴾**
 
 **« And it is He who takes your souls by night and knows what you have committed by day. Then He revives you therein that a specified term may be fulfilled. Then to Him will be your return; then He will inform you about what you used to do. »**
 
@@ -172,7 +250,7 @@ The Prophet ﷺ said:
 | Time | Action | Benefit |
 |------|--------|---------|
 | **Immediately** | Al-ḥamdu lillāhi alladhī aḥyānā | Gratitude for the blessing of life |
-| **Next** | Wipe the sleep from the face | Awakening oneself |
+| **Next** | Wipe the sleep from the face | Driving away drowsiness |
 | **Then** | Look at the sky | Remember the greatness of the Creator |
 | **Then** | Recite the end of Āl 'Imrān | Contemplation of the Qur'an |
 | **Before Fajr** | Ablutions and prayer | Beginning the day with worship |
@@ -212,9 +290,9 @@ The Prophet ﷺ said:
 
 ---
 
-### « Is a righteous dream part of revelation? »
+### « What is the standing of a righteous dream? »
 
-**Answer**: Yes, the Prophet ﷺ said:
+**Answer**: The Prophet ﷺ said:
 
 > **« A righteous dream is one forty-sixth part of prophethood. »**
 
@@ -226,7 +304,7 @@ The Prophet ﷺ said:
 
 **Answer**: It is **recommended** that you get up and pray. The Prophet ﷺ said:
 
-> **« If one sees a dream he dislikes, let him get up and pray. »**
+> **« If one of you sees what he dislikes, let him get up and pray. »**
 
 [Reported by Muslim: 2263]
 
@@ -234,7 +312,7 @@ The Prophet ﷺ said:
 
 ### « Is it permissible to interpret dreams? »
 
-**Answer**: Yes, but only by trustworthy and knowledgeable scholars. the Prophet ﷺ said:
+**Answer**: Yes, but only by trustworthy and knowledgeable scholars. The Prophet ﷺ said:
 
 > **« A dream should only be told to a scholar or a sincere advisor. »**
 
@@ -286,9 +364,9 @@ The Prophet ﷺ said:
 
 **واللهُ أعلم**
 
-**اللَّهُمَّ اجْعَلْ أَوَّلَ يَوْمِنَا صَلَاحًا، وَأَوْسَطَهُ فَلَاحًا، وَآخِرَهُ نَجَاحًا**
+**﴿ رَبَّنَا مَا خَلَقْتَ هَٰذَا بَاطِلًا سُبْحَانَكَ فَقِنَا عَذَابَ النَّارِ ﴾** [Āl 'Imrān: 191]
 
-**« O Allah, make the beginning of our day righteousness, its middle success, and its end achievement »**
+**« Our Lord, You did not create this aimlessly; exalted are You [above such a thing]; then protect us from the punishment of the Fire. »**
 
 ---
 

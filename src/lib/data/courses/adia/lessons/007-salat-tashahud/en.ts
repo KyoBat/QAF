@@ -3,238 +3,308 @@
  * English content (UX charter compliant)
  */
 
-export const content = `# 🔔 Tashahhud and Abrahamic Prayer
+export const content = `# 🕌 The Tashahhud and the Abrahamic Prayer
 
-> **Allah says:** 🟢 "Indeed, Allah and His angels send blessings upon the Prophet. O you who believe, send blessings upon him and greet him with peace." 🟢 [Al-Ahzab: 56]
-
----
-
-## 📚 Invocations in this lesson
-
-This lesson covers the **Tashahhud** (greetings) and the **prayer upon the Prophet ﷺ** (Abrahamic prayer), which are to be recited in every prayer and are **pillars and obligations of Salat**.
+> **Allah says**: ﴿ Indeed, Allah confers blessing upon the Prophet, and His angels [ask Him to do so]. O you who have believed, ask [Allah to confer] blessing upon him and ask [Allah to grant him] peace. ﴾ [Al-Aḥzāb: 56]
 
 ---
 
-## 🤲 ① Tashahhud (Greetings)
+## 📖 Invocations in this lesson
 
-Tashahhud is recited in **every sitting** of the prayer, whether in the **first Tashahhud** (after the 2nd unit in 3- or 4-unit prayers) or the **final Tashahhud**.
+This lesson covers the **Tashahhud** (at-taḥiyyāt) and **sending blessings upon the Prophet ﷺ** (the Abrahamic prayer), which are said in every prayer and are among the **pillars and obligations of Salat**.
 
-### 📖 Full Tashahhud (Ibn Mas‘ud version)
+---
 
-> **🟢 "At-tahiyyatu lillahi wa-s-salawatu wa-t-tayyibat..." 🟢**
+## 🤲 ① Invocation 1: The Tashahhud (at-taḥiyyāt)
+
+The Tashahhud is said at **every sitting** of the prayer, whether the **first Tashahhud** (after the 2nd unit in prayers of 3 or 4 units) or the **final Tashahhud**.
+
+### 📿 The complete Tashahhud (wording of Ibn Mas‘ūd)
+
+> **🟠 « التَّحِيَّاتُ لِلَّهِ وَالصَّلَوَاتُ وَالطَّيِّبَاتُ، السَّلَامُ عَلَيْكَ أَيُّهَا النَّبِيُّ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ، السَّلَامُ عَلَيْنَا وَعَلَىٰ عِبَادِ اللَّهِ الصَّالِحِينَ، أَشْهَدُ أَنْ لَا إِلَٰهَ إِلَّا اللَّهُ، وَأَشْهَدُ أَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ » 🟠**
 >
-> **🔢 Repetitions:** 🟢 **In every Tashahhud sitting**
+> **🔢 Repetitions:** 🟢 **At every sitting of Tashahhud**
+
+**"All greetings are for Allah, and all prayers and all good things. Peace be upon you, O Prophet, and the mercy of Allah and His blessings. Peace be upon us and upon the righteous servants of Allah. I bear witness that there is no deity but Allah, and I bear witness that Muhammad is His servant and His Messenger."**
+
+#### 📚 Source
 
 | Source | Reference | Status |
 |--------|-----------|--------|
-| **Bukhari** | 831, 6230 | ✅ Authentic |
-| **Muslim** | 402 | ✅ Authentic |
+| **Sahih al-Bukhārī** | 831, 6230 | ✅ Authentic |
+| **Sahih Muslim** | 402 | ✅ Authentic |
 
-#### 💎 Merit
+#### 💎 Merit of the Tashahhud
 
-> "The Prophet ﷺ taught me the Tashahhud, palm to palm, as he would teach me a surah from the Qur'an." [Bukhari & Muslim]
+From ‘Abdullāh ibn Mas‘ūd — may Allah be pleased with him:
+
+> **"The Messenger of Allah ﷺ taught me the Tashahhud, my palm between his two palms, just as he would teach me a surah of the Qur'an."**
+
+[Bukhari & Muslim]
 
 ---
 
-#### 💡 Word meanings
+#### 💡 Explanation of the words of the Tashahhud
 
 | Word | Meaning |
 |------|---------|
-| **At-tahiyyatu lillahi** | All greetings and glorifications are for Allah alone |
-| **As-salawatu** | Prayers and supplications |
-| **At-tayyibat** | Good deeds and words |
-| **As-salamu ‘alayka ayyuhan-nabiyyu** | Peace and blessings upon you, O Messenger of Allah |
-| **As-salamu ‘alayna wa ‘ala ‘ibadillah as-salihin** | Peace upon us and upon the righteous servants of Allah |
-| **Ash-hadu an la ilaha illa Allah** | Testimony of Allah's oneness |
-| **Wa ash-hadu anna Muhammadan ‘abduhu wa rasuluh** | Testimony of the Prophethood of Muhammad ﷺ |
+| **التَّحِيَّاتُ لِلَّهِ** | All glorification and greetings belong to Allah alone |
+| **الصَّلَوَاتُ** | Supplications and acts of worship |
+| **الطَّيِّبَاتُ** | Good deeds and good words |
+| **السَّلَامُ عَلَيْكَ أَيُّهَا النَّبِيُّ** | Peace and blessing upon you, O Messenger of Allah |
+| **السَّلَامُ عَلَيْنَا وَعَلَىٰ عِبَادِ اللَّهِ الصَّالِحِينَ** | A prayer for peace for us and for all the righteous servants of Allah |
+| **أَشْهَدُ أَنْ لَا إِلَٰهَ إِلَّا اللَّهُ** | Affirming the oneness of Allah |
+| **وَأَشْهَدُ أَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ** | Affirming the message of the Prophet Muhammad ﷺ |
 
 ---
 
-### 📖 Middle Tashahhud (Ibn ‘Abbas version)
+### 📿 The middle Tashahhud (wording of Ibn ‘Abbās)
 
-> **🟢 "At-tahiyyatu al-mubarakat as-salawatu at-tayyibat lillah..." 🟢**
+It is also permissible to say the Tashahhud in the wording of Ibn ‘Abbās — may Allah be pleased with them both:
+
+> **🟠 « التَّحِيَّاتُ الْمُبَارَكَاتُ الصَّلَوَاتُ الطَّيِّبَاتُ لِلَّهِ، السَّلَامُ عَلَيْكَ أَيُّهَا النَّبِيُّ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ، السَّلَامُ عَلَيْنَا وَعَلَىٰ عِبَادِ اللَّهِ الصَّالِحِينَ، أَشْهَدُ أَنْ لَا إِلَٰهَ إِلَّا اللَّهُ، وَأَشْهَدُ أَنَّ مُحَمَّدًا رَسُولُ اللَّهِ » 🟠**
 >
-> **🔢 Repetitions:** 🟢 **In every Tashahhud sitting**
+> **🔢 Repetitions:** 🟢 **At every sitting of Tashahhud**
+
+**"Blessed greetings, prayers and good things are for Allah. Peace be upon you, O Prophet, and the mercy of Allah and His blessings. Peace be upon us and upon the righteous servants of Allah. I bear witness that there is no deity but Allah, and I bear witness that Muhammad is the Messenger of Allah."**
+
+#### 📚 Source
 
 | Source | Reference | Status |
 |--------|-----------|--------|
-| **Muslim** | 403 | ✅ Authentic |
-| **Abu Dawud** | 974 | ✅ Authentic |
+| **Sahih Muslim** | 403 | ✅ Authentic |
+| **Sunan Abī Dāwūd** | 974 | ✅ Authentic |
 
 ---
 
-## 🤲 ② Prayer upon the Prophet ﷺ (Abrahamic Prayer)
+## 🤲 ② Invocation 2: Blessings upon the Prophet ﷺ (the Abrahamic prayer)
 
-After Tashahhud, it is obligatory to **send blessings upon the Prophet ﷺ**. This is recited **in the final Tashahhud** (obligatory for Hanbalis and Shafi‘is, recommended for Hanafis and Malikis).
+After the Tashahhud, one must **send blessings upon the Prophet ﷺ**; this is said **in the final Tashahhud** (obligatory for the Hanbalis and Shafi‘is, a confirmed sunnah for the Hanafis and Malikis).
 
-### 📖 Full formula
+### 📿 The complete Abrahamic prayer
 
-> **🟢 "Allahumma salli ‘ala Muhammad wa ‘ala ali Muhammad..." 🟢**
+> **🟠 « اللَّهُمَّ صَلِّ عَلَىٰ مُحَمَّدٍ وَعَلَىٰ آلِ مُحَمَّدٍ، كَمَا صَلَّيْتَ عَلَىٰ إِبْرَاهِيمَ وَعَلَىٰ آلِ إِبْرَاهِيمَ، إِنَّكَ حَمِيدٌ مَجِيدٌ. اللَّهُمَّ بَارِكْ عَلَىٰ مُحَمَّدٍ وَعَلَىٰ آلِ مُحَمَّدٍ، كَمَا بَارَكْتَ عَلَىٰ إِبْرَاهِيمَ وَعَلَىٰ آلِ إِبْرَاهِيمَ، إِنَّكَ حَمِيدٌ مَجِيدٌ » 🟠**
 >
 > **🔢 Repetitions:** 🟢 **Once (×1)** — in the final Tashahhud
 
+**"O Allah, send prayers upon Muhammad and the family of Muhammad, as You sent prayers upon Ibrāhīm and the family of Ibrāhīm; You are indeed Praiseworthy, Glorious. O Allah, bless Muhammad and the family of Muhammad, as You blessed Ibrāhīm and the family of Ibrāhīm; You are indeed Praiseworthy, Glorious."**
+
+#### 📚 Source
+
 | Source | Reference | Status |
 |--------|-----------|--------|
-| **Bukhari** | 3370, 6357 | ✅ Authentic |
-| **Muslim** | 406 | ✅ Authentic |
+| **Sahih al-Bukhārī** | 3370, 6357 | ✅ Authentic |
+| **Sahih Muslim** | 406 | ✅ Authentic |
 
-#### 💎 Wisdom
+#### 💎 Why blessings upon the Prophet were taught
 
-> "O Messenger of Allah, how should we send blessings upon you? He said: Say: Allahumma salli ‘ala Muhammad..." [Bukhari & Muslim]
+From Ka‘b ibn ‘Ujra — may Allah be pleased with him:
+
+> **It was said: "O Messenger of Allah, we know how to greet you with peace, but how should we send prayers upon you?" He said: "Say: Allāhumma ṣalli ‘alā Muḥammad wa ‘alā āli Muḥammad…"**
+
+[Bukhari & Muslim]
 
 ---
 
-### 📖 Short formula
+### 📿 Short formula
 
-> **🟢 "Allahumma salli ‘ala Muhammad wa ‘ala ali Muhammad" 🟢**
+One may limit oneself to the first part:
+
+> **🟢 « اللَّهُمَّ صَلِّ عَلَىٰ مُحَمَّدٍ وَعَلَىٰ آلِ مُحَمَّدٍ » 🟢**
 >
 > **🔢 Repetitions:** 🟢 **Once (×1)**
 
-But perfection is in reciting the full formula.
+**"O Allah, send prayers upon Muhammad and the family of Muhammad."**
+
+But **perfection** lies in saying the complete formula.
 
 ---
 
-## 🤲 ③ Seeking protection from the four (in the final Tashahhud)
+## 🤲 ③ Invocation 3: Seeking refuge from the four (in the final Tashahhud)
 
-After the Abrahamic prayer, it is recommended to seek protection from four things:
+After the Abrahamic prayer, it is recommended to **seek refuge from four things**:
 
-> **🟢 "Allahumma inni a‘udhu bika min ‘adhabi jahannam..." 🟢**
+> **🟠 « اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ عَذَابِ جَهَنَّمَ، وَمِنْ عَذَابِ الْقَبْرِ، وَمِنْ فِتْنَةِ الْمَحْيَا وَالْمَمَاتِ، وَمِنْ شَرِّ فِتْنَةِ الْمَسِيحِ الدَّجَّالِ » 🟠**
 >
 > **🔢 Repetitions:** 🟢 **Once (×1)** — in the final Tashahhud
 
+**"O Allah, I seek refuge in You from the punishment of Hell, from the punishment of the grave, from the trials of life and death, and from the evil of the trial of the False Messiah."**
+
+#### 📚 Source
+
 | Source | Reference | Status |
 |--------|-----------|--------|
-| **Bukhari** | 1377 | ✅ Authentic |
-| **Muslim** | 588 | ✅ Authentic |
+| **Sahih al-Bukhārī** | 1377 | ✅ Authentic |
+| **Sahih Muslim** | 588 | ✅ Authentic |
 
-#### 💡 Explanation
+#### 💎 Merit of seeking refuge from the four
 
-| Request | Meaning |
-|---------|---------|
-| **Min ‘adhabi jahannam** | From the punishment of Hellfire |
-| **Min ‘adhabi al-qabr** | From the punishment of the grave |
-| **Min fitnati al-mahya wa-l-mamat** | From the trials of life and death |
-| **Min sharri fitnati al-masih ad-dajjal** | From the evil of the trial of the False Messiah |
+From Abū Hurayrah — may Allah be pleased with him — the Messenger of Allah ﷺ said:
+
+> **"When one of you has said the Tashahhud, let him seek refuge in Allah from four things, saying: 'Allāhumma innī a‘ūdhu bika min ‘adhābi jahannam, wa min ‘adhābi-l-qabr, wa min fitnati-l-maḥyā wa-l-mamāt, wa min sharri fitnati-l-masīḥi-d-dajjāl.'"**
+
+[Reported by Muslim: 588]
 
 ---
 
-## 🤲 ④ Supplication before the final salutation
+#### 💡 Explanation of the four refuges
 
-After seeking protection, it is recommended to supplicate for whatever you wish before ending the prayer.
+| Refuge | Meaning |
+|--------|---------|
+| **مِنْ عَذَابِ جَهَنَّمَ** | From the punishment of the Fire in the Hereafter |
+| **مِنْ عَذَابِ الْقَبْرِ** | From the punishment of the grave and its trial |
+| **مِنْ فِتْنَةِ الْمَحْيَا وَالْمَمَاتِ** | From the trials of life and the trials of death |
+| **مِنْ شَرِّ فِتْنَةِ الْمَسِيحِ الدَّجَّالِ** | From the trial of the Dajjāl at the end of time |
 
-### 📖 Supplication chosen by the Prophet ﷺ
+---
 
-> **🟢 "Allahumma inni zalamtu nafsi..." 🟢**
+## 🤲 ④ Invocation 4: Supplication before the final salutation
+
+After seeking refuge from the four, it is recommended **to ask for whatever you wish** before the final salutation.
+
+### 📿 The supplication taught by the Prophet ﷺ
+
+> **🟠 « اللَّهُمَّ إِنِّي ظَلَمْتُ نَفْسِي ظُلْمًا كَثِيرًا، وَلَا يَغْفِرُ الذُّنُوبَ إِلَّا أَنْتَ، فَاغْفِرْ لِي مَغْفِرَةً مِنْ عِنْدِكَ، وَارْحَمْنِي، إِنَّكَ أَنْتَ الْغَفُورُ الرَّحِيمُ » 🟠**
 >
 > **🔢 Repetitions:** 🟢 **Once (×1)**
 
+**"O Allah, I have wronged myself greatly, and none forgives sins but You. So grant me forgiveness from You and have mercy on me: You are the Forgiving, the Merciful."**
+
+#### 📚 Source
+
 | Source | Reference | Status |
 |--------|-----------|--------|
-| **Bukhari** | 834, 6326 | ✅ Authentic |
-| **Muslim** | 2705 | ✅ Authentic |
+| **Sahih al-Bukhārī** | 834, 6326 | ✅ Authentic |
+| **Sahih Muslim** | 2705 | ✅ Authentic |
 
-#### 💎 Story
+#### 💎 The story of this supplication
 
-> Abu Bakr asked the Prophet ﷺ: "Teach me a supplication to say in my prayer." He replied: "Say: Allahumma inni zalamtu nafsi..." [Bukhari & Muslim]
+From Abū Bakr aṣ-Ṣiddīq — may Allah be pleased with him:
+
+> **I said: "O Messenger of Allah, teach me a supplication to say in my prayer." He said: "Say: Allāhumma innī ẓalamtu nafsī…"**
+
+[Bukhari & Muslim]
 
 ---
 
-### 📖 Another recommended supplication
+### 📿 Another recommended supplication
 
-> **🟢 "Allahumma a‘inni ‘ala dhikrika wa shukrika wa husni ‘ibadatik" 🟢**
+> **🟢 « اللَّهُمَّ أَعِنِّي عَلَىٰ ذِكْرِكَ وَشُكْرِكَ وَحُسْنِ عِبَادَتِكَ » 🟢**
 >
 > **🔢 Repetitions:** 🟢 **Once (×1)**
 
+**"O Allah, help me to remember You, to thank You and to worship You in the best way."**
+
+#### 📚 Source
+
 | Source | Reference | Status |
 |--------|-----------|--------|
-| **Abu Dawud** | 1522 | ✅ Authentic |
-| **Nasa’i** | 1303 | ✅ Authentic |
+| **Sunan Abī Dāwūd** | 1522 | ✅ Authentic |
+| **Sunan an-Nasā’ī** | 1303 | ✅ Authentic |
 
-#### 💎 The Prophet’s ﷺ advice to Mu‘adh
+#### 💎 The Prophet’s ﷺ advice to Mu‘ādh
 
-> "O Mu‘adh, I love you! Do not leave, after every prayer, to say: Allahumma a‘inni ‘ala dhikrika wa shukrika wa husni ‘ibadatik." [Abu Dawud, Nasa’i, authenticated by Al-Albani]
+From Mu‘ādh ibn Jabal — may Allah be pleased with him — the Messenger of Allah ﷺ took his hand and said:
+
+> **"O Mu‘ādh, by Allah, I love you… I advise you, O Mu‘ādh: never fail to say at the end of every prayer: 'Allāhumma a‘innī ‘alā dhikrika wa shukrika wa ḥusni ‘ibādatik.'"**
+
+[Reported by Abū Dāwūd and an-Nasā’ī, authenticated by al-Albānī]
 
 ---
 
-## 🤲 ⑤ The final salutation (Taslim)
+## 🤲 ⑤ Invocation 5: The final salutation (Taslīm)
 
-After all supplications, the prayer is concluded with the **Taslim**:
+Once all the invocations are completed, the prayer ends with **the final salutation**:
 
-> **🟢 "As-salamu ‘alaykum wa rahmatullah" 🟢** (to the right)
+> **🟢 « السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ » 🟢** ← (to the right)
 >
-> **🟢 "As-salamu ‘alaykum wa rahmatullah" 🟢** (to the left)
+> **🟢 « السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ » 🟢** ← (to the left)
 >
-> **🔢 Repetitions:** 🟢 **Twice (×2)** — right then left
+> **🔢 Repetitions:** 🟢 **Twice (×2)** — one salutation to the right and one to the left
+
+**"Peace be upon you, and the mercy of Allah."**
+
+#### 📚 Source
 
 | Source | Reference | Status |
 |--------|-----------|--------|
-| **Muslim** | 582 | ✅ Authentic |
-| **Abu Dawud** | 996 | ✅ Authentic |
+| **Sahih Muslim** | 582 | ✅ Authentic |
+| **Sunan Abī Dāwūd** | 996 | ✅ Authentic |
 
-#### 💎 Ruling
+#### 💎 Ruling on the final salutation
 
-Taslim is **a pillar of the prayer**. Without it, the prayer is invalid.
+The final salutation is **a pillar of the prayer**: the prayer is not valid without it.
 
-> "Its opening is takbir, its closing is taslim." [Abu Dawud, Tirmidhi, authenticated by Al-Albani]
+The Prophet ﷺ said:
+
+> **"Its entry into sanctity is the takbir, and its exit is the taslīm."**
+
+[Reported by Abū Dāwūd: 61 and at-Tirmidhī: 3, authenticated by al-Albānī]
 
 ---
 
 ## 🌍 Practical application
 
-### 📱 How to master Tashahhud and the Abrahamic prayer?
+### 📱 How to master the Tashahhud and the Abrahamic prayer?
 
 #### ✅ Practical steps
 
-1. **First Tashahhud** (after the 2nd unit in 3- or 4-unit prayers):
-   - Say only the Tashahhud (greetings)
-   - Do not say the Abrahamic prayer
-   - Stand up immediately after
+**1. The first Tashahhud** (after the 2nd unit of a four-unit prayer):
+   - say only the Tashahhud (at-taḥiyyāt)
+   - do not say the Abrahamic prayer
+   - stand up directly after the Tashahhud
 
-2. **Final Tashahhud**:
-   - Say the Tashahhud (greetings)
-   - Then the full Abrahamic prayer
-   - Then seek protection from the four
-   - Then supplicate as you wish
-   - Then give salams to the right and left
+**2. The final Tashahhud**:
+   - say the Tashahhud (at-taḥiyyāt)
+   - then the complete Abrahamic prayer
+   - then seek refuge from the four
+   - then ask for whatever you wish
+   - then give the salutation to the right and to the left
 
 ---
 
-### 📝 Memorization plan (30 days)
+### 📝 Memorisation plan (30 days)
 
-#### Week 1: Memorize the Tashahhud
-- [ ] Days 1-3: Learn the first part (At-tahiyyatu lillahi...)
-- [ ] Days 4-7: Learn the second part (Ash-hadu an la ilaha...)
+#### Week 1: memorise the Tashahhud
 
-#### Week 2: Memorize the Abrahamic prayer
-- [ ] Days 8-11: Learn the first part (Allahumma salli ‘ala Muhammad...)
-- [ ] Days 12-14: Learn the second part (Allahumma barik ‘ala Muhammad...)
+- [ ] Days 1-3: learn the first part (At-taḥiyyātu lillāh…)
+- [ ] Days 4-7: learn the second part (Ash-hadu an lā ilāha…)
 
-#### Week 3: Memorize the protection supplication
-- [ ] Days 15-18: Learn the four requests
-- [ ] Days 19-21: Review Tashahhud + Abrahamic prayer
+#### Week 2: memorise the Abrahamic prayer
 
-#### Week 4: Memorize additional supplications
-- [ ] Days 22-25: Learn Abu Bakr’s supplication
-- [ ] Days 26-28: Learn Mu‘adh’s supplication
-- [ ] Days 29-30: Review all supplications
+- [ ] Days 8-11: learn the first part (Allāhumma ṣalli ‘alā Muḥammad…)
+- [ ] Days 12-14: learn the second part (Allāhumma bārik ‘alā Muḥammad…)
+
+#### Week 3: memorise the refuge from the four
+
+- [ ] Days 15-18: learn the four refuges
+- [ ] Days 19-21: review the Tashahhud and the Abrahamic prayer
+
+#### Week 4: memorise the additional supplications
+
+- [ ] Days 22-25: learn the supplication of Abū Bakr
+- [ ] Days 26-28: learn the supplication of Mu‘ādh
+- [ ] Days 29-30: review all the supplications
 
 ---
 
 ## ⚠️ Mistakes to avoid
 
 ### ❌ Mistakes
-- Forgetting Tashahhud → prayer invalid (for Hanbalis)
-- Not sending blessings upon the Prophet ﷺ → incomplete prayer
-- Rushing through Tashahhud → lack of reflection
-- Neglecting the protection supplication → missing a confirmed Sunnah
-- Not supplicating before the final salutation → missing a great opportunity
+
+- **Leaving the Tashahhud** → invalid prayer (for the Hanbalis)
+- **Not sending blessings upon the Prophet ﷺ** → an incomplete prayer
+- **Rushing the Tashahhud** → no reflection
+- **Leaving the refuge from the four** → abandoning a confirmed sunnah
+- **Not supplicating before the final salutation** → losing a great opportunity
 
 ### ✅ Good practices
-- ✅ Memorize Tashahhud by heart
-- ✅ Memorize the full Abrahamic prayer
-- ✅ Say the protection supplication in every prayer
-- ✅ Supplicate as you wish before the final salutation
-- ✅ Take your time in Tashahhud
+
+- ✅ Memorise the Tashahhud by heart
+- ✅ Memorise the complete Abrahamic prayer
+- ✅ Be regular in seeking refuge from the four
+- ✅ Ask for whatever you wish before the final salutation
+- ✅ Take your time in the Tashahhud
 
 ---
 
@@ -242,69 +312,73 @@ Taslim is **a pillar of the prayer**. Without it, the prayer is invalid.
 
 **Q1: Is sending blessings upon the Prophet obligatory in the first Tashahhud?**
 
-**A:** No, it is only recited in the final Tashahhud. In the first, only the greetings are recited, then you stand up.
+**A:** **No**, blessings upon the Prophet are said **in the final Tashahhud only**. In the first Tashahhud, one says at-taḥiyyāt only and then stands up.
 
 ---
 
 **Q2: What if I forget the Abrahamic prayer?**
 
-**A:** The prayer is still valid according to the majority, but you should perform the prostration of forgetfulness if you follow those who consider it obligatory (Shafi‘is and Hanbalis).
+**A:** The ruling differs between the schools: it is **a pillar** for the Shafi‘is and Hanbalis, so it does not drop through forgetfulness, and **a sunnah** for the Hanafis and Malikis, so leaving it does not invalidate the prayer. Ask the scholars of your school how to make up for it.
 
 ---
 
-**Q3: Can I supplicate in another language before the final salutation?**
+**Q3: May I supplicate in a language other than Arabic before the final salutation?**
 
-**A:** It is preferable to supplicate in Arabic, but it is allowed to use another language if needed.
-
----
-
-**Q4: Should I raise my hands when supplicating in Tashahhud?**
-
-**A:** No, the hands remain on the thighs.
+**A:** **Arabic is preferable**; if you supplicate in another language, the stronger view is that it is permissible when needed.
 
 ---
 
-**Q5: What is the difference between the first and final Tashahhud?**
+**Q4: Should I raise my hands when supplicating in the Tashahhud?**
+
+**A:** **No**, the hands are not raised in the Tashahhud: the right hand stays on the right thigh and the left hand on the left thigh.
+
+---
+
+**Q5: What is the difference between the first and the final Tashahhud?**
 
 **A:**
-- **First Tashahhud:** Only the greetings are recited, then you stand up
-- **Final Tashahhud:** Greetings, Abrahamic prayer, protection supplication, personal supplications, then Taslim
+- **First Tashahhud**: you say at-taḥiyyāt only, then stand up
+- **Final Tashahhud**: you say at-taḥiyyāt + the Abrahamic prayer + the refuge from the four + supplication + the final salutation
 
 ---
 
-## 📝 Essential invocations summary
+## 📝 Summary of the essential invocations
 
-| Invocation | When | Count | Source |
-|------------|------|-------|--------|
-| Tashahhud (greetings) | Every sitting | ×1 | Bukhari: 831 |
+| Invocation | When | Number | Source |
+|------------|------|--------|--------|
+| Tashahhud (at-taḥiyyāt) | Every sitting | ×1 | Bukhari: 831 |
 | Abrahamic prayer | Final Tashahhud | ×1 | Bukhari: 3370 |
-| Protection supplication | Final Tashahhud | ×1 | Muslim: 588 |
-| Abu Bakr’s supplication | Before Taslim | ×1 | Bukhari: 834 |
-| Mu‘adh’s supplication | Before Taslim | ×1 | Abu Dawud: 1522 |
-| Taslim | End of prayer | ×2 | Muslim: 582 |
+| Refuge from the four | Final Tashahhud | ×1 | Muslim: 588 |
+| Supplication of Abū Bakr | Before the salutation | ×1 | Bukhari: 834 |
+| Supplication of Mu‘ādh | Before the salutation | ×1 | Abu Dawud: 1522 |
+| Final salutation | End of the prayer | ×2 | Muslim: 582 |
 
 ---
 
 ## 📚 Main references
 
-### Hadith books
-- **Sahih Bukhari** — Book of Adhan (Tashahhud chapter)
-- **Sahih Muslim** — Book of Prayer (Tashahhud chapter)
-- **Sunan Abu Dawud** — Book of Prayer
-- **Sunan Nasa’i** — Book of Application
+### Books of hadith
 
-### Fiqh books
-- **Zad al-Ma‘ad** — Ibn al-Qayyim (prayer chapter)
-- **Sharh al-Mumti‘** — Ibn ‘Uthaymin (Tashahhud chapter)
-- **Al-Majmū‘** — An-Nawawi (Tashahhud chapter)
+- **Sahih Bukhari** — Book of the Adhan (chapter of the Tashahhud)
+- **Sahih Muslim** — Book of Prayer (chapter of the Tashahhud)
+- **Sunan Abu Dawud** — Book of Prayer
+- **Sunan an-Nasā’ī** — Book of at-Taṭbīq
+
+### Books of fiqh
+
+- **Zād al-Ma‘ād** — Ibn al-Qayyim (chapter on the description of prayer)
+- **Ash-Sharḥ al-Mumti‘** — Ibn ‘Uthaymīn (chapter of the Tashahhud)
+- **Al-Majmū‘** — An-Nawawī (chapter of the Tashahhud)
 
 ---
 
 **And Allah knows best**
 
-**Allahumma salli ‘ala Muhammad wa ‘ala ali Muhammad, kama sallayta ‘ala Ibrahim...**
+**اللَّهُمَّ صَلِّ عَلَىٰ مُحَمَّدٍ وَعَلَىٰ آلِ مُحَمَّدٍ، كَمَا صَلَّيْتَ عَلَىٰ إِبْرَاهِيمَ وَعَلَىٰ آلِ إِبْرَاهِيمَ، إِنَّكَ حَمِيدٌ مَجِيدٌ**
+
+**"O Allah, send prayers upon Muhammad and the family of Muhammad, as You sent prayers upon Ibrāhīm and the family of Ibrāhīm; You are indeed Praiseworthy, Glorious."**
 
 ---
 
-*"Indeed, Allah and His angels send blessings upon the Prophet..."* [Al-Ahzab: 56]
+**﴿ Indeed, Allah confers blessing upon the Prophet, and His angels [ask Him to do so]. O you who have believed, ask [Allah to confer] blessing upon him and ask [Allah to grant him] peace. ﴾** [Al-Aḥzāb: 56]
 `;

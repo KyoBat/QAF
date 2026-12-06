@@ -3,52 +3,62 @@
  * English content (UX charter compliant)
  */
 
-export const content = `# 🔔 Invocations of Salat — Before and During
+export const content = `# 🕌 Invocations of Salat — Before and During
 
-> **Allah says:** 🟢 "And stand before Allah with devotion." 🟢 [Al-Baqara: 238]
+> **Allah says**: ﴿ And stand before Allah, devoutly obedient. ﴾ [Al-Baqarah: 238]
 >
-> **The Prophet ﷺ said:** "The imam is appointed to be followed. When he says Allahu Akbar, say Allahu Akbar..." [Bukhari & Muslim]
+> **The Prophet ﷺ said**: "The imam is appointed only to be followed: when he says the takbir, say the takbir; when he bows, bow." [Bukhari & Muslim]
 
 ---
 
-## 📚 Invocations in this lesson
+## 📖 Invocations in this lesson
 
 This lesson gathers the invocations to say **before entering prayer** and **during prayer**, from the Adhan to prostration, according to the authentic Sunnah.
 
 ---
 
-## 🤲 ① Upon hearing the Adhan
+## 🤲 ① Invocation 1: Upon hearing the Adhan
 
 When you hear the muezzin, it is recommended to **repeat what he says**, then send blessings upon the Prophet ﷺ, then say the invocation after the Adhan.
 
-### 📖 Repeating after the muezzin
+### 📿 Repeating after the muezzin
 
-> **🟢 "Repeat what the muezzin says" 🟢**
+> **🟢 « فَقُولُوا مِثْلَ مَا يَقُولُ الْمُؤَذِّنُ » 🟢**
 >
 > **🔢 Repetitions:** 🟢 **According to the words of the Adhan**
 
-**Example:** If the muezzin says: "Allahu Akbar", you say: "Allahu Akbar"
+**"Say what the muezzin says."**
 
-**Except for:** "Hayya ‘ala-s-Salat, Hayya ‘ala-l-Falah" → you say: **"La hawla wa la quwwata illa billah"**
+**Example:** if the muezzin says « اللَّهُ أَكْبَرُ », you say « اللَّهُ أَكْبَرُ ».
 
-#### 📚 Sources
+**Except for:** « حَيَّ عَلَى الصَّلَاةِ، حَيَّ عَلَى الْفَلَاحِ » → you say: **« لَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللَّهِ »** (There is no might nor power except in Allah).
+
+#### 📚 Source
 
 | Source | Reference | Status |
 |--------|-----------|--------|
-| **Sahih Bukhari** | 611 | ✅ Authentic |
+| **Sahih al-Bukhārī** | 611 | ✅ Authentic |
 | **Sahih Muslim** | 383 | ✅ Authentic |
 
-#### 💎 Merit
+#### 💎 Merit of repeating after the muezzin
 
-> "When you hear the call, repeat what the muezzin says." [Bukhari & Muslim]
+From Abū Sa‘īd al-Khudrī — may Allah be pleased with him — the Messenger of Allah ﷺ said:
+
+> **"When you hear the call, say what the muezzin says."**
+
+[Bukhari & Muslim]
 
 ---
 
-### 📖 Sending blessings upon the Prophet after the Adhan
+### 📿 Sending blessings upon the Prophet after the Adhan
 
-> **🟢 "Allahumma salli ‘ala Muhammad" 🟢**
+> **🟢 « اللَّهُمَّ صَلِّ عَلَى مُحَمَّدٍ » 🟢**
 >
 > **🔢 Repetitions:** 🟢 **Once (×1)**
+
+**"O Allah, send blessings upon Muhammad."**
+
+#### 📚 Source
 
 | Source | Reference | Status |
 |--------|-----------|--------|
@@ -56,52 +66,69 @@ When you hear the muezzin, it is recommended to **repeat what he says**, then se
 
 ---
 
-### 📖 Invocation after the Adhan
+### 📿 Invocation after the Adhan
 
-> **🟢 "Allahumma Rabba hadhihi-d-da‘wati-t-tamma..." 🟢**
+> **🟠 « اللَّهُمَّ رَبَّ هَٰذِهِ الدَّعْوَةِ التَّامَّةِ، وَالصَّلَاةِ الْقَائِمَةِ، آتِ مُحَمَّدًا الْوَسِيلَةَ وَالْفَضِيلَةَ، وَابْعَثْهُ مَقَامًا مَحْمُودًا الَّذِي وَعَدْتَهُ » 🟠**
 >
 > **🔢 Repetitions:** 🟢 **Once (×1)**
 
+**"O Allah, Lord of this perfect call and of the prayer about to be established, grant Muhammad al-wasīla and excellence, and raise him to the praised station that You have promised him."**
+
+#### 📚 Source
+
 | Source | Reference | Status |
 |--------|-----------|--------|
-| **Sahih Bukhari** | 614 | ✅ Authentic |
+| **Sahih al-Bukhārī** | 614 | ✅ Authentic |
 
-#### 💎 Merit
+#### 💎 Merit of this invocation
 
-> "Whoever says this invocation after the Adhan will receive my intercession on the Day of Judgment." [Bukhari]
+From Jābir ibn ‘Abdillāh — may Allah be pleased with them both — the Messenger of Allah ﷺ said:
+
+> **"Whoever says, when he hears the call: 'Allāhumma rabba hādhihi-d-da‘wati-t-tāmmah…', my intercession will be due to him on the Day of Resurrection."**
+
+[Reported by al-Bukhārī: 614]
 
 ---
 
-## 🤲 ② Opening supplication (Istiftah)
+## 🤲 ② Invocation 2: The opening invocation (Istiftāḥ)
 
-After the opening takbir and before Al-Fatiha, it is recommended to say the opening supplication.
+After the opening takbir and before al-Fātiḥa, it is recommended to say the opening invocation.
 
-### 📖 Most common formula
+### 📿 First formula (the best known)
 
-> **🟢 "Glory be to You, O Allah, and praise be to You..." 🟢**
+> **🟠 « سُبْحَانَكَ اللَّهُمَّ وَبِحَمْدِكَ، وَتَبَارَكَ اسْمُكَ، وَتَعَالَىٰ جَدُّكَ، وَلَا إِلَٰهَ غَيْرُكَ » 🟠**
 >
 > **🔢 Repetitions:** 🟢 **Once (×1)** — at the start of every prayer
 
+**"Glory and praise be to You, O Allah; blessed is Your name, exalted is Your majesty, and there is no deity other than You."**
+
+#### 📚 Source
+
 | Source | Reference | Status |
 |--------|-----------|--------|
-| **Abu Dawud** | 776 | ✅ Authentic |
-| **Tirmidhi** | 243 | ✅ Good authentic |
+| **Sunan Abī Dāwūd** | 776 | ✅ Authentic |
+| **Sunan at-Tirmidhī** | 243 | ✅ Good and authentic |
+| **Authenticated by al-Albānī** | Ṣaḥīḥ Abī Dāwūd | ✅ Authentic |
 
-#### 💡 Explanation
+#### 💎 Explanation of the meanings
 
-- **Glory be to You:** Exalting Allah above all defects
-- **Praise be to You:** Thanking Him for His perfection
-- **Blessed is Your name:** His blessing and greatness
-- **Exalted is Your majesty:** His supreme greatness
-- **None is worthy of worship but You**
+- **Subḥānaka**: I declare You free of every imperfection, O Allah
+- **Wa biḥamdika**: and I praise You for Your perfection
+- **Tabāraka-smuka**: Your goodness and blessing are immense and abundant
+- **Ta‘ālā jadduka**: Your greatness and majesty are exalted
+- **Wa lā ilāha ghayruka**: none is rightfully worshipped besides You
 
 ---
 
-### 📖 Formula for night prayer
+### 📿 Second formula (for the night prayer)
 
-> **🔵 "O Allah, Lord of Jibril, Mika'il, and Israfil..." 🔵**
+> **🟣 « اللَّهُمَّ رَبَّ جِبْرَائِيلَ وَمِيكَائِيلَ وَإِسْرَافِيلَ، فَاطِرَ السَّمَاوَاتِ وَالْأَرْضِ، عَالِمَ الْغَيْبِ وَالشَّهَادَةِ، أَنْتَ تَحْكُمُ بَيْنَ عِبَادِكَ فِيمَا كَانُوا فِيهِ يَخْتَلِفُونَ، اهْدِنِي لِمَا اخْتُلِفَ فِيهِ مِنَ الْحَقِّ بِإِذْنِكَ، إِنَّكَ تَهْدِي مَنْ تَشَاءُ إِلَىٰ صِرَاطٍ مُسْتَقِيمٍ » 🟣**
 >
-> **🔢 Repetitions:** 🔵 **Once (×1)** — in night prayer
+> **🔢 Repetitions:** 🟢 **Once (×1)** — in the night prayer
+
+**"O Allah, Lord of Jibrīl, Mīkā’īl and Isrāfīl, Creator of the heavens and the earth, Knower of the unseen and the seen, You judge between Your servants in that wherein they used to differ. Guide me, by Your permission, to the truth in that over which they differed: You guide whom You will to a straight path."**
+
+#### 📚 Source
 
 | Source | Reference | Status |
 |--------|-----------|--------|
@@ -109,138 +136,184 @@ After the opening takbir and before Al-Fatiha, it is recommended to say the open
 
 ---
 
-## 🤲 ③ Seeking protection before recitation
+## 🤲 ③ Invocation 3: Seeking refuge before recitation
 
-Before reciting Al-Fatiha or any surah:
+Before reciting al-Fātiḥa or a surah:
 
-> **🟢 "A‘udhu billahi min ash-shaytan ir-rajim" 🟢**
+> **🟢 « أَعُوذُ بِاللَّهِ مِنَ الشَّيْطَانِ الرَّجِيمِ » 🟢**
 >
-> **🔢 Repetitions:** 🟢 **Once (×1)** — before every recitation
+> **🔢 Repetitions:** 🟢 **Once (×1)** — before each recitation
+
+**"I seek refuge in Allah from Satan, the accursed."**
+
+#### 📚 Source
 
 | Source | Reference | Status |
 |--------|-----------|--------|
-| **Qur'an** | An-Nahl: 98 | ✅ Qur'an |
+| **The Noble Qur'an** | An-Naḥl: 98 | ✅ Qur'an |
 
-> **Allah says:** 🟢 "When you recite the Qur'an, seek refuge with Allah from the accursed devil." 🟢
+**Allah says**: ﴿ So when you recite the Qur'an, [first] seek refuge in Allah from Satan, the expelled [from His mercy]. ﴾
 
 ---
 
-## 🤲 ④ Invocation in bowing (Rukū‘)
+## 🤲 ④ Invocation 4: In bowing (Rukū‘)
 
-In bowing, say the obligatory tasbih + recommended invocation:
+In bowing, one says the obligatory tasbih, then the recommended invocation:
 
-### 📖 Obligatory tasbih
+### 📿 The obligatory tasbih
 
-> **🔵 "Subhana Rabbiyal ‘Azim" 🔵**
+> **🔵 « سُبْحَانَ رَبِّيَ الْعَظِيمِ » 🔵**
 >
 > **🔢 Repetitions:** 🔵 **No fixed number: the Prophet ﷺ repeated it (Muslim 772)**
 
+**"Glory be to my Lord, the Most Great."**
+
+#### 📚 Source
+
 | Source | Reference | Status |
 |--------|-----------|--------|
-| **Muslim** | 772 | ✅ Authentic |
+| **Sahih Muslim** | 772 | ✅ Authentic |
 
 ---
 
-### 📖 Recommended invocation in rukū‘
+### 📿 Recommended invocation in rukū‘
 
-> **🟢 "Glory be to You, O Allah, our Lord, and praise be to You. O Allah, forgive me." 🟢**
+> **🟠 « سُبْحَانَكَ اللَّهُمَّ رَبَّنَا وَبِحَمْدِكَ، اللَّهُمَّ اغْفِرْ لِي » 🟠**
 >
-> **🔢 Repetitions:** 🟢 **Once (×1)** — after tasbih
+> **🔢 Repetitions:** 🟢 **Once (×1)** — after the tasbih
+
+**"Glory and praise be to You, O Allah, our Lord. O Allah, forgive me."**
+
+#### 📚 Source
 
 | Source | Reference | Status |
 |--------|-----------|--------|
-| **Bukhari** | 794 | ✅ Authentic |
-| **Muslim** | 484 | ✅ Authentic |
+| **Sahih al-Bukhārī** | 794 | ✅ Authentic |
+| **Sahih Muslim** | 484 | ✅ Authentic |
 
-#### 💎 Merit
+#### 💎 Merit of this invocation
 
-> "The Prophet ﷺ would often say this invocation in his bowing and prostration." [Bukhari & Muslim]
+From ‘Ā’ishah — may Allah be pleased with her:
+
+> **"The Messenger of Allah ﷺ would often say in his bowing and prostration: 'Subḥānaka Allāhumma rabbanā wa biḥamdika, Allāhumma ighfir lī', acting upon the Qur'an."**
+
+[Bukhari & Muslim] — that is, the words of Allah: ﴿ Then exalt [Him] with praise of your Lord and ask forgiveness of Him ﴾
 
 ---
 
-## 🤲 ⑤ Upon rising from bowing
+## 🤲 ⑤ Invocation 5: Rising from rukū‘
 
-When rising from rukū‘:
+When rising from bowing:
 
-### 📖 Imam and individual
+### 📿 Words of the imam and of the one praying alone
 
-> **🟢 "Sami‘a Allahu liman hamidah" 🟢**
+> **🟢 « سَمِعَ اللَّهُ لِمَنْ حَمِدَهُ » 🟢**
 >
 > **🔢 Repetitions:** 🟢 **Once (×1)**
 
-### 📖 All (imam, follower, individual)
+**"Allah hears the one who praises Him."**
 
-> **🟢 "Rabbana wa laka-l-hamd, hamdan kathiran tayyiban mubarakan fihi" 🟢**
+### 📿 Words of everyone (imam, follower, one praying alone)
+
+> **🟠 « رَبَّنَا وَلَكَ الْحَمْدُ، حَمْدًا كَثِيرًا طَيِّبًا مُبَارَكًا فِيهِ » 🟠**
 >
 > **🔢 Repetitions:** 🟢 **Once (×1)**
 
+**"Our Lord, and to You belongs all praise, abundant, good and blessed praise."**
+
+#### 📚 Source
+
 | Source | Reference | Status |
 |--------|-----------|--------|
-| **Bukhari** | 799 | ✅ Authentic |
+| **Sahih al-Bukhārī** | 799 | ✅ Authentic |
 
-#### 💎 Merit
+#### 💎 Merit of this dhikr
 
-> "I saw more than thirty angels rushing to write down this statement." [Bukhari]
+From Rifā‘a ibn Rāfi‘ — may Allah be pleased with him:
+
+> **"We were praying behind the Prophet ﷺ. When he raised his head from bowing, he said: 'Sami‘a Allāhu liman ḥamidah.' A man behind him said: 'Rabbanā wa laka-l-ḥamd, ḥamdan kathīran ṭayyiban mubārakan fīh.' When he finished, he asked: 'Who spoke?' The man said: 'I did.' He said: 'I saw more than thirty angels rushing to be the first to write it down.'"**
+
+[Reported by al-Bukhārī: 799]
 
 ---
 
-## 🤲 ⑥ In prostration (Sujūd)
+## 🤲 ⑥ Invocation 6: In prostration (Sujūd)
 
-Prostration is **the closest a servant is to his Lord**. It is recommended to increase supplications in it.
+Prostration is **when the servant is closest to his Lord**, so it is recommended to supplicate much in it.
 
-### 📖 Obligatory tasbih
+### 📿 The obligatory tasbih
 
-> **🔵 "Subhana Rabbiyal A‘la" 🔵**
+> **🔵 « سُبْحَانَ رَبِّيَ الْأَعْلَى » 🔵**
 >
 > **🔢 Repetitions:** 🔵 **No fixed number: the Prophet ﷺ repeated it (Muslim 772)**
 
+**"Glory be to my Lord, the Most High."**
+
+#### 📚 Source
+
 | Source | Reference | Status |
 |--------|-----------|--------|
-| **Muslim** | 772 | ✅ Authentic |
+| **Sahih Muslim** | 772 | ✅ Authentic |
 
 ---
 
-### 📖 Recommended invocation in sujūd
+### 📿 Recommended invocation in sujūd
 
-> **🟢 "Glory be to You, O Allah, our Lord, and praise be to You. O Allah, forgive me." 🟢**
+> **🟠 « سُبْحَانَكَ اللَّهُمَّ رَبَّنَا وَبِحَمْدِكَ، اللَّهُمَّ اغْفِرْ لِي » 🟠**
 >
 > **🔢 Repetitions:** 🟢 **Once (×1)**
 
+**"Glory and praise be to You, O Allah, our Lord. O Allah, forgive me."**
+
+#### 📚 Source
+
 | Source | Reference | Status |
 |--------|-----------|--------|
-| **Bukhari** | 817 | ✅ Authentic |
-| **Muslim** | 484 | ✅ Authentic |
+| **Sahih al-Bukhārī** | 817 | ✅ Authentic |
+| **Sahih Muslim** | 484 | ✅ Authentic |
 
 ---
 
-### 📖 Additional invocation in sujūd
+### 📿 Additional invocation in sujūd
 
-> **🟢 "Subbuhun Quddusun, Rabbul mala’ikati wa-r-ruh" 🟢**
+> **🟠 « سُبُّوحٌ قُدُّوسٌ، رَبُّ الْمَلَائِكَةِ وَالرُّوحِ » 🟠**
 >
 > **🔢 Repetitions:** 🟢 **Once (×1)**
 
+**"Most Glorified, Most Holy, Lord of the angels and of the Spirit."**
+
+#### 📚 Source
+
 | Source | Reference | Status |
 |--------|-----------|--------|
-| **Muslim** | 487 | ✅ Authentic |
+| **Sahih Muslim** | 487 | ✅ Authentic |
 
-#### 💎 Merit
+#### 💎 Merit of supplicating in prostration
 
-> "The closest a servant is to his Lord is while prostrating. So increase supplications." [Muslim]
+The Messenger of Allah ﷺ said:
+
+> **"The closest a servant is to his Lord is when he is prostrating, so supplicate much."**
+
+[Reported by Muslim: 482]
 
 ---
 
-## 🤲 ⑦ Between the two prostrations
+## 🤲 ⑦ Invocation 7: Between the two prostrations
 
-Between the two prostrations, say:
+Between the two prostrations, one says:
 
-> **🟢 "Rabbi ighfir li, Rabbi ighfir li" 🟢**
+> **🟢 « رَبِّ اغْفِرْ لِي، رَبِّ اغْفِرْ لِي » 🟢**
 >
 > **🔢 Repetitions:** 🟢 **Twice (×2)**
 
+**"My Lord, forgive me; my Lord, forgive me."**
+
+#### 📚 Source
+
 | Source | Reference | Status |
 |--------|-----------|--------|
-| **Abu Dawud** | 874 | ✅ Authentic |
-| **Ibn Majah** | 897 | ✅ Authentic |
+| **Sunan Abī Dāwūd** | 874 | ✅ Authentic |
+| **Sunan Ibn Mājah** | 897 | ✅ Authentic |
 
 ---
 
@@ -248,137 +321,151 @@ Between the two prostrations, say:
 
 ### 📌 Wisdom of these invocations
 
-1. **Adhan invocation:** Connects the heart to prayer from the call
-2. **Opening supplication:** Prepares for humility and Allah’s greatness
-3. **Remembrances of bowing and prostration:** Exalt Allah in every movement
-4. **Supplication in prostration:** The best time to ask Allah
+**1. The Adhan invocation**: connects the heart to the prayer from the call itself
+
+**2. The opening invocation**: brings the worshipper into humility and the glorification of Allah
+
+**3. The remembrances of rukū‘ and sujūd**: exalt Allah in every movement of the prayer
+
+**4. Supplication in prostration**: the best moment to call upon Allah and implore Him
 
 ---
 
 ## 🌍 Practical application
 
-### 📱 How to integrate these invocations in your prayer?
+### 📱 How to integrate these invocations into your prayer?
 
 #### ✅ Before prayer
+
 1. Upon hearing the Adhan → repeat what the muezzin says
 2. After the Adhan → send blessings upon the Prophet ﷺ and say the Adhan invocation
-3. Before takbir → prepare your heart for humility
+3. Before the takbir → prepare your heart for humility
 
 #### ✅ During prayer
-1. After takbir → opening supplication
-2. Before recitation → seeking protection
-3. In bowing → tasbih + invocation
-4. Upon rising → "Sami‘a Allahu liman hamidah"
-5. In prostration → tasbih + increase supplications
-6. Between the two prostrations → "Rabbi ighfir li"
+
+1. After the takbir → opening invocation
+2. Before recitation → seeking refuge
+3. In rukū‘ → tasbih + invocation
+4. When rising → « Sami‘a Allāhu liman ḥamidah »
+5. In sujūd → tasbih + supplicate much
+6. Between the two prostrations → « Rabbi ighfir lī »
 
 ---
 
 ## ⚠️ Mistakes to avoid
 
 ### ❌ Mistakes
-- Not repeating after the muezzin → missing great merit
-- Neglecting the opening supplication → missing a confirmed Sunnah
-- Not supplicating in prostration → missing the best time for supplication
-- Rushing through the movements → harms concentration
+
+- **Not repeating after the muezzin** → losing a great merit
+- **Leaving the opening invocation** → missing a confirmed sunnah
+- **Not supplicating in prostration** → losing the best moment for supplication
+- **Rushing through the positions** → prevents humility
 
 ### ✅ Good practices
+
 - ✅ Repeat after the muezzin attentively
-- ✅ Memorize at least the short opening supplication
-- ✅ Repeat the tasbih in bowing and prostration without rushing
-- ✅ Supplicate as you wish in prostration
-- ✅ Take your time in every position
+- ✅ Memorize at least the short opening invocation
+- ✅ Repeat the tasbih in rukū‘ and sujūd without hurrying
+- ✅ Ask for whatever you wish in prostration
+- ✅ Take your time in each position
 
 ---
 
 ## ❓ Frequently asked questions
 
-**Q1: Can you supplicate only in Arabic during prayer?**
+**Q1: Should one supplicate only in Arabic during prayer?**
 
-**A:** Yes, the obligatory and recommended remembrances are said in Arabic. For personal supplications in prostration, it is allowed to use another language if needed, but Arabic is best.
-
----
-
-**Q2: What if I forget the opening supplication?**
-
-**A:** Nothing to worry about, it is a recommended Sunnah, not an obligation. If you remember it during recitation, do not interrupt the recitation to say it.
+**A:** Yes for **the obligatory and recommended remembrances** of the prayer, which are said in Arabic. For **personal supplication in prostration**, another language is permitted when needed, but **Arabic remains preferable**.
 
 ---
 
-**Q3: Can I ask for anything in prostration?**
+**Q2: What if I forget the opening invocation?**
 
-**A:** Yes, after the obligatory tasbih, it is recommended to ask for any good of this world and the next. Prostration is the best time for acceptance.
+**A:** **Nothing is held against you**: it is a **recommended sunnah**, not an obligation. If you remember it during the recitation, do not interrupt the recitation to say it.
 
 ---
 
-**Q4: How many times to say "Rabbi ighfir li" between the two prostrations?**
+**Q3: Can I ask for whatever I wish in prostration?**
 
-**A:** Ḥudhayfah reports that the Prophet ﷺ would say: "Rabbi ighfir lī, Rabbi ighfir lī" (Abū Dāwūd 874, an-Nasā’ī 1145).
+**A:** **Yes**: after the obligatory tasbih, it is recommended to ask for all the **good of this world and the Hereafter**, for prostration is when one is closest to being answered.
+
+---
+
+**Q4: How many times should I say « Rabbi ighfir lī » between the two prostrations?**
+
+**A:** Ḥudhayfa — may Allah be pleased with him — reports that the Prophet ﷺ would say between the two prostrations: « رَبِّ اغْفِرْ لِي، رَبِّ اغْفِرْ لِي » (Abū Dāwūd 874, an-Nasā’ī 1145).
 
 ---
 
 **Q5: Should the Adhan invocation be said at every call?**
 
-**A:** Yes, it is recommended to say it at every Adhan, whether you are in the mosque or not.
+**A:** **Yes**, it is recommended to say it at every Adhan, whether or not you are going to pray at the mosque.
 
 ---
 
 ## 🎯 Action plan
 
-### 📌 Weekly challenge: Master your prayer invocations
+### 📌 Weekly challenge: Master the invocations of your prayer
 
 #### Week 1
+
 - [ ] Learn the Adhan invocation
-- [ ] Practice repeating after the muezzin
-- [ ] Learn the short opening supplication
+- [ ] Practise repeating after the muezzin
+- [ ] Learn the short opening invocation
 
 #### Week 2
-- [ ] Learn the remembrances of bowing and prostration
-- [ ] Practice tranquility in bowing and prostration
-- [ ] Supplicate as you wish in prostration
+
+- [ ] Learn the remembrances of rukū‘ and sujūd
+- [ ] Practise calmness in rukū‘ and sujūd
+- [ ] Ask for whatever you wish in prostration
 
 #### Week 3
-- [ ] Learn "Rabbi ighfir li"
-- [ ] Learn the invocation upon rising from bowing
-- [ ] Review all invocations
+
+- [ ] Learn « Rabbi ighfir lī »
+- [ ] Learn the invocation when rising from rukū‘
+- [ ] Review all the invocations
 
 ---
 
-## 📝 Essential invocations summary
+## 📝 Summary of the essential invocations
 
-| Invocation | When | Count | Source |
-|------------|------|-------|--------|
-| Repeat after muezzin | At Adhan | According to Adhan | Bukhari & Muslim |
-| Adhan invocation | After Adhan | ×1 | Bukhari: 614 |
-| Opening supplication | After takbir | ×1 | Abu Dawud: 776 |
-| Seeking protection | Before recitation | ×1 | Qur'an |
-| Subhana Rabbiyal ‘Azim | Bowing | Repeated | Muslim: 772 |
-| Sami‘a Allahu liman hamidah | Rising from bowing | ×1 | Bukhari: 799 |
-| Subhana Rabbiyal A‘la | Prostration | Repeated | Muslim: 772 |
-| Rabbi ighfir li | Between prostrations | ×2 | Abu Dawud: 874 |
+| Invocation | When | Number | Source |
+|------------|------|--------|--------|
+| Repeating after the muezzin | At the Adhan | According to the Adhan | Bukhari & Muslim |
+| Adhan invocation | After the Adhan | ×1 | Bukhari: 614 |
+| Opening invocation | After the takbir | ×1 | Abu Dawud: 776 |
+| Seeking refuge | Before recitation | ×1 | Qur'an |
+| Subḥāna rabbiya-l-‘aẓīm | Rukū‘ | Repeated | Muslim: 772 |
+| Sami‘a Allāhu liman ḥamidah | Rising from rukū‘ | ×1 | Bukhari: 799 |
+| Subḥāna rabbiya-l-a‘lā | Sujūd | Repeated | Muslim: 772 |
+| Rabbi ighfir lī | Between the two sujūd | ×2 | Abu Dawud: 874 |
 
 ---
 
 ## 📚 Main references
 
 ### Books of invocations
-- **Fortress of the Muslim** — Sa‘id ibn Wahf al-Qahtani
-- **The Remembrances of Imam Nawawi**
-- **Zad al-Ma‘ad** — Ibn al-Qayyim (prayer chapter)
 
-### Hadith books
-- **Sahih Bukhari** — Book of Adhan
+- **Fortress of the Muslim (Ḥiṣn al-Muslim)** — Sa‘īd ibn Wahf al-Qaḥṭānī
+- **Al-Adhkār** — Imām an-Nawawī
+- **Zād al-Ma‘ād** — Ibn al-Qayyim (chapter on the description of prayer)
+
+### Books of hadith
+
+- **Sahih Bukhari** — Book of the Adhan
 - **Sahih Muslim** — Book of Prayer
 - **Sunan Abu Dawud** — Book of Prayer
-- **Sahih al-Jami‘** — Al-Albani
+- **Ṣaḥīḥ al-Jāmi‘** — Al-Albānī
 
 ---
 
 **And Allah knows best**
 
-**Allahumma a‘inna ‘ala dhikrika wa shukrika wa husni ‘ibadatik**
+**اللَّهُمَّ أَعِنَّا عَلَى ذِكْرِكَ وَشُكْرِكَ وَحُسْنِ عِبَادَتِكَ**
+
+**"O Allah, help us to remember You, to thank You and to worship You in the best way"**
 
 ---
 
-*"Indeed, prayer has been decreed upon the believers a decree of specified times."* [An-Nisa: 103]
+**﴿ Indeed, prayer has been decreed upon the believers a decree of specified times. ﴾** [An-Nisā’: 103]
 `;

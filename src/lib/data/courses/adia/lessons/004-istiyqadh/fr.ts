@@ -40,7 +40,7 @@ export const content = `# 📿 أَدْعِيَةُ الِاسْتِيقَاظِ
 
 D'après Ḥudhayfah — qu'Allah l'agrée :
 
-> Le Prophète ﷺ, lorsqu'il allait se coucher la nuit, disait : **« Bismika Allāhumma amūtu wa aḥyā »**, et lorsqu'il se réveillait, il disait : **« Al-ḥamdu lillāhi alladhī aḥyānā ba'da mā amātanā wa ilayhi an-nushūr »**
+> Le Prophète ﷺ, lorsqu'il allait se coucher, disait : **« Bismika Allāhumma amūtu wa aḥyā »**, et lorsqu'il se levait, il disait : **« Al-ḥamdu lillāhi alladhī aḥyānā ba'da mā amātanā wa ilayhi an-nushūr »**
 
 [Rapporté par al-Bukhārī: 6312]
 
@@ -48,9 +48,18 @@ D'après Ḥudhayfah — qu'Allah l'agrée :
 
 ## 🤲 ② Invocation 2 : Essuyer les Traces du Sommeil
 
-> **🟢 Action : Essuyer les traces du sommeil de son visage avec la main 🟢**
+> **🟢 Essuyer les traces du sommeil de son visage avec la main 🟢**
 >
 > **🔢 Répétitions:** 🟢 **Une fois (×1)**
+
+#### 📚 Source
+
+| Référence | Numéro | Authenticité |
+|-----------|--------|------------|
+| **Sahih al-Bukhārī** | 183 | ✅ Authentique |
+| **Sahih Muslim** | 763 | ✅ Authentique |
+
+D'après Ibn 'Abbās — qu'Allah les agrée :
 
 > Le Prophète ﷺ passa la nuit chez ma tante Maymūnah. Le Prophète ﷺ se leva, **essuya les traces du sommeil de son visage avec sa main**, puis récita les dix derniers versets de la sourate Āl 'Imrān.
 
@@ -70,23 +79,23 @@ D'après Ḥudhayfah — qu'Allah l'agrée :
 
 #### Traduction Française (190-191)
 
-**« Certes, dans la création des cieux et de la terre, et dans l'alternance de la nuit et du jour, il y a des signes pour les doués d'intelligence, qui invoquent Allah debout, assis et couchés sur leurs côtés, et qui méditent sur la création des cieux et de la terre (en disant) : "Notre Seigneur ! Tu n'as pas créé tout cela en vain. Gloire à Toi ! Préserve-nous du châtiment du Feu." »**
+**« En vérité, dans la création des cieux et de la terre, et dans l'alternance de la nuit et du jour, il y a certes des signes pour les doués d'intelligence, qui, debout, assis, couchés sur leurs côtés, invoquent Allah et méditent sur la création des cieux et de la terre (disant) : « Notre Seigneur ! Tu n'as pas créé cela en vain. Gloire à Toi ! Garde-nous du châtiment du Feu. » »** (trad. Hamidullah)
 
 #### 📚 Source
 
 | Référence | Numéro | Authenticité |
 |-----------|--------|------------|
 | **Le Saint Coran** | Āl 'Imrān: 190-200 | ✅ Coran |
-| **Sahih al-Bukhārī** | 183, 4570 | ✅ Authentique |
-| **Sahih Muslim** | 763 | ✅ Authentique |
+| **Sahih al-Bukhārī** | 183, 4569 | ✅ Authentique |
+| **Sahih Muslim** | 256, 763 | ✅ Authentique |
 
-#### 💎 Mérite de Ces Versets
+#### 💎 Regarder le Ciel
 
-Ibn 'Abbās — qu'Allah les agrée — a dit :
+Ibn 'Abbās — qu'Allah les agrée —, qui passait la nuit chez le Prophète ﷺ, rapporte :
 
-> Lorsque le Prophète ﷺ se réveillait, **il essuyait les traces du sommeil de son visage avec sa main, puis récitait les dix derniers versets de la sourate Āl 'Imrān**
+> **« Au dernier tiers de la nuit, il s'assit, regarda le ciel et récita : ﴿ En vérité, dans la création des cieux et de la terre, et dans l'alternance de la nuit et du jour, il y a certes des signes pour les doués d'intelligence ﴾, puis il se leva, fit ses ablutions et se frotta les dents. »**
 
-[Rapporté par al-Bukhārī: 183]
+[Rapporté par al-Bukhārī: 4569]
 
 ---
 
@@ -96,11 +105,13 @@ Ibn 'Abbās — qu'Allah les agrée — a dit :
 
 > **🟢 « لَا إِلَٰهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ، وَهُوَ عَلَىٰ كُلِّ شَيْءٍ قَدِيرٌ، سُبْحَانَ اللَّهِ، وَالْحَمْدُ لِلَّهِ، وَلَا إِلَٰهَ إِلَّا اللَّهُ، وَاللَّهُ أَكْبَرُ، وَلَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللَّهِ » 🟢**
 >
-> **🔢 Répétitions:** 🟢 **Une fois (×1)**
+> **🔢 Répétitions:** 🟢 **Une fois (×1)** — en se réveillant la nuit
 
 #### Traduction Française
 
 **« Il n'y a de divinité digne d'adoration qu'Allah, Seul sans associé. À Lui appartient la royauté, à Lui la louange, et Il est Capable de toute chose. Gloire à Allah, louange à Allah, il n'y a de divinité digne d'adoration qu'Allah, Allah est le Plus Grand, et il n'y a de force ni de puissance qu'en Allah. »**
+
+Puis il dit : **« Allāhumma ighfir lī »** (Ô Allah, pardonne-moi) ou il invoque : **il est exaucé** ; et s'il fait ses ablutions et prie, **sa prière est acceptée**.
 
 #### 📚 Source
 
@@ -110,11 +121,13 @@ Ibn 'Abbās — qu'Allah les agrée — a dit :
 
 #### 💎 Mérite Immense
 
-Le Prophète ﷺ a dit :
+D'après 'Ubādah ibn aṣ-Ṣāmit — qu'Allah l'agrée —, le Prophète ﷺ a dit :
 
-> **« Celui qui se réveille la nuit et dit : "Lā ilāha illā Allāh waḥdahu lā sharīka lah, lahu al-mulku wa lahu al-ḥamdu, wa huwa 'alā kulli shay'in qadīr, subḥān Allāh, wal-ḥamdu lillāh, wa lā ilāha illā Allāh, wa Allāhu akbar, wa lā ḥawla wa lā quwwata illā billāh", puis dit : "Allāhumma ighfir lī" (Ô Allah, pardonne-moi) ou invoque, il sera exaucé. S'il fait ses ablutions et prie, sa prière sera acceptée. »**
+> **« Celui qui se réveille la nuit et dit : "Lā ilāha illā Allāh waḥdahu lā sharīka lah, lahu al-mulku wa lahu al-ḥamdu, wa huwa 'alā kulli shay'in qadīr, al-ḥamdu lillāh, wa subḥān Allāh, wa lā ilāha illā Allāh, wa Allāhu akbar, wa lā ḥawla wa lā quwwata illā billāh", puis dit : "Allāhumma ighfir lī" (Ô Allah, pardonne-moi) ou invoque, il sera exaucé. S'il fait ses ablutions et prie, sa prière sera acceptée. »**
 
 [Rapporté par al-Bukhārī: 1154]
+
+**Ta'ārra** : se réveiller la nuit
 
 ---
 
@@ -154,7 +167,7 @@ Quand le musulman voit un cauchemar ou un rêve qui lui déplaît :
 #### Que faire
 
 1. **Souffler légèrement vers sa gauche trois fois** (un souffle, sans salive)
-2. **Chercher refuge auprès d’Allah contre le diable**
+2. **Chercher refuge auprès d’Allah contre le diable trois fois**
 3. **Se retourner** sur l’autre côté
 4. **Ne le raconter à personne**
 5. **S’il le veut, se lever et prier**
@@ -180,34 +193,37 @@ Et dans une autre version : **« Et qu’il se retourne sur l’autre côté. »
 
 ---
 
-## 🎓 Importance des Invocations du Réveil
+## 🎓 Les Bonnes Manières du Réveil
 
-### 📌 Sagesses des Invocations du Réveil
+### 📌 L'Ordre Prophétique
 
-| Sagesse | Explication |
-|---------|-------------|
-| 🌅 **Gratitude pour la vie** | Remercier Allah d'avoir redonné l'âme |
-| 🔄 **Rappel de la résurrection** | Le réveil ressemble au Jour du Jugement |
-| 📖 **Méditation sur la création** | Réflexion sur les signes d'Allah |
-| 🤲 **Moment d'exaucement** | Entre le sommeil et la prière de Fajr |
-| 💪 **Préparation spirituelle** | Commencer la journée avec Allah |
+| Ordre | Action | Preuve |
+|-------|--------|--------|
+| 1️⃣ | **Essuyer les traces du sommeil du visage** | Geste du Prophète ﷺ (al-Bukhārī 183) |
+| 2️⃣ | **Dire : Al-ḥamdu lillāhi alladhī aḥyānā** | Hadith de Ḥudhayfah (al-Bukhārī 6312) |
+| 3️⃣ | **Regarder le ciel** | Hadith d'Ibn 'Abbās (al-Bukhārī 4569) |
+| 4️⃣ | **Réciter les dix derniers versets de Āl 'Imrān** | Hadith d'Ibn 'Abbās (al-Bukhārī 183) |
+| 5️⃣ | **Faire les ablutions** | Hadith d'Ibn 'Abbās (al-Bukhārī 4569) |
+| 6️⃣ | **Utiliser le siwāk** | « Lorsqu'il se levait la nuit, il se frottait la bouche avec le siwāk » (al-Bukhārī 245, Muslim 255) |
 
 ---
 
-## 🌍 Application Pratique Moderne
+### 📌 Les Trois Sortes de Rêves
 
-### 🛏️ Ordre Suggéré des Invocations du Réveil
+Le Prophète ﷺ a dit :
 
-| Ordre | Invocation | Moment |
-|-------|------------|--------|
-| 1️⃣ | « Al-ḥamdu lillāhi alladhī aḥyānā... » | Immédiatement au réveil |
-| 2️⃣ | Essuyer les traces du sommeil | Avec la main |
-| 3️⃣ | Réciter la fin de Āl 'Imrān | En regardant le ciel |
-| 4️⃣ | « Lā ilāha illā Allāh waḥdahu... » | Avant de se lever |
-| 5️⃣ | Se lever pour les ablutions | Avant le Fajr |
-| 6️⃣ | Prier Qiyām al-Layl | Si on se réveille la nuit |
+> **« Les rêves sont de trois sortes :**
+> **1. le bon rêve, une bonne nouvelle venant d'Allah,**
+> **2. le rêve attristant, qui vient du diable,**
+> **3. le rêve qui vient de ce que l'homme se dit à lui-même. »**
 
-⏱️ **Durée totale** : 3-5 minutes
+[Rapporté par Muslim: 2263]
+
+| Sorte | Origine | Que faire |
+|-------|---------|-----------|
+| **Rêve venant d'Allah** | Allah le Très-Haut | Remercier et louer Allah |
+| **Ce que l'on se dit à soi-même** | Les pensées de la personne | Ne pas s'en soucier |
+| **Venant du diable** | Effrayer et troubler | Souffler et chercher refuge |
 
 ---
 
@@ -215,10 +231,39 @@ Et dans une autre version : **« Et qu’il se retourne sur l’autre côté. »
 
 ### Du Saint Coran
 
-**﴿ الَّذِينَ يَذْكُرُونَ اللَّهَ قِيَامًا وَقُعُودًا وَعَلَىٰ جُنُوبِهِمْ ﴾**
+**﴿ وَهُوَ الَّذِي يَتَوَفَّاكُم بِاللَّيْلِ وَيَعْلَمُ مَا جَرَحْتُم بِالنَّهَارِ ثُمَّ يَبْعَثُكُمْ فِيهِ لِيُقْضَىٰ أَجَلٌ مُّسَمًّى ۖ ثُمَّ إِلَيْهِ مَرْجِعُكُمْ ثُمَّ يُنَبِّئُكُم بِمَا كُنتُمْ تَعْمَلُونَ ﴾**
 
-**« Ceux qui invoquent Allah debout, assis et couchés sur leurs côtés »**
-[Āl 'Imrān: 191]
+**« Et, la nuit, c'est Lui qui prend vos âmes, et Il sait ce que vous avez acquis pendant le jour. Puis Il vous ressuscite le jour afin que s'accomplisse le terme fixé. Ensuite, c'est vers Lui que sera votre retour, et Il vous informera de ce que vous faisiez. »**
+
+[Al-An'ām: 60]
+
+**﴿ اللَّهُ يَتَوَفَّى الْأَنفُسَ حِينَ مَوْتِهَا وَالَّتِي لَمْ تَمُتْ فِي مَنَامِهَا ۖ فَيُمْسِكُ الَّتِي قَضَىٰ عَلَيْهَا الْمَوْتَ وَيُرْسِلُ الْأُخْرَىٰ إِلَىٰ أَجَلٍ مُّسَمًّى ۚ إِنَّ فِي ذَٰلِكَ لَآيَاتٍ لِّقَوْمٍ يَتَفَكَّرُونَ ﴾**
+
+**« Allah reçoit les âmes au moment de leur mort ainsi que celles qui ne meurent pas au cours de leur sommeil. Il retient celles à qui Il a décrété la mort, tandis qu'Il renvoie les autres jusqu'à un terme fixé. Il y a certainement là des preuves pour des gens qui réfléchissent. »**
+
+[Az-Zumar: 42]
+
+---
+
+## 🌍 Application Pratique
+
+### ⏰ La Routine Bénie du Réveil
+
+| Moment | Action | Bénéfice |
+|--------|--------|----------|
+| **Immédiatement** | Al-ḥamdu lillāhi alladhī aḥyānā | Remercier pour le bienfait de la vie |
+| **Ensuite** | Essuyer les traces du sommeil du visage | Chasser la somnolence |
+| **Puis** | Regarder le ciel | Se rappeler la grandeur du Créateur |
+| **Puis** | Réciter la fin de Āl 'Imrān | Méditer le Coran |
+| **Avant le Fajr** | Ablutions et prière | Commencer la journée par l'adoration |
+
+### 📱 Applications Utiles
+
+| Application | Bénéfice |
+|-------------|----------|
+| **Réveil pour le Fajr** | Se réveiller pour la prière du Fajr |
+| **Ḥiṣn al-Muslim** | Lire les invocations du réveil |
+| **Le Saint Coran** | Réciter la fin de Āl 'Imrān |
 
 ---
 
@@ -228,36 +273,52 @@ Et dans une autre version : **« Et qu’il se retourne sur l’autre côté. »
 
 | Erreur | Correction |
 |--------|------------|
-| ❌ Se lever sans invoquer | ✅ Commencer par « Al-ḥamdu lillāh... » |
-| ❌ Consulter le téléphone d'abord | ✅ Invoquer Allah d'abord |
-| ❌ Ne pas méditer sur les versets | ✅ Réfléchir au sens |
-| ❌ Dormir à nouveau sans dhikr | ✅ Faire les invocations |
-| ❌ Négliger la prière de Fajr | ✅ Se préparer immédiatement |
+| ❌ Se réveiller sans dhikr | ✅ Louer Allah dès le réveil |
+| ❌ Ignorer les cauchemars | ✅ Appliquer la Sunna (souffler et chercher refuge) |
+| ❌ Publier ses rêves sur les réseaux sociaux | ✅ Ne pas les raconter, ou seulement à ceux qu'on aime |
+| ❌ Appuyer sur « répéter » du réveil | ✅ Se lever tout de suite |
+| ❌ Faire interpréter ses rêves par des personnes non qualifiées | ✅ Interroger des savants dignes de confiance |
 
 ---
 
 ## ❓ Questions Fréquentes
 
-### « Dois-je dire les invocations chaque fois que je me réveille ? »
+### « Quand dois-je dire l'invocation du réveil ? »
 
-**Réponse** : Oui, que ce soit la nuit, le matin, ou même lors d'une sieste. La Sunna est de toujours commencer par le dhikr.
-
----
-
-### « Que faire si je fais un cauchemar ? »
-
-**Réponse** : 
-1. Cracher légèrement à gauche (3 fois)
-2. Dire : « A'ūdhu billāhi min ash-shayṭān ar-rajīm » (3 fois)
-3. Se tourner sur l'autre côté
-4. Ne pas raconter le rêve
-5. Se lever et prier deux rak'ah si on le souhaite
+**Réponse** : Dès le réveil, que ce soit :
+- pour le Fajr
+- après le sommeil de la nuit
+- après une sieste dans la journée
 
 ---
 
-### « Puis-je réciter uniquement une partie de la fin de Āl 'Imrān ? »
+### « Quelle est la valeur du bon rêve ? »
 
-**Réponse** : Oui, l'essentiel est les versets 190-191 au minimum. Réciter jusqu'à la fin (verset 200) est meilleur.
+**Réponse** : Le Prophète ﷺ a dit :
+
+> **« Le bon rêve est une partie sur quarante-six de la prophétie. »**
+
+[Rapporté par al-Bukhārī: 6989]
+
+---
+
+### « Si je fais un cauchemar, dois-je me lever pour prier ? »
+
+**Réponse** : Il est **recommandé** de se lever et de prier. Le Prophète ﷺ a dit :
+
+> **« Si l'un de vous voit ce qui lui déplaît, qu'il se lève et prie. »**
+
+[Rapporté par Muslim: 2263]
+
+---
+
+### « Est-il permis de faire interpréter ses rêves ? »
+
+**Réponse** : Oui, mais seulement par des savants dignes de confiance. Le Prophète ﷺ a dit :
+
+> **« Le rêve ne se raconte qu'à un savant ou à quelqu'un de bon conseil. »**
+
+[Rapporté par at-Tirmidhī: 2280]
 
 ---
 
@@ -265,51 +326,49 @@ Et dans une autre version : **« Et qu’il se retourne sur l’autre côté. »
 
 ### 📌 Défi de Cette Semaine
 
-**Objectif** : Se réveiller avec les invocations complètes **7 jours** consécutifs.
+**Objectif** : Se réveiller avec les invocations du réveil **7 jours** consécutifs.
 
 ### 📋 Tableau de Suivi
 
-| Jour | ✅ Fait | Heure | Note |
-|------|---------|-------|------|
-| Dimanche | ☐ | __:__ | |
-| Lundi | ☐ | __:__ | |
-| Mardi | ☐ | __:__ | |
-| Mercredi | ☐ | __:__ | |
-| Jeudi | ☐ | __:__ | |
-| Vendredi | ☐ | __:__ | |
-| Samedi | ☐ | __:__ | |
+| Jour | ✅ Invocation dite | Heure | Fajr prié |
+|------|--------------------|-------|-----------|
+| Dimanche | ☐ | __:__ | ☐ |
+| Lundi | ☐ | __:__ | ☐ |
+| Mardi | ☐ | __:__ | ☐ |
+| Mercredi | ☐ | __:__ | ☐ |
+| Jeudi | ☐ | __:__ | ☐ |
+| Vendredi | ☐ | __:__ | ☐ |
+| Samedi | ☐ | __:__ | ☐ |
 
 ---
 
-## 📝 Récapitulatif
+## 📝 Récapitulatif des Invocations du Réveil
 
-| # | Invocation | Nombre | Mérite |
-|---|------------|--------|--------|
-| 1️⃣ | **Al-ḥamdu lillāhi alladhī aḥyānā** | 1 | Gratitude pour la vie |
-| 2️⃣ | **Essuyer les traces du sommeil** | 1 | Sunna prophétique |
-| 3️⃣ | **Fin de Āl 'Imrān (190-200)** | 1 | Méditation et réflexion |
-| 4️⃣ | **Lā ilāha illā Allāh...** | 1 | Exaucement garanti |
-| 5️⃣ | **Invocations selon le rêve** | Variable | Protection ou gratitude |
-
-**⏱️ Durée totale** : Environ 3-5 minutes
+| # | Invocation | Moment |
+|---|------------|--------|
+| 1️⃣ | **Al-ḥamdu lillāhi alladhī aḥyānā** | Dès le réveil |
+| 2️⃣ | **Essuyer les traces du sommeil** | Après le réveil |
+| 3️⃣ | **Fin de Āl 'Imrān** | Après avoir regardé le ciel |
+| 4️⃣ | **Lā ilāha illā Allāh...** | En se réveillant la nuit |
+| 5️⃣ | **Al-ḥamdu lillāh** | En voyant un bon rêve |
+| 6️⃣ | **Souffler et chercher refuge** | En voyant un cauchemar |
 
 ---
 
 ## 📚 Sources et Références
 
-1. **Ṣaḥīḥ al-Bukhārī** — Livre des invocations
-2. **Ṣaḥīḥ Muslim** — Livre de l'évocation et de l'invocation
+1. **Ṣaḥīḥ al-Bukhārī** — Livres des invocations et de l'interprétation des rêves
+2. **Ṣaḥīḥ Muslim** — Livres de l'évocation et des rêves
 3. **Ḥiṣn al-Muslim** — Sa'īd al-Qaḥṭānī
 4. **Al-Adhkār** — An-Nawawī
-5. **Sharḥ Riyāḍ aṣ-Ṣāliḥīn** — Ibn 'Uthaymīn
 
 ---
 
 **واللهُ أعلم**
 
-**اللَّهُمَّ اجْعَلْنَا مِمَّنْ يَذْكُرُكَ قِيَامًا وَقُعُودًا وَعَلَىٰ جُنُوبِهِمْ**
+**﴿ رَبَّنَا مَا خَلَقْتَ هَٰذَا بَاطِلًا سُبْحَانَكَ فَقِنَا عَذَابَ النَّارِ ﴾** [Āl 'Imrān: 191]
 
-**« Ô Allah, fais-nous partie de ceux qui T'invoquent debout, assis et couchés sur leurs côtés »**
+**« Notre Seigneur ! Tu n'as pas créé cela en vain. Gloire à Toi ! Garde-nous du châtiment du Feu. »**
 
 ---
 

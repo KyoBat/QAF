@@ -94,6 +94,15 @@ From 'Ā'ishah — may Allah be pleased with her:
 
 Ibn Mas‘ūd reports that in the evening the Prophet ﷺ said: “Amsaynā wa amsā al-mulku lillāh…”, and in the morning he said the same with “Aṣbaḥnā wa aṣbaḥa al-mulku lillāh”.
 
+#### 💎 Difference Between Morning and Evening
+
+| Time | Wording | Meaning |
+|------|---------|---------|
+| **Morning** | أَصْبَحْنَا | We have entered the morning |
+| **Morning** | خَيْرَ مَا فِي هَٰذَا الْيَوْمِ | The good of this day |
+| **Evening** | أَمْسَيْنَا | We have entered the evening |
+| **Evening** | خَيْرَ مَا فِي هَٰذِهِ اللَّيْلَةِ | The good of this night |
+
 ---
 
 ## 🤲 ④ Invocation 4: A'ūdhu bi-kalimāti Allāh at-tāmmāt (I seek refuge in the perfect words of Allah)
@@ -138,12 +147,21 @@ Abū Hurayra رضي الله عنه reported:
 
 | Reference | Number | Authenticity |
 |-----------|--------|--------------|
-| **Sunan Abī Dāwūd** | 5088 | ✅ Authentic (al-Albānī) |
-| **Sunan at-Tirmidhī** | 3388 | ✅ Ḥasan ṣaḥīḥ |
+| **Sunan Abī Dāwūd** | 5088 | ✅ Authentic |
+| **Sunan at-Tirmidhī** | 3388 | ✅ Good and authentic |
+| **Sunan Ibn Mājah** | 3869 | ✅ Authentic |
 
-#### 💎 Protection from All Harm
+Authenticated by al-Albānī in *Ṣaḥīḥ at-Tirmidhī*.
 
-This invocation provides comprehensive protection from all types of harm in the earth and heavens.
+#### 💎 Protection for the Night
+
+This invocation is said morning and evening, and it is **an impregnable fortress** against all harm.
+
+From 'Uthmān ibn 'Affān — may Allah be pleased with him — the Prophet ﷺ said:
+
+> **« There is no servant who says every morning and every evening: "Bismillāhi alladhī lā yaḍurru ma'a ismihi shay'un fī al-arḍi wa lā fī as-samā', wa huwa as-samī'u al-'alīm" three times, and then anything harms him. »**
+
+[Reported by Abū Dāwūd and at-Tirmidhī, authenticated by al-Albānī]
 
 ---
 
@@ -162,9 +180,15 @@ This invocation provides comprehensive protection from all types of harm in the 
 | **Ṣaḥīḥ al-Bukhārī** | 6306 | ✅ Authentic |
 | **Sunan at-Tirmidhī** | 3393 | ✅ Authentic |
 
-#### 💎 Paradise for the Believer
+#### 💎 The Master of Seeking Forgiveness
 
-The Prophet ﷺ said: "Whoever recites this invocation during the day with firm faith in it, and dies on the same day before the evening, he will be from the people of Paradise; and if somebody recites it at night with firm faith in it, and dies before the morning, he will be from the people of Paradise."
+The Prophet ﷺ said:
+
+> **« The master of seeking forgiveness is to say: "Allāhumma anta rabbī..." [the hadith]. Whoever says it during the day with firm faith in it and dies that day before the evening is among the people of Paradise; and whoever says it at night with firm faith in it and dies before the morning is among the people of Paradise. »**
+
+[Reported by al-Bukhārī: 6306]
+
+**It is said morning and evening.**
 
 ---
 
@@ -216,9 +240,13 @@ Abū Mas'ūd al-Anṣārī رضي الله عنه reported that the Prophet ﷺ 
 | **Ṣaḥīḥ al-Bukhārī** | 6405 | ✅ Authentic |
 | **Ṣaḥīḥ Muslim** | 2691 | ✅ Authentic |
 
-#### 💎 Erasing Sins Like Sea Foam
+#### 💎 Immense Merit
 
-The Prophet ﷺ said: "Whoever says 'Subḥān Allāh wa biḥamdih' one hundred times a day, his sins will be wiped away even if they are like the foam of the sea."
+The Prophet ﷺ said:
+
+> **« Whoever says "Subḥān Allāh wa biḥamdih" one hundred times a day, his sins will be wiped away even if they are like the foam of the sea. »**
+
+[Reported by al-Bukhārī: 6405, Muslim: 2691]
 
 ---
 
@@ -237,9 +265,19 @@ The Prophet ﷺ said: "Whoever says 'Subḥān Allāh wa biḥamdih' one hundred
 | **Sunan Abī Dāwūd** | 5074 | ✅ Authentic |
 | **Sunan Ibn Mājah** | 3871 | ✅ Authentic |
 
+Authenticated by al-Albānī in *Ṣaḥīḥ Abī Dāwūd*.
+
 #### 💎 Comprehensive Well-being
 
-Ibn ‘Umar reports that the Prophet ﷺ never left these words in the morning and the evening. They ask for well-being in this world and the Hereafter, in one’s religion, worldly life, family and wealth, and for protection on every side.
+Ibn ‘Umar reports that the Prophet ﷺ never left these words, in the evening as in the morning. This magnificent supplication includes:
+
+| Request | Meaning |
+|---------|---------|
+| **Well-being in this world and the Hereafter** | Safety from every trial |
+| **Pardon and well-being in religion** | Protection of belief and worship |
+| **Covering one's faults** | Keeping one's secrets and sins hidden |
+| **Calming one's fears** | Serenity in the face of fear |
+| **Protection from the six directions** | Complete protection |
 
 ---
 
@@ -258,7 +296,11 @@ Ibn ‘Umar reports that the Prophet ﷺ never left these words in the morning a
 | **Sunan Abī Dāwūd** | 5067 | ✅ Authentic |
 | **Sunan at-Tirmidhī** | 3392 | ✅ Good and authentic |
 
+Authenticated by al-Albānī in *Ṣaḥīḥ Abī Dāwūd*.
+
 #### 💎 The Triple Refuge
+
+Abū Bakr asked the Prophet ﷺ for words to say in the morning and the evening; he taught him this one, to be said also when lying down to sleep.
 
 | Refuge | Meaning |
 |--------|---------|
@@ -328,7 +370,7 @@ According to Abū Hurayrah — may Allah be pleased with him — the Prophet ﷺ
 | Method | Benefit |
 |--------|---------|
 | **Gathering after 'Aṣr** | Strengthening family bonds |
-| **Group recitation** | Teaching children |
+| **Reciting with the children** | Teaching them |
 | **Taking turns reading** | Everyone participates |
 | **Explaining one meaning daily** | Deep understanding |
 
@@ -379,29 +421,32 @@ According to Abū Hurayrah — may Allah be pleased with him — the Prophet ﷺ
 
 ### « If I forget the evening invocations, can I say them after midnight? »
 
-**Answer**: Yes, they can be made up whenever you remember, but **the best** is to say them at their time.
+**Answer**: Yes, say them as soon as you remember, without making it a habit: **the best** is to say them at their time. For the night portion (ḥizb) that one misses, the Prophet ﷺ indicated that it is made up:
+
+> **« Whoever sleeps through his ḥizb, or part of it, and recites it between the Fajr prayer and the Ẓuhr prayer, it is recorded for him as though he had recited it during the night. »**
+
+[Reported by Muslim: 747]
 
 ---
 
 ### « Should evening invocations be said aloud or silently? »
 
-**Answer**: 
+**Answer**: Silently or in a low voice, as Allah teaches for the remembrance of the morning and the evening:
 
-- **Preferable**: Silently or in a low voice
-- **Aloud**: Permissible for teaching or in a group
+**﴿ And remember your Lord within yourself in humility and in fear without being apparent in speech - in the mornings and the evenings. And do not be among the heedless. ﴾**
+[Al-A'rāf: 205]
+
+They may be said aloud to teach them, for example to one's children.
 
 ---
 
-### « Should Al-Mu'awwidhāt be recited with blowing on the palms? »
+### « Should one blow into the palms when reciting the three surahs? »
 
-**Answer**: ✅ Yes, this is an **established Prophetic practice** found in the two authentic collections (Bukhārī and Muslim).
+**Answer**: Blowing into the palms and wiping them over the body are established **at bedtime** (al-Bukhārī 5017; see Lesson 3). For the evening invocations, the hadith asks to recite the three surahs **three times**, without mentioning blowing:
 
-**The method**:
-1. Join your palms together
-2. Blow into them (light breath without saliva)
-3. Recite the three surahs
-4. Wipe them over your body (head, face, chest)
-5. Repeat three times
+> **« Say "Qul huwa Allāhu aḥad" and the two protecting surahs in the evening and in the morning, three times: they will suffice you against everything. »**
+
+[Reported by Abū Dāwūd: 5082, at-Tirmidhī: 3575]
 
 ---
 
@@ -472,9 +517,9 @@ According to Abū Hurayrah — may Allah be pleased with him — the Prophet ﷺ
 
 **واللهُ أعلم** — **And Allah knows best**
 
-**اللَّهُمَّ انْفَعْنَا بِمَا عَلَّمْتَنَا، وَعَلِّمْنَا مَا يَنْفَعُنَا، وَزِدْنَا عِلْمًا**
+**﴿ وَقُل رَّبِّ زِدْنِي عِلْمًا ﴾** [Ṭā-Hā: 114]
 
-**« O Allah, benefit us with what You have taught us, teach us what benefits us, and increase us in knowledge »**
+**« And say: "My Lord, increase me in knowledge." »**
 
 **رَبَّنَا تَقَبَّلْ مِنَّا إِنَّكَ أَنْتَ السَّمِيعُ الْعَلِيمُ**
 
