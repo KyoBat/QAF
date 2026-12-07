@@ -5,9 +5,9 @@ import json, os, re, sys, unicodedata, subprocess
 AUDIT='/home/karim/ZadAcademy/rabbi-zidni-ilma/scripts/audit-hadith'
 C=os.path.join(AUDIT,'.corpus','ayahs')
 FR={'An-Najm':53,'Al-Hashr':59,'Ta-Ha':20,'Ar-Rum':30,"An-Nisa'":4,'An-Nur':24,"Al-Ma'idah":5,'Al-Hujurat':49,'Al-Baqarah':2,"Al 'Imran":3,
-    "Al-Isra'":17,"Al-Mu'minun":23,'At-Talaq':65,'Al-Ahzab':33,'Al-Mumtahanah':60,'At-Tahrim':66,'Al-Furqan':25}
+    "Al-Isra'":17,"Al-Mu'minun":23,'At-Talaq':65,'Al-Ahzab':33,'Al-Mumtahanah':60,'At-Tahrim':66,'Al-Furqan':25,"Al-An'am":6,'Al-Kahf':18,'Al-Hadid':57,'At-Tawbah':9,'Az-Zumar':39,'Yunus':10,'Al-Ankabut':29,'Ar-Ra\'d':13,'Fussilat':41,'Qaf':50,'Al-Mulk':67,'Al-Asr':103,'Al-Imran':3,'Al-A\'raf':7,'Ibrahim':14,'An-Nahl':16,'Al-Anfal':8,'Yusuf':12,'Luqman':31,'Muhammad':47,'Ash-Shura':42,'Al-Hajj':22,'Al-Insan':76,'At-Taghabun':64,'Ghafir':40,'Al-Hijr':15,'Al-Qasas':28,'Al-Fath':48,'Al-Mujadilah':58,'As-Saff':61}
 EN={'An-Najm':53,'Al-Hashr':59,'Ta-Ha':20,'Ar-Rum':30,'An-Nisa':4,'An-Nur':24,"Al-Ma'idah":5,'Al-Hujurat':49,'Al-Baqarah':2,"Al 'Imran":3,
-    "Al-Isra'":17,"Al-Mu'minun":23,'At-Talaq':65,'Al-Ahzab':33,'Al-Mumtahanah':60,'At-Tahrim':66,'Al-Furqan':25}
+    "Al-Isra'":17,"Al-Mu'minun":23,'At-Talaq':65,'Al-Ahzab':33,'Al-Mumtahanah':60,'At-Tahrim':66,'Al-Furqan':25,"Al-An'am":6,'Al-Kahf':18,'Al-Hadid':57,'At-Tawbah':9,'Az-Zumar':39,'Yunus':10,'Al-Ankabut':29,'Ar-Ra\'d':13,'Fussilat':41,'Qaf':50,'Al-Mulk':67,'Al-Asr':103,'Al-Imran':3,'Al-A\'raf':7,'Ibrahim':14,'An-Nahl':16,'Al-Anfal':8,'Yusuf':12,'Luqman':31,'Muhammad':47,'Ash-Shura':42,'Al-Hajj':22,'Al-Insan':76,'At-Taghabun':64,'Ghafir':40,'Al-Hijr':15,'Al-Qasas':28,'Al-Fath':48,'Al-Mujadilah':58,'As-Saff':61}
 lang=sys.argv[2]; ED='fr.hamidullah' if lang=='fr' else 'en.sahih'
 def strip(s): return ''.join(c for c in unicodedata.normalize('NFKD',s) if not unicodedata.combining(c)).replace('’',"'")
 def letters(s): return re.sub(r'[^a-z0-9]','',strip(s).lower())

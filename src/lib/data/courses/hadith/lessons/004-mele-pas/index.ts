@@ -1,6 +1,6 @@
 /**
- * Sciences du Hadith - Leçon 004: من حسن إسلام المرء تركه ما لا يعنيه
- * Délaisser ce qui ne te concerne pas - L'Excellence de l'Islam
+ * Sciences du Hadith - Leçon 004: إن الله كره لكم قيل وقال
+ * Délaisser ce qui ne te concerne pas
  * Leave What Does Not Concern You
  */
 
@@ -15,7 +15,7 @@ export const lesson004: Lesson = {
   order: 4,
   title: {
     fr: 'Délaisser ce qui ne te concerne pas',
-    ar: 'من حسن إسلام المرء تركه ما لا يعنيه',
+    ar: 'إن الله كره لكم قيل وقال',
     en: 'Leave What Does Not Concern You',
   },
   content: {

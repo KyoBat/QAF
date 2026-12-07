@@ -36,6 +36,8 @@ python3 turath.py page ibnsalah 96                   # texte entier d'une page
 python3 turath.py livres                             # alias : muslim (avec la Muqaddima),
                                                      # bukhari (titres de chapitres), ibnsalah,
                                                      # nukhba, nuzha, siyar, mizan, maqasid, mawduat
+                                                     # jami (Ibn Rajab), fath, nawawi (Sharh Muslim),
+                                                     # adhkar, ahmad (avec al-Arna'ut), tabarani
 ```
 
 `prune.py` : suppressions identiques dans les trois langues, par position (section, ligne
