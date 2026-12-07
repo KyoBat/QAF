@@ -23,7 +23,7 @@ export const content = `# 📜 صَلَاةُ الْكُسُوفِ وَالْخ�
 > عَنْ **عَائِشَةَ** رَضِيَ اللهُ عَنْهَا : le soleil s'éclipsa et le Messager d'Allah ﷺ pria avec les gens :
 > **« فَقَامَ فَأَطَالَ الْقِيَامَ، ثُمَّ رَكَعَ فَأَطَالَ الرُّكُوعَ، ثُمَّ قَامَ فَأَطَالَ الْقِيَامَ وَهُوَ دُونَ الْقِيَامِ الْأَوَّلِ، ثُمَّ رَكَعَ فَأَطَالَ الرُّكُوعَ وَهُوَ دُونَ الرُّكُوعِ الْأَوَّلِ »**
 > *« Il se tint debout longuement, puis s'inclina longuement, puis se releva et se tint debout longuement, moins que la première fois, puis s'inclina longuement, moins que la première inclinaison. »*
-> — Sahih Al-Bukhari (1044) ; Al-Muwaṭṭa' (12, 1)
+> — Sahih Al-Bukhari (1044) ; Al-Muwaṭṭa' 12, 1
 
 ---
 
@@ -137,7 +137,7 @@ export const content = `# 📜 صَلَاةُ الْكُسُوفِ وَالْخ�
 
 ## 💭 Réflexion
 
-> Le jour de la mort de son fils Ibrahim, les gens dirent que le soleil s'était éclipsé pour lui. Le Prophète ﷺ répondit : **« Le soleil et la lune ne s'éclipsent pas pour la mort ni pour la naissance de quelqu'un. Quand vous le voyez, priez et invoquez Allah. »** (Al-Bukhari 1043)
+> Le jour de la mort de son fils Ibrahim, les gens dirent que le soleil s'était éclipsé pour lui. Le Prophète ﷺ répondit : **« Le soleil et la lune ne s'éclipsent pas pour la mort ni pour la vie de quelqu'un. Quand vous le voyez, priez et invoquez Allah. »** (Al-Bukhari 1043)
 
 ---
 

@@ -54,7 +54,7 @@ export const content = `# 📜 سُجُودُ التِّلَاوَةِ وَال�
 
 | Sourate | Source |
 |---------|--------|
-| **An-Najm** (53) | Il récita An-Najm à La Mecque et se prosterna, et ceux qui étaient avec lui (Al-Bukhari 1067) ; 'Umar s'y prosterna aussi (Al-Muwaṭṭa' 15, 15) |
+| **An-Najm** (53) | Il récita An-Najm à La Mecque et se prosterna, et ceux qui étaient avec lui (Al-Bukhari 1067) |
 | **Al-Inshiqaq** (84) et **Al-'Alaq** (96) | Abu Hurayra : « Nous nous sommes prosternés avec le Prophète ﷺ dans “Idha s-sama'u nshaqqat” et “Iqra' bismi rabbik” » (Muslim 578 ; Al-Muwaṭṭa' 15, 12) |
 | **Sad** (38) | Ibn 'Abbas : « Sad n'est pas parmi les prosternations sur lesquelles on insiste, mais j'ai vu le Prophète ﷺ s'y prosterner » (Al-Bukhari 1069) |
 | **Al-Hajj** (22) | Ibn 'Umar se prosternait deux fois dans la sourate Al-Hajj (Al-Muwaṭṭa' 15, 14) |

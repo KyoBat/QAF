@@ -74,7 +74,7 @@ export const content = `# 📜 صَلَاةُ الْجَنَازَةِ — La Pr
 | Situation | Source |
 |-----------|--------|
 | **Takbirat manquées** | Ibn Shihab : il rattrape ce qu'il a manqué (Al-Muwaṭṭa' 16, 16) |
-| **Défunt déjà enterré** | Le Prophète ﷺ pria sur la tombe de la femme qui balayait la mosquée, dont on ne l'avait pas averti (Muslim 956 ; Al-Bukhari 1337) |
+| **Défunt déjà enterré** | Le Prophète ﷺ pria sur la tombe de la personne qui balayait la mosquée (une femme ou un jeune homme, le rapporteur hésite), dont on ne l'avait pas averti (Muslim 956 ; Al-Bukhari 1337) |
 
 ### 🔷 Le Lieu de la Prière
 
@@ -135,7 +135,7 @@ export const content = `# 📜 صَلَاةُ الْجَنَازَةِ — La Pr
 <details>
 <summary>📜 Voir la réponse</summary>
 
-> 💡 **Règle :** Le Prophète ﷺ se fit conduire à la tombe de la femme qui balayait la mosquée et pria sur elle (Muslim 956).
+> 💡 **Règle :** Le Prophète ﷺ se fit conduire à la tombe de la personne qui balayait la mosquée et pria sur elle (Muslim 956).
 
 </details>
 

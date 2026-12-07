@@ -25,7 +25,7 @@ export const content = `# 📜 صَلَاةُ الِاسْتِسْقَاءِ —
 
 > عَنْ **عَبْدِ اللهِ بْنِ زَيْدٍ** رَضِيَ اللهُ عَنْهُ :
 > *« Le Prophète ﷺ sortit vers l'esplanade pour demander la pluie. Il se tourna vers la qibla, retourna son manteau et pria deux rak'at. »*
-> — Sahih Al-Bukhari (1012) ; Muslim (894) ; Al-Muwaṭṭa' (13, 1)
+> — Sahih Al-Bukhari (1012) ; Muslim (894) ; Al-Muwaṭṭa' 13, 1
 
 > عَنْ **أَنَسِ بْنِ مَالِكٍ** رَضِيَ اللهُ عَنْهُ قَالَ: أَصَابَنَا وَنَحْنُ مَعَ رَسُولِ اللهِ ﷺ مَطَرٌ، فَحَسَرَ رَسُولُ اللهِ ﷺ ثَوْبَهُ حَتَّى أَصَابَهُ مِنَ الْمَطَرِ، فَقُلْنَا: يَا رَسُولَ اللهِ، لِمَ صَنَعْتَ هَذَا؟ قَالَ:
 > **« لِأَنَّهُ حَدِيثُ عَهْدٍ بِرَبِّهِ »**
@@ -72,7 +72,6 @@ export const content = `# 📜 صَلَاةُ الِاسْتِسْقَاءِ —
 |---------|--------|
 | **Face à la qibla** | Il retourna son manteau quand il se tourna vers la qibla (Al-Muwaṭṭa' 13, 1 ; Muslim 894) |
 | **Dos aux gens** | Il tourna le dos aux gens, se tourna vers la qibla et invoqua (Al-Bukhari 1025) |
-| **Comment** | Il mit le côté droit de son manteau sur son côté gauche (Al-Bukhari 1027) |
 
 ### 🔷 Lever les Mains
 
@@ -136,7 +135,7 @@ export const content = `# 📜 صَلَاةُ الِاسْتِسْقَاءِ —
 <details>
 <summary>📜 Voir la réponse</summary>
 
-> 💡 **Règle :** Le Prophète ﷺ mit le côté droit de son manteau sur son côté gauche (Al-Bukhari 1027) ; 🟡 Mālik : les gens retournent leur manteau quand l'imam le fait (Al-Muwaṭṭa', livre de la demande de pluie).
+> 💡 **Règle :** Le Prophète ﷺ retourna son manteau en se tournant vers la qibla (Al-Bukhari 1012 ; Muslim 894) ; 🟡 Mālik : les gens retournent leur manteau quand l'imam le fait (Al-Muwaṭṭa', livre de la demande de pluie).
 
 </details>
 
@@ -170,7 +169,7 @@ export const content = `# 📜 صَلَاةُ الِاسْتِسْقَاءِ —
 > Deux, à voix haute (Al-Bukhari 1024).
 
 **Q2 : Qui retourne son manteau ?**
-> Le Prophète ﷺ le fit (Al-Bukhari 1027) ; 🟡 Mālik : les gens le font aussi quand l'imam le fait (Al-Muwaṭṭa', livre de la demande de pluie).
+> Le Prophète ﷺ le fit (Al-Bukhari 1012) ; 🟡 Mālik : les gens le font aussi quand l'imam le fait (Al-Muwaṭṭa', livre de la demande de pluie).
 
 **Q3 : Comment lever les mains ?**
 > Très haut, le dos des mains vers le ciel (Muslim 895).
@@ -208,7 +207,7 @@ export const content = `# 📜 صَلَاةُ الِاسْتِسْقَاءِ —
 
 ## 📚 Sources et Références
 
-1. **Sahih Al-Bukhari** — 1012, 1013, 1014, 1024, 1025, 1027, 1032
+1. **Sahih Al-Bukhari** — 1012, 1013, 1014, 1024, 1025, 1032
 2. **Sahih Muslim** — 894, 895, 898
 3. **Sunan Abu Dawud** — 1169 ; **Jami' At-Tirmidhi** — 558 ; **Sunan An-Nasa'i** — 1521
 4. **Al-Muwaṭṭa'** — Imam Mālik (recension de Yaḥyā), livre de la demande de pluie (13)

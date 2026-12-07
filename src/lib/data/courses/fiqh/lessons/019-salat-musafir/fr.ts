@@ -22,7 +22,7 @@ export const content = `# 📜 صَلَاةُ الْمُسَافِرِ — La Pr
 > عَنْ **عَائِشَةَ** رَضِيَ اللهُ عَنْهَا قَالَتْ:
 > **« فُرِضَتِ الصَّلَاةُ رَكْعَتَيْنِ رَكْعَتَيْنِ فِي الْحَضَرِ وَالسَّفَرِ، فَأُقِرَّتْ صَلَاةُ السَّفَرِ وَزِيدَ فِي صَلَاةِ الْحَضَرِ »**
 > *« La prière a été prescrite deux rak'at deux rak'at, en résidence et en voyage. La prière du voyage a été maintenue ainsi et celle de la résidence a été augmentée. »*
-> — Sahih Muslim (685) ; Al-Bukhari (350) ; Al-Muwaṭṭa' (9, 9)
+> — Sahih Muslim (685) ; Al-Bukhari (350) ; Al-Muwaṭṭa' 9, 9
 
 > عَنْ **ابْنِ عُمَرَ** رَضِيَ اللهُ عَنْهُمَا قَالَ:
 > **« صَحِبْتُ رَسُولَ اللَّهِ ﷺ فَكَانَ لَا يَزِيدُ فِي السَّفَرِ عَلَى رَكْعَتَيْنِ، وَأَبَا بَكْرٍ وَعُمَرَ وَعُثْمَانَ كَذَلِكَ »**
@@ -82,8 +82,7 @@ Le voyageur prie deux rak'at au lieu de quatre (Al-Bukhari 1102). Le Fajr et le 
 
 | Élément | Source |
 |---------|--------|
-| **Ce que faisait Ibn 'Abbas** | Il raccourcissait pour une distance comme celle de La Mecque à Ta'if, à 'Usfan ou à Djeddah (Al-Muwaṭṭa' 9, 17) |
-| **Ce que préférait Mālik** | 🟡 « Cela fait quatre burud, et c'est la distance que je préfère pour raccourcir la prière » (Al-Muwaṭṭa' 9, 17) |
+| **Ce que préférait Mālik** | 🟡 « …quatre burud, et c'est la distance que je préfère pour raccourcir la prière » (Al-Muwaṭṭa' 9, 17) |
 | **Ce que faisait Ibn 'Umar** | Il raccourcissait pour un voyage d'une journée entière (Al-Muwaṭṭa' 9, 15), mais pas pour un seul barid (Al-Muwaṭṭa' 9, 16) |
 
 #### 📌 Quand commence le raccourcissement

@@ -31,7 +31,7 @@ export const content = `# 📜 صَلَاةُ الْمَرِيضِ — La Prièr
 > عَنْ **عَائِشَةَ** رَضِيَ اللهُ عَنْهَا قَالَتْ:
 > **« صَلَّى رَسُولُ اللَّهِ ﷺ فِي بَيْتِهِ وَهُوَ شَاكٍ، فَصَلَّى جَالِسًا »**
 > *« Le Messager d'Allah ﷺ pria dans sa maison alors qu'il était malade : il pria assis. »*
-> — Sahih Al-Bukhari (688) ; Al-Muwaṭṭa' (8, 18)
+> — Sahih Al-Bukhari (688) ; Al-Muwaṭṭa' 8, 18
 
 ---
 
