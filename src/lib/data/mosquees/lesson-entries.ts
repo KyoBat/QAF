@@ -386,9 +386,9 @@ export const lessonEntries: BankEntry[] = [
     lessonId: 'lesson-017',
     kind: 'lesson',
     question: {
-      fr: "Vous arrivez à la mosquée pendant le rukū' de l'imam : cette rak'a compte-t-elle pour vous ? Et à partir de quel moment exact est-elle perdue ?",
-      ar: 'تدخل المسجد والإمامُ راكع: هل تُحسب لك هذه الركعة؟ ومن أيِّ لحظةٍ بالضبط تفوتك؟',
-      en: "You reach the mosque while the imam is in rukū': does that rak'ah count for you? And from exactly which moment is it lost?",
+      fr: "Vous arrivez en retard et l'imam a déjà commencé : faut-il courir, que faire de ce que vous avez manqué, et quand le compléter ? Le Prophète ﷺ lui-même a prié en retardataire.",
+      ar: 'تأتي متأخّرًا وقد شرع الإمام في الصلاة: أتُسرع؟ وماذا تصنع بما فاتك، ومتى تقضيه؟ وقد صلّى النبيُّ ﷺ نفسُه مسبوقًا.',
+      en: "You arrive late and the imam has already started: should you hurry, what do you do with what you missed, and when do you make it up? The Prophet ﷺ himself once prayed as a latecomer.",
     },
   },
   {
@@ -419,9 +419,9 @@ export const lessonEntries: BankEntry[] = [
     lessonId: 'lesson-034',
     kind: 'lesson',
     question: {
-      fr: "Votre esprit s'échappe dès le takbir et revient au salam. Ce n'est pas une fatalité : quelles causes concrètes les savants ont-ils identifiées, et par quoi commencer pour y remédier ?",
-      ar: 'يشرد ذهنُك من التكبيرة ولا يعود إلّا عند السلام. ليس هذا قدرًا محتومًا: فما الأسباب العمليّة التي حدّدها العلماء؟ وبأيِّها تبدأ العلاج؟',
-      en: 'Your mind wanders from the takbir and only returns at the salam. This is not inevitable: what concrete causes did the scholars identify, and where should you start fixing it?',
+      fr: "Votre esprit s'échappe dès le takbir et revient au salam. Ce n'est pas une fatalité : que dit la Sunna de ce qui distrait de la prière, et de ce qui aide à y être présent ?",
+      ar: 'يشرد ذهنُك من التكبيرة ولا يعود إلّا عند السلام. ليس هذا قدرًا محتومًا: فماذا قالت السنّة فيما يَشغَل عن الصلاة، وفيما يُعين على حضور القلب فيها؟',
+      en: 'Your mind wanders from the takbir and only returns at the salam. This is not inevitable: what does the Sunnah say about what distracts from prayer, and what helps you stay present in it?',
     },
   },
   {
