@@ -6,13 +6,17 @@
 
 export const content = `# 📜 La Religion c'est le Conseil Sincère — الدِّينُ النَّصِيحَةُ
 
-> Ce hadith est l'un des **piliers de l'Islam**. An-Nawawī l'a inclus dans ses quarante hadiths car il définit la religion par la **sincérité absolue envers tous**.
+> Koufa, le jour où meurt son gouverneur, al-Mughīra ibn Shu'ba. La ville retient son souffle. Le Compagnon **Jarīr ibn 'Abd Allāh** se lève dans la mosquée, loue Allah, appelle au calme jusqu'à l'arrivée du nouveau gouverneur et demande qu'on prie pour le pardon de l'ancien. Puis il dit : *« Je suis allé trouver le Prophète ﷺ et lui ai dit : "Je te prête allégeance sur l'Islam." Il y a posé une condition : "et le conseil sincère envers tout musulman". C'est sur cela que je lui ai prêté allégeance. Par le Seigneur de cette mosquée, je suis pour vous un conseiller sincère. »* Puis il demanda pardon à Allah et descendit (al-Bukhārī 58). Un seul mot faisait partie de son serment : la naṣīḥa.
 
 ---
 
 ## 📖 Texte du Hadith
 
 ### 🔷 Texte Arabe Vocalisé
+
+عَنْ **تَمِيمٍ الدَّارِيِّ** رَضِيَ اللهُ عَنْهُ أَنَّ النَّبِيَّ ﷺ قَالَ:
+
+**« الدِّينُ النَّصِيحَةُ »** قُلْنَا: لِمَنْ؟ قَالَ: **« لِلَّهِ وَلِكِتَابِهِ وَلِرَسُولِهِ وَلأَئِمَّةِ الْمُسْلِمِينَ وَعَامَّتِهِمْ »**
 
 <div class="scene-box">
 
@@ -24,16 +28,16 @@ export const content = `# 📜 La Religion c'est le Conseil Sincère — الد�
 
 ---
 
-**🔵 Les Compagnons:** Pour qui, ô Messager d'Allah ?
+**🔵 Les Compagnons:** Pour qui ?
 
 ---
 
-**🟢 Le Prophète ﷺ:** 
+**🟢 Le Prophète ﷺ:**
 « **للهِ** — Pour Allah
 **وَلِكِتَابِهِ** — Pour Son Livre
 **وَلِرَسُولِهِ** — Pour Son Messager
 **وَلأَئِمَّةِ الْمُسْلِمِينَ** — Pour les dirigeants des musulmans
-**وَعَامَّتِهِمْ** — Et pour leur masse. »
+**وَعَامَّتِهِمْ** — Et pour l'ensemble des musulmans. »
 
 </div>
 
@@ -46,9 +50,8 @@ export const content = `# 📜 La Religion c'est le Conseil Sincère — الد�
 | **Ṣaḥīḥ Muslim** | 55 | ✅ Authentique |
 | **Sunan Abū Dāwūd** | 4944 | ✅ Authentique |
 | **Sunan an-Nasā'ī** | 4198 | ✅ Authentique |
-| **Musnad Aḥmad** | 16935 | ✅ Authentique |
 
-> 💡 Ce hadith fait partie des **Arba'īn an-Nawawiyyah** (Hadith 7). L'Imam Muslim l'a placé dans le Livre de la Foi, soulignant que la naṣīḥa est une composante essentielle de l'Iman.
+> 💡 An-Nawawī précise que ce hadith n'est pas dans al-Bukhārī : **Tamīm ad-Dārī n'a aucun hadith du Prophète ﷺ dans le Ṣaḥīḥ d'al-Bukhārī, et un seul dans celui de Muslim : celui-ci.**
 
 ---
 
@@ -56,22 +59,21 @@ export const content = `# 📜 La Religion c'est le Conseil Sincère — الد�
 
 ### 📌 Paroles des Savants
 
-| Savant | Citation |
-|--------|----------|
-| **Imam an-Nawawī** رحمه الله | *« Ce hadith est immense, il est le pivot de l'Islam. Certains savants ont dit : l'Islam repose sur quatre hadiths, dont celui-ci. »* — *Sharḥ Ṣaḥīḥ Muslim* |
-| **Ibn Rajab al-Ḥanbalī** رحمه الله | *« Le Prophète ﷺ a résumé toute la religion dans un seul mot : la naṣīḥa. Cela montre son importance capitale. »* — *Jāmi' al-'Ulūm wal-Ḥikam* |
-| **Abū Dāwūd** رحمه الله | *« Ce hadith est l'un des hadiths autour desquels tourne le fiqh de l'Islam. »* — cité par Ibn Rajab |
-| **Al-Khaṭṭābī** رحمه الله | *« La naṣīḥa est un mot qui englobe tout le bien pour celui qui le conseille. C'est la religion elle-même. »* — *Ma'ālim as-Sunan* |
+| Savant | Ce qu'il en dit | Où le lire |
+|--------|-----------------|------------|
+| **Imam an-Nawawī** رحمه الله | *« C'est un hadith d'une immense importance, et c'est sur lui que tourne l'Islam. Quant à ce qu'ont dit des groupes de savants, qu'il serait l'un des quatre hadiths qui rassemblent l'Islam, il n'en est rien : l'Islam tourne sur lui seul. »* | *Sharḥ Ṣaḥīḥ Muslim* |
+| **Al-Khaṭṭābī** رحمه الله | *« La naṣīḥa est un mot qui rassemble tout : il signifie obtenir la part de bien pour celui que l'on conseille. Il n'y a pas, dans la langue arabe, un mot unique qui exprime pleinement ce sens. »* | Cité par an-Nawawī |
+| **Al-Khaṭṭābī** رحمه الله | *« Le sens du hadith est : le pilier de la religion et ce qui la tient debout, c'est la naṣīḥa, comme on dit : "le Hajj, c'est 'Arafa". »* | Cité par an-Nawawī |
+| **Ibn Baṭṭāl** رحمه الله | La naṣīḥa est une **obligation collective** (fard kifāya) : si certains l'accomplissent, les autres en sont dispensés. | Cité par an-Nawawī |
 
 ### 📌 Pourquoi ce Hadith est-il Fondamental ?
 
 | # | Raison | Explication |
 |---|--------|-------------|
-| 1️⃣ | **La religion résumée en un mot** | Naṣīḥa = essence de l'Islam |
+| 1️⃣ | **La religion résumée en un mot** | La naṣīḥa est son pilier |
 | 2️⃣ | **Structure sociale de l'Ummah** | Relation entre tous les niveaux |
 | 3️⃣ | **Sincérité verticale et horizontale** | Envers Allah et envers les créatures |
-| 4️⃣ | **Pilier éthique** | Base de l'intégrité musulmane |
-| 5️⃣ | **Cinq destinataires** | Couverture complète des relations |
+| 4️⃣ | **Cinq destinataires** | Couverture complète des relations |
 
 ---
 
@@ -87,7 +89,7 @@ export const content = `# 📜 La Religion c'est le Conseil Sincère — الد�
 | **لِكِتَابِهِ** | li-kitābihi | Pour Son Livre |
 | **لِرَسُولِهِ** | li-rasūlihi | Pour Son Messager |
 | **لأَئِمَّةِ** | li-a'immati | Pour les dirigeants |
-| **عَامَّتِهِمْ** | 'āmmatihim | Leur commun, l'ensemble |
+| **عَامَّتِهِمْ** | 'āmmatihim | Leur ensemble |
 
 ### 📐 Analyse Grammaticale
 
@@ -97,20 +99,12 @@ export const content = `# 📜 La Religion c'est le Conseil Sincère — الد�
 | **النَّصِيحَةُ** | Khabar (prédicat), marfū' |
 | **للهِ** | Jārr wa-majrūr (préposition + complément) |
 
-### 🔎 Subtilité Linguistique
+### 🔎 Deux images pour un mot (al-Khaṭṭābī)
 
-Le mot **نَصِيحَة** vient de la racine **ن-ص-ح** qui signifie :
-
-1. **Purifier** : نَصَحَ العَسَلَ = purifier le miel de ses impuretés
-2. **Être sincère** : Vouloir le bien pur, sans mélange
-3. **Coudre solidement** : نَصَحَ الثَّوبَ = coudre un vêtement
-
-> La naṣīḥa est donc : **une sincérité pure, sans impureté**, qui **consolide** les liens comme une couture solide.
-
-**La structure « الدِّينُ النَّصِيحَةُ » :**
-
-C'est une **phrase nominale d'identification** (جملة اسمية حصرية). Elle signifie :
-> *« La religion N'EST QUE le conseil sincère »* — c'est son essence même.
+| Origine proposée | Image |
+|------------------|-------|
+| **نَصَحَ الرَّجُلُ ثَوْبَهُ** : coudre son vêtement | Le conseiller **referme les déchirures** de celui qu'il conseille, comme on recoud un vêtement |
+| **نَصَحْتُ الْعَسَلَ** : purifier le miel de sa cire | Le conseiller **purifie sa parole de toute tromperie**, comme on purifie le miel |
 
 ---
 
@@ -118,64 +112,71 @@ C'est une **phrase nominale d'identification** (جملة اسمية حصرية).
 
 ### 🔷 Les Cinq Destinataires de la Naṣīḥa
 
+An-Nawawī rassemble ce qu'en ont dit al-Khaṭṭābī et d'autres savants :
+
 #### 1. Naṣīḥa pour Allah (للهِ)
 
 | Aspect | Application |
 |--------|-------------|
-| **Croire en Son unicité** | Tawḥīd dans l'adoration |
-| **L'adorer sincèrement** | Sans ostentation (riyā') |
-| **L'aimer** | Plus que tout autre |
-| **Le craindre** | Avec espoir en Sa miséricorde |
-| **Obéir à Ses ordres** | Suivre Ses commandements |
-| **Éviter Ses interdits** | S'abstenir des ḥarām |
-| **Se repentir** | Revenir à Lui constamment |
+| **Croire en Lui** | Sans Lui associer quoi que ce soit |
+| **Le décrire par Ses attributs de perfection** | Et Le déclarer exempt de toute imperfection |
+| **Lui obéir** | Et éviter Sa désobéissance |
+| **Aimer et détester pour Lui** | |
+| **Reconnaître Ses bienfaits** | Et L'en remercier |
+| **La sincérité en toute chose** | |
+
+> Al-Khaṭṭābī ajoute : en réalité, ce conseil revient au serviteur lui-même, **car Allah n'a pas besoin du conseil de qui que ce soit**.
 
 #### 2. Naṣīḥa pour Son Livre (لِكِتَابِهِ)
 
 | Aspect | Application |
 |--------|-------------|
-| **Croire en lui** | Parole incréée d'Allah |
-| **Le lire** | Récitation régulière |
-| **Le méditer** | Comprendre ses significations |
-| **L'apprendre** | Mémoriser ce qu'on peut |
-| **L'appliquer** | Mettre en pratique |
-| **L'enseigner** | Le transmettre |
-| **Le défendre** | Contre les interprétations déviantes |
+| **Croire qu'il est la parole d'Allah** | Qu'aucune parole humaine ne lui ressemble |
+| **Le réciter comme il se doit** | Avec recueillement, en prononçant bien ses lettres |
+| **Le défendre** | Contre ceux qui en déforment le sens |
+| **Comprendre ses sciences** | Ses exemples, ses exhortations |
+| **Le mettre en pratique** | S'en tenir à ses règles |
+| **Le faire connaître** | Et appeler à lui |
 
 #### 3. Naṣīḥa pour Son Messager ﷺ (لِرَسُولِهِ)
 
 | Aspect | Application |
 |--------|-------------|
-| **Croire en sa prophétie** | Dernier des Prophètes |
-| **L'aimer** | Plus que soi-même |
-| **Le suivre** | Appliquer sa Sunna |
-| **Le défendre** | Contre les attaques |
-| **Envoyer la ṣalāt sur lui** | Fréquemment |
-| **Étudier sa Sīra** | Connaître sa vie |
-| **Imiter son caractère** | Ses akhlāq exemplaires |
+| **Croire en sa mission** | Et en tout ce qu'il a apporté |
+| **Lui obéir** | Dans ses ordres et ses interdits |
+| **Faire vivre sa Sunna** | La diffuser, l'étudier |
+| **Ne pas parler d'elle sans science** | |
+| **Prendre ses manières** | Et suivre son exemple |
+| **Aimer sa famille et ses Compagnons** | |
 
 #### 4. Naṣīḥa pour les Dirigeants (لأَئِمَّةِ الْمُسْلِمِينَ)
 
 | Aspect | Application |
 |--------|-------------|
-| **Leur obéir dans le bien** | Dans ce qui n'est pas péché |
-| **Les conseiller** | De manière appropriée |
-| **Invoquer pour eux** | Du'ā' pour leur guidance |
-| **Ne pas les diffamer** | Éviter les critiques destructrices |
-| **Leur dire la vérité** | Avec sagesse et respect |
-| **Ne pas se révolter** | Même si injustes |
+| **Les aider dans la vérité** | Et leur obéir en elle |
+| **Les rappeler avec douceur** | Et les informer de ce qu'ils ignorent des droits des musulmans |
+| **Ne pas se soulever contre eux** | Même s'ils commettent une injustice (al-Khaṭṭābī) |
+| **Ne pas les tromper par de faux éloges** | |
+| **Invoquer pour eux** | Qu'Allah les rende vertueux |
 
-#### 5. Naṣīḥa pour le Commun (عَامَّتِهِمْ)
+> Al-Khaṭṭābī signale un autre sens : les « imams » peuvent aussi être les **savants**. Les conseiller, c'est alors accepter ce qu'ils rapportent et penser du bien d'eux.
+
+#### 5. Naṣīḥa pour l'ensemble des musulmans (عَامَّتِهِمْ)
 
 | Aspect | Application |
 |--------|-------------|
-| **Vouloir leur bien** | Sincèrement |
-| **Les conseiller** | Quand ils s'égarent |
-| **Les aider** | Dans leurs besoins |
-| **Leur enseigner** | Ce qu'ils ignorent |
-| **Couvrir leurs défauts** | Ne pas exposer leurs fautes |
-| **Les défendre** | Contre l'injustice |
-| **Aimer pour eux ce qu'on aime pour soi** | Fraternité active |
+| **Les guider vers leur intérêt** | Dans ce monde et dans l'au-delà |
+| **Ne pas leur nuire** | |
+| **Leur enseigner** | Ce qu'ils ignorent de leur religion |
+| **Couvrir leurs défauts** | Et combler leurs manques |
+| **Ordonner le bien et interdire le mal** | Avec douceur et sincérité |
+| **Respecter leurs aînés, être tendre avec leurs jeunes** | |
+| **Ne pas les tromper ni les envier** | |
+| **Aimer pour eux ce qu'on aime pour soi** | Voir la leçon 8 |
+
+### 🔷 Jusqu'où va le devoir de conseiller ?
+
+Ibn Baṭṭāl, cité par an-Nawawī, le précise : la naṣīḥa est obligatoire **selon la capacité**, quand celui qui conseille sait qu'il sera écouté et qu'il ne risque pas de mal pour lui-même. **S'il craint pour lui-même, il a de la latitude.**
 
 ### 🔷 Comment Donner un Bon Conseil
 
@@ -183,31 +184,9 @@ C'est une **phrase nominale d'identification** (جملة اسمية حصرية).
 |--------------------|------------------|
 | En public (humiliation) | En privé |
 | Avec arrogance | Avec humilité |
-| Sans preuve | Avec connaissance |
+| Sans savoir | Avec connaissance |
 | Pour rabaisser | Pour sincèrement aider |
-| Avec colère | Avec douceur |
-| Immédiatement | Au bon moment |
-
----
-
-## 🕌 Positions des Madhāhib
-
-| Madhhab | Position sur la Naṣīḥa | Référence |
-|---------|------------------------|-----------|
-| 🟢 **Ḥanafī** | La naṣīḥa est un devoir (farḍ kifāya) envers les musulmans | *Rad al-Muḥtār* |
-| 🟡 **Mālikī** | Obligation de conseiller celui qui s'égare si on peut | *Al-Mudawwanah* |
-| 🔵 **Shāfi'ī** | La naṣīḥa fait partie des droits mutuels des musulmans | *Al-Majmū'* |
-| 🟣 **Ḥanbalī** | Conseiller en privé est obligatoire, en public est interdit sauf nécessité | *Al-Mughnī* |
-
-### Les Conditions du Conseil
-
-| Condition | Explication |
-|-----------|-------------|
-| **En privé** | Ne pas humilier publiquement |
-| **Avec douceur** | Pas de dureté ni de moquerie |
-| **Avec connaissance** | Ne pas conseiller sur ce qu'on ignore |
-| **Sincérité** | Pour plaire à Allah, pas pour montrer sa supériorité |
-| **Au bon moment** | Choisir le moment propice |
+| Avec dureté | Avec douceur (« avec douceur et sincérité », an-Nawawī) |
 
 ---
 
@@ -215,47 +194,47 @@ C'est une **phrase nominale d'identification** (جملة اسمية حصرية).
 
 ### Du Coran
 
-#### 1. Conseil des Prophètes
+#### 1. Le conseil des Prophètes
 
-> **﴾ أُبَلِّغُكُمْ رِسَالَاتِ رَبِّي وَأَنصَحُ لَكُمْ ﴿**
+> **﴿ أُبَلِّغُكُمْ رِسَالَاتِ رَبِّي وَأَنصَحُ لَكُمْ ﴾**
 >
-> *« Je vous transmets les messages de mon Seigneur et je vous donne le conseil sincère. »*
+> *« Je vous communique les messages de mon Seigneur, et je vous donne conseil sincère »*
 >
-> — **[Al-A'rāf : 62]**
+> — **[Al-A'raf : 62]**
 
 #### 2. Ordonner le Bien
 
-> **﴾ وَلْتَكُن مِّنكُمْ أُمَّةٌ يَدْعُونَ إِلَى الْخَيْرِ وَيَأْمُرُونَ بِالْمَعْرُوفِ وَيَنْهَوْنَ عَنِ الْمُنكَرِ ﴿**
+> **﴿ وَلْتَكُن مِّنكُمْ أُمَّةٌ يَدْعُونَ إِلَى الْخَيْرِ وَيَأْمُرُونَ بِالْمَعْرُوفِ وَيَنْهَوْنَ عَنِ الْمُنكَرِ ﴾**
 >
-> *« Que soit issue de vous une communauté qui appelle au bien, ordonne le convenable et interdit le blâmable. »*
+> *« Que soit issue de vous une communauté qui appelle au bien, ordonne le convenable, et interdit le blâmable. »*
 >
-> — **[Āl 'Imrān : 104]**
+> — **[Al 'Imran : 104]**
 
 ### De la Sunnah
 
-#### Le Meilleur Jihad
+#### Le serment de Jarīr
 
-> **« أَفْضَلُ الْجِهَادِ كَلِمَةُ حَقٍّ عِنْدَ سُلْطَانٍ جَائِرٍ »**
+> *« J'ai prêté allégeance au Messager d'Allah ﷺ sur l'accomplissement de la prière, l'acquittement de la zakât et le conseil sincère envers tout musulman. »*
 >
-> *« Le meilleur jihad est une parole de vérité face à un dirigeant injuste. »*
->
-> — **[Abū Dāwūd (4344), Tirmidhī (2174)]**
+> — **[Al-Bukhārī (57), Muslim (56)]**
 
-#### Le Conseil est en Privé
+#### Une parole juste
 
-> **« مَنْ أَرَادَ أَنْ يَنْصَحَ لِسُلْطَانٍ فَلَا يُبْدِهِ عَلَانِيَةً وَلَكِنْ لِيَأْخُذْ بِيَدِهِ فَيَخْلُوَ بِهِ »**
+> **« أَفْضَلُ الْجِهَادِ كَلِمَةُ عَدْلٍ عِنْدَ سُلْطَانٍ جَائِرٍ »**
 >
-> *« Celui qui veut conseiller un dirigeant, qu'il ne le fasse pas publiquement, mais qu'il prenne sa main et s'isole avec lui. »*
+> *« Le meilleur combat est une parole de justice devant un souverain injuste. »*
 >
-> — **[Aḥmad (15333), Ibn Abī 'Āṣim]**
+> — **[Abū Dāwūd (4344), at-Tirmidhī (2174)]**
 
-#### L'Entraide
+#### Le miroir
 
-> **« الْمُؤْمِنُ مِرْآةُ أَخِيهِ »**
+> **« الْمُؤْمِنُ مِرْآةُ الْمُؤْمِنِ »**
 >
-> *« Le croyant est le miroir de son frère. »*
+> *« Le croyant est le miroir du croyant. »*
 >
 > — **[Abū Dāwūd (4918)]**
+
+> Un miroir montre la tache sans la crier dans la rue, et seulement à celui qui le regarde.
 
 ---
 
@@ -267,15 +246,15 @@ C'est une **phrase nominale d'identification** (جملة اسمية حصرية).
 |-----------|-------------------|-----------------|
 | Quelqu'un poste une erreur | Commenter publiquement | Message privé |
 | Influenceur se trompe | L'attaquer publiquement | Le contacter en privé |
-| Débat théologique | Insultes et moqueries | Discussion respectueuse |
-| Fake news | Partager sans vérifier | Vérifier puis corriger en privé |
+| Débat religieux | Insultes et moqueries | Discussion respectueuse |
+| Fausse nouvelle | Partager sans vérifier | Vérifier puis corriger |
 
 ### 💼 Dans le Milieu Professionnel
 
 | Situation | ❌ Mauvaise naṣīḥa | ✅ Bonne naṣīḥa |
 |-----------|-------------------|-----------------|
-| Collègue fait une erreur | Le dénoncer au chef | L'aider à corriger en privé |
-| Chef prend une mauvaise décision | Se taire par peur | Exprimer son avis respectueusement |
+| Collègue fait une erreur | Le dénoncer pour l'humilier | L'aider à corriger en privé |
+| Chef prend une mauvaise décision | Le flatter | Exprimer son avis respectueusement |
 | Pratique douteuse | Fermer les yeux | Signaler de manière appropriée |
 | Rumeur sur un collègue | Participer | S'abstenir et défendre |
 
@@ -286,7 +265,6 @@ C'est une **phrase nominale d'identification** (جملة اسمية حصرية).
 | Enfant fait une erreur | Crier devant tous | Parler en privé, avec douceur |
 | Conjoint a un défaut | Critiquer devant les autres | Discuter en tête-à-tête |
 | Parent âgé se trompe | Être condescendant | Conseiller avec respect et tendresse |
-| Belle-famille | Parler dans leur dos | Ou se taire, ou parler directement |
 
 ---
 
@@ -296,20 +274,18 @@ C'est une **phrase nominale d'identification** (جملة اسمية حصرية).
 
 | Erreur | Correction |
 |--------|------------|
-| « Je dis la vérité, peu importe comment » | La forme compte autant que le fond |
-| « C'est pour son bien » mais en public | Le bien exige le privé |
-| Conseiller ce qu'on ne pratique pas | Être exemplaire d'abord |
+| « Je dis la vérité, peu importe comment » | Le conseil se donne « avec douceur et sincérité » (an-Nawawī) |
+| « C'est pour son bien », mais en public | Le miroir ne montre la tache qu'à celui qui s'y regarde |
 | Conseiller avec supériorité | L'humilité est essentielle |
-| Insister si le conseil est refusé | Accepter le refus, faire du'ā' |
+| Flatter au lieu de conseiller | « Ne pas les tromper par de faux éloges » (al-Khaṭṭābī) |
 
-### 🔴 Quand NE PAS Conseiller
+### 🔴 Quand le Conseil n'est pas Obligatoire
 
 | Situation | Raison |
 |-----------|--------|
-| On ne connaît pas le sujet | Parler sans connaissance est interdit |
-| La personne est en colère | Attendre le bon moment |
-| En public | Sauf si l'erreur est publique et le mal se propage |
-| Pour se montrer supérieur | L'intention est corrompue |
+| On ne connaît pas le sujet | On ne parle pas de la religion sans science |
+| On craint pour soi | « Il a de la latitude » (Ibn Baṭṭāl) |
+| D'autres l'ont déjà fait | C'est une obligation collective (Ibn Baṭṭāl) |
 
 ---
 
@@ -321,24 +297,16 @@ C'est une **phrase nominale d'identification** (جملة اسمية حصرية).
 |----------|-------------|
 | **Oui, si c'est un mal clair** | Avec douceur et en privé |
 | **Non, si c'est une préférence personnelle** | Chacun ses choix licites |
-| **Juger la situation** | Pesée des intérêts (maṣlaḥa) |
+| **Selon ta capacité** | Ibn Baṭṭāl lie l'obligation à la capacité |
 
 ### « Comment réagir si mon conseil est refusé ? »
 
 | Étape | Action |
 |-------|--------|
 | **Accepter** | Tu as fait ton devoir, le résultat appartient à Allah |
-| **Faire du'ā'** | Invoquer pour sa guidance |
+| **Invoquer** | Pour sa guidance |
 | **Ne pas insister** | Éviter le harcèlement |
 | **Garder le lien** | Ne pas couper la relation |
-
-### « Puis-je critiquer un savant ou un dirigeant publiquement ? »
-
-| Situation | Réponse |
-|-----------|---------|
-| **Erreur privée** | ⛔ Non, conseil en privé |
-| **Erreur publique répandue** | ⚠️ Réfutation académique, sans insulte |
-| **Injustice manifeste** | ⚠️ Avec sagesse et connaissance |
 
 ---
 
@@ -362,16 +330,10 @@ Chaque soir, demande-toi :
 | Destinataire | Question | ✅ / ❌ |
 |--------------|----------|--------|
 | **Allah** | Ai-je été sincère dans mon adoration ? | |
-| **Son Livre** | Ai-je lu/médité le Coran ? | |
+| **Son Livre** | Ai-je lu ou médité le Coran ? | |
 | **Son Messager** | Ai-je suivi une Sunna ? | |
-| **Les dirigeants** | Ai-je invoqué pour eux ou les ai-je diffamés ? | |
+| **Les dirigeants** | Ai-je invoqué pour eux, ou les ai-je flattés ou diffamés ? | |
 | **Les musulmans** | Ai-je voulu sincèrement le bien pour eux ? | |
-
-### 📝 Du'ā'
-
-> **« اللَّهُمَّ اجْعَلْنَا مِنَ النَّاصِحِينَ للهِ وَلِكِتَابِهِ وَلِرَسُولِهِ وَلأَئِمَّةِ الْمُسْلِمِينَ وَعَامَّتِهِمْ »**
->
-> *« Ô Allah, fais de nous des gens sincères envers Toi, envers Ton Livre, envers Ton Messager, envers les dirigeants des musulmans et envers leur ensemble. »*
 
 ---
 
@@ -379,12 +341,11 @@ Chaque soir, demande-toi :
 
 | # | Point |
 |---|-------|
-| 1️⃣ | La religion c'est la naṣīḥa (conseil sincère) |
-| 2️⃣ | 5 destinataires : Allah, Coran, Messager, dirigeants, musulmans |
-| 3️⃣ | Naṣīḥa = sincérité pure + vouloir le bien + conseil approprié |
-| 4️⃣ | Le conseil doit être privé, doux, humble, basé sur la connaissance |
-| 5️⃣ | En ligne comme en personne, les mêmes règles s'appliquent |
-| 6️⃣ | Conseiller ET accepter les conseils avec gratitude |
+| 1️⃣ | La religion, c'est la naṣīḥa : l'Islam tourne sur ce hadith (an-Nawawī) |
+| 2️⃣ | 5 destinataires : Allah, Son Livre, Son Messager, les dirigeants, l'ensemble des musulmans |
+| 3️⃣ | Naṣīḥa = recoudre et purifier : vouloir le bien, sans tromperie |
+| 4️⃣ | Le conseil se donne avec douceur, en privé, avec connaissance |
+| 5️⃣ | C'est une obligation collective, selon la capacité |
 
 ---
 
@@ -392,11 +353,9 @@ Chaque soir, demande-toi :
 
 | Ouvrage | Auteur |
 |---------|--------|
-| **Ṣaḥīḥ Muslim** | Imam Muslim |
-| **Jāmi' al-'Ulūm wal-Ḥikam** | Ibn Rajab al-Ḥanbalī |
+| **Ṣaḥīḥ Muslim** — n° 55 | Imam Muslim |
+| **Ṣaḥīḥ al-Bukhārī** — n° 57, 58 | Imam al-Bukhārī |
 | **Sharḥ Ṣaḥīḥ Muslim** | Imam an-Nawawī |
-| **Ma'ālim as-Sunan** | Al-Khaṭṭābī |
-| **Fatḥ al-Bārī** | Ibn Ḥajar al-'Asqalānī |
 
 ---
 
