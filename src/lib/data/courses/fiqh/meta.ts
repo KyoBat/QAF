@@ -14,9 +14,9 @@ export const fiqhPurificationMeta: CourseMeta = {
     en: 'Fundamentals of Fiqh Al-Ibadat: Purification',
   },
   description: {
-    fr: 'Approfondissez les règles essentielles de la purification selon les quatre écoles juridiques : types d’eaux, impuretés, ablutions et situations particulières.',
-    ar: 'تعرف على أحكام الطهارة بالتفصيل وفق المذاهب الأربعة: أنواع المياه، النجاسات، الوضوء، الغسل والحالات الخاصة.',
-    en: 'Master the essential rulings of purification across the four schools: water categories, impurities, wudu, ghusl, and special cases.',
+    fr: 'Les règles essentielles de la purification, chacune avec sa preuve (Coran, Sunna, Muwaṭṭa’) : eaux, impuretés, ablutions, bain, tayammum, menstrues, récipients, istinja et fitra.',
+    ar: 'أحكام الطهارة الأساسية، كلٌّ منها بدليله من القرآن والسنة والموطأ: المياه، النجاسات، الوضوء، الغسل، التيمم، الحيض، الآنية، الاستنجاء وخصال الفطرة.',
+    en: 'The essential rulings of purification, each with its proof (Qur’an, Sunnah, Muwatta’): water, impurities, wudu, ghusl, tayammum, menstruation, vessels, istinja and the fitra.',
   },
   category: 'fiqh',
   level: 'beginner',
