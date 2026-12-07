@@ -1,11 +1,11 @@
 /**
  * Fiqh - Leçon 028: صلاة النوافل (Les Prières Surérogatoires)
- * Contenu en Français - Approche Multi-Madhhab (Priorité Maliki)
+ * Contenu en Français - version vérifiée (sources : Coran, Bukhari, Muslim, Sunan, Muwatta)
  */
 
 export const content = `# 📜 صَلَاةُ النَّوَافِلِ — Les Prières Surérogatoires
 
-> *« La joie de mes yeux a été placée dans la prière »* — Le Prophète ﷺ ne se contentait jamais du minimum. Les Nawafil sont le chemin vers l'amour d'Allah.
+> Allah a dit : **« Mon serviteur ne cesse de se rapprocher de Moi par les œuvres surérogatoires jusqu'à ce que Je l'aime. »** (Al-Bukhari 6502)
 
 ---
 
@@ -18,298 +18,123 @@ export const content = `# 📜 صَلَاةُ النَّوَافِلِ — Les P
 > — [As-Sajda : 16]
 
 > **﴿ وَمِنَ اللَّيْلِ فَتَهَجَّدْ بِهِ نَافِلَةً لَّكَ عَسَىٰ أَن يَبْعَثَكَ رَبُّكَ مَقَامًا مَّحْمُودًا ﴾**
-> *« Et durant une partie de la nuit, accomplis la prière surérogatoire : peut-être que ton Seigneur te ressuscitera en une position de gloire. »*
+> *« Et de la nuit consacre une partie [avant l'aube] à des Salâts surérogatoires : afin que ton Seigneur te ressuscite en une position de gloire. »*
 > — [Al-Isra : 79]
 
 ### La Sunnah — Le Hadith Qudsi des Nawafil
 
 > عَنْ **أَبِي هُرَيْرَةَ** رَضِيَ اللهُ عَنْهُ قَالَ: قَالَ رَسُولُ اللهِ ﷺ:
-> 
+>
 > **« إِنَّ اللَّهَ قَالَ: مَنْ عَادَى لِي وَلِيًّا فَقَدْ آذَنْتُهُ بِالْحَرْبِ، وَمَا تَقَرَّبَ إِلَيَّ عَبْدِي بِشَيْءٍ أَحَبَّ إِلَيَّ مِمَّا افْتَرَضْتُ عَلَيْهِ، وَمَا يَزَالُ عَبْدِي يَتَقَرَّبُ إِلَيَّ بِالنَّوَافِلِ حَتَّى أُحِبَّهُ، فَإِذَا أَحْبَبْتُهُ كُنْتُ سَمْعَهُ الَّذِي يَسْمَعُ بِهِ، وَبَصَرَهُ الَّذِي يُبْصِرُ بِهِ، وَيَدَهُ الَّتِي يَبْطِشُ بِهَا، وَرِجْلَهُ الَّتِي يَمْشِي بِهَا، وَإِنْ سَأَلَنِي لَأُعْطِيَنَّهُ، وَلَئِنِ اسْتَعَاذَنِي لَأُعِيذَنَّهُ »**
 >
-> *« Allah a dit : Mon serviteur ne se rapproche de Moi par rien de plus aimé que ce que Je lui ai prescrit. Et Mon serviteur ne cesse de se rapprocher de Moi par les actes surérogatoires jusqu'à ce que Je l'aime. Et lorsque Je l'aime, Je suis son ouïe par laquelle il entend, sa vue par laquelle il voit, sa main par laquelle il saisit, et son pied avec lequel il marche. »*
+> *« Allah a dit : Quiconque est hostile à un de Mes alliés, Je lui déclare la guerre. Mon serviteur ne se rapproche de Moi par rien que J'aime davantage que ce que Je lui ai prescrit. Et Mon serviteur ne cesse de se rapprocher de Moi par les œuvres surérogatoires jusqu'à ce que Je l'aime. Et lorsque Je l'aime, Je suis son ouïe par laquelle il entend, sa vue par laquelle il voit, sa main par laquelle il saisit, et son pied avec lequel il marche. S'il Me demande, Je lui donnerai certes, et s'il cherche refuge auprès de Moi, Je le protégerai certes. »*
 > — **Sahih Al-Bukhari (6502)**
-
-### 📚 Référencement (التخريج)
-
-| Source | Numéro | Statut |
-|--------|--------|--------|
-| **Sahih Al-Bukhari** | 1981, 2009, 6502 | ✅ Sahih |
-| **Sahih Muslim** | 728, 720, 1163, 1423 | ✅ Sahih |
-| **Sunan Abu Dawud** | 1297 | ✅ Sahih |
-
----
-
-## 🎓 Paroles des Savants (أقوال العلماء)
-
-> D'après **Umm Ḥabība** رضي الله عنها, le Prophète ﷺ a dit :
-> *« Tout musulman qui prie pour Allah douze rak'at par jour — en dehors des obligatoires — Allah lui bâtit une maison au Paradis. »* — Muslim (728)
-
-> **Ibn al-Qayyim** رحمه الله a écrit dans *Zad al-Ma'ad* :
-> *« La prière de nuit est le secret des pieux. C'est le moment où Allah descend au ciel le plus bas et dit : "Qui M'invoque pour que Je l'exauce ?" »*
-
-> **Imam An-Nawawi** رحمه الله a mentionné :
-> *« Les Nawafil comblent les manques des obligations. Celui qui veut la protection d'Allah qu'il multiplie les prières surérogatoires. »*
 
 ---
 
 ## 🔍 Analyse Linguistique (التحليل اللغوي)
 
-### Tableau de vocabulaire
-
-| Terme Arabe | Translittération | Racine | Définition Technique |
-|-------------|------------------|--------|---------------------|
+| Terme Arabe | Translittération | Racine | Définition |
+|-------------|------------------|--------|------------|
 | **نَوَافِل** | Nawafil (sing. Nafilah) | ن-ف-ل | Prières surérogatoires, supplémentaires |
 | **رَوَاتِب** | Rawatib (sing. Ratibah) | ر-ت-ب | Prières régulières avant/après les obligatoires |
-| **قِيَام اللَّيْل** | Qiyam al-Layl | ق-و-م | Prière de nuit, Tahajjud |
-| **تَهَجُّد** | Tahajjud | ه-ج-د | Prière après avoir dormi |
+| **قِيَام اللَّيْل** | Qiyam al-Layl | ق-و-م | Prière de nuit |
+| **تَهَجُّد** | Tahajjud | ه-ج-د | Prière de la nuit |
 | **وِتْر** | Witr | و-ت-ر | Prière impaire clôturant la nuit |
-| **ضُحَى** | Duha | ض-ح-و | Prière du milieu de matinée |
-| **تَرَاوِيح** | Tarawih | ر-و-ح | Prière de Ramadan après Isha |
+| **ضُحَى** | Duha | ض-ح-و | Prière de la matinée |
+| **تَرَاوِيح** | Tarawih | ر-و-ح | Prière des nuits de Ramadan |
 | **اِسْتِخَارَة** | Istikharah | خ-ي-ر | Prière de consultation |
-
----
-
-## 📚 Explication Détaillée (الشرح المفصل)
-
-### 🔷 Scène Inaugurale : La Maison au Paradis
-
-<div class="scene-box">
-
-**📜 L'Engagement de Umm Habibah — Une maison garantie**
-
-*Umm Habibah رضي الله عنها, l'épouse du Prophète ﷺ, entendit un hadith qui changea sa vie...*
-
-**Le Prophète ﷺ :** « Tout musulman qui prie pour Allah douze rak'at par jour — en dehors des obligatoires — Allah lui construit une maison au Paradis »
-
-*Umm Habibah dit :*
-
-**Umm Habibah :** « Je n'ai plus jamais abandonné ces douze rak'at depuis que je les ai entendues du Messager d'Allah ﷺ »
-
-*Et de nombreux compagnons dirent la même chose...*
-
-**An-Nu'man ibn Salim** : « Je n'ai plus jamais abandonné ces douze rak'at »
-
-**'Amr ibn Aws** : « Je n'ai plus jamais abandonné ces douze rak'at »
-
-</div>
-
-**📍 Source :** Sahih Muslim (728), At-Tirmidhi (415)
-
-> 💡 **Leçon spirituelle :** Une simple pratique quotidienne de 20-30 minutes = une maison éternelle au Paradis !
 
 ---
 
 ## 📊 LES TYPES DE PRIÈRES SURÉROGATOIRES
 
-### 🌟 Catégorie 1 : Les Rawatib (الرواتب) — Les Prières Régulières
-
-#### Définition
-
-Les **Rawatib** sont les prières surérogatoires rattachées aux cinq prières obligatoires.
-
-#### 📋 Les 12 Rak'at Confirmées (Sunna Mu'akkadah)
+### 🌟 Catégorie 1 : Les Rawatib (الرواتب)
 
 <div class="scene-box">
 
-**📜 Le Trésor Quotidien — Construis ta maison maintenant !**
+**📜 La Maison au Paradis**
 
-*Imagine : chaque jour, tu poses 12 briques pour ta maison au Paradis...*
+*Umm Habiba رضي الله عنها, l'épouse du Prophète ﷺ, rapporte qu'il a dit :*
 
-| Prière Obligatoire | Avant | Après | Total |
-|-------------------|-------|-------|-------|
-| **Fajr** | ✅ **2 rak'at** | — | 2 |
-| **Dhuhr** | ✅ **4 rak'at** | ✅ **2 rak'at** | 6 |
-| **Asr** | — | — | 0 |
-| **Maghrib** | — | ✅ **2 rak'at** | 2 |
-| **Isha** | — | ✅ **2 rak'at** | 2 |
-| | | **TOTAL** | **12** |
+**« Tout serviteur musulman qui prie pour Allah, chaque jour, douze rak'at surérogatoires en dehors de l'obligatoire, Allah lui bâtit une maison au Paradis. »**
+
+**Umm Habiba :** « Je ne les ai plus délaissées depuis que je les ai entendues. »
 
 </div>
 
-> 📌 **Hadith de référence :** « مَنْ صَلَّى اثْنَتَيْ عَشْرَةَ رَكْعَةً فِي يَوْمٍ وَلَيْلَةٍ بُنِيَ لَهُ بِهِنَّ بَيْتٌ فِي الْجَنَّةِ » — Muslim 728
+**📍 Source :** Sahih Muslim (728)
 
-#### 🎯 Détails de Chaque Ratibah
+| Prière Obligatoire | Avant | Après |
+|-------------------|-------|-------|
+| **Fajr** | 2 rak'at | — |
+| **Dhuhr** | 4 rak'at | 2 rak'at |
+| **Maghrib** | — | 2 rak'at |
+| **Isha** | — | 2 rak'at |
 
-**1️⃣ Les 2 Rak'at avant Fajr (سنة الفجر)**
+**📍 Source du détail :** At-Tirmidhi (415)
+
+| Élément | Source |
+|---------|--------|
+| **Ce que retenait Ibn 'Umar** | Deux rak'at avant le Dhuhr, deux après, deux après le Maghrib chez lui, deux après le 'Isha chez lui, et deux avant le Fajr — Al-Bukhari (1180) |
+| **Quatre avant le Dhuhr** | 'Aisha : il ne délaissait pas quatre rak'at avant le Dhuhr ni deux avant le Fajr — Al-Bukhari (1182) |
+| **Quatre avant et quatre après le Dhuhr** | « Celui qui préserve quatre rak'at avant le Dhuhr et quatre après, Allah l'interdit au Feu » — Abu Dawud (1269), At-Tirmidhi (428) |
+
+#### Les 2 Rak'at avant le Fajr
+
+| Élément | Source |
+|---------|--------|
+| **Leur valeur** | « Les deux rak'at du Fajr sont meilleures que ce monde et ce qu'il contient » — Muslim (725) |
+| **La récitation** | Il y récitait « Qul ya ayyuha al-kafirun » et « Qul huwa Allahu ahad » — Muslim (726) |
+| **Après elles** | Après les deux rak'at du Fajr, il s'allongeait sur le côté droit — Al-Bukhari (1160) |
+| **Si l'iqama est faite** | « Quand l'iqama est faite, pas de prière sauf l'obligatoire » — Muslim (710) |
+
+---
+
+### 🌙 Catégorie 2 : Qiyam al-Layl (قيام الليل)
 
 <div class="scene-box">
 
-**📜 La Sunna la Plus Importante**
+**📜 La Descente Divine**
 
-*Aisha رضي الله عنها rapporte :*
+*Le Prophète ﷺ a dit : Notre Seigneur descend chaque nuit au ciel le plus bas, quand il reste le dernier tiers de la nuit, et dit :*
 
-**Le Prophète ﷺ :** « Les deux rak'at avant Fajr sont meilleures que ce monde et tout ce qu'il contient »
-
-</div>
-
-**📍 Source :** Muslim (725)
-
-| Aspect | Détail |
-|--------|--------|
-| **Statut** | Sunna Mu'akkada (la plus insistée) |
-| **Mérite** | Plus précieuses que le monde entier ! |
-| **Récitation** | Courte (Qul ya ayyuha al-kafirun + Qul huwa Allahu ahad) |
-| **Particularité** | Le Prophète ﷺ ne les abandonnait jamais, même en voyage |
-| **Position** | Légère (s'allonger sur le côté droit après est Sunna) |
-
-> ⚠️ **Important :** Si l'iqama est prononcée, ne les prie pas. Prie d'abord Fajr en groupe, puis rattrape-les après le lever du soleil.
-
----
-
-**2️⃣ Les 4 Rak'at avant Dhuhr (سنة الظهر القبلية)**
-
-<div class="scene-box">
-
-**📜 La Protection du Feu**
-
-*Le Prophète ﷺ dit :*
-
-**Le Prophète ﷺ :** « Celui qui prie avec constance quatre rak'at avant Dhuhr et quatre après, Allah l'interdit au Feu »
-
-</div>
-
-**📍 Source :** Abu Dawud (1269), At-Tirmidhi (428) — ✅ Authentifié par Al-Albani
-
-| Aspect | Détail |
-|--------|--------|
-| **Nombre** | 4 rak'at (2+2 avec taslim entre) |
-| **Mérite** | Protection contre le Feu |
-| **Temps** | Après l'adhan du Dhuhr, avant l'iqama |
-
----
-
-**3️⃣ Les 2 Rak'at après Dhuhr (سنة الظهر البعدية)**
-
-| Aspect | Détail |
-|--------|--------|
-| **Nombre** | 2 rak'at |
-| **Mérite** | Fait partie des 12 maison au Paradis |
-| **Pratique du Prophète** | Ne les abandonnait presque jamais |
-
----
-
-**4️⃣ Les 2 Rak'at après Maghrib (سنة المغرب)**
-
-<div class="scene-box">
-
-**📜 La Pratique du Prophète ﷺ**
-
-*Ibn Umar رضي الله عنه rapporte :*
-
-« Le Prophète ﷺ priait deux rak'at **chez lui** après Maghrib »
-
-*'Aisha رضي الله عنها ajoute que le Prophète ﷺ s'empressait de les accomplir dès son retour de la mosquée.*
-
-</div>
-
-**📍 Source :** Bukhari (1180), Muslim (729)
-
-| Aspect | Détail |
-|--------|--------|
-| **Lieu préférable** | À la maison (comme toutes les Sunna) |
-| **Temps** | Juste après le salam de Maghrib |
-| **Mérite** | Fait partie des 12 |
-
----
-
-**5️⃣ Les 2 Rak'at après Isha (سنة العشاء)**
-
-| Aspect | Détail |
-|--------|--------|
-| **Nombre** | 2 rak'at |
-| **Lieu** | À la maison de préférence |
-| **Note** | Avant le Witr |
-
----
-
-#### 📌 Avis des 4 Écoles sur les Rawatib
-
-| École | Avant Fajr | Avant Dhuhr | Après Dhuhr | Après Maghrib | Après Isha |
-|-------|------------|-------------|-------------|---------------|------------|
-| 🟡 **Maliki** | 2 ⭐ | (4) | (2) | 2 | 2 |
-| 🟢 **Hanafi** | 2 | 4 | 2 | 2 | 2 |
-| 🔵 **Shafi'i** | 2 | 2 | 2 | 2 | 2 |
-| 🟣 **Hanbali** | 2 | 2 (ou 4) | 2 | 2 | 2 |
-
-> 💡 **Précision Malikite :** Le hadith des 12 Rawatib est rapporté par Muslim (728) ; il ne figure pas dans *Al-Muwatta'*. Les 6 rak'at (2+2+2) sont les plus insistées, mais les 12 restent recommandées. Le ⭐ indique les plus mu'akkada, les (parenthèses) les recommandées sans insistance particulière.
-
----
-
-### 🌙 Catégorie 2 : Qiyam al-Layl / Tahajjud (قيام الليل)
-
-<div class="scene-box">
-
-**📜 Le Secret des Élus — La Prière de la Nuit**
-
-*Il est 3h du matin...*
-
-*Pendant que le monde dort, un croyant se lève...*
-
-*Il fait ses ablutions avec de l'eau froide...*
-
-*Il se tient debout devant Allah, seul dans l'obscurité...*
-
-**Allah** (descendant au ciel le plus bas) : **« Qui M'invoque pour que Je l'exauce ? Qui Me demande pour que Je lui donne ? Qui demande Mon pardon pour que Je lui pardonne ? »**
-
-*Le serviteur pleure... supplie... récite le Coran...*
-
-*C'est le moment où les invocations ne sont jamais refusées.*
+**« Qui M'invoque, que Je l'exauce ? Qui Me demande, que Je lui donne ? Qui Me demande pardon, que Je lui pardonne ? »**
 
 </div>
 
 **📍 Source :** Bukhari (1145), Muslim (758)
 
----
-
 #### 📖 Éloge Coranique du Qiyam
 
-| Verset | Sourate | Signification |
-|--------|---------|---------------|
-| **﴿ تَتَجَافَىٰ جُنُوبُهُمْ عَنِ الْمَضَاجِعِ ﴾** | As-Sajda : 16 | « Ils s'arrachent de leurs lits » |
-| **﴿ كَانُوا قَلِيلًا مِّنَ اللَّيْلِ مَا يَهْجَعُونَ ﴾** | Adh-Dhariyat : 17 | « Ils dormaient peu la nuit » |
-| **﴿ وَالْمُسْتَغْفِرِينَ بِالْأَسْحَارِ ﴾** | Al-Imran : 17 | « Ceux qui demandent pardon aux dernières heures de la nuit » |
+| Verset | Sourate |
+|--------|---------|
+| **﴿ تَتَجَافَىٰ جُنُوبُهُمْ عَنِ الْمَضَاجِعِ ﴾** — « Ils s'arrachent de leurs lits » | As-Sajda : 16 |
+| **﴿ كَانُوا قَلِيلًا مِّنَ اللَّيْلِ مَا يَهْجَعُونَ ﴾** — « Ils dormaient peu, la nuit » | Adh-Dhariyat : 17 |
+| **﴿ وَالْمُسْتَغْفِرِينَ بِالْأَسْحَارِ ﴾** — « Et ceux qui implorent pardon juste avant l'aube » | Al-Imran : 17 |
 
----
-
-#### 🕌 Comment le Prophète Priait Tahajjud
+#### 🕌 Comment le Prophète ﷺ priait la nuit
 
 <div class="scene-box">
 
-**📜 La Nuit de 'Aisha — Témoignage oculaire**
+**📜 Le témoignage de 'Aisha**
 
-*'Aisha رضي الله عنها décrit :*
+*'Aisha : il ne dépassait pas onze rak'at, en Ramadan ni en dehors* (Al-Bukhari 1147).
 
-**'Aisha :** « Le Prophète ﷺ priait **onze rak'at** la nuit. Il prolongeait tellement qu'il priait debout jusqu'à ce que ses pieds enflent. »
+*Il priait la nuit jusqu'à ce que ses pieds se fendillent. 'Aisha lui dit : « Pourquoi fais-tu cela, ô Messager d'Allah, alors qu'Allah t'a pardonné tes péchés passés et futurs ? »*
 
-**Je lui dis :** « Ô Messager d'Allah, pourquoi te fatigues-tu autant alors qu'Allah t'a pardonné tes péchés passés et futurs ? »
-
-**Le Prophète ﷺ :** **« أَفَلَا أَكُونُ عَبْدًا شَكُورًا » — « Ne devrais-je pas être un serviteur reconnaissant ? »**
+**Le Prophète ﷺ :** **« Ne devrais-je pas aimer être un serviteur reconnaissant ? »**
 
 </div>
 
 **📍 Source :** Bukhari (1147) pour les onze rak'at ; Bukhari (4837), Muslim (2820) pour le dialogue
 
----
-
-#### 📋 Méthode Pratique pour Qiyam al-Layl
-
-| Étape | Description | Détail |
-|-------|-------------|--------|
-| **1. Temps** | Dernier tiers de la nuit | Calculer : entre minuit et Fajr, diviser par 3 |
-| **2. Début** | 2 rak'at légères | « اللَّهُمَّ لَكَ الْحَمْدُ أَنْتَ نُورُ السَّمَاوَاتِ » (Bukhari 1120) |
-| **3. Prolonger** | 4 à 8 rak'at (2 par 2) | Récitation longue, inclination/prosternation prolongées |
-| **4. Clôture** | 1 rak'a de Witr | Avec Dua al-Qunut |
-
----
-
-#### 💎 Mérites Immenses du Qiyam
-
-| Mérite | Hadith | Source |
-|--------|--------|--------|
-| **Meilleure prière après les obligatoires** | « أَفْضَلُ الصَّلَاةِ بَعْدَ الْفَرِيضَةِ صَلَاةُ اللَّيْلِ » | Muslim 1163 |
-| **Honneur du croyant** | « شَرَفُ الْمُؤْمِنِ قِيَامُ اللَّيْلِ » | Fragment d'un hadith de Sahl ibn Sa'd — al-Hākim, aṭ-Ṭabarānī ; hasan selon al-Albānī |
-| **Cause d'expiation** | « عَلَيْكُمْ بِقِيَامِ اللَّيْلِ فَإِنَّهُ دَأْبُ الصَّالِحِينَ قَبْلَكُمْ » | Tirmidhi 3549 — faible selon al-Albānī |
+| Élément | Source |
+|---------|--------|
+| **Deux par deux** | « La prière de la nuit est deux par deux ; quand l'un de vous craint l'aube, qu'il prie une rak'a qui rendra impair ce qu'il a prié » — Al-Bukhari (990) |
+| **Son invocation en se levant la nuit** | « Allahumma laka al-hamd, anta nur as-samawati wa al-ard… » — Al-Bukhari (1120) |
+| **La meilleure prière après l'obligatoire** | « La meilleure prière après l'obligatoire est la prière de la nuit » — Muslim (1163) |
+| **Celui qui est fatigué** | « Celui qui prie assis a la moitié de la récompense de celui qui prie debout » — Al-Bukhari (1115) |
 
 ---
 
@@ -317,194 +142,65 @@ Les **Rawatib** sont les prières surérogatoires rattachées aux cinq prières 
 
 <div class="scene-box">
 
-**📜 L'Aumône de Tes 360 Articulations**
+**📜 L'Aumône de Chaque Articulation**
 
-*Le Prophète ﷺ enseigne une pratique étonnante :*
-
-**Le Prophète ﷺ :** « Chaque matin, pour chacune de tes 360 articulations, une aumône est due. »
-
-**Les Compagnons :** *[inquiets]* « Comment faire, ô Messager d'Allah ? »
-
-**Le Prophète ﷺ :** **« Deux rak'at que tu pries au Duha te suffisent »**
+**Le Prophète ﷺ :** « Chaque matin, une aumône est due pour chaque articulation de l'un de vous : chaque tasbih est une aumône, chaque tahmid est une aumône… et deux rak'at que l'on prie au Duha suffisent pour tout cela. »
 
 </div>
 
-**📍 Source :** Abu Dawud (5242, hadith de Burayda : les 360 articulations et la question des Compagnons) ; sens proche chez Muslim (720)
+**📍 Source :** Muslim (720)
 
----
-
-#### ⏰ Temps de Salat ad-Duha
-
-| Début | Pic | Fin |
-|-------|-----|-----|
-| 15 min après lever du soleil | Quand le soleil monte et chauffe | Avant le Zawwal (midi) |
-| ☀️ | 🔥 **Moment préférable** | ⏰ |
-
-> 💡 **Temps optimal :** Quand le soleil est haut et qu'il commence à faire chaud (environ 10h-11h)
-
----
-
-#### 📊 Nombre de Rak'at
-
-| Avis | École/Savant | Nombre |
-|------|--------------|--------|
-| Minimum | Consensus | 2 rak'at |
-| Modéré | Majorité | 4 rak'at |
-| Maximum | Ibn Umar | 8 rak'at |
-
-**Hadith :** « لَا يُحَافِظُ عَلَى صَلَاةِ الضُّحَى إِلَّا أَوَّابٌ » — « Seul celui qui se repent beaucoup préserve Salat ad-Duha » (Ibn Khuzayma, al-Hākim ; jugé hasan par al-Albānī)
-
----
-
-#### 🎁 Les Immenses Mérites
-
-| Mérite | Détail |
-|--------|--------|
-| **Aumône pour 360 articulations** | Te dispense de 360 aumônes quotidiennes |
-| **Conseillée par le Prophète** | Fait partie des trois choses conseillées à Abu Hurayra |
-| **Pratique des Awwabin** | « Seul celui qui revient beaucoup à Allah la préserve » |
+| Élément | Source |
+|---------|--------|
+| **Son moment** | « La prière des awwabin, c'est quand les petits des chamelles sentent la chaleur » — Muslim (748) |
+| **Recommandée à Abu Hurayra** | Le Prophète ﷺ lui recommanda trois choses : jeûner trois jours par mois, les deux rak'at du Duha, et le Witr avant de dormir — Al-Bukhari (1981), Muslim (721) |
 
 ---
 
 ### 🌟 Catégorie 4 : Salat al-Witr (صلاة الوتر)
 
-<div class="scene-box">
-
-**📜 L'appel aux gens du Coran**
-
-*'Alî رضي الله عنه rapporte que le Prophète ﷺ a dit :*
-
-**« يَا أَهْلَ الْقُرْآنِ أَوْتِرُوا، فَإِنَّ اللَّهَ وِتْرٌ يُحِبُّ الْوِتْرَ »** — « Ô gens du Coran, priez le Witr, car Allah est Unique (Witr) et Il aime le Witr. »
-
-*(Abû Dâwûd 1416 ; jugé authentique par al-Albânî)*
-
-</div>
-
----
-
-#### 📖 Statut Juridique — ⚠️ DIVERGENCE
-
-| École | Statut | Preuve |
-|-------|--------|--------|
-| 🟡 **Maliki** | **Sunna Mu'akkada** | Pratique constante du Prophète |
-| 🟢 **Hanafi** | **WAJIB** (mais pas Fard) | « الْوِتْرُ حَقٌّ » (Abu Dawud) |
-| 🔵 **Shafi'i** | Sunna Mu'akkada | Idem Maliki |
-| 🟣 **Hanbali** | Sunna Mu'akkada | Mais proche du wajib |
-
-> ⚠️ **Précision Hanafite :** Wajib ≠ Fard. Le Wajib est inférieur au Fard : celui qui nie le Witr n'est pas kâfir (contrairement à celui qui nie les 5 prières), mais son abandon délibéré est un péché.
-
-> 💡 **Consensus des 4 écoles :** Même si divergence sur le statut exact, tous s'accordent que le Witr ne doit JAMAIS être abandonné délibérément.
-
----
-
-#### 🎯 Le Meilleur Moment
-
-**Hadith :** « اجْعَلُوا آخِرَ صَلَاتِكُمْ بِاللَّيْلِ وِتْرًا » — « Faites du Witr la dernière de vos prières de la nuit » (Bukhari 998)
-
-| Situation | Recommandation |
-|-----------|----------------|
-| **Tu fais Qiyam al-Layl** | Prie Witr à la fin de la nuit |
-| **Tu ne fais pas Qiyam** | Prie Witr après Isha avant de dormir |
-| **Tu as un doute** | Prie Witr après Isha (sécurité) |
-
----
-
-#### 📊 Nombre de Rak'at
-
-| Nombre | Statut | Détail |
-|--------|--------|--------|
-| **1 rak'a** | ✅ Valide | Minimum acceptable |
-| **3 rak'at** | ⭐ Bien | 2+1 ou 3 d'affilée avec un seul tashahhud |
-| **5 rak'at** | ⭐⭐ Mieux | Sans s'asseoir sauf à la fin |
-| **7 rak'at** | ⭐⭐ Mieux | Idem |
-| **9 rak'at** | ⭐⭐⭐ | Avec tashahhud au 8ème et 9ème |
-| **11 rak'at** | ⭐⭐⭐ Meilleur | Pratique la plus fréquente du Prophète |
-
----
+| Élément | Source |
+|---------|--------|
+| **La dernière prière de la nuit** | « Faites du Witr la dernière de vos prières de la nuit » — Al-Bukhari (998) |
+| **Au début ou à la fin de la nuit** | « Celui qui craint de ne pas se lever à la fin de la nuit, qu'il fasse le Witr au début ; et celui qui espère se lever à la fin, qu'il le fasse à la fin de la nuit, car la prière de la fin de la nuit a des témoins, et c'est meilleur » — Muslim (755) |
+| **Une seule rak'a pour clore** | « …qu'il prie une rak'a qui rendra impair ce qu'il a prié » — Al-Bukhari (990) |
+| **Pas deux Witr la même nuit** | « Pas deux Witr en une nuit » — Abu Dawud (1439), At-Tirmidhi (470) |
 
 #### 🤲 Dua al-Qunut (dans le Witr)
 
 <div class="scene-box">
 
-**📜 L'Invocation du Witr**
+*Al-Hasan ibn 'Ali رضي الله عنهما : « Le Messager d'Allah ﷺ m'a appris des paroles à dire dans le Witr :*
 
-*Al-Hasan ibn Ali رضي الله عنه rapporte :*
+**اللَّهُمَّ اهْدِنِي فِيمَنْ هَدَيْتَ، وَعَافِنِي فِيمَنْ عَافَيْتَ، وَتَوَلَّنِي فِيمَنْ تَوَلَّيْتَ، وَبَارِكْ لِي فِيمَا أَعْطَيْتَ، وَقِنِي شَرَّ مَا قَضَيْتَ، إِنَّكَ تَقْضِي وَلَا يُقْضَى عَلَيْكَ، وَإِنَّهُ لَا يَذِلُّ مَنْ وَالَيْتَ، تَبَارَكْتَ رَبَّنَا وَتَعَالَيْتَ**
 
-« Le Messager d'Allah ﷺ m'a appris des paroles à dire dans le Witr :
-
-**اللَّهُمَّ اهْدِنِي فِيمَنْ هَدَيْتَ، وَعَافِنِي فِيمَنْ عَافَيْتَ، وَتَوَلَّنِي فِيمَنْ تَوَلَّيْتَ، وَبَارِكْ لِي فِيمَا أَعْطَيْتَ، وَقِنِي شَرَّ مَا قَضَيْتَ، فَإِنَّكَ تَقْضِي وَلَا يُقْضَى عَلَيْكَ، وَإِنَّهُ لَا يَذِلُّ مَنْ وَالَيْتَ، تَبَارَكْتَ رَبَّنَا وَتَعَالَيْتَ**
-
-*Ô Allah, guide-moi parmi ceux que Tu as guidés, accorde-moi le bien-être parmi ceux à qui Tu l'as accordé, prends-moi en charge parmi ceux que Tu as pris en charge, bénis pour moi ce que Tu m'as donné, et protège-moi du mal que Tu as décrété. Car c'est Toi qui décides et personne ne décide contre Toi. Celui que Tu prends sous Ta protection ne sera jamais humilié. Béni et Exalté sois-Tu, notre Seigneur.* »
+*Ô Allah, guide-moi parmi ceux que Tu as guidés, accorde-moi le bien-être parmi ceux à qui Tu l'as accordé, prends-moi en charge parmi ceux que Tu as pris en charge, bénis pour moi ce que Tu m'as donné, et protège-moi du mal que Tu as décrété. Car c'est Toi qui décrètes et l'on ne décrète rien contre Toi. Celui que Tu prends pour allié n'est pas humilié. Béni et Exalté sois-Tu, notre Seigneur. »*
 
 </div>
 
-**📍 Source :** Abu Dawud (1425), Tirmidhi (464), Nasa'i (1745) — ✅ Sahih
+**📍 Source :** An-Nasa'i (1745), Abu Dawud (1425)
 
 ---
 
-### 🌙 Catégorie 5 : Salat at-Tarawih (صلاة التراويح)
+### 🌙 Catégorie 5 : Les Nuits de Ramadan (Tarawih)
 
 <div class="scene-box">
 
-**📜 La Prière qui Efface Tous les Péchés**
-
-*Le Prophète ﷺ annonça une nouvelle bouleversante :*
+**📜 Le Pardon des Péchés**
 
 **Le Prophète ﷺ :** **« مَنْ قَامَ رَمَضَانَ إِيمَانًا وَاحْتِسَابًا غُفِرَ لَهُ مَا تَقَدَّمَ مِنْ ذَنْبِهِ »**
 
-*« Celui qui prie (Qiyam) Ramadan avec foi et espoir de récompense, tous ses péchés passés lui seront pardonnés »*
+*« Celui qui prie les nuits de Ramadan avec foi et en espérant la récompense, ses péchés passés lui sont pardonnés. »*
 
 </div>
 
 **📍 Source :** Bukhari (2009), Muslim (759)
 
----
-
-#### 📖 Historique des Tarawih
-
-<div class="scene-box">
-
-**📜 Les Trois Nuits du Prophète ﷺ**
-
-*Pendant Ramadan, le Prophète ﷺ pria en groupe dans la mosquée trois nuits...*
-
-*Les Compagnons se rassemblèrent derrière lui en grand nombre.*
-
-*La quatrième nuit, il ne sortit pas.*
-
-*Le matin, il expliqua :*
-
-**Le Prophète ﷺ :** « J'ai craint que la prière de nuit en Ramadan ne devienne obligatoire pour vous, et que vous ne puissiez l'accomplir »
-
-*Plus tard, 'Umar رضي الله عنه rassembla les gens derrière un imam unique (Ubayy ibn Ka'b).*
-
-</div>
-
-**📍 Source :** Bukhari (2012), Muslim (761)
-
----
-
-#### 📊 Nombre de Rak'at — ⚠️ DIVERGENCE
-
-| École | Nombre | Détail |
-|-------|--------|--------|
-| 🟡 **Maliki** | **36 rak'at** | Pratique de Médine historique + 3 witr |
-| 🟢 **Hanafi** | **20 rak'at** | Pratique de 'Umar + 3 witr |
-| 🔵 **Shafi'i** | **20 rak'at** | Ou plus, 36 ou 40 |
-| 🟣 **Hanbali** | **Préférence : 11 ou 13** | Selon pratique du Prophète |
-
-> 💡 **Tous ces avis sont valables.** L'essentiel : prier Tarawih en Ramadan.
-
----
-
-#### 🎯 Particularités
-
-| Aspect | Détail |
-|--------|--------|
-| **Temps** | Après Isha jusqu'avant Fajr |
-| **Groupe** | Sunna Mu'akkada en groupe à la mosquée |
-| **Khatm Quran** | Tradition de terminer le Quran pendant Ramadan |
-| **Mérite immense** | Pardon de tous les péchés passés |
+| Élément | Source |
+|---------|--------|
+| **Les nuits du Prophète ﷺ** | Il pria à la mosquée quelques nuits et les gens prièrent derrière lui, puis il ne sortit plus et dit : « J'ai craint qu'elle ne vous soit prescrite » — Al-Bukhari (2012), Muslim (761) |
+| **'Umar et Ubayy ibn Ka'b** | 'Umar rassembla les gens derrière Ubayy ibn Ka'b — Al-Bukhari (2010) |
+| **Le nombre** | As-Sa'ib ibn Yazid : 'Umar ordonna à Ubayy ibn Ka'b et à Tamim ad-Dari de diriger les gens en onze rak'at — Al-Muwaṭṭa' 6, 4 |
 
 ---
 
@@ -512,190 +208,46 @@ Les **Rawatib** sont les prières surérogatoires rattachées aux cinq prières 
 
 <div class="scene-box">
 
-**📜 La Consultation Divine — Laisse Allah Choisir**
+**📜 La Consultation d'Allah**
 
-*Jabir ibn Abdullah رضي الله عنه rapporte :*
-
-**Jabir :** « Le Messager d'Allah ﷺ nous enseignait l'Istikharah dans toutes les affaires, comme il nous enseignait une sourate du Coran »
+**Jabir :** « Le Messager d'Allah ﷺ nous enseignait l'istikhara dans toutes les affaires, comme il nous enseignait une sourate du Coran. Il disait : Quand l'un de vous envisage une affaire, qu'il prie deux rak'at en dehors de l'obligatoire, puis qu'il dise : »
 
 </div>
 
-**📍 Source :** Bukhari (1166)
+**اللَّهُمَّ إِنِّي أَسْتَخِيرُكَ بِعِلْمِكَ، وَأَسْتَقْدِرُكَ بِقُدْرَتِكَ، وَأَسْأَلُكَ مِنْ فَضْلِكَ الْعَظِيمِ، فَإِنَّكَ تَقْدِرُ وَلَا أَقْدِرُ، وَتَعْلَمُ وَلَا أَعْلَمُ، وَأَنْتَ عَلَّامُ الْغُيُوبِ. اللَّهُمَّ إِنْ كُنْتَ تَعْلَمُ أَنَّ هَذَا الْأَمْرَ خَيْرٌ لِي فِي دِينِي وَمَعَاشِي وَعَاقِبَةِ أَمْرِي فَاقْدُرْهُ لِي وَيَسِّرْهُ لِي ثُمَّ بَارِكْ لِي فِيهِ، وَإِنْ كُنْتَ تَعْلَمُ أَنَّ هَذَا الْأَمْرَ شَرٌّ لِي فِي دِينِي وَمَعَاشِي وَعَاقِبَةِ أَمْرِي فَاصْرِفْهُ عَنِّي وَاصْرِفْنِي عَنْهُ، وَاقْدُرْ لِيَ الْخَيْرَ حَيْثُ كَانَ ثُمَّ أَرْضِنِي**
+
+*Ô Allah, je Te demande de choisir pour moi par Ta science, je Te demande la capacité par Ton pouvoir, et je Te demande de Ta grâce immense. Car Tu es capable et je ne le suis pas, Tu sais et je ne sais pas, et Tu es le Grand Connaisseur de l'Inconnu. Ô Allah, si Tu sais que cette affaire est un bien pour moi dans ma religion, ma vie et l'issue de mon affaire, destine-la moi, facilite-la moi, puis bénis-la pour moi. Et si Tu sais que cette affaire est un mal pour moi dans ma religion, ma vie et l'issue de mon affaire, détourne-la de moi et détourne-moi d'elle, destine-moi le bien où qu'il soit, puis rends-moi satisfait.*
+
+**📍 Source :** Bukhari (1166) — « et il nomme son besoin »
 
 ---
 
-#### 📖 Comment Faire Istikharah
+## 📊 TABLEAU RÉCAPITULATIF
 
-| Étape | Action |
-|-------|--------|
-| **1.** | Avoir une intention sincère de demander l'aide d'Allah |
-| **2.** | Prier **2 rak'at** (dans lesquelles on récite ce qu'on veut) |
-| **3.** | Après le salam, lever les mains et réciter **Dua al-Istikharah** |
-| **4.** | Attendre et observer les signes (facilité, portes qui s'ouvrent) |
+| Type | Moment | Source principale |
+|------|--------|-------------------|
+| **Rawatib** | Avant/après les obligatoires | Muslim 728 ; At-Tirmidhi 415 |
+| **Qiyam al-Layl** | La nuit, surtout le dernier tiers | Bukhari 1145, 1147 ; Muslim 1163 |
+| **Duha** | La matinée | Muslim 720, 748 |
+| **Witr** | Dernière prière de la nuit | Bukhari 998 ; Muslim 755 |
+| **Nuits de Ramadan** | Ramadan | Bukhari 2009 ; Al-Muwaṭṭa' 6, 4 |
+| **Istikhara** | Quand on envisage une affaire | Bukhari 1166 |
 
 ---
 
-#### 🤲 Dua al-Istikharah (الكاملة)
+## 💡 POUR PRÉSERVER LES NAWAFIL
 
 <div class="scene-box">
 
-**اللَّهُمَّ إِنِّي أَسْتَخِيرُكَ بِعِلْمِكَ، وَأَسْتَقْدِرُكَ بِقُدْرَتِكَ، وَأَسْأَلُكَ مِنْ فَضْلِكَ الْعَظِيمِ، فَإِنَّكَ تَقْدِرُ وَلَا أَقْدِرُ، وَتَعْلَمُ وَلَا أَعْلَمُ، وَأَنْتَ عَلَّامُ الْغُيُوبِ. اللَّهُمَّ إِنْ كُنْتَ تَعْلَمُ أَنَّ هَذَا الْأَمْرَ — **[on nomme l'affaire]** — خَيْرٌ لِي فِي دِينِي وَمَعَاشِي وَعَاقِبَةِ أَمْرِي فَاقْدُرْهُ لِي وَيَسِّرْهُ لِي ثُمَّ بَارِكْ لِي فِيهِ، وَإِنْ كُنْتَ تَعْلَمُ أَنَّ هَذَا الْأَمْرَ شَرٌّ لِي فِي دِينِي وَمَعَاشِي وَعَاقِبَةِ أَمْرِي فَاصْرِفْهُ عَنِّي وَاصْرِفْنِي عَنْهُ وَاقْدُرْ لِيَ الْخَيْرَ حَيْثُ كَانَ ثُمَّ أَرْضِنِي بِهِ**
+**📜 La Constance**
 
-*Ô Allah, je Te consulte par Ta science, je Te demande de m'accorder la capacité par Ton pouvoir, et je Te demande de Ta grâce immense. Car Tu es capable et je ne le suis pas, Tu sais et je ne sais pas, et Tu es le Grand Connaisseur de l'Inconnu. Ô Allah, si Tu sais que cette affaire — [nommer l'affaire] — est un bien pour moi dans ma religion, ma vie et ma fin, alors destine-la moi, facilite-la moi et bénis-la pour moi. Et si Tu sais que cette affaire est un mal pour moi dans ma religion, ma vie et ma fin, alors éloigne-la de moi et éloigne-moi d'elle, et destine-moi le bien où qu'il soit, puis rends-m'en satisfait.*
-
-</div>
-
----
-
-#### ⚠️ Erreurs Courantes
-
-| ❌ Erreur | ✅ Correction |
-|----------|-------------|
-| Attendre un rêve | Observer les facilités/difficultés dans la réalité |
-| Faire Istikharah pour des obligations | C'est pour les choix permis uniquement |
-| Abandonner après une fois | Répéter si nécessaire |
-| Décider puis faire Istikharah | Faire AVANT de décider |
-
----
-
-## 📊 TABLEAU RÉCAPITULATIF COMPLET
-
-| Type Nawafil | Moment | Rak'at | Statut | Mérite Principal |
-|--------------|--------|--------|--------|------------------|
-| **Rawatib** | Avant/après obligatoires | 12 | Sunna Mu'akkada | 🏠 Maison au Paradis |
-| **Qiyam al-Layl** | Dernier tiers nuit | 2-11 | Sunna Mu'akkada | 🌟 Meilleure prière après Fard |
-| **Duha** | Matinée | 2-8 | Sunna | 💎 Aumône pour 360 articulations |
-| **Witr** | Après Isha-avant Fajr | 1-11 | Wajib/Sunna Mu'akkada | 🔒 Clôture de la nuit |
-| **Tarawih** | Ramadan après Isha | 8-36 | Sunna Mu'akkada | ✨ Pardon péchés passés |
-| **Istikharah** | Quand on hésite | 2 + Dua | Sunna | 🎯 Guidance divine |
-
----
-
-## 🎯 PROGRAMME PRATIQUE — Construis Ton Temple de Prière
-
-### Niveau 1 : DÉBUTANT (L'Essentiel)
-
-**Objectif :** Établir les bases solides
-
-**Quotidien :**
-- 2 rak'at avant Fajr (JAMAIS abandonner)
-- 2 rak'at après Maghrib
-- 2 rak'at après Isha
-- 1 rak'a Witr avant de dormir
-
-**Total :** ~10 minutes/jour  
-**Résultat :** Fondation de ta maison au Paradis
-
----
-
-### Niveau 2 : INTERMÉDIAIRE (Vers les 12)
-
-**Objectif :** Compléter les Rawatib
-
-**Quotidien :**
-- Niveau 1 +
-- 4 rak'at avant Dhuhr
-- 2 rak'at après Dhuhr
-- 2-4 rak'at de Duha (milieu matinée)
-
-**Total :** ~20 minutes/jour  
-**Résultat :** Maison complète au Paradis garantie
-
----
-
-### Niveau 3 : AVANCÉ (L'Excellence)
-
-**Objectif :** Rejoindre les rangs des Awliya
-
-**Quotidien :**
-- Niveau 2 +
-- Qiyam al-Layl (2-8 rak'at dernier tiers nuit)
-- Witr à la fin de la nuit (3-11 rak'at)
-- Tarawih en Ramadan
-
-**Total :** ~45-60 minutes/jour  
-**Résultat :** Amour d'Allah garanti (Hadith Qudsi)
-
----
-
-## 💡 CONSEILS SPIRITUELS POUR PRÉSERVER LES NAWAFIL
-
-### 1. Commence Petit et Sois Constant
-
-<div class="scene-box">
-
-**📜 La Sagesse de Aisha**
-
-**Le Prophète ﷺ dit :** « أَحَبُّ الْأَعْمَالِ إِلَى اللهِ أَدْوَمُهَا وَإِنْ قَلَّ »
-
-*« Les actes les plus aimés d'Allah sont les plus constants, même s'ils sont peu. »*
+*On demanda au Prophète ﷺ quelle œuvre Allah aime le plus. Il répondit : **« La plus constante, même si elle est peu. »***
 
 </div>
 
-**📍 Source :** Bukhari (6464), Muslim (782)
+**📍 Source :** Muslim (782)
 
-> 💡 **Stratégie :** Mieux 2 rak'at quotidiennes pendant 10 ans que 100 rak'at pendant 1 semaine !
-
----
-
-### 2. Prie-les à la Maison
-
-**Hadith :** « أَفْضَلُ صَلَاةِ الْمَرْءِ فِي بَيْتِهِ إِلَّا الْمَكْتُوبَةَ » — « La meilleure prière de l'homme est chez lui, sauf les obligatoires » (Bukhari 731)
-
-**Sagesses :**
-- Bénis ta maison
-- Évite le riya (ostentation)
-- Implique ta famille
-- Tes enfants te verront et t'imiteront
-
----
-
-### 3. Varie les Heures
-
-**Stratégie anti-routine :**
-- Duha : Parfois tôt, parfois tard dans la matinée
-- Witr : Parfois après Isha, parfois en fin de nuit
-- Qiyam : Parfois courts et nombreux, parfois longs et peu
-
----
-
-### 4. Profite des Voyages et Facilités
-
-**En voyage :**
-- Maintiens au minimum Witr et 2 rak'at avant Fajr
-- Rattrape quand tu es résident
-
-**Quand fatigué :**
-- Mieux assis que pas du tout
-- Rappelle-toi le Hadith Qudsi des Nawafil
-
----
-
-## 🎓 QUESTIONS-RÉPONSES PRATIQUES
-
-### Q1 : J'ai raté mes Rawatib, puis-je les rattraper ?
-
-**R :** Oui ! 
-- Fajr Sunna : après le lever du soleil (avant Duha)
-- Autres Rawatib : après leur prière obligatoire jusqu'à la prière suivante
-
----
-
-### Q2 : Dois-je faire Witr si j'ai déjà prié Tarawih avec le Witr ?
-
-**R :** Non, un seul Witr par nuit suffit. Si l'imam a terminé par Witr, c'est ton Witr de la nuit.
-
----
-
-### Q3 : Puis-je faire Istikharah plusieurs fois ?
-
-**R :** Oui, jusqu'à ce que la voie devienne claire.
-
----
-
-### Q4 : Les femmes ont-elles les mêmes mérites pour les Nawafil ?
-
-**R :** Absolument ! Les récompenses sont identiques. Elles prient chez elles (encore mieux pour elles).
+> **Chez soi :** « Priez, ô gens, dans vos maisons, car la meilleure prière est celle de l'homme dans sa maison, sauf l'obligatoire » — Al-Bukhari (731)
 
 ---
 
@@ -703,30 +255,5 @@ Les **Rawatib** sont les prières surérogatoires rattachées aux cinq prières 
 
 > **اللَّهُمَّ أَعِنِّي عَلَى ذِكْرِكَ وَشُكْرِكَ وَحُسْنِ عِبَادَتِكَ**
 >
-> *« Ô Allah, aide-moi à Te mentionner, Te remercier et bien T'adorer »*
-
----
-
-## 📝 Fiche Mémo — À Imprimer
-
-### MES NAWAFIL QUOTIDIENNES
-
-| Prière | Statut | Importance |
-|--------|--------|------------|
-| 2 avant Fajr | ☐ | ⭐⭐⭐ |
-| 4 avant Dhuhr | ☐ | |
-| 2 après Dhuhr | ☐ | |
-| 2 après Maghrib | ☐ | |
-| 2 après Isha | ☐ | |
-| 2-4 Duha (matinée) | ☐ | |
-| Witr (avant dormir ou fin nuit) | ☐ | |
-| Qiyam (si je me réveille) | ☐ | |
-
-🏠 **Ma maison au Paradis se construit avec chaque prière surérogatoire !**
-
----
-
-**Qu'Allah accepte nos prières et nous compte parmi ceux qu'Il aime !**
-
-**تَقَبَّلَ اللهُ مِنَّا وَمِنْكُمْ**
+> *« Ô Allah, aide-moi à T'évoquer, à Te remercier et à bien T'adorer »* — Abu Dawud (1522), An-Nasa'i (1303)
 `;
