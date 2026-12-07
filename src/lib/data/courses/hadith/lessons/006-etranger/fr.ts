@@ -6,31 +6,31 @@
 
 export const content = `# 📜 كن في الدنيا كأنك غريب — Sois dans ce Monde comme un Étranger
 
-> Ce hadith est un **fondement du détachement spirituel** (الزهد) et un remède contre le matérialisme de notre époque. Il enseigne la juste relation avec ce monde sans le rejeter.
+> 'Abd Allāh ibn 'Umar est encore un jeune homme. Un jour, le Prophète ﷺ le saisit **par l'épaule**, le regarde, et lui confie une phrase. Ibn 'Umar ne l'oubliera jamais. Des années plus tard, devenu l'un des grands savants de Médine, il la répète encore, avec ses propres mots : *« Quand tu arrives au soir, n'attends pas le matin… »* (al-Bukhārī 6416).
 
 ---
 
 ## 📖 Texte du Hadith (متن الحديث)
 
-### 🔷 Texte Arabe avec Tashkil
+### 🔷 Texte Arabe
 
-عَنْ **عَبْدِ اللهِ بْنِ عُمَرَ** رَضِيَ اللهُ عَنْهُمَا قَالَ: أَخَذَ رَسُولُ اللهِ ﷺ بِمَنْكِبِي فَقَالَ:
+عَنْ **عَبْدِ اللهِ بْنِ عُمَرَ** رَضِيَ اللهُ عَنْهُمَا قَالَ: أَخَذَ رَسُولُ اللَّهِ ﷺ بِمَنْكِبِي فَقَالَ:
 
 **« كُنْ فِي الدُّنْيَا كَأَنَّكَ غَرِيبٌ، أَوْ عَابِرُ سَبِيلٍ »**
 
-وَكَانَ ابْنُ عُمَرَ رَضِيَ اللهُ عَنْهُمَا يَقُولُ:
+وَكَانَ ابْنُ عُمَرَ يَقُولُ:
 
-**« إِذَا أَمْسَيْتَ فَلَا تَنْتَظِرِ الصَّبَاحَ، وَإِذَا أَصْبَحْتَ فَلَا تَنْتَظِرِ الْمَسَاءَ، وَخُذْ مِنْ صِحَّتِكَ لِمَرَضِكَ، وَمِنْ حَيَاتِكَ لِمَوْتِكَ »**
+**« إِذَا أَمْسَيْتَ فَلاَ تَنْتَظِرِ الصَّبَاحَ، وَإِذَا أَصْبَحْتَ فَلاَ تَنْتَظِرِ الْمَسَاءَ، وَخُذْ مِنْ صِحَّتِكَ لِمَرَضِكَ، وَمِنْ حَيَاتِكَ لِمَوْتِكَ »**
 
 ### 🔷 Traduction Française
 
-D'après **Abdullah ibn 'Umar** — qu'Allah les agrée tous deux — : Le Messager d'Allah ﷺ me prit par l'épaule et dit :
+D'après **'Abd Allāh ibn 'Umar** — qu'Allah les agrée tous deux — : Le Messager d'Allah ﷺ me prit par l'épaule et dit :
 
-**« Sois dans ce monde comme un étranger ou un voyageur de passage. »**
+**« Sois dans ce monde comme un étranger, ou un voyageur de passage. »**
 
-Et Ibn 'Umar — qu'Allah les agrée — disait :
+Et Ibn 'Umar disait :
 
-**« Si tu arrives au soir, n'attends pas le matin ; et si tu arrives au matin, n'attends pas le soir. Prends de ta santé pour ta maladie, et de ta vie pour ta mort. »**
+**« Quand tu arrives au soir, n'attends pas le matin ; et quand tu arrives au matin, n'attends pas le soir. Prends de ta santé pour ta maladie, et de ta vie pour ta mort. »**
 
 ---
 
@@ -39,11 +39,8 @@ Et Ibn 'Umar — qu'Allah les agrée — disait :
 | Source | Numéro | Statut |
 |--------|--------|--------|
 | **Sahih Al-Bukhari** | 6416 | ✅ Sahih |
-| **Sunan At-Tirmidhi** | 2333 | ✅ Sahih |
-| **Musnad Ahmad** | 4764 | ✅ Sahih |
-| **Shu'ab Al-Iman** | Al-Bayhaqi, 10248 | ✅ Sahih |
 
-> 💡 L'Imam An-Nawawi رحمه الله a inclus ce hadith dans ses **40 Hadiths** (n°40), le plaçant comme conclusion parfaite pour sa collection.
+> 💡 L'Imam An-Nawawi رحمه الله a placé ce hadith dans ses **40 Hadiths** (n°40).
 
 ---
 
@@ -51,20 +48,18 @@ Et Ibn 'Umar — qu'Allah les agrée — disait :
 
 ### 📌 Paroles des Savants
 
-| Savant | Citation |
-|--------|----------|
-| **Imam An-Nawawi** رحمه الله | *« Ce hadith est un fondement dans le court espoir (قصر الأمل) et le détachement du monde. »* — *Sharh Al-Arba'in* |
-| **Ibn Rajab Al-Hanbali** رحمه الله | *« Ce hadith contient un conseil global pour la vie du croyant dans ce monde. »* — *Jami' Al-'Ulum wal-Hikam* |
-| **Ibn Al-Qayyim** رحمه الله | *« Le cœur de l'étranger est toujours tourné vers sa patrie, et la patrie du croyant est le Paradis. »* — *Madarij As-Salikin* |
-| **Al-Fudayl ibn 'Iyad** رحمه الله | *« Le détachement n'est pas d'interdire le licite, mais que le cœur ne soit pas attaché à ce qui est dans la main. »* |
+| Savant | Ce qu'il en dit | Où le lire |
+|--------|-----------------|------------|
+| **Ibn Rajab Al-Hanbali** رحمه الله | *« Ce hadith est un fondement du court espoir en ce monde : le croyant ne doit pas faire de ce monde sa patrie et sa demeure pour s'y installer tranquille. Il doit y être comme sur l'aile d'un voyage, préparant ses bagages pour le départ. »* | *Jāmi' al-'Ulūm wa-l-Ḥikam* |
+| **'Alī ibn Abī Ṭālib** رضي الله عنه | *« Ce monde est parti en tournant le dos, et l'au-delà est parti en s'avançant, et chacun d'eux a ses enfants. Soyez des enfants de l'au-delà, et ne soyez pas des enfants de ce monde. Aujourd'hui, il y a l'action sans le compte ; demain, le compte sans l'action. »* | Cité par al-Bukhārī dans son Ṣaḥīḥ (Livre des cœurs attendris) |
 
 ### 📌 Pourquoi ce Hadith est-il Fondamental ?
 
-1. **Remède au matérialisme** : À l'ère de la consommation excessive
-2. **Vision juste du dunya** : Ni rejet total, ni attachement excessif
-3. **Préparation à la mort** : Vivre chaque jour comme le dernier
-4. **Liberté intérieure** : Se libérer de l'esclavage des possessions
-5. **Focus sur l'au-delà** : Garder l'objectif final en vue
+1. **Remède au matérialisme** : à l'ère de la consommation excessive
+2. **Vision juste du dunya** : ni rejet total, ni attachement excessif
+3. **Préparation à la mort** : ne pas remettre le bien à plus tard
+4. **Liberté intérieure** : se libérer de l'esclavage des possessions
+5. **Focus sur l'au-delà** : garder l'objectif final en vue
 
 ---
 
@@ -77,7 +72,7 @@ Et Ibn 'Umar — qu'Allah les agrée — disait :
 | **كُنْ** | Kun | Sois (impératif) |
 | **الدُّنْيَا** | ad-Dunyā | Le monde d'ici-bas |
 | **كَأَنَّكَ** | Ka'annaka | Comme si tu étais |
-| **غَرِيبٌ** | Gharīb | Étranger, inconnu |
+| **غَرِيبٌ** | Gharīb | Étranger |
 | **عَابِرُ سَبِيلٍ** | 'Ābiru Sabīl | Voyageur de passage |
 | **مَنْكِبِي** | Mankibī | Mon épaule |
 
@@ -86,18 +81,18 @@ Et Ibn 'Umar — qu'Allah les agrée — disait :
 | Élément | Fonction | Explication |
 |---------|----------|-------------|
 | **كُنْ** | فعل أمر ناقص | Impératif de كان |
-| **فِي الدُّنْيَا** | جار ومجرور (خبر كن) | Attribut de كن |
-| **كَأَنَّكَ** | حرف تشبيه + اسم | Particule de comparaison |
+| **كَأَنَّكَ** | كأنّ حرف تشبيه، والكاف اسمها | Particule de comparaison + son sujet |
 | **غَرِيبٌ** | خبر كأن | Attribut de كأن |
 | **عَابِرُ سَبِيلٍ** | معطوف على غريب | Coordonné à غريب |
 
-### 🔎 Subtilité Linguistique
+### 🔎 Subtilité Linguistique : « ou » plutôt que « et »
 
-Le Prophète ﷺ a utilisé **أَوْ** (ou) et non **وَ** (et), ce qui indique une gradation :
+Ibn Ḥajar rapporte dans *Fatḥ al-Bārī* l'analyse d'aṭ-Ṭībī : le **أَوْ** n'exprime pas ici le doute ; le mieux est de le comprendre comme **« ou plutôt »**. Le Prophète ﷺ compare d'abord le croyant à **l'étranger**, puis **monte d'un degré** vers le **voyageur de passage** :
 
-> **L'étranger** (غريب) est moins détaché que **le voyageur de passage** ('ābiru sabīl).
-
-L'étranger peut rester longtemps, le voyageur ne fait que traverser.
+| Image | Différence |
+|-------|------------|
+| **L'étranger (غَرِيب)** | Il peut s'installer quelque temps dans le pays où il est étranger |
+| **Le voyageur (عَابِرُ سَبِيل)** | Il est en route vers un pays lointain : il ne s'arrête pas un instant |
 
 ---
 
@@ -105,29 +100,28 @@ L'étranger peut rester longtemps, le voyageur ne fait que traverser.
 
 ### 🔷 Le Geste du Prophète ﷺ
 
-Le Prophète ﷺ a pris Ibn 'Umar par l'épaule (أَخَذَ بِمَنْكِبِي). Ce geste indique :
+Le Prophète ﷺ a pris Ibn 'Umar par l'épaule (أَخَذَ بِمَنْكِبِي). Ce geste montre :
 
 | Signification | Explication |
 |---------------|-------------|
 | **Importance** | Ce conseil est capital |
 | **Affection** | Proximité et bienveillance |
 | **Attention** | « Écoute bien ce que je vais te dire » |
-| **Transmission** | Comme un père à son fils |
 
-### 🔷 Les Deux Images
+### 🔷 Les Deux États du Croyant selon Ibn Rajab
 
-| Image | Caractéristiques | Application |
-|-------|------------------|-------------|
-| **L'étranger (غَرِيب)** | Ne connaît pas les gens, pas d'attaches, nostalgique de sa patrie | Le croyant est nostalgique du Paradis |
-| **Le voyageur (عَابِرُ سَبِيل)** | Ne s'installe pas, prend le strict nécessaire, toujours en mouvement | Le croyant ne s'attache pas au dunya |
+| État | Description |
+|------|-------------|
+| **L'étranger qui réside** | Il vit dans un pays qui n'est pas le sien ; son cœur reste attaché à sa patrie, et sa préoccupation est de préparer son retour |
+| **Le voyageur qui ne s'arrête pas** | Nuit et jour, il marche vers le lieu où il s'installera |
 
 ### 🔷 Le Commentaire d'Ibn 'Umar
 
-| Conseil | Signification Profonde |
-|---------|------------------------|
-| **« N'attends pas le matin »** | La mort peut venir cette nuit |
-| **« N'attends pas le soir »** | La mort peut venir aujourd'hui |
-| **« Prends de ta santé pour ta maladie »** | Profite de ta force pour adorer avant de tomber malade |
+| Conseil | Signification |
+|---------|---------------|
+| **« N'attends pas le matin »** | Ne compte pas sur demain pour faire le bien |
+| **« N'attends pas le soir »** | Ne repousse pas à plus tard dans la journée |
+| **« Prends de ta santé pour ta maladie »** | Agis pendant que tu en as la force |
 | **« Prends de ta vie pour ta mort »** | Prépare ta rencontre avec Allah maintenant |
 
 ### 🔷 Les Leçons Tirées (الفوائد المستنبطة)
@@ -136,24 +130,9 @@ Le Prophète ﷺ a pris Ibn 'Umar par l'épaule (أَخَذَ بِمَنْكِب
 |---|-------|-------------|
 | 1️⃣ | **Le dunya est temporaire** | Nous ne sommes que de passage |
 | 2️⃣ | **Le cœur doit être détaché** | Posséder sans être possédé |
-| 3️⃣ | **Vivre chaque jour pleinement** | Comme si c'était le dernier |
-| 4️⃣ | **Se préparer pour l'au-delà** | La vraie patrie est le Paradis |
+| 3️⃣ | **Ne pas remettre à demain** | Comme le dit Ibn 'Umar |
+| 4️⃣ | **Se préparer pour l'au-delà** | La vraie demeure est ailleurs |
 | 5️⃣ | **Court espoir (قصر الأمل)** | Ne pas reporter les bonnes actions |
-
----
-
-## 🕌 Avis des Madhahib (آراء المذاهب)
-
-### Position sur le Zuhd (Détachement)
-
-| Madhab | Position | Référence |
-|--------|----------|-----------|
-| 🟢 **Hanafi** | Le zuhd est dans le cœur, pas dans l'apparence | *Al-Hidayah* |
-| 🟡 **Maliki** | Le détachement n'interdit pas les biens licites | *Al-Mudawwana* |
-| 🔵 **Shafi'i** | Le zuhd est de ne pas se réjouir de ce qu'on a ni s'attrister de ce qu'on perd | *Al-Umm* |
-| 🟣 **Hanbali** | C'est de délaisser ce qui ne bénéficie pas pour l'au-delà | *Madarij As-Salikin* |
-
-> **Définition du Zuhd selon les savants** : Ce n'est PAS de tout rejeter, mais de ne pas laisser le dunya occuper le cœur.
 
 ---
 
@@ -165,43 +144,45 @@ Le Prophète ﷺ a pris Ibn 'Umar par l'épaule (أَخَذَ بِمَنْكِب
 
 > **﴿ اعْلَمُوا أَنَّمَا الْحَيَاةُ الدُّنْيَا لَعِبٌ وَلَهْوٌ وَزِينَةٌ وَتَفَاخُرٌ بَيْنَكُمْ ﴾**
 >
-> *« Sachez que la vie d'ici-bas n'est que jeu, divertissement, parure et rivalité entre vous. »*
+> *« Sachez que la vie présente n'est que jeu, amusement, vaine parure, une course à l'orgueil entre vous. »*
 >
 > — **[Al-Hadid : 20]**
 
-#### 2. La comparaison avec le voyage
+#### 2. La demeure de la stabilité
 
-> **﴿ وَمَا الْحَيَاةُ الدُّنْيَا إِلَّا مَتَاعُ الْغُرُورِ ﴾**
+> **﴿ يَا قَوْمِ إِنَّمَا هَٰذِهِ الْحَيَاةُ الدُّنْيَا مَتَاعٌ وَإِنَّ الْآخِرَةَ هِيَ دَارُ الْقَرَارِ ﴾**
 >
-> *« Et la vie d'ici-bas n'est que jouissance trompeuse. »*
+> *« Ô mon peuple, cette vie n'est que jouissance temporaire, alors que l'au-delà est vraiment la demeure de la stabilité. »*
 >
-> — **[Al-Hadid : 20]**
+> — **[Ghafir : 39]**
 
 #### 3. L'au-delà est meilleur
 
 > **﴿ وَالْآخِرَةُ خَيْرٌ وَأَبْقَىٰ ﴾**
 >
-> *« Alors que l'au-delà est meilleur et plus durable. »*
+> *« alors que l'au-delà est meilleur et plus durable. »*
 >
 > — **[Al-A'la : 17]**
 
 ### De la Sunna (من السنة)
 
-#### Hadith de la comparaison au cavalier
+#### Les marques de la natte
 
-> **« مَا لِي وَلِلدُّنْيَا، مَا أَنَا فِي الدُّنْيَا إِلَّا كَرَاكِبٍ اسْتَظَلَّ تَحْتَ شَجَرَةٍ، ثُمَّ رَاحَ وَتَرَكَهَا »**
+'Abd Allāh ibn Mas'ūd raconte : le Prophète ﷺ dormit sur une natte et se leva avec ses marques imprimées sur le flanc. *« Messager d'Allah, si nous te faisions un matelas ? »* Il répondit :
+
+> **« مَا لِي وَمَا لِلدُّنْيَا مَا أَنَا فِي الدُّنْيَا إِلاَّ كَرَاكِبٍ اسْتَظَلَّ تَحْتَ شَجَرَةٍ ثُمَّ رَاحَ وَتَرَكَهَا »**
 >
-> *« Qu'ai-je à voir avec le monde ? Je ne suis dans ce monde que comme un cavalier qui s'est abrité à l'ombre d'un arbre, puis est reparti en le laissant. »*
+> *« Qu'ai-je à faire de ce monde ? Je ne suis dans ce monde que comme un cavalier qui s'est abrité à l'ombre d'un arbre, puis est reparti en le laissant. »*
 >
 > — **[At-Tirmidhi (2377) et Ibn Majah (4109)]**
 
-#### Hadith des cinq avant cinq
+#### Les larmes de 'Umar
 
-> **« اغْتَنِمْ خَمْسًا قَبْلَ خَمْسٍ: شَبَابَكَ قَبْلَ هَرَمِكَ، وَصِحَّتَكَ قَبْلَ سَقَمِكَ، وَغِنَاكَ قَبْلَ فَقْرِكَ، وَفَرَاغَكَ قَبْلَ شُغْلِكَ، وَحَيَاتَكَ قَبْلَ مَوْتِكَ »**
+'Umar entra un jour chez le Prophète ﷺ. Il le vit couché sur une natte, les marques de la natte sur le flanc, avec pour oreiller un coussin de cuir rempli de fibres. 'Umar pleura : *« Messager d'Allah, Chosroès et César vivent dans ce que tu sais, et toi, tu es le Messager d'Allah ! »* Il répondit :
+
+> *« N'es-tu pas satisfait qu'ils aient ce monde, et nous l'au-delà ? »*
 >
-> *« Profite de cinq avant cinq : ta jeunesse avant ta vieillesse, ta santé avant ta maladie, ta richesse avant ta pauvreté, ton temps libre avant ton occupation, et ta vie avant ta mort. »*
->
-> — **[Al-Hakim, authentifié par Al-Albani]**
+> — **[Al-Bukhari (4913) et Muslim (1479)]**
 
 ---
 
@@ -211,7 +192,7 @@ Le Prophète ﷺ a pris Ibn 'Umar par l'épaule (أَخَذَ بِمَنْكِب
 
 | Situation | ❌ Attachement Excessif | ✅ Attitude de l'Étranger |
 |-----------|------------------------|--------------------------|
-| **Dernier iPhone** | Attendre des heures, s'endetter | Utiliser ce qui suffit, sans obsession |
+| **Dernier smartphone** | Attendre des heures, s'endetter | Utiliser ce qui suffit, sans obsession |
 | **Black Friday** | Acheter l'inutile car « c'est en promo » | N'acheter que le nécessaire |
 | **Réseaux sociaux** | Être esclave des likes et followers | Utiliser avec modération pour le bien |
 | **Carrière** | Sacrifier famille et santé pour la réussite | Travailler dignement, sans perdre l'essentiel |
@@ -223,18 +204,20 @@ Le Prophète ﷺ a pris Ibn 'Umar par l'épaule (أَخَذَ بِمَنْكِب
 | **Maison** | Décoration excessive, toujours insatisfait | Un foyer confortable et fonctionnel |
 | **Voiture** | Dernier modèle, crédit énorme | Ce qui répond au besoin |
 | **Vêtements** | Marques, mode, collection | Vêtements décents et suffisants |
-| **Nourriture** | Gaspillage, excès | Manger pour vivre, pas vivre pour manger |
+| **Nourriture** | Gaspillage, excès | Manger sans gaspiller |
 
 ### 💔 Ce que ce Hadith N'est PAS
 
+Trois hommes vinrent un jour interroger les épouses du Prophète ﷺ sur ses adorations. Trouvant cela peu, ils décidèrent : l'un prierait toute la nuit, l'autre jeûnerait sans arrêt, le troisième ne se marierait jamais. Le Prophète ﷺ vint les voir : *« Par Allah, je suis celui d'entre vous qui craint le plus Allah. Mais je jeûne et je romps le jeûne, je prie et je dors, et j'épouse des femmes. Celui qui se détourne de ma Sunna n'est pas des miens. »* — al-Bukhārī (5063)
+
 | Fausse Interprétation | Vérité |
 |-----------------------|--------|
-| « Ne travaille pas » | Le Prophète ﷺ travaillait et encourageait le travail |
-| « Ne te marie pas » | Le mariage est Sunna fortement recommandée |
-| « Vis dans la pauvreté » | La richesse licite n'est pas interdite |
-| « Ne profite de rien » | Les plaisirs licites sont permis |
+| « Ne travaille pas » | Le Prophète ﷺ a gardé des moutons pour les gens de La Mecque (al-Bukhārī 2262) |
+| « Ne te marie pas » | *« J'épouse des femmes… »* (al-Bukhārī 5063) |
+| « Vis dans la pauvreté » | 'Uthmān a équipé une armée entière de ses biens (al-Bukhārī 2778) |
+| « Ne profite de rien » | Le Prophète ﷺ jeûnait et rompait, priait et dormait |
 
-> **Le hadith parle du CŒUR, pas du mode de vie extérieur.**
+> **Le hadith parle du CŒUR, pas d'un mode de vie qui rejette le licite.**
 
 ---
 
@@ -244,18 +227,17 @@ Le Prophète ﷺ a pris Ibn 'Umar par l'épaule (أَخَذَ بِمَنْكِب
 
 | Extrême | Problème | Équilibre |
 |---------|----------|-----------|
-| **Rahbaniyah (monachisme)** | Interdit en Islam, rejette le licite | Profiter du licite sans s'y attacher |
-| **Matérialisme** | Le cœur est esclave du dunya | Posséder sans être possédé |
-| **Négligence des responsabilités** | Sous prétexte de zuhd | Travailler, subvenir aux besoins de sa famille |
-| **Tristesse permanente** | Croire que le détachement = dépression | Le croyant est joyeux mais pas attaché |
+| **Le monachisme** | Se détourne de la Sunna (al-Bukhārī 5063) | Profiter du licite sans s'y attacher |
+| **Le matérialisme** | Le cœur est esclave du dunya | Posséder sans être possédé |
+| **Négliger ses responsabilités** | Sous prétexte de détachement | Travailler, subvenir aux besoins de sa famille |
 
 ### 🔴 Signes d'Attachement Excessif
 
 | Signe | Question à se Poser |
 |-------|---------------------|
 | **Tristesse excessive lors d'une perte** | Est-ce que je pleure plus pour le dunya que pour mes péchés ? |
-| **Joie excessive lors d'un gain** | Est-ce que le dunya me fait oublier le shukr ? |
-| **Sacrifice de l'ibadah pour le dunya** | Ai-je raté des prières pour le travail ? |
+| **Joie excessive lors d'un gain** | Est-ce que le dunya me fait oublier la gratitude ? |
+| **Sacrifier l'adoration pour le dunya** | Ai-je raté des prières pour le travail ? |
 | **Pensées constantes sur les possessions** | À quoi je pense le plus ? |
 
 ---
@@ -267,28 +249,21 @@ Le Prophète ﷺ a pris Ibn 'Umar par l'épaule (أَخَذَ بِمَنْكِب
 | Niveau | Explication |
 |--------|-------------|
 | **La main** | Peut tenir les biens du monde |
-| **Le cœur** | Ne doit pas être attaché à ces biens |
+| **Le cœur** | Reste tourné vers sa vraie demeure, comme l'étranger vers sa patrie |
 
-> *Al-Hasan Al-Basri* رحمه الله a dit : « Le dirham dans la main ne nuit pas, mais le dirham dans le cœur détruit. »
+### « Les Compagnons étaient-ils tous pauvres ? »
 
-### « Le Prophète ﷺ et les Sahaba étaient-ils pauvres par choix ? »
-
-Non ! Beaucoup de Compagnons étaient riches :
-- **Uthman ibn 'Affan** رضي الله عنه : Très riche, très généreux
-- **Abdurrahman ibn 'Awf** رضي الله عنه : Riche commerçant
-- **Khadija** رضي الله عنها : Femme d'affaires prospère
-
-Leur richesse était **dans leurs mains, pas dans leurs cœurs**.
+Non. **'Abd ar-Raḥmān ibn 'Awf** arriva à Médine sans rien. Quand un Ansārī lui proposa la moitié de ses biens, il répondit : *« Qu'Allah te bénisse dans ta famille et tes biens. Indiquez-moi le marché. »* Il y fit du commerce et prospéra (al-Bukhārī 2049). **'Uthmān ibn 'Affān** équipa de ses biens l'armée de la détresse (al-Bukhārī 2778). Leur richesse était **dans leurs mains, pas dans leurs cœurs**.
 
 ### « Comment appliquer ce hadith concrètement ? »
 
 | Étape | Action |
 |-------|--------|
-| 1️⃣ | **Évaluation** : Liste tes attachements (objets, statut, argent) |
-| 2️⃣ | **Test** : Comment réagirais-tu si tu les perdais ? |
-| 3️⃣ | **Sadaqa** : Donne régulièrement pour détacher ton cœur |
-| 4️⃣ | **Rappel de la mort** : Visite les cimetières, pense à ta fin |
-| 5️⃣ | **Priorités** : Mets l'au-delà avant le dunya dans tes choix |
+| 1️⃣ | **Évaluation** : liste tes attachements (objets, statut, argent) |
+| 2️⃣ | **Test** : comment réagirais-tu si tu les perdais ? |
+| 3️⃣ | **Sadaqa** : donne régulièrement |
+| 4️⃣ | **Rappel de la mort** : *« Visitez les tombes, car elles rappellent la mort »* (Muslim 976) |
+| 5️⃣ | **Priorités** : mets l'au-delà avant le dunya dans tes choix |
 
 ---
 
@@ -303,10 +278,10 @@ Leur richesse était **dans leurs mains, pas dans leurs cœurs**.
 | **Jour 1** | Identifie un objet auquel tu es trop attaché |
 | **Jour 2** | Donne quelque chose que tu aimes en sadaqa |
 | **Jour 3** | Visite un cimetière et médite sur la mort |
-| **Jour 4** | Jeûne un jour (pour réduire l'attachement aux plaisirs) |
+| **Jour 4** | Fais le bien que tu repoussais depuis longtemps |
 | **Jour 5** | Fais une liste de tes vraies priorités |
-| **Jour 6** | Limite ton temps sur les réseaux sociaux à 30 min |
-| **Jour 7** | Écris une lettre à toi-même comme si c'était ton dernier jour |
+| **Jour 6** | Limite ton temps sur les réseaux sociaux |
+| **Jour 7** | Relis la parole d'Ibn 'Umar et applique-la à ta journée |
 
 ### 📝 Test de l'Étranger
 
@@ -317,13 +292,15 @@ Pose-toi ces questions honnêtement :
 | Si je perdais mon téléphone, comment réagirais-je ? | |
 | Si je devais quitter ma maison demain, que prendrais-je ? | |
 | Combien de temps par jour je pense à l'au-delà vs le dunya ? | |
-| Quand ai-je pleuré pour la dernière fois pour mes péchés ? | |
+| Quel bien est-ce que je repousse à « plus tard » ? | |
 
 ### 📝 Invocation
 
-> **اللَّهُمَّ اجْعَلِ الدُّنْيَا فِي يَدِي وَلَا تَجْعَلْهَا فِي قَلْبِي، وَاجْعَلِ الْآخِرَةَ أَكْبَرَ هَمِّي**
+Pendant le creusement du fossé de Médine, le Prophète ﷺ répétait avec ses Compagnons :
+
+> **اللَّهُمَّ لاَ عَيْشَ إِلاَّ عَيْشُ الآخِرَهْ فَأَكْرِمِ الأَنْصَارَ وَالْمُهَاجِرَهْ**
 >
-> *« Ô Allah, mets le dunya dans ma main et non dans mon cœur, et fais de l'au-delà ma plus grande préoccupation. »*
+> *« Ô Allah, il n'est de vie que la vie de l'au-delà : honore donc les Anṣār et les Muhājirūn. »* — al-Bukhārī (2961)
 
 ---
 
@@ -331,12 +308,11 @@ Pose-toi ces questions honnêtement :
 
 | # | Point Clé |
 |---|-----------|
-| 1️⃣ | Le croyant vit dans ce monde comme un étranger ou un voyageur |
-| 2️⃣ | Le détachement est dans le cœur, pas dans le mode de vie |
+| 1️⃣ | Le croyant vit dans ce monde comme un étranger, ou mieux, comme un voyageur |
+| 2️⃣ | Le détachement est dans le cœur, pas dans le rejet du licite |
 | 3️⃣ | Posséder est permis, être possédé est le problème |
-| 4️⃣ | Vivre chaque jour comme si c'était le dernier |
-| 5️⃣ | La vraie patrie du croyant est le Paradis |
-| 6️⃣ | Le court espoir (قصر الأمل) pousse à l'action |
+| 4️⃣ | Ne pas attendre le matin ni le soir pour faire le bien |
+| 5️⃣ | La vraie demeure du croyant est l'au-delà |
 
 ---
 
@@ -344,18 +320,15 @@ Pose-toi ces questions honnêtement :
 
 | Ouvrage | Auteur |
 |---------|--------|
-| **Sahih Al-Bukhari** | Imam Al-Bukhari |
+| **Sahih Al-Bukhari** — n° 6416 | Imam Al-Bukhari |
 | **Jami' Al-'Ulum wal-Hikam** | Ibn Rajab Al-Hanbali |
-| **Sharh Al-Arba'in An-Nawawiyyah** | Imam An-Nawawi |
-| **Madarij As-Salikin** | Ibn Al-Qayyim |
-| **Az-Zuhd** | Imam Ahmad |
-| **Hilyat Al-Awliya** | Abu Nu'aym |
+| **Fath Al-Bari** | Ibn Hajar Al-Asqalani |
 
 ---
 
 **والله أعلم**
 
-*Ô Allah, fais que le dunya soit dans nos mains et non dans nos cœurs, et accorde-nous la vraie patrie au Paradis.*
+*Ô Allah, fais que le dunya soit dans nos mains et non dans nos cœurs, et accorde-nous la vraie demeure au Paradis.*
 
 **اللَّهُمَّ اجْعَلْنَا مِنَ الزَّاهِدِينَ فِي الدُّنْيَا الرَّاغِبِينَ فِي الْآخِرَةِ**
 `;

@@ -6,23 +6,23 @@
 
 export const content = `# 📜 عجباً لأمر المؤمن — L'Affaire du Croyant est Étonnante
 
-> Ce hadith est un **fondement de la psychologie islamique** et un remède contre l'anxiété et le désespoir. Il offre une vision transformatrice qui fait de chaque moment de la vie une opportunité de bien.
+> Médine. **Umm Salama** vient de perdre son mari, Abū Salama. Elle se souvient d'une invocation que le Prophète ﷺ lui a apprise pour les jours de malheur : *« Ô Allah, récompense-moi dans mon épreuve et donne-moi en échange mieux qu'elle. »* Mais au moment de la dire, une pensée l'arrête : *« Quel musulman est meilleur qu'Abū Salama ? Sa famille fut la première à émigrer vers le Messager d'Allah ! »* Elle la dit quand même. Quelque temps plus tard, c'est **le Messager d'Allah ﷺ lui-même** qui la demande en mariage (Muslim 918). Le hadith de cette leçon explique ce qui s'est passé.
 
 ---
 
 ## 📖 Texte du Hadith (متن الحديث)
 
-### 🔷 Texte Arabe avec Tashkil
+### 🔷 Texte Arabe
 
-عَنْ **صُهَيْبِ بْنِ سِنَانٍ** رَضِيَ اللهُ عَنْهُ قَالَ: قَالَ رَسُولُ اللهِ ﷺ:
+عَنْ **صُهَيْبٍ** رَضِيَ اللهُ عَنْهُ قَالَ: قَالَ رَسُولُ اللهِ ﷺ:
 
-**« عَجَبًا لِأَمْرِ الْمُؤْمِنِ، إِنَّ أَمْرَهُ كُلَّهُ خَيْرٌ، وَلَيْسَ ذَاكَ لِأَحَدٍ إِلَّا لِلْمُؤْمِنِ، إِنْ أَصَابَتْهُ سَرَّاءُ شَكَرَ فَكَانَ خَيْرًا لَهُ، وَإِنْ أَصَابَتْهُ ضَرَّاءُ صَبَرَ فَكَانَ خَيْرًا لَهُ »**
+**« عَجَبًا لأَمْرِ الْمُؤْمِنِ إِنَّ أَمْرَهُ كُلَّهُ خَيْرٌ وَلَيْسَ ذَاكَ لأَحَدٍ إِلاَّ لِلْمُؤْمِنِ إِنْ أَصَابَتْهُ سَرَّاءُ شَكَرَ فَكَانَ خَيْرًا لَهُ وَإِنْ أَصَابَتْهُ ضَرَّاءُ صَبَرَ فَكَانَ خَيْرًا لَهُ »**
 
 ### 🔷 Traduction Française
 
-D'après **Suhayb ibn Sinan** — qu'Allah l'agrée — le Messager d'Allah ﷺ a dit :
+D'après **Ṣuhayb** — qu'Allah l'agrée — le Messager d'Allah ﷺ a dit :
 
-**« Comme l'affaire du croyant est étonnante ! Tout son sort est un bien, et cela n'est accordé à personne d'autre que le croyant : s'il lui arrive un bonheur, il remercie, et c'est un bien pour lui ; et s'il lui arrive un malheur, il patiente, et c'est un bien pour lui. »**
+**« Comme l'affaire du croyant est étonnante ! Toute son affaire est un bien, et cela n'appartient à personne d'autre qu'au croyant : s'il lui arrive un bonheur, il remercie, et c'est un bien pour lui ; et s'il lui arrive un malheur, il patiente, et c'est un bien pour lui. »**
 
 ---
 
@@ -31,31 +31,29 @@ D'après **Suhayb ibn Sinan** — qu'Allah l'agrée — le Messager d'Allah ﷺ 
 | Source | Numéro | Statut |
 |--------|--------|--------|
 | **Sahih Muslim** | 2999 | ✅ Sahih |
-| **Musnad Ahmad** | 18455 | ✅ Sahih |
-| **Sahih Ibn Hibban** | 2896 | ✅ Sahih |
 
-> 💡 Ce hadith est rapporté exclusivement par Muslim et non par Al-Bukhari, mais il fait partie des hadiths les plus cités pour son message universel sur l'optimisme du croyant.
+> 💡 Ce hadith ne se trouve dans aucun autre des six grands recueils : c'est Muslim seul qui nous l'a transmis.
 
 ---
 
 ## 🎓 Importance de ce Hadith (منزلة الحديث)
 
-### 📌 Paroles des Savants
+### 📌 Ce que le Coran dit de la même chose
 
-| Savant | Citation |
-|--------|----------|
-| **Imam An-Nawawi** رحمه الله | *« Ce hadith contient un principe immense : le croyant est toujours gagnant, quelle que soit sa situation. »* — *Sharh Sahih Muslim* |
-| **Ibn Al-Qayyim** رحمه الله | *« Ce hadith est un remède pour les cœurs malades et un fondement de la tranquillité de l'âme. »* — *Madarij As-Salikin* |
-| **Ibn Rajab Al-Hanbali** رحمه الله | *« Il enseigne que la foi transforme les épreuves en bénédictions et les bienfaits en occasions de rapprochement d'Allah. »* — *Jami' Al-'Ulum wal-Hikam* |
-| **Al-Qurtubi** رحمه الله | *« C'est un privilège exclusif du croyant sincère, qui voit en tout chose la sagesse divine. »* — *Al-Mufhim* |
+Quatre fois, le Coran réunit les deux qualités du hadith dans une même expression :
+
+> **﴿ إِنَّ فِي ذَٰلِكَ لَآيَاتٍ لِّكُلِّ صَبَّارٍ شَكُورٍ ﴾**
+>
+> *« Dans tout cela il y a des signes pour tout homme plein d'endurance et de reconnaissance. »*
+>
+> — **[Ibrahim : 5]**, et de même en Luqman : 31, Saba' : 19 et Ash-Shura : 33
 
 ### 📌 Pourquoi ce Hadith est-il Fondamental ?
 
-1. **Psychologie islamique** : Il établit une vision du monde qui élimine l'anxiété existentielle
-2. **Équation gagnante** : Le croyant est toujours dans le bien, peu importe les circonstances
-3. **Exclusivité** : Ce privilège est réservé au croyant sincère uniquement
-4. **Équilibre émotionnel** : Il enseigne la juste réaction face au bonheur et au malheur
-5. **Thérapie spirituelle** : C'est un remède contre la dépression et le désespoir
+1. **Une vision du monde** : aucune situation n'est perdue pour le croyant
+2. **Deux réponses** : la gratitude (شكر) et la patience (صبر)
+3. **Exclusivité** : ce privilège est réservé au croyant
+4. **Équilibre émotionnel** : il enseigne la juste réaction face au bonheur et au malheur
 
 ---
 
@@ -79,14 +77,10 @@ D'après **Suhayb ibn Sinan** — qu'Allah l'agrée — le Messager d'Allah ﷺ 
 | Élément | Fonction | Explication |
 |---------|----------|-------------|
 | **عَجَبًا** | مفعول مطلق لفعل محذوف | Expression d'étonnement (تعجب) |
-| **لِأَمْرِ** | جار ومجرور | Complément de cause |
+| **لِأَمْرِ** | جار ومجرور | Complément |
 | **الْمُؤْمِنِ** | مضاف إليه | Complément du nom |
-| **أَمْرَهُ كُلَّهُ** | مبتدأ + توكيد | Sujet avec emphase (tout son affaire) |
-| **خَيْرٌ** | خبر المبتدأ | Attribut du sujet |
-
-### 🔎 Subtilité Linguistique
-
-Les mots **سَرَّاء** et **ضَرَّاء** sont sur le schème **فَعْلَاء** qui exprime l'intensité. Ce ne sont pas de simples joies ou peines, mais des moments forts de bonheur ou d'épreuve.
+| **أَمْرَهُ كُلَّهُ** | اسم إنّ + توكيد | Sujet de إنّ avec emphase (toute son affaire) |
+| **خَيْرٌ** | خبر إنّ | Attribut |
 
 > Le mot **عَجَبًا** exprime l'émerveillement du Prophète ﷺ lui-même devant ce privilège accordé aux croyants.
 
@@ -98,47 +92,32 @@ Les mots **سَرَّاء** et **ضَرَّاء** sont sur le schème **فَعْ
 
 Le Prophète ﷺ s'émerveille d'un fait extraordinaire :
 
-> **Pour le croyant sincère, CHAQUE situation de la vie se transforme en bien.**
+> **Pour le croyant, CHAQUE situation de la vie peut devenir un bien.**
 
-C'est une **équation à 100% de réussite** :
+À une condition : **la bonne réponse**.
 
-| Situation | Réaction Correcte | Résultat |
+| Situation | Réponse du croyant | Résultat |
 |-----------|-------------------|----------|
-| **Bonheur** (سَرَّاء) | **Gratitude** (شُكْر) | ✅ Bien → Récompense |
-| **Malheur** (ضَرَّاء) | **Patience** (صَبْر) | ✅ Bien → Récompense |
+| **Bonheur** (سَرَّاء) | **Gratitude** (شُكْر) | ✅ Un bien pour lui |
+| **Malheur** (ضَرَّاء) | **Patience** (صَبْر) | ✅ Un bien pour lui |
 
 ### 🔷 Les Leçons Tirées (الفوائد المستنبطة)
 
 | # | Leçon | Explication |
 |---|-------|-------------|
-| 1️⃣ | **Exclusivité du croyant** | Ce privilège n'est pas pour tout le monde |
-| 2️⃣ | **La foi transforme la réalité** | Les mêmes événements ont des effets différents selon la foi |
-| 3️⃣ | **Deux piliers essentiels** | Shukr et Sabr sont les clés de cette équation |
-| 4️⃣ | **Pas de situation perdante** | Le croyant est toujours gagnant |
-| 5️⃣ | **Vision optimiste obligatoire** | Le pessimisme contredit ce hadith |
+| 1️⃣ | **Exclusivité du croyant** | Le Prophète ﷺ le dit : *« cela n'appartient à personne d'autre »* |
+| 2️⃣ | **La foi transforme la réalité** | Les mêmes événements ont des effets différents selon la réponse |
+| 3️⃣ | **Deux piliers** | Shukr et Sabr sont les clés de cette équation |
+| 4️⃣ | **Pas de situation perdue** | Le croyant a toujours quelque chose à gagner |
 
-### 🔷 Le Privilège Exclusif du Croyant
+### 🔷 Pourquoi le malheur du croyant est-il un bien ?
 
-| Personne | Face au Bonheur | Face au Malheur |
-|----------|-----------------|-----------------|
-| **Non-croyant** | Jouissance sans gratitude | Désespoir, révolte, dépression |
-| **Croyant faible** | Oublie Allah, s'attribue le mérite | Se plaint, s'effondre |
-| **Croyant sincère** | Shukr → Récompense divine | Sabr → Expiation + Récompense |
-
----
-
-## 🕌 Avis des Madhahib (آراء المذاهب)
-
-### Position sur le Sabr et le Shukr
-
-| Madhab | Position | Référence |
-|--------|----------|-----------|
-| 🟢 **Hanafi** | Le sabr et le shukr sont des stations spirituelles (maqamat) obligatoires | *Ihya 'Ulum Ad-Din* |
-| 🟡 **Maliki** | La gratitude dans l'aisance est aussi difficile que la patience dans l'épreuve | *Tartib Al-Madarik* |
-| 🔵 **Shafi'i** | Le croyant doit cultiver les deux qualités pour réaliser ce hadith | *Al-Majmu'* |
-| 🟣 **Hanbali** | Ce hadith prouve que la foi complète requiert sabr et shukr | *Madarij As-Salikin* |
-
-> **Débat classique** : Quel est le plus méritoire, le riche reconnaissant (الغني الشاكر) ou le pauvre patient (الفقير الصابر) ? Les savants ont divergé, mais ce hadith montre que les deux sont dans le bien.
+| Raison | Preuve |
+|--------|--------|
+| **Expiation des péchés** | *« Aucune fatigue, aucune maladie, aucun souci, aucune tristesse, aucun mal, aucun chagrin n'atteint le musulman, pas même une épine qui le pique, sans qu'Allah n'efface par cela une partie de ses fautes. »* — al-Bukhārī (5641), Muslim (2573) |
+| **Un signe de bien** | *« Celui à qui Allah veut du bien, Il l'éprouve. »* — al-Bukhārī (5645) |
+| **Une compensation** | *« Ô Allah, récompense-moi dans mon épreuve et donne-moi en échange mieux qu'elle »* : Allah donne alors mieux (Muslim 918) |
+| **Il ne sait pas ce qui est bien pour lui** | *« Il se peut que vous ayez de l'aversion pour une chose alors qu'elle vous est un bien. »* [Al-Baqarah : 216] |
 
 ---
 
@@ -146,47 +125,41 @@ C'est une **équation à 100% de réussite** :
 
 ### Du Coran (من القرآن)
 
-#### 1. L'ordre de patience et gratitude
-
-> **﴿ إِنَّ فِي ذَٰلِكَ لَآيَاتٍ لِّكُلِّ صَبَّارٍ شَكُورٍ ﴾**
->
-> *« Il y a en cela des signes pour tout homme patient et reconnaissant. »*
->
-> — **[Ibrahim : 5, Luqman : 31, Saba : 19, Ash-Shura : 33]**
-
-#### 2. L'épreuve comme purification
+#### 1. L'épreuve annoncée
 
 > **﴿ وَلَنَبْلُوَنَّكُم بِشَيْءٍ مِّنَ الْخَوْفِ وَالْجُوعِ وَنَقْصٍ مِّنَ الْأَمْوَالِ وَالْأَنفُسِ وَالثَّمَرَاتِ ۗ وَبَشِّرِ الصَّابِرِينَ ﴾**
 >
-> *« Nous vous éprouverons par la peur, la faim, la perte de biens, de vies et de récoltes. Annonce la bonne nouvelle aux patients. »*
+> *« Très certainement, Nous vous éprouverons par un peu de peur, de faim et de diminution de biens, de personnes et de fruits. Et fais la bonne annonce aux endurants. »*
 >
 > — **[Al-Baqarah : 155]**
 
-#### 3. La gratitude qui augmente les bienfaits
+#### 2. La gratitude qui augmente les bienfaits
 
 > **﴿ لَئِن شَكَرْتُمْ لَأَزِيدَنَّكُمْ ﴾**
 >
-> *« Si vous êtes reconnaissants, Je vous augmenterai certainement. »*
+> *« Si vous êtes reconnaissants, très certainement J'augmenterai [Mes bienfaits] pour vous. »*
 >
 > — **[Ibrahim : 7]**
 
 ### De la Sunna (من السنة)
 
-#### Hadith de l'expiation des péchés
+#### La patience se joue au premier choc
 
-> **« مَا يُصِيبُ الْمُسْلِمَ مِنْ نَصَبٍ وَلَا وَصَبٍ وَلَا هَمٍّ وَلَا حَزَنٍ وَلَا أَذًى وَلَا غَمٍّ، حَتَّى الشَّوْكَةِ يُشَاكُهَا، إِلَّا كَفَّرَ اللَّهُ بِهَا مِنْ خَطَايَاهُ »**
->
-> *« Aucune fatigue, maladie, souci, tristesse, mal ou chagrin n'atteint le musulman, même une épine qui le pique, sans qu'Allah n'expie par cela une partie de ses péchés. »*
->
-> — **[Al-Bukhari (5641) et Muslim (2573)]**
+Le Prophète ﷺ passa près d'une femme qui pleurait sur une tombe et lui dit de craindre Allah et de patienter. Elle répondit sans le reconnaître : *« Laisse-moi, tu n'as pas été frappé par mon malheur ! »* Quand on lui apprit qui il était, elle vint s'excuser à sa porte. Il lui dit :
 
-#### Hadith de la jalousie envers le patient
+> **« إِنَّمَا الصَّبْرُ عِنْدَ الصَّدْمَةِ الأُولَى »**
+>
+> *« La patience, c'est au premier choc. »* — al-Bukhārī (1283)
 
-> **« عَجِبَ رَبُّنَا مِنْ عَبْدِهِ إِذَا قَالَ: رَبِّ اغْفِرْ لِي ذُنُوبِي، إِنَّهُ لَا يَغْفِرُ الذُّنُوبَ إِلَّا أَنْتَ »**
+#### Les larmes du Prophète ﷺ
+
+Quand son fils Ibrāhīm rendit l'âme, les yeux du Prophète ﷺ se remplirent de larmes. 'Abd ar-Raḥmān ibn 'Awf s'étonna : *« Toi aussi, Messager d'Allah ? »* Il répondit : *« C'est une miséricorde. »* Puis il dit :
+
+> **« إِنَّ الْعَيْنَ تَدْمَعُ، وَالْقَلْبَ يَحْزَنُ، وَلاَ نَقُولُ إِلاَّ مَا يَرْضَى رَبُّنَا، وَإِنَّا بِفِرَاقِكَ يَا إِبْرَاهِيمُ لَمَحْزُونُونَ »**
 >
-> *« Notre Seigneur s'émerveille de Son serviteur quand il dit : Seigneur, pardonne-moi mes péchés, car nul ne pardonne les péchés si ce n'est Toi. »*
->
-> — **[Ahmad et Abu Dawud]**
+> *« L'œil verse des larmes, le cœur s'attriste, et nous ne disons que ce qui agrée notre Seigneur. Ô Ibrāhīm, ton départ nous attriste. »* — al-Bukhārī (1303)
+
+> 💧 La patience n'interdit donc pas les larmes : elle interdit les paroles et les gestes de révolte.
 
 ---
 
@@ -194,30 +167,30 @@ C'est une **équation à 100% de réussite** :
 
 ### 📱 Face aux Difficultés de la Vie Moderne
 
-| Situation Moderne | ❌ Réaction Sans Foi | ✅ Réaction du Croyant |
-|-------------------|---------------------|----------------------|
-| **Perte d'emploi** | Dépression, anxiété, désespoir | Sabr + Confiance → Allah prépare mieux |
-| **Maladie grave** | Révolte contre le destin | Sabr → Expiation + Élévation |
-| **Échec aux examens** | Effondrement, perte de confiance | Sabr → Leçon + Nouvelle opportunité |
-| **Problèmes conjugaux** | Colère, divorce impulsif | Sabr + Effort → Récompense |
+| Situation Moderne | ❌ Réaction sans patience | ✅ Réaction du croyant |
+|-------------------|--------------------------|----------------------|
+| **Perte d'emploi** | Désespoir, ressentiment | Patience, recherche active, confiance en Allah |
+| **Maladie grave** | Révolte contre le destin | Patience, soins, espoir de l'expiation |
+| **Échec aux examens** | Effondrement, perte de confiance | Patience, en tirer une leçon et recommencer |
+| **Problèmes conjugaux** | Colère, décision impulsive | Patience et effort de réconciliation |
 
 ### 🎉 Face aux Bonheurs de la Vie
 
-| Situation Positive | ❌ Réaction Sans Foi | ✅ Réaction du Croyant |
-|--------------------|---------------------|----------------------|
-| **Promotion au travail** | Orgueil, « je le mérite » | Shukr → Hamdulillah, c'est d'Allah |
-| **Naissance d'un enfant** | Fierté personnelle | Shukr → Responsabilité + Gratitude |
-| **Richesse soudaine** | Dépenses excessives | Shukr → Sadaqa + Modération |
-| **Bonne santé** | Insouciance | Shukr → Utiliser cette santé pour Allah |
+| Situation Positive | ❌ Réaction sans gratitude | ✅ Réaction du croyant |
+|--------------------|---------------------------|----------------------|
+| **Promotion au travail** | Orgueil, « je le mérite » | Alhamdulillah : c'est d'Allah |
+| **Naissance d'un enfant** | Fierté personnelle | Gratitude et sens des responsabilités |
+| **Richesse soudaine** | Dépenses excessives | Gratitude, aumône, modération |
+| **Bonne santé** | Insouciance | Utiliser cette santé dans le bien |
 
 ### 💡 Transformer sa Vision Quotidienne
 
 | Vision Pessimiste | Vision du Croyant |
 |-------------------|-------------------|
-| « J'ai perdu mon travail = catastrophe » | « Peut-être qu'Allah me prépare mieux » |
-| « Je suis malade = punition » | « Mes péchés sont expiés, je me rapproche d'Allah » |
-| « J'ai de l'argent = je suis fort » | « C'est un test, dois-je remercier correctement ? » |
-| « Personne ne m'aide = je suis seul » | « Allah est avec les patients » |
+| « J'ai perdu mon travail = catastrophe » | « Il se peut que vous ayez de l'aversion pour une chose alors qu'elle vous est un bien » (Al-Baqarah : 216) |
+| « Je suis malade = tout est fini » | « Allah efface mes fautes par cette épreuve » |
+| « J'ai de l'argent = je suis fort » | « C'est un bienfait : vais-je remercier ? » |
+| « Personne ne m'aide = je suis seul » | « Allah est avec ceux qui sont endurants » (Al-Baqarah : 153) |
 
 ---
 
@@ -227,34 +200,33 @@ C'est une **équation à 100% de réussite** :
 
 | Erreur | Correction |
 |--------|------------|
-| **« Tout ira bien automatiquement »** | Non, le bien vient avec la RÉACTION correcte (sabr/shukr) |
-| **« Je n'ai pas besoin de faire d'efforts »** | Le sabr inclut l'action, pas la passivité |
-| **« Le bonheur est toujours bon »** | Seulement si tu remercies, sinon c'est une épreuve |
-| **« Le malheur est toujours mauvais »** | Pour le croyant patient, c'est une purification |
+| **« Tout ira bien automatiquement »** | Non : le hadith lie le bien à la RÉPONSE (gratitude ou patience) |
+| **« Je n'ai pas besoin de faire d'efforts »** | La patience n'empêche pas de chercher des solutions |
+| **« Le bonheur est toujours bon »** | Il est un bien pour celui qui remercie |
+| **« Le malheur est toujours mauvais »** | Pour celui qui patiente, il efface les fautes |
 
 ### 🔴 Ce que ce Hadith ne Dit Pas
 
 | Fausse Conclusion | Vérité |
 |-------------------|--------|
-| « Ne fais aucun effort pour changer ta situation » | Le sabr inclut l'effort + l'acceptation du résultat |
-| « Sois content de l'injustice » | Combattre l'injustice fait partie du sabr |
-| « N'exprime jamais ta tristesse » | Le Prophète ﷺ a pleuré, la tristesse naturelle est permise |
-| « Le bonheur mondain est mauvais » | Non, il faut juste l'accompagner de gratitude |
+| « Ne fais aucun effort pour changer ta situation » | Patienter, ce n'est pas renoncer à agir |
+| « N'exprime jamais ta tristesse » | Le Prophète ﷺ a pleuré son fils (al-Bukhārī 1303) |
+| « Le bonheur de ce monde est mauvais » | Non, il faut l'accompagner de gratitude |
 
 ---
 
 ## ❓ Questions Fréquentes
 
-### « Comment pratiquer le sabr concrètement ? »
+### « Comment pratiquer la patience concrètement ? »
 
-| Niveau | Action |
-|--------|--------|
-| **Langue** | Dire « Inna lillahi wa inna ilayhi raji'un » + ne pas se plaindre |
-| **Cœur** | Accepter le décret d'Allah, ne pas avoir de ressentiment |
-| **Corps** | Ne pas faire d'actes de désespoir (se frapper, déchirer ses vêtements) |
-| **Action** | Chercher des solutions tout en acceptant le résultat |
+| Niveau | Action | Preuve |
+|--------|--------|--------|
+| **Langue** | Dire *« Innā lillāhi wa innā ilayhi rāji'ūn »* et l'invocation d'Umm Salama | Muslim (918) |
+| **Cœur** | Accepter le décret, sans révolte | *« Nous ne disons que ce qui agrée notre Seigneur »* (al-Bukhārī 1303) |
+| **Corps** | Pas de gestes de désespoir | *« N'est pas des nôtres celui qui se frappe les joues, déchire ses vêtements et lance les cris de la Jâhiliyya »* (al-Bukhārī 1294) |
+| **Moment** | Dès le premier choc | Al-Bukhārī (1283) |
 
-### « Comment pratiquer le shukr concrètement ? »
+### « Comment pratiquer la gratitude concrètement ? »
 
 | Niveau | Action |
 |--------|--------|
@@ -262,16 +234,6 @@ C'est une **équation à 100% de réussite** :
 | **Cœur** | Reconnaître que tout vient d'Allah, pas de soi-même |
 | **Corps** | Utiliser le bienfait dans l'obéissance à Allah |
 | **Partage** | Donner aux autres une partie de ce qu'Allah t'a donné |
-
-### « Pourquoi le malheur du croyant est-il un bien ? »
-
-| Raison | Explication |
-|--------|-------------|
-| **Expiation des péchés** | Les épreuves effacent les fautes |
-| **Élévation des degrés** | Celui qui patiente a des rangs plus élevés |
-| **Rapprochement d'Allah** | L'épreuve fait qu'on invoque plus |
-| **Détachement du dunya** | On se rappelle que ce monde est temporaire |
-| **Développement du caractère** | La patience forge l'âme |
 
 ---
 
@@ -283,14 +245,14 @@ C'est une **équation à 100% de réussite** :
 
 | Si c'est positif | Si c'est négatif |
 |------------------|------------------|
-| Dis **« Alhamdulillah »** consciemment | Dis **« Inna lillahi wa inna ilayhi raji'un »** |
+| Dis **« Alhamdulillah »** consciemment | Dis **« Innā lillāhi wa innā ilayhi rāji'ūn »** |
 | Réfléchis : comment remercier par les actes ? | Réfléchis : quelle leçon ? Quelle action ? |
-| Note-le dans un carnet de gratitude | Note-le comme une opportunité de sabr |
+| Note-le dans un carnet de gratitude | Note-le comme une occasion de patience |
 
 ### 📝 Journal Quotidien
 
-| Jour | Événement Positif + Shukr | Événement Difficile + Sabr |
-|------|---------------------------|----------------------------|
+| Jour | Événement Positif + Gratitude | Événement Difficile + Patience |
+|------|-------------------------------|--------------------------------|
 | Lundi | | |
 | Mardi | | |
 | Mercredi | | |
@@ -299,11 +261,11 @@ C'est une **équation à 100% de réussite** :
 | Samedi | | |
 | Dimanche | | |
 
-### 📝 Invocation
+### 📝 L'invocation d'Umm Salama
 
-> **اللَّهُمَّ اجْعَلْنِي مِنَ الشَّاكِرِينَ فِي السَّرَّاءِ، وَمِنَ الصَّابِرِينَ فِي الضَّرَّاءِ، وَارْزُقْنِي حُسْنَ الظَّنِّ بِكَ فِي كُلِّ أَحْوَالِي**
+> **إِنَّا لِلَّهِ وَإِنَّا إِلَيْهِ رَاجِعُونَ اللَّهُمَّ أْجُرْنِي فِي مُصِيبَتِي وَأَخْلِفْ لِي خَيْرًا مِنْهَا**
 >
-> *« Ô Allah, fais de moi quelqu'un qui remercie dans l'aisance, qui patiente dans l'adversité, et accorde-moi de bien penser de Toi en toutes circonstances. »*
+> *« Nous sommes à Allah et c'est vers Lui que nous retournons. Ô Allah, récompense-moi dans mon épreuve et donne-moi en échange mieux qu'elle. »* — Muslim (918)
 
 ---
 
@@ -311,12 +273,11 @@ C'est une **équation à 100% de réussite** :
 
 | # | Point Clé |
 |---|-----------|
-| 1️⃣ | Pour le croyant sincère, TOUTE situation est un bien |
-| 2️⃣ | Ce privilège est exclusif au croyant (pas aux autres) |
-| 3️⃣ | L'équation : Bonheur + Shukr = Bien / Malheur + Sabr = Bien |
-| 4️⃣ | Le sabr n'est pas passivité, il inclut l'effort et l'acceptation |
-| 5️⃣ | Le shukr n'est pas que verbal, il se traduit en actes |
-| 6️⃣ | Ce hadith est un remède contre l'anxiété et la dépression |
+| 1️⃣ | Pour le croyant, toute situation peut devenir un bien |
+| 2️⃣ | Ce privilège est propre au croyant |
+| 3️⃣ | Bonheur + gratitude = bien ; malheur + patience = bien |
+| 4️⃣ | La patience se joue au premier choc, et elle n'interdit pas les larmes |
+| 5️⃣ | La gratitude ne se dit pas seulement, elle se vit en actes |
 
 ---
 
@@ -324,12 +285,8 @@ C'est une **équation à 100% de réussite** :
 
 | Ouvrage | Auteur |
 |---------|--------|
-| **Sahih Muslim** | Imam Muslim |
-| **Sharh Sahih Muslim** | Imam An-Nawawi |
-| **Madarij As-Salikin** | Ibn Al-Qayyim |
-| **Jami' Al-'Ulum wal-Hikam** | Ibn Rajab Al-Hanbali |
-| **'Uddat As-Sabirin** | Ibn Al-Qayyim |
-| **Al-Mufhim** | Imam Al-Qurtubi |
+| **Sahih Muslim** — n° 2999 et 918 | Imam Muslim |
+| **Sahih Al-Bukhari** — n° 1283, 1294, 1303, 5641, 5645 | Imam Al-Bukhari |
 
 ---
 
