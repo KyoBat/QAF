@@ -581,9 +581,9 @@ export const lessonEntries: BankEntry[] = [
     lessonId: 'lesson-036',
     kind: 'lesson',
     question: {
-      fr: "Votre épargne a varié toute l'année : sur quel montant calcule-t-on réellement la zakat, et à partir de quel seuil devient-elle obligatoire aujourd'hui ?",
-      ar: 'تقلّب رصيدُك طوال العام: فعلى أيِّ مبلغٍ تُحسب الزكاة حقيقةً؟ ومن أيِّ نصابٍ تجب اليوم؟',
-      en: 'Your savings fluctuated all year: on which amount is zakat actually calculated, and from what threshold does it become obligatory today?',
+      fr: "Chaque année, 'Uthmān annonçait : « Voici le mois de votre zakat. » Savez-vous ce qu'il demandait de faire d'abord à ceux qui avaient des dettes ?",
+      ar: 'كان عثمانُ يقول كلَّ عام: «هذا شهرُ زكاتكم». أتعرف ما كان يأمر به أوّلًا مَن كان عليه دَين؟',
+      en: "Every year, 'Uthman announced: “This is the month of your zakat.” Do you know what he first asked of those who had debts?",
     },
   },
   {

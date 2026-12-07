@@ -72,7 +72,7 @@ export const content = `# 📜 حِسَابُ الزَّكَاةِ — Calculer 
 | **Marchandises** | À leur valeur, au mois fixé | 🟡 Al-Muwaṭṭa' 17, 19 |
 | **Actions** | Selon qu'elles sont gardées pour la revente ou pour les dividendes | 🏛️ Résolutions n° 28 et 121 |
 | **Loyers encaissés** | Après une année depuis leur encaissement | 🟡 Al-Muwaṭṭa' 17, 7 ; 🏛️ résolution n° 2 |
-| **Créance reçue** | Chez Mālik, une seule zakat quand on la reçoit | 🟡 Al-Muwaṭṭa' 17, 18 ; 🏛️ résolution n° 1 (leçon 029) |
+| **Créance reçue** | Chez Mālik, une seule zakat quand on la reçoit | 🟡 Al-Muwaṭṭa' 17, 18 |
 
 ### 🔷 Ce que l'on ne compte pas
 

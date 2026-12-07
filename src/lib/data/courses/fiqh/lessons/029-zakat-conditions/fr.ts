@@ -99,8 +99,6 @@ La zakat suit l'attestation de foi : le Prophète ﷺ ordonna à Mu'adh d'appele
 
 Il en donne la raison : les marchandises gardées plusieurs années pour le commerce ne paient qu'une zakat quand on les vend ; et l'on ne paie pas la zakat d'un bien avec un autre bien (Al-Muwaṭṭa' 17, 18).
 
-> 🏛️ **L'Académie internationale du fiqh islamique** (résolution n° 1, 2ᵉ session, Djeddah, 1985) a constaté qu'aucun texte du Coran ni de la Sunna ne détaille la zakat des créances, et que les écoles divergent. Elle a décidé : la zakat est due **chaque année** si le débiteur est solvable et disposé à payer ; elle est due **après une année à compter du remboursement** si le débiteur est insolvable ou s'il fait traîner.
-
 ### 🔷 5. La dette : l'argent que tu dois
 
 | Point | Preuve |
@@ -141,8 +139,6 @@ Il en donne la raison : les marchandises gardées plusieurs années pour le comm
 <summary>📜 Voir la réponse</summary>
 
 🟡 Mālik : même si la créance est restée plusieurs années chez le débiteur, son propriétaire ne doit, quand il la reçoit, « qu'une seule zakat ». — Al-Muwaṭṭa' 17, 18
-
-🏛️ L'Académie du fiqh (résolution n° 1) distingue : si l'ami était solvable et prêt à rembourser, la zakat est due pour chaque année.
 
 </details>
 
