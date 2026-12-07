@@ -281,7 +281,7 @@ Il s'appuie sur ce hadith : *« Il n'est pas de troupe qui combat dans le sentie
 
 > **﴿ قُلْ إِنَّ صَلَاتِي وَنُسُكِي وَمَحْيَايَ وَمَمَاتِي لِلَّهِ رَبِّ الْعَالَمِينَ ﴾**
 >
-> *« Dis : "En vérité, ma prière, mes actes de dévotion, ma vie et ma mort appartiennent à Allah, Seigneur de l'univers." »* [Al-An'am : 162]
+> *« Dis : "En vérité, ma Salât, mes actes de dévotion, ma vie et ma mort appartiennent à Allah, Seigneur de l'Univers." »* [Al-An'am : 162]
 
 ---
 

@@ -4,9 +4,9 @@
  * Contenu en Français - Méthodologie académique avec références vérifiées
  */
 
-export const content = `# 📜 Le Vrai Tawakkul — لَوْ أَنَّكُمْ تَتَوَكَّلُونَ عَلَى اللَّهِ حَقَّ تَوَكُّلِهِ
+export const content = `# 📜 Le Vrai Tawakkul — لَوْ أَنَّكُمْ كُنْتُمْ تَوَكَّلُونَ عَلَى اللَّهِ حَقَّ تَوَكُّلِهِ
 
-> Ce hadith fondamental a été rapporté par **'Umar ibn al-Khattāb** رضي الله عنه, le deuxième calife bien guidé. Il corrige une conception erronée du tawakkul qui consisterait en une passivité totale, en montrant que les oiseaux eux-mêmes, bien que leur subsistance soit garantie par Allah, doivent sortir la chercher.
+> Sargh, aux portes de la Syrie. 'Umar ibn al-Khaṭṭāb arrive avec les Compagnons : on lui annonce que **la peste** s'est déclarée dans le pays. Il consulte les Muhājirūn, puis les Anṣār : ils se divisent. Les anciens de Quraysh, eux, sont unanimes : il faut rentrer. 'Umar annonce le départ. Abū 'Ubayda proteste : *« Tu fuis le décret d'Allah ? »* 'Umar répond : *« Oui, nous fuyons le décret d'Allah vers le décret d'Allah. Si tu avais des chameaux dans une vallée à deux versants, l'un fertile et l'autre aride, ne serait-ce pas par le décret d'Allah que tu les ferais paître sur l'un comme sur l'autre ? »* (al-Bukhārī 5729). Le même 'Umar rapporte le hadith de cette leçon : prendre les moyens, et s'en remettre à Allah.
 
 ---
 
@@ -16,9 +16,9 @@ export const content = `# 📜 Le Vrai Tawakkul — لَوْ أَنَّكُمْ 
 
 D'après **'Umar ibn al-Khattāb** رضي الله عنه, le Messager d'Allah ﷺ a dit :
 
-**« لَوْ أَنَّكُمْ تَتَوَكَّلُونَ عَلَى اللَّهِ حَقَّ تَوَكُّلِهِ لَرَزَقَكُمْ كَمَا يَرْزُقُ الطَّيْرَ، تَغْدُو خِمَاصًا وَتَرُوحُ بِطَانًا »**
+**« لَوْ أَنَّكُمْ كُنْتُمْ تَوَكَّلُونَ عَلَى اللَّهِ حَقَّ تَوَكُّلِهِ لَرُزِقْتُمْ كَمَا تُرْزَقُ الطَّيْرُ تَغْدُو خِمَاصًا وَتَرُوحُ بِطَانًا »**
 
-*« Si vous vous en remettiez à Allah d'un vrai tawakkul, Il vous accorderait votre subsistance comme Il la donne aux oiseaux : ils partent le matin le ventre vide et reviennent le soir rassasiés. »*
+*« Si vous placiez votre confiance en Allah comme il se doit, vous recevriez votre subsistance comme la reçoivent les oiseaux : ils partent le matin le ventre vide et reviennent le soir rassasiés. »*
 
 ---
 
@@ -27,10 +27,9 @@ D'après **'Umar ibn al-Khattāb** رضي الله عنه, le Messager d'Allah �
 | Source | Numéro | Statut |
 |--------|--------|--------|
 | **Sunan at-Tirmidhī** | 2344 | ✅ Ḥasan Ṣaḥīḥ |
-| **Sunan Ibn Mājah** | 4164 | ✅ Ḥasan |
-| **Musnad Aḥmad** | 205 | ✅ Ṣaḥīḥ |
+| **Sunan Ibn Mājah** | 4164 | ✅ Ṣaḥīḥ |
 
-> 💡 Ce hadith est considéré par les savants comme l'un des fondements de la compréhension du **tawakkul** authentique en Islam.
+> 💡 **Une seule chaîne.** Ibn Rajab explique que tous ceux qui l'ont rapporté le tiennent de 'Abd Allāh ibn Hubayra, qui l'a entendu d'**Abū Tamīm al-Jayshānī**, qui l'a entendu de 'Umar. Abū Tamīm était né du vivant du Prophète ﷺ et avait émigré à Médine sous le califat de 'Umar ; Muslim rapporte de lui et de son élève (*Jāmi' al-'Ulūm wa-l-Ḥikam*).
 
 ---
 
@@ -38,22 +37,20 @@ D'après **'Umar ibn al-Khattāb** رضي الله عنه, le Messager d'Allah �
 
 ### 📌 Paroles des Savants
 
-| Savant | Citation |
-|--------|----------|
-| **Ibn Rajab al-Ḥanbalī** رحمه الله | *« Ce hadith établit une vérité fondamentale : le tawakkul authentique implique nécessairement la prise des causes tout en remettant le résultat à Allah. »* — *Jāmi' al-'Ulūm wal-Ḥikam* |
-| **Imam An-Nawawī** رحمه الله | *« Ce hadith réfute l'idée que le tawakkul consiste à abandonner les causes. Au contraire, il montre que les créatures les plus faibles ne sont pas dispensées de l'effort. »* |
-| **Ibn al-Qayyim** رحمه الله | *« Le tawakkul repose sur deux piliers : la confiance en Allah et la prise des causes. Celui qui néglige l'un des deux a un tawakkul déficient. »* — *Madārij as-Sālikīn* |
-| **Al-Mubārakfūrī** رحمه الله | *« Le participe "تَغْدُو" prouve que le départ est indispensable. S'il suffisait d'attendre, Allah aurait dit "ils restent et sont nourris". »* — *Tuḥfat al-Aḥwadhī* |
+| Savant | Ce qu'il en dit | Où le lire |
+|--------|-----------------|------------|
+| **Ibn Rajab al-Ḥanbalī** رحمه الله | *« Ce hadith est un fondement du tawakkul, et le tawakkul est l'une des plus grandes causes par lesquelles on attire la subsistance. »* | *Jāmi' al-'Ulūm wa-l-Ḥikam* |
+| **Ibn Rajab al-Ḥanbalī** رحمه الله | *« Réaliser le tawakkul n'est pas contraire à l'effort dans les causes : s'efforcer dans les causes avec ses membres est une obéissance à Allah, et s'en remettre à Lui avec son cœur est une foi en Lui. »* | *Jāmi' al-'Ulūm wa-l-Ḥikam* |
+| **Sahl at-Tustarī** رحمه الله | *« Celui qui critique l'effort s'en prend à la Sunna, et celui qui critique le tawakkul s'en prend à la foi. »* Ibn Rajab commente : le tawakkul était l'état du Prophète ﷺ, et le gain sa Sunna. | Cité par Ibn Rajab |
 
 ### 📌 Pourquoi ce Hadith est-il Fondamental ?
 
 | # | Raison | Explication |
 |---|--------|-------------|
 | 1️⃣ | **Équilibre spirituel** | Combine confiance et action |
-| 2️⃣ | **Exemple concret** | Les oiseaux illustrent parfaitement |
-| 3️⃣ | **Corrige les excès** | Ni passivité ni autonomie totale |
-| 4️⃣ | **Subsistance garantie** | Ar-Razzāq pourvoit à qui Le craint |
-| 5️⃣ | **Enseignement universel** | Applicable à tous les domaines |
+| 2️⃣ | **Exemple concret** | Les oiseaux partent, et reviennent rassasiés |
+| 3️⃣ | **Corrige les excès** | Ni passivité ni confiance dans les seuls moyens |
+| 4️⃣ | **Subsistance** | Ar-Razzāq pourvoit à celui qui s'en remet à Lui |
 
 ---
 
@@ -63,10 +60,10 @@ D'après **'Umar ibn al-Khattāb** رضي الله عنه, le Messager d'Allah �
 
 | Terme | Translittération | Signification |
 |-------|------------------|---------------|
-| **تَتَوَكَّلُونَ** | tatawakalūn | Vous vous en remettez |
-| **حَقَّ تَوَكُّلِهِ** | ḥaqqa tawakkulih | Le vrai tawakkul |
-| **لَرَزَقَكُمْ** | larazaqakum | Il vous aurait pourvus |
-| **الطَّيْرَ** | aṭ-ṭayr | Les oiseaux |
+| **تَوَكَّلُونَ** | tawakkalūn | Vous placez votre confiance (pour تَتَوَكَّلُونَ) |
+| **حَقَّ تَوَكُّلِهِ** | ḥaqqa tawakkulih | Comme il se doit |
+| **لَرُزِقْتُمْ** | la-ruziqtum | Vous seriez pourvus |
+| **الطَّيْرُ** | aṭ-ṭayr | Les oiseaux |
 | **تَغْدُو** | taghdū | Partent le matin |
 | **خِمَاصًا** | khimāṣan | Le ventre vide |
 | **تَرُوحُ** | tarūḥ | Reviennent le soir |
@@ -77,70 +74,42 @@ D'après **'Umar ibn al-Khattāb** رضي الله عنه, le Messager d'Allah �
 | Élément | Analyse |
 |---------|---------|
 | **لَوْ** | Particule conditionnelle d'irréalité |
-| **تَتَوَكَّلُونَ** | Verbe forme V, indiquant l'effort dans l'action |
-| **حَقَّ** | Maṣdar manṣūb (complément absolu) |
-| **تَغْدُو / تَرُوحُ** | Verbes indiquant le mouvement matin/soir |
+| **حَقَّ** | Manṣūb, à la place du complément absolu (نائب عن المفعول المطلق) |
+| **خِمَاصًا / بِطَانًا** | Ḥāl (état) : « le ventre vide », « rassasiés » |
 
-### 🔎 Subtilité Linguistique
+### 🔎 Qu'est-ce que le tawakkul ?
 
-Le mot **تَوَكُّل** (tawakkul) vient de la racine **و-ك-ل** qui signifie « s'en remettre à quelqu'un, le prendre comme garant ».
+Ibn Rajab le définit ainsi : *« La réalité du tawakkul, c'est que le cœur s'appuie sincèrement sur Allah pour obtenir ce qui est bon et repousser ce qui nuit, dans les affaires de ce monde et de l'au-delà, qu'on Lui confie toutes ses affaires, et qu'on soit convaincu que nul autre que Lui ne donne, ne refuse, ne nuit ni ne profite. »*
 
-> Le schème **تَفَعُّل** indique l'effort et l'intention : le tawakkul n'est pas passif, c'est un **choix actif** de confier ses affaires à Allah.
+> Sa'īd ibn Jubayr disait : *« Le tawakkul rassemble toute la foi. »* (cité par Ibn Rajab)
 
 ---
 
 ## 📚 Explication Détaillée
 
-### 🔷 Le Narrateur : 'Umar ibn al-Khattāb رضي الله عنه
-
-| Aspect | Détails |
-|--------|---------|
-| **Nom complet** | Abū Ḥafṣ 'Umar ibn al-Khaṭṭāb ibn Nufayl al-Qurashī |
-| **Titres** | Al-Fārūq, Amīr al-Mu'minīn |
-| **Naissance** | ~584 à La Mecque |
-| **Conversion** | An 6 de la prophétie (616) |
-| **Califat** | 13-23 H (634-644) |
-| **Décès** | 23 H (644) à Médine |
-| **Hadiths** | 539 hadiths rapportés |
-
 ### 🔷 Pourquoi les Oiseaux comme Exemple ?
-
-Le Prophète ﷺ a choisi cet exemple pour plusieurs raisons :
 
 | Aspect | Enseignement |
 |--------|--------------|
-| **Faiblesse apparente** | Les oiseaux sont fragiles mais toujours pourvus |
-| **Effort constant** | Ils partent CHAQUE matin chercher leur nourriture |
-| **Confiance naturelle** | Ils ne stockent pas de manière excessive |
-| **Simplicité** | Ils se contentent de ce qu'Allah leur donne |
+| **Ils partent** | « تَغْدُو » : l'oiseau ne reste pas au nid à attendre |
+| **Ils ne possèdent rien** | Ils partent « le ventre vide » |
+| **Ils reviennent pourvus** | « بِطَانًا » : c'est Allah qui les a nourris |
 
-### 🔷 Les Quatre Piliers du Vrai Tawakkul
+### 🔷 Les Trois Sortes d'Actes selon Ibn Rajab
 
-| # | Pilier | Description |
-|---|--------|-------------|
-| 1️⃣ | **La Connaissance** | Connaître Allah comme Ar-Razzāq, Al-Wakīl |
-| 2️⃣ | **La Confiance du Cœur** | Certitude que la subsistance vient d'Allah |
-| 3️⃣ | **La Prise des Causes** | Fournir l'effort nécessaire |
-| 4️⃣ | **L'Acceptation** | Accepter le décret d'Allah |
+| # | Sorte | Ce qu'il faut faire |
+|---|-------|---------------------|
+| 1️⃣ | **Les obéissances** qu'Allah a ordonnées | Les accomplir, en s'en remettant à Allah et en Lui demandant de l'aide |
+| 2️⃣ | **Les causes habituelles** de la vie : manger quand on a faim, boire quand on a soif, se protéger du chaud et du froid | Obligatoires : celui qui les néglige jusqu'à se nuire est fautif |
+| 3️⃣ | **Les causes qui marchent le plus souvent**, mais qu'Allah suspend parfois, comme les remèdes | Les savants ont divergé sur ce qui est le meilleur |
 
-### 🔷 Les Trois Niveaux du Tawakkul
+### 🔷 Les Trois Attitudes
 
-| Niveau | Description | Erreur |
-|--------|-------------|--------|
-| **Déficient** | S'en remettre uniquement aux causes | Oublie qu'Allah est le Pourvoyeur |
-| **Excessif** | Abandonner totalement les causes | Confond tawakkul et paresse |
-| **Équilibré** | Prendre les causes + s'en remettre à Allah | ✅ Le vrai tawakkul |
-
----
-
-## 🕌 Positions des Madhāhib
-
-| Madhhab | Position sur le Tawakkul | Référence |
-|---------|--------------------------|-----------|
-| 🟢 **Ḥanafī** | L'effort est obligatoire, le résultat appartient à Allah | *Al-Baḥr ar-Rā'iq* |
-| 🟡 **Mālikī** | Chercher la subsistance est une obligation religieuse | *Al-Mudawwanah* |
-| 🔵 **Shāfi'ī** | Le tawakkul n'annule pas la prise des moyens | *Al-Umm* |
-| 🟣 **Ḥanbalī** | Le cœur doit être attaché à Allah, non aux moyens | *Al-Mughnī* |
+| Attitude | Description | Erreur |
+|----------|-------------|--------|
+| **Ne compter que sur les moyens** | Oublier qu'Allah est le Pourvoyeur | Le cœur s'appuie sur la cause |
+| **Abandonner les moyens** | Confondre tawakkul et paresse | Contraire à la Sunna (Sahl at-Tustarī) |
+| **Prendre les moyens + s'en remettre à Allah** | Les membres agissent, le cœur s'appuie sur Allah | ✅ Le vrai tawakkul |
 
 ---
 
@@ -150,29 +119,41 @@ Le Prophète ﷺ a choisi cet exemple pour plusieurs raisons :
 
 #### 1. L'Ordre de Se Disperser
 
-> **﴾ فَإِذَا قُضِيَتِ الصَّلَاةُ فَانتَشِرُوا فِي الْأَرْضِ وَابْتَغُوا مِن فَضْلِ اللَّهِ ﴿**
+> **﴿ فَإِذَا قُضِيَتِ الصَّلَاةُ فَانتَشِرُوا فِي الْأَرْضِ وَابْتَغُوا مِن فَضْلِ اللَّهِ ﴾**
 >
-> *« Puis quand la prière est achevée, dispersez-vous sur terre et recherchez la grâce d'Allah. »*
+> *« Puis quand la Salât est achevée, dispersez-vous sur terre et recherchez [quelque effet] de la grâce d'Allah »*
 >
-> — **[Al-Jumu'a : 10]**
+> — **[Al-Jumu'ah : 10]**
 
-#### 2. La Subsistance Garantie
+#### 2. Allah suffit
 
-> **﴾ وَمَا مِن دَابَّةٍ فِي الْأَرْضِ إِلَّا عَلَى اللَّهِ رِزْقُهَا ﴿**
+> **﴿ وَمَن يَتَوَكَّلْ عَلَى اللَّهِ فَهُوَ حَسْبُهُ ﴾**
 >
-> *« Il n'y a point de créature sur terre dont la subsistance n'incombe à Allah. »*
+> *« Et quiconque place sa confiance en Allah, Il [Allah] lui suffit. »*
 >
-> — **[Hūd : 6]**
+> — **[At-Talaq : 3]**
+
+#### 3. La Subsistance Garantie
+
+> **﴿ وَمَا مِن دَابَّةٍ فِي الْأَرْضِ إِلَّا عَلَى اللَّهِ رِزْقُهَا ﴾**
+>
+> *« Il n'y a point de bête sur terre dont la subsistance n'incombe à Allah »*
+>
+> — **[Hud : 6]**
 
 ### De la Sunnah
 
-#### Attacher sa Chamelle
+#### Ceux qui entreront au Paradis sans compte
 
-> **« اعْقِلْهَا وَتَوَكَّلْ »**
->
-> *« Attache-la et place ta confiance en Allah. »*
->
-> — **[Tirmidhī (2517)]**
+Le Prophète ﷺ décrivit soixante-dix mille de sa communauté qui entreront au Paradis sans compte : *« Ce sont ceux qui ne demandent pas qu'on leur fasse la roqya, ne croient pas aux mauvais présages, ne se font pas cautériser, et s'en remettent à leur Seigneur. »* 'Ukkāsha ibn Miḥṣan se leva : *« En suis-je ? »* — *« Oui. »* Un autre se leva : *« En suis-je ? »* — *« 'Ukkāsha t'a devancé. »*
+
+> — **[Al-Bukhārī (5705)]**
+
+#### La parole d'Ibrāhīm et de Muhammad ﷺ
+
+Ibn 'Abbās dit : *« "Allah nous suffit, et quel excellent Garant !" : Ibrāhīm l'a dite quand on le jeta dans le feu, et Muhammad ﷺ l'a dite quand on lui dit : "Les gens se sont rassemblés contre vous, craignez-les !" »*
+
+> — **[Al-Bukhārī (4563)]**
 
 ---
 
@@ -184,16 +165,16 @@ Le Prophète ﷺ a choisi cet exemple pour plusieurs raisons :
 |-----------|---------------------|
 | Recherche d'emploi | Envoyer des CV + invoquer Allah |
 | Entretien | Se préparer + s'en remettre à Allah |
-| Projet | Planifier soigneusement + faire du'ā' |
+| Projet | Planifier soigneusement + invoquer |
 | Difficultés | Fournir l'effort + patienter |
 
 ### 💊 Dans la Santé
 
 | Situation | Application |
 |-----------|-------------|
+| Épidémie | Prendre les précautions, comme 'Umar à Sargh (al-Bukhārī 5729) |
 | Maladie | Se soigner + invoquer la guérison |
-| Prévention | Prendre soin de sa santé + confiance |
-| Épreuve | Suivre le traitement + accepter |
+| Épreuve | Suivre le traitement + accepter le décret |
 
 ---
 
@@ -201,10 +182,10 @@ Le Prophète ﷺ a choisi cet exemple pour plusieurs raisons :
 
 | Erreur | Correction |
 |--------|------------|
-| « Je fais tawakkul, pas besoin de travailler » | Le Prophète ﷺ lui-même travaillait |
-| Anxiété malgré les efforts | Renforcer la foi dans Ar-Razzāq |
-| Dépendre uniquement des causes | Les causes ne fonctionnent que par Allah |
-| « Tester » Allah en abandonnant les causes | Interdit et contraire au tawakkul |
+| « Je fais tawakkul, pas besoin de travailler » | Les oiseaux eux-mêmes partent le matin |
+| « Prendre des précautions, c'est fuir le destin » | « Nous fuyons le décret d'Allah vers le décret d'Allah » ('Umar) |
+| Dépendre uniquement des causes | Le cœur s'appuie sur Allah, pas sur la cause |
+| Négliger les causes de la vie jusqu'à se nuire | Ibn Rajab : c'est une faute |
 
 ---
 
@@ -214,17 +195,13 @@ Le Prophète ﷺ a choisi cet exemple pour plusieurs raisons :
 
 | Principe | Application |
 |----------|-------------|
-| **L'effort est du corps** | Travailler avec excellence |
-| **La confiance est du cœur** | Savoir que le résultat appartient à Allah |
-| **Les deux sont obligatoires** | Ni l'un ni l'autre ne suffit seul |
+| **L'effort est des membres** | C'est une obéissance à Allah (Ibn Rajab) |
+| **La confiance est du cœur** | C'est une foi en Allah (Ibn Rajab) |
+| **Les deux ensemble** | Le tawakkul était l'état du Prophète ﷺ, et le gain sa Sunna |
 
 ### « L'inquiétude est-elle contraire au tawakkul ? »
 
-| Situation | Réponse |
-|-----------|---------|
-| **Inquiétude légère** | Naturelle, faire du dhikr |
-| **Anxiété excessive** | Signe d'un tawakkul faible à renforcer |
-| **Confiance absolue** | L'objectif à atteindre progressivement |
+Le cœur qui s'en remet à Allah sait que *« nul autre que Lui ne donne ni ne refuse »*. Plus cette conviction grandit, moins l'inquiétude a de prise. Pour l'apaiser, le Coran donne une formule : *« Allah nous suffit, et quel excellent Garant ! »*
 
 ---
 
@@ -234,20 +211,20 @@ Le Prophète ﷺ a choisi cet exemple pour plusieurs raisons :
 
 | Moment | Action |
 |--------|--------|
-| **Le matin** | Invoquer Allah avant de sortir travailler |
-| **Durant le travail** | Fournir l'effort avec excellence |
-| **Face aux difficultés** | Rappeler que le résultat appartient à Allah |
+| **Le matin** | Partir travailler comme l'oiseau qui quitte son nid |
+| **Durant le travail** | Fournir l'effort avec sérieux |
+| **Face aux difficultés** | Dire « Ḥasbunallāhu wa ni'ma l-wakīl » |
 | **Le soir** | Remercier Allah pour la provision du jour |
 
 ### 📝 Du'ā'
 
 > **« حَسْبُنَا اللَّهُ وَنِعْمَ الْوَكِيلُ »**
 >
-> *« Allah nous suffit, Il est notre meilleur Garant. »*
+> *« Allah nous suffit, et quel excellent Garant ! »* — al-Bukhārī (4563)
 
-> **« اللَّهُمَّ إِنِّي أَسْأَلُكَ التَّوَكُّلَ عَلَيْكَ حَقَّ تَوَكُّلِكَ »**
+> **« اللَّهُمَّ لَكَ أَسْلَمْتُ، وَبِكَ آمَنْتُ، وَعَلَيْكَ تَوَكَّلْتُ، وَإِلَيْكَ أَنَبْتُ »**
 >
-> *« Ô Allah, je Te demande de m'accorder le vrai tawakkul envers Toi. »*
+> *« Ô Allah, à Toi je me suis soumis, en Toi j'ai cru, en Toi j'ai placé ma confiance, et vers Toi je suis revenu. »* — début d'une invocation du Prophète ﷺ dans la prière de nuit, al-Bukhārī (1120)
 
 ---
 
@@ -255,12 +232,11 @@ Le Prophète ﷺ a choisi cet exemple pour plusieurs raisons :
 
 | # | Point |
 |---|-------|
-| 1️⃣ | Le vrai tawakkul combine effort ET confiance |
-| 2️⃣ | Les oiseaux illustrent l'équilibre parfait |
-| 3️⃣ | La passivité n'est PAS du tawakkul |
-| 4️⃣ | La subsistance est garantie mais l'effort est demandé |
+| 1️⃣ | Le vrai tawakkul combine l'effort des membres ET l'appui du cœur sur Allah |
+| 2️⃣ | Les oiseaux partent le matin : la passivité n'est PAS du tawakkul |
+| 3️⃣ | Prendre des précautions ne contredit pas le destin ('Umar à Sargh) |
+| 4️⃣ | Le tawakkul est l'une des plus grandes causes de la subsistance (Ibn Rajab) |
 | 5️⃣ | Le résultat appartient à Allah seul |
-| 6️⃣ | L'acceptation du décret est essentielle |
 
 ---
 
@@ -268,17 +244,16 @@ Le Prophète ﷺ a choisi cet exemple pour plusieurs raisons :
 
 | Ouvrage | Auteur |
 |---------|--------|
-| **Sunan at-Tirmidhī** | Imam at-Tirmidhī |
+| **Sunan at-Tirmidhī** — n° 2344 | Imam at-Tirmidhī |
+| **Ṣaḥīḥ al-Bukhārī** — n° 5729, 5705, 4563 | Imam al-Bukhārī |
 | **Jāmi' al-'Ulūm wal-Ḥikam** | Ibn Rajab al-Ḥanbalī |
-| **Madārij as-Sālikīn** | Ibn al-Qayyim |
-| **Tuḥfat al-Aḥwadhī** | Al-Mubārakfūrī |
 
 ---
 
 **وَعَلَى اللَّهِ فَلْيَتَوَكَّلِ الْمُؤْمِنُونَ**
 
-*« Et c'est en Allah que les croyants doivent placer leur confiance. »*
-— **[Āl 'Imrān : 122]**
+*« c'est en Allah que les croyants doivent placer leur confiance. »*
+— **[Al 'Imran : 122]**
 
 **والله أعلم**
 `;

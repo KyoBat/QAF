@@ -147,7 +147,7 @@ Le hadith ajoute : *« L'émigrant est celui qui abandonne ce qu'Allah a interdi
 
 > **﴿ وَقُولُوا لِلنَّاسِ حُسْنًا ﴾**
 >
-> *« et d'avoir de bonnes paroles avec les gens »*
+> *« d'avoir de bonnes paroles avec les gens »*
 >
 > — **[Al-Baqarah : 83]**
 
