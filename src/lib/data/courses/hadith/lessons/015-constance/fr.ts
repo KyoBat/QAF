@@ -1,24 +1,28 @@
 /**
  * Sciences du Hadith - Leçon 015 : La Constance dans les Œuvres
  * أحب الأعمال إلى الله أدومها وإن قلّ
- * 
+ *
  * Hadith de 'Ā'isha رضي الله عنها
  * Source : Al-Bukhari 6464, Muslim 783
  */
 
 export const content = `# 📜 La Constance dans les Œuvres — La Régularité plutôt que l'Intensité
 
-> Ce hadith **révolutionne notre vision de l'adoration**. Ce n'est pas la quantité qui compte, mais **la régularité et la persévérance**.
+> 'Abd Allāh ibn 'Amr est jeune et plein d'ardeur : il veut jeûner tous les jours et prier toute la nuit. Le Prophète ﷺ l'apprend et l'arrête : *« Ne fais pas cela. Jeûne et romps le jeûne, prie et dors : ton corps a un droit sur toi, tes yeux ont un droit sur toi, ton épouse a un droit sur toi. »* 'Abd Allāh insiste, négocie, obtient un peu plus. Des années plus tard, devenu vieux et affaibli, il soupire : *« Si seulement j'avais accepté l'allègement du Prophète ﷺ ! »* (al-Bukhārī 1975, 5052). Il avait gardé ses engagements jusqu'au bout, mais au prix d'une grande peine. Le hadith de cette leçon contient la sagesse qu'il aurait voulu écouter.
 
 ---
 
 ## 📖 Texte du Hadith
 
-### 🔷 En Arabe avec Tashkil Complet
+### 🔷 En Arabe
 
-عَنْ **عَائِشَةَ** رَضِيَ اللَّهُ عَنْهَا أَنَّ رَسُولَ اللَّهِ ﷺ قَالَ :
+عَنْ **عَائِشَةَ** رَضِيَ اللَّهُ عَنْهَا قَالَتْ: قَالَ رَسُولُ اللَّهِ ﷺ:
 
-**« أَحَبُّ الأَعْمَالِ إِلَى اللَّهِ أَدْوَمُهَا وَإِنْ قَلَّ »**
+**« أَحَبُّ الأَعْمَالِ إِلَى اللَّهِ تَعَالَى أَدْوَمُهَا وَإِنْ قَلَّ »**
+
+*« Les œuvres les plus aimées d'Allah sont les plus constantes, même si elles sont peu de chose. »*
+
+> 💬 Le rapporteur ajoute : **« Et 'Ā'isha, quand elle faisait une œuvre, s'y tenait. »** (Muslim 783)
 
 ---
 
@@ -26,11 +30,11 @@ export const content = `# 📜 La Constance dans les Œuvres — La Régularité
 
 | Source | Numéro | Degré |
 |--------|--------|-------|
-| **Sahih al-Bukhari** | 6464 | ✅ Sahih |
 | **Sahih Muslim** | 783 | ✅ Sahih |
+| **Sahih al-Bukhari** | 6464, 6465 | ✅ Sahih |
 | **Sunan an-Nasa'i** | 1642 | ✅ Sahih |
 
-> 💡 Ce hadith **change la perspective** : mieux vaut peu mais toujours, que beaucoup puis rien.
+> 💡 Mieux vaut peu, mais toujours, que beaucoup, puis plus rien.
 
 ---
 
@@ -38,22 +42,20 @@ export const content = `# 📜 La Constance dans les Œuvres — La Régularité
 
 ### 📌 Paroles des Savants
 
-| Savant | Citation |
-|--------|----------|
-| **Ibn Rajab al-Hanbali** رحمه الله | *« Ce hadith est un fondement de la spiritualité islamique. La constance est préférée à l'intensité passagère »* — *Jāmi' al-'Ulūm wal-Ḥikam* |
-| **Imam An-Nawawi** رحمه الله | *« Le Prophète ﷺ lui-même pratiquait la constance. Quand il faisait une œuvre, il la maintenait »* — *Sharḥ Ṣaḥīḥ Muslim* |
-| **Ibn Hajar al-'Asqalani** رحمه الله | *« La sagesse est que l'œuvre constante accumule des récompenses continuelles »* — *Fatḥ al-Bārī* |
-| **Ibn al-Qayyim** رحمه الله | *« L'œuvre régulière, même petite, fait pousser l'arbre de la foi, tandis que l'irrégularité le dessèche »* — *Madārij as-Sālikīn* |
+| Savant | Ce qu'il en dit | Où le lire |
+|--------|-----------------|------------|
+| **Imam An-Nawawi** رحمه الله | *« Le peu qui dure vaut mieux que le beaucoup qui s'interrompt, car par la durée du peu durent l'obéissance, le rappel d'Allah, la vigilance, l'intention, la sincérité et l'orientation vers le Créateur ; et le peu qui dure porte des fruits au point de dépasser de nombreuses fois le beaucoup qui s'interrompt. »* | *Sharḥ Ṣaḥīḥ Muslim* |
+| **Imam An-Nawawi** رحمه الله | Il rappelle que **'Abd Allāh ibn 'Amr a regretté** de ne pas avoir accepté l'allègement du Prophète ﷺ. | *Sharḥ Ṣaḥīḥ Muslim* |
 
 ### 📌 Pourquoi ce Hadith est Fondamental ?
 
 | N° | Raison | Explication |
 |----|--------|-------------|
-| 1️⃣ | **Qualité > Quantité** | La régularité vaut mieux que l'intensité |
-| 2️⃣ | **Accessible à tous** | Même les faibles peuvent être constants |
+| 1️⃣ | **La durée avant la quantité** | La régularité vaut mieux que l'intensité passagère |
+| 2️⃣ | **Accessible à tous** | « … même si elles sont peu de chose » |
 | 3️⃣ | **Durabilité** | L'œuvre constante dure toute la vie |
-| 4️⃣ | **Amour d'Allah** | "أحب" = le plus aimé d'Allah |
-| 5️⃣ | **Protection du burnout** | Évite l'épuisement spirituel |
+| 4️⃣ | **Amour d'Allah** | « أحب » = les plus aimées d'Allah |
+| 5️⃣ | **Protection contre l'épuisement** | « Allah ne se lasse pas avant que vous ne vous lassiez » |
 
 ---
 
@@ -65,20 +67,10 @@ export const content = `# 📜 La Constance dans les Œuvres — La Régularité
 |-------------|--------|
 | **Nom complet** | 'Ā'isha bint Abī Bakr aṣ-Ṣiddīq |
 | **Titre** | Umm al-Mu'minīn (Mère des Croyants) |
-| **Naissance** | 614 ap. J.-C. à La Mecque |
-| **Particularité** | La plus savante des femmes de l'Islam |
-| **Hadiths** | 2210 hadiths rapportés |
-| **Décès** | 58 H (678 ap. J.-C.) à Médine |
+| **Ce qu'elle a vécu** | L'adoration du Prophète ﷺ de l'intérieur de sa maison |
+| **Ce qu'elle a fait** | Elle appliquait le hadith : quand elle faisait une œuvre, elle s'y tenait (Muslim 783) |
 
-### 📌 Ses Qualités Distinctives
-
-| Qualité | Description |
-|---------|-------------|
-| **Science** | Référence pour les Compagnons en fiqh |
-| **Éloquence** | Maîtrise parfaite de la langue arabe |
-| **Mémoire** | Rapporteuse prolifique de hadiths |
-| **Piété** | Connue pour sa dévotion nocturne |
-| **Enseignement** | A formé des générations de savants |
+> On lui demanda si le Prophète ﷺ réservait certains jours à des adorations particulières. Elle répondit : *« Non. Son œuvre était continue. Et qui d'entre vous pourrait ce que pouvait le Messager d'Allah ﷺ ? »* (al-Bukhārī 6466)
 
 ---
 
@@ -91,22 +83,17 @@ export const content = `# 📜 La Constance dans les Œuvres — La Régularité
 | **أَحَبُّ** | Le plus aimé (superlatif) |
 | **الأَعْمَال** | Les œuvres, les actes |
 | **إِلَى اللَّهِ** | Auprès d'Allah |
-| **أَدْوَمُهَا** | Le plus constant, le plus régulier |
+| **أَدْوَمُهَا** | Le plus constant, le plus durable |
 | **وَإِنْ قَلَّ** | Même s'il est peu |
 
 ### 🔎 Subtilité Linguistique
 
-**أَدْوَم** vient de la racine **د-و-م** qui signifie :
+**أَدْوَم** vient de la racine **د-و-م** :
 - **دَوَامٌ** (dawām) : permanence, continuité
 - **دَائِم** (dā'im) : permanent, constant
 - **مُدَاوَمَة** (mudāwama) : persévérance
 
-> La constance (**المُداوَمة**) est donc la clé de l'amour d'Allah.
-
-**Pourquoi "وَإِنْ قَلَّ" (même s'il est peu) ?**
-
-Ibn Hajar explique :
-> *« Pour encourager celui qui ne peut pas faire beaucoup. L'essentiel n'est pas la quantité mais la régularité. »*
+Dans une autre version de Muslim, le Prophète ﷺ dit : **« مَا دُووِمَ عَلَيْهِ »**, *« ce que l'on accomplit avec persévérance »*. An-Nawawī précise que c'est la bonne lecture (Muslim 782).
 
 ---
 
@@ -116,73 +103,52 @@ Ibn Hajar explique :
 
 | Œuvre | Résultat |
 |-------|----------|
-| **Beaucoup + Irrégulier** | ❌ Moins aimé |
+| **Beaucoup + Interrompu** | ❌ Moins aimé |
 | **Peu + Constant** | ✅ Plus aimé |
 
-### 🔷 Pourquoi la Constance est Supérieure ?
+### 🔷 Pourquoi la Constance est Supérieure ? (an-Nawawī)
 
-| Raison | Explication |
-|--------|-------------|
-| 1️⃣ **Accumulation** | Les petites œuvres s'additionnent |
-| 2️⃣ **Habitude** | Devient naturel et facile |
-| 3️⃣ **Connexion continue** | Lien permanent avec Allah |
-| 4️⃣ **Évite le regret** | Pas de "j'aurais dû faire plus" |
-| 5️⃣ **Sincérité** | Moins de risque de montrer |
+| Ce qui dure avec l'œuvre constante | Explication |
+|------------------------------------|-------------|
+| **L'obéissance** | Elle ne s'arrête jamais |
+| **Le rappel d'Allah** | Il revient chaque jour |
+| **La vigilance et l'intention** | Elles sont renouvelées à chaque fois |
+| **La sincérité** | Elle s'installe dans la durée |
+| **Le fruit** | Le peu qui dure finit par dépasser de beaucoup le grand effort abandonné |
 
 ### 🔷 L'Exemple du Prophète ﷺ
 
-Le Prophète ﷺ lui-même appliquait ce principe :
-
 > **« كَانَ عَمَلُهُ دِيمَةً »**
-> « Son œuvre était constante. »
-> — **[Al-Bukhari]**
+> *« Son œuvre était continue. »*
+> — **[Al-Bukhārī (6466), Muslim (783)]**
 
-Et 'Ā'isha رضي الله عنها rapporte :
-
-> **« كَانَ إِذَا عَمِلَ عَمَلاً أَثْبَتَهُ »**
-> « Quand il faisait une œuvre, il la maintenait. »
-> — **[Muslim]**
-
----
-
-## 🌟 Bénéfices et Sagesses
-
-### 📌 Bénéfices Spirituels
-
-| Bénéfice | Explication |
-|----------|-------------|
-| 1️⃣ | Les œuvres constantes sont les plus aimées d'Allah |
-| 2️⃣ | La régularité est accessible à tous |
-| 3️⃣ | L'habitude rend l'adoration facile |
-| 4️⃣ | Protection contre l'épuisement spirituel |
-
-### 📌 Bénéfices Pratiques
-
-| Bénéfice | Application |
-|----------|-------------|
-| 1️⃣ | **Fais peu mais toujours** | 2 rak'a chaque jour > 20 rak'a une fois |
-| 2️⃣ | **Crée des habitudes** | À heure fixe, lieu fixe |
-| 3️⃣ | **Ne te surcharge pas** | Évite le burnout spirituel |
-| 4️⃣ | **Commence petit** | Augmente progressivement |
+> **« كَانَ رَسُولُ اللَّهِ ﷺ إِذَا عَمِلَ عَمَلاً أَثْبَتَهُ »**
+> *« Quand le Messager d'Allah ﷺ faisait une œuvre, il la maintenait. »* 'Ā'isha ajoute que, s'il manquait sa prière de nuit à cause du sommeil ou de la maladie, il priait douze rak'a dans la journée.
+> — **[Muslim (746)]**
 
 ---
 
 ## 📖 Preuves du Coran et de la Sunna
 
-### 🔷 Versets Coraniques
+### 🔷 Verset Coranique
 
-| Verset | Référence |
-|--------|-----------|
-| **{ وَاعْبُدْ رَبَّكَ حَتَّىٰ يَأْتِيَكَ الْيَقِينُ }** | Al-Hijr : 99 |
-| **{ وَلَا تَكُونُوا كَالَّتِي نَقَضَتْ غَزْلَهَا }** | An-Nahl : 92 |
+> **﴿ وَاعْبُدْ رَبَّكَ حَتَّىٰ يَأْتِيَكَ الْيَقِينُ ﴾**
+>
+> *« et adore ton Seigneur jusqu'à ce que te vienne la certitude (la mort). »*
+>
+> — **[Al-Hijr : 99]**
+
+### 🔷 « Qui est-ce ? »
+
+Une femme était chez 'Ā'isha quand le Prophète ﷺ entra. *« Qui est-ce ? »* — *« Une telle »*, et 'Ā'isha raconta combien elle priait (*« elle ne dort pas »*, précise une version). Il dit : *« Assez ! Faites ce que vous pouvez supporter. Par Allah, Allah ne se lasse pas avant que vous ne vous lassiez. »* Et la religion qu'il aimait le plus était celle à laquelle son pratiquant se tenait. — **[Al-Bukhārī (43), an-Nasā'ī (1642)]**
 
 ### 🔷 Hadiths Complémentaires
 
 | Hadith | Source |
 |--------|--------|
-| **« سَدِّدُوا وَقَارِبُوا »** (Visez juste et approchez-vous) | Al-Bukhari |
-| **« إِنَّ الدِّينَ يُسْرٌ، وَلَنْ يُشَادَّ الدِّينَ أَحَدٌ إِلاَّ غَلَبَهُ »** | Al-Bukhari |
-| **« عَلَيْكُمْ مِنَ الأَعْمَالِ مَا تُطِيقُونَ »** | Al-Bukhari et Muslim |
+| **« إِنَّ الدِّينَ يُسْرٌ، وَلَنْ يُشَادَّ الدِّينَ أَحَدٌ إِلاَّ غَلَبَهُ، فَسَدِّدُوا وَقَارِبُوا »** — *« La religion est facilité : nul ne s'y montrera excessif sans qu'elle ne le vainque. Visez juste et rapprochez-vous-en »* | Al-Bukhārī (39) |
+| **« يَا عَبْدَ اللَّهِ، لاَ تَكُنْ مِثْلَ فُلاَنٍ، كَانَ يَقُومُ اللَّيْلَ فَتَرَكَ قِيَامَ اللَّيْلِ »** — *« 'Abd Allāh, ne sois pas comme untel : il priait la nuit, puis il a abandonné la prière de nuit »* | Al-Bukhārī (1152) |
+| **« عَلَيْكُمْ مِنَ الأَعْمَالِ مَا تُطِيقُونَ »** — *« Prenez des œuvres ce que vous pouvez supporter »* | Muslim (782) |
 
 ---
 
@@ -192,30 +158,29 @@ Et 'Ā'isha رضي الله عنها rapporte :
 
 | Erreur | Bonne Pratique |
 |--------|----------------|
-| ❌ 20 rak'a une nuit puis rien | ✅ 2 rak'a chaque nuit |
-| ❌ Long Coran une fois par mois | ✅ 1 page chaque jour |
-| ❌ Tahajjud intense puis abandon | ✅ 2 rak'a régulières avant Fajr |
+| ❌ Prier toute une nuit puis plus rien | ✅ 2 rak'a chaque nuit |
+| ❌ Prière de nuit intense puis abandon | ✅ Un peu, mais tenu ; et le rattraper si on l'a manqué |
 
 ### 📌 Dans la Lecture du Coran
 
 | Erreur | Bonne Pratique |
 |--------|----------------|
 | ❌ Finir le Coran en Ramadan puis rien | ✅ 1 page par jour toute l'année |
-| ❌ 5 juz' un jour, 0 les autres | ✅ 1/2 juz' chaque jour |
+| ❌ 5 juz' un jour, 0 les autres | ✅ Une portion fixe chaque jour |
 
 ### 📌 Dans le Dhikr
 
 | Erreur | Bonne Pratique |
 |--------|----------------|
-| ❌ 1000 tasbīḥ un jour, 0 ensuite | ✅ 33 après chaque prière |
+| ❌ 1000 tasbīḥ un jour, 0 ensuite | ✅ Un dhikr fixe après chaque prière |
 | ❌ Long wird une fois | ✅ Court wird quotidien |
 
 ### 📌 Dans les Bonnes Actions
 
 | Erreur | Bonne Pratique |
 |--------|----------------|
-| ❌ Grande aumône une fois par an | ✅ Petite aumône chaque semaine |
-| ❌ Jeûne intensif puis rien | ✅ Lundi et jeudi régulièrement |
+| ❌ Grande aumône une fois par an | ✅ Petite aumône régulière |
+| ❌ Jeûne intensif puis rien | ✅ Trois jours par mois, comme le conseilla le Prophète ﷺ (al-Bukhārī 1975) |
 | ❌ Visite familiale une fois par an | ✅ Contact régulier |
 
 ---
@@ -227,25 +192,25 @@ Et 'Ā'isha رضي الله عنها rapporte :
 | N° | Point |
 |----|-------|
 | 1️⃣ | **Les œuvres les plus aimées** sont les plus constantes |
-| 2️⃣ | **Peu + Régulier** > Beaucoup + Irrégulier |
-| 3️⃣ | **La constance** crée l'habitude |
-| 4️⃣ | **L'habitude** rend l'adoration facile |
-| 5️⃣ | **Le Prophète ﷺ** pratiquait la constance |
+| 2️⃣ | **Peu + Régulier** > Beaucoup + Interrompu |
+| 3️⃣ | **Le peu qui dure** finit par dépasser le grand effort abandonné (an-Nawawī) |
+| 4️⃣ | **Ne pas se surcharger** : 'Abd Allāh ibn 'Amr l'a regretté |
+| 5️⃣ | **Le Prophète ﷺ** maintenait ce qu'il commençait |
 
 ### 🔷 Règle d'Or
 
-> **« أَحَبُّ الأَعْمَالِ إِلَى اللَّهِ أَدْوَمُهَا وَإِنْ قَلَّ »**
+> **« أَحَبُّ الأَعْمَالِ إِلَى اللَّهِ تَعَالَى أَدْوَمُهَا وَإِنْ قَلَّ »**
 >
-> « Les œuvres les plus aimées d'Allah sont les plus constantes, même si elles sont peu nombreuses. »
+> « Les œuvres les plus aimées d'Allah sont les plus constantes, même si elles sont peu de chose. »
 
 ### 🔷 Application Immédiate
 
 | Domaine | Action |
 |---------|--------|
-| **Coran** | 1 page/jour minimum |
-| **Prière** | 2 rak'a sunna régulières |
-| **Dhikr** | Adhkār du matin/soir |
-| **Aumône** | Montant fixe hebdomadaire |
+| **Coran** | Une page par jour minimum |
+| **Prière** | 2 rak'a régulières la nuit |
+| **Dhikr** | Les invocations du matin et du soir |
+| **Aumône** | Un montant fixe régulier |
 | **Famille** | Contact régulier |
 
 ---
