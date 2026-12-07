@@ -1,11 +1,11 @@
 /**
- * Fiqh - Lesson 033: Common Mistakes in Prayer
- * English Content - Immersive Multi-Madhhab Approach
+ * Fiqh - Lesson 033: Common Mistakes in Salah
+ * English content - aligned on the verified French version (sources: Bukhari, Muslim, Sunan, Muwatta)
  */
 
-export const content = `# Common Mistakes in Prayer — Correction and Perfection
+export const content = `# Common Mistakes in Salah — التصحيح والإتقان
 
-> *"Go back and pray, for you have not prayed."* — Hadith, al-Bukhārī (757)
+> *"Go back and pray, for you have not prayed."* — al-Bukhari (757)
 
 ---
 
@@ -19,321 +19,160 @@ export const content = `# Common Mistakes in Prayer — Correction and Perfectio
 
 *The Prophet ﷺ said: "Go back and pray, for you have not prayed."*
 
-*The man returned, prayed, then came back. The Prophet ﷺ repeated: "Go back and pray, for you have not prayed."*
+*This happened three times. The man said: "By the One who sent you with the truth, I cannot do better. Teach me!"*
 
-*This happened three times. The man said: "By the One who sent you with the truth, I do not know how to do better. Teach me!"*
-
-*Then the Prophet ﷺ taught him the correct prayer.*
+*So the Prophet ﷺ taught him the prayer.*
 
 </div>
 
-**Source:** al-Bukhārī (757), Muslim (397)
+**Source:** al-Bukhari (757), Muslim (397)
 
-> **Lesson:** Many pray without knowing they commit invalidating errors. This lesson aims to correct the most frequent mistakes.
-
----
-
-## Chapter 1: Mistakes in Recitation
-
-### Mistake #1: Not Reciting al-Fātiḥa Correctly
-
-<div class="scene-box">
-
-**The Fatal Error**
-
-*Al-Fātiḥa is a pillar. Without it, the prayer is invalid.*
-
-*The Prophet ﷺ said:*
-
-**"There is no prayer for one who does not recite al-Fātiḥa."**
-
-</div>
-
-**Source:** al-Bukhārī (756), Muslim (394)
-
-#### Common Errors in al-Fātiḥa
-
-| Error | Consequence | Correction |
-|-------|-------------|------------|
-| **Omitting a letter** | May invalidate depending on the letter | Review with a teacher |
-| **Mispronouncing ḍād** | Changes the meaning | Learn basic tajwīd |
-| **Saying "ṣirāṭ" instead of "aṣ-ṣirāṭ"** | Omits the definite article | Properly pronounce "aṣ-ṣirāṭ" |
-| **Not saying "āmīn"** | Misses a confirmed sunna | Say "āmīn" after al-Fātiḥa |
-| **Reciting too fast** | Letters get swallowed | Slow down, articulate |
-
-### Mistake #2: Omitting the Opening Takbīr
-
-| Situation | Status |
-|-----------|--------|
-| **Forgetting "Allāhu Akbar"** | Prayer INVALID — it's a pillar |
-| **Saying it mentally without speaking** | INVALID — must be pronounced |
-| **Saying it before the imam** | INVALID — must be after him |
-
-### Mistake #3: Reciting Aloud/Quietly at Wrong Times
-
-| Prayer | Recitation |
-|--------|------------|
-| **Fajr, Maghrib, 'Ishā'** | Fātiḥa and sūra aloud (jahr) |
-| **Ẓuhr, 'Aṣr** | Fātiḥa and sūra quietly (sirr) |
-| **Imam who reverses** | Prayer valid but makrūh |
+> **Lesson:** The Prophet ﷺ corrected this man's prayer with patience. For each common mistake, this lesson gives the text that shows the right way.
 
 ---
 
-## Chapter 2: Mistakes in Posture
+## Chapter 1: Recitation
 
-### Mistake #4: Not Achieving Ṭuma'nīna (Tranquility)
+### Mistake #1: Neglecting the Fatiha
 
-<div class="scene-box">
+> **« لَا صَلَاةَ لِمَنْ لَمْ يَقْرَأْ بِفَاتِحَةِ الْكِتَابِ »** — *"There is no prayer for the one who does not recite the Fatiha."* — al-Bukhari (756), Muslim (394)
 
-**The Fatal Rush**
+| Element | Source |
+|---------|--------|
+| **Saying "Amin"** | "When the imam says Amin, say Amin: whoever's Amin coincides with that of the angels, his past sins are forgiven" — al-Bukhari (780) |
 
-*Ṭuma'nīna (tranquility) is a PILLAR of prayer.*
+### Mistake #2: Getting Ahead of the Imam's Takbir
 
-*The Prophet ﷺ told the man who prayed badly:*
+> "The imam has been appointed only to be followed: do not differ from him…" — al-Bukhari (722); "when he says the takbir, say the takbir" — al-Bukhari (378)
 
-**"Then bow until you attain tranquility while bowing, then rise until you stand upright."**
+### Mistake #3: Ignoring When to Recite Aloud and Silently
 
-</div>
-
-#### Signs of Lacking Ṭuma'nīna
-
-| Sign | Problem |
-|------|---------|
-| **Pecking** | Sujūd too quick, like a bird |
-| **No pause between positions** | Going directly from rukū' to sujūd |
-| **Going down before the imam** | Anticipating instead of following |
-| **Less than 3 seconds in position** | Minimum for tranquility |
-
-> **Rule:** Each position must last long enough to say "subḥāna rabbiya l-'aẓīm" at least once.
-
-### Mistake #5: Incorrect Rukū'
-
-| Error | Description | Correction |
-|-------|-------------|------------|
-| **Arched back** | Back curved instead of flat | Back straight, parallel to ground |
-| **Head raised** | Looking forward | Head aligned with back |
-| **Knees bent** | Legs flexed | Legs straight |
-| **Hands on thighs** | Not on knees | Hands gripping the knees |
-
-### Mistake #6: Incorrect Sujūd
-
-| Error | Consequence |
-|-------|-------------|
-| **Nose not on ground** | Invalid according to some — 7 limbs must touch |
-| **Elbows on ground** | Makrūh — "don't spread like a dog" |
-| **Feet lifted** | Loses a limb of prostration |
-| **Buttocks higher than head** | Incorrect position |
-
-> **The 7 limbs:** Forehead + nose, 2 hands, 2 knees, 2 feet (toes).
+| Element | Source |
+|---------|--------|
+| **At Maghrib** | Jubayr ibn Mut'im heard him recite at-Tur at Maghrib — al-Bukhari (765) |
+| **At 'Isha** | Al-Bara' heard him recite "wa-t-tini wa-z-zaytun" at 'Isha — al-Bukhari (769) |
+| **At Dhuhr and 'Asr** | Abu Qatada: he recited the Fatiha and a surah in the first two rak'at, and sometimes let us hear a verse — al-Bukhari (762) |
 
 ---
 
-## Chapter 3: Masbūq (Late-Comer) Mistakes
+## Chapter 2: The Positions
 
-### Mistake #7: Not Knowing When You've "Caught" the Rak'a
+### Mistake #4: Rushing
 
-<div class="scene-box">
+> **« ثُمَّ ارْكَعْ حَتَّى تَطْمَئِنَّ رَاكِعًا، ثُمَّ ارْفَعْ حَتَّى تَعْتَدِلَ قَائِمًا »** — *"Then bow until you are at rest in your bowing, then rise until you are standing straight."* — al-Bukhari (757)
 
-**The Golden Rule**
+### Mistake #5: A Badly Performed Bowing
 
-*The Prophet ﷺ said:*
+| Element | Source |
+|---------|--------|
+| **The head** | 'Aisha: when he bowed, he neither raised his head nor lowered it, but held it between the two — Muslim (498) |
+| **The hands and the back** | Abu Humayd: when he bowed, he placed his hands firmly on his knees, then bent his back — al-Bukhari (828) |
 
-**« إِذَا جِئْتُمْ إِلَى الصَّلَاةِ وَنَحْنُ سُجُودٌ فَاسْجُدُوا وَلَا تَعُدُّوهَا شَيْئًا، وَمَنْ أَدْرَكَ الرَّكْعَةَ فَقَدْ أَدْرَكَ الصَّلَاةَ »**
+### Mistake #6: A Badly Performed Prostration
 
-*"If you come to the prayer while we are in prostration, prostrate and do not count it; and whoever catches the rak'a (the rukū') has caught the prayer."*
-
-</div>
-
-**Source:** Abū Dāwūd (893) — *hasan according to al-Albānī, weak according to al-Arna'ūṭ.* The rule "catching the rukū' means catching the rak'a" is that of the four schools.
-
-| Situation | Rak'a Counted? |
-|-----------|----------------|
-| **Join imam in rukū'** | YES — rak'a validated |
-| **Join after rukū'** | NO — must make up |
-| **Join during sujūd** | NO — rak'a not counted |
-
-### Mistake #8: Wrong Make-Up Method
-
-| School | What the Masbūq Makes Up |
-|--------|--------------------------|
-| **Maliki** | What he missed = BEGINNING of his prayer (completes the end) |
-| **Hanafi** | What he missed = END of his prayer (caught the beginning) |
-| **Shafi'i** | What he missed = END (like Hanafi) |
-| **Hanbali** | What he missed = END (like Hanafi) |
-
-> **Maliki Example:** You miss 2 rak'at of Ẓuhr. After the imam's salām, you do 2 rak'at with Fātiḥa + sūra (that's your "beginning").
+| Element | Source |
+|---------|--------|
+| **The seven bones** | "I have been commanded to prostrate on seven bones: the forehead — and he pointed to his nose —, the hands, the knees and the ends of the feet" — al-Bukhari (812), Muslim (490) |
+| **The forearms** | "Be balanced in prostration, and let none of you spread his forearms like a dog" — al-Bukhari (822), Muslim (493) |
 
 ---
 
-## Chapter 4: Tashahhud Mistakes
+## Chapter 3: The Latecomer (Masbuq)
 
-### Mistake #9: Wrong Finger Position
+### Mistake #7: Running or Miscounting
 
-| Element | Correct Position |
-|---------|------------------|
-| **Right hand** | Fist closed, index raised |
-| **Index finger** | Pointing toward qibla, slightly moving or fixed |
-| **Left hand** | On left thigh, fingers extended |
-| **Common error** | Moving all fingers, not just the index |
+| Element | Source |
+|---------|--------|
+| **Coming calmly** | "Do not come to it running; come to it walking, with tranquility; whatever you catch, pray it, and whatever you have missed, complete it" — al-Bukhari (908), Muslim (602) |
+| **Missing the bowing** | Ibn 'Umar: "If the bowing has passed you by, the prostration has passed you by" — Al-Muwatta' 1, 16 |
 
-### Mistake #10: Forgetting Ṣalawāt on the Prophet ﷺ
-
-| Moment | Status of Ṣalawāt |
-|--------|-------------------|
-| **First tashahhud** | Sunna (not obligatory) |
-| **Last tashahhud** | OBLIGATORY according to Shafi'is and Hanbalis |
-
-> **Maliki/Hanafi Position:** Confirmed sunna in last tashahhud, but prayer remains valid without it.
+The details are in the lesson on the latecomer's prayer.
 
 ---
 
-## Chapter 5: Wuḍū' Errors Affecting Prayer
+## Chapter 4: The Tashahhud
 
-### Mistake #11: Praying with Invalid Wuḍū'
+### Mistake #8: The Position of the Hands
 
-| Forgotten Nullifiers | Consequence |
-|----------------------|-------------|
-| **Deep sleep** | Wuḍū' nullified — prayer invalid |
-| **Touching private parts** | Wuḍū' nullified (majority) |
-| **Eating camel meat** | Wuḍū' nullified (Hanbalis) |
-| **Bleeding** | Wuḍū' nullified (Hanafis only) |
-
-### Mistake #12: Forgetting a Limb of Wuḍū'
-
-| Forgotten Limb | Status |
-|----------------|--------|
-| **One foot** | Wuḍū' invalid — prayer invalid |
-| **Part of face** | Wuḍū' invalid |
-| **Wiping the head** | Wuḍū' invalid |
-
-> **Advice:** Make wuḍū' with concentration, not on autopilot.
+> Ibn 'Umar: when he sat in the prayer, he placed his right hand on his right thigh, closed all his fingers and pointed with his index finger, and placed his left hand on his left thigh. — Muslim (580)
 
 ---
 
-## Chapter 6: Direction (Qibla) Errors
+## Chapter 5: Ablution
 
-### Mistake #13: Praying in the Wrong Direction
+### Mistake #9: Leaving a Dry Spot
 
-| Situation | Ruling |
-|-----------|--------|
-| **Error through ignorance, discovered after** | Prayer VALID (majority) |
-| **Error through negligence** | Prayer must be REPEATED |
-| **Slight deviation** | Tolerated — qibla is a direction, not a point |
-| **Back to qibla** | Prayer INVALID |
-
-> **Hadith:** "What is between east and west is qibla." — at-Tirmidhī (342) — For Medina's inhabitants.
+> 'Umar: a man performed ablution and left a spot the size of a fingernail on his foot. The Prophet ﷺ saw him and said: "Go back and perform your ablution well." He went back, then prayed. — Muslim (243)
 
 ---
 
-## Chapter 7: Concentration Errors
+## Chapter 6: The Qibla
 
-### Mistake #14: Wandering Gaze
+### Mistake #10: Neglecting the Direction
 
-<div class="scene-box">
-
-**The Theft of Shayṭān**
-
-*The Prophet ﷺ said:*
-
-**"It is a snatching that Shayṭān steals from the servant's prayer."**
-
-</div>
-
-**Source:** al-Bukhārī (751)
-
-| Direction of Gaze | Ruling |
-|-------------------|--------|
-| **Place of prostration** | SUNNA — preserves khushū' |
-| **Raising eyes to sky** | FORBIDDEN (ḥarām) — Muslim (428): severe threat |
-| **Looking right/left** | Makrūh — distraction |
-
-### Mistake #15: Thinking About Other Things
-
-| Level of Distraction | Effect |
-|----------------------|--------|
-| **Passing thoughts** | No effect on validity |
-| **Total distraction** | Prayer valid but no reward |
-| **Don't know how many rak'at** | Take the certain number + sujūd sahw |
+| Element | Source |
+|---------|--------|
+| **The verse** | *"So turn your face toward al-Masjid al-Haram"* (Al-Baqarah: 144) |
+| **Between east and west** | "What is between the east and the west is a qibla" — at-Tirmidhi (342) |
 
 ---
 
-## Chapter 8: Congregational Prayer Mistakes
+## Chapter 7: Concentration
 
-### Mistake #16: Preceding the Imam
+### Mistake #11: The Wandering Gaze
 
-<div class="scene-box">
+> **« هُوَ اخْتِلَاسٌ يَخْتَلِسُهُ الشَّيْطَانُ مِنْ صَلَاةِ الْعَبْدِ »** — *"It is a snatching that Shaytan snatches from the servant's prayer."* — al-Bukhari (751)
 
-**Severe Warning**
+> "Let people stop raising their eyes to the sky in the prayer, or their eyes will not return to them!" — Muslim (428)
 
-*The Prophet ﷺ said:*
+### Mistake #12: Losing Count
 
-**"Does one of you not fear, if he raises his head before the imam, that Allah will transform his head into a donkey's head?"**
+> "Let him cast away the doubt and build on what he is certain of, then prostrate twice before making the salam" — Muslim (571)
 
-</div>
+---
 
-**Source:** al-Bukhārī (691), Muslim (427)
+## Chapter 8: Congregational Prayer
 
-| Action | Status |
-|--------|--------|
-| **Starting before imam** | Invalid (Ḥanbali) / Makrūh taḥrīmī (others) |
-| **Rising before him** | Severely makrūh, even ḥarām |
-| **Finishing salām before him** | Makrūh |
+### Mistake #13: Getting Ahead of the Imam
 
-### Mistake #17: Disorderly Rows
+> **« أَمَا يَخْشَى أَحَدُكُمْ — أَوْ لَا يَخْشَى أَحَدُكُمْ — إِذَا رَفَعَ رَأْسَهُ قَبْلَ الْإِمَامِ أَنْ يَجْعَلَ اللهُ رَأْسَهُ رَأْسَ حِمَارٍ »** — *"Does the one of you who raises his head before the imam not fear that Allah will make his head the head of a donkey?"* — al-Bukhari (691), Muslim (427)
 
-| Problem | Correction |
-|---------|------------|
-| **Gaps in row** | Fill them — Shayṭān enters there |
-| **Rows not aligned** | Align by heels, not toes |
-| **Praying alone behind row** | FORBIDDEN — invalid according to some |
+### Mistake #14: Disordered Rows
+
+| Element | Source |
+|---------|--------|
+| **Straightening the rows** | "You will straighten your rows, or Allah will put discord between your faces" — al-Bukhari (717), Muslim (436) |
+| **Standing close** | Anas: each of us would put his shoulder against his neighbour's shoulder and his foot against his foot — al-Bukhari (725) |
+| **Completing the first rows** | The angels complete the first rows and stand close together in the row — Muslim (430) |
 
 ---
 
 ## Summary Table
 
-| # | Mistake | Severity | Effect |
-|---|---------|----------|--------|
-| 1 | Incorrect Fātiḥa | 🔴 Major | May invalidate |
-| 2 | Forgot takbīr | 🔴 Major | Invalidates |
-| 3 | Jahr/sirr reversed | 🟡 Minor | Makrūh |
-| 4 | No ṭuma'nīna | 🔴 Major | Invalidates |
-| 5 | Incorrect rukū' | 🟠 Medium | Deficiency |
-| 6 | Incorrect sujūd | 🟠 Medium | Deficiency |
-| 7 | Confused masbūq | 🟡 Minor | Confusion |
-| 8 | Wrong make-up | 🟡 Minor | Depends on school |
-| 9 | Tashahhud fingers | 🟢 Light | Loses sunna |
-| 10 | Forgot ṣalawāt | 🟠 Medium | Depends on school |
-| 11 | Invalid wuḍū' | 🔴 Major | Invalidates |
-| 12 | Forgot limb | 🔴 Major | Invalidates |
-| 13 | Wrong qibla | 🟠 Medium | Depends on case |
-| 14 | Wandering gaze | 🟡 Minor | Makrūh |
-| 15 | Distraction | 🟡 Minor | Loses reward |
-| 16 | Preceding imam | 🔴 Major | Severe threat |
-| 17 | Disorderly rows | 🟡 Minor | Makrūh |
+| # | Mistake | Source of the correction |
+|---|---------|--------------------------|
+| 1 | Neglecting the Fatiha | al-Bukhari 756 |
+| 2 | Getting ahead of the imam's takbir | al-Bukhari 722 |
+| 3 | Aloud and silent recitation | al-Bukhari 762, 765, 769 |
+| 4 | Rushing | al-Bukhari 757 |
+| 5 | Badly performed bowing | Muslim 498; al-Bukhari 828 |
+| 6 | Badly performed prostration | al-Bukhari 812, 822 |
+| 7 | Latecomer | al-Bukhari 908; Al-Muwatta' 1, 16 |
+| 8 | Hands in the tashahhud | Muslim 580 |
+| 9 | Incomplete ablution | Muslim 243 |
+| 10 | Qibla | Al-Baqarah 144; at-Tirmidhi 342 |
+| 11 | Gaze | al-Bukhari 751; Muslim 428 |
+| 12 | Losing count | Muslim 571 |
+| 13 | Getting ahead of the imam | al-Bukhari 691 |
+| 14 | Rows | al-Bukhari 717, 725 |
 
 ---
 
-## How to Correct Yourself
+## Closing Du'a
 
-### Rectification Program
+> **اللَّهُمَّ أَعِنِّي عَلَى ذِكْرِكَ وَشُكْرِكَ وَحُسْنِ عِبَادَتِكَ**
+>
+> *"O Allah, help me to remember You, to thank You and to worship You well."*
 
-1. **Step 1:** Identify your mistakes (this lesson)
-2. **Step 2:** Learn al-Fātiḥa with a teacher
-3. **Step 3:** Practice postures in front of a mirror
-4. **Step 4:** Pray slowly for one week
-5. **Step 5:** Ask someone close to observe you
-
----
-
-## Closing Supplication
-
-> **"O Allah, help me to remember You, thank You, and worship You well."**
-
-**Source:** Abū Dāwūd (1522)
-
----
-
-**May Allah grant us a perfect prayer**
-
-*The goal is not to pray more, but to pray better.*
+**Source:** Abu Dawud (1522), An-Nasa'i (1303)
 `;

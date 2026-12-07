@@ -1,410 +1,181 @@
 /**
  * Fiqh - Lesson 016: Prostration of Forgetfulness (Sujood as-Sahw)
- * English Content
+ * English content - aligned on the verified French version (sources: Qur'an, Bukhari, Muslim, Muwatta)
  */
 
-export const content = `# 📜 The Fiqh of Prayer — Prostration of Forgetfulness
+export const content = `# 📜 The Fiqh of Prayer — The Prostration of Forgetfulness
 
 ## 📖 The Prostration of Forgetfulness in Detail
 
-All praise be to Allah who established a remedy for every deficiency in prayer. May peace and blessings be upon the one who forgot in his prayer to teach us. The prostration of forgetfulness is from Allah's mercy upon His servants, as He made it a means to rectify the deficiency and error that occurs in prayer due to forgetfulness.
+The prostration of forgetfulness (sujud as-sahw) repairs what was left out or added by inadvertence in the prayer. The Prophet ﷺ himself forgot in his prayer, and he taught his community what to do.
 
-> The Prophet ﷺ said: **"I am only a human being like you, I forget as you forget. When I forget, remind me"** — Agreed upon (Al-Bukhari 401, Muslim 572)
+> The Prophet ﷺ said: **"I am only a human being like you; I forget as you forget. So when I forget, remind me."** — Al-Bukhari (401), Muslim (572)
 
 ---
 
-## 🔍 Definition of the Prostration of Forgetfulness
+## 🔍 Definition of the prostration of forgetfulness
 
 **As-Sahw linguistically:** Inattention and forgetfulness.
 
-**Terminologically:** Two prostrations that the worshipper performs to repair the deficiency that occurred in his prayer due to addition, omission, or doubt.
+**In the prayer:** Two prostrations the worshipper performs because of an addition, an omission or a doubt that occurred by inadvertence.
 
 ---
 
-## The Three Causes of the Prostration of Forgetfulness
+## The three causes of the prostration of forgetfulness
 
-### First Cause: Addition in Prayer
+### First cause: Addition in the prayer
 
-| Type of Addition | Ruling | Proof |
-|------------------|--------|-------|
-| **Adding a physical pillar** (like an extra bowing or prostration) | Prostration of forgetfulness after salam | Hadith of Ibn Mas'ud on addition — Al-Bukhari (1226) |
-| **Adding a complete rak'a** | If he realizes before completing it, he returns, sits, makes tashahhud and prostrates | Hadith of Ibn Mas'ud (he prayed five rak'as of Dhuhr) — Al-Bukhari (1226) |
-| **Adding a statement in the wrong place** (like reciting Al-Fatiha in prostration) | No prostration according to the correct view | Because it is a legislated dhikr in general |
-| **Speaking out of forgetfulness** | Prostration of forgetfulness after salam | Hadith of Dhu al-Yadayn — Muslim (573) |
+| Situation | What was done | Proof |
+|-----------|---------------|-------|
+| **An extra rak'ah** | The Prophet ﷺ prayed Dhuhr as five rak'at. He was asked: "Has the prayer been increased?" He prostrated twice after having made the salam | Ibn Mas'ud — Al-Bukhari (1226), Muslim (572) |
+| **The salam before the end** | He made the salam after two rak'at, completed what was missing, made the salam, then prostrated twice | Hadith of Dhu al-Yadayn — Al-Bukhari (1229), Muslim (573) |
 
 <div class="scene-box">
 
-**📜 Hadith of Dhu al-Yadayn — The Foundation for Addition**
+**📜 The Hadith of Dhu al-Yadayn**
 
-*The Prophet ﷺ was leading the companions in the Dhuhr or 'Asr prayer...*
+*The Prophet ﷺ prayed one of the two afternoon prayers (the narrator thought it was 'Asr): two rak'at, then he made the salam.*
 
-*After only two rak'at... **he made salam!***
+*He stood up toward a piece of wood at the front of the mosque and placed his hand on it.*
 
-*He stood up and went to a palm trunk in the qibla direction and leaned against it, his face showing signs of anger.*
+*Abu Bakr and 'Umar were present, but they **were too much in awe to speak to him**.*
 
-*Some people rushed out saying: "The prayer has been shortened! The prayer has been shortened!"*
+*The hasty ones went out saying: "Has the prayer been shortened?"*
 
-*Abu Bakr and 'Umar were present, but they **hesitated to speak** out of respect for him ﷺ.*
+*A man whom the Prophet ﷺ called **Dhu al-Yadayn** said:*
 
-*But a man called **Dhu al-Yadayn** dared...*
+**Dhu al-Yadayn:** "Did you forget, or has the prayer been shortened?"
 
-**Dhu al-Yadayn:** "O Messenger of Allah, have you forgotten or has the prayer been shortened?"
+**The Prophet ﷺ:** "I did not forget and it has not been shortened."
 
-**The Prophet ﷺ:** "I have not forgotten and it has not been shortened"
+**Dhu al-Yadayn:** "Yes, you did forget."
 
-**Dhu al-Yadayn:** "Yes, you have forgotten, O Messenger of Allah!"
-
-**The Prophet ﷺ:** *[turning to the companions]* "Is it as Dhu al-Yadayn says?"
-
-**The Companions:** "Yes!"
-
-*So he stepped forward, prayed what he had missed, made salam, then **prostrated twice** after the salam.*
+*So he prayed two rak'at, then made the salam, then said the takbir and prostrated like his usual prostration or longer, then raised his head saying the takbir, then put his head down saying the takbir and prostrated like his prostration or longer, then raised his head saying the takbir.*
 
 </div>
 
-**📍 Narrator:** Abu Hurayra رضي الله عنه — Agreed upon (Al-Bukhari 1229, Muslim 573)
+**📍 Narrator:** Abu Hurayra رضي الله عنه — Al-Bukhari (1229), Muslim (573)
 
-> 📌 **Lesson from the scene:** The Prophet ﷺ prostrated **after salam** because he had added in the prayer (salam before completion and speaking).
+> 📌 In another version, the Prophet ﷺ asked the people: "Is it as Dhu al-Yadayn says?" They answered: "Yes." (Al-Bukhari 482)
 
 ---
 
-### Second Cause: Omission in Prayer
-
-| Type of Omission | Ruling | Proof |
-|------------------|--------|-------|
-| **Omitting a pillar** | Not compensated by prostration of forgetfulness, must be performed | Because prayer is not valid without the pillar |
-| **Deliberately omitting an obligation** | Prayer is invalid | For deliberately leaving the obligation |
-| **Forgetting an obligation** | Prostration of forgetfulness before salam | Hadith of Ibn Buhayna — Al-Bukhari (829) |
+### Second cause: Omission in the prayer
 
 <div class="scene-box">
 
-**📜 Hadith of Abdullah ibn Buhayna — The Foundation for Omission**
+**📜 The Hadith of Abdullah ibn Buhayna**
 
-*The Prophet ﷺ was leading the companions in the Dhuhr prayer...*
+*The Prophet ﷺ led the prayer and, after two rak'at, **he stood up without sitting** for the first tashahhud. The people stood up with him.*
 
-*After the second rak'a, **he stood up directly** without sitting for the first tashahhud!*
-
-*The companions looked at each other... but they stood with him without reminding him.*
-
-*He ﷺ completed the prayer and sat for the final tashahhud...*
-
-*The people were waiting for his salam... but he did something different:*
-
-*He made takbir while sitting, then **prostrated twice before making salam**, then made salam.*
+*When he had finished his prayer and the people were waiting for his salam, he said the takbir before the salam, **prostrated twice** while sitting, then made the salam.*
 
 </div>
 
-**📍 Narrator:** Abdullah ibn Buhayna رضي الله عنه — Agreed upon (Al-Bukhari 829, Muslim 570)
-
-> 📌 **Lesson from the scene:** The Prophet ﷺ prostrated **before salam** because he had omitted from the prayer (left out the first tashahhud).
+**📍 Narrator:** Abdullah ibn Buhayna رضي الله عنه — Al-Bukhari (1224), Muslim (570), Al-Muwatta' 3, 49
 
 ---
 
-### Third Cause: Doubt in Prayer
+### Third cause: Doubt in the prayer
 
-#### a) Doubt with one option predominating
-
-| Situation | What to do | When to prostrate |
-|-----------|------------|-------------------|
-| Doubts whether he prayed 3 or 4 and thinks it's 4 | He builds on what predominates (4) | He prostrates after salam |
-
-**Proof:** Hadith of Ibn Mas'ud رضي الله عنه that the Prophet ﷺ said: **"When one of you doubts in his prayer, let him seek what is correct and complete upon it, then prostrate two prostrations"** — Agreed upon (Al-Bukhari 401, Muslim 572)
-
-#### b) Equal doubt (nothing predominates)
-
-| Situation | What to do | When to prostrate |
-|-----------|------------|-------------------|
-| Doubts whether he prayed 3 or 4 and nothing predominates | He builds on the lesser (3) and adds a rak'a | He prostrates before salam |
-
-**Proof:** Hadith of Abu Sa'id al-Khudri رضي الله عنه that the Prophet ﷺ said: **"When one of you doubts in his prayer and does not know how many he prayed, three or four, let him discard the doubt and build on what he is certain of, then prostrate two prostrations before making salam. If he has prayed five, they will make his prayer even, and if he has prayed a complete four, they will be a humiliation for Shaytan"** — Reported by Muslim (571)
+| Text | What it teaches | Source |
+|------|-----------------|--------|
+| **"When one of you is in doubt in his prayer, let him aim for what is correct and complete on that basis, then make the salam, then prostrate twice"** | Aim for what is correct, complete, then two prostrations | Ibn Mas'ud — Al-Bukhari (401), Muslim (572) |
+| **"When one of you is in doubt in his prayer and does not know how much he has prayed, three or four, let him cast away the doubt and build on what he is certain of, then prostrate twice before making the salam. If he prayed five, they will make his prayer even; and if he prayed a complete four, they will be a humiliation for Shaytan"** | Build on what is certain, then two prostrations before the salam | Abu Sa'id al-Khudri — Muslim (571) |
+| **Ibn 'Umar:** "If one of you is in doubt in his prayer, let him aim for what he thinks he has forgotten of his prayer, pray it, then make the two prostrations of forgetfulness, sitting." | Pray what one thinks one forgot, then two prostrations | Al-Muwatta' 3, 46 |
 
 ---
 
-## Golden Rule on When to Prostrate for Forgetfulness
+## The timing of the prostration of forgetfulness
 
-| Cause | When to Prostrate | Reasoning |
-|-------|-------------------|-----------|
-| **Addition** | After salam | Because the prostration is an addition, so it's fitting for it to be after |
-| **Omission** | Before salam | To repair the deficiency before exiting the prayer |
-| **Doubt with predominance** | After salam | Because he built on probability, as if he added |
-| **Equal doubt** | Before salam | Because he built on the lesser, as if he omitted |
-
-> 💡 **Summary Rule:** Addition and predominance = after salam, Omission and equality = before salam.
+| Element | Source |
+|---------|--------|
+| **For an omission: before the salam** | Ibn Buhayna: he prostrated before the salam (Al-Bukhari 1224) |
+| **For an addition: after the salam** | Ibn Mas'ud: five rak'at, then two prostrations after the salam (Al-Bukhari 1226); Dhu al-Yadayn (Al-Bukhari 1229) |
+| **What Malik said** | 🟡 "Every forgetfulness that is an omission from the prayer, its prostration is before the salam; and every forgetfulness that is an addition to the prayer, its prostration is after the salam." (Al-Muwatta' 3, 44) |
 
 ---
 
-## How to Perform the Prostration of Forgetfulness
+## How to perform the prostration of forgetfulness
 
-### Steps for prostration before salam:
-1. After finishing the final tashahhud and prayers upon the Prophet ﷺ
-2. Make takbir and prostrate for the first prostration
-3. Say in it: **"Subhana rabbi al-a'la"** (once or more)
-4. Rise while making takbir and sit briefly
-5. Make takbir and prostrate for the second prostration like the first
-6. Rise while making takbir and make salam
-
-### Steps for prostration after salam:
-1. Make salam from your prayer
-2. Make takbir and prostrate for the first prostration
-3. Rise while making takbir and sit briefly
-4. Make takbir and prostrate for the second prostration
-5. Rise and make the final tashahhud
-6. Make salam
-
-> **Note:** Scholars have differed regarding the tashahhud after the prostration of forgetfulness performed after salam, and the safer approach is to do it.
+| Timing | Description | Source |
+|--------|-------------|--------|
+| **Before the salam** | The takbir, two prostrations while sitting, then the salam | Al-Bukhari (1224) |
+| **After the salam** | The salam, then the takbir and a prostration; he raises his head with the takbir; he puts his head down with the takbir for the second prostration; he raises his head with the takbir | Al-Bukhari (1229) |
 
 ---
 
-## Special Rulings for the Prostration of Forgetfulness
+## The imam and those praying behind him
 
-### 1. The follower's (ma'mum) forgetfulness behind the imam
-
-| Situation | Ruling |
-|-----------|--------|
-| The follower forgets alone | He does not prostrate, the imam carries it for him |
-| The imam forgets | The follower follows him in prostration obligatorily |
-| The latecomer forgets in what he makes up | He prostrates for himself after completing his prayer |
-
-**Proof:** His statement ﷺ: **"The imam is only appointed to be followed... and when he prostrates, prostrate"** — Agreed upon
-
-### 2. Repeated forgetfulness in the same prayer
-
-| Situation | Ruling |
-|-----------|--------|
-| He forgets twice or more | One prostration at the end of prayer suffices |
-| A pre-salam and post-salam forgetfulness combine | The pre-salam one is given precedence according to the correct view |
-
-### 3. Forgetting the prostration of forgetfulness
-
-| Situation | Ruling |
-|-----------|--------|
-| He remembers shortly after salam | He prostrates even if the gap was long according to the correct view |
-| The gap is very long or he left the mosque | It is waived and he owes nothing |
-
-### 4. Forgetfulness in voluntary prayer
-
-Its ruling is like forgetfulness in obligatory prayer, due to the generality of the proofs.
+| Element | Source |
+|---------|--------|
+| **Following the imam** | "The imam has been appointed only to be followed: when he says the takbir, say the takbir; when he bows, bow; when he prostrates, prostrate" (Al-Bukhari 378) |
+| **Reminding him of his forgetfulness** | "When I forget, remind me" (Al-Bukhari 401); "Saying tasbih is for men, and clapping is for women" (Al-Bukhari 1203; Muslim 422) |
+| **The people stood up with him** | When he forgot the first tashahhud, they stood up with him (Al-Bukhari 1224) |
+| **Whoever stands for a fifth rak'ah** | 🟡 Malik: if he remembers as he rises from bowing, he returns to sitting; at the end of his prayer, he prostrates twice, sitting, after the salam (Al-Muwatta', book of prayer) |
 
 ---
 
-## 🎓 Comparison of Schools on Prostration of Forgetfulness
+## 🎯 Practical Cases
 
-### 📌 Timing of Prostration of Forgetfulness
+### 📱 Case 1: Distracted, he loses count
 
-| School | Rule | Detail |
-|--------|------|--------|
-| 🟡 **Maliki** | Before salam for omission, after for addition | If both combine, before salam takes priority |
-| 🟢 **Hanafi** | After salam in all cases | Then make tashahhud and salam |
-| 🔵 **Shafi'i** | Before salam in all cases | Because it is part of the prayer |
-| 🟣 **Hanbali** | According to the cause | As detailed in the table above |
-
-> 📌 **Preferred view:** The view of Malikis and Hanbalis is most conforming to the apparent hadiths.
-
-### 📌 Tashahhud After Prostration of Forgetfulness Done After Salam
-
-| School | Ruling |
-|--------|--------|
-| 🟡 **Maliki** | Make tashahhud and salam |
-| 🟢 **Hanafi** | Make tashahhud and salam |
-| 🔵 **Shafi'i** | No tashahhud (because their prostration is before salam) |
-| 🟣 **Hanbali** | Disagreement among them: some say yes, others no |
-
-### 📌 One Who Deliberately Omits Prostration of Forgetfulness
-
-| School | Ruling |
-|--------|--------|
-| 🟡 **Maliki** | Prayer is invalid if prostration was for omission |
-| 🟢 **Hanafi** | Prayer is not invalid, but he is sinful and prostrates when he remembers |
-| 🔵 **Shafi'i** | Prayer is not invalid, because prostration is sunnah for them |
-| 🟣 **Hanbali** | Prayer is not invalid according to the correct view, but he is sinful for omitting |
-
-> 📌 **Benefit:** For Malikis, prostration for omission is obligatory, and its deliberate omission invalidates the prayer.
-
-### 📌 Doubt About Number of Rak'at
-
-| School | Rule |
-|--------|------|
-| 🟡 **Maliki** | Build on the lesser and prostrate before salam |
-| 🟢 **Hanafi** | Restart prayer if doubt is the first time, otherwise build on what predominates |
-| 🔵 **Shafi'i** | Build on certainty (the lesser) and prostrate before salam |
-| 🟣 **Hanbali** | Build on certainty if doubt is equal, and on what predominates if it predominates |
-
----
-
-## ❓ Situations Where Prostration of Forgetfulness is Not Legislated
-
-| Situation | Reason |
-|-----------|--------|
-| Leaving a sunnah | The sunnah is not compensated |
-| Doubt after salam | Doubt after completing the act of worship is not considered |
-| Frequent doubts (waswas) | They are not given attention |
-| Deliberately omitting a pillar | The prayer is invalid and there is no remedy |
-
----
-
-## Practical Table: What to Do If...?
-
-| Situation | Ruling | When to Prostrate |
-|-----------|--------|-------------------|
-| You forgot the first tashahhud and stood | If you fully stood up, don't return, and prostrate for forgetfulness | Before salam |
-| You made salam after two rak'at by mistake | Complete your prayer and prostrate for forgetfulness | After salam |
-| You doubt whether you prayed 2 or 3 | Build on the lesser (2) and complete | Before salam |
-| You added a bowing in a rak'a | Nothing on you if it was by mistake, and you prostrate | After salam |
-| You recited Al-Fatiha in prostration by mistake | No prostration on you | — |
-| You forgot the tasbih in bowing | You prostrate for forgetfulness for leaving an obligation | Before salam |
-
----
-
-## 🎯 Contemporary Cases
-
-### 🕌 Case 1: The Imam Mistakes the Rak'a Count
-
-> **Situation:** The imam stands up for a 5th rak'a by mistake. The followers say "Subhan'Allah."
-
-**❓ What should the imam and followers do?**
-
-<details>
-<summary>📜 View the answer</summary>
-
-**Analysis:**
-
-| Party | Action |
-|-------|--------|
-| 👨‍🏫 The imam | Sits immediately when alerted |
-| 👥 The followers | Stay seated and don't follow him |
-| 🙇 Prostration | After salam (because it's an addition) |
-
-> 💡 **Rule:** One does not follow the imam in obvious error. Saying "Subhan'Allah" is the alert method for men.
-
-</details>
-
----
-
-### 📱 Case 2: Distracted by Phone, Loses Count
-
-> **Situation:** Your phone vibrates and you get distracted. You don't know if you've prayed 2 or 3 rak'at in 'Asr.
+> **Situation**: Your phone vibrates and you are distracted. You no longer know whether you have done 2 or 3 rak'at of 'Asr.
 
 **❓ How should you proceed?**
 
 <details>
-<summary>📜 View the answer</summary>
+<summary>📜 See the answer</summary>
 
-**Rule of certainty:**
-
-| Principle | Application |
-|-----------|-------------|
-| 📊 Build on the certain | You've prayed 2 rak'at (the minimum) |
-| ➕ Add what's missing | Pray a 3rd then a 4th |
-| 🙇 Prostration | Before salam |
-
-> 💡 **The Prophet ﷺ said:** *"If one of you doubts in his prayer, let him discard the doubt and build on what he is certain of"* — Muslim
+| Principle | Source |
+|-----------|--------|
+| 📊 Build on what is certain | "Let him cast away the doubt and build on what he is certain of" (Muslim 571) |
+| 🙇 Prostration | "Then prostrate twice before making the salam" (Muslim 571) |
 
 </details>
 
 ---
 
-### ⏰ Case 3: Forgetting the Prostration of Forgetfulness
+### 🤔 Case 2: Doubts that keep coming back
 
-> **Situation:** You realize after leaving the mosque that you forgot to make the prostration of forgetfulness.
+> **Situation**: In every prayer, a thought comes to disturb your prayer and your recitation.
 
-**❓ Should you go back to do it?**
+**❓ What should you do?**
 
 <details>
-<summary>📜 View the answer</summary>
+<summary>📜 See the answer</summary>
 
-**According to the duration elapsed:**
-
-| Duration | Ruling |
-|----------|--------|
-| ⏱️ Short time | You may do it where you are |
-| 🕐 Long time | It falls off, but do it if you can |
-| ⚠️ Prayer has passed | Your prayer remains valid but you were negligent |
-
-> 💡 **Preferred view:** As long as the gap is not very long, prostrate when you remember.
+'Uthman ibn Abi al-'As told the Prophet ﷺ that Shaytan came between him, his prayer and his recitation, and confused it for him. The Prophet ﷺ answered: **"That is a devil called Khinzab. When you sense him, seek refuge with Allah from him, and spit lightly to your left three times."** 'Uthman said: "I did that, and Allah took him away from me." (Muslim 2203)
 
 </details>
 
 ---
 
-### 🤔 Case 4: Recurring Doubt (Waswas)
-
-> **Situation:** In every prayer, you doubt the number of rak'at. Is it 2 or 3? You're never sure.
-
-**❓ Should you always prostrate for forgetfulness?**
-
-<details>
-<summary>📜 View the answer</summary>
-
-**Waswas doesn't count:**
-
-| Type of Doubt | Ruling |
-|---------------|--------|
-| 🔄 Recurring doubt | Don't pay attention to it |
-| 😰 It affects your life | This is waswas — ignore it |
-| ✅ Build on certainty | And don't prostrate every time |
-
-> 💡 **Advice:** Seek refuge in Allah from Shaytan and continue your prayer normally.
-
-</details>
-
----
-
-### 🚗 Case 5: Praying on an Airplane with Doubt
-
-> **Situation:** You're praying on an airplane and there's turbulence. You lose concentration and doubt the number of rak'at.
-
-**❓ How do you handle this particular case?**
-
-<details>
-<summary>📜 View the answer</summary>
-
-**The same rules apply:**
-
-| Principle | Application |
-|-----------|-------------|
-| 📊 Build on certainty | As in any prayer |
-| 🙇 Prostration of forgetfulness | Before salam |
-| 🛫 Travel conditions | Do not affect these rules |
-
-> 💡 **Advice:** Try counting mentally or on your fingers if concentration is difficult.
-
-</details>
-
----
-
-## 💭 Reflection
-
-> *"Allah established the prostration of forgetfulness as a mercy for His servants. The servant is weak and prone to forgetfulness, but his Lord opened a door for him to repair his shortcomings."*
-
-— Teaching of the scholars
-
----
-
-## Mind Map — Prostration of Forgetfulness
+## Mind map — Prostration of forgetfulness
 
 | Axis | Detail |
 |------|--------|
-| **Causes** | Addition — Omission — Doubt |
-| **Timing** | Before salam (omission/equal doubt) — After salam (addition/predominant doubt) |
-| **Method** | Two prostrations with a sitting between them, with takbir |
-| **The follower** | He follows his imam, and prostrates for what he makes up |
-| **Forgetting** | He prostrates when he remembers as long as the gap isn't very long |
+| **Causes** | Addition (Al-Bukhari 1226, 1229) — Omission (Al-Bukhari 1224) — Doubt (Al-Bukhari 401; Muslim 571) |
+| **Timing** | 🟡 Malik: before the salam for an omission, after for an addition (Al-Muwatta' 3, 44) |
+| **Manner** | Two prostrations, each with the takbir (Al-Bukhari 1229) |
+| **The imam** | He is followed (Al-Bukhari 378) and reminded of his forgetfulness (Al-Bukhari 401) |
 
 ---
 
-## Evaluation Questions
+## Assessment Questions
 
-1. What is the difference between prostration of forgetfulness before and after salam?
-2. What does someone do if he doubts whether he prayed 3 or 4 and nothing predominates?
-3. Does the follower prostrate for forgetfulness if he forgets alone behind the imam?
-4. What is the ruling on someone who forgets the prostration of forgetfulness until he leaves the mosque?
-5. Mention a hadith about prostration of forgetfulness for addition and another for omission.
+1. What did the Prophet ﷺ do when he forgot the first tashahhud?
+2. What did he do when he prayed five rak'at at Dhuhr?
+3. What does someone do who doubts whether he prayed three or four rak'at, according to the hadith of Abu Sa'id?
+4. What is Malik's rule on the timing of the prostration of forgetfulness?
+5. How is the imam reminded of his forgetfulness?
 
 ---
 
-## Closing Supplication of the Lesson
+## Closing Invocation of the Lesson
 
-> **O Allah, forgive us our forgetfulness, our error, and our deliberate acts. Help us to establish prayer in the way that pleases You, and make us among the humble and tranquil in their prayer.**
-
-All praise be to Allah who taught us what we did not know, and who placed in His legislation ease and mercy. Let us strive to learn these rulings and apply them.
+> **﴿ رَبَّنَا لَا تُؤَاخِذْنَا إِنْ نَسِينَا أَوْ أَخْطَأْنَا ﴾**
+>
+> *"Our Lord, do not impose blame upon us if we have forgotten or erred."*
+> — [Al-Baqara: 286]
 `;

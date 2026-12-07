@@ -1,198 +1,101 @@
 /**
  * Fiqh - Lesson 011: Introduction to Salah
- * English Content
+ * English content - aligned on the verified French version (sources: Qur'an, Bukhari, Muslim, Sunan)
  */
 
-export const content = `# The Fiqh of Prayer (Salah)
+export const content = `# 📜 The Fiqh of Prayer — Introduction
 
 ## 📖 Introduction
 
-All praise is due to Allah who made prayer a source of joy for the believers. May peace and blessings be upon the imam of those who pray, Muhammad son of Abdullah, upon his family, companions, and those who follow them in excellence until the Day of Judgment.
+Praise be to Allah who made prayer a source of joy for the believers. May peace and blessings be upon the imam of those who pray, Muhammad son of Abdullah, upon his family, his companions and those who follow them in excellence until the Day of Judgment.
 
-> The Prophet ﷺ said: **"The coolness of my eyes has been placed in prayer"** — Reported by An-Nasa'i
+> The Prophet ﷺ said: **"Women and perfume have been made dear to me from this world, and the coolness of my eyes has been placed in the prayer"** — An-Nasa'i (3939)
 
-This series constitutes the first lessons on the **fiqh of prayer**. We lay here a solid foundation for understanding the greatest physical act of worship in Islam, an act of worship that is a connection between the servant and his Lord five times a day and night.
+This series forms the first lessons on the **fiqh of prayer**: the greatest bodily act of worship in Islam, a link between the servant and his Lord five times a day and night.
 
 ---
 
 ## 🎓 Why is prayer the pillar of the religion?
 
-| Aspect of Importance | Religious Proof | Impact on the Servant |
-|---------------------|-----------------|----------------------|
-| **Second pillar of Islam** | The Prophet ﷺ said: "Islam is built upon five pillars... and the establishment of prayer" — Agreed upon | Islam cannot stand without established prayer |
-| **First thing judged on the Day of Judgment** | The Prophet ﷺ said: "The first thing the servant will be judged for on the Day of Resurrection is the prayer" — Reported by At-Tirmidhi | Its validity is a sign of the validity of all deeds |
-| **Connection between servant and Lord** | Allah تعالى says: *"And establish prayer for My remembrance"* (Ta-Ha: 14) | It fills the heart with Allah's presence and tranquility |
-| **Protection from immorality** | Allah تعالى says: *"Indeed, prayer prohibits immorality and wrongdoing"* (Al-Ankabut: 45) | It purifies character and behavior |
+| Aspect of its importance | Proof |
+|--------------------------|-------|
+| **Second pillar of Islam** | "Islam is built on five: the testimony that there is no deity but Allah and that Muhammad is the Messenger of Allah, establishing the prayer…" — Al-Bukhari (8), Muslim (16) |
+| **Link between the servant and his Lord** | *"Establish prayer for My remembrance"* (Ta-Ha: 14) |
+| **Protection from immorality** | *"Indeed, prayer prohibits immorality and wrongdoing"* (Al-'Ankabut: 45) |
+| **Expiation of sins** | "The five prayers, and Friday to Friday, are expiation for what is between them, as long as major sins are avoided" — Muslim (233) |
 
 ---
 
-## ⚠️ The punishment for abandoning prayer and the danger of neglecting it
+## ⚠️ The gravity of abandoning the prayer
 
-- **Severe Quranic warning:** Allah تعالى says: *"Then there came after them successors who neglected prayer and followed desires; so they will meet Ghayy (perdition)"* (Maryam: 59).
-- **Prophetic warning:** The Prophet ﷺ said: **"The covenant between us and them is the prayer; whoever abandons it has disbelieved"** — Reported by Ahmad and the authors of the Sunan.
-- **Consensus of the Salaf on its gravity:** Imam Ibn Hanbal said: *"Whoever deliberately abandons prayer until its time passes has disbelieved"* — Reported by Ibn al-Qayyim.
-
-> ⚠️ **Educational reminder:** Abandoning prayer is not merely a "sin", it is cutting the rope that connects the servant to his Lord, and a cause of immense deprivation in this world and the Hereafter.
+- **Qur'anic warning:** *"But there came after them successors who neglected prayer and pursued desires; so they are going to meet evil"* (Maryam: 59).
+- **Prophetic warning:** The Prophet ﷺ said: **"Between a man and shirk and disbelief is the abandonment of prayer"** — Muslim (82).
 
 ---
 
-## 🔷 Tranquility (Tuma'nina) and Humility (Khushu') in Prayer — A Pillar and a Soul
+## 🔷 Tranquility (Tuma'nina) and Humility (Khushu') in the prayer
 
-### Tranquility is a pillar without which prayer is invalid
+### Tranquility in every position
 
-Tranquility is remaining still in each pillar of prayer for the time necessary for the worshipper to be settled. It is a pillar according to the majority of scholars. Among the most important proofs of its obligation:
-
-#### 1. The hadith of the one who prayed badly (fundamental principle)
+#### 1. The hadith of the one who prayed badly
 
 <div class="scene-box">
 
-**📜 The man who didn't pray three times!**
+**📜 "Go back and pray, for you have not prayed"**
 
-*A man entered the mosque while the Prophet ﷺ was sitting with his companions...*
+*A man entered the mosque, prayed, then came to greet the Prophet ﷺ.*
 
-*The man prayed quickly, then came to greet the Prophet ﷺ.*
+**The Prophet ﷺ:** "Go back and pray, for you have not prayed."
 
-**The Prophet ﷺ:** "Go back and pray, for you have not prayed"
+*The man prayed again as he had prayed, then came back to greet him. This happened **three times**.*
 
-*The man returned and prayed the same way... then came back to greet.*
+**The man:** "By the One who sent you with the truth, I cannot do better than this: teach me!"
 
-**The Prophet ﷺ:** "Go back and pray, for you have not prayed"
-
-*This happened **three times**!*
-
-**The man:** *[confused and humble]* "By the One who sent you with the truth, I do not know how to do better, teach me!"
-
-**The Prophet ﷺ:** *[with gentleness and patience]* "When you stand for prayer, say the takbir, then recite what is easy for you from the Quran, then bow until you are tranquil in your bowing, then rise until you stand upright, then prostrate until you are tranquil in your prostration, then rise until you are tranquil sitting, and do this throughout your prayer"
+**The Prophet ﷺ:** "When you stand for the prayer, say the takbir, then recite what is easy for you of the Qur'an, then bow until you are at rest in your bowing, then rise until you are standing straight, then prostrate until you are at rest in your prostration, then rise until you are at rest sitting, and do that throughout your whole prayer."
 
 </div>
 
-**📍 Narrator:** Abu Hurayra رضي الله عنه — Agreed upon (Al-Bukhari 757, Muslim 397)
+**📍 Narrator:** Abu Hurayra رضي الله عنه — Al-Bukhari (757), Muslim (397)
 
-> 📌 **Lesson from the scene:** The expression "until you are tranquil" in each pillar proves that tranquility is a pillar, and abandoning it invalidates the prayer.
+#### 2. Straightening the back
 
----
-
-<div class="scene-box">
-
-**📜 The worst theft!**
-
-*The Prophet ﷺ was warning his companions about a grave evil...*
-
-**The Prophet ﷺ:** "The worst thief is the one who steals from his prayer"
-
-**The Companions:** *[surprised]* "O Messenger of Allah, how does he steal from his prayer?"
-
-**The Prophet ﷺ:** "He does not complete his bowing or prostration"
-
-</div>
-
-**📚 Source:** Reported by Ahmad and Ad-Darimi — ✅ Authenticated by Al-Albani
-
-The Prophet ﷺ said: **"The prayer is not accepted if the man does not straighten his back in bowing and prostration"** — Reported by Abu Dawud and At-Tirmidhi, authenticated.
-
-#### 3. The warning against not straightening up
-
-The Prophet ﷺ said: **"Allah does not look at the prayer of a man who does not straighten his back between his bowing and prostration"** — Reported by Ahmad, authenticated by Al-Albani.
+The Prophet ﷺ said: **"A man's prayer is not sufficient until he straightens his back in bowing and prostration"** — Abu Dawud (855), At-Tirmidhi (265).
 
 ---
 
-### Humility (Khushu'): the soul and essence of prayer
+### Humility (Khushu'): the soul of the prayer
 
-#### Quranic proofs on humility
+#### Qur'anic proofs
 
-| Verse | Surah | Meaning |
-|-------|-------|---------|
-| *"Successful indeed are the believers, those who are humble in their prayers"* | Al-Mu'minun: 1-2 | Humility is a sign of success and the first quality of believers |
-| *"Seek help through patience and prayer; indeed it is difficult except for the humble"* | Al-Baqara: 45 | Prayer is heavy except for those whose hearts are humble |
-| *"Has the time not come for those who believe that their hearts should be humbled at the remembrance of Allah"* | Al-Hadid: 16 | Divine reproach to those who delay in humility |
-| *"And stand before Allah devoutly"* | Al-Baqara: 238 | Qunut: calmness and submission in prayer |
+| Verse | Surah |
+|-------|-------|
+| *"Certainly will the believers have succeeded: they who are during their prayer humbly submissive"* | Al-Mu'minun: 1-2 |
+| *"And seek help through patience and prayer, and indeed, it is difficult except for the humbly submissive"* | Al-Baqara: 45 |
+| *"Has the time not come for those who have believed that their hearts should become humbly submissive at the remembrance of Allah?"* | Al-Hadid: 16 |
+| *"And stand before Allah, devoutly obedient"* | Al-Baqara: 238 |
 
-#### Proofs from the Sunnah on humility
+#### Proof from the Sunnah
 
-- The Prophet ﷺ said: **"Any Muslim who performs ablution well, then stands to pray two rak'at being fully present in heart and face, Paradise is guaranteed for him"** — Reported by Muslim.
-
-- The Prophet ﷺ said: **"A man finishes his prayer and only a tenth of it is recorded for him, a ninth, an eighth, a seventh, a sixth, a fifth, a quarter, a third, half"** — Abu Dawud (796), graded hasan by Al-Albani.
-
-> 📌 **Benefit:** The reward of prayer depends on humility and presence of heart. One who prays with his body only loses most of the reward.
+- The Prophet ﷺ said: **"No Muslim performs ablution well, then stands and prays two rak'at, turning to them with his heart and his face, without Paradise becoming due to him"** — Muslim (234).
 
 ---
 
-### How to achieve tranquility and humility?
+## 🗺️ Mind map — The place of prayer
 
-| Means | Practical Application |
-|-------|----------------------|
-| **Remember Allah's greatness** | Remember that you are standing before the King of kings |
-| **Reflect on what you recite** | Understand the meanings of Al-Fatiha and the surahs |
-| **Prolong bowing and prostration** | Don't rush, give each pillar its share of remembrance |
-| **Look at the place of prostration** | Prevents wandering of sight and heart |
-| **Repel whispers** | Seek refuge from Satan and focus on meanings |
-| **Pray at the beginning of the time** | Before the mind is occupied with worldly matters |
-
----
-
-## 🌟 Fruits of establishing prayer in this world and the Hereafter
-
-### 1. Purification of heart and soul
-- Presence of heart in prayer anchors fear and tranquility.
-- Ibn al-Qayyim said: *"Prayer has a wonderful effect in repelling the evils of this world, especially prayer whose pillars are fulfilled and in which one is tranquil"*.
-
-### 2. Drawing down blessing in provision and health
-- It is reported: **"Prayer attracts provision, preserves blessings, and repels misfortunes."**
-- One who frequents the mosque for the five prayers, Allah preserves his family and wealth.
-
-### 3. Light for the believer on the Day of Judgment
-- The Prophet ﷺ said: **"Give glad tidings to those who walk in darkness to the mosques: complete light on the Day of Resurrection"** — Reported by Abu Dawud.
-
-### 4. Expiation of sins and elevation of ranks
-- The Prophet ﷺ said: **"The five prayers and Friday to Friday are an expiation for what is between them, as long as major sins are avoided"** — Reported by Muslim.
+| Axis | Main elements | Proof |
+|------|---------------|-------|
+| **Place** | Pillar of Islam | Al-Bukhari 8; Muslim 16 |
+| **Effect on the heart** | Remembrance of Allah, protection from immorality | Ta-Ha 14; Al-'Ankabut 45 |
+| **Expiation** | Of the five prayers and of Friday | Muslim 233 |
+| **Gravity of abandoning it** | Evil end, disbelief | Maryam 59; Muslim 82 |
+| **Tranquility and humility** | Tranquility in every position, heart turned to Allah | Al-Bukhari 757; Muslim 234 |
 
 ---
 
-## 🎯 The path to mastering prayer
+## 🤲 Closing invocation of the lesson
 
-| Stage | What should we learn? | How to apply? |
-|-------|----------------------|---------------|
-| **This lesson** | Place of prayer, its virtues, warning against its abandonment | Renew intention and make prayer the center of the day |
-| **Next** | The pillars, obligations, sunnahs, nullifiers | Verify the validity of your prayer step by step |
-| **End of level** | Practical method for humility and tranquility | Tracking notebook + supplications before/after prayer |
-
----
-
-## 🎓 Spiritual reflections from the lives of the Salaf
-
-- **Umar ibn al-Khattab رضي الله عنه** used to write to his governors: *"The most important matter to me is the prayer; whoever preserves it preserves his religion."*
-- **Abu Hurayra رضي الله عنه** used to say at every call to prayer: *"Come to prayer, come to success" then he would weep and say: "This is a call from heaven, woe to those who do not answer."*
-- **Al-Hasan al-Basri رحمه الله** said: *"O son of Adam, prayer, prayer! It is the easiest thing you ask from your Lord."*
-
----
-
-## 📝 Practical program (for the coming week)
-
-1. **Renew intention daily** before each prayer: *O Allah, this prayer is sincerely for Your noble Face.*
-2. **Attend the mosque for obligatory prayer at least once daily** (for men).
-3. **Read the explanation of one verse about prayer** daily from Surah Al-Mu'minun or Al-Isra.
-4. **Self-evaluation notebook**: record the number of prayers on time, and causes of shortcoming if any.
-5. **Supplication for steadfastness** after each prayer: *O Allah, help me to remember You, thank You, and worship You well.*
-
-> 💡 **Prophetic advice:** The Prophet ﷺ said to Mu'adh: **"Do not fail after every prayer to say: O Allah, help me to remember You, thank You, and worship You well"** — Reported by Abu Dawud.
-
----
-
-## 🗺️ Mind map — Place of prayer and its impact
-
-| Axis | Main Elements | Proof / Impact |
-|------|---------------|----------------|
-| **Place** | Pillar, first judged, connection with Allah | Hadiths of pillars and judgment |
-| **Heart impact** | Humility, tranquility, purity | ﴾ Prayer prohibits immorality ﴿ |
-| **Moral impact** | Abandoning blameworthy acts, guarding the tongue | Hadith of light on Day of Judgment |
-| **Warning to one who abandons** | Practical/creedal disbelief, perdition | Hadith "The covenant between us..." |
-| **Practical program** | Intention, call, mosque, supplication | "O Allah, help me to remember You..." |
-
----
-
-## 🤲 Closing supplication of the lesson
-
-> **O Allah, make us among those who preserve prayers in their times, among those whose eyes find their joy in it, grant us presence of heart, humility, and sincerity in our turning to You.**
-
-All praise is due to Allah, Lord of the worlds. Our Lord has guided us to the path of prayer, and our Prophet has taught us its details. Come, let us begin this path with a humble heart and high determination.
+> **« اللَّهُمَّ أَعِنِّي عَلَى ذِكْرِكَ وَشُكْرِكَ وَحُسْنِ عِبَادَتِكَ »**
+>
+> *"O Allah, help me to remember You, to thank You and to worship You well."*
+> — The Prophet ﷺ advised Mu'adh never to omit saying it after every prayer: Abu Dawud (1522), An-Nasa'i (1303)
 `;

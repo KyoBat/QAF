@@ -1,357 +1,194 @@
 /**
- * Fiqh - Lesson 031: Women's Prayer Rules
- * English Content - Immersive Multi-Madhhab Approach
+ * Fiqh - Lesson 031: أحكام صلاة المرأة (Women's Prayer Rules)
+ * English content - aligned on the verified French version (sources: Qur'an, Bukhari, Muslim, Sunan, Muwatta)
  */
 
-export const content = `# Women's Prayer Rules - Feminine Specificities in Salat
+export const content = `# 📜 أَحْكَامُ صَلَاةِ الْمَرْأَةِ — Women's Prayer Rules
 
-> *"Women are the twin halves of men."* — Hadith, Abu Dawud (236)
-
----
-
-## Introduction: Equality Within Difference
-
-<div class="scene-box">
-
-**The Foundational Principle**
-
-*In Islam, a woman is obligated to perform the same prayers as a man.*
-
-*Five daily prayers. The same pillars. The same conditions.*
-
-*However, due to her physical nature and certain states specific to her, the Fiqh has granted her accommodations and adaptations.*
-
-*These rulings are not restrictions but merciful dispensations from Allah.*
-
-</div>
-
-> **The Principle:** "Women are the twin halves of men" — Women share the same rulings as men unless there is specific evidence indicating otherwise.
+> 'Aisha: "The Messenger of Allah ﷺ prayed Fajr, and believing women attended it with him, wrapped in their cloaks." (Al-Bukhari 372)
 
 ---
 
-## Foundational Texts
+## 📜 Foundational Texts
 
-### From the Quran
+### From the Noble Qur'an
 
-> **"Establish prayer, give zakah, and obey Allah and His Messenger."**
+> **﴿ وَأَقِمْنَ الصَّلَاةَ وَآتِينَ الزَّكَاةَ وَأَطِعْنَ اللَّهَ وَرَسُولَهُ ﴾**
+>
+> *"And establish prayer and give zakah and obey Allah and His Messenger."*
 > — [Al-Ahzab: 33]
 
 ### From the Prophetic Sunnah
 
-> Aisha (may Allah be pleased with her) reported:
-> **"The Messenger of Allah would pray Fajr, and believing women would attend wrapped in their garments."**
-> — Bukhari (372), Muslim (645)
+> عَنْ عَائِشَةَ رَضِيَ اللهُ عَنْهَا قَالَتْ:
+> **« لَقَدْ كَانَ رَسُولُ اللَّهِ ﷺ يُصَلِّي الْفَجْرَ، فَيَشْهَدُ مَعَهُ نِسَاءٌ مِنَ الْمُؤْمِنَاتِ مُتَلَفِّعَاتٍ فِي مُرُوطِهِنَّ، ثُمَّ يَرْجِعْنَ إِلَى بُيُوتِهِنَّ مَا يَعْرِفُهُنَّ أَحَدٌ »**
+> *"The Messenger of Allah ﷺ prayed Fajr, and believing women attended it with him, wrapped in their cloaks; then they returned to their homes without anyone recognizing them."*
+> — Al-Bukhari (372); Muslim (645)
 
 ---
 
-## Chapter 1: Dress and Awrah (What Must Be Covered)
+## 📚 Chapter 1: Clothing for Prayer
 
-### What a Woman Must Cover
+### 🔷 The Head Covering (khimar)
 
-<div class="scene-box">
+> **« لَا يَقْبَلُ اللَّهُ صَلَاةَ حَائِضٍ إِلَّا بِخِمَارٍ »**
+> *"Allah does not accept the prayer of a woman who has reached puberty without a head covering."*
+> — Abu Dawud (641); Ibn Majah (655)
 
-**The Verse of Covering**
+The word **ha'id** here means a woman who has reached the age of menstruation, that is, a woman who has reached puberty.
 
-*Allah says:*
+### 🔷 Tunic and head covering
 
-**"And let them draw their head-coverings over their chests."**
-— [An-Nur: 31]
-
-</div>
-
-#### The Four Schools on Women's Awrah in Prayer
-
-| School | What Must Be Covered | Exception |
-|--------|---------------------|-----------|
-| **Maliki** | Entire body except face and hands | Feet exempt according to some |
-| **Hanafi** | Entire body except face, hands, and feet | |
-| **Shafi'i** | Entire body except face and hands | Even when alone |
-| **Hanbali** | Entire body except face | Hands: two opinions |
-
-> **Note:** The awrah for prayer is not identical to the awrah regarding gaze. Prayer has its own specific rulings.
-
-#### Elements of Dress
-
-| Element | Required? | Evidence |
-|---------|-----------|----------|
-| **Head covering (hair)** | Yes — consensus | Hadith of Umm Salama |
-| **Neck covering** | Yes | Part of awrah |
-| **Arm covering** | Yes | To the wrists |
-| **Leg covering** | Yes | To the ankles |
-| **Top of feet** | School-dependent | Maliki/Hanafi: not required |
-
-#### Hadith of Umm Salama
-
-> Umm Salama asked the Prophet:
-> **"Can a woman pray in a shift and head-cover without a lower garment?"**
-> **He said: "If the shift is ample, covering the tops of her feet."**
-
-**Source:** Abu Dawud (640) — Graded ḍaʿīf by al-Albānī, but accepted by other scholars and used by Malikis and Hanafis
+| Element | Source |
+|---------|--------|
+| **The head covering** | "Allah does not accept the prayer of a woman who has reached puberty without a head covering" (Abu Dawud 641; Ibn Majah 655) |
+| **An ample tunic** | A woman asked 'Urwa ibn az-Zubayr whether she could pray in a tunic and head covering, since a waist-wrapper was hard for her. He said: "Yes, if the tunic is ample." (Al-Muwatta' 8, 39) |
 
 ---
 
-## Chapter 2: Differences in Posture
+## 📚 Chapter 2: The Place of Prayer
 
-### Is There a Difference Between Men and Women?
+### 🔷 The Mosque
 
 <div class="scene-box">
 
-**Two Scholarly Approaches**
+**📜 The Hadith of Ibn 'Umar**
 
-*Scholars have differed:*
+*The Prophet ﷺ said:*
 
-**First View (Hanafis, some Hanbalis):**
-The woman should compress herself in prayer — elbows tucked in, prostration compact.
+**« لَا تَمْنَعُوا إِمَاءَ اللَّهِ مَسَاجِدَ اللَّهِ »**
 
-**Second View (Malikis, Shafi'is, preferred Hanbali view):**
-There is no difference. A woman prays exactly like a man.
-
-*Imam Malik said:*
-**"I do not know any difference between a man and a woman in that regard."**
+*"Do not prevent the female servants of Allah from the mosques of Allah."*
 
 </div>
 
-#### Comparative Table of Postures
+**📍 Source:** Al-Bukhari (900); Muslim (442)
 
-| Posture | Maliki | Hanafi | Shafi'i | Hanbali |
-|---------|--------|--------|---------|---------|
-| **Raising hands** | Like men | To shoulders (not ears) | Like men | Like men |
-| **Position of arms** | Like men | Pressed against sides | Like men | Two views |
-| **Bowing (ruku)** | Like men | Less pronounced | Like men | Like men |
-| **Prostration (sujud)** | Like men | Compact, belly on thighs | Like men | Two views |
-| **Sitting (tashahhud)** | Like men | Legs towards right | Like men | Legs towards right |
-
-> **The Preferred View:** The hadiths mentioning differences in posture for women are weak. The hadith "Pray as you have seen me praying" includes both men and women.
+| Element | Source |
+|---------|--------|
+| **Not preventing them** | "Do not prevent the female servants of Allah from the mosques of Allah" (Al-Bukhari 900; Muslim 442) |
+| **Without perfume** | "When one of you attends the mosque, let her not touch perfume" (Muslim 443) |
+| **In the Prophet's ﷺ time** | Believing women attended Fajr with him (Al-Bukhari 372; Muslim 645) |
 
 ---
 
-## Chapter 3: Place of Prayer
+## 📚 Chapter 3: Menstruation
 
-### At the Mosque or at Home?
+### 🔷 Leaving the Prayer
 
 <div class="scene-box">
 
-**Hadith of the Home**
+**📜 The Clear Rule**
 
-*The Prophet said:*
+*The Prophet ﷺ said:*
 
-**"Do not prevent your women from going to the mosques, but their homes are better for them."**
+**« إِذَا أَقْبَلَتِ الْحَيْضَةُ فَدَعِي الصَّلَاةَ، وَإِذَا أَدْبَرَتْ فَاغْسِلِي عَنْكِ الدَّمَ وَصَلِّي »**
+
+*"When menstruation comes, leave the prayer; and when it goes, wash the blood from yourself and pray."*
 
 </div>
 
-**Source:** Abu Dawud (567), Ahmad
+**📍 Source:** Al-Bukhari (331); Muslim (333)
 
-#### Summary of Rulings
+#### 📌 What the texts say
 
-| Issue | Ruling |
+| Rule | Source |
+|------|--------|
+| **No prayer and no fasting** | "Is it not so that when she menstruates, she neither prays nor fasts?" (Al-Bukhari 304) |
+| **No making up the prayer** | 'Aisha: "That used to happen to us: we were ordered to make up the fast, and we were not ordered to make up the prayer." (Muslim 335) |
+| **Resuming the prayer** | "When it goes, wash the blood from yourself and pray" (Al-Bukhari 331; Muslim 333) |
+
+---
+
+## 📚 Chapter 4: Istihada (Bleeding Outside Menstruation)
+
+<div class="scene-box">
+
+**📜 The Hadith of Fatimah bint Abi Hubaysh**
+
+*She came to the Prophet ﷺ and said:*
+
+**« يَا رَسُولَ اللَّهِ، إِنِّي امْرَأَةٌ أُسْتَحَاضُ فَلَا أَطْهُرُ، أَفَأَدَعُ الصَّلَاةَ؟ »**
+
+*"O Messenger of Allah, I am a woman with continuous bleeding, I am never pure. Should I leave the prayer?"*
+
+**The Prophet ﷺ answered:**
+
+**« لَا، إِنَّمَا ذَلِكِ عِرْقٌ، وَلَيْسَ بِحَيْضٍ، فَإِذَا أَقْبَلَتْ حَيْضَتُكِ فَدَعِي الصَّلَاةَ، وَإِذَا أَدْبَرَتْ فَاغْسِلِي عَنْكِ الدَّمَ ثُمَّ صَلِّي »**
+
+*"No, that is only a vein, it is not menstruation. When your menstruation comes, leave the prayer; and when it goes, wash the blood from yourself, then pray."*
+
+</div>
+
+**📍 Source:** Al-Bukhari (228); Muslim (333)
+
+| Element | Source |
+|---------|--------|
+| **The prayer remains due** | "That is only a vein, it is not menstruation" (Al-Bukhari 228; Muslim 333) |
+| **Distinguishing the days of menstruation** | "When your menstruation comes, leave the prayer; and when it goes, wash the blood from yourself, then pray" (Al-Bukhari 228) |
+
+---
+
+## 📚 Chapter 5: Fatigue, Pregnancy and the Child
+
+### 🔷 Praying according to one's ability
+
+> **« صَلِّ قَائِمًا، فَإِنْ لَمْ تَسْتَطِعْ فَقَاعِدًا، فَإِنْ لَمْ تَسْتَطِعْ فَعَلَى جَنْبٍ »**
+> *"Pray standing; if you cannot, then sitting; and if you cannot, then on your side."*
+> — Al-Bukhari (1117)
+
+### 🔷 The crying child
+
+> **« إِنِّي لَأَقُومُ فِي الصَّلَاةِ أُرِيدُ أَنْ أُطَوِّلَ فِيهَا، فَأَسْمَعُ بُكَاءَ الصَّبِيِّ، فَأَتَجَوَّزُ فِي صَلَاتِي كَرَاهِيَةَ أَنْ أَشُقَّ عَلَى أُمِّهِ »**
+> *"I stand in prayer wanting to prolong it, then I hear a child crying, so I shorten my prayer, disliking to cause hardship to his mother."*
+> — Al-Bukhari (707)
+
+---
+
+## 📚 Chapter 6: The Woman's Row in Congregational Prayer
+
+<div class="scene-box">
+
+**📜 The Hadith of the Rows**
+
+*The Prophet ﷺ said:*
+
+**« خَيْرُ صُفُوفِ الرِّجَالِ أَوَّلُهَا، وَشَرُّهَا آخِرُهَا، وَخَيْرُ صُفُوفِ النِّسَاءِ آخِرُهَا، وَشَرُّهَا أَوَّلُهَا »**
+
+*"The best row of the men is the first, and the worst is the last. The best row of the women is the last, and the worst is the first."*
+
+</div>
+
+**📍 Source:** Muslim (440)
+
+| Element | Source |
+|---------|--------|
+| **The best row of the women** | The last (Muslim 440) |
+| **A woman with men** | Anas: "I stood in a row with the orphan behind him, and the old woman behind us." (Al-Bukhari 380; Muslim 658) |
+
+---
+
+## 📊 Summary Table
+
+| Topic | Source |
 |-------|--------|
-| **Forbidding a woman from the mosque?** | Haram — explicit text |
-| **Her prayer at home is better?** | Yes, according to the majority |
-| **Does she attend Jumu'ah?** | Permissible, but not obligatory for her |
-| **Conditions for going to mosque** | Modest dress, no perfume, husband's permission |
+| **The head covering in prayer** | Abu Dawud 641; Ibn Majah 655 |
+| **The mosque** | Not preventing her (Al-Bukhari 900), without perfume (Muslim 443) |
+| **Menstruation** | No prayer (Al-Bukhari 304), no making up (Muslim 335) |
+| **Istihada** | The prayer remains due (Al-Bukhari 228; Muslim 333) |
+| **Fatigue** | Standing, otherwise sitting, otherwise on the side (Al-Bukhari 1117) |
+| **Row** | Behind the men (Al-Bukhari 380; Muslim 440) |
 
 ---
 
-## Chapter 4: Menstruation (Hayd) and Postpartum Bleeding (Nifas)
-
-### Prayer Is Forbidden
-
-<div class="scene-box">
-
-**The Clear Ruling**
-
-*The Prophet said to Fatima bint Abi Hubaysh:*
-
-**"When menstruation begins, leave the prayer."**
-
-</div>
-
-**Source:** Bukhari (306), Muslim (333)
-
-#### Essential Rulings
-
-| Ruling | Explanation |
-|--------|-------------|
-| **Prayer is forbidden** | Throughout hayd and nifas |
-| **No make-up prayers** | Missed prayers are not made up — consensus |
-| **Fasting is forbidden** | But it must be made up after Ramadan |
-| **Touching the Mushaf** | Forbidden according to majority (Malikis permit for learning) |
-| **Entering the mosque** | Forbidden according to majority (Malikis: if passing through) |
-
-> **The Wisdom:** Not making up prayers is a mercy. Aisha said: "We were commanded to make up the fast but not commanded to make up the prayers." — Muslim (335)
-
-#### Duration of Menstruation by School
-
-| School | Minimum | Maximum | Average |
-|--------|---------|---------|---------|
-| **Maliki** | No limit | 15 days | Variable |
-| **Hanafi** | 3 days | 10 days | 5 days |
-| **Shafi'i** | 1 day | 15 days | 6-7 days |
-| **Hanbali** | 1 day | 15 days | 6-7 days |
-
----
-
-## Chapter 5: Istihadah (Irregular Bleeding)
-
-### Bleeding Outside of Menses
-
-<div class="scene-box">
-
-**Hadith of Fatima bint Abi Hubaysh**
-
-*She came to the Prophet:*
-
-**"O Messenger of Allah, I have continuous bleeding and never become pure. Should I abandon the prayer?"**
-
-**The Prophet:** "No! That is only a vein. Make wudu for each prayer and pray."
-
-</div>
-
-**Source:** Bukhari (228), Muslim (333)
-
-#### Rulings of Istihadah
-
-| Aspect | Ruling |
-|--------|--------|
-| **Prayer is obligatory** | Unlike menstruation |
-| **Wudu for each prayer** | Obligatory after the time enters |
-| **Sanitary protection** | Recommended |
-| **Marital relations** | Permissible according to majority |
-| **Touching the Mushaf** | Permissible with wudu |
-
----
-
-## Chapter 6: Pregnancy and Nursing
-
-### Accommodations Granted
-
-<div class="scene-box">
-
-**The Mercy of Fiqh**
-
-*A pregnant or nursing woman may benefit from accommodations:*
-
-- Pray sitting if standing is difficult
-- Shorten the recitation if exhausted
-- Lean on a support during prayer
-
-*The principle: "No harm and no reciprocal harm."*
-
-</div>
-
-#### Permissible Adaptations
-
-| Situation | Adaptation |
-|-----------|------------|
-| **Severe fatigue** | Pray sitting |
-| **Nausea** | Interrupt if necessary, repeat afterward |
-| **Light incontinence** | Like mustahada: wudu for each prayer |
-| **Baby crying** | Shorten the prayer (for the imam) |
-
-> **Hadith:** The Prophet said: "I enter prayer intending to lengthen it, then I hear a baby crying, so I shorten my prayer knowing how intensely his mother feels about his crying." — Bukhari (707)
-
----
-
-## Chapter 7: Women Leading Prayer
-
-### Can She Be an Imam?
-
-<div class="scene-box">
-
-**Hadith of Umm Waraqah**
-
-*The Prophet permitted her to lead the people of her household in prayer.*
-
-*She had a muezzin (an elderly man) and she would lead the people of her house.*
-
-</div>
-
-**Source:** Abu Dawud (591), Ahmad — Chain contains ʿAbd ar-Raḥmān ibn Khallād, debated but accepted by the majority of scholars
-
-#### Summary of Positions
-
-| Issue | Maliki | Hanafi | Shafi'i | Hanbali |
-|-------|--------|--------|---------|---------|
-| **Leading women** | Permissible | Permissible (light dislike) | Permissible (recommended) | Permissible |
-| **Leading men** | Forbidden | Forbidden | Forbidden | Forbidden |
-| **Position as imam** | Middle of row | Middle of row | Middle of row | Middle of row |
-
-> **Consensus:** A woman cannot lead men in prayer. Umm Waraqah led only the women and young children of her household.
-
----
-
-## Chapter 8: Women's Row in Congregation
-
-### Where Does She Stand?
-
-<div class="scene-box">
-
-**Hadith of the Rows**
-
-*The Prophet said:*
-
-**"The best rows for men are the first, and the worst are the last. The best rows for women are the last, and the worst are the first."**
-
-</div>
-
-**Source:** Muslim (440)
-
-#### Order of Rows
-
-| Group | Position |
-|-------|----------|
-| **Men** | Front |
-| **Children (boys)** | Behind men |
-| **Women** | Behind children |
-| **One woman with one man** | Behind him (not beside) |
-
----
-
-## Summary Table
-
-| Aspect | Ruling for Women |
-|--------|------------------|
-| **Awrah in prayer** | Entire body except face and hands (majority) |
-| **Posture** | Like men (preferred view) |
-| **Best location** | Home (home > mosque) |
-| **Menstruation** | Prayer forbidden, no make-up |
-| **Istihadah** | Prayer obligatory with wudu |
-| **Leading women** | Permissible |
-| **Leading men** | Forbidden (consensus) |
-| **Row in congregation** | Behind men |
-
----
-
-## Frequently Asked Questions
-
-### Can I pray with nail polish?
-
-**Answer:** Regular nail polish prevents water from reaching the nails. Wudu becomes invalid.
-
-**Solutions:**
-- Breathable nail polish — debate over its actual permeability
-- Remove it before making wudu
-
-### Can I pray with makeup?
-
-**Answer:** Permissible if:
-- It does not contain impure substances
-- It does not prevent water from reaching the skin
-- You do not go out adorned before non-mahram men
-
-### What if hair becomes exposed during prayer?
-
-**Answer:** If a strand appears momentarily and is immediately covered, the prayer is valid. If a significant portion shows for an extended time, some scholars say the prayer should be repeated.
-
----
-
-## Closing Supplication
-
-> **"O Allah, make us among those who pray with khushu, and accept our prayers, our fasting, and all our deeds."**
+## 🤲 Closing Du'a
+
+> **﴿ رَبِّ اجْعَلْنِي مُقِيمَ الصَّلَاةِ وَمِنْ ذُرِّيَّتِي ۚ رَبَّنَا وَتَقَبَّلْ دُعَاءِ ﴾**
+>
+> *"My Lord, make me an establisher of prayer, and [many] from my descendants. Our Lord, and accept my supplication."*
+> — [Ibrahim: 40]
 
 ---
 
 **May Allah accept from us and from you**
-
-*The rulings of Fiqh for women are not burdens but facilitations that testify to the mercy of the Wise Legislator.*
 `;

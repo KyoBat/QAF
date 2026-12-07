@@ -1,297 +1,107 @@
 /**
- * Fiqh - Lesson 014: Obligatory Actions of Salah
- * English Content
+ * Fiqh - Lesson 014: The Obligatory Actions of Salah
+ * English content - aligned on the verified French version (sources: Bukhari, Muslim, Sunan, Muwatta)
  */
 
 export const content = `# 📜 The Fiqh of Prayer
 
-## 📖 Obligatory Actions of Prayer and the Prostration of Forgetfulness
+## 📖 The Actions of the Prayer Besides the Pillars
 
-All praise be to Allah who perfected the religion for us. May peace and blessings be upon the one who taught the Ummah the rulings of prayer in detail. After learning the pillars, we now move to the **obligatory actions (wajibat)** which are compensated by the prostration of forgetfulness if left out of negligence, and which invalidate the prayer if deliberately omitted.
-
-> Imam Ahmad said: *"The obligations are below the pillars, but it is not befitting for a Muslim to neglect them."*
+After the pillars, this lesson presents the remembrances and actions that accompany each movement of the prayer: the transition takbirs, the words when rising from bowing, the glorification in bowing and prostration, the supplication between the two prostrations and the first tashahhud. Each one is presented with the text that reports it. How they are classified (obligation or sunnah) differs between the schools and is not covered here.
 
 ---
 
-## 📜 Scene: Forgetting the Tashahhud
+## 📚 The actions and their proofs
+
+| No. | Action | Proof |
+|-----|--------|-------|
+| 1 | **The transition takbirs** | Abu Hurayra: "When the Messenger of Allah ﷺ stood for the prayer, he said the takbir when standing, then the takbir when bowing, then he said: Sami'a Allahu liman hamidah…" — Al-Bukhari (789), Muslim (392) |
+| 2 | **Sami'a Allahu liman hamidah** when rising from bowing | Same hadith — Al-Bukhari (789), Muslim (392) |
+| 3 | **Allahumma rabbana wa laka al-hamd** | "When he said: Sami'a Allahu liman hamidah, he said: Allahumma rabbana wa laka al-hamd" — Al-Bukhari (795) |
+| 4 | **Glorification in bowing** | "As for bowing, magnify the Lord in it" — Muslim (479); Hudhayfa: he said while bowing "Subhana rabbiya al-'azim" — Muslim (772) |
+| 5 | **Glorification in prostration** | "As for prostration, strive in supplication in it" — Muslim (479); Hudhayfa: he said while prostrating "Subhana rabbiya al-a'la" — Muslim (772) |
+| 6 | **Rabbi ghfir li** between the two prostrations | Hudhayfa: "He said between the two prostrations: Rabbi ghfir li, Rabbi ghfir li" — Abu Dawud (874), An-Nasa'i (1145) |
+| 7 | **The first tashahhud and its sitting** | When the Prophet ﷺ stood up without sitting after two rak'at, he prostrated twice before the salam — Al-Bukhari (1224), Muslim (570) |
+
+---
+
+## 🔷 The wordings of the tashahhud
+
+> **« التَّحِيَّاتُ لِلَّهِ، وَالصَّلَوَاتُ وَالطَّيِّبَاتُ، السَّلَامُ عَلَيْكَ أَيُّهَا النَّبِيُّ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ، السَّلَامُ عَلَيْنَا وَعَلَى عِبَادِ اللَّهِ الصَّالِحِينَ، أَشْهَدُ أَنْ لَا إِلَهَ إِلَّا اللَّهُ، وَأَشْهَدُ أَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ »**
+> *"All greetings are for Allah, and the prayers and the good things. Peace be upon you, O Prophet, and the mercy of Allah and His blessings. Peace be upon us and upon the righteous servants of Allah. I bear witness that there is no deity but Allah, and I bear witness that Muhammad is His servant and His messenger."*
+> — Ibn Mas'ud: Al-Bukhari (1202), Muslim (402)
+
+> 🟡 **The tashahhud taught by 'Umar on the minbar:** « التَّحِيَّاتُ لِلَّهِ الزَّاكِيَاتُ لِلَّهِ الطَّيِّبَاتُ الصَّلَوَاتُ لِلَّهِ، السَّلَامُ عَلَيْكَ أَيُّهَا النَّبِيُّ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ، السَّلَامُ عَلَيْنَا وَعَلَى عِبَادِ اللَّهِ الصَّالِحِينَ، أَشْهَدُ أَنْ لَا إِلَهَ إِلَّا اللَّهُ، وَأَشْهَدُ أَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ » — Al-Muwatta' 3, 35
+
+---
+
+## 🔷 If one forgets the first tashahhud
 
 <div class="scene-box">
 
-*At the neighborhood mosque, Ahmed finishes his second rak'a...*
+**📜 The Hadith of Abdullah ibn Buhayna**
 
-*Instead of sitting for the first tashahhud, he stands up directly for the third rak'a.*
+*The Prophet ﷺ led the prayer and, after two rak'at, he stood up without sitting. The people stood up with him.*
 
-**The imam** (next to him): *[clearing his throat slightly]* "Subhan'Allah..."
-
-**Ahmed**: *[realizing his mistake mid-way]* "Oh no, I forgot the tashahhud! Should I go back down?"
-
-*He continues standing since he's closer to the standing position...*
-
-*At the end of the prayer, before the salam...*
-
-**Ahmed**: *[performs two additional prostrations]*
-
-**A brother after the prayer**: "Why did you do those two extra prostrations?"
-
-**Ahmed**: "It's the prostration of forgetfulness. I forgot the first tashahhud, and since I was closer to the standing position when I realized, I continued and compensated with two prostrations before the salam, just as the Prophet ﷺ did."
+*When he had finished his prayer and the people were waiting for his salam, he said the takbir before the salam, prostrated twice while sitting, then made the salam.*
 
 </div>
 
-**📍 Reference:** Hadith of Abdullah ibn Buhayna — Al-Bukhari (829)
+**📍 Reference:** Al-Bukhari (1224), Muslim (570), Al-Muwatta' 3, 49
+
+> 📌 The details of the prostration of forgetfulness are in the next lesson.
 
 ---
 
-## 📜 Scene: The Difference Between Pillar and Obligation
+## 🗺️ Summary mind map
 
-<div class="scene-box">
-
-*A father teaches his son the nuances of fiqh...*
-
-**Yusuf** (12 years old): "Dad, if I forget something in my prayer, is it still valid?"
-
-**Father**: "It depends on what you forget. Imagine the prayer like a house."
-
-**Yusuf**: "A house?"
-
-**Father**: "Yes. The **pillars** are like the walls and roof — without them, the house collapses. You can't compensate for them otherwise."
-
-**Yusuf**: "And the obligations?"
-
-**Father**: "The **obligations** are like the windows and doors. The house stands without them, but it's not complete. If you forget them, you can compensate with the prostration of forgetfulness."
-
-**Yusuf**: "And the sunnas?"
-
-**Father**: "Those are the decorations and furniture. Your house is valid without them, but it's much more beautiful with them!"
-
-</div>
+- **The transitions:** takbirs (Al-Bukhari 789) → Sami'a Allahu liman hamidah and Rabbana wa laka al-hamd (Al-Bukhari 789, 795).
+- **The glorifications:** Subhana rabbiya al-'azim in bowing, Subhana rabbiya al-a'la in prostration (Muslim 772).
+- **Between the two prostrations:** Rabbi ghfir li (Abu Dawud 874).
+- **The first tashahhud:** its wordings (Al-Bukhari 1202; Al-Muwatta' 3, 35) and its omission repaired by two prostrations (Al-Bukhari 1224).
 
 ---
 
-## 🔍 The Difference Between a Pillar and an Obligation
+## 🎯 Practical Case
 
-- **Pillar (Rukn):** An essential part of the prayer; the act is not valid without it, and it cannot be compensated by the prostration of forgetfulness.
-- **Obligation (Wajib):** What is commanded in prayer; its forgetful omission is compensated by the prostration of forgetfulness, but its deliberate omission invalidates the prayer according to the correct opinion.
-- **Sunnah:** What the one who does it is rewarded for and the one who leaves it is not punished, but it increases reward and khushu' (humility).
+### 🕌 The imam forgets the first tashahhud
 
----
+> **Situation**: The imam stands up after two rak'at without sitting.
 
-## 📚 The Eight Obligations in Prayer (According to the Relied-Upon View Among Hanbalis)
-
-| No. | Obligation | Authentic Proof | Practical Notes |
-|-----|------------|-----------------|-----------------|
-| 1 | **All takbirs other than the opening takbir** | Hadith of Abu Hurayra: "When he stood for prayer, he would say the takbir when standing, then when bowing…" — Al-Bukhari (789) | Includes transitions between pillars |
-| 2 | **Saying: Sami'a Allahu liman hamidah** for the imam and one praying alone | Hadith of Abu Hurayra on the description of prayer — Al-Bukhari (789) | The follower says: Rabbana wa laka al-hamd |
-| 3 | **Saying: Rabbana wa laka al-hamd** for everyone | Agreed upon — Al-Bukhari (795) | Additional reported phrases are permissible |
-| 4 | **Tasbih of bowing** (once) | "As for bowing, glorify the Lord in it" — Muslim (479) | Minimum: Subhana rabbi al-'azim |
-| 5 | **Tasbih of prostration** (once) | "As for prostration, strive in supplication" — Muslim (479) and the meaning of tasbih is established in multiple hadiths | Minimum: Subhana rabbi al-a'la |
-| 6 | **Saying: Rabbi ghfir li** between the two prostrations | Hadith of Hudhayfa: "And he would say between the two prostrations: Rabbi ghfir li, Rabbi ghfir li" — Abu Dawud (874) | Additional reported phrases like: warhamni are permissible |
-| 7 | **The first tashahhud** | Hadith of Ibn Mas'ud: "We used to say before the tashahhud was obligated upon us..." — Muslim (402) | Its forgetful omission is compensated by the prostration of forgetfulness |
-| 8 | **Sitting for the first tashahhud** | It follows from the tashahhud itself, so it takes its ruling | Sit with slight tranquility |
-
-> **Note:** Some schools differ in number and details, but this list is chosen for what suits youth while adhering to evidence.
-
----
-
-## 🔷 The Prostration of Forgetfulness in Brief
-
-1. **When is it legislated?** Upon omitting an obligation, adding a pillar out of forgetfulness, or doubting the number of rak'at.
-2. **How to perform it?** Two prostrations, with the usual prostration dhikr.
-3. **Its placement:**
-   - After the salam: when there is an addition in prayer or doubt where addition predominates.
-   - Before the salam: when an obligation is omitted or the doubt is equal.
-4. **The proof:** Hadith of Abdullah ibn Buhayna about the Prophet's ﷺ prostration before salam when omitting the first tashahhud — Al-Bukhari (829), and hadith of Dhu al-Yadayn about prostration after salam — Muslim (573).
-
----
-
-## 🎓 Comparison of Schools on Obligations
-
-### 📌 Schools' Positions on the Number of Obligations
-
-| School | Number of Obligations | Main Obligations According to Them |
-|--------|----------------------|-----------------------------------|
-| 🟡 **Maliki** | Called **emphasized sunan** | Takbirs, tasmi' and tahmid, tasbih, first tashahhud |
-| 🟢 **Hanafi** | 14 obligations | Recitation of Al-Fatiha, specifying the obligatory prayer, moderation, the last sitting for the duration of tashahhud |
-| 🔵 **Shafi'i** | No distinction between pillar and obligation | Everything other than pillars is sunnah for them |
-| 🟣 **Hanbali** | 8 obligations | As mentioned in the table above |
-
-> 📌 **Note:** Malikis use the term **"emphasized sunnah"** instead of **"obligation"**, but the practical application is similar.
-
-### 📌 Placement of Prostration of Forgetfulness According to Schools
-
-| School | Placement of Prostration | Detail |
-|--------|------------------------|--------|
-| 🟡 **Maliki** | Before salam for omission, after for addition | If both combine, before salam takes priority |
-| 🟢 **Hanafi** | After salam in all cases | Make salam then prostrate twice then make salam |
-| 🔵 **Shafi'i** | Before salam in all cases | Preferable to do it before salam in all situations |
-| 🟣 **Hanbali** | Varies according to cause | Before salam for omission, after for addition or doubt |
-
-> 📌 **Preferred view:** The view of Malikis and Hanbalis is most conforming to the hadiths: prostrate before salam for omission, and after for addition.
-
-### 📌 Ruling on Deliberately Omitting an Obligation
-
-| School | Ruling |
-|--------|--------|
-| 🟡 **Maliki** | Prayer is not invalid, but he is sinful and must prostrate for forgetfulness |
-| 🟢 **Hanafi** | Prayer is invalid if obligation is omitted deliberately |
-| 🔵 **Shafi'i** | No obligations for them other than pillars, so no invalidation |
-| 🟣 **Hanbali** | Prayer is invalid if obligation is omitted deliberately according to the recognized view |
-
-### 📌 Prostration of Forgetfulness for the Follower
-
-| School | Ruling |
-|--------|--------|
-| 🟡 **Maliki** | Imam bears the follower's forgetfulness except for omission that imam cannot bear |
-| 🟢 **Hanafi** | No prostration for follower, imam bears his forgetfulness |
-| 🔵 **Shafi'i** | Follower follows his imam, prostrates with him even if he didn't forget |
-| 🟣 **Hanbali** | Imam bears the follower's forgetfulness in most cases |
-
-> 📌 **Consensus:** Scholars agree that the follower follows his imam in the prostration of forgetfulness.
-
----
-
-## 🗺️ Summarized Mind Map
-
-- **Obligations Branch:** Takbirs → Tasmi' and Tahmid → Tasbih of bowing and prostration → Supplication of sitting → First tashahhud and its sitting.
-- **Prostration of Forgetfulness Branch:** Causes → Timing before/after salam → Intention of prostration → Its adhkar.
-
----
-## 🎯 Contemporary Cases
-
-### 📱 Case 1: Distracted by a Notification
-
-> **Situation:** You hear a notification from your phone during prayer and it makes you forget to say "Subhana rabbi al-a'la" in your prostration.
-
-**❓ What should you do?**
+**❓ What do those praying behind him do?**
 
 <details>
-<summary>📜 View the answer</summary>
+<summary>📜 See the answer</summary>
 
-**Case analysis:**
-
-| Element | Ruling |
+| Element | Source |
 |---------|--------|
-| 📊 Tasbih of prostration | Obligation (wajib) |
-| 🔔 You realize before salam | Prostrate for forgetfulness before salam |
-| ⏰ You realize after salam | Prostrate for forgetfulness after salam |
-
-> 💡 **Advice:** Put your phone on silent before prayer to avoid these distractions.
+| 🔔 Reminding him | "Saying tasbih is for men, and clapping is for women" (Al-Bukhari 1203; Muslim 422) |
+| 🔄 Following him | When the Prophet ﷺ stood up without sitting, the people stood up with him (Al-Bukhari 1224); "The imam has been appointed only to be followed" (Al-Bukhari 378) |
+| 🙇 The prostration of forgetfulness | He prostrated twice before the salam (Al-Bukhari 1224) |
 
 </details>
 
 ---
 
-### 🕌 Case 2: The Imam Forgets the Tashahhud
+## 🎯 Practical Workshop
 
-> **Situation:** The imam forgets the first tashahhud. You realize it and say "Subhan'Allah," but he doesn't return.
-
-**❓ What should you do as a follower (ma'mum)?**
-
-<details>
-<summary>📜 View the answer</summary>
-
-**The follower follows his imam:**
-
-| Rule | Application |
-|------|-------------|
-| 🔄 You stand with the imam | You don't stay sitting alone |
-| 🙇 Prostration of forgetfulness | You do it with the imam at the end |
-| ⚠️ If you stay sitting | You contradict the imam and your prayer may be affected |
-
-> 💡 **The Prophet ﷺ said:** *"The imam is appointed to be followed"* — Al-Bukhari
-
-</details>
-
----
-
-### ⏰ Case 3: Forgetting "Sami'a Allahu liman hamidah"
-
-> **Situation:** You are praying alone and you rise from bowing without saying "Sami'a Allahu liman hamidah."
-
-**❓ Is your prayer valid? What should you do?**
-
-<details>
-<summary>📜 View the answer</summary>
-
-**Tasmi' is an obligation:**
-
-| Situation | Solution |
-|-----------|----------|
-| 🔔 You realize immediately | You say it and continue |
-| 📊 You completely forgot it | Prostration of forgetfulness before salam |
-| ❌ You omit it deliberately | Your prayer is invalid according to the preferred view |
-
-> 💡 **Note:** The follower says "Rabbana wa laka al-hamd" but not "Sami'a Allahu liman hamidah."
-
-</details>
-
----
-
-### 🤔 Case 4: Doubt About "Rabbi ghfir li"
-
-> **Situation:** Between the two prostrations, you're not sure if you said "Rabbi ghfir li" or not.
-
-**❓ Should you prostrate for forgetfulness?**
-
-<details>
-<summary>📜 View the answer</summary>
-
-**Doubt does not equal certainty:**
-
-| Rule | Application |
-|------|-------------|
-| 📊 Mere doubt | Does not obligate prostration of forgetfulness |
-| ✅ If you're certain you omitted it | Prostration of forgetfulness before salam |
-| 💡 As a precaution | You may prostrate for forgetfulness |
-
-> 💡 **Advice:** Focus on each position and its adhkar to avoid doubt.
-
-</details>
-
----
-
-### 🕐 Case 5: The Latecomer and the Missed Tashahhud
-
-> **Situation:** You join the congregational prayer at the 3rd rak'a. When you stand to complete your missed rak'at, you forget the first tashahhud.
-
-**❓ Should you prostrate for forgetfulness? When?**
-
-<details>
-<summary>📜 View the answer</summary>
-
-**You complete your prayer then compensate:**
-
-| Step | Action |
-|------|--------|
-| 1️⃣ Complete your rak'at | Normally after the imam's salam |
-| 2️⃣ Prostration of forgetfulness | Before your final salam |
-| 📊 Placement | Before salam because it's an omission |
-
-> 💡 **Rule:** The imam does not bear the latecomer's forgetfulness for what he makes up alone.
-
-</details>
-
----
-
-## 💭 Reflection
-
-> *"The difference between pillar and obligation is a mercy from Allah. He permitted compensating some forgetfulness with the prostration of forgetfulness, so that the servant is not burdened by his unintentional errors in prayer."*
-
-— From the teachings of the scholars
-
----
-## 📌 Practical Workshop
-
-1. **Vocal Exercise:** Repeat the obligations aloud during a practice prayer.
-2. **Worksheet:** Write a real situation (forgetting the first tashahhud) and determine the correct procedure.
-3. **Group Review:** Discuss with your peers the differences between obligation and sunnah at each position.
+1. **Vocal exercise:** Recite the formulas of this lesson (takbir, tasmi', tahmid, tasbih, Rabbi ghfir li, tashahhud), stating at which moment of the prayer each one is said.
+2. **Worksheet:** Find, for each formula, the hadith that reports it.
 
 ---
 
 ## ❓ Review Questions
 
-1. What do you do if you forget to say "Rabbi ghfir li"?
-2. What is the ruling on someone who deliberately omits the tasbih in bowing?
-3. Mention a hadith that proves the legitimacy of the prostration of forgetfulness.
+1. What did the Prophet ﷺ say between the two prostrations?
+2. What did he say in bowing and in prostration, according to the hadith of Hudhayfa?
+3. What did he do when he forgot the first tashahhud?
 
-O Allah, grant us success in establishing prayer as You have commanded, teach us what benefits us, and make us among the humble who perform the obligations and sunan in the best manner.
+---
+
+## 🤲 Closing Invocation
+
+> **« اللَّهُمَّ أَعِنِّي عَلَى ذِكْرِكَ وَشُكْرِكَ وَحُسْنِ عِبَادَتِكَ »**
+>
+> *"O Allah, help me to remember You, to thank You and to worship You well."*
+> — Abu Dawud (1522), An-Nasa'i (1303)
 `;

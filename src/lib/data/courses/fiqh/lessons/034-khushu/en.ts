@@ -1,370 +1,151 @@
 /**
- * Fiqh - Lesson 034: Al-Khushū' - The Soul of Prayer
- * English Content - Immersive Spiritual Approach
+ * Fiqh - Lesson 034: Al-Khushu' - The Soul of the Prayer
+ * English content - aligned on the verified French version (sources: Qur'an, Bukhari, Muslim, Muwatta)
  */
 
-export const content = `# Al-Khushū' — The Soul of Prayer
+export const content = `# الخُشُوعُ — The Soul of the Prayer
 
-> *"Successful indeed are the believers, those who are humble in their prayer."* — [Al-Mu'minūn: 1-2]
+> *"Certainly will the believers have succeeded: they who are during their prayer humbly submissive."* — [Al-Mu'minun: 1-2]
 
 ---
 
-## Introduction: A Prayer Without Soul?
+## Introduction: In Intimate Conversation with One's Lord
 
 <div class="scene-box">
 
-**An Empty Prayer?**
-
-*You can perform all the pillars. All the obligations. All the sunnas.*
-
-*And yet... your prayer may be rejected.*
+**The Dialogue with Allah**
 
 *The Prophet ﷺ said:*
 
-**"Indeed a man finishes his prayer and nothing is recorded for him except a tenth, a ninth, an eighth, a seventh, a sixth, a fifth, a quarter, a third, a half."**
+**« إِنَّ أَحَدَكُمْ إِذَا قَامَ فِي صَلَاتِهِ فَإِنَّمَا يُنَاجِي رَبَّهُ »**
+
+*"When one of you stands in his prayer, he is in intimate conversation with his Lord."*
 
 </div>
 
-**Source:** Abū Dāwūd (796), aṣ-Ṣaḥīḥa (1626)
-
-> **The Reality:** The value of your prayer depends on the presence of your heart. This is **khushū'**.
+**Source:** al-Bukhari (417)
 
 ---
 
-## Chapter 1: What is Khushū'?
+## Chapter 1: What Is Khushu'?
 
 ### Definition
 
 <div class="scene-box">
 
-**Khushū' (الخُشُوع)**
+**Khushu' (الخُشُوع)**
 
-*Linguistically: to bow, submit, humble oneself.*
+*Linguistically: to lower oneself, to submit, to humble oneself.*
 
-*Technically: **The presence of the heart before Allah during prayer.***
-
-*It's when your body prays AND your heart prays together.*
+*In the prayer: the humility of the believer before Allah, which the Qur'an praises in the believers.*
 
 </div>
 
-#### The Components of Khushū'
+### Khushu' in the Qur'an
 
-| Component | Description |
-|-----------|-------------|
-| **Ḥuḍūr al-Qalb** | Presence of heart — being aware you're praying |
-| **Fahm al-Ma'nā** | Understanding what you're saying |
-| **Ta'ẓīm** | Reverence toward Allah |
-| **Hayba** | Respectful awe |
-| **Rajā'** | Hope in mercy |
-| **Ḥayā'** | Modesty before Allah's Gaze |
+> **﴿ قَدْ أَفْلَحَ الْمُؤْمِنُونَ ۝ الَّذِينَ هُمْ فِي صَلَاتِهِمْ خَاشِعُونَ ﴾**
+>
+> *"Certainly will the believers have succeeded: they who are during their prayer humbly submissive."*
+> — [Al-Mu'minun: 1-2]
 
-### Khushū' in the Quran
-
-> **"Successful indeed are the believers, those who are humble (khāshi'ūn) in their prayer."**
-> — [Al-Mu'minūn: 1-2]
-
-> **"Indeed, it (prayer) is difficult except for the humble."**
+> **﴿ وَإِنَّهَا لَكَبِيرَةٌ إِلَّا عَلَى الْخَاشِعِينَ ﴾**
+>
+> *"And indeed, it is difficult except for the humbly submissive [to Allah]."*
 > — [Al-Baqarah: 45]
 
 ---
 
-## Chapter 2: The Legal Status of Khushū'
+## Chapter 2: What Turns One Away from the Prayer
 
-### Scholars Have Differed
-
-| Opinion | Proponents | Argument |
-|---------|------------|----------|
-| **Obligatory (wājib)** | Ibn Taymiyyah, Ibn al-Qayyim | The verse "khāshi'ūn" is obligatory praise |
-| **Strongly recommended** | Majority of scholars | Obligation is hard to prove formally |
-| **The soul of prayer** | Moral consensus | Without khushū', prayer loses its meaning |
-
-> **Ibn al-Qayyim:** "Khushū' is the spirit of prayer. A prayer without khushū' is like a body without a soul."
-
----
-
-## Chapter 3: The Enemies of Khushū'
-
-### Enemy #1: Waswās (Satanic Whispers)
+### 1. Shaytan and his whispers
 
 <div class="scene-box">
 
-**The Thief Named Khinzab**
+*The Prophet ﷺ described Shaytan coming back after the call to prayer and slipping between a man and himself:*
 
-*The Prophet ﷺ said:*
+**« يَقُولُ اذْكُرْ كَذَا، اذْكُرْ كَذَا، لِمَا لَمْ يَكُنْ يَذْكُرُ، حَتَّى يَظَلَّ الرَّجُلُ لَا يَدْرِي كَمْ صَلَّى »**
 
-**"Indeed Shayṭān comes to one of you in his prayer and confuses him until he doesn't know how much he has prayed."**
+*"He says: remember this, remember that, things he did not remember, until the man no longer knows how much he has prayed."*
 
 </div>
 
-**Source:** al-Bukhārī (1231), Muslim (389)
+**Source:** al-Bukhari (608)
 
-#### Remedy for Waswās
+#### The remedy
 
-> **Hadith of the Remedy:**
-> 'Uthmān ibn Abi l-'Āṣ complained to the Prophet ﷺ: "The Shayṭān comes between me and my prayer."
+> 'Uthman ibn Abi al-'As said to the Prophet ﷺ: "Shaytan comes between me, my prayer and my recitation, and confuses it for me."
 >
-> The Prophet ﷺ said: "That is a shayṭān named **Khinzab**. When you sense him, **spit lightly three times to your left** and **seek refuge with Allah**."
+> The Prophet ﷺ answered: "That is a devil called **Khinzab**. When you sense him, **seek refuge with Allah from him** and **spit lightly to your left three times**."
 >
-> 'Uthmān said: "I did that and Allah removed it from me."
+> 'Uthman said: "I did that, and Allah took him away from me."
 
 **Source:** Muslim (2203)
 
-### Enemy #2: Rushing
-
-| Sign | Consequence |
-|------|-------------|
-| **Praying in 2 minutes** | Khushū' impossible |
-| **Swallowing words** | No reflection possible |
-| **No pause between positions** | Heart doesn't have time to "breathe" |
-
-> **Advice:** Imagine it's your last prayer. You wouldn't rush.
-
-### Enemy #3: Environmental Distractions
-
-| Distraction | Solution |
-|-------------|----------|
-| **Phone** | Turn off BEFORE prayer |
-| **Television** | Pray in a quiet room |
-| **Work thoughts** | Mental break before praying |
-| **Attractive decoration** | Pray facing a simple wall |
-
-### Enemy #4: Ignorance of Meaning
+### 2. Haste
 
 <div class="scene-box">
 
-**Praying Without Understanding**
-
-*How can you have khushū' if you don't know what you're saying?*
-
-*When you say "al-ḥamdu lillāhi rabbi l-'ālamīn," your heart should feel gratitude.*
-
-*When you say "iyyāka na'budu," your heart should feel submission.*
-
-*Without understanding, words remain empty sounds.*
+*A man entered the mosque, prayed, then greeted the Prophet ﷺ, who said to him: **"Go back and pray, for you have not prayed."** This happened three times. Then he taught him: "…then bow until you are at rest in your bowing, then rise until you are standing straight, then prostrate until you are at rest in your prostration…"*
 
 </div>
 
+**Source:** al-Bukhari (757)
+
+### 3. What draws the gaze
+
+| Element | Source |
+|---------|--------|
+| **A decorated garment** | The Prophet ﷺ prayed in a patterned garment and said: "Take this garment to Abu Jahm… it distracted me just now from my prayer" (al-Bukhari 373) |
+| **A curtain with images** | "Remove your curtain; its images keep appearing to me in my prayer" (al-Bukhari 374) |
+| **Turning around** | "It is a snatching that Shaytan snatches from the servant's prayer" (al-Bukhari 751) |
+| **Raising the eyes to the sky** | "Let people stop raising their eyes to the sky while supplicating in prayer, or their sight will be snatched away" (Muslim 429) |
+
+### 4. Hunger and need
+
+> "There is no prayer when food is served, nor when one is pressed by the two calls of nature." — Muslim (560)
+
 ---
 
-## Chapter 4: How to Achieve Khushū'
+## Chapter 3: What Helps Khushu'
 
-### Technique #1: Preparation Before Prayer
-
-| Step | Description |
-|------|-------------|
-| **Conscious wuḍū'** | Make wuḍū' slowly, thinking about spiritual purification |
-| **Clean clothes** | Prepare as if for a royal audience |
-| **Clean and quiet place** | Avoid thoroughfares |
-| **Wait for adhān** | Be ready before the time, not late |
-
-### Technique #2: The Opening Takbīr
+### 1. Reciting slowly and reflecting
 
 <div class="scene-box">
 
-**Crossing the Threshold**
-
-*When you raise your hands and say "Allāhu Akbar"...*
-
-*Imagine leaving the world behind you.*
-
-*You enter a sacred space between you and Allah.*
-
-*The Prophet ﷺ said: "The key to prayer is purification, its opening is the takbīr."*
+*Hudhayfa prayed with the Prophet ﷺ one night. He recited slowly: **when he passed a verse of glorification, he glorified; a request, he asked; a seeking of refuge, he sought refuge.***
 
 </div>
 
-**Source:** Abū Dāwūd (61), at-Tirmidhī (3)
+**Source:** Muslim (772)
 
-### Technique #3: Meditating on the Words
+### 2. Knowing that Allah answers in the Fatiha
 
-| What You Say | What You Should Feel |
-|--------------|----------------------|
-| **al-ḥamdu lillāh** | Gratitude for blessings |
-| **rabbi l-'ālamīn** | Awareness of His lordship |
-| **ar-raḥmāni r-raḥīm** | Trust in His mercy |
-| **māliki yawmi d-dīn** | Fear of Judgment Day |
-| **iyyāka na'budu** | Humility and submission |
-| **ihdinā ṣ-ṣirāṭ** | Need for guidance |
-| **subḥāna rabbiya l-'aẓīm** | Awe at His greatness |
-| **sami'a llāhu liman ḥamidah** | Allah hears you! |
-| **rabbanā wa laka l-ḥamd** | Grateful response |
-| **subḥāna rabbiya l-a'lā** | You are at the lowest, He is at the highest |
+> Allah said: "I have divided the prayer between Myself and My servant into two halves, and My servant will have what he asks for." When the servant says "Al-hamdu lillahi rabbi l-'alamin", Allah says: "My servant has praised Me"… — Muslim (395)
 
-### Technique #4: Directed Gaze
+### 3. Abundant supplication in prostration
 
-| Moment | Direction of Gaze |
-|--------|-------------------|
-| **Standing (qiyām)** | Place of prostration |
-| **Rukū'** | Between the feet |
-| **Sujūd** | Nose on ground, eyes half-closed |
-| **Tashahhud** | The pointing index |
-
-> **Hadith:** "When one of you prays, let him not raise his gaze to the sky." — Muslim (429)
-
-### Technique #5: Pray as if It's Your Last
-
-<div class="scene-box">
-
-**The Prophet's ﷺ Advice**
-
-*He said to a man:*
-
-**"Pray the prayer of one bidding farewell."**
-
-*As if it were your last prayer before death.*
-
-</div>
-
-**Source:** Ibn Mājah (4171)
+> "The servant is never closer to his Lord than when he is prostrating, so make abundant supplication." — Muslim (482)
 
 ---
 
-## Chapter 5: Khushū' According to the Great Imams
+## Chapter 4: The Fruit of the Prayer
 
-### Imam al-Ḥasan al-Baṣrī (d. 110 AH)
-
-> *"Every prayer without the heart's presence is closer to punishment than reward."*
-> — *Reported in works of spiritual purification*
-
-### Imam Ibn Taymiyyah
-
-> *"Khushū' is that the heart stands before Allah with humility and submission."*
-
-### Imam Ibn al-Qayyim
-
-> *"Khushū' is composed of: concentration, understanding, veneration, fear, hope, and modesty. When these gather in the heart, the body naturally follows."*
-
-### Imam al-Ghazālī
-
-> *"Know that khushū' is the fruit of faith. One who truly knows Allah's greatness and his own smallness cannot but humble himself before Him."*
+> **﴿ إِنَّ الصَّلَاةَ تَنْهَىٰ عَنِ الْفَحْشَاءِ وَالْمُنكَرِ ۗ وَلَذِكْرُ اللَّهِ أَكْبَرُ ﴾**
+>
+> *"Indeed, prayer prohibits immorality and wrongdoing, and the remembrance of Allah is greater."*
+> — [Al-'Ankabut: 45]
 
 ---
 
-## Chapter 6: Signs of Khushū'
+## Du'a to Obtain Khushu'
 
-### Physical Signs
+> **اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ عِلْمٍ لَا يَنْفَعُ، وَمِنْ قَلْبٍ لَا يَخْشَعُ، وَمِنْ نَفْسٍ لَا تَشْبَعُ، وَمِنْ دَعْوَةٍ لَا يُسْتَجَابُ لَهَا**
+>
+> *"O Allah, I seek refuge with You from knowledge that does not benefit, a heart that is not humble, a soul that is never satisfied, and a supplication that is not answered."*
 
-| Sign | Description |
-|------|-------------|
-| **Stillness** | No unnecessary movements |
-| **Fixed gaze** | No wandering look |
-| **Calm voice** | Measured, unhurried recitation |
-| **Tears** | Sometimes emotion overflows |
-| **Goosebumps** | Heart feels divine presence |
-
-### Signs of the Heart
-
-| Sign | Description |
-|------|-------------|
-| **Time awareness** | Prayer seems short (not boring) |
-| **Reluctance to finish** | You want to prolong |
-| **Post-prayer effect** | You feel calm, purified |
-| **Behavior change** | You avoid sins afterward |
-
----
-
-## Chapter 7: Modern Obstacles to Khushū'
-
-### The Smartphone
-
-| Problem | Solution |
-|---------|----------|
-| **Notifications** | Airplane mode before prayer |
-| **Checking habit** | Put phone far away |
-| **Social media thoughts** | "Mental disconnect" before prayer |
-
-### Pace of Life
-
-| Problem | Solution |
-|---------|----------|
-| **Always rushed** | Block 10 min in schedule to pray |
-| **Fatigue** | Pray seated if truly exhausted, but with presence |
-| **Mental multitasking** | One minute of silence before takbīr |
-
-### Routine
-
-| Problem | Solution |
-|---------|----------|
-| **Mechanical prayer** | Vary the sūras recited |
-| **Always same place** | Change location sometimes |
-| **Always alone** | Pray in congregation at mosque |
-
----
-
-## Chapter 8: The Fruit of Khushū'
-
-### In This World
-
-| Fruit | Description |
-|-------|-------------|
-| **Serenity** | Heart calms after prayer |
-| **Protection** | "Prayer prevents from immorality and wrongdoing" — [Al-'Ankabūt: 45] |
-| **Connection** | You feel close to Allah |
-| **Guidance** | Decisions become clearer |
-
-### In the Hereafter
-
-<div class="scene-box">
-
-**The First Thing Judged**
-
-*The Prophet ﷺ said:*
-
-**"The first thing the servant will be judged for on the Day of Resurrection is prayer. If it is good, the rest of his deeds will be good. If it is corrupt, the rest will be corrupt."**
-
-</div>
-
-**Source:** aṭ-Ṭabarānī, an-Nasā'ī (465), at-Tirmidhī (413) — Authenticated by al-Albānī (Ṣaḥīḥa 1358)
-
----
-
-## Practical Program: 7 Days to Khushū'
-
-| Day | Focus |
-|-----|-------|
-| **Day 1** | Learn the meaning of al-Fātiḥa |
-| **Day 2** | Meditate on "Allāhu Akbar" — Allah is greater than everything |
-| **Day 3** | Pray slowly, double the usual time |
-| **Day 4** | Turn off phone 5 min before prayer |
-| **Day 5** | Sincere du'ā' to attain khushū' |
-| **Day 6** | Learn a new sūra with translation |
-| **Day 7** | Pray as if it were your last prayer |
-
----
-
-## Du'ā' for Attaining Khushū'
-
-> **"O Allah, I seek refuge with You from a heart that does not humble itself, from a supplication that is not heard, from a soul that is never satisfied, and from knowledge that does not benefit."**
-
-**Source:** an-Nasā'ī (5470)
-
----
-
-## Conclusion: The Ultimate Goal
-
-<div class="scene-box">
-
-**The Conversation with Allah**
-
-*The Prophet ﷺ said:*
-
-**"When one of you stands to pray, he is in intimate conversation (munājāt) with his Lord."**
-
-*Prayer is not an obligation to check off.*
-
-*It's an appointment with the Creator of the universe.*
-
-*A moment when the King of kings grants you an audience.*
-
-*Pray accordingly.*
-
-</div>
-
-**Source:** al-Bukhārī (531)
+**Source:** Muslim (2722)
 
 ---
 
 **May Allah grant us a humble heart and an accepted prayer**
-
-*Khushū' is not a gift reserved for saints. It's a daily effort within everyone's reach.*
 `;
