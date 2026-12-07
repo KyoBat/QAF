@@ -1,13 +1,11 @@
 /**
  * Examen Final - Sciences du Hadith (Mustalah al-Hadith)
- * 
- * 32 questions QCM couvrant :
- * - Définitions et terminologie
- * - Classification des hadiths
- * - La chaîne de transmission (Isnad)
- * - Les savants du Hadith
- * - Les recueils majeurs
- * - Critique et authentification
+ *
+ * Banque de 60 questions (40 tirées par examen), réécrite le 7 décembre 2026
+ * sur le cours mustalah-hadith vérifié : chaque explication cite sa preuve
+ * (Coran, hadith numéroté du corpus, ou ouvrage nommé : Muqaddima d'Ibn as-Salah,
+ * Nukhbat al-Fikar et Nuzhat an-Nazar d'Ibn Hajar, Taqrib at-Tahdhib, Siyar,
+ * introduction du Sahih de Muslim, al-Maqasid d'as-Sakhawi).
  */
 
 import { ExamConfig, ExamQuestion } from '../types';
@@ -20,21 +18,21 @@ const definitionsQuestions: ExamQuestion[] = [
   {
     id: 'hadith-def-001',
     question: {
-      fr: 'Qu\'est-ce qu\'un Hadith ?',
+      fr: 'Qu\'est-ce qu\'un hadith ?',
       ar: 'ما هو الحديث؟',
-      en: 'What is a Hadith?',
+      en: 'What is a hadith?',
     },
     options: [
-      { id: 'a', text: { fr: 'Ce qui est attribué au Prophète ﷺ en parole, acte, approbation ou description', ar: 'ما أُضيف إلى النبي ﷺ من قول أو فعل أو تقرير أو صفة', en: 'What is attributed to the Prophet ﷺ in speech, action, approval, or description' } },
-      { id: 'b', text: { fr: 'Un verset du Coran', ar: 'آية من القرآن', en: 'A verse of Quran' } },
-      { id: 'c', text: { fr: 'Les paroles des Compagnons uniquement', ar: 'أقوال الصحابة فقط', en: 'Companions\' sayings only' } },
-      { id: 'd', text: { fr: 'Les commentaires du Coran', ar: 'تفاسير القرآن', en: 'Quran commentaries' } },
+      { id: 'a', text: { fr: 'Ce qui est attribué au Prophète ﷺ : parole, acte ou approbation ; on rapporte aussi sa description', ar: 'ما أُضيف إلى النبي ﷺ من قول أو فعل أو تقرير، وتُروى صفته كذلك', en: 'What is attributed to the Prophet ﷺ: a saying, an action or an approval; his description is also reported' } },
+      { id: 'b', text: { fr: 'Un verset du Coran', ar: 'آية من القرآن', en: 'A verse of the Qur\'an' } },
+      { id: 'c', text: { fr: 'Les paroles des Compagnons uniquement', ar: 'أقوال الصحابة فقط', en: 'The Companions\' sayings only' } },
+      { id: 'd', text: { fr: 'Les commentaires du Coran', ar: 'تفاسير القرآن', en: 'Commentaries on the Qur\'an' } },
     ],
     correctAnswer: 0,
     explanation: {
-      fr: 'Le Hadith englobe les paroles, actes, approbations tacites (Taqrir) et descriptions physiques/morales du Prophète ﷺ.',
-      ar: 'الحديث يشمل أقوال النبي ﷺ وأفعاله وتقريراته وصفاته الخَلقية والخُلقية.',
-      en: 'Hadith encompasses the Prophet\'s ﷺ sayings, actions, tacit approvals (Taqrir), and physical/moral descriptions.',
+      fr: 'Ibn Hajar (Nukhbat al-Fikar) : l\'isnad aboutit au Prophète ﷺ, « à sa parole, son acte ou son approbation ». Exemples : la parole « Les actes ne valent que par les intentions » (al-Bukhari 1), un acte (al-Bukhari 168), l\'approbation de Khalid mangeant du lézard devant lui (al-Bukhari 5391), la description (al-Bukhari 3549).',
+      ar: 'قال ابن حجر في نخبة الفكر: ثم الإسناد إما أن ينتهي إلى النبي ﷺ تصريحًا أو حكمًا: من قوله أو فعله أو تقريره. أمثلة: القول « إِنَّمَا الْأَعْمَالُ بِالنِّيَّاتِ » [البخاري 1]، والفعل [البخاري 168]، والتقرير في أكل خالد الضب أمامه [البخاري 5391]، والصفة [البخاري 3549].',
+      en: 'Ibn Hajar (Nukhbat al-Fikar): the isnad ends at the Prophet ﷺ, "at his saying, his action or his approval". Examples: the saying "Actions are only by intentions" (al-Bukhari 1), an action (al-Bukhari 168), the approval of Khalid eating a lizard in front of him (al-Bukhari 5391), the description (al-Bukhari 3549).',
     },
     points: 2,
     difficulty: 'easy',
@@ -43,21 +41,21 @@ const definitionsQuestions: ExamQuestion[] = [
   {
     id: 'hadith-def-002',
     question: {
-      fr: 'Quelle est la différence entre Hadith et Sunna ?',
+      fr: 'Quelle est la différence entre hadith et Sunna ?',
       ar: 'ما الفرق بين الحديث والسنة؟',
-      en: 'What is the difference between Hadith and Sunnah?',
+      en: 'What is the difference between hadith and Sunnah?',
     },
     options: [
       { id: 'a', text: { fr: 'Aucune différence', ar: 'لا فرق', en: 'No difference' } },
-      { id: 'b', text: { fr: 'La Sunna est plus importante', ar: 'السنة أهم', en: 'Sunnah is more important' } },
-      { id: 'c', text: { fr: 'Le Hadith est la narration ; la Sunna est la pratique/méthode du Prophète ﷺ', ar: 'الحديث هو الرواية؛ السنة هي الطريقة والمنهج', en: 'Hadith is the narration; Sunnah is the practice/method of the Prophet ﷺ' } },
-      { id: 'd', text: { fr: 'Le Hadith est pour les savants uniquement', ar: 'الحديث للعلماء فقط', en: 'Hadith is for scholars only' } },
+      { id: 'b', text: { fr: 'La Sunna est plus importante', ar: 'السنة أهم', en: 'The Sunnah is more important' } },
+      { id: 'c', text: { fr: 'Le hadith est ce qui est rapporté ; la Sunna est la voie (la pratique) du Prophète ﷺ', ar: 'الحديث ما يُروى، والسنة طريقة النبي ﷺ وهديه', en: 'The hadith is what is reported; the Sunnah is the way (the practice) of the Prophet ﷺ' } },
+      { id: 'd', text: { fr: 'Le hadith est réservé aux savants', ar: 'الحديث للعلماء فقط', en: 'The hadith is for scholars only' } },
     ],
     correctAnswer: 2,
     explanation: {
-      fr: 'Le Hadith est le texte rapporté. La Sunna est la voie/méthode du Prophète ﷺ dans la pratique. Les deux termes sont souvent utilisés de manière interchangeable.',
-      ar: 'الحديث هو النص المروي. والسنة هي طريقة النبي ﷺ في العمل. وكثيرًا ما يُستخدم المصطلحان بالتبادل.',
-      en: 'Hadith is the reported text. Sunnah is the Prophet\'s ﷺ way/method in practice. Both terms are often used interchangeably.',
+      fr: 'Le hadith est ce qui est attribué au Prophète ﷺ ; la Sunna est sa voie, comme dans « Celui qui se détourne de ma Sunna n\'est pas des miens » (al-Bukhari 5063). Dans l\'usage, les mots se recouvrent : Ibn Hajar note que le khabar est synonyme de hadith (Nuzhat an-Nazar), et Muslim appelle un hadith du Prophète « l\'athar connu ».',
+      ar: 'الحديث: ما أُضيف إلى النبي ﷺ، والسنة: طريقته وهديه، كما في « فَمَنْ رَغِبَ عَنْ سُنَّتِي فَلَيْسَ مِنِّي » [البخاري 5063]. وتتداخل الألفاظ في الاستعمال: قال ابن حجر في نزهة النظر إن الخبر عند علماء هذا الفن مرادف للحديث، وسمَّى مسلم حديثًا نبويًّا الأثر المشهور.',
+      en: 'The hadith is what is attributed to the Prophet ﷺ; the Sunnah is his way, as in "Whoever turns away from my Sunnah is not of me" (al-Bukhari 5063). In usage the words overlap: Ibn Hajar notes that khabar is a synonym of hadith (Nuzhat an-Nazar), and Muslim calls a hadith of the Prophet "the well-known athar".',
     },
     points: 2,
     difficulty: 'medium',
@@ -66,21 +64,21 @@ const definitionsQuestions: ExamQuestion[] = [
   {
     id: 'hadith-def-003',
     question: {
-      fr: 'Qu\'est-ce qu\'un Hadith Qudsi ?',
+      fr: 'Qu\'est-ce qu\'un hadith qudsi ?',
       ar: 'ما هو الحديث القدسي؟',
-      en: 'What is a Hadith Qudsi?',
+      en: 'What is a hadith qudsi?',
     },
     options: [
-      { id: 'a', text: { fr: 'Un verset du Coran', ar: 'آية من القرآن', en: 'A verse of Quran' } },
-      { id: 'b', text: { fr: 'Un hadith inventé', ar: 'حديث موضوع', en: 'A fabricated hadith' } },
-      { id: 'c', text: { fr: 'Un hadith faible', ar: 'حديث ضعيف', en: 'A weak hadith' } },
-      { id: 'd', text: { fr: 'Un hadith où le Prophète ﷺ rapporte les paroles d\'Allah avec ses propres mots', ar: 'حديث يروي فيه النبي ﷺ كلام الله بألفاظه', en: 'A hadith where the Prophet ﷺ reports Allah\'s words in his own words' } },
+      { id: 'a', text: { fr: 'Un verset du Coran', ar: 'آية من القرآن', en: 'A verse of the Qur\'an' } },
+      { id: 'b', text: { fr: 'Un hadith inventé', ar: 'حديث مكذوب', en: 'An invented hadith' } },
+      { id: 'c', text: { fr: 'Un hadith forcément faible', ar: 'حديث ضعيف دائمًا', en: 'A hadith that is always weak' } },
+      { id: 'd', text: { fr: 'Ce que le Prophète ﷺ rapporte de son Seigneur', ar: 'ما يرويه النبي ﷺ عن ربه عز وجل', en: 'What the Prophet ﷺ narrates from his Lord' } },
     ],
     correctAnswer: 3,
     explanation: {
-      fr: 'Le Hadith Qudsi (Divin) : le sens vient d\'Allah, mais les mots sont ceux du Prophète ﷺ. Il diffère du Coran qui est miraculeux dans sa formulation.',
-      ar: 'الحديث القدسي: المعنى من الله، لكن اللفظ من النبي ﷺ. ويختلف عن القرآن الذي هو معجز بلفظه.',
-      en: 'Hadith Qudsi (Divine): meaning is from Allah, but words are from the Prophet ﷺ. It differs from Quran which is miraculous in its wording.',
+      fr: 'Exemple : « D\'après le Prophète ﷺ, dans ce qu\'il rapporte d\'Allah, béni et exalté soit-Il : Ô Mes serviteurs, Je Me suis interdit l\'injustice » (Muslim 2577). Chaque hadith qudsi se juge par son isnad, comme tous les hadiths : il y en a d\'authentiques et de faibles.',
+      ar: 'مثاله: عن النبي ﷺ فيما روى عن الله تبارك وتعالى أنه قال: « يَا عِبَادِي إِنِّي حَرَّمْتُ الظُّلْمَ عَلَى نَفْسِي » [مسلم 2577]. ويُحكم على كل حديث قدسي بإسناده كسائر الأحاديث: فمنه الصحيح ومنه الضعيف.',
+      en: 'Example: "From the Prophet ﷺ, in what he narrated from Allah, Blessed and Exalted: O My servants, I have forbidden injustice for Myself" (Muslim 2577). Each hadith qudsi is judged by its isnad, like all hadiths: some are authentic and some are weak.',
     },
     points: 2,
     difficulty: 'medium',
@@ -90,20 +88,20 @@ const definitionsQuestions: ExamQuestion[] = [
     id: 'hadith-def-004',
     question: {
       fr: 'Quelles sont les deux parties d\'un hadith ?',
-      ar: 'ما هما جزءا الحديث؟',
+      ar: 'ما جزءا الحديث؟',
       en: 'What are the two parts of a hadith?',
     },
     options: [
-      { id: 'a', text: { fr: 'Isnad (chaîne) et Matn (texte)', ar: 'الإسناد والمتن', en: 'Isnad (chain) and Matn (text)' } },
-      { id: 'b', text: { fr: 'Début et fin', ar: 'البداية والنهاية', en: 'Beginning and end' } },
-      { id: 'c', text: { fr: 'Question et réponse', ar: 'السؤال والجواب', en: 'Question and answer' } },
-      { id: 'd', text: { fr: 'Arabe et traduction', ar: 'العربي والترجمة', en: 'Arabic and translation' } },
+      { id: 'a', text: { fr: 'L\'isnad (la chaîne) et le matn (le texte)', ar: 'الإسناد (السلسلة) والمتن (النص)', en: 'The isnad (the chain) and the matn (the text)' } },
+      { id: 'b', text: { fr: 'Le début et la fin', ar: 'البداية والنهاية', en: 'The beginning and the end' } },
+      { id: 'c', text: { fr: 'La question et la réponse', ar: 'السؤال والجواب', en: 'The question and the answer' } },
+      { id: 'd', text: { fr: 'L\'arabe et la traduction', ar: 'العربية والترجمة', en: 'The Arabic and the translation' } },
     ],
     correctAnswer: 0,
     explanation: {
-      fr: 'L\'Isnad (ou Sanad) est la chaîne de transmetteurs. Le Matn est le contenu/texte du hadith. Les deux sont examinés pour l\'authentification.',
-      ar: 'الإسناد (أو السند) هو سلسلة الرواة. والمتن هو نص الحديث. وكلاهما يُدرس للتصحيح.',
-      en: 'Isnad (or Sanad) is the chain of narrators. Matn is the content/text of the hadith. Both are examined for authentication.',
+      fr: 'Ibn Hajar (Nuzhat an-Nazar) : « L\'isnad, c\'est le chemin qui mène au texte » ; « le matn, ce sont les paroles auxquelles aboutit l\'isnad ».',
+      ar: 'قال ابن حجر في نزهة النظر: الإسناد: وهو الطريق الموصلة إلى المتن. والمتن: هو غاية ما ينتهي إليه الإسناد من الكلام.',
+      en: 'Ibn Hajar (Nuzhat an-Nazar): "The isnad is the path that leads to the text"; "the matn is the words at which the isnad ends".',
     },
     points: 2,
     difficulty: 'easy',
@@ -112,28 +110,28 @@ const definitionsQuestions: ExamQuestion[] = [
 ];
 
 // ============================================
-// Questions - Classification des Hadiths
+// Questions - Classement des hadiths
 // ============================================
 
 const classificationQuestions: ExamQuestion[] = [
   {
     id: 'hadith-class-001',
     question: {
-      fr: 'Quels sont les 3 principaux niveaux d\'authenticité d\'un hadith ?',
-      ar: 'ما المراتب الثلاث الرئيسية لصحة الحديث؟',
-      en: 'What are the 3 main levels of hadith authenticity?',
+      fr: 'Quelles sont les trois classes du hadith selon Ibn as-Salah ?',
+      ar: 'ما أقسام الحديث الثلاثة عند ابن الصلاح؟',
+      en: 'What are the three classes of hadith according to Ibn as-Salah?',
     },
     options: [
-      { id: 'a', text: { fr: 'Bon, moyen, mauvais', ar: 'جيد، متوسط، سيء', en: 'Good, medium, bad' } },
+      { id: 'a', text: { fr: 'Bon, moyen, mauvais', ar: 'جيد، متوسط، سيئ', en: 'Good, average, bad' } },
       { id: 'b', text: { fr: 'Ancien, nouveau, récent', ar: 'قديم، جديد، حديث', en: 'Old, new, recent' } },
-      { id: 'c', text: { fr: 'Sahih (authentique), Hasan (bon), Da\'if (faible)', ar: 'صحيح، حسن، ضعيف', en: 'Sahih (authentic), Hasan (good), Da\'if (weak)' } },
+      { id: 'c', text: { fr: 'Sahih (authentique), hasan (bon), da\'if (faible)', ar: 'صحيح، حسن، ضعيف', en: 'Sahih (authentic), hasan (good), da\'if (weak)' } },
       { id: 'd', text: { fr: 'Court, moyen, long', ar: 'قصير، متوسط، طويل', en: 'Short, medium, long' } },
     ],
     correctAnswer: 2,
     explanation: {
-      fr: 'Sahih : authentique (conditions remplies). Hasan : bon (narrateur à mémoire légèrement faible). Da\'if : faible (condition(s) manquante(s)). Il y a aussi Mawdu\' (forgé).',
-      ar: 'صحيح: تتوفر فيه الشروط. حسن: راويه خف ضبطه قليلاً. ضعيف: اختل فيه شرط. وهناك الموضوع (المكذوب).',
-      en: 'Sahih: authentic (conditions met). Hasan: good (narrator with slightly weak memory). Da\'if: weak (condition(s) missing). There is also Mawdu\' (fabricated).',
+      fr: 'Ibn as-Salah ouvre son livre ainsi : « Le hadith, chez ses spécialistes, se divise en sahih, hasan et da\'if. » Le fabriqué (mawdu\') est, dit-il, « le pire des hadiths faibles ».',
+      ar: 'قال ابن الصلاح: اعلم أن الحديث عند أهله ينقسم إلى: صحيح، وحسن، وضعيف. وقال: الحديث الموضوع شر الأحاديث الضعيفة.',
+      en: 'Ibn as-Salah opens his book: "The hadith, according to its specialists, is divided into sahih, hasan and da\'if." The fabricated (mawdu\'), he says, is "the worst of the weak hadiths".',
     },
     points: 2,
     difficulty: 'easy',
@@ -142,21 +140,21 @@ const classificationQuestions: ExamQuestion[] = [
   {
     id: 'hadith-class-002',
     question: {
-      fr: 'Quelles sont les 5 conditions d\'un hadith Sahih ?',
+      fr: 'Quelles sont les cinq conditions du hadith sahih ?',
       ar: 'ما شروط الحديث الصحيح الخمسة؟',
-      en: 'What are the 5 conditions of a Sahih hadith?',
+      en: 'What are the five conditions of a sahih hadith?',
     },
     options: [
-      { id: 'a', text: { fr: 'Chaîne connectée, narrateurs justes, précis, sans anomalie (Shudhudh), sans défaut caché (\'Illa)', ar: 'اتصال السند، عدالة الرواة، ضبطهم، عدم الشذوذ، عدم العلة', en: 'Connected chain, just narrators, precise, no anomaly, no hidden defect' } },
-      { id: 'b', text: { fr: 'Long, arabe, ancien, connu, répété', ar: 'طويل، عربي، قديم، معروف، مكرر', en: 'Long, Arabic, old, known, repeated' } },
-      { id: 'c', text: { fr: 'Rapporté par 5 personnes', ar: 'رواه 5 أشخاص', en: 'Reported by 5 people' } },
-      { id: 'd', text: { fr: 'Dans Bukhari uniquement', ar: 'في البخاري فقط', en: 'In Bukhari only' } },
+      { id: 'a', text: { fr: 'Chaîne continue, transmetteurs probes, précis, sans anomalie (shudhudh), sans défaut caché (\'illa)', ar: 'اتصال السند، وعدالة الرواة، وضبطهم، وعدم الشذوذ، وعدم العلة', en: 'A connected chain, upright and precise transmitters, no anomaly (shudhudh), no hidden defect (\'illa)' } },
+      { id: 'b', text: { fr: 'Long, en arabe, ancien, connu, répété', ar: 'طويل، عربي، قديم، مشهور، مكرر', en: 'Long, in Arabic, old, well known, repeated' } },
+      { id: 'c', text: { fr: 'Rapporté par cinq personnes', ar: 'رواه خمسة أشخاص', en: 'Reported by five people' } },
+      { id: 'd', text: { fr: 'Présent dans al-Bukhari uniquement', ar: 'في البخاري فقط', en: 'Found in al-Bukhari only' } },
     ],
     correctAnswer: 0,
     explanation: {
-      fr: '1) Ittisal as-Sanad (chaîne connectée), 2) \'Adalah (justice des narrateurs), 3) Dabt (précision), 4) \'Adam ash-Shudhudh (pas d\'anomalie), 5) \'Adam al-\'Illa (pas de défaut caché).',
-      ar: '1) اتصال السند، 2) عدالة الرواة، 3) الضبط، 4) عدم الشذوذ، 5) عدم العلة.',
-      en: '1) Connected chain, 2) Justice of narrators, 3) Precision, 4) No anomaly, 5) No hidden defect.',
+      fr: 'Définition d\'Ibn as-Salah : « le hadith musnad dont l\'isnad est continu, par la transmission d\'un homme probe et précis, d\'après un homme probe et précis, jusqu\'à son terme, et qui n\'est ni anormal (shadhdh) ni défectueux (mu\'allal) ».',
+      ar: 'قال ابن الصلاح: أما الحديث الصحيح: فهو الحديث المسند الذي يتصل إسناده بنقل العدل الضابط عن العدل الضابط إلى منتهاه، ولا يكون شاذًّا، ولا معلَّلًا.',
+      en: 'Ibn as-Salah\'s definition: "the musnad hadith whose isnad is connected, through the transmission of an upright and precise person from an upright and precise person, up to its end, and which is neither anomalous (shadhdh) nor defective (mu\'allal)".',
     },
     points: 3,
     difficulty: 'hard',
@@ -165,21 +163,21 @@ const classificationQuestions: ExamQuestion[] = [
   {
     id: 'hadith-class-003',
     question: {
-      fr: 'Qu\'est-ce qu\'un hadith Mutawatir ?',
-      ar: 'ما هو الحديث المتواتر؟',
-      en: 'What is a Mutawatir hadith?',
+      fr: 'Qu\'est-ce qu\'un hadith mutawatir ?',
+      ar: 'ما الحديث المتواتر؟',
+      en: 'What is a mutawatir hadith?',
     },
     options: [
       { id: 'a', text: { fr: 'Un hadith rapporté par une seule personne', ar: 'حديث رواه شخص واحد', en: 'A hadith reported by one person' } },
       { id: 'b', text: { fr: 'Un hadith faible', ar: 'حديث ضعيف', en: 'A weak hadith' } },
-      { id: 'c', text: { fr: 'Un hadith de Médine uniquement', ar: 'حديث من المدينة فقط', en: 'A hadith from Medina only' } },
-      { id: 'd', text: { fr: 'Un hadith transmis par tant de narrateurs à chaque niveau que le mensonge est impossible', ar: 'حديث رواه عدد كبير في كل طبقة يستحيل تواطؤهم على الكذب', en: 'A hadith transmitted by so many narrators at each level that lying is impossible' } },
+      { id: 'c', text: { fr: 'Un hadith de Médine uniquement', ar: 'حديث أهل المدينة فقط', en: 'A hadith of Madinah only' } },
+      { id: 'd', text: { fr: 'Un hadith rapporté par des voies sans nombre déterminé, qui donne une connaissance certaine', ar: 'حديث له طرق بلا عدد معين، يفيد العلم اليقيني', en: 'A hadith reported through routes without a fixed number, which gives certain knowledge' } },
     ],
     correctAnswer: 3,
     explanation: {
-      fr: 'Le Mutawatir offre une certitude absolue (\'Ilm Yaqini) car transmis par un si grand nombre de personnes qu\'un complot de mensonge est inconcevable. Ex: "Celui qui ment sur moi..."',
-      ar: 'المتواتر يفيد العلم اليقيني لأنه رواه جمع كبير يستحيل تواطؤهم على الكذب. مثل: "من كذب عليّ..."',
-      en: 'Mutawatir provides absolute certainty because transmitted by so many people that a conspiracy to lie is inconceivable. Ex: "Whoever lies about me..."',
+      fr: 'Ibn Hajar (Nukhba) : le récit qui a « des voies sans nombre déterminé » est « le mutawatir, qui donne une connaissance certaine à ses conditions ». Ibn as-Salah en donne pour exemple « Celui qui ment sur moi délibérément, qu\'il prenne place en Enfer » (al-Bukhari 110), transmis par un très grand nombre de Compagnons.',
+      ar: 'قال ابن حجر في النخبة: الخبر إما أن يكون له طرق بلا عدد معين… فالأول: المتواتر المفيد للعلم اليقيني بشروطه. ومثَّل له ابن الصلاح بحديث « مَنْ كَذَبَ عَلَيَّ مُتَعَمِّدًا فَلْيَتَبَوَّأْ مَقْعَدَهُ مِنَ النَّارِ » [البخاري 110]، فإنه نقله من الصحابة العدد الجم.',
+      en: 'Ibn Hajar (Nukhba): the report with "routes without a fixed number" is "the mutawatir, which gives certain knowledge under its conditions". Ibn as-Salah gives as an example "Whoever lies about me deliberately, let him take his seat in the Fire" (al-Bukhari 110), transmitted by a great number of Companions.',
     },
     points: 2,
     difficulty: 'medium',
@@ -188,21 +186,21 @@ const classificationQuestions: ExamQuestion[] = [
   {
     id: 'hadith-class-004',
     question: {
-      fr: 'Qu\'est-ce qu\'un hadith Ahad ?',
-      ar: 'ما هو حديث الآحاد؟',
-      en: 'What is an Ahad hadith?',
+      fr: 'Qu\'est-ce qu\'un hadith ahad ?',
+      ar: 'ما حديث الآحاد؟',
+      en: 'What is an ahad hadith?',
     },
     options: [
-      { id: 'a', text: { fr: 'Un hadith qui n\'atteint pas le niveau du Mutawatir', ar: 'حديث لم يبلغ درجة المتواتر', en: 'A hadith that does not reach the level of Mutawatir' } },
-      { id: 'b', text: { fr: 'Un hadith sur le Tawhid', ar: 'حديث عن التوحيد', en: 'A hadith about Tawhid' } },
-      { id: 'c', text: { fr: 'Un hadith inventé', ar: 'حديث مختلق', en: 'An invented hadith' } },
-      { id: 'd', text: { fr: 'Un hadith du Coran', ar: 'حديث من القرآن', en: 'A hadith from Quran' } },
+      { id: 'a', text: { fr: 'Un hadith qui n\'atteint pas le rang du mutawatir', ar: 'ما لم يبلغ حد التواتر', en: 'A hadith that does not reach the level of the mutawatir' } },
+      { id: 'b', text: { fr: 'Un hadith sur le tawhid', ar: 'حديث في التوحيد', en: 'A hadith about tawhid' } },
+      { id: 'c', text: { fr: 'Un hadith inventé', ar: 'حديث مكذوب', en: 'An invented hadith' } },
+      { id: 'd', text: { fr: 'Un verset du Coran', ar: 'آية من القرآن', en: 'A verse of the Qur\'an' } },
     ],
     correctAnswer: 0,
     explanation: {
-      fr: 'Les hadiths Ahad (individuels) n\'ont pas le nombre de transmetteurs du Mutawatir. Ils se divisent en Mashhur (célèbre), \'Aziz (rare), Gharib (étrange).',
-      ar: 'أحاديث الآحاد لا تبلغ عدد رواة المتواتر. وتنقسم إلى: مشهور، عزيز، غريب.',
-      en: 'Ahad (individual) hadiths don\'t have Mutawatir\'s number of transmitters. They divide into Mashhur (famous), \'Aziz (rare), Gharib (strange).',
+      fr: 'Ibn Hajar (Nukhba) classe les récits par le nombre de leurs voies : mashhur (plus de deux), \'aziz (deux), gharib (une), puis : « Tous, sauf le premier (le mutawatir), sont des ahad. » On y trouve l\'accepté et le rejeté.',
+      ar: 'قال ابن حجر في النخبة: والثاني: المشهور، والثالث: العزيز، والرابع: الغريب، وكلها سوى الأول آحاد. وفيها المقبول والمردود.',
+      en: 'Ibn Hajar (Nukhba) classifies reports by the number of their routes: mashhur (more than two), \'aziz (two), gharib (one), then: "All of them, except the first (the mutawatir), are ahad." Among them are the accepted and the rejected.',
     },
     points: 2,
     difficulty: 'medium',
@@ -211,21 +209,21 @@ const classificationQuestions: ExamQuestion[] = [
   {
     id: 'hadith-class-005',
     question: {
-      fr: 'Qu\'est-ce qu\'un hadith Mawdu\' (forgé) ?',
-      ar: 'ما هو الحديث الموضوع؟',
-      en: 'What is a Mawdu\' (fabricated) hadith?',
+      fr: 'Qu\'est-ce qu\'un hadith mawdu\' (fabriqué) ?',
+      ar: 'ما الحديث الموضوع؟',
+      en: 'What is a mawdu\' (fabricated) hadith?',
     },
     options: [
-      { id: 'a', text: { fr: 'Un hadith très authentique', ar: 'حديث صحيح جدًا', en: 'A very authentic hadith' } },
+      { id: 'a', text: { fr: 'Un hadith très authentique', ar: 'حديث صحيح جدًّا', en: 'A very authentic hadith' } },
       { id: 'b', text: { fr: 'Un hadith court', ar: 'حديث قصير', en: 'A short hadith' } },
-      { id: 'c', text: { fr: 'Un hadith inventé et faussement attribué au Prophète ﷺ', ar: 'حديث مكذوب مُختلق على النبي ﷺ', en: 'A hadith invented and falsely attributed to the Prophet ﷺ' } },
+      { id: 'c', text: { fr: 'Un mensonge attribué au Prophète ﷺ', ar: 'كذب منسوب إلى النبي ﷺ', en: 'A lie attributed to the Prophet ﷺ' } },
       { id: 'd', text: { fr: 'Un hadith répété', ar: 'حديث مكرر', en: 'A repeated hadith' } },
     ],
     correctAnswer: 2,
     explanation: {
-      fr: 'Le Mawdu\' est un mensonge sur le Prophète ﷺ. Il est strictement interdit de le rapporter sauf pour le dénoncer. "Celui qui ment sur moi..."',
-      ar: 'الموضوع كذب على النبي ﷺ. ويحرم روايته إلا للتحذير منه. "من كذب عليّ متعمدًا..."',
-      en: 'Mawdu\' is a lie about the Prophet ﷺ. It\'s strictly forbidden to report it except to denounce it. "Whoever lies about me..."',
+      fr: 'Ibn as-Salah : « Le hadith fabriqué est le pire des hadiths faibles ; il n\'est permis à personne qui connaît son état de le rapporter, dans quelque sens que ce soit, sans dire en même temps qu\'il est fabriqué. » Le Prophète ﷺ a dit : « Celui qui ment sur moi délibérément, qu\'il prenne place en Enfer » (al-Bukhari 110).',
+      ar: 'قال ابن الصلاح: اعلم أن الحديث الموضوع شر الأحاديث الضعيفة، ولا تحل روايته لأحد علم حاله في أي معنى كان إلا مقرونًا ببيان وضعه. وقال النبي ﷺ: « مَنْ كَذَبَ عَلَيَّ مُتَعَمِّدًا فَلْيَتَبَوَّأْ مَقْعَدَهُ مِنَ النَّارِ » [البخاري 110].',
+      en: 'Ibn as-Salah: "The fabricated hadith is the worst of the weak hadiths; it is not permitted for anyone who knows its status to narrate it, in any sense whatsoever, without stating at the same time that it is fabricated." The Prophet ﷺ said: "Whoever lies about me deliberately, let him take his seat in the Fire" (al-Bukhari 110).',
     },
     points: 2,
     difficulty: 'easy',
@@ -234,28 +232,28 @@ const classificationQuestions: ExamQuestion[] = [
 ];
 
 // ============================================
-// Questions - Isnad et Transmetteurs
+// Questions - La chaîne de transmission (Isnad)
 // ============================================
 
 const isnadQuestions: ExamQuestion[] = [
   {
     id: 'hadith-isnad-001',
     question: {
-      fr: 'Qu\'est-ce que la \'Adalah (justice) d\'un narrateur ?',
-      ar: 'ما هي عدالة الراوي؟',
-      en: 'What is the \'Adalah (justice) of a narrator?',
+      fr: 'Qu\'est-ce que la \'adala (probité) d\'un transmetteur ?',
+      ar: 'ما عدالة الراوي؟',
+      en: 'What is a transmitter\'s \'adala (uprightness)?',
     },
     options: [
       { id: 'a', text: { fr: 'Sa richesse', ar: 'غناه', en: 'His wealth' } },
-      { id: 'b', text: { fr: 'Être arabe', ar: 'أن يكون عربيًا', en: 'Being Arab' } },
-      { id: 'c', text: { fr: 'Avoir beaucoup de hadiths', ar: 'كثرة الأحاديث', en: 'Having many hadiths' } },
-      { id: 'd', text: { fr: 'Être musulman, majeur, sain d\'esprit, pieux, sans immoralité (Fisq)', ar: 'كونه مسلمًا بالغًا عاقلًا تقيًا غير فاسق', en: 'Being Muslim, adult, sane, pious, without immorality (Fisq)' } },
+      { id: 'b', text: { fr: 'Être arabe', ar: 'أن يكون عربيًّا', en: 'Being an Arab' } },
+      { id: 'c', text: { fr: 'Avoir beaucoup de hadiths', ar: 'كثرة أحاديثه', en: 'Having many hadiths' } },
+      { id: 'd', text: { fr: 'Être musulman, pubère, sain d\'esprit, exempt des causes de perversité et de ce qui ruine la dignité', ar: 'أن يكون مسلمًا، بالغًا، عاقلًا، سالمًا من أسباب الفسق وخوارم المروءة', en: 'Being Muslim, adult, of sound mind, free of the causes of sinfulness and of what ruins dignity' } },
     ],
     correctAnswer: 3,
     explanation: {
-      fr: 'La \'Adalah requiert l\'Islam, la maturité, la raison, la piété, l\'absence de Fisq (immoralité) et de Khawrum al-Muru\'a (atteinte à l\'honneur).',
-      ar: 'العدالة تتطلب الإسلام، البلوغ، العقل، التقوى، عدم الفسق، وعدم خوارم المروءة.',
-      en: '\'Adalah requires Islam, maturity, sanity, piety, absence of Fisq (immorality) and Khawrum al-Muru\'a (breach of dignity).',
+      fr: 'Ibn as-Salah : on exige de celui dont la transmission fait preuve « qu\'il soit musulman, pubère, sain d\'esprit, exempt des causes de perversité et de ce qui ruine la dignité ».',
+      ar: 'قال ابن الصلاح فيمن يُحتج بروايته: أن يكون مسلمًا، بالغًا، عاقلًا، سالمًا من أسباب الفسق وخوارم المروءة.',
+      en: 'Ibn as-Salah: the one whose narration is evidence must be "Muslim, adult, of sound mind, free of the causes of sinfulness and of what ruins dignity".',
     },
     points: 2,
     difficulty: 'medium',
@@ -264,21 +262,21 @@ const isnadQuestions: ExamQuestion[] = [
   {
     id: 'hadith-isnad-002',
     question: {
-      fr: 'Qu\'est-ce que le Dabt (précision) d\'un narrateur ?',
-      ar: 'ما هو ضبط الراوي؟',
-      en: 'What is the Dabt (precision) of a narrator?',
+      fr: 'Qu\'est-ce que le dabt (précision) d\'un transmetteur ?',
+      ar: 'ما ضبط الراوي؟',
+      en: 'What is a transmitter\'s dabt (precision)?',
     },
     options: [
-      { id: 'a', text: { fr: 'Sa capacité à mémoriser et transmettre avec exactitude', ar: 'قدرته على الحفظ والنقل بدقة', en: 'His ability to memorize and transmit accurately' } },
-      { id: 'b', text: { fr: 'Sa belle écriture', ar: 'جمال خطه', en: 'His beautiful handwriting' } },
-      { id: 'c', text: { fr: 'Son âge', ar: 'عمره', en: 'His age' } },
-      { id: 'd', text: { fr: 'Le nombre de ses étudiants', ar: 'عدد تلاميذه', en: 'Number of his students' } },
+      { id: 'a', text: { fr: 'Sa capacité à garder et transmettre exactement ce qu\'il a reçu', ar: 'قدرته على حفظ ما تحمَّله وأدائه كما سمعه', en: 'His ability to keep and transmit exactly what he received' } },
+      { id: 'b', text: { fr: 'Sa belle écriture', ar: 'حسن خطه', en: 'His fine handwriting' } },
+      { id: 'c', text: { fr: 'Son âge', ar: 'سنه', en: 'His age' } },
+      { id: 'd', text: { fr: 'Le nombre de ses élèves', ar: 'عدد تلاميذه', en: 'The number of his students' } },
     ],
     correctAnswer: 0,
     explanation: {
-      fr: 'Le Dabt est de deux types : Dabt as-Sadr (mémorisation) et Dabt al-Kitab (écriture précise). Le narrateur doit transmettre exactement ce qu\'il a reçu.',
-      ar: 'الضبط نوعان: ضبط الصدر (الحفظ) وضبط الكتاب (الكتابة). والراوي يجب أن ينقل بدقة ما تلقاه.',
-      en: 'Dabt is two types: Dabt as-Sadr (memorization) and Dabt al-Kitab (writing). The narrator must transmit exactly what he received.',
+      fr: 'Ibn as-Salah : il doit être « éveillé et non distrait ; mémorisant bien s\'il rapporte de mémoire ; gardien exact de son livre s\'il rapporte de son livre ».',
+      ar: 'قال ابن الصلاح: متيقِّظًا غير مغفَّل، حافظًا إن حدَّث من حفظه، ضابطًا لكتابه إن حدَّث من كتابه.',
+      en: 'Ibn as-Salah: he must be "alert and not heedless; memorising well if he narrates from memory; keeping his book accurately if he narrates from his book".',
     },
     points: 2,
     difficulty: 'medium',
@@ -287,21 +285,21 @@ const isnadQuestions: ExamQuestion[] = [
   {
     id: 'hadith-isnad-003',
     question: {
-      fr: 'Qu\'est-ce qu\'un hadith Mursal ?',
-      ar: 'ما هو الحديث المرسل؟',
-      en: 'What is a Mursal hadith?',
+      fr: 'Qu\'est-ce qu\'un hadith mursal ?',
+      ar: 'ما الحديث المرسل؟',
+      en: 'What is a mursal hadith?',
     },
     options: [
-      { id: 'a', text: { fr: 'Un hadith où le Tabi\'i rapporte du Prophète ﷺ sans mentionner le Compagnon', ar: 'حديث رواه التابعي عن النبي ﷺ دون ذكر الصحابي', en: 'A hadith where a Tabi\'i reports from the Prophet ﷺ without mentioning the Companion' } },
-      { id: 'b', text: { fr: 'Un hadith très long', ar: 'حديث طويل جدًا', en: 'A very long hadith' } },
-      { id: 'c', text: { fr: 'Un hadith envoyé par courrier', ar: 'حديث أُرسل بالبريد', en: 'A hadith sent by mail' } },
+      { id: 'a', text: { fr: 'Un hadith où le Successeur dit « Le Prophète ﷺ a dit » sans nommer le Compagnon', ar: 'أن يقول التابعي: قال رسول الله ﷺ، دون ذكر الصحابي', en: 'A hadith in which the Successor says "The Prophet ﷺ said" without naming the Companion' } },
+      { id: 'b', text: { fr: 'Un hadith très long', ar: 'حديث طويل جدًّا', en: 'A very long hadith' } },
+      { id: 'c', text: { fr: 'Un hadith envoyé par lettre', ar: 'حديث أُرسل بالبريد', en: 'A hadith sent by letter' } },
       { id: 'd', text: { fr: 'Un hadith répété', ar: 'حديث مكرر', en: 'A repeated hadith' } },
     ],
     correctAnswer: 0,
     explanation: {
-      fr: 'Le Mursal est quand un Tabi\'i (successeur des Compagnons) dit "Le Prophète ﷺ a dit..." sans nommer le Compagnon. C\'est une forme de chaîne interrompue.',
-      ar: 'المرسل هو أن يقول التابعي: "قال النبي ﷺ..." دون ذكر الصحابي. وهو نوع من انقطاع السند.',
-      en: 'Mursal is when a Tabi\'i (Companion\'s successor) says "The Prophet ﷺ said..." without naming the Companion. It\'s a form of broken chain.',
+      fr: 'Ibn Hajar (Nukhba) : quand la chute est « à la fin de la chaîne, après le Successeur », c\'est le mursal. Muslim, dans l\'introduction de son Sahih : « Le mursal, selon notre principe et celui des savants des récits, n\'est pas une preuve. »',
+      ar: 'قال ابن حجر في النخبة: والسقط إما أن يكون من مبادئ السند… أو من آخره بعد التابعي… والثاني: هو المرسل. وقال مسلم في مقدمة صحيحه: والمرسل من الروايات في أصل قولنا وقول أهل العلم بالأخبار ليس بحجة.',
+      en: 'Ibn Hajar (Nukhba): when the gap is "at the end of the chain, after the Successor", it is the mursal. Muslim, in the introduction to his Sahih: "The mursal, according to our principle and that of the scholars of reports, is not evidence."',
     },
     points: 2,
     difficulty: 'hard',
@@ -310,21 +308,21 @@ const isnadQuestions: ExamQuestion[] = [
   {
     id: 'hadith-isnad-004',
     question: {
-      fr: 'Qui sont les Tabi\'un ?',
-      ar: 'من هم التابعون؟',
-      en: 'Who are the Tabi\'un?',
+      fr: 'Qui sont les Successeurs (tabi\'un) ?',
+      ar: 'من التابعون؟',
+      en: 'Who are the Successors (tabi\'un)?',
     },
     options: [
-      { id: 'a', text: { fr: 'Les Compagnons du Prophète ﷺ', ar: 'صحابة النبي ﷺ', en: 'Companions of the Prophet ﷺ' } },
-      { id: 'b', text: { fr: 'Les érudits modernes', ar: 'العلماء المعاصرون', en: 'Modern scholars' } },
-      { id: 'c', text: { fr: 'La génération qui a rencontré les Compagnons en étant musulmans', ar: 'الجيل الذي لقي الصحابة وهم مسلمون', en: 'The generation that met the Companions while being Muslims' } },
-      { id: 'd', text: { fr: 'Les ennemis de l\'Islam', ar: 'أعداء الإسلام', en: 'Enemies of Islam' } },
+      { id: 'a', text: { fr: 'Les Compagnons du Prophète ﷺ', ar: 'أصحاب النبي ﷺ', en: 'The Companions of the Prophet ﷺ' } },
+      { id: 'b', text: { fr: 'Les savants modernes', ar: 'العلماء المعاصرون', en: 'Modern scholars' } },
+      { id: 'c', text: { fr: 'Ceux qui ont rencontré un Compagnon en croyant', ar: 'من لقي الصحابي مؤمنًا', en: 'Those who met a Companion as believers' } },
+      { id: 'd', text: { fr: 'Les ennemis de l\'Islam', ar: 'أعداء الإسلام', en: 'The enemies of Islam' } },
     ],
     correctAnswer: 2,
     explanation: {
-      fr: 'Les Tabi\'un (Successeurs) sont ceux qui ont rencontré au moins un Compagnon et sont morts musulmans. Exemples : Sa\'id ibn al-Musayyab, Hasan al-Basri.',
-      ar: 'التابعون هم من لقوا صحابيًا واحدًا على الأقل وماتوا مسلمين. مثل: سعيد بن المسيب، الحسن البصري.',
-      en: 'Tabi\'un (Successors) are those who met at least one Companion and died as Muslims. Examples: Sa\'id ibn al-Musayyab, Hasan al-Basri.',
+      fr: 'Ibn Hajar (Nukhba) : le Compagnon est « celui qui a rencontré le Prophète ﷺ en croyant en lui et qui est mort musulman », et le Successeur « celui qui a rencontré un Compagnon de la même manière ». Exemples du Taqrib : Ibn al-Musayyab, al-Hasan, Ibn Sirin.',
+      ar: 'قال ابن حجر في النخبة: الصحابي: من لقي النبي ﷺ مؤمنًا به ومات على الإسلام. والتابعي: من لقي الصحابي كذلك. ومن أمثلته في تقريب التهذيب: ابن المسيب، والحسن، وابن سيرين.',
+      en: 'Ibn Hajar (Nukhba): the Companion is "one who met the Prophet ﷺ believing in him and died a Muslim", and the Successor "one who met a Companion in the same way". Examples from the Taqrib: Ibn al-Musayyab, al-Hasan, Ibn Sirin.',
     },
     points: 2,
     difficulty: 'easy',
@@ -333,28 +331,28 @@ const isnadQuestions: ExamQuestion[] = [
 ];
 
 // ============================================
-// Questions - Recueils de Hadith
+// Questions - Les recueils
 // ============================================
 
 const recueilsQuestions: ExamQuestion[] = [
   {
     id: 'hadith-recueil-001',
     question: {
-      fr: 'Quels sont les deux recueils les plus authentiques (Sahihayn) ?',
-      ar: 'ما هما الصحيحان؟',
-      en: 'What are the two most authentic collections (Sahihayn)?',
+      fr: 'Quels sont les deux recueils les plus authentiques (les Sahihayn) ?',
+      ar: 'ما الصحيحان؟',
+      en: 'Which are the two most authentic collections (the Sahihayn)?',
     },
     options: [
-      { id: 'a', text: { fr: 'Muwatta et Musnad Ahmad', ar: 'الموطأ ومسند أحمد', en: 'Muwatta and Musnad Ahmad' } },
-      { id: 'b', text: { fr: 'Sunan Abu Dawud et Sunan Tirmidhi', ar: 'سنن أبي داود وسنن الترمذي', en: 'Sunan Abu Dawud and Sunan Tirmidhi' } },
-      { id: 'c', text: { fr: 'Sunan an-Nasa\'i et Sunan Ibn Majah', ar: 'سنن النسائي وسنن ابن ماجه', en: 'Sunan an-Nasa\'i and Sunan Ibn Majah' } },
-      { id: 'd', text: { fr: 'Sahih al-Bukhari et Sahih Muslim', ar: 'صحيح البخاري وصحيح مسلم', en: 'Sahih al-Bukhari and Sahih Muslim' } },
+      { id: 'a', text: { fr: 'Le Muwatta\' et le Musnad d\'Ahmad', ar: 'الموطأ ومسند أحمد', en: 'The Muwatta\' and Ahmad\'s Musnad' } },
+      { id: 'b', text: { fr: 'Les Sunan d\'Abu Dawud et le Jami\' d\'at-Tirmidhi', ar: 'سنن أبي داود وجامع الترمذي', en: 'Sunan Abi Dawud and Jami\' at-Tirmidhi' } },
+      { id: 'c', text: { fr: 'Les Sunan d\'an-Nasa\'i et d\'Ibn Majah', ar: 'سنن النسائي وابن ماجه', en: 'Sunan an-Nasa\'i and Ibn Majah' } },
+      { id: 'd', text: { fr: 'Le Sahih d\'al-Bukhari et le Sahih de Muslim', ar: 'صحيح البخاري وصحيح مسلم', en: 'Sahih al-Bukhari and Sahih Muslim' } },
     ],
     correctAnswer: 3,
     explanation: {
-      fr: 'Al-Bukhari (m. 256 H) et Muslim (m. 261 H) ont compilé les recueils les plus authentiques. La Ummah a accepté leurs conditions strictes.',
-      ar: 'جمع البخاري (ت 256 هـ) ومسلم (ت 261 هـ) أصح الكتب. وقد تلقتهما الأمة بالقبول.',
-      en: 'Al-Bukhari (d. 256 H) and Muslim (d. 261 H) compiled the most authentic collections. The Ummah accepted their strict conditions.',
+      fr: 'Ibn as-Salah : « Leurs deux livres sont les plus authentiques des livres après le Livre d\'Allah », la communauté ayant reçu chacun d\'eux avec acceptation. Al-Bukhari est mort en 256 H, Muslim en 261 H (Taqrib at-Tahdhib).',
+      ar: 'قال ابن الصلاح: وكتاباهما أصح الكتب بعد كتاب الله العزيز، لتلقي الأمة كل واحد من كتابيهما بالقبول. توفي البخاري سنة 256 هـ ومسلم سنة 261 هـ (تقريب التهذيب).',
+      en: 'Ibn as-Salah: "Their two books are the most authentic books after the Book of Allah", the ummah having received each of them with acceptance. Al-Bukhari died in 256 AH, Muslim in 261 AH (Taqrib at-Tahdhib).',
     },
     points: 2,
     difficulty: 'easy',
@@ -363,21 +361,21 @@ const recueilsQuestions: ExamQuestion[] = [
   {
     id: 'hadith-recueil-002',
     question: {
-      fr: 'Que sont les "Kutub as-Sitta" (Six Livres) ?',
-      ar: 'ما هي الكتب الستة؟',
-      en: 'What are the "Kutub as-Sitta" (Six Books)?',
+      fr: 'Que sont les « six recueils » (al-Kutub as-Sitta) ?',
+      ar: 'ما الكتب الستة؟',
+      en: 'What are the "six collections" (al-Kutub as-Sitta)?',
     },
     options: [
-      { id: 'a', text: { fr: 'Bukhari, Muslim, Abu Dawud, Tirmidhi, Nasa\'i, Ibn Majah', ar: 'البخاري، مسلم، أبو داود، الترمذي، النسائي، ابن ماجه', en: 'Bukhari, Muslim, Abu Dawud, Tirmidhi, Nasa\'i, Ibn Majah' } },
-      { id: 'b', text: { fr: 'Six volumes du Coran', ar: 'ستة مجلدات من القرآن', en: 'Six volumes of Quran' } },
-      { id: 'c', text: { fr: 'Six histoires de prophètes', ar: 'ست قصص أنبياء', en: 'Six prophet stories' } },
-      { id: 'd', text: { fr: 'Six livres de Fiqh', ar: 'ستة كتب فقه', en: 'Six books of Fiqh' } },
+      { id: 'a', text: { fr: 'Al-Bukhari, Muslim, Abu Dawud, at-Tirmidhi, an-Nasa\'i, Ibn Majah', ar: 'البخاري، مسلم، أبو داود، الترمذي، النسائي، ابن ماجه', en: 'Al-Bukhari, Muslim, Abu Dawud, at-Tirmidhi, an-Nasa\'i, Ibn Majah' } },
+      { id: 'b', text: { fr: 'Six volumes du Coran', ar: 'ستة مجلدات من القرآن', en: 'Six volumes of the Qur\'an' } },
+      { id: 'c', text: { fr: 'Six histoires de prophètes', ar: 'ست قصص للأنبياء', en: 'Six stories of prophets' } },
+      { id: 'd', text: { fr: 'Six livres de fiqh', ar: 'ستة كتب في الفقه', en: 'Six books of fiqh' } },
     ],
     correctAnswer: 0,
     explanation: {
-      fr: 'Les Six Livres sont les références principales du Hadith : Sahih Bukhari, Sahih Muslim, et les quatre Sunan (Abu Dawud, Tirmidhi, Nasa\'i, Ibn Majah).',
-      ar: 'الكتب الستة هي المراجع الأساسية للحديث: صحيح البخاري، صحيح مسلم، والسنن الأربعة.',
-      en: 'The Six Books are the main Hadith references: Sahih Bukhari, Sahih Muslim, and the four Sunan.',
+      fr: 'Les deux Sahih (al-Bukhari, Muslim) et les quatre Sunan (Abu Dawud, at-Tirmidhi, an-Nasa\'i, Ibn Majah), composés au 3ᵉ siècle de l\'Hégire. Pour les Sunan, on examine le jugement de chaque hadith.',
+      ar: 'الصحيحان (البخاري ومسلم) والسنن الأربع (أبو داود، الترمذي، النسائي، ابن ماجه)، صُنِّفت في القرن الثالث الهجري. وفي السنن يُنظر في حكم كل حديث بعينه.',
+      en: 'The two Sahihs (al-Bukhari, Muslim) and the four Sunan (Abu Dawud, at-Tirmidhi, an-Nasa\'i, Ibn Majah), compiled in the 3rd century of the Hijra. In the Sunan, the verdict on each hadith is examined.',
     },
     points: 2,
     difficulty: 'easy',
@@ -386,21 +384,21 @@ const recueilsQuestions: ExamQuestion[] = [
   {
     id: 'hadith-recueil-003',
     question: {
-      fr: 'Combien de hadiths contient Sahih al-Bukhari (avec répétitions) ?',
-      ar: 'كم حديثًا في صحيح البخاري (مع التكرار)؟',
-      en: 'How many hadiths does Sahih al-Bukhari contain (with repetitions)?',
+      fr: 'Combien de hadiths le Sahih d\'al-Bukhari compte-t-il, répétitions comprises, selon Ibn as-Salah ?',
+      ar: 'كم عدد أحاديث صحيح البخاري بالمكرر عند ابن الصلاح؟',
+      en: 'How many hadiths does Sahih al-Bukhari contain, repetitions included, according to Ibn as-Salah?',
     },
     options: [
-      { id: 'a', text: { fr: 'Environ 1000', ar: 'حوالي 1000', en: 'About 1000' } },
-      { id: 'b', text: { fr: 'Environ 50000', ar: 'حوالي 50000', en: 'About 50000' } },
-      { id: 'c', text: { fr: 'Environ 7275', ar: 'حوالي 7275', en: 'About 7275' } },
-      { id: 'd', text: { fr: 'Environ 100', ar: 'حوالي 100', en: 'About 100' } },
+      { id: 'a', text: { fr: 'Environ 1 000', ar: 'نحو ألف', en: 'About 1,000' } },
+      { id: 'b', text: { fr: 'Environ 50 000', ar: 'نحو خمسين ألفًا', en: 'About 50,000' } },
+      { id: 'c', text: { fr: '7 275', ar: '7275', en: '7,275' } },
+      { id: 'd', text: { fr: 'Environ 100', ar: 'نحو مائة', en: 'About 100' } },
     ],
     correctAnswer: 2,
     explanation: {
-      fr: 'Sahih al-Bukhari contient environ 7275 hadiths avec répétitions (environ 2602 sans répétitions). Al-Bukhari les a sélectionnés parmi 600 000.',
-      ar: 'يحتوي صحيح البخاري على نحو 7275 حديثًا بالتكرار (نحو 2602 بدون تكرار). اختارها البخاري من 600 ألف.',
-      en: 'Sahih al-Bukhari contains about 7275 hadiths with repetitions (about 2602 without). Al-Bukhari selected them from 600,000.',
+      fr: 'Ibn as-Salah : « Sept mille deux cent soixante-quinze hadiths, en comptant les hadiths répétés. » Dans la numérotation courante, le dernier numéro est 7563.',
+      ar: 'قال ابن الصلاح: وجملة ما في كتابه الصحيح سبعة آلاف ومائتان وخمسة وسبعون حديثًا بالأحاديث المتكررة. وآخر رقم في الترقيم المتداول 7563.',
+      en: 'Ibn as-Salah: "Seven thousand two hundred and seventy-five hadiths, counting the repeated hadiths." In the common numbering, the last number is 7563.',
     },
     points: 2,
     difficulty: 'medium',
@@ -409,21 +407,21 @@ const recueilsQuestions: ExamQuestion[] = [
   {
     id: 'hadith-recueil-004',
     question: {
-      fr: 'Quel est le plus ancien recueil de hadith connu ?',
-      ar: 'ما أقدم كتاب حديث معروف؟',
-      en: 'What is the oldest known hadith collection?',
+      fr: 'Lequel de ces recueils a été composé le plus tôt ?',
+      ar: 'أيُّ هذه الكتب أقدم تصنيفًا؟',
+      en: 'Which of these collections was compiled earliest?',
     },
     options: [
-      { id: 'a', text: { fr: 'Sahih Bukhari', ar: 'صحيح البخاري', en: 'Sahih Bukhari' } },
-      { id: 'b', text: { fr: 'Musnad Ahmad', ar: 'مسند أحمد', en: 'Musnad Ahmad' } },
-      { id: 'c', text: { fr: 'Sahih Muslim', ar: 'صحيح مسلم', en: 'Sahih Muslim' } },
-      { id: 'd', text: { fr: 'Al-Muwatta de l\'Imam Malik', ar: 'الموطأ للإمام مالك', en: 'Al-Muwatta of Imam Malik' } },
+      { id: 'a', text: { fr: 'Le Sahih d\'al-Bukhari', ar: 'صحيح البخاري', en: 'Sahih al-Bukhari' } },
+      { id: 'b', text: { fr: 'Le Musnad d\'Ahmad', ar: 'مسند أحمد', en: 'Ahmad\'s Musnad' } },
+      { id: 'c', text: { fr: 'Le Sahih de Muslim', ar: 'صحيح مسلم', en: 'Sahih Muslim' } },
+      { id: 'd', text: { fr: 'Le Muwatta\' de l\'imam Malik', ar: 'موطأ الإمام مالك', en: 'The Muwatta\' of Imam Malik' } },
     ],
     correctAnswer: 3,
     explanation: {
-      fr: 'Al-Muwatta de l\'Imam Malik (m. 179 H) est considéré comme le plus ancien recueil de hadith organisé qui nous soit parvenu.',
-      ar: 'يُعد الموطأ للإمام مالك (ت 179 هـ) أقدم كتاب حديث مرتب وصل إلينا.',
-      en: 'Al-Muwatta of Imam Malik (d. 179 H) is considered the oldest organized hadith collection that reached us.',
+      fr: 'Malik est mort en 179 H, Ahmad en 241, al-Bukhari en 256, Muslim en 261. Ibn as-Salah rapporte qu\'ash-Shafi\'i a dit : « Je ne connais pas sur terre de livre de science plus juste que le livre de Malik », et précise : « Il ne l\'a dit qu\'avant l\'existence des deux livres d\'al-Bukhari et de Muslim. »',
+      ar: 'توفي مالك سنة 179 هـ، وأحمد سنة 241، والبخاري سنة 256، ومسلم سنة 261. ونقل ابن الصلاح عن الشافعي: ما أعلم في الأرض كتابًا في العلم أكثر صوابًا من كتاب مالك، ثم قال: فإنما قال ذلك قبل وجود كتابي البخاري ومسلم.',
+      en: 'Malik died in 179 AH, Ahmad in 241, al-Bukhari in 256, Muslim in 261. Ibn as-Salah reports that ash-Shafi\'i said: "I know of no book of knowledge on earth more correct than the book of Malik", and adds: "He only said that before the two books of al-Bukhari and Muslim existed."',
     },
     points: 2,
     difficulty: 'medium',
@@ -432,28 +430,28 @@ const recueilsQuestions: ExamQuestion[] = [
 ];
 
 // ============================================
-// Questions - Savants du Hadith
+// Questions - Les savants
 // ============================================
 
 const savantsQuestions: ExamQuestion[] = [
   {
     id: 'hadith-savant-001',
     question: {
-      fr: 'Qui est l\'Imam al-Bukhari ?',
-      ar: 'من هو الإمام البخاري؟',
+      fr: 'Qui est l\'imam al-Bukhari ?',
+      ar: 'من الإمام البخاري؟',
       en: 'Who is Imam al-Bukhari?',
     },
     options: [
-      { id: 'a', text: { fr: 'Muhammad ibn Isma\'il (194-256 H), auteur du Sahih le plus authentique', ar: 'محمد بن إسماعيل (194-256 هـ)، مؤلف أصح كتاب بعد القرآن', en: 'Muhammad ibn Isma\'il (194-256 H), author of the most authentic Sahih' } },
-      { id: 'b', text: { fr: 'Un Compagnon du Prophète ﷺ', ar: 'صحابي للنبي ﷺ', en: 'A Companion of the Prophet ﷺ' } },
+      { id: 'a', text: { fr: 'Muhammad ibn Isma\'il (m. 256 H), auteur du Sahih', ar: 'محمد بن إسماعيل (ت 256 هـ)، صاحب الصحيح', en: 'Muhammad ibn Isma\'il (d. 256 AH), author of the Sahih' } },
+      { id: 'b', text: { fr: 'Un Compagnon du Prophète ﷺ', ar: 'صحابي', en: 'A Companion of the Prophet ﷺ' } },
       { id: 'c', text: { fr: 'Un savant contemporain', ar: 'عالم معاصر', en: 'A contemporary scholar' } },
-      { id: 'd', text: { fr: 'Un fondateur d\'école juridique', ar: 'مؤسس مذهب فقهي', en: 'A founder of a jurisprudential school' } },
+      { id: 'd', text: { fr: 'Le fondateur d\'une école juridique', ar: 'مؤسس مذهب فقهي', en: 'The founder of a legal school' } },
     ],
     correctAnswer: 0,
     explanation: {
-      fr: 'L\'Imam al-Bukhari (Muhammad ibn Isma\'il, 194-256 H) est né à Bukhara. Son Sahih est considéré comme le livre le plus authentique après le Coran.',
-      ar: 'الإمام البخاري (محمد بن إسماعيل، 194-256 هـ) وُلد في بخارى. وصحيحه أصح كتاب بعد القرآن.',
-      en: 'Imam al-Bukhari (Muhammad ibn Isma\'il, 194-256 H) was born in Bukhara. His Sahih is considered the most authentic book after Quran.',
+      fr: 'Ibn Hajar (Taqrib at-Tahdhib) : « Muhammad ibn Isma\'il ibn Ibrahim ibn al-Mughira al-Ju\'fi, Abu \'Abdillah al-Bukhari, montagne de mémoire et imam du monde dans la compréhension du hadith, de la onzième génération ; il mourut en l\'an 56, en shawwal, à soixante-deux ans. »',
+      ar: 'قال ابن حجر في تقريب التهذيب: محمد بن إسماعيل بن إبراهيم بن المغيرة الجعفي، أبو عبد الله البخاري، جبل الحفظ وإمام الدنيا في فقه الحديث، من الحادية عشرة، مات سنة ست وخمسين في شوال وله اثنتان وستون سنة.',
+      en: 'Ibn Hajar (Taqrib at-Tahdhib): "Muhammad ibn Isma\'il ibn Ibrahim ibn al-Mughira al-Ju\'fi, Abu \'Abdillah al-Bukhari, a mountain of memory and the imam of the world in understanding hadith, of the eleventh generation; he died in the year 56, in Shawwal, aged sixty-two."',
     },
     points: 2,
     difficulty: 'easy',
@@ -462,21 +460,21 @@ const savantsQuestions: ExamQuestion[] = [
   {
     id: 'hadith-savant-002',
     question: {
-      fr: 'Qui est considéré comme "Amir al-Mu\'minin fil-Hadith" (Prince des Croyants en Hadith) ?',
-      ar: 'من يُلقب بأمير المؤمنين في الحديث؟',
-      en: 'Who is considered "Amir al-Mu\'minin fil-Hadith" (Prince of Believers in Hadith)?',
+      fr: 'Comment Ibn Hajar décrit-il al-Bukhari dans le Taqrib at-Tahdhib ?',
+      ar: 'كيف وصف ابن حجر البخاري في تقريب التهذيب؟',
+      en: 'How does Ibn Hajar describe al-Bukhari in Taqrib at-Tahdhib?',
     },
     options: [
-      { id: 'a', text: { fr: 'Imam Malik', ar: 'الإمام مالك', en: 'Imam Malik' } },
-      { id: 'b', text: { fr: 'Imam Ahmad', ar: 'الإمام أحمد', en: 'Imam Ahmad' } },
-      { id: 'c', text: { fr: 'Imam al-Bukhari', ar: 'الإمام البخاري', en: 'Imam al-Bukhari' } },
-      { id: 'd', text: { fr: 'Imam Shafi\'i', ar: 'الإمام الشافعي', en: 'Imam Shafi\'i' } },
+      { id: 'a', text: { fr: 'Un juriste qui ne connaissait pas les chaînes', ar: 'فقيه لا يعرف الأسانيد', en: 'A jurist who did not know the chains' } },
+      { id: 'b', text: { fr: 'Un historien des Arabes', ar: 'مؤرخ العرب', en: 'A historian of the Arabs' } },
+      { id: 'c', text: { fr: '« Montagne de mémoire et imam du monde dans la compréhension du hadith »', ar: 'جبل الحفظ وإمام الدنيا في فقه الحديث', en: '"A mountain of memory and the imam of the world in understanding hadith"' } },
+      { id: 'd', text: { fr: 'Un poète de Boukhara', ar: 'شاعر من بخارى', en: 'A poet from Bukhara' } },
     ],
     correctAnswer: 2,
     explanation: {
-      fr: 'Al-Bukhari a reçu ce titre honorifique pour sa maîtrise exceptionnelle des sciences du hadith, sa mémoire prodigieuse et ses critères rigoureux.',
-      ar: 'نال البخاري هذا اللقب لإتقانه علوم الحديث وذاكرته العجيبة ومعاييره الصارمة.',
-      en: 'Al-Bukhari received this honorific title for his exceptional mastery of hadith sciences, prodigious memory, and rigorous criteria.',
+      fr: 'C\'est le texte de sa notice dans le Taqrib : « montagne de mémoire et imam du monde dans la compréhension du hadith, de la onzième génération ».',
+      ar: 'هذا نص ترجمته في تقريب التهذيب: جبل الحفظ وإمام الدنيا في فقه الحديث، من الحادية عشرة.',
+      en: 'This is the text of his entry in the Taqrib: "a mountain of memory and the imam of the world in understanding hadith, of the eleventh generation".',
     },
     points: 2,
     difficulty: 'medium',
@@ -485,21 +483,21 @@ const savantsQuestions: ExamQuestion[] = [
   {
     id: 'hadith-savant-003',
     question: {
-      fr: 'Qu\'est-ce qu\'un "Hafidh" dans la science du hadith ?',
-      ar: 'ما معنى "الحافظ" في علم الحديث؟',
-      en: 'What is a "Hafidh" in hadith science?',
+      fr: 'Dans le Taqrib d\'Ibn Hajar, quel rang vient juste après les Compagnons ?',
+      ar: 'في تقريب التهذيب، ما المرتبة التي تلي الصحابة؟',
+      en: 'In Ibn Hajar\'s Taqrib, which rank comes right after the Companions?',
     },
     options: [
-      { id: 'a', text: { fr: 'Quelqu\'un qui a mémorisé le Coran', ar: 'من حفظ القرآن', en: 'Someone who memorized the Quran' } },
-      { id: 'b', text: { fr: 'Un gardien de mosquée', ar: 'حارس المسجد', en: 'A mosque guardian' } },
-      { id: 'c', text: { fr: 'Un étudiant en hadith', ar: 'طالب حديث', en: 'A hadith student' } },
-      { id: 'd', text: { fr: 'Un savant qui a mémorisé au moins 100 000 hadiths avec leurs chaînes', ar: 'عالم حفظ 100 ألف حديث بأسانيدها على الأقل', en: 'A scholar who memorized at least 100,000 hadiths with their chains' } },
+      { id: 'a', text: { fr: 'Ceux qu\'on a dits faibles (da\'if)', ar: 'من أُطلق فيه الضعف', en: 'Those described as weak (da\'if)' } },
+      { id: 'b', text: { fr: 'Les inconnus (majhul)', ar: 'المجاهيل', en: 'The unknown (majhul)' } },
+      { id: 'c', text: { fr: 'Les véridiques (saduq)', ar: 'الصدوق', en: 'The truthful (saduq)' } },
+      { id: 'd', text: { fr: 'Ceux dont l\'éloge est renforcé : « le plus fiable des gens », « thiqa thiqa », « thiqa hafiz »', ar: 'من أُكِّد مدحه: أوثق الناس، ثقة ثقة، ثقة حافظ', en: 'Those whose praise is emphasised: "the most reliable of people", "thiqa thiqa", "thiqa hafiz"' } },
     ],
     correctAnswer: 3,
     explanation: {
-      fr: 'Les rangs sont : Talib (étudiant), Muhaddith (traditionniste), Hafidh (100 000+), Hujja (300 000+), Hakim (toute la Sunna avec défauts).',
-      ar: 'المراتب: طالب، محدث، حافظ (100 ألف+)، حجة (300 ألف+)، حاكم (كل السنة بعللها).',
-      en: 'Ranks are: Talib (student), Muhaddith (traditionist), Hafidh (100,000+), Hujja (300,000+), Hakim (entire Sunnah with defects).',
+      fr: 'Taqrib at-Tahdhib : 1) les Compagnons ; 2) « celui dont l\'éloge est renforcé » (le plus fiable des gens, thiqa thiqa, thiqa hafiz) ; 3) « celui qui reçoit un seul qualificatif » (thiqa, mutqin, thabt, \'adl) ; 4) saduq, la ba\'sa bihi…',
+      ar: 'تقريب التهذيب: أولها الصحابة، الثانية: من أُكِّد مدحه: كأوثق الناس، أو ثقة ثقة، أو ثقة حافظ، الثالثة: من أُفرد بصفة: كثقة، أو متقن، أو ثبت، أو عدل، الرابعة: صدوق، لا بأس به…',
+      en: 'Taqrib at-Tahdhib: 1) the Companions; 2) "one whose praise is emphasised" (the most reliable of people, thiqa thiqa, thiqa hafiz); 3) "one given a single qualifier" (thiqa, mutqin, thabt, \'adl); 4) saduq, la ba\'sa bihi…',
     },
     points: 3,
     difficulty: 'hard',
@@ -508,28 +506,28 @@ const savantsQuestions: ExamQuestion[] = [
 ];
 
 // ============================================
-// Questions - Critique et Méthode
+// Questions - Critique des transmetteurs
 // ============================================
 
 const critiqueQuestions: ExamQuestion[] = [
   {
     id: 'hadith-critique-001',
     question: {
-      fr: 'Qu\'est-ce que le "Jarh wa Ta\'dil" ?',
-      ar: 'ما هو الجرح والتعديل؟',
-      en: 'What is "Jarh wa Ta\'dil"?',
+      fr: 'Qu\'est-ce que le jarh wa ta\'dil ?',
+      ar: 'ما الجرح والتعديل؟',
+      en: 'What is jarh wa ta\'dil?',
     },
     options: [
-      { id: 'a', text: { fr: 'La science de critique et d\'approbation des narrateurs', ar: 'علم نقد الرواة وتوثيقهم', en: 'The science of criticizing and approving narrators' } },
+      { id: 'a', text: { fr: 'La science qui juge les transmetteurs : fiables ou faibles', ar: 'علم الحكم على الرواة توثيقًا وتضعيفًا', en: 'The science of judging transmitters: reliable or weak' } },
       { id: 'b', text: { fr: 'La médecine prophétique', ar: 'الطب النبوي', en: 'Prophetic medicine' } },
-      { id: 'c', text: { fr: 'L\'explication du Coran', ar: 'تفسير القرآن', en: 'Quran explanation' } },
-      { id: 'd', text: { fr: 'Les règles de grammaire', ar: 'قواعد النحو', en: 'Grammar rules' } },
+      { id: 'c', text: { fr: 'L\'explication du Coran', ar: 'تفسير القرآن', en: 'Explaining the Qur\'an' } },
+      { id: 'd', text: { fr: 'Les règles de grammaire', ar: 'قواعد النحو', en: 'Rules of grammar' } },
     ],
     correctAnswer: 0,
     explanation: {
-      fr: 'Jarh (critique) : identifier les faiblesses d\'un narrateur. Ta\'dil (approbation) : confirmer sa fiabilité. C\'est essentiel pour authentifier les hadiths.',
-      ar: 'الجرح: بيان ضعف الراوي. التعديل: إثبات ثقته. وهو أساسي لتصحيح الأحاديث.',
-      en: 'Jarh (criticism): identifying a narrator\'s weaknesses. Ta\'dil (approval): confirming his reliability. Essential for authenticating hadiths.',
+      fr: 'Ibn Sirin a dit : « Ils ne demandaient pas l\'isnad. Puis, quand la discorde est survenue, ils ont dit : Nommez-nous vos hommes ! » (introduction du Sahih de Muslim). Ibn Hajar classe les jugements en douze rangs dans le Taqrib at-Tahdhib, de « thiqa » à « kadhdhab ».',
+      ar: 'قال محمد بن سيرين: لم يكونوا يسألون عن الإسناد، فلما وقعت الفتنة قالوا: سمُّوا لنا رجالكم (مقدمة صحيح مسلم). ورتَّب ابن حجر ألفاظ الحكم على الرواة في اثنتي عشرة مرتبة في تقريب التهذيب، من ثقة إلى كذاب.',
+      en: 'Ibn Sirin said: "They used not to ask about the isnad. Then, when the fitna occurred, they said: Name your men to us!" (introduction to Sahih Muslim). Ibn Hajar arranges the verdicts in twelve ranks in Taqrib at-Tahdhib, from "thiqa" to "kadhdhab".',
     },
     points: 2,
     difficulty: 'medium',
@@ -538,21 +536,21 @@ const critiqueQuestions: ExamQuestion[] = [
   {
     id: 'hadith-critique-002',
     question: {
-      fr: 'Pourquoi le système d\'Isnad est-il unique à l\'Islam ?',
-      ar: 'لماذا نظام الإسناد فريد في الإسلام؟',
-      en: 'Why is the Isnad system unique to Islam?',
+      fr: 'Pourquoi l\'isnad est-il au cœur de la science du hadith ?',
+      ar: 'لماذا كان الإسناد قلب علم الحديث؟',
+      en: 'Why is the isnad at the heart of the hadith sciences?',
     },
     options: [
-      { id: 'a', text: { fr: 'Il n\'est pas unique', ar: 'ليس فريدًا', en: 'It is not unique' } },
-      { id: 'b', text: { fr: 'Il a été copié des Grecs', ar: 'نُقل من اليونانيين', en: 'It was copied from the Greeks' } },
-      { id: 'c', text: { fr: 'Aucune autre civilisation n\'a développé un tel système de vérification des sources', ar: 'لم تطور أي حضارة أخرى نظامًا للتحقق من المصادر مثله', en: 'No other civilization developed such a source verification system' } },
-      { id: 'd', text: { fr: 'Il n\'est pas important', ar: 'ليس مهمًا', en: 'It is not important' } },
+      { id: 'a', text: { fr: 'Il ne l\'est pas', ar: 'ليس كذلك', en: 'It is not' } },
+      { id: 'b', text: { fr: 'Pour embellir le texte', ar: 'لتزيين النص', en: 'To embellish the text' } },
+      { id: 'c', text: { fr: 'Parce que, sans lui, n\'importe qui dirait ce qu\'il veut', ar: 'لأنه لولا الإسناد لقال من شاء ما شاء', en: 'Because without it, anyone would say whatever he wished' } },
+      { id: 'd', text: { fr: 'Pour connaître la date du hadith', ar: 'لمعرفة تاريخ الحديث', en: 'To know the date of the hadith' } },
     ],
     correctAnswer: 2,
     explanation: {
-      fr: 'Ibn al-Mubarak a dit : "L\'Isnad fait partie de la religion ; sans l\'Isnad, quiconque dirait ce qu\'il veut."',
-      ar: 'قال ابن المبارك: "الإسناد من الدين، ولولا الإسناد لقال من شاء ما شاء."',
-      en: 'Ibn al-Mubarak said: "Isnad is part of the religion; without Isnad, anyone would say whatever they want."',
+      fr: '\'Abdullah ibn al-Mubarak a dit : « L\'isnad fait partie de la religion ; sans l\'isnad, n\'importe qui dirait ce qu\'il veut. » Et : « Entre nous et ces gens, il y a les piliers », c\'est-à-dire l\'isnad (introduction du Sahih de Muslim).',
+      ar: 'قال عبد الله بن المبارك: الإسناد من الدين، ولولا الإسناد لقال من شاء ما شاء. وقال: بيننا وبين القوم القوائم، يعني الإسناد (مقدمة صحيح مسلم).',
+      en: '\'Abdullah ibn al-Mubarak said: "The isnad is part of the religion; were it not for the isnad, anyone would say whatever he wished." And: "Between us and those people are the pillars", meaning the isnad (introduction to Sahih Muslim).',
     },
     points: 2,
     difficulty: 'medium',
@@ -561,21 +559,21 @@ const critiqueQuestions: ExamQuestion[] = [
   {
     id: 'hadith-critique-003',
     question: {
-      fr: 'Qu\'est-ce qu\'une "\'Illa" (défaut caché) dans un hadith ?',
-      ar: 'ما هي العلة في الحديث؟',
-      en: 'What is an "\'Illa" (hidden defect) in a hadith?',
+      fr: 'Qu\'est-ce qu\'une \'illa (défaut caché) dans un hadith ?',
+      ar: 'ما العلة في الحديث؟',
+      en: 'What is an \'illa (hidden defect) in a hadith?',
     },
     options: [
-      { id: 'a', text: { fr: 'Une faute de grammaire', ar: 'خطأ نحوي', en: 'A grammar mistake' } },
+      { id: 'a', text: { fr: 'Une faute de grammaire', ar: 'خطأ نحوي', en: 'A grammatical mistake' } },
       { id: 'b', text: { fr: 'Un hadith court', ar: 'حديث قصير', en: 'A short hadith' } },
       { id: 'c', text: { fr: 'Un hadith ancien', ar: 'حديث قديم', en: 'An old hadith' } },
-      { id: 'd', text: { fr: 'Un défaut subtil qui affecte l\'authenticité mais n\'apparaît qu\'aux experts', ar: 'خلل خفي يؤثر على الصحة لا يظهر إلا للمتخصصين', en: 'A subtle defect affecting authenticity that only appears to experts' } },
+      { id: 'd', text: { fr: 'Une méprise cachée, découverte par les indices et la réunion des voies', ar: 'وهمٌ خفي يُطَّلع عليه بالقرائن وجمع الطرق', en: 'A hidden mistake, discovered through indications and by gathering the routes' } },
     ],
     correctAnswer: 3,
     explanation: {
-      fr: 'La \'Illa est un défaut subtil (comme une erreur de narrateur, une confusion de chaînes) que seuls les experts peuvent détecter. C\'est l\'aspect le plus difficile de la science du hadith.',
-      ar: 'العلة خلل خفي (كخطأ راوٍ أو اختلاط أسانيد) لا يكتشفه إلا المتخصصون. وهو أصعب أوجه علم الحديث.',
-      en: 'The \'Illa is a subtle defect (like narrator error, chain confusion) only experts can detect. It\'s the most difficult aspect of hadith science.',
+      fr: 'Ibn Hajar (Nukhba) : « Si la méprise est découverte par les indices et la réunion des voies : c\'est le mu\'allal. » L\'absence de \'illa est l\'une des cinq conditions du sahih (Ibn as-Salah).',
+      ar: 'قال ابن حجر في النخبة: ثم الوهم: إن اطُّلع عليه بالقرائن وجمع الطرق فالمعلَّل. وعدم العلة أحد شروط الصحيح الخمسة عند ابن الصلاح.',
+      en: 'Ibn Hajar (Nukhba): "If the mistake is discovered through indications and by gathering the routes: it is the mu\'allal." The absence of an \'illa is one of the five conditions of the sahih (Ibn as-Salah).',
     },
     points: 3,
     difficulty: 'hard',
@@ -584,28 +582,28 @@ const critiqueQuestions: ExamQuestion[] = [
 ];
 
 // ============================================
-// Questions - Hadiths Célèbres (NOUVEAU)
+// Questions - Hadiths célèbres
 // ============================================
 
 const hadithsCelebresQuestions: ExamQuestion[] = [
   {
     id: 'hadith-celebre-001',
     question: {
-      fr: 'Quel hadith commence par "Les actions ne valent que par les intentions" ?',
-      ar: 'أي حديث يبدأ بـ "إنما الأعمال بالنيات"؟',
-      en: 'Which hadith begins with "Actions are judged by intentions"?',
+      fr: 'Quel hadith commence par « Les actes ne valent que par les intentions » ?',
+      ar: 'ما الحديث الذي يبدأ بـ « إنما الأعمال بالنيات »؟',
+      en: 'Which hadith begins with "Actions are only by intentions"?',
     },
     options: [
-      { id: 'a', text: { fr: 'Hadith an-Niyyah (rapporté par \'Umar)', ar: 'حديث النية (رواه عمر)', en: 'Hadith an-Niyyah (narrated by \'Umar)' } },
-      { id: 'b', text: { fr: 'Hadith Jibril', ar: 'حديث جبريل', en: 'Hadith Jibril' } },
-      { id: 'c', text: { fr: 'Hadith an-Nasiha', ar: 'حديث النصيحة', en: 'Hadith an-Nasiha' } },
-      { id: 'd', text: { fr: 'Hadith du jeûne', ar: 'حديث الصيام', en: 'Hadith of fasting' } },
+      { id: 'a', text: { fr: 'Le hadith de l\'intention, rapporté par \'Umar', ar: 'حديث النية، رواه عمر', en: 'The hadith of intention, narrated by \'Umar' } },
+      { id: 'b', text: { fr: 'Le hadith de Jibril', ar: 'حديث جبريل', en: 'The hadith of Jibril' } },
+      { id: 'c', text: { fr: 'Le hadith du bon conseil', ar: 'حديث النصيحة', en: 'The hadith of sincere advice' } },
+      { id: 'd', text: { fr: 'Le hadith du jeûne', ar: 'حديث الصيام', en: 'The hadith of fasting' } },
     ],
     correctAnswer: 0,
     explanation: {
-      fr: 'Ce hadith, rapporté par \'Umar رضي الله عنه, est l\'un des plus importants. L\'imam Shafi\'i dit qu\'il constitue un tiers de l\'Islam car toute action en dépend.',
-      ar: 'هذا الحديث، رواه عمر رضي الله عنه، من أهم الأحاديث. قال الشافعي إنه ثلث العلم لأن كل عمل يتوقف عليه.',
-      en: 'This hadith, narrated by \'Umar رضي الله عنه, is one of the most important. Imam Shafi\'i said it constitutes a third of knowledge as all actions depend on it.',
+      fr: 'C\'est le premier hadith du Sahih d\'al-Bukhari (al-Bukhari 1), rapporté par \'Umar ibn al-Khattab. Ibn Hajar (Nuzhat an-Nazar) explique qu\'il n\'a été rapporté que par \'Umar, puis par \'Alqama seul, puis par Muhammad ibn Ibrahim seul, puis par Yahya ibn Sa\'id seul : un gharib au plus haut degré d\'authenticité.',
+      ar: 'هو أول حديث في صحيح البخاري [البخاري 1]، رواه عمر بن الخطاب. وذكر ابن حجر في نزهة النظر أنه تفرد به عمر، ثم علقمة عن عمر، ثم محمد بن إبراهيم عن علقمة، ثم يحيى بن سعيد عن محمد: غريب في أعلى الصحة.',
+      en: 'It is the first hadith of Sahih al-Bukhari (al-Bukhari 1), narrated by \'Umar ibn al-Khattab. Ibn Hajar (Nuzhat an-Nazar) explains that only \'Umar reported it, then \'Alqama alone, then Muhammad ibn Ibrahim alone, then Yahya ibn Sa\'id alone: a gharib at the highest level of authenticity.',
     },
     points: 2,
     difficulty: 'easy',
@@ -614,8 +612,8 @@ const hadithsCelebresQuestions: ExamQuestion[] = [
   {
     id: 'hadith-celebre-002',
     question: {
-      fr: 'Dans le hadith de Jibril, combien de piliers de l\'Islam sont mentionnés ?',
-      ar: 'في حديث جبريل، كم ركنًا من أركان الإسلام ذُكر؟',
+      fr: 'Dans le hadith de Jibril, combien de piliers de l\'Islam sont cités ?',
+      ar: 'كم ركنًا للإسلام في حديث جبريل؟',
       en: 'In the hadith of Jibril, how many pillars of Islam are mentioned?',
     },
     options: [
@@ -626,9 +624,9 @@ const hadithsCelebresQuestions: ExamQuestion[] = [
     ],
     correctAnswer: 2,
     explanation: {
-      fr: 'Le hadith de Jibril enseigne les 5 piliers de l\'Islam (Shahada, Salat, Zakat, Siyam, Hajj), les 6 piliers de l\'Iman, et le concept d\'Ihsan.',
-      ar: 'حديث جبريل يعلّم أركان الإسلام الخمسة (الشهادة، الصلاة، الزكاة، الصيام، الحج)، وأركان الإيمان الستة، ومفهوم الإحسان.',
-      en: 'The hadith of Jibril teaches the 5 pillars of Islam (Shahada, Salat, Zakat, Siyam, Hajj), the 6 pillars of Iman, and the concept of Ihsan.',
+      fr: '« L\'Islam, c\'est que tu attestes qu\'il n\'y a de divinité qu\'Allah et que Muhammad est le Messager d\'Allah, que tu accomplisses la prière, que tu acquittes la zakat, que tu jeûnes Ramadan et que tu fasses le pèlerinage à la Maison si tu en as les moyens » (Muslim 8).',
+      ar: '« الْإِسْلَامُ أَنْ تَشْهَدَ أَنْ لَا إِلَهَ إِلَّا اللَّهُ وَأَنَّ مُحَمَّدًا رَسُولُ اللَّهِ وَتُقِيمَ الصَّلَاةَ وَتُؤْتِيَ الزَّكَاةَ وَتَصُومَ رَمَضَانَ وَتَحُجَّ الْبَيْتَ » [مسلم 8].',
+      en: '"Islam is that you testify that there is no god but Allah and that Muhammad is the Messenger of Allah, that you establish the prayer, pay the zakat, fast Ramadan and make the pilgrimage to the House if you are able" (Muslim 8).',
     },
     points: 2,
     difficulty: 'easy',
@@ -637,21 +635,21 @@ const hadithsCelebresQuestions: ExamQuestion[] = [
   {
     id: 'hadith-celebre-003',
     question: {
-      fr: 'Quelle est la définition de l\'Ihsan selon le hadith de Jibril ?',
-      ar: 'ما تعريف الإحسان حسب حديث جبريل؟',
-      en: 'What is the definition of Ihsan according to the hadith of Jibril?',
+      fr: 'Quelle est la définition de l\'ihsan dans le hadith de Jibril ?',
+      ar: 'ما تعريف الإحسان في حديث جبريل؟',
+      en: 'What is the definition of ihsan in the hadith of Jibril?',
     },
     options: [
-      { id: 'a', text: { fr: 'Faire beaucoup de bonnes actions', ar: 'فعل كثير من الحسنات', en: 'Doing many good deeds' } },
-      { id: 'b', text: { fr: 'Adorer Allah comme si tu Le voyais ; si tu ne Le vois pas, sache qu\'Il te voit', ar: 'أن تعبد الله كأنك تراه، فإن لم تكن تراه فإنه يراك', en: 'Worship Allah as if you see Him; if you don\'t see Him, know that He sees you' } },
-      { id: 'c', text: { fr: 'Donner beaucoup en charité', ar: 'إعطاء الكثير في الصدقة', en: 'Giving a lot in charity' } },
-      { id: 'd', text: { fr: 'Prier toute la nuit', ar: 'الصلاة طوال الليل', en: 'Praying all night' } },
+      { id: 'a', text: { fr: 'Faire beaucoup de bonnes actions', ar: 'الإكثار من الأعمال الصالحة', en: 'Doing many good deeds' } },
+      { id: 'b', text: { fr: 'Adorer Allah comme si tu Le voyais ; si tu ne Le vois pas, Lui te voit', ar: 'أن تعبد الله كأنك تراه، فإن لم تكن تراه فإنه يراك', en: 'To worship Allah as if you see Him; and if you do not see Him, He sees you' } },
+      { id: 'c', text: { fr: 'Donner beaucoup en aumône', ar: 'كثرة الصدقة', en: 'Giving much in charity' } },
+      { id: 'd', text: { fr: 'Prier toute la nuit', ar: 'قيام الليل كله', en: 'Praying the whole night' } },
     ],
     correctAnswer: 1,
     explanation: {
-      fr: 'L\'Ihsan est le plus haut niveau de la religion. C\'est l\'excellence dans l\'adoration, où le croyant a pleine conscience de la présence divine.',
-      ar: 'الإحسان أعلى مراتب الدين. وهو الإتقان في العبادة، حيث يستشعر المؤمن الحضور الإلهي.',
-      en: 'Ihsan is the highest level of religion. It\'s excellence in worship, where the believer has full consciousness of divine presence.',
+      fr: 'C\'est la réponse du Prophète ﷺ à Jibril : « Que tu adores Allah comme si tu Le voyais ; et si tu ne Le vois pas, Lui te voit » (Muslim 8).',
+      ar: 'جواب النبي ﷺ لجبريل: « أَنْ تَعْبُدَ اللَّهَ كَأَنَّكَ تَرَاهُ فَإِنْ لَمْ تَكُنْ تَرَاهُ فَإِنَّهُ يَرَاكَ » [مسلم 8].',
+      en: 'The Prophet\'s ﷺ answer to Jibril: "That you worship Allah as if you see Him; and if you do not see Him, He sees you" (Muslim 8).',
     },
     points: 2,
     difficulty: 'medium',
@@ -660,21 +658,21 @@ const hadithsCelebresQuestions: ExamQuestion[] = [
   {
     id: 'hadith-celebre-004',
     question: {
-      fr: '"La religion, c\'est le bon conseil (an-Nasiha)." Envers qui le Prophète ﷺ a-t-il mentionné le conseil ?',
-      ar: '"الدين النصيحة." لمن ذكر النبي ﷺ النصيحة؟',
-      en: '"Religion is sincere advice (an-Nasiha)." To whom did the Prophet ﷺ mention advice?',
+      fr: '« La religion, c\'est le bon conseil (an-nasiha). » Envers qui le Prophète ﷺ l\'a-t-il précisé ?',
+      ar: '« الدين النصيحة »: لمن ذكرها النبي ﷺ؟',
+      en: '"Religion is sincere advice (an-nasiha)." To whom did the Prophet ﷺ specify it?',
     },
     options: [
       { id: 'a', text: { fr: 'Les gouvernants uniquement', ar: 'الحكام فقط', en: 'Rulers only' } },
-      { id: 'b', text: { fr: 'Allah, Son Livre, Son Messager, les dirigeants musulmans, et les musulmans en général', ar: 'لله، ولكتابه، ولرسوله، ولأئمة المسلمين وعامتهم', en: 'Allah, His Book, His Messenger, Muslim leaders, and Muslims in general' } },
-      { id: 'c', text: { fr: 'La famille seulement', ar: 'العائلة فقط', en: 'Family only' } },
+      { id: 'b', text: { fr: 'Allah, Son Livre, Son Messager, les dirigeants des musulmans et l\'ensemble des musulmans', ar: 'لله ولكتابه ولرسوله ولأئمة المسلمين وعامتهم', en: 'Allah, His Book, His Messenger, the leaders of the Muslims and the Muslims in general' } },
+      { id: 'c', text: { fr: 'La famille seulement', ar: 'الأهل فقط', en: 'Family only' } },
       { id: 'd', text: { fr: 'Les non-musulmans', ar: 'غير المسلمين', en: 'Non-Muslims' } },
     ],
     correctAnswer: 1,
     explanation: {
-      fr: 'Le conseil est dû à 5 catégories : Allah (adorer sincèrement), Son Livre (le réciter et appliquer), Son Messager (suivre sa Sunna), les dirigeants (les conseiller), et les musulmans (les aimer et les aider).',
-      ar: 'النصيحة لخمسة: لله (عبادته بإخلاص)، ولكتابه (تلاوته وتطبيقه)، ولرسوله (اتباع سنته)، ولأئمة المسلمين (نصحهم)، وللمسلمين (محبتهم ومساعدتهم).',
-      en: 'Advice is due to 5 categories: Allah (worship sincerely), His Book (recite and apply), His Messenger (follow his Sunnah), leaders (advise them), and Muslims (love and help them).',
+      fr: '« La religion, c\'est le bon conseil. » Nous avons dit : envers qui ? Il dit : « Envers Allah, Son Livre, Son Messager, les dirigeants des musulmans et l\'ensemble des musulmans » (Muslim 55).',
+      ar: '« الدِّينُ النَّصِيحَةُ »، قلنا: لمن؟ قال: « لِلَّهِ وَلِكِتَابِهِ وَلِرَسُولِهِ وَلِأَئِمَّةِ الْمُسْلِمِينَ وَعَامَّتِهِمْ » [مسلم 55].',
+      en: '"Religion is sincere advice." We said: to whom? He said: "To Allah, His Book, His Messenger, the leaders of the Muslims and the Muslims in general" (Muslim 55).',
     },
     points: 2,
     difficulty: 'medium',
@@ -683,21 +681,21 @@ const hadithsCelebresQuestions: ExamQuestion[] = [
   {
     id: 'hadith-celebre-005',
     question: {
-      fr: '"Laisse ce qui te fait douter pour ce qui ne te fait pas douter." Quel principe ce hadith enseigne-t-il ?',
-      ar: '"دع ما يريبك إلى ما لا يريبك." ما المبدأ الذي يعلمه هذا الحديث؟',
-      en: '"Leave what makes you doubt for what doesn\'t." What principle does this hadith teach?',
+      fr: '« Laisse ce qui te fait douter pour ce qui ne te fait pas douter. » Quel principe ce hadith enseigne-t-il ?',
+      ar: '« دع ما يريبك إلى ما لا يريبك »: ماذا يعلِّمنا هذا الحديث؟',
+      en: '"Leave what makes you doubt for what does not make you doubt." What principle does this hadith teach?',
     },
     options: [
-      { id: 'a', text: { fr: 'La Wara\' (scrupule religieux) et la prudence dans les affaires douteuses', ar: 'الورع والحذر في الأمور المشتبهة', en: 'Wara\' (religious scrupulousness) and caution in doubtful matters' } },
-      { id: 'b', text: { fr: 'Éviter tout ce qui est halal', ar: 'تجنب كل ما هو حلال', en: 'Avoid everything halal' } },
-      { id: 'c', text: { fr: 'Ne jamais prendre de décision', ar: 'عدم اتخاذ قرار أبدًا', en: 'Never make decisions' } },
-      { id: 'd', text: { fr: 'Suivre ses désirs', ar: 'اتباع الأهواء', en: 'Follow one\'s desires' } },
+      { id: 'a', text: { fr: 'La prudence face à ce qui est douteux', ar: 'الاحتياط فيما يُشكُّ فيه', en: 'Caution regarding what is doubtful' } },
+      { id: 'b', text: { fr: 'Éviter tout ce qui est licite', ar: 'اجتناب الحلال كله', en: 'Avoiding everything lawful' } },
+      { id: 'c', text: { fr: 'Ne jamais prendre de décision', ar: 'ترك اتخاذ القرار', en: 'Never making a decision' } },
+      { id: 'd', text: { fr: 'Suivre ses désirs', ar: 'اتباع الهوى', en: 'Following one\'s desires' } },
     ],
     correctAnswer: 0,
     explanation: {
-      fr: 'Ce hadith enseigne la Wara\' : éviter le douteux pour protéger sa religion. C\'est lié au hadith sur le halal, haram et les zones grises.',
-      ar: 'يعلم هذا الحديث الورع: تجنب المشتبهات لحماية الدين. وهو مرتبط بحديث الحلال والحرام والشبهات.',
-      en: 'This hadith teaches Wara\': avoiding doubtful matters to protect one\'s religion. It\'s linked to the hadith about halal, haram, and grey areas.',
+      fr: 'At-Tirmidhi 2518 (jugé sahih par Ahmad Shakir et al-Albani). Dans le même sens : « Le licite est clair et l\'illicite est clair, et entre les deux il y a des choses ambiguës que beaucoup de gens ne connaissent pas » (al-Bukhari 52).',
+      ar: '« دَعْ مَا يَرِيبُكَ إِلَى مَا لَا يَرِيبُكَ » [الترمذي 2518]، صححه أحمد شاكر والألباني. وفي معناه: « الْحَلَالُ بَيِّنٌ وَالْحَرَامُ بَيِّنٌ، وَبَيْنَهُمَا مُشَبَّهَاتٌ لَا يَعْلَمُهَا كَثِيرٌ مِنَ النَّاسِ » [البخاري 52].',
+      en: 'At-Tirmidhi 2518 (graded sahih by Ahmad Shakir and al-Albani). In the same sense: "The lawful is clear and the unlawful is clear, and between them are ambiguous matters that many people do not know" (al-Bukhari 52).',
     },
     points: 2,
     difficulty: 'medium',
@@ -706,21 +704,21 @@ const hadithsCelebresQuestions: ExamQuestion[] = [
   {
     id: 'hadith-celebre-006',
     question: {
-      fr: '"Le fort n\'est pas celui qui terrasse les gens, mais celui qui se maîtrise lors de la colère." Ce hadith concerne quel sujet ?',
-      ar: '"ليس الشديد بالصُّرَعة، إنما الشديد الذي يملك نفسه عند الغضب." هذا الحديث يتعلق بأي موضوع؟',
-      en: '"The strong is not the one who wrestles people down, but the one who controls himself in anger." This hadith is about?',
+      fr: '« Le fort n\'est pas celui qui terrasse les gens ; le fort est celui qui se maîtrise dans la colère. » De quoi parle ce hadith ?',
+      ar: '« ليس الشديد بالصرعة »: عمَّ يتحدث هذا الحديث؟',
+      en: '"The strong one is not the one who overpowers people; the strong one is he who controls himself when angry." What is this hadith about?',
     },
     options: [
-      { id: 'a', text: { fr: 'La force physique', ar: 'القوة الجسدية', en: 'Physical strength' } },
-      { id: 'b', text: { fr: 'La maîtrise de soi et la gestion de la colère', ar: 'ضبط النفس وإدارة الغضب', en: 'Self-control and anger management' } },
-      { id: 'c', text: { fr: 'Les arts martiaux', ar: 'الفنون القتالية', en: 'Martial arts' } },
-      { id: 'd', text: { fr: 'Le sport', ar: 'الرياضة', en: 'Sports' } },
+      { id: 'a', text: { fr: 'La force physique', ar: 'القوة البدنية', en: 'Physical strength' } },
+      { id: 'b', text: { fr: 'La maîtrise de soi dans la colère', ar: 'ملك النفس عند الغضب', en: 'Self-control in anger' } },
+      { id: 'c', text: { fr: 'Les arts martiaux', ar: 'فنون القتال', en: 'Martial arts' } },
+      { id: 'd', text: { fr: 'Le sport', ar: 'الرياضة', en: 'Sport' } },
     ],
     correctAnswer: 1,
     explanation: {
-      fr: 'Ce hadith redéfinit la vraie force : c\'est la maîtrise de soi, pas la force physique. Le croyant doit contrôler sa colère.',
-      ar: 'يعيد هذا الحديث تعريف القوة الحقيقية: ضبط النفس، لا القوة الجسدية. يجب على المؤمن التحكم في غضبه.',
-      en: 'This hadith redefines true strength: it\'s self-control, not physical power. The believer must control their anger.',
+      fr: '« Le fort n\'est pas celui qui terrasse les gens ; le fort est celui qui se maîtrise dans la colère » (al-Bukhari 6114).',
+      ar: '« لَيْسَ الشَّدِيدُ بِالصُّرَعَةِ، إِنَّمَا الشَّدِيدُ الَّذِي يَمْلِكُ نَفْسَهُ عِنْدَ الْغَضَبِ » [البخاري 6114].',
+      en: '"The strong one is not the one who overpowers people; the strong one is he who controls himself when angry" (al-Bukhari 6114).',
     },
     points: 2,
     difficulty: 'easy',
@@ -729,21 +727,21 @@ const hadithsCelebresQuestions: ExamQuestion[] = [
   {
     id: 'hadith-celebre-007',
     question: {
-      fr: '"Aucun de vous ne croit vraiment tant qu\'il n\'aime pas pour son frère ce qu\'il aime pour lui-même." Ce hadith enseigne quel principe ?',
-      ar: '"لا يؤمن أحدكم حتى يحب لأخيه ما يحب لنفسه." ما المبدأ الذي يعلمه هذا الحديث؟',
-      en: '"None of you truly believes until he loves for his brother what he loves for himself." What principle does this teach?',
+      fr: '« Aucun de vous ne croit vraiment tant qu\'il n\'aime pas pour son frère ce qu\'il aime pour lui-même. » Quel principe ce hadith enseigne-t-il ?',
+      ar: '« لا يؤمن أحدكم حتى يحب لأخيه ما يحب لنفسه »: ماذا يعلِّمنا؟',
+      en: '"None of you truly believes until he loves for his brother what he loves for himself." What principle does this hadith teach?',
     },
     options: [
       { id: 'a', text: { fr: 'L\'égoïsme', ar: 'الأنانية', en: 'Selfishness' } },
-      { id: 'b', text: { fr: 'La fraternité islamique et l\'altruisme', ar: 'الأخوة الإسلامية والإيثار', en: 'Islamic brotherhood and altruism' } },
-      { id: 'c', text: { fr: 'La compétition', ar: 'المنافسة', en: 'Competition' } },
+      { id: 'b', text: { fr: 'La fraternité : vouloir pour son frère le bien qu\'on veut pour soi', ar: 'الأخوة: أن تحب لأخيك ما تحب لنفسك', en: 'Brotherhood: wanting for your brother the good you want for yourself' } },
+      { id: 'c', text: { fr: 'La compétition', ar: 'التنافس', en: 'Competition' } },
       { id: 'd', text: { fr: 'L\'isolement', ar: 'العزلة', en: 'Isolation' } },
     ],
     correctAnswer: 1,
     explanation: {
-      fr: 'Ce hadith établit la fraternité islamique. La foi complète inclut l\'amour du bien pour les autres. C\'est un signe de foi parfaite.',
-      ar: 'يؤسس هذا الحديث للأخوة الإسلامية. الإيمان الكامل يشمل حب الخير للآخرين. وهو علامة كمال الإيمان.',
-      en: 'This hadith establishes Islamic brotherhood. Complete faith includes loving good for others. It\'s a sign of perfect faith.',
+      fr: '« Aucun de vous ne croit vraiment tant qu\'il n\'aime pas pour son frère ce qu\'il aime pour lui-même » (al-Bukhari 13).',
+      ar: '« لَا يُؤْمِنُ أَحَدُكُمْ حَتَّى يُحِبَّ لِأَخِيهِ مَا يُحِبُّ لِنَفْسِهِ » [البخاري 13].',
+      en: '"None of you truly believes until he loves for his brother what he loves for himself" (al-Bukhari 13).',
     },
     points: 2,
     difficulty: 'easy',
@@ -752,21 +750,21 @@ const hadithsCelebresQuestions: ExamQuestion[] = [
   {
     id: 'hadith-celebre-008',
     question: {
-      fr: '"Attache ta chamelle, puis remets-toi en Allah." Ce hadith enseigne quel équilibre ?',
-      ar: '"اعقلها وتوكل." هذا الحديث يعلم أي توازن؟',
-      en: '"Tie your camel, then put your trust in Allah." This hadith teaches what balance?',
+      fr: '« Si vous placiez votre confiance en Allah comme il se doit, Il vous nourrirait comme Il nourrit les oiseaux : ils partent le matin le ventre vide et reviennent le soir rassasiés. » Que nous apprend ce hadith ?',
+      ar: '« لو أنكم كنتم توكلون على الله حق توكله لرزقتم كما ترزق الطير »: ماذا يعلِّمنا هذا الحديث؟',
+      en: '"If you relied on Allah as He should be relied upon, He would provide for you as He provides for the birds: they go out hungry in the morning and return full in the evening." What does this hadith teach?',
     },
     options: [
-      { id: 'a', text: { fr: 'Aucun effort n\'est nécessaire', ar: 'لا يلزم أي جهد', en: 'No effort is needed' } },
-      { id: 'b', text: { fr: 'L\'équilibre entre prendre les moyens (Asbab) et le Tawakkul (confiance en Allah)', ar: 'التوازن بين الأخذ بالأسباب والتوكل على الله', en: 'Balance between taking means (Asbab) and Tawakkul (trust in Allah)' } },
-      { id: 'c', text: { fr: 'Se fier uniquement à ses efforts', ar: 'الاعتماد على الجهد فقط', en: 'Rely only on one\'s efforts' } },
-      { id: 'd', text: { fr: 'Ignorer les moyens matériels', ar: 'تجاهل الوسائل المادية', en: 'Ignore material means' } },
+      { id: 'a', text: { fr: 'Que l\'effort ne sert à rien', ar: 'أن السعي لا فائدة منه', en: 'That effort is useless' } },
+      { id: 'b', text: { fr: 'La confiance en Allah (tawakkul) : l\'oiseau part le matin chercher sa subsistance, et Allah le nourrit', ar: 'التوكل على الله: الطير تغدو في طلب رزقها والله يرزقها', en: 'Reliance on Allah (tawakkul): the bird goes out in the morning seeking its provision, and Allah provides for it' } },
+      { id: 'c', text: { fr: 'Qu\'il faut se fier à ses seuls efforts', ar: 'الاعتماد على السعي وحده', en: 'That one should rely on one\'s efforts alone' } },
+      { id: 'd', text: { fr: 'Qu\'il faut cesser de travailler', ar: 'ترك العمل', en: 'That one should stop working' } },
     ],
     correctAnswer: 1,
     explanation: {
-      fr: 'Le Tawakkul vrai n\'est pas la passivité. On doit prendre tous les moyens permis, puis s\'en remettre à Allah pour le résultat.',
-      ar: 'التوكل الحقيقي ليس السلبية. يجب الأخذ بجميع الأسباب المشروعة، ثم التوكل على الله في النتيجة.',
-      en: 'True Tawakkul is not passivity. One must take all permitted means, then rely on Allah for the outcome.',
+      fr: 'At-Tirmidhi 2344 (« hasan sahih » selon at-Tirmidhi ; sahih pour Ahmad Shakir et al-Albani). La phrase « Attache-la et remets-toi en Allah » (at-Tirmidhi 2517) n\'est pas retenue : at-Tirmidhi la dit gharib et rapporte que Yahya la jugeait munkar.',
+      ar: '« لَوْ أَنَّكُمْ كُنْتُمْ تَوَكَّلُونَ عَلَى اللَّهِ حَقَّ تَوَكُّلِهِ لَرُزِقْتُمْ كَمَا تُرْزَقُ الطَّيْرُ تَغْدُو خِمَاصًا وَتَرُوحُ بِطَانًا » [الترمذي 2344]، وقال: حسن صحيح. ولم نذكر حديث اعقلها وتوكل [الترمذي 2517]: قال الترمذي إنه غريب، ونقل عن يحيى أنه منكر.',
+      en: 'At-Tirmidhi 2344 ("hasan sahih" according to at-Tirmidhi; sahih for Ahmad Shakir and al-Albani). The phrase "Tie it and rely on Allah" (at-Tirmidhi 2517) is not used: at-Tirmidhi calls it gharib and reports that Yahya judged it munkar.',
     },
     points: 2,
     difficulty: 'medium',
@@ -775,28 +773,28 @@ const hadithsCelebresQuestions: ExamQuestion[] = [
 ];
 
 // ============================================
-// Questions - Types de Faiblesses Détaillés (Phase 4)
+// Questions - Types de faiblesses
 // ============================================
 
 const typesFaiblessesQuestions: ExamQuestion[] = [
   {
     id: 'hadith-faiblesse-001',
     question: {
-      fr: 'Qu\'est-ce qu\'un hadith "Munkar" ?',
-      ar: 'ما هو الحديث المنكر؟',
-      en: 'What is a "Munkar" hadith?',
+      fr: 'Qu\'est-ce qu\'un hadith munkar ?',
+      ar: 'ما الحديث المنكر؟',
+      en: 'What is a munkar hadith?',
     },
     options: [
-      { id: 'a', text: { fr: 'Un hadith rapporté par un narrateur faible qui contredit un narrateur fiable', ar: 'حديث رواه ضعيف مخالفًا للثقة', en: 'A hadith narrated by a weak narrator contradicting a reliable one' } },
-      { id: 'b', text: { fr: 'Un hadith très court', ar: 'حديث قصير جدًا', en: 'A very short hadith' } },
-      { id: 'c', text: { fr: 'Un hadith sur le jihad', ar: 'حديث عن الجهاد', en: 'A hadith about jihad' } },
-      { id: 'd', text: { fr: 'Un hadith Mutawatir', ar: 'حديث متواتر', en: 'A Mutawatir hadith' } },
+      { id: 'a', text: { fr: 'Le récit d\'un transmetteur faible qui contredit un transmetteur plus solide', ar: 'رواية الضعيف مخالفًا لمن هو أرجح منه', en: 'The report of a weak transmitter who contradicts a stronger one' } },
+      { id: 'b', text: { fr: 'Un hadith très court', ar: 'حديث قصير جدًّا', en: 'A very short hadith' } },
+      { id: 'c', text: { fr: 'Un hadith sur le combat', ar: 'حديث في الجهاد', en: 'A hadith about fighting' } },
+      { id: 'd', text: { fr: 'Un hadith mutawatir', ar: 'حديث متواتر', en: 'A mutawatir hadith' } },
     ],
     correctAnswer: 0,
     explanation: {
-      fr: 'Le Munkar est quand un narrateur faible rapporte quelque chose qui contredit ce que les narrateurs fiables ont transmis. C\'est une forme de hadith rejeté.',
-      ar: 'المنكر هو ما رواه الضعيف مخالفًا للثقات. وهو من أنواع الحديث المردود.',
-      en: 'Munkar is when a weak narrator reports something contradicting what reliable narrators transmitted. It\'s a form of rejected hadith.',
+      fr: 'Ibn Hajar (Nukhba) : « Si la contradiction s\'accompagne de faiblesse, le préféré est le ma\'ruf, et son opposé est le munkar. »',
+      ar: 'قال ابن حجر في النخبة: وإن وقعت المخالفة مع الضعف فالراجح المعروف، ومقابله المنكر.',
+      en: 'Ibn Hajar (Nukhba): "If the contradiction comes with weakness, the preferred one is the ma\'ruf, and its opposite is the munkar."',
     },
     points: 3,
     difficulty: 'hard',
@@ -805,21 +803,21 @@ const typesFaiblessesQuestions: ExamQuestion[] = [
   {
     id: 'hadith-faiblesse-002',
     question: {
-      fr: 'Qu\'est-ce qu\'un hadith "Shadh" (anomalous) ?',
-      ar: 'ما هو الحديث الشاذ؟',
-      en: 'What is a "Shadh" (anomalous) hadith?',
+      fr: 'Qu\'est-ce qu\'un hadith shadhdh (anormal) ?',
+      ar: 'ما الحديث الشاذ؟',
+      en: 'What is a shadhdh (anomalous) hadith?',
     },
     options: [
-      { id: 'a', text: { fr: 'Un hadith rapporté par un seul Compagnon', ar: 'حديث رواه صحابي واحد', en: 'A hadith narrated by one Companion' } },
-      { id: 'b', text: { fr: 'Un hadith où un narrateur fiable contredit des narrateurs plus fiables ou plus nombreux', ar: 'حديث خالف فيه الثقة من هو أوثق أو أكثر عددًا', en: 'A hadith where a reliable narrator contradicts more reliable or numerous narrators' } },
-      { id: 'c', text: { fr: 'Un hadith inventé', ar: 'حديث موضوع', en: 'A fabricated hadith' } },
+      { id: 'a', text: { fr: 'Un hadith rapporté par un seul Compagnon', ar: 'حديث رواه صحابي واحد', en: 'A hadith reported by a single Companion' } },
+      { id: 'b', text: { fr: 'Le récit d\'un transmetteur fiable contredit par un plus solide que lui', ar: 'رواية الثقة مخالفًا لمن هو أرجح منه', en: 'The report of a reliable transmitter contradicted by someone more solid' } },
+      { id: 'c', text: { fr: 'Un hadith inventé', ar: 'حديث مكذوب', en: 'An invented hadith' } },
       { id: 'd', text: { fr: 'Un hadith long', ar: 'حديث طويل', en: 'A long hadith' } },
     ],
     correctAnswer: 1,
     explanation: {
-      fr: 'Le Shadh est quand un narrateur fiable rapporte quelque chose de différent de ce que rapportent des narrateurs plus fiables ou plus nombreux. Imam Shafi\'i a défini ce terme.',
-      ar: 'الشاذ ما رواه الثقة مخالفًا لمن هو أوثق منه أو أكثر عددًا. والإمام الشافعي هو من عرّف هذا المصطلح.',
-      en: 'Shadh is when a reliable narrator reports something different from what more reliable or numerous narrators report. Imam Shafi\'i defined this term.',
+      fr: 'Ibn Hajar (Nukhba) : « S\'il est contredit par plus solide : le préféré est le mahfuz, et son opposé le shadhdh. » L\'absence d\'anomalie est l\'une des cinq conditions du sahih.',
+      ar: 'قال ابن حجر في النخبة: فإن خولف بأرجح فالراجح المحفوظ، ومقابله الشاذ. وعدم الشذوذ أحد شروط الصحيح الخمسة.',
+      en: 'Ibn Hajar (Nukhba): "If he is contradicted by someone more solid: the preferred one is the mahfuz, and its opposite the shadhdh." The absence of anomaly is one of the five conditions of the sahih.',
     },
     points: 3,
     difficulty: 'hard',
@@ -828,21 +826,21 @@ const typesFaiblessesQuestions: ExamQuestion[] = [
   {
     id: 'hadith-faiblesse-003',
     question: {
-      fr: 'Qu\'est-ce qu\'un hadith "Mu\'allaq" (suspendu) ?',
-      ar: 'ما هو الحديث المعلق؟',
-      en: 'What is a "Mu\'allaq" (suspended) hadith?',
+      fr: 'Qu\'est-ce qu\'un hadith mu\'allaq (suspendu) ?',
+      ar: 'ما الحديث المعلَّق؟',
+      en: 'What is a mu\'allaq (suspended) hadith?',
     },
     options: [
-      { id: 'a', text: { fr: 'Un hadith dont le début de la chaîne (du côté du compilateur) est manquant', ar: 'حديث حُذف من أول إسناده راوٍ أو أكثر من جهة المصنف', en: 'A hadith where the beginning of the chain (compiler side) is missing' } },
-      { id: 'b', text: { fr: 'Un hadith très authentique', ar: 'حديث صحيح جدًا', en: 'A very authentic hadith' } },
-      { id: 'c', text: { fr: 'Un hadith sur la prière', ar: 'حديث عن الصلاة', en: 'A hadith about prayer' } },
-      { id: 'd', text: { fr: 'Un hadith du Prophète enfant', ar: 'حديث من طفولة النبي', en: 'A hadith from the Prophet\'s childhood' } },
+      { id: 'a', text: { fr: 'Un hadith dont le début de la chaîne, du côté de l\'auteur, manque', ar: 'ما سقط من مبادئ سنده من جهة المصنف', en: 'A hadith whose chain is missing at the beginning, on the author\'s side' } },
+      { id: 'b', text: { fr: 'Un hadith très authentique', ar: 'حديث صحيح جدًّا', en: 'A very authentic hadith' } },
+      { id: 'c', text: { fr: 'Un hadith sur la prière', ar: 'حديث في الصلاة', en: 'A hadith about prayer' } },
+      { id: 'd', text: { fr: 'Un hadith de l\'enfance du Prophète', ar: 'حديث عن طفولة النبي', en: 'A hadith about the Prophet\'s childhood' } },
     ],
     correctAnswer: 0,
     explanation: {
-      fr: 'Le Mu\'allaq a une ou plusieurs personnes supprimées au début de la chaîne. Bukhari en a utilisé dans les titres de chapitres (Ta\'aliq) mais son texte principal reste connecté.',
-      ar: 'المعلق ما حُذف من أول إسناده راوٍ فأكثر. واستخدمه البخاري في تراجم الأبواب لكن متنه الأصلي متصل.',
-      en: 'Mu\'allaq has one or more people removed from the beginning of the chain. Bukhari used them in chapter headings but his main text remains connected.',
+      fr: 'Ibn Hajar (Nukhba) : la chute « au début de la chaîne, du côté de l\'auteur » donne le mu\'allaq. Ibn as-Salah relève qu\'al-Bukhari en met dans les titres de ses chapitres, alors que le livre de Muslim, après son introduction, ne contient que le hadith authentique présenté à la suite.',
+      ar: 'قال ابن حجر في النخبة: فالسقط إما أن يكون من مبادئ السند من مصنِّف… فالأول: المعلَّق. وذكر ابن الصلاح أن في تراجم أبواب البخاري أشياء لم يسندها، وأن كتاب مسلم ليس فيه بعد خطبته إلا الحديث الصحيح مسرودًا.',
+      en: 'Ibn Hajar (Nukhba): a gap "at the beginning of the chain, on the author\'s side" gives the mu\'allaq. Ibn as-Salah notes that al-Bukhari places such reports in his chapter titles, whereas Muslim\'s book, after its introduction, contains only authentic hadith set out in sequence.',
     },
     points: 3,
     difficulty: 'hard',
@@ -851,21 +849,21 @@ const typesFaiblessesQuestions: ExamQuestion[] = [
   {
     id: 'hadith-faiblesse-004',
     question: {
-      fr: 'Qu\'est-ce qu\'un hadith "Mu\'dal" ?',
-      ar: 'ما هو الحديث المعضل؟',
-      en: 'What is a "Mu\'dal" hadith?',
+      fr: 'Qu\'est-ce qu\'un hadith mu\'dal ?',
+      ar: 'ما الحديث المعضل؟',
+      en: 'What is a mu\'dal hadith?',
     },
     options: [
-      { id: 'a', text: { fr: 'Un hadith avec un seul narrateur manquant', ar: 'حديث سقط منه راوٍ واحد', en: 'A hadith with one missing narrator' } },
-      { id: 'b', text: { fr: 'Un hadith avec deux narrateurs consécutifs ou plus manquants dans la chaîne', ar: 'حديث سقط من إسناده راويان متتاليان فأكثر', en: 'A hadith with two or more consecutive narrators missing in the chain' } },
-      { id: 'c', text: { fr: 'Un hadith Sahih', ar: 'حديث صحيح', en: 'A Sahih hadith' } },
-      { id: 'd', text: { fr: 'Un hadith difficile à comprendre', ar: 'حديث صعب الفهم', en: 'A difficult hadith to understand' } },
+      { id: 'a', text: { fr: 'Un hadith où un seul transmetteur manque', ar: 'ما سقط منه راوٍ واحد', en: 'A hadith with only one transmitter missing' } },
+      { id: 'b', text: { fr: 'Un hadith où deux transmetteurs ou plus manquent à la suite', ar: 'ما سقط منه اثنان فصاعدًا على التوالي', en: 'A hadith with two or more transmitters missing in a row' } },
+      { id: 'c', text: { fr: 'Un hadith sahih', ar: 'حديث صحيح', en: 'A sahih hadith' } },
+      { id: 'd', text: { fr: 'Un hadith difficile à comprendre', ar: 'حديث صعب الفهم', en: 'A hadith that is hard to understand' } },
     ],
     correctAnswer: 1,
     explanation: {
-      fr: 'Le Mu\'dal a au moins deux narrateurs consécutifs manquants. C\'est plus faible que le Munqati\' (un seul manquant) et le Mursal (Compagnon manquant).',
-      ar: 'المعضل سقط من إسناده اثنان فأكثر على التوالي. وهو أضعف من المنقطع (واحد) والمرسل (الصحابي).',
-      en: 'Mu\'dal has at least two consecutive narrators missing. It\'s weaker than Munqati\' (one missing) and Mursal (Companion missing).',
+      fr: 'Ibn Hajar (Nukhba) : quand la chute est au milieu, « si elle porte sur deux transmetteurs ou plus à la suite, c\'est le mu\'dal ; sinon, c\'est le munqati\' ».',
+      ar: 'قال ابن حجر في النخبة: والثالث: إن كان باثنين فصاعدًا مع التوالي فهو المعضل، وإلا فالمنقطع.',
+      en: 'Ibn Hajar (Nukhba): when the gap is elsewhere, "if it is two or more transmitters in a row, it is the mu\'dal; otherwise, it is the munqati\'".',
     },
     points: 3,
     difficulty: 'hard',
@@ -874,21 +872,21 @@ const typesFaiblessesQuestions: ExamQuestion[] = [
   {
     id: 'hadith-faiblesse-005',
     question: {
-      fr: 'Qu\'est-ce qu\'un hadith "Mudraj" (interpolé) ?',
-      ar: 'ما هو الحديث المدرج؟',
-      en: 'What is a "Mudraj" (interpolated) hadith?',
+      fr: 'Qu\'est-ce qu\'un hadith mudraj (interpolé) ?',
+      ar: 'ما الحديث المدرج؟',
+      en: 'What is a mudraj (interpolated) hadith?',
     },
     options: [
-      { id: 'a', text: { fr: 'Un hadith où un narrateur a ajouté des mots qui ne font pas partie du hadith original', ar: 'حديث أُدرجت فيه كلمات ليست من الحديث الأصلي', en: 'A hadith where a narrator added words not part of the original hadith' } },
-      { id: 'b', text: { fr: 'Un hadith très long', ar: 'حديث طويل جدًا', en: 'A very long hadith' } },
+      { id: 'a', text: { fr: 'Un hadith où l\'on a mêlé ce qui n\'en fait pas partie, dans la chaîne ou dans le texte', ar: 'ما أُدخل فيه ما ليس منه، في الإسناد أو في المتن', en: 'A hadith into which something not part of it was mixed, in the chain or in the text' } },
+      { id: 'b', text: { fr: 'Un hadith très long', ar: 'حديث طويل جدًّا', en: 'A very long hadith' } },
       { id: 'c', text: { fr: 'Un hadith traduit', ar: 'حديث مترجم', en: 'A translated hadith' } },
       { id: 'd', text: { fr: 'Un hadith abrogé', ar: 'حديث منسوخ', en: 'An abrogated hadith' } },
     ],
     correctAnswer: 0,
     explanation: {
-      fr: 'Le Mudraj contient des ajouts (dans le texte ou la chaîne) qui ne font pas partie du hadith original. Les savants les détectent en comparant les différentes voies de transmission.',
-      ar: 'المدرج فيه إضافات (في المتن أو السند) ليست من الحديث الأصلي. يكتشفها العلماء بمقارنة طرق الرواية.',
-      en: 'Mudraj contains additions (in text or chain) not part of the original hadith. Scholars detect them by comparing different transmission routes.',
+      fr: 'Ibn Hajar (Nukhba) : quand la contradiction vient « d\'un changement du contexte de la chaîne : c\'est le mudraj de l\'isnad ; ou de l\'insertion d\'une parole de Compagnon (mawquf) dans la parole du Prophète (marfu\') : c\'est le mudraj du texte ».',
+      ar: 'قال ابن حجر في النخبة: ثم المخالفة: إن كانت بتغيير السياق فمدرج الإسناد، أو بدمج موقوف بمرفوع فمدرج المتن.',
+      en: 'Ibn Hajar (Nukhba): when the contradiction comes "from a change in the context of the chain: it is the mudraj of the isnad; or from merging a Companion\'s words (mawquf) into the Prophet\'s words (marfu\'): it is the mudraj of the text".',
     },
     points: 3,
     difficulty: 'hard',
@@ -897,21 +895,21 @@ const typesFaiblessesQuestions: ExamQuestion[] = [
   {
     id: 'hadith-faiblesse-006',
     question: {
-      fr: 'Qu\'est-ce qu\'un hadith "Maqlub" (inversé) ?',
-      ar: 'ما هو الحديث المقلوب؟',
-      en: 'What is a "Maqlub" (inverted) hadith?',
+      fr: 'Qu\'est-ce qu\'un hadith maqlub (inversé) ?',
+      ar: 'ما الحديث المقلوب؟',
+      en: 'What is a maqlub (inverted) hadith?',
     },
     options: [
-      { id: 'a', text: { fr: 'Un hadith où des éléments ont été inversés (noms, mots, chaînes)', ar: 'حديث وقع فيه قلب في الأسماء أو الألفاظ أو الأسانيد', en: 'A hadith where elements were inverted (names, words, chains)' } },
-      { id: 'b', text: { fr: 'Un hadith lu à l\'envers', ar: 'حديث يُقرأ من الخلف', en: 'A hadith read backwards' } },
-      { id: 'c', text: { fr: 'Un hadith sur le Jour du Jugement', ar: 'حديث عن يوم القيامة', en: 'A hadith about Judgment Day' } },
-      { id: 'd', text: { fr: 'Un hadith abrogeant', ar: 'حديث ناسخ', en: 'An abrogating hadith' } },
+      { id: 'a', text: { fr: 'Un hadith où un élément a été avancé ou reculé (un nom, un mot)', ar: 'ما وقع فيه تقديم أو تأخير', en: 'A hadith in which an element was moved forward or back (a name, a word)' } },
+      { id: 'b', text: { fr: 'Un hadith lu à l\'envers', ar: 'حديث يُقرأ معكوسًا', en: 'A hadith read backwards' } },
+      { id: 'c', text: { fr: 'Un hadith sur le Jour dernier', ar: 'حديث عن يوم القيامة', en: 'A hadith about the Last Day' } },
+      { id: 'd', text: { fr: 'Un hadith qui en abroge un autre', ar: 'حديث ناسخ', en: 'A hadith that abrogates another' } },
     ],
     correctAnswer: 0,
     explanation: {
-      fr: 'Le Maqlub peut avoir une inversion dans le texte ("7 coudées" au lieu de "70") ou dans la chaîne (attribuer le hadith de Ka\'b à Murra au lieu de Murra à Ka\'b).',
-      ar: 'المقلوب فيه قلب في المتن ("سبعة أذرع" بدل "سبعين") أو في السند (نسبة حديث كعب لمرة بدل مرة لكعب).',
-      en: 'Maqlub can have inversion in the text ("7 cubits" instead of "70") or in the chain (attributing Ka\'b\'s hadith to Murra instead of Murra to Ka\'b).',
+      fr: 'Ibn Hajar (Nukhba) : quand la contradiction vient « d\'un avancement ou d\'un recul : c\'est le maqlub ».',
+      ar: 'قال ابن حجر في النخبة: أو بتقديم أو تأخير فالمقلوب.',
+      en: 'Ibn Hajar (Nukhba): when the contradiction comes "from moving something forward or back: it is the maqlub".',
     },
     points: 3,
     difficulty: 'hard',
@@ -920,28 +918,28 @@ const typesFaiblessesQuestions: ExamQuestion[] = [
 ];
 
 // ============================================
-// Questions - Savants du Hadith Détaillés (Phase 4)
+// Questions - Savants et ouvrages
 // ============================================
 
 const savantsDetaillesQuestions: ExamQuestion[] = [
   {
     id: 'hadith-savant-detail-001',
     question: {
-      fr: 'Quelle est la particularité méthodologique de l\'Imam Muslim par rapport à Bukhari ?',
-      ar: 'ما الفرق المنهجي بين الإمام مسلم والبخاري؟',
-      en: 'What is Imam Muslim\'s methodological difference from Bukhari?',
+      fr: 'Quelle est la particularité de l\'organisation du Sahih de Muslim par rapport à celui d\'al-Bukhari ?',
+      ar: 'ما الذي يميز ترتيب صحيح مسلم عن صحيح البخاري؟',
+      en: 'What distinguishes the arrangement of Sahih Muslim from that of al-Bukhari?',
     },
     options: [
-      { id: 'a', text: { fr: 'Muslim est moins strict', ar: 'مسلم أقل صرامة', en: 'Muslim is less strict' } },
-      { id: 'b', text: { fr: 'Muslim regroupe les hadiths du même sujet, Bukhari les disperse selon les bénéfices Fiqhi', ar: 'مسلم يجمع أحاديث الموضوع الواحد، والبخاري يفرقها حسب الفوائد الفقهية', en: 'Muslim groups hadiths of same topic, Bukhari disperses them for Fiqhi benefits' } },
-      { id: 'c', text: { fr: 'Muslim n\'a pas de chaîne', ar: 'مسلم بلا إسناد', en: 'Muslim has no chain' } },
-      { id: 'd', text: { fr: 'Muslim ne contient que des hadiths Qudsi', ar: 'مسلم يحتوي فقط على أحاديث قدسية', en: 'Muslim only contains Qudsi hadiths' } },
+      { id: 'a', text: { fr: 'Muslim est moins strict', ar: 'مسلم أقل تشددًا', en: 'Muslim is less strict' } },
+      { id: 'b', text: { fr: 'Muslim réunit les voies d\'un hadith au même endroit ; al-Bukhari le répète dans plusieurs chapitres', ar: 'مسلم يجمع طرق الحديث في موضع واحد، والبخاري يكرره في أبواب مختلفة', en: 'Muslim gathers a hadith\'s routes in one place; al-Bukhari repeats it in several chapters' } },
+      { id: 'c', text: { fr: 'Muslim n\'a pas de chaînes', ar: 'مسلم بلا أسانيد', en: 'Muslim has no chains' } },
+      { id: 'd', text: { fr: 'Muslim ne contient que des hadiths qudsi', ar: 'مسلم لا يحوي إلا الأحاديث القدسية', en: 'Muslim contains only hadith qudsi' } },
     ],
     correctAnswer: 1,
     explanation: {
-      fr: 'Muslim rassemble toutes les variantes d\'un hadith au même endroit, facilitant l\'étude. Bukhari répète le même hadith dans différents chapitres pour en extraire différents jugements.',
-      ar: 'مسلم يجمع جميع روايات الحديث في موضع واحد لسهولة الدراسة. والبخاري يكرر الحديث في أبواب مختلفة لاستخراج أحكام متنوعة.',
-      en: 'Muslim gathers all variants of a hadith in one place for easy study. Bukhari repeats the same hadith in different chapters to extract various rulings.',
+      fr: 'Muslim réunit les voies et les variantes d\'un hadith au même endroit, et place une introduction sur la méthode de transmission ; al-Bukhari répète un hadith dans plusieurs chapitres et met des athar dans les titres. Ibn as-Salah : le livre de Muslim, après son introduction, ne contient que le hadith authentique présenté à la suite.',
+      ar: 'يجمع مسلم طرق الحديث وألفاظه في موضع واحد، وقدَّم لكتابه مقدمة في منهج الرواية، ويكرر البخاري الحديث في أبواب مختلفة ويذكر في التراجم آثارًا. قال ابن الصلاح: ليس في كتاب مسلم بعد خطبته إلا الحديث الصحيح مسرودًا.',
+      en: 'Muslim gathers the routes and wordings of a hadith in one place and opens with an introduction on the method of transmission; al-Bukhari repeats a hadith in several chapters and puts athar in his chapter titles. Ibn as-Salah: after its introduction, Muslim\'s book contains only authentic hadith set out in sequence.',
     },
     points: 3,
     difficulty: 'hard',
@@ -950,21 +948,21 @@ const savantsDetaillesQuestions: ExamQuestion[] = [
   {
     id: 'hadith-savant-detail-002',
     question: {
-      fr: 'Qui est Ibn Hajar al-Asqalani et quel est son ouvrage majeur ?',
-      ar: 'من هو ابن حجر العسقلاني وما أهم مؤلفاته؟',
-      en: 'Who is Ibn Hajar al-Asqalani and what is his major work?',
+      fr: 'Qui est Ibn Hajar al-\'Asqalani ?',
+      ar: 'من ابن حجر العسقلاني؟',
+      en: 'Who is Ibn Hajar al-\'Asqalani?',
     },
     options: [
-      { id: 'a', text: { fr: 'Un Compagnon, auteur du Coran', ar: 'صحابي، مؤلف القرآن', en: 'A Companion, author of Quran' } },
-      { id: 'b', text: { fr: 'Un Hafidh (773-852 H), auteur de Fath al-Bari (explication de Sahih Bukhari)', ar: 'حافظ (773-852 هـ)، مؤلف فتح الباري (شرح صحيح البخاري)', en: 'A Hafidh (773-852 H), author of Fath al-Bari (explanation of Sahih Bukhari)' } },
-      { id: 'c', text: { fr: 'Le fondateur du Hanafisme', ar: 'مؤسس المذهب الحنفي', en: 'Founder of Hanafism' } },
+      { id: 'a', text: { fr: 'Un Compagnon', ar: 'صحابي', en: 'A Companion' } },
+      { id: 'b', text: { fr: 'Le hafiz auteur de Fath al-Bari (commentaire du Sahih d\'al-Bukhari), de Nukhbat al-Fikar et du Taqrib at-Tahdhib', ar: 'الحافظ صاحب فتح الباري (شرح صحيح البخاري) ونخبة الفكر وتقريب التهذيب', en: 'The hafiz who wrote Fath al-Bari (commentary on Sahih al-Bukhari), Nukhbat al-Fikar and Taqrib at-Tahdhib' } },
+      { id: 'c', text: { fr: 'Le fondateur de l\'école hanafite', ar: 'مؤسس المذهب الحنفي', en: 'The founder of the Hanafi school' } },
       { id: 'd', text: { fr: 'Un philosophe grec', ar: 'فيلسوف يوناني', en: 'A Greek philosopher' } },
     ],
     correctAnswer: 1,
     explanation: {
-      fr: 'Ibn Hajar al-Asqalani est le plus grand commentateur de Sahih Bukhari. Son Fath al-Bari est considéré comme le meilleur Sharh jamais écrit sur un recueil de hadith.',
-      ar: 'ابن حجر العسقلاني أعظم شارح لصحيح البخاري. وفتح الباري يُعد أفضل شرح كُتب على كتاب حديث.',
-      en: 'Ibn Hajar al-Asqalani is the greatest commentator of Sahih Bukhari. His Fath al-Bari is considered the best Sharh ever written on a hadith collection.',
+      fr: 'Ses ouvrages sont au cœur de ce cours : Nukhbat al-Fikar et son commentaire Nuzhat an-Nazar (définitions et classement), Taqrib at-Tahdhib (douze rangs et douze générations des transmetteurs), Fath al-Bari (commentaire du Sahih d\'al-Bukhari).',
+      ar: 'كتبه في قلب هذا الدرس: نخبة الفكر وشرحها نزهة النظر (التعريفات والتقسيم)، وتقريب التهذيب (مراتب الرواة الاثنتا عشرة وطبقاتهم)، وفتح الباري (شرح صحيح البخاري).',
+      en: 'His works are at the heart of this course: Nukhbat al-Fikar and its commentary Nuzhat an-Nazar (definitions and classification), Taqrib at-Tahdhib (the twelve ranks and twelve generations of transmitters), Fath al-Bari (commentary on Sahih al-Bukhari).',
     },
     points: 2,
     difficulty: 'medium',
@@ -973,21 +971,21 @@ const savantsDetaillesQuestions: ExamQuestion[] = [
   {
     id: 'hadith-savant-detail-003',
     question: {
-      fr: 'Qui est l\'Imam an-Nawawi et quels sont ses ouvrages majeurs ?',
-      ar: 'من هو الإمام النووي وما أهم مؤلفاته؟',
-      en: 'Who is Imam an-Nawawi and what are his major works?',
+      fr: 'Quel ouvrage de l\'imam an-Nawawi commente le Sahih de Muslim ?',
+      ar: 'ما كتاب النووي في شرح صحيح مسلم؟',
+      en: 'Which work of Imam an-Nawawi is a commentary on Sahih Muslim?',
     },
     options: [
-      { id: 'a', text: { fr: 'Yahya ibn Sharaf (631-676 H), auteur de Sharh Muslim, Riyad as-Salihin, et les 40 Hadiths', ar: 'يحيى بن شرف (631-676 هـ)، مؤلف شرح مسلم ورياض الصالحين والأربعين النووية', en: 'Yahya ibn Sharaf (631-676 H), author of Sharh Muslim, Riyad as-Salihin, and 40 Hadiths' } },
-      { id: 'b', text: { fr: 'Un roi musulman', ar: 'ملك مسلم', en: 'A Muslim king' } },
-      { id: 'c', text: { fr: 'Un traducteur du Coran', ar: 'مترجم القرآن', en: 'A Quran translator' } },
-      { id: 'd', text: { fr: 'Un médecin', ar: 'طبيب', en: 'A doctor' } },
+      { id: 'a', text: { fr: 'Al-Minhaj, sharh Sahih Muslim', ar: 'المنهاج شرح صحيح مسلم', en: 'Al-Minhaj, sharh Sahih Muslim' } },
+      { id: 'b', text: { fr: 'Fath al-Bari', ar: 'فتح الباري', en: 'Fath al-Bari' } },
+      { id: 'c', text: { fr: 'Tuhfat al-Ahwadhi', ar: 'تحفة الأحوذي', en: 'Tuhfat al-Ahwadhi' } },
+      { id: 'd', text: { fr: 'Tahdhib al-Kamal', ar: 'تهذيب الكمال', en: 'Tahdhib al-Kamal' } },
     ],
     correctAnswer: 0,
     explanation: {
-      fr: 'An-Nawawi mourut à 45 ans mais laissa un héritage immense. Ses 40 Hadiths sont mémorisés par des millions de musulmans. Son Sharh Muslim est une référence incontournable.',
-      ar: 'توفي النووي عن 45 عامًا لكنه ترك إرثًا عظيمًا. الأربعين النووية يحفظها الملايين. وشرح مسلم مرجع أساسي.',
-      en: 'An-Nawawi died at 45 but left an immense legacy. His 40 Hadiths are memorized by millions. His Sharh Muslim is an essential reference.',
+      fr: 'Al-Minhaj est le commentaire d\'an-Nawawi sur le Sahih de Muslim ; Fath al-Bari est celui d\'Ibn Hajar sur al-Bukhari, Tuhfat al-Ahwadhi celui d\'al-Mubarakfuri sur at-Tirmidhi, et Tahdhib al-Kamal l\'encyclopédie des transmetteurs d\'al-Mizzi.',
+      ar: 'المنهاج شرح النووي على صحيح مسلم؛ وفتح الباري شرح ابن حجر على البخاري، وتحفة الأحوذي شرح المباركفوري على الترمذي، وتهذيب الكمال موسوعة المزي في الرواة.',
+      en: 'Al-Minhaj is an-Nawawi\'s commentary on Sahih Muslim; Fath al-Bari is Ibn Hajar\'s on al-Bukhari, Tuhfat al-Ahwadhi al-Mubarakfuri\'s on at-Tirmidhi, and Tahdhib al-Kamal al-Mizzi\'s encyclopaedia of transmitters.',
     },
     points: 2,
     difficulty: 'medium',
@@ -996,21 +994,21 @@ const savantsDetaillesQuestions: ExamQuestion[] = [
   {
     id: 'hadith-savant-detail-004',
     question: {
-      fr: 'Qu\'est-ce que le Musnad de l\'Imam Ahmad ibn Hanbal ?',
-      ar: 'ما هو مسند الإمام أحمد بن حنبل؟',
-      en: 'What is the Musnad of Imam Ahmad ibn Hanbal?',
+      fr: 'Comment le Musnad de l\'imam Ahmad est-il organisé ?',
+      ar: 'كيف رُتِّب مسند الإمام أحمد؟',
+      en: 'How is Imam Ahmad\'s Musnad arranged?',
     },
     options: [
-      { id: 'a', text: { fr: 'Un livre de Fiqh', ar: 'كتاب فقه', en: 'A Fiqh book' } },
-      { id: 'b', text: { fr: 'Le plus grand recueil de hadiths organisé par Compagnon (environ 27 000 hadiths)', ar: 'أكبر مجموعة أحاديث مرتبة حسب الصحابة (نحو 27 ألف حديث)', en: 'The largest hadith collection organized by Companion (about 27,000 hadiths)' } },
-      { id: 'c', text: { fr: 'Un commentaire du Coran', ar: 'تفسير للقرآن', en: 'A Quran commentary' } },
-      { id: 'd', text: { fr: 'Un livre de grammaire', ar: 'كتاب نحو', en: 'A grammar book' } },
+      { id: 'a', text: { fr: 'Par chapitres de fiqh', ar: 'على أبواب الفقه', en: 'By fiqh chapters' } },
+      { id: 'b', text: { fr: 'Selon les noms des Compagnons qui rapportent les hadiths', ar: 'على أسماء الصحابة الرواة', en: 'By the names of the Companions who narrate the hadiths' } },
+      { id: 'c', text: { fr: 'Par sourates du Coran', ar: 'على سور القرآن', en: 'By surahs of the Qur\'an' } },
+      { id: 'd', text: { fr: 'Par ordre alphabétique des mots', ar: 'على حروف المعجم', en: 'In alphabetical order of words' } },
     ],
     correctAnswer: 1,
     explanation: {
-      fr: 'Le Musnad Ahmad contient environ 27 000 hadiths organisés par narrateur Compagnon. Ahmad ibn Hanbal (164-241 H) est aussi le fondateur de l\'école Hanbali.',
-      ar: 'يحتوي مسند أحمد على نحو 27 ألف حديث مرتبة حسب الصحابي الراوي. وأحمد بن حنبل (164-241 هـ) مؤسس المذهب الحنبلي أيضًا.',
-      en: 'Musnad Ahmad contains about 27,000 hadiths organized by Companion narrator. Ahmad ibn Hanbal (164-241 H) is also the founder of the Hanbali school.',
+      fr: 'Un musnad rassemble les hadiths de chaque Compagnon. L\'imam Ahmad ibn Hanbal est mort en 241 H ; Ibn Hajar le cite en exemple de la dixième génération du Taqrib : « les grands élèves des Successeurs des Successeurs ».',
+      ar: 'المسند يجمع أحاديث كل صحابي على حدة. توفي الإمام أحمد بن حنبل سنة 241 هـ، ومثَّل به ابن حجر للطبقة العاشرة في تقريب التهذيب: كبار الآخذين عن تبع الأتباع.',
+      en: 'A musnad gathers the hadiths of each Companion. Imam Ahmad ibn Hanbal died in 241 AH; Ibn Hajar gives him as the example of the tenth generation in the Taqrib: "the senior students of the followers of the Successors".',
     },
     points: 2,
     difficulty: 'medium',
@@ -1019,21 +1017,21 @@ const savantsDetaillesQuestions: ExamQuestion[] = [
   {
     id: 'hadith-savant-detail-005',
     question: {
-      fr: 'Qui est ad-Daraqutni et quelle est sa spécialité ?',
-      ar: 'من هو الدارقطني وما تخصصه؟',
-      en: 'Who is ad-Daraqutni and what is his specialty?',
+      fr: 'Qui est ad-Daraqutni ?',
+      ar: 'من الدارقطني؟',
+      en: 'Who is ad-Daraqutni?',
     },
     options: [
-      { id: 'a', text: { fr: 'Un astronome musulman', ar: 'عالم فلك مسلم', en: 'A Muslim astronomer' } },
-      { id: 'b', text: { fr: 'Un expert en \'Ilal (défauts cachés) et auteur de Sunan ad-Daraqutni', ar: 'خبير في العلل ومؤلف سنن الدارقطني', en: 'An expert in \'Ilal (hidden defects) and author of Sunan ad-Daraqutni' } },
+      { id: 'a', text: { fr: 'Un astronome', ar: 'فلكي', en: 'An astronomer' } },
+      { id: 'b', text: { fr: 'Un hafiz critique, qui a relevé quelques passages des deux Sahih', ar: 'حافظ ناقد تكلم في أحرف يسيرة من الصحيحين', en: 'A hafiz critic who pointed out a few passages of the two Sahihs' } },
       { id: 'c', text: { fr: 'Un poète', ar: 'شاعر', en: 'A poet' } },
       { id: 'd', text: { fr: 'Un architecte de mosquées', ar: 'مهندس مساجد', en: 'A mosque architect' } },
     ],
     correctAnswer: 1,
     explanation: {
-      fr: 'Ad-Daraqutni (306-385 H) est l\'un des plus grands experts en \'Ilal (défauts subtils des hadiths). Son livre al-\'Ilal est une référence pour détecter les erreurs cachées.',
-      ar: 'الدارقطني (306-385 هـ) من أعظم أئمة العلل. وكتابه العلل مرجع لاكتشاف الأخطاء الخفية في الأحاديث.',
-      en: 'Ad-Daraqutni (306-385 H) is one of the greatest experts in \'Ilal (subtle hadith defects). His book al-\'Ilal is a reference for detecting hidden errors.',
+      fr: 'Ibn as-Salah tient pour authentique le contenu des deux Sahih, « sauf quelques passages critiqués par certains critiques parmi les hafiz, comme ad-Daraqutni et d\'autres, connus des spécialistes ». Il cite aussi ses Sunan.',
+      ar: 'قال ابن الصلاح عن الصحيحين: سوى أحرف يسيرة تكلم عليها بعض أهل النقد من الحفاظ، كالدارقطني وغيره، وهي معروفة عند أهل هذا الشأن. وذكر سننه أيضًا.',
+      en: 'Ibn as-Salah holds the content of the two Sahihs to be authentic, "except for a few passages criticised by some critics among the hafiz, such as ad-Daraqutni and others, known to the specialists". He also cites his Sunan.',
     },
     points: 3,
     difficulty: 'hard',
@@ -1042,28 +1040,28 @@ const savantsDetaillesQuestions: ExamQuestion[] = [
 ];
 
 // ============================================
-// Questions - Méthodologie des Muhaddithin (Phase 4)
+// Questions - Méthodologie
 // ============================================
 
 const methodologieQuestions: ExamQuestion[] = [
   {
     id: 'hadith-methodo-001',
     question: {
-      fr: 'Pourquoi dit-on que Sahih Bukhari est plus strict que Sahih Muslim ?',
-      ar: 'لماذا يُقال إن صحيح البخاري أشد صرامة من صحيح مسلم؟',
-      en: 'Why is Sahih Bukhari said to be stricter than Sahih Muslim?',
+      fr: 'Quelle condition de continuité distingue al-Bukhari de Muslim ?',
+      ar: 'ما شرط الاتصال الذي يميز البخاري عن مسلم؟',
+      en: 'Which condition of connection distinguishes al-Bukhari from Muslim?',
     },
     options: [
-      { id: 'a', text: { fr: 'Bukhari exige que deux narrateurs consécutifs se soient rencontrés (Liqa\'), Muslim accepte la contemporanéité (Mu\'asara)', ar: 'البخاري يشترط اللقاء بين الراويين المتعاصرين، ومسلم يكتفي بالمعاصرة', en: 'Bukhari requires two consecutive narrators to have met (Liqa\'), Muslim accepts contemporaneity (Mu\'asara)' } },
-      { id: 'b', text: { fr: 'Bukhari a plus de hadiths', ar: 'البخاري فيه أحاديث أكثر', en: 'Bukhari has more hadiths' } },
+      { id: 'a', text: { fr: 'Al-Bukhari exige que la rencontre des deux transmetteurs soit établie, ne serait-ce qu\'une fois ; Muslim se contente de la contemporanéité avec possibilité de rencontre', ar: 'البخاري يشترط ثبوت اللقاء ولو مرة، ومسلم يكتفي بالمعاصرة مع إمكان اللقاء', en: 'Al-Bukhari requires the two transmitters\' meeting to be established, even once; Muslim is content with being contemporaries with the possibility of meeting' } },
+      { id: 'b', text: { fr: 'Al-Bukhari a plus de hadiths', ar: 'البخاري أكثر أحاديث', en: 'Al-Bukhari has more hadiths' } },
       { id: 'c', text: { fr: 'Muslim est plus ancien', ar: 'مسلم أقدم', en: 'Muslim is older' } },
       { id: 'd', text: { fr: 'Aucune différence', ar: 'لا فرق', en: 'No difference' } },
     ],
     correctAnswer: 0,
     explanation: {
-      fr: 'Bukhari exige la preuve que deux narrateurs se soient effectivement rencontrés. Muslim accepte qu\'ils aient vécu à la même époque et que la rencontre soit possible. C\'est le principal Shart (condition) distinctif.',
-      ar: 'البخاري يشترط ثبوت اللقاء بين الراويين. ومسلم يكتفي بالمعاصرة وإمكانية اللقاء. وهذا أهم فرق في الشروط.',
-      en: 'Bukhari requires proof that two narrators actually met. Muslim accepts that they lived in the same era and meeting was possible. This is the main distinctive Shart.',
+      fr: 'Ibn Hajar (Nuzhat an-Nazar) : exiger que la rencontre soit établie « ne serait-ce qu\'une seule fois » est l\'avis retenu, « à la suite de \'Ali ibn al-Madini, d\'al-Bukhari et d\'autres critiques ». Muslim, dans son introduction, tient pour établie la transmission d\'un homme fiable d\'après un contemporain qu\'il pouvait rencontrer.',
+      ar: 'قال ابن حجر في نزهة النظر: وقيل: يشترط في حمل عنعنة المعاصر على السماع ثبوت لقائهما ولو مرة واحدة… وهو المختار، تبعًا لعلي بن المديني والبخاري وغيرهما من النقاد. واكتفى مسلم في مقدمته بالمعاصرة مع إمكان اللقاء.',
+      en: 'Ibn Hajar (Nuzhat an-Nazar): requiring the meeting to be established "even only once" is the preferred view, "following \'Ali ibn al-Madini, al-Bukhari and other critics". Muslim, in his introduction, holds as established the narration of a reliable man from a contemporary he could have met.',
     },
     points: 3,
     difficulty: 'hard',
@@ -1072,21 +1070,21 @@ const methodologieQuestions: ExamQuestion[] = [
   {
     id: 'hadith-methodo-002',
     question: {
-      fr: 'Qu\'est-ce que le "Tadlis" (dissimulation) dans la science du hadith ?',
-      ar: 'ما هو التدليس في علم الحديث؟',
-      en: 'What is "Tadlis" (concealment) in hadith science?',
+      fr: 'Qu\'est-ce que le tadlis (dissimulation) ?',
+      ar: 'ما التدليس؟',
+      en: 'What is tadlis (concealment)?',
     },
     options: [
-      { id: 'a', text: { fr: 'Cacher un défaut dans la chaîne en utilisant des termes ambigus', ar: 'إخفاء عيب في السند باستخدام ألفاظ موهمة', en: 'Hiding a defect in the chain using ambiguous terms' } },
-      { id: 'b', text: { fr: 'Traduire un hadith', ar: 'ترجمة حديث', en: 'Translating a hadith' } },
-      { id: 'c', text: { fr: 'Écrire un hadith en arabe', ar: 'كتابة حديث بالعربية', en: 'Writing a hadith in Arabic' } },
-      { id: 'd', text: { fr: 'Réciter un hadith à voix haute', ar: 'قراءة حديث بصوت عالٍ', en: 'Reciting a hadith aloud' } },
+      { id: 'a', text: { fr: 'Masquer un défaut de la chaîne par une formule ambiguë ou un nom peu connu', ar: 'إخفاء عيب في السند بصيغة محتملة أو باسم غير مشهور', en: 'Hiding a defect in the chain with an ambiguous formula or a little-known name' } },
+      { id: 'b', text: { fr: 'Traduire un hadith', ar: 'ترجمة الحديث', en: 'Translating a hadith' } },
+      { id: 'c', text: { fr: 'Écrire un hadith en arabe', ar: 'كتابة الحديث بالعربية', en: 'Writing a hadith in Arabic' } },
+      { id: 'd', text: { fr: 'Réciter un hadith à voix haute', ar: 'قراءة الحديث جهرًا', en: 'Reciting a hadith aloud' } },
     ],
     correctAnswer: 0,
     explanation: {
-      fr: 'Le Tadlis peut être : Tadlis al-Isnad (dire "Un tel a dit" sans l\'avoir entendu directement) ou Tadlis ash-Shuyukh (décrire son Shaykh de manière à ce qu\'on ne le reconnaisse pas). Certains grands savants l\'ont pratiqué.',
-      ar: 'التدليس أنواع: تدليس الإسناد (قال فلان دون سماع) أو تدليس الشيوخ (وصف الشيخ بما لا يُعرف به). وقد مارسه بعض الكبار.',
-      en: 'Tadlis can be: Tadlis al-Isnad (saying "So-and-so said" without hearing directly) or Tadlis ash-Shuyukh (describing one\'s Shaykh so he\'s unrecognized). Some great scholars practiced it.',
+      fr: 'Ibn as-Salah : « Le tadlis est de deux sortes » : le tadlis de l\'isnad, « rapporter de quelqu\'un qu\'il a rencontré ce qu\'il n\'a pas entendu de lui, en laissant croire qu\'il l\'a entendu » ; et le tadlis des maîtres, nommer son maître « par ce qui ne le fait pas connaître, pour qu\'on ne le reconnaisse pas ».',
+      ar: 'قال ابن الصلاح: التدليس قسمان: تدليس الإسناد: أن يروي عمَّن لقيه ما لم يسمع منه موهمًا أنه سمعه منه… وتدليس الشيوخ: أن يروي عن شيخ حديثًا سمعه منه فيسميه أو يكنيه أو ينسبه أو يصفه بما لا يُعرف به كي لا يُعرف.',
+      en: 'Ibn as-Salah: "Tadlis is of two kinds": tadlis of the isnad, "narrating from someone he met what he did not hear from him, giving the impression that he heard it"; and tadlis of the teachers, naming one\'s teacher "by what he is not known by, so that he is not recognised".',
     },
     points: 3,
     difficulty: 'hard',
@@ -1095,21 +1093,21 @@ const methodologieQuestions: ExamQuestion[] = [
   {
     id: 'hadith-methodo-003',
     question: {
-      fr: 'Qu\'est-ce que l\'"Ikhtalat" d\'un narrateur ?',
-      ar: 'ما هو الاختلاط عند الراوي؟',
-      en: 'What is "Ikhtalat" of a narrator?',
+      fr: 'Qu\'est-ce que l\'ikhtilat d\'un transmetteur ?',
+      ar: 'ما اختلاط الراوي؟',
+      en: 'What is a transmitter\'s ikhtilat?',
     },
     options: [
-      { id: 'a', text: { fr: 'Un mélange de hadiths dans un livre', ar: 'خلط الأحاديث في كتاب', en: 'Mixing hadiths in a book' } },
-      { id: 'b', text: { fr: 'Quand un narrateur fiable perd la mémoire ou la précision en fin de vie', ar: 'عندما يفقد الراوي الثقة ذاكرته أو ضبطه آخر عمره', en: 'When a reliable narrator loses memory or precision late in life' } },
-      { id: 'c', text: { fr: 'Un narrateur qui voyage beaucoup', ar: 'راوٍ يسافر كثيرًا', en: 'A narrator who travels a lot' } },
-      { id: 'd', text: { fr: 'Un narrateur bilingue', ar: 'راوٍ ثنائي اللغة', en: 'A bilingual narrator' } },
+      { id: 'a', text: { fr: 'Un mélange de hadiths dans un livre', ar: 'خلط الأحاديث في كتاب', en: 'A mix of hadiths in a book' } },
+      { id: 'b', text: { fr: 'Une mauvaise mémoire survenue chez un transmetteur qui était précis', ar: 'سوء حفظ طارئ على راوٍ كان ضابطًا', en: 'Poor memory that appears in a transmitter who used to be precise' } },
+      { id: 'c', text: { fr: 'Un transmetteur qui voyage beaucoup', ar: 'راوٍ كثير الأسفار', en: 'A transmitter who travels a lot' } },
+      { id: 'd', text: { fr: 'Un transmetteur bilingue', ar: 'راوٍ يتكلم لغتين', en: 'A bilingual transmitter' } },
     ],
     correctAnswer: 1,
     explanation: {
-      fr: 'L\'Ikhtalat survient quand un narrateur fiable perd sa précision (par maladie, vieillesse, cécité, perte de livres). On accepte ses hadiths d\'avant l\'Ikhtalat, pas ceux d\'après.',
-      ar: 'الاختلاط يحصل عندما يفقد الراوي الثقة ضبطه (بمرض، كبر، عمى، ضياع كتب). تُقبل رواياته قبل الاختلاط لا بعده.',
-      en: 'Ikhtalat occurs when a reliable narrator loses precision (illness, old age, blindness, lost books). His hadiths before Ikhtalat are accepted, not after.',
+      fr: 'Ibn Hajar (Nukhba) : la mauvaise mémoire, « si elle survient, c\'est le mukhtalit ». Et dans Nuzhat an-Nazar : « Ce qu\'il a rapporté avant la confusion, s\'il se distingue, est accepté ; sinon, on suspend le jugement. »',
+      ar: 'قال ابن حجر في النخبة: ثم سوء الحفظ: إن كان لازمًا فهو الشاذ على رأي، أو طارئًا فالمختلط. وقال في نزهة النظر: والحكم فيه أن ما حدَّث به قبل الاختلاط إذا تميَّز قُبل، وإذا لم يتميَّز تُوُقِّف فيه.',
+      en: 'Ibn Hajar (Nukhba): poor memory, "if it occurs later, it is the mukhtalit". And in Nuzhat an-Nazar: "What he narrated before the confusion, if it can be distinguished, is accepted; otherwise judgement is suspended."',
     },
     points: 3,
     difficulty: 'hard',
@@ -1118,21 +1116,21 @@ const methodologieQuestions: ExamQuestion[] = [
   {
     id: 'hadith-methodo-004',
     question: {
-      fr: 'Quelles sont les formules de transmission (Sighat at-Tahammul) les plus fortes ?',
-      ar: 'ما هي أقوى صيغ التحمل والأداء؟',
-      en: 'What are the strongest transmission formulas (Sighat at-Tahammul)?',
+      fr: 'Quelles sont les formules de transmission les plus fortes ?',
+      ar: 'ما أعلى صيغ الأداء؟',
+      en: 'Which transmission formulas are the strongest?',
     },
     options: [
-      { id: 'a', text: { fr: '"On dit que..." (Qila)', ar: 'قيل', en: '"It is said that..." (Qila)' } },
-      { id: 'b', text: { fr: '"J\'ai entendu" (Sami\'tu) et "Il m\'a raconté" (Haddathani)', ar: 'سمعت وحدثني', en: '"I heard" (Sami\'tu) and "He told me" (Haddathani)' } },
-      { id: 'c', text: { fr: '"Un tel a dit" (\'An)', ar: 'عن', en: '"From so-and-so" (\'An)' } },
-      { id: 'd', text: { fr: 'Toutes sont égales', ar: 'كلها متساوية', en: 'All are equal' } },
+      { id: 'a', text: { fr: '« On dit que… »', ar: 'قيل', en: '"It is said that…"' } },
+      { id: 'b', text: { fr: '« J\'ai entendu » (sami\'tu) et « il m\'a rapporté » (haddathani)', ar: 'سمعت، وحدَّثني', en: '"I heard" (sami\'tu) and "he narrated to me" (haddathani)' } },
+      { id: 'c', text: { fr: '« D\'après un tel » (\'an)', ar: 'عن فلان', en: '"From so-and-so" (\'an)' } },
+      { id: 'd', text: { fr: 'Toutes se valent', ar: 'كلها سواء', en: 'They are all equal' } },
     ],
     correctAnswer: 1,
     explanation: {
-      fr: 'La hiérarchie : 1) Sami\'tu (j\'ai entendu) - plus forte, 2) Haddathani (il m\'a raconté), 3) Akhbarani (il m\'a informé), 4) \'An (de) - peut cacher un Tadlis.',
-      ar: 'الترتيب: 1) سمعت (أقوى)، 2) حدثني، 3) أخبرني، 4) عن (قد تخفي تدليسًا).',
-      en: 'Hierarchy: 1) Sami\'tu (I heard) - strongest, 2) Haddathani (he told me), 3) Akhbarani (he informed me), 4) \'An (from) - may hide Tadlis.',
+      fr: 'Ibn Hajar (Nukhba) : « Les formules de transmission : sami\'tu et haddathani ; puis akhbarani et qara\'tu \'alayhi ; puis "on a lu devant lui et j\'écoutais" ; puis anba\'ani ; puis nawalani ; puis shafahani ; puis kataba ilayya ; puis \'an et semblables. »',
+      ar: 'قال ابن حجر في النخبة: وصيغ الأداء: سمعتُ وحدَّثني، ثم أخبرني وقرأتُ عليه، ثم قُرئ عليه وأنا أسمع، ثم أنبأني، ثم ناولني، ثم شافهني، ثم كتب إليَّ، ثم عن ونحوها.',
+      en: 'Ibn Hajar (Nukhba): "The transmission formulas: sami\'tu and haddathani; then akhbarani and qara\'tu \'alayhi; then \'it was read to him while I listened\'; then anba\'ani; then nawalani; then shafahani; then kataba ilayya; then \'an and the like."',
     },
     points: 3,
     difficulty: 'hard',
@@ -1141,28 +1139,28 @@ const methodologieQuestions: ExamQuestion[] = [
 ];
 
 // ============================================
-// Questions - 'Ilm ar-Rijal (Phase 4)
+// Questions - 'Ilm ar-Rijal
 // ============================================
 
 const ilmRijalQuestions: ExamQuestion[] = [
   {
     id: 'hadith-rijal-001',
     question: {
-      fr: 'Qu\'est-ce que \'Ilm ar-Rijal (Science des Hommes) ?',
-      ar: 'ما هو علم الرجال؟',
-      en: 'What is \'Ilm ar-Rijal (Science of Men)?',
+      fr: 'Qu\'est-ce que \'ilm ar-rijal (la science des hommes) ?',
+      ar: 'ما علم الرجال؟',
+      en: 'What is \'ilm ar-rijal (the science of men)?',
     },
     options: [
-      { id: 'a', text: { fr: 'L\'étude des biographies et de la fiabilité des narrateurs de hadiths', ar: 'دراسة سير الرواة وموثوقيتهم', en: 'The study of biographies and reliability of hadith narrators' } },
-      { id: 'b', text: { fr: 'L\'étude de l\'anatomie masculine', ar: 'دراسة تشريح الرجل', en: 'The study of male anatomy' } },
-      { id: 'c', text: { fr: 'L\'histoire des rois', ar: 'تاريخ الملوك', en: 'History of kings' } },
-      { id: 'd', text: { fr: 'La généalogie des Arabes', ar: 'أنساب العرب', en: 'Arab genealogy' } },
+      { id: 'a', text: { fr: 'L\'étude des biographies et de la fiabilité des transmetteurs', ar: 'دراسة تراجم الرواة وأحوالهم', en: 'The study of the biographies and reliability of the transmitters' } },
+      { id: 'b', text: { fr: 'L\'étude de l\'anatomie', ar: 'دراسة التشريح', en: 'The study of anatomy' } },
+      { id: 'c', text: { fr: 'L\'histoire des rois', ar: 'تاريخ الملوك', en: 'The history of kings' } },
+      { id: 'd', text: { fr: 'La généalogie des Arabes', ar: 'أنساب العرب', en: 'The genealogy of the Arabs' } },
     ],
     correctAnswer: 0,
     explanation: {
-      fr: '\'Ilm ar-Rijal étudie chaque narrateur : nom, surnom, naissance, décès, maîtres, élèves, fiabilité, voyages. C\'est essentiel pour vérifier les chaînes de transmission.',
-      ar: 'علم الرجال يدرس كل راوٍ: اسمه، كنيته، مولده، وفاته، شيوخه، تلاميذه، ثقته، رحلاته. وهو أساسي للتحقق من الأسانيد.',
-      en: '\'Ilm ar-Rijal studies each narrator: name, nickname, birth, death, teachers, students, reliability, travels. Essential for verifying chains.',
+      fr: 'Exemple : pour chaque transmetteur, le Taqrib at-Tahdhib d\'Ibn Hajar donne son jugement, sa génération et sa mort, comme pour al-Bukhari : « montagne de mémoire… de la onzième génération ; il mourut en l\'an 56 ».',
+      ar: 'مثاله: يذكر ابن حجر في تقريب التهذيب لكل راوٍ حكمه وطبقته ووفاته، كقوله في البخاري: جبل الحفظ… من الحادية عشرة، مات سنة ست وخمسين.',
+      en: 'Example: for each transmitter, Ibn Hajar\'s Taqrib at-Tahdhib gives his verdict, his generation and his death, as for al-Bukhari: "a mountain of memory… of the eleventh generation; he died in the year 56".',
     },
     points: 2,
     difficulty: 'medium',
@@ -1172,20 +1170,20 @@ const ilmRijalQuestions: ExamQuestion[] = [
     id: 'hadith-rijal-002',
     question: {
       fr: 'Qu\'est-ce que Tahdhib al-Kamal ?',
-      ar: 'ما هو تهذيب الكمال؟',
+      ar: 'ما كتاب تهذيب الكمال؟',
       en: 'What is Tahdhib al-Kamal?',
     },
     options: [
       { id: 'a', text: { fr: 'Un livre de cuisine', ar: 'كتاب طبخ', en: 'A cookbook' } },
-      { id: 'b', text: { fr: 'Une encyclopédie des narrateurs des Six Livres par al-Mizzi', ar: 'موسوعة رواة الكتب الستة للمزي', en: 'An encyclopedia of the Six Books narrators by al-Mizzi' } },
-      { id: 'c', text: { fr: 'Un livre de poésie', ar: 'ديوان شعر', en: 'A poetry book' } },
-      { id: 'd', text: { fr: 'Un traité de médecine', ar: 'كتاب طب', en: 'A medical treatise' } },
+      { id: 'b', text: { fr: 'L\'encyclopédie d\'al-Mizzi sur les transmetteurs des six recueils', ar: 'موسوعة المزي في رواة الكتب الستة', en: 'Al-Mizzi\'s encyclopaedia of the transmitters of the six collections' } },
+      { id: 'c', text: { fr: 'Un recueil de poésie', ar: 'ديوان شعر', en: 'A collection of poetry' } },
+      { id: 'd', text: { fr: 'Un traité de médecine', ar: 'كتاب في الطب', en: 'A medical treatise' } },
     ],
     correctAnswer: 1,
     explanation: {
-      fr: 'Tahdhib al-Kamal d\'al-Mizzi (654-742 H) est l\'encyclopédie de référence sur les narrateurs des Kutub as-Sitta. Ibn Hajar l\'a résumé dans Tahdhib at-Tahdhib.',
-      ar: 'تهذيب الكمال للمزي (654-742 هـ) موسوعة مرجعية عن رواة الكتب الستة. اختصره ابن حجر في تهذيب التهذيب.',
-      en: 'Tahdhib al-Kamal by al-Mizzi (654-742 H) is the reference encyclopedia on Kutub as-Sitta narrators. Ibn Hajar summarized it in Tahdhib at-Tahdhib.',
+      fr: 'Tahdhib al-Kamal d\'al-Mizzi est l\'encyclopédie des transmetteurs des six recueils ; on y ajoute, pour les transmetteurs critiqués, Mizan al-I\'tidal d\'adh-Dhahabi, et pour des notices brèves le Taqrib at-Tahdhib d\'Ibn Hajar.',
+      ar: 'تهذيب الكمال للمزي موسوعة رواة الكتب الستة، ويُضاف إليه للرواة المتكلم فيهم ميزان الاعتدال للذهبي، وللتراجم المختصرة تقريب التهذيب لابن حجر.',
+      en: 'Al-Mizzi\'s Tahdhib al-Kamal is the encyclopaedia of the transmitters of the six collections; for criticised transmitters one adds adh-Dhahabi\'s Mizan al-I\'tidal, and for short entries Ibn Hajar\'s Taqrib at-Tahdhib.',
     },
     points: 3,
     difficulty: 'hard',
@@ -1194,21 +1192,21 @@ const ilmRijalQuestions: ExamQuestion[] = [
   {
     id: 'hadith-rijal-003',
     question: {
-      fr: 'Quels sont les niveaux de Jarh (critique) d\'un narrateur, du plus léger au plus sévère ?',
-      ar: 'ما مراتب الجرح من الأخف إلى الأشد؟',
-      en: 'What are the levels of Jarh (criticism) from lightest to most severe?',
+      fr: 'Dans le Taqrib d\'Ibn Hajar, quel ordre va de la critique la plus légère à la plus grave ?',
+      ar: 'في تقريب التهذيب، ما ترتيب ألفاظ الجرح من الأخف إلى الأشد؟',
+      en: 'In Ibn Hajar\'s Taqrib, which order goes from the lightest criticism to the most serious?',
     },
     options: [
-      { id: 'a', text: { fr: 'Layyin (faible) → Da\'if (très faible) → Matruk (abandonné) → Kadhdhab (menteur)', ar: 'ليّن ← ضعيف ← متروك ← كذاب', en: 'Layyin (soft) → Da\'if (weak) → Matruk (abandoned) → Kadhdhab (liar)' } },
-      { id: 'b', text: { fr: 'Thiqa (fiable) → Saduq (véridique)', ar: 'ثقة ← صدوق', en: 'Thiqa (reliable) → Saduq (truthful)' } },
-      { id: 'c', text: { fr: 'Tous les narrateurs sont égaux', ar: 'كل الرواة متساوون', en: 'All narrators are equal' } },
-      { id: 'd', text: { fr: 'Grand → Moyen → Petit', ar: 'كبير ← متوسط ← صغير', en: 'Big → Medium → Small' } },
+      { id: 'a', text: { fr: 'Layyin al-hadith → da\'if → matruk → kadhdhab', ar: 'ليِّن الحديث ← ضعيف ← متروك ← كذاب', en: 'Layyin al-hadith → da\'if → matruk → kadhdhab' } },
+      { id: 'b', text: { fr: 'Thiqa → saduq', ar: 'ثقة ← صدوق', en: 'Thiqa → saduq' } },
+      { id: 'c', text: { fr: 'Tous les transmetteurs se valent', ar: 'الرواة كلهم سواء', en: 'All transmitters are equal' } },
+      { id: 'd', text: { fr: 'Grand → moyen → petit', ar: 'كبير ← متوسط ← صغير', en: 'Big → medium → small' } },
     ],
     correctAnswer: 0,
     explanation: {
-      fr: 'Les niveaux de Jarh : 1) Layyin, Fihi Maqal (critiquable), 2) Da\'if, 3) Da\'if Jiddan (très faible), 4) Matruk (abandonné), 5) Muttaham bil-Kadhib (accusé de mensonge), 6) Kadhdhab/Wadda\' (menteur/fabricateur).',
-      ar: 'مراتب الجرح: 1) ليّن، فيه مقال، 2) ضعيف، 3) ضعيف جدًا، 4) متروك، 5) متهم بالكذب، 6) كذاب/وضّاع.',
-      en: 'Jarh levels: 1) Layyin, Fihi Maqal, 2) Da\'if, 3) Da\'if Jiddan, 4) Matruk, 5) Muttaham bil-Kadhib, 6) Kadhdhab/Wadda\'.',
+      fr: 'Rangs du Taqrib : 6) maqbul s\'il est corroboré, sinon layyin al-hadith ; 8) da\'if ; 10) matruk, wahi al-hadith, saqit ; 11) muttaham bil-kadhib ; 12) « celui qu\'on a qualifié de menteur et de fabricateur » (kadhdhab, wadda\').',
+      ar: 'مراتب تقريب التهذيب: السادسة: مقبول حيث يُتابع وإلا فليِّن الحديث، الثامنة: ضعيف، العاشرة: متروك، أو واهي الحديث، أو ساقط، الحادية عشرة: من اتُّهم بالكذب، الثانية عشرة: من أُطلق عليه اسم الكذب والوضع.',
+      en: 'Taqrib ranks: 6) maqbul if corroborated, otherwise layyin al-hadith; 8) da\'if; 10) matruk, wahi al-hadith, saqit; 11) muttaham bil-kadhib; 12) "one described as a liar and fabricator" (kadhdhab, wadda\').',
     },
     points: 3,
     difficulty: 'hard',
@@ -1217,21 +1215,21 @@ const ilmRijalQuestions: ExamQuestion[] = [
   {
     id: 'hadith-rijal-004',
     question: {
-      fr: 'Que signifie "Thiqa" (ثقة) dans l\'évaluation d\'un narrateur ?',
-      ar: 'ما معنى "ثقة" في تقييم الراوي؟',
-      en: 'What does "Thiqa" mean in narrator evaluation?',
+      fr: 'Que signifie « thiqa » (ثقة) pour un transmetteur ?',
+      ar: 'ما معنى « ثقة » في الراوي؟',
+      en: 'What does "thiqa" (ثقة) mean for a transmitter?',
     },
     options: [
-      { id: 'a', text: { fr: 'Un narrateur qui combine \'Adala (probité) et Dabt (précision)', ar: 'راوٍ جمع بين العدالة والضبط', en: 'A narrator combining \'Adala (probity) and Dabt (precision)' } },
-      { id: 'b', text: { fr: 'Un narrateur riche', ar: 'راوٍ غني', en: 'A wealthy narrator' } },
-      { id: 'c', text: { fr: 'Un narrateur âgé', ar: 'راوٍ كبير السن', en: 'An elderly narrator' } },
-      { id: 'd', text: { fr: 'Un narrateur qui voyage', ar: 'راوٍ مسافر', en: 'A traveling narrator' } },
+      { id: 'a', text: { fr: 'Un transmetteur qui réunit la probité (\'adala) et la précision (dabt)', ar: 'راوٍ جمع العدالة والضبط', en: 'A transmitter who combines uprightness (\'adala) and precision (dabt)' } },
+      { id: 'b', text: { fr: 'Un transmetteur riche', ar: 'راوٍ غني', en: 'A wealthy transmitter' } },
+      { id: 'c', text: { fr: 'Un transmetteur âgé', ar: 'راوٍ كبير السن', en: 'An elderly transmitter' } },
+      { id: 'd', text: { fr: 'Un transmetteur qui voyage', ar: 'راوٍ كثير الأسفار', en: 'A transmitter who travels' } },
     ],
     correctAnswer: 0,
     explanation: {
-      fr: 'Thiqa est le plus haut niveau de Ta\'dil (approbation). Le narrateur est juste (\'Adil : musulman, pubère, sain d\'esprit, sans péché majeur) et précis (Dabit : mémoire exacte).',
-      ar: 'الثقة أعلى مراتب التعديل. الراوي عدل (مسلم بالغ عاقل بلا كبيرة) وضابط (حافظ متقن).',
-      en: 'Thiqa is the highest Ta\'dil level. The narrator is just (\'Adil: Muslim, adult, sane, no major sin) and precise (Dabit: exact memory).',
+      fr: 'Ibn as-Salah : « On exige de celui dont la transmission fait preuve qu\'il soit probe (\'adl) et précis pour ce qu\'il rapporte. » Dans le Taqrib, « thiqa » est le troisième rang ; au-dessus, le deuxième, pour l\'éloge renforcé : « thiqa thiqa », « thiqa hafiz ».',
+      ar: 'قال ابن الصلاح: أجمع جماهير أئمة الحديث والفقه على أنه يشترط فيمن يحتج بروايته أن يكون عدلًا، ضابطًا لما يرويه. وفي تقريب التهذيب: ثقة في المرتبة الثالثة، وفوقها الثانية لمن أُكِّد مدحه: ثقة ثقة، ثقة حافظ.',
+      en: 'Ibn as-Salah: "The one whose narration is evidence must be upright (\'adl) and precise in what he narrates." In the Taqrib, "thiqa" is the third rank; above it, the second, for emphasised praise: "thiqa thiqa", "thiqa hafiz".',
     },
     points: 2,
     difficulty: 'medium',
@@ -1240,28 +1238,28 @@ const ilmRijalQuestions: ExamQuestion[] = [
 ];
 
 // ============================================
-// Questions - Fabrication des Hadiths (Phase 4)
+// Questions - Hadiths fabriqués
 // ============================================
 
 const fabricationQuestions: ExamQuestion[] = [
   {
     id: 'hadith-fabr-001',
     question: {
-      fr: 'Quelles étaient les principales motivations des fabricateurs de hadiths ?',
-      ar: 'ما الدوافع الرئيسية لوضع الأحاديث؟',
-      en: 'What were the main motivations of hadith fabricators?',
+      fr: 'D\'après Ibn as-Salah, quels fabricateurs ont fait le plus de tort ?',
+      ar: 'مَن أعظم الوضَّاعين ضررًا عند ابن الصلاح؟',
+      en: 'According to Ibn as-Salah, which fabricators did the most harm?',
     },
     options: [
-      { id: 'a', text: { fr: 'Politique (soutenir une faction), école juridique, ascétisme (encourager le bien), hérésie', ar: 'سياسية، مذهبية، زهدية (الترغيب)، بدعية', en: 'Political (support a faction), juridical school, asceticism (encourage good), heresy' } },
-      { id: 'b', text: { fr: 'Uniquement pour l\'argent', ar: 'للمال فقط', en: 'Only for money' } },
-      { id: 'c', text: { fr: 'Pour voyager', ar: 'للسفر', en: 'For travel' } },
-      { id: 'd', text: { fr: 'Aucune motivation connue', ar: 'لا دوافع معروفة', en: 'No known motivation' } },
+      { id: 'a', text: { fr: 'Les marchands', ar: 'التجار', en: 'Merchants' } },
+      { id: 'b', text: { fr: 'Des gens rattachés à l\'ascèse, qui fabriquaient « pour la récompense »', ar: 'قوم من المنسوبين إلى الزهد، وضعوا الحديث احتسابًا فيما زعموا', en: 'People affiliated with asceticism, who fabricated "for the reward"' } },
+      { id: 'c', text: { fr: 'Les poètes', ar: 'الشعراء', en: 'Poets' } },
+      { id: 'd', text: { fr: 'Les voyageurs', ar: 'المسافرون', en: 'Travellers' } },
     ],
-    correctAnswer: 0,
+    correctAnswer: 1,
     explanation: {
-      fr: 'Les fabricateurs avaient diverses motivations : politique (pro-Omeyyades, pro-Abbassides, pro-Ali), sectaire (Chiites, Kharijites), Zanadiqa (détruire l\'Islam de l\'intérieur), ou même des "pieux" voulant encourager le bien.',
-      ar: 'دوافع الوضّاعين متنوعة: سياسية (موالاة أو معارضة)، فرقية (شيعة، خوارج)، زندقة (هدم الإسلام)، أو حتى "متدينون" يريدون الترغيب في الخير.',
-      en: 'Fabricators had various motivations: political (pro-Umayyad, pro-Abbasid, pro-Ali), sectarian (Shia, Kharijites), Zanadiqa (destroy Islam from within), or even "pious" ones wanting to encourage good.',
+      fr: 'Ibn as-Salah : « Les plus nuisibles sont des gens rattachés à l\'ascèse, qui ont fabriqué des hadiths en espérant, prétendaient-ils, une récompense : les gens ont accepté leurs inventions par confiance en eux. » Ainsi Nuh ibn Abi Maryam avoua avoir fabriqué des hadiths sur les mérites des sourates.',
+      ar: 'قال ابن الصلاح: والواضعون للحديث أصناف، وأعظمهم ضررًا قوم من المنسوبين إلى الزهد، وضعوا الحديث احتسابًا فيما زعموا، فتقبَّل الناس موضوعاتهم ثقةً منهم بهم. ومنهم نوح بن أبي مريم الذي اعترف بوضع أحاديث في فضائل السور.',
+      en: 'Ibn as-Salah: "The most harmful are people affiliated with asceticism, who fabricated hadiths hoping, as they claimed, for reward: people accepted their inventions out of trust in them." Thus Nuh ibn Abi Maryam confessed to fabricating hadiths on the merits of the surahs.',
     },
     points: 3,
     difficulty: 'medium',
@@ -1270,21 +1268,21 @@ const fabricationQuestions: ExamQuestion[] = [
   {
     id: 'hadith-fabr-002',
     question: {
-      fr: 'Quels sont les signes indiquant qu\'un hadith est fabriqué (Mawdu\') ?',
-      ar: 'ما علامات الحديث الموضوع؟',
-      en: 'What are the signs indicating a hadith is fabricated (Mawdu\')?',
+      fr: 'Comment reconnaît-on un hadith fabriqué, selon Ibn as-Salah ?',
+      ar: 'بمَ يُعرف الحديث الموضوع عند ابن الصلاح؟',
+      en: 'How is a fabricated hadith recognised, according to Ibn as-Salah?',
     },
     options: [
-      { id: 'a', text: { fr: 'Aveu du fabricateur, narrateur connu menteur, contredit le Coran/Sunna authentique, langage non prophétique', ar: 'اعتراف الواضع، راوٍ معروف بالكذب، مخالفة القرآن/السنة، ركاكة اللفظ', en: 'Fabricator confession, known liar narrator, contradicts Quran/authentic Sunnah, unprophetic language' } },
-      { id: 'b', text: { fr: 'Le hadith est court', ar: 'الحديث قصير', en: 'The hadith is short' } },
-      { id: 'c', text: { fr: 'Le hadith parle de prière', ar: 'الحديث عن الصلاة', en: 'The hadith is about prayer' } },
-      { id: 'd', text: { fr: 'Aucun signe possible', ar: 'لا علامات ممكنة', en: 'No possible signs' } },
+      { id: 'a', text: { fr: 'À l\'aveu du fabricateur, ou à un indice tiré de l\'état du transmetteur ou du texte (mots et sens pauvres)', ar: 'بإقرار واضعه، أو بقرينة في حال الراوي أو المروي (ركاكة اللفظ والمعنى)', en: 'By the fabricator\'s admission, or by an indication in the state of the transmitter or of the text (poor wording and meaning)' } },
+      { id: 'b', text: { fr: 'Le hadith est court', ar: 'قِصَر الحديث', en: 'The hadith is short' } },
+      { id: 'c', text: { fr: 'Le hadith parle de la prière', ar: 'كونه في الصلاة', en: 'The hadith is about prayer' } },
+      { id: 'd', text: { fr: 'On ne peut pas le reconnaître', ar: 'لا يمكن معرفته', en: 'It cannot be recognised' } },
     ],
     correctAnswer: 0,
     explanation: {
-      fr: 'Signes de fabrication : 1) Aveu du fabricateur, 2) Menteur dans la chaîne, 3) Contredit Coran/raison/sens, 4) Récompense démesurée pour acte mineur, 5) Langage faible non prophétique, 6) Sujet où le besoin de mentir existait (partisanerie).',
-      ar: 'علامات الوضع: 1) اعتراف الواضع، 2) كذاب في السند، 3) مخالفة القرآن/العقل/الحس، 4) ثواب مبالغ لعمل صغير، 5) ركاكة اللفظ، 6) موضوع فيه داعٍ للكذب.',
-      en: 'Fabrication signs: 1) Fabricator confession, 2) Liar in chain, 3) Contradicts Quran/reason/sense, 4) Exaggerated reward for minor act, 5) Weak unprophetic language, 6) Topic where lying incentive existed.',
+      fr: 'Ibn as-Salah : « On reconnaît qu\'un hadith est fabriqué à l\'aveu de celui qui l\'a fabriqué, ou à ce qui équivaut à son aveu ; les savants comprennent aussi la fabrication à un indice tiré de l\'état du transmetteur ou de ce qui est rapporté : des hadiths longs ont été fabriqués, dont la pauvreté des mots et des sens témoigne de la fabrication. »',
+      ar: 'قال ابن الصلاح: وإنما يُعرف كون الحديث موضوعًا بإقرار واضعه، أو ما يتنزل منزلة إقراره، وقد يفهمون الوضع من قرينة حال الراوي أو المروي، فقد وُضعت أحاديث طويلة يشهد بوضعها ركاكة ألفاظها ومعانيها.',
+      en: 'Ibn as-Salah: "A hadith is known to be fabricated by the admission of its fabricator, or by what amounts to his admission; the scholars also understand fabrication from an indication in the state of the transmitter or of what is narrated: long hadiths have been fabricated whose poor wording and meaning bear witness to their fabrication."',
     },
     points: 3,
     difficulty: 'hard',
@@ -1293,21 +1291,21 @@ const fabricationQuestions: ExamQuestion[] = [
   {
     id: 'hadith-fabr-003',
     question: {
-      fr: 'Que doit faire un musulman s\'il découvre qu\'un hadith est fabriqué ?',
-      ar: 'ماذا يفعل المسلم إذا علم أن حديثًا موضوع؟',
-      en: 'What should a Muslim do if they discover a hadith is fabricated?',
+      fr: 'Que doit faire un musulman qui sait qu\'un hadith est fabriqué ?',
+      ar: 'ماذا يفعل المسلم إذا علم أن الحديث موضوع؟',
+      en: 'What should a Muslim do who knows a hadith is fabricated?',
     },
     options: [
-      { id: 'a', text: { fr: 'Le transmettre quand même', ar: 'ينقله على أي حال', en: 'Transmit it anyway' } },
-      { id: 'b', text: { fr: 'Il est interdit de le transmettre sans avertir qu\'il est fabriqué', ar: 'يحرم نقله دون بيان أنه موضوع', en: 'It is forbidden to transmit it without warning it is fabricated' } },
-      { id: 'c', text: { fr: 'L\'ignorer complètement', ar: 'يتجاهله تمامًا', en: 'Completely ignore it' } },
-      { id: 'd', text: { fr: 'Le modifier', ar: 'يعدّله', en: 'Modify it' } },
+      { id: 'a', text: { fr: 'Le transmettre quand même', ar: 'يرويه مع ذلك', en: 'Pass it on anyway' } },
+      { id: 'b', text: { fr: 'Ne le rapporter qu\'en disant qu\'il est fabriqué', ar: 'لا يرويه إلا مع بيان وضعه', en: 'Only narrate it while stating that it is fabricated' } },
+      { id: 'c', text: { fr: 'Le modifier', ar: 'يعدِّله', en: 'Modify it' } },
+      { id: 'd', text: { fr: 'L\'enseigner comme preuve', ar: 'يحتج به', en: 'Teach it as evidence' } },
     ],
     correctAnswer: 1,
     explanation: {
-      fr: 'Le Prophète ﷺ a dit : "Celui qui rapporte de moi un hadith qu\'il sait être mensonger est l\'un des menteurs." (Muslim). On peut le mentionner pour avertir, mais pas comme preuve.',
-      ar: 'قال ﷺ: "من حدث عني بحديث يُرى أنه كذب فهو أحد الكاذبين" (مسلم). يجوز ذكره للتحذير لا للاحتجاج.',
-      en: 'The Prophet ﷺ said: "Whoever narrates a hadith from me knowing it to be a lie is one of the liars." (Muslim). One may mention it to warn, but not as proof.',
+      fr: 'Ibn as-Salah : « Il n\'est permis à personne qui connaît son état de le rapporter, dans quelque sens que ce soit, sans dire en même temps qu\'il est fabriqué. » Et dans l\'introduction du Sahih de Muslim : « Celui qui rapporte de moi un hadith en sachant que c\'est un mensonge est l\'un des menteurs. »',
+      ar: 'قال ابن الصلاح: ولا تحل روايته لأحد علم حاله في أي معنى كان إلا مقرونًا ببيان وضعه. وفي مقدمة صحيح مسلم: « مَنْ حَدَّثَ عَنِّي بِحَدِيثٍ يُرَى أَنَّهُ كَذِبٌ فَهُوَ أَحَدُ الْكَاذِبِينَ ».',
+      en: 'Ibn as-Salah: "It is not permitted for anyone who knows its status to narrate it, in any sense whatsoever, without stating at the same time that it is fabricated." And in the introduction to Sahih Muslim: "Whoever narrates from me a hadith knowing that it is a lie is one of the liars."',
     },
     points: 2,
     difficulty: 'medium',
@@ -1316,28 +1314,28 @@ const fabricationQuestions: ExamQuestion[] = [
 ];
 
 // ============================================
-// Questions - Recueils Secondaires (Phase 4)
+// Questions - Autres recueils
 // ============================================
 
 const recueilsSecondairesQuestions: ExamQuestion[] = [
   {
     id: 'hadith-recueil-sec-001',
     question: {
-      fr: 'Quelle est la différence entre un "Jami\'" et un "Sunan" ?',
-      ar: 'ما الفرق بين الجامع والسنن؟',
-      en: 'What is the difference between a "Jami\'" and a "Sunan"?',
+      fr: 'Qu\'apporte le Jami\' d\'at-Tirmidhi, selon Ibn as-Salah ?',
+      ar: 'ما الذي يميز جامع الترمذي عند ابن الصلاح؟',
+      en: 'What does Jami\' at-Tirmidhi offer, according to Ibn as-Salah?',
     },
     options: [
-      { id: 'a', text: { fr: 'Jami\' couvre tous les sujets (croyance, Fiqh, Sira, Tafsir...), Sunan se limite aux hadiths juridiques (Ahkam)', ar: 'الجامع يشمل جميع الأبواب، والسنن تقتصر على أحاديث الأحكام', en: 'Jami\' covers all topics (creed, Fiqh, Sira, Tafsir...), Sunan is limited to legal hadiths (Ahkam)' } },
-      { id: 'b', text: { fr: 'Aucune différence', ar: 'لا فرق', en: 'No difference' } },
-      { id: 'c', text: { fr: 'Jami\' est plus court', ar: 'الجامع أقصر', en: 'Jami\' is shorter' } },
-      { id: 'd', text: { fr: 'Sunan est plus ancien', ar: 'السنن أقدم', en: 'Sunan is older' } },
+      { id: 'a', text: { fr: 'Il ne contient que des hadiths faibles', ar: 'لا يحوي إلا الضعيف', en: 'It contains only weak hadiths' } },
+      { id: 'b', text: { fr: 'C\'est une référence pour connaître le hadith hasan', ar: 'هو أصل في معرفة الحديث الحسن', en: 'It is a reference for knowing the hasan hadith' } },
+      { id: 'c', text: { fr: 'Il n\'a pas de chaînes', ar: 'بلا أسانيد', en: 'It has no chains' } },
+      { id: 'd', text: { fr: 'C\'est le plus ancien recueil', ar: 'أقدم المصنفات', en: 'It is the oldest collection' } },
     ],
-    correctAnswer: 0,
+    correctAnswer: 1,
     explanation: {
-      fr: 'Les Jami\' (comme Bukhari, Tirmidhi) couvrent 8 sujets principaux. Les Sunan (Abu Dawud, Nasa\'i, Ibn Majah) se concentrent sur les hadiths juridiques classés par chapitres de Fiqh.',
-      ar: 'الجوامع (كالبخاري والترمذي) تغطي 8 أبواب رئيسية. والسنن (أبو داود، النسائي، ابن ماجه) تركز على أحاديث الأحكام مرتبة على أبواب الفقه.',
-      en: 'Jami\' works (like Bukhari, Tirmidhi) cover 8 main topics. Sunan (Abu Dawud, Nasa\'i, Ibn Majah) focus on legal hadiths organized by Fiqh chapters.',
+      fr: 'Ibn as-Salah : « Le livre d\'Abu \'Isa at-Tirmidhi est une référence pour connaître le hadith hasan : c\'est lui qui en a fait connaître le nom et l\'a souvent mentionné dans son Jami\'. »',
+      ar: 'قال ابن الصلاح: كتاب أبي عيسى الترمذي أصل في معرفة الحديث الحسن، وهو الذي نوَّه باسمه، وأكثر من ذكره في جامعه.',
+      en: 'Ibn as-Salah: "The book of Abu \'Isa at-Tirmidhi is a reference for knowing the hasan hadith: he is the one who made its name known and mentioned it often in his Jami\'."',
     },
     points: 3,
     difficulty: 'hard',
@@ -1347,20 +1345,20 @@ const recueilsSecondairesQuestions: ExamQuestion[] = [
     id: 'hadith-recueil-sec-002',
     question: {
       fr: 'Qu\'est-ce que le Mustadrak d\'al-Hakim ?',
-      ar: 'ما هو المستدرك للحاكم؟',
-      en: 'What is the Mustadrak of al-Hakim?',
+      ar: 'ما المستدرك للحاكم؟',
+      en: 'What is al-Hakim\'s Mustadrak?',
     },
     options: [
-      { id: 'a', text: { fr: 'Un recueil de hadiths que l\'auteur considère authentiques selon les critères de Bukhari/Muslim mais non inclus par eux', ar: 'مجموعة أحاديث يرى المؤلف صحتها على شرط الشيخين لكنهما لم يخرجاها', en: 'A collection of hadiths the author considers authentic by Bukhari/Muslim criteria but not included by them' } },
-      { id: 'b', text: { fr: 'Une critique de Sahih Bukhari', ar: 'نقد لصحيح البخاري', en: 'A criticism of Sahih Bukhari' } },
-      { id: 'c', text: { fr: 'Un livre de Fiqh Maliki', ar: 'كتاب فقه مالكي', en: 'A Maliki Fiqh book' } },
-      { id: 'd', text: { fr: 'Un commentaire du Coran', ar: 'تفسير للقرآن', en: 'A Quran commentary' } },
+      { id: 'a', text: { fr: 'Un recueil de hadiths que l\'auteur juge authentiques et qui manquent aux deux Sahih', ar: 'كتاب جمع فيه مؤلفه أحاديث رآها صحيحة مما فات الصحيحين', en: 'A collection of hadiths the author considers authentic and which are missing from the two Sahihs' } },
+      { id: 'b', text: { fr: 'Une critique du Sahih d\'al-Bukhari', ar: 'نقد لصحيح البخاري', en: 'A critique of Sahih al-Bukhari' } },
+      { id: 'c', text: { fr: 'Un livre de fiqh malikite', ar: 'كتاب في الفقه المالكي', en: 'A book of Maliki fiqh' } },
+      { id: 'd', text: { fr: 'Un commentaire du Coran', ar: 'تفسير للقرآن', en: 'A commentary on the Qur\'an' } },
     ],
     correctAnswer: 0,
     explanation: {
-      fr: 'Al-Hakim an-Naysaburi (321-405 H) a compilé des hadiths qu\'il jugeait authentiques mais oubliés par Bukhari/Muslim. Cependant, sa classification est considérée trop indulgente. Adh-Dhahabi l\'a critiqué.',
-      ar: 'جمع الحاكم النيسابوري (321-405 هـ) أحاديث رآها صحيحة فاتت الشيخين. لكن تصحيحه متساهل. وقد انتقده الذهبي.',
-      en: 'Al-Hakim an-Naysaburi (321-405 H) compiled hadiths he deemed authentic but missed by Bukhari/Muslim. However, his classification is considered too lenient. Adh-Dhahabi criticized him.',
+      fr: 'Ibn as-Salah : « Un grand livre qui contient beaucoup de ce qui leur a échappé ; même si certaines parties sont critiquées, il en reste beaucoup d\'authentique. » Al-Hakim est mort en 405 H.',
+      ar: 'قال ابن الصلاح: المستدرك على الصحيحين للحاكم كتاب كبير، يشتمل مما فاتهما على شيء كثير، وإن يكن عليه في بعضه مقال فإنه يصفو له منه صحيح كثير. توفي الحاكم سنة 405 هـ.',
+      en: 'Ibn as-Salah: "A large book containing much of what they missed; even if parts of it are criticised, much authentic material remains." Al-Hakim died in 405 AH.',
     },
     points: 3,
     difficulty: 'hard',
@@ -1369,21 +1367,21 @@ const recueilsSecondairesQuestions: ExamQuestion[] = [
   {
     id: 'hadith-recueil-sec-003',
     question: {
-      fr: 'Qu\'est-ce qu\'un "Musannaf" dans la terminologie du hadith ?',
-      ar: 'ما هو المصنف في مصطلح الحديث؟',
-      en: 'What is a "Musannaf" in hadith terminology?',
+      fr: 'Que contient le Muwatta\' de Malik, en plus des hadiths du Prophète ﷺ ?',
+      ar: 'ماذا يحوي موطأ مالك مع الأحاديث المرفوعة؟',
+      en: 'What does Malik\'s Muwatta\' contain besides the hadiths of the Prophet ﷺ?',
     },
     options: [
-      { id: 'a', text: { fr: 'Un recueil organisé par chapitres de Fiqh incluant hadiths, paroles de Compagnons et Tabi\'in', ar: 'مجموعة مرتبة على أبواب الفقه تشمل الأحاديث وآثار الصحابة والتابعين', en: 'A collection organized by Fiqh chapters including hadiths, Companion and Tabi\'in statements' } },
-      { id: 'b', text: { fr: 'Un livre écrit par un Compagnon', ar: 'كتاب كتبه صحابي', en: 'A book written by a Companion' } },
-      { id: 'c', text: { fr: 'Un livre de grammaire', ar: 'كتاب نحو', en: 'A grammar book' } },
-      { id: 'd', text: { fr: 'Un recueil de poésie', ar: 'ديوان شعر', en: 'A poetry collection' } },
+      { id: 'a', text: { fr: 'Rien d\'autre', ar: 'لا شيء غيرها', en: 'Nothing else' } },
+      { id: 'b', text: { fr: 'Des poèmes', ar: 'أشعارًا', en: 'Poems' } },
+      { id: 'c', text: { fr: 'Des récits sans chaîne (balaghat), des paroles de Compagnons et de Successeurs, et le fiqh de Malik', ar: 'بلاغات، وأقوالًا للصحابة والتابعين، وفقه مالك', en: 'Reports without a chain (balaghat), sayings of Companions and Successors, and Malik\'s fiqh' } },
+      { id: 'd', text: { fr: 'Uniquement des hadiths qudsi', ar: 'الأحاديث القدسية فقط', en: 'Only hadith qudsi' } },
     ],
-    correctAnswer: 0,
+    correctAnswer: 2,
     explanation: {
-      fr: 'Les Musannafat (comme celui d\'Ibn Abi Shayba et d\'Abd ar-Razzaq) incluent non seulement les hadiths prophétiques mais aussi les Athar (paroles) des Compagnons et Tabi\'in, organisés par thèmes juridiques.',
-      ar: 'المصنفات (كمصنف ابن أبي شيبة وعبد الرزاق) تشمل الأحاديث النبوية وآثار الصحابة والتابعين، مرتبة على الأبواب الفقهية.',
-      en: 'Musannafat (like Ibn Abi Shayba and Abd ar-Razzaq) include not only prophetic hadiths but also Athar (statements) of Companions and Tabi\'in, organized by legal topics.',
+      fr: 'Le Muwatta\', classé par chapitres, réunit le marfu\', des balaghat (« il lui est parvenu que… »), les paroles des Compagnons et des Successeurs, et les avis de Malik lui-même. Ibn as-Salah rapporte qu\'ash-Shafi\'i en faisait l\'éloge avant l\'existence des deux Sahih.',
+      ar: 'الموطأ مرتب على الأبواب، يجمع المرفوع والبلاغات (بلغه أن…) وأقوال الصحابة والتابعين وفقه مالك نفسه. ونقل ابن الصلاح ثناء الشافعي عليه قبل وجود الصحيحين.',
+      en: 'The Muwatta\', arranged by chapters, gathers the marfu\', balaghat ("it reached him that…"), the sayings of the Companions and Successors, and Malik\'s own views. Ibn as-Salah reports that ash-Shafi\'i praised it before the two Sahihs existed.',
     },
     points: 3,
     difficulty: 'hard',
@@ -1392,28 +1390,28 @@ const recueilsSecondairesQuestions: ExamQuestion[] = [
 ];
 
 // ============================================
-// Questions - Femmes Savantes Critique Moderne Phase 2
+// Questions - Femmes savantes et réponses aux critiques
 // ============================================
 
 const femmesModerneQuestions: ExamQuestion[] = [
   {
     id: 'hadith-femmes-001',
     question: {
-      fr: 'Combien de Hadiths Aisha (que Allah lagrée) a-t-elle transmis ?',
-      ar: 'كم حديثا روت عائشة رضي الله عنها؟',
-      en: 'How many Hadiths did Aisha transmit?',
+      fr: 'Combien de hadiths compte le musnad de \'Aisha, d\'après adh-Dhahabi ?',
+      ar: 'كم يبلغ مسند عائشة عند الذهبي؟',
+      en: 'How many hadiths does \'Aisha\'s musnad contain, according to adh-Dhahabi?',
     },
     options: [
-      { id: 'a', text: { fr: 'Environ 100 hadiths', ar: 'حوالي 100 حديث', en: 'About 100 hadiths' } },
-      { id: 'b', text: { fr: 'Environ 500 hadiths', ar: 'حوالي 500 حديث', en: 'About 500 hadiths' } },
-      { id: 'c', text: { fr: 'Plus de 2200 hadiths parmi les 7 plus grands transmetteurs', ar: 'أكثر من 2200 حديث من السبعة المكثرين', en: 'Over 2200 hadiths among the 7 greatest transmitters' } },
-      { id: 'd', text: { fr: 'Aucun hadith', ar: 'لا أحاديث', en: 'No hadiths' } },
+      { id: 'a', text: { fr: 'Environ 100', ar: 'نحو مائة', en: 'About 100' } },
+      { id: 'b', text: { fr: 'Environ 500', ar: 'نحو خمسمائة', en: 'About 500' } },
+      { id: 'c', text: { fr: '2 210', ar: '2210', en: '2,210' } },
+      { id: 'd', text: { fr: 'Aucun', ar: 'لا شيء', en: 'None' } },
     ],
     correctAnswer: 2,
     explanation: {
-      fr: 'Aisha est parmi les 7 plus grands transmetteurs (al-Mukthirun). Elle a transmis 2210 hadiths et était référence en Fiqh, exégèse et sciences du Hadith.',
-      ar: 'عائشة رضي الله عنها من السبعة المكثرين في الرواية. روت 2210 حديثا وكانت مرجعا في الفقه والتفسير وعلوم الحديث.',
-      en: 'Aisha is among the 7 greatest transmitters. She transmitted 2210 hadiths and was a reference in Fiqh, exegesis and Hadith sciences.',
+      fr: 'Adh-Dhahabi (Siyar A\'lam an-Nubala\') : « Le musnad de \'Aisha atteint deux mille deux cent dix hadiths. » Abu Musa al-Ash\'ari a dit : « Jamais un hadith ne nous a posé de difficulté, à nous les Compagnons, sans que nous trouvions auprès de \'Aisha une science à son sujet » (at-Tirmidhi 3883).',
+      ar: 'قال الذهبي في سير أعلام النبلاء: مسند عائشة يبلغ ألفين ومائتين وعشرة أحاديث. وقال أبو موسى الأشعري: « مَا أَشْكَلَ عَلَيْنَا أَصْحَابَ رَسُولِ اللَّهِ ﷺ حَدِيثٌ قَطُّ فَسَأَلْنَا عَائِشَةَ إِلَّا وَجَدْنَا عِنْدَهَا مِنْهُ عِلْمًا » [الترمذي 3883].',
+      en: 'Adh-Dhahabi (Siyar A\'lam an-Nubala\'): "The musnad of \'Aisha reaches two thousand two hundred and ten hadiths." Abu Musa al-Ash\'ari said: "Never did a hadith cause us, the Companions, any difficulty, but we found that \'Aisha had knowledge about it" (at-Tirmidhi 3883).',
     },
     points: 3,
     difficulty: 'hard',
@@ -1422,67 +1420,67 @@ const femmesModerneQuestions: ExamQuestion[] = [
   {
     id: 'hadith-femmes-002',
     question: {
-      fr: 'Quelle femme Sahaba était célèbre pour ses questions détaillées au Prophète sur les sujets sensibles ?',
-      ar: 'أي صحابية مشهورة بأسئلتها التفصيلية للنبي صلى الله عليه وسلم عن مواضيع حساسة؟',
-      en: 'Which female Sahaba was famous for detailed questions to the Prophet on sensitive topics?',
+      fr: 'Ibn \'Umar rapportait : « Le mort est puni pour les pleurs des vivants. » Qu\'a dit \'Aisha ?',
+      ar: 'روى ابن عمر « إن الميت ليعذب ببكاء الحي »، فماذا قالت عائشة؟',
+      en: 'Ibn \'Umar reported: "The dead person is punished for the weeping of the living." What did \'Aisha say?',
     },
     options: [
-      { id: 'a', text: { fr: 'Asma bint Abu Bakr', ar: 'أسماء بنت أبي بكر', en: 'Asma bint Abu Bakr' } },
-      { id: 'b', text: { fr: 'Umm Salama', ar: 'أم سلمة', en: 'Umm Salama' } },
-      { id: 'c', text: { fr: 'Asma bint Umays', ar: 'أسماء بنت عميس', en: 'Asma bint Umays' } },
-      { id: 'd', text: { fr: 'Aisha bint Abu Bakr', ar: 'عائشة بنت أبي بكر', en: 'Aisha bint Abu Bakr' } },
+      { id: 'a', text: { fr: 'Qu\'il avait menti', ar: 'إنه كذب', en: 'That he had lied' } },
+      { id: 'b', text: { fr: 'Qu\'il avait raison, sans réserve', ar: 'إنه أصاب بلا تحفظ', en: 'That he was right, without reservation' } },
+      { id: 'c', text: { fr: 'Qu\'elle ne connaissait pas ce sujet', ar: 'إنها لا تعرف المسألة', en: 'That she did not know the matter' } },
+      { id: 'd', text: { fr: '« Il n\'a pas menti, mais il a oublié ou s\'est trompé »', ar: '« أَمَا إِنَّهُ لَمْ يَكْذِبْ، وَلَكِنَّهُ نَسِيَ أَوْ أَخْطَأَ »', en: '"He did not lie, but he forgot or made a mistake"' } },
     ],
     correctAnswer: 3,
     explanation: {
-      fr: 'Aisha était célèbre pour poser des questions directes sur des sujets délicats (menstruation, Janaba, rapports intimes, Ghusl). Umm Salama disait : Excellentes les femmes Ansar qui apprennent sans retenue.',
-      ar: 'عائشة رضي الله عنها مشهورة بطرح أسئلة مباشرة عن مواضيع دقيقة. قالت أم سلمة: نعم النساء نساء الأنصار لم يمنعهن الحياء.',
-      en: 'Aisha was famous for direct questions on delicate topics. Umm Salama said: Excellent are Ansar women who learn without shyness.',
+      fr: '\'Aisha dit : « Qu\'Allah pardonne à Abu \'Abd ar-Rahman ! Il n\'a pas menti, mais il a oublié ou s\'est trompé » (Muslim 932). Az-Zarkashi a réuni ses corrections des Compagnons dans al-Ijaba li-irad ma istadrakathu \'Aisha \'ala as-Sahaba.',
+      ar: 'قالت عائشة: « يَغْفِرُ اللَّهُ لِأَبِي عَبْدِ الرَّحْمَنِ، أَمَا إِنَّهُ لَمْ يَكْذِبْ، وَلَكِنَّهُ نَسِيَ أَوْ أَخْطَأَ » [مسلم 932]. وقد جمع الزركشي استدراكاتها في كتاب الإجابة لإيراد ما استدركته عائشة على الصحابة.',
+      en: '\'Aisha said: "May Allah forgive Abu \'Abd ar-Rahman! He did not lie, but he forgot or made a mistake" (Muslim 932). Az-Zarkashi gathered her corrections of the Companions in al-Ijaba li-irad ma istadrakathu \'Aisha \'ala as-Sahaba.',
     },
     points: 3,
     difficulty: 'medium',
     category: 'femmes-savantes',
   },
   {
-    id: 'hadith-critique-001',
+    id: 'hadith-critique-moderne-001',
     question: {
-      fr: 'Comment répondre : "Les Hadiths ont été écrits 200 ans après le Prophète, donc peu fiables" ?',
-      ar: 'كيف نرد على: الأحاديث كُتبت بعد 200 سنة فهي غير موثوقة؟',
-      en: 'How to respond: "Hadiths were written 200 years after the Prophet thus unreliable"?',
+      fr: 'Comment répondre à : « Les hadiths ont été écrits deux cents ans après le Prophète ﷺ, donc ils ne sont pas fiables » ?',
+      ar: 'كيف نجيب عن قول: كُتبت الأحاديث بعد مئتي سنة فلا يُوثق بها؟',
+      en: 'How should one answer: "The hadiths were written two hundred years after the Prophet ﷺ, so they are unreliable"?',
     },
     options: [
-      { id: 'a', text: { fr: 'Vrai les hadiths ne sont pas fiables', ar: 'صحيح الأحاديث غير موثوقة', en: 'True hadiths are unreliable' } },
-      { id: 'b', text: { fr: 'FAUX : Écriture dès époque prophétique, transmission orale rigoureuse avec Isnad, compilation au 2e siècle Hijri', ar: 'خطأ: كتابة في العهد النبوي، نقل شفهي صارم، تدوين بالقرن الثاني', en: 'FALSE: Writing from prophetic era, rigorous oral transmission with Isnad, compilation 2nd century Hijri' } },
-      { id: 'c', text: { fr: 'On ne peut pas répondre', ar: 'لا يمكننا الرد', en: 'We cannot respond' } },
-      { id: 'd', text: { fr: 'Les hadiths sont inventés', ar: 'الأحاديث مختلقة', en: 'Hadiths are fabricated' } },
+      { id: 'a', text: { fr: 'C\'est vrai, les hadiths ne sont pas fiables', ar: 'صحيح، لا يوثق بها', en: 'True, the hadiths are unreliable' } },
+      { id: 'b', text: { fr: 'C\'est faux : on écrivait dès l\'époque du Prophète ﷺ, \'Umar ibn \'Abd al-\'Aziz a fait mettre le hadith par écrit, et chaque récit garde son isnad', ar: 'غير صحيح: كانت الكتابة في العهد النبوي، وأمر عمر بن عبد العزيز بكتابة الحديث، ولكل خبر إسناده', en: 'False: writing existed in the Prophet\'s ﷺ time, \'Umar ibn \'Abd al-\'Aziz had the hadith written down, and every report keeps its isnad' } },
+      { id: 'c', text: { fr: 'On ne peut pas répondre', ar: 'لا جواب', en: 'It cannot be answered' } },
+      { id: 'd', text: { fr: 'Les hadiths sont inventés', ar: 'الأحاديث مختلقة', en: 'The hadiths are invented' } },
     ],
     correctAnswer: 1,
     explanation: {
-      fr: 'Écriture précoce (Sahifa Abdullah ibn Amr), transmission orale avec Isnad strict, Bukhari environ 160 ans après Hijra, science Jarh wa Tadil vérifiait chaque narrateur. Comparé aux Évangiles sans chaîne.',
-      ar: 'كتابة مبكرة، نقل شفهي بإسناد صارم، البخاري حوالي 160 سنة، علم الجرح والتعديل فحص كل راو. مقارنة بالأناجيل بدون سلسلة.',
-      en: 'Early writing (Sahifa Abdullah ibn Amr), oral transmission with strict Isnad, Bukhari about 160 years after Hijra, Jarh wa Tadil verified each narrator. Compared to Gospels without chain.',
+      fr: 'Abu Hurayra disait de \'Abdullah ibn \'Amr : « Car lui écrivait, et moi je n\'écrivais pas » (al-Bukhari 113) ; le Prophète ﷺ a dit : « Écrivez pour Abu Shah » (al-Bukhari 2434) ; et \'Umar ibn \'Abd al-\'Aziz a écrit à Abu Bakr ibn Hazm de mettre par écrit le hadith du Prophète ﷺ (al-Bukhari, Livre de la science).',
+      ar: 'قال أبو هريرة عن عبد الله بن عمرو: « فَإِنَّهُ كَانَ يَكْتُبُ وَلَا أَكْتُبُ » [البخاري 113]، وقال النبي ﷺ: « اكْتُبُوا لِأَبِي شَاهٍ » [البخاري 2434]، وكتب عمر بن عبد العزيز إلى أبي بكر بن حزم: انظر ما كان من حديث رسول الله ﷺ فاكتبه (صحيح البخاري، كتاب العلم).',
+      en: 'Abu Hurayra said of \'Abdullah ibn \'Amr: "For he used to write and I did not write" (al-Bukhari 113); the Prophet ﷺ said: "Write for Abu Shah" (al-Bukhari 2434); and \'Umar ibn \'Abd al-\'Aziz wrote to Abu Bakr ibn Hazm to write down the hadith of the Prophet ﷺ (al-Bukhari, Book of Knowledge).',
     },
     points: 3,
     difficulty: 'hard',
     category: 'critique-moderne',
   },
   {
-    id: 'hadith-critique-002',
+    id: 'hadith-critique-moderne-002',
     question: {
-      fr: 'Comment répondre : "Certains hadiths contredisent le Coran donc Hadith non fiable" ?',
-      ar: 'كيف نرد على: بعض الأحاديث تناقض القرآن؟',
-      en: 'How to respond: "Some hadiths contradict Quran thus Hadith unreliable"?',
+      fr: 'Comment répondre à : « Le Coran suffit, les hadiths n\'y ajoutent rien » ?',
+      ar: 'كيف نجيب عن قول: القرآن يكفي ولا حاجة إلى الحديث؟',
+      en: 'How should one answer: "The Qur\'an is enough, the hadiths add nothing to it"?',
     },
     options: [
-      { id: 'a', text: { fr: 'Les hadiths peuvent contredire le Coran', ar: 'يمكن للأحاديث أن تناقض القرآن', en: 'Hadiths can contradict Quran' } },
-      { id: 'b', text: { fr: 'Principe : Hadith contredisant Coran rejeté. Contradictions apparentes : mauvaise compréhension ou Hadith explique Coran', ar: 'المبدأ: حديث يناقض القرآن مردود. التناقضات الظاهرية: سوء فهم أو الحديث يشرح القرآن', en: 'Principle: Hadith contradicting Quran rejected. Apparent contradictions: misunderstanding or Hadith explains Quran' } },
-      { id: 'c', text: { fr: 'Le Coran peut être contredit', ar: 'يمكن للقرآن أن يُناقَض', en: 'Quran can be contradicted' } },
-      { id: 'd', text: { fr: 'Aucune règle', ar: 'لا توجد قاعدة', en: 'No rule' } },
+      { id: 'a', text: { fr: 'Les hadiths contredisent le Coran', ar: 'الأحاديث تخالف القرآن', en: 'The hadiths contradict the Qur\'an' } },
+      { id: 'b', text: { fr: 'La Sunna authentique explique le Coran : le seuil du vol, par exemple, est précisé par la Sunna', ar: 'السنة الصحيحة تبيِّن القرآن، ومن ذلك بيان حدِّ السرقة', en: 'The authentic Sunnah explains the Qur\'an: the threshold for theft, for example, is specified by the Sunnah' } },
+      { id: 'c', text: { fr: 'Le Coran peut être contredit', ar: 'يمكن مخالفة القرآن', en: 'The Qur\'an can be contradicted' } },
+      { id: 'd', text: { fr: 'Il n\'y a aucune règle', ar: 'لا قاعدة', en: 'There is no rule' } },
     ],
     correctAnswer: 1,
     explanation: {
-      fr: 'Pas de contradiction réelle entre Coran et Sunna authentique. Exemples : Coran "ne priez pas ivres" puis Hadith "Vin totalement interdit". Coran "coupez main voleur" Hadith précise Nisab. La Sunna explique.',
-      ar: 'لا تعارض حقيقي بين القرآن والسنة. أمثلة: لا تقربوا الصلاة سكارى ثم الخمر محرم. اقطعوا يد السارق والحديث يحدد النصاب. السنة تشرح.',
-      en: 'No real contradiction between Quran and authentic Sunnah. Examples: Quran "dont pray intoxicated" then Hadith "Wine totally forbidden". Quran "cut thief hand" Hadith specifies Nisab. Sunnah explains.',
+      fr: 'Allah dit : ﴿ Et vers toi, Nous avons fait descendre le Coran, pour que tu exposes clairement aux gens ce qu\'on a fait descendre pour eux ﴾ (An-Nahl : 44). Le verset dit : ﴿ Le voleur et la voleuse, à tous deux coupez la main ﴾ (Al-Ma\'idah : 38), et la Sunna précise : « La main est coupée pour un quart de dinar et plus » (al-Bukhari 6789).',
+      ar: 'قال تعالى: ﴿وَأَنْزَلْنَا إِلَيْكَ الذِّكْرَ لِتُبَيِّنَ لِلنَّاسِ مَا نُزِّلَ إِلَيْهِمْ﴾ [النحل: 44]. وفي القرآن: ﴿وَالسَّارِقُ وَالسَّارِقَةُ فَاقْطَعُوا أَيْدِيَهُمَا﴾ [المائدة: 38]، وبيَّنت السنة: « تُقْطَعُ الْيَدُ فِي رُبُعِ دِينَارٍ فَصَاعِدًا » [البخاري 6789].',
+      en: 'Allah says: ﴿ And We revealed to you the message that you may make clear to the people what was sent down to them ﴾ (An-Nahl: 44). The verse says: ﴿ [As for] the thief, the male and the female, amputate their hands ﴾ (Al-Ma\'idah: 38), and the Sunnah specifies: "The hand is cut off for a quarter of a dinar and upwards" (al-Bukhari 6789).',
     },
     points: 3,
     difficulty: 'hard',
@@ -1491,26 +1489,24 @@ const femmesModerneQuestions: ExamQuestion[] = [
 ];
 
 // ============================================
-// Assemblage de l'examen COMPLET
+// Assemblage de l'examen complet (60 questions)
 // ============================================
 
 const allQuestions: ExamQuestion[] = [
-  ...definitionsQuestions,       // 4 questions
-  ...classificationQuestions,    // 5 questions
-  ...isnadQuestions,             // 4 questions
-  ...recueilsQuestions,          // 4 questions
-  ...savantsQuestions,           // 3 questions
-  ...critiqueQuestions,          // 3 questions
-  ...hadithsCelebresQuestions,   // 8 questions
-  ...femmesModerneQuestions,     // 4 questions (Phase 2)
-  // Phase 4 - Enrichissement avancé
-  ...typesFaiblessesQuestions,   // 6 questions (Phase 4)
-  ...savantsDetaillesQuestions,  // 5 questions (Phase 4)
-  ...methodologieQuestions,      // 4 questions (Phase 4)
-  ...ilmRijalQuestions,          // 4 questions (Phase 4)
-  ...fabricationQuestions,       // 3 questions (Phase 4)
-  ...recueilsSecondairesQuestions, // 3 questions (Phase 4)
-  // Total : 60 questions
+  ...definitionsQuestions, // 4 questions
+  ...classificationQuestions, // 5 questions
+  ...isnadQuestions, // 4 questions
+  ...recueilsQuestions, // 4 questions
+  ...savantsQuestions, // 3 questions
+  ...critiqueQuestions, // 3 questions
+  ...hadithsCelebresQuestions, // 8 questions
+  ...typesFaiblessesQuestions, // 6 questions
+  ...savantsDetaillesQuestions, // 5 questions
+  ...methodologieQuestions, // 4 questions
+  ...ilmRijalQuestions, // 4 questions
+  ...fabricationQuestions, // 3 questions
+  ...recueilsSecondairesQuestions, // 3 questions
+  ...femmesModerneQuestions, // 4 questions
 ];
 
 export const examHadithFinal: ExamConfig = {
