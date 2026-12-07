@@ -9,9 +9,9 @@ export const fiqhMuamalatMeta: CourseMeta = {
     en: 'Fiqh of Transactions',
   },
   description: {
-    ar: 'دراسة شاملة لأحكام البيوع والمعاملات المالية في الإسلام وفق منهج الفقه المقارن',
-    fr: 'Étude complète des règles de commerce et transactions financières en Islam selon la méthodologie du fiqh comparé',
-    en: 'Comprehensive study of trade rules and financial transactions in Islam according to comparative fiqh methodology',
+    ar: 'أحكام البيوع والمعاملات المالية من القرآن والسنة الصحيحة وقرارات مجمع الفقه الإسلامي الدولي',
+    fr: "Les règles du commerce et des transactions financières d'après le Coran, la Sunna authentique et les résolutions de l'Académie internationale du fiqh islamique",
+    en: "The rules of trade and financial transactions from the Qur'an, the authentic Sunna and the resolutions of the International Islamic Fiqh Academy",
   },
   category: 'fiqh',
   level: 'intermediate',
