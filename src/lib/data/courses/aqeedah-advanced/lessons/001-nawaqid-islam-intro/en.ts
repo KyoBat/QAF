@@ -1,230 +1,117 @@
 /**
  * Lesson 001: The Nullifiers of Islam — Introduction
  * نواقض الإسلام — مقدمة
+ * English content - aligned on the verified French version
  */
 
 const content = `
 # 📜 The Nullifiers of Islam — Introduction
 
 > **﴿ إِنَّ الدِّينَ عِندَ اللَّهِ الْإِسْلَامُ ﴾**
-> *"Indeed, the religion in the sight of Allah is Islam."* — [Âl 'Imrân: 19]
+> *"Indeed, the religion in the sight of Allah is Islam."* — [Al 'Imran: 19]
 
 ---
 
-## 📚 Definition of Nullifiers
+## 📚 Definition of the Nullifiers
 
 ### Linguistic meaning
 
-**النواقض** (Nawâqid): plural of Nâqid, from "naqada" = to nullify, invalidate, destroy.
+**النواقض** (Nawaqid): plural of Naqid, from "naqada" = to annul, invalidate, undo.
 
 ### Technical meaning
 
 | Term | Definition |
 |------|------------|
-| **Nullifiers of Islam** | Statements, actions, or beliefs that remove their doer from Islam |
-| **Kufr Akbar (Major)** | That which removes from the religion and nullifies deeds |
-| **Kufr Asghar (Minor)** | That which does not remove but is a grave sin |
+| **Nullifiers of Islam** | Beliefs, words or acts that take their author out of Islam |
+| **Kufr Akbar (major)** | Ibn al-Qayyim: it entails eternity in Hell (Madarij as-Salikin) |
+| **Kufr Asghar (minor)** | Ibn al-Qayyim: it exposes to the threat, without eternity in Hell (Madarij as-Salikin) |
 
 ---
 
-## ⚠️ Importance of This Subject
+## ⚠️ Prophetic Warning
 
-### Why study the nullifiers?
-
-| Reason | Explanation |
-|--------|-------------|
-| **Protect one's faith** | Know what invalidates belief to avoid it |
-| **Correct misconceptions** | Many fall into nullifiers out of ignorance |
-| **Respond to doubts** | Understand the boundaries of faith and disbelief |
-| **Avoid extremism** | Not accusing Muslims of disbelief unjustly |
-
-### Prophetic warning
-
-> **« مَنْ قَالَ لأَخِيهِ: يَا كَافِرُ، فَقَدْ بَاءَ بِهَا أَحَدُهُمَا »**
-> *"Whoever says to his brother: 'O disbeliever!', it returns upon one of them."*
+> **« أَيُّمَا رَجُلٍ قَالَ لأَخِيهِ يَا كَافِرُ فَقَدْ بَاءَ بِهَا أَحَدُهُمَا »**
+> *"Whoever says to his brother, 'O disbeliever!', it returns upon one of them."*
 > — Al-Bukhari (6104), Muslim (60)
 
 ---
 
-## 📋 Categories of Disbelief
+## 📋 The Categories of Disbelief
 
-### Major disbelief (that removes from Islam)
+### Major disbelief (which takes one out of Islam)
 
-| Type | Definition | Example |
-|------|------------|---------|
-| **Kufr al-Juhûd** | Denying what is known of the religion by necessity | Denying Allah's existence |
-| **Kufr at-Takdhîb** | Rejecting Allah or His Messenger | Rejecting the Quran |
-| **Kufr al-Istikbâr** | Refusal and arrogance despite knowledge | The disbelief of Iblis |
-| **Kufr al-I'râd** | Completely abandoning the religion | Not learning or practicing |
-| **Kufr an-Nifâq** | Displaying Islam while hiding disbelief | The hypocrites |
+Ibn al-Qayyim counts five kinds (Madarij as-Salikin):
+
+| Type | Definition |
+|------|------------|
+| **Kufr at-Takdhib** | Denial |
+| **Kufr al-Istikbar** | Refusal out of arrogance despite acknowledgement, like Iblis: ﴿ أَبَىٰ وَاسْتَكْبَرَ وَكَانَ مِنَ الْكَافِرِينَ ﴾ (Al-Baqara: 34) |
+| **Kufr al-I'rad** | Turning away |
+| **Kufr ash-Shakk** | Doubt |
+| **Kufr an-Nifaq** | Hypocrisy |
 
 ### Minor disbelief
 
-| Type | Example | Proof |
-|------|---------|-------|
-| **Ingratitude for blessings** | Denying Allah's favors | ﴿ وَضَرَبَ اللَّهُ مَثَلًا قَرْيَةً ﴾ |
-| **Fighting between Muslims** | Combat among believers | "Insulting a Muslim is corruption, fighting him is disbelief" |
-| **Swearing by other than Allah** | Swearing by ancestors or saints | "Whoever swears by other than Allah has disbelieved" |
+| Type | Evidence |
+|------|----------|
+| **Ingratitude for blessings** | ﴿ فَكَفَرَتْ بِأَنْعُمِ اللَّهِ ﴾ (An-Nahl: 112) |
+| **Fighting between Muslims** | "Insulting a Muslim is wickedness, and fighting him is disbelief" (Al-Bukhari 48, Muslim 64) |
+| **Attacking lineage and wailing over the dead** | "Two things among people are disbelief: attacking lineage and wailing over the dead" (Muslim 67) |
+| **Swearing by other than Allah** | "Whoever swears by other than Allah has disbelieved or associated" (At-Tirmidhi 1535, Abu Dawud 3251); at-Tirmidhi reports that some scholars understood it as a severe warning |
 
 ---
 
 ## 🔟 The Ten Nullifiers
 
-### According to Sheikh Muhammad ibn Abd al-Wahhab رحمه الله
+### According to the epistle Nawaqid al-Islam of Muhammad ibn 'Abd al-Wahhab
 
-| # | Nullifier | Brief Explanation |
-|---|-----------|-------------------|
-| 1 | **Associating partners with Allah (Shirk)** | Directing worship to other than Allah |
-| 2 | **Taking intermediaries** | Invoking and supplicating to other than Allah |
-| 3 | **Not considering polytheists as disbelievers** | Doubting the disbelief of those Allah declared disbelievers |
-| 4 | **Believing another guidance is better** | Preferring man-made laws to the Shari'ah |
-| 5 | **Hating what the Messenger brought** | Despising the rulings of Islam |
-| 6 | **Mocking the religion** | Ridiculing Allah, His Messenger, or His religion |
-| 7 | **Magic** | Practicing or approving of it |
-| 8 | **Supporting polytheists against Muslims** | Aiding disbelievers against believers |
-| 9 | **Completely abandoning the religion** | Not learning or practicing |
-| 10 | **Believing one can exit the Shari'ah** | Like Al-Khadir with Musa |
+| # | Nullifier | Verse |
+|---|-----------|-------|
+| 1 | **Association in the worship of Allah (Shirk)** | An-Nisa': 48; Al-Ma'ida: 72 |
+| 2 | **Placing intermediaries between oneself and Allah** whom one invokes, asks for intercession and relies upon | — |
+| 3 | **Not considering the polytheists disbelievers**, doubting their disbelief or approving their doctrine | — |
+| 4 | **Believing that another guidance is more perfect than that of the Prophet ﷺ**, or that another judgment is better than his | — |
+| 5 | **Hating something of what the Messenger ﷺ brought**, even while practising it | Muhammad: 9 |
+| 6 | **Mocking something of the religion of the Messenger ﷺ**, its reward or its punishment | At-Tawba: 65-66 |
+| 7 | **Magic**: practising it or approving of it | Al-Baqara: 102 |
+| 8 | **Supporting the polytheists and helping them against the Muslims** | Al-Ma'ida: 51 |
+| 9 | **Believing that some people may leave the Law of Muhammad ﷺ**, as al-Khadir could leave the Law of Musa | — |
+| 10 | **Turning away from the religion of Allah**, neither learning it nor practising it | As-Sajda: 22 |
 
----
-
-## ⚖️ Conditions and Impediments of Takfir
-
-### Conditions for judging an individual
-
-| Condition | Explanation |
-|-----------|-------------|
-| **Knowledge** | That he knows his act is disbelief |
-| **Intent** | That he intended the act |
-| **Free will** | That he was not coerced |
-| **Maturity and sanity** | That he is adult and of sound mind |
-
-### Impediments to Takfir
-
-| Impediment | Proof |
-|------------|-------|
-| **Ignorance** | ﴿ وَمَا كُنَّا مُعَذِّبِينَ حَتَّىٰ نَبْعَثَ رَسُولًا ﴾ |
-| **Coercion** | ﴿ إِلَّا مَنْ أُكْرِهَ وَقَلْبُهُ مُطْمَئِنٌّ بِالْإِيمَانِ ﴾ |
-| **Erroneous interpretation** | Incorrect ijtihad with good intention |
-| **Mistake** | Unintentional error |
+The epistle concludes: there is no difference, in all these nullifiers, between the one who jests, the one who is serious and the one who is afraid, except the one who is coerced.
 
 ---
 
-## 🎯 Contemporary Cases
+## ⚖️ What Prevents Judging a Person a Disbeliever
 
-### 🌐 Case 1: Insults on Social Media
-
-> **Situation:** Ahmed, 19, in a moment of anger on social media, wrote insults against Allah after reading a provocative comment. He immediately realized his mistake.
-
-**❓ Has he left Islam because of this post?**
-
-<details>
-<summary>📜 View the answer</summary>
-
-**📖 Analysis:**
-
-| Criterion | Application |
-|-----------|-------------|
-| **The act itself** | Insulting Allah is a major nullifier |
-| **Extreme anger** | Can be an impediment if total loss of control |
-| **Immediate regret** | Sign that the heart rejects the act |
-| **Solution** | Sincere repentance, Shahada, and delete the post |
-
-> 💡 **Rule:** Extreme anger that causes loss of reason is an impediment to Takfir, but repentance and renewal of faith remain obligatory.
-
-</details>
+| Impediment | Evidence |
+|------------|----------|
+| **Ignorance** | ﴿ وَمَا كُنَّا مُعَذِّبِينَ حَتَّىٰ نَبْعَثَ رَسُولًا ﴾ (Al-Isra': 15); the man who asked for his body to be burned, saying "if my Lord gets hold of me, He will punish me", and whom Allah forgave (Al-Bukhari 3481) |
+| **Coercion** | ﴿ إِلَّا مَنْ أُكْرِهَ وَقَلْبُهُ مُطْمَئِنٌّ بِالْإِيمَانِ ﴾ (An-Nahl: 106) |
+| **Error** | ﴿ وَلَيْسَ عَلَيْكُمْ جُنَاحٌ فِيمَا أَخْطَأْتُم بِهِ ﴾ (Al-Ahzab: 5); the man who, overjoyed, said "O Allah, You are my servant and I am Your lord": "he erred out of extreme joy" (Muslim 2747) |
+| **Childhood, insanity, sleep** | "The pen is lifted from three: the sleeper until he wakes, the child until he grows up, and the insane until he regains his reason" (At-Tirmidhi 1423) |
 
 ---
 
-### 🕌 Case 2: Mocking the Worshippers
+## 🎯 Contemporary Case
 
-> **Situation:** At a family gathering, Karim mocked his praying cousin saying: "You're wasting your time with these outdated rituals."
+### 🕌 Mocking the Prayer
+
+> **Situation:** At a family gathering, Karim mocked his cousin who prays, saying: "You're wasting your time with these outdated rituals."
 
 **❓ Is mocking the prayer a nullifier?**
 
 <details>
-<summary>📜 View the answer</summary>
+<summary>📜 See the answer</summary>
 
 **📖 Analysis:**
 
 | Criterion | Application |
 |-----------|-------------|
-| **Target of mockery** | The Salat itself (pillar of Islam) |
-| **Key difference** | Mocking religion ≠ mocking the person |
-| **Verse** | ﴿ قُلْ أَبِاللَّهِ وَآيَاتِهِ وَرَسُولِهِ كُنتُمْ تَسْتَهْزِئُونَ ﴾ |
+| **Target of the mockery** | The prayer itself |
+| **Verse** | ﴿ قُلْ أَبِاللَّهِ وَآيَاتِهِ وَرَسُولِهِ كُنتُمْ تَسْتَهْزِئُونَ ﴾ (At-Tawba: 65) |
 
-> 💡 **Rule:** Mocking religion, its rites or its symbols is a nullifier of Islam. Mocking a person for something else (their appearance, etc.) is forbidden but not a nullifier.
-
-</details>
-
----
-
-### ⚖️ Case 3: Preferring Civil Laws
-
-> **Situation:** Salim, a lawyer, publicly declares: "Western laws are more just than Sharia because they better protect women's rights."
-
-**❓ Is this declaration a nullifier?**
-
-<details>
-<summary>📜 View the answer</summary>
-
-**📖 Analysis:**
-
-| Criterion | Application |
-|-----------|-------------|
-| **Content** | Preferring human legislation over Allah's |
-| **Intention** | Does he truly believe human law is superior? |
-| **Context** | Ignorance vs clear conviction |
-| **Solution** | Clarification and teaching before judgment |
-
-> 💡 **Rule:** Sincerely believing that human legislation is better than Allah's is a nullifier. But we must verify if it's ignorance, poor wording, or genuine conviction.
-
-</details>
-
----
-
-### 📿 Case 4: Wearing Amulets "for Baraka"
-
-> **Situation:** Fatima wears a pendant with Quranic verses "to protect from the evil eye," believing that the object itself has protective power.
-
-**❓ Is this shirk that nullifies Islam?**
-
-<details>
-<summary>📜 View the answer</summary>
-
-**📖 Analysis:**
-
-| Criterion | Application |
-|-----------|-------------|
-| **Belief in the object** | Does she believe it protects independently of Allah? |
-| **Difference** | Legitimate cause vs invented cause |
-| **Fatima's case** | Probably minor shirk (ignorance) |
-| **If believing in inherent power** | Could become major shirk |
-
-> 💡 **Rule:** Wearing amulets is at minimum forbidden. If the person believes the object protects by itself (without Allah), it's major shirk. If they believe it's a blessed cause, it's minor shirk.
-
-</details>
-
----
-
-### 📜 Case 5: Playing a Blasphemous Role
-
-> **Situation:** Omar, a Muslim actor, accepts a role in a film where his character pronounces words of disbelief and prostrates to an idol.
-
-**❓ Is he a disbeliever for playing this role?**
-
-<details>
-<summary>📜 View the answer</summary>
-
-**📖 Analysis:**
-
-| Criterion | Application |
-|-----------|-------------|
-| **Physical act** | Pronouncing kufr, prostrating to other than Allah |
-| **Intention** | Playing a fictional character |
-| **Scholars' view** | Act is forbidden even if "fiction" |
-| **Judgment on person** | Requires study of Takfir conditions |
-
-> 💡 **Rule:** Words and acts of disbelief are forbidden even when playing a role. However, judging the actor as a disbeliever requires verifying the conditions of Takfir. The act remains haram in all cases.
+> 💡 **Rule:** Mocking something of the religion is the sixth nullifier of the epistle, and jesting is no excuse: ﴿ لَا تَعْتَذِرُوا قَدْ كَفَرْتُم بَعْدَ إِيمَانِكُمْ ﴾ (At-Tawba: 66).
 
 </details>
 
@@ -232,27 +119,19 @@ const content = `
 
 ## 💭 Reflection
 
-> *"A person's tongue can save them or destroy them. How many words spoken without thought have taken their speaker out of Islam!"*
-
-— Teaching of the scholars
+> *"The servant speaks a word that angers Allah without paying it any attention, and it makes him fall into Hell." (Al-Bukhari 6478)*
 
 ---
 
 ## ❓ Frequently Asked Questions
 
-### Q1: Does committing an act of disbelief automatically make someone a disbeliever?
+### Q1: Does whoever commits an act of disbelief automatically become a disbeliever?
 
-**Answer**: No, one must distinguish:
-- **Judgment on the act**: This act is disbelief
-- **Judgment on the individual**: Requires verification of conditions and absence of impediments
+**Answer**: No, one must distinguish the act from the person. The man who doubted that Allah could resurrect him said a word of disbelief, and Allah forgave him because he acted out of fear of Him (Al-Bukhari 3481).
 
-### Q2: Who has the right to declare someone a disbeliever?
+### Q2: What is the danger of unjust Takfir?
 
-**Answer**: Takfir is a judgment of Allah and His Messenger. Only **established scholars** can pronounce it after establishing the proof.
-
-### Q3: What is the danger of unjust Takfir?
-
-**Answer**: The Prophet ﷺ said: "Whoever says to his brother: 'O disbeliever!', it returns upon one of them." — Meaning the accusation returns to the accuser if false.
+**Answer**: The Prophet ﷺ said: "Whoever says to his brother, 'O disbeliever!', it returns upon one of them: if he is as he said [so be it], otherwise it returns upon him" (Muslim 60).
 
 ---
 
@@ -260,21 +139,22 @@ const content = `
 
 | Point | Rule |
 |-------|------|
-| **Nullifiers** | Statements, actions, and beliefs that remove from Islam |
-| **Two types of disbelief** | Major (excludes) and minor (does not exclude) |
-| **Takfir** | Has conditions and impediments |
-| **Caution** | Do not accuse Muslims of disbelief unjustly |
+| **The nullifiers** | Beliefs, words and acts that take one out of Islam |
+| **Two types of disbelief** | Major (eternity in Hell) and minor (threat without eternity) |
+| **Judging the person** | Ignorance, coercion, error, childhood and insanity prevent it |
+| **Caution** | Unjust takfir falls back on its author (Muslim 60) |
 
 ---
 
 ## 📚 Sources
 
-| Book | Author |
+| Work | Author |
 |------|--------|
-| Nawâqid al-Islâm | Sheikh Muhammad ibn Abd al-Wahhab |
-| Majmû' al-Fatâwâ | Ibn Taymiyyah |
-| Al-Qawâ'id al-Muthlâ | Ibn Uthaymin |
-| Sharh Nawâqid al-Islâm | Sheikh Salih al-Fawzan |
+| The Qur'an | — |
+| Sahih al-Bukhari, Sahih Muslim | — |
+| Jami' at-Tirmidhi, Sunan Abi Dawud | — |
+| Nawaqid al-Islam | Muhammad ibn 'Abd al-Wahhab |
+| Madarij as-Salikin | Ibn al-Qayyim |
 
 ---
 

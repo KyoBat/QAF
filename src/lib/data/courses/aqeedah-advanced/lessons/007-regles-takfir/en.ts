@@ -1,328 +1,150 @@
 /**
  * Lesson 007: Rules of Takfir — Sunni Methodology
  * ضوابط التكفير — منهج أهل السنة
+ * English content - aligned on the verified French version
  */
 
 const content = `
 # ⚖️ Rules of Takfir — Sunni Methodology
 
 > **﴿ وَمَا كُنَّا مُعَذِّبِينَ حَتَّىٰ نَبْعَثَ رَسُولًا ﴾**
-> *"And We never punish until We have sent a Messenger."*
-> — [Al-Isrâ': 15]
+> *"And never would We punish until We sent a messenger."*
+> — [Al-Isra': 15]
 
 ---
 
 ## 📚 Definition of Takfir
 
 ### Linguistic meaning
-**At-Takfîr**: judging a person as a disbeliever.
+**At-Takfir**: judging a person to be a disbeliever.
 
 ### Technical meaning
 | Term | Definition |
 |------|------------|
 | **Takfir** | Judging that a specific person has left Islam |
-| **Kufr** | Leaving Islam through speech, action, or belief |
+| **Kufr** | Leaving Islam through a word, an act or a belief |
 
 ---
 
-## ⚡ Severity of Takfir
+## ⚡ The Gravity of Takfir
 
 ### In the Sunnah
 
 | Hadith | Meaning |
 |--------|---------|
-| "Whoever says to his brother: O disbeliever, it returns upon one of them" | Takfir is a double-edged sword |
-| "Cursing the believer is like killing him" | Severity of attacking the Muslim |
+| "Whoever says to his brother, 'O disbeliever!', it returns upon one of them" (Al-Bukhari 6104, Muslim 60) | Unjust takfir returns upon its author |
+| "Cursing a believer is like killing him, and accusing a believer of disbelief is like killing him" (Al-Bukhari 6105) | The gravity of the accusation |
 
-### Among scholars
+### In the Qur'an
 
-| Scholar | Statement |
-|---------|-----------|
-| **Ibn Taymiyyah** | "Takfir is Allah's right; it's not allowed to declare a Muslim disbeliever for a sin" |
-| **Ibn al-Qayyim** | "Judging people as disbelievers is among the greatest injustice" |
-| **Adh-Dhahabî** | "Caution in Takfir is from the way of the Salaf" |
+> **﴿ فَتَبَيَّنُوا وَلَا تَقُولُوا لِمَنْ أَلْقَىٰ إِلَيْكُمُ السَّلَامَ لَسْتَ مُؤْمِنًا ﴾**
+> *"Investigate; and do not say to one who gives you [a greeting of] peace 'You are not a believer'."*
+> — [An-Nisa': 94]
 
 ---
 
-## 📋 Difference between General and Specific Takfir
+## 📋 The Difference Between the Act and the Person
 
-### General (absolute) Takfir
-
-| Description | Example |
-|-------------|---------|
-| **Judgment on the act** | Whoever does this has disbelieved |
-| **No specific person** | The general rule |
-| **Permissible** | Established by texts |
-
-### Specific (individual) Takfir
-
-| Description | Rule |
-|-------------|------|
-| **Judgment on a specific person** | So-and-so is a disbeliever |
-| **Requires conditions** | Conditions must be met, impediments absent |
-| **Very dangerous** | Reserved for scholars only |
-
----
-
-## ✅ Conditions of Takfir
-
-### Conditions that must be met
-
-| Condition | Explanation |
-|-----------|-------------|
-| **Knowledge** | That he knows his act is disbelief |
-| **Intent** | That he intended the act |
-| **Free choice** | That he is willing, not coerced |
-| **Puberty** | That he is mature |
-| **Sanity** | That he is of sound mind |
+| Judgment | Evidence |
+|----------|----------|
+| **On the act** | The texts say: "whoever does this has disbelieved" (lesson 1) |
+| **On the person** | The man who doubted that Allah could resurrect him said a word of disbelief, and Allah forgave him (Al-Bukhari 3481) |
 
 ---
 
 ## 🚫 Impediments to Takfir
 
-### Recognized impediments
-
-| Impediment | Proof |
-|------------|-------|
-| **Ignorance** | ﴿ وَمَا كُنَّا مُعَذِّبِينَ حَتَّىٰ نَبْعَثَ رَسُولًا ﴾ |
-| **Coercion** | ﴿ إِلَّا مَنْ أُكْرِهَ وَقَلْبُهُ مُطْمَئِنٌّ بِالْإِيمَانِ ﴾ |
-| **Mistake** | "My Ummah is exempted from mistake, forgetfulness, and compulsion" |
-| **Acceptable interpretation** | Wrong ijtihad with good intention |
-| **Insanity** | The pen is lifted from the insane |
-| **Intense anger** | One who doesn't realize what he says |
+| Impediment | Evidence |
+|------------|----------|
+| **Ignorance** | ﴿ وَمَا كُنَّا مُعَذِّبِينَ حَتَّىٰ نَبْعَثَ رَسُولًا ﴾ (Al-Isra': 15) |
+| **Coercion** | ﴿ إِلَّا مَنْ أُكْرِهَ وَقَلْبُهُ مُطْمَئِنٌّ بِالْإِيمَانِ ﴾ (An-Nahl: 106) |
+| **Error and forgetfulness** | "Allah has pardoned my community for error, forgetfulness and what they are coerced into" (Ibn Majah 2045); ﴿ رَبَّنَا لَا تُؤَاخِذْنَا إِن نَّسِينَا أَوْ أَخْطَأْنَا ﴾, Allah answered: "I have done so" (Muslim 126) |
+| **Insanity and childhood** | "The pen is lifted from three…" (At-Tirmidhi 1423) |
 
 ---
 
-## 📜 Sunni Methodology of Takfir
+## 📜 The Sunni Methodology of Takfir
 
-### Golden rules
+### Verifying before judging
 
-| Rule | Explanation |
-|------|-------------|
-| **Distinguish type from individual** | Judging the act doesn't necessitate judging the doer |
-| **Don't rush** | Patience and verification |
-| **Establish proof** | Teach the ignorant before judging |
-| **Investigate** | Know the circumstances |
-| **Leave it to scholars** | Takfir is the domain of the people of knowledge |
+| Rule | Evidence |
+|------|----------|
+| **Verifying reports** | ﴿ إِن جَاءَكُمْ فَاسِقٌ بِنَبَإٍ فَتَبَيَّنُوا ﴾ (Al-Hujurat: 6) |
+| **Hearing the excuse** | 'Umar wanted to kill Hatib, who had informed Quraysh, saying he was a hypocrite; the Prophet ﷺ heard Hatib, said "he has told the truth", and recalled that he had been present at Badr (Al-Bukhari 3007) |
+| **Hearts are not searched** | Usama killed a man who had said "La ilaha illa Allah", thinking he said it out of fear of the weapons: "Did you cut open his heart to know whether he said it or not?" (Muslim 96) |
 
 ### What is not Takfir
 
-| Case | Ruling |
-|------|--------|
-| **Major sins other than Shirk** | Don't render their doer a disbeliever |
-| **Juristic disagreement** | The disagreer is not a disbeliever |
-| **Acceptable interpretation** | The interpreter is not a disbeliever |
-| **Scholar's slip** | Forgiven by his good deeds |
-
----
-
-## 📖 Stories from the Salaf: Imam Ahmad's Caution in Takfir
-
-A man came to **Imam Ahmad ibn Hanbal** رحمه الله and said:
-
-"O Imam! So-and-so says the Quran is created. Should we declare him a disbeliever?"
-
-Imam Ahmad said: **"Saying the Quran is created is disbelief. As for so-and-so specifically, I don't declare him a disbeliever until proof is established upon him."**
-
-And he رحمه الله used to say: **"I don't declare anyone from the people of the Qiblah a disbeliever."**
-
-Even though Al-Ma'mûn and Al-Mu'tasim imprisoned him, beat him, and nearly killed him because of their saying that the Quran was created!
-
-**Lesson learned**: See the caution of this Imam! He didn't let the injustice done to him push him to rush into takfir. He distinguished between judging the statement and judging the speaker.
+| Case | Evidence |
+|------|----------|
+| **Major sins other than Shirk** | "Even if he committed adultery and stole" (Al-Bukhari 1237); two groups of believers who fight remain believers (Al-Hujurat: 9) |
+| **Error in an effort of interpretation** | "When the judge makes an effort of interpretation and errs, he has one reward" (Al-Bukhari 7352, Muslim 1716) |
 
 ---
 
 ## 🎯 Contemporary Cases
 
-### Case 1: A Youth Insulting Religion on Social Media
+### 🐦 Case 1: Pronouncing Takfir on Twitter against a scholar
 
-**Omar** sees posts on Twitter by a youth insulting Islam and mocking the Prophet ﷺ.
+> **Situation:** A user posts a tweet declaring a famous scholar a disbeliever because of a controversial fatwa.
 
-**Question**: Should we judge him as a disbeliever?
-
-**Answer**: 
-- ❌ **The act itself**: Insulting the religion and Prophet is major disbelief by consensus
-- ⚠️ **Judging the specific person**: Requires verifying conditions and absence of impediments
-- ✅ **What we must do**: Disassociate from this act and advise if possible
-- ❌ **What we shouldn't do**: Issue individual takfir judgments
-
----
-
-### Case 2: One Who Abandons Prayer Due to Laziness
-
-**Khalid** is a young Muslim but hasn't prayed for years. He says: "I'm a believer but lazy."
-
-**Question**: Has he disbelieved?
-
-**Answer**:
-- ⚠️ **Scholarly difference**: This is a disputed issue among scholars
-- ❌ **Majority of Salaf's view**: One who completely abandons prayer is a disbeliever
-- ⚠️ **Some scholars' view**: He's not a disbeliever but in great danger
-- ✅ **Our duty**: Advise him and warn him of Allah, not issue a takfir ruling
-
----
-
-### Case 3: One Who Permits Bank Interest
-
-**Ahmad** says: "The prohibited interest is only pre-Islamic usury. As for today's bank interest, it's permissible!"
-
-**Question**: What's the ruling on his statement and on him?
-
-**Answer**:
-- ❌ **Permitting what there's consensus on forbidding**: Disbelief if with knowledge and stubbornness
-- ⚠️ **But Ahmad might be**: Making a wrong interpretation, or ignorant, or following a fatwa he heard
-- ✅ **Our duty**: Clarify the truth to him with evidence, not rush to declare him a disbeliever
-
----
-
-### Case 4: One Who Rules by Man-Made Laws
-
-**A ruler** in a Muslim country rules by laws contrary to Sharî'ah.
-
-**Question**: Has he disbelieved?
-
-**Answer**:
-- ❌ **Whoever replaced the Sharî'ah and considers it permissible**: Has disbelieved
-- ⚠️ **Whoever rules by other than Allah's law believing it's forbidden**: Minor disbelief according to most
-- ⚠️ **Takfir of specific individual**: Only after establishing proof and knowing his situation
-
-> Ibn 'Abbâs said regarding ﴿وَمَن لَّمْ يَحْكُم بِمَا أَنزَلَ اللَّهُ﴾: **"Disbelief less than disbelief"**
-
----
-
-## 💡 Pause and Reflect
-
-**Personal question**: 
-
-Why were the Salaf cautious about takfir, while today we see some rushing into it?
-
-Reflect on these reasons:
-1. **Ignorance** of takfir's rules and conditions
-2. **Uncontrolled zeal** without knowledge
-3. **Arrogance** and desire for prominence
-4. **Following desires** and not scholars
-
-Remember: Takfir without right is among the most dangerous matters. The Prophet ﷺ warned us severely about it!
-
----
-
-## 🎯 Contemporary Cases
-
-### 🐦 Case 1: Pronouncing Takfir on Twitter against a Scholar
-
-> **Situation:** A user publishes a tweet declaring a famous scholar a disbeliever because of a controversial fatwa.
-
-**❓ Is this public takfir valid?**
+**❓ What do the texts say?**
 
 <details>
-<summary>📜 View the answer</summary>
+<summary>📜 See the answer</summary>
 
 **📖 Analysis:**
 
 | Criterion | Application |
 |-----------|-------------|
-| Qualification | The user is not a qualified scholar |
-| Proof establishment | No proof established to the scholar |
-| Conditions verified | Not examined |
-| Impediments considered | Not considered |
+| The gravity | "Accusing a believer of disbelief is like killing him" (Al-Bukhari 6105) |
+| Error of interpretation | Rewarded once (Al-Bukhari 7352) |
 
-> 💡 **Rule:** Takfir is the prerogative of scholars after establishing proof and verifying conditions/impediments.
+> 💡 **Rule:** Unjust takfir returns upon its author (Muslim 60).
 
 </details>
 
 ---
 
-### 👤 Case 2: Takfir of a Parent Who Doesn't Pray
+### 👤 Case 2: A parent who does not pray
 
-> **Situation:** A young Muslim discovers his father never prays. He considers him a disbeliever and cuts ties.
+> **Situation:** A young Muslim discovers that his father never prays. He considers him a disbeliever and cuts ties.
 
-**❓ Can he declare his father a disbeliever and cut ties?**
+**❓ May he cut ties?**
 
 <details>
-<summary>📜 View the answer</summary>
+<summary>📜 See the answer</summary>
 
 **📖 Analysis:**
 
 | Criterion | Application |
 |-----------|-------------|
-| Scholarly difference | Debate among scholars about abandoning prayer |
-| Son's role | He is not a judge to establish takfir |
-| Good conduct | Maintaining ties remains obligatory |
-| Advice | Must invite with wisdom |
+| Parents, even polytheists | ﴿ وَصَاحِبْهُمَا فِي الدُّنْيَا مَعْرُوفًا ﴾ (Luqman: 15) |
+| Advice | "The religion is sincere advice" (Muslim 55) |
 
-> 💡 **Rule:** Even in case of a parent's major sin, good conduct and family ties remain obligatory.
+> 💡 **Rule:** Even towards parents who call to shirk, good conduct is required (Luqman: 15).
 
 </details>
 
 ---
 
-### 📢 Case 3: YouTube Preacher Declaring Sects as Disbelievers
+### 💬 Case 3: Saying "kafir" to someone in anger
 
-> **Situation:** A preacher with millions of subscribers declares an entire Islamic sect as disbelievers in his videos.
+> **Situation:** During an argument, a Muslim says to his brother: "You are a kafir!" in anger.
 
-**❓ Is this global judgment in accordance with takfir rules?**
+**❓ What are the consequences of this word?**
 
 <details>
-<summary>📜 View the answer</summary>
+<summary>📜 See the answer</summary>
 
 **📖 Analysis:**
 
 | Criterion | Application |
 |-----------|-------------|
-| Collective takfir | Different from individual takfir |
-| Nuance needed | Each individual must be judged separately |
-| Individual conditions | Vary from person to person |
-| Responsibility | Great before Allah for public accusations |
+| Hadith | "If he is as he said [so be it], otherwise it returns upon him" (Muslim 60) |
+| Gravity | "Accusing a believer of disbelief is like killing him" (Al-Bukhari 6105) |
 
-> 💡 **Rule:** Takfir of a group doesn't automatically imply takfir of each individual member.
-
-</details>
-
----
-
-### 🏛️ Case 4: Ruler Who Applies Non-Islamic Laws
-
-> **Situation:** A Muslim ruler applies positive (civil) laws different from Sharia in his country.
-
-**❓ Is he automatically a disbeliever?**
-
-<details>
-<summary>📜 View the answer</summary>
-
-**📖 Analysis:**
-
-| Criterion | Application |
-|-----------|-------------|
-| Istihlâl | Does he make lawful what Allah forbade? |
-| Coercion | Are there external pressures? |
-| Interpretation | Does he believe he's acting correctly? |
-| Proof establishment | Has proof been established? |
-
-> 💡 **Rule:** The judgment depends on the heart's state (istihlâl) and circumstances, not just the apparent act.
-
-</details>
-
----
-
-### 💬 Case 5: Saying "Kafir" to Someone in Anger
-
-> **Situation:** During an argument, a Muslim says to his brother: "You are a kafir!" under the effect of anger.
-
-**❓ What are the consequences of this statement?**
-
-<details>
-<summary>📜 View the answer</summary>
-
-**📖 Analysis:**
-
-| Criterion | Application |
-|-----------|-------------|
-| Hadith | "If someone says to his brother: O disbeliever, it returns to one of them" |
-| Danger | Extremely grave statement |
-| Repentance | Obligation to repent |
-| Apology | Must seek forgiveness from the person |
-
-> 💡 **Rule:** Saying "kafir" without right is forbidden and the statement may return against the one who says it.
+> 💡 **Rule:** Saying "kafir" without right is forbidden and the word returns upon the one who says it (Muslim 60).
 
 </details>
 
@@ -330,9 +152,8 @@ Remember: Takfir without right is among the most dangerous matters. The Prophet 
 
 ## 💭 Reflection
 
-> *"Takfir without right is among the greatest injustices. Whoever falls into it exposes himself to that accusation returning to him."*
-
-— Teaching of the scholars
+> **﴿ فَتَبَيَّنُوا وَلَا تَقُولُوا لِمَنْ أَلْقَىٰ إِلَيْكُمُ السَّلَامَ لَسْتَ مُؤْمِنًا ﴾**
+> *"Investigate; and do not say to one who gives you [a greeting of] peace 'You are not a believer'." (An-Nisa': 94)*
 
 ---
 
@@ -340,29 +161,75 @@ Remember: Takfir without right is among the most dangerous matters. The Prophet 
 
 ### Q1: Is ignorance excused in matters of Tawhid?
 
-**Answer**: Yes, according to the majority of Ahl as-Sunnah. The ignorant is taught and not declared a disbeliever until proof is established.
+**Answer**: ﴿ وَمَا كُنَّا مُعَذِّبِينَ حَتَّىٰ نَبْعَثَ رَسُولًا ﴾ (Al-Isra': 15). New Muslims asked for a tree like that of the polytheists, and the Prophet ﷺ corrected them by teaching them (At-Tirmidhi 2180).
 
-### Q2: Who implements the ruling of Takfir?
+### Q2: What is the difference between the Khawarij and Ahl as-Sunnah in Takfir?
 
-**Answer**: **Islamic judiciary** only; individuals have no right to act based on Takfir.
-
-### Q3: What's the difference between the Khawârij and Ahl as-Sunnah in Takfir?
-
-| The Khawârij | Ahl as-Sunnah |
+| The Khawarij | Ahl as-Sunnah |
 |--------------|---------------|
-| Declare disbelief for major sins | Major sins don't render one disbeliever |
-| Rush in judgment | Take time and verify |
-| Declare disbelief for interpretation | Don't declare the interpreter disbeliever |
+| Ibn 'Umar: "They went to verses revealed about the disbelievers and applied them to the believers" (cited by al-Bukhari, book of calling apostates to repentance) | Major sins do not take one out of Islam (Al-Bukhari 1237) |
+
+---
+
+## 📌 Story of the Companions: Usama and the man who said "La ilaha illa Allah"
+
+During an expedition, **Usama ibn Zayd** رضي الله عنه caught up with a man who said "La ilaha illa Allah", and killed him all the same.
+
+The Prophet ﷺ said to him: **"He said La ilaha illa Allah and you killed him?"**
+
+Usama said: "O Messenger of Allah, he only said it out of fear of the weapons!"
+
+He said: **"Did you cut open his heart to know whether he said it or not?"** And he kept repeating it, until Usama wished he had only embraced Islam that day. (Muslim 96)
+
+**The lesson**: One judges by what is apparent; the heart belongs to Allah.
+
+---
+
+## 🎯 Contemporary Practical Cases: When to Declare Disbelief and When to Refrain?
+
+### Case 1: A young man insulting the religion on social media
+
+**Omar** sees posts on Twitter by a young man who insults Islam and mocks the Prophet ﷺ.
+
+**Question**: Do we judge him a disbeliever?
+
+**Answer**:
+- **The act itself**: Mocking Allah, His verses or His Messenger is disbelief (At-Tawba: 65-66)
+- **The judgment on this specific person**: The impediments (ignorance, coercion, error) must be ruled out (Al-Bukhari 3481)
+- **What we must do**: Reject the act and advise: "The religion is sincere advice" (Muslim 55)
+
+---
+
+### Case 2: Abandoning the prayer out of laziness
+
+**Khalid** is a young Muslim but has not prayed for years. He says: "I am a believer but I am lazy."
+
+**Question**: What do the texts say?
+
+**Answer**:
+- **The hadith**: "Between a man and association and disbelief is abandoning the prayer" (Muslim 82)
+- **The Companions**: They did not consider abandoning any deed to be disbelief except the prayer ('Abdullah ibn Shaqiq, At-Tirmidhi 2622)
+- **The duty**: Advise him (Muslim 55)
+
+---
+
+## 💡 Pause and Reflect
+
+**Personal question**:
+
+Why did the Prophet ﷺ blame Usama so strongly, when the man was an enemy in battle?
+
+Reflect on: ﴿ كَذَٰلِكَ كُنتُم مِّن قَبْلُ فَمَنَّ اللَّهُ عَلَيْكُمْ فَتَبَيَّنُوا ﴾ (An-Nisa': 94) — "You [yourselves] were like that before; then Allah conferred His favor upon you, so investigate".
 
 ---
 
 ## 📚 Sources
 
-| Book | Author |
+| Work | Author |
 |------|--------|
-| Majmû' al-Fatâwâ | Ibn Taymiyyah |
-| I'lâm al-Muwaqqi'în | Ibn al-Qayyim |
-| Dawâbit at-Takfîr | Abdullah al-Qarni |
+| The Qur'an | — |
+| Sahih al-Bukhari, Sahih Muslim | — |
+| Jami' at-Tirmidhi, Sunan Ibn Majah | — |
 
 ---
 

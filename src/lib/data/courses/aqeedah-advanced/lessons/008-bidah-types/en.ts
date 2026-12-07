@@ -1,319 +1,93 @@
 /**
  * Lesson 008: Innovation — Definition and Types
  * البدعة — تعريفها وأنواعها
+ * English content - aligned on the verified French version
  */
 
 const content = `
 # 🚫 Innovation — Definition and Types
 
-> **"Whoever introduces into this affair of ours that which is not from it, it will be rejected."**
-> — Agreed upon
+> **« مَنْ أَحْدَثَ فِي أَمْرِنَا هَذَا مَا لَيْسَ مِنْهُ فَهُوَ رَدٌّ »**
+> *"Whoever introduces into this affair of ours something that is not part of it, it will be rejected."*
+> — Al-Bukhari (2697), Muslim (1718)
 
 ---
 
 ## 📚 Definition of Innovation
 
 ### Linguistic meaning
-**Al-Bid'ah (البدعة)**: something new without prior precedent.
+**Al-Bid'a (البدعة)**: something new without a prior precedent.
 
 ### Technical meaning
 | Definition | Explanation |
 |------------|-------------|
-| **According to Ibn Rajab** | An invented way in religion resembling the Law, intended for worship |
-| **According to Ash-Shâtibî** | An invented way in religion resembling the Law by which one aims for excessive worship |
-
----
-
-## ⚡ Criterion of Innovation
-
-### What enters into innovation
-
-| Criterion | Example |
-|-----------|---------|
-| **That by which one draws close to Allah** | Acts of worship |
-| **Has no basis in the Law** | The Prophet ﷺ and Companions didn't do it |
-| **Intended for worship** | Not customs |
-
-### What doesn't enter into innovation
-
-| Thing | Reason |
-|-------|--------|
-| **Permissible things and customs** | Not worship |
-| **Considered interests (Masâlih Mursalah)** | Fall under Sharî'ah principles |
-| **Means** | If they serve a legitimate purpose |
-
----
-
-## 📋 Categories of Innovation
-
-### According to impact
-
-| Type | Ruling |
-|------|--------|
-| **Innovation that causes disbelief** | Removes from the religion |
-| **Innovation that causes sinfulness** | Doesn't remove but is a major sin |
-
-### Examples of disbelieving innovation
-
-| Example | Reason |
-|---------|--------|
-| **Completely denying predestination** | Contradicts explicit texts |
-| **Saying the Quran is created** | Contradicts the Salaf's consensus |
-| **Accusing Companions of disbelief** | Denies the Quran |
-
-### Examples of sinful innovation
-
-| Example | Ruling |
-|---------|--------|
-| **Celebrating the Mawlid** | Recent innovation |
-| **Innovating Tawassul** | Contrary to the Sunnah |
-| **Invented invocations** | Not reported from the Prophet ﷺ |
+| **According to Ash-Shatibi (Al-I'tisam)** | An invented path in the religion, imitating the Law, by which one aims at excess in the worship of Allah |
+| **According to Ibn Rajab (Jami' al-'Ulum wal-Hikam)** | What is invented without a basis in the Law indicating it; what has a basis in the Law is not an innovation in the legal sense, even if it is one in the linguistic sense |
 
 ---
 
 ## 🔍 Is Every Innovation Misguidance?
 
-### The majority's view
+### The text
 
-| View | Proof |
-|------|-------|
-| **Every innovation is misguidance** | "Every innovation is misguidance and every misguidance leads to Fire" |
-| **No good innovation in religion** | Innovation in worship is all blameworthy |
+| Position | Evidence |
+|----------|----------|
+| **Every innovation is misguidance** | "The best guidance is the guidance of Muhammad, the worst matters are the newly invented ones, and every innovation is misguidance" (Muslim 867); "… and every misguidance is in the Fire" (An-Nasa'i 1578) |
 
-### What is excepted
+### What is not an innovation in the legal sense
 
-| Thing | Reason |
-|-------|--------|
-| **Linguistic innovation** | Like compiling and gathering the Quran |
-| **Considered interests** | Fall under Sharî'ah foundations |
-| **New means** | Not sought for themselves |
+| Matter | Evidence |
+|--------|----------|
+| **Innovation in the linguistic sense** | 'Umar, gathering the people behind a single reciter in Ramadan: "What a good innovation this is" (Al-Bukhari 2010); Ibn Rajab: an innovation in the linguistic sense, not the legal one |
+| **Compiling the Qur'an** | Abu Bakr hesitated: "How can you do something the Messenger of Allah ﷺ did not do?", then became convinced it was good (Al-Bukhari 4986) |
 
 ---
 
-## ⚠️ Severity of Innovation
+## ⚠️ The Gravity of Innovation
 
-### In the Quran and Sunnah
+### In the Qur'an and Sunnah
 
-| Proof | Meaning |
-|-------|---------|
-| ﴿ الْيَوْمَ أَكْمَلْتُ لَكُمْ دِينَكُمْ ﴾ | Religion is complete, no need for addition |
-| "Whoever does an act not in accordance with our affair, it will be rejected" | Innovation is rejected |
-| "Every new thing is innovation" | Everything new in religion is innovation |
+| Evidence | Meaning |
+|----------|---------|
+| ﴿ الْيَوْمَ أَكْمَلْتُ لَكُمْ دِينَكُمْ ﴾ (Al-Ma'ida: 3) | The religion is complete |
+| "Whoever does a deed that is not in accordance with our affair, it will be rejected" (Muslim 1718) | Innovation is rejected |
+| "Beware of newly invented matters, for every newly invented matter is an innovation, and every innovation is misguidance" (Abu Dawud 4607) | Everything new in religion is innovation |
 
 ### Among the Salaf
 
 | Scholar | Statement |
 |---------|-----------|
-| **Ibn Mas'ûd** | "Follow and don't innovate, you have been sufficiently guided" |
-| **Mâlik** | "Whoever innovates in Islam an innovation he sees as good claims Muhammad betrayed the message" |
-| **Ash-Shâfi'î** | "Whoever deems good has legislated" |
-
----
-
-## 📖 Stories from the Salaf: Ibn Mas'ûd and Group Dhikr
-
-'Abdullâh ibn Mas'ûd رضي الله عنه entered the mosque and found people sitting in circles, each one holding pebbles, and a man saying: "Say SubhânAllah one hundred times, say Allâhu Akbar one hundred times, say Lâ ilâha illa Allâh one hundred times."
-
-Ibn Mas'ûd said: **"What is this I see you doing?"**
-
-They said: O Abû 'Abd ar-Rahmân, pebbles by which we count the takbîr, tahlîl, and tasbîh.
-
-He said: **"Then count your sins, for I guarantee that none of your good deeds will be lost! Woe to you, O Ummah of Muhammad! How quickly you rush to destruction! These are his Companions ﷺ still abundant, these are his clothes not yet worn out, and his vessels not yet broken. By Him in Whose Hand is my soul, you are either upon a way more guided than Muhammad's way, or you are opening a door of misguidance!"**
-
-They said: By Allah, O Abû 'Abd ar-Rahmân, we only intended good!
-
-He said: **"How many who intend good never achieve it."**
-
-**Lesson learned**: Good intention doesn't validate an act if it's not upon the Prophet's ﷺ guidance.
+| **Malik** | "Whoever introduces into Islam an innovation he considers good claims that Muhammad ﷺ betrayed the message", for Allah says: ﴿ الْيَوْمَ أَكْمَلْتُ لَكُمْ دِينَكُمْ ﴾ (reported by Ash-Shatibi, Al-I'tisam) |
 
 ---
 
 ## 🎯 Contemporary Cases
 
-### Case 1: Praying Tarâwîh Behind the TV
+### 📿 Case 1: Collective dhikr with unreported formulas
 
-**Sa'îd** can't go to the mosque, so he prays at home behind the imam he watches on TV.
+> **Situation:** After the prayer, the imam leads a collective dhikr aloud with formulas not reported in the Sunnah.
 
-**Question**: Is this permissible?
-
-**Answer**:
-- ❌ **Praying behind the TV is invalid** — due to discontinuity of rows
-- ✅ **Alternative**: Pray alone or with his family
-- ⚠️ This isn't innovation, but a juristic error
-
----
-
-### Case 2: Group Supplication After Every Prayer
-
-**In the local mosque**, after every prayer the mu'adhdhin raises his hands and says: "O Allah..." and the worshippers say Âmîn.
-
-**Question**: Is this Sunnah or innovation?
-
-**Answer**:
-- ❌ **Constant group supplication after every prayer = innovation**
-- ✅ **The Sunnah**: Individual dhikr after prayer
-- ✅ **What's permissible**: Group supplication sometimes for a reason (seeking rain, calamity)
-
----
-
-### Case 3: Reciting Al-Fâtihah for the Deceased
-
-**At condolences**, people gather to recite Al-Fâtihah for the deceased's soul.
-
-**Question**: What's the ruling?
-
-**Answer**:
-- ⚠️ **Reciting Quran for the deceased**: Scholars differed about it
-- ❌ **Gathering for it in this manner**: The Salaf didn't do it
-- ✅ **Better**: Supplicating for the deceased and giving charity on their behalf
-
----
-
-### Case 4: The Night of Mid-Sha'bân
-
-**Village people** gather on the night of mid-Sha'bân for prayer, supplication, and group dhikr.
-
-**Question**: What's the ruling?
-
-**Answer**:
-- ✅ **Praying the night individually**: Recommended every night
-- ❌ **Specifying mid-Sha'bân night with gathering**: Innovation
-- ⚠️ The hadiths about its virtue are weak or fabricated
-
----
-
-## 💡 Pause and Reflect
-
-**Personal question**: 
-
-How can you distinguish between Sunnah and innovation in acts of worship?
-
-**The criterion**:
-1. Is there evidence from Quran, Sunnah, or the Companions' practice?
-2. Did the Salaf do it this way?
-3. Is it worship or means?
-
-Remember: The safest path is following the Prophet ﷺ and his Companions. They practiced the best, most complete religion.
-
----
-
-## 🎯 Contemporary Cases
-
-### 🎂 Case 1: Celebrating Mawlid with Songs and Meals
-
-> **Situation:** A family organizes an annual celebration for the Prophet's ﷺ birthday with nasheed, meals, and reminders.
-
-**❓ Is this celebration a blameworthy innovation?**
+**❓ What do the texts say?**
 
 <details>
-<summary>📜 View the answer</summary>
+<summary>📜 See the answer</summary>
 
-**📖 Analysis:**
-
-| Criterion | Application |
-|-----------|-------------|
-| Prophet's practice | Not practiced by him ﷺ |
-| Companions' practice | Not reported from them |
-| First three centuries | Not known |
-| Intention | Good, but insufficient |
-
-> 💡 **Rule:** Good intention doesn't make legitimate what has no basis in the Sunnah. Love of the Prophet ﷺ is shown by following his Sunnah.
+> 💡 **Rule:** "Whoever does a deed that is not in accordance with our affair, it will be rejected" (Muslim 1718). The supplications reported after the prayer suffice.
 
 </details>
 
 ---
 
-### 📿 Case 2: Collective Dhikr with Inauthentic Formulas
+### 📱 Case 2: An Islamic reminder app with notifications
 
-> **Situation:** After prayer, the imam leads a collective dhikr aloud with formulas not reported in the Sunnah.
-
-**❓ Is this collective dhikr an innovation?**
-
-<details>
-<summary>📜 View the answer</summary>
-
-**📖 Analysis:**
-
-| Criterion | Application |
-|-----------|-------------|
-| Form of dhikr | Collective and synchronized - not reported |
-| Formulas used | Inauthentic |
-| Regularity | Established as habit |
-| Alternative | Authentic adhkar individually |
-
-> 💡 **Rule:** Dhikr should follow what is reported from the Prophet ﷺ in both form and content.
-
-</details>
-
----
-
-### 🕌 Case 3: Mosque with Modern Decoration (Neons, etc.)
-
-> **Situation:** A new mosque is built with colored neons, light decorations, and a very modern design.
-
-**❓ Are these decorations innovations?**
-
-<details>
-<summary>📜 View the answer</summary>
-
-**📖 Analysis:**
-
-| Criterion | Application |
-|-----------|-------------|
-| Nature of the thing | Worldly matter, not act of worship |
-| Intention | Aesthetic, not devotional |
-| Harm | Possible distraction during prayer |
-| Waste | To be evaluated by context |
-
-> 💡 **Rule:** The innovations of concern are those in religion, not in material means, unless they cause harm.
-
-</details>
-
----
-
-### 📱 Case 4: Islamic Reminder App with Alerts
-
-> **Situation:** A Muslim uses an app that sends dhikr reminders, verses, and hadiths throughout the day.
+> **Situation:** A Muslim uses an app that sends him reminders of dhikr, verses and hadiths throughout the day.
 
 **❓ Is using these digital reminders an innovation?**
 
 <details>
-<summary>📜 View the answer</summary>
+<summary>📜 See the answer</summary>
 
-**📖 Analysis:**
-
-| Criterion | Application |
-|-----------|-------------|
-| Nature | Means, not end in itself |
-| Content | If authentic, no problem |
-| Purpose | Help practice the Sunnah |
-| Innovation | No, it's a modern tool |
-
-> 💡 **Rule:** Modern means to accomplish legitimate acts are not innovations as long as the content remains compliant.
-
-</details>
-
----
-
-### 🎓 Case 5: Mixed Religious Classes in Universities
-
-> **Situation:** A university offers Islamic sciences courses in mixed classes (men and women together).
-
-**❓ Is mixed religious teaching an innovation?**
-
-<details>
-<summary>📜 View the answer</summary>
-
-**📖 Analysis:**
-
-| Criterion | Application |
-|-----------|-------------|
-| Teaching itself | Legitimate and recommended |
-| Mixing | Question of means, not innovation |
-| Preservation | Conditions of modesty to respect |
-| Alternatives | To be preferred if possible |
-
-> 💡 **Rule:** The question of mixing relates to fiqh of means, not religious innovation.
+> 💡 **Rule:** Dhikr has a basis in the Law; according to Ibn Rajab's definition, what has a basis in the Law is not an innovation in the legal sense. The content must remain authentic.
 
 </details>
 
@@ -321,39 +95,70 @@ Remember: The safest path is following the Prophet ﷺ and his Companions. They 
 
 ## 💭 Reflection
 
-> *"The best guidance is that of Muhammad ﷺ. Every innovation is misguidance, and every misguidance is in the Fire."*
-
-— Teaching of the scholars
+> *"The best guidance is the guidance of Muhammad, the worst matters are the newly invented ones, and every innovation is misguidance." (Muslim 867)*
 
 ---
 
 ## ❓ Frequently Asked Questions
 
-### Q1: What's the difference between innovation and good Sunnah?
+### Q1: What is the difference between innovation and a good Sunnah?
 
 | Innovation | Good Sunnah |
 |------------|-------------|
-| Invention in religion | Reviving an abandoned Sunnah |
-| No basis in the Law | Has a basis in the Law |
-| Blameworthy | Praiseworthy and rewarded |
+| An invented act of worship, rejected (Muslim 1718) | "Whoever establishes a good practice in Islam will have its reward and the reward of those who follow it" (Muslim 1017), said when a man led the way in giving charity |
 
-### Q2: Is compiling the Quran an innovation?
+### Q2: Is the compilation of the Qur'an an innovation?
 
-**Answer**: No, because it's not an invented worship, but a means to preserve the Quran, and Allah ordered its preservation.
+**Answer**: No: Abu Bakr and 'Umar saw it as good for preserving the Qur'an, and Zayd ibn Thabit compiled it (Al-Bukhari 4986).
 
-### Q3: What's the ruling on celebrating the Mawlid?
+---
 
-**Answer**: Recent innovation; the Prophet ﷺ, Companions, Followers, and four Imams didn't do it.
+## 📌 Story of the Companions: The three men and the Sunnah
+
+Three men came to the houses of the wives of the Prophet ﷺ to ask how he worshipped. When told, they found it little and said: "Where are we compared to the Prophet ﷺ, who has been forgiven?"
+
+One said: **"As for me, I will pray all night, always."** Another: **"I will fast all year without break."** The third: **"I will keep away from women and never marry."**
+
+The Prophet ﷺ came and said: **"Are you the ones who said such and such? By Allah, I am the one among you who fears Allah most, yet I fast and break my fast, I pray and I sleep, and I marry women. Whoever turns away from my Sunnah is not of me."** (Al-Bukhari 5063)
+
+**The lesson**: Good intention does not validate a deed if it does not conform to the guidance of the Prophet ﷺ.
+
+---
+
+## 🎯 Contemporary Practical Cases: Is It an Innovation?
+
+### Case 1: What benefits the deceased?
+
+**During the condolences**, the family wonders what benefits the deceased.
+
+**Question**: What do the texts say?
+
+**Answer**:
+- ✅ "When a person dies, his deeds come to an end except for three: a continuing charity, knowledge that is benefited from, or a righteous child who supplicates for him" (Muslim 1631)
+- ✅ ﴿ رَبَّنَا اغْفِرْ لَنَا وَلِإِخْوَانِنَا الَّذِينَ سَبَقُونَا بِالْإِيمَانِ ﴾ (Al-Hashr: 10)
+
+---
+
+### Case 2: Praying at night
+
+**The people of the village** want to pray at night and supplicate.
+
+**Question**: Which night should they choose?
+
+**Answer**:
+- ✅ "Our Lord descends every night to the lowest heaven when the last third of the night remains, and says: Who is calling upon Me that I may answer him?" (Al-Bukhari 1145, Muslim 758)
 
 ---
 
 ## 📚 Sources
 
-| Book | Author |
+| Work | Author |
 |------|--------|
-| Al-I'tisâm | Ash-Shâtibî |
-| Jâmi' al-'Ulûm wal-Hikam | Ibn Rajab |
-| Iqtidâ' as-Sirât al-Mustaqîm | Ibn Taymiyyah |
+| The Qur'an | — |
+| Sahih al-Bukhari, Sahih Muslim | — |
+| Sunan Abi Dawud, Sunan an-Nasa'i | — |
+| Al-I'tisam | Ash-Shatibi |
+| Jami' al-'Ulum wal-Hikam | Ibn Rajab |
 
 ---
 

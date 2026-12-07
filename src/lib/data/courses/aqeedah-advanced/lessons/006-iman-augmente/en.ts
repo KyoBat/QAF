@@ -1,6 +1,7 @@
 /**
  * Lesson 006: The Increase and Decrease of Faith
  * زيادة الإيمان ونقصانه
+ * English content - aligned on the verified French version
  */
 
 const content = `
@@ -8,188 +9,77 @@ const content = `
 
 > **﴿ وَإِذَا تُلِيَتْ عَلَيْهِمْ آيَاتُهُ زَادَتْهُمْ إِيمَانًا ﴾**
 > *"And when His verses are recited to them, it increases them in faith."*
-> — [Al-Anfâl: 2]
+> — [Al-Anfal: 2]
 
 ---
 
-## 📚 Scholarly Views on Faith
+## 📚 What Faith Is
 
-### Doctrine of Ahl as-Sunnah wal-Jamâ'ah
+### Al-Bukhari's definition
 
 | Element | Detail |
 |---------|--------|
-| **Definition** | Faith is speech and action |
-| **Increase and decrease** | Increases by obedience, decreases by disobedience |
-| **Actions are part of faith** | Integral part without which faith is incomplete |
+| **Definition** | Al-Bukhari opens the book of faith of his Sahih by saying: "It is word and deed, it increases and decreases" |
+| **The branches of faith** | "Faith has sixty-odd branches, and modesty is a branch of faith" (Al-Bukhari 9, Muslim 35) |
 
-### Doctrine of the Murji'ah
+### The sinner remains a believer
 
-| Sect | Position |
-|------|----------|
-| **Murji'ah of the jurists** | Faith is belief in the heart and verbal attestation only |
-| **The Jahmiyyah** | Faith is knowledge of the heart only |
-| **The Karrâmiyyah** | Faith is the tongue's pronunciation only |
-
-### Doctrine of the Khawârij and Mu'tazilah
-
-| Position | Error |
-|----------|-------|
-| **Action is a condition of validity** | Whoever leaves action disbelieves |
-| **The intermediate rank (Mu'tazilah)** | The sinner is neither believer nor disbeliever |
+| Evidence | Indication |
+|----------|------------|
+| ﴿ وَإِن طَائِفَتَانِ مِنَ الْمُؤْمِنِينَ اقْتَتَلُوا ﴾ (Al-Hujurat: 9) | Two groups that fight are still called believers |
+| "Whoever of my community dies without associating anything with Allah will enter Paradise" — "Even if he committed adultery and stole?" — "Even if he committed adultery and stole" (Al-Bukhari 1237) | A major sin does not take one out of Islam |
 
 ---
 
-## ⚡ Proofs of Faith's Increase
+## ⚡ Evidence for the Increase of Faith
 
-### From the Quran
+### From the Qur'an
 
 | Verse | Indication |
 |-------|------------|
-| ﴿ زَادَتْهُمْ إِيمَانًا ﴾ | Explicit about increase |
-| ﴿ لِيَزْدَادُوا إِيمَانًا مَّعَ إِيمَانِهِمْ ﴾ | Faith with faith |
-| ﴿ وَيَزِيدُ اللَّهُ الَّذِينَ اهْتَدَوْا هُدًى ﴾ | Increase in guidance |
+| ﴿ زَادَتْهُمْ إِيمَانًا ﴾ (Al-Anfal: 2) | Explicit about increase |
+| ﴿ لِيَزْدَادُوا إِيمَانًا مَّعَ إِيمَانِهِمْ ﴾ (Al-Fath: 4) | Faith along with faith |
+| ﴿ وَيَزِيدُ اللَّهُ الَّذِينَ اهْتَدَوْا هُدًى ﴾ (Maryam: 76) | Increase in guidance |
 
 ### From the Sunnah
 
-| Hadith | Narrator |
-|--------|----------|
-| "Faith has sixty-odd or seventy-odd branches" | Agreed upon |
-| "The most complete believers in faith are those with the best character" | Ahmad, authentic |
+| Hadith | Source |
+|--------|--------|
+| "Whoever of you sees an evil, let him change it with his hand; if he cannot, then with his tongue; if he cannot, then with his heart, and that is the weakest of faith" | Muslim 49 |
+| "The most complete of the believers in faith are those with the best character" | Abu Dawud 4682, At-Tirmidhi 1162 |
 
 ---
 
-## 📊 Causes of Faith Increase
+## 📊 Causes of the Increase of Faith
 
-### Heart-related causes
-
-| Cause | Effect |
-|-------|--------|
-| **Knowing Allah by His Names and Attributes** | Glorifying and loving Him |
-| **Reflecting on Allah's signs** | Certainty and awe |
-| **Sincerity** | Acceptance of deeds |
-| **Self-accountability** | Steadfastness |
-
-### Practical causes
-
-| Cause | Effect |
-|-------|--------|
-| **Maintaining obligations** | Foundation of faith |
-| **Increasing voluntary acts** | Closeness to Allah |
-| **Remembering Allah** | Heart's tranquility |
-| **Quran recitation** | Faith increase |
-| **Accompanying the righteous** | Good and blessing |
+| Cause | Evidence |
+|-------|----------|
+| **Performing the obligations, then voluntary deeds** | "My servant does not draw near to Me with anything more beloved to Me than what I have made obligatory upon him, and My servant keeps drawing near to Me with voluntary deeds until I love him" (Al-Bukhari 6502) |
+| **Remembrance of Allah** | ﴿ أَلَا بِذِكْرِ اللَّهِ تَطْمَئِنُّ الْقُلُوبُ ﴾ (Ar-Ra'd: 28) |
+| **Reciting the Qur'an** | ﴿ وَإِذَا تُلِيَتْ عَلَيْهِمْ آيَاتُهُ زَادَتْهُمْ إِيمَانًا ﴾ (Al-Anfal: 2) |
+| **Reflecting on the signs of Allah** | ﴿ إِنَّ فِي خَلْقِ السَّمَاوَاتِ وَالْأَرْضِ ... لَآيَاتٍ لِّأُولِي الْأَلْبَابِ ﴾ (Al 'Imran: 190) |
+| **Keeping the company of the pious** | "The good companion and the bad one are like the carrier of musk and the blower of the bellows" (Al-Bukhari 5534, Muslim 2628) |
 
 ---
 
-## 📉 Causes of Faith Decrease
+## 📉 Causes of the Decrease of Faith
 
-### Heart-related causes
-
-| Cause | Effect |
-|-------|--------|
-| **Heedlessness from Allah's remembrance** | Heart's hardness |
-| **Showing off** | Deed's nullification |
-| **Envy and grudges** | Faith weakness |
-| **Attachment to this world** | Forgetting the Hereafter |
-
-### Practical causes
-
-| Cause | Effect |
-|-------|--------|
-| **Committing sins** | Faith decreases |
-| **Abandoning obligations** | Great decrease |
-| **Consuming unlawful** | Supplication unanswered |
-| **Accompanying evil people** | Corruption and misguidance |
+| Cause | Evidence |
+|-------|----------|
+| **Committing sins** | "The adulterer does not commit adultery, at the time he commits it, while being a believer" (Al-Bukhari 2475) |
+| **Showing off** | "Whoever does a deed associating another with Me in it, I leave him and his association" (Muslim 2985) |
+| **Consuming the unlawful** | The man whose food, drink and clothing are unlawful: "how could he be answered?" (Muslim 1015) |
+| **Keeping bad company** | The blower of the bellows (Al-Bukhari 5534) |
 
 ---
 
-## 🔄 Treatment of Weak Faith
+## 🔄 Treating Weak Faith
 
-### The steps
-
-| Step | Detail |
-|------|--------|
-| **1. Acknowledge** | Admit the weakness |
-| **2. Repent** | Return to Allah |
-| **3. Renew faith** | "Renew your faith, multiply saying Lâ ilâha illa Allâh" |
-| **4. Knowledge** | Know Allah and His Law |
-| **5. Action** | Hasten toward good deeds |
-
----
-
-## 📖 Stories from the Salaf: Hanzalah and Abû Bakr on Faith's Fluctuation
-
-**In Madinah**, Hanzalah al-Usayyidî رضي الله عنه came to Abû Bakr as-Siddîq رضي الله عنه distressed...
-
-Hanzalah said: **"Hanzalah has become a hypocrite, O Abû Bakr!"**
-
-Abû Bakr said: SubhânAllah! What are you saying?!
-
-Hanzalah said: **"When we are with the Messenger of Allah ﷺ, he reminds us of the Fire and Paradise as if we see them with our own eyes. But when we leave the Messenger of Allah ﷺ, we engage with wives, children, and livelihood, and we forget much!"**
-
-Abû Bakr said: **"By Allah, we experience the same thing!"**
-
-So they went to the Prophet ﷺ, and Hanzalah told him what he said...
-
-The Prophet ﷺ said: **"By Him in Whose Hand is my soul, if you remained in the state you are in when with me, and in remembrance, the angels would shake hands with you in your beds and on your paths. But O Hanzalah, there is a time and a time."** [Muslim]
-
-**Lesson learned**: Even the Companions felt fluctuations in faith! This is natural. The important thing is to renew your faith and not surrender to heedlessness.
-
----
-
-## 🎯 Contemporary Cases
-
-### Case 1: After Ramadan
-
-**Situation**: A Muslim who during Ramadan prayed the night prayers, read Quran, and gave charity, then when Ramadan ended, he left all of that!
-
-**Question**: What happened to his faith?
-
-**Answer**: ❌ His faith **decreased** by abandoning acts of obedience.
-
-✅ **Treatment**: Continue with some worship even if less. The Prophet ﷺ said: **"The most beloved deeds to Allah are the most consistent, even if small."** [Al-Bukhârî]
-
----
-
-### Case 2: Lowering the Gaze
-
-**Situation**: A young man says: "I feel hardness in my heart and no longer enjoy prayer like I used to!"
-
-Then it became clear he was letting his gaze wander into what's forbidden and watching unlawful things.
-
-**Question**: What caused his heart's hardness?
-
-**Answer**: Sins decrease faith and harden the heart.
-
-Ibn al-Qayyim said: **"Sin brings darkness to the heart and estrangement between the servant and his Lord."**
-
-✅ **Treatment**: Repentance, lowering the gaze, and increasing seeking forgiveness.
-
----
-
-### Case 3: Accompanying the Righteous
-
-**Situation**: Someone who was far from Allah then joined a study circle and accompanied righteous people, and his life changed!
-
-**Question**: What happened to his faith?
-
-**Answer**: ✅ His faith **increased** through accompanying the righteous and beneficial knowledge.
-
----
-
-## 💡 Pause and Reflect
-
-**Personal question**: 
-
-When was the last time you felt your faith high? And when did you feel it weak?
-
-**What do you do when you feel your faith weakening?**
-
-Remember:
-1. Recognizing the problem is half the solution
-2. Seek small consistent deeds
-3. Seek righteous company
-4. Increase remembrance of Allah and Quran recitation
+| Step | Evidence |
+|------|----------|
+| **Repenting** | ﴿ لَا تَقْنَطُوا مِن رَّحْمَةِ اللَّهِ ۚ إِنَّ اللَّهَ يَغْفِرُ الذُّنُوبَ جَمِيعًا ﴾ (Az-Zumar: 53) |
+| **Remembrance** | Ar-Ra'd: 28 |
+| **Consistency** | "The deed most beloved to Allah is the most constant, even if small" (Al-Bukhari 6465, Muslim 783) |
 
 ---
 
@@ -197,45 +87,37 @@ Remember:
 
 ### 📉 Case 1: Feeling of losing faith after a major sin
 
-> **Situation:** After committing fornication, Yusuf feels "far from Allah" and thinks he has completely lost his faith.
+> **Situation:** After committing fornication, Yusuf feels "far from Allah" and thinks he has lost his faith completely.
 
-**❓ Has he lost his faith? How can he recover?**
+**❓ Has he lost his faith? How can he rise again?**
 
 <details>
-<summary>📜 View the answer</summary>
+<summary>📜 See the answer</summary>
 
 **📖 Analysis:**
 
 | Criterion | Application |
 |-----------|-------------|
-| Major sins | Decrease faith without removing it |
-| According to Ahl as-Sunnah | Sinner remains believer with deficient faith |
-| What he should do | Repent sincerely, don't despair |
+| At the time of the sin | He is not a believer while committing it (Al-Bukhari 2475) |
+| Afterwards | He does not leave Islam: "even if he committed adultery and stole" (Al-Bukhari 1237) |
+| What he must do | Repent without despairing (Az-Zumar: 53) |
 
-> 💡 **Rule:** Sin decreases faith but doesn't remove it (unlike Khawârij). The door of repentance is open. "Say: O My servants who have transgressed against themselves, do not despair of Allah's mercy."
+> 💡 **Rule:** "Say, 'O My servants who have transgressed against themselves [by sinning], do not despair of the mercy of Allah'" (Az-Zumar: 53).
 
 </details>
 
 ---
 
-### 🌅 Case 2: Spiritual boost after Ramadan that fades
+### 🌅 Case 2: The Ramadan momentum that fades
 
-> **Situation:** During Ramadan, Amina prayed at night and read Quran. Two months later, she abandoned everything and feels guilty.
+> **Situation:** During Ramadan, Amina prayed at night and read the Qur'an. Two months later, she has abandoned everything and feels guilty.
 
-**❓ Why this decline and how to manage it?**
+**❓ How can she regain momentum?**
 
 <details>
-<summary>📜 View the answer</summary>
+<summary>📜 See the answer</summary>
 
-**📖 Analysis:**
-
-| Criterion | Application |
-|-----------|-------------|
-| Nature of faith | It increases and decreases |
-| Fatrah (slackening) | Normal phenomenon mentioned in hadiths |
-| The solution | Regular deeds even if small |
-
-> 💡 **Rule:** "The most beloved deed to Allah is the most consistent, even if small" (Bukhari). Aim for consistency rather than temporary intensity.
+> 💡 **Rule:** "The deed most beloved to Allah is the most constant, even if small" (Al-Bukhari 6465, Muslim 783). Aim for consistency rather than passing intensity.
 
 </details>
 
@@ -243,68 +125,45 @@ Remember:
 
 ### 🤯 Case 3: Doubts about Islam after philosophical reading
 
-> **Situation:** Karim, after reading atheist philosophers, has doubts about God's existence and feels confused.
+> **Situation:** Karim, after reading atheist philosophers, has doubts about the existence of God and feels confused.
 
-**❓ Do these doubts mean losing faith?**
+**❓ Do these doubts mean the loss of faith?**
 
 <details>
-<summary>📜 View the answer</summary>
+<summary>📜 See the answer</summary>
 
 **📖 Analysis:**
 
 | Criterion | Application |
 |-----------|-------------|
-| Involuntary thoughts | Are not disbelief |
-| What the Prophet ﷺ said | "That is pure faith" (hating these thoughts) |
-| What is dangerous | Enjoying them and following them |
+| Thoughts one hates | "That is clear faith" (Muslim 132) |
+| What he should say | "Whoever finds something of that, let him say: I believe in Allah" (Muslim 134) |
+| What he should do | Seek refuge in Allah and stop (Al-Bukhari 3276) |
 
-> 💡 **Rule:** The Companions had doubts (waswas) and the Prophet ﷺ told them to say "I believe in Allah" and turn away. Doubt that is fought is a sign of faith.
+> 💡 **Rule:** Say "I believe in Allah" (Muslim 134), seek refuge in Allah and stop (Al-Bukhari 3276).
 
 </details>
 
 ---
 
-### 😢 Case 4: Depression and feeling distant from Allah
+### 😢 Case 4: Illness and difficulty praying
 
-> **Situation:** Sara suffers from clinical depression. She can't pray with concentration and feels "cut off from Allah."
+> **Situation:** Sara suffers from clinical depression. She can no longer pray with concentration and feels "cut off from Allah".
 
-**❓ Does mental illness affect faith?**
+**❓ What does Allah ask of her?**
 
 <details>
-<summary>📜 View the answer</summary>
+<summary>📜 See the answer</summary>
 
 **📖 Analysis:**
 
 | Criterion | Application |
 |-----------|-------------|
-| Depression | Is an illness, not a sin |
-| Difficulty in worship | Excused according to capacity |
-| Feeling of distance | May be symptomatic, not real |
+| Capacity | ﴿ لَا يُكَلِّفُ اللَّهُ نَفْسًا إِلَّا وُسْعَهَا ﴾ (Al-Baqara: 286); ﴿ فَاتَّقُوا اللَّهَ مَا اسْتَطَعْتُمْ ﴾ (At-Taghabun: 16) |
+| The prayer of the sick | "Pray standing; if you cannot, sitting; if you cannot, on your side" (Al-Bukhari 1117) |
+| Seeking treatment | "When the remedy reaches the disease, it is cured by Allah's permission" (Muslim 2204) |
 
-> 💡 **Rule:** "Allah does not burden a soul beyond its capacity." Seeking treatment is recommended. Faith remains as long as the person doesn't voluntarily apostatize.
-
-</details>
-
----
-
-### 🔄 Case 5: Spiritual cycle - highs and lows of faith
-
-> **Situation:** Omar notices he has periods of great fervor then periods of slackening, in a repetitive cycle.
-
-**❓ Is this cycle normal? How to manage it?**
-
-<details>
-<summary>📜 View the answer</summary>
-
-**📖 Analysis:**
-
-| Criterion | Application |
-|-----------|-------------|
-| Hearts | Fluctuate by nature |
-| What the Prophet ﷺ said | "For everything there is a zeal, and for every zeal a slackening" |
-| The key | That slackening doesn't exit the permissible |
-
-> 💡 **Rule:** The cycle is normal. The important thing is maintaining obligations during low periods and benefiting from highs for supererogatory deeds.
+> 💡 **Rule:** Allah asks only according to capacity (Al-Baqara: 286).
 
 </details>
 
@@ -312,43 +171,88 @@ Remember:
 
 ## 💭 Reflection
 
-> *"Faith is like a plant: it needs regular water (deeds) and light (knowledge). Neglected, it withers. Maintained, it flourishes."*
-
-— Teaching of the scholars
+> **﴿ هُوَ الَّذِي أَنزَلَ السَّكِينَةَ فِي قُلُوبِ الْمُؤْمِنِينَ لِيَزْدَادُوا إِيمَانًا مَّعَ إِيمَانِهِمْ ﴾**
+> *"It is He who sent down tranquillity into the hearts of the believers that they would increase in faith along with their [present] faith." (Al-Fath: 4)*
 
 ---
 
 ## ❓ Frequently Asked Questions
 
-### Q1: Can one say "I am a believer in shâ' Allâh"?
+### Q1: Does faith disappear completely through sin?
 
-**Answer**: Yes, according to Ahl as-Sunnah, because faith includes actions and one doesn't know if it's complete. This is the permissible exception.
+| Sin | Evidence |
+|-----|----------|
+| **Major sins** | They decrease faith (Al-Bukhari 2475) without taking one out of Islam (Al-Bukhari 1237) |
+| **Major shirk** | ﴿ لَئِنْ أَشْرَكْتَ لَيَحْبَطَنَّ عَمَلُكَ ﴾ (Az-Zumar: 65) |
+| **Abandoning the prayer** | "Between a man and association and disbelief is abandoning the prayer" (Muslim 82) |
 
-### Q2: Does faith disappear completely by sin?
+### Q2: What are the signs of strong faith?
 
-| Sin | Ruling |
-|-----|--------|
-| **Major sins** | Decrease faith without removing it |
-| **Major shirk** | Completely removes faith |
-| **Completely abandoning prayer** | Difference of opinion, the correct view is disbelief |
+| Sign | Evidence |
+|------|----------|
+| **The sweetness of faith** | "Three things, whoever has them tastes the sweetness of faith" (Al-Bukhari 16) |
+| **Hating disbelief** | In the same hadith: to hate returning to disbelief as one hates being thrown into the fire |
 
-### Q3: What are signs of strong faith?
+---
 
-| Sign | Proof |
-|------|-------|
-| **Sweetness of worship** | "Three qualities, whoever has them will taste faith's sweetness..." |
-| **Hating sin** | Hating to return to disbelief like being thrown into fire |
-| **Intimacy with Allah** | Serenity and peace |
+## 📌 Story of the Salaf: Handhala, Abu Bakr and the fluctuation of faith
+
+<div class="story-box">
+
+Abu Bakr as-Siddiq رضي الله عنه met Handhala al-Usayyidi رضي الله عنه and asked him how he was.
+
+Handhala said: **"Handhala has become a hypocrite!"**
+
+Abu Bakr said: Subhan Allah! What are you saying?!
+
+Handhala said: **"We are with the Messenger of Allah ﷺ, he reminds us of the Fire and Paradise as though we could see them. Then when we leave the Messenger of Allah ﷺ, we busy ourselves with wives, children and property, and we forget much!"**
+
+Abu Bakr said: **"By Allah, we feel the same!"**
+
+They went to the Prophet ﷺ and Handhala told him what he had said...
+
+The Prophet ﷺ said: **"By the One in whose hand is my soul, if you remained in the state you are in with me and in remembrance, the angels would shake your hands on your beds and on your paths. But, O Handhala: a time and a time."** (Muslim 2750)
+
+</div>
+
+**📌 The lesson**: Even the Companions felt the fluctuation of faith, and the Prophet ﷺ reassured them.
+
+---
+
+## 🎯 Contemporary Practical Cases: Increase and Decrease of Faith
+
+### Case 1: Looking at the unlawful
+
+**Situation**: A young man says: "I feel a hardness in my heart and no longer find pleasure in prayer as before!"
+
+It turns out he lets his gaze wander to the unlawful.
+
+**Question**: What do the texts tell him?
+
+**Answer**: Sins decrease faith (Al-Bukhari 2475).
+
+✅ **The remedy**: ﴿ قُل لِّلْمُؤْمِنِينَ يَغُضُّوا مِنْ أَبْصَارِهِمْ ﴾ (An-Nur: 30), and repentance (Az-Zumar: 53).
+
+---
+
+### Case 2: Keeping the company of the pious
+
+**Situation**: A person was far from Allah, then joined a circle of knowledge and kept the company of the pious, and his life changed!
+
+**Question**: What happened to his faith?
+
+**Answer**: ✅ The good companion is like the carrier of musk (Al-Bukhari 5534, Muslim 2628).
 
 ---
 
 ## 📚 Sources
 
-| Book | Author |
+| Work | Author |
 |------|--------|
-| Kitâb al-Îmân | Ibn Taymiyyah |
-| Sharh at-Tahâwiyyah | Ibn Abî al-'Izz |
-| Al-Îmân al-Kabîr | Ibn Taymiyyah |
+| The Qur'an | — |
+| Sahih al-Bukhari (including the book of faith) | Al-Bukhari |
+| Sahih Muslim | — |
+| Sunan Abi Dawud, Jami' at-Tirmidhi | — |
 
 ---
 

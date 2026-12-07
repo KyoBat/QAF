@@ -1,235 +1,136 @@
 /**
  * Lesson 011: The Creed of the Four Imams — Consensus and Method
  * عقيدة الأئمة الأربعة — الاتفاق والمنهج
+ * English content - aligned on the verified French version
  */
 
 const content = `
 # 📚 The Creed of the Four Imams — Consensus and Method
 
-> **"The best generation is my generation, then those who follow them, then those who follow them."**
-> — Agreed upon
+> **« خَيْرُ النَّاسِ قَرْنِي، ثُمَّ الَّذِينَ يَلُونَهُمْ، ثُمَّ الَّذِينَ يَلُونَهُمْ »**
+> *"The best of people are my generation, then those who follow them, then those who follow them."*
+> — Al-Bukhari (2652), Muslim (2533)
 
 ---
 
-## 📖 Imam Abû Hanîfah (80-150 AH)
+## 📖 Imam Abu Hanifa (80-150 AH)
 
-### In the foundations of belief
+### On the foundations of creed
 
-| Issue | His statement |
-|-------|---------------|
-| **The Quran** | "The Quran is Allah's speech, not created" |
-| **The Attributes** | "Allah is only described by what He described Himself" |
-| **Al-Istiwâ'** | "Whoever says 'I don't know if my Lord is in the heaven or on earth' has disbelieved" |
-| **Faith** | "Faith is attestation of the tongue and belief of the heart" |
+At-Tahawi wrote his creed "according to the doctrine of the jurists Abu Hanifa, Abu Yusuf and Muhammad ibn al-Hasan" (Al-'Aqida at-Tahawiyya):
 
-### His works on creed
-
-- **Al-Fiqh al-Akbar**
-- **Al-Wasiyyah**
-- **Letter to 'Uthmân al-Battî**
+| Matter | What it states |
+|--------|----------------|
+| **The Qur'an** | The speech of Allah, not created like the speech of creatures |
+| **The Vision** | The vision of Allah by the people of Paradise is true, without encompassing or modality |
+| **Faith** | Faith is affirmation with the tongue and assent of the heart |
 
 ---
 
-## 📖 Imam Mâlik (93-179 AH)
+## 📖 Imam Malik (93-179 AH)
 
-### In the foundations of belief
+### On the foundations of creed
 
-| Issue | His statement |
-|-------|---------------|
-| **Al-Istiwâ'** | "Al-Istiwâ' is known, the how is unknown, believing in it is obligatory, asking about it is innovation" |
-| **The Quran** | "The Quran is Allah's speech, not created" |
-| **Predestination** | "He is not asked about what He does, but they will be asked" |
-| **The Companions** | "Whoever insults the Companions has no share in the spoils" |
+| Matter | His statement |
+|--------|---------------|
+| **Al-Istiwa'** | "Istiwa' is not unknown, the how is not conceivable, believing in it is obligatory and asking about it is an innovation" (reported by al-Lalika'i, Sharh Usul I'tiqad Ahl as-Sunna) |
 
 ### His method
 
-- Adhering to the practice of Madinah's people
-- Censuring dialectical theology and debates
-- Glorifying the Sunnah
+- Holding to the practice of the people of Medina: "the matter agreed upon among us", a formula that recurs throughout Al-Muwatta'
 
 ---
 
-## 📖 Imam Ash-Shâfi'î (150-204 AH)
+## 📖 Imam Ash-Shafi'i (150-204 AH)
 
-### In the foundations of belief
+### On the foundations of creed
 
-| Issue | His statement |
-|-------|---------------|
-| **The Quran** | "Whoever says the Quran is created is a disbeliever" |
-| **The Attributes** | "I believed in Allah and in what came from Allah according to what Allah intended" |
-| **Predestination** | "If Allah wills, among Ahl as-Sunnah" |
-| **Kalâm** | "My ruling on the people of Kalâm is that they be beaten with palm sticks and paraded among the clans" |
+| Matter | His statement |
+|--------|---------------|
+| **The Attributes** | "I believe in Allah and in what has come from Allah as Allah intended, and I believe in the Messenger of Allah and in what has come from the Messenger of Allah as the Messenger of Allah intended" (reported by Ibn Qudama, Lum'at al-I'tiqad) |
 
 ### His works
 
-- **Ar-Risâlah** (foundations of Fiqh)
-- **Ikhtilâf al-Hadîth**
+- **Ar-Risala** (foundations of fiqh)
+- **Ikhtilaf al-Hadith**
 
 ---
 
 ## 📖 Imam Ahmad (164-241 AH)
 
-### In the foundations of belief
+### On the foundations of creed
 
-| Issue | His statement |
-|-------|---------------|
-| **The Quran** | Stood firm during the trial that the Quran is Allah's speech, not created |
-| **The Attributes** | "We believe in them and reject nothing of them" |
-| **Faith** | "Speech and action, increases and decreases" |
-| **The Companions** | "The best of this Ummah after its Prophet is Abû Bakr, then 'Umar, then 'Uthmân, then 'Alî" |
+| Matter | His statement (Usul as-Sunna) |
+|--------|-------------------------------|
+| **The Qur'an** | "The Qur'an is the speech of Allah, and it is not created" |
+| **Faith** | "Faith is word and deed, it increases and decreases" |
+| **The Companions** | "The best of this community after its Prophet is Abu Bakr, then 'Umar, then 'Uthman"; Ibn 'Umar: "In the time of the Prophet ﷺ, we ranked Abu Bakr first, then 'Umar, then 'Uthman" (Al-Bukhari 3655) |
 
-### The Trial (Al-Mihnah)
+### The Trial (Al-Mihna)
 
-- Endured torture on the issue of the Quran's creation
-- Refused the Mu'tazilah doctrine
-- Called **the Imam of Ahl as-Sunnah**
+- He was imprisoned and beaten for refusing to say that the Qur'an is created (Adh-Dhahabi, Siyar A'lam an-Nubala')
 
 ---
 
-## ⚖️ Their Consensus in Creed
+## ⚖️ Common Foundations and Their Evidence
 
-### Issues they unanimously agreed upon
-
-| Issue | Consensus |
-|-------|-----------|
-| **Tawhid** | Affirming the Names and Attributes |
-| **The Quran** | Not created |
-| **The Vision** | Seeing Allah on the Day of Resurrection is true |
-| **Predestination** | Believing in predestination, good and bad |
-| **The Companions** | Honoring them and being pleased with them |
-| **Innovation** | Censuring Kalâm and debates in religion |
-| **Faith** | Speech and action (with difference in details) |
-
----
-
-## 🚫 What They Did Not Adopt
-
-| False belief | Their position |
-|--------------|----------------|
-| **The created Quran** | Unanimous on the disbelief of whoever says it |
-| **Denying Attributes** | Affirmed the Attributes |
-| **Seeing Allah is impossible** | Affirmed the Vision |
-| **Kalâm and philosophy** | Censured them |
-| **Excess toward 'Alî** | Disapproved of it |
+| Matter | Evidence |
+|--------|----------|
+| **The Vision** | "You will see your Lord as you see this moon" (Al-Bukhari 554) |
+| **Divine Decree** | "… and that you believe in the decree, its good and its evil" (Muslim 8) |
+| **The Companions** | "Do not insult my Companions" (Al-Bukhari 3673) |
 
 ---
 ## 🎯 Contemporary Cases
 
-### ⚔️ Case 1: Debate Between Salafis and Ash'aris on Forums
+### ⚔️ Case 1: Heated debates on forums
 
-> **Situation:** Heated discussions on forums between Salafi and Ash'ari proponents, each accusing the other of misguidance.
+> **Situation:** Heated discussions on forums between followers of different schools of creed, each accusing the other of misguidance.
 
 **❓ How should these disagreements be handled?**
 
 <details>
-<summary>📜 View the answer</summary>
+<summary>📜 See the answer</summary>
 
 **📖 Analysis:**
 
 | Criterion | Application |
 |-----------|-------------|
-| The four imams | All on the path of the Salaf |
-| Purpose of debate | To reach truth, not to win |
-| Method | With knowledge and wisdom |
-| Avoid | Mutual accusations and division |
+| Unity | ﴿ وَاعْتَصِمُوا بِحَبْلِ اللَّهِ جَمِيعًا وَلَا تَفَرَّقُوا ﴾ (Al 'Imran: 103) |
+| Disputes | ﴿ وَلَا تَنَازَعُوا فَتَفْشَلُوا وَتَذْهَبَ رِيحُكُمْ ﴾ (Al-Anfal: 46) |
+| The method | ﴿ وَجَادِلْهُم بِالَّتِي هِيَ أَحْسَنُ ﴾ (An-Nahl: 125) |
 
-> 💡 **Rule:** Debate should be scholarly and respectful. The four imams wouldn't have approved of sectarian disputes.
+> 💡 **Rule:** Discuss in the best manner (An-Nahl: 125), without disputing or dividing (Al-Anfal: 46).
 
 </details>
 
 ---
 
-### 📚 Case 2: Student Who Changes Madhab in Creed
+### 📚 Case 2: A student who changes school of creed
 
-> **Situation:** A student of Islamic sciences, after reading, decides to leave Ash'arism for Salafism, causing family tensions.
+> **Situation:** A student of Islamic sciences, after some reading, changes school of creed, which creates family tensions.
 
-**❓ How should this change be handled?**
+**❓ How should he handle this change?**
 
 <details>
-<summary>📜 View the answer</summary>
+<summary>📜 See the answer</summary>
 
-**📖 Analysis:**
-
-| Criterion | Application |
-|-----------|-------------|
-| Freedom of inquiry | Right to seek truth |
-| Wisdom | Present with gentleness |
-| Family ties | Must be preserved |
-| Patience | Gradual change |
-
-> 💡 **Rule:** Seeking truth is praiseworthy, but wisdom in presentation and maintaining family ties are obligatory.
+> 💡 **Rule:** Even towards parents who call to shirk: ﴿ وَصَاحِبْهُمَا فِي الدُّنْيَا مَعْرُوفًا ﴾ (Luqman: 15). Ties and good conduct are maintained.
 
 </details>
 
 ---
 
-### 🎓 Case 3: University Teaching Only One School of Aqeedah
+### 🤝 Case 3: An imam who refuses to pray behind another
 
-> **Situation:** An Islamic university teaches only the Ash'ari school without mentioning the Athari approach or vice versa.
+> **Situation:** An imam refuses to pray behind another imam who follows another school of creed.
 
-**❓ Is this exclusive approach correct?**
-
-<details>
-<summary>📜 View the answer</summary>
-
-**📖 Analysis:**
-
-| Criterion | Application |
-|-----------|-------------|
-| Complete education | Know the different approaches |
-| Unity of four imams | All followed the Salaf |
-| Scholar formation | Should know the opinions |
-| Objectivity | Present the evidences |
-
-> 💡 **Rule:** The student should know the different approaches to understand the four imams' agreement on foundations.
-
-</details>
-
----
-
-### 🤝 Case 4: Imam Who Refuses to Pray Behind a Mâturîdite
-
-> **Situation:** An imam refuses to pray behind another imam because he's a Mâturîdite.
-
-**❓ Is this refusal justified?**
+**❓ What does the Sunna say?**
 
 <details>
-<summary>📜 View the answer</summary>
+<summary>📜 See the answer</summary>
 
-**📖 Analysis:**
-
-| Criterion | Application |
-|-----------|-------------|
-| The four imams | Prayed behind each other despite differences |
-| Muslim unity | Priority |
-| Conditions of prayer | The imam is Muslim |
-| Sectarianism | Must be avoided |
-
-> 💡 **Rule:** We pray behind any Muslim imam. The four imams, despite their differences, prayed together.
-
-</details>
-
----
-
-### 📖 Case 5: Reading Kalam Books - Permissible or Forbidden?
-
-> **Situation:** A student wonders if he can read kalâm (speculative theology) books to understand the debates.
-
-**❓ Is it permissible to study kalâm?**
-
-<details>
-<summary>📜 View the answer</summary>
-
-**📖 Analysis:**
-
-| Criterion | Application |
-|-----------|-------------|
-| Four imams' position | Censured kalâm |
-| Student's level | Beginner should avoid |
-| Objective | If to refute with knowledge |
-| Guidance | With a guiding scholar |
-
-> 💡 **Rule:** Kalâm should be avoided by laypeople. Advanced students may study it to refute, with guidance.
+> 💡 **Rule:** The Prophet ﷺ said of the imams: "They lead you in prayer: if they are right, it is for you; if they err, it is for you and against them" (Al-Bukhari 694).
 
 </details>
 
@@ -237,34 +138,28 @@ const content = `
 
 ## 💭 Reflection
 
-> *"The four imams are unanimous on the foundations of belief. Their legacy is unity, not division."*
-
-— Teaching of the scholars
+> *"The best of people are my generation, then those who follow them, then those who follow them." (Al-Bukhari 2652)*
 
 ---
 ## ❓ Frequently Asked Questions
 
-### Q1: Did the four Imams differ in creed?
+### Q1: Did the Ash'ari and Maturidi schools exist in the time of the four Imams?
 
-**Answer**: No, they are unanimous in the foundations of belief. Their juristic differences don't touch creed.
-
-### Q2: What is their position on Ash'arites and Mâturîdites?
-
-**Answer**: These schools came after them. The four Imams are on the path of the Salaf in affirming Attributes.
-
-### Q3: Why are some Ash'arites attributed to Ash-Shâfi'î and Mâlik?
-
-**Answer**: This is a historical error. Al-Ash'arî himself returned to the Salaf's path at the end of his life.
+**Answer**: No: al-Ash'ari died in 324 AH and al-Maturidi in 333 AH, after the four imams.
 
 ---
 
 ## 📚 Sources
 
-| Book | Author |
+| Work | Author |
 |------|--------|
-| I'tiqâd al-A'immah al-Arba'ah | Muhammad al-Khamîs |
-| Sharh Usûl I'tiqâd Ahl as-Sunnah | Al-Lâlikâ'î |
-| Al-Ibânah | Abû al-Hasan al-Ash'arî |
+| The Qur'an | — |
+| Sahih al-Bukhari, Sahih Muslim | — |
+| Al-'Aqida at-Tahawiyya | At-Tahawi |
+| Sharh Usul I'tiqad Ahl as-Sunna | Al-Lalika'i |
+| Lum'at al-I'tiqad | Ibn Qudama |
+| Usul as-Sunna | Ahmad ibn Hanbal |
+| Siyar A'lam an-Nubala' | Adh-Dhahabi |
 
 ---
 

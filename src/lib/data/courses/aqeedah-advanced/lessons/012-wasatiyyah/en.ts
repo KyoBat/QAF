@@ -1,99 +1,71 @@
 /**
  * Lesson 012: Moderation in Creed — Sunni Methodology
  * الوسطية في العقيدة — منهج أهل السنة
+ * English content - aligned on the verified French version
  */
 
 const content = `
 # ⚖️ Moderation in Creed — Sunni Methodology
 
 > **﴿ وَكَذَٰلِكَ جَعَلْنَاكُمْ أُمَّةً وَسَطًا لِّتَكُونُوا شُهَدَاءَ عَلَى النَّاسِ ﴾**
-> *"And thus We have made you a just community that you will be witnesses over the people."*
-> — [Al-Baqarah: 143]
+> *"And thus we have made you a just community that you will be witnesses over the people."*
+> — [Al-Baqara: 143]
 
 ---
 
 ## 📚 Meaning of Moderation
 
 ### Linguistic meaning
-**Al-Wasat**: justice and the best, what is between two extremes.
+**Al-Wasat**: justice and the best, what lies between two extremes.
 
 ### Technical meaning
 | Term | Definition |
 |------|------------|
-| **Moderation (Wasatiyyah)** | Balance between excess and negligence |
-| **Ahl as-Sunnah's method** | The middle between different sects |
+| **Moderation (Wasatiyya)** | Balance between excess and laxity |
+| **The method of Ahl as-Sunnah** | Ibn Taymiyya: Ahl as-Sunna are the middle among the groups of the community, as the community is the middle among the nations (Al-'Aqida al-Wasitiyya) |
 
 ---
 
-## ⚡ Ahl as-Sunnah: Middle Between Sects
+## ⚡ Ahl as-Sunnah: The Middle Between the Groups
+
+According to Ibn Taymiyya (Al-'Aqida al-Wasitiyya):
 
 ### In faith
 
-| Excessive sect | Ahl as-Sunnah | Negligent sect |
-|----------------|---------------|----------------|
-| **Khawârij and Mu'tazilah** | Faith is speech and action, increases and decreases | **Murji'ah** |
-| Declare disbelief for major sins | Major sin decreases faith without nullifying it | Action has no effect on faith |
+| On one side | Ahl as-Sunnah | On the other |
+|-------------|---------------|--------------|
+| **Haruriyya (Khawarij) and Mu'tazila** | Faith is word and deed, it increases and decreases (Al-Bukhari, book of faith) | **Murji'a and Jahmiyya** |
+| They take one out of faith for major sins | "Even if he committed adultery and stole" (Al-Bukhari 1237) | They separate deeds from faith |
 
-### In Attributes
+### In the Attributes
 
-| Excessive sect | Ahl as-Sunnah | Negligent sect |
-|----------------|---------------|----------------|
-| **Mushabbihah** | Affirm without likening, transcend without denying | **Mu'attilah (Jahmiyyah)** |
-| Liken Allah to creation | ﴿ لَيْسَ كَمِثْلِهِ شَيْءٌ وَهُوَ السَّمِيعُ الْبَصِيرُ ﴾ | Deny Attributes |
+| On one side | Ahl as-Sunnah | On the other |
+|-------------|---------------|--------------|
+| **Mushabbiha** | Affirming without likening | **Jahmiyya** |
+| They liken Allah to His creation | ﴿ لَيْسَ كَمِثْلِهِ شَيْءٌ ۖ وَهُوَ السَّمِيعُ الْبَصِيرُ ﴾ (Ash-Shura: 11) | They deny the Attributes |
 
-### In Predestination
+### In the acts of Allah (Divine Decree)
 
-| Excessive sect | Ahl as-Sunnah | Negligent sect |
-|----------------|---------------|----------------|
-| **Jabriyyah** | The servant truly acts and Allah creates his actions | **Qadariyyah** |
-| The servant has no will | Man is free and responsible | Deny predestination |
+| On one side | Ahl as-Sunnah | On the other |
+|-------------|---------------|--------------|
+| **Jabriyya** | The servant has a will, subject to that of Allah: ﴿ لِمَن شَاءَ مِنكُمْ أَن يَسْتَقِيمَ ۝ وَمَا تَشَاءُونَ إِلَّا أَن يَشَاءَ اللَّهُ رَبُّ الْعَالَمِينَ ﴾ (At-Takwir: 28-29) | **Qadariyya** |
 
-### Toward the Companions
+### Towards the Companions
 
-| Excessive sect | Ahl as-Sunnah | Negligent sect |
-|----------------|---------------|----------------|
-| **Nawâsib** | Love them all and be pleased with them | **Rawâfid** |
-| Hate 'Alî | The best is Abû Bakr, then 'Umar, then 'Uthmân, then 'Alî | Insult the Companions |
+| On one side | Ahl as-Sunnah | On the other |
+|-------------|---------------|--------------|
+| **Rafida** | "Do not insult my Companions" (Al-Bukhari 3673); Ibn Taymiyya: the best after the Prophet ﷺ is Abu Bakr, then 'Umar, then 'Uthman, then 'Ali | **Khawarij** |
 
 ---
 
-## 📋 Characteristics of the Moderation Method
+## 📋 Characteristics of the Method of Moderation
 
-### In sources
-
-| Characteristic | Explanation |
-|----------------|-------------|
-| **Relying on texts** | Quran and Sunnah are the reference |
-| **Salaf's understanding** | Companions and Followers know the meaning best |
-| **Rejecting Kalâm and philosophy** | Not given priority over the text |
-
-### In application
-
-| Characteristic | Example |
-|----------------|---------|
-| **Combining texts** | We don't take some and leave others |
-| **No fanaticism** | Truth is with whoever accords with evidence |
-| **Fairness** | Not being unjust to the opponent |
-
----
-
-## 🎯 Fruits of Moderation
-
-### On the individual
-
-| Fruit | Explanation |
-|-------|-------------|
-| **Tranquility** | Heart's rest with truth |
-| **Safety** | From doctrinal deviations |
-| **Balance** | In worship and dealings |
-
-### On the community
-
-| Fruit | Explanation |
-|-------|-------------|
-| **Unity** | Gathering upon truth |
-| **Strength** | Through adherence to the correct method |
-| **Witnessing over people** | ﴿ لِّتَكُونُوا شُهَدَاءَ عَلَى النَّاسِ ﴾ |
+| Characteristic | Evidence |
+|----------------|----------|
+| **Relying on the texts** | ﴿ فَإِن تَنَازَعْتُمْ فِي شَيْءٍ فَرُدُّوهُ إِلَى اللَّهِ وَالرَّسُولِ ﴾ (An-Nisa': 59) |
+| **Following the first ones** | ﴿ وَالسَّابِقُونَ الْأَوَّلُونَ مِنَ الْمُهَاجِرِينَ وَالْأَنصَارِ وَالَّذِينَ اتَّبَعُوهُم بِإِحْسَانٍ ﴾ (At-Tawba: 100) |
+| **Taking all the texts** | ﴿ أَفَتُؤْمِنُونَ بِبَعْضِ الْكِتَابِ وَتَكْفُرُونَ بِبَعْضٍ ﴾ (Al-Baqara: 85) |
+| **Fairness** | ﴿ وَلَا يَجْرِمَنَّكُمْ شَنَآنُ قَوْمٍ عَلَىٰ أَلَّا تَعْدِلُوا ﴾ (Al-Ma'ida: 8) |
 
 ---
 
@@ -101,225 +73,85 @@ const content = `
 
 ### Excess (Ghuluw)
 
-| Form | Danger |
-|------|--------|
-| **Declaring disbelief without right** | Departing from Sunni methodology |
-| **Rigorism in religion** | Contrary to ease |
-| **Excess toward individuals** | Can lead to Shirk |
+| Form | Evidence |
+|------|----------|
+| **Excess in religion** | "Beware of excess in religion, for it was excess in religion that destroyed those before you" (An-Nasa'i 3057) |
+| **Rigorism** | "The religion is ease, and no one makes it hard upon himself except that it overcomes him" (Al-Bukhari 39) |
+| **Excess towards persons** | "Do not exaggerate in praising me as the Christians exaggerated about the son of Mary: I am only His servant" (Al-Bukhari 3445) |
+| **Declaring disbelief without right** | "Accusing a believer of disbelief is like killing him" (Al-Bukhari 6105) |
 
-### Negligence
+### Laxity
 
-| Form | Danger |
-|------|--------|
-| **Al-Irjâ'** | Removing action from faith |
-| **Softness** | Not adhering to fundamentals |
-| **Laxity in creed** | Leads to deviation |
-
----
-
-## 📖 Stories from the Salaf: 'Umar ibn 'Abd al-'Azîz's Moderation
-
-When **'Umar ibn 'Abd al-'Azîz** رحمه الله became caliph, he wanted to reform everything immediately and return rights to their owners.
-
-His son **'Abd al-Malik** said to him: "O father! Why don't you implement all the truth now? By Allah, I wouldn't care if you and I boiled in cauldrons for the sake of truth!"
-
-'Umar رحمه الله said a profound statement:
-
-> **"O my son! I fear that if I burden the people with truth all at once, they will reject it all at once, and that would cause fitnah!"**
-
-So he رحمه الله reformed gradually, until he revived the Sunnah and eliminated innovation in just two and a half years!
-
-**Lesson learned**: Moderation isn't weakness; it's wisdom in implementation. Extremism in reform can produce opposite results.
+| Form | Evidence |
+|------|----------|
+| **Compromising the religion** | ﴿ وَدُّوا لَوْ تُدْهِنُ فَيُدْهِنُونَ ﴾ (Al-Qalam: 9) |
 
 ---
 
 ## 🎯 Contemporary Cases
 
-### Case 1: Extremism in Declaring Muslims Disbelievers
+### ⚖️ Case 1: Between laxity and extremism
 
-**Mahmûd** is a religious young man, but he declares everyone who disagrees with him a disbeliever: "So-and-so shaves his beard = disbeliever!" "So-and-so works in a bank = disbeliever!"
+> **Situation:** A young man hesitates between two groups of friends: one goes to nightclubs, the other declares almost everyone a disbeliever.
 
-**Question**: What's wrong with his approach?
-
-**Answer**: 
-- ❌ This is **the Khawârij's method**, not Ahl as-Sunnah's
-- ⚠️ **Major sins** don't render their doer a disbeliever according to Ahl as-Sunnah
-- ✅ **The obligation**: Advise with wisdom, not declare takfir
-
----
-
-### Case 2: Negligence in the Name of "Moderate Islam"
-
-**Sarah** says: "I'm a moderate Muslim. I don't adhere to hijab or the five prayers. What matters is the heart!"
-
-**Question**: Is this moderation?
-
-**Answer**:
-- ❌ This **isn't moderation but negligence**
-- ✅ Moderation: Following the Sharî'ah as Allah commanded
-- ❌ Dropping obligations in the name of "moderation": Misguidance
-
----
-
-### Case 3: Extremism in Glorifying Individuals
-
-**Followers of Sheikh so-and-so** say: "Our Sheikh doesn't make mistakes!" "Everyone who disagrees with our Sheikh is misguided!"
-
-**Question**: What's the ruling?
-
-**Answer**:
-- ❌ **Infallibility is for Allah and His Messenger only**
-- ✅ **Everyone's words can be accepted or rejected** except the Messenger of Allah ﷺ
-- ⚠️ **Extremism about scholars**: Can lead to what resembles worshipping them
-
----
-
-### Case 4: Laxity in Creedal Matters
-
-**'Umar** says: "All religions lead to Allah. The Muslim, Christian, and Jew are all in Paradise!"
-
-**Question**: Is this moderation?
-
-**Answer**:
-- ❌ This is **clear disbelief**, unrelated to moderation
-- Allah said: ﴿ وَمَن يَبْتَغِ غَيْرَ الْإِسْلَامِ دِينًا فَلَن يُقْبَلَ مِنْهُ ﴾
-- ✅ **Moderation**: Balance in truth, not abandoning it
-
----
-
-## 💡 Pause and Reflect
-
-**Personal question**: 
-
-In our time, the words "moderation" and "tolerance" are used frequently, but they may be used for falsehood too!
-
-**How do you distinguish between:**
-- **True moderation**: Following the Salaf's methodology
-- **False moderation**: Abandoning fundamentals under the pretext of "progress"?
-
-**The criterion**: Whatever accords with the Quran, Sunnah, and the Salaf's understanding = true moderation
-
-Remember: Moderation isn't the middle between truth and falsehood, but the middle between extremism in truth and negligence in it!
-
----
-
-## 🎯 Contemporary Cases
-
-### ⚖️ Case 1: Between Laxity (Going to Clubs) and Extremism (General Takfir)
-
-> **Situation:** A young person hesitates between two groups of friends: one that goes to nightclubs, another that makes takfir of almost everyone.
-
-**❓ How to find the middle ground?**
+**❓ How can he find the middle way?**
 
 <details>
-<summary>📜 View the answer</summary>
+<summary>📜 See the answer</summary>
 
 **📖 Analysis:**
 
 | Criterion | Application |
 |-----------|-------------|
-| Laxity | Abandoning clearly established prohibitions |
-| Extremism | Exceeding limits in judgment |
-| Wasatiyyah | Follow Quran and Sunnah without excess or negligence |
-| Companions | Seek balanced companions |
+| Excess | "The religion is ease" (Al-Bukhari 39); unjust takfir (Al-Bukhari 6105) |
+| Company | The carrier of musk and the blower of the bellows (Al-Bukhari 5534) |
 
-> 💡 **Rule:** The middle ground is practicing Islam as taught by the Prophet ﷺ, without excess or laxity.
+> 💡 **Rule:** Practise Islam as the Prophet ﷺ taught it, without excess (An-Nasa'i 3057) or compromise (Al-Qalam: 9).
 
 </details>
 
 ---
 
-### 🧕 Case 2: Woman Criticized: Too Liberal by Some, Too Conservative by Others
+### 🧕 Case 2: A woman criticised from both sides
 
-> **Situation:** A woman wears hijab and works. Some criticize her for working, others for her hijab.
+> **Situation:** A woman wears the hijab and works. Some criticise her for working, others for her hijab.
 
-**❓ How to handle these opposing criticisms?**
+**❓ How should she deal with these opposite criticisms?**
 
 <details>
-<summary>📜 View the answer</summary>
+<summary>📜 See the answer</summary>
 
 **📖 Analysis:**
 
 | Criterion | Application |
 |-----------|-------------|
-| Reference | Quran and Sunnah, not people |
-| Hijab | Clear obligation |
-| Work | Permitted with conditions |
-| Criticisms | Don't let extremes define you |
+| Reference | ﴿ وَمَا كَانَ لِمُؤْمِنٍ وَلَا مُؤْمِنَةٍ إِذَا قَضَى اللَّهُ وَرَسُولُهُ أَمْرًا أَن يَكُونَ لَهُمُ الْخِيَرَةُ ﴾ (Al-Ahzab: 36) |
+| The veil | An-Nur: 31 |
+| Going out for her property | Jabir's maternal aunt, during her waiting period, was allowed to go out to harvest her dates (Muslim 1483) |
 
-> 💡 **Rule:** The reference is revelation, not people's opinions. Follow Islam with balance.
+> 💡 **Rule:** The reference is revelation, not people's opinions (Al-Ahzab: 36).
 
 </details>
 
 ---
 
-### 🌍 Case 3: Integration in the West: How Far to Adapt?
+### 📱 Case 3: Social media: between da'wa and controversy
 
-> **Situation:** A Muslim in the West wonders how far they can adapt to society without compromising their religion.
+> **Situation:** A Muslim on social media hesitates between doing positive da'wa and engaging in controversies.
 
-**❓ What are the limits of adaptation?**
+**❓ Which approach should he take on social media?**
 
 <details>
-<summary>📜 View the answer</summary>
+<summary>📜 See the answer</summary>
 
 **📖 Analysis:**
 
 | Criterion | Application |
 |-----------|-------------|
-| Constants | Never compromise the fundamentals |
-| Variables | Flexibility in permissible customs |
-| Integration | Participate in society's good |
-| Identity | Preserve faith and values |
+| Da'wa | ﴿ ادْعُ إِلَىٰ سَبِيلِ رَبِّكَ بِالْحِكْمَةِ وَالْمَوْعِظَةِ الْحَسَنَةِ ﴾ (An-Nahl: 125) |
+| Speech | "Whoever believes in Allah and the Last Day, let him speak good or keep silent" (Al-Bukhari 6018) |
 
-> 💡 **Rule:** Integrate in good, preserve constants. Wasatiyyah allows adaptation without compromise.
-
-</details>
-
----
-
-### 📱 Case 4: Social Media: Between Da'wa and Polemics
-
-> **Situation:** A Muslim on social media hesitates between positive da'wa and engaging in polemics.
-
-**❓ What approach to adopt on social media?**
-
-<details>
-<summary>📜 View the answer</summary>
-
-**📖 Analysis:**
-
-| Criterion | Application |
-|-----------|-------------|
-| Positive da'wa | Priority and beneficial |
-| Polemics | Often fruitless and harmful |
-| Time | Invest in what benefits |
-| Wisdom | Call with beauty |
-
-> 💡 **Rule:** Prioritize constructive da'wa. Polemics are rarely productive.
-
-</details>
-
----
-
-### 🎓 Case 5: Mixed Studies: Refuse or Adapt?
-
-> **Situation:** A Muslim student at a mixed university wonders if they should leave or adapt.
-
-**❓ What decision to make?**
-
-<details>
-<summary>📜 View the answer</summary>
-
-**📖 Analysis:**
-
-| Criterion | Application |
-|-----------|-------------|
-| Necessity | Education is important |
-| Alternatives | If possible, prefer them |
-| Conditions | Lower gaze, proper conduct |
-| Objective | Acquire useful skills |
-
-> 💡 **Rule:** If necessary and no alternative, adapting with required precautions is permissible.
+> 💡 **Rule:** Speak good or keep silent (Al-Bukhari 6018), and invite with wisdom (An-Nahl: 125).
 
 </details>
 
@@ -327,61 +159,130 @@ Remember: Moderation isn't the middle between truth and falsehood, but the middl
 
 ## 💭 Reflection
 
-> *"We have made you a middle nation, that you may be witnesses over the people."*
+> **﴿ وَكَذَٰلِكَ جَعَلْنَاكُمْ أُمَّةً وَسَطًا لِّتَكُونُوا شُهَدَاءَ عَلَى النَّاسِ ﴾**
+> *"And thus we have made you a just community that you will be witnesses over the people."*
 
-— Quran [2:143]
+— Qur'an [2:143]
 
 ---
 
 ## ❓ Frequently Asked Questions
 
-### Q1: How do we know the middle ground in an issue?
+### Q1: How do we know the middle way in a matter?
 
-**Answer**: By returning to the Quran, Sunnah, and the Salaf's understanding. They are the scale.
+**Answer**: By returning to the Qur'an and the Sunnah (An-Nisa': 59), and following the first believers (At-Tawba: 100).
 
-### Q2: Does moderation mean compromising on religion?
+### Q2: Does moderation mean compromising on the religion?
 
-**Answer**: No, moderation is following truth, not abandoning it. Truth is not negotiable.
+**Answer**: No: ﴿ وَدُّوا لَوْ تُدْهِنُ فَيُدْهِنُونَ ﴾ (Al-Qalam: 9).
 
-### Q3: What's the difference between moderation and softness?
+---
 
-| Moderation | Softness |
-|------------|----------|
-| Following truth | Abandoning truth |
-| Balance by evidence | Complaisance at religion's expense |
-| Praiseworthy | Blameworthy |
+## 📌 Story of the Companions: The Bedouin in the mosque
+
+A Bedouin began to urinate in the mosque, and the people rose against him to rebuke him.
+
+The Prophet ﷺ said: **"Leave him, and pour a bucket of water over his urine: you were sent to make things easy, not to make them difficult."** (Al-Bukhari 220)
+
+**The lesson**: Firmness on the truth (the mosque is purified) goes with gentleness in the manner.
+
+---
+
+## 🎯 Contemporary Practical Cases: Moderation in Our Lives
+
+### Case 1: Excess in declaring Muslims disbelievers
+
+**Mahmoud** is a religious young man, but he declares anyone who contradicts him a disbeliever: "So-and-so shaves his beard = disbeliever!" "So-and-so works in a bank = disbeliever!"
+
+**Question**: What is wrong with his method?
+
+**Answer**:
+- Ibn 'Umar described the Khawarij as those who apply to the believers the verses revealed about the disbelievers (cited by al-Bukhari)
+- **Major sins** do not take one out of Islam (Al-Bukhari 1237)
+- **The duty**: Advice (Muslim 55), not takfir
+
+---
+
+### Case 2: Laxity in the name of "moderate Islam"
+
+**Sarah** says: "I am a moderate Muslim, I don't commit to the hijab or the five prayers, what matters is the heart!"
+
+**Question**: Is this moderation?
+
+**Answer**:
+- Moderation: Following what Allah and His Messenger have decided (Al-Ahzab: 36)
+- The prayer: "Between a man and association and disbelief is abandoning the prayer" (Muslim 82)
+
+---
+
+### Case 3: Excess in venerating people
+
+**The followers of Sheikh so-and-so** say: "Our sheikh does not make mistakes!" "Whoever contradicts our sheikh is misguided!"
+
+**Question**: What do the texts say?
+
+**Answer**:
+- **The reference**: ﴿ فَإِن تَنَازَعْتُمْ فِي شَيْءٍ فَرُدُّوهُ إِلَى اللَّهِ وَالرَّسُولِ ﴾ (An-Nisa': 59)
+- **Excess towards scholars**: ﴿ اتَّخَذُوا أَحْبَارَهُمْ وَرُهْبَانَهُمْ أَرْبَابًا مِّن دُونِ اللَّهِ ﴾ (At-Tawba: 31)
+
+---
+
+### Case 4: Laxity in matters of creed
+
+**Omar** says: "All religions lead to Allah, the Muslim, the Christian and the Jew are all in Paradise!"
+
+**Question**: Is this moderation?
+
+**Answer**:
+- Allah says: ﴿ وَمَن يَبْتَغِ غَيْرَ الْإِسْلَامِ دِينًا فَلَن يُقْبَلَ مِنْهُ ﴾ (Al 'Imran: 85)
+- Not considering the polytheists disbelievers or approving their doctrine is the third nullifier of the epistle Nawaqid al-Islam (lesson 1)
+
+---
+
+## 💡 Pause and Reflect
+
+**Personal question**:
+
+In our time, the words "moderation" and "middle way" are used a lot, but they can also be used for falsehood!
+
+**How do you distinguish between:**
+- **True moderation**: Following the Qur'an and the Sunnah
+- **And false moderation**: Abandoning what is established under the pretext of "progress"?
+
+The scale: ﴿ فَرُدُّوهُ إِلَى اللَّهِ وَالرَّسُولِ ﴾ (An-Nisa': 59).
 
 ---
 
 ## 📚 Sources
 
-| Book | Author |
+| Work | Author |
 |------|--------|
-| Al-Wasatiyyah fî al-Islâm | Yûsuf al-Qaradâwî |
-| Manhaj Ahl as-Sunnah wal-Jamâ'ah | Sâlih al-Fawzân |
-| Sharh al-'Aqîdah al-Wâsitiyyah | Ibn 'Uthaymin |
+| The Qur'an | — |
+| Sahih al-Bukhari, Sahih Muslim | — |
+| Sunan an-Nasa'i | — |
+| Al-'Aqida al-Wasitiyya | Ibn Taymiyya |
 
 ---
 
 ## 🎯 Course Conclusion
 
-Praise be to Allah by Whose grace good deeds are accomplished. In this course we learned:
+Praise be to Allah by whose grace good deeds are accomplished. In this course we have learned:
 
 | Topic | Content |
 |-------|---------|
-| **The nullifiers** | What removes from Islam |
-| **Shirk and Kufr** | Their types and rules |
-| **Takfir** | Its conditions and impediments |
-| **Innovation** | Its definition and rulings |
-| **Tawassul and Karâmât** | The legitimate and prohibited |
-| **The Imams' creed** | Their consensus on the Salaf's path |
-| **Moderation** | Ahl as-Sunnah's middle methodology |
+| **The nullifiers** | What takes one out of Islam |
+| **Shirk and Kufr** | Their types and rulings |
+| **Takfir** | Its impediments and caution |
+| **Innovation** | Its definition and rules |
+| **Tawassul and Karamat** | The lawful and the prohibited |
+| **The creed of the Imams** | Their statements on the foundations |
+| **Moderation** | The middle method of Ahl as-Sunnah |
 
-We ask Allah to keep us firm upon truth and to count us among Ahl as-Sunnah wal-Jamâ'ah.
+We ask Allah to make us firm upon the truth and to count us among Ahl as-Sunnah wal-Jama'ah.
 
 ---
 
-**والله أعلم — And may Allah bless our Prophet Muhammad**
+**والله أعلم — And may Allah send blessings upon our Prophet Muhammad**
 `
 
 export const lesson012En = {

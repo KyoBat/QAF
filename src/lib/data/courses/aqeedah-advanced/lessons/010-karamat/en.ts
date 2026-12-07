@@ -1,230 +1,173 @@
 /**
  * Lesson 010: The Karâmât — Reality and Rules
  * الكرامات — حقيقتها وضوابطها
+ * English content - aligned on the verified French version
  */
 
 const content = `
 # ✨ The Karâmât — Reality and Rules
 
 > **﴿ أَلَا إِنَّ أَوْلِيَاءَ اللَّهِ لَا خَوْفٌ عَلَيْهِمْ وَلَا هُمْ يَحْزَنُونَ ﴾**
-> *"Unquestionably, the allies of Allah — no fear will there be concerning them, nor will they grieve."*
-> — [Yûnus: 62]
+> *"Unquestionably, [for] the allies of Allah there will be no fear concerning them, nor will they grieve."*
+> — [Yunus: 62]
 
 ---
 
-## 📚 Definition of Karâmah
+## 📚 Definition of Karama
 
 ### Linguistic meaning
-**Al-Karâmah**: honor and generosity, the opposite of humiliation.
+**Al-Karama**: honour and generosity, the opposite of humiliation.
 
 ### Technical meaning
 | Term | Definition |
 |------|------------|
-| **Karâmah** | Extraordinary event that Allah brings about through a saint who is not a prophet |
-| **Walî (saint)** | Every pious believer: ﴿ الَّذِينَ آمَنُوا وَكَانُوا يَتَّقُونَ ﴾ |
+| **Karama** | Ibn Taymiyya: the extraordinary things Allah brings about at the hands of His allies (Al-'Aqida al-Wasitiyya) |
+| **The Wali (ally of Allah)** | ﴿ الَّذِينَ آمَنُوا وَكَانُوا يَتَّقُونَ ﴾ (Yunus: 63) |
 
 ---
 
-## ⚡ Difference between Karâmah and Miracle
-
-| Karâmah | Miracle (Mu'jizah) |
-|---------|---------------------|
-| For saints | For prophets |
-| Without challenge | With challenge |
-| Doesn't require faith in its bearer | Requires faith in the prophet |
-| May be hidden | Manifested to people |
-
----
-
-## ✅ Ahl as-Sunnah's Position on Karâmât
+## ✅ The Position of Ahl as-Sunnah on Karamat
 
 ### Affirmation
 
-| Proof | Meaning |
-|-------|---------|
-| The story of Maryam عليها السلام | ﴿ كُلَّمَا دَخَلَ عَلَيْهَا زَكَرِيَّا الْمِحْرَابَ وَجَدَ عِندَهَا رِزْقًا ﴾ |
-| The story of the people of the cave | Their sleep for three hundred years |
-| The story of one with knowledge of the Book | ﴿ أَنَا آتِيكَ بِهِ قَبْلَ أَن يَرْتَدَّ إِلَيْكَ طَرْفُكَ ﴾ |
+Ibn Taymiyya counts among the foundations of Ahl as-Sunnah belief in the karamat of the allies of Allah (Al-'Aqida al-Wasitiyya).
 
-### From the Sunnah and narrations
+| Evidence | Meaning |
+|----------|---------|
+| The story of Maryam عليها السلام | ﴿ كُلَّمَا دَخَلَ عَلَيْهَا زَكَرِيَّا الْمِحْرَابَ وَجَدَ عِندَهَا رِزْقًا ﴾ (Al 'Imran: 37) |
+| The story of the people of the cave | ﴿ وَلَبِثُوا فِي كَهْفِهِمْ ثَلَاثَ مِائَةٍ سِنِينَ وَازْدَادُوا تِسْعًا ﴾ (Al-Kahf: 25) |
+| The story of the one who had knowledge of the Scripture | ﴿ أَنَا آتِيكَ بِهِ قَبْلَ أَن يَرْتَدَّ إِلَيْكَ طَرْفُكَ ﴾ (An-Naml: 40) |
 
-| Event | Companion |
-|-------|-----------|
-| The staff that lit up | Usayd ibn Hudayr and 'Abbâd ibn Bishr |
-| Hearing food glorifying Allah | The Prophet's ﷺ Companions |
-| Addressing Sâriyah from the pulpit | 'Umar رضي الله عنه |
+### From the Sunnah
 
----
-
-## 📋 Rules of Karâmât
-
-### Criteria for their authenticity
-
-| Criterion | Explanation |
-|-----------|-------------|
-| **Conformity to the Law** | Doesn't contradict Quran and Sunnah |
-| **Truthfulness of its bearer** | That he is a true saint |
-| **No pretension** | Karâmah is not sought or boasted about |
-| **No contradiction with sound reason** | Not rationally impossible |
-
-### What is not a Karâmah
-
-| Thing | Reason |
+| Event | Source |
 |-------|--------|
-| **Wonders of the wicked** | It's Istidrâj (gradual trial) |
-| **Wonders of soothsayers** | Come from demons |
-| **Magicians' acts** | Shirk and disbelief |
-| **Tricks and illusions** | Not truly extraordinary |
+| Usayd ibn Hudayr and 'Abbad ibn Bishr left the Prophet ﷺ on a dark night, and a light went before them | Al-Bukhari 3805 |
+| Khubayb, a prisoner in chains in Makkah, was eating a bunch of grapes when there was no fruit in Makkah: "a provision Allah granted him" | Al-Bukhari 3045 |
 
 ---
 
-## ⚠️ Excess in Karâmât
+## 📋 What Is Not a Karama
+
+| Matter | Evidence |
+|--------|----------|
+| **The news of soothsayers** | The jinni snatches a word and they mix a hundred lies with it (Al-Bukhari 5762) |
+| **Favours given to those who deny** | ﴿ سَنَسْتَدْرِجُهُم مِّنْ حَيْثُ لَا يَعْلَمُونَ ﴾ (Al-A'raf: 182) |
+
+---
+
+## ⚠️ Excess Regarding Karamat
 
 ### Forms of excess
 
-| Form | Danger |
-|------|--------|
-| **Believing saints control the universe** | Shirk in Lordship |
-| **Seeking help from saints** | Major Shirk |
-| **Worshiping graves** | Among the greatest Shirk |
-| **Sanctifying saints** | Excess leading to Shirk |
+| Form | Evidence |
+|------|----------|
+| **Seeking help from saints** | ﴿ فَلَا تَدْعُوا مَعَ اللَّهِ أَحَدًا ﴾ (Al-Jinn: 18) |
+| **Taking graves as places of prayer** | "The curse of Allah be on the Jews and the Christians: they took the graves of their prophets as places of prayer" (Al-Bukhari 435) |
 
-### Position of deviant Sufis
+### False beliefs
 
 | False belief | Refutation |
 |--------------|------------|
-| The saint knows the unseen | ﴿ قُل لَّا يَعْلَمُ مَن فِي السَّمَاوَاتِ وَالْأَرْضِ الْغَيْبَ إِلَّا اللَّهُ ﴾ |
-| The saint controls the universe | ﴿ قُلْ مَن يَرْزُقُكُم مِّنَ السَّمَاءِ وَالْأَرْضِ ﴾ |
-| The saint is not judged | Everyone is under Allah's Law |
-
----
-
-## 🔍 Position of the Mu'tazilah
-
-| Position | Refutation |
-|----------|------------|
-| Deny Karâmât | Contradicts explicit texts |
-| Limit them to prophets | Verses affirm them for non-prophets |
+| The saint knows the unseen | ﴿ قُل لَّا يَعْلَمُ مَن فِي السَّمَاوَاتِ وَالْأَرْضِ الْغَيْبَ إِلَّا اللَّهُ ﴾ (An-Naml: 65) |
+| The saint controls the universe | ﴿ قُلْ مَن يَرْزُقُكُم مِّنَ السَّمَاءِ وَالْأَرْضِ ﴾ (Yunus: 31) |
+| The saint is no longer bound by the Law | ﴿ وَاعْبُدْ رَبَّكَ حَتَّىٰ يَأْتِيَكَ الْيَقِينُ ﴾ (Al-Hijr: 99) |
 
 ---
 
 ## 🎯 Contemporary Cases
 
-### 🌟 Case 1: Sheikh Who Claims to See the Future
+### 🌟 Case 1: A sheikh who claims to see the future
 
-> **Situation:** A famous sheikh claims to see the future and predicts future events to his disciples.
+> **Situation:** A famous sheikh claims he can see the future and predicts future events to his disciples.
 
-**❓ Is this claim a legitimate karâmah?**
+**❓ Is this claim a lawful karama?**
 
 <details>
-<summary>📜 View the answer</summary>
+<summary>📜 See the answer</summary>
 
 **📖 Analysis:**
 
 | Criterion | Application |
 |-----------|-------------|
-| Knowledge of future | Reserved for Allah alone |
-| Regular claim | The saint doesn't claim karâmah |
-| Istidrâj | May be a lure from Allah |
-| Verification | Contrary to foundations of belief |
+| Knowledge of the future | ﴿ عَالِمُ الْغَيْبِ فَلَا يُظْهِرُ عَلَىٰ غَيْبِهِ أَحَدًا ۝ إِلَّا مَنِ ارْتَضَىٰ مِن رَّسُولٍ ﴾ (Al-Jinn: 26-27) |
+| Soothsayers | They mix a hundred lies with a stolen word (Al-Bukhari 5762) |
 
-> 💡 **Rule:** Claiming to know the future regularly is contrary to belief. The ghayb belongs to Allah alone.
+> 💡 **Rule:** The unseen belongs to Allah alone (An-Naml: 65).
 
 </details>
 
 ---
 
-### ✨ Case 2: Healing After Visiting a Saint's Tomb
+### ✨ Case 2: Healing after visiting a saint's shrine
 
-> **Situation:** A sick person visits a "saint's" tomb and claims to have been healed after invoking there.
+> **Situation:** A sick person visits the grave of a "saint" and claims to have been healed after invoking there.
 
-**❓ Does this healing prove the deceased's sainthood?**
+**❓ Does this healing prove the sainthood of the deceased?**
 
 <details>
-<summary>📜 View the answer</summary>
+<summary>📜 See the answer</summary>
 
 **📖 Analysis:**
 
 | Criterion | Application |
 |-----------|-------------|
-| Source of healing | Allah alone heals |
-| Coincidence | Healing may be natural |
-| Act committed | Invoking at tombs is forbidden |
-| Istidrâj | May be a test |
+| Source of healing | ﴿ وَإِذَا مَرِضْتُ فَهُوَ يَشْفِينِ ﴾ (Ash-Shu'ara': 80) |
+| Invoking the dead | ﴿ إِن تَدْعُوهُمْ لَا يَسْمَعُوا دُعَاءَكُمْ ﴾ (Fatir: 14) |
 
-> 💡 **Rule:** Healing doesn't prove sainthood. The act of invoking at tombs remains forbidden regardless of the result.
+> 💡 **Rule:** It is Allah who heals; a result does not make invoking other than Allah lawful.
 
 </details>
 
 ---
 
-### 📹 Case 3: Viral Videos of Islamic "Miracles"
+### 📹 Case 3: Viral videos of Islamic "miracles"
 
-> **Situation:** Videos circulate showing "miracles" like trees forming Allah's name or honey flowing from a Quran.
+> **Situation:** Videos circulate showing "miracles" such as trees forming the name of Allah or honey flowing from a Qur'an.
 
-**❓ How should we judge these viral "miracles"?**
+**❓ How should these viral "miracles" be judged?**
 
 <details>
-<summary>📜 View the answer</summary>
+<summary>📜 See the answer</summary>
 
-**📖 Analysis:**
-
-| Criterion | Application |
-|-----------|-------------|
-| Verification | Often edits or coincidences |
-| Need for proof | Islam doesn't need these "miracles" |
-| Correct belief | Don't base faith on these phenomena |
-| Caution | Avoid sharing without verification |
-
-> 💡 **Rule:** Faith is based on Quran and Sunnah, not on doubtful videos. Caution is advised.
+> 💡 **Rule:** ﴿ إِن جَاءَكُمْ فَاسِقٌ بِنَبَإٍ فَتَبَيَّنُوا ﴾ (Al-Hujurat: 6): verify before believing and sharing.
 
 </details>
 
 ---
 
-### 🕌 Case 4: Imam Who Refuses Medicine, Preferring "Karama"
+### 🕌 Case 4: An imam who refuses medicine, preferring a "karama"
 
-> **Situation:** A sick imam refuses treatment, claiming Allah will grant him a karâmah of healing if he's truly pious.
+> **Situation:** A sick imam refuses treatment, claiming Allah will grant him a karama of healing if he is truly pious.
 
-**❓ Is this attitude in accordance with the Sunnah?**
+**❓ What does the Sunna say?**
 
 <details>
-<summary>📜 View the answer</summary>
+<summary>📜 See the answer</summary>
 
 **📖 Analysis:**
 
 | Criterion | Application |
 |-----------|-------------|
-| Prophetic order | "Seek treatment, for Allah has created the remedy" |
-| Tawakkul | Take the means then rely on Allah |
-| Karâmah | Not to be requested, it's granted |
-| Claim | Expecting a karâmah is incorrect |
+| Prophetic command | "Seek treatment: Allah has not created a disease without creating a remedy for it" (Abu Dawud 3855, At-Tirmidhi 2038) |
+| The remedy | "When the remedy reaches the disease, it is cured by Allah's permission" (Muslim 2204) |
 
-> 💡 **Rule:** Seeking treatment is from the Sunnah. Refusing medicine while expecting a karâmah is contrary to correct tawakkul.
+> 💡 **Rule:** The Prophet ﷺ commanded seeking treatment (Abu Dawud 3855).
 
 </details>
 
 ---
 
-### 💫 Case 5: Dream of a Saint Giving Instructions
+### 💫 Case 5: A dream of a saint giving instructions
 
-> **Situation:** Someone dreams of a deceased saint who gives them specific religious instructions.
+> **Situation:** Someone dreams of a deceased saint giving him specific religious instructions.
 
-**❓ Should one follow instructions received in a dream?**
+**❓ Must instructions received in a dream be followed?**
 
 <details>
-<summary>📜 View the answer</summary>
+<summary>📜 See the answer</summary>
 
-**📖 Analysis:**
-
-| Criterion | Application |
-|-----------|-------------|
-| Source of legislation | Quran and Sunnah only |
-| Dreams | Are not a source of legislation |
-| Verification | Compare to Quran and Sunnah |
-| Decision | If compliant, permissible; otherwise, rejected |
-
-> 💡 **Rule:** Dreams don't legislate. We only follow what conforms to the Quran and Sunnah.
+> 💡 **Rule:** ﴿ الْيَوْمَ أَكْمَلْتُ لَكُمْ دِينَكُمْ ﴾ (Al-Ma'ida: 3): the religion is complete; only what conforms to the Qur'an and the Sunnah is followed.
 
 </details>
 
@@ -232,35 +175,35 @@ const content = `
 
 ## 💭 Reflection
 
-> *"The true saint is one who follows the Prophet ﷺ, not one who claims wonders."*
-
-— Teaching of the scholars
+> **﴿ أَلَا إِنَّ أَوْلِيَاءَ اللَّهِ لَا خَوْفٌ عَلَيْهِمْ وَلَا هُمْ يَحْزَنُونَ ۝ الَّذِينَ آمَنُوا وَكَانُوا يَتَّقُونَ ﴾**
+> *"Unquestionably, [for] the allies of Allah there will be no fear concerning them, nor will they grieve - those who believed and were fearing Allah." (Yunus: 62-63)*
 
 ---
 
 ## ❓ Frequently Asked Questions
 
-### Q1: Is everyone who claims Karâmah a saint?
+### Q1: Is everyone who claims a Karama a saint?
 
-**Answer**: No, the saint doesn't claim Karâmah. One who claims it may be lying or in Istidrâj.
+**Answer**: No: ﴿ فَلَا تُزَكُّوا أَنفُسَكُمْ ۖ هُوَ أَعْلَمُ بِمَنِ اتَّقَىٰ ﴾ (An-Najm: 32).
 
-### Q2: Is Karâmah proof of correct belief?
+### Q2: Is a wonder proof of correct belief?
 
-**Answer**: Not necessarily, it could be Istidrâj. The measure is conformity to Quran and Sunnah.
+**Answer**: Not necessarily: Allah may lead on those who deny (Al-A'raf: 182). The measure is conformity with the Qur'an and the Sunnah.
 
-### Q3: Can one ask for Karâmah?
+### Q3: What should be sought?
 
-**Answer**: One doesn't ask for it, as it's Allah's favor He gives to whom He wills. Better to ask for steadfastness.
+**Answer**: Uprightness: "Say: I believe in Allah, then be upright" (Muslim 38).
 
 ---
 
 ## 📚 Sources
 
-| Book | Author |
+| Work | Author |
 |------|--------|
-| Al-Furqân bayna Awliyâ' ar-Rahmân wa Awliyâ' ash-Shaytân | Ibn Taymiyyah |
-| Sharh al-'Aqîdah at-Tahâwiyyah | Ibn Abî al-'Izz |
-| Awliyâ' Allâh bayna al-Mafhûm as-Sûfî wal-Manhaj as-Sunnî | Abd ar-Rahmân Dimashqiyyah |
+| The Qur'an | — |
+| Sahih al-Bukhari, Sahih Muslim | — |
+| Sunan Abi Dawud, Jami' at-Tirmidhi | — |
+| Al-'Aqida al-Wasitiyya | Ibn Taymiyya |
 
 ---
 

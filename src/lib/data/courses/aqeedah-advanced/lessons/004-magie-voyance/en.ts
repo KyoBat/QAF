@@ -1,14 +1,15 @@
 /**
  * Lesson 004: Magic and Fortune-Telling — Ruling and Dangers
  * السحر والكهانة — حكمهما وخطرهما
+ * English content - aligned on the verified French version
  */
 
 const content = `
 # 🔮 Magic and Fortune-Telling — Ruling and Dangers
 
 > **﴿ وَاتَّبَعُوا مَا تَتْلُو الشَّيَاطِينُ عَلَىٰ مُلْكِ سُلَيْمَانَ ﴾**
-> *"And they followed what the devils recited over Solomon's kingdom."*
-> — [Al-Baqarah: 102]
+> *"And they followed [instead] what the devils had recited during the reign of Solomon."*
+> — [Al-Baqara: 102]
 
 ---
 
@@ -17,82 +18,43 @@ const content = `
 ### Linguistic meaning
 **As-Sihr (السحر)**: that whose cause is hidden and subtle.
 
-### Technical meaning
-| Type | Definition |
-|------|------------|
-| **Real magic** | Incantations, formulas, and knots affecting hearts and bodies by Allah's permission |
-| **Illusory magic** | Making the viewer believe what is not real |
+### The reality of magic
+| Aspect | Evidence |
+|--------|----------|
+| **A real effect, by Allah's permission** | ﴿ وَمَا هُم بِضَارِّينَ بِهِ مِنْ أَحَدٍ إِلَّا بِإِذْنِ اللَّهِ ﴾ (Al-Baqara: 102); the Prophet ﷺ was bewitched by Labid ibn al-A'sam, to the point that he imagined he had done something he had not done (Al-Bukhari 5763) |
+| **A part of illusion** | The ropes of Pharaoh's magicians: ﴿ يُخَيَّلُ إِلَيْهِ مِن سِحْرِهِمْ أَنَّهَا تَسْعَىٰ ﴾ (Ta-Ha: 66) |
 
 ---
 
-## 📋 Types of Magic
+## 📋 Effect of Magic
 
-### 1. Separation magic
-
-| Description | Proof |
-|-------------|-------|
-| **Separation between spouses** | ﴿ فَيَتَعَلَّمُونَ مِنْهُمَا مَا يُفَرِّقُونَ بِهِ بَيْنَ الْمَرْءِ وَزَوْجِهِ ﴾ |
-| **Separation between relatives** | Destroying relationships |
-
-### 2. Love magic (At-Tiwalah)
-
-| Description | Danger |
-|-------------|--------|
-| **Forcing a person to love another** | Association with Allah |
-| **At-Tiwalah and At-Tawalah** | Part of Shirk |
-
-### 3. Blocking magic
-
-| Type | Example |
-|------|---------|
-| **Blocking a man from his wife** | Preventing intimacy |
-| **Blocking a woman** | Preventing her enjoyment |
-
-### 4. Madness and illness magic
-
-| Type | Effect |
-|------|--------|
-| **Epilepsy** | Jinn possession |
-| **Illnesses** | Causing physical pain |
+| Description | Evidence |
+|-------------|----------|
+| **Separating spouses** | ﴿ فَيَتَعَلَّمُونَ مِنْهُمَا مَا يُفَرِّقُونَ بِهِ بَيْنَ الْمَرْءِ وَزَوْجِهِ ﴾ (Al-Baqara: 102) |
 
 ---
 
 ## ⚖️ Ruling on Magic
 
-### Ruling on learning and teaching it
-
-| Ruling | Proof |
-|--------|-------|
-| **Disbelief** | ﴿ وَمَا يُعَلِّمَانِ مِنْ أَحَدٍ حَتَّىٰ يَقُولَا إِنَّمَا نَحْنُ فِتْنَةٌ فَلَا تَكْفُرْ ﴾ |
-| **Major sin** | "Avoid the seven destructive sins... and magic" |
-
-### Ruling on the magician
-
-| School | Ruling |
-|--------|--------|
-| **The majority** | The magician is executed |
-| **Difference** | Is he asked to repent or not? |
+| Ruling | Evidence |
+|--------|----------|
+| **Disbelief** | ﴿ وَمَا يُعَلِّمَانِ مِنْ أَحَدٍ حَتَّىٰ يَقُولَا إِنَّمَا نَحْنُ فِتْنَةٌ فَلَا تَكْفُرْ ﴾ (Al-Baqara: 102) |
+| **One of the seven destructive sins** | "Avoid the seven destructive sins": among them, association and magic (Al-Bukhari 2766, Muslim 89) |
 
 ---
 
-## 🔮 Fortune-Telling and Divination
+## 🔮 Soothsaying and Divination
 
-### Their definitions
+### Where the soothsayer gets his news
 
-| Term | Definition |
-|------|------------|
-| **The soothsayer (Kâhin)** | One who informs about the unseen through what Satan whispers |
-| **The fortune-teller ('Arrâf)** | One who claims to know lost items and thefts |
+> Asked about soothsayers, the Prophet ﷺ said: **"That word of truth, the jinni snatches it and drops it into the ear of his ally, and they mix a hundred lies with it."** (Al-Bukhari 5762)
 
 ### Ruling on consulting soothsayers
 
-| Ruling | Proof |
-|--------|-------|
-| **Simply asking** | Prayer not accepted for 40 days |
-| **Believing them** | Disbelief in what was revealed to Muhammad ﷺ |
-
-> **"Whoever goes to a fortune-teller or soothsayer and believes what he says has disbelieved in what was revealed to Muhammad."**
-> — Ahmad, authenticated by Al-Albani
+| Point | Evidence |
+|-------|----------|
+| **The unseen belongs to Allah** | ﴿ قُل لَّا يَعْلَمُ مَن فِي السَّمَاوَاتِ وَالْأَرْضِ الْغَيْبَ إِلَّا اللَّهُ ﴾ (An-Naml: 65) |
+| **Merely asking** | "Whoever goes to a fortune-teller and asks him about something, his prayer is not accepted for forty nights" (Muslim 2230) |
 
 ---
 
@@ -100,20 +62,19 @@ const content = `
 
 ### Prevention against magic
 
-| Method | Detail |
-|--------|--------|
-| **Maintaining invocations** | Morning and evening Adhkâr |
-| **Reading protective Surahs** | Al-Falaq, An-Nâs, and Ayat al-Kursi |
-| **Relying on Allah** | ﴿ وَمَن يَتَوَكَّلْ عَلَى اللَّهِ فَهُوَ حَسْبُهُ ﴾ |
-| **Avoiding sins** | They weaken protection |
+| Method | Evidence |
+|--------|----------|
+| **Al-Ikhlas, Al-Falaq and An-Nas** | Three times in the evening and morning: "they will suffice you against everything" (Abu Dawud 5082, At-Tirmidhi 3575) |
+| **Ayat al-Kursi at bedtime** | A guardian from Allah stays with him until morning (Al-Bukhari 2311) |
+| **"A'udhu bi-kalimati Llahi t-tammati min sharri ma khalaq"** | Nothing will harm him as long as he is at that halt (Muslim 2708) |
+| **Relying on Allah** | ﴿ وَمَن يَتَوَكَّلْ عَلَى اللَّهِ فَهُوَ حَسْبُهُ ﴾ (At-Talaq: 3) |
 
 ### Treatment of magic
 
-| Method | Ruling |
-|--------|--------|
-| **Legitimate Ruqyah** | Recommended |
-| **Extracting and nullifying magic** | Permitted |
-| **An-Nushrah (nullifying magic with magic)** | Prohibited |
+| Method | Evidence |
+|--------|----------|
+| **Lawful Ruqya** | "There is no harm in ruqyas as long as they contain no shirk" (Muslim 2200) |
+| **An-Nushra** | Asked about nushra, the Prophet ﷺ said: "It is the work of Satan" (Abu Dawud 3868) |
 
 ---
 
@@ -123,112 +84,63 @@ const content = `
 
 > **Situation:** Maryam downloaded a tarot app "just for fun" and checks its daily predictions.
 
-**❓ Is using these apps permissible?**
+**❓ Is using these apps permitted?**
 
 <details>
-<summary>📜 View the answer</summary>
+<summary>📜 See the answer</summary>
 
 **📖 Analysis:**
 
 | Criterion | Application |
 |-----------|-------------|
-| Nature | Fortune-telling in digital form |
-| Even if it's "for fun" | Prohibited, opens the door to shirk |
-| Consequence | Prayer not accepted for 40 days (if consulting) |
+| Asking a fortune-teller | Prayer not accepted for forty nights (Muslim 2230) |
+| Astrology | "Whoever acquires a knowledge of the stars acquires a branch of magic" (Abu Dawud 3905) |
 
-> 💡 **Rule:** The medium changes (paper → app) but the ruling remains the same. Fortune-telling is prohibited in all its forms.
+> 💡 **Rule:** The hadith concerns whoever asks, even without believing (Muslim 2230); the medium changes nothing.
 
 </details>
 
 ---
 
-### 💍 Case 2: Consulting a râqi who uses jinn
+### 💍 Case 2: Consulting a raqi who uses jinn
 
-> **Situation:** Yusuf's family consults a "râqi" who claims to use Muslim jinn to heal people.
+> **Situation:** Yusuf's family consults a "raqi" who claims to use Muslim jinn to heal people.
 
-**❓ Is this type of ruqyah permissible?**
+**❓ Is this kind of ruqya permitted?**
 
 <details>
-<summary>📜 View the answer</summary>
+<summary>📜 See the answer</summary>
 
 **📖 Analysis:**
 
 | Criterion | Application |
 |-----------|-------------|
-| Using jinn | Form of magic and sorcery |
-| Claims of "Muslim" jinn | Trick of charlatans |
-| True ruqyah | Quran + prophetic supplications only |
+| Seeking refuge with the jinn | ﴿ وَأَنَّهُ كَانَ رِجَالٌ مِّنَ الْإِنسِ يَعُوذُونَ بِرِجَالٍ مِّنَ الْجِنِّ فَزَادُوهُمْ رَهَقًا ﴾ (Al-Jinn: 6) |
+| Permitted ruqya | That in which there is no shirk (Muslim 2200) |
 
-> 💡 **Rule:** Whoever claims to use jinn for healing is either a liar or a sorcerer. Legitimate ruqyah uses only Quran and Sunnah.
+> 💡 **Rule:** One seeks refuge with Allah, not with the jinn (Al-Jinn: 6).
 
 </details>
 
 ---
 
-### 🔑 Case 3: Paying for "curse removal"
+### 🔑 Case 3: Paying to "lift a spell"
 
-> **Situation:** After repeated problems, Khaled's family pays €500 to someone to "lift the curse" from their house.
+> **Situation:** After repeated problems, Khaled's family pays someone to "lift the curse" from their house.
 
-**❓ Is paying for curse removal permissible?**
+**❓ Is paying to lift a spell permitted?**
 
 <details>
-<summary>📜 View the answer</summary>
+<summary>📜 See the answer</summary>
 
 **📖 Analysis:**
 
 | Criterion | Application |
 |-----------|-------------|
-| If it's a sorcerer | Absolutely prohibited |
-| If it's a legitimate râqi | Permissible to compensate the work |
-| Signs of a charlatan | Asks for personal items, writes talismans, isolates with women |
+| If he is a soothsayer or magician | Forbidden to go to him (Muslim 2230); nushra is the work of Satan (Abu Dawud 3868) |
+| If it is a ruqya with the Qur'an | "What most deserves that you take a wage for it is the Book of Allah" (Al-Bukhari 5737) |
 
-> 💡 **Rule:** Distinguish the legitimate râqi (Quran, clear supplications) from the charlatan (obscure rituals, bizarre requests). Going to a sorcerer is prohibited even to undo magic.
-
-</details>
-
----
-
-### 📖 Case 4: Listening to ruqyah on YouTube
-
-> **Situation:** Asmaa listens to ruqyah videos on YouTube to treat an ailment she feels.
-
-**❓ Is ruqyah via YouTube effective and permissible?**
-
-<details>
-<summary>📜 View the answer</summary>
-
-**📖 Analysis:**
-
-| Criterion | Application |
-|-----------|-------------|
-| Legality | Permissible, Quran benefits its listener |
-| Effectiveness | Less effective than direct ruqyah |
-| Best practice | Read ruqyah on yourself or have a râqi present |
-
-> 💡 **Rule:** Listening to Quran is always beneficial. But ideal ruqyah is read directly with intention and breath.
-
-</details>
-
----
-
-### 🌿 Case 5: "Spiritual" medicines with pagan invocations
-
-> **Situation:** An herbalist sells products "energized" with mantras and invocations of "universal energy."
-
-**❓ Is using these products permissible?**
-
-<details>
-<summary>📜 View the answer</summary>
-
-**📖 Analysis:**
-
-| Criterion | Application |
-|-----------|-------------|
-| Mantras and "energy" | Pagan concepts (Hinduism, Buddhism) |
-| Even if the product is natural | The pagan invocation taints it |
-| Alternative | Natural products + ruqyah with Quran |
-
-> 💡 **Rule:** Treat with permissible means and legitimate ruqyah. Avoid anything "blessed" by non-Islamic rituals.
+> 💡 **Rule:** Payment for a ruqya with the Qur'an is permitted (Al-Bukhari 5737); going to the magician is not.
 
 </details>
 
@@ -236,9 +148,8 @@ const content = `
 
 ## 💭 Reflection
 
-> *"Magic and fortune-telling are doors to shirk and perdition. The believer puts trust in Allah and heals with Quran and permissible means."*
-
-— Teaching of the scholars
+> **﴿ وَمَا هُم بِضَارِّينَ بِهِ مِنْ أَحَدٍ إِلَّا بِإِذْنِ اللَّهِ ﴾**
+> *"But they do not harm anyone through it except by permission of Allah." (Al-Baqara: 102)*
 
 ---
 
@@ -246,25 +157,25 @@ const content = `
 
 ### Q1: Is magic reality or illusion?
 
-**Answer**: Magic includes what is real and affects bodies, and what is illusory like the magic of Pharaoh's magicians.
+**Answer**: Both exist: the Prophet ﷺ was affected by magic (Al-Bukhari 5763), and the magic of Pharaoh's magicians was an illusion (Ta-Ha: 66).
 
 ### Q2: What is the ruling on reading horoscopes?
 
-**Answer**: Prohibited, as it claims knowledge of the unseen, which is fortune-telling.
+**Answer**: "Whoever acquires a knowledge of the stars acquires a branch of magic" (Abu Dawud 3905).
 
-### Q3: Can one go to a magician to undo magic?
+### Q3: May one go to a magician to undo magic?
 
-**Answer**: **No**, treatment is through legitimate Ruqyah and extracting the magic.
+**Answer**: **No**: nushra is the work of Satan (Abu Dawud 3868); one treats with ruqya free of shirk (Muslim 2200).
 
 ---
 
 ## 📚 Sources
 
-| Book | Author |
+| Work | Author |
 |------|--------|
-| Kitâb at-Tawhîd | Muhammad ibn Abd al-Wahhab |
-| Ighâthat al-Lahfân | Ibn al-Qayyim |
-| As-Sârim al-Battâr | Wahîd Abd as-Salâm |
+| The Qur'an | — |
+| Sahih al-Bukhari, Sahih Muslim | — |
+| Sunan Abi Dawud, Jami' at-Tirmidhi | — |
 
 ---
 

@@ -1,337 +1,201 @@
 /**
  * Lesson 009: Tawassul — Permissible and Prohibited
- * التوسل المشروع والممنوع
+ * التوسل — المشروع والممنوع
+ * English content - aligned on the verified French version
  */
 
 const content = `
 # 🤲 Tawassul — Permissible and Prohibited
 
 > **﴿ يَا أَيُّهَا الَّذِينَ آمَنُوا اتَّقُوا اللَّهَ وَابْتَغُوا إِلَيْهِ الْوَسِيلَةَ ﴾**
-> *"O you who have believed, fear Allah and seek the means of nearness to Him."*
-> — [Al-Mâ'idah: 35]
+> *"O you who have believed, fear Allah and seek the means [of nearness] to Him."*
+> — [Al-Ma'ida: 35]
 
 ---
 
 ## 📚 Definition of Tawassul
 
 ### Linguistic meaning
-**At-Tawassul**: drawing near, from "wasîlah" which is that by which one draws near.
-
-### Technical meaning
-| Type | Definition |
-|------|------------|
-| **Legitimate** | Drawing near to Allah by what He legislated |
-| **Innovative** | Drawing near by what Allah didn't legislate |
-| **Polytheistic** | Invoking other than Allah and seeking His help |
+**At-Tawassul**: drawing near, from "wasila", which is that by which one draws near.
 
 ---
 
-## ✅ Types of Legitimate Tawassul
+## ✅ Types of Lawful Tawassul
 
-### 1. Tawassul through Allah's Names and Attributes
+### 1. Tawassul through the Names and Attributes of Allah
 
-| Proof | Example |
-|-------|---------|
-| ﴿ وَلِلَّهِ الْأَسْمَاءُ الْحُسْنَىٰ فَادْعُوهُ بِهَا ﴾ | O Most Merciful, have mercy on me |
-| "O Allah, I ask You for You are Allah, none has the right to be worshipped but You" | Tawassul through Oneness |
+| Evidence | Example |
+|----------|---------|
+| ﴿ وَلِلَّهِ الْأَسْمَاءُ الْحُسْنَىٰ فَادْعُوهُ بِهَا ﴾ (Al-A'raf: 180) | O Most Merciful, have mercy on me |
 
 ### 2. Tawassul through good deeds
 
-| Proof | Example |
-|-------|---------|
-| Hadith of the cave companions | They made Tawassul through filial piety, chastity, and honesty |
-| ﴿ رَبَّنَا إِنَّنَا آمَنَّا فَاغْفِرْ لَنَا ﴾ | Tawassul through faith |
+| Evidence | Example |
+|----------|---------|
+| The three men of the cave (Al-Bukhari 2272) | They invoked by their kindness to their parents, their chastity and their honesty |
+| ﴿ رَبَّنَا إِنَّنَا آمَنَّا فَاغْفِرْ لَنَا ذُنُوبَنَا ﴾ (Al 'Imran: 16) | Tawassul through faith |
 
 ### 3. Tawassul through faith and Tawhid
 
-| Proof | Meaning |
-|-------|---------|
-| "O Allah, I ask You for I testify that You are Allah" | Tawassul through testimony |
-| ﴿ رَبَّنَا آمَنَّا بِمَا أَنزَلْتَ ﴾ | Tawassul through faith in Messengers |
+| Evidence | Meaning |
+|----------|---------|
+| The Prophet ﷺ heard a man say: "O Allah, I ask You by the fact that I bear witness that You are Allah, there is no god but You…" and said he had invoked Allah by His greatest Name (At-Tirmidhi 3475) | Tawassul through the testimony |
+| ﴿ رَبَّنَا آمَنَّا بِمَا أَنزَلْتَ وَاتَّبَعْنَا الرَّسُولَ ﴾ (Al 'Imran: 53) | Tawassul through faith in the Messenger |
 
-### 4. Tawassul through the supplication of living righteous people
+### 4. Tawassul through the supplication of the living righteous
 
-| Proof | Example |
-|-------|---------|
-| Companions asking the Prophet ﷺ to supplicate | O Messenger of Allah, supplicate to Allah for us |
-| 'Umar asking Al-'Abbâs | Seeking rain through his supplication |
+| Evidence | Example |
+|----------|---------|
+| A man said to the Prophet ﷺ during the Friday sermon: "The livestock are dying and the roads are cut off: invoke Allah" (Al-Bukhari 1013) | O Messenger of Allah, invoke Allah for us |
+| 'Umar sought rain through al-'Abbas (Al-Bukhari 1010) | Seeking rain through his supplication |
+| The Prophet ﷺ told 'Umar that, if he met Uways, he should ask him to pray for his forgiveness (Muslim 2542) | Asking a living righteous person to supplicate |
 
 ---
 
 ## 🚫 Types of Prohibited Tawassul
 
-### 1. Tawassul through the status of the creature
+### 1. Tawassul through the status of a creature
 
 | Form | Ruling |
 |------|--------|
-| "O Allah, I ask You by the status of Your Prophet" | Unreported innovation |
-| "By the honor of the saints" | No basis in the Law |
+| "O Allah, I ask You by the status of Your Prophet" | Ibn Taymiyya: not reported from the Companions (Qa'ida Jalila fi at-Tawassul wal-Wasila) |
 
-### 2. Tawassul through the dead
+### 2. Invoking the dead
 
-| Form | Ruling |
-|------|--------|
-| Asking the dead to supplicate | Prohibited, they don't hear |
-| Visiting graves for Tawassul | Blameworthy innovation |
-
-### 3. Istighâthah (seeking help) from other than Allah (Major Shirk)
-
-| Form | Ruling |
-|------|--------|
-| "O Messenger of Allah, help me" | Shirk in Lordship |
-| "O Sidi al-Badawi" | Worship of other than Allah |
-| Invoking the dead | Major Shirk |
+| Form | Evidence |
+|------|----------|
+| Asking the dead for something | ﴿ إِن تَدْعُوهُمْ لَا يَسْمَعُوا دُعَاءَكُمْ ﴾ (Fatir: 14) |
+| Invoking other than Allah | ﴿ وَلَا تَدْعُ مِن دُونِ اللَّهِ مَا لَا يَنفَعُكَ وَلَا يَضُرُّكَ ﴾ (Yunus: 106) |
 
 ---
 
-## ⚖️ Difference between Tawassul and Istighâthah
+## ⚖️ The Difference Between Tawassul and Istighatha
 
-| Tawassul | Istighâthah |
-|----------|-------------|
-| Asking Allah through an intermediary | Seeking help and rescue |
-| Can be legitimate or prohibited | Through other than Allah is Shirk |
-| Invocation is to Allah | Invocation to other than Allah |
-
----
-
-## 🔍 Misconceptions and Responses
-
-### Misconception: The blind man's hadith
-
-| Misconception | Response |
-|---------------|----------|
-| "O Allah, I ask You and turn to You by Your Prophet" | This is Tawassul through the Prophet's ﷺ supplication while alive |
-| Used for Tawassul through status | The hadith indicates Tawassul through supplication, not the person |
-
-### Misconception: 'Umar's Tawassul through Al-'Abbâs
-
-| Misconception | Response |
-|---------------|----------|
-| Tawassul through Al-'Abbâs, not his supplication | Rather through his supplication: "We used to make Tawassul through Your Prophet and You gave us rain" i.e. through his supplication |
-| If it were through the person, they would have made Tawassul through the Prophet ﷺ | They turned to Al-'Abbâs because he's alive and can supplicate |
+| Lawful Tawassul | Istighatha through other than Allah |
+|-----------------|-------------------------------------|
+| The supplication is addressed to Allah | The supplication is addressed to other than Allah |
+| "Supplication is worship" (Abu Dawud 1479, At-Tirmidhi 2969) | ﴿ فَلَا تَدْعُوا مَعَ اللَّهِ أَحَدًا ﴾ (Al-Jinn: 18) |
 
 ---
 
-## 📖 Stories from the Salaf: 'Umar's Tawassul Through Al-'Abbâs
+## 🔍 Doubts and Answers
 
-When drought struck the people during 'Umar ibn al-Khattâb's رضي الله عنه caliphate, he went out with the people to pray for rain.
+### Doubt: The hadith of the blind man
 
-'Umar said: **"O Allah, we used to make Tawassul to You through our Prophet and You would give us rain, and now we make Tawassul to You through our Prophet's uncle, so give us rain."**
+| Doubt | Answer |
+|-------|--------|
+| "O Allah, I ask You and turn to You through Your Prophet… O Allah, accept his intercession for me" (At-Tirmidhi 3578) | The blind man had come to say: "Invoke Allah to heal me", and the Prophet ﷺ answered: "If you wish, I will invoke" (At-Tirmidhi 3578) |
+| It is used for Tawassul by status | Ibn Taymiyya: it is a tawassul through the supplication and intercession of the Prophet ﷺ during his life (Qa'ida Jalila) |
 
-Then he said to Al-'Abbâs: **"Stand and supplicate to Allah."**
+### Doubt: 'Umar's Tawassul through Al-'Abbas
 
-So Al-'Abbâs stood and supplicated, and they were given rain.
-
-**The great lesson**:
-- If Tawassul through the Prophet's ﷺ person or status were permissible, they wouldn't have turned away from him to Al-'Abbâs!
-- Rather, they made Tawassul **through Al-'Abbâs's supplication** because he was alive and could supplicate.
-
----
-
-## 📖 Stories from the Salaf: The Companions of the Cave
-
-Three men took shelter in a cave for the night when a boulder rolled down and blocked the entrance.
-
-One of them said: **"Nothing will save you except that you supplicate to Allah through your righteous deeds."**
-
-- The first made Tawassul through his dutifulness to his parents
-- The second made Tawassul through his chastity from fornication
-- The third made Tawassul through his honesty in returning wages
-
-With each supplication, the boulder moved a third until they came out.
-
-**The lesson**: This is legitimate Tawassul — through righteous deeds, not through the persons of created beings.
-
----
-
-## 🎯 Contemporary Cases
-
-### Case 1: "O Allah, I Ask You by the Prophet's Status"
-
-**Someone** supplicates saying: "O Allah, I ask You by the status of Your Prophet Muhammad ﷺ to heal my sick one."
-
-**Question**: What's the ruling?
-
-**Answer**:
-- ⚠️ **Innovation** not reported from the Companions
-- ✅ Not shirk because he's calling upon Allah
-- ✅ **Better**: "O Allah, I ask You by Your Beautiful Names..." or "by my faith in You..."
-
----
-
-### Case 2: Visiting a Saint's Grave to Supplicate There
-
-**A woman** goes to a righteous saint's grave and says: "O my master, intercede for me with Allah!"
-
-**Question**: What's the ruling?
-
-**Answer**:
-- 🔴 **Asking the dead for intercession = Shirk**
-- The dead cannot hear or respond
-- ✅ Call upon Allah directly: ﴿ادْعُونِي أَسْتَجِبْ لَكُمْ﴾
-
----
-
-### Case 3: "By the Right of the Righteous Saints"
-
-**Someone** says: "O Allah, by the right of Your righteous saints, provide for me."
-
-**Question**: What's the ruling?
-
-**Answer**:
-- ⚠️ **Innovation** — the Companions didn't do this
-- ✅ Saints have no "right" upon Allah that obligates Him
-- ✅ **The correct way**: "O Allah, by Your Names and Attributes..." or "by my love for the righteous..."
-
----
-
-### Case 4: "O Messenger of Allah, Help Me!"
-
-**Someone** in distress says: "O Messenger of Allah, help me! O Husayn, save me!"
-
-**Question**: What's the ruling?
-
-**Answer**:
-- 🔴 **Major Shirk** — seeking rescue from other than Allah
-- The Prophet ﷺ and the righteous after death cannot help
-- ✅ **The correct way**: "O Allah, help me! O Allah, save me!"
-
----
-
-## 💡 Pause and Reflect
-
-**Personal question**: 
-
-Why do some people turn to the dead and saints instead of calling upon Allah directly?
-
-**Reflect on the reasons**:
-1. Ignorance of the correct understanding of Tawhîd
-2. Feeling far from Allah and needing an intermediary
-3. Following parents and society without thought
-4. Exaggeration in loving the righteous
-
-**The solution**: Know that Allah is close, hears supplication, and doesn't need intermediaries!
-
-﴿ وَإِذَا سَأَلَكَ عِبَادِي عَنِّي فَإِنِّي قَرِيبٌ أُجِيبُ دَعْوَةَ الدَّاعِ إِذَا دَعَانِ ﴾
+| Doubt | Answer |
+|-------|--------|
+| The text | "O Allah, we used to seek means to You through our Prophet and You gave us rain; we now seek means to You through the uncle of our Prophet: give us rain" (Al-Bukhari 1010) |
+| Why al-'Abbas? | Ibn Taymiyya: they turned to the supplication of the living al-'Abbas; had tawassul through the person of the Prophet ﷺ after his death been their practice, they would not have abandoned it (Qa'ida Jalila) |
 
 ---
 ## 🎯 Contemporary Cases
 
-### 🤲 Case 1: Asking the Prophet ﷺ Directly at His Grave
+### 🤲 Case 1: Asking the Prophet ﷺ directly at his grave
 
-> **Situation:** A pilgrim in Medina stands before the Prophet's ﷺ grave and directly asks him to solve his problems.
+> **Situation:** A pilgrim in Medina stands before the grave of the Prophet ﷺ and asks him directly to solve his problems.
 
-**❓ Is this direct request permissible?**
+**❓ Is this direct request permitted?**
 
 <details>
-<summary>📜 View the answer</summary>
+<summary>📜 See the answer</summary>
 
 **📖 Analysis:**
 
 | Criterion | Application |
 |-----------|-------------|
-| Nature of request | Asking the Prophet ﷺ, not Allah |
-| Category | Du'a is worship |
-| Principle | Worship is only for Allah |
-| Danger | Associating other than Allah in supplication |
+| Nature of the request | A supplication addressed to other than Allah |
+| Supplication | "Supplication is worship" (Abu Dawud 1479) |
+| The Qur'an | ﴿ ادْعُونِي أَسْتَجِبْ لَكُمْ ﴾ (Ghafir: 60) |
 
-> 💡 **Rule:** Asking the Prophet ﷺ directly after his death is forbidden. Du'a is worship exclusive to Allah.
+> 💡 **Rule:** Supplication is worship (Abu Dawud 1479): it is directed to Allah alone (Al-Jinn: 18).
 
 </details>
 
 ---
 
-### 🕌 Case 2: Invoking "By the Rank of the Saint" Buried Near the Mosque
+### 🕌 Case 2: Invoking "by the status of the saint" buried near the mosque
 
-> **Situation:** A worshipper makes du'a saying: "O Allah, by the rank of saint so-and-so whose tomb is here, answer my request."
+> **Situation:** A worshipper makes du'a saying: "O Allah, by the status of the saint so-and-so whose grave is here, answer my request."
 
-**❓ Is this type of tawassul legitimate?**
+**❓ Is this type of tawassul lawful?**
 
 <details>
-<summary>📜 View the answer</summary>
+<summary>📜 See the answer</summary>
 
 **📖 Analysis:**
 
 | Criterion | Application |
 |-----------|-------------|
-| Foundation | Not reported from the Companions |
-| Nature | Tawassul through jâh (status) |
-| Scholars' view | Majority consider it an innovation |
-| Alternative | Tawassul through Allah's Names and good deeds |
+| Basis | Ibn Taymiyya: not reported from the Companions (Qa'ida Jalila) |
+| Alternative | Tawassul through the Names of Allah (Al-A'raf: 180) and good deeds (Al-Bukhari 2272) |
 
-> 💡 **Rule:** Tawassul through a person's status has no legitimate basis. We invoke Allah by His Names and Attributes.
+> 💡 **Rule:** Allah is invoked by His Names and Attributes (Al-A'raf: 180) and by one's good deeds (Al-Bukhari 2272).
 
 </details>
 
 ---
 
-### 📖 Case 3: Making Tawassul Through One's Own Good Deeds
+### 📖 Case 3: Tawassul through one's own good deeds
 
 > **Situation:** A Muslim makes du'a saying: "O Allah, by my fasting this month and my charity, answer my request."
 
-**❓ Is this tawassul through one's good deeds permissible?**
+**❓ Is tawassul through one's good deeds permitted?**
 
 <details>
-<summary>📜 View the answer</summary>
+<summary>📜 See the answer</summary>
 
-**📖 Analysis:**
-
-| Criterion | Application |
-|-----------|-------------|
-| Precedent | Hadith of the three men in the cave |
-| Category | Legitimate tawassul |
-| Principle | Drawing near to Allah through good actions |
-| Condition | Sincerity in the mentioned action |
-
-> 💡 **Rule:** Tawassul through one's own sincere good deeds is permissible and proven by the Sunnah.
+> 💡 **Rule:** Yes: the three men of the cave invoked Allah by their sincere good deeds, and the rock moved aside (Al-Bukhari 2272).
 
 </details>
 
 ---
 
-### 👤 Case 4: Asking an Imam to Make Du'a for Oneself
+### 👤 Case 4: Asking an imam to make du'a for oneself
 
-> **Situation:** A worshipper asks the mosque's imam to make du'a for him as he's going through a trial.
+> **Situation:** A worshipper asks the imam of the mosque to make du'a for him because he is going through a trial.
 
-**❓ Is it permissible to ask a living person to make du'a for us?**
+**❓ Is it permitted to ask a living person to make du'a for us?**
 
 <details>
-<summary>📜 View the answer</summary>
+<summary>📜 See the answer</summary>
 
 **📖 Analysis:**
 
 | Criterion | Application |
 |-----------|-------------|
-| Precedent | Companions asked the Prophet ﷺ |
-| After him | They asked Al-'Âbbâs |
-| Nature | Request for intercession by a living person |
-| Category | Legitimate tawassul |
+| Precedent | The Companions asked the Prophet ﷺ to supplicate (Al-Bukhari 1013) |
+| After him | 'Umar through the supplication of al-'Abbas (Al-Bukhari 1010); Uways (Muslim 2542) |
 
-> 💡 **Rule:** Asking a living person to make du'a for us is permissible, different from asking the dead.
+> 💡 **Rule:** Asking a living person to supplicate for us is permitted (Al-Bukhari 1013, Muslim 2542).
 
 </details>
 
 ---
 
-### 💔 Case 5: Invoking a Deceased Parent for Help
+### 💔 Case 5: Invoking a deceased parent for help
 
-> **Situation:** A person in difficulty says: "O my father, help me!" thinking of their deceased father.
+> **Situation:** A person in difficulty says: "O my father, help me!" thinking of his deceased father.
 
-**❓ Is this invocation permissible?**
+**❓ Is this invocation permitted?**
 
 <details>
-<summary>📜 View the answer</summary>
+<summary>📜 See the answer</summary>
 
 **📖 Analysis:**
 
 | Criterion | Application |
 |-----------|-------------|
-| Nature | Requesting help from the dead |
-| Dead's ability | The dead cannot do anything |
-| Category | Form of shirk in supplication |
-| Alternative | Invoke Allah and make du'a for the parent |
+| The dead | ﴿ إِن تَدْعُوهُمْ لَا يَسْمَعُوا دُعَاءَكُمْ ﴾ (Fatir: 14) |
+| What benefits the father | "… a righteous child who supplicates for him" (Muslim 1631) |
 
-> 💡 **Rule:** Asking the dead for help is forbidden. We invoke Allah alone and make du'a for the deceased, not to the deceased.
+> 💡 **Rule:** One invokes Allah alone and makes du'a for the deceased, not to the deceased (Muslim 1631).
 
 </details>
 
@@ -339,37 +203,94 @@ Why do some people turn to the dead and saints instead of calling upon Allah dir
 
 ## 💭 Reflection
 
-> *"And when My servants ask you about Me, I am near. I respond to the call of the caller when he calls upon Me."*
+> **﴿ وَإِذَا سَأَلَكَ عِبَادِي عَنِّي فَإِنِّي قَرِيبٌ ۖ أُجِيبُ دَعْوَةَ الدَّاعِ إِذَا دَعَانِ ﴾**
+> *"And when My servants ask you, [O Muhammad], concerning Me - indeed I am near. I respond to the invocation of the supplicant when he calls upon Me."*
 
-— Quran [2:186]
+— Qur'an [2:186]
 
 ---
 ## ❓ Frequently Asked Questions
 
-### Q1: What's the ruling on Tawassul through the Prophet's ﷺ status?
+### Q1: What is the ruling on Tawassul through the status of the Prophet ﷺ?
 
-**Answer**: Innovation not reported from the Companions. The legitimate is Tawassul through Allah's Names, Attributes, and good deeds.
+**Answer**: Ibn Taymiyya: it is not reported from the Companions (Qa'ida Jalila). Lawful tawassul is through the Names of Allah, faith and good deeds.
 
-### Q2: Can one ask the dead to supplicate?
+### Q2: May one ask the dead to supplicate?
 
-**Answer**: No, because the dead don't hear and don't respond. This is an innovation leading to Shirk.
+**Answer**: ﴿ إِن تَدْعُوهُمْ لَا يَسْمَعُوا دُعَاءَكُمْ وَلَوْ سَمِعُوا مَا اسْتَجَابُوا لَكُمْ ﴾ (Fatir: 14).
 
-### Q3: What's the difference between Tabarruk and Tawassul?
+### Q3: What is the difference between Tabarruk and Tawassul?
 
 | Tabarruk | Tawassul |
 |----------|----------|
-| Seeking blessing from something | Drawing near to Allah through something |
-| Through the Prophet's ﷺ person in his lifetime: permissible | Through deeds and Names: legitimate |
+| Seeking blessing: when the Prophet ﷺ performed ablution, the Companions almost fought over the water of his ablution (Al-Bukhari 189) | Drawing near to Allah through His Names (Al-A'raf: 180) and good deeds (Al-Bukhari 2272) |
+
+---
+
+## 📌 Story of the Companions: 'Umar's request for rain through al-'Abbas
+
+When people were struck by drought, 'Umar ibn al-Khattab رضي الله عنه would seek rain through al-'Abbas ibn 'Abd al-Muttalib.
+
+'Umar would say: **"O Allah! We used to seek means to You through our Prophet and You gave us rain. We now seek means to You through the uncle of our Prophet: give us rain."**
+
+And they were given rain. (Al-Bukhari 1010)
+
+**The lesson, according to Ibn Taymiyya (Qa'ida Jalila):**
+- They sought means **through the supplication of al-'Abbas**, who was alive, and not through the person of the Prophet ﷺ after his death.
+
+---
+
+## 📖 Story of the Salaf: The men of the cave
+
+Three men took shelter in a cave for the night, when a rock rolled down and blocked the entrance of the cave.
+
+They said to one another: **"Only invoking Allah by your good deeds can save you."**
+
+- The first sought means through his kindness to his parents
+- The second sought means through his chastity in the face of fornication
+- The third sought means through his honesty in returning a wage
+
+With each invocation, the rock moved aside a little, until they came out. (Al-Bukhari 2272)
+
+**The lesson**: This is lawful tawassul, through good deeds.
+
+---
+
+## 🎯 Contemporary Practical Cases: What Is the Ruling?
+
+### Case 1: "O Allah, I ask You by the status of the Prophet"
+
+**Someone** supplicates saying: "O Allah, I ask You by the status of Your Prophet Muhammad ﷺ to heal my sick one."
+
+**Question**: What is the ruling?
+
+**Answer**:
+- ⚠️ Ibn Taymiyya: not reported from the Companions (Qa'ida Jalila)
+- ✅ **Better**: "O Allah, I ask You by Your Beautiful Names…" (Al-A'raf: 180), or by the testimony of Your oneness (At-Tirmidhi 3475)
+
+---
+
+### Case 2: Visiting a saint's grave to supplicate near it
+
+**A woman** goes to the grave of a pious saint and says: "O my master, intercede for me with Allah!"
+
+**Question**: What is the ruling?
+
+**Answer**:
+- 🔴 **Placing intermediaries whom one invokes and asks for intercession**: second nullifier of the epistle Nawaqid al-Islam (lesson 1)
+- ✅ Invoke Allah directly: ﴿ ادْعُونِي أَسْتَجِبْ لَكُمْ ﴾ (Ghafir: 60)
 
 ---
 
 ## 📚 Sources
 
-| Book | Author |
+| Work | Author |
 |------|--------|
-| At-Tawassul Anwâ'uhu wa Ahkâmuhu | Al-Albani |
-| Qâ'idah Jalîlah fî at-Tawassul | Ibn Taymiyyah |
-| Fath al-Majîd | Abd ar-Rahmân Âl ash-Sheikh |
+| The Qur'an | — |
+| Sahih al-Bukhari, Sahih Muslim | — |
+| Sunan Abi Dawud, Jami' at-Tirmidhi | — |
+| Qa'ida Jalila fi at-Tawassul wal-Wasila | Ibn Taymiyya |
+| Nawaqid al-Islam | Muhammad ibn 'Abd al-Wahhab |
 
 ---
 
