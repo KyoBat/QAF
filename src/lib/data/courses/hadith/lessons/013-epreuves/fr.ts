@@ -6,7 +6,7 @@
 
 export const content = `# 📜 Les Épreuves Expient les Péchés — مَا يُصِيبُ المُسْلِمَ مِنْ نَصَبٍ
 
-> Ce hadith fondamental apporte un éclairage essentiel sur la vision islamique des épreuves. Rien de ce qui touche le croyant n'est vain aux yeux d'Allah. Chaque difficulté, même **la simple piqûre d'une épine**, devient une occasion d'**expiation des péchés**.
+> 'Abd Allāh ibn Mas'ūd entre chez le Prophète ﷺ : il brûle de fièvre. *« Messager d'Allah, tu as une forte fièvre ! »* — *« Oui. J'ai la fièvre comme deux hommes d'entre vous. »* — *« C'est donc que tu as une double récompense ? »* — *« Oui, c'est ainsi. Aucun musulman n'est atteint d'un mal, une épine ou plus, sans qu'Allah n'efface par lui ses mauvaises actions, comme l'arbre laisse tomber ses feuilles. »* (al-Bukhārī 5648). Même malade, il enseignait. Voici le hadith qui détaille cette promesse.
 
 ---
 
@@ -16,9 +16,9 @@ export const content = `# 📜 Les Épreuves Expient les Péchés — مَا ي�
 
 D'après **Abū Sa'īd al-Khudrī** et **Abū Hurayra** رضي الله عنهما, le Prophète ﷺ a dit :
 
-**« مَا يُصِيبُ المُسْلِمَ مِنْ نَصَبٍ وَلا وَصَبٍ وَلا هَمٍّ وَلا حَزَنٍ وَلا أَذًى وَلا غَمٍّ، حَتَّى الشَّوْكَةِ يُشَاكُهَا، إِلا كَفَّرَ اللَّهُ بِهَا مِنْ خَطَايَاهُ »**
+**« مَا يُصِيبُ الْمُسْلِمَ مِنْ نَصَبٍ وَلاَ وَصَبٍ وَلاَ هَمٍّ وَلاَ حُزْنٍ وَلاَ أَذًى وَلاَ غَمٍّ، حَتَّى الشَّوْكَةِ يُشَاكُهَا، إِلاَّ كَفَّرَ اللَّهُ بِهَا مِنْ خَطَايَاهُ »**
 
-*« Tout ce qui touche le musulman comme fatigue, maladie, souci, tristesse, nuisance ou angoisse - même l'épine qui le pique - Allah lui expie par cela une partie de ses péchés. »*
+*« Aucune fatigue, aucune maladie, aucun souci, aucune tristesse, aucun mal, aucune angoisse n'atteint le musulman, pas même une épine qui le pique, sans qu'Allah n'efface par cela une partie de ses fautes. »*
 
 ---
 
@@ -26,33 +26,29 @@ D'après **Abū Sa'īd al-Khudrī** et **Abū Hurayra** رضي الله عنهم
 
 | Source | Numéro | Statut |
 |--------|--------|--------|
-| **Ṣaḥīḥ al-Bukhārī** | 5641 | ✅ Authentique |
+| **Ṣaḥīḥ al-Bukhārī** | 5641, 5642 | ✅ Authentique |
 | **Ṣaḥīḥ Muslim** | 2573 | ✅ Authentique |
-| **Musnad Aḥmad** | 7859 | ✅ Authentique |
-
-> 💡 Ce hadith est l'un des grands fondements de l'Islam et des **plus réconfortants** pour les croyants.
 
 ---
 
 ## 🎓 Statut de ce Hadith
 
-### 📌 Paroles des Savants
+### 📌 Ce qu'en dit Ibn Ḥajar (*Fatḥ al-Bārī*)
 
-| Savant | Citation |
-|--------|----------|
-| **Imam An-Nawawī** رحمه الله | *« Ce hadith est l'un des grands fondements de l'Islam. Il montre que toute épreuve devient une source de bien pour le musulman patient. »* — *Sharḥ Ṣaḥīḥ Muslim* |
-| **Ibn Ḥajar al-'Asqalānī** رحمه الله | *« L'expression "حَتَّى الشَّوْكَة" (même l'épine) indique le degré minimum d'épreuve, pour montrer qu'aucune souffrance n'est négligée par Allah. »* — *Fatḥ al-Bārī* |
-| **Ibn al-Qayyim** رحمه الله | *« Les épreuves sont de plusieurs types : certaines élèvent en degré, d'autres expient les péchés, d'autres rapprochent d'Allah par la patience. »* |
-| **Al-Qurṭubī** رحمه الله | *« La sagesse dans les épreuves est multiple : elles rappellent au serviteur sa faiblesse, l'éloignent de l'orgueil, et le purifient de ses péchés. »* |
+| Question | Réponse d'Ibn Ḥajar |
+|----------|---------------------|
+| **L'épreuve elle-même rapporte-t-elle quelque chose ?** | Oui : *« Les hadiths authentiques sont explicites : la récompense est établie par le seul fait que le malheur survienne. Quant à la patience et à l'agrément, c'est un surplus pour lequel on peut être récompensé en plus de la récompense du malheur. »* |
+| **Que fait exactement l'épreuve ?** | *« L'épreuve est une expiation pour un péché qui lui est équivalent ; et par l'agrément, on est récompensé. Si celui qui est éprouvé n'a pas de péché, il reçoit en échange une récompense équivalente. »* |
+| **« Même l'épine »** | Le mot peut se lire de trois façons en arabe ; il désigne le plus petit mal, jusqu'où s'étend la promesse |
 
 ### 📌 Pourquoi ce Hadith est-il Fondamental ?
 
 | # | Raison | Explication |
 |---|--------|-------------|
 | 1️⃣ | **Réconfort universel** | Aucune souffrance n'est vaine |
-| 2️⃣ | **Transformation du mal** | L'épreuve devient purification |
-| 3️⃣ | **Motivation à patienter** | Espoir dans la récompense |
-| 4️⃣ | **Couverture complète** | Du plus grand au plus petit |
+| 2️⃣ | **Transformation du mal** | L'épreuve efface des fautes |
+| 3️⃣ | **Motivation à patienter** | La patience ajoute une récompense |
+| 4️⃣ | **Couverture complète** | Du corps au cœur, du plus grand au plus petit |
 | 5️⃣ | **Miséricorde divine** | Même l'épine compte |
 
 ---
@@ -63,76 +59,53 @@ D'après **Abū Sa'īd al-Khudrī** et **Abū Hurayra** رضي الله عنهم
 
 | Terme | Translittération | Signification |
 |-------|------------------|---------------|
-| **نَصَب** | naṣab | Fatigue, épuisement physique |
-| **وَصَب** | waṣab | Maladie chronique, douleur |
-| **هَمّ** | hamm | Souci concernant l'avenir |
-| **حَزَن** | ḥazan | Tristesse concernant le passé |
-| **أَذَى** | adhā | Nuisance, gêne, tort |
-| **غَمّ** | ghamm | Angoisse, détresse profonde |
+| **نَصَب** | naṣab | Fatigue, épuisement |
+| **وَصَب** | waṣab | Maladie, douleur |
+| **هَمّ** | hamm | Souci |
+| **حُزْن** | ḥuzn | Tristesse |
+| **أَذًى** | adhā | Mal, nuisance |
+| **غَمّ** | ghamm | Angoisse, oppression du cœur |
 | **شَوْكَة** | shawka | Épine |
-| **كَفَّرَ** | kaffara | Expier, effacer |
-| **خَطَايَا** | khaṭāyā | Péchés, fautes |
+| **كَفَّرَ** | kaffara | Effacer, expier |
+| **خَطَايَا** | khaṭāyā | Fautes |
 
 ### 📐 Analyse Grammaticale
 
 | Élément | Analyse |
 |---------|---------|
-| **مَا يُصِيبُ** | Négation relative = « rien de ce qui touche » |
-| **حَتَّى** | Particule d'inclusion extrême |
-| **إِلا كَفَّرَ** | Exception = tout expie |
+| **مَا يُصِيبُ … إِلاَّ** | Négation + exception : « rien ne l'atteint… sans que » |
+| **حَتَّى الشَّوْكَةِ** | « Jusqu'à l'épine » : la limite la plus basse |
+| **مِنْ خَطَايَاهُ** | « Une partie de ses fautes » |
 
-### 🔎 Les Six Types de Difficultés
+### 🔎 Le corps et le cœur
 
-| # | Terme | Description |
-|---|-------|-------------|
-| 1️⃣ | **نَصَب** | Fatigue physique due à l'effort |
-| 2️⃣ | **وَصَب** | Maladie qui dure dans le temps |
-| 3️⃣ | **هَمّ** | Préoccupation pour l'avenir |
-| 4️⃣ | **حَزَن** | Chagrin pour ce qui est passé |
-| 5️⃣ | **أَذَى** | Nuisance venant de l'extérieur |
-| 6️⃣ | **غَمّ** | Angoisse intérieure |
+| Ce qui touche le corps | Ce qui touche le cœur |
+|------------------------|----------------------|
+| **نَصَب** : la fatigue | **هَمّ** : le souci |
+| **وَصَب** : la maladie | **حُزْن** : la tristesse |
+| **أَذًى** : le mal reçu | **غَمّ** : l'angoisse |
+
+> Le hadith n'oublie ni le corps ni le cœur : la tristesse et l'angoisse comptent autant que la douleur physique.
 
 ---
 
 ## 📚 Explication Détaillée
 
-### 🔷 Les Narrateurs
-
-| Compagnon | Détails |
-|-----------|---------|
-| **Abū Sa'īd al-Khudrī** | Sa'd ibn Mālik al-Anṣārī, 1170 hadiths, décès 74 H |
-| **Abū Hurayra** | Le plus de hadiths (5374), décès 57 H |
-
 ### 🔷 Pourquoi la Mention de l'Épine ?
 
 | Aspect | Enseignement |
 |--------|--------------|
-| **Petite douleur** | Même elle est récompensée |
-| **Brève durée** | Le temps ne diminue pas la récompense |
-| **Cause banale** | La cause importe peu |
-| **Généralisation** | Si l'épine compte, tout compte |
+| **Petite douleur** | Même elle efface des fautes |
+| **Brève durée** | Une seconde de douleur n'est pas perdue |
+| **Généralisation** | Si l'épine compte, tout compte : « une épine ou plus » (al-Bukhārī 5648) |
 
-### 🔷 Les Conditions de l'Expiation
+### 🔷 Expiation et récompense
 
-Pour que l'épreuve expie les péchés :
-
-| # | Condition | Explication |
-|---|-----------|-------------|
-| 1️⃣ | Être musulman | « مَا يُصِيبُ المُسْلِمَ » |
-| 2️⃣ | La patience | Accepter le décret d'Allah |
-| 3️⃣ | Absence de plainte | Ne pas s'opposer au décret |
-| 4️⃣ | La foi | Croire que cela vient d'Allah |
-
----
-
-## 🕌 Positions des Madhāhib
-
-| Madhhab | Position sur les Épreuves | Référence |
-|---------|--------------------------|-----------|
-| 🟢 **Ḥanafī** | Les épreuves expient les petits péchés automatiquement | *Al-Baḥr ar-Rā'iq* |
-| 🟡 **Mālikī** | La patience transforme l'épreuve en miséricorde | *Al-Mudawwanah* |
-| 🔵 **Shāfi'ī** | Toute difficulté accompagnée de patience est récompensée | *Al-Majmū'* |
-| 🟣 **Ḥanbalī** | Les grandes épreuves avec patience peuvent expier les grands péchés | *Al-Mughnī* |
+| | Ce qui la produit | Source |
+|---|-------------------|--------|
+| **L'expiation** | L'épreuve elle-même | Ibn Ḥajar, *Fatḥ al-Bārī* |
+| **La récompense de la patience** | La patience et l'agrément, en plus | Ibn Ḥajar, *Fatḥ al-Bārī* |
+| **Le Paradis** | Promis à la femme qui a choisi de patienter | Al-Bukhārī (5652) |
 
 ---
 
@@ -140,31 +113,33 @@ Pour que l'épreuve expie les péchés :
 
 ### Du Coran
 
-#### 1. Annonce aux Patients
+#### 1. Annonce aux Endurants
 
-> **﴾ وَلَنَبْلُوَنَّكُم بِشَيْءٍ مِّنَ الْخَوْفِ وَالْجُوعِ وَنَقْصٍ مِّنَ الْأَمْوَالِ وَالْأَنفُسِ وَالثَّمَرَاتِ ۗ وَبَشِّرِ الصَّابِرِينَ ﴿**
+> **﴿ وَلَنَبْلُوَنَّكُم بِشَيْءٍ مِّنَ الْخَوْفِ وَالْجُوعِ وَنَقْصٍ مِّنَ الْأَمْوَالِ وَالْأَنفُسِ وَالثَّمَرَاتِ ۗ وَبَشِّرِ الصَّابِرِينَ ﴾**
 >
-> *« Nous vous éprouverons par la peur, la faim, la diminution des biens, des personnes et des récoltes. Annonce la bonne nouvelle aux patients. »*
+> *« Très certainement, Nous vous éprouverons par un peu de peur, de faim et de diminution de biens, de personnes et de fruits. Et fais la bonne annonce aux endurants »*
 >
-> — **[Al-Baqara : 155]**
+> — **[Al-Baqarah : 155]**
 
 #### 2. Récompense Sans Compte
 
-> **﴾ إِنَّمَا يُوَفَّى الصَّابِرُونَ أَجْرَهُم بِغَيْرِ حِسَابٍ ﴿**
+> **﴿ إِنَّمَا يُوَفَّى الصَّابِرُونَ أَجْرَهُم بِغَيْرِ حِسَابٍ ﴾**
 >
-> *« Les patients recevront leur récompense sans compte. »*
+> *« les endurants auront leur pleine récompense sans compter. »*
 >
 > — **[Az-Zumar : 10]**
 
 ### De la Sunnah
 
+#### La femme qui choisit la patience
+
+Ibn 'Abbās dit à 'Aṭā' : *« Veux-tu que je te montre une femme des gens du Paradis ? »* — *« Oui. »* — *« Cette femme noire. Elle vint trouver le Prophète ﷺ : "Je fais des crises d'épilepsie et je me découvre ; invoque Allah pour moi." Il lui dit : "Si tu veux, tu patientes et tu auras le Paradis ; et si tu veux, j'invoque Allah pour qu'Il te guérisse." Elle dit : "Je patiente." Puis : "Mais je me découvre : invoque Allah pour que je ne me découvre pas." Et il invoqua pour elle. »* — **[Al-Bukhārī (5652)]**
+
+> Elle a choisi la patience, mais elle a demandé ce qui préservait sa pudeur. Patienter, ce n'est pas tout accepter sans rien demander.
+
 #### Le Croyant Est Toujours Gagnant
 
-> **« عَجَبًا لأَمْرِ المُؤْمِنِ، إِنَّ أَمْرَهُ كُلَّهُ خَيْرٌ... إِنْ أَصَابَتْهُ سَرَّاءُ شَكَرَ فَكَانَ خَيْرًا لَهُ، وَإِنْ أَصَابَتْهُ ضَرَّاءُ صَبَرَ فَكَانَ خَيْرًا لَهُ »**
->
-> *« L'affaire du croyant est étonnante : s'il lui arrive un bonheur, il remercie et c'est un bien ; s'il lui arrive un malheur, il patiente et c'est un bien. »*
->
-> — **[Muslim]**
+Voir la leçon 5 : *« Comme l'affaire du croyant est étonnante !… »* — **[Muslim (2999)]**
 
 ---
 
@@ -174,19 +149,18 @@ Pour que l'épreuve expie les péchés :
 
 | Réaction négative | Réaction du croyant |
 |-------------------|---------------------|
-| Désespoir | Espoir dans la récompense |
-| Plainte excessive | Patience et invocation |
-| Questionnement d'Allah | Acceptation du décret |
-| Abandon | Soin + confiance en Allah |
+| Désespoir | Espoir : chaque douleur efface des fautes |
+| Plainte contre Allah | Patience et invocation |
+| Abandon des soins | Se soigner + s'en remettre à Allah |
 
-### 💼 Face aux Difficultés
+### 💼 Face aux Difficultés du Quotidien
 
 | Situation | Attitude du croyant |
 |-----------|---------------------|
 | Embouteillages | Dhikr et patience |
-| Petite douleur | Rappel de l'expiation |
-| Contrariété | Se rappeler ce hadith |
-| Fatigue au travail | Voir la purification |
+| Petite douleur | Se rappeler l'épine |
+| Contrariété, souci | Le souci (hamm) est nommé dans le hadith |
+| Fatigue au travail | La fatigue (naṣab) aussi |
 
 ---
 
@@ -197,28 +171,23 @@ Pour que l'épreuve expie les péchés :
 | Acceptation du décret | Abattement total |
 | Persévérance dans l'adoration | Abandon de tout effort |
 | Espoir dans la récompense | Désespoir |
-| Effort d'amélioration | Passivité face au mal |
+| Chercher la guérison, demander de l'aide | Ne rien faire |
 
 ---
 
 ## ❓ Questions Fréquentes
 
-### « Toutes les épreuves expient-elles les péchés ? »
+### « Faut-il patienter pour que l'épreuve efface les fautes ? »
 
-| Type de péché | Expiation |
-|---------------|-----------|
-| **Petits péchés** | Expiés par les épreuves avec patience |
-| **Grands péchés** | Nécessitent repentir sincère |
-| **Droits des créatures** | Restitution nécessaire |
+Selon Ibn Ḥajar, **l'épreuve efface par elle-même** des fautes qui lui sont équivalentes. La patience et l'agrément apportent **une récompense en plus**. Celui qui n'a pas de faute à effacer reçoit une récompense à la place.
 
 ### « Pourquoi Allah éprouve-t-Il les croyants ? »
 
-| Sagesse | Explication |
-|---------|-------------|
-| **Purification** | Effacement des péchés |
-| **Élévation** | Hausse du degré |
-| **Rapprochement** | Se tourner vers Allah |
-| **Humilité** | Reconnaître sa faiblesse |
+| Sagesse | Preuve |
+|---------|--------|
+| **Effacer les fautes** | Ce hadith (al-Bukhārī 5641) |
+| **Élever la récompense** | Le Prophète ﷺ avait « la fièvre de deux hommes » et une double récompense (al-Bukhārī 5648) |
+| **Un signe de bien** | *« Celui à qui Allah veut du bien, Il l'éprouve »* (al-Bukhārī 5645) |
 
 ---
 
@@ -228,17 +197,17 @@ Pour que l'épreuve expie les péchés :
 
 | Étape | Action |
 |-------|--------|
-| 1️⃣ | Dire « إِنَّا للهِ وَإِنَّا إِلَيْهِ رَاجِعُونَ » |
-| 2️⃣ | Se rappeler ce hadith |
-| 3️⃣ | Patienter en espérant la récompense |
-| 4️⃣ | Ne pas désespérer |
-| 5️⃣ | Faire du dhikr et du'ā' |
+| 1️⃣ | Dire « إِنَّا لِلَّهِ وَإِنَّا إِلَيْهِ رَاجِعُونَ » |
+| 2️⃣ | Se rappeler l'épine et l'arbre qui perd ses feuilles |
+| 3️⃣ | Patienter pour gagner la récompense en plus |
+| 4️⃣ | Chercher les solutions et les soins |
+| 5️⃣ | Invoquer Allah |
 
 ### 📝 Du'ā'
 
-> **« اللَّهُمَّ أَجِرْنِي فِي مُصِيبَتِي وَأَخْلِفْ لِي خَيْرًا مِنْهَا »**
+> **« إِنَّا لِلَّهِ وَإِنَّا إِلَيْهِ رَاجِعُونَ اللَّهُمَّ أْجُرْنِي فِي مُصِيبَتِي وَأَخْلِفْ لِي خَيْرًا مِنْهَا »**
 >
-> *« Ô Allah, récompense-moi pour mon épreuve et accorde-moi mieux qu'elle. »*
+> *« Nous sommes à Allah et c'est vers Lui que nous retournons. Ô Allah, récompense-moi dans mon épreuve et donne-moi en échange mieux qu'elle. »* — Muslim (918)
 
 ---
 
@@ -246,12 +215,11 @@ Pour que l'épreuve expie les péchés :
 
 | # | Point |
 |---|-------|
-| 1️⃣ | Toute difficulté expie les péchés du croyant |
-| 2️⃣ | Même la plus petite douleur compte |
-| 3️⃣ | La patience est la condition de la récompense |
-| 4️⃣ | L'épreuve devient une miséricorde cachée |
-| 5️⃣ | Le croyant est toujours gagnant |
-| 6️⃣ | Rien n'est vain aux yeux d'Allah |
+| 1️⃣ | Toute difficulté, du corps ou du cœur, efface des fautes du musulman |
+| 2️⃣ | Même la plus petite douleur compte : l'épine |
+| 3️⃣ | L'épreuve expie ; la patience et l'agrément ajoutent une récompense |
+| 4️⃣ | Patienter n'empêche pas de demander la guérison ou la protection |
+| 5️⃣ | Rien n'est vain aux yeux d'Allah |
 
 ---
 
@@ -259,16 +227,15 @@ Pour que l'épreuve expie les péchés :
 
 | Ouvrage | Auteur |
 |---------|--------|
-| **Ṣaḥīḥ al-Bukhārī** | Imam al-Bukhārī |
-| **Ṣaḥīḥ Muslim** | Imam Muslim |
+| **Ṣaḥīḥ al-Bukhārī** — n° 5641, 5648, 5652 | Imam al-Bukhārī |
+| **Ṣaḥīḥ Muslim** — n° 2573 | Imam Muslim |
 | **Fatḥ al-Bārī** | Ibn Ḥajar al-'Asqalānī |
-| **Sharḥ Ṣaḥīḥ Muslim** | Imam An-Nawawī |
 
 ---
 
 **إِنَّمَا يُوَفَّى الصَّابِرُونَ أَجْرَهُم بِغَيْرِ حِسَابٍ**
 
-*« Les patients recevront leur récompense sans compte. »*
+*« les endurants auront leur pleine récompense sans compter. »*
 — **[Az-Zumar : 10]**
 
 **والله أعلم**
