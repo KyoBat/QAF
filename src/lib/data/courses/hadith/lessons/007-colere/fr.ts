@@ -6,13 +6,19 @@
 
 export const content = `# 📜 لا تغضب — Ne te Mets pas en Colère
 
-> Ce hadith est une **prescription prophétique universelle** pour la paix intérieure, la maîtrise de soi et la préservation des relations. Deux mots qui transforment une vie.
+> Deux hommes s'insultent devant le Prophète ﷺ. L'un d'eux a **le visage tout rouge**. Le Prophète ﷺ dit à l'assistance : *« Je connais une parole qui ferait partir ce qu'il ressent, s'il la disait : "Je cherche refuge auprès d'Allah contre le Diable banni." »* On répète la phrase à l'homme. Sa réponse, encore brûlante : *« Est-ce que je suis fou ? »* (al-Bukhārī 6115). La colère ne se reconnaît pas elle-même : voilà pourquoi le conseil de cette leçon est si précieux.
 
 ---
 
 ## 📖 Texte du Hadith (متن الحديث)
 
-### 🔷 Texte Arabe avec Tashkil
+### 🔷 Texte Arabe
+
+عَنْ **أَبِي هُرَيْرَةَ** رَضِيَ اللهُ عَنْهُ أَنَّ رَجُلاً قَالَ لِلنَّبِيِّ ﷺ: أَوْصِنِي. قَالَ:
+
+**« لاَ تَغْضَبْ »**
+
+فَرَدَّدَ مِرَارًا، قَالَ: **« لاَ تَغْضَبْ »**
 
 <div class="scene-box">
 
@@ -42,6 +48,8 @@ export const content = `# 📜 لا تغضب — Ne te Mets pas en Colère
 
 </div>
 
+> 💬 Dans la version d'at-Tirmidhī, l'homme avait précisé sa demande : *« Enseigne-moi quelque chose, mais pas trop, pour que je puisse le retenir. »* (at-Tirmidhī 2020)
+
 ---
 
 ### 📚 Référencement (التخريج)
@@ -49,11 +57,7 @@ export const content = `# 📜 لا تغضب — Ne te Mets pas en Colère
 | Source | Numéro | Statut |
 |--------|--------|--------|
 | **Sahih Al-Bukhari** | 6116 | ✅ Sahih |
-| **Musnad Ahmad** | 9711 | ✅ Sahih |
 | **Sunan At-Tirmidhi** | 2020 | ✅ Sahih |
-| **Al-Adab Al-Mufrad** | Al-Bukhari, 245 | ✅ Sahih |
-
-> 💡 Ce hadith est rapporté par **plusieurs Compagnons** avec des formulations légèrement différentes, ce qui témoigne de son importance capitale.
 
 ---
 
@@ -61,20 +65,20 @@ export const content = `# 📜 لا تغضب — Ne te Mets pas en Colère
 
 ### 📌 Paroles des Savants
 
-| Savant | Citation |
-|--------|----------|
-| **Ibn Hajar Al-'Asqalani** رحمه الله | *« Le Prophète ﷺ a rassemblé le bien du bas monde et de l'au-delà en ces mots, car la colère mène à la rupture des liens et au regret. »* — *Fath Al-Bari* |
-| **Ibn Rajab Al-Hanbali** رحمه الله | *« Cette recommandation englobe le bien de ce monde et de l'au-delà. »* — *Jami' Al-'Ulum wal-Hikam* |
-| **Imam An-Nawawi** رحمه الله | *« Ce hadith contient un conseil immense car la colère engendre les paroles et actes blâmables. »* — *Riyad As-Salihin* |
-| **Ibn Al-Qayyim** رحمه الله | *« La colère est la clé de tout mal. »* — *Al-Fawa'id* |
+Ibn Rajab rapporte dans *Jāmi' al-'Ulūm wa-l-Ḥikam* :
+
+| Qui | Ce qu'il a dit |
+|-----|----------------|
+| **Un Compagnon** à qui le Prophète ﷺ fit la même recommandation | *« J'ai réfléchi à ce qu'il m'avait dit, et j'ai vu que la colère rassemble tout le mal. »* (Aḥmad 23171, chaîne authentique selon al-Arna'ūṭ) |
+| **'Abd Allāh ibn al-Mubārak** | On lui demanda : *« Résume-nous le bon caractère en un mot. »* Il répondit : *« Délaisser la colère. »* |
+| **Les imams Aḥmad et Isḥāq ibn Rāhawayh** | Ils expliquaient eux aussi le bon caractère par l'abandon de la colère |
 
 ### 📌 Pourquoi ce Hadith est-il Fondamental ?
 
-1. **Remède universel** : La colère est à l'origine de nombreux péchés
-2. **Applicable immédiatement** : Conseil pratique et direct
-3. **Protection des liens** : Préserve famille, amitié, travail
-4. **Santé physique et mentale** : La colère détruit le corps et l'esprit
-5. **Sagesse prophétique** : Deux mots, impact infini
+1. **Remède universel** : la colère est à l'origine de nombreux péchés
+2. **Applicable immédiatement** : conseil pratique et direct
+3. **Protection des liens** : préserve famille, amitié, travail
+4. **Sagesse prophétique** : deux mots, que l'homme pouvait retenir
 
 ---
 
@@ -98,16 +102,14 @@ export const content = `# 📜 لا تغضب — Ne te Mets pas en Colère
 | **تَغْضَبْ** | فعل مضارع مجزوم | Verbe au présent apocopé par لا |
 | **أَوْصِنِي** | فعل أمر + ياء المتكلم | Impératif + pronom 1ère personne |
 
-### 🔎 Subtilité Linguistique
-
-Le verbe **تَغْضَبْ** peut avoir deux sens :
+### 🔎 Les deux sens de « لا تغضب » selon Ibn Rajab
 
 | Sens | Explication |
 |------|-------------|
-| **لا تَدخُل في الغضب** | Ne laisse pas la colère t'envahir |
-| **لا تَفعَل ما يُغضِبُك** | Ne fais pas ce qui te met en colère |
+| **Prévenir** | Acquérir les qualités qui empêchent la colère de naître : générosité, douceur, pudeur, humilité, pardon. Quand elles deviennent une habitude, elles repoussent la colère lorsque ses causes surviennent |
+| **Ne pas obéir à la colère** | Quand elle survient, ne pas faire ce qu'elle ordonne. Car la colère, quand elle domine quelqu'un, devient comme un chef qui lui commande et lui interdit |
 
-Les deux sens sont valides et complémentaires.
+> Ibn Rajab cite ce verset : **﴿ وَلَمَّا سَكَتَ عَن مُّوسَى الْغَضَبُ ﴾** — *« Et quand la colère de Moïse se fut calmée »* [Al-A'raf : 154]. Le Coran parle de la colère comme d'une voix qui commande, puis qui « se tait ».
 
 ---
 
@@ -117,30 +119,18 @@ Les deux sens sont valides et complémentaires.
 
 | Élément | Explication |
 |---------|-------------|
-| **La demande** | L'homme cherche **une** wasiyya (وَصِيَّة) - un conseil précieux |
-| **L'attente** | Il s'attendait peut-être à un long discours |
+| **La demande** | L'homme demande une recommandation courte, qu'il puisse retenir |
 | **La réponse** | Deux mots seulement |
-| **La répétition** | L'homme redemande, pensant que ce n'est pas suffisant |
+| **La répétition** | L'homme redemande, pensant peut-être que ce n'est pas suffisant |
 | **L'insistance** | Le Prophète ﷺ répète le même conseil |
 
 ### 🔷 Pourquoi Répéter ?
 
-La répétition montre :
-
 | Leçon | Explication |
 |-------|-------------|
-| **Suffisance** | Ce conseil suffit - pas besoin d'autre chose |
-| **Importance** | C'est LE conseil le plus important |
-| **Profondeur** | Médite-le, il contient tout |
-| **Personnalisation** | Ce conseil était adapté à cet homme |
-
-### 🔷 Les Significations du Hadith
-
-| Interprétation | Application |
-|----------------|-------------|
-| **Préventif** | Évite les situations qui te mettent en colère |
-| **Curatif** | Quand la colère vient, contrôle-la |
-| **Éducatif** | Éduque ton âme à ne pas être colérique |
+| **Suffisance** | Ce conseil suffit, pas besoin d'autre chose |
+| **Importance** | La colère rassemble tout le mal, comme l'a compris le Compagnon |
+| **Personnalisation** | Le Prophète ﷺ donne à chacun le conseil dont il a besoin |
 
 ### 🔷 Les Dommages de la Colère
 
@@ -148,40 +138,28 @@ La répétition montre :
 |---------|----------|
 | **Spirituel** | Péchés de la langue, injustice, regret |
 | **Relationnel** | Divorce, rupture familiale, perte d'amis |
-| **Physique** | Hypertension, maladies cardiaques, stress |
-| **Mental** | Anxiété, dépression, perte de contrôle |
 | **Social** | Violence, conflits, mauvaise réputation |
 
 ### 🔷 Les Leçons Tirées (الفوائد المستنبطة)
 
 | # | Leçon | Explication |
 |---|-------|-------------|
-| 1️⃣ | **La colère est la source de nombreux maux** | Contrôle-la, tu contrôles tout |
+| 1️⃣ | **La colère est la source de nombreux maux** | Contrôle-la, tu contrôles beaucoup |
 | 2️⃣ | **La concision est une sagesse** | Parfois, peu de mots suffisent |
 | 3️⃣ | **La personnalisation du conseil** | Le Prophète ﷺ donne à chacun ce dont il a besoin |
-| 4️⃣ | **La répétition pour l'emphasis** | Ce qui est important mérite d'être répété |
-| 5️⃣ | **L'importance de demander conseil** | Les Compagnons demandaient, nous aussi |
+| 4️⃣ | **L'importance de demander conseil** | Les Compagnons demandaient, nous aussi |
 
 ---
 
-## 🕌 Avis des Madhahib (آراء المذاهب)
+## 🕌 La Colère Blâmée et la Colère pour Allah
 
-### Position sur la Colère
-
-| Madhab | Position | Référence |
-|--------|----------|-----------|
-| 🟢 **Hanafi** | La colère qui mène au péché est interdite ; se contenir est obligatoire | *Al-Bahr Ar-Ra'iq* |
-| 🟡 **Maliki** | Réprimer la colère est un acte de piété récompensé | *Al-Mudawwana* |
-| 🔵 **Shafi'i** | La colère pour Allah est louable, la colère pour l'ego est blâmable | *Al-Umm* |
-| 🟣 **Hanbali** | Celui qui contrôle sa colère, Allah le remplira de foi et de sérénité | *Al-Mughni* |
-
-### La Colère Permise vs Interdite
+'Ā'isha raconte : *« Le Messager d'Allah ﷺ ne s'est jamais vengé pour lui-même, sauf si l'on transgressait un interdit d'Allah : alors il punissait pour Allah. »* — al-Bukhārī (6126)
 
 | Type | Statut | Exemple |
 |------|--------|---------|
-| **Colère pour Allah** | ✅ Louable | Voir un péché commis ouvertement |
-| **Colère pour l'ego** | ❌ Blâmable | Être blessé dans son orgueil |
-| **Colère incontrôlée** | ❌ Interdite | Violence, insultes, injustice |
+| **Colère pour Allah** | ✅ Louable | Un interdit d'Allah transgressé |
+| **Colère pour soi** | ❌ Ce que vise le hadith | Être blessé dans son orgueil |
+| **Colère qui commande** | ❌ Interdite quand elle mène au péché | Violence, insultes, injustice |
 
 ---
 
@@ -189,29 +167,21 @@ La répétition montre :
 
 ### Du Coran (من القرآن)
 
-#### 1. L'éloge des كاظمين الغيظ
+#### 1. L'éloge de ceux qui dominent leur rage
 
 > **﴿ وَالْكَاظِمِينَ الْغَيْظَ وَالْعَافِينَ عَنِ النَّاسِ ۗ وَاللَّهُ يُحِبُّ الْمُحْسِنِينَ ﴾**
 >
-> *« Ceux qui dominent leur rage et pardonnent à autrui. Et Allah aime les bienfaisants. »*
+> *« qui dominent leur rage et pardonnent à autrui - car Allah aime les bienfaisants »*
 >
-> — **[Aal 'Imran : 134]**
+> — **[Al 'Imran : 134]**
 
-#### 2. Le pardon est meilleur
+#### 2. Pardonner sous la colère
 
 > **﴿ وَإِذَا مَا غَضِبُوا هُمْ يَغْفِرُونَ ﴾**
 >
-> *« Et qui pardonnent quand ils sont en colère. »*
+> *« et qui pardonnent après s'être mis en colère »*
 >
 > — **[Ash-Shura : 37]**
-
-#### 3. Le conseil de Luqman
-
-> **﴿ وَاصْبِرْ عَلَىٰ مَا أَصَابَكَ ۖ إِنَّ ذَٰلِكَ مِنْ عَزْمِ الْأُمُورِ ﴾**
->
-> *« Endure ce qui t'arrive avec patience. C'est là une preuve de fermeté. »*
->
-> — **[Luqman : 17]**
 
 ### De la Sunna (من السنة)
 
@@ -219,29 +189,19 @@ La répétition montre :
 
 > **« لَيْسَ الشَّدِيدُ بِالصُّرَعَةِ، إِنَّمَا الشَّدِيدُ الَّذِي يَمْلِكُ نَفْسَهُ عِنْدَ الْغَضَبِ »**
 >
-> *« Le fort n'est pas celui qui terrasse les gens dans la lutte, mais le fort est celui qui se domine au moment de la colère. »*
+> *« Le fort n'est pas celui qui terrasse les autres à la lutte ; le fort est celui qui se maîtrise au moment de la colère. »*
 >
 > — **[Al-Bukhari (6114) et Muslim (2609)]**
 
-#### Chercher refuge auprès d'Allah contre Shaytan
-
-Deux hommes s'insultaient devant le Prophète ﷺ ; l'un d'eux avait le visage rouge de colère. Le Prophète ﷺ dit :
+#### Chercher refuge auprès d'Allah contre le Diable
 
 > **« إِنِّي لأَعْلَمُ كَلِمَةً لَوْ قَالَهَا لَذَهَبَ عَنْهُ مَا يَجِدُ، لَوْ قَالَ: أَعُوذُ بِاللَّهِ مِنَ الشَّيْطَانِ الرَّجِيمِ »**
 >
-> *« Je connais une parole qui, s'il la disait, ferait partir ce qu'il ressent : s'il disait « Je cherche refuge auprès d'Allah contre Shaytan le maudit ». »*
+> *« Je connais une parole qui, s'il la disait, ferait partir ce qu'il ressent : s'il disait "Je cherche refuge auprès d'Allah contre le Diable banni". »*
 >
 > — **[Al-Bukhari (6115) et Muslim (2610)]**
 
-> ⚠️ Le hadith « La colère vient de Shaytan… si l'un de vous se met en colère, qu'il fasse ses ablutions » (Abu Dawud 4784) a une chaîne **faible** (al-Albânî, Shu‘ayb al-Arna’ûṭ). On ne l'attribue donc pas au Prophète ﷺ comme un remède.
-
-#### Assieds-toi si tu es debout
-
-> **« إِذَا غَضِبَ أَحَدُكُمْ وَهُوَ قَائِمٌ فَلْيَجْلِسْ، فَإِنْ ذَهَبَ عَنْهُ الْغَضَبُ وَإِلَّا فَلْيَضْطَجِعْ »**
->
-> *« Si l'un de vous se met en colère alors qu'il est debout, qu'il s'assoie. Si la colère ne part pas, qu'il se couche. »*
->
-> — **[Abu Dawud (4782)]**
+> ⚠️ Deux remèdes souvent cités ne sont pas retenus ici : les ablutions contre la colère (Abū Dāwūd 4784), dont la chaîne est **faible** (al-Albānī, Shu'ayb al-Arna'ūṭ), et « s'il est debout, qu'il s'assoie » (Abū Dāwūd 4782), dont Abū Dāwūd lui-même juge plus juste la version **sans Compagnon** (mursal).
 
 ---
 
@@ -252,7 +212,7 @@ Deux hommes s'insultaient devant le Prophète ﷺ ; l'un d'eux avait le visage r
 | Situation | ❌ Réaction Colérique | ✅ Maîtrise de Soi |
 |-----------|----------------------|-------------------|
 | **Commentaire blessant** | Répondre avec insultes | Ignorer ou répondre avec sagesse |
-| **Fake news** | S'énerver et partager sa colère | Vérifier et corriger calmement |
+| **Fausse nouvelle** | S'énerver et partager sa colère | Vérifier et corriger calmement |
 | **Débat qui dégénère** | Continuer jusqu'à l'insulte | Se retirer dignement |
 | **Critique en ligne** | Défendre agressivement | Accepter ou ignorer |
 
@@ -260,41 +220,39 @@ Deux hommes s'insultaient devant le Prophète ﷺ ; l'un d'eux avait le visage r
 
 | Situation | ❌ Colère | ✅ Patience |
 |-----------|----------|------------|
-| **Embouteillage** | Klaxonner, insulter | Du'a, dhikr, podcast |
+| **Embouteillage** | Klaxonner, insulter | Invocation, dhikr |
 | **Enfant désobéissant** | Crier, frapper | Dialogue, éducation |
-| **Collègue difficile** | Conflit ouvert | Communication assertive |
+| **Collègue difficile** | Conflit ouvert | Parler calmement, plus tard |
 | **Injustice subie** | Violence, vengeance | Recours légaux, pardon |
 
 ### 👨‍👩‍👧‍👦 Dans la Famille
 
 | Situation | Conséquence de la Colère | Solution |
 |-----------|-------------------------|----------|
-| **Dispute conjugale** | Divorce, paroles regrettées | Pause, istiʿadha, parler après |
-| **Enfant qui fait une bêtise** | Traumatisme, peur | Correction avec amour |
+| **Dispute conjugale** | Divorce, paroles regrettées | Pause, isti'ādha, parler après |
+| **Enfant qui fait une bêtise** | Peur, blessure | Correction avec douceur |
 | **Conflit entre frères** | Rupture familiale | Médiation, pardon |
 
 ---
 
-## 💊 Remèdes Prophétiques contre la Colère
+## 💊 Remèdes contre la Colère
 
-### 📌 Remèdes Pratiques
+### 📌 Ce que le Prophète ﷺ a enseigné
 
 | # | Remède | Source |
 |---|--------|--------|
-| 1️⃣ | **Dire أَعُوذُ بِاللهِ مِنَ الشَّيْطَانِ الرَّجِيمِ** | Al-Bukhari, Muslim |
-| 2️⃣ | **Changer de position** : debout → assis → couché | Abu Dawud |
-| 3️⃣ | **Se taire** : ne rien dire sous la colère | Ahmad |
-| 4️⃣ | **Sortir de la pièce** : s'éloigner | Sagesse des Salaf |
+| 1️⃣ | **Dire أَعُوذُ بِاللهِ مِنَ الشَّيْطَانِ الرَّجِيمِ** | Al-Bukhari (6115), Muslim (2610) |
+| 2️⃣ | **Ne pas faire ce que la colère ordonne** | Le sens de « لا تغضب » selon Ibn Rajab |
+| 3️⃣ | **Pardonner** | Ash-Shura : 37 ; Al 'Imran : 134 |
 
-### 🧠 Remèdes Cognitifs
+### 🧠 Pour réfléchir à froid
 
-| # | Remède | Explication |
-|---|--------|-------------|
-| 1️⃣ | **Penser aux conséquences** | Que va-t-il se passer si je m'énerve ? |
-| 2️⃣ | **Penser à la récompense** | كاظمين الغيظ = bien-aimés d'Allah |
-| 3️⃣ | **Penser à la mort** | Cette colère vaut-elle la peine ? |
-| 4️⃣ | **Empathie** | Pourquoi l'autre a-t-il agi ainsi ? |
-| 5️⃣ | **Relativiser** | Dans un an, cela aura-t-il de l'importance ? |
+| # | Question | Explication |
+|---|----------|-------------|
+| 1️⃣ | **Les conséquences** | Que va-t-il se passer si je m'énerve ? |
+| 2️⃣ | **La récompense** | « Allah aime les bienfaisants » qui dominent leur rage |
+| 3️⃣ | **L'autre** | Pourquoi a-t-il agi ainsi ? |
+| 4️⃣ | **La mesure** | Dans un an, cela aura-t-il de l'importance ? |
 
 ---
 
@@ -304,10 +262,8 @@ Deux hommes s'insultaient devant le Prophète ﷺ ; l'un d'eux avait le visage r
 
 | Erreur | Correction |
 |--------|------------|
-| « Ne jamais se mettre en colère » | La colère pour Allah est permise et parfois obligatoire |
-| « Réprimer = supprimer » | Non, c'est gérer et canaliser, pas refouler |
-| « La colère est toujours mauvaise » | La colère contre l'injustice est louable |
-| « Je suis colérique par nature » | Le caractère s'éduque et se travaille |
+| « Ne jamais rien ressentir » | Le hadith vise ce que l'on fait de la colère ; la colère pour Allah est louable |
+| « Je suis colérique par nature » | Le premier sens du hadith, selon Ibn Rajab, est justement d'acquérir un caractère qui repousse la colère |
 
 ### 🔴 Erreurs Courantes
 
@@ -315,40 +271,32 @@ Deux hommes s'insultaient devant le Prophète ﷺ ; l'un d'eux avait le visage r
 |--------|-------------|
 | **Parler sous la colère** | Paroles regrettées, blessures |
 | **Prendre des décisions sous la colère** | Divorce prononcé, démission, rupture |
-| **Punir sous la colère** | Injustice, traumatisme |
+| **Punir sous la colère** | Injustice |
 | **Conduire sous la colère** | Accidents, danger |
 
 ---
 
 ## ❓ Questions Fréquentes
 
-### « La colère est-elle toujours haram ? »
+### « La colère est-elle toujours interdite ? »
 
-| Type de Colère | Statut |
-|----------------|--------|
-| **Pour Allah** (غضب لله) | ✅ Permise, parfois obligatoire |
-| **Pour l'ego** (غضب للنفس) | ⚠️ À éviter, souvent blâmable |
-| **Incontrôlée** | ❌ Interdite si elle mène au péché |
+Non. Le Prophète ﷺ ne s'est jamais vengé pour lui-même, mais il punissait pour Allah quand un interdit était transgressé (al-Bukhārī 6126). Ce que vise le hadith, c'est la colère pour soi, et surtout **obéir à sa colère**.
 
-> Le Prophète ﷺ se mettait en colère quand les limites d'Allah étaient transgressées, mais jamais pour lui-même.
+### « Comment savoir si ma colère est pour Allah ou pour moi ? »
 
-### « Comment savoir si ma colère est pour Allah ou pour mon ego ? »
-
-| Test | Pour Allah | Pour l'ego |
+| Test | Pour Allah | Pour moi |
 |------|-----------|-----------|
 | **Cause** | Péché, injustice envers autrui | Offense personnelle |
-| **Réaction** | Calme, constructive | Explosive, destructrice |
+| **Réaction** | Calme, juste | Explosive, injuste |
 | **Après** | Paix intérieure | Regret, honte |
 
 ### « Comment gérer une colère intense sur le moment ? »
 
 | Étape | Action |
 |-------|--------|
-| 1️⃣ | **STOP** : ne dis rien, ne fais rien |
-| 2️⃣ | **Respire** : 3 grandes respirations |
-| 3️⃣ | **Istiʿadha** : أَعُوذُ بِاللهِ مِنَ الشَّيْطَانِ الرَّجِيمِ |
-| 4️⃣ | **Bouge** : assieds-toi ou sors |
-| 5️⃣ | **Tais-toi** : attends que la colère retombe avant de parler |
+| 1️⃣ | **Ne dis rien, ne fais rien** : ne pas obéir à la colère |
+| 2️⃣ | **Isti'ādha** : أَعُوذُ بِاللهِ مِنَ الشَّيْطَانِ الرَّجِيمِ |
+| 3️⃣ | **Attends** que la colère « se taise » avant de parler |
 
 ---
 
@@ -361,10 +309,10 @@ Deux hommes s'insultaient devant le Prophète ﷺ ; l'un d'eux avait le visage r
 | Jour | Action |
 |------|--------|
 | **Jour 1** | Identifie ce qui te met le plus en colère |
-| **Jour 2** | Pratique la technique STOP à chaque irritation |
-| **Jour 3** | Dis « a‘ûdhu billâhi mina sh-shayṭâni r-rajîm » dès que tu sens la colère monter |
+| **Jour 2** | À chaque irritation, ne dis rien pendant une minute |
+| **Jour 3** | Dis « a'ûdhu billâhi mina sh-shayṭâni r-rajîm » dès que tu sens la colère monter |
 | **Jour 4** | Note chaque fois que tu réussis à te contrôler |
-| **Jour 5** | Pratique l'empathie : pourquoi l'autre agit-il ainsi ? |
+| **Jour 5** | Demande-toi : pourquoi l'autre agit-il ainsi ? |
 | **Jour 6** | Pardonne à quelqu'un qui t'a blessé |
 | **Jour 7** | Évalue : combien de conflits évités cette semaine ? |
 
@@ -377,11 +325,11 @@ Deux hommes s'insultaient devant le Prophète ﷺ ; l'un d'eux avait le visage r
 
 ### 📝 Invocation
 
-> **اللَّهُمَّ إِنِّي أَسْأَلُكَ كَلِمَةَ الْحَقِّ فِي الْغَضَبِ وَالرِّضَا**
+> **وَأَسْأَلُكَ كَلِمَةَ الْحَقِّ فِي الرِّضَا وَالْغَضَبِ**
 >
-> *« Ô Allah, je Te demande la parole de vérité dans la colère et la satisfaction. »*
+> *« Et je Te demande la parole de vérité dans la satisfaction comme dans la colère. »*
 >
-> — **[An-Nasa'i]**
+> — **[An-Nasa'i (1305)]**
 
 ---
 
@@ -389,12 +337,12 @@ Deux hommes s'insultaient devant le Prophète ﷺ ; l'un d'eux avait le visage r
 
 | # | Point Clé |
 |---|-----------|
-| 1️⃣ | « Ne te mets pas en colère » englobe le bien du dunya et de l'akhira |
-| 2️⃣ | La répétition montre l'importance et la suffisance du conseil |
-| 3️⃣ | La colère est la source de nombreux péchés et problèmes |
-| 4️⃣ | Le vrai fort est celui qui se domine au moment de la colère |
-| 5️⃣ | Des remèdes prophétiques existent : istiʿadha, changer de position, se taire |
-| 6️⃣ | La colère pour Allah est permise, celle pour l'ego est à éviter |
+| 1️⃣ | « Ne te mets pas en colère » : un conseil court, pour être retenu |
+| 2️⃣ | Deux sens : acquérir un caractère qui prévient la colère, et ne pas obéir à la colère |
+| 3️⃣ | La colère rassemble tout le mal, a compris un Compagnon |
+| 4️⃣ | Le vrai fort est celui qui se maîtrise au moment de la colère |
+| 5️⃣ | Remède enseigné : chercher refuge auprès d'Allah contre le Diable |
+| 6️⃣ | La colère pour Allah est louable ; la colère pour soi est celle qu'il faut dompter |
 
 ---
 
@@ -402,12 +350,9 @@ Deux hommes s'insultaient devant le Prophète ﷺ ; l'un d'eux avait le visage r
 
 | Ouvrage | Auteur |
 |---------|--------|
-| **Sahih Al-Bukhari** | Imam Al-Bukhari |
-| **Fath Al-Bari** | Ibn Hajar Al-'Asqalani |
+| **Sahih Al-Bukhari** — n° 6114, 6115, 6116, 6126 | Imam Al-Bukhari |
 | **Jami' Al-'Ulum wal-Hikam** | Ibn Rajab Al-Hanbali |
-| **Riyad As-Salihin** | Imam An-Nawawi |
-| **Al-Fawa'id** | Ibn Al-Qayyim |
-| **Sunan Abu Dawud** | Imam Abu Dawud |
+| **Sunan At-Tirmidhi** — n° 2020 | Imam At-Tirmidhi |
 
 ---
 
