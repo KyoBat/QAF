@@ -14,9 +14,9 @@ export const mustalahHadithMeta: CourseMeta = {
     en: 'Mustalah al-Hadith — Hadith Sciences',
   },
   description: {
-    fr: '7 leçons pour maîtriser les sciences du Hadith : classification, chaîne de transmission, recueils majeurs, méthodologie de vérification, et les grandes figures de cette discipline.',
-    ar: '7 دروس لإتقان علوم الحديث: التصنيف، الإسناد، الكتب الستة، منهجية التحقق، وأعلام هذا العلم.',
-    en: '7 lessons to master Hadith sciences: classification, chain of transmission, major collections, verification methodology, and key figures of this discipline.',
+    fr: '7 leçons pour découvrir les sciences du hadith à partir de leurs ouvrages de référence (Ibn as-Salah, Ibn Hajar, l\'introduction du Sahih de Muslim) : classement des hadiths, chaîne de transmission, six recueils, vérification d\'un hadith, hadiths fabriqués et femmes savantes.',
+    ar: '7 دروس للتعرف على علوم الحديث من مصادرها (ابن الصلاح، ابن حجر، مقدمة صحيح مسلم): تقسيم الحديث، الإسناد، الكتب الستة، التحقق من الحديث، الأحاديث الموضوعة، والمحدِّثات من النساء.',
+    en: '7 lessons introducing the hadith sciences from their reference works (Ibn as-Salah, Ibn Hajar, the introduction to Sahih Muslim): classifying hadiths, the chain of transmission, the six collections, verifying a hadith, fabricated hadiths and women scholars.',
   },
   category: 'hadith',
   level: 'intermediate',
@@ -28,5 +28,5 @@ export const mustalahHadithMeta: CourseMeta = {
   published: true,
   resources: [],
   createdAt: '2026-02-01T00:00:00.000Z',
-  updatedAt: '2026-02-01T00:00:00.000Z',
+  updatedAt: '2026-12-07T00:00:00.000Z',
 }

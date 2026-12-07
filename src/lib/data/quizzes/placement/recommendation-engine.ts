@@ -350,11 +350,11 @@ const coursesCatalog: CourseRecommendation[] = [
 
   // Hadith
   {
-    courseSlug: 'sciences-hadith',
+    courseSlug: 'mustalah-hadith',
     title: {
-      fr: 'Sciences du Hadith',
-      ar: 'علوم الحديث',
-      en: 'Hadith Sciences',
+      fr: 'Sciences du Hadith (Mustalah)',
+      ar: 'علوم الحديث (المصطلح)',
+      en: 'Hadith Sciences (Mustalah)',
     },
     priority: 'medium',
     reason: {
@@ -612,7 +612,7 @@ function generateLearningPath(
         ar: 'المرحلة 2: المستوى المتوسط',
         en: 'Phase 2: Intermediate Level',
       },
-      courses: ['seerah-module-3', 'seerah-module-4', 'sciences-hadith', 'fiqh-hajj'],
+      courses: ['seerah-module-3', 'seerah-module-4', 'mustalah-hadith', 'fiqh-hajj'],
       duration: '10-12 semaines',
       objectives: {
         fr: ['Approfondir la Seerah', 'Découvrir les sciences du hadith', 'Étudier le Hajj'],
@@ -662,7 +662,7 @@ function generateLearningPath(
         ar: 'المرحلة 2: العلوم المتقدمة',
         en: 'Phase 2: Advanced Sciences',
       },
-      courses: ['fiqh-muamalat', 'sciences-hadith'],
+      courses: ['fiqh-muamalat', 'mustalah-hadith'],
       duration: '8-10 semaines',
       objectives: {
         fr: ['Maîtriser les transactions', 'Approfondir les sciences du hadith'],
