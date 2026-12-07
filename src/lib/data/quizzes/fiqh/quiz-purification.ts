@@ -1,9 +1,11 @@
 /**
  * Quiz Fiqh - Purification (Tahara)
- * 
- * Ce quiz couvre les règles de purification :
- * types d'eau, impuretés, ablutions, ghusl, tayammum
- * 
+ *
+ * Ce quiz couvre les règles de purification du cours vérifié
+ * (bases-fiqh-ibadat-purification) : eau, impuretés, ablutions,
+ * ghusl, tayammum, menstrues, istinja.
+ * Chaque explication cite sa preuve (Coran, hadith numéroté, Muwaṭṭa').
+ *
  * Niveau : Débutant à Intermédiaire
  * Questions : 15
  */
@@ -29,13 +31,13 @@ const questions: Question[] = [
     ],
     correctAnswer: 1,
     explanation: {
-      fr: 'La Tahara comprend la purification de l\'impureté rituelle (hadath) par les ablutions ou le ghusl, et la purification des impuretés physiques (najasa) sur le corps, les vêtements et le lieu de prière.',
-      ar: 'الطهارة تشمل التطهر من الحدث بالوضوء أو الغسل، والتطهر من النجاسة الحسية على البدن والثياب ومكان الصلاة.',
-      en: 'Tahara includes purification from ritual impurity (hadath) through ablution or ghusl, and purification from physical impurities (najasa) on the body, clothes, and place of prayer.',
+      fr: 'La Tahara, c\'est lever l\'état d\'impureté rituelle (hadath) par les ablutions ou le bain, et enlever la souillure (najassa) du corps, du vêtement et du lieu de prière. « Aucune prière n\'est acceptée sans purification » (Muslim 224).',
+      ar: 'الطهارة رفع الحدث بالوضوء أو الغسل، وإزالة النجاسة عن البدن والثوب ومكان الصلاة. « لَا تُقْبَلُ صَلَاةٌ بِغَيْرِ طُهُورٍ » (مسلم 224).',
+      en: 'Tahara means lifting the state of ritual impurity (hadath) through ablution or the bath, and removing filth (najassa) from the body, clothing and place of prayer. "No prayer is accepted without purification" (Muslim 224).',
     },
     reference: {
       courseSlug: 'bases-fiqh-ibadat-purification',
-      lessonId: '001-introduction',
+      lessonId: '002-tahara',
     },
     points: 10,
     tags: ['fiqh', 'tahara', 'purification'],
@@ -45,21 +47,21 @@ const questions: Question[] = [
     type: 'single',
     difficulty: 'easy',
     question: {
-      fr: 'Combien y a-t-il de types principaux d\'eau selon le fiqh ?',
-      ar: 'كم نوعاً رئيسياً للماء في الفقه؟',
-      en: 'How many main types of water are there according to fiqh?',
+      fr: 'Des Compagnons naviguaient en mer avec peu d\'eau à boire. Avec quelle eau le Prophète ﷺ leur a-t-il permis de faire leurs ablutions ?',
+      ar: 'كان قوم يركبون البحر ومعهم قليل من الماء. بأيّ ماء أذن لهم النبي ﷺ أن يتوضؤوا؟',
+      en: 'Some Companions sailed the sea with little drinking water. With which water did the Prophet ﷺ allow them to perform ablution?',
     },
     options: [
-      { id: 'a', text: { fr: '2 types', ar: 'نوعان', en: '2 types' } },
-      { id: 'b', text: { fr: '3 types', ar: '3 أنواع', en: '3 types' } },
-      { id: 'c', text: { fr: '4 types', ar: '4 أنواع', en: '4 types' } },
-      { id: 'd', text: { fr: '5 types', ar: '5 أنواع', en: '5 types' } },
+      { id: 'a', text: { fr: 'Seulement l\'eau douce qu\'ils emportaient', ar: 'بالماء العذب الذي معهم فقط', en: 'Only the fresh water they carried' } },
+      { id: 'b', text: { fr: 'L\'eau de mer', ar: 'بماء البحر', en: 'Sea water' } },
+      { id: 'c', text: { fr: 'Aucune : le tayammum était obligatoire', ar: 'بلا ماء: يجب التيمم', en: 'None: tayammum was obligatory' } },
+      { id: 'd', text: { fr: 'L\'eau de pluie uniquement', ar: 'بماء المطر فقط', en: 'Rain water only' } },
     ],
-    correctAnswer: 0,
+    correctAnswer: 1,
     explanation: {
-      fr: 'Les savants distinguent principalement 2 types : l\'eau pure et purifiante (tahur) qui permet la purification, et l\'eau impure (najas) qui ne peut pas être utilisée. Certains ajoutent l\'eau "tahir" (pure mais non purifiante).',
-      ar: 'يميز العلماء نوعين رئيسيين: الماء الطهور الذي يصلح للتطهير، والماء النجس الذي لا يصلح. بعضهم يضيف الماء الطاهر (طاهر لكن غير مطهر).',
-      en: 'Scholars distinguish mainly 2 types: pure and purifying water (tahur) suitable for purification, and impure water (najas) that cannot be used. Some add "tahir" water (pure but not purifying).',
+      fr: 'Le Prophète ﷺ a dit de la mer : « Son eau est purifiante, et ses bêtes mortes sont licites » (Abu Dawud 83, At-Tirmidhi 69, Al-Muwaṭṭa\' 2, 10).',
+      ar: 'قال النبي ﷺ في البحر: « هُوَ الطَّهُورُ مَاؤُهُ، الْحِلُّ مَيْتَتُهُ » (أبو داود 83، الترمذي 69، الموطأ 2، 10).',
+      en: 'The Prophet ﷺ said of the sea: "Its water is purifying and its dead animals are lawful" (Abu Dawud 83, At-Tirmidhi 69, Al-Muwatta\' 2, 10).',
     },
     reference: {
       courseSlug: 'bases-fiqh-ibadat-purification',
@@ -73,21 +75,21 @@ const questions: Question[] = [
     type: 'single',
     difficulty: 'easy',
     question: {
-      fr: 'Combien de membres doit-on laver obligatoirement lors du wudu ?',
-      ar: 'كم عضواً يجب غسله في الوضوء؟',
-      en: 'How many body parts must be washed during wudu?',
+      fr: 'Quels membres le verset des ablutions (Al-Ma\'ida : 6) cite-t-il ?',
+      ar: 'ما الأعضاء المذكورة في آية الوضوء (المائدة: 6)؟',
+      en: 'Which body parts does the verse of ablution (Al-Ma\'ida: 6) mention?',
     },
     options: [
-      { id: 'a', text: { fr: '3 membres', ar: '3 أعضاء', en: '3 parts' } },
-      { id: 'b', text: { fr: '4 membres (+ essuyer la tête)', ar: '4 أعضاء (+ مسح الرأس)', en: '4 parts (+ wipe head)' } },
-      { id: 'c', text: { fr: '5 membres', ar: '5 أعضاء', en: '5 parts' } },
-      { id: 'd', text: { fr: '6 membres', ar: '6 أعضاء', en: '6 parts' } },
+      { id: 'a', text: { fr: 'Le visage, les mains jusqu\'aux coudes, la tête (mains mouillées) et les pieds jusqu\'aux chevilles', ar: 'الوجه، واليدان إلى المرفقين، والرأس (مسحًا)، والرجلان إلى الكعبين', en: 'The face, the hands up to the elbows, the head (wiped) and the feet up to the ankles' } },
+      { id: 'b', text: { fr: 'Le visage et les mains seulement', ar: 'الوجه واليدان فقط', en: 'The face and hands only' } },
+      { id: 'c', text: { fr: 'Les mains, la bouche et le nez', ar: 'اليدان والفم والأنف', en: 'The hands, mouth and nose' } },
+      { id: 'd', text: { fr: 'Tout le corps', ar: 'البدن كله', en: 'The whole body' } },
     ],
-    correctAnswer: 1,
+    correctAnswer: 0,
     explanation: {
-      fr: 'Les 4 obligations du wudu selon le Coran (5:6) : 1) Laver le visage, 2) Laver les mains jusqu\'aux coudes, 3) Essuyer la tête, 4) Laver les pieds jusqu\'aux chevilles.',
-      ar: 'فروض الوضوء الأربعة حسب القرآن (5:6): 1) غسل الوجه، 2) غسل اليدين إلى المرفقين، 3) مسح الرأس، 4) غسل الرجلين إلى الكعبين.',
-      en: 'The 4 wudu obligations according to Quran (5:6): 1) Wash the face, 2) Wash hands to elbows, 3) Wipe the head, 4) Wash feet to ankles.',
+      fr: '« Lavez vos visages et vos mains jusqu\'aux coudes; passez les mains mouillées sur vos têtes; et lavez-vous les pieds jusqu\'aux chevilles » (Al-Ma\'ida : 6). Laver tout le corps, c\'est le ghusl.',
+      ar: '﴿ فَاغْسِلُوا وُجُوهَكُمْ وَأَيْدِيَكُمْ إِلَى الْمَرَافِقِ وَامْسَحُوا بِرُءُوسِكُمْ وَأَرْجُلَكُمْ إِلَى الْكَعْبَيْنِ ﴾ (المائدة: 6). أما غسل البدن كله فهو الغسل.',
+      en: '"Wash your faces and your forearms to the elbows and wipe over your heads and wash your feet to the ankles" (Al-Ma\'ida: 6). Washing the whole body is ghusl.',
     },
     reference: {
       courseSlug: 'bases-fiqh-ibadat-purification',
@@ -101,9 +103,9 @@ const questions: Question[] = [
     type: 'boolean',
     difficulty: 'easy',
     question: {
-      fr: 'Le sang en petite quantité annule le wudu selon toutes les écoles.',
-      ar: 'الدم بكمية قليلة ينقض الوضوء عند جميع المذاهب.',
-      en: 'A small amount of blood invalidates wudu according to all schools.',
+      fr: 'Selon l\'imam Mālik, un saignement de nez annule les ablutions.',
+      ar: 'عند الإمام مالك، الرعاف ينقض الوضوء.',
+      en: 'According to Imam Malik, a nosebleed nullifies ablution.',
     },
     options: [
       { id: 'a', text: { fr: 'Vrai', ar: 'صحيح', en: 'True' } },
@@ -111,16 +113,16 @@ const questions: Question[] = [
     ],
     correctAnswer: false,
     explanation: {
-      fr: 'Il y a divergence : les Hanafis et Hanbalis considèrent que le sang abondant annule le wudu. Les Malikis et Shafi\'is considèrent que le sang ne l\'annule pas, sauf s\'il provient des voies naturelles.',
-      ar: 'هناك خلاف: الحنفية والحنابلة يرون أن الدم الكثير ينقض الوضوء. المالكية والشافعية يرون أن الدم لا ينقضه إلا من السبيلين.',
-      en: 'There\'s disagreement: Hanafis and Hanbalis consider abundant blood invalidates wudu. Malikis and Shafi\'is consider blood doesn\'t invalidate it, except from natural passages.',
+      fr: 'Mālik : « La règle chez nous est qu\'on ne fait pas les ablutions pour un saignement de nez, ni pour du sang, ni pour du pus ; on ne les fait que pour ce qui sort du sexe ou de l\'anus, ou pour le sommeil » (Al-Muwaṭṭa\' 2, 8).',
+      ar: 'قال مالك: « الأَمْرُ عِنْدَنَا أَنَّهُ لاَ يَتَوَضَّأُ مِنْ رُعَافٍ وَلاَ مِنْ دَمٍ وَلاَ مِنْ قَيْحٍ يَسِيلُ مِنَ الْجَسَدِ وَلاَ يَتَوَضَّأُ إِلاَّ مِنْ حَدَثٍ يَخْرُجُ مِنْ ذَكَرٍ أَوْ دُبُرٍ أَوْ نَوْمٍ » (الموطأ 2، 8).',
+      en: 'Malik: "The practice with us is that one does not perform ablution for a nosebleed, blood or pus; one only performs it for what comes out of the private part or the anus, or for sleep" (Al-Muwatta\' 2, 8).',
     },
     reference: {
       courseSlug: 'bases-fiqh-ibadat-purification',
       lessonId: '004-wudu',
     },
     points: 10,
-    tags: ['fiqh', 'wudu', 'nawaqid'],
+    tags: ['fiqh', 'wudu', 'nawaqid', 'maliki'],
   },
   {
     id: 'purif-q005',
@@ -135,13 +137,13 @@ const questions: Question[] = [
       { id: 'a', text: { fr: 'Les petites ablutions', ar: 'الوضوء', en: 'Minor ablution' } },
       { id: 'b', text: { fr: 'Le bain rituel complet du corps', ar: 'غسل البدن كاملاً', en: 'Complete ritual bath of the body' } },
       { id: 'c', text: { fr: 'L\'ablution sèche', ar: 'التيمم', en: 'Dry ablution' } },
-      { id: 'd', text: { fr: 'Le lavage des morts', ar: 'غسل الميت', en: 'Washing the dead' } },
+      { id: 'd', text: { fr: 'Le rinçage de la bouche', ar: 'المضمضة', en: 'Rinsing the mouth' } },
     ],
     correctAnswer: 1,
     explanation: {
-      fr: 'Le Ghusl est le bain rituel complet obligatoire après : la janaba (rapports ou éjaculation), les menstrues, les lochies, et recommandé pour le vendredi, les deux Aïd, l\'Ihram.',
-      ar: 'الغسل هو غسل البدن كاملاً، واجب بعد: الجنابة، الحيض، النفاس. ومستحب للجمعة والعيدين والإحرام.',
-      en: 'Ghusl is the complete ritual bath, obligatory after: janaba (intercourse or ejaculation), menstruation, post-partum bleeding. Recommended for Friday, both Eids, Ihram.',
+      fr: 'Le ghusl est le bain qui lève l\'impureté majeure. Il est obligatoire après l\'union conjugale, même sans éjaculation (Al-Bukhari 291, Muslim 348), après l\'émission de sperme (Al-Bukhari 282) et à la fin des menstrues (Al-Bukhari 325).',
+      ar: 'الغسل هو الاغتسال الذي يرفع الحدث الأكبر. ويجب بالجماع ولو بلا إنزال (البخاري 291، مسلم 348)، وبخروج المني (البخاري 282)، وبانقطاع الحيض (البخاري 325).',
+      en: 'Ghusl is the bath that lifts major impurity. It is obligatory after marital intercourse, even without ejaculation (Al-Bukhari 291, Muslim 348), after emission of semen (Al-Bukhari 282) and at the end of menstruation (Al-Bukhari 325).',
     },
     reference: {
       courseSlug: 'bases-fiqh-ibadat-purification',
@@ -169,9 +171,9 @@ const questions: Question[] = [
     ],
     correctAnswer: 0,
     explanation: {
-      fr: 'Hadath Akbar (grande impureté rituelle) : janaba, menstrues, lochies - nécessite le ghusl. Hadath Asghar (petite impureté) : ce qui sort des voies naturelles, sommeil profond, etc. - nécessite le wudu.',
-      ar: 'الحدث الأكبر: الجنابة، الحيض، النفاس - يوجب الغسل. الحدث الأصغر: ما خرج من السبيلين، النوم العميق، إلخ - يوجب الوضوء.',
-      en: 'Hadath Akbar (major ritual impurity): janaba, menstruation, postpartum - requires ghusl. Hadath Asghar (minor impurity): what exits from natural passages, deep sleep, etc. - requires wudu.',
+      fr: 'Le hadath akbar (janaba, fin des menstrues) se lève par le bain : « Et si vous êtes pollués « junub », alors purifiez-vous (par un bain) » (Al-Ma\'ida : 6). Le hadath asghar (vents, urine, selles, sommeil) se lève par les ablutions : « La prière de celui qui a eu un hadath n\'est pas acceptée tant qu\'il n\'a pas fait ses ablutions » (Al-Bukhari 135).',
+      ar: 'الحدث الأكبر (الجنابة وانقطاع الحيض) يُرفع بالغسل: ﴿ وَإِنْ كُنْتُمْ جُنُبًا فَاطَّهَّرُوا ﴾ (المائدة: 6). والحدث الأصغر (الريح والبول والغائط والنوم) يُرفع بالوضوء: « لاَ تُقْبَلُ صَلاَةُ مَنْ أَحْدَثَ حَتَّى يَتَوَضَّأَ » (البخاري 135).',
+      en: 'Hadath akbar (janabah, end of menstruation) is lifted by the bath: "And if you are in a state of janabah, then purify yourselves" (Al-Ma\'ida: 6). Hadath asghar (wind, urine, stools, sleep) is lifted by ablution: "The prayer of one who has a hadath is not accepted until he performs ablution" (Al-Bukhari 135).',
     },
     reference: {
       courseSlug: 'bases-fiqh-ibadat-purification',
@@ -191,15 +193,15 @@ const questions: Question[] = [
     },
     options: [
       { id: 'a', text: { fr: 'Ablution avec du sable, toujours permis', ar: 'وضوء بالرمل، مباح دائماً', en: 'Ablution with sand, always permitted' } },
-      { id: 'b', text: { fr: 'Ablution sèche avec terre pure, en cas d\'absence d\'eau ou d\'incapacité', ar: 'طهارة بالتراب الطاهر، عند فقد الماء أو العجز', en: 'Dry ablution with pure earth, when water is absent or unable to use' } },
+      { id: 'b', text: { fr: 'Purification avec la terre pure, quand on ne trouve pas d\'eau ou en cas de maladie', ar: 'طهارة بالصعيد الطيب، عند فقد الماء أو المرض', en: 'Purification with clean earth, when no water is found or in case of illness' } },
       { id: 'c', text: { fr: 'Lavage avec de l\'huile', ar: 'غسل بالزيت', en: 'Washing with oil' } },
       { id: 'd', text: { fr: 'Prière sans ablution', ar: 'صلاة بدون طهارة', en: 'Prayer without ablution' } },
     ],
     correctAnswer: 1,
     explanation: {
-      fr: 'Le Tayammum est la purification avec de la terre pure (sa\'id tahir) quand l\'eau est absente, insuffisante, ou qu\'on ne peut l\'utiliser (maladie, froid extrême). On frappe la terre et on essuie le visage et les mains.',
-      ar: 'التيمم طهارة بالصعيد الطاهر عند فقد الماء أو قلته أو العجز عن استعماله (مرض، برد شديد). يُضرب بالتراب ويُمسح الوجه والكفان.',
-      en: 'Tayammum is purification with pure earth (sa\'id tahir) when water is absent, insufficient, or unable to use (illness, extreme cold). One strikes the earth and wipes face and hands.',
+      fr: '« Mais si vous êtes malades [...] et que vous ne trouviez pas d\'eau, alors recourez à la terre pure, passez-en sur vos visages et vos mains » (Al-Ma\'ida : 6). Il vaut aussi pour l\'impureté majeure : « Prends la terre : elle te suffit » (Al-Bukhari 344).',
+      ar: '﴿ وَإِنْ كُنْتُمْ مَرْضَىٰ [...] فَلَمْ تَجِدُوا مَاءً فَتَيَمَّمُوا صَعِيدًا طَيِّبًا فَامْسَحُوا بِوُجُوهِكُمْ وَأَيْدِيكُمْ مِنْهُ ﴾ (المائدة: 6). ويجزئ عن الحدث الأكبر: « عَلَيْكَ بِالصَّعِيدِ، فَإِنَّهُ يَكْفِيكَ » (البخاري 344).',
+      en: '"But if you are ill [...] and do not find water, then seek clean earth and wipe over your faces and hands with it" (Al-Ma\'ida: 6). It is also valid for major impurity: "Use the earth: it is enough for you" (Al-Bukhari 344).',
     },
     reference: {
       courseSlug: 'bases-fiqh-ibadat-purification',
@@ -213,21 +215,21 @@ const questions: Question[] = [
     type: 'single',
     difficulty: 'medium',
     question: {
-      fr: 'Quelles sont les impuretés (najasa) sur lesquelles tous les savants s\'accordent ?',
-      ar: 'ما النجاسات التي اتفق عليها العلماء؟',
-      en: 'What are the impurities (najasa) upon which all scholars agree?',
+      fr: 'Laquelle de ces réponses ne cite que des souillures (najassa) mentionnées par les hadiths ?',
+      ar: 'أيّ هذه الأجوبة لا يذكر إلا نجاسات وردت في الأحاديث؟',
+      en: 'Which of these answers lists only impurities (najassa) mentioned in the hadiths?',
     },
     options: [
-      { id: 'a', text: { fr: 'Urine, excréments, sang menstruel, chair de porc, vin', ar: 'البول، الغائط، دم الحيض، لحم الخنزير، الخمر', en: 'Urine, feces, menstrual blood, pork, wine' } },
-      { id: 'b', text: { fr: 'Seulement l\'urine et les excréments', ar: 'البول والغائط فقط', en: 'Only urine and feces' } },
-      { id: 'c', text: { fr: 'Seulement le sang', ar: 'الدم فقط', en: 'Only blood' } },
-      { id: 'd', text: { fr: 'Rien n\'est impur', ar: 'لا شيء نجس', en: 'Nothing is impure' } },
+      { id: 'a', text: { fr: 'L\'urine, le crottin, le madhy et le sang des menstrues', ar: 'البول والروث والمذي ودم الحيض', en: 'Urine, dung, madhy and menstrual blood' } },
+      { id: 'b', text: { fr: 'La sueur de celui qui est en état de janaba', ar: 'عرق الجنب', en: 'The sweat of one in a state of janabah' } },
+      { id: 'c', text: { fr: 'Le croyant en état de janaba', ar: 'المؤمن إذا كان جنبًا', en: 'The believer in a state of janabah' } },
+      { id: 'd', text: { fr: 'L\'eau de mer', ar: 'ماء البحر', en: 'Sea water' } },
     ],
     correctAnswer: 0,
     explanation: {
-      fr: 'Les najassat unanimes incluent : urine et excréments humains, sang menstruel, chair de porc et ses dérivés, vin (khamr). D\'autres font l\'objet de divergence (sang ordinaire, chien, etc.).',
-      ar: 'النجاسات المتفق عليها: بول وغائط الإنسان، دم الحيض، لحم الخنزير ومشتقاته، الخمر. وهناك خلاف في غيرها (الدم العادي، الكلب، إلخ).',
-      en: 'Unanimously agreed najassat include: human urine and feces, menstrual blood, pork and its derivatives, wine (khamr). Others are disputed (regular blood, dog, etc.).',
+      fr: 'L\'urine (Al-Bukhari 220), le crottin, « c\'est une souillure » (Al-Bukhari 156), le madhy (Al-Bukhari 269) et le sang des menstrues (Al-Bukhari 227). En revanche : « Le croyant ne devient pas impur » (Al-Bukhari 283) ; Ibn \'Umar priait dans le vêtement où il avait transpiré en état de janaba (Al-Muwaṭṭa\' 2, 87) ; l\'eau de mer est purifiante (Abu Dawud 83).',
+      ar: 'البول (البخاري 220)، والروث: « هَذَا رِكْسٌ » (البخاري 156)، والمذي (البخاري 269)، ودم الحيض (البخاري 227). أما المؤمن: « سُبْحَانَ اللَّهِ، إِنَّ الْمُؤْمِنَ لاَ يَنْجُسُ » (البخاري 283)، وكان ابن عمر « يَعْرَقُ فِي الثَّوْبِ وَهُوَ جُنُبٌ ثُمَّ يُصَلِّي فِيهِ » (الموطأ 2، 87)، وماء البحر طهور (أبو داود 83).',
+      en: 'Urine (Al-Bukhari 220), dung, "it is filth" (Al-Bukhari 156), madhy (Al-Bukhari 269) and menstrual blood (Al-Bukhari 227). On the other hand: "The believer does not become impure" (Al-Bukhari 283); Ibn \'Umar prayed in the garment he had sweated in while in janabah (Al-Muwatta\' 2, 87); sea water is purifying (Abu Dawud 83).',
     },
     reference: {
       courseSlug: 'bases-fiqh-ibadat-purification',
@@ -241,21 +243,21 @@ const questions: Question[] = [
     type: 'single',
     difficulty: 'medium',
     question: {
-      fr: 'Comment purifie-t-on un vêtement souillé par de l\'urine ?',
-      ar: 'كيف تُطهَّر الثياب المتنجسة بالبول؟',
-      en: 'How does one purify clothing soiled by urine?',
+      fr: 'Comment purifie-t-on un endroit souillé par de l\'urine ?',
+      ar: 'كيف يُطهَّر الموضع الذي أصابه البول؟',
+      en: 'How does one purify a spot soiled by urine?',
     },
     options: [
-      { id: 'a', text: { fr: 'En le séchant au soleil', ar: 'بتجفيفها في الشمس', en: 'By drying in the sun' } },
-      { id: 'b', text: { fr: 'En le lavant à l\'eau jusqu\'à disparition de la trace', ar: 'بغسلها بالماء حتى زوال الأثر', en: 'By washing with water until trace disappears' } },
-      { id: 'c', text: { fr: 'En le jetant', ar: 'بالتخلص منها', en: 'By throwing it away' } },
+      { id: 'a', text: { fr: 'En le séchant au soleil', ar: 'بتجفيفه في الشمس', en: 'By drying it in the sun' } },
+      { id: 'b', text: { fr: 'En versant de l\'eau dessus', ar: 'بصبّ الماء عليه', en: 'By pouring water over it' } },
+      { id: 'c', text: { fr: 'En le jetant', ar: 'بالتخلص منه', en: 'By throwing it away' } },
       { id: 'd', text: { fr: 'En récitant des invocations', ar: 'بالدعاء', en: 'By reciting invocations' } },
     ],
     correctAnswer: 1,
     explanation: {
-      fr: 'La purification de la najasa se fait par l\'eau. On lave jusqu\'à disparition de l\'odeur, la couleur et le goût de l\'impureté. Pour l\'urine de bébé garçon (non sevré), l\'aspersion suffit selon certains.',
-      ar: 'تطهير النجاسة بالماء. يُغسل حتى زوال الرائحة واللون والطعم. بول الغلام الرضيع يكفي فيه النضح عند بعضهم.',
-      en: 'Purification of najasa is done with water. One washes until smell, color, and taste disappear. For baby boy\'s urine (not weaned), sprinkling suffices according to some.',
+      fr: 'Le Prophète ﷺ fit verser un seau d\'eau sur l\'urine du Bédouin dans la mosquée : « vous avez été envoyés pour faciliter, non pour compliquer » (Al-Bukhari 220). Pour le nourrisson qui ne mange pas encore, il versa de l\'eau sur son urine (Al-Bukhari 222), ou l\'aspergea sans la laver (Al-Bukhari 223).',
+      ar: 'أمر النبي ﷺ بصبّ دلو من ماء على بول الأعرابي في المسجد: « فَإِنَّمَا بُعِثْتُمْ مُيَسِّرِينَ، وَلَمْ تُبْعَثُوا مُعَسِّرِينَ » (البخاري 220). وفي الرضيع الذي لم يأكل الطعام: « فَدَعَا بِمَاءٍ فَأَتْبَعَهُ إِيَّاهُ » (البخاري 222)، و« فَدَعَا بِمَاءٍ فَنَضَحَهُ وَلَمْ يَغْسِلْهُ » (البخاري 223).',
+      en: 'The Prophet ﷺ had a bucket of water poured over the Bedouin\'s urine in the mosque: "you have been sent to make things easy, not to make them difficult" (Al-Bukhari 220). For an infant not yet eating food, he poured water over the urine (Al-Bukhari 222), or sprinkled it without washing it (Al-Bukhari 223).',
     },
     reference: {
       courseSlug: 'bases-fiqh-ibadat-purification',
@@ -274,16 +276,16 @@ const questions: Question[] = [
       en: 'What is "Masah \'ala al-Khuffayn"?',
     },
     options: [
-      { id: 'a', text: { fr: 'L\'essuyage sur les chaussettes/chaussures au lieu de laver les pieds', ar: 'المسح على الجوارب/الخفاف بدل غسل القدمين', en: 'Wiping over socks/shoes instead of washing feet' } },
+      { id: 'a', text: { fr: 'Passer les mains mouillées sur les khuffs (chaussons de cuir) au lieu de laver les pieds', ar: 'إمرار اليدين المبلولتين على الخفين بدل غسل القدمين', en: 'Wiping wet hands over the khuffs (leather socks) instead of washing the feet' } },
       { id: 'b', text: { fr: 'Essuyer la tête', ar: 'مسح الرأس', en: 'Wiping the head' } },
       { id: 'c', text: { fr: 'Laver les mains', ar: 'غسل اليدين', en: 'Washing hands' } },
       { id: 'd', text: { fr: 'Le tayammum', ar: 'التيمم', en: 'Tayammum' } },
     ],
     correctAnswer: 0,
     explanation: {
-      fr: 'C\'est la permission d\'essuyer sur les chaussettes épaisses (khuff) au lieu de laver les pieds lors du wudu. Conditions : les avoir mises en état de pureté. Durée : 1 jour pour résident, 3 jours pour voyageur.',
-      ar: 'هو رخصة المسح على الجوارب الصفيقة (الخفاف) بدل غسل القدمين. شروطه: لبسها على طهارة. مدته: يوم للمقيم، ثلاثة أيام للمسافر.',
-      en: 'It\'s the permission to wipe over thick socks (khuff) instead of washing feet during wudu. Conditions: wearing them in state of purity. Duration: 1 day for resident, 3 days for traveler.',
+      fr: 'Condition : les avoir enfilés en état de pureté, « je les ai enfilés alors que mes pieds étaient purs » (Al-Bukhari 206). Durée : « trois jours et leurs nuits pour le voyageur, un jour et une nuit pour le résident » (Muslim 276).',
+      ar: 'شرطه لبسهما على طهارة: « دَعْهُمَا، فَإِنِّي أَدْخَلْتُهُمَا طَاهِرَتَيْنِ » (البخاري 206). ومدته: « ثَلاَثَةَ أَيَّامٍ وَلَيَالِيَهُنَّ لِلْمُسَافِرِ وَيَوْمًا وَلَيْلَةً لِلْمُقِيمِ » (مسلم 276).',
+      en: 'Condition: having put them on in a state of purity, "I put them on while my feet were pure" (Al-Bukhari 206). Duration: "three days and their nights for the traveller, and one day and one night for the resident" (Muslim 276).',
     },
     reference: {
       courseSlug: 'bases-fiqh-ibadat-purification',
@@ -297,28 +299,28 @@ const questions: Question[] = [
     type: 'single',
     difficulty: 'medium',
     question: {
-      fr: 'Quels sont les piliers (arkan) obligatoires du ghusl ?',
-      ar: 'ما هي أركان الغسل الواجبة؟',
-      en: 'What are the obligatory pillars (arkan) of ghusl?',
+      fr: 'Comment le Prophète ﷺ commençait-il le bain de la janaba ?',
+      ar: 'بماذا كان النبي ﷺ يبدأ غسل الجنابة؟',
+      en: 'How did the Prophet ﷺ begin the bath of janabah?',
     },
     options: [
-      { id: 'a', text: { fr: 'Intention et lavage de tout le corps avec l\'eau', ar: 'النية وتعميم الماء على جميع البدن', en: 'Intention and washing entire body with water' } },
-      { id: 'b', text: { fr: 'Faire le wudu d\'abord', ar: 'الوضوء أولاً', en: 'Doing wudu first' } },
-      { id: 'c', text: { fr: 'Réciter des sourates', ar: 'قراءة السور', en: 'Reciting surahs' } },
-      { id: 'd', text: { fr: 'Se frotter trois fois', ar: 'الدلك ثلاث مرات', en: 'Rubbing three times' } },
+      { id: 'a', text: { fr: 'Il se lavait les mains, lavait ses parties intimes, puis faisait ses ablutions comme pour la prière', ar: 'يغسل يديه، ثم فرجه، ثم يتوضأ وضوءه للصلاة', en: 'He washed his hands, washed his private parts, then performed ablution as for prayer' } },
+      { id: 'b', text: { fr: 'Il commençait par laver ses pieds', ar: 'يبدأ بغسل رجليه', en: 'He began by washing his feet' } },
+      { id: 'c', text: { fr: 'Il versait l\'eau sur sa tête sans rien d\'autre', ar: 'يصبّ الماء على رأسه فقط', en: 'He poured water over his head and nothing else' } },
+      { id: 'd', text: { fr: 'Il faisait d\'abord le tayammum', ar: 'يتيمم أولًا', en: 'He first performed tayammum' } },
     ],
     correctAnswer: 0,
     explanation: {
-      fr: 'Les piliers du ghusl sont : 1) La niyya (intention), 2) Faire parvenir l\'eau à tout le corps (y compris cheveux et peau). Le wudu avant est sunna, pas obligatoire.',
-      ar: 'أركان الغسل: 1) النية، 2) تعميم الماء على جميع البدن (بما فيه الشعر والجلد). الوضوء قبله سنة لا واجب.',
-      en: 'Ghusl pillars are: 1) Niyya (intention), 2) Making water reach entire body (including hair and skin). Wudu before is sunnah, not obligatory.',
+      fr: '\'Aisha : il commençait par se laver les mains, versait l\'eau de la main droite sur la gauche et lavait ses parties intimes, puis faisait ses ablutions comme pour la prière ; ensuite il faisait pénétrer l\'eau jusqu\'à la racine des cheveux, versait trois poignées sur sa tête, répandait l\'eau sur le reste du corps et lavait enfin ses pieds (Al-Bukhari 248, Muslim 316).',
+      ar: 'قالت عائشة: كان إذا اغتسل من الجنابة يبدأ فيغسل يديه، ثم يفرغ بيمينه على شماله فيغسل فرجه، ثم يتوضأ وضوءه للصلاة، ثم يُدخل أصابعه في أصول الشعر، ثم يحفن على رأسه ثلاث حفنات، ثم يفيض على سائر جسده، ثم يغسل رجليه (البخاري 248، مسلم 316).',
+      en: '\'Aisha: he began by washing his hands, poured water with his right hand onto his left and washed his private parts, then performed ablution as for prayer; then he ran water into the roots of his hair, poured three handfuls over his head, poured water over the rest of his body and finally washed his feet (Al-Bukhari 248, Muslim 316).',
     },
     reference: {
       courseSlug: 'bases-fiqh-ibadat-purification',
       lessonId: '005-ghusl',
     },
     points: 15,
-    tags: ['fiqh', 'ghusl', 'arkan'],
+    tags: ['fiqh', 'ghusl', 'sunnah'],
   },
 
   // --- Questions Difficiles (4) ---
@@ -327,49 +329,49 @@ const questions: Question[] = [
     type: 'single',
     difficulty: 'hard',
     question: {
-      fr: 'Quelle est la quantité minimale d\'eau (Qullatayn) qui ne devient pas impure par le contact avec une najasa ?',
-      ar: 'ما هو الحد الأدنى من الماء (القُلَّتين) الذي لا ينجس بملاقاة النجاسة؟',
-      en: 'What is the minimum quantity of water (Qullatayn) that doesn\'t become impure by contact with najasa?',
+      fr: 'Selon l\'imam Mālik, comment fait-on le tayammum ?',
+      ar: 'كيف التيمم عند الإمام مالك؟',
+      en: 'According to Imam Malik, how is tayammum performed?',
     },
     options: [
-      { id: 'a', text: { fr: 'Environ 190-216 litres (selon les écoles)', ar: 'حوالي 190-216 لتراً (حسب المذاهب)', en: 'About 190-216 liters (according to schools)' } },
-      { id: 'b', text: { fr: '1 litre', ar: 'لتر واحد', en: '1 liter' } },
-      { id: 'c', text: { fr: '10 litres', ar: '10 لترات', en: '10 liters' } },
-      { id: 'd', text: { fr: 'Aucune quantité minimale', ar: 'لا حد أدنى', en: 'No minimum quantity' } },
+      { id: 'a', text: { fr: 'Une frappe pour le visage et une pour les mains, en les essuyant jusqu\'aux coudes', ar: 'ضربة للوجه وضربة لليدين، ويمسحهما إلى المرفقين', en: 'One strike for the face and one for the hands, wiping them up to the elbows' } },
+      { id: 'b', text: { fr: 'Trois frappes, une pour chaque membre', ar: 'ثلاث ضربات، لكل عضو ضربة', en: 'Three strikes, one for each body part' } },
+      { id: 'c', text: { fr: 'On essuie seulement le visage', ar: 'يمسح الوجه فقط', en: 'One wipes only the face' } },
+      { id: 'd', text: { fr: 'On se roule dans la terre', ar: 'يتمرّغ في التراب', en: 'One rolls in the earth' } },
     ],
     correctAnswer: 0,
     explanation: {
-      fr: 'Le hadith mentionne "Qullatayn" (deux jarres). Les savants ont estimé cela à environ 190-216 litres. Si l\'eau atteint cette quantité et que la najasa n\'a pas changé ses propriétés (couleur, odeur, goût), elle reste pure.',
-      ar: 'الحديث يذكر "القُلَّتين". قدّرها العلماء بحوالي 190-216 لتراً. إذا بلغ الماء هذا القدر ولم تغير النجاسة أوصافه (اللون، الرائحة، الطعم)، يبقى طاهراً.',
-      en: 'The hadith mentions "Qullatayn" (two large jars). Scholars estimated this at about 190-216 liters. If water reaches this quantity and najasa hasn\'t changed its properties (color, smell, taste), it remains pure.',
+      fr: 'Mālik : « On frappe une fois pour le visage et une fois pour les mains, et on les essuie jusqu\'aux coudes » (Al-Muwaṭṭa\' 2, 91) ; Ibn \'Umar faisait ainsi (2, 90). Le hadith de \'Ammar décrit une seule frappe pour le visage et les mains, et montre qu\'il était inutile de se rouler dans la terre (Al-Bukhari 338, Muslim 368).',
+      ar: 'قال مالك: « يَضْرِبُ ضَرْبَةً لِلْوَجْهِ وَضَرْبَةً لِلْيَدَيْنِ وَيَمْسَحُهُمَا إِلَى الْمِرْفَقَيْنِ » (الموطأ 2، 91)، وهكذا كان يفعل ابن عمر (الموطأ 2، 90). وفي حديث عمار ضربة واحدة للوجه والكفين، وأنه لم يكن يحتاج إلى التمرّغ: « إِنَّمَا كَانَ يَكْفِيكَ هَكَذَا » (البخاري 338، مسلم 368).',
+      en: 'Malik: "One strikes once for the face and once for the hands, and wipes them up to the elbows" (Al-Muwatta\' 2, 91); Ibn \'Umar did so (2, 90). The hadith of \'Ammar describes a single strike for the face and hands, and shows that rolling in the earth was unnecessary (Al-Bukhari 338, Muslim 368).',
     },
     reference: {
       courseSlug: 'bases-fiqh-ibadat-purification',
-      lessonId: '002-tahara',
+      lessonId: '006-tayammum',
     },
     points: 20,
-    tags: ['fiqh', 'water', 'qullatayn'],
+    tags: ['fiqh', 'tayammum', 'maliki'],
   },
   {
     id: 'purif-q013',
     type: 'single',
     difficulty: 'hard',
     question: {
-      fr: 'Selon les Malikis, quelle est la particularité concernant l\'eau utilisée (ma\' musta\'mal) ?',
-      ar: 'عند المالكية، ما خصوصية الماء المستعمل؟',
-      en: 'According to Malikis, what is the ruling on used water (ma\' musta\'mal)?',
+      fr: 'Un homme en état de janaba plonge par distraction le doigt dans l\'eau préparée pour son bain. Que répond Mālik ?',
+      ar: 'جنبٌ أدخل إصبعه سهوًا في الماء المعدّ لغسله. بماذا أجاب مالك؟',
+      en: 'A man in a state of janabah absent-mindedly dips his finger into the water prepared for his bath. What does Malik answer?',
     },
     options: [
-      { id: 'a', text: { fr: 'Elle est impure', ar: 'نجس', en: 'It is impure' } },
-      { id: 'b', text: { fr: 'Elle reste pure et purifiante (tahur)', ar: 'يبقى طاهراً مطهراً (طهور)', en: 'It remains pure and purifying (tahur)' } },
-      { id: 'c', text: { fr: 'Elle est pure mais non purifiante', ar: 'طاهر غير مطهر', en: 'Pure but not purifying' } },
-      { id: 'd', text: { fr: 'Elle devient automatiquement najas', ar: 'يصير نجساً تلقائياً', en: 'It automatically becomes najas' } },
+      { id: 'a', text: { fr: 'L\'eau devient impure dans tous les cas', ar: 'ينجس الماء في كل حال', en: 'The water becomes impure in every case' } },
+      { id: 'b', text: { fr: 'Si son doigt n\'a touché aucune saleté, l\'eau ne devient pas impure', ar: 'إن لم يكن أصاب إصبعه أذى فلا ينجس الماء', en: 'If no filth was on his finger, the water does not become impure' } },
+      { id: 'c', text: { fr: 'Il doit jeter l\'eau et faire le tayammum', ar: 'يريق الماء ويتيمم', en: 'He must pour the water away and perform tayammum' } },
+      { id: 'd', text: { fr: 'Il doit d\'abord faire ses ablutions', ar: 'يتوضأ أولًا', en: 'He must first perform ablution' } },
     ],
     correctAnswer: 1,
     explanation: {
-      fr: 'Les Malikis considèrent que l\'eau utilisée pour le wudu/ghusl reste tahur (pure et purifiante) tant qu\'elle n\'a pas changé de propriétés. Les Shafi\'is et Hanafis la considèrent tahir (pure mais non purifiante).',
-      ar: 'المالكية يرون أن الماء المستعمل في الوضوء/الغسل يبقى طهوراً ما لم تتغير أوصافه. الشافعية والحنفية يعتبرونه طاهراً غير مطهر.',
-      en: 'Malikis consider water used for wudu/ghusl remains tahur (pure and purifying) as long as its properties haven\'t changed. Shafi\'is and Hanafis consider it tahir (pure but not purifying).',
+      fr: 'Mālik : « Si son doigt n\'a touché aucune saleté, je ne considère pas que cela rende l\'eau impure » (Al-Muwaṭṭa\' 2, 88). Et le Prophète ﷺ a dit : « Le croyant ne devient pas impur » (Al-Bukhari 283).',
+      ar: 'قال مالك: « إِنْ لَمْ يَكُنْ أَصَابَ أَصْبُعَهُ أَذًى فَلاَ أَرَى ذَلِكَ يُنَجِّسُ عَلَيْهِ الْمَاءَ » (الموطأ 2، 88). وقال النبي ﷺ: « سُبْحَانَ اللَّهِ، إِنَّ الْمُؤْمِنَ لاَ يَنْجُسُ » (البخاري 283).',
+      en: 'Malik: "If no filth was on his finger, I do not consider that it makes the water impure" (Al-Muwatta\' 2, 88). And the Prophet ﷺ said: "The believer does not become impure" (Al-Bukhari 283).',
     },
     reference: {
       courseSlug: 'bases-fiqh-ibadat-purification',
@@ -388,16 +390,16 @@ const questions: Question[] = [
       en: 'What is the difference between Istinja and Istijmar?',
     },
     options: [
-      { id: 'a', text: { fr: 'Istinja = eau, Istijmar = pierres/papier (min. 3 essuyages)', ar: 'الاستنجاء = الماء، الاستجمار = الحجارة/الورق (3 مسحات على الأقل)', en: 'Istinja = water, Istijmar = stones/paper (min. 3 wipes)' } },
+      { id: 'a', text: { fr: 'Istinja = se nettoyer après les besoins, notamment à l\'eau ; Istijmar = se nettoyer avec des pierres, au moins trois', ar: 'الاستنجاء = إزالة الخارج بعد قضاء الحاجة، ومنه الماء؛ الاستجمار = الإزالة بالحجارة، ثلاثة على الأقل', en: 'Istinja = cleaning oneself after relieving oneself, notably with water; Istijmar = cleaning with stones, at least three' } },
       { id: 'b', text: { fr: 'Ils sont identiques', ar: 'متماثلان', en: 'They are identical' } },
       { id: 'c', text: { fr: 'Istijmar = eau, Istinja = pierres', ar: 'الاستجمار = الماء، الاستنجاء = الحجارة', en: 'Istijmar = water, Istinja = stones' } },
       { id: 'd', text: { fr: 'Istinja est pour les hommes', ar: 'الاستنجاء للرجال', en: 'Istinja is for men' } },
     ],
     correctAnswer: 0,
     explanation: {
-      fr: 'Istinja : nettoyage avec de l\'eau après avoir satisfait ses besoins. Istijmar : nettoyage avec des pierres, du papier ou équivalent (minimum 3 essuyages, nombre impair recommandé). Les deux sont permis, l\'eau est préférable.',
-      ar: 'الاستنجاء: التنظيف بالماء بعد قضاء الحاجة. الاستجمار: التنظيف بالحجارة أو الورق أو ما شابه (3 مسحات على الأقل، الوتر مستحب). كلاهما جائز، والماء أفضل.',
-      en: 'Istinja: cleaning with water after relieving oneself. Istijmar: cleaning with stones, paper or equivalent (minimum 3 wipes, odd number recommended). Both are permitted, water is preferable.',
+      fr: 'Le Prophète ﷺ se nettoyait avec l\'eau (Muslim 271). Avec des pierres : pas moins de trois, ni crottin ni os (Muslim 262), en nombre impair (Al-Bukhari 161). Mālik : « J\'aime laver mon sexe de l\'urine » (Al-Muwaṭṭa\' 2, 111).',
+      ar: 'كان النبي ﷺ « فَيَسْتَنْجِي بِالْمَاءِ » (مسلم 271). وبالحجارة: « أَوْ أَنْ نَسْتَنْجِيَ بِأَقَلَّ مِنْ ثَلاَثَةِ أَحْجَارٍ أَوْ أَنْ نَسْتَنْجِيَ بِرَجِيعٍ أَوْ بِعَظْمٍ » (مسلم 262)، « وَمَنِ اسْتَجْمَرَ فَلْيُوتِرْ » (البخاري 161). وقال مالك: « وَأَنَا أُحِبُّ أَنْ أَغْسِلَ الْفَرْجَ مِنَ الْبَوْلِ » (الموطأ 2، 111).',
+      en: 'The Prophet ﷺ cleaned himself with water (Muslim 271). With stones: no fewer than three, neither dung nor bone (Muslim 262), in an odd number (Al-Bukhari 161). Malik: "I like to wash my private part of urine" (Al-Muwatta\' 2, 111).',
     },
     reference: {
       courseSlug: 'bases-fiqh-ibadat-purification',
@@ -423,9 +425,9 @@ const questions: Question[] = [
     ],
     correctAnswer: 1,
     explanation: {
-      fr: 'Après l\'arrêt des menstrues, la femme doit faire le ghusl avant de reprendre la prière. La durée minimale des règles est 1 jour (ou 3 selon certains), maximale 15 jours. Elle ne rattrape pas les prières manquées.',
-      ar: 'بعد انقطاع الحيض، يجب على المرأة الاغتسال قبل استئناف الصلاة. أقل الحيض يوم (أو 3 عند بعضهم)، وأكثره 15 يوماً. لا تقضي الصلوات الفائتة.',
-      en: 'After menstruation stops, a woman must perform ghusl before resuming prayer. Minimum menstruation is 1 day (or 3 according to some), maximum 15 days. She doesn\'t make up missed prayers.',
+      fr: 'Quand ses jours sont passés : « puis lave-toi et prie » (Al-Bukhari 325). Elle ne rattrape pas les prières manquées, mais rattrape le jeûne : « on nous ordonnait de rattraper le jeûne, et on ne nous ordonnait pas de rattraper la prière » (Muslim 335).',
+      ar: 'إذا مضت أيامها: « ثُمَّ اغْتَسِلِي وَصَلِّي » (البخاري 325). ولا تقضي الصلاة وتقضي الصوم: « فَنُؤْمَرُ بِقَضَاءِ الصَّوْمِ وَلاَ نُؤْمَرُ بِقَضَاءِ الصَّلاَةِ » (مسلم 335).',
+      en: 'When her days have passed: "then bathe and pray" (Al-Bukhari 325). She does not make up the missed prayers, but makes up the fast: "we were ordered to make up the fast, and we were not ordered to make up the prayer" (Muslim 335).',
     },
     reference: {
       courseSlug: 'bases-fiqh-ibadat-purification',
@@ -469,7 +471,7 @@ export const quizPurification: Quiz = {
   showExplanation: 'after_submit',
   allowReview: true,
   createdAt: '2026-01-31',
-  updatedAt: '2026-01-31',
+  updatedAt: '2026-12-07',
 };
 
 export default quizPurification;
