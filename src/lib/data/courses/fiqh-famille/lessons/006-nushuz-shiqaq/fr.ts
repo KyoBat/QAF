@@ -5,7 +5,7 @@
 
 export const contentFr = `# ⚡ Les Conflits Conjugaux — Quand le Foyer Tremble
 
-> **« Si vous craignez une rupture entre les deux époux, envoyez un arbitre de sa famille à lui et un arbitre de sa famille à elle. S'ils veulent la réconciliation, Allah rétablira l'entente entre eux. »**
+> **﴿Si vous craignez le désaccord entre les deux [époux], envoyez alors un arbitre de sa famille à lui, et un arbitre de sa famille à elle. Si les deux veulent la réconciliation, Allah rétablira l'entente entre eux﴾**
 >
 > — **[An-Nisâ' : 35]**
 
@@ -15,47 +15,38 @@ export const contentFr = `# ⚡ Les Conflits Conjugaux — Quand le Foyer Trembl
 
 ### 📜 Scène : Trois foyers en crise
 
-**Foyer 1 — La tyrannie masculine**
+**Foyer 1 — La brutalité**
 
 > L'homme rentre, hurle, insulte, frappe parfois. La femme pleure, les enfants tremblent. Il dit : *« C'est moi le chef ! »*
 
-❌ **Ce n'est pas l'Islam.**
+❌ **Ce n'est pas la voie du Prophète ﷺ**, qui n'a jamais frappé une femme (Muslim 2328).
 
 ---
 
-**Foyer 2 — La rébellion féminine**
+**Foyer 2 — Le mépris**
 
-> La femme refuse tout. Elle sort sans permission, dépense sans compter, ne répond plus à son mari, le rabaisse devant les enfants.
+> La femme ne répond plus à son mari, le rabaisse devant les enfants, fait entrer chez lui des gens qu'il refuse.
 
-❌ **Ce n'est pas l'Islam non plus.**
+❌ **Ce n'est pas la voie du Coran non plus** (An-Nisâ' : 34 ; Muslim 1218).
 
 ---
 
-**Foyer 3 — La voie prophétique**
+**Foyer 3 — La voie coranique**
 
-> Quand il y a un désaccord, on dialogue. Si ça empire, on fait appel à des médiateurs. On cherche la **réconciliation**, pas la victoire.
+> Quand il y a un désaccord, on se parle. Si ça empire, on fait appel à un arbitre de chaque famille. On cherche la **réconciliation**, pas la victoire.
 
-✅ **C'est la méthode coranique.**
-
-> 🎯 **L'Islam ne cherche pas à savoir « qui a raison ». Il cherche à sauver le foyer.**
+✅ **C'est la méthode du Coran** (An-Nisâ' : 35).
 
 ---
 
 ## 📖 Qu'est-ce que le Nushûz ?
 
-### Définition
+**Nushûz** (نشوز) vient d'une racine qui signifie *s'élever*. Le Coran emploie ce mot **pour les deux époux** :
 
-| Terme | Signification |
-|-------|---------------|
-| **Nushûz** (نشوز) | Étymologie : s'élever, se rebeller |
-| **Juridiquement** | Sortir de l'obéissance due dans la vie conjugale |
-
-### Les deux types de Nushûz
-
-| Type | Explication |
-|------|-------------|
-| 🚺 **Nushûz de l'épouse** | Désobéissance au mari dans ce qui est légalement requis |
-| 🚹 **Nushûz du mari** | Nuire à l'épouse ou manquer à ses droits |
+| Le nushûz… | Verset |
+|------------|--------|
+| 🚺 **de l'épouse** | « Et quant à celles dont vous craignez la désobéissance… » (An-Nisâ' : 34) : en arabe, *nushûz* |
+| 🚹 **du mari** | « Et si une femme craint de son mari abandon ou indifférence… » (An-Nisâ' : 128) : en arabe, *nushûz* pour « abandon » |
 
 > ⚠️ **Point crucial** : Le nushûz n'est pas que féminin ! Le Coran parle des DEUX.
 
@@ -63,76 +54,44 @@ export const contentFr = `# ⚡ Les Conflits Conjugaux — Quand le Foyer Trembl
 
 ## 🚺 Le Nushûz de l'Épouse
 
-### Signes
+### 🔧 Le Traitement Coranique
 
-| Signe | Exemple |
-|-------|---------|
-| 🛏️ **Refus du lit** | Sans excuse valable (maladie, menstrues) |
-| 🚪 **Sortir sans permission** | Pour des choses non essentielles |
-| 👊 **Mauvais comportement** | Insultes, mépris, rabaissement |
-| 🚶 **Admettre qui il n'aime pas** | Hommes étrangers dans la maison |
-| 😤 **Désobéissance dans le convenable** | Refuser les demandes raisonnables |
-
-### 🔧 Le Traitement Coranique — En 3 Étapes
-
-> **« Celles dont vous craignez le nushûz, exhortez-les, éloignez-vous d'elles dans les lits, et frappez-les. »**
+> **﴿Les hommes ont autorité sur les femmes, en raison des faveurs qu'Allah accorde à ceux-là sur celles-ci, et aussi à cause des dépenses qu'ils font de leurs biens. Les femmes vertueuses sont obéissantes (à leurs maris), et protègent ce qui doit être protégé, pendant l'absence de leurs époux, avec la protection d'Allah. Et quant à celles dont vous craignez la désobéissance, exhortez-les, éloignez-vous d'elles dans leurs lits et frappez-les. Si elles arrivent à vous obéir, alors ne cherchez plus de voie contre elles, car Allah est certes, Haut et Grand!﴾**
 >
 > — **[An-Nisâ' : 34]**
 
-#### 1️⃣ Étape 1 : L'Exhortation (Al-Wa'z)
+#### 1️⃣ L'Exhortation (Al-Wa'z)
 
-| Ce que c'est | Ce que ce n'est PAS |
-|--------------|---------------------|
-| ✅ Rappeler Allah avec douceur | ❌ Hurler, insulter |
-| ✅ Expliquer les conséquences | ❌ Menacer, terroriser |
-| ✅ Dialoguer calmement | ❌ Imposer par la force |
-| ✅ Choisir le bon moment | ❌ La réprimander en public |
+Le verset commence par la **parole** : rappeler, conseiller.
 
-🎯 **L'objectif** : La ramener à la raison par la parole et le rappel.
+#### 2️⃣ L'Éloignement dans le Lit (Al-Hajr)
 
-#### 2️⃣ Étape 2 : L'Éloignement dans le Lit (Al-Hajr)
+Le Prophète ﷺ a précisé où se fait cet éloignement. On lui demanda : *« Quel est le droit de l'épouse de l'un de nous sur lui ? »* Il dit :
 
-| Ce que c'est | Conditions |
-|--------------|------------|
-| 🛏️ Se tourner de l'autre côté | Dans la maison, pas ailleurs |
-| 🚫 Pas de rapports intimes | Maximum raisonnable |
-| 😶 Réduire la parole | Pas plus de 3 jours pour le boycott verbal |
-
-> 💡 **Sagesse** : Montrer le mécontentement sans violence, lui donner le temps de réfléchir.
-
-⚠️ **Ce qui est INTERDIT** : Quitter la maison, la boycotter des semaines, l'humilier devant les enfants.
-
-#### 3️⃣ Étape 3 : La Frappe Symbolique (Ad-Darb)
-
-**⚠️ C'EST LE POINT LE PLUS MAL COMPRIS DE L'ISLAM.**
-
-Avant toute chose :
-
-> Le Prophète ﷺ a dit :
+> **« Que tu la nourrisses quand tu te nourris, que tu l'habilles quand tu t'habilles, que tu ne frappes pas le visage, que tu ne lui dises pas : « Qu'Allah t'enlaidisse ! », et que tu ne t'éloignes d'elle qu'à l'intérieur de la maison. »**
 >
-> **« Les meilleurs d'entre vous ne frappent pas. »**
->
-> — **[Rapporté par Abû Dâwûd]**
+> — **[Abû Dâwûd 2142]**
+
+#### 3️⃣ Le Troisième Mot du Verset : « Frappez-les »
+
+**⚠️ C'est le point le plus mal compris.** La Sunna l'encadre strictement :
+
+| Ce que dit la Sunna | Preuve |
+|---------------------|--------|
+| 🚫 **Sans brutalité** | « …frappez-les sans brutalité (ghayr mubarrih) » (Muslim 1218) |
+| 🚫 **Jamais le visage, jamais l'insulte** | « …que tu ne frappes pas le visage, que tu ne lui dises pas : Qu'Allah t'enlaidisse ! » (Abû Dâwûd 2142) |
+| 🚫 **Pas comme on frappe un esclave** | « Que l'un de vous ne fouette pas sa femme comme on fouette un esclave, pour s'unir à elle à la fin de la journée ! » (Al-Bukhârî 5204) |
+| ✅ **S'arrêter dès qu'elle revient** | « Si elles arrivent à vous obéir, alors ne cherchez plus de voie contre elles » (An-Nisâ' : 34) |
 
 > 'Âisha (qu'Allah l'agrée) dit :
 >
-> **« Le Prophète ﷺ n'a jamais frappé de sa main ni une femme ni un serviteur. »**
+> **« Le Messager d'Allah ﷺ n'a jamais frappé quoi que ce soit de sa main, ni une femme ni un serviteur, sauf en combattant dans le sentier d'Allah. »**
 >
-> — **[Rapporté par Muslim]**
+> — **[Muslim 2328]**
 
-### 📋 Si jamais cette étape est atteinte (en dernier recours absolu)
-
-| Condition ABSOLUE | Explication |
-|-------------------|-------------|
-| ❌ **Pas le visage** | « Et ne frappe pas le visage » [Hadith] |
-| ❌ **Pas de blessure** | Pas de marque, pas de douleur intense |
-| ✅ **Symbolique** | Ibn 'Abbâs : « Avec un siwâk ou similaire » |
-| 🎯 **But = réforme** | Pas vengeance, pas défoulement |
-| ⏱️ **Après échec des 2 autres étapes** | Pas en premier recours |
-
-> 💡 **La réalité** : Les savants expliquent que c'est une **permission exceptionnelle**, pas une recommandation. La grande majorité des cas ne doivent JAMAIS atteindre cette étape.
-
-> 🎯 **Le modèle** : Le Prophète ﷺ n'a **jamais** utilisé cette permission avec ses 9 épouses, malgré les difficultés qu'il a parfois rencontrées.
+> Le Prophète ﷺ a dit : **« Ne frappez pas les servantes d'Allah. »** Plus tard, beaucoup de femmes vinrent se plaindre de leurs maris auprès de la famille du Prophète ﷺ. Il dit : **« Beaucoup de femmes sont venues à la famille de Muhammad se plaindre de leurs maris : ceux-là ne sont pas les meilleurs d'entre vous. »**
+>
+> — **[Abû Dâwûd 2146]**
 
 ---
 
@@ -140,231 +99,85 @@ Avant toute chose :
 
 ### Oui, les hommes aussi !
 
-> **« Et si une femme craint de son mari le nushûz ou le détournement, il n'y a pas de péché pour les deux à ce qu'ils se réconcilient. Et la réconciliation est meilleure. »**
+> **﴿Et si une femme craint de son mari abandon ou indifférence, alors ce n'est pas un péché pour les deux s'ils se réconcilient par un compromis quelconque, et la réconciliation est meilleure﴾**
 >
 > — **[An-Nisâ' : 128]**
 
-### Formes du Nushûz masculin
+### 📜 La femme frappée par son mari
 
-| Forme | Description |
-|-------|-------------|
-| 💰 **Refuser la nafaqa** | Ne pas subvenir aux besoins malgré la capacité |
-| 🤜 **Violence** | Frapper, blesser, terroriser |
-| 🗣️ **Violence verbale** | Insultes, humiliations, rabaissements |
-| 😐 **Détournement** | L'ignorer, préférer une autre, l'abandonner |
-| 🚫 **Priver de ses droits** | Lui interdire de voir sa famille, etc. |
+> Habîba bint Sahl était l'épouse de Thâbit ibn Qays. **Il la frappa et lui brisa quelque chose.** Elle vint se plaindre de lui au Messager d'Allah ﷺ après la prière de l'aube. Le Prophète ﷺ fit venir Thâbit et lui dit : **« Prends une partie de ses biens et sépare-toi d'elle. »** Thâbit dit : *« Je lui ai donné deux jardins en dot, et ils sont entre ses mains. »* Le Prophète ﷺ dit : **« Prends-les et sépare-toi d'elle. »** Il le fit.
+>
+> — **[Abû Dâwûd 2228]**
 
-### 🔧 Le Traitement
-
-| Étape | Action |
-|-------|--------|
-| 1️⃣ | **Réconciliation et concessions** — Dialogue, compromis |
-| 2️⃣ | **Arbitrage familial** — Deux arbitres des deux familles |
-| 3️⃣ | **Recours au juge** — Si tout échoue |
-
-### Les droits de l'épouse face au nushûz du mari
-
-| Droit | Explication |
-|-------|-------------|
-| ⚖️ Réclamer ses droits | Nafaqa, bon traitement |
-| 💔 Demander le khul' | Si la vie devient impossible |
-| 🏛️ Porter l'affaire au juge | Le qâdî peut contraindre le mari |
+> 💡 Cette séparation, où la femme rend la dot, s'appelle le **khul'** (leçon 11).
 
 ---
 
-## 🔥 Le Shiqâq — La Rupture Intense
+## 🔥 Le Shiqâq — Le Désaccord
 
-### Définition
-
-| Terme | Signification |
-|-------|---------------|
-| **Shiqâq** (شقاق) | Conflit intense et persistant |
-| **Juridiquement** | Discorde qui fait craindre de ne plus pouvoir respecter les limites d'Allah |
-
-### Quand le nushûz devient shiqâq
-
-| Nushûz | Shiqâq |
-|--------|--------|
-| Problème ponctuel | Problème chronique |
-| Peut se résoudre entre eux | Nécessite une intervention extérieure |
-| Désaccord | Guerre froide (ou chaude) |
-
-### Causes courantes du Shiqâq
-
-| Cause | Exemple |
-|-------|---------|
-| 😤 **Mauvais caractère** | Des deux ou d'un seul |
-| 👨‍👩‍👧 **Ingérence familiale** | Belle-mère, beau-père qui s'immiscent |
-| 💸 **Problèmes financiers** | Avarice ou extravagance |
-| 🤔 **Incompatibilité** | Caractères trop différents |
-| 💚 **Jalousie excessive** | Doutes sans fondement |
-| 🚫 **Négligence des droits** | D'un côté ou des deux |
+**Shiqâq** (شقاق) est le mot du verset An-Nisâ' 35 : le désaccord entre les deux époux, quand ils ne parviennent plus à s'entendre seuls.
 
 ---
 
 ## ⚖️ L'Arbitrage Familial — La Solution Coranique
 
-> **« Envoyez un arbitre de sa famille à lui et un arbitre de sa famille à elle. S'ils veulent la réconciliation, Allah rétablira l'entente entre eux. »**
+> **﴿Si vous craignez le désaccord entre les deux [époux], envoyez alors un arbitre de sa famille à lui, et un arbitre de sa famille à elle. Si les deux veulent la réconciliation, Allah rétablira l'entente entre eux﴾**
 >
 > — **[An-Nisâ' : 35]**
 
-### Pourquoi des arbitres ?
-
-| Avantage | Explication |
-|----------|-------------|
-| 🏠 **Connaissance** | Ils connaissent les deux parties |
-| ❤️ **Bienveillance** | Ils veulent le bien de leur proche |
-| 🤝 **Médiation** | Terrain neutre pour dialogue |
-| ⚖️ **Justice** | Deux perspectives équilibrées |
-
-### Conditions des arbitres
-
-| Condition | Pourquoi |
-|-----------|----------|
-| ⚖️ **Probité** | Pour être justes |
-| 🧠 **Sagesse** | Pour trouver des solutions |
-| 📚 **Connaissance** | De la situation et des règles |
-| 👨‍👩‍👧 **De la famille** (préférable) | Meilleure connaissance |
-
-### Pouvoirs des arbitres — Divergence
-
-| École | Avis |
-|-------|------|
-| 🔵 **Majorité** | Réconciliation seulement. Séparation = besoin d'autorisation des époux |
-| 🟡 **Malikites** | Peuvent réunir OU séparer selon ce qu'ils voient juste |
-
-> 💡 **L'avis prépondérant** : Les arbitres peuvent faire ce qui est dans l'intérêt du couple, y compris la séparation si c'est la seule issue.
-
-### Étapes de l'arbitrage
-
-| Étape | Action |
-|-------|--------|
-| 1️⃣ | Choisir un arbitre de chaque famille |
-| 2️⃣ | Écouter chaque époux séparément |
-| 3️⃣ | Identifier les vraies causes du conflit |
-| 4️⃣ | Proposer des solutions et compromis |
-| 5️⃣ | Décider : réconciliation ou séparation |
+| Ce que dit le verset | |
+|----------------------|---|
+| 👨 **Un arbitre de la famille du mari** | « un arbitre de sa famille à lui » |
+| 👩 **Un arbitre de la famille de la femme** | « et un arbitre de sa famille à elle » |
+| 🤝 **L'objectif : la réconciliation** | « Si les deux veulent la réconciliation, Allah rétablira l'entente entre eux » |
 
 ---
 
-## 📊 Effets du Nushûz
+## 💚 La Réconciliation — L'Objectif
 
-### Effets du nushûz de l'épouse
-
-| Effet | Détail |
-|-------|--------|
-| 💸 **Perte de la nafaqa** | Pendant la durée du nushûz seulement |
-| 🗓️ **Perte du tour** | Si polygamie |
-| ⚠️ **Péché** | Si c'est sans excuse valable |
-
-⚠️ **Important** : Ces effets cessent dès qu'elle cesse le nushûz. C'est une mesure temporaire, pas une punition définitive.
-
-### Effets du nushûz du mari
-
-| Effet | Détail |
-|-------|--------|
-| ⚖️ **Elle peut réclamer** | Ses droits devant le qâdî |
-| 💔 **Elle peut demander le khul'** | Si la vie est impossible |
-| ⚠️ **Péché sur lui** | Pour avoir manqué à ses devoirs |
-
----
-
-## 💚 La Réconciliation — L'Objectif Ultime
-
-> **« Et la réconciliation est meilleure. »**
+> **﴿Et la réconciliation est meilleure﴾**
 >
 > — **[An-Nisâ' : 128]**
-
-> Le Prophète ﷺ a dit :
->
-> **« La chose licite la plus détestée d'Allah est le divorce. »**
->
-> — **[Rapporté par Abû Dâwûd]**
-
-### Pourquoi la réconciliation est meilleure
-
-| Raison | Explication |
-|--------|-------------|
-| 👶 **Les enfants** | Ils souffrent le plus du divorce |
-| 🏠 **La stabilité** | Un foyer, même imparfait, vaut mieux que l'éclatement |
-| ❤️ **L'amour peut revenir** | Les cœurs changent avec le temps |
-| 💪 **Le pardon** | C'est une vertu immense |
 
 ---
 
 ## 📜 Récit : Le Prophète ﷺ et ses épouses
 
-### La crise du miel
+### L'histoire du miel
 
-Un jour, le Prophète ﷺ passa plus de temps chez une de ses épouses qui lui offrait du miel. 'Âisha et Hafsa, jalouses, s'entendirent pour lui dire :
+Le Prophète ﷺ restait un peu chez Zaynab bint Jahsh, où il buvait du miel. 'Âisha et Hafsa s'entendirent : celle chez qui il entrerait lui dirait : *« Je sens sur toi l'odeur de maghâfîr ! »* Il dit : **« Non, mais j'ai bu du miel chez Zaynab bint Jahsh, et je n'en boirai plus. »**
 
-> *« Je sens sur toi l'odeur de maghâfîr (une résine malodorante) ! »*
-
-Le Prophète ﷺ, détestant les mauvaises odeurs, jura de ne plus manger ce miel.
+> — **[Al-Bukhârî 5267, Muslim 1474]**
 
 Allah révéla alors :
 
-> **« Ô Prophète, pourquoi t'interdis-tu ce qu'Allah t'a rendu licite, cherchant à plaire à tes épouses ? »**
+> **﴿O Prophète! Pourquoi, en recherchant l'agrément de tes femmes, t'interdis-tu ce qu'Allah t'a rendu licite? Et Allah est Pardonneur, Très Miséricordieux﴾**
 >
 > — **[At-Tahrîm : 1]**
 
 ### 🎯 Leçons
 
-| Leçon | Application |
-|-------|-------------|
-| 😊 Même le meilleur des foyers a des tensions | C'est normal |
-| 🤫 La jalousie peut mener à des ruses | Attention |
-| ⚖️ Allah intervient pour rétablir la justice | Le Coran guide |
-| ❤️ Le Prophète ﷺ n'a pas divorcé | Patience |
+| Leçon | Ce que montre le récit |
+|-------|------------------------|
+| 😊 Même le meilleur des foyers a connu des tensions | 'Âisha et Hafsa s'entendirent contre Zaynab |
+| ⚖️ Le Coran guide le foyer | Allah révéla des versets sur cette affaire (At-Tahrîm : 1) |
 
 ---
 
-## 📜 Récit : Omar et la patience
+## 🎯 Cas Pratiques
 
-Un homme vint chez **Omar ibn al-Khattâb** (qu'Allah l'agrée) pour se plaindre de sa femme. À la porte, il entendit la femme d'Omar élever la voix sur lui. L'homme repartit.
-
-Omar l'appela : *« Quel était ton besoin ? »*
-
-L'homme : *« Je venais me plaindre de ma femme... mais j'ai entendu la tienne ! »*
-
-Omar répondit :
-
-> **« Je la supporte pour les droits qu'elle a sur moi : elle cuisine, fait le pain, lave les vêtements, allaite mes enfants — et rien de cela ne lui est obligatoire. Mon cœur trouve la paix auprès d'elle contre l'interdit. Alors je la supporte. »**
-
-L'homme : *« Ma femme est pareille... »*
-
-Omar : **« Alors supporte-la, mon frère. La vie est courte. »**
-
----
-
-## 🎯 Cas Pratiques Contemporains
-
-### 😤 Cas 1 : L'épouse qui refuse le lit par vengeance
+### 😤 Cas 1 : L'épouse qui refuse le lit pour punir
 
 > **Situation** : Layla est en colère contre son mari parce qu'il a pris une décision sans la consulter. Pour le « punir », elle refuse toute intimité depuis 2 semaines.
 
-**❓ Jugement ?**
+**❓ Que disent les textes ?**
 
 <details>
 <summary>📜 Voir la réponse</summary>
 
-**C'est du nushûz.**
+Le Prophète ﷺ a dit : **« Si l'homme appelle sa femme à son lit et qu'elle refuse, et qu'il passe la nuit fâché contre elle, les anges la maudissent jusqu'au matin. »** [Al-Bukhârî 3237]
 
-| Problème | Explication |
-|----------|-------------|
-| ❌ Utiliser l'intimité comme arme | Ce n'est pas permis |
-| ❌ Le punir par le refus | Ce n'est pas la voie islamique |
-| ⚠️ Hadith des anges | S'applique dans ce cas |
-
-**Ce qu'elle devrait faire :**
-1. Exprimer son mécontentement **par la parole**
-2. Demander à être consultée à l'avenir
-3. Ne pas mélanger les disputes et le lit conjugal
-
-**Ce que le mari devrait faire :**
-1. S'excuser s'il a eu tort
-2. La consulter à l'avenir
-3. Ne pas invoquer le hadith comme une arme
+Si le conflit dure, le Coran indique la voie : **un arbitre de chaque famille**, en vue de la réconciliation [An-Nisâ' : 35].
 
 </details>
 
@@ -379,84 +192,36 @@ Omar : **« Alors supporte-la, mon frère. La vie est courte. »**
 <details>
 <summary>📜 Voir la réponse</summary>
 
-**ABSOLUMENT PAS.**
+**Non. La Sunna condamne ce qu'il fait :**
 
-| Erreur | Réalité |
-|--------|---------|
-| ❌ Il frappe violemment | Le Coran parle de frappe symbolique |
-| ❌ Il frappe en premier recours | C'est la 3ème étape après l'échec des autres |
-| ❌ Il frappe pour se défouler | Le but est la réforme, pas la vengeance |
-| ❌ Il frappe régulièrement | C'est de la violence conjugale |
+| Ce que fait Ahmad | Ce que dit la Sunna |
+|-------------------|---------------------|
+| Il frappe fort | « …sans brutalité » (Muslim 1218) |
+| Il frappe sous la colère | « Que l'un de vous ne fouette pas sa femme comme on fouette un esclave » (Al-Bukhârî 5204) |
+| Il frappe régulièrement | « Ceux-là ne sont pas les meilleurs d'entre vous » (Abû Dâwûd 2146) |
 
 **Ce que la femme peut faire :**
-1. 🚪 Se mettre en sécurité
-2. 👨‍👩‍👧 Faire intervenir sa famille
-3. ⚖️ Porter plainte auprès du juge islamique
-4. 💔 Demander le divorce ou le khul'
-
-> ⚠️ **La violence conjugale est un CRIME en Islam.** Le Prophète ﷺ n'a jamais frappé une femme.
+1. 👨‍👩‍👧 Faire intervenir un arbitre de chaque famille [An-Nisâ' : 35]
+2. ⚖️ Porter sa plainte, comme Habîba bint Sahl le fit auprès du Prophète ﷺ, qui ordonna la séparation [Abû Dâwûd 2228]
 
 </details>
 
 ---
 
-### 🏠 Cas 3 : L'ingérence de la belle-mère
-
-> **Situation** : La mère d'Ahmad vit avec le couple. Elle critique constamment Fatima : sa cuisine, sa manière d'élever les enfants, tout. Fatima se plaint, Ahmad dit : « C'est ma mère, je ne peux rien faire ! »
-
-**❓ Qui a tort ?**
-
-<details>
-<summary>📜 Voir la réponse</summary>
-
-**Les DEUX ont des responsabilités.**
-
-| Ahmad | Fatima |
-|-------|--------|
-| ⚖️ Doit équilibrer entre sa mère et sa femme | 🙏 Doit respecter sa belle-mère |
-| 🏠 Peut proposer un logement séparé | 😤 Ne doit pas insulter ni manquer de respect |
-| 🗣️ Doit parler à sa mère avec sagesse | 💬 Doit exprimer ses plaintes calmement |
-
-**Solutions :**
-1. Un logement séparé, même modeste
-2. Des limites claires posées par Ahmad à sa mère
-3. Médiation d'un tiers sage
-4. Patience de Fatima si c'est temporaire
-
-> 💡 Le Prophète ﷺ a logé ses épouses dans des chambres **séparées**.
-
-</details>
-
----
-
-### 💔 Cas 4 : Le mari qui néglige sa femme
+### 💔 Cas 3 : Le mari qui délaisse sa femme
 
 > **Situation** : Youssef travaille beaucoup. Il rentre tard, mange, dort, repart. Aucune conversation, aucune sortie, aucune intimité depuis des mois. Maryam se plaint, il dit : « Je travaille pour vous ! »
 
-**❓ Est-ce du nushûz ?**
+**❓ Que disent les textes ?**
 
 <details>
 <summary>📜 Voir la réponse</summary>
 
-**OUI, c'est du nushûz masculin.**
+C'est arrivé du temps des Compagnons, et pour l'adoration :
 
-| Droit négligé | Conséquence |
-|---------------|-------------|
-| ❤️ Bonne cohabitation | Elle se sent abandonnée |
-| 💑 Intimité | C'est un droit mutuel |
-| 💬 Communication | Essentielle au couple |
-
-**Ce que Youssef doit comprendre :**
-1. L'argent ne remplace pas la présence
-2. Elle a des droits sur son temps
-3. Le travail excessif n'est pas une excuse
-
-**Solutions :**
-1. Réserver du temps pour le couple
-2. Équilibrer travail et famille
-3. Écouter ses besoins
-
-> 💡 Omar (qu'Allah l'agrée) a demandé à un homme combien de temps il s'absentait de sa femme. Quand il répondit trop longtemps, Omar dit : **« Elle a des droits sur toi ! »**
+> Salmân rendit visite à Abû ad-Dardâ' et trouva Umm ad-Dardâ' négligée. Elle lui dit : *« Ton frère Abû ad-Dardâ' n'a plus besoin de ce monde. »* Le soir, Salmân empêcha Abû ad-Dardâ' de veiller toute la nuit, puis lui dit : **« Ton Seigneur a un droit sur toi, ton âme a un droit sur toi, et ta famille a un droit sur toi : donne à chacun son dû. »** Abû ad-Dardâ' rapporta cela au Prophète ﷺ, qui dit : **« Salmân a dit vrai. »**
+>
+> — **[Al-Bukhârî 1968]**
 
 </details>
 
@@ -466,11 +231,10 @@ Omar : **« Alors supporte-la, mon frère. La vie est courte. »**
 
 > 🤔 **Question pour toi** :
 >
-> L'Islam propose **l'arbitrage familial** avant le divorce. Aujourd'hui, beaucoup de couples divorcent après une simple dispute, sans aucune médiation.
+> Le Coran propose **l'arbitrage familial** avant la séparation. Aujourd'hui, beaucoup de couples divorcent après une simple dispute, sans aucune médiation.
 >
-> - Pourquoi avons-nous abandonné cette sunna ?
-> - Que se passerait-il si chaque couple en crise consultait d'abord des sages de la famille ?
-> - Le divorce est-il devenu trop « facile » ?
+> - Pourquoi avons-nous abandonné cette voie coranique ?
+> - Que se passerait-il si chaque couple en crise faisait d'abord appel à un arbitre de chaque famille ?
 
 ---
 
@@ -478,18 +242,17 @@ Omar : **« Alors supporte-la, mon frère. La vie est courte. »**
 
 | Concept | À retenir |
 |---------|-----------|
-| 📖 **Nushûz** | Sortir de l'obéissance conjugale (homme OU femme) |
-| 🔧 **Traitement (femme)** | Exhortation → Éloignement → (Dernier recours symbolique) |
-| 🔧 **Traitement (homme)** | Réclamation → Arbitrage → Juge |
-| 🔥 **Shiqâq** | Conflit intense nécessitant arbitrage |
-| ⚖️ **Arbitrage** | Deux arbitres des deux familles |
-| 💚 **Objectif** | Réconciliation avant tout |
+| 📖 **Nushûz** | Le Coran l'emploie pour l'épouse (An-Nisâ' : 34) et pour le mari (An-Nisâ' : 128) |
+| 🔧 **Traitement (épouse)** | Exhortation, éloignement à l'intérieur de la maison, jamais de brutalité ni de coup au visage (Muslim 1218 ; Abû Dâwûd 2142) |
+| 🚹 **Nushûz du mari** | Réconciliation par un compromis (An-Nisâ' : 128) ; séparation pour la femme frappée (Abû Dâwûd 2228) |
+| ⚖️ **Arbitrage** | Un arbitre de chaque famille (An-Nisâ' : 35) |
+| 💚 **Objectif** | « La réconciliation est meilleure » (An-Nisâ' : 128) |
 
 ---
 
 ## 🔜 Prochaine Leçon
 
-**Le Divorce — Types et Règles** : Quand le divorce devient-il une option ? Quels sont les différents types de divorce en Islam ?
+**Le Divorce — Types et Règles** : Quand le divorce devient-il une option ? Quels sont les différents types de divorce ?
 
 ---
 

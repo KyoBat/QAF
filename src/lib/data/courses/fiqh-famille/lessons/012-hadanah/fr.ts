@@ -5,7 +5,7 @@
 
 export const contentFr = `# 👶 La Garde des Enfants — Al-Hadânah
 
-> **« Les mères allaitent leurs enfants deux années complètes, pour celui qui veut un allaitement complet. »**
+> **﴿Et les mères, qui veulent donner un allaitement complet, allaiteront leurs bébés deux ans complets. Au père de l'enfant de les nourrir et vêtir de manière convenable﴾**
 >
 > — **[Al-Baqarah : 233]**
 
@@ -21,266 +21,101 @@ export const contentFr = `# 👶 La Garde des Enfants — Al-Hadânah
 
 Cette question transforme souvent un divorce « civilisé » en guerre ouverte.
 
-> 💔 **Les enfants ne sont pas des trophées. Ce sont des âmes à protéger.**
+> 💔 **Les enfants ne sont pas des trophées.** Le Coran le dit : **﴿La mère n'a pas à subir de dommage à cause de son enfant, ni le père, à cause de son enfant﴾** [Al-Baqarah : 233]
 
 ---
 
-### 📜 Scène prophétique : L'enfant à choisir
+### 📜 Scène prophétique : L'enfant qui choisit
 
 **Une femme** vint voir le Prophète ﷺ et dit :
 
-> *« Ô Messager d'Allah ! Mon mari veut emmener mon fils, alors que c'est lui qui me donnait à boire au puits d'Abû 'Inaba et qui m'était utile. »*
+> *« Ô Messager d'Allah ! Mon mari veut emmener mon fils, alors qu'il m'apporte l'eau du puits d'Abû 'Inaba et qu'il m'est utile. »*
 
-Son mari dit : *« Qui me dispute mon fils ? »*
+Le Prophète ﷺ dit : **« Tirez au sort à son sujet. »** Son mari dit : *« Qui me dispute mon enfant ? »*
 
-Le Prophète ﷺ dit à l'enfant :
+Le Prophète ﷺ dit alors à l'enfant :
 
 > **« Voici ton père et voici ta mère. Prends la main de celui que tu veux. »**
 
-L'enfant prit la main de sa mère.
+L'enfant prit la main de sa mère, et elle partit avec lui.
 
-> — **[Rapporté par Abû Dâwûd et At-Tirmidhî]**
-
-> 🎯 **La Shari'a cherche l'intérêt de l'enfant, pas la victoire d'un parent.**
+> — **[Abû Dâwûd 2277, An-Nasâ'î 3496]**
 
 ---
 
 ## 📖 Qu'est-ce que la Hadânah ?
 
-### Définition
-
 | Terme | Signification |
 |-------|---------------|
-| **Hadânah** (حَضانة) | De حِضْن = le giron, le côté |
-| **Juridiquement** | Élever l'enfant, s'occuper de lui, le protéger |
-
-### Ce que ça inclut
-
-| Domaine | Exemples |
-|---------|----------|
-| 🏠 **Logement** | Lui fournir un toit |
-| 🍽️ **Nourriture** | L'alimenter |
-| 👕 **Vêtements** | L'habiller |
-| 📚 **Éducation** | L'instruire |
-| ❤️ **Affection** | L'aimer, le rassurer |
-| 🛡️ **Protection** | Le protéger des dangers |
+| **Hadânah** (حَضانة) | De حِضْن = le giron |
+| **Sens** | Élever l'enfant, s'occuper de lui, le protéger |
 
 ---
 
-## ⚖️ La Hadânah : Droit ou Devoir ?
+## 👩 La Mère d'Abord
 
-### C'est les deux !
-
-| Pour qui ? | Nature |
-|------------|--------|
-| 👶 **Pour l'enfant** | Droit — il a droit à être élevé |
-| 👩 **Pour le gardien** | Droit ET devoir |
-
-### Conséquence
-
-| Situation | Règle |
-|-----------|-------|
-| La mère refuse la garde | Elle peut y renoncer |
-| Personne ne veut la garde | Le juge désigne quelqu'un |
-| Conflit entre gardiens | L'intérêt de l'enfant prime |
-
----
-
-## 👩 L'Ordre de Priorité pour la Garde
-
-### Qui a la priorité ?
-
-| Rang | Personne | Notes |
-|------|----------|-------|
-| 1️⃣ | **La mère** | Priorité absolue |
-| 2️⃣ | **La grand-mère maternelle** | Mère de la mère |
-| 3️⃣ | **Les autres femmes de la lignée maternelle** | En montant |
-| 4️⃣ | **La grand-mère paternelle** | Mère du père |
-| 5️⃣ | **Les autres femmes de la lignée paternelle** | En montant |
-| 6️⃣ | **Les sœurs** | Germaine, puis utérine, puis consanguine |
-| 7️⃣ | **Les tantes maternelles** | |
-| 8️⃣ | **Les tantes paternelles** | |
-| 9️⃣ | **Le père** | Après toutes les femmes (majorité) |
-
-### Pourquoi la mère d'abord ?
-
-> Le Prophète ﷺ a dit à une femme qui craignait de perdre son enfant :
+> Une femme dit : *« Ô Messager d'Allah ! Mon ventre a été pour ce fils un réceptacle, mon sein une gourde et mon giron un abri. Son père m'a divorcée et veut me l'arracher. »* Le Messager d'Allah ﷺ lui dit :
 >
-> **« Tu as plus de droit sur lui tant que tu ne te remaries pas. »**
+> **« Tu y as plus droit, tant que tu ne te remaries pas. »**
 >
-> — **[Rapporté par Abû Dâwûd]**
+> — **[Abû Dâwûd 2276]**
 
-| Raison | Explication |
-|--------|-------------|
-| ❤️ **Plus de tendresse** | Naturellement plus affectueuse |
-| 🍼 **Plus apte aux soins** | Nourriture, hygiène, etc. |
-| ⏰ **Plus de temps** | Traditionnellement |
+## 👩‍👧 La Tante Maternelle Comme la Mère
 
----
+Quand le Prophète ﷺ quitta La Mecque après sa 'Umra, la fille de Hamza le suivit en criant : *« Mon oncle ! Mon oncle ! »* 'Alî, Ja'far et Zayd se disputèrent sa garde. Ja'far dit : *« C'est la fille de mon oncle, et sa tante maternelle est mon épouse. »* **Le Prophète ﷺ la confia à sa tante maternelle** et dit :
 
-## 📋 Les Conditions du Gardien (Hâdin)
-
-### Conditions générales
-
-| Condition | Explication |
-|-----------|-------------|
-| 🧠 **Raison** ('aql) | Pas de maladie mentale |
-| 📅 **Puberté** | Assez âgé pour assumer |
-| ✅ **Capacité** | Physiquement capable |
-| 🛡️ **Confiance** (amâna) | Digne de confiance |
-| ❌ **Pas de danger** | Pas de comportement nuisible |
-
-### Conditions spécifiques
-
-| Condition | Explication |
-|-----------|-------------|
-| 🕌 **Islam ?** | Divergence sur le non-musulman |
-| 💍 **Non-remariée ?** | Pour la mère — divergence |
-| 📍 **Résidence ?** | Pas de voyage éloigné |
-
----
-
-## 💍 La Mère Remariée Perd-elle la Garde ?
-
-### Le hadith
-
-> Le Prophète ﷺ a dit :
+> **« La tante maternelle a le rang de la mère. »**
 >
-> **« Tu as plus de droit sur lui tant que tu ne te remaries pas. »**
+> — **[Al-Bukhârî 2699]**
+
+---
+
+## 🧒 Le Choix de l'Enfant
+
+| Récit | Ce qui s'est passé | Preuve |
+|-------|--------------------|--------|
+| 👦 **Le fils qui apportait l'eau à sa mère** | « Prends la main de celui que tu veux. » Il prit la main de sa mère. | Abû Dâwûd 2277 |
+| 👧 **La fille de Râfi' ibn Sinân** | Râfi' avait embrassé l'Islam, sa femme avait refusé. L'enfant, à peine sevrée, fut assise entre eux. Elle se tourna vers sa mère ; le Prophète ﷺ dit : **« Ô Allah, guide-la ! »** Elle se tourna vers son père, qui la prit. | Abû Dâwûd 2244 |
+
+---
+
+## 💰 La Dépense pour l'Enfant
+
+| Ce que dit le Coran | Preuve |
+|---------------------|--------|
+| 👨 **Le père nourrit et habille** | « Au père de l'enfant de les nourrir et vêtir de manière convenable » (Al-Baqarah : 233) |
+| ⚖️ **Selon ses moyens** | « Nul ne doit supporter plus que ses moyens » (Al-Baqarah : 233) |
+| 🍼 **La mère divorcée qui allaite est rétribuée** | « Puis, si elles allaitent [l'enfant né] de vous, donnez-leur leurs salaires » (At-Talâq : 6) |
+| 🤝 **Les parents se concertent** | « Et concertez vous [à ce sujet] de façon convenable » (At-Talâq : 6) |
+
+---
+
+## 📜 Récit : Le beau-fils du Prophète ﷺ
+
+Quand **Umm Salama** épousa le Prophète ﷺ, elle avait des enfants de son premier mari, **Abû Salama**. Son fils 'Umar raconte :
+
+> *« J'étais un garçon sous la tutelle du Messager d'Allah ﷺ, et ma main allait de tous côtés dans le plat. Le Messager d'Allah ﷺ me dit : **« Ô garçon ! Prononce le nom d'Allah, mange de ta main droite, et mange de ce qui est devant toi. »** »*
 >
-> — **[Rapporté par Abû Dâwûd]**
+> — **[Al-Bukhârî 5376]**
 
-### Les avis
-
-| Avis | Position |
-|------|----------|
-| 🔵 **Majorité** | Elle perd la garde si elle se remarie |
-| 🟡 **Nuance** | Sauf si le nouveau mari accepte et est proche de l'enfant |
-
-### La logique
-
-| Situation | Explication |
-|-----------|-------------|
-| 👩‍❤️‍👨 **Nouveau mari étranger** | Il n'a pas de lien avec l'enfant |
-| 😕 **Attention divisée** | Entre le nouveau mari et l'enfant |
-| 🏠 **Environnement nouveau** | Peut être difficile pour l'enfant |
-
-### Exception
-
-| Exception | Explication |
-|-----------|-------------|
-| 👨 Le nouveau mari est proche | Oncle de l'enfant, par exemple |
-| ✅ Il accepte la garde | Et traite bien l'enfant |
+> 🎯 **Le Prophète ﷺ éleva l'enfant de son épouse.**
 
 ---
 
-## 📅 Jusqu'à Quel Âge ?
-
-### La grande question
-
-| Avis | Position |
-|------|----------|
-| 🔵 **Hanafites** | Garçon : 7 ans / Fille : 9 ans (puberté) |
-| 🟢 **Malikites** | Garçon : puberté / Fille : mariage |
-| 🟡 **Shafi'ites** | L'enfant choisit à 7 ans (discernement) |
-| 🟠 **Hanbalites** | L'enfant choisit à 7 ans |
-
-### Après la hadânah
-
-| Pour qui ? | Règle |
-|------------|-------|
-| 👦 **Le garçon** | Passe généralement au père |
-| 👧 **La fille** | Reste parfois avec la mère jusqu'au mariage |
-
-### Le choix de l'enfant
-
-> Le Prophète ﷺ a dit à l'enfant : **« Prends la main de celui que tu veux. »**
-
-| Quand ? | Explication |
-|---------|-------------|
-| 🧒 Âge de discernement | 7-10 ans environ |
-| 🎯 Si les deux parents sont aptes | L'enfant peut choisir |
-
----
-
-## 💰 La Nafaqah pendant la Garde
-
-### Qui paie ?
-
-| Règle | Explication |
-|-------|-------------|
-| 👨 **Le père** | C'est lui qui dépense |
-| 👩 **La mère** | Elle s'occupe, mais ne paie pas |
-
-### Ce que le père doit
-
-| Poste | Obligation |
-|-------|------------|
-| 🏠 **Logement** | Pour l'enfant ET la gardienne |
-| 🍽️ **Nourriture** | Selon les besoins |
-| 👕 **Vêtements** | Saisonniers |
-| 📚 **Éducation** | Frais de scolarité |
-| 🏥 **Santé** | Soins médicaux |
-
-### La rémunération de la mère ?
-
-| Situation | Règle |
-|-----------|-------|
-| 💍 **Mariés** | Pas de rémunération séparée |
-| 💔 **Divorcés** | Elle peut demander un salaire |
-
----
-
-## 📜 Récits
-
-### L'histoire d'Umâra ibn Ru'ayba
-
-**'Umâra ibn Ru'ayba** (qu'Allah l'agrée) avait eu un enfant d'une femme, puis ils se séparèrent.
-
-La mère voulait la garde. Le père aussi.
-
-> Ils allèrent voir le Prophète ﷺ. Il dit à l'enfant :
->
-> **« Voici ton père et voici ta mère. Prends la main de celui que tu veux. »**
->
-> L'enfant prit la main de sa mère.
->
-> Le Prophète ﷺ laissa faire.
-
-> 🎯 **L'enfant a un avis qui compte !**
-
----
-
-### L'histoire de 'Umar avec le fils d'Abû Salama
-
-Quand **Umm Salama** épousa le Prophète ﷺ, elle avait des enfants de son premier mariage avec **Abû Salama** (qu'Allah l'agrée).
-
-Ces enfants restèrent avec leur mère, dans la maison du Prophète ﷺ.
-
-> 🎯 **Le nouveau mari accepta les enfants de sa femme.**
-
----
-
-## 🎯 Cas Pratiques Contemporains
+## 🎯 Cas Pratiques
 
 ### 👩 Cas 1 : La mère veut la garde
 
-> **Situation** : Après le divorce, Fatima veut la garde de ses enfants (3 ans et 5 ans). Son ex-mari refuse.
+> **Situation** : Après le divorce, Fatima veut la garde de ses enfants (3 ans et 5 ans). Son ex-mari veut les lui prendre.
 
-**❓ Qui a la priorité ?**
+**❓ Que dit la Sunna ?**
 
 <details>
 <summary>📜 Voir la réponse</summary>
 
-**La mère a la priorité.**
+C'est la question de la femme qui vint dire au Prophète ﷺ : « Son père m'a divorcée et veut me l'arracher. » Il lui répondit : **« Tu y as plus droit, tant que tu ne te remaries pas. »** [Abû Dâwûd 2276]
 
-| Raison | Détail |
-|--------|--------|
-| 📜 **Le hadith** | « Tu as plus de droit sur lui... » |
-| 👶 **L'âge** | Ils sont petits, besoin de la mère |
-| ⚖️ **La règle** | La mère passe avant le père |
-
-**Conditions** : Qu'elle ne soit pas remariée, qu'elle soit apte, etc.
+Et le père continue de les nourrir et de les habiller : **﴿Au père de l'enfant de les nourrir et vêtir de manière convenable﴾** [Al-Baqarah : 233]
 
 </details>
 
@@ -290,97 +125,27 @@ Ces enfants restèrent avec leur mère, dans la maison du Prophète ﷺ.
 
 > **Situation** : Maryam avait la garde de sa fille. Elle se remarie. Son ex-mari demande la garde.
 
-**❓ Perd-elle la garde ?**
+**❓ Que dit la Sunna ?**
 
 <details>
 <summary>📜 Voir la réponse</summary>
 
-**Ça dépend :**
-
-| Situation | Règle |
-|-----------|-------|
-| 👨 Nouveau mari étranger | Elle perd la garde (majorité) |
-| 👨‍👩‍👧 Nouveau mari proche | Oncle de l'enfant → elle garde |
-| ✅ Nouveau mari accepte | Et traite bien l'enfant → possible |
-
-**Si elle perd** : La garde passe à la grand-mère maternelle, puis aux autres femmes.
+Le hadith lie le droit de la mère à son non-remariage : **« Tu y as plus droit, tant que tu ne te remaries pas. »** [Abû Dâwûd 2276]
 
 </details>
 
 ---
 
-### 🌍 Cas 3 : La mère veut voyager loin
+### 🧒 Cas 3 : L'enfant de 10 ans
 
-> **Situation** : La mère a la garde. Elle veut déménager dans un autre pays avec l'enfant.
+> **Situation** : Les deux parents sont séparés. Leur fils de 10 ans est réclamé par chacun.
 
-**❓ Peut-elle le faire ?**
-
-<details>
-<summary>📜 Voir la réponse</summary>
-
-**C'est problématique.**
-
-| Règle | Explication |
-|-------|-------------|
-| 👨 Le père a des droits | Droit de visite |
-| ✈️ Voyage = difficulté | Le père ne peut plus voir l'enfant |
-| ⚖️ Équilibre | L'intérêt de l'enfant prime |
-
-**Solutions possibles :**
-- Accord avec le père
-- Décision du juge
-- Arrangement pour les visites
-
-> ⚠️ **La mère ne peut pas unilatéralement priver le père de son enfant.**
-
-</details>
-
----
-
-### 🕌 Cas 4 : La mère non-musulmane
-
-> **Situation** : Le père est musulman, la mère chrétienne. Ils divorcent.
-
-**❓ La mère non-musulmane a-t-elle droit à la garde ?**
+**❓ Que fit le Prophète ﷺ dans un cas semblable ?**
 
 <details>
 <summary>📜 Voir la réponse</summary>
 
-**Divergence importante :**
-
-| Avis | Position |
-|------|----------|
-| 🔵 **Certains** | Elle perd la garde — l'Islam est condition |
-| 🟡 **D'autres** | Elle garde — l'Islam n'est pas condition |
-| 🟢 **Nuance** | Elle garde tant que ça ne nuit pas à la religion de l'enfant |
-
-**Le cas de 'Umar** : Il retira la garde à une mère juive par crainte pour la religion de l'enfant.
-
-**Condition** : Elle ne doit pas l'élever dans une autre religion.
-
-</details>
-
----
-
-### 🤝 Cas 5 : Garde partagée
-
-> **Situation** : Les parents veulent une garde partagée (une semaine chez chacun).
-
-**❓ Est-ce permis ?**
-
-<details>
-<summary>📜 Voir la réponse</summary>
-
-**C'est possible, mais pas idéal.**
-
-| Aspect | Considération |
-|--------|---------------|
-| ✅ **Permis** | Si les deux sont d'accord |
-| ⚠️ **Problème** | Instabilité pour l'enfant |
-| 👶 **Jeune enfant** | Besoin de stabilité |
-| 🧒 **Enfant plus grand** | Plus flexible |
-
-**Recommandation** : Une résidence principale + visites régulières du père.
+Il dit à l'enfant : **« Voici ton père et voici ta mère. Prends la main de celui que tu veux. »** L'enfant prit la main de sa mère. [Abû Dâwûd 2277]
 
 </details>
 
@@ -388,14 +153,13 @@ Ces enfants restèrent avec leur mère, dans la maison du Prophète ﷺ.
 
 ## 📊 Tableau Récapitulatif
 
-| Aspect | Règle |
-|--------|-------|
-| 🥇 **Priorité** | La mère, puis sa lignée, puis le père |
-| 💍 **Remariage** | La mère peut perdre la garde |
-| 📅 **Durée** | Jusqu'à 7-9 ans (divergence) |
-| 🎯 **Après** | L'enfant peut choisir |
-| 💰 **Dépenses** | Le père |
-| 🏠 **Logement** | Le père fournit |
+| Aspect | Ce que disent les textes | Preuve |
+|--------|--------------------------|--------|
+| 👩 **La mère** | « Tu y as plus droit, tant que tu ne te remaries pas » | Abû Dâwûd 2276 |
+| 👩‍👧 **La tante maternelle** | « La tante maternelle a le rang de la mère » | Al-Bukhârî 2699 |
+| 🧒 **Le choix de l'enfant** | « Prends la main de celui que tu veux » | Abû Dâwûd 2277 |
+| 💰 **La dépense** | « Au père de l'enfant de les nourrir et vêtir » | Al-Baqarah : 233 |
+| 🍼 **L'allaitement après divorce** | « Donnez-leur leurs salaires » | At-Talâq : 6 |
 
 ---
 
@@ -406,8 +170,7 @@ Ces enfants restèrent avec leur mère, dans la maison du Prophète ﷺ.
 > La garde des enfants est souvent un champ de bataille.
 >
 > **Réfléchis** :
-> - Comment les parents peuvent-ils mettre l'intérêt de l'enfant avant leur ego ?
-> - Le système actuel protège-t-il suffisamment les enfants ?
+> - Comment les parents peuvent-ils appliquer « La mère n'a pas à subir de dommage à cause de son enfant, ni le père » ?
 > - Comment la communauté peut-elle aider les familles séparées ?
 
 ---
@@ -416,11 +179,10 @@ Ces enfants restèrent avec leur mère, dans la maison du Prophète ﷺ.
 
 | Point | À retenir |
 |-------|-----------|
-| 👩 **La mère d'abord** | Priorité tant qu'elle ne se remarie pas |
-| 📋 **Conditions** | Raison, capacité, confiance |
-| 📅 **Durée** | Jusqu'au discernement (7 ans environ) |
-| 🎯 **L'enfant** | Peut choisir après |
-| 💰 **Le père** | Paie pour tout |
+| 👩 **La mère** | Plus en droit, tant qu'elle ne se remarie pas (Abû Dâwûd 2276) |
+| 👩‍👧 **La tante maternelle** | A le rang de la mère (Al-Bukhârî 2699) |
+| 🎯 **L'enfant** | Le Prophète ﷺ lui a laissé choisir (Abû Dâwûd 2277) |
+| 💰 **Le père** | Nourrit et habille l'enfant (Al-Baqarah : 233) |
 
 ---
 

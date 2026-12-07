@@ -5,7 +5,7 @@
 
 export const contentFr = `# 🔄 La Reprise (Ar-Raj'a) — La Seconde Chance
 
-> **« Et leurs époux sont plus en droit de les reprendre pendant cette période, s'ils veulent la réconciliation. »**
+> **﴿Et leurs époux seront plus en droit de les reprendre pendant cette période, s'ils veulent la réconciliation﴾**
 >
 > — **[Al-Baqarah : 228]**
 
@@ -21,285 +21,159 @@ export const contentFr = `# 🔄 La Reprise (Ar-Raj'a) — La Seconde Chance
 >
 > *« Si seulement je pouvais revenir en arrière... »*
 
-✅ **Bonne nouvelle : Il peut la reprendre !** (Si c'est un divorce révocable pendant la 'idda)
+✅ **Bonne nouvelle : s'il s'agit d'un premier ou d'un deuxième divorce et que la 'idda n'est pas finie, il peut la reprendre.**
 
-> 🎯 **Allah, dans Sa miséricorde, a donné aux époux une seconde chance : la raj'a (reprise).**
+> 🎯 **Allah a donné aux époux une seconde chance : la raj'a (reprise).**
 
 ---
 
 ## 📖 Qu'est-ce que la Raj'a ?
 
-### Définition
-
 | Terme | Signification |
 |-------|---------------|
 | **Raj'a** (رَجْعة) | Du verbe رَجَعَ = revenir |
-| **Juridiquement** | Le fait pour le mari de reprendre son épouse après un divorce révocable, pendant la 'idda, sans nouveau contrat |
-
-### 🔑 Points clés
-
-| Point | Explication |
-|-------|-------------|
-| 🔄 **Pas de nouveau contrat** | Contrairement au divorce irrévocable |
-| 💰 **Pas de nouvelle dot** | L'ancienne suffit |
-| 🤝 **Pas besoin du consentement de la femme** | C'est un droit du mari |
-| 👨 **Pas besoin du tuteur** | Le mariage n'a pas été rompu |
+| **Sens** | Le mari reprend son épouse pendant la 'idda d'un premier ou d'un deuxième divorce |
 
 ---
 
 ## 📋 Les Conditions de la Raj'a
 
-### Pour que la reprise soit valide
+| Condition | Preuve |
+|-----------|--------|
+| ⏳ **Pendant la 'idda** | « …pendant cette période » (Al-Baqarah : 228) |
+| 🔢 **Après un 1er ou un 2e divorce** | « Le divorce est permis pour seulement deux fois » (Al-Baqarah : 229) |
+| 💑 **Pour la réconciliation** | « …s'ils veulent la réconciliation » (Al-Baqarah : 228) |
+| 🚫 **Jamais pour nuire** | « Mais ne les retenez pas pour leur faire du tort » (Al-Baqarah : 231) |
 
-| Condition | Explication |
-|-----------|-------------|
-| 1️⃣ **Divorce révocable** | 1er ou 2ème divorce, pas le 3ème |
-| 2️⃣ **Après consommation** | Pas de 'idda si pas de consommation |
-| 3️⃣ **Pendant la 'idda** | Avant la fin des 3 cycles |
-| 4️⃣ **Pas de compensation** | Le khul' rend le divorce irrévocable |
+### Ce qui empêche la raj'a
 
-### Ce qui EMPÊCHE la raj'a
-
-| Situation | Résultat |
-|-----------|----------|
-| 3️⃣ 3ème divorce | ❌ Irrévocable majeur — Pas de reprise |
-| ⏰ 'Idda terminée | ❌ Nouveau contrat nécessaire |
-| 💰 Khul' | ❌ Divorce irrévocable mineur |
-| 💍 Avant consommation | ❌ Pas de 'idda, donc pas de reprise |
+| Situation | Preuve |
+|-----------|--------|
+| 3️⃣ **Le 3e divorce** | « Elle ne lui sera plus licite tant qu'elle n'aura pas épousé un autre » (Al-Baqarah : 230) |
+| ⏰ **La 'idda terminée** | Il faut un nouveau mariage (Al-Baqarah : 232) |
+| 💍 **Un divorce avant consommation** | Pas de 'idda (Al-Ahzâb : 49) |
 
 ---
 
-## 🗣️ Comment S'effectue la Raj'a ?
+## 👥 La Reprise Devant Témoins
 
-### 1️⃣ Par la parole
-
-| Formules valides | Exemples |
-|------------------|----------|
-| ✅ Explicites | « Je te reprends », « Je te ramène », « Je t'ai reprise » |
-| ✅ Implicites | « Tu es ma femme », « Reviens à la maison » (avec intention) |
-
-### 2️⃣ Par l'acte
-
-| Acte | Condition |
-|------|-----------|
-| 💑 Rapport intime | Avec intention de reprise |
-| 💋 Baiser ou toucher avec désir | Avec intention de reprise |
-
-> ⚠️ **L'intention est cruciale** : Un rapport sans intention de reprise ne compte pas comme raj'a (selon certains savants).
-
-### 3️⃣ Le témoignage
-
-> **« Et prenez deux témoins d'entre vous. »**
+> **﴿Puis quand elles atteignent le terme prescrit, retenez-les de façon convenable, ou séparez-vous d'elles de façon convenable; et prenez deux hommes intègres parmi vous comme témoins﴾**
 >
 > — **[At-Talâq : 2]**
 
-| Avis | Position |
-|------|----------|
-| 🔵 **Recommandé** | Majorité |
-| 🟡 **Obligatoire** | Certains savants |
-
-> 💡 **Conseil** : Toujours prendre des témoins pour éviter les litiges.
-
----
-
-## ⚖️ Statut de la Raj'a
-
-### C'est un DROIT du mari
-
-> **« Et leurs époux sont plus en droit de les reprendre. »**
+> On interrogea 'Imrân ibn Husayn (qu'Allah l'agrée) sur un homme qui divorce sa femme puis s'unit à elle, sans avoir pris de témoins ni de son divorce ni de sa reprise. Il dit : **« Tu as divorcé contrairement à la Sunna et tu l'as reprise contrairement à la Sunna. Prends des témoins de son divorce et de sa reprise, et ne recommence pas. »**
 >
-> — **[Al-Baqarah : 228]**
-
-| Aspect | Règle |
-|--------|-------|
-| 👨 **Droit exclusif du mari** | Il n'a pas besoin de sa permission |
-| ⏳ **Limité dans le temps** | Seulement pendant la 'idda |
-| 🔢 **Limité en nombre** | Maximum 2 reprises (après le 3ème = fini) |
-
-### La femme ne peut PAS refuser
-
-| Situation | Règle |
-|-----------|-------|
-| 😢 Elle ne veut pas revenir | ❌ Elle ne peut pas refuser |
-| 💔 Elle déteste son mari | ❌ Elle ne peut pas refuser |
-| 💰 **Sa solution** | Demander le khul' (dissolution) |
+> — **[Abû Dâwûd 2186]**
 
 ---
 
-## 📊 Effets de la Raj'a
+## 📊 Après la Reprise
 
-### Ce qui se passe après la reprise
-
-| Effet | Explication |
-|-------|-------------|
-| 💍 **Le mariage reprend** | Comme si le divorce n'avait pas eu lieu |
-| 📅 **Le compteur de divorces avance** | 1er divorce utilisé, il reste 2 |
-| 💰 **Pas de nouvelle dot** | L'ancienne est toujours valide |
-| 🏠 **Elle reste dans la maison** | Elle y était déjà pendant la 'idda |
-
-### Ce qui ne change PAS
-
-| Aspect | Statut |
-|--------|--------|
-| 🔢 **Nombre de divorces** | Il a utilisé un divorce, pas d'annulation |
-| 💍 **Contrat de mariage** | Reste le même |
-| 💰 **Dot** | Reste la même |
+| Ce qui reste | Preuve |
+|--------------|--------|
+| 🔢 **Le divorce prononcé compte** | Ibn 'Umar reprit sa femme, et dit : « Il m'a été compté comme un divorce » (Al-Bukhârî 5253) |
+| ➖ **Il ne reste qu'un divorce après le 2e** | « Le divorce est permis pour seulement deux fois » (Al-Baqarah : 229) |
 
 ---
 
 ## 🚫 Si la 'Idda est Terminée
 
-### Nouveau contrat nécessaire
+La reprise n'est plus possible : il faut un **nouveau mariage**, avec l'accord des deux.
 
-| Étape | Explication |
-|-------|-------------|
-| 👨 **Tuteur** | Doit être présent |
-| 👥 **Témoins** | Deux témoins probes |
-| 💰 **Nouvelle dot** | Peut être différente |
-| ✅ **Consentement de la femme** | Elle peut refuser cette fois |
+> **﴿Et quand vous divorcez d'avec vos épouses, et que leur délai expire, alors ne les empêchez pas de renouer avec leurs époux, s'ils s'agréent l'un l'autre, et conformément à la bienséance﴾**
+>
+> — **[Al-Baqarah : 232]**
 
-> 💡 **La différence** : Après la 'idda, c'est comme un nouveau mariage. Elle a le droit de dire non.
+C'est ce qui arriva à la sœur de Ma'qil ibn Yasâr : à la fin de sa 'idda, son ancien mari **la demanda de nouveau en mariage** [Al-Bukhârî 5331].
 
 ---
 
 ## 📜 Récit : Le Prophète ﷺ et Ibn 'Umar
 
-Quand **Ibn 'Umar** (qu'Allah les agrée) divorça sa femme pendant ses menstrues, le Prophète ﷺ ordonna :
+Quand **Ibn 'Umar** (qu'Allah les agrée) divorça sa femme pendant ses règles, le Prophète ﷺ dit à 'Umar :
 
-> **« Ordonne-lui de la REPRENDRE. »**
+> **« Ordonne-lui de la reprendre. »**
 >
-> — **[Bukhari et Muslim]**
+> — **[Al-Bukhârî 5251, Muslim 1471]**
 
 ### 🎯 Leçons
 
-| Leçon | Application |
-|-------|-------------|
-| 🔄 Le Prophète ﷺ a ordonné la reprise | Pour corriger le divorce bid'i |
-| ⏳ Pendant la 'idda | Car elle était encore en cours |
-| 📋 C'est une sunna | La raj'a fait partie de la Charia |
+| Leçon | Dans le hadith |
+|-------|----------------|
+| 🔄 La reprise peut réparer une erreur | « Ordonne-lui de la reprendre » |
+| ⏳ Elle se fait pendant la 'idda | Sa femme était encore dans sa 'idda |
 
 ---
 
-## 📜 Récit : L'homme qui a repris sa femme au dernier moment
+## 📜 Récit : Pourquoi le divorce a été limité à deux
 
-Un homme des Ansâr divorça sa femme. La 'idda arrivait à sa fin. Il alla la voir juste avant qu'elle ne soit terminée et dit :
+Ibn 'Abbâs (qu'Allah les agrée) explique qu'autrefois, **l'homme qui divorçait sa femme restait plus en droit de la reprendre, même s'il l'avait divorcée trois fois**. Cela fut abrogé, et Allah dit :
 
-> *« Je te reprends ! »*
-
-Puis il la divorça à nouveau. Quand la 'idda arriva à nouveau à sa fin, il la reprit. Puis il la divorça encore.
-
-Allah révéla alors :
-
-> **« Le divorce peut être prononcé DEUX fois : alors, soit la reprise de manière convenable, soit la séparation de bonne grâce. »**
+> **﴿Le divorce est permis pour seulement deux fois. Alors, c'est soit la reprise conformément à la bienséance, ou la libération avec gentillesse﴾**
 >
-> — **[Al-Baqarah : 229]**
+> — **[Al-Baqarah : 229 ; Abû Dâwûd 2195]**
 
 ### 🎯 Leçon
 
-| Point | Enseignement |
-|-------|--------------|
-| 🚫 Pas de jeu | La raj'a n'est pas pour nuire à la femme |
-| 2️⃣ Limite à 2 | Après le 3ème, c'est fini |
-| ⚖️ Justice | Soit on garde bien, soit on libère bien |
+| Point | Ce que dit le verset |
+|-------|---------------------|
+| 2️⃣ **Une limite** | « …pour seulement deux fois » |
+| ⚖️ **Deux voies seulement** | « …la reprise conformément à la bienséance, ou la libération avec gentillesse » |
 
 ---
 
-## 🎯 Cas Pratiques Contemporains
+## 🎯 Cas Pratiques
 
-### 📱 Cas 1 : La reprise par SMS
+### 😢 Cas 1 : La femme qui ne veut pas revenir
 
-> **Situation** : Ahmad a divorcé sa femme. 2 semaines plus tard, il lui envoie un SMS : « Je te reprends ».
+> **Situation** : Fatima a été divorcée une première fois. Son mari veut la reprendre. Elle dit : « Je ne veux plus de lui ! »
 
-**❓ La reprise est-elle valide ?**
+**❓ Que disent les textes ?**
 
 <details>
 <summary>📜 Voir la réponse</summary>
 
-**Oui, la reprise est valide.**
+**Le verset donne ce droit au mari, en vue de la réconciliation :** **﴿Et leurs époux seront plus en droit de les reprendre pendant cette période, s'ils veulent la réconciliation﴾** [Al-Baqarah : 228]
 
-| Raison | Explication |
-|--------|-------------|
-| 📝 L'écrit = parole | C'est une formule explicite |
-| ✅ Pendant la 'idda | Condition remplie |
-| 🆔 Identifiable | C'est bien lui qui l'a envoyé |
+**Mais jamais pour lui nuire :** **﴿Mais ne les retenez pas pour leur faire du tort﴾** [Al-Baqarah : 231]
 
-> 💡 **Conseil** : Mieux vaut le dire en personne avec des témoins pour éviter tout doute.
+**Et si elle ne peut plus vivre avec lui**, la Sunna lui ouvre le **khul'** : Habîba bint Sahl se plaignit au Prophète ﷺ, qui dit à son mari : **« Prends une partie de ses biens et sépare-toi d'elle. »** [Abû Dâwûd 2228] (leçon 11)
 
 </details>
 
 ---
 
-### 😢 Cas 2 : La femme qui refuse de revenir
+### ⏰ Cas 2 : La reprise après la fin de la 'idda
 
-> **Situation** : Fatima a été divorcée. Son mari veut la reprendre. Elle refuse catégoriquement : « Je ne veux plus de lui ! »
-
-**❓ Peut-elle refuser ?**
-
-<details>
-<summary>📜 Voir la réponse</summary>
-
-**Non, elle ne peut pas refuser la raj'a.**
-
-| Règle | Explication |
-|-------|-------------|
-| 👨 C'est un droit du mari | Pas besoin de son consentement |
-| ⏳ Pendant la 'idda | Elle est encore juridiquement son épouse |
-| 📖 Le verset est clair | « Leurs époux sont plus en droit de les reprendre » |
-
-**Sa solution si elle veut vraiment partir :**
-1. Demander le **khul'** (dissolution)
-2. Renoncer à sa dot ou une partie
-3. Le divorce devient alors irrévocable
-
-</details>
-
----
-
-### ⏰ Cas 3 : La reprise après la fin de la 'idda
-
-> **Situation** : Youssef a divorcé sa femme. 4 mois plus tard (après la 'idda), il veut la récupérer.
+> **Situation** : Youssef a divorcé sa femme une première fois. 4 mois plus tard, sa 'idda terminée, il veut la récupérer.
 
 **❓ Peut-il la reprendre ?**
 
 <details>
 <summary>📜 Voir la réponse</summary>
 
-**Non, pas par simple raj'a.**
-
-| Ce qu'il doit faire | Détail |
-|---------------------|--------|
-| 📝 Nouveau contrat | Avec tuteur et témoins |
-| 💰 Nouvelle dot | Négociée à nouveau |
-| ✅ Son consentement | Elle peut refuser cette fois |
-| 🔢 Toujours 1 divorce | Il lui reste 2 chances |
+**Pas par la raj'a**, qui se fait « pendant cette période » [Al-Baqarah : 228]. Il doit l'épouser de nouveau, **si tous deux s'agréent l'un l'autre** [Al-Baqarah : 232], comme l'ancien mari de la sœur de Ma'qil ibn Yasâr [Al-Bukhârî 5331].
 
 </details>
 
 ---
 
-### 💑 Cas 4 : Rapport pendant la 'idda sans intention
+### 👥 Cas 3 : La reprise sans témoins
 
-> **Situation** : Khalid a divorcé sa femme. Une nuit, ils ont un rapport, mais il n'avait pas l'intention de la reprendre.
+> **Situation** : Khalid a divorcé sa femme, puis l'a reprise quelques jours plus tard, sans que personne ne le sache.
 
-**❓ Est-elle reprise ?**
+**❓ Que dit la Sunna ?**
 
 <details>
 <summary>📜 Voir la réponse</summary>
 
-**Divergence savante :**
-
-| Avis | Position |
-|------|----------|
-| 🔵 **Majorité** | Le rapport = reprise automatique (l'intention implicite suffit) |
-| 🟡 **Certains** | Sans intention explicite, ce n'est pas une reprise |
-
-**L'avis le plus prudent** : Le rapport pendant la 'idda constitue une reprise, car l'acte lui-même implique l'intention de vie conjugale.
+'Imrân ibn Husayn répondit à un homme dans ce cas : **« Tu as divorcé contrairement à la Sunna et tu l'as reprise contrairement à la Sunna. Prends des témoins de son divorce et de sa reprise, et ne recommence pas. »** [Abû Dâwûd 2186]
 
 </details>
 
 ---
 
-### 3️⃣ Cas 5 : Vouloir reprendre après le 3ème divorce
+### 3️⃣ Cas 4 : Vouloir reprendre après le 3e divorce
 
 > **Situation** : Ahmad a divorcé sa femme 3 fois au fil des années. Il regrette énormément et veut la reprendre.
 
@@ -308,17 +182,7 @@ Allah révéla alors :
 <details>
 <summary>📜 Voir la réponse</summary>
 
-**Non, pas directement.**
-
-> **« S'il la répudie [la 3ème fois], elle ne lui sera plus licite tant qu'elle n'aura pas épousé un autre mari. »** [Al-Baqarah : 230]
-
-| Étapes obligatoires | Détail |
-|--------------------|--------|
-| 1️⃣ Elle épouse un autre homme | Mariage sincère, pas tahlîl |
-| 2️⃣ Ce mariage est consommé | Condition obligatoire |
-| 3️⃣ Ce mari la divorce ou décède | Fin normale du 2ème mariage |
-| 4️⃣ Elle termine sa 'idda du 2ème | Attendre |
-| 5️⃣ Nouveau contrat avec Ahmad | Comme un nouveau mariage |
+**❌ Non.** **﴿S'il divorce avec elle (la troisième fois) alors elle ne lui sera plus licite tant qu'elle n'aura pas épousé un autre﴾** [Al-Baqarah : 230]
 
 </details>
 
@@ -326,13 +190,12 @@ Allah révéla alors :
 
 ## 📊 Tableau Récapitulatif
 
-| Situation | Raj'a possible ? | Ce qu'il faut |
-|-----------|-----------------|---------------|
-| 1er ou 2ème divorce, pendant 'idda | ✅ Oui | Parole ou acte |
-| 1er ou 2ème divorce, après 'idda | ⚠️ Non | Nouveau contrat |
-| 3ème divorce | ❌ Non | Mariage intermédiaire |
-| Khul' | ❌ Non | Nouveau contrat |
-| Avant consommation | ❌ Non | Nouveau contrat |
+| Situation | Raj'a possible ? | Preuve |
+|-----------|------------------|--------|
+| 1er ou 2e divorce, pendant la 'idda | ✅ Oui | Al-Baqarah : 228 |
+| 1er ou 2e divorce, après la 'idda | ❌ Non : nouveau mariage | Al-Baqarah : 232 |
+| 3e divorce | ❌ Non | Al-Baqarah : 230 |
+| Divorce avant consommation | ❌ Non : pas de 'idda | Al-Ahzâb : 49 |
 
 ---
 
@@ -340,16 +203,9 @@ Allah révéla alors :
 
 > 🤔 **Question pour toi** :
 >
-> La raj'a est un droit du mari. La femme ne peut pas refuser.
+> Le Coran laisse au couple une 'idda pour revenir l'un vers l'autre, mais il interdit de reprendre sa femme pour lui nuire.
 >
-> Certains y voient une « injustice ». Mais réfléchis :
->
-> - La raj'a sauve des familles de l'éclatement
-> - Elle donne le temps de la réflexion
-> - Elle protège les enfants
-> - Si vraiment elle ne veut plus, elle a le khul'
->
-> **Cette règle est-elle vraiment injuste, ou est-ce notre compréhension qui est limitée ?**
+> **Réfléchis** : Comment cette seconde chance peut-elle sauver un foyer ? Et comment éviter qu'elle devienne un moyen de pression ?
 
 ---
 
@@ -357,12 +213,11 @@ Allah révéla alors :
 
 | Point | À retenir |
 |-------|-----------|
-| 📖 **Définition** | Reprendre son épouse pendant la 'idda |
-| ⚖️ **Droit du mari** | Sans consentement de la femme |
-| ⏳ **Condition** | Pendant la 'idda seulement |
-| 🔢 **Limite** | 2 fois maximum (pas après le 3ème) |
-| 🗣️ **Comment** | Parole ou acte |
-| 👥 **Témoins** | Recommandés ou obligatoires |
+| 📖 **Définition** | Reprendre son épouse pendant la 'idda d'un 1er ou 2e divorce |
+| ⏳ **Condition** | Pendant la 'idda (Al-Baqarah : 228) |
+| 🚫 **Interdit** | Reprendre pour nuire (Al-Baqarah : 231) |
+| 👥 **Témoins** | « Prends des témoins de son divorce et de sa reprise » (Abû Dâwûd 2186) |
+| 🔢 **Limite** | Deux divorces révocables (Al-Baqarah : 229) |
 
 ---
 

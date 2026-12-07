@@ -5,7 +5,7 @@
 
 export const contentFr = `# ⏳ La Période d'Attente ('Idda) — Le Temps Sacré après la Séparation
 
-> **« Et les femmes divorcées attendront trois périodes menstruelles. »**
+> **﴿Et les femmes divorcées doivent observer un délai d'attente de trois menstrues﴾**
 >
 > — **[Al-Baqarah : 228]**
 
@@ -19,15 +19,11 @@ export const contentFr = `# ⏳ La Période d'Attente ('Idda) — Le Temps Sacr�
 >
 > Elle dit : *« Pourquoi pas ? Le divorce est prononcé, je suis libre ! »*
 
-❌ **C'est interdit.**
+❌ **Ce n'est pas permis.**
 
-> **« Et ne vous décidez pas à conclure le mariage avant que le délai prescrit ne soit écoulé. »**
+> **﴿Et ne vous décidez au contrat de mariage qu'à l'expiration du délai prescrit﴾**
 >
 > — **[Al-Baqarah : 235]**
-
----
-
-> 🎯 **La 'idda n'est pas une punition. C'est une protection, une sagesse, et une période de possibilité de réconciliation.**
 
 ---
 
@@ -38,263 +34,150 @@ export const contentFr = `# ⏳ La Période d'Attente ('Idda) — Le Temps Sacr�
 | Terme | Signification |
 |-------|---------------|
 | **'Idda** (عِدَّة) | Du verbe عَدَّ = compter |
-| **Juridiquement** | Période pendant laquelle la femme attend après séparation avant de pouvoir se remarier |
+| **Sens** | La période que la femme attend après la séparation avant de pouvoir se remarier |
 
 ### Qui est concernée ?
 
-| Situation | 'Idda ? |
-|-----------|---------|
-| 💔 Femme divorcée (après consommation) | ✅ Oui |
-| ⚰️ Veuve | ✅ Oui |
-| 💍 Divorcée avant consommation | ❌ Non |
+| Situation | 'Idda ? | Preuve |
+|-----------|---------|--------|
+| 💔 Femme divorcée après consommation | ✅ Oui | Al-Baqarah : 228 |
+| ⚰️ Veuve | ✅ Oui | Al-Baqarah : 234 |
+| 💍 Divorcée avant consommation | ❌ Non | Al-Ahzâb : 49 |
 
-> **« Si vous épousez des croyantes et que vous les répudiez avant de les avoir touchées, vous ne leur imposerez pas de délai d'attente. »**
+> **﴿O vous qui croyez! Quand vous vous mariez avec des croyantes et qu'ensuite vous divorcez d'avec elles avant de les avoir touchées, vous ne pouvez leur imposer un délai d'attente﴾**
 >
 > — **[Al-Ahzâb : 49]**
 
 ---
 
-## 🎯 Les Sagesses de la 'Idda
+## 🎯 Ce que la 'Idda Préserve
 
-### 1️⃣ S'assurer qu'elle n'est pas enceinte
-
-| Raison | Explication |
-|--------|-------------|
-| 🤰 Éviter la confusion des filiations | Savoir qui est le père |
-| 👶 Protéger les droits de l'enfant | Nasab (filiation) clair |
-
-### 2️⃣ Permettre la réconciliation
-
-| Divorce révocable | Pendant la 'idda |
-|-------------------|------------------|
-| 💑 Le mari peut la reprendre | Sans nouveau contrat |
-| 🤔 Temps de réflexion | Pour les deux |
-| ❤️ L'amour peut revenir | Une seconde chance |
-
-### 3️⃣ Respecter la mémoire du défunt
-
-| Veuve | 'Idda de deuil |
-|-------|----------------|
-| 😢 Pleurer son mari | Période de deuil |
-| 🖤 Ne pas se remarier trop vite | Respect du défunt |
-
-### 4️⃣ Donner du temps pour gérer les émotions
-
-| Aspect | Explication |
-|--------|-------------|
-| 💔 Le cœur a besoin de guérir | Transition progressive |
-| 🏠 Stabilité | Ne pas précipiter une nouvelle union |
+| Ce que dit le texte | Preuve |
+|---------------------|--------|
+| 🤰 **La vérité sur la grossesse** | « Il ne leur est pas permis de taire ce qu'Allah a créé dans leurs ventres » (Al-Baqarah : 228) |
+| 💑 **La possibilité de réconciliation** | « Et leurs époux seront plus en droit de les reprendre pendant cette période, s'ils veulent la réconciliation » (Al-Baqarah : 228) |
+| ⏳ **Le temps de la réflexion** | « Tu ne sais pas si d'ici là Allah ne suscitera pas quelque chose de nouveau ! » (At-Talâq : 1) |
 
 ---
 
 ## 📊 Les Durées de la 'Idda
 
-### Tableau récapitulatif
-
-| Situation | Durée |
-|-----------|-------|
-| 🩸 **Divorcée avec menstrues** | 3 cycles menstruels (qurû') |
-| 🤰 **Divorcée enceinte** | Jusqu'à l'accouchement |
-| 👵 **Divorcée sans menstrues** | 3 mois lunaires |
-| ⚰️ **Veuve (non enceinte)** | 4 mois et 10 jours |
-| ⚰️ **Veuve enceinte** | Jusqu'à l'accouchement |
+| Situation | Durée | Preuve |
+|-----------|-------|--------|
+| 🩸 **Divorcée qui a ses règles** | 3 qurû' | Al-Baqarah : 228 |
+| 🤰 **Divorcée enceinte** | Jusqu'à l'accouchement | At-Talâq : 4 |
+| 👵 **Divorcée sans règles** (ménopause, ou pas encore réglée) | 3 mois | At-Talâq : 4 |
+| ⚰️ **Veuve non enceinte** | 4 mois et 10 jours | Al-Baqarah : 234 |
+| ⚰️ **Veuve enceinte** | Jusqu'à l'accouchement | Al-Bukhârî 3991, Muslim 1484 |
 
 ---
 
 ## 1️⃣ La 'Idda de la Femme Divorcée
 
-### A. Elle a des menstrues normales
+### A. Elle a ses règles
 
-> **« Et les femmes divorcées attendront trois qurû'. »**
+> **﴿Et les femmes divorcées doivent observer un délai d'attente de trois menstrues; et il ne leur est pas permis de taire ce qu'Allah a créé dans leurs ventres, si elles croient en Allah et au Jour dernier﴾**
 >
 > — **[Al-Baqarah : 228]**
 
-| Terme | Signification (divergence) |
-|-------|---------------------------|
-| 🔵 **Qurû' = règles** | Avis de l'école Hanafite |
-| 🟢 **Qurû' = pureté** | Avis de l'école Shaféite et Malikite |
-
-**En pratique :**
-- 3 cycles complets
-- Du divorce jusqu'à la fin du 3ème cycle
-
 ### B. Elle est enceinte
 
-> **« Et quant à celles qui sont enceintes, leur période est jusqu'à ce qu'elles accouchent. »**
+> **﴿Et quant à celles qui sont enceintes, leur période d'attente se terminera à leur accouchement﴾**
 >
 > — **[At-Talâq : 4]**
 
-| Règle | Explication |
-|-------|-------------|
-| 🤰 Jusqu'à l'accouchement | Même si c'est 9 mois |
-| ⚡ Même si elle accouche le lendemain | La 'idda est terminée |
+### C. Elle n'a pas de règles
 
-### C. Elle n'a pas de menstrues
-
-Soit parce qu'elle est trop jeune, soit à cause de la ménopause :
-
-> **« Si vous avez des doutes sur vos femmes qui n'espèrent plus avoir de règles, leur délai sera de trois mois. »**
+> **﴿Si vous avez des doutes à propos (de la période d'attente) de vos femmes qui n'espèrent plus avoir de règles, leur délai est de trois mois. De même pour celles qui n'ont pas encore de règles﴾**
 >
 > — **[At-Talâq : 4]**
-
-| Cas | Durée |
-|-----|-------|
-| 👧 Trop jeune pour les règles | 3 mois |
-| 👵 Ménopause | 3 mois |
-| ❓ Règles irrégulières | Cas complexe, consulter un savant |
 
 ---
 
 ## 2️⃣ La 'Idda de la Veuve
 
-> **« Ceux qui meurent parmi vous et laissent des épouses : elles doivent observer une période d'attente de quatre mois et dix jours. »**
+> **﴿Ceux des vôtres que la mort frappe et qui laissent des épouses: celles-ci doivent observer une période d'attente de quatre mois et dix jours﴾**
 >
 > — **[Al-Baqarah : 234]**
 
-### La règle générale
+### 📜 La veuve enceinte : Subay'a al-Aslamiyya
 
-| Situation | Durée |
-|-----------|-------|
-| ⚰️ Veuve non enceinte | **4 mois et 10 jours** |
-| 🤰 Veuve enceinte | Jusqu'à l'accouchement |
+Le mari de Subay'a mourut alors qu'elle était enceinte, et elle accoucha peu après sa mort. Elle raconte : *« J'allai voir le Messager d'Allah ﷺ et l'interrogeai. **Il me répondit que j'étais libre dès que j'avais accouché, et me dit de me marier si je le souhaitais.** »*
 
-### 📜 Récit : La veuve qui voulait se maquiller
+> — **[Al-Bukhârî 3991, Muslim 1484]**
 
-Une femme vint voir **Umm Salama** (qu'Allah l'agrée) pour demander si elle pouvait mettre du khôl pendant sa 'idda de veuve.
+### ⚫ Le deuil (Al-Ihdâd)
 
-Umm Salama rapporta que le Prophète ﷺ avait dit :
-
-> **« La femme endeuillée ne portera pas de vêtements teints sauf en noir, ne mettra pas de khôl, ne se parfumera pas, sauf un peu d'encens quand elle se purifie de ses règles. »**
+> Le Prophète ﷺ a dit : **« Il n'est pas permis à une femme qui croit en Allah et au Jour dernier de porter le deuil d'un mort plus de trois nuits, sauf pour un mari : [elle le porte] quatre mois et dix jours. »**
 >
-> — **[Rapporté par Abû Dâwûd]**
+> — **[Al-Bukhârî 5334]**
 
-### Ce qui est interdit pendant la 'idda de veuve
+> Umm 'Atiyya (qu'Allah l'agrée) dit : **« Il nous était interdit de porter le deuil d'un mort plus de trois jours, sauf pour un mari : quatre mois et dix jours. Nous ne mettions pas de khôl, nous ne nous parfumions pas, et nous ne portions pas de vêtement teint, sauf un vêtement de 'asb. »** Et il leur était permis, en se lavant de leurs règles, un peu d'encens.
+>
+> — **[Al-Bukhârî 5341, Muslim 938]**
 
-| Interdit | Explication |
-|----------|-------------|
-| 💄 Maquillage et parfum | Éviter d'attirer les prétendants |
-| 👗 Vêtements voyants | Par respect pour le défunt |
-| 🚪 Sortir la nuit sans nécessité | Rester chez elle |
-| 💍 Accepter des demandes en mariage | Même indirectes |
+> Le Prophète ﷺ a dit : **« La femme dont le mari est mort ne porte pas de vêtements teints au carthame ni à l'argile rouge, ni de bijoux ; elle ne se teint pas au henné et ne met pas de khôl. »**
+>
+> — **[Abû Dâwûd 2304]**
+
+| Ce que la veuve évite pendant son deuil | Preuve |
+|-----------------------------------------|--------|
+| 💄 Le khôl et le parfum | Al-Bukhârî 5341 |
+| 👗 Les vêtements teints et les bijoux | Al-Bukhârî 5341 ; Abû Dâwûd 2304 |
+| 🌿 Le henné | Abû Dâwûd 2304 |
+
+> 📜 **Même pour soigner un œil malade** : une femme demanda si sa fille veuve, qui souffrait des yeux, pouvait mettre du khôl. Le Prophète ﷺ répondit deux ou trois fois : **« Non. »** Puis il dit : **« Ce n'est que quatre mois et dix jours. »**
+>
+> — **[Al-Bukhârî 5336]**
+
+### 🏠 La veuve reste dans sa maison
+
+> Furay'a bint Mâlik perdit son mari et demanda au Prophète ﷺ de retourner chez sa famille. Il lui dit : **« Reste dans ta maison jusqu'à ce que le délai prescrit soit atteint. »**
+>
+> — **[Abû Dâwûd 2300, At-Tirmidhî 1204]**
 
 ---
 
-## 📋 Les Règles pendant la 'Idda
+## 📋 Les Règles pendant la 'Idda du Divorce
 
 ### 1️⃣ Le logement
 
-> **« Logez-les là où vous habitez selon vos moyens. »**
->
-> — **[At-Talâq : 6]**
-
-| Type de divorce | Règle |
-|-----------------|-------|
-| 💔 Révocable | Elle reste dans la maison conjugale |
-| 💔 Irrévocable | Elle reste aussi (majorité) ou peut partir (divergence) |
-| ⚰️ Veuve | Elle reste dans la maison du défunt |
-
-### 2️⃣ La pension alimentaire (nafaqa)
-
-| Situation | Nafaqa due ? |
-|-----------|--------------|
-| 💔 Divorce révocable | ✅ Oui — Elle est encore « épouse » |
-| 🤰 Divorcée enceinte | ✅ Oui — Jusqu'à l'accouchement |
-| 💔 Divorce irrévocable (non enceinte) | ❌ Non (majorité) ou ✅ Oui (Hanafites) |
-| ⚰️ Veuve | ❌ Non — Elle hérite |
-
-### 3️⃣ L'héritage
-
-| Situation | Héritage ? |
-|-----------|------------|
-| 💔 Divorce révocable + décès pendant 'idda | ✅ Oui — Elle hérite |
-| 💔 Divorce irrévocable + décès | ❌ Non — Le lien est coupé |
-| ⚰️ Veuve | ✅ Oui — C'est son droit |
-
----
-
-## 🔄 Divorce Révocable : La Reprise pendant la 'Idda
-
-### Le mari peut la reprendre
-
-| Condition | Règle |
-|-----------|-------|
-| ⏳ Pendant la 'idda | ✅ Reprise possible |
-| ⏳ Après la 'idda | ❌ Nouveau contrat nécessaire |
-| 🗣️ Par la parole | « Je te reprends » |
-| 💑 Par l'acte | Rapport avec intention de reprise |
-
-### Elle doit rester dans la maison
-
-> **« Ne les expulsez pas de leurs maisons et qu'elles n'en sortent pas. »**
+> **﴿Ne les faites pas sortir de leurs maisons, et qu'elles n'en sortent pas, à moins qu'elles n'aient commis une turpitude prouvée﴾**
 >
 > — **[At-Talâq : 1]**
 
-| Raison | Explication |
-|--------|-------------|
-| 🏠 Faciliter la réconciliation | Ils se voient tous les jours |
-| ❤️ Les cœurs peuvent s'adoucir | Le temps guérit |
-| 👨‍👩‍👧 L'intérêt des enfants | Stabilité |
+### 2️⃣ Sortir pour un besoin
 
----
-
-## 📜 Récit : Fatima bint Qays
-
-**Fatima bint Qays** (qu'Allah l'agrée) fut divorcée trois fois (divorce irrévocable). Son mari envoya quelqu'un avec du blé et de l'orge pour sa nafaqa.
-
-Elle se plaignit au Prophète ﷺ.
-
-> Le Prophète ﷺ dit : **« Tu n'as droit ni à la nafaqa ni au logement. »**
+> Jâbir (qu'Allah l'agrée) raconte que sa tante maternelle fut divorcée et voulut aller cueillir les dattes de ses palmiers. Un homme le lui reprocha. Elle alla voir le Prophète ﷺ, qui dit : **« Si, va cueillir les dattes de tes palmiers : peut-être en donneras-tu en aumône, ou feras-tu une bonne action. »**
 >
-> — **[Rapporté par Muslim]**
+> — **[Muslim 1483]**
 
-Puis il lui dit :
+### 3️⃣ La pension
 
-> **« Observe ta 'idda chez Umm Sharîk. »**
+| Situation | Preuve |
+|-----------|--------|
+| 🤰 **Divorcée enceinte** : pension jusqu'à l'accouchement | « Et si elles sont enceintes, pourvoyez à leurs besoins jusqu'à ce qu'elles aient accouché » (At-Talâq : 6) |
+| 💔 **Divorce définitif** : ni pension ni logement | Fâtima bint Qays (Muslim 1480) |
 
-Mais il changea d'avis et dit :
+---
 
-> **« Umm Sharîk reçoit beaucoup de visiteurs. Observe ta 'idda chez Ibn Umm Maktûm, car il est aveugle. Tu pourras te mettre à l'aise. »**
+## 📜 Récit : Fâtima bint Qays
+
+**Fâtima bint Qays** (qu'Allah l'agrée) fut divorcée de façon définitive. Son mari lui envoya de l'orge pour sa subsistance ; elle s'en plaignit au Messager d'Allah ﷺ.
+
+> Le Prophète ﷺ dit : **« Tu n'as droit ni à la pension ni au logement. »**
+
+Il lui dit d'abord d'observer sa 'idda chez Umm Sharîk, puis :
+
+> **« C'est une femme chez qui mes Compagnons vont souvent. Observe ta 'idda chez Ibn Umm Maktûm : c'est un aveugle, tu pourras ôter tes vêtements [de dessus]. »**
 >
-> — **[Muslim]**
-
-### 🎯 Leçons
-
-| Leçon | Application |
-|-------|-------------|
-| 💔 L'irrévocable = pas de nafaqa (avis) | Elle n'est plus épouse |
-| 🏠 Mais elle doit observer la 'idda | Pas n'importe où |
-| 👁️ Préserver la pudeur | Chez quelqu'un de confiance |
+> — **[Muslim 1480]**
 
 ---
 
-## 🎯 Cas Pratiques Contemporains
+## 🎯 Cas Pratiques
 
-### 📅 Cas 1 : Comment compter les 3 qurû' ?
-
-> **Situation** : Maryam a été divorcée le 15 du mois. Elle a ses règles du 1er au 7 de chaque mois.
-
-**❓ Quand sa 'idda se termine-t-elle ?**
-
-<details>
-<summary>📜 Voir la réponse</summary>
-
-**Selon l'avis que qurû' = cycles :**
-
-| Événement | Date |
-|-----------|------|
-| Divorce | 15 du mois 1 |
-| Règles 1 | 1-7 du mois 2 |
-| Règles 2 | 1-7 du mois 3 |
-| Règles 3 | 1-7 du mois 4 |
-| **Fin de 'idda** | 7 du mois 4 |
-
-> 💡 Elle compte 3 cycles COMPLETS après le divorce.
-
-</details>
-
----
-
-### 🤰 Cas 2 : Divorcée et découvre sa grossesse
+### 🤰 Cas 1 : Divorcée et découvre sa grossesse
 
 > **Situation** : Fatima a été divorcée. Un mois plus tard, elle découvre qu'elle est enceinte.
 
@@ -303,86 +186,61 @@ Mais il changea d'avis et dit :
 <details>
 <summary>📜 Voir la réponse</summary>
 
-**Sa 'idda = jusqu'à l'accouchement.**
+**Jusqu'à l'accouchement** : **﴿Et quant à celles qui sont enceintes, leur période d'attente se terminera à leur accouchement﴾** [At-Talâq : 4]
 
-| Règle | Application |
-|-------|-------------|
-| 📅 Plus de 3 qurû' | La grossesse change tout |
-| 🤰 Jusqu'à la naissance | Même si c'est 8 mois |
-| 💰 Nafaqa due | Car elle porte son enfant |
-
-> **« Et quant à celles qui sont enceintes, leur période est jusqu'à ce qu'elles accouchent. »** [At-Talâq : 4]
+Et son ex-mari pourvoit à ses besoins jusque-là [At-Talâq : 6].
 
 </details>
 
 ---
 
-### ⚰️ Cas 3 : La veuve enceinte
+### ⚰️ Cas 2 : La veuve enceinte
 
 > **Situation** : Le mari de Khadija décède. Elle est enceinte de 7 mois.
 
-**❓ Doit-elle attendre 4 mois et 10 jours après l'accouchement ?**
+**❓ Doit-elle attendre 4 mois et 10 jours ?**
 
 <details>
 <summary>📜 Voir la réponse</summary>
 
-**Non. Sa 'idda = jusqu'à l'accouchement.**
-
-| Règle | Explication |
-|-------|-------------|
-| 🤰 La grossesse prime | Même si le décès date d'hier |
-| ⚡ Si elle accouche demain | Sa 'idda est terminée |
-| 📜 Preuve | Le hadith de Subay'a al-Aslamiyya |
-
-**Le récit de Subay'a :**
-
-Elle accoucha quelques jours après le décès de son mari. Le Prophète ﷺ lui permit de se remarier.
+**Sa 'idda se termine à l'accouchement.** C'est ce que le Prophète ﷺ répondit à Subay'a al-Aslamiyya, qui avait accouché peu après la mort de son mari : elle était libre dès son accouchement [Al-Bukhârî 3991, Muslim 1484].
 
 </details>
 
 ---
 
-### 🏠 Cas 4 : La divorcée qui veut partir chez ses parents
+### 🏠 Cas 3 : La divorcée qui veut partir chez ses parents
 
-> **Situation** : Layla a été divorcée (révocable). Elle veut quitter la maison pour aller chez ses parents.
+> **Situation** : Layla a été divorcée une première fois. Elle veut quitter la maison pour aller vivre chez ses parents pendant sa 'idda.
 
 **❓ Peut-elle ?**
 
 <details>
 <summary>📜 Voir la réponse</summary>
 
-**Non, sauf cas de force majeure.**
+Le Coran dit : **﴿Ne les faites pas sortir de leurs maisons, et qu'elles n'en sortent pas﴾** [At-Talâq : 1]
 
-> **« Ne les expulsez pas de leurs maisons et qu'elles n'en sortent pas. »** [At-Talâq : 1]
-
-| Règle | Explication |
-|-------|-------------|
-| 🏠 Elle reste chez son mari | C'est une obligation |
-| 🔄 Pour faciliter la reprise | Le divorce est révocable |
-| 🚪 Exceptions | Violence, danger réel |
+Sortir pour un besoin est autre chose : le Prophète ﷺ permit à la tante de Jâbir, divorcée, d'aller cueillir ses dattes [Muslim 1483].
 
 </details>
 
 ---
 
-### 💍 Cas 5 : Demander en mariage une femme en 'idda
+### 💍 Cas 4 : Demander en mariage une femme en 'idda
 
-> **Situation** : Ahmad veut épouser une veuve. Elle est encore dans sa 'idda de 4 mois.
+> **Situation** : Ahmad veut épouser une veuve. Elle est encore dans sa 'idda de 4 mois et 10 jours.
 
 **❓ Peut-il la demander ?**
 
 <details>
 <summary>📜 Voir la réponse</summary>
 
-**Demande explicite = ❌ INTERDITE**
+| ✅ Permis par le verset | ❌ Interdit par le verset |
+|------------------------|--------------------------|
+| Faire allusion à une proposition de mariage | « Ne leur promettez rien secrètement » |
+| En garder l'intention pour soi | « Ne vous décidez au contrat de mariage qu'à l'expiration du délai prescrit » |
 
-> **« Et ne vous décidez pas à conclure le mariage avant que le délai prescrit ne soit écoulé. »** [Al-Baqarah : 235]
-
-| Permis | Interdit |
-|--------|----------|
-| 🤫 Garder l'intention pour soi | 💬 « Je veux t'épouser ! » |
-| 💭 Allusion indirecte | 📝 Demande officielle |
-| ⏳ Attendre la fin | 💍 Se fiancer |
+> — **[Al-Baqarah : 235]**
 
 </details>
 
@@ -392,11 +250,11 @@ Elle accoucha quelques jours après le décès de son mari. Le Prophète ﷺ lui
 
 > 🤔 **Question pour toi** :
 >
-> La 'idda protège la femme, clarifie la filiation, et donne une chance à la réconciliation.
+> La 'idda établit la vérité sur la grossesse et laisse une chance à la réconciliation.
 >
 > Pourtant, beaucoup la voient comme une « prison » ou une « punition ».
 >
-> **Réfléchis** : Comment expliquer les sagesses de la 'idda aux musulmans qui la perçoivent négativement ?
+> **Réfléchis** : Que change le verset « Tu ne sais pas si d'ici là Allah ne suscitera pas quelque chose de nouveau ! » dans ta façon de voir la 'idda ?
 
 ---
 
@@ -404,11 +262,11 @@ Elle accoucha quelques jours après le décès de son mari. Le Prophète ﷺ lui
 
 | Situation | Durée de 'idda |
 |-----------|----------------|
-| 🩸 Divorcée avec règles | 3 cycles (qurû') |
-| 🤰 Divorcée enceinte | Jusqu'à l'accouchement |
-| 👵 Divorcée sans règles | 3 mois |
-| ⚰️ Veuve | 4 mois et 10 jours |
-| 🤰 Veuve enceinte | Jusqu'à l'accouchement |
+| 🩸 Divorcée qui a ses règles | 3 qurû' (Al-Baqarah : 228) |
+| 🤰 Divorcée enceinte | Jusqu'à l'accouchement (At-Talâq : 4) |
+| 👵 Divorcée sans règles | 3 mois (At-Talâq : 4) |
+| ⚰️ Veuve | 4 mois et 10 jours (Al-Baqarah : 234), avec le deuil (Al-Bukhârî 5334) |
+| 🤰 Veuve enceinte | Jusqu'à l'accouchement (Al-Bukhârî 3991) |
 
 ---
 

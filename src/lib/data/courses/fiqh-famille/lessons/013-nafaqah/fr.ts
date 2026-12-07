@@ -5,7 +5,7 @@
 
 export const contentFr = `# 💰 La Pension Alimentaire — An-Nafaqah
 
-> **« Que celui qui est aisé dépense de son aisance. Et celui dont les biens sont limités, qu'il dépense de ce qu'Allah lui a donné. »**
+> **﴿Que celui qui est aisé dépense de sa fortune; et que celui dont les biens sont restreints dépense selon ce qu'Allah lui a accordé. Allah n'impose à personne que selon ce qu'Il lui a donné, et Allah fera succéder l'aisance à la gêne﴾**
 >
 > — **[At-Talâq : 7]**
 
@@ -17,390 +17,177 @@ export const contentFr = `# 💰 La Pension Alimentaire — An-Nafaqah
 
 > Hind bint 'Utba vint voir le Prophète ﷺ et dit :
 >
-> *« Ô Messager d'Allah ! Abû Sufyân est un homme avare. Il ne me donne pas ce qui me suffit, ni à mes enfants. Puis-je prendre de son argent sans qu'il le sache ? »*
+> *« Ô Messager d'Allah ! Abû Sufyân est un homme avare. Il ne me donne pas ce qui nous suffit, à moi et à mon enfant, sauf ce que je prends de ses biens à son insu. »*
 >
 > Le Prophète ﷺ dit :
 >
-> **« Prends ce qui te suffit, à toi et à tes enfants, de manière convenable. »**
+> **« Prends ce qui te suffit, à toi et à ton enfant, selon le convenable. »**
 >
-> — **[Rapporté par Al-Bukhârî et Muslim]**
-
-> 🎯 **Le mari doit dépenser pour sa famille. S'il refuse, la femme peut prendre elle-même.**
+> — **[Al-Bukhârî 5364, Muslim 1714]**
 
 ---
 
-### 📜 Scène : L'avertissement terrible
+### 📜 Scène : L'avertissement
 
 > Le Prophète ﷺ a dit :
 >
-> **« Il suffit comme péché à l'homme de négliger ceux qu'il doit nourrir. »**
+> **« C'est un péché suffisant pour l'homme que de retenir la subsistance de ceux dont il a la charge. »**
 >
-> — **[Rapporté par Ahmad et Abû Dâwûd]**
+> — **[Muslim 996]**
 
-> 😱 **Négliger la nafaqah = péché grave.**
+> Et il a dit : **« C'est un péché suffisant pour l'homme que de laisser à l'abandon ceux qu'il doit nourrir. »**
+>
+> — **[Abû Dâwûd 1692]**
 
 ---
 
 ## 📖 Qu'est-ce que la Nafaqah ?
 
-### Définition
-
 | Terme | Signification |
 |-------|---------------|
 | **Nafaqah** (نَفَقة) | De إنفاق = dépenser |
-| **Juridiquement** | Subvenir aux besoins de ceux dont on a la charge |
-
-### Ce qu'elle inclut
-
-| Poste | Exemples |
-|-------|----------|
-| 🍽️ **Nourriture** | Repas quotidiens |
-| 👕 **Vêtements** | Habits saisonniers |
-| 🏠 **Logement** | Toit décent |
-| 🏥 **Santé** | Soins médicaux |
-| 📚 **Éducation** | Frais scolaires (pour les enfants) |
-| 🧹 **Services** | Aide ménagère si nécessaire |
+| **Sens** | Subvenir aux besoins de ceux dont on a la charge |
 
 ---
 
-## ⚖️ Les Causes de l'Obligation de la Nafaqah
+## 🌟 Dépenser pour sa Famille est une Récompense
 
-### Les trois causes
-
-| Cause | Pour qui ? |
-|-------|-----------|
-| 💍 **Le mariage** | Pour l'épouse |
-| 👨‍👩‍👧 **La parenté** | Pour les enfants, parents, proches |
-| 🐄 **La propriété** | Pour les serviteurs, les animaux |
+| Hadith | Preuve |
+|--------|--------|
+| « Quand l'homme dépense pour sa famille en espérant la récompense d'Allah, c'est pour lui une aumône. » | Al-Bukhârî 55 |
+| « Tu ne dépenseras rien en recherchant le Visage d'Allah sans en être récompensé, même la bouchée que tu mets dans la bouche de ta femme. » | Al-Bukhârî 1295 |
+| « Un dinar que tu dépenses dans le sentier d'Allah, un dinar pour affranchir un esclave, un dinar que tu donnes en aumône à un pauvre, et un dinar que tu dépenses pour ta famille : le plus grand en récompense est celui que tu dépenses pour ta famille. » | Muslim 995 |
 
 ---
 
 ## 💍 La Nafaqah de l'Épouse
 
-### L'obligation
-
-> Allah dit :
+> Le Prophète ﷺ a dit des épouses, lors du pèlerinage d'adieu :
 >
-> **« Le père de l'enfant doit pourvoir à leur nourriture et à leur habillement de manière convenable. »**
+> **« Vous leur devez leur nourriture et leur habillement, selon le convenable. »**
 >
-> — **[Al-Baqarah : 233]**
+> — **[Muslim 1218]**
 
-> Le Prophète ﷺ a dit :
->
-> **« Elles ont droit sur vous à leur nourriture et leur habillement de manière convenable. »**
->
-> — **[Rapporté par Muslim]**
+### La mesure : selon la capacité du mari
 
-### Ce qu'elle comprend
-
-| Poste | Détail |
-|-------|--------|
-| 🏠 **Logement** | Indépendant, décent |
-| 🍽️ **Nourriture** | Suffisante, de qualité |
-| 👗 **Vêtements** | Selon la saison |
-| 🧹 **Aide ménagère** | Si elle est habituée (divergence) |
-| 🏥 **Soins** | Médicaments, médecin |
-| 💄 **Parure** | Selon certains |
-
-### La mesure : Selon la capacité du mari
-
-> Allah dit :
->
-> **« Que celui qui est aisé dépense de son aisance. Et celui dont les biens sont limités, qu'il dépense de ce qu'Allah lui a donné. »**
+> **﴿Que celui qui est aisé dépense de sa fortune; et que celui dont les biens sont restreints dépense selon ce qu'Allah lui a accordé﴾**
 >
 > — **[At-Talâq : 7]**
-
-| Niveau du mari | Nafaqah |
-|----------------|---------|
-| 💎 **Riche** | Élevée |
-| 💵 **Moyen** | Moyenne |
-| 😓 **Pauvre** | Selon sa capacité |
-
----
-
-## 📋 Conditions de l'Obligation de la Nafaqah pour l'Épouse
-
-### Les conditions
-
-| Condition | Explication |
-|-----------|-------------|
-| ✅ **Contrat valide** | Mariage sahih |
-| ✅ **Mise à disposition** | Elle se met à sa disposition (tamkin) |
-| ❌ **Pas de nushuz** | Si elle désobéit gravement, elle perd la nafaqah |
-
-### Le nushuz fait-il perdre la nafaqah ?
-
-| Situation | Règle |
-|-----------|-------|
-| 😤 **Elle refuse ses droits** | Elle perd la nafaqah |
-| 😢 **Elle a une excuse** | Elle ne perd pas |
-| 🏠 **Elle quitte la maison** | Sans permission → perd |
 
 ---
 
 ## 💔 La Nafaqah Après le Divorce
 
-### Pour la divorcée révocable
-
-| Règle | Détail |
-|-------|--------|
-| 🏠 **Logement** | Obligatoire |
-| 🍽️ **Nourriture** | Obligatoire |
-| 👗 **Vêtements** | Obligatoire |
-
-Elle reste « épouse » pendant la 'idda.
-
-### Pour la divorcée irrévocable (non enceinte)
-
-| Avis | Position |
-|------|----------|
-| 🔵 **Hanafites** | Logement ET nourriture |
-| 🟡 **Majorité** | Logement SEULEMENT |
-
-> Allah dit :
->
-> **« Faites-les habiter où vous habitez, selon vos moyens. »**
->
-> — **[At-Talâq : 6]**
-
-### Pour la divorcée enceinte
-
-| Règle | Détail |
-|-------|--------|
-| ✅ **Tout** | Logement, nourriture, vêtements |
-
-> Allah dit :
->
-> **« Et si elles sont enceintes, dépensez pour elles jusqu'à ce qu'elles accouchent. »**
->
-> — **[At-Talâq : 6]**
+| Situation | Preuve |
+|-----------|--------|
+| 🏠 **Pendant la 'idda** : elle reste dans sa maison | « Ne les faites pas sortir de leurs maisons » (At-Talâq : 1) |
+| 🏠 **Le logement selon les moyens** | « Et faites que ces femmes habitent où vous habitez, et suivant vos moyens » (At-Talâq : 6) |
+| 🤰 **Enceinte** : jusqu'à l'accouchement | « Et si elles sont enceintes, pourvoyez à leurs besoins jusqu'à ce qu'elles aient accouché » (At-Talâq : 6) |
+| 🍼 **Si elle allaite l'enfant** | « Puis, si elles allaitent [l'enfant né] de vous, donnez-leur leurs salaires » (At-Talâq : 6) |
+| 💔 **Divorce définitif** : Fâtima bint Qays | « Tu n'as droit ni à la pension ni au logement » (Muslim 1480) |
 
 ---
 
 ## 👶 La Nafaqah des Enfants
 
-### L'obligation du père
-
-> Le Prophète ﷺ a dit :
+> **﴿Au père de l'enfant de les nourrir et vêtir de manière convenable. Nul ne doit supporter plus que ses moyens﴾**
 >
-> **« Commence par toi-même, puis par ceux dont tu as la charge. »**
+> — **[Al-Baqarah : 233]**
+
+### Commencer par ceux dont on a la charge
+
+> Le Prophète ﷺ a dit : **« La meilleure aumône est celle qui laisse [son auteur] dans l'aisance, et commence par ceux dont tu as la charge. »**
 >
-> — **[Rapporté par Muslim]**
+> — **[Al-Bukhârî 1426]**
 
-| Règle | Explication |
-|-------|-------------|
-| 👨 **Le père** | C'est lui qui dépense |
-| 👩 **La mère** | N'a pas cette obligation |
-| 💰 **Capacité** | Selon ses moyens |
-
-### Jusqu'à quand ?
-
-| Pour qui ? | Jusqu'à |
-|------------|---------|
-| 👦 **Le fils** | Puberté + capacité de travailler |
-| 👧 **La fille** | Mariage |
-| 🧓 **Incapable** | Toute la vie |
-
-### Si le père est absent ou refuse
-
-| Situation | Solution |
-|-----------|----------|
-| 😤 **Le père refuse** | La mère peut prendre (hadith de Hind) |
-| ❌ **Le père est mort** | L'héritier ou le Trésor Public |
-| 💸 **Le père est pauvre** | La mère si elle est riche |
+> Et il a dit : **« Commence par toi-même et donne-toi en aumône. S'il reste quelque chose, ce sera pour ta famille. »**
+>
+> — **[Muslim 997]**
 
 ---
 
 ## 👴 La Nafaqah des Parents
 
-### L'obligation des enfants
-
-> Allah dit :
+> **﴿Ils t'interrogent: «Qu'est-ce qu'on doit dépenser?» Dis: «Ce que vous dépensez de bien devrait être pour les père et mère, les proches, les orphelins, les pauvres et les voyageurs indigents﴾**
 >
-> **« Et envers les père et mère, la bienfaisance. »**
+> — **[Al-Baqarah : 215]**
+
+> Un homme dit : *« Ô Messager d'Allah ! J'ai des biens et des enfants, et mon père veut s'emparer de mes biens. »* Il dit : **« Toi et tes biens appartenez à ton père. »**
 >
-> — **[Al-Isrâ' : 23]**
-
-| Règle | Explication |
-|-------|-------------|
-| ✅ **Obligatoire** | Si les parents sont pauvres |
-| 👨‍👩‍👧‍👦 **Les enfants** | Riches et capables |
-| 📊 **Priorité** | Après soi-même et son épouse |
-
-### L'ordre de priorité pour recevoir la nafaqah
-
-| Rang | Qui ? |
-|------|-------|
-| 1️⃣ | Soi-même |
-| 2️⃣ | L'épouse |
-| 3️⃣ | Les enfants |
-| 4️⃣ | Les parents |
-| 5️⃣ | Les autres proches |
+> — **[Ibn Mâjah 2291]**
 
 ---
 
-## 📜 Récits
+## 📜 Récit : L'homme aux dinars
 
-### Hind et Abû Sufyân
+Le Prophète ﷺ ordonna de faire l'aumône. Un homme dit :
 
-**Hind bint 'Utba** était la femme d'**Abû Sufyân** (qu'Allah l'agrée). Avant l'Islam, elle était connue pour sa fierté.
+> *« Ô Messager d'Allah, j'ai un dinar. »* — **« Fais-en l'aumône à toi-même. »**
+>
+> *« J'en ai un autre. »* — **« Fais-en l'aumône à ton enfant. »**
+>
+> *« J'en ai un autre. »* — **« Fais-en l'aumône à ton épouse. »**
+>
+> *« J'en ai un autre. »* — **« Fais-en l'aumône à ton serviteur. »**
+>
+> *« J'en ai un autre. »* — **« Tu sais mieux [où le mettre]. »**
+>
+> — **[Abû Dâwûd 1691, An-Nasâ'î 2535]**
 
-Abû Sufyân était riche, mais avare. Il ne donnait pas assez à Hind et ses enfants.
-
-> Elle demanda au Prophète ﷺ : *« Puis-je prendre de son argent sans qu'il le sache ? »*
-
-La réponse du Prophète ﷺ fut révolutionnaire :
-
-> **« Prends ce qui te suffit, à toi et à tes enfants, de manière convenable. »**
-
-### 🎯 Leçons
-
-| Leçon | Application |
-|-------|-------------|
-| 💰 Le mari doit dépenser | C'est son obligation |
-| 👩 La femme a un droit | Pas une faveur |
-| 🔐 Elle peut prendre si besoin | Sans demander permission |
-| ⚖️ De manière convenable | Pas d'excès |
+> 🎯 **La dépense commence par la famille.**
 
 ---
 
-### L'homme aux deux dirhams
-
-Un homme vint voir le Prophète ﷺ avec deux dirhams.
-
-> Le Prophète ﷺ dit : **« Dépense-les pour ta famille. »**
->
-> L'homme dit : *« J'en ai d'autres. »*
->
-> Le Prophète ﷺ : **« Dépense-les pour tes enfants. »**
->
-> L'homme : *« J'en ai d'autres. »*
->
-> Le Prophète ﷺ : **« Dépense-les pour ta femme. »**
->
-> L'homme : *« J'en ai d'autres. »*
->
-> Le Prophète ﷺ : **« Dépense-les pour ton serviteur. »**
->
-> L'homme : *« J'en ai d'autres. »*
->
-> Le Prophète ﷺ : **« Tu sais mieux où les mettre. »**
->
-> — **[Rapporté par An-Nasâ'î]**
-
-> 🎯 **La charité commence par la famille.**
-
----
-
-## 🎯 Cas Pratiques Contemporains
+## 🎯 Cas Pratiques
 
 ### 💸 Cas 1 : Le mari refuse de dépenser
 
 > **Situation** : Ahmad est riche mais refuse de dépenser pour sa femme. Elle doit emprunter à sa famille.
 
-**❓ Que peut-elle faire ?**
+**❓ Que dit la Sunna ?**
 
 <details>
 <summary>📜 Voir la réponse</summary>
 
-**Plusieurs options :**
+**Il pèche** : **« C'est un péché suffisant pour l'homme que de retenir la subsistance de ceux dont il a la charge. »** [Muslim 996]
 
-| Option | Détail |
-|--------|--------|
-| 1️⃣ **Prendre elle-même** | Comme Hind — de manière convenable |
-| 2️⃣ **Porter l'affaire au juge** | Le juge le contraint |
-| 3️⃣ **Demander le divorce** | C'est une raison valable |
-
-> 💡 **Le mari qui refuse la nafaqah commet un péché grave.**
+**Elle peut prendre ce qui lui suffit** : **« Prends ce qui te suffit, à toi et à ton enfant, selon le convenable. »** [Al-Bukhârî 5364]
 
 </details>
 
 ---
 
-### 🏠 Cas 2 : Elle veut un logement indépendant
-
-> **Situation** : Le mari veut que sa femme vive avec ses parents. Elle refuse.
-
-**❓ A-t-elle le droit ?**
-
-<details>
-<summary>📜 Voir la réponse</summary>
-
-**Oui, elle a le droit.**
-
-| Règle | Détail |
-|-------|--------|
-| 🏠 **Logement indépendant** | C'est son droit |
-| 👨‍👩‍👦 **Avec les beaux-parents ?** | Pas obligatoire |
-| ⚖️ **Sauf si elle accepte** | C'est son choix |
-
-> 💡 **Le mari doit lui fournir un logement où elle n'est pas gênée.**
-
-</details>
-
----
-
-### 💔 Cas 3 : Nafaqah après khul'
-
-> **Situation** : Fatima a demandé le khul'. A-t-elle droit à la nafaqah pendant la 'idda ?
-
-**❓ Quelle est la règle ?**
-
-<details>
-<summary>📜 Voir la réponse</summary>
-
-**Le khul' = divorce irrévocable mineur.**
-
-| Si elle est... | Nafaqah ? |
-|----------------|-----------|
-| 🤰 **Enceinte** | Oui — logement + nourriture |
-| 👩 **Non enceinte** | Logement seulement (majorité) |
-
-</details>
-
----
-
-### 👶 Cas 4 : Le père ne paie pas pour les enfants
+### 👶 Cas 2 : Le père ne paie pas pour les enfants
 
 > **Situation** : Après le divorce, Karim refuse de payer pour ses enfants.
 
-**❓ Que peut faire la mère ?**
+**❓ Que dit le Coran ?**
 
 <details>
 <summary>📜 Voir la réponse</summary>
 
-**Elle a plusieurs recours :**
+**Le divorce ne supprime pas son devoir** : **﴿Au père de l'enfant de les nourrir et vêtir de manière convenable﴾** [Al-Baqarah : 233]
 
-| Option | Détail |
-|--------|--------|
-| ⚖️ **Tribunal** | Demander une pension alimentaire |
-| 💰 **Prendre directement** | Si elle a accès à son argent |
-| 🏛️ **Aide de l'État** | Le Trésor Public (Bayt al-Mâl) |
-
-> 💡 **Le père doit dépenser même s'il est divorcé.**
+Et si la mère allaite l'enfant après le divorce : **﴿donnez-leur leurs salaires﴾** [At-Talâq : 6]
 
 </details>
 
 ---
 
-### 👴 Cas 5 : Les parents âgés
+### 👴 Cas 3 : Les parents âgés
 
 > **Situation** : Les parents de Yusuf sont âgés et pauvres. Lui est riche.
 
-**❓ Doit-il les prendre en charge ?**
+**❓ Que disent les textes ?**
 
 <details>
 <summary>📜 Voir la réponse</summary>
 
-**Oui, c'est obligatoire.**
+**﴿Ce que vous dépensez de bien devrait être pour les père et mère…﴾** [Al-Baqarah : 215]
 
-| Règle | Détail |
-|-------|--------|
-| ✅ **Obligation** | Subvenir à leurs besoins |
-| 🍽️ **Tout** | Logement, nourriture, soins |
-| 😇 **En plus** | C'est un acte de piété filiale |
+**﴿Et (marquez) de la bonté envers les père et mère﴾** [Al-Isrâ' : 23]
 
-> Le Prophète ﷺ a dit : **« Lui et son argent appartiennent à son père. »** [Ibn Mâjah]
+**« Toi et tes biens appartenez à ton père. »** [Ibn Mâjah 2291]
 
 </details>
 
@@ -408,13 +195,13 @@ Un homme vint voir le Prophète ﷺ avec deux dirhams.
 
 ## 📊 Tableau Récapitulatif
 
-| Qui reçoit ? | Qui donne ? | Conditions |
-|--------------|-------------|------------|
-| 👩 **Épouse** | Mari | Contrat valide, pas de nushuz |
-| 💔 **Divorcée révocable** | Ex-mari | Pendant la 'idda |
-| 🤰 **Divorcée enceinte** | Ex-mari | Jusqu'à l'accouchement |
-| 👶 **Enfants** | Père | Jusqu'à autonomie |
-| 👴 **Parents** | Enfants riches | Si parents pauvres |
+| Qui reçoit ? | Qui donne ? | Preuve |
+|--------------|-------------|--------|
+| 👩 **Épouse** | Mari | Muslim 1218 ; At-Talâq : 7 |
+| 💔 **Divorcée pendant la 'idda** | Ex-mari | At-Talâq : 1, 6 |
+| 🤰 **Divorcée enceinte** | Ex-mari | At-Talâq : 6 |
+| 👶 **Enfants** | Père | Al-Baqarah : 233 |
+| 👴 **Parents** | Enfants | Al-Baqarah : 215 ; Ibn Mâjah 2291 |
 
 ---
 
@@ -422,12 +209,11 @@ Un homme vint voir le Prophète ﷺ avec deux dirhams.
 
 > 🤔 **Question pour toi** :
 >
-> La nafaqah assure la dignité de la famille.
+> Le Prophète ﷺ a dit que le dinar dépensé pour sa famille est le plus grand en récompense.
 >
 > **Réfléchis** :
-> - Pourquoi certains hommes négligent-ils cette obligation ?
+> - Pourquoi certains voient-ils la dépense pour leur famille comme une charge, et non comme une adoration ?
 > - Comment la communauté peut-elle aider les familles abandonnées ?
-> - La femme qui travaille a-t-elle toujours droit à la nafaqah ?
 
 ---
 
@@ -435,11 +221,11 @@ Un homme vint voir le Prophète ﷺ avec deux dirhams.
 
 | Point | À retenir |
 |-------|-----------|
-| 💰 **Nafaqah** | Obligation du mari |
-| 🏠 **Inclut** | Logement, nourriture, vêtements, soins |
-| 📏 **Mesure** | Selon la capacité du mari |
-| 💔 **Après divorce** | Selon le type de divorce |
-| 👴 **Parents** | Les enfants riches doivent les prendre en charge |
+| 💰 **Nafaqah de l'épouse** | Nourriture et habillement selon le convenable (Muslim 1218) |
+| 📏 **Mesure** | Selon la capacité du mari (At-Talâq : 7) |
+| 💔 **Après divorce** | Logement pendant la 'idda, et pension de la femme enceinte (At-Talâq : 6) |
+| 👶 **Enfants** | Le père les nourrit et les habille (Al-Baqarah : 233) |
+| 🌟 **Récompense** | Le dinar dépensé pour sa famille est le plus grand en récompense (Muslim 995) |
 
 ---
 

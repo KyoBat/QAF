@@ -5,7 +5,7 @@
 
 export const contentFr = `# 👨‍👩‍👧 La Filiation et l'Allaitement — An-Nasab wa Ar-Radâ'
 
-> **« C'est Lui qui de l'eau a créé l'être humain et lui a donné une filiation (nasab) et une alliance (sihr). »**
+> **﴿Et c'est Lui qui de l'eau a créé une espèce humaine qu'Il unit par les liens de la parenté et de l'alliance. Et ton Seigneur demeure Omnipotent﴾**
 >
 > — **[Al-Furqân : 54]**
 
@@ -13,19 +13,15 @@ export const contentFr = `# 👨‍👩‍👧 La Filiation et l'Allaitement —
 
 ## 📖 Introduction
 
-### 📜 Scène : Le secret de la filiation
+### 📜 Scène : Le physionomiste
 
-> Deux femmes se disputent devant le Prophète ﷺ.
+> Le Prophète ﷺ entra un jour chez 'Âisha, joyeux, le visage rayonnant. Il lui dit :
 >
-> Chacune prétend être la mère d'un enfant.
+> **« N'as-tu pas vu ? Mujazziz al-Mudlijî est entré et a vu Usâma et Zayd, couverts d'une couverture : ils avaient couvert leurs têtes et leurs pieds dépassaient. Il a dit : « Ces pieds viennent les uns des autres. » »**
 >
-> Pas de preuve. Pas de témoin.
+> — **[Al-Bukhârî 6771]**
 
-Comment trancher ?
-
-Le Prophète ﷺ fit appel aux **« qâ'if »** — les physionomistes arabes capables de reconnaître les liens de parenté par les traits physiques.
-
-> 🎯 **La filiation est sacrée en Islam. On ne joue pas avec.**
+> 🎯 **La filiation compte : le Prophète ﷺ se réjouit de voir le lien d'Usâma à son père Zayd confirmé.**
 
 ---
 
@@ -33,9 +29,9 @@ Le Prophète ﷺ fit appel aux **« qâ'if »** — les physionomistes arabes ca
 
 > Le Prophète ﷺ a dit :
 >
-> **« L'enfant appartient au lit conjugal (al-walad li-l-firâsh), et le fornicateur n'a que la pierre (wa li-l-'âhir al-hajar). »**
+> **« L'enfant appartient au lit conjugal (al-walad li-l-firâsh), et au fornicateur la pierre. »**
 >
-> — **[Rapporté par Al-Bukhârî et Muslim]**
+> — **[Al-Bukhârî 2053]**
 
 > 🎯 **L'enfant est rattaché au mari, pas à l'amant.**
 
@@ -43,122 +39,84 @@ Le Prophète ﷺ fit appel aux **« qâ'if »** — les physionomistes arabes ca
 
 ## 📖 Qu'est-ce que la Filiation (An-Nasab) ?
 
-### Définition
-
 | Terme | Signification |
 |-------|---------------|
 | **Nasab** (نَسَب) | Parenté, rattachement par le sang |
-| **Juridiquement** | Lien de l'enfant à son père avec tous les droits/devoirs |
+| **Sens** | Le lien de l'enfant à son père |
 
-### L'importance du nasab
+### Ce que la filiation établit
 
-| Raison | Explication |
-|--------|-------------|
-| 🧬 **Préserve les lignées** | Pas de confusion |
-| 🏛️ **Fonde l'héritage** | Qui hérite de qui ? |
-| 👨‍👩‍👧 **Établit la tutelle** | Qui est responsable ? |
-| 💍 **Définit le mariage** | Qui est mahram ? |
-| ❤️ **Maintient les liens** | Famille, honneur |
+| Effet | Preuve |
+|-------|--------|
+| 🏛️ **L'héritage** | « Voici ce qu'Allah vous enjoint au sujet de vos enfants… » (An-Nisâ' : 11) |
+| 💍 **Les interdits du mariage** | « Vous sont interdites vos mères, filles, sœurs… » (An-Nisâ' : 23) |
+| 📛 **Le nom** | « Appelez-les du nom de leurs pères » (Al-Ahzâb : 5) |
 
 ---
 
-## ⚖️ Les Moyens d'Établir la Filiation
+## ⚖️ Comment la Filiation est Établie
 
 ### 1️⃣ Le lit conjugal (Al-Firâsh)
 
-| Règle | Explication |
-|-------|-------------|
-| 💍 **Mariage valide** | L'enfant est du mari |
-| 📅 **6 mois minimum** | Depuis le contrat |
-| ⏳ **Durée max de grossesse** | 4 ans (divergence) |
-| 👨 **Capacité** | Le mari peut avoir des enfants |
+> **« L'enfant appartient au lit conjugal, et au fornicateur la pierre. »**
+>
+> — **[Al-Bukhârî 2053]**
 
-### 2️⃣ La reconnaissance (Al-Iqrâr)
+### 2️⃣ Le doute sur un enfant ne suffit pas à le renier
 
-Un homme reconnaît qu'un enfant est le sien.
+> Un homme vint dire au Prophète ﷺ : *« Ô Messager d'Allah, il m'est né un garçon noir. »* Il lui demanda : **« As-tu des chameaux ? »** — *« Oui. »* — **« De quelle couleur sont-ils ? »** — *« Roux. »* — **« Y en a-t-il de couleur cendrée ? »** — *« Oui. »* — **« D'où cela vient-il ? »** — *« Peut-être d'un ascendant. »* Il dit : **« Peut-être que ton fils aussi tient d'un ascendant. »**
+>
+> — **[Al-Bukhârî 5305]**
 
-| Condition | Explication |
-|-----------|-------------|
-| ❓ **Filiation inconnue** | L'enfant n'est pas déjà rattaché |
-| 📅 **Âge possible** | L'homme peut être son père |
-| ✅ **Confirmation** | Si l'enfant est majeur, il doit accepter |
+### 3️⃣ Le serment d'anathème (Al-Li'ân)
 
-### 3️⃣ Le témoignage (Al-Bayyina)
+Le mari qui accuse sa femme sans témoins dispose d'une procédure coranique :
 
-Deux témoins attestent de la filiation.
+> **﴿Et quant à ceux qui lancent des accusations contre leurs propres épouses, sans avoir d'autres témoins qu'eux-mêmes, le témoignage de l'un d'eux doit être une quadruple attestation par Allah qu'il est du nombre des véridiques﴾**
+>
+> — **[An-Nûr : 6]**
 
-### 4️⃣ Les physionomistes (Al-Qiyâfa)
-
-| Utilisation | Quand ? |
-|-------------|---------|
-| 🔍 **Conflit** | Deux personnes réclament l'enfant |
-| 📜 **Tradition arabe** | Les Qâ'if reconnaissaient les liens |
-| 🧬 **Aujourd'hui** | Tests ADN |
+> Un homme prononça le li'ân contre sa femme du temps du Prophète ﷺ et renia l'enfant. **Le Prophète ﷺ les sépara et rattacha l'enfant à la mère.**
+>
+> — **[Al-Bukhârî 5315]**
 
 ---
 
-## 🧬 Les Tests ADN
-
-### Que disent les savants contemporains ?
-
-| Avis | Position |
-|------|----------|
-| ✅ **Permis** | Pour établir une filiation inconnue |
-| ⚠️ **Pas pour nier** | Ne peut pas contredire le firâsh |
-| ⚖️ **Indice, pas preuve** | Le juge peut l'utiliser |
-
-### Le problème
-
-| Situation | Règle |
-|-----------|-------|
-| 👨‍👩‍👧 **Mariage valide** | L'enfant est du mari — même si l'ADN dit autre chose |
-| 🧪 **ADN ≠ mari** | Il doit faire li'ân (serment de malédiction) |
-| ❌ **Pas de li'ân** | L'enfant reste rattaché au mari |
-
-> 💡 **Le firâsh (lit conjugal) prime sur l'ADN.**
-
----
-
-## 🚫 L'Interdiction de l'Adoption (At-Tabannî)
-
-### Ce qu'a aboli l'Islam
-
-| Avant l'Islam | Après l'Islam |
-|---------------|---------------|
-| 👨‍👦 L'adopté = fils réel | ❌ Interdit |
-| 📛 Prend le nom du père adoptif | ❌ Interdit |
-| 🏛️ Hérite comme un fils | ❌ Interdit |
-| 💍 Mahram comme un fils | ❌ Interdit |
+## 🚫 L'Interdiction de l'Adoption Nominale (At-Tabannî)
 
 ### La révélation
 
-> Allah dit :
+> **﴿Il n'a point fait de vos enfants adoptifs vos propres enfants. Ce sont des propos [qui sortent] de votre bouche﴾**
 >
-> **« Allah n'a pas fait de vos fils adoptifs vos véritables fils. Ce ne sont que des paroles que vous proférez de vos bouches. Appelez-les du nom de leurs pères : c'est plus équitable devant Allah. »**
+> — **[Al-Ahzâb : 4]**
+
+> **﴿Appelez-les du nom de leurs pères: c'est plus équitable devant Allah. Mais si vous ne connaissez pas leurs pères, alors considérez-les comme vos frères en religion ou vos alliés﴾**
 >
-> — **[Al-Ahzâb : 4-5]**
+> — **[Al-Ahzâb : 5]**
 
 ### L'histoire de Zayd ibn Hâritha
 
-**Zayd** (qu'Allah l'agrée) était un esclave offert au Prophète ﷺ. Le Prophète ﷺ l'affranchit et l'adopta.
+> 'Abd Allâh ibn 'Umar (qu'Allah les agrée) dit : **« Nous n'appelions Zayd ibn Hâritha que « Zayd fils de Muhammad », jusqu'à ce que descende dans le Coran : « Appelez-les du nom de leurs pères : c'est plus équitable devant Allah ». »**
+>
+> — **[Al-Bukhârî 4782, Muslim 2425]**
 
-On l'appelait « **Zayd ibn Muhammad** » — Zayd fils de Muhammad.
+### ⚠️ La gravité de la fausse filiation
 
-Puis la révélation vint interdire cela.
+> Le Prophète ﷺ a dit : **« Celui qui se rattache à un autre que son père, en sachant que ce n'est pas son père, le Paradis lui est interdit. »**
+>
+> — **[Al-Bukhârî 6766]**
 
-> Le verset ordonna : **« Appelez-les du nom de leurs pères. »**
+### Ce qui est permis : recueillir l'orphelin
 
-Zayd redevint « **Zayd ibn Hâritha** » — du nom de son vrai père.
+> Le Prophète ﷺ a dit : **« Moi et celui qui prend en charge l'orphelin serons ainsi au Paradis »** — et il montra l'index et le majeur, en les écartant légèrement.
+>
+> — **[Al-Bukhârî 5304]**
 
-### Ce qui est permis
-
-| Action | Permis ? |
-|--------|----------|
-| 🏠 **Recueillir un orphelin** | ✅ Très méritoire |
-| ❤️ **L'élever comme un enfant** | ✅ Récompense immense |
-| 📛 **Lui donner son nom** | ❌ Interdit |
-| 🏛️ **Le faire hériter comme un fils** | ❌ Interdit |
-| 📝 **Lui léguer par testament** | ✅ Jusqu'au 1/3 |
+| Action | Preuve |
+|--------|--------|
+| 🏠 **Recueillir et élever un orphelin** | ✅ Al-Bukhârî 5304 |
+| 📛 **Lui donner son nom comme à un fils** | ❌ Al-Ahzâb : 5 ; Al-Bukhârî 6766 |
+| 📝 **Lui léguer par testament, dans la limite du tiers** | ✅ « Le tiers, et le tiers c'est beaucoup » (Al-Bukhârî 2742) |
 
 ---
 
@@ -166,174 +124,113 @@ Zayd redevint « **Zayd ibn Hâritha** » — du nom de son vrai père.
 
 ### La règle fondamentale
 
-> Le Prophète ﷺ a dit :
+> Le Prophète ﷺ a dit au sujet de la fille de Hamza, sa nièce de lait :
 >
-> **« Est interdit par l'allaitement ce qui est interdit par la filiation. »**
+> **« Elle ne m'est pas licite : l'allaitement rend interdit ce que rend interdit la filiation. »**
 >
-> — **[Rapporté par Al-Bukhârî et Muslim]**
-
-### Ce que ça signifie
+> — **[Al-Bukhârî 2645, Muslim 1447]**
 
 | Par le nasab (sang) | Par le radâ' (lait) |
 |---------------------|---------------------|
-| ❌ La mère | ❌ La mère de lait |
-| ❌ La sœur | ❌ La sœur de lait |
-| ❌ La tante | ❌ La tante de lait |
-| ❌ La fille | ❌ La fille de lait |
-| ❌ La nièce | ❌ La nièce de lait |
+| ❌ La mère | ❌ La mère de lait (An-Nisâ' : 23) |
+| ❌ La sœur | ❌ La sœur de lait (An-Nisâ' : 23) |
+| ❌ La fille du frère | ❌ La fille du frère de lait (Al-Bukhârî 2645) |
+| ❌ L'oncle | ❌ L'oncle de lait (Al-Bukhârî 4796) |
+
+### Le mari de la nourrice : le « père de lait »
+
+> Aflah, le frère d'Abû al-Qu'ays, demanda la permission d'entrer chez 'Âisha. Elle refusa et dit : *« Ce n'est pas Abû al-Qu'ays qui m'a allaitée, c'est sa femme. »* Le Prophète ﷺ lui dit : **« Donne-lui la permission, car c'est ton oncle. »**
+>
+> — **[Al-Bukhârî 4796, Muslim 1445]**
 
 ---
 
-## 📋 Les Conditions du Radâ' qui Interdit
+## 📋 Quel Allaitement Rend Interdit ?
 
-### 1️⃣ L'âge de l'enfant
+### 1️⃣ L'allaitement de la petite enfance
 
-> Le Prophète ﷺ a dit :
+> **﴿Et les mères, qui veulent donner un allaitement complet, allaiteront leurs bébés deux ans complets﴾**
 >
-> **« L'allaitement n'est (pris en compte) que dans les deux premières années. »**
->
-> — **[Rapporté par Ad-Dâraqutnî]**
+> — **[Al-Baqarah : 233]**
 
-| Âge | Effet ? |
-|-----|---------|
-| 👶 **Moins de 2 ans** | Oui — crée la parenté de lait |
-| 🧒 **Plus de 2 ans** | Non — pas d'effet |
+> Le Prophète ﷺ a dit : **« L'allaitement n'est que celui qui apaise la faim. »**
+>
+> — **[Al-Bukhârî 5102, Muslim 1455]**
+
+> Et il a dit : **« L'allaitement ne rend interdit que ce qui a nourri les entrailles, au sein, et avant le sevrage. »**
+>
+> — **[At-Tirmidhî 1152]**
 
 ### 2️⃣ Le nombre de tétées
 
-| Avis | Position |
-|------|----------|
-| 🔵 **Hanafites/Malikites** | Une seule tétée suffit |
-| 🟡 **Shafi'ites/Hanbalites** | Minimum 5 tétées séparées |
-
-> 'Aïsha (qu'Allah l'agrée) rapporte :
+> 'Âisha (qu'Allah l'agrée) dit : **« Parmi ce qui fut révélé du Coran : dix tétées connues rendent interdit. Puis cela fut abrogé par cinq tétées connues. »**
 >
-> **« Ce qui fut révélé dans le Coran, c'est que dix tétées connues rendent interdit. Puis cela fut abrogé par cinq tétées connues. »**
+> — **[Muslim 1452]**
+
+> Le Prophète ﷺ a dit : **« Une ou deux succions ne rendent pas interdit. »**
 >
-> — **[Rapporté par Muslim]**
-
-### 3️⃣ Que le lait parvienne à l'estomac
-
-| Moyen | Valide ? |
-|-------|----------|
-| 🍼 **Tétée directe** | ✅ Oui |
-| 🥤 **Biberon** | ✅ Oui (divergence) |
-| 💉 **Injection** | ❌ Non |
-| 👃 **Par le nez** | ⚠️ Divergence |
-
----
-
-## 👨‍👩‍👧 Qui Devient Mahram ?
-
-### Du côté de la nourrice
-
-| Devient mahram | Relation |
-|----------------|----------|
-| 👩 **La nourrice** | Mère de lait |
-| 👨 **Son mari** | Père de lait |
-| 👧 **Ses filles** | Sœurs de lait |
-| 👦 **Ses fils** | Frères de lait |
-| 👵 **Sa mère** | Grand-mère de lait |
-| 👴 **Ses parents** | Grands-parents de lait |
-
-### Important : Seul l'enfant allaité
-
-| Qui ? | Mahram de la nourrice ? |
-|-------|-------------------------|
-| 👶 **L'enfant allaité** | ✅ Oui |
-| 👨‍👩‍👧 **Ses parents de sang** | ❌ Non |
-| 👧 **Ses frères/sœurs de sang** | ❌ Non |
-
-> 💡 **L'allaitement crée un lien pour l'enfant allaité, pas pour sa famille biologique.**
+> — **[Muslim 1450]**
 
 ---
 
 ## 📜 Récits
 
-### L'histoire de Sahla et Sâlim
+### Sahla et Sâlim
 
-**Sahla bint Suhayl** vint voir le Prophète ﷺ.
+**Sahla bint Suhayl** vint voir le Prophète ﷺ. Sâlim, l'affranchi de son mari **Abû Hudhayfa**, vivait chez eux depuis l'enfance, comme un fils ; il était devenu un homme. Le Prophète ﷺ dit à Sahla :
 
-Son mari **Abû Hudhayfa** avait affranchi **Sâlim**, qui vivait avec eux comme un fils adoptif.
-
-Après l'interdiction de l'adoption, Sâlim n'était plus mahram. Mais il vivait toujours avec eux !
-
-> Le Prophète ﷺ dit à Sahla : **« Allaite-le, tu lui deviendras interdite. »**
+> **« Allaite-le, tu lui deviendras interdite. »**
 >
-> — **[Rapporté par Muslim]**
+> — **[Muslim 1453]**
 
-### 🎯 Leçon
+Umm Salama rapporte que **les autres épouses du Prophète ﷺ refusèrent** que quiconque entre chez elles par un tel allaitement, et dirent à 'Âisha : *« Par Allah, nous ne voyons là qu'une permission que le Messager d'Allah ﷺ accorda à Sâlim en particulier. »*
 
-Ce cas est **spécifique** selon l'avis de la majorité. C'était une exception pour Sâlim.
-
-| Avis | Position |
-|------|----------|
-| 🔵 **Majorité** | Cas spécifique à Sâlim |
-| 🟡 **Certains** | Peut s'appliquer en cas de besoin |
+> — **[Muslim 1454]**
 
 ---
 
-### L'histoire de 'Uqba ibn al-Hârith
+### 'Uqba ibn al-Hârith
 
-**'Uqba ibn al-Hârith** (qu'Allah l'agrée) épousa une femme.
+**'Uqba ibn al-Hârith** épousa la fille d'Abû Ihâb. Une femme vint dire : *« J'ai allaité 'Uqba et celle qu'il a épousée. »* 'Uqba interrogea le Prophète ﷺ, qui dit :
 
-Une femme noire vint et dit : *« Je vous ai allaités tous les deux ! »*
-
-'Uqba alla voir le Prophète ﷺ.
-
-> Le Prophète ﷺ dit : **« Comment (rester avec elle) alors qu'on dit cela ? Laisse-la. »**
+> **« Comment [la garder], alors que cela a été dit ? »** 'Uqba se sépara d'elle.
 >
-> — **[Rapporté par Al-Bukhârî]**
-
-> 🎯 **La prudence en matière de radâ'.**
+> — **[Al-Bukhârî 88]**
 
 ---
 
-## 🎯 Cas Pratiques Contemporains
+## 🎯 Cas Pratiques
 
-### 🧬 Cas 1 : L'ADN contredit le mari
+### 🤔 Cas 1 : Le doute sur la paternité
 
-> **Situation** : Un homme fait un test ADN et découvre que son enfant n'est pas biologiquement le sien.
+> **Situation** : Un homme trouve que son enfant ne lui ressemble pas du tout. Il doute.
 
-**❓ L'enfant perd-il sa filiation ?**
+**❓ Que dit la Sunna ?**
 
 <details>
 <summary>📜 Voir la réponse</summary>
 
-**Non, sauf par li'ân.**
+**« L'enfant appartient au lit conjugal. »** [Al-Bukhârî 2053]
 
-| Règle | Explication |
-|-------|-------------|
-| 💍 **Le firâsh prime** | L'enfant est du mari |
-| 🧪 **L'ADN ne suffit pas** | Pour nier la filiation |
-| ⚖️ **Li'ân** | Le mari doit faire le serment de malédiction |
-| ❌ **Sans li'ân** | L'enfant reste son fils |
-
-> 💡 **Le Prophète ﷺ a dit : « L'enfant appartient au lit conjugal. »**
+Et le Prophète ﷺ répondit à l'homme dont l'enfant était noir : **« Peut-être que ton fils aussi tient d'un ascendant. »** [Al-Bukhârî 5305]
 
 </details>
 
 ---
 
-### 👶 Cas 2 : Adoption d'un orphelin
+### 👶 Cas 2 : Accueillir un orphelin
 
-> **Situation** : Un couple veut adopter un orphelin et lui donner leur nom.
+> **Situation** : Un couple veut accueillir un orphelin et lui donner leur nom.
 
-**❓ Est-ce permis ?**
+**❓ Que disent les textes ?**
 
 <details>
 <summary>📜 Voir la réponse</summary>
 
-**Non pour le nom. Oui pour l'éducation.**
-
-| Permis | Interdit |
-|--------|----------|
-| ✅ Le recueillir | ❌ Lui donner son nom |
-| ✅ L'élever | ❌ Le faire hériter comme un fils |
-| ✅ Le traiter avec amour | ❌ En faire un mahram |
-| ✅ Lui léguer par wasiyya (1/3) | ❌ Falsifier sa filiation |
-
-**Solution pour le mahram** : La mère peut l'allaiter (s'il a moins de 2 ans).
+| ✅ Permis | ❌ Interdit |
+|----------|------------|
+| Le recueillir et l'élever (Al-Bukhârî 5304) | Lui donner son nom comme à un fils (Al-Ahzâb : 5) |
+| Lui léguer jusqu'au tiers (Al-Bukhârî 2742) | Le rattacher à un autre que son père (Al-Bukhârî 6766) |
 
 </details>
 
@@ -341,21 +238,22 @@ Une femme noire vint et dit : *« Je vous ai allaités tous les deux ! »*
 
 ### 🍼 Cas 3 : Allaitement par une voisine
 
-> **Situation** : Une voisine a allaité mon fils 3 fois quand j'étais absente. Sa fille a 15 ans.
+> **Situation** : Une voisine a allaité mon fils quand j'étais absente. Sa fille a 15 ans.
 
 **❓ Mon fils peut-il épouser sa fille ?**
 
 <details>
 <summary>📜 Voir la réponse</summary>
 
-**Ça dépend de l'avis suivi :**
+**Tout dépend du nombre de tétées et de l'âge de l'enfant :**
 
-| Avis | Réponse |
-|------|---------|
-| 🔵 **Hanafites/Malikites** | ❌ Non — même 1 tétée interdit |
-| 🟡 **Shafi'ites/Hanbalites** | ✅ Oui — il faut 5 tétées |
+| Texte | Preuve |
+|-------|--------|
+| « …abrogé par cinq tétées connues » | Muslim 1452 |
+| « Une ou deux succions ne rendent pas interdit » | Muslim 1450 |
+| « …avant le sevrage » | At-Tirmidhî 1152 |
 
-**L'avis le plus prudent** : Éviter le mariage par précaution.
+> ⚠️ Pour un cas réel, on interroge un savant, et l'on se souvient de 'Uqba : **« Comment [la garder], alors que cela a été dit ? »** [Al-Bukhârî 88]
 
 </details>
 
@@ -363,48 +261,17 @@ Une femme noire vint et dit : *« Je vous ai allaités tous les deux ! »*
 
 ### 🏥 Cas 4 : Banque de lait maternel
 
-> **Situation** : Un hôpital donne du lait maternel collecté à des bébés prématurés.
+> **Situation** : Un hôpital propose du lait maternel collecté auprès de donneuses anonymes.
 
 **❓ Quel est le statut ?**
 
 <details>
 <summary>📜 Voir la réponse</summary>
 
-**Problème majeur** : On ne sait pas qui a donné le lait.
+L'Académie internationale du fiqh islamique (résolution n° 6, 2ᵉ session, Djeddah, 1985) a rappelé que l'allaitement crée une parenté comme la filiation, et que les banques de lait mènent à la confusion des lignées ou au doute. Elle a décidé :
 
-| Problème | Conséquence |
-|----------|-------------|
-| ❓ Donneuse inconnue | On ne sait pas qui est mère de lait |
-| 💍 **Mariage futur** | Risque d'épouser une sœur de lait |
-
-**Avis des savants** :
-- **Certains** : Interdit — pour éviter la confusion
-- **D'autres** : Permis si besoin médical urgent
-
-**Solution** : Documenter la donneuse pour chaque bébé.
-
-</details>
-
----
-
-### 👧 Cas 5 : Ma sœur de lait peut-elle voir mon mari ?
-
-> **Situation** : La fille de ma nourrice (ma sœur de lait) vient nous rendre visite. Peut-elle voir mon mari ?
-
-**❓ Est-elle son mahram ?**
-
-<details>
-<summary>📜 Voir la réponse</summary>
-
-**Non.**
-
-| Règle | Explication |
-|-------|-------------|
-| 👩 **Toi** | Mahram de la nourrice et sa famille |
-| 👨 **Ton mari** | N'a aucun lien avec eux |
-| 👧 **Ta sœur de lait** | N'est pas mahram de ton mari |
-
-Elle doit se voiler devant ton mari.
+- ❌ d'**interdire la création** de banques de lait maternel dans le monde musulman ;
+- ❌ que **l'allaitement à partir de ces banques est interdit**.
 
 </details>
 
@@ -415,10 +282,9 @@ Elle doit se voiler devant ton mari.
 | Aspect | Nasab (Filiation) | Radâ' (Allaitement) |
 |--------|-------------------|---------------------|
 | 📖 **Définition** | Lien par le sang | Lien par le lait |
-| ⚖️ **Établissement** | Mariage, reconnaissance | 5 tétées < 2 ans |
-| ❌ **Interdit** | Fausse attribution | Mariage entre frères de lait |
-| ✅ **Permis** | Recueillir orphelin | Allaiter un enfant |
-| 📛 **Nom** | Du père biologique | Pas de changement |
+| ⚖️ **Établissement** | Le lit conjugal (Al-Bukhârî 2053) | Cinq tétées connues (Muslim 1452), dans la petite enfance (Al-Bukhârî 5102) |
+| ❌ **Interdit** | La fausse filiation (Al-Bukhârî 6766) | Le mariage entre parents de lait (Al-Bukhârî 2645) |
+| ✅ **Permis** | Recueillir l'orphelin (Al-Bukhârî 5304) | — |
 
 ---
 
@@ -426,12 +292,12 @@ Elle doit se voiler devant ton mari.
 
 > 🤔 **Question pour toi** :
 >
-> La filiation et l'allaitement sont des liens sacrés.
+> La filiation et l'allaitement sont des liens que le Coran et la Sunna protègent.
 >
 > **Réfléchis** :
-> - Pourquoi l'Islam a-t-il interdit l'adoption au sens occidental ?
-> - Comment mieux accueillir les orphelins tout en respectant la Shari'a ?
-> - Documentes-tu les allaitements dans ta famille ?
+> - Pourquoi le Coran a-t-il interdit de donner son nom à un enfant adopté ?
+> - Comment mieux accueillir les orphelins tout en respectant ces règles ?
+> - Connais-tu les allaitements qui ont eu lieu dans ta famille ?
 
 ---
 
@@ -439,11 +305,11 @@ Elle doit se voiler devant ton mari.
 
 | Point | À retenir |
 |-------|-----------|
-| 🧬 **Nasab** | Lien sacré établi par le mariage |
-| ❌ **Adoption nominale** | Interdite en Islam |
-| ✅ **Kafâla** | Recueillir un orphelin = très méritoire |
-| 🍼 **Radâ'** | 5 tétées avant 2 ans = parenté de lait |
-| 💍 **Interdit** | Mariage entre frères/sœurs de lait |
+| 🧬 **Nasab** | L'enfant appartient au lit conjugal (Al-Bukhârî 2053) |
+| ❌ **Adoption nominale** | « Appelez-les du nom de leurs pères » (Al-Ahzâb : 5) |
+| ✅ **L'orphelin** | Le recueillir mène au Paradis (Al-Bukhârî 5304) |
+| 🍼 **Radâ'** | Cinq tétées connues (Muslim 1452), dans la petite enfance (Al-Bukhârî 5102) |
+| 💍 **Interdit** | Ce que la filiation interdit, l'allaitement l'interdit (Al-Bukhârî 2645) |
 
 ---
 
@@ -452,12 +318,14 @@ Elle doit se voiler devant ton mari.
 **Félicitations !** Tu as terminé le cours de Fiqh Familial.
 
 Tu as appris :
-- 💍 Le mariage (khitbah, arkan, droits)
-- 💔 Le divorce (talaq, iddah, raj'a, khul')
+- 💍 Le mariage (fiançailles, piliers, droits)
+- 💔 Le divorce (talâq, 'idda, raj'a, khul')
 - 👶 La garde et la pension
 - 🧬 La filiation et l'allaitement
 
-> **Qu'Allah bénisse ta famille et te guide dans l'application de ces règles avec sagesse et miséricorde.**
+> **﴿Seigneur, donne-nous, en nos épouses et nos descendants, la joie des yeux, et fais de nous un guide pour les pieux﴾**
+>
+> — **[Al-Furqân : 74]**
 
 ---
 

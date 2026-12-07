@@ -5,7 +5,7 @@
 
 export const contentFr = `# ⚖️ Mariage Valide vs Invalide — Quand le Contrat Est-il Accepté par Allah ?
 
-> **« Et n'approchez point la fornication. C'est une turpitude et quel mauvais chemin ! »**
+> **﴿Et n'approchez point la fornication. En vérité, c'est une turpitude et quel mauvais chemin!﴾**
 >
 > — **[Al-Isrâ' : 32]**
 
@@ -17,366 +17,215 @@ export const contentFr = `# ⚖️ Mariage Valide vs Invalide — Quand le Contr
 
 **Mariage 1** — *Paris, 2024*
 
-Samira et Youssef se rencontrent au travail. Ils "s'aiment". Un jour, ils vont ensemble à la mairie, signent les papiers devant le fonctionnaire français, puis organisent une belle fête.
+Samira et Youssef se rencontrent au travail. Un jour, ils vont ensemble à la mairie, signent les papiers devant le fonctionnaire, puis organisent une belle fête. Le père de Samira n'a pas été consulté.
 
-❓ **Question** : Sont-ils mariés islamiquement ?
-
----
-
-**Mariage 2** — *Médine, 630*
-
-Ali ibn Abî Tâlib va voir le Prophète ﷺ, lui demande la main de Fatima, en présence des Compagnons. Le Prophète ﷺ prononce la formule, Ali accepte. Une dot modeste est versée.
-
-✅ Tous les piliers sont réunis.
+❓ **Question** : Sont-ils mariés selon la Sunna ?
 
 ---
 
-> 🎯 **La différence fondamentale** :
->
-> Le mariage n'est pas une formalité administrative. C'est un **contrat sacré** devant Allah, avec des **piliers** et des **conditions** précis.
->
-> **Si ces éléments manquent** → Ce n'est pas un mariage aux yeux d'Allah, même si le monde entier le reconnaît.
+**Mariage 2** — *Médine*
+
+'Alî ibn Abî Tâlib épouse Fâtima, la fille du Prophète ﷺ. Le Prophète ﷺ lui dit : **« Donne-lui quelque chose. »** 'Alî donne sa cotte de mailles en dot.
+
+> — **[An-Nasâ'î 3375]**
 
 ---
 
-## 📊 Les Trois Catégories du Mariage
-
-| Catégorie | Définition | Conséquence |
-|-----------|------------|-------------|
-| ✅ **Sahîh** (Valide) | Tous les piliers ET conditions sont réunis | Mariage accepté, effets complets |
-| ⚠️ **Fâsid** (Vicié) | Les piliers sont là, mais une condition manque | Mariage défectueux à corriger |
-| ❌ **Bâtil** (Nul) | Un pilier manque | Pas de mariage du tout |
+> 🎯 **La différence** : Le mariage n'est pas une simple formalité administrative. Le Coran et la Sunna en fixent les conditions (leçon 3) et interdisent certaines unions (cette leçon).
 
 ---
 
-## ✅ Le Mariage Valide (Sahîh)
+## ✅ Ce qui rend le mariage valide
 
-### Définition
-
-Le mariage qui réunit :
-- **Tous les piliers** (époux, tuteur, témoins, formule)
-- **Toutes les conditions** (consentement, absence d'empêchements, dot)
-
-### 📋 Les Conditions de Validité
-
-| Condition | Détail |
+| Condition | Preuve |
 |-----------|--------|
-| 🆔 **Identification des époux** | Par le nom, pas de vague « une de mes filles » |
-| ✅ **Consentement** | La vierge : son silence = acceptation. La non-vierge doit parler |
-| 👨 **Présence du tuteur** | Obligatoire selon la majorité |
-| 👥 **Présence des témoins** | Deux hommes probes |
-| 🚫 **Absence d'empêchements** | Pas de lien de sang, d'allaitement ou d'alliance |
-| 💍 **La dot** | Même si non mentionnée, elle est due |
+| 👨 **Le tuteur** | « Pas de mariage sans tuteur » (Abû Dâwûd 2085) |
+| 🙋‍♀️ **Le consentement de la femme** | « La vierge n'est mariée qu'après avoir donné sa permission » (Al-Bukhârî 5136) |
+| 🚫 **L'absence d'empêchement** | « Vous sont interdites… » (An-Nisâ' : 23) |
+| 💰 **La dot** | « Et donnez aux épouses leur mahr » (An-Nisâ' : 4) |
 
-### 🎁 Les Effets du Mariage Valide
+### 🎁 Ce que le mariage établit
 
-| Effet | Explication |
-|-------|-------------|
-| 💑 **Licéité des relations** | Les rapports conjugaux deviennent halal |
-| 💰 **Obligation de la dot** | Due intégralement à la consommation |
-| 🏠 **Nafaqa et logement** | Le mari doit subvenir aux besoins |
-| 👶 **Filiation** | Les enfants sont rattachés au père |
-| 🏛️ **Héritage** | Les époux héritent l'un de l'autre |
-| 👨‍👩‍👧 **Interdictions par alliance** | La belle-mère devient mahram, etc. |
+| Effet | Preuve |
+|-------|--------|
+| 💑 **Licéité des relations** | « …si ce n'est qu'avec leurs épouses… on ne peut les blâmer » (Al-Mu'minûn : 5-6) |
+| 💰 **La dot** | An-Nisâ' : 4 |
+| 🏠 **La pension** | « Que celui qui est aisé dépense de sa fortune » (At-Talâq : 7) |
+| 👶 **La filiation** | « L'enfant appartient au lit conjugal » (Al-Bukhârî 2053) |
+| 🏛️ **L'héritage** | « Et à vous la moitié de ce que laissent vos épouses… » (An-Nisâ' : 12) |
+| 👨‍👩‍👧 **Interdictions par alliance** | « …mères de vos femmes… les femmes de vos fils… » (An-Nisâ' : 23) |
 
 ---
 
-## ⚠️ Le Mariage Vicié (Fâsid)
+## 🚨 Les Mariages que la Sunna a Interdits
 
-### Définition
+### 1️⃣ Le Mariage Shighâr — L'échange sans dot
 
-Le mariage où **les piliers existent** mais **une condition de validité manque**.
-
-> 💡 **Différence avec le nul** : Le vicié a une base, mais elle est défectueuse. Le nul n'existe même pas.
-
-### 🚨 Les Mariages Viciés Célèbres
-
-#### 1️⃣ Le Mariage Shighâr — L'échange sans dot
-
-> Le Prophète ﷺ a dit :
+> Ibn 'Umar (qu'Allah les agrée) rapporte que **le Messager d'Allah ﷺ a interdit le shighâr**. Le shighâr, c'est qu'un homme donne sa fille en mariage à condition que l'autre lui donne la sienne, **sans dot entre eux**.
 >
-> **« Pas de shighâr en Islam. »**
+> — **[Al-Bukhârî 5112, Muslim 1415]**
+
+> Le Prophète ﷺ a dit : **« Pas de shighâr en Islam. »**
 >
-> — **[Rapporté par Muslim]**
+> — **[Muslim 1415]**
 
-| Ce que c'est | Pourquoi c'est interdit |
-|--------------|------------------------|
-| « Je te marie ma fille si tu me maries la tienne, chacune est la dot de l'autre » | ❌ La femme est privée de sa dot |
-|  | ❌ Elle est utilisée comme monnaie d'échange |
-|  | ❌ Son consentement réel est douteux |
+📜 **Exemple** :
 
-📜 **Scène** :
-
-> *Abû Bakr* : « Donne-moi ta fille Zaynab. »
+> *Karim* : « Donne-moi ta fille Zaynab. »
 >
 > *Omar* : « D'accord, mais tu me donnes ta fille Amina en échange. Pas besoin de dot. »
 >
 > ❌ **C'est le shighâr !**
 
-#### 2️⃣ Le Mariage Tahlîl — Le "halaliseur"
+### 2️⃣ Le Mariage Tahlîl — Le "halaliseur"
+
+Après un troisième divorce, Allah dit :
+
+> **﴿S'il divorce avec elle (la troisième fois) alors elle ne lui sera plus licite tant qu'elle n'aura pas épousé un autre﴾**
+>
+> — **[Al-Baqarah : 230]**
+
+Certains organisent alors un faux mariage, pour rendre la femme « licite » au premier mari :
+
+> 'Abd Allâh ibn Mas'ûd (qu'Allah l'agrée) dit : **« Le Messager d'Allah ﷺ a maudit… celui qui rend licite et celui pour qui on rend licite. »**
+>
+> — **[An-Nasâ'î 3416]**
+
+> Le Prophète ﷺ a dit : **« Voulez-vous que je vous parle du bouc prêté ? »** Ils dirent : *« Oui, ô Messager d'Allah. »* Il dit : **« C'est celui qui rend licite. Allah a maudit celui qui rend licite et celui pour qui on rend licite. »**
+>
+> — **[Ibn Mâjah 1936]**
+
+**Le vrai second mariage** : La femme de Rifâ'a, divorcée de façon définitive, épousa un autre homme puis voulut revenir à Rifâ'a. Le Prophète ﷺ lui dit : **« Veux-tu revenir à Rifâ'a ? Non, pas avant que tu aies goûté à son intimité et qu'il ait goûté à la tienne. »**
+
+> — **[Al-Bukhârî 2639, Muslim 1433]**
+
+### 3️⃣ Le Mariage Mut'a — Le mariage temporaire
 
 > Le Prophète ﷺ a dit :
 >
-> **« Allah a maudit celui qui rend licite (muhallil) et celui pour qui on rend licite (muhallal lahu). »**
+> **« Ô gens ! Je vous avais permis le mariage de jouissance avec les femmes. Allah l'a interdit jusqu'au Jour de la Résurrection. »**
 >
-> — **[Rapporté par Ahmad et At-Tirmidhî]**
-
-| Ce que c'est | Pourquoi c'est maudit |
-|--------------|----------------------|
-| Une femme divorcée 3 fois épouse un autre homme **uniquement** pour redevenir licite à son premier mari | ❌ Utilisation du mariage comme outil |
-|  | ❌ Tromperie envers Allah |
-|  | ❌ Humiliation de la femme |
-
-📜 **Scène moderne** :
-
-> *Khalid* a divorcé Amina trois fois. Il regrette. Il dit à son ami :
->
-> « Épouse-la une nuit, consomme le mariage, puis divorce. Comme ça elle me redevient licite. Je te paie 1000€. »
->
-> ❌ **C'est le tahlîl maudit !**
-
-**La réalité** : Elle ne lui redevient PAS licite par ce stratagème. Le Prophète ﷺ a appelé cet homme « le bouc prêté » (at-tays al-musta'âr).
-
-#### 3️⃣ Le Mariage Mut'a — Le mariage temporaire
-
-> Le Prophète ﷺ a dit :
->
-> **« Ô gens ! Je vous avais permis le mariage temporaire. Et Allah l'a maintenant interdit jusqu'au Jour de la Résurrection. »**
->
-> — **[Rapporté par Muslim]**
-
-| Ce que c'est | Pourquoi c'est interdit |
-|--------------|------------------------|
-| « Je t'épouse pour 1 mois / 1 an / la durée de mes études » | ❌ Contredit l'objectif de stabilité |
-|  | ❌ Utilise la femme puis la jette |
-|  | ❌ Les enfants grandissent sans père |
-
-> ⚠️ **Attention** : Ce type de mariage est encore pratiqué dans certaines communautés. C'est **harâm** selon l'immense majorité des savants (consensus des Gens de la Sunna).
-
-### 📋 Statut du Mariage Vicié
-
-| Si découvert... | Obligation |
-|-----------------|------------|
-| ⏰ **Avant consommation** | Séparation immédiate |
-| 💍 **Après consommation** | Séparation + dot équivalente + 'idda pour la femme |
-| 👶 **S'il y a des enfants** | Filiation établie au père |
-| 💰 **Héritage** | Non établi |
+> — **[Muslim 1406]**
 
 ---
 
-## ❌ Le Mariage Nul (Bâtil)
+## ❌ Les Femmes qu'on ne Peut pas Épouser
 
-### Définition
+### 1️⃣ Les femmes interdites (Mahârim)
 
-Le mariage où **un pilier fondamental manque**. Ce n'est pas un mariage défectueux — c'est **l'absence de mariage**.
+> **﴿Et n'épousez pas les femmes que vos pères ont épousées, exception faite pour le passé﴾**
+>
+> — **[An-Nisâ' : 22]**
 
-### 🚨 Cas de Nullité
-
-#### 1️⃣ Mariage avec les femmes interdites (Mahârim)
-
-> **« Vous sont interdites vos mères, vos filles, vos sœurs, vos tantes paternelles, vos tantes maternelles, les filles de vos frères, les filles de vos sœurs, vos mères qui vous ont allaités, vos sœurs de lait, les mères de vos épouses, vos belles-filles qui sont sous votre tutelle... »**
+> **﴿Vous sont interdites vos mères, filles, sœurs, tantes paternelles et tantes maternelles, filles d'un frère et filles d'une sœur, mères qui vous ont allaités, sœurs de lait, mères de vos femmes, belles-filles sous votre tutelle et issues des femmes avec qui vous avez consommé le mariage﴾**
 >
 > — **[An-Nisâ' : 23]**
 
 | Interdiction | Exemples |
 |--------------|----------|
-| 🩸 **Par le sang** | Mère, fille, sœur, tante, nièce |
+| 🩸 **Par le sang** | Mère, fille, sœur, tantes, nièces |
 | 🍼 **Par l'allaitement** | Mère de lait, sœur de lait |
-| 💍 **Par alliance** | Belle-mère, belle-fille |
+| 💍 **Par alliance** | Épouse du père, mère de l'épouse, fille de l'épouse (après consommation), épouse du fils |
 
-#### 2️⃣ Épouser une 5ème femme
+### 2️⃣ Réunir deux femmes proches
 
-> **« Épousez ce qui vous plaît parmi les femmes : deux, trois ou quatre. »**
+| Interdiction | Preuve |
+|--------------|--------|
+| Deux sœurs | « …de même que deux sœurs réunies » (An-Nisâ' : 23) |
+| Une femme et sa tante | « On ne réunit pas une femme et sa tante paternelle, ni une femme et sa tante maternelle » (Al-Bukhârî 5109, Muslim 1408) |
+
+### 3️⃣ Une cinquième épouse
+
+> **﴿Il est permis d'épouser deux, trois ou quatre, parmi les femmes qui vous plaisent, mais, si vous craignez de n'être pas justes avec celles-ci, alors une seule﴾**
 >
 > — **[An-Nisâ' : 3]**
 
-✅ Maximum = 4 épouses simultanées
-❌ La 5ème = Mariage **nul**
+### 4️⃣ Une femme mariée
 
-#### 3️⃣ Épouser une femme en période d'attente ('idda)
+> **﴿et, parmi les femmes, les dames (qui ont un mari)﴾**
+>
+> — **[An-Nisâ' : 24]**
 
-> **« Et ne vous décidez pas à conclure le mariage avant que le délai prescrit ne soit écoulé. »**
+### 5️⃣ Une femme en période d'attente ('idda)
+
+> **﴿Et ne vous décidez au contrat de mariage qu'à l'expiration du délai prescrit﴾**
 >
 > — **[Al-Baqarah : 235]**
 
-| Si elle est en 'idda de... | Résultat |
-|---------------------------|----------|
-| Divorce révocable | ❌ Mariage nul — Elle est encore "mariée" |
-| Divorce irrévocable | ❌ Mariage nul — Attendre la fin |
-| Décès du mari | ❌ Mariage nul — Attendre 4 mois 10 jours |
+### 6️⃣ Une musulmane avec un non-musulman
 
-#### 4️⃣ Une musulmane qui épouse un non-musulman
-
-> **« Ne donnez pas en mariage vos filles aux associateurs tant qu'ils n'ont pas cru. Un esclave croyant vaut mieux qu'un associateur, même s'il vous plaît. »**
+> **﴿Et ne donnez pas d'épouses aux associateurs tant qu'ils n'auront pas la foi, et certes, un esclave croyant vaut mieux qu'un associateur même s'il vous enchante﴾**
 >
 > — **[Al-Baqarah : 221]**
 
-| Situation | Statut |
-|-----------|--------|
-| 🕌 Musulmane + 🕌 Musulman | ✅ Valide |
-| 🕌 Musulman + ✝️ Chrétienne pratiquante | ✅ Permis (avec conditions) |
-| 🕌 Musulman + ✡️ Juive pratiquante | ✅ Permis (avec conditions) |
-| 🕌 **Musulmane** + ❌ Non-musulman | ❌ **ABSOLUMENT NUL** |
-
-> ⚠️ **Pas de débat** : Ce point fait l'unanimité des savants depuis 1400 ans.
-
-### 📋 Statut du Mariage Nul
-
-| Aspect | Règle |
-|--------|-------|
-| 🚪 **Séparation** | Immédiate et obligatoire |
-| 💑 **Les rapports** | Considérés comme fornication si faits en connaissance |
-| ⚖️ **En cas d'ignorance** | Pas de peine car c'est un cas de doute |
-| 👶 **Filiation** | Établie (protection de l'enfant) |
-| 💰 **Dot** | Non due |
-| 🏛️ **Héritage** | Non établi |
-
----
-
-## 📊 Tableau Comparatif Complet
-
-| Critère | ✅ Valide | ⚠️ Vicié | ❌ Nul |
-|---------|----------|---------|-------|
-| **Conclusion** | Mariage existe | Mariage défectueux | Pas de mariage |
-| **Relations** | ✅ Licites | ❌ Illicites | ❌ Illicites |
-| **Dot** | ✅ Due | Dot équivalente si consommé | ❌ Non due |
-| **Filiation** | ✅ Établie | ✅ Établie si consommé | ✅ Établie (doute) |
-| **Héritage** | ✅ Établi | ❌ Non établi | ❌ Non établi |
-| **Correction** | Pas nécessaire | 🔧 Obligatoire | 🚪 Séparation |
-
----
-
-## 📜 Récit 1 : Omar et le Shighâr
-
-### La scène
-
-Deux hommes vinrent voir **Omar ibn al-Khattâb** (qu'Allah l'agrée) après s'être mariés selon la méthode du shighâr :
-
-> *« Chacun de nous a marié sa fille à l'autre, sans dot. »*
-
-### La réaction d'Omar
-
-Omar se mit en colère et dit :
-
-> **« C'est le shighâr que le Messager d'Allah ﷺ a interdit ! Séparez-les ! »**
-
-Puis il ajouta :
-
-> **« Si j'avais su cela avant, je les aurais punis sévèrement ! »**
-
-### 🎯 La leçon
-
-Les Compagnons ne plaisantaient pas avec les mariages viciés. Ils comprenaient que chaque règle protège quelqu'un — ici, la femme et son droit à la dot.
-
----
-
-## 📜 Récit 2 : Ibn Omar et le "Halaliseur"
-
-### La scène
-
-Un homme vint voir **Abdullah ibn Omar** (qu'Allah les agrée) :
-
-> *« Une femme a été répudiée trois fois. Son frère l'a épousée pour la rendre licite au premier mari, sans que celui-ci le lui ait ordonné. Est-elle licite pour le premier ? »*
-
-### La réponse
-
-Ibn Omar répondit fermement :
-
-> **« Non ! Sauf si c'est un mariage de désir réel. Nous considérions cela comme de la fornication à l'époque du Messager d'Allah ﷺ. »**
+> **﴿Elles ne sont pas licites [en tant qu'épouses] pour eux, et eux non plus ne sont pas licites [en tant qu'époux] pour elles﴾**
 >
-> — **[Rapporté par Al-Hâkim]**
+> — **[Al-Mumtahanah : 10]**
 
-### 🎯 La leçon
-
-| Le mariage tahlîl | Le vrai mariage |
-|-------------------|-----------------|
-| Intention = rendre licite au premier | Intention = vivre ensemble |
-| Planifié comme temporaire | Espoir de durée |
-| Humiliation de la femme | Honneur de la femme |
-| = Fornication ! | = Contrat sacré |
+| Situation | Preuve |
+|-----------|--------|
+| 🕌 Musulman + femme vertueuse des Gens du Livre | ✅ Permis (Al-Mâ'idah : 5) |
+| 🕌 Musulman + associatrice | ❌ Interdit (Al-Baqarah : 221) |
+| 🕌 **Musulmane** + non-musulman | ❌ Interdit (Al-Baqarah : 221 ; Al-Mumtahanah : 10) |
 
 ---
 
-## 🎯 Cas Pratiques Contemporains
+## 🎯 Cas Pratiques
 
-### 🏛️ Cas 1 : Le mariage civil sans contrat islamique
+### 🏛️ Cas 1 : Le mariage civil seul
 
-> **Situation** : Samira et Youssef, tous deux musulmans, se marient uniquement à la mairie en France. Pas de tuteur, pas de témoins musulmans, pas de formule islamique. Ils vivent ensemble depuis 5 ans et ont 2 enfants.
+> **Situation** : Samira et Youssef, tous deux musulmans, se marient uniquement à la mairie. Le père de Samira n'a pas été consulté. Ils vivent ensemble depuis 5 ans.
 
-**❓ Leur mariage est-il valide islamiquement ?**
+**❓ Que disent les textes ?**
 
 <details>
 <summary>📜 Voir la réponse</summary>
 
-**❌ Ce mariage N'EST PAS VALIDE selon la majorité des savants.**
+Le Prophète ﷺ a dit : **« Pas de mariage sans tuteur. »** [Abû Dâwûd 2085]
 
-| Problème | Détail |
-|----------|--------|
-| 👨 Pas de tuteur | Le père ou un autre tuteur n'a pas prononcé l'offre |
-| 👥 Pas de témoins musulmans | Le fonctionnaire français ne compte pas |
-| 📜 Pas de formule islamique | Le contrat civil n'est pas un contrat de nikâh |
+Et : **« Toute femme qui se marie sans la permission de ses tuteurs, son mariage est nul »** — trois fois. [Abû Dâwûd 2083]
 
-**Que doivent-ils faire ?**
-
-1. **Régulariser immédiatement** : Faire un vrai contrat islamique avec tuteur + témoins
-2. **Se repentir** : Pour les années passées dans une relation non valide
-3. **Rassurer pour les enfants** : La filiation est établie car c'était un cas de doute (shubha)
-
-> 💡 **Conseil** : Beaucoup de musulmans en Occident pensent que le mariage civil suffit. C'est une erreur grave.
+Leur mariage doit donc être conclu selon la Sunna, avec le tuteur de Samira.
 
 </details>
 
 ---
 
-### 📱 Cas 2 : Le mariage temporaire déguisé
+### 📱 Cas 2 : Le mariage « pour la durée des études »
 
 > **Situation** : Ahmad étudie à Londres pour 4 ans. Des amis lui conseillent :
 >
-> *« Marie-toi avec une sœur ici, pour te protéger du haram. Quand tu rentres au pays, tu divorces. C'est comme un mariage normal ! »*
+> *« Marie-toi avec une sœur ici, avec un contrat de 4 ans. Quand tu rentres au pays, c'est fini ! »*
 
 **❓ Est-ce permis ?**
 
 <details>
 <summary>📜 Voir la réponse</summary>
 
-**⚠️ Cela dépend de l'INTENTION et de la FORMULATION.**
+**❌ Non.** Un mariage conclu pour une durée fixée est le mariage de jouissance (mut'a), qu'**Allah a interdit jusqu'au Jour de la Résurrection** [Muslim 1406].
 
-| Situation | Statut |
-|-----------|--------|
-| ❌ Contrat dit « pour 4 ans » | **Harâm** = mariage mut'a |
-| ❌ Accord secret préalable de divorcer après 4 ans | **Harâm** = intention de mut'a |
-| ⚠️ Mariage normal, intention cachée de divorcer | Très détesté (makrûh), mais le contrat est techniquement valide |
-| ✅ Mariage normal, espoir sincère que ça dure | **Halal** — même si le divorce arrive après |
-
-**Le vrai problème** : L'intention compte. Si l'homme se marie **en sachant qu'il va divorcer**, il trompe la femme et gâche potentiellement sa vie.
-
-> 💡 **Conseil du Prophète ﷺ** : Soit tu patientes et tu t'abstiens, soit tu te maries sincèrement.
+Et à celui qui n'a pas les moyens de se marier, le Prophète ﷺ a dit : **« Qu'il jeûne, car ce sera pour lui une protection. »** [Al-Bukhârî 5066]
 
 </details>
 
 ---
 
-### 🍼 Cas 3 : Découvrir un lien de lait après 10 ans
+### 🍼 Cas 3 : Un lien de lait révélé après le mariage
 
-> **Situation** : Après 10 ans de mariage et 3 enfants, Ahmad et Fatima découvrent que la mère d'Ahmad avait allaité Fatima 5 fois quand elle était bébé.
+> **Situation** : Après leur mariage, une femme vient dire à Ahmad et Fatima : *« Je vous ai allaités tous les deux. »*
 
 **❓ Que doivent-ils faire ?**
 
 <details>
 <summary>📜 Voir la réponse</summary>
 
-**Si l'allaitement prohibitif est CONFIRMÉ** (5 tétées rassasiantes dans les 2 premières années) :
+C'est arrivé à un Compagnon :
 
-| Action | Obligation |
-|--------|------------|
-| 🚪 **Séparation** | Immédiate et obligatoire |
-| 🙏 **Le passé** | Pardonné car c'était par ignorance (shubha) |
-| 👶 **Les enfants** | Filiation établie — Ils sont légitimes |
-| 💰 **La femme** | A droit à la pension de 'idda |
+> 'Uqba ibn al-Hârith épousa la fille d'Abû Ihâb. Une femme vint lui dire : *« J'ai allaité 'Uqba et celle qu'il a épousée. »* 'Uqba répondit : *« Je ne savais pas que tu m'avais allaité, et tu ne me l'avais pas dit. »* Il se rendit à Médine auprès du Messager d'Allah ﷺ et l'interrogea. Le Messager d'Allah ﷺ dit : **« Comment [garder ta femme], alors que cela a été dit ? »** 'Uqba se sépara d'elle, et elle épousa un autre homme.
+>
+> — **[Al-Bukhârî 88]**
 
-**C'est un mariage NUL depuis le début**, mais le couple n'est pas coupable car ils ne savaient pas.
-
-> 💡 **Leçon** : Il est ESSENTIEL de poser la question AVANT le mariage : « Y a-t-il eu allaitement entre nos familles ? »
+> 💡 **Leçon** : Mieux vaut poser la question AVANT le mariage : « Y a-t-il eu allaitement entre nos familles ? »
 
 </details>
 
@@ -384,54 +233,35 @@ Ibn Omar répondit fermement :
 
 ### ⏳ Cas 4 : Épouser une femme en 'idda
 
-> **Situation** : Youssef rencontre Maryam, récemment divorcée. Elle lui plaît. Il la demande en mariage après 1 mois, alors que sa 'idda (3 mois) n'est pas terminée.
+> **Situation** : Youssef rencontre Maryam, récemment divorcée. Il veut conclure le mariage après 1 mois, alors que sa 'idda n'est pas terminée.
 
-**❓ Le mariage est-il valide ?**
+**❓ Le peut-il ?**
 
 <details>
 <summary>📜 Voir la réponse</summary>
 
-**❌ Ce mariage est NUL.**
+**❌ Non.** Allah dit : **﴿Et ne vous décidez au contrat de mariage qu'à l'expiration du délai prescrit﴾** [Al-Baqarah : 235]
 
-> **« Et ne vous décidez pas à conclure le mariage avant que le délai prescrit ne soit écoulé. »** [Al-Baqarah : 235]
-
-| Action | Obligation |
-|--------|------------|
-| 🚪 **Séparation** | Immédiate |
-| ⏳ **Attente** | Fin de la 'idda du premier mari |
-| ⏳ **Nouvelle 'idda** | Si le mariage a été consommé |
-| 💍 **Nouveau contrat** | Après toutes les 'idda terminées |
-
-**Avis divergent** : Certains savants anciens disaient qu'elle lui devient interdite à jamais (punition pour la hâte). Mais l'avis majoritaire permet le remariage après la 'idda si c'était par ignorance.
+Pendant la 'idda, le même verset permet seulement de **faire allusion** à une proposition de mariage.
 
 </details>
 
 ---
 
-### 🐐 Cas 5 : Le mariage tahlîl moderne
+### 🐐 Cas 5 : Le mariage tahlîl arrangé
 
 > **Situation** : Layla a été divorcée 3 fois par son mari Khalid. Ils regrettent. Le frère de Khalid propose :
 >
-> *« Je vais l'épouser, consommer le mariage, puis divorcer. Elle te redeviendra licite. Je le fais pour vous aider. »*
+> *« Je vais l'épouser, consommer le mariage, puis divorcer. Elle te redeviendra licite. »*
 
 **❓ Est-ce une solution ?**
 
 <details>
 <summary>📜 Voir la réponse</summary>
 
-**❌ C'est le TAHLÎL MAUDIT.**
+**❌ C'est le "bouc prêté" que le Prophète ﷺ a décrit :** **« C'est celui qui rend licite. Allah a maudit celui qui rend licite et celui pour qui on rend licite. »** [Ibn Mâjah 1936]
 
-> **« Allah a maudit le muhallil (celui qui rend licite) et le muhallal lahu (celui pour qui on rend licite). »** [At-Tirmidhî]
-
-| Résultat | Conséquence |
-|----------|-------------|
-| ❌ Le mariage est NUL | Le contrat avec le frère n'est pas valide |
-| ❌ Elle ne redevient PAS licite | Le stratagème ne compte pas |
-| ⚠️ Tous sont pécheurs | Le frère, Khalid, et Layla s'ils sont complices |
-
-**La SEULE solution** : Layla épouse un AUTRE homme avec un **vrai mariage de désir**, sans arrière-pensée. S'il arrive que ce mariage se termine plus tard par divorce ou décès, ALORS elle redevient licite à Khalid.
-
-> 🎯 **Sagesse divine** : Cette règle stricte pousse les hommes à réfléchir avant de prononcer le divorce. Trois divorces = c'est fini, pas de retour facile.
+Le Coran demande que la femme **épouse un autre homme** [Al-Baqarah : 230], et la Sunna précise qu'il s'agit d'un vrai mariage, consommé [Al-Bukhârî 2639].
 
 </details>
 
@@ -441,29 +271,31 @@ Ibn Omar répondit fermement :
 
 > 🤔 **Question pour toi** :
 >
-> Beaucoup de gens cherchent des « ruses juridiques » pour contourner les règles d'Allah. Mariage temporaire déguisé, tahlîl arrangé, mariage civil sans nikâh...
+> Beaucoup de gens cherchent des « ruses » pour contourner les règles d'Allah : mariage temporaire déguisé, tahlîl arrangé, mariage sans tuteur...
 >
 > **Réfléchis** :
 >
-> 1. Quelle est la différence entre une « facilité juridique » permise et une « ruse » interdite ?
-> 2. Pourquoi Allah a-t-il maudit le muhallil alors qu'Il a permis le remariage après un vrai mariage ?
-> 3. Ces règles « strictes » protègent-elles la femme ou lui nuisent-elles ?
+> 1. Pourquoi le Prophète ﷺ a-t-il maudit celui qui rend licite, alors qu'Allah permet le remariage après un vrai mariage ?
+> 2. Ces règles protègent-elles la femme ou lui nuisent-elles ?
 
 ---
 
 ## ✅ Résumé de la Leçon
 
-| Type | Définition | Action |
-|------|------------|--------|
-| ✅ **Sahîh** | Tous piliers + conditions | Rien à faire |
-| ⚠️ **Fâsid** | Piliers OK, condition manque | Corriger ou annuler |
-| ❌ **Bâtil** | Un pilier manque | Pas de mariage, séparation |
-
-| Mariages interdits | Raison |
+| Mariages interdits | Preuve |
 |--------------------|--------|
-| 🔄 **Shighâr** | Femme utilisée comme dot |
-| 🐐 **Tahlîl** | Ruse pour rendre licite |
-| ⏱️ **Mut'a** | Mariage temporaire |
+| 🔄 **Shighâr** — échange de filles sans dot | Al-Bukhârî 5112, Muslim 1415 |
+| 🐐 **Tahlîl** — faux mariage pour rendre licite | An-Nasâ'î 3416 ; Ibn Mâjah 1936 |
+| ⏱️ **Mut'a** — mariage à durée fixée | Muslim 1406 |
+
+| Femmes qu'on ne peut épouser | Preuve |
+|------------------------------|--------|
+| 🩸 **Les mahârim** | An-Nisâ' : 22-23 |
+| 👭 **Deux sœurs, une femme et sa tante** | An-Nisâ' : 23 ; Al-Bukhârî 5109 |
+| 5️⃣ **Une cinquième épouse** | An-Nisâ' : 3 |
+| 💍 **Une femme mariée** | An-Nisâ' : 24 |
+| ⏳ **Une femme en 'idda** | Al-Baqarah : 235 |
+| 🕌 **Une musulmane avec un non-musulman** | Al-Baqarah : 221 ; Al-Mumtahanah : 10 |
 
 ---
 
