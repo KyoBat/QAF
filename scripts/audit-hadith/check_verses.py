@@ -1,0 +1,42 @@
+"""Vérifie que chaque citation coranique (﴿…﴾ ou « … » suivie d'une référence) est
+un extrait exact de la traduction Hamidullah des versets cités.
+Usage : python3 check_verses.py <dossier lessons> <lang:fr|en>"""
+import json, os, re, sys, unicodedata, subprocess
+AUDIT='/home/karim/ZadAcademy/rabbi-zidni-ilma/scripts/audit-hadith'
+C=os.path.join(AUDIT,'.corpus','ayahs')
+FR={'Ar-Rum':30,"An-Nisa'":4,'An-Nur':24,"Al-Ma'idah":5,'Al-Hujurat':49,'Al-Baqarah':2,"Al 'Imran":3,
+    "Al-Isra'":17,"Al-Mu'minun":23,'At-Talaq':65,'Al-Ahzab':33,'Al-Mumtahanah':60,'At-Tahrim':66,'Al-Furqan':25}
+EN={'Ar-Rum':30,'An-Nisa':4,'An-Nur':24,"Al-Ma'idah":5,'Al-Hujurat':49,'Al-Baqarah':2,"Al 'Imran":3,
+    "Al-Isra'":17,"Al-Mu'minun":23,'At-Talaq':65,'Al-Ahzab':33,'Al-Mumtahanah':60,'At-Tahrim':66,'Al-Furqan':25}
+lang=sys.argv[2]; ED='fr.hamidullah' if lang=='fr' else 'en.sahih'
+def strip(s): return ''.join(c for c in unicodedata.normalize('NFKD',s) if not unicodedata.combining(c)).replace('’',"'")
+def letters(s): return re.sub(r'[^a-z0-9]','',strip(s).lower())
+def verse(s,a):
+    p=os.path.join(C,f'{s}_{a}.json')
+    if not os.path.exists(p): subprocess.run(['python3','ayah.py',f'{s}:{a}'],cwd=AUDIT,capture_output=True)
+    for e in json.load(open(p))['data']:
+        if e['edition']['identifier']==ED: return e['text']
+NAMES=FR if lang=='fr' else EN
+nm='|'.join(re.escape(k) for k in sorted(NAMES,key=len,reverse=True))
+REF=re.compile(rf"({nm})\s*:\s*(\d+)(?:\s*[-–]\s*(\d+))?((?:\s*,\s*\d+)*)")
+bad=0
+for les in sorted(os.listdir(sys.argv[1])):
+    f=os.path.join(sys.argv[1],les,lang+'.ts')
+    if not os.path.exists(f): continue
+    t=strip(open(f,encoding='utf-8').read())
+    cited=set()
+    for m in REF.finditer(t):
+        s=NAMES[m.group(1)]; a=int(m.group(2)); b=int(m.group(3) or a)
+        for x in range(a,b+1): cited.add((s,x))
+        for x in re.findall(r'\d+',m.group(4) or ''): cited.add((s,int(x)))
+    pool={k:letters(verse(*k) or '') for k in cited}
+    allv=''.join(pool.values())
+    quotes=[q for q in re.findall(r'﴿([^﴾]*)﴾',t)]
+    for m in re.finditer(r'«([^»]{8,}?)»\s*[\(\[]\s*('+nm+r')\s*:',t): quotes.append(m.group(1))
+    for q in quotes:
+        for part in re.split(r'…|\.\.\.',q):
+            L=letters(part)
+            if len(L)<12: continue
+            if L not in allv:
+                bad+=1; print(f'{les}: NON TROUVÉ « {part.strip()[:110]} »')
+print('écarts :',bad)

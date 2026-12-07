@@ -124,7 +124,7 @@ Abû Bakr expliqua ensuite à 'Umar : *« Je savais que le Messager d'Allah ﷺ 
 
 #### 3. Faire l'istikhâra et consulter
 
-> Jâbir (qu'Allah l'agrée) dit : **« Le Prophète ﷺ nous enseignait l'istikhâra dans toutes les affaires comme il nous enseignait une sourate du Coran. »** Il disait : **« Lorsque l'un de vous envisage une affaire, qu'il prie deux unités de prière en dehors de la prière obligatoire, puis qu'il dise… »**
+> Jâbir (qu'Allah l'agrée) dit : **« Le Prophète ﷺ nous enseignait l'istikhâra dans toutes les affaires comme il nous enseignait une sourate du Coran. »** Il disait : **« Lorsqu'il envisage une affaire, qu'il prie deux unités de prière, puis qu'il dise… »**
 >
 > — **[Al-Bukhârî 6382]**
 

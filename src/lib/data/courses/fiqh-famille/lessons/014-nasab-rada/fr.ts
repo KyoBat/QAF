@@ -76,7 +76,7 @@ Le mari qui accuse sa femme sans témoins dispose d'une procédure coranique :
 >
 > — **[An-Nûr : 6]**
 
-> Un homme prononça le li'ân contre sa femme du temps du Prophète ﷺ et renia l'enfant. **Le Prophète ﷺ les sépara et rattacha l'enfant à la mère.**
+> Le Prophète ﷺ fit prononcer le li'ân entre un homme et sa femme ; l'homme renia l'enfant. **Le Prophète ﷺ les sépara et rattacha l'enfant à la mère.**
 >
 > — **[Al-Bukhârî 5315]**
 
@@ -189,7 +189,7 @@ Umm Salama rapporte que **les autres épouses du Prophète ﷺ refusèrent** que
 
 ---
 
-### 'Uqba ibn al-Hârith
+### L'histoire de 'Uqba ibn al-Hârith
 
 **'Uqba ibn al-Hârith** épousa la fille d'Abû Ihâb. Une femme vint dire : *« J'ai allaité 'Uqba et celle qu'il a épousée. »* 'Uqba interrogea le Prophète ﷺ, qui dit :
 
