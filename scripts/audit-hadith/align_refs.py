@@ -17,7 +17,7 @@ SUR = {3: r"Aal 'Imran|Al-?\s?'?Imran|Al 'Imran|ال عمران", 7: r"Al-A'raf|
        24: r"An-Nur|النور", 30: r"Ar-Rum|الروم", 26: r"Ash-Shu'ara'?|الشعراء", 9: r"At-Tawba[h]?|التوبة",
        39: r"Az-Zumar|الزمر", 37: r"As-Saffat|الصافات", 14: r"Ibrahim|ابراهيم", 50: r"Qaf|(?<![ا-ي])ق(?![ا-ي])",
        20: r"Ta-?[Hh]a|طه", 71: r"Nuh|نوح", 25.1: r"Al-Furqan", 23: r"Al-Mu'minun|المومنون", 59: r"Al-Hashr|الحشر",
-       66: r"At-Tahrim|التحريم", 5: r"Al-Ma'ida(?:h)?|المايدة", 74: r"Al-Muddathir|المدثر", 8: r"Al-Anfal|الانفال", 49: r"Al-Hujurat|الحجرات", 65: r"At-Talaq|الطلاق", 46: r"Al-Ahqaf|الاحقاف", 28: r"Al-Qasas|القصص", 27: r"An-Naml|النمل"}
+       66: r"At-Tahrim|التحريم", 5: r"Al-Ma'ida(?:h)?|المايدة", 74: r"Al-Muddathir|المدثر", 8: r"Al-Anfal|الانفال", 49: r"Al-Hujurat|الحجرات", 65: r"At-Talaq|الطلاق", 46: r"Al-Ahqaf|الاحقاف", 28: r"Al-Qasas|القصص", 27: r"An-Naml|النمل", 87: r"Al-A'la|الاعلى", 53: r"An-Najm|النجم"}
 # Muwaṭṭa' cité en (livre, hadith) : « Al-Muwaṭṭa' 18, 5 », « الموطأ 18، 5 », « 19, 10 et 19, 13 »
 MW_PAIR = r"\d{1,2}\s*[,،]\s*\d{1,3}"
 tok = [rf"(?P<MW>(?:Muwatta'?|الموطا)\s*{MW_PAIR}(?:\s*(?:;|؛|et|and|و)\s*{MW_PAIR})*)"]
