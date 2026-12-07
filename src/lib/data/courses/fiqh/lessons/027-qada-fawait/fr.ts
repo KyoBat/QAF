@@ -62,7 +62,7 @@ Le **Qada'** (القضاء) est l'accomplissement d'une prière obligatoire apr�
 
 ### 📌 Le hadith de l'excuse
 
-> Le Prophète ﷺ a dit : **« La plume est levée de trois : du dormeur jusqu'à ce qu'il se réveille, de l'enfant jusqu'à ce qu'il atteigne la puberté, et du fou jusqu'à ce qu'il recouvre la raison »** — Abu Dawud (4403)
+> Le Prophète ﷺ a dit : **« La plume est levée de trois : du dormeur jusqu'à ce qu'il se réveille, de l'enfant jusqu'à ce qu'il grandisse, et du déficient mental jusqu'à ce qu'il recouvre la raison »** — At-Tirmidhi (1423)
 
 ---
 
