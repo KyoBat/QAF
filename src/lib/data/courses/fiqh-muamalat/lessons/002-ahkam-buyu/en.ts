@@ -1,543 +1,212 @@
-export const contentEn = `# 🏪 Rules of Sale — The Science of Prophetic Commerce
+export const contentEn = `# 🏪 The Rules of Sale — The science of prophetic trade
 
-<div class="scene-box">
+<div class="quote-box">
 
-**📖 Opening Scene: At the Madinah Market**
+**📜 The hadith that sums up the ethics of trade**
 
-*The market of Madinah... The sun sends its golden rays upon the sellers and buyers...*
+From Hakim ibn Hizam رضي الله عنه, the Prophet ﷺ said:
 
-*A man displays his merchandise and swears: By Allah, I bought it for such and such price!*
+> **"The two parties to a sale have the option as long as they have not separated. If they are truthful and make things clear, their sale is blessed. If they lie and conceal, the blessing of their sale is wiped out."**
 
-*The Prophet ﷺ passes by and hears him... He stops and says:*
-
-**The Prophet ﷺ:** "Swearing sells the merchandise, but erases the blessing!"
-
-*(Unanimously agreed upon)*
-
-*The seller falls silent... and the merchants look at each other...*
-
-*Then the Prophet ﷺ says:*
-
-**The Prophet ﷺ:** "The two parties have the option as long as they haven't parted. If they are truthful and transparent, their transaction will be blessed. If they conceal and lie, the blessing of their transaction will be erased."
-
-*(Unanimously agreed upon)*
-
-*Thus the Prophet ﷺ taught his nation that trade is worship... and that honesty is its true capital!*
+*(Al-Bukhari 2110, Muslim 1532)*
 
 </div>
 
-> **This science** that the Companions learned is what you will learn in this lesson.
+> **This lesson** presents what the Qur'an and the Sunna say about sale and about the ethics of the seller and the buyer.
 
 ---
 
-## 📖 Definition of Sale
+## 📖 Definition of sale
 
-### Linguistically
-
-Sale (bay'): exchanging one thing for another, or **giving a compensation and receiving an equivalent**.
-
-### Technically
-
-<div class="quote-box">
-
-**📜 Jurists' Definition**
-
-> **The exchange of property for property in a specific manner, or transferring ownership of a financial asset for compensation in a lawful way.**
-
-</div>
+Sale (**bay'**) is the exchange of one property for another: the seller transfers ownership of the goods, the buyer that of the price.
 
 ---
 
-## 🌟 The Legitimacy of Sale
+## 🌟 The legitimacy of sale
 
-### From the Quran
+### In the Qur'an
 
 <div class="quote-box">
 
-**📜 The Verse of Permitting Sale**
+**📜 The verse permitting sale**
 
-Allah تعالى said:
+> **﴿But Allah has permitted trade and has forbidden interest﴾**
 
-> **﴿Allah has permitted sale and forbidden usury﴾**
-
-[Al-Baqarah: 275]
+[Al-Baqarah : 275]
 
 </div>
 
 <div class="quote-box">
 
-**📜 The Verse of Mutual Consent**
+**📜 The verse of mutual consent**
 
-Allah تعالى said:
+> **﴿O you who have believed, do not consume one another's wealth unjustly but only [in lawful] business by mutual consent﴾**
 
-> **﴿O you who believe! Do not devour your wealth among yourselves unjustly, except through trade by mutual consent﴾**
-
-[An-Nisa: 29]
+[An-Nisa : 29]
 
 </div>
 
-### From the Sunnah
+### In the Sunna
 
 <div class="quote-box">
 
-**📜 The Best Earning**
-
-The Prophet ﷺ was asked: Which earning is best? He said:
-
-> **"The work of a man with his own hands, and every honest sale."**
-
-*(Reported by Ahmad and al-Hakim)*
-
-</div>
-
-<div class="quote-box">
-
-**📜 The Rank of the Honest Merchant**
+**📜 Eating from the work of one's hands**
 
 The Prophet ﷺ said:
 
-> **"The truthful, trustworthy merchant will be with the prophets, the truthful, and the martyrs."**
+> **"No one has ever eaten better food than what he eats from the work of his hands. And the Prophet of Allah Dawud عليه السلام used to eat from the work of his hands."**
 
-*(Reported by at-Tirmidhi)*
-
-</div>
-
-### Consensus
-
-Muslims are unanimous on **the permissibility of sale in general**; disagreement exists only on certain types and details.
-
----
-
-## 💡 The Wisdom Behind the Legitimacy of Sale
-
-<!-- DIAGRAM:sale-wisdom -->
-
----
-
-## 🏛️ Pillars of Sale
-
-### According to the Majority (Malikis, Shafi'is, and Hanbalis)
-
-<!-- DIAGRAM:sale-pillars -->
-
-### According to the Hanafis
-
-The pillar according to them is **only the formula** (offer and acceptance), the rest are conditions.
-
-| Pillar | Definition | Example |
-|--------|------------|---------|
-| The contracting parties | The seller and buyer | Zayd sells to 'Amr |
-| The formula | Offer and acceptance | "I sold" and "I bought" |
-| The subject matter | The goods and price | The car for 50,000 |
-
----
-
-## 📋 Conditions for the Contracting Parties
-
-| Condition | Explanation | Example |
-|-----------|-------------|---------|
-| **Sanity** | The sale of an insane person is void | — |
-| **Discernment** | A discerning child can sell with guardian's permission | 10-year-old buying candy |
-| **Maturity** | For major transactions | Real estate sale |
-| **Free will** | The sale of one coerced is void | — |
-
----
-
-## 📦 Types of Legitimate Sales
-
-<div class="scene-box">
-
-**🔍 Every sale has its wisdom...**
-
-*In the Muslim marketplace, sales vary to meet people's different needs...*
+*(Al-Bukhari 2072)*
 
 </div>
 
-### 1. Absolute Sale (Bargaining)
-
-<!-- DIAGRAM:bargaining-process -->
-
-**Example:** You go to the market and bargain for a product until you agree on a price.
-
-### 2. Murabaha Sale (Cost-Plus)
-
-<!-- DIAGRAM:murabaha-process -->
-
-**Example:** "I bought it for 100 and I'm selling it for 120."
-
-### 3. Tawliya Sale (At Cost)
-
-**Sale at the same purchase price** without profit or loss.
-
-**Example:** "I bought it for 100 and I'm selling it to you for 100."
-
-### 4. Wadi'a Sale (At a Loss)
-
-**Sale below the purchase price** (loss).
-
-**Example:** "I bought it for 100 and I'm selling it for 80."
-
-| Sale Type | Original Price | Sale Price | Difference |
-|-----------|----------------|------------|------------|
-| Murabaha | 100 | 120 | +20 profit |
-| Tawliya | 100 | 100 | zero |
-| Wadi'a | 100 | 80 | -20 loss |
+The Prophet ﷺ himself bought and sold: he bought Jabir's camel رضي الله عنه and paid him its price *(Al-Bukhari 2718, Muslim 715)*.
 
 ---
 
-## 📝 The Formula of Sale
+## 🌟 Ethics of selling and buying
 
-### Offer and Acceptance
+### 1. Truthfulness and transparency
+
+The seller and the buyer who speak the truth and make things clear find their sale blessed; those who lie and conceal lose its blessing *(Al-Bukhari 2110, Muslim 1532)*.
 
 <div class="quote-box">
 
-**📜 Definition**
+The Prophet ﷺ passed by a heap of food that was wet underneath and said: **"Why did you not put it on top of the food so that people could see it? Whoever cheats is not of me."**
 
-**Offer (Ijab):** What emanates **first** from one of the contracting parties.
-
-**Acceptance (Qabul):** What emanates **second** in agreement with the first.
+*(Muslim 102)*
 
 </div>
 
-### Types of Formula
-
-<!-- DIAGRAM:sale-formula-types -->
-
-### 1. Verbal Formula
-
-Explicit terms: **I sold, I bought, I transferred ownership**
-
-### 2. Practical Formula (Mu'ataat)
-
-<div class="scene-box">
-
-**🏪 Scene: At the Supermarket**
-
-*Ahmad takes a juice bottle from the shelf... puts it in front of the cashier...*
-
-*He pays the amount... and takes the juice...*
-
-*Neither of them uttered a word... but the sale is complete!*
-
-</div>
-
-This is **Mu'ataat sale** — exchange by action without words.
-
-### 3. Written Formula
-
-Written contracts, commercial correspondence, electronic contracts.
-
-### Ruling on Mu'ataat Sale
-
-| School | Ruling |
-|--------|--------|
-| Hanafis, Malikis, and Hanbalis | ✅ Permissible |
-| Shafi'is | The correct view is impermissibility except for what is customary |
-
-**The preponderant view:** Permissibility because it has become customary.
-
----
-
-## 🤝 Conclusion of the Sale
-
-### Conditions for Conclusion
-
-#### 1. Mutual Consent
+### 2. Leniency in dealings
 
 <div class="quote-box">
 
-**📜 The Verse of Consent**
-
-> **﴿Except through trade by mutual consent﴾**
-
-[An-Nisa: 29]
-
-</div>
-
-**Note:** A sale tainted by coercion, deception, or fraud is **void**.
-
-#### 2. Capacity of the Contracting Parties
-
-- Sanity and discernment
-- Legal capacity to dispose
-
-#### 3. Validity of the Subject Matter
-
-- The merchandise must be **lawful property** legally
-- Sale of alcohol or pork is invalid
-
-#### 4. Existence of Authority
-
-- The one disposing must be the **owner** or **agent** or **guardian**
-
----
-
-## 🤲 Sale by Sign
-
-### Its Ruling
-
-- ✅ Valid for the **mute** if the sign is understandable
-- ✅ Valid for **one who can speak** when needed
-
-### Its Evidence
-
-<div class="quote-box">
-
-**📜 Hadith of Ease**
-
-> **"Allah has pardoned my nation for mistakes, forgetfulness, and what they are coerced into."**
-
-*(Reported by Ibn Majah)*
-
-</div>
-
----
-
-## 💻 Sale via Modern Communication Means
-
-<div class="scene-box">
-
-**📱 Scene: E-Commerce**
-
-*Sara browses a website...*
-
-*She chooses a dress... reads the description... clicks "Buy Now"...*
-
-*She pays by card... and waits for delivery...*
-
-*Is this a legally valid sale?*
-
-</div>
-
-### Ruling on Sale by Phone and Internet
-
-**✅ Permissible if legal conditions are met:**
-
-1. Accurate description of the merchandise
-2. Clear indication of price and total costs
-3. Right to cancel upon receipt if not as described
-4. Guarantee of both parties' rights
-
-### Rules of E-Commerce
-
-| Rule | Detail |
-|------|--------|
-| Accurate description | Clear photos and detailed specifications |
-| Complete price | Includes taxes and shipping |
-| Right to cancel | Right to return if non-conforming |
-| Receipt guarantee | Security and tracking system |
-
----
-
-## 🌟 Ethics of Buying and Selling
-
-### 1. Truthfulness and Honesty
-
-<div class="quote-box">
-
-**📜 Hadith of Blessing in Truthfulness**
+**📜 Hadith of leniency**
 
 The Prophet ﷺ said:
 
-> **"The two parties have the option as long as they haven't parted. If they are truthful and transparent, their transaction will be blessed. If they conceal and lie, the blessing will be erased."**
+> **"May Allah have mercy on a man who is lenient when he sells, when he buys and when he asks for his due."**
 
-*(Unanimously agreed upon)*
+*(Al-Bukhari 2076)*
 
 </div>
 
-### 2. Ease in Transactions
+### 3. Not multiplying oaths
 
 <div class="quote-box">
 
-**📜 Hadith of Ease**
+**📜 The oath wipes out the blessing**
 
 The Prophet ﷺ said:
 
-> **"May Allah have mercy on a man who is easy when he sells, when he buys, and when he demands payment."**
+> **"The oath makes the goods sell, but it wipes out the blessing."**
 
-*(Reported by al-Bukhari)*
+*(Al-Bukhari 2087, Muslim 1606)*
 
-</div>
+> **"Beware of swearing much in selling: it makes goods sell, then it wipes out [the blessing]."**
 
-### 3. Not Making False Oaths
-
-<div class="quote-box">
-
-**📜 Hadith Condemning Oaths**
-
-The Prophet ﷺ said:
-
-> **"Swearing sells the merchandise, but erases the blessing."**
-
-*(Unanimously agreed upon)*
-
-</div>
-
-### 4. Abandoning Blameworthy Greed
-
-- Being content with reasonable profit
-- Not exploiting people's needs
-- Avoiding excessive prices
-
----
-
-## 📖 Stories from the Pious Predecessors: The Honesty of al-Hasan al-Basri
-
-<div class="scene-box">
-
-**📖 Story: The Scholar's Integrity**
-
-*It is narrated that al-Hasan al-Basri, may Allah have mercy on him, wanted to sell his donkey...*
-
-*A man came wanting to buy it.*
-
-**Al-Hasan:** "Do you want it for carrying loads or for riding?"
-
-**The man:** For riding.
-
-**Al-Hasan:** "Then it's not suitable for you! It's good for carrying but not for riding; its back is weak."
-
-*The man was amazed at his honesty and integrity...*
-
-**The man:** I have never seen a seller more honest than you!
-
-**Al-Hasan:** "Woe to you! Do you think I would hide a defect in my merchandise from you? A Muslim doesn't do that!"
-
-</div>
-
-**The lesson:** Honesty in disclosure is the foundation of Islamic commerce, and it is the cause of blessing.
-
----
-
-## 🎯 Contemporary Cases — Test Your Understanding!
-
-### Case 1: Mu'ataat Sale
-
-<div class="scene-box">
-
-**Samir** took a product from the shelf and put its price in the self-checkout without speaking to anyone.
-
-**Question:** Is this a valid sale?
-
-</div>
-
-**Answer:** ✅ Yes, this is a **Mu'ataat sale** which is permissible according to the majority of scholars, as it has become customary and the pillars of sale are fulfilled.
-
----
-
-### Case 2: Online Sale
-
-<div class="scene-box">
-
-**Fatima** bought a dress from a website based on photos and description.
-
-Upon receipt, she found it **different from the description**!
-
-**Question:** What is her right?
-
-</div>
-
-**Answer:** ✅ She has the **right to cancel** because the merchandise didn't match the description. This is the **option of inspection** or **option of defect**.
-
-<div class="quote-box">
-
-The seller must **describe the merchandise accurately** to prevent uncertainty, otherwise the buyer has the option.
+*(Muslim 1607)*
 
 </div>
 
 ---
 
-### Case 3: Swearing to Promote Merchandise
+## 🎯 Practical cases — Test your understanding!
+
+### Case 1: Swearing to sell
 
 <div class="scene-box">
 
-**The merchant** falsely swears that this merchandise is the best, or that he bought it for a higher price, **to attract the buyer**.
+**The trader** swears falsely that he bought the goods for a higher price, **to convince the buyer**.
 
 **Question:** What is the ruling?
 
 </div>
 
-**Answer:** ❌ This is **strictly forbidden**! It is the **immersing oath** that immerses its maker in the Fire.
+**Answer:** ❌ It is a major sin.
 
 <div class="quote-box">
 
-The Prophet ﷺ said: **"Swearing sells the merchandise, but erases the blessing."**
+The Prophet ﷺ said: **"There are three to whom Allah will not speak on the Day of Resurrection, at whom He will not look, whom He will not purify, and they will have a painful punishment."** Abu Dharr asked who they were; he replied: **"The one who lets his garment trail, the one who reminds others of his favours, and the one who sells his goods with a false oath."**
+
+*(Muslim 106)*
 
 </div>
 
 ---
 
-### Case 4: Murabaha in Banks
+### Case 2: Rising prices
 
 <div class="scene-box">
 
-**The Islamic bank** buys a car for 40,000, then sells it to the customer for 50,000 in installments.
+**Prices are rising** at the market. People ask the ruler to impose prices.
+
+**Question:** What did the Prophet ﷺ do when he was asked the same thing?
+
+</div>
+
+<div class="quote-box">
+
+People said: "O Messenger of Allah, prices have risen, fix prices for us." He replied: **"It is Allah who fixes prices, who withholds, who grants abundance and who provides. I hope to meet Allah without any of you claiming from me an injustice in blood or in property."**
+
+*(Abu Dawud 3451, at-Tirmidhi 1314)*
+
+</div>
+
+---
+
+### Case 3: Murabaha in banks
+
+<div class="scene-box">
+
+**The bank** buys a car for €40,000 at a client's request, then resells it to him for €50,000 payable in instalments.
 
 **Question:** Is this usury?
 
 </div>
 
-**Answer:** ✅ If the bank owns the merchandise **actually** then sells it for a known deferred price, this is **permissible Murabaha**.
+**Answer:** The International Islamic Fiqh Academy (resolution no. 40-41, 5th session, Kuwait, 1988) ruled this sale **permissible** if:
 
-**The forbidden:** That the ownership be **fictitious** or that it sells **what it hasn't received**.
-
----
-
-### Case 5: Price Fixing
-
-<div class="scene-box">
-
-**The government** wants to fix prices of basic commodities to protect consumers from exploitation.
-
-**Question:** Is price fixing permissible?
-
-</div>
-
-**Answer:** ✅ Price fixing is permissible **when needed** to repel harm from people, especially in cases of **monopoly**.
-
-<div class="quote-box">
-
-**The principle:** "No harm shall be inflicted or reciprocated."
-
-</div>
+- the bank bought the car and **actually took possession** of it before reselling it;
+- it **bears the risk** of its loss before delivery and is liable for hidden defects afterwards;
+- the client's promise to buy **does not bind both parties** like a sale: otherwise the bank would be selling what it does not yet own.
 
 ---
 
-## 💎 Lesson Summary
+## 💎 Lesson summary
 
-| Element | Detail |
-|---------|--------|
-| **Definition of sale** | Exchange of property for property in a lawful manner |
-| **Its pillars** | Contracting parties, formula, subject matter |
-| **Its types** | Bargaining, Murabaha, Tawliya, Wadi'a |
-| **The formula** | Verbal, practical (Mu'ataat), written |
-| **Its ethics** | Truthfulness, ease, not swearing |
+| Element | Evidence |
+|---------|----------|
+| **Trade is lawful** | Al-Baqarah 275 ; An-Nisa 29 |
+| **The best earning** | The work of one's hands: Al-Bukhari 2072 |
+| **Truthfulness** | Al-Bukhari 2110 ; Muslim 1532 ; Muslim 102 |
+| **Leniency** | Al-Bukhari 2076 |
+| **No oaths** | Al-Bukhari 2087 ; Muslim 1606, 1607, 106 |
 
 ---
 
-## 🤔 Pause and Reflect
+## 🤔 Pause and reflection
 
 <div class="scene-box">
 
 **Question to ponder:**
 
-Imagine you're selling merchandise with a **hidden defect** that the buyer doesn't know about and won't discover...
+Imagine you are selling goods with a **hidden defect** that the buyer will not discover...
 
-**Will you tell them? Why?**
+**Will you tell him?**
 
 </div>
 
 <div class="quote-box">
 
-**📜 Always Remember**
+**📜 Always remember**
 
-- Allah sees you when people don't see you
-- "The truthful, trustworthy merchant will be with the prophets, the truthful, and the martyrs"
-- Blessing is in honesty, not in abundance of money
-- "Whoever deceives us is not one of us"
+- "If they are truthful and make things clear, their sale is blessed" *(Al-Bukhari 2110)*
+- "Whoever cheats is not of me" *(Muslim 102)*
 
 </div>
 
 ---
 
-**O Lord, increase me in knowledge!** 📖`;
+**My Lord, increase me in knowledge!** 📖`;

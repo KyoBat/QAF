@@ -1,461 +1,151 @@
-export const contentEn = `# Leasing (Ijarah) — Rules of Rental Contracts
+export const contentEn = `# 🏠 Hire (Ijārah) — Renting property, engaging work
 
-<div class="scene-box">
-
-**📖 The Scene: The First Lease Contract in History — Madyan Thousands of Years Ago**
-
-*After Moses (peace be upon him) had watered the two women, one of them came to him walking with shyness...*
-
-**One of the Daughters** *(to her father Shu'ayb)*: O father, hire him! The best you can hire is **the strong and trustworthy**!
-
-**Shu'ayb (peace be upon him)** *(to Moses)*: I want to marry you to one of my two daughters...
-
-**Moses** *(waiting)*: ...
-
-**Shu'ayb**: On condition that you **serve me for eight years**, and if you complete ten, it will be from you!
-
-**The Narrator**: *This was the first lease contract mentioned in the Quran — remuneration for work, with a defined duration and known conditions!*
-
-</div>
+> **This lesson** presents hire and wages in the Qur'an and the Sunna, then the decision of the International Islamic Fiqh Academy on leasing that ends in ownership.
 
 ---
 
-## Definition of Leasing (Ijarah)
+## Definition of hire (Ijārah)
+
+The **ijārah** is the sale of a **use** for rent: one rents the use of a house or a car, or engages a person for work in return for a wage.
+
+---
+
+## Legitimacy of hire
+
+### In the Qur'an
 
 <div class="quote-box">
 
-**📜 Linguistic and Technical Meaning**
+> **﴿One of the women said, "O my father, hire him. Indeed, the best one you can hire is the strong and the trustworthy."﴾**
 
-**Linguistically**: Al-Ijarah comes from al-ajr (reward), hence the name wage given to remuneration for work.
+[Al-Qasas : 26]
 
-**In legal terminology**: A contract for a lawful known usufruct, from a known or described item under guarantee, for a known duration, in exchange for a known compensation.
+> **﴿And if they breastfeed for you, then give them their payment﴾**
+
+[At-Talaq : 6]
 
 </div>
 
-<!-- DIAGRAM:ijarah-definition -->
-
----
-
-## Legitimacy of Leasing
-
-### From the Quran
+### In the Sunna
 
 <div class="quote-box">
 
-**📜 Quranic Proofs**
+**📜 The guide of the Hijra**
 
-> ﴿One of them said: "O father, hire him! The best you can hire is the strong and trustworthy."﴾
-> — Al-Qasas: 26
+'A'isha رضي الله عنها said: **"The Messenger of Allah ﷺ and Abu Bakr hired a man of the Banu ad-Dil as an expert guide, while he followed the religion of the disbelievers of Quraysh. They entrusted him with their two mounts and arranged to meet him at the cave of Thawr after three nights."**
 
-> ﴿If they breastfeed for you, give them their wages.﴾
-> — At-Talaq: 6
-
-</div>
-
-### From the Prophetic Sunnah
-
-<div class="quote-box">
-
-**📜 Proofs from Sunnah**
-
-> 'Aisha (may Allah be pleased with her) said: **"The Messenger of Allah ﷺ and Abu Bakr hired a man from Banu ad-Dil as an expert guide."**
-> — Narrated by al-Bukhari
-
-> The Prophet ﷺ said: **"Give the worker his wage before his sweat dries."**
-> — Narrated by Ibn Majah
-
-</div>
-
-<div class="scene-box">
-
-**📖 The Story of the Hijra — The First Prophetic Lease Contract**
-
-*Before the Hijra, the Prophet ﷺ and Abu Bakr (may Allah be pleased with him) prepare for the secret journey...*
-
-**Abu Bakr** *(whispering)*: O Messenger of Allah, we need a guide who knows the way!
-
-**The Prophet ﷺ**: Hire a man from Banu ad-Dil, an expert guide.
-
-**Abu Bakr**: But he's not Muslim!
-
-**The Prophet ﷺ**: **Trustworthiness is the criterion. We entrust him with our route.**
-
-**The Narrator**: *Thus Abdullah ibn Urayqit, the polytheist, was their guide — because leasing doesn't require the employee to be Muslim!*
-
-</div>
-
-### The Consensus
-
-The Ummah is unanimous on the permissibility of leasing due to people's need — no one can do without the benefit of others.
-
----
-
-## The Pillars of Leasing
-
-<!-- DIAGRAM:ijarah-pillars -->
-
-### First Pillar: The Contracting Parties
-
-<div class="scene-box">
-
-**📖 Conditions of the Contracting Parties**
-
-**① Capacity**
-- Being of sound mind and discernment
-- The contract of the insane and undiscerning minor is not valid
-
-**② Consent**
-- No coercion in the contract
-- ﴿Unless it be a trade by mutual consent﴾
-
-**③ Ownership or Authority**
-- The lessor owns the usufruct or has the right to dispose
-- The agent leases by proxy
-
-</div>
-
-### Second Pillar: The Formula
-
-| Type | Example | Status |
-|------|---------|--------|
-| Speech | "I rent you this apartment" — "I accept" | Explicit |
-| Action | Getting in a taxi and sitting | Tacit exchange |
-| Writing | The written contract | Valid |
-
-**Its conditions:**
-1. Agreement of offer and acceptance
-2. Their continuity in the session
-3. Absence of suspension on an unknown future condition
-
-### Third Pillar: The Usufruct
-
-<!-- DIAGRAM:benefit-conditions -->
-
-### Fourth Pillar: The Rent
-
-<div class="quote-box">
-
-**📜 Conditions of the Rent**
-
-**① That it be known** — in quantity and quality
-- 1000 riyals per month ✅
-- "Whatever you see fit" ❌
-
-**② That it be valuable property**
-- Money, or usufruct, or item
-- No rent in unlawful things
-
-**③ That it can be delivered**
-- Not valid with non-existent property
-
-</div>
-
----
-
-## Types of Leasing
-
-<!-- DIAGRAM:ijara-types -->
-
-### First Type: Leasing of Specific Assets
-
-<div class="scene-box">
-
-**📖 Examples of Asset Leasing**
-
-**Mohammed**: I want to rent **this apartment** (pointing to it) for a year.
-
-**The Owner**: Agreed, the rent is 12000 riyals annually.
-
-**Mohammed**: I accept.
-
-✅ **This is a lease contract for a specific asset** — the apartment is identified by observation.
-
-</div>
-
-| Rule | Detail |
-|------|--------|
-| Delivery | The asset must be handed to the lessee |
-| Maintenance | On the owner unless otherwise stipulated |
-| Destruction | If the asset is destroyed without abuse, the contract is terminated |
-
-### Second Type: Guaranteed Leasing
-
-<div class="scene-box">
-
-**📖 Example of Guaranteed Leasing**
-
-**Ahmed**: I want to rent a Toyota Camry 2024 for a week.
-
-**The Company**: Agreed, we have several cars of this type.
-
-**Ahmed**: The important thing is that it meets the mentioned specifications.
-
-✅ **This is a guaranteed lease contract** — the car is described but not specified.
-
-</div>
-
-### Third Type: Leasing of Labor
-
-<!-- DIAGRAM:worker-types -->
-
----
-
-## Guarantee Rules in Leasing
-
-### The Fundamental Rule
-
-<div class="quote-box">
-
-**📜 The Principle for the Lessee**
-
-> **The lessee is a trustee, he only guarantees in case of abuse or negligence.**
-
-</div>
-
-<!-- DIAGRAM:tenant-liability -->
-
----
-
-## Selling the Leased Asset
-
-<div class="scene-box">
-
-**📖 Common Question**
-
-**Said**: I rented an apartment for a year, and in the middle of the period, the owner sold the building!
-
-**The Question**: Does the lease contract end?
-
-</div>
-
-| Situation | Rule |
-|-----------|------|
-| Sale to the lessee | ✅ Permitted — he becomes owner and rent ceases |
-| Sale to a third party | ✅ Permitted — **and the lease contract remains in effect** |
-
-<div class="quote-box">
-
-**📜 The Rule**
-
-> Leasing is a binding contract, it is not terminated by the sale of the leased asset. The new buyer takes possession of the asset after the lease period ends.
-
-</div>
-
----
-
-## Termination of the Lease Contract
-
-<!-- DIAGRAM:lease-termination -->
-
----
-
-## Lease Ending with Ownership (Hire-Purchase)
-
-<div class="quote-box">
-
-**📜 Definition**
-
-**Lease Ending with Ownership**: A lease contract including a promise to transfer ownership of the asset to the lessee at the end of the period.
-
-</div>
-
-### Its Ruling — Contemporary Scholars' Disagreement
-
-<!-- DIAGRAM:lease-to-own -->
-
-### The Unanimously Accepted Lawful Alternative
-
-<div class="scene-box">
-
-**📖 The Correct Method**
-
-**Step ①**: Independent lease contract with monthly payments
-
-**Step ②**: Promise from the owner to sell at the end of the period
-
-**Step ③**: Independent sale contract at the end (symbolic price or gift)
-
-**Result**: Two separate contracts, no problem!
-
-</div>
-
----
-
-## 📖 From the Righteous Predecessors: The Employee's Honesty
-
-<div class="scene-box">
-
-**📖 'Umar ibn 'Abd al-'Aziz and the Treasury Lamp**
-
-*In the caliphate palace, 'Umar ibn 'Abd al-'Aziz works on Muslim affairs...*
-
-**The Servant**: O Commander of the Faithful, have you finished the official documents?
-
-**'Umar** *(extinguishing the lamp)*: Yes, I'm done.
-
-**The Servant** *(surprised)*: But you want to read a personal letter!
-
-**'Umar** *(lighting another lamp)*: This is my personal lamp.
-
-**The Servant**: What's the difference?
-
-**'Umar**: **That one is the lamp of the Muslims' treasury, it's not permissible for me to use it for my personal affairs. I am their employee!**
+*(Al-Bukhari 2263)*
 
 </div>
 
 <div class="quote-box">
 
-**📜 The Lesson**
+**📜 The cupper's wage**
 
-The employee is a trustee of what he is employed for, he does not betray in time, nor in money, nor in resources!
+Ibn 'Abbas رضي الله عنهما said: **"The Prophet ﷺ had himself cupped and gave the cupper his wage."**
+
+*(Al-Bukhari 2278)*
 
 </div>
 
 ---
 
-## 🎯 Contemporary Cases: Judge for Yourself!
-
-### Case 1: Apartment Rental on Airbnb
-
-<div class="scene-box">
-
-**❓ The Question**
-
-Abdullah owns an apartment and rents it on the Airbnb app for short periods (day or week).
-
-Is this permitted?
-
-</div>
-
-**The Answer**: 
-
-✅ **Permitted** under conditions:
-- That the tenant doesn't use it for unlawful purposes
-- That the rent is known
-- That the usufruct is lawful and known
-
----
-
-### Case 2: Netflix / Spotify Subscription
-
-<div class="scene-box">
-
-**❓ The Question**
-
-Fatima pays a monthly subscription for a movie or music streaming service.
-
-Is this a valid lease contract?
-
-</div>
-
-**The Answer**:
-
-| Aspect | Rule |
-|--------|------|
-| The contract itself | ✅ Valid lease (known rent for known usufruct) |
-| The content | ⚠️ Depends on what is watched |
-
-- Lawful documentaries: ✅ Permitted
-- Music and unlawful content: ❌ Not permitted
-
----
-
-### Case 3: Uber Driver
-
-<div class="scene-box">
-
-**❓ The Question**
-
-Khaled works as an Uber driver with his own car.
-
-What type of contract is this?
-
-</div>
-
-**The Answer**: 
-
-- This is a contract of **labor leasing** + **usufruct leasing**
-- ✅ Permitted under conditions:
-  - Complying with Sharia rules (not transporting to unlawful places)
-  - No seclusion with an unrelated woman
-
----
-
-### Case 4: Freelance Work
-
-<div class="scene-box">
-
-**❓ The Question**
-
-Ahmed is a graphic designer who works via the Fiverr platform. He earns $50 per design.
-
-What is the ruling on this contract?
-
-</div>
-
-**The Answer**: 
-
-- ✅ This is **labor leasing** (shared employee)
-- Conditions of validity:
-  - Define the required work
-  - Define the wage
-  - That the work is lawful (not designing for alcohol or gambling companies)
-
----
-
-### Case 5: Late Payment Fees on Rent
-
-<div class="scene-box">
-
-**❓ The Question**
-
-The landlord stipulates: "If you delay rent payment, you pay 100 riyals for each day of delay."
-
-What is the ruling?
-
-</div>
-
-**The Answer**: 
-
-❌ **The financial penalty clause for delay = usury (riba)**
-
-<!-- DIAGRAM:late-fees-riba -->
-
-**✅ Lawful Alternatives**:
-- Contract termination upon delay
-- Requiring a solvent guarantor
-- Advance rent payment
-
----
-
-## 💡 Stop and Reflect
+## The rights of the employee
 
 <div class="quote-box">
 
-**📜 Question for Reflection**
+**📜 Paying without delay**
 
-You are an employee in a company, and the work contract stipulates 8 hours per day. But you spend one hour per day browsing social media.
+The Messenger of Allah ﷺ said: **"Give the employee his wage before his sweat dries."**
 
-**Is this lawful according to Sharia?**
+*(Ibn Majah 2443)*
 
 </div>
 
-**Reflect with me**:
+<div class="quote-box">
 
-🔹 You are an **employee**, and the time is not yours — it belongs to the employer
+**📜 Allah is the adversary of the one who does not pay**
 
-🔹 **"Give the worker his wage before his sweat dries"** — but the worker must also give his due to the work!
+The Prophet ﷺ said: **"Allah said: There are three whose adversary I will be on the Day of Resurrection: a man who gave his word in My name and then betrayed, a man who sold a free man and consumed his price, and a man who hired an employee, obtained his work from him and did not give him his wage."**
 
-🔹 The money you receive for that hour: **is it lawful?**
+*(Al-Bukhari 2227)*
 
-🔹 If the employer permits it = lawful. Otherwise = **unlawful consumption of property**!
-
----
-
-## 🔑 Lesson Summary
-
-<!-- DIAGRAM:ijarah-summary -->
+</div>
 
 ---
 
-*Lord, increase me in knowledge*`;
+## The qualities of the employee
+
+The Qur'an sums them up in two words: **"strong and trustworthy"** [Al-Qasas : 26]: able to do the work, and honest in what he is entrusted with.
+
+---
+
+## Leasing that ends in ownership (lease-to-own)
+
+<div class="quote-box">
+
+**📜 Resolution no. 110, 12th session (Riyadh, 2000)**
+
+The International Islamic Fiqh Academy set the rule:
+
+**❌ Forbidden:** that **two different contracts** apply **at the same time** to the same asset for the same period. For example:
+- a lease that turns **automatically into a sale** at the end, without a new contract, in return for the rent paid;
+- a lease accompanied by a sale suspended on the payment of all the rent.
+
+**✅ Permitted:** two contracts **separate in time**, the sale being concluded after the lease, or a **promise** to transfer ownership at the end of the lease. For example:
+- a lease, then a gift of the asset by a separate contract, or a promise of gift after all the rent is paid;
+- a lease with, at the end, the choice to buy the asset at market price;
+- a lease with the promise to sell the asset to the lessee, after all the rent is paid, at the agreed price.
+
+**During the lease:**
+- the **owner** is liable for the loss of the asset, except through the lessee's fault or negligence;
+- maintenance that is not part of ordinary use is **at his expense**;
+- if the asset is insured, the insurance must be **Islamic cooperative insurance**, paid by the owner.
+
+</div>
+
+---
+
+## 🎯 Practical cases: judge for yourself!
+
+### Case 1: The withheld wage
+
+<div class="scene-box">
+
+**A craftsman** has finished the work at a client's home. The client puts off payment week after week for no reason.
+
+**Question:** What is the ruling?
+
+</div>
+
+**Answer:** ❌ He must pay without delay: **"Give the employee his wage before his sweat dries"** *(Ibn Majah 2443)*. And whoever obtains the work without paying will have Allah as his adversary *(Al-Bukhari 2227)*.
+
+---
+
+### Case 2: The car lease with a purchase option
+
+<div class="scene-box">
+
+**Khalid** signs a car lease: at the end of the 48 monthly payments, **the car automatically becomes his property**, without any other contract.
+
+**Question:** What is the ruling?
+
+</div>
+
+**Answer:** ❌ It is the first forbidden form in resolution no. 110: the lease turns automatically into a sale. The permitted form: a real lease, then a **separate contract of sale or gift** at the end, or a **promise** of sale.
+
+---
+
+## 🔑 Lesson summary
+
+| Element | Evidence |
+|---------|----------|
+| **Legitimacy of hire** | Al-Qasas 26 ; At-Talaq 6 ; Al-Bukhari 2263, 2278 |
+| **Paying without delay** | Ibn Majah 2443 |
+| **Not withholding the wage** | Al-Bukhari 2227 |
+| **The employee: strong and trustworthy** | Al-Qasas 26 |
+| **Lease-to-own** | Fiqh Academy, resolution 110 |
+
+---
+
+**My Lord, increase me in knowledge!** 📖`;

@@ -1,410 +1,172 @@
-export const contentEn = `# Currency Exchange (Sarf) — Rules of Money Exchange
+export const contentEn = `# 💱 Currency Exchange (Ṣarf) — Exchanging money according to the Sunna
 
-<div class="scene-box">
-
-**📖 The Scene: The Money Changers' Market — Medina in the Prophet's Era ﷺ**
-
-*A merchant comes to Abdullah ibn Umar at the market...*
-
-**The Merchant**: O Abu Abd ar-Rahman! I sell camels at al-Baqi', I sell in dinars and take dirhams, and I sell in dirhams and take dinars!
-
-**Ibn Umar** *(reflecting)*: No problem...
-
-**The Merchant** *(surprised)*: And what is the condition?
-
-**Ibn Umar**: That you take them **at today's rate**, and **provided you don't part with something remaining between you!**
-
-*The man goes to confirm with the Messenger of Allah ﷺ...*
-
-**The Prophet ﷺ**: **"No problem taking them at today's rate as long as you don't part with something remaining between you."**
-
-**The Narrator**: *This was the fundamental rule of currency exchange: immediate taking of possession at the day's rate!*
-
-</div>
+> **This lesson** presents the rules of exchange drawn from the hadith of the six goods, then what the International Islamic Fiqh Academy decided for today's currencies.
 
 ---
 
-## Definition of Currency Exchange (Sarf)
+## Definition of exchange (Ṣarf)
+
+The **ṣarf** is the sale of money for money: gold for gold, silver for silver, gold for silver, and today one currency for another.
+
+---
+
+## The texts on exchange
 
 <div class="quote-box">
 
-**📜 Linguistic and Technical Meaning**
+From 'Ubada ibn as-Samit رضي الله عنه, the Messenger of Allah ﷺ said:
 
-**Linguistically**: As-Sarf means returning and converting, hence the exchange of dirhams means their conversion.
+> **"Gold for gold, silver for silver… like for like, equal for equal, hand to hand. If these categories differ, sell as you wish, provided it is hand to hand."**
 
-**In legal terminology**: The sale of money for money, whether of the same type or different types.
-
-</div>
-
-<!-- DIAGRAM:sarf-types-tree -->
-
----
-
-## Legitimacy of Currency Exchange
-
-<div class="quote-box">
-
-**📜 The Proof from Sunnah**
-
-> From 'Ubadah ibn as-Samit, the Messenger of Allah ﷺ said:
-> **"Gold for gold, silver for silver... equal for equal, like for like, hand to hand. If these types differ, sell as you wish provided it is hand to hand."**
-> — Narrated by Muslim
-
-</div>
-
-### The Consensus
-
-Scholars are unanimous on the permissibility of currency exchange with its legal conditions. It is a necessary transaction to facilitate trade between nations.
-
----
-
-## Conditions for Valid Currency Exchange
-
-<!-- DIAGRAM:sarf-conditions -->
-
-### First Condition: Taking Possession in the Session
-
-<div class="quote-box">
-
-**📜 Proof for Taking Possession**
-
-> The Prophet ﷺ said: **"Hand to hand."**
-> — Narrated by Muslim
-
-> The Prophet ﷺ said: **"Do not sell gold for gold except equal for equal, do not let one part exceed the other, and do not sell the absent for the present."**
-> — Agreed Upon
-
-</div>
-
-<div class="scene-box">
-
-**📖 What Does Taking Possession Mean?**
-
-**The exchange office employee**: I want 500 dollars.
-
-**The customer** *(taking out the riyals)*: Here are 1875 riyals.
-
-**The employee** *(handing him the dollars)*: Here are 500 dollars.
-
-✅ **Valid possession** — Both received before parting.
-
----
-
-**Another customer**: I want 1000 dollars, but the riyals will arrive tomorrow!
-
-**The employee**: Sorry, impossible. **Delivery must be immediate!**
-
-❌ **Delay is not permitted** — This is riba an-nasi'ah.
-
-</div>
-
-### Second Condition: Equality if the Type is Identical
-
-<div class="scene-box">
-
-**📖 When is Equality Required?**
-
-**Example ①**: Riyal for riyal
-- 100 riyals = 100 riyals ✅
-- 100 riyals ≠ 95 riyals ❌ (riba al-fadl)
-
-**Example ②**: Dollar for euro
-- 100 dollars = 90 euros ✅ (surplus is allowed)
-- Because the type is different!
-
-</div>
-
----
-
-## Rules for Gold and Silver Exchange
-
-<!-- DIAGRAM:sarf-gold-silver-table -->
-
-<div class="scene-box">
-
-**📖 At the Jeweler's**
-
-**The Customer**: I want to exchange 50 grams of 21 karat gold for 18 karat gold.
-
-**The Jeweler**: Okay! I'll give you 55 grams of 18 karat for your 50.
-
-**⚠️ This is riba al-fadl!** Gold for gold must be equal in **weight**, regardless of karat.
-
-**✅ The Correct Method**:
-1. Sell the old gold for cash
-2. Buy the new gold for cash
-
-</div>
-
----
-
-## Paper Currency and Its Ruling
-
-### Do Paper Currencies Have the Same Ruling as Gold and Silver?
-
-<div class="quote-box">
-
-**📜 The Preponderant View**
-
-Paper currencies have the ruling of the two precious metals (gold and silver) regarding:
-- The obligation of zakat
-- The application of usury rules
-- The obligation of taking possession in exchange
-
-**The Cause**: Monetary value — paper currencies are a price for things, so they take the ruling of gold and silver.
-
-</div>
-
-### Fiqh Council Decisions
-
-<div class="quote-box">
-
-**📜 International Islamic Fiqh Council Decision**
-
-> "Paper currencies are conventional currencies having the full characteristic of monetary value. They have the legal rulings established for gold and silver regarding usury, zakat, salam, and all their other rules."
-
-</div>
-
-<!-- DIAGRAM:sarf-paper-currency -->
-
----
-
-## Exchanging Different Currencies
-
-### The Golden Rule
-
-<!-- DIAGRAM:sarf-different-currencies -->
-
----
-
-## Constructive Possession (Contemporary)
-
-<div class="quote-box">
-
-**📜 Definition**
-
-**Constructive Possession**: Conventional receipt that replaces physical receipt in the modern era.
-
-</div>
-
-### Its Contemporary Forms
-
-<!-- DIAGRAM:sarf-electronic-possession -->
-
----
-
-## Selling in One Currency and Payment in Another
-
-<div class="scene-box">
-
-**📖 At the Market**
-
-**The Merchant**: This merchandise costs 100 dollars.
-
-**The Buyer**: I don't have dollars, but I have riyals!
-
-**The Merchant**: No problem, pay in riyals at today's rate!
-
-✅ **Permitted** — provided payment is **at the rate of the day of payment**, not the rate of the day of agreement.
+*(Muslim 1587)*
 
 </div>
 
 <div class="quote-box">
 
-**📜 The Prophetic Proof**
+From Abu Sa'id al-Khudri رضي الله عنه, the Messenger of Allah ﷺ said:
 
-> Ibn Umar said: We used to sell camels in dinars and take dirhams, and in dirhams and take dinars.
-> The Prophet ﷺ said: **"No problem taking them at today's rate as long as you don't part with something remaining between you."**
-> — Narrated by Ahmad and Abu Dawud
+> **"Do not sell gold for gold except like for like, and do not increase one over the other; do not sell silver for silver except like for like, and do not increase one over the other; and do not sell any of it that is absent for what is present."**
 
-</div>
-
----
-
-## Legal Rules of Currency Exchange
-
-<!-- DIAGRAM:sarf-controls -->
-
----
-
-## 📖 From the Righteous Predecessors: The Precision of the Companions
-
-<div class="scene-box">
-
-**📖 At al-Baqi' Market — Medina**
-
-*A merchant questions Ibn Umar...*
-
-**The Merchant**: O Abu Abd ar-Rahman, I sell in dinars and receive in dirhams!
-
-**Ibn Umar**: How do you do it?
-
-**The Merchant**: He buys from me for ten dinars, and gives me a hundred dirhams.
-
-**Ibn Umar** *(warning)*: Be careful about two things:
-
-**First**: Take them **at today's rate** — not yesterday's or tomorrow's!
-
-**Second**: **Don't part with something remaining between you** — nothing should remain owed to you!
-
-**The Merchant**: I understand! Now and here, not later!
-
-**Ibn Umar** *(smiling)*: Excellent! This is how the Messenger of Allah ﷺ taught us.
+*(Al-Bukhari 2177, Muslim 1584)*
 
 </div>
 
 ---
 
-## 🎯 Contemporary Cases: Is This Exchange Valid?
+## The conditions of exchange
 
-### Case 1: Traditional Currency Exchange Office
+### 1. Handover within the session
 
-<div class="scene-box">
+Both currencies are handed over **hand to hand**, before separating: "do not sell any of it that is absent for what is present" *(Al-Bukhari 2177)*.
 
-**❓ The Question**
+### 2. Equality if the currency is the same
 
-I went to the currency exchange office to convert 1000 dollars to riyals.
+Gold for gold, silver for silver: **like for like** *(Muslim 1587)*. If the currencies differ, the rate is free, but the handover remains immediate.
 
-The employee gave me the riyals immediately and took the dollars.
+| Exchange | Equality | Immediate handover |
+|----------|----------|--------------------|
+| Gold for gold | ✅ Required | ✅ Required |
+| Gold for silver | Free | ✅ Required |
+| Euro for euro | ✅ Required | ✅ Required |
+| Euro for dollar | Free | ✅ Required |
 
-Is this permitted?
-
-</div>
-
-**The Answer**: 
-
-✅ **Permitted** — This is a valid exchange because:
-- Taking possession occurred in the session
-- Both counter-values were delivered before parting
-- Nothing was delayed
+For currencies, this table applies resolution no. 21 below.
 
 ---
 
-### Case 2: International Bank Transfer
-
-<div class="scene-box">
-
-**❓ The Question**
-
-I want to transfer money to my family in another country.
-
-The bank takes the amount in riyals and deposits in their account in local currency.
-
-Is this permitted?
-
-</div>
-
-**The Answer**: 
-
-✅ **Permitted** — provided that:
-- The amount is deposited in the recipient's account **immediately** or **the same business day**
-- Constructive possession (money entering the account) replaces physical possession
-
----
-
-### Case 3: Buying Cryptocurrency
-
-<div class="scene-box">
-
-**❓ The Question**
-
-I bought Bitcoin through a trading platform.
-
-I paid in riyals and received the Bitcoin in my digital wallet immediately.
-
-Is this permitted?
-
-</div>
-
-**The Answer**: 
-
-⚠️ **Subject of contemporary disagreement** —
-- If cryptocurrencies are considered money, immediate taking of possession is required (achieved here)
-- But the status of cryptocurrencies themselves is a matter of major disagreement among contemporary scholars
-- Some have permitted them, others have prohibited them
-
----
-
-### Case 4: Forex (Currency Trading)
-
-<div class="scene-box">
-
-**❓ The Question**
-
-I opened an account on a Forex platform to trade currencies.
-
-I buy and sell and make profits.
-
-Is this lawful?
-
-</div>
-
-**The Answer**: 
-
-❌ **Generally prohibited** — due to several legal violations:
-
-<!-- DIAGRAM:sarf-forex-violations -->
-
-**The Legal Alternative**: A true Islamic platform without leverage or interest with immediate taking of possession.
-
----
-
-### Case 5: Money Transfer (Western Union)
-
-<div class="scene-box">
-
-**❓ The Question**
-
-I sent money via Western Union.
-
-The sender pays in dollars and the recipient receives in local currency after a few days.
-
-Is this permitted?
-
-</div>
-
-**The Answer**: 
-
-✅ **Permitted** — because it's a **hawala (transfer), not a currency exchange!**
-
-| Currency Exchange | Hawala (Transfer) |
-|-------------------|-------------------|
-| Sale of money for money | Transfer of debt from one person to another |
-| Taking possession required | Taking possession not required |
-| Sale transaction | Mutual assistance transaction |
-
-Hawala is legally permitted, and the exchange happens at the moment of receipt at the day's rate.
-
----
-
-## 💡 Stop and Reflect
+## What the Fiqh Academy decided for today's currencies
 
 <div class="quote-box">
 
-**📜 A Magnificent Prophetic Statement**
+**📜 Banknotes — resolution no. 21, 3rd session (Amman, 1986)**
 
-> **"Hand to hand"** — The Prophet ﷺ
-
-This simple statement carries a magnificent rule to protect the economy from manipulation and illusory speculation!
+Paper currencies are money in their own right: **they have the rulings of gold and silver** regarding usury, zakat, salam and all their other rulings.
 
 </div>
 
-**Reflect with me**:
+<div class="quote-box">
 
-🔹 How many global economic crises are caused by credit transactions and futures contracts without real taking of possession?
+**📜 Taking possession — resolution no. 53, 6th session (Jeddah, 1990)**
 
-🔹 When you transfer your money, do you make sure the recipient receives it immediately?
+The **bank entry** of a sum in the client's account counts as taking possession, notably:
 
-🔹 If the world followed the rule of **"hand to hand"** in financial transactions, what would the global economy look like?
+- when a sum is deposited in it directly or by transfer;
+- when the client concludes with the bank an immediate exchange of one currency for another for his account.
 
-**Remember**: Sharia protects **wealth** from loss and uncertainty before protecting **profits**!
+A customary delay in the entry is tolerated, but the beneficiary does not dispose of the currency before the entry allows him to receive it.
+
+</div>
+
+<div class="quote-box">
+
+**📜 Currency trading — resolution no. 102, 11th session (Manama, 1998)**
+
+**Selling currencies for deferred delivery is not permitted**, nor are mutual promises of a future exchange.
+
+</div>
+
+<div class="quote-box">
+
+**📜 Transfer with exchange — resolution no. 84, 9th session (Abu Dhabi, 1995)**
+
+- A transfer in **the same currency** is permitted, free of charge or for fees corresponding to the actual service.
+- If the transfer is to be paid **in another currency**, the operation combines an exchange and a transfer: **the exchange takes place first**, at the agreed rate recorded on the receipt given to the client, then the transfer.
+
+</div>
 
 ---
 
-## 🔑 Lesson Summary
+## 🎯 Practical cases: is this exchange valid?
 
-<!-- DIAGRAM:sarf-summary -->
+### Case 1: The exchange office
+
+<div class="scene-box">
+
+**Ahmad** gives €1,000 to the exchange office, which immediately hands him the equivalent in dirhams.
+
+**Question:** Is this valid?
+
+</div>
+
+**Answer:** ✅ Yes: two different currencies, a free rate, handover hand to hand *(Muslim 1587)*.
 
 ---
 
-*Lord, increase me in knowledge*`;
+### Case 2: "I'll pay you tomorrow"
+
+<div class="scene-box">
+
+**Omar** buys $500 from his friend for euros, but will only hand over the euros **next week**.
+
+**Question:** Is this valid?
+
+</div>
+
+**Answer:** ❌ No: the handover must be immediate, "provided it is hand to hand" *(Muslim 1587)*. The Academy forbids the deferred sale of currencies (resolution no. 102).
+
+---
+
+### Case 3: Sending money home in another currency
+
+<div class="scene-box">
+
+**Fatima** sends euros to her family, who will receive them in dirhams.
+
+**Question:** How should she do it?
+
+</div>
+
+**Answer:** ✅ It is permitted under resolution no. 84: the exchange is done first, at the rate recorded on the receipt, then the transfer, for fees corresponding to the service.
+
+---
+
+### Case 4: Cryptocurrencies
+
+<div class="scene-box">
+
+**Yassin** wants to buy bitcoins.
+
+**Question:** What is the ruling?
+
+</div>
+
+**Answer:** The International Islamic Fiqh Academy studied cryptocurrencies (resolution no. 237, 24th session, Dubai, 2019) and **did not settle the matter**: it considered that decisive questions were still under study, notably their nature (commodity, investment asset or currency) and whether they constitute property in the sense of the Law.
+
+---
+
+## 🔑 Lesson summary
+
+| Rule | Evidence |
+|------|----------|
+| **Handover hand to hand** | Muslim 1587 ; Al-Bukhari 2177 ; Muslim 1584 |
+| **Equality within the same currency** | Muslim 1587 ; Al-Bukhari 2177 |
+| **Banknotes have the rulings of gold and silver** | Fiqh Academy, resolution 21 |
+| **A bank entry counts as possession** | Resolution 53 |
+| **No deferred sale of currencies** | Resolution 102 |
+| **Transfer with exchange** | Resolution 84 |
+| **Cryptocurrencies** | Resolution 237: not yet settled |
+
+---
+
+**My Lord, increase me in knowledge!** 📖`;

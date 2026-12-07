@@ -1,80 +1,54 @@
-export const contentEn = `# 💰 Introduction to the Fiqh of Transactions — The Science that Protects Your Wealth
+export const contentEn = `# 💰 Introduction to the Fiqh of Transactions — The science that protects your wealth
 
 <div class="scene-box">
 
-**📖 Opening Scene: At the Madinah Market**
+**📖 'Abd ar-Rahman ibn 'Awf at the market of Medina**
 
-*Banu Qaynuqa' Market. The sun rises over Madinah the Radiant. A man with a foreign face enters the market for the first time...*
+*'Abd ar-Rahman ibn 'Awf رضي الله عنه arrived in Medina. The Prophet ﷺ made him the brother of Sa'd ibn ar-Rabi' the Ansari, a wealthy man.*
 
-*It is **'Abd ar-Rahman ibn 'Awf** رضي الله عنه, the emigrant who left all his wealth in Makkah.*
+**Sa'd:** "I will share my wealth with you in two halves, and I will marry you off."
 
-*That day, his brother in Islam **Sa'd ibn ar-Rabi'** the Ansari offered him:*
+**'Abd ar-Rahman:** "May Allah bless you in your family and your wealth… **Show me the way to the market.**"
 
-**Sa'd:** "My brother, I am one of the wealthiest in Madinah. Take half of my wealth! And I have two wives: see which one pleases you, I will divorce her so you can marry her!"
+*He did not return before earning some dried cheese and butter. Shortly after, he came with a trace of yellow perfume.*
 
-*'Abd ar-Rahman remained silent for a moment... then said with the dignity of a believer:*
+**The Prophet ﷺ:** "What is this?"
 
-**'Abd ar-Rahman:** "May Allah bless your family and your wealth... **Show me the way to the market.**"
+**'Abd ar-Rahman:** "O Messenger of Allah, I have married a woman of the Ansar."
 
-*He went to the market... and began to trade...*
+**The Prophet ﷺ:** "What did you give her?"
 
-*A few days later, the Prophet ﷺ saw him with traces of yellow perfume (the bride's perfume)...*
+**'Abd ar-Rahman:** "A date-stone of gold, or the weight of a date-stone of gold."
 
-**The Prophet ﷺ:** "Mahyam, O 'Abd ar-Rahman?" *(What happened?)*
-
-**'Abd ar-Rahman:** "I got married, O Messenger of Allah!"
-
-**The Prophet ﷺ:** "What dowry did you give her?"
-
-**'Abd ar-Rahman:** "A date-stone weight of gold."
-
-*(Sahih al-Bukhari 3781)*
-
-*From zero... to marriage in a few days... to becoming one of the ten wealthiest men in Islamic history!*
-
-*How? **Through the fiqh of lawful transactions.***
+**The Prophet ﷺ:** "Give a wedding feast, even if only with a sheep."
 
 </div>
 
-> **This science** that 'Abd ar-Rahman ibn 'Awf learned is what you will learn in this course.
+*(Al-Bukhari 2049)*
+
+> **The market** that 'Abd ar-Rahman entered has its rules: this course presents them.
 
 ---
 
-## 📖 What are Mu'amalat (Transactions)?
+## 📖 What are the Mu'amalat (Transactions)?
 
-### Linguistic Definition
-
-Mu'amalat: plural of **mu'amalah**, from work ('amal), meaning reciprocal exchanges between people.
-
-### Technical Definition
-
-<div class="quote-box">
-
-**📜 Jurists' Definition**
-
-> The rules of Islamic Law pertaining to financial transactions between people: **sale, purchase, rental, pledge** and others.
-
-</div>
+**Mu'amalat** is the plural of **mu'amala**: the exchanges between people. In fiqh, the word refers to the rules governing the exchange of wealth: sale, hire, loan, pledge, partnership…
 
 ---
 
-## 🔥 Why is This Science Essential?
+## 🔥 Why is this science indispensable?
 
-### 1️⃣ Because You Make Transactions Every Day!
-
-Think about it... **How many financial transactions do you make daily?**
+### 1️⃣ Because you carry out transactions every day
 
 | Time | Transaction |
 |------|-------------|
-| Morning | Buying coffee ☕ |
+| Morning | Buying a coffee ☕ |
 | Noon | Paying for lunch 🍽️ |
-| Afternoon | Bank transfer via phone 📱 |
-| Evening | Online shopping 🛒 |
-| Night | Paying rent or installment 🏠 |
+| Afternoon | A transfer from your phone 📱 |
+| Evening | An online purchase 🛒 |
+| End of the month | Paying the rent 🏠 |
 
-**All of these are transactions!** Do you know their legal rulings?
-
-### 2️⃣ Because Halal and Haram are Clear... for Those Who Learn
+### 2️⃣ Because the lawful and the unlawful are known through learning
 
 <div class="quote-box">
 
@@ -82,312 +56,252 @@ Think about it... **How many financial transactions do you make daily?**
 
 The Messenger of Allah ﷺ said:
 
-> **"The halal is clear and the haram is clear. Between them are doubtful matters that many people do not know. Whoever avoids the doubtful matters protects his religion and honor."**
+> **"The lawful is clear and the unlawful is clear. Between them are doubtful matters that many people do not know. Whoever guards against the doubtful matters has protected his religion and his honour."**
 
-*(Reported by al-Bukhari and Muslim)*
-
-</div>
-
-### 3️⃣ Because Wealth is One of the Five Necessities
-
-<!-- DIAGRAM:five-necessities -->
-
----
-
-## 🌳 The Golden Rules of Transactions
-
-### First Rule: The Default Ruling is Permissibility
-
-<div class="quote-box">
-
-**📜 Legal Maxim**
-
-> **"The default ruling in transactions is permissibility and lawfulness, except what evidence indicates is prohibited."**
+*(Al-Bukhari 52, Muslim 1599)*
 
 </div>
 
-**Notice the fundamental difference:**
-
-| Worship | Transactions |
-|---------|--------------|
-| The default is **prohibition** | The default is **permission** |
-| Only legislated by evidence | Permitted unless evidence of prohibition |
-| "Worship as you were taught" | "Transact as you wish except what's forbidden" |
-
-### Second Rule: Muslims are Bound by Their Conditions
-
-<div class="quote-box">
-
-**📜 Hadith of 'Amr ibn 'Awf**
-
-The Prophet ﷺ said:
-
-> **"Muslims are bound by their conditions, except a condition that makes lawful what is unlawful or unlawful what is lawful."**
-
-*(Reported by Abu Dawud)*
-
-</div>
-
-**Meaning:** Agree on whatever you want in the contract, as long as it doesn't contradict the Law.
-
-### Third Rule: No Harm Shall Be Inflicted or Reciprocated
-
-<div class="quote-box">
-
-**📜 Hadith of Abu Sa'id al-Khudri**
-
-The Prophet ﷺ said:
-
-> **"No harm shall be inflicted or reciprocated."**
-
-*(Reported by Ibn Majah)*
-
-</div>
-
-**Practical Applications:**
-
-| Forbidden | Reason |
-|-----------|--------|
-| ❌ Fraud | Harms the buyer |
-| ❌ Monopoly | Harms society |
-| ❌ Excessive uncertainty | Leads to disputes |
-| ❌ False advertising | Deceives people |
-
-### Fourth Rule: What Matters is Intentions, Not Words
-
-<div class="quote-box">
-
-**📜 Legal Maxim**
-
-> **"What matters in contracts are intentions and meanings, not words and formulations."**
-
-</div>
-
-**Example:** If you call a usurious loan "Islamic financing"... does its ruling change? **No!** What matters is the reality, not the name.
-
----
-
-## 🏛️ The Pillars of a Contract
-
-<!-- DIAGRAM:contract-pillars -->
-
-### Conditions for the Contracting Parties
-
-| Condition | Detail | Example |
-|-----------|--------|---------|
-| **Sanity** | Contract of an insane person is invalid | — |
-| **Discernment** | A discerning child can contract with guardian's consent | 10-year-old buying candy |
-| **Maturity** | For major transactions | Real estate sale |
-| **Free will** | Contract of one coerced is invalid | — |
-
-### Conditions for the Formula
-
-1. **Concordance** — Offer and acceptance must match
-2. **Continuity** — No long gap between them
-3. **Firmness** — No suspension on an unknown condition
-
----
-
-## ⛔ The Four Major Prohibitions
-
-<div class="scene-box">
-
-**🚫 Beware of These Four!**
-
-*Every transaction in the world is permissible... unless it falls into one of these four:*
-
-</div>
-
-### 1️⃣ Usury (Riba) — The Greatest Financial Sin
-
-<div class="quote-box">
-
-**📜 The Declaration of War!**
-
-Allah تعالى said:
-
-> **﴿O you who believe! Fear Allah and give up what remains of usury, if you are believers. If you do not, then be informed of a war from Allah and His Messenger﴾**
-
-[Al-Baqarah: 278-279]
-
-</div>
-
-### 2️⃣ Uncertainty (Gharar) — Excessive Ignorance
-
-Such as: selling fish in the water, a bird in the sky, or something completely unknown.
-
-### 3️⃣ Fraud and Deception
+### 3️⃣ Because Allah accepts only what is good
 
 <div class="quote-box">
 
 **📜 Hadith of Abu Hurayra**
 
-The Prophet ﷺ passed by a pile of food. He put his hand inside and his fingers touched moisture...
+The Messenger of Allah ﷺ said:
+
+> **"O people! Allah is good and accepts only what is good."**
+
+Then he mentioned the man who travels at length, dishevelled and dusty, who stretches his hands towards the sky: "O Lord! O Lord!", while his food is unlawful, his drink unlawful, his clothing unlawful, and he has been nourished with the unlawful: **"How could he be answered?"**
+
+*(Muslim 1015)*
+
+</div>
+
+---
+
+## 🌳 The foundations of transactions
+
+### 1. Allah has made trade lawful
+
+<div class="quote-box">
+
+> **﴿But Allah has permitted trade and has forbidden interest﴾**
+
+[Al-Baqarah : 275]
+
+</div>
+
+### 2. Mutual consent
+
+<div class="quote-box">
+
+> **﴿O you who have believed, do not consume one another's wealth unjustly but only [in lawful] business by mutual consent﴾**
+
+[An-Nisa : 29]
+
+</div>
+
+### 3. Muslims are bound by their conditions
+
+<div class="quote-box">
+
+The Messenger of Allah ﷺ said: **"Muslims are bound by their conditions."**
+
+*(Abu Dawud 3594)*
+
+</div>
+
+### 4. Except a condition contrary to the Book of Allah
+
+<div class="quote-box">
+
+The Prophet ﷺ said: **"What is wrong with men who lay down conditions that are not in the Book of Allah? Any condition that is not in the Book of Allah is void, even if there were a hundred conditions."**
+
+*(Al-Bukhari 2168, Muslim 1504)*
+
+</div>
+
+---
+
+## ⛔ The four major prohibitions
+
+### 1️⃣ Usury (Riba)
+
+<div class="quote-box">
+
+**📜 The announcement of a war**
+
+> **﴿O you who have believed, fear Allah and give up what remains [due to you] of interest, if you should be believers. And if you do not, then be informed of a war [against you] from Allah and His Messenger﴾**
+
+[Al-Baqarah : 278-279]
+
+</div>
+
+### 2️⃣ Uncertainty (Gharar)
+
+<div class="quote-box">
+
+Abu Hurayra رضي الله عنه said: **"The Messenger of Allah ﷺ forbade the pebble sale and the sale involving uncertainty (gharar)."**
+
+*(Muslim 1513)*
+
+</div>
+
+An example from the Sunna: the Prophet ﷺ forbade the "habal al-habala" sale, a sale of the Jahiliyya in which an animal was bought payable when the she-camel gave birth and then her offspring gave birth in turn *(Al-Bukhari 2143)*.
+
+### 3️⃣ Cheating
+
+<div class="quote-box">
+
+**📜 Hadith of Abu Hurayra**
+
+The Prophet ﷺ passed by a heap of food. He put his hand into it and his fingers felt moisture.
 
 > **"What is this, O owner of the food?"**
 
-He said: Rain touched it, O Messenger of Allah.
+He said: "Rain fell on it, O Messenger of Allah."
 
-> **"Why didn't you put it on top so people could see it? Whoever deceives us is not one of us!"**
+> **"Why did you not put it on top of the food so that people could see it? Whoever cheats is not of me."**
 
-*(Sahih Muslim 102)*
+*(Muslim 102)*
 
 </div>
 
-### 4️⃣ Devouring People's Wealth Unjustly
+### 4️⃣ Consuming people's wealth unjustly
 
 <div class="quote-box">
 
-**📜 Verse from al-Baqarah**
+> **﴿And do not consume one another's wealth unjustly﴾**
 
-> **﴿And do not devour your wealth among yourselves unjustly﴾**
-
-[Al-Baqarah: 188]
+[Al-Baqarah : 188]
 
 </div>
 
 ---
 
-## 🎯 Contemporary Cases — Test Your Understanding!
+## 🎯 Practical cases — Test your understanding!
 
-### Case 1: Working in a Supermarket
+### Case 1: Selling alcohol
 
 <div class="scene-box">
 
-**Ahmad** works in a large supermarket. The store sells halal products... **and alcohol too**.
+**Ahmad** works in a shop that sells, among other things, alcohol. He is asked to ring up its sale at the till.
 
-**Question:** Is it permissible to continue working there?
+**Question:** May he do so?
 
 </div>
 
-**Answer:** ❌ It is not permissible to sell alcohol, transport it, or assist in its sale.
+**Answer:** ❌ No. Selling alcohol is forbidden, and the curse also covers those who contribute to it.
 
 <div class="quote-box">
 
-The Prophet ﷺ said: **"Allah has cursed alcohol, the one who drinks it, the one who serves it, the one who sells it, the one who buys it, the one who presses it, the one for whom it's pressed, the one who carries it, and the one to whom it's carried."**
+The Prophet ﷺ said: **"Allah has cursed alcohol, the one who drinks it, the one who serves it, the one who sells it, the one who buys it, the one who presses it, the one for whom it is pressed, the one who carries it and the one to whom it is carried."**
 
-*(Reported by Abu Dawud, at-Tirmidhi and Ibn Majah from Ibn 'Umar (may Allah be pleased with him), authenticated by al-Albani)*
+*(Abu Dawud 3674)*
 
-</div>
+And he said: **"The One who forbade drinking it has forbidden selling it."**
 
-**Solution:** If his department doesn't directly deal with forbidden products in a large store, it's easier. Otherwise, he should seek an alternative.
-
----
-
-### Case 2: The Verbal Agreement
-
-<div class="scene-box">
-
-**Khaled** verbally agreed with his friend to buy his car for $50,000.
-
-Then **the seller backed out** because he found someone who pays more!
-
-**Question:** Is the verbal agreement binding?
+*(Muslim 1579)*
 
 </div>
 
-**Answer:** ✅ Yes! A verbal contract is valid and legally binding if its pillars are met.
-
-> But written documentation is preferable: ﴿When you contract a debt for a specified term, **write it down**﴾
-
 ---
 
-### Case 3: Selling Before Taking Possession
+### Case 2: Reselling before taking possession
 
 <div class="scene-box">
 
-**Muhammad** bought merchandise from a merchant for $10,000.
-
-**Before receiving it**, he found a buyer who wants it for $12,000!
-
-He immediately sold it to him and made $2,000 without even seeing it!
+**Muhammad** bought a lot of foodstuffs for €10,000. **Before receiving it**, he finds a buyer at €12,000 and wants to resell it to him at once.
 
 **Question:** What is the ruling?
 
 </div>
 
-**Answer:** ❌ It is not permissible to sell what you bought before taking possession of it.
+**Answer:** ❌ He must not resell food he has bought before taking possession of it.
 
 <div class="quote-box">
 
-The Prophet ﷺ said: **"Whoever buys food, let him not sell it until he has taken possession of it."**
+The Prophet ﷺ said: **"Whoever buys food, let him not sell it until he has taken full possession of it."**
 
-*(Reported by al-Bukhari and Muslim)*
+*(Al-Bukhari 2136, Muslim 1525)*
+
+Ibn 'Abbas added: "And I consider everything to be like it." *(Muslim 1525)*
 
 </div>
 
 ---
 
-### Case 4: The Additional Condition
+### Case 3: A condition in the seller's favour
 
 <div class="scene-box">
 
-When buying a car, **the buyer** stipulated that the seller must fix an air conditioning defect.
+**Jabir ibn 'Abdillah** رضي الله عنه sells his camel to the Prophet ﷺ on a journey, on condition that he rides it back to his family.
 
-**Question:** Is this condition valid?
+**Question:** Is the condition accepted?
 
 </div>
 
-**Answer:** ✅ Yes, it is a valid condition. Because it serves the interest of the contract, **and Muslims are bound by their conditions**.
+**Answer:** ✅ Yes. Jabir relates: "I sold it to him for one ounce, reserving its riding back to my family." When they reached Medina, the Prophet ﷺ paid him its price, then gave him back the camel.
+
+*(Al-Bukhari 2718, Muslim 715)*
 
 ---
 
-## 📚 Course Outline
+## 📚 Course plan
 
-| No. | Topic | What Will You Learn? |
-|-----|-------|---------------------|
-| 1 | Introduction to Transactions | ✅ You are here! |
-| 2 | Rules of Sale | Pillars and conditions of sale |
-| 3 | Conditions of Sale | What is valid and what is not |
-| 4 | Prohibited Sales | Sales to avoid |
-| 5 | Options (Khiyarat) | The right to cancel |
-| 6-7 | Usury (Riba) | Its types and rulings ⚠️ |
-| 8 | Currency Exchange | Exchanging currencies |
-| 9 | Leasing (Ijara) | Rental contracts |
-| 10-11 | Mudaraba & Musharaka | Islamic investment |
-| 12 | Salam & Istisna' | Forward sales |
-| 13 | Loans & Pledges | Debts and their guarantees |
-| 14 | Insurance | Is it permissible? |
-| 15 | Banking Transactions | Islamic banks |
-
----
-
-## 💎 Lesson Summary
-
-| Element | Detail |
-|---------|--------|
-| **Definition of transactions** | Rules pertaining to financial exchanges |
-| **Their default ruling** | Permissibility unless prohibited |
-| **The golden rules** | 4 fundamental rules |
-| **Major prohibitions** | Usury, uncertainty, fraud, injustice |
-| **Pillars of contract** | Contracting parties, formula, subject matter |
+| No. | Topic | What will you learn? |
+|-----|-------|----------------------|
+| 1 | Introduction to transactions | ✅ You are here! |
+| 2 | The rules of sale | Legitimacy and ethics of sale |
+| 3 | The conditions of sale | Consent, ownership, knowledge of the goods |
+| 4 | Forbidden sales | Sales to avoid |
+| 5 | The options | The right to withdraw |
+| 6-7 | Usury (Riba) | Its types and rules ⚠️ |
+| 8 | Currency exchange | Exchanging money |
+| 9 | Hire (Ijara) | Wages and renting |
+| 10-11 | Mudaraba and Musharaka | Partnership |
+| 12 | Salam and Istisna' | Sale with deferred delivery |
+| 13 | Loan and pledge | Debts and their security |
+| 14 | Insurance | What the Fiqh Academy decided |
+| 15 | Banking transactions | What the Fiqh Academy decided |
 
 ---
 
-## 🤔 Pause and Reflect
+## 💎 Lesson summary
+
+| Element | Evidence |
+|---------|----------|
+| **Trade is lawful** | Al-Baqarah 275 |
+| **Mutual consent** | An-Nisa 29 |
+| **Conditions are binding** | Abu Dawud 3594 |
+| **Except those contrary to the Book of Allah** | Al-Bukhari 2168 ; Muslim 1504 |
+| **The major prohibitions** | Al-Baqarah 278-279 ; Muslim 1513 ; Muslim 102 ; Al-Baqarah 188 |
+
+---
+
+## 🤔 Pause and reflection
 
 <div class="scene-box">
 
 **Question to ponder:**
 
-How many financial transactions have you made today?
+How many transactions have you carried out today?
 
-☕ Morning coffee... 🍽️ Lunch... 📱 Phone top-up... 🛒 Shopping...
-
-**Have you verified that all of them are lawful?**
+**Have you checked that all of them are lawful?**
 
 </div>
 
 <div class="quote-box">
 
-**📜 Always Remember**
+**📜 Always remember**
 
-> **"Every body nourished by the unlawful, the Fire has more right to it."**
+> **"Allah is good and accepts only what is good."**
 
-*Lawful money is a blessing... and unlawful money is a calamity!*
+*(Muslim 1015)*
 
 </div>
 
 ---
 
-**O Lord, increase me in knowledge!** 📖`;
+**My Lord, increase me in knowledge!** 📖`;

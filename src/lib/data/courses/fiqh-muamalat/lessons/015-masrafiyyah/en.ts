@@ -1,538 +1,180 @@
-export const contentEn = `# Contemporary Banking Transactions — Jurisprudence of Islamic Banks
+export const contentEn = `# 🏦 Banking Transactions — What the Fiqh Academy decided
+
+> **This lesson** brings together the decisions of the International Islamic Fiqh Academy on banks: interest, accounts, financing, cards, transfers and guarantees. Each rule comes with its resolution.
+
+---
+
+## Part one: the basic rule
+
+<div class="quote-box">
+
+> **﴿But Allah has permitted trade and has forbidden interest﴾**
+
+[Al-Baqarah : 275]
+
+Jabir رضي الله عنه said: **"The Messenger of Allah ﷺ cursed the one who consumes usury, the one who pays it, the one who writes it down and its two witnesses, and he said: They are all equal."**
+
+*(Muslim 1598)*
+
+</div>
+
+<div class="quote-box">
+
+**📜 Resolution no. 10, 2nd session (Jeddah, 1985)**
+
+Any increase or interest **on a loan from the start of the contract**, or **on a matured debt in return for a delay**, is **forbidden usury**.
+
+</div>
+
+---
+
+## Part two: bank accounts
+
+<div class="quote-box">
+
+**📜 Resolution no. 86, 9th session (Abu Dhabi, 1995)**
+
+- **Current accounts**, in Islamic and usurious banks alike, are **loans** made to the bank: it must return them on demand.
+- ❌ Deposits **that earn interest** (current accounts, term deposits, savings accounts) are **forbidden usurious loans**.
+- ✅ Deposits entrusted to a bank that genuinely complies with Islamic Law **under an investment contract, for a share of the profit**, are **Mudaraba** capital: the bank **may not guarantee their capital**.
+
+</div>
+
+---
+
+## Part three: modes of financing
+
+| Mode | What it is | Essential condition | Resolution |
+|------|------------|---------------------|------------|
+| **Murabaha** | The bank buys the asset, then resells it to the client with a margin, payable later | The bank owns and **actually takes possession** of the asset before reselling it, and bears its risk | 40-41 (Kuwait, 1988) |
+| **Lease then ownership** | The bank leases the asset, then transfers it to the client | The sale or gift is made by **a separate contract** at the end, or by a promise | 110 (Riyadh, 2000) |
+| **Diminishing partnership** | The client gradually buys out the bank's share | Buyback **at market price or at the price agreed on the day of sale**, costs shared according to the shares | 136 (Muscat, 2004) |
+| **Istisna'** | The bank has the asset manufactured or built for the client | Precise description and a fixed deadline | 65 (Jeddah, 1992) |
+
+Lessons 2, 9, 11 and 12 explain these resolutions in detail.
+
+### Tawarruq
+
+<div class="quote-box">
+
+**📜 Resolution no. 179, 19th session (Sharjah, 2009)**
+
+- ✅ **The tawarruq of the jurists**: buying goods on credit to resell them for cash, usually cheaper, **to someone other than the seller**, in order to obtain cash. It is permitted if the conditions of sale are met.
+- ❌ **Organised tawarruq**: the seller (the bank) itself arranges the resale of the goods for the client, or colludes with him to do so. It is **forbidden**, because it is a roundabout way of obtaining cash now for more later: **it is usury**.
+
+</div>
+
+---
+
+## Part four: bank cards
+
+<div class="quote-box">
+
+**📜 Resolutions no. 108 (Riyadh, 2000) and no. 139 (Muscat, 2004)**
+
+- ✅ **Covered card** (payment is debited from the holder's own money): permitted if its conditions **do not provide for interest on late payment**. Gold, silver or currencies may be bought with it.
+- ✅ **Credit card without an interest condition**: permitted; the issuer may take **flat fees** corresponding to the actual service.
+- ❌ **Credit card with an interest condition**: forbidden, **even if its holder is determined to pay within the free period**.
+- ❌ Gold, silver and currencies may not be bought with an uncovered credit card.
+- ❌ The card must not grant forbidden benefits, such as **commercial insurance**.
+
+</div>
+
+---
+
+## Part five: banking services
+
+<div class="quote-box">
+
+**📜 Transfers — resolution no. 84 (Abu Dhabi, 1995)**
+
+A transfer in the same currency is permitted, free of charge or for fees corresponding to the actual service. If the transfer is paid in another currency, **the exchange takes place first**, at the rate recorded on the receipt, then the transfer.
+
+</div>
+
+<div class="quote-box">
+
+**📜 Letter of guarantee — resolution no. 12 (Jeddah, 1985)**
+
+- ❌ The bank **may not take a fee for the guarantee itself**, calculated according to its amount and duration.
+- ✅ It may take **administrative fees** for issuing it, without exceeding the usual price of the service.
+
+</div>
+
+---
+
+## 🎯 Practical cases
+
+### Case 1: Buying a car on credit
 
 <div class="scene-box">
 
-**📖 Scene: In the Islamic Bank Manager's Office**
+**Ahmad** hesitates between an interest-bearing car loan from a conventional bank and a Murabaha from an Islamic bank.
 
-*A young man enters the Islamic bank manager's office, looking perplexed...*
-
-**The Young Man:** As-salamu alaykum sir... I am very confused!
-
-**The Manager:** Wa alaykum as-salam, please come in. What is troubling you?
-
-**The Young Man:** I want to buy a house. The conventional bank gives me a loan at 5% interest, and you offer me Murabaha with 7% profit... Aren't you more expensive?! And how can you say you are halal and they are haram when the result is the same?!
-
-**The Manager:** *(smiling)*
-This is a question many ask... Listen, my son:
-- **The conventional bank** lends you money and takes interest on the money ← This is **explicit riba**
-- **We** buy the house and own it, then sell it to you with profit ← This is **lawful sale**
-
-**The Young Man:** But the final result is that I pay more!
-
-**The Manager:** The material result may be similar, but the **reality of the contract** is completely different:
-- In riba: you pay money for money ← **Forbidden by Sharia**
-- In sale: you pay money for a commodity ← **Permitted by Sharia**
-
-*And Allah does not look only at the result, but at the reality of the transaction.*
+**Question:** What is the difference?
 
 </div>
-
----
-
-## Part One: Understanding Banks
-
-### Definition of the Bank (al-Masraf)
-
-<div class="quote-box">
-
-**📜 Technical Definition**
-
-**Linguistically:**
-Al-Masraf: comes from **as-Sarf**, meaning exchange and conversion.
-
-**Technically:**
-> **A financial institution that accepts deposits, provides financing, and offers various financial services.**
-
-</div>
-
-<!-- DIAGRAM:bank-functions -->
-
----
-
-### The Fundamental Difference: Conventional vs Islamic Banks
-
-<div class="quote-box">
-
-**📜 Prophetic Warning**
-
-> The Prophet ﷺ said: **"Allah has cursed the one who consumes riba, the one who pays it, the one who writes it, and the witnesses"**
->
-> [Muslim]
-
-Conventional banks are based on **riba**, while Islamic banks are based on **sale and partnership**.
-
-</div>
-
-<!-- DIAGRAM:banks-comparison -->
-
----
-
-## Part Two: Islamic Financing Modes
-
-<div class="scene-box">
-
-**📖 Scene: A Study Circle at the Mosque**
-
-**The Student:** O Sheikh, how do Islamic banks finance if they don't lend with interest?
-
-**The Sheikh:** Excellent question! Islamic banks don't lend, they **trade**.
-
-**The Student:** What do you mean?
-
-**The Sheikh:** Instead of giving you money that you return with a surplus, **I buy the goods and sell them to you with profit**.
-
-**The Student:** But in the end I pay more!
-
-**The Sheikh:** Yes, but the difference is in **the reality of the contract**:
-- **Loan with interest** = money for money ← forbidden riba
-- **Sale with profit** = commodity for money ← lawful trade
-
-*Allah says: ﴾Allah has permitted trade and forbidden riba﴿*
-
-</div>
-
----
-
-### First Mode: Murabaha with Purchase Order
-
-<div class="quote-box">
-
-**📜 Definition of Murabaha**
-
-> **The client requests the bank to purchase a specific item, and promises to buy it from them with a known profit margin.**
->
-> That is: I request from the bank ← The bank buys and owns ← It sells to me with profit
-
-</div>
-
-<!-- DIAGRAM:murabaha-steps -->
-
-#### Conditions for Valid Murabaha
-
-<!-- DIAGRAM:murabaha-conditions -->
-
-#### Prohibited Practices in Murabaha
-
-<!-- DIAGRAM:murabaha-prohibitions -->
-
----
-
-### Second Mode: Ijara Muntahiya bi at-Tamlik (Lease-to-Own)
-
-<div class="quote-box">
-
-**📜 Definition**
-
-> **A lease contract where the lessor commits to transfer ownership of the asset to the lessee at the end of the period, or gives them the option.**
->
-> That is: I rent now ← I pay installments ← I own at the end
-
-</div>
-
-<!-- DIAGRAM:ijara-muntahiya -->
-
-#### Conditions for Valid Lease-to-Own
-
-<!-- DIAGRAM:ijara-conditions -->
-
----
-
-### Third Mode: Musharaka Mutanaqisa (Diminishing Partnership)
-
-<div class="quote-box">
-
-**📜 Definition**
-
-> **A partnership between the bank and client on a specific asset, where the client gradually buys the bank's share until they own the asset completely.**
-
-</div>
-
-<!-- DIAGRAM:musharaka-mutanaqisa -->
-
-#### Conditions for Valid Diminishing Partnership
-
-<!-- DIAGRAM:musharaka-conditions -->
-
----
-
-### Fourth Mode: Banking Istisna' (Manufacture Contract)
-
-<!-- DIAGRAM:istisna-banking -->
-
----
-
-## Part Three: Bank Accounts
-
-### First: Current Account
-
-<div class="quote-box">
-
-**📜 Definition**
-
-> **A demand deposit that the client can withdraw at any time without prior notice.**
-
-**Legal qualification:**
-- **Loan** from the client to the bank
-- The bank **guarantees** repayment on demand
-- **Forbidden** to pay interest on it
-
-</div>
-
-<!-- DIAGRAM:current-account -->
-
----
-
-### Second: Investment Account
-
-<div class="quote-box">
-
-**📜 Definition**
-
-> **An investment deposit that the bank invests through a Mudaraba contract.**
-
-**Legal qualification:**
-- The client = **the capital owner (Rabb al-Mal)**
-- The bank = **the manager (Mudarib)**
-- Profit according to agreement, loss on capital
-
-</div>
-
-<!-- DIAGRAM:investment-account -->
-
-#### Conditions for Valid Investment Account
-
-<!-- DIAGRAM:investment-account-conditions -->
-
----
-
-### Third: Savings Account
-
-<!-- DIAGRAM:savings-account -->
-
----
-
-## Part Four: Bank Cards
-
-### First: ATM Card
-
-<!-- DIAGRAM:atm-card -->
-
----
-
-### Second: Debit Card
-
-<!-- DIAGRAM:debit-card -->
-
----
-
-### Third: Credit Card
-
-<div class="scene-box">
-
-**📖 Scene: Consultation about the Visa Card**
-
-**The Questioner:** O Sheikh, I have a Visa card from a conventional bank. I use it and pay the full amount before the end of the month, so I don't pay interest. What is the ruling?
-
-**The Sheikh:** This issue has scholarly disagreement...
-
-**The Questioner:** What is it?
-
-**The Sheikh:**
-- **Those who forbid** say: The contract contains the interest clause for late payment, so it's a usurious contract
-- **Those who permit** say: If you commit to paying in full and don't actually pay interest, there's no harm
-
-**⚠️ The preponderant view according to most Fiqh Academies:** Prohibition of conventional bank cards even with commitment to pay in full, because the contract contains a usurious clause.
-
-**The Questioner:** What do you advise me?
-
-**The Sheikh:** **The safest** is to use Islamic bank cards, which charge fixed fees instead of interest.
-
-</div>
-
-<!-- DIAGRAM:credit-card-types -->
-
----
-
-## Part Five: Banking Services
-
-### First: Wire Transfers
-
-<!-- DIAGRAM:money-transfers -->
-
----
-
-### Second: Letters of Guarantee
-
-<div class="quote-box">
-
-**📜 Definition**
-
-> **A written commitment from the bank to pay a specified amount to the beneficiary upon demand.**
->
-> Legal qualification: **Kafala (guarantee)**, and the bank is the **guarantor**.
-
-</div>
-
-<!-- DIAGRAM:letter-of-guarantee -->
-
----
-
-### Third: Documentary Credits
-
-<!-- DIAGRAM:documentary-credit -->
-
----
-
-## Part Six: Prohibitions in Islamic Banking
-
-<div class="quote-box">
-
-**📜 The Severe Warning**
-
-> Allah says: ﴾Those who consume riba will not stand except as one stands whom Satan has touched with madness﴿
->
-> [Al-Baqara: 275]
-
-And the Prophet ﷺ said: **"Riba has 73 doors, the least of which is like a man marrying his own mother"**
-
-</div>
-
-<!-- DIAGRAM:banking-prohibitions -->
-
----
-
-## Criteria for Choosing an Islamic Bank
-
-<!-- DIAGRAM:islamic-bank-criteria -->
-
----
-
-## 📖 Stories from the Salaf
-
-<div class="scene-box">
-
-**📖 Sheikh al-Islam Ibn Taymiyya's Position on Money Changing**
-
-*Sheikh al-Islam Ibn Taymiyya رحمه الله was asked about money changers who lend to people with a surplus...*
-
-**Ibn Taymiyya رحمه الله:**
-> This is the **riba** upon whose prohibition the Ummah has agreed, and it is among the **greatest sins**. The Prophet ﷺ cursed the one who consumes riba, the one who pays it, the one who writes it, and its witnesses.
-
-Then he رحمه الله said:
-> As for the one who gives a **benevolent loan** without a condition of surplus, this is among the **best of deeds**, and he has a great reward with Allah.
-
-**The lesson:** The fundamental difference between a benevolent loan and riba is **the conditioned surplus**.
-
-</div>
-
----
-
-<div class="scene-box">
-
-**📖 The Beginning of Islamic Banks - An Inspiring Story**
-
-*In 1963, in the village of Mit Ghamr in Egypt...*
-
-**Dr. Ahmad An-Najjar** (founder of the first Islamic banking experiment):
-> I saw **farmers** needing financing to buy seeds and equipment, and they found nothing but **riba**.
->
-> I said to myself: Why don't we create a bank that finances through **Mudaraba and Musharaka**?
-
-**The narrator:**
-The experiment succeeded and spread throughout the Muslim world. Today, the volume of Islamic finance **exceeds $3 trillion**.
-
-**The lesson:** Islamic alternatives are **possible and successful**, but they need determination and creativity.
-
-</div>
-
----
-
-<div class="scene-box">
-
-**📖 The Decision of the International Islamic Fiqh Academy**
-
-*In 1986, the International Islamic Fiqh Academy issued its historic decision...*
-
-**Text of the decision:**
-> Any surplus or interest on a debt that has come due and the debtor cannot repay in exchange for its postponement, as well as the surplus or interest on the loan from the beginning of the contract, **these two forms are riba forbidden by Sharia**.
-
-**The lesson:** The collective fatwa of scholars is clear on the prohibition of bank interest.
-
-</div>
-
----
-
-## 🎯 Contemporary Cases
-
-### Case One: Opening an Account in a Conventional Bank
-
-<div class="case-box">
-
-**🏦 Case: No Islamic bank in my country**
-
-**Question:**
-There is no Islamic bank in my country. Is it permissible to open an account in a conventional bank?
 
 **Answer:**
-- Current account without interest ← ✅ **Permissible by necessity**
-- Savings account with interest ← ❌ **Forbidden**
-- Accumulated interest ← **Must be disposed of**
-
-**How to dispose of interest:**
-- To the poor and needy
-- To hospitals and schools
-
-⚠️ **Note:** Not counted as charity, but disposal of haram money
-
-</div>
+- ❌ The interest-bearing car loan is a loan with a stipulated increase: **forbidden usury** (resolution no. 10).
+- ✅ Murabaha is permitted if the bank **actually buys and takes possession** of the car, bears its risk, then resells it to the client (resolution no. 40-41).
 
 ---
 
-### Case Two: Buying a Car on Installments
+### Case 2: Bank tawarruq
 
-<div class="case-box">
+<div class="scene-box">
 
-**🚗 Case: Comparison between conventional and Islamic bank**
+**Sara** needs €10,000 in cash. Her bank "sells" her metals on credit for €11,000, then **resells them itself on her behalf** and pays her €10,000.
 
-**Question:**
-I want to buy a car:
-- Conventional bank: loan at 5% interest
-- Islamic bank: Murabaha with 7% profit
-Which should I choose?
-
-**Answer:**
-✅ **The Islamic bank even if more expensive!**
-
-| Islamic Murabaha | Usurious Loan |
-|-----------------|---------------|
-| Sale contract, fixed price | Loan contract with interest |
-| No surplus for delay | Interest accumulates |
-| Bank owns car first | Bank only lends money |
-| ✅ Halal | ❌ Categorically haram |
-
-⚠️ **Verify:** The bank owns the car before selling to you
+**Question:** Is it permitted?
 
 </div>
 
+**Answer:** ❌ It is **organised tawarruq**, forbidden by resolution no. 179: cash now for more later, by a roundabout way.
+
 ---
 
-### Case Three: Investing in Bank Funds
+### Case 3: The investment account
 
-<div class="case-box">
+<div class="scene-box">
 
-**📊 Case: Islamic bank investment funds**
+**Youssef** places his savings in an investment account at an Islamic bank that **guarantees his capital** and a 3% return.
 
-**Question:**
-The Islamic bank offers investment funds. Are their profits halal?
-
-**Answer:**
-✅ **Halal if conditions are met:**
-
-- ☑️ **Sharia oversight:** Committee supervising investments
-- ☑️ **Halal investment:** Funds invested in permissible projects
-- ☑️ **No capital guarantee:** Shared profits and losses
-- ☑️ **Purification:** If haram income, donate it to charity
-
-💡 **Tip:** Request the annual Sharia committee report to verify
+**Question:** Is this compliant?
 
 </div>
 
----
-
-### Case Four: Banking Tawarruq
-
-<div class="case-box">
-
-**💰 Case: Need for cash liquidity**
-
-**Question:**
-I need cash. The bank buys metals from the exchange then sells them to me on installments, then authorizes me to sell them immediately. What is the ruling?
-
-**Answer:**
-⚠️ **Disagreement among jurists:**
-
-| Position | Opinion |
-|----------|--------|
-| ❌ **Islamic Fiqh Academy (2009)** | Prohibited organized tawarruq |
-| ✅ Some Sharia committees | Permitted it with conditions |
-
-**Conditions for those who permit:**
-1. Bank takes possession (actual or legal)
-2. Bank doesn't sell to the party it bought from
-3. The commodity must be real, not fictitious
-
-</div>
+**Answer:** ❌ In an investment account, the bank is a Mudaraba manager: it **may not guarantee the capital** (resolution no. 86), nor a profit calculated as a percentage of the capital (resolution no. 30). One should ask the bank about the real nature of the contract.
 
 ---
 
-### Case Five: Usurious Car Loan "By Necessity"
+## Lesson summary
 
-<div class="case-box">
-
-**🚗 Case: No Islamic financing available**
-
-**Question:**
-I need a car for work and there's no Islamic bank. Is it permissible to take a usurious loan by necessity?
-
-**Answer:**
-❌ **Principle: Usurious loans are forbidden**
-
-- **Legal necessity** = What preserves life
-- **Car for work** = Need, not necessity in legal sense
-
-**Alternatives:**
-- Save until cash purchase
-- Buy a cheaper used car
-- Rent instead of buying
-- Benevolent loan from family or friends
-- Look for Islamic bank in a neighboring city
-
-💡 **Rule:** "Hardship does not permit the categorically forbidden"
-
-</div>
+| Topic | Rule | Resolution |
+|-------|------|------------|
+| **Interest** | Forbidden usury | 10 |
+| **Accounts** | No interest-bearing deposits; investment account = Mudaraba without guaranteed capital | 86 |
+| **Murabaha** | Real possession and risk before resale | 40-41 |
+| **Lease-to-own** | Two separate contracts | 110 |
+| **Diminishing partnership** | Buyback at the day's price | 136 |
+| **Organised tawarruq** | Forbidden | 179 |
+| **Cards** | No interest condition | 108, 139 |
+| **Transfers** | Exchange first, then transfer | 84 |
+| **Letter of guarantee** | Administrative fees only | 12 |
 
 ---
 
-## 💡 Pause and Reflect
+## 💡 Pause and reflection
 
 <div class="quote-box">
 
-**📜 Question for Reflection**
+> **﴿O you who have believed, fear Allah and give up what remains [due to you] of interest, if you should be believers﴾**
 
-> Allah says: ﴾O you who believe! Fear Allah and give up what remains of riba if you are believers ۝ And if you do not, then be warned of war from Allah and His Messenger﴿
->
-> [Al-Baqara: 278-279]
-
-**Reflect:**
-
-1️⃣ Why is the punishment for consuming riba so severe?
-
-2️⃣ How do usurious transactions affect the individual and society?
-
-3️⃣ What is the role of the Muslim in supporting and developing Islamic alternatives?
-
-**Remember:**
-> The Prophet ﷺ said: "Riba has 73 doors, the least of which is like a man marrying his own mother"
->
-> Making light of usurious transactions "by necessity" without seeking alternatives is serious negligence.
-
-**What can you do?**
-- Support Islamic banks by dealing with them
-- Spread awareness of Sharia-compliant alternatives
-- Advocate for establishing Islamic financial institutions in your country
-- Teach your children the difference between halal and haram in money
+[Al-Baqarah : 278]
 
 </div>
 
 ---
 
-## Lesson Summary
-
-<!-- DIAGRAM:masrafiyyah-summary -->
-
-<!-- DIAGRAM:banking-principles -->
-
----
-
-*Rabbi Zidni 'Ilman — Lord, increase me in knowledge*
-`;
+**My Lord, increase me in knowledge!** 📖`;

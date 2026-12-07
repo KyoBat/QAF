@@ -1,659 +1,215 @@
-export const contentEn = `# 🚫 Forbidden Sales — Beware the Market's Pitfalls!
+export const contentEn = `# 🚫 Forbidden Sales — What the Prophet ﷺ prohibited at the market
 
-<div class="scene-box">
-
-**📖 Opening Scene: At the Medina Market**
-
-*Medina Market... The Prophet ﷺ passes between the sellers...*
-
-*He stops by a food vendor... He puts his hand into the pile of grain...*
-
-*His fingers get wet!*
-
-**The Prophet ﷺ:** *"What is this, O seller of food?"*
-
-**The seller:** *The rain touched it, O Messenger of Allah!*
-
-**The Prophet ﷺ:** *"Why didn't you put it on top so people could see it?!"*
-
-Then he ﷺ said in a voice that all in the market heard:
-
-**The Prophet ﷺ:** *"Whoever cheats us is not one of us!"*
-
-</div>
-
-> This lesson reveals to you **the sales that Islam has forbidden**, their causes, and how to protect yourself and your business from these pitfalls.
+> **This lesson** presents the sales that the Prophet ﷺ forbade, each with its text.
 
 ---
 
-## 📖 Why Are Some Sales Forbidden?
+## 📖 Why are some sales forbidden?
 
 <div class="quote-box">
-
-**📜 Hadith on the Lawful and Unlawful**
 
 The Prophet ﷺ said:
 
-> **"The lawful is clear and the unlawful is clear, and between them are doubtful matters that many people don't know. Whoever avoids the doubtful matters protects his religion and his honor."**
+> **"The lawful is clear and the unlawful is clear. Between them are doubtful matters that many people do not know. Whoever guards against the doubtful matters has protected his religion and his honour."**
 
-*[Agreed upon]*
+*(Al-Bukhari 52, Muslim 1599)*
 
 </div>
 
 ---
 
-## 🔍 Causes of Forbidden Sales
-
-<!-- DIAGRAM:forbidden-sales-reasons -->
-
----
-
-## ⚠️ Section 1: Sales Forbidden Due to Uncertainty (Gharar)
-
-### What is Gharar?
+## ⚠️ Section 1: Sales involving uncertainty (Gharar)
 
 <div class="quote-box">
 
-**📜 Definition of Gharar**
+Abu Hurayra رضي الله عنه said: **"The Messenger of Allah ﷺ forbade the pebble sale and the sale involving uncertainty (gharar)."**
 
-> **Gharar: That whose outcome is unknown, whether it will exist or not.**
-
-*— Definition of the jurists*
+*(Muslim 1513)*
 
 </div>
 
----
-
-### 🎯 The Pebble Sale
-
-<div class="scene-box">
-
-**📖 Scene: Pre-Islamic Sales**
-
-*In a pre-Islamic marketplace... a vendor displays various fabrics...*
-
-**The seller:** Throw this pebble! Whatever it lands on is yours for a dinar!
-
-**The buyer:** But I don't know which fabric I'll get!
-
-**The seller:** That's luck and adventure!
-
-</div>
+| Forbidden sale | What it was | Evidence |
+|----------------|-------------|----------|
+| **The pebble sale** | The goods or plot designated by a thrown pebble | Muslim 1513 |
+| **Mulamasa and munabadha** | A sale concluded by merely touching or throwing the cloth | Al-Bukhari 2146 |
+| **Habal al-habala** | An animal payable when the she-camel gives birth, then her offspring gives birth in turn | Al-Bukhari 2143 |
+| **Fruit before its ripeness** | Selling the crop before its ripeness appears | Al-Bukhari 1486 |
 
 <div class="quote-box">
 
-**📜 Prohibition of Pebble Sale**
+Ibn 'Umar رضي الله عنهما said: **"The Prophet ﷺ forbade selling fruit before its ripeness appears."** And when he was asked about its ripeness, he would say: "When the risk of blight has passed."
 
-> **The Prophet ﷺ prohibited the pebble sale.**
-
-*[Narrated by Muslim]*
+*(Al-Bukhari 1486)*
 
 </div>
 
-**Forms of the pebble sale:**
-
-| Form | Description |
-|------|-------------|
-| **Throwing the pebble** | Whatever it lands on is yours |
-| **Distance of throw** | I sell you of my land what your pebble reaches |
-
-**Why is it forbidden?** 🔴 Ignorance of the sold item = gharar!
-
 ---
 
-### 🎯 The Touch Sale and the Toss Sale
+## ⚔️ Section 2: Sales that harm others
 
 <div class="quote-box">
 
-**📜 Prohibition of Touch and Toss Sales**
+**📜 One hadith that gathers several of them**
 
-> **The Prophet ﷺ prohibited the Mulamasa and Munabadha.**
+The Messenger of Allah ﷺ said:
 
-*[Agreed upon]*
+> **"Do not go out to meet the caravans; let none of you sell over the sale of another; do not make false bids; let the town-dweller not sell for the bedouin; and do not hold back the milk of the sheep."**
 
-</div>
-
-<!-- DIAGRAM:jahiliyyah-sales -->
-
----
-
-### 🎯 Habal al-Habala Sale
-
-<div class="scene-box">
-
-**📖 Scene: Selling the Distant Future**
-
-**The seller:** I'll sell you what's in this she-camel's womb!
-
-**The buyer:** Okay... and when will I receive it?
-
-**The seller:** Better yet, I'll sell you what my camel will give birth to, **then what her daughter will give birth to!**
-
-**The buyer:** 😮 That's years away!
+*(Al-Bukhari 2150)*
 
 </div>
+
+### 🔴 False bidding (Najsh)
+
+Raising the price without wanting to buy, to deceive the buyer. **"Do not make false bids"** *(Al-Bukhari 2150)*; Ibn 'Umar رضي الله عنهما said: **"The Messenger of Allah ﷺ forbade najsh."** *(Al-Bukhari 6963)*
+
+### 🔴 Going out to meet the caravans
+
+Buying from merchants before they reach the market and know the prices.
 
 <div class="quote-box">
 
-**📜 Prohibition of Habal al-Habala**
+The Messenger of Allah ﷺ said: **"Do not go out to meet the goods being brought in. Whoever goes out to meet them and buys, the owner, when he reaches the market, has the option."**
 
-> **The Prophet ﷺ prohibited the sale of Habal al-Habala.**
-
-*[Agreed upon]*
+*(Muslim 1519)*
 
 </div>
 
-**The two interpretations:**
-
-| Interpretation | Meaning |
-|----------------|---------|
-| **Offspring of offspring** | What the camel gives birth to, then what her daughter gives birth to |
-| **Distant term** | Sale until the camel gives birth and her daughter gives birth |
-
-**The cause:** Extreme uncertainty — the sold item doesn't exist and may never exist!
-
----
-
-### 🎯 Madamin and Malaqih Sales
-
-<!-- DIAGRAM:animal-forbidden-sales -->
-
----
-
-### 🎯 Selling Fruits Before They Ripen
+### 🔴 The town-dweller selling for the bedouin
 
 <div class="quote-box">
 
-**📜 Prohibition of Selling Fruits**
+The Messenger of Allah ﷺ said: **"Let the town-dweller not sell for the bedouin. Leave people alone: Allah provides for some of them through others."**
 
-> **The Prophet ﷺ prohibited selling fruits until their ripeness appears.**
+*(Muslim 1522)*
 
-*[Agreed upon]*
-
-</div>
-
-<div class="scene-box">
-
-**📖 Scene: When is Sale Permissible?**
-
-**The farmer:** I'll sell you the fruit of my palm tree.
-
-**The buyer:** But it hasn't turned red yet!
-
-**The farmer:** It will turn red soon, God willing!
-
-**The buyer:** What if a blight strikes it before that?
+Ibn 'Abbas رضي الله عنهما explained: "That he should not be his broker." *(Al-Bukhari 2158)*
 
 </div>
-
-**Cause of prohibition:**
-
-| Reason | Explanation |
-|--------|-------------|
-| **Risk of damage** | Fruits may be damaged before ripening |
-| **Uncertainty** | Unknown whether the fruit will be good or not |
-
-**When is sale permissible?** ✅ After the appearance of ripeness (reddening or yellowing)
-
----
-
-## ⚔️ Section 2: Sales Forbidden Due to Injustice
-
-### 🔴 Najsh Sale (Fraudulent Bidding)
-
-<div class="scene-box">
-
-**📖 Scene: Auction Conspiracy**
-
-*Public auction... a man wants to sell his car...*
-
-**The seller (secretly to his friend):** Bid on the car to raise the price, you'll get a share!
-
-*At the auction...*
-
-**The friend:** Thirty thousand!
-
-**A real buyer:** Thirty-five!
-
-**The friend:** Forty!
-
-*The buyer thinks the car is worth it... buys at forty-five!*
-
-</div>
-
-<div class="quote-box">
-
-**📜 Prohibition of Najsh**
-
-> **The Prophet ﷺ prohibited Najsh.**
-
-*[Agreed upon]*
-
-</div>
-
-**Ruling on Najsh:**
-
-| Party | Ruling |
-|-------|--------|
-| **The fake bidder** | Sinful — he devours people's wealth unjustly |
-| **The complicit seller** | Sinful accomplice |
-| **The contract** | Valid with sin according to the majority |
-
----
-
-### 🔴 Intercepting Caravans
-
-<div class="scene-box">
-
-**📖 Scene: Exploiting the Ignorant**
-
-*A trading caravan arrives from the desert...*
-
-*A man from Medina goes out to intercept them before they enter the market...*
-
-**The man:** At what price are you selling the dates?
-
-**The bedouin:** At ten dirhams per sa'.
-
-**The man:** (knowing the price is thirty!) I'll buy everything you have!
-
-*He buys at ten and sells at thirty!*
-
-</div>
-
-<div class="quote-box">
-
-**📜 Prohibition of Intercepting Caravans**
-
-> **The Prophet ﷺ prohibited intercepting caravans for sale.**
-
-*[Agreed upon]*
-
-</div>
-
-**The wisdom:**
-
-- 🔴 Protecting sellers from being cheated
-- ✅ They have the right to cancel if they learn the market price
-
----
-
-### 🔴 The Townsman Selling for the Bedouin
-
-<div class="quote-box">
-
-**📜 Prohibition**
-
-> **The Prophet ﷺ said: "The townsman should not sell for the bedouin."**
-
-*[Agreed upon]*
-
-</div>
-
-<div class="scene-box">
-
-**📖 Scene: The Greedy Middleman**
-
-*A bedouin arrives at the market with his sheep to sell...*
-
-**The townsman:** Don't sell today! Leave them with me, I'll sell them for you at a higher price!
-
-**The bedouin:** But I want to sell and go back!
-
-**The townsman:** Patience! Winter is coming and prices will rise!
-
-</div>
-
-**The cause:**
-
-| Harm | Explanation |
-|------|-------------|
-| **On market people** | They're deprived of goods |
-| **On prices** | They rise due to hoarding |
-
----
 
 ### 🔴 Hoarding (Ihtikar)
 
 <div class="quote-box">
 
-**📜 Severe Warning Against the Hoarder**
+The Messenger of Allah ﷺ said: **"Whoever hoards is a sinner."**
 
-> **The Prophet ﷺ said: "Only a sinner hoards."**
-
-*[Narrated by Muslim]*
+*(Muslim 1605)*
 
 </div>
 
-<div class="scene-box">
+### 🔴 Selling over your brother's sale and bidding over his bargaining
 
-**📖 Scene: Greed During Crisis**
+<div class="quote-box">
 
-*An epidemic strikes the country... people need masks and sanitizers...*
+The Prophet ﷺ said: **"Let none of you sell over the sale of another."**
 
-**The merchant:** I'll buy all the stock and hide it!
+*(Muslim 1412)*
 
-*One week later...*
+And: **"Let a man not bargain over his brother's bargaining."**
 
-**The merchant:** Now I sell at ten times the price!
-
-*People have no alternative...*
+*(Muslim 1408)*
 
 </div>
-
-**Definition of hoarding:**
-
-<!-- DIAGRAM:hoarding-definition -->
-
-**What the ruler can do:**
-
-- ✅ Force price controls on hoarders
-- ✅ Sell the stock forcibly at fair price
 
 ---
 
-### 🔴 The 'Ina Sale
+## 🍖 Section 3: Sales forbidden because of the object
 
-<div class="scene-box">
+<div class="quote-box">
 
-**📖 Scene: Disguised Usury**
+The Prophet ﷺ said: **"Allah and His Messenger have forbidden the sale of alcohol, carrion, pork and idols."**
 
-**The needy person:** I need a thousand riyals in cash.
-
-**The seller:** Take this device for twelve hundred on credit.
-
-*The needy person takes it...*
-
-**The seller:** Now I'll buy it back from you for nine hundred cash!
-
-*Result: he gave him 900 and will recover 1200!*
+*(Al-Bukhari 2236, Muslim 1581)*
 
 </div>
 
 <div class="quote-box">
 
-**📜 Warning Against 'Ina**
+Abu Mas'ud al-Ansari رضي الله عنه said: **"The Messenger of Allah ﷺ forbade the price of a dog, the earnings of a prostitute and the fee of a soothsayer."**
 
-> **The Prophet ﷺ said: "When you practice 'Ina... Allah will inflict humiliation upon you that He will not remove until you return to your religion."**
-
-*[Narrated by Abu Dawud from Ibn 'Umar]*
-
-**⚠️ Note:** This hadith is **disputed regarding its authenticity**; some hadith scholars weakened it due to a weakness in its chain, while **al-Albani authenticated it** along with others. The prohibition of 'Ina is established through other evidence.
+*(Al-Bukhari 2237)*
 
 </div>
-
-**Why is it forbidden?**
-
-<!-- DIAGRAM:inah-sale-reality -->
 
 ---
 
-## 🍖 Section 3: Sales Forbidden Due to the Object
+## 🕌 Section 4: Selling during the Friday call
 
 <div class="quote-box">
 
-**📜 The Comprehensive Hadith**
+> **﴿O you who have believed, when [the adhan] is called for the prayer on the day of Jumu'ah [Friday], then proceed to the remembrance of Allah and leave trade. That is better for you, if you only knew﴾**
 
-> **The Prophet ﷺ said: "Allah has forbidden the sale of alcohol, carrion, pork, and idols."**
-
-*[Agreed upon]*
+[Al-Jumu'a : 9]
 
 </div>
-
-<!-- DIAGRAM:forbidden-goods -->
-
-### ⚠️ Exception for Dogs
-
-| Type of Dog | Ruling |
-|-------------|--------|
-| **Hunting dog** | Disagreement — some permitted |
-| **Guard dog** | Disagreement — some permitted |
-| **Other** | Forbidden by consensus |
 
 ---
 
-## 🤝 Section 4: Sales Forbidden for Others' Rights
+## 🎯 Practical cases — Test your understanding!
 
-### Selling Over Your Brother's Sale
-
-<div class="quote-box">
-
-**📜 Prohibition**
-
-> **The Prophet ﷺ said: "Let not one of you sell over his brother's sale."**
-
-*[Agreed upon]*
-
-</div>
+### Case 1: Misleading photos
 
 <div class="scene-box">
 
-**📖 Scene: Forbidden Intervention**
-
-*Zayd and Amr agreed on buying a car for fifty thousand...*
-
-*They're still in the option period...*
-
-*Khalid comes:*
-
-**Khalid:** O Amr! I'll sell you a better car for the same price!
-
-</div>
-
-**When is it forbidden?**
-
-| Situation | Ruling |
-|-----------|--------|
-| **Before agreement** | ✅ Permissible — competition is legitimate |
-| **After agreement and before binding** | ❌ Forbidden — transgression on brother's right |
-
----
-
-### Bidding Over Your Brother's Bid
-
-<div class="quote-box">
-
-**📜 Prohibition**
-
-> **The Prophet ﷺ said: "Let not a man bid over his brother's bid."**
-
-*[Agreed upon]*
-
-</div>
-
-**Bidding (sawm):** Negotiation and bargaining.
-
-**When is it forbidden?** After **inclination and mutual agreement** — meaning after preliminary agreement.
-
----
-
-### Selling After the Friday Prayer Call
-
-<div class="quote-box">
-
-**📜 Verse of Prohibition**
-
-> **﴿O you who believe! When the call is made for prayer on Friday, hasten to the remembrance of Allah and leave all trading﴾**
-
-*[Al-Jumu'a: 9]*
-
-</div>
-
-| Question | Answer |
-|----------|--------|
-| **For whom is it forbidden?** | Those for whom Friday prayer is obligatory (free resident male) |
-| **Is the contract valid?** | Disagreement — the majority: valid with sin |
-
----
-
-## 📊 Effects of Forbidden Sales on the Contract
-
-<!-- DIAGRAM:prohibition-effects -->
-
----
-
-## 📖 Stories from the Righteous Predecessors: Imam Ahmad's Piety
-
-<div class="scene-box">
-
-**📖 Story: Scrupulousness in Money**
-
-*Imam Ahmad ibn Hanbal, may Allah have mercy on him, was poor...*
-
-*He was offered money from the state...*
-
-**The messenger:** This is a grant from the treasury, take it O Imam!
-
-**Imam Ahmad:** I fear there may be suspicion in it.
-
-**The messenger:** But it's lawful! And people take it!
-
-**Imam Ahmad:** "**Leaving a daniq (small coin) of haram is better than a thousand pilgrimages!**"
-
-</div>
-
-*And he was asked, may Allah have mercy on him, about suspicious money, he said:*
-
-> **"A third of people's wealth is unlawful!"**
-
-*He meant: to warn against negligence in transactions.*
-
-**The lesson:** 💎 Scrupulousness in transactions is a sign of faith.
-
----
-
-## 🎯 Contemporary Cases — Test Your Understanding!
-
-### Case 1: Fraud in Online Marketing
-
-<div class="scene-box">
-
-**An online seller** displays beautiful photos of the product...
-
-But the real product is **much lower quality!**
+**An online seller** posts photos that hide the defects of his goods.
 
 **Question:** What is the ruling?
 
 </div>
 
-**Answer:**
-- ❌ **Forbidden fraud** — "Whoever cheats us is not one of us"
-- ✅ The buyer has the right to return and refund
-- ⚠️ Honest negative review: **permissible, even required to warn people**
+**Answer:** ❌ It is the deception the Prophet ﷺ reproached the seller for, who hid wet food under dry food: **"Whoever cheats is not of me."** *(Muslim 102)*
 
 ---
 
-### Case 2: Inflating Prices at Online Auctions
+### Case 2: Pushing up the bids
 
 <div class="scene-box">
 
-**Someone** arranges with his friend to bid on **eBay** to raise the price on real buyers!
+**A seller** asks a friend to bid on his own item, with no intention of buying, to push up its price.
 
 **Question:** What is the ruling?
 
 </div>
 
-**Answer:**
-- ❌ **This is exactly the forbidden Najsh!**
-- Even if it's electronic, the ruling is the same
-- 🔴 Devourer of wealth unjustly
+**Answer:** ❌ This is **najsh**: **"Do not make false bids."** *(Al-Bukhari 2150)*
 
 ---
 
-### Case 3: Hoarding Masks During the Epidemic
+### Case 3: Keeping the shop open at the Friday call
 
 <div class="scene-box">
 
-**A merchant** buys all masks and sanitizers during the epidemic...
-
-Then sells them at **several times the price!**
+**Yusuf** keeps his shop open and goes on selling after the call to the Friday prayer.
 
 **Question:** What is the ruling?
 
 </div>
 
-**Answer:**
-- ❌ **Forbidden hoarding** — "Only a sinner hoards"
-- 🔴 Among the worst injustices in times of need
-- ✅ The ruler can fix prices and confiscate the stock
+**Answer:** ❌ Allah commands those who have believed to **proceed to the remembrance of Allah and leave trade** when the call to the Friday prayer is made *(Al-Jumu'a : 9)*.
 
 ---
 
-### Case 4: Opening the Shop During Friday Prayer
+## 💎 Lesson summary
 
-<div class="scene-box">
-
-**A shop owner** opens his shop and sells during the Friday sermon.
-
-**Question:** What is the ruling?
-
-</div>
-
-**Answer:**
-- ❌ **Forbidden** for those for whom Friday prayer is obligatory
-- ⚠️ The contract: valid with sin according to the majority
-- ✅ The duty: close the shop and go pray
+| Category | Sales | Evidence |
+|----------|-------|----------|
+| **Uncertainty** | Pebble, touching, throwing, habal al-habala, fruit before ripeness | Muslim 1513 ; Al-Bukhari 2146, 2143, 1486 |
+| **Harm to others** | Najsh, caravans, town-dweller for the bedouin, hoarding, sale over a sale | Al-Bukhari 2150 ; Muslim 1519, 1522, 1605, 1412, 1408 |
+| **Forbidden object** | Alcohol, carrion, pork, idols, dog | Al-Bukhari 2236, 2237 |
+| **Time** | The Friday call | Al-Jumu'a 9 |
 
 ---
 
-### Case 5: Buying a Stolen Phone
-
-<div class="scene-box">
-
-**Someone** finds a new phone sold at **half price**...
-
-He suspects it's stolen but the seller denies!
-
-**Question:** What is the ruling?
-
-</div>
-
-**Answer:**
-- ❌ **It's not permissible to buy with strong suspicion**
-- 🔴 The buyer becomes an accomplice in the sin if he buys
-- ✅ Golden rule: "What people ask many questions about, leave it"
-
----
-
-## 💎 Lesson Summary
-
-| Cause of Prohibition | Examples | Ruling |
-|----------------------|----------|--------|
-| **Uncertainty** | Pebble, touch, Habal al-Habala | Void |
-| **Injustice** | Najsh, intercepting caravans, hoarding | Forbidden (valid with sin) |
-| **Unlawful object** | Alcohol, pork, idols | Void |
-| **Others' rights** | Selling over sale, Friday time | Forbidden |
-
----
-
-## 🤔 Pause and Reflect
-
-<div class="scene-box">
-
-**Question to ponder:**
-
-You're a seller... and the whole market cheats: they mix good with bad.
-
-If you don't do like them... **you'll lose customers**.
-
-**What do you do?**
-
-</div>
+## 🤔 Pause and reflection
 
 <div class="quote-box">
 
-**📜 Always Remember**
+The Prophet ﷺ said: **"The two parties to a sale have the option as long as they have not separated. If they are truthful and make things clear, their sale is blessed. If they lie and conceal, the blessing of their sale is wiped out."**
 
-> **The Prophet ﷺ said: "Both parties have the option as long as they haven't separated. If they are honest and transparent, their sale will be blessed. If they conceal and lie, the blessing of their sale will be erased."**
-
-*[Agreed upon]*
-
-- 🔴 Fraud is forbidden even if everyone does it
-- ✅ "Whoever leaves something for Allah, Allah will replace it with something better"
-- 💡 Honesty is blessing, fraud erases blessing
+*(Al-Bukhari 2110, Muslim 1532)*
 
 </div>
 
 ---
 
-**O Lord, increase me in knowledge!** 📖`;
+**My Lord, increase me in knowledge!** 📖`;

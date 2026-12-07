@@ -1,509 +1,206 @@
-export const contentEn = `# ⚖️ Conditions of Sale — The Rules That Protect Your Contracts
+export const contentEn = `# ⚖️ The Conditions of Sale — The rules that protect your contracts
 
-<div class="scene-box">
-
-**📖 Opening Scene: A Lesson at Kufa Mosque**
-
-*Kufa Mosque... A circle of knowledge surrounds Imam Ibrahim an-Nakha'i, may Allah have mercy on him...*
-
-*A young man rushes in... sits in the circle...*
-
-**The Young Man:** O Imam, I want to go to the market to trade!
-
-**Imam Ibrahim:** Have you learned the rules of buying and selling?
-
-**The Young Man:** No... I'll learn through practice!
-
-*The Imam stands up and says firmly:*
-
-**Imam Ibrahim:** "Whoever enters the market without knowledge of fiqh will consume riba (usury), whether he wants to or not!"
-
-*Silence in the circle... then the Imam continues:*
-
-**Imam Ibrahim:** "Learn the conditions of sale before you sell... for how many contracts appear valid but are corrupt inside!"
-
-</div>
-
-> **This lesson** will teach you the conditions that make your contracts valid in this world and the Hereafter.
+> **This lesson** presents the conditions of sale established by the Qur'an and the Sunna: consent, maturity, ownership of what one sells, and knowledge of the goods and their price.
 
 ---
 
-## 📖 Introduction: Why Conditions?
+## 📖 Introduction: the conditions set by the contracting parties
 
 <div class="quote-box">
 
-**📜 The Foundational Hadith**
+**📜 Conditions are binding…**
 
-The Prophet ﷺ said:
+The Messenger of Allah ﷺ said: **"Muslims are bound by their conditions."**
 
-> **"Muslims are bound by their conditions, except a condition that makes lawful what is unlawful or makes unlawful what is lawful."**
-
-*(Narrated by Abu Dawud and at-Tirmidhi)*
+*(Abu Dawud 3594)*
 
 </div>
-
-**Conditions in sale have two functions:**
-
-1. **Protecting Rights** — Preventing injustice and fraud
-2. **Ensuring Consent** — Guaranteeing true mutual agreement
-
----
-
-## 📋 Categories of Sale Conditions
-
-<!-- DIAGRAM:sale-conditions-categories -->
-
----
-
-## 👥 Conditions of the Contracting Parties (Seller and Buyer)
-
-### First Condition: Sanity 🧠
-
-<div class="scene-box">
-
-**📖 Scene: At the Store**
-
-*A man unconscious due to intoxication enters a store...*
-
-*He points to an item and hands over money...*
-
-**The Store Owner:** Is this a valid sale?
-
-</div>
-
-**Answer:** ❌ No, because **sanity is a condition** for the contracting party.
-
-| State | Ruling |
-|-------|--------|
-| **The insane** | ❌ His contract is absolutely invalid |
-| **The intoxicated** | ❌ His contract is invalid according to the correct view |
-| **The sleeper** | ❌ His contract is invalid |
-| **The unconscious** | ❌ His contract is invalid |
-
-### Second Condition: Discernment and Maturity 👦
-
-<!-- DIAGRAM:child-dispositions -->
-
-<div class="scene-box">
-
-**📖 Scene: The Child and the Grocery Store**
-
-*Ahmad (10 years old) goes to the grocery store with his father's permission to buy bread...*
-
-**Question:** Is this sale valid?
-
-</div>
-
-**Answer:** ✅ Yes, because he is a **discerning child** and the transaction is **minor and authorized**.
-
-### Third Condition: Financial Maturity 💰
 
 <div class="quote-box">
 
-**📜 The Verse of Maturity**
+**📜 … except those contrary to the Book of Allah**
 
-Allah تعالى said:
+The Prophet ﷺ said: **"What is wrong with men who lay down conditions that are not in the Book of Allah? Any condition that is not in the Book of Allah is void, even if there were a hundred conditions."**
 
-> **﴿Test the orphans until they reach the age of marriage. If you find maturity in them, hand over their wealth to them﴾**
-
-[An-Nisa: 6]
+*(Al-Bukhari 2168, Muslim 1504)*
 
 </div>
 
-**Maturity (rushd):** Good management of wealth.
+**Example of an accepted condition:** Jabir رضي الله عنه sold his camel to the Prophet ﷺ while reserving its riding back to his family *(Al-Bukhari 2718, Muslim 715)*.
 
-**The Spendthrift (safih):** One who wastes his wealth — he is prevented from disposing of it.
+---
 
-### Fourth Condition: Free Will (Consent) 🤝
+## 👥 Conditions of the contracting parties
+
+### Consent 🤝
 
 <div class="quote-box">
 
-**📜 The Verse of Mutual Consent**
+> **﴿but only [in lawful] business by mutual consent﴾**
 
-Allah تعالى said:
-
-> **﴿Unless it is a trade by mutual consent﴾**
-
-[An-Nisa: 29]
+[An-Nisa : 29]
 
 </div>
 
-**Types of Coercion:**
+A sale extracted without consent does not meet this condition of the verse.
 
-| Type | Definition | Example | Ruling |
-|------|------------|---------|--------|
-| **Absolute Coercion** | Threat of death or mutilation | "Sell or I'll kill you!" | ❌ Nullifies the contract |
-| **Relative Coercion** | Threat of beating or imprisonment | "Sell or I'll imprison you!" | ❌ Nullifies according to the majority |
-
----
-
-## 📦 Conditions of the Merchandise (Subject of Contract)
-
-### First Condition: Existence 🔍
-
-<div class="scene-box">
-
-**📖 Scene: Sale of the Non-Existent**
-
-**The Seller:** I'll sell you the fetus in this cow's womb for a thousand!
-
-**The Buyer:** When will it be born?
-
-**The Seller:** I don't know... maybe in a month or two!
-
-</div>
-
-**Answer:** ❌ **Invalid** — This is selling what doesn't exist.
-
-**What cannot be sold:**
-
-- ❌ The fetus in the womb (before birth)
-- ❌ What has not yet been created
-- ❌ Fruits before they ripen (except with condition of picking)
-
-**Exception: Salam Sale**
+### Maturity in managing wealth 💰
 
 <div class="quote-box">
 
-**📜 Hadith of Salam**
+> **﴿And test the orphans [in their abilities] until they reach marriageable age. Then if you perceive in them sound judgement, release their property to them﴾**
 
-The Prophet ﷺ said:
-
-> **"Whoever makes an advance payment, let him make it for a known measure, a known weight, to a known term."**
-
-*(Agreed upon)*
+[An-Nisa : 6]
 
 </div>
 
-### Second Condition: Being Lawful Property 💎
+The verse ties the handing over of property to **sound judgement (rushd)**: the ability to manage well what one owns.
 
-**Lawful Property (mutaqawwam):** What is legally permissible to use.
+---
 
-<!-- DIAGRAM:unlawful-items -->
+## 📦 Conditions of the goods
+
+### 1. Something that may be sold 💎
 
 <div class="quote-box">
 
-**📜 Hadith on Price Prohibition**
+The Prophet ﷺ said: **"Allah and His Messenger have forbidden the sale of alcohol, carrion, pork and idols."**
 
-The Prophet ﷺ said:
+*(Al-Bukhari 2236, Muslim 1581)*
 
-> **"When Allah forbids a thing, He forbids its price."**
+And he said: **"When Allah forbids a people to eat something, He forbids them its price."**
 
-*(Narrated by Ahmad and Abu Dawud)*
+*(Abu Dawud 3488)*
 
 </div>
 
-### Third Condition: Seller's Ownership 🔑
+### 2. The seller's ownership 🔑
 
 <div class="quote-box">
 
-**📜 Hadith Forbidding Selling What One Doesn't Own**
+Hakim ibn Hizam رضي الله عنه said: "O Messenger of Allah, a man comes to me wanting me to sell him what I do not have; should I buy it for him at the market?" He replied: **"Do not sell what you do not have."**
 
-The Prophet ﷺ said:
-
-> **"Do not sell what you do not own."**
-
-*(Narrated by Abu Dawud and at-Tirmidhi)*
+*(Abu Dawud 3503, at-Tirmidhi 1232)*
 
 </div>
 
-**Exception:** The agent and guardian — they sell with authorization.
-
-### Fourth Condition: Ability to Deliver 🚚
-
-<div class="scene-box">
-
-**📖 Scene: Sale of the Undeliverable**
-
-**The Seller:** I'll sell you this pigeon flying in the sky!
-
-**The Buyer:** How can I catch it?!
-
-**The Seller:** That's your problem!
-
-</div>
-
-**Answer:** ❌ **Void** — One cannot sell what cannot be delivered.
-
-**Examples of Invalidity:**
-
-| Item Sold | Reason |
-|-----------|--------|
-| Bird in the sky | Cannot be caught |
-| Fish in the water | Cannot be captured |
-| The runaway slave | Cannot be found |
-| Usurped property | Cannot be recovered |
-
-### Fifth Condition: Knowledge of the Merchandise 📋
+### 3. Knowledge of the goods 📋
 
 <div class="quote-box">
 
-**📜 Hadith Forbidding Uncertainty**
+Abu Hurayra رضي الله عنه said: **"The Messenger of Allah ﷺ forbade the pebble sale and the sale involving uncertainty (gharar)."**
 
-The Prophet ﷺ said:
-
-> **He forbade the pebble sale and the sale of uncertainty (gharar).**
-
-*(Narrated by Muslim)*
+*(Muslim 1513)*
 
 </div>
 
-**Ways to Know the Merchandise:**
+**Forbidden sales of the Jahiliyya:**
 
-| Method | Example |
-|--------|---------|
-| **Direct Viewing** | I saw and inspected the car |
-| **Precise Description** | Detailed description of specifications |
-| **Sample** | Sample of the merchandise |
+| Sale | Evidence |
+|------|----------|
+| **The pebble sale** | Muslim 1513 |
+| **Sale by touching (mulamasa) and sale by throwing (munabadha)** | Al-Bukhari 2146 |
+| **The "habal al-habala" sale**: payable when the she-camel gives birth, then her offspring gives birth | Al-Bukhari 2143 |
+| **Selling fruit before its ripeness appears** | Al-Bukhari 1486, 1487 |
 
-**Forbidden Sales of Jahiliyyah (Due to Ignorance):**
+### 4. The exception of the Salam sale
 
-| Sale | Description |
-|------|-------------|
-| **Pebble Sale** | Throw the pebble, whatever it lands on is yours |
-| **Touch Sale** | Whatever you touch is yours for this price |
-| **Toss Sale** | Whatever I throw at you is yours |
-
----
-
-## 💵 Conditions of the Price
-
-<!-- DIAGRAM:price-conditions -->
-
-**Ignorance of the price vitiates the sale!**
-
-<div class="scene-box">
-
-**📖 Scene: The Unknown Price**
-
-**The Seller:** I'll sell you the car for whatever price you think is fair!
-
-**The Buyer:** So I pay whatever I want?
-
-</div>
-
-**Answer:** ❌ **Invalid** — The price is unknown.
-
----
-
-## 📝 Conditions of the Formula
-
-### 1. Correspondence Between Offer and Acceptance
-
-<!-- DIAGRAM:offer-acceptance-correspondence -->
-
-### 2. Continuity Between Offer and Acceptance
-
-- No long interval between them
-- A short interval is not harmful
-
-### 3. No Suspension on a Future Condition
-
-- The principle in sale is **immediacy**
-- Suspension on an unknown condition: **scholars disagree**
-
----
-
-## 📋 Conditions Within the Sale (What a Party Stipulates)
-
-<!-- DIAGRAM:conditions-types -->
-
-### Valid Conditions ✅
-
-| Type | Example |
-|------|---------|
-| **Implicit Condition** | Seller guarantees merchandise before delivery |
-| **Beneficial Condition** | Requiring collateral or a guarantor |
-| **Quality Condition** | Requiring a specific color for the car |
-| **Service Condition** | Requiring home delivery |
-
-### Defective Conditions ❌
-
-| Type | Example |
-|------|---------|
-| **Contradictory Condition** | Forbidding the buyer from reselling or gifting |
-| **Unlawful Condition** | Stipulating usury or uncertainty |
-| **Impossible Condition** | Stipulating the impossible |
-
----
-
-## 📊 Effect of Missing Conditions
-
-| Missing Condition | Effect on Contract | Example |
-|-------------------|---------------------|---------|
-| **Condition of Conclusion** | Sale is **void** from the start | Sale by an insane person |
-| **Condition of Validity** | Sale is **defective** (fixable) | Sale of the unknown |
-| **Condition of Execution** | Sale is **suspended** (awaits approval) | Sale by a non-owner |
-| **Condition of Bindingness** | Sale is **valid but revocable** | Sale with option |
-
----
-
-## 📖 Stories from the Righteous Predecessors: Imam Ahmad's Piety
-
-<div class="scene-box">
-
-**📖 Story: Honesty in Conditions**
-
-*A man came to Imam Ahmad ibn Hanbal, may Allah have mercy on him...*
-
-**The Man:** O Imam, I bought goods from a man, then discovered he was **coerced** into selling by his creditor!
-
-**Imam Ahmad:** "The sale of the coerced is not valid, because consent is a condition. **Return his property and take back your money.**"
-
-**The Man:** But I didn't know he was coerced at the time of purchase!
-
-**Imam Ahmad:** "Does it harm you to return the right to its owner? The Prophet ﷺ said: **Fulfill the trust of one who entrusted you, and do not betray one who betrayed you.**"
-
-</div>
-
-**The Lesson:** The conditions of sale were established to protect rights. The Muslim merchant ensures the **validity of his contracts**, not just their appearance.
-
----
-
-## 🎯 Contemporary Cases — Test Your Understanding!
-
-### Case 1: Purchase by a Child
-
-<div class="scene-box">
-
-A **father** sent his son (**10 years old**) to buy bread from the grocery store.
-
-**Question:** Is this sale valid?
-
-</div>
-
-**Answer:** ✅ Yes, because:
-- The child is **discerning**
-- The transaction is **minor**
-- It is **customarily authorized** by the guardian
-
----
-
-### Case 2: The Earnest Money Sale
-
-<div class="scene-box">
-
-**Zayd** paid earnest money (5000) to reserve an apartment for 200,000.
-
-Then he **backed out** and didn't complete the purchase.
-
-**Question:** Is he entitled to get the earnest money back?
-
-</div>
-
-**Answer:** ❌ No, according to the preponderant view.
+Paying in advance for goods delivered later is permitted, provided their measure and term are fixed:
 
 <div class="quote-box">
 
-**📜 Earnest Money Rule**
+The Prophet ﷺ said: **"Whoever pays in advance for something, let him do so for a known measure and a known weight, until a known term."**
 
-- Earnest money is **permissible** according to the Hanbalis and the Islamic Fiqh Council
-- **The majority forbid earnest money** (Hanafis, Malikis and Shafi'is) due to the hadith forbidding earnest money sales (reported by Ahmad and Abu Dawud), though its chain is weak
-- **The preponderant contemporary view:** Permissibility due to need, adopted by the Fiqh Council
-- If the sale is completed: it's deducted from the price
-- Otherwise: the seller keeps it (compensation for reserving the item)
+*(Al-Bukhari 2240, Muslim 1604)*
 
 </div>
 
 ---
 
-### Case 3: Sale of a Mortgaged Car
+## 🎯 Practical cases — Test your understanding!
+
+### Case 1: Selling what one does not yet own
 
 <div class="scene-box">
 
-**Ali** sold his car while it was **mortgaged to the bank** without informing the buyer.
+**The trader** sells the client goods he has **not yet bought** from the supplier, intending to buy them afterwards.
 
 **Question:** What is the ruling?
 
 </div>
 
-**Answer:** ❌ The sale is **defective**.
+**Answer:** ❌ This is exactly Hakim ibn Hizam's question: **"Do not sell what you do not have."** *(Abu Dawud 3503)*
 
-**Reason:**
-- The mortgaged property is encumbered by another's right
-- The seller cannot complete delivery
-
-**Solution:** Remove the mortgage first or inform the buyer.
+**Alternative:** The Salam sale, with a price paid in advance, a known measure and a known term *(Al-Bukhari 2240)*.
 
 ---
 
-### Case 4: Installment Purchase at a Higher Price
+### Case 2: Cash or in instalments
 
 <div class="scene-box">
 
-Phone price **cash: $1000**
-
-Price **on installment: $1200**
+Price of the phone **in cash: €1,000**. Price **in instalments: €1,200**.
 
 **Question:** Is this usury?
 
 </div>
 
-**Answer:** ✅ **No, it's permissible** — if the price is determined at the time of contract.
+**Answer:** The International Islamic Fiqh Academy (resolution no. 51, 6th session, Jeddah, 1990) decided:
 
-<div class="quote-box">
-
-**📜 What Is Forbidden:**
-
-Saying: "Take it for 1000 cash or 1200 on installment" **without specifying** which one — because this is **two sales in one**.
-
-</div>
+- ✅ the deferred price **may be higher** than the cash price, and both prices may be announced;
+- ❌ but the sale is only valid if both parties **firmly choose** one of the two prices at the time of the contract; concluding while undecided between them is not permitted;
+- ❌ in case of late payment, **no increase** may be imposed on the buyer: that is usury.
 
 ---
 
-### Case 5: Selling What You Don't Own
+### Case 3: The down payment ('urbun)
 
 <div class="scene-box">
 
-**The merchant** promised the customer to sell him goods **tomorrow** when he has **not yet purchased them** from the supplier.
+**Zayd** pays a €5,000 down payment to reserve a €200,000 flat, then gives up the purchase.
 
-**Question:** What is the ruling?
+**Question:** May the seller keep the down payment?
 
 </div>
 
-**Answer:** ❌ **Forbidden** — selling before owning.
-
-**Correct Alternatives:**
-1. **Non-binding promise** — then he buys then he sells
-2. **Salam Contract** — with its conditions
+**Answer:** The International Islamic Fiqh Academy (resolution no. 72, 8th session, Brunei, 1993) ruled the sale with a down payment **permissible** if the waiting period is **limited in time**. The down payment is deducted from the price if the purchase goes ahead, and goes to the seller if the buyer withdraws.
 
 ---
 
-## 💎 Lesson Summary
+## 💎 Lesson summary
 
-| Element | Detail |
-|---------|--------|
-| **Conditions of Contractors** | Sanity, discernment, maturity, free will |
-| **Conditions of Merchandise** | Existence, lawfulness, ownership, deliverability, knowledge |
-| **Conditions of Price** | Knowledge, deliverability, ownership |
-| **Conditions of Formula** | Correspondence, continuity, no suspension |
-| **Effect of Absence** | Nullity, defect, or suspension |
+| Condition | Evidence |
+|-----------|----------|
+| **Conditions bind, except those contrary to the Book of Allah** | Abu Dawud 3594 ; Al-Bukhari 2168 ; Muslim 1504 |
+| **Consent** | An-Nisa 29 |
+| **Maturity** | An-Nisa 6 |
+| **Something permitted** | Al-Bukhari 2236 ; Muslim 1581 ; Abu Dawud 3488 |
+| **Ownership** | Abu Dawud 3503 ; at-Tirmidhi 1232 |
+| **Knowledge of the goods** | Muslim 1513 ; Al-Bukhari 2146, 2143, 1486 |
+| **Salam** | Al-Bukhari 2240 ; Muslim 1604 |
 
 ---
 
-## 🤔 Pause and Reflect
+## 🤔 Pause and reflection
 
 <div class="scene-box">
 
-**Question to Ponder:**
+**Question to ponder:**
 
-If you know the contract you're entering has a **legal defect** but is **legally valid**...
+If the law of your country allows a contract that the Sunna forbids...
 
-**Do you proceed with it?**
+**Will you enter into it?**
 
 </div>
 
 <div class="quote-box">
 
-**📜 Always Remember**
+**📜 Always remember**
 
-- Religious ruling takes precedence over positive law
-- "Muslims are bound by their conditions except one that makes lawful what is unlawful or unlawful what is lawful"
-- Learn the conditions **before** entering into contracts
-- Among the righteous predecessors, some **learned the rules of sale before entering the market**
+"Any condition that is not in the Book of Allah is void, even if there were a hundred conditions." *(Al-Bukhari 2168)*
 
 </div>
 
 ---
 
-**O Lord, increase me in knowledge!** 📖`;
+**My Lord, increase me in knowledge!** 📖`;
