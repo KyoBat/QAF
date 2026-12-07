@@ -1,28 +1,28 @@
 /**
- * Sciences of Hadith - Lesson 004: ترك ما لا يعني
- * Leave What Does Not Concern You - The Excellence of Islam
- * English Content - Scholarly and Qualitative Approach
+ * Hadith Sciences - Lesson 004: إن الله كره لكم قيل وقال
+ * Leave What Does Not Concern You
+ * English Content - Scholarly Approach
  */
 
-export const content = `# 📜 من حسن إسلام المرء تركه ما لا يعنيه — Leave What Does Not Concern You
+export const content = `# 📜 إن الله كره لكم قيل وقال — Leave What Does Not Concern You
 
-> This hadith is a **fundamental principle of spiritual education** (تزكية النفس) and a remedy for the ailments of our era: unhealthy curiosity, meddling, and wasting time.
+> Damascus. Mu'āwiya, who now rules an empire, sends a letter to al-Mughīra ibn Shu'ba, one of the Companions: *"Write to me something you heard from the Prophet ﷺ."* A man who has everything does not ask for treasure, but for a word. Al-Mughīra dictates his answer to his secretary. It fits in one sentence and describes three things that Allah does not like (al-Bukhārī 1477).
 
 ---
 
 ## 📖 Text of the Hadith (متن الحديث)
 
-### 🔷 Arabic Text with Full Tashkil
+### 🔷 Arabic Text
 
-عَنْ **أَبِي هُرَيْرَةَ** رَضِيَ اللهُ عَنْهُ قَالَ: قَالَ رَسُولُ اللهِ ﷺ:
+كَتَبَ مُعَاوِيَةُ إِلَى **الْمُغِيرَةِ بْنِ شُعْبَةَ** رَضِيَ اللهُ عَنْهُمَا: أَنِ اكْتُبْ إِلَيَّ بِشَيْءٍ سَمِعْتَهُ مِنَ النَّبِيِّ ﷺ. فَكَتَبَ إِلَيْهِ: سَمِعْتُ النَّبِيَّ ﷺ يَقُولُ:
 
-**« مِنْ حُسْنِ إِسْلَامِ الْمَرْءِ تَرْكُهُ مَا لَا يَعْنِيهِ »**
+**« إِنَّ اللَّهَ كَرِهَ لَكُمْ ثَلاَثًا قِيلَ وَقَالَ، وَإِضَاعَةَ الْمَالِ، وَكَثْرَةَ السُّؤَالِ »**
 
 ### 🔷 English Translation
 
-On the authority of **Abu Hurayrah** — may Allah be pleased with him — the Messenger of Allah ﷺ said:
+Mu'āwiya wrote to **al-Mughīra ibn Shu'ba**: "Write to me something you heard from the Prophet ﷺ." He wrote back to him: "I heard the Prophet ﷺ say:
 
-**"Part of the excellence of a person's Islam is leaving that which does not concern him."**
+**'Allah has disliked three things for you: "it was said" and "he said", wasting wealth, and asking too many questions.'"**
 
 ---
 
@@ -30,33 +30,29 @@ On the authority of **Abu Hurayrah** — may Allah be pleased with him — the M
 
 | Source | Number | Status |
 |--------|--------|--------|
-| **Jami' At-Tirmidhi** | 2317 | ✔️ Hasan |
-| **Sunan Ibn Majah** | 3976 | ✔️ Hasan |
-| **Muwatta Malik** | 903 (Mursal) | 📌 Supported |
-| **Musnad Ahmad** | 1737 | ✔️ Hasan |
+| **Sahih Al-Bukhari** | 1477 (the letter to Mu'āwiya), 2408, 5975 | ✅ Sahih |
+| **Sahih Muslim** | 593 | ✅ Sahih |
 
-> 💡 Imam An-Nawawi رحمه الله included this hadith among his **40 Hadiths** (n°12), emphasizing that it is one of the foundations of the religion.
+> 💡 **A second witness.** Abū Hurayra reports the same idea, with its positive side: *"Allah is pleased with three things for you and dislikes three things for you. He is pleased that you worship Him without associating anything with Him, and that you hold fast all together to the rope of Allah without dividing. And He dislikes for you 'it was said' and 'he said', asking too many questions and wasting wealth."* — Muslim (1715)
 
 ---
 
-## 🎓 Status of This Hadith (منزلة الحديث)
+## 🎓 Importance of this Hadith (منزلة الحديث)
 
-### 📌 Sayings of the Scholars
+### 📌 What the commentators say
 
-| Scholar | Quote |
-|---------|-------|
-| **Imam An-Nawawi** رحمه الله | *"This hadith is a great foundation among the foundations of character education (الأدب)."* — *Sharh Al-Arba'in* |
-| **Ibn Rajab Al-Hanbali** رحمه الله | *"This hadith is an immense pillar among the pillars of good conduct."* — *Jami' Al-'Ulum wal-Hikam* |
-| **Ibn Abi Zayd Al-Qayrawani** رحمه الله | *"Leaving what does not concern you is part of good Islam."* — *Ar-Risalah* |
-| **Imam Al-Ghazali** رحمه الله | *"Curiosity about what does not concern you is a disease of the heart that distracts from what is essential."* — *Ihya 'Ulum Ad-Din* |
+| Word of the hadith | An-Nawawī's explanation (*Sharḥ Ṣaḥīḥ Muslim*) |
+|--------------------|-----------------------------------------------|
+| **قِيلَ وَقَالَ** | *"It is plunging into people's news and recounting what does not concern us of their situations and their doings."* |
+| **كَثْرَةَ السُّؤَالِ** | Three meanings: multiplying hair-splitting questions about rulings, asking people for their possessions, or **questioning someone about his situation and the details of his affairs** |
+| **إِضَاعَةَ الْمَالِ** | *"Spending it outside its lawful uses and exposing it to loss."* |
 
-### 📌 Why Is This Hadith Fundamental?
+### 📌 Why is this Hadith Fundamental?
 
-1. **Quality criterion** : It establishes a measurable indicator of the quality of one's Islam
-2. **Time protection** : Time is the most precious resource
-3. **Heart purification** : Keeps away from backbiting, rumors, and conflicts
-4. **Social peace** : Preserves relationships and avoids unnecessary tensions
-5. **Spiritual focus** : Allows concentration on one's own worship
+1. **Protecting time**: what does not concern you consumes your time without benefit
+2. **Purifying the heart**: it keeps away from backbiting, rumours and conflicts
+3. **Social peace**: it preserves relationships and avoids needless tension
+4. **Spiritual focus**: it brings each person back to his own worship
 
 ---
 
@@ -66,123 +62,100 @@ On the authority of **Abu Hurayrah** — may Allah be pleased with him — the M
 
 | Arabic Term | Transliteration | Meaning |
 |-------------|-----------------|---------|
-| **مِنْ** | Min | From, part of (partitive) |
-| **حُسْنِ** | Ḥusn | Beauty, excellence |
-| **إِسْلَامِ** | Islām | Islam, submission |
-| **الْمَرْءِ** | al-Mar' | The person, the individual |
-| **تَرْكُهُ** | Tarkuhu | His leaving, abandoning |
-| **مَا لَا يَعْنِيهِ** | mā lā ya'nīhi | What does not concern him |
-
-### 📐 Grammatical Analysis (الإعراب)
-
-| Element | Function | Explanation |
-|---------|----------|-------------|
-| **مِنْ** | حرف جر للتبعيض | Indicates part of a whole |
-| **حُسْنِ** | اسم مجرور | Genitive noun (complement of min) |
-| **إِسْلَامِ** | مضاف إليه | Possessive construction |
-| **الْمَرْءِ** | مضاف إليه ثانٍ | Second possessive complement |
-| **تَرْكُهُ** | مبتدأ مؤخر | Delayed subject of the sentence |
-| **مَا لَا يَعْنِيهِ** | مفعول به | Object of the verbal noun (tark) |
+| **كَرِهَ** | Kariha | He disliked, disapproved |
+| **قِيلَ** | Qīla | "It was said" |
+| **قَالَ** | Qāla | "He said" |
+| **إِضَاعَةَ** | Iḍā'a | Loss, waste |
+| **الْمَالِ** | al-Māl | Money, possessions |
+| **كَثْرَةَ السُّؤَالِ** | Kathrat as-Su'āl | Asking too many questions |
 
 ### 🔎 Linguistic Subtlety
 
-The word **يَعْنِيه** comes from the root **ع-ن-ي** meaning "to occupy someone," "to preoccupy," "to benefit."
+An-Nawawī reports two readings of **قِيلَ وَقَالَ**:
 
-> What **concerns you** (يعنيك) = what you are **responsible** for or **affected** by its outcome.
+| Reading | Analysis |
+|---------|----------|
+| **Two verbs** | قِيلَ: passive verb ("it was said"); قَالَ: past verb ("he said") |
+| **Two nouns** | القِيلُ والقَالُ have the same meaning as القَوْل: "hearsay", as in the verse ﴿ وَمَنْ أَصْدَقُ مِنَ اللَّهِ قِيلًا ﴾ |
+
+> Either way, the image is the same: a conversation made of **what others have said**, with no one sure of it.
 
 ---
 
 ## 📚 Detailed Explanation (الشرح المفصل)
 
-### 🔷 The Apparent Meaning (المعنى الظاهر)
+### 🔷 "It was said, he said"
 
-The Prophet ﷺ establishes a **direct correlation** between:
-- The **quality of a person's Islam** (حُسن إسلامه)
-- Their ability to **leave the unnecessary** (ترك ما لا يعني)
+It is the fuel of empty conversations: *"Do you know what they say about so-and-so?"*, *"Apparently…"*. Nothing in it is useful, and much of it is dangerous: backbiting, rumour, lying (see lesson 3).
 
-> **The more you leave what doesn't concern you → The more beautiful and complete your Islam.**
+### 🔷 Asking too many questions
 
-### 🔷 Benefits Derived (الفوائد المستنبطة)
+An-Nawawī describes very finely the trap of the indiscreet question: the one being asked about his affairs **may not want to answer**.
 
-| # | Lesson | Explanation |
-|---|--------|-------------|
-| 1️⃣ | **Measurable criterion** | Islam has quality indicators, not just presence |
-| 2️⃣ | **Excellence in abandonment** | Sometimes NOT doing is more noble than doing |
-| 3️⃣ | **Time is precious** | What doesn't concern you consumes time without benefit |
-| 4️⃣ | **Protection from sins** | Curiosity leads to backbiting, slander, judgment |
-| 5️⃣ | **Silence is wisdom** | Guarding the tongue is part of excellence |
+| If he answers… | If he lies or dodges… | If he does not answer… |
+|----------------|-----------------------|------------------------|
+| He forces himself | He burdens himself | He seems rude |
 
-### 🔷 What Concerns You vs What Doesn't
+> A simple curious question can thus put the other person in a dead end.
 
-| ✅ What DOES Concern You | ❌ What Does NOT Concern You |
-|-------------------------|---------------------------|
-| Your relationship with Allah (عبادتك) | Others' private sins |
-| Your responsibilities (family, work) | Disputes between third parties |
+### 🔷 Wasting wealth
+
+An-Nawawī gives two reasons: it is a form of **corruption**, and Allah does not love the corrupters; and whoever wastes his wealth ends up **depending on what others possess**.
+
+### 🔷 What Concerns You vs What Does Not
+
+| ✅ What concerns YOU | ❌ What does NOT concern you |
+|---------------------|------------------------------|
+| Your relationship with Allah (عبادتك) | The private sins of others |
+| Your responsibilities (أهلك، عملك) | Disputes between third parties |
 | What you can change | What you cannot influence |
-| Obligations upon you | Details of others' lives |
-| Your preparation for the Hereafter | Rumors and gossip |
-| Your words and actions | What people do with their money |
+| The rights incumbent on you | The details of other people's lives |
+| Your preparation for the Hereafter | Rumours and gossip |
+| Your words and deeds | What people do with their money |
 
 ---
 
-## 🕌 Scholarly Opinions (آراء المذاهب)
-
-### Position on Curiosity and Meddling
-
-| Madhab | Position | Reference |
-|--------|----------|-----------|
-| 🟢 **Hanafi** | Meddling in others' private affairs is blameworthy | *Radd Al-Muhtar* |
-| 🟡 **Maliki** | Part of the signs of complete Islam (من تمام الإسلام) | *Al-Jami' li-Ibn Abi Zayd* |
-| 🔵 **Shafi'i** | What doesn't benefit you in dunya or akhira, leave it | *Al-Majmu'* |
-| 🟣 **Hanbali** | This hadith is a pillar in character refinement | *Jami' Al-'Ulum wal-Hikam* |
-
-> **Consensus (إجماع)** : Scholars agree that this hadith establishes a principle of excellence, not merely a recommendation.
-
----
-
-## 📖 Supporting Proofs (الشواهد)
+## 📌 Supporting Evidence (الشواهد)
 
 ### From the Quran (من القرآن)
 
-#### 1. The Prohibition of Spying
+#### 1. The prohibition of spying
 
 > **﴿ وَلَا تَجَسَّسُوا وَلَا يَغْتَب بَّعْضُكُم بَعْضًا ﴾**
 >
-> *"And do not spy, nor backbite one another."*
+> *"And do not spy or backbite each other."*
 >
-> — **[Al-Hujurat: 12]**
+> — **[Al-Hujurat : 12]**
 
-#### 2. The Servants of the Most Merciful
+#### 2. The servants of the Most Merciful
 
 > **﴿ وَإِذَا مَرُّوا بِاللَّغْوِ مَرُّوا كِرَامًا ﴾**
 >
-> *"And when they pass by ill speech, they pass by with dignity."*
+> *"and when they pass near ill speech, they pass by with dignity."*
 >
-> — **[Al-Furqan: 72]**
+> — **[Al-Furqan : 72]**
 
-#### 3. The Successful Believers
+#### 3. The successful believers
 
 > **﴿ وَالَّذِينَ هُمْ عَنِ اللَّغْوِ مُعْرِضُونَ ﴾**
 >
-> *"And those who turn away from ill speech."*
+> *"And they who turn away from ill speech"*
 >
-> — **[Al-Mu'minun: 3]**
+> — **[Al-Mu'minun : 3]**
 
-### From the Sunnah (من السنة)
+### From the Sunna (من السنة)
 
-#### Hadith on Guarding the Tongue
+#### Hadith on guarding the tongue
 
-> **« مَنْ كَانَ يُؤْمِنُ بِاللَّهِ وَالْيَوْمِ الْآخِرِ فَلْيَقُلْ خَيْرًا أَوْ لِيَصْمُتْ »**
+> **« مَنْ كَانَ يُؤْمِنُ بِاللَّهِ وَالْيَوْمِ الآخِرِ فَلْيَقُلْ خَيْرًا أَوْ لِيَصْمُتْ »**
 >
-> *"Whoever believes in Allah and the Last Day, let him speak good or remain silent."*
+> *"Whoever believes in Allah and the Last Day, let him speak good or keep silent."*
 >
 > — **[Al-Bukhari (6018) and Muslim (47)]**
 
-#### Hadith on the Weight of Words
+#### Hadith on weighed words
 
-> **« إِنَّ الْعَبْدَ لَيَتَكَلَّمُ بِالْكَلِمَةِ مَا يَتَبَيَّنُ فِيهَا، يَزِلُّ بِهَا فِي النَّارِ أَبْعَدَ مِمَّا بَيْنَ الْمَشْرِقِ وَالْمَغْرِبِ »**
->
-> *"A servant may utter a word without giving it much thought, by which he falls into the Fire farther than the distance between East and West."*
+> *"The servant utters a word without weighing its consequences, and it makes him slip into the Fire farther than the distance between the East and the West."*
 >
 > — **[Al-Bukhari (6477) and Muslim (2988)]**
 
@@ -192,111 +165,106 @@ The Prophet ﷺ establishes a **direct correlation** between:
 
 ### 📱 Social Media
 
-| Situation | ❌ Without Applying the Hadith | ✅ With Applying the Hadith |
-|-----------|-------------------------------|----------------------------|
-| **Strangers' profiles** | Scrolling and stalking for hours | Limit time, follow beneficial content |
-| **Viral controversies** | Engage, comment, debate | Ignore and move on |
-| **Others' private lives** | Search for information, ask questions | Respect their privacy |
-| **Celebrity drama** | Follow every detail | Turn away completely |
+| Situation | ❌ Without Applying the Hadith | ✅ Applying the Hadith |
+|-----------|-------------------------------|------------------------|
+| **Strangers' profiles** | Scrolling and stalking for hours | Limiting one's time, following what is useful |
+| **Viral controversies** | Getting involved, commenting, arguing | Ignoring and moving on |
+| **Other people's private lives** | Searching for information, asking questions | Respecting their privacy |
+| **Celebrity drama** | Following every detail | Turning away completely |
 
 ### 💬 In Conversations
 
-| Problematic Expression | Pious Alternative |
-|------------------------|-------------------|
+| Problematic Expression | Alternative |
+|------------------------|-------------|
 | "Did you hear what happened to so-and-so?" | Silence or change the subject |
-| "Why do you think he did that?" | "That's not my concern" |
-| "Do you know how much he earns?" | "That's not my business" |
+| "Why do you think he did that?" | "It's none of my business" |
+| "Do you know how much he earns?" | "That's not my affair" |
 | "What's his wife like?" | "May Allah bless them" |
 
 ### 📲 WhatsApp Groups
 
 | Type of Message | Action |
 |-----------------|--------|
-| Someone shares gossip | Don't respond, don't react |
-| Debate that doesn't concern you | Silence or quietly leave |
-| Nosy questions about someone | "That doesn't concern me" |
-| Screenshots of private conversations | Don't look, don't share |
+| Someone shares gossip | Do not reply, do not react |
+| A debate that does not concern you | Silence or leave discreetly |
+| Indiscreet questions about someone | "It doesn't concern me" |
+| Screenshots of private conversations | Do not look, do not share |
 
-### 🏢 At Work / In Family
+### 🏢 At Work / In the Family
 
-| Situation | Application of the Hadith |
-|-----------|--------------------------|
-| Two colleagues are arguing | Don't get involved unless it's your role |
-| Rumors about a manager | Don't listen, don't spread |
-| A relative's marital problems | Don't seek details |
-| A cousin's life choices | Respect without judging |
+| Situation | Applying the Hadith |
+|-----------|---------------------|
+| Two colleagues are arguing | Do not get involved unless it is your role |
+| Rumours about a superior | Do not listen, do not spread |
+| A relative's marital problems | Do not seek the details |
+| Purchases and spending | Ask whether the expense has a legitimate use |
 
 ---
 
-## ⚠️ Errors to Avoid (المحاذير)
+## ⚠️ Mistakes to Avoid (المحاذير)
 
 ### 🚨 False Justifications
 
-| Excuse | Response |
-|--------|----------|
-| **"I just want to know"** | Curiosity is not a valid justification |
-| **"It's to give advice"** | Unsolicited advice isn't always welcome |
-| **"Everyone is talking about it"** | The majority doing wrong doesn't make it right |
-| **"I'm worried about him"** | Sincere concern doesn't go through gossip |
+| Excuse | Answer |
+|--------|--------|
+| **"I just want to know"** | Curiosity is not a sufficient reason |
+| **"It's to give advice"** | Advice does not need the details of private life |
+| **"Everyone is talking about it"** | Numbers do not make "they say" any truer |
+| **"I'm worried about him"** | Sincere concern goes through him, not through others |
 
-### 🔴 When Silence is Dangerous
+### 🔴 When keeping silent would be a fault
 
-**Caution**: This hadith does not mean ignoring injustice or abandoning enjoining good and forbidding evil.
+**Beware**: this hadith does not mean ignoring injustice or abandoning enjoining good.
 
-| What to Distinguish | Ruling |
-|---------------------|--------|
-| **Blameworthy curiosity** | ❌ Forbidden |
-| **Unsolicited meddling** | ❌ Forbidden |
-| **Sincere advice to a close one** | ✅ Recommended |
-| **Enjoining good, forbidding evil** | ✅ Obligatory when conditions are met |
-| **Defending the oppressed** | ✅ Obligatory |
+| What must be distinguished | Ruling |
+|---------------------------|--------|
+| **Curiosity about people's lives** | ❌ Disliked by Allah ("it was said, he said") |
+| **Indiscreet question** | ❌ It embarrasses the other person |
+| **Sincere advice to a relative** | ✅ "The religion is sincere advice" (see lesson 10) |
+| **Defending the oppressed** | ✅ "Help your brother, whether he is an oppressor or oppressed" (al-Bukhārī 2444) |
 
 ---
 
 ## ❓ Frequently Asked Questions
 
-### "How do I know if something concerns me?"
+### "How do I know whether something concerns me?"
 
-**Simple rule**: Ask yourself 3 questions:
+**Simple rule**: ask yourself 3 questions:
 
-| Question | If YES → Concerns you | If NO → Doesn't concern you |
-|----------|----------------------|---------------------------|
+| Question | If YES → It concerns you | If NO → It does not concern you |
+|----------|-------------------------|-------------------------------|
 | Am I responsible for it before Allah? | ✅ | ❌ |
 | Can I improve the situation? | ✅ | ❌ |
-| Was my opinion requested? | ✅ | ❌ |
+| Was my opinion asked for? | ✅ | ❌ |
 
-### "What about the right to information?"
+### "Is every question blameworthy?"
 
-Islam distinguishes:
-- **Beneficial knowledge** (علم نافع) → Encouraged
-- **Idle curiosity** (فضول) → To be left
-- **Harmful information** (غيبة، نميمة) → Forbidden
+**No.** The hadith targets **too many** questions. Asking a question to learn one's religion is required: *"So ask the people of the message if you do not know."* [An-Nahl : 43]. What is targeted is the pointless hair-splitting question, asking for money, and the indiscreet question.
 
-### "How do I gradually leave curiosity?"
+### "How can I let go gradually?"
 
 | Step | Action |
 |------|--------|
-| 1️⃣ | **Awareness**: Note every time you meddle in what doesn't concern you |
-| 2️⃣ | **Reframe**: When you want to ask a nosy question, ask yourself "why?" |
-| 3️⃣ | **Replace**: Fill that time with dhikr or beneficial reading |
-| 4️⃣ | **Persist**: Habits take 40 days to form |
+| 1️⃣ | **Notice**: note each time you meddle in what does not concern you |
+| 2️⃣ | **Ask yourself why** before asking an indiscreet question |
+| 3️⃣ | **Replace** that time with dhikr or useful reading |
 
 ---
 
-## 🎯 Practical Action
+## 🎯 Concrete Action
 
-### 📌 Weekly Challenge
+### 📌 Challenge of the Week
 
-**For 7 days, before every word or action concerning someone else:**
+**For 7 days, before every word about someone else:**
 
-> Ask yourself: **"Does this really concern me?"**
+> Ask yourself: **"Do I know it is true, and does it concern me?"**
 
 If the answer is **NO** → **SILENCE** 🤫
 
 ### 📝 Personal Counter
 
-| Day | ✅ Times I held my tongue | ❌ Times I spoke unnecessarily |
-|-----|--------------------------|-------------------------------|
+| Day | ✅ Times I held my tongue | ❌ Times I spoke needlessly |
+|-----|---------------------------|-----------------------------|
 | Monday | | |
 | Tuesday | | |
 | Wednesday | | |
@@ -305,43 +273,33 @@ If the answer is **NO** → **SILENCE** 🤫
 | Saturday | | |
 | Sunday | | |
 
-### 📝 Supplication
-
-> **اللَّهُمَّ اشْغَلْنِي بِمَا يَعْنِينِي وَاصْرِفْنِي عَمَّا لَا يَخُصُّنِي وَارْزُقْنِي حُسْنَ الْإِسْلَامِ**
->
-> *"O Allah, occupy me with what concerns me, turn me away from what doesn't, and grant me excellence in Islam."*
-
 ---
 
 ## 📝 Summary of Key Points
 
 | # | Key Point |
 |---|-----------|
-| 1️⃣ | The quality of your Islam is measured by your ability to leave the unnecessary |
-| 2️⃣ | What doesn't concern you = others' private lives, gossip, disputes that don't involve you |
-| 3️⃣ | Benefits: inner peace, preserved time, better relationships, spiritual focus |
-| 4️⃣ | Exception: intervene for good if it's your role and responsibility |
-| 5️⃣ | Social media = maximum danger zone for this hadith |
-| 6️⃣ | Silence is often the best and most noble response |
+| 1️⃣ | Allah dislikes for us "it was said, he said", wasting wealth and too many questions |
+| 2️⃣ | "It was said, he said" = plunging into people's news and what does not concern us |
+| 3️⃣ | An indiscreet question embarrasses the other person |
+| 4️⃣ | Exception: advising and defending the oppressed remain a duty |
+| 5️⃣ | Social media is the favourite ground of "they say" |
 
 ---
 
 ## 📚 Sources and References
 
-| Book | Author |
+| Work | Author |
 |------|--------|
-| **Jami' At-Tirmidhi** | Imam At-Tirmidhi |
-| **Sunan Ibn Majah** | Imam Ibn Majah |
-| **Jami' Al-'Ulum wal-Hikam** | Ibn Rajab Al-Hanbali |
-| **Sharh Al-Arba'in An-Nawawiyyah** | Imam An-Nawawi |
-| **Ihya 'Ulum Ad-Din** | Imam Al-Ghazali |
-| **Ar-Risalah** | Ibn Abi Zayd Al-Qayrawani |
+| **Sahih Al-Bukhari** — no. 1477 | Imam Al-Bukhari |
+| **Sahih Muslim** — no. 593 and 1715 | Imam Muslim |
+| **Sharh Sahih Muslim** | Imam An-Nawawi |
 
 ---
 
 **والله أعلم**
 
-*O Allah, occupy us with what concerns us and turn us away from what doesn't.*
+*O Allah, occupy us with what concerns us and turn us away from what does not concern us.*
 
 **اللَّهُمَّ اشْغَلْنَا بِمَا يَعْنِينَا وَاصْرِفْنَا عَمَّا لَا يَخُصُّنَا**
 `;

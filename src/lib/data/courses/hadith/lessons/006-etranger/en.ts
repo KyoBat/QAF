@@ -1,70 +1,65 @@
 /**
- * Sciences du Hadith - Lesson 006: كن في الدنيا كأنك غريب
- * Be in This World Like a Stranger - Detachment from Dunya
- * English Content - Scholarly Approach and Quality References
+ * Hadith Sciences - Lesson 006: كن في الدنيا كأنك غريب
+ * Be in this World as a Stranger - Detachment from the Dunya
+ * English Content - Scholarly Approach
  */
 
-export const content = `# 📜 كُنْ فِي الدُّنْيَا كَأَنَّكَ غَرِيبٌ — Be in This World Like a Stranger
+export const content = `# 📜 كن في الدنيا كأنك غريب — Be in this World as a Stranger
 
-> This hadith is a **foundation for spiritual detachment** (Zuhd) and a remedy against the materialism of our era. It teaches the proper relationship with this world without rejecting it.
+> 'Abd Allāh ibn 'Umar is still a young man. One day, the Prophet ﷺ takes him **by the shoulder**, looks at him, and entrusts him with a sentence. Ibn 'Umar will never forget it. Years later, having become one of the great scholars of Medina, he still repeats it in his own words: *"When evening comes, do not wait for the morning…"* (al-Bukhārī 6416).
 
 ---
 
 ## 📖 Text of the Hadith (متن الحديث)
 
-### 🔷 Arabic Text with Full Tashkil
+### 🔷 Arabic Text
 
-عَنْ **عَبْدِ اللهِ بْنِ عُمَرَ** رَضِيَ اللهُ عَنْهُمَا قَالَ: أَخَذَ رَسُولُ اللهِ ﷺ بِمَنْكِبِي فَقَالَ:
+عَنْ **عَبْدِ اللهِ بْنِ عُمَرَ** رَضِيَ اللهُ عَنْهُمَا قَالَ: أَخَذَ رَسُولُ اللَّهِ ﷺ بِمَنْكِبِي فَقَالَ:
 
 **« كُنْ فِي الدُّنْيَا كَأَنَّكَ غَرِيبٌ، أَوْ عَابِرُ سَبِيلٍ »**
 
-وَكَانَ ابْنُ عُمَرَ رَضِيَ اللهُ عَنْهُمَا يَقُولُ:
+وَكَانَ ابْنُ عُمَرَ يَقُولُ:
 
-**« إِذَا أَمْسَيْتَ فَلَا تَنْتَظِرِ الصَّبَاحَ، وَإِذَا أَصْبَحْتَ فَلَا تَنْتَظِرِ الْمَسَاءَ، وَخُذْ مِنْ صِحَّتِكَ لِمَرَضِكَ، وَمِنْ حَيَاتِكَ لِمَوْتِكَ »**
+**« إِذَا أَمْسَيْتَ فَلاَ تَنْتَظِرِ الصَّبَاحَ، وَإِذَا أَصْبَحْتَ فَلاَ تَنْتَظِرِ الْمَسَاءَ، وَخُذْ مِنْ صِحَّتِكَ لِمَرَضِكَ، وَمِنْ حَيَاتِكَ لِمَوْتِكَ »**
 
 ### 🔷 English Translation
 
-On the authority of **Abdullah ibn 'Umar** — may Allah be pleased with them both — who said: The Messenger of Allah ﷺ took hold of my shoulder and said:
+On the authority of **'Abd Allāh ibn 'Umar** — may Allah be pleased with them both —: The Messenger of Allah ﷺ took me by the shoulder and said:
 
-**"Be in this world as if you were a stranger or a traveler passing through."**
+**"Be in this world as though you were a stranger, or a traveller passing through."**
 
-And Ibn 'Umar — may Allah be pleased with him — used to say:
+And Ibn 'Umar used to say:
 
-**"When evening comes, do not expect to see the morning, and when morning comes, do not expect to see the evening. Take from your health for your sickness, and from your life for your death."**
+**"When evening comes, do not wait for the morning; and when morning comes, do not wait for the evening. Take from your health for your illness, and from your life for your death."**
 
 ---
 
-### 📚 Source References (التخريج)
+### 📚 References (التخريج)
 
-| Source | Number | Ruling |
+| Source | Number | Status |
 |--------|--------|--------|
 | **Sahih Al-Bukhari** | 6416 | ✅ Sahih |
-| **Sunan At-Tirmidhi** | 2333 | ✅ Sahih |
-| **Musnad Ahmad** | 4764 | ✅ Sahih |
-| **Shu'ab Al-Iman** | Al-Bayhaqi, 10248 | ✅ Sahih |
 
-> 💡 Imam An-Nawawi رحمه الله included this hadith in his **Forty Hadiths** (hadith #40), placing it as the perfect conclusion to his collection.
+> 💡 Imam An-Nawawi رحمه الله placed this hadith in his **40 Hadiths** (no. 40).
 
 ---
 
-## 🎓 Importance of This Hadith (منزلة الحديث)
+## 🎓 Importance of this Hadith (منزلة الحديث)
 
-### 📌 Scholarly Statements
+### 📌 Statements of the Scholars
 
-| Scholar | Statement |
-|---------|-----------|
-| **Imam An-Nawawi** رحمه الله | *"This hadith is a foundation for short hope (قصر الأمل) and detachment from the world."* — *Sharh Al-Arba'in* |
-| **Ibn Rajab Al-Hanbali** رحمه الله | *"This hadith contains comprehensive advice for the believer's life in this world."* — *Jami' Al-'Ulum wal-Hikam* |
-| **Ibn Al-Qayyim** رحمه الله | *"The heart of the stranger is always turned toward his homeland, and the believer's homeland is Paradise."* — *Madarij As-Salikin* |
-| **Al-Fudayl ibn 'Iyad** رحمه الله | *"Detachment is not about prohibiting what is lawful, but about the heart not being attached to what is in the hand."* |
+| Scholar | What he said | Where to read it |
+|---------|--------------|------------------|
+| **Ibn Rajab Al-Hanbali** رحمه الله | *"This hadith is a foundation of short hope in this world: the believer should not take this world as his homeland and dwelling, settling into it at ease. He should be in it as though on the wing of a journey, preparing his baggage for departure."* | *Jāmi' al-'Ulūm wa-l-Ḥikam* |
+| **'Alī ibn Abī Ṭālib** رضي الله عنه | *"This world has departed, turning its back, and the Hereafter has departed, coming forward, and each of them has its children. Be children of the Hereafter, and do not be children of this world. Today there is action without reckoning; tomorrow, reckoning without action."* | Quoted by al-Bukhārī in his Ṣaḥīḥ (Book of Softening of Hearts) |
 
-### 📌 Why Is This Hadith Fundamental?
+### 📌 Why is this Hadith Fundamental?
 
-1. **Remedy for materialism**: In an age of excessive consumption
-2. **Proper view of dunya**: Neither total rejection nor excessive attachment
-3. **Preparation for death**: Live each day as if it were your last
-4. **Inner freedom**: Liberation from the slavery of possessions
-5. **Focus on the Hereafter**: Keep the ultimate goal in sight
+1. **Remedy for materialism**: in the era of excessive consumption
+2. **Right view of the dunya**: neither total rejection nor excessive attachment
+3. **Preparing for death**: not putting off good
+4. **Inner freedom**: freeing oneself from enslavement to possessions
+5. **Focus on the Hereafter**: keeping the final goal in view
 
 ---
 
@@ -75,85 +70,69 @@ And Ibn 'Umar — may Allah be pleased with him — used to say:
 | Arabic Term | Transliteration | Meaning |
 |-------------|-----------------|---------|
 | **كُنْ** | Kun | Be (imperative) |
-| **الدُّنْيَا** | ad-Dunyā | This worldly life |
-| **كَأَنَّكَ** | Ka'annaka | As if you were |
-| **غَرِيبٌ** | Gharīb | Stranger, foreigner |
-| **عَابِرُ سَبِيلٍ** | 'Ābiru Sabīl | Traveler, wayfarer |
+| **الدُّنْيَا** | ad-Dunyā | This lower world |
+| **كَأَنَّكَ** | Ka'annaka | As though you were |
+| **غَرِيبٌ** | Gharīb | Stranger |
+| **عَابِرُ سَبِيلٍ** | 'Ābiru Sabīl | Traveller passing through |
 | **مَنْكِبِي** | Mankibī | My shoulder |
 
 ### 📐 Grammatical Analysis (الإعراب)
 
 | Element | Function | Explanation |
 |---------|----------|-------------|
-| **كُنْ** | فعل أمر ناقص | Imperative of كان (deficient verb) |
-| **فِي الدُّنْيَا** | جار ومجرور (خبر كن) | Predicate of كن |
-| **كَأَنَّكَ** | حرف تشبيه + اسم | Particle of comparison + noun |
+| **كُنْ** | فعل أمر ناقص | Imperative of كان |
+| **كَأَنَّكَ** | كأنّ حرف تشبيه، والكاف اسمها | Particle of comparison + its subject |
 | **غَرِيبٌ** | خبر كأن | Predicate of كأن |
-| **عَابِرُ سَبِيلٍ** | معطوف على غريب | Coordinated to غريب |
+| **عَابِرُ سَبِيلٍ** | معطوف على غريب | Coordinated with غريب |
 
-### 🔎 Linguistic Subtlety
+### 🔎 Linguistic Subtlety: "or" rather than "and"
 
-The Prophet ﷺ used **أَوْ** (or) and not **وَ** (and), indicating a gradation:
+Ibn Ḥajar reports in *Fatḥ al-Bārī* the analysis of aṭ-Ṭībī: the **أَوْ** here does not express doubt; it is best understood as **"or rather"**. The Prophet ﷺ first compares the believer to **the stranger**, then **rises one degree** to **the traveller passing through**:
 
-> **The stranger** (gharīb) is less detached than **the traveler** ('ābiru sabīl).
-
-The stranger may stay for a while, but the traveler only passes through.
+| Image | Difference |
+|-------|------------|
+| **The stranger (غَرِيب)** | He may settle for a while in the land where he is a stranger |
+| **The traveller (عَابِرُ سَبِيل)** | He is on the way to a distant land: he does not stop for a moment |
 
 ---
 
 ## 📚 Detailed Explanation (الشرح المفصل)
 
-### 📌 The Prophet's Gesture ﷺ
+### 🔷 The Gesture of the Prophet ﷺ
 
-The Prophet ﷺ took Ibn 'Umar by the shoulder (أَخَذَ بِمَنْكِبِي). This gesture indicates:
+The Prophet ﷺ took Ibn 'Umar by the shoulder (أَخَذَ بِمَنْكِبِي). This gesture shows:
 
-| Significance | Explanation |
-|--------------|-------------|
-| **Importance** | This advice is of utmost importance |
+| Meaning | Explanation |
+|---------|-------------|
+| **Importance** | This advice is essential |
 | **Affection** | Closeness and kindness |
-| **Attention** | "Listen carefully to what I am about to say" |
-| **Transmission** | Like a father to his son |
+| **Attention** | "Listen carefully to what I am going to tell you" |
 
-### 📌 The Two Images
+### 🔷 The Two States of the Believer according to Ibn Rajab
 
-| Image | Characteristics | Application |
-|-------|-----------------|-------------|
-| **The Stranger (غَرِيب)** | Unknown to people, no attachments, nostalgic for homeland | The believer is nostalgic for Paradise |
-| **The Traveler (عَابِرُ سَبِيل)** | Does not settle, takes only essentials, always moving | The believer does not attach to dunya |
+| State | Description |
+|-------|-------------|
+| **The resident stranger** | He lives in a land that is not his own; his heart remains attached to his homeland, and his concern is to prepare his return |
+| **The traveller who does not stop** | Night and day, he walks towards the place where he will settle |
 
 ### 🔷 Ibn 'Umar's Commentary
 
-| Advice | Deep Meaning |
-|--------|--------------|
-| **"Do not expect the morning"** | Death may come tonight |
-| **"Do not expect the evening"** | Death may come today |
-| **"Take from your health for your sickness"** | Use your strength for worship before illness |
-| **"Take from your life for your death"** | Prepare to meet Allah now |
+| Advice | Meaning |
+|--------|---------|
+| **"Do not wait for the morning"** | Do not count on tomorrow to do good |
+| **"Do not wait for the evening"** | Do not put off until later in the day |
+| **"Take from your health for your illness"** | Act while you have the strength |
+| **"Take from your life for your death"** | Prepare your meeting with Allah now |
 
-### 🔷 Derived Benefits (الفوائد المستنبطة)
+### 🔷 Lessons Drawn (الفوائد المستنبطة)
 
-| # | Benefit | Explanation |
-|---|---------|-------------|
-| 1️⃣ | **Dunya is temporary** | We are just passing through |
-| 2️⃣ | **Detachment is in the heart** | Own without being owned |
-| 3️⃣ | **Live each day fully** | As if it were your last |
-| 4️⃣ | **Prepare for the Hereafter** | Our true homeland is Paradise |
-| 5️⃣ | **Short hope (قصر الأمل)** | Do not postpone good deeds |
-
----
-
-## 🕌 Positions of the Madhahib (آراء المذاهب)
-
-### Position on Zuhd (Detachment)
-
-| Madhab | Position | Reference |
-|--------|----------|-----------|
-| 🟢 **Hanafi** | Zuhd is in the heart, not in appearance | *Al-Hidayah* |
-| 🟡 **Maliki** | Detachment does not prohibit lawful goods | *Al-Mudawwana* |
-| 🔵 **Shafi'i** | Zuhd is not rejoicing in what you have nor grieving over what you lost | *Al-Umm* |
-| 🟣 **Hanbali** | It is abandoning what does not benefit in the Hereafter | *Madarij As-Salikin* |
-
-> **Definition of Zuhd according to scholars**: It is NOT rejecting everything, but not letting dunya occupy the heart.
+| # | Lesson | Explanation |
+|---|--------|-------------|
+| 1️⃣ | **The dunya is temporary** | We are only passing through |
+| 2️⃣ | **The heart must be detached** | Possessing without being possessed |
+| 3️⃣ | **Not putting off until tomorrow** | As Ibn 'Umar says |
+| 4️⃣ | **Preparing for the Hereafter** | The true abode is elsewhere |
+| 5️⃣ | **Short hope (قصر الأمل)** | Not postponing good deeds |
 
 ---
 
@@ -161,47 +140,49 @@ The Prophet ﷺ took Ibn 'Umar by the shoulder (أَخَذَ بِمَنْكِب�
 
 ### From the Quran (من القرآن)
 
-#### 1. The Nature of Dunya
+#### 1. The nature of the dunya
 
 > **﴿ اعْلَمُوا أَنَّمَا الْحَيَاةُ الدُّنْيَا لَعِبٌ وَلَهْوٌ وَزِينَةٌ وَتَفَاخُرٌ بَيْنَكُمْ ﴾**
 >
-> *"Know that the life of this world is but amusement and diversion and adornment and boasting among yourselves."*
+> *"Know that the life of this world is but amusement and diversion and adornment and boasting to one another"*
 >
-> — **[Al-Hadid: 20]**
+> — **[Al-Hadid : 20]**
 
-#### 2. The Deceptive Enjoyment
+#### 2. The home of settlement
 
-> **﴿ وَمَا الْحَيَاةُ الدُّنْيَا إِلَّا مَتَاعُ الْغُرُورِ ﴾**
+> **﴿ يَا قَوْمِ إِنَّمَا هَٰذِهِ الْحَيَاةُ الدُّنْيَا مَتَاعٌ وَإِنَّ الْآخِرَةَ هِيَ دَارُ الْقَرَارِ ﴾**
 >
-> *"And the life of this world is nothing but the enjoyment of delusion."*
+> *"O my people, this worldly life is only [temporary] enjoyment, and indeed, the Hereafter - that is the home of [permanent] settlement."*
 >
-> — **[Al-Hadid: 20]**
+> — **[Ghafir : 39]**
 
-#### 3. The Hereafter is Better
+#### 3. The Hereafter is better
 
 > **﴿ وَالْآخِرَةُ خَيْرٌ وَأَبْقَىٰ ﴾**
 >
-> *"While the Hereafter is better and more lasting."*
+> *"While the Hereafter is better and more enduring."*
 >
-> — **[Al-A'la: 17]**
+> — **[Al-A'la : 17]**
 
-### From the Sunnah (من السنة)
+### From the Sunna (من السنة)
 
-#### Hadith of the Rider Under a Tree
+#### The marks of the mat
 
-> **« مَا لِي وَلِلدُّنْيَا، مَا أَنَا فِي الدُّنْيَا إِلَّا كَرَاكِبٍ اسْتَظَلَّ تَحْتَ شَجَرَةٍ، ثُمَّ رَاحَ وَتَرَكَهَا »**
+'Abd Allāh ibn Mas'ūd relates: the Prophet ﷺ slept on a mat and got up with its marks imprinted on his side. *"Messenger of Allah, what if we made you a mattress?"* He replied:
+
+> **« مَا لِي وَمَا لِلدُّنْيَا مَا أَنَا فِي الدُّنْيَا إِلاَّ كَرَاكِبٍ اسْتَظَلَّ تَحْتَ شَجَرَةٍ ثُمَّ رَاحَ وَتَرَكَهَا »**
 >
-> *"What have I to do with this world? I am in this world like a rider who seeks shade under a tree, then moves on and leaves it."*
+> *"What have I to do with this world? I am in this world only like a rider who took shade under a tree, then went on and left it."*
 >
 > — **[At-Tirmidhi (2377) and Ibn Majah (4109)]**
 
-#### Hadith of the Five Before Five
+#### The tears of 'Umar
 
-> **« اغْتَنِمْ خَمْسًا قَبْلَ خَمْسٍ: شَبَابَكَ قَبْلَ هَرَمِكَ، وَصِحَّتَكَ قَبْلَ سَقَمِكَ، وَغِنَاكَ قَبْلَ فَقْرِكَ، وَفَرَاغَكَ قَبْلَ شُغْلِكَ، وَحَيَاتَكَ قَبْلَ مَوْتِكَ »**
+One day 'Umar entered upon the Prophet ﷺ. He saw him lying on a mat, its marks on his side, with a leather pillow stuffed with fibre for a cushion. 'Umar wept: *"Messenger of Allah, Chosroes and Caesar live in what you know, and you are the Messenger of Allah!"* He replied:
+
+> *"Are you not content that they have this world, and we the Hereafter?"*
 >
-> *"Take advantage of five before five: your youth before your old age, your health before your sickness, your wealth before your poverty, your free time before your occupation, and your life before your death."*
->
-> — **[Al-Hakim, authenticated by Al-Albani]**
+> — **[Al-Bukhari (4913) and Muslim (1479)]**
 
 ---
 
@@ -209,54 +190,55 @@ The Prophet ﷺ took Ibn 'Umar by the shoulder (أَخَذَ بِمَنْكِب�
 
 ### 📱 Facing Modern Materialism
 
-| Situation | ❌ Excessive Attachment | ✅ Stranger's Attitude |
-|-----------|------------------------|------------------------|
-| **Latest iPhone** | Waiting hours in line, going into debt | Using what is sufficient, without obsession |
-| **Black Friday** | Buying unnecessary items "because it's on sale" | Buying only what is needed |
-| **Social Media** | Being a slave to likes and followers | Using moderately for good |
-| **Career** | Sacrificing family and health for success | Working honorably, without losing what matters |
+| Situation | ❌ Excessive Attachment | ✅ The Stranger's Attitude |
+|-----------|------------------------|---------------------------|
+| **Latest smartphone** | Waiting for hours, going into debt | Using what suffices, without obsession |
+| **Black Friday** | Buying the useless because "it's on sale" | Buying only what is necessary |
+| **Social media** | Being a slave to likes and followers | Using it moderately for good |
+| **Career** | Sacrificing family and health for success | Working with dignity, without losing what matters |
 
 ### 🏠 In Daily Life
 
 | Area | Excessive Attachment | Healthy Detachment |
-|------|---------------------|-------------------|
+|------|---------------------|--------------------|
 | **Home** | Excessive decoration, never satisfied | A comfortable, functional home |
-| **Car** | Latest model, huge debt | What meets the need |
-| **Clothes** | Brands, fashion, collecting | Decent, sufficient clothing |
-| **Food** | Waste, excess | Eating to live, not living to eat |
+| **Car** | Latest model, huge loan | What meets the need |
+| **Clothes** | Brands, fashion, collections | Decent, sufficient clothing |
+| **Food** | Waste, excess | Eating without waste |
 
-### 💔 What This Hadith Does NOT Mean
+### 💔 What this Hadith is NOT
+
+Three men once came to ask the wives of the Prophet ﷺ about his worship. Finding it little, they decided: one would pray all night, the other would fast without stopping, the third would never marry. The Prophet ﷺ came to them: *"By Allah, I am the one among you who fears Allah most. But I fast and break my fast, I pray and I sleep, and I marry women. Whoever turns away from my Sunna is not of me."* — al-Bukhārī (5063)
 
 | False Interpretation | Truth |
-|---------------------|-------|
-| "Don't work" | The Prophet ﷺ worked and encouraged work |
-| "Don't marry" | Marriage is a strongly recommended Sunnah |
-| "Live in poverty" | Lawful wealth is not forbidden |
-| "Don't enjoy anything" | Lawful pleasures are permitted |
+|----------------------|-------|
+| "Don't work" | The Prophet ﷺ tended sheep for the people of Mecca (al-Bukhārī 2262) |
+| "Don't marry" | *"I marry women…"* (al-Bukhārī 5063) |
+| "Live in poverty" | 'Uthmān equipped an entire army from his wealth (al-Bukhārī 2778) |
+| "Enjoy nothing" | The Prophet ﷺ fasted and broke his fast, prayed and slept |
 
-> **The hadith speaks about the HEART, not the external lifestyle.**
+> **The hadith speaks of the HEART, not of a lifestyle that rejects the lawful.**
 
 ---
 
-## ⚠️ Pitfalls to Avoid (المحاذير)
+## ⚠️ Mistakes to Avoid (المحاذير)
 
 ### 🚨 Extremes to Avoid
 
 | Extreme | Problem | Balance |
 |---------|---------|---------|
-| **Monasticism (Rahbaniyyah)** | Forbidden in Islam, rejects the lawful | Enjoy the lawful without attachment |
-| **Materialism** | The heart becomes enslaved to dunya | Own without being owned |
-| **Neglecting responsibilities** | Under the pretext of zuhd | Work, provide for your family |
-| **Constant sadness** | Thinking detachment = depression | The believer is joyful but not attached |
+| **Monasticism** | Turns away from the Sunna (al-Bukhārī 5063) | Enjoying the lawful without attachment |
+| **Materialism** | The heart is a slave to the dunya | Possessing without being possessed |
+| **Neglecting one's responsibilities** | Under the pretext of detachment | Working, providing for one's family |
 
 ### 🔴 Signs of Excessive Attachment
 
 | Sign | Question to Ask Yourself |
-|------|-------------------------|
-| **Excessive grief at loss** | Do I cry more for dunya than for my sins? |
-| **Excessive joy at gain** | Does dunya make me forget gratitude? |
-| **Sacrificing worship for dunya** | Have I missed prayers for work? |
-| **Constantly thinking about possessions** | What occupies my mind most? |
+|------|--------------------------|
+| **Excessive sadness at a loss** | Do I weep more for the dunya than for my sins? |
+| **Excessive joy at a gain** | Does the dunya make me forget gratitude? |
+| **Sacrificing worship for the dunya** | Have I missed prayers for work? |
+| **Constant thoughts about possessions** | What do I think about most? |
 
 ---
 
@@ -266,64 +248,59 @@ The Prophet ﷺ took Ibn 'Umar by the shoulder (أَخَذَ بِمَنْكِب�
 
 | Level | Explanation |
 |-------|-------------|
-| **The hand** | Can hold worldly goods |
-| **The heart** | Must not be attached to them |
+| **The hand** | May hold the goods of this world |
+| **The heart** | Remains turned towards its true abode, like the stranger towards his homeland |
 
-> *Al-Hasan Al-Basri* رحمه الله said: "The dirham in the hand does no harm, but the dirham in the heart destroys."
+### "Were all the Companions poor?"
 
-### "Were the Prophet ﷺ and the Companions poor by choice?"
+No. **'Abd ar-Raḥmān ibn 'Awf** arrived in Medina with nothing. When an Anṣārī offered him half of his wealth, he replied: *"May Allah bless you in your family and your wealth. Show me the market."* He traded there and prospered (al-Bukhārī 2049). **'Uthmān ibn 'Affān** equipped the army of hardship from his wealth (al-Bukhārī 2778). Their wealth was **in their hands, not in their hearts**.
 
-No! Many Companions were wealthy:
-- **Uthman ibn 'Affan** رضي الله عنه: Very wealthy, very generous
-- **Abdurrahman ibn 'Awf** رضي الله عنه: Wealthy merchant
-- **Khadijah** رضي الله عنها: Successful businesswoman
-
-Their wealth was **in their hands, not in their hearts**.
-
-### "How can I practically apply this hadith?"
+### "How do I apply this hadith concretely?"
 
 | Step | Action |
 |------|--------|
-| 1️⃣ | **Evaluate**: List your attachments (objects, status, money) |
-| 2️⃣ | **Test**: How would you react if you lost them? |
-| 3️⃣ | **Sadaqah**: Give regularly to detach your heart |
-| 4️⃣ | **Remember death**: Visit cemeteries, think about your end |
-| 5️⃣ | **Priorities**: Put the Hereafter before dunya in your choices |
+| 1️⃣ | **Assessment**: list your attachments (objects, status, money) |
+| 2️⃣ | **Test**: how would you react if you lost them? |
+| 3️⃣ | **Sadaqa**: give regularly |
+| 4️⃣ | **Remembering death**: *"Visit graves, for they remind of death"* (Muslim 976) |
+| 5️⃣ | **Priorities**: put the Hereafter before the dunya in your choices |
 
 ---
 
-## 🎯 Practical Action
+## 🎯 Concrete Action
 
-### 📌 Weekly Challenge
+### 📌 Challenge of the Week
 
 **For 7 days:**
 
 | Day | Action |
 |-----|--------|
-| **Day 1** | Identify something you are too attached to |
-| **Day 2** | Give something you love in charity |
+| **Day 1** | Identify an object you are too attached to |
+| **Day 2** | Give something you love in sadaqa |
 | **Day 3** | Visit a cemetery and reflect on death |
-| **Day 4** | Fast a voluntary day (to reduce attachment to pleasures) |
-| **Day 5** | Write a list of your true priorities |
-| **Day 6** | Limit your social media time to 30 minutes |
-| **Day 7** | Write a letter to yourself as if it were your last day |
+| **Day 4** | Do the good you have been putting off for a long time |
+| **Day 5** | Make a list of your true priorities |
+| **Day 6** | Limit your time on social media |
+| **Day 7** | Reread Ibn 'Umar's words and apply them to your day |
 
 ### 📝 The Stranger Test
 
-Ask yourself honestly:
+Ask yourself these questions honestly:
 
 | Question | Honest Answer |
 |----------|---------------|
 | If I lost my phone, how would I react? | |
 | If I had to leave my home tomorrow, what would I take? | |
-| How much time per day do I think about the Hereafter vs dunya? | |
-| When was the last time I cried for my sins? | |
+| How much time a day do I think about the Hereafter vs the dunya? | |
+| What good am I putting off "until later"? | |
 
 ### 📝 Supplication
 
-> **اللَّهُمَّ اجْعَلِ الدُّنْيَا فِي يَدِي وَلَا تَجْعَلْهَا فِي قَلْبِي، وَاجْعَلِ الْآخِرَةَ أَكْبَرَ هَمِّي**
+While digging the trench of Medina, the Prophet ﷺ repeated with his Companions:
+
+> **اللَّهُمَّ لاَ عَيْشَ إِلاَّ عَيْشُ الآخِرَهْ فَأَكْرِمِ الأَنْصَارَ وَالْمُهَاجِرَهْ**
 >
-> *"O Allah, place the dunya in my hand and not in my heart, and make the Hereafter my greatest concern."*
+> *"O Allah, there is no life but the life of the Hereafter: so honour the Anṣār and the Muhājirūn."* — al-Bukhārī (2961)
 
 ---
 
@@ -331,12 +308,11 @@ Ask yourself honestly:
 
 | # | Key Point |
 |---|-----------|
-| 1️⃣ | The believer lives in this world as a stranger or traveler |
-| 2️⃣ | Detachment is in the heart, not in lifestyle |
-| 3️⃣ | Owning is permitted, being owned is the problem |
-| 4️⃣ | Live each day as if it were your last |
-| 5️⃣ | The believer's true homeland is Paradise |
-| 6️⃣ | Short hope (قصر الأمل) drives action |
+| 1️⃣ | The believer lives in this world as a stranger, or better, as a traveller |
+| 2️⃣ | Detachment is in the heart, not in rejecting the lawful |
+| 3️⃣ | Possessing is permitted, being possessed is the problem |
+| 4️⃣ | Not waiting for the morning or the evening to do good |
+| 5️⃣ | The believer's true abode is the Hereafter |
 
 ---
 
@@ -344,18 +320,15 @@ Ask yourself honestly:
 
 | Work | Author |
 |------|--------|
-| **Sahih Al-Bukhari** | Imam Al-Bukhari |
+| **Sahih Al-Bukhari** — no. 6416 | Imam Al-Bukhari |
 | **Jami' Al-'Ulum wal-Hikam** | Ibn Rajab Al-Hanbali |
-| **Sharh Al-Arba'in An-Nawawiyyah** | Imam An-Nawawi |
-| **Madarij As-Salikin** | Ibn Al-Qayyim |
-| **Az-Zuhd** | Imam Ahmad |
-| **Hilyat Al-Awliya** | Abu Nu'aym |
+| **Fath Al-Bari** | Ibn Hajar Al-Asqalani |
 
 ---
 
 **والله أعلم**
 
-*O Allah, let the dunya be in our hands and not in our hearts, and grant us the true homeland in Paradise.*
+*O Allah, let the dunya be in our hands and not in our hearts, and grant us the true abode in Paradise.*
 
 **اللَّهُمَّ اجْعَلْنَا مِنَ الزَّاهِدِينَ فِي الدُّنْيَا الرَّاغِبِينَ فِي الْآخِرَةِ**
 `;

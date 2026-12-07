@@ -1,28 +1,28 @@
 /**
- * Sciences of Hadith - Lesson 005: عجباً لأمر المؤمن
+ * Hadith Sciences - Lesson 005: عجباً لأمر المؤمن
  * The Affair of the Believer is Amazing - Islamic Optimism
- * English Content - Scholarly and Qualitative Approach
+ * English Content - Scholarly Approach
  */
 
 export const content = `# 📜 عجباً لأمر المؤمن — The Affair of the Believer is Amazing
 
-> This hadith is a **foundation of Islamic psychology** and a remedy against anxiety and despair. It offers a transformative vision that makes every moment of life an opportunity for good.
+> Medina. **Umm Salama** has just lost her husband, Abū Salama. She remembers a supplication the Prophet ﷺ taught her for days of misfortune: *"O Allah, reward me in my affliction and replace it for me with something better."* But as she is about to say it, a thought stops her: *"Which Muslim is better than Abū Salama? His household was the first to emigrate to the Messenger of Allah!"* She says it anyway. Some time later, it is **the Messenger of Allah ﷺ himself** who asks for her hand (Muslim 918). The hadith of this lesson explains what happened.
 
 ---
 
 ## 📖 Text of the Hadith (متن الحديث)
 
-### 🔷 Arabic Text with Full Tashkil
+### 🔷 Arabic Text
 
-عَنْ **صُهَيْبِ بْنِ سِنَانٍ** رَضِيَ اللهُ عَنْهُ قَالَ: قَالَ رَسُولُ اللهِ ﷺ:
+عَنْ **صُهَيْبٍ** رَضِيَ اللهُ عَنْهُ قَالَ: قَالَ رَسُولُ اللهِ ﷺ:
 
-**« عَجَبًا لِأَمْرِ الْمُؤْمِنِ، إِنَّ أَمْرَهُ كُلَّهُ خَيْرٌ، وَلَيْسَ ذَاكَ لِأَحَدٍ إِلَّا لِلْمُؤْمِنِ، إِنْ أَصَابَتْهُ سَرَّاءُ شَكَرَ فَكَانَ خَيْرًا لَهُ، وَإِنْ أَصَابَتْهُ ضَرَّاءُ صَبَرَ فَكَانَ خَيْرًا لَهُ »**
+**« عَجَبًا لأَمْرِ الْمُؤْمِنِ إِنَّ أَمْرَهُ كُلَّهُ خَيْرٌ وَلَيْسَ ذَاكَ لأَحَدٍ إِلاَّ لِلْمُؤْمِنِ إِنْ أَصَابَتْهُ سَرَّاءُ شَكَرَ فَكَانَ خَيْرًا لَهُ وَإِنْ أَصَابَتْهُ ضَرَّاءُ صَبَرَ فَكَانَ خَيْرًا لَهُ »**
 
 ### 🔷 English Translation
 
-On the authority of **Suhayb ibn Sinan** — may Allah be pleased with him — the Messenger of Allah ﷺ said:
+On the authority of **Ṣuhayb** — may Allah be pleased with him — the Messenger of Allah ﷺ said:
 
-**"How amazing is the affair of the believer! All of his affairs are good, and this is not the case for anyone except the believer: If something good happens to him, he is grateful, and that is good for him; and if something bad happens to him, he is patient, and that is good for him."**
+**"How amazing is the affair of the believer! All of his affair is good, and that belongs to no one but the believer: if something pleasant befalls him, he gives thanks, and it is good for him; and if something harmful befalls him, he is patient, and it is good for him."**
 
 ---
 
@@ -31,31 +31,29 @@ On the authority of **Suhayb ibn Sinan** — may Allah be pleased with him — t
 | Source | Number | Status |
 |--------|--------|--------|
 | **Sahih Muslim** | 2999 | ✅ Sahih |
-| **Musnad Ahmad** | 18455 | ✅ Sahih |
-| **Sahih Ibn Hibban** | 2896 | ✅ Sahih |
 
-> 💡 This hadith is reported exclusively by Muslim (not by Al-Bukhari), but it is among the most cited hadiths for its universal message about the believer's optimism.
+> 💡 This hadith is found in none of the other six major collections: Muslim alone transmitted it to us.
 
 ---
 
-## 🎓 Status of This Hadith (منزلة الحديث)
+## 🎓 Importance of this Hadith (منزلة الحديث)
 
-### 📌 Sayings of the Scholars
+### 📌 What the Quran says about the same thing
 
-| Scholar | Quote |
-|---------|-------|
-| **Imam An-Nawawi** رحمه الله | *"This hadith contains an immense principle: the believer is always winning, regardless of his situation."* — *Sharh Sahih Muslim* |
-| **Ibn Al-Qayyim** رحمه الله | *"This hadith is a cure for sick hearts and a foundation for the tranquility of the soul."* — *Madarij As-Salikin* |
-| **Ibn Rajab Al-Hanbali** رحمه الله | *"It teaches that faith transforms trials into blessings and blessings into opportunities to draw closer to Allah."* — *Jami' Al-'Ulum wal-Hikam* |
-| **Al-Qurtubi** رحمه الله | *"This is an exclusive privilege of the sincere believer who sees Allah's wisdom in everything."* — *Al-Mufhim* |
+Four times, the Quran brings together the two qualities of the hadith in a single expression:
 
-### 📌 Why Is This Hadith Fundamental?
+> **﴿ إِنَّ فِي ذَٰلِكَ لَآيَاتٍ لِّكُلِّ صَبَّارٍ شَكُورٍ ﴾**
+>
+> *"Indeed in that are signs for everyone patient and grateful."*
+>
+> — **[Ibrahim : 5]**, and likewise in Luqman : 31, Saba' : 19 and Ash-Shura : 33
 
-1. **Islamic psychology** : It establishes a worldview that eliminates existential anxiety
-2. **Winning equation** : The believer is always in a state of good, regardless of circumstances
-3. **Exclusivity** : This privilege is reserved for the sincere believer only
-4. **Emotional balance** : It teaches the proper response to both joy and hardship
-5. **Spiritual therapy** : It is a remedy against depression and despair
+### 📌 Why is this Hadith Fundamental?
+
+1. **A worldview**: no situation is lost for the believer
+2. **Two responses**: gratitude (شكر) and patience (صبر)
+3. **Exclusivity**: this privilege is reserved for the believer
+4. **Emotional balance**: it teaches the right reaction to happiness and misfortune
 
 ---
 
@@ -65,30 +63,26 @@ On the authority of **Suhayb ibn Sinan** — may Allah be pleased with him — t
 
 | Arabic Term | Transliteration | Meaning |
 |-------------|-----------------|---------|
-| **عَجَبًا** | 'Ajaban | Wonder, amazement |
-| **لِأَمْرِ** | li-Amri | For the affair, situation |
+| **عَجَبًا** | 'Ajaban | Amazement, wonder |
+| **لِأَمْرِ** | li-Amri | At the affair, the situation |
 | **الْمُؤْمِنِ** | al-Mu'min | The believer |
 | **كُلَّهُ خَيْرٌ** | Kulluhu Khayr | All of it is good |
 | **سَرَّاءُ** | Sarrā' | Happiness, ease, joy |
-| **ضَرَّاءُ** | Ḍarrā' | Hardship, difficulty, adversity |
-| **شَكَرَ** | Shakara | He showed gratitude |
+| **ضَرَّاءُ** | Ḍarrā' | Misfortune, hardship, adversity |
+| **شَكَرَ** | Shakara | He gave thanks, showed gratitude |
 | **صَبَرَ** | Ṣabara | He was patient |
 
 ### 📐 Grammatical Analysis (الإعراب)
 
 | Element | Function | Explanation |
 |---------|----------|-------------|
-| **عَجَبًا** | مفعول مطلق لفعل محذوف | Expression of wonder (ta'ajjub) |
-| **لِأَمْرِ** | جار ومجرور | Prepositional phrase |
-| **الْمُؤْمِنِ** | مضاف إليه | Possessive complement |
-| **أَمْرَهُ كُلَّهُ** | مبتدأ + توكيد | Subject with emphasis (all his affairs) |
-| **خَيْرٌ** | خبر المبتدأ | Predicate |
+| **عَجَبًا** | مفعول مطلق لفعل محذوف | Expression of amazement (تعجب) |
+| **لِأَمْرِ** | جار ومجرور | Complement |
+| **الْمُؤْمِنِ** | مضاف إليه | Genitive complement |
+| **أَمْرَهُ كُلَّهُ** | اسم إنّ + توكيد | Subject of إنّ with emphasis (all of his affair) |
+| **خَيْرٌ** | خبر إنّ | Predicate |
 
-### 🔎 Linguistic Subtlety
-
-The words **سَرَّاء** and **ضَرَّاء** follow the pattern **فَعْلَاء** which indicates intensity. These are not ordinary joys or sorrows, but significant moments of happiness or trial.
-
-> The word **عَجَبًا** expresses the Prophet's ﷺ own amazement at this privilege granted to believers.
+> The word **عَجَبًا** expresses the wonder of the Prophet ﷺ himself at this privilege granted to believers.
 
 ---
 
@@ -98,199 +92,167 @@ The words **سَرَّاء** and **ضَرَّاء** follow the pattern **فَع�
 
 The Prophet ﷺ marvels at an extraordinary fact:
 
-> **For the sincere believer, EVERY situation in life transforms into good.**
+> **For the believer, EVERY situation in life can become good.**
 
-It is a **100% success equation**:
+On one condition: **the right response**.
 
-| Situation | Correct Response | Result |
-|-----------|------------------|--------|
-| **Happiness** (سَرَّاء) | **Gratitude** (شُكْر) | ✅ Good → Reward |
-| **Hardship** (ضَرَّاء) | **Patience** (صَبْر) | ✅ Good → Reward |
+| Situation | The believer's response | Result |
+|-----------|------------------------|--------|
+| **Happiness** (سَرَّاء) | **Gratitude** (شُكْر) | ✅ Good for him |
+| **Misfortune** (ضَرَّاء) | **Patience** (صَبْر) | ✅ Good for him |
 
-### 🔷 Benefits Derived (الفوائد المستنبطة)
+### 🔷 Lessons Drawn (الفوائد المستنبطة)
 
 | # | Lesson | Explanation |
 |---|--------|-------------|
-| 1️⃣ | **Exclusivity of the believer** | This privilege is not for everyone |
-| 2️⃣ | **Faith transforms reality** | The same events have different effects based on faith |
-| 3️⃣ | **Two essential pillars** | Shukr and Sabr are the keys to this equation |
-| 4️⃣ | **No losing situation** | The believer always wins |
-| 5️⃣ | **Optimism is obligatory** | Pessimism contradicts this hadith |
+| 1️⃣ | **Exclusive to the believer** | The Prophet ﷺ says it: *"that belongs to no one else"* |
+| 2️⃣ | **Faith transforms reality** | The same events have different effects depending on the response |
+| 3️⃣ | **Two pillars** | Shukr and Sabr are the keys of this equation |
+| 4️⃣ | **No situation is lost** | The believer always has something to gain |
 
-### 🔷 The Exclusive Privilege of the Believer
+### 🔷 Why is the believer's misfortune good?
 
-| Person | Facing Happiness | Facing Hardship |
-|--------|------------------|-----------------|
-| **Non-believer** | Enjoyment without gratitude | Despair, rebellion, depression |
-| **Weak believer** | Forgets Allah, attributes merit to self | Complains, breaks down |
-| **Sincere believer** | Shukr → Divine reward | Sabr → Expiation + Reward |
-
----
-
-## 🕌 Scholarly Opinions (آراء المذاهب)
-
-### Position on Sabr and Shukr
-
-| Madhab | Position | Reference |
-|--------|----------|-----------|
-| 🟢 **Hanafi** | Sabr and shukr are obligatory spiritual stations (maqamat) | *Ihya 'Ulum Ad-Din* |
-| 🟡 **Maliki** | Gratitude in ease is as difficult as patience in hardship | *Tartib Al-Madarik* |
-| 🔵 **Shafi'i** | The believer must cultivate both qualities to realize this hadith | *Al-Majmu'* |
-| 🟣 **Hanbali** | This hadith proves that complete faith requires both sabr and shukr | *Madarij As-Salikin* |
-
-> **Classical debate**: Which is more meritorious, the grateful rich person (الغني الشاكر) or the patient poor person (الفقير الصابر)? Scholars differed, but this hadith shows both are in a state of good.
+| Reason | Proof |
+|--------|-------|
+| **Expiation of sins** | *"No fatigue, no illness, no worry, no sorrow, no harm, no distress befalls the Muslim, not even a thorn that pricks him, without Allah expiating some of his faults by it."* — al-Bukhārī (5641), Muslim (2573) |
+| **A sign of good** | *"Whoever Allah wants good for, He afflicts him."* — al-Bukhārī (5645) |
+| **A compensation** | *"O Allah, reward me in my affliction and replace it for me with something better"*: Allah then gives better (Muslim 918) |
+| **He does not know what is good for him** | *"But perhaps you hate a thing and it is good for you."* [Al-Baqarah : 216] |
 
 ---
 
-## 📖 Supporting Proofs (الشواهد)
+## 📖 Supporting Evidence (الشواهد)
 
 ### From the Quran (من القرآن)
 
-#### 1. The Command for Patience and Gratitude
-
-> **﴿ إِنَّ فِي ذَٰلِكَ لَآيَاتٍ لِّكُلِّ صَبَّارٍ شَكُورٍ ﴾**
->
-> *"Indeed, in that are signs for every patient, grateful person."*
->
-> — **[Ibrahim: 5, Luqman: 31, Saba: 19, Ash-Shura: 33]**
-
-#### 2. Trials as Purification
+#### 1. The announced trial
 
 > **﴿ وَلَنَبْلُوَنَّكُم بِشَيْءٍ مِّنَ الْخَوْفِ وَالْجُوعِ وَنَقْصٍ مِّنَ الْأَمْوَالِ وَالْأَنفُسِ وَالثَّمَرَاتِ ۗ وَبَشِّرِ الصَّابِرِينَ ﴾**
 >
-> *"We will surely test you with fear, hunger, loss of wealth, lives, and fruits. Give good tidings to the patient."*
+> *"And We will surely test you with something of fear and hunger and a loss of wealth and lives and fruits, but give good tidings to the patient"*
 >
-> — **[Al-Baqarah: 155]**
+> — **[Al-Baqarah : 155]**
 
-#### 3. Gratitude Increases Blessings
+#### 2. Gratitude that increases blessings
 
 > **﴿ لَئِن شَكَرْتُمْ لَأَزِيدَنَّكُمْ ﴾**
 >
-> *"If you are grateful, I will surely increase you."*
+> *"If you are grateful, I will surely increase you [in favor]"*
 >
-> — **[Ibrahim: 7]**
+> — **[Ibrahim : 7]**
 
-### From the Sunnah (من السنة)
+### From the Sunna (من السنة)
 
-#### Hadith on Expiation of Sins
+#### Patience is at the first blow
 
-> **« مَا يُصِيبُ الْمُسْلِمَ مِنْ نَصَبٍ وَلَا وَصَبٍ وَلَا هَمٍّ وَلَا حَزَنٍ وَلَا أَذًى وَلَا غَمٍّ، حَتَّى الشَّوْكَةِ يُشَاكُهَا، إِلَّا كَفَّرَ اللَّهُ بِهَا مِنْ خَطَايَاهُ »**
+The Prophet ﷺ passed by a woman weeping at a grave and told her to fear Allah and be patient. Without recognising him, she replied: *"Leave me, you have not been struck by my misfortune!"* When she was told who he was, she came to his door to apologise. He said to her:
+
+> **« إِنَّمَا الصَّبْرُ عِنْدَ الصَّدْمَةِ الأُولَى »**
 >
-> *"No fatigue, disease, sorrow, sadness, harm, or distress befalls a Muslim, even the prick of a thorn, except that Allah expiates some of his sins through it."*
->
-> — **[Al-Bukhari (5641) and Muslim (2573)]**
+> *"Patience is only at the first blow."* — al-Bukhārī (1283)
 
-#### Hadith on Allah's Amazement at His Servant
+#### The tears of the Prophet ﷺ
 
-> **« عَجِبَ رَبُّنَا مِنْ عَبْدِهِ إِذَا قَالَ: رَبِّ اغْفِرْ لِي ذُنُوبِي، إِنَّهُ لَا يَغْفِرُ الذُّنُوبَ إِلَّا أَنْتَ »**
+When his son Ibrāhīm was passing away, the eyes of the Prophet ﷺ filled with tears. 'Abd ar-Raḥmān ibn 'Awf was surprised: *"You too, Messenger of Allah?"* He replied: *"It is mercy."* Then he said:
+
+> **« إِنَّ الْعَيْنَ تَدْمَعُ، وَالْقَلْبَ يَحْزَنُ، وَلاَ نَقُولُ إِلاَّ مَا يَرْضَى رَبُّنَا، وَإِنَّا بِفِرَاقِكَ يَا إِبْرَاهِيمُ لَمَحْزُونُونَ »**
 >
-> *"Our Lord marvels at His servant when he says: Lord, forgive my sins, for none forgives sins except You."*
->
-> — **[Ahmad and Abu Dawud]**
+> *"The eye sheds tears and the heart grieves, and we say only what pleases our Lord. O Ibrāhīm, we are saddened by your departure."* — al-Bukhārī (1303)
+
+> 💧 Patience does not forbid tears: it forbids words and gestures of revolt.
 
 ---
 
 ## 🌍 Modern Applications (التطبيقات المعاصرة)
 
-### 📱 Facing Modern Life Difficulties
+### 📱 Facing the Difficulties of Modern Life
 
-| Modern Situation | ❌ Response Without Faith | ✅ Believer's Response |
-|------------------|--------------------------|----------------------|
-| **Job loss** | Depression, anxiety, despair | Sabr + Trust → Allah prepares something better |
-| **Serious illness** | Rebellion against destiny | Sabr → Expiation + Elevation |
-| **Exam failure** | Breakdown, loss of confidence | Sabr → Lesson + New opportunity |
-| **Marital problems** | Anger, impulsive divorce | Sabr + Effort → Reward |
+| Modern Situation | ❌ Reaction without patience | ✅ The believer's reaction |
+|------------------|------------------------------|---------------------------|
+| **Losing a job** | Despair, resentment | Patience, active search, trust in Allah |
+| **Serious illness** | Revolt against the decree | Patience, treatment, hope of expiation |
+| **Failing exams** | Collapse, loss of confidence | Patience, learning the lesson and trying again |
+| **Marital problems** | Anger, impulsive decision | Patience and effort to reconcile |
 
-### 🎉 Facing Life's Blessings
+### 🎉 Facing the Joys of Life
 
-| Positive Situation | ❌ Response Without Faith | ✅ Believer's Response |
-|--------------------|--------------------------|----------------------|
-| **Work promotion** | Arrogance, "I deserve it" | Shukr → Alhamdulillah, it's from Allah |
-| **Birth of a child** | Personal pride | Shukr → Responsibility + Gratitude |
-| **Sudden wealth** | Excessive spending | Shukr → Sadaqa + Moderation |
-| **Good health** | Heedlessness | Shukr → Use this health for Allah |
+| Positive Situation | ❌ Reaction without gratitude | ✅ The believer's reaction |
+|--------------------|-------------------------------|---------------------------|
+| **Promotion at work** | Pride, "I deserve it" | Alhamdulillah: it is from Allah |
+| **Birth of a child** | Personal pride | Gratitude and a sense of responsibility |
+| **Sudden wealth** | Excessive spending | Gratitude, charity, moderation |
+| **Good health** | Carelessness | Using that health for good |
 
-### 💡 Transforming Daily Vision
+### 💡 Transforming One's Daily Outlook
 
-| Pessimistic Vision | Believer's Vision |
-|--------------------|-------------------|
-| "I lost my job = catastrophe" | "Perhaps Allah is preparing something better" |
-| "I'm sick = punishment" | "My sins are being expiated, I'm drawing closer to Allah" |
-| "I have money = I'm powerful" | "This is a test, am I thanking properly?" |
-| "No one helps me = I'm alone" | "Allah is with the patient" |
+| Pessimistic View | The Believer's View |
+|------------------|---------------------|
+| "I lost my job = disaster" | "But perhaps you hate a thing and it is good for you" (Al-Baqarah : 216) |
+| "I am ill = it's all over" | "Allah is wiping away my faults through this trial" |
+| "I have money = I am strong" | "It is a blessing: will I be grateful?" |
+| "No one helps me = I am alone" | "Indeed, Allah is with the patient" (Al-Baqarah : 153) |
 
 ---
 
-## ⚠️ Errors to Avoid (المحاذير)
+## ⚠️ Mistakes to Avoid (المحاذير)
 
-### 🚨 False Understandings
+### 🚨 Misunderstandings
 
-| Error | Correction |
-|-------|------------|
-| **"Everything will be fine automatically"** | No, good comes with the CORRECT response (sabr/shukr) |
-| **"I don't need to make any effort"** | Sabr includes action, not passivity |
-| **"Happiness is always good"** | Only if you're grateful, otherwise it's a trial |
-| **"Hardship is always bad"** | For the patient believer, it's purification |
+| Mistake | Correction |
+|---------|------------|
+| **"Everything will be fine automatically"** | No: the hadith links the good to the RESPONSE (gratitude or patience) |
+| **"I don't need to make any effort"** | Patience does not prevent seeking solutions |
+| **"Happiness is always good"** | It is good for the one who gives thanks |
+| **"Misfortune is always bad"** | For the one who is patient, it wipes away faults |
 
-### 🔴 What This Hadith Does NOT Say
+### 🔴 What this Hadith Does Not Say
 
 | False Conclusion | Truth |
 |------------------|-------|
-| "Don't try to change your situation" | Sabr includes effort + acceptance of outcome |
-| "Be content with injustice" | Fighting injustice is part of sabr |
-| "Never express sadness" | The Prophet ﷺ wept; natural sadness is permitted |
+| "Make no effort to change your situation" | Being patient is not giving up on acting |
+| "Never express your sadness" | The Prophet ﷺ wept for his son (al-Bukhārī 1303) |
 | "Worldly happiness is bad" | No, it just needs to be accompanied by gratitude |
 
 ---
 
 ## ❓ Frequently Asked Questions
 
-### "How do I practice sabr practically?"
+### "How do I practise patience concretely?"
+
+| Level | Action | Proof |
+|-------|--------|-------|
+| **Tongue** | Say *"Innā lillāhi wa innā ilayhi rāji'ūn"* and Umm Salama's supplication | Muslim (918) |
+| **Heart** | Accept the decree, without revolt | *"We say only what pleases our Lord"* (al-Bukhārī 1303) |
+| **Body** | No gestures of despair | *"He is not one of us who slaps his cheeks, tears his garments and utters the cries of the Jahiliyya"* (al-Bukhārī 1294) |
+| **Moment** | From the first blow | Al-Bukhārī (1283) |
+
+### "How do I practise gratitude concretely?"
 
 | Level | Action |
 |-------|--------|
-| **Tongue** | Say "Inna lillahi wa inna ilayhi raji'un" + don't complain |
-| **Heart** | Accept Allah's decree, harbor no resentment |
-| **Body** | Don't do acts of despair (striking oneself, tearing clothes) |
-| **Action** | Seek solutions while accepting the outcome |
-
-### "How do I practice shukr practically?"
-
-| Level | Action |
-|-------|--------|
-| **Tongue** | Say "Alhamdulillah" sincerely and frequently |
-| **Heart** | Recognize that everything is from Allah, not from yourself |
-| **Body** | Use the blessing in obedience to Allah |
-| **Sharing** | Give others a portion of what Allah gave you |
-
-### "Why is the believer's hardship good for him?"
-
-| Reason | Explanation |
-|--------|-------------|
-| **Expiation of sins** | Trials erase faults |
-| **Elevation of ranks** | The patient one has higher degrees |
-| **Drawing closer to Allah** | Trials increase supplication |
-| **Detachment from dunya** | We remember this world is temporary |
-| **Character development** | Patience forges the soul |
+| **Tongue** | Saying "Alhamdulillah" sincerely and often |
+| **Heart** | Recognising that everything comes from Allah, not from oneself |
+| **Body** | Using the blessing in obedience to Allah |
+| **Sharing** | Giving others part of what Allah has given you |
 
 ---
 
-## 🎯 Practical Action
+## 🎯 Concrete Action
 
-### 📌 Weekly Challenge
+### 📌 Challenge of the Week
 
-**For 7 days, at every event in your day:**
+**For 7 days, at every event of your day:**
 
-| If it's positive | If it's negative |
-|------------------|------------------|
-| Say **"Alhamdulillah"** consciously | Say **"Inna lillahi wa inna ilayhi raji'un"** |
-| Reflect: how can I thank through actions? | Reflect: what's the lesson? What action? |
-| Note it in a gratitude journal | Note it as an opportunity for sabr |
+| If it is positive | If it is negative |
+|-------------------|-------------------|
+| Say **"Alhamdulillah"** consciously | Say **"Innā lillāhi wa innā ilayhi rāji'ūn"** |
+| Reflect: how can I give thanks through deeds? | Reflect: what lesson? What action? |
+| Note it in a gratitude notebook | Note it as an opportunity for patience |
 
 ### 📝 Daily Journal
 
-| Day | Positive Event + Shukr | Difficult Event + Sabr |
-|-----|------------------------|------------------------|
+| Day | Positive Event + Gratitude | Difficult Event + Patience |
+|-----|---------------------------|---------------------------|
 | Monday | | |
 | Tuesday | | |
 | Wednesday | | |
@@ -299,11 +261,11 @@ It is a **100% success equation**:
 | Saturday | | |
 | Sunday | | |
 
-### 📝 Supplication
+### 📝 Umm Salama's supplication
 
-> **اللَّهُمَّ اجْعَلْنِي مِنَ الشَّاكِرِينَ فِي السَّرَّاءِ، وَمِنَ الصَّابِرِينَ فِي الضَّرَّاءِ، وَارْزُقْنِي حُسْنَ الظَّنِّ بِكَ فِي كُلِّ أَحْوَالِي**
+> **إِنَّا لِلَّهِ وَإِنَّا إِلَيْهِ رَاجِعُونَ اللَّهُمَّ أْجُرْنِي فِي مُصِيبَتِي وَأَخْلِفْ لِي خَيْرًا مِنْهَا**
 >
-> *"O Allah, make me among those who are grateful in ease and patient in hardship, and grant me to think well of You in all my circumstances."*
+> *"We belong to Allah and to Him we return. O Allah, reward me in my affliction and replace it for me with something better."* — Muslim (918)
 
 ---
 
@@ -311,31 +273,26 @@ It is a **100% success equation**:
 
 | # | Key Point |
 |---|-----------|
-| 1️⃣ | For the sincere believer, EVERY situation is good |
-| 2️⃣ | This privilege is exclusive to the believer (not others) |
-| 3️⃣ | The equation: Happiness + Shukr = Good / Hardship + Sabr = Good |
-| 4️⃣ | Sabr is not passivity; it includes effort and acceptance |
-| 5️⃣ | Shukr is not just verbal; it translates into actions |
-| 6️⃣ | This hadith is a remedy against anxiety and depression |
+| 1️⃣ | For the believer, every situation can become good |
+| 2️⃣ | This privilege belongs to the believer |
+| 3️⃣ | Happiness + gratitude = good; misfortune + patience = good |
+| 4️⃣ | Patience is shown at the first blow, and it does not forbid tears |
+| 5️⃣ | Gratitude is not only said, it is lived in deeds |
 
 ---
 
 ## 📚 Sources and References
 
-| Book | Author |
+| Work | Author |
 |------|--------|
-| **Sahih Muslim** | Imam Muslim |
-| **Sharh Sahih Muslim** | Imam An-Nawawi |
-| **Madarij As-Salikin** | Ibn Al-Qayyim |
-| **Jami' Al-'Ulum wal-Hikam** | Ibn Rajab Al-Hanbali |
-| **'Uddat As-Sabirin** | Ibn Al-Qayyim |
-| **Al-Mufhim** | Imam Al-Qurtubi |
+| **Sahih Muslim** — no. 2999 and 918 | Imam Muslim |
+| **Sahih Al-Bukhari** — no. 1283, 1294, 1303, 5641, 5645 | Imam Al-Bukhari |
 
 ---
 
 **والله أعلم**
 
-*O Allah, make us among the sincere believers who are grateful in ease and patient in hardship.*
+*O Allah, make us sincere believers who give thanks in ease and are patient in adversity.*
 
 **اللَّهُمَّ اجْعَلْنَا مِنَ الشَّاكِرِينَ الصَّابِرِينَ الرَّاضِينَ بِقَضَائِكَ**
 `;
