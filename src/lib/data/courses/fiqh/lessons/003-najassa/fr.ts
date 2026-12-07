@@ -1,12 +1,11 @@
 /**
  * Cours de Fiqh - Leçon 003: Les Impuretés (An-Najassa)
- * Les types d'impuretés et leurs règles de purification
- * Contenu en Français - Approche Malikite avec comparaison
+ * Contenu en Français - version vérifiée (sources : Coran, Bukhari, Muslim, Muwatta)
  */
 
 export const content = `# 📜 النَّجَاسَةُ وَأَحْكَامُهَا — Les Impuretés et leurs Règles
 
-> *« La purification est la moitié de la foi » (Muslim 223)* — La purification est la clé de la prière, et connaître les impuretés est essentiel pour préserver cette pureté.
+> *« Vous avez été envoyés pour faciliter, non pour compliquer. »* — Le Prophète ﷺ (Al-Bukhari 220)
 
 ---
 
@@ -15,52 +14,29 @@ export const content = `# 📜 النَّجَاسَةُ وَأَحْكَامُه
 ### Le Coran
 
 > **﴿ قُلْ لَا أَجِدُ فِي مَا أُوحِيَ إِلَيَّ مُحَرَّمًا عَلَىٰ طَاعِمٍ يَطْعَمُهُ إِلَّا أَنْ يَكُونَ مَيْتَةً أَوْ دَمًا مَسْفُوحًا أَوْ لَحْمَ خِنْزِيرٍ فَإِنَّهُ رِجْسٌ ﴾**
-> *« Dis : Je ne trouve dans ce qui m'a été révélé d'autre interdit, pour celui qui veut en manger, que la bête morte, ou le sang répandu, ou la chair de porc — car c'est une souillure (rijs). »*
-> — [Al-An'am : 145]
+> *« Dis: «Dans ce qui m'a été révélé, je ne trouve d'interdit, à aucun mangeur d'en manger, que la bête (trouvée) morte, ou le sang qu'on a fait couler, ou la chair de porc - car c'est une souillure. »*
+> — Al-An'am : 145
 
-> **﴿ إِنَّ اللَّهَ يُحِبُّ التَّوَّابِينَ وَيُحِبُّ الْمُتَطَهِّرِينَ ﴾**
-> *« Certes, Allah aime ceux qui se repentent constamment et Il aime ceux qui se purifient. »*
-> — [Al-Baqarah : 222]
+> **﴿ وَثِيَابَكَ فَطَهِّرْ ﴾**
+> *« Et tes vêtements, purifie-les. »*
+> — Al-Muddathir : 4
 
 ### La Sunnah
 
 > عَنْ **أَبِي هُرَيْرَةَ** رَضِيَ اللهُ عَنْهُ قَالَ: قَامَ أَعْرَابِيٌّ فَبَالَ فِي الْمَسْجِدِ فَتَنَاوَلَهُ النَّاسُ، فَقَالَ لَهُمُ النَّبِيُّ ﷺ:
 > **« دَعُوهُ وَهَرِيقُوا عَلَى بَوْلِهِ سَجْلًا مِنْ مَاءٍ، أَوْ ذَنُوبًا مِنْ مَاءٍ، فَإِنَّمَا بُعِثْتُمْ مُيَسِّرِينَ، وَلَمْ تُبْعَثُوا مُعَسِّرِينَ »**
 > *« Laissez-le, et versez sur son urine un seau d'eau : vous avez été envoyés pour faciliter, non pour compliquer. »*
-> — Sahih Al-Bukhari (220)
+> — Al-Bukhari (220)
 
 > عَنْ **أَبِي هُرَيْرَةَ** رَضِيَ اللهُ عَنْهُ أَنَّ رَسُولَ اللهِ ﷺ قَالَ:
 > **« طُهُورُ إِنَاءِ أَحَدِكُمْ إِذَا وَلَغَ فِيهِ الْكَلْبُ أَنْ يَغْسِلَهُ سَبْعَ مَرَّاتٍ أُولَاهُنَّ بِالتُّرَابِ »**
-> *« La purification du récipient de l'un d'entre vous, si un chien y lèche, c'est de le laver sept fois, la première avec de la terre. »*
-> — Sahih Muslim (279)
+> *« La purification du récipient de l'un d'entre vous, si un chien y lape, c'est de le laver sept fois, la première avec de la terre. »*
+> — Muslim (279) ; sans mention de la terre : « Si le chien boit dans le récipient de l'un de vous, qu'il le lave sept fois » — Al-Bukhari (172), Al-Muwaṭṭa' 2, 34
 
-> عَنْ **عَبْدِ اللهِ بْنِ عُمَرَ** رَضِيَ اللهُ عَنْهُمَا قَالَ: قَالَ رَسُولُ اللهِ ﷺ:
-> **« أُحِلَّتْ لَنَا مَيْتَتَانِ وَدَمَانِ، فَأَمَّا الْمَيْتَتَانِ: فَالْحُوتُ وَالْجَرَادُ، وَأَمَّا الدَّمَانِ: فَالْكَبِدُ وَالطِّحَالُ »**
-> *« Deux bêtes mortes et deux sangs nous ont été rendus licites : les deux bêtes mortes sont le poisson et la sauterelle, et les deux sangs sont le foie et la rate. »*
-> — Sunan Ibn Majah (3314)
-
-### 📚 Référencement (التخريج)
-
-| Source | Numéro | Statut |
-|--------|--------|--------|
-| **Sahih Al-Bukhari** | 220 | ✅ Sahih |
-| **Sahih Muslim** | 279 | ✅ Sahih |
-| **Sunan Ibn Majah** | 3314 | ✔️ Sahih selon al-Albānī (parole d'Ibn 'Umar ayant valeur de hadith prophétique) |
-
----
-
-## 🎓 Paroles des Savants (أقوال العلماء)
-
-> **Imam Malik** رحمه الله a dit dans *Al-Muwatta'* :
-> *« La najassa (impureté) est ce qu'Allah et Son Messager ont interdit de toucher la prière avec. »*
-
-> **Ibn Rushd Al-Hafid** رحمه الله a écrit dans *Bidayat Al-Mujtahid* :
-> *« Les savants sont unanimes sur l'impureté de l'urine humaine, des excréments, du sang répandu, de la chair du porc et de la bête morte. Ils ont divergé sur d'autres choses. »*
-
-> **Ibn Juzayy Al-Kalbi** رحمه الله, dans *Al-Qawanin Al-Fiqhiyyah*, expose l'avis malikite : l'urine du nourrisson, garçon ou fille, est impure et se lave ; la simple aspersion pour le garçon qui ne mange pas encore est l'avis d'ash-Shāfi'ī et d'Aḥmad (hadith d'Umm Qays, al-Bukhārī 223).
-
-> **An-Nawawi** رحمه الله a expliqué dans *Al-Majmu'* :
-> *« La purification de l'impureté est une condition de validité de la prière selon le consensus (ijma') des savants. »*
+> عَنْ **أَسْمَاءَ بِنْتِ أَبِي بَكْرٍ** رَضِيَ اللهُ عَنْهُمَا: جَاءَتِ امْرَأَةٌ النَّبِيَّ ﷺ فَقَالَتْ: أَرَأَيْتَ إِحْدَانَا تَحِيضُ فِي الثَّوْبِ، كَيْفَ تَصْنَعُ؟ قَالَ:
+> **« تَحُتُّهُ، ثُمَّ تَقْرُصُهُ بِالْمَاءِ، وَتَنْضَحُهُ، وَتُصَلِّي فِيهِ »**
+> *Une femme demanda : « Que fait l'une de nous quand le sang des menstrues atteint son vêtement ? » Il dit : « Elle le gratte, puis le frotte avec de l'eau, le rince, et prie avec. »*
+> — Al-Bukhari (227), Muslim (291)
 
 ---
 
@@ -70,18 +46,12 @@ export const content = `# 📜 النَّجَاسَةُ وَأَحْكَامُه
 
 | Terme Arabe | Translittération | Racine | Définition Technique |
 |-------------|------------------|--------|---------------------|
-| **نَجَاسَة** | Najassa | ن-ج-س | Souillure rituelle empêchant la validité de la prière |
-| **رِجْس** | Rijs | ر-ج-س | Impureté, saleté ; utilisé dans le Coran pour désigner ce qui est impur |
+| **نَجَاسَة** | Najassa | ن-ج-س | Souillure à enlever avant la prière |
+| **رِجْس** | Rijs | ر-ج-س | Souillure (terme du verset d'Al-An'am) |
 | **مَيْتَة** | Mayta | م-و-ت | Bête morte sans abattage légal |
-| **دَم مَسْفُوح** | Dam Masfuh | د-م / س-ف-ح | Sang qui coule, répandu en quantité |
-| **طَهَارَة** | Tahara | ط-ه-ر | Pureté rituelle, état de propreté légale |
-| **وَلَغَ** | Walagh | و-ل-غ | Laper, lécher (pour un animal comme le chien) |
-| **مَذْي** | Madhy | م-ذ-ي | Liquide pré-séminal, fin et collant |
-| **وَدْي** | Wady | و-د-ي | Liquide blanc épais sortant après l'urine |
-
-### 💡 Point de Balaghah
-
-Le terme **رِجْس** (rijs) dans le verset est plus fort que **نَجَاسَة** (najassa). Il exprime une impureté intrinsèque et une répugnance naturelle, soulignant que ces choses sont impures par essence et non par simple règle juridique.
+| **دَم مَسْفُوح** | Dam Masfuh | د-م / س-ف-ح | Sang qu'on a fait couler |
+| **وَلَغَ** | Walagh | و-ل-غ | Laper (se dit du chien) |
+| **مَذْي** | Madhy | م-ذ-ي | Liquide fin qui sort lors de l'excitation |
 
 ---
 
@@ -89,150 +59,101 @@ Le terme **رِجْس** (rijs) dans le verset est plus fort que **نَجَاسَ
 
 ### 🔷 Définition de la Najassa
 
-**Linguistiquement :** La najassa signifie la saleté, le contraire de la propreté et de la pureté (tahara).
+**Linguistiquement :** la saleté, le contraire de la propreté.
 
-**En Charia :** C'est une souillure spécifique qui empêche la validité de la prière et des autres actes d'adoration conditionnés par la pureté.
+**En Charia :** une souillure qu'il faut enlever du corps, du vêtement et du lieu de prière.
 
-### 🔷 Les Types d'Impuretés
+### 🔷 Les souillures citées par les textes
 
-#### 1. L'Urine et les Excréments Humains
-Les deux sont impurs par **consensus des savants** (ijma'). Le hadith du Bédouin est la preuve explicite de l'obligation de purifier l'urine.
+| Souillure | Preuve | Comment la purifier |
+|-----------|--------|---------------------|
+| **L'urine** | Le Bédouin dans la mosquée (Al-Bukhari 220) ; l'un des deux hommes châtiés dans leur tombe « ne se préservait pas de l'urine » (Al-Bukhari 218) | Verser de l'eau dessus |
+| **Le crottin** | Ibn Mas'ud apporta au Prophète ﷺ deux pierres et un crottin ; il prit les pierres, jeta le crottin et dit : « C'est une souillure (riks) » (Al-Bukhari 156) | Ne pas s'en servir pour se nettoyer |
+| **Le madhy** | 'Ali : « Fais tes ablutions et lave ton sexe » (Al-Bukhari 269, Muslim 303) | Laver le sexe et faire les ablutions |
+| **Le sang des menstrues** | « Elle le gratte, puis le frotte avec de l'eau, le rince, et prie avec » (Al-Bukhari 227) | Gratter, frotter à l'eau, rincer |
+| **L'urine du nourrisson** | 'Aisha : un nourrisson urina sur le vêtement du Prophète ﷺ ; il demanda de l'eau et la versa dessus (Al-Bukhari 222). Umm Qays : son fils qui ne mangeait pas encore urina sur lui ; il demanda de l'eau, en aspergea l'endroit et ne le lava pas (Al-Bukhari 223) | Verser ou asperger d'eau |
+| **Le chien qui lape un récipient** | Muslim (279) ; Al-Bukhari (172) ; Al-Muwaṭṭa' 2, 34 | Laver le récipient sept fois |
+| **La bête morte, le sang qu'on a fait couler, le porc** | *« car c'est une souillure »* (Al-An'am : 145) | Interdits à la consommation ; la peau d'une bête morte devient pure par le tannage (Muslim 366) |
 
-#### 2. Le Madhy et le Wady
-- **Le Madhy (المَذْي)** : Liquide blanc, fin et collant qui sort lors des préliminaires ou des pensées sexuelles. Il est impur et nécessite le lavage du membre et les ablutions.
-- **Le Wady (الوَدْي)** : Liquide blanc épais qui sort après l'urine. Il a le même statut que l'urine.
+### 🔷 Ce que les textes ne rendent pas impur
 
-#### 3. Les Excréments des Animaux Non-Consommables
-Les excréments et l'urine des animaux dont la chair n'est pas consommée (ânes, prédateurs) sont impurs. Le Prophète ﷺ a qualifié les excréments de l'âne de « riks » (souillure).
-
-#### 4. Le Sang Répandu (الدَّم المَسْفُوح)
-C'est le sang qui coule en grande quantité. Les petites quantités de sang sont excusées par facilité.
-
-#### 5. La Chair du Porc
-Elle est impure dans toutes ses parties, comme l'indique clairement le verset d'Al-An'am.
-
-#### 6. Le Chien
-Selon la majorité, la salive du chien est impure et le récipient qu'il a léché se lave sept fois, dont une avec de la terre. Pour les Malikites (avis retenu), le chien est pur : laver sept fois le récipient est un acte de dévotion recommandé, sans terre ; pour les Hanafites, trois lavages suffisent.
-
-#### 7. La Bête Morte (المَيْتَة)
-C'est ce qui meurt naturellement sans abattage légal. **Exceptions** : le poisson, les sauterelles et les insectes sans sang fluide.
-
-### 🔷 Catégories d'Impureté
-
-| Type | Description | Exemple |
-|------|-------------|---------|
-| **Impureté Physique (عَيْنِيَّة)** | Impureté ayant une substance visible | Excréments, sang, urine |
-| **Impureté Rituelle (حُكْمِيَّة)** | Statut légal sans substance visible | Vêtement touché par l'urine séchée |
-
-### 🔷 Méthodes de Purification
-
-| Situation | Méthode de Purification |
-|-----------|-------------------------|
-| **Impureté sur le sol** | Verser de l'eau jusqu'à disparition de la substance |
-| **Impureté sur vêtement/corps** | Laver avec de l'eau jusqu'à disparition |
-| **Impureté du chien** | Laver 7 fois, dont une avec de la terre |
-| **Trace difficile à enlever** | Excusée si la substance principale est partie |
+| Cas | Preuve |
+|-----|--------|
+| **Le croyant, même en état de janaba** | « Gloire à Allah ! Le croyant ne devient pas impur » (Al-Bukhari 283, Muslim 371) |
+| **La sueur de celui qui est en janaba** | Ibn 'Umar transpirait dans son vêtement alors qu'il était en janaba, puis priait avec (Al-Muwaṭṭa' 2, 87) |
+| **Les enclos de moutons** | Le Prophète ﷺ priait dans les enclos de moutons avant que la mosquée ne soit construite (Al-Bukhari 234) |
 
 ---
 
-## ⚖️ Points de vue des Écoles (آراء المذاهب)
+## ⚖️ Points tirés des textes
 
-| Question | 🟡 Malikite | 🟢 Hanafite | 🔵 Shafiite | 🟣 Hanbalite |
-|----------|-------------|-------------|-------------|--------------|
-| **Urine du nourrisson** | **Impure, doit être lavée** | Impure, doit être lavée | Aspersion pour le garçon | Aspersion pour le garçon |
-| **Salive du chien** | **Pure ; lavage du récipient 7 fois par dévotion (recommandé), sans terre** | Impure, 3 lavages | Impure, 7 lavages avec terre | Impure, 7 lavages avec terre |
-| **Excréments des animaux licites** | **Purs (vache, mouton)** | Impurs | Impurs | Purs |
-| **Vin transformé en vinaigre** | **Pur si naturel** | Pur même provoqué | Pur si naturel | Pur si naturel |
-| **Petite quantité de sang** | **Excusée** | Excusée (moins d'un dirham) | Excusée (petite) | Excusée (petite) |
-
-### 📌 Position Malikite Détaillée
-
-Les Malikites n'emploient pas la division « lourde / légère » (mughallaza / mukhaffafa) des autres écoles :
-- Toute impureté se lave, y compris l'urine du nourrisson (garçon ou fille)
-- Certaines impuretés difficiles à éviter sont **pardonnées** (ma'fuww 'anhu), comme une petite quantité de sang
-
-> 💡 **Particularité Malikite** : Les excréments des animaux dont la chair est consommée (vache, mouton, chameau) sont considérés **purs**, contrairement aux Hanafites et Shafiites.
+1. **On lave l'endroit atteint :** le Prophète ﷺ fit verser l'eau sur l'urine du Bédouin, non sur toute la mosquée — Al-Bukhari (220).
+2. **La facilité :** « vous avez été envoyés pour faciliter, non pour compliquer » — Al-Bukhari (220).
+3. **Ce qu'on voit et ce qu'on ne voit pas :** 'Umar trouva sur son vêtement une trace de pollution nocturne et dit : « Je lave ce que j'ai vu et j'asperge ce que je n'ai pas vu » — Al-Muwaṭṭa' 2, 83.
+4. **L'eau suffit :** le sang des menstrues se gratte, se frotte avec de l'eau et se rince — Al-Bukhari (227).
 
 ---
 
-## 🌍 Applications Modernes (التطبيقات المعاصرة)
+## 📌 Cas Pratiques
 
-| Situation Moderne | Problème | Solution Jurisprudentielle |
-|-------------------|----------|---------------------------|
-| 🏥 **Travail en milieu hospitalier** | Contact fréquent avec le sang | Le sang d'autrui est impur ; changer de vêtements ou laver avant la prière |
-| 🐕 **Voisinage avec des chiens** | Chien qui lèche les vêtements | Laver la zone 7 fois, une avec de la terre ou du savon |
-| 👶 **Couches de bébé** | Manipulation fréquente d'urine | Laver les mains et la zone souillée avant la prière |
-| 🍖 **Viande non-halal au travail** | Contact avec du porc | Laver la zone touchée ; le contact sec ne transfère pas l'impureté |
-| 👟 **Marcher sur un sol souillé** | Sol public potentiellement impur | Si sec, pas de transfert ; si mouillé, nettoyer les chaussures |
+### 🩸 Cas 1 : Du sang de menstrues sur un vêtement
 
----
+> **Situation** : Une sœur trouve une tache de sang de menstrues sur son vêtement. Peut-elle prier avec après l'avoir lavé ?
 
-## ⚠️ Erreurs Courantes (الأخطاء الشائعة)
+<details>
+<summary>📜 Voir la réponse</summary>
 
-| Erreur | ❌ Ce que les gens font | ✅ Ce qu'il faut faire |
-|--------|------------------------|------------------------|
-| **Laver tout le vêtement** | Laver tout l'habit si une goutte d'urine tombe | Ne laver que la zone touchée |
-| **Ignorer le Madhy** | Ne pas purifier le Madhy | Laver le membre et refaire les ablutions |
-| **Contact sec = impur** | Croire que toucher une impureté sèche souille | L'impureté sèche ne se transfère pas |
-| **Obsession de pureté** | Se laver excessivement par doute | Le doute ne brise pas la certitude de pureté |
-| **Savon obligatoire** | Penser que le savon est obligatoire | L'eau seule suffit pour purifier |
+Le Prophète ﷺ a dit : **« Elle le gratte, puis le frotte avec de l'eau, le rince, et prie avec. »** — Al-Bukhari (227), Muslim (291)
+
+</details>
 
 ---
 
-## ❓ FAQ (الأسئلة الشائعة)
+### 👶 Cas 2 : Le nourrisson qui urine
 
-**Q1 : Si je doute qu'une impureté a touché mes vêtements, dois-je les laver ?**
-> Non. La règle est : **« La certitude n'est pas annulée par le doute. »** Si vous êtes certain de la pureté initiale et doutez de l'impureté, vos vêtements restent purs.
+> **Situation** : Un nourrisson qui ne mange pas encore urine sur ton vêtement.
 
-**Q2 : Comment purifier un vêtement touché par un chien ?**
-> 🟡 Selon les Malikites, il faut laver la zone 7 fois, dont une avec de la terre. Le savon peut remplacer la terre selon certains savants contemporains.
+<details>
+<summary>📜 Voir la réponse</summary>
 
-**Q3 : L'alcool (éthanol) dans les parfums est-il impur ?**
-> Il y a divergence. 🟡 Les Malikites considèrent l'alcool enivrant comme impur. Cependant, l'alcool dans les parfums s'évapore et ne reste pas. Beaucoup de savants contemporains autorisent son usage externe.
+Umm Qays bint Mihsan amena au Prophète ﷺ son petit garçon qui ne mangeait pas encore ; il urina sur son vêtement. Le Prophète ﷺ demanda de l'eau, en aspergea l'endroit et ne le lava pas. — Al-Bukhari (223)
 
-**Q4 : Les excréments des oiseaux (pigeons) sont-ils impurs ?**
-> 🟡 Selon les Malikites, les excréments des animaux dont la chair est consommée sont **purs**. Les pigeons étant licites, leurs excréments sont purs.
-
-**Q5 : Le sang des menstrues a-t-il une purification spéciale ?**
-> Il doit être lavé comme toute impureté. Le Prophète ﷺ a ordonné de gratter le sang séché puis de le laver à l'eau.
+</details>
 
 ---
 
-## 🎯 Action Concrète
+### 🐕 Cas 3 : Un chien a bu dans une gamelle
 
-**Cette semaine, maîtrise la purification :**
+> **Situation** : Un chien a bu dans un récipient de la maison.
 
-1. **Identifie** — Fais une liste des situations où tu peux être en contact avec des impuretés (toilettes, animaux, travail)
-2. **Prépare** — Garde une bouteille d'eau dans les toilettes pour l'istinja (purification après les besoins)
-3. **Applique** — En cas de doute, rappelle-toi : *« La certitude n'est pas annulée par le doute »*
+<details>
+<summary>📜 Voir la réponse</summary>
 
-> 💡 **Conseil** : L'exagération dans la purification (waswas) est blâmable. Le Prophète ﷺ faisait ses ablutions avec un mudd d'eau (environ 500ml). La simplicité est la Sunnah.
+« La purification du récipient de l'un d'entre vous, si un chien y lape, c'est de le laver sept fois, la première avec de la terre. » — Muslim (279)
+
+</details>
+
+---
+
+## ❓ Questions d'auto-évaluation
+
+1. Qu'ordonna le Prophète ﷺ quand le Bédouin urina dans la mosquée ?
+2. Comment purifie-t-on un vêtement touché par le sang des menstrues ?
+3. Que doit faire celui qui a émis du madhy ?
+4. Le croyant devient-il impur quand il est en état de janaba ?
+
+---
+
+## 📝 Résumé de la leçon
+
+- Les textes citent comme souillures l'urine, le crottin, le madhy, le sang des menstrues, la bête morte, le sang qu'on a fait couler et le porc.
+- On lave l'endroit atteint, avec de l'eau, sans exagération.
+- Le croyant ne devient pas impur (Al-Bukhari 283).
 
 ---
 
 ## 📝 Invocation de Clôture
 
-<div dir="rtl">
-
-**اللَّهُمَّ طَهِّرْ قَلْبِي مِنَ النِّفَاقِ، وَعَمَلِي مِنَ الرِّيَاءِ، وَلِسَانِي مِنَ الْكَذِبِ، وَعَيْنِي مِنَ الْخِيَانَةِ، فَإِنَّكَ تَعْلَمُ خَائِنَةَ الْأَعْيُنِ وَمَا تُخْفِي الصُّدُورُ**
-
-</div>
-
-> *« Ô Allah, purifie mon cœur de l'hypocrisie, mes actes de l'ostentation, ma langue du mensonge, et mes yeux de la traîtrise. Car Tu connais les regards furtifs et ce que cachent les poitrines. »*
-
----
-
-## 📚 Sources et Références
-
-1. **Al-Muwatta'** — Imam Malik ibn Anas
-2. **Al-Mudawwana** — Sahnun, d'après Ibn Al-Qasim
-3. **Bidayat Al-Mujtahid** — Ibn Rushd Al-Hafid
-4. **Al-Qawanin Al-Fiqhiyyah** — Ibn Juzayy Al-Kalbi
-5. **Sahih Al-Bukhari** — Imam Al-Bukhari
-6. **Sahih Muslim** — Imam Muslim
-7. **Al-Majmu'** — Imam An-Nawawi
-
----
-
-**والله أعلم** — واللهُ تَعَالَى أَعْلَى وَأَعْلَم
+> **﴿ مَا يُرِيدُ اللَّهُ لِيَجْعَلَ عَلَيْكُمْ مِنْ حَرَجٍ وَلَٰكِنْ يُرِيدُ لِيُطَهِّرَكُمْ وَلِيُتِمَّ نِعْمَتَهُ عَلَيْكُمْ لَعَلَّكُمْ تَشْكُرُونَ ﴾**
+> *« Allah ne veut pas vous imposer quelque gêne, mais Il veut vous purifier et parfaire sur vous Son bienfait. Peut-être serez-vous reconnaissants. »* — [Al-Ma'ida : 6]
 `;

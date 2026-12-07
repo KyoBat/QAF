@@ -1,12 +1,11 @@
 /**
  * Fiqh - Leçon 009: L'Istinja et les Convenances des Toilettes
- * Les règles de purification après les besoins naturels
- * Contenu en Français - Approche Malikite avec comparaison
+ * Contenu en Français - version vérifiée (sources : Coran, Bukhari, Muslim, Muwatta)
  */
 
 export const content = `# 📜 الاِسْتِنْجَاءُ وَآدَابُ قَضَاءِ الحَاجَة — L'Istinja et les Convenances des Toilettes
 
-> *« Parmi la perfection de l'Islam : il a clarifié pour le musulman les convenances liées aux besoins naturels, préservant sa dignité et maintenant sa pureté. »*
+> *On dit à Salman : « Votre Prophète vous a tout enseigné, même la manière de faire vos besoins ! » Il répondit : « Oui. »* — Muslim (262)
 
 ---
 
@@ -15,87 +14,47 @@ export const content = `# 📜 الاِسْتِنْجَاءُ وَآدَابُ �
 ### Le Coran
 
 > **﴿ فِيهِ رِجَالٌ يُحِبُّونَ أَنْ يَتَطَهَّرُوا ۚ وَاللَّهُ يُحِبُّ الْمُطَّهِّرِينَ ﴾**
-> *« Là se trouvent des hommes qui aiment à se purifier, et Allah aime ceux qui se purifient. »*
-> — At-Tawbah : 108
-
-Ce verset fut révélé concernant les gens de Quba qui utilisaient l'eau pour se purifier après leurs besoins naturels.
+> *« On y trouve des gens qui aiment bien se purifier, et Allah aime ceux qui se purifient. »*
+> — At-Tawba : 108
 
 ---
 
 ### La Sunnah
 
-#### Hadith 1 : L'exhaustivité de l'enseignement prophétique
+#### Hadith 1 : Un enseignement complet
 
-> عَنْ **سَلْمَانَ الفَارِسِيِّ** رَضِيَ اللهُ عَنْهُ:
-> **« قِيلَ لَهُ: قَدْ عَلَّمَكُمْ نَبِيُّكُمْ ﷺ كُلَّ شَيْءٍ حَتَّى الْخِرَاءَةَ، قَالَ: فَقَالَ: أَجَلْ »**
-> *« On lui dit : « Votre Prophète ﷺ vous a tout enseigné, même la manière de faire vos besoins ! » Il répondit : « Oui. » »*
-> — Sahih Muslim (262)
+> عَنْ **سَلْمَانَ** رَضِيَ اللهُ عَنْهُ قَالَ: قِيلَ لَهُ: قَدْ عَلَّمَكُمْ نَبِيُّكُمْ ﷺ كُلَّ شَيْءٍ حَتَّى الْخِرَاءَةَ، قَالَ: فَقَالَ: أَجَلْ،
+> **« لَقَدْ نَهَانَا أَنْ نَسْتَقْبِلَ الْقِبْلَةَ لِغَائِطٍ أَوْ بَوْلٍ، أَوْ أَنْ نَسْتَنْجِيَ بِالْيَمِينِ، أَوْ أَنْ نَسْتَنْجِيَ بِأَقَلَّ مِنْ ثَلَاثَةِ أَحْجَارٍ، أَوْ أَنْ نَسْتَنْجِيَ بِرَجِيعٍ أَوْ بِعَظْمٍ »**
+> *On lui dit : « Votre Prophète vous a tout enseigné, même la manière de faire vos besoins ! » Il dit : « Oui. Il nous a interdit de faire face à la Qibla pour déféquer ou uriner, de nous nettoyer de la main droite, de nous nettoyer avec moins de trois pierres, et de nous nettoyer avec du crottin ou un os. »*
+> — Muslim (262)
 
-#### Hadith 2 : L'invocation d'entrée aux toilettes
+#### Hadith 2 : L'invocation en entrant
 
-> عَنْ **أَنَسِ بْنِ مَالِكٍ** رَضِيَ اللهُ عَنْهُ قَالَ: كَانَ النَّبِيُّ ﷺ إِذَا دَخَلَ الخَلَاءَ قَالَ:
-> **« اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الخُبُثِ وَالخَبَائِثِ »**
+> عَنْ **أَنَسِ بْنِ مَالِكٍ** رَضِيَ اللهُ عَنْهُ قَالَ: كَانَ النَّبِيُّ ﷺ إِذَا دَخَلَ الْخَلَاءَ قَالَ:
+> **« اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْخُبُثِ وَالْخَبَائِثِ »**
 > *« Ô Allah, je cherche refuge auprès de Toi contre les démons mâles et femelles. »*
-> — Muttafaq 'alayh (Al-Bukhari 142, Muslim 375)
+> — Al-Bukhari (142), Muslim (375)
 
-#### Hadith 3 : L'interdiction de faire face à la Qibla
+#### Hadith 3 : La Qibla
 
-> عَنْ **أَبِي أَيُّوبَ الأَنْصَارِيِّ** رَضِيَ اللهُ عَنْهُ أَنَّ النَّبِيَّ ﷺ قَالَ:
-> **« إِذَا أَتَيْتُمُ الغَائِطَ فَلَا تَسْتَقْبِلُوا القِبْلَةَ وَلَا تَسْتَدْبِرُوهَا، وَلَكِنْ شَرِّقُوا أَوْ غَرِّبُوا »**
-> *« Quand vous allez faire vos besoins, ne faites pas face à la Qibla ni ne lui tournez le dos. Orientez-vous plutôt vers l'est ou l'ouest. »*
-> — Muttafaq 'alayh (Al-Bukhari 144, Muslim 264)
+> عَنْ **أَبِي أَيُّوبَ الْأَنْصَارِيِّ** رَضِيَ اللهُ عَنْهُ أَنَّ النَّبِيَّ ﷺ قَالَ:
+> **« إِذَا أَتَيْتُمُ الْغَائِطَ فَلَا تَسْتَقْبِلُوا الْقِبْلَةَ وَلَا تَسْتَدْبِرُوهَا بِبَوْلٍ وَلَا غَائِطٍ، وَلَكِنْ شَرِّقُوا أَوْ غَرِّبُوا »**
+> *« Quand vous allez faire vos besoins, ne faites pas face à la Qibla et ne lui tournez pas le dos, ni pour uriner ni pour déféquer ; tournez-vous plutôt vers l'est ou l'ouest. »*
+> — Muslim (264), Al-Bukhari (144)
 
-#### Hadith 4 : Les deux maudits
+#### Hadith 4 : Les deux causes de malédiction
 
 > عَنْ **أَبِي هُرَيْرَةَ** رَضِيَ اللهُ عَنْهُ أَنَّ رَسُولَ اللهِ ﷺ قَالَ:
 > **« اتَّقُوا اللَّعَّانَيْنِ »** قَالُوا: وَمَا اللَّعَّانَانِ يَا رَسُولَ اللهِ؟ قَالَ: **« الَّذِي يَتَخَلَّى فِي طَرِيقِ النَّاسِ أَوْ فِي ظِلِّهِمْ »**
-> *« Prenez garde aux deux maudits. » Ils dirent : « Quels sont les deux maudits, ô Messager d'Allah ? » Il dit : « Celui qui fait ses besoins sur le chemin des gens ou dans leur ombre. »*
-> — Sahih Muslim (269)
+> *« Gardez-vous des deux choses qui attirent la malédiction. » Ils dirent : « Lesquelles, ô Messager d'Allah ? » Il dit : « Faire ses besoins sur le chemin des gens ou à leur ombre. »*
+> — Muslim (269)
 
-#### Hadith 5 : Les règles de l'Istijmar
+#### Hadith 5 : Se préserver de l'urine
 
-> عَنْ **سَلْمَانَ** رَضِيَ اللهُ عَنْهُ قَالَ:
-> **« نَهَانَا أَنْ نَسْتَقْبِلَ القِبْلَةَ لِغَائِطٍ أَوْ بَوْلٍ، وَأَنْ نَسْتَنْجِيَ بِاليَمِينِ، وَأَنْ نَسْتَنْجِيَ بِأَقَلَّ مِنْ ثَلَاثَةِ أَحْجَارٍ، وَأَنْ نَسْتَنْجِيَ بِرَجِيعٍ أَوْ بِعَظْمٍ »**
-> *« Il nous a interdit de faire face à la Qibla en déféquant ou en urinant, de faire l'Istinja avec la main droite, de faire l'Istinja avec moins de trois pierres, et de faire l'Istinja avec du crottin ou des os. »*
-> — Sahih Muslim (262)
-
-#### Hadith 6 : L'importance de se préserver de l'urine
-
-> عَنِ **ابْنِ عَبَّاسٍ** رَضِيَ اللهُ عَنْهُمَا قَالَ: قَالَ رَسُولُ اللهِ ﷺ:
-> **« اسْتَنْزِهُوا مِنَ البَوْلِ، فَإِنَّ عَامَّةَ عَذَابِ القَبْرِ مِنْهُ »**
-> *« Préservez-vous de l'urine, car la plupart du châtiment de la tombe en provient. »*
-> — Sunan Ad-Daraqutni (la version d'Abū Hurayra est authentifiée par al-Albānī)
-
----
-
-### 📚 Référencement (التخريج)
-
-| Source | Numéro | Statut |
-|--------|--------|--------|
-| **Sahih Al-Bukhari** | 142, 144, 152 | ✅ Sahih |
-| **Sahih Muslim** | 262, 264, 269, 375 | ✅ Sahih |
-| **Sunan Abu Dawud** | 4, 7, 30 | ✅ Sahih |
-| **Sunan At-Tirmidhi** | 5, 7 | ✅ Sahih |
-| **Sunan Ad-Daraqutni** | 1/128 | ✔️ Sahih selon al-Albānī (version d'Abū Hurayra) |
-
----
-
-## 🎓 Paroles des Savants (أقوال العلماء)
-
-> **Imam Malik ibn Anas** رحمه الله a dit dans *Al-Muwatta'* :
-> *« L'Istinja avec l'eau est préférable, mais l'Istijmar avec les pierres est suffisant si la souillure ne s'est pas étendue au-delà de son lieu habituel. »*
-
-> **Ibn Rushd Al-Hafid** رحمه الله a mentionné dans *Bidayat Al-Mujtahid* :
-> *« Les savants sont unanimes sur l'obligation de se purifier de l'urine et des selles, et ils divergent sur les moyens : l'eau seule, les pierres seules, ou les deux ensemble. »*
-
-> **An-Nawawi** رحمه الله a dit dans *Al-Majmu'* :
-> *« L'Istinja est obligatoire selon notre école (shafiite) avant chaque prière, et l'eau est le moyen le plus parfait pour atteindre la pureté requise. »*
-
-> **Ibn Qudama** رحمه الله a expliqué dans *Al-Mughni* :
-> *« L'Istijmar est une concession (rukhsa) pour faciliter les choses aux musulmans, mais combiner l'eau et les pierres est l'acte le plus complet et le plus préférable. »*
-
-> **Khalil ibn Ishaq** رحمه الله a précisé dans *Al-Mukhtasar* :
-> *« L'Istinja est requis pour toute souillure sortant des voies naturelles. Il devient obligatoire avant la prière et recommandé immédiatement après les besoins. »*
+> عَنِ **ابْنِ عَبَّاسٍ** رَضِيَ اللهُ عَنْهُمَا قَالَ: مَرَّ النَّبِيُّ ﷺ بِقَبْرَيْنِ فَقَالَ:
+> **« إِنَّهُمَا لَيُعَذَّبَانِ، وَمَا يُعَذَّبَانِ فِي كَبِيرٍ، أَمَّا أَحَدُهُمَا فَكَانَ لَا يَسْتَتِرُ مِنَ الْبَوْلِ، وَأَمَّا الْآخَرُ فَكَانَ يَمْشِي بِالنَّمِيمَةِ »**
+> *Le Prophète ﷺ passa près de deux tombes et dit : « Ils sont châtiés, et ce n'est pas pour une chose (difficile à éviter) : l'un ne se préservait pas de l'urine, l'autre colportait la médisance. »*
+> — Al-Bukhari (218), Muslim (292)
 
 ---
 
@@ -105,209 +64,116 @@ Ce verset fut révélé concernant les gens de Quba qui utilisaient l'eau pour s
 
 | Terme Arabe | Translittération | Racine | Définition Technique |
 |-------------|------------------|--------|---------------------|
-| **الاِسْتِنْجَاء** | Al-Istinja' | ن-ج-و | Purification des parties intimes avec l'eau après les besoins naturels |
-| **الاِسْتِجْمَار** | Al-Istijmar | ج-م-ر | Purification avec des pierres ou équivalent (papier, mouchoir) |
-| **الخَلَاء** | Al-Khala' | خ-ل-و | Lieu isolé pour faire ses besoins (toilettes) |
-| **الخُبُث** | Al-Khubuth | خ-ب-ث | Les démons mâles (pluriel de خَبِيث) |
-| **الخَبَائِث** | Al-Khaba'ith | خ-ب-ث | Les démons femelles (pluriel de خَبِيثَة) |
-| **الغَائِط** | Al-Gha'it | غ-و-ط | À l'origine : lieu bas. Par métonymie : les excréments |
-| **الاِسْتِبْرَاء** | Al-Istibra' | ب-ر-أ | S'assurer du vidage complet de l'urine |
-| **الرَّجِيع** | Ar-Raji' | ر-ج-ع | Le crottin des animaux (ce qui revient après digestion) |
-
-### 💡 Point de Balaghah
-
-> 💡 **Point de Balaghah** : Dans le hadith « اتَّقُوا اللَّعَّانَيْنِ » (Prenez garde aux deux choses qui attirent la malédiction), l'expression « اللَّعَّانَيْنِ » désigne les deux actes qui attirent la malédiction des gens. C'est une métonymie (مجاز مرسل) où la cause (l'acte) est désignée par son effet (la malédiction). Cette tournure rhétorique amplifie la gravité de ces comportements.
+| **الاِسْتِنْجَاء** | Al-Istinja' | ن-ج-و | Se nettoyer après les besoins |
+| **الاِسْتِجْمَار** | Al-Istijmar | ج-م-ر | Se nettoyer avec des pierres |
+| **الخَلَاء** | Al-Khala' | خ-ل-و | Le lieu où l'on fait ses besoins |
+| **الخُبُث** | Al-Khubuth | خ-ب-ث | Les démons mâles |
+| **الخَبَائِث** | Al-Khaba'ith | خ-ب-ث | Les démons femelles |
+| **الغَائِط** | Al-Gha'it | غ-و-ط | À l'origine : lieu bas ; puis les selles |
+| **الرَّجِيع** | Ar-Raji' | ر-ج-ع | Le crottin |
 
 ---
 
 ## 📚 Explication Détaillée (الشرح المفصل)
 
-### 🔷 Définitions et Distinctions
+### 🔷 En entrant
 
-| Terme | Définition |
-|-------|------------|
-| **Istinja (الاِسْتِنْجَاء)** | Purification des parties intimes avec de l'eau |
-| **Istijmar (الاِسْتِجْمَار)** | Purification avec des pierres ou leurs substituts (papier, mouchoirs) |
-| **Istibra' (الاِسْتِبْرَاء)** | S'assurer que la vessie est complètement vide |
+Dire : « اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْخُبُثِ وَالْخَبَائِثِ » (Al-Bukhari 142, Muslim 375).
 
-### 🔷 Convenances Avant d'Entrer aux Toilettes
+### 🔷 Pendant les besoins
 
-1. **Prononcer l'invocation** : « بِسْمِ اللهِ، اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الخُبُثِ وَالخَبَائِثِ »
-2. **Entrer avec le pied gauche** : Car le gauche est pour les choses nuisibles
-3. **Ne pas emporter ce qui contient le nom d'Allah** : Sauf nécessité (téléphone avec applications)
+| Règle | Preuve |
+|-------|--------|
+| **Ne pas faire face à la Qibla ni lui tourner le dos** | Muslim (264), Muslim (262) |
+| **Ce que vit Ibn 'Umar** | « Je montai sur le toit de la maison de Hafsa et vis le Messager d'Allah ﷺ faire ses besoins dos à la Qibla, face au Sham » (Al-Bukhari 148) |
+| **Ce que fit Abu Ayyub** | « Nous arrivâmes au Sham et trouvâmes des latrines construites face à la Qibla : nous nous en détournions et demandions pardon à Allah » (Muslim 264) |
+| **Pas sur le chemin des gens ni à leur ombre** | Muslim (269) |
+| **Pas dans l'eau stagnante** | « Que nul d'entre vous n'urine dans l'eau stagnante qui ne coule pas, pour ensuite s'y laver » (Al-Bukhari 239) |
+| **Pas de la main droite** | « Que nul d'entre vous ne touche son sexe de sa main droite en urinant, ni ne s'essuie de sa main droite » (Al-Bukhari 153, Muslim 267) |
+| **On ne rend pas le salut** | Un homme passa et salua le Prophète ﷺ pendant qu'il urinait ; il ne lui rendit pas le salut (Muslim 370) |
+| **Uriner debout** | Hudhayfa : le Prophète ﷺ vint à un dépotoir et urina debout (Al-Bukhari 224, Muslim 273) ; Ibn 'Umar urinait debout (Al-Muwaṭṭa' 2, 111) |
+| **Se préserver de l'urine** | Al-Bukhari (218) |
 
-### 🔷 Interdictions Pendant les Besoins Naturels
+### 🔷 Le nettoyage
 
-| Lieu | Règle concernant la Qibla |
-|------|---------------------------|
-| En plein air | ❌ Interdit de faire face ou de tourner le dos à la Qibla |
-| Dans un bâtiment | ✅ Permis selon l'avis correct (preuve : hadith d'Ibn Umar) |
-
-**Autres interdictions :**
-- ❌ Uriner dans l'eau stagnante
-- ❌ Uriner sur les chemins ou dans les zones ombragées
-- ❌ Uriner dans les trous (danger des animaux)
-- ❌ Parler pendant les besoins
-- ❌ Uriner debout sans nécessité
-
-### 🔷 Convenances à la Sortie
-
-1. **Sortir avec le pied droit** : Inverse de l'entrée
-2. **Dire l'invocation** : « غُفْرَانَكَ » (Je demande Ton pardon)
-3. ⚠️ L'invocation « الحَمْدُ للهِ الَّذِي أَذْهَبَ عَنِّي الأَذَى وَعَافَانِي » est rapportée par un hadith **faible** (Ibn Mājah 301) : la sunna établie est « غُفْرَانَكَ » (Abū Dāwūd 30, at-Tirmidhī 7)
-
-### 🔷 Conditions de Validité de l'Istijmar
-
-1. **Utiliser un matériau pur** : Pas quelque chose d'impur
-2. **Utiliser un matériau absorbant** : Pierres, papier (pas le verre lisse)
-3. **Minimum trois essuyages** : Jusqu'à obtenir la propreté
-4. **L'impureté ne s'est pas étendue** : Sinon l'eau devient obligatoire
-
-### 🔷 Ce qui Est Interdit pour l'Istijmar
-
-| Objet Interdit | Raison de l'Interdiction |
-|----------------|--------------------------|
-| Les os | Nourriture des djinns |
-| Le crottin | Fourrage pour les animaux des djinns |
-| La nourriture | Respect de la bénédiction d'Allah |
-| Ce qui porte le nom d'Allah | Honorer Allah ﷻ |
-| La main droite | Préserver sa dignité |
-
-### 🔷 La Meilleure Méthode de Purification
-
-| Méthode | Statut |
-|---------|--------|
-| L'eau seulement | ✅ Suffisant |
-| Les pierres seulement (avec conditions) | ✅ Suffisant |
-| Les pierres puis l'eau | ✅ **Le meilleur** |
-
-### 🔷 L'Istibra' (Vidage Complet)
-
-**Pour les hommes** : Secouer doucement, tousser, ou marcher un peu jusqu'à certitude du vidage.
-
-**Pour les femmes** : Pas nécessaire en raison de la courte longueur de l'urètre.
+| Moyen | Preuve |
+|-------|--------|
+| **L'eau** | Anas : « Le Messager d'Allah ﷺ entrait au lieu d'aisance ; un garçon et moi portions une outre d'eau, et il se nettoyait avec l'eau » (Muslim 271, Al-Bukhari 150) |
+| **Les pierres, au moins trois** | Muslim (262) |
+| **Un nombre impair** | « Celui qui se nettoie avec des pierres, qu'il en prenne un nombre impair » (Al-Bukhari 161, Al-Muwaṭṭa' 2, 2) |
+| **Ni os ni crottin** | « Cherche-moi des pierres pour me nettoyer, et ne m'apporte ni os ni crottin » (Al-Bukhari 155) ; « Ils font partie de la nourriture des djinns » (Al-Bukhari 3860) |
+| 🟡 **Ce que disait Mālik** | « Il m'est parvenu que certains de ceux qui nous ont précédés se lavaient à l'eau après les selles ; et moi, j'aime laver mon sexe de l'urine » (Al-Muwaṭṭa' 2, 111) |
 
 ---
 
-## ⚖️ Points de vue des Écoles (آراء المذاهب)
+## ⚖️ Points tirés des textes
 
-| Question | 🟡 Malikite | 🟢 Hanafite | 🔵 Shafiite | 🟣 Hanbalite |
-|----------|-------------|-------------|-------------|--------------|
-| **Statut de l'Istinja** | Obligatoire avant la prière | Obligatoire avant la prière | Obligatoire après chaque besoin | Obligatoire avant la prière |
-| **Istijmar seul** | ✅ Suffisant si conditions remplies | ✅ Suffisant | ✅ Suffisant avec 3 pierres | ✅ Suffisant avec nombre impair |
-| **Face à la Qibla (bâtiment)** | ✅ Permis (makruh pour certains) | ✅ Permis | ⚠️ Makruh | ✅ Permis |
-| **Nombre de pierres** | Pas de nombre fixe : c'est la propreté qui compte (impair recommandé) | Pas de minimum strict | 3 minimum obligatoire | 3 minimum (nombre impair préféré) |
-| **L'Istibra'** | Recommandé | Obligatoire pour les hommes | Recommandé | Recommandé fortement |
-
-### Détails par École
-
-| Madhab | Position sur l'Istinja | Preuve | Référence |
-|--------|------------------------|--------|-----------|
-| 🟡 **Malikite** | **Obligatoire avant la prière, recommandé immédiatement après**. L'eau est préférable mais les pierres suffisent. | Hadith de Salman | *Al-Mudawwana*, *Mukhtasar Khalil* |
-| 🟢 **Hanafite** | Obligatoire avant la prière. La priorité est à l'eau. | Hadith d'Anas | *Bada'i As-Sana'i* |
-| 🔵 **Shafiite** | Obligatoire après chaque souillure. Trois pierres minimum. | Hadith de Salman | *Al-Majmu'* |
-| 🟣 **Hanbalite** | Obligatoire. Nombre impair préféré (3, 5, 7). | Hadith d'Abu Hurayrah | *Al-Mughni* |
+1. **Un enseignement complet :** la Sunna enseigne même la manière de faire ses besoins (Muslim 262).
+2. **Respecter les autres :** pas de besoins sur le chemin des gens ni à leur ombre (Muslim 269).
+3. **Se préserver de l'urine :** négliger cela fait partie des causes du châtiment de la tombe (Al-Bukhari 218).
 
 ---
 
-## 🌍 Applications Modernes (التطبيقات المعاصرة)
+## 📌 Cas Pratiques
 
-| Situation Moderne | Problème | Solution Jurisprudentielle |
-|-------------------|----------|---------------------------|
-| 📱 **Téléphone aux toilettes** | Applications du Coran installées | ✅ Permis si le Coran n'est pas ouvert. Éviter par précaution. |
-| 🧻 **Papier toilette** | Remplace-t-il les pierres ? | ✅ Oui, c'est un substitut valide car il est absorbant et pur. |
-| 🚿 **Douchettes (shataf)** | Utilisation comme Istinja | ✅ Excellent moyen, combine facilité et pureté complète. |
-| 🚽 **Toilettes publiques** | Direction de la Qibla | ✅ Permis dans les bâtiments selon l'avis correct. |
-| 🏢 **Travail** | Temps limité aux toilettes | Faire l'Istijmar puis compléter avec l'eau pour le wudu. |
-| ✈️ **Avion** | Espace restreint, turbulences | L'Istijmar avec papier suffit. L'eau si disponible. |
-| 🏥 **Patients alités** | Incapacité de se déplacer | Le soignant peut aider, ou utiliser des lingettes humides. |
+### 🚽 Cas 1 : Des toilettes orientées vers la Qibla
 
-### 📌 Fatwa Contemporaine
+> **Situation** : Dans ton nouvel appartement, les toilettes sont orientées vers la Qibla.
 
-Les savants contemporains comme le Cheikh Ibn Baz رحمه الله et le Cheikh Al-Uthaymin رحمه الله ont confirmé que le papier toilette moderne est un substitut valide aux pierres mentionnées dans les hadiths, car il remplit les mêmes conditions : pur, absorbant, et efficace pour nettoyer.
+<details>
+<summary>📜 Voir la réponse</summary>
+
+Abu Ayyub : « Nous arrivâmes au Sham et trouvâmes des latrines construites face à la Qibla : nous nous en détournions et demandions pardon à Allah. » — Muslim (264). Ibn 'Umar vit le Prophète ﷺ, dans une maison, faire ses besoins dos à la Qibla — Al-Bukhari (148).
+
+</details>
 
 ---
 
-## ⚠️ Erreurs Courantes (الأخطاء الشائعة)
+### 👋 Cas 2 : Un salut pendant les besoins
 
-| Erreur | ❌ Ce que les gens font | ✅ Ce qu'il faut faire |
-|--------|------------------------|------------------------|
-| **Oublier l'invocation** | Entrer sans rien dire | Dire « اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الخُبُثِ وَالخَبَائِثِ » |
-| **Utiliser la main droite** | Se nettoyer avec la main droite | Toujours utiliser la main gauche pour l'Istinja |
-| **Ne pas vérifier le vidage** | Commencer le wudu immédiatement | Faire l'Istibra' (s'assurer du vidage complet) |
-| **Un seul essuyage** | Un passage rapide suffirait | Minimum 3 essuyages jusqu'à propreté |
-| **Parler aux toilettes** | Répondre au téléphone | Ne pas parler, surtout pour le dhikr |
-| **Négliger l'urine** | Se précipiter après urination | Prendre le temps de s'assurer de la pureté |
-| **Waswasa** | Se laver excessivement par doute | Se baser sur la certitude, ignorer les doutes |
+> **Situation** : Quelqu'un te salue alors que tu es en train d'uriner.
 
----
+<details>
+<summary>📜 Voir la réponse</summary>
 
-## ❓ FAQ (الأسئلة الشائعة)
+Un homme salua le Prophète ﷺ pendant qu'il urinait ; il ne lui rendit pas le salut. — Muslim (370)
 
-**Q1 : Puis-je entrer aux toilettes avec mon téléphone qui contient des applications du Coran ?**
-> ✅ Oui, c'est permis si le Coran n'est pas affiché à l'écran. Le Coran numérique n'a pas le même statut que le Mushaf physique. Cependant, par précaution et respect, il vaut mieux éviter si possible.
-
-**Q2 : Que faire si je suis atteint de waswasa (doutes obsessionnels) concernant la pureté ?**
-> Le Prophète ﷺ a dit : « Si l'un d'entre vous ressent quelque chose dans son ventre et n'est pas sûr si quelque chose est sorti ou non, qu'il ne quitte pas la mosquée jusqu'à ce qu'il entende un son ou sente une odeur. » Ignorez les doutes et basez-vous sur la certitude. Cherchez refuge auprès d'Allah contre Satan.
-
-**Q3 : Est-il permis d'uriner debout ?**
-> 🟡 Selon les Malikites : La base est d'uriner assis car c'est plus discret et protège des éclaboussures. Il est permis de le faire debout en cas de nécessité ou si on est à l'abri des souillures, comme l'a fait le Prophète ﷺ une fois.
-
-**Q4 : Quelle est la différence entre Istinja et Istijmar ?**
-> L'**Istinja** utilise l'eau pour la purification. L'**Istijmar** utilise des pierres ou équivalents (papier). Les deux sont valides, mais combiner les deux est le meilleur.
-
-**Q5 : Combien de fois doit-on essuyer dans l'Istijmar ?**
-> Minimum 3 fois, puis continuer si nécessaire jusqu'à atteindre la propreté. Le Prophète ﷺ a recommandé un nombre impair (3, 5, 7...).
-
-**Q6 : Pourquoi les os et le crottin sont-ils interdits pour l'Istijmar ?**
-> Le Prophète ﷺ a expliqué que les os sont la nourriture des djinns musulmans et le crottin est le fourrage de leurs animaux. C'est donc par respect envers eux.
+</details>
 
 ---
 
-## 🎯 Action Concrète
+### 🪨 Cas 3 : Sans eau
 
-**Cette semaine, perfectionnez vos pratiques aux toilettes :**
+> **Situation** : Tu n'as pas d'eau pour te nettoyer après tes besoins.
 
-1. **Mémorisez les invocations** — Apprenez l'invocation d'entrée (« اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الخُبُثِ وَالخَبَائِثِ ») et celle de sortie (« غُفْرَانَكَ »)
+<details>
+<summary>📜 Voir la réponse</summary>
 
-2. **Vérifiez votre technique** — Utilisez la main gauche, faites au moins 3 essuyages, assurez-vous du vidage complet avant le wudu
+Le Prophète ﷺ demanda des pierres et dit : « ne m'apporte ni os ni crottin » (Al-Bukhari 155) ; au moins trois pierres (Muslim 262), en nombre impair (Al-Bukhari 161).
 
-3. **Installez une douchette** — Si vous ne l'avez pas encore, c'est la sunnah de combiner pierres/papier puis eau
+</details>
 
-4. **Combattez la waswasa** — Si vous avez tendance à douter, rappelez-vous la règle : la certitude ne disparaît pas par le doute
+---
 
-> 💡 **Conseil** : Affichez les invocations sur un petit papier près de la porte des toilettes jusqu'à les mémoriser parfaitement.
+## ❓ Questions d'auto-évaluation
+
+1. Que dit-on en entrant aux toilettes ?
+2. Quelles sont les quatre interdictions citées par Salman ?
+3. Pourquoi l'un des deux hommes était-il châtié dans sa tombe ?
+4. Avec quoi le Prophète ﷺ a-t-il interdit de se nettoyer ?
+
+---
+
+## 📝 Résumé de la leçon
+
+- En entrant, on demande refuge auprès d'Allah (Al-Bukhari 142).
+- On ne fait pas face à la Qibla, on n'utilise pas la main droite, ni os ni crottin.
+- On se nettoie avec de l'eau ou au moins trois pierres, et on se préserve de l'urine.
 
 ---
 
 ## 📝 Invocation de Clôture
 
-<div dir="rtl">
-
-**اللَّهُمَّ إِنَّا نَسْأَلُكَ الطَّهَارَةَ فِي قُلُوبِنَا وَأَبْدَانِنَا، وَنَعُوذُ بِكَ مِنْ كُلِّ نَجَاسَةٍ وَدَنَسٍ. اللَّهُمَّ طَهِّرْنَا بِالثَّلْجِ وَالمَاءِ وَالبَرَدِ، وَنَقِّنَا مِنَ الذُّنُوبِ وَالخَطَايَا كَمَا يُنَقَّى الثَّوْبُ الأَبْيَضُ مِنَ الدَّنَسِ.**
-
-</div>
-
-> *« Ô Allah, nous Te demandons la pureté de nos cœurs et de nos corps, et nous cherchons refuge auprès de Toi contre toute impureté et souillure. Ô Allah, purifie-nous par la neige, l'eau et la grêle, et nettoie-nous de nos péchés et fautes comme on nettoie le vêtement blanc de la saleté. »*
-
----
-
-## 📚 Sources et Références
-
-1. **Al-Muwatta'** — Imam Malik ibn Anas
-2. **Al-Mudawwana** — Imam Malik (rapporté par Sahnun)
-3. **Mukhtasar Khalil** — Khalil ibn Ishaq
-4. **Bidayat Al-Mujtahid** — Ibn Rushd Al-Hafid
-5. **Al-Majmu' Sharh Al-Muhadhdhab** — Imam An-Nawawi
-6. **Al-Mughni** — Ibn Qudama Al-Maqdisi
-7. **Sahih Al-Bukhari** — Imam Al-Bukhari
-8. **Sahih Muslim** — Imam Muslim
-9. **Sunan Abu Dawud** — Imam Abu Dawud
-10. **Zad Al-Ma'ad** — Ibn Al-Qayyim
-
----
-
-**والله أعلم** — واللهُ تَعَالَى أَعْلَى وَأَعْلَم
-
-*Qu'Allah nous accorde la pureté extérieure et intérieure, et nous aide à suivre la Sunnah dans tous les aspects de notre vie.*
+> **﴿ وَاللَّهُ يُحِبُّ الْمُطَّهِّرِينَ ﴾**
+> *« et Allah aime ceux qui se purifient. »* — [At-Tawba : 108]
 `;
