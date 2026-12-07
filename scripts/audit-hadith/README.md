@@ -26,6 +26,9 @@ python3 ayah.py 2:255 7:205             # verset + Hamidullah + Saheeh Internati
 python3 structure.py $L --sections      # inventaire des sections (ancien)
 ```
 
+`prune.py` : suppressions identiques dans les trois langues, par position (section, ligne
+de tableau, puce, question).
+
 `patch_text.py` : remplacements exacts (chaque ancien texte doit apparaître
 une seule fois), pour les éditions par script.
 

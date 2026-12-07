@@ -64,13 +64,6 @@ After every good deed:
 
 </details>
 
-<details>
-<summary><strong>Why did Ibrāhīm ask for acceptance although he was a prophet?</strong></summary>
-
-To teach us to fear Allah and not to be proud of our deeds: acceptance comes from Allah alone.
-
-</details>
-
 ---
 
 ## 🤲 ② “Our Lord, make us submit to You”
@@ -210,7 +203,7 @@ Ibrāhīm, in old age, asks for a righteous child. Allah says:
 | **Rabbi** | Calling upon Allah as Lord |
 | **Hab lī** | Grant me, without anything in return |
 | **Mina aṣ-ṣāliḥīn** | A righteous child |
-| **The answer** | Allah gave him glad tidings of Ismā‘īl, the forbearing |
+| **The answer** | Allah gave him glad tidings of a forbearing boy |
 | **Use** | When asking for righteous offspring |
 
 ---
@@ -328,17 +321,6 @@ Ibrāhīm asks for security for Makkah and that he and his sons be kept away fro
 | **Wa baniyya** | And my sons |
 | **An na‘buda al-aṣnām** | Associating partners with Allah |
 | **Fear of shirk** | Even the prophets feared shirk |
-
-#### ❓ Frequently Asked Questions
-
-<details>
-<summary><strong>Why did Ibrāhīm fear worshipping idols although he was a prophet?</strong></summary>
-
-To teach us to fear shirk and never to feel safe from trial.
-
-</details>
-
----
 
 ## 📚 Quick summary of the supplications
 

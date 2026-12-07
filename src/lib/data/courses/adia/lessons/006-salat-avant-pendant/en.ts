@@ -158,9 +158,9 @@ Before reciting al-Fātiḥa or a surah:
 
 ## 🤲 ④ Invocation 4: In bowing (Rukū‘)
 
-In bowing, one says the obligatory tasbih, then the recommended invocation:
+In bowing, one says the tasbih, then the invocation:
 
-### 📿 The obligatory tasbih
+### 📿 The tasbih
 
 > **🔵 « سُبْحَانَ رَبِّيَ الْعَظِيمِ » 🔵**
 >
@@ -241,7 +241,7 @@ From Rifā‘a ibn Rāfi‘ — may Allah be pleased with him:
 
 Prostration is **when the servant is closest to his Lord**, so it is recommended to supplicate much in it.
 
-### 📿 The obligatory tasbih
+### 📿 The tasbih
 
 > **🔵 « سُبْحَانَ رَبِّيَ الْأَعْلَى » 🔵**
 >
@@ -317,20 +317,6 @@ Between the two prostrations, one says:
 
 ---
 
-## 🎓 Importance of these invocations
-
-### 📌 Wisdom of these invocations
-
-**1. The Adhan invocation**: connects the heart to the prayer from the call itself
-
-**2. The opening invocation**: brings the worshipper into humility and the glorification of Allah
-
-**3. The remembrances of rukū‘ and sujūd**: exalt Allah in every movement of the prayer
-
-**4. Supplication in prostration**: the best moment to call upon Allah and implore Him
-
----
-
 ## 🌍 Practical application
 
 ### 📱 How to integrate these invocations into your prayer?
@@ -357,7 +343,6 @@ Between the two prostrations, one says:
 ### ❌ Mistakes
 
 - **Not repeating after the muezzin** → losing a great merit
-- **Leaving the opening invocation** → missing a confirmed sunnah
 - **Not supplicating in prostration** → losing the best moment for supplication
 - **Rushing through the positions** → prevents humility
 
@@ -372,34 +357,21 @@ Between the two prostrations, one says:
 ---
 
 ## ❓ Frequently asked questions
+**Q1: Can I ask for whatever I wish in prostration?**
 
-**Q1: Should one supplicate only in Arabic during prayer?**
-
-**A:** Yes for **the obligatory and recommended remembrances** of the prayer, which are said in Arabic. For **personal supplication in prostration**, another language is permitted when needed, but **Arabic remains preferable**.
-
----
-
-**Q2: What if I forget the opening invocation?**
-
-**A:** **Nothing is held against you**: it is a **recommended sunnah**, not an obligation. If you remember it during the recitation, do not interrupt the recitation to say it.
+**A:** **Yes**: after the tasbih, ask for all the **good of this world and the Hereafter**: “As for prostration, strive in supplication in it, for it is worthy that you be answered” (Muslim 479); “so supplicate much” (Muslim 482).
 
 ---
 
-**Q3: Can I ask for whatever I wish in prostration?**
-
-**A:** **Yes**: after the obligatory tasbih, it is recommended to ask for all the **good of this world and the Hereafter**, for prostration is when one is closest to being answered.
-
----
-
-**Q4: How many times should I say « Rabbi ighfir lī » between the two prostrations?**
+**Q2: How many times should I say « Rabbi ighfir lī » between the two prostrations?**
 
 **A:** Ḥudhayfa — may Allah be pleased with him — reports that the Prophet ﷺ would say between the two prostrations: « رَبِّ اغْفِرْ لِي، رَبِّ اغْفِرْ لِي » (Abū Dāwūd 874, an-Nasā’ī 1145).
 
 ---
 
-**Q5: Should the Adhan invocation be said at every call?**
+**Q3: Should the Adhan invocation be said at every call?**
 
-**A:** **Yes**, it is recommended to say it at every Adhan, whether or not you are going to pray at the mosque.
+**A:** **Yes**, it is recommended to say it at every Adhan, whether or not you are going to pray at the mosque: “Whoever says, when he hears the call…” (al-Bukhārī 614).
 
 ---
 

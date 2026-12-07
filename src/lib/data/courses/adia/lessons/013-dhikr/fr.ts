@@ -51,13 +51,6 @@ D’après Abou Hourayra (qu’Allah l’agrée), le Prophète ﷺ a dit :
 
 </details>
 
-<details>
-<summary><strong>Faut-il le dire d’un seul coup ?</strong></summary>
-
-Non, on peut le répartir sur la journée, mais il est préférable de le faire en continu.
-
-</details>
-
 ---
 
 ## 🤲 ② « Gloire et louange à Allah, gloire à Allah le Très Grand »
@@ -193,7 +186,6 @@ D’après Abou Moussa Al-Ash‘ari (qu’Allah l’agrée), le Prophète ﷺ a 
 | **Lā quwwata**         | Pas de force sans Allah |
 | **illā billāh**        | Tout dépend de la volonté d’Allah |
 | **Trésor du Paradis**  | Récompense immense |
-| **Usage**              | Lors des difficultés, épreuves |
 
 ---
 
@@ -223,7 +215,6 @@ D’après Abou Hourayra (qu’Allah l’agrée), le Prophète ﷺ a dit :
 | Élément                | Explication |
 |------------------------|-------------|
 | **Allāhumma ṣalli**    | Demander à Allah d’élever le Prophète |
-| **wa ‘alā ālihi**      | Inclure la famille et les proches |
 | **kamā ṣallayta ‘alā Ibrāhīm** | Parallèle avec la famille d’Ibrahim |
 | **ḥamīdun majīd**      | Allah est digne de louange et de gloire |
 | **Récompense**         | 10 miséricordes pour chaque prière |
@@ -263,11 +254,9 @@ D’après Abou Hourayra (qu’Allah l’agrée), le Prophète ﷺ a dit :
 
 ### 🌟 Bienfaits de la persévérance dans le dhikr
 
-- Purifie le cœur de l’insouciance et des péchés
 - Protection contre le diable toute la journée
 - Récompense immense (comme affranchir des esclaves)
 - Facile à la langue, lourde dans la balance
-- Allah aime ceux qui se rappellent de Lui
 
 ---
 

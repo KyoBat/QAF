@@ -302,6 +302,8 @@ The supplication of Ādam and Ḥawwā’ after they ate from the tree: Allah ac
 
 ### 🌟 Conditions of sincere repentance
 
+According to an-Nawawī (*Riyāḍ aṣ-Ṣāliḥīn*, chapter on repentance):
+
 1. **Stop** the sin at once
 2. **Regret** what was done
 3. **Resolve** not to return to it

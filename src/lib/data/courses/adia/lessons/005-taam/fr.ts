@@ -38,19 +38,6 @@ D'après 'Umar ibn Abī Salamah — qu'Allah l'agrée :
 
 [Rapporté par al-Bukhārī: 5376, Muslim: 2022]
 
-#### ⚠️ Statut Juridique de la Basmala
-
-| École | Statut | Argument |
-|-------|--------|----------|
-| 🟢 **Ḥanafī** | Obligatoire | En raison de l'ordre prophétique |
-| 🟡 **Mālikī** | Sunna fortement recommandée | L'ordre est pour la recommandation |
-| 🔵 **Shāfi'ī** | Sunna fortement recommandée | L'ordre est pour la recommandation |
-| 🟣 **Ḥanbalī** | Obligatoire | En raison de l'ordre prophétique |
-
-**L'avis le plus sûr** : Sunna fortement recommandée, et le plus prudent est de toujours la préserver.
-
----
-
 ## 🤲 ② Invocation 2 : Al-ḥamdu lillāh (Après le Repas)
 
 #### Texte Arabe avec Tashkīl Complet
@@ -194,9 +181,6 @@ D'après al-Miqdād ibn al-Aswad — qu'Allah l'agrée (récit résumé) : une n
 
 | Bonne manière | Explication |
 |---------------|-------------|
-| 🍽️ **Manger de la main droite** | Sunna fortement recommandée |
-| 👄 **Prendre de petites bouchées** | Bien mâcher |
-| 🤐 **Ne pas parler la bouche pleine** | Une question de politesse |
 | 👥 **Manger avec les autres** | « La nourriture d'un seul suffit à deux » (Muslim 2059) |
 | 🧹 **Se lécher les doigts** | « Car il ne sait pas dans lequel se trouve la bénédiction » |
 
@@ -211,9 +195,8 @@ D'après Abū Hurayrah — qu'Allah l'agrée — le Prophète ﷺ a dit :
 | Bonne manière | Bénéfice |
 |---------------|----------|
 | **Louer Allah** | Remercier pour le bienfait |
-| **Nettoyer le plat** | La bénédiction |
-| **Se laver les mains** | La propreté |
-| **Se rincer la bouche** | Enlever les restes de nourriture |
+| **Nettoyer le plat** | La bénédiction (Muslim 2034) |
+| **Se rincer la bouche** | Enlever les restes de nourriture (al-Bukhārī 209) |
 
 ---
 
@@ -249,28 +232,16 @@ D'après Anas ibn Mālik — qu'Allah l'agrée — le Messager d'Allah ﷺ a dit
 
 | ✅ | Action |
 |----|--------|
-| ☐ | **Je me suis lavé les mains** |
 | ☐ | **J'ai dit Bismillāh** |
 | ☐ | **J'ai mangé de la main droite** |
 | ☐ | **J'ai mangé de ce qui était devant moi** |
 | ☐ | **Je me suis léché les doigts** |
 | ☐ | **J'ai loué Allah** |
 
-### 🏡 Enseigner aux Enfants
-
-| Âge | Ce qu'on enseigne |
-|-----|-------------------|
-| **2-3 ans** | Dire « Bismillāh » |
-| **4-5 ans** | Manger de la main droite |
-| **6-7 ans** | Toutes les bonnes manières du repas |
-| **8 ans et plus** | Les invocations complètes |
-
 ### 💡 Conseils Pratiques
 
 | Situation | Conseil |
 |-----------|---------|
-| **Au restaurant** | Dire la Basmala discrètement ou à voix basse |
-| **Repas avec un non-musulman** | Dire la Basmala, même à voix basse |
 | **Nourriture douteuse** | Être prudent : « Laisse ce qui te fait douter pour ce qui ne te fait pas douter » (at-Tirmidhī 2518) |
 
 ---
@@ -284,7 +255,7 @@ D'après Anas ibn Mālik — qu'Allah l'agrée — le Messager d'Allah ﷺ a dit
 | ❌ Manger sans Bismillāh | ✅ « Bismillāh » |
 | ❌ Manger de la main gauche | ✅ Manger de la main droite |
 | ❌ Ne pas louer Allah après le repas | ✅ « Al-ḥamdu lillāh » |
-| ❌ Jeter la nourriture | ✅ Respecter le bienfait |
+| ❌ Jeter la nourriture | ✅ Ramasser la bouchée tombée et la manger (Muslim 2034) |
 | ❌ L'excès de nourriture | ✅ La modération |
 
 ### 📖 Allah le Très-Haut dit
@@ -298,24 +269,6 @@ D'après Anas ibn Mālik — qu'Allah l'agrée — le Messager d'Allah ﷺ a dit
 ---
 
 ## ❓ Questions Fréquentes
-
-### « Dois-je dire Bismillāh pour chaque bouchée ? »
-
-**Réponse** : Non, **une seule fois au début du repas suffit**.
-
----
-
-### « Si je mange avec un non-musulman, dois-je dire la Basmala ? »
-
-**Réponse** : ✅ Oui, dis la Basmala, même à voix basse.
-
----
-
-### « Peut-on manger de la main gauche pour une excuse ? »
-
-**Réponse** : Oui, **pour une excuse** (blessure, maladie) ; sinon, on mange de la main droite.
-
----
 
 ### « Que dire si on me sert une nourriture que je n'aime pas ? »
 

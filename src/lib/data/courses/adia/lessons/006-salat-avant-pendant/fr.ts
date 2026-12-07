@@ -158,9 +158,9 @@ Avant de réciter la Fātiḥa ou une sourate :
 
 ## 🤲 ④ Invocation 4 : Dans l’inclinaison (Rukū‘)
 
-Dans l’inclinaison, on dit le tasbih obligatoire, puis l’invocation recommandée :
+Dans l’inclinaison, on dit le tasbih, puis l’invocation :
 
-### 📿 Le tasbih obligatoire
+### 📿 Le tasbih
 
 > **🔵 « سُبْحَانَ رَبِّيَ الْعَظِيمِ » 🔵**
 >
@@ -241,7 +241,7 @@ D’après Rifā‘a ibn Rāfi‘ — qu’Allah l’agrée :
 
 La prosternation est **le moment où le serviteur est le plus proche de son Seigneur** : il est recommandé d’y multiplier les invocations.
 
-### 📿 Le tasbih obligatoire
+### 📿 Le tasbih
 
 > **🔵 « سُبْحَانَ رَبِّيَ الْأَعْلَى » 🔵**
 >
@@ -317,20 +317,6 @@ Entre les deux prosternations, on dit :
 
 ---
 
-## 🎓 Importance de ces invocations
-
-### 📌 Sagesse de ces invocations
-
-**1. L’invocation de l’Adhan** : relie le cœur à la prière dès l’appel
-
-**2. L’invocation d’ouverture** : fait entrer celui qui prie dans l’humilité et la glorification d’Allah
-
-**3. Les évocations du rukū‘ et du sujūd** : exaltent Allah à chaque mouvement de la prière
-
-**4. L’invocation en prosternation** : le meilleur moment pour invoquer et implorer Allah
-
----
-
 ## 🌍 Application pratique
 
 ### 📱 Comment intégrer ces invocations dans ta prière ?
@@ -357,7 +343,6 @@ Entre les deux prosternations, on dit :
 ### ❌ Les erreurs
 
 - **Ne pas répéter après le muezzin** → perte d’un grand mérite
-- **Délaisser l’invocation d’ouverture** → manquer une sunna confirmée
 - **Ne pas invoquer en prosternation** → perdre le meilleur moment pour invoquer
 - **Se précipiter dans les mouvements** → empêche le recueillement
 
@@ -372,34 +357,21 @@ Entre les deux prosternations, on dit :
 ---
 
 ## ❓ Questions fréquentes
+**Q1 : Puis-je demander ce que je veux en prosternation ?**
 
-**Q1 : Faut-il invoquer uniquement en arabe dans la prière ?**
-
-**R :** Oui pour **les évocations obligatoires et recommandées** de la prière, qui se disent en arabe. Pour **l’invocation personnelle en prosternation**, il est permis d’utiliser une autre langue en cas de besoin, mais **l’arabe reste préférable**.
-
----
-
-**Q2 : Que faire si j’oublie l’invocation d’ouverture ?**
-
-**R :** **Rien ne t’est reproché** : c’est une **sunna recommandée**, pas une obligation. Si tu t’en souviens pendant la lecture, ne l’interromps pas pour la dire.
+**R :** **Oui** : après le tasbih, invoque pour tout **bien d’ici-bas et de l’au-delà** : « Quant à la prosternation, efforcez-vous d’y invoquer, car il est digne que l’on vous y exauce » (Muslim 479) ; « multipliez donc les invocations » (Muslim 482).
 
 ---
 
-**Q3 : Puis-je demander ce que je veux en prosternation ?**
-
-**R :** **Oui** : après le tasbih obligatoire, il est recommandé d’invoquer pour tout **bien d’ici-bas et de l’au-delà**, car la prosternation est le moment où l’on est le plus proche de l’exaucement.
-
----
-
-**Q4 : Combien de fois dire « Rabbi ighfir lī » entre les deux prosternations ?**
+**Q2 : Combien de fois dire « Rabbi ighfir lī » entre les deux prosternations ?**
 
 **R :** Ḥudhayfa — qu’Allah l’agrée — rapporte que le Prophète ﷺ disait entre les deux prosternations : « رَبِّ اغْفِرْ لِي، رَبِّ اغْفِرْ لِي » (Abū Dāwūd 874, an-Nasā’ī 1145).
 
 ---
 
-**Q5 : Faut-il dire l’invocation de l’Adhan à chaque appel ?**
+**Q3 : Faut-il dire l’invocation de l’Adhan à chaque appel ?**
 
-**R :** **Oui**, il est recommandé de la dire à chaque Adhan, que tu ailles prier à la mosquée ou non.
+**R :** **Oui**, il est recommandé de la dire à chaque Adhan, que tu ailles prier à la mosquée ou non : « Celui qui dit, en entendant l’appel… » (al-Bukhārī 614).
 
 ---
 

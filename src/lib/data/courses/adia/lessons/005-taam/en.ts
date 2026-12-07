@@ -38,19 +38,6 @@ From 'Umar ibn Abī Salamah — may Allah be pleased with him — who said:
 
 [Reported by al-Bukhārī: 5376, Muslim: 2022]
 
-#### ⚠️ Ruling on the Basmala
-
-| School of Thought | Ruling | Evidence |
-|-------------------|--------|----------|
-| 🟢 **Ḥanafī** | Obligatory | Due to the prophetic command |
-| 🟡 **Mālikī** | Strongly recommended Sunnah | The command is for recommendation |
-| 🔵 **Shāfi'ī** | Strongly recommended Sunnah | The command is for recommendation |
-| 🟣 **Ḥanbalī** | Obligatory | Due to the prophetic command |
-
-**The most correct opinion**: Strongly recommended Sunnah, and the safest approach is to always maintain it.
-
----
-
 ## 🤲 ② Invocation 2: Al-ḥamdu lillāh (After Eating)
 
 > **🟢 الْحَمْدُ لِلَّهِ الَّذِي كَفَانَا وَأَرْوَانَا، غَيْرَ مَكْفِيٍّ وَلَا مَكْفُورٍ 🟢**
@@ -194,9 +181,6 @@ From al-Miqdād ibn al-Aswad — may Allah be pleased with him (summarised): one
 
 | Etiquette | Explanation |
 |-----------|-------------|
-| 🍽️ **Eat with the right hand** | Strongly recommended Sunnah |
-| 👄 **Take small bites** | Chew well |
-| 🤐 **Do not speak with a full mouth** | From good manners |
 | 👥 **Eat with others** | « The food of one suffices for two » (Muslim 2059) |
 | 🧹 **Lick the fingers** | « For he does not know in which of them the blessing lies » |
 
@@ -211,9 +195,8 @@ From Abū Hurayrah — may Allah be pleased with him — the Prophet ﷺ said:
 | Etiquette | Benefit |
 |-----------|---------|
 | **Praise Allah** | Gratitude for the blessing |
-| **Lick the dish** | The blessing |
-| **Wash the hands** | Cleanliness |
-| **Rinse the mouth** | Remove food remnants |
+| **Lick the dish** | The blessing (Muslim 2034) |
+| **Rinse the mouth** | Remove food remnants (al-Bukhārī 209) |
 
 ---
 
@@ -249,28 +232,16 @@ From Anas ibn Mālik — may Allah be pleased with him — the Messenger of Alla
 
 | ✅ | Action |
 |----|--------|
-| ☐ | **Washed my hands** |
 | ☐ | **Said Bismillāh** |
 | ☐ | **Ate with my right hand** |
 | ☐ | **Ate from what is nearest to me** |
 | ☐ | **Licked my fingers** |
 | ☐ | **Praised Allah** |
 
-### 🏡 Teaching Children
-
-| Age | What to Teach |
-|-----|---------------|
-| **2-3 years** | Saying "Bismillāh" |
-| **4-5 years** | Eating with the right hand |
-| **6-7 years** | All meal etiquettes |
-| **8+ years** | Complete supplications |
-
 ### 💡 Practical Tips
 
 | Situation | Advice |
 |-----------|---------|
-| **At a restaurant** | Say the Basmala quietly or in a low voice |
-| **Eating with a non-Muslim** | Say the Basmala, even silently |
 | **Doubtful food** | Be cautious: « Leave what makes you doubt for what does not make you doubt » (at-Tirmidhī 2518) |
 
 ---
@@ -284,7 +255,7 @@ From Anas ibn Mālik — may Allah be pleased with him — the Messenger of Alla
 | ❌ Eating without Basmala | ✅ « Bismillāh » |
 | ❌ Eating with the left hand | ✅ Eat with the right hand |
 | ❌ Not praising Allah after eating | ✅ « Al-ḥamdu lillāh » |
-| ❌ Throwing away food | ✅ Respect the blessing |
+| ❌ Throwing away food | ✅ Pick up a fallen morsel and eat it (Muslim 2034) |
 | ❌ Extravagance in food | ✅ Moderation |
 
 ### 📖 Allah the Most High Says
@@ -298,24 +269,6 @@ From Anas ibn Mālik — may Allah be pleased with him — the Messenger of Alla
 ---
 
 ## ❓ Frequently Asked Questions
-
-### « Must I say Bismillāh for every bite? »
-
-**Answer**: No, **it suffices at the beginning of the meal**.
-
----
-
-### « If I eat with a non-Muslim, should I say the Basmala? »
-
-**Answer**: ✅ Yes, say the Basmala even if silently.
-
----
-
-### « Is it permissible to eat with the left hand due to an excuse? »
-
-**Answer**: Yes, **for a valid excuse** (injury, illness), otherwise eating is with the right hand.
-
----
 
 ### « What should I say if I am offered food I don't like? »
 

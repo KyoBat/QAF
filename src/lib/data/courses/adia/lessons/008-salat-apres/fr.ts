@@ -41,8 +41,6 @@ D’après Thawbān — qu’Allah l’agrée :
 
 [Rapporté par Muslim : 591]
 
-**Sagesse** : demander pardon pour les manquements dans la prière et les oublis ou imperfections qui ont pu s’y glisser.
-
 ---
 
 ## 🤲 ② Invocation 2 : « Allāhumma anta-s-salām »
@@ -248,8 +246,6 @@ D’après ‘Uqba ibn ‘Āmir — qu’Allah l’agrée :
 
 [Rapporté par Abū Dāwūd et an-Nasā’ī, authentifié par al-Albānī]
 
-**Sagesse** : **la protection contre tout mal**, contre les démons et les envieux.
-
 💡 Les réciter **trois fois** fait partie des invocations du matin et du soir : « Dis “Qul huwa Allāhu aḥad” et les deux sourates protectrices, le soir et le matin, trois fois : elles te suffiront contre toute chose » (Abū Dāwūd 5082). Celui qui les récite trois fois après le Fajr et le Maghrib réunit donc les deux sunnas.
 
 ---
@@ -340,7 +336,6 @@ L’imam **an-Nawawī** رحمه الله écrit dans *al-Adhkār* (chapitre des
 ### ✅ Les bonnes pratiques
 
 - ✅ Rester à sa place jusqu’à la fin des évocations
-- ✅ Compter sur ses doigts ou avec un chapelet
 - ✅ Méditer le sens des évocations
 - ✅ Être assidu aux sourates protectrices
 - ✅ Rester concentré, sans se laisser distraire
@@ -348,38 +343,13 @@ L’imam **an-Nawawī** رحمه الله écrit dans *al-Adhkār* (chapitre des
 ---
 
 ## ❓ Questions fréquentes
+**Q1 : Dit-on ces évocations après les prières surérogatoires régulières ?**
 
-**Q1 : Faut-il dire ces évocations dans l’ordre ?**
-
-**R :** **Le mieux** est de suivre l’ordre rapporté, mais il n’y a pas de mal à en avancer certaines.
-
----
-
-**Q2 : Peut-on les dire en marchant ou après avoir quitté la mosquée ?**
-
-**R :** **C’est permis**, mais **le mieux** est de les dire à sa place avant de partir.
+**R :** **Non**, ces évocations concernent **les prières prescrites (obligatoires)** seulement, et non les prières surérogatoires régulières : le hadith dit « après chaque prière prescrite » (Muslim 596).
 
 ---
 
-**Q3 : Et si j’oublie les évocations après la prière ?**
-
-**R :** Si tu t’en souviens **peu après**, dis-les : elles sont prescrites à la fin de la prière, et plus on en est proche, mieux c’est. Veille à les préserver dans les prières suivantes.
-
----
-
-**Q4 : Dit-on ces évocations après les prières surérogatoires régulières ?**
-
-**R :** **Non**, ces évocations concernent **les prières prescrites (obligatoires)** seulement, et non les prières surérogatoires régulières.
-
----
-
-**Q5 : Peut-on utiliser une application pour compter ?**
-
-**R :** **Oui, c’est permis**, mais **le mieux** est de compter sur ses doigts ou avec un chapelet : cela favorise le recueillement et évite d’être absorbé par le téléphone.
-
----
-
-**Q6 : Faut-il réciter les sourates protectrices trois fois après chaque prière ?**
+**Q2 : Faut-il réciter les sourates protectrices trois fois après chaque prière ?**
 
 **R :** Après chaque prière, on les récite **une fois** (Abū Dāwūd 1523). Les réciter **trois fois** fait partie des invocations du matin et du soir (Abū Dāwūd 5082) : celui qui les récite trois fois après le Fajr et le Maghrib réunit les deux sunnas.
 

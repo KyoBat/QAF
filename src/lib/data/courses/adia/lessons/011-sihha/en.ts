@@ -52,7 +52,7 @@ From Ibn ‘Umar (may Allah be pleased with them both):
 <details>
 <summary><strong>What does “being swallowed up from beneath me” mean?</strong></summary>
 
-Being taken unawares from below, such as the earth caving in, or a sudden death without being prepared.
+Being swallowed up by the earth: this is the explanation of Wakī‘, reported by Abū Dāwūd right after the hadith (5074).
 
 </details>
 
@@ -112,13 +112,6 @@ And from Aisha (may Allah be pleased with her):
 <summary><strong>How do I say it for a sick person?</strong></summary>
 
 Pass your right hand over the sick person, then say the supplication, as the Prophet ﷺ did (Muslim 2191). The hadith sets no number.
-
-</details>
-
-<details>
-<summary><strong>Can I say it for myself?</strong></summary>
-
-Yes, it is permissible to say it for oneself when ill.
 
 </details>
 

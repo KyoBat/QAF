@@ -51,13 +51,6 @@ At any time of the day (al-Bukhārī 6405), and especially in the morning and ev
 
 </details>
 
-<details>
-<summary><strong>Must it be said all at once?</strong></summary>
-
-No, it can be spread over the day, but saying it in one sitting is better.
-
-</details>
-
 ---
 
 ## 🤲 ② “Glory and praise be to Allah, glory be to Allah the Magnificent”
@@ -193,7 +186,6 @@ From Abū Mūsā al-Ash‘arī (may Allah be pleased with him), the Prophet ﷺ 
 | **Lā quwwata**         | No strength except by Allah |
 | **illā billāh**        | Everything depends on Allah |
 | **Treasure of Paradise** | A great reward |
-| **Use**                | In difficulties and trials |
 
 ---
 
@@ -223,7 +215,6 @@ From Abū Hurayrah (may Allah be pleased with him), the Prophet ﷺ said:
 | Element                | Explanation |
 |------------------------|-------------|
 | **Allāhumma ṣalli**    | Asking Allah to raise the Prophet’s rank |
-| **wa ‘alā ālihi**      | Including his family |
 | **kamā ṣallayta ‘alā Ibrāhīm** | As He did for the family of Ibrāhīm |
 | **ḥamīdun majīd**      | Allah is worthy of praise and glory |
 | **Reward**             | Ten blessings for each prayer |
@@ -263,11 +254,9 @@ From Abū Hurayrah (may Allah be pleased with him), the Prophet ﷺ said:
 
 ### 🌟 Benefits of keeping up dhikr
 
-- Cleanses the heart of heedlessness and sins
 - Protection from the devil for the whole day
 - A great reward, like freeing slaves
 - Light on the tongue, heavy in the balance
-- Allah remembers those who remember Him
 
 ---
 

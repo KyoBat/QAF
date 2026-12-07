@@ -41,8 +41,6 @@ From Thawbān — may Allah be pleased with him:
 
 [Reported by Muslim: 591]
 
-**Wisdom**: seeking forgiveness for shortcomings in the prayer and for any lapse or deficiency that may have occurred in it.
-
 ---
 
 ## 🤲 ② Invocation 2: « Allāhumma anta-s-salām »
@@ -248,8 +246,6 @@ From ‘Uqba ibn ‘Āmir — may Allah be pleased with him:
 
 [Reported by Abū Dāwūd and an-Nasā’ī, authenticated by al-Albānī]
 
-**Wisdom**: **protection from every evil**, from devils and from the envious.
-
 💡 Reciting them **three times** belongs to the morning and evening remembrances: "Say 'Qul huwa Allāhu aḥad' and the two protecting surahs in the evening and in the morning, three times: they will suffice you against everything" (Abū Dāwūd 5082). Whoever recites them three times after Fajr and Maghrib therefore combines both sunnahs.
 
 ---
@@ -340,7 +336,6 @@ Imam **an-Nawawī** رحمه الله writes in *al-Adhkār* (chapter on the rem
 ### ✅ Good practices
 
 - ✅ Stay in your place until you finish the remembrances
-- ✅ Count on your fingers or with prayer beads
 - ✅ Reflect on the meanings of the remembrances
 - ✅ Be regular with the protecting surahs
 - ✅ Stay focused, without distraction
@@ -348,38 +343,13 @@ Imam **an-Nawawī** رحمه الله writes in *al-Adhkār* (chapter on the rem
 ---
 
 ## ❓ Frequently asked questions
+**Q1: Are these remembrances said after the regular voluntary prayers?**
 
-**Q1: Must these remembrances be said in order?**
-
-**A:** **It is best** to follow the reported order, but there is no harm in bringing some forward.
-
----
-
-**Q2: May I say them while walking or after leaving the mosque?**
-
-**A:** **It is permissible**, but **it is best** to say them in your place before leaving.
+**A:** **No**, these remembrances are for **the prescribed (obligatory) prayers** only, not for the regular voluntary prayers: the hadith says “after every prescribed prayer” (Muslim 596).
 
 ---
 
-**Q3: What if I forget the remembrances after prayer?**
-
-**A:** If you remember **shortly afterwards**, say them: they are prescribed at the end of the prayer, and the closer to it, the better. Be careful to keep them in the following prayers.
-
----
-
-**Q4: Are these remembrances said after the regular voluntary prayers?**
-
-**A:** **No**, these remembrances are for **the prescribed (obligatory) prayers** only, not for the regular voluntary prayers.
-
----
-
-**Q5: May I use an app to count?**
-
-**A:** **Yes, it is permissible**, but **it is best** to count on your fingers or with prayer beads: this helps humility and avoids being absorbed by the phone.
-
----
-
-**Q6: Should the protecting surahs be recited three times after every prayer?**
+**Q2: Should the protecting surahs be recited three times after every prayer?**
 
 **A:** After every prayer they are recited **once** (Abū Dāwūd 1523). Reciting them **three times** belongs to the morning and evening remembrances (Abū Dāwūd 5082): whoever recites them three times after Fajr and Maghrib combines both sunnahs.
 

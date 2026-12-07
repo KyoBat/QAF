@@ -188,7 +188,6 @@ Allah says:
 | **Have mercy upon them** | Requesting mercy for the parents |
 | **As they brought me up**| In recognition of their upbringing |
 | **[When I was] small**   | During childhood and weakness |
-| **Filial piety**         | Supplication is the best form of piety after their death |
 
 ---
 
@@ -296,7 +295,6 @@ This is a supplication of Ibrahim (peace be upon him) for himself and his descen
 | **Make me an establisher of prayer** | Asking for success in establishing prayer |
 | **From my descendants**  | Some of the descendants (not all will be righteous) |
 | **Accept my supplication** | Request for acceptance of the prayer |
-| **Importance of prayer** | The greatest supplication for one’s descendants |
 
 ---
 
@@ -354,6 +352,6 @@ This is a supplication of Ibrahim (peace be upon him) for himself and his descen
 
 ---
 
-> **✨ In conclusion:** The family is a precious trust. Never forget to supplicate for them at all times. And remember that the piety of the parents is a cause for the piety of the children, as Allah says: ﴿ Their father was a righteous man ﴾.
+> **✨ In conclusion:** The family is a precious trust. Never forget to supplicate for them at all times. And remember that a father's righteousness benefits his children: Allah preserved the treasure of the two orphans because ﴿ their father had been righteous ﴾ [Al-Kahf: 82].
 
 `;

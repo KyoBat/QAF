@@ -280,7 +280,6 @@ Le Prophète ﷺ a dit :
 | Bienfait | Preuve |
 |----------|--------|
 | 🛡️ **Protection des démons** | « Aucun démon ne t'approchera jusqu'au matin » |
-| 💤 **Sommeil paisible** | Tranquillité psychologique et sérénité |
 | ✨ **Sur la Fiṭrah** | « Si tu meurs cette nuit-là, tu meurs dans la Fiṭrah » |
 | 🌟 **Récompense du dhikr** | Évocation d'Allah dans tes dernières paroles |
 
@@ -340,10 +339,8 @@ D'après Abū Hurayrah — qu'Allah l'agrée — le Prophète ﷺ a dit :
 | Erreur | Correction |
 |--------|------------|
 | ❌ Dormir sans invocations | ✅ Préserver les invocations |
-| ❌ Dormir sur le ventre | ✅ Dormir sur le côté droit |
 | ❌ Écouter un enregistrement | ✅ Les réciter soi-même |
-| ❌ Dormir en état d'impureté majeure | ✅ Se laver ou au moins faire les ablutions |
-| ❌ Veiller inutilement | ✅ Dormir tôt |
+| ❌ Dormir en état d'impureté majeure sans ablutions | ✅ Faire au moins les ablutions (al-Bukhārī 287) |
 
 ---
 
@@ -351,22 +348,7 @@ D'après Abū Hurayrah — qu'Allah l'agrée — le Prophète ﷺ a dit :
 
 ### « Les ablutions avant le sommeil sont-elles obligatoires ? »
 
-**Réponse** : Fortement recommandées, surtout pour celui en état d'impureté majeure.
-
----
-
-### « Dois-je dire toutes les invocations chaque nuit ? »
-
-**Réponse** : Oui, l'idéal est de toutes les préserver. Si c'est difficile, au minimum :
-- « Bismika Allāhumma amūtu wa aḥyā »
-- Āyat al-Kursī
-- Les trois dernières sourates
-
----
-
-### « Si j'oublie et m'endors, dois-je me lever ? »
-
-**Réponse** : Si tu t'en souviens avant de t'endormir, récite-les. Si tu dors, pas de souci.
+**Réponse** : Le Prophète ﷺ l’a recommandé à al-Barā’ : « Lorsque tu te rends à ta couche, fais tes ablutions comme pour la prière » (al-Bukhārī 247). Et celui qui est en état d’impureté majeure fait ses ablutions avant de dormir (al-Bukhārī 287).
 
 ---
 

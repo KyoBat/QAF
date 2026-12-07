@@ -52,7 +52,7 @@ D’après Ibn ‘Umar (رضي الله عنهما) :
 <details>
 <summary><strong>Que signifie « être englouti par en dessous » ?</strong></summary>
 
-C’est être saisi à l’improviste par en bas, comme lorsque la terre s’effondre, ou une mort subite sans y être préparé.
+C’est être englouti par la terre : c’est l’explication de Wakī‘, rapportée par Abū Dāwūd à la suite du hadith (5074).
 
 </details>
 
@@ -112,13 +112,6 @@ Et d’après Aïcha (رضي الله عنها) :
 <summary><strong>Comment la dire pour un malade ?</strong></summary>
 
 Passe ta main droite sur le malade puis dis l’invocation, comme le faisait le Prophète ﷺ (Muslim 2191). Le hadith ne fixe pas de nombre.
-
-</details>
-
-<details>
-<summary><strong>Puis-je la dire pour moi-même ?</strong></summary>
-
-Oui, il est permis de la dire pour soi-même en cas de maladie.
 
 </details>
 

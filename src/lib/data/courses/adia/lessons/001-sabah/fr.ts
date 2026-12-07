@@ -205,15 +205,6 @@ D'après 'Uthmān ibn 'Affān — qu'Allah l'agrée — le Prophète ﷺ a dit :
 
 [Rapporté par Abū Dāwūd et at-Tirmidhī, authentifié par al-Albānī]
 
-#### 🛡️ Protection Complète
-
-- **Sur terre** : Contre tout malheur terrestre
-- **Dans le ciel** : Contre toute épreuve descendant du ciel
-- **As-Samī'** : Il entend ton invocation
-- **Al-'Alīm** : Il connaît ton besoin
-
----
-
 ## 🤲 ⑥ Invocation 6 : Sayyid al-Istighfār (Le Maître de la Demande de Pardon)
 
 > **🟠 « اللَّهُمَّ أَنْتَ رَبِّي لَا إِلَٰهَ إِلَّا أَنْتَ، خَلَقْتَنِي وَأَنَا عَبْدُكَ، وَأَنَا عَلَىٰ عَهْدِكَ وَوَعْدِكَ مَا اسْتَطَعْتُ، أَعُوذُ بِكَ مِنْ شَرِّ مَا صَنَعْتُ، أَبُوءُ لَكَ بِنِعْمَتِكَ عَلَيَّ، وَأَبُوءُ بِذَنْبِي، فَاغْفِرْ لِي، فَإِنَّهُ لَا يَغْفِرُ الذُّنُوبَ إِلَّا أَنْتَ » 🟠**
@@ -334,12 +325,9 @@ Ibn al-Qayyim rapporte dans *al-Wābil aṣ-Ṣayyib* avoir entendu son maître 
 
 | Bienfait | Explication |
 |----------|-------------|
-| 🛡️ **Protection** | Protection contre les démons, les djinns, le mauvais œil et l'envie |
-| 💚 **Sérénité du cœur** | ﴿ N'est-ce point par l'évocation d'Allah que se tranquillisent les cœurs ? ﴾ |
-| ✨ **Bénédiction** | Bénédiction dans le jour, la subsistance et le travail |
-| 🌟 **Effacement des péchés** | Expiation des péchés mineurs |
-| 📈 **Élévation des degrés** | Immenses bonnes actions dans la balance |
-| 🤲 **Exaucement des invocations** | Celui qui évoque Allah, Allah l'évoque |
+| 🛡️ **Protection** | Une protection contre Satan jusqu'au soir (al-Bukhārī 3293) |
+| 💚 **Sérénité du cœur** | ﴿ C'est par l'évocation d'Allah que les cœurs se tranquillisent ﴾ [Ar-Ra‘d : 28] |
+| 🌟 **Effacement des péchés** | « Ses péchés sont effacés, seraient-ils comme l'écume de la mer » (al-Bukhārī 6405) |
 
 ---
 
@@ -372,10 +360,9 @@ D'après Abū Hurayrah — qu'Allah l'agrée — le Prophète ﷺ a dit :
 
 | Moment | Méthode | Conseil |
 |--------|---------|---------|
-| **Après la prière du Fajr** | Réciter les invocations à la mosquée ou à la maison | 🎯 Meilleur moment |
-| **Dans la voiture** | Écouter un enregistrement des invocations | 📻 Optimiser le temps |
+| **Après la prière du Fajr** | Réciter les invocations à la mosquée ou à la maison | 🎯 Au début de la journée |
 | **Dans les transports** | Lire depuis le téléphone | 📱 Applications utiles |
-| **À la maison** | Lire depuis le livre *Ḥiṣn al-Muslim* | 📖 Le papier est préférable |
+| **À la maison** | Lire depuis le livre *Ḥiṣn al-Muslim* | 📖 Livre papier |
 
 ### 🎯 Applications Utiles
 
@@ -410,15 +397,13 @@ D'après Abū Hurayrah — qu'Allah l'agrée — le Prophète ﷺ a dit :
 | ❌ Lire des invocations faibles ou inventées | ✅ S'en tenir uniquement aux invocations authentiques |
 | ❌ Croire que les invocations protègent par elles-mêmes | ✅ Compter sur Allah, les invocations sont une cause |
 | ❌ Abandonner les invocations sous prétexte de ne pas les connaître | ✅ Lire depuis un livre ou un téléphone |
-| ❌ Réciter les invocations aux toilettes | ✅ Les invocations se disent dans un lieu pur |
-| ❌ Réciter à voix haute en gênant autrui | ✅ Le dhikr se fait à voix basse |
+| ❌ Réciter à voix haute en gênant autrui | ✅ Le dhikr se fait à voix basse (Al-A‘rāf : 205) |
 
 ### ⚠️ Remarques Importantes
 
 1. **Ne pas exagérer** : Ne pas ajouter de nombres non rapportés dans la Sunna
 2. **La sincérité** : L'intention est pour Allah seul, pas pour se vanter
-3. **La régularité** : Peu mais régulier vaut mieux que beaucoup puis l'abandon
-4. **La compréhension** : Méditer sur le sens des invocations est plus important que la simple prononciation
+3. **La régularité** : « L'œuvre la plus aimée d'Allah est la plus régulière, même si elle est peu de chose » (Muslim 783)
 
 ---
 
@@ -426,51 +411,17 @@ D'après Abū Hurayrah — qu'Allah l'agrée — le Prophète ﷺ a dit :
 
 ### « Quel est le moment des invocations du matin ? »
 
-**Réponse** : De l'aube jusqu'au lever du soleil, et selon certains jusqu'à Aḍ-Ḍuḥā (avant midi).
-
-**Le meilleur moment** : Juste après la prière du Fajr.
-
----
-
-### « Faut-il les mémoriser ou peut-on lire d'un livre ? »
-
-**Réponse** : 
-
-| Situation | Statut |
-|-----------|--------|
-| **Mémorisation** | 🌟 Meilleur et plus complet |
-| **Lecture** | ✅ Accepté et suffisant |
-
-L'essentiel : **La régularité**.
+**Réponse** : Le matin, avant le lever du soleil, selon la parole d'Allah : ﴿ et célèbre Sa louange, avant le lever du soleil, avant son coucher ﴾ [Ṭā-Hā : 130].
 
 ---
 
 ### « Si j'oublie les invocations du matin, puis-je les dire à midi ? »
 
-**Réponse** : Oui, elles peuvent être rattrapées même après leur temps, mais **le mieux** est de les dire à leur moment.
+**Réponse** : Oui, on les dit dès qu'on s'en souvient, sans en faire une habitude : **le mieux** est de les dire à leur moment. Pour la lecture de la nuit manquée (le ḥizb), le Prophète ﷺ a indiqué qu'on la rattrape :
 
----
+> **« Celui qui s'endort sans avoir lu son ḥizb, ou une partie, et le lit entre la prière du Fajr et celle du Ẓuhr, cela lui est inscrit comme s'il l'avait lu pendant la nuit. »**
 
-### « Est-il permis d'invoquer après les invocations ? »
-
-**Réponse** : Oui, les invocations sont une **introduction à l'invocation**, donc invoquer après est recommandé.
-
----
-
-### « Peut-on réciter les invocations en voiture ? »
-
-**Réponse** : ✅ Oui, cela ne pose pas de problème, à condition de ne pas être distrait de la conduite.
-
----
-
-### « Et si je ne complète pas le nombre requis ? »
-
-**Réponse** : 
-
-- **La perfection** : Compléter le nombre rapporté
-- **Le manque** : On est récompensé pour ce qu'on a dit, et Allah est Pardonneur, Miséricordieux
-
-> **Règle** : « Ce qu'on ne peut accomplir entièrement ne doit pas être totalement délaissé »
+[Rapporté par Muslim: 747]
 
 ---
 
@@ -491,16 +442,6 @@ L'essentiel : **La régularité**.
 | Jeudi | ☐ | __:__ |
 | Vendredi | ☐ | __:__ |
 | Samedi | ☐ | __:__ |
-
-### 📝 Invocation de Clôture
-
-**اللَّهُمَّ اجْعَلْنَا مِنَ الذَّاكِرِينَ الشَّاكِرِينَ، الصَّابِرِينَ الصَّادِقِينَ**
-
-**Allāhumma ij'alnā min adh-dhākirīn ash-shākirīn, aṣ-ṣābirīn aṣ-ṣādiqīn**
-
-**« Ô Allah, fais de nous des invocateurs reconnaissants, des patients véridiques »**
-
----
 
 ## 📝 Récapitulatif des Invocations
 
@@ -540,9 +481,9 @@ L'essentiel : **La régularité**.
 
 **واللهُ أعلم** — **Et Allah sait mieux**
 
-**اللَّهُمَّ انْفَعْنَا بِمَا عَلَّمْتَنَا، وَعَلِّمْنَا مَا يَنْفَعُنَا، وَزِدْنَا عِلْمًا**
+**﴿ وَقُل رَّبِّ زِدْنِي عِلْمًا ﴾** [Ṭā-Hā : 114]
 
-**« Ô Allah, fais-nous profiter de ce que Tu nous as enseigné, enseigne-nous ce qui nous est bénéfique, et accorde-nous davantage de science »**
+**« Et dis : "Seigneur, augmente-moi en science !" »**
 
 **رَبَّنَا تَقَبَّلْ مِنَّا إِنَّكَ أَنْتَ السَّمِيعُ الْعَلِيمُ**
 

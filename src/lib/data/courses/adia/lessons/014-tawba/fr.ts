@@ -302,6 +302,8 @@ L’invocation d’Adam et de Ḥawwā’ après avoir mangé de l’arbre : All
 
 ### 🌟 Les conditions d’un repentir sincère
 
+Selon an-Nawawī (*Riyāḍ aṣ-Ṣāliḥīn*, chapitre du repentir) :
+
 1. **Cesser** le péché sans attendre
 2. **Regretter** ce qui a été commis
 3. **Être résolu** à ne pas y revenir

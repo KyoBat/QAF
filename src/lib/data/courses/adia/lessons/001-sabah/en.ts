@@ -205,15 +205,6 @@ According to 'Uthmān ibn 'Affān — may Allah be pleased with him — the Prop
 
 [Reported by Abū Dāwūd and at-Tirmidhī, authenticated by al-Albānī]
 
-#### 🛡️ Comprehensive Protection
-
-- **On earth**: From every worldly misfortune
-- **In the heavens**: From every descending calamity
-- **As-Samī'**: He hears your supplication
-- **Al-'Alīm**: He knows your needs
-
----
-
 ## 🤲 ⑥ Invocation 6: Sayyid al-Istighfār (The Master of Seeking Forgiveness)
 
 > **🟠 « اللَّهُمَّ أَنْتَ رَبِّي لَا إِلَٰهَ إِلَّا أَنْتَ، خَلَقْتَنِي وَأَنَا عَبْدُكَ، وَأَنَا عَلَىٰ عَهْدِكَ وَوَعْدِكَ مَا اسْتَطَعْتُ، أَعُوذُ بِكَ مِنْ شَرِّ مَا صَنَعْتُ، أَبُوءُ لَكَ بِنِعْمَتِكَ عَلَيَّ، وَأَبُوءُ بِذَنْبِي، فَاغْفِرْ لِي، فَإِنَّهُ لَا يَغْفِرُ الذُّنُوبَ إِلَّا أَنْتَ » 🟠**
@@ -334,12 +325,9 @@ In *al-Wābil aṣ-Ṣayyib*, Ibn al-Qayyim reports that he heard his teacher **
 
 | Benefit | Explanation |
 |---------|-------------|
-| 🛡️ **Protection** | Protection from devils, jinn, evil eye, and envy |
-| 💚 **Tranquility of the heart** | ﴿ Verily, in the remembrance of Allah do hearts find rest ﴾ |
-| ✨ **Blessings** | Blessings in the day, sustenance, and work |
-| 🌟 **Erasure of sins** | Expiation of minor sins |
-| 📈 **Elevation of ranks** | Immense good deeds in the scale of actions |
-| 🤲 **Response to supplication** | Whoever remembers Allah, Allah remembers him |
+| 🛡️ **Protection** | A protection from Satan until the evening (al-Bukhārī 3293) |
+| 💚 **Tranquility of the heart** | ﴿ Unquestionably, by the remembrance of Allah hearts are assured ﴾ [Ar-Ra‘d: 28] |
+| 🌟 **Erasure of sins** | « His sins are wiped away, even if they are like the foam of the sea » (al-Bukhārī 6405) |
 
 ---
 
@@ -372,10 +360,9 @@ According to Abū Hurayrah — may Allah be pleased with him — the Prophet ﷺ
 
 | Time | Method | Advice |
 |------|--------|--------|
-| **After Fajr prayer directly** | Recite invocations at the mosque or at home | 🎯 Best time |
-| **In the car** | Listen to a recording of the invocations | 📻 Optimize time |
+| **After Fajr prayer directly** | Recite invocations at the mosque or at home | 🎯 Start of the day |
 | **On the bus/metro** | Read from phone | 📱 Useful apps |
-| **At home** | Read from the book *Ḥiṣn al-Muslim* | 📖 Paper is preferable |
+| **At home** | Read from the book *Ḥiṣn al-Muslim* | 📖 Paper book |
 
 ### 🎯 Useful Applications
 
@@ -410,15 +397,13 @@ According to Abū Hurayrah — may Allah be pleased with him — the Prophet ﷺ
 | ❌ Reciting weak or fabricated invocations | ✅ Adhere only to authentic invocations |
 | ❌ Believing that invocations protect by themselves | ✅ Trust in Allah; invocations are a means |
 | ❌ Abandoning invocations due to not memorizing them | ✅ Read from a book or phone |
-| ❌ Reciting invocations in the bathroom | ✅ Invocations are said in a pure place |
-| ❌ Raising the voice with invocations disturbing others | ✅ Dhikr should be in a low voice |
+| ❌ Raising the voice with invocations disturbing others | ✅ Dhikr should be in a low voice (Al-A‘rāf: 205) |
 
 ### ⚠️ Important Reminders
 
 1. **No exaggeration**: Do not add numbers not mentioned in the Sunnah
 2. **Sincerity**: Intention is for Allah alone, not for showing off
-3. **Consistency**: A little done regularly is better than a lot done sporadically
-4. **Understanding**: Contemplating the meanings of invocations is more important than mere utterance
+3. **Consistency**: « The most beloved of deeds to Allah are the most regular, even if they are few » (Muslim 783)
 
 ---
 
@@ -426,51 +411,17 @@ According to Abū Hurayrah — may Allah be pleased with him — the Prophet ﷺ
 
 ### « When is the time for morning invocations? »
 
-**Answer**: From the break of dawn until sunrise, and it is said until Ḍuḥā (before noon).
-
-**The best time**: Right after Fajr prayer.
-
----
-
-### « Is it necessary to memorize them or can I read from a book? »
-
-**Answer**: 
-
-| Situation | Ruling |
-|-----------|--------|
-| **Memorization** | 🌟 Better and more complete |
-| **Reading** | ✅ Acceptable and sufficient |
-
-The most important thing: **Consistency**.
+**Answer**: In the morning, before sunrise, as Allah says: ﴿ and exalt [Allah] with praise of your Lord before the rising of the sun and before its setting ﴾ [Ṭā-Hā: 130].
 
 ---
 
 ### « If I forget the morning invocations, can I say them at noon? »
 
-**Answer**: Yes, they can be made up even after their time, but **the best** is to say them at their time.
+**Answer**: Yes, say them as soon as you remember, without making it a habit: **the best** is to say them at their time. For the night portion (ḥizb) that one misses, the Prophet ﷺ indicated that it is made up:
 
----
+> **« Whoever sleeps through his ḥizb, or part of it, and recites it between the Fajr prayer and the Ẓuhr prayer, it is recorded for him as though he had recited it during the night. »**
 
-### « Is it legislated to make du'ā after the invocations? »
-
-**Answer**: Yes, invocations are a **preamble to supplication**, so supplicating after them is recommended.
-
----
-
-### « Can I recite the invocations in the car? »
-
-**Answer**: ✅ Yes, there is no problem with that, provided you are not distracted from driving.
-
----
-
-### « What if I don't complete the required number? »
-
-**Answer**: 
-
-- **Perfection**: Completing the number mentioned
-- **Deficiency**: You are rewarded for what you said, and Allah is Forgiving, Merciful
-
-> **The principle**: « What cannot be accomplished entirely should not be abandoned entirely »
+[Reported by Muslim: 747]
 
 ---
 
@@ -491,14 +442,6 @@ The most important thing: **Consistency**.
 | Thursday | ☐ | __:__ |
 | Friday | ☐ | __:__ |
 | Saturday | ☐ | __:__ |
-
-### 📝 Closing Supplication
-
-**اللَّهُمَّ اجْعَلْنَا مِنَ الذَّاكِرِينَ الشَّاكِرِينَ، الصَّابِرِينَ الصَّادِقِينَ**
-
-**« O Allah, make us among those who remember and thank You, who are patient and truthful »**
-
----
 
 ## 📝 Summary of Invocations
 
@@ -538,9 +481,9 @@ The most important thing: **Consistency**.
 
 **واللهُ أعلم** — **And Allah knows best**
 
-**اللَّهُمَّ انْفَعْنَا بِمَا عَلَّمْتَنَا، وَعَلِّمْنَا مَا يَنْفَعُنَا، وَزِدْنَا عِلْمًا**
+**﴿ وَقُل رَّبِّ زِدْنِي عِلْمًا ﴾** [Ṭā-Hā: 114]
 
-**« O Allah, benefit us with what You have taught us, teach us what benefits us, and increase us in knowledge »**
+**« And say: "My Lord, increase me in knowledge." »**
 
 **رَبَّنَا تَقَبَّلْ مِنَّا إِنَّكَ أَنْتَ السَّمِيعُ الْعَلِيمُ**
 

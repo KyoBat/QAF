@@ -64,13 +64,6 @@ Après chaque œuvre pieuse :
 
 </details>
 
-<details>
-<summary><strong>Pourquoi Ibrāhīm demande-t-il l’acceptation alors qu’il est prophète ?</strong></summary>
-
-Pour nous apprendre à craindre Allah et à ne pas nous enorgueillir de nos œuvres : l’acceptation vient d’Allah seul.
-
-</details>
-
 ---
 
 ## 🤲 ② « Notre Seigneur, fais de nous Tes soumis »
@@ -210,7 +203,7 @@ Ibrāhīm, âgé, demande un enfant vertueux. Allah dit :
 | **Rabbi** | L’appel à Allah en tant que Seigneur |
 | **Hab lī** | Accorde-moi, sans contrepartie |
 | **Mina aṣ-ṣāliḥīn** | Un enfant vertueux |
-| **L’exaucement** | Allah lui annonça Ismā‘īl, le longanime |
+| **L’exaucement** | Allah lui annonça un garçon longanime |
 | **Usage** | Pour demander une descendance vertueuse |
 
 ---
@@ -328,17 +321,6 @@ Ibrāhīm demande la sécurité pour La Mecque et que lui et ses enfants soient 
 | **Wa baniyya** | Et mes enfants |
 | **An na‘buda al-aṣnām** | L’associationnisme |
 | **La crainte du shirk** | Même les prophètes craignaient le shirk |
-
-#### ❓ Questions fréquentes
-
-<details>
-<summary><strong>Pourquoi Ibrāhīm craint-il l’adoration des idoles alors qu’il est prophète ?</strong></summary>
-
-Pour nous apprendre à craindre le shirk et à ne jamais nous croire à l’abri de l’épreuve.
-
-</details>
-
----
 
 ## 📚 Récapitulatif rapide des invocations
 

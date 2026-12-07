@@ -43,7 +43,7 @@ Allah n’a ordonné à Son Prophète ﷺ de demander l’augmentation que dans 
 | **Augmente-moi en science** | Demande d’accroissement du savoir bénéfique |
 | **Ordre divin** | Allah a ordonné à Son Prophète de demander la science |
 | **Mérite**   | La science religieuse est l’un des plus grands bienfaits |
-| **Usage**    | Avant d’étudier, en recherchant la science, en prosternation |
+| **Usage**    | Avant d’étudier, en recherchant la science |
 
 #### ❓ Questions fréquentes
 
@@ -52,7 +52,6 @@ Allah n’a ordonné à Son Prophète ﷺ de demander l’augmentation que dans 
 
 - Avant d’étudier ou de réviser
 - Lors d’un cours religieux
-- En prosternation dans la prière
 - Lors de la lecture du Coran
 - À tout moment pour demander un savoir utile
 

@@ -11,7 +11,7 @@ export const content = `# 🕌 Le Tashahhud et la prière Ibrahimique
 
 ## 📖 Invocations de cette leçon
 
-Cette leçon traite du **Tashahhud** (at-taḥiyyāt) et de la **prière sur le Prophète ﷺ** (prière Ibrahimique), qui se disent à chaque prière et font partie des **piliers et obligations de la Salat**.
+Cette leçon traite du **Tashahhud** (at-taḥiyyāt) et de la **prière sur le Prophète ﷺ** (prière Ibrahimique), qui se disent à chaque prière.
 
 ---
 
@@ -79,7 +79,7 @@ Il est aussi permis de dire le Tashahhud selon la formule d’Ibn ‘Abbās — 
 
 ## 🤲 ② Invocation 2 : La prière sur le Prophète ﷺ (prière Ibrahimique)
 
-Après le Tashahhud, il faut **prier sur le Prophète ﷺ** ; elle se dit **au dernier Tashahhud** (obligatoire chez les Hanbalites et les Shafi‘ites, sunna confirmée chez les Hanafites et les Malikites).
+Après le Tashahhud, on **prie sur le Prophète ﷺ** au **dernier Tashahhud**.
 
 ### 📿 La prière Ibrahimique complète
 
@@ -231,9 +231,7 @@ Une fois toutes les invocations terminées, la prière se clôt par **le salut f
 | **Sahih Muslim** | 582 | ✅ Authentique |
 | **Sunan Abī Dāwūd** | 996 | ✅ Authentique |
 
-#### 💎 Statut du salut final
-
-Le salut final est **un pilier de la prière** : la prière n’est pas valide sans lui.
+#### 💎 Le salut final clôt la prière
 
 Le Prophète ﷺ a dit :
 
@@ -250,8 +248,6 @@ Le Prophète ﷺ a dit :
 #### ✅ Étapes pratiques
 
 **1. Le premier Tashahhud** (après la 2e unité d’une prière de quatre unités) :
-   - dis seulement le Tashahhud (at-taḥiyyāt)
-   - ne dis pas la prière Ibrahimique
    - relève-toi directement après le Tashahhud
 
 **2. Le dernier Tashahhud** :
@@ -292,10 +288,7 @@ Le Prophète ﷺ a dit :
 
 ### ❌ Les erreurs
 
-- **Délaisser le Tashahhud** → prière invalide (chez les Hanbalites)
-- **Ne pas prier sur le Prophète ﷺ** → prière incomplète
 - **Se précipiter dans le Tashahhud** → absence de méditation
-- **Délaisser la protection contre les quatre** → abandon d’une sunna confirmée
 - **Ne pas invoquer avant le salut final** → perte d’une grande occasion
 
 ### ✅ Les bonnes pratiques
@@ -305,40 +298,6 @@ Le Prophète ﷺ a dit :
 - ✅ Sois assidu à la protection contre les quatre
 - ✅ Invoque ce que tu veux avant le salut final
 - ✅ Prends ton temps dans le Tashahhud
-
----
-
-## ❓ Questions fréquentes
-
-**Q1 : La prière sur le Prophète est-elle obligatoire au premier Tashahhud ?**
-
-**R :** **Non**, la prière sur le Prophète se dit **au dernier Tashahhud seulement**. Au premier Tashahhud, on se limite à at-taḥiyyāt puis on se relève.
-
----
-
-**Q2 : Et si j’oublie la prière Ibrahimique ?**
-
-**R :** Le statut diffère selon les écoles : c’est **un pilier** chez les Shafi‘ites et les Hanbalites, qui ne tombe donc pas par l’oubli, et **une sunna** chez les Hanafites et les Malikites, dont l’oubli n’annule pas la prière. Demande aux savants de ton école comment réparer cet oubli.
-
----
-
-**Q3 : Peut-on invoquer dans une autre langue que l’arabe avant le salut final ?**
-
-**R :** **L’arabe est préférable** ; si tu invoques dans une autre langue, l’avis le plus juste est que c’est permis en cas de besoin.
-
----
-
-**Q4 : Faut-il lever les mains pour invoquer au Tashahhud ?**
-
-**R :** **Non**, on ne lève pas les mains au Tashahhud : la main droite reste sur la cuisse droite et la gauche sur la cuisse gauche.
-
----
-
-**Q5 : Quelle différence entre le premier et le dernier Tashahhud ?**
-
-**R :**
-- **Premier Tashahhud** : tu dis at-taḥiyyāt seulement, puis tu te relèves
-- **Dernier Tashahhud** : tu dis at-taḥiyyāt + la prière Ibrahimique + la protection contre les quatre + l’invocation + le salut final
 
 ---
 

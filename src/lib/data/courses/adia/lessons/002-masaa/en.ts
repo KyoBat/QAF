@@ -316,10 +316,7 @@ Abū Bakr asked the Prophet ﷺ for words to say in the morning and the evening;
 
 | Element | Morning Invocations | Evening Invocations |
 |---------|---------------------|---------------------|
-| **Time** | From dawn to Ḍuḥā | From 'Aṣr to Maghrib |
 | **Formula** | أَصْبَحْنَا | أَمْسَيْنَا |
-| **Focus** | Daytime protection | Nighttime protection |
-| **Importance** | Equal | Equal |
 
 ---
 
@@ -348,14 +345,6 @@ According to Abū Hurayrah — may Allah be pleased with him — the Prophet ﷺ
 
 ## 🌍 Modern Practical Application
 
-### ⏰ Best Times for Evening Invocations
-
-| Time | Schedule | Note |
-|------|----------|------|
-| **Optimal** | After 'Aṣr prayer | ✅ Sunnah |
-| **Acceptable** | Before Maghrib | ⚪ Acceptable |
-| **Late** | After Maghrib | ⚠️ Make up |
-
 ### 📱 Utilizing Technology
 
 | Tool | Usage |
@@ -382,36 +371,12 @@ According to Abū Hurayrah — may Allah be pleased with him — the Prophet ﷺ
 
 | Mistake | Correction |
 |---------|------------|
-| ❌ Delaying invocations until night | ✅ Recite them after 'Aṣr |
 | ❌ Content with only morning invocations | ✅ Preserve both morning AND evening |
 | ❌ Reading too quickly | ✅ Slow down and contemplate |
 | ❌ Abandoning invocations while traveling | ✅ Invocations are always required |
 | ❌ Content with just listening | ✅ Reciting yourself is better |
 
-### 📊 Comparison Table
-
-| Action | Without Invocations | With Invocations |
-|--------|---------------------|------------------|
-| **Sleep** | Ordinary sleep | Sleep protected from Satan |
-| **Night** | Ordinary night | Blessed night |
-| **Protection** | No fortress | In Allah's fortress |
-| **Tranquility** | Anxiety and disturbance | Serenity and tranquility |
-
----
-
 ## ❓ Frequently Asked Questions
-
-### « What is the best time for evening invocations? »
-
-**Answer**: 
-
-| Time | Ruling |
-|------|--------|
-| **After 'Aṣr prayer** | 🌟 Best and Sunnah |
-| **Before Maghrib** | ✅ Permissible |
-| **After Maghrib** | ⚠️ Make up |
-
----
 
 ### « Can morning and evening invocations be combined at one time? »
 

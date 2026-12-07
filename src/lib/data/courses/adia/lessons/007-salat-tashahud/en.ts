@@ -11,7 +11,7 @@ export const content = `# 🕌 The Tashahhud and the Abrahamic Prayer
 
 ## 📖 Invocations in this lesson
 
-This lesson covers the **Tashahhud** (at-taḥiyyāt) and **sending blessings upon the Prophet ﷺ** (the Abrahamic prayer), which are said in every prayer and are among the **pillars and obligations of Salat**.
+This lesson covers the **Tashahhud** (at-taḥiyyāt) and **sending blessings upon the Prophet ﷺ** (the Abrahamic prayer), which are said in every prayer.
 
 ---
 
@@ -79,7 +79,7 @@ It is also permissible to say the Tashahhud in the wording of Ibn ‘Abbās — 
 
 ## 🤲 ② Invocation 2: Blessings upon the Prophet ﷺ (the Abrahamic prayer)
 
-After the Tashahhud, one must **send blessings upon the Prophet ﷺ**; this is said **in the final Tashahhud** (obligatory for the Hanbalis and Shafi‘is, a confirmed sunnah for the Hanafis and Malikis).
+After the Tashahhud, one **sends blessings upon the Prophet ﷺ** in the **final Tashahhud**.
 
 ### 📿 The complete Abrahamic prayer
 
@@ -231,9 +231,7 @@ Once all the invocations are completed, the prayer ends with **the final salutat
 | **Sahih Muslim** | 582 | ✅ Authentic |
 | **Sunan Abī Dāwūd** | 996 | ✅ Authentic |
 
-#### 💎 Ruling on the final salutation
-
-The final salutation is **a pillar of the prayer**: the prayer is not valid without it.
+#### 💎 The final salutation ends the prayer
 
 The Prophet ﷺ said:
 
@@ -250,8 +248,6 @@ The Prophet ﷺ said:
 #### ✅ Practical steps
 
 **1. The first Tashahhud** (after the 2nd unit of a four-unit prayer):
-   - say only the Tashahhud (at-taḥiyyāt)
-   - do not say the Abrahamic prayer
    - stand up directly after the Tashahhud
 
 **2. The final Tashahhud**:
@@ -292,10 +288,7 @@ The Prophet ﷺ said:
 
 ### ❌ Mistakes
 
-- **Leaving the Tashahhud** → invalid prayer (for the Hanbalis)
-- **Not sending blessings upon the Prophet ﷺ** → an incomplete prayer
 - **Rushing the Tashahhud** → no reflection
-- **Leaving the refuge from the four** → abandoning a confirmed sunnah
 - **Not supplicating before the final salutation** → losing a great opportunity
 
 ### ✅ Good practices
@@ -305,40 +298,6 @@ The Prophet ﷺ said:
 - ✅ Be regular in seeking refuge from the four
 - ✅ Ask for whatever you wish before the final salutation
 - ✅ Take your time in the Tashahhud
-
----
-
-## ❓ Frequently asked questions
-
-**Q1: Is sending blessings upon the Prophet obligatory in the first Tashahhud?**
-
-**A:** **No**, blessings upon the Prophet are said **in the final Tashahhud only**. In the first Tashahhud, one says at-taḥiyyāt only and then stands up.
-
----
-
-**Q2: What if I forget the Abrahamic prayer?**
-
-**A:** The ruling differs between the schools: it is **a pillar** for the Shafi‘is and Hanbalis, so it does not drop through forgetfulness, and **a sunnah** for the Hanafis and Malikis, so leaving it does not invalidate the prayer. Ask the scholars of your school how to make up for it.
-
----
-
-**Q3: May I supplicate in a language other than Arabic before the final salutation?**
-
-**A:** **Arabic is preferable**; if you supplicate in another language, the stronger view is that it is permissible when needed.
-
----
-
-**Q4: Should I raise my hands when supplicating in the Tashahhud?**
-
-**A:** **No**, the hands are not raised in the Tashahhud: the right hand stays on the right thigh and the left hand on the left thigh.
-
----
-
-**Q5: What is the difference between the first and the final Tashahhud?**
-
-**A:**
-- **First Tashahhud**: you say at-taḥiyyāt only, then stand up
-- **Final Tashahhud**: you say at-taḥiyyāt + the Abrahamic prayer + the refuge from the four + supplication + the final salutation
 
 ---
 

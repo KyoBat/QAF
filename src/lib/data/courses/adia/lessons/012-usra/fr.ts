@@ -188,7 +188,6 @@ Allah dit :
 | **Fais-leur miséricorde**| Demande de miséricorde pour les parents |
 | **Comme ils m’ont élevé**| En reconnaissance de leur éducation |
 | **Tout petit**           | Durant l’enfance et la faiblesse |
-| **Piété filiale**        | L’invocation est la meilleure forme de piété après leur décès |
 
 ---
 
@@ -296,7 +295,6 @@ C’est une invocation d’Ibrahim (paix sur lui) pour lui-même et sa descendan
 | **Fais de moi quelqu’un qui accomplit la prière** | Demande de réussite dans l’accomplissement de la prière |
 | **Ma descendance**       | Une partie de la descendance (car tous ne seront pas pieux) |
 | **Agréer ma prière**     | Demande d’acceptation de l’invocation |
-| **Importance de la prière** | La meilleure invocation pour la descendance |
 
 ---
 
@@ -354,6 +352,6 @@ C’est une invocation d’Ibrahim (paix sur lui) pour lui-même et sa descendan
 
 ---
 
-> **✨ En conclusion** : La famille est un dépôt précieux. N’oublie pas d’invoquer pour elle à tout moment. Et rappelle-toi que la piété des parents est une cause de la piété des enfants, comme Allah dit : ﴿ Leur père était un homme vertueux ﴾.
+> **✨ En conclusion** : La famille est un dépôt précieux. N’oublie pas d’invoquer pour elle à tout moment. Et rappelle-toi que la piété du père profite à ses enfants : Allah a préservé le trésor des deux orphelins, car ﴿ leur père était un homme vertueux ﴾ [Al-Kahf : 82].
 
 `;

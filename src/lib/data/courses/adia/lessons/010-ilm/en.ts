@@ -43,7 +43,7 @@ Allah only commanded His Prophet ﷺ to ask for an increase in knowledge.
 | **Increase me in knowledge** | Requesting more beneficial knowledge |
 | **Divine command** | Allah ordered His Prophet to seek more knowledge |
 | **Merit**    | Religious knowledge is among the greatest blessings |
-| **Usage**    | Before studying, seeking knowledge, or in prostration |
+| **Usage**    | Before studying, seeking knowledge |
 
 #### ❓ Frequently Asked Questions
 
@@ -52,7 +52,6 @@ Allah only commanded His Prophet ﷺ to ask for an increase in knowledge.
 
 - Before studying or revising
 - When attending a religious class
-- In prostration during prayer
 - When reading the Qur'an
 - At any time to seek beneficial knowledge
 

@@ -79,8 +79,6 @@ The Prophet ﷺ said: **« He spoke the truth to you, though he is a liar. »**
 
 ---
 
----
-
 ## 🤲 ③ Invocation 3: The Three Protecting Surahs (Al-Mu'awwidhāt)
 
 > **🔵 ﴿ قُلْ هُوَ اللَّهُ أَحَدٌ • اللَّهُ الصَّمَدُ • لَمْ يَلِدْ وَلَمْ يُولَدْ • وَلَمْ يَكُن لَّهُ كُفُوًا أَحَدٌ ﴾ 🔵**
@@ -147,8 +145,6 @@ From Ḥafṣah — may Allah be pleased with her:
 > The Prophet ﷺ, when he wanted to go to sleep, would place his right hand under his cheek, then say: **« Allāhumma qinī 'adhābaka yawma tab'athu 'ibādak »** three times.
 
 [Reported by Abū Dāwūd and authenticated by al-Albānī]
-
----
 
 ---
 
@@ -284,7 +280,6 @@ The Prophet ﷺ said:
 | Benefit | Evidence |
 |---------|----------|
 | 🛡️ **Protection from devils** | « No devil will approach you until morning » |
-| 💤 **Peaceful sleep** | Psychological tranquility and serenity |
 | ✨ **Dying upon Fiṭrah** | « If you should die that night, you will die upon the Fiṭrah » |
 | 🌟 **Reward of dhikr** | Remembering Allah in one's last conscious words |
 
@@ -344,10 +339,8 @@ From Abū Hurayrah — may Allah be pleased with him — the Prophet ﷺ said:
 | Error | Correction |
 |-------|------------|
 | ❌ Sleeping without invocations | ✅ Maintain these invocations |
-| ❌ Sleeping on one's stomach | ✅ Sleep on the right side |
 | ❌ Playing recorded invocations | ✅ Recite them yourself |
-| ❌ Sleeping in a state of major ritual impurity | ✅ Perform ghusl or at least wuḍū' |
-| ❌ Staying up late without benefit | ✅ Sleep early |
+| ❌ Sleeping in a state of major impurity without ablution | ✅ At least perform ablution (al-Bukhārī 287) |
 
 ---
 
@@ -355,22 +348,7 @@ From Abū Hurayrah — may Allah be pleased with him — the Prophet ﷺ said:
 
 ### « Is wuḍū' before sleep obligatory? »
 
-**Answer**: It is strongly recommended (sunnah mu'akkadah), especially for one who is in a state of major ritual impurity.
-
----
-
-### « Should I recite all these invocations every night? »
-
-**Answer**: Yes, ideally maintain all of them. If that is difficult, then at minimum:
-- « Bismika Allāhumma amūtu wa aḥyā »
-- Āyat al-Kursī
-- The three protecting surahs
-
----
-
-### « If I forget the invocations and fall asleep, should I get up? »
-
-**Answer**: If you remember before falling asleep completely, recite them. If you have already fallen asleep, there is no blame.
+**Answer**: The Prophet ﷺ recommended it to al-Barā’: “When you go to your bed, perform ablution as you do for prayer” (al-Bukhārī 247). And one in a state of major impurity performs ablution before sleeping (al-Bukhārī 287).
 
 ---
 

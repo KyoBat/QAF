@@ -344,10 +344,7 @@ Abū Bakr demanda au Prophète ﷺ une formule à dire le matin et le soir ; il 
 
 | Élément | Invocations du Matin | Invocations du Soir |
 |---------|----------------------|---------------------|
-| **Moment** | De l'aube à Aḍ-Ḍuḥā | Du 'Aṣr au Maghrib |
 | **Formule** | أَصْبَحْنَا | أَمْسَيْنَا |
-| **Focus** | Protection du jour | Protection de la nuit |
-| **Importance** | Égale | Égale |
 
 ---
 
@@ -376,14 +373,6 @@ D'après Abū Hurayrah — qu'Allah l'agrée — le Prophète ﷺ a dit :
 
 ## 🌍 Application Pratique Moderne
 
-### ⏰ Meilleurs Moments pour les Invocations du Soir
-
-| Moment | Horaire | Note |
-|--------|---------|------|
-| **Optimal** | Après la prière du 'Aṣr | ✅ La Sunna |
-| **Acceptable** | Avant le Maghrib | ⚪ Acceptable |
-| **Tardif** | Après le Maghrib | ⚠️ À rattraper |
-
 ### 📱 Utiliser la Technologie
 
 | Outil | Utilisation |
@@ -410,36 +399,12 @@ D'après Abū Hurayrah — qu'Allah l'agrée — le Prophète ﷺ a dit :
 
 | Erreur | Correction |
 |--------|------------|
-| ❌ Retarder jusqu'à la nuit | ✅ Les dire après le 'Aṣr |
 | ❌ Se contenter uniquement du matin | ✅ Préserver matin ET soir |
 | ❌ Lire trop rapidement | ✅ Lire avec recueillement |
 | ❌ Les abandonner en voyage | ✅ Les invocations sont requises partout |
 | ❌ Se contenter d'écouter | ✅ Les réciter soi-même est meilleur |
 
-### 📊 Tableau Comparatif
-
-| Aspect | Sans les invocations | Avec les invocations |
-|--------|----------------------|----------------------|
-| **Le sommeil** | Un sommeil ordinaire | Un sommeil protégé de Satan |
-| **La nuit** | Une nuit ordinaire | Une nuit bénie |
-| **La protection** | Sans forteresse | Dans la forteresse d'Allah |
-| **La quiétude** | Inquiétude et trouble | Sérénité et quiétude |
-
----
-
 ## ❓ Questions Fréquentes
-
-### « Quel est le meilleur moment pour les invocations du soir ? »
-
-**Réponse** :
-
-| Moment | Statut |
-|--------|--------|
-| **Après le 'Aṣr** | 🌟 Le meilleur selon la Sunna |
-| **Avant le Maghrib** | ✅ Acceptable |
-| **Après le Maghrib** | ⚠️ À rattraper |
-
----
 
 ### « Peut-on regrouper matin et soir en une fois ? »
 
