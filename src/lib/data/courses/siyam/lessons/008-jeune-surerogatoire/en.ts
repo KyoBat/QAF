@@ -1,160 +1,153 @@
-export const content = `
-# 📜 صِيَامُ التَّطَوُّع — Voluntary Fasting
+/**
+ * Siyam - Lesson 008: Voluntary Fasting
+ * English content - aligned on the verified French version
+ */
 
-> "Whoever fasts a day for the sake of Allah, Allah will distance his face from the Fire by seventy autumns."
-> — Narrated by Al-Bukhari and Muslim
+export const content = `# 📜 صِيَامُ التَّطَوُّعِ — Voluntary Fasting
+
+> Voluntary fasting brings the servant closer to his Lord.
 
 ---
 
 ## 📜 Foundational Texts
 
-### Quran
+### Qur'an
 
-> ﴿ وَأَن تَصُومُوا خَيْرٌ لَّكُمْ ۖ إِن كُنتُمْ تَعْلَمُونَ ﴾
-> *"And fasting is better for you, if only you knew."*
-> — Surah Al-Baqara, 2:184
+> **﴿ وَمَن تَطَوَّعَ خَيْرًا فَإِنَّ اللَّهَ شَاكِرٌ عَلِيمٌ ﴾**
+>
+> *"And whoever volunteers good - then indeed, Allah is appreciative and Knowing."*
+> — [Surah Al-Baqara: 158]
 
-### Prophetic Hadiths
+### Hadiths
 
-> Abu Hurayra (may Allah be pleased with him) reported that the Messenger of Allah ﷺ said: "Whoever fasts Ramadan and follows it with six days from Shawwal, it is as if he fasted the entire year."
-> — Muslim (1164)
+> **In a Hadith Qudsi, Allah ﷻ says:** « كُلُّ عَمَلِ ابْنِ آدَمَ لَهُ إِلاَّ الصِّيَامَ، فَإِنَّهُ لِي وَأَنَا أَجْزِي بِهِ »
+>
+> *"Every deed of the son of Adam is for him, except fasting. It is for Me and I give the reward for it."*
+> — [Al-Bukhari (1904) and Muslim (1151)]
 
-> Abu Qatada (may Allah be pleased with him) reported: The Messenger of Allah ﷺ was asked about fasting the day of Arafah and said: "It expiates the sins of the past year and the coming year."
-> — Muslim (1162)
+> **« مَنْ صَامَ يَوْمًا فِي سَبِيلِ اللَّهِ بَاعَدَ اللَّهُ وَجْهَهُ عَنِ النَّارِ سَبْعِينَ خَرِيفًا »**
+>
+> *"Whoever fasts one day in the path of Allah, Allah will keep his face away from the Fire by a distance of seventy years."*
+> — [Al-Bukhari (2840) and Muslim (1153)]
 
-> 'Aisha (may Allah be pleased with her) said: "The Messenger of Allah ﷺ would fast until we said he would never break fast, and would not fast until we said he would never fast. I never saw him complete a full month of fasting except Ramadan, and I never saw him fast more in any month than in Sha'ban."
-> — Al-Bukhari and Muslim
+> **« مَنْ صَامَ رَمَضَانَ ثُمَّ أَتْبَعَهُ سِتًّا مِنْ شَوَّالٍ كَانَ كَصِيَامِ الدَّهْرِ »**
+>
+> *"Whoever fasts Ramadan then follows it with six days of Shawwal, it is as if he had fasted the whole year."*
+> — [Muslim (1164)]
 
----
-
-## 🎓 Scholarly Statements
-
-### Imam Malik ibn Anas (d. 179 AH)
-*"Voluntary fasting is a great door of goodness, and the best of it is that which one maintains consistently."*
-— Al-Muwatta'
-
-### Ibn Al-Qasim (d. 191 AH)
-*"Malik disliked fasting six days of Shawwal connected to Ramadan, fearing people might think them obligatory."*
-— Al-Mudawwana
-
-### Ibn Rushd Al-Jadd (d. 520 AH)
-*"Voluntary fasting is among the best acts of devotion, and the fasting of Dawud (peace be upon him) is the best: one day on, one day off."*
-— Al-Muqaddimat Al-Mumahhadat
-
-### Al-Qadi 'Iyad (d. 544 AH)
-*"Fasting the day of Arafah expiates two years, and fasting Ashura expiates one year. This is from Allah's bounty."*
-— Ikmal Al-Mu'lim
-
-### Ibn Juzayy Al-Kalbi (d. 741 AH)
-*"Recommended fasting days: Ashura, Arafah, six of Shawwal, Monday and Thursday, and the white days."*
-— Al-Qawanin Al-Fiqhiyya
+> **« صِيَامُ يَوْمِ عَرَفَةَ أَحْتَسِبُ عَلَى اللَّهِ أَنْ يُكَفِّرَ السَّنَةَ الَّتِي قَبْلَهُ وَالسَّنَةَ الَّتِي بَعْدَهُ »**
+>
+> *"Fasting the day of 'Arafat, I hope from Allah that it expiates the sins of the year before it and the year after it."*
+> — [Muslim (1162)]
 
 ---
 
 ## 🔍 Linguistic Analysis
 
-| Term | Arabic | Root | Literal Meaning | Technical Meaning |
-|------|--------|------|-----------------|-------------------|
-| Tatawwu' | تَطَوُّع | ط-و-ع | Exceeding obligation | Non-obligatory worship |
-| Nafl | نَفْل | ن-ف-ل | Addition | Recommended worship |
-| 'Ashura | عَاشُورَاء | ع-ش-ر | The tenth day | 10th of Muharram |
-| 'Arafah | عَرَفَة | ع-ر-ف | Knowledge | 9th of Dhul-Hijjah |
-| Bid | بِيض | ب-ي-ض | White | Days 13-14-15 of each month |
+| Arabic Term | Transliteration | Literal Meaning | Technical Meaning |
+|-------------|-----------------|-----------------|-------------------|
+| التَّطَوُّع | At-Taṭawwu' | Doing voluntarily | Supererogatory act |
+| النَّافِلَة | An-Nâfila | Addition | Voluntary prayer/fast |
+| الأَيَّام البِيض | Al-Ayyâm al-bîḍ | The white days | 13th, 14th, 15th of the lunar month |
+| عَاشُورَاء | 'Âshûrâ' | The tenth | 10 Muharram |
+| عَرَفَة | 'Arafa | Knowledge | 9 Dhul-Hijja |
+| التَّشْرِيق | At-Tashrîq | Exposure to the sun | 11-13 Dhul-Hijja (forbidden days) |
 
 ---
 
 ## 📚 Detailed Explanation
 
-### Types of Voluntary Fasting
+### The Six Days of Shawwal
 
-#### 1. Fasting Ashura (10th Muharram)
-- **Virtue:** Expiates the past year
-- **Sunnah:** Fast 9th and 10th together
-- **Ruling:** Emphasized Sunnah
+> 🟡 **Maliki position:** Mālik did not fast them and reports in Al-Muwaṭṭa' that he never saw any scholar of Madinah fast them; he feared they would be attached to Ramadan. Al-Qāḍī 'Iyāḍ explains that this reservation concerns days joined to the 'Eid; fasted separately, they remain in line with the hadith (Muslim 1164).
 
-#### 2. Fasting Day of Arafah (9th Dhul-Hijjah)
-- **Virtue:** Expiates two years (past and coming)
-- **For non-pilgrims:** Highly recommended
-- **For pilgrims:** Not recommended
+**Exceptional merit:**
+- Ramadan (30 days) × 10 = 300 days
+- 6 days of Shawwal × 10 = 60 days
+- Total = 360 days = 1 year
 
-#### 3. Fasting Six of Shawwal
-- **Virtue:** With Ramadan, like fasting the whole year
-- **Maliki view:** Disliked to connect to Ramadan
-- **Better:** Spread throughout the month
+| Aspect | Rule 🟡 |
+|--------|---------|
+| Time | Any time in Shawwal |
+| Consecutiveness | Not obligatory |
+| Before the Qada | Qada first recommended |
+| First day | Never the day of 'Eid; 🟡 among the Malikis, better not to join them to the 'Eid |
 
-#### 4. Fasting Monday and Thursday
-- **Virtue:** Deeds are presented on these days
-- **Ruling:** Recommended
+### The Day of 'Arafat (9 Dhul-Hijja)
 
-#### 5. Fasting the White Days (13-14-15)
-- **Virtue:** Like fasting the whole year
-- **Ruling:** Recommended
+| Person | Fast recommended? |
+|--------|-------------------|
+| Non-pilgrim | ✅ Strongly recommended (expiates 2 years) |
+| Pilgrim | ❌ Not recommended (needs strength) |
 
-#### 6. Fasting Sha'ban
-- **Virtue:** The Prophet ﷺ fasted much of it
-- **Prohibition:** Against fasting the latter half unless habitual
+### The Day of 'Ashura (10 Muharram)
 
-#### 7. Fasting Alternate Days (Fasting of Dawud)
-- **Virtue:** Best fasting to Allah
-- **Description:** Fast one day, break one day
+**Merit:** expiates the sins of the previous year (Muslim 1162).
 
-### Table of Recommended and Disliked Days
+| Option | Days fasted | Level |
+|--------|-------------|-------|
+| **Recommended** | 9 and 10 Muharram | "If I am still alive next year, I will fast the ninth" (Muslim 1134) |
+| **Valid** | 10 Muharram alone | The merit is obtained (Muslim 1162) |
 
-| Day | Ruling | Virtue |
-|-----|--------|--------|
-| Ashura + Tasu'a | Recommended | Expiates one year |
-| Arafah (non-pilgrim) | Highly recommended | Expiates two years |
-| 6 of Shawwal | Recommended | Like fasting forever |
-| Monday & Thursday | Recommended | Deeds presented |
-| White Days | Recommended | Like fasting forever |
-| Sha'ban | Recommended | Prophet's practice |
+### The White Days (13, 14, 15 of each month)
 
-### Days Prohibited from Fasting
+> **The Prophet ﷺ said:** "Fast three days a month, for a good deed is worth ten like it: that is like fasting the whole year." [Al-Bukhari (1976)]
+>
+> The 13th, 14th and 15th of the month: at-Tirmidhī (761), an-Nasā'ī (2422), graded good by all the verifiers.
 
-| Day | Ruling | Reason |
-|-----|--------|--------|
-| Two Eids | Prohibited | Explicit prohibition |
-| Days of Tashriq | Prohibited | Days of eating and drinking |
-| Friday alone | Disliked | Prophet's prohibition |
-| Saturday alone | Disliked | Differing from Jews |
-| Fasting perpetually | Disliked | "He did not fast who fasted forever" |
+**Calculation:** 3 days × 10 = 30 days/month × 12 = 360 days = 1 year
 
----
+### Monday and Thursday
 
-## ⚖️ Differences Between Schools
+> **The Prophet ﷺ said:** "Deeds are presented (to Allah) on Monday and Thursday, and I love that my deeds be presented while I am fasting." [At-Tirmidhi (747)]
 
-### Fasting Six of Shawwal
+### The Fast of Dawud عليه السلام
 
-| School | Ruling |
-|--------|--------|
-| 🟢 Hanafi | Recommended |
-| 🟡 Maliki | Disliked (connecting to Ramadan) |
-| 🔵 Shafi'i | Recommended |
-| 🟣 Hanbali | Recommended |
+> **The Prophet ﷺ said:** "The fast most beloved to Allah is the fast of Dawud: he would fast one day and not fast the next." [Al-Bukhari (1131), Muslim (1159)]
 
-### Fasting Saturday
+### The Days on Which Fasting Is Forbidden
 
-| School | Ruling |
-|--------|--------|
-| 🟢 Hanafi | Permissible if not alone |
-| 🟡 Maliki | Permissible |
-| 🔵 Shafi'i | Disliked if alone |
-| 🟣 Hanbali | Disliked if alone |
+| Day | Prohibition |
+|-----|-------------|
+| 'Eid Al-Fitr | ❌ Haram |
+| 'Eid Al-Adha | ❌ Haram |
+| Days of Tashriq (11-13 Dhul-Hijja) | ❌ Haram (except for the pilgrim without a sacrificial animal) |
+| Friday alone | ⚠️ Makruh |
+| Day of doubt (30 Sha'ban) | ❌ Forbidden to fast it for Ramadan; allowed for whoever habitually fasts that day (al-Bukhārī 1914) |
 
 ---
 
-## 🌍 Contemporary Applications
+## ⚖️ Views of the Schools
 
-### Annual Recommended Fasting Schedule
+### The intention for the voluntary fast
 
-| Month | Recommended Days |
-|-------|------------------|
-| Muharram | Ashura (9-10) |
-| Every month | White Days (13-14-15) |
-| Every week | Monday & Thursday |
-| Sha'ban | Most of it |
-| Shawwal | Six days |
-| Dhul-Hijjah | Day of Arafah (non-pilgrims) |
+| School | Position |
+|--------|----------|
+| 🟢 **Hanafi** | Possible during the day before Zawâl |
+| 🟡 **Maliki** | Before dawn (like the obligatory fast) |
+| 🔵 **Shafi'i** | Possible during the day before Zawâl |
+| 🟣 **Hanbali** | Possible during the day, even after Zawâl (adopted view) |
+
+### Breaking the voluntary fast
+
+| School | Position | Make-up? |
+|--------|----------|----------|
+| 🟢 **Hanafi** | Not without excuse | Make-up obligatory |
+| 🟡 **Maliki** | Forbidden without excuse | Make-up obligatory if broken without excuse |
+| 🔵 **Shafi'i** | Allowed | Make-up recommended |
+| 🟣 **Hanbali** | Allowed | Make-up recommended |
+
+---
+
+## 🌍 Modern Applications
+
+| Situation | Applicable Rule |
+|-----------|-----------------|
+| Fasting the 6 of Shawwal while working | ✅ Allowed and recommended |
+| Combining 'Arafat with a make-up day | ⚠️ Disputed (better to separate) |
+| Fasting on Monday at the office | ✅ Recommended |
+| Fasting every other day to lose weight | ✅ Allowed if there is also an intention of worship |
+| Fasting the whole of Sha'ban | ✅ Prophetic practice |
 
 ---
 
@@ -162,33 +155,35 @@ export const content = `
 
 | Mistake | Correction |
 |---------|------------|
-| Pilgrim fasting Arafah | Not recommended for pilgrims |
-| Connecting Shawwal directly to Ramadan | Better to spread them (Maliki view) |
-| Fasting Friday alone | Disliked; add another day |
-| Fasting perpetually | Disliked; "He did not fast who fasted forever" |
+| Believing the 6 of Shawwal must be consecutive | Not obligatory |
+| Fasting 'Arafat while on pilgrimage | Not recommended for the pilgrim |
+| Fasting Friday alone | Makruh; add a day before or after |
+| Neglecting 'Ashura | It is an important sunna |
+| Fasting the day of doubt | Forbidden |
 
 ---
 
-## ❓ Frequently Asked Questions
+## ❓ Frequently Asked Questions (FAQ)
 
 | Question | Answer |
 |----------|--------|
-| What is the best fasting? | Fasting of Dawud: one day on, one day off. And three days every month |
-| Can one fast Shawwal before making up Ramadan? | Disputed. Safer to make up first |
-| Does fasting Arafah expiate major sins? | Expiates minor sins. Major sins require specific repentance |
+| Can I fast the 6 of Shawwal before making up Ramadan? | 🟡 Recommended to do the Qada first, but some allow Shawwal first |
+| If I start a voluntary fast and am invited, can I break it? | One answers the invitation without breaking the fast: "If he is fasting, let him supplicate for his hosts" (Muslim 1431). 🟡 Among the Malikis, breaking without excuse is not allowed and requires a make-up |
+| Does the Monday fast count with an intention of make-up? | Disputed. Better to separate the intentions |
+| How many days to get the reward of the year? | 3 days/month (white days) or Ramadan + 6 of Shawwal |
 
 ---
 
 ## 🎯 Contemporary Cases
 
-### 🍽️ Case 1: Invited to Lunch While Voluntarily Fasting
+### 🍽️ Case 1: Invited to lunch during a voluntary fast
 
-> **Situation:** Youssef fasts on Monday as usual. At noon, his colleague invites him to an important business lunch. Refusing might harm his professional relationship.
+> **Situation:** Youssef fasts on Monday as usual. At noon, his colleague invites him to an important business lunch. Refusing could harm his professional relationship.
 
 **❓ Can he break his voluntary fast?**
 
 <details>
-<summary>📜 View the answer</summary>
+<summary>📜 See the answer</summary>
 
 **Analysis:**
 
@@ -196,63 +191,63 @@ export const content = `
 |-----------|-------------|
 | Type of fast | Voluntary (not obligatory) |
 | Reason for breaking | Social/professional invitation |
-| Consequence | Permissible to break |
+| Sunna | Answer the invitation and supplicate for one's hosts, without breaking the fast (Muslim 1431) |
 
-Voluntary fasting can be broken for a valid reason, unlike obligatory fasting.
+"If one of you is invited, let him answer; if he is fasting, let him supplicate (for his hosts), and if he is not fasting, let him eat" (Muslim 1431). The schools differ on breaking the fast itself:
 
 | School | Rule if broken |
 |--------|----------------|
-| 🟡 **Maliki** | Permissible, **making up recommended** |
-| 🟢 Hanafi | Permissible, making up obligatory |
-| 🔵 Shafi'i | Permissible, no making up |
-| 🟣 Hanbali | Permissible, no making up |
+| 🟡 **Maliki** | Not allowed without excuse; **make-up obligatory** |
+| 🟢 Hanafi | Not without excuse; make-up obligatory |
+| 🔵 Shafi'i | Allowed; make-up recommended |
+| 🟣 Hanbali | Allowed; make-up recommended |
 
-> 💡 **Rule:** Youssef may accept the invitation. According to Malikis, it is **recommended** (not obligatory) to make up this day later.
+> 💡 **Rule:** Youssef accepts the invitation, keeps his fast and supplicates for his host. Among the Malikis, an invitation is not an excuse for breaking the fast; if he breaks it, he must make up that day.
 
 </details>
 
-### 📅 Case 2: Fasting Monday/Thursday While Having Days to Make Up
+### 📅 Case 2: Fasting Monday/Thursday while having days to make up
 
-> **Situation:** Amina has 5 days of Ramadan to make up. She also wants to benefit from the rewards of Monday and Thursday fasting. She asks if she can combine both intentions.
+> **Situation:** Amina has 5 days of Ramadan to make up. She also wants to benefit from the rewards of fasting Monday and Thursday. She asks whether she can combine both intentions.
 
-**❓ Can one combine Qada intention with voluntary fasting?**
+**❓ Can one combine the intention of Qada and of a voluntary fast?**
 
 <details>
-<summary>📜 View the answer</summary>
+<summary>📜 See the answer</summary>
 
 **Analysis:**
 
 | Criterion | Application |
 |-----------|-------------|
 | Qada days | 5 obligatory days |
-| Monday/Thursday fasting | Voluntary |
-| Combining intentions | Matter of disagreement |
+| Monday/Thursday fast | Voluntary |
+| Combining intentions | Disputed question |
 
 Scholars differ on combining intentions:
 
-| Opinion | Position |
-|---------|----------|
-| Opinion 1 | Qada suffices, no double reward |
-| Opinion 2 | One may hope for both rewards |
-| **Prudent** | Separating intentions is safer |
+| View | Position |
+|------|----------|
+| View 1 | The Qada suffices, no double reward |
+| View 2 | One may hope for both rewards |
+| **Cautious** | Separating the intentions is safer |
 
 For Amina:
-- **Priority**: Make up her 5 obligatory days
-- She can choose to do them on Mondays/Thursdays
-- But the main intention must be Qada
+- **Priority**: make up her 5 obligatory days
+- She may choose to do them on Mondays/Thursdays
+- But the main intention must be the Qada
 
-> 💡 **Rule:** Qada is **priority** over voluntary. Some scholars say one may hope for the day's reward (Monday/Thursday) while doing Qada on that day, but this is debated.
+> 💡 **Rule:** The Qada takes **priority** over the voluntary fast. Some scholars say one may hope for the reward of the day (Monday/Thursday) by doing the Qada on that day, but this is disputed.
 
 </details>
 
-### 🌙 Case 3: Six of Shawwal Before Completing Qada
+### 🌙 Case 3: The 6 of Shawwal before finishing the Qada
 
-> **Situation:** Khadija has 15 days of Ramadan to make up. Shawwal only has 29 days this year. She absolutely wants to fast the 6 of Shawwal to get the reward of the entire year.
+> **Situation:** Khadija has 15 days of Ramadan to make up. Shawwal has only 29 days this year. She is determined to fast the 6 of Shawwal to get the reward of the whole year.
 
 **❓ Can she fast Shawwal before finishing her Qada?**
 
 <details>
-<summary>📜 View the answer</summary>
+<summary>📜 See the answer</summary>
 
 **Analysis:**
 
@@ -260,86 +255,80 @@ For Amina:
 |-----------|-------------|
 | Qada days | 15 days (obligatory) |
 | 6 of Shawwal | Voluntary |
-| Available time | 29 days - 1 (Eid) = 28 days |
+| Available time | 29 days - 1 ('Eid) = 28 days |
 
-This is a classic question with several opinions:
+This is a classic question with several views:
 
-| Opinion | Argument |
-|---------|----------|
-| **Qada first** | Obligatory takes precedence over voluntary |
-| **Shawwal first permitted** | Time is limited, Qada can be done all year |
+| View | Argument |
+|------|----------|
+| **Qada first** | The obligatory takes precedence over the voluntary |
+| **Shawwal first allowed** | Its time is limited; the Qada can be done all year |
 | **Alternate** | Do both in parallel |
 
 Calculation for Khadija:
 - 28 days available
-- 15 Qada days + 6 Shawwal = 21 days
-- **It's possible** to do both!
+- 15 days of Qada + 6 of Shawwal = 21 days
+- **It is possible** to do both!
 
-> 💡 **Rule:** The **prudent** opinion is to finish Qada first. But some scholars permit doing Shawwal first since its time is limited, while Qada extends until the next Ramadan.
+> 💡 **Rule:** The **cautious** view is to finish the Qada first. But some scholars allow doing Shawwal first because its time is limited, whereas the Qada can be done until the following Ramadan.
 
 </details>
 
-### 📆 Case 4: Fasting Ashura When It Falls on Saturday
+### 📆 Case 4: Fasting 'Ashura when it falls on a Saturday
 
-> **Situation:** This year, 10 Muharram (Ashura) falls on a Saturday. Ali has heard it is discouraged to fast Saturday alone.
+> **Situation:** This year, the 10th of Muharram ('Ashura) falls on a Saturday. Ali has heard that fasting Saturday alone is disliked.
 
-**❓ Can he fast Ashura on Saturday?**
+**❓ Can he fast 'Ashura on Saturday?**
 
 <details>
-<summary>📜 View the answer</summary>
+<summary>📜 See the answer</summary>
 
 **Analysis:**
 
 | Criterion | Application |
 |-----------|-------------|
-| Day | Ashura (10 Muharram) |
-| Day of week | Saturday |
-| Apparent conflict | Makruh to fast Saturday alone |
+| The hadith on Saturday | Abū Dāwūd (2421) reports it, then says himself that it is abrogated; Mālik rejected it |
+| The practice of the Prophet ﷺ | He allowed fasting Friday with the day before or after (al-Bukhārī 1985) |
+| 'Āshūrā' | Is fasted whatever the day of the week |
+| The Sunna | Add the 9th of Muharram (Muslim 1134) |
 
-The hadith about Saturday concerns fasting it **without a particular reason**. When Saturday coincides with a meritorious day, it is excluded from the prohibition.
-
-| Situation | Status |
-|-----------|--------|
-| Saturday without occasion | Makruh to fast alone |
-| Saturday = Arafah | ✅ Permissible and recommended |
-| Saturday = Ashura | ✅ Permissible and recommended |
-| Saturday = white day | ✅ Permissible |
-
-> 💡 **Rule:** Ali can and **should** fast Ashura even if it falls on Saturday. The Saturday prohibition doesn't apply when it coincides with a recommended fasting day. Even better: fast Friday and Saturday (9th and 10th of Muharram).
+> 💡 **Rule:** Ali fasts 'Āshūrā' without hesitation, preferably also the 9th of Muharram, here the Friday.
 
 </details>
 
-### 💑 Case 5: Spouse Unhappy About Voluntary Fasting
+---
 
-> **Situation:** Fatima regularly fasts Mondays and Thursdays. Her husband complains she is tired and less available on these days. He asks her to reduce her fasting.
+### 💑 Case 5: The spouse unhappy with the voluntary fast
+
+> **Situation:** Fatima regularly fasts Mondays and Thursdays. Her husband complains that she is tired and less available on those days. He asks her to reduce her fasting.
 
 **❓ Should she listen to her husband?**
 
 <details>
-<summary>📜 View the answer</summary>
+<summary>📜 See the answer</summary>
 
 **Analysis:**
 
 | Criterion | Application |
 |-----------|-------------|
-| Type of fasting | Voluntary (not obligatory) |
+| Type of fast | Voluntary (not obligatory) |
 | Husband's request | Legitimate |
-| Marital rights | To be considered |
+| Marital rights | To be taken into account |
 
-The hadith is clear: "A woman should not fast [a voluntary fast] while her husband is present without his permission." (Bukhari)
+The hadith is clear: "A woman should not fast [a voluntary fast] while her husband is present except with his permission." (al-Bukhārī 5192)
 
 | Situation | Rule |
 |-----------|------|
 | Husband present and unhappy | Permission required |
-| Husband absent (traveling) | May fast without permission |
-| Obligatory fasting (Qada) | No permission needed |
+| Husband absent (travelling) | May fast without permission |
+| Obligatory fast (Qada) | No permission needed |
 
 For Fatima:
-- Her fasting is **voluntary**
-- Her husband has expressed displeasure
+- Her fast is **voluntary**
+- Her husband has expressed his displeasure
 - She should **seek a compromise**
 
-> 💡 **Rule:** For voluntary fasting, **husband's permission** is required. Fatima can negotiate: reduce to one day per week, or choose days when he is away. Marital harmony takes priority over voluntary worship.
+> 💡 **Rule:** For the voluntary fast, the **husband's permission** is required. Fatima can negotiate: reduce to one day a week, or choose days when he is away. Marital harmony takes priority over the voluntary.
 
 </details>
 
@@ -347,46 +336,47 @@ For Fatima:
 
 ## 💭 Reflection
 
-> *Voluntary fasting is an immense door to divine rewards, but it must remain in balance. The Prophet ﷺ said: "The fasting most beloved to Allah is the fasting of Dawud: he would fast one day and break fast one day." Excess in voluntary worship at the expense of others' rights or one's own health is not piety. Wisdom lies in finding the middle way.*
+> *Voluntary fasting is an immense door to divine rewards, but it must remain balanced. The Prophet ﷺ said: "The fast most beloved to Allah is that of Dawud: he would fast one day and not fast the next." Excess in voluntary acts at the expense of others' rights or one's own health is not piety. Wisdom lies in finding the middle way.*
 
 ---
 
-## 🎯 Practical Action Plan
+## 🎯 Practical Action of the Day
 
-| Frequency | Steps |
-|-----------|-------|
+| Frequency | Actions |
+|-----------|---------|
+| **Yearly** | 6 days of Shawwal • 'Arafat • 'Ashura |
+| **Monthly** | White days (13, 14, 15) |
 | **Weekly** | Monday and Thursday |
-| **Monthly** | White Days (13-14-15) |
-| **Yearly** | Ashura • Arafah • Six of Shawwal |
+| **Advanced goal** | Fast of Dawud (every other day) |
 
 ---
 
-## 📝 Supplication
+## 📝 Invocation
 
-<div style="text-align: center; font-size: 1.3em; margin: 20px 0;">
+<div dir="rtl">
 
-اللَّهُمَّ أَعِنِّي عَلَى صِيَامِ التَّطَوُّعِ
-
-وَاجْعَلْهُ خَالِصًا لِوَجْهِكَ الْكَرِيمِ
-
-وَتَقَبَّلْهُ مِنِّي يَا أَرْحَمَ الرَّاحِمِينَ
+**اللَّهُمَّ إِنِّي أَسْأَلُكَ الْهُدَى، وَالتُّقَى، وَالْعَفَافَ، وَالْغِنَى**
 
 </div>
 
-*O Allah, help me in voluntary fasting, make it sincere for Your noble Face, and accept it from me, O Most Merciful.*
+*Allâhumma innî as'aluka-l-hudâ, wa-t-tuqâ, wa-l-'afâfa, wa-l-ghinâ.*
+
+*"O Allah, I ask You for guidance, piety, chastity and self-sufficiency."* [Muslim (2721)]
 
 ---
 
 ## 📚 Sources
 
-- **Al-Muwatta'** — Malik
-- **Al-Mudawwana** — Sahnoun
-- **Al-Qawanin Al-Fiqhiyya** — Ibn Juzayy
-- **Sahih Al-Bukhari** — Al-Bukhari
-- **Sahih Muslim** — Muslim
+1. **Al-Mudawwana** — Imam Malik رحمه الله
+2. **Al-Muqaddimât Al-Mumahhadât** — Ibn Rushd Al-Jadd رحمه الله
+3. **Mukhtasar Khalil** — Khalil ibn Ishaq رحمه الله
+4. **Ash-Sharh As-Saghir** — Ad-Dardir رحمه الله
+5. **Al-Qawanin Al-Fiqhiyya** — Ibn Juzayy رحمه الله
+6. **Sahih Al-Bukhari** — Kitab As-Sawm
+7. **Sahih Muslim** — Kitab As-Siyam
+8. **Zad Al-Ma'ad** — Ibn Al-Qayyim رحمه الله
 
 ---
 
-**وَاللهُ أَعْلَم**
-*And Allah knows best*
+**والله أعلم**
 `;

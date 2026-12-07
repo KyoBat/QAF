@@ -1,180 +1,183 @@
-export const content = `
-# 📜 الأَعْمَالُ الْمُبَاحَةُ — Permissible Acts While Fasting
+/**
+ * Siyam - Lesson 005: What Is Permitted During the Fast
+ * English content - aligned on the verified French version
+ */
 
-> "The people will remain upon goodness as long as they hasten to break the fast."
-> — Narrated by Al-Bukhari and Muslim
+export const content = `# 📜 مَا يُبَاحُ لِلصَّائِمِ — What Is Permitted During the Fast
+
+> Allah made fasting obligatory while granting facilities to His servants, for He wants ease for them.
 
 ---
 
 ## 📜 Foundational Texts
 
-### Quran
+### Qur'an
 
-> ﴿ يُرِيدُ اللَّهُ بِكُمُ الْيُسْرَ وَلَا يُرِيدُ بِكُمُ الْعُسْرَ ﴾
+> **﴿ يُرِيدُ اللَّهُ بِكُمُ الْيُسْرَ وَلَا يُرِيدُ بِكُمُ الْعُسْرَ ﴾**
+>
 > *"Allah intends for you ease and does not intend for you hardship."*
-> — Surah Al-Baqara, 2:185
+> — [Surah Al-Baqara: 185]
 
-### Prophetic Hadiths
+### Hadiths
 
-> 'Aisha (may Allah be pleased with her) said: "The Prophet ﷺ used to kiss while fasting, and he had the most control over his desire."
-> — Al-Bukhari and Muslim
+> **« إِنَّ الدِّينَ يُسْرٌ، وَلَنْ يُشَادَّ الدِّينَ أَحَدٌ إِلَّا غَلَبَهُ »**
+>
+> *"The religion is ease. No one makes the religion hard on himself except that it overcomes him."*
+> — [Al-Bukhari (39)]
 
-> Anas (may Allah be pleased with him) said: "The Prophet ﷺ used to use the siwak while fasting."
-> — Al-Bukhari
+> **« كَانَ رَسُولُ اللَّهِ ﷺ يُقَبِّلُ وَهُوَ صَائِمٌ، وَيُبَاشِرُ وَهُوَ صَائِمٌ، وَلَكِنَّهُ أَمْلَكُكُمْ لِإِرْبِهِ »**
+>
+> *"The Messenger of Allah ﷺ used to kiss and embrace while fasting, but he was the most in control of his desire among you."*
+> — [Al-Bukhari (1927) and Muslim (1106)]
 
-> Ibn 'Abbas (may Allah be pleased with them) reported: "The Prophet ﷺ had cupping done while fasting."
-> — Al-Bukhari
+> **« وَبَالِغْ فِي الاِسْتِنْشَاقِ إِلاَّ أَنْ تَكُونَ صَائِمًا »**
+>
+> *"Sniff water deeply into your nose, unless you are fasting."*
+> — [Abu Dawud (142), At-Tirmidhi — Sahih]
 
----
-
-## 🎓 Scholarly Statements
-
-### Imam Malik ibn Anas (d. 179 AH)
-*"What does not reach the stomach and does not extract anything from the body does not harm the fasting person."*
-— Al-Muwatta'
-
-### Ibn Al-Qasim (d. 191 AH)
-*"Malik said: There is no harm in the fasting person using siwak at the beginning or end of the day, whether moist or dry."*
-— Al-Mudawwana
-
-### Ibn Rushd Al-Jadd (d. 520 AH)
-*"The principle in fasting is permissibility for what is not explicitly prohibited, and ease is an objective of the Shariah."*
-— Al-Muqaddimat Al-Mumahhadat
-
-### Al-Qadi 'Iyad (d. 544 AH)
-*"Everything that does not reach the stomach through a natural passage is permissible for the fasting person, and hardship is lifted."*
-— Ikmal Al-Mu'lim
-
-### Ibn Juzayy Al-Kalbi (d. 741 AH)
-*"Permissible acts for the fasting person are many; only what reaches or exits the stomach intentionally is prohibited."*
-— Al-Qawanin Al-Fiqhiyya
-
-### Shaykh Al-Dardir (d. 1201 AH)
-*"Permissible for the fasting person: siwak, kissing for one who controls himself, kohl, and cupping according to the well-known view."*
-— Al-Sharh Al-Kabir
+> **« لَوْلاَ أَنْ أَشُقَّ عَلَى أُمَّتِي - أَوْ عَلَى النَّاسِ - لأَمَرْتُهُمْ بِالسِّوَاكِ مَعَ كُلِّ صَلاَةٍ »**
+>
+> *"Were it not that I would make things hard for my community, I would have ordered them to use the siwak with every prayer."* — "or: for the people" is the narrator's hesitation
+> — [Al-Bukhari (887)]
 
 ---
 
 ## 🔍 Linguistic Analysis
 
-| Term | Arabic | Root | Literal Meaning | Technical Meaning |
-|------|--------|------|-----------------|-------------------|
-| Mubah | مُبَاح | ب-و-ح | Open, permitted | What has no reward for doing nor punishment for leaving |
-| Siwak | سِوَاك | س-و-ك | Rubbing | Tooth-cleaning stick |
-| Iktihal | اكْتِحَال | ك-ح-ل | Applying kohl | Beautifying eyes with kohl |
-| Hijama | حِجَامَة | ح-ج-م | Sucking | Extracting bad blood |
-| Ightisal | اغْتِسَال | غ-س-ل | Washing with water | Washing the body |
-| Madmada | مَضْمَضَة | م-ض-ض | Swishing water in mouth | Rinsing the mouth |
+| Arabic Term | Transliteration | Literal Meaning | Technical Meaning |
+|-------------|-----------------|-----------------|-------------------|
+| المُبَاحَات | Al-Mubâḥât | Permitted things | Acts lawful for the fasting person |
+| السِّوَاك | As-Siwâk | Stick | Natural toothbrush (arak) |
+| المَضْمَضَة | Al-Maḍmaḍa | Rinsing | Rinsing the mouth |
+| الاسْتِنْشَاق | Al-Istinshâq | Inhaling | Drawing water into the nose |
+| الكُحْل | Al-Kuḥl | Kohl | Eye cosmetic |
+| المُبَاشَرَة | Al-Mubâshara | Direct contact | Physical contact between spouses |
+| ذَوْق الطَّعَام | Dhawq aṭ-ṭa'âm | Tasting | Testing food |
+| الغُسْل | Al-Ghusl | Washing | Ritual or refreshing bath |
 
 ---
 
 ## 📚 Detailed Explanation
 
-### Permissible Acts for the Fasting Person
+### 1. Acts Related to the Body
 
-#### 1. Siwak (Tooth Stick)
-- Permissible throughout the day according to Malikis
-- Whether moist or dry
-- Does not invalidate unless something is swallowed
+#### Ghusl (bathing)
 
-#### 2. Rinsing Mouth and Nose
-- Permissible without exaggeration
-- Excessive rinsing is disliked
-- Should avoid water reaching the stomach
-
-#### 3. Bathing and Cooling Off
-- Permissible to pour water on the head
-- Swimming is permissible with caution
-- Feeling coolness does not harm
-
-#### 4. Kohl (Eye Liner)
-- Permissible according to the majority
-- Even if its taste is felt in the throat
-- Because the eye is not a passage to the stomach
-
-#### 5. Kissing
-- Permissible for one who controls himself
-- Disliked for one who fears losing control
-- Prohibited if it leads to ejaculation
-
-#### 6. Cupping (Hijama)
-- Permissible according to the majority
-- Disliked according to some scholars
-- Safer to delay until after iftar
-
-#### 7. Tasting Food
-- Permissible when needed (for cooks)
-- On condition of not swallowing
-- Then spit and rinse
-
-### Table of Permissible Acts
-
-| Act | Ruling | Note |
-|-----|--------|------|
-| Siwak | Permissible | Throughout the day |
-| Rinsing mouth | Permissible | Without exaggeration |
-| Bathing | Permissible | For cooling or purification |
-| Kohl | Permissible | Does not invalidate |
-| Smelling perfume | Permissible | Does not invalidate |
-| Kissing | Permissible/Disliked | According to person's state |
-| Cupping | Permissible | According to well-known view |
-| Eye drops | Permissible | Does not invalidate |
-| Cream and lotion | Permissible | On the skin |
-
----
-
-## ⚖️ Differences Between Schools
-
-### Siwak After Noon
-
-| School | Ruling |
-|--------|--------|
-| 🟢 Hanafi | Permissible throughout the day |
-| 🟡 Maliki | Permissible throughout the day |
-| 🔵 Shafi'i | Disliked after noon |
-| 🟣 Hanbali | Disliked after noon |
-
-### Cupping
-
-| School | Ruling |
-|--------|--------|
-| 🟢 Hanafi | Does not invalidate |
-| 🟡 Maliki | Does not invalidate (disliked) |
-| 🔵 Shafi'i | Does not invalidate |
-| 🟣 Hanbali | Invalidates |
-
-### Kissing
-
-| School | Ruling |
-|--------|--------|
-| 🟢 Hanafi | Permissible with dislike |
-| 🟡 Maliki | Permissible for one who controls himself |
-| 🔵 Shafi'i | Permissible with dislike |
-| 🟣 Hanbali | Permissible for one who controls himself |
-
----
-
-## 🌍 Contemporary Applications
-
-### Medical Permissibilities
-
-| Action | Ruling | Note |
+| Action | Status | Note |
 |--------|--------|------|
-| Eye drops | Permissible | Does not invalidate |
-| Skin cream | Permissible | Does not invalidate |
-| Toothpaste | Permissible | Without swallowing |
-| Mouthwash | Permissible | Without swallowing |
-| Nasal spray | Difference | Safer to avoid |
+| Bathing to cool off | ✅ Allowed | Avoid swallowing water |
+| Bathing in a state of janaba | ✅ Allowed | Recommended not to delay |
+| Swimming | ✅ Allowed | With caution |
 
-### Daily Permissibilities
+#### The Siwak
 
-| Action | Ruling |
-|--------|--------|
-| Sleeping throughout day | Permissible (disliked) |
-| Light exercise | Permissible |
-| Swimming | Permissible with caution |
-| Using perfume | Permissible |
-| Brushing teeth | Permissible without swallowing |
+| School | Position |
+|--------|----------|
+| 🟢 **Hanafi** | Allowed at any time |
+| 🟡 **Maliki** | Allowed all day; makruh with a moist siwak that leaves a taste |
+| 🔵 **Shafi'i** | Makruh after Zawâl (change of breath) |
+| 🟣 **Hanbali** | Makruh after Zawâl (adopted view) |
+
+#### Kohl and Drops
+
+| Application | Status 🟡 |
+|-------------|-----------|
+| Kohl in the eyes | 🟡 Makruh during the day; make-up if the taste reaches the throat |
+| Eye drops | 🟡 Make-up if the taste reaches the throat; does not invalidate for many contemporary scholars |
+| Ear drops | 🟡 Make-up if the product reaches the throat |
+| Nasal drops | ⚠️ Makruh; make-up if the product reaches the throat |
+
+### 2. Acts Related to Food
+
+#### Tasting Food
+
+| Situation | Status | Condition |
+|-----------|--------|-----------|
+| Tasting to check the salt | ✅ Allowed | Without swallowing |
+| Tasting for pleasure | ❌ Makruh | Without necessity |
+| Chewing food for a baby | ✅ Allowed | If necessary |
+
+#### Swallowing Saliva
+
+| Substance | Status |
+|-----------|--------|
+| Normal saliva | ✅ Does not invalidate |
+| Mucus going down the throat | ✅ Does not invalidate (involuntary) |
+| Phlegm brought up then swallowed | ⚠️ Disputed |
+
+### 3. Acts Between Spouses
+
+| Action | Person | Status 🟡 |
+|--------|--------|-----------|
+| Kissing | Person in control of himself | ✅ Allowed |
+| Kissing | Young person fearing to give in | ⚠️ Makruh |
+| Light caresses | Person in control of himself | ✅ Allowed |
+| Caresses with intense desire | Everyone | ⚠️ Strongly makruh |
+
+**Wet dream:** does not invalidate the fast because it is involuntary. Perform ghusl afterwards.
+
+### 4. Medical Acts
+
+| Type | Status | Reason |
+|------|--------|--------|
+| Intramuscular injection (vaccine) | ✅ Allowed | Does not reach the digestive system |
+| Intravenous injection (non-nutritive) | ✅ Allowed | Not food |
+| Nutritive injection (glucose) | ❌ Invalidates | Equivalent to eating |
+| Insulin | ✅ Allowed | Not nutritive |
+| Blood test | ✅ Allowed | Does not break the fast |
+| Blood donation | ✅ Allowed | If bearable |
+| Dental care (without swallowing) | ✅ Allowed | With caution |
+| Local anaesthesia | ✅ Allowed | Does not invalidate |
+
+### 5. Hygiene and Beauty
+
+| Use | Status |
+|-----|--------|
+| Wearing perfume | ✅ Allowed |
+| Oil on the hair | ✅ Allowed |
+| Cream on the body | ✅ Allowed |
+| Make-up | ✅ Allowed |
+| Cutting the nails | ✅ Allowed |
+| Shaving/cutting the hair | ✅ Allowed |
+| Inhaling incense (smoke) | ⚠️ Discouraged |
+
+---
+
+## ⚖️ Views of the Schools
+
+### Siwak after Zawâl
+
+| School | Position |
+|--------|----------|
+| 🟢 **Hanafi** | Allowed at any time |
+| 🟡 **Maliki** | Allowed; makruh with a moist siwak that leaves a taste |
+| 🔵 **Shafi'i** | Makruh after Zawâl |
+| 🟣 **Hanbali** | Makruh after Zawâl (adopted view) |
+
+### Kohl
+
+| School | Position |
+|--------|----------|
+| 🟢 **Hanafi** | Does not invalidate the fast |
+| 🟡 **Maliki** | Makruh during the day; make-up if the taste reaches the throat |
+| 🔵 **Shafi'i** | Does not invalidate the fast |
+| 🟣 **Hanbali** | Invalidates if the taste reaches the throat |
+
+---
+
+## 🌍 Modern Applications
+
+| Contemporary Situation | Applicable Rule |
+|------------------------|-----------------|
+| Brushing with toothpaste | ✅ Allowed if nothing is swallowed |
+| Mouthwash | ✅ Allowed if nothing is swallowed |
+| Air conditioning / fan | ✅ Fully allowed |
+| Swimming pool | ✅ Allowed with caution |
+| Sunscreen | ✅ Allowed |
+| Permanent make-up | ✅ Allowed (does not reach the stomach) |
+| Lipstick | ✅ Allowed if nothing is swallowed |
+| Spray perfume | ✅ Allowed |
+| Phone / Internet | ✅ Allowed (lawful content) |
 
 ---
 
@@ -182,141 +185,141 @@ export const content = `
 
 | Mistake | Correction |
 |---------|------------|
-| Avoiding siwak fearing invalidation | Siwak is permissible and recommended |
-| Refraining from bathing | Bathing is permissible and does not invalidate |
-| Thinking kohl invalidates | Does not invalidate according to majority |
-| Avoiding smelling food | Smelling does not invalidate |
-| Excessive avoidance of permissibles | Ease is an objective of Shariah |
+| Believing the siwak is forbidden after noon | Allowed among the Hanafis, only makruh among others |
+| Completely avoiding tasting food | Allowed for a legitimate need |
+| Thinking all eye drops invalidate | Disputed: 🟡 among the Malikis, only if the taste reaches the throat |
+| Refusing all contact with one's wife | Allowed if one is in control |
+| Believing perfume invalidates the fast | Perfume is allowed |
+| Avoiding bathing out of fear | Bathing is fully allowed |
 
 ---
 
-## ❓ Frequently Asked Questions
+## ❓ Frequently Asked Questions (FAQ)
 
 | Question | Answer |
 |----------|--------|
-| Can a fasting person swim? | Yes, with caution to prevent water entering the stomach |
-| Does toothpaste invalidate the fast? | No, on condition of not swallowing |
-| Can one use perfume? | Yes, smelling fragrance does not invalidate |
-| Do eye drops invalidate the fast? | No, according to the majority |
-| Can a cook taste food? | Yes, when needed, on condition of not swallowing |
+| Can I brush my teeth with toothpaste? | Yes, without swallowing anything. Preferable before Fajr or using the siwak |
+| Can I swim in a pool? | Yes, taking care not to swallow water |
+| May my wife kiss me? | Yes, if you are in control of yourselves. Makruh if you fear losing control |
+| Can I use an asthma inhaler? | Disputed. In case of medical necessity, use it and make up as a precaution |
 
 ---
 
 ## 🎯 Contemporary Cases
 
-### 🏊 Case 1: Going to the Swimming Pool During Ramadan
+### 🏊 Case 1: Going to the pool during Ramadan
 
-> **Situation:** It's very hot and Karim wants to take his children to the pool to cool off. He fears swimming might invalidate his fast.
+> **Situation:** It is very hot and Karim wants to take his children to the pool to cool off. He fears that swimming will invalidate his fast.
 
 **❓ Can he go to the pool while fasting?**
 
 <details>
-<summary>📜 View Answer</summary>
+<summary>📜 See the answer</summary>
 
 **Analysis:**
 
 | Criterion | Application |
 |-----------|-------------|
-| Bathing | ✅ Permissible for the fasting person |
-| Water on skin | Does not invalidate the fast |
+| Bathing | ✅ Allowed; 🟡 diving is makruh among the Malikis, for fear that water reaches the throat |
+| Water on the skin | Does not invalidate the fast |
 | Precaution | Avoid swallowing water |
-| Advice | Keep mouth and nose closed when diving |
+| Advice | Close the mouth and nose when diving |
 
-> 💡 **Rule:** Swimming is permissible during fasting. The Prophet ﷺ used to pour water on his head due to the heat while fasting. The only precaution is to avoid swallowing water intentionally.
+> 💡 **Rule:** Cooling off is allowed: the Prophet ﷺ would pour water over his head while fasting, because of thirst or heat (Al-Muwaṭṭa' 18, 24; Abū Dāwūd 2365). The Malikis discourage diving, because water could reach the throat; if it does, one makes up that day.
 
 </details>
 
 ---
 
-### 🦷 Case 2: Brushing Teeth with Toothpaste
+### 🦷 Case 2: Brushing one's teeth with toothpaste
 
-> **Situation:** Aisha feels embarrassed by her bad breath during the day. She wants to brush her teeth with toothpaste but fears invalidating her fast.
+> **Situation:** Aisha is bothered by her bad breath during the day. She wants to brush her teeth with toothpaste but fears invalidating her fast.
 
 **❓ Can she use toothpaste while fasting?**
 
 <details>
-<summary>📜 View Answer</summary>
+<summary>📜 See the answer</summary>
 
 **Analysis:**
 
 | Criterion | Application |
 |-----------|-------------|
-| Toothpaste | ✅ Permissible if nothing is swallowed |
-| Fasting person's breath | Dearer to Allah than musk |
-| Alternative | Siwak is a Sunnah |
-| Advice | Brush before Fajr or use siwak |
+| Toothpaste | ✅ Allowed if nothing is swallowed |
+| Breath of the fasting person | More pleasant to Allah than musk |
+| Alternative | The siwak is a Sunna |
+| Advice | Brush before Fajr or use the siwak |
 
-> 💡 **Rule:** Toothpaste is permissible on condition of not swallowing anything. However, the Prophet ﷺ said the breath of the fasting person is more beloved to Allah than the fragrance of musk. Siwak remains the best option during the day.
+> 💡 **Rule:** Toothpaste is allowed provided nothing is swallowed. However, the Prophet ﷺ said that the breath of the fasting person is more pleasant to Allah than the scent of musk. The siwak remains the best option during the day.
 
 </details>
 
 ---
 
-### 👁️ Case 3: Eye or Ear Drops
+### 👁️ Case 3: Eye or ear drops
 
-> **Situation:** Munir has an eye infection and must put drops several times a day. He sometimes feels a bitter taste in his throat afterward.
+> **Situation:** Mounir has an eye infection and must put in drops several times a day. He sometimes feels a bitter taste in his throat afterwards.
 
 **❓ Do the drops invalidate the fast?**
 
 <details>
-<summary>📜 View Answer</summary>
+<summary>📜 See the answer</summary>
 
 **Analysis:**
 
 | Type | Status | Reason |
 |------|--------|--------|
-| Eye drops | ✅ Do not invalidate | Eye is not a digestive pathway |
-| Ear drops | ✅ Do not invalidate | Ear is not a digestive pathway |
-| Taste in throat | Does not invalidate | Side effect, not ingestion |
+| Eye drops | Disputed | Many contemporary scholars: the eye is not a digestive passage |
+| Ear drops | Disputed | Same reasoning |
+| Taste in the throat | 🟡 Make-up among the Malikis | What reaches the throat through the eye, ear or nose counts for them |
 
-> 💡 **Rule:** According to the majority of scholars, including Malikis, eye and ear drops do not invalidate fasting because they are not normal pathways to the stomach. Even if a taste is felt, this does not invalidate.
+> 💡 **Rule:** For many contemporary scholars, eye and ear drops do not invalidate the fast. 🟡 Among the Malikis, if their taste reaches the throat, one makes up that day: better to put them in after Maghrib when possible.
 
 </details>
 
 ---
 
-### 🍲 Case 4: Tasting Food While Cooking
+### 🍲 Case 4: Tasting food while cooking
 
-> **Situation:** Khadija is preparing iftar for her family. She needs to check if the salt is sufficient in the soup, but she is fasting.
+> **Situation:** Khadija is preparing the iftar for her family. She needs to check whether there is enough salt in the soup, but she is fasting.
 
 **❓ Can she taste the food without invalidating her fast?**
 
 <details>
-<summary>📜 View Answer</summary>
+<summary>📜 See the answer</summary>
 
 **Analysis:**
 
 | Criterion | Application |
 |-----------|-------------|
-| Legitimate need | ✅ Checking seasoning |
-| Method | Put on tip of tongue |
-| Condition | Swallow nothing, spit out |
+| Legitimate need | ✅ Checking the seasoning |
+| Method | Put it on the tip of the tongue |
+| Condition | Swallow nothing, spit it out |
 | Without need | Makruh to taste for pleasure |
 
-> 💡 **Rule:** Maliki scholars permit tasting food to check seasoning on condition of not swallowing anything and spitting it out. Rinsing the mouth afterward is advised. Without need, tasting becomes makruh.
+> 💡 **Rule:** Maliki scholars allow tasting food to check the seasoning provided nothing is swallowed and everything is spat out. It is advisable to rinse the mouth afterwards. Without need, tasting becomes makruh.
 
 </details>
 
 ---
 
-### 🩸 Case 5: Cupping (Hijama) or Blood Donation
+### 🩸 Case 5: Hijama (cupping) or blood donation
 
-> **Situation:** Abdullah wants to have hijama (cupping) because he feels heavy. His friend tells him it's forbidden during fasting. Another day, Salma wants to donate blood at the hospital.
+> **Situation:** Abdellah wants to have hijama (cupping) because he feels heavy. His friend tells him it is forbidden while fasting. Another day, Salma wants to donate blood at the hospital.
 
 **❓ Do hijama and blood donation invalidate the fast?**
 
 <details>
-<summary>📜 View Answer</summary>
+<summary>📜 See the answer</summary>
 
 **Analysis:**
 
-| Act | Maliki View | Hanbali View |
-|-----|-------------|--------------|
+| Act | Maliki status | Hanbali status |
+|-----|---------------|----------------|
 | Hijama | ✅ Does not invalidate (makruh) | ❌ Invalidates |
-| Blood donation | ✅ Does not invalidate | ⚠️ Difference |
+| Blood donation | ✅ Does not invalidate | ⚠️ Disputed |
 | Precaution | Postpone until after Maghrib if possible |
 
-> 💡 **Rule:** According to Malikis and the majority, hijama does not invalidate fasting but is makruh (disliked) as it weakens. Blood donation follows the same reasoning. As a precaution and to preserve strength, it is preferable to do these acts after Maghrib.
+> 💡 **Rule:** Among the Malikis and the majority, hijama does not invalidate the fast but is makruh (discouraged) because it weakens. Blood donation follows the same reasoning. As a precaution and to preserve one's strength, it is preferable to do these after Maghrib.
 
 </details>
 
@@ -324,45 +327,44 @@ export const content = `
 
 ## 💭 Reflection
 
-> *"Allah intends ease for us. Permissible acts during fasting show that Islam is a religion of balance. We can take care of our health, hygiene, and responsibilities while preserving our fast. Piety does not mean excessive deprivation."*
+> *"Allah wants ease for us. The acts permitted during the fast show that Islam is a religion of balance. One can take care of one's health, hygiene and responsibilities while preserving one's fast. Piety does not mean excessive deprivation."*
 
 ---
 
-## 🎯 Practical Action Plan
+## 🎯 Practical Action of the Day
 
-| Phase | Steps |
-|-------|-------|
-| **Benefiting from Permissibilities** | Use siwak for cleanliness and Sunnah • Bathe to cool off when needed • Don't exaggerate in avoiding permissibles • Ask when uncertain |
+| Phase | Actions |
+|-------|---------|
+| **Make use of what is permitted** | Use the siwak (sunna) • Cool off if it is hot • Taste if needed without swallowing • Keep good hygiene |
 
 ---
 
-## 📝 Supplication
+## 📝 Invocation
 
-<div style="text-align: center; font-size: 1.3em; margin: 20px 0;">
+<div dir="rtl">
 
-اللَّهُمَّ يَسِّرْ لَنَا صِيَامَنَا
-
-وَأَعِنَّا عَلَى طَاعَتِكَ
-
-وَلَا تُحَمِّلْنَا مَا لَا طَاقَةَ لَنَا بِهِ
+**﴿ رَبِّ اشْرَحْ لِي صَدْرِي ۝ وَيَسِّرْ لِي أَمْرِي ﴾**
 
 </div>
 
-*O Allah, ease our fasting for us, help us in Your obedience, and do not burden us with what we cannot bear.*
+*Rabbi-shraḥ lî ṣadrî, wa yassir lî amrî.*
+
+*"My Lord, expand for me my breast [with assurance] and ease for me my task."* — invocation of Moses [Ṭā-Hā: 25-26]
 
 ---
 
 ## 📚 Sources
 
-- **Al-Muwatta'** — Imam Malik
-- **Al-Mudawwana Al-Kubra** — Imam Sahnoun
-- **Al-Qawanin Al-Fiqhiyya** — Ibn Juzayy
-- **Al-Sharh Al-Kabir** — Al-Dardir
-- **Sahih Al-Bukhari** — Al-Bukhari
-- **Sahih Muslim** — Muslim
+1. **Al-Mudawwana** — Imam Malik رحمه الله
+2. **Al-Muqaddimât Al-Mumahhadât** — Ibn Rushd Al-Jadd رحمه الله
+3. **Mukhtasar Khalil** — Khalil ibn Ishaq رحمه الله
+4. **Ash-Sharh As-Saghir** — Ad-Dardir رحمه الله
+5. **Al-Qawanin Al-Fiqhiyya** — Ibn Juzayy رحمه الله
+6. **Sahih Al-Bukhari** — Kitab As-Sawm
+7. **Sahih Muslim** — Kitab As-Siyam
+8. **Contemporary Fatwas** — Fiqh councils
 
 ---
 
-**وَاللهُ أَعْلَم**
-*And Allah knows best*
+**والله أعلم**
 `;

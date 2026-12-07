@@ -22,7 +22,7 @@ def parts(s):
         out.append(((len(h.group(0).split(' ')[0]), {'📿': '📖'}.get(em, em)), h.group(0)[:64], c))
     return out
 for les in sorted(os.listdir(root)):
-    if args and not any(les.startswith(o) for o in args): continue
+    if not os.path.isdir(f"{root}/{les}") or (args and not any(les.startswith(o) for o in args)): continue
     P = {l: parts(open(f"{root}/{les}/{l}.ts", encoding='utf-8').read()) for l in ('fr', 'en', 'ar')}
     issues, maps = [], {}
     for b in ('en', 'ar'):

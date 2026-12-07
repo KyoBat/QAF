@@ -73,7 +73,7 @@ def main():
   root = sys.argv[1]
   only = sys.argv[2:]
   for les in sorted(os.listdir(root)):
-      if only and not any(les.startswith(o) for o in only): continue
+      if not os.path.isdir(f"{root}/{les}") or (only and not any(les.startswith(o) for o in only)): continue
       by = {}
       for l in ('fr', 'en', 'ar'):
           t = strip(open(f"{root}/{les}/{l}.ts", encoding='utf-8').read())

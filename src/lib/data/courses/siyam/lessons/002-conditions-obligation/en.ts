@@ -1,178 +1,161 @@
-export const content = `
-# 📜 شُرُوطُ وُجُوبِ الصِّيَامِ — Conditions of Obligation and Validity
+/**
+ * Siyam - Lesson 002: The Conditions of Obligation of Fasting
+ * English content - aligned on the verified French version
+ */
 
-> "The pen is lifted from three: from the sleeper until he wakes, from the child until he reaches puberty, and from the insane until he regains sanity"
-> — Narrated by Abu Dawud and Al-Nasa'i
+export const content = `# 📜 شُرُوطُ وُجُوبِ الصِّيَامِ — The Conditions of Obligation of Fasting
+
+> Fasting is only obligatory for whoever is able to do it: ﴿ Allah does not charge a soul except [with that within] its capacity ﴾ [Al-Baqara: 286]
 
 ---
 
 ## 📜 Foundational Texts
 
-### Quran
+### Qur'an
 
-> ﴿ فَمَن شَهِدَ مِنكُمُ الشَّهْرَ فَلْيَصُمْهُ ۖ وَمَن كَانَ مَرِيضًا أَوْ عَلَىٰ سَفَرٍ فَعِدَّةٌ مِّنْ أَيَّامٍ أُخَرَ ﴾
-> *"So whoever witnesses the month, let him fast it. And whoever is ill or on a journey, then an equal number of other days."*
-> — Surah Al-Baqara, 2:185
+> **﴿ فَمَن شَهِدَ مِنكُمُ الشَّهْرَ فَلْيَصُمْهُ ۖ وَمَن كَانَ مَرِيضًا أَوْ عَلَىٰ سَفَرٍ فَعِدَّةٌ مِّنْ أَيَّامٍ أُخَرَ ﴾**
+>
+> *"So whoever sights [the new moon of] the month, let him fast it; and whoever is ill or on a journey - then an equal number of other days."*
+> — [Surah Al-Baqara: 185]
 
-> ﴿ لَا يُكَلِّفُ اللَّهُ نَفْسًا إِلَّا وُسْعَهَا ﴾
-> *"Allah does not burden a soul beyond its capacity."*
-> — Surah Al-Baqara, 2:286
+> **﴿ وَعَلَى الَّذِينَ يُطِيقُونَهُ فِدْيَةٌ طَعَامُ مِسْكِينٍ ﴾**
+>
+> *"And upon those who are able [to fast, but with hardship] - a ransom [as substitute] of feeding a poor person [each day]."*
+> — [Surah Al-Baqara: 184]
 
-### Prophetic Hadiths
+### Hadiths
 
-> 'Aisha (may Allah be pleased with her) reported that the Messenger of Allah ﷺ said: "The pen is lifted from three: from the sleeper until he wakes, from the child until he reaches puberty, and from the insane until he regains sanity."
-> — Abu Dawud (4398) and Al-Nasa'i (3432)
+> **« رُفِعَ الْقَلَمُ عَنْ ثَلاَثَةٍ: عَنِ النَّائِمِ حَتَّى يَسْتَيْقِظَ، وَعَنِ الصَّبِيِّ حَتَّى يَشِبَّ، وَعَنِ الْمَعْتُوهِ حَتَّى يَعْقِلَ »**
+>
+> *"The pen is lifted from three: the sleeper until he wakes up, the child until he grows up, and the one who has lost his mind until he regains it."*
+> — [At-Tirmidhi (1423) — graded authentic by Shākir and al-Albānī]
 
-> Ibn 'Abbas (may Allah be pleased with them) reported: "We were commanded to make our children fast."
-> — Al-Tabarani
-
-> Hafsa (may Allah be pleased with her) reported that the Messenger of Allah ﷺ said: "Whoever does not intend to fast before Fajr, there is no fast for him."
-> — Abu Dawud, Al-Tirmidhi, and Al-Nasa'i
-
----
-
-## 🎓 Scholarly Statements
-
-### Imam Malik ibn Anas (d. 179 AH)
-*"The conditions for the obligation of fasting are: Islam, puberty, sanity, and capability. Whoever possesses these conditions, fasting becomes obligatory upon him."*
-— Al-Muwatta'
-
-### Ibn Al-Qasim (d. 191 AH)
-*"Malik said: The intention is obligatory in obligatory fasting, and it must be made during the night before Fajr."*
-— Al-Mudawwana
-
-### Ibn Rushd Al-Jadd (d. 520 AH)
-*"Conditions are of two types: conditions of obligation which make fasting obligatory, and conditions of validity which make fasting valid."*
-— Al-Muqaddimat Al-Mumahhadat
-
-### Al-Qadi 'Iyad (d. 544 AH)
-*"Puberty is a condition for obligation, not validity. Thus, the fast of a discerning child is valid and rewarded, even though not obligatory upon him."*
-— Ikmal Al-Mu'lim
-
-### Ibn Juzayy Al-Kalbi (d. 741 AH)
-*"The conditions for the obligation of fasting are five: Islam, puberty, sanity, health, and residence. The conditions for its validity are four: Islam, sanity, intention, and absence of impediments."*
-— Al-Qawanin Al-Fiqhiyya
-
-### Shaykh Khalil Al-Maliki (d. 776 AH)
-*"It is obligatory upon a legally responsible person who is capable, when Ramadan is present, and is free from menstruation and post-natal bleeding."*
-— Mukhtasar Khalil
+> **« أَمَا عَلِمْتَ أَنَّ الإِسْلاَمَ يَهْدِمُ مَا كَانَ قَبْلَهُ »**
+>
+> *"Do you not know that Islam wipes out what came before it?"* — words of the Prophet ﷺ to 'Amr ibn al-'Āṣ at his conversion
+> — [Muslim (121)]
 
 ---
 
 ## 🔍 Linguistic Analysis
 
-| Term | Arabic | Root | Literal Meaning | Technical Meaning |
-|------|--------|------|-----------------|-------------------|
-| Shart | شَرْط | ش-ر-ط | Sign, mark | What something depends on without being part of it |
-| Wujub | وُجُوب | و-ج-ب | Necessity | What the doer is rewarded for and punished for leaving |
-| Sihha | صِحَّة | ص-ح-ح | Soundness | What produces its legal effects |
-| Bulugh | بُلُوغ | ب-ل-غ | Reaching | Reaching the age of legal responsibility |
-| Tamyiz | تَمْيِيز | م-ي-ز | Distinction | A child's ability to discern matters |
-| Niyyah | نِيَّة | ن-و-ي | Intention | The heart's resolve for worship |
-
-### Difference Between Conditions of Obligation and Validity
-- **Conditions of Obligation:** What makes fasting obligatory upon a person
-- **Conditions of Validity:** What makes fasting legally valid
+| Arabic Term | Transliteration | Literal Meaning | Technical Meaning |
+|-------------|-----------------|-----------------|-------------------|
+| شُرُوط | Shurûṭ | Conditions | Prerequisites of the obligation |
+| وُجُوب | Wujûb | Necessity | Obligatory character of an act |
+| البُلُوغ | Al-Bulûgh | Reaching | Legal puberty |
+| العَقْل | Al-'Aql | Intellect | Reason, discernment |
+| القُدْرَة | Al-Qudra | Capacity | Physical and mental ability |
+| الإِقَامَة | Al-Iqâma | Settling | Residence (not travelling) |
+| المَوَانِع | Al-Mawâni' | Obstacles | Legal impediments |
+| الفِدْيَة | Al-Fidya | Ransom | Food compensation |
 
 ---
 
 ## 📚 Detailed Explanation
 
-### Conditions of Obligation
+### The Six Conditions of Obligation
 
-These are the conditions that, when present, make fasting obligatory:
+#### 1. Islam (الإسلام)
 
-#### 1. Islam
-Fasting is not obligatory upon the original disbeliever, though he is accountable in the Hereafter.
+Fasting is only obligatory for the **Muslim**. The non-Muslim is not required to fast as long as he has not embraced Islam.
 
-#### 2. Puberty (Bulugh)
-Not obligatory upon a child, but training him is recommended. Signs of puberty:
-- Wet dreams for males and females
-- Menstruation for females
-- Reaching fifteen years of age
-- Growth of pubic hair
+| Situation | Status |
+|-----------|--------|
+| While in disbelief | Not required to fast |
+| After conversion | Required to fast from entering Islam |
+| Making up the days before conversion | Not required |
 
-#### 3. Sanity ('Aql)
-Not obligatory upon the insane, nor valid from him.
+#### 2. Puberty (البلوغ)
 
-#### 4. Capability (Qudra)
-Not obligatory upon one permanently incapable (the very elderly).
+Puberty marks the entry into **legal responsibility** (التكليف).
 
-#### 5. Residence (Iqama)
-The traveler has a dispensation to break fast with obligation to make up.
+**Signs of puberty:**
 
-#### 6. Absence of Impediments
-Such as menstruation and post-natal bleeding for women.
+| For boys | For girls |
+|----------|-----------|
+| Ejaculation (الاحتلام) | Menstruation (الحيض) |
+| Growth of pubic hair | Growth of pubic hair |
+| Reaching 15 lunar years (🟡 18 among the Malikis) | Reaching 15 lunar years (🟡 18 among the Malikis) |
 
-### Conditions of Validity
+🟡 **Maliki position**: the child is not required to fast, but it is recommended to accustom him gradually as soon as he is physically able.
 
-These are conditions without which fasting is not valid:
+#### 3. Reason (العقل)
 
-#### 1. Islam
-The fast of a disbeliever is not valid even if he fasts.
+Reason is **the faculty** of distinguishing good from evil and understanding obligations.
 
-#### 2. Sanity
-Not valid from the insane or unconscious.
+| Person | Status of the fast |
+|--------|--------------------|
+| The permanently insane | No obligation, no make-up |
+| The intermittently insane | Obligatory during his lucid periods |
+| The unconscious person | Fast not valid during unconsciousness; make-up afterwards (majority) |
 
-#### 3. Discernment (Tamyiz)
-Valid from a discerning child and he is rewarded.
+#### 4. Capacity (القدرة)
 
-#### 4. Intention (Niyyah)
-An essential condition; must be made before Fajr for obligatory fasts.
+Capacity means being **physically and mentally able** to bear the fast without serious harm.
 
-#### 5. Absence of Menstruation and Post-natal Bleeding
-The fast of a menstruating or post-natal bleeding woman is not valid.
+| Category | Status |
+|----------|--------|
+| The sick person | Exemption + make-up |
+| The traveller | Exemption + make-up |
+| The pregnant/nursing woman | Exemption + make-up (🟡 + fidya for the nursing woman among the Malikis) |
+| The incapable elderly person | Exemption + fidya (🟡 recommended among the Malikis) |
+| The chronically ill | Exemption + fidya |
 
-### Rulings on Intention
+**The Fidya**: one mudd (≈ 750g) of staple food per day missed.
 
-| Aspect | Ruling |
-|--------|--------|
-| **Obligatory Fast** | Must be made before Fajr |
-| **Voluntary Fast** | Permissible during the day before Dhuhr |
-| **Specification** | Obligatory according to Malikis |
-| **Renewal** | One intention suffices for the month according to Malikis |
+#### 5. Residence (الإقامة)
 
----
+The traveller has the choice between fasting and breaking the fast:
 
-## ⚖️ Differences Between Schools
+🟡 **Maliki position**:
+- Minimum distance: ≈ 80 km (4 burud)
+- Fasting is preferable if there is no hardship
+- The journey must be lawful
 
-### Timing of Intention
+#### 6. Absence of Impediments (عدم الموانع)
 
-| School | Ruling for Obligatory | Ruling for Voluntary |
-|--------|----------------------|---------------------|
-| 🟢 Hanafi | Valid until Duha time | Valid until before Dhuhr |
-| 🟡 Maliki | Must be before Fajr | Permissible before Dhuhr |
-| 🔵 Shafi'i | Must be before Fajr | Permissible before Dhuhr |
-| 🟣 Hanbali | Must be before Fajr | Permissible before Dhuhr |
+**Female impediments:**
 
-### Renewing Intention Daily
-
-| School | Ruling |
-|--------|--------|
-| 🟢 Hanafi | Must renew every night |
-| 🟡 Maliki | One intention at the start of the month suffices |
-| 🔵 Shafi'i | Must renew every night |
-| 🟣 Hanbali | Must renew every night |
-
-### Fasting of a Discerning Child
-
-| School | Ruling |
-|--------|--------|
-| 🟢 Hanafi | Recommended to train from 7 years |
-| 🟡 Maliki | Recommended from discernment |
-| 🔵 Shafi'i | Obligatory to train from 7 years |
-| 🟣 Hanbali | Obligatory from 10 years with discipline |
+| State | Status |
+|-------|--------|
+| Menstruation (الحيض) | Forbidden to fast + make-up obligatory |
+| Postnatal bleeding (النفاس) | Forbidden to fast + make-up obligatory |
 
 ---
 
-## 🌍 Contemporary Applications
+## ⚖️ Views of the Schools
 
-| Case | Ruling |
-|------|--------|
-| **Patient with chronic illness (diabetes)** | If fasting causes harm: break fast and pay fidya. If no harm: fast with medical monitoring |
-| **Student during exams** | No dispensation. Must fast while organizing time |
-| **Worker in hard labor** | If can reduce work: fasts. If work necessary and harmful: breaks fast and makes up |
-| **One who converts during Ramadan** | Abstains for the rest of that day. No makeup for what passed |
+### Accustoming the child to fasting
+
+| School | Position |
+|--------|----------|
+| 🟢 **Hanafi** | Recommended from 7 years old |
+| 🟡 **Maliki** | Recommended from physical capacity |
+| 🔵 **Shafi'i** | Obligation on parents to train the capable child |
+| 🟣 **Hanbali** | Recommended from 10 years old, more insistently |
+
+### The best choice for the traveller
+
+| School | Position |
+|--------|----------|
+| 🟢 **Hanafi** | Fasting is preferable |
+| 🟡 **Maliki** | Fasting is preferable if there is no hardship |
+| 🔵 **Shafi'i** | Fasting is preferable if there is no hardship |
+| 🟣 **Hanbali** | Not fasting is preferable (ease) |
+
+---
+
+## 🌍 Modern Applications
+
+| Contemporary Situation | Applicable Rule |
+|------------------------|-----------------|
+| Shift worker | Fasting obligatory if able |
+| Air travel (over 80 km) | May choose to break the fast and make it up |
+| Insulin-dependent diabetic | Consult a doctor, fidya if permanently incapable |
+| Professional athlete | Fasting obligatory unless real danger to health |
+| Woman on contraception without periods | Fasting obligatory as normal |
+| Student during exams | Fasting obligatory (no exemption) |
 
 ---
 
@@ -180,144 +163,142 @@ The fast of a menstruating or post-natal bleeding woman is not valid.
 
 | Mistake | Correction |
 |---------|------------|
-| Fasting without intention made at night | Intention is a condition for obligatory fasts; must be before Fajr |
-| Thinking children aren't rewarded | Discerning children are rewarded for their fast |
-| Forcing the sick to fast | Illness is a legal excuse to break fast |
-| Thinking intention must be verbal | Intention's place is the heart; verbalization not required |
-| Insisting on renewing intention daily | According to Malikis: one intention suffices |
-| Breaking fast for study or work | These are not excuses permitting breaking fast |
+| Believing the child must fast | No, it is recommended for habituation |
+| Thinking the traveller must break the fast | He has the choice; fasting is even preferable among the Malikis |
+| Believing a menstruating woman may fast if she wishes | Categorically forbidden |
+| Ignoring the fidya for the incapable elderly | Obligatory for the majority; 🟡 recommended among the Malikis |
+| Converting the fidya into money without buying food | Preferable to give food directly |
 
 ---
 
-## ❓ Frequently Asked Questions
+## ❓ Frequently Asked Questions (FAQ)
 
 | Question | Answer |
 |----------|--------|
-| Must the intention be spoken? | No, intention's place is the heart. Verbalizing is considered innovation by many scholars |
-| What if I forget to make intention at night? | If remembered before Fajr, make intention. If after, obligatory fast is not valid |
-| Should children fast? | Recommended to train from discernment (~7 years), and they are rewarded |
-| When does fasting become obligatory for a girl? | Upon puberty: menstruation, wet dreams, or reaching 15 years |
-| Does an insane person make up fasts if he recovers? | No makeup required because the pen is lifted from him |
+| A 12-year-old child who fasts: is his fast valid? | Yes, valid and rewarded, but not obligatory before puberty |
+| A person converts on the 15th of Ramadan: must they make up the previous days? | No, Islam wipes out what came before it. They fast from the day of their conversion |
+| Must the traveller who breaks the fast hide to eat? | Not obliged, but preferable out of respect for those fasting |
+| Must a pregnant woman who breaks the fast out of fear for her baby pay a fidya? | 🟡 Among the Malikis, no. Make-up only, without fidya |
 
 ---
 
 ## 🎯 Contemporary Cases
 
-### 👦 Case 1: Teenager Reaching Puberty During Ramadan
+### 👦 Case 1: The adolescent reaching puberty during Ramadan
 
-> **Situation:** Bilal, 13, notices signs of puberty (hair growth, first wet dream) on the 10th day of Ramadan. Before that, he was fasting "for practice."
+> **Situation:** Bilal, 13, notices signs of puberty (hair growth, first wet dream) on the 10th day of Ramadan. Before that, he was fasting "for practice".
 
 **❓ Must he make up the first 9 days?**
 
 <details>
-<summary>📜 View Answer</summary>
+<summary>📜 See the answer</summary>
 
 **Analysis:**
 
 | Criterion | Application |
 |-----------|-------------|
-| Before puberty | Fasting not obligatory (Nafl) |
+| Before puberty | Fast not obligatory (Nafl) |
 | From puberty | Becomes obligatory immediately |
-| Previous days | No makeup required |
-| This day | Must complete the fast obligatorily |
+| Previous days | No make-up required |
+| This day | He must complete the fast |
 
-> 💡 **Rule:** Bilal does not need to make up the first 9 days because he was not yet mukallaf (legally responsible). From the moment he reaches puberty, fasting becomes obligatory from that exact point.
+> 💡 **Rule:** Bilal does not have to make up the first 9 days because he was not yet mukallaf (legally responsible). As soon as he reaches puberty, fasting becomes obligatory from that precise moment.
 
 </details>
 
 ---
 
-### 🕌 Case 2: Converting Mid-Ramadan
+### 🕌 Case 2: Conversion in the middle of Ramadan
 
-> **Situation:** Sophie converts to Islam on the 15th of Ramadan at 2 PM. She hasn't fasted that day or the previous days.
+> **Situation:** Sophie embraces Islam on the 15th of Ramadan at 2 pm. She has not fasted that day nor the previous days.
 
-**❓ What should she do for that day and the past days?**
+**❓ What must she do for this day and the past days?**
 
 <details>
-<summary>📜 View Answer</summary>
+<summary>📜 See the answer</summary>
 
 **Analysis:**
 
 | Criterion | Application |
 |-----------|-------------|
-| Days before conversion | No makeup (الإِسْلاَمُ يَجُبُّ مَا كَانَ قَبْلَهُ) |
-| Day of conversion | She abstains out of respect, but no makeup |
-| Following days | Fasting is obligatory |
-| Advice | Begin learning the rules gradually |
+| Days before conversion | No make-up (« الإِسْلاَمَ يَهْدِمُ مَا كَانَ قَبْلَهُ », Muslim 121) |
+| The day of conversion | She abstains out of respect, but no make-up |
+| Following days | Fasting obligatory |
+| Advice | Start learning the rules gradually |
 
-> 💡 **Rule:** According to the hadith "Islam wipes out what came before it," Sophie makes up nothing from the 15 days. She abstains the rest of that day out of respect and begins her obligatory fast the next day.
+> 💡 **Rule:** According to the hadith "Islam wipes out what came before it", Sophie makes up none of the 15 days. She abstains for the rest of the day out of respect and begins her obligatory fast the next day.
 
 </details>
 
 ---
 
-### ✈️ Case 3: Traveler Crossing Time Zones
+### ✈️ Case 3: The traveller crossing time zones
 
-> **Situation:** Karim travels from Paris to New York on the 1st day of Ramadan. He departs at 10 AM (Paris time) and lands at 2 PM (New York local time). The day seems extended.
+> **Situation:** Karim travels from Paris to New York on the 1st day of Ramadan. He takes off at 10 am (Paris time) and lands at 2 pm (New York local time). The day seems longer.
 
 **❓ How does he calculate his fast that day?**
 
 <details>
-<summary>📜 View Answer</summary>
+<summary>📜 See the answer</summary>
 
 **Analysis:**
 
 | Criterion | Application |
 |-----------|-------------|
-| Start of fast | Fajr in Paris (departure location) |
-| During flight | Continue fasting according to visible sun |
-| End of fast | Maghrib in New York (arrival location) |
+| Start of the fast | Fajr of Paris (place of departure) |
+| During the flight | Continue fasting according to the visible sun |
+| End of the fast | Maghrib of New York (place of arrival) |
 | Total duration | May be longer than usual |
 
-> 💡 **Rule:** Karim follows the actual sun. If he flies west, his day will be longer. He breaks his fast when the sun sets wherever he is (at landing or during the flight if he sees sunset).
+> 💡 **Rule:** Karim follows the actual sun. If he flies west, his day will be longer. He breaks the fast when the sun sets where he is (on landing, or during the flight if he sees the sunset).
 
 </details>
 
 ---
 
-### 🧠 Case 4: Person with Mental Health Condition
+### 🧠 Case 4: The person with mental disorders
 
-> **Situation:** Yasmine suffers from severe depression and takes medications that affect her lucidity. Some days, she is not aware of her actions.
+> **Situation:** Yasmine suffers from severe depression and takes medication that affects her lucidity. On some days, she is not aware of her actions.
 
-**❓ How does she handle Ramadan fasting?**
+**❓ How does she deal with the fast of Ramadan?**
 
 <details>
-<summary>📜 View Answer</summary>
+<summary>📜 See the answer</summary>
 
 **Analysis:**
 
 | Criterion | Application |
 |-----------|-------------|
-| Days of lucidity | Fasting obligatory normally |
-| Days of unconsciousness | No obligation that day |
-| Necessary medications | Can take and make up if necessary |
-| Consultation | Ask a doctor and scholar |
+| Lucid days | Fasting obligatory as normal |
+| Days without lucidity | No sin; make-up of the days of unconsciousness (majority) |
+| Necessary medication | May take it and make up if necessary |
+| Consultation | Seek the advice of a doctor and a scholar |
 
-> 💡 **Rule:** The hadith states: "The pen is lifted from three: the sleeper, the child, and the insane." Yasmine is only responsible for days when she has full consciousness. She should consult a Muslim doctor to evaluate her capacity.
+> 💡 **Rule:** The hadith says: "The pen is lifted from three: the sleeper, the child and the one who has lost his mind" (at-Tirmidhī 1423). Yasmine is only responsible for the days when she is fully conscious. She consults a Muslim doctor to assess her capacity.
 
 </details>
 
 ---
 
-### 👴 Case 5: Elderly Person Unsure of Capacity
+### 👴 Case 5: The elderly person unsure of his abilities
 
 > **Situation:** Grandfather Hassan, 82, has difficulty fasting but refuses to "miss" Ramadan. He insists on fasting despite extreme fatigue.
 
 **❓ Must he absolutely fast or does he have an alternative?**
 
 <details>
-<summary>📜 View Answer</summary>
+<summary>📜 See the answer</summary>
 
 **Analysis:**
 
 | Criterion | Application |
 |-----------|-------------|
-| Capable | If he can fast safely, it's obligatory |
-| Temporary incapacity | Dispensation + makeup later |
-| Permanent incapacity | Dispensation + fidya (feed one poor person/day) |
+| Capacity | If he can fast without danger, it is obligatory |
+| Temporary incapacity | Exemption + make-up later |
+| Permanent incapacity | Exemption + fidya (feed one poor person per day; 🟡 recommended among the Malikis) |
 | Fidya amount | ~750g of staple food per day |
 
-> 💡 **Rule:** If a doctor confirms that fasting is dangerous for Hassan, he is excused and pays fidya: feeding one poor person (about $5-7) for each missed day. This is Allah's mercy, not weakness.
+> 💡 **Rule:** If the doctor confirms that fasting is dangerous for Hassan, he is exempted and pays the fidya: feeding a poor person (about €5-7) for each day missed. It is a mercy from Allah, not a weakness.
 
 </details>
 
@@ -325,52 +306,48 @@ The fast of a menstruating or post-natal bleeding woman is not valid.
 
 ## 💭 Reflection
 
-> *"The conditions of obligation for fasting show the wisdom and mercy of the Shariah. Allah only imposes what one can bear. The new Muslim begins their new life purified, the child learns gradually, and the elderly finds an honorable alternative."*
+> *"The conditions of obligation of fasting show the wisdom and mercy of the Sharia. Allah only imposes what one can bear. The new Muslim begins his new life purified, the child learns gradually, and the elderly person finds an honourable alternative."*
 
 ---
 
-## 🎯 Practical Action Plan
+## 🎯 Practical Action of the Day
 
-| Phase | Steps |
-|-------|-------|
-| **Before the Month** | Review conditions of fasting • Teach children intention rulings • Consult doctor if illness |
-| **Every Night** | Make intention before Fajr • Confirm imsak time • Have suhur for strength |
-| **For Parents** | Train children from discernment age • Gradually increase fasting • Encourage and reward |
+| Phase | Actions |
+|-------|---------|
+| **Check** | Check whether you meet all the conditions of obligation of fasting |
+| **Count** | Count the past days to make up (illness, travel, menstruation) |
+| **Plan** | Plan the make-up before next Ramadan |
+| **Educate** | Teach your children the importance of fasting gradually |
+| **Fidya** | Calculate the fidya for an elderly relative who cannot fast |
 
 ---
 
-## 📝 Supplication
+## 📝 Invocation
 
-<div style="text-align: center; font-size: 1.3em; margin: 20px 0;">
+<div dir="rtl">
 
-**دُعَاءُ تَبْيِيتِ النِّيَّة**
-
-نَوَيْتُ صَوْمَ غَدٍ عَنْ أَدَاءِ فَرْضِ رَمَضَانَ
-
-هَذِهِ السَّنَةِ لِلَّهِ تَعَالَى
-
-اللَّهُمَّ تَقَبَّلْ مِنِّي وَأَعِنِّي عَلَيْهِ
+**﴿ رَبَّنَا وَلَا تُحَمِّلْنَا مَا لَا طَاقَةَ لَنَا بِهِ ۖ وَاعْفُ عَنَّا وَاغْفِرْ لَنَا وَارْحَمْنَا ﴾**
 
 </div>
 
-*I intend to fast tomorrow as fulfillment of the obligation of Ramadan this year, for Allah Most High.*
-*O Allah, accept from me and help me in it.*
+*Rabbanâ wa lâ tuḥammilnâ mâ lâ ṭâqata lanâ bih, wa'fu 'annâ waghfir lanâ warḥamnâ.*
+
+*"Our Lord, and burden us not with that which we have no ability to bear. And pardon us; and forgive us; and have mercy upon us."* [Al-Baqara: 286]
 
 ---
 
 ## 📚 Sources
 
-- **Al-Muwatta'** — Imam Malik ibn Anas
-- **Al-Mudawwana Al-Kubra** — Imam Sahnoun
-- **Al-Risala** — Ibn Abi Zayd Al-Qayrawani
-- **Al-Qawanin Al-Fiqhiyya** — Ibn Juzayy Al-Kalbi
-- **Al-Muqaddimat Al-Mumahhadat** — Ibn Rushd Al-Jadd
-- **Mukhtasar Khalil** — Khalil ibn Ishaq Al-Maliki
-- **Sunan Abi Dawud** — Imam Abu Dawud
-- **Sunan Al-Nasa'i** — Imam Al-Nasa'i
+1. **Al-Mudawwana** — Imam Malik رحمه الله
+2. **Al-Muqaddimât Al-Mumahhadât** — Ibn Rushd Al-Jadd رحمه الله
+3. **Mukhtasar Khalil** — Khalil ibn Ishaq رحمه الله
+4. **Ash-Sharh Al-Kabir** — Ad-Dardir رحمه الله
+5. **Al-Qawanin Al-Fiqhiyya** — Ibn Juzayy رحمه الله
+6. **Sahih Al-Bukhari** — Kitab As-Sawm
+7. **Sahih Muslim** — Kitab As-Siyam
+8. **Sunan Abu Dawud** — Kitab As-Sawm
 
 ---
 
-**وَاللهُ أَعْلَم**
-*And Allah knows best*
+**والله أعلم**
 `;

@@ -1,184 +1,148 @@
-export const content = `
-# 📜 أَرْكَانُ الصِّيَامِ — Pillars and Validity of Fasting
+/**
+ * Siyam - Lesson 003: Pillars and Conditions of Validity of the Fast
+ * English content - aligned on the verified French version
+ */
 
-> "And eat and drink until the white thread of dawn becomes distinct from the black thread. Then complete the fast until night."
-> — Surah Al-Baqara, 2:187
+export const content = `# 📜 أَرْكَانُ الصِّيَامِ وَشُرُوطُ صِحَّتِهِ — Pillars and Conditions of Validity of the Fast
+
+> The fast rests on pillars without which it does not exist, and on conditions without which it is not valid.
 
 ---
 
 ## 📜 Foundational Texts
 
-### Quran
+### Qur'an
 
-> ﴿ وَكُلُوا وَاشْرَبُوا حَتَّىٰ يَتَبَيَّنَ لَكُمُ الْخَيْطُ الْأَبْيَضُ مِنَ الْخَيْطِ الْأَسْوَدِ مِنَ الْفَجْرِ ۖ ثُمَّ أَتِمُّوا الصِّيَامَ إِلَى اللَّيْلِ ﴾
-> *"And eat and drink until the white thread of dawn becomes distinct from the black thread of night. Then complete the fast until night."*
-> — Surah Al-Baqara, 2:187
+> **﴿ وَكُلُوا وَاشْرَبُوا حَتَّىٰ يَتَبَيَّنَ لَكُمُ الْخَيْطُ الْأَبْيَضُ مِنَ الْخَيْطِ الْأَسْوَدِ مِنَ الْفَجْرِ ۖ ثُمَّ أَتِمُّوا الصِّيَامَ إِلَى اللَّيْلِ ﴾**
+>
+> *"And eat and drink until the white thread of dawn becomes distinct to you from the black thread [of night]. Then complete the fast until the sunset."*
+> — [Surah Al-Baqara: 187]
 
-> ﴿ فَالْآنَ بَاشِرُوهُنَّ وَابْتَغُوا مَا كَتَبَ اللَّهُ لَكُمْ ﴾
-> *"So now have relations with them and seek what Allah has decreed for you."*
-> — Surah Al-Baqara, 2:187
+### Hadiths
 
-### Prophetic Hadiths
+> **« لَا صِيَامَ لِمَنْ لَمْ يُجْمِعِ الصِّيَامَ قَبْلَ الْفَجْرِ »**
+>
+> *"There is no fast for whoever did not resolve to fast before dawn."* — saying of Ḥafṣa, the mother of the believers
+> — [An-Nasa'i (2338), authentic as a saying of Ḥafṣa; its version attributed to the Prophet ﷺ (Abū Dāwūd 2454) is disputed]
 
-> 'Umar ibn Al-Khattab (may Allah be pleased with him) reported that the Messenger of Allah ﷺ said: "When the night approaches from here and the day retreats from there and the sun has set, the fasting person has broken his fast."
-> — Al-Bukhari (1954) and Muslim (1100)
+> **« إِنَّمَا الْأَعْمَالُ بِالنِّيَّاتِ، وَإِنَّمَا لِكُلِّ امْرِئٍ مَا نَوَى »**
+>
+> *"Actions are only by intentions, and each person will have only what he intended."*
+> — [Al-Bukhari (1) and Muslim (1907)]
 
-> Hafsa (may Allah be pleased with her) reported that the Messenger of Allah ﷺ said: "Whoever does not intend to fast before Fajr, there is no fast for him."
-> — Abu Dawud, Al-Tirmidhi, and Al-Nasa'i
+> **« تَسَحَّرُوا فَإِنَّ فِي السَّحُورِ بَرَكَةً »**
+>
+> *"Take suhur, for in suhur there is blessing."*
+> — [Al-Bukhari (1923) and Muslim (1095)]
 
-> Sahl ibn Sa'd (may Allah be pleased with him) reported that the Messenger of Allah ﷺ said: "The people will remain upon goodness as long as they hasten to break the fast."
-> — Al-Bukhari (1957) and Muslim (1098)
-
----
-
-## 🎓 Scholarly Statements
-
-### Imam Malik ibn Anas (d. 179 AH)
-*"The pillars of fasting are three: intention, abstaining from nullifiers, and the time which is from Fajr to sunset."*
-— Al-Muwatta'
-
-### Ibn Al-Qasim (d. 191 AH)
-*"I heard Malik say: The essential pillar is abstention, intention is a condition for validity, and the time is defined by the Shariah."*
-— Al-Mudawwana
-
-### Ibn Rushd Al-Jadd (d. 520 AH)
-*"Fasting is composed of three things: abstention, intention, and time. Abstention is the reality of fasting, and intention distinguishes it from mere hunger."*
-— Al-Muqaddimat Al-Mumahhadat
-
-### Al-Qadi 'Iyad (d. 544 AH)
-*"Intention is the soul of worship; without it, abstention is a habit not an act of worship. Therefore, the Lawgiver required it for fasting."*
-— Ikmal Al-Mu'lim
-
-### Ibn Juzayy Al-Kalbi (d. 741 AH)
-*"Fasting has pillars, conditions, Sunnahs, and recommended acts. Distinguishing between them is important for the jurist and student."*
-— Al-Qawanin Al-Fiqhiyya
-
-### Shaykh Al-Dardir (d. 1201 AH)
-*"The pillar of fasting according to the Malikis is one: abstention. As for intention, it is a condition not a pillar."*
-— Al-Sharh Al-Kabir
+> **« لَا يَزَالُ النَّاسُ بِخَيْرٍ مَا عَجَّلُوا الْفِطْرَ »**
+>
+> *"People will remain in goodness as long as they hasten to break the fast."*
+> — [Al-Bukhari (1957) and Muslim (1098)]
 
 ---
 
 ## 🔍 Linguistic Analysis
 
-| Term | Arabic | Root | Literal Meaning | Technical Meaning |
-|------|--------|------|-----------------|-------------------|
-| Rukn | رُكْن | ر-ك-ن | Strong side | An essential part without which something is incomplete |
-| Imsak | إِمْسَاك | م-س-ك | Holding, restraining | Abstaining from nullifiers |
-| Fajr | فَجْر | ف-ج-ر | Breaking through | The appearance of true dawn |
-| Ghurub | غُرُوب | غ-ر-ب | Departure | Disappearance of the sun's disk |
-| Sunnah | سُنَّة | س-ن-ن | Path, way | What is rewarded for doing but not punished for leaving |
-| Mustahabb | مُسْتَحَب | ح-ب-ب | Desired | What is recommended in Shariah |
-
-### Difference Between Pillar and Condition
-- **Pillar (Rukn):** Part of the essence of worship, internal to it
-- **Condition (Shart):** External to the essence but necessary for validity
+| Arabic Term | Transliteration | Literal Meaning | Technical Meaning |
+|-------------|-----------------|-----------------|-------------------|
+| أَرْكَان | Arkân | Pillars | Essential constituent elements |
+| شُرُوط الصِّحَّة | Shurûṭ aṣ-ṣiḥḥa | Conditions of validity | Criteria for acceptance |
+| النِّيَّة | An-Niyya | Intention | Resolve of the heart |
+| الإِمْسَاك | Al-Imsâk | Abstention | Refraining from what breaks the fast |
+| الفَجْر الصَّادِق | Al-Fajr aṣ-ṣâdiq | True dawn | Horizontal light of dawn |
+| الفَجْر الكَاذِب | Al-Fajr al-kâdhib | False dawn | Vertical light before dawn |
+| التَّمْيِيز | At-Tamyîz | Distinction | Capacity of discernment |
+| السُّحُور | As-Suḥûr | Pre-dawn meal | Meal before Fajr |
+| الإِفْطَار | Al-Ifṭâr | Breaking | Meal that breaks the fast |
 
 ---
 
 ## 📚 Detailed Explanation
 
-### Pillars of Fasting
+### Part One: The Pillars of the Fast (أركان الصيام)
 
-Pillars are the essential components that constitute fasting:
+The **pillars** are the essential constituent elements without which the fast does not exist.
 
-#### First Pillar: Abstaining from Nullifiers
+#### Pillar 1: The Intention (النية)
 
-This is the essence and reality of fasting. The nullifiers are:
-- **Eating and drinking** deliberately
-- **Sexual intercourse** during fasting hours
-- **Ejaculation** with desire
-- **Deliberate vomiting**
-- **Menstruation and post-natal bleeding**
+The **intention** is the heart's resolve to perform the fast for Allah تعالى.
 
-#### Second Pillar (according to some scholars): Intention
+| Type of Fast | Time of the Intention |
+|--------------|-----------------------|
+| Ramadan | Obligatorily at night, before Fajr |
+| Obligatory fast (vow, expiation) | Obligatorily at night, before Fajr |
+| Voluntary fast | 🟡 Malikis: at night, before Fajr; the other schools accept it during the day |
 
-Scholars differed regarding intention:
-- **Malikis:** Intention is a condition, not a pillar
-- **Shafi'is:** Intention is a pillar of fasting
+**Important rules:**
+- The intention is made **in the heart**, not on the tongue
+- ❌ Saying "Nawaytu an aṣūma ghadan..." is not a sunna
+- ✅ Having firm resolve in one's heart is enough
 
-#### Third Pillar: The Specified Time
+#### Pillar 2: Abstention (الإمساك)
 
-From the appearance of true dawn until sunset.
+Abstaining from **what breaks the fast** from dawn until sunset.
 
-### Determining Fasting Times
+| الفجر الكاذب (False dawn) | الفجر الصادق (True dawn) |
+|---------------------------|--------------------------|
+| Vertical light then darkness | Horizontal light that spreads |
+| Eating still allowed | Start of the abstention |
+| Fajr prayer not valid | Fajr prayer valid |
 
-| Time | Definition | Evidence |
-|------|------------|----------|
-| **Start of Fast** | Appearance of true dawn | ﴿ حَتَّىٰ يَتَبَيَّنَ لَكُمُ الْخَيْطُ الْأَبْيَضُ مِنَ الْخَيْطِ الْأَسْوَدِ مِنَ الْفَجْرِ ﴾ |
-| **End of Fast** | Sunset | ﴿ ثُمَّ أَتِمُّوا الصِّيَامَ إِلَى اللَّيْلِ ﴾ |
+### Part Two: The Conditions of Validity (شروط صحة الصيام)
 
-### Sunnahs of Fasting
+| Condition | Description |
+|-----------|-------------|
+| **Islam** | The fast is only valid from a Muslim |
+| **Discernment** | Capacity to understand (generally 7 years) |
+| **Absence of menstruation/postnatal bleeding** | The woman must be pure |
+| **The appropriate time** | Avoiding the forbidden days ('Eid, Tashriq) |
 
-| Sunnah | Evidence |
+---
+
+## ⚖️ Views of the Schools
+
+### Renewing the intention for Ramadan
+
+| School | Position |
 |--------|----------|
-| **Suhur (pre-dawn meal)** | "Have suhur, for in suhur there is blessing" |
-| **Delaying suhur** | "We took suhur with the Prophet ﷺ, then he stood for the prayer… [the interval was] the length of fifty verses" (al-Bukhārī 1921) |
-| **Hastening iftar** | "The people will remain upon goodness as long as they hasten iftar" |
-| **Breaking fast with fresh or dry dates** | "The Messenger of Allah ﷺ would break his fast with fresh dates before praying; if there were none, with dry dates; if there were none, with a few sips of water" (Abū Dāwūd 2356) |
-| **Abundant Quran recitation** | Ramadan is the month of Quran |
-| **Night prayer (Qiyam)** | "Whoever stands in Ramadan with faith and seeking reward..." |
+| 🟢 **Hanafi** | One intention for each day |
+| 🟡 **Maliki** | A single intention at the start of the month suffices (**الراجح**) |
+| 🔵 **Shafi'i** | Renew the intention every night |
+| 🟣 **Hanbali** | Renew the intention every night |
 
-### Recommended Acts During Fasting
+### The intention for the voluntary fast
 
-- Avoiding idle and obscene speech
-- Restraining the tongue from backbiting and gossip
-- Lowering the gaze
-- Increasing charity
-- Maintaining family ties
-- Feeding fasting people
+| School | Position |
+|--------|----------|
+| 🟢 **Hanafi** | Possible during the day before Zawâl |
+| 🟡 **Maliki** | Before dawn like the obligatory fast (stricter) |
+| 🔵 **Shafi'i** | Possible during the day before Zawâl |
+| 🟣 **Hanbali** | Possible during the day, even after Zawâl (adopted view) |
 
----
+### Waking up in a state of Janaba
 
-## ⚖️ Differences Between Schools
+| School | Position |
+|--------|----------|
+| 🟢 **Hanafi** | Fast valid, perform ghusl promptly |
+| 🟡 **Maliki** | Fast valid, perform ghusl promptly |
+| 🔵 **Shafi'i** | Fast valid, perform ghusl promptly |
+| 🟣 **Hanbali** | Fast valid, perform ghusl promptly |
 
-### Number of Pillars of Fasting
-
-| School | Pillars |
-|--------|---------|
-| 🟢 Hanafi | One pillar: Abstention |
-| 🟡 Maliki | One pillar: Abstention (intention is a condition) |
-| 🔵 Shafi'i | Three: Intention, abstention, the fasting person |
-| 🟣 Hanbali | Two pillars: Intention and abstention |
-
-### Abstaining When Uncertain About Fajr
-
-| School | Ruling |
-|--------|--------|
-| 🟢 Hanafi | Recommended to abstain as precaution |
-| 🟡 Maliki | The default is that night remains; eating permitted |
-| 🔵 Shafi'i | Recommended to abstain |
-| 🟣 Hanbali | Obligatory to abstain as precaution |
-
-### Hastening Iftar
-
-| School | Ruling |
-|--------|--------|
-| 🟢 Hanafi | Emphasized Sunnah |
-| 🟡 Maliki | Emphasized Sunnah |
-| 🔵 Shafi'i | Emphasized Sunnah |
-| 🟣 Hanbali | Emphasized Sunnah |
-
-**Consensus** on the recommendation to hasten iftar after confirming sunset.
+**Unanimity**: 'Aisha and Umm Salama رضي الله عنهما reported that the Prophet ﷺ would sometimes wake up in a state of janaba, then perform ghusl and fast. [Al-Bukhari (1925)]
 
 ---
 
-## 🌍 Contemporary Applications
+## 🌍 Modern Applications
 
-### Methods for Knowing Fasting Times
-
-| Tool | Usage |
-|------|-------|
-| **Calendars & Astronomical Calculations** | Precise times • Add 2-3 min precaution for imsak • Used when sighting not possible |
-| **Electronic Applications** | Facilitate knowing times • Verify accuracy • Official country source is reference |
-| **Adhan** | Fajr adhan = abstention obligation • Maghrib adhan = permission to break fast |
-
-### Special Cases
-
-| Case | Ruling |
-|------|--------|
-| **Air Travel** | What matters is fasting person's location • Break fast when sun sets at location • Day may lengthen/shorten |
-| **Polar Regions** | If night/day distinguishable: fast accordingly • If not: fast according to nearest moderate country |
+| Contemporary Situation | Applicable Rule |
+|------------------------|-----------------|
+| Using a calendar with prayer times | Allowed, considered a reliable indicator |
+| Relying on the adhan on radio/TV | Allowed if the source is reliable |
+| Eating during the adhan | Forbidden from the start of the Fajr adhan |
+| Night worker sleeping during the day | The intention before sleeping suffices |
+| Traveller crossing several time zones | Follows the local time where he is |
+| Countries with very long days | Local times as long as day and night are distinguishable; whoever cannot bear it breaks the fast and makes it up |
 
 ---
 
@@ -186,85 +150,84 @@ From the appearance of true dawn until sunset.
 
 | Mistake | Correction |
 |---------|------------|
-| Breaking fast before sunset | Must confirm complete sunset |
-| Abstaining long before Fajr | Abstention begins at true Fajr |
-| Skipping suhur | Suhur is an emphasized Sunnah with blessing |
-| Delaying iftar | Sunnah is to hasten it after confirming sunset |
-| Breaking fast with stomach-harming foods | Recommended to start with dates and water |
-| Excessive eating | Contradicts the objectives of fasting |
+| Saying the intention aloud | The intention is in the heart only |
+| Thinking that waking up in janaba breaks the fast | The fast is valid; perform ghusl afterwards |
+| Continuing to eat after the adhan | Stop from the start of the adhan |
+| Waiting for darkness to break the fast | Break it as soon as the sun disappears |
+| Believing that swallowing saliva breaks the fast | Saliva does not break the fast |
+| Renewing the intention every day (Maliki) | A single intention suffices for all of Ramadan |
 
 ---
 
-## ❓ Frequently Asked Questions
+## ❓ Frequently Asked Questions (FAQ)
 
 | Question | Answer |
 |----------|--------|
-| What is the difference between true and false dawn? | False dawn: vertical light that disappears. True dawn: horizontal light spreading on horizon |
-| Is it permissible to eat during the adhan? | If exactly on time: abstention obligatory. If slightly before: may finish the bite |
-| What if I'm uncertain about sunset? | Do not break fast until certain. Default is daytime remains |
-| Should one break fast with water or dates? | Sunnah: fresh dates, then dry dates, then water |
-| How long should the ideal iftar meal take? | Break with dates, pray Maghrib, then complete meal moderately |
+| What if I forget the intention before Fajr? | 🟡 Malikis: the intention made at the start of the month covers all of Ramadan. Without any intention, the fast is not valid: abstain out of respect and make up that day |
+| Does the intention to break the fast, without any act, invalidate it? | 🟡 Malikis: the preponderant view is that a firm intention invalidates the fast |
+| May I fast the day of doubt (30 Sha'bān) in case it is Ramadan? | No: "None of you should precede Ramadan by fasting a day or two, except a man who has a habit of fasting that day" (al-Bukhārī 1914, Muslim 1082) |
+| Is the fast of an 8-year-old child valid? | Yes, because he has discernment. Valid but not obligatory |
 
 ---
 
 ## 🎯 Contemporary Cases
 
-### 🌙 Case 1: Forgetting Intention Before Fajr
+### 🌙 Case 1: Forgetting the intention before Fajr
 
-> **Situation:** Amina wakes up at 8 AM and realizes she completely forgot to make the intention to fast before Fajr. She hasn't eaten anything since last night.
+> **Situation:** Amina wakes up at 8 am and realises she completely forgot to make the intention to fast before Fajr. She has eaten nothing since the previous evening.
 
-**❓ Is her fast valid for that day?**
+**❓ Is her fast that day valid?**
 
 <details>
-<summary>📜 View Answer</summary>
+<summary>📜 See the answer</summary>
 
 **Analysis:**
 
 | Criterion | Application |
 |-----------|-------------|
 | Required intention | Obligatory before Fajr for Ramadan |
-| Absence of intention | Obligatory fast is not valid |
-| Action to take | Abstain out of respect, but make up this day |
-| Maliki exception | One intention at start of Ramadan suffices for the month |
+| Absence of intention | The obligatory fast is not valid |
+| What to do | Abstain out of respect, but make up the day |
+| Maliki exception | One intention at the start of Ramadan suffices for the whole month |
 
-> 💡 **Rule:** According to Malikis, if Amina made an intention at the beginning of Ramadan, it covers the whole month. Otherwise, she abstains that day out of respect but must make it up after Ramadan.
+> 💡 **Rule:** Among the Malikis, if Amina made an intention at the start of Ramadan, it covers the whole month. Otherwise, she abstains that day out of respect but must make it up after Ramadan.
 
 </details>
 
 ---
 
-### ⏰ Case 2: Eating Suhur After Fajr (Clock Error)
+### ⏰ Case 2: Eating suhur after Fajr (clock error)
 
-> **Situation:** Omar checks his phone showing 4:30 AM and eats his Suhur calmly. Minutes later, he discovers his phone was 20 minutes behind—Fajr was actually at 4:25 AM.
+> **Situation:** Omar checks his phone, which shows 4:30, and calmly eats his suhur. A few minutes later he discovers his phone was 20 minutes off — Fajr was actually at 4:25.
 
-**❓ Is his fast valid for that day?**
+**❓ Is his fast that day valid?**
 
 <details>
-<summary>📜 View Answer</summary>
+<summary>📜 See the answer</summary>
 
 **Analysis:**
 
 | Criterion | Application |
 |-----------|-------------|
-| Eating after Fajr | Normally invalidates the fast |
-| Ignorance/Mistake | Scholars differ |
-| Maliki view | Sincere mistake may be excused |
-| Cautious position | Make up this day as precaution |
+| Eating after Fajr | Normally breaks the fast |
+| Ignorance/error | Scholars differ |
+| Maliki view | Make-up obligatory, without expiation or sin |
+| Cautious position | Make up the day as a precaution |
 
-> 💡 **Rule:** The preponderant Maliki position is that Omar should make up this day as a precaution, since he ate after the prohibited time began. However, there is no sin because the mistake was sincere.
+> 💡 **Rule:** Among the Malikis, Omar must make up the day, because he ate after the time of abstention had begun. He has neither sin nor expiation, because the error was sincere.
 
 </details>
 
 ---
 
-### 📱 Case 3: Breaking Fast Early (GPS App Error)
+### 📱 Case 3: Breaking the fast early (GPS app error)
 
-> **Situation:** Khadija uses a prayer app with GPS. The app shows Maghrib at 6:42 PM. She breaks her fast, but later discovers the sun only set at 6:48 PM—the app had a bug.
+> **Situation:** Khadija uses a prayer app with GPS. The app shows Maghrib at 18:42. She breaks her fast, then discovers that the sun only set at 18:48 — the app had a bug.
 
-**❓ What should she do?**
+**❓ What must she do?**
 
 <details>
-<summary>📜 View Answer</summary>
+<summary>📜 See the answer</summary>
 
 **Analysis:**
 
@@ -272,58 +235,58 @@ From the appearance of true dawn until sunset.
 |-----------|-------------|
 | Breaking before Maghrib | Invalidates the fast |
 | Technical error | She sincerely thought it was time |
-| Consequence | Makeup obligatory (Qada) |
-| Kaffara | No Kaffara as no intention to violate |
+| Consequence | Make-up obligatory (Qada) |
+| Kaffara | No kaffara, since there was no intention to violate the fast |
 
-> 💡 **Rule:** Khadija must make up this day. Even though the mistake was unintentional, she broke fast before the actual time. Advice: Always verify with a second source and wait a few extra minutes as buffer.
+> 💡 **Rule:** Khadija must make up the day. Even though the error was involuntary, she broke the fast before the real time. Advice: always check with a second source and wait a few minutes as a margin.
 
 </details>
 
 ---
 
-### 🔄 Case 4: Changing Intention from Nafl to Fard
+### 🔄 Case 4: Changing the intention during the day
 
-> **Situation:** Yusuf begins his day with the intention to fast a makeup day (Qada). At noon, he learns it's the Day of 'Arafat and wants to change his intention to the voluntary fast of 'Arafat.
+> **Situation:** Youssef starts his day with the intention of fasting a make-up day (Qada). At noon, he learns it is the day of 'Arafat and wants to change his intention to the voluntary fast of 'Arafat.
 
 **❓ Can he change his intention during the day?**
 
 <details>
-<summary>📜 View Answer</summary>
+<summary>📜 See the answer</summary>
 
 **Analysis:**
 
 | Criterion | Application |
 |-----------|-------------|
 | Initial intention | Qada (obligatory) |
-| Changing to Nafl | Not permitted (cannot downgrade) |
-| Reverse case | From Nafl to Fard possible before Dhuhr |
-| This day | Complete as Qada, then fast 'Arafat separately |
+| Switching to Nafl | No: the intention of an obligatory fast is fixed from dawn |
+| The reverse | A voluntary fast does not become obligatory during the day: the obligatory fast requires the intention before dawn |
+| This day | Complete it as Qada |
 
-> 💡 **Rule:** One cannot "downgrade" from an obligatory fast to a voluntary one. Yusuf should complete his Qada and, if he wishes, fast another day for 'Arafat next year or add the intention that his Qada coincides with a blessed day.
+> 💡 **Rule:** The intention of an obligatory fast is fixed before dawn and does not change during the day. Youssef completes his Qada; the fast of 'Arafat is done with its own intention, formed the night before.
 
 </details>
 
 ---
 
-### 😴 Case 5: Sleeping Through Entire Fasting Day
+### 😴 Case 5: Sleeping through the whole fasting day
 
-> **Situation:** Tariq, exhausted from night work, sleeps from Fajr until Maghrib without waking once. He didn't eat or drink anything.
+> **Situation:** Tariq, exhausted by his night work, sleeps from Fajr until Maghrib without waking up once. He has neither eaten nor drunk.
 
-**❓ Is his fast valid since he was unconscious the whole time?**
+**❓ Is his fast valid even though he was unconscious the whole time?**
 
 <details>
-<summary>📜 View Answer</summary>
+<summary>📜 See the answer</summary>
 
 **Analysis:**
 
 | Criterion | Application |
 |-----------|-------------|
-| Prior intention | If made before sleeping, it counts |
-| Sleep | Does not invalidate the fast |
+| Prior intention | If he made it before sleeping, it counts |
+| Sleep | Does not break the fast |
 | Abstention | Achieved (nothing eaten or drunk) |
 | Validity | The fast is valid |
 
-> 💡 **Rule:** Sleep does not invalidate fasting. If Tariq made the intention to fast before falling asleep (or at the beginning of Ramadan for Malikis), his fast is valid. However, he misses the spiritual dimension and daily acts of worship.
+> 💡 **Rule:** Sleep does not break the fast. If Tariq made the intention to fast before falling asleep (even at the start of Ramadan for the Malikis), his fast is valid. However, he misses the spiritual dimension and the acts of worship of the day.
 
 </details>
 
@@ -331,47 +294,48 @@ From the appearance of true dawn until sunset.
 
 ## 💭 Reflection
 
-> *"The pillars and conditions of validity for fasting are safeguards that protect our worship. Intention links our heart to Allah, abstention disciplines our body, and respecting the time anchors us in obedience. Even our sincere mistakes are covered by divine mercy."*
+> *"The pillars and conditions of validity of the fast are safeguards that protect our worship. The intention ties our heart to Allah, abstention disciplines our body, and respecting the time anchors us in obedience. Even our sincere mistakes are covered by divine mercy."*
 
 ---
 
-## 🎯 Practical Action Plan
+## 🎯 Practical Action of the Day
 
-| Phase | Steps |
-|-------|-------|
-| **Daily Preparation** | Confirm imsak/iftar times • Prepare suhur and iftar • Set alarm for suhur |
-| **At Suhur** | Delay until just before Fajr • Eat moderately • Make dhikr • Stop minutes before adhan |
-| **At Iftar** | Hasten after sunset confirmed • Begin with dates/water • Say Bismillāh • Pray Maghrib • Be moderate |
+| Phase | Actions |
+|-------|---------|
+| **Preparation** | Make the intention from the first night • Check the Fajr and Maghrib times |
+| **Suhur** | Delay it until close to Fajr • Avoid saying the intention aloud |
+| **Iftar** | Hasten it as soon as the sun sets |
 
 ---
 
-## 📝 Supplication
+## 📝 Invocation
 
-<div style="text-align: center; font-size: 1.3em; margin: 20px 0;">
+<div dir="rtl">
 
-**﴿ رَبَّنَا تَقَبَّلْ مِنَّا ۖ إِنَّكَ أَنتَ السَّمِيعُ الْعَلِيمُ ﴾**
+**﴿ رَبَّنَا تَقَبَّلْ مِنَّا ۖ إِنَّكَ أَنْتَ السَّمِيعُ الْعَلِيمُ ﴾**
 
 </div>
 
-*"Our Lord, accept [this] from us. Indeed, You are the Hearing, the Knowing."* [Al-Baqarah: 127]
+*Rabbanâ taqabbal minnâ, innaka anta-s-samî'u-l-'alîm.*
 
-*No formula specific to breaking the fast has an undisputed chain: at iftar, say Bismillāh, as before any meal.*
+*"Our Lord, accept [this] from us. Indeed You are the Hearing, the Knowing."* [Al-Baqara: 127]
+
+*The intention is formed in the heart: no formula of intention is to be pronounced. No formula specific to breaking the fast has an undisputed chain: one says Bismillāh, as before any meal.*
 
 ---
 
 ## 📚 Sources
 
-- **Al-Muwatta'** — Imam Malik ibn Anas
-- **Al-Mudawwana Al-Kubra** — Imam Sahnoun
-- **Al-Risala** — Ibn Abi Zayd Al-Qayrawani
-- **Al-Qawanin Al-Fiqhiyya** — Ibn Juzayy Al-Kalbi
-- **Al-Muqaddimat Al-Mumahhadat** — Ibn Rushd Al-Jadd
-- **Al-Sharh Al-Kabir** — Shaykh Al-Dardir
-- **Sahih Al-Bukhari** — Imam Al-Bukhari
-- **Sahih Muslim** — Imam Muslim
+1. **Al-Mudawwana** — Imam Malik رحمه الله
+2. **Al-Muqaddimât Al-Mumahhadât** — Ibn Rushd Al-Jadd رحمه الله
+3. **Mukhtasar Khalil** — Khalil ibn Ishaq رحمه الله
+4. **Ash-Sharh As-Saghir** — Ad-Dardir رحمه الله
+5. **Al-Qawanin Al-Fiqhiyya** — Ibn Juzayy رحمه الله
+6. **Sahih Al-Bukhari** — Kitab As-Sawm
+7. **Sahih Muslim** — Kitab As-Siyam
+8. **Kifayat At-Talib Ar-Rabbani** — Abu Al-Hassan Al-Maliki رحمه الله
 
 ---
 
-**وَاللهُ أَعْلَم**
-*And Allah knows best*
+**والله أعلم**
 `;

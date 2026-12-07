@@ -1,181 +1,191 @@
-export const content = `
-# 📜 لَيْلَةُ الْقَدْرِ وَالاِعْتِكَاف — Laylat Al-Qadr and I'tikaf
+/**
+ * Siyam - Lesson 009: Laylat al-Qadr and I'tikaf
+ * English content - aligned on the verified French version
+ */
 
-> "Whoever stands in prayer on Laylat Al-Qadr out of faith and seeking reward, his previous sins will be forgiven."
-> — Narrated by Al-Bukhari and Muslim
+export const content = `# 📜 لَيْلَةُ القَدْرِ وَالاعْتِكَاف — Laylat al-Qadr and I'tikaf
+
+> Among the treasures of the month of Ramadan, Laylat al-Qadr and I'tikaf hold a central place.
 
 ---
 
 ## 📜 Foundational Texts
 
-### Quran
+### Qur'an
 
-> ﴿ إِنَّا أَنزَلْنَاهُ فِي لَيْلَةِ الْقَدْرِ ۝ وَمَا أَدْرَاكَ مَا لَيْلَةُ الْقَدْرِ ۝ لَيْلَةُ الْقَدْرِ خَيْرٌ مِّنْ أَلْفِ شَهْرٍ ﴾
-> *"Indeed, We sent it down during the Night of Decree. And what can make you know what the Night of Decree is? The Night of Decree is better than a thousand months."*
-> — Surah Al-Qadr, 97:1-3
+> **﴿ إِنَّا أَنزَلْنَاهُ فِي لَيْلَةِ الْقَدْرِ ۝ وَمَا أَدْرَاكَ مَا لَيْلَةُ الْقَدْرِ ۝ لَيْلَةُ الْقَدْرِ خَيْرٌ مِّنْ أَلْفِ شَهْرٍ ﴾**
+>
+> *"Indeed, We sent the Qur'an down during the Night of Decree. And what can make you know what is the Night of Decree? The Night of Decree is better than a thousand months."*
+> — [Surah Al-Qadr: 1-3]
 
-> ﴿ وَلَا تُبَاشِرُوهُنَّ وَأَنتُمْ عَاكِفُونَ فِي الْمَسَاجِدِ ﴾
-> *"And do not have relations with them while you are staying in the mosques."*
-> — Surah Al-Baqara, 2:187
+> **﴿ وَلَا تُبَاشِرُوهُنَّ وَأَنتُمْ عَاكِفُونَ فِي الْمَسَاجِدِ ﴾**
+>
+> *"And do not have relations with them as long as you are staying for worship in the mosques."*
+> — [Surah Al-Baqara: 187]
 
-### Prophetic Hadiths
+### Hadiths
 
-> 'Aisha (may Allah be pleased with her) reported that the Messenger of Allah ﷺ said: "Seek Laylat Al-Qadr in the last ten nights of Ramadan."
-> — Al-Bukhari (2020) and Muslim (1169)
+> **« مَنْ قَامَ لَيْلَةَ الْقَدْرِ إِيمَانًا وَاحْتِسَابًا غُفِرَ لَهُ مَا تَقَدَّمَ مِنْ ذَنْبِهِ »**
+>
+> *"Whoever stands in prayer on Laylat al-Qadr out of faith and seeking its reward, his previous sins will be forgiven."*
+> — [Al-Bukhari (1901) and Muslim (760)]
 
-> 'Aisha (may Allah be pleased with her) said: "The Messenger of Allah ﷺ used to observe i'tikaf in the last ten days of Ramadan."
-> — Al-Bukhari and Muslim
+> **« تَحَرَّوْا لَيْلَةَ الْقَدْرِ فِي الْعَشْرِ الأَوَاخِرِ مِنْ رَمَضَانَ »**
+>
+> *"Seek Laylat al-Qadr in the last ten nights of Ramadan."*
+> — [Al-Bukhari (2017) and Muslim (1169)]
 
-> 'Aisha (may Allah be pleased with her) said: I asked: "O Messenger of Allah, if I know which night is Laylat Al-Qadr, what should I say?" He said: "Say: O Allah, You are Pardoning and love to pardon, so pardon me."
-> — Al-Tirmidhi and Ibn Majah
-
----
-
-## 🎓 Scholarly Statements
-
-### Imam Malik ibn Anas (d. 179 AH)
-*"Laylat Al-Qadr is in the last ten nights, and the most likely is the night of the 27th."*
-— Al-Muwatta'
-
-### Ibn Al-Qasim (d. 191 AH)
-*"Malik said: I'tikaf is Sunnah, and it is only valid in a mosque. The best is in the last ten days."*
-— Al-Mudawwana
-
-### Ibn Rushd Al-Jadd (d. 520 AH)
-*"Laylat Al-Qadr moves among the odd nights of the last ten. Its concealment is wisdom to increase striving."*
-— Al-Muqaddimat Al-Mumahhadat
-
-### Al-Qadi 'Iyad (d. 544 AH)
-*"I'tikaf is staying in the mosque for worship. Its conditions are intention and fasting according to Malikis."*
-— Ikmal Al-Mu'lim
-
-### Ibn Juzayy Al-Kalbi (d. 741 AH)
-*"Laylat Al-Qadr is better than a thousand months: meaning worship in it is better than worship in a thousand months without Laylat Al-Qadr."*
-— Al-Qawanin Al-Fiqhiyya
+> **'Aisha رضي الله عنها said:** « أَنَّ النَّبِيَّ ﷺ كَانَ يَعْتَكِفُ الْعَشْرَ الأَوَاخِرَ مِنْ رَمَضَانَ حَتَّى تَوَفَّاهُ اللَّهُ »
+>
+> *"The Prophet ﷺ used to perform I'tikaf in the last ten days of Ramadan until Allah took him."*
+> — [Al-Bukhari (2026) and Muslim (1172)]
 
 ---
 
 ## 🔍 Linguistic Analysis
 
-| Term | Arabic | Root | Literal Meaning | Technical Meaning |
-|------|--------|------|-----------------|-------------------|
-| Qadr | قَدْر | ق-د-ر | Decree, greatness | Night of decreeing affairs and its greatness |
-| I'tikaf | اِعْتِكَاف | ع-ك-ف | Staying, remaining | Staying in mosque for worship |
-| 'Akif | عَاكِف | ع-ك-ف | One who stays | One residing in mosque for worship |
-| Witr | وِتْر | و-ت-ر | Odd number | Odd-numbered nights |
-| Taharri | تَحَرِّي | ح-ر-ي | Seeking | Searching and striving |
+| Arabic Term | Transliteration | Literal Meaning | Technical Meaning |
+|-------------|-----------------|-----------------|-------------------|
+| لَيْلَة القَدْر | Laylat al-Qadr | Night of measure | Night of Decree/Value |
+| الاعْتِكَاف | Al-I'tikâf | Clinging to | Spiritual retreat |
+| المُعْتَكِف | Al-Mu'takif | One who clings | One in retreat |
+| المَسْجِد الجَامِع | Al-Masjid al-jâmi' | Gathering mosque | Main mosque (Jumu'a) |
+| القِيَام | Al-Qiyâm | Standing | Night prayer |
+| الوِتْر | Al-Witr | Odd | The odd nights |
 
 ---
 
 ## 📚 Detailed Explanation
 
-### Laylat Al-Qadr
+### Part 1: Laylat al-Qadr (ليلة القدر)
 
-#### Virtues of Laylat Al-Qadr
+#### Meanings of the name
 
-| Virtue | Evidence |
+- **The Night of Decree**: when the decrees of the year are set
+- **The Night of Value**: because of its immense value
+- **The Night of Power**: from the power of worship on this night
+
+#### Merits
+
+| Merit | Description |
+|-------|-------------|
+| Better than 1000 months | More than 83 years of worship |
+| Forgiveness of sins | For whoever stands in it with faith |
+| Descent of the angels | The angels descend in abundance |
+| Peace until dawn | Night of peace and serenity |
+| Revelation of the Qur'an | Beginning of the revelation |
+
+#### When to seek it?
+
+| Night | Priority |
+|-------|----------|
+| 21st night | ⭐⭐ |
+| 23rd night | ⭐⭐⭐ |
+| 25th night | ⭐⭐ |
+| **27th night** | ⭐⭐⭐⭐ (most likely) |
+| 29th night | ⭐⭐ |
+
+#### Signs of Laylat al-Qadr
+
+| Sign | Description |
+|------|-------------|
+| Sun in the morning | Rises white, without rays (Muslim 762) |
+| Moon | Rises like half of a plate (Muslim 1170) |
+
+#### Recommended acts on this night
+
+| Act | Priority |
+|-----|----------|
+| Night prayer (Qiyam) | ⭐⭐⭐ |
+| Supplications | ⭐⭐⭐ |
+| Reciting the Qur'an | ⭐⭐⭐ |
+| Sincere repentance | ⭐⭐⭐ |
+| Dhikr | ⭐⭐ |
+| Charity | ⭐⭐ |
+
+### Part 2: I'tikaf (الاعتكاف)
+
+#### Definition
+
+The **I'tikaf** is the spiritual retreat in a mosque with the intention of devoting oneself to the worship of Allah.
+
+#### Legal status
+
+| Type | Status |
+|------|--------|
+| I'tikaf of the last 10 days | Sunna Mu'akkada |
+| Voluntary I'tikaf | Mustahab |
+| Vowed I'tikaf (nadhr) | Wajib (obligatory) |
+
+#### Conditions of I'tikaf 🟡
+
+| Condition | Details |
+|-----------|---------|
+| Islam | Obligatory |
+| Sanity | Obligatory |
+| Intention | Obligatory |
+| Fasting | 🟡 Obligatory among the Malikis: "no I'tikaf without fasting" (Mālik, Al-Muwaṭṭa' 19, 4) |
+| Mosque | Preferably one where Jumu'a is held |
+| Minimum duration | One day and one night |
+
+#### What is permitted during I'tikaf
+
+| Act | Permitted? |
+|-----|------------|
+| Eating and drinking | ✅ Yes (in the mosque) |
+| Sleeping | ✅ Yes |
+| Receiving visitors | ✅ Yes (briefly) |
+| Talking | ✅ Yes (useful speech) |
+| Going out for natural needs | ✅ Yes (necessarily) |
+
+#### What invalidates I'tikaf
+
+| Act | Invalidates? |
+|-----|--------------|
+| Intimate relations | ✅ Absolutely |
+| Going out without necessity | ✅ Yes |
+| Menstruation/postnatal bleeding | ✅ Yes |
+| Loss of reason | ✅ Yes |
+
+---
+
+## ⚖️ Views of the Schools
+
+### Place of I'tikaf
+
+| School | Valid mosque |
+|--------|--------------|
+| 🟢 **Hanafi** | Any neighbourhood mosque |
+| 🟡 **Maliki** | Mosque where Jumu'a is held (preferable) |
+| 🔵 **Shafi'i** | Any mosque |
+| 🟣 **Hanbali** | Any mosque with congregational prayer |
+
+### I'tikaf of women
+
+| School | Position |
 |--------|----------|
-| Better than 1000 months | ﴿ لَيْلَةُ الْقَدْرِ خَيْرٌ مِّنْ أَلْفِ شَهْرٍ ﴾ |
-| Angels and Spirit descend | ﴿ تَنَزَّلُ الْمَلَائِكَةُ وَالرُّوحُ فِيهَا ﴾ |
-| Peace until dawn | ﴿ سَلَامٌ هِيَ حَتَّىٰ مَطْلَعِ الْفَجْرِ ﴾ |
-| Forgiveness of sins | "His previous sins will be forgiven" |
+| 🟢 **Hanafi** | Preferably in the prayer corner of her home |
+| 🟡 **Maliki** | In the mosque only |
+| 🔵 **Shafi'i** | In the mosque (adopted view) |
+| 🟣 **Hanbali** | In the mosque only |
 
-#### When Does It Occur?
+### Entering and leaving I'tikaf
 
-- In the last ten nights of Ramadan
-- On odd nights (21, 23, 25, 27, 29)
-- Most likely the 27th according to majority
-
-#### Signs of Laylat Al-Qadr
-
-- A night of tranquility and peace
-- Moderate temperature (neither hot nor cold)
-- The sun rises the next morning white without rays
-
-### I'tikaf
-
-#### Definition and Ruling
-
-- **Definition:** Staying in mosque for worship with intention
-- **Ruling:** Emphasized Sunnah in the last ten days
-
-#### Conditions of I'tikaf
-
-| Condition | Explanation |
-|-----------|-------------|
-| **Islam** | Not valid from a disbeliever |
-| **Sanity** | Not valid from an insane person |
-| **Intention** | Drawing near to Allah |
-| **Mosque** | Only valid in a mosque |
-| **Fasting** | Condition according to Malikis |
-
-#### What is Permissible for One in I'tikaf
-
-- Eating and drinking in the mosque
-- Sleeping in the mosque
-- Leaving for necessary needs (ablution, bath)
-- Permissible speech
-
-#### What Invalidates I'tikaf
-
-- Leaving without excuse
-- Sexual intercourse (invalidates by consensus)
-- Ejaculation with desire
-- Apostasy (may Allah protect us)
+| School | Entry | Exit |
+|--------|-------|------|
+| 🟡 **Maliki** | Before sunset on the 20th, to include the 21st night | At sunset on the last day; it is recommended to stay until the 'Eid prayer |
 
 ---
 
-## ⚖️ Differences Between Schools
+## 🌍 Modern Applications
 
-### Fasting as Condition for I'tikaf
-
-| School | Ruling |
-|--------|--------|
-| 🟢 Hanafi | Not a condition |
-| 🟡 Maliki | Condition for validity |
-| 🔵 Shafi'i | Not a condition |
-| 🟣 Hanbali | Not a condition |
-
-### Minimum Duration of I'tikaf
-
-| School | Ruling |
-|--------|--------|
-| 🟢 Hanafi | No minimum |
-| 🟡 Maliki | One day and night |
-| 🔵 Shafi'i | A moment |
-| 🟣 Hanbali | An hour |
-
-### Specifying Laylat Al-Qadr
-
-| School | Most Likely |
-|--------|-------------|
-| 🟢 Hanafi | Night of 27th |
-| 🟡 Maliki | Night of 27th |
-| 🔵 Shafi'i | Night of 21st or 23rd |
-| 🟣 Hanbali | Night of 27th |
-
----
-
-## 🌍 Contemporary Applications
-
-### Last Ten Days Program
-
-| Time | Activity |
-|------|----------|
-| After Fajr | Quran recitation |
-| Duha | Sleep and rest |
-| Dhuhr | Prayer and dhikr |
-| Asr | Reading and learning |
-| Maghrib | Iftar and prayer |
-| Isha | Tarawih prayer |
-| After Tarawih | Night prayer and supplication |
-| Before dawn | Seeking forgiveness and supplication |
-
-### Modern I'tikaf
-
-- Permissible in congregational mosques
-- Permissible for women in home prayer area (some scholars)
-- Practical matters should be arranged beforehand
+| Situation | Applicable Rule |
+|-----------|-----------------|
+| Using one's phone in I'tikaf | ⚠️ Discouraged except when necessary |
+| Working on a computer | ⚠️ Discouraged except for professional necessity |
+| Partial I'tikaf (a few hours) | ✅ Rewarded but not a full I'tikaf |
+| I'tikaf for employees | ✅ Take leave if possible |
+| Mosque without Jumu'a | 🟡 Allowed but a Jumu'a mosque is preferable |
 
 ---
 
@@ -183,69 +193,69 @@ export const content = `
 
 | Mistake | Correction |
 |---------|------------|
-| Assuming 27th is definitely Laylat Al-Qadr | It may be another night; seek all odd nights |
-| Neglecting other nights | All odd nights should be hoped for |
-| I'tikaf without fasting (Maliki view) | Fasting is condition according to Malikis |
-| Leaving the mosque frequently | Invalidates i'tikaf |
-| Neglecting the reported supplication | "O Allah, You are Pardoning..." |
+| Focusing only on the 27th night | Seek it in all the odd nights |
+| Believing no school requires fasting for I'tikaf | 🟡 Among the Malikis, no I'tikaf without fasting (Al-Muwaṭṭa' 19, 4) |
+| Frequently leaving the mosque | Minimise outings to what is strictly necessary |
+| Spending the I'tikaf on the phone | Devote oneself to worship |
 
 ---
 
-## ❓ Frequently Asked Questions
+## ❓ Frequently Asked Questions (FAQ)
 
 | Question | Answer |
 |----------|--------|
-| How do I know if I caught Laylat Al-Qadr? | Knowing is not required. Whoever prays all odd nights has caught it |
-| Can a woman observe i'tikaf? | Yes, in mosque with husband's permission, or home prayer area (some scholars) |
-| Can one leave for work during i'tikaf? | Complete i'tikaf does not permit leaving for work |
+| How do I know whether I lived Laylat al-Qadr? | You may not know. What matters is having sought it with faith and hope of reward |
+| Can I do I'tikaf for a single day? | 🟡 Malikis: minimum duration = 1 day + 1 night. Less is rewarded but is not a full I'tikaf |
+| Can a woman do I'tikaf at home? | Hanafis: preferably in the prayer corner of her home. 🟡 Malikis, Shafi'is and Hanbalis: at the mosque |
+| What should I say on Laylat al-Qadr? | Increase supplications, prayer and seeking forgiveness |
 
 ---
 
 ## 🎯 Contemporary Cases
 
-### 💼 Case 1: The Working Person and Minimum I'tikaf
+### 💼 Case 1: The worker and minimal I'tikaf
 
-> **Situation:** Karim works full-time and cannot take 10 days off. He still wants to do i'tikaf during Ramadan.
+> **Situation:** Karim works full time and cannot take 10 days off. He still wants to perform I'tikaf during Ramadan.
 
-**❓ What is the minimum duration for valid i'tikaf?**
+**❓ What is the minimum valid duration of I'tikaf?**
 
 <details>
-<summary>📜 View the answer</summary>
+<summary>📜 See the answer</summary>
 
 **Analysis:**
 
 | Criterion | Application |
 |-----------|-------------|
 | Situation | Full-time employee |
-| Constraint | Cannot take 10 days off |
+| Constraint | Impossible to take 10 days |
 | Question | Minimum duration |
 
-Schools differ on minimum duration:
+The schools differ on the minimum duration:
 
 | School | Minimum duration |
 |--------|------------------|
 | 🟡 **Maliki** | **1 day + 1 night** |
 | 🟢 Hanafi | No minimum |
-| 🔵 Shafi'i | A moment (briefest time) |
+| 🔵 Shafi'i | A moment (a few instants) |
 | 🟣 Hanbali | An hour or more |
 
 Options for Karim:
 1. **Full weekend**: Friday evening → Sunday morning
-2. **Last 3 nights**: Take 2-3 days off
-3. **Extended stay**: Remain at mosque as much as possible without calling it formal i'tikaf
+2. **The last 3 nights**: take 2-3 days of leave
+3. **Extended stay**: remain at the mosque as much as possible without it being a formal I'tikaf
 
-> 💡 **Maliki Rule:** Complete i'tikaf requires at minimum **1 day and 1 night**. Less than that is rewarded but is not considered i'tikaf in the technical sense.
+> 💡 **Maliki rule:** A full I'tikaf requires at least **1 day and 1 night**. Less than that is rewarded but is not considered an I'tikaf in the technical sense.
 
 </details>
 
-### 🏠 Case 2: Woman and I'tikaf at Home
+### 🏠 Case 2: The woman and I'tikaf at home
 
-> **Situation:** Aisha wants to do i'tikaf but has young children to care for. She cannot go to the mosque for 10 days.
+> **Situation:** Aisha wants to perform I'tikaf but she has young children in her care. She cannot go to the mosque for 10 days.
 
-**❓ Can she do i'tikaf in a corner of her house?**
+**❓ Can she perform I'tikaf in a corner of her home?**
 
 <details>
-<summary>📜 View the answer</summary>
+<summary>📜 See the answer</summary>
 
 **Analysis:**
 
@@ -253,129 +263,127 @@ Options for Karim:
 |-----------|-------------|
 | Situation | Mother with young children |
 | Constraint | Cannot leave home |
-| Question | Validity of home i'tikaf |
+| Question | Validity of I'tikaf at home |
 
-This is a classic question with disagreement:
+This is a classic question with a difference of opinion:
 
 | School | Position |
 |--------|----------|
-| 🟡 **Maliki** | Mosque only (with internal disagreement) |
-| 🟢 Hanafi | Mosque only |
-| 🔵 Shafi'i | Mosque only |
-| 🟣 **Hanbali** | Permitted in a **home corner** dedicated to prayer |
+| 🟡 **Maliki** | Mosque only |
+| 🟢 **Hanafi** | Allowed, preferably, in the **prayer corner of the home** |
+| 🔵 Shafi'i | Mosque (adopted view) |
+| 🟣 Hanbali | Mosque only |
 
 Options for Aisha:
-1. **Follow Hanbali opinion**: Designate a house corner for exclusive worship
-2. **Partial i'tikaf**: A few hours daily at mosque when possible
-3. **Intensify worship at home**: Without calling it i'tikaf
+1. **Follow the Hanafi view**: designate a prayer corner of the home and stay there
+2. **Partial I'tikaf**: a few hours a day at the mosque when possible
+3. **Intensify worship at home**: without calling it I'tikaf
 
-> 💡 **Rule:** The majority require the mosque. But the Hanbali opinion allows women to do i'tikaf in a **dedicated space** of their home. She must remain there and only leave for essential needs.
+> 💡 **Rule:** The majority, including the Malikis, require the mosque. But the Hanafi view allows a woman to perform I'tikaf in the **prayer corner** of her home. She must stay there and only leave it for essential needs.
 
 </details>
 
-### ✨ Case 3: Recognizing Signs of Laylat al-Qadr
+### ✨ Case 3: Recognising the signs of Laylat al-Qadr
 
-> **Situation:** Omar spent the night of the 27th of Ramadan in worship. The next morning, the sun rose particularly gentle and without strong rays. He wonders if it was Laylat al-Qadr.
+> **Situation:** Omar spent the night of the 27th of Ramadan in worship. The next morning, the sun rose particularly soft and without strong rays. He wonders whether it was Laylat al-Qadr.
 
-**❓ How to recognize Laylat al-Qadr?**
+**❓ How can Laylat al-Qadr be recognised?**
 
 <details>
-<summary>📜 View the answer</summary>
+<summary>📜 See the answer</summary>
 
 **Analysis:**
 
 | Criterion | Application |
 |-----------|-------------|
-| Observed sign | Gentle sun the following morning |
+| Sign observed | Soft sun the following morning |
 | Source | Hadith of the Prophet ﷺ |
 | Certainty | Impossible to be sure |
 
-Signs mentioned in hadiths:
+The signs mentioned in the hadiths:
 
 | Sign | Description |
 |------|-------------|
-| **Calm night** | Neither too hot nor too cold |
-| **Morning sun** | Rises white, without strong rays |
-| **Serenity** | Special inner peace |
-| **Moon** | Like half a plate |
+| **Morning sun** | Rises white, without rays (Muslim 762) |
+| **Moon** | Rises like half of a plate (Muslim 1170) |
 
 Important to understand:
-- These signs are **indicative**, not definitive
-- They're only noticed **after** the night (in the morning)
-- The essential thing isn't knowing, but having worshipped
+- These signs are **indications**, not definitive
+- They are only noticed **after** the night (in the morning)
+- What matters is not knowing, but having worshipped
 
-> 💡 **Rule:** Even if Omar observed these signs, he cannot be **certain** it was Laylat al-Qadr. What matters is that he worshipped Allah that night with faith and hope. The hadith says: "Whoever spends it in prayer with faith and hope..." — not "whoever recognizes it."
+> 💡 **Rule:** Even if Omar observed these signs, he cannot be **certain** that it was Laylat al-Qadr. What matters is that he worshipped Allah that night with faith and hope of reward. The hadith says: "Whoever stands in prayer on it out of faith and seeking its reward..." (al-Bukhārī 1901, Muslim 760) — not "whoever recognises it".
 
 </details>
 
-### 🚨 Case 4: Leaving I'tikaf for Emergency
+### 🚨 Case 4: Leaving I'tikaf for an emergency
 
-> **Situation:** Ibrahim has been in i'tikaf at the mosque for 3 days. He receives a call: his father is hospitalized in an emergency.
+> **Situation:** Ibrahim has been in I'tikaf at the mosque for 3 days. He receives a call: his father has been hospitalised urgently.
 
-**❓ Can he leave i'tikaf for this emergency?**
+**❓ Can he leave the I'tikaf for this emergency?**
 
 <details>
-<summary>📜 View the answer</summary>
+<summary>📜 See the answer</summary>
 
 **Analysis:**
 
 | Criterion | Application |
 |-----------|-------------|
-| Type of i'tikaf | Sunnah (not vowed) |
-| Emergency | Father hospitalized |
-| Necessity | Visit is imperative |
+| Type of I'tikaf | Sunna (not vowed) |
+| Emergency | Father hospitalised |
+| Necessity | Visit imperative |
 
-I'tikaf can be interrupted for an **imperative necessity**:
+I'tikaf can be interrupted for a **compelling necessity**:
 
-| Situation | Effect on i'tikaf |
-|-----------|-------------------|
-| Leaving for natural needs | ✅ Does not invalidate |
-| Leaving for serious family emergency | ⚠️ Interrupts i'tikaf |
-| Leaving without reason | ❌ Invalidates i'tikaf |
+| Situation | Effect on the I'tikaf |
+|-----------|-----------------------|
+| Going out for a natural need | ✅ No invalidation |
+| Going out for a serious family emergency | ⚠️ Interrupts the I'tikaf |
+| Going out without reason | ❌ Invalidates the I'tikaf |
 
 For Ibrahim:
-- His parent's medical emergency is a **legitimate necessity**
-- He may leave and must visit his father
-- His i'tikaf is **interrupted**, not invalidated by sin
+- A parent's medical emergency is a **legitimate necessity**
+- He may go out and must visit his father
+- His I'tikaf is **interrupted**, not invalidated through sin
 
-> 💡 **Rule:** Ibrahim must visit his father — it's a duty. If his i'tikaf was **vowed** (nadhr), he must complete the missing days. If it was **sunnah**, he has the reward of days completed and can resume if possible.
+> 💡 **Rule:** Ibrahim must visit his father — it is a duty. If his I'tikaf was **vowed** (nadhr), he must complete the missing days. If it was **sunna**, he has the reward of the days completed and may resume if possible.
 
 </details>
 
-### 📱 Case 5: Digital I'tikaf - Phone and Computer
+### 📱 Case 5: I'tikaf and screens
 
-> **Situation:** Fatima is doing i'tikaf at the mosque. She uses her phone to read Quran (app), watch Islamic lectures, and respond to family messages.
+> **Situation:** Fatima is in I'tikaf at the mosque. She uses her phone to read the Qur'an (app), watch Islamic lessons and reply to her family's messages.
 
-**❓ Is using phone/computer permitted during i'tikaf?**
+**❓ Is using a phone/computer allowed in I'tikaf?**
 
 <details>
-<summary>📜 View the answer</summary>
+<summary>📜 See the answer</summary>
 
 **Analysis:**
 
 | Criterion | Application |
 |-----------|-------------|
 | Tool | Phone/tablet |
-| Uses | Quran, lectures, messages |
-| Essence of i'tikaf | Dedicating oneself to worship |
+| Uses | Qur'an, lessons, messages |
+| Essence of I'tikaf | Devoting oneself to worship |
 
-I'tikaf aims at **total focus** on worship. Let's analyze the uses:
+I'tikaf aims at **total concentration** on worship. Let us analyse the uses:
 
 | Use | Status |
 |-----|--------|
-| Reading Quran (app) | ✅ Permitted and good |
-| Islamic lectures | ✅ Permitted with moderation |
+| Reading the Qur'an (app) | ✅ Allowed and good |
+| Islamic lessons | ✅ Allowed in moderation |
 | Family messages (necessity) | ⚠️ Tolerable if brief |
 | Social media, entertainment | ❌ Contrary to the spirit |
 | Professional work | ❌ Discouraged |
 
 For Fatima:
-- **Quran on app**: Excellent
-- **Lectures**: Good, but don't overdo
-- **Messages**: Limit to strictly necessary
-- **The rest**: Avoid
+- **Qur'an on the app**: excellent
+- **Lessons**: good, but without excess
+- **Messages**: limit to what is strictly necessary
+- **The rest**: to be avoided
 
-> 💡 **Rule:** Using the phone for worship (Quran, adhkar, lectures) is **permitted**. But the spirit of i'tikaf is to **disconnect from the world** to connect with Allah. Using the phone for worldly matters nullifies the spiritual benefit even if it doesn't technically invalidate the i'tikaf.
+> 💡 **Rule:** Using the phone for worship (Qur'an, adhkar, lessons) is **allowed**. But the spirit of I'tikaf is to **disconnect from the world** in order to connect with Allah. Using the phone for worldly matters cancels the spiritual benefit even if it does not technically invalidate the I'tikaf.
 
 </details>
 
@@ -383,48 +391,45 @@ For Fatima:
 
 ## 💭 Reflection
 
-> *Laylat al-Qadr is better than a thousand months — more than 83 years of worship. This extraordinary night reminds us that value lies not in the quantity of time, but in the quality of sincerity. I'tikaf teaches us to temporarily detach from the world to nourish our souls. In our hyperconnected age, this disconnection becomes even more precious and more difficult.*
+> *Laylat al-Qadr is better than a thousand months — more than 83 years of worship. This extraordinary night reminds us that value lies not in the quantity of time but in the quality of sincerity. I'tikaf, for its part, teaches us to detach ourselves temporarily from the world to nourish our soul. In our hyperconnected age, this disconnection becomes even more precious and more difficult.*
 
 ---
 
-## 🎯 Practical Action Plan
+## 🎯 Practical Action of the Day
 
-| Phase | Steps |
-|-------|-------|
-| **For the Last Ten Nights** | Free time as much as possible • Revive odd nights • Increase supplication and dhikr • Complete Quran |
-| **For I'tikaf** | Sincere intention • Prepare necessities • Inform family and work • Create worship schedule |
+| Phase | Actions |
+|-------|---------|
+| **The last 10 nights** | Plan • Stand in prayer on the odd nights (21, 23, 25, 27, 29) • Increase supplications, dhikr and Qur'an |
+| **I'tikaf** | Consider it, even partial, if 10 days are impossible |
 
 ---
 
-## 📝 Supplication for Laylat Al-Qadr
+## 📝 Invocation
 
-<div style="text-align: center; font-size: 1.3em; margin: 20px 0;">
+<div dir="rtl">
 
-**دُعَاءُ لَيْلَةِ الْقَدْر**
-
-اللَّهُمَّ إِنَّكَ عَفُوٌّ تُحِبُّ الْعَفْوَ فَاعْفُ عَنِّي
-
-اللَّهُمَّ إِنِّي أَسْأَلُكَ الْعَفْوَ وَالْعَافِيَةَ
-
-فِي الدُّنْيَا وَالآخِرَةِ
+**﴿ رَبَّنَا إِنَّنَا آمَنَّا فَاغْفِرْ لَنَا ذُنُوبَنَا وَقِنَا عَذَابَ النَّارِ ﴾**
 
 </div>
 
-*O Allah, You are Pardoning and love to pardon, so pardon me. O Allah, I ask You for pardon and well-being in this world and the Hereafter.*
+*Rabbanâ innanâ âmannâ faghfir lanâ dhunûbanâ wa qinâ 'adhâba-n-nâr.*
+
+*"Our Lord, indeed we have believed, so forgive us our sins and protect us from the punishment of the Fire."* [Âl 'Imrân: 16] — the invocation of "those who seek forgiveness before dawn" (Âl 'Imrân: 17)
 
 ---
 
 ## 📚 Sources
 
-- **Al-Muwatta'** — Malik
-- **Al-Mudawwana** — Sahnoun
-- **Al-Qawanin Al-Fiqhiyya** — Ibn Juzayy
-- **Sahih Al-Bukhari** — Al-Bukhari
-- **Sahih Muslim** — Muslim
-- **Sunan Al-Tirmidhi** — Al-Tirmidhi
+1. **Al-Mudawwana** — Imam Malik رحمه الله
+2. **Al-Muqaddimât Al-Mumahhadât** — Ibn Rushd Al-Jadd رحمه الله
+3. **Mukhtasar Khalil** — Khalil ibn Ishaq رحمه الله
+4. **Ash-Sharh Al-Kabir** — Ad-Dardir رحمه الله
+5. **Al-Qawanin Al-Fiqhiyya** — Ibn Juzayy رحمه الله
+6. **Sahih Al-Bukhari** — Kitab Al-I'tikaf
+7. **Sahih Muslim** — Kitab Al-I'tikaf
+8. **Tafsir Ibn Kathir** — Surah Al-Qadr
 
 ---
 
-**وَاللهُ أَعْلَم**
-*And Allah knows best*
+**والله أعلم**
 `;
