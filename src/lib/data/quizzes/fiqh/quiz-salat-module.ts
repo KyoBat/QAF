@@ -1,10 +1,11 @@
 /**
  * Quiz du Module Salat — Fiqh
- * 
- * Ce quiz couvre l'ensemble du module sur la prière (Salat)
- * incluant les conditions, piliers, obligations, sunnas et annulatifs.
- * 
- * Leçons couvertes : 011-034
+ *
+ * Ce quiz couvre le cours vérifié de la prière (bases-fiqh-ibadat-salat,
+ * leçons 011 à 018 et 028 à 034) et la prière du voyageur
+ * (bases-fiqh-salawat-khassa, leçon 019).
+ * Chaque explication cite sa preuve (Coran, hadith numéroté, Muwaṭṭa').
+ *
  * Niveau : Débutant
  * Questions : 20
  */
@@ -34,13 +35,13 @@ const questions: Question[] = [
     ],
     correctAnswer: 2, // Index de 'c'
     explanation: {
-      fr: 'Les cinq prières obligatoires sont : Fajr, Dhuhr, Asr, Maghrib et Isha. Elles ont été prescrites lors du voyage nocturne (Isra et Mi\'raj).',
-      ar: 'الصلوات الخمس الواجبة هي: الفجر، الظهر، العصر، المغرب والعشاء. فُرضت في ليلة الإسراء والمعراج.',
-      en: 'The five obligatory prayers are: Fajr, Dhuhr, Asr, Maghrib and Isha. They were prescribed during the Night Journey (Isra and Mi\'raj).',
+      fr: '« Cinq prières dans le jour et la nuit » — « Ai-je d\'autres obligations ? » — « Non, sauf ce que tu fais volontairement » (Al-Bukhari 46). Elles furent prescrites lors du Voyage nocturne : cinquante furent ramenées à cinq, « elles sont cinq et elles valent cinquante » (Al-Bukhari 349).',
+      ar: '« خَمْسُ صَلَوَاتٍ فِي الْيَوْمِ وَاللَّيْلَةِ . فَقَالَ هَلْ عَلَىَّ غَيْرُهَا قَالَ لاَ، إِلاَّ أَنْ تَطَوَّعَ » (البخاري 46). وفُرضت ليلة المعراج خمسين ثم خُففت إلى خمس: « هِيَ خَمْسٌ وَهْىَ خَمْسُونَ » (البخاري 349).',
+      en: '"Five prayers in the day and the night" — "Is anything else due from me?" — "No, unless you do it voluntarily" (Al-Bukhari 46). They were prescribed during the Night Journey: fifty were reduced to five, "they are five and they are worth fifty" (Al-Bukhari 349).',
     },
     reference: {
       courseSlug: 'bases-fiqh-ibadat-salat',
-      lessonId: '011-intro-salat',
+      lessonId: '011-salat-introduction',
     },
     points: 10,
     tags: ['salat', 'obligations', 'base'],
@@ -50,25 +51,25 @@ const questions: Question[] = [
     type: 'single',
     difficulty: 'easy',
     question: {
-      fr: 'Quelle est la première condition de validité de la prière ?',
-      ar: 'ما هو الشرط الأول لصحة الصلاة؟',
-      en: 'What is the first condition for the validity of prayer?',
+      fr: 'Laquelle de ces conditions faut-il remplir avant de commencer la prière ?',
+      ar: 'أيّ هذه الشروط يجب تحقيقه قبل الدخول في الصلاة؟',
+      en: 'Which of these conditions must be fulfilled before starting the prayer?',
     },
     options: [
       { id: 'a', text: { fr: 'La pureté rituelle (Tahara)', ar: 'الطهارة', en: 'Ritual purity (Tahara)' } },
       { id: 'b', text: { fr: 'Être debout', ar: 'القيام', en: 'Standing' } },
       { id: 'c', text: { fr: 'Réciter le Coran', ar: 'قراءة القرآن', en: 'Reciting Quran' } },
-      { id: 'd', text: { fr: 'L\'intention', ar: 'النية', en: 'The intention' } },
+      { id: 'd', text: { fr: 'Porter un vêtement neuf', ar: 'لبس ثوب جديد', en: 'Wearing new clothes' } },
     ],
     correctAnswer: 0, // La pureté rituelle
     explanation: {
-      fr: 'La pureté rituelle (Tahara) est la première condition de validité. Sans elle, la prière n\'est pas acceptée. Le Prophète ﷺ a dit : « Allah n\'accepte pas de prière sans purification. » [Muslim]',
-      ar: 'الطهارة هي الشرط الأول للصحة. بدونها لا تُقبل الصلاة. قال النبي ﷺ: «لا يقبل الله صلاة بغير طهور» [مسلم]',
-      en: 'Ritual purity (Tahara) is the first condition. Without it, prayer is not accepted. The Prophet ﷺ said: "Allah does not accept prayer without purification." [Muslim]',
+      fr: 'La purification est une condition : « Aucune prière n\'est acceptée sans purification » (Muslim 224). Se tenir debout et réciter la Fatiha sont des actes de la prière elle-même (Al-Bukhari 1117, 756).',
+      ar: 'الطهارة شرط: « لَا تُقْبَلُ صَلَاةٌ بِغَيْرِ طُهُورٍ » (مسلم 224). أما القيام وقراءة الفاتحة فمن أفعال الصلاة نفسها (البخاري 1117، 756).',
+      en: 'Purification is a condition: "No prayer is accepted without purification" (Muslim 224). Standing and reciting Al-Fatiha are acts of the prayer itself (Al-Bukhari 1117, 756).',
     },
     reference: {
       courseSlug: 'bases-fiqh-ibadat-salat',
-      lessonId: '012-conditions-salat',
+      lessonId: '012-salat-conditions',
     },
     points: 10,
     tags: ['salat', 'conditions', 'tahara'],
@@ -88,13 +89,13 @@ const questions: Question[] = [
     ],
     correctAnswer: true,
     explanation: {
-      fr: 'Le Takbir al-Ihram est bien un pilier (rukn). Sans lui, la prière ne commence pas. Le Prophète ﷺ a dit : « La clé de la prière est la purification, son entrée sacrée est le takbir. » [Abu Dawud 61, sahih]',
-      ar: 'تكبيرة الإحرام ركن من أركان الصلاة. بدونها لا تبدأ الصلاة. قال النبي ﷺ: «مفتاح الصلاة الطهور، وتحريمها التكبير» [أبو داود ٦١، صحيح]',
-      en: 'The Takbir al-Ihram is indeed a pillar (rukn). Without it, prayer does not begin. The Prophet ﷺ said: "The key to prayer is purification, its sacred beginning is the takbir." [Abu Dawud 61, sahih]',
+      fr: 'Le Prophète ﷺ l\'a enseigné à celui qui priait mal : « Quand tu te lèves pour la prière, parfais tes ablutions, puis tourne-toi vers la Qibla et fais le takbir » (Al-Bukhari 6251, Muslim 397).',
+      ar: 'علّمه النبي ﷺ المسيءَ صلاته: « إِذَا قُمْتَ إِلَى الصَّلاَةِ فَأَسْبِغِ الْوُضُوءَ، ثُمَّ اسْتَقْبِلِ الْقِبْلَةَ فَكَبِّرْ » (البخاري 6251، مسلم 397).',
+      en: 'The Prophet ﷺ taught it to the man who prayed badly: "When you stand for the prayer, perform ablution completely, then face the Qibla and say the takbir" (Al-Bukhari 6251, Muslim 397).',
     },
     reference: {
       courseSlug: 'bases-fiqh-ibadat-salat',
-      lessonId: '013-piliers-salat',
+      lessonId: '013-salat-pillars',
     },
     points: 10,
     tags: ['salat', 'piliers', 'takbir'],
@@ -116,13 +117,13 @@ const questions: Question[] = [
     ],
     correctAnswer: 1, // Al-Fatiha
     explanation: {
-      fr: 'Al-Fatiha est un pilier de la prière. Le Prophète ﷺ a dit : « Pas de prière pour celui qui ne récite pas l\'Ouverture du Livre. » [Bukhari 756]',
-      ar: 'الفاتحة ركن من أركان الصلاة. قال النبي ﷺ: «لا صلاة لمن لم يقرأ بفاتحة الكتاب» [البخاري ٧٥٦]',
-      en: 'Al-Fatiha is a pillar of prayer. The Prophet ﷺ said: "There is no prayer for the one who does not recite the Opening of the Book." [Bukhari 756]',
+      fr: 'Le Prophète ﷺ a dit : « Pas de prière pour celui qui ne récite pas la Fatiha » (Al-Bukhari 756).',
+      ar: 'قال النبي ﷺ: « لاَ صَلاَةَ لِمَنْ لَمْ يَقْرَأْ بِفَاتِحَةِ الْكِتَابِ » (البخاري 756).',
+      en: 'The Prophet ﷺ said: "There is no prayer for the one who does not recite the Opening of the Book" (Al-Bukhari 756).',
     },
     reference: {
       courseSlug: 'bases-fiqh-ibadat-salat',
-      lessonId: '013-piliers-salat',
+      lessonId: '013-salat-pillars',
     },
     points: 10,
     tags: ['salat', 'piliers', 'fatiha', 'recitation'],
@@ -132,37 +133,37 @@ const questions: Question[] = [
     type: 'single',
     difficulty: 'easy',
     question: {
-      fr: 'Combien de rak\'at (unités) comporte la prière du Fajr ?',
-      ar: 'كم عدد ركعات صلاة الفجر؟',
-      en: 'How many rak\'at (units) does the Fajr prayer have?',
+      fr: 'Que doit faire celui qui a oublié une prière ?',
+      ar: 'ماذا يفعل من نسي صلاة؟',
+      en: 'What should one do who has forgotten a prayer?',
     },
     options: [
-      { id: 'a', text: { fr: '2 rak\'at', ar: 'ركعتان', en: '2 rak\'at' } },
-      { id: 'b', text: { fr: '3 rak\'at', ar: '٣ ركعات', en: '3 rak\'at' } },
-      { id: 'c', text: { fr: '4 rak\'at', ar: '٤ ركعات', en: '4 rak\'at' } },
-      { id: 'd', text: { fr: '1 rak\'a', ar: 'ركعة واحدة', en: '1 rak\'a' } },
+      { id: 'a', text: { fr: 'La prier dès qu\'il s\'en souvient', ar: 'يصليها إذا ذكرها', en: 'Pray it as soon as he remembers it' } },
+      { id: 'b', text: { fr: 'Attendre la même heure le lendemain', ar: 'ينتظر وقتها من الغد', en: 'Wait for the same time the next day' } },
+      { id: 'c', text: { fr: 'Rien : elle est perdue', ar: 'لا شيء: فاتته', en: 'Nothing: it is lost' } },
+      { id: 'd', text: { fr: 'Donner une aumône à la place', ar: 'يتصدق بدلها', en: 'Give charity instead' } },
     ],
-    correctAnswer: 0, // 2 rak'at
+    correctAnswer: 0,
     explanation: {
-      fr: 'Le Fajr comporte 2 rak\'at obligatoires. C\'est la plus courte des prières obligatoires mais aussi l\'une des plus méritoires.',
-      ar: 'صلاة الفجر ركعتان. وهي أقصر الصلوات المفروضة ولكنها من أفضلها.',
-      en: 'Fajr has 2 obligatory rak\'at. It is the shortest obligatory prayer but also one of the most meritorious.',
+      fr: 'Le Prophète ﷺ a dit : « Celui qui oublie une prière, qu\'il la prie quand il s\'en souvient » (Muslim 684).',
+      ar: 'قال النبي ﷺ: « مَنْ نَسِيَ صَلاَةً فَلْيُصَلِّهَا إِذَا ذَكَرَهَا » (مسلم 684).',
+      en: 'The Prophet ﷺ said: "Whoever forgets a prayer, let him pray it when he remembers it" (Muslim 684).',
     },
     reference: {
       courseSlug: 'bases-fiqh-ibadat-salat',
-      lessonId: '011-intro-salat',
+      lessonId: '012-salat-conditions',
     },
     points: 10,
-    tags: ['salat', 'fajr', 'rakat', 'base'],
+    tags: ['salat', 'oubli', 'base'],
   },
   {
     id: 'salat-q006',
     type: 'boolean',
     difficulty: 'easy',
     question: {
-      fr: 'La prière en groupe (Jama\'a) pour les hommes est une obligation communautaire (fard kifaya) selon certains savants.',
-      ar: 'صلاة الجماعة للرجال فرض كفاية عند بعض العلماء.',
-      en: 'Congregational prayer (Jama\'a) for men is a communal obligation (fard kifaya) according to some scholars.',
+      fr: 'La prière en groupe dépasse la prière individuelle de vingt-sept degrés.',
+      ar: 'صلاة الجماعة تفضل صلاة الفذ بسبع وعشرين درجة.',
+      en: 'Congregational prayer surpasses individual prayer by twenty-seven degrees.',
     },
     options: [
       { id: 'a', text: { fr: 'Vrai', ar: 'صحيح', en: 'True' } },
@@ -170,16 +171,16 @@ const questions: Question[] = [
     ],
     correctAnswer: true,
     explanation: {
-      fr: 'Il y a divergence savante sur ce point. Certains savants comme les Shafi\'ites considèrent que c\'est un fard kifaya, d\'autres comme Ibn Taymiyya un fard \'ayn. Tous s\'accordent sur son immense mérite (27 fois supérieur à la prière individuelle).',
-      ar: 'هناك خلاف بين العلماء. يرى بعض العلماء كالشافعية أنها فرض كفاية، وآخرون كابن تيمية أنها فرض عين. يتفقون جميعاً على فضلها العظيم (٢٧ ضعفاً).',
-      en: 'Scholars differ on this. Some like the Shafi\'is consider it fard kifaya, others like Ibn Taymiyya fard \'ayn. All agree on its immense merit (27 times greater than individual prayer).',
+      fr: 'Le Prophète ﷺ a dit : « La prière en groupe dépasse la prière individuelle de vingt-sept degrés » (Al-Bukhari 645, Muslim 650, Al-Muwaṭṭa\' 8, 1).',
+      ar: 'قال النبي ﷺ: « صَلاَةُ الْجَمَاعَةِ تَفْضُلُ صَلاَةَ الْفَذِّ بِسَبْعٍ وَعِشْرِينَ دَرَجَةً » (البخاري 645، مسلم 650، الموطأ 8، 1).',
+      en: 'The Prophet ﷺ said: "Congregational prayer surpasses individual prayer by twenty-seven degrees" (Al-Bukhari 645, Muslim 650, Al-Muwatta\' 8, 1).',
     },
     reference: {
       courseSlug: 'bases-fiqh-ibadat-salat',
       lessonId: '018-salat-jamaa',
     },
     points: 10,
-    tags: ['salat', 'jamaa', 'fiqh-khilaf'],
+    tags: ['salat', 'jamaa', 'merite'],
   },
   {
     id: 'salat-q007',
@@ -198,13 +199,13 @@ const questions: Question[] = [
     ],
     correctAnswer: 1, // La Mecque
     explanation: {
-      fr: 'La Qibla est la direction de la Ka\'ba à La Mecque. C\'est une condition de validité de la prière (sauf cas d\'impossibilité). La Qibla a été changée de Jérusalem vers La Mecque environ 16 mois après l\'Hégire.',
-      ar: 'القبلة هي اتجاه الكعبة في مكة. وهي شرط لصحة الصلاة (إلا في حالة العجز). تم تحويل القبلة من القدس إلى مكة بعد حوالي ١٦ شهراً من الهجرة.',
-      en: 'The Qibla is the direction of the Ka\'ba in Mecca. It is a condition for prayer validity (except when impossible). The Qibla was changed from Jerusalem to Mecca about 16 months after the Hijra.',
+      fr: '« Tourne donc ton visage vers la Mosquée sacrée » (Al-Baqara : 144). Auparavant, le Prophète ﷺ avait prié vers Jérusalem seize ou dix-sept mois (Al-Bukhari 399) ; les gens de Quba\' se tournèrent vers la Ka\'ba en pleine prière quand on le leur annonça (Al-Bukhari 403).',
+      ar: '﴿ فَوَلِّ وَجْهَكَ شَطْرَ الْمَسْجِدِ الْحَرَامِ ﴾ (البقرة: 144). وكان النبي ﷺ قد صلّى نحو بيت المقدس « سِتَّةَ عَشَرَ أَوْ سَبْعَةَ عَشَرَ شَهْرًا » (البخاري 399)، وتحوّل أهل قباء إلى الكعبة وهم في الصلاة لما بلغهم ذلك (البخاري 403).',
+      en: '"So turn your face toward al-Masjid al-Haram" (Al-Baqara: 144). Before that, the Prophet ﷺ had prayed towards Jerusalem for sixteen or seventeen months (Al-Bukhari 399); the people of Quba\' turned towards the Ka\'ba in the middle of the prayer when they were told (Al-Bukhari 403).',
     },
     reference: {
       courseSlug: 'bases-fiqh-ibadat-salat',
-      lessonId: '012-conditions-salat',
+      lessonId: '012-salat-conditions',
     },
     points: 10,
     tags: ['salat', 'qibla', 'conditions'],
@@ -216,56 +217,56 @@ const questions: Question[] = [
     type: 'single',
     difficulty: 'medium',
     question: {
-      fr: 'Lequel N\'EST PAS un pilier (rukn) de la prière, mais une obligation (wajib) ?',
-      ar: 'أيُّ ما يلي ليس ركناً بل واجب في الصلاة؟',
-      en: 'Which of the following is NOT a pillar (rukn) of prayer, but an obligation (wajib)?',
+      fr: 'Que dit-on en se redressant de l\'inclinaison (ruku\') ?',
+      ar: 'ماذا يُقال عند الرفع من الركوع؟',
+      en: 'What is said when rising from the bowing (ruku\')?',
     },
     options: [
-      { id: 'a', text: { fr: 'Le Takbir d\'entrée (Ihram)', ar: 'تكبيرة الإحرام', en: 'The opening Takbir (Ihram)' } },
-      { id: 'b', text: { fr: 'La récitation de la Fatiha', ar: 'قراءة الفاتحة', en: 'Recitation of Al-Fatiha' } },
-      { id: 'c', text: { fr: 'Le premier Tashahhud', ar: 'التشهد الأول', en: 'The first Tashahhud' } },
-      { id: 'd', text: { fr: 'Le Sujud (prosternation)', ar: 'السجود', en: 'The Sujud (prostration)' } },
+      { id: 'a', text: { fr: 'Allahu akbar', ar: 'الله أكبر', en: 'Allahu akbar' } },
+      { id: 'b', text: { fr: 'Sami\'a Allahu liman hamidah', ar: 'سمع الله لمن حمده', en: 'Sami\'a Allahu liman hamidah' } },
+      { id: 'c', text: { fr: 'Subhana rabbiya al-a\'la', ar: 'سبحان ربي الأعلى', en: 'Subhana rabbiya al-a\'la' } },
+      { id: 'd', text: { fr: 'As-salamu \'alaykum', ar: 'السلام عليكم', en: 'As-salamu \'alaykum' } },
     ],
-    correctAnswer: 2, // c - Le premier Tashahhud est wajib, pas rukn
+    correctAnswer: 1,
     explanation: {
-      fr: 'Le premier Tashahhud est une obligation (wajib), non un pilier (rukn). Si on l\'oublie, on fait la prosternation de l\'oubli. Le Takbir, la Fatiha et le Sujud sont des piliers — s\'ils sont omis, la prière est invalide.',
-      ar: 'التشهد الأول واجب وليس ركناً. إذا نُسي يُسجد للسهو. أما التكبير والفاتحة والسجود فهي أركان — إذا تُركت بطلت الصلاة.',
-      en: 'The first Tashahhud is an obligation (wajib), not a pillar (rukn). If forgotten, one performs prostration of forgetfulness. Takbir, Fatiha, and Sujud are pillars — if omitted, prayer is invalid.',
+      fr: 'Abu Hurayra : le Messager d\'Allah ﷺ faisait le takbir en se levant puis en s\'inclinant, « puis il disait : Sami\'a Allahu liman hamidah, en relevant son dos de l\'inclinaison » (Al-Bukhari 789, Muslim 392).',
+      ar: 'قال أبو هريرة: كان رسول الله ﷺ يكبّر حين يقوم ثم حين يركع، « ثُمَّ يَقُولُ سَمِعَ اللَّهُ لِمَنْ حَمِدَهُ. حِينَ يَرْفَعُ صُلْبَهُ مِنَ الرَّكْعَةِ » (البخاري 789، مسلم 392).',
+      en: 'Abu Hurayra: the Messenger of Allah ﷺ said the takbir when standing up and then when bowing, "then he would say: Sami\'a Allahu liman hamidah, when raising his back from the bowing" (Al-Bukhari 789, Muslim 392).',
     },
     reference: {
       courseSlug: 'bases-fiqh-ibadat-salat',
-      lessonId: '013-piliers-salat',
+      lessonId: '014-salat-obligatory-actions',
     },
     points: 15,
-    tags: ['salat', 'piliers', 'arkan', 'wajib'],
+    tags: ['salat', 'transitions', 'adhkar'],
   },
   {
     id: 'salat-q009',
     type: 'single',
     difficulty: 'medium',
     question: {
-      fr: 'Quelle est la différence entre un pilier (rukn) et une obligation (wajib) de la prière ?',
-      ar: 'ما الفرق بين الركن والواجب في الصلاة؟',
-      en: 'What is the difference between a pillar (rukn) and an obligation (wajib) of prayer?',
+      fr: 'Quelle est la différence entre une condition (shart) et un pilier (rukn) de la prière ?',
+      ar: 'ما الفرق بين الشرط والركن في الصلاة؟',
+      en: 'What is the difference between a condition (shart) and a pillar (rukn) of prayer?',
     },
     options: [
       { id: 'a', text: { fr: 'Aucune différence', ar: 'لا فرق', en: 'No difference' } },
-      { id: 'b', text: { fr: 'Le pilier ne peut pas être compensé, l\'obligation peut être compensée par la prosternation de l\'oubli', ar: 'الركن لا يُجبر، والواجب يُجبر بسجود السهو', en: 'A pillar cannot be compensated, an obligation can be compensated by prostration of forgetfulness' } },
-      { id: 'c', text: { fr: 'L\'obligation est plus importante que le pilier', ar: 'الواجب أهم من الركن', en: 'An obligation is more important than a pillar' } },
-      { id: 'd', text: { fr: 'Le pilier est optionnel', ar: 'الركن اختياري', en: 'A pillar is optional' } },
+      { id: 'b', text: { fr: 'La condition est requise avant la prière et pendant toute sa durée (la purification) ; le pilier est une partie de la prière elle-même (la prosternation)', ar: 'الشرط يلزم قبل الصلاة ويستمر طوال أدائها (كالطهارة)، والركن جزء من الصلاة نفسها (كالسجود)', en: 'A condition is required before the prayer and throughout it (purification); a pillar is part of the prayer itself (prostration)' } },
+      { id: 'c', text: { fr: 'La condition est facultative', ar: 'الشرط اختياري', en: 'A condition is optional' } },
+      { id: 'd', text: { fr: 'Le pilier se fait après la prière', ar: 'الركن يكون بعد الصلاة', en: 'A pillar is done after the prayer' } },
     ],
     correctAnswer: 1,
     explanation: {
-      fr: 'Un pilier (rukn) est essentiel : s\'il est omis, la prière est invalide. Une obligation (wajib) est importante mais peut être compensée par la prosternation de l\'oubli (sujud al-sahw) si on l\'oublie.',
-      ar: 'الركن أساسي: إذا تُرك بطلت الصلاة. الواجب مهم لكن يمكن جبره بسجود السهو إذا نُسي.',
-      en: 'A pillar (rukn) is essential: if omitted, prayer is invalid. An obligation (wajib) is important but can be compensated by prostration of forgetfulness (sujud al-sahw) if forgotten.',
+      fr: 'La purification précède la prière et dure avec elle : « Aucune prière n\'est acceptée sans purification » (Muslim 224). La prosternation fait partie de la prière : « J\'ai reçu l\'ordre de me prosterner sur sept os » (Al-Bukhari 812).',
+      ar: 'الطهارة تسبق الصلاة وتستمر معها: « لَا تُقْبَلُ صَلَاةٌ بِغَيْرِ طُهُورٍ » (مسلم 224). والسجود جزء من الصلاة: « أُمِرْتُ أَنْ أَسْجُدَ عَلَى سَبْعَةِ أَعْظُمٍ » (البخاري 812).',
+      en: 'Purification precedes the prayer and lasts throughout it: "No prayer is accepted without purification" (Muslim 224). Prostration is part of the prayer: "I have been commanded to prostrate on seven bones" (Al-Bukhari 812).',
     },
     reference: {
       courseSlug: 'bases-fiqh-ibadat-salat',
-      lessonId: '014-obligations-salat',
+      lessonId: '012-salat-conditions',
     },
     points: 15,
-    tags: ['salat', 'rukn', 'wajib', 'difference'],
+    tags: ['salat', 'shart', 'rukn', 'difference'],
   },
   {
     id: 'salat-q010',
@@ -284,13 +285,13 @@ const questions: Question[] = [
     ],
     correctAnswer: 1, // b - Le redressement
     explanation: {
-      fr: 'Après le Ruku\', on se redresse (I\'tidal) en disant "Sami\'a Allahu liman hamidah", puis on fait le Sujud. L\'ordre des mouvements est : Qiyam → Ruku\' → I\'tidal → Sujud → Jalsah → Sujud.',
-      ar: 'بعد الركوع يأتي الاعتدال قائلاً "سمع الله لمن حمده"، ثم السجود. ترتيب الحركات: قيام ← ركوع ← اعتدال ← سجود ← جلسة ← سجود.',
-      en: 'After Ruku\', one rises (I\'tidal) saying "Sami\'a Allahu liman hamidah", then performs Sujud. Order of movements: Qiyam → Ruku\' → I\'tidal → Sujud → Jalsah → Sujud.',
+      fr: 'Le Prophète ﷺ enseigna : « Puis incline-toi jusqu\'à être tranquille dans ton inclinaison, puis relève-toi jusqu\'à te tenir droit, puis prosterne-toi jusqu\'à être tranquille dans ta prosternation, puis relève-toi jusqu\'à être tranquille assis » (Al-Bukhari 757).',
+      ar: 'علّم النبي ﷺ: « ثُمَّ ارْكَعْ حَتَّى تَطْمَئِنَّ رَاكِعًا، ثُمَّ ارْفَعْ حَتَّى تَعْتَدِلَ قَائِمًا، ثُمَّ اسْجُدْ حَتَّى تَطْمَئِنَّ سَاجِدًا، ثُمَّ ارْفَعْ حَتَّى تَطْمَئِنَّ جَالِسًا » (البخاري 757).',
+      en: 'The Prophet ﷺ taught: "Then bow until you are at rest in bowing, then rise until you stand straight, then prostrate until you are at rest in prostration, then rise until you are at rest sitting" (Al-Bukhari 757).',
     },
     reference: {
       courseSlug: 'bases-fiqh-ibadat-salat',
-      lessonId: '013-piliers-salat',
+      lessonId: '013-salat-pillars',
     },
     points: 15,
     tags: ['salat', 'piliers', 'ordre', 'raka'],
@@ -300,25 +301,25 @@ const questions: Question[] = [
     type: 'single',
     difficulty: 'medium',
     question: {
-      fr: 'Que doit faire celui qui oublie le premier Tashahhud et se relève pour la troisième rak\'a ?',
-      ar: 'ماذا يفعل من نسي التشهد الأول وقام للركعة الثالثة؟',
-      en: 'What should one do if they forget the first Tashahhud and stand up for the third rak\'a?',
+      fr: 'Que fit le Prophète ﷺ quand il se releva pour la troisième rak\'a sans s\'asseoir pour le premier tashahhud ?',
+      ar: 'ماذا فعل النبي ﷺ حين قام إلى الثالثة ولم يجلس للتشهد الأول؟',
+      en: 'What did the Prophet ﷺ do when he stood up for the third rak\'a without sitting for the first tashahhud?',
     },
     options: [
-      { id: 'a', text: { fr: 'Recommencer la prière', ar: 'إعادة الصلاة', en: 'Restart the prayer' } },
-      { id: 'b', text: { fr: 'Continuer et faire le Sujud al-Sahw avant le salam', ar: 'الاستمرار وسجود السهو قبل السلام', en: 'Continue and perform Sujud al-Sahw before the salam' } },
-      { id: 'c', text: { fr: 'Revenir s\'asseoir immédiatement', ar: 'العودة للجلوس فوراً', en: 'Return to sitting immediately' } },
-      { id: 'd', text: { fr: 'Rien, la prière est valide', ar: 'لا شيء، الصلاة صحيحة', en: 'Nothing, the prayer is valid' } },
+      { id: 'a', text: { fr: 'Il recommença la prière', ar: 'أعاد الصلاة', en: 'He restarted the prayer' } },
+      { id: 'b', text: { fr: 'Il continua, puis fit deux prosternations avant le salam', ar: 'أتمّ صلاته ثم سجد سجدتين قبل السلام', en: 'He continued, then made two prostrations before the salam' } },
+      { id: 'c', text: { fr: 'Il revint s\'asseoir', ar: 'رجع فجلس', en: 'He went back to sit' } },
+      { id: 'd', text: { fr: 'Il continua sans rien faire de plus', ar: 'أتمّ ولم يفعل شيئًا', en: 'He continued without doing anything more' } },
     ],
-    correctAnswer: 1, // Continuer et Sujud al-Sahw
+    correctAnswer: 1,
     explanation: {
-      fr: 'S\'il s\'est complètement relevé, il ne revient pas mais continue sa prière, puis fait le Sujud al-Sahw avant le salam. S\'il ne s\'est pas encore complètement relevé, il peut revenir.',
-      ar: 'إذا استتم قائماً لا يرجع بل يستمر في صلاته ثم يسجد للسهو قبل السلام. أما إذا لم يستتم قائماً فيجوز له الرجوع.',
-      en: 'If he has fully stood up, he does not return but continues his prayer, then performs Sujud al-Sahw before the salam. If he has not yet fully stood, he may return.',
+      fr: 'Ibn Buhayna : il se leva sans s\'asseoir, les gens se levèrent avec lui ; à la fin de la prière, avant le salam, il fit le takbir, se prosterna deux fois en étant assis, puis fit le salam (Al-Bukhari 1224, Muslim 570, Al-Muwaṭṭa\' 3, 49).',
+      ar: 'عن ابن بحينة: « ثُمَّ قَامَ فَلَمْ يَجْلِسْ، فَقَامَ النَّاسُ مَعَهُ، فَلَمَّا قَضَى صَلاَتَهُ وَنَظَرْنَا تَسْلِيمَهُ كَبَّرَ قَبْلَ التَّسْلِيمِ فَسَجَدَ سَجْدَتَيْنِ وَهُوَ جَالِسٌ ثُمَّ سَلَّمَ » (البخاري 1224، مسلم 570، الموطأ 3، 49).',
+      en: 'Ibn Buhayna: he stood up without sitting, and the people stood with him; at the end of the prayer, before the salam, he said the takbir, prostrated twice while sitting, then said the salam (Al-Bukhari 1224, Muslim 570, Al-Muwatta\' 3, 49).',
     },
     reference: {
       courseSlug: 'bases-fiqh-ibadat-salat',
-      lessonId: '021-sujud-sahw',
+      lessonId: '016-sujood-sahw',
     },
     points: 15,
     tags: ['salat', 'sujud-sahw', 'tashahhud', 'oubli'],
@@ -340,13 +341,13 @@ const questions: Question[] = [
     ],
     correctAnswer: 0, // 1 rak'a
     explanation: {
-      fr: 'Le minimum du Witr est 1 rak\'a. Le Prophète ﷺ a dit : « Le Witr est une rak\'a à la fin de la nuit. » [Muslim 752]. On peut aussi prier 3, 5, 7, 9 ou 11 rak\'at.',
-      ar: 'أقل الوتر ركعة واحدة. قال النبي ﷺ: «الوتر ركعة من آخر الليل» [مسلم ٧٥٢]. ويجوز صلاته ٣ أو ٥ أو ٧ أو ٩ أو ١١ ركعة.',
-      en: 'The minimum Witr is 1 rak\'a. The Prophet ﷺ said: "Witr is one rak\'a at the end of the night." [Muslim 752]. One can also pray 3, 5, 7, 9, or 11 rak\'at.',
+      fr: 'Le Prophète ﷺ a dit : « Le Witr est une rak\'a à la fin de la nuit » (Muslim 752), et : « Faites du Witr la dernière de vos prières de la nuit » (Al-Bukhari 998).',
+      ar: 'قال النبي ﷺ: « الْوِتْرُ رَكْعَةٌ مِنْ آخِرِ اللَّيْلِ » (مسلم 752)، وقال: « اجْعَلُوا آخِرَ صَلاَتِكُمْ بِاللَّيْلِ وِتْرًا » (البخاري 998).',
+      en: 'The Prophet ﷺ said: "Witr is one rak\'a at the end of the night" (Muslim 752), and: "Make Witr the last of your prayers at night" (Al-Bukhari 998).',
     },
     reference: {
       courseSlug: 'bases-fiqh-ibadat-salat',
-      lessonId: '024-salat-witr',
+      lessonId: '028-salat-nawafil',
     },
     points: 15,
     tags: ['salat', 'witr', 'nawafil'],
@@ -368,13 +369,13 @@ const questions: Question[] = [
     ],
     correctAnswer: 1, // b - 3 rak'at
     explanation: {
-      fr: 'Maghrib = 3 rak\'at. C\'est la seule prière obligatoire impaire. Rappel : Fajr = 2, Dhuhr = 4, Asr = 4, Isha = 4. Total = 17 rak\'at/jour.',
-      ar: 'المغرب = ٣ ركعات. وهي الصلاة الفرض الوحيدة الوترية. تذكّر: الفجر = ٢، الظهر = ٤، العصر = ٤، العشاء = ٤. المجموع = ١٧ ركعة/يوم.',
-      en: 'Maghrib = 3 rak\'at. It\'s the only odd obligatory prayer. Reminder: Fajr = 2, Dhuhr = 4, Asr = 4, Isha = 4. Total = 17 rak\'at/day.',
+      fr: 'Même en voyage, le Prophète ﷺ priait le Maghrib en trois rak\'at, puis l\'Isha en deux (Al-Bukhari 1091).',
+      ar: 'حتى في السفر كان النبي ﷺ يصلي المغرب « فَيُصَلِّيهَا ثَلاَثًا ثُمَّ يُسَلِّمُ »، ثم « حَتَّى يُقِيمَ الْعِشَاءَ فَيُصَلِّيَهَا رَكْعَتَيْنِ » (البخاري 1091).',
+      en: 'Even when travelling, the Prophet ﷺ prayed Maghrib in three rak\'at, then Isha in two (Al-Bukhari 1091).',
     },
     reference: {
-      courseSlug: 'bases-fiqh-ibadat-salat',
-      lessonId: '011-intro-salat',
+      courseSlug: 'bases-fiqh-salawat-khassa',
+      lessonId: '019-salat-musafir',
     },
     points: 10,
     tags: ['salat', 'rakat', 'maghrib'],
@@ -384,28 +385,28 @@ const questions: Question[] = [
     type: 'single',
     difficulty: 'medium',
     question: {
-      fr: 'Qui peut conduire la prière comme imam parmi les suivants ?',
-      ar: 'من يصلح إماماً للصلاة من الآتي؟',
-      en: 'Who among the following can lead the prayer as imam?',
+      fr: 'En voyage, comment Ibn \'Umar priait-il derrière un imam qui priait la prière complète ?',
+      ar: 'كيف كان ابن عمر يصلي في سفره خلف إمام يُتمّ الصلاة؟',
+      en: 'While travelling, how did Ibn \'Umar pray behind an imam who prayed the full prayer?',
     },
     options: [
-      { id: 'a', text: { fr: 'Un enfant non pubère qui sait lire le Coran (pour prière surérogatoire)', ar: 'طفل غير بالغ يحسن قراءة القرآن (للنافلة)', en: 'A non-pubescent child who can read Quran (for voluntary prayer)' } },
-      { id: 'b', text: { fr: 'Une personne qui ne parle pas arabe mais connaît la Fatiha', ar: 'شخص لا يتكلم العربية لكنه يحفظ الفاتحة', en: 'A person who doesn\'t speak Arabic but knows Al-Fatiha' } },
-      { id: 'c', text: { fr: 'Un voyageur dirigeant des résidents', ar: 'مسافر يؤم مقيمين', en: 'A traveler leading residents' } },
-      { id: 'd', text: { fr: 'Toutes les réponses sont possibles', ar: 'جميع الإجابات صحيحة', en: 'All answers are possible' } },
+      { id: 'a', text: { fr: 'Il raccourcissait à deux rak\'at malgré l\'imam', ar: 'يقصر ركعتين وإن أتمّ الإمام', en: 'He shortened to two rak\'at despite the imam' } },
+      { id: 'b', text: { fr: 'Il priait comme l\'imam (quatre rak\'at), et deux quand il priait seul', ar: 'يصلي بصلاة الإمام أربعًا، وركعتين إذا صلى وحده', en: 'He prayed like the imam (four rak\'at), and two when praying alone' } },
+      { id: 'c', text: { fr: 'Il ne priait jamais derrière l\'imam', ar: 'لا يصلي خلف الإمام أبدًا', en: 'He never prayed behind the imam' } },
+      { id: 'd', text: { fr: 'Il priait trois rak\'at', ar: 'يصلي ثلاث ركعات', en: 'He prayed three rak\'at' } },
     ],
-    correctAnswer: 3, // Toutes sont possibles
+    correctAnswer: 1,
     explanation: {
-      fr: 'Toutes ces situations sont permises : un enfant peut diriger une prière surérogatoire, un non-arabophone qui connaît les formules requises peut être imam, et un voyageur peut diriger des résidents (qui complètent ensuite leur prière).',
-      ar: 'جميع هذه الحالات جائزة: يجوز للطفل إمامة النافلة، ويجوز لغير العربي إذا يحسن الفاتحة، ويجوز للمسافر إمامة المقيمين (يكملون صلاتهم بعده).',
-      en: 'All these situations are allowed: a child can lead voluntary prayer, a non-Arabic speaker who knows the required formulas can be imam, and a traveler can lead residents (who then complete their prayer).',
+      fr: 'Ibn \'Umar séjourna dix nuits à La Mecque en raccourcissant, sauf quand il priait avec l\'imam : il priait alors comme lui (Al-Muwaṭṭa\' 9, 19). À Mina, il priait quatre rak\'at derrière l\'imam, et deux quand il priait seul (Al-Muwaṭṭa\' 9, 23).',
+      ar: 'عن نافع « أَنَّ ابْنَ عُمَرَ، أَقَامَ بِمَكَّةَ عَشْرَ لَيَالٍ يَقْصُرُ الصَّلاَةَ إِلاَّ أَنْ يُصَلِّيَهَا مَعَ الإِمَامِ فَيُصَلِّيهَا بِصَلاَتِهِ » (الموطأ 9، 19)، و« كَانَ يُصَلِّي وَرَاءَ الإِمَامِ بِمِنًى أَرْبَعًا فَإِذَا صَلَّى لِنَفْسِهِ صَلَّى رَكْعَتَيْنِ » (الموطأ 9، 23).',
+      en: 'Ibn \'Umar stayed ten nights in Mecca shortening the prayer, except when he prayed with the imam: he then prayed as the imam did (Al-Muwatta\' 9, 19). At Mina, he prayed four rak\'at behind the imam, and two when praying alone (Al-Muwatta\' 9, 23).',
     },
     reference: {
-      courseSlug: 'bases-fiqh-ibadat-salat',
-      lessonId: '019-conditions-imam',
+      courseSlug: 'bases-fiqh-salawat-khassa',
+      lessonId: '019-salat-musafir',
     },
     points: 15,
-    tags: ['salat', 'imam', 'jamaa'],
+    tags: ['salat', 'imam', 'voyage'],
   },
   {
     id: 'salat-q015',
@@ -422,13 +423,13 @@ const questions: Question[] = [
     ],
     correctAnswer: true,
     explanation: {
-      fr: 'Le raccourcissement (qasr) est une facilité pour le voyageur. Dhuhr, Asr et Isha passent de 4 à 2 rak\'at. Fajr (2) et Maghrib (3) ne changent pas. Allah dit : « Si vous voyagez, nulle faute à vous de raccourcir la prière. » [4:101]',
-      ar: 'القصر رخصة للمسافر. تصبح الظهر والعصر والعشاء ركعتين بدلاً من أربع. الفجر (٢) والمغرب (٣) لا يتغيران. قال تعالى: «وَإِذَا ضَرَبْتُمْ فِي الْأَرْضِ فَلَيْسَ عَلَيْكُمْ جُنَاحٌ أَن تَقْصُرُوا مِنَ الصَّلَاةِ» [٤:١٠١]',
-      en: 'Shortening (qasr) is a concession for travelers. Dhuhr, Asr and Isha are reduced from 4 to 2 rak\'at. Fajr (2) and Maghrib (3) do not change. Allah says: "When you travel, there is no blame on you if you shorten the prayer." [4:101]',
+      fr: '« Et quand vous parcourez la terre, ce n\'est pas un péché pour vous de raccourcir la Salât » (An-Nisa : 101). Ibn \'Umar : « J\'ai accompagné le Messager d\'Allah ﷺ : en voyage, il ne dépassait pas deux rak\'at » (Al-Bukhari 1102). Le Maghrib reste à trois rak\'at (Al-Bukhari 1091).',
+      ar: '﴿ وَإِذَا ضَرَبْتُمْ فِي الْأَرْضِ فَلَيْسَ عَلَيْكُمْ جُنَاحٌ أَنْ تَقْصُرُوا مِنَ الصَّلَاةِ ﴾ (النساء: 101). وقال ابن عمر: « صَحِبْتُ رَسُولَ اللَّهِ ﷺ فَكَانَ لاَ يَزِيدُ فِي السَّفَرِ عَلَى رَكْعَتَيْنِ » (البخاري 1102). وتبقى المغرب ثلاثًا (البخاري 1091).',
+      en: '"And when you travel throughout the land, there is no blame upon you for shortening the prayer" (An-Nisa: 101). Ibn \'Umar: "I accompanied the Messenger of Allah ﷺ: when travelling, he did not exceed two rak\'at" (Al-Bukhari 1102). Maghrib remains three rak\'at (Al-Bukhari 1091).',
     },
     reference: {
-      courseSlug: 'bases-fiqh-ibadat-salat',
-      lessonId: '027-salat-voyage',
+      courseSlug: 'bases-fiqh-salawat-khassa',
+      lessonId: '019-salat-musafir',
     },
     points: 15,
     tags: ['salat', 'voyage', 'qasr'],
@@ -440,25 +441,25 @@ const questions: Question[] = [
     type: 'single',
     difficulty: 'hard',
     question: {
-      fr: 'Selon le hadith du « mal priant » (Hadith al-Musi\' fi Salatihi), quel élément a été spécifiquement mentionné comme obligatoire ?',
-      ar: 'حسب حديث المسيء صلاته، ما الذي ذُكر بشكل خاص كواجب؟',
-      en: 'According to the hadith of the "one who prayed badly" (Hadith al-Musi\' fi Salatihi), what was specifically mentioned as obligatory?',
+      fr: 'Selon le hadith de « celui qui a mal prié », qu\'a enseigné le Prophète ﷺ pour chaque position ?',
+      ar: 'في حديث المسيء صلاته، ماذا علّم النبي ﷺ في كل ركن؟',
+      en: 'According to the hadith of "the one who prayed badly", what did the Prophet ﷺ teach for each position?',
     },
     options: [
       { id: 'a', text: { fr: 'La récitation du Tashahhud', ar: 'قراءة التشهد', en: 'Reciting the Tashahhud' } },
-      { id: 'b', text: { fr: 'La Tuma\'nina (quiétude/immobilité) dans chaque position', ar: 'الطمأنينة في كل ركن', en: 'Tuma\'nina (tranquility/stillness) in each position' } },
+      { id: 'b', text: { fr: 'La Tuma\'nina (être tranquille) dans chaque position', ar: 'الطمأنينة في كل ركن', en: 'Tuma\'nina (being at rest) in each position' } },
       { id: 'c', text: { fr: 'La récitation d\'une sourate après la Fatiha', ar: 'قراءة سورة بعد الفاتحة', en: 'Reciting a surah after Al-Fatiha' } },
       { id: 'd', text: { fr: 'Le Qunut dans le Witr', ar: 'القنوت في الوتر', en: 'Qunut in Witr' } },
     ],
     correctAnswer: 1, // La Tuma'nina
     explanation: {
-      fr: 'Dans ce hadith célèbre [Bukhari 757], le Prophète ﷺ a enseigné à un homme qui priait vite qu\'il devait observer la Tuma\'nina (quiétude, immobilité) dans chaque position : debout, incliné, prosterné. C\'est un pilier de la prière.',
-      ar: 'في هذا الحديث الشهير [البخاري ٧٥٧]، علّم النبي ﷺ رجلاً كان يسرع في صلاته أنه يجب الطمأنينة في كل ركن: قائماً وراكعاً وساجداً. وهي ركن من أركان الصلاة.',
-      en: 'In this famous hadith [Bukhari 757], the Prophet ﷺ taught a man who prayed hastily that he must observe Tuma\'nina (stillness) in each position: standing, bowing, prostrating. It is a pillar of prayer.',
+      fr: 'À l\'homme qui priait vite, le Prophète ﷺ dit : « Retourne prier, car tu n\'as pas prié », puis lui enseigna d\'être tranquille dans l\'inclinaison, la prosternation et l\'assise (Al-Bukhari 757).',
+      ar: 'قال النبي ﷺ للرجل الذي أسرع في صلاته: « ارْجِعْ فَصَلِّ، فَإِنَّكَ لَمْ تُصَلِّ »، ثم علّمه: « ثُمَّ ارْكَعْ حَتَّى تَطْمَئِنَّ رَاكِعًا، ثُمَّ ارْفَعْ حَتَّى تَعْتَدِلَ قَائِمًا، ثُمَّ اسْجُدْ حَتَّى تَطْمَئِنَّ سَاجِدًا، ثُمَّ ارْفَعْ حَتَّى تَطْمَئِنَّ جَالِسًا » (البخاري 757).',
+      en: 'To the man who prayed hastily, the Prophet ﷺ said: "Go back and pray, for you have not prayed", then taught him to be at rest in bowing, prostration and sitting (Al-Bukhari 757).',
     },
     reference: {
       courseSlug: 'bases-fiqh-ibadat-salat',
-      lessonId: '013-piliers-salat',
+      lessonId: '013-salat-pillars',
     },
     points: 20,
     tags: ['salat', 'tumanina', 'hadith', 'piliers'],
@@ -468,25 +469,25 @@ const questions: Question[] = [
     type: 'single',
     difficulty: 'hard',
     question: {
-      fr: 'Lequel de ces actes N\'ANNULE PAS la prière ?',
-      ar: 'أيٌّ من هذه الأفعال لا يُبطل الصلاة؟',
-      en: 'Which of these actions does NOT invalidate the prayer?',
+      fr: 'Que dit le Prophète ﷺ des paroles des gens dans la prière ?',
+      ar: 'ماذا قال النبي ﷺ عن كلام الناس في الصلاة؟',
+      en: 'What did the Prophet ﷺ say about people\'s speech in prayer?',
     },
     options: [
-      { id: 'a', text: { fr: 'Parler volontairement de choses étrangères à la prière', ar: 'الكلام العمد بغير ذكر الصلاة', en: 'Speaking intentionally about non-prayer matters' } },
-      { id: 'b', text: { fr: 'Manger ou boire intentionnellement', ar: 'الأكل أو الشرب عمداً', en: 'Eating or drinking intentionally' } },
-      { id: 'c', text: { fr: 'Tousser involontairement', ar: 'السعال غير المتعمد', en: 'Coughing involuntarily' } },
-      { id: 'd', text: { fr: 'Rire aux éclats (qahqaha)', ar: 'القهقهة', en: 'Laughing out loud (qahqaha)' } },
+      { id: 'a', text: { fr: 'On peut parler si on en a besoin', ar: 'يجوز الكلام للحاجة', en: 'One may speak if needed' } },
+      { id: 'b', text: { fr: 'Elles n\'y conviennent pas : la prière n\'est que glorification, takbir et récitation du Coran', ar: 'لا يصلح فيها شيء من كلام الناس، إنما هي التسبيح والتكبير وقراءة القرآن', en: 'They have no place in it: prayer is only glorification, takbir and recitation of the Qur\'an' } },
+      { id: 'c', text: { fr: 'On peut rendre le salut à voix haute', ar: 'يجوز رد السلام بالكلام', en: 'One may return a greeting aloud' } },
+      { id: 'd', text: { fr: 'On peut parler à voix basse', ar: 'يجوز الكلام بصوت خافت', en: 'One may speak in a low voice' } },
     ],
-    correctAnswer: 2, // c - Tousser involontairement
+    correctAnswer: 1,
     explanation: {
-      fr: 'Tousser involontairement ne fait pas partie des annulatifs de la prière. Par contre, parler volontairement, manger/boire, et rire aux éclats annulent la prière.',
-      ar: 'السعال غير المتعمد ليس من مبطلات الصلاة. أما الكلام العمد والأكل والشرب والقهقهة فتبطل الصلاة.',
-      en: 'Involuntary coughing is not among the prayer invalidators. However, speaking intentionally, eating/drinking, and laughing out loud do invalidate prayer.',
+      fr: 'Le Prophète ﷺ dit à Mu\'awiya ibn al-Hakam : « Cette prière ne convient à rien des paroles des gens ; elle n\'est que glorification, takbir et récitation du Coran » (Muslim 537). Pour signaler une erreur : « Le tasbih est pour les hommes, et le battement des mains pour les femmes » (Al-Bukhari 1203).',
+      ar: 'قال النبي ﷺ لمعاوية بن الحكم: « إِنَّ هَذِهِ الصَّلاَةَ لاَ يَصْلُحُ فِيهَا شَىْءٌ مِنْ كَلاَمِ النَّاسِ إِنَّمَا هُوَ التَّسْبِيحُ وَالتَّكْبِيرُ وَقِرَاءَةُ الْقُرْآنِ » (مسلم 537). وللتنبيه على الخطأ: « التَّسْبِيحُ لِلرِّجَالِ وَالتَّصْفِيقُ لِلنِّسَاءِ » (البخاري 1203).',
+      en: 'The Prophet ﷺ said to Mu\'awiya ibn al-Hakam: "Nothing of people\'s speech is fitting in this prayer; it is only glorification, takbir and recitation of the Qur\'an" (Muslim 537). To point out a mistake: "Tasbih is for men, and clapping is for women" (Al-Bukhari 1203).',
     },
     reference: {
       courseSlug: 'bases-fiqh-ibadat-salat',
-      lessonId: '016-annulatifs-salat',
+      lessonId: '015-salat-sunan-nullifiers',
     },
     points: 15,
     tags: ['salat', 'mubtilat', 'annulatifs'],
@@ -506,15 +507,15 @@ const questions: Question[] = [
       { id: 'c', text: { fr: 'Se baser sur le nombre le plus bas (3), compléter et faire sujud al-sahw', ar: 'البناء على الأقل (٣) والإتمام والسجود للسهو', en: 'Base on the lower number (3), complete and do sujud al-sahw' } },
       { id: 'd', text: { fr: 'Continuer sans rien faire de plus', ar: 'الاستمرار دون شيء', en: 'Continue without doing anything more' } },
     ],
-    correctAnswer: 2, // Se baser sur le minimum (yaqin)
+    correctAnswer: 2, // Se baser sur le certain
     explanation: {
-      fr: 'On se base sur le certain (yaqin), c\'est-à-dire le nombre minimum dont on est sûr. Le Prophète ﷺ a dit : « S\'il doute dans sa prière, qu\'il se base sur ce dont il est certain. » [Muslim 571]. Il prie donc la 4ème puis fait sujud al-sahw.',
-      ar: 'يبني على اليقين وهو الأقل الذي يتأكد منه. قال النبي ﷺ: «إذا شك أحدكم في صلاته فليتحر الصواب» [مسلم ٥٧١]. فيصلي الركعة الرابعة ثم يسجد للسهو.',
-      en: 'One bases on certainty (yaqin), meaning the minimum number one is sure of. The Prophet ﷺ said: "If one of you doubts in his prayer, let him seek what is correct." [Muslim 571]. So he prays the 4th rak\'a then performs sujud al-sahw.',
+      fr: 'Le Prophète ﷺ a dit : « Quand l\'un de vous doute dans sa prière et ne sait pas combien il a prié, trois ou quatre, qu\'il rejette le doute et se base sur ce dont il est certain, puis qu\'il se prosterne deux fois avant de faire le salam » (Muslim 571). Ibn \'Umar disait de même : prier ce que l\'on pense avoir oublié, puis les deux prosternations (Al-Muwaṭṭa\' 3, 46).',
+      ar: 'قال النبي ﷺ: « إِذَا شَكَّ أَحَدُكُمْ فِي صَلاَتِهِ فَلَمْ يَدْرِ كَمْ صَلَّى ثَلاَثًا أَمْ أَرْبَعًا فَلْيَطْرَحِ الشَّكَّ وَلْيَبْنِ عَلَى مَا اسْتَيْقَنَ ثُمَّ يَسْجُدُ سَجْدَتَيْنِ قَبْلَ أَنْ يُسَلِّمَ » (مسلم 571). وكذلك قال ابن عمر: يصلي ما ظنّ أنه نسيه ثم يسجد سجدتي السهو (الموطأ 3، 46).',
+      en: 'The Prophet ﷺ said: "When one of you doubts in his prayer and does not know how much he has prayed, three or four, let him cast aside the doubt and build on what he is certain of, then prostrate twice before saying the salam" (Muslim 571). Ibn \'Umar said likewise: pray what one thinks one has forgotten, then the two prostrations (Al-Muwatta\' 3, 46).',
     },
     reference: {
       courseSlug: 'bases-fiqh-ibadat-salat',
-      lessonId: '021-sujud-sahw',
+      lessonId: '016-sujood-sahw',
     },
     points: 20,
     tags: ['salat', 'doute', 'sujud-sahw', 'yaqin'],
@@ -524,53 +525,53 @@ const questions: Question[] = [
     type: 'single',
     difficulty: 'hard',
     question: {
-      fr: 'Quand le Sujud al-Sahw se fait-il APRÈS le salam (selon l\'école hanbalite) ?',
-      ar: 'متى يكون سجود السهو بعد السلام (عند الحنابلة)؟',
-      en: 'When is Sujud al-Sahw done AFTER the salam (according to the Hanbali school)?',
+      fr: 'Selon l\'imam Mālik, quand fait-on les deux prosternations de l\'oubli APRÈS le salam ?',
+      ar: 'متى يكون سجود السهو بعد السلام عند الإمام مالك؟',
+      en: 'According to Imam Malik, when are the two prostrations of forgetfulness done AFTER the salam?',
     },
     options: [
       { id: 'a', text: { fr: 'En cas d\'ajout (زيادة) dans la prière', ar: 'في حالة الزيادة في الصلاة', en: 'In case of addition (ziyada) in the prayer' } },
-      { id: 'b', text: { fr: 'En cas d\'omission d\'un pilier', ar: 'في حالة ترك ركن', en: 'In case of omitting a pillar' } },
+      { id: 'b', text: { fr: 'En cas de manque dans la prière', ar: 'في حالة النقص في الصلاة', en: 'In case of something missing in the prayer' } },
       { id: 'c', text: { fr: 'Toujours', ar: 'دائماً', en: 'Always' } },
       { id: 'd', text: { fr: 'Jamais, c\'est toujours avant', ar: 'أبداً، دائماً قبل السلام', en: 'Never, it\'s always before' } },
     ],
     correctAnswer: 0, // En cas d'ajout
     explanation: {
-      fr: 'Selon les hanbalites : en cas d\'ajout (ex: 5 rak\'at au lieu de 4), on fait sujud après le salam. En cas d\'omission, on le fait avant le salam. C\'est basé sur différentes pratiques du Prophète ﷺ. Les malikites inversent cette règle.',
-      ar: 'عند الحنابلة: في حالة الزيادة (مثل: ٥ ركعات بدل ٤) يسجد بعد السلام. في حالة النقص يسجد قبله. وهذا مبني على أحاديث مختلفة. والمالكية يعكسون هذه القاعدة.',
-      en: 'According to Hanbalis: in case of addition (e.g., 5 rak\'at instead of 4), one prostrates after salam. In case of omission, before salam. This is based on different practices of the Prophet ﷺ. Malikis reverse this rule.',
+      fr: 'Mālik : « Tout oubli qui est un manque dans la prière, sa prosternation est avant le salam ; et tout oubli qui est un ajout dans la prière, sa prosternation est après le salam » (Al-Muwaṭṭa\' 3, 44). Le Prophète ﷺ pria cinq rak\'at et se prosterna après le salam (Al-Bukhari 1226) ; il oublia le premier tashahhud et se prosterna avant (Al-Bukhari 1224).',
+      ar: 'قال مالك: « كُلُّ سَهْوٍ كَانَ نُقْصَانًا مِنَ الصَّلاَةِ فَإِنَّ سُجُودَهُ قَبْلَ السَّلاَمِ وَكُلُّ سَهْوٍ كَانَ زِيَادَةً فِي الصَّلاَةِ فَإِنَّ سُجُودَهُ بَعْدَ السَّلاَمِ » (الموطأ 3، 44). وصلّى النبي ﷺ خمسًا فسجد بعد السلام (البخاري 1226)، ونسي التشهد الأول فسجد قبله (البخاري 1224).',
+      en: 'Malik: "Every forgetfulness that is a deficiency in the prayer, its prostration is before the salam; and every forgetfulness that is an addition in the prayer, its prostration is after the salam" (Al-Muwatta\' 3, 44). The Prophet ﷺ prayed five rak\'at and prostrated after the salam (Al-Bukhari 1226); he forgot the first tashahhud and prostrated before it (Al-Bukhari 1224).',
     },
     reference: {
       courseSlug: 'bases-fiqh-ibadat-salat',
-      lessonId: '021-sujud-sahw',
+      lessonId: '016-sujood-sahw',
     },
     points: 20,
-    tags: ['salat', 'sujud-sahw', 'hanbali', 'fiqh-compare'],
+    tags: ['salat', 'sujud-sahw', 'maliki'],
   },
   {
     id: 'salat-q020',
     type: 'single',
     difficulty: 'hard',
     question: {
-      fr: 'Un retardataire (masbuq) arrive alors que l\'imam est en ruku\'. Que compte-t-il ?',
-      ar: 'مسبوق أدرك الإمام في الركوع، ماذا يُحسب له؟',
-      en: 'A latecomer (masbuq) arrives while the imam is in ruku\'. What does he count?',
+      fr: 'Selon Ibn \'Umar, que manque le retardataire qui n\'a pas rattrapé l\'inclinaison (ruku\') avec l\'imam ?',
+      ar: 'عند ابن عمر، ماذا يفوت المسبوق الذي لم يدرك الركوع مع الإمام؟',
+      en: 'According to Ibn \'Umar, what does the latecomer miss who did not catch the bowing (ruku\') with the imam?',
     },
     options: [
-      { id: 'a', text: { fr: 'Il a raté la rak\'a complète', ar: 'فاتته الركعة كاملة', en: 'He missed the complete rak\'a' } },
-      { id: 'b', text: { fr: 'Il a attrapé la rak\'a s\'il fait le ruku\' avec l\'imam', ar: 'أدرك الركعة إذا ركع مع الإمام', en: 'He caught the rak\'a if he bows with the imam' } },
-      { id: 'c', text: { fr: 'Il doit attendre la rak\'a suivante', ar: 'ينتظر الركعة التالية', en: 'He must wait for the next rak\'a' } },
-      { id: 'd', text: { fr: 'Cela dépend s\'il a récité la Fatiha', ar: 'يعتمد على قراءته الفاتحة', en: 'It depends on whether he recited Al-Fatiha' } },
+      { id: 'a', text: { fr: 'Rien : la rak\'a lui est comptée', ar: 'لا شيء: تُحسب له الركعة', en: 'Nothing: the rak\'a counts for him' } },
+      { id: 'b', text: { fr: 'Il a manqué la rak\'a, qu\'il complète après le salam de l\'imam', ar: 'فاتته الركعة فيقضيها بعد سلام الإمام', en: 'He has missed the rak\'a, which he completes after the imam\'s salam' } },
+      { id: 'c', text: { fr: 'Il doit recommencer toute la prière', ar: 'يعيد الصلاة كلها', en: 'He must restart the whole prayer' } },
+      { id: 'd', text: { fr: 'Il est dispensé de compléter', ar: 'لا يلزمه القضاء', en: 'He is exempt from completing' } },
     ],
-    correctAnswer: 1, // Il attrape la rak'a
+    correctAnswer: 1,
     explanation: {
-      fr: 'Selon la majorité des savants, celui qui attrape le ruku\' avec l\'imam a attrapé la rak\'a complète, basé sur le hadith : « Celui qui attrape le ruku\', a attrapé la rak\'a. » [Abu Dawud, hasan]. La Fatiha tombe pour lui car il est ma\'mum.',
-      ar: 'عند جمهور العلماء، من أدرك الركوع مع الإمام فقد أدرك الركعة، بناءً على الحديث: «من أدرك الركوع فقد أدرك الركعة» [أبو داود، حسن]. وتسقط عنه الفاتحة لأنه مأموم.',
-      en: 'According to the majority of scholars, whoever catches the ruku\' with the imam has caught the complete rak\'a, based on the hadith: "Whoever catches the ruku\' has caught the rak\'a." [Abu Dawud, hasan]. Al-Fatiha is waived for him as a follower.',
+      fr: 'Ibn \'Umar disait : « Si l\'inclinaison t\'a échappé, la prosternation t\'a échappé » (Al-Muwaṭṭa\' 1, 16). Et le Prophète ﷺ a dit : « Ce que vous attrapez, priez-le, et ce que vous avez manqué, complétez-le » (Al-Bukhari 636).',
+      ar: 'كان ابن عمر يقول: « إِذَا فَاتَتْكَ الرَّكْعَةُ فَقَدْ فَاتَتْكَ السَّجْدَةُ » (الموطأ 1، 16). وقال النبي ﷺ: « فَمَا أَدْرَكْتُمْ فَصَلُّوا وَمَا فَاتَكُمْ فَأَتِمُّوا » (البخاري 636).',
+      en: 'Ibn \'Umar used to say: "If the bowing has escaped you, the prostration has escaped you" (Al-Muwatta\' 1, 16). And the Prophet ﷺ said: "Pray what you catch, and complete what you have missed" (Al-Bukhari 636).',
     },
     reference: {
       courseSlug: 'bases-fiqh-ibadat-salat',
-      lessonId: '020-suivre-imam',
+      lessonId: '017-salat-masbuq',
     },
     points: 20,
     tags: ['salat', 'masbuq', 'jamaa', 'ruku'],
@@ -592,9 +593,9 @@ export const quizSalatModule: Quiz = {
     en: 'Salat Module Quiz',
   },
   description: {
-    fr: 'Testez vos connaissances sur la prière : conditions, piliers, obligations, sunnas, annulatifs et cas particuliers.',
-    ar: 'اختبر معلوماتك عن الصلاة: شروطها وأركانها وواجباتها وسننها ومبطلاتها والحالات الخاصة.',
-    en: 'Test your knowledge on prayer: conditions, pillars, obligations, sunnas, invalidators and special cases.',
+    fr: 'Testez vos connaissances sur la prière : conditions, piliers, transitions, oubli, retardataire et prière du voyageur.',
+    ar: 'اختبر معلوماتك عن الصلاة: شروطها وأركانها والانتقالات والسهو والمسبوق وصلاة المسافر.',
+    en: 'Test your knowledge on prayer: conditions, pillars, transitions, forgetfulness, the latecomer and the traveller\'s prayer.',
   },
   instructions: {
     fr: 'Ce quiz contient 20 questions de difficulté variée. Lisez chaque question attentivement. Vous avez le droit à 2 tentatives. Bonne chance !',
@@ -611,8 +612,8 @@ export const quizSalatModule: Quiz = {
   showCorrectAnswer: true,
   questions,
   createdAt: '2026-01-30',
-  updatedAt: '2026-01-30',
-  version: '1.0.0',
+  updatedAt: '2026-12-07',
+  version: '1.1.0',
 };
 
 export default quizSalatModule;
