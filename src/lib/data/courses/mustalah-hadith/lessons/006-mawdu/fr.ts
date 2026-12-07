@@ -1,180 +1,282 @@
 /**
  * Mustalah al-Hadith - Leçon 006: الأحاديث الموضوعة
  * Les Hadiths Fabriqués
- * Contenu en Français
+ * Contenu en Français — traduction de la version arabe de référence
  */
 
-export const content = `# 🚨 الأحاديث الموضوعة — Les hadiths fabriqués
+export const content = `# 🚨 الأحاديث الموضوعة — Les mensonges attribués au Prophète ﷺ
+
+> **« Celui qui ment sur moi délibérément, qu'il prenne place en Enfer. »**
+>
+> — **[Al-Bukhari 110]** — hadith mutawatir, l'exemple qu'Ibn as-Salah donne du mutawatir
+
+---
+
+## 📖 Introduction
+
+Le **hadith mawdu'** est une parole fabriquée par un homme, qu'il a ensuite habillée d'un isnad et attribuée mensongèrement au Prophète ﷺ. Connaître ce chapitre, c'est **monter la garde autour de la religion** : on reconnaît l'intrus, et on le rejette.
+
+---
+
+## 📚 Définition et vocabulaire
+
+### 🔷 Qu'est-ce que le mawdu' ?
+
+> **« Sache que le hadith fabriqué est le pire des hadiths faibles. Il n'est permis à personne qui connaît son état de le rapporter, dans quelque sens que ce soit, sans dire en même temps qu'il est fabriqué. »**
+>
+> — **Ibn as-Salah, Ma'rifat anwa' 'ulum al-hadith**
+
+| Terme | Sens |
+|-------|------|
+| **Al-mawdu'** | Le hadith mensonger attribué au Prophète ﷺ |
+| **Al-mukhtalaq, al-masnu'** | Ses autres noms ; Ibn as-Salah intitule ce chapitre : **« C'est l'inventé, le fabriqué »** |
+| **Al-batil** | Ce qui n'est pas authentique |
+| **La asla lahu** | On ne lui connaît pas de chaîne |
+
+### 📌 Sa place parmi les hadiths rejetés
+
+Ibn Hajar écrit dans la Nukhba : **« La critique porte soit sur le mensonge du transmetteur, soit sur le soupçon de mensonge, soit sur l'énormité de ses erreurs… Le premier est le mawdu', le deuxième le matruk, le troisième le munkar selon un avis. »**
+
+| Degré | Sa cause | Statut |
+|-------|----------|--------|
+| **Sahih** | Toutes les conditions | ✅ |
+| **Hasan** | Une précision moindre | ✅ |
+| **Da'if** | Une condition manque | ⚠️ |
+| **Munkar, matruk** | Erreurs énormes, soupçon de mensonge | ⚠️⚠️ |
+| **Mawdu'** | Le mensonge du transmetteur | ❌ **Le pire des hadiths faibles** |
+
+---
+
+## 🕵️ Comment reconnaître le mawdu' ?
+
+### 🔷 La règle d'Ibn as-Salah
+
+> **« On reconnaît qu'un hadith est fabriqué à l'aveu de celui qui l'a fabriqué, ou à ce qui équivaut à son aveu. Les savants comprennent aussi la fabrication à un indice tiré de l'état du transmetteur ou de ce qui est rapporté : des hadiths longs ont été fabriqués, dont la pauvreté des mots et des sens témoigne de la fabrication. »**
+>
+> — **Ibn as-Salah, Ma'rifat anwa' 'ulum al-hadith**
+
+### 🔷 Les signes dans l'isnad
+
+| Signe | Sens |
+|-------|------|
+| **L'aveu du fabricateur** | Il reconnaît avoir inventé |
+| **Un transmetteur menteur** | Ibn Hajar : le hadith de celui qu'on critique pour **son mensonge** s'appelle le mawdu' |
+| **Aucune chaîne** | Une phrase qui circule sans qu'on lui connaisse de chaîne |
+
+### 🔷 Les signes dans le texte
+
+| Signe | Sens |
+|-------|------|
+| **La pauvreté des mots** | Elle n'a pas la lumière de la parole prophétique |
+| **La pauvreté du sens** | Un sens absurde ou confus |
+| **Un indice dans ce qui est rapporté** | Ce dont le contexte même témoigne de la fabrication |
+
+### 📌 Le regard du critique
+
+> **Ar-Rabi' ibn Khuthaym a dit : « Il y a des hadiths qui ont une lumière comme la lumière du jour, à laquelle nous les reconnaissons ; et il y a des hadiths qui ont une obscurité comme l'obscurité de la nuit, à laquelle nous les reconnaissons. »**
+>
+> — **Al-Hakim, Ma'rifat 'ulum al-hadith** (avec sa chaîne jusqu'à Waki', d'après Sufyan, d'après son père, d'après ar-Rabi')
+
+---
+
+## 📊 Les catégories de fabricateurs
+
+Ibn as-Salah écrit : **« Les fabricateurs de hadiths sont de plusieurs sortes. Les plus nuisibles sont des gens rattachés à l'ascèse, qui ont fabriqué des hadiths en espérant, prétendaient-ils, une récompense : les gens ont accepté leurs inventions par confiance en eux et en s'appuyant sur eux. Puis les grands critiques du hadith se sont levés pour mettre à nu leurs défauts et effacer leur honte, louange à Allah. »**
 
 <div class="scene-box">
 
-**🎬 L'aveu de Nuh ibn Abi Maryam**
+**🎭 L'aveu d'un fabricateur**
 
-On demande à Abu 'Isma, Nuh ibn Abi Maryam : « D'où tiens-tu, d'après 'Ikrima, d'après Ibn 'Abbas, ces hadiths sur les mérites du Coran, sourate par sourate ? »
+Ibn as-Salah rapporte qu'on demanda à Abu 'Isma, **Nuh ibn Abi Maryam** : d'où tiens-tu, d'après 'Ikrima, d'après Ibn 'Abbas, ces hadiths sur les mérites du Coran, sourate par sourate ? Il répondit :
 
-Il répond :
-
-> **« J'ai vu les gens se détourner du Coran et s'occuper du fiqh d'Abu Hanifa et des expéditions de Muhammad ibn Ishaq. Alors j'ai fabriqué ces hadiths, en espérant une récompense. »**
-
-*(Rapporté par Ibn as-Salah dans sa Muqaddima)*
-
-Une bonne intention, un mensonge sur le Prophète ﷺ : c'est exactement ce que les savants du hadith ont combattu.
+**« J'ai vu que les gens s'étaient détournés du Coran et s'occupaient du fiqh d'Abu Hanifa et des récits de campagnes de Muhammad ibn Ishaq ; alors j'ai fabriqué ces hadiths pour la récompense. »**
 
 </div>
 
-> **Cette leçon** présente le hadith fabriqué : ce qu'il est, comment les savants le reconnaissent, qui l'a fabriqué et pourquoi, et comment s'en protéger aujourd'hui.
+> 💡 Sa "bonne intention" ne l'a pas excusé : mentir sur le Prophète ﷺ ne devient jamais un acte d'adoration.
 
----
+| Catégorie | Motif | Témoin chez Ibn as-Salah |
+|-----------|-------|--------------------------|
+| **🟡 Ceux qui se rattachent à l'ascèse** | Encourager à l'adoration "pour la récompense" | **Les plus nuisibles** |
+| **🟠 Certains karramites** | Ils ont permis la fabrication pour encourager et effrayer | Rapporté d'Abu Bakr as-Sam'ani |
+| **🔴 Celui qui invente des paroles** | Des paroles de lui qu'il rapporte | **« Il arrive que le fabricateur invente des paroles de lui-même et les rapporte »** |
+| **🔵 Celui qui attribue la parole d'un autre** | Il prend une sagesse et l'attribue au Prophète | **« Il arrive qu'il prenne la parole d'un sage ou d'un autre et l'attribue au Messager d'Allah ﷺ »** |
+| **🟣 Celui qui se trompe** | Sans le vouloir | **« Il arrive que quelqu'un se trompe et tombe dans une apparence de fabrication sans l'avoir voulu »** |
 
-## ⚠️ Les avertissements du Prophète ﷺ
+<div class="scene-box">
 
-<div class="quote-box">
+**⚠️ Une erreur sans intention**
 
-'Ali رضي الله عنه rapporte que le Messager d'Allah ﷺ a dit : **« Ne mentez pas sur moi : celui qui ment sur moi entrera en Enfer. »**
-
-*(Muslim, introduction de son Sahih, n° 1)*
-
-</div>
-
-<div class="quote-box">
-
-Le Messager d'Allah ﷺ a dit : **« Celui qui rapporte de moi un hadith en pensant que c'est un mensonge est l'un des menteurs. »**
-
-*(Muslim, introduction de son Sahih)*
-
-</div>
-
-<div class="quote-box">
-
-Abu Hurayra رضي الله عنه rapporte que le Messager d'Allah ﷺ a dit : **« Il y aura, à la fin de ma communauté, des gens qui vous rapporteront ce que ni vous ni vos pères n'avez entendu. Prenez garde à eux ! »**
-
-*(Muslim, introduction de son Sahih, n° 6)*
+Pour celui qui se trompe, Ibn as-Salah donne l'exemple de **Thabit ibn Musa l'ascète** dans le hadith : "Celui qui prie beaucoup la nuit, son visage devient beau le jour." Un homme pieux, qui ne voulait pas mentir, et pourtant une parole qui n'est pas du Prophète ﷺ s'est mise à circuler en son nom.
 
 </div>
 
 ---
 
-## 📖 Qu'est-ce qu'un hadith fabriqué ?
+## 📚 Exemples
 
-<div class="quote-box">
+### ❌ Des phrases célèbres qui ne sont pas établies
 
-**📜 La définition d'Ibn as-Salah**
+| La phrase | Son jugement |
+|-----------|--------------|
+| "Cherchez la science, même en Chine" | As-Sakhawi, dans al-Maqasid al-Hasana : **« Il est faible par les deux voies ; Ibn Hibban a même dit : il est faux, sans fondement ; et Ibn al-Jawzi l'a mis parmi les hadiths fabriqués »** |
+| "L'amour de la patrie fait partie de la foi" | As-Sakhawi : **« Je ne l'ai pas trouvé »** |
+| "Celui qui prie beaucoup la nuit, son visage devient beau le jour" | L'exemple d'Ibn as-Salah pour l'erreur involontaire |
+| Le long hadith d'Ubayy ibn Ka'b sur les mérites du Coran, sourate par sourate | Cité par Ibn as-Salah comme exemple de hadith fabriqué |
 
-Le mawdu' est **« l'inventé, le fabriqué »**. **« C'est le pire des hadiths faibles. Il n'est permis à personne qui connaît son état de le rapporter, dans quelque sens que ce soit, sans dire en même temps qu'il est fabriqué. »**
+### ⚠️ Des phrases répandues, et ce qui est établi
 
-*(Ibn as-Salah, Muqaddima)*
-
-</div>
-
-Ibn Hajar ajoute : mentir délibérément sur le Prophète ﷺ est **un des grands péchés**, et les savants sont d'accord pour interdire de rapporter un hadith fabriqué **sans dire qu'il l'est**. *(Nuzhat an-Nazar)*
-
----
-
-## 🕵️ Comment les savants le reconnaissent
-
-Ibn as-Salah *(Muqaddima)* :
-
-| Indice | Ce qu'il en dit |
-|--------|-----------------|
-| **L'aveu** | Le fabricateur reconnaît l'avoir inventé, ou ce qui revient à un aveu |
-| **L'état du rapporteur** | Les savants le comprennent parfois à des indices sur celui qui rapporte |
-| **Le texte lui-même** | Des hadiths longs dont **la faiblesse des mots et du sens** prouve qu'ils sont fabriqués |
-
-Il ajoute deux remarques :
-- le fabricateur invente parfois ses propres paroles, et parfois **prend la parole d'un sage** pour l'attribuer au Prophète ﷺ ;
-- le long hadith attribué à Ubayy ibn Ka'b sur les mérites du Coran, sourate par sourate : un chercheur a remonté sa source **jusqu'à celui qui a avoué l'avoir fabriqué avec d'autres**.
+| La formulation répandue | Ce qui est établi |
+|-------------------------|-------------------|
+| "Le Paradis est sous les pieds des mères" | « Reste auprès d'elle, car le Paradis est sous ses pieds » [An-Nasa'i 3104] |
+| "La propreté fait partie de la foi" | « La purification est la moitié de la foi » [Muslim 223] |
+| "La meilleure des choses est celle du milieu" | As-Sakhawi : rapportée **avec une chaîne inconnue** d'après 'Ali, attribuée au Prophète |
 
 ---
 
-## 👥 Qui fabriquait, et pourquoi ?
+## 📜 Les livres sur les hadiths fabriqués
 
-<div class="quote-box">
-
-**📜 Les motifs, selon Ibn Hajar**
-
-**« Ce qui pousse le fabricateur à fabriquer, c'est : l'absence de religion, comme chez les zanadiqa ; ou l'ignorance qui domine, comme chez certains dévots ; ou l'esprit de parti excessif, comme chez certains imitateurs ; ou le désir de suivre la passion de certains dirigeants ; ou la recherche de l'étrange pour devenir célèbre. »**
-
-*(Ibn Hajar, Nuzhat an-Nazar)*
-
-</div>
-
-### Les plus dangereux : les « pieux »
-
-Ibn as-Salah : **« Les plus nuisibles sont des gens rattachés à l'ascèse, qui ont fabriqué des hadiths en espérant, prétendaient-ils, une récompense. Les gens ont accepté leurs fabrications par confiance en eux. Puis les grands critiques du hadith se sont levés pour dévoiler leurs défauts. »** *(Muqaddima)*
-
-Muslim rapporte de Yahya ibn Sa'id al-Qattan : **« Nous n'avons vu les gens de bien mentir en rien plus que dans le hadith. »** Et Muslim explique : **« Le mensonge coule sur leur langue sans qu'ils mentent délibérément. »** *(Muslim, introduction de son Sahih)*
-
-### L'erreur sans intention
-
-Ibn as-Salah cite le cas de Thabit ibn Musa, un ascète, tombé **sans le vouloir** dans ce qui ressemble à une fabrication, avec la phrase : **« Celui qui prie beaucoup la nuit, son visage devient beau le jour. »** *(Muqaddima)*
-
-Cette phrase se trouve dans les Sunan d'Ibn Majah *(Ibn Majah 1333)*, où elle est jugée **faible** par al-Albani et par Muhammad Fu'ad 'Abd al-Baqi. C'est l'exemple promis à la leçon 4 : un recueil des Sunan n'est pas une garantie.
+| Livre | Auteur | Particularité |
+|-------|--------|---------------|
+| **Al-Mawdu'at** | Ibn al-Jawzi (m. 597 H) | Parmi les plus vastes ; Ibn as-Salah en dit : **« Il y a mis beaucoup de hadiths sans preuve qu'ils soient fabriqués, dont la place était parmi les hadiths faibles en général »** |
+| **Al-La'ali' al-Masnu'a** | As-Suyuti (m. 911 H) | Une révision du livre d'Ibn al-Jawzi |
+| **Tanzih ash-Shari'a al-Marfu'a** | Ibn 'Arraq (m. 963 H) | Un recueil classé par chapitres |
+| **Al-Fawa'id al-Majmu'a** | Ash-Shawkani (m. 1250 H) | Sur les hadiths fabriqués |
+| **Al-Maqasid al-Hasana** | As-Sakhawi (m. 902 H) | Les hadiths qui circulent sur les langues, et leurs jugements |
+| **Silsilat al-Ahadith ad-Da'ifa** | Al-Albani (m. 1420 H) | Une encyclopédie moderne numérotée |
 
 ---
 
-## 📚 Les livres sur les hadiths fabriqués
+## 📊 Les dégâts des hadiths fabriqués
 
-| Livre | Auteur |
+| Domaine | Le dommage |
+|---------|------------|
+| **La croyance** | Des croyances bâties sur des récits mensongers |
+| **Le fiqh** | Des règles sans fondement |
+| **La Sira** | Des histoires inventées sur le Prophète ﷺ |
+| **Les mérites** | Des récompenses exagérées pour de petits actes |
+| **La confiance** | Les non-spécialistes en viennent à douter de toute la Sunna |
+
+> **Muhammad ibn Sirin a dit : « Cette science est religion : regardez donc de qui vous prenez votre religion. »**
+>
+> — **Introduction du Sahih de Muslim**
+
+---
+
+## 🛡️ Comment se protéger ?
+
+### 🔷 Les règles de protection
+
+| Règle | Application |
+|-------|-------------|
+| **1. Ne partage pas sans vérifier** | Cherche sur Dorar |
+| **2. Méfie-toi des messages émouvants** | Le mensonge est souvent "beau" |
+| **3. Demande la source** | Al-Bukhari ? Muslim ? Quel numéro ? |
+| **4. Apprends les bases** | Cette leçon ! |
+| **5. Demande aux gens de science** | En cas de doute |
+
+### 📌 Tiré de l'introduction du Sahih de Muslim
+
+| Texte | Auteur |
 |-------|--------|
-| **Al-Mawdu'at** | Ibn al-Jawzi |
-| **Al-La'ali' al-Masnu'a** | As-Suyuti |
-| **Tanzih ash-Shari'a** | Ibn 'Arraq |
-| **Al-Fawa'id al-Majmu'a** | Ash-Shawkani |
-| **Silsilat al-Ahadith ad-Da'ifa wa-l-Mawdu'a** | Al-Albani |
-
-**Une nuance d'Ibn as-Salah :** il reproche à un recueil de hadiths fabriqués, composé à son époque en deux volumes environ, d'y avoir mis **beaucoup de hadiths sans preuve de fabrication**, qui auraient dû être classés seulement parmi les faibles. *(Muqaddima)* Même dans ce domaine, on ne déclare pas « fabriqué » sans preuve.
+| « Il suffit comme mensonge à quelqu'un de rapporter tout ce qu'il entend. » | Le Prophète ﷺ |
+| *« Il suffit comme mensonge à quelqu'un de rapporter tout ce qu'il entend. »* | 'Umar ibn al-Khattab رضي الله عنه |
 
 ---
 
-## 🎯 Cas pratique : « Cherchez la science, même en Chine »
+## 📊 La carte de détection
 
 <div class="scene-box">
 
-Une affiche dans une salle de cours : « Cherchez la science, même en Chine. — Hadith »
+**🔍 Comment repérer un hadith mensonger ?**
 
-**Question :** que disent les savants ?
-
-</div>
-
-**Réponse :** ❌ Cette phrase ne figure ni dans les six recueils ni dans le Muwatta'. Ibn al-Jawzi la cite dans **al-Mawdu'at** et écrit : **« Ce hadith n'est pas authentique du Messager d'Allah ﷺ »** ; il rapporte aussi le jugement d'Ibn Hibban : **« Ce hadith est faux, sans fondement. »** *(Al-Mawdu'at, Livre de la science)*
-
-Pour encourager la quête de la science, cite plutôt un texte authentique : **« Qu'Allah illumine le visage d'un homme qui a entendu de nous un hadith, l'a retenu jusqu'à le transmettre… »** *(Abu Dawud 3660)*
-
----
-
-## 🛡️ Se protéger aujourd'hui
-
-| Réflexe | Pourquoi |
-|---------|----------|
-| **Demander la source** | Sans recueil ni numéro, on ne dit pas « le Prophète ﷺ a dit » *(Ibn as-Salah)* |
-| **Se méfier des messages très émouvants** | Les fabricateurs « pieux » cherchaient justement à émouvoir |
-| **Ne pas transférer « au cas où »** | « Il suffit à l'homme, comme mensonge, de rapporter tout ce qu'il entend » *(Muslim, introduction, n° 5)* |
-| **Signaler un faux, en disant qu'il est faux** | C'est la seule façon permise de le citer *(Ibn as-Salah)* |
-
----
-
-## 📝 Résumé de la leçon
-
-| Point | À retenir | Source |
-|-------|-----------|--------|
-| **Définition** | L'inventé, le fabriqué : le pire des hadiths faibles | Ibn as-Salah |
-| **Le citer** | Seulement en disant qu'il est fabriqué | Ibn as-Salah ; Nuzhat an-Nazar |
-| **Indices** | Aveu, état du rapporteur, faiblesse du texte | Ibn as-Salah |
-| **Motifs** | Irréligion, ignorance, esprit de parti, flatterie, célébrité | Nuzhat an-Nazar |
-| **Les plus dangereux** | Les fabricateurs « pieux » | Ibn as-Salah ; introduction de Muslim |
-
----
-
-## 💡 Pause et réflexion
-
-<div class="quote-box">
-
-Anas رضي الله عنه a dit : **« Ce qui m'empêche de vous rapporter beaucoup de hadiths, c'est que le Messager d'Allah ﷺ a dit : Celui qui ment sur moi délibérément, qu'il prenne sa place en Enfer. »**
-
-*(Muslim, introduction de son Sahih, n° 2)*
+| Étape | Question | Réponse | Action |
+|-------|----------|---------|--------|
+| **1** | Ses mots ou son sens sont-ils manifestement pauvres ? | ❌ Oui | 🚨 Prudence |
+| | | ✅ Non | → Étape 2 |
+| **2** | A-t-il une source connue ? | ❌ Non | 🚨 Ne l'attribue pas au Prophète ﷺ |
+| | | ✅ Oui | → Cherche son jugement |
+| **3** | Quel est le jugement des savants ? | Mawdu' | ❌ Rejette-le et mets en garde |
+| | | Sahih ou hasan | ✅ Accepte-le et cite sa source |
 
 </div>
 
 ---
 
-**Ô Seigneur, augmente ma science !** 📖`;
+## 🌍 Les hadiths fabriqués aujourd'hui
+
+### 📱 Leurs canaux
+
+| Canal | Type de mensonge |
+|-------|------------------|
+| **Les messageries** | Des messages en chaîne avec des "hadiths" |
+| **Les réseaux sociaux** | Des images avec des textes arabes inventés |
+| **Les vidéos** | Des prédicateurs qui citent sans source |
+| **Les vidéos courtes** | Des "hadiths" viraux sans chaîne |
+
+### 💡 Le bon réflexe
+
+| ❌ Avant | ✅ Après |
+|---------|---------|
+| "C'est beau, je partage" | "C'est beau, je vérifie d'abord" |
+| "Un imam l'a dit dans un sermon" | "Quelle est la source d'origine ?" |
+| "C'est en arabe, donc c'est authentique" | "L'arabe ne garantit pas l'authenticité" |
+
+---
+
+## ❓ Questions fréquentes
+
+### Q1 : Peut-on citer un hadith fabriqué pour mettre en garde ?
+
+> **Réponse** : Oui, à condition de le dire. Ibn as-Salah écrit : **« Il n'est permis à personne qui connaît son état de le rapporter, dans quelque sens que ce soit, sans dire en même temps qu'il est fabriqué. »**
+
+### Q2 : Et celui qui transmet un hadith fabriqué sans le savoir ?
+
+> **Réponse** : Il n'est pas comme le menteur délibéré, mais il doit vérifier et corriger quand il apprend la vérité. Dans l'introduction du Sahih de Muslim : « Celui qui rapporte de moi un hadith en sachant que c'est un mensonge est l'un des menteurs. » Et souviens-toi de Thabit ibn Musa : un ascète tombé dans l'erreur sans le vouloir.
+
+### Q3 : Comment connaître le jugement d'al-Albani ou d'un autre sur un hadith ?
+
+> **Réponse** : Le site Dorar (dorar.net) donne les jugements de plusieurs savants, dont al-Albani.
+
+---
+
+## 🎯 Mise en pratique
+
+### 📌 Le défi de la semaine
+
+1. **Retrouve** 3 "hadiths" que tu as partagés par le passé
+2. **Vérifie** chacun sur Dorar
+3. **Corrige** si l'un d'eux était mensonger
+4. **Retiens** les moyens de reconnaître la fabrication selon Ibn as-Salah
+
+---
+
+## 📝 Résumé des points clés
+
+| # | Point | Détail |
+|---|-------|--------|
+| 1 | **Le mawdu'** | Le pire des hadiths faibles |
+| 2 | **Comment le reconnaître** | L'aveu du fabricateur, un indice dans le transmetteur ou le texte |
+| 3 | **Les fabricateurs les plus dangereux** | Ceux qui se rattachent à l'ascèse, dit Ibn as-Salah |
+| 4 | **Le rapporter** | Interdit, sauf en disant qu'il est fabriqué |
+| 5 | **La protection** | Toujours vérifier avant de partager |
+
+---
+
+## 📚 Pour aller plus loin
+
+| Ouvrage | Auteur | Intérêt |
+|---------|--------|---------|
+| *Ma'rifat anwa' 'ulum al-hadith* | Ibn as-Salah | Le vingt et unième type : le mawdu' |
+| *Al-Mawdu'at* | Ibn al-Jawzi | Une référence ancienne et vaste |
+| *Al-Maqasid al-Hasana* | As-Sakhawi | Les hadiths qui circulent sur les langues |
+| *Silsilat al-Ahadith ad-Da'ifa* | Al-Albani | Une référence moderne |
+
+---
+
+**Et Allah sait mieux**
+
+> **'Abdullah ibn al-Mubarak a dit : « L'isnad fait partie de la religion ; sans l'isnad, n'importe qui dirait ce qu'il veut. »**
+>
+> — **Introduction du Sahih de Muslim**
+`;

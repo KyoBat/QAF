@@ -1,164 +1,316 @@
 /**
  * Mustalah al-Hadith - Leçon 005: التحقق من الحديث
  * Comment Vérifier un Hadith
- * Contenu en Français
+ * Contenu en Français — traduction de la version arabe de référence
  */
 
 export const content = `# 🔍 التحقق من الحديث — Comment vérifier un hadith
 
+> **﴿ O vous qui avez cru! Si un pervers vous apporte une nouvelle, voyez bien clair [de crainte] que par inadvertance vous ne portiez atteinte à des gens et que vous ne regrettiez par la suite ce que vous avez fait. ﴾**
+>
+> — **[Al-Hujurat : 6]**
+
+---
+
+## 📖 Introduction
+
+Un message arrive sur ton téléphone : "Le Messager d'Allah ﷺ a dit…", et dessous : "Partage, tu seras récompensé". Ton doigt est déjà sur le bouton d'envoi. **Arrête-toi un instant.** Cette leçon te donne des **outils pratiques** pour vérifier avant de partager.
+
 <div class="scene-box">
 
-**🎬 « Apporte-moi une preuve ! »**
+**🎬 "Tu vas m'en apporter la preuve !"**
 
-Abu Musa al-Ash'ari frappe à la porte de 'Umar ibn al-Khattab. Il salue trois fois, personne ne répond : il s'en va. 'Umar le fait rappeler : « Qu'est-ce qui t'a empêché d'entrer ? » Abu Musa : « J'ai demandé la permission trois fois, on ne me l'a pas donnée, alors je suis reparti. Le Messager d'Allah ﷺ a dit : **Si l'un de vous demande trois fois la permission et qu'on ne la lui donne pas, qu'il s'en retourne.** »
+Abu Sa'id al-Khudri raconte : j'étais dans une assemblée des Ansar quand Abu Musa arriva, comme effrayé, et dit : « J'ai demandé trois fois la permission d'entrer chez 'Umar, on ne me l'a pas donnée, alors je suis reparti. » 'Umar lui avait dit : qu'est-ce qui t'a empêché d'entrer ? Il avait répondu : j'ai demandé trois fois la permission, on ne me l'a pas donnée, alors je suis reparti ; et le Messager d'Allah ﷺ a dit : « Si l'un de vous demande trois fois la permission et qu'on ne la lui donne pas, qu'il s'en retourne. »
 
-'Umar : **« Par Allah, tu vas m'apporter une preuve de cela ! »**
+'Umar avait dit : « Par Allah, tu vas m'en apporter la preuve ! »
 
-Abu Musa arrive, effrayé, dans une assemblée des Ansar : « L'un de vous l'a-t-il entendu du Prophète ﷺ ? » Ubayy ibn Ka'b répond : « Par Allah, seul le plus jeune d'entre nous ira avec toi. » Le plus jeune, c'est Abu Sa'id al-Khudri. Il se lève, va trouver 'Umar et lui confirme que le Prophète ﷺ l'a dit.
+Abu Musa demanda aux Ansar : l'un de vous l'a-t-il entendu du Prophète ﷺ ? Ubayy ibn Ka'b répondit : « Par Allah, seul le plus jeune d'entre nous ira avec toi. » Abu Sa'id dit : j'étais le plus jeune ; je me levai avec lui et j'informai 'Umar que le Prophète ﷺ l'avait dit. [Al-Bukhari 6245]
 
-*(Al-Bukhari 6245, Muslim 2153)*
+'Umar dit alors : « Cela m'avait-il échappé de l'enseignement du Messager d'Allah ﷺ ? Le commerce dans les marchés m'en a distrait » [Al-Bukhari 2062]
 
-'Umar avoue alors : **« Cela m'avait échappé de l'enseignement du Messager d'Allah ﷺ : le commerce dans les marchés m'en a distrait. »** *(Al-Bukhari 2062)*
-
-Et il dit à Abu Musa : **« Je ne t'ai pas soupçonné, mais rapporter du Messager d'Allah ﷺ est une chose grave. »** *(Abu Dawud 5183)*
+Et il dit à Abu Musa : « Je ne t'ai pas soupçonné, mais rapporter du Messager d'Allah ﷺ est une chose grave » [Abu Dawud 5183]
 
 </div>
 
-> **Cette leçon** donne une méthode simple pour vérifier un hadith avant de le citer ou de le partager, en s'appuyant sur ce que les maîtres de la discipline ont établi.
+> 💡 'Umar ne doutait pas de la sincérité d'Abu Musa ; mais il a appris à la communauté que rapporter du Messager d'Allah ﷺ est une affaire grave, qui se vérifie.
+
+L'imam Muslim cite ce même verset dans l'introduction de son Sahih pour montrer que **l'information du pervers tombe et n'est pas acceptée**.
 
 ---
 
 ## 📌 Pourquoi vérifier ?
 
-<div class="quote-box">
+### 🚨 La gravité du mensonge sur le Prophète ﷺ
 
-Le Messager d'Allah ﷺ a dit : **« Il suffit à l'homme, comme mensonge, de rapporter tout ce qu'il entend. »**
+> **« Celui qui ment sur moi délibérément, qu'il prenne place en Enfer. »**
+>
+> — **[Al-Bukhari 110]**
 
-*(Muslim, introduction de son Sahih, n° 5)*
+Ibn as-Salah dit de ce hadith : **« Nous le considérons comme un exemple de cela »** (du mutawatir), **« car il a été transmis par un très grand nombre de Compagnons, et il est rapporté dans les deux Sahih d'un groupe d'entre eux. »**
 
-</div>
+> **« Il suffit comme mensonge à quelqu'un de rapporter tout ce qu'il entend. »**
+>
+> — **[Introduction du Sahih de Muslim]**
 
-<div class="quote-box">
+### 📊 Erreurs courantes
 
-Anas رضي الله عنه a dit : **« Ce qui m'empêche de vous rapporter beaucoup de hadiths, c'est que le Prophète ﷺ a dit : Celui qui ment sur moi délibérément, qu'il prenne sa place en Enfer. »**
-
-*(Al-Bukhari 108)*
-
-</div>
-
-Si un Compagnon comme Anas retenait sa langue par prudence, que dire de celui qui partage sans vérifier ?
-
----
-
-## 🧭 La méthode en quatre étapes
-
-### Étape 1 : exiger la source
-
-Une phrase n'est pas un hadith parce qu'elle commence par « Le Prophète ﷺ a dit ». Demande : **quel recueil ? quel numéro ?**
-
-Ibn as-Salah explique qu'aujourd'hui, connaître l'authentique et le bon revient à **s'appuyer sur ce que les imams du hadith ont établi dans leurs ouvrages reconnus et célèbres**, que leur renommée protège des altérations. *(Muqaddima)*
-
-### Étape 2 : retrouver le texte dans le recueil
-
-| Si le hadith est… | Ce que l'on sait |
-|-------------------|------------------|
-| **Dans le Sahih d'al-Bukhari ou de Muslim** | Les deux livres les plus authentiques après le Livre d'Allah *(Ibn as-Salah)* |
-| **Dans les Sunan** (Abu Dawud, at-Tirmidhi, an-Nasa'i, Ibn Majah) | Authentique **ou non** : il faut lire le jugement porté sur ce hadith |
-
-Ibn as-Salah conseille aussi de lire le recueil dans **une copie fiable, comparée à plusieurs manuscrits**. *(Muqaddima)*
-
-### Étape 3 : lire le jugement
-
-- **At-Tirmidhi** donne souvent son propre jugement après le hadith (leçon 4).
-- **Abu Dawud** : ce qu'il laisse sans commentaire est hasan **pour lui**, pas forcément pour d'autres *(Ibn as-Salah)*.
-- Les éditions actuelles des Sunan indiquent souvent le jugement d'un vérificateur contemporain, comme **al-Albani** ou **Shu'ayb al-Arna'ut**.
-
-**Une nuance d'Ibn as-Salah :** si une chaîne est faible, dis **« faible par cette chaîne »**, et non « hadith faible » tout court, car le même texte peut être rapporté par une autre chaîne authentique. Déclarer le texte lui-même faible demande **le jugement d'un imam du hadith**. *(Muqaddima)*
-
-### Étape 4 : si tu ne trouves rien, ne l'attribue pas
-
-Ibn as-Salah : pour ce qui n'est pas établi, **ne dis pas « Le Messager d'Allah ﷺ a dit »**, mais « il est rapporté que… ». Et **il en va de même pour ce dont tu doutes**. *(Muqaddima)*
+| ❌ Mauvaise pratique | ✅ Bonne pratique |
+|---------------------|-------------------|
+| Partager un beau texte sans vérifier | Toujours vérifier avant de partager |
+| "J'ai lu que le Prophète ﷺ a dit…" | "Al-Bukhari a rapporté (n°…) que…" |
+| Croire tout ce qui est écrit en arabe | L'arabe ne garantit pas l'authenticité |
+| Faire confiance aux groupes de messagerie | Revenir aux sources d'origine |
 
 ---
 
-## 🌐 Deux outils en ligne
+## 📚 Les étapes de la vérification
 
-| Site | Ce qu'il offre |
-|------|----------------|
-| **dorar.net** (Encyclopédie du hadith) | En arabe : la source du hadith et le jugement porté sur lui, avec le nom du savant |
-| **sunnah.com** | Les grands recueils en arabe et en anglais, avec leur numérotation |
+### 🔷 Étape 1 : identifier le texte exact
+
+| Action | Détail |
+|--------|--------|
+| **Copier** | Le texte arabe original si possible |
+| **Noter** | La source prétendue : le livre et le numéro |
+| **Éviter** | Les traductions approximatives |
+
+### 🔷 Étape 2 : chercher dans les sources
+
+| Source | Type | Fiabilité |
+|--------|------|-----------|
+| **Les six recueils** | Source première | ⭐⭐⭐⭐⭐ |
+| **Les encyclopédies du hadith** | Source secondaire | ⭐⭐⭐⭐ |
+| **Les sites fiables** | En ligne | ⭐⭐⭐⭐ |
+| **Les réseaux sociaux** | Danger | ⭐ |
+
+### 🔷 Étape 3 : comprendre le jugement
+
+| Terme | Sens | Action |
+|-------|------|--------|
+| **Sahih** | Établi | ✅ Partage-le avec sa source |
+| **Hasan** | Établi, en dessous du sahih | ✅ Partage-le avec sa source |
+| **Da'if** | Non établi | ⚠️ Ne l'attribue pas avec certitude |
+| **Mawdu'** | Mensonger | ❌ Ne le partage que pour mettre en garde |
+| **La asla lahu** | On ne lui connaît pas de chaîne | ❌ Ne le partage pas |
+
+### 🔷 Étape 4 : attention à la façon de citer
+
+Ibn as-Salah écrit : **« Si tu veux rapporter un hadith faible sans son isnad, ne dis pas : "Le Messager d'Allah ﷺ a dit ceci"… Dis plutôt : "Il est rapporté du Messager d'Allah ﷺ ceci"… Tu ne dis "Le Messager d'Allah ﷺ a dit" que pour ce dont l'authenticité t'est apparue. »**
 
 ---
 
-## 🎯 Trois cas pratiques
+## 🌐 Les outils de vérification en ligne
 
-### Cas 1 : le message du matin
+### 📱 Site n°1 : Dorar (ad-Durar as-Saniyya)
+
+| Élément | Détail |
+|---------|--------|
+| **Adresse** | dorar.net/hadith |
+| **Langue** | Arabe |
+| **Fonction** | Recherche dans les textes, avec les jugements des savants |
+| **Avantage** | Il réunit les jugements de plusieurs savants |
+
+#### 💡 Comment utiliser Dorar ?
+
+1. Va sur dorar.net/hadith
+2. Tape une partie du texte du hadith en arabe
+3. Lis le **takhrij** : les sources
+4. Lis le **hukm** : le degré du hadith
+5. Note **le savant qui a émis le jugement**
+
+### 📱 Site n°2 : Sunnah.com
+
+| Élément | Détail |
+|---------|--------|
+| **Adresse** | sunnah.com |
+| **Langue** | Arabe et anglais |
+| **Fonction** | Les six recueils et d'autres, avec la numérotation |
+| **Avantage** | Vérifier le numéro et le texte |
+
+### 📱 Site n°3 : Islamweb
+
+| Élément | Détail |
+|---------|--------|
+| **Adresse** | islamweb.net |
+| **Langue** | Arabe, français et anglais |
+| **Fonction** | La bibliothèque du hadith, ses commentaires, et des fatwas |
+
+### 📱 Site n°4 : IslamQA
+
+| Élément | Détail |
+|---------|--------|
+| **Adresse** | islamqa.info |
+| **Langue** | Plusieurs langues |
+| **Fonction** | Des réponses qui incluent l'origine des hadiths |
+
+---
+
+## 📊 Comprendre les jugements des savants
+
+### 🔷 Les jugements d'acceptation
+
+| Terme | Sens |
+|-------|------|
+| Sahih | Établi |
+| Hasan | Établi, en dessous du sahih |
+| Sahih li-ghayrihi | Un hasan renforcé par la multiplicité de ses voies |
+| Isnaduhu sahih | Un jugement sur la chaîne |
+| Rijaluhu thiqat | Ses transmetteurs sont fiables, sans que cela garantisse l'absence de défaut caché |
+
+### 🔷 Les jugements de rejet
+
+| Terme | Sens |
+|-------|------|
+| Da'if | Il ne réunit pas les conditions de l'acceptation |
+| Da'if jiddan | Très faible |
+| Munkar | Ibn Hajar, dans la Nukhba : **« Si la contradiction s'accompagne de faiblesse, le préféré est le ma'ruf, et son opposé est le munkar »** |
+| Mawdu' | Mensonger |
+| La asla lahu | On ne lui connaît pas de chaîne |
+| Batil | Faux |
+
+### 🔷 Les jugements qui demandent réflexion
+
+| Terme | Sens |
+|-------|------|
+| **Isnaduhu da'if** | Ibn as-Salah : **« Si tu vois un hadith avec une chaîne faible, tu peux dire : il est faible, en entendant qu'il est faible par cette chaîne ; mais tu ne peux pas dire : il est faible, en entendant que le texte même du hadith est faible du seul fait de la faiblesse de cette chaîne, car il peut être rapporté par une autre chaîne, authentique »** |
+| **Mukhtalaf fihi** | Les savants ont divergé sur son jugement |
+| **Fihi maqal** | Il a été critiqué, sans être forcément rejeté |
+
+---
+
+## 📌 Vérification rapide : la feuille de route
 
 <div class="scene-box">
 
-On t'envoie : « Celui qui prie la prière de l'aube est sous la protection d'Allah. »
+**🔍 Les étapes pour vérifier un hadith reçu**
 
-**Question :** est-ce un hadith ?
+| Étape | Question | Si oui | Si non |
+|-------|----------|--------|--------|
+| **1** | La source est-elle citée (al-Bukhari, Muslim…) ? | → Étape 2 | 🚨 Prudence → cherche sur Dorar |
+| **2** | As-tu trouvé le numéro et le texte dans la source ? | ✅ Passe au jugement | 🔍 Cherche dans une autre source |
+| **3** | Quel est le jugement des savants ? | Sahih ou hasan → ✅ | Da'if ou mawdu' → ⚠️ ne l'attribue pas avec certitude |
 
 </div>
 
-**Réponse :** ✅ Oui. Jundub ibn 'Abdillah rapporte que le Messager d'Allah ﷺ a dit : **« Celui qui prie la prière de l'aube est sous la protection d'Allah. »** *(Muslim 657)* C'est dans Sahih Muslim : tu peux le partager avec sa source.
+---
+
+## 🚨 Phrases célèbres : qu'en disent les savants ?
+
+### ❌ Des phrases qui ne sont pas établies du Prophète ﷺ
+
+Les jugements viennent d'*al-Maqasid al-Hasana fi bayan kathir min al-ahadith al-mushtahira 'ala al-alsina* d'as-Sakhawi :
+
+| La phrase | Ce qu'en dit as-Sakhawi |
+|-----------|-------------------------|
+| "Cherchez la science, même en Chine" | **« Il est faible par les deux voies ; Ibn Hibban a même dit : il est faux, sans fondement ; et Ibn al-Jawzi l'a mis parmi les hadiths fabriqués »** |
+| "L'amour de la patrie fait partie de la foi" | **« Je ne l'ai pas trouvé »** |
+| "La meilleure des choses est celle du milieu" | Rapportée **avec une chaîne inconnue** d'après 'Ali, attribuée au Prophète |
+
+### ✅ Des phrases répandues, et le texte établi dans la Sunna
+
+| La formulation répandue | Le texte établi |
+|-------------------------|-----------------|
+| "Le Paradis est sous les pieds des mères" | « Reste auprès d'elle, car le Paradis est sous ses pieds » [An-Nasa'i 3104] |
+| "La propreté fait partie de la foi" | « La purification est la moitié de la foi » [Muslim 223] |
+
+> 💡 Quand tu veux transmettre un beau sens, cherche **sa formulation établie** et attribue-la à sa source.
 
 ---
 
-### Cas 2 : une belle phrase sans source
+## 📌 Les règles d'or du partage
+
+### ✅ À faire
+
+| Règle | Application |
+|-------|-------------|
+| **Toujours citer la source** | "Rapporté par al-Bukhari, n°…" |
+| **Indiquer le degré** | "Hadith sahih" ou "hasan" |
+| **Vérifier avant de partager** | Même si tu l'as entendu d'un prédicateur |
+| **Corriger ton erreur** | Si tu as partagé un hadith non établi |
+
+### ❌ À éviter
+
+| Erreur | Le danger |
+|--------|-----------|
+| Partager sans vérifier | « Il suffit comme mensonge à quelqu'un de rapporter tout ce qu'il entend. » |
+| Ignorer les jugements | Répandre dans la religion ce qui n'est pas authentique |
+| Se fier aux images | Les images de textes sont souvent altérées |
+| "Un beau message" | La beauté ne garantit pas l'authenticité |
+
+---
+
+## 📚 Cas pratique
+
+### 📌 Exercice : vérifie ce hadith
+
+> "Celui qui prie la prière de l'aube est sous la protection d'Allah"
 
 <div class="scene-box">
 
-On t'envoie : « L'amour de la patrie fait partie de la foi. »
+**✅ La solution**
 
-**Question :** est-ce un hadith ?
-
-</div>
-
-**Réponse :** ❌ Cette phrase ne figure ni dans les six recueils ni dans le Muwatta'. As-Sakhawi, qui a étudié les hadiths répandus sur les langues, écrit à son sujet : **« Je ne l'ai pas trouvé »**, en ajoutant que **son sens est juste**. *(Al-Maqasid al-Hasana, n° 394)*
-
-**Ce que l'on retient :** un sens juste ne fait pas d'une phrase un hadith.
-
----
-
-### Cas 3 : présent dans un recueil, mais jugé par son auteur
-
-<div class="scene-box">
-
-On lit : « Je suis la maison de la sagesse, et 'Ali en est la porte. » Et l'on ajoute : « C'est dans at-Tirmidhi. »
-
-**Question :** suffit-il qu'il soit dans at-Tirmidhi ?
-
-</div>
-
-**Réponse :** ❌ Non. At-Tirmidhi le rapporte, mais il écrit juste après : **« Ce hadith est gharib, munkar »** (isolé et rejeté). *(at-Tirmidhi 3723)*
-
-**Ce que l'on retient :** se trouver dans un recueil ne suffit pas ; il faut lire le jugement.
-
----
-
-## 📝 Résumé de la leçon
-
-| Étape | Ce que tu fais | Appui |
-|-------|----------------|-------|
-| **1** | Exiger le recueil et le numéro | Ibn as-Salah |
-| **2** | Retrouver le texte | Les deux Sahih ; les Sunan |
-| **3** | Lire le jugement | At-Tirmidhi ; Abu Dawud ; vérificateurs |
-| **4** | Sans source, ne pas dire « le Prophète ﷺ a dit » | Ibn as-Salah |
-
----
-
-## 💡 Pause et réflexion
-
-<div class="quote-box">
-
-> **﴿O vous qui avez cru! Si un pervers vous apporte une nouvelle, voyez bien clair [de crainte] que par inadvertance vous ne portiez atteinte à des gens et que vous ne regrettiez par la suite ce que vous avez fait﴾**
-
-[Al-Hujurat : 6]
+1. **Le texte arabe** : « مَنْ صَلَّى الصُّبْحَ فَهُوَ فِي ذِمَّةِ اللَّهِ »
+2. **La recherche sur Dorar** : trouvé
+3. **La source** : Sahih Muslim, n° 657
+4. **Le jugement** : dans le Sahih de Muslim, il est donc authentique
+5. **L'action** : ✅ partage-le avec sa source : [Muslim 657]
 
 </div>
 
 ---
 
-**Ô Seigneur, augmente ma science !** 📖`;
+## 🌍 Dans ta vie de tous les jours
+
+| Situation | Que faire ? |
+|-----------|-------------|
+| **Un message sur ton téléphone** | Ne le renvoie pas avant d'avoir vérifié |
+| **Le sermon du vendredi** | Note le hadith et vérifie-le ensuite |
+| **La lecture** | Préfère les livres dont les hadiths ont été vérifiés |
+| **En cas de doute** | Ne partage pas |
+
+---
+
+## ❓ Questions fréquentes
+
+### Q1 : Puis-je utiliser un hadith faible pour encourager au bien ?
+
+> **Réponse** : Certains gens du hadith ont été indulgents pour le rapporter dans les exhortations et les mérites des œuvres, comme le rapporte Ibn as-Salah, à condition de ne pas l'attribuer avec certitude. Le plus sûr est de s'en tenir au sahih et au hasan : ils suffisent largement.
+
+### Q2 : Et si je ne trouve pas le hadith ?
+
+> **Réponse** : S'il n'est dans aucune source connue, ne l'attribue pas au Prophète ﷺ et ne le partage pas.
+
+### Q3 : Tous les hadiths qudsi sont-ils authentiques ?
+
+> **Réponse** : Non. Chaque hadith qudsi se juge par son isnad, comme tous les hadiths.
+
+---
+
+## 🎯 Mise en pratique
+
+### 📌 Le défi de la semaine
+
+1. **Garde** l'adresse de Dorar : dorar.net/hadith
+2. **Vérifie** 3 hadiths que tu as partagés récemment
+3. **Corrige** si tu as partagé un hadith non établi
+4. **Retiens** cinq jugements : sahih, hasan, da'if, mawdu', la asla lahu
+
+---
+
+## 📝 Résumé des points clés
+
+| # | Point | Action |
+|---|-------|--------|
+| 1 | **Vérifier avant de partager** | Une obligation |
+| 2 | **Dorar** | L'outil principal |
+| 3 | **Sahih ou hasan** | ✅ Partager avec la source |
+| 4 | **Mawdu'** | ❌ Ne partager que pour mettre en garde |
+| 5 | **Citer la source** | Toujours |
+
+---
+
+**Et Allah sait mieux**
+
+> **Muhammad ibn Sirin a dit : « Cette science est religion : regardez donc de qui vous prenez votre religion. »**
+>
+> — **Introduction du Sahih de Muslim**
+`;

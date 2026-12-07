@@ -1,170 +1,281 @@
 /**
  * Mustalah al-Hadith - Leçon 004: الكتب الستة
- * Les Six Recueils Majeurs
- * Contenu en Français
+ * Les Recueils Majeurs de Hadith (Kutub as-Sitta)
+ * Contenu en Français — traduction de la version arabe de référence
  */
 
-export const content = `# 📜 الكتب الستة — Les six recueils majeurs
+export const content = `# 📜 الكتب الستة — Les six recueils de référence
 
-<div class="scene-box">
-
-**🎬 Une lettre arrive chez Muslim**
-
-Quelqu'un a écrit à l'imam Muslim. Il veut connaître les récits transmis du Messager d'Allah ﷺ sur les règles de la religion, la récompense et le châtiment, l'encouragement et la mise en garde, **avec leurs chaînes**. Et il lui demande de les réunir **sans trop de répétitions**, car elles l'empêcheraient de comprendre et d'en tirer des enseignements.
-
-Muslim accepte. Il écrit, au début de son livre :
-
-> **« Maîtriser avec précision un peu de cette science est plus facile pour l'homme que de s'occuper de beaucoup. »**
-
-*(Muslim, introduction de son Sahih)*
-
-</div>
-
-> **Cette leçon** présente les six recueils que les musulmans consultent le plus : leurs auteurs, leur méthode, et ce que les spécialistes en ont dit.
+> **Ibn as-Salah a dit, à propos des Sahih d'al-Bukhari et de Muslim : « Leurs deux livres sont les plus authentiques des livres après le Livre d'Allah, le Puissant. »**
+>
+> — **Ibn as-Salah, Ma'rifat anwa' 'ulum al-hadith**
 
 ---
 
-## 📚 Les six auteurs
+## 📖 Introduction
 
-| Recueil | Auteur | Décès |
-|---------|--------|-------|
-| **Sahih al-Bukhari** | Muhammad ibn Isma'il al-Bukhari | 256 H |
-| **Sahih Muslim** | Muslim ibn al-Hajjaj an-Naysaburi | 261 H |
-| **Sunan Abi Dawud** | Abu Dawud Sulayman ibn al-Ash'ath as-Sijistani | 275 H |
-| **Jami' at-Tirmidhi** | Abu 'Isa Muhammad ibn 'Isa at-Tirmidhi | 279 H |
-| **Sunan an-Nasa'i** | Abu 'Abd ar-Rahman Ahmad ibn Shu'ayb an-Nasa'i | 303 H |
-| **Sunan Ibn Majah** | Abu 'Abdillah Muhammad ibn Yazid Ibn Majah al-Qazwini | 273 H |
-
-Adh-Dhahabi précise, dans les **Siyar A'lam an-Nubala'**, qu'al-Bukhari est mort **la nuit de l'Aïd al-Fitr** de l'an 256, et at-Tirmidhi **à Tirmidh**, le 13 rajab 279.
+Au 3ᵉ siècle de l'Hégire, six imams, chacun dans sa ville, rassemblent ce qu'ils ont entendu au fil de longs voyages, puis trient et classent. Ainsi sont nés les **six recueils** : les deux Sahih et les quatre Sunan, première référence de celui qui cherche le hadith du Prophète ﷺ.
 
 ---
 
-## 🥇 Les deux Sahih
+## 📊 Tableau comparatif
 
-<div class="quote-box">
+| # | Recueil | Auteur | Décès | Nombre de hadiths dans la numérotation courante |
+|---|---------|--------|-------|-------------------------------------------------|
+| 1 | **Sahih al-Bukhari** | Muhammad ibn Isma'il al-Bukhari | 256 H | 7563 |
+| 2 | **Sahih Muslim** | Muslim ibn al-Hajjaj an-Naysaburi | 261 H | 3033 (numérotation de Muhammad Fu'ad 'Abd al-Baqi, sans les répétitions) |
+| 3 | **Sunan Abi Dawud** | Sulayman ibn al-Ash'ath as-Sijistani | 275 H | 5274 |
+| 4 | **Jami' at-Tirmidhi** | Muhammad ibn 'Isa at-Tirmidhi | 279 H | 3956 |
+| 5 | **Sunan an-Nasa'i** (al-Mujtaba) | Ahmad ibn Shu'ayb an-Nasa'i | 303 H | 5758 |
+| 6 | **Sunan Ibn Majah** | Muhammad ibn Yazid al-Qazwini | 273 H | 4341 |
 
-**📜 Le jugement d'Ibn as-Salah**
-
-**« Le premier à avoir composé un recueil d'authentique est al-Bukhari. Muslim l'a suivi ; il a appris d'al-Bukhari et profité de lui, et il partage avec lui la plupart de ses maîtres. Leurs deux livres sont les plus authentiques après le Livre d'Allah. »**
-
-Puis : **« Le livre d'al-Bukhari est le plus authentique des deux, et le plus riche en enseignements. »**
-
-*(Ibn as-Salah, Muqaddima)*
-
-</div>
-
-### Pourquoi al-Bukhari passe en premier
-
-Ibn Hajar l'explique dans la **Nuzhat an-Nazar** :
-
-| Critère | Al-Bukhari | Muslim |
-|---------|------------|--------|
-| **Continuité** | Il exige que le rapporteur ait **rencontré**, au moins une fois, celui dont il rapporte | Il se contente que les deux aient été **contemporains** |
-| **Rapporteurs** | Moins de rapporteurs critiqués, et souvent ses propres maîtres, dont il connaissait bien le hadith | Davantage de rapporteurs critiqués |
-| **Critiques** | Moins de hadiths critiqués | Davantage de hadiths critiqués |
-
-### L'avis de Muslim, dans ses propres mots
-
-Dans son introduction, Muslim défend son avis : quand un rapporteur fiable rapporte d'un autre fiable, et qu'ils ont vécu à la même époque, de sorte qu'ils ont **pu se rencontrer**, **la transmission est établie**, même si aucun récit ne dit qu'ils se sont rencontrés, **sauf preuve claire** qu'il ne l'a pas rencontré ou n'a rien entendu de lui. Exiger la preuve de la rencontre est, pour lui, **« un avis inventé, nouveau »**.
-
-### Ce qu'il faut savoir sur les deux Sahih
-
-- **Le nombre :** Ibn as-Salah compte **7 275 hadiths** dans le Sahih d'al-Bukhari **avec les répétitions** ; on a dit **environ 4 000** sans les répétitions, et il remarque que ce compte peut inclure des paroles de Compagnons et de Successeurs.
-- **Ils n'ont pas tout réuni :** Ibn as-Salah note qu'al-Mustadrak d'al-Hakim contient **beaucoup d'authentique** qui leur a échappé, même si certains de ses hadiths sont discutés.
-- **Quelques critiques :** des spécialistes comme **ad-Daraqutni** ont critiqué **quelques passages** ; pour le reste, la communauté a reçu les deux livres avec acceptation. *(Ibn as-Salah, Muqaddima)*
+> 💡 Les années de décès viennent du *Taqrib at-Tahdhib* d'Ibn Hajar. Les nombres sont ceux des éditions courantes et varient selon la façon de compter.
 
 ---
 
-## 📗 Les Sunan
+## 📚 Le Sahih d'al-Bukhari
 
-### Sunan Abi Dawud
+### 🔷 L'auteur
 
-Ibn as-Salah rapporte qu'Abu Dawud a dit de son livre : **« J'y ai mentionné l'authentique, et ce qui lui ressemble et s'en approche »**, et : **« Ce qui, dans mon livre, a une faiblesse grave, je l'ai expliqué ; ce sur quoi je n'ai rien dit est valable (salih), et certains sont plus authentiques que d'autres. »**
+> **« Muhammad ibn Isma'il ibn Ibrahim ibn al-Mughira al-Ju'fi, Abu 'Abdillah al-Bukhari, montagne de mémoire et imam du monde dans la compréhension du hadith, de la onzième génération ; il mourut en l'an 56, en shawwal, à soixante-deux ans. »**
+>
+> — **Ibn Hajar, Taqrib at-Tahdhib**
 
-Ibn as-Salah en tire une conséquence : un hadith qu'Abu Dawud cite **sans commentaire**, absent des deux Sahih, est **hasan selon Abu Dawud**, mais il peut **ne pas l'être selon d'autres**. *(Muqaddima)*
+### 📌 Al-Bukhari parle de son livre
 
-### Jami' at-Tirmidhi
+| Parole | Source |
+|--------|--------|
+| *« Je n'ai mis dans mon livre al-Jami' que ce qui est authentique, et j'ai laissé des hadiths authentiques pour ne pas l'allonger. »* | Rapporté par Ibn as-Salah |
+| *« Je n'ai placé aucun hadith dans mon livre le Sahih sans m'être lavé (ghusl) auparavant et avoir prié deux rak'a. »* | Rapporté par adh-Dhahabi dans Siyar A'lam an-Nubala', avec sa chaîne jusqu'à al-Firabri |
+| *« Je connais par cœur cent mille hadiths authentiques et deux cent mille non authentiques. »* | Cité par Ibn as-Salah |
 
-Pour Ibn as-Salah, le livre d'at-Tirmidhi est **la référence pour connaître le hadith hasan** : c'est lui qui a fait connaître ce terme. Mais les manuscrits **ne s'accordent pas toujours** sur « hasan » ou « hasan sahih » : il faut comparer plusieurs copies. *(Muqaddima)*
+### 📊 Chiffres
 
-<div class="quote-box">
+| Élément | Nombre |
+|---------|--------|
+| **Ses hadiths, répétitions comprises** | Ibn as-Salah : **« Sept mille deux cent soixante-quinze hadiths, en comptant les hadiths répétés »** |
+| **Les livres** | 97 livres dans la numérotation courante |
+| **Dernier numéro de la numérotation courante** | 7563 |
 
-**📜 La méthode d'at-Tirmidhi, sur un exemple réel**
+### 🔷 Sa méthode pour la continuité
 
-Maymuna رضي الله عنها a dit : **« Je me lavais de la janaba avec le Messager d'Allah ﷺ, à partir d'un même récipient. »**
-
-Puis at-Tirmidhi ajoute :
-- **son jugement** : « Ce hadith est hasan sahih » ;
-- **la pratique des savants** : « C'est l'avis de la plupart des juristes : il n'y a pas de mal à ce que l'homme et la femme se lavent à partir d'un même récipient » ;
-- **les autres Compagnons** qui rapportent sur ce sujet : « Il y a sur ce sujet des récits de 'Ali, 'Aisha, Anas, Umm Hani', Umm Subayya al-Juhaniyya, Umm Salama et Ibn 'Umar » ;
-- **l'identité d'un rapporteur** : « Abu ash-Sha'tha' s'appelle Jabir ibn Zayd ».
-
-*(at-Tirmidhi 62)*
-
-</div>
-
-Que veut dire « hasan sahih » ? Ibn Hajar : s'il n'y a qu'une seule chaîne, cela traduit **une hésitation** sur le rapporteur ; sinon, cela veut dire que **l'une des chaînes est hasan et l'autre sahih**. *(Nukhbat al-Fikar)*
-
-### Sunan an-Nasa'i
-
-Adh-Dhahabi : **« Personne, au tournant de l'an 300, n'était plus grand mémorisateur qu'an-Nasa'i. Il était plus habile dans le hadith, ses défauts et ses rapporteurs que Muslim, Abu Dawud et Abu 'Isa (at-Tirmidhi), et il courait dans la même arène qu'al-Bukhari et Abu Zur'a. »** *(Siyar A'lam an-Nubala')*
-
-### Sunan Ibn Majah
-
-Adh-Dhahabi le dit né en **209** et mort en **ramadan 273** *(Siyar)*. Son livre contient des hadiths authentiques, mais aussi des hadiths faibles : la leçon 6 en donne un exemple signalé par Ibn as-Salah.
+Ibn Hajar écrit dans Nuzhat an-Nazar, à propos du "'an" d'un contemporain : **« On a dit aussi : pour comprendre le "'an" d'un contemporain comme une audition, il faut qu'il soit établi qu'ils se sont rencontrés, le maître et celui qui rapporte de lui, ne serait-ce qu'une seule fois… et c'est l'avis retenu, à la suite de 'Ali ibn al-Madini, d'al-Bukhari et d'autres critiques. »**
 
 ---
 
-## 🗂️ Deux autres livres à connaître
+## 📚 Le Sahih de Muslim
 
-| Livre | Auteur | Ce qu'il faut en savoir |
-|-------|--------|-------------------------|
-| **Al-Muwatta'** | Malik ibn Anas | Le recueil de l'imam de Médine : hadiths, paroles de Compagnons et avis de Malik |
-| **Al-Mustadrak** | Al-Hakim | Ce qui manquerait aux deux Sahih : beaucoup d'authentique, mais certains hadiths discutés *(Ibn as-Salah)* |
+### 🔷 L'auteur
 
----
+> **« Muslim ibn al-Hajjaj ibn Muslim al-Qushayri an-Naysaburi, fiable, mémorisateur, imam, auteur, savant en fiqh ; il mourut en l'an 61, à cinquante-sept ans. »**
+>
+> — **Ibn Hajar, Taqrib at-Tahdhib**
 
-## 🎯 À toi de jouer
+Ibn as-Salah écrit : **« Muslim, bien qu'il ait pris d'al-Bukhari et profité de lui, partage avec lui la plupart de ses maîtres. »**
 
-<div class="scene-box">
+### 📌 Ce qui distingue les deux Sahih
 
-**Exercice :** relis l'exemple d'at-Tirmidhi 62 ci-dessus.
+| Aspect | Al-Bukhari | Muslim |
+|--------|------------|--------|
+| **Organisation** | Il répète le hadith dans plusieurs chapitres et en tire des enseignements | Il réunit les voies et les variantes d'un hadith au même endroit |
+| **Introduction** | Pas d'introduction | Une introduction sur la méthode de transmission |
+| **Titres des chapitres** | On y trouve des athar et des mu'allaq | Ibn as-Salah : **« Il n'y a, après son introduction, que le hadith authentique, présenté à la suite »** |
+| **Le "'an"** | Il exige que la rencontre soit établie, ne serait-ce qu'une fois | Il se contente de la contemporanéité avec possibilité de rencontre (voir ci-dessous) |
 
-1. Quel jugement at-Tirmidhi porte-t-il sur ce hadith ?
-2. Combien d'autres Compagnons cite-t-il sur ce sujet ?
-3. Pourquoi précise-t-il le nom d'Abu ash-Sha'tha' ?
+### 📌 L'introduction de Muslim : que vaut le "'an" ?
 
-</div>
+Muslim écrit : **« Tout homme fiable qui rapporte un hadith d'un autre comme lui, s'il lui était possible de le rencontrer et de l'entendre parce qu'ils vivaient à la même époque, même si aucun récit ne dit qu'ils se sont réunis ou parlé, sa transmission est établie et elle fait preuve, sauf s'il existe un indice clair que ce transmetteur n'a pas rencontré celui de qui il rapporte, ou n'a rien entendu de lui. »**
 
-**Réponses :** 1. « Hasan sahih ». 2. Sept. 3. Pour qu'on identifie sans erreur le rapporteur, connu sous sa kunya : Jabir ibn Zayd.
+### 📌 Lequel des deux Sahih est le plus authentique ?
 
----
-
-## 📝 Résumé de la leçon
-
-| Point | À retenir | Source |
-|-------|-----------|--------|
-| **Les deux Sahih** | Les livres les plus authentiques après le Livre d'Allah ; al-Bukhari en premier | Ibn as-Salah |
-| **Al-Bukhari et Muslim** | Rencontre exigée, contre contemporanéité | Nuzhat an-Nazar ; introduction de Muslim |
-| **Abu Dawud** | Ce qu'il laisse sans commentaire est hasan pour lui, pas forcément pour d'autres | Ibn as-Salah |
-| **At-Tirmidhi** | Jugement, pratique des savants, autres Compagnons | At-Tirmidhi 62 |
-| **An-Nasa'i** | Un très grand critique | Siyar A'lam an-Nubala' |
-| **Ibn Majah** | Authentique et faible mêlés : vérifier | Leçon 6 |
+| Auteur | Parole |
+|--------|--------|
+| **Abu 'Ali an-Naysaburi** (maître d'al-Hakim) | *« Il n'y a pas sous la voûte du ciel de livre plus authentique que celui de Muslim ibn al-Hajjaj. »* |
+| **Ibn as-Salah** | *« Puis le livre d'al-Bukhari est le plus authentique des deux et le plus riche en enseignements. »* Il comprend la parole d'Abu 'Ali en ce sens que le livre de Muslim **« n'est mêlé de rien d'autre que l'authentique »** |
+| **Muslim** lui-même | *« Je n'ai pas mis ici tout ce qui est authentique selon moi ; je n'ai mis ici que ce sur quoi ils se sont accordés. »* |
 
 ---
 
-## 💡 Pause et réflexion
+## 📚 Les Sunan d'Abu Dawud
 
-<div class="quote-box">
+### 🔷 L'auteur
 
-Abu Hurayra رضي الله عنه a dit : **« Aucun des Compagnons du Prophète ﷺ ne rapporte plus de hadiths que moi, sauf 'Abdullah ibn 'Amr : lui écrivait, et moi je n'écrivais pas. »**
+> **« Sulayman ibn al-Ash'ath ibn Ishaq ibn Bashir ibn Shaddad al-Azdi as-Sijistani, Abu Dawud, fiable, mémorisateur, auteur des Sunan et d'autres ouvrages, parmi les grands savants, de la onzième génération ; il mourut en l'an 75. »**
+>
+> — **Ibn Hajar, Taqrib at-Tahdhib**
 
-*(Al-Bukhari 113)*
+### 📌 Sa méthode, dans ses propres mots
 
-Ces six livres sont l'aboutissement de cet effort : écrire, vérifier, et transmettre.
+Ibn as-Salah rapporte d'Abu Dawud :
 
-</div>
+| Sa parole | Ce qu'elle signifie |
+|-----------|---------------------|
+| *« J'y ai mis l'authentique, ce qui lui ressemble et ce qui s'en approche. »* | Son livre réunit l'authentique et ce qui est en dessous |
+| *« Ce qui, dans mon livre, a une faiblesse grave, je l'ai signalé ; ce sur quoi je n'ai rien dit est valable, et certains sont plus authentiques que d'autres. »* | Son silence ne signifie pas une authenticité absolue |
+
+> 💡 Ibn as-Salah ajoute : **« Il peut s'y trouver ce qui n'est pas hasan selon d'autres. »** On examine donc le jugement de chaque hadith.
 
 ---
 
-**Ô Seigneur, augmente ma science !** 📖`;
+## 📚 Le Jami' d'at-Tirmidhi
+
+### 🔷 L'auteur
+
+> **« Muhammad ibn 'Isa ibn Sawra ibn Musa ibn ad-Dahhak as-Sulami at-Tirmidhi, Abu 'Isa, l'auteur du Jami', l'un des imams, de la douzième génération ; il mourut en l'an 79. »**
+>
+> — **Ibn Hajar, Taqrib at-Tahdhib**
+
+### 📌 Ce qui le distingue
+
+| Particularité | Description |
+|---------------|-------------|
+| **Le jugement des hadiths** | Il juge la plupart des hadiths : sahih, hasan, gharib… |
+| **Une référence pour le hasan** | Ibn as-Salah : **« Le livre d'Abu 'Isa at-Tirmidhi est une référence pour connaître le hadith hasan : c'est lui qui en a fait connaître le nom et l'a souvent mentionné dans son Jami' »** |
+| **La pratique des savants** | Après les hadiths, il mentionne ceux qui les ont appliqués : Compagnons, Successeurs et juristes |
+
+### 📌 La terminologie d'at-Tirmidhi
+
+| Terme | Sens |
+|-------|------|
+| **Hasan** | Ibn as-Salah rapporte qu'il entend par hasan : **« Qu'il n'y ait dans son isnad personne qui soit soupçonné de mensonge, que ce ne soit pas un hadith anormal, et qu'il soit rapporté par une autre voie de façon semblable »** |
+| **Hasan sahih** | Ibn Hajar, dans la Nukhba : **« Si les deux sont réunis, c'est par hésitation sur le transmetteur quand il est seul ; sinon, c'est en considérant deux isnads »** |
+| **Gharib** | Un seul transmetteur l'a rapporté ; il peut être authentique ou faible |
+
+---
+
+## 📚 Les Sunan d'an-Nasa'i
+
+### 🔷 L'auteur
+
+> **« Ahmad ibn Shu'ayb ibn 'Ali ibn Sinan ibn Bahr ibn Dinar, Abu 'Abd ar-Rahman an-Nasa'i, le hafiz, l'auteur des Sunan ; il mourut en l'an trois cent trois, à quatre-vingt-huit ans. »**
+>
+> — **Ibn Hajar, Taqrib at-Tahdhib**
+
+### 📌 Sa place
+
+> **Adh-Dhahabi a dit : « Il n'y avait personne, au tournant de l'an trois cent, qui eût meilleure mémoire qu'an-Nasa'i ; il est plus expert dans le hadith, ses défauts et ses transmetteurs que Muslim, qu'Abu Dawud et qu'Abu 'Isa, et il court dans l'arène d'al-Bukhari et d'Abu Zur'a. »**
+>
+> — **Siyar A'lam an-Nubala'**
+
+### 🔷 Al-Kubra et al-Mujtaba
+
+| Version | Description |
+|---------|-------------|
+| **As-Sunan al-Kubra** | Le livre le plus vaste |
+| **Al-Mujtaba** (la petite) | Adh-Dhahabi : **« Le livre al-Mujtaba, qui en est tiré, une sélection d'Abu Bakr Ibn as-Sunni »** ; c'est celui qui circule aujourd'hui parmi les six recueils |
+
+---
+
+## 📚 Les Sunan d'Ibn Majah
+
+### 🔷 L'auteur
+
+> **« Muhammad ibn Yazid ar-Rab'i al-Qazwini, Abu 'Abdillah Ibn Majah, l'auteur des Sunan, l'un des imams, hafiz ; il composa les Sunan, le Tafsir et l'Histoire, et mourut en l'an 73, à soixante-quatre ans. »**
+>
+> — **Ibn Hajar, Taqrib at-Tahdhib**
+
+### 📌 Ce qui le distingue
+
+| Aspect | Description |
+|--------|-------------|
+| **Les zawa'id** | Il contient des hadiths absents des cinq autres |
+| **Le jugement** | Comme les autres Sunan : on y trouve du sahih, du hasan et du da'if ; on examine donc le jugement de chaque hadith |
+
+---
+
+## 📊 Comment utiliser ces livres ?
+
+| Source | Règle |
+|--------|-------|
+| **Dans les deux Sahih** | ✅ Ibn as-Salah tient pour authentique ce qu'ils contiennent, **parce que la communauté a reçu chacun de leurs deux livres avec acceptation**, sauf **quelques passages critiqués par certains critiques parmi les hafiz, comme ad-Daraqutni et d'autres** |
+| **Dans les quatre Sunan** | ⚠️ On examine le jugement de chaque hadith |
+| **Ailleurs** | ⚠️ Il faut le jugement des savants |
+
+---
+
+## 📚 Autres recueils importants
+
+| Recueil | Auteur | Particularité |
+|---------|--------|---------------|
+| **Al-Muwatta'** | L'imam Malik (m. 179 H) | Parmi les plus anciens recueils classés par chapitres ; il réunit le marfu', les paroles des Compagnons et des Successeurs, et le fiqh de Malik |
+| **Al-Musnad** | L'imam Ahmad ibn Hanbal (m. 241 H) | Classé selon les noms des Compagnons |
+| **Les Sunan d'ad-Darimi** (al-Musnad) | Ad-Darimi (m. 255 H) | Ibn Hajar : **« Fiable, éminent, précis »** ; Muslim, Abu Dawud et at-Tirmidhi rapportent de lui |
+| **Le Sahih d'Ibn Hibban** | Ibn Hibban (m. 354 H) | Un classement propre, par catégories |
+| **Al-Mustadrak 'ala as-Sahihayn** | Al-Hakim (m. 405 H) | Ibn as-Salah : **« Un grand livre qui contient beaucoup de ce qui leur a échappé ; même si certaines parties sont critiquées, il en reste beaucoup d'authentique »** |
+
+---
+
+## 🌍 Outils d'aujourd'hui
+
+| Outil | Description | Lien |
+|-------|-------------|------|
+| **Dorar (ad-Durar as-Saniyya)** | Encyclopédie du hadith avec les jugements des savants | dorar.net |
+| **Islamweb** | Les six recueils et leurs commentaires | islamweb.net |
+| **Sunnah.com** | Les six recueils en arabe et en anglais, avec la numérotation | sunnah.com |
+
+### 💡 Comment citer un hadith ?
+
+| ❌ Faux | ✅ Juste |
+|---------|---------|
+| "Le Prophète ﷺ a dit…" sans source | "Rapporté par al-Bukhari (n°…)" |
+| "Dans un hadith…" | "Rapporté par Muslim dans son Sahih…" |
+| Une source inconnue | Revenir au livre lui-même |
+
+---
+
+## ❓ Questions fréquentes
+
+### Q1 : Pourquoi place-t-on al-Bukhari avant Muslim ?
+
+> **Réponse** : Ibn as-Salah dit : **« Le livre d'al-Bukhari est le plus authentique des deux et le plus riche en enseignements. »** Et Ibn Hajar écrit dans la Nukhba : **« C'est pourquoi on a placé en premier le Sahih d'al-Bukhari, puis celui de Muslim. »** Parmi ses raisons : il exige que la rencontre soit établie, comme le lui attribue Ibn Hajar dans Nuzhat an-Nazar.
+
+### Q2 : Peut-on critiquer un hadith des deux Sahih ?
+
+> **Réponse** : Certains hafiz, comme ad-Daraqutni, ont critiqué **quelques passages**, comme le dit Ibn as-Salah, et ils sont connus des spécialistes. C'est le travail des imams de la critique, pas de n'importe quel lecteur.
+
+### Q3 : Pourquoi le Muwatta' n'est-il pas parmi les six ?
+
+> **Réponse** : Le Muwatta' est un livre éminent ; Ibn as-Salah rapporte qu'ash-Shafi'i a dit : **« Je ne connais pas sur terre de livre de science plus juste que le livre de Malik »**, puis il ajoute : **« Il ne l'a dit qu'avant l'existence des deux livres d'al-Bukhari et de Muslim. »** Le Muwatta' contient, avec les hadiths du Prophète ﷺ, des récits rapportés sans chaîne (balaghat), des paroles de Compagnons et de Successeurs, et le fiqh de Malik lui-même.
+
+---
+
+## 🎯 Mise en pratique
+
+### 📌 Le défi de la semaine
+
+1. **Visite** Sunnah.com et découvre l'organisation de chaque recueil
+2. **Compare** un même hadith chez al-Bukhari et chez Muslim : les chaînes sont-elles les mêmes ?
+3. **Retiens** les années de décès des six imams
+
+---
+
+## 📝 Résumé des points clés
+
+| # | Point | Détail |
+|---|-------|--------|
+| 1 | **Les deux Sahih** | Les livres les plus authentiques après le Livre d'Allah |
+| 2 | **Les Sunan** | Abu Dawud, at-Tirmidhi, an-Nasa'i, Ibn Majah |
+| 3 | **Al-Bukhari** | Placé en premier ; dans sa méthode : exiger que la rencontre soit établie |
+| 4 | **At-Tirmidhi** | Une référence pour le hasan ; il mentionne la pratique des savants |
+| 5 | **Vérifier** | Rapporter chaque hadith à sa source, avec son numéro |
+
+---
+
+## 📚 Pour aller plus loin
+
+| Ouvrage | Auteur | Intérêt |
+|---------|--------|---------|
+| *Fath al-Bari* | Ibn Hajar | Commentaire du Sahih d'al-Bukhari |
+| *Hady as-Sari* | Ibn Hajar | L'introduction de Fath al-Bari |
+| *Al-Minhaj, sharh Sahih Muslim* | An-Nawawi | Commentaire du Sahih de Muslim |
+| *Tuhfat al-Ahwadhi* | Al-Mubarakfuri | Commentaire du Jami' d'at-Tirmidhi |
+| *Taqrib at-Tahdhib* | Ibn Hajar | Notices des imams et de leurs transmetteurs |
+
+---
+
+**Et Allah sait mieux**
+
+> **﴿ Prenez ce que le Messager vous donne; et ce qu'il vous interdit, abstenez-vous en ﴾**
+>
+> — **[Al-Hashr : 7]**
+`;
