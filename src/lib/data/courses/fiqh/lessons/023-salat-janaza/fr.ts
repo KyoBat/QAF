@@ -1,11 +1,11 @@
 /**
  * Fiqh - Leçon 023: صلاة الجنازة (La Prière Funéraire)
- * Contenu en Français - Approche Multi-Madhhab (Priorité Maliki)
+ * Contenu en Français - version vérifiée (sources : Bukhari, Muslim, Tirmidhi, Muwatta)
  */
 
 export const content = `# 📜 صَلَاةُ الْجَنَازَةِ — La Prière Funéraire
 
-> *« Priez sur votre compagnon » (al-Bukhārī 2289)* — La prière funéraire est une invocation pour le défunt et une obligation collective pour la communauté.
+> *« Priez sur votre compagnon »* (Al-Bukhari 2289) — La prière funéraire est une invocation pour le défunt, et une grande récompense pour celui qui y assiste.
 
 ---
 
@@ -14,40 +14,19 @@ export const content = `# 📜 صَلَاةُ الْجَنَازَةِ — La Pr
 ### La Sunnah
 
 > عَنْ **أَبِي هُرَيْرَةَ** رَضِيَ اللهُ عَنْهُ أَنَّ رَسُولَ اللهِ ﷺ قَالَ:
-> **« مَنْ شَهِدَ الْجَنَازَةَ حَتَّى يُصَلَّى عَلَيْهَا فَلَهُ قِيرَاطٌ، وَمَنْ شَهِدَهَا حَتَّى تُدْفَنَ فَلَهُ قِيرَاطَانِ »**
-> قِيلَ: وَمَا الْقِيرَاطَانِ؟ قَالَ: **« مِثْلُ الْجَبَلَيْنِ الْعَظِيمَيْنِ »**
-> *« Quiconque suit un convoi funéraire jusqu'à ce qu'on prie sur lui aura un qirat, et s'il reste jusqu'à l'enterrement, il aura deux qirat. — Qu'est-ce que les deux qirat ? — Comme deux immenses montagnes. »*
+> **« مَنْ شَهِدَ الْجَنَازَةَ حَتَّى يُصَلِّيَ عَلَيْهَا فَلَهُ قِيرَاطٌ، وَمَنْ شَهِدَ حَتَّى تُدْفَنَ كَانَ لَهُ قِيرَاطَانِ »** قِيلَ: وَمَا الْقِيرَاطَانِ؟ قَالَ: **« مِثْلُ الْجَبَلَيْنِ الْعَظِيمَيْنِ »**
+> *« Celui qui assiste au convoi jusqu'à prier sur le défunt a un qirat ; celui qui y assiste jusqu'à l'enterrement a deux qirat. — Que sont les deux qirat ? — Comme deux immenses montagnes. »*
 > — Sahih Al-Bukhari (1325)
 
-> عَنْ **أَبِي هُرَيْرَةَ** رَضِيَ اللهُ عَنْهُ أَنَّ رَسُولَ اللهِ ﷺ قَالَ:
-> **« أَسْرِعُوا بِالْجَنَازَةِ، فَإِنْ تَكُ صَالِحَةً فَخَيْرٌ تُقَدِّمُونَهَا إِلَيْهِ، وَإِنْ تَكُ سِوَى ذَلِكَ فَشَرٌّ تَضَعُونَهُ عَنْ رِقَابِكُمْ »**
-> *« Hâtez-vous pour le convoi funéraire, car s'il était vertueux, c'est vers un bien que vous l'emmenez. Et s'il en était autrement, c'est un mal que vous déposez de vos épaules. »*
+> عَنْ **أَبِي هُرَيْرَةَ** رَضِيَ اللهُ عَنْهُ عَنِ النَّبِيِّ ﷺ قَالَ:
+> **« أَسْرِعُوا بِالْجِنَازَةِ، فَإِنْ تَكُ صَالِحَةً فَخَيْرٌ تُقَدِّمُونَهَا إِلَيْهِ، وَإِنْ يَكُ سِوَى ذَلِكَ فَشَرٌّ تَضَعُونَهُ عَنْ رِقَابِكُمْ »**
+> *« Hâtez-vous avec le défunt : s'il était vertueux, c'est vers un bien que vous l'avancez ; s'il était autrement, c'est un mal que vous ôtez de vos épaules. »*
 > — Sahih Al-Bukhari (1315)
 
 > عَنْ **عَوْفِ بْنِ مَالِكٍ** رَضِيَ اللهُ عَنْهُ قَالَ: صَلَّى رَسُولُ اللهِ ﷺ عَلَى جَنَازَةٍ فَحَفِظْتُ مِنْ دُعَائِهِ:
-> **« اللَّهُمَّ اغْفِرْ لَهُ وَارْحَمْهُ، وَعَافِهِ وَاعْفُ عَنْهُ، وَأَكْرِمْ نُزُلَهُ، وَوَسِّعْ مُدْخَلَهُ، وَاغْسِلْهُ بِالْمَاءِ وَالثَّلْجِ وَالْبَرَدِ »**
+> **« اللَّهُمَّ اغْفِرْ لَهُ وَارْحَمْهُ، وَعَافِهِ وَاعْفُ عَنْهُ، وَأَكْرِمْ نُزُلَهُ، وَوَسِّعْ مُدْخَلَهُ، وَاغْسِلْهُ بِالْمَاءِ وَالثَّلْجِ وَالْبَرَدِ، وَنَقِّهِ مِنَ الْخَطَايَا كَمَا نَقَّيْتَ الثَّوْبَ الْأَبْيَضَ مِنَ الدَّنَسِ »**
+> *« Ô Allah, pardonne-lui, fais-lui miséricorde, préserve-le et efface ses fautes ; accueille-le avec honneur, élargis sa demeure, lave-le avec l'eau, la neige et la grêle, et purifie-le de ses fautes comme Tu purifies le vêtement blanc de la souillure. »*
 > — Sahih Muslim (963)
-
-### 📚 Référencement (التخريج)
-
-| Source | Numéro | Statut |
-|--------|--------|--------|
-| **Sahih Al-Bukhari** | 1245, 1315, 1325 | ✅ Sahih |
-| **Sahih Muslim** | 963 | ✅ Sahih |
-| **Sunan Ibn Majah** | 1458 | ✅ Sahih (al-Albānī) |
-
----
-
-## 🎓 Paroles des Savants (أقوال العلماء)
-
-> **Imam Malik** رحمه الله a dit dans *Al-Mudawwana* :
-> *« La prière funéraire est une obligation collective (fard kifaya). Si certains l'accomplissent, les autres en sont dispensés. »*
-
-> **Ibn Rushd** رحمه الله a écrit dans *Bidayat Al-Mujtahid* :
-> *« Les savants ont divergé sur la récitation de la Fatiha dans la prière funéraire. Les Malikites et Hanafites ne la récitent pas. »*
-
-> **An-Nawawi** رحمه الله a mentionné dans *Al-Majmu'* :
-> *« La prière funéraire est une invocation (du'a) et non une prière classique, c'est pourquoi elle n'a pas de ruku' ni de sujud. »*
 
 ---
 
@@ -57,244 +36,136 @@ export const content = `# 📜 صَلَاةُ الْجَنَازَةِ — La Pr
 
 | Terme Arabe | Translittération | Racine | Définition Technique |
 |-------------|------------------|--------|---------------------|
-| **جَنَازَة** | Janaza | ج-ن-ز | Corps du défunt / prière funéraire |
-| **تَكْبِيرَات** | Takbirat | ك-ب-ر | Les quatre proclamations "Allahu Akbar" |
-| **كَفَن** | Kafan | ك-ف-ن | Linceul, tissu enveloppant le défunt |
+| **جَنَازَة** | Janaza | ج-ن-ز | Le défunt sur sa civière ; la prière sur lui |
+| **تَكْبِيرَة** | Takbira | ك-ب-ر | Dire « Allahu akbar » |
+| **كَفَن** | Kafan | ك-ف-ن | Linceul |
 | **دَفْن** | Dafn | د-ف-ن | Enterrement |
-| **قِيرَاط** | Qirat | — | Unité de récompense |
+| **قِيرَاط** | Qirat | ق-ر-ط | Mesure de récompense, « comme une immense montagne » |
 
 ---
 
 ## 📚 Explication Détaillée (الشرح المفصل)
 
-### 🔷 Statut et Importance
+### 🔷 La Forme de la Prière
 
-La prière funéraire est une **obligation collective (فرض كفاية)** : si certains l'accomplissent, les autres en sont dispensés.
+| Élément | Source |
+|---------|--------|
+| **Quatre takbirat** | Il annonça la mort d'An-Najashi le jour même, sortit à l'esplanade, aligna les gens et dit quatre takbirat (Al-Bukhari 1245 ; Al-Muwaṭṭa' 16, 14) |
+| **Louange, prière sur le Prophète ﷺ, invocation** | Abu Hurayra : « Quand le défunt est posé, je dis le takbir, je loue Allah et je prie sur Son Prophète, puis je dis : “Ô Allah, c'est Ton serviteur…” » (Al-Muwaṭṭa' 16, 17) |
+| **Sans récitation chez Ibn 'Umar** | Ibn 'Umar ne récitait pas dans la prière sur le défunt (Al-Muwaṭṭa' 16, 19) |
+| **Le salut** | Ibn 'Umar saluait de façon que ses voisins l'entendent (Al-Muwaṭṭa' 16, 25) |
+| **En état de pureté** | Ibn 'Umar : « Nul ne prie sur un défunt s'il n'est pas en état de pureté » (Al-Muwaṭṭa' 16, 26) |
+| **Pour une femme** | Samura : il pria sur une femme morte en couches et se tint à son milieu (Al-Bukhari 1332) |
 
-<div class="scene-box">
+### 🔷 Les Invocations pour le Défunt
 
-**📜 La Scène des Deux Qirat — Le mérite d'accompagner les funérailles**
+#### Pour le défunt
 
-*Les compagnons étaient assis avec le Prophète ﷺ...*
+> **اللَّهُمَّ اغْفِرْ لَهُ وَارْحَمْهُ، وَعَافِهِ وَاعْفُ عَنْهُ، وَأَكْرِمْ نُزُلَهُ، وَوَسِّعْ مُدْخَلَهُ، وَاغْسِلْهُ بِالْمَاءِ وَالثَّلْجِ وَالْبَرَدِ**
+> — Muslim (963)
 
-**Le Prophète ﷺ :** « Quiconque suit un convoi funéraire jusqu'à ce qu'on prie sur lui aura un qirat, et s'il reste jusqu'à l'enterrement, il aura deux qirat »
+#### Pour un enfant
 
-**Les Compagnons :** Qu'est-ce que les deux qirat ?
+> Sa'id ibn al-Musayyib pria derrière Abu Hurayra sur un enfant qui n'avait jamais commis de faute, et l'entendit dire : **« Ô Allah, protège-le du châtiment de la tombe. »**
+> — [Al-Muwaṭṭa' 16, 18]
 
-**Le Prophète ﷺ :** « Comme **deux immenses montagnes** »
+### 🔷 Celui qui Arrive en Retard
 
-</div>
-
-### 🔷 Sur qui prie-t-on ?
-
-| Catégorie | Prière |
+| Situation | Source |
 |-----------|--------|
-| **Tout musulman** | ✅ Obligatoire (fard kifaya) |
-| **L'enfant mort-né qui a crié** | ✅ On prie sur lui |
-| **Le fœtus de 4+ mois** | ✅ On prie sur lui (Malikites) |
-| **Le martyr du champ de bataille** | ❌ Pas de prière ni lavage |
-| **Le non-musulman** | ❌ Pas de prière |
+| **Takbirat manquées** | Ibn Shihab : il rattrape ce qu'il a manqué (Al-Muwaṭṭa' 16, 16) |
+| **Défunt déjà enterré** | Le Prophète ﷺ pria sur la tombe de la femme qui balayait la mosquée, dont on ne l'avait pas averti (Muslim 956 ; Al-Bukhari 1337) |
 
-### 🔷 Description de la Prière
+### 🔷 Le Lieu de la Prière
 
-| Élément | Description |
-|---------|-------------|
-| **Pas de ruku' ni sujud** | Prière debout uniquement |
-| **4 Takbirat** | Avec du'a entre chaque |
-| **Fin par taslim** | Un seul taslim (Malikites) |
-| **Sans adhan ni iqama** | Comme la prière du Aïd |
+| Lieu | Source |
+|------|--------|
+| **L'esplanade** | Pour An-Najashi, il sortit à l'esplanade (Al-Bukhari 1245) |
+| **La mosquée** | 'Aisha : le Prophète ﷺ pria sur Suhayl ibn Bayda' dans la mosquée (Muslim 973) |
 
-### 🔷 Les 4 Takbirat et ce qu'on récite (Méthode Malikite)
+### 🔷 Le Martyr d'Uhud
 
-| Takbira | Ce qu'on récite |
-|---------|-----------------|
-| **1ère** | Du'a d'ouverture (optionnel) |
-| **2ème** | Salat 'ala An-Nabi ﷺ |
-| **3ème** | Du'a pour le défunt |
-| **4ème** | Du'a général, puis taslim |
+> Il ordonna d'enterrer les martyrs d'Uhud dans leur sang : **ils ne furent pas lavés, et on ne pria pas sur eux.**
+> — [Al-Bukhari 1343]
 
-### 🔷 Les Du'a de la Prière Funéraire
+### 🔷 Le Deuil
 
-#### Du'a après la 2ème Takbira — Salat sur le Prophète ﷺ
-
-> **اللَّهُمَّ صَلِّ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ، كَمَا صَلَّيْتَ عَلَى إِبْرَاهِيمَ وَعَلَى آلِ إِبْرَاهِيمَ، إِنَّكَ حَمِيدٌ مَجِيدٌ**
-
-#### Du'a après la 3ème Takbira — Du'a pour le défunt
-
-> **اللَّهُمَّ اغْفِرْ لَهُ وَارْحَمْهُ، وَعَافِهِ وَاعْفُ عَنْهُ، وَأَكْرِمْ نُزُلَهُ، وَوَسِّعْ مُدْخَلَهُ، وَاغْسِلْهُ بِالْمَاءِ وَالثَّلْجِ وَالْبَرَدِ، وَنَقِّهِ مِنَ الْخَطَايَا كَمَا نَقَّيْتَ الثَّوْبَ الْأَبْيَضَ مِنَ الدَّنَسِ**
-
-### 🔷 Position par rapport au défunt
-
-| Défunt | Position de l'imam (Malikite) |
-|--------|-------------------------------|
-| **Homme** | Au niveau du **milieu** du corps |
-| **Femme** | Au niveau du **milieu** du corps |
-
----
-
-## ⚖️ Points de vue des Écoles (آراء المذاهب)
-
-| Question | 🟡 Malikite | 🟢 Hanafite | 🔵 Shafiite | 🟣 Hanbalite |
-|----------|-------------|-------------|-------------|--------------|
-| **Réciter la Fatiha** | **Non** — Seulement du'a | Non | **Obligatoire** après 1ère takbira | **Obligatoire** |
-| **Position de l'imam** | **Milieu** (H et F) | Poitrine (H), Milieu (F) | Tête (H), Milieu (F) | Tête (H), Milieu (F) |
-| **Nombre de taslim** | **Un seul** à droite | Un seul | Deux taslim | Deux taslim |
-| **Lever les mains** | **Seulement 1ère takbira** | Seulement 1ère | À chaque takbira | À chaque takbira |
-| **Prière sur l'absent** | **Non légitime** | Non | Légitime | Légitime (si non prié sur lui) |
-| **Prier sur la tombe** | **Permis** (délai court) | Non permis | Permis | Permis (jusqu'à 1 mois) |
-
-> ⚠️ **Note :** La position Malikite et Hanafite sur la prière sur l'absent est qu'elle **n'est pas légiférée**, car la prière du Prophète ﷺ sur le Négus était un cas exceptionnel par révélation. Les Shafiites et Hanbalites la permettent, surtout pour celui sur qui on n'a pas prié ou qui avait un rang éminent dans l'Islam.
-
-### 📌 Position Malikite Détaillée
-
-Les Malikites considèrent que :
-- La **Fatiha n'est pas récitée** — c'est une prière d'invocation
-- L'imam se place au **milieu** du corps, homme ou femme
-- On fait **un seul taslim** légèrement à droite
-- On **lève les mains** seulement à la 1ère takbira
-- La prière sur **l'absent n'est pas légitime** (cas du Négus = exception)
-
-> 💡 **Particularité Malikite** : La prière funéraire est essentiellement une invocation pour le défunt, pas une prière classique avec récitation du Coran.
-
----
-
-## 🌍 Applications Modernes (التطبيقات المعاصرة)
-
-| Situation Moderne | Problème | Solution Jurisprudentielle |
-|-------------------|----------|---------------------------|
-| 🏥 **Décès à l'hôpital** | Organisation rapide | Se hâter pour le lavage et la prière |
-| 🌍 **Décès à l'étranger** | Rapatriement long | Prière sur place, l'enterrement peut attendre |
-| 📱 **Annonce de décès** | Informer la communauté | Recommandé pour que les gens prient et assistent |
-| 👩 **Femmes aux funérailles** | Participation | Permise mais déconseillée selon les Malikites |
-| 🕌 **Prière à la mosquée** | Lieu de la prière | Permis mais le musalla ou espace ouvert est préféré |
+| Élément | Source |
+|---------|--------|
+| **Les larmes sont permises** | Les yeux du Prophète ﷺ coulèrent à la mort de son fils Ibrahim (Al-Bukhari 1303) |
+| **Les lamentations sont interdites** | « N'est pas des nôtres celui qui se frappe les joues, déchire ses vêtements et appelle comme à l'époque de l'ignorance » (Al-Bukhari 1294) |
+| **Les femmes et le convoi** | Umm 'Atiyya : « On nous a interdit de suivre les convois, sans que ce soit strict » (Al-Bukhari 1278) |
 
 ---
 
 ## ⚠️ Erreurs Courantes (الأخطاء الشائعة)
 
-| Erreur | ❌ Ce que les gens font | ✅ Ce qu'il faut faire |
-|--------|------------------------|------------------------|
-| **Réciter la Fatiha (Maliki)** | Lire Al-Fatiha après la 1ère takbira | Seulement du'a (méthode malikite) |
-| **Lever les mains à chaque takbira** | Comme dans la prière normale | 🟡 Malikites : seulement à la 1ère |
-| **Faire deux taslim** | Comme la prière normale | 🟡 Malikites : un seul à droite |
-| **Pleurer bruyamment** | Gémissements et cris | Pleurer silencieusement est permis |
-| **Retarder l'enterrement** | Attendre longtemps | Se hâter est recommandé |
+| Erreur | Correction |
+|--------|------------|
+| Retarder l'enterrement sans raison | « Hâtez-vous avec le défunt » (Al-Bukhari 1315) |
+| Se frapper les joues, crier | « N'est pas des nôtres… » (Al-Bukhari 1294) |
+| Croire qu'on ne peut plus prier une fois le défunt enterré | Il pria sur la tombe (Muslim 956) |
+| Prier sans ablutions | Ibn 'Umar : pas de prière sur le défunt sans être en état de pureté (Al-Muwaṭṭa' 16, 26) |
 
 ---
 
 ## 🎯 Cas Contemporains
 
-### ✈️ Cas 1 : Prier la Janaza en Absence (Décès à l'Étranger)
+### ⏰ Cas 1 : Arriver après les premières takbirat
 
-> **Situation :** Le père de Mariam est décédé dans un autre pays et y a été enterré. Elle n'a pas pu voyager pour les funérailles. Peut-elle prier sur lui depuis son pays ?
+> **Situation :** Bilal rejoint la prière funéraire alors que l'imam a déjà dit deux takbirat.
 
-**❓ La prière sur l'absent (salat al-gha'ib) est-elle permise ?**
+**❓ Que fait-il ?**
 
 <details>
 <summary>📜 Voir la réponse</summary>
 
-**Analyse :**
-
-| Critère | 🟡 Malikite | 🔵 Shafi'ite |
-|---------|-----------|------------|
-| Salat al-gha'ib | **Non légitime** | Légitime |
-| Raison | Le cas du Négus était une exception | Généralisable |
-
-> 💡 **Règle :** Selon les Malikites, la prière sur l'absent n'est pas légitime car le cas du Négus était exceptionnel. Selon les Shafi'ites, elle est permise. Mariam peut faire du'a pour son père sans prier formellement la janaza.
+> 💡 **Règle :** Ibn Shihab : il rattrape ce qu'il a manqué (Al-Muwaṭṭa' 16, 16).
 
 </details>
 
 ---
 
-### 👥 Cas 2 : Plusieurs Défunts dans une Seule Prière
+### 🪦 Cas 2 : Le défunt est déjà enterré
 
-> **Situation :** Lors d'un accident, trois membres de la même famille sont décédés. La famille veut prier sur eux ensemble.
+> **Situation :** Mariam apprend le décès d'une voisine après l'enterrement.
 
-**❓ Peut-on prier une seule janaza pour plusieurs défunts ?**
+**❓ Peut-elle encore prier sur elle ?**
 
 <details>
 <summary>📜 Voir la réponse</summary>
 
-**Analyse :**
-
-| Critère | Application |
-|---------|-------------|
-| Permission | Oui, c'est permis |
-| Disposition | Les corps sont alignés devant l'imam |
-| Ordre | Les hommes plus près de l'imam, puis les femmes |
-| Du'a | Le du'a est fait au pluriel |
-
-> 💡 **Règle :** Il est permis de prier sur plusieurs défunts dans une seule prière. On les place devant l'imam et on adapte le du'a au pluriel ("Allahumma ghfir lahum").
+> 💡 **Règle :** Le Prophète ﷺ se fit conduire à la tombe de la femme qui balayait la mosquée et pria sur elle (Muslim 956).
 
 </details>
 
 ---
 
-### 👩 Cas 3 : Participation des Femmes à la Prière Janaza
+### 🕌 Cas 3 : Prier à la mosquée
 
-> **Situation :** Aisha veut participer à la prière funéraire de sa grand-mère à la mosquée. Certains lui disent que les femmes ne doivent pas y assister.
+> **Situation :** Le corps d'Abdullah est apporté à la mosquée. Quelqu'un dit que la prière funéraire ne se fait qu'à l'extérieur.
 
-**❓ Les femmes peuvent-elles participer à la prière janaza ?**
+**❓ Qu'en est-il ?**
 
 <details>
 <summary>📜 Voir la réponse</summary>
 
-**Analyse :**
-
-| Critère | Application |
-|---------|-------------|
-| Permission | 🟡 Malikites : Permise mais déconseillée |
-| Raison | Risque de lamentations et de fitna |
-| Si elle assiste | Sa prière est valide |
-
-> 💡 **Règle :** Selon les Malikites, la participation des femmes à la janaza est permise mais déconseillée. Si elle assiste avec pudeur et sans lamentation, sa prière est valide.
+> 💡 **Règle :** 'Aisha rappela que le Prophète ﷺ pria sur Suhayl ibn Bayda' dans la mosquée (Muslim 973).
 
 </details>
 
 ---
 
-### 🏥 Cas 4 : Prière Janaza à la Morgue de l'Hôpital
+### 💰 Cas 4 : Un défunt endetté
 
-> **Situation :** Le corps de Abdullah est à la morgue de l'hôpital. La famille veut prier la janaza sur place avant le transport au cimetière.
+> **Situation :** Ahmed est mort en laissant une dette.
 
-**❓ Peut-on prier la janaza à la morgue de l'hôpital ?**
-
-<details>
-<summary>📜 Voir la réponse</summary>
-
-**Analyse :**
-
-| Critère | Application |
-|---------|-------------|
-| Lieu de la prière | Pas de lieu spécifique exigé |
-| Morgue | Permis si l'endroit est propre |
-| Mieux | Le musalla ou la mosquée est préféré |
-
-> 💡 **Règle :** La prière janaza peut être faite dans tout endroit propre et décent, y compris la morgue si nécessaire. L'idéal est de la faire au musalla ou à la mosquée.
-
-</details>
-
----
-
-### ⚠️ Cas 5 : Prier sur Quelqu'un qui Ne Priait Pas
-
-> **Situation :** Ahmed est décédé alors qu'il ne priait pas régulièrement. Sa famille demande si on peut prier sur lui.
-
-**❓ Peut-on prier la janaza sur un musulman qui ne priait pas ?**
+**❓ Que faire ?**
 
 <details>
 <summary>📜 Voir la réponse</summary>
 
-**Analyse :**
-
-| Critère | Application |
-|---------|-------------|
-| S'il se déclarait musulman | On prie sur lui |
-| Le péché d'abandon | N'exclut pas de la prière |
-| Du'a | Demander pardon pour lui |
-| Celui qui nie l'obligation | Cas différent (kufr) |
-
-> 💡 **Règle :** Tant qu'il se déclarait musulman et n'a pas nié l'obligation de la prière, on prie sur lui. L'abandon par négligence est un péché grave mais n'exclut pas de l'islam selon la majorité.
+> 💡 **Règle :** Le Prophète ﷺ demandait si le défunt avait des dettes. Pour l'un, il dit : « Priez sur votre compagnon », puis Abu Qatada dit : « Prie sur lui, Messager d'Allah, et sa dette est à ma charge », et il pria sur lui (Al-Bukhari 2289).
 
 </details>
 
@@ -302,44 +173,34 @@ Les Malikites considèrent que :
 
 ## 💭 Réflexion
 
-> *« La mort est une réalité que nous devons affronter. La prière janaza est notre dernière faveur envers nos frères et sœurs défunts. Ne manquons pas cette occasion d'obtenir l'énorme récompense de "deux montagnes". »*
-
-**Questions à méditer :**
-1. Ai-je mémorisé le du'a pour le défunt ?
-2. Est-ce que j'assiste aux funérailles quand je peux ?
-3. Suis-je préparé pour ma propre mort ?
+> Le Prophète ﷺ a dit : **« Celui qui assiste au convoi jusqu'à prier sur le défunt a un qirat ; celui qui y assiste jusqu'à l'enterrement a deux qirat »** — comme deux immenses montagnes (Al-Bukhari 1325).
 
 ---
 
 ## ❓ FAQ (الأسئلة الشائعة)
 
-**Q1 : Faut-il réciter la Fatiha dans la prière funéraire ?**
-> 🟡 Selon les Malikites et Hanafites, **non**. La prière funéraire est une invocation (du'a), pas une prière classique. Les Shafi'ites et Hanbalites l'exigent.
+**Q1 : Combien de takbirat ?**
+> Quatre (Al-Bukhari 1245).
 
-**Q2 : Où doit se placer l'imam par rapport au défunt ?**
-> 🟡 Selon les Malikites, au **milieu du corps**, que ce soit un homme ou une femme.
+**Q2 : Que dit-on dans la prière ?**
+> Abu Hurayra louait Allah, priait sur le Prophète ﷺ puis invoquait pour le défunt (Al-Muwaṭṭa' 16, 17). L'invocation de Muslim 963 en fait partie.
 
-**Q3 : Puis-je prier sur un défunt si j'ai manqué la prière ?**
-> Oui, tu peux rejoindre et compléter les takbirat après le taslim de l'imam, ou prier sur la tombe dans un délai court.
+**Q3 : Récite-t-on la Fatiha ?**
+> Ibn 'Umar ne récitait pas dans la prière sur le défunt (Al-Muwaṭṭa' 16, 19).
 
-**Q4 : La prière sur l'absent (salat al-gha'ib) est-elle permise ?**
-> 🟡 Selon les Malikites, **non**. Le cas du Négus était une exception. Les Shafi'ites l'autorisent.
+**Q4 : Où se tient l'imam pour une femme ?**
+> À son milieu (Al-Bukhari 1332).
 
-**Q5 : Combien de taslim fait-on dans la prière funéraire ?**
-> 🟡 Selon les Malikites et Hanafites, **un seul taslim** légèrement à droite.
+**Q5 : Peut-on prier sur un défunt absent ?**
+> Le Prophète ﷺ pria sur An-Najashi le jour de sa mort, à l'esplanade (Al-Bukhari 1245).
 
 ---
 
 ## 🎯 Action Concrète
 
-**Pour accompagner dignement les funérailles :**
-
-1. **Assiste** — Suis le convoi funéraire pour obtenir le mérite des "deux montagnes"
-2. **Mémorise** — Apprends le du'a du défunt par cœur
-3. **Invoque** — Fais du'a pour le défunt même après l'enterrement
-4. **Visite** — Rends visite à la famille pour la consoler
-
-> 💡 **Conseil** : Prépare-toi spirituellement à la mort en accomplissant de bonnes œuvres et en demandant pardon régulièrement.
+1. **Assiste** aux funérailles jusqu'à l'enterrement : deux qirat (Al-Bukhari 1325)
+2. **Apprends** l'invocation de Muslim 963
+3. **Règle** les dettes de tes défunts (Al-Bukhari 2289)
 
 ---
 
@@ -351,21 +212,18 @@ Les Malikites considèrent que :
 
 </div>
 
-> *« Ô Allah, pardonne à nos vivants et à nos morts, à nos présents et à nos absents, à nos petits et à nos grands, à nos hommes et à nos femmes. »*
+> *« Ô Allah, pardonne à nos vivants et à nos morts, à nos présents et à nos absents, à nos petits et à nos grands, à nos hommes et à nos femmes. »* — At-Tirmidhi (1024)
 
 ---
 
 ## 📚 Sources et Références
 
-1. **Sahih Al-Bukhari** — Hadiths n° 1245, 1315, 1325
-2. **Sahih Muslim** — Hadith n° 963
-3. **Sunan Ibn Majah** — Hadith n° 1458
-4. **Al-Mudawwana** — Imam Malik
-5. **Mukhtasar Khalil**
-6. **Bidayat Al-Mujtahid** — Ibn Rushd
-7. **Al-Fiqh Al-Islami wa Adillatuhu** — Wahba Az-Zuhayli
+1. **Sahih Al-Bukhari** — 1245, 1278, 1294, 1303, 1315, 1325, 1332, 1337, 1343, 2289
+2. **Sahih Muslim** — 956, 963, 973
+3. **Jami' At-Tirmidhi** — 1024
+4. **Al-Muwaṭṭa'** — Imam Mālik (recension de Yaḥyā), livre des funérailles (16)
 
 ---
 
-**والله أعلم** — واللهُ تَعَالَى أَعْلَى وَأَعْلَم
+**والله أعلم**
 `;

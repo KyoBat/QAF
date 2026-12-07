@@ -1,11 +1,11 @@
 /**
  * Fiqh - Leçon 019: صلاة المسافر (La Prière du Voyageur)
- * Contenu en Français - Approche Multi-Madhhab (Priorité Maliki)
+ * Contenu en Français - version vérifiée (sources : Coran, Bukhari, Muslim, Muwatta)
  */
 
 export const content = `# 📜 صَلَاةُ الْمُسَافِرِ — La Prière du Voyageur
 
-> *« Allah aime qu'on prenne Ses dispenses comme Il déteste qu'on Lui désobéisse » (hadith rapporté par Aḥmad et Ibn Ḥibbān, authentifié par al-Albānī)* — Le voyage est une situation qui mérite des facilités particulières dans l'adoration.
+> 'Umar s'étonnait que l'on raccourcisse la prière alors que les gens étaient en sécurité. Le Prophète ﷺ lui répondit : **« C'est une aumône qu'Allah vous a faite, acceptez donc Son aumône. »** (Muslim 686)
 
 ---
 
@@ -20,38 +20,19 @@ export const content = `# 📜 صَلَاةُ الْمُسَافِرِ — La Pr
 ### La Sunnah
 
 > عَنْ **عَائِشَةَ** رَضِيَ اللهُ عَنْهَا قَالَتْ:
-> **« فُرِضَتِ الصَّلَاةُ رَكْعَتَيْنِ رَكْعَتَيْنِ، فَأُقِرَّتْ صَلَاةُ السَّفَرِ وَزِيدَ فِي صَلَاةِ الْحَضَرِ »**
-> *« La prière a été prescrite deux rak'at deux rak'at. La prière de voyage a été maintenue ainsi et celle du résident a été augmentée. »*
-> — Sahih Muslim (685) ; formulation proche chez Al-Bukhari (350)
+> **« فُرِضَتِ الصَّلَاةُ رَكْعَتَيْنِ رَكْعَتَيْنِ فِي الْحَضَرِ وَالسَّفَرِ، فَأُقِرَّتْ صَلَاةُ السَّفَرِ وَزِيدَ فِي صَلَاةِ الْحَضَرِ »**
+> *« La prière a été prescrite deux rak'at deux rak'at, en résidence et en voyage. La prière du voyage a été maintenue ainsi et celle de la résidence a été augmentée. »*
+> — Sahih Muslim (685) ; Al-Bukhari (350) ; Al-Muwaṭṭa' (9, 9)
 
 > عَنْ **ابْنِ عُمَرَ** رَضِيَ اللهُ عَنْهُمَا قَالَ:
 > **« صَحِبْتُ رَسُولَ اللَّهِ ﷺ فَكَانَ لَا يَزِيدُ فِي السَّفَرِ عَلَى رَكْعَتَيْنِ، وَأَبَا بَكْرٍ وَعُمَرَ وَعُثْمَانَ كَذَلِكَ »**
-> *« J'ai accompagné le Prophète ﷺ et il ne priait que deux rak'at en voyage, ainsi qu'Abu Bakr, 'Umar et 'Uthman. »*
+> *« J'ai accompagné le Messager d'Allah ﷺ : il ne priait pas plus de deux rak'at en voyage, et de même Abu Bakr, 'Umar et 'Uthman. »*
 > — Sahih Al-Bukhari (1102)
 
 > عَنْ **ابْنِ عَبَّاسٍ** رَضِيَ اللهُ عَنْهُمَا قَالَ:
-> **« كَانَ النَّبِيُّ ﷺ يَجْمَعُ بَيْنَ صَلَاةِ الظُّهْرِ وَالْعَصْرِ إِذَا كَانَ عَلَى ظَهْرِ سَيْرٍ، وَيَجْمَعُ بَيْنَ الْمَغْرِبِ وَالْعِشَاءِ »**
-> *« Le Prophète ﷺ regroupait Dhuhr et Asr quand il voyageait, et Maghrib et Isha. »*
+> **« كَانَ رَسُولُ اللَّهِ ﷺ يَجْمَعُ بَيْنَ صَلَاةِ الظُّهْرِ وَالْعَصْرِ إِذَا كَانَ عَلَى ظَهْرِ سَيْرٍ، وَيَجْمَعُ بَيْنَ الْمَغْرِبِ وَالْعِشَاءِ »**
+> *« Le Messager d'Allah ﷺ regroupait Dhuhr et 'Asr quand il était en route, et il regroupait Maghrib et 'Isha. »*
 > — Sahih Al-Bukhari (1107)
-
-### 📚 Référencement (التخريج)
-
-| Source | Numéro | Statut |
-|--------|--------|--------|
-| **Sahih Al-Bukhari** | 350, 1102, 1107 | ✅ Sahih |
-| **Sahih Muslim** | 685, 686, 706 | ✅ Sahih |
-
----
-
-## 🎓 Paroles des Savants (أقوال العلماء)
-
-> **Imam Malik** رحمه الله a dit dans *Al-Muwatta'* :
-> *« Le raccourcissement est une Sunna Mu'akkada. Celui qui complète en voyage, sa prière est valide mais il a délaissé ce qui est meilleur. »*
-
-> **Ibn Rushd** رحمه الله a écrit dans *Bidayat Al-Mujtahid* :
-> *« La cause de la divergence sur la distance est que le Prophète ﷺ a raccourci sans préciser une distance exacte. »*
-
-> **Ibn Qudama** رحمه الله, dans *Al-Mughni*, rapporte que la distance retenue par la majorité est de 4 burud (16 farsakh, 48 milles), soit environ 80 km.
 
 ---
 
@@ -65,7 +46,8 @@ export const content = `# 📜 صَلَاةُ الْمُسَافِرِ — La Pr
 | **جَمْع** | Jam' | ج-م-ع | Regroupement de deux prières |
 | **تَقْدِيم** | Taqdim | ق-د-م | Avancer la prière à l'heure de la précédente |
 | **تَأْخِير** | Ta'khir | أ-خ-ر | Retarder la prière à l'heure de la suivante |
-| **سَفَر** | Safar | س-ف-ر | Voyage dépassant une certaine distance |
+| **سَفَر** | Safar | س-ف-ر | Voyage |
+| **بَرِيد** | Barid (pl. Burud) | ب-ر-د | Étape de poste, unité de distance |
 | **إِقَامَة** | Iqama | ق-و-م | Résidence, séjour au même endroit |
 
 ---
@@ -74,263 +56,164 @@ export const content = `# 📜 صَلَاةُ الْمُسَافِرِ — La Pr
 
 ### 🔷 Les Facilités du Voyageur (رُخَص السفر)
 
-| Facilité | Description |
-|----------|-------------|
-| **Le Raccourcissement (القصر)** | Réduire les prières de 4 rak'at à 2 |
-| **Le Regroupement (الجمع)** | Combiner deux prières en une seule heure |
-| **Rompre le jeûne** | Permis de ne pas jeûner Ramadan (rattraper après) |
-| **Essuyer les khuff 3 jours** | Au lieu d'un jour pour le résident |
-| **Délaisser les Rawatib** | Sauf le Witr et le Fajr selon certains |
+| Facilité | Source |
+|----------|--------|
+| **Le Raccourcissement (القصر)** | An-Nisa : 101 ; Al-Bukhari 1102 |
+| **Le Regroupement (الجمع)** | Al-Bukhari 1107 ; Muslim 706 |
+| **Rompre le jeûne, puis rattraper** | « Quiconque d'entre vous est malade ou en voyage, devra jeûner un nombre égal d'autres jours » (Al-Baqara : 184) |
+| **Essuyer les khuff trois jours** | Le Prophète ﷺ fixa trois jours et leurs nuits pour le voyageur, un jour et une nuit pour le résident (Muslim 276) |
+| **Surérogatoires sur sa monture** | Il priait les surérogatoires sur sa monture dans la direction où elle allait, mais jamais la prière obligatoire (Al-Bukhari 1097, 1098) |
 
 ### 🔷 Le Raccourcissement de la Prière (القصر)
 
-#### 📌 Définition
+#### 📌 Prières concernées
 
-Le **Qasr** consiste à prier 2 rak'at au lieu de 4 pour les prières de Dhuhr, Asr et Isha.
+Le voyageur prie deux rak'at au lieu de quatre (Al-Bukhari 1102). Le Fajr et le Maghrib ne changent pas.
 
-#### 📋 Prières concernées
-
-| Prière | Nombre normal | En voyage |
-|--------|---------------|-----------|
-| **Fajr** | 2 rak'at | 2 rak'at (pas de changement) |
+| Prière | En résidence | En voyage |
+|--------|--------------|-----------|
+| **Fajr** | 2 rak'at | 2 rak'at |
 | **Dhuhr** | 4 rak'at | **2 rak'at** |
-| **Asr** | 4 rak'at | **2 rak'at** |
-| **Maghrib** | 3 rak'at | 3 rak'at (pas de changement) |
-| **Isha** | 4 rak'at | **2 rak'at** |
+| **'Asr** | 4 rak'at | **2 rak'at** |
+| **Maghrib** | 3 rak'at | 3 rak'at |
+| **'Isha** | 4 rak'at | **2 rak'at** |
 
-### 🔷 La Distance du Voyage (مسافة القصر)
+#### 📌 La distance
 
-> 💡 **Consensus pratique :** Environ **80-81 km** selon la majorité des savants.
+| Élément | Source |
+|---------|--------|
+| **Ce que faisait Ibn 'Abbas** | Il raccourcissait pour une distance comme celle de La Mecque à Ta'if, à 'Usfan ou à Djeddah (Al-Muwaṭṭa' 9, 17) |
+| **Ce que préférait Mālik** | 🟡 « Cela fait quatre burud, et c'est la distance que je préfère pour raccourcir la prière » (Al-Muwaṭṭa' 9, 17) |
+| **Ce que faisait Ibn 'Umar** | Il raccourcissait pour un voyage d'une journée entière (Al-Muwaṭṭa' 9, 15), mais pas pour un seul barid (Al-Muwaṭṭa' 9, 16) |
 
-#### 📌 Précisions Malikites
+#### 📌 Quand commence le raccourcissement
 
-- La distance se calcule **aller simple**, pas aller-retour
-- Le moyen de transport n'affecte pas la règle (avion, voiture, train)
-- L'intention de voyager cette distance est requise **dès le départ**
-
-#### 📌 Quand commence le voyage ?
-
-| École | Début du statut de voyageur |
-|-------|----------------------------|
-| 🟡 **Maliki** | **Dès qu'on quitte les constructions de sa ville** |
-| 🟢 Hanafi | En quittant les habitations de sa ville |
-| 🔵 Shafi'i | En dépassant les constructions |
-| 🟣 Hanbali | En dépassant les constructions |
+| Élément | Source |
+|---------|--------|
+| **Après avoir quitté sa ville** | Anas : « J'ai prié le Dhuhr avec le Prophète ﷺ à Médine quatre rak'at, et à Dhul-Hulayfa deux rak'at » (Al-Bukhari 1089) |
+| **Règle de Mālik** | 🟡 On ne raccourcit pas avant d'être sorti des maisons de la ville, et on ne complète pas avant d'être revenu aux premières maisons, ou tout près (Al-Muwaṭṭa' 9, 17) |
 
 ### 🔷 La Durée de Séjour (مدة الإقامة)
 
-#### 📌 Application pratique (Maliki)
-
-| Durée de séjour prévue | Statut | Action |
-|------------------------|--------|--------|
-| 1-4 jours complets | Voyageur | Raccourcir + regrouper |
-| 5 jours ou plus | Résident | Prier complet |
-| Incertain de la durée | Voyageur | Raccourcir jusqu'à 18 jours max |
-
-> 💡 **Exemple Maliki :** Tu voyages à Paris du lundi au vendredi (5 jours). Tu raccourcis lundi-mardi-mercredi-jeudi, puis tu pries complet le vendredi.
+| Situation | Source |
+|-----------|--------|
+| **Séjour décidé de quatre nuits** | Sa'id ibn al-Musayyib : « Le voyageur qui décide de séjourner quatre nuits complète la prière. » 🟡 Mālik : « C'est ce que je préfère de ce que j'ai entendu » (Al-Muwaṭṭa' 9, 20) |
+| **Séjour sans décision** | Ibn 'Umar : « Je prie la prière du voyageur tant que je n'ai pas décidé de rester, même si cela me retient douze nuits » (Al-Muwaṭṭa' 9, 18) |
+| **Le Prophète ﷺ à La Mecque** | Anas : ils restèrent dix jours à La Mecque et il pria deux rak'at jusqu'au retour à Médine (Al-Bukhari 1081) |
 
 ### 🔷 Le Regroupement des Prières (الجمع)
 
-#### 📌 Définition
+Les textes mentionnent le regroupement de **Dhuhr avec 'Asr** et de **Maghrib avec 'Isha** (Al-Bukhari 1107 ; Muslim 706).
 
-Le **Jam'** consiste à prier deux prières successives ensemble, soit en avançant la seconde (Taqdim), soit en retardant la première (Ta'khir).
+| Situation | Source |
+|-----------|--------|
+| **Départ avant le déclin du soleil** | Il retardait le Dhuhr jusqu'à l'heure du 'Asr, puis descendait et les priait ensemble (Al-Bukhari 1111 ; Muslim 704) |
+| **Soleil déjà décliné au départ** | Il priait le Dhuhr, puis partait (Al-Bukhari 1111 ; Muslim 704) |
+| **Voyage pressé** | Il regroupait Maghrib et 'Isha quand il était pressé par la route (Al-Bukhari 1106) |
+| **Pourquoi** | Mu'adh : « Il voulait ne pas mettre sa communauté dans la gêne » (Muslim 706) |
+| **Hors voyage** | Ibn 'Abbas : il regroupa à Médine « sans crainte ni voyage » (Muslim 705 ; Al-Muwaṭṭa' 9, 4). 🟡 Mālik pensait que c'était par temps de pluie (Al-Muwaṭṭa', livre du raccourcissement de la prière) ; Ibn 'Umar regroupait Maghrib et 'Isha avec les gouverneurs les nuits de pluie (Al-Muwaṭṭa' 9, 5) |
 
-#### 📋 Prières regroupables
+### 🔷 Le Voyageur Derrière un Imam Résident
 
-| Groupe 1 | Groupe 2 |
-|----------|----------|
-| Dhuhr + Asr | Maghrib + Isha |
+| Élément | Source |
+|---------|--------|
+| **Il suit l'imam** | Ibn 'Umar séjourna dix nuits à La Mecque en raccourcissant, sauf quand il priait derrière l'imam : il priait alors comme lui (Al-Muwaṭṭa' 9, 19) |
+| **À Mina** | Ibn 'Umar priait quatre rak'at derrière l'imam, et deux quand il priait seul (Al-Muwaṭṭa' 9, 23) |
+| **L'imam voyageur** | 'Umar, à La Mecque, priait deux rak'at puis disait : « Gens de La Mecque, complétez votre prière, nous sommes des voyageurs » (Al-Muwaṭṭa' 9, 21) |
 
-> ⚠️ **Fajr ne se regroupe jamais** avec une autre prière.
+### 🔷 Les Surérogatoires en Voyage
 
-#### 📋 Types de regroupement
-
-| Type | Arabe | Description | Exemple |
-|------|-------|-------------|---------|
-| **Jam' Taqdim** | جمع تقديم | Avancer la 2ème prière | Prier Asr à l'heure de Dhuhr |
-| **Jam' Ta'khir** | جمع تأخير | Retarder la 1ère prière | Prier Dhuhr à l'heure de Asr |
-
----
-
-## ⚖️ Points de vue des Écoles (آراء المذاهب)
-
-| Question | 🟡 Malikite | 🟢 Hanafite | 🔵 Shafiite | 🟣 Hanbalite |
-|----------|-------------|-------------|-------------|--------------|
-| **Statut du raccourcissement** | **Sunna Mu'akkada** | Wajib (obligatoire) | Permis (Rukhsa) | Sunna Mu'akkada |
-| **Distance minimale** | **~81 km (4 burud)** | Marche de 3 jours | ~80-89 km | ~80 km |
-| **Durée max en voyageur** | **4 jours complets** | 15 jours | 4 jours | ~4 jours |
-| **Regroupement en voyage** | **Permis** | Non permis (sauf Hajj) | Permis | Permis |
-| **Rawatib en voyage** | **Délaisser sauf Witr et Fajr** | Permis de délaisser | Préférable de maintenir | Délaisser sauf Witr |
-
-### 📌 Position Malikite Détaillée
-
-Les Malikites considèrent que :
-- Le raccourcissement est **Sunna Mu'akkada**, pas obligatoire
-- La distance minimale est d'environ **81 km** (4 burud)
-- Le voyageur qui prévoit de rester plus de **4 jours** devient résident
-- Le regroupement est permis en voyage (Taqdim ou Ta'khir)
-
-> 💡 **Particularité Hanafite** : Les Hanafites n'autorisent pas le Jam' (regroupement) en voyage, sauf lors du Hajj à Arafat et Muzdalifa.
-
----
-
-## 🌍 Applications Modernes (التطبيقات المعاصرة)
-
-| Situation Moderne | Problème | Solution Jurisprudentielle |
-|-------------------|----------|---------------------------|
-| ✈️ **Voyage en avion** | La distance est parcourue en peu de temps | La distance compte, pas la durée — raccourcir si 80+ km |
-| 🚄 **Escales et correspondances** | Plusieurs arrêts courts | Reste voyageur si l'escale < 4 jours |
-| 🏨 **Voyage d'affaires 3 jours** | Séjour court | Raccourcir et regrouper |
-| 📚 **Études à l'étranger** | Séjour long | Devient résident dès l'intention de rester > 4 jours |
-| 🛫 **Direction de la Qibla en avion** | Orientation difficile | Faire de son mieux, prière valide |
+| Élément | Source |
+|---------|--------|
+| **Ce que faisait Ibn 'Umar** | Il ne priait rien avant ni après la prière obligatoire en voyage, sauf au cœur de la nuit (Al-Muwaṭṭa' 9, 25 ; Al-Bukhari 1101) |
+| **Ce que disait Mālik** | 🟡 « Il n'y a pas de mal à cela, de nuit comme de jour » (Al-Muwaṭṭa' 9, 26) |
 
 ---
 
 ## ⚠️ Erreurs Courantes (الأخطاء الشائعة)
 
-| Erreur | ❌ Ce que les gens font | ✅ Ce qu'il faut faire |
-|--------|------------------------|------------------------|
-| **Raccourcir avant de partir** | Raccourcir à la maison avant le voyage | Attendre d'avoir quitté les limites de la ville |
-| **Compléter par prudence** | Prier 4 rak'at « au cas où » | Raccourcir est préférable en voyage |
-| **Regrouper sans voyage** | Regrouper par paresse | Le regroupement est lié au voyage ou autre excuse |
-| **Oublier le statut** | Continuer à raccourcir après 4 jours | Devenir résident et prier complet |
-| **Suivre imam résident en raccourcissant** | Prier 2 rak'at alors que l'imam prie 4 | Compléter 4 rak'at avec l'imam résident |
+| Erreur | Correction |
+|--------|------------|
+| Raccourcir chez soi avant de partir | 🟡 Mālik : pas avant d'être sorti des maisons de la ville (Al-Muwaṭṭa' 9, 17) ; Anas : quatre rak'at à Médine, deux à Dhul-Hulayfa (Al-Bukhari 1089) |
+| Prier deux rak'at derrière un imam résident | Ibn 'Umar priait comme l'imam (Al-Muwaṭṭa' 9, 19 et 9, 23) |
+| Voir le raccourcissement comme un manque | « C'est une aumône qu'Allah vous a faite, acceptez donc Son aumône » (Muslim 686) |
+| Prier l'obligatoire sur sa monture, dans n'importe quelle direction | Il ne le faisait que pour les surérogatoires (Al-Bukhari 1097) |
 
 ---
 
 ## ❓ FAQ (الأسئلة الشائعة)
 
 **Q1 : Si je suis voyageur et que je prie derrière un imam résident, dois-je raccourcir ?**
-> Non, tu dois compléter 4 rak'at car tu suis l'imam. Le Prophète ﷺ a dit : « Ce que vous attrapez, priez-le, et ce que vous manquez, complétez-le. »
+> Non : Ibn 'Umar priait comme l'imam, quatre rak'at derrière lui et deux quand il priait seul (Al-Muwaṭṭa' 9, 19 et 9, 23).
 
-**Q2 : Puis-je regrouper les prières même si je ne voyage pas ?**
-> 🟡 Selon les Malikites, le regroupement est permis pour la pluie, la maladie, ou un besoin réel. Les Hanafites ne l'autorisent pas hors Hajj.
+**Q2 : Puis-je regrouper les prières sans voyager ?**
+> Ibn 'Abbas rapporte un regroupement à Médine « sans crainte ni voyage » (Muslim 705). 🟡 Mālik pensait que c'était par temps de pluie, et Ibn 'Umar regroupait avec les gouverneurs les nuits de pluie (Al-Muwaṭṭa' 9, 5).
 
-**Q3 : Combien de temps puis-je rester voyageur si je ne sais pas quand je repars ?**
-> 🟡 Selon les Malikites, tu restes voyageur jusqu'à **18 jours** maximum si tu es incertain de la durée de ton séjour.
+**Q3 : Je ne sais pas quand je repars. Combien de temps puis-je raccourcir ?**
+> Ibn 'Umar raccourcissait tant qu'il n'avait pas décidé de rester, même douze nuits (Al-Muwaṭṭa' 9, 18).
 
-**Q4 : Dois-je prier les Rawatib (sunna) en voyage ?**
-> 🟡 Les Malikites recommandent de délaisser les Rawatib en voyage sauf le **Witr** et les 2 rak'at du **Fajr**.
-
-**Q5 : Le voyage pour un péché permet-il les facilités ?**
-> 🟡 Selon les Malikites (et Shafi'ites et Hanbalites), le voyageur pour un péché ne bénéficie **pas** des facilités. Les Hanafites les lui accordent.
+**Q4 : Dois-je prier les sunna en voyage ?**
+> Ibn 'Umar ne priait rien avant ni après l'obligatoire en voyage, sauf la nuit (Al-Muwaṭṭa' 9, 25). 🟡 Mālik ne voyait pas de mal à prier des surérogatoires en voyage (Al-Muwaṭṭa' 9, 26).
 
 ---
 
 ## 🎯 Cas Contemporains
 
-### ✈️ Cas 1 : Voyage en avion de moins de 80 km
+### 🏨 Cas 1 : Voyage professionnel de trois jours
 
-> **Situation** : Tu prends l'avion pour un trajet de 60 km seulement (vol intérieur court).
+> **Situation** : Yassine part trois jours dans une ville éloignée pour son travail.
 
-**❓ Peux-tu raccourcir la prière ?**
+**❓ Peut-il raccourcir ?**
 
 <details>
 <summary>📜 Voir la réponse</summary>
 
-**La distance compte, pas le moyen de transport :**
-
-| Critère | Application |
-|---------|-------------|
-| 📏 Distance minimale | ~80 km selon la majorité |
-| ✈️ 60 km en avion | N'atteint pas le minimum |
-| ❌ Raccourcissement | Non permis |
-
-> 💡 **Règle** : C'est la distance qui détermine le statut de voyageur, pas la durée ni le moyen de transport.
+> 💡 **Règle :** Oui, s'il a quitté sa ville et que la distance le permet (🟡 Mālik : quatre burud, Al-Muwaṭṭa' 9, 17). Son séjour ne dépasse pas quatre nuits : il reste voyageur (Al-Muwaṭṭa' 9, 20).
 
 </details>
 
 ---
 
-### 🏨 Cas 2 : Séjour professionnel prolongé
+### 📚 Cas 2 : Mission de trois mois
 
-> **Situation** : Tu es envoyé en mission de travail pour 3 mois dans une autre ville.
+> **Situation** : Sarah est envoyée trois mois dans une autre ville, et elle le sait dès le départ.
 
-**❓ Pendant combien de temps peux-tu raccourcir ?**
+**❓ Raccourcit-elle pendant trois mois ?**
 
 <details>
 <summary>📜 Voir la réponse</summary>
 
-**Selon les écoles :**
-
-| École | Durée max en tant que voyageur |
-|-------|-------------------------------|
-| 🟡 Malikite | 4 jours (ou 18 si incertain) |
-| 🟢 Hanafite | 15 jours |
-| 🔵 Shafiite | 4 jours |
-| 🟣 Hanbalite | 4 jours |
-
-> 💡 **Conseil** : Si tu sais que tu restes 3 mois, tu es résident dès le départ. Prie complètement.
+> 💡 **Règle :** Non. Sa'id ibn al-Musayyib : « Le voyageur qui décide de séjourner quatre nuits complète la prière », et 🟡 Mālik le préférait (Al-Muwaṭṭa' 9, 20). Elle raccourcit sur la route, puis complète une fois arrivée.
 
 </details>
 
 ---
 
-### 🚗 Cas 3 : Voyage quotidien pour le travail
+### 🕐 Cas 3 : Départ en début d'après-midi
 
-> **Situation** : Tu fais 100 km aller-retour chaque jour pour le travail.
+> **Situation** : Le soleil a déjà décliné et l'heure du Dhuhr est entrée. Karim prend la route.
 
-**❓ Es-tu considéré comme voyageur ?**
+**❓ Que fait-il du Dhuhr ?**
 
 <details>
 <summary>📜 Voir la réponse</summary>
 
-**Le trajet quotidien n'est pas un voyage :**
-
-| Critère | Application |
-|---------|-------------|
-| 🏠 Tu retournes chez toi | Tu n'es pas voyageur |
-| 🔄 C'est une routine | Pas un voyage ponctuel |
-| ❌ Raccourcissement | Non permis |
-
-> 💡 **Règle** : Le voyageur est celui qui quitte son lieu de résidence pour un séjour ailleurs, pas pour un trajet quotidien.
+> 💡 **Règle :** Quand le soleil avait décliné avant son départ, le Prophète ﷺ priait le Dhuhr, puis partait (Al-Bukhari 1111). S'il était parti avant le déclin, il retardait le Dhuhr jusqu'à l'heure du 'Asr et les priait ensemble.
 
 </details>
 
 ---
 
-### 🕐 Cas 4 : Regroupement à l'aéroport
+### ⏳ Cas 4 : Séjour prolongé sans date de retour
 
-> **Situation** : Ton vol est à 14h. Tu dois être à l'aéroport à 12h. Peux-tu regrouper Dhuhr et Asr avant de partir ?
+> **Situation** : Fatima attend un document administratif pour rentrer. Chaque jour, on lui dit « demain ».
 
-**❓ Le regroupement par anticipation est-il permis ?**
-
-<details>
-<summary>📜 Voir la réponse</summary>
-
-**Selon les écoles :**
-
-| École | Regroupement par anticipation |
-|-------|------------------------------|
-| 🟡 Malikite | Permis si tu seras en voyage à l'heure de la 2ème prière |
-| 🟢 Hanafite | Non permis (sauf à Arafat et Muzdalifa) |
-| 🔵 Shafiite | Permis si le voyage a commencé |
-| 🟣 Hanbalite | Permis une fois le voyage commencé |
-
-> 💡 **Conseil** : Si tu n'as pas encore quitté ta ville, attends d'être en route pour regrouper.
-
-</details>
-
----
-
-### 🌍 Cas 5 : Décalage horaire et prières
-
-> **Situation** : Tu voyages de Paris à New York (6h de décalage). Comment gères-tu les prières pendant le vol ?
-
-**❓ Dois-tu prier selon l'heure de départ ou d'arrivée ?**
+**❓ Raccourcit-elle ?**
 
 <details>
 <summary>📜 Voir la réponse</summary>
 
-**Suis le mouvement du soleil :**
-
-| Règle | Application |
-|-------|-------------|
-| 🌅 Temps de prière | Basé sur la position du soleil |
-| ✈️ En vol | Prie quand le temps entre (vu par le hublot) |
-| 📱 Application | Utilise une app qui calcule selon ta position GPS |
-
-> 💡 **Conseil** : En vol long, tu peux regrouper pour faciliter. Le Prophète ﷺ a permis le regroupement en voyage.
+> 💡 **Règle :** Oui, tant qu'elle n'a pas décidé de rester. Ibn 'Umar : « Je prie la prière du voyageur tant que je n'ai pas décidé de rester, même si cela me retient douze nuits » (Al-Muwaṭṭa' 9, 18).
 
 </details>
 
@@ -338,47 +221,43 @@ Les Malikites considèrent que :
 
 ## 💭 Réflexion
 
-> *« Les facilités du voyage sont une miséricorde d'Allah pour Ses serviteurs. Le voyage fatigue le corps et l'esprit, alors Allah a allégé les obligations. Prenons Ses dispenses avec gratitude. »*
-
-— Enseignement des savants
+> **﴿ يُرِيدُ اللَّهُ بِكُمُ الْيُسْرَ وَلَا يُرِيدُ بِكُمُ الْعُسْرَ ﴾**
+> *« Allah veut pour vous la facilité, Il ne veut pas la difficulté pour vous. »* — [Al-Baqara : 185]
+>
+> Le raccourcissement est une aumône d'Allah : « acceptez donc Son aumône » (Muslim 686).
 
 ---
 
 ## 🎯 Action Concrète
 
-**Lors de ton prochain voyage, applique ces règles :**
+**Lors de ton prochain voyage :**
 
-1. **Calcule** — Vérifie que la distance dépasse 80 km
-2. **Note** — Combien de jours tu prévois de rester (si > 4 jours = résident)
-3. **Raccourcis** — Prie 2 rak'at au lieu de 4 pour Dhuhr, Asr et Isha
-4. **Regroupe** — Si nécessaire, combine Dhuhr+Asr ou Maghrib+Isha
-
-> 💡 **Conseil** : Garde l'application des horaires de prière pour connaître la Qibla et les heures de prière dans ta destination.
+1. **Attends** d'avoir quitté ta ville pour raccourcir (Al-Bukhari 1089)
+2. **Raccourcis** le Dhuhr, le 'Asr et le 'Isha à deux rak'at (Al-Bukhari 1102)
+3. **Regroupe** si la route te presse : Dhuhr avec 'Asr, Maghrib avec 'Isha (Al-Bukhari 1107)
+4. **Suis** l'imam résident si tu pries derrière lui (Al-Muwaṭṭa' 9, 19)
 
 ---
 
-## 📝 Invocation de Clôture
+## 📝 Invocation du Voyage
 
 <div dir="rtl">
 
-**اللَّهُمَّ هَوِّنْ عَلَيْنَا سَفَرَنَا هَذَا، وَاطْوِ عَنَّا بُعْدَهُ، اللَّهُمَّ أَنْتَ الصَّاحِبُ فِي السَّفَرِ، وَالْخَلِيفَةُ فِي الْأَهْلِ**
+**اللَّهُمَّ هَوِّنْ عَلَيْنَا سَفَرَنَا هَذَا وَاطْوِ عَنَّا بُعْدَهُ، اللَّهُمَّ أَنْتَ الصَّاحِبُ فِي السَّفَرِ وَالْخَلِيفَةُ فِي الأَهْلِ**
 
 </div>
 
-> *« Ô Allah, facilite-nous ce voyage et rapproche-nous sa distance. Ô Allah, Tu es le Compagnon dans le voyage et le Gardien de la famille. »*
+> *« Ô Allah, facilite-nous ce voyage et rapproche-nous sa distance. Ô Allah, Tu es le Compagnon dans le voyage et le Gardien de la famille. »* — Muslim (1342), extrait de l'invocation du départ en voyage
 
 ---
 
 ## 📚 Sources et Références
 
-1. **Sahih Al-Bukhari** — Hadiths n° 350, 636, 1101, 1102, 1107
-2. **Sahih Muslim** — Hadiths n° 685, 686, 706
-3. **Al-Mudawwana** — Imam Malik
-4. **Mukhtasar Khalil**
-5. **Bidayat Al-Mujtahid** — Ibn Rushd
-6. **Al-Mughni** — Ibn Qudama
+1. **Sahih Al-Bukhari** — 350, 1081, 1089, 1097, 1098, 1101, 1102, 1106, 1107, 1111
+2. **Sahih Muslim** — 276, 685, 686, 704, 705, 706, 1342
+3. **Al-Muwaṭṭa'** — Imam Mālik (recension de Yaḥyā), livre du raccourcissement de la prière (9)
 
 ---
 
-**والله أعلم** — واللهُ تَعَالَى أَعْلَى وَأَعْلَم
+**والله أعلم**
 `;

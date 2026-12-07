@@ -1,11 +1,11 @@
 /**
  * Fiqh - Leçon 021: صلاة الجمعة (La Prière du Vendredi)
- * Contenu en Français - Approche Multi-Madhhab (Priorité Maliki)
+ * Contenu en Français - version vérifiée (sources : Coran, Bukhari, Muslim, Abu Dawud, Muwatta)
  */
 
 export const content = `# 📜 صَلَاةُ الْجُمُعَةِ — La Prière du Vendredi
 
-> *« Le meilleur jour sur lequel le soleil s'est levé est le vendredi »* — La prière du vendredi est une obligation pour tout homme musulman résident.
+> *« Le meilleur jour sur lequel le soleil s'est levé est le vendredi »* (Muslim 854) — La prière du vendredi est un devoir pour tout musulman, sauf ceux que le hadith excepte.
 
 ---
 
@@ -15,45 +15,24 @@ export const content = `# 📜 صَلَاةُ الْجُمُعَةِ — La Pri�
 
 > **﴿ يَا أَيُّهَا الَّذِينَ آمَنُوا إِذَا نُودِيَ لِلصَّلَاةِ مِن يَوْمِ الْجُمُعَةِ فَاسْعَوْا إِلَىٰ ذِكْرِ اللَّهِ وَذَرُوا الْبَيْعَ ﴾**
 > *« Ô vous qui avez cru ! Quand on appelle à la prière du vendredi, accourez à l'invocation d'Allah et laissez tout négoce. »*
-> — [Al-Jumu'ah : 9]
+> — [Al-Jumu'a : 9]
 
 ### La Sunnah
 
-> عَنْ **أَبِي هُرَيْرَةَ وَابْنِ عُمَرَ** رَضِيَ اللهُ عَنْهُمَا أَنَّهُمَا سَمِعَا رَسُولَ اللهِ ﷺ يَقُولُ عَلَى أَعْوَادِ مِنْبَرِهِ:
+> عَنْ **أَبِي هُرَيْرَةَ وَابْنِ عُمَرَ** رَضِيَ اللهُ عَنْهُمْ أَنَّهُمَا سَمِعَا رَسُولَ اللهِ ﷺ يَقُولُ عَلَى أَعْوَادِ مِنْبَرِهِ:
 > **« لَيَنْتَهِيَنَّ أَقْوَامٌ عَنْ وَدْعِهِمُ الْجُمُعَاتِ، أَوْ لَيَخْتِمَنَّ اللهُ عَلَى قُلُوبِهِمْ، ثُمَّ لَيَكُونُنَّ مِنَ الْغَافِلِينَ »**
 > *« Que des gens cessent de délaisser les prières du vendredi, ou bien Allah scellera leurs cœurs et ils seront parmi les insouciants. »*
 > — Sahih Muslim (865)
 
 > عَنْ **أَبِي هُرَيْرَةَ** رَضِيَ اللهُ عَنْهُ أَنَّ رَسُولَ اللهِ ﷺ قَالَ:
 > **« خَيْرُ يَوْمٍ طَلَعَتْ عَلَيْهِ الشَّمْسُ يَوْمُ الْجُمُعَةِ، فِيهِ خُلِقَ آدَمُ، وَفِيهِ أُدْخِلَ الْجَنَّةَ، وَفِيهِ أُخْرِجَ مِنْهَا »**
-> *« Le meilleur jour sur lequel le soleil s'est levé est le vendredi. C'est en ce jour qu'Adam fut créé, qu'il entra au Paradis et qu'il en fut sorti. »*
+> *« Le meilleur jour sur lequel le soleil s'est levé est le vendredi : c'est ce jour-là qu'Adam fut créé, qu'il entra au Paradis et qu'il en fut sorti. »*
 > — Sahih Muslim (854)
 
-> عَنْ **أَبِي هُرَيْرَةَ** رَضِيَ اللهُ عَنْهُ أَنَّ رَسُولَ اللهِ ﷺ قَالَ:
+> عَنْ **أَبِي هُرَيْرَةَ** رَضِيَ اللهُ عَنْهُ أَنَّ رَسُولَ اللهِ ﷺ ذَكَرَ يَوْمَ الْجُمُعَةِ فَقَالَ:
 > **« فِيهِ سَاعَةٌ لَا يُوَافِقُهَا عَبْدٌ مُسْلِمٌ، وَهُوَ قَائِمٌ يُصَلِّي، يَسْأَلُ اللَّهَ تَعَالَى شَيْئًا إِلَّا أَعْطَاهُ إِيَّاهُ »**
-> *« Il y a le vendredi une heure où tout serviteur musulman qui prie et demande quelque chose à Allah, Il la lui accorde. »*
+> *« Il y a en ce jour une heure : nul serviteur musulman ne la rencontre, debout en prière, demandant quelque chose à Allah, sans qu'Il le lui donne. »* Et il montra de la main qu'elle est courte.
 > — Sahih Al-Bukhari (935)
-
-### 📚 Référencement (التخريج)
-
-| Source | Numéro | Statut |
-|--------|--------|--------|
-| **Sahih Al-Bukhari** | 858, 880, 881, 935 | ✅ Sahih |
-| **Sahih Muslim** | 854, 865, 878, 879 | ✅ Sahih |
-| **Sunan Abu Dawud** | 1067 | ✅ Sahih (al-Albānī) |
-
----
-
-## 🎓 Paroles des Savants (أقوال العلماء)
-
-> **Imam Malik** رحمه الله a dit dans *Al-Muwatta'* :
-> *« La prière du vendredi est une obligation pour les résidents des villes et villages où la jumu'ah est établie. »*
-
-> **Ibn Rushd** رحمه الله a écrit dans *Bidayat Al-Mujtahid* :
-> *« Les savants sont d'accord sur l'obligation de la jumu'ah et ont divergé sur ses conditions de validité, notamment le nombre minimal. »*
-
-> **Ibn Qudama** رحمه الله a mentionné dans *Al-Mughni* :
-> *« Quarante hommes sont requis selon l'imam Ahmad et Ash-Shafi'i. »*
 
 ---
 
@@ -63,254 +42,138 @@ export const content = `# 📜 صَلَاةُ الْجُمُعَةِ — La Pri�
 
 | Terme Arabe | Translittération | Racine | Définition Technique |
 |-------------|------------------|--------|---------------------|
-| **جُمُعَة** | Jumu'ah | ج-م-ع | Vendredi, jour du rassemblement |
+| **جُمُعَة** | Jumu'a | ج-م-ع | Vendredi, jour du rassemblement |
 | **خُطْبَة** | Khutba | خ-ط-ب | Prêche, sermon |
-| **خَطِيب** | Khatib | خ-ط-ب | Prédicateur, celui qui fait la khutba |
-| **مِنْبَر** | Minbar | ن-ب-ر | Chaire, estrade du prédicateur |
-| **وَصِيَّة** | Wasiyya | و-ص-ي | Recommandation, exhortation |
+| **خَطِيب** | Khatib | خ-ط-ب | Prédicateur |
+| **مِنْبَر** | Minbar | ن-ب-ر | Chaire du prédicateur |
+| **إِنْصَات** | Insat | ن-ص-ت | Silence attentif pendant le prêche |
 
 ---
 
 ## 📚 Explication Détaillée (الشرح المفصل)
 
-### 🔷 Statut et Importance
+### 🔷 Sur Qui Elle Est un Devoir
 
-La prière du vendredi est une **obligation individuelle (فرض عين)** pour tout homme musulman, libre, résident et sain.
+> **« الْجُمُعَةُ حَقٌّ وَاجِبٌ عَلَى كُلِّ مُسْلِمٍ فِي جَمَاعَةٍ إِلَّا أَرْبَعَةً: عَبْدٌ مَمْلُوكٌ، أَوِ امْرَأَةٌ، أَوْ صَبِيٌّ، أَوْ مَرِيضٌ »**
+> *« Le vendredi est un devoir obligatoire pour tout musulman, en groupe, sauf pour quatre : l'esclave, la femme, l'enfant et le malade. »*
+> — [Abu Dawud (1067)]
 
-<div class="scene-box">
+| Situation | Source |
+|-----------|--------|
+| **Délaisser la prière du vendredi** | Allah scelle le cœur de ceux qui la délaissent (Muslim 865) |
 
-**📜 L'Avertissement contre l'Abandon du Vendredi**
+### 🔷 Le Prêche (الخطبة)
 
-*Le Prophète ﷺ voyait des gens qui délaissaient la prière du vendredi...*
-
-*Il les avertit sévèrement :*
-
-**Le Prophète ﷺ :** « Des gens cesseront de délaisser les prières du vendredi, ou **Allah scellera leurs cœurs** et ils seront parmi les insouciants »
-
-</div>
-
-### 🔷 Conditions d'Obligation (شروط الوجوب)
-
-| Condition | Explication |
-|-----------|-------------|
-| **Être musulman** | Évident |
-| **Être homme** | Les femmes en sont exemptées |
-| **Être libre** | L'esclave en est exempté (historique) |
-| **Être résident** | Le voyageur en est exempté |
-| **Être sain** | Le malade en est exempté |
-| **Être pubère** | L'enfant en est exempté |
-| **Être sain d'esprit** | Le fou en est exempté |
-
-### 🔷 Conditions de Validité (شروط الصحة)
-
-| Condition | 🟡 Maliki | Autres écoles |
-|-----------|-----------|---------------|
-| **Le temps** | Après le zénith | Après le zénith |
-| **Le lieu** | Ville ou village établi | Variable |
-| **Les deux khutbas** | Obligatoires | Obligatoires |
-| **Être en groupe** | Obligatoire | Obligatoire |
-
-### 🔷 La Khutba (le Prêche)
-
-#### 📋 Les piliers de la Khutba (أركان الخطبة)
-
-| # | Pilier | Description |
-|---|--------|-------------|
-| 1 | **Louange à Allah** | Commencer par "Al-Hamdulillah" |
-| 2 | **Prière sur le Prophète ﷺ** | "Allahumma salli 'ala Muhammad" |
-| 3 | **Récitation du Coran** | Au moins un verset |
-| 4 | **Exhortation à la piété** | Wasiyya bi taqwa Allah |
-
-#### 📋 Les Sunnas de la Khutba
-
-| Sunna | Description |
-|-------|-------------|
-| **Être debout** | Sur le minbar ou une élévation |
-| **Saluer l'assemblée** | En montant |
-| **S'asseoir entre les deux khutbas** | Brièvement |
-| **Raccourcir** | Ne pas trop allonger |
-| **Tenir un bâton ou une épée** | Tradition prophétique |
-
-### 🔷 Description de la Prière
-
-| Élément | Détail |
+| Élément | Source |
 |---------|--------|
-| **Nombre de rak'at** | 2 rak'at |
-| **Récitation** | À voix haute |
-| **Sourates recommandées** | Al-Jumu'ah (1ère), Al-Munafiqun (2ème) |
-| **Ou** | Al-A'la (1ère), Al-Ghashiya (2ème) |
+| **Deux prêches** | Le Prophète ﷺ faisait deux prêches et s'asseyait entre les deux (Al-Bukhari 928) |
+| **Debout** | Il prêchait debout, puis s'asseyait, puis se relevait (Al-Bukhari 920 ; Muslim 861) |
+| **Écouter en silence** | « Si tu dis à ton voisin “Tais-toi” pendant que l'imam prêche le vendredi, tu as parlé pour rien » (Al-Bukhari 934 ; Al-Muwaṭṭa' 5, 6) |
+| **Sous 'Umar** | On priait jusqu'à ce que 'Umar sorte ; pendant l'appel on parlait ; quand il se levait pour prêcher, plus personne ne parlait (Al-Muwaṭṭa' 5, 7) |
+
+### 🔷 Arriver Pendant le Prêche
+
+| Élément | Source |
+|---------|--------|
+| **Le hadith de Sulayk** | Sulayk s'assit sans prier pendant le prêche. Le Prophète ﷺ lui dit : « Lève-toi et prie deux rak'at, et fais-les courtes. » Puis : « Quand l'un de vous vient le vendredi pendant que l'imam prêche, qu'il prie deux rak'at et qu'il les fasse courtes » (Muslim 875) |
+| **Ce que disait Ibn Shihab** | 🟡 « La sortie de l'imam arrête la prière, et sa parole arrête la parole » (Al-Muwaṭṭa' 5, 7) |
+| **Enjamber les gens** | À un homme qui enjambait les rangs pendant le prêche, il dit : « Assieds-toi, tu as fait du tort » (Abu Dawud 1118) |
+
+### 🔷 La Prière
+
+| Élément | Source |
+|---------|--------|
+| **Deux rak'at** | Une sourate dans la première rak'a, une autre dans la seconde (Muslim 877) |
+| **Après la prière** | Il ne priait rien après le vendredi avant d'être rentré ; il priait alors deux rak'at (Al-Bukhari 937 ; Al-Muwaṭṭa' 9, 75) |
+| **Sourates** | Al-Jumu'a puis Al-Munafiqun (Muslim 877), ou Al-A'la puis Al-Ghashiya (Muslim 878) |
+| **Rattraper une rak'a** | Ibn Shihab : « Celui qui rattrape une rak'a de la prière du vendredi en prie une autre avec », et c'est la sunna ; 🟡 Mālik : c'est ce que faisaient les savants de Médine, car « celui qui rattrape une rak'a de la prière a rattrapé la prière » (Al-Muwaṭṭa' 5, 12 ; Al-Bukhari 580) |
 
 ### 🔷 Les Adab du Vendredi (آداب يوم الجمعة)
 
-| Adab | Preuve |
+| Adab | Source |
 |------|--------|
-| **Le Ghusl** | « Le ghusl du vendredi est obligatoire pour tout pubère » — Al-Bukhari (858) |
-| **Se parfumer** | « Et qu'il se parfume s'il en trouve » — Al-Bukhari (880) |
-| **Porter ses meilleurs habits** | De préférence blancs |
-| **Arriver tôt** | « Celui qui vient à la première heure, c'est comme s'il offrait un chameau » — Al-Bukhari (881) |
-| **Réciter Sourate Al-Kahf** | « Celui qui lit Al-Kahf le vendredi, une lumière l'éclairera » (al-Hākim, al-Bayhaqī ; authentifié par al-Albānī) |
+| **Le ghusl** | « Le ghusl du vendredi est obligatoire pour tout pubère » (Al-Bukhari 858 ; Al-Muwaṭṭa' 5, 4) |
+| **Le siwak et le parfum** | « …et qu'il se frotte les dents et se parfume s'il en trouve » (Al-Bukhari 880) ; Ibn 'Umar ne partait jamais au vendredi sans s'être huilé et parfumé, sauf en état d'ihram (Al-Muwaṭṭa' 5, 17) |
+| **Arriver tôt** | « Celui qui y va à la première heure, c'est comme s'il offrait un chameau » (Al-Bukhari 881 ; Al-Muwaṭṭa' 5, 1) |
+| **Chercher l'heure exaucée** | Une heure courte où Allah donne ce qu'on Lui demande en prière (Al-Bukhari 935) |
 
----
+### 🔷 La Fête et le Vendredi le Même Jour
 
-## ⚖️ Points de vue des Écoles (آراء المذاهب)
-
-| Question | 🟡 Malikite | 🟢 Hanafite | 🔵 Shafiite | 🟣 Hanbalite |
-|----------|-------------|-------------|-------------|--------------|
-| **Nombre minimum** | **12 hommes** | Imam + 3 | 40 hommes | 40 hommes |
-| **Piliers de la khutba** | **Hamd + Wasiyya** | Variable | Hamd + Salat + Verset + Wasiyya | Variable |
-| **Prière de salutation** | **Ne pas prier** si khutba a commencé | Ne pas prier | Prier 2 rak'at légères | Prier 2 rak'at |
-| **Aïd et Jumu'ah même jour** | **Les deux obligatoires** | Les deux | Dispensé de Jumu'ah | Dispensé, mais prier Dhuhr |
-| **Réciter la Fatiha** | **Ne pas réciter** | Ne pas réciter | Obligatoire | Obligatoire |
-
-### 📌 Position Malikite Détaillée
-
-Les Malikites considèrent que :
-- **12 hommes résidents** suffisent pour établir la Jumu'ah
-- La Fatiha n'est **pas récitée** par le ma'mum dans la prière à voix haute
-- On ne prie **pas** la salutation de la mosquée si la khutba a commencé
-- Les **deux khutbas** sont obligatoires avec piliers : Hamd et Wasiyya
-
-> 💡 **Particularité Malikite** : Si la khutba a commencé, on ne prie pas la tahiyyat al-masjid, contrairement aux Shafi'ites qui l'exigent.
-
----
-
-## 🌍 Applications Modernes (التطبيقات المعاصرة)
-
-| Situation Moderne | Problème | Solution Jurisprudentielle |
-|-------------------|----------|---------------------------|
-| 🏢 **Prière au travail** | Pas de temps d'aller à la mosquée | Demander une pause pour Jumu'ah, c'est un droit religieux |
-| 📱 **Téléphone pendant khutba** | Distraction | L'éteindre ou le mettre en silencieux — utiliser le téléphone est interdit |
-| 🚗 **Arrivée en retard** | On rate la 1ère rak'a | Si on rattrape 1 rak'a = Jumu'ah, sinon prier Dhuhr 4 rak'at |
-| 🌧️ **Forte pluie** | Difficulté d'aller à la mosquée | Dispense de se rendre à la mosquée |
-| 🎉 **Aïd le vendredi** | Deux obligations | 🟡 Malikites : les deux restent obligatoires |
+| Élément | Source |
+|---------|--------|
+| **Les sourates** | Quand la fête et le vendredi tombaient le même jour, il récitait Al-A'la et Al-Ghashiya dans les deux prières (Muslim 878) |
+| **La permission de 'Uthman** | 'Uthman dit, un jour de fête tombé un vendredi : « Ceux des gens d'Al-'Awali qui veulent attendre le vendredi, qu'ils attendent ; ceux qui veulent rentrer, je le leur permets » (Al-Bukhari 5572) |
 
 ---
 
 ## ⚠️ Erreurs Courantes (الأخطاء الشائعة)
 
-| Erreur | ❌ Ce que les gens font | ✅ Ce qu'il faut faire |
-|--------|------------------------|------------------------|
-| **Parler pendant la khutba** | Chuchoter avec le voisin | Se taire absolument |
-| **Utiliser le téléphone** | Consulter des messages | Éteindre ou mettre en silencieux |
-| **Enjamber les rangs** | Passer devant les priants | S'asseoir où l'on trouve de la place |
-| **Arriver pendant la khutba** | Prier tahiyyat al-masjid (Maliki) | Entrer et s'asseoir directement |
-| **Négliger le ghusl** | Se contenter du wudu | Faire le ghusl chaque vendredi |
+| Erreur | Correction |
+|--------|------------|
+| Parler pendant le prêche, même pour faire taire quelqu'un | « …tu as parlé pour rien » (Al-Bukhari 934) |
+| Enjamber les rangs pendant le prêche | « Assieds-toi, tu as fait du tort » (Abu Dawud 1118) |
+| Se contenter des ablutions | Le ghusl du vendredi est obligatoire pour tout pubère (Al-Bukhari 858) |
+| Délaisser le vendredi sans excuse | Allah scelle le cœur de ceux qui le délaissent (Muslim 865) |
 
 ---
 
 ## 🎯 Cas Contemporains
 
-### 🏢 Cas 1 : La Prière du Vendredi au Musalla de l'Université
+### ⏰ Cas 1 : Arriver au ruku' de la deuxième rak'a
 
-> **Situation :** Ahmad est étudiant à l'université. Il y a un musalla sur le campus où une vingtaine d'étudiants prient la Jumu'ah ensemble, mais ce n'est pas une mosquée officielle.
-
-**❓ La Jumu'ah dans ce musalla est-elle valide ?**
-
-<details>
-<summary>📜 Voir la réponse</summary>
-
-**Analyse :**
-
-| Critère | Application |
-|---------|-------------|
-| Nombre minimum | 🟡 Malikites : 12 hommes résidents suffisent |
-| Lieu | Pas obligatoire que ce soit une mosquée officielle |
-| Régularité | La prière doit être établie régulièrement |
-
-> 💡 **Règle :** La Jumu'ah est valide dans tout lieu où le nombre minimum est atteint, même un musalla universitaire ou une salle de prière au travail.
-
-</details>
-
----
-
-### ⏰ Cas 2 : Rater la Khutba mais Attraper le Ruku' de la 2ème Rak'a
-
-> **Situation :** Yusuf arrive très en retard à la mosquée. L'imam est déjà dans le ruku' de la 2ème rak'a. Il rejoint rapidement.
+> **Situation :** Yusuf arrive en retard. L'imam est dans le ruku' de la deuxième rak'a. Il le rejoint.
 
 **❓ A-t-il rattrapé la prière du vendredi ?**
 
 <details>
 <summary>📜 Voir la réponse</summary>
 
-**Analyse :**
-
-| Critère | Application |
-|---------|-------------|
-| Condition | Rattraper au moins 1 rak'a complète avec l'imam |
-| Le ruku' compte-t-il ? | Oui, si on rattrape le ruku' de la 2ème rak'a, on a rattrapé cette rak'a |
-| Sinon | Prier Dhuhr (4 rak'at) au lieu de Jumu'ah |
-
-> 💡 **Règle :** Celui qui rattrape au moins le ruku' de la 2ème rak'a a rattrapé la Jumu'ah. Il complète ensuite la rak'a manquante. S'il rate ce ruku', il doit prier Dhuhr.
+> 💡 **Règle :** Ibn Shihab : celui qui rattrape une rak'a du vendredi en prie une autre avec, et c'est la sunna ; 🟡 Mālik : « celui qui rattrape une rak'a de la prière a rattrapé la prière » (Al-Muwaṭṭa' 5, 12). Yusuf prie une rak'a après le salut de l'imam.
 
 </details>
 
 ---
 
-### ✈️ Cas 3 : Voyager le Vendredi — Jumu'ah ou Dhuhr ?
+### 🕌 Cas 2 : Entrer pendant le prêche
 
-> **Situation :** Fatima doit prendre un vol le vendredi à 13h. L'heure de la Jumu'ah est à 12h30 à la mosquée près de l'aéroport.
+> **Situation :** Omar entre dans la mosquée pendant que l'imam prêche.
 
-**❓ Doit-elle prier la Jumu'ah ou peut-elle prier Dhuhr dans l'avion ?**
+**❓ Prie-t-il avant de s'asseoir ?**
 
 <details>
 <summary>📜 Voir la réponse</summary>
 
-**Analyse :**
-
-| Critère | Application |
-|---------|-------------|
-| Statut du voyageur | Le voyageur est exempté de la Jumu'ah |
-| Avant le départ | Si elle est encore résidente et que le temps est entré, elle doit prier |
-| Pendant le voyage | Elle peut prier Dhuhr raccourcie (2 rak'at) |
-
-> 💡 **Règle :** Si le temps de la Jumu'ah entre avant le départ et qu'on peut y assister, c'est préférable. Si le voyage a commencé, on est considéré comme voyageur et on peut prier Dhuhr.
+> 💡 **Règle :** Le Prophète ﷺ a dit : « Quand l'un de vous vient le vendredi pendant que l'imam prêche, qu'il prie deux rak'at et qu'il les fasse courtes » (Muslim 875). 🟡 Ibn Shihab disait, lui, que la sortie de l'imam arrête la prière (Al-Muwaṭṭa' 5, 7).
 
 </details>
 
 ---
 
-### 👩 Cas 4 : Les Femmes Assistant à la Jumu'ah
+### 👩 Cas 3 : La femme et la prière du vendredi
 
-> **Situation :** Khadija souhaite assister à la prière du vendredi à la mosquée pour écouter la khutba et prier en groupe, mais sa belle-mère lui dit que ce n'est pas permis.
+> **Situation :** Khadija veut assister à la prière du vendredi. On lui dit que ce n'est pas pour les femmes.
 
-**❓ Quel est le statut de la femme qui assiste à la Jumu'ah ?**
+**❓ Est-ce un devoir pour elle ? Peut-elle y aller ?**
 
 <details>
 <summary>📜 Voir la réponse</summary>
 
-**Analyse :**
-
-| Critère | Application |
-|---------|-------------|
-| Obligation | La Jumu'ah n'est PAS obligatoire pour les femmes |
-| Permission | Il est PERMIS d'y assister |
-| Validité | Si elle y assiste, sa prière est valide |
-| Dhuhr | Elle n'a pas à prier Dhuhr en plus |
-
-> 💡 **Règle :** La Jumu'ah est permise pour les femmes sans être obligatoire. Si elle y assiste avec pudeur, sa prière remplace le Dhuhr. Elle peut aussi choisir de prier Dhuhr chez elle.
+> 💡 **Règle :** Ce n'est pas un devoir pour elle (Abu Dawud 1067). Et le Prophète ﷺ a dit : « N'empêchez pas les servantes d'Allah d'aller aux mosquées d'Allah » (Al-Bukhari 900).
 
 </details>
 
 ---
 
-### 🔊 Cas 5 : Écouter la Khutba via Haut-parleurs depuis l'Extérieur
+### 🎉 Cas 4 : La fête tombe un vendredi
 
-> **Situation :** La mosquée est pleine. Omar reste à l'extérieur et écoute la khutba via les haut-parleurs. Il ne voit pas l'imam ni les rangs à l'intérieur.
+> **Situation :** L'Aïd tombe un vendredi. Ahmed habite loin de la mosquée.
 
-**❓ Sa prière est-elle valide s'il prie dehors en suivant les haut-parleurs ?**
+**❓ Doit-il revenir pour la prière du vendredi ?**
 
 <details>
 <summary>📜 Voir la réponse</summary>
 
-**Analyse :**
-
-| Critère | Application |
-|---------|-------------|
-| Connexion des rangs | Doit y avoir continuité entre les rangs |
-| Suivre l'imam | Via les haut-parleurs est valide si les rangs sont connectés |
-| Obstacle | Si les rangs sont coupés, la prière n'est pas valide en groupe |
-
-> 💡 **Règle :** La prière à l'extérieur est valide si les rangs sont continus jusqu'à l'imam. S'il y a une coupure totale (route, barrière sans prieurs), il vaut mieux rejoindre l'intérieur ou prier Dhuhr.
+> 💡 **Règle :** 'Uthman permit aux gens d'Al-'Awali, venus de loin pour la fête, de rentrer chez eux ou d'attendre le vendredi (Al-Bukhari 5572).
 
 </details>
 
@@ -318,45 +181,36 @@ Les Malikites considèrent que :
 
 ## 💭 Réflexion
 
-> *« La Jumu'ah est le rendez-vous hebdomadaire des croyants avec leur Seigneur. Ne la néglige pas, car délaisser trois Jumu'ah consécutives par négligence entraîne un sceau sur le cœur. »*
-
-**Questions à méditer :**
-1. Est-ce que j'arrive tôt pour profiter des mérites du premier rang ?
-2. Est-ce que j'éteins mon téléphone pendant la khutba pour écouter attentivement ?
-3. Est-ce que je lis Sourate Al-Kahf chaque vendredi ?
+> **﴿ فَإِذَا قُضِيَتِ الصَّلَاةُ فَانتَشِرُوا فِي الْأَرْضِ وَابْتَغُوا مِن فَضْلِ اللَّهِ وَاذْكُرُوا اللَّهَ كَثِيرًا لَّعَلَّكُمْ تُفْلِحُونَ ﴾**
+> *« Puis quand la Salât est achevée, dispersez-vous sur terre et recherchez [quelque effet] de la grâce d'Allah, et invoquez beaucoup Allah afin que vous réussissiez. »* — [Al-Jumu'a : 10]
 
 ---
 
 ## ❓ FAQ (الأسئلة الشائعة)
 
-**Q1 : Si j'arrive et que l'imam est au ruku', ai-je rattrapé la Jumu'ah ?**
-> Si tu rattrapes **au moins une rak'a complète** avec l'imam (y compris le ruku'), tu as rattrapé la Jumu'ah. Sinon, tu dois prier Dhuhr (4 rak'at).
+**Q1 : Si j'arrive au ruku' de la deuxième rak'a, ai-je rattrapé le vendredi ?**
+> Oui : celui qui rattrape une rak'a en prie une autre avec (Ibn Shihab et 🟡 Mālik, Al-Muwaṭṭa' 5, 12).
 
-**Q2 : Puis-je prier tahiyyat al-masjid si la khutba a commencé ?**
-> 🟡 Selon les Malikites et Hanafites, **non** — tu t'assieds directement. Selon les Shafi'ites et Hanbalites, tu dois prier 2 rak'at légères.
+**Q2 : Puis-je prier en entrant pendant le prêche ?**
+> Le Prophète ﷺ l'a ordonné à Sulayk : deux rak'at courtes (Muslim 875).
 
-**Q3 : La femme doit-elle prier Jumu'ah ?**
-> Non, la Jumu'ah n'est pas obligatoire pour les femmes. Si elle y assiste, sa prière est valide et elle n'a pas à prier Dhuhr.
+**Q3 : La prière du vendredi est-elle un devoir pour la femme ?**
+> Non (Abu Dawud 1067), mais on ne l'empêche pas d'aller à la mosquée (Al-Bukhari 900).
 
-**Q4 : Combien d'hommes faut-il pour établir la Jumu'ah ?**
-> 🟡 Selon les Malikites, **12 hommes** résidents suffisent. Les Shafi'ites et Hanbalites exigent 40 hommes.
-
-**Q5 : Dois-je réciter la Fatiha derrière l'imam le vendredi ?**
-> 🟡 Selon les Malikites et Hanafites, **non** — tu écoutes l'imam. Les Shafi'ites et Hanbalites disent qu'elle est obligatoire.
+**Q4 : Que récite l'imam ?**
+> Al-Jumu'a puis Al-Munafiqun (Muslim 877), ou Al-A'la puis Al-Ghashiya (Muslim 878).
 
 ---
 
 ## 🎯 Action Concrète
 
-**Ce vendredi, applique ces adab :**
+**Ce vendredi :**
 
-1. **Ghusl** — Fais le bain rituel avant de partir
-2. **Parfume-toi** — (pour les hommes) et mets tes meilleurs habits
-3. **Arrive tôt** — Pour avoir le premier rang et les mérites des anges
-4. **Lis Al-Kahf** — Avant ou après la prière
-5. **Éteins ton téléphone** — Pendant toute la khutba et la prière
-
-> 💡 **Conseil** : L'heure d'exaucement le vendredi se situe probablement entre l'entrée de l'imam et la fin de la prière. Multiplie les invocations.
+1. **Ghusl** avant de partir (Al-Bukhari 858)
+2. **Siwak et parfum** si tu en as (Al-Bukhari 880)
+3. **Arrive tôt** : la première heure vaut un chameau (Al-Bukhari 881)
+4. **Tais-toi** pendant le prêche (Al-Bukhari 934)
+5. **Invoque** : une heure du vendredi est exaucée (Al-Bukhari 935)
 
 ---
 
@@ -368,20 +222,18 @@ Les Malikites considèrent que :
 
 </div>
 
-> *« Ô notre Seigneur, accorde-nous une belle part dans ce monde, et une belle part dans l'au-delà, et protège-nous du châtiment du Feu. »*
+> *« Seigneur ! Accorde-nous belle part ici-bas, et belle part aussi dans l'au-delà ; et protège-nous du châtiment du Feu ! »* — [Al-Baqara : 201]
 
 ---
 
 ## 📚 Sources et Références
 
-1. **Sahih Al-Bukhari** — Hadiths n° 858, 880, 881, 901, 934, 935
-2. **Sahih Muslim** — Hadiths n° 854, 865, 878, 879
-3. **Sunan Abu Dawud** — Hadiths n° 1067, 1118
-4. **Al-Mudawwana** — Imam Malik
-5. **Mukhtasar Khalil**
-6. **Bidayat Al-Mujtahid** — Ibn Rushd
+1. **Sahih Al-Bukhari** — 580, 858, 880, 881, 900, 920, 928, 934, 935, 937, 5572
+2. **Sahih Muslim** — 854, 861, 865, 875, 877, 878
+3. **Sunan Abu Dawud** — 1067, 1118
+4. **Al-Muwaṭṭa'** — Imam Mālik (recension de Yaḥyā), livres du vendredi (5) et du raccourcissement de la prière (9)
 
 ---
 
-**والله أعلم** — واللهُ تَعَالَى أَعْلَى وَأَعْلَم
+**والله أعلم**
 `;

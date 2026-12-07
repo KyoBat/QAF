@@ -1,226 +1,166 @@
 /**
  * Fiqh - Leçon 026: سجود التلاوة والشكر (Les Prosternations de Récitation et de Gratitude)
- * Contenu en Français - Approche Multi-Madhhab (Priorité Maliki)
+ * Contenu en Français - version vérifiée (sources : Bukhari, Muslim, Abu Dawud, Muwatta)
  */
 
-export const content = `# Le Fiqh des Prières Spéciales
+export const content = `# 📜 سُجُودُ التِّلَاوَةِ وَالشُّكْرِ — Les Prosternations de Récitation et de Gratitude
 
-## 📖 Les Prosternations de Récitation et de Gratitude
+> Quand le Prophète ﷺ récitait une sourate contenant une prosternation, il se prosternait, et ses compagnons avec lui (Al-Bukhari 1075). Quand une bonne nouvelle lui parvenait, il tombait prosterné pour remercier Allah (Abu Dawud 2774).
 
-Louange à Allah qui nous a enseigné le Coran et nous a guidés vers la gratitude. Que la paix et les bénédictions soient sur notre Prophète Muhammad ﷺ. Ces prosternations sont des actes d'humilité devant Allah, soit lors de la récitation de certains versets, soit en remerciement pour un bienfait.
+---
+
+## 📜 Textes Fondateurs (النصوص الأساسية)
+
+### La Sunnah
+
+> عَنِ **ابْنِ عُمَرَ** رَضِيَ اللهُ عَنْهُمَا :
+> *« Quand le Prophète ﷺ récitait une sourate contenant une prosternation, il se prosternait et nous nous prosternions, au point que certains d'entre nous ne trouvaient pas de place pour leur front. »*
+> — Sahih Al-Bukhari (1075)
+
+> عَنْ **أَبِي بَكْرَةَ** رَضِيَ اللهُ عَنْهُ :
+> **« أَنَّهُ كَانَ إِذَا جَاءَهُ أَمْرُ سُرُورٍ أَوْ بُشِّرَ بِهِ خَرَّ سَاجِدًا شَاكِرًا لِلَّهِ »**
+> *« Quand lui parvenait une chose qui le réjouissait, ou qu'on la lui annonçait, il tombait prosterné, remerciant Allah. »*
+> — Sunan Abu Dawud (2774)
+
+---
+
+## 🔍 Analyse Linguistique (التحليل اللغوي)
+
+### Tableau de vocabulaire
+
+| Terme Arabe | Translittération | Racine | Définition Technique |
+|-------------|------------------|--------|---------------------|
+| **سُجُود التِّلَاوَة** | Sujud at-tilawa | س-ج-د / ت-ل-و | Prosternation faite en récitant ou en écoutant un verset de prosternation |
+| **سُجُود الشُّكْر** | Sujud ash-shukr | ش-ك-ر | Prosternation de remerciement pour un bienfait |
+| **عَزَائِم السُّجُود** | 'Aza'im as-sujud | ع-ز-م | Prosternations sur lesquelles on insiste |
 
 ---
 
 # Partie 1 : La Prosternation de Récitation (سجود التلاوة)
 
-## 🔍 1. Définition et Statut
+## 📚 Explication Détaillée (الشرح المفصل)
 
-### 📝 Définition
+### 🔷 Son Statut
 
-La **prosternation de récitation** est une prosternation effectuée lors de la lecture ou l'écoute de certains versets du Coran appelés « versets de prosternation » (آيات السجدة).
+> 'Umar récita, un vendredi sur le minbar, la sourate An-Nahl et descendit se prosterner. Le vendredi suivant, arrivé au verset, il dit : **« Ô gens, nous passons par des prosternations : celui qui se prosterne a bien fait, et celui qui ne se prosterne pas ne commet pas de péché. »** Et il ne se prosterna pas.
+> — [Al-Bukhari 1077]
 
-### 📊 Positions des écoles sur le statut
+| Élément | Source |
+|---------|--------|
+| **Le Prophète ﷺ ne s'est pas toujours prosterné** | Zayd ibn Thabit récita An-Najm devant le Prophète ﷺ, qui ne se prosterna pas (Al-Bukhari 1072) |
+| **Ceux qui écoutent** | Ses compagnons se prosternaient avec lui (Al-Bukhari 1075) |
 
-| École | Statut |
-|-------|--------|
-| 🟡 **Maliki** | **Sunna Mu'akkadah** (fortement recommandée) |
-| 🟢 Hanafi | **Wajib** (obligatoire) |
-| 🔵 Shafi'i | Sunna Mu'akkadah |
-| 🟣 Hanbali | Sunna Mu'akkadah |
+### 🔷 Des Versets où il s'est Prosterné
 
-> 💡 **Position Malikite :** La prosternation de récitation est une Sunna fortement recommandée, pas une obligation.
+| Sourate | Source |
+|---------|--------|
+| **An-Najm** (53) | Il récita An-Najm à La Mecque et se prosterna, et ceux qui étaient avec lui (Al-Bukhari 1067) ; 'Umar s'y prosterna aussi (Al-Muwaṭṭa' 15, 15) |
+| **Al-Inshiqaq** (84) et **Al-'Alaq** (96) | Abu Hurayra : « Nous nous sommes prosternés avec le Prophète ﷺ dans “Idha s-sama'u nshaqqat” et “Iqra' bismi rabbik” » (Muslim 578 ; Al-Muwaṭṭa' 15, 12) |
+| **Sad** (38) | Ibn 'Abbas : « Sad n'est pas parmi les prosternations sur lesquelles on insiste, mais j'ai vu le Prophète ﷺ s'y prosterner » (Al-Bukhari 1069) |
+| **Al-Hajj** (22) | Ibn 'Umar se prosternait deux fois dans la sourate Al-Hajj (Al-Muwaṭṭa' 15, 14) |
+| **An-Nahl** (16) | 'Umar s'y prosterna sur le minbar (Al-Bukhari 1077) |
 
----
+### 🔷 L'Invocation dans la Prosternation
 
-## 🔷 2. Les Positions de Prosternation dans le Coran
-
-### 📊 POSITIONS DES ÉCOLES : Le nombre de positions
-
-| École | Nombre | Détail |
-|-------|--------|--------|
-| 🟡 **Maliki** | **11 positions** | Incluent Sad ; excluent Al-Hajj (2ème), An-Najm, Al-Inshiqaq, Al-'Alaq |
-| 🟢 Hanafi | **14 positions** | Incluent toutes sauf la 2ème d'Al-Hajj |
-| 🔵 Shafi'i | **14 positions** | Incluent Al-Hajj (2ème) |
-| 🟣 Hanbali | **14 positions** | Sad y est une prosternation de gratitude |
-
-### 📋 Les 11 positions selon les Malikites
-
-| # | Sourate | Verset | Début du verset |
-|---|---------|--------|-----------------|
-| 1 | **Al-A'raf** (7) | 206 | إِنَّ الَّذِينَ عِندَ رَبِّكَ |
-| 2 | **Ar-Ra'd** (13) | 15 | وَلِلَّهِ يَسْجُدُ |
-| 3 | **An-Nahl** (16) | 50 | يَخَافُونَ رَبَّهُم |
-| 4 | **Al-Isra'** (17) | 109 | وَيَخِرُّونَ لِلْأَذْقَانِ |
-| 5 | **Maryam** (19) | 58 | إِذَا تُتْلَىٰ عَلَيْهِمْ |
-| 6 | **Al-Hajj** (22) | 18 | أَلَمْ تَرَ أَنَّ اللَّهَ يَسْجُدُ |
-| 7 | **Al-Furqan** (25) | 60 | وَإِذَا قِيلَ لَهُمُ اسْجُدُوا |
-| 8 | **An-Naml** (27) | 26 | اللَّهُ لَا إِلَٰهَ إِلَّا هُوَ |
-| 9 | **As-Sajdah** (32) | 15 | إِنَّمَا يُؤْمِنُ بِآيَاتِنَا |
-| 10 | **Sad** (38) | 24 | وَظَنَّ دَاوُودُ أَنَّمَا فَتَنَّاهُ |
-| 11 | **Fussilat** (41) | 37 (fin du verset) | وَمِنْ آيَاتِهِ اللَّيْلُ وَالنَّهَارُ |
-
-### 📌 Les positions exclues par les Malikites
-
-| Sourate | Verset | Raison |
-|---------|--------|--------|
-| **Al-Hajj** (22) | 77 (2ème) | C'est un ordre aux croyants, pas une prosternation |
-| **Al-'Alaq** (96) | 19 | Dans le Mufassal |
-| **An-Najm** (53) | 62 | Dans le Mufassal, considéré abrogé |
-| **Al-Inshiqaq** (84) | 21 | Dans le Mufassal, considéré abrogé |
-
----
-
-## 📚 3. Description de la Prosternation
-
-### 📋 Comment la faire ?
-
-| Étape | Action |
-|-------|--------|
-| 1 | **Takbir** en descendant |
-| 2 | **Prosternation** normale |
-| 3 | **Invocation** dans le sujud |
-| 4 | **Takbir** en se relevant |
-| 5 | **Pas de taslim** chez les Malikites |
-
-### ⚠️ Points de vue sur les détails
-
-| Aspect | 🟡 Maliki | Autres |
-|--------|-----------|--------|
-| **Takbir initial** | ✅ Oui | Hanafi : Non obligatoire |
-| **Taslim final** | ❌ Non | Shafi'i : Recommandé |
-| **Être en état de pureté** | ✅ Requis | Tous d'accord |
-| **Faire face à la Qibla** | ✅ Requis | Tous d'accord |
-
-### 📌 Invocation du Sujud
-
-> **سَجَدَ وَجْهِيَ لِلَّذِي خَلَقَهُ، وَشَقَّ سَمْعَهُ وَبَصَرَهُ، بِحَوْلِهِ وَقُوَّتِهِ** — Abu Dawud (1414), at-Tirmidhi (580)
-
-*Sajada wajhiya lilladhi khalaqahu, wa shaqqa sam'ahu wa basarahu, bi hawlihi wa quwwatih*
-
-(Mon visage se prosterne devant Celui qui l'a créé, qui lui a donné l'ouïe et la vue, par Sa puissance et Sa force)
-
----
-
-## 🎯 4. Conditions et Règles
-
-### 📋 Conditions
-
-| Condition | 🟡 Maliki |
-|-----------|-----------|
-| **Pureté rituelle (Tahara)** | ✅ Obligatoire |
-| **Faire face à la Qibla** | ✅ Obligatoire |
-| **Couvrir la 'awra** | ✅ Obligatoire |
-| **Intention** | ✅ Obligatoire |
-
-### 📌 Pendant la prière
-
-| Situation | Règle |
-|-----------|-------|
-| **L'imam récite un verset de sujud** | L'imam et les ma'mumun se prosternent |
-| **Récitation silencieuse (Dhuhr/Asr)** | Pas de prosternation pendant la prière |
-| **Récitation à voix haute** | Prosternation |
-
-### 📌 Hors de la prière
-
-| Situation | Règle |
-|-----------|-------|
-| **Le récitant** | Sunna de se prosterner |
-| **L'auditeur** | Sunna s'il était attentif |
-| **Enregistrement audio** | Pas de prosternation requise |
+> Dans la prosternation de sa prière, le Prophète ﷺ disait :
+> **« اللَّهُمَّ لَكَ سَجَدْتُ وَبِكَ آمَنْتُ وَلَكَ أَسْلَمْتُ، سَجَدَ وَجْهِي لِلَّذِي خَلَقَهُ وَصَوَّرَهُ وَشَقَّ سَمْعَهُ وَبَصَرَهُ، تَبَارَكَ اللَّهُ أَحْسَنُ الْخَالِقِينَ »**
+> *« Ô Allah, c'est pour Toi que je me suis prosterné, c'est en Toi que j'ai cru, c'est à Toi que je me suis soumis. Mon visage s'est prosterné devant Celui qui l'a créé, lui a donné sa forme et lui a ouvert l'ouïe et la vue. Béni soit Allah, le Meilleur des créateurs. »*
+> — Sahih Muslim (771)
 
 ---
 
 # Partie 2 : La Prosternation de Gratitude (سجود الشكر)
 
-## ⚖️ 5. Définition et Statut
+### 🔷 Les Preuves
 
-### 📝 Définition
-
-La **prosternation de gratitude** est une prosternation effectuée pour remercier Allah d'un bienfait reçu ou d'un malheur évité.
-
-### 📊 Positions des écoles sur le statut
-
-| École | Statut |
-|-------|--------|
-| 🟡 **Maliki** | **Makruh** (déconseillée) — non légitime |
-| 🟢 Hanafi | Mubah (permise) mais non sunna |
-| 🔵 Shafi'i | **Sunna** (recommandée) |
-| 🟣 Hanbali | **Sunna** (recommandée) |
-
-> 💡 **Position Malikite :** La prosternation de gratitude n'est pas légiférée. On remercie Allah par le dhikr, le hamd, et les bonnes œuvres, pas par une prosternation isolée.
-
-### 📌 Argument Maliki
-
-Les Malikites disent que le Prophète ﷺ a reçu de nombreuses bonnes nouvelles et n'a pas fait de sujud de shukr à chaque fois. L'acte n'est pas suffisamment établi comme sunna régulière.
-
-### 📌 Preuve des autres écoles
-
-> Ka'b ibn Malik se prosterna quand il apprit l'acceptation de son repentir — Al-Bukhari (4418)
-
-> Le Prophète ﷺ se prosterna quand lui fut annoncée une bonne nouvelle — Abu Dawud (2774)
+| Élément | Source |
+|---------|--------|
+| **La pratique du Prophète ﷺ** | Quand lui parvenait une chose qui le réjouissait, il tombait prosterné, remerciant Allah (Abu Dawud 2774) |
+| **Ka'b ibn Malik** | Quand on lui annonça qu'Allah avait accepté son repentir : « Je tombai prosterné, et je sus que la délivrance était venue » (Al-Bukhari 4418) |
 
 ---
 
-## 💡 6. Pour ceux qui la pratiquent
+## ⚠️ Erreurs Courantes (الأخطاء الشائعة)
 
-### 📋 Description (Shafi'i/Hanbali)
-
-| Aspect | Règle |
-|--------|-------|
-| **Quand** | À la réception d'un bienfait ou l'évitement d'un malheur |
-| **Comment** | Une prosternation avec takbir |
-| **Pureté** | Requise selon certains, pas selon d'autres |
-| **Taslim** | Non requis |
-
-### 📌 Exemples de situations
-
-| Situation | Prosternation de Shukr |
-|-----------|------------------------|
-| Naissance d'un enfant | ✅ |
-| Guérison d'une maladie | ✅ |
-| Succès important | ✅ |
-| Voir un malheur chez autrui | ✅ (remercier d'en être préservé) |
+| Erreur | Correction |
+|--------|------------|
+| Croire que délaisser la prosternation de récitation est un péché | 'Umar : « celui qui ne se prosterne pas ne commet pas de péché » (Al-Bukhari 1077) |
+| Croire qu'il n'y a pas de prosternation dans les dernières sourates | Il s'est prosterné dans Al-Inshiqaq et Al-'Alaq (Muslim 578) |
+| Remercier Allah seulement en paroles | Le Prophète ﷺ se prosternait aussi pour remercier (Abu Dawud 2774) |
 
 ---
 
-## 🔷 7. Comparaison des deux Prosternations
+## 🎯 Cas Contemporains
 
-| Aspect | Sujud Tilawa | Sujud Shukr |
-|--------|--------------|-------------|
-| **Cause** | Récitation d'un verset | Bienfait/préservation |
-| **Statut Maliki** | Sunna Mu'akkadah | Makruh |
-| **Dans la prière** | ✅ Permis | ❌ Invalide la prière |
-| **Pureté requise** | ✅ Oui | Variable |
+### 📖 Cas 1 : Un verset de prosternation pendant la lecture
+
+> **Situation :** Yassine lit seul le Coran et arrive à la fin de la sourate An-Najm.
+
+**❓ Doit-il se prosterner ?**
+
+<details>
+<summary>📜 Voir la réponse</summary>
+
+> 💡 **Règle :** Le Prophète ﷺ s'y prosterna (Al-Bukhari 1067). Mais 'Umar a dit : « celui qui se prosterne a bien fait, et celui qui ne se prosterne pas ne commet pas de péché » (Al-Bukhari 1077).
+
+</details>
 
 ---
 
-## 🎯 Résumé
+### 🎉 Cas 2 : Une bonne nouvelle
 
-### Prosternation de Récitation (Maliki)
+> **Situation :** Amina apprend la guérison de sa mère.
 
-| Point | Règle |
-|-------|-------|
-| **Statut** | Sunna Mu'akkadah |
-| **Positions** | 11 dans le Coran |
-| **Pureté** | Obligatoire |
-| **Takbir** | En descendant et en se relevant |
-| **Taslim** | Non |
+**❓ Peut-elle se prosterner pour remercier Allah ?**
 
-### Prosternation de Gratitude (Maliki)
+<details>
+<summary>📜 Voir la réponse</summary>
 
-| Point | Règle |
-|-------|-------|
-| **Statut** | Makruh (déconseillée) |
-| **Alternative** | Dire Al-Hamdulillah, faire dhikr |
+> 💡 **Règle :** Le Prophète ﷺ tombait prosterné quand une chose le réjouissait (Abu Dawud 2774), et Ka'b ibn Malik se prosterna à l'annonce de son pardon (Al-Bukhari 4418).
+
+</details>
+
+---
+
+## 💭 Réflexion
+
+> **﴿ وَإِذْ تَأَذَّنَ رَبُّكُمْ لَئِن شَكَرْتُمْ لَأَزِيدَنَّكُمْ ﴾**
+> *« Et lorsque votre Seigneur proclama : “Si vous êtes reconnaissants, très certainement J'augmenterai [Mes bienfaits] pour vous.” »* — [Ibrahim : 7]
+
+---
+
+## ❓ FAQ (الأسئلة الشائعة)
+
+**Q1 : La prosternation de récitation est-elle obligatoire ?**
+> 'Umar : « celui qui ne se prosterne pas ne commet pas de péché » (Al-Bukhari 1077).
+
+**Q2 : Se prosterne-t-on dans la sourate Sad ?**
+> Ibn 'Abbas : elle n'est pas parmi celles sur lesquelles on insiste, mais il a vu le Prophète ﷺ s'y prosterner (Al-Bukhari 1069).
+
+**Q3 : Que dit-on dans la prosternation ?**
+> L'invocation de Muslim 771 que le Prophète ﷺ disait dans sa prosternation.
+
+**Q4 : La prosternation de gratitude est-elle établie ?**
+> Oui : Abu Dawud 2774 ; Ka'b ibn Malik, Al-Bukhari 4418.
+
+---
+
+## 🎯 Action Concrète
+
+1. **Prosterne-toi** quand tu lis un verset de prosternation (Al-Bukhari 1075)
+2. **Apprends** l'invocation de Muslim 771
+3. **Remercie** Allah par une prosternation à la prochaine bonne nouvelle (Abu Dawud 2774)
 
 ---
 
 ## 📚 Sources
 
-1. Sahih Al-Bukhari, Hadiths n° 1067, 4418
-2. Sunan Abu Dawud, Hadith n° 2774
-3. Al-Mudawwana de l'Imam Malik
-4. Mukhtasar Khalil
-5. Bidayat Al-Mujtahid d'Ibn Rushd
-6. Al-Fiqh Al-Islami wa Adillatuhu
+1. **Sahih Al-Bukhari** — 1067, 1069, 1072, 1075, 1077, 4418
+2. **Sahih Muslim** — 578, 771
+3. **Sunan Abu Dawud** — 2774
+4. **Al-Muwaṭṭa'** — Imam Mālik (recension de Yaḥyā), livre du Coran (15)
+
+---
+
+**والله أعلم**
 `;

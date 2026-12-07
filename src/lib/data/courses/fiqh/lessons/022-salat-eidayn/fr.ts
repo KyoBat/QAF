@@ -1,53 +1,36 @@
 /**
  * Fiqh - Leçon 022: صلاة العيدين (La Prière des Deux Fêtes)
- * Contenu en Français - Approche Multi-Madhhab (Priorité Maliki)
+ * Contenu en Français - version vérifiée (sources : Coran, Bukhari, Muslim, Abu Dawud, Muwatta)
  */
 
 export const content = `# 📜 صَلَاةُ الْعِيدَيْنِ — La Prière des Deux Fêtes
 
-> *« Allah vous a remplacé ces deux jours par deux meilleurs : le jour d'Al-Adha, et le jour d'Al-Fitr »* — Les fêtes islamiques sont des occasions de gratitude et de rapprochement d'Allah.
+> *« Allah vous a donné à leur place deux jours meilleurs : le jour d'Al-Adha et le jour d'Al-Fitr »* (Abu Dawud 1134) — Les deux fêtes sont des jours de prière, de takbir et de joie.
 
 ---
 
 ## 📜 Textes Fondateurs (النصوص الأساسية)
 
+### Le Coran
+
+> **﴿ وَلِتُكْمِلُوا الْعِدَّةَ وَلِتُكَبِّرُوا اللَّهَ عَلَىٰ مَا هَدَاكُمْ وَلَعَلَّكُمْ تَشْكُرُونَ ﴾**
+> *« …afin que vous en complétiez le nombre et que vous proclamiez la grandeur d'Allah pour vous avoir guidés, et afin que vous soyez reconnaissants ! »*
+> — [Al-Baqara : 185]
+
 ### La Sunnah
 
-> عَنْ **أَنَسِ بْنِ مَالِكٍ** رَضِيَ اللهُ عَنْهُ قَالَ: قَدِمَ رَسُولُ اللهِ ﷺ الْمَدِينَةَ وَلَهُمْ يَوْمَانِ يَلْعَبُونَ فِيهِمَا، فَقَالَ:
-> **« قَدْ أَبْدَلَكُمُ اللهُ بِهِمَا خَيْرًا مِنْهُمَا: يَوْمَ الْأَضْحَى وَيَوْمَ الْفِطْرِ »**
-> *« Allah vous a remplacé ces deux jours par deux meilleurs : le jour d'Al-Adha et le jour d'Al-Fitr. »*
+> عَنْ **أَنَسٍ** رَضِيَ اللهُ عَنْهُ قَالَ: قَدِمَ رَسُولُ اللهِ ﷺ الْمَدِينَةَ وَلَهُمْ يَوْمَانِ يَلْعَبُونَ فِيهِمَا، فَقَالَ:
+> **« إِنَّ اللَّهَ قَدْ أَبْدَلَكُمْ بِهِمَا خَيْرًا مِنْهُمَا: يَوْمَ الْأَضْحَى وَيَوْمَ الْفِطْرِ »**
+> *« Allah vous a donné à leur place deux jours meilleurs : le jour d'Al-Adha et le jour d'Al-Fitr. »*
 > — Sunan Abu Dawud (1134)
 
-> عَنْ **أُمِّ عَطِيَّةَ** رَضِيَ اللهُ عَنْهَا قَالَتْ:
-> **« أَمَرَنَا رَسُولُ اللهِ ﷺ أَنْ نُخْرِجَ فِي الْعِيدَيْنِ الْعَوَاتِقَ وَذَوَاتِ الْخُدُورِ »**
-> *« Le Messager d'Allah ﷺ nous a ordonné de faire sortir pour les deux Aïds les jeunes filles et les femmes recluses. »*
-> — Sahih Al-Bukhari (974), Sahih Muslim (890)
+> عَنْ **أَبِي سَعِيدٍ الْخُدْرِيِّ** رَضِيَ اللهُ عَنْهُ:
+> *Le Prophète ﷺ sortait vers l'esplanade (musalla) le jour du Fitr et de l'Adha. La première chose qu'il faisait était la prière ; puis il se levait face aux gens, assis dans leurs rangs, et les exhortait.*
+> — Sahih Al-Bukhari (956)
 
-> عَنْ **أَنَسِ بْنِ مَالِكٍ** رَضِيَ اللهُ عَنْهُ قَالَ:
-> **« كَانَ رَسُولُ اللهِ ﷺ لَا يَغْدُو يَوْمَ الْفِطْرِ حَتَّى يَأْكُلَ تَمَرَاتٍ، وَيَأْكُلُهُنَّ وِتْرًا »**
-> *« Le Messager d'Allah ﷺ ne sortait pas le jour de Fitr avant de manger des dattes, et il les mangeait en nombre impair. »*
-> — Sahih Al-Bukhari (953)
-
-### 📚 Référencement (التخريج)
-
-| Source | Numéro | Statut |
-|--------|--------|--------|
-| **Sahih Al-Bukhari** | 953, 974, 986 | ✅ Sahih |
-| **Sahih Muslim** | 890 | ✅ Sahih |
-| **Sunan Abu Dawud** | 1134 | ✅ Sahih (al-Albānī) |
-
----
-
-## 🎓 Paroles des Savants (أقوال العلماء)
-
-> **Imam Malik** رحمه الله a dit dans *Al-Mudawwana* :
-> *« La prière du Aïd est une Sunna Mu'akkada. Il est détestable de la délaisser sans excuse. »*
-
-> **Ibn Rushd** رحمه الله a écrit dans *Bidayat Al-Mujtahid* :
-> *« Les savants ont divergé sur le nombre de takbirat supplémentaires dans la prière du Aïd. »*
-
-> **Ibn 'Abd Al-Barr** رحمه الله a mentionné dans *Al-Kafi* :
-> *« Les Malikites disent : 6 takbirat dans la première rak'a après l'ihram, et 5 dans la seconde après le relèvement. »*
+> عَنْ **أُمِّ عَطِيَّةَ** رَضِيَ اللهُ عَنْهَا:
+> *« Le Messager d'Allah ﷺ nous ordonna de faire sortir, au Fitr et à l'Adha, les jeunes filles, les femmes en règles et celles qui restent à l'écart. Les femmes en règles se tenaient à l'écart de la prière et participaient au bien et à l'invocation des musulmans. »*
+> — Sahih Muslim (890) ; Al-Bukhari (974)
 
 ---
 
@@ -59,255 +42,109 @@ export const content = `# 📜 صَلَاةُ الْعِيدَيْنِ — La Pr
 |-------------|------------------|--------|---------------------|
 | **عِيد** | 'Id | ع-و-د | Fête qui revient chaque année |
 | **فِطْر** | Fitr | ف-ط-ر | Rupture du jeûne |
-| **أَضْحَى** | Adha | ض-ح-و | Sacrifice, immolation |
+| **أَضْحَى** | Adha | ض-ح-و | Sacrifice offert dans la matinée |
 | **مُصَلَّى** | Musalla | ص-ل-و | Esplanade de prière |
-| **تَكْبِير** | Takbir | ك-ب-ر | Proclamation de la grandeur d'Allah |
+| **تَكْبِير** | Takbir | ك-ب-ر | Dire « Allahu akbar » |
 
 ---
 
 ## 📚 Explication Détaillée (الشرح المفصل)
 
-### 🔷 Statut de la Prière du Aïd
+### 🔷 La Forme de la Prière
 
-<div class="scene-box">
+| Élément | Source |
+|---------|--------|
+| **Sans adhan ni iqama** | Jabir : il commença par la prière avant le prêche, sans adhan ni iqama (Muslim 885). 🟡 Mālik : « C'est la sunna sur laquelle il n'y a pas de divergence chez nous » (Al-Muwaṭṭa' 10, 1) |
+| **La prière avant le prêche** | La première chose qu'il faisait était la prière, puis il exhortait les gens (Al-Bukhari 956) |
+| **Deux rak'at, rien avant ni après** | Il pria deux rak'at le jour du Fitr, sans rien prier avant ni après (Al-Bukhari 989) ; de même Ibn 'Umar (Al-Muwaṭṭa' 10, 10) |
+| **Les sourates** | Qaf et Al-Qamar (Muslim 891 ; Al-Muwaṭṭa' 10, 8), ou Al-A'la et Al-Ghashiya (Muslim 878) |
 
-**📜 La Scène de l'Arrivée du Prophète ﷺ à Médine**
+### 🔷 Les Takbirat
 
-*Le Prophète ﷺ arriva à Médine...*
+> Nafi' : **« J'ai assisté à l'Adha et au Fitr avec Abu Hurayra : il dit sept takbirat dans la première rak'a avant la récitation, et cinq dans la seconde avant la récitation. »** 🟡 Mālik : « C'est la pratique chez nous. »
+> — [Al-Muwaṭṭa' 10, 9]
 
-*Il trouva les gens de Médine avec deux jours de fête hérités de l'époque préislamique...*
+### 🔷 Celui qui a Manqué la Prière
 
-**Le Prophète ﷺ :** « Allah vous a remplacé ces deux jours par **deux meilleurs** : le jour d'Al-Adha, et le jour d'Al-Fitr »
+> 🟡 Mālik, au sujet de celui qui trouve les gens déjà partis : il ne voit pas de prière à sa charge, ni à l'esplanade ni chez lui ; s'il prie à l'esplanade ou chez lui, Mālik n'y voit pas de mal, et il dit sept takbirat dans la première rak'a et cinq dans la seconde, avant la récitation.
+> — [Al-Muwaṭṭa' 10, 9]
 
-</div>
+### 🔷 Les Sunnas du Jour de Fête
 
-### 🔷 Le Temps de la Prière
-
-| Point | Règle |
-|-------|-------|
-| **Début** | Quand le soleil s'élève d'une hauteur de lance (~15-20 min après le lever) |
-| **Fin** | Au zénith (zawal) |
-| **Différence entre les deux Aïds** | Fitr : retarder (Zakat), Adha : avancer (sacrifice) |
-
-### 🔷 Description de la Prière
-
-| Élément | Description |
-|---------|-------------|
-| **Nombre de rak'at** | 2 rak'at |
-| **Sans adhan ni iqama** | On commence directement |
-| **Récitation** | À voix haute |
-| **Sourates recommandées** | Al-A'la (1ère), Al-Ghashiya (2ème) |
-
-### 🔷 Les Takbirat (Méthode Malikite)
-
-> 💡 **Méthode Malikite :**
-> - **1ère Rak'a** : Takbirat al-ihram + **6 takbirat** + lecture
-> - **2ème Rak'a** : Takbira du relèvement + **5 takbirat** + lecture
-
-| École | 1ère Rak'a | 2ème Rak'a | Total |
-|-------|-----------|-----------|-------|
-| 🟡 **Maliki** | **6 après ihram** | **5 après relèvement** | 11 |
-| 🟢 Hanafi | 3 après ihram | 3 avant ruku' | 6 |
-| 🔵 Shafi'i | 7 après ihram | 5 après relèvement | 12 |
-| 🟣 Hanbali | 6 après ihram | 5 après relèvement | 11 |
-
-### 🔷 Les Takbirat des Jours de Fête
-
-#### 📋 Takbirat de Aïd Al-Fitr
-
-| Moment | Règle |
-|--------|-------|
-| **Début** | La nuit du Aïd (après Maghrib) |
-| **Fin** | Quand l'imam entre pour la prière |
-| **Lieu** | Partout : maison, rue, mosquée |
-
-#### 📋 Takbirat de Aïd Al-Adha
-
-| Type | Période |
-|------|---------|
-| **Takbir Mutlaq** | Du 1er Dhu Al-Hijjah au 13 (à tout moment) |
-| **Takbir Muqayyad** | Du Dhuhr du 10 au Subh du 13 (après chaque prière) — Malikite |
-
-#### 📌 Formule du Takbir
-
-> **اللهُ أَكْبَرُ، اللهُ أَكْبَرُ، لَا إِلَهَ إِلَّا اللهُ، وَاللهُ أَكْبَرُ، اللهُ أَكْبَرُ، وَلِلَّهِ الْحَمْدُ**
-
-*Allahu Akbar, Allahu Akbar, La ilaha illa Allah, wa Allahu Akbar, Allahu Akbar, wa lillahi al-hamd*
-
-### 🔷 Les Sunnas du Jour du Aïd
-
-| Sunna | Détail |
+| Sunna | Source |
 |-------|--------|
-| **Le Ghusl** | Avant la prière |
-| **Beaux habits** | Les plus beaux qu'on possède |
-| **Manger avant (Fitr)** | Des dattes en nombre impair |
-| **Jeûner (Adha)** | Ne rien manger jusqu'au retour et manger de sa bête |
-| **Aller par un chemin** | Et revenir par un autre |
-| **Prière en plein air** | Musalla (esplanade) si possible |
+| **Le ghusl** | Ibn 'Umar faisait le ghusl le jour du Fitr avant de partir à l'esplanade (Al-Muwaṭṭa' 10, 2) |
+| **Manger avant (Fitr)** | Il ne sortait pas le jour du Fitr avant d'avoir mangé quelques dattes, en nombre impair (Al-Bukhari 953) |
+| **Pour l'Adha** | 🟡 Mālik ne voyait pas cette obligation de manger avant de sortir pour l'Adha (Al-Muwaṭṭa' 10, 7) |
+| **Changer de chemin** | Le jour de fête, il revenait par un autre chemin que celui de l'aller (Al-Bukhari 986) |
+| **Les femmes** | Elles sortaient, et les femmes en règles se tenaient à l'écart de la prière en participant aux invocations (Muslim 890) |
+| **Le takbir** | Les femmes en règles « disent le takbir avec eux et invoquent avec eux » (Al-Bukhari 971) |
+| **Pas de jeûne** | 'Umar : le Prophète ﷺ interdit de jeûner ces deux jours (Al-Muwaṭṭa' 10, 5) |
 
----
+### 🔷 Le Takbir des Jours de Tashriq
 
-## ⚖️ Points de vue des Écoles (آراء المذاهب)
+> **﴿ وَاذْكُرُوا اللَّهَ فِي أَيَّامٍ مَّعْدُودَاتٍ ﴾**
+> *« Et invoquez Allah pendant un nombre de jours déterminés. »* — [Al-Baqara : 203]
 
-| Question | 🟡 Malikite | 🟢 Hanafite | 🔵 Shafiite | 🟣 Hanbalite |
-|----------|-------------|-------------|-------------|--------------|
-| **Statut** | **Sunna Mu'akkadah** | Wajib | Sunna Mu'akkadah | Fard Kifaya |
-| **Takbirat 1ère rak'a** | **6 après ihram** | 3 après ihram | 7 après ihram | 6 après ihram |
-| **Takbirat 2ème rak'a** | **5 après relèvement** | 3 avant ruku' | 5 après relèvement | 5 après relèvement |
-| **Lever les mains** | **Oui, à chaque takbira** | Seulement à la 1ère | Oui | Oui |
-| **Rattrapage seul** | **Non** | Non | Oui, 2 rak'at | Oui |
-| **Takbir Muqayyad (Adha)** | **Dhuhr du 10 → Subh du 13** | Fajr 'Arafa → 'Asr du 13 | Subh 'Arafa → 'Asr du 13 | Fajr 'Arafa → 'Asr du 13 |
-
-### 📌 Position Malikite Détaillée
-
-Les Malikites considèrent que :
-- La prière du Aïd est **Sunna Mu'akkada**, pas obligatoire
-- **6 takbirat** après l'ihram dans la 1ère rak'a, **5** dans la 2ème
-- On **lève les mains** à chaque takbira supplémentaire
-- Si on manque la prière, on ne la **rattrape pas** seul (sauf en groupe)
-- Le Takbir Muqayyad va du **Dhuhr du 10** au **Subh du 13** de Dhu Al-Hijjah
-
-> 💡 **Particularité Malikite** : On ne dit rien d'obligatoire entre les takbirat, on peut garder le silence ou faire du dhikr.
-
----
-
-## 🌍 Applications Modernes (التطبيقات المعاصرة)
-
-| Situation Moderne | Problème | Solution Jurisprudentielle |
-|-------------------|----------|---------------------------|
-| 🏟️ **Grande esplanade** | Organisation de la prière | Préférer le musalla à la mosquée quand possible |
-| 🌧️ **Pluie le jour du Aïd** | Impossibilité de sortir | Prier à la mosquée |
-| ⏰ **Arrivée tardive** | On rate les takbirat | Rejoindre et faire ce qu'on peut |
-| 📅 **Aïd et Jumu'ah même jour** | Double obligation | 🟡 Malikites : les deux restent à accomplir |
-| 👩 **Femmes et Aïd** | Sortir ou rester | Recommandé de sortir avec pudeur |
+> 🟡 Mālik : « La pratique chez nous est que le takbir des jours de Tashriq se dit après les prières. Il commence par le takbir de l'imam, et des gens avec lui, après le Dhuhr du jour du sacrifice, et se termine après le Subh du dernier jour de Tashriq. »
+> — [Al-Muwaṭṭa' 20, 204]
 
 ---
 
 ## ⚠️ Erreurs Courantes (الأخطاء الشائعة)
 
-| Erreur | ❌ Ce que les gens font | ✅ Ce qu'il faut faire |
-|--------|------------------------|------------------------|
-| **Faire l'adhan** | Appeler à la prière du Aïd | Pas d'adhan ni iqama |
-| **Faire la khutba avant** | Comme Jumu'ah | La khutba est **après** la prière |
-| **Oublier de manger (Fitr)** | Sortir à jeun | Manger des dattes en nombre impair |
-| **Mauvais nombre de takbirat** | Confondre les écoles | 🟡 Maliki : 6 puis 5 |
-| **Négliger le trajet différent** | Revenir par le même chemin | Aller par un chemin, revenir par un autre |
+| Erreur | Correction |
+|--------|------------|
+| Faire l'adhan ou l'iqama | Il pria sans adhan ni iqama (Muslim 885 ; Al-Muwaṭṭa' 10, 1) |
+| Faire le prêche avant la prière | La prière d'abord, puis le prêche (Al-Bukhari 956) |
+| Sortir à jeun le jour du Fitr | Il mangeait quelques dattes avant de sortir (Al-Bukhari 953) |
+| Empêcher les femmes de sortir | Il ordonna de les faire sortir (Muslim 890) |
+| Jeûner le jour de la fête | Interdit (Al-Muwaṭṭa' 10, 5) |
 
 ---
 
 ## 🎯 Cas Contemporains
 
-### 🏠 Cas 1 : Prière du Aïd à la Maison quand la Mosquée est Trop Loin
+### ⏰ Cas 1 : Rater la prière de l'Aïd
 
-> **Situation :** Ibrahim vit dans une zone rurale à 2 heures de la mosquée la plus proche. Le jour du Aïd, il ne peut pas s'y rendre.
+> **Situation :** Salma s'est réveillée trop tard : la prière de l'Aïd est terminée partout.
 
-**❓ Peut-il prier le Aïd chez lui avec sa famille ?**
+**❓ Doit-elle la rattraper ?**
 
 <details>
 <summary>📜 Voir la réponse</summary>
 
-**Analyse :**
-
-| Critère | Application |
-|---------|-------------|
-| Statut de la prière | 🟡 Malikites : Sunna Mu'akkadah |
-| Lieu | Le musalla est préféré, mais pas obligatoire |
-| En groupe | Même en petit groupe familial, c'est valide |
-| Rattrapage seul | 🟡 Malikites : Non recommandé |
-
-> 💡 **Règle :** Si on ne peut pas rejoindre une congregation, il est permis de prier le Aïd en petit groupe à la maison. Selon les Malikites, on ne la rattrape pas seul.
+> 💡 **Règle :** 🟡 Mālik ne voit pas de prière à sa charge ; si elle prie chez elle, il n'y voit pas de mal, avec sept takbirat puis cinq avant la récitation (Al-Muwaṭṭa' 10, 9).
 
 </details>
 
 ---
 
-### ⏰ Cas 2 : Rater la Prière du Aïd — Peut-on la Rattraper ?
+### 👩 Cas 2 : Une femme en règles le jour de l'Aïd
 
-> **Situation :** Salma a dormi et a raté la prière du Aïd. Quand elle se réveille, la prière est déjà terminée partout.
+> **Situation :** Amina a ses règles le jour de l'Aïd. Elle pense devoir rester chez elle.
 
-**❓ Peut-elle rattraper la prière du Aïd seule ?**
+**❓ Peut-elle aller à l'esplanade ?**
 
 <details>
 <summary>📜 Voir la réponse</summary>
 
-**Analyse :**
-
-| Critère | 🟡 Malikite | 🔵 Shafi'ite |
-|---------|------------|-------------|
-| Rattrapage seul | **Non** | Oui, 2 rak'at |
-| En groupe | Permis | Permis |
-
-> 💡 **Règle :** Selon les Malikites et Hanafites, la prière du Aïd ne se rattrape pas individuellement. Selon les Shafi'ites et Hanbalites, on peut prier 2 rak'at seul.
+> 💡 **Règle :** Oui. Le Prophète ﷺ ordonna de faire sortir les femmes en règles : elles se tiennent à l'écart de la prière et participent au bien et à l'invocation (Muslim 890), et disent le takbir avec les gens (Al-Bukhari 971).
 
 </details>
 
 ---
 
-### 🙌 Cas 3 : Oublier Quelques Takbirat Pendant la Prière du Aïd
+### 🙌 Cas 3 : Combien de takbirat ?
 
-> **Situation :** Pendant la prière du Aïd, Karim a oublié de faire les 6 takbirat de la première rak'a. Il s'en est rendu compte après le ruku'.
+> **Situation :** Karim entend des imams faire des nombres différents de takbirat.
 
-**❓ Sa prière est-elle valide ? Doit-il faire le sujud sahw ?**
-
-<details>
-<summary>📜 Voir la réponse</summary>
-
-**Analyse :**
-
-| Critère | Application |
-|---------|-------------|
-| Statut des takbirat | Sunna, pas un pilier |
-| Si oubliées | La prière reste valide |
-| Sujud sahw | 🟡 Malikites : Non requis pour l'oubli de sunna |
-
-> 💡 **Règle :** Les takbirat supplémentaires sont Sunna. Si on les oublie, la prière est valide et il n'y a pas de sujud sahw chez les Malikites.
-
-</details>
-
----
-
-### 🏠 Cas 4 : Prière du Aïd pendant le COVID — En Famille à la Maison
-
-> **Situation :** Pendant la pandémie, les mosquées sont fermées. La famille de Youssef veut prier le Aïd ensemble à la maison.
-
-**❓ Peuvent-ils prier le Aïd en famille à la maison ?**
+**❓ Que dit le Muwaṭṭa' ?**
 
 <details>
 <summary>📜 Voir la réponse</summary>
 
-**Analyse :**
-
-| Critère | Application |
-|---------|-------------|
-| Excuse valide | Fermeture des mosquées = excuse légitime |
-| Prière en groupe | Permise même en petit groupe |
-| Format | 2 rak'at avec les takbirat |
-| Khutba | Non obligatoire à la maison |
-
-> 💡 **Règle :** En cas de fermeture des mosquées pour cause légitime (pandémie, catastrophe), il est permis de prier le Aïd en famille. L'un des membres dirige la prière.
-
-</details>
-
----
-
-### 💼 Cas 5 : Travailler le Jour du Aïd — Quand Prier ?
-
-> **Situation :** Amina travaille dans un hôpital et ne peut pas prendre congé le jour du Aïd. Sa pause est à 10h, mais la prière du Aïd est à 8h.
-
-**❓ Peut-elle prier le Aïd pendant sa pause ?**
-
-<details>
-<summary>📜 Voir la réponse</summary>
-
-**Analyse :**
-
-| Critère | Application |
-|---------|-------------|
-| Temps de la prière | Du lever du soleil (+15-20 min) jusqu'au zawal |
-| Si en retard | Tant que le temps n'est pas sorti, on peut prier |
-| Seule ou en groupe | 🟡 Malikites : En groupe de préférence |
-
-> 💡 **Règle :** Si la pause tombe avant le zawal, elle peut rejoindre une prière tardive ou prier avec des collègues. Après le zawal, selon les Malikites, on ne rattrape pas seul.
+> 💡 **Règle :** Abu Hurayra disait sept takbirat dans la première rak'a et cinq dans la seconde, avant la récitation ; 🟡 Mālik : c'est la pratique à Médine (Al-Muwaṭṭa' 10, 9).
 
 </details>
 
@@ -315,46 +152,38 @@ Les Malikites considèrent que :
 
 ## 💭 Réflexion
 
-> *« Le Aïd est un jour de joie, de gratitude et de rapprochement. C'est l'occasion de remercier Allah pour avoir terminé le Ramadan (Fitr) ou pour le sacrifice (Adha). »*
-
-**Questions à méditer :**
-1. Est-ce que je profite du Aïd pour renforcer les liens familiaux ?
-2. Est-ce que je multiplie le takbir le jour du Aïd ?
-3. Est-ce que je partage ma joie avec les moins fortunés ?
+> Le Prophète ﷺ arriva à Médine où les gens avaient deux jours de jeux. Il leur dit : **« Allah vous a donné à leur place deux jours meilleurs : le jour d'Al-Adha et le jour d'Al-Fitr. »** (Abu Dawud 1134)
 
 ---
 
 ## ❓ FAQ (الأسئلة الشائعة)
 
-**Q1 : Si j'oublie les takbirat supplémentaires, ma prière est-elle valide ?**
-> Oui, la prière est valide. Les takbirat sont Sunna, pas un pilier. Tu n'as pas à faire le sujud sahw chez les Malikites.
+**Q1 : Combien de takbirat dans chaque rak'a ?**
+> Sept dans la première, cinq dans la seconde, avant la récitation (Abu Hurayra ; 🟡 Mālik, Al-Muwaṭṭa' 10, 9).
 
-**Q2 : Puis-je rattraper la prière du Aïd seul si je la manque ?**
-> 🟡 Selon les Malikites et Hanafites, **non**. Selon les Shafi'ites et Hanbalites, tu peux prier 2 rak'at seul.
+**Q2 : Puis-je rattraper la prière de l'Aïd si je la manque ?**
+> 🟡 Mālik ne l'impose pas, mais n'y voit pas de mal (Al-Muwaṭṭa' 10, 9).
 
-**Q3 : Combien de takbirat dans chaque rak'a selon le madhhab Maliki ?**
-> 🟡 **6 takbirat** dans la 1ère rak'a (après l'ihram) et **5 takbirat** dans la 2ème (après le relèvement).
+**Q3 : Y a-t-il une prière avant ou après celle de l'Aïd ?**
+> Il ne pria rien avant ni après (Al-Bukhari 989).
 
-**Q4 : Que dit-on entre les takbirat ?**
-> 🟡 Selon les Malikites, rien d'obligatoire. Tu peux garder le silence ou dire SubhanAllah, Al-hamdulillah, etc.
+**Q4 : Les femmes sortent-elles pour l'Aïd ?**
+> Oui, sur ordre du Prophète ﷺ, même les femmes en règles, qui se tiennent à l'écart de la prière (Muslim 890).
 
-**Q5 : La prière du Aïd est-elle obligatoire pour les femmes ?**
-> Non, mais il est recommandé pour elles de sortir (avec pudeur) pour participer à la joie collective.
+**Q5 : Quand dit-on le takbir après les prières ?**
+> 🟡 Mālik : du Dhuhr du jour du sacrifice au Subh du dernier jour de Tashriq (Al-Muwaṭṭa' 20, 204).
 
 ---
 
 ## 🎯 Action Concrète
 
-**Ce Aïd, applique ces sunnas :**
+**Ce jour de fête :**
 
-1. **Ghusl** — Fais le bain rituel le matin
-2. **Beaux habits** — Mets tes plus beaux vêtements
-3. **Manger** — (Fitr) Des dattes en nombre impair / (Adha) Ne rien manger jusqu'au retour
-4. **Takbir** — Récite le takbir en allant à la prière
-5. **Trajet** — Va par un chemin, reviens par un autre
-6. **Félicite** — Dis "Taqabbal Allahu minna wa minkum" à tes frères
-
-> 💡 **Conseil** : Le jour du Aïd est un jour de joie et de gratitude. Souris, partage et fais des invocations.
+1. **Ghusl** avant de partir (Al-Muwaṭṭa' 10, 2)
+2. **Mange** quelques dattes en nombre impair avant la prière du Fitr (Al-Bukhari 953)
+3. **Emmène** les femmes et les jeunes filles de ta famille (Muslim 890)
+4. **Dis le takbir** (Al-Baqara : 185)
+5. **Reviens** par un autre chemin (Al-Bukhari 986)
 
 ---
 
@@ -362,25 +191,22 @@ Les Malikites considèrent que :
 
 <div dir="rtl">
 
-**تَقَبَّلَ اللهُ مِنَّا وَمِنْكُمْ صَالِحَ الْأَعْمَالِ، وَكُلُّ عَامٍ وَأَنْتُمْ بِخَيْرٍ**
+**﴿ وَلِتُكَبِّرُوا اللَّهَ عَلَىٰ مَا هَدَاكُمْ وَلَعَلَّكُمْ تَشْكُرُونَ ﴾**
 
 </div>
 
-> *« Qu'Allah accepte de nous et de vous les bonnes œuvres. Bonne fête à vous chaque année. »*
+> *« …et que vous proclamiez la grandeur d'Allah pour vous avoir guidés, et afin que vous soyez reconnaissants ! »* — [Al-Baqara : 185]
 
 ---
 
 ## 📚 Sources et Références
 
-1. **Sahih Al-Bukhari** — Hadiths n° 953, 974, 986
-2. **Sahih Muslim** — Hadith n° 890
-3. **Sunan Abu Dawud** — Hadith n° 1134
-4. **Al-Mudawwana** — Imam Malik
-5. **Mukhtasar Khalil**
-6. **Bidayat Al-Mujtahid** — Ibn Rushd
-7. **Al-Kafi** — Ibn 'Abd Al-Barr
+1. **Sahih Al-Bukhari** — 953, 956, 971, 974, 986, 989
+2. **Sahih Muslim** — 878, 885, 890, 891
+3. **Sunan Abu Dawud** — 1134
+4. **Al-Muwaṭṭa'** — Imam Mālik (recension de Yaḥyā), livre des deux fêtes (10) et livre du Hajj (20)
 
 ---
 
-**والله أعلم** — واللهُ تَعَالَى أَعْلَى وَأَعْلَم
+**والله أعلم**
 `;

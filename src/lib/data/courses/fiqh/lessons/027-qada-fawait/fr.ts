@@ -1,307 +1,188 @@
 /**
  * Fiqh - Leçon 027: قضاء الفوائت (Le Rattrapage des Prières Manquées)
- * Contenu en Français - Approche Multi-Madhhab (Priorité Maliki)
+ * Contenu en Français - version vérifiée (sources : Coran, Bukhari, Muslim, Tirmidhi, Muwatta)
  */
 
-export const content = `# Le Fiqh des Prières Spéciales
+export const content = `# 📜 قَضَاءُ الْفَوَائِتِ — Le Rattrapage des Prières Manquées
 
-## 📖 Le Rattrapage des Prières Manquées (قضاء الفوائت)
-
-Louange à Allah qui a prescrit la prière à des temps déterminés. Que la paix et les bénédictions soient sur notre Prophète Muhammad ﷺ. Le musulman doit accomplir ses prières à l'heure, mais s'il en manque une, il doit la rattraper.
-
-> Le Prophète ﷺ a dit : **« Celui qui oublie une prière ou dort pendant celle-ci, son expiation est de la prier quand il s'en souvient »** — Muslim (684) ; sans « ou dort » chez Al-Bukhari (597)
+> Le Prophète ﷺ a dit : **« Celui qui oublie une prière ou s'endort sans la faire, son expiation est de la prier quand il s'en souvient »** (Muslim 684).
 
 ---
 
-## ⚡ Réponse Rapide
+## 📜 Textes Fondateurs (النصوص الأساسية)
 
-### 📌 Comment rattraper ses prières ?
+### Le Coran
 
-| Question | Réponse courte |
-|----------|----------------|
-| **Faut-il rattraper une prière manquée ?** | ✅ Oui, le rattrapage est obligatoire |
-| **Quand commencer ?** | ✅ Dès qu'on s'en souvient ou dès qu'on se repent |
-| **Faut-il respecter l'ordre ?** | ✅ Oui, chez les Malikites si les prières sont peu nombreuses |
-| **Faut-il faire la prière manquée avant la prière actuelle ?** | ✅ Oui si le temps de l'actuelle est encore large |
-| **Que faire si on en a beaucoup à rattraper ?** | ✅ Mettre en place un programme quotidien régulier |
+> **﴿ وَأَقِمِ الصَّلَاةَ لِذِكْرِي ﴾**
+> *« …et accomplis la Salât pour te souvenir de Moi. »*
+> — [Ta-Ha : 14]
 
-> 💡 **En pratique :** il n'existe pas de compensation qui remplace la prière. La solution est de commencer le rattrapage, avec sincérité, méthode et persévérance.
+### La Sunnah
 
----
+> عَنْ **أَنَسٍ** رَضِيَ اللهُ عَنْهُ عَنِ النَّبِيِّ ﷺ قَالَ:
+> **« مَنْ نَسِيَ صَلَاةً فَلْيُصَلِّ إِذَا ذَكَرَهَا، لَا كَفَّارَةَ لَهَا إِلَّا ذَلِكَ »**
+> *« Celui qui oublie une prière, qu'il la prie quand il s'en souvient : il n'y a pas d'autre expiation que cela. »*
+> — Sahih Al-Bukhari (597) ; Muslim (684)
 
-## 🔍 1. Définition et Obligation
-
-### 📋 Définition
-
-Le **Qada'** (القضاء) est l'accomplissement d'une prière obligatoire après que son temps soit passé.
-
-### 📌 Statut
-
-| École | Statut du rattrapage |
-|-------|---------------------|
-| 🟡 **Maliki** | **Obligatoire** immédiatement |
-| 🟢 Hanafi | Obligatoire immédiatement |
-| 🔵 Shafi'i | Obligatoire mais pas immédiat |
-| 🟣 Hanbali | Obligatoire immédiatement |
-
-> 💡 **Position Malikite :** Le rattrapage des prières manquées est **obligatoire** et doit être fait **immédiatement** (al-fawr), sauf si on a une excuse.
+> عَنْ **أَبِي قَتَادَةَ** رَضِيَ اللهُ عَنْهُ عَنِ النَّبِيِّ ﷺ قَالَ:
+> **« أَمَا إِنَّهُ لَيْسَ فِي النَّوْمِ تَفْرِيطٌ، إِنَّمَا التَّفْرِيطُ عَلَى مَنْ لَمْ يُصَلِّ الصَّلَاةَ حَتَّى يَجِيءَ وَقْتُ الصَّلَاةِ الْأُخْرَى »**
+> *« Il n'y a pas de négligence dans le sommeil ; la négligence est chez celui qui ne prie pas la prière jusqu'à ce que vienne le temps de la suivante. »*
+> — Sahih Muslim (681)
 
 ---
 
-## 🔷 2. Causes du Manquement
+## 🔍 Analyse Linguistique (التحليل اللغوي)
 
-### 📋 Types de causes
+### Tableau de vocabulaire
 
-| Cause | Péché ? | Rattrapage ? |
-|-------|---------|-------------|
-| **Oubli** | ❌ Non | ✅ Obligatoire |
-| **Sommeil** | ❌ Non | ✅ Obligatoire |
-| **Maladie grave** | ❌ Non | ✅ Obligatoire |
-| **Négligence volontaire** | ✅ Oui | ✅ Obligatoire |
-| **Apostasie puis retour** | ✅ Oui | ⚠️ Divergence |
-
-### 📌 Le hadith de l'excuse
-
-> Le Prophète ﷺ a dit : **« La plume est levée de trois : du dormeur jusqu'à ce qu'il se réveille, de l'enfant jusqu'à ce qu'il grandisse, et du déficient mental jusqu'à ce qu'il recouvre la raison »** — At-Tirmidhi (1423)
+| Terme Arabe | Translittération | Racine | Définition Technique |
+|-------------|------------------|--------|---------------------|
+| **قَضَاء** | Qada' | ق-ض-ي | Accomplir une prière après la sortie de son temps |
+| **فَوَائِت** | Fawa'it | ف-و-ت | Prières manquées |
+| **تَفْرِيط** | Tafrit | ف-ر-ط | Négligence |
+| **كَفَّارَة** | Kaffara | ك-ف-ر | Expiation |
 
 ---
 
-## 📚 3. Les Règles du Rattrapage
+## 📚 Explication Détaillée (الشرح المفصل)
 
-### 📋 Quand rattraper ?
+### 🔷 L'Oubli et le Sommeil
 
-| Règle | 🟡 Maliki |
-|-------|-----------|
-| **Immédiatement** | ✅ Dès qu'on se souvient |
-| **Dans l'ordre** | ✅ Oui, si c'est possible |
-| **Avant la prière en cours** | ✅ Oui, sauf si le temps est serré |
+| Élément | Source |
+|---------|--------|
+| **La prier dès qu'on s'en souvient** | « …qu'il la prie quand il s'en souvient » (Al-Bukhari 597 ; Muslim 684) |
+| **Pas d'autre expiation** | « …il n'y a pas d'autre expiation que cela » (Al-Bukhari 597) |
+| **Le sommeil n'est pas une négligence** | « Il n'y a pas de négligence dans le sommeil » (Muslim 681) |
+| **Le dormeur n'est pas responsable** | « La plume est levée de trois : du dormeur jusqu'à ce qu'il se réveille, de l'enfant jusqu'à ce qu'il grandisse, et du déficient mental jusqu'à ce qu'il recouvre la raison » (At-Tirmidhi 1423) |
 
-### 📌 La preuve de l'immédiateté
+### 🔷 Quand le Prophète ﷺ a Rattrapé
 
-> Le Prophète ﷺ a dit : **« Celui qui oublie une prière, qu'il la prie quand il s'en souvient, il n'y a pas d'autre expiation que cela »** — Muslim (684)
+| Événement | Source |
+|-----------|--------|
+| **Le Fajr manqué en voyage** | Endormis, ils ne se réveillèrent qu'au lever du soleil ; il leur fit quitter l'endroit, puis ils prièrent (Muslim 680 ; Al-Bukhari 595) |
+| **Le 'Asr du jour du Fossé** | Il pria le 'Asr après le coucher du soleil, puis le Maghrib (Al-Bukhari 596) |
 
-### 📌 L'ordre des prières (الترتيب)
+### 🔷 L'Ordre
 
-| École | Ordre obligatoire ? |
-|-------|---------------------|
-| 🟡 **Maliki** | ✅ **Oui** — sauf si nombreuses ou oubli de l'ordre |
-| 🟢 Hanafi | ✅ Oui — sauf si + de 6 prières |
-| 🔵 Shafi'i | ❌ Non obligatoire mais recommandé |
-| 🟣 Hanbali | ✅ Oui |
+> Au jour du Fossé, le Prophète ﷺ pria d'abord le 'Asr manqué, **puis** le Maghrib (Al-Bukhari 596).
 
-> 💡 **Position Malikite :** L'ordre est obligatoire si on peut s'en souvenir et si les prières à rattraper sont peu nombreuses (5 ou moins).
+> Ibn 'Umar : **« Celui qui oublie une prière et ne s'en souvient que derrière l'imam, qu'il prie, une fois que l'imam a salué, la prière qu'il a oubliée, puis l'autre après elle. »**
+> — [Al-Muwaṭṭa' 9, 83]
 
----
+### 🔷 Ce qui ne se Rattrape pas
 
-## 🎯 4. L'Ordre de Priorité
+| Cas | Source |
+|-----|--------|
+| **Les prières pendant les règles** | 'Aisha : « Nous avions nos règles du vivant du Prophète ﷺ, et il ne nous ordonnait pas de les rattraper » (Al-Bukhari 321 ; Muslim 335) |
+| **La perte de conscience** | Ibn 'Umar s'évanouit et ne rattrapa pas la prière ; 🟡 Mālik l'explique par le temps passé, et demande de prier à celui qui reprend conscience pendant le temps de la prière (Al-Muwaṭṭa' 1, 24) |
 
-### 📋 Quelle prière faire en premier ?
+### 🔷 Celui qui a Délaissé la Prière
 
-| Situation | Que faire ? |
-|-----------|-------------|
-| **Une seule prière manquée** | La rattraper immédiatement |
-| **Plusieurs prières** | Les rattraper dans l'ordre |
-| **Prière manquée + temps de prière actuelle** | Manquée d'abord si le temps est large |
-| **Temps de prière actuelle serré** | Actuelle d'abord |
-
-### 🧭 Exemples simples d'ordre de rattrapage
-
-| Cas | Application pratique |
-|-----|----------------------|
-| **Tu te souviens de Fajr à l'heure de Dhuhr** | Si Dhuhr a encore un temps large, tu pries Fajr puis Dhuhr |
-| **Tu dois rattraper Fajr, Dhuhr et Asr** | Tu commences par Fajr, puis Dhuhr, puis Asr |
-| **Le temps de Maghrib va bientôt sortir mais Asr manque** | Tu fais Maghrib d'abord pour ne pas perdre l'actuelle, puis tu rattrapes Asr |
-
-### 📌 Exemple pratique
-
-> Quelqu'un a manqué Fajr et se souvient à l'heure de Dhuhr. S'il a largement le temps pour Dhuhr, il prie Fajr d'abord, puis Dhuhr.
+> **﴿ فَخَلَفَ مِن بَعْدِهِمْ خَلْفٌ أَضَاعُوا الصَّلَاةَ وَاتَّبَعُوا الشَّهَوَاتِ ۖ فَسَوْفَ يَلْقَوْنَ غَيًّا ۝ إِلَّا مَن تَابَ وَآمَنَ وَعَمِلَ صَالِحًا فَأُولَٰئِكَ يَدْخُلُونَ الْجَنَّةَ ﴾**
+> *« Puis leur succédèrent des générations qui délaissèrent la prière et suivirent leurs passions. Ils se trouveront en perdition, sauf celui qui se repent, croit et fait le bien : ceux-là entreront dans le Paradis. »*
+> — [Maryam : 59-60]
 
 ---
 
-## ⚖️ 5. Le Rattrapage de Nombreuses Prières
-
-### ⚠️ Pour celui qui a abandonné la prière longtemps
-
-| Situation | Règle Malikite |
-|-----------|----------------|
-| **Se souvient du nombre exact** | Rattrape tout |
-| **Ne se souvient pas** | Rattrape jusqu'à être presque certain |
-| **Pratique** | Ajouter des prières rattrapage à son quotidien |
-
-### 📌 Méthode recommandée
-
-| Approche | Description |
-|----------|-------------|
-| **Évaluer** | Estimer les années/mois de prières manquées |
-| **Planifier** | Définir un nombre de prières par jour |
-| **Persévérer** | Continuer jusqu'à avoir rattrapé le tout |
-| **Exemple** | Si 5 ans manquées → rattraper 5 prières/jour |
-
-### 🗓️ Programme simple pour rattraper beaucoup de prières
-
-| Moment | Exemple |
-|--------|---------|
-| **Après Fajr** | Rattraper un Fajr |
-| **Après Dhuhr** | Rattraper un Dhuhr |
-| **Après Asr** | Rattraper un Asr |
-| **Après Maghrib** | Rattraper un Maghrib |
-| **Après Isha** | Rattraper un Isha |
-
-> 💡 **Pourquoi cette méthode marche :** elle est stable, réaliste et évite l'abandon. Même si le rythme est modeste, la constance produit un vrai résultat.
-
-### 📌 Si on ne connaît pas le nombre exact
-
-1. Estimer la période pendant laquelle les prières ont été manquées.
-2. Évaluer le nombre de jours, mois ou années.
-3. Se baser sur ce qui paraît le plus probable.
-4. Commencer tout de suite sans attendre un calcul parfait.
-
-> ⚠️ **Attention au scrupule excessif :** l'objectif est une estimation honnête, pas une précision mathématique impossible.
-
----
-
-## 💡 6. Cas Particuliers
-
-### 📊 POSITIONS DES ÉCOLES : L'apostat qui revient à l'Islam
-
-| École | Doit-il rattraper les prières de son apostasie ? |
-|-------|------------------------------------------------|
-| 🟡 **Maliki** | ❌ **Non** — ses actes pré-apostasie sont annulés, il recommence |
-| 🟢 Hanafi | ❌ Non |
-| 🔵 Shafi'i | ✅ **Oui** — il doit rattraper |
-| 🟣 Hanbali | ❌ Non |
-
-> 💡 **Position Malikite :** L'apostat qui revient à l'Islam ne rattrape pas les prières de sa période d'apostasie. Ses bonnes œuvres d'avant sont annulées par l'apostasie selon la majorité.
-
-### 📌 Prière abandonnée sciemment
-
-| École | Doit-on rattraper ? |
-|-------|---------------------|
-| 🟡 **Maliki** | ✅ **Oui** — le péché ne dispense pas |
-| 🟢 Hanafi | ✅ Oui |
-| 🔵 Shafi'i | ✅ Oui |
-| 🟣 Hanbali | ⚠️ Avis : la prière abandonnée ne se rattrape pas (mais c'est minoritaire) |
-
-### 📌 Celui qui devient musulman
-
-| Situation | Règle |
-|-----------|-------|
-| **Prières avant l'Islam** | ❌ Pas de rattrapage — il n'était pas responsable |
-| **Après l'Islam** | ✅ Doit tout rattraper |
-
-### 📌 La femme et ses menstrues
-
-| Situation | Règle |
-|-----------|-------|
-| **Prières pendant les menstrues** | ❌ Pas de rattrapage — elle en était dispensée |
-| **Prière dont le temps a commencé avant les menstrues** | ✅ Rattrapage si elle pouvait la faire |
-
----
-
-## 🔷 7. Comment Rattraper
-
-### 📋 Méthode
-
-| Aspect | Règle |
-|--------|-------|
-| **Avec ou sans groupe** | Les deux sont valides |
-| **Récitation** | Voix basse, même pour Fajr/Maghrib/Isha si c'est le jour |
-| **Nombre de rak'at** | Le même que la prière originale |
-| **Voyage** | Si elle a été manquée en voyage → 2 rak'at. En résidence → complète |
-
-### 🪜 Étapes pratiques
-
-1. Identifier la prière à rattraper : Fajr, Dhuhr, Asr, Maghrib ou Isha.
-2. Avoir l'intention dans le cœur que c'est une prière de rattrapage.
-3. La prier avec son nombre normal de rak'at.
-4. Respecter l'ordre si plusieurs prières manquées sont récentes et connues.
-5. Ajouter le repentir si le manquement venait d'une négligence volontaire.
-
-### 📌 Cas concret
-
-> Une personne se réveille après le lever du soleil et constate qu'elle a raté Fajr. Elle se lève, fait ses ablutions, puis prie Fajr en rattrapage sans attendre davantage.
-
-### 📌 Intention
-
-L'intention doit préciser :
-- La prière spécifique (Fajr, Dhuhr, etc.)
-- Que c'est un rattrapage (qada')
-- Le jour si on s'en souvient (optionnel)
-
----
-
-## 📝 8. Situations Spéciales
-
-### 📌 Rattraper pendant les temps interdits
-
-| Temps interdit | Peut-on rattraper ? |
-|----------------|---------------------|
-| **Après Fajr jusqu'au lever** | ✅ Oui (prière manquée) |
-| **Au zénith** | ⚠️ Divergence |
-| **Après Asr jusqu'au coucher** | ✅ Oui (prière manquée) |
-
-> 💡 **Position Malikite :** Les prières manquées peuvent être rattrapées même pendant les temps normalement interdits pour les prières surérogatoires.
-
-### 📌 Celui qui est inconscient
-
-| Durée | Règle |
-|-------|-------|
-| **Moins de 5 prières** | Rattrape tout |
-| **Plus de 5 prières** | Pas de rattrapage (dispensé car malade) |
-
----
-
-## 9. Erreurs Courantes à Éviter
-
-### ❌ Ce qu'il ne faut pas faire
+## ⚠️ Erreurs Courantes (الأخطاء الشائعة)
 
 | Erreur | Correction |
 |--------|------------|
-| Dire « Je paierai une Kaffara au lieu de rattraper » | ❌ Impossible, il faut rattraper |
-| Retarder le rattrapage sans excuse | ❌ C'est un péché supplémentaire |
-| Prier l'actuelle et oublier la manquée | ❌ Si le temps est large, faire la manquée d'abord |
-| Abandonner en disant « c'est trop » | ❌ Faire ce qu'on peut, progressivement |
+| Remplacer la prière manquée par une aumône | « Il n'y a pas d'autre expiation que cela » : la prier (Al-Bukhari 597) |
+| Attendre le même horaire le lendemain pour la rattraper | « …qu'il la prie quand il s'en souvient » (Al-Bukhari 597) |
+| Se croire en faute pour un sommeil involontaire | « Il n'y a pas de négligence dans le sommeil » (Muslim 681) |
+| Rattraper les prières des jours de règles | Le Prophète ﷺ ne l'ordonnait pas (Al-Bukhari 321) |
 
 ---
 
-## 🎯 Résumé
+## 🎯 Cas Contemporains
 
-| Point | Règle Malikite |
-|-------|----------------|
-| **Statut** | Obligatoire immédiatement |
-| **Ordre** | Obligatoire (si peu nombreuses) |
-| **Priorité** | Manquée avant l'actuelle (si temps large) |
-| **Apostat revenu** | Ne rattrape pas la période d'apostasie |
-| **Abandon volontaire** | Doit rattraper + repentir |
-| **Temps interdit** | Permis pour le rattrapage |
+### ⏰ Cas 1 : Réveil après le lever du soleil
+
+> **Situation :** Sarah se réveille après le lever du soleil : elle a manqué le Fajr.
+
+**❓ Que fait-elle ?**
+
+<details>
+<summary>📜 Voir la réponse</summary>
+
+> 💡 **Règle :** Elle le prie dès son réveil : « Celui qui oublie une prière ou s'endort sans la faire, son expiation est de la prier quand il s'en souvient » (Muslim 684). Le sommeil n'est pas une négligence (Muslim 681).
+
+</details>
+
+---
+
+### 🕌 Cas 2 : Se souvenir d'une prière derrière l'imam
+
+> **Situation :** Pendant le Maghrib en groupe, Bilal se souvient qu'il n'a pas prié le 'Asr.
+
+**❓ Que fait-il ?**
+
+<details>
+<summary>📜 Voir la réponse</summary>
+
+> 💡 **Règle :** Ibn 'Umar : après le salut de l'imam, il prie la prière oubliée, puis l'autre après elle (Al-Muwaṭṭa' 9, 83).
+
+</details>
+
+---
+
+### 🌙 Cas 3 : Plusieurs prières manquées
+
+> **Situation :** Après une journée sans prier, Youssef doit rattraper le Dhuhr et le 'Asr à l'heure du Maghrib.
+
+**❓ Dans quel ordre ?**
+
+<details>
+<summary>📜 Voir la réponse</summary>
+
+> 💡 **Règle :** Au jour du Fossé, le Prophète ﷺ pria le 'Asr manqué, puis le Maghrib (Al-Bukhari 596). Youssef prie dans l'ordre : Dhuhr, 'Asr, puis Maghrib.
+
+</details>
+
+---
+
+## 💭 Réflexion
+
+> **﴿ وَأَقِمِ الصَّلَاةَ لِذِكْرِي ﴾** — Le Prophète ﷺ récita ce verset après avoir dit : « Celui qui oublie une prière, qu'il la prie quand il s'en souvient » (Al-Bukhari 597 ; Ta-Ha : 14).
 
 ---
 
 ## ❓ Questions Fréquentes
 
-**1. Comment rattraper ses prières quand on en a beaucoup ?**
-> Il faut mettre en place un rythme quotidien réaliste et constant, par exemple une ou plusieurs prières de rattrapage après chaque prière obligatoire.
+**1. Quand rattraper une prière oubliée ?**
+> Dès qu'on s'en souvient (Al-Bukhari 597).
 
-**2. Dans quel ordre rattraper ses prières ?**
-> Chez les Malikites, on respecte l'ordre quand les prières manquées sont peu nombreuses et que cet ordre est connu.
+**2. Peut-on la remplacer par une aumône ou une kaffara ?**
+> Non : « il n'y a pas d'autre expiation que cela » (Al-Bukhari 597).
 
-**3. Faut-il rattraper la prière manquée avant la prière actuelle ?**
-> Oui si le temps de la prière actuelle est suffisamment large. Sinon, on commence par l'actuelle pour ne pas la manquer elle aussi.
+**3. Dans quel ordre rattraper ?**
+> La manquée, puis la suivante : le Prophète ﷺ pria le 'Asr puis le Maghrib (Al-Bukhari 596) ; Ibn 'Umar priait l'oubliée puis l'autre (Al-Muwaṭṭa' 9, 83).
 
-**4. Peut-on remplacer le rattrapage par une kaffara ou une aumône ?**
-> Non. Le rattrapage ne se remplace pas par une compensation financière.
+**4. La femme rattrape-t-elle les prières de ses règles ?**
+> Non (Al-Bukhari 321 ; Muslim 335).
 
-**5. Celui qui a délaissé la prière volontairement doit-il rattraper ?**
-> Oui selon les Malikites et la majorité des savants, avec repentir sincère et engagement à préserver désormais les prières.
+**5. Que doit faire celui qui a délaissé la prière ?**
+> Se repentir : « sauf celui qui se repent, croit et fait le bien » (Maryam : 60).
+
+---
+
+## 🎯 Action Concrète
+
+1. **Prie** toute prière oubliée dès que tu t'en souviens (Al-Bukhari 597)
+2. **Respecte l'ordre** : la manquée, puis la suivante (Al-Bukhari 596)
+3. **Repens-toi** si tu as délaissé la prière (Maryam : 59-60)
 
 ---
 
 ## 📚 Sources
 
-1. Sahih Al-Bukhari, Hadith n° 597
-2. Sahih Muslim, Hadith n° 684
-3. Sunan Abu Dawud, Hadith n° 4398
-4. Al-Mudawwana de l'Imam Malik
-5. Mukhtasar Khalil
-6. Bidayat Al-Mujtahid d'Ibn Rushd
+1. **Sahih Al-Bukhari** — 321, 595, 596, 597
+2. **Sahih Muslim** — 335, 680, 681, 684
+3. **Jami' At-Tirmidhi** — 1423
+4. **Al-Muwaṭṭa'** — Imam Mālik (recension de Yaḥyā), livres 1 et 9
+
+---
+
+**والله أعلم**
 `;
