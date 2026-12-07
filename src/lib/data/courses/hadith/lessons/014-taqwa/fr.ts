@@ -1,12 +1,12 @@
 /**
- * Sciences du Hadith - Leçon 014: اتق الله حيثما كنت
+ * Sciences du Hadith - Leçon 014: البر حسن الخلق
  * La Taqwa et le Bon Comportement
  * Contenu en Français - Méthodologie académique avec références vérifiées
  */
 
-export const content = `# 📜 La Taqwa et le Bon Comportement — اتَّقِ اللَّهَ حَيْثُمَا كُنْتَ
+export const content = `# 📜 La Taqwa et le Bon Comportement — الْبِرُّ حُسْنُ الْخُلُقِ
 
-> Ce hadith constitue une recommandation prophétique complète qui englobe les **trois dimensions fondamentales** de la vie du musulman : sa relation avec Allah, sa relation avec lui-même, et sa relation avec les autres.
+> An-Nawwās ibn Sam'ān vit **un an entier** à Médine auprès du Prophète ﷺ, sans jamais s'y installer pour de bon. Pourquoi ? *« Rien ne m'empêchait d'émigrer, sinon les questions : celui d'entre nous qui avait émigré ne posait plus de questions au Messager d'Allah ﷺ. »* Il reste donc un visiteur, pour garder le droit de demander. Et un jour, il pose la question de sa vie : qu'est-ce que le bien, et qu'est-ce que le péché ? (Muslim 2553).
 
 ---
 
@@ -14,11 +14,11 @@ export const content = `# 📜 La Taqwa et le Bon Comportement — اتَّقِ 
 
 ### 🔷 Texte Arabe Vocalisé
 
-D'après **Abū Dharr** et **Mu'ādh ibn Jabal** رضي الله عنهما, le Messager d'Allah ﷺ a dit :
+D'après **an-Nawwās ibn Sam'ān al-Anṣārī** رضي الله عنه : J'ai interrogé le Messager d'Allah ﷺ sur la bonté et le péché. Il dit :
 
-**« اتَّقِ اللَّهَ حَيْثُمَا كُنْتَ، وَأَتْبِعِ السَّيِّئَةَ الحَسَنَةَ تَمْحُهَا، وَخَالِقِ النَّاسَ بِخُلُقٍ حَسَنٍ »**
+**« الْبِرُّ حُسْنُ الْخُلُقِ وَالإِثْمُ مَا حَاكَ فِي صَدْرِكَ وَكَرِهْتَ أَنْ يَطَّلِعَ عَلَيْهِ النَّاسُ »**
 
-*« Crains Allah où que tu sois, fais suivre la mauvaise action par une bonne action qui l'effacera, et comporte-toi avec les gens avec un bon caractère. »*
+*« La bonté, c'est le bon caractère ; et le péché, c'est ce qui te travaille dans la poitrine et que tu détesterais que les gens découvrent. »*
 
 ---
 
@@ -26,12 +26,9 @@ D'après **Abū Dharr** et **Mu'ādh ibn Jabal** رضي الله عنهما, le 
 
 | Source | Numéro | Statut |
 |--------|--------|--------|
-| **Jāmi' at-Tirmidhī** | 1987 | ✅ Ḥasan |
-| **Musnad Aḥmad** | 21354 | ✅ Ḥasan |
-| **Ad-Dārimī** | 2791 | ✅ Ḥasan |
-| **Al-Ḥākim** | 179 | ✅ Ṣaḥīḥ (selon ses critères) |
+| **Ṣaḥīḥ Muslim** | 2553 | ✅ Authentique |
 
-> 💡 Ce hadith est considéré par les savants comme l'un des **fondements de l'éthique islamique**.
+> 💡 **Pourquoi pas « Crains Allah où que tu sois » ?** Ce hadith célèbre (at-Tirmidhī 1987) a une chaîne **discutée**. Ibn Rajab explique dans *Jāmi' al-'Ulūm wa-l-Ḥikam* qu'ad-Dāraquṭnī préférait la version sans Compagnon, et que son rapporteur, Maymūn ibn Abī Shabīb, n'a entendu aucun Compagnon. Ses trois idées (la taqwa, la bonne action qui efface la mauvaise, le bon caractère) se trouvent dans des textes authentiques : ce sont eux que cette leçon étudie.
 
 ---
 
@@ -39,20 +36,20 @@ D'après **Abū Dharr** et **Mu'ādh ibn Jabal** رضي الله عنهما, le 
 
 ### 📌 Paroles des Savants
 
-| Savant | Citation |
-|--------|----------|
-| **Imam An-Nawawī** رحمه الله | *« Ce hadith contient des recommandations essentielles et réunit les droits d'Allah et les droits des serviteurs. »* — *Al-Arba'īn* |
-| **Ibn Rajab al-Ḥanbalī** رحمه الله | *« Ce hadith renferme les fondements de l'éthique islamique. La Taqwa est le fondement de tout bien. »* — *Jāmi' al-'Ulūm wal-Ḥikam* |
-| **Al-Mubārakfūrī** رحمه الله | *« La parole "خالق الناس بخلق حسن" englobe toutes les interactions sociales : douceur, patience, indulgence, bonté. »* — *Tuḥfat al-Aḥwadhī* |
-| **Ibn al-Qayyim** رحمه الله | *« La Taqwa est l'essence de la religion. Elle est de deux degrés : la Taqwa en public et la Taqwa en secret. La seconde est plus élevée. »* |
+| Savant | Ce qu'il en dit | Où le lire |
+|--------|-----------------|------------|
+| **Imam An-Nawawī** رحمه الله | Les savants disent que **al-birr** désigne le lien avec les proches, la douceur, la bienfaisance, la bonne compagnie et l'obéissance : *« ce sont là les fondements du bon caractère. »* | *Sharḥ Ṣaḥīḥ Muslim* |
+| **Imam An-Nawawī** رحمه الله | *« "Ce qui te travaille dans la poitrine" : ce qui s'y agite et y hésite, dont la poitrine ne se réjouit pas, et qui laisse dans le cœur un doute et la crainte que ce soit un péché. »* | *Sharḥ Ṣaḥīḥ Muslim* |
 
-### 📌 Les Trois Recommandations
+### 📌 Taqwa et bon caractère : la porte du Paradis
 
-| # | Recommandation | Dimension |
-|---|----------------|-----------|
-| 1️⃣ | **اتَّقِ اللَّهَ** | Relation avec Allah |
-| 2️⃣ | **أَتْبِعِ السَّيِّئَةَ الحَسَنَةَ** | Relation avec soi-même |
-| 3️⃣ | **خَالِقِ النَّاسَ بِخُلُقٍ حَسَنٍ** | Relation avec les créatures |
+On demanda au Prophète ﷺ ce qui fait le plus entrer les gens au Paradis. Il répondit : **« تَقْوَى اللَّهِ وَحُسْنُ الْخُلُقِ »** — *« La crainte d'Allah et le bon caractère. »* — at-Tirmidhī (2004)
+
+| # | Dimension | Texte |
+|---|-----------|-------|
+| 1️⃣ | **La taqwa** : la relation avec Allah | « La crainte d'Allah… » (at-Tirmidhī 2004) |
+| 2️⃣ | **La bonne action après la faute** : la relation avec soi | « Les bonnes œuvres dissipent les mauvaises » (Hud : 114) |
+| 3️⃣ | **Le bon caractère** : la relation avec les gens | « La bonté, c'est le bon caractère » (Muslim 2553) |
 
 ---
 
@@ -62,78 +59,52 @@ D'après **Abū Dharr** et **Mu'ādh ibn Jabal** رضي الله عنهما, le 
 
 | Terme | Translittération | Signification |
 |-------|------------------|---------------|
-| **اتَّقِ** | ittaqi | Crains (impératif) |
-| **حَيْثُمَا** | ḥaythumā | Où que, en tout lieu |
-| **أَتْبِعْ** | atbi' | Fais suivre |
-| **السَّيِّئَة** | as-sayyi'a | La mauvaise action |
-| **الحَسَنَة** | al-ḥasana | La bonne action |
-| **تَمْحُهَا** | tamḥuhā | Elle l'effacera |
-| **خَالِقْ** | khāliq | Comporte-toi |
-| **خُلُق حَسَن** | khuluq ḥasan | Bon caractère |
-
-### 📐 Analyse Grammaticale
-
-| Élément | Analyse |
-|---------|---------|
-| **اتَّقِ** | Impératif de forme VIII (اتَّقَى) |
-| **حَيْثُمَا** | Adverbe de lieu + ما de généralisation |
-| **تَمْحُهَا** | Verbe au mudāri' (elle effacera) |
+| **الْبِرّ** | al-birr | La bonté, la piété bienfaisante |
+| **حُسْن الْخُلُق** | ḥusn al-khuluq | Le bon caractère |
+| **الإِثْم** | al-ithm | Le péché |
+| **حَاكَ** | ḥāka | S'est agité, a travaillé (le cœur) |
+| **صَدْرِك** | ṣadrik | Ta poitrine |
+| **يَطَّلِعَ** | yaṭṭali'a | Qu'il découvre, qu'il voie |
 
 ### 🔎 Origine du Mot Taqwa
 
-Le mot **تقوى** vient de la racine **و-ق-ي** (protéger, se prémunir).
-
-> La Taqwa = mettre entre soi et la colère d'Allah une **protection** en obéissant à Ses ordres et en évitant Ses interdits.
+Le mot **تقوى** vient de la racine **و-ق-ي** (protéger, se prémunir) : se protéger de la colère d'Allah en obéissant à Ses ordres et en évitant Ses interdits.
 
 ---
 
 ## 📚 Explication Détaillée
 
-### 🔷 Les Narrateurs
+### 🔷 Le péché a deux signes
 
-| Compagnon | Détails |
-|-----------|---------|
-| **Abū Dharr al-Ghifārī** | Jundub ibn Junāda, 4ème/5ème converti, ascète, véridique, décès 32 H |
-| **Mu'ādh ibn Jabal** | Le plus savant en halal/haram, envoyé au Yémen, décès 18 H (peste) |
+| Signe | Explication |
+|-------|-------------|
+| **Il travaille la poitrine** | Le cœur hésite et craint que ce soit un péché (an-Nawawī) |
+| **On voudrait le cacher** | « … et que tu détesterais que les gens découvrent » |
 
-### 🔷 Définitions de la Taqwa par les Salaf
+> Le hadith donne une boussole intérieure. Mais elle ne remplace pas la science : elle aide celui qui hésite sur une chose qu'il ne sait pas trancher.
 
-| Savant | Définition |
-|--------|------------|
-| **Ṭalq ibn Ḥabīb** | *« Œuvrer dans l'obéissance d'Allah, sur une lumière venant d'Allah, en espérant la récompense ; délaisser la désobéissance, sur une lumière, en craignant le châtiment. »* |
-| **'Alī ibn Abī Ṭālib** | *« La crainte du Majestueux, l'action selon la Révélation, la satisfaction du peu, la préparation pour le jour du départ. »* |
-| **Ibn Mas'ūd** | *« Qu'Allah soit obéi et non désobéi, mentionné et non oublié, remercié et non renié. »* |
+### 🔷 Définitions de la Taqwa rapportées par Ibn Rajab
 
-### 🔷 Les Quatre Niveaux de la Taqwa
+| Qui | Définition |
+|-----|------------|
+| **Ṭalq ibn Ḥabīb** | *« La taqwa, c'est d'obéir à Allah sur une lumière venant d'Allah, en espérant Sa récompense, et de délaisser la désobéissance à Allah sur une lumière venant d'Allah, en craignant Son châtiment. »* |
+| **'Umar ibn 'Abd al-'Azīz** | *« La taqwa, ce n'est pas jeûner le jour et prier la nuit en mélangeant le reste ; c'est délaisser ce qu'Allah a interdit et accomplir ce qu'Il a imposé. Ce qu'on reçoit de bien ensuite est un bien qui s'ajoute au bien. »* |
+| **Ibn Mas'ūd**, sur « Craignez Allah comme Il doit être craint » [Al 'Imran : 102] | *« Qu'Il soit obéi et non désobéi, mentionné et non oublié, remercié et non renié. »* (Ibn Rajab précise que cette parole est d'Ibn Mas'ūd et non du Prophète ﷺ) |
 
-| Niveau | Description |
-|--------|-------------|
-| 1️⃣ **Éviter les péchés** | Délaisser les interdits |
-| 2️⃣ **Accomplir les obligations** | Prières, jeûne, zakat... |
-| 3️⃣ **Éviter les ambiguïtés** | Prudence supplémentaire |
-| 4️⃣ **Délaisser le superflu** | Se concentrer sur l'essentiel |
+### 🔷 Les Degrés de la Taqwa selon Ibn Rajab
 
-### 🔷 Les Actions Expiatrices (المكفرات)
+| Degré | Contenu |
+|-------|---------|
+| **La taqwa complète** | Accomplir les obligations, délaisser les interdits et les choses douteuses |
+| **Le degré le plus élevé** | Y ajouter les actes recommandés et délaisser ce qui est déconseillé |
+
+### 🔷 Les Actions qui Effacent les Fautes (المكفرات)
 
 | Action | Preuve |
 |--------|--------|
-| **Les cinq prières** | « Effacent ce qui est entre elles » |
-| **Le vendredi** | « Efface ce qui est entre eux » |
-| **Ramadan** | « D'un Ramadan à l'autre » |
-| **Le Hajj accepté** | « N'a que le Paradis » |
-| **Les ablutions** | « Les péchés sortent avec l'eau » |
-| **L'aumône** | « Éteint le péché comme l'eau le feu » |
-
----
-
-## 🕌 Positions des Madhāhib
-
-| Madhhab | Position sur la Taqwa | Référence |
-|---------|----------------------|-----------|
-| 🟢 **Ḥanafī** | La Taqwa est condition de validité de nombreux actes | *Rad al-Muḥtār* |
-| 🟡 **Mālikī** | La Taqwa en secret est plus méritoire qu'en public | *Al-Mudawwanah* |
-| 🔵 **Shāfi'ī** | Toute bonne action sincère efface les petits péchés | *Al-Majmū'* |
-| 🟣 **Ḥanbalī** | Le bon caractère est une adoration à part entière | *Al-Mughnī* |
+| **Les cinq prières, le vendredi, Ramadan** | *« … effacent ce qui est entre eux, tant qu'on évite les grands péchés »* (Muslim 233) |
+| **Les ablutions bien faites** | *« Ses fautes sortent de son corps, jusque sous ses ongles »* (Muslim 245) |
+| **La 'umra et le Hajj** | *« La 'umra jusqu'à la 'umra suivante efface ce qui est entre elles, et le Hajj agréé n'a d'autre récompense que le Paradis »* (al-Bukhārī 1773) |
 
 ---
 
@@ -141,31 +112,33 @@ Le mot **تقوى** vient de la racine **و-ق-ي** (protéger, se prémunir).
 
 ### Du Coran
 
-#### 1. Les Bonnes Actions Effacent
+#### 1. Les Bonnes Œuvres Dissipent les Mauvaises
 
-> **﴾ إِنَّ الْحَسَنَاتِ يُذْهِبْنَ السَّيِّئَاتِ ﴿**
->
-> *« Les bonnes actions effacent les mauvaises. »*
->
-> — **[Hūd : 114]**
+Un homme avait donné un baiser à une femme. Il vint l'avouer au Prophète ﷺ. Allah fit descendre ce verset. L'homme demanda : *« Messager d'Allah, est-ce pour moi seul ? »* Il répondit : *« Pour toute ma communauté. »* — al-Bukhārī (526)
 
-#### 2. Issue pour Celui qui Craint
+> **﴿ وَأَقِمِ الصَّلَاةَ طَرَفَيِ النَّهَارِ وَزُلَفًا مِّنَ اللَّيْلِ ۚ إِنَّ الْحَسَنَاتِ يُذْهِبْنَ السَّيِّئَاتِ ﴾**
+>
+> *« Et accomplis la Salât aux deux extrémités du jour et à certaines heures de la nuit. Les bonnes œuvres dissipent les mauvaises. »*
+>
+> — **[Hud : 114]**
 
-> **﴾ وَمَن يَتَّقِ اللَّهَ يَجْعَل لَّهُ مَخْرَجًا ﴿**
+#### 2. Une Issue pour Celui qui Craint Allah
+
+> **﴿ وَمَن يَتَّقِ اللَّهَ يَجْعَل لَّهُ مَخْرَجًا ﴾**
 >
-> *« Quiconque craint Allah, Il lui donnera une issue. »*
+> *« Et quiconque craint Allah, Il Lui donnera une issue favorable »*
 >
-> — **[Aṭ-Ṭalāq : 2]**
+> — **[At-Talaq : 2]**
 
 ### De la Sunnah
 
 #### Le Bon Caractère
 
-> **« إِنَّ مِنْ أَحَبِّكُمْ إِلَيَّ وَأَقْرَبِكُمْ مِنِّي مَجْلِسًا يَوْمَ القِيَامَةِ أَحَاسِنَكُمْ أَخْلاقًا »**
+> **« إِنَّ مِنْ خِيَارِكُمْ أَحْسَنَكُمْ أَخْلاَقًا »**
 >
-> *« Les plus aimés et les plus proches de moi le Jour de la Résurrection sont ceux d'entre vous qui ont le meilleur caractère. »*
+> *« Les meilleurs d'entre vous sont ceux qui ont le meilleur caractère. »*
 >
-> — **[Tirmidhī]**
+> — **[Al-Bukhārī (3559)]**
 
 ---
 
@@ -177,7 +150,7 @@ Le mot **تقوى** vient de la racine **و-ق-ي** (protéger, se prémunir).
 |-----------|-------------|
 | Seul au bureau | Travailler avec la même diligence |
 | Transaction | Honnêteté même sans surveillance |
-| Internet | Éviter ce qui déplaît à Allah |
+| Internet | Ce que je détesterais que les gens découvrent, je l'évite |
 | Argent | Ne pas accepter le haram |
 
 ### 💼 Le Bon Caractère
@@ -193,11 +166,11 @@ Le mot **تقوى** vient de la racine **و-ق-ي** (protéger, se prémunir).
 
 | Étape | Action |
 |-------|--------|
-| 1️⃣ | Regret immédiat (الندم) |
+| 1️⃣ | Regret (الندم) |
 | 2️⃣ | Demande de pardon (الاستغفار) |
-| 3️⃣ | Bonne action réparatrice |
+| 3️⃣ | Une bonne action : « les bonnes œuvres dissipent les mauvaises » |
 | 4️⃣ | Résolution de ne plus recommencer |
-| 5️⃣ | Restitution si nécessaire |
+| 5️⃣ | Restitution si le droit d'autrui est en jeu |
 
 ---
 
@@ -205,10 +178,10 @@ Le mot **تقوى** vient de la racine **و-ق-ي** (protéger, se prémunir).
 
 | Erreur | Correction |
 |--------|------------|
-| Taqwa uniquement en public | La Taqwa en secret est plus élevée |
-| Pécher puis oublier | Faire suivre par une bonne action |
+| Taqwa uniquement en public | « … que tu détesterais que les gens découvrent » : la taqwa se mesure aussi en secret |
+| Pécher puis désespérer | Faire suivre par une bonne action : c'est « pour toute la communauté » |
+| Prière et jeûne, mais mauvais caractère | 'Umar ibn 'Abd al-'Azīz : la taqwa n'est pas seulement le jeûne et la prière |
 | Bon caractère sélectif | Avec tous, pas seulement les proches |
-| Négliger le repentir | Se repentir immédiatement |
 
 ---
 
@@ -218,18 +191,14 @@ Le mot **تقوى** vient de la racine **و-ق-ي** (protéger, se prémunir).
 
 | Moyen | Application |
 |-------|-------------|
-| **Se rappeler qu'Allah voit** | Murāqaba (conscience de la surveillance) |
-| **Dhikr constant** | Rappel régulier d'Allah |
+| **Se rappeler qu'Allah voit** | Voir la leçon 2 (l'Ihsan) |
+| **Écouter sa poitrine** | Ce qui la travaille est un signal (Muslim 2553) |
 | **Examen de conscience** | Muhāsaba quotidienne |
-| **Du'ā'** | Demander la Taqwa à Allah |
+| **Invocation** | Demander à Allah la taqwa (Muslim 2722) |
 
 ### « Toutes les bonnes actions effacent-elles les péchés ? »
 
-| Condition | Explication |
-|-----------|-------------|
-| **Éviter les grands péchés** | Ils nécessitent un repentir spécifique |
-| **Sincérité** | L'action doit être pour Allah |
-| **Conformité** | Selon la Sunna du Prophète ﷺ |
+Les prières, le vendredi et Ramadan effacent ce qui est entre eux **« tant qu'on évite les grands péchés »** (Muslim 233). Les grands péchés demandent un repentir.
 
 ---
 
@@ -245,9 +214,9 @@ Le mot **تقوى** vient de la racine **و-ق-ي** (protéger, se prémunir).
 
 ### 📝 Du'ā'
 
-> **« اللَّهُمَّ آتِ نَفْسِي تَقْوَاهَا، وَزَكِّهَا أَنْتَ خَيْرُ مَنْ زَكَّاهَا، أَنْتَ وَلِيُّهَا وَمَوْلاهَا »**
+> **« اللَّهُمَّ آتِ نَفْسِي تَقْوَاهَا وَزَكِّهَا أَنْتَ خَيْرُ مَنْ زَكَّاهَا أَنْتَ وَلِيُّهَا وَمَوْلاَهَا »**
 >
-> *« Ô Allah, accorde à mon âme sa Taqwa, et purifie-la, Tu es le Meilleur à la purifier, Tu es son Allié et son Maître. »*
+> *« Ô Allah, donne à mon âme sa piété et purifie-la, Tu es le meilleur à la purifier ; Tu es son protecteur et son maître. »* — Muslim (2722)
 
 ---
 
@@ -255,12 +224,11 @@ Le mot **تقوى** vient de la racine **و-ق-ي** (protéger, se prémunir).
 
 | # | Point |
 |---|-------|
-| 1️⃣ | La Taqwa doit être maintenue partout (public et privé) |
-| 2️⃣ | La bonne action efface la mauvaise |
-| 3️⃣ | Le bon caractère est une adoration |
-| 4️⃣ | Ces trois recommandations forment un tout cohérent |
-| 5️⃣ | La Taqwa en secret est plus élevée |
-| 6️⃣ | Le repentir doit être immédiat |
+| 1️⃣ | La bonté, c'est le bon caractère (Muslim 2553) |
+| 2️⃣ | Le péché travaille la poitrine et se cache des regards |
+| 3️⃣ | La taqwa et le bon caractère font le plus entrer au Paradis |
+| 4️⃣ | Les bonnes œuvres dissipent les mauvaises, pour toute la communauté |
+| 5️⃣ | La taqwa, c'est d'abord délaisser l'interdit et accomplir l'obligatoire |
 
 ---
 
@@ -268,17 +236,17 @@ Le mot **تقوى** vient de la racine **و-ق-ي** (protéger, se prémunir).
 
 | Ouvrage | Auteur |
 |---------|--------|
-| **Jāmi' at-Tirmidhī** | Imam at-Tirmidhī |
+| **Ṣaḥīḥ Muslim** — n° 2553 | Imam Muslim |
+| **Jāmi' at-Tirmidhī** — n° 2004 | Imam at-Tirmidhī |
 | **Jāmi' al-'Ulūm wal-Ḥikam** | Ibn Rajab al-Ḥanbalī |
-| **Al-Arba'īn an-Nawawiyyah** | Imam An-Nawawī |
-| **Tuḥfat al-Aḥwadhī** | Al-Mubārakfūrī |
+| **Sharḥ Ṣaḥīḥ Muslim** | Imam An-Nawawī |
 
 ---
 
-**وَمَن يَتَّقِ اللَّهَ يَجْعَل لَّهُ مَخْرَجًا وَيَرْزُقْهُ مِنْ حَيْثُ لَا يَحْتَسِبُ**
+**وَمَن يَتَّقِ اللَّهَ يَجْعَل لَّهُ مَخْرَجًا ۝ وَيَرْزُقْهُ مِنْ حَيْثُ لَا يَحْتَسِبُ**
 
-*« Quiconque craint Allah, Il lui donnera une issue et lui accordera Ses dons par des moyens qu'il ne soupçonnait pas. »*
-— **[Aṭ-Ṭalāq : 2-3]**
+*« Et quiconque craint Allah, Il Lui donnera une issue favorable, et lui accordera Ses dons par [des moyens] sur lesquels il ne comptait pas. »*
+— **[At-Talaq : 2-3]**
 
 **والله أعلم**
 `;
