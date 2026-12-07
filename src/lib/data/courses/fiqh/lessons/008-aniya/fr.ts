@@ -83,11 +83,11 @@ Les récipients sont permis, car Allah *« a créé pour vous tout ce qui est su
 |-------|--------|
 | **Le tannage purifie la peau** | « Quand la peau est tannée, elle est devenue pure » (Muslim 366) |
 | **La peau d'une bête morte** | Le Prophète ﷺ vit une brebis morte : « Pourquoi n'avez-vous pas profité de sa peau ? » — « Elle est morte. » — « Seul le fait de la manger est interdit » (Al-Bukhari 1492, Muslim 363) |
-| **Ce que rapporte at-Tirmidhi** | Ash-Shafi'i : « Toute peau de bête morte tannée devient pure, sauf le chien et le porc » (At-Tirmidhi, après le hadith 1728) |
+| **Ce que rapporte at-Tirmidhi** | Ash-Shafi'i : « Toute peau de bête morte tannée devient pure, sauf le chien et le porc » (At-Tirmidhi 1728, à la suite du hadith) |
 
 ### Le Récipient où un Chien a Lapé
 
-On le lave sept fois, la première avec de la terre (Muslim 279) ; la version d'Al-Bukhari (172) et d'Al-Muwaṭṭa' (2, 34) dit : « qu'il le lave sept fois ».
+On le lave sept fois, la première avec de la terre (Muslim 279) ; la version d'Al-Bukhari (172) et d'Al-Muwaṭṭa' 2, 34 dit : « qu'il le lave sept fois ».
 
 ### 🟡 L'Eau dont un Chat a Bu
 
