@@ -1558,9 +1558,9 @@ export const examHadithFinal: ExamConfig = {
   showAnswersAfter: 'complete',
   hasCertificate: true,
   certificateName: {
-    fr: 'Certificat de Maîtrise - Mustalah al-Hadith',
-    ar: 'شهادة الإتقان - مصطلح الحديث',
-    en: 'Mastery Certificate - Hadith Terminology',
+    fr: 'Certificat de réussite - Mustalah al-Hadith',
+    ar: 'شهادة النجاح - مصطلح الحديث',
+    en: 'Certificate of Achievement - Hadith Terminology',
   },
   createdAt: '2026-02-01',
 };

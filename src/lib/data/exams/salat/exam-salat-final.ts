@@ -1737,9 +1737,9 @@ export const examSalatFinal: ExamConfig = {
   showAnswersAfter: 'complete',
   hasCertificate: true,
   certificateName: {
-    fr: 'Certificat de Maîtrise Complète - Fiqh as-Salat',
-    ar: 'شهادة الإتقان الشامل - فقه الصلاة',
-    en: 'Complete Mastery Certificate - Fiqh as-Salat',
+    fr: 'Certificat de réussite - Fiqh as-Salat',
+    ar: 'شهادة النجاح - فقه الصلاة',
+    en: 'Certificate of Achievement - Fiqh as-Salat',
   },
   createdAt: '2026-01-31',
 };

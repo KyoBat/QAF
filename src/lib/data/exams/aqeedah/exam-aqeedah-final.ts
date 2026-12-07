@@ -1682,9 +1682,9 @@ export const examAqeedahFinal: ExamConfig = {
   showAnswersAfter: 'complete',
   hasCertificate: true,
   certificateName: {
-    fr: 'Certificat de Maîtrise - Al-\'Aqeedah al-Islamiyyah',
-    ar: 'شهادة الإتقان - العقيدة الإسلامية',
-    en: 'Mastery Certificate - Islamic Creed',
+    fr: 'Certificat de réussite - Al-\'Aqeedah al-Islamiyyah',
+    ar: 'شهادة النجاح - العقيدة الإسلامية',
+    en: 'Certificate of Achievement - Islamic Creed',
   },
   createdAt: '2026-01-31',
 };

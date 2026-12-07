@@ -861,9 +861,9 @@ export const examHajjFinal: ExamConfig = {
   showAnswersAfter: 'complete',
   hasCertificate: true,
   certificateName: {
-    fr: 'Certificat de Maîtrise - Fiqh al-Hajj',
-    ar: 'شهادة الإتقان - فقه الحج',
-    en: 'Mastery Certificate - Fiqh al-Hajj',
+    fr: 'Certificat de réussite - Fiqh al-Hajj',
+    ar: 'شهادة النجاح - فقه الحج',
+    en: 'Certificate of Achievement - Fiqh al-Hajj',
   },
   createdAt: '2026-01-31',
 };

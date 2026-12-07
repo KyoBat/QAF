@@ -986,9 +986,9 @@ export const examSeerahFinal: ExamConfig = {
   showAnswersAfter: 'complete',
   hasCertificate: true,
   certificateName: {
-    fr: 'Certificat de Maîtrise - As-Sirah an-Nabawiyya',
-    ar: 'شهادة الإتقان - السيرة النبوية',
-    en: 'Mastery Certificate - Prophetic Biography',
+    fr: 'Certificat de réussite - As-Sirah an-Nabawiyya',
+    ar: 'شهادة النجاح - السيرة النبوية',
+    en: 'Certificate of Achievement - Prophetic Biography',
   },
   createdAt: '2026-01-31',
 };

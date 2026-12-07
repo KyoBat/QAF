@@ -892,9 +892,9 @@ export const examHistoryImamsFinal: ExamConfig = {
   showAnswersAfter: 'complete',
   hasCertificate: true,
   certificateName: {
-    fr: 'Certificat de Maîtrise - Histoire des 4 Imams',
-    ar: 'شهادة الإتقان - تاريخ الأئمة الأربعة',
-    en: 'Mastery Certificate - History of the 4 Imams',
+    fr: 'Certificat de réussite - Histoire des 4 Imams',
+    ar: 'شهادة النجاح - تاريخ الأئمة الأربعة',
+    en: 'Certificate of Achievement - History of the 4 Imams',
   },
   createdAt: '2026-01-31',
 };

@@ -1560,9 +1560,9 @@ export const examSiyamFinal: ExamConfig = {
   showAnswersAfter: 'complete',
   hasCertificate: true,
   certificateName: {
-    fr: 'Certificat de Maîtrise - Fiqh as-Siyam',
-    ar: 'شهادة الإتقان - فقه الصيام',
-    en: 'Mastery Certificate - Fiqh as-Siyam',
+    fr: 'Certificat de réussite - Fiqh as-Siyam',
+    ar: 'شهادة النجاح - فقه الصيام',
+    en: 'Certificate of Achievement - Fiqh as-Siyam',
   },
   createdAt: '2026-01-31',
 };

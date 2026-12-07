@@ -1436,9 +1436,9 @@ export const examZakatFinal: ExamConfig = {
   showAnswersAfter: 'complete',
   hasCertificate: true,
   certificateName: {
-    fr: 'Certificat de Maîtrise - Fiqh az-Zakat',
-    ar: 'شهادة الإتقان - فقه الزكاة',
-    en: 'Mastery Certificate - Fiqh az-Zakat',
+    fr: 'Certificat de réussite - Fiqh az-Zakat',
+    ar: 'شهادة النجاح - فقه الزكاة',
+    en: 'Certificate of Achievement - Fiqh az-Zakat',
   },
   createdAt: '2026-01-31',
 };

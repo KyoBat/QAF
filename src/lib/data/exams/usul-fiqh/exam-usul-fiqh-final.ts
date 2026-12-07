@@ -833,9 +833,9 @@ export const examUsulFiqhFinal: ExamConfig = {
   showAnswersAfter: 'complete',
   hasCertificate: true,
   certificateName: {
-    fr: 'Certificat de Maîtrise - Usul al-Fiqh',
-    ar: 'شهادة الإتقان - أصول الفقه',
-    en: 'Mastery Certificate - Usul al-Fiqh',
+    fr: 'Certificat de réussite - Usul al-Fiqh',
+    ar: 'شهادة النجاح - أصول الفقه',
+    en: 'Certificate of Achievement - Usul al-Fiqh',
   },
   createdAt: '2026-01-31',
 };

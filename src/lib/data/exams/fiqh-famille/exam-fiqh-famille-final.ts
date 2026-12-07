@@ -1605,9 +1605,9 @@ export const examFiqhFamilleFinal: ExamConfig = {
   showAnswersAfter: 'complete',
   hasCertificate: true,
   certificateName: {
-    fr: 'Certificat de Maîtrise - Fiqh Famille',
-    ar: 'شهادة الإتقان - فقه الأسرة',
-    en: 'Mastery Certificate - Fiqh Family',
+    fr: 'Certificat de réussite - Fiqh Famille',
+    ar: 'شهادة النجاح - فقه الأسرة',
+    en: 'Certificate of Achievement - Fiqh Family',
   },
   createdAt: '2026-01-31',
 };

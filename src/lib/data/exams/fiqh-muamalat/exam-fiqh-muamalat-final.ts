@@ -815,9 +815,9 @@ export const examFiqhMuamalatFinal: ExamConfig = {
   showAnswersAfter: 'complete',
   hasCertificate: true,
   certificateName: {
-    fr: 'Certificat de Maîtrise - Fiqh Muamalat',
-    ar: 'شهادة الإتقان - فقه المعاملات',
-    en: 'Mastery Certificate - Fiqh Muamalat',
+    fr: 'Certificat de réussite - Fiqh Muamalat',
+    ar: 'شهادة النجاح - فقه المعاملات',
+    en: 'Certificate of Achievement - Fiqh Muamalat',
   },
   createdAt: '2026-01-31',
 };
