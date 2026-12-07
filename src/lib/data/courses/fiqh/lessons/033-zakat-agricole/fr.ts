@@ -1,260 +1,222 @@
 /**
  * Fiqh - Leçon 033 : Zakat Agricole (زكاة الزروع والثمار)
- * Contenu en Français - Approche Multi-Madhhab (Priorité Maliki)
+ * Contenu en Français - version vérifiée (sources : Coran, Bukhari, Muslim, Muwatta, Académie du fiqh)
  */
 
-export const content = `# Zakat Agricole (زكاة الزروع والثمار)
+export const content = `# 📜 زَكَاةُ الزُّرُوعِ وَالثِّمَارِ — La Zakat des Récoltes
 
-La Zakat sur les produits agricoles (الزروع والثمار) est une obligation divine sur les récoltes. Elle se distingue des autres types de Zakat par l'absence de condition de Hawl.
-
-> Allah ﷻ dit : **« وَآتُوا حَقَّهُ يَوْمَ حَصَادِهِ »** — *« Et acquittez-en le droit le jour de la récolte »* — Sourate Al-An'am (6:141)
-
----
-
-## 1. Produits Soumis à la Zakat
-
-### 📌 Principe Général
-
-| École | Ce qui est zakatable |
-|-------|---------------------|
-| 🟡 **Maliki** | **4 types** : céréales, légumineuses, oléagineux, fruits secs |
-| 🟢 Hanafi | Tout ce qui sort de la terre |
-| 🔵 Shafi'i | Ce qui se conserve et sert de nourriture |
-| 🟣 Hanbali | Ce qui se pèse et se conserve |
-
-### 📋 Les 4 Catégories Maliki
-
-| Catégorie | Exemples | Arabe |
-|-----------|----------|-------|
-| **Céréales (الحبوب)** | Blé, orge, riz, maïs, millet | القمح، الشعير، الأرز |
-| **Légumineuses (القطاني)** | Lentilles, pois chiches, haricots | العدس، الحمص، الفول |
-| **Oléagineux (الزيتيات)** | Olives, sésame | الزيتون، السمسم |
-| **Fruits secs (الفواكه)** | Dattes, raisins secs | التمر، الزبيب |
-
-### ⚠️ Ce qui N'est PAS Zakatable (Maliki)
-
-| Produit | Raison |
-|---------|--------|
-| **Légumes frais** | Ne se conservent pas |
-| **Fruits frais** | Ne se conservent pas (sauf dattes/raisins) |
-| **Épices** | Usage condimentaire |
-| **Miel** | Divergence (pas zakatable selon Maliki) |
+> **﴿ كُلُوا مِنْ ثَمَرِهِ إِذَا أَثْمَرَ وَآتُوا حَقَّهُ يَوْمَ حَصَادِهِ ﴾**
+> *« Mangez de leurs fruits, quand ils en produisent ; et acquittez-en les droits le jour de la récolte. »* — [Al-An'am : 141]
 
 ---
 
-## 2. Conditions de la Zakat Agricole
+## 📜 Textes Fondateurs (النصوص الأساسية)
 
-### 📋 Les Conditions
+### Le Coran
 
-| # | Condition | Explication |
-|---|-----------|-------------|
-| 1 | **Nisab** | 5 awsuq (environ 653 kg) |
-| 2 | **Propriété à la récolte** | Être propriétaire au moment de la moisson |
-| 3 | **Culture intentionnelle** | Cultivé par le propriétaire |
-| 4 | **Produit zakatable** | Parmi les catégories reconnues |
-
-### 📌 Pas de Hawl !
-
-> ⚠️ **Spécificité** : La Zakat agricole n'exige pas de Hawl (année). Elle est due **le jour de la récolte** (يوم حصاده).
+> **﴿ يَا أَيُّهَا الَّذِينَ آمَنُوا أَنْفِقُوا مِنْ طَيِّبَاتِ مَا كَسَبْتُمْ وَمِمَّا أَخْرَجْنَا لَكُمْ مِنَ الْأَرْضِ ۖ وَلَا تَيَمَّمُوا الْخَبِيثَ مِنْهُ تُنْفِقُونَ وَلَسْتُمْ بِآخِذِيهِ إِلَّا أَنْ تُغْمِضُوا فِيهِ ﴾**
+> *« O les croyants ! Dépensez des meilleures choses que vous avez gagnées et des récoltes que Nous avons fait sortir de la terre pour vous. Et ne vous tournez pas vers ce qui est vil pour en faire dépense. Ne donnez pas ce que vous-mêmes n'accepteriez qu'en fermant les yeux ! »*
+> — Al-Baqara : 267
 
 ---
 
-## 3. Le Nisab Agricole
+### La Sunnah
 
-### 📌 5 Awsuq (خمسة أوسق)
+> عَنْ **عَبْدِ اللهِ بْنِ عُمَرَ** رَضِيَ اللهُ عَنْهُمَا عَنِ النَّبِيِّ ﷺ قَالَ:
+> **« فِيمَا سَقَتِ السَّمَاءُ وَالْعُيُونُ أَوْ كَانَ عَثَرِيًّا الْعُشْرُ، وَمَا سُقِيَ بِالنَّضْحِ نِصْفُ الْعُشْرِ »**
+> *« Sur ce qu'arrosent le ciel et les sources, ou ce qui boit par ses racines, le dixième ; sur ce qui est arrosé à l'aide d'animaux porteurs d'eau, la moitié du dixième. »*
+> — Al-Bukhari (1483) ; Muslim (981), d'après Jābir
 
-| Mesure | Équivalent |
-|--------|------------|
-| **1 wasq** | 60 sa' |
-| **5 awsuq** | 300 sa' |
-| **Poids moderne** | ≈ **653 kg** (selon le blé moyen) |
+> عَنْ **أَبِي سَعِيدٍ الْخُدْرِيِّ** رَضِيَ اللهُ عَنْهُ عَنِ النَّبِيِّ ﷺ قَالَ:
+> **« لَيْسَ فِيمَا دُونَ خَمْسَةِ أَوْسُقٍ مِنَ التَّمْرِ صَدَقَةٌ »**
+> *« Pas de sadaqa en dessous de cinq awsuq de dattes. »*
+> — Al-Bukhari (1459), Muslim (979)
 
-### 📌 Hadith de Référence
-
-> Le Prophète ﷺ a dit : **« Pas de Zakat en dessous de 5 awsuq »** — Al-Bukhari (1484) et Muslim (979)
-
-### 📋 Calcul du Nisab par Produit
-
-| Produit | Nisab Approximatif |
-|---------|-------------------|
-| **Blé** | 653 kg |
-| **Orge** | 653 kg |
-| **Dattes** | 653 kg |
-| **Raisins secs** | 653 kg |
-| **Riz** | 653 kg |
-
-> 💡 Le nisab se calcule sur le produit **séché et nettoyé**, pas sur le produit frais.
+> **Mālik**, sur le verset « acquittez-en les droits le jour de la récolte » :
+> **« أَنَّ ذَلِكَ الزَّكَاةُ وَقَدْ سَمِعْتُ مَنْ يَقُولُ ذَلِكَ »**
+> *« C'est la zakat ; et j'ai entendu des gens le dire. »*
+> — Al-Muwaṭṭa' 17, 33
 
 ---
 
-## 4. Taux de la Zakat Agricole
+## 🔍 Analyse Linguistique (التحليل اللغوي)
 
-### 📌 Principe : Selon le Mode d'Irrigation
-
-| Mode d'Irrigation | Taux | Fraction |
-|-------------------|------|----------|
-| **Naturelle** (pluie, sources, rivières) | **10%** | العُشر (1/10) |
-| **Artificielle** (puits, pompes, irrigation) | **5%** | نصف العُشر (1/20) |
-| **Mixte** | **7,5%** | Selon la proportion |
-
-### 📌 Hadith de Référence
-
-> Le Prophète ﷺ a dit : **« Ce qui est irrigué par le ciel et les sources : le dixième (10%). Ce qui est irrigué par le puisage : la moitié du dixième (5%) »** — Al-Bukhari (1483)
-
-### 📋 Exemples de Calcul
-
-| Situation | Récolte | Irrigation | Taux | Zakat Due |
-|-----------|---------|------------|------|-----------|
-| Champ de blé pluvial | 1000 kg | Naturelle | 10% | 100 kg |
-| Oliveraie irriguée | 2000 kg | Artificielle | 5% | 100 kg |
-| Verger mixte | 1500 kg | 50/50 | 7,5% | 112,5 kg |
+| Terme Arabe | Translittération | Sens dans les textes |
+|-------------|------------------|---------------------|
+| **العُشْر** | Al-'ushr | Le dixième (Al-Bukhari 1483) |
+| **نِصْفُ العُشْر** | Niṣf al-'ushr | La moitié du dixième, soit un vingtième (Al-Bukhari 1483) |
+| **النَّضْح** | An-naḍḥ | L'arrosage à l'aide d'animaux qui tirent l'eau (Al-Bukhari 1483) |
+| **وَسْق / أَوْسُق** | Wasq / awsuq | Mesure de grain : pas de zakat en dessous de cinq (Al-Bukhari 1447) |
+| **الخَرْص** | Al-kharṣ | L'estimation des dattes et du raisin sur l'arbre (Mālik, Al-Muwaṭṭa' 17, 32) |
 
 ---
 
-## 5. Moment de l'Obligation
+## 📚 Explication Détaillée (الشرح المفصل)
 
-### 📌 Quand la Zakat Devient-elle Obligatoire ?
+### 🔷 Les produits soumis à la zakat chez Mālik
 
-| École | Moment |
+| Produit | Règle | Preuve |
+|---------|-------|--------|
+| **Les grains qui deviennent nourriture** | Blé, orge, sult, sorgho, millet, riz, lentilles, gesses, haricots, sésame « et les grains semblables qui deviennent nourriture » | 🟡 Mālik (Al-Muwaṭṭa' 17, 33) |
+| **Dattes et raisins** | Estimés sur l'arbre quand ils sont mûrs | 🟡 Mālik (Al-Muwaṭṭa' 17, 32) |
+| **Olives** | Le dixième, pris sur l'huile après le pressage | Ibn Shihāb et 🟡 Mālik (Al-Muwaṭṭa' 17, 33) |
+| **Fruits frais** (grenades, pêches, figues) | Pas de zakat | 🟡 Mālik (Al-Muwaṭṭa', livre de la zakat) |
+| **Légumes, herbes, fourrage** | Pas de zakat ; sur le prix de vente, pas avant une année | 🟡 Mālik (Al-Muwaṭṭa', livre de la zakat) |
+| **Miel** | Pas de zakat | 'Umar ibn 'Abd al-'Azīz (Al-Muwaṭṭa' 17, 36) |
+
+### 🔷 Le nisab : cinq awsuq
+
+| Règle | Preuve |
 |-------|--------|
-| 🟡 **Maliki** | Quand le grain **durcit** ou le fruit **mûrit** |
-| 🟢 Hanafi | À la récolte |
-| 🔵 Shafi'i | À la maturité |
-| 🟣 Hanbali | À la maturité |
+| **Cinq awsuq** | Al-Bukhari (1447, 1459) |
+| **Au sa' du Prophète ﷺ** | 🟡 Mālik : « cinq awsuq au premier sa', le sa' du Prophète ﷺ » (Al-Muwaṭṭa' 17, 33) |
+| **Au-delà, à proportion** | 🟡 Mālik : « ce qui dépasse cinq awsuq paie la zakat à proportion » (Al-Muwaṭṭa' 17, 33) |
+| **Plusieurs champs** | 🟡 Mālik : celui qui a plusieurs parcelles dispersées les additionne (Al-Muwaṭṭa' 17, 32) |
+| **Même espèce, variétés différentes** | 🟡 Mālik : toutes les dattes ensemble ; le blé, l'orge et le sult ensemble ; toutes les légumineuses ensemble ; tous les raisins ensemble (Al-Muwaṭṭa', livre de la zakat) |
+| **Espèces différentes** | 🟡 Mālik : quatre awsuq de dattes et quatre de blé ne s'additionnent pas (Al-Muwaṭṭa', livre de la zakat) |
+| **Associés** | 🟡 Mālik : seul celui dont la part atteint cinq awsuq paie (Al-Muwaṭṭa', livre de la zakat) |
 
-### 📌 Moment du Paiement
+> ⚠️ Le wasq et le sa' sont des mesures de volume. Ce cours ne donne pas leur équivalent en kilos : demande à une personne de science.
 
-| Étape | Action |
+### 🔷 Le taux : selon l'arrosage
+
+| Arrosage | Taux | Preuve |
+|----------|------|--------|
+| **Pluie, sources, racines** | Le dixième (10 %) | Al-Bukhari (1483) |
+| **Rivières et nuages** | Le dixième | Muslim (981) |
+| **Avec des animaux porteurs d'eau** | La moitié du dixième (5 %) | Al-Bukhari (1483) ; Muslim (981) |
+| **Olives** | Comme les palmiers : le dixième ou la moitié du dixième | 🟡 Mālik (Al-Muwaṭṭa' 17, 33) |
+
+### 🔷 Quand et comment la payer ?
+
+| Produit | Règle de Mālik |
+|---------|----------------|
+| **Dattes et raisins** | Estimés sur l'arbre quand ils sont mûrs et que leur vente est permise ; la zakat se paie en dattes sèches à la récolte (Al-Muwaṭṭa' 17, 32) |
+| **Grains** | Pas d'estimation : après la moisson, le battage et le nettoyage, le propriétaire paie la zakat « par loyauté » (Al-Muwaṭṭa' 17, 32) |
+| **Olives** | Le dixième de l'huile, après le pressage (Al-Muwaṭṭa' 17, 33) |
+| **On les croit sur parole** | « Les gens sont crus à ce sujet, et l'on accepte ce qu'ils donnent » (Al-Muwaṭṭa' 17, 33) |
+
+### 🔷 Que donner ?
+
+| Règle | Preuve |
 |-------|--------|
-| 1 | Le grain durcit / le fruit mûrit |
-| 2 | La Zakat devient **obligatoire** |
-| 3 | Récolte et séchage |
-| 4 | **Paiement** après le séchage |
+| **Pas le pire** | *« Et ne vous tournez pas vers ce qui est vil pour en faire dépense »* (Al-Baqara : 267) ; Ibn Shihāb : on ne prend pas les dattes de mauvaise qualité, mais on les compte (Al-Muwaṭṭa' 17, 32) |
+| 🟡 **Pas le meilleur non plus** | Mālik : « La zakat se prend sur les biens moyens » (Al-Muwaṭṭa' 17, 32) |
+
+### 🔷 Les cas de Mālik
+
+| Situation | Règle | Preuve |
+|-----------|-------|--------|
+| **La récolte est détruite après l'estimation** | Si tout est détruit, pas de zakat ; s'il reste cinq awsuq ou plus, la zakat porte sur ce qui reste | 🟡 Al-Muwaṭṭa' 17, 32 |
+| **Vendre son grain sec, encore sur pied** | La zakat est due par le vendeur, pas par l'acheteur | 🟡 Al-Muwaṭṭa' 17, 33 |
+| **Vendre sa terre avant que la récolte soit mûre** | La zakat est due par l'acheteur ; si la récolte était mûre, par le vendeur, sauf s'il l'a mise à la charge de l'acheteur | 🟡 Al-Muwaṭṭa' 17, 33 |
+
+### 🔷 Les frais de culture
+
+> 🏛️ **L'Académie internationale du fiqh islamique** (résolution n° 120, 13ᵉ session, Koweït, 2001) :
+> - Les frais d'**arrosage** ne sont pas déduits : la Charia en tient déjà compte dans le taux.
+> - Les frais d'aménagement de la terre (canaux, transport de terre) ne sont pas déduits.
+> - Les semences, engrais et pesticides payés avec son propre argent ne sont pas déduits ; **s'il a dû s'endetter** pour les acheter, ils sont déduits, d'après des avis rapportés de Compagnons, dont Ibn 'Umar et Ibn 'Abbās.
+> - Les frais nécessaires pour faire parvenir la zakat à ses bénéficiaires sont déduits de la zakat due.
 
 ---
 
-## 6. Frais et Déductions
+## ⚖️ Points tirés des textes
 
-### 📊 POSITIONS DES ÉCOLES
-
-| École | Les frais sont-ils déduits du Nisab ? |
-|-------|--------------------------------------|
-| 🟡 **Maliki** | **Non**, pas de déduction des frais |
-| 🟢 Hanafi | Non |
-| 🔵 Shafi'i | Non |
-| 🟣 Hanbali | Oui, certains frais |
-
-> 💡 **Position Maliki :** Les frais de culture (semences, labour, main-d'œuvre) ne sont pas déduits. La Zakat se calcule sur la récolte brute, mais le taux réduit (5%) compense déjà les frais d'irrigation.
+1. **Pas d'année pour les récoltes :** *« le jour de la récolte »* (Al-An'am : 141).
+2. **Le dixième ou la moitié du dixième, selon l'arrosage :** Al-Bukhari (1483).
+3. **Pas de zakat en dessous de cinq awsuq :** Al-Bukhari (1459).
+4. **Ni le pire ni le meilleur :** Al-Baqara : 267 ; Mālik (Al-Muwaṭṭa' 17, 32).
 
 ---
 
-## 7. Cas Particuliers
+## 📌 Cas Pratiques
 
-### 📋 Récoltes Multiples
+### 🌾 Cas 1 : Le blé de pluie
 
-| Situation | Règle Maliki |
-|-----------|--------------|
-| **2 récoltes/an du même produit** | Chaque récolte indépendante |
-| **Produits différents** | Chacun a son nisab propre |
-| **Même saison, même produit** | Cumul pour le nisab |
+> **Situation** : Hassan récolte un champ de blé arrosé par la pluie ; sa récolte dépasse cinq awsuq.
 
-### 📋 Terre en Location (الإجارة)
+<details>
+<summary>📜 Voir la réponse</summary>
 
-| Partie | Qui Paie la Zakat ? |
-|--------|---------------------|
-| **Propriétaire** | Sur le loyer reçu (si nisab atteint) |
-| **Locataire** | Sur la récolte |
+Il donne **le dixième** de sa récolte, après le battage et le nettoyage. — Al-Bukhari (1483) ; Al-Muwaṭṭa' 17, 32
 
-### 📋 Métayage (المزارعة/المساقاة)
-
-| Partie | Zakat Due |
-|--------|-----------|
-| **Propriétaire** | Sur sa part de récolte |
-| **Métayer** | Sur sa part de récolte |
-
-> Chacun paie si sa part atteint le nisab.
+</details>
 
 ---
 
-## 8. Cas Modernes
+### 🫒 Cas 2 : L'oliveraie arrosée par pompage
 
-### 📋 Agriculture Commerciale
+> **Situation** : Amine récolte des olives arrosées avec de l'eau tirée d'un puits.
 
-| Type | Règle |
-|------|-------|
-| **Ferme traditionnelle** | Zakat agricole (10% ou 5%) |
-| **Ferme commerciale** | Zakat agricole sur les récoltes |
-| **Transformation (farine, huile)** | Zakat sur le produit brut avant transformation |
+<details>
+<summary>📜 Voir la réponse</summary>
 
-### 📋 Coopératives Agricoles
+🟡 Mālik : l'olivier est comme le palmier : sur ce qui est arrosé par tirage d'eau, la moitié du dixième, prise sur l'huile après le pressage, si les olives atteignent cinq awsuq. — Al-Muwaṭṭa' 17, 33
 
-| Situation | Règle |
-|-----------|-------|
-| **Membre de coopérative** | Zakat sur sa quote-part |
-| **Récolte collective** | Chacun sur sa part |
-
-### 📋 Produits Non Mentionnés
-
-| Produit | Avis Maliki |
-|---------|-------------|
-| **Café** | Non zakatable (pas dans les 4 catégories) |
-| **Cacao** | Non zakatable |
-| **Fruits frais** | Non zakatable |
-| **Légumes** | Non zakatable |
-| **Épices** | Non zakatable |
-
-> 💡 Cependant, si ces produits sont vendus et que l'argent est épargné, la Zakat monétaire s'applique.
+</details>
 
 ---
 
-## 9. Paiement de la Zakat
+### 🍅 Cas 3 : Le maraîcher
 
-### 📋 Options de Paiement
+> **Situation** : Sofiane cultive des tomates et des courgettes, qu'il vend au marché.
 
-| Option | Validité |
-|--------|----------|
-| **En nature** (produit récolté) | ✅ Recommandé |
-| **En argent** (valeur équivalente) | ✅ Permis |
+<details>
+<summary>📜 Voir la réponse</summary>
 
-### 📌 À Qui Donner ?
+🟡 Mālik : pas de zakat sur les légumes ; sur leur prix de vente, pas de zakat avant qu'une année se soit écoulée depuis la vente. — Al-Muwaṭṭa', livre de la zakat
 
-La Zakat agricole suit les mêmes catégories de bénéficiaires que les autres types de Zakat (voir leçon 035).
+</details>
 
 ---
 
-## 🎯 Résumé
+### 🌩️ Cas 4 : La grêle après l'estimation
 
-| Point | Règle Maliki |
-|-------|--------------|
-| **Produits zakatables** | Céréales, légumineuses, oléagineux, fruits secs |
-| **Nisab** | 5 awsuq (≈ 653 kg) |
-| **Irrigation naturelle** | 10% (العُشر) |
-| **Irrigation artificielle** | 5% (نصف العُشر) |
-| **Hawl** | Pas requis |
-| **Moment** | Le jour de la récolte |
-| **Déductions** | Pas de déduction des frais |
+> **Situation** : Les dattes d'Ibrahim ont été estimées sur l'arbre. Avant la cueillette, la grêle détruit une grande partie de la récolte.
 
----
+<details>
+<summary>📜 Voir la réponse</summary>
 
-## 📋 Tableau Récapitulatif des Taux
+🟡 Mālik : si tout est détruit, pas de zakat ; s'il reste cinq awsuq ou plus, la zakat porte sur ce qui reste, et rien n'est dû sur ce qui a été détruit. — Al-Muwaṭṭa' 17, 32
 
-| Mode d'Irrigation | Taux | Arabe |
-|-------------------|------|-------|
-| Pluie, sources, rivières | 10% | العُشر |
-| Puits, pompes, irrigation | 5% | نصف العُشر |
-| Mixte (50/50) | 7,5% | — |
-| Mixte (70% naturelle) | 8,5% | — |
-| Mixte (30% naturelle) | 6,5% | — |
+</details>
 
 ---
 
-## 📚 Sources
+### 🧾 Cas 5 : L'engrais acheté à crédit
 
-1. Sourate Al-An'am, verset 141
-2. Sahih Al-Bukhari, Hadiths no. 1483, 1484
-3. Sahih Muslim, Hadith no. 979
-4. Al-Muwatta de l'Imam Malik
-5. Al-Mudawwana de l'Imam Malik
-6. Mukhtasar Khalil
-7. Ash-Sharh Al-Kabir d'Ad-Dardir
+> **Situation** : Pour sa saison, Youssef a dû emprunter de quoi acheter les semences et l'engrais.
+
+<details>
+<summary>📜 Voir la réponse</summary>
+
+🏛️ L'Académie du fiqh (résolution n° 120) : ce qu'il a emprunté pour les semences et l'engrais est déduit avant le calcul de la zakat ; s'il les avait payés avec son propre argent, rien ne serait déduit.
+
+</details>
+
+---
+
+## ❓ Questions d'auto-évaluation
+
+1. Quel est le taux de la zakat d'un champ arrosé par la pluie ? Et par pompage ?
+2. Quels produits doivent la zakat chez Mālik ? Lesquels n'en doivent pas ?
+3. Comment Mālik traite-t-il les dattes et les raisins ?
+4. Qu'a décidé l'Académie du fiqh pour les frais de culture ?
+
+---
+
+## 📝 Résumé de la leçon
+
+- La zakat des récoltes se paie le jour de la récolte (Al-An'am : 141), sans attendre une année.
+- Le taux est le dixième, ou la moitié du dixième si l'on arrose en tirant l'eau (Al-Bukhari 1483) ; le nisab est de cinq awsuq (Al-Bukhari 1459).
+- Chez Mālik, elle porte sur les grains qui deviennent nourriture, les dattes, les raisins et les olives, pas sur les fruits frais ni les légumes (Al-Muwaṭṭa' 17, 33).
+- On donne du moyen, ni le pire ni le meilleur (Al-Baqara : 267 ; Al-Muwaṭṭa' 17, 32).
+
+---
+
+## 📝 Invocation de Clôture
+
+> **﴿ مَثَلُ الَّذِينَ يُنْفِقُونَ أَمْوَالَهُمْ فِي سَبِيلِ اللَّهِ كَمَثَلِ حَبَّةٍ أَنْبَتَتْ سَبْعَ سَنَابِلَ فِي كُلِّ سُنْبُلَةٍ مِائَةُ حَبَّةٍ ۗ وَاللَّهُ يُضَاعِفُ لِمَنْ يَشَاءُ ۗ وَاللَّهُ وَاسِعٌ عَلِيمٌ ﴾**
+> *« Ceux qui dépensent leurs biens dans le sentier d'Allah ressemblent à un grain d'où naissent sept épis, à cent grains l'épi. Car Allah multiplie la récompense à qui Il veut et la grâce d'Allah est immense, et Il est Omniscient. »* — [Al-Baqara : 261]
 `;

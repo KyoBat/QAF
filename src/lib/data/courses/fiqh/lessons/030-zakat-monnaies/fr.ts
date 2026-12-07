@@ -1,277 +1,210 @@
 /**
  * Fiqh - Leçon 030: زكاة النقدين (La Zakat des Monnaies)
- * Contenu en Français - Approche Multi-Madhhab (Priorité Maliki)
+ * Contenu en Français - version vérifiée (sources : Coran, Bukhari, Muslim, Muwatta, Académie du fiqh)
  */
 
-export const content = `# La Zakat des Monnaies (زكاة النقدين)
+export const content = `# 📜 زَكَاةُ النَّقْدَيْنِ — La Zakat de l'Or, de l'Argent et de la Monnaie
 
-L'or et l'argent constituent les biens les plus importants soumis à la Zakat. Par extension, la monnaie fiduciaire moderne (billets et pièces) ainsi que les avoirs bancaires suivent les mêmes règles.
-
-> Le Prophète ﷺ a dit : **« Toute personne possédant de l'or ou de l'argent et n'en acquittant pas le droit (la Zakat) se verra, le Jour de la Résurrection, appliquer des plaques de feu... »** — Muslim (987)
+> *« Dans l'argent, le quart du dixième. »* — La lettre d'Abū Bakr sur la zakat (Al-Bukhari 1454)
 
 ---
 
-## 1. Les Biens Concernés
+## 📜 Textes Fondateurs (النصوص الأساسية)
 
-### 📋 Catégories soumises à la Zakat monétaire
+### Le Coran
 
-| Catégorie | Exemples | Taux |
-|-----------|----------|------|
-| **Or (الذهب)** | Lingots, pièces, bijoux non portés | 2.5% |
-| **Argent (الفضة)** | Lingots, pièces, argenterie | 2.5% |
-| **Monnaie fiduciaire** | Euros, dollars, dirhams | 2.5% |
-| **Comptes bancaires** | Épargne, compte courant | 2.5% |
-| **Placements** | Livrets, dépôts à terme | 2.5% |
+> **﴿ يَوْمَ يُحْمَىٰ عَلَيْهَا فِي نَارِ جَهَنَّمَ فَتُكْوَىٰ بِهَا جِبَاهُهُمْ وَجُنُوبُهُمْ وَظُهُورُهُمْ ۖ هَٰذَا مَا كَنَزْتُمْ لِأَنْفُسِكُمْ فَذُوقُوا مَا كُنْتُمْ تَكْنِزُونَ ﴾**
+> *« le jour où (ces trésors) seront portés à l'incandescence dans le feu de l'Enfer et qu'ils en seront cautérisés, front, flancs et dos : voici ce que vous avez thésaurisé pour vous-mêmes. Goûtez de ce que vous thésaurisiez. »*
+> — At-Tawba : 35
 
 ---
 
-## 2. Le Nisab de l'Or et de l'Argent
+### La Sunnah
 
-### 📋 Les seuils minimums
+> عَنْ **أَبِي هُرَيْرَةَ** رَضِيَ اللهُ عَنْهُ قَالَ: قَالَ رَسُولُ اللهِ ﷺ:
+> **« مَا مِنْ صَاحِبِ ذَهَبٍ وَلاَ فِضَّةٍ لاَ يُؤَدِّي مِنْهَا حَقَّهَا إِلاَّ إِذَا كَانَ يَوْمُ الْقِيَامَةِ صُفِّحَتْ لَهُ صَفَائِحَ مِنْ نَارٍ فَأُحْمِيَ عَلَيْهَا فِي نَارِ جَهَنَّمَ فَيُكْوَى بِهَا جَنْبُهُ وَجَبِينُهُ وَظَهْرُهُ كُلَّمَا بَرَدَتْ أُعِيدَتْ لَهُ فِي يَوْمٍ كَانَ مِقْدَارُهُ خَمْسِينَ أَلْفَ سَنَةٍ حَتَّى يُقْضَى بَيْنَ الْعِبَادِ »**
+> *« Tout possesseur d'or ou d'argent qui n'en acquitte pas le droit : le Jour de la Résurrection, on lui en fera des plaques de feu, chauffées dans le feu de l'Enfer, dont on marquera son flanc, son front et son dos. Chaque fois qu'elles refroidiront, on recommencera, durant un jour dont la durée est de cinquante mille ans, jusqu'à ce que le jugement soit rendu entre les serviteurs. »*
+> — Muslim (987)
 
-| Métal | Nisab classique | Équivalent moderne |
-|-------|-----------------|-------------------|
-| **Or** | 20 mithqal = 20 dinars | **85 grammes** d'or pur (24 carats) |
-| **Argent** | 200 dirhams = 5 awaq | **595 grammes** d'argent pur |
+> Dans la lettre qu'**Abū Bakr** remit à Anas, sur la zakat prescrite par le Messager d'Allah ﷺ :
+> **« وَفِي الرِّقَةِ رُبْعُ الْعُشْرِ، فَإِنْ لَمْ تَكُنْ إِلاَّ تِسْعِينَ وَمِائَةً فَلَيْسَ فِيهَا شَىْءٌ، إِلاَّ أَنْ يَشَاءَ رَبُّهَا »**
+> *« Dans l'argent, le quart du dixième. S'il n'y a que cent quatre-vingt-dix (dirhams), rien n'est dû, sauf si son propriétaire le veut. »*
+> — Al-Bukhari (1454)
 
-### 📌 Preuves
-
-> Le Prophète ﷺ a dit : **« Il n'y a pas de Zakat en dessous de 5 awaq »** — Al-Bukhari (1447)
-
-> Et il ﷺ a dit : **« Il n'y a pas de Zakat en dessous de 20 mithqal d'or »** — Abu Dawud (1573)
-
-### 📌 Calcul du Nisab en monnaie
-
-| Étape | Calcul |
-|-------|--------|
-| 1. Cours de l'or (exemple) | 70 € / gramme |
-| 2. Nisab = 85g × 70€ | **5 950 €** |
-| 3. Cours de l'argent (exemple) | 0.90 € / gramme |
-| 4. Nisab = 595g × 0.90€ | **535 €** |
-
-### ⚠️ Quel Nisab utiliser ?
-
-| École | Référence |
-|-------|-----------|
-| 🟡 **Maliki** | **Le plus favorable aux pauvres** → généralement l'argent (seuil plus bas) |
-| 🟢 Hanafi | Le plus favorable aux pauvres |
-| 🔵 Shafi'i | Soit or soit argent |
-| 🟣 Hanbali | Soit or soit argent |
-
-> 💡 **Position Malikite contemporaine :** Beaucoup de savants malikites recommandent d'utiliser le Nisab de l'argent car il fait payer la Zakat à plus de personnes, ce qui profite davantage aux pauvres. Toutefois, certains optent pour l'or car l'argent s'est beaucoup déprécié depuis l'époque prophétique.
+> **'Abdullah ibn 'Umar** fut interrogé sur le trésor (al-kanz) :
+> **« هُوَ الْمَالُ الَّذِي لاَ تُؤَدَّى مِنْهُ الزَّكَاةُ »**
+> *« C'est le bien dont on n'acquitte pas la zakat. »*
+> — Al-Muwaṭṭa' 17, 20
 
 ---
 
-## 3. Le Taux de la Zakat
+## 🔍 Analyse Linguistique (التحليل اللغوي)
 
-### 📌 Le quart du dixième (ربع العشر)
-
-| Taux | Fraction | Pourcentage |
-|------|----------|-------------|
-| **ربع العشر** | 1/40 | **2.5%** |
-
-### 📌 Preuve
-
-> Le Prophète ﷺ a dit : **« Dans l'argent : le quart du dixième »** — Al-Bukhari (1454)
-
-### 📌 Exemples de calcul
-
-| Montant possédé | Calcul | Zakat due |
-|-----------------|--------|-----------|
-| 10 000 € | 10 000 × 2.5% | **250 €** |
-| 50 000 € | 50 000 × 2.5% | **1 250 €** |
-| 100 grammes d'or | 100 × 2.5% | **2.5 grammes d'or** |
+| Terme Arabe | Translittération | Sens dans les textes |
+|-------------|------------------|---------------------|
+| **النَّقْدَان** | An-naqdān | Les deux monnaies : l'or et l'argent |
+| **الرِّقَة / الوَرِق** | Ar-riqa / al-wariq | L'argent monnayé (Al-Bukhari 1454 ; 1459) |
+| **أُوقِيَّة** | Ūqiyya (pl. awāq) | Cinq awāq d'argent font le nisab (Al-Bukhari 1447) |
+| **الحُلِيّ** | Al-ḥulī | Les bijoux (Al-Muwaṭṭa' 17, 10-11) |
+| **التِّبْر** | At-tibr | L'or ou l'argent non monnayé, en lingot (Al-Muwaṭṭa' 17, 11) |
+| **الكَنْز** | Al-kanz | Le trésor : le bien dont on n'acquitte pas la zakat (Al-Muwaṭṭa' 17, 20) |
 
 ---
 
-## 4. La Zakat des Bijoux (زكاة الحلي)
+## 📚 Explication Détaillée (الشرح المفصل)
 
-### 📊 POSITIONS DES ÉCOLES
+### 🔷 Le nisab de l'or et de l'argent
 
-Les bijoux en or et argent portés par les femmes sont-ils soumis à la Zakat ?
+| Métal | Nisab | Preuve |
+|-------|-------|--------|
+| **Argent** | Cinq awāq (deux cents dirhams) | Al-Bukhari (1447) ; cent quatre-vingt-dix dirhams ne doivent rien (Al-Bukhari 1454) |
+| **Or** | Vingt dinars | 🟡 Mālik : « la zakat est due sur vingt dinars comme elle est due sur deux cents dirhams » (Al-Muwaṭṭa' 17, 7) |
 
-| École | Avis | Argument |
-|-------|------|----------|
-| 🟡 **Maliki** | **Pas de Zakat** sur les bijoux portés | Ils sont pour l'usage, pas la thésaurisation |
-| 🟢 Hanafi | **Zakat obligatoire** même sur les bijoux portés | Textes généraux sur l'or et l'argent |
-| 🔵 Shafi'i | **Pas de Zakat** sur les bijoux portés | Usage personnel, pas accumulation |
-| 🟣 Hanbali | **Pas de Zakat** sur les bijoux portés | Usage personnel |
+🟡 Mālik : chaque métal a son propre nisab ; cent soixante dirhams ne doivent pas de zakat, même s'ils valent vingt dinars au change (Al-Muwaṭṭa' 17, 7).
 
-> 💡 **Position Malikite :** Les bijoux portés régulièrement par les femmes (ou les hommes pour l'argent permis) ne sont pas soumis à la Zakat car ils sont destinés à l'usage et non à l'accumulation de richesse.
+### 🔷 Le taux : le quart du dixième
 
-### 📋 Conditions Malikites pour l'exemption
+« Dans l'argent, le quart du dixième » (Al-Bukhari 1454), c'est-à-dire **un quarantième**, soit **2,5 %**.
 
-| Condition | Explication |
-|-----------|-------------|
-| **Usage personnel** | Portés par la propriétaire |
-| **Port régulier** | Pas stockés indéfiniment |
-| **Quantité raisonnable** | Pas d'excès |
-| **Or/Argent permis** | Pour les femmes (tout), pour les hommes (argent limité) |
+🟡 Mālik : l'or et l'argent soumis à la zakat sont pesés chaque année et l'on en prend le quart du dixième (Al-Muwaṭṭa' 17, 11).
 
-### 📌 Cas où la Zakat s'applique sur les bijoux
+| Possédé depuis un an | Calcul | Zakat |
+|----------------------|--------|-------|
+| 400 dirhams | 400 ÷ 40 | **10 dirhams** |
+| 40 dinars | 40 ÷ 40 | **1 dinar** |
+| 10 000 € (au-dessus du nisab) | 10 000 ÷ 40 | **250 €** |
 
-| Situation | Zakat ? |
-|-----------|---------|
-| **Bijoux portés régulièrement** | ❌ Non (Maliki) |
-| **Bijoux stockés sans usage** | ✅ Oui |
-| **Bijoux pour revente** | ✅ Oui (commerce) |
-| **Bijoux cassés non réparés** | ✅ Oui (thésaurisation) |
-| **Bijoux interdits** (ex: or pour homme) | ✅ Oui |
+### 🔷 Un bien dispersé se rassemble
 
-### 📌 Preuve Malikite
+🟡 Mālik : celui dont l'or ou l'argent est dispersé entre les mains de plusieurs personnes doit le rassembler et en sortir la zakat due (Al-Muwaṭṭa' 17, 23).
 
-> Jabir رضي الله عنه a dit : **« Il n'y a pas de Zakat sur les bijoux »** — Rapporté par Al-Bayhaqi (authentique selon certains)
+### 🔷 Les bijoux (زكاة الحلي)
 
-> 'Aisha رضي الله عنها gardait les bijoux des filles de son frère sous sa garde et n'en payait pas la Zakat — Al-Muwatta de Malik
+| Situation | Règle | Preuve |
+|-----------|-------|--------|
+| **Bijoux portés** | Pas de zakat | 'Ā'isha avait la garde des filles orphelines de son frère, qui avaient des bijoux, et n'en prélevait pas la zakat (Al-Muwaṭṭa' 17, 10) ; Ibn 'Umar parait d'or ses filles et ses servantes et n'en prélevait pas la zakat (Al-Muwaṭṭa' 17, 11) |
+| **Lingots, bijoux qu'on ne porte pas** | Zakat chaque année, au poids, le quart du dixième | 🟡 Mālik (Al-Muwaṭṭa' 17, 11) |
+| **Bijoux cassés qu'on veut réparer pour les porter** | Pas de zakat : ils sont comme les affaires de la maison | 🟡 Mālik (Al-Muwaṭṭa' 17, 11) |
+| **Perles, musc, ambre** | Pas de zakat | 🟡 Mālik (Al-Muwaṭṭa' 17, 11) |
 
----
+🟡 Mālik : « La zakat n'est due sur les bijoux que si on les garde pour autre chose que les porter » (Al-Muwaṭṭa' 17, 11).
 
-## 5. La Zakat de la Monnaie Fiduciaire
+### 🔷 Les billets et la monnaie d'aujourd'hui
 
-### 📌 Principe
+> 🏛️ **L'Académie internationale du fiqh islamique** (résolution n° 21, 3ᵉ session, Amman, 1986) : les billets sont une monnaie à part entière ; ils ont les règles fixées pour l'or et l'argent, notamment pour le riba et la **zakat**.
 
-La monnaie papier (billets) et les pièces suivent les règles de l'or et de l'argent car elles en sont le substitut dans les transactions.
+> ⚠️ La résolution ne dit pas s'il faut évaluer le nisab des billets sur l'or ou sur l'argent. Ce cours ne tranche pas cette question : demande à une personne de science.
 
-| Type | Nisab | Taux | Hawl |
-|------|-------|------|------|
-| **Billets** | Équivalent à 85g d'or ou 595g d'argent | 2.5% | 1 année lunaire |
-| **Pièces** | Idem | 2.5% | 1 année lunaire |
-| **Compte bancaire** | Idem | 2.5% | 1 année lunaire |
+### 🔷 Les comptes en banque
 
-### 📌 Ce qui est inclus
-
-| Avoir | Inclus dans la Zakat ? |
-|-------|------------------------|
-| **Compte courant** | ✅ Oui |
-| **Compte épargne** | ✅ Oui |
-| **Livret A, LEP, etc.** | ✅ Oui (capital + intérêts si présents) |
-| **Argent liquide** | ✅ Oui |
-| **Dépôt à terme** | ✅ Oui |
-| **Compte bloqué** | ⚠️ Selon la disponibilité |
+> 🏛️ **L'Académie internationale du fiqh islamique** (résolution n° 143, 16ᵉ session, Dubaï, 2005) :
+> - La zakat est due sur les **comptes courants**.
+> - Elle est due sur les **comptes de placement** et sur leurs profits, à court ou à long terme, **même si l'argent est bloqué**, par la banque ou par le titulaire.
+> - Peu importe que l'argent soit mis de côté pour un besoin ou un projet, sauf s'il sert à rembourser des dettes.
+> - L'épargne salariale placée sur un compte propre, dont le salarié choisit le placement, s'ajoute à ses biens ; s'il n'a aucun pouvoir sur ce compte, il ne paie qu'une année de zakat quand il la reçoit.
 
 ---
 
-## 6. La Zakat des Comptes Bancaires
+## ⚖️ Points tirés des textes
 
-### 📋 Méthode de calcul
-
-| Étape | Action |
-|-------|--------|
-| 1 | Choisir une **date anniversaire** (ex: 1er Ramadan) |
-| 2 | Relever le **solde total** de tous les comptes |
-| 3 | Vérifier si ≥ **Nisab** |
-| 4 | Calculer **2.5%** du total |
-| 5 | Payer la Zakat |
-
-### 📌 Exemple pratique
-
-> **Scénario :** Ahmed a 15 000€ sur son compte courant et 8 000€ sur son livret. Nisab = 535 € (argent, voir le calcul ci-dessus).
->
-> - Total = 23 000€ ✅ (> Nisab)
-> - Zakat = 23 000 × 2.5% = **575€**
-
-### ⚠️ Cas des intérêts bancaires (Riba)
-
-| Point | Règle |
-|-------|-------|
-| **Les intérêts sont haram** | Consensus des savants |
-| **Zakat sur les intérêts ?** | Certains disent oui (purification), d'autres de s'en débarrasser d'abord |
-| **Conseil** | S'en débarrasser en les donnant aux pauvres (sans intention de Sadaqa) |
+1. **Le taux est le quart du dixième :** Al-Bukhari (1454).
+2. **Le trésor menacé est le bien dont on ne paie pas la zakat :** Ibn 'Umar (Al-Muwaṭṭa' 17, 20).
+3. **Les bijoux portés ne doivent pas de zakat**, selon la pratique de 'Ā'isha et d'Ibn 'Umar (Al-Muwaṭṭa' 17, 10-11).
+4. **Les billets suivent l'or et l'argent :** résolution n° 21 de l'Académie du fiqh.
 
 ---
 
-## 7. Cas des Dettes
+## 📌 Cas Pratiques
 
-### 📋 Dettes que vous devez (المدين)
+### 💍 Cas 1 : Les bracelets de Fatima
 
-| École | L'argent emprunté est-il soumis à la Zakat ? |
-|-------|---------------------------------------------|
-| 🟡 **Maliki** | La dette **est déduite** de la monnaie (sauf si d'autres biens hors nécessités la couvrent) |
-| 🟢 Hanafi | La dette est déduite |
-| 🔵 Shafi'i | La dette n'est pas déduite |
-| 🟣 Hanbali | La dette est déduite |
+> **Situation** : Fatima porte des bracelets en or qu'elle a reçus à son mariage.
 
-> 💡 **Position Malikite :** Si vous avez 20 000€ en banque et 5 000€ de dettes, vous payez la Zakat sur 15 000€, sauf si vous possédez d'autres biens (hors nécessités) qui couvrent la dette.
+<details>
+<summary>📜 Voir la réponse</summary>
 
-### 📋 Dettes qu'on vous doit (الدائن)
+'Ā'isha ne prélevait pas la zakat sur les bijoux des orphelines dont elle avait la garde, et Ibn 'Umar non plus sur l'or de ses filles. — Al-Muwaṭṭa' 17, 10-11
 
-| Type de créance | Zakat Malikite |
-|-----------------|----------------|
-| **Créance sûre** (débiteur solvable) | Zakat à la récupération, **1 seule année** |
-| **Créance douteuse** | Zakat à la récupération, 1 année |
-| **Créance irrécouvrable** | Pas de Zakat |
+🟡 Mālik : la zakat n'est due sur les bijoux que si on les garde pour autre chose que les porter. — Al-Muwaṭṭa' 17, 11
+
+</details>
 
 ---
 
-## 8. Cas Modernes
+### 🔗 Cas 2 : Le collier cassé
 
-### 📌 Actions et investissements
+> **Situation** : Un collier en or s'est cassé. Fatima le range en attendant de le faire réparer pour le porter.
 
-| Type | Zakat due ? | Calcul |
-|------|-------------|--------|
-| **Actions pour trading** | ✅ Oui | Valeur marchande × 2.5% |
-| **Actions pour dividendes** | ✅ Sur dividendes épargnés | Épargne × 2.5% |
-| **Fonds communs** | ✅ Oui | Valeur de l'investissement × 2.5% |
-| **Obligations** | ✅ Oui | Valeur × 2.5% |
-| **Crypto-monnaies** | ✅ Oui (selon la majorité) | Valeur marchande × 2.5% |
+<details>
+<summary>📜 Voir la réponse</summary>
 
-### 📌 Assurance-vie / Épargne retraite
+🟡 Mālik : les bijoux cassés que leurs propriétaires veulent réparer et porter sont comme les affaires de la maison : pas de zakat. — Al-Muwaṭṭa' 17, 11
 
-| Type | Zakat ? |
-|------|---------|
-| **Fonds disponibles** | ✅ Oui |
-| **Fonds bloqués inaccessibles** | ❌ Pas avant l'accès |
-| **Fonds récupérés** | ✅ Oui, dès la récupération |
-
-### 📌 Prêt immobilier
-
-| Situation | Règle Malikite |
-|-----------|----------------|
-| **Épargne + dette immobilière** | La dette diminue l'épargne soumise à la Zakat, sauf si d'autres biens hors nécessités la couvrent |
-| **Résidence principale** | Pas de Zakat sur la valeur de la maison |
-| **Bien immobilier à revendre** | Zakat comme commerce (valeur × 2.5%) |
+</details>
 
 ---
 
-## 9. Erreurs Courantes à Éviter
+### 🪙 Cas 3 : Des lingots pour épargner
 
-### ❌ Ce qu'il ne faut pas faire
+> **Situation** : Omar achète des lingots d'or pour mettre son argent à l'abri.
 
-| Erreur | Correction |
-|--------|------------|
-| Oublier les bijoux stockés | Les bijoux non portés sont zakatable |
-| Utiliser le Nisab de l'or quand l'argent est plus favorable aux pauvres | Vérifier les deux seuils |
-| Calculer sur l'année solaire | Utiliser l'**année lunaire** (354 jours) |
-| Oublier la dette (Malikite) | La dette est déduite de l'argent, sauf si d'autres biens la couvrent |
-| Ignorer les crypto-monnaies | Elles sont assimilées à de la monnaie |
-| Payer en valeur monétaire quand on possède de l'or | Préférable de payer en or si on le possède |
+<details>
+<summary>📜 Voir la réponse</summary>
+
+🟡 Mālik : celui qui a de l'or non monnayé, ou des bijoux qui ne servent pas à être portés, doit la zakat chaque année : on les pèse et on en prend le quart du dixième, s'ils atteignent vingt dinars. — Al-Muwaṭṭa' 17, 11
+
+</details>
 
 ---
 
-## 🎯 Résumé
+### 🏦 Cas 4 : Un placement bloqué cinq ans
 
-| Point | Règle Malikite |
-|-------|----------------|
-| **Nisab or** | 85 grammes d'or pur |
-| **Nisab argent** | 595 grammes d'argent pur |
-| **Taux** | 2.5% (ربع العشر) |
-| **Bijoux portés** | Pas de Zakat |
-| **Bijoux stockés** | Zakat obligatoire |
-| **Monnaie** | Même règle que l'or/argent |
-| **Dettes** | Déduites de la monnaie (sauf autres biens couvrant la dette) |
-| **Hawl** | 1 année lunaire |
+> **Situation** : Nadia a placé ses économies sur un compte bloqué pendant cinq ans.
+
+<details>
+<summary>📜 Voir la réponse</summary>
+
+🏛️ L'Académie du fiqh (résolution n° 143) : la zakat est due sur le solde des comptes de placement et sur leurs profits, même si l'argent ne peut pas être retiré.
+
+</details>
 
 ---
 
-## 📚 Sources
+### 👛 Cas 5 : De l'argent sur trois comptes
 
-1. Sahih Al-Bukhari, Livre de la Zakat, Hadiths n° 1447, 1454
-2. Sahih Muslim, Hadith n° 987
-3. Sunan Abu Dawud, Hadith n° 1573
-4. Al-Muwatta de l'Imam Malik
-5. Al-Mudawwana de l'Imam Malik
-6. Mukhtasar Khalil (Fiqh Maliki)
-7. Ash-Sharh Al-Kabir d'Ad-Dardir
-8. Fiqh Az-Zakat de Yusuf Al-Qaradawi
-9. Fatawa contemporaines sur la Zakat (AAOIFI)
+> **Situation** : Karim a un compte courant, un livret et de l'argent liquide. Aucun ne dépasse le nisab à lui seul.
+
+<details>
+<summary>📜 Voir la réponse</summary>
+
+🟡 Mālik : celui dont l'or ou l'argent est dispersé entre plusieurs mains doit le rassembler et en sortir la zakat. — Al-Muwaṭṭa' 17, 23
+
+Les billets suivent les règles de l'or et de l'argent (résolution n° 21) : Karim additionne tout.
+
+</details>
+
+---
+
+## ❓ Questions d'auto-évaluation
+
+1. Quel est le nisab de l'argent ? Et celui de l'or chez Mālik ?
+2. Que signifie « le quart du dixième » ?
+3. Quels bijoux doivent la zakat chez Mālik ?
+4. Qu'a décidé l'Académie du fiqh pour les billets et pour les comptes bloqués ?
+
+---
+
+## 📝 Résumé de la leçon
+
+- Le nisab de l'argent est de cinq awāq, celui de l'or de vingt dinars ; le taux est le quart du dixième (Al-Bukhari 1447, 1454 ; Al-Muwaṭṭa' 17, 7).
+- Celui qui ne paie pas la zakat de son or et de son argent est menacé (At-Tawba : 34-35 ; Muslim 987).
+- Les bijoux portés ne doivent pas de zakat ; les lingots et les bijoux gardés sans être portés la doivent chaque année (Al-Muwaṭṭa' 17, 10-11).
+- Les billets et les comptes suivent les règles de l'or et de l'argent (résolutions n° 21 et 143).
+
+---
+
+## 📝 Invocation de Clôture
+
+> **﴿ لَنْ تَنَالُوا الْبِرَّ حَتَّىٰ تُنْفِقُوا مِمَّا تُحِبُّونَ ۚ وَمَا تُنْفِقُوا مِنْ شَيْءٍ فَإِنَّ اللَّهَ بِهِ عَلِيمٌ ﴾**
+> *« Vous n'atteindrez la (vraie) piété, que si vous faites largesses de ce que vous chérissez. Tout ce dont vous faites largesses, Allah le sait certainement bien. »* — [Āl 'Imrān : 92]
 `;

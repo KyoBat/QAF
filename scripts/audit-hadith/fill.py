@@ -3,6 +3,7 @@
   ⟦H bukhari 5066|من استطاع|وجاء⟧   passage du hadith, du premier mot au dernier (inclus)
   ⟦H muslim 1400|…|…⟧               Muslim : numérotation de ‘Abd al-Bāqī
   ⟦H abudawud 2083|فنكاحها باطل|=⟧  seulement les mots repères
+  ⟦H malik 17,7|السنة التي|درهم⟧     Muwaṭṭa' : référence livre,numéro de ara-malik
   ⟦E 30:21|And of His|mercy⟧         passage de la traduction Saheeh International
   ⟦Q 30:21⟧                         verset entier (quran-simple, sans basmala)
   ⟦Q 30:21|ومن آياته|ورحمة⟧          passage d'un verset ; ⟦Q 4:22-23⟧ plusieurs versets
@@ -65,6 +66,9 @@ def excerpt(text, a, b):
 
 
 def hadiths(book, num):
+    if book == 'malik':  # référence « livre,numéro » de ara-malik, ex. 17,7
+        return [h['text'] for h in load('ara-malik')
+                if f"{h['reference']['book']},{h['reference']['hadith']}" == num]
     if book not in _books:
         hs = load('ara-' + book)
         mn = muslim_numbers() if book == 'muslim' else None
@@ -120,7 +124,7 @@ def resolve(m):
     else:
         book, num = head.split()
         r = None
-        for t in hadiths(book, int(num)):
+        for t in hadiths(book, num if book == 'malik' else int(num)):
             r = excerpt(t, a, b)
             if r:
                 break

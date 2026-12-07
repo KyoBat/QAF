@@ -1,235 +1,204 @@
 /**
  * Fiqh - Leçon 031 : Zakat du Commerce (زكاة عروض التجارة)
- * Contenu en Français - Approche Multi-Madhhab (Priorité Maliki)
+ * Contenu en Français - version vérifiée (sources : Coran, Bukhari, Muwatta, Académie du fiqh)
  */
 
-export const content = `# Zakat du Commerce (زكاة عروض التجارة)
+export const content = `# 📜 زَكَاةُ عُرُوضِ التِّجَارَةِ — La Zakat du Commerce
 
-Les biens commerciaux (عروض التجارة) représentent une catégorie majeure de richesse soumise à la Zakat. Cela inclut tout bien acquis dans l'intention de le revendre avec profit.
-
-> Samura ibn Jundub رضي الله عنه a dit : « Le Messager d'Allah ﷺ nous ordonnait de sortir l'aumône (zakat) de ce que nous préparons à la vente. » **« كَانَ يَأْمُرُنَا أَنْ نُخْرِجَ الصَّدَقَةَ مِنَ الَّذِي نُعِدُّ لِلْبَيْعِ »** — Abû Dâwûd 1562
->
-> ⚠️ La chaîne de ce hadith est faible (al-Albânî). La zakat des marchandises est retenue par la grande majorité des savants, dont les quatre écoles, sur d'autres preuves.
+> **﴿ رِجَالٌ لَا تُلْهِيهِمْ تِجَارَةٌ وَلَا بَيْعٌ عَنْ ذِكْرِ اللَّهِ وَإِقَامِ الصَّلَاةِ وَإِيتَاءِ الزَّكَاةِ ﴾**
+> *« des hommes que ni le négoce, ni le troc ne distraient de l'invocation d'Allah, de l'accomplissement de la Salât et de l'acquittement de la Zakât »* — [An-Nur : 37]
 
 ---
 
-## 1. Définition des Biens Commerciaux
+## 📜 Textes Fondateurs (النصوص الأساسية)
 
-### 📌 Qu'est-ce qu'un Bien Commercial ?
+### Le Coran
 
-> **عروض التجارة** : Tout bien meuble ou immeuble acquis avec l'intention de le revendre pour réaliser un profit.
+> **﴿ يَا أَيُّهَا الَّذِينَ آمَنُوا أَنْفِقُوا مِنْ طَيِّبَاتِ مَا كَسَبْتُمْ وَمِمَّا أَخْرَجْنَا لَكُمْ مِنَ الْأَرْضِ ﴾**
+> *« O les croyants ! Dépensez des meilleures choses que vous avez gagnées et des récoltes que Nous avons fait sortir de la terre pour vous. »*
+> — Al-Baqara : 267
 
-### 📋 Exemples de Biens Commerciaux
+---
 
-| Catégorie | Exemples |
-|-----------|----------|
-| **Marchandises** | Vêtements, électronique, alimentation |
-| **Matières premières** | Tissus, métaux, bois |
-| **Immobilier de revente** | Appartements, terrains à revendre |
-| **Véhicules** | Voitures, camions pour revente |
-| **Actions boursières** | Titres détenus pour trading |
+### Ce que disait Mālik
 
-### ⚠️ Ce qui N'est PAS Commercial
+> **Mālik** décrit le marchand qui achète une marchandise et attend de la vendre :
+> **« وَأَنَّهُ إِنْ لَمْ يَبِعْ ذَلِكَ الْعَرْضَ سِنِينَ لَمْ يَجِبْ عَلَيْهِ فِي شَىْءٍ مِنْ ذَلِكَ الْعَرْضِ زَكَاةٌ وَإِنْ طَالَ زَمَانُهُ فَإِذَا بَاعَهُ فَلَيْسَ فِيهِ إِلاَّ زَكَاةٌ وَاحِدَةٌ »**
+> *« S'il ne vend pas cette marchandise pendant des années, il ne doit sur elle aucune zakat, même si le temps est long ; quand il la vend, il ne doit qu'une seule zakat. »*
+> — Al-Muwaṭṭa' 17, 19
 
-| Bien | Raison |
+> Et le marchand dont les marchandises tournent sans cesse :
+> **« فَإِنَّهُ يَجْعَلُ لَهُ شَهْرًا مِنَ السَّنَةِ يُقَوِّمُ فِيهِ مَا كَانَ عِنْدَهُ مِنْ عَرْضٍ لِلتِّجَارَةِ وَيُحْصِي فِيهِ مَا كَانَ عِنْدَهُ مِنْ نَقْدٍ أَوْ عَيْنٍ فَإِذَا بَلَغَ ذَلِكَ كُلُّهُ مَا تَجِبُ فِيهِ الزَّكَاةُ فَإِنَّهُ يُزَكِّيهِ »**
+> *« Il se fixe un mois dans l'année où il évalue les marchandises qu'il a pour le commerce et compte l'argent qu'il a en main ; si le tout atteint le nisab, il en paie la zakat. »*
+> — Al-Muwaṭṭa' 17, 19
+
+> Sous le califat de **'Umar ibn 'Abd al-'Azīz**, celui-ci écrivit à son agent en Égypte : « Regarde les musulmans qui passent près de toi, et prends sur leurs marchandises apparentes, celles qu'ils font tourner pour le commerce, un dinar pour chaque quarante dinars ; ce qui est moins, à proportion, jusqu'à vingt dinars. »
+> — Al-Muwaṭṭa' 17, 19
+
+---
+
+## 🔍 Analyse Linguistique (التحليل اللغوي)
+
+| Terme Arabe | Translittération | Sens dans les textes |
+|-------------|------------------|---------------------|
+| **عَرْض / عُرُوض** | 'Ard / 'urūd | La marchandise : « du tissu, des esclaves ou ce qui leur ressemble » (Al-Muwaṭṭa' 17, 19) |
+| **يُدِير** | Yudīr | Faire tourner la marchandise, acheter et vendre sans cesse (Al-Muwaṭṭa' 17, 19) |
+| **يُقَوِّم** | Yuqawwim | Évaluer la marchandise à sa valeur (Al-Muwaṭṭa' 17, 19) |
+| **نَاضّ** | Nādd | L'argent liquide (Al-Muwaṭṭa' 17, 18) |
+
+---
+
+## 📚 Explication Détaillée (الشرح المفصل)
+
+### 🔷 Deux sortes de marchands chez Mālik
+
+| | Le marchand qui attend | Le marchand qui fait tourner |
+|---|------------------------|------------------------------|
+| **Exemple** | Il achète un bien et le garde jusqu'à le vendre | Il achète et vend toute l'année, sans avoir son argent en main |
+| **Quand paie-t-il ?** | Quand il vend : **une seule zakat**, même après des années | Chaque année, au **mois qu'il s'est fixé** |
+| **Comment ?** | Sur le prix de vente, s'il atteint le nisab | Il évalue ses marchandises et compte son argent ; si le tout atteint le nisab, il paie |
+| **Preuve** | 🟡 Al-Muwaṭṭa' 17, 19 ; 17, 18 | 🟡 Al-Muwaṭṭa' 17, 19 |
+
+🟡 Mālik : « Le musulman qui fait du commerce et celui qui n'en fait pas sont pareils : ils ne doivent qu'une zakat chaque année, qu'ils aient fait du commerce ou non » (Al-Muwaṭṭa' 17, 19).
+
+### 🔷 L'intention de commerce
+
+🟡 Mālik : celui qui garde des céréales ou d'autres biens qu'il n'a pas acquis pour le commerce, puis les vend après des années, ne paie pas de zakat sur leur prix avant qu'une année se soit écoulée depuis la vente. Si ces biens étaient destinés au commerce, il paie la zakat quand il les vend (Al-Muwaṭṭa', livre de la zakat).
+
+### 🔷 Le bénéfice suit le capital
+
+🟡 Mālik : celui qui investit cinq dinars dans le commerce et atteint le nisab avant la fin de l'année paie la zakat au terme de l'année (Al-Muwaṭṭa' 17, 7). Une marchandise vendue qui atteint le nisab grâce à son bénéfice paie la zakat sur le bénéfice et le capital ensemble (Al-Muwaṭṭa' 17, 24).
+
+### 🔷 Le taux
+
+Le même que pour l'or et l'argent : **le quart du dixième**, soit 2,5 % (Al-Bukhari 1454). C'est aussi ce que prenaient les agents de 'Umar ibn 'Abd al-'Azīz : un dinar pour quarante (Al-Muwaṭṭa' 17, 19).
+
+### 🔷 Les dettes
+
+| Point | Preuve |
+|-------|--------|
+| **Rembourser d'abord** | 'Uthmān : « Voici le mois de votre zakat. Que celui qui a une dette la rembourse » (Al-Muwaṭṭa' 17, 16) |
+| 🟡 **La règle de Mālik** | S'il n'a, en marchandises et en argent, que de quoi rembourser sa dette, pas de zakat ; il paie si son argent dépasse sa dette d'un nisab (Al-Muwaṭṭa' 17, 18) |
+
+### 🔷 Ce qui n'est pas une marchandise
+
+| Bien | Preuve |
 |------|--------|
-| **Maison d'habitation** | Usage personnel |
-| **Voiture personnelle** | Usage personnel |
-| **Outils de travail** | Moyens de production |
-| **Immeubles locatifs** | Revenus locatifs (autre règle) |
+| **Sa monture, son serviteur** | « Pas de sadaqa pour le musulman sur son cheval ni sur son esclave » (Al-Bukhari 1463) |
+| **Les affaires de la maison** | 🟡 Mālik : les bijoux cassés qu'on veut réparer pour les porter « sont comme les affaires que les gens ont chez eux » : pas de zakat (Al-Muwaṭṭa' 17, 11) |
+| **Le bien loué** | 🏛️ Pas de zakat sur l'immeuble ou le terrain loué lui-même ; la zakat est due sur les loyers, au quart du dixième, après une année (Académie du fiqh, résolution n° 2, 2ᵉ session, Djeddah, 1985) |
+
+### 🔷 Les actions et les parts de société
+
+> 🏛️ **L'Académie internationale du fiqh islamique** (résolution n° 28, 4ᵉ session, Djeddah, 1988 ; résolution n° 121, 13ᵉ session, Koweït, 2001) :
+> - La zakat des actions est due par leurs propriétaires. La société la paie à leur place si ses statuts ou son assemblée le prévoient, si la loi l'y oblige ou si l'actionnaire le lui confie. Elle la calcule alors comme pour une seule personne.
+> - Si la société ne paie pas : l'actionnaire qui peut connaître, par les comptes de la société, la part de zakat de ses actions la paie.
+> - S'il ne peut pas la connaître : celui qui a acheté ses actions **pour les revendre** les zakate comme des marchandises, à leur **valeur de marché** au jour de sa zakat, au quart du dixième.
+> - Celui qui les garde **pour leurs dividendes** zakate la part de ses actions dans les biens de la société soumis à la zakat (argent, marchandises, créances sur des débiteurs solvables), en l'estimant au mieux. Si la société n'a pas de tels biens, il ne zakate que les dividendes, après une année.
+> - Celui qui vend ses actions en cours d'année ajoute leur prix à son argent et le zakate avec lui.
 
 ---
 
-## 2. Conditions de la Zakat Commerciale
+## ⚖️ Points tirés des textes
 
-### 📋 Les 4 Conditions
-
-| # | Condition | Explication |
-|---|-----------|-------------|
-| 1 | **Intention de commerce** (نية التجارة) | Au moment de l'acquisition |
-| 2 | **Atteinte du Nisab** | Valeur ≥ 85g d'or ou 595g d'argent |
-| 3 | **Écoulement du Hawl** | 1 année lunaire complète |
-| 4 | **Propriété complète** | Bien possédé en totalité |
-
-### 📌 Importance de l'Intention
-
-| École | Moment de l'Intention |
-|-------|----------------------|
-| 🟡 **Maliki** | **À l'acquisition** du bien |
-| 🟢 Hanafi | À l'acquisition |
-| 🔵 Shafi'i | À l'acquisition ET l'échange |
-| 🟣 Hanbali | À l'acquisition |
-
-> 💡 **Point Maliki :** Si quelqu'un achète un bien sans intention commerciale, puis décide de le vendre, il n'est pas considéré comme bien commercial. Un nouveau Hawl commence seulement s'il y a intention explicite de commerce.
+1. **Une zakat par an, pas davantage :** Mālik (Al-Muwaṭṭa' 17, 19).
+2. **Le marchand qui fait tourner son commerce se fixe un mois :** il évalue ses marchandises et compte son argent (Al-Muwaṭṭa' 17, 19).
+3. **Le marchand qui attend ne paie qu'une zakat, quand il vend** (Al-Muwaṭṭa' 17, 19).
+4. **Les actions suivent leur destination :** revente ou dividendes (résolutions n° 28 et 121).
 
 ---
 
-## 3. Calcul de la Valeur
+## 📌 Cas Pratiques
 
-### 📌 Principes d'Évaluation
+### 🏪 Cas 1 : L'épicerie de Karim
 
-| Aspect | Règle Maliki |
-|--------|--------------|
-| **Base de calcul** | **Prix de vente** (valeur marchande actuelle) |
-| **Monnaie** | Monnaie locale courante |
-| **Moment** | À la fin du Hawl |
-| **État** | Valeur en l'état actuel |
+> **Situation** : Karim tient une épicerie. Il achète et vend toute l'année ; son argent est presque toujours dans le stock.
 
-### 📋 Méthode de Calcul
+<details>
+<summary>📜 Voir la réponse</summary>
 
-| Étape | Action |
-|-------|--------|
-| 1 | **Inventaire** de tous les biens commerciaux |
-| 2 | **Évaluation** au prix de vente du marché |
-| 3 | **Addition** de la trésorerie commerciale |
-| 4 | **Soustraction** des dettes commerciales exigibles |
-| 5 | **Vérification** du Nisab |
-| 6 | **Application** du taux de 2,5% |
+🟡 Mālik : il se fixe un mois dans l'année, évalue les marchandises qu'il a pour le commerce et compte l'argent qu'il a en main ; si le tout atteint le nisab, il en paie la zakat. — Al-Muwaṭṭa' 17, 19
 
-### 📊 Positions des écoles sur les Dettes
+Le taux est le quart du dixième (Al-Bukhari 1454).
 
-| École | Les dettes diminuent-elles le calcul ? |
-|-------|---------------------------------------|
-| 🟡 **Maliki** | **Oui**, les dettes exigibles sont déduites |
-| 🟢 Hanafi | Oui, toutes les dettes |
-| 🔵 Shafi'i | Non, pas de déduction |
-| 🟣 Hanbali | Oui, les dettes |
+</details>
 
 ---
 
-## 4. Taux de la Zakat
+### 🌍 Cas 2 : Le terrain revendu après quatre ans
 
-### 📌 Quart du Dixième (ربع العشر)
+> **Situation** : Nadia a acheté un terrain pour le revendre. Elle le vend quatre ans plus tard.
 
-| Taux | Fraction | Pourcentage |
-|------|----------|-------------|
-| **ربع العشر** | 1/40 | **2,5%** |
+<details>
+<summary>📜 Voir la réponse</summary>
 
-### 📋 Exemple de Calcul
+🟡 Mālik : s'il ne vend pas la marchandise pendant des années, il ne doit rien sur elle ; quand il la vend, il ne doit qu'une seule zakat. — Al-Muwaṭṭa' 17, 19
 
-| Élément | Montant (€) |
-|---------|-------------|
-| Stock de marchandises | 50 000 |
-| Trésorerie commerciale | 10 000 |
-| Créances clients | 5 000 |
-| **Total actif commercial** | **65 000** |
-| Moins : Dettes fournisseurs | - 15 000 |
-| **Assiette Zakat** | **50 000** |
-| **Zakat due (2,5%)** | **1 250 €** |
+</details>
 
 ---
 
-## 5. Cas des Sociétés et Partenariats
+### 🚗 Cas 3 : La voiture personnelle revendue
 
-### 📋 Règles pour les Associés
+> **Situation** : Omar a acheté une voiture pour lui. Trois ans après, il la revend.
 
-| Situation | Règle |
-|-----------|-------|
-| **Société de personnes** | Chaque associé calcule sa part |
-| **SARL/SA** | Zakat sur la part de capital |
-| **Actions** | Selon l'intention (investissement ou trading) |
+<details>
+<summary>📜 Voir la réponse</summary>
 
-### 📌 Calcul pour un Associé
+La voiture n'était pas une marchandise. 🟡 Mālik : celui qui vend un bien qu'il n'avait pas acquis pour le commerce ne paie pas de zakat sur son prix avant qu'une année se soit écoulée depuis la vente. — Al-Muwaṭṭa', livre de la zakat
 
-| Étape | Action |
-|-------|--------|
-| 1 | Déterminer sa **quote-part** dans la société |
-| 2 | Appliquer le pourcentage à l'**actif zakatable** |
-| 3 | Vérifier si sa part atteint le **Nisab** |
-| 4 | Calculer **2,5%** sur sa part |
+</details>
 
 ---
 
-## 6. Cas Particuliers
+### 📊 Cas 4 : Des actions achetées pour être revendues
 
-### 📋 Immobilier
+> **Situation** : Yasmine achète des actions qu'elle compte revendre dès que leur cours montera. Sa société ne paie pas la zakat.
 
-| Type | Zakat ? | Comment |
-|------|---------|---------|
-| **Terrain pour revente** | ✅ Oui | Valeur marchande × 2,5% |
-| **Appartement pour revente** | ✅ Oui | Valeur marchande × 2,5% |
-| **Immeuble locatif** | ❌ Non* | Pas de zakat sur l'immeuble |
-| **Loyers perçus** | ✅ Oui | Si épargnés ≥ Nisab |
+<details>
+<summary>📜 Voir la réponse</summary>
 
-> *L'immeuble locatif n'est pas un bien commercial car l'intention est de percevoir des revenus, pas de revendre.
+🏛️ L'Académie du fiqh (résolution n° 28) : celui qui a acquis des actions pour le commerce les zakate comme des marchandises ; au jour de sa zakat, il en sort le quart du dixième de leur valeur de marché.
 
-### 📋 E-Commerce et Digital
-
-| Type | Zakat ? | Calcul |
-|------|---------|--------|
-| **Stock e-commerce** | ✅ Oui | Valeur marchande |
-| **Produits digitaux** | ✅ Oui | Prix de vente |
-| **Dropshipping** | ✅ Oui | Sur les profits épargnés |
-| **Crypto-trading** | ✅ Oui | Valeur marchande |
-
-### 📋 Professions Libérales
-
-| Type | Zakat ? | Explication |
-|------|---------|-------------|
-| **Outils de travail** | ❌ Non | Moyens de production |
-| **Revenus épargnés** | ✅ Oui | Comme monnaie |
-| **Stock (médecin, etc.)** | ✅ Oui | Si pour revente |
+</details>
 
 ---
 
-## 7. Gestion du Hawl Commercial
+### 🏢 Cas 5 : L'immeuble de rapport
 
-### 📌 Point de Départ
+> **Situation** : Hassan possède un immeuble qu'il loue. Doit-il la zakat sur la valeur de l'immeuble ?
 
-| École | Début du Hawl |
-|-------|---------------|
-| 🟡 **Maliki** | Acquisition du **premier capital commercial** |
-| 🟢 Hanafi | Acquisition du premier bien |
-| 🔵 Shafi'i | Pour chaque bien séparément |
-| 🟣 Hanbali | Comme Maliki |
+<details>
+<summary>📜 Voir la réponse</summary>
 
-### 📌 Renouvellement du Stock
+🏛️ L'Académie du fiqh (résolution n° 2) : pas de zakat sur l'immeuble loué lui-même ; la zakat est due sur les loyers, au quart du dixième, après une année.
 
-| Situation | Règle Maliki |
-|-----------|--------------|
-| **Vente et rachat** | Hawl continue (même capital) |
-| **Changement de type** | Hawl continue |
-| **Conversion en argent** | Hawl continue |
-| **Perte totale du capital** | Hawl reprend à zéro |
+🟡 Mālik : pas de zakat sur les loyers avant qu'une année se soit écoulée depuis qu'on les a perçus. — Al-Muwaṭṭa' 17, 7
+
+</details>
 
 ---
 
-## 8. Paiement de la Zakat
+## ❓ Questions d'auto-évaluation
 
-### 📋 Options de Paiement
-
-| Option | Validité | Préférence |
-|--------|----------|------------|
-| **En argent** | ✅ Valide | Recommandée (plus utile) |
-| **En marchandises** | ✅ Valide (Maliki) | Possible si utile aux pauvres |
-
-### 📌 Position Maliki sur le Paiement en Nature
-
-> 💡 L'école Maliki permet de payer la Zakat en marchandises si cela est plus bénéfique pour les pauvres, mais l'argent reste préférable dans la plupart des cas.
+1. Quelles sont les deux sortes de marchands chez Mālik ?
+2. Que fait le marchand dont la marchandise tourne sans cesse ?
+3. Combien de zakats doit celui qui vend, après des années, une marchandise qu'il attendait de vendre ?
+4. Comment l'actionnaire qui garde ses actions pour les dividendes paie-t-il sa zakat ?
 
 ---
 
-## 🎯 Résumé
+## 📝 Résumé de la leçon
 
-| Point | Règle Maliki |
-|-------|--------------|
-| **Définition** | Tout bien acquis pour revente |
-| **Condition clé** | Intention de commerce à l'acquisition |
-| **Base de calcul** | Valeur marchande au prix de vente |
-| **Nisab** | Équivalent à 85g d'or |
-| **Taux** | 2,5% (quart du dixième) |
-| **Dettes** | Déductibles (dettes commerciales) |
-| **Hawl** | Continu tant que le capital existe |
+- Les marchandises paient le quart du dixième de leur valeur (Al-Bukhari 1454 ; Al-Muwaṭṭa' 17, 19).
+- Le marchand qui fait tourner son commerce se fixe un mois chaque année ; celui qui attend paie une seule zakat quand il vend (Al-Muwaṭṭa' 17, 19).
+- Le bénéfice suit le capital (Al-Muwaṭṭa' 17, 7) ; on rembourse ses dettes avant la zakat (Al-Muwaṭṭa' 17, 16).
+- Les actions et les immeubles loués suivent les résolutions n° 2, 28 et 121 de l'Académie du fiqh.
 
 ---
 
-## 📚 Sources
+## 📝 Invocation de Clôture
 
-1. Al-Muwatta de l'Imam Malik
-2. Al-Mudawwana de l'Imam Malik
-3. Mukhtasar Khalil
-4. Sunan Ad-Daraqutni
-5. Al-Sunan Al-Kubra d'Al-Bayhaqi
-6. Bidayat Al-Mujtahid d'Ibn Rushd
-7. Fiqh Az-Zakat d'Al-Qaradawi
+> **﴿ الَّذِينَ يُنْفِقُونَ أَمْوَالَهُمْ بِاللَّيْلِ وَالنَّهَارِ سِرًّا وَعَلَانِيَةً فَلَهُمْ أَجْرُهُمْ عِنْدَ رَبِّهِمْ وَلَا خَوْفٌ عَلَيْهِمْ وَلَا هُمْ يَحْزَنُونَ ﴾**
+> *« Ceux qui, de nuit et de jour, en secret et ouvertement, dépensent leurs biens (dans les bonnes œuvres), ont leur salaire auprès de leur Seigneur. Ils n'ont rien à craindre et ils ne seront point affligés. »* — [Al-Baqara : 274]
 `;

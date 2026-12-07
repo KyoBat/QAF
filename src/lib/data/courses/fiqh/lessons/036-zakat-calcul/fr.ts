@@ -1,326 +1,199 @@
 /**
  * Fiqh - Leçon 036 : Calcul Pratique de la Zakat (حساب الزكاة العملي)
- * Contenu en Français - Approche Multi-Madhhab (Priorité Maliki)
+ * Contenu en Français - version vérifiée (sources : Coran, Bukhari, Muwatta, Académie du fiqh)
  */
 
-export const content = `# Calcul Pratique de la Zakat (حساب الزكاة العملي)
+export const content = `# 📜 حِسَابُ الزَّكَاةِ — Calculer sa Zakat, pas à pas
 
-Cette leçon synthétise tout ce que nous avons appris sur la Zakat en fournissant une méthode pratique de calcul étape par étape. Vous y trouverez des exemples concrets et des outils pour calculer votre Zakat annuelle.
-
-> Le Prophète ﷺ a dit : **« Ce qui est en deçà de 5 awaq (d'argent), il n'y a pas de Zakat. »** — Al-Bukhari (1447)
-
----
-
-## 1. Récapitulatif des Nisabs
-
-### 📋 Tableau des Nisabs par Type de Richesse
-
-| Type de Richesse | Nisab | Équivalent Moderne | Taux |
-|------------------|-------|-------------------|------|
-| **Or** | 20 mithqal | **85 grammes** | 2,5% |
-| **Argent** | 200 dirhams | **595 grammes** | 2,5% |
-| **Monnaie/Épargne** | Équivalent or ou argent | Valeur de 85g d'or | 2,5% |
-| **Commerce** | Équivalent or ou argent | Valeur de 85g d'or | 2,5% |
-| **Produits agricoles** | 5 awsuq | **653 kg** | 5% ou 10% |
-| **Chameaux** | 5 têtes | — | Variable |
-| **Bovins** | 30 têtes | — | Variable |
-| **Ovins/Caprins** | 40 têtes | — | Variable |
+> **« هَذَا شَهْرُ زَكَاتِكُمْ فَمَنْ كَانَ عَلَيْهِ دَيْنٌ فَلْيُؤَدِّ دَيْنَهُ حَتَّى تَحْصُلَ أَمْوَالُكُمْ فَتُؤَدُّونَ مِنْهُ الزَّكَاةَ »**
+> *« Voici le mois de votre zakat. Que celui qui a une dette la rembourse, afin que vos biens soient nets, et vous en paierez la zakat. »* — 'Uthmān ibn 'Affān (Al-Muwaṭṭa' 17, 16)
 
 ---
 
-## 2. Déterminer la Valeur du Nisab
+## 📜 Textes Fondateurs (النصوص الأساسية)
 
-### 📌 Méthode de Calcul
+### Le Coran
 
-| Étape | Action |
-|-------|--------|
-| 1 | Vérifier le **prix actuel de l'or** (24 carats) |
-| 2 | Multiplier par **85 grammes** |
-| 3 | Résultat = **Nisab en monnaie locale** |
-
-### 📋 Exemple de Calcul du Nisab
-
-| Donnée | Valeur |
-|--------|--------|
-| Prix de l'or (24k) | 70 €/gramme |
-| Nisab en or | 85 grammes |
-| **Nisab en euros** | **85 × 70 = 5 950 €** |
-
-> ⚠️ Le prix de l'or fluctue. Consultez le cours du jour pour un calcul précis.
-
-### 📌 Quel Nisab Utiliser ?
-
-| École | Recommandation |
-|-------|---------------|
-| 🟡 **Maliki** | Le plus favorable aux pauvres (généralement l'**argent**) |
-| Pratique moderne | L'or est plus stable et couramment utilisé |
+> **﴿ خُذْ مِنْ أَمْوَالِهِمْ صَدَقَةً تُطَهِّرُهُمْ وَتُزَكِّيهِمْ بِهَا ﴾**
+> *« Prélève de leurs biens une Sadaqa par laquelle tu les purifies et les bénis. »*
+> — At-Tawba : 103
 
 ---
 
-## 3. Étapes du Calcul de la Zakat
+### La Sunnah et Mālik
 
-### 📋 Processus en 7 Étapes
+> Dans la lettre d'**Abū Bakr**, sur la zakat prescrite par le Messager d'Allah ﷺ :
+> **« وَفِي الرِّقَةِ رُبْعُ الْعُشْرِ »**
+> *« Dans l'argent, le quart du dixième. »*
+> — Al-Bukhari (1454)
 
-| # | Étape | Description |
-|---|-------|-------------|
-| 1 | **Choisir une date** | Fixer une date anniversaire (ex: 1er Ramadan) |
-| 2 | **Inventorier** | Lister tous les biens zakatables |
-| 3 | **Évaluer** | Calculer la valeur totale |
-| 4 | **Soustraire les dettes** | Dettes exigibles (selon école) |
-| 5 | **Vérifier le Nisab** | Total ≥ Nisab ? |
-| 6 | **Calculer 2,5%** | Total × 0,025 |
-| 7 | **Distribuer** | Aux 8 catégories de bénéficiaires |
+> **Mālik**, sur le marchand dont l'argent est pris dans les marchandises :
+> **« فَإِنَّهُ يَجْعَلُ لَهُ شَهْرًا مِنَ السَّنَةِ يُقَوِّمُ فِيهِ مَا كَانَ عِنْدَهُ مِنْ عَرْضٍ لِلتِّجَارَةِ وَيُحْصِي فِيهِ مَا كَانَ عِنْدَهُ مِنْ نَقْدٍ أَوْ عَيْنٍ فَإِذَا بَلَغَ ذَلِكَ كُلُّهُ مَا تَجِبُ فِيهِ الزَّكَاةُ فَإِنَّهُ يُزَكِّيهِ »**
+> *« Il se fixe un mois dans l'année où il évalue les marchandises qu'il a pour le commerce et compte l'argent qu'il a en main ; si le tout atteint le nisab, il en paie la zakat. »*
+> — Al-Muwaṭṭa' 17, 19
 
 ---
 
-## 4. Les Biens Zakatables
+## 📚 Explication Détaillée (الشرح المفصل)
 
-### 📋 Ce Qui Est Inclus
+### 🔷 Récapitulatif : seuils et taux
 
-| Catégorie | Exemples | Inclusion |
-|-----------|----------|-----------|
-| **Liquidités** | Espèces, comptes bancaires | ✅ Oui |
-| **Or & Argent** | Bijoux non portés, lingots | ✅ Oui |
-| **Épargne** | Livrets, assurance-vie | ✅ Oui |
-| **Actions** | Valeur de marché | ✅ Oui |
-| **Créances sûres** | Argent prêté récupérable | ✅ Oui |
-| **Marchandises** | Stock commercial | ✅ Oui |
-| **Crypto-monnaies** | Bitcoin, Ethereum, etc. | ✅ Oui |
+| Bien | Nisab | Ce qui est dû | Preuve |
+|------|-------|---------------|--------|
+| **Argent** | Cinq awāq (200 dirhams) | Le quart du dixième (2,5 %) | Al-Bukhari (1447, 1454) |
+| **Or** | Vingt dinars | Le quart du dixième | 🟡 Mālik (Al-Muwaṭṭa' 17, 7 ; 17, 11) |
+| **Billets, comptes** | Comme l'or et l'argent | Le quart du dixième | 🏛️ Résolutions n° 21 et 143 |
+| **Marchandises** | Leur valeur atteint le nisab | Le quart du dixième | 🟡 Mālik (Al-Muwaṭṭa' 17, 19) |
+| **Récoltes** | Cinq awsuq | Le dixième ou la moitié du dixième | Al-Bukhari (1459, 1483) |
+| **Chameaux** | Cinq | Selon la lettre d'Abū Bakr | Al-Bukhari (1454) |
+| **Bovins** | Trente | Leçon 032 | 🟡 Mālik (Al-Muwaṭṭa' 17, 23) |
+| **Ovins** | Quarante | Une bête de 40 à 120 | Al-Bukhari (1454) |
 
-### 📋 Ce Qui N'est PAS Inclus
+> ⚠️ Pour connaître la valeur du nisab en euros, demande à une personne de science : ce cours ne donne pas de conversion. Dans les exemples ci-dessous, le chiffre du nisab est **un chiffre d'exemple**.
 
-| Catégorie | Exemples | Raison |
-|-----------|----------|--------|
-| **Résidence principale** | Maison d'habitation | Usage personnel |
-| **Véhicule personnel** | Voiture familiale | Usage personnel |
-| **Mobilier** | Meubles, électroménager | Usage personnel |
-| **Outils de travail** | Ordinateur pro, machines | Moyens de production |
-| **Bijoux portés** | Bijoux d'usage quotidien | Usage (Maliki) |
-| **Dettes irrécouvrables** | Créances douteuses | Non récupérables |
+### 🔷 Les étapes
 
----
+| # | Étape | Preuve |
+|---|-------|--------|
+| 1 | **Fixer son mois de zakat** | 'Uthmān : « Voici le mois de votre zakat » (Al-Muwaṭṭa' 17, 16) ; le marchand se fixe un mois (Al-Muwaṭṭa' 17, 19) |
+| 2 | **Rembourser ses dettes ou les compter** | 'Uthmān (Al-Muwaṭṭa' 17, 16) ; 🟡 Mālik (Al-Muwaṭṭa' 17, 18) |
+| 3 | **Faire la liste de ses biens soumis à la zakat** | Voir le tableau suivant |
+| 4 | **Vérifier le nisab et l'année** | Al-Bukhari (1447) ; Ibn 'Umar (Al-Muwaṭṭa' 17, 6) |
+| 5 | **Calculer le quart du dixième** | Al-Bukhari (1454) : diviser par 40 |
+| 6 | **Donner aux bénéficiaires, sans tarder** | At-Tawba : 60 ; 🏛️ résolution n° 165 |
 
-## 5. Formulaire de Calcul
+### 🔷 Ce que l'on compte
 
-### 📋 Fiche de Calcul de la Zakat
+| Bien | Règle | Preuve |
+|------|-------|--------|
+| **Argent liquide, comptes courants** | Compté | 🏛️ Résolutions n° 21 et 143 |
+| **Comptes de placement, même bloqués** | Comptés, avec leurs profits | 🏛️ Résolution n° 143 |
+| **Or et argent qu'on ne porte pas** | Comptés, au poids | 🟡 Al-Muwaṭṭa' 17, 11 |
+| **Marchandises** | À leur valeur, au mois fixé | 🟡 Al-Muwaṭṭa' 17, 19 |
+| **Actions** | Selon qu'elles sont gardées pour la revente ou pour les dividendes | 🏛️ Résolutions n° 28 et 121 |
+| **Loyers encaissés** | Après une année depuis leur encaissement | 🟡 Al-Muwaṭṭa' 17, 7 ; 🏛️ résolution n° 2 |
+| **Créance reçue** | Chez Mālik, une seule zakat quand on la reçoit | 🟡 Al-Muwaṭṭa' 17, 18 ; 🏛️ résolution n° 1 (leçon 029) |
 
-| # | Catégorie | Montant (€) |
-|---|-----------|-------------|
-| **A. LIQUIDITÉS** | | |
-| A1 | Espèces en main | _________ |
-| A2 | Compte courant | _________ |
-| A3 | Compte épargne | _________ |
-| A4 | Autres dépôts | _________ |
-| | **Sous-total A** | _________ |
-| **B. OR & ARGENT** | | |
-| B1 | Or (valeur marchande) | _________ |
-| B2 | Argent (valeur marchande) | _________ |
-| | **Sous-total B** | _________ |
-| **C. INVESTISSEMENTS** | | |
-| C1 | Actions (valeur marché) | _________ |
-| C2 | Fonds communs | _________ |
-| C3 | Crypto-monnaies | _________ |
-| C4 | Autres placements | _________ |
-| | **Sous-total C** | _________ |
-| **D. COMMERCE** | | |
-| D1 | Stock de marchandises | _________ |
-| D2 | Créances clients | _________ |
-| D3 | Trésorerie commerciale | _________ |
-| | **Sous-total D** | _________ |
-| **E. CRÉANCES** | | |
-| E1 | Prêts récupérables | _________ |
-| | **Sous-total E** | _________ |
-| | **TOTAL ACTIF (A+B+C+D+E)** | _________ |
-| **F. DETTES** | | |
-| F1 | Dettes exigibles | _________ |
-| | **Sous-total F** | _________ |
-| | **ASSIETTE ZAKAT (Total - F)** | _________ |
-| | **NISAB (85g or)** | _________ |
-| | ✅ Assiette ≥ Nisab ? | Oui / Non |
-| | **ZAKAT DUE (2,5%)** | _________ |
+### 🔷 Ce que l'on ne compte pas
+
+| Bien | Preuve |
+|------|--------|
+| **Bijoux portés** | 'Ā'isha et Ibn 'Umar (Al-Muwaṭṭa' 17, 10-11) |
+| **Les affaires que l'on garde chez soi** | 🟡 Mālik : les bijoux cassés qu'on veut réparer pour les porter sont comme les affaires que les gens ont chez eux : pas de zakat (Al-Muwaṭṭa' 17, 11) |
+| **Sa monture** | « Pas de sadaqa pour le musulman sur son cheval ni sur son esclave » (Al-Bukhari 1463) |
+| **L'immeuble loué lui-même** | 🏛️ Résolution n° 2 |
+| **L'indemnité de fin de carrière pas encore versée** | 🏛️ Résolution n° 143 |
 
 ---
 
-## 6. Exemples Pratiques
+## 🧮 Exemples de Calcul
 
-### 📋 Exemple 1 : Salarié avec Épargne
+> Dans ces exemples, on suppose que **le nisab vaut 6 000 €**. C'est un chiffre d'exemple, pas une valeur réelle.
+
+### 📋 Exemple 1 : Ahmed, salarié
+
+Toutes ces sommes sont chez Ahmed depuis plus d'un an. Il doit 2 000 € à son frère et n'a pas d'autres biens que ceux-ci.
 
 | Élément | Montant |
 |---------|---------|
 | Compte courant | 3 000 € |
-| Livret A | 15 000 € |
-| Assurance-vie | 8 000 € |
-| Or (bijoux non portés) | 2 000 € |
-| **Total Actif** | **28 000 €** |
-| Crédit consommation (mensualités dues) | - 500 € |
-| **Assiette Zakat** | **27 500 €** |
-| Nisab (85g × 70€) | 5 950 € |
-| ✅ 27 500 ≥ 5 950 | **Zakat obligatoire** |
-| **Zakat Due (2,5%)** | **687,50 €** |
+| Livret d'épargne | 15 000 € |
+| Bracelet en or qu'il garde sans le porter | 2 000 € |
+| **Total** | **20 000 €** |
+| Dette envers son frère | − 2 000 € |
+| **Reste** | **18 000 €** |
+| Au-dessus du nisab d'exemple (6 000 €) ? | ✅ Oui |
+| **Zakat : 18 000 ÷ 40** | **450 €** |
 
-### 📋 Exemple 2 : Commerçant
+— Dette : 'Uthmān (Al-Muwaṭṭa' 17, 16) et Mālik (Al-Muwaṭṭa' 17, 18) ; or non porté : Al-Muwaṭṭa' 17, 11.
+
+### 📋 Exemple 2 : Karim, épicier
+
+Au mois qu'il s'est fixé, Karim évalue son stock et compte son argent. Il n'a pas de dettes.
 
 | Élément | Montant |
 |---------|---------|
-| Compte pro | 5 000 € |
-| Stock marchandises | 25 000 € |
-| Créances clients | 8 000 € |
-| Compte personnel | 4 000 € |
-| **Total Actif** | **42 000 €** |
-| Dettes fournisseurs | - 12 000 € |
-| **Assiette Zakat** | **30 000 €** |
-| Nisab (85g × 70€) | 5 950 € |
-| ✅ 30 000 ≥ 5 950 | **Zakat obligatoire** |
-| **Zakat Due (2,5%)** | **750 €** |
+| Stock évalué | 25 000 € |
+| Caisse et compte professionnel | 5 000 € |
+| **Total** | **30 000 €** |
+| Au-dessus du nisab d'exemple (6 000 €) ? | ✅ Oui |
+| **Zakat : 30 000 ÷ 40** | **750 €** |
 
-### 📋 Exemple 3 : Agriculteur (Récolte de Blé)
+— 🟡 Mālik : il évalue ses marchandises et compte son argent ; si le tout atteint le nisab, il paie (Al-Muwaṭṭa' 17, 19).
 
-| Élément | Quantité |
-|---------|----------|
-| Récolte de blé | 2 000 kg |
-| Nisab (5 awsuq) | 653 kg |
-| ✅ 2 000 ≥ 653 | **Zakat obligatoire** |
-| Mode d'irrigation | Pluie (naturelle) |
-| Taux applicable | 10% |
-| **Zakat Due** | **200 kg de blé** |
+### 📋 Exemple 3 : Hassan, agriculteur
+
+| Élément | Valeur |
+|---------|--------|
+| Récolte de blé, nettoyée | au-dessus de cinq awsuq |
+| Arrosage | Pluie |
+| Taux | Le dixième |
+| **Zakat** | **Un dixième du blé** |
+
+— Al-Bukhari (1483) ; Al-Muwaṭṭa' 17, 32. Pas d'année à attendre : *« le jour de la récolte »* (Al-An'am : 141).
 
 ---
 
-## 7. Cas Particuliers
+## 📝 Fiche de calcul
 
-### 📋 Dettes : Sont-elles Déductibles ?
-
-| Type de Bien | Déduction des Dettes (Maliki) |
-|--------------|------------------------------|
-| **Or/Argent/Monnaie** | **Oui** (sauf si d'autres biens couvrent la dette) |
-| **Commerce** | **Oui** |
-| **Bétail/Agriculture** | **Non** (biens apparents) |
-
-### 📋 Bijoux en Or
-
-| Situation | Zakat ? (Maliki) |
-|-----------|------------------|
-| Portés régulièrement | ❌ Non |
-| Stockés sans usage | ✅ Oui |
-| Pour revente | ✅ Oui (commerce) |
-| Quantité excessive | ✅ Oui (sur l'excès) |
-
-### 📋 Immobilier
-
-| Type | Zakat ? |
-|------|---------|
-| Résidence principale | ❌ Non |
-| Terrain pour revente | ✅ Oui (valeur × 2,5%) |
-| Immeuble locatif | ❌ Non (mais loyers épargnés : oui) |
-| Appartement pour revente | ✅ Oui (commerce) |
+| # | Élément | Montant |
+|---|---------|---------|
+| **A** | Argent liquide et comptes courants | _________ |
+| **B** | Comptes de placement et livrets | _________ |
+| **C** | Or et argent qu'on ne porte pas | _________ |
+| **D** | Marchandises, à leur valeur | _________ |
+| **E** | Actions (selon les résolutions n° 28 et 121) | _________ |
+| **F** | Loyers et créances reçus, selon leurs règles | _________ |
+| | **Total (A à F)** | _________ |
+| **G** | Dettes à rembourser | _________ |
+| | **Reste (Total − G)** | _________ |
+| | Le reste atteint-il le nisab ? | Oui / Non |
+| | **Zakat : Reste ÷ 40** | _________ |
 
 ---
 
-## 8. Calendrier de la Zakat
+## ⚠️ Erreurs à éviter
 
-### 📌 Fixer une Date Anniversaire
-
-| Méthode | Avantage |
-|---------|----------|
-| **1er Ramadan** | Facile à retenir, spirituellement significatif |
-| **1er Muharram** | Début de l'année islamique |
-| **Date d'atteinte du Nisab** | Techniquement correcte |
-
-### 📋 Suivi Annuel
-
-| Action | Fréquence |
-|--------|-----------|
-| Noter la date anniversaire | Une fois |
-| Mettre à jour l'inventaire | Annuellement |
-| Vérifier le cours de l'or | Le jour du calcul |
-| Calculer et payer | Le jour anniversaire |
+| Erreur | Correction | Preuve |
+|--------|------------|--------|
+| Oublier un compte | Additionner tout ce qui est dispersé | 🟡 Al-Muwaṭṭa' 17, 23 |
+| Compter les bijoux que l'on porte | Ils ne doivent pas de zakat | Al-Muwaṭṭa' 17, 10-11 |
+| Payer la zakat d'un même bien deux fois dans l'année | Une seule zakat par an | 🟡 Al-Muwaṭṭa' 17, 19 |
+| Donner à quelqu'un de robuste qui peut travailler | Il n'a pas de part | Abū Dāwūd (1633) |
+| Racheter ce qu'on a donné | « Ne reviens pas sur ton aumône » | Al-Bukhari (1490) |
 
 ---
 
-## 9. Paiement de la Zakat
+## 📌 Questions que ce cours ne tranche pas
 
-### 📋 Options de Paiement
-
-| Option | Validité |
-|--------|----------|
-| **Directement aux pauvres** | ✅ Préféré |
-| **Via une organisation** | ✅ Permis (si fiable) |
-| **En avance** | ✅ Permis (max 2 ans selon certains) |
-| **En retard** | ⚠️ Péché, mais reste dû |
-
-### 📋 Où Distribuer ?
-
-| Priorité | Destination |
-|----------|-------------|
-| 1 | **Localement** (famille éloignée pauvre, voisins) |
-| 2 | **Région** |
-| 3 | **Pays musulmans en détresse** |
+> Pour ces questions, ce cours n'a pas retenu de texte ou de résolution qui tranche ; demande à une personne de science :
+> - la valeur du nisab en euros, et s'il faut évaluer les billets sur l'or ou sur l'argent ;
+> - le versement de la zakat avant la fin de l'année ;
+> - les cryptomonnaies : l'Académie du fiqh (résolution n° 237, 24ᵉ session, Dubaï, 2019) a demandé que leur question soit encore étudiée ;
+> - la zakat donnée à ses propres parents ou enfants.
 
 ---
 
-## 10. Erreurs à Éviter
+## ❓ Questions d'auto-évaluation
 
-### ❌ Erreurs Courantes
-
-| Erreur | Correction |
-|--------|------------|
-| Oublier de compter certains comptes | Inventorier TOUS les avoirs |
-| Sous-estimer la valeur du stock | Évaluer au prix de vente |
-| Payer avant le Hawl | Attendre 1 an lunaire (sauf avance) |
-| Donner à la famille proche | Donner aux pauvres NON à charge |
-| Considérer les impôts comme Zakat | Zakat ≠ Impôts |
-| Utiliser pour projets personnels | Donner aux 8 catégories uniquement |
+1. Que disait 'Uthmān au mois de la zakat ?
+2. Comment le marchand calcule-t-il sa zakat chez Mālik ?
+3. Que compte-t-on, et que ne compte-t-on pas ?
+4. Comment calcule-t-on le quart du dixième ?
 
 ---
 
-## 🎯 Checklist Finale
+## 📝 Résumé de la leçon
 
-| # | Action | ✓ |
-|---|--------|---|
-| 1 | Date anniversaire fixée | ☐ |
-| 2 | Inventaire complet des biens | ☐ |
-| 3 | Évaluation au prix du jour | ☐ |
-| 4 | Nisab vérifié (cours de l'or) | ☐ |
-| 5 | Dettes déduites (si applicable) | ☐ |
-| 6 | Calcul de 2,5% effectué | ☐ |
-| 7 | Bénéficiaires identifiés | ☐ |
-| 8 | Zakat distribuée | ☐ |
-| 9 | Reçu/preuve conservé | ☐ |
-| 10 | Prochaine date notée | ☐ |
+- On fixe son mois de zakat et l'on rembourse ou l'on compte ses dettes (Al-Muwaṭṭa' 17, 16 ; 17, 18 ; 17, 19).
+- On additionne l'argent, les comptes, l'or et l'argent non portés, les marchandises et les actions ; on laisse de côté les bijoux portés et ce qu'on utilise.
+- Si le reste atteint le nisab, on en donne le quart du dixième, soit un quarantième (Al-Bukhari 1454).
+- On la donne aux bénéficiaires, sans tarder (At-Tawba : 60 ; résolution n° 165).
 
 ---
 
-## 📋 Formule Récapitulative
+## 📝 Invocation de Clôture
 
-\`\`\`
-ZAKAT = (Actifs Zakatables - Dettes*) × 2,5%
-
-Si le total ≥ Nisab (valeur de 85g d'or)
-
-*Déduction des dettes selon l'école et le type de bien
-\`\`\`
-
----
-
-## 📱 Outils Numériques
-
-### Applications Recommandées
-
-| Outil | Usage |
-|-------|-------|
-| **Calculateurs en ligne** | islamicfinder.org, zakatcalculator.com |
-| **Apps mobiles** | Zakat Calculator (iOS/Android) |
-| **Tableurs** | Excel/Google Sheets personnalisé |
-
----
-
-## 📚 Sources
-
-1. Sahih Al-Bukhari, Hadith no. 1447
-2. Al-Muwatta de l'Imam Malik
-3. Al-Mudawwana de l'Imam Malik
-4. Mukhtasar Khalil
-5. Ash-Sharh Al-Kabir d'Ad-Dardir
-6. Fiqh Az-Zakat d'Al-Qaradawi
-7. Resolutions de l'Académie Internationale du Fiqh
+> **﴿ إِنَّ الَّذِينَ آمَنُوا وَعَمِلُوا الصَّالِحَاتِ وَأَقَامُوا الصَّلَاةَ وَآتَوُا الزَّكَاةَ لَهُمْ أَجْرُهُمْ عِنْدَ رَبِّهِمْ وَلَا خَوْفٌ عَلَيْهِمْ وَلَا هُمْ يَحْزَنُونَ ﴾**
+> *« Ceux qui ont la foi, ont fait de bonnes œuvres, accompli la Salât et acquitté la Zakât auront certes leur récompense auprès de leur Seigneur. Pas de crainte pour eux, et ils ne seront point affligés. »* — [Al-Baqara : 277]
 `;

@@ -1,265 +1,207 @@
 /**
  * Fiqh - Leçon 028: مقدمة في الزكاة (Introduction à la Zakat)
- * Contenu en Français - Approche Multi-Madhhab (Priorité Maliki)
+ * Contenu en Français - version vérifiée (sources : Coran, Bukhari, Muslim, Muwatta)
  */
 
-export const content = `# Introduction à la Zakat (مقدمة في الزكاة)
+export const content = `# 📜 الزَّكَاةُ — Introduction à la Zakat
 
-La **Zakat** (الزكاة) est le troisième pilier de l'Islam, une obligation financière qui purifie les biens et les âmes. Elle représente le lien fondamental entre l'adoration d'Allah et la solidarité sociale, transformant la richesse en source de bénédiction.
-
-> Allah تعالى dit : **« Prélevez de leurs biens une aumône par laquelle vous les purifiez et les sanctifiez »** — At-Tawba : 103
-
-> Le Prophète ﷺ a dit : **« L'Islam est bâti sur cinq piliers : l'attestation qu'il n'y a de divinité qu'Allah et que Muhammad est Son messager, l'accomplissement de la prière, l'acquittement de la Zakat, le pèlerinage à la Maison et le jeûne du Ramadan »** — Al-Bukhari (8), Muslim (16)
+> **﴿ خُذْ مِنْ أَمْوَالِهِمْ صَدَقَةً تُطَهِّرُهُمْ وَتُزَكِّيهِمْ بِهَا ﴾**
+> *« Prélève de leurs biens une Sadaqa par laquelle tu les purifies et les bénis. »* — [At-Tawba : 103]
 
 ---
 
-## 1. Définition et Étymologie
+## 📜 Textes Fondateurs (النصوص الأساسية)
 
-### 📌 Sens linguistique (المعنى اللغوي)
+### Le Coran
 
-Le mot **Zakat** (زكاة) dérive de la racine arabe **ز ك و** qui porte plusieurs significations :
+> **﴿ وَأَقِيمُوا الصَّلَاةَ وَآتُوا الزَّكَاةَ وَارْكَعُوا مَعَ الرَّاكِعِينَ ﴾**
+> *« Et accomplissez la Salât, et acquittez la Zakât, et inclinez-vous avec ceux qui s'inclinent. »*
+> — Al-Baqara : 43
 
-| Sens | Arabe | Explication |
-|------|-------|-------------|
-| **Purification** | التطهير | Purifier les biens de toute souillure |
-| **Croissance** | النماء | Faire croître les biens et les bénédictions |
-| **Bénédiction** | البركة | Attirer la baraka sur la richesse |
-| **Éloge** | المدح | Le donneur est loué par Allah |
-
-> Allah تعالى dit : **« Prends de leurs biens une aumône qui les purifie (تُطَهِّرُهُمْ) et les sanctifie (تُزَكِّيهِم) »** — At-Tawba : 103
-
-### 📌 Sens terminologique (المعنى الاصطلاحي)
-
-| Élément | Définition |
-|---------|------------|
-| **Définition** | Un droit obligatoire prélevé sur des biens spécifiques, selon des conditions précises, au profit de catégories déterminées |
-| **Nature** | Obligation financière, pilier de l'Islam |
-| **Bénéficiaires** | 8 catégories définies par le Coran (الأصناف الثمانية) |
+> **﴿ وَالَّذِينَ يَكْنِزُونَ الذَّهَبَ وَالْفِضَّةَ وَلَا يُنْفِقُونَهَا فِي سَبِيلِ اللَّهِ فَبَشِّرْهُمْ بِعَذَابٍ أَلِيمٍ ﴾**
+> *« A ceux qui thésaurisent l'or et l'argent et ne les dépensent pas dans le sentier d'Allah, annonce un châtiment douloureux. »*
+> — At-Tawba : 34
 
 ---
 
-## 2. Statut Juridique (الحكم الشرعي)
+### La Sunnah
 
-### 📌 Obligation absolue (فرض عين)
+> عَنِ **ابْنِ عُمَرَ** رَضِيَ اللهُ عَنْهُمَا قَالَ: قَالَ رَسُولُ اللهِ ﷺ:
+> **« بُنِيَ الإِسْلاَمُ عَلَى خَمْسٍ شَهَادَةِ أَنْ لاَ إِلَهَ إِلاَّ اللَّهُ وَأَنَّ مُحَمَّدًا رَسُولُ اللَّهِ، وَإِقَامِ الصَّلاَةِ، وَإِيتَاءِ الزَّكَاةِ، وَالْحَجِّ، وَصَوْمِ رَمَضَانَ »**
+> *« L'islam est bâti sur cinq : l'attestation qu'il n'y a de divinité qu'Allah et que Muhammad est le Messager d'Allah, l'accomplissement de la prière, l'acquittement de la zakat, le pèlerinage et le jeûne de Ramadan. »*
+> — Al-Bukhari (8), Muslim (16)
 
-La Zakat est une **obligation individuelle** (فرض عين) sur tout musulman remplissant les conditions. C'est un des **cinq piliers de l'Islam**.
+> عَنِ **ابْنِ عَبَّاسٍ** رَضِيَ اللهُ عَنْهُمَا أَنَّ النَّبِيَّ ﷺ بَعَثَ مُعَاذًا إِلَى الْيَمَنِ فَقَالَ:
+> **« فَأَعْلِمْهُمْ أَنَّ اللَّهَ افْتَرَضَ عَلَيْهِمْ صَدَقَةً فِي أَمْوَالِهِمْ، تُؤْخَذُ مِنْ أَغْنِيَائِهِمْ وَتُرَدُّ عَلَى فُقَرَائِهِمْ »**
+> *En envoyant Mu'adh au Yémen, le Prophète ﷺ lui dit, après l'attestation de foi et la prière : « Informe-les qu'Allah leur a prescrit une aumône sur leurs biens, prise de leurs riches et rendue à leurs pauvres. »*
+> — Al-Bukhari (1395), Muslim (19)
 
-| Type d'obligation | Preuve |
-|-------------------|--------|
-| **Pilier de l'Islam** | Hadith des 5 piliers (Al-Bukhari, Muslim) |
-| **Obligation coranique** | Plus de 30 versets associent Salat et Zakat |
-| **Consensus (Ijma')** | Unanimité des savants de toutes les époques |
-
-### 📌 Preuves du Coran
-
-> **« Accomplissez la prière et acquittez-vous de la Zakat »** — Al-Baqarah : 43
-> 
-> La zakat est associée à la prière **environ 30 fois** dans le Coran, démontrant l'importance capitale de la Zakat.
-
-> **« Ceux qui thésaurisent l'or et l'argent et ne les dépensent pas dans le sentier d'Allah, annonce-leur un châtiment douloureux. Le jour où ces trésors seront portés à incandescence dans le feu de l'Enfer et qu'ils en seront marqués au front, aux flancs et au dos... »** — At-Tawba : 34-35
-
-### 📌 Preuves de la Sunna
-
-> Le Prophète ﷺ a dit à Mu'adh ibn Jabal رضي الله عنه quand il l'envoya au Yémen : **« Informe-les qu'Allah leur a prescrit une aumône (Zakat) prélevée sur leurs riches et redistribuée à leurs pauvres »** — Al-Bukhari (1395), Muslim (19)
-
-> Le Prophète ﷺ a dit : **« Celui qui possède de l'or ou de l'argent et n'en paie pas le droit (la Zakat), le Jour de la Résurrection on lui fera des plaques de feu avec lesquelles on lui brûlera les flancs, le front et le dos. Chaque fois qu'elles refroidiront, on recommencera, durant un jour dont la durée est de cinquante mille ans, jusqu'à ce que le jugement soit prononcé entre les serviteurs »** — Muslim (987)
-
-### 📌 Consensus des savants (الإجماع)
-
-Les savants sont **unanimes** sur l'obligation de la Zakat depuis l'époque des Compagnons رضي الله عنهم. Celui qui nie son obligation tout en connaissant les preuves est considéré comme **apostat** (كافر) par consensus.
-
-> Abu Bakr As-Siddiq رضي الله عنه a dit lors des guerres de la Ridda : **« Par Allah ! Je combattrai quiconque distingue entre la prière et la Zakat. Car la Zakat est le droit dû sur les biens. Par Allah ! S'ils me refusent une chevrette (une corde de chameau, dans la version de Muslim) qu'ils payaient au Messager d'Allah ﷺ, je les combattrai pour cela »** — Al-Bukhari (1400), Muslim (20)
+> Après la mort du Prophète ﷺ, des tribus refusèrent la zakat. **Abū Bakr** رَضِيَ اللهُ عَنْهُ dit :
+> **« وَاللَّهِ لأُقَاتِلَنَّ مَنْ فَرَّقَ بَيْنَ الصَّلاَةِ وَالزَّكَاةِ، فَإِنَّ الزَّكَاةَ حَقُّ الْمَالِ، وَاللَّهِ لَوْ مَنَعُونِي عَنَاقًا كَانُوا يُؤَدُّونَهَا إِلَى رَسُولِ اللَّهِ ﷺ لَقَاتَلْتُهُمْ عَلَى مَنْعِهَا. قَالَ عُمَرُ ـ رضى الله عنه ـ فَوَاللَّهِ مَا هُوَ إِلاَّ أَنْ قَدْ شَرَحَ اللَّهُ صَدْرَ أَبِي بَكْرٍ ـ رضى الله عنه ـ فَعَرَفْتُ أَنَّهُ الْحَقُّ »**
+> *« Par Allah ! Je combattrai quiconque sépare la prière de la zakat, car la zakat est le droit dû sur les biens. Par Allah ! S'ils me refusaient une chevrette qu'ils donnaient au Messager d'Allah ﷺ, je les combattrais pour ce refus. » 'Umar dit : « Je compris alors qu'Allah avait ouvert le cœur d'Abū Bakr, et je sus que c'était la vérité. »*
+> — Al-Bukhari (1400) ; Muslim (20) : « une corde de chameau »
 
 ---
 
-## 3. Sagesses et Bienfaits (حكم الزكاة وفوائدها)
+## 🔍 Analyse Linguistique (التحليل اللغوي)
 
-### 📋 Bienfaits spirituels
+### Tableau de vocabulaire
 
-| Bienfait | Description |
-|----------|-------------|
-| **Purification de l'âme** | Libère de l'avarice et de l'attachement aux biens |
-| **Gratitude envers Allah** | Reconnaissance pour Ses bienfaits |
-| **Expiation des péchés** | Efface les fautes mineures |
-| **Augmentation de la foi** | Renforce le lien avec Allah |
-
-> Le Prophète ﷺ a dit : **« La Sadaqa (aumône) est une preuve (de foi) »** — Muslim (223)
-
-### 📋 Bienfaits sociaux
-
-| Bienfait | Description |
-|----------|-------------|
-| **Solidarité sociale** | Redistribution équitable des richesses |
-| **Réduction de la pauvreté** | Aide aux démunis et aux nécessiteux |
-| **Fraternité** | Renforce les liens entre musulmans |
-| **Purification de la société** | Réduit la jalousie et la rancœur |
-
-### 📋 Bienfaits économiques
-
-| Bienfait | Description |
-|----------|-------------|
-| **Circulation des richesses** | Évite la thésaurisation stérile |
-| **Bénédiction des biens** | Croissance et baraka |
-| **Stimulation économique** | L'argent circule dans la communauté |
-
-> Le Prophète ﷺ a dit : **« L'aumône n'a jamais diminué un bien »** — Muslim (2588)
+| Terme Arabe | Translittération | Racine | Sens dans les textes |
+|-------------|------------------|--------|---------------------|
+| **زَكَاة** | Zakat | ز-ك-و | Le verset l'associe à la purification : « tu les purifies (تُطَهِّرُهُمْ) et les bénis (تُزَكِّيهِمْ) » (At-Tawba : 103) |
+| **صَدَقَة** | Sadaqa | ص-د-ق | Aumône ; le Coran et la Sunna désignent aussi la zakat par ce mot (At-Tawba : 60 ; Al-Bukhari 1395) |
+| **نِصَاب** | Nisab | ن-ص-ب | Le seuil en dessous duquel il n'y a pas de zakat (Al-Bukhari 1447) |
+| **حَوْل** | Hawl | ح-و-ل | L'année qui doit s'écouler sur le bien (Al-Muwaṭṭa' 17, 6) |
+| **رُبُعُ الْعُشْرِ** | Rub' al-'ushr | — | Le quart du dixième, soit un quarantième (Al-Bukhari 1454) |
 
 ---
 
-## 4. Quand la Zakat a-t-elle été Prescrite ?
+## 📚 Explication Détaillée (الشرح المفصل)
 
-### 📌 Chronologie
+### 🔷 Un pilier de l'islam
 
-| Étape | Période | Détail |
-|-------|---------|--------|
-| **Principe général** | La Mecque | Mentions de la Zakat sans montants précis |
-| **Obligation détaillée** | **2ème année de l'Hégire** | Après le Ramadan, les Nisab et taux sont précisés |
-| **Application complète** | Médine | Le Prophète ﷺ envoyait des collecteurs |
+La zakat est l'un des cinq piliers sur lesquels l'islam est bâti (Al-Bukhari 8). Dans le Coran, elle accompagne la prière : *« accomplissez la Salât, et acquittez la Zakât »* (Al-Baqara : 43).
 
-### 📌 Preuve
+### 🔷 Le droit dû sur les biens
 
-> Ibn 'Umar رضي الله عنهما a dit : **« Le Messager d'Allah ﷺ a prescrit la Zakat Al-Fitr du Ramadan »** — Al-Bukhari (1503), Muslim (984)
+| Point | Preuve |
+|-------|--------|
+| **Un droit, pas un don libre** | Abū Bakr : « la zakat est le droit dû sur les biens » (Al-Bukhari 1400) |
+| **Prise chez les riches, rendue aux pauvres** | « prise de leurs riches et rendue à leurs pauvres » (Al-Bukhari 1395) |
+| 🟡 **Ce que disait Mālik** | « Chez nous, quiconque refuse une des obligations d'Allah, et que les musulmans ne peuvent la lui prendre, ils ont le devoir de le combattre jusqu'à la lui prendre » (Al-Muwaṭṭa' 17, 29) |
+| 🟡 **Pour les musulmans** | Mālik : la zakat a été imposée aux musulmans « pour les purifier et être rendue à leurs pauvres » ; elle n'est pas prise des gens du Livre (Al-Muwaṭṭa' 17, 42) |
 
-La Zakat sur les biens (Zakat Al-Mal) a été détaillée dans ses montants la **2ème année de l'Hégire**, au moment où l'État islamique se structurait à Médine.
+### 🔷 Ce que la zakat apporte
 
----
+| Bienfait | Preuve |
+|----------|--------|
+| **Elle purifie** | *« une Sadaqa par laquelle tu les purifies et les bénis »* (At-Tawba : 103) |
+| **Elle ne diminue pas le bien** | « Une aumône ne diminue en rien un bien » (Muslim 2588) |
+| **Elle est une preuve de foi** | « L'aumône est une preuve » (Muslim 223) |
+| **Allah la fait fructifier** | *« Allah anéantit l'intérêt usuraire et fait fructifier les aumônes »* (Al-Baqara : 276) |
+| **Allah l'accepte et la fait croître** | Celui qui donne l'équivalent d'une datte d'un gain licite, « Allah l'accepte de Sa main droite puis la fait croître pour son auteur, comme l'un de vous élève son poulain, jusqu'à ce qu'elle devienne comme une montagne » (Al-Bukhari 1410) |
+| **Les anges invoquent pour celui qui donne** | Chaque matin deux anges descendent ; l'un dit : « Ô Allah, donne à celui qui dépense une compensation », l'autre : « Ô Allah, donne à celui qui retient la ruine » (Al-Bukhari 1442, Muslim 1010) |
 
-## 5. Différence entre Zakat et Sadaqa
+### 🔷 Zakat et sadaqa
 
-### 📋 Tableau comparatif
+Le mot **sadaqa** désigne dans les textes la zakat obligatoire : *« Les Sadaqâts ne sont destinés que pour les pauvres, les indigents... C'est un décret d'Allah »* (At-Tawba : 60). La lettre d'Abū Bakr s'ouvre par : « Voici l'obligation de la sadaqa que le Messager d'Allah ﷺ a prescrite aux musulmans » (Al-Bukhari 1454).
 
-| Critère | Zakat (الزكاة) | Sadaqa (الصدقة) |
-|---------|---------------|-----------------|
-| **Statut** | **Obligatoire** (فرض) | Recommandée (مستحب) |
-| **Montant** | Fixé par la Charia (2.5%, 5%, 10%...) | Libre |
-| **Bénéficiaires** | 8 catégories précises | Toute personne |
-| **Timing** | Après le Hawl (année lunaire) | À tout moment |
-| **Biens concernés** | Catégories spécifiques | Tout bien |
-| **Nisab** | Seuil minimum requis | Aucun minimum |
+| | Zakat (aumône obligatoire) | Aumône volontaire |
+|---|----------------------------|-------------------|
+| **Statut** | Prescrite : « l'obligation de la sadaqa » (Al-Bukhari 1454) | Encouragée, même pour une datte (Al-Bukhari 1410) |
+| **Montant** | Fixé : le quart du dixième pour l'argent, des bêtes précises pour le bétail (Al-Bukhari 1454) | Libre |
+| **Seuil** | Pas de zakat en dessous du nisab (Al-Bukhari 1447) | Aucun seuil |
+| **Bénéficiaires** | Les huit catégories du verset (At-Tawba : 60) | Toute personne |
 
-### 📌 Relation entre les deux termes
+### 🔷 Sur quoi est-elle due ?
 
-Dans le Coran et la Sunna, le terme **Sadaqa** (صدقة) est parfois utilisé pour désigner la Zakat :
+🟡 Mālik : « La zakat n'est due que sur trois choses : les cultures, l'or et l'argent, et le bétail » (Al-Muwaṭṭa' 17, 3). Les marchandises se comptent par leur valeur en or ou en argent (Al-Muwaṭṭa' 17, 19).
 
-> **« Les aumônes (الصدقات) sont destinées aux pauvres, aux nécessiteux... »** — At-Tawba : 60
+| Bien | Ce qui est dû | Preuve |
+|------|---------------|--------|
+| **Or et argent** | Le quart du dixième (1/40) | « Dans l'argent, le quart du dixième » (Al-Bukhari 1454) |
+| **Marchandises** | Leur valeur, comme l'or et l'argent | 🟡 Mālik (Al-Muwaṭṭa' 17, 19) — leçon 031 |
+| **Bétail** | Des bêtes, selon le nombre | La lettre d'Abū Bakr (Al-Bukhari 1454) — leçon 032 |
+| **Récoltes** | Le dixième ou la moitié du dixième, selon l'arrosage | Al-Bukhari (1483) — leçon 033 |
+| **Trésor enfoui (rikāz)** | Le cinquième | « Dans le rikāz, le cinquième » (Al-Bukhari 1499) |
+| **Zakat al-Fitr** | Un sa' par personne | Al-Bukhari (1503) — leçon 034 |
 
-Ce verset parle de la Zakat obligatoire mais utilise le terme Sadaqat. Le contexte détermine le sens.
+### 🔷 Les conditions générales
 
----
+| Condition | Preuve |
+|-----------|--------|
+| **Être musulman** | L'ordre donné à Mu'adh : l'attestation de foi d'abord, puis la prière, puis la zakat (Al-Bukhari 1395) ; 🟡 Mālik (Al-Muwaṭṭa' 17, 42) |
+| **Atteindre le nisab** | « Pas de sadaqa en dessous de cinq awāq d'argent » (Al-Bukhari 1447) — leçon 029 |
+| **Le passage d'une année** | Ibn 'Umar : « Aucune zakat n'est due sur un bien avant qu'une année ne se soit écoulée sur lui » (Al-Muwaṭṭa' 17, 6) |
+| **Sauf pour les récoltes** | *« acquittez-en les droits le jour de la récolte »* (Al-An'am : 141) |
+| **Les biens des orphelins aussi** | Al-Qāsim : « 'Ā'isha s'occupait de moi et d'un de mes frères, orphelins dans sa maison, et elle prélevait la zakat sur nos biens » (Al-Muwaṭṭa' 17, 13) |
 
-## 6. Les Types de Zakat
+### 🔷 Celui qui ne l'acquitte pas
 
-### 📋 Classification
-
-| Type | Arabe | Description |
-|------|-------|-------------|
-| **Zakat Al-Mal** | زكاة المال | Zakat sur les biens (or, argent, commerce, bétail, récoltes) |
-| **Zakat Al-Fitr** | زكاة الفطر | Zakat de la rupture du jeûne (fin de Ramadan) |
-
-### 📌 Aperçu de Zakat Al-Mal
-
-| Catégorie de biens | Taux | Conditions |
-|--------------------|------|------------|
-| **Or et Argent** | 2.5% (ربع العشر) | Nisab + Hawl |
-| **Commerce** | 2.5% | Nisab + Hawl |
-| **Bétail** | Variable selon le nombre | Nisab + Hawl + pâturage libre |
-| **Récoltes** | 5% ou 10% | Selon l'irrigation |
-| **Trésors/Mines** | 20% (الخمس) | Dès l'extraction |
-
-### 📌 Aperçu de Zakat Al-Fitr
-
-| Élément | Règle |
-|---------|-------|
-| **Obligatoire sur** | Tout musulman ayant de quoi se nourrir le jour du 'Eid |
-| **Montant** | 1 Sa' (~2.5-3 kg) de nourriture locale |
-| **Timing** | Avant la prière du 'Eid Al-Fitr |
-| **Bénéficiaires** | Les pauvres et nécessiteux en priorité |
-
----
-
-## 7. Les Conditions Générales (شروط عامة)
-
-### 📋 Conditions d'obligation
-
-| # | Condition | Arabe | Explication |
-|---|-----------|-------|-------------|
-| 1 | **Islam** | الإسلام | Le non-musulman n'est pas redevable |
-| 2 | **Liberté** | الحرية | L'esclave ne possède pas (historique) |
-| 3 | **Propriété complète** | الملك التام | Posséder pleinement le bien |
-| 4 | **Atteinte du Nisab** | بلوغ النصاب | Seuil minimum de richesse |
-| 5 | **Passage du Hawl** | حولان الحول | Une année lunaire complète |
-| 6 | **Biens en croissance** | النماء | Biens susceptibles de croître |
-
-### 📊 Positions des écoles sur la condition de la raison ('Aql) et la puberté (Bulugh)
-
-| École | Zakat sur les biens de l'enfant/fou ? |
-|-------|---------------------------------------|
-| 🟡 **Maliki** | ✅ **Oui** — Le tuteur la paie de leurs biens |
-| 🟢 Hanafi | ❌ Non — Pas de Zakat sur leurs biens |
-| 🔵 Shafi'i | ✅ Oui — Le tuteur la paie |
-| 🟣 Hanbali | ✅ Oui — Le tuteur la paie |
-
-> 💡 **Position Malikite :** La Zakat est un droit des pauvres sur les biens. L'enfant et le fou possèdent des biens, donc la Zakat est due, et le tuteur (waliy) doit l'acquitter en leur nom.
+| Texte | Ce qu'il dit |
+|-------|--------------|
+| **At-Tawba : 34-35** | Ceux qui thésaurisent l'or et l'argent : *« le jour où (ces trésors) seront portés à l'incandescence dans le feu de l'Enfer et qu'ils en seront cautérisés, front, flancs et dos »* |
+| **Ce qu'est le « trésor »** | Ibn 'Umar, interrogé sur le kanz : « C'est le bien dont on n'acquitte pas la zakat » (Al-Muwaṭṭa' 17, 20) |
+| **Muslim (987)** | Le possesseur d'or ou d'argent qui n'en acquitte pas le droit : des plaques de feu, « durant un jour dont la durée est de cinquante mille ans » |
+| **Al-Bukhari (1403)** | Ses biens prendront la forme d'un serpent qui s'enroulera autour de son cou et lui dira : « Je suis ton bien, je suis ton trésor. » Puis le Prophète ﷺ récita Āl 'Imrān : 180 |
 
 ---
 
-## 8. Gravité du Refus de la Zakat
+## ⚖️ Points tirés des textes
 
-### ⚠️ Celui qui refuse de payer
-
-| Situation | Jugement |
-|-----------|----------|
-| **Nie l'obligation** | Apostasie (كفر) par consensus |
-| **Reconnaît mais refuse** | Pécheur grave (فاسق), on la prend de force |
-| **Refuse et combat** | On le combat (cf. Abu Bakr et les guerres de Ridda) |
-
-### 📌 Châtiment de l'au-delà
-
-> Le Prophète ﷺ a décrit le châtiment de celui qui ne paie pas la Zakat : **« Son or et son argent seront chauffés dans le feu de l'Enfer et on lui brûlera les flancs, le front et le dos... »** — Muslim (987)
-
-### 📌 Conséquences dans ce monde
-
-> Le Prophète ﷺ a dit : **« Aucun peuple ne refuse de payer la Zakat sans qu'Allah ne leur retienne la pluie. Et sans les animaux, il ne pleuvrait pas sur eux »** — Ibn Majah (4019), authentifié par Al-Albani
+1. **La zakat est un pilier :** l'islam est bâti sur cinq, dont l'acquittement de la zakat (Al-Bukhari 8).
+2. **C'est un droit des pauvres sur les biens des riches :** « prise de leurs riches et rendue à leurs pauvres » (Al-Bukhari 1395).
+3. **Elle purifie celui qui la donne :** *« une Sadaqa par laquelle tu les purifies et les bénis »* (At-Tawba : 103).
+4. **Elle ne diminue pas le bien :** « Une aumône ne diminue en rien un bien » (Muslim 2588).
 
 ---
 
-## 9. Erreurs Courantes à Éviter
+## 📌 Cas Pratiques
 
-### ❌ Ce qu'il ne faut pas faire
+### 👶 Cas 1 : Les biens d'un orphelin
 
-| Erreur | Correction |
-|--------|------------|
-| Confondre Zakat et Sadaqa | La Zakat est obligatoire avec des règles précises |
-| Donner la Zakat à ses parents/enfants | Interdite aux ascendants et descendants directs |
-| Retarder la Zakat après le Hawl | Elle est due immédiatement |
-| Calculer sans le Nisab | Vérifier d'abord qu'on atteint le seuil |
-| Donner à des non-bénéficiaires | Respecter les 8 catégories coraniques |
-| Considérer la Zakat comme un impôt | C'est une adoration ('ibada) avant tout |
+> **Situation** : Tu es le tuteur de ton neveu orphelin, qui a hérité d'une somme importante. Sa zakat est-elle due alors qu'il est enfant ?
 
----
+<details>
+<summary>📜 Voir la réponse</summary>
 
-## 🎯 Résumé
+Al-Qāsim ibn Muhammad : « 'Ā'isha s'occupait de moi et d'un de mes frères, orphelins dans sa maison, et elle prélevait la zakat sur nos biens. » — Al-Muwaṭṭa' 17, 13
 
-| Point | Règle |
-|-------|-------|
-| **Définition** | Droit obligatoire sur des biens spécifiques pour des bénéficiaires précis |
-| **Statut** | 3ème pilier de l'Islam, fard 'ayn |
-| **Preuves** | Coran (une trentaine de versets l'associant à la prière), Sunna, Ijma' |
-| **Sagesse** | Purification de l'âme, solidarité, baraka |
-| **Types** | Zakat Al-Mal (biens) + Zakat Al-Fitr (Ramadan) |
-| **Conditions** | Islam, propriété, Nisab, Hawl |
-| **Refus** | Péché grave, combat selon les cas |
+</details>
 
 ---
 
-## 📚 Sources
+### 💸 Cas 2 : « Si je donne, il me restera moins »
 
-1. Sahih Al-Bukhari, Livre de la Zakat, Hadiths n° 8, 1395, 1400, 1503
-2. Sahih Muslim, Livre de la Zakat, Hadiths n° 16, 19, 20, 223, 984, 987, 2588
-3. Sunan Ibn Majah, Hadith n° 4019
-4. Al-Mudawwana de l'Imam Malik
-5. Mukhtasar Khalil (Fiqh Maliki)
-6. Bidayat Al-Mujtahid d'Ibn Rushd
-7. Al-Mughni d'Ibn Qudama
-8. Fiqh Az-Zakat de Yusuf Al-Qaradawi
+> **Situation** : Ton ami hésite à payer sa zakat : il a peur de s'appauvrir.
+
+<details>
+<summary>📜 Voir la réponse</summary>
+
+Le Prophète ﷺ a dit : **« Une aumône ne diminue en rien un bien. »** — Muslim (2588)
+
+Et chaque matin, un ange dit : « Ô Allah, donne à celui qui dépense une compensation. » — Al-Bukhari (1442)
+
+</details>
+
+---
+
+### 🪙 Cas 3 : De l'or gardé dans un coffre
+
+> **Situation** : Un homme garde depuis des années des pièces d'or dans un coffre, sans en payer la zakat. Est-ce le « trésor » dont parle le verset ?
+
+<details>
+<summary>📜 Voir la réponse</summary>
+
+Ibn 'Umar, interrogé sur le trésor (kanz) : « C'est le bien dont on n'acquitte pas la zakat. » — Al-Muwaṭṭa' 17, 20
+
+Le verset menace ceux qui thésaurisent l'or et l'argent sans les dépenser dans le sentier d'Allah (At-Tawba : 34-35).
+
+</details>
+
+---
+
+## ❓ Questions d'auto-évaluation
+
+1. Quels sont les cinq piliers cités dans le hadith d'Ibn 'Umar ?
+2. Qu'a dit Abū Bakr à ceux qui séparaient la prière de la zakat ?
+3. Sur quelles trois choses Mālik dit-il que la zakat est due ?
+4. Qu'est-ce que le « trésor » (kanz) selon Ibn 'Umar ?
+
+---
+
+## 📝 Résumé de la leçon
+
+- La zakat est le troisième pilier cité dans le hadith d'Ibn 'Umar (Al-Bukhari 8) ; le Coran l'associe à la prière (Al-Baqara : 43).
+- Elle est prise des riches et rendue aux pauvres (Al-Bukhari 1395) ; Abū Bakr l'appelle « le droit dû sur les biens » (Al-Bukhari 1400).
+- Elle porte sur l'or et l'argent, les marchandises, le bétail et les récoltes, avec un seuil (nisab) et, sauf pour les récoltes, une année écoulée.
+- Celui qui thésaurise sans l'acquitter est menacé d'un châtiment sévère (At-Tawba : 34-35 ; Muslim 987).
+
+---
+
+## 📝 Invocation de Clôture
+
+> **﴿ إِنَّ الَّذِينَ آمَنُوا وَعَمِلُوا الصَّالِحَاتِ وَأَقَامُوا الصَّلَاةَ وَآتَوُا الزَّكَاةَ لَهُمْ أَجْرُهُمْ عِنْدَ رَبِّهِمْ وَلَا خَوْفٌ عَلَيْهِمْ وَلَا هُمْ يَحْزَنُونَ ﴾**
+> *« Ceux qui ont la foi, ont fait de bonnes œuvres, accompli la Salât et acquitté la Zakât auront certes leur récompense auprès de leur Seigneur. Pas de crainte pour eux, et ils ne seront point affligés. »* — [Al-Baqara : 277]
 `;

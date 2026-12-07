@@ -1,288 +1,196 @@
 /**
  * Fiqh - Leçon 034 : Zakat Al-Fitr (زكاة الفطر)
- * Contenu en Français - Approche Multi-Madhhab (Priorité Maliki)
+ * Contenu en Français - version vérifiée (sources : Coran, Bukhari, Muslim, Abu Dawud, Muwatta)
  */
 
-export const content = `# Zakat Al-Fitr (زكاة الفطر)
+export const content = `# 📜 زَكَاةُ الْفِطْرِ — La Zakat al-Fitr
 
-La Zakat Al-Fitr (صدقة الفطر) est une aumône obligatoire à la fin du mois de Ramadan. Elle purifie le jeûneur et nourrit les pauvres le jour de l'Aïd.
-
-> Ibn 'Umar رضي الله عنهما rapporte : **« Le Prophète ﷺ a prescrit la Zakat Al-Fitr : un sa' de dattes ou un sa' d'orge, pour l'esclave et l'homme libre, l'homme et la femme, le petit et le grand parmi les musulmans. Et il ordonna de l'acquitter avant la sortie des gens pour la prière (de l'Aïd). »** — Al-Bukhari (1503) et Muslim (984)
+> **« فَرَضَ رَسُولُ اللَّهِ ﷺ زَكَاةَ الْفِطْرِ طُهْرَةً لِلصَّائِمِ مِنَ اللَّغْوِ وَالرَّفَثِ وَطُعْمَةً لِلْمَسَاكِينِ »**
+> *« Le Messager d'Allah ﷺ a prescrit la zakat al-Fitr comme purification pour le jeûneur des paroles futiles et indécentes, et comme nourriture pour les pauvres. »* — Ibn 'Abbās (Abū Dāwūd 1609, jugé bon par tous les vérificateurs)
 
 ---
 
-## 1. Statut Juridique
+## 📜 Textes Fondateurs (النصوص الأساسية)
 
-### 📌 Obligation (الوجوب)
+### Le Coran
 
-| École | Statut |
+> **﴿ قَدْ أَفْلَحَ مَنْ تَزَكَّىٰ وَذَكَرَ اسْمَ رَبِّهِ فَصَلَّىٰ ﴾**
+> *« Réussit, certes, celui qui se purifie, et se rappelle le nom de son Seigneur, puis célèbre la Salât. »*
+> — Al-A'la : 14-15
+
+---
+
+### La Sunnah
+
+> عَنِ **ابْنِ عُمَرَ** رَضِيَ اللهُ عَنْهُمَا قَالَ:
+> **« فَرَضَ رَسُولُ اللَّهِ ﷺ زَكَاةَ الْفِطْرِ صَاعًا مِنْ تَمْرٍ، أَوْ صَاعًا مِنْ شَعِيرٍ عَلَى الْعَبْدِ وَالْحُرِّ، وَالذَّكَرِ وَالأُنْثَى، وَالصَّغِيرِ وَالْكَبِيرِ مِنَ الْمُسْلِمِينَ، وَأَمَرَ بِهَا أَنْ تُؤَدَّى قَبْلَ خُرُوجِ النَّاسِ إِلَى الصَّلاَةِ »**
+> *« Le Messager d'Allah ﷺ a prescrit la zakat al-Fitr : un sa' de dattes ou un sa' d'orge, pour l'esclave et le libre, l'homme et la femme, le petit et le grand parmi les musulmans ; et il ordonna de la donner avant que les gens ne sortent pour la prière. »*
+> — Al-Bukhari (1503) ; Muslim (984, 986)
+
+> عَنْ **أَبِي سَعِيدٍ الْخُدْرِيِّ** رَضِيَ اللهُ عَنْهُ قَالَ:
+> **« كُنَّا نُخْرِجُ فِي عَهْدِ رَسُولِ اللَّهِ ﷺ يَوْمَ الْفِطْرِ صَاعًا مِنْ طَعَامٍ. وَقَالَ أَبُو سَعِيدٍ وَكَانَ طَعَامَنَا الشَّعِيرُ وَالزَّبِيبُ وَالأَقِطُ وَالتَّمْرُ »**
+> *« Du temps du Messager d'Allah ﷺ, nous donnions le jour du Fitr un sa' de nourriture. » Et Abū Sa'īd dit : « Notre nourriture était l'orge, les raisins secs, le fromage séché et les dattes. »*
+> — Al-Bukhari (1510)
+
+> **Nāfi'** rapporte au sujet d'**Ibn 'Umar** :
+> **« فَكَانَ ابْنُ عُمَرَ ـ رضى الله عنهما ـ يُعْطِي التَّمْرَ، فَأَعْوَزَ أَهْلُ الْمَدِينَةِ مِنَ التَّمْرِ فَأَعْطَى شَعِيرًا، فَكَانَ ابْنُ عُمَرَ يُعْطِي عَنِ الصَّغِيرِ وَالْكَبِيرِ، حَتَّى إِنْ كَانَ يُعْطِي عَنْ بَنِيَّ، وَكَانَ ابْنُ عُمَرَ ـ رضى الله عنهما ـ يُعْطِيهَا الَّذِينَ يَقْبَلُونَهَا، وَكَانُوا يُعْطُونَ قَبْلَ الْفِطْرِ بِيَوْمٍ أَوْ يَوْمَيْنِ »**
+> *« Ibn 'Umar donnait des dattes ; une année, les dattes manquèrent à Médine et il donna de l'orge. Il la donnait pour le petit et le grand, au point qu'il la donnait pour mes fils. Il la remettait à ceux qui la recevaient, et on la donnait un jour ou deux avant le Fitr. »*
+> — Al-Bukhari (1511)
+
+---
+
+## 🔍 Analyse Linguistique (التحليل اللغوي)
+
+| Terme Arabe | Translittération | Sens dans les textes |
+|-------------|------------------|---------------------|
+| **الفِطْر** | Al-Fitr | La rupture du jeûne : la zakat « du Fitr de Ramadan » (Muslim 984) |
+| **صَاع** | Sa' | La mesure prescrite, au sa' du Prophète ﷺ (Al-Muwaṭṭa' 17, 50) |
+| **طُعْمَة** | Ṭu'ma | Nourriture : « une nourriture pour les pauvres » (Abū Dāwūd 1609) |
+| **أَقِط** | Aqiṭ | Fromage (lait caillé) séché (Al-Bukhari 1506) |
+
+---
+
+## 📚 Explication Détaillée (الشرح المفصل)
+
+### 🔷 Une obligation pour chacun
+
+| Point | Preuve |
 |-------|--------|
-| 🟡 **Maliki** | **Obligatoire** (واجب) |
-| 🟢 Hanafi | Obligatoire (واجب) |
-| 🔵 Shafi'i | Obligatoire (فرض) |
-| 🟣 Hanbali | Obligatoire (فرض) |
+| **Prescrite** | « Le Messager d'Allah ﷺ a prescrit (فَرَضَ) la zakat al-Fitr » (Al-Bukhari 1503) |
+| **Pour tous les musulmans** | « l'esclave et le libre, l'homme et la femme, le petit et le grand » (Al-Bukhari 1503) |
+| 🟡 **Nomades comme sédentaires** | Mālik : elle est due par les gens du désert comme par ceux des villages (Al-Muwaṭṭa' 17, 48) |
 
-### 📌 Sagesse de la Zakat Al-Fitr
+### 🔷 Pour qui la payer ?
 
-| Sagesse | Explication |
-|---------|-------------|
-| **Purification du jeûne** | Répare les manquements (paroles vaines, etc.) |
-| **Nourriture des pauvres** | Pour qu'ils n'aient pas à mendier le jour de l'Aïd |
-| **Gratitude** | Remerciement à Allah pour avoir complété le Ramadan |
-
-### 📌 Hadith sur la Sagesse
-
-> Ibn 'Abbas رضي الله عنهما dit : **« Le Messager d'Allah ﷺ a prescrit la Zakat Al-Fitr comme purification pour le jeûneur des paroles futiles et obscènes, et comme nourriture pour les pauvres. »** — Abu Dawud (1609), Ibn Majah (1827)
-
----
-
-## 2. Sur Qui Est-Elle Obligatoire ?
-
-### 📋 Les Personnes Concernées
-
-| Condition | Détail |
-|-----------|--------|
-| **Islam** | Obligation sur les musulmans uniquement |
-| **Capacité** | Posséder un excédent de nourriture pour soi et sa famille |
-| **Présence** | Être présent au moment de l'obligation |
-
-### 📌 Pour Qui la Payer ?
-
-| Personne | Qui Paie ? |
-|----------|------------|
-| **Soi-même** | Obligatoire |
-| **Épouse** | Le mari (selon Maliki) |
-| **Enfants mineurs** | Le père |
-| **Parents à charge** | L'enfant qui les prend en charge |
-| **Domestique** | L'employeur (selon certains avis) |
-
-### 📊 Positions des écoles sur les Personnes à Charge
-
-| École | Qui est inclus ? |
-|-------|------------------|
-| 🟡 **Maliki** | Soi-même + **ceux dont on a la charge alimentaire** (نفقة) |
-| 🟢 Hanafi | Ceux à sa charge |
-| 🔵 Shafi'i | Ceux à sa charge |
-| 🟣 Hanbali | Ceux à sa charge |
-
----
-
-## 3. Quantité Obligatoire
-
-### 📌 Un Sa' (صاع) par Personne
-
-| Mesure | Équivalent |
-|--------|------------|
-| **1 Sa'** | 4 mudd |
-| **Poids (Maliki)** | ≈ **2 à 3 kg** selon l'aliment |
-| **Volume** | Environ 2,4 litres |
-
-> ⚠️ *Note : Le Sa' malikite équivaut à environ 2,4 litres en volume. En poids, cela donne environ 1,8-2 kg pour le blé, 2,5-3 kg pour les dattes selon leur densité. Par précaution, certains savants contemporains recommandent 2,5-3 kg.*
-
-### 📌 Hadith de Référence
-
-> Le Prophète ﷺ a prescrit : **« Un sa' de dattes, ou un sa' d'orge »** — Al-Bukhari (1503)
-
-### 📋 Équivalences Modernes
-
-| Aliment | Quantité Approximative |
-|---------|----------------------|
-| **Blé / Farine** | 2,5 kg |
-| **Riz** | 2,5 - 3 kg |
-| **Dattes** | 2,5 - 3 kg |
-| **Orge** | 2,5 kg |
-| **Semoule** | 2,5 kg |
-
----
-
-## 4. Types d'Aliments Acceptés
-
-### 📌 Principe
-
-| École | Aliments Acceptés |
-|-------|-------------------|
-| 🟡 **Maliki** | **Nourriture de base locale** (غالب قوت أهل البلد) |
-| 🟢 Hanafi | Blé, orge, dattes, raisins secs |
-| 🔵 Shafi'i | Nourriture de base (riz, blé, etc.) |
-| 🟣 Hanbali | Cinq aliments mentionnés dans le hadith |
-
-### 📋 Les 5 Aliments du Hadith
-
-| # | Aliment | Arabe |
-|---|---------|-------|
-| 1 | Dattes | تمر |
-| 2 | Orge | شعير |
-| 3 | Blé | قمح / بُرّ |
-| 4 | Raisins secs | زبيب |
-| 5 | Fromage sec / Lait caillé | أقِط |
-
-### 📌 Position Maliki sur les Aliments
-
-> 💡 **L'école Maliki** préconise de donner la **nourriture de base dominante** dans le pays. En France, ce serait le blé, le riz ou la farine. Dans les pays arabes, ce pourrait être le riz ou les dattes.
-
----
-
-## 5. Paiement en Argent
-
-### 📊 POSITIONS DES ÉCOLES
-
-| École | Paiement en Argent ? |
-|-------|----------------------|
-| 🟡 **Maliki** | **Non permis** (préférence pour la nourriture) |
-| 🟢 Hanafi | **Permis** et parfois préféré |
-| 🔵 Shafi'i | Non permis |
-| 🟣 Hanbali | Non permis |
-
-### 📌 Position Maliki
-
-> L'école Maliki considère que la Zakat Al-Fitr doit être donnée **en nourriture** conformément aux textes. Cependant, certains savants Malikis contemporains permettent l'argent si c'est plus bénéfique pour les pauvres.
-
-### 📌 Valeur Monétaire (pour info)
-
-| Aliment de Base | Valeur Approximative |
-|-----------------|---------------------|
-| **Blé/Farine** | 5-10 € par personne |
-| **Riz** | 5-10 € par personne |
-| **Dattes** | 10-20 € par personne |
-
-> ⚠️ Les valeurs varient selon les pays et les années. Consultez les autorités religieuses locales.
-
----
-
-## 6. Moment de l'Obligation
-
-### 📌 Quand Devient-Elle Obligatoire ?
-
-| École | Moment |
+| Point | Preuve |
 |-------|--------|
-| 🟡 **Maliki** | Au **coucher du soleil** la nuit de l'Aïd (entrée du 1er Shawwal) |
-| 🟢 Hanafi | À l'aube du jour de l'Aïd |
-| 🔵 Shafi'i | Au coucher du soleil la nuit de l'Aïd |
-| 🟣 Hanbali | Au coucher du soleil la nuit de l'Aïd |
+| 🟡 **Ceux qu'on doit nourrir** | Mālik : on la paie pour toute personne dont on garantit l'entretien et qu'on est tenu d'entretenir (Al-Muwaṭṭa' 17, 48) |
+| **Ses enfants** | Ibn 'Umar la donnait pour le petit et le grand, jusqu'aux fils de Nāfi' (Al-Bukhari 1511) |
+| **Ses serviteurs éloignés** | Ibn 'Umar la payait pour ses serviteurs de Wādī al-Qurā et de Khaybar (Al-Muwaṭṭa' 17, 48) |
+| 🟡 **Pas pour l'employé** | Mālik : on ne la paie pas pour son employé, sauf pour celui qui sert la personne et dont elle ne peut se passer (Al-Muwaṭṭa', livre de la zakat) |
 
-### 📋 Périodes de Paiement
+### 🔷 Combien et quoi ?
 
-| Période | Statut |
-|---------|--------|
-| **1-2 jours avant l'Aïd** | ✅ Permis (préféré selon certains) |
-| **La nuit de l'Aïd** | ✅ Valide |
-| **Matin de l'Aïd (avant la prière)** | ✅ **Optimal** (Sunna) |
-| **Après la prière de l'Aïd** | ⚠️ Valide mais makruh (détestable) |
-| **Après le jour de l'Aïd** | ❌ Péché si retard volontaire, mais reste dû |
+| Point | Preuve |
+|-------|--------|
+| **Un sa' par personne** | Al-Bukhari (1503) |
+| **Au sa' du Prophète ﷺ** | Abū Sa'īd (Al-Muwaṭṭa' 17, 50) |
+| **Les aliments cités** | Nourriture, orge, dattes, fromage séché, raisins secs (Al-Bukhari 1506, Muslim 985) |
+| **La nourriture du pays** | « Notre nourriture était l'orge, les raisins secs, le fromage séché et les dattes » (Al-Bukhari 1510) |
+| **Ce qu'on a** | Les dattes manquant à Médine, Ibn 'Umar donna de l'orge (Al-Bukhari 1511) |
 
-### 📌 Hadith sur le Timing
+> 📖 Quand vint Mu'āwiya, et avec lui le blé de Syrie, il estima que deux mudd de blé valaient un sa' de dattes (Al-Bukhari 1508 ; Muslim 985). Abū Sa'īd dit : « Quant à moi, je continue à la donner comme avant » (Muslim 985).
 
-> **« ...et il ordonna de l'acquitter avant la sortie des gens pour la prière. »** — Al-Bukhari (1503)
+> ⚠️ Les textes de cette leçon parlent tous de nourriture. Ce cours ne donne ni d'équivalent en kilos ni de règle pour la donner en argent : demande à une personne de science.
 
----
+### 🔷 Quand la donner ?
 
-## 7. À Qui la Donner ?
+| Moment | Preuve |
+|--------|--------|
+| **Un ou deux jours avant le Fitr** | « On la donnait un jour ou deux avant le Fitr » (Al-Bukhari 1511) ; Ibn 'Umar l'envoyait deux ou trois jours avant à celui chez qui on la rassemblait (Al-Muwaṭṭa' 17, 52) |
+| **Avant la prière de l'Aïd** | « Il ordonna de la donner avant que les gens ne sortent pour la prière » (Al-Bukhari 1503 ; Muslim 986) |
+| 🟡 **Le matin de l'Aïd** | Mālik : les savants aimaient la donner après l'aube du jour du Fitr, avant de partir au lieu de prière (Al-Muwaṭṭa', livre de la zakat) |
+| **Après la prière** | « Celui qui la donne avant la prière, c'est une zakat acceptée ; celui qui la donne après la prière, c'est une aumône parmi les aumônes » (Abū Dāwūd 1609) ; 🟡 Mālik y voit une latitude (Al-Muwaṭṭa', livre de la zakat) |
 
-### 📋 Les Bénéficiaires
+### 🔷 À qui la donner ?
 
-| Catégorie | Éligible ? |
-|-----------|------------|
-| **Les pauvres (الفقراء)** | ✅ Oui (principale catégorie) |
-| **Les nécessiteux (المساكين)** | ✅ Oui |
-| **Les autres catégories de la Zakat** | Divergence |
-
-### 📌 Position Maliki
-
-> L'école Maliki limite généralement la Zakat Al-Fitr aux **pauvres et nécessiteux**, car le hadith mentionne spécifiquement « nourriture pour les pauvres ».
-
-### ⚠️ Restrictions
-
-| Ne Pas Donner À | Raison |
-|-----------------|--------|
-| **Ses ascendants** | Vous leur devez déjà la nafaqa |
-| **Ses descendants** | Vous leur devez déjà la nafaqa |
-| **Son conjoint** | Vous lui devez déjà la nafaqa |
-| **Les riches** | Non éligibles |
-| **Les non-musulmans** | Divergence (Maliki : non) |
+| Point | Preuve |
+|-------|--------|
+| **Aux pauvres** | « une nourriture pour les pauvres » (Abū Dāwūd 1609) |
+| **À ceux qui la reçoivent** | Ibn 'Umar la remettait « à ceux qui la recevaient » (Al-Bukhari 1511) |
+| **Au collecteur** | Ibn 'Umar l'envoyait à celui chez qui on la rassemblait (Al-Muwaṭṭa' 17, 52) |
 
 ---
 
-## 8. Règles Pratiques
+## ⚖️ Points tirés des textes
 
-### 📋 Délégation
-
-| Action | Permis ? |
-|--------|----------|
-| **Mandater quelqu'un** | ✅ Oui |
-| **Donner à une organisation** | ✅ Oui (si fiable) |
-| **Payer à l'avance** | ✅ 1-2 jours avant |
-
-### 📋 Distribution
-
-| Question | Réponse |
-|----------|---------|
-| **Peut-on diviser entre plusieurs pauvres ?** | ✅ Oui |
-| **Peut-on regrouper pour un seul pauvre ?** | ✅ Oui |
-| **Peut-on envoyer dans un autre pays ?** | ⚠️ Préférable localement |
-
-### 📋 Cas du Nouveau-Né
-
-| Situation | Règle Maliki |
-|-----------|--------------|
-| **Né avant le coucher du soleil de l'Aïd** | ✅ Zakat obligatoire |
-| **Né après le coucher du soleil** | ❌ Pas obligatoire (mais recommandé) |
-
-### 📋 Cas du Décès
-
-| Situation | Règle |
-|-----------|-------|
-| **Décédé avant le maghrib de l'Aïd** | ❌ Pas de Zakat |
-| **Décédé après le maghrib de l'Aïd** | ✅ Zakat due (à prélever de la succession) |
+1. **Elle purifie le jeûneur et nourrit les pauvres :** Abū Dāwūd (1609).
+2. **Un sa' pour chaque musulman, petit ou grand :** Al-Bukhari (1503).
+3. **De la nourriture du pays :** Al-Bukhari (1510).
+4. **Avant la prière de l'Aïd :** Al-Bukhari (1503).
 
 ---
 
-## 9. Erreurs Courantes
+## 📌 Cas Pratiques
 
-### ❌ À Éviter
+### 👨‍👩‍👧‍👦 Cas 1 : Une famille de cinq
 
-| Erreur | Correction |
-|--------|------------|
-| **Oublier les enfants** | Payer pour tous les membres du foyer |
-| **Retarder après la prière** | Payer avant la prière de l'Aïd |
-| **Donner de la nourriture avariée** | Donner de la bonne qualité |
-| **Donner à sa propre famille** | Donner aux pauvres extérieurs |
+> **Situation** : Mehdi, sa femme et leurs trois enfants, dont un bébé de quelques mois.
 
----
+<details>
+<summary>📜 Voir la réponse</summary>
 
-## 🎯 Résumé
+Un sa' pour chacun, « le petit et le grand » (Al-Bukhari 1503) : **cinq sa'**. Ibn 'Umar la donnait même pour les petits enfants (Al-Bukhari 1511).
 
-| Point | Règle Maliki |
-|-------|--------------|
-| **Statut** | Obligatoire (واجب) |
-| **Quantité** | 1 sa' (≈ 2,5-3 kg) par personne |
-| **Aliment** | Nourriture de base locale |
-| **Argent** | Non préféré (nourriture prioritaire) |
-| **Moment** | Avant la prière de l'Aïd |
-| **Bénéficiaires** | Pauvres et nécessiteux |
-| **Pour qui** | Soi + personnes à charge |
+🟡 Mālik : on la paie pour toute personne qu'on est tenu d'entretenir. — Al-Muwaṭṭa' 17, 48
+
+</details>
 
 ---
 
-## 📋 Checklist Pratique
+### ⏰ Cas 2 : Oubliée jusqu'après la prière
 
-| # | Action | ✓ |
-|---|--------|---|
-| 1 | Compter les membres du foyer | ☐ |
-| 2 | Calculer : nombre × 2,5 kg | ☐ |
-| 3 | Choisir l'aliment de base local | ☐ |
-| 4 | Identifier les pauvres bénéficiaires | ☐ |
-| 5 | Payer avant la prière de l'Aïd | ☐ |
+> **Situation** : Karim se souvient de sa zakat al-Fitr juste après la prière de l'Aïd.
+
+<details>
+<summary>📜 Voir la réponse</summary>
+
+« Celui qui la donne après la prière, c'est une aumône parmi les aumônes. » — Abū Dāwūd (1609)
+
+🟡 Mālik voit une latitude à la donner après (Al-Muwaṭṭa', livre de la zakat). Karim la donne sans attendre.
+
+</details>
 
 ---
 
-## 📚 Sources
+### 🌾 Cas 3 : Plus de dattes au marché
 
-1. Sahih Al-Bukhari, Hadith no. 1503
-2. Sahih Muslim, Hadith no. 984
-3. Sunan Abu Dawud, Hadith no. 1609
-4. Sunan Ibn Majah, Hadith no. 1827
-5. Al-Muwatta de l'Imam Malik
-6. Al-Mudawwana de l'Imam Malik
-7. Mukhtasar Khalil
-8. Ash-Sharh Al-Kabir d'Ad-Dardir
+> **Situation** : Les dattes manquent cette année dans la ville de Sarah.
+
+<details>
+<summary>📜 Voir la réponse</summary>
+
+Les dattes manquèrent à Médine, et Ibn 'Umar donna de l'orge. — Al-Bukhari (1511)
+
+Abū Sa'īd : « Notre nourriture était l'orge, les raisins secs, le fromage séché et les dattes. » — Al-Bukhari (1510)
+
+</details>
+
+---
+
+### 📦 Cas 4 : La donner à l'association de la mosquée
+
+> **Situation** : La mosquée du quartier rassemble la zakat al-Fitr quelques jours avant l'Aïd pour la distribuer.
+
+<details>
+<summary>📜 Voir la réponse</summary>
+
+Ibn 'Umar envoyait sa zakat al-Fitr à celui chez qui on la rassemblait, deux ou trois jours avant le Fitr. — Al-Muwaṭṭa' 17, 52
+
+</details>
+
+---
+
+## ❓ Questions d'auto-évaluation
+
+1. Quelles sont les deux raisons de la zakat al-Fitr citées par Ibn 'Abbās ?
+2. Pour qui Mālik dit-il qu'on la paie ?
+3. Quels aliments cite Abū Sa'īd ?
+4. Que devient-elle si on la donne après la prière ?
+
+---
+
+## 📝 Résumé de la leçon
+
+- La zakat al-Fitr est prescrite à chaque musulman, petit ou grand (Al-Bukhari 1503) ; on la paie pour ceux qu'on doit entretenir (Al-Muwaṭṭa' 17, 48).
+- Un sa' de la nourriture du pays : dattes, orge, raisins secs, fromage séché... (Al-Bukhari 1506, 1510).
+- On la donne un ou deux jours avant le Fitr et avant la prière de l'Aïd (Al-Bukhari 1503, 1511).
+- Elle purifie le jeûneur et nourrit les pauvres (Abū Dāwūd 1609).
+
+---
+
+## 📝 Invocation de Clôture
+
+> **﴿ قَدْ أَفْلَحَ مَنْ تَزَكَّىٰ ﴾**
+> *« Réussit, certes, celui qui se purifie. »* — [Al-A'la : 14]
 `;

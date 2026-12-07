@@ -1,247 +1,242 @@
 /**
  * Fiqh - Leçon 032 : Zakat du Bétail (زكاة الأنعام)
- * Contenu en Français - Approche Multi-Madhhab (Priorité Maliki)
+ * Contenu en Français - version vérifiée (sources : Coran, Bukhari, Muslim, Muwatta)
  */
 
-export const content = `# Zakat du Bétail (زكاة الأنعام)
+export const content = `# 📜 زَكَاةُ الْأَنْعَامِ — La Zakat du Bétail
 
-Le bétail (الأنعام) comprend les chameaux, les bovins et les ovins/caprins. C'est l'un des premiers types de richesse soumis à la Zakat dans l'Islam.
-
-> Le Prophète ﷺ a dit : **« Il n'est pas de possesseur de chameaux, de bovins ou d'ovins qui ne paie pas leur Zakat, sans qu'ils ne viennent le Jour de la Résurrection plus grands et plus gras qu'ils n'étaient, le piétinant de leurs sabots et le frappant de leurs cornes... »** — Al-Bukhari (1460) et Muslim (987)
+> *« Voici l'obligation de la sadaqa que le Messager d'Allah ﷺ a prescrite aux musulmans. »* — La lettre d'Abū Bakr (Al-Bukhari 1454)
 
 ---
 
-## 1. Les Animaux Soumis à la Zakat
+## 📜 Textes Fondateurs (النصوص الأساسية)
 
-### 📋 Les Trois Catégories (الأنعام الثلاثة)
+### Le Coran
 
-| Catégorie | Animaux | Arabe |
-|-----------|---------|-------|
-| **Chameaux** | Dromadaires, chameaux | الإبل |
-| **Bovins** | Vaches, bœufs, buffles | البقر |
-| **Ovins/Caprins** | Moutons, brebis, chèvres | الغنم |
-
-### ⚠️ Animaux NON Soumis
-
-| Animal | Raison |
-|--------|--------|
-| **Chevaux** | Pas dans la Sunna (majorité) |
-| **Ânes, mulets** | Pas dans la Sunna |
-| **Volailles** | Ne font pas partie des أنعام |
-| **Bétail de travail** | Usage, pas accumulation* |
-
-> *Divergence : Les Malikis considèrent que le bétail de travail n'est pas zakatable, tandis que les Hanafis l'excluent aussi.
+> **﴿ خُذْ مِنْ أَمْوَالِهِمْ صَدَقَةً تُطَهِّرُهُمْ وَتُزَكِّيهِمْ بِهَا ﴾**
+> *« Prélève de leurs biens une Sadaqa par laquelle tu les purifies et les bénis. »*
+> — At-Tawba : 103
 
 ---
 
-## 2. Conditions de la Zakat sur le Bétail
+### La Sunnah
 
-### 📋 Les 5 Conditions
+> عَنْ **أَبِي ذَرٍّ** رَضِيَ اللهُ عَنْهُ أَنَّ النَّبِيَّ ﷺ قَالَ:
+> **« مَا مِنْ رَجُلٍ تَكُونُ لَهُ إِبِلٌ أَوْ بَقَرٌ أَوْ غَنَمٌ لاَ يُؤَدِّي حَقَّهَا إِلاَّ أُتِيَ بِهَا يَوْمَ الْقِيَامَةِ أَعْظَمَ مَا تَكُونُ وَأَسْمَنَهُ، تَطَؤُهُ بِأَخْفَافِهَا، وَتَنْطَحُهُ بِقُرُونِهَا، كُلَّمَا جَازَتْ أُخْرَاهَا رُدَّتْ عَلَيْهِ أُولاَهَا، حَتَّى يُقْضَى بَيْنَ النَّاسِ »**
+> *« Il n'est pas d'homme qui possède des chameaux, des bovins ou des ovins sans en acquitter le droit, sans qu'ils ne viennent le Jour de la Résurrection plus grands et plus gras que jamais, le piétinant de leurs sabots et le frappant de leurs cornes ; chaque fois que la dernière est passée, la première revient sur lui, jusqu'à ce que le jugement soit rendu entre les gens. »*
+> — Al-Bukhari (1460), Muslim (990)
 
-| # | Condition | Explication |
-|---|-----------|-------------|
-| 1 | **Nisab** | Nombre minimum requis |
-| 2 | **Hawl** | Une année lunaire complète |
-| 3 | **Pâturage naturel** (السوم) | Condition chez la majorité, **pas chez les Malikites** |
-| 4 | **Propriété complète** | Pleine possession |
-| 5 | **Non destiné au travail** | Condition chez la majorité, **pas chez les Malikites** |
+> Dans la lettre d'**Abū Bakr**, sur la zakat prescrite par le Messager d'Allah ﷺ :
+> **« وَفِي صَدَقَةِ الْغَنَمِ فِي سَائِمَتِهَا إِذَا كَانَتْ أَرْبَعِينَ إِلَى عِشْرِينَ وَمِائَةٍ شَاةٌ، فَإِذَا زَادَتْ عَلَى عِشْرِينَ وَمِائَةٍ إِلَى مِائَتَيْنِ شَاتَانِ، فَإِذَا زَادَتْ عَلَى مِائَتَيْنِ إِلَى ثَلاَثِمِائَةٍ فَفِيهَا ثَلاَثٌ، فَإِذَا زَادَتْ عَلَى ثَلاَثِمِائَةٍ فَفِي كُلِّ مِائَةٍ شَاةٌ »**
+> *« Pour la zakat des ovins en pâturage : de quarante à cent vingt, une bête ; au-delà de cent vingt et jusqu'à deux cents, deux bêtes ; au-delà de deux cents et jusqu'à trois cents, trois ; au-delà de trois cents, une bête par centaine. »*
+> — Al-Bukhari (1454)
 
-### 📌 Condition du Pâturage (السوم)
-
-| École | Règle |
-|-------|-------|
-| 🟡 **Maliki** | **Pas de condition** : la Zakat est due aussi sur le bétail nourri (معلوفة) et sur les bêtes de travail (عوامل) |
-| 🟢 Hanafi | Même condition |
-| 🔵 Shafi'i | Même condition |
-| 🟣 Hanbali | Même condition |
-
-> 💡 **Divergence :** Pour les Hanafites, les Shafiites et les Hanbalites, le bétail nourri au fourrage la majeure partie de l'année (معلوف) n'est pas soumis à la Zakat du bétail. Pour les Malikites, il l'est, comme le bétail de pâturage et les bêtes de travail.
+> **« وَلاَ يُجْمَعُ بَيْنَ مُتَفَرِّقٍ، وَلاَ يُفَرَّقُ بَيْنَ مُجْتَمِعٍ، خَشْيَةَ الصَّدَقَةِ »**
+> *« On ne réunit pas ce qui est séparé, et l'on ne sépare pas ce qui est réuni, par crainte de la zakat. »*
+> — Al-Bukhari (1450)
 
 ---
 
-## 3. Nisab et Taux pour les Chameaux (الإبل)
+## 🔍 Analyse Linguistique (التحليل اللغوي)
 
-### 📋 Tableau du Nisab des Chameaux
-
-| De | À | Zakat Due |
-|----|---|-----------|
-| 1 | 4 | Rien |
-| **5** | 9 | **1 chèvre (شاة)** |
-| 10 | 14 | 2 chèvres |
-| 15 | 19 | 3 chèvres |
-| 20 | 24 | 4 chèvres |
-| **25** | 35 | **1 بنت مخاض** (chamelle de 1 an) |
-| 36 | 45 | **1 بنت لبون** (chamelle de 2 ans) |
-| 46 | 60 | **1 حِقَّة** (chamelle de 3 ans) |
-| 61 | 75 | **1 جَذَعَة** (chamelle de 4 ans) |
-| 76 | 90 | 2 بنت لبون |
-| 91 | 120 | 2 حِقَّة |
-| **121+** | ... | Pour chaque 40 : 1 بنت لبون, pour chaque 50 : 1 حِقَّة |
-
-### 📌 Terminologie des Chamelles
-
-| Terme | Âge | Arabe |
-|-------|-----|-------|
-| بنت مخاض | 1 an révolu | Fille de celle qui vient d'accoucher |
-| بنت لبون | 2 ans révolus | Fille de celle qui allaite |
-| حِقَّة | 3 ans révolus | Apte à la saillie |
-| جَذَعَة | 4 ans révolus | Adulte |
+| Terme Arabe | Translittération | Sens dans les textes |
+|-------------|------------------|---------------------|
+| **الأَنْعَام** | Al-an'ām | Les chameaux, les bovins et les ovins (Al-Bukhari 1460) |
+| **ذَوْد** | Dhawd | Petit troupeau de chameaux : pas de zakat en dessous de cinq (Al-Bukhari 1447) |
+| **سَائِمَة** | Sā'ima | Bête qui va au pâturage (Al-Bukhari 1454) |
+| **شَاة** | Shāt | Une tête d'ovin ou de caprin (Al-Bukhari 1454) |
+| **خَلِيطَان** | Khalīṭān | Deux associés dont les troupeaux sont gardés ensemble (Al-Bukhari 1451) |
+| **سَخْلَة** | Sakhla | L'agneau ou le chevreau qui vient de naître (Mālik, Al-Muwaṭṭa' 17, 24) |
 
 ---
 
-## 4. Nisab et Taux pour les Bovins (البقر)
+## 📚 Explication Détaillée (الشرح المفصل)
 
-### 📋 Tableau du Nisab des Bovins
+### 🔷 Les animaux concernés
 
-| De | À | Zakat Due |
-|----|---|-----------|
-| 1 | 29 | Rien |
-| **30** | 39 | **1 تَبِيع** (veau de 1 an) |
-| **40** | 59 | **1 مُسِنَّة** (vache de 2 ans) |
-| 60 | 69 | 2 تَبِيع |
-| 70 | 79 | 1 مُسِنَّة + 1 تَبِيع |
-| 80 | 89 | 2 مُسِنَّة |
-| 90 | 99 | 3 تَبِيع |
-| 100 | 109 | 2 مُسِنَّة + 1 تَبِيع |
-| 110 | 119 | 2 تَبِيع + 1 مُسِنَّة |
-| **120+** | ... | Pour chaque 30 : 1 تَبِيع, pour chaque 40 : 1 مُسِنَّة |
+| Animal | Règle | Preuve |
+|--------|-------|--------|
+| **Chameaux, bovins, ovins** | Zakat due | Al-Bukhari (1460) |
+| **Moutons et chèvres** | Comptés ensemble : « ce sont tous des ovins » | 🟡 Mālik (Al-Muwaṭṭa' 17, 23) |
+| **Chameaux arabes et de Bactriane** | Comptés ensemble | 🟡 Mālik (Al-Muwaṭṭa' 17, 23) |
+| **Vaches et buffles** | Comptés ensemble | 🟡 Mālik (Al-Muwaṭṭa' 17, 23) |
+| **Bêtes de travail** (chameaux porteurs d'eau, bœufs de noria et de labour) | Mālik les compte | 🟡 Mālik (Al-Muwaṭṭa' 17, 23) |
+| **Cheval et serviteur** | Pas de zakat | « Pas de sadaqa pour le musulman sur son cheval ni sur son esclave » (Al-Bukhari 1463, Muslim 982) |
+| **Chevaux et miel** | Pas de zakat | 'Umar ibn 'Abd al-'Azīz écrivit de ne prendre de zakat ni sur le miel ni sur les chevaux (Al-Muwaṭṭa' 17, 36) |
 
-### 📌 Terminologie des Bovins
+> ⚠️ La lettre d'Abū Bakr parle des ovins « en pâturage » (Al-Bukhari 1454). Pour le bétail nourri au fourrage acheté, ce cours n'a pas retenu de texte : demande à une personne de science.
 
-| Terme | Âge | Description |
-|-------|-----|-------------|
-| تَبِيع / تَبِيعَة | 1 an révolu | Suit encore sa mère |
-| مُسِنَّة | 2 ans révolus | A ses dents adultes |
+### 🔷 Les chameaux (الإبل)
 
-### 📌 Hadith de Référence
+D'après la lettre d'Abū Bakr (Al-Bukhari 1454) :
 
-> Le Prophète ﷺ a dit à Mu'adh ibn Jabal : **« Prends de chaque 30 bovins un تَبِيع, et de chaque 40 une مُسِنَّة »** — Abu Dawud (1576), At-Tirmidhi (623)
+| Nombre | Ce qui est dû |
+|--------|---------------|
+| 1 à 4 | Rien, sauf si le propriétaire le veut |
+| 5 à 24 | Une **chèvre ou brebis** (shāt) pour chaque cinq |
+| 25 à 35 | Une **bint makhāḍ**, femelle |
+| 36 à 45 | Une **bint labūn**, femelle |
+| 46 à 60 | Une **ḥiqqa**, « que le mâle peut couvrir » |
+| 61 à 75 | Une **jadha'a** |
+| 76 à 90 | Deux **bint labūn** |
+| 91 à 120 | Deux **ḥiqqa** |
+| Au-delà de 120 | Une **bint labūn** pour chaque quarante, une **ḥiqqa** pour chaque cinquante |
 
----
+> Ces noms désignent des chamelles de plus en plus âgées, dans l'ordre du tableau.
 
-## 5. Nisab et Taux pour les Ovins/Caprins (الغنم)
+**Si l'éleveur n'a pas la bête due :**
 
-### 📋 Tableau du Nisab des Ovins
+| Source | Règle |
+|--------|-------|
+| **La lettre d'Abū Bakr** | Il donne la bête d'un âge au-dessous en ajoutant deux brebis ou vingt dirhams ; ou la bête d'un âge au-dessus, et le collecteur lui rend vingt dirhams ou deux brebis (Al-Bukhari 1453) |
+| 🟡 **Ce que disait Mālik** | S'il manque la bint makhāḍ, on prend à sa place un ibn labūn mâle ; s'il manque une autre bête, le propriétaire l'achète pour la donner, « et je n'aime pas qu'il en donne la valeur » (Al-Muwaṭṭa' 17, 23) |
 
-| De | À | Zakat Due |
-|----|---|-----------|
-| 1 | 39 | Rien |
-| **40** | 120 | **1 شاة** (1 mouton ou chèvre) |
-| 121 | 200 | 2 شاة |
-| 201 | 399 | 3 شاة |
-| **400+** | ... | **1 شاة pour chaque 100** |
+### 🔷 Les bovins (البقر)
 
-### 📌 Caractéristiques de la شاة
+🟡 Mālik : le nisab du bétail est « soit cinq chameaux, soit trente bovins, soit quarante ovins » (Al-Muwaṭṭa' 17, 23).
 
-| Critère | Règle Maliki |
-|---------|--------------|
-| **Âge minimum (mouton)** | 1 an révolu (جَذَعَة) |
-| **Âge minimum (chèvre)** | 2 ans révolus (ثَنِيَّة) |
-| **Qualité** | Moyenne, ni la meilleure ni la pire |
-| **Mâle ou femelle** | Les deux acceptés |
+> ⚠️ Le détail de ce qui est dû sur les bovins vient de récits de Mu'adh ibn Jabal dont les chaînes sont discutées par les spécialistes : ce cours ne les reprend pas. Pour savoir quelle bête donner, demande à une personne de science.
 
-### 📌 Hadith de Référence
+### 🔷 Les ovins et caprins (الغنم)
 
-> Le Prophète ﷺ a dit : **« Pour les ovins en pâturage : de 40 à 120, une شاة... »** — Al-Bukhari (1454)
+| Nombre | Ce qui est dû |
+|--------|---------------|
+| 1 à 39 | Rien, sauf si le propriétaire le veut |
+| 40 à 120 | 1 bête |
+| 121 à 200 | 2 bêtes |
+| 201 à 300 | 3 bêtes |
+| Au-delà de 300 | 1 bête par centaine |
 
----
+— Al-Bukhari (1454)
 
-## 6. Règles Importantes
+### 🔷 Quelle bête donner ?
 
-### 📋 Mélange de Troupeaux (الخُلْطَة)
+| Règle | Preuve |
+|-------|--------|
+| **Ni vieille, ni borgne, ni bouc** | « On ne sort en zakat ni bête trop vieille, ni bête défectueuse, ni bouc, sauf si le collecteur le veut » (Al-Bukhari 1455) |
+| **Pas le meilleur du troupeau** | « Garde-toi de prendre le meilleur de leurs biens » (Al-Bukhari 1496) ; 'Umar, voyant une brebis aux mamelles pleines parmi les bêtes de la zakat : « Ne prenez pas le meilleur des biens des musulmans ; écartez-vous des bêtes nourricières » (Al-Muwaṭṭa' 17, 25) |
+| 🟡 **Du milieu du troupeau** | Mālik : « La zakat se prend sur les biens moyens » ; les petits comptent dans le troupeau mais ne sont pas pris (Al-Muwaṭṭa' 17, 32) |
+| 🟡 **Sans rendre les choses difficiles** | Mālik : « La Sunna chez nous : on ne rend pas les choses difficiles aux musulmans dans leur zakat, et on accepte ce qu'ils donnent de leurs biens » (Al-Muwaṭṭa' 17, 26) |
 
-| Type | Description | Effet |
-|------|-------------|-------|
-| **خُلطة أعيان** | Même propriétaire, troupeaux séparés | Considérés comme un seul |
-| **خُلطة أوصاف** | Propriétaires différents, troupeau commun | Calculé ensemble, puis réparti |
+### 🔷 Les petits et les bêtes acquises
 
-### 📌 Conditions de la Khulta
+| Situation | Règle de Mālik |
+|-----------|----------------|
+| **Le troupeau atteint le nisab par les naissances** | La zakat est due, même si les petits sont nés la veille de la venue du collecteur : les petits font partie du troupeau (Al-Muwaṭṭa' 17, 24) |
+| **Bêtes achetées, reçues ou héritées** | Pas de zakat avant une année, sauf si l'on avait déjà un nisab de la même espèce : on les zakate alors avec le troupeau (Al-Muwaṭṭa' 17, 23) |
+| **Troupeaux confiés à plusieurs bergers** | On les additionne (Al-Muwaṭṭa' 17, 23) |
 
-| Condition | Explication |
-|-----------|-------------|
-| **Même berger** | Gardés par la même personne |
-| **Même pâturage** | Paissent au même endroit |
-| **Même abreuvoir** | Boivent au même endroit |
-| **Même enclos** | Dorment au même endroit |
-| **Même mâle reproducteur** | Pour la saillie |
+### 🔷 Les troupeaux associés (الخُلْطَة)
 
-### ⚠️ Règle de la Division
-
-> Le Prophète ﷺ a dit : **« Ne réunissez pas ce qui est séparé, et ne séparez pas ce qui est réuni, par crainte de la Zakat. »** — Al-Bukhari (1450)
-
----
-
-## 7. Cas Particuliers
-
-### 📋 Bétail de Commerce
-
-| Situation | Règle |
-|-----------|-------|
-| **Bétail pour revente** | Zakat commerciale (2,5% de la valeur) |
-| **Bétail pour élevage** | Zakat du bétail (selon les tableaux) |
-| **Mixte** | Selon l'intention principale |
-
-### 📋 Remplacement en Cas de Manque
-
-| Si manque... | Remplacement |
-|--------------|--------------|
-| **بنت مخاض** | ابن لبون (mâle de 2 ans) |
-| **Age supérieur** | Donner l'âge inférieur + 2 chèvres ou 20 dirhams |
-| **Age inférieur** | Recevoir 2 chèvres ou 20 dirhams |
+| Règle | Preuve |
+|-------|--------|
+| **Ne pas tricher sur le nombre** | « On ne réunit pas ce qui est séparé, et l'on ne sépare pas ce qui est réuni, par crainte de la zakat » (Al-Bukhari 1450) |
+| **Les associés se remboursent** | « Ce qui appartient à deux associés, ils se le remboursent entre eux à parts égales » (Al-Bukhari 1451) |
+| 🟡 **Qui sont les associés ?** | Mālik : ceux qui ont un même berger, un même mâle, un même pâturage et un même point d'eau, chacun connaissant ses bêtes ; chacun doit avoir un nisab (Al-Muwaṭṭa', livre de la zakat) |
+| 🟡 **L'explication de Mālik** | Trois hommes ont chacun quarante brebis, soit trois brebis dues ; à l'arrivée du collecteur, ils réunissent leurs troupeaux pour n'en devoir qu'une : c'est interdit. Deux associés ont chacun cent une brebis, soit trois chacun ; ils séparent leurs troupeaux pour n'en devoir qu'une chacun : c'est interdit (Al-Muwaṭṭa', livre de la zakat) |
 
 ---
 
-## 8. Application Moderne
+## ⚖️ Points tirés des textes
 
-### 📋 Élevage Intensif
-
-| Type | Zakat ? | Raison |
-|------|---------|--------|
-| **Ferme avec fourrage acheté** | ❌ Non | معلوف (nourri, pas pâturant) |
-| **Pâturage naturel** | ✅ Oui | Condition du سوم remplie |
-| **Mixte (plus de pâturage)** | ✅ Oui | Majorité de l'année en pâturage |
-
-> *Selon le consensus des quatre écoles, si le bétail est majoritairement nourri avec du fourrage acheté, il n'est pas soumis à la Zakat du bétail, mais les profits de leur vente sont soumis à la Zakat monétaire.*
-
-### 📋 Élevage Commercial Moderne
-
-| Cas | Règle |
-|-----|-------|
-| **Ferme commerciale** | Zakat commerciale sur la valeur |
-| **Élevage traditionnel** | Zakat du bétail |
-| **Abattoir / Boucherie** | Zakat commerciale |
+1. **Le bétail a son nisab :** cinq chameaux, trente bovins (Mālik), quarante ovins (Al-Bukhari 1447, 1454 ; Al-Muwaṭṭa' 17, 23).
+2. **On ne prend ni le meilleur ni le pire :** Al-Bukhari (1455, 1496) ; Mālik (Al-Muwaṭṭa' 17, 32).
+3. **Pas de ruse pour échapper à la zakat :** Al-Bukhari (1450).
+4. **Pas de zakat sur le cheval :** Al-Bukhari (1463).
 
 ---
 
-## 🎯 Résumé des Nisabs
+## 📌 Cas Pratiques
 
-| Animal | Nisab Minimum | Première Zakat |
-|--------|---------------|----------------|
-| **Chameaux** | 5 têtes | 1 chèvre |
-| **Bovins** | 30 têtes | 1 تَبِيع (veau de 1 an) |
-| **Ovins/Caprins** | 40 têtes | 1 شاة (mouton/chèvre) |
+### 🐑 Cas 1 : Des moutons et des chèvres
 
----
+> **Situation** : Abdallah a 30 moutons et 15 chèvres, depuis plus d'un an.
 
-## 📋 Résumé des Règles Maliki
+<details>
+<summary>📜 Voir la réponse</summary>
 
-| Point | Règle |
-|-------|-------|
-| **Condition السوم** | Obligatoire (pâturage naturel) |
-| **Bétail معلوف** | Pas de Zakat du bétail |
-| **Bétail de travail** | Pas de Zakat |
-| **Khulta** | Calculé ensemble |
-| **Commerce** | Zakat commerciale (2,5%) |
+🟡 Mālik : moutons et chèvres sont additionnés, « ce sont tous des ovins ». Abdallah a 45 têtes : il doit **une bête**, prise dans l'espèce la plus nombreuse, ici les moutons. — Al-Muwaṭṭa' 17, 23 ; Al-Bukhari (1454)
+
+</details>
 
 ---
 
-## 📚 Sources
+### 🚫 Cas 2 : Trois voisins rassemblent leurs troupeaux
 
-1. Sahih Al-Bukhari, Livre de la Zakat, Hadiths no. 1450, 1454, 1460
-2. Sahih Muslim, Hadith no. 987
-3. Sunan Abu Dawud, Hadith no. 1576
-4. Jami' At-Tirmidhi, Hadith no. 623
-5. Al-Muwatta de l'Imam Malik
-6. Al-Mudawwana de l'Imam Malik
-7. Mukhtasar Khalil
+> **Situation** : Trois voisins ont chacun 40 brebis. Le collecteur arrive demain ; ils pensent les réunir pour ne devoir qu'une brebis à eux trois.
+
+<details>
+<summary>📜 Voir la réponse</summary>
+
+« On ne réunit pas ce qui est séparé, et l'on ne sépare pas ce qui est réuni, par crainte de la zakat. » — Al-Bukhari (1450)
+
+🟡 Mālik cite ce cas même : c'est interdit. — Al-Muwaṭṭa', livre de la zakat
+
+</details>
+
+---
+
+### 🍼 Cas 3 : Les naissances de la veille
+
+> **Situation** : Un éleveur avait 35 brebis. La veille de la venue du collecteur, six agneaux naissent.
+
+<details>
+<summary>📜 Voir la réponse</summary>
+
+🟡 Mālik : si les brebis atteignent le nisab avec leurs petits, la zakat est due, car les petits font partie du troupeau. — Al-Muwaṭṭa' 17, 24
+
+</details>
+
+---
+
+### 🐄 Cas 4 : Trente vaches
+
+> **Situation** : Hassan possède 30 vaches depuis plus d'un an.
+
+<details>
+<summary>📜 Voir la réponse</summary>
+
+🟡 Mālik : trente bovins font le nisab. — Al-Muwaṭṭa' 17, 23
+
+Le détail de la bête à donner repose sur des récits dont les chaînes sont discutées : Hassan demande à une personne de science.
+
+</details>
+
+---
+
+### 🐎 Cas 5 : Les chevaux de Nadir
+
+> **Situation** : Nadir élève des chevaux pour son plaisir et ses déplacements.
+
+<details>
+<summary>📜 Voir la réponse</summary>
+
+« Pas de sadaqa pour le musulman sur son cheval ni sur son esclave. » — Al-Bukhari (1463), Muslim (982)
+
+</details>
+
+---
+
+## ❓ Questions d'auto-évaluation
+
+1. Quels sont les nisabs des chameaux, des bovins et des ovins ?
+2. Que dit la lettre d'Abū Bakr pour 130 brebis ?
+3. Quelles bêtes ne prend-on pas en zakat ?
+4. Que signifie : « On ne réunit pas ce qui est séparé » ?
+
+---
+
+## 📝 Résumé de la leçon
+
+- Chameaux, bovins et ovins doivent la zakat (Al-Bukhari 1460) ; pas le cheval (Al-Bukhari 1463).
+- La lettre d'Abū Bakr fixe ce qui est dû pour les chameaux et les ovins (Al-Bukhari 1454) ; Mālik fixe le nisab des bovins à trente (Al-Muwaṭṭa' 17, 23).
+- On donne une bête moyenne, ni la meilleure ni la pire (Al-Bukhari 1455, 1496 ; Al-Muwaṭṭa' 17, 32).
+- Les petits comptent avec le troupeau ; on ne réunit ni ne sépare les troupeaux pour échapper à la zakat (Al-Muwaṭṭa' 17, 24 ; Al-Bukhari 1450).
+
+---
+
+## 📝 Invocation de Clôture
+
+> **﴿ يَمْحَقُ اللَّهُ الرِّبَا وَيُرْبِي الصَّدَقَاتِ ﴾**
+> *« Allah anéantit l'intérêt usuraire et fait fructifier les aumônes. »* — [Al-Baqara : 276]
 `;

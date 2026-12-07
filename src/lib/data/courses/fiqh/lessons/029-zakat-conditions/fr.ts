@@ -1,318 +1,214 @@
 /**
  * Fiqh - Leçon 029: شروط وجوب الزكاة (Les Conditions d'Obligation de la Zakat)
- * Contenu en Français - Approche Multi-Madhhab (Priorité Maliki)
+ * Contenu en Français - version vérifiée (sources : Coran, Bukhari, Muslim, Muwatta, Académie du fiqh)
  */
 
-export const content = `# Les Conditions d'Obligation de la Zakat (شروط وجوب الزكاة)
+export const content = `# 📜 شُرُوطُ وُجُوبِ الزَّكَاةِ — Les Conditions de la Zakat
 
-Avant de s'acquitter de la Zakat, le musulman doit vérifier qu'il remplit les conditions qui la rendent obligatoire. Ces conditions garantissent que l'obligation ne pèse que sur celui qui en a réellement la capacité.
-
-> Allah تعالى dit : **« Allah n'impose à aucune âme une charge supérieure à sa capacité »** — Al-Baqarah : 286
-
-> Le Prophète ﷺ a dit : **« Pas de Zakat sur un bien avant qu'une année ne soit écoulée »** — At-Tirmidhi (631), Ibn Majah (1792)
+> *« Aucune zakat n'est due sur un bien avant qu'une année ne se soit écoulée sur lui. »* — 'Abdullah ibn 'Umar (Al-Muwaṭṭa' 17, 6)
 
 ---
 
-## 1. Vue d'Ensemble des Conditions
+## 📜 Textes Fondateurs (النصوص الأساسية)
 
-### 📋 Les conditions selon les Malikites
+### Le Coran
 
-| # | Condition | Arabe | Applicable à |
-|---|-----------|-------|--------------|
-| 1 | **L'Islam** | الإسلام | Tous les biens |
-| 2 | **La liberté** | الحرية | Tous les biens (historique) |
-| 3 | **La propriété complète** | الملك التام | Tous les biens |
-| 4 | **L'atteinte du Nisab** | بلوغ النصاب | Tous les biens |
-| 5 | **Le passage du Hawl** | حولان الحول | Or, argent, commerce, bétail |
-| 6 | **La capacité de croissance** | النماء | Tous les biens |
-| 7 | **L'absence de dette** | عدم الدين | ⚠️ Divergence |
+> **﴿ لَا يُكَلِّفُ اللَّهُ نَفْسًا إِلَّا وُسْعَهَا ﴾**
+> *« Allah n'impose à aucune âme une charge supérieure à sa capacité. »*
+> — Al-Baqara : 286
+
+> **﴿ كُلُوا مِنْ ثَمَرِهِ إِذَا أَثْمَرَ وَآتُوا حَقَّهُ يَوْمَ حَصَادِهِ ﴾**
+> *« Mangez de leurs fruits, quand ils en produisent ; et acquittez-en les droits le jour de la récolte. »*
+> — Al-An'am : 141
 
 ---
 
-## 2. Première Condition : L'Islam (الإسلام)
+### La Sunnah
 
-### 📌 Principe
+> عَنْ **أَبِي سَعِيدٍ الْخُدْرِيِّ** رَضِيَ اللهُ عَنْهُ قَالَ: قَالَ رَسُولُ اللهِ ﷺ:
+> **« لَيْسَ فِيمَا دُونَ خَمْسِ ذَوْدٍ صَدَقَةٌ مِنَ الإِبِلِ، وَلَيْسَ فِيمَا دُونَ خَمْسِ أَوَاقٍ صَدَقَةٌ، وَلَيْسَ فِيمَا دُونَ خَمْسَةِ أَوْسُقٍ صَدَقَةٌ »**
+> *« Pas de sadaqa en dessous de cinq chameaux, pas de sadaqa en dessous de cinq awāq (d'argent), pas de sadaqa en dessous de cinq awsuq (de récolte). »*
+> — Al-Bukhari (1447), Muslim (979)
 
-La Zakat n'est obligatoire que sur le **musulman**. Le non-musulman n'est pas redevable de la Zakat.
+> عَنْ **نَافِعٍ** أَنَّ عَبْدَ اللهِ بْنَ عُمَرَ كَانَ يَقُولُ:
+> **« لاَ تَجِبُ فِي مَالٍ زَكَاةٌ حَتَّى يَحُولَ عَلَيْهِ الْحَوْلُ »**
+> *Ibn 'Umar disait : « Aucune zakat n'est due sur un bien avant qu'une année ne se soit écoulée sur lui. »*
+> — Al-Muwaṭṭa' 17, 6
 
-| Statut | Zakat obligatoire ? |
-|--------|---------------------|
-| **Musulman** | ✅ Oui |
-| **Non-musulman** | ❌ Non |
-| **Apostat** | ⚠️ Ses biens sont gelés |
-
-### 📌 Preuves
-
-> Le Prophète ﷺ a dit à Mu'adh : **« Tu vas rencontrer des gens du Livre. Invite-les d'abord à témoigner qu'il n'y a de divinité qu'Allah... puis informe-les qu'Allah leur a prescrit la Zakat... »** — Al-Bukhari (1496), Muslim (19)
-
-L'ordre des obligations montre que l'Islam est un prérequis à la Zakat.
-
-### 📌 Cas de l'apostat
-
-| École | Zakat de l'apostat |
-|-------|-------------------|
-| 🟡 **Maliki** | Ses biens sont en suspens ; s'il revient à l'Islam, la Zakat est due pour la période d'apostasie |
-| 🟢 Hanafi | Pas de Zakat pendant l'apostasie |
-| 🔵 Shafi'i | La Zakat reste due même pendant l'apostasie |
-| 🟣 Hanbali | Pas de Zakat pendant l'apostasie |
+> Qudāma raconte : quand il venait chez **'Uthmān ibn 'Affān** recevoir sa pension, celui-ci lui demandait :
+> **« هَلْ عِنْدَكَ مِنْ مَالٍ وَجَبَتْ عَلَيْكَ فِيهِ الزَّكَاةُ »**
+> *« As-tu un bien sur lequel la zakat est due ? » S'il répondait oui, 'Uthmān prélevait sur sa pension la zakat de ce bien ; sinon, il lui remettait sa pension.*
+> — Al-Muwaṭṭa' 17, 5
 
 ---
 
-## 3. Deuxième Condition : La Liberté (الحرية)
+## 🔍 Analyse Linguistique (التحليل اللغوي)
 
-### 📌 Principe historique
-
-Historiquement, l'esclave ne possédait pas ses biens, donc la Zakat n'était pas obligatoire sur lui. Cette condition n'a plus d'application pratique aujourd'hui.
-
-> 💡 **Note :** Cette condition est mentionnée pour la complétude académique. L'esclavage tel qu'il existait n'existe plus.
-
----
-
-## 4. Troisième Condition : La Propriété Complète (الملك التام)
-
-### 📌 Définition
-
-Le **Milk At-Tam** (الملك التام) signifie que le propriétaire a le plein pouvoir de disposition sur le bien : il peut l'utiliser, le vendre, le donner, etc.
-
-### 📋 Ce qui constitue une propriété complète
-
-| Situation | Propriété complète ? | Zakat ? |
-|-----------|---------------------|---------|
-| **Argent en banque** | ✅ Oui | ✅ Due |
-| **Salaire reçu** | ✅ Oui | ✅ Due (après Hawl) |
-| **Héritage non partagé** | ✅ Oui, dès le décès | ✅ Due sur sa part |
-| **Dot promise non reçue** | ❌ Non | ❌ Pas due |
-| **Créance douteuse** | ⚠️ Partielle | ⚠️ Divergence |
-| **Bien en litige** | ❌ Non | ❌ Pas due |
-| **Bien volé/perdu** | ❌ Non | ❌ Pas due |
-| **Bien mis en gage** | ⚠️ Partielle | ⚠️ Divergence |
-
-### ⚠️ Cas de la créance (الدين)
-
-#### Qu'est-ce qu'une créance ?
-
-C'est l'argent qu'une personne vous doit (prêt, vente à crédit, etc.).
-
-| Type de créance | 🟡 Malikite |
-|-----------------|-------------|
-| **Créance sûre (sur solvable)** | Zakat due **une fois récupérée**, pour une seule année |
-| **Créance douteuse** | Pas de Zakat jusqu'à récupération, puis 1 année |
-| **Créance irrécouvrable** | Pas de Zakat |
-
-> 💡 **Position Malikite :** Pour une créance sûre, on attend de la récupérer, puis on paie la Zakat d'une seule année, quel que soit le nombre d'années passées.
-
-### 📊 Positions des écoles sur les créances
-
-| École | Créance sûre | Créance douteuse |
-|-------|--------------|------------------|
-| 🟡 **Maliki** | Zakat à la récupération (1 an) | Zakat à la récupération (1 an) |
-| 🟢 Hanafi | Zakat à la récupération (toutes les années) | Zakat à la récupération (toutes les années) |
-| 🔵 Shafi'i | Zakat chaque année même avant récupération | Pas de Zakat avant récupération |
-| 🟣 Hanbali | Zakat à la récupération (toutes les années) | Pas de Zakat |
+| Terme Arabe | Translittération | Sens dans les textes |
+|-------------|------------------|---------------------|
+| **نِصَاب** | Nisab | Le seuil : « cinq awāq », « cinq awsuq », « cinq chameaux » (Al-Bukhari 1447) |
+| **حَوْل** | Hawl | L'année qui s'écoule sur le bien (Al-Muwaṭṭa' 17, 6) |
+| **فَائِدَة** | Fā'ida | Un bien nouvellement acquis (don, héritage, gain) ; Mālik lui donne sa propre année (Al-Muwaṭṭa' 17, 7) |
+| **دَيْن** | Dayn | La dette : celle qu'on te doit ou celle que tu dois (Al-Muwaṭṭa' 17, 18) |
+| **نَاضّ** | Nādd | L'argent liquide, par opposition aux marchandises (Al-Muwaṭṭa' 17, 18) |
 
 ---
 
-## 5. Quatrième Condition : Le Nisab (النصاب)
+## 📚 Explication Détaillée (الشرح المفصل)
 
-### 📌 Définition
+### 🔷 1. Être musulman
 
-Le **Nisab** (النصاب) est le seuil minimum de richesse à partir duquel la Zakat devient obligatoire. En dessous de ce seuil, pas de Zakat.
+La zakat suit l'attestation de foi : le Prophète ﷺ ordonna à Mu'adh d'appeler d'abord à l'attestation, puis à la prière, puis d'informer de la zakat (Al-Bukhari 1395).
 
-> Le Prophète ﷺ a dit : **« Pas de Zakat en dessous de 5 awsuq (de grains), pas de Zakat en dessous de 5 awaq (d'argent), pas de Zakat en dessous de 5 dhawd (de chameaux) »** — Al-Bukhari (1447), Muslim (979)
+🟡 Mālik : la zakat a été imposée aux musulmans « pour les purifier et être rendue à leurs pauvres » ; il n'y a pas de zakat sur les palmiers, les vignes, les cultures et les troupeaux des gens de la dhimma (Al-Muwaṭṭa' 17, 42).
 
-### 📋 Les différents Nisab
+### 🔷 2. Le nisab
 
-| Type de bien | Nisab | Équivalent moderne |
-|--------------|-------|-------------------|
-| **Or** | 20 mithqal (دينار) | **85 grammes** d'or pur |
-| **Argent** | 200 dirhams | **595 grammes** d'argent pur |
-| **Monnaie** | Équivalent à l'or ou l'argent | Variable selon le cours |
-| **Commerce** | Équivalent à l'or ou l'argent | Variable |
-| **Chameaux** | 5 chameaux | 5 chameaux |
-| **Vaches** | 30 vaches | 30 vaches |
-| **Moutons** | 40 moutons | 40 moutons |
-| **Céréales** | 5 wasq | **653 kg** environ |
+| Bien | Nisab | Preuve |
+|------|-------|--------|
+| **Argent** | Cinq awāq, soit deux cents dirhams | « Pas de sadaqa en dessous de cinq awāq » (Al-Bukhari 1447) ; avec cent quatre-vingt-dix dirhams seulement, « rien n'est dû » (Al-Bukhari 1454) |
+| **Or** | Vingt dinars | 🟡 Mālik : « La Sunna sur laquelle il n'y a pas de divergence chez nous : la zakat est due sur vingt dinars comme elle est due sur deux cents dirhams » (Al-Muwaṭṭa' 17, 7) |
+| **Chameaux** | Cinq | Al-Bukhari (1447) |
+| **Bovins** | Trente | 🟡 Mālik (Al-Muwaṭṭa' 17, 23) |
+| **Ovins et caprins** | Quarante | Al-Bukhari (1454) |
+| **Récoltes** | Cinq awsuq | Al-Bukhari (1447) |
 
-### ⚠️ Quel Nisab utiliser pour la monnaie ?
+🟡 **Précisions de Mālik** (Al-Muwaṭṭa' 17, 7) :
+- Vingt dinars nettement incomplets ne doivent pas de zakat ; s'ils atteignent vingt dinars de poids, elle est due. De même pour deux cents dirhams.
+- Celui qui possède cent soixante dirhams ne doit pas de zakat, même si, au change de son pays, ils valent vingt dinars : la zakat n'est due que sur vingt dinars ou deux cents dirhams.
+- Entre associés, seul celui dont la part atteint vingt dinars ou deux cents dirhams paie la zakat.
 
-| École | Référence |
-|-------|-----------|
-| 🟡 **Maliki** | **Le plus avantageux pour les pauvres** (généralement l'argent car moins cher) |
-| 🟢 Hanafi | Or ou argent selon ce qui est plus favorable aux pauvres |
-| 🔵 Shafi'i | Or ou argent |
-| 🟣 Hanbali | Or ou argent |
+> ⚠️ Les dinars et les dirhams étaient des pièces pesées. Ce cours ne donne pas leur équivalent en grammes ni en euros : pour connaître la valeur du nisab aujourd'hui, demande à une personne de science.
 
-> 💡 **Application pratique :** En décembre 2024, le Nisab de l'or (85g × ~70€/g) ≈ **5 950€**, tandis que le Nisab de l'argent (595g × ~0.90€/g) ≈ **535€**. Les Malikites recommandent d'utiliser le Nisab de l'argent car il fait payer la Zakat à plus de personnes, ce qui bénéficie davantage aux pauvres.
+### 🔷 3. Le passage d'une année (الحول)
 
-### 📌 Le Nisab doit-il être maintenu toute l'année ?
+| Bien | Règle | Preuve |
+|------|-------|--------|
+| **Argent possédé** | Pas de zakat avant qu'une année ne se soit écoulée | Ibn 'Umar (Al-Muwaṭṭa' 17, 6) |
+| **Bénéfice du commerce** | Il suit le capital : dix dinars investis qui deviennent vingt à la fin de l'année paient la zakat aussitôt | 🟡 Mālik (Al-Muwaṭṭa' 17, 7) |
+| **Loyers et revenus de location** | Pas de zakat avant qu'une année ne se soit écoulée depuis qu'on les a perçus | 🟡 Mālik (Al-Muwaṭṭa' 17, 7) |
+| **Petits du troupeau** | Ils comptent avec le troupeau | 🟡 Mālik (Al-Muwaṭṭa' 17, 24) |
+| **Héritage** | Pas de zakat avant qu'une année ne se soit écoulée sur lui | 🟡 Mālik (Al-Muwaṭṭa', livre de la zakat) |
+| **Récoltes** | Pas d'année : la zakat est due à la récolte | Al-An'am : 141 |
 
-| École | Condition |
-|-------|-----------|
-| 🟡 **Maliki** | Nisab requis au **début ET à la fin** de l'année ; les fluctuations intermédiaires sont ignorées |
-| 🟢 Hanafi | Nisab au début ET à la fin, fluctuations ignorées |
-| 🔵 Shafi'i | Nisab **tout au long** de l'année |
-| 🟣 Hanbali | Nisab tout au long de l'année |
+> 📅 Les mois de l'islam se comptent par la lune : *« Ils t'interrogent sur les nouvelles lunes - Dis : « Elles servent aux gens pour compter le temps, et aussi pour le hajj [pèlerinage] »* (Al-Baqara : 189).
 
-> 💡 **Position Malikite :** Si vous avez le Nisab au début de Ramadan et à la fin de Ramadan l'année suivante, la Zakat est due même si votre fortune a baissé entre-temps.
+### 🔷 4. La créance : l'argent qu'on te doit
 
----
+🟡 Mālik : « La règle sur laquelle il n'y a pas de divergence chez nous, pour la créance : son propriétaire ne la zakate pas avant de l'avoir reçue ; même si elle est restée plusieurs années chez le débiteur, il ne doit, quand il la reçoit, qu'une seule zakat » (Al-Muwaṭṭa' 17, 18).
 
-## 6. Cinquième Condition : Le Hawl (حولان الحول)
+Il en donne la raison : les marchandises gardées plusieurs années pour le commerce ne paient qu'une zakat quand on les vend ; et l'on ne paie pas la zakat d'un bien avec un autre bien (Al-Muwaṭṭa' 17, 18).
 
-### 📌 Définition
+> 🏛️ **L'Académie internationale du fiqh islamique** (résolution n° 1, 2ᵉ session, Djeddah, 1985) a constaté qu'aucun texte du Coran ni de la Sunna ne détaille la zakat des créances, et que les écoles divergent. Elle a décidé : la zakat est due **chaque année** si le débiteur est solvable et disposé à payer ; elle est due **après une année à compter du remboursement** si le débiteur est insolvable ou s'il fait traîner.
 
-Le **Hawl** (الحول) est le passage d'une **année lunaire complète** (354 jours) depuis que le bien a atteint le Nisab.
+### 🔷 5. La dette : l'argent que tu dois
 
-> Le Prophète ﷺ a dit : **« Pas de Zakat sur un bien avant qu'une année ne soit écoulée »** — At-Tirmidhi (631)
+| Point | Preuve |
+|-------|--------|
+| **Payer d'abord ses dettes** | 'Uthmān disait : « Voici le mois de votre zakat. Que celui qui a une dette la rembourse, afin que vos biens soient nets, et vous en paierez la zakat » (Al-Muwaṭṭa' 17, 16) |
+| **Une dette égale à son bien** | Sulaymān ibn Yasār, interrogé sur un homme qui a un bien et une dette du même montant : « Pas de zakat » (Al-Muwaṭṭa' 17, 18) |
+| 🟡 **Ce que disait Mālik** | Celui qui a une dette, des marchandises qui suffisent à la rembourser et de l'argent liquide qui atteint le nisab paie la zakat de cet argent ; s'il n'a, en marchandises et en argent, que de quoi rembourser sa dette, il ne paie pas de zakat, tant que son argent ne dépasse pas sa dette d'un nisab (Al-Muwaṭṭa' 17, 18) |
 
-### 📋 Biens soumis au Hawl
+### 🔷 6. Les biens des orphelins
 
-| Bien | Hawl requis ? |
-|------|---------------|
-| **Or et argent** | ✅ Oui |
-| **Monnaie** | ✅ Oui |
-| **Marchandises** | ✅ Oui |
-| **Bétail** | ✅ Oui |
-| **Céréales et fruits** | ❌ Non — Zakat à la récolte |
-| **Trésors et mines** | ❌ Non — Zakat immédiate |
+| Point | Preuve |
+|-------|--------|
+| **La zakat est due** | 'Ā'isha prélevait la zakat sur les biens des orphelins dont elle avait la charge (Al-Muwaṭṭa' 17, 13) |
+| 🟡 **Les faire fructifier** | Mālik : « Il n'y a pas de mal à faire du commerce avec les biens des orphelins, pour eux, si le tuteur y est autorisé » (Al-Muwaṭṭa' 17, 15) |
 
-### 📌 Quand commence le Hawl ?
+### 🔷 7. L'indemnité de fin de carrière
 
-Le Hawl commence le jour où :
-1. Le bien atteint le Nisab
-2. Toutes les autres conditions sont remplies
-
-### 📌 Le Hawl et les gains en cours d'année
-
-#### Règle du rattachement (ضم الربح إلى الأصل)
-
-| Situation | Règle Malikite |
-|-----------|----------------|
-| **Profit commercial** | Se rattache au capital initial — même Hawl |
-| **Petit d'animal** | Se rattache au troupeau mère — même Hawl |
-| **Salaire mensuel** | Chaque salaire a son propre Hawl (ou choisir une date fixe) |
-| **Héritage/Don** | Nouveau Hawl propre |
-
-> 💡 **Exemple :** Un commerçant a 10 000€ de capital au 1er Muharram. Au 1er Rajab, il fait 5 000€ de bénéfice. Au 1er Muharram suivant, il paie la Zakat sur 15 000€ (le profit suit le capital).
-
-### 📊 Positions des écoles sur les salaires
-
-Pour les revenus réguliers (salaires), les savants contemporains proposent :
-
-| Approche | Description |
-|----------|-------------|
-| **Hawl individuel** | Chaque salaire a son propre Hawl (difficile à suivre) |
-| **Date anniversaire** | Choisir une date (ex: Ramadan) et payer sur tout ce qu'on possède |
-| **Zakat immédiate** | Payer 2.5% dès réception du salaire (par précaution) |
-
-> 💡 **Conseil pratique :** Beaucoup de savants recommandent de choisir Ramadan comme date anniversaire annuelle et de calculer la Zakat sur l'ensemble des biens à ce moment-là.
+> 🏛️ **L'Académie internationale du fiqh islamique** (résolution n° 143, 16ᵉ session, Dubaï, 2005) : l'indemnité de fin de service ne doit pas de zakat pendant les années de travail, car l'employé n'en a pas la pleine propriété ; quand son montant est fixé et qu'elle lui est versée, en une fois ou par versements, il l'ajoute à ses biens soumis à la zakat. La pension de retraite suit la même règle.
 
 ---
 
-## 7. Sixième Condition : L'Absence de Dette (عدم الدين)
+## ⚖️ Points tirés des textes
 
-### 📊 POSITIONS DES ÉCOLES
-
-La dette diminue-t-elle le Nisab pour la Zakat ?
-
-| École | Dette et Zakat |
-|-------|----------------|
-| 🟡 **Maliki** | La dette **diminue le Nisab** pour l'or, l'argent, la monnaie et le commerce, mais **pas** pour les biens apparents (bétail, récoltes) |
-| 🟢 Hanafi | La dette diminue le Nisab pour tous les biens |
-| 🔵 Shafi'i | La dette **ne diminue pas** le Nisab |
-| 🟣 Hanbali | La dette diminue le Nisab pour tous les biens |
-
-### 📌 Position Malikite détaillée
-
-| Type de bien | Arabe | Dette déduite ? |
-|--------------|-------|-----------------|
-| **Biens apparents** (bétail, récoltes) | الأموال الظاهرة | ❌ Non |
-| **Or, argent, monnaie, commerce** | العين وعروض التجارة | ✅ Oui (sauf si d'autres biens couvrent la dette) |
-
-> 💡 **Explication Malikite :** La dette fait tomber la Zakat de l'or, de l'argent, de la monnaie et des marchandises (sauf si l'on possède d'autres biens, hors nécessités, qui la couvrent). Elle ne diminue pas la Zakat des biens apparents (troupeaux, récoltes), que le collecteur prélevait sans tenir compte des dettes.
-
-### 📌 Exemple pratique
-
-> **Scénario :** Ahmed possède 10 000€ en épargne et doit 3 000€ à la banque.
-> 
-> - **🟡 Malikite :** La Zakat est due sur 7 000€ (la dette est déduite de la monnaie), sauf si Ahmed possède d'autres biens hors nécessités couvrant la dette
-> - **🟢 Hanafi :** La Zakat est due sur 7 000€ (10 000 - 3 000)
-> - **🔵 Shafi'i :** La Zakat est due sur 10 000€
-> - **🟣 Hanbali :** La Zakat est due sur 7 000€
+1. **Un seuil pour chaque bien :** « Pas de sadaqa en dessous de cinq awāq » (Al-Bukhari 1447).
+2. **Une année pour l'argent et le bétail, pas pour les récoltes :** Ibn 'Umar (Al-Muwaṭṭa' 17, 6) ; *« le jour de la récolte »* (Al-An'am : 141).
+3. **La dette pèse sur la zakat :** 'Uthmān demandait de rembourser ses dettes avant de payer la zakat (Al-Muwaṭṭa' 17, 16).
+4. **Une seule zakat pour une créance reçue après des années**, chez Mālik (Al-Muwaṭṭa' 17, 18).
 
 ---
 
-## 8. Cas Particuliers
+## 📌 Cas Pratiques
 
-### 📌 Zakat des biens de l'enfant et du fou
+### 🤝 Cas 1 : Le prêt remboursé après trois ans
 
-| École | Zakat obligatoire ? | Qui paie ? |
-|-------|---------------------|------------|
-| 🟡 **Maliki** | ✅ **Oui** | Le tuteur (waliy) |
-| 🟢 Hanafi | ❌ Non | — |
-| 🔵 Shafi'i | ✅ Oui | Le tuteur |
-| 🟣 Hanbali | ✅ Oui | Le tuteur |
+> **Situation** : Ahmed a prêté 3 000 € à un ami. L'ami le rembourse trois ans plus tard. Ahmed doit-il trois années de zakat ?
 
-> 💡 **Position Malikite :** La Zakat est le droit des pauvres, pas une punition pour le riche. L'enfant et le fou ont des biens, donc la Zakat est due.
+<details>
+<summary>📜 Voir la réponse</summary>
 
-### 📌 Zakat des biens communs (الخلطة)
+🟡 Mālik : même si la créance est restée plusieurs années chez le débiteur, son propriétaire ne doit, quand il la reçoit, « qu'une seule zakat ». — Al-Muwaṭṭa' 17, 18
 
-Quand deux personnes mélangent leurs biens (troupeaux, commerce en société) :
+🏛️ L'Académie du fiqh (résolution n° 1) distingue : si l'ami était solvable et prêt à rembourser, la zakat est due pour chaque année.
 
-| Règle Malikite |
-|----------------|
-| Si les biens sont **mélangés** de façon indiscernable → Zakat calculée sur le total, puis partagée proportionnellement |
-| Si les biens sont **distincts** → Chacun calcule sa Zakat séparément |
-
-### 📌 Zakat et investissements modernes
-
-| Type d'investissement | Zakat due ? | Calcul |
-|-----------------------|-------------|--------|
-| **Actions pour trading** | ✅ Oui | Sur la valeur marchande (2.5%) |
-| **Actions pour dividendes** | ✅ Sur les dividendes | Sur les revenus reçus |
-| **Immobilier locatif** | ✅ Sur les loyers | Sur les revenus épargnés |
-| **Immobilier à revendre** | ✅ Oui | Sur la valeur marchande (2.5%) |
-| **Résidence principale** | ❌ Non | Pas de Zakat |
+</details>
 
 ---
 
-## 9. Erreurs Courantes à Éviter
+### ⚖️ Cas 2 : Autant de dettes que d'économies
 
-### ❌ Ce qu'il ne faut pas faire
+> **Situation** : Sarah a 10 000 € d'économies et doit 10 000 € à son frère.
 
-| Erreur | Correction |
-|--------|------------|
-| Calculer en année solaire | Utiliser l'**année lunaire** (354 jours) |
-| Oublier de vérifier le Nisab | Calculer d'abord si on atteint le seuil |
-| Oublier la dette (Malikite) | Déduire la dette de l'or, de l'argent et de la monnaie, pas du bétail ni des récoltes |
-| Ignorer les biens de ses enfants | Le tuteur doit payer la Zakat de leurs biens |
-| Attendre pour les récoltes | Pas de Hawl pour les récoltes — Zakat immédiate |
-| Mélanger Nisab or et argent | Chaque métal a son propre Nisab |
+<details>
+<summary>📜 Voir la réponse</summary>
+
+Sulaymān ibn Yasār, interrogé sur un homme qui a un bien et une dette du même montant : **« Pas de zakat. »** — Al-Muwaṭṭa' 17, 18
+
+</details>
 
 ---
 
-## 🎯 Résumé des Conditions (Malikite)
+### 📈 Cas 3 : Dix dinars devenus vingt
 
-| Condition | Explication | Exception |
-|-----------|-------------|-----------|
-| **Islam** | Obligatoire seulement sur les musulmans | — |
-| **Liberté** | Condition historique | — |
-| **Propriété complète** | Pouvoir de disposition | Créances : Zakat à récupération |
-| **Nisab** | Seuil minimum de richesse | Variable selon le bien |
-| **Hawl** | 1 année lunaire | Pas pour récoltes/mines |
-| **Dette et biens apparents** | Dette déduite pour or/argent/monnaie/commerce | Pas pour bétail/récoltes |
+> **Situation** : Youssef investit dix dinars dans le commerce. À la fin de l'année, il en a vingt.
+
+<details>
+<summary>📜 Voir la réponse</summary>
+
+🟡 Mālik : il en paie la zakat aussitôt, sans attendre une nouvelle année, car l'année s'est écoulée sur son capital et il en a maintenant vingt. — Al-Muwaṭṭa' 17, 7
+
+</details>
 
 ---
 
-## 📚 Sources
+### 🏠 Cas 4 : Le loyer encaissé
 
-1. Sahih Al-Bukhari, Livre de la Zakat, Hadiths n° 1395, 1447
-2. Sahih Muslim, Hadith n° 979
-3. Sunan At-Tirmidhi, Hadith n° 631
-4. Sunan Ibn Majah, Hadith n° 1792
-5. Al-Mudawwana de l'Imam Malik
-6. Mukhtasar Khalil (Fiqh Maliki)
-7. Ash-Sharh Al-Kabir d'Ad-Dardir
-8. Bidayat Al-Mujtahid d'Ibn Rushd
-9. Fiqh Az-Zakat de Yusuf Al-Qaradawi
+> **Situation** : Leïla loue un appartement et encaisse chaque mois un loyer.
+
+<details>
+<summary>📜 Voir la réponse</summary>
+
+🟡 Mālik : pour les loyers, il n'y a pas de zakat, peu ou beaucoup, avant qu'une année ne se soit écoulée depuis le jour où on les a perçus. — Al-Muwaṭṭa' 17, 7
+
+🏛️ L'Académie du fiqh (résolution n° 2, 2ᵉ session, Djeddah, 1985) : pas de zakat sur l'appartement loué lui-même ; la zakat est due sur les loyers, au quart du dixième, après une année.
+
+</details>
+
+---
+
+## ❓ Questions d'auto-évaluation
+
+1. Quels sont les nisabs de l'argent, de l'or, des chameaux et des ovins ?
+2. Que disait Ibn 'Umar de l'année qui doit s'écouler sur le bien ?
+3. Combien de zakats Mālik demande-t-il pour une créance reçue après des années ?
+4. Que demandait 'Uthmān à ceux qui avaient des dettes ?
+
+---
+
+## 📝 Résumé de la leçon
+
+- La zakat est due par le musulman (Al-Bukhari 1395 ; Al-Muwaṭṭa' 17, 42), sur un bien qui atteint le nisab (Al-Bukhari 1447).
+- L'argent, les marchandises et le bétail attendent une année (Al-Muwaṭṭa' 17, 6) ; les récoltes paient le jour de la récolte (Al-An'am : 141).
+- Le bénéfice suit le capital ; l'héritage et les loyers ont leur propre année (Mālik, Al-Muwaṭṭa' 17, 7).
+- La dette se rembourse avant la zakat (Al-Muwaṭṭa' 17, 16) ; une créance ne paie, chez Mālik, qu'une zakat quand on la reçoit (Al-Muwaṭṭa' 17, 18).
+
+---
+
+## 📝 Invocation de Clôture
+
+> **﴿ رَبَّنَا لَا تُؤَاخِذْنَا إِنْ نَسِينَا أَوْ أَخْطَأْنَا ﴾**
+> *« Seigneur, ne nous châtie pas s'il nous arrive d'oublier ou de commettre une erreur. »* — [Al-Baqara : 286]
 `;
