@@ -1,44 +1,36 @@
 /**
- * Fiqh - Lesson 022: صلاة العيدين (Eid Prayers)
- * English Content - Multi-Madhhab Approach (Maliki Priority)
+ * Fiqh - Lesson 022: صلاة العيدين (The Prayer of the Two 'Eids)
+ * English content - aligned on the verified French version (sources: Qur'an, Bukhari, Muslim, Abu Dawud, Muwatta)
  */
 
-export const content = `# 📜 صَلَاةُ الْعِيدَيْنِ — The Two Eid Prayers
+export const content = `# 📜 صَلَاةُ الْعِيدَيْنِ — The Prayer of the Two 'Eids
 
-> *"Allah has replaced these with two better ones: the day of Al-Adha and the day of Al-Fitr"* — Two blessed festivals Allah bestowed upon this nation.
+> *"Allah has given you in their place two better days: the day of Al-Adha and the day of Al-Fitr"* (Abu Dawud 1134) — The two 'Eids are days of prayer, takbir and joy.
 
 ---
 
 ## 📜 Foundational Texts (النصوص الأساسية)
 
-### Qur'anic Verses
+### The Qur'an
 
-> *"He has certainly succeeded who purifies himself. And mentions the name of his Lord and prays"*
-> *Indeed successful is the one who purifies themselves, remembers the name of their Lord, and prays*
-> — [Al-A'la: 14-15]
+> **﴿ وَلِتُكْمِلُوا الْعِدَّةَ وَلِتُكَبِّرُوا اللَّهَ عَلَىٰ مَا هَدَاكُمْ وَلَعَلَّكُمْ تَشْكُرُونَ ﴾**
+> *"…and [wants] for you to complete the period and to glorify Allah for that [to] which He has guided you; and perhaps you will be grateful."*
+> — [Al-Baqara: 185]
 
-### Prophetic Hadith
+### The Sunnah
 
-> On the authority of **Anas ibn Malik** رضي الله عنه who said: The Messenger of Allah ﷺ arrived in Medina and they had two days of celebration, so he said:
-> **"Allah has replaced these with two better ones: the day of Al-Adha and the day of Al-Fitr"**
-> — Abu Dawud (1134)
+> عَنْ **أَنَسٍ** رَضِيَ اللهُ عَنْهُ قَالَ: قَدِمَ رَسُولُ اللهِ ﷺ الْمَدِينَةَ وَلَهُمْ يَوْمَانِ يَلْعَبُونَ فِيهِمَا، فَقَالَ:
+> **« إِنَّ اللَّهَ قَدْ أَبْدَلَكُمْ بِهِمَا خَيْرًا مِنْهُمَا: يَوْمَ الْأَضْحَى وَيَوْمَ الْفِطْرِ »**
+> *"Allah has given you in their place two better days: the day of Al-Adha and the day of Al-Fitr."*
+> — Sunan Abu Dawud (1134)
 
-### 📚 Referencing (التخريج)
+> عَنْ **أَبِي سَعِيدٍ الْخُدْرِيِّ** رَضِيَ اللهُ عَنْهُ:
+> *The Prophet ﷺ went out to the prayer ground (musalla) on the day of Fitr and of Adha. The first thing he did was the prayer; then he stood facing the people, who were seated in their rows, and exhorted them.*
+> — Sahih Al-Bukhari (956)
 
-| Source | Number | Ruling |
-|--------|--------|--------|
-| **Sunan Abu Dawud** | 1134 | ✅ Authentic |
-| **Sahih Al-Bukhari** | 953 | ✅ Authentic |
-
----
-
-## 🎓 Scholarly Sayings (أقوال العلماء)
-
-> **Imam Malik** رحمه الله said in *Al-Mudawwana*:
-> *"Eid prayer is an emphasized sunna, and the people of villages and countryside should pray it."*
-
-> **Ibn Rushd** رحمه الله said in *Bidayat Al-Mujtahid*:
-> *"They differed on its ruling: Abu Hanifa said wajib, while Shafi'i and Malik said emphasized sunna."*
+> عَنْ **أُمِّ عَطِيَّةَ** رَضِيَ اللهُ عَنْهَا:
+> *"The Messenger of Allah ﷺ ordered us to bring out, at Fitr and Adha, the young girls, the menstruating women and those kept in seclusion. The menstruating women kept away from the prayer and took part in the good and in the supplication of the Muslims."*
+> — Sahih Muslim (890); Al-Bukhari (974)
 
 ---
 
@@ -46,222 +38,113 @@ export const content = `# 📜 صَلَاةُ الْعِيدَيْنِ — The T
 
 ### Vocabulary Table
 
-| Term | Root | Technical Definition |
-|------|------|----------------------|
-| **Al-'Eid (العِيد)** | ع-و-د | A day that returns every year with joy |
-| **Al-Fitr (الفِطْر)** | ف-ط-ر | Breaking the fast |
-| **Al-Adha (الأَضْحَى)** | ض-ح-و | Time of sacrifice (forenoon) |
-| **At-Takbir (التَّكْبِير)** | ك-ب-ر | Saying "Allahu Akbar" |
+| Arabic Term | Transliteration | Root | Technical Definition |
+|-------------|-----------------|------|---------------------|
+| **عِيد** | 'Id | ع-و-د | Feast that returns every year |
+| **فِطْر** | Fitr | ف-ط-ر | Breaking of the fast |
+| **أَضْحَى** | Adha | ض-ح-و | Sacrifice offered in the forenoon |
+| **مُصَلَّى** | Musalla | ص-ل-و | Open prayer ground |
+| **تَكْبِير** | Takbir | ك-ب-ر | Saying "Allahu akbar" |
 
 ---
 
 ## 📚 Detailed Explanation (الشرح المفصل)
 
-### 🔷 Ruling on Eid Prayer
+### 🔷 The Form of the Prayer
 
-| School | Ruling | Detail |
-|--------|--------|--------|
-| 🟡 **Maliki** | **Emphasized Sunna** | Strongly recommended |
-| 🟢 Hanafi | Wajib | For those obligated with Jumu'ah |
-| 🔵 Shafi'i | Emphasized Sunna | Recommended |
-| 🟣 Hanbali | Collective Obligation | Fard Kifaya |
+| Element | Source |
+|---------|--------|
+| **Without adhan or iqama** | Jabir: he began with the prayer before the sermon, without adhan or iqama (Muslim 885). 🟡 Malik: "That is the sunna about which there is no disagreement among us" (Al-Muwatta' 10, 1) |
+| **The prayer before the sermon** | The first thing he did was the prayer, then he exhorted the people (Al-Bukhari 956) |
+| **Two rak'at, nothing before or after** | He prayed two rak'at on the day of Fitr, praying nothing before or after them (Al-Bukhari 989); Ibn 'Umar did the same (Al-Muwatta' 10, 10) |
+| **The surahs** | Qaf and Al-Qamar (Muslim 891; Al-Muwatta' 10, 8), or Al-A'la and Al-Ghashiya (Muslim 878) |
 
-### 🔷 Time of Prayer
+### 🔷 The Takbirat
 
-| Point | Rule |
-|-------|------|
-| **Start** | When sun rises a spear's length (~15-20 min after sunrise) |
-| **End** | At zenith (zawal) |
+> Nafi': **"I attended Adha and Fitr with Abu Hurayra: he said seven takbirat in the first rak'a before the recitation, and five in the second before the recitation."** 🟡 Malik: "That is the practice among us."
+> — [Al-Muwatta' 10, 9]
 
-| Eid | Recommendation |
-|-----|----------------|
-| **Eid Al-Fitr** | **Delay** prayer to allow payment of Zakat Al-Fitr |
-| **Eid Al-Adha** | **Hasten** prayer to allow sacrifice |
+### 🔷 One Who Missed the Prayer
 
-### 🔷 Description of the Prayer
+> 🟡 Malik, about one who finds that the people have already left: he does not see any prayer due from him, neither at the prayer ground nor at home; if he prays at the prayer ground or at home, Malik sees no harm in it, and he says seven takbirat in the first rak'a and five in the second, before the recitation.
+> — [Al-Muwatta' 10, 9]
 
-| Element | Description |
-|---------|-------------|
-| **Number of rak'at** | 2 rak'at |
-| **No adhan or iqama** | Starts directly |
-| **Recitation** | Aloud |
-| **Recommended Surahs** | Al-A'la + Al-Ghashiya, or Qaf + Al-Qamar |
+### 🔷 The Sunnas of the Day of 'Eid
 
-### 🔷 Takbirat According to Schools
+| Sunna | Source |
+|-------|--------|
+| **The ghusl** | Ibn 'Umar performed ghusl on the day of Fitr before going out to the prayer ground (Al-Muwatta' 10, 2) |
+| **Eating before (Fitr)** | He did not go out on the day of Fitr until he had eaten some dates, an odd number (Al-Bukhari 953) |
+| **For Adha** | 🟡 Malik did not see this obligation to eat before going out for Adha (Al-Muwatta' 10, 7) |
+| **Changing route** | On the day of 'Eid, he came back by a different road from the one he went by (Al-Bukhari 986) |
+| **Women** | They went out, and the menstruating women kept away from the prayer while taking part in the supplications (Muslim 890) |
+| **The takbir** | The menstruating women "say the takbir with them and supplicate with them" (Al-Bukhari 971) |
+| **No fasting** | 'Umar: the Prophet ﷺ forbade fasting on these two days (Al-Muwatta' 10, 5) |
 
-| School | 1st Rak'a | 2nd Rak'a |
-|--------|-----------|-----------|
-| 🟡 **Maliki** | **6 after ihram** | **5 after standing** |
-| 🟢 Hanafi | 3 after ihram | 3 before ruku' |
-| 🔵 Shafi'i | 7 after ihram | 5 after standing |
-| 🟣 Hanbali | 6 after ihram | 5 after standing |
+### 🔷 The Takbir of the Days of Tashriq
 
-### 🔷 The Eid Khutba
+> **﴿ وَاذْكُرُوا اللَّهَ فِي أَيَّامٍ مَّعْدُودَاتٍ ﴾**
+> *"And remember Allah during [specific] numbered days."* — [Al-Baqara: 203]
 
-| Aspect | Rule |
-|--------|------|
-| **When** | **After** the prayer (unlike Jumu'ah) |
-| **Number** | 2 khutbas with a sitting between |
-| **Status** | Sunna (recommended) |
-
-### 🔷 Takbir Formula
-
-<div dir="rtl">
-
-**اللهُ أَكْبَرُ، اللهُ أَكْبَرُ، لَا إِلَهَ إِلَّا اللهُ، وَاللهُ أَكْبَرُ، اللهُ أَكْبَرُ، وَلِلَّهِ الْحَمْدُ**
-
-*Allahu Akbar, Allahu Akbar, La ilaha illa Allah, wa Allahu Akbar, Allahu Akbar, wa lillahi al-hamd*
-
-</div>
-
----
-
-## ⚖️ Points of View of the Schools (آراء المذاهب)
-
-| Issue | 🟡 Maliki | 🟢 Hanafi | 🔵 Shafi'i | 🟣 Hanbali |
-|-------|-----------|-----------|------------|------------|
-| **Ruling** | **Emphasized Sunna** | Wajib | Emphasized Sunna | Fard Kifaya |
-| **Takbirat** | **6 + 5** | 3 + 3 | 7 + 5 | 6 + 5 |
-| **Making up alone** | **No** | No | Yes | Yes |
-| **Restricted takbir** | **Dhuhr 10th to Subh 13th** | Fajr 9th to Asr 13th | Subh 9th to Asr 13th | Fajr 9th to Asr 13th |
-
----
-
-## 🌍 Modern Applications (التطبيقات المعاصرة)
-
-| Situation | Problem | Shariah Solution |
-|-----------|---------|------------------|
-| 🌧️ **Rainy Eid day** | Cannot go out | Prayer in the mosque is permissible |
-| 🏢 **Distant musalla** | Difficulty | Permissible anywhere the congregation fits |
-| ⏰ **Missed the time** | Slept or forgot | In Maliki school, no individual makeup |
-| 🏠 **Woman at home** | Should she pray? | Difference of opinion; better to go to musalla |
+> 🟡 Malik: "The practice among us is that the takbir of the days of Tashriq is said after the prayers. It begins with the takbir of the imam, and of the people with him, after Dhuhr on the day of sacrifice, and ends after Subh on the last day of Tashriq."
+> — [Al-Muwatta' 20, 204]
 
 ---
 
 ## ⚠️ Common Mistakes (الأخطاء الشائعة)
 
-| Mistake | ❌ What some do | ✅ The correct way |
-|---------|-----------------|-------------------|
-| **Wrong takbirat count** | Incorrect number | 6 in 1st, 5 in 2nd (Maliki) |
-| **Praying before sun rises** | Immediately after sunrise | Wait 15-20 minutes |
-| **Skipping takbir** | Not saying takbir on the way | Takbir is emphasized sunna |
-| **Eating before Adha prayer** | Eating breakfast | Fast until return from prayer |
+| Mistake | Correction |
+|---------|------------|
+| Giving the adhan or iqama | He prayed without adhan or iqama (Muslim 885; Al-Muwatta' 10, 1) |
+| Giving the sermon before the prayer | The prayer first, then the sermon (Al-Bukhari 956) |
+| Going out without eating on the day of Fitr | He ate some dates before going out (Al-Bukhari 953) |
+| Preventing women from going out | He ordered that they be brought out (Muslim 890) |
+| Fasting on the day of 'Eid | Forbidden (Al-Muwatta' 10, 5) |
 
 ---
 
 ## 🎯 Contemporary Cases
 
-### 🏠 Case 1: Eid Prayer at Home When Mosque is Too Far
+### ⏰ Case 1: Missing the 'Eid prayer
 
-> **Situation:** Ibrahim lives in a rural area 2 hours from the nearest mosque. He cannot reach it on Eid day.
+> **Situation:** Salma woke up too late: the 'Eid prayer is over everywhere.
 
-**❓ Can he pray Eid at home with his family?**
+**❓ Must she make it up?**
 
 <details>
 <summary>📜 See the answer</summary>
 
-**Analysis:**
-
-| Criterion | Application |
-|-----------|-------------|
-| Prayer status | 🟡 Malikis: Emphasized Sunna |
-| Location | Musalla preferred but not required |
-| Congregation | Even small family group is valid |
-| Individual makeup | 🟡 Malikis: No |
-
-> 💡 **Rule:** If one cannot reach a large congregation, it is permissible to pray Eid in a small group at home. According to Malikis, it is not made up individually.
+> 💡 **Rule:** 🟡 Malik does not see any prayer due from her; if she prays at home, he sees no harm in it, with seven takbirat then five before the recitation (Al-Muwatta' 10, 9).
 
 </details>
 
 ---
 
-### ⏰ Case 2: Missing Eid Prayer — Can You Make It Up?
+### 👩 Case 2: A menstruating woman on the day of 'Eid
 
-> **Situation:** Salma overslept and missed the Eid prayer. When she woke up, the prayer had ended everywhere.
+> **Situation:** Amina has her period on the day of 'Eid. She thinks she must stay at home.
 
-**❓ Can she make up the Eid prayer alone?**
+**❓ May she go to the prayer ground?**
 
 <details>
 <summary>📜 See the answer</summary>
 
-**Analysis:**
-
-| Criterion | 🟡 Maliki | 🔵 Shafi'i |
-|-----------|---------|----------|
-| Individual makeup | **No** | Yes, 2 rak'at |
-| Congregational makeup | Permitted | Permitted |
-
-> 💡 **Rule:** According to Malikis and Hanafis, Eid prayer is not made up individually. According to Shafi'is and Hanbalis, one can pray 2 rak'at alone.
+> 💡 **Rule:** Yes. The Prophet ﷺ ordered that menstruating women be brought out: they keep away from the prayer and take part in the good and the supplication (Muslim 890), and say the takbir with the people (Al-Bukhari 971).
 
 </details>
 
 ---
 
-### 🙌 Case 3: Forgetting Some Takbirat During Eid Prayer
+### 🙌 Case 3: How many takbirat?
 
-> **Situation:** During Eid prayer, Karim forgot to make the 6 takbirat in the first rak'a. He realized after ruku'.
+> **Situation:** Karim hears imams say different numbers of takbirat.
 
-**❓ Is his prayer valid? Should he do sujud sahw?**
-
-<details>
-<summary>📜 See the answer</summary>
-
-**Analysis:**
-
-| Criterion | Application |
-|-----------|-------------|
-| Takbirat status | Sunna, not a pillar |
-| If forgotten | Prayer remains valid |
-| Sujud sahw | 🟡 Malikis: Not required |
-
-> 💡 **Rule:** The additional takbirat are Sunna. If forgotten, the prayer is valid and there is no sujud sahw according to Malikis.
-
-</details>
-
----
-
-### 🏠 Case 4: Eid During COVID — Praying at Home with Family
-
-> **Situation:** During the pandemic, mosques are closed. Yusuf's family wants to pray Eid together at home.
-
-**❓ Can they pray Eid at home as a family?**
+**❓ What does the Muwatta' say?**
 
 <details>
 <summary>📜 See the answer</summary>
 
-**Analysis:**
-
-| Criterion | Application |
-|-----------|-------------|
-| Valid excuse | Mosque closure = legitimate excuse |
-| Congregation | Permissible even in small group |
-| Format | 2 rak'at with takbirat |
-| Khutba | Not obligatory at home |
-
-> 💡 **Rule:** When mosques are closed for legitimate cause (pandemic, disaster), it is permissible to pray Eid with family. One family member leads the prayer.
-
-</details>
-
----
-
-### 💼 Case 5: Working on Eid Day — When to Pray
-
-> **Situation:** Amina works at a hospital and cannot take the day off on Eid. Her break is at 10 AM, but Eid prayer is at 8 AM.
-
-**❓ Can she pray Eid during her break?**
-
-<details>
-<summary>📜 See the answer</summary>
-
-**Analysis:**
-
-| Criterion | Application |
-|-----------|-------------|
-| Prayer time | From sunrise (+15-20 min) until zawal |
-| If late | As long as time hasn't exited, prayer is valid |
-| Alone or group | 🟡 Malikis: Congregation preferred |
-
-> 💡 **Rule:** If her break is before zawal, she can join a late prayer or pray with colleagues. After zawal, according to Malikis, it is not made up individually.
+> 💡 **Rule:** Abu Hurayra said seven takbirat in the first rak'a and five in the second, before the recitation; 🟡 Malik: that is the practice in Madina (Al-Muwatta' 10, 9).
 
 </details>
 
@@ -269,67 +152,61 @@ export const content = `# 📜 صَلَاةُ الْعِيدَيْنِ — The T
 
 ## 💭 Reflection
 
-> *"Eid is a day of joy, gratitude, and drawing closer to Allah. It is an opportunity to thank Allah for completing Ramadan (Fitr) or for the sacrifice (Adha)."*
-
-**Questions to ponder:**
-1. Do I use Eid to strengthen family ties?
-2. Do I increase takbir on Eid day?
-3. Do I share my joy with those less fortunate?
+> The Prophet ﷺ arrived in Madina where the people had two days of games. He said to them: **"Allah has given you in their place two better days: the day of Al-Adha and the day of Al-Fitr."** (Abu Dawud 1134)
 
 ---
 
-## ❓ Frequently Asked Questions (الأسئلة الشائعة)
+## ❓ FAQ (الأسئلة الشائعة)
 
-**Q1: Is Eid prayer obligatory?**
-> 🟡 In Maliki school: Emphasized sunna, and abandoning it is blameworthy.
+**Q1: How many takbirat in each rak'a?**
+> Seven in the first, five in the second, before the recitation (Abu Hurayra; 🟡 Malik, Al-Muwatta' 10, 9).
 
-**Q2: How many takbirat?**
-> 🟡 In Maliki school: 6 in the first + 5 in the second.
+**Q2: May I make up the 'Eid prayer if I miss it?**
+> 🟡 Malik does not require it, but sees no harm in it (Al-Muwatta' 10, 9).
 
-**Q3: When does restricted takbir start for Adha?**
-> 🟡 In Maliki school: From Dhuhr on sacrifice day (10th) to Subh on the 4th day (13th).
+**Q3: Is there a prayer before or after the 'Eid prayer?**
+> He prayed nothing before or after it (Al-Bukhari 989).
 
-**Q4: Can one make up missed Eid prayer?**
-> 🟡 In Maliki school: No individual makeup.
+**Q4: Do women go out for 'Eid?**
+> Yes, by order of the Prophet ﷺ, even menstruating women, who keep away from the prayer (Muslim 890).
 
----
-
-## 🎯 Practical Action (العمل التطبيقي)
-
-**On Eid day:**
-
-1. **Take ghusl and wear perfume** — Wear your best clothes
-2. **Say takbir on the way** — "Allahu Akbar, Allahu Akbar..."
-3. **Pray 2 rak'at** — 6 takbirat + 5 takbirat
-4. **Listen to the khutba** — After the prayer
-5. **Return by a different path** — A prophetic sunna
-6. **Spread joy** — Congratulate and maintain family ties
-
-> 💡 **Fitr:** Eat dates in odd numbers before the prayer.
-> 💡 **Adha:** Do not eat until you return and eat from your sacrifice.
+**Q5: When is the takbir said after the prayers?**
+> 🟡 Malik: from Dhuhr on the day of sacrifice to Subh on the last day of Tashriq (Al-Muwatta' 20, 204).
 
 ---
 
-## 📝 Greeting Supplication (دعاء التهنئة)
+## 🎯 Practical Action
+
+**On this day of 'Eid:**
+
+1. **Ghusl** before leaving (Al-Muwatta' 10, 2)
+2. **Eat** a few dates, an odd number, before the Fitr prayer (Al-Bukhari 953)
+3. **Take** the women and girls of your family with you (Muslim 890)
+4. **Say the takbir** (Al-Baqara: 185)
+5. **Come back** by another road (Al-Bukhari 986)
+
+---
+
+## 📝 Closing Supplication
 
 <div dir="rtl">
 
-**تَقَبَّلَ اللهُ مِنَّا وَمِنْكُم**
-
-*May Allah accept from us and from you*
+**﴿ وَلِتُكَبِّرُوا اللَّهَ عَلَىٰ مَا هَدَاكُمْ وَلَعَلَّكُمْ تَشْكُرُونَ ﴾**
 
 </div>
 
----
-
-## 📚 Sources and References (المصادر والمراجع)
-
-1. **Sahih Al-Bukhari** — Hadith: 953, 956, 986
-2. **Sunan Abu Dawud** — Hadith: 1134
-3. **Al-Mudawwana** — Imam Malik
-4. **Bidayat Al-Mujtahid** — Ibn Rushd
+> *"…and to glorify Allah for that [to] which He has guided you; and perhaps you will be grateful."* — [Al-Baqara: 185]
 
 ---
 
-**And Allah knows best** — وَاللهُ تَعَالَى أَعْلَى وَأَعْلَم
+## 📚 Sources and References
+
+1. **Sahih Al-Bukhari** — 953, 956, 971, 974, 986, 989
+2. **Sahih Muslim** — 878, 885, 890, 891
+3. **Sunan Abu Dawud** — 1134
+4. **Al-Muwatta'** — Imam Malik (narration of Yahya), book of the two 'Eids (10) and book of Hajj (20)
+
+---
+
+**والله أعلم**
 `;

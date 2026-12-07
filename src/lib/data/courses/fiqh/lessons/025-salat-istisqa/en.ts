@@ -1,40 +1,36 @@
 /**
- * Fiqh - Lesson 025: صلاة الاستسقاء (Rain Prayer)
- * English Content - Multi-Madhhab Approach (Maliki Priority)
+ * Fiqh - Lesson 025: صلاة الاستسقاء (The Prayer for Rain)
+ * English content - aligned on the verified French version (sources: Qur'an, Bukhari, Muslim, Sunan, Muwatta)
  */
 
-export const content = `# 📜 صَلَاةُ الِاسْتِسْقَاءِ — The Rain Prayer
+export const content = `# 📜 صَلَاةُ الِاسْتِسْقَاءِ — The Prayer for Rain
 
-> *"Allahumma aghithna, Allahumma aghithna, Allahumma aghithna"* — A special prayer to ask Allah for rain during drought.
+> *"And it is He who sends down the rain after they had despaired and spreads His mercy"* [Ash-Shura: 28] — Istisqa' is a prayer of humility and supplication to ask for rain.
 
 ---
 
 ## 📜 Foundational Texts (النصوص الأساسية)
 
-### Prophetic Hadith
+### The Qur'an
 
-> On the authority of **Abdullah ibn Zayd** رضي الله عنه:
-> **The Prophet ﷺ went out to perform Istisqa', faced the Qibla while supplicating, and turned his cloak**
-> — Al-Bukhari (1012, 1027)
+> **﴿ وَهُوَ الَّذِي يُنَزِّلُ الْغَيْثَ مِن بَعْدِ مَا قَنَطُوا وَيَنشُرُ رَحْمَتَهُ ﴾**
+> *"And it is He who sends down the rain after they had despaired and spreads His mercy."*
+> — [Ash-Shura: 28]
 
-> And from **Anas** رضي الله عنه: The Prophet ﷺ raised his hands until the whiteness of his armpits was visible while asking for rain — Muslim (895)
+> **﴿ فَقُلْتُ اسْتَغْفِرُوا رَبَّكُمْ إِنَّهُ كَانَ غَفَّارًا ۝ يُرْسِلِ السَّمَاءَ عَلَيْكُم مِّدْرَارًا ﴾**
+> *"And said, 'Ask forgiveness of your Lord. Indeed, He is ever a Perpetual Forgiver. He will send [rain from] the sky upon you in [continuing] showers.'"*
+> — [Nuh: 10-11]
 
-### 📚 Referencing (التخريج)
+### The Sunnah
 
-| Source | Number | Ruling |
-|--------|--------|--------|
-| **Sahih Al-Bukhari** | 1012, 1027 | ✅ Authentic |
-| **Sahih Muslim** | 895, 898 | ✅ Authentic |
+> عَنْ **عَبْدِ اللهِ بْنِ زَيْدٍ** رَضِيَ اللهُ عَنْهُ :
+> *"The Prophet ﷺ went out to the prayer ground to ask for rain. He turned toward the qibla, turned his cloak around and prayed two rak'at."*
+> — Sahih Al-Bukhari (1012); Muslim (894); Al-Muwatta' 13, 1
 
----
-
-## 🎓 Scholarly Sayings (أقوال العلماء)
-
-> **Imam Malik** رحمه الله said in *Al-Mudawwana*:
-> *"Istisqa' prayer is an emphasized sunna, two rak'at like a regular prayer."*
-
-> **Ibn Rushd** رحمه الله said in *Bidayat Al-Mujtahid*:
-> *"They agreed on the legitimacy of Istisqa' prayer, but differed on the takbirat."*
+> عَنْ **أَنَسِ بْنِ مَالِكٍ** رَضِيَ اللهُ عَنْهُ قَالَ: أَصَابَنَا وَنَحْنُ مَعَ رَسُولِ اللهِ ﷺ مَطَرٌ، فَحَسَرَ رَسُولُ اللهِ ﷺ ثَوْبَهُ حَتَّى أَصَابَهُ مِنَ الْمَطَرِ، فَقُلْنَا: يَا رَسُولَ اللهِ، لِمَ صَنَعْتَ هَذَا؟ قَالَ:
+> **« لِأَنَّهُ حَدِيثُ عَهْدٍ بِرَبِّهِ »**
+> *"Because it has just come from its Lord."*
+> — Sahih Muslim (898)
 
 ---
 
@@ -42,226 +38,119 @@ export const content = `# 📜 صَلَاةُ الِاسْتِسْقَاءِ —
 
 ### Vocabulary Table
 
-| Term | Root | Technical Definition |
-|------|------|----------------------|
-| **Al-Istisqa' (الِاسْتِسْقَاء)** | س-ق-ي | Asking for rain and water |
-| **Al-Ghayth (الغَيْث)** | غ-ي-ث | Rain that saves from drought |
-| **Al-Jadb (الجَدْب)** | ج-د-ب | Drought and absence of rain |
-| **Ar-Rida' (الرِّدَاء)** | ر-د-ي | The upper garment/cloak |
+| Arabic Term | Transliteration | Root | Technical Definition |
+|-------------|-----------------|------|---------------------|
+| **اِسْتِسْقَاء** | Istisqa' | س-ق-ي | Asking to be given water, asking for rain |
+| **غَيْث** | Ghayth | غ-و-ث | Rain that brings relief |
+| **رِدَاء** | Rida' | ر-د-ي | Cloak, outer garment |
+| **صَيِّب** | Sayyib | ص-و-ب | Abundant rain |
+| **تَضَرُّع** | Tadarru' | ض-ر-ع | Humble supplication |
 
 ---
 
 ## 📚 Detailed Explanation (الشرح المفصل)
 
-### 🔷 Definition and Ruling
+### 🔷 The Ways of Asking for Rain
 
-| School | Ruling |
-|--------|--------|
-| 🟡 **Maliki** | **Emphasized Sunna** |
-| 🟢 Hanafi | Sunna |
-| 🔵 Shafi'i | Emphasized Sunna |
-| 🟣 Hanbali | Emphasized Sunna |
+| Way | Source |
+|-----|--------|
+| **Going out to the prayer ground and praying** | He went out to the prayer ground, turned toward the qibla, turned his cloak around and prayed two rak'at (Al-Bukhari 1012) |
+| **Supplicating during the Friday sermon** | A man complained during the sermon; he raised his hands and said "O Allah, give us rain" three times, and the rain fell from one Friday to the next (Al-Bukhari 1014; Al-Muwatta' 13, 3) |
 
-### 🔷 Levels of Istisqa'
+### 🔷 The Form of the Prayer
 
-| Level | Description | Merit |
-|-------|-------------|-------|
-| 1️⃣ | **Simple du'a** | Lowest |
-| 2️⃣ | **Du'a after prayers** | Medium |
-| 3️⃣ | **Full prayer with khutba** | Highest |
+| Element | Source |
+|---------|--------|
+| **Two rak'at, recited aloud** | He prayed two rak'at, reciting aloud (Al-Bukhari 1024) |
+| **With humility** | Ibn 'Abbas: he went out in ordinary clothes, humble, imploring, and prayed two rak'at as he prays on 'Eid (An-Nasa'i 1521) |
+| **The supplication** | He did not give a sermon like yours, but kept on supplicating, imploring and saying the takbir (At-Tirmidhi 558) |
+| **What Malik described** | 🟡 Two rak'at; the imam prays before the sermon, then preaches and supplicates facing the qibla, turning his cloak around; he recites aloud in both rak'at; the people turn their cloaks around when the imam does (Al-Muwatta', book of asking for rain) |
 
-### 🔷 Description of the Prayer
+### 🔷 Turning the Cloak Around
 
-| Element | Description |
-|---------|-------------|
-| **Number of rak'at** | 2 rak'at |
-| **Recitation** | Aloud |
-| **No adhan or iqama** | Like Eid prayer |
-| **Location** | Musalla (outdoors) preferred |
+| Element | Source |
+|---------|--------|
+| **Facing the qibla** | He turned his cloak around when he turned toward the qibla (Al-Muwatta' 13, 1; Muslim 894) |
+| **Back to the people** | He turned his back to the people, faced the qibla and supplicated (Al-Bukhari 1025) |
 
-### 🔷 Turning the Cloak
+### 🔷 Raising the Hands
 
-| School | Who turns? |
-|--------|-----------|
-| 🟡 **Maliki** | **Imam AND followers** |
-| 🟢 Hanafi | No turning |
-| 🔵 Shafi'i | Imam only |
-| 🟣 Hanbali | Imam and followers |
+| Element | Source |
+|---------|--------|
+| **Very high** | He raised his hands until the whiteness of his armpits could be seen (Muslim 895) |
+| **The backs of the hands toward the sky** | He asked for rain pointing the backs of his hands toward the sky (Muslim 895) |
 
-**How to turn:** What was on the right moves to the left, hoping Allah will change their situation.
+### 🔷 The Supplications of Istisqa'
 
-### 🔷 Raising Hands in Du'a
+> **اللَّهُمَّ أَغِثْنَا، اللَّهُمَّ أَغِثْنَا، اللَّهُمَّ أَغِثْنَا**
+> *"O Allah, give us rain!"* (three times) — Al-Bukhari (1014)
 
-| Aspect | Description |
-|--------|-------------|
-| **Hand position** | **Backs toward sky** (not palms) |
-| **Meaning** | Sign of great distress and need |
+> **اللَّهُمَّ اسْقِنَا غَيْثًا مُغِيثًا مَرِيئًا مَرِيعًا نَافِعًا غَيْرَ ضَارٍّ عَاجِلًا غَيْرَ آجِلٍ**
+> *"O Allah, give us a rain that brings relief, wholesome, fertile, beneficial and not harmful, soon and not late."* — Abu Dawud (1169)
 
-### 🔷 Du'a for Rain
+### 🔷 When the Rain Falls
 
-<div dir="rtl">
-
-**اللَّهُمَّ أَغِثْنَا، اللَّهُمَّ أَغِثْنَا، اللَّهُمَّ أَغِثْنَا**
-
-*O Allah, grant us rain! O Allah, grant us rain! O Allah, grant us rain!*
-
-**اللَّهُمَّ اسْقِنَا غَيْثًا مُغِيثًا، مَرِيئًا مَرِيعًا، نَافِعًا غَيْرَ ضَارٍّ، عَاجِلًا غَيْرَ آجِلٍ**
-
-*O Allah, grant us saving rain, wholesome and fertile, beneficial not harmful, soon not delayed*
-
-</div>
-
----
-
-## ⚖️ Points of View of the Schools (آراء المذاهب)
-
-| Issue | 🟡 Maliki | 🟢 Hanafi | 🔵 Shafi'i | 🟣 Hanbali |
-|-------|-----------|-----------|------------|------------|
-| **Additional takbirat** | **No** | No | Yes (like Eid) | Yes (like Eid) |
-| **Turning cloak** | **Everyone** | No | Imam only | Everyone |
-| **Khutba** | **After prayer** | After | After | After |
-
----
-
-## 🌍 Modern Applications (التطبيقات المعاصرة)
-
-| Situation | Problem | Shariah Solution |
-|-----------|---------|------------------|
-| 🏜️ **Drought** | No rain | Istisqa' prayer in congregation |
-| 🏙️ **City** | No outdoor musalla | Permissible in mosque |
-| 🌧️ **Excessive rain** | Floods | Du'a: "Allahumma hawalaina wa la 'alaina" |
-| 🤲 **Urgent need** | No time to go out | Individual du'a anytime |
+| Element | Source |
+|---------|--------|
+| **What is said** | When he saw rain, he said: « صَيِّبًا نَافِعًا » — "An abundant, beneficial rain" (Al-Bukhari 1032) |
+| **Exposing oneself to the rain** | He uncovered part of his garment: "Because it has just come from its Lord" (Muslim 898) |
+| **When it becomes too heavy** | "O Allah, around us and not upon us"; he asked for it on the hills, the valley bottoms and the places where trees grow (Al-Bukhari 1013; Al-Muwatta' 13, 3) |
+| **To whom it is attributed** | "Whoever says: 'We have been given rain by the grace of Allah and His mercy' believes in Me" (Al-Muwatta' 13, 4) |
 
 ---
 
 ## ⚠️ Common Mistakes (الأخطاء الشائعة)
 
-| Mistake | ❌ What some do | ✅ The correct way |
-|---------|-----------------|-------------------|
-| **Eid takbirat** | Making takbirat like Eid | No additional takbirat (Maliki) |
-| **Raising hands** | Palms toward sky | Backs of hands toward sky |
-| **Leaving humility** | Going out in finery | Humility and submission |
-| **Forgetting istighfar** | Only du'a | Abundant seeking of forgiveness |
+| Mistake | Correction |
+|---------|------------|
+| Going out with ostentation | He went out humble and imploring (An-Nasa'i 1521) |
+| Neglecting to ask forgiveness | "Ask forgiveness of your Lord (...) He will send [rain from] the sky upon you in [continuing] showers" (Nuh: 10-11) |
+| Attributing the rain to the stars | "Whoever says: 'We have been given rain by such and such a star' disbelieves in Me" (Al-Muwatta' 13, 4) |
 
 ---
 
 ## 🎯 Contemporary Cases
 
-### 🏙️ Case 1: Drought in Modern Cities with Water Supply
+### 🕌 Case 1: Drought, with no organized gathering
 
-> **Situation:** Karim's city has a water distribution and irrigation system. No rain has fallen for months, but water still flows from taps.
+> **Situation:** A drought persists. No collective prayer is organized.
 
-**❓ Is Istisqa' still relevant in this case?**
+**❓ What can Fatima do?**
 
 <details>
 <summary>📜 See the answer</summary>
 
-**Analysis:**
-
-| Criterion | Application |
-|-----------|-------------|
-| Water source | Even dam water comes from rain |
-| Baraka | Rain brings baraka to the land |
-| Sunna | Istisqa' remains recommended |
-| Reminder | An occasion to turn to Allah |
-
-> 💡 **Rule:** Istisqa' remains recommended even with modern infrastructure, as rain brings baraka, fills groundwater, and reminds us of our dependence on Allah.
+> 💡 **Rule:** Supplicate to Allah and ask His forgiveness (Nuh: 10-11). The Prophet ﷺ also asked for rain by a simple supplication, during the Friday sermon (Al-Bukhari 1014).
 
 </details>
 
 ---
 
-### 👤 Case 2: Individual vs Congregational Istisqa'
+### 🧥 Case 2: Turning the cloak around
 
-> **Situation:** Fatima lives far from any mosque and cannot join a congregation for Istisqa'. She wants to supplicate alone.
+> **Situation:** Omar is wearing a jacket. He wonders how to follow the sunna of turning it around.
 
-**❓ Can she perform Istisqa' individually?**
+**❓ How should he do it?**
 
 <details>
 <summary>📜 See the answer</summary>
 
-**Analysis:**
-
-| Criterion | Application |
-|-----------|-------------|
-| Simple du'a | Valid and recommended |
-| Du'a after prayers | Good level |
-| Full prayer | Best but not obligatory |
-| Alone | Permitted but less meritorious |
-
-> 💡 **Rule:** Istisqa' has three levels: simple du'a (minimum), du'a after prayers (medium), full prayer with khutba (best). Fatima can supplicate alone at any time.
+> 💡 **Rule:** The Prophet ﷺ turned his cloak around as he turned toward the qibla (Al-Bukhari 1012; Muslim 894); 🟡 Malik: the people turn their cloaks around when the imam does (Al-Muwatta', book of asking for rain).
 
 </details>
 
 ---
 
-### 🧥 Case 3: Reversing the Cloak — Wisdom and Practice
+### 🌧️ Case 3: The rain comes
 
-> **Situation:** During Istisqa', one is asked to reverse their cloak. Omar wears a modern suit and wonders how to apply this sunna.
+> **Situation:** After the prayer, the rain starts to fall.
 
-**❓ How to apply garment reversal with modern clothing?**
-
-<details>
-<summary>📜 See the answer</summary>
-
-**Analysis:**
-
-| Criterion | Application |
-|-----------|-------------|
-| Wisdom | Hope that Allah changes the situation |
-| Method | Put right side to left |
-| Modern clothing | Reverse the jacket or coat |
-| Who reverses | 🟡 Malikis: Imam AND followers |
-
-> 💡 **Rule:** One can reverse their jacket, coat, or any outer garment. The goal is to show hope that Allah will change the drought to rain.
-
-</details>
-
----
-
-### 🌧️ Case 4: What to Do if Rain Comes During Prayer
-
-> **Situation:** During Istisqa' prayer, it starts raining. People are joyful.
-
-**❓ What should be done?**
+**❓ What should be said and done?**
 
 <details>
 <summary>📜 See the answer</summary>
 
-**Analysis:**
-
-| Criterion | Application |
-|-----------|-------------|
-| Continue prayer | Yes, finish normally |
-| Thank Allah | Al-hamdulillah |
-| Recommended du'a | "اللهم صيبًا نافعًا" |
-| Exposure | Sunna to expose oneself to rain |
-
-> 💡 **Rule:** If rain comes, thank Allah, finish the prayer, say "Allahumma sayyiban nafi'an" and expose oneself to rain as the Prophet صلى الله عليه وسلم used to do.
-
-</details>
-
----
-
-### 🔄 Case 5: Repeated Istisqa' When Rain Doesn't Come
-
-> **Situation:** The community performed Istisqa' but rain didn't come. Some are losing hope.
-
-**❓ Can Istisqa' be repeated multiple times?**
-
-<details>
-<summary>📜 See the answer</summary>
-
-**Analysis:**
-
-| Criterion | Application |
-|-----------|-------------|
-| Repetition | Permitted and recommended |
-| Number | No limit |
-| Intensify | Increase istighfar and sadaqa |
-| Patience | Allah's response may be delayed |
-
-> 💡 **Rule:** Istisqa' can be repeated as many times as needed. One should multiply istighfar and sadaqa, as they are causes for rain according to Surah Nuh.
+> 💡 **Rule:** Say « صَيِّبًا نَافِعًا » (Al-Bukhari 1032) and uncover a little of one's garment, because it has just come from its Lord (Muslim 898).
 
 </details>
 
@@ -269,76 +158,61 @@ export const content = `# 📜 صَلَاةُ الِاسْتِسْقَاءِ —
 
 ## 💭 Reflection
 
-> *"Rain is a mercy from Allah. Istisqa' reminds us of our complete dependence on Him. When clouds gather and drops fall, don't forget to say: 'Allahumma sayyiban nafi'an'."*
-
-**Questions to ponder:**
-1. Do I increase istighfar as a cause for rain?
-2. Do I give sadaqa during drought periods?
-3. Do I turn to Allah with humility in times of difficulty?
+> **﴿ مَا يَفْتَحِ اللَّهُ لِلنَّاسِ مِن رَّحْمَةٍ فَلَا مُمْسِكَ لَهَا ۖ وَمَا يُمْسِكْ فَلَا مُرْسِلَ لَهُ مِن بَعْدِهِ ﴾**
+> *"Whatever Allah grants to people of mercy - none can withhold it; and whatever He withholds - none can release it thereafter."* — [Fatir: 2]
 
 ---
 
-## ❓ Frequently Asked Questions (الأسئلة الشائعة)
+## ❓ FAQ (الأسئلة الشائعة)
 
-**Q1: What does Istisqa' mean?**
-> Asking Allah for rain and water.
+**Q1: How many rak'at?**
+> Two, recited aloud (Al-Bukhari 1024).
 
-**Q2: Are there takbirat like Eid?**
-> 🟡 In Maliki school: No, two regular rak'at.
+**Q2: Who turns his cloak around?**
+> The Prophet ﷺ did it (Al-Bukhari 1012); 🟡 Malik: the people do it too when the imam does (Al-Muwatta', book of asking for rain).
 
-**Q3: Who turns their cloak?**
-> 🟡 In Maliki school: The imam and all followers.
+**Q3: How are the hands raised?**
+> Very high, with the backs of the hands toward the sky (Muslim 895).
 
-**Q4: What do we say when rain falls?**
-> **"Allahumma sayyiban nafi'an"** — O Allah, beneficial rain!
+**Q4: May one ask for rain without going out to the prayer ground?**
+> Yes: he asked for it during the Friday sermon (Al-Bukhari 1014).
 
----
-
-## 🎯 Practical Action (العمل التطبيقي)
-
-**For Istisqa':**
-
-1. **Fast three days** — Before the prayer if possible
-2. **Repent and reconcile** — Between you and Allah and people
-3. **Go out humbly** — Without perfume or finery
-4. **Pray two rak'at** — With the congregation
-5. **Supplicate with humility** — Raise hands with backs toward sky
-6. **Turn your cloak** — Hoping for change of situation
-
-> 💡 **Advice:** Make abundant istighfar, for it is a cause of rain descending.
+**Q5: What is said when it rains?**
+> « صَيِّبًا نَافِعًا » (Al-Bukhari 1032).
 
 ---
 
-## 📝 Du'a When Rain Falls (دعاء عند نزول المطر)
+## 🎯 Practical Action
+
+**In times of drought:**
+
+1. **Ask** Allah's forgiveness (Nuh: 10-11)
+2. **Go out humbly** if a prayer is organized (An-Nasa'i 1521)
+3. **Raise your hands** and supplicate (Muslim 895; Al-Bukhari 1014)
+4. **Thank** Allah when the rain comes, without attributing it to the stars (Al-Muwatta' 13, 4)
+
+---
+
+## 📝 Closing Supplication
 
 <div dir="rtl">
 
-**اللَّهُمَّ صَيِّبًا نَافِعًا**
-
-*O Allah, make it beneficial rain*
+**اللَّهُمَّ اسْقِنَا غَيْثًا مُغِيثًا مَرِيئًا مَرِيعًا نَافِعًا غَيْرَ ضَارٍّ عَاجِلًا غَيْرَ آجِلٍ**
 
 </div>
 
-**If rain becomes excessive:**
-
-<div dir="rtl">
-
-**اللَّهُمَّ حَوَالَيْنَا وَلَا عَلَيْنَا**
-
-*O Allah, around us and not upon us*
-
-</div>
+> *"O Allah, give us a rain that brings relief, wholesome, fertile, beneficial and not harmful, soon and not late."* — Abu Dawud (1169)
 
 ---
 
-## 📚 Sources and References (المصادر والمراجع)
+## 📚 Sources and References
 
-1. **Sahih Al-Bukhari** — Hadith: 1012, 1027
-2. **Sahih Muslim** — Hadith: 895, 898
-3. **Al-Mudawwana** — Imam Malik
-4. **Bidayat Al-Mujtahid** — Ibn Rushd
+1. **Sahih Al-Bukhari** — 1012, 1013, 1014, 1024, 1025, 1032
+2. **Sahih Muslim** — 894, 895, 898
+3. **Sunan Abu Dawud** — 1169; **Jami' At-Tirmidhi** — 558; **Sunan An-Nasa'i** — 1521
+4. **Al-Muwatta'** — Imam Malik (narration of Yahya), book of asking for rain (13)
 
 ---
 
-**And Allah knows best** — وَاللهُ تَعَالَى أَعْلَى وَأَعْلَم
+**والله أعلم**
 `;

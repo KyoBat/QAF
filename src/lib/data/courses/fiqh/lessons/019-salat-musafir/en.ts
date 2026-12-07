@@ -1,57 +1,38 @@
 /**
- * Fiqh - Lesson 019: صلاة المسافر (Traveler's Prayer)
- * English Content - Multi-Madhhab Approach (Maliki Priority)
+ * Fiqh - Lesson 019: صلاة المسافر (The Traveler's Prayer)
+ * English content - aligned on the verified French version (sources: Qur'an, Bukhari, Muslim, Muwatta)
  */
 
 export const content = `# 📜 صَلَاةُ الْمُسَافِرِ — The Traveler's Prayer
 
-> *"Allah loves that His dispensations be taken just as He dislikes that He be disobeyed" (hadith reported by Ahmad and Ibn Hibban, authenticated by al-Albani)* — Travel is a situation that deserves special facilitations in worship.
+> 'Umar wondered that people shortened the prayer while they were safe. The Prophet ﷺ answered him: **"It is a charity Allah has given you, so accept His charity."** (Muslim 686)
 
 ---
 
 ## 📜 Foundational Texts (النصوص الأساسية)
 
-### The Quran
+### The Qur'an
 
 > **﴿ وَإِذَا ضَرَبْتُمْ فِي الْأَرْضِ فَلَيْسَ عَلَيْكُمْ جُنَاحٌ أَن تَقْصُرُوا مِنَ الصَّلَاةِ ﴾**
-> *"And when you travel through the land, there is no blame upon you for shortening the prayer."*
+> *"And when you travel throughout the land, there is no blame upon you for shortening the prayer."*
 > — [An-Nisa: 101]
 
 ### The Sunnah
 
-> Narrated by **Aisha** رضي الله عنها:
-> **« فُرِضَتِ الصَّلَاةُ رَكْعَتَيْنِ رَكْعَتَيْنِ، فَأُقِرَّتْ صَلَاةُ السَّفَرِ وَزِيدَ فِي صَلَاةِ الْحَضَرِ »**
-> *"The prayer was prescribed as two rak'at two rak'at. The traveler's prayer was maintained thus and the resident's prayer was increased."*
-> — Sahih Muslim (685); similar wording in Al-Bukhari (350)
+> عَنْ **عَائِشَةَ** رَضِيَ اللهُ عَنْهَا قَالَتْ:
+> **« فُرِضَتِ الصَّلَاةُ رَكْعَتَيْنِ رَكْعَتَيْنِ فِي الْحَضَرِ وَالسَّفَرِ، فَأُقِرَّتْ صَلَاةُ السَّفَرِ وَزِيدَ فِي صَلَاةِ الْحَضَرِ »**
+> *"The prayer was prescribed as two rak'at, two rak'at, at home and on journeys. The prayer of travel was kept as it was, and the prayer at home was increased."*
+> — Sahih Muslim (685); Al-Bukhari (350); Al-Muwatta' 9, 9
 
-> Narrated by **Ibn 'Umar** رضي الله عنهما:
-> **« صَحِبْتُ النَّبِيَّ ﷺ فَلَمْ يَزِدْ فِي السَّفَرِ عَلَى رَكْعَتَيْنِ، وَأَبَا بَكْرٍ وَعُمَرَ وَعُثْمَانَ كَذَلِكَ »**
-> *"I accompanied the Prophet ﷺ and he never prayed more than two rak'at while traveling, and the same with Abu Bakr, 'Umar, and 'Uthman."*
+> عَنْ **ابْنِ عُمَرَ** رَضِيَ اللهُ عَنْهُمَا قَالَ:
+> **« صَحِبْتُ رَسُولَ اللَّهِ ﷺ فَكَانَ لَا يَزِيدُ فِي السَّفَرِ عَلَى رَكْعَتَيْنِ، وَأَبَا بَكْرٍ وَعُمَرَ وَعُثْمَانَ كَذَلِكَ »**
+> *"I accompanied the Messenger of Allah ﷺ: he did not pray more than two rak'at on journeys, and so did Abu Bakr, 'Umar and 'Uthman."*
 > — Sahih Al-Bukhari (1102)
 
-> Narrated by **Ibn 'Abbas** رضي الله عنهما:
-> **« كَانَ النَّبِيُّ ﷺ يَجْمَعُ بَيْنَ الظُّهْرِ وَالْعَصْرِ إِذَا كَانَ عَلَى ظَهْرِ سَيْرٍ، وَيَجْمَعُ بَيْنَ الْمَغْرِبِ وَالْعِشَاءِ »**
-> *"The Prophet ﷺ would combine Dhuhr and Asr when traveling, and Maghrib and Isha."*
+> عَنْ **ابْنِ عَبَّاسٍ** رَضِيَ اللهُ عَنْهُمَا قَالَ:
+> **« كَانَ رَسُولُ اللَّهِ ﷺ يَجْمَعُ بَيْنَ صَلَاةِ الظُّهْرِ وَالْعَصْرِ إِذَا كَانَ عَلَى ظَهْرِ سَيْرٍ، وَيَجْمَعُ بَيْنَ الْمَغْرِبِ وَالْعِشَاءِ »**
+> *"The Messenger of Allah ﷺ combined Dhuhr and 'Asr when he was on the road, and he combined Maghrib and 'Isha."*
 > — Sahih Al-Bukhari (1107)
-
-### 📚 Authentication (التخريج)
-
-| Source | Number | Status |
-|--------|--------|--------|
-| **Sahih Al-Bukhari** | 350, 1102, 1107 | ✅ Sahih |
-| **Sahih Muslim** | 685, 686, 706 | ✅ Sahih |
-
----
-
-## 🎓 Scholarly Sayings (أقوال العلماء)
-
-> **Imam Malik** رحمه الله said in *Al-Muwatta'*:
-> *"Shortening is a Sunna Mu'akkada. One who completes in travel, his prayer is valid but he left what is better."*
-
-> **Ibn Rushd** رحمه الله wrote in *Bidayat Al-Mujtahid*:
-> *"The cause of the difference on distance is that the Prophet ﷺ shortened without specifying an exact distance."*
-
-> **Ibn Qudama** رحمه الله, in *Al-Mughni*, reports that the distance held by the majority is 4 burud (16 farsakh, 48 miles), i.e. about 80 km.
 
 ---
 
@@ -61,331 +42,221 @@ export const content = `# 📜 صَلَاةُ الْمُسَافِرِ — The T
 
 | Arabic Term | Transliteration | Root | Technical Definition |
 |-------------|-----------------|------|---------------------|
-| **قَصْر** | Qasr | ق-ص-ر | Shortening prayer from 4 to 2 rak'at |
-| **جَمْع** | Jam' | ج-م-ع | Combining two prayers at one time |
-| **تَقْدِيم** | Taqdim | ق-د-م | Advancing prayer to earlier time |
-| **تَأْخِير** | Ta'khir | أ-خ-ر | Delaying prayer to later time |
-| **سَفَر** | Safar | س-ف-ر | Travel exceeding a certain distance |
+| **قَصْر** | Qasr | ق-ص-ر | Shortening the prayer from 4 to 2 rak'at |
+| **جَمْع** | Jam' | ج-م-ع | Combining two prayers |
+| **تَقْدِيم** | Taqdim | ق-د-م | Bringing a prayer forward to the time of the previous one |
+| **تَأْخِير** | Ta'khir | أ-خ-ر | Delaying a prayer to the time of the next one |
+| **سَفَر** | Safar | س-ف-ر | Travel |
+| **بَرِيد** | Barid (pl. Burud) | ب-ر-د | Postal stage, a unit of distance |
 | **إِقَامَة** | Iqama | ق-و-م | Residence, staying in one place |
 
 ---
 
 ## 📚 Detailed Explanation (الشرح المفصل)
 
-### 🔷 Traveler's Dispensations (رُخَص السفر)
+### 🔷 The Traveler's Dispensations (رُخَص السفر)
 
-| Dispensation | Description |
-|--------------|-------------|
-| **Shortening (القصر)** | Reducing 4-rak'at prayers to 2 |
-| **Combining (الجمع)** | Combining two prayers at one time |
-| **Breaking the fast** | Permitted to not fast Ramadan (make up later) |
-| **Wiping khuff for 3 days** | Instead of one day for residents |
-| **Leaving the Rawatib** | Except Witr and Fajr Sunnah |
+| Dispensation | Source |
+|--------------|--------|
+| **Shortening (القصر)** | An-Nisa: 101; Al-Bukhari 1102 |
+| **Combining (الجمع)** | Al-Bukhari 1107; Muslim 706 |
+| **Breaking the fast, then making it up** | "Whoever among you is ill or on a journey - then an equal number of days" (Al-Baqara: 184) |
+| **Wiping over the khuff for three days** | The Prophet ﷺ set three days and their nights for the traveler, a day and a night for the resident (Muslim 276) |
+| **Voluntary prayers on one's mount** | He prayed voluntary prayers on his mount in whatever direction it went, but never the obligatory prayer (Al-Bukhari 1097, 1098) |
 
 ### 🔷 Shortening the Prayer (القصر)
 
-#### 📌 Definition
+#### 📌 Prayers concerned
 
-**Qasr** means praying 2 rak'at instead of 4 for Dhuhr, Asr, and Isha prayers.
+The traveler prays two rak'at instead of four (Al-Bukhari 1102). Fajr and Maghrib do not change.
 
-#### 📋 Prayers Affected
-
-| Prayer | Normal Count | While Traveling |
-|--------|--------------|-----------------|
-| **Fajr** | 2 rak'at | 2 rak'at (no change) |
+| Prayer | At home | On a journey |
+|--------|---------|--------------|
+| **Fajr** | 2 rak'at | 2 rak'at |
 | **Dhuhr** | 4 rak'at | **2 rak'at** |
-| **Asr** | 4 rak'at | **2 rak'at** |
-| **Maghrib** | 3 rak'at | 3 rak'at (no change) |
-| **Isha** | 4 rak'at | **2 rak'at** |
+| **'Asr** | 4 rak'at | **2 rak'at** |
+| **Maghrib** | 3 rak'at | 3 rak'at |
+| **'Isha** | 4 rak'at | **2 rak'at** |
 
-### 🔷 Ruling on Shortening
+#### 📌 The distance
 
-| School | Ruling |
-|--------|--------|
-| 🟡 **Maliki** | **Sunna Mu'akkada** |
-| 🟢 Hanafi | **Wajib (obligatory)** |
-| 🔵 Shafi'i | Permitted (Rukhsa) |
-| 🟣 Hanbali | Sunna Mu'akkada |
+| Element | Source |
+|---------|--------|
+| **What Malik preferred** | 🟡 "…four burud, and that is the distance I prefer for shortening the prayer" (Al-Muwatta' 9, 17) |
+| **What Ibn 'Umar did** | He shortened for a journey of a full day (Al-Muwatta' 9, 15), but not for a single barid (Al-Muwatta' 9, 16) |
 
-> 💡 **Maliki Position:** Shortening is a Sunna Mu'akkada. One who completes while traveling, his prayer is valid but he left what is better.
+#### 📌 When shortening begins
 
-### 🔷 Travel Distance (مسافة القصر)
+| Element | Source |
+|---------|--------|
+| **After leaving one's town** | Anas: "I prayed Dhuhr with the Prophet ﷺ in Madina four rak'at, and at Dhul-Hulayfa two rak'at" (Al-Bukhari 1089) |
+| **Malik's rule** | 🟡 One does not shorten before leaving the houses of the town, and does not pray in full before reaching its first houses again, or coming close to them (Al-Muwatta' 9, 17) |
 
-| School | Minimum Distance | Modern Equivalent |
-|--------|------------------|-------------------|
-| 🟡 **Maliki** | **4 burud (48 Hashimi miles)** | **≈ 81 km** |
-| 🟢 Hanafi | 3 days walk | ≈ 80-90 km |
-| 🔵 Shafi'i | 2 marhalah (16 farsakh) | ≈ 80-89 km |
-| 🟣 Hanbali | 16 farsakh | ≈ 80 km |
+### 🔷 The Length of Stay (مدة الإقامة)
 
-> 💡 **Practical consensus:** Approximately **80 km** according to the majority.
+| Situation | Source |
+|-----------|--------|
+| **A decided stay of four nights** | Sa'id ibn al-Musayyib: "The traveler who decides to stay four nights prays in full." 🟡 Malik: "That is what I prefer of what I have heard" (Al-Muwatta' 9, 20) |
+| **A stay without a decision** | Ibn 'Umar: "I pray the traveler's prayer as long as I have not decided to stay, even if that holds me back twelve nights" (Al-Muwatta' 9, 18) |
+| **The Prophet ﷺ in Makka** | Anas: they stayed ten days in Makka and he prayed two rak'at until they returned to Madina (Al-Bukhari 1081) |
 
-### 📌 Maliki Clarifications
+### 🔷 Combining the Prayers (الجمع)
 
-- Distance is calculated **one way**, not round trip
-- Mode of transport doesn't affect the ruling (plane, car, train)
-- Intention to travel this distance is required **from the start**
+The texts mention combining **Dhuhr with 'Asr** and **Maghrib with 'Isha** (Al-Bukhari 1107; Muslim 706).
 
-### 🔷 When Does the Journey Begin?
+| Situation | Source |
+|-----------|--------|
+| **Leaving before the sun's decline** | He delayed Dhuhr until the time of 'Asr, then dismounted and prayed them together (Al-Bukhari 1111; Muslim 704) |
+| **The sun already declined at departure** | He prayed Dhuhr, then set off (Al-Bukhari 1111; Muslim 704) |
+| **A hurried journey** | He combined Maghrib and 'Isha when he was in a hurry on the road (Al-Bukhari 1106) |
+| **Why** | Mu'adh: "He wanted not to put his community in difficulty" (Muslim 706) |
+| **Outside travel** | Ibn 'Abbas: he combined in Madina "without fear or travel" (Muslim 705; Al-Muwatta' 9, 4). 🟡 Malik thought it was in rainy weather (Al-Muwatta', book of shortening the prayer); Ibn 'Umar combined Maghrib and 'Isha with the governors on rainy nights (Al-Muwatta' 9, 5) |
 
-| School | Start of traveler status |
-|--------|-------------------------|
-| 🟡 **Maliki** | **When leaving the buildings of one's city** |
-| 🟢 Hanafi | When leaving the dwellings of one's city |
-| 🔵 Shafi'i | When passing the buildings |
-| 🟣 Hanbali | When passing the buildings |
+### 🔷 The Traveler Behind a Resident Imam
 
-### 🔷 Duration of Stay (مدة الإقامة)
+| Element | Source |
+|---------|--------|
+| **He follows the imam** | Ibn 'Umar stayed ten nights in Makka shortening the prayer, except when he prayed behind the imam: he then prayed as the imam did (Al-Muwatta' 9, 19) |
+| **At Mina** | Ibn 'Umar prayed four rak'at behind the imam, and two when he prayed alone (Al-Muwatta' 9, 23) |
+| **The traveling imam** | 'Umar, in Makka, prayed two rak'at and then said: "People of Makka, complete your prayer, for we are travelers" (Al-Muwatta' 9, 21) |
 
-| School | Max duration to shorten |
-|--------|-------------------------|
-| 🟡 **Maliki** | **4 complete days** |
-| 🟢 Hanafi | 15 days |
-| 🔵 Shafi'i | 4 days |
-| 🟣 Hanbali | More than 4 prayers |
+### 🔷 Voluntary Prayers on a Journey
 
-### 📌 Practical Application (Maliki)
-
-| Stay Duration | Status |
-|---------------|--------|
-| 1-4 complete days | Traveler — shorten + combine |
-| 5 days or more | Resident — pray complete |
-| Uncertain of duration | Traveler up to 18 days |
-
-### 🔷 Combining Prayers (الجمع)
-
-#### 📌 Definition
-
-**Jam'** means praying two consecutive prayers together, either by advancing the second (Taqdim) or delaying the first (Ta'khir).
-
-#### 📋 Prayers That Can Be Combined
-
-| Group 1 | Group 2 |
-|---------|---------|
-| Dhuhr + Asr | Maghrib + Isha |
-
-> ⚠️ **Fajr is never combined**.
-
-#### Ruling on Combining
-
-| School | Ruling |
-|--------|--------|
-| 🟡 **Maliki** | **Permitted** |
-| 🟢 Hanafi | **Not permitted** (except at Arafat/Muzdalifa) |
-| 🔵 Shafi'i | Permitted |
-| 🟣 Hanbali | Permitted |
-
----
-
-## ⚖️ Points of View of the Schools (آراء المذاهب)
-
-| Issue | 🟡 Maliki | 🟢 Hanafi | 🔵 Shafi'i | 🟣 Hanbali |
-|-------|-----------|-----------|------------|------------|
-| **Ruling on shortening** | **Sunna Mu'akkada** | Wajib | Rukhsa | Sunna Mu'akkada |
-| **Travel distance** | **≈ 81 km** | 80-90 km | 80-89 km | 80 km |
-| **Stay duration** | **4 days** | 15 days | 4 days | 4 prayers |
-| **Ruling on combining** | **Permitted** | Not permitted | Permitted | Permitted |
-
----
-
-## 🌍 Modern Applications (التطبيقات المعاصرة)
-
-| Situation | Problem | Jurisprudential Solution |
-|-----------|---------|-------------------------|
-| ✈️ **Air travel** | Does distance count? | Yes, distance not duration |
-| 🚗 **Temporary stop** | Stop < 4 days | Remains a traveler |
-| 🏨 **Long stay** | ≥ 5 days | Becomes a resident |
-| 🕌 **Traveler behind resident** | Complete 4 rak'at? | Yes, follow the imam |
-| ⚠️ **Travel for sin** | Does he get dispensations? | 🟡 No dispensations |
+| Element | Source |
+|---------|--------|
+| **What Ibn 'Umar did** | He prayed nothing before or after the obligatory prayer on a journey, except in the middle of the night (Al-Muwatta' 9, 25; Al-Bukhari 1101) |
+| **What Malik said** | 🟡 "There is no harm in that, by night or by day" (Al-Muwatta' 9, 26) |
 
 ---
 
 ## ⚠️ Common Mistakes (الأخطاء الشائعة)
 
-| Mistake | ❌ What some do | ✅ Correct way |
-|---------|-----------------|---------------|
-| **Shortening short trips** | Less than 80 km | Only for 80+ km |
-| **Combining without need** | Always combining | Only when needed |
-| **Shortening behind resident** | Shortening | Complete 4 rak'at |
-| **Forgetting intention** | Starting without intention | Intend shortening from start |
-
----
-
-## 🧭 Contemporary Cases (الحالات المعاصرة)
-
-### ✈️ Case 1: Short Flight Under 80km
-
-> **Situation:** Ali takes a flight from one airport to another, but the distance between the two airports is only 60 km. The flight takes 25 minutes.
-
-**❓ Can he shorten his prayers on this trip?**
-
-<details>
-<summary>📜 View the answer</summary>
-
-**Jurisprudential Analysis:**
-
-| Criterion | Application |
-|-----------|-------------|
-| **Distance** | 60 km — less than 80 km |
-| **Mode of transport** | Does not matter (plane = car = train) |
-| **Duration** | Does not matter — only distance counts |
-| **Ruling on shortening** | ❌ Not permitted |
-
-> 💡 **Rule:** What matters is the distance, not the mode of transport or duration. As long as the distance is less than 80 km, shortening is not permitted even if traveling by plane.
-
-</details>
-
----
-
-### 🏢 Case 2: Extended Business Trip (3 Months)
-
-> **Situation:** Ahmed is an engineer sent on a work assignment to another city 200 km away. He will stay there for 3 months in a hotel.
-
-**❓ Can he shorten prayers for all three months?**
-
-<details>
-<summary>📜 View the answer</summary>
-
-**Jurisprudential Analysis:**
-
-| Criterion | Application |
-|-----------|-------------|
-| **Distance** | 200 km — exceeds 80 km ✅ |
-| **Intended stay duration** | 3 months — more than 4 days |
-| **Intention from start** | He intended to stay more than 4 days |
-| **Maliki ruling** | He becomes a **resident** from day one |
-
-> 💡 **Rule:** One who intends to stay in one place for more than 4 complete days becomes a resident and prays full prayers. Ahmed prays four rak'at from the first day.
-
-</details>
-
----
-
-### 🚗 Case 3: Daily Commute for Work
-
-> **Situation:** Fatima lives in one city and works in another city 100 km away. She goes every morning and returns every evening.
-
-**❓ Is she considered a traveler and can she shorten prayers daily?**
-
-<details>
-<summary>📜 View the answer</summary>
-
-**Jurisprudential Analysis:**
-
-| Criterion | Application |
-|-----------|-------------|
-| **Distance** | 100 km — exceeds 80 km ✅ |
-| **Daily return** | She returns home every day |
-| **Settlement** | She does not reside in the work city |
-| **Ruling** | Disputed issue — completing is safer |
-
-> 💡 **Rule:** Daily work commuting is a contemporary issue. The safer opinion is that she should not shorten because the daily return negates the legal description of travel, though some scholars permitted shortening only during the journey itself.
-
-</details>
-
----
-
-### 🛫 Case 4: Combining Prayers at the Airport
-
-> **Situation:** Muhammad is at the airport waiting for his flight. Dhuhr time has entered, and his flight will take off in two hours (during Asr time).
-
-**❓ Can he combine Dhuhr and Asr (Jam' Taqdim) at the airport?**
-
-<details>
-<summary>📜 View the answer</summary>
-
-**Jurisprudential Analysis:**
-
-| Criterion | Application |
-|-----------|-------------|
-| **Start of travel** | He hasn't left the airport yet |
-| **Has he passed the city limits?** | No — still in his city |
-| **Ruling on shortening** | ❌ Not permitted yet |
-| **Ruling on combining** | ❌ Not permitted yet |
-
-> 💡 **Rule:** Travel dispensations begin after leaving the buildings of one's city, not from the airport. He should pray Dhuhr complete, then he can shorten and combine after the plane takes off if needed.
-
-</details>
-
----
-
-### 🌍 Case 5: Timezone Changes During Flight
-
-> **Situation:** Sarah is traveling from Saudi Arabia to the USA. The flight is 14 hours. Asr time enters while she's in the air, but she will arrive before Maghrib time in American timezone.
-
-**❓ How should she pray with the changing timezones?**
-
-<details>
-<summary>📜 View the answer</summary>
-
-**Jurisprudential Analysis:**
-
-| Criterion | Application |
-|-----------|-------------|
-| **Prayer times** | Follow your current location |
-| **In the plane** | Time changes as you move |
-| **Practical rule** | Pray when time enters where you are |
-| **Combining in-flight** | Permitted for the traveler |
-
-> 💡 **Rule:** What matters is when the prayer time enters at your current location. If a prayer time enters while you're in the air, pray it. Combining is permitted on the plane for ease. Use prayer apps that track your location.
-
-</details>
+| Mistake | Correction |
+|---------|------------|
+| Shortening at home before leaving | 🟡 Malik: not before leaving the houses of the town (Al-Muwatta' 9, 17); Anas: four rak'at in Madina, two at Dhul-Hulayfa (Al-Bukhari 1089) |
+| Praying two rak'at behind a resident imam | Ibn 'Umar prayed as the imam did (Al-Muwatta' 9, 19 and 9, 23) |
+| Seeing shortening as a deficiency | "It is a charity Allah has given you, so accept His charity" (Muslim 686) |
+| Praying the obligatory prayer on one's mount, in any direction | He only did so for voluntary prayers (Al-Bukhari 1097) |
 
 ---
 
 ## ❓ FAQ (الأسئلة الشائعة)
 
-**Q1: Is shortening obligatory?**
-> 🟡 According to Malikis: **Sunna Mu'akkada**, completing is valid but not preferred.
+**Q1: If I am a traveler and pray behind a resident imam, do I shorten?**
+> No: Ibn 'Umar prayed as the imam did, four rak'at behind him and two when he prayed alone (Al-Muwatta' 9, 19 and 9, 23).
 
-**Q2: What distance is required for shortening?**
-> Approximately **80-81 km** according to the majority.
+**Q2: Can I combine prayers without traveling?**
+> Ibn 'Abbas reports combining in Madina "without fear or travel" (Muslim 705). 🟡 Malik thought it was in rainy weather, and Ibn 'Umar combined with the governors on rainy nights (Al-Muwatta' 9, 5).
 
-**Q3: What if I pray behind a resident imam?**
-> You complete four rak'at, following the imam.
+**Q3: I do not know when I will leave. How long may I shorten?**
+> Ibn 'Umar shortened as long as he had not decided to stay, even twelve nights (Al-Muwatta' 9, 18).
 
-**Q4: Can Hanafis combine prayers?**
-> Not permitted except at Arafat and Muzdalifa only.
+**Q4: Should I pray the sunna prayers on a journey?**
+> Ibn 'Umar prayed nothing before or after the obligatory prayer on a journey, except at night (Al-Muwatta' 9, 25). 🟡 Malik saw no harm in praying voluntary prayers on a journey (Al-Muwatta' 9, 26).
 
-**Q5: How long can I remain a traveler?**
-> 🟡 According to Malikis: **4 complete days**, then you become a resident.
+---
+
+## 🎯 Contemporary Cases
+
+### 🏨 Case 1: A three-day business trip
+
+> **Situation**: Yassine leaves for three days to a distant city for work.
+
+**❓ May he shorten?**
+
+<details>
+<summary>📜 See the answer</summary>
+
+> 💡 **Rule:** Yes, once he has left his town and if the distance allows it (🟡 Malik: four burud, Al-Muwatta' 9, 17). His stay does not exceed four nights: he remains a traveler (Al-Muwatta' 9, 20).
+
+</details>
+
+---
+
+### 📚 Case 2: A three-month assignment
+
+> **Situation**: Sarah is sent for three months to another city, and she knows it from the start.
+
+**❓ Does she shorten for three months?**
+
+<details>
+<summary>📜 See the answer</summary>
+
+> 💡 **Rule:** No. Sa'id ibn al-Musayyib: "The traveler who decides to stay four nights prays in full", and 🟡 Malik preferred this (Al-Muwatta' 9, 20). She shortens on the road, then prays in full once she has arrived.
+
+</details>
+
+---
+
+### 🕐 Case 3: Leaving in the early afternoon
+
+> **Situation**: The sun has already declined and the time of Dhuhr has come in. Karim sets off.
+
+**❓ What does he do with Dhuhr?**
+
+<details>
+<summary>📜 See the answer</summary>
+
+> 💡 **Rule:** When the sun had declined before he set off, the Prophet ﷺ prayed Dhuhr, then left (Al-Bukhari 1111). If he set off before the decline, he delayed Dhuhr until the time of 'Asr and prayed them together.
+
+</details>
+
+---
+
+### ⏳ Case 4: A prolonged stay with no return date
+
+> **Situation**: Fatima is waiting for an administrative document before going home. Every day, she is told "tomorrow".
+
+**❓ Does she shorten?**
+
+<details>
+<summary>📜 See the answer</summary>
+
+> 💡 **Rule:** Yes, as long as she has not decided to stay. Ibn 'Umar: "I pray the traveler's prayer as long as I have not decided to stay, even if that holds me back twelve nights" (Al-Muwatta' 9, 18).
+
+</details>
+
+---
+
+## 💭 Reflection
+
+> **﴿ يُرِيدُ اللَّهُ بِكُمُ الْيُسْرَ وَلَا يُرِيدُ بِكُمُ الْعُسْرَ ﴾**
+> *"Allah intends for you ease and does not intend for you hardship."* — [Al-Baqara: 185]
+>
+> Shortening is a charity from Allah: "so accept His charity" (Muslim 686).
 
 ---
 
 ## 🎯 Practical Action
 
-**Before traveling:**
+**On your next journey:**
 
-1. **Check the distance** — Is it more than 80 km?
-2. **Make intention** — From the start of travel
-3. **Calculate stay duration** — Less than 5 days?
-4. **Know combining rules** — When is it permitted?
-
-> 💡 **Tip:** Dispensations are a blessing from Allah, so take them and don't burden yourself.
+1. **Wait** until you have left your town to shorten (Al-Bukhari 1089)
+2. **Shorten** Dhuhr, 'Asr and 'Isha to two rak'at (Al-Bukhari 1102)
+3. **Combine** if the road hurries you: Dhuhr with 'Asr, Maghrib with 'Isha (Al-Bukhari 1107)
+4. **Follow** the resident imam if you pray behind him (Al-Muwatta' 9, 19)
 
 ---
 
-## 📝 Travel Supplication
+## 📝 The Travel Supplication
 
 <div dir="rtl">
 
-**اللهُ أَكْبَرُ، اللهُ أَكْبَرُ، اللهُ أَكْبَرُ، سُبْحَانَ الَّذِي سَخَّرَ لَنَا هَذَا وَمَا كُنَّا لَهُ مُقْرِنِينَ، وَإِنَّا إِلَى رَبِّنَا لَمُنْقَلِبُونَ**
+**اللَّهُمَّ هَوِّنْ عَلَيْنَا سَفَرَنَا هَذَا وَاطْوِ عَنَّا بُعْدَهُ، اللَّهُمَّ أَنْتَ الصَّاحِبُ فِي السَّفَرِ وَالْخَلِيفَةُ فِي الأَهْلِ**
 
 </div>
 
-> *"Allah is Greatest, Allah is Greatest, Allah is Greatest. Glory be to Him who has subjected this to us, and we could never have subdued it. And to our Lord we shall return."*
+> *"O Allah, make this journey of ours easy for us and fold up its distance for us. O Allah, You are the Companion on the journey and the Guardian of the family."* — Muslim (1342), part of the supplication for setting out on a journey
 
 ---
 
 ## 📚 Sources and References
 
-1. **Sahih Al-Bukhari** — Hadiths: 350, 636, 1101, 1102, 1107
-2. **Sahih Muslim** — Hadiths: 685, 686, 706
-3. **Al-Mudawwana** — Imam Malik
-4. **Mukhtasar Khalil**
-5. **Bidayat Al-Mujtahid** — Ibn Rushd
+1. **Sahih Al-Bukhari** — 350, 1081, 1089, 1097, 1098, 1101, 1102, 1106, 1107, 1111
+2. **Sahih Muslim** — 276, 685, 686, 704, 705, 706, 1342
+3. **Al-Muwatta'** — Imam Malik (narration of Yahya), book of shortening the prayer (9)
 
 ---
 
-**والله أعلم** — And Allah knows best
+**والله أعلم**
 `;

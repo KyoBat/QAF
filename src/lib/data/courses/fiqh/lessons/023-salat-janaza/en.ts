@@ -1,42 +1,32 @@
 /**
- * Fiqh - Lesson 023: صلاة الجنازة (Funeral Prayer)
- * English Content - Multi-Madhhab Approach (Maliki Priority)
+ * Fiqh - Lesson 023: صلاة الجنازة (The Funeral Prayer)
+ * English content - aligned on the verified French version (sources: Bukhari, Muslim, Tirmidhi, Muwatta)
  */
 
 export const content = `# 📜 صَلَاةُ الْجَنَازَةِ — The Funeral Prayer
 
-> *"Pray over your companion" (al-Bukhari 2289)* — The funeral prayer is a supplication for the deceased and a collective obligation on the community.
+> *"Pray over your companion"* (Al-Bukhari 2289) — The funeral prayer is a supplication for the deceased, and a great reward for the one who attends it.
 
 ---
 
 ## 📜 Foundational Texts (النصوص الأساسية)
 
-### Prophetic Hadith
+### The Sunnah
 
-> On the authority of **Abu Hurayra** رضي الله عنه that the Prophet ﷺ said:
-> **"Whoever follows a funeral until prayer is offered will have one qirat (of reward), and whoever follows it until burial will have two qirat"**
-> They asked: What are the two qirat? He said: **"Like two immense mountains"**
-> — Al-Bukhari (1325)
+> عَنْ **أَبِي هُرَيْرَةَ** رَضِيَ اللهُ عَنْهُ أَنَّ رَسُولَ اللهِ ﷺ قَالَ:
+> **« مَنْ شَهِدَ الْجَنَازَةَ حَتَّى يُصَلِّيَ عَلَيْهَا فَلَهُ قِيرَاطٌ، وَمَنْ شَهِدَ حَتَّى تُدْفَنَ كَانَ لَهُ قِيرَاطَانِ »** قِيلَ: وَمَا الْقِيرَاطَانِ؟ قَالَ: **« مِثْلُ الْجَبَلَيْنِ الْعَظِيمَيْنِ »**
+> *"Whoever attends the funeral until he prays over the deceased has one qirat; whoever attends until the burial has two qirats. — What are the two qirats? — Like two huge mountains."*
+> — Sahih Al-Bukhari (1325)
 
-> And he ﷺ said: **"Hasten with the funeral, for if it was righteous then you are advancing it to good, and if it was otherwise then you are putting evil off your necks"**
-> — Al-Bukhari (1315)
+> عَنْ **أَبِي هُرَيْرَةَ** رَضِيَ اللهُ عَنْهُ عَنِ النَّبِيِّ ﷺ قَالَ:
+> **« أَسْرِعُوا بِالْجِنَازَةِ، فَإِنْ تَكُ صَالِحَةً فَخَيْرٌ تُقَدِّمُونَهَا إِلَيْهِ، وَإِنْ يَكُ سِوَى ذَلِكَ فَشَرٌّ تَضَعُونَهُ عَنْ رِقَابِكُمْ »**
+> *"Hasten with the deceased: if he was righteous, it is to good that you are bringing him; if he was otherwise, it is an evil you are taking off your necks."*
+> — Sahih Al-Bukhari (1315)
 
-### 📚 Referencing (التخريج)
-
-| Source | Number | Ruling |
-|--------|--------|--------|
-| **Sahih Al-Bukhari** | 1325 | ✅ Authentic |
-| **Sahih Al-Bukhari** | 1315 | ✅ Authentic |
-
----
-
-## 🎓 Scholarly Sayings (أقوال العلماء)
-
-> **Imam Malik** رحمه الله said in *Al-Mudawwana*:
-> *"The funeral prayer is a supplication for the deceased, and Al-Fatiha is not recited in it."*
-
-> **Ibn Rushd** رحمه الله said in *Bidayat Al-Mujtahid*:
-> *"They agreed it is a collective obligation, but differed on reciting Al-Fatiha in it."*
+> عَنْ **عَوْفِ بْنِ مَالِكٍ** رَضِيَ اللهُ عَنْهُ قَالَ: صَلَّى رَسُولُ اللهِ ﷺ عَلَى جَنَازَةٍ فَحَفِظْتُ مِنْ دُعَائِهِ:
+> **« اللَّهُمَّ اغْفِرْ لَهُ وَارْحَمْهُ، وَعَافِهِ وَاعْفُ عَنْهُ، وَأَكْرِمْ نُزُلَهُ، وَوَسِّعْ مُدْخَلَهُ، وَاغْسِلْهُ بِالْمَاءِ وَالثَّلْجِ وَالْبَرَدِ، وَنَقِّهِ مِنَ الْخَطَايَا كَمَا نَقَّيْتَ الثَّوْبَ الْأَبْيَضَ مِنَ الدَّنَسِ »**
+> *"O Allah, forgive him, have mercy on him, keep him safe and pardon him; honor his reception, widen his entrance, wash him with water, snow and hail, and cleanse him of sins as You cleanse a white garment of dirt."*
+> — Sahih Muslim (963)
 
 ---
 
@@ -44,227 +34,138 @@ export const content = `# 📜 صَلَاةُ الْجَنَازَةِ — The F
 
 ### Vocabulary Table
 
-| Term | Root | Technical Definition |
-|------|------|----------------------|
-| **Al-Janaza (الجَنَازَة)** | ج-ن-ز | The deceased or their bier |
-| **Al-Qirat (القِيرَاط)** | ق-ر-ط | A great unit of reward |
-| **Ad-Dafn (الدَّفْن)** | د-ف-ن | Placing the deceased in the grave |
-| **At-Takbir (التَّكْبِير)** | ك-ب-ر | Saying "Allahu Akbar" |
+| Arabic Term | Transliteration | Root | Technical Definition |
+|-------------|-----------------|------|---------------------|
+| **جَنَازَة** | Janaza | ج-ن-ز | The deceased on the bier; the prayer over him |
+| **تَكْبِيرَة** | Takbira | ك-ب-ر | Saying "Allahu akbar" |
+| **كَفَن** | Kafan | ك-ف-ن | Shroud |
+| **دَفْن** | Dafn | د-ف-ن | Burial |
+| **قِيرَاط** | Qirat | ق-ر-ط | Measure of reward, "like a huge mountain" |
 
 ---
 
 ## 📚 Detailed Explanation (الشرح المفصل)
 
-### 🔷 Ruling and Importance
+### 🔷 The Form of the Prayer
 
-The funeral prayer is a **collective obligation (fard kifaya)**: if some perform it, the rest are absolved.
+| Element | Source |
+|---------|--------|
+| **Four takbirat** | He announced the death of An-Najashi on the day he died, went out to the prayer ground, lined the people up and said four takbirat (Al-Bukhari 1245; Al-Muwatta' 16, 14) |
+| **Praise, prayer on the Prophet ﷺ, supplication** | Abu Hurayra: "When the deceased is laid down, I say the takbir, praise Allah and pray on His Prophet, then I say: 'O Allah, he is Your servant…'" (Al-Muwatta' 16, 17) |
+| **No recitation in Ibn 'Umar's practice** | Ibn 'Umar did not recite in the prayer over the deceased (Al-Muwatta' 16, 19) |
+| **The salam** | Ibn 'Umar gave the salam so that those next to him heard it (Al-Muwatta' 16, 25) |
+| **In a state of purity** | Ibn 'Umar: "No one prays over a deceased unless he is in a state of purity" (Al-Muwatta' 16, 26) |
+| **For a woman** | Samura: he prayed over a woman who died in childbirth and stood at her middle (Al-Bukhari 1332) |
 
-| Category | Prayer |
-|----------|--------|
-| **Every Muslim** | ✅ Obligatory (fard kifaya) |
-| **Miscarried child who showed life** | ✅ Prayed upon |
-| **Martyr of battle** | ❌ No prayer or washing |
-| **Non-Muslim** | ❌ No prayer |
+### 🔷 The Supplications for the Deceased
 
-### 🔷 Description of the Prayer
+#### For the deceased
 
-| Element | Description |
-|---------|-------------|
-| **No ruku' or sujud** | Standing prayer only |
-| **4 Takbirat** | With du'a between each |
-| **The Taslim** | One taslim according to Malikis |
-| **No adhan or iqama** | Like Eid prayer |
+> **اللَّهُمَّ اغْفِرْ لَهُ وَارْحَمْهُ، وَعَافِهِ وَاعْفُ عَنْهُ، وَأَكْرِمْ نُزُلَهُ، وَوَسِّعْ مُدْخَلَهُ، وَاغْسِلْهُ بِالْمَاءِ وَالثَّلْجِ وَالْبَرَدِ**
+> — Muslim (963)
 
-### 🔷 The Four Takbirat
+#### For a child
 
-| Takbira | What is recited (Maliki) |
-|---------|-------------------------|
-| **1st** | Opening du'a (recommended) |
-| **2nd** | Prayer upon the Prophet ﷺ |
-| **3rd** | Du'a for the deceased |
-| **4th** | General du'a, then taslim |
+> Sa'id ibn al-Musayyib prayed behind Abu Hurayra over a child who had never committed a sin, and heard him say: **"O Allah, protect him from the punishment of the grave."**
+> — [Al-Muwatta' 16, 18]
 
-### 🔷 Du'as of the Funeral Prayer
+### 🔷 One Who Arrives Late
 
-**After the 2nd takbira:**
+| Situation | Source |
+|-----------|--------|
+| **Missed takbirat** | Ibn Shihab: he makes up what he missed (Al-Muwatta' 16, 16) |
+| **The deceased already buried** | The Prophet ﷺ prayed at the grave of the person who swept the mosque (a woman or a young man, the narrator is unsure), of whose death he had not been told (Muslim 956; Al-Bukhari 1337) |
 
-<div dir="rtl">
+### 🔷 The Place of the Prayer
 
-**اللَّهُمَّ صَلِّ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ، كَمَا صَلَّيْتَ عَلَى إِبْرَاهِيمَ وَعَلَى آلِ إِبْرَاهِيمَ، إِنَّكَ حَمِيدٌ مَجِيدٌ**
+| Place | Source |
+|-------|--------|
+| **The prayer ground** | For An-Najashi, he went out to the prayer ground (Al-Bukhari 1245) |
+| **The mosque** | 'Aisha: the Prophet ﷺ prayed over Suhayl ibn Bayda' in the mosque (Muslim 973) |
 
-*O Allah, send blessings upon Muhammad and upon the family of Muhammad...*
+### 🔷 The Martyr of Uhud
 
-</div>
+> He ordered the martyrs of Uhud to be buried in their blood: **they were not washed, and no prayer was said over them.**
+> — [Al-Bukhari 1343]
 
-**After the 3rd takbira:**
+### 🔷 Mourning
 
-<div dir="rtl">
-
-**اللَّهُمَّ اغْفِرْ لَهُ وَارْحَمْهُ، وَعَافِهِ وَاعْفُ عَنْهُ، وَأَكْرِمْ نُزُلَهُ، وَوَسِّعْ مُدْخَلَهُ، وَاغْسِلْهُ بِالْمَاءِ وَالثَّلْجِ وَالْبَرَدِ**
-
-*O Allah, forgive him, have mercy on him, grant him well-being, pardon him...*
-
-</div>
-
-### 🔷 Imam's Position Relative to Deceased
-
-| School | Man | Woman |
-|--------|-----|-------|
-| 🟡 **Maliki** | **Middle** | **Middle** |
-| 🟢 Hanafi | Chest | Middle |
-| 🔵 Shafi'i | Head | Middle |
-| 🟣 Hanbali | Head | Middle |
-
----
-
-## ⚖️ Points of View of the Schools (آراء المذاهب)
-
-| Issue | 🟡 Maliki | 🟢 Hanafi | 🔵 Shafi'i | 🟣 Hanbali |
-|-------|-----------|-----------|------------|------------|
-| **Al-Fatiha** | **No Fatiha** | No Fatiha | Obligatory | Obligatory |
-| **Taslim** | **One taslim** | One | Two | Two |
-| **Raising hands** | **1st takbira only** | 1st only | Every takbira | Every takbira |
-| **Prayer for absent** | **Not legitimate** | Not legitimate | Legitimate | Legitimate if not prayed upon |
-
-> ⚠️ **Note:** The Maliki and Hanafi position on the prayer for the absent is that it is **not legislated**, as the Prophet's ﷺ prayer for the Negus was an exceptional case by revelation. The Shafi'is and Hanbalis permit it, especially for one who was not prayed upon or had an eminent rank in Islam.
-
----
-
-## 🌍 Modern Applications (التطبيقات المعاصرة)
-
-| Situation | Problem | Shariah Solution |
-|-----------|---------|------------------|
-| 🏥 **Morgue** | Delayed burial | Permissible for necessity, hastening better |
-| ✈️ **Repatriation** | Long delay | Permissible if for benefit |
-| 🕌 **Prayer in mosque** | Deceased inside | Better outside the mosque |
-| 👥 **Multiple funerals** | Several deceased | Permissible to line them all and pray once |
+| Element | Source |
+|---------|--------|
+| **Tears are permitted** | The eyes of the Prophet ﷺ shed tears at the death of his son Ibrahim (Al-Bukhari 1303) |
+| **Wailing is forbidden** | "He is not one of us who slaps his cheeks, tears his garments and calls out with the call of the Jahiliyya" (Al-Bukhari 1294) |
+| **Women and the funeral procession** | Umm 'Atiyya: "We were forbidden to follow funeral processions, but it was not made strict for us" (Al-Bukhari 1278) |
 
 ---
 
 ## ⚠️ Common Mistakes (الأخطاء الشائعة)
 
-| Mistake | ❌ What some do | ✅ The correct way |
-|---------|-----------------|-------------------|
-| **Reciting Fatiha** | Reciting it like regular prayer | No Fatiha in Maliki school |
-| **Delaying burial** | Long wait for relatives | Hasten with the funeral |
-| **Loud crying** | Wailing and screaming | Patience and tears only |
-| **Not attending** | Avoiding funerals | Collective obligation with immense reward |
+| Mistake | Correction |
+|---------|------------|
+| Delaying the burial without reason | "Hasten with the deceased" (Al-Bukhari 1315) |
+| Slapping one's cheeks, screaming | "He is not one of us…" (Al-Bukhari 1294) |
+| Thinking one can no longer pray once the deceased is buried | He prayed at the grave (Muslim 956) |
+| Praying without wudu' | Ibn 'Umar: no prayer over the deceased without being in a state of purity (Al-Muwatta' 16, 26) |
 
 ---
 
 ## 🎯 Contemporary Cases
 
-### ✈️ Case 1: Praying Janaza in Absentia (Death Abroad)
+### ⏰ Case 1: Arriving after the first takbirat
 
-> **Situation:** Mariam's father passed away in another country and was buried there. She couldn't travel for the funeral.
+> **Situation:** Bilal joins the funeral prayer when the imam has already said two takbirat.
 
-**❓ Can she pray over him from her country?**
+**❓ What does he do?**
 
 <details>
 <summary>📜 See the answer</summary>
 
-**Analysis:**
-
-| Criterion | 🟡 Maliki | 🔵 Shafi'i |
-|-----------|---------|----------|
-| Salat al-gha'ib | **Not legitimate** | Legitimate |
-| Reason | Negus case was exceptional | Generalizable |
-
-> 💡 **Rule:** According to Malikis, prayer for the absent is not legitimate because the Negus case was exceptional. According to Shafi'is, it is permitted. Mariam can make du'a for her father without a formal janaza prayer.
+> 💡 **Rule:** Ibn Shihab: he makes up what he missed (Al-Muwatta' 16, 16).
 
 </details>
 
 ---
 
-### 👥 Case 2: Multiple Deceased in One Prayer
+### 🪦 Case 2: The deceased is already buried
 
-> **Situation:** In an accident, three members of the same family died. The family wants to pray over them together.
+> **Situation:** Mariam learns of a neighbor's death after the burial.
 
-**❓ Can one janaza prayer be performed for multiple deceased?**
+**❓ May she still pray over her?**
 
 <details>
 <summary>📜 See the answer</summary>
 
-**Analysis:**
-
-| Criterion | Application |
-|-----------|-------------|
-| Permission | Yes, it is permitted |
-| Arrangement | Bodies are lined up in front of the imam |
-| Order | Men closer to imam, then women |
-| Du'a | Made in plural form |
-
-> 💡 **Rule:** It is permitted to pray over multiple deceased in one prayer. They are placed before the imam and du'a is adapted to plural ("Allahumma ghfir lahum").
+> 💡 **Rule:** The Prophet ﷺ had himself shown the grave of the person who swept the mosque and prayed over them (Muslim 956).
 
 </details>
 
 ---
 
-### 👩 Case 3: Women Participating in Janaza Prayer
+### 🕌 Case 3: Praying in the mosque
 
-> **Situation:** Aisha wants to participate in her grandmother's funeral prayer at the mosque. Some tell her women shouldn't attend.
+> **Situation:** Abdullah's body is brought to the mosque. Someone says the funeral prayer is only done outside.
 
-**❓ Can women participate in janaza prayer?**
+**❓ What is the ruling?**
 
 <details>
 <summary>📜 See the answer</summary>
 
-**Analysis:**
-
-| Criterion | Application |
-|-----------|-------------|
-| Permission | 🟡 Malikis: Permitted but discouraged |
-| Reason | Risk of wailing and fitna |
-| If she attends | Her prayer is valid |
-
-> 💡 **Rule:** According to Malikis, women's participation in janaza is permitted but discouraged. If she attends modestly without wailing, her prayer is valid.
+> 💡 **Rule:** 'Aisha reminded people that the Prophet ﷺ prayed over Suhayl ibn Bayda' in the mosque (Muslim 973).
 
 </details>
 
 ---
 
-### 🏥 Case 4: Janaza Prayer at the Hospital Morgue
+### 💰 Case 4: A deceased in debt
 
-> **Situation:** Abdullah's body is at the hospital morgue. The family wants to pray janaza there before transport to the cemetery.
+> **Situation:** Ahmed died leaving a debt.
 
-**❓ Can janaza be prayed at the hospital morgue?**
-
-<details>
-<summary>📜 See the answer</summary>
-
-**Analysis:**
-
-| Criterion | Application |
-|-----------|-------------|
-| Prayer location | No specific place required |
-| Morgue | Permitted if the place is clean |
-| Better | Musalla or mosque is preferred |
-
-> 💡 **Rule:** Janaza prayer can be performed in any clean and decent place, including the morgue if necessary. Ideally, it should be done at the musalla or mosque.
-
-</details>
-
----
-
-### ⚠️ Case 5: Praying for Someone Who Didn't Pray
-
-> **Situation:** Ahmed died while he wasn't praying regularly. His family asks if they can pray over him.
-
-**❓ Can janaza be prayed for a Muslim who didn't pray?**
+**❓ What should be done?**
 
 <details>
 <summary>📜 See the answer</summary>
 
-**Analysis:**
-
-| Criterion | Application |
-|-----------|-------------|
-| If he testified shahada | He is prayed upon |
-| Sin of abandonment | Doesn't exclude from prayer |
-| Du'a | Ask forgiveness for him |
-| Denying obligation | Different case (kufr) |
-
-> 💡 **Rule:** As long as he testified the shahada and didn't deny the obligation of prayer, he is prayed upon. Abandonment due to negligence is a grave sin but doesn't exit Islam according to the majority.
+> 💡 **Rule:** The Prophet ﷺ asked whether the deceased had debts. For one of them he said: "Pray over your companion", then Abu Qatada said: "Pray over him, Messenger of Allah, and his debt is on me", and he prayed over him (Al-Bukhari 2289).
 
 </details>
 
@@ -272,65 +173,57 @@ The funeral prayer is a **collective obligation (fard kifaya)**: if some perform
 
 ## 💭 Reflection
 
-> *"Death is a reality we must face. The janaza prayer is our final favor to our deceased brothers and sisters. Let us not miss this opportunity to earn the immense reward of 'two mountains'."*
-
-**Questions to ponder:**
-1. Have I memorized the du'a for the deceased?
-2. Do I attend funerals when I can?
-3. Am I prepared for my own death?
+> The Prophet ﷺ said: **"Whoever attends the funeral until he prays over the deceased has one qirat; whoever attends until the burial has two qirats"** — like two huge mountains (Al-Bukhari 1325).
 
 ---
 
-## ❓ Frequently Asked Questions (الأسئلة الشائعة)
+## ❓ FAQ (الأسئلة الشائعة)
 
-**Q1: Is Al-Fatiha recited in funeral prayer?**
-> 🟡 In Maliki school: No, the funeral prayer is supplication, not a regular prayer.
+**Q1: How many takbirat?**
+> Four (Al-Bukhari 1245).
 
-**Q2: How many takbirat in funeral prayer?**
-> Four takbirat by consensus of the scholars.
+**Q2: What is said in the prayer?**
+> Abu Hurayra praised Allah, prayed on the Prophet ﷺ, then supplicated for the deceased (Al-Muwatta' 16, 17). The supplication of Muslim 963 is part of it.
 
-**Q3: Where does the imam stand relative to the deceased?**
-> 🟡 In Maliki school: At the middle of the body for both men and women.
+**Q3: Is Al-Fatiha recited?**
+> Ibn 'Umar did not recite in the prayer over the deceased (Al-Muwatta' 16, 19).
 
-**Q4: Is prayer for the absent permissible?**
-> 🟡 In Maliki school: No, prayer for the absent is not legitimate.
+**Q4: Where does the imam stand for a woman?**
+> At her middle (Al-Bukhari 1332).
 
----
-
-## 🎯 Practical Action (العمل التطبيقي)
-
-**When attending a funeral:**
-
-1. **Attend and seek reward** — A qirat is like an immense mountain
-2. **Pray four takbirat** — With the transmitted supplications
-3. **Make du'a for the deceased** — For forgiveness and mercy
-4. **Follow until burial** — To earn two qirat
-5. **Console the family** — With kind words and supplication
-
-> 💡 **Reminder:** Hastening with the funeral is a prophetic sunna.
+**Q5: May one pray over an absent deceased?**
+> The Prophet ﷺ prayed over An-Najashi on the day he died, at the prayer ground (Al-Bukhari 1245).
 
 ---
 
-## 📝 Supplication for the Deceased (دعاء للميت)
+## 🎯 Practical Action
+
+1. **Attend** funerals until the burial: two qirats (Al-Bukhari 1325)
+2. **Learn** the supplication of Muslim 963
+3. **Settle** the debts of your deceased (Al-Bukhari 2289)
+
+---
+
+## 📝 Closing Supplication
 
 <div dir="rtl">
 
-**اللَّهُمَّ اغْفِرْ لِحَيِّنَا وَمَيِّتِنَا، وَشَاهِدِنَا وَغَائِبِنَا، وَصَغِيرِنَا وَكَبِيرِنَا، وَذَكَرِنَا وَأُنْثَانَا، اللَّهُمَّ مَنْ أَحْيَيْتَهُ مِنَّا فَأَحْيِهِ عَلَى الْإِسْلَامِ، وَمَنْ تَوَفَّيْتَهُ مِنَّا فَتَوَفَّهُ عَلَى الْإِيمَانِ**
-
-*O Allah, forgive our living and our dead, those present and those absent, our young and our old, our males and our females. O Allah, whoever You keep alive among us, let him live upon Islam, and whoever You cause to die, let him die upon faith.*
+**اللَّهُمَّ اغْفِرْ لِحَيِّنَا وَمَيِّتِنَا، وَشَاهِدِنَا وَغَائِبِنَا، وَصَغِيرِنَا وَكَبِيرِنَا، وَذَكَرِنَا وَأُنْثَانَا**
 
 </div>
 
----
-
-## 📚 Sources and References (المصادر والمراجع)
-
-1. **Sahih Al-Bukhari** — Hadith: 1245, 1315, 1325
-2. **Sunan Ibn Majah** — Hadith: 1458
-3. **Al-Mudawwana** — Imam Malik
-4. **Bidayat Al-Mujtahid** — Ibn Rushd
+> *"O Allah, forgive our living and our dead, those of us present and those absent, our young and our old, our men and our women."* — At-Tirmidhi (1024)
 
 ---
 
-**And Allah knows best** — وَاللهُ تَعَالَى أَعْلَى وَأَعْلَم
+## 📚 Sources and References
+
+1. **Sahih Al-Bukhari** — 1245, 1278, 1294, 1303, 1315, 1325, 1332, 1337, 1343, 2289
+2. **Sahih Muslim** — 956, 963, 973
+3. **Jami' At-Tirmidhi** — 1024
+4. **Al-Muwatta'** — Imam Malik (narration of Yahya), book of funerals (16)
+
+---
+
+**والله أعلم**
 `;

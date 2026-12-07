@@ -1,130 +1,166 @@
 /**
- * Fiqh - Lesson 026: سجود التلاوة والشكر
- * English Content
+ * Fiqh - Lesson 026: سجود التلاوة والشكر (The Prostrations of Recitation and Gratitude)
+ * English content - aligned on the verified French version (sources: Bukhari, Muslim, Abu Dawud, Muwatta)
  */
 
-export const content = `# 📜 Fiqh of Special Prayers
+export const content = `# 📜 سُجُودُ التِّلَاوَةِ وَالشُّكْرِ — The Prostrations of Recitation and Gratitude
 
-## 📖 Prostrations of Recitation and Gratitude
-
-All praise be to Allah who taught us the Quran and guided us to gratitude. May peace and blessings be upon our Prophet Muhammad ﷺ. These prostrations are acts of humility before Allah, either during recitation of certain verses, or in thankfulness for a blessing.
+> When the Prophet ﷺ recited a surah containing a prostration, he prostrated, and his companions with him (Al-Bukhari 1075). When good news reached him, he fell down in prostration to thank Allah (Abu Dawud 2774).
 
 ---
 
-# Part 1: Prostration of Recitation (Sujud At-Tilawa)
+## 📜 Foundational Texts (النصوص الأساسية)
 
-## 🔍 1. Definition and Status
+### The Sunnah
 
-### 📋 Definition
+> عَنِ **ابْنِ عُمَرَ** رَضِيَ اللهُ عَنْهُمَا :
+> *"When the Prophet ﷺ recited a surah containing a prostration, he prostrated and we prostrated, to the point that some of us could not find room for their foreheads."*
+> — Sahih Al-Bukhari (1075)
 
-The **prostration of recitation** is a prostration performed when reading or hearing certain verses of the Quran called "prostration verses" (آيات السجدة).
-
-### ⚠️ Difference on status
-
-| School | Status |
-|--------|--------|
-| 🟡 **Maliki** | **Emphasized Sunna** |
-| 🟢 Hanafi | **Wajib** (obligatory) |
-| 🔵 Shafi'i | Emphasized Sunna |
-| 🟣 Hanbali | Emphasized Sunna |
+> عَنْ **أَبِي بَكْرَةَ** رَضِيَ اللهُ عَنْهُ :
+> **« أَنَّهُ كَانَ إِذَا جَاءَهُ أَمْرُ سُرُورٍ أَوْ بُشِّرَ بِهِ خَرَّ سَاجِدًا شَاكِرًا لِلَّهِ »**
+> *"When something that pleased him came to him, or he was given good news of it, he fell down in prostration, thanking Allah."*
+> — Sunan Abu Dawud (2774)
 
 ---
 
-## 🔷 2. Prostration Positions in the Quran
+## 🔍 Linguistic Analysis (التحليل اللغوي)
 
-### ⚠️ MAJOR DIFFERENCE: Number of positions
+### Vocabulary Table
 
-| School | Number | Detail |
-|--------|--------|--------|
-| 🟡 **Maliki** | **11 positions** | Include Sad; exclude Al-Hajj (2nd), An-Najm, Al-Inshiqaq, Al-'Alaq |
-| 🟢 Hanafi | **14 positions** | Include all except 2nd of Al-Hajj |
-| 🔵 Shafi'i | **14 positions** | Include Al-Hajj (2nd) |
-| 🟣 Hanbali | **14 positions** | Sad is a prostration of gratitude for them |
-
-### 📋 The 11 positions according to Malikis
-
-| # | Surah | Verse |
-|---|-------|-------|
-| 1 | **Al-A'raf** (7) | 206 |
-| 2 | **Ar-Ra'd** (13) | 15 |
-| 3 | **An-Nahl** (16) | 50 |
-| 4 | **Al-Isra'** (17) | 109 |
-| 5 | **Maryam** (19) | 58 |
-| 6 | **Al-Hajj** (22) | 18 |
-| 7 | **Al-Furqan** (25) | 60 |
-| 8 | **An-Naml** (27) | 26 |
-| 9 | **As-Sajdah** (32) | 15 |
-| 10 | **Sad** (38) | 24 |
-| 11 | **Fussilat** (41) | 37 (end of the verse) |
+| Arabic Term | Transliteration | Root | Technical Definition |
+|-------------|-----------------|------|---------------------|
+| **سُجُود التِّلَاوَة** | Sujud at-tilawa | س-ج-د / ت-ل-و | Prostration made when reciting or hearing a verse of prostration |
+| **سُجُود الشُّكْر** | Sujud ash-shukr | ش-ك-ر | Prostration of thanks for a blessing |
+| **عَزَائِم السُّجُود** | 'Aza'im as-sujud | ع-ز-م | Prostrations that are emphasized |
 
 ---
 
-## 📚 3. Description of the Prostration
+# Part 1: The Prostration of Recitation (سجود التلاوة)
 
-| Step | Action |
-|------|--------|
-| 1 | **Takbir** when going down |
-| 2 | Normal **prostration** |
-| 3 | **Supplication** in sujud |
-| 4 | **Takbir** when rising |
-| 5 | **No taslim** according to Malikis |
+## 📚 Detailed Explanation (الشرح المفصل)
 
----
+### 🔷 Its Status
 
-# Part 2: Prostration of Gratitude (Sujud Ash-Shukr)
+> 'Umar recited Surah An-Nahl on the minbar one Friday and came down to prostrate. The following Friday, when he reached the verse, he said: **"O people, we pass by prostrations: whoever prostrates has done well, and whoever does not prostrate has committed no sin."** And he did not prostrate.
+> — [Al-Bukhari 1077]
 
-## 🎯 4. Definition and Status
+| Element | Source |
+|---------|--------|
+| **The Prophet ﷺ did not always prostrate** | Zayd ibn Thabit recited An-Najm before the Prophet ﷺ, who did not prostrate (Al-Bukhari 1072) |
+| **Those listening** | His companions prostrated with him (Al-Bukhari 1075) |
 
-### ⚠️ Difference on status
+### 🔷 Verses in Which He Prostrated
 
-| School | Status |
-|--------|--------|
-| 🟡 **Maliki** | **Makruh** (disliked) — not legislated |
-| 🟢 Hanafi | Mubah (permitted) but not sunna |
-| 🔵 Shafi'i | **Sunna** (recommended) |
-| 🟣 Hanbali | **Sunna** (recommended) |
-
-> 💡 **Maliki Position:** The prostration of gratitude is not legislated. We thank Allah through dhikr, hamd, and good deeds, not through an isolated prostration.
-
----
-
-## ⚖️ 5. Comparison of the Two Prostrations
-
-| Aspect | Sujud Tilawa | Sujud Shukr |
-|--------|--------------|-------------|
-| **Cause** | Recitation of verse | Blessing/preservation |
-| **Maliki status** | Emphasized Sunna | Makruh |
-| **In prayer** | ✅ Permitted | ❌ Invalidates prayer |
-| **Purity required** | ✅ Yes | Variable |
-
----
-
-## 🎯 Summary
-
-### Prostration of Recitation (Maliki)
-
-| Point | Ruling |
+| Surah | Source |
 |-------|--------|
-| **Status** | Emphasized Sunna |
-| **Positions** | 11 in the Quran |
-| **Purity** | Obligatory |
-| **Takbir** | Going down and rising |
-| **Taslim** | No |
+| **An-Najm** (53) | He recited An-Najm in Makka and prostrated, and so did those with him (Al-Bukhari 1067) |
+| **Al-Inshiqaq** (84) and **Al-'Alaq** (96) | Abu Hurayra: "We prostrated with the Prophet ﷺ in 'Idha s-sama'u nshaqqat' and 'Iqra' bismi rabbik'" (Muslim 578; Al-Muwatta' 15, 12) |
+| **Sad** (38) | Ibn 'Abbas: "Sad is not one of the emphasized prostrations, but I saw the Prophet ﷺ prostrate in it" (Al-Bukhari 1069) |
+| **Al-Hajj** (22) | Ibn 'Umar prostrated twice in Surah Al-Hajj (Al-Muwatta' 15, 14) |
+| **An-Nahl** (16) | 'Umar prostrated in it on the minbar (Al-Bukhari 1077) |
 
-### Prostration of Gratitude (Maliki)
+### 🔷 The Supplication in Prostration
 
-| Point | Ruling |
-|-------|--------|
-| **Status** | Makruh (disliked) |
-| **Alternative** | Say Al-Hamdulillah, make dhikr |
+> In the prostration of his prayer, the Prophet ﷺ said:
+> **« اللَّهُمَّ لَكَ سَجَدْتُ وَبِكَ آمَنْتُ وَلَكَ أَسْلَمْتُ، سَجَدَ وَجْهِي لِلَّذِي خَلَقَهُ وَصَوَّرَهُ وَشَقَّ سَمْعَهُ وَبَصَرَهُ، تَبَارَكَ اللَّهُ أَحْسَنُ الْخَالِقِينَ »**
+> *"O Allah, to You I have prostrated, in You I have believed, to You I have submitted. My face has prostrated to the One who created it, shaped it and opened its hearing and sight. Blessed is Allah, the Best of creators."*
+> — Sahih Muslim (771)
+
+---
+
+# Part 2: The Prostration of Gratitude (سجود الشكر)
+
+### 🔷 The Proofs
+
+| Element | Source |
+|---------|--------|
+| **The practice of the Prophet ﷺ** | When something that pleased him came to him, he fell down in prostration, thanking Allah (Abu Dawud 2774) |
+| **Ka'b ibn Malik** | When he was told that Allah had accepted his repentance: "I fell down in prostration, and I knew that relief had come" (Al-Bukhari 4418) |
+
+---
+
+## ⚠️ Common Mistakes (الأخطاء الشائعة)
+
+| Mistake | Correction |
+|---------|------------|
+| Believing that leaving the prostration of recitation is a sin | 'Umar: "whoever does not prostrate has committed no sin" (Al-Bukhari 1077) |
+| Believing there is no prostration in the last surahs | He prostrated in Al-Inshiqaq and Al-'Alaq (Muslim 578) |
+| Thanking Allah only in words | The Prophet ﷺ also prostrated to give thanks (Abu Dawud 2774) |
+
+---
+
+## 🎯 Contemporary Cases
+
+### 📖 Case 1: A verse of prostration while reading
+
+> **Situation:** Yassine is reading the Qur'an alone and reaches the end of Surah An-Najm.
+
+**❓ Must he prostrate?**
+
+<details>
+<summary>📜 See the answer</summary>
+
+> 💡 **Rule:** The Prophet ﷺ prostrated there (Al-Bukhari 1067). But 'Umar said: "whoever prostrates has done well, and whoever does not prostrate has committed no sin" (Al-Bukhari 1077).
+
+</details>
+
+---
+
+### 🎉 Case 2: Good news
+
+> **Situation:** Amina learns that her mother has recovered.
+
+**❓ May she prostrate to thank Allah?**
+
+<details>
+<summary>📜 See the answer</summary>
+
+> 💡 **Rule:** The Prophet ﷺ fell down in prostration when something pleased him (Abu Dawud 2774), and Ka'b ibn Malik prostrated on hearing of his forgiveness (Al-Bukhari 4418).
+
+</details>
+
+---
+
+## 💭 Reflection
+
+> **﴿ وَإِذْ تَأَذَّنَ رَبُّكُمْ لَئِن شَكَرْتُمْ لَأَزِيدَنَّكُمْ ﴾**
+> *"And [remember] when your Lord proclaimed, 'If you are grateful, I will surely increase you [in favor].'"* — [Ibrahim: 7]
+
+---
+
+## ❓ FAQ (الأسئلة الشائعة)
+
+**Q1: Is the prostration of recitation obligatory?**
+> 'Umar: "whoever does not prostrate has committed no sin" (Al-Bukhari 1077).
+
+**Q2: Does one prostrate in Surah Sad?**
+> Ibn 'Abbas: it is not one of the emphasized ones, but he saw the Prophet ﷺ prostrate in it (Al-Bukhari 1069).
+
+**Q3: What is said in the prostration?**
+> The supplication of Muslim 771 that the Prophet ﷺ said in his prostration.
+
+**Q4: Is the prostration of gratitude established?**
+> Yes: Abu Dawud 2774; Ka'b ibn Malik, Al-Bukhari 4418.
+
+---
+
+## 🎯 Practical Action
+
+1. **Prostrate** when you read a verse of prostration (Al-Bukhari 1075)
+2. **Learn** the supplication of Muslim 771
+3. **Thank** Allah with a prostration at the next good news (Abu Dawud 2774)
 
 ---
 
 ## 📚 Sources
 
-1. Sahih Al-Bukhari, Hadiths no. 1067, 4418
-2. Sunan Abu Dawud, Hadith no. 2774
-3. Al-Mudawwana by Imam Malik
-4. Mukhtasar Khalil
-5. Bidayat Al-Mujtahid by Ibn Rushd
+1. **Sahih Al-Bukhari** — 1067, 1069, 1072, 1075, 1077, 4418
+2. **Sahih Muslim** — 578, 771
+3. **Sunan Abu Dawud** — 2774
+4. **Al-Muwatta'** — Imam Malik (narration of Yahya), book of the Qur'an (15)
+
+---
+
+**والله أعلم**
 `;

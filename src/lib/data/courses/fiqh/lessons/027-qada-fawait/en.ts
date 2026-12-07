@@ -1,238 +1,188 @@
 /**
  * Fiqh - Lesson 027: قضاء الفوائت (Making Up Missed Prayers)
- * English Content
+ * English content - aligned on the verified French version (sources: Qur'an, Bukhari, Muslim, Tirmidhi, Muwatta)
  */
 
-export const content = `# 📜 Fiqh of Special Prayers
+export const content = `# 📜 قَضَاءُ الْفَوَائِتِ — Making Up Missed Prayers
 
-## 📖 Making Up Missed Prayers (Qada' Al-Fawait)
-
-All praise be to Allah who prescribed prayer at fixed times. May peace and blessings be upon our Prophet Muhammad ﷺ. A Muslim must perform prayers on time, but if one is missed, it must be made up.
-
-> The Prophet ﷺ said: **"Whoever forgets a prayer or sleeps through it, its expiation is to pray it when he remembers"** — Muslim (684); without "or sleeps" in Al-Bukhari (597)
+> The Prophet ﷺ said: **"Whoever forgets a prayer or sleeps through it, its expiation is to pray it when he remembers it"** (Muslim 684).
 
 ---
 
-## ⚡ Quick Answer
+## 📜 Foundational Texts (النصوص الأساسية)
 
-### 📌 How do I make up missed prayers?
+### The Qur'an
 
-| Question | Short answer |
-|----------|--------------|
-| **Do missed prayers have to be made up?** | ✅ Yes, making them up is obligatory |
-| **When should I begin?** | ✅ As soon as I remember or sincerely repent |
-| **Must I keep the order?** | ✅ Yes, in the Maliki school if the missed prayers are few |
-| **Should I pray the missed prayer before the current one?** | ✅ Yes, if the time of the current prayer is still wide |
-| **What if I have many prayers to make up?** | ✅ Follow a steady daily plan and continue consistently |
+> **﴿ وَأَقِمِ الصَّلَاةَ لِذِكْرِي ﴾**
+> *"…and establish prayer for My remembrance."*
+> — [Ta-Ha: 14]
 
-> 💡 **Practical takeaway:** there is no substitute that replaces the prayer itself. The way forward is to begin making it up with sincerity, method, and consistency.
+### The Sunnah
 
----
+> عَنْ **أَنَسٍ** رَضِيَ اللهُ عَنْهُ عَنِ النَّبِيِّ ﷺ قَالَ:
+> **« مَنْ نَسِيَ صَلَاةً فَلْيُصَلِّ إِذَا ذَكَرَهَا، لَا كَفَّارَةَ لَهَا إِلَّا ذَلِكَ »**
+> *"Whoever forgets a prayer, let him pray it when he remembers it: there is no expiation for it other than that."*
+> — Sahih Al-Bukhari (597); Muslim (684)
 
-## 🔍 1. Definition and Obligation
-
-### 📋 Definition
-
-**Qada'** (القضاء) is the performance of an obligatory prayer after its time has passed.
-
-### 📌 Status
-
-| School | Status of makeup |
-|--------|------------------|
-| 🟡 **Maliki** | **Obligatory** immediately |
-| 🟢 Hanafi | Obligatory immediately |
-| 🔵 Shafi'i | Obligatory but not immediately |
-| 🟣 Hanbali | Obligatory immediately |
-
-> 💡 **Maliki Position:** Making up missed prayers is **obligatory** and must be done **immediately** (al-fawr), unless there is an excuse.
+> عَنْ **أَبِي قَتَادَةَ** رَضِيَ اللهُ عَنْهُ عَنِ النَّبِيِّ ﷺ قَالَ:
+> **« أَمَا إِنَّهُ لَيْسَ فِي النَّوْمِ تَفْرِيطٌ، إِنَّمَا التَّفْرِيطُ عَلَى مَنْ لَمْ يُصَلِّ الصَّلَاةَ حَتَّى يَجِيءَ وَقْتُ الصَّلَاةِ الْأُخْرَى »**
+> *"There is no negligence in sleep; negligence lies with the one who does not pray the prayer until the time of the next prayer comes."*
+> — Sahih Muslim (681)
 
 ---
 
-## 🔷 2. Causes of Missing Prayer
+## 🔍 Linguistic Analysis (التحليل اللغوي)
 
-| Cause | Sinful? | Makeup? |
-|-------|---------|---------|
-| **Forgetfulness** | ❌ No | ✅ Obligatory |
-| **Sleep** | ❌ No | ✅ Obligatory |
-| **Severe illness** | ❌ No | ✅ Obligatory |
-| **Deliberate negligence** | ✅ Yes | ✅ Obligatory |
-| **Apostasy then return** | ✅ Yes | ⚠️ Difference |
+### Vocabulary Table
 
----
-
-## 📚 3. Rules of Making Up
-
-### 📋 When to make up?
-
-| Rule | 🟡 Maliki |
-|------|-----------|
-| **Immediately** | ✅ As soon as remembered |
-| **In order** | ✅ Yes, if possible |
-| **Before current prayer** | ✅ Yes, unless time is tight |
-
-### 📌 The order (الترتيب)
-
-| School | Order obligatory? |
-|--------|-------------------|
-| 🟡 **Maliki** | ✅ **Yes** — unless many or order forgotten |
-| 🟢 Hanafi | ✅ Yes — unless more than 6 prayers |
-| 🔵 Shafi'i | ❌ Not obligatory but recommended |
-| 🟣 Hanbali | ✅ Yes |
-
-### 🧭 Simple examples of priority order
-
-| Situation | Practical ruling |
-|-----------|------------------|
-| **You remember Fajr at Dhuhr time** | If Dhuhr still has plenty of time, pray Fajr first, then Dhuhr |
-| **You owe Fajr, Dhuhr, and Asr** | Begin with Fajr, then Dhuhr, then Asr |
-| **Maghrib time is about to end but Asr is still owed** | Pray Maghrib first so it is not missed as well, then make up Asr |
+| Arabic Term | Transliteration | Root | Technical Definition |
+|-------------|-----------------|------|---------------------|
+| **قَضَاء** | Qada' | ق-ض-ي | Performing a prayer after its time has ended |
+| **فَوَائِت** | Fawa'it | ف-و-ت | Missed prayers |
+| **تَفْرِيط** | Tafrit | ف-ر-ط | Negligence |
+| **كَفَّارَة** | Kaffara | ك-ف-ر | Expiation |
 
 ---
 
-## 🎯 4. Making Up Many Prayers
+## 📚 Detailed Explanation (الشرح المفصل)
 
-### ⚠️ For the one who abandoned prayer for a long time
+### 🔷 Forgetfulness and Sleep
 
-| Situation | Maliki approach |
-|-----------|-----------------|
-| **Remembers the exact number** | Make them all up |
-| **Does not remember exactly** | Continue until reasonably confident |
-| **Practical method** | Add regular make-up prayers to the daily routine |
+| Element | Source |
+|---------|--------|
+| **Praying it as soon as one remembers** | "…let him pray it when he remembers it" (Al-Bukhari 597; Muslim 684) |
+| **No other expiation** | "…there is no expiation for it other than that" (Al-Bukhari 597) |
+| **Sleep is not negligence** | "There is no negligence in sleep" (Muslim 681) |
+| **The sleeper is not accountable** | "The pen is lifted from three: from the sleeper until he wakes, from the child until he grows up, and from the mentally deficient until he regains his reason" (At-Tirmidhi 1423) |
 
-### 📌 A simple daily plan
+### 🔷 When the Prophet ﷺ Made Up a Prayer
 
-| Time | Example |
-|------|---------|
-| **After Fajr** | Make up one Fajr |
-| **After Dhuhr** | Make up one Dhuhr |
-| **After Asr** | Make up one Asr |
-| **After Maghrib** | Make up one Maghrib |
-| **After 'Isha** | Make up one 'Isha |
+| Event | Source |
+|-------|--------|
+| **Fajr missed on a journey** | Asleep, they did not wake until sunrise; he had them leave the place, then they prayed (Muslim 680; Al-Bukhari 595) |
+| **'Asr on the day of the Trench** | He prayed 'Asr after sunset, then Maghrib (Al-Bukhari 596) |
 
-> 💡 **Why this works:** it is steady, realistic, and prevents discouragement. A modest but consistent plan is better than an intense plan that collapses.
+### 🔷 The Order
 
-### 📌 If the exact number is unknown
+> On the day of the Trench, the Prophet ﷺ first prayed the missed 'Asr, **then** Maghrib (Al-Bukhari 596).
 
-1. Estimate the period during which prayers were missed.
-2. Calculate approximately by days, months, or years.
-3. Base the plan on what seems most likely.
-4. Start immediately rather than waiting for perfect certainty.
+> Ibn 'Umar: **"Whoever forgets a prayer and only remembers it behind the imam, let him pray, once the imam has given the salam, the prayer he forgot, then the other one after it."**
+> — [Al-Muwatta' 9, 83]
 
-> ⚠️ **Important note:** the goal is an honest estimate, not impossible mathematical precision.
+### 🔷 What Is Not Made Up
 
----
+| Case | Source |
+|------|--------|
+| **The prayers during menstruation** | 'Aisha: "We used to menstruate in the lifetime of the Prophet ﷺ, and he did not order us to make them up" (Al-Bukhari 321; Muslim 335) |
+| **Loss of consciousness** | Ibn 'Umar fainted and did not make up the prayer; 🟡 Malik explains it by the time having passed, and requires one who regains consciousness within the time of the prayer to pray it (Al-Muwatta' 1, 24) |
 
-## 🎯 5. Special Cases
+### 🔷 One Who Abandoned the Prayer
 
-### ⚠️ MAJOR DIFFERENCE: Apostate who returns to Islam
-
-| School | Must they make up prayers from apostasy? |
-|--------|------------------------------------------|
-| 🟡 **Maliki** | ❌ **No** — previous deeds are nullified |
-| 🟢 Hanafi | ❌ No |
-| 🔵 Shafi'i | ✅ **Yes** — must make up |
-| 🟣 Hanbali | ❌ No |
-
-> 💡 **Maliki Position:** An apostate who returns to Islam does not make up prayers from the apostasy period. Previous good deeds are nullified by apostasy according to the majority.
-
-### 📌 Deliberately abandoned prayer
-
-| School | Must it be made up? |
-|--------|---------------------|
-| 🟡 **Maliki** | ✅ **Yes** — sin doesn't exempt from makeup |
-| 🟢 Hanafi | ✅ Yes |
-| 🔵 Shafi'i | ✅ Yes |
-| 🟣 Hanbali | ⚠️ Opinion: deliberately abandoned prayer cannot be made up (minority view) |
-
-### 📌 Woman and menstruation
-
-| Situation | Rule |
-|-----------|------|
-| **Prayers during menstruation** | ❌ No makeup — she was exempt |
-| **Prayer whose time began before menstruation** | ✅ Makeup if she could have prayed |
+> **﴿ فَخَلَفَ مِن بَعْدِهِمْ خَلْفٌ أَضَاعُوا الصَّلَاةَ وَاتَّبَعُوا الشَّهَوَاتِ ۖ فَسَوْفَ يَلْقَوْنَ غَيًّا ۝ إِلَّا مَن تَابَ وَآمَنَ وَعَمِلَ صَالِحًا فَأُولَٰئِكَ يَدْخُلُونَ الْجَنَّةَ ﴾**
+> *"But there came after them successors who neglected prayer and pursued desires; so they are going to meet evil - except those who repent, believe and do righteousness; for those will enter Paradise."*
+> — [Maryam: 59-60]
 
 ---
 
-## ⚖️ 6. How to Make Up
+## ⚠️ Common Mistakes (الأخطاء الشائعة)
 
-| Aspect | Rule |
-|--------|------|
-| **Congregation or alone** | Both valid |
-| **Recitation** | Silently, even for Fajr/Maghrib/Isha if daytime |
-| **Number of rak'at** | Same as original prayer |
-| **Travel** | If missed while traveling → 2 rak'at. While resident → full |
-
-### 🪜 Practical steps
-
-1. Identify which prayer is being made up: Fajr, Dhuhr, Asr, Maghrib, or 'Isha.
-2. Make the intention in the heart that it is a make-up prayer.
-3. Pray it with its normal number of rak'at.
-4. Keep the proper order if the missed prayers are recent and known.
-5. Add sincere repentance if the prayer was missed through negligence.
-
-### 📌 Concrete example
-
-> A person wakes up after sunrise and realizes Fajr was missed. They get up, make wudu, and pray Fajr in make-up without delaying further.
+| Mistake | Correction |
+|---------|------------|
+| Replacing the missed prayer with charity | "There is no expiation for it other than that": praying it (Al-Bukhari 597) |
+| Waiting for the same time the next day to make it up | "…let him pray it when he remembers it" (Al-Bukhari 597) |
+| Feeling guilty for involuntary sleep | "There is no negligence in sleep" (Muslim 681) |
+| Making up the prayers of the days of menstruation | The Prophet ﷺ did not order it (Al-Bukhari 321) |
 
 ---
 
-## 💡 7. Makeup During Prohibited Times
+## 🎯 Contemporary Cases
 
-| Prohibited time | Can one make up? |
-|-----------------|------------------|
-| **After Fajr until sunrise** | ✅ Yes (missed prayer) |
-| **At zenith** | ⚠️ Difference |
-| **After Asr until sunset** | ✅ Yes (missed prayer) |
+### ⏰ Case 1: Waking up after sunrise
 
-> 💡 **Maliki Position:** Missed prayers can be made up even during times normally prohibited for voluntary prayers.
+> **Situation:** Sarah wakes up after sunrise: she has missed Fajr.
+
+**❓ What does she do?**
+
+<details>
+<summary>📜 See the answer</summary>
+
+> 💡 **Rule:** She prays it as soon as she wakes: "Whoever forgets a prayer or sleeps through it, its expiation is to pray it when he remembers it" (Muslim 684). Sleep is not negligence (Muslim 681).
+
+</details>
 
 ---
 
-## 🎯 Summary
+### 🕌 Case 2: Remembering a prayer behind the imam
 
-| Point | Maliki Ruling |
-|-------|---------------|
-| **Status** | Obligatory immediately |
-| **Order** | Obligatory (if few) |
-| **Priority** | Missed before current (if time is wide) |
-| **Returned apostate** | Does not make up apostasy period |
-| **Deliberate abandonment** | Must make up + repent |
-| **Prohibited time** | Permitted for makeup |
+> **Situation:** During Maghrib in congregation, Bilal remembers that he has not prayed 'Asr.
+
+**❓ What does he do?**
+
+<details>
+<summary>📜 See the answer</summary>
+
+> 💡 **Rule:** Ibn 'Umar: after the imam's salam, he prays the forgotten prayer, then the other one after it (Al-Muwatta' 9, 83).
+
+</details>
+
+---
+
+### 🌙 Case 3: Several missed prayers
+
+> **Situation:** After a day without praying, Youssef has to make up Dhuhr and 'Asr at the time of Maghrib.
+
+**❓ In what order?**
+
+<details>
+<summary>📜 See the answer</summary>
+
+> 💡 **Rule:** On the day of the Trench, the Prophet ﷺ prayed the missed 'Asr, then Maghrib (Al-Bukhari 596). Youssef prays in order: Dhuhr, 'Asr, then Maghrib.
+
+</details>
+
+---
+
+## 💭 Reflection
+
+> **﴿ وَأَقِمِ الصَّلَاةَ لِذِكْرِي ﴾** — The Prophet ﷺ recited this verse after saying: "Whoever forgets a prayer, let him pray it when he remembers it" (Al-Bukhari 597; Ta-Ha: 14).
 
 ---
 
 ## ❓ Frequently Asked Questions
 
-**1. How do I make up many missed prayers?**
-> Set a realistic daily routine, such as one or more make-up prayers after each obligatory prayer, and remain consistent.
+**1. When should a forgotten prayer be made up?**
+> As soon as one remembers it (Al-Bukhari 597).
 
-**2. In what order should missed prayers be made up?**
-> In the Maliki school, the order is maintained when the missed prayers are few and their order is known.
+**2. Can it be replaced by charity or a kaffara?**
+> No: "there is no expiation for it other than that" (Al-Bukhari 597).
 
-**3. Should a missed prayer be made up before the current prayer?**
-> Yes, if the current prayer still has enough time. Otherwise, start with the current prayer so it is not missed too.
+**3. In what order should prayers be made up?**
+> The missed one, then the next: the Prophet ﷺ prayed 'Asr then Maghrib (Al-Bukhari 596); Ibn 'Umar prayed the forgotten one, then the other (Al-Muwatta' 9, 83).
 
-**4. Can a missed prayer be replaced by charity or expiation?**
-> No. Nothing replaces the prayer itself.
+**4. Does a woman make up the prayers of her period?**
+> No (Al-Bukhari 321; Muslim 335).
 
-**5. Does someone who deliberately abandoned prayer still have to make it up?**
-> Yes, according to the Malikis and the majority of scholars, along with sincere repentance.
+**5. What should one who abandoned the prayer do?**
+> Repent: "except those who repent, believe and do righteousness" (Maryam: 60).
 
 ---
 
-## 🔗 Related Lessons
+## 🎯 Practical Action
 
-- [Prayer of the Late-Comer](/courses/bases-fiqh-ibadat-salat/lessons/lesson-017)
-- [Congregational Prayer](/courses/bases-fiqh-ibadat-salat/lessons/lesson-018)
+1. **Pray** any forgotten prayer as soon as you remember it (Al-Bukhari 597)
+2. **Keep the order**: the missed one, then the next (Al-Bukhari 596)
+3. **Repent** if you have abandoned the prayer (Maryam: 59-60)
 
 ---
 
 ## 📚 Sources
 
-1. Sahih Al-Bukhari, Hadith no. 597
-2. Sahih Muslim, Hadith no. 684
-3. Sunan Abu Dawud, Hadith no. 4398
-4. Al-Mudawwana by Imam Malik
-5. Mukhtasar Khalil
-6. Bidayat Al-Mujtahid by Ibn Rushd
+1. **Sahih Al-Bukhari** — 321, 595, 596, 597
+2. **Sahih Muslim** — 335, 680, 681, 684
+3. **Jami' At-Tirmidhi** — 1423
+4. **Al-Muwatta'** — Imam Malik (narration of Yahya), books 1 and 9
+
+---
+
+**والله أعلم**
 `;

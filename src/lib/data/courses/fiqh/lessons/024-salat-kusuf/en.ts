@@ -1,41 +1,29 @@
 /**
- * Fiqh - Lesson 024: صلاة الكسوف والخسوف (Eclipse Prayer)
- * English Content - Multi-Madhhab Approach (Maliki Priority)
+ * Fiqh - Lesson 024: صلاة الكسوف والخسوف (The Eclipse Prayer)
+ * English content - aligned on the verified French version (sources: Bukhari, Muslim, Muwatta)
  */
 
-export const content = `# 📜 صَلَاةُ الْكُسُوفِ — The Eclipse Prayer
+export const content = `# 📜 صَلَاةُ الْكُسُوفِ وَالْخُسُوفِ — The Eclipse Prayer
 
-> *"The sun and moon are two signs among the signs of Allah. They do not eclipse for the death or life of anyone"* — Eclipses are signs by which Allah frightens His servants.
+> *"The sun and the moon are two signs among the signs of Allah. They are not eclipsed for anyone's death or life"* (Al-Bukhari 1044) — The eclipse is a time of prayer, supplication and charity.
 
 ---
 
 ## 📜 Foundational Texts (النصوص الأساسية)
 
-### Prophetic Hadith
+### The Sunnah
 
-> On the authority of **'A'isha** رضي الله عنها: after the eclipse prayer, the Prophet ﷺ addressed the people, praised Allah and said:
+> عَنْ **عَائِشَةَ** رَضِيَ اللهُ عَنْهَا: after the eclipse prayer, the Prophet ﷺ gave a sermon, praised Allah and then said:
 > **« إِنَّ الشَّمْسَ وَالْقَمَرَ آيَتَانِ مِنْ آيَاتِ اللَّهِ، لَا يَنْخَسِفَانِ لِمَوْتِ أَحَدٍ وَلَا لِحَيَاتِهِ، فَإِذَا رَأَيْتُمْ ذَلِكَ فَادْعُوا اللَّهَ وَكَبِّرُوا، وَصَلُّوا وَتَصَدَّقُوا »**
-> *"The sun and moon are two signs among the signs of Allah. They do not eclipse for the death or life of anyone. When you see that, invoke Allah, make takbir, pray and give in charity."*
-> — Al-Bukhari (1044), Muslim (901)
+> *"The sun and the moon are two signs among the signs of Allah. They are not eclipsed for anyone's death or life. When you see that, supplicate to Allah, say the takbir, pray and give charity."*
+> — Sahih Al-Bukhari (1044); Sahih Muslim (901)
 
-> 💡 That day Ibrahim, the Prophet's ﷺ son, had died, and people were saying the sun had eclipsed because of his death (al-Mughira ibn Shu'ba, al-Bukhari 1043).
+> 💡 On the day of the eclipse, Ibrahim, the son of the Prophet ﷺ, died, and the people said the sun had been eclipsed for his death (al-Mughira ibn Shu'ba, Al-Bukhari 1043).
 
-### 📚 Referencing (التخريج)
-
-| Source | Number | Ruling |
-|--------|--------|--------|
-| **Sahih Al-Bukhari** | 1044 | ✅ Authentic |
-| **Sahih Muslim** | 901 | ✅ Authentic |
-
----
-
-## 🎓 Scholarly Sayings (أقوال العلماء)
-
-> **Imam Malik** رحمه الله said in *Al-Mudawwana*:
-> *"The eclipse prayer is an emphasized sunna, with two ruku' in each rak'a."*
-
-> **Ibn Rushd** رحمه الله said in *Bidayat Al-Mujtahid*:
-> *"They agreed it is an emphasized sunna, but differed on the number of ruku'."*
+> عَنْ **عَائِشَةَ** رَضِيَ اللهُ عَنْهَا: the sun was eclipsed and the Messenger of Allah ﷺ prayed with the people:
+> **« فَقَامَ فَأَطَالَ الْقِيَامَ، ثُمَّ رَكَعَ فَأَطَالَ الرُّكُوعَ، ثُمَّ قَامَ فَأَطَالَ الْقِيَامَ وَهُوَ دُونَ الْقِيَامِ الْأَوَّلِ، ثُمَّ رَكَعَ فَأَطَالَ الرُّكُوعَ وَهُوَ دُونَ الرُّكُوعِ الْأَوَّلِ »**
+> *"He stood for a long time, then bowed for a long time, then rose and stood for a long time, less than the first standing, then bowed for a long time, less than the first bowing."*
+> — Sahih Al-Bukhari (1044); Al-Muwatta' 12, 1
 
 ---
 
@@ -43,212 +31,105 @@ export const content = `# 📜 صَلَاةُ الْكُسُوفِ — The Eclip
 
 ### Vocabulary Table
 
-| Term | Root | Technical Definition |
-|------|------|----------------------|
-| **Al-Kusuf (الكُسُوف)** | ك-س-ف | Concealment of the sun's light |
-| **Al-Khusuf (الخُسُوف)** | خ-س-ف | Concealment of the moon's light |
-| **Al-Aya (الآيَة)** | أ-ي-ي | A sign and proof of Allah's power |
+| Arabic Term | Transliteration | Root | Technical Definition |
+|-------------|-----------------|------|---------------------|
+| **كُسُوف** | Kusuf | ك-س-ف | Eclipse (mostly of the sun) |
+| **خُسُوف** | Khusuf | خ-س-ف | Eclipse (mostly of the moon) |
+| **آيَة** | Aya | أ-ي-ي | Sign |
+| **رُكُوع** | Ruku' | ر-ك-ع | Bowing |
+| **انْجِلَاء** | Injila' | ج-ل-و | End of the eclipse, return of the light |
+
+> Both terms are used for the sun in the hadiths: « خَسَفَتِ الشَّمْسُ » (Al-Bukhari 1044), « كَسَفَتِ الشَّمْسُ » (Al-Bukhari 1051).
 
 ---
 
 ## 📚 Detailed Explanation (الشرح المفصل)
 
-### 🔷 Ruling on the Prayer
+### 🔷 The Call to the Prayer
 
-| School | Ruling |
-|--------|--------|
-| 🟡 **Maliki** | **Emphasized Sunna** |
-| 🟢 Hanafi | Emphasized Sunna |
-| 🔵 Shafi'i | Emphasized Sunna |
-| 🟣 Hanbali | Emphasized Sunna |
+> When the sun was eclipsed in the lifetime of the Messenger of Allah ﷺ, it was called out: **« إِنَّ الصَّلَاةَ جَامِعَةٌ »** — "The prayer is in congregation."
+> — [Al-Bukhari 1045]
 
-> 💡 **Consensus:** All schools agree on its emphasized sunna status.
+### 🔷 The Form of the Prayer
 
-### 🔷 Description of Prayer (Maliki)
+| Element | Source |
+|---------|--------|
+| **Two rak'at, two bowings in each** | He made two bowings in one rak'a, then two in the other (Al-Bukhari 1051); four bowings and four prostrations in two rak'at (Muslim 901) |
+| **Each standing shorter than the one before** | "…less than the first standing" (Al-Bukhari 1044; Al-Muwatta' 12, 1) |
+| **A long standing** | Ibn 'Abbas: he stood for about the length of Surah Al-Baqara (Al-Bukhari 1052; Al-Muwatta' 12, 2) |
+| **Rising** | He said "Sami'a Allahu liman hamidah" when rising from the bowing (Al-Bukhari 1046) |
+| **Long prostrations** | "…then he prostrated and prolonged the prostration" (Al-Bukhari 1044) |
+| **Until the light returns** | "Pray and supplicate until it clears from you" (Al-Bukhari 1040); he finished when the sun had come back (Al-Bukhari 1044) |
+| **The sermon** | After the prayer, he praised Allah and reminded that the eclipse is not for anyone's death (Al-Bukhari 1044) |
 
-Each rak'a contains: **2 standings + 2 recitations + 2 ruku' + sujud**
+### 🔷 What Is Done During the Eclipse
 
-#### 1st Rak'a:
+| Act | Source |
+|-----|--------|
+| **Praying, supplicating, saying the takbir, giving charity** | Al-Bukhari 1044 |
+| **Taking refuge in remembrance and forgiveness** | "Hasten to the remembrance of Allah, to supplicating Him and asking His forgiveness" (Al-Bukhari 1059) |
+| **Freeing slaves** | Asma': the Prophet ﷺ ordered freeing slaves during the solar eclipse (Al-Bukhari 1054) |
 
-| Step | Action |
-|------|--------|
-| 1 | Takbirat al-ihram |
-| 2 | Fatiha + long surah (~100 verses) |
-| 3 | 1st Ruku' — long |
-| 4 | Rise: "Sami'a Allahu liman hamidah" |
-| 5 | 2nd Fatiha + shorter surah |
-| 6 | 2nd Ruku' — long |
-| 7 | Rise |
-| 8 | Sujud — 2 long prostrations |
+### 🔷 The Sun and the Moon
 
-#### 2nd Rak'a: Same pattern, then Tashahhud and Taslim.
-
-### 🔷 Solar vs Lunar Eclipse
-
-| Aspect | Solar Eclipse | Lunar Eclipse (Maliki) |
-|--------|--------------|------------------------|
-| **Congregation** | ✅ Yes | ❌ No, individual |
-| **In mosque** | ✅ Yes | ❌ No, at home |
-| **Khutba** | ✅ Recommended | ❌ No |
-
-### 🔷 Recommended Acts During Eclipse
-
-| Act | Evidence |
-|-----|----------|
-| **Prayer** | Hadith Al-Bukhari (1044) |
-| **Supplication** | Same hadith |
-| **Takbir** | Same hadith |
-| **Charity** | Same hadith |
-
----
-
-## ⚖️ Points of View of the Schools (آراء المذاهب)
-
-| Issue | 🟡 Maliki | 🟢 Hanafi | 🔵 Shafi'i | 🟣 Hanbali |
-|-------|-----------|-----------|------------|------------|
-| **Number of ruku'** | **2 per rak'a** | 1 per rak'a | 2 per rak'a | 2 per rak'a |
-| **Lunar eclipse** | **Individual at home** | Individual | Congregation | Congregation |
-| **Prohibited time** | **Don't pray** | Don't pray | Pray | Pray |
-| **Khutba** | **Recommended** | No | Recommended | Recommended |
-
----
-
-## 🌍 Modern Applications (التطبيقات المعاصرة)
-
-| Situation | Problem | Shariah Solution |
-|-----------|---------|------------------|
-| 🌑 **Predicted eclipse** | Known in advance | Prayer is legitimate when it occurs |
-| ☁️ **Cloudy sky** | Eclipse not visible | No prayer if not seen |
-| 📺 **TV broadcast** | Eclipse in another country | No prayer; local sighting matters |
-| ⏰ **Prohibited time** | Eclipse before sunrise | Wait until it rises (Maliki) |
+> The hadith covers both: **"The sun and the moon are not eclipsed for anyone's death; when you see them so, pray and supplicate until it clears from you."**
+> — [Al-Bukhari 1040]
 
 ---
 
 ## ⚠️ Common Mistakes (الأخطاء الشائعة)
 
-| Mistake | ❌ What some do | ✅ The correct way |
-|---------|-----------------|-------------------|
-| **Linking eclipse to events** | Saying it's due to someone's death | A sign from Allah only |
-| **One ruku'** | Like regular prayer | Two ruku' per rak'a (Maliki) |
-| **Lunar eclipse in congregation** | Congregation at mosque | Individual at home (Maliki) |
-| **Ignoring the eclipse** | Not praying | Emphasized sunna |
+| Mistake | Correction |
+|---------|------------|
+| Believing the eclipse announces a death or a misfortune | "They are not eclipsed for anyone's death or life" (Al-Bukhari 1044) |
+| Praying it like an ordinary prayer, with a single bowing | Two bowings in each rak'a (Al-Bukhari 1051) |
+| Praying fast | The longest standing, bowing and prostration Abu Musa ever saw him perform (Al-Bukhari 1059) |
+| Forgetting charity | "…pray and give charity" (Al-Bukhari 1044) |
 
 ---
 
 ## 🎯 Contemporary Cases
 
-### 🏢 Case 1: Eclipse During Work Hours
+### 🏢 Case 1: An eclipse during working hours
 
-> **Situation:** A solar eclipse is announced for 10 AM. Karim is at the office and cannot easily leave his desk.
+> **Situation:** A solar eclipse takes place at 10 a.m. Karim is at the office.
 
-**❓ What should he do?**
+**❓ What can he do?**
 
 <details>
 <summary>📜 See the answer</summary>
 
-**Analysis:**
-
-| Criterion | Application |
-|-----------|-------------|
-| Status | Emphasized Sunna |
-| Obligation | Not obligatory but highly recommended |
-| At work | Request a break if possible |
-| Individual | Can pray individually if needed |
-
-> 💡 **Rule:** If possible, request a break to pray. Otherwise, make dhikr, istighfar, and du'a during the eclipse. Individual prayer is also valid if one cannot join a group.
+> 💡 **Rule:** Pray if he can, supplicate, say the takbir and give charity (Al-Bukhari 1044); if he cannot pray, he takes refuge in the remembrance of Allah, supplication and asking forgiveness (Al-Bukhari 1059).
 
 </details>
 
 ---
 
-### 🌑 Case 2: Partial vs Total Eclipse — Different Rulings?
+### 🌑 Case 2: A lunar eclipse at night
 
-> **Situation:** The announced eclipse is only partial (30% of the sun obscured). Some say we only pray for total eclipses.
+> **Situation:** Fatima sees the moon darken one evening.
 
-**❓ Should we pray for a partial eclipse?**
+**❓ Does the prayer also apply to the moon?**
 
 <details>
 <summary>📜 See the answer</summary>
 
-**Analysis:**
-
-| Criterion | Application |
-|-----------|-------------|
-| Partial eclipse | Prayer is recommended |
-| Total eclipse | Even more recommended |
-| Text | Hadith speaks of eclipse without distinction |
-
-> 💡 **Rule:** Eclipse prayer is recommended whenever there is an eclipse, whether partial or total. The greater the eclipse, the greater the emphasis.
+> 💡 **Rule:** Yes: "The sun and the moon are not eclipsed for anyone's death; when you see them so, pray and supplicate until it clears from you" (Al-Bukhari 1040).
 
 </details>
 
 ---
 
-### ☁️ Case 3: Eclipse Announced but Cloudy Sky
+### ⏰ Case 3: The eclipse ends during the prayer
 
-> **Situation:** Astronomers announce an eclipse, but the sky is completely covered with clouds. The eclipse cannot be seen.
+> **Situation:** The light returns while the imam is still in the second rak'a.
 
-**❓ Should we still pray the eclipse prayer?**
-
-<details>
-<summary>📜 See the answer</summary>
-
-**Analysis:**
-
-| Criterion | Application |
-|-----------|-------------|
-| If not visible | Difference of opinion |
-| 🟡 Malikis | If confirmed scientifically, prayer may be valid |
-| Original condition | Based on sighting |
-
-> 💡 **Rule:** The majority view is that prayer is linked to sighting the eclipse. However, if confirmed by certain calculation, some scholars permit prayer. When in doubt, refrain.
-
-</details>
-
----
-
-### 🚧 Case 4: No Mosque Nearby During Eclipse
-
-> **Situation:** Fatima lives in an isolated area with no mosque. A solar eclipse occurs.
-
-**❓ Can she pray the eclipse prayer alone at home?**
+**❓ What is done?**
 
 <details>
 <summary>📜 See the answer</summary>
 
-**Analysis:**
-
-| Criterion | Application |
-|-----------|-------------|
-| Congregation | Sunna but not a condition |
-| Individual | Valid |
-| Solar eclipse | Congregation preferred |
-| Lunar eclipse | 🟡 Malikis: Individual at home recommended |
-
-> 💡 **Rule:** Eclipse prayer can be performed individually if one cannot join a group. For lunar eclipse, Malikis recommend praying alone at home.
-
-</details>
-
----
-
-### ⏰ Case 5: Missing the Eclipse Prayer — Is There Qada?
-
-> **Situation:** Yusuf didn't know there was an eclipse. When he learned about it, the eclipse had ended.
-
-**❓ Can he make up the eclipse prayer?**
-
-<details>
-<summary>📜 See the answer</summary>
-
-**Analysis:**
-
-| Criterion | Application |
-|-----------|-------------|
-| Prayer time | From beginning to end of eclipse |
-| After it ends | No makeup (qada) |
-| Reason | Prayer is linked to its cause |
-
-> 💡 **Rule:** Eclipse prayer is not made up after the eclipse ends. Its time is linked to the existence of its cause (eclipse). Afterward, one can make dhikr and istighfar.
+> 💡 **Rule:** The prayer is completed. The Prophet ﷺ finished when the sun had come back, then gave his sermon (Al-Bukhari 1044).
 
 </details>
 
@@ -256,65 +137,55 @@ Each rak'a contains: **2 standings + 2 recitations + 2 ruku' + sujud**
 
 ## 💭 Reflection
 
-> *"The eclipse is a sign from Allah to remind us of His power. The Prophet صلى الله عليه وسلم corrected people's belief on the day his son died. What a lesson in teaching even in pain!"*
-
-**Questions to ponder:**
-1. Do I use natural phenomena to draw closer to Allah?
-2. Am I affected by superstitions related to eclipses?
-3. Do I increase dhikr and istighfar in these moments?
+> On the day his son Ibrahim died, the people said the sun had been eclipsed for him. The Prophet ﷺ replied: **"The sun and the moon are not eclipsed for anyone's death or life. When you see it, pray and supplicate to Allah."** (Al-Bukhari 1043)
 
 ---
 
-## ❓ Frequently Asked Questions (الأسئلة الشائعة)
+## ❓ FAQ (الأسئلة الشائعة)
 
-**Q1: What is the difference between kusuf and khusuf?**
-> Kusuf is for the sun, khusuf is for the moon.
+**Q1: How many bowings?**
+> Two in each rak'a, four in all (Al-Bukhari 1051; Muslim 901).
 
-**Q2: How many ruku' in eclipse prayer?**
-> 🟡 In Maliki school: Two ruku' per rak'a (four total).
+**Q2: How are people called to this prayer?**
+> « إِنَّ الصَّلَاةَ جَامِعَةٌ » (Al-Bukhari 1045).
 
-**Q3: Is lunar eclipse prayer in congregation?**
-> 🟡 In Maliki school: No, it is prayed individually at home.
+**Q3: Until when do we pray and supplicate?**
+> Until the eclipse clears (Al-Bukhari 1040).
 
-**Q4: Can it be prayed during prohibited times?**
-> 🟡 In Maliki school: No, wait for the prohibited time to end.
-
----
-
-## 🎯 Practical Action (العمل التطبيقي)
-
-**When seeing an eclipse:**
-
-1. **Head to the mosque** — If it's a solar eclipse
-2. **Pray two rak'at** — With four ruku' (Maliki)
-3. **Lengthen the recitation** — And the ruku' and sujud
-4. **Invoke Allah** — And seek forgiveness abundantly
-5. **Give charity** — It is among the recommended acts
-
-> 💡 **Reminder:** Eclipses are signs from Allah, unrelated to worldly events.
+**Q4: Is there a sermon?**
+> After the prayer, he praised Allah and exhorted the people (Al-Bukhari 1044).
 
 ---
 
-## 📝 Supplication During Eclipse (دعاء عند الكسوف)
+## 🎯 Practical Action
+
+**At the next eclipse:**
+
+1. **Join** the congregational prayer (Al-Bukhari 1045)
+2. **Prolong** the standing, the bowing and the prostration (Al-Bukhari 1059)
+3. **Supplicate**, say the takbir and **give** charity (Al-Bukhari 1044)
+
+---
+
+## 📝 Closing Supplication
 
 <div dir="rtl">
 
-**سُبْحَانَ اللَّهِ وَالْحَمْدُ لِلَّهِ وَلَا إِلَهَ إِلَّا اللَّهُ وَاللَّهُ أَكْبَرُ، اللَّهُمَّ إِنَّا نَسْتَغْفِرُكَ وَنَتُوبُ إِلَيْكَ**
-
-*Glory be to Allah, praise be to Allah, there is no god but Allah, Allah is the Greatest. O Allah, we seek Your forgiveness and repent to You.*
+**اللَّهُمَّ أَعُوذُ بِرِضَاكَ مِنْ سَخَطِكَ، وَبِمُعَافَاتِكَ مِنْ عُقُوبَتِكَ، وَأَعُوذُ بِكَ مِنْكَ، لَا أُحْصِي ثَنَاءً عَلَيْكَ، أَنْتَ كَمَا أَثْنَيْتَ عَلَى نَفْسِكَ**
 
 </div>
 
----
-
-## 📚 Sources and References (المصادر والمراجع)
-
-1. **Sahih Al-Bukhari** — Hadith: 1044
-2. **Sahih Muslim** — Hadith: 901
-3. **Al-Mudawwana** — Imam Malik
-4. **Bidayat Al-Mujtahid** — Ibn Rushd
+> *"O Allah, I seek refuge in Your pleasure from Your anger, in Your pardon from Your punishment, and I seek refuge in You from You. I cannot enumerate Your praise: You are as You have praised Yourself."* — Muslim (486)
 
 ---
 
-**And Allah knows best** — وَاللهُ تَعَالَى أَعْلَى وَأَعْلَم
+## 📚 Sources and References
+
+1. **Sahih Al-Bukhari** — 1040, 1043, 1044, 1045, 1046, 1051, 1052, 1054, 1059
+2. **Sahih Muslim** — 486, 901
+3. **Al-Muwatta'** — Imam Malik (narration of Yahya), book of the eclipse prayer (12)
+
+---
+
+**والله أعلم**
 `;

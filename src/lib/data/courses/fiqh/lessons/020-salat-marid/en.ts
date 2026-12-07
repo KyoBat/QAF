@@ -1,47 +1,37 @@
 /**
- * Fiqh - Lesson 020: صلاة المريض (Prayer of the Sick)
- * English Content - Multi-Madhhab Approach (Maliki Priority)
+ * Fiqh - Lesson 020: صلاة المريض (The Prayer of the Sick)
+ * English content - aligned on the verified French version (sources: Qur'an, Bukhari, Muslim, Muwatta)
  */
 
-export const content = `# 📜 صَلَاةُ الْمَرِيضِ — Prayer of the Sick
+export const content = `# 📜 صَلَاةُ الْمَرِيضِ — The Prayer of the Sick
 
-> *"Pray standing, if you cannot then sitting, if you cannot then on your side"* — Illness never exempts one from prayer as long as the mind is present.
+> *"So fear Allah as much as you are able"* [At-Taghabun: 16] — Illness does not cancel the prayer: it is prayed according to each person's ability.
 
 ---
 
 ## 📜 Foundational Texts (النصوص الأساسية)
 
-### Qur'anic Verses
+### The Qur'an
 
-> *"Fear Allah as much as you are able"*
-> *So fear Allah as much as you can*
+> **﴿ فَاتَّقُوا اللَّهَ مَا اسْتَطَعْتُمْ ﴾**
+> *"So fear Allah as much as you are able."*
 > — [At-Taghabun: 16]
 
-> *"Allah does not burden a soul beyond that it can bear"*
-> *Allah does not charge a soul except [with that within] its capacity*
-> — [Al-Baqarah: 286]
+> **﴿ لَا يُكَلِّفُ اللَّهُ نَفْسًا إِلَّا وُسْعَهَا ﴾**
+> *"Allah does not charge a soul except [with that within] its capacity."*
+> — [Al-Baqara: 286]
 
-### Prophetic Hadith
+### The Sunnah
 
-> On the authority of **'Imran ibn Husayn** رضي الله عنه who said: I had hemorrhoids, so I asked the Prophet ﷺ about prayer, and he said:
-> **"Pray standing, if you cannot then sitting, if you cannot then on your side"**
-> — Al-Bukhari (1117)
+> عَنْ **عِمْرَانَ بْنِ حُصَيْنٍ** رَضِيَ اللهُ عَنْهُ قَالَ: كَانَتْ بِي بَوَاسِيرُ، فَسَأَلْتُ النَّبِيَّ ﷺ عَنِ الصَّلَاةِ، فَقَالَ:
+> **« صَلِّ قَائِمًا، فَإِنْ لَمْ تَسْتَطِعْ فَقَاعِدًا، فَإِنْ لَمْ تَسْتَطِعْ فَعَلَى جَنْبٍ »**
+> *"Pray standing; if you cannot, then sitting; if you cannot, then on your side."*
+> — Sahih Al-Bukhari (1117)
 
-### 📚 Referencing (التخريج)
-
-| Source | Number | Ruling |
-|--------|--------|--------|
-| **Sahih Al-Bukhari** | 1117 | ✅ Authentic |
-
----
-
-## 🎓 Scholarly Sayings (أقوال العلماء)
-
-> *Summaries of their positions (not verbatim quotations):*
-
-> **Imam Malik** رحمه الله (*Al-Mudawwana*): the sick person prays according to his ability — standing, sitting or lying down — and his prayer is valid.
-
-> **Ibn Qudama** رحمه الله (*Al-Mughni*): prayer does not fall away due to illness as long as the mind is present; whoever cannot prostrate makes a sign with the head, lower for prostration than for bowing.
+> عَنْ **عَائِشَةَ** رَضِيَ اللهُ عَنْهَا قَالَتْ:
+> **« صَلَّى رَسُولُ اللَّهِ ﷺ فِي بَيْتِهِ وَهُوَ شَاكٍ، فَصَلَّى جَالِسًا »**
+> *"The Messenger of Allah ﷺ prayed in his house while he was ill: he prayed sitting."*
+> — Sahih Al-Bukhari (688); Al-Muwatta' 8, 18
 
 ---
 
@@ -49,287 +39,127 @@ export const content = `# 📜 صَلَاةُ الْمَرِيضِ — Prayer of
 
 ### Vocabulary Table
 
-| Term | Root | Technical Definition |
-|------|------|----------------------|
-| **Qa'im (قَائِم)** | ق-و-م | Praying while standing |
-| **Qa'id (قَاعِد)** | ق-ع-د | Praying while sitting |
-| **Mudtaji' (مُضْطَجِع)** | ض-ج-ع | Praying on one's side |
-| **Ima' (إِيمَاء)** | و-م-أ | Gesturing with head or eyes |
+| Arabic Term | Transliteration | Root | Technical Definition |
+|-------------|-----------------|------|---------------------|
+| **مَرِيض** | Marid | م-ر-ض | Sick person |
+| **إِيمَاء** | Ima' | و-م-أ | Gesturing with the head |
+| **قَاعِد** | Qa'id | ق-ع-د | Sitting |
+| **عَلَى جَنْب** | 'Ala janb | ج-ن-ب | Lying on one's side |
+| **إِغْمَاء** | Ighma' | غ-م-ي | Fainting, loss of consciousness |
 
 ---
 
 ## 📚 Detailed Explanation (الشرح المفصل)
 
-### 🔷 Fundamental Principle
+### 🔷 The Order of Positions
 
-**Prayer never falls away** as long as the mind is present.
+| Ability | Position | Source |
+|---------|----------|--------|
+| **Can stand** | Standing | "Pray standing" (Al-Bukhari 1117) |
+| **Cannot** | Sitting | "If you cannot, then sitting" (Al-Bukhari 1117) |
+| **Cannot sit** | On the side | "If you cannot, then on your side" (Al-Bukhari 1117) |
 
-| Principle | Explanation |
-|-----------|-------------|
-| **Mind is present** | The conscious sick person must pray |
-| **According to ability** | Do what you can, leave what you cannot |
-| **No make-up if unconscious** | Prolonged insanity and fainting exempt |
+### 🔷 The Prophet ﷺ Prayed Sitting
 
-> 💡 **Golden Rule:** Prayer is the last to fall away.
-
-### 🔷 Prayer Positions in Order of Priority
-
-| Priority | Position | Condition |
-|----------|----------|-----------|
-| 1️⃣ | **Standing** | Obligatory if able |
-| 2️⃣ | **Sitting** | If unable to stand |
-| 3️⃣ | **On one's side** | If unable to sit |
-| 4️⃣ | **On one's back** | If unable to lie on side |
-| 5️⃣ | **By gestures** | If unable to move at all |
-
-### 🔷 Standing with Support
-
-| Situation | Ruling |
+| Situation | Source |
 |-----------|--------|
-| **Light support** | Permitted when needed |
-| **Full support** | Sitting is better |
-| **Leaning on a staff** | Permitted for elderly |
+| **Ill, in his house** | He prayed sitting; to those praying standing behind him, he signaled to sit (Al-Bukhari 688; Al-Muwatta' 8, 18) |
+| **Injured after falling from a horse** | He prayed one of the prayers sitting, and his companions behind him (Al-Muwatta' 8, 17) |
+| **In old age, the night prayer** | He recited sitting, then stood to recite thirty or forty verses standing before bowing (Al-Bukhari 1118; Al-Muwatta' 8, 23) |
 
-### 🔷 Sitting Prayer
+### 🔷 One Who Cannot Prostrate
 
-| Position | Ruling |
-|----------|--------|
-| **Cross-legged** | ✅ Recommended (Maliki) |
-| **Iftirash** | ✅ Permitted |
-| **As comfortable** | ✅ Permitted |
+> Ibn 'Umar: **"When the sick person cannot prostrate, he gestures with his head, and he raises nothing to his forehead."**
+> — [Al-Muwatta' 9, 80]
 
-#### Reward of Sitting Prayer
+### 🔷 The Reward
 
-> The Prophet ﷺ said: **"The prayer of a man sitting is half of the prayer"** — Al-Bukhari (1115)
+| Case | Source |
+|------|--------|
+| **The sick person who is prevented** | "When the servant falls ill or travels, there is written for him the like of what he used to do when resident and healthy" (Al-Bukhari 2996) |
+| **One who chooses to sit** | "If he prays standing, it is better; whoever prays sitting has half the reward of one who prays standing" (Al-Bukhari 1115) |
 
-> 💡 **Clarification:** This is for one able to stand. The unable person receives full reward.
+### 🔷 The Purification of the Sick
 
-### 🔷 Lying Down Prayer
+> **﴿ وَإِن كُنتُم مَّرْضَىٰ أَوْ عَلَىٰ سَفَرٍ ... فَلَمْ تَجِدُوا مَاءً فَتَيَمَّمُوا صَعِيدًا طَيِّبًا ﴾**
+> *"And if you are ill or on a journey (...) and find no water, then seek clean earth."*
+> — [An-Nisa: 43]
 
-| Position | Priority | Direction |
-|----------|----------|-----------|
-| **Right side** | 1️⃣ Recommended | Face toward Qibla |
-| **Left side** | 2️⃣ If impossible | Face toward Qibla |
-| **On back** | 3️⃣ Last resort | Feet toward Qibla |
+### 🔷 Loss of Consciousness
 
-### 🔷 Prayer by Gestures
-
-| Priority | Type of Gesture |
-|----------|-----------------|
-| 1️⃣ | **With the head** |
-| 2️⃣ | **With the eyes** |
-| 3️⃣ | **With the heart** |
-
-### 🔷 Purification for the Sick
-
-| Situation | Ruling |
-|-----------|--------|
-| **Water harms them** | Tayammum obligatory |
-| **Unable to make wudu alone** | Someone helps them |
-| **Unable even for tayammum** | Pray without purification |
-
----
-
-## ⚖️ Points of View of the Schools (آراء المذاهب)
-
-| Issue | 🟡 Maliki | 🟢 Hanafi | 🔵 Shafi'i | 🟣 Hanbali |
-|-------|-----------|-----------|------------|------------|
-| **Gestures with eyes** | **Accepted** | Prayer falls | Obligatory | Obligatory |
-| **Prayer without purification** | **Permitted, no make-up** | Must make up | Pray and make up | No make-up |
-| **Leaning** | **Disliked except for need** | Permitted | Permitted | Permitted |
-
----
-
-## 🌍 Modern Applications (التطبيقات المعاصرة)
-
-| Situation | Problem | Shariah Solution |
-|-----------|---------|------------------|
-| 🏥 **Hospital** | Patient in bed | Pray lying down with gestures |
-| 💉 **Anesthesia** | Unconscious | Make up after waking |
-| 🩺 **Surgery** | Cannot move | Pray by gestures |
-| 🦽 **Wheelchair** | Cannot stand | Pray sitting |
+> Ibn 'Umar fainted and lost consciousness, and he did not make up the prayer. 🟡 Malik: "That is, in our view, and Allah knows best, because the time had passed. Whoever regains consciousness within the time of the prayer must pray it."
+> — [Al-Muwatta' 1, 24]
 
 ---
 
 ## ⚠️ Common Mistakes (الأخطاء الشائعة)
 
-| Mistake | ❌ What some do | ✅ The correct way |
-|---------|-----------------|-------------------|
-| **Abandoning prayer** | Stop praying entirely | Pray according to ability |
-| **Gesturing when able** | Gesture while able to bow | Perform what one can |
-| **Delaying prayer** | Wait for recovery | Pray on time |
+| Mistake | Correction |
+|---------|------------|
+| No longer praying because one is ill | "Pray standing; if you cannot, then sitting; if you cannot, then on your side" (Al-Bukhari 1117) |
+| Raising a cushion or an object to one's forehead | Ibn 'Umar: he gestures with his head and raises nothing to his forehead (Al-Muwatta' 9, 80) |
+| Thinking the sick person loses his reward | There is written for him what he used to do when healthy (Al-Bukhari 2996) |
+| Praying sitting without reason, thinking it is the same | One who chooses to sit has half the reward (Al-Bukhari 1115) |
 
 ---
 
 ## 🎯 Contemporary Cases (حالات معاصرة)
 
-### 🏥 Case 1: Praying After Surgery
+### 🏥 Case 1: Praying after an operation
 
-> **Situation:** Ahmed just had abdominal surgery. He is bedridden in the hospital with tubes and cannot stand or sit. Dhuhr time is approaching.
+> **Situation:** Ahmed has just had an operation. He is bedridden and can neither stand nor sit. The time of Dhuhr is approaching.
 
-**❓ How should he pray in this state?**
+**❓ How does he pray?**
 
 <details>
-<summary>📜 View the answer</summary>
+<summary>📜 See the answer</summary>
 
-**Analysis according to texts:**
-
-| Criterion | Application |
-|-----------|-------------|
-| **Ability to stand** | ❌ Impossible after surgery |
-| **Ability to sit** | ❌ Prohibited by doctor |
-| **Ability to lie on side** | ⚠️ To be assessed with medical team |
-| **Qibla direction** | Orient the bed if possible |
-
-**Rules to apply:**
-
-1. **Priority:** Request the bed be oriented toward Qibla
-2. **Position:** If he can lie on his right side → do so; otherwise on his back
-3. **Movements:** Perform rukū' and sujūd by gesturing with the head
-4. **Sujūd:** The gesture should be lower than that of rukū'
-
-> 💡 **Rule:** The sick person prays in whatever position they can, and their prayer is valid with full reward.
+> 💡 **Rule:** He prays on his side (Al-Bukhari 1117) and performs the bowings and prostrations by gestures of the head, raising nothing to his forehead (Ibn 'Umar, Al-Muwatta' 9, 80).
 
 </details>
 
 ---
 
-### 💉 Case 2: Praying with IV and Medical Equipment
+### 🦽 Case 2: Praying in a wheelchair
 
-> **Situation:** Khadija is hospitalized with an IV drip in her right arm and a catheter. She wants to make wudu for 'Asr prayer.
+> **Situation:** Ibrahim uses a wheelchair. He can move his upper body but cannot stand.
 
-**❓ How does she purify herself and pray with these constraints?**
+**❓ How does he pray?**
 
 <details>
-<summary>📜 View the answer</summary>
+<summary>📜 See the answer</summary>
 
-**Purification analysis:**
-
-| Limb | State | Solution |
-|------|-------|----------|
-| **Right arm (IV)** | Bandage/tube | Wipe over it or tayammum |
-| **Left arm** | Free | Wash normally |
-| **Face** | Free | Wash normally |
-| **Feet** | Accessible | Wash or wipe over socks |
-
-**Purification options:**
-
-1. **Partial wudu:** Wash what's accessible + wipe over bandage
-2. **Tayammum:** If wudu is difficult or medically contraindicated
-3. **Help from another:** Someone can help her make wudu
-
-**For prayer:**
-- Pray in the possible position (sitting or lying down)
-- Wires and tubes do not invalidate prayer
-- No need to disconnect equipment
-
-> 💡 **Rule:** Medical equipment is not an excuse to abandon prayer. We adapt around it.
+> 💡 **Rule:** He prays sitting (Al-Bukhari 1117). If he cannot prostrate on the ground, he gestures with his head (Al-Muwatta' 9, 80). He keeps the reward of what he used to do when healthy (Al-Bukhari 2996).
 
 </details>
 
 ---
 
-### 🦽 Case 3: Praying in a Wheelchair
+### 🩺 Case 3: Arthritis, good days and bad days
 
-> **Situation:** Ibrahim uses a wheelchair due to an accident. He can move his upper body but cannot stand. He wants to pray at the mosque.
+> **Situation:** Fatima suffers from arthritis. Some days she stands with difficulty, on others it is impossible.
 
-**❓ How does he pray in a wheelchair? Can he pray in congregation?**
+**❓ May she always pray sitting?**
 
 <details>
-<summary>📜 View the answer</summary>
+<summary>📜 See the answer</summary>
 
-**Situation analysis:**
-
-| Question | Answer |
-|----------|--------|
-| **Standing** | Exempted due to inability |
-| **Rukū' and sujūd** | By bending the torso |
-| **Congregational prayer** | ✅ Valid and recommended |
-| **Placement** | In the rows, not alone behind |
-
-**How to pray:**
-
-1. **Position:** Remain seated in the wheelchair
-2. **Rukū':** Bend the torso forward
-3. **Sujūd:** Bend further (lower than rukū')
-4. **If possible:** Use a tray in front to place forehead (not obligatory)
-
-**In congregation:**
-- Position in a row, not alone behind
-- Others should not leave a gap beside him
-- He follows the imam in movements in his own way
-
-> 💡 **Rule:** Congregational prayer remains recommended for the person in a wheelchair. Their disability does not deprive them of it.
+> 💡 **Rule:** The order in the hadith follows ability: "Pray standing; if you cannot, then sitting" (Al-Bukhari 1117). On days when she can, she prays standing; on the others, she prays sitting. The Prophet ﷺ in old age recited sitting and then stood before bowing (Al-Bukhari 1118): she too may stand for part of the prayer only.
 
 </details>
 
 ---
 
-### 🩺 Case 4: Chronic Illness — When Does It Become a Permanent Excuse?
+### 😴 Case 4: General anesthesia
 
-> **Situation:** Fatima has suffered from severe arthritis for years. Some days she can stand with difficulty, other days it's impossible. She wonders if she can always pray sitting.
+> **Situation:** Youssef remained unconscious from morning until evening after an operation. He missed Dhuhr and 'Asr.
 
-**❓ When does an illness become a permanent excuse allowing one to always pray sitting?**
-
-<details>
-<summary>📜 View the answer</summary>
-
-**Evaluation criteria:**
-
-| Criterion | Explanation |
-|-----------|-------------|
-| **Consistency of inability** | The excuse applies to moments of actual inability |
-| **Medical opinion** | Doctor confirms risk or impossibility |
-| **Excessive hardship** | Unbearable pain or risk of worsening |
-| **Variable capacity** | Each prayer is evaluated independently |
-
-**Practical rule:**
-
-1. **Days when she can stand:** She must pray standing
-2. **Days when it's impossible/very painful:** She prays sitting
-3. **No arbitrary choice:** We don't choose for comfort but for actual capacity
-
-**Chronic illness cases:**
-- If doctor certifies standing worsens the condition → pray sitting permanently
-- If variable → evaluate at each prayer
-- The threshold = excessive hardship (المشقة الفادحة), not mere discomfort
-
-> 💡 **Rule:** The excuse is linked to the capacity of the moment. A chronic illness is not a general permission but is evaluated prayer by prayer, unless the doctor confirms a permanent risk.
-
-</details>
-
----
-
-### 🦴 Case 5: Praying with a Cast or Broken Limb
-
-> **Situation:** Yusuf broke his leg and has a cast up to his thigh. He can walk with crutches but cannot prostrate normally.
-
-**❓ How should he pray with this cast?**
+**❓ Must he make them up?**
 
 <details>
-<summary>📜 View the answer</summary>
+<summary>📜 See the answer</summary>
 
-**Movement analysis:**
-
-| Movement | Ability | Adaptation |
-|----------|---------|------------|
-| **Standing** | ✅ Possible with crutches or support | Pray standing with light support |
-| **Rukū'** | ✅ Possible | Bow normally |
-| **Sujūd** | ⚠️ Difficult | See options below |
-| **Sitting** | ⚠️ Difficult | Cast leg extended |
-
-**Sujūd options:**
-
-1. **If he can place his forehead on the ground** (even with leg extended) → Do so
-2. **If he cannot at all:** Pray sitting with gestures
-3. **Use a support:** Place forehead on an elevated cushion
-
-**For wudu:**
-- Wipe over the cast (المسح على الجبيرة)
-- No need to get water underneath
-- Valid as long as the cast is in place
-
-> 💡 **Rule:** The cast allows wiping over it for wudu, and prayer adapts according to what the person can do. Partial inability does not exempt from what remains possible.
+> 💡 **Rule:** Ibn 'Umar, having fainted, did not make up the prayer; 🟡 Malik explains it by the time having passed, and requires one who regains consciousness within the time of a prayer to pray it (Al-Muwatta' 1, 24).
 
 </details>
 
@@ -337,69 +167,58 @@ export const content = `# 📜 صَلَاةُ الْمَرِيضِ — Prayer of
 
 ## 💭 Reflection (تأمل)
 
-> *Illness is a trial, but it does not distance us from Allah — rather, it brings us closer.*
-
-**Points for contemplation:**
-
-1. **Divine mercy:** Allah does not burden a soul beyond its capacity
-2. **The sick person's reward:** The Prophet ﷺ said the sick person who does what they used to do when healthy receives the same reward
-3. **Prayer as comfort:** In difficult times, prayer soothes the soul
-4. **Adaptation is a sunnah:** The Prophet ﷺ himself prayed sitting when he was ill
-5. **Never despair:** Prayer never falls away — it is a permanent connection to Allah
-
-> 🤲 *"Allah loves that His concessions be used, just as He hates that He be disobeyed."*
+> Abu Musa reports that the Messenger of Allah ﷺ said: **"When the servant falls ill or travels, there is written for him the like of what he used to do when resident and healthy."** (Al-Bukhari 2996)
 
 ---
 
-## ❓ Frequently Asked Questions (الأسئلة الشائعة)
+## ❓ FAQ (الأسئلة الشائعة)
 
-**Q1: Does prayer fall away due to illness?**
-> No, prayer never falls away as long as the mind is present.
+**Q1: If I cannot stand, may I pray sitting?**
+> Yes: "Pray standing; if you cannot, then sitting" (Al-Bukhari 1117).
 
-**Q2: How does someone who cannot move pray?**
-> By gesturing with the head, then eyes, then heart.
+**Q2: How do I perform sujud if I cannot prostrate?**
+> By a gesture of the head, raising nothing to the forehead (Ibn 'Umar, Al-Muwatta' 9, 80).
 
-**Q3: What if the patient is unconscious?**
-> Make up prayers after regaining consciousness if the duration was short.
+**Q3: Must I make up the prayers missed during a loss of consciousness?**
+> Ibn 'Umar did not make them up; 🟡 Malik: whoever regains consciousness within the time of a prayer prays it (Al-Muwatta' 1, 24).
 
-**Q4: Is it permissible to pray without wudu?**
-> 🟡 In the Maliki school: Yes, if completely unable, and no make-up required.
+**Q4: And if I lack water while ill?**
+> "And if you are ill or on a journey (...) and find no water, then seek clean earth" (An-Nisa: 43).
 
----
-
-## 🎯 Practical Action (العمل التطبيقي)
-
-**For the sick person:**
-
-1. **Never abandon prayer** — Pray according to your ability
-2. **Start with standing** — If you can
-3. **Sit if unable** — No blame
-4. **Lie down if necessary** — On your right side
-5. **Gesture if needed** — With head then eyes
-
-> 💡 **Advice:** Prayer is comfort and mercy for the sick, do not deprive yourself of it.
+**Q5: Does the sick person have the same reward as the healthy one?**
+> There is written for him what he used to do when healthy (Al-Bukhari 2996).
 
 ---
 
-## 📝 Supplication for Healing (دعاء الشفاء)
+## 🎯 Practical Action
+
+**If you are ill or accompany a sick person:**
+
+1. **Do not abandon the prayer**: standing, otherwise sitting, otherwise on the side (Al-Bukhari 1117)
+2. **Gesture with your head** if prostration is impossible (Al-Muwatta' 9, 80)
+3. **Visit the sick** and say the supplication below for them
+
+---
+
+## 📝 Supplication for the Sick
 
 <div dir="rtl">
 
-**اللَّهُمَّ رَبَّ النَّاسِ، أَذْهِبِ الْبَأْسَ، اشْفِ أَنْتَ الشَّافِي، لَا شِفَاءَ إِلَّا شِفَاؤُكَ، شِفَاءً لَا يُغَادِرُ سَقَمًا**
-
-*O Allah, Lord of mankind, remove the affliction. Heal, for You are the Healer. There is no healing except Your healing, a healing that leaves no illness behind.*
+**أَذْهِبِ الْبَاسَ رَبَّ النَّاسِ، وَاشْفِ أَنْتَ الشَّافِي، لَا شِفَاءَ إِلَّا شِفَاؤُكَ، شِفَاءً لَا يُغَادِرُ سَقَمًا**
 
 </div>
 
----
-
-## 📚 Sources and References (المصادر والمراجع)
-
-1. **Sahih Al-Bukhari** — Hadith: 1115, 1117
-2. **Al-Mudawwana** — Imam Malik
-3. **Al-Mughni** — Ibn Qudama
+> *"Remove the harm, Lord of mankind, and heal, You are the Healer. There is no healing but Your healing, a healing that leaves no illness behind."* — Al-Bukhari (5750), Muslim (2191)
 
 ---
 
-**And Allah knows best** — وَاللهُ تَعَالَى أَعْلَى وَأَعْلَم
+## 📚 Sources and References
+
+1. **Sahih Al-Bukhari** — 688, 1115, 1117, 1118, 2996, 5750
+2. **Sahih Muslim** — 2191
+3. **Al-Muwatta'** — Imam Malik (narration of Yahya), books 1, 8 and 9
+
+---
+
+**والله أعلم**
 `;
