@@ -11,34 +11,7 @@ export const content = `# 📿 أَذْكَارُ الْمَسَاءِ — Eveni
 
 ## 📖 The Invocations in This Lesson
 
-## 🤲 ① Invocation 1: Āyat al-Kursī (The Throne Verse)
-
-> **🟢 ﴿ اللَّهُ لَا إِلَٰهَ إِلَّا هُوَ الْحَيُّ الْقَيُّومُ ۚ لَا تَأْخُذُهُ سِنَةٌ وَلَا نَوْمٌ ۚ لَّهُ مَا فِي السَّمَاوَاتِ وَمَا فِي الْأَرْضِ ۗ مَن ذَا الَّذِي يَشْفَعُ عِندَهُ إِلَّا بِإِذْنِهِ ۚ يَعْلَمُ مَا بَيْنَ أَيْدِيهِمْ وَمَا خَلْفَهُمْ ۖ وَلَا يُحِيطُونَ بِشَيْءٍ مِّنْ عِلْمِهِ إِلَّا بِمَا شَاءَ ۚ وَسِعَ كُرْسِيُّهُ السَّمَاوَاتِ وَالْأَرْضَ ۖ وَلَا يَئُودُهُ حِفْظُهُمَا ۚ وَهُوَ الْعَلِيُّ الْعَظِيمُ ﴾ 🟢**
->
-> **📖 Reference:** [Al-Baqarah: 255]
->
-> **🔢 Repetitions:** 🟢 **Once (×1)**
-
-#### 📚 Source
-
-| Reference | Number | Authenticity |
-|-----------|--------|--------------|
-| **The Noble Qur'an** | Surah Al-Baqarah: 255 | ✅ Qur'an |
-| **Sahih al-Bukhārī** | 2311 | ✅ Authentic |
-
-#### 💎 Merit of Āyat al-Kursī in the Evening
-
-Āyat al-Kursī is the master of all verses of the Qur'an, recited morning and evening for protection from all evil.
-
-From Abū Hurayrah — may Allah be pleased with him — in the long hadith about the devil:
-
-> **« When you go to your bed, recite Āyat al-Kursī until the end of the verse. A guardian from Allah will remain with you, and no devil will approach you until morning. »**
-
-[Reported by al-Bukhārī: 2311]
-
----
-
-## 🤲 ② Invocation 2: Al-Mu'awwidhāt and Sūrat Al-Ikhlāṣ
+## 🤲 ① Invocation 1: Al-Mu'awwidhāt and Sūrat Al-Ikhlāṣ
 
 > **🔵 ﴿ قُلْ هُوَ اللَّهُ أَحَدٌ • اللَّهُ الصَّمَدُ • لَمْ يَلِدْ وَلَمْ يُولَدْ • وَلَمْ يَكُن لَّهُ كُفُوًا أَحَدٌ ﴾ 🔵**
 >
@@ -78,7 +51,7 @@ From 'Ā'ishah — may Allah be pleased with her:
 
 ---
 
-## 🤲 ③ Invocation 3: Amsaynā wa amsā al-mulku lillāh
+## 🤲 ② Invocation 2: Amsaynā wa amsā al-mulku lillāh
 
 > **🟣 « أَمْسَيْنَا وَأَمْسَى الْمُلْكُ لِلَّهِ، وَالْحَمْدُ لِلَّهِ، لَا إِلَٰهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ وَهُوَ عَلَىٰ كُلِّ شَيْءٍ قَدِيرٌ، رَبِّ أَسْأَلُكَ خَيْرَ مَا فِي هَٰذِهِ اللَّيْلَةِ وَخَيْرَ مَا بَعْدَهَا، وَأَعُوذُ بِكَ مِنْ شَرِّ مَا فِي هَٰذِهِ اللَّيْلَةِ وَشَرِّ مَا بَعْدَهَا، رَبِّ أَعُوذُ بِكَ مِنَ الْكَسَلِ وَسُوءِ الْكِبَرِ، رَبِّ أَعُوذُ بِكَ مِنْ عَذَابٍ فِي النَّارِ وَعَذَابٍ فِي الْقَبْرِ » 🟣**
 >
@@ -105,7 +78,7 @@ Ibn Mas‘ūd reports that in the evening the Prophet ﷺ said: “Amsaynā wa a
 
 ---
 
-## 🤲 ④ Invocation 4: A'ūdhu bi-kalimāti Allāh at-tāmmāt (I seek refuge in the perfect words of Allah)
+## 🤲 ③ Invocation 3: A'ūdhu bi-kalimāti Allāh at-tāmmāt (I seek refuge in the perfect words of Allah)
 
 > **🟢 « أَعُوذُ بِكَلِمَاتِ اللَّهِ التَّامَّاتِ مِنْ شَرِّ مَا خَلَقَ » 🟢**
 >
@@ -135,7 +108,7 @@ Abū Hurayra رضي الله عنه reported:
 
 ---
 
-## 🤲 ⑤ Invocation 5: Bismillāhi alladhī lā yaḍurru
+## 🤲 ④ Invocation 4: Bismillāhi alladhī lā yaḍurru
 
 > **🔵 « بِسْمِ اللَّهِ الَّذِي لَا يَضُرُّ مَعَ اسْمِهِ شَيْءٌ فِي الْأَرْضِ وَلَا فِي السَّمَاءِ وَهُوَ السَّمِيعُ الْعَلِيمُ » 🔵**
 >
@@ -165,7 +138,7 @@ From 'Uthmān ibn 'Affān — may Allah be pleased with him — the Prophet ﷺ 
 
 ---
 
-## 🤲 ⑥ Invocation 6: Sayyid al-Istighfār
+## 🤲 ⑤ Invocation 5: Sayyid al-Istighfār
 
 > **🟠 « اللَّهُمَّ أَنْتَ رَبِّي لَا إِلَٰهَ إِلَّا أَنْتَ، خَلَقْتَنِي وَأَنَا عَبْدُكَ، وَأَنَا عَلَىٰ عَهْدِكَ وَوَعْدِكَ مَا اسْتَطَعْتُ، أَعُوذُ بِكَ مِنْ شَرِّ مَا صَنَعْتُ، أَبُوءُ لَكَ بِنِعْمَتِكَ عَلَيَّ وَأَبُوءُ بِذَنْبِي، فَاغْفِرْ لِي فَإِنَّهُ لَا يَغْفِرُ الذُّنُوبَ إِلَّا أَنْتَ » 🟠**
 >
@@ -192,7 +165,7 @@ The Prophet ﷺ said:
 
 ---
 
-## 🤲 ⑦ Invocation 7: The last two verses of Sūrat al-Baqarah
+## 🤲 ⑥ Invocation 6: The last two verses of Sūrat al-Baqarah
 
 > **🔵 ﴿ آمَنَ الرَّسُولُ بِمَا أُنْزِلَ إِلَيْهِ مِنْ رَبِّهِ وَالْمُؤْمِنُونَ ۚ كُلٌّ آمَنَ بِاللَّهِ وَمَلَائِكَتِهِ وَكُتُبِهِ وَرُسُلِهِ لَا نُفَرِّقُ بَيْنَ أَحَدٍ مِنْ رُسُلِهِ ۚ وَقَالُوا سَمِعْنَا وَأَطَعْنَا ۖ غُفْرَانَكَ رَبَّنَا وَإِلَيْكَ الْمَصِيرُ ۝ لَا يُكَلِّفُ اللَّهُ نَفْسًا إِلَّا وُسْعَهَا ۚ لَهَا مَا كَسَبَتْ وَعَلَيْهَا مَا اكْتَسَبَتْ ۗ رَبَّنَا لَا تُؤَاخِذْنَا إِنْ نَسِينَا أَوْ أَخْطَأْنَا ۚ رَبَّنَا وَلَا تَحْمِلْ عَلَيْنَا إِصْرًا كَمَا حَمَلْتَهُ عَلَى الَّذِينَ مِنْ قَبْلِنَا ۚ رَبَّنَا وَلَا تُحَمِّلْنَا مَا لَا طَاقَةَ لَنَا بِهِ ۖ وَاعْفُ عَنَّا وَاغْفِرْ لَنَا وَارْحَمْنَا ۚ أَنْتَ مَوْلَانَا فَانْصُرْنَا عَلَى الْقَوْمِ الْكَافِرِينَ ﴾ 🔵**
 >
@@ -225,7 +198,7 @@ Abū Mas'ūd al-Anṣārī رضي الله عنه reported that the Prophet ﷺ 
 
 ---
 
-## 🤲 ⑧ Invocation 8: Subḥān Allāh wa biḥamdih
+## 🤲 ⑦ Invocation 7: Subḥān Allāh wa biḥamdih
 
 > **🔴 سُبْحَانَ اللَّهِ وَبِحَمْدِهِ 🔴**
 >
@@ -250,7 +223,7 @@ The Prophet ﷺ said:
 
 ---
 
-## 🤲 ⑨ Invocation 9: Allāhumma innī as'aluka al-'āfiyah
+## 🤲 ⑧ Invocation 8: Allāhumma innī as'aluka al-'āfiyah
 
 > **🟢 « اللَّهُمَّ إِنِّي أَسْأَلُكَ الْعَافِيَةَ فِي الدُّنْيَا وَالْآخِرَةِ، اللَّهُمَّ إِنِّي أَسْأَلُكَ الْعَفْوَ وَالْعَافِيَةَ فِي دِينِي وَدُنْيَايَ وَأَهْلِي وَمَالِي، اللَّهُمَّ اسْتُرْ عَوْرَاتِي وَآمِنْ رَوْعَاتِي، اللَّهُمَّ احْفَظْنِي مِنْ بَيْنِ يَدَيَّ وَمِنْ خَلْفِي، وَعَنْ يَمِينِي وَعَنْ شِمَالِي، وَمِنْ فَوْقِي، وَأَعُوذُ بِعَظَمَتِكَ أَنْ أُغْتَالَ مِنْ تَحْتِي » 🟢**
 >
@@ -281,7 +254,7 @@ Ibn ‘Umar reports that the Prophet ﷺ never left these words, in the evening 
 
 ---
 
-## 🤲 ⑩ Invocation 10: Allāhumma 'ālim al-ghayb
+## 🤲 ⑨ Invocation 9: Allāhumma 'ālim al-ghayb
 
 > **🟢 « اللَّهُمَّ عَالِمَ الْغَيْبِ وَالشَّهَادَةِ، فَاطِرَ السَّمَاوَاتِ وَالْأَرْضِ، رَبَّ كُلِّ شَيْءٍ وَمَلِيكَهُ، أَشْهَدُ أَنْ لَا إِلَٰهَ إِلَّا أَنْتَ، أَعُوذُ بِكَ مِنْ شَرِّ نَفْسِي، وَمِنْ شَرِّ الشَّيْطَانِ وَشِرْكِهِ » 🟢**
 >
@@ -445,16 +418,15 @@ They may be said aloud to teach them, for example to one's children.
 
 | # | Invocation | Number | Merit |
 |---|------------|--------|-------|
-| 1️⃣ | **Āyat al-Kursī** | 1 | Protection from devils all night |
-| 2️⃣ | **Al-Mu'awwidhāt + Al-Ikhlāṣ** | 3 | Suffice for everything |
-| 3️⃣ | **Amsaynā wa amsā al-mulku lillāh** | 1 | Good of the night and protection |
-| 4️⃣ | **A'ūdhu bi-kalimāti Allāh at-tāmmāt** | 1 | Protection from the evil of creatures for the night |
-| 5️⃣ | **Bismillāhi alladhī lā yaḍurru** | 3 | Protection from all harm |
-| 6️⃣ | **Sayyid al-Istighfār** | 1 | Paradise for one who dies believing in it |
-| 7️⃣ | **Last two verses of al-Baqarah** | 1 | They suffice him for the night |
-| 8️⃣ | **Subḥān Allāh wa biḥamdih** | 100 | Erasure of sins |
-| 9️⃣ | **Allāhumma innī as'aluka al-'āfiyah** | 1 | Comprehensive well-being |
-| 🔟 | **Allāhumma 'ālim al-ghayb** | 1 | Protection from soul and Satan |
+| 1️⃣ | **Al-Mu'awwidhāt + Al-Ikhlāṣ** | 3 | Suffice for everything |
+| 2️⃣ | **Amsaynā wa amsā al-mulku lillāh** | 1 | Good of the night and protection |
+| 3️⃣ | **A'ūdhu bi-kalimāti Allāh at-tāmmāt** | 1 | Protection from the evil of creatures for the night |
+| 4️⃣ | **Bismillāhi alladhī lā yaḍurru** | 3 | Protection from all harm |
+| 5️⃣ | **Sayyid al-Istighfār** | 1 | Paradise for one who dies believing in it |
+| 6️⃣ | **Last two verses of al-Baqarah** | 1 | They suffice him for the night |
+| 7️⃣ | **Subḥān Allāh wa biḥamdih** | 100 | Erasure of sins |
+| 8️⃣ | **Allāhumma innī as'aluka al-'āfiyah** | 1 | Comprehensive well-being |
+| 9️⃣ | **Allāhumma 'ālim al-ghayb** | 1 | Protection from soul and Satan |
 
 **⏱️ Total time**: About 12-15 minutes
 

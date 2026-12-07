@@ -11,37 +11,7 @@ export const content = `# 📿 أَذْكَارُ الصَّبَاحِ — Invoc
 
 ## 📖 Les Invocations de Cette Leçon
 
-## 🤲 ① Invocation 1 : Āyat al-Kursī (Le Verset du Trône)
-
-> **🟢 ﴿ اللَّهُ لَا إِلَٰهَ إِلَّا هُوَ الْحَيُّ الْقَيُّومُ ۚ لَا تَأْخُذُهُ سِنَةٌ وَلَا نَوْمٌ ۚ لَّهُ مَا فِي السَّمَاوَاتِ وَمَا فِي الْأَرْضِ ۗ مَن ذَا الَّذِي يَشْفَعُ عِندَهُ إِلَّا بِإِذْنِهِ ۚ يَعْلَمُ مَا بَيْنَ أَيْدِيهِمْ وَمَا خَلْفَهُمْ ۖ وَلَا يُحِيطُونَ بِشَيْءٍ مِّنْ عِلْمِهِ إِلَّا بِمَا شَاءَ ۚ وَسِعَ كُرْسِيُّهُ السَّمَاوَاتِ وَالْأَرْضَ ۖ وَلَا يَئُودُهُ حِفْظُهُمَا ۚ وَهُوَ الْعَلِيُّ الْعَظِيمُ ﴾ 🟢**
->
-> **📖 Référence:** [Al-Baqarah: 255]
->
-> **🔢 Répétitions:** 🟢 **Une fois (×1)**
-
-#### Traduction Française
-
-**« Allah ! Point de divinité à part Lui, Le Vivant, Celui qui subsiste par Lui-même. Ni somnolence ni sommeil ne Le saisissent. À Lui appartient tout ce qui est dans les cieux et sur la terre. Qui peut intercéder auprès de Lui sans Sa permission ? Il connaît leur passé et leur futur. Et, de Sa science, ils n'embrassent que ce qu'Il veut. Son Trône déborde les cieux et la terre, dont la garde ne Lui coûte aucune peine. Et Il est Le Très-Haut, Le Très-Grand. »**
-
-#### 📚 Source
-
-| Référence | Numéro | Authenticité |
-|-----------|--------|--------------|
-| **Le Saint Coran** | Sourate 2, verset 255 | ✅ Coran |
-| **Sahih al-Bukhārī** | 5010 | ✅ Authentique |
-| **Sahih Muslim** | 810 | ✅ Authentique |
-
-#### 💎 Mérite d'Āyat al-Kursī
-
-Dans le hadith d'Abū Hurayrah — qu'Allah l'agrée — concernant le démon :
-
-> **« Lorsque tu vas te coucher, récite Āyat al-Kursī jusqu'à la fin du verset : un gardien venu d'Allah restera auprès de toi, et aucun démon ne t'approchera jusqu'au matin. »**
-
-[Rapporté par al-Bukhārī: 2311]
-
----
-
-## 🤲 ② Invocation 2 : Les Trois Dernières Sourates (Al-Mu'awwidhāt)
+## 🤲 ① Invocation 1 : Les Trois Dernières Sourates (Al-Mu'awwidhāt)
 
 > **🔵 ﴿ قُلْ هُوَ اللَّهُ أَحَدٌ • اللَّهُ الصَّمَدُ • لَمْ يَلِدْ وَلَمْ يُولَدْ • وَلَمْ يَكُن لَّهُ كُفُوًا أَحَدٌ ﴾ 🔵**
 >
@@ -101,7 +71,7 @@ D'après 'Ā'ishah — qu'Allah l'agrée :
 
 ---
 
-## 🤲 ③ Invocation 3 : Invocation du Matin
+## 🤲 ② Invocation 2 : Invocation du Matin
 
 > **🟣 « أَصْبَحْنَا وَأَصْبَحَ الْمُلْكُ لِلَّهِ، وَالْحَمْدُ لِلَّهِ » 🟣**
 >
@@ -142,7 +112,7 @@ Et le matin, il disait la même chose : **« أَصْبَحْنَا وَأَصْ
 
 ---
 
-## 🤲 ④ Invocation 4 : Allāhumma 'ālim al-ghayb (l'invocation enseignée à Abū Bakr)
+## 🤲 ③ Invocation 3 : Allāhumma 'ālim al-ghayb (l'invocation enseignée à Abū Bakr)
 
 > **🟢 « اللَّهُمَّ عَالِمَ الْغَيْبِ وَالشَّهَادَةِ، فَاطِرَ السَّمَاوَاتِ وَالْأَرْضِ، رَبَّ كُلِّ شَيْءٍ وَمَلِيكَهُ، أَشْهَدُ أَنْ لَا إِلَٰهَ إِلَّا أَنْتَ، أَعُوذُ بِكَ مِنْ شَرِّ نَفْسِي، وَمِنْ شَرِّ الشَّيْطَانِ وَشِرْكِهِ » 🟢**
 >
@@ -177,7 +147,7 @@ Abū Hurayra رضي الله عنه rapporte qu'**Abū Bakr aṣ-Ṣiddīq** dem
 
 ---
 
-## 🤲 ⑤ Invocation 5 : Bismillāhi alladhī lā yaḍurru (Au Nom d'Allah avec lequel rien ne nuit)
+## 🤲 ④ Invocation 4 : Bismillāhi alladhī lā yaḍurru (Au Nom d'Allah avec lequel rien ne nuit)
 
 > **🔵 « بِسْمِ اللَّهِ الَّذِي لَا يَضُرُّ مَعَ اسْمِهِ شَيْءٌ فِي الْأَرْضِ وَلَا فِي السَّمَاءِ، وَهُوَ السَّمِيعُ الْعَلِيمُ » 🔵**
 >
@@ -205,7 +175,7 @@ D'après 'Uthmān ibn 'Affān — qu'Allah l'agrée — le Prophète ﷺ a dit :
 
 [Rapporté par Abū Dāwūd et at-Tirmidhī, authentifié par al-Albānī]
 
-## 🤲 ⑥ Invocation 6 : Sayyid al-Istighfār (Le Maître de la Demande de Pardon)
+## 🤲 ⑤ Invocation 5 : Sayyid al-Istighfār (Le Maître de la Demande de Pardon)
 
 > **🟠 « اللَّهُمَّ أَنْتَ رَبِّي لَا إِلَٰهَ إِلَّا أَنْتَ، خَلَقْتَنِي وَأَنَا عَبْدُكَ، وَأَنَا عَلَىٰ عَهْدِكَ وَوَعْدِكَ مَا اسْتَطَعْتُ، أَعُوذُ بِكَ مِنْ شَرِّ مَا صَنَعْتُ، أَبُوءُ لَكَ بِنِعْمَتِكَ عَلَيَّ، وَأَبُوءُ بِذَنْبِي، فَاغْفِرْ لِي، فَإِنَّهُ لَا يَغْفِرُ الذُّنُوبَ إِلَّا أَنْتَ » 🟠**
 >
@@ -244,7 +214,7 @@ Le Prophète ﷺ a dit :
 
 ---
 
-## 🤲 ⑦ Invocation 7 : Lā ilāha illā Allāh waḥdahu lā sharīka lah (cent fois)
+## 🤲 ⑥ Invocation 6 : Lā ilāha illā Allāh waḥdahu lā sharīka lah (cent fois)
 
 > **🔵 « لَا إِلَٰهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ، وَهُوَ عَلَىٰ كُلِّ شَيْءٍ قَدِيرٌ » 🔵**
 >
@@ -280,7 +250,7 @@ Abū Hurayra رضي الله عنه rapporte que le Messager d'Allah ﷺ a dit :
 
 ---
 
-## 🤲 ⑧ Invocation 8 : Subḥān Allāh wa biḥamdih (Gloire et louange à Allah)
+## 🤲 ⑦ Invocation 7 : Subḥān Allāh wa biḥamdih (Gloire et louange à Allah)
 
 > **🔴 « سُبْحَانَ اللَّهِ وَبِحَمْدِهِ » 🔴**
 >
@@ -377,7 +347,7 @@ D'après Abū Hurayrah — qu'Allah l'agrée — le Prophète ﷺ a dit :
 
 | Semaine | Objectif |
 |---------|----------|
-| **Semaine 1** | Mémoriser Āyat al-Kursī + Al-Mu'awwidhāt |
+| **Semaine 1** | Mémoriser Al-Mu'awwidhāt |
 | **Semaine 2** | Ajouter : « Aṣbaḥnā wa aṣbaḥa al-mulku lillāh » |
 | **Semaine 3** | Ajouter : « Allāhumma 'ālim al-ghayb » (l'invocation d'Abū Bakr) |
 | **Semaine 4** | Ajouter : « Bismillāhi alladhī lā yaḍurru » (3 fois) |
@@ -447,14 +417,13 @@ D'après Abū Hurayrah — qu'Allah l'agrée — le Prophète ﷺ a dit :
 
 | # | Invocation | Nombre | Mérite |
 |---|------------|--------|--------|
-| 1️⃣ | **Āyat al-Kursī** | 1 | Protection contre le démon |
-| 2️⃣ | **Al-Mu'awwidhāt + Al-Ikhlāṣ** | 3 | Suffisent contre toute chose |
-| 3️⃣ | **Aṣbaḥnā wa aṣbaḥa al-mulku lillāh** | 1 | Le règne est à Allah, louange à Allah |
-| 4️⃣ | **Allāhumma 'ālim al-ghayb...** | 1 | Refuge contre le mal de l'âme et de Satan |
-| 5️⃣ | **Bismillāhi alladhī lā yaḍurru** | 3 | Protection complète |
-| 6️⃣ | **Sayyid al-Istighfār** | 1 | Le Paradis pour qui meurt en y croyant fermement |
-| 7️⃣ | **Lā ilāha illā Allāh waḥdahu...** | 100 | Protection contre Satan jusqu'au soir |
-| 8️⃣ | **Subḥān Allāh wa biḥamdih** | 100 | Effacement des péchés |
+| 1️⃣ | **Al-Mu'awwidhāt + Al-Ikhlāṣ** | 3 | Suffisent contre toute chose |
+| 2️⃣ | **Aṣbaḥnā wa aṣbaḥa al-mulku lillāh** | 1 | Le règne est à Allah, louange à Allah |
+| 3️⃣ | **Allāhumma 'ālim al-ghayb...** | 1 | Refuge contre le mal de l'âme et de Satan |
+| 4️⃣ | **Bismillāhi alladhī lā yaḍurru** | 3 | Protection complète |
+| 5️⃣ | **Sayyid al-Istighfār** | 1 | Le Paradis pour qui meurt en y croyant fermement |
+| 6️⃣ | **Lā ilāha illā Allāh waḥdahu...** | 100 | Protection contre Satan jusqu'au soir |
+| 7️⃣ | **Subḥān Allāh wa biḥamdih** | 100 | Effacement des péchés |
 
 **⏱️ Durée totale** : Environ 10-15 minutes
 

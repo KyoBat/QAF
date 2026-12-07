@@ -11,36 +11,7 @@ export const content = `# 📿 أَذْكَارُ الْمَسَاءِ — Invoc
 
 ## 📖 Les Invocations de Cette Leçon
 
-## 🤲 ① Invocation 1 : Āyat al-Kursī
-
-#### Texte Arabe avec Tashkīl Complet
-
-> **🟢 ﴿ اللَّهُ لَا إِلَٰهَ إِلَّا هُوَ الْحَيُّ الْقَيُّومُ ۚ لَا تَأْخُذُهُ سِنَةٌ وَلَا نَوْمٌ ۚ لَّهُ مَا فِي السَّمَاوَاتِ وَمَا فِي الْأَرْضِ ۗ مَن ذَا الَّذِي يَشْفَعُ عِندَهُ إِلَّا بِإِذْنِهِ ۚ يَعْلَمُ مَا بَيْنَ أَيْدِيهِمْ وَمَا خَلْفَهُمْ ۖ وَلَا يُحِيطُونَ بِشَيْءٍ مِّنْ عِلْمِهِ إِلَّا بِمَا شَاءَ ۚ وَسِعَ كُرْسِيُّهُ السَّمَاوَاتِ وَالْأَرْضَ ۖ وَلَا يَئُودُهُ حِفْظُهُمَا ۚ وَهُوَ الْعَلِيُّ الْعَظِيمُ ﴾ 🟢**
->
-> **📖 Référence:** [Al-Baqarah: 255]
->
-> **🔢 Répétitions:** 🟢 **Une fois (×1)**
-
-#### 📚 Source
-
-| Référence | Numéro | Authenticité |
-|-----------|--------|------------|
-| **Le Saint Coran** | Sourate 2, verset 255 | ✅ Coran |
-| **Sahih al-Bukhārī** | 2311 | ✅ Authentique |
-
-#### 💎 Mérite d'Āyat al-Kursī le Soir
-
-Āyat al-Kursī est la maîtresse des versets du Coran, elle se récite matin et soir pour la protection contre tout mal.
-
-D'après Abū Hurayrah — qu'Allah l'agrée — dans le long hadith du démon :
-
-> **« Lorsque tu vas te coucher, récite Āyat al-Kursī jusqu'à la fin du verset : un gardien venu d'Allah restera auprès de toi, et aucun démon ne t'approchera jusqu'au matin. »**
-
-[Rapporté par al-Bukhārī: 2311]
-
----
-
-## 🤲 ② Invocation 2 : Les Trois Dernières Sourates
+## 🤲 ① Invocation 1 : Les Trois Dernières Sourates
 
 #### Texte Arabe avec Tashkīl Complet
 
@@ -82,7 +53,7 @@ D'après 'Ā'ishah — qu'Allah l'agrée :
 
 ---
 
-## 🤲 ③ Invocation 3 : Invocation du Soir
+## 🤲 ② Invocation 2 : Invocation du Soir
 
 #### Texte Arabe avec Tashkīl Complet
 
@@ -113,7 +84,7 @@ Ibn Mas‘ūd rapporte que le soir, le Prophète ﷺ disait : « Amsaynā wa ams
 
 ---
 
-## 🤲 ④ Invocation 4 : A'ūdhu bi-kalimāti Allāh at-tāmmāt (Je cherche refuge dans les paroles parfaites d'Allah)
+## 🤲 ③ Invocation 3 : A'ūdhu bi-kalimāti Allāh at-tāmmāt (Je cherche refuge dans les paroles parfaites d'Allah)
 
 > **🟢 « أَعُوذُ بِكَلِمَاتِ اللَّهِ التَّامَّاتِ مِنْ شَرِّ مَا خَلَقَ » 🟢**
 >
@@ -143,7 +114,7 @@ Abū Hurayra رضي الله عنه rapporte :
 
 ---
 
-## 🤲 ⑤ Invocation 5 : Bismillāhi alladhī lā yaḍurru (Au Nom d'Allah avec lequel rien ne nuit)
+## 🤲 ④ Invocation 4 : Bismillāhi alladhī lā yaḍurru (Au Nom d'Allah avec lequel rien ne nuit)
 
 #### Texte Arabe avec Tashkīl Complet
 
@@ -177,7 +148,7 @@ D'après 'Uthmān ibn 'Affān — qu'Allah l'agrée — le Prophète ﷺ a dit :
 
 ---
 
-## 🤲 ⑥ Invocation 6 : Allāhumma anta rabbī (Ô Allah, Tu es mon Seigneur)
+## 🤲 ⑤ Invocation 5 : Allāhumma anta rabbī (Ô Allah, Tu es mon Seigneur)
 
 #### Texte Arabe avec Tashkīl Complet
 
@@ -208,7 +179,7 @@ Le Prophète ﷺ a dit :
 
 ---
 
-## 🤲 ⑦ Invocation 7 : Les deux derniers versets de sourate al-Baqara
+## 🤲 ⑥ Invocation 6 : Les deux derniers versets de sourate al-Baqara
 
 > **🔵 ﴿ آمَنَ الرَّسُولُ بِمَا أُنْزِلَ إِلَيْهِ مِنْ رَبِّهِ وَالْمُؤْمِنُونَ ۚ كُلٌّ آمَنَ بِاللَّهِ وَمَلَائِكَتِهِ وَكُتُبِهِ وَرُسُلِهِ لَا نُفَرِّقُ بَيْنَ أَحَدٍ مِنْ رُسُلِهِ ۚ وَقَالُوا سَمِعْنَا وَأَطَعْنَا ۖ غُفْرَانَكَ رَبَّنَا وَإِلَيْكَ الْمَصِيرُ ۝ لَا يُكَلِّفُ اللَّهُ نَفْسًا إِلَّا وُسْعَهَا ۚ لَهَا مَا كَسَبَتْ وَعَلَيْهَا مَا اكْتَسَبَتْ ۗ رَبَّنَا لَا تُؤَاخِذْنَا إِنْ نَسِينَا أَوْ أَخْطَأْنَا ۚ رَبَّنَا وَلَا تَحْمِلْ عَلَيْنَا إِصْرًا كَمَا حَمَلْتَهُ عَلَى الَّذِينَ مِنْ قَبْلِنَا ۚ رَبَّنَا وَلَا تُحَمِّلْنَا مَا لَا طَاقَةَ لَنَا بِهِ ۖ وَاعْفُ عَنَّا وَاغْفِرْ لَنَا وَارْحَمْنَا ۚ أَنْتَ مَوْلَانَا فَانْصُرْنَا عَلَى الْقَوْمِ الْكَافِرِينَ ﴾ 🔵**
 >
@@ -241,7 +212,7 @@ Abū Mas'ūd al-Anṣārī رضي الله عنه rapporte que le Prophète ﷺ 
 
 ---
 
-## 🤲 ⑧ Invocation 8 : Subḥān Allāh wa biḥamdih (Gloire et louange à Allah)
+## 🤲 ⑦ Invocation 7 : Subḥān Allāh wa biḥamdih (Gloire et louange à Allah)
 
 #### Texte Arabe avec Tashkīl Complet
 
@@ -270,7 +241,7 @@ Le Prophète ﷺ a dit :
 
 ---
 
-## 🤲 ⑨ Invocation 9 : Allāhumma innī as'aluka al-'āfiyah (Ô Allah, je Te demande le bien-être)
+## 🤲 ⑧ Invocation 8 : Allāhumma innī as'aluka al-'āfiyah (Ô Allah, je Te demande le bien-être)
 
 #### Texte Arabe avec Tashkīl Complet
 
@@ -305,7 +276,7 @@ Ibn ‘Umar rapporte que le Prophète ﷺ ne délaissait jamais ces paroles, le 
 
 ---
 
-## 🤲 ⑩ Invocation 10 : Allāhumma ‘ālim al-ghayb (Ô Allah, Connaisseur de l’invisible)
+## 🤲 ⑨ Invocation 9 : Allāhumma ‘ālim al-ghayb (Ô Allah, Connaisseur de l’invisible)
 
 #### Texte Arabe avec Tashkīl Complet
 
@@ -473,16 +444,15 @@ On peut les dire à voix haute pour les enseigner, par exemple à ses enfants.
 
 | # | Invocation | Nombre | Mérite |
 |---|------------|--------|--------|
-| 1️⃣ | **Āyat al-Kursī** | 1 | Protection contre le démon toute la nuit |
-| 2️⃣ | **Al-Mu'awwidhāt + Al-Ikhlāṣ** | 3 | Suffisent contre toute chose |
-| 3️⃣ | **Amsaynā wa amsā al-mulku lillāh** | 1 | Bien de la nuit et protection |
-| 4️⃣ | **A'ūdhu bi-kalimāti Allāh at-tāmmāt** | 1 | Protection contre le mal des créatures pour la nuit |
-| 5️⃣ | **Bismillāhi alladhī lā yaḍurru** | 3 | Protection contre tout mal |
-| 6️⃣ | **Sayyid al-Istighfār** | 1 | Le Paradis pour qui meurt avec certitude |
-| 7️⃣ | **Les deux derniers versets d'al-Baqara** | 1 | Ils lui suffisent pour la nuit |
-| 8️⃣ | **Subḥān Allāh wa biḥamdih** | 100 | Effacement des péchés |
-| 9️⃣ | **Allāhumma innī as'aluka al-'āfiyah** | 1 | Bien-être global |
-| 🔟 | **Allāhumma ‘ālim al-ghayb** | 1 | Protection contre le mal de l’âme et du diable |
+| 1️⃣ | **Al-Mu'awwidhāt + Al-Ikhlāṣ** | 3 | Suffisent contre toute chose |
+| 2️⃣ | **Amsaynā wa amsā al-mulku lillāh** | 1 | Bien de la nuit et protection |
+| 3️⃣ | **A'ūdhu bi-kalimāti Allāh at-tāmmāt** | 1 | Protection contre le mal des créatures pour la nuit |
+| 4️⃣ | **Bismillāhi alladhī lā yaḍurru** | 3 | Protection contre tout mal |
+| 5️⃣ | **Sayyid al-Istighfār** | 1 | Le Paradis pour qui meurt avec certitude |
+| 6️⃣ | **Les deux derniers versets d'al-Baqara** | 1 | Ils lui suffisent pour la nuit |
+| 7️⃣ | **Subḥān Allāh wa biḥamdih** | 100 | Effacement des péchés |
+| 8️⃣ | **Allāhumma innī as'aluka al-'āfiyah** | 1 | Bien-être global |
+| 9️⃣ | **Allāhumma ‘ālim al-ghayb** | 1 | Protection contre le mal de l’âme et du diable |
 
 **⏱️ Durée totale** : Environ 12-15 minutes
 

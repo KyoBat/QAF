@@ -18,9 +18,9 @@ export const lesson001: Lesson = {
     en: 'Morning Supplications',
   },
   description: {
-    fr: "Les invocations (adhkar) du matin authentiques selon la Sunna du Prophète — avec leur texte arabe, translittération et traduction. À réciter après fajr pour protéger sa journée.",
+    fr: "Les invocations (adhkar) du matin authentiques selon la Sunna du Prophète — avec leur texte arabe, translittération et traduction.",
     ar: "أذكار الصباح الثابتة عن النبي صلى الله عليه وسلم مع النص العربي، الترجمة وعدد المرات.",
-    en: "Authentic morning adhkar from the Sunnah of the Prophet, with Arabic text, transliteration and translation. To be recited after Fajr for daily protection.",
+    en: "Authentic morning adhkar from the Sunnah of the Prophet, with Arabic text, transliteration and translation.",
   },
   content: {
     fr: contentFr,
