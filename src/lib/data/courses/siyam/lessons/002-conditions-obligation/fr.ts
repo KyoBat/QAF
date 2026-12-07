@@ -76,7 +76,7 @@ La **puberté** marque l'entrée dans la responsabilité légale (التكليف
 |------------------|-----------------|
 | Éjaculation (الاحتلام) | Menstruation (الحيض) |
 | Apparition des poils pubiens | Apparition des poils pubiens |
-| Atteindre 15 ans lunaires | Atteindre 15 ans lunaires |
+| Atteindre 15 ans lunaires (🟡 18 ans chez les malikites) | Atteindre 15 ans lunaires (🟡 18 ans chez les malikites) |
 
 🟡 **Position Malikite** : L'enfant n'est pas tenu de jeûner, mais il est recommandé de l'habituer progressivement dès qu'il en est capable physiquement.
 
@@ -88,7 +88,7 @@ La **raison** est la faculté de distinguer le bien du mal et de comprendre les 
 |----------|-----------------|
 | Le fou permanent | Pas d'obligation, pas de rattrapage |
 | Le fou intermittent | Obligatoire pendant ses moments de lucidité |
-| La personne inconsciente | Pas d'obligation pendant l'inconscience |
+| La personne inconsciente | Jeûne non valide pendant l'inconscience ; rattrapage ensuite (majorité) |
 
 #### 4. La Capacité (القدرة)
 
@@ -98,8 +98,8 @@ La **capacité** signifie être physiquement et mentalement apte à supporter le
 |-----------|--------|
 | Le malade | Dispense + rattrapage |
 | Le voyageur | Dispense + rattrapage |
-| La femme enceinte/allaitante | Dispense + rattrapage |
-| Le vieillard incapable | Dispense + fidya |
+| La femme enceinte/allaitante | Dispense + rattrapage (🟡 + fidya pour celle qui allaite chez les malikites) |
+| Le vieillard incapable | Dispense + fidya (🟡 recommandée chez les malikites) |
 | Le malade chronique | Dispense + fidya |
 
 **La Fidya** : Un mudd (≈ 750g) de nourriture de base par jour manqué.
@@ -166,7 +166,7 @@ Le voyageur a le choix entre jeûner ou rompre :
 | Croire que l'enfant doit jeûner obligatoirement | Non, c'est recommandé pour l'habituation |
 | Penser que le voyageur doit obligatoirement rompre | Il a le choix, jeûner est même préférable chez les Malikites |
 | Croire que la femme en menstrues peut jeûner si elle le souhaite | Interdit catégoriquement |
-| Ignorer la fidya pour le vieillard incapable | Obligation s'il ne peut pas rattraper |
+| Ignorer la fidya pour le vieillard incapable | Obligatoire pour la majorité ; 🟡 recommandée chez les malikites |
 | Convertir la fidya en argent sans acheter de nourriture | Préférable de donner de la nourriture directement |
 
 ---
@@ -221,7 +221,7 @@ Le voyageur a le choix entre jeûner ou rompre :
 
 | Critère | Application |
 |---------|-------------|
-| Jours avant conversion | Aucun rattrapage (الإِسْلاَمُ يَجُبُّ مَا كَانَ قَبْلَهُ) |
+| Jours avant conversion | Aucun rattrapage (« الإِسْلاَمَ يَهْدِمُ مَا كَانَ قَبْلَهُ », Muslim 121) |
 | Le jour de la conversion | Elle s'abstient par respect, mais pas de rattrapage |
 | Jours suivants | Jeûne obligatoire |
 | Conseil | Commencer à apprendre les règles progressivement |
@@ -270,7 +270,7 @@ Le voyageur a le choix entre jeûner ou rompre :
 | Critère | Application |
 |---------|-------------|
 | Jours de lucidité | Jeûne obligatoire normalement |
-| Jours d'inconscience | Pas d'obligation ce jour |
+| Jours sans lucidité | Pas de faute ; rattrapage des jours d'inconscience (majorité) |
 | Médicaments nécessaires | Peut prendre et rattraper si nécessaire |
 | Consultation | Demander l'avis d'un médecin et d'un savant |
 
@@ -295,7 +295,7 @@ Le voyageur a le choix entre jeûner ou rompre :
 |---------|-------------|
 | Capacité | S'il peut jeûner sans danger, c'est obligatoire |
 | Incapacité temporaire | Dispense + rattrapage plus tard |
-| Incapacité permanente | Dispense + fidya (nourrir un pauvre/jour) |
+| Incapacité permanente | Dispense + fidya (nourrir un pauvre/jour ; 🟡 recommandée chez les malikites) |
 | Montant fidya | ~750g de nourriture de base par jour |
 
 > 💡 **Règle :** Si le médecin confirme que le jeûne est dangereux pour Hassan, il est dispensé et verse la fidya : nourrir un pauvre (environ 5-7€) pour chaque jour manqué. C'est une miséricorde d'Allah, pas une faiblesse.

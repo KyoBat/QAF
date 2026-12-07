@@ -139,7 +139,7 @@ Ici, le jeûne signifie l'abstention de **parler**.
 | Situation | Problème | Solution Jurisprudentielle |
 |-----------|----------|---------------------------|
 | 📱 **Applications Horaires** | Quel calendrier suivre ? | Suivre le calendrier de sa mosquée locale ou ISNA/UOIF |
-| ✈️ **Voyage en avion** | Jour très court/long | Suivre les horaires de la ville de départ/arrivée |
+| ✈️ **Voyage en avion** | Jour très court/long | Rompre au coucher du soleil là où l'on se trouve |
 | 🏥 **Prises de sang** | Rompt le jeûne ? | 🟡 Non selon les Malikites (n'est pas nourriture) |
 | 💉 **Injections médicales** | Intraveineuse/intramusculaire ? | 🟡 N'annule pas si non nutritive |
 | 🌍 **Pays nordiques** | Journée de 20h+ | Jeûner selon les horaires locaux ; qui ne le supporte pas rompt et rattrape plus tard |
@@ -315,10 +315,6 @@ Ici, le jeûne signifie l'abstention de **parler**.
 > *« Ô Allah, aide-nous à T'évoquer, Te remercier et T'adorer de la meilleure façon. »*
 >
 > — Invocation enseignée par le Prophète ﷺ à Mu'ādh, ici au pluriel [Abū Dāwūd (1522)]
-
-> **اللَّهُمَّ بَلِّغْنَا رَمَضَانَ وَأَعِنَّا عَلَى صِيَامِهِ وَقِيَامِهِ**
->
-> *« Ô Allah, fais-nous parvenir à Ramadan et aide-nous à le jeûner et à le veiller. »*
 
 ---
 

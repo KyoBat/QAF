@@ -126,7 +126,7 @@ export const content = `# 📜 صِيَامُ التَّطَوُّعِ — Le Je
 | 🟢 **Hanafite** | Possible en journée avant le Zawâl |
 | 🟡 **Malikite** | Avant l'aube (comme l'obligatoire) |
 | 🔵 **Shafi'ite** | Possible en journée avant le Zawâl |
-| 🟣 **Hanbalite** | Possible en journée avant le Zawâl |
+| 🟣 **Hanbalite** | Possible en journée, même après le Zawâl (avis retenu) |
 
 ### Rompre le jeûne surérogatoire
 
@@ -315,7 +315,7 @@ Calcul pour Khadija :
 | Demande du mari | Légitime |
 | Droits conjugaux | À considérer |
 
-Le hadith est clair : « La femme ne doit pas jeûner [un jeûne surérogatoire] en présence de son mari sans sa permission. » (Bukhari)
+Le hadith est clair : « La femme ne doit pas jeûner [un jeûne surérogatoire] en présence de son mari sans sa permission. » (al-Bukhārī 5192)
 
 | Situation | Règle |
 |-----------|-------|

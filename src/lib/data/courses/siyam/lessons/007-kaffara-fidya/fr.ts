@@ -111,7 +111,6 @@ La **fidya** est une compensation alimentaire due par celui qui ne peut pas jeû
 **Calcul pratique 🟡 :**
 - Par jour : 1 mudd ≈ 750g
 - Pour 30 jours : ≈ 22,5 kg
-- Équivalent monétaire du repas moyen × 30
 
 ---
 
@@ -165,7 +164,7 @@ La **fidya** est une compensation alimentaire due par celui qui ne peut pas jeû
 |--------|------------|
 | Croire que manger intentionnellement en Ramadan n'oblige qu'au rattrapage | 🟡 Chez les Malikites, il faut aussi la kaffara |
 | Penser qu'une seule kaffara suffit pour plusieurs jours | Chez les Malikites, 1 kaffara par jour |
-| Oublier que la kaffara est ordonnée (3 niveaux) | Suivre l'ordre : affranchir → jeûner → nourrir |
+| Croire que l'ordre des 3 niveaux s'impose dans toutes les écoles | 🟡 Chez les malikites, le choix est libre (nourrir est préféré) ; les autres écoles suivent l'ordre du hadith |
 | Confondre fidya et kaffara | Fidya = incapacité ; Kaffara = péché |
 | Donner l'argent au lieu de nourriture sans vérifier | La nourriture est préférable |
 

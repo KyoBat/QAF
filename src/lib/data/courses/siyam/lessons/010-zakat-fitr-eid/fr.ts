@@ -3,7 +3,7 @@ export const content = `
 
 > « فَرَضَ رَسُولُ اللَّهِ ﷺ زَكَاةَ الْفِطْرِ طُهْرَةً لِلصَّائِمِ مِنَ اللَّغْوِ وَالرَّفَثِ، وَطُعْمَةً لِلْمَسَاكِينِ »
 > *« Le Messager d'Allah ﷺ a prescrit la Zakat al-Fitr comme purification pour le jeûneur des paroles futiles et indécentes, et comme nourriture pour les pauvres »* — Ibn 'Abbās
-> — Abou Dawoud (1609), jugé bon par tous les vérificateurs
+> — Abū Dāwūd (1609), jugé bon par tous les vérificateurs
 
 ---
 
@@ -13,25 +13,25 @@ export const content = `
 
 > ﴿ قَدْ أَفْلَحَ مَن تَزَكَّىٰ ۝ وَذَكَرَ اسْمَ رَبِّهِ فَصَلَّىٰ ﴾
 > *« Réussit certes celui qui se purifie, invoque le nom de son Seigneur et prie »*
-> — Sourate Al-A'la, 87:14-15
+> — [Sourate Al-A'lā : 14-15]
 
 > ﴿ وَأَقِيمُوا الصَّلَاةَ وَآتُوا الزَّكَاةَ ﴾
 > *« Accomplissez la prière et acquittez la Zakat »*
-> — Sourate Al-Baqara, 2:43
+> — [Sourate Al-Baqara : 43]
 
 ### Hadiths
 
 > عَنِ ابْنِ عُمَرَ رَضِيَ اللَّهُ عَنْهُمَا قَالَ: « فَرَضَ رَسُولُ اللَّهِ ﷺ زَكَاةَ الْفِطْرِ صَاعًا مِنْ تَمْرٍ أَوْ صَاعًا مِنْ شَعِيرٍ عَلَى الْعَبْدِ وَالْحُرِّ وَالذَّكَرِ وَالْأُنْثَى وَالصَّغِيرِ وَالْكَبِيرِ مِنَ الْمُسْلِمِينَ »
 > *Ibn 'Umar rapporte : « Le Messager d'Allah ﷺ a prescrit la Zakat Al-Fitr : un sa' de dattes ou un sa' d'orge, pour l'esclave et le libre, l'homme et la femme, le petit et le grand parmi les musulmans »*
-> — Boukhari (1503) et Mouslim (984)
+> — Al-Bukhari (1503) et Muslim (984)
 
 > عَنْ أَبِي سَعِيدٍ الْخُدْرِيِّ رَضِيَ اللَّهُ عَنْهُ قَالَ: « كُنَّا نُخْرِجُ زَكَاةَ الْفِطْرِ صَاعًا مِنْ طَعَامٍ أَوْ صَاعًا مِنْ شَعِيرٍ أَوْ صَاعًا مِنْ تَمْرٍ أَوْ صَاعًا مِنْ أَقِطٍ أَوْ صَاعًا مِنْ زَبِيبٍ »
 > *Abou Sa'id Al-Khoudri rapporte : « Nous donnions la Zakat Al-Fitr : un sa' de nourriture, ou un sa' d'orge, ou un sa' de dattes, ou un sa' de fromage séché, ou un sa' de raisins secs »*
-> — Boukhari (1506) et Mouslim (985)
+> — Al-Bukhari (1506) et Muslim (985)
 
 > عَنْ أَنَسٍ رَضِيَ اللَّهُ عَنْهُ: « قَدِمَ رَسُولُ اللَّهِ ﷺ الْمَدِينَةَ وَلَهُمْ يَوْمَانِ يَلْعَبُونَ فِيهِمَا فَقَالَ: مَا هَذَانِ الْيَوْمَانِ؟ قَالُوا: كُنَّا نَلْعَبُ فِيهِمَا فِي الْجَاهِلِيَّةِ. فَقَالَ: إِنَّ اللَّهَ قَدْ أَبْدَلَكُمْ بِهِمَا خَيْرًا مِنْهُمَا: يَوْمَ الْأَضْحَى وَيَوْمَ الْفِطْرِ »
 > *Anas rapporte : « Le Prophète ﷺ arriva à Médine alors que les gens y célébraient deux jours. Il demanda : "Que sont ces deux jours ?" Ils répondirent : "Nous les célébrions à l'époque préislamique." Il dit : "Allah vous les a remplacés par deux jours meilleurs : le jour d'Al-Adha et le jour d'Al-Fitr" »*
-> — Abou Dawoud (1134)
+> — Abū Dāwūd (1134)
 
 ---
 

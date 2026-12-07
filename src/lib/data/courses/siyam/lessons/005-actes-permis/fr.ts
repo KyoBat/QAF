@@ -35,10 +35,10 @@ export const content = `# 📜 مَا يُبَاحُ لِلصَّائِمِ — 
 > *« Aspire profondément l'eau dans ton nez, sauf si tu jeûnes. »*
 > — [Abu Dawud (142), At-Tirmidhi — Sahih]
 
-> **« لَوْلاَ أَنْ أَشُقَّ عَلَى أُمَّتِي لأَمَرْتُهُمْ بِالسِّوَاكِ عِنْدَ كُلِّ صَلاَةٍ »**
+> **« لَوْلاَ أَنْ أَشُقَّ عَلَى أُمَّتِي - أَوْ عَلَى النَّاسِ - لأَمَرْتُهُمْ بِالسِّوَاكِ مَعَ كُلِّ صَلاَةٍ »**
 >
-> *« Si je ne craignais pas de rendre la chose difficile à ma communauté, je leur aurais ordonné le siwak à chaque prière. »*
-> — [Al-Bukhari (887) et Muslim (252)]
+> *« Si je ne craignais pas de rendre la chose difficile à ma communauté, je leur aurais ordonné le siwak avec chaque prière. »* — « ou : aux gens » est une hésitation du rapporteur
+> — [Al-Bukhari (887)]
 
 ---
 

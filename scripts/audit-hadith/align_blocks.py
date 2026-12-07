@@ -4,6 +4,8 @@ paragraphes entre fr et en). Usage : python3 align_blocks.py <lessons> [préfixe
 import difflib, os, re, sys
 root = sys.argv[1]
 args = [a for a in sys.argv[2:] if not a.startswith('--')]
+# Ligne de traduction en italique sous un texte arabe : absente de la version arabe.
+TR = re.compile(r'^>\s*\*[«“"]')
 FMT = re.compile(r'^#### (?:Texte|Traduction|Arabic|English Translation|Translation|النص العربي|French)', re.I)
 def parts(s):
     s = s.split('export const content = `', 1)[-1]
@@ -14,7 +16,7 @@ def parts(s):
         L = [l for l in body.split('\n') if l.strip() and l.strip() != '---' and not re.match(r'^\|[-| :]+\|$', l.strip())]
         inv = bool(re.match(r'^#{2,3} (?:🤲|🔷|🙏)', h.group(0)))
         c = dict(tab=sum(l.startswith('|') for l in L), lst=sum(bool(re.match(r'^\s*(?:[-*]|\d+\.)\s', l)) for l in L),
-                 q=sum(l.startswith('>') and len(l.strip()) > 2 and not (inv and ('📖' in l or '🔢' in l)) for l in L),
+                 q=sum(l.startswith('>') and len(l.strip()) > 2 and not (inv and ('📖' in l or '🔢' in l)) and not TR.match(l) for l in L),
                  p=0 if inv else sum(not re.match(r'^\s*(?:[-*>|]|\d+\.)', l) for l in L))
         em = re.match(r'^#+ ([^A-Za-z؀-ۿÀ-ɏ«“"(]*)', h.group(0)).group(1).strip()
         out.append(((len(h.group(0).split(' ')[0]), {'📿': '📖'}.get(em, em)), h.group(0)[:64], c))

@@ -124,6 +124,7 @@ L'**I'tikaf** est la retraite spirituelle dans une mosquée avec l'intention de 
 | Islam | Obligatoire |
 | Raison | Obligatoire |
 | Intention | Obligatoire |
+| Jeûne | 🟡 Obligatoire chez les malikites : « pas d'I'tikaf sans jeûne » (Mālik, Al-Muwaṭṭa' 19, 4) |
 | Mosquée | Préférablement où se fait la Jumu'a |
 | Durée minimum | Un jour et une nuit |
 
@@ -193,10 +194,9 @@ L'**I'tikaf** est la retraite spirituelle dans une mosquée avec l'intention de 
 | Erreur | Correction |
 |--------|------------|
 | Se focaliser uniquement sur la 27ème nuit | Chercher dans toutes les nuits impaires |
-| Penser que l'I'tikaf nécessite le jeûne | Le jeûne n'est pas une condition |
+| Croire qu'aucune école n'exige le jeûne pour l'I'tikaf | 🟡 Chez les malikites, pas d'I'tikaf sans jeûne (Al-Muwaṭṭa' 19, 4) |
 | Sortir fréquemment de la mosquée | Minimiser les sorties au strict nécessaire |
 | Passer l'I'tikaf sur le téléphone | Se consacrer à l'adoration |
-| Négliger le du'a de Laylat al-Qadr | C'est l'invocation enseignée par le Prophète ﷺ |
 
 ---
 
@@ -207,7 +207,7 @@ L'**I'tikaf** est la retraite spirituelle dans une mosquée avec l'intention de 
 | Comment savoir si j'ai vécu Laylat al-Qadr ? | Vous ne le saurez peut-être pas. L'important est de l'avoir cherchée avec foi et espérance |
 | Puis-je faire l'I'tikaf un seul jour ? | 🟡 Malikites : durée minimale = 1 jour + 1 nuit. Moins est récompensé mais pas l'I'tikaf complet |
 | Une femme peut-elle faire l'I'tikaf chez elle ? | Hanafites : de préférence dans le coin de prière de sa maison. 🟡 Malikites, shafiites et hanbalites : à la mosquée |
-| Que dire pendant Laylat al-Qadr ? | Multiplier les invocations, la prière et la demande de pardon. L'invocation « Allāhumma innaka 'afuwwun… » (at-Tirmidhī 3513) a une chaîne discutée |
+| Que dire pendant Laylat al-Qadr ? | Multiplier les invocations, la prière et la demande de pardon |
 
 ---
 
@@ -312,7 +312,7 @@ Important à comprendre :
 - On ne les remarque qu'**après** la nuit (le matin)
 - L'essentiel n'est pas de savoir, mais d'avoir adoré
 
-> 💡 **Règle :** Même si Omar a observé ces signes, il ne peut pas être **certain** que c'était Laylat al-Qadr. L'important est qu'il a adoré Allah cette nuit-là avec foi et espérance. Le hadith dit : « Celui qui la passe en prière avec foi et espérance... » — pas « celui qui la reconnaît ».
+> 💡 **Règle :** Même si Omar a observé ces signes, il ne peut pas être **certain** que c'était Laylat al-Qadr. L'important est qu'il a adoré Allah cette nuit-là avec foi et espérance. Le hadith dit : « Celui qui la passe en prière avec foi et espérance... » (al-Bukhārī 1901, Muslim 760) — pas « celui qui la reconnaît ».
 
 </details>
 
@@ -399,7 +399,7 @@ Pour Fatima :
 
 | Phase | Actions |
 |-------|--------|
-| **Les 10 dernières nuits** | Planifiez • Veillez les nuits impaires (21, 23, 25, 27, 29) • Mémorisez le du'a • Multipliez dhikr et Coran |
+| **Les 10 dernières nuits** | Planifiez • Veillez les nuits impaires (21, 23, 25, 27, 29) • Multipliez invocations, dhikr et Coran |
 | **I'tikaf** | Envisagez même partiel si 10 jours impossibles |
 
 ---
