@@ -6,21 +6,21 @@
 
 export const content = `# 📜 لا يُؤْمِنُ أَحَدُكُمْ حَتَّى يُحِبَّ لأَخِيهِ — Aimer pour son Frère
 
-> Ce hadith est le **fondement de la fraternité islamique** et de la solidarité sociale. Il redéfinit les relations humaines à travers le prisme de la foi.
+> Médine, un soir. Un homme affamé arrive chez le Prophète ﷺ, qui fait demander chez ses épouses : elles n'ont que de l'eau. *« Qui accueille cet homme ce soir ? »* Un Ansārī se lève. Chez lui, sa femme lui dit : *« Nous n'avons que le repas des enfants. »* Ils couchent les enfants sans dîner, servent le repas à l'invité, puis **éteignent la lampe** et font semblant de manger avec lui. Le couple passe la nuit le ventre vide. Le matin, le Prophète ﷺ leur dit : *« Allah a ri cette nuit, ou s'est émerveillé, de ce que vous avez fait. »* Et Allah fait descendre : *« et qui [les] préfèrent à eux-mêmes, même s'il y a pénurie chez eux »* (al-Bukhārī 3798). Ce couple a dépassé le hadith de cette leçon.
 
 ---
 
 ## 📌 Texte du Hadith (متن الحديث)
 
-### 🔷 Texte Arabe avec Tashkil
+### 🔷 Texte Arabe
 
 عَنْ **أَنَسِ بْنِ مَالِكٍ** رَضِيَ اللهُ عَنْهُ عَنِ النَّبِيِّ ﷺ قَالَ:
 
-**« لَا يُؤْمِنُ أَحَدُكُمْ حَتَّى يُحِبَّ لِأَخِيهِ مَا يُحِبُّ لِنَفْسِهِ »**
+**« لاَ يُؤْمِنُ أَحَدُكُمْ حَتَّى يُحِبَّ لأَخِيهِ مَا يُحِبُّ لِنَفْسِهِ »**
 
 ### 🔷 Traduction Française
 
-D'après **Anas ibn Malik** — qu'Allah l'agrée — : Le Prophète ﷺ a dit :
+D'après **Anas ibn Mālik** — qu'Allah l'agrée — : Le Prophète ﷺ a dit :
 
 **« Aucun d'entre vous n'aura la foi [complète] jusqu'à ce qu'il aime pour son frère ce qu'il aime pour lui-même. »**
 
@@ -35,7 +35,7 @@ D'après **Anas ibn Malik** — qu'Allah l'agrée — : Le Prophète ﷺ a dit :
 | **Sunan An-Nasa'i** | 5017 | ✅ Sahih |
 | **Sunan Ibn Majah** | 66 | ✅ Sahih |
 
-> 💡 Ce hadith fait partie des **40 Hadiths d'An-Nawawi** (hadith n°13), et Al-Bukhari l'a placé au début de son Sahih dans le « Livre de la Foi ».
+> 💡 Deux précisions viennent des autres versions. Chez Muslim, le rapporteur hésite : *« pour son frère, ou pour son voisin »*. Chez an-Nasā'ī, le hadith se termine par **« … ce qu'il aime pour lui-même, comme bien (مِنَ الْخَيْرِ) »** : il s'agit du **bien**, pas de n'importe quel désir.
 
 ---
 
@@ -43,20 +43,18 @@ D'après **Anas ibn Malik** — qu'Allah l'agrée — : Le Prophète ﷺ a dit :
 
 ### 📌 Paroles des Savants
 
-| Savant | Citation |
-|--------|----------|
-| **Imam An-Nawawi** رحمه الله | *« Ce hadith établit un fondement immense dans les relations entre musulmans. »* — *Sharh Sahih Muslim* |
-| **Ibn Rajab Al-Hanbali** رحمه الله | *« Ce hadith est un principe de base de l'Islam et une caractéristique essentielle du croyant. »* — *Jami' Al-'Ulum wal-Hikam* |
-| **Ibn Hajar Al-'Asqalani** رحمه الله | *« La négation de la foi ici signifie la négation de sa perfection, non de son origine. »* — *Fath Al-Bari* |
-| **Al-Qurtubi** رحمه الله | *« C'est un hadith qui résume les droits des musulmans les uns envers les autres. »* — *Al-Mufhim* |
+| Savant | Ce qu'il en dit | Où le lire |
+|--------|-----------------|------------|
+| **Ibn Rajab Al-Hanbali** رحمه الله | *« Parmi les qualités obligatoires de la foi, il y a qu'on aime pour son frère croyant ce qu'on aime pour soi, et qu'on déteste pour lui ce qu'on déteste pour soi ; si cela disparaît, sa foi diminue d'autant. »* | *Jāmi' al-'Ulūm wa-l-Ḥikam* |
+| **Ibn Rajab Al-Hanbali** رحمه الله | *« Tout cela ne vient que d'un cœur parfaitement pur de rancune, de tromperie et d'envie. »* | *Jāmi' al-'Ulūm wa-l-Ḥikam* |
+| **Ibn Hajar Al-'Asqalani** رحمه الله | *« Ce qui est nié, c'est la perfection de la foi. Nier le nom d'une chose pour en nier la perfection est très courant dans la langue, comme quand on dit : "Untel n'est pas un homme." »* | *Fatḥ al-Bārī* |
 
 ### 📌 Pourquoi ce Hadith est-il Fondamental ?
 
-1. **Pilier de la cohésion sociale** : Base de la communauté unie
-2. **Antidote à la jalousie** : Remplace l'envie par la bienveillance
-3. **Perfection de la foi** : La foi n'est pas qu'une croyance, c'est un comportement
-4. **Règle d'or universelle** : Présente dans toutes les traditions éthiques
-5. **Transformation du cœur** : Du « moi » au « nous »
+1. **Pilier de la cohésion sociale** : base de la communauté unie
+2. **Antidote à la jalousie** : il remplace l'envie par la bienveillance
+3. **Perfection de la foi** : la foi n'est pas qu'une croyance, c'est aussi un comportement
+4. **Transformation du cœur** : du « moi » au « nous »
 
 ---
 
@@ -83,15 +81,14 @@ D'après **Anas ibn Malik** — qu'Allah l'agrée — : Le Prophète ﷺ a dit :
 | **حَتَّى** | حرف غاية ونصب | Jusqu'à ce que (cause le subjonctif) |
 | **يُحِبَّ** | فعل مضارع منصوب بحتى | Verbe au subjonctif après حتى |
 
-### 🔎 Subtilité Linguistique
+### 🔎 Subtilité : une foi niée ?
 
-La négation de la foi (**لَا يُؤْمِنُ**) ne signifie pas la mécréance, mais **l'imperfection de la foi**.
+La négation de la foi (**لَا يُؤْمِنُ**) ne signifie pas la mécréance, mais **l'imperfection de la foi**, explique Ibn Ḥajar :
 
-> Les savants distinguent entre :
-> - **نفي أصل الإيمان** : négation de la foi elle-même (kufr)
+> - **نفي أصل الإيمان** : négation de la foi elle-même (ce n'est pas le cas ici)
 > - **نفي كمال الإيمان** : négation de la perfection de la foi (ce hadith)
 
-C'est comme dire « il n'est pas homme » pour signifier « il n'est pas un vrai homme ».
+C'est comme dire « il n'est pas un homme » pour signifier « il n'est pas un vrai homme ».
 
 ---
 
@@ -99,14 +96,15 @@ C'est comme dire « il n'est pas homme » pour signifier « il n'est pas un vrai
 
 ### 🔷 Qui est « le Frère » ?
 
-| Interprétation | Portée | Preuves |
-|----------------|--------|---------|
-| **Le frère musulman** | Sens premier | « إِنَّمَا الْمُؤْمِنُونَ إِخْوَةٌ » |
-| **Tout être humain** | En matière de guidance et de bien | Ibn Rajab, An-Nawawi |
-
-> Le musulman souhaite la guidance pour l'humanité entière, et le bien licite pour tous.
+| Sens | Preuve |
+|------|--------|
+| **Le frère dans la foi** | *« Les croyants ne sont que des frères »* [Al-Hujurat : 10] |
+| **Le voisin** | *« pour son frère, ou pour son voisin »* (Muslim 45) |
+| **Les gens en général** | *« Qu'il se comporte envers les gens comme il aimerait qu'on se comporte envers lui »* (Muslim 1844) |
 
 ### 🔷 Qu'est-ce qu'« Aimer pour son Frère » ?
+
+Ibn Rajab l'explique avec deux hadiths qui se répondent : le croyant **souffre de ce qui fait souffrir** son frère (le hadith du corps), et il **se réjouit de ce qui réjouit** son frère (le hadith de cette leçon).
 
 | Domaine | Ce que tu aimes pour toi | Ce que tu souhaites pour lui |
 |---------|-------------------------|------------------------------|
@@ -117,45 +115,28 @@ C'est comme dire « il n'est pas homme » pour signifier « il n'est pas un vrai
 | **Honneur** | Que ton honneur soit préservé | Que son honneur soit préservé |
 | **Savoir** | Apprendre et comprendre | Qu'il apprenne et comprenne |
 
+### 🔷 Le Prophète ﷺ l'a vécu
+
+Il dit à Abū Dharr : *« Abū Dharr, je te vois faible, et j'aime pour toi ce que j'aime pour moi-même : ne prends jamais le commandement de deux personnes, et ne gère jamais les biens d'un orphelin. »* — Muslim (1826)
+
+> Aimer pour son frère, ce n'est pas toujours lui donner ce qu'il demande : c'est lui vouloir ce qu'on voudrait pour soi à sa place.
+
 ### 🔷 Les Niveaux d'Application
 
 | Niveau | Description | Exemple |
 |--------|-------------|---------|
-| 1️⃣ **Minimum** | Ne pas vouloir de mal | Ne pas jalouser, ne pas nuire |
-| 2️⃣ **Complet** | Vouloir le bien activement | Faire du'a, aider, conseiller |
-| 3️⃣ **Supérieur (Ithar)** | Préférer l'autre à soi | Donner ce dont tu as besoin |
+| 1️⃣ **Minimum** | Ne pas lui vouloir de mal | Ne pas jalouser, ne pas nuire |
+| 2️⃣ **Complet** | Lui vouloir le bien activement | Invoquer pour lui, l'aider, le conseiller |
+| 3️⃣ **Supérieur (Īthār)** | Le préférer à soi | L'Ansārī et sa lampe éteinte (al-Bukhārī 3798) |
 
 ### 🔷 Les Leçons Tirées (الفوائد المستنبطة)
 
 | # | Leçon | Explication |
 |---|-------|-------------|
 | 1️⃣ | **La foi est liée au comportement** | Pas seulement des croyances |
-| 2️⃣ | **L'égoïsme diminue la foi** | Le « chacun pour soi » est contraire à l'Islam |
-| 3️⃣ | **L'amour est une obligation** | Pas seulement un sentiment agréable |
-| 4️⃣ | **La communauté avant l'individu** | Vision collective du bien |
-| 5️⃣ | **Le cœur se purifie par l'altruisme** | Traitement de la jalousie et de l'envie |
-
----
-
-## 🕌 Avis des Madhahib (آراء المذاهب)
-
-### Position sur la Fraternité
-
-| Madhab | Position | Référence |
-|--------|----------|-----------|
-| 🟢 **Hanafi** | Aimer pour son frère est obligatoire pour la foi complète | *Al-Bahr Ar-Ra'iq* |
-| 🟡 **Maliki** | C'est un signe de la sincérité de la foi | *Al-Mudawwana* |
-| 🔵 **Shafi'i** | Le manquement à ce devoir est un péché qui diminue la foi | *Al-Majmu'* |
-| 🟣 **Hanbali** | Fait partie des branches obligatoires de la foi | *Al-Mughni* |
-
-### L'Ithar (الإيثار) - Préférer l'Autre
-
-| Niveau | Description | Statut |
-|--------|-------------|--------|
-| **Aimer pour son frère** | Vouloir le même bien | ✅ Obligatoire |
-| **L'Ithar** | Préférer l'autre à soi | ⭐ Recommandé (mustahabb) |
-
-> **﴿ وَيُؤْثِرُونَ عَلَىٰ أَنفُسِهِمْ وَلَوْ كَانَ بِهِمْ خَصَاصَةٌ ﴾** [Al-Hashr: 9]
+| 2️⃣ | **L'égoïsme diminue la foi** | Selon Ibn Rajab, c'est une qualité obligatoire de la foi |
+| 3️⃣ | **Un cœur pur** | Ce hadith suppose un cœur libre de rancune et d'envie |
+| 4️⃣ | **Le bien seulement** | « … comme bien » : pas le péché que l'on aime |
 
 ---
 
@@ -171,45 +152,45 @@ C'est comme dire « il n'est pas homme » pour signifier « il n'est pas un vrai
 >
 > — **[Al-Hujurat : 10]**
 
-#### 2. L'Ithar des Ansars
+#### 2. L'Īthār des Ansār
 
 > **﴿ وَيُؤْثِرُونَ عَلَىٰ أَنفُسِهِمْ وَلَوْ كَانَ بِهِمْ خَصَاصَةٌ ﴾**
 >
-> *« Ils préfèrent [les autres] à eux-mêmes, même s'ils sont dans le besoin. »*
+> *« et qui [les] préfèrent à eux-mêmes, même s'il y a pénurie chez eux. »*
 >
 > — **[Al-Hashr : 9]**
 
-#### 3. Ne pas se jalouser
+#### 3. Ne pas convoiter
 
 > **﴿ وَلَا تَتَمَنَّوْا مَا فَضَّلَ اللَّهُ بِهِ بَعْضَكُمْ عَلَىٰ بَعْضٍ ﴾**
 >
-> *« Et ne convoitez pas ce par quoi Allah a favorisé certains d'entre vous par rapport à d'autres. »*
+> *« Ne convoitez pas ce qu'Allah a attribué aux uns d'entre vous plus qu'aux autres. »*
 >
-> — **[An-Nisa : 32]**
+> — **[An-Nisa' : 32]**
 
 ### De la Sunna (من السنة)
 
 #### Le corps unique
 
-> **« مَثَلُ الْمُؤْمِنِينَ فِي تَوَادِّهِمْ وَتَرَاحُمِهِمْ وَتَعَاطُفِهِمْ مَثَلُ الْجَسَدِ، إِذَا اشْتَكَى مِنْهُ عُضْوٌ تَدَاعَى لَهُ سَائِرُ الْجَسَدِ بِالسَّهَرِ وَالْحُمَّى »**
+> **« مَثَلُ الْمُؤْمِنِينَ فِي تَوَادِّهِمْ وَتَرَاحُمِهِمْ وَتَعَاطُفِهِمْ مَثَلُ الْجَسَدِ إِذَا اشْتَكَى مِنْهُ عُضْوٌ تَدَاعَى لَهُ سَائِرُ الْجَسَدِ بِالسَّهَرِ وَالْحُمَّى »**
 >
-> *« L'exemple des croyants dans leur amour mutuel, leur miséricorde et leur compassion est celui d'un seul corps : si un membre souffre, tout le corps répond par l'insomnie et la fièvre. »*
+> *« Les croyants, dans leur affection, leur miséricorde et leur compassion mutuelles, sont comme un seul corps : si un membre souffre, tout le reste du corps partage son insomnie et sa fièvre. »*
 >
 > — **[Al-Bukhari (6011) et Muslim (2586)]**
 
-#### Les deux mains
+#### La construction
 
-> **« الْمُؤْمِنُ لِلْمُؤْمِنِ كَالْبُنْيَانِ يَشُدُّ بَعْضُهُ بَعْضًا »**
+> **« إِنَّ الْمُؤْمِنَ لِلْمُؤْمِنِ كَالْبُنْيَانِ، يَشُدُّ بَعْضُهُ بَعْضًا »**
 >
-> *« Le croyant pour le croyant est comme une construction dont les parties se soutiennent mutuellement. »*
+> *« Le croyant est pour le croyant comme un édifice dont les parties se soutiennent les unes les autres. »* Et il entrecroisa ses doigts.
 >
 > — **[Al-Bukhari (481) et Muslim (2585)]**
 
-#### Aimer que ce soit ton frère
+#### Le voisin
 
-> **« وَاللهِ لَا يُؤْمِنُ، وَاللهِ لَا يُؤْمِنُ، وَاللهِ لَا يُؤْمِنُ! قِيلَ: مَنْ يَا رَسُولَ اللهِ؟ قَالَ: الَّذِي لَا يَأْمَنُ جَارُهُ بَوَائِقَهُ »**
+> **« وَاللَّهِ لاَ يُؤْمِنُ، وَاللَّهِ لاَ يُؤْمِنُ، وَاللَّهِ لاَ يُؤْمِنُ »**
 >
-> *« Par Allah il n'a pas la foi ! Par Allah il n'a pas la foi ! Par Allah il n'a pas la foi ! » On dit : « Qui, ô Messager d'Allah ? » Il dit : « Celui dont le voisin ne se sent pas en sécurité de ses méfaits. »*
+> *« Par Allah, il n'a pas la foi ! Par Allah, il n'a pas la foi ! Par Allah, il n'a pas la foi ! »* On demanda : *« Qui, Messager d'Allah ? »* Il dit : *« Celui dont le voisin n'est pas à l'abri de ses méfaits. »*
 >
 > — **[Al-Bukhari (6016)]**
 
@@ -221,10 +202,10 @@ C'est comme dire « il n'est pas homme » pour signifier « il n'est pas un vrai
 
 | Situation | ❌ Égoïsme | ✅ Fraternité |
 |-----------|----------|--------------|
-| **Voir le succès d'un frère sur les réseaux** | Jalousie, commentaire négatif | Faire du'a, féliciter sincèrement |
-| **Avoir une information utile** | Garder pour soi | Partager avec les autres |
-| **Voir quelqu'un dans l'erreur** | Se moquer publiquement | Nassiha en privé |
-| **Promouvoir son projet** | Dénigrer les concurrents | Mentionner les qualités des autres aussi |
+| **Voir le succès d'un frère sur les réseaux** | Jalousie, commentaire négatif | Invoquer pour lui, féliciter sincèrement |
+| **Avoir une information utile** | La garder pour soi | La partager avec les autres |
+| **Voir quelqu'un dans l'erreur** | Se moquer publiquement | Le conseiller en privé |
+| **Promouvoir son projet** | Dénigrer les concurrents | Reconnaître les qualités des autres |
 
 ### 💼 Dans le Travail
 
@@ -233,16 +214,15 @@ C'est comme dire « il n'est pas homme » pour signifier « il n'est pas un vrai
 | **Opportunité d'emploi** | La garder pour soi | Informer un frère en recherche |
 | **Compétences utiles** | Les monopoliser | Former et partager |
 | **Promotion disponible** | Saboter les autres | Recommander le plus méritant |
-| **Erreur d'un collègue** | L'exposer | Le couvrir et l'aider à corriger |
+| **Erreur d'un collègue** | L'exposer | L'aider discrètement à corriger |
 
 ### 🏠 Dans la Communauté
 
 | Situation | ❌ Égoïsme | ✅ Fraternité |
 |-----------|----------|--------------|
-| **Vente d'un bien** | Prix excessif pour un frère | Prix juste, ou moins |
+| **Vente d'un bien** | Cacher un défaut | Vendre ce qu'on accepterait d'acheter |
 | **Mariage** | Refuser de recommander | Faciliter les unions |
-| **Connaissance religieuse** | La garder | Enseigner gratuitement |
-| **Bon voisin déménage** | Indifférence | Tristesse et maintien du lien |
+| **Connaissance religieuse** | La garder | L'enseigner |
 
 ---
 
@@ -252,19 +232,19 @@ C'est comme dire « il n'est pas homme » pour signifier « il n'est pas un vrai
 
 | Erreur | Correction |
 |--------|------------|
-| « Aimer pour lui le péché que j'aime » | Non ! Seulement le bien licite |
-| « Je dois tout donner » | L'équilibre : d'abord toi, puis les autres |
-| « Aimer = approuver » | Tu peux aimer le bien pour quelqu'un sans approuver ses erreurs |
-| « Seulement les musulmans » | Souhaite la guidance pour l'humanité |
+| « Aimer pour lui le péché que j'aime » | Non : « … comme bien » (an-Nasā'ī 5017) |
+| « Aimer = lui donner tout ce qu'il demande » | Le Prophète ﷺ a refusé une charge à Abū Dharr par amour pour lui (Muslim 1826) |
+| « Aimer = approuver » | Tu peux vouloir son bien sans approuver ses erreurs |
 
 ### 🔴 Maladies du Cœur Contraires
 
-| Maladie | Définition | Traitement |
-|---------|------------|------------|
-| **Hasad (حسد)** | Souhaiter que l'autre perde son bienfait | Du'a pour lui, contentement |
-| **Ghibta mauvaise** | Envier sans vouloir son bien | Transformer en émulation positive |
-| **Schadenfreude** | Se réjouir du malheur d'autrui | Empathie, rappel du Jour Dernier |
-| **Égoïsme** | Ne penser qu'à soi | Penser aux autres avant d'agir |
+| Maladie | Définition | Ce qui la soigne |
+|---------|------------|------------------|
+| **L'envie (حسد)** | Ne pas supporter qu'un autre ait un bien, ou te dépasse | Vouloir que les croyants partagent le bien qu'Allah t'a donné (Ibn Rajab) |
+| **La rancune (غِلّ)** | Garder de l'hostilité dans le cœur | L'invocation de Al-Hashr : 10 |
+| **Se réjouir du malheur d'autrui** | Le contraire du « corps unique » | Partager la souffrance du frère (al-Bukhārī 6011) |
+
+> 💡 La seule « envie » permise est le désir d'imiter le bien : *« Pas d'envie, sauf dans deux cas : un homme à qui Allah a donné des biens et qui les dépense dans le vrai, et un homme à qui Allah a donné la sagesse, qui juge par elle et l'enseigne. »* — al-Bukhārī (73)
 
 ---
 
@@ -272,28 +252,21 @@ C'est comme dire « il n'est pas homme » pour signifier « il n'est pas un vrai
 
 ### « Est-ce que ça inclut les non-musulmans ? »
 
-| Aspect | Application |
-|--------|-------------|
-| **La guidance** | ✅ Tu souhaites qu'il soit guidé vers l'Islam |
-| **Le bien licite** | ✅ Tu souhaites qu'il soit en bonne santé, etc. |
-| **Le statut de frère** | Le sens premier est le frère musulman |
+Le mot « frère » vise d'abord le frère dans la foi (Al-Hujurat : 10). Mais le Prophète ﷺ a aussi demandé de se comporter **envers les gens** comme on aimerait qu'on se comporte envers soi (Muslim 1844).
 
 ### « Comment aimer pour lui si je ne l'aime pas lui-même ? »
 
 | Distinction | Explication |
 |-------------|-------------|
-| **Aimer son bien** ≠ **L'aimer lui** | Tu peux souhaiter le bien à quelqu'un sans l'apprécier personnellement |
-| **Obligation** | Aimer son bien est obligatoire |
-| **Recommandé** | L'aimer lui-même pour Allah est recommandé |
+| **Vouloir son bien** ≠ **L'apprécier** | Tu peux souhaiter le bien à quelqu'un sans avoir d'affinité avec lui |
+| **Ce que demande le hadith** | Lui vouloir le bien que tu veux pour toi |
 
 ### « Et si je suis en compétition avec lui ? »
 
 | Principe | Application |
 |----------|-------------|
 | **Compétition saine** | Vouloir réussir sans vouloir qu'il échoue |
-| **Compétition malsaine** | Vouloir réussir EN le faisant échouer |
-
-> **La vraie compétition islamique** : Tu veux gagner ET tu veux qu'il gagne aussi.
+| **Compétition malsaine** | Vouloir réussir en le faisant échouer |
 
 ---
 
@@ -305,12 +278,12 @@ C'est comme dire « il n'est pas homme » pour signifier « il n'est pas un vrai
 
 | Jour | Action |
 |------|--------|
-| **Jour 1** | Fais du'a sincèrement pour 3 personnes (dont une que tu n'apprécies pas) |
+| **Jour 1** | Invoque sincèrement pour 3 personnes (dont une que tu n'apprécies pas) |
 | **Jour 2** | Partage une information utile que tu aurais gardée pour toi |
 | **Jour 3** | Félicite sincèrement quelqu'un pour son succès |
 | **Jour 4** | Recommande quelqu'un pour une opportunité |
 | **Jour 5** | Donne un conseil en privé à quelqu'un dans l'erreur |
-| **Jour 6** | Fais un cadeau sans raison à un frère/sœur |
+| **Jour 6** | Fais un cadeau sans raison à un frère ou une sœur |
 | **Jour 7** | Examine ton cœur : reste-t-il de la jalousie ? |
 
 ### 📝 Test de Fraternité
@@ -326,9 +299,11 @@ Pose-toi ces questions honnêtement :
 
 ### 📝 Invocation
 
-> **اللَّهُمَّ طَهِّرْ قَلْبِي مِنَ الْحَسَدِ، وَاجْعَلْنِي أُحِبُّ لإِخْوَانِي مَا أُحِبُّ لِنَفْسِي**
+> **﴿ رَبَّنَا اغْفِرْ لَنَا وَلِإِخْوَانِنَا الَّذِينَ سَبَقُونَا بِالْإِيمَانِ وَلَا تَجْعَلْ فِي قُلُوبِنَا غِلًّا لِّلَّذِينَ آمَنُوا رَبَّنَا إِنَّكَ رَءُوفٌ رَّحِيمٌ ﴾**
 >
-> *« Ô Allah, purifie mon cœur de l'envie, et fais que j'aime pour mes frères ce que j'aime pour moi-même. »*
+> *« Seigneur, pardonne-nous, ainsi qu'à nos frères qui nous ont précédés dans la foi ; et ne mets dans nos cœurs aucune rancœur pour ceux qui ont cru. Seigneur, Tu es Compatissant et Très Miséricordieux. »*
+>
+> — **[Al-Hashr : 10]**
 
 ---
 
@@ -336,12 +311,11 @@ Pose-toi ces questions honnêtement :
 
 | # | Point Clé |
 |---|-----------|
-| 1️⃣ | La foi complète inclut d'aimer pour son frère ce qu'on aime pour soi |
+| 1️⃣ | La foi complète inclut d'aimer pour son frère le bien qu'on aime pour soi |
 | 2️⃣ | La négation de la foi signifie l'imperfection, pas la mécréance |
-| 3️⃣ | Cela concerne tout le bien : spirituel, matériel, santé, honneur |
-| 4️⃣ | L'Ithar (préférer l'autre) est un niveau supérieur |
-| 5️⃣ | La jalousie est l'opposé de ce hadith |
-| 6️⃣ | La fraternité islamique est active, pas passive |
+| 3️⃣ | Selon Ibn Rajab, c'est une qualité obligatoire de la foi |
+| 4️⃣ | Préférer l'autre à soi (īthār) est un degré supérieur |
+| 5️⃣ | L'envie et la rancune sont le contraire de ce hadith |
 
 ---
 
@@ -349,12 +323,10 @@ Pose-toi ces questions honnêtement :
 
 | Ouvrage | Auteur |
 |---------|--------|
-| **Sahih Al-Bukhari** | Imam Al-Bukhari |
-| **Sahih Muslim** | Imam Muslim |
+| **Sahih Al-Bukhari** — n° 13 | Imam Al-Bukhari |
+| **Sahih Muslim** — n° 45 | Imam Muslim |
 | **Jami' Al-'Ulum wal-Hikam** | Ibn Rajab Al-Hanbali |
 | **Fath Al-Bari** | Ibn Hajar Al-'Asqalani |
-| **Sharh Sahih Muslim** | Imam An-Nawawi |
-| **Al-Mufhim** | Al-Qurtubi |
 
 ---
 
