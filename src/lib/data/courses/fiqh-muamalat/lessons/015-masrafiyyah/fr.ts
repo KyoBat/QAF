@@ -1,495 +1,167 @@
-export const contentFr = `# Les opérations bancaires contemporaines — Jurisprudence des banques islamiques
+export const contentFr = `# 🏦 Les Transactions Bancaires — Ce qu'en a décidé l'Académie du fiqh
+
+> **Cette leçon** rassemble les décisions de l'Académie internationale du fiqh islamique sur les banques : intérêts, comptes, financements, cartes, virements et garanties. Chaque règle est accompagnée de sa résolution.
+
+---
+
+## Première partie : la règle de base
+
+<div class="quote-box">
+
+> **﴿Alors qu'Allah a rendu licite le commerce, et illicite l'intérêt﴾**
+
+[Al-Baqarah : 275]
+
+Jabir رضي الله عنه a dit : **« Le Messager d'Allah ﷺ a maudit celui qui mange l'usure, celui qui la donne, celui qui l'écrit et ses deux témoins, et il a dit : Ils sont égaux. »**
+
+*(Muslim 1598)*
+
+</div>
+
+<div class="quote-box">
+
+**📜 Résolution n° 10, 2ᵉ session (Djeddah, 1985)**
+
+Toute augmentation ou intérêt **sur un prêt dès le début du contrat**, ou **sur une dette échue en contrepartie d'un délai**, est une **usure interdite**.
+
+</div>
+
+---
+
+## Deuxième partie : les comptes bancaires
+
+<div class="quote-box">
+
+**📜 Résolution n° 86, 9ᵉ session (Abou Dhabi, 1995)**
+
+- Les **comptes courants**, dans les banques islamiques comme dans les banques usuraires, sont des **prêts** faits à la banque : elle doit les rendre à la demande.
+- ❌ Les dépôts **qui rapportent des intérêts** (comptes courants, dépôts à terme, comptes d'épargne) sont des **prêts usuraires interdits**.
+- ✅ Les dépôts confiés à une banque réellement conforme à la Loi islamique **en contrat d'investissement, contre une part du profit**, sont un capital de **Moudaraba** : la banque **ne peut pas en garantir le capital**.
+
+</div>
+
+---
+
+## Troisième partie : les modes de financement
+
+| Mode | Ce que c'est | Condition essentielle | Résolution |
+|------|--------------|-----------------------|------------|
+| **Murabaha** | La banque achète le bien, puis le revend au client avec une marge, payable à terme | La banque possède et **reçoit réellement** le bien avant de le revendre, et en porte le risque | 40-41 (Koweït, 1988) |
+| **Location puis acquisition** | La banque loue le bien, puis le transfère au client | La vente ou la donation se fait par **un contrat distinct** à la fin, ou par une promesse | 110 (Riyad, 2000) |
+| **Participation dégressive** | Le client rachète progressivement la part de la banque | Rachat **au prix du marché ou au prix convenu le jour de la vente**, frais partagés selon les parts | 136 (Mascate, 2004) |
+| **Istisna'** | La banque fait fabriquer ou construire le bien pour le client | Description précise et délai fixé | 65 (Djeddah, 1992) |
+
+Les leçons 2, 9, 11 et 12 détaillent ces résolutions.
+
+### Le tawarruq
+
+<div class="quote-box">
+
+**📜 Résolution n° 179, 19ᵉ session (Charjah, 2009)**
+
+- ✅ Le **tawarruq des juristes** : acheter une marchandise à terme pour la revendre au comptant, souvent moins cher, **à un autre que le vendeur**, afin d'obtenir des liquidités. Il est permis si les conditions de la vente sont réunies.
+- ❌ Le **tawarruq organisé** : le vendeur (la banque) se charge lui-même de revendre la marchandise pour le client, ou s'entend avec lui pour cela. Il est **interdit**, car c'est un détour pour obtenir de l'argent comptant contre davantage à terme : **c'est de l'usure**.
+
+</div>
+
+---
+
+## Quatrième partie : les cartes bancaires
+
+<div class="quote-box">
+
+**📜 Résolutions n° 108 (Riyad, 2000) et n° 139 (Mascate, 2004)**
+
+- ✅ **Carte adossée au compte** (le paiement est prélevé sur l'argent du titulaire) : permise si ses conditions **ne prévoient pas d'intérêt en cas de retard**. On peut acheter de l'or, de l'argent ou des devises avec elle.
+- ✅ **Carte de crédit sans condition d'intérêt** : permise ; l'émetteur peut prendre des **frais forfaitaires** correspondant au service réel.
+- ❌ **Carte de crédit assortie d'une condition d'intérêt** : interdite, **même si son titulaire est résolu à payer dans la période gratuite**.
+- ❌ On ne peut pas acheter d'or, d'argent ni de devises avec une carte de crédit non adossée au compte.
+- ❌ La carte ne doit pas donner d'avantages interdits, comme une **assurance commerciale**.
+
+</div>
+
+---
+
+## Cinquième partie : les services bancaires
+
+<div class="quote-box">
+
+**📜 Les virements — résolution n° 84 (Abou Dhabi, 1995)**
+
+Un virement dans la même devise est permis, gratuitement ou contre des frais correspondant au service réel. Si le virement est payé dans une autre devise, **le change se fait d'abord**, au taux inscrit sur le reçu, puis le virement.
+
+</div>
+
+<div class="quote-box">
+
+**📜 La lettre de garantie — résolution n° 12 (Djeddah, 1985)**
+
+- ❌ La banque **ne peut pas prendre de rémunération pour la garantie elle-même**, calculée selon son montant et sa durée.
+- ✅ Elle peut prendre des **frais administratifs** d'émission, sans dépasser le prix habituel du service.
+
+</div>
+
+---
+
+## 🎯 Cas pratiques
+
+### Cas 1 : Acheter une voiture à crédit
 
 <div class="scene-box">
 
-**📖 Scène : Dans le bureau du directeur de la banque islamique**
+**Ahmad** hésite entre un prêt auto à intérêt d'une banque conventionnelle et une Murabaha d'une banque islamique.
 
-*Un jeune homme entre dans le bureau du directeur de la banque islamique, l'air perplexe...*
-
-**Le jeune homme :** As-salamu alaykum monsieur... Je suis très confus !
-
-**Le directeur :** Wa alaykum as-salam, je vous en prie. Qu'est-ce qui vous perturbe ?
-
-**Le jeune homme :** Je veux acheter une maison. La banque conventionnelle me donne un prêt à 5% d'intérêt, et vous me proposez une Murabaha avec 7% de profit... N'êtes-vous pas plus chers ?! Et comment pouvez-vous dire que vous êtes halal et eux haram alors que le résultat est le même ?!
-
-**Le directeur :** *(souriant)*
-C'est une question que beaucoup posent... Écoute, mon fils :
-- **La banque conventionnelle** te prête de l'argent et prend des intérêts sur l'argent ← C'est du **riba explicite**
-- **Nous** achetons la maison et en devenons propriétaires, puis nous te la vendons avec profit ← C'est une **vente licite**
-
-**Le jeune homme :** Mais le résultat final est que je paie plus !
-
-**Le directeur :** Le résultat matériel peut être similaire, mais la **réalité du contrat** est complètement différente :
-- Dans le riba : tu paies de l'argent contre de l'argent ← **Interdit par la Sharia**
-- Dans la vente : tu paies de l'argent contre une marchandise ← **Permis par la Sharia**
-
-*Et Allah ne regarde pas seulement le résultat, mais la réalité de la transaction.*
+**Question :** Quelle est la différence ?
 
 </div>
-
----
-
-## Première partie : Comprendre les banques
-
-### Définition de la banque (al-Masraf)
-
-<div class="quote-box">
-
-**📜 Définition technique**
-
-**Linguistiquement :**
-Al-Masraf : vient de **as-Sarf**, qui signifie le change et l'échange.
-
-**Techniquement :**
-> **Institution financière qui accepte les dépôts, fournit le financement et offre divers services financiers.**
-
-</div>
-
-<!-- DIAGRAM:bank-functions -->
-
----
-
-### La différence fondamentale : Banques conventionnelles vs Islamiques
-
-<div class="quote-box">
-
-**📜 Avertissement prophétique**
-
-> Le Prophète ﷺ a dit : **"Allah a maudit celui qui consomme le riba, celui qui le paie, celui qui l'écrit et les témoins"**
->
-> [Rapporté par Muslim]
-
-Les banques conventionnelles sont basées sur le **riba**, tandis que les banques islamiques sont basées sur **la vente et le partenariat**.
-
-</div>
-
-<!-- DIAGRAM:banks-comparison -->
-
----
-
-## Deuxième partie : Les modes de financement islamique
-
-<div class="scene-box">
-
-**📖 Scène : Un cercle d'étude à la mosquée**
-
-**L'étudiant :** Ô Cheikh, comment les banques islamiques financent-elles si elles ne prêtent pas avec intérêt ?
-
-**Le Cheikh :** Excellente question ! Les banques islamiques ne prêtent pas, elles **font du commerce**.
-
-**L'étudiant :** Comment ça ?
-
-**Le Cheikh :** Au lieu de te donner de l'argent que tu rends avec un surplus, **j'achète la marchandise et je te la vends avec profit**.
-
-**L'étudiant :** Mais au final je paie plus !
-
-**Le Cheikh :** Oui, mais la différence est dans **la réalité du contrat** :
-- **Le prêt avec intérêt** = argent contre argent ← riba interdit
-- **La vente avec profit** = marchandise contre argent ← commerce licite
-
-*Allah dit : ﴾Allah a rendu licite le commerce et a interdit le riba﴿*
-
-</div>
-
----
-
-### Premier mode : La Murabaha avec ordre d'achat
-
-<div class="quote-box">
-
-**📜 Définition de la Murabaha**
-
-> **Le client demande à la banque d'acheter une marchandise spécifique, et s'engage à l'acheter d'elle avec un profit connu.**
->
-> C'est-à-dire : Je demande à la banque ← La banque achète et devient propriétaire ← Elle me vend avec profit
-
-</div>
-
-<!-- DIAGRAM:murabaha-steps -->
-
-#### Conditions de validité de la Murabaha
-
-<!-- DIAGRAM:murabaha-conditions -->
-
-#### Ce qui est interdit dans la Murabaha
-
-<!-- DIAGRAM:murabaha-prohibitions -->
-
----
-
-### Deuxième mode : L'Ijara Muntahiya bi at-Tamlik (Location-acquisition)
-
-<div class="quote-box">
-
-**📜 Définition**
-
-> **Contrat de location où le bailleur s'engage à transférer la propriété du bien au locataire à la fin de la période, ou lui donne le choix.**
->
-> C'est-à-dire : Je loue maintenant ← Je paie les loyers ← Je deviens propriétaire à la fin
-
-</div>
-
-<!-- DIAGRAM:ijara-muntahiya -->
-
-#### Conditions de validité de la location-acquisition
-
-<!-- DIAGRAM:ijara-conditions -->
-
----
-
-### Troisième mode : La Musharaka Mutanaqisa (Partenariat dégressif)
-
-<div class="quote-box">
-
-**📜 Définition**
-
-> **Partenariat entre la banque et le client sur un actif spécifique, où le client rachète progressivement la part de la banque jusqu'à posséder l'actif en totalité.**
-
-</div>
-
-<!-- DIAGRAM:musharaka-mutanaqisa -->
-
-#### Conditions de validité du partenariat dégressif
-
-<!-- DIAGRAM:musharaka-conditions -->
-
----
-
-### Quatrième mode : L'Istisna' bancaire
-
-<!-- DIAGRAM:istisna-banking -->
-
----
-
-## Troisième partie : Les comptes bancaires
-
-### Premièrement : Le compte courant
-
-<div class="quote-box">
-
-**📜 Définition**
-
-> **Dépôt à vue, que le client peut retirer à tout moment sans préavis.**
-
-**Qualification juridique :**
-- **Prêt** du client à la banque
-- La banque **garantit** le remboursement sur demande
-- **Interdit** de payer des intérêts dessus
-
-</div>
-
-<!-- DIAGRAM:current-account -->
-
----
-
-### Deuxièmement : Le compte d'investissement
-
-<div class="quote-box">
-
-**📜 Définition**
-
-> **Dépôt d'investissement que la banque investit par contrat de Mudaraba.**
-
-**Qualification juridique :**
-- Le client = **le propriétaire du capital (Rabb al-Mal)**
-- La banque = **le gestionnaire (Mudarib)**
-- Profit selon l'accord, perte sur le capital
-
-</div>
-
-<!-- DIAGRAM:investment-account -->
-
-#### Conditions de validité du compte d'investissement
-
-<!-- DIAGRAM:investment-account-conditions -->
-
----
-
-### Troisièmement : Le compte d'épargne
-
-<!-- DIAGRAM:savings-account -->
-
----
-
-## Quatrième partie : Les cartes bancaires
-
-### Premièrement : La carte de retrait (ATM)
-
-<!-- DIAGRAM:atm-card -->
-
----
-
-### Deuxièmement : La carte de débit (Debit Card)
-
-<!-- DIAGRAM:debit-card -->
-
----
-
-### Troisièmement : La carte de crédit (Credit Card)
-
-<div class="scene-box">
-
-**📖 Scène : Consultation sur la carte Visa**
-
-**Le demandeur :** Ô Cheikh, j'ai une carte Visa d'une banque conventionnelle. Je l'utilise et je paie le montant total avant la fin du mois, donc je ne paie pas d'intérêts. Quel est le statut ?
-
-**Le Cheikh :** Cette question fait l'objet de divergence parmi les savants...
-
-**Le demandeur :** Quelle est-elle ?
-
-**Le Cheikh :**
-- **Ceux qui interdisent** disent : Le contrat contient la clause d'intérêt en cas de retard, c'est donc un contrat usuraire
-- **Ceux qui permettent** disent : Si tu t'engages à payer intégralement et ne paies pas d'intérêts effectivement, il n'y a pas de mal
-
-**⚠️ L'avis prépondérant selon la plupart des Académies du Fiqh :** L'interdiction des cartes de banques conventionnelles même avec l'engagement de payer intégralement, car le contrat contient une clause usuraire.
-
-**Le demandeur :** Que me conseillez-vous ?
-
-**Le Cheikh :** **Le plus prudent** est d'utiliser les cartes des banques islamiques, qui prennent des frais fixes au lieu d'intérêts.
-
-</div>
-
-<!-- DIAGRAM:credit-card-types -->
-
----
-
-## Cinquième partie : Les services bancaires
-
-### Premièrement : Les virements
-
-<!-- DIAGRAM:money-transfers -->
-
----
-
-### Deuxièmement : Les lettres de garantie
-
-<div class="quote-box">
-
-**📜 Définition**
-
-> **Engagement écrit de la banque à payer un montant déterminé au bénéficiaire sur demande.**
->
-> Qualification juridique : **Kafala (garantie)**, et la banque est **garante**.
-
-</div>
-
-<!-- DIAGRAM:letter-of-guarantee -->
-
----
-
-### Troisièmement : Les crédits documentaires
-
-<!-- DIAGRAM:documentary-credit -->
-
----
-
-## Sixième partie : Les interdictions en finance islamique
-
-<div class="quote-box">
-
-**📜 La menace sévère**
-
-> Allah dit : ﴾Ceux qui consomment le riba ne se lèvent que comme se lève celui que le toucher de Satan a frappé de folie﴿
->
-> [Al-Baqara: 275]
-
-Et le Prophète ﷺ a dit : **"Le riba comporte 73 portes, la moindre équivaut à ce qu'un homme épouse sa propre mère"**
-
-</div>
-
-<!-- DIAGRAM:banking-prohibitions -->
-
----
-
-## Critères de choix d'une banque islamique
-
-<!-- DIAGRAM:islamic-bank-criteria -->
-
----
-
-## 📖 Récits des Salafs
-
-<div class="scene-box">
-
-**📖 La position de Sheikh al-Islam Ibn Taymiyya sur le change**
-
-*On a demandé à Sheikh al-Islam Ibn Taymiyya رحمه الله au sujet des changeurs qui prêtent aux gens avec surplus...*
-
-**Ibn Taymiyya رحمه الله :**
-> C'est le **riba** sur l'interdiction duquel la Oumma s'est accordée, et c'est parmi les **plus grands péchés**. Le Prophète ﷺ a maudit celui qui consomme le riba, celui qui le donne, celui qui l'écrit et ses témoins.
-
-Puis il a dit رحمه الله :
-> Quant à celui qui prête un **prêt bienveillant** sans condition de surplus, c'est parmi les **meilleures œuvres**, et il a une grande récompense auprès d'Allah.
-
-**La leçon :** La différence fondamentale entre le prêt bienveillant et le riba est **le surplus conditionné**.
-
-</div>
-
----
-
-<div class="scene-box">
-
-**📖 Le début des banques islamiques - Une histoire inspirante**
-
-*En 1963, dans le village de Mit Ghamr en Égypte...*
-
-**Dr. Ahmad An-Najjar** (fondateur de la première expérience bancaire islamique) :
-> J'ai vu les **paysans** ayant besoin de financement pour acheter des semences et des machines, et ils ne trouvaient que le **riba**.
->
-> Je me suis dit : Pourquoi ne pas créer une banque qui finance par la **Mudaraba et la Musharaka** ?
-
-**Le narrateur :**
-L'expérience a réussi et s'est répandue dans le monde musulman. Aujourd'hui, le volume de la finance islamique **dépasse 3 000 milliards de dollars**.
-
-**La leçon :** Les alternatives islamiques sont **possibles et réussies**, mais elles nécessitent volonté et créativité.
-
-</div>
-
----
-
-<div class="scene-box">
-
-**📖 La décision de l'Académie Internationale de Fiqh Islamique**
-
-*En 1986, l'Académie Internationale de Fiqh Islamique a rendu sa décision historique...*
-
-**Texte de la décision :**
-> Tout surplus ou intérêt sur une dette échue que le débiteur ne peut rembourser en échange de son report, ainsi que le surplus ou l'intérêt sur le prêt depuis le début du contrat, **ces deux formes sont du riba interdit par la Sharia**.
-
-**La leçon :** La fatwa collective des savants est claire sur l'interdiction des intérêts bancaires.
-
-</div>
-
----
-
-## 🎯 Cas contemporains
-
-### Premier cas : Ouvrir un compte dans une banque conventionnelle
-
-<div class="case-box">
-
-**🏦 Cas : Pas de banque islamique dans mon pays**
-
-**Question :**
-Il n'y a pas de banque islamique dans mon pays. Est-il permis d'ouvrir un compte dans une banque conventionnelle ?
 
 **Réponse :**
-- Compte courant sans intérêts ← ✅ **Permis par nécessité**
-- Compte épargne avec intérêts ← ❌ **Interdit**
-- Intérêts accumulés ← **Doivent être éliminés**
-
-**Comment éliminer les intérêts :**
-- Aux pauvres et nécessiteux
-- Aux hôpitaux et écoles
-
-⚠️ **Attention :** Ce n'est pas compté comme aumône, mais élimination d'argent illicite
-
-</div>
+- ❌ Le prêt auto à intérêt est un prêt avec une augmentation stipulée : **usure interdite** (résolution n° 10).
+- ✅ La Murabaha est permise si la banque **achète et reçoit réellement** la voiture, en porte le risque, puis la revend au client (résolution n° 40-41).
 
 ---
 
-### Deuxième cas : Acheter une voiture à crédit
+### Cas 2 : Le tawarruq bancaire
 
-<div class="case-box">
+<div class="scene-box">
 
-**🚗 Cas : Comparaison entre banque conventionnelle et islamique**
+**Sara** a besoin de 10 000 € en liquide. Sa banque lui « vend » à terme des métaux pour 11 000 €, puis **les revend elle-même pour son compte** et lui verse 10 000 €.
 
-**Question :**
-Je veux acheter une voiture :
-- Banque conventionnelle : prêt à 5% d'intérêt
-- Banque islamique : Murabaha avec 7% de profit
-Laquelle choisir ?
-
-**Réponse :**
-✅ **La banque islamique même si plus chère !**
-
-| Murabaha islamique | Prêt usuraire |
-|-------------------|---------------|
-| Contrat de vente, prix fixe | Contrat de prêt avec intérêt |
-| Pas de surplus pour retard | Les intérêts s'accumulent |
-| La banque possède la voiture | La banque prête de l'argent |
-| ✅ Halal | ❌ Catégoriquement haram |
-
-⚠️ **Vérifiez :** La banque possède la voiture avant de vous la vendre
+**Question :** Est-ce permis ?
 
 </div>
+
+**Réponse :** ❌ C'est le **tawarruq organisé**, interdit par la résolution n° 179 : de l'argent comptant contre davantage à terme, par un détour.
 
 ---
 
-### Troisième cas : Investir dans les fonds de la banque
+### Cas 3 : Le compte d'investissement
 
-<div class="case-box">
+<div class="scene-box">
 
-**📊 Cas : Fonds d'investissement de la banque islamique**
+**Youssef** place ses économies sur un compte d'investissement d'une banque islamique qui lui **garantit son capital** et un rendement de 3 %.
 
-**Question :**
-La banque islamique propose des fonds d'investissement. Leurs profits sont-ils halal ?
-
-**Réponse :**
-✅ **Halal si les conditions sont remplies :**
-
-- ☑️ **Supervision shariatique :** Comité shariatique supervisant les investissements
-- ☑️ **Investissement halal :** Fonds investis dans des projets licites
-- ☑️ **Pas de garantie du capital :** Profits et pertes partagés
-- ☑️ **Purification :** Si revenu illicite, il est donné en charité
-
-💡 **Conseil :** Demandez le rapport annuel du comité shariatique pour vérifier
+**Question :** Est-ce conforme ?
 
 </div>
+
+**Réponse :** ❌ Dans un compte d'investissement, la banque est gérant de Moudaraba : elle **ne peut pas garantir le capital** (résolution n° 86), ni un profit calculé en pourcentage du capital (résolution n° 30). Il faut demander à la banque la nature réelle du contrat.
 
 ---
 
-### Quatrième cas : Le Tawarruq bancaire
+## Résumé de la leçon
 
-<div class="case-box">
-
-**💰 Cas : Besoin de liquidités**
-
-**Question :**
-J'ai besoin de liquidités. La banque achète des métaux de la bourse puis me les vend à tempérament, puis me mandate pour les revendre immédiatement. Quel est le jugement ?
-
-**Réponse :**
-⚠️ **Désaccord entre les juristes :**
-
-| Position | Avis |
-|----------|------|
-| ❌ **Académie Internationale de Fiqh (2009)** | A interdit le tawarruq organisé |
-| ✅ Certains comités shariatiques | L'ont permis sous conditions |
-
-**Conditions pour ceux qui le permettent :**
-1. La banque prend possession (réelle ou légale)
-2. La banque ne revend pas à celui de qui elle a acheté
-3. La marchandise doit être réelle, pas fictive
-
-</div>
-
----
-
-### Cinquième cas : Prêt usuraire pour voiture "par nécessité"
-
-<div class="case-box">
-
-**🚗 Cas : Pas de financement islamique disponible**
-
-**Question :**
-J'ai besoin d'une voiture pour le travail et il n'y a pas de banque islamique. Est-il permis de prendre un prêt usuraire par nécessité ?
-
-**Réponse :**
-❌ **Principe : Le prêt usuraire est interdit**
-
-- **Nécessité légale** = Ce qui préserve la vie
-- **Voiture pour le travail** = Besoin, pas une nécessité au sens légal
-
-**Alternatives :**
-- Épargner jusqu'à l'achat au comptant
-- Acheter une voiture d'occasion moins chère
-- Louer au lieu d'acheter
-- Prêt sans intérêt de la famille ou des amis
-- Chercher une banque islamique dans une ville voisine
-
-💡 **Règle :** "La difficulté ne rend pas licite ce qui est catégoriquement interdit"
-
-</div>
+| Sujet | Règle | Résolution |
+|-------|-------|------------|
+| **Intérêts** | Usure interdite | 10 |
+| **Comptes** | Pas de dépôts à intérêt ; compte d'investissement = Moudaraba sans capital garanti | 86 |
+| **Murabaha** | Possession réelle et risque avant la revente | 40-41 |
+| **Location-acquisition** | Deux contrats séparés | 110 |
+| **Participation dégressive** | Rachat au prix du jour | 136 |
+| **Tawarruq organisé** | Interdit | 179 |
+| **Cartes** | Pas de condition d'intérêt | 108, 139 |
+| **Virements** | Change d'abord, puis virement | 84 |
+| **Lettre de garantie** | Frais administratifs seulement | 12 |
 
 ---
 
@@ -497,42 +169,12 @@ J'ai besoin d'une voiture pour le travail et il n'y a pas de banque islamique. E
 
 <div class="quote-box">
 
-**📜 Question de réflexion**
+> **﴿O les croyants ! Craignez Allah ; et renoncez au reliquat de l'intérêt usuraire, si vous êtes croyants﴾**
 
-> Allah dit : ﴾Ô vous qui avez cru ! Craignez Allah et renoncez à ce qui reste du riba si vous êtes croyants ۝ Si vous ne le faites pas, alors recevez l'annonce d'une guerre de la part d'Allah et de Son Messager﴿
->
-> [Al-Baqara: 278-279]
-
-**Réfléchissez :**
-
-1️⃣ Pourquoi la punition du consommateur de riba est-elle si sévère ?
-
-2️⃣ Comment les transactions usuraires affectent-elles l'individu et la société ?
-
-3️⃣ Quel est le rôle du musulman dans le soutien et le développement des alternatives islamiques ?
-
-**Rappelez-vous :**
-> Le Prophète ﷺ a dit : "Le riba comporte 73 portes, la moindre équivaut à ce qu'un homme épouse sa propre mère"
->
-> Banaliser les transactions usuraires "par nécessité" sans chercher d'alternatives est une négligence grave.
-
-**Que pouvez-vous faire ?**
-- Soutenez les banques islamiques en traitant avec elles
-- Diffusez la connaissance des alternatives conformes
-- Demandez la création d'institutions financières islamiques dans votre pays
-- Enseignez à vos enfants la différence entre le licite et l'illicite dans l'argent
+[Al-Baqarah : 278]
 
 </div>
 
 ---
 
-## Résumé de la leçon
-
-<!-- DIAGRAM:masrafiyyah-summary -->
-
-<!-- DIAGRAM:banking-principles -->
-
----
-
-*Rabbi Zidni 'Ilman — Seigneur, augmente ma connaissance*
-`;
+**Ô Seigneur, augmente ma science !** 📖`;

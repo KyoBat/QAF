@@ -2,79 +2,53 @@ export const contentFr = `# 💰 Introduction au Fiqh des Transactions — La sc
 
 <div class="scene-box">
 
-**📖 Scène d'ouverture : Au marché de Médine**
+**📖 'Abd ar-Rahman ibn 'Awf au marché de Médine**
 
-*Marché de Banu Qaynuqa'. Le soleil se lève sur Médine la Lumineuse. Un homme au visage étranger entre au marché pour la première fois...*
+*'Abd ar-Rahman ibn 'Awf رضي الله عنه arriva à Médine. Le Prophète ﷺ en fit le frère de Sa'd ibn ar-Rabi' l'Ansari, un homme aisé.*
 
-*C'est **'Abd ar-Rahman ibn 'Awf** رضي الله عنه, l'émigré qui a laissé toute sa fortune à La Mecque.*
+**Sa'd :** « Je partage mes biens avec toi en deux moitiés, et je te marie. »
 
-*Ce jour-là, son frère en islam **Sa'd ibn ar-Rabi'** l'Ansari lui proposa :*
+**'Abd ar-Rahman :** « Qu'Allah te bénisse dans ta famille et tes biens… **Indiquez-moi le marché.** »
 
-**Sa'd :** « Mon frère, je suis l'un des plus riches de Médine. Prends la moitié de mes biens ! Et j'ai deux épouses : regarde laquelle te plaît, je la répudie pour que tu l'épouses ! »
+*Il ne revint pas avant d'avoir gagné du fromage séché et du beurre. Peu après, il vint avec une trace de parfum jaune.*
 
-*'Abd ar-Rahman resta silencieux un instant... puis dit avec la dignité du croyant :*
+**Le Prophète ﷺ :** « Qu'y a-t-il ? »
 
-**'Abd ar-Rahman :** « Qu'Allah bénisse ta famille et tes biens... **Montrez-moi le chemin du marché.** »
+**'Abd ar-Rahman :** « Ô Messager d'Allah, j'ai épousé une femme des Ansar. »
 
-*Il alla au marché... et commença à commercer...*
+**Le Prophète ﷺ :** « Que lui as-tu donné ? »
 
-*Quelques jours plus tard, le Prophète ﷺ le vit avec des traces de parfum jaune (le parfum de la mariée)...*
+**'Abd ar-Rahman :** « Un noyau d'or, ou le poids d'un noyau d'or. »
 
-**Le Prophète ﷺ :** « Mahyam ô 'Abd ar-Rahman ? » *(Que s'est-il passé ?)*
-
-**'Abd ar-Rahman :** « Je me suis marié, ô Messager d'Allah ! »
-
-**Le Prophète ﷺ :** « Quelle dot lui as-tu donnée ? »
-
-**'Abd ar-Rahman :** « Un noyau d'or. »
-
-*(Sahih al-Bukhari 3781)*
-
-*De zéro... au mariage en quelques jours... jusqu'à devenir l'un des dix hommes les plus riches de l'histoire islamique !*
-
-*Comment ? **Par le fiqh des transactions licites.***
+**Le Prophète ﷺ :** « Donne un repas de noces, ne serait-ce qu'avec un mouton. »
 
 </div>
 
-> **Cette science** qu'a apprise 'Abd ar-Rahman ibn 'Awf est ce que tu vas apprendre dans ce cours.
+*(Al-Bukhari 2049)*
+
+> **Le marché** où 'Abd ar-Rahman est entré a ses règles : c'est elles que ce cours présente.
 
 ---
 
 ## 📖 Qu'est-ce que les Mu'amalat (Transactions) ?
 
-### Définition linguistique
-
-Mu'amalat : pluriel de **mu'amalah**, du travail ('amal), ce sont les échanges réciproques entre les gens.
-
-### Définition technique
-
-<div class="quote-box">
-
-**📜 Définition des juristes**
-
-> Les règles de la Loi islamique relatives aux transactions financières entre les gens : **vente, achat, location, gage** et autres.
-
-</div>
+**Mu'amalat** est le pluriel de **mu'amala** : les échanges entre les gens. En fiqh, le mot désigne les règles qui encadrent les échanges de biens : vente, location, prêt, gage, association…
 
 ---
 
 ## 🔥 Pourquoi cette science est-elle indispensable ?
 
-### 1️⃣ Parce que tu effectues des transactions chaque jour !
-
-Réfléchis... **Combien de transactions financières effectues-tu quotidiennement ?**
+### 1️⃣ Parce que tu effectues des transactions chaque jour
 
 | Moment | Transaction |
 |--------|-------------|
 | Matin | Achat d'un café ☕ |
 | Midi | Paiement du déjeuner 🍽️ |
-| Après-midi | Virement via téléphone 📱 |
+| Après-midi | Virement depuis ton téléphone 📱 |
 | Soir | Achat en ligne 🛒 |
-| Nuit | Paiement du loyer ou d'une mensualité 🏠 |
+| Fin du mois | Paiement du loyer 🏠 |
 
-**Tout cela, ce sont des transactions !** Connais-tu leur statut juridique ?
-
-### 2️⃣ Parce que le licite et l'illicite sont clairs... pour qui apprend
+### 2️⃣ Parce que le licite et l'illicite se connaissent par l'apprentissage
 
 <div class="quote-box">
 
@@ -82,155 +56,115 @@ Réfléchis... **Combien de transactions financières effectues-tu quotidienneme
 
 Le Messager d'Allah ﷺ a dit :
 
-> **« Le licite est clair et l'illicite est clair. Entre les deux se trouvent des choses ambiguës que beaucoup de gens ne connaissent pas. Celui qui évite les ambiguïtés préserve sa religion et son honneur. »**
+> **« Le licite est clair et l'illicite est clair. Entre les deux se trouvent des choses ambiguës que beaucoup de gens ne connaissent pas. Celui qui se garde des choses ambiguës préserve sa religion et son honneur. »**
 
-*(Rapporté par al-Bukhari et Muslim)*
-
-</div>
-
-### 3️⃣ Parce que l'argent fait partie des cinq nécessités
-
-<!-- DIAGRAM:five-necessities -->
-
----
-
-## 🌳 Les Règles d'Or des Transactions
-
-### Première règle : Le principe de base est la permission
-
-<div class="quote-box">
-
-**📜 Règle juridique**
-
-> **« Le principe de base dans les transactions est la permission et la licéité, sauf ce dont la preuve indique l'interdiction. »**
+*(Al-Bukhari 52, Muslim 1599)*
 
 </div>
 
-**Attention à la différence fondamentale :**
-
-| Les Adorations | Les Transactions |
-|----------------|------------------|
-| Le principe est **l'interdiction** | Le principe est **la permission** |
-| Ne sont légiférées que par preuve | Sont permises sauf preuve d'interdiction |
-| « Adorez comme on vous l'a enseigné » | « Traitez comme vous voulez sauf l'interdit » |
-
-### Deuxième règle : Les musulmans sont liés par leurs conditions
-
-<div class="quote-box">
-
-**📜 Hadith de 'Amr ibn 'Awf**
-
-Le Prophète ﷺ a dit :
-
-> **« Les musulmans sont liés par leurs conditions, sauf une condition qui rend licite l'illicite ou illicite le licite. »**
-
-*(Rapporté par Abu Dawud)*
-
-</div>
-
-**Signification :** Conviens de ce que tu veux dans le contrat, à condition que cela ne contredise pas la Loi.
-
-### Troisième règle : Pas de préjudice ni de tort
-
-<div class="quote-box">
-
-**📜 Hadith d'Abu Sa'id al-Khudri**
-
-Le Prophète ﷺ a dit :
-
-> **« Pas de préjudice ni de tort réciproque. »**
-
-*(Rapporté par Ibn Majah)*
-
-</div>
-
-**Applications pratiques :**
-
-| L'interdit | La raison |
-|------------|-----------|
-| ❌ La fraude | Nuit à l'acheteur |
-| ❌ Le monopole | Nuit à la société |
-| ❌ L'incertitude excessive | Mène aux litiges |
-| ❌ La publicité mensongère | Trompe les gens |
-
-### Quatrième règle : Ce qui compte, ce sont les intentions, pas les mots
-
-<div class="quote-box">
-
-**📜 Règle juridique**
-
-> **« Ce qui compte dans les contrats, ce sont les intentions et les sens, pas les mots et les formulations. »**
-
-</div>
-
-**Exemple :** Si tu appelles un prêt usuraire "financement islamique"... son statut change-t-il ? **Non !** Ce qui compte, c'est la réalité, pas le nom.
-
----
-
-## 🏛️ Les Piliers du Contrat
-
-<!-- DIAGRAM:contract-pillars -->
-
-### Conditions des contractants
-
-| Condition | Détail | Exemple |
-|-----------|--------|---------|
-| **La raison** | Le contrat du fou est invalide | — |
-| **Le discernement** | L'enfant discernant peut contracter avec l'accord de son tuteur | Enfant de 10 ans qui achète des bonbons |
-| **La maturité** | Pour les grandes transactions | Vente immobilière |
-| **Le libre arbitre** | Le contrat du contraint est invalide | — |
-
-### Conditions de la formule
-
-1. **La concordance** — L'offre et l'acceptation doivent correspondre
-2. **La continuité** — Pas de longue séparation entre elles
-3. **La fermeté** — Pas de suspension à une condition inconnue
-
----
-
-## ⛔ Les Quatre Grands Interdits
-
-<div class="scene-box">
-
-**🚫 Méfie-toi de ces quatre !**
-
-*Toute transaction au monde est permise... sauf si elle tombe dans l'une de ces quatre :*
-
-</div>
-
-### 1️⃣ L'usure (Riba) — Le plus grand péché financier
-
-<div class="quote-box">
-
-**📜 La déclaration de guerre !**
-
-Allah تعالى a dit :
-
-> **﴿Ô vous qui croyez ! Craignez Allah et renoncez à ce qui reste de l'usure, si vous êtes croyants. Si vous ne le faites pas, alors recevez l'annonce d'une guerre de la part d'Allah et de Son Messager﴾**
-
-[Al-Baqarah : 278-279]
-
-</div>
-
-### 2️⃣ L'incertitude (Gharar) — L'ignorance excessive
-
-Comme : vendre le poisson dans l'eau, l'oiseau dans le ciel, ou quelque chose de totalement inconnu.
-
-### 3️⃣ La fraude et la tromperie
+### 3️⃣ Parce qu'Allah n'accepte que ce qui est bon
 
 <div class="quote-box">
 
 **📜 Hadith d'Abu Hurayra**
 
-Le Prophète ﷺ passa devant un tas de nourriture. Il y plongea sa main et ses doigts touchèrent de l'humidité...
+Le Messager d'Allah ﷺ a dit :
+
+> **« Ô gens ! Allah est bon et n'accepte que ce qui est bon. »**
+
+Puis il mentionna l'homme qui voyage longuement, échevelé et couvert de poussière, qui tend les mains vers le ciel : « Ô Seigneur ! Ô Seigneur ! », alors que sa nourriture est illicite, sa boisson illicite, son vêtement illicite et qu'il a été nourri d'illicite : **« Comment lui serait-il répondu ? »**
+
+*(Muslim 1015)*
+
+</div>
+
+---
+
+## 🌳 Les bases des transactions
+
+### 1. Allah a rendu le commerce licite
+
+<div class="quote-box">
+
+> **﴿Alors qu'Allah a rendu licite le commerce, et illicite l'intérêt﴾**
+
+[Al-Baqarah : 275]
+
+</div>
+
+### 2. Le consentement mutuel
+
+<div class="quote-box">
+
+> **﴿O les croyants ! Que les uns d'entre vous ne mangent pas les biens des autres illégalement. Mais qu'il y ait du négoce (légal), entre vous, par consentement mutuel﴾**
+
+[An-Nisa : 29]
+
+</div>
+
+### 3. Les musulmans sont tenus par leurs conditions
+
+<div class="quote-box">
+
+Le Messager d'Allah ﷺ a dit : **« Les musulmans sont tenus par leurs conditions. »**
+
+*(Abu Dawud 3594)*
+
+</div>
+
+### 4. Sauf une condition contraire au Livre d'Allah
+
+<div class="quote-box">
+
+Le Prophète ﷺ a dit : **« Qu'ont donc des hommes à poser des conditions qui ne sont pas dans le Livre d'Allah ? Toute condition qui n'est pas dans le Livre d'Allah est nulle, même s'il y en avait cent. »**
+
+*(Al-Bukhari 2168, Muslim 1504)*
+
+</div>
+
+---
+
+## ⛔ Les quatre grands interdits
+
+### 1️⃣ L'usure (Riba)
+
+<div class="quote-box">
+
+**📜 L'annonce d'une guerre**
+
+> **﴿O les croyants ! Craignez Allah ; et renoncez au reliquat de l'intérêt usuraire, si vous êtes croyants. Et si vous ne le faites pas, alors recevez l'annonce d'une guerre de la part d'Allah et de Son messager﴾**
+
+[Al-Baqarah : 278-279]
+
+</div>
+
+### 2️⃣ L'incertitude (Gharar)
+
+<div class="quote-box">
+
+Abu Hurayra رضي الله عنه a dit : **« Le Messager d'Allah ﷺ a interdit la vente au caillou et la vente d'incertitude (gharar). »**
+
+*(Muslim 1513)*
+
+</div>
+
+Exemple tiré de la Sunna : le Prophète ﷺ a interdit la vente « habal al-habala », une vente de la Jahiliyya où l'on achetait une bête payable quand la chamelle mettrait bas, puis que son petit mettrait bas à son tour *(Al-Bukhari 2143)*.
+
+### 3️⃣ La fraude
+
+<div class="quote-box">
+
+**📜 Hadith d'Abu Hurayra**
+
+Le Prophète ﷺ passa devant un tas de nourriture. Il y plongea la main et ses doigts touchèrent de l'humidité.
 
 > **« Qu'est-ce que cela, ô propriétaire de la nourriture ? »**
 
-Il dit : C'est la pluie qui l'a touché, ô Messager d'Allah.
+Il dit : « La pluie l'a touché, ô Messager d'Allah. »
 
-> **« Pourquoi ne l'as-tu pas mis au-dessus pour que les gens le voient ? Celui qui nous trompe n'est pas des nôtres ! »**
+> **« Pourquoi ne l'as-tu pas mis au-dessus de la nourriture pour que les gens le voient ? Celui qui triche n'est pas des miens. »**
 
-*(Sahih Muslim 102)*
+*(Muslim 102)*
 
 </div>
 
@@ -238,9 +172,7 @@ Il dit : C'est la pluie qui l'a touché, ô Messager d'Allah.
 
 <div class="quote-box">
 
-**📜 Verset de la Baqarah**
-
-> **﴿Et ne dévorez pas vos biens entre vous par des moyens illicites﴾**
+> **﴿Et ne dévorez pas mutuellement et illicitement vos biens﴾**
 
 [Al-Baqarah : 188]
 
@@ -248,119 +180,103 @@ Il dit : C'est la pluie qui l'a touché, ô Messager d'Allah.
 
 ---
 
-## 🎯 Cas Contemporains — Teste ta compréhension !
+## 🎯 Cas pratiques — Teste ta compréhension !
 
-### Cas 1 : Travailler dans un supermarché
+### Cas 1 : Vendre de l'alcool
 
 <div class="scene-box">
 
-**Ahmad** travaille dans un grand supermarché. Le magasin vend des produits licites... **et de l'alcool aussi**.
+**Ahmad** travaille dans un magasin qui vend, entre autres, de l'alcool. On lui demande d'en encaisser la vente.
 
-**Question :** Est-il permis de continuer à y travailler ?
+**Question :** Peut-il le faire ?
 
 </div>
 
-**Réponse :** ❌ Il n'est pas permis de vendre de l'alcool, de le transporter ou d'aider à sa vente.
+**Réponse :** ❌ Non. La vente de l'alcool est interdite, et la malédiction vise aussi ceux qui y contribuent.
 
 <div class="quote-box">
 
 Le Prophète ﷺ a dit : **« Allah a maudit l'alcool, celui qui le boit, celui qui le sert, celui qui le vend, celui qui l'achète, celui qui le presse, celui pour qui on le presse, celui qui le transporte et celui à qui on le transporte. »**
 
-*(Rapporté par Abu Dawud, at-Tirmidhi et Ibn Majah d'après Ibn 'Umar (qu'Allah l'agrée), authentifié par al-Albani)*
+*(Abu Dawud 3674)*
+
+Et il a dit : **« Celui qui en a interdit la consommation en a interdit la vente. »**
+
+*(Muslim 1579)*
 
 </div>
 
-**Solution :** Si son rayon ne traite pas directement avec les produits interdits dans un grand magasin, c'est plus facile. Sinon, qu'il cherche une alternative.
-
 ---
 
-### Cas 2 : L'accord verbal
+### Cas 2 : Revendre avant d'avoir reçu
 
 <div class="scene-box">
 
-**Khaled** s'est entendu verbalement avec son ami pour acheter sa voiture à 50 000 €.
-
-Puis **le vendeur s'est rétracté** parce qu'il a trouvé quelqu'un qui paie plus !
-
-**Question :** L'accord verbal est-il contraignant ?
-
-</div>
-
-**Réponse :** ✅ Oui ! Le contrat verbal est valide et contraignant légalement si ses piliers sont réunis.
-
-> Mais la documentation écrite est préférable : ﴿Lorsque vous contractez une dette à échéance déterminée, **écrivez-la**﴾
-
----
-
-### Cas 3 : La vente avant réception
-
-<div class="scene-box">
-
-**Muhammad** a acheté une marchandise chez un commerçant pour 10 000 €.
-
-**Avant de la recevoir**, il a trouvé un acheteur qui la veut pour 12 000 !
-
-Il la lui a vendue immédiatement et a gagné 2000 sans même la voir !
+**Muhammad** a acheté un lot de denrées pour 10 000 €. **Avant de le recevoir**, il trouve un acheteur à 12 000 € et veut le lui revendre aussitôt.
 
 **Question :** Quel est le jugement ?
 
 </div>
 
-**Réponse :** ❌ Il n'est pas permis de vendre ce qu'on a acheté avant de le recevoir.
+**Réponse :** ❌ Il ne doit pas revendre la nourriture achetée avant d'en avoir pris livraison.
 
 <div class="quote-box">
 
-Le Prophète ﷺ a dit : **« Celui qui achète de la nourriture, qu'il ne la revende pas avant de l'avoir reçue. »**
+Le Prophète ﷺ a dit : **« Celui qui achète de la nourriture, qu'il ne la revende pas avant d'en avoir pris livraison complète. »**
 
-*(Rapporté par al-Bukhari et Muslim)*
+*(Al-Bukhari 2136, Muslim 1525)*
+
+Ibn 'Abbas a ajouté : « Et je pense que toute chose est comme elle. » *(Muslim 1525)*
 
 </div>
 
 ---
 
-### Cas 4 : La condition supplémentaire
+### Cas 3 : Une condition au profit du vendeur
 
 <div class="scene-box">
 
-Lors de l'achat d'une voiture, **l'acheteur** a stipulé que le vendeur répare un défaut de la climatisation.
+**Jabir ibn 'Abdillah** رضي الله عنه vend son chameau au Prophète ﷺ en voyage, à condition de le monter jusqu'à sa famille.
 
-**Question :** Cette condition est-elle valide ?
+**Question :** La condition est-elle acceptée ?
 
 </div>
 
-**Réponse :** ✅ Oui, c'est une condition valide. Car elle est dans l'intérêt du contrat, **et les musulmans sont liés par leurs conditions**.
+**Réponse :** ✅ Oui. Jabir raconte : « Je le lui vendis pour une once, en me réservant de le monter jusqu'à ma famille. » Arrivé à Médine, le Prophète ﷺ lui en paya le prix, puis lui rendit le chameau.
+
+*(Al-Bukhari 2718, Muslim 715)*
 
 ---
 
-## 📚 Plan du Cours
+## 📚 Plan du cours
 
 | N° | Sujet | Que vas-tu apprendre ? |
 |----|-------|------------------------|
 | 1 | Introduction aux transactions | ✅ Tu es ici ! |
-| 2 | Les règles de la vente | Piliers et conditions de la vente |
-| 3 | Les conditions de la vente | Ce qui est valide et ce qui ne l'est pas |
+| 2 | Les règles de la vente | Légitimité et éthique de la vente |
+| 3 | Les conditions de la vente | Consentement, propriété, connaissance de l'objet |
 | 4 | Les ventes interdites | Ventes à éviter |
 | 5 | Les options | Le droit de rétractation |
 | 6-7 | L'usure (Riba) | Ses types et ses règles ⚠️ |
-| 8 | Le change de devises | L'échange de monnaies |
-| 9 | La location (Ijara) | Les contrats de bail |
-| 10-11 | Mudaraba et Musharaka | L'investissement islamique |
-| 12 | Salam et Istisna' | La vente à terme |
+| 8 | Le change | L'échange de monnaies |
+| 9 | La location (Ijara) | Le salaire et la location |
+| 10-11 | Mudaraba et Musharaka | L'association |
+| 12 | Salam et Istisna' | La vente à livraison différée |
 | 13 | Le prêt et le gage | Les dettes et leurs garanties |
-| 14 | L'assurance | Est-elle licite ? |
-| 15 | Les transactions bancaires | Les banques islamiques |
+| 14 | L'assurance | Ce qu'en a décidé l'Académie du fiqh |
+| 15 | Les transactions bancaires | Ce qu'en a décidé l'Académie du fiqh |
 
 ---
 
 ## 💎 Résumé de la leçon
 
-| Élément | Détail |
+| Élément | Preuve |
 |---------|--------|
-| **Définition des transactions** | Les règles relatives aux échanges financiers |
-| **Leur principe de base** | La permission sauf ce qui est interdit |
-| **Les règles d'or** | 4 règles fondamentales |
-| **Les grands interdits** | Usure, incertitude, fraude, injustice |
-| **Les piliers du contrat** | Les contractants, la formule, l'objet |
+| **Le commerce est licite** | Al-Baqarah 275 |
+| **Le consentement mutuel** | An-Nisa 29 |
+| **Les conditions engagent** | Abu Dawud 3594 |
+| **Sauf celles contraires au Livre d'Allah** | Al-Bukhari 2168 ; Muslim 1504 |
+| **Les grands interdits** | Al-Baqarah 278-279 ; Muslim 1513 ; Muslim 102 ; Al-Baqarah 188 |
 
 ---
 
@@ -370,9 +286,7 @@ Lors de l'achat d'une voiture, **l'acheteur** a stipulé que le vendeur répare 
 
 **Question à méditer :**
 
-Combien de transactions financières as-tu effectuées aujourd'hui ?
-
-☕ Café du matin... 🍽️ Déjeuner... 📱 Recharge téléphone... 🛒 Courses...
+Combien de transactions as-tu effectuées aujourd'hui ?
 
 **As-tu vérifié que toutes sont licites ?**
 
@@ -382,9 +296,9 @@ Combien de transactions financières as-tu effectuées aujourd'hui ?
 
 **📜 Rappelle-toi toujours**
 
-> **« Tout corps nourri de l'illicite, le Feu y a plus droit. »**
+> **« Allah est bon et n'accepte que ce qui est bon. »**
 
-*L'argent licite est bénédiction... et l'illicite est calamité !*
+*(Muslim 1015)*
 
 </div>
 

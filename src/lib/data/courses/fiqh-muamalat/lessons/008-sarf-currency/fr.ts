@@ -1,410 +1,172 @@
-export const contentFr = `# Le Change (Sarf) — Règles de l'Échange de Devises
+export const contentFr = `# 💱 Le Change (Ṣarf) — Échanger les monnaies selon la Sunna
 
-<div class="scene-box">
-
-**📖 La Scène : Le Marché des Changeurs — Médine à l'Époque du Prophète ﷺ**
-
-*Un marchand vient trouver Abdullah ibn 'Umar au marché...*
-
-**Le Marchand** : Ô Abu Abd ar-Rahman ! Je vends des chameaux à al-Baqi', je vends en dinars et je prends des dirhams, et je vends en dirhams et je prends des dinars !
-
-**Ibn 'Umar** *(réfléchissant)* : Pas de problème...
-
-**Le Marchand** *(étonné)* : Et quelle en est la condition ?
-
-**Ibn 'Umar** : Que tu les prennes **au prix du jour**, et **à condition que vous ne vous sépariez pas avec quelque chose entre vous !**
-
-*L'homme va confirmer auprès du Messager d'Allah ﷺ...*
-
-**Le Prophète ﷺ** : **"Pas de problème à les prendre au prix du jour tant que vous ne vous séparez pas avec quelque chose entre vous."**
-
-**Le Narrateur** : *C'était la règle fondamentale du change : la prise de possession immédiate au prix du jour !*
-
-</div>
+> **Cette leçon** présente les règles du change tirées du hadith des six biens, puis ce que l'Académie internationale du fiqh islamique a décidé pour les monnaies d'aujourd'hui.
 
 ---
 
-## Définition du Change (Sarf)
+## Définition du change (Ṣarf)
+
+Le **ṣarf** est la vente d'une monnaie contre une monnaie : or contre or, argent contre argent, or contre argent, et aujourd'hui une devise contre une autre.
+
+---
+
+## Les textes du change
 
 <div class="quote-box">
 
-**📜 Sens Linguistique et Terminologique**
+D'après 'Ubada ibn as-Samit رضي الله عنه, le Messager d'Allah ﷺ a dit :
 
-**Linguistiquement** : As-Sarf signifie le retour et la conversion, d'où le change des dirhams, c'est-à-dire leur conversion.
+> **« L'or contre l'or, l'argent contre l'argent… quantité égale pour quantité égale, à égalité, de main à main. Si ces catégories diffèrent, vendez comme vous voulez, pourvu que ce soit de main à main. »**
 
-**En terminologie juridique** : La vente d'argent contre de l'argent, qu'ils soient du même genre ou de genres différents.
-
-</div>
-
-<!-- DIAGRAM:sarf-types-tree -->
-
----
-
-## Légitimité du Change
-
-<div class="quote-box">
-
-**📜 La Preuve de la Sunna**
-
-> D'après 'Ubâdah ibn as-Sâmit, le Messager d'Allah ﷺ a dit :
-> **"L'or contre l'or, l'argent contre l'argent... quantité égale pour quantité égale, poids égal pour poids égal, main à main. Si ces genres diffèrent, vendez comme vous voulez à condition que ce soit main à main."**
-> — Rapporté par Muslim
-
-</div>
-
-### Le Consensus
-
-Les savants sont unanimes sur la licéité du change avec ses conditions légales. C'est une transaction nécessaire pour faciliter le commerce entre les nations.
-
----
-
-## Conditions de Validité du Change
-
-<!-- DIAGRAM:sarf-conditions -->
-
-### Première Condition : La Prise de Possession dans la Séance
-
-<div class="quote-box">
-
-**📜 Preuve de la Prise de Possession**
-
-> Le Prophète ﷺ a dit : **"Main à main."**
-> — Rapporté par Muslim
-
-> Le Prophète ﷺ a dit : **"Ne vendez pas l'or contre l'or sauf quantité égale, ne faites pas qu'une partie surpasse l'autre, et ne vendez pas l'absent contre le présent."**
-> — Unanimement reconnu
-
-</div>
-
-<div class="scene-box">
-
-**📖 Que Signifie la Prise de Possession ?**
-
-**L'employé au bureau de change** : Je veux 500 dollars.
-
-**Le client** *(sortant les riyals)* : Voici 1875 riyals.
-
-**L'employé** *(lui remettant les dollars)* : Voilà 500 dollars.
-
-✅ **Prise de possession valide** — Les deux ont reçu avant de se séparer.
-
----
-
-**Un autre client** : Je veux 1000 dollars, mais les riyals m'arriveront demain !
-
-**L'employé** : Désolé, impossible. **La remise doit être immédiate !**
-
-❌ **Le délai n'est pas permis** — C'est du ribâ an-nasî'a.
-
-</div>
-
-### Deuxième Condition : L'Égalité si le Genre est Identique
-
-<div class="scene-box">
-
-**📖 Quand l'Égalité est-elle Obligatoire ?**
-
-**Exemple ①** : Riyal contre riyal
-- 100 riyals = 100 riyals ✅
-- 100 riyals ≠ 95 riyals ❌ (ribâ al-fadl)
-
-**Exemple ②** : Dollar contre euro
-- 100 dollars = 90 euros ✅ (le surplus est permis)
-- Parce que le genre est différent !
-
-</div>
-
----
-
-## Règles du Change de l'Or et de l'Argent
-
-<!-- DIAGRAM:sarf-gold-silver-table -->
-
-<div class="scene-box">
-
-**📖 Chez le Bijoutier**
-
-**Le Client** : Je veux échanger 50 grammes d'or 21 carats contre de l'or 18 carats.
-
-**Le Bijoutier** : D'accord ! Je te donne 55 grammes 18 carats contre tes 50.
-
-**⚠️ C'est du ribâ al-fadl !** L'or contre l'or doit être égal en **poids**, peu importe le carat.
-
-**✅ La Méthode Correcte** :
-1. Vends l'ancien or en espèces
-2. Achète le nouveau en espèces
-
-</div>
-
----
-
-## Les Monnaies Papier et leur Statut
-
-### Les Monnaies Papier ont-elles le même Statut que l'Or et l'Argent ?
-
-<div class="quote-box">
-
-**📜 L'Avis Prépondérant**
-
-Les monnaies papier ont le statut des deux métaux précieux (or et argent) concernant :
-- L'obligation de la zakât
-- L'application des règles de l'usure
-- L'obligation de prise de possession lors du change
-
-**La Cause** : La valeur monétaire — les monnaies papier sont un prix pour les choses, elles prennent donc le statut de l'or et l'argent.
-
-</div>
-
-### Décisions des Conseils de Jurisprudence
-
-<div class="quote-box">
-
-**📜 Décision du Conseil International de Jurisprudence Islamique**
-
-> "Les monnaies papier sont des monnaies conventionnelles ayant pleinement la caractéristique de valeur monétaire. Elles ont les statuts légaux établis pour l'or et l'argent concernant l'usure, la zakât, le salam et toutes leurs autres règles."
-
-</div>
-
-<!-- DIAGRAM:sarf-paper-currency -->
-
----
-
-## Change de Devises Différentes
-
-### La Règle d'Or
-
-<!-- DIAGRAM:sarf-different-currencies -->
-
----
-
-## La Prise de Possession Constructive (Contemporaine)
-
-<div class="quote-box">
-
-**📜 Définition**
-
-**La Prise de Possession Constructive** : La réception conventionnelle qui remplace la réception physique à l'ère moderne.
-
-</div>
-
-### Ses Formes Contemporaines
-
-<!-- DIAGRAM:sarf-electronic-possession -->
-
----
-
-## Vente dans une Devise et Paiement dans une Autre
-
-<div class="scene-box">
-
-**📖 Au Marché**
-
-**Le Marchand** : Cette marchandise coûte 100 dollars.
-
-**L'Acheteur** : Je n'ai pas de dollars, mais j'ai des riyals !
-
-**Le Marchand** : Pas de problème, paie en riyals au prix du jour !
-
-✅ **Permis** — à condition que le paiement soit **au prix du jour du paiement**, pas au prix du jour de l'accord.
+*(Muslim 1587)*
 
 </div>
 
 <div class="quote-box">
 
-**📜 La Preuve Prophétique**
+D'après Abu Sa'id al-Khudri رضي الله عنه, le Messager d'Allah ﷺ a dit :
 
-> Ibn 'Umar a dit : Nous vendions les chameaux en dinars et prenions des dirhams, et en dirhams et prenions des dinars.
-> Le Prophète ﷺ a dit : **"Pas de problème à les prendre au prix du jour tant que vous ne vous séparez pas avec quelque chose entre vous."**
-> — Rapporté par Ahmad et Abu Dawud
+> **« Ne vendez pas l'or contre l'or sauf quantité égale pour quantité égale, et n'avantagez pas l'un sur l'autre ; ne vendez pas l'argent contre l'argent sauf quantité égale pour quantité égale, et n'avantagez pas l'un sur l'autre ; et n'en vendez pas un absent contre un présent. »**
 
-</div>
-
----
-
-## Les Règles Légales du Change
-
-<!-- DIAGRAM:sarf-controls -->
-
----
-
-## 📖 Des Récits des Pieux Prédécesseurs : La Précision des Compagnons
-
-<div class="scene-box">
-
-**📖 Au Marché d'al-Baqi' — Médine**
-
-*Un marchand interroge Ibn 'Umar...*
-
-**Le Marchand** : Ô Abu Abd ar-Rahman, je vends en dinars et je reçois en dirhams !
-
-**Ibn 'Umar** : Comment fais-tu ?
-
-**Le Marchand** : Il m'achète pour dix dinars, et me donne cent dirhams.
-
-**Ibn 'Umar** *(avertissant)* : Fais attention à deux choses :
-
-**Premièrement** : Prends-les **au prix du jour** — pas au prix d'hier ni de demain !
-
-**Deuxièmement** : **Ne vous séparez pas avec quelque chose entre vous** — qu'il ne lui reste rien à te devoir !
-
-**Le Marchand** : J'ai compris ! Maintenant et ici, pas plus tard !
-
-**Ibn 'Umar** *(souriant)* : Excellent ! C'est ainsi que le Messager d'Allah ﷺ nous a enseigné.
+*(Al-Bukhari 2177, Muslim 1584)*
 
 </div>
 
 ---
 
-## 🎯 Cas Contemporains : Ce Change est-il Valide ?
+## Les conditions du change
 
-### Cas 1 : Le Bureau de Change Traditionnel
+### 1. La remise dans la séance
 
-<div class="scene-box">
+Les deux monnaies sont remises **de main à main**, avant de se séparer : « n'en vendez pas un absent contre un présent » *(Al-Bukhari 2177)*.
 
-**❓ La Question**
+### 2. L'égalité si la monnaie est la même
 
-Je suis allé au bureau de change pour convertir 1000 dollars en riyals.
+Or contre or, argent contre argent : **quantité égale pour quantité égale** *(Muslim 1587)*. Si les monnaies diffèrent, le taux est libre, mais la remise reste immédiate.
 
-L'employé m'a donné les riyals immédiatement et a pris les dollars.
+| Échange | Égalité | Remise immédiate |
+|---------|---------|------------------|
+| Or contre or | ✅ Obligatoire | ✅ Obligatoire |
+| Or contre argent | Libre | ✅ Obligatoire |
+| Euro contre euro | ✅ Obligatoire | ✅ Obligatoire |
+| Euro contre dollar | Libre | ✅ Obligatoire |
 
-Est-ce permis ?
-
-</div>
-
-**La Réponse** : 
-
-✅ **Permis** — C'est un change valide car :
-- La prise de possession s'est faite dans la séance
-- Les deux contreparties ont été remises avant la séparation
-- Rien n'est différé
+Pour les devises, ce tableau applique la résolution n° 21 ci-dessous.
 
 ---
 
-### Cas 2 : Le Virement Bancaire International
-
-<div class="scene-box">
-
-**❓ La Question**
-
-Je veux transférer de l'argent à ma famille dans un autre pays.
-
-La banque prend le montant en riyals et dépose dans leur compte en monnaie locale.
-
-Est-ce permis ?
-
-</div>
-
-**La Réponse** : 
-
-✅ **Permis** — à condition de :
-- Déposer le montant dans le compte du destinataire **immédiatement** ou **le même jour ouvrable**
-- La prise de possession constructive (entrée de l'argent dans le compte) remplace la prise de possession physique
-
----
-
-### Cas 3 : Achat de Cryptomonnaies
-
-<div class="scene-box">
-
-**❓ La Question**
-
-J'ai acheté du Bitcoin via une plateforme de trading.
-
-J'ai payé en riyals et reçu le Bitcoin dans mon portefeuille numérique immédiatement.
-
-Est-ce permis ?
-
-</div>
-
-**La Réponse** : 
-
-⚠️ **Sujet de divergence contemporaine** —
-- Si les cryptomonnaies sont considérées comme de l'argent, la prise de possession immédiate est obligatoire (elle est réalisée ici)
-- Mais le statut des cryptomonnaies elles-mêmes fait l'objet d'une grande divergence entre les savants contemporains
-- Certains les ont autorisées, d'autres les ont interdites
-
----
-
-### Cas 4 : Le Forex (Trading de Devises)
-
-<div class="scene-box">
-
-**❓ La Question**
-
-J'ai ouvert un compte sur une plateforme Forex pour trader des devises.
-
-J'achète et vends et réalise des profits.
-
-Est-ce licite ?
-
-</div>
-
-**La Réponse** : 
-
-❌ **Généralement interdit** — pour plusieurs violations légales :
-
-<!-- DIAGRAM:sarf-forex-violations -->
-
-**L'Alternative Légale** : Une vraie plateforme islamique sans levier ni intérêts avec prise de possession immédiate.
-
----
-
-### Cas 5 : Le Transfert d'Argent (Western Union)
-
-<div class="scene-box">
-
-**❓ La Question**
-
-J'ai envoyé de l'argent via Western Union.
-
-L'expéditeur paie en dollars et le destinataire reçoit dans sa monnaie locale après quelques jours.
-
-Est-ce permis ?
-
-</div>
-
-**La Réponse** : 
-
-✅ **Permis** — car c'est une **hawâlah (transfert), pas un change !**
-
-| Le Change | La Hawâlah (Transfert) |
-|-----------|------------------------|
-| Vente d'argent contre argent | Transfert de dette d'une personne à une autre |
-| Prise de possession obligatoire | Prise de possession non obligatoire |
-| Transaction de vente | Transaction d'entraide |
-
-La hawâlah est permise légalement, et le change se fait au moment de la réception au prix du jour de la réception.
-
----
-
-## 💡 Arrête-toi et Médite
+## Ce qu'a décidé l'Académie du fiqh pour les monnaies d'aujourd'hui
 
 <div class="quote-box">
 
-**📜 Une Parole Prophétique Grandiose**
+**📜 Les billets de banque — résolution n° 21, 3ᵉ session (Amman, 1986)**
 
-> **"Main à main"** — Le Prophète ﷺ
-
-Cette parole simple porte une règle grandiose pour protéger l'économie de la manipulation et des spéculations illusoires !
+Les monnaies papier sont des monnaies à part entière : **elles ont les règles de l'or et de l'argent** pour l'usure, la zakat, le salam et toutes leurs autres règles.
 
 </div>
 
-**Médite avec moi** :
+<div class="quote-box">
 
-🔹 Combien de crises économiques mondiales sont causées par les transactions à crédit et les contrats à terme sans prise de possession réelle ?
+**📜 La prise de possession — résolution n° 53, 6ᵉ session (Djeddah, 1990)**
 
-🔹 Quand tu transfères ton argent, t'assures-tu que le destinataire le reçoit immédiatement ?
+L'**inscription bancaire** d'une somme au compte du client vaut prise de possession, notamment :
 
-🔹 Si le monde respectait la règle **"main à main"** dans les transactions financières, à quoi ressemblerait l'économie mondiale ?
+- quand une somme y est versée directement ou par virement ;
+- quand le client conclut avec la banque un change immédiat d'une devise contre une autre pour son compte.
 
-**Souviens-toi** : La Charia protège **les biens** de la perte et de l'incertitude avant de protéger **les profits** !
+Un délai d'inscription d'usage est toléré, mais le bénéficiaire ne dispose pas de la devise avant que l'inscription ne lui permette de la recevoir.
+
+</div>
+
+<div class="quote-box">
+
+**📜 Le commerce des devises — résolution n° 102, 11ᵉ session (Manama, 1998)**
+
+**Il n'est pas permis de vendre des devises à terme**, ni de se promettre mutuellement un change futur.
+
+</div>
+
+<div class="quote-box">
+
+**📜 Le virement avec change — résolution n° 84, 9ᵉ session (Abou Dhabi, 1995)**
+
+- Un virement dans **la même devise** est permis, gratuitement ou contre des frais correspondant au service réel.
+- Si le virement doit être payé **dans une autre devise**, l'opération réunit un change et un virement : **le change se fait d'abord**, au taux convenu et inscrit sur le reçu remis au client, puis le virement.
+
+</div>
 
 ---
 
-## 🔑 Résumé de la Leçon
+## 🎯 Cas pratiques : ce change est-il valide ?
 
-<!-- DIAGRAM:sarf-summary -->
+### Cas 1 : Le bureau de change
+
+<div class="scene-box">
+
+**Ahmad** donne 1000 € au bureau de change, qui lui remet aussitôt l'équivalent en dirhams.
+
+**Question :** Est-ce valide ?
+
+</div>
+
+**Réponse :** ✅ Oui : deux monnaies différentes, taux libre, remise de main à main *(Muslim 1587)*.
 
 ---
 
-*Seigneur, augmente ma connaissance*`;
+### Cas 2 : « Je te paie demain »
+
+<div class="scene-box">
+
+**Omar** achète 500 dollars à son ami contre des euros, mais ne lui remettra les euros que **la semaine prochaine**.
+
+**Question :** Est-ce valide ?
+
+</div>
+
+**Réponse :** ❌ Non : la remise doit être immédiate, « pourvu que ce soit de main à main » *(Muslim 1587)*. L'Académie interdit la vente de devises à terme (résolution n° 102).
+
+---
+
+### Cas 3 : Envoyer de l'argent au pays dans une autre devise
+
+<div class="scene-box">
+
+**Fatima** envoie des euros à sa famille, qui les recevra en dirhams.
+
+**Question :** Comment faire ?
+
+</div>
+
+**Réponse :** ✅ C'est permis selon la résolution n° 84 : le change se fait d'abord, au taux inscrit sur le reçu, puis le virement, contre des frais correspondant au service.
+
+---
+
+### Cas 4 : Les cryptomonnaies
+
+<div class="scene-box">
+
+**Yassin** veut acheter des bitcoins.
+
+**Question :** Quel est le jugement ?
+
+</div>
+
+**Réponse :** L'Académie internationale du fiqh islamique a étudié les cryptomonnaies (résolution n° 237, 24ᵉ session, Dubaï, 2019) et **n'a pas tranché** : elle a jugé que des questions décisives restaient à l'étude, notamment leur nature (marchandise, bien d'investissement ou monnaie) et le fait de savoir si elles constituent un bien au sens de la Loi.
+
+---
+
+## 🔑 Résumé de la leçon
+
+| Règle | Preuve |
+|-------|--------|
+| **Remise de main à main** | Muslim 1587 ; Al-Bukhari 2177 ; Muslim 1584 |
+| **Égalité dans la même monnaie** | Muslim 1587 ; Al-Bukhari 2177 |
+| **Les billets ont les règles de l'or et de l'argent** | Académie du fiqh, résolution 21 |
+| **L'inscription bancaire vaut possession** | Résolution 53 |
+| **Pas de vente de devises à terme** | Résolution 102 |
+| **Virement avec change** | Résolution 84 |
+| **Cryptomonnaies** | Résolution 237 : pas encore tranché |
+
+---
+
+**Ô Seigneur, augmente ma science !** 📖`;

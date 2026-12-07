@@ -1,461 +1,151 @@
-export const contentFr = `# La Location (Ijârah) — Règles des Contrats de Location
+export const contentFr = `# 🏠 La Location (Ijārah) — Louer un bien, engager un travail
 
-<div class="scene-box">
-
-**📖 La Scène : Le Premier Contrat de Location de l'Histoire — Madyan il y a des Milliers d'Années**
-
-*Après que Moïse (paix sur lui) eut abreuvé les deux femmes, l'une d'elles vint vers lui marchant avec pudeur...*
-
-**L'une des Filles** *(à son père Shu'ayb)* : Ô père, embauche-le ! Le meilleur que tu puisses embaucher est **le fort et le digne de confiance** !
-
-**Shu'ayb (paix sur lui)** *(à Moïse)* : Je veux te marier à l'une de mes deux filles...
-
-**Moïse** *(attendant)* : ...
-
-**Shu'ayb** : À condition que tu **me serves pendant huit ans**, et si tu en complètes dix, ce sera de ta part !
-
-**Le Narrateur** : *Ce fut le premier contrat de location mentionné dans le Coran — une rémunération pour le travail, avec une durée définie et des conditions connues !*
-
-</div>
+> **Cette leçon** présente la location et le salaire dans le Coran et la Sunna, puis la décision de l'Académie internationale du fiqh islamique sur la location qui se termine par l'acquisition.
 
 ---
 
-## Définition de la Location (Ijârah)
+## Définition de la location (Ijārah)
+
+L'**ijārah** est la vente d'un **usage** contre un loyer : on loue l'usage d'une maison ou d'une voiture, ou l'on engage une personne pour un travail contre un salaire.
+
+---
+
+## Légitimité de la location
+
+### Dans le Coran
 
 <div class="quote-box">
 
-**📜 Sens Linguistique et Terminologique**
+> **﴿L'une d'elles dit : « O mon père, engage-le [à ton service] moyennant salaire, car le meilleur à engager c'est celui qui est fort et digne de confiance »﴾**
 
-**Linguistiquement** : Al-Ijârah vient de al-ajr (la récompense), d'où le nom de salaire donné à la rémunération du travail.
+[Al-Qasas : 26]
 
-**En terminologie juridique** : Un contrat portant sur un usufruit licite connu, d'un bien déterminé ou décrit de manière garantie, pour une durée connue, moyennant une contrepartie connue.
+> **﴿Puis, si elles allaitent [l'enfant né] de vous, donnez-leur leurs salaires﴾**
+
+[At-Talaq : 6]
 
 </div>
 
-<!-- DIAGRAM:ijara-elements -->
-
----
-
-## Légitimité de la Location
-
-### Du Coran
+### Dans la Sunna
 
 <div class="quote-box">
 
-**📜 Les Preuves Coraniques**
+**📜 Le guide de l'Hégire**
 
-> ﴿L'une d'elles dit : "Ô père, embauche-le ! Le meilleur que tu puisses embaucher est le fort et le digne de confiance."﴾
-> — Al-Qasas : 26
+'A'isha رضي الله عنها a dit : **« Le Messager d'Allah ﷺ et Abu Bakr engagèrent un homme des Banu ad-Dil comme guide expert, alors qu'il suivait la religion des mécréants de Quraysh. Ils lui confièrent leurs deux montures et lui donnèrent rendez-vous à la grotte de Thawr après trois nuits. »**
 
-> ﴿Si elles allaitent pour vous, donnez-leur leur salaire.﴾
-> — At-Talâq : 6
-
-</div>
-
-### De la Sunna Prophétique
-
-<div class="quote-box">
-
-**📜 Les Preuves de la Sunna**
-
-> 'Aïcha (qu'Allah soit satisfait d'elle) a dit : **"Le Messager d'Allah ﷺ et Abu Bakr engagèrent un homme des Banû ad-Dîl comme guide expert."**
-> — Rapporté par al-Bukhari
-
-> Le Prophète ﷺ a dit : **"Donnez à l'ouvrier son salaire avant que sa sueur ne sèche."**
-> — Rapporté par Ibn Mâjah
-
-</div>
-
-<div class="scene-box">
-
-**📖 L'Histoire de l'Hégire — Le Premier Contrat de Location Prophétique**
-
-*Avant l'Hégire, le Prophète ﷺ et Abu Bakr (qu'Allah soit satisfait de lui) préparent le voyage secret...*
-
-**Abu Bakr** *(chuchotant)* : Ô Messager d'Allah, nous avons besoin d'un guide qui connaît le chemin !
-
-**Le Prophète ﷺ** : Engage un homme des Banû ad-Dîl, un guide expert.
-
-**Abu Bakr** : Mais il n'est pas musulman !
-
-**Le Prophète ﷺ** : **L'honnêteté est le critère. Nous lui confions notre route.**
-
-**Le Narrateur** : *Ainsi Abdullah ibn Urayqit, le polythéiste, fut leur guide — car la location n'exige pas que l'employé soit musulman !*
-
-</div>
-
-### Le Consensus
-
-La communauté est unanime sur la licéité de la location en raison du besoin des gens — personne ne peut se passer de l'utilité d'autrui.
-
----
-
-## Les Piliers de la Location
-
-<!-- DIAGRAM:ijara-pillars -->
-
-### Premier Pilier : Les Contractants
-
-<div class="scene-box">
-
-**📖 Conditions des Contractants**
-
-**① La Capacité**
-- Être doués de raison et de discernement
-- Le contrat du fou et du mineur sans discernement n'est pas valide
-
-**② Le Consentement**
-- Pas de contrainte dans le contrat
-- ﴿À moins que ce soit un commerce par consentement mutuel﴾
-
-**③ La Propriété ou la Tutelle**
-- Le bailleur possède l'usufruit ou a le droit de disposer
-- Le mandataire loue par procuration
-
-</div>
-
-### Deuxième Pilier : La Formule
-
-| Type | Exemple | Statut |
-|------|---------|--------|
-| Parole | "Je te loue cet appartement" — "J'accepte" | Explicite |
-| Acte | Monter dans un taxi et s'asseoir | Échange tacite |
-| Écrit | Le contrat écrit | Valide |
-
-**Ses conditions :**
-1. Concordance de l'offre et de l'acceptation
-2. Leur continuité dans la séance
-3. Absence de suspension à une condition future inconnue
-
-### Troisième Pilier : L'Usufruit
-
-<!-- DIAGRAM:ijara-usufruct-conditions -->
-
-### Quatrième Pilier : Le Loyer
-
-<div class="quote-box">
-
-**📜 Conditions du Loyer**
-
-**① Qu'il soit connu** — en quantité et en qualité
-- 1000 riyals par mois ✅
-- "Ce que tu juges convenable" ❌
-
-**② Qu'il soit un bien ayant valeur**
-- Argent, ou usufruit, ou bien
-- Pas de loyer en chose illicite
-
-**③ Qu'on puisse le livrer**
-- Pas valide avec un bien inexistant
-
-</div>
-
----
-
-## Types de Location
-
-<!-- DIAGRAM:ijara-types -->
-
-### Premier Type : Location de Biens Déterminés
-
-<div class="scene-box">
-
-**📖 Exemples de Location de Biens**
-
-**Mohammed** : Je veux louer **cet appartement** (le désignant) pour un an.
-
-**Le Propriétaire** : D'accord, le loyer est de 12000 riyals par an.
-
-**Mohammed** : J'accepte.
-
-✅ **C'est un contrat de location d'un bien déterminé** — l'appartement est identifié par observation.
-
-</div>
-
-| Règle | Détail |
-|-------|--------|
-| Livraison | Le bien doit être remis au locataire |
-| Entretien | À la charge du propriétaire sauf stipulation contraire |
-| Destruction | Si le bien est détruit sans abus, le contrat est résilié |
-
-### Deuxième Type : Location Garantie
-
-<div class="scene-box">
-
-**📖 Exemple de Location Garantie**
-
-**Ahmed** : Je veux louer une Toyota Camry 2024 pour une semaine.
-
-**La Société** : D'accord, nous avons plusieurs voitures de ce type.
-
-**Ahmed** : L'important est qu'elle soit conforme aux spécifications mentionnées.
-
-✅ **C'est un contrat de location garantie** — la voiture est décrite mais pas spécifiée.
-
-</div>
-
-### Troisième Type : Location de Travail
-
-<!-- DIAGRAM:ijara-employee-types -->
-
----
-
-## Règles de la Garantie dans la Location
-
-### La Règle Fondamentale
-
-<div class="quote-box">
-
-**📜 Le Principe pour le Locataire**
-
-> **Le locataire est un dépositaire, il ne garantit qu'en cas d'abus ou de négligence.**
-
-</div>
-
-<!-- DIAGRAM:ijara-guarantee-rules -->
-
----
-
-## Vente du Bien Loué
-
-<div class="scene-box">
-
-**📖 Question Fréquente**
-
-**Saïd** : J'ai loué un appartement pour un an, et au milieu de la période, le propriétaire a vendu l'immeuble !
-
-**La Question** : Le contrat de location prend-il fin ?
-
-</div>
-
-| Situation | Règle |
-|-----------|-------|
-| Vente au locataire | ✅ Permis — il devient propriétaire et le loyer cesse |
-| Vente à un tiers | ✅ Permis — **et le contrat de location reste en vigueur** |
-
-<div class="quote-box">
-
-**📜 La Règle**
-
-> La location est un contrat obligatoire, elle n'est pas résiliée par la vente du bien loué. Le nouvel acheteur prend possession du bien après la fin de la période de location.
-
-</div>
-
----
-
-## Fin du Contrat de Location
-
-<!-- DIAGRAM:ijara-termination -->
-
----
-
-## La Location Finissant par l'Acquisition (Crédit-bail)
-
-<div class="quote-box">
-
-**📜 Définition**
-
-**La Location Finissant par l'Acquisition** : Un contrat de location incluant une promesse de transférer la propriété du bien au locataire à la fin de la période.
-
-</div>
-
-### Son Statut — Divergence des Savants Contemporains
-
-<!-- DIAGRAM:ijara-muntahiya-opinions -->
-
-### L'Alternative Conforme Unanimement Acceptée
-
-<div class="scene-box">
-
-**📖 La Méthode Correcte**
-
-**Étape ①** : Contrat de location indépendant avec mensualités
-
-**Étape ②** : Promesse du propriétaire de vendre à la fin de la période
-
-**Étape ③** : Contrat de vente indépendant à la fin (prix symbolique ou don)
-
-**Résultat** : Deux contrats séparés, aucun problème !
-
-</div>
-
----
-
-## 📖 Des Récits des Pieux Prédécesseurs : L'Honnêteté de l'Employé
-
-<div class="scene-box">
-
-**📖 'Umar ibn 'Abd al-'Azîz et la Lampe du Trésor Public**
-
-*Dans le palais du califat, 'Umar ibn 'Abd al-'Azîz travaille sur les affaires des musulmans...*
-
-**Le Serviteur** : Ô Commandeur des Croyants, as-tu fini les documents officiels ?
-
-**'Umar** *(éteignant la lampe)* : Oui, j'ai fini.
-
-**Le Serviteur** *(étonné)* : Mais tu veux lire une lettre personnelle !
-
-**'Umar** *(allumant une autre lampe)* : Ceci est ma lampe personnelle.
-
-**Le Serviteur** : Quelle est la différence ?
-
-**'Umar** : **Celle-là est la lampe du trésor public des musulmans, il ne m'est pas permis de l'utiliser pour mes affaires personnelles. Je suis leur employé !**
+*(Al-Bukhari 2263)*
 
 </div>
 
 <div class="quote-box">
 
-**📜 La Leçon**
+**📜 Le salaire du ventouseur**
 
-L'employé est dépositaire de ce pour quoi il est employé, il ne trahit ni dans le temps, ni dans l'argent, ni dans les ressources !
+Ibn 'Abbas رضي الله عنهما a dit : **« Le Prophète ﷺ se fit poser des ventouses et donna son salaire au ventouseur. »**
+
+*(Al-Bukhari 2278)*
 
 </div>
 
 ---
 
-## 🎯 Cas Contemporains : Juge par Toi-même !
-
-### Cas 1 : Location d'Appartement sur Airbnb
-
-<div class="scene-box">
-
-**❓ La Question**
-
-Abdullah possède un appartement et le loue sur l'application Airbnb pour des périodes courtes (jour ou semaine).
-
-Est-ce permis ?
-
-</div>
-
-**La Réponse** : 
-
-✅ **Permis** sous conditions :
-- Que le locataire ne l'utilise pas pour l'illicite
-- Que le loyer soit connu
-- Que l'usufruit soit licite et connu
-
----
-
-### Cas 2 : Abonnement Netflix / Spotify
-
-<div class="scene-box">
-
-**❓ La Question**
-
-Fatima paie un abonnement mensuel pour un service de streaming de films ou de musique.
-
-Est-ce un contrat de location valide ?
-
-</div>
-
-**La Réponse** :
-
-| Aspect | Règle |
-|--------|-------|
-| Le contrat lui-même | ✅ Location valide (loyer connu contre usufruit connu) |
-| Le contenu | ⚠️ Dépend de ce qui est regardé |
-
-- Documentaires licites : ✅ Permis
-- Musique et contenu illicite : ❌ Non permis
-
----
-
-### Cas 3 : Chauffeur Uber
-
-<div class="scene-box">
-
-**❓ La Question**
-
-Khaled travaille comme chauffeur Uber avec sa propre voiture.
-
-Quel type de contrat est-ce ?
-
-</div>
-
-**La Réponse** : 
-
-- C'est un contrat de **location de travail** + **location d'usufruit**
-- ✅ Permis sous conditions :
-  - Respecter les règles de la charia (ne pas transporter vers un lieu illicite)
-  - Pas de tête-à-tête avec une femme étrangère
-
----
-
-### Cas 4 : Travail Indépendant (Freelance)
-
-<div class="scene-box">
-
-**❓ La Question**
-
-Ahmed est graphiste et travaille via la plateforme Fiverr. Il gagne 50$ par design.
-
-Quel est le statut de ce contrat ?
-
-</div>
-
-**La Réponse** : 
-
-- ✅ C'est une **location de travail** (employé partagé)
-- Conditions de validité :
-  - Définir le travail demandé
-  - Définir le salaire
-  - Que le travail soit licite (ne pas designer pour des sociétés d'alcool ou de jeux)
-
----
-
-### Cas 5 : Frais de Retard de Loyer
-
-<div class="scene-box">
-
-**❓ La Question**
-
-Le bailleur stipule : "Si tu retardes le paiement du loyer, tu paies 100 riyals par jour de retard."
-
-Quelle est la règle ?
-
-</div>
-
-**La Réponse** : 
-
-❌ **La clause pénale financière sur le retard = usure (ribâ)**
-
-<!-- DIAGRAM:ijara-late-fees-riba -->
-
-**✅ Les Alternatives Conformes** :
-- Résiliation du contrat en cas de retard
-- Exiger un garant solvable
-- Paiement du loyer à l'avance
-
----
-
-## 💡 Arrête-toi et Médite
+## Les droits de l'employé
 
 <div class="quote-box">
 
-**📜 Question de Réflexion**
+**📜 Payer sans tarder**
 
-Tu es employé dans une entreprise, et le contrat de travail stipule 8 heures par jour. Mais tu passes une heure par jour à naviguer sur les réseaux sociaux.
+Le Messager d'Allah ﷺ a dit : **« Donnez à l'employé son salaire avant que sa sueur ne sèche. »**
 
-**Est-ce licite selon la charia ?**
+*(Ibn Majah 2443)*
 
 </div>
 
-**Médite avec moi** :
+<div class="quote-box">
 
-🔹 Tu es **employé**, et le temps ne t'appartient pas — il appartient à l'employeur
+**📜 Allah est l'adversaire de celui qui ne paie pas**
 
-🔹 **"Donnez à l'ouvrier son salaire avant que sa sueur ne sèche"** — mais l'ouvrier aussi doit donner son dû au travail !
+Le Prophète ﷺ a dit : **« Allah a dit : Il y a trois personnes dont Je serai l'adversaire le Jour de la Résurrection : un homme qui a donné sa parole en Mon nom puis a trahi, un homme qui a vendu un homme libre et en a mangé le prix, et un homme qui a engagé un employé, a obtenu de lui son travail et ne lui a pas donné son salaire. »**
 
-🔹 L'argent que tu reçois pour cette heure : **est-il licite ?**
+*(Al-Bukhari 2227)*
 
-🔹 Si l'employeur le permet = licite. Sinon = **consommation illicite de biens** !
-
----
-
-## 🔑 Résumé de la Leçon
-
-<!-- DIAGRAM:ijara-summary -->
+</div>
 
 ---
 
-*Seigneur, augmente ma connaissance*`;
+## Les qualités de l'employé
+
+Le Coran les résume en deux mots : **« fort et digne de confiance »** [Al-Qasas : 26] : capable de faire le travail, et honnête dans ce qu'on lui confie.
+
+---
+
+## La location qui se termine par l'acquisition (crédit-bail)
+
+<div class="quote-box">
+
+**📜 Résolution n° 110, 12ᵉ session (Riyad, 2000)**
+
+L'Académie internationale du fiqh islamique a fixé la règle :
+
+**❌ Interdit :** que **deux contrats différents** portent **en même temps** sur le même bien pour la même période. Par exemple :
+- une location qui se transforme **automatiquement en vente** à la fin, sans nouveau contrat, contre les loyers payés ;
+- une location accompagnée d'une vente suspendue au paiement de tous les loyers.
+
+**✅ Permis :** deux contrats **séparés dans le temps**, la vente étant conclue après la location, ou une **promesse** de transférer la propriété à la fin de la location. Par exemple :
+- une location, puis une donation du bien par un contrat distinct, ou une promesse de donation après le paiement de tous les loyers ;
+- une location avec, à la fin, le choix d'acheter le bien au prix du marché ;
+- une location avec la promesse de vendre le bien au locataire, après le paiement de tous les loyers, au prix convenu.
+
+**Pendant la location :**
+- le **propriétaire** répond de la perte du bien, sauf faute ou négligence du locataire ;
+- l'entretien qui ne relève pas de l'usage courant est **à sa charge** ;
+- si le bien est assuré, l'assurance doit être **coopérative islamique**, et payée par le propriétaire.
+
+</div>
+
+---
+
+## 🎯 Cas pratiques : juge par toi-même !
+
+### Cas 1 : Le salaire retenu
+
+<div class="scene-box">
+
+**Un artisan** a fini les travaux chez un client. Le client repousse le paiement de semaine en semaine sans raison.
+
+**Question :** Quel est le jugement ?
+
+</div>
+
+**Réponse :** ❌ Il doit payer sans tarder : **« Donnez à l'employé son salaire avant que sa sueur ne sèche »** *(Ibn Majah 2443)*. Et celui qui obtient le travail sans payer aura Allah pour adversaire *(Al-Bukhari 2227)*.
+
+---
+
+### Cas 2 : La voiture en location avec option d'achat
+
+<div class="scene-box">
+
+**Khalid** signe un contrat de location de voiture : à la fin des 48 mensualités, **la voiture devient automatiquement sa propriété**, sans autre contrat.
+
+**Question :** Quel est le jugement ?
+
+</div>
+
+**Réponse :** ❌ C'est la première forme interdite par la résolution n° 110 : la location se transforme automatiquement en vente. La forme permise : une location réelle, puis un **contrat de vente ou de donation distinct** à la fin, ou une **promesse** de vente.
+
+---
+
+## 🔑 Résumé de la leçon
+
+| Élément | Preuve |
+|---------|--------|
+| **Légitimité de la location** | Al-Qasas 26 ; At-Talaq 6 ; Al-Bukhari 2263, 2278 |
+| **Payer sans tarder** | Ibn Majah 2443 |
+| **Ne pas retenir le salaire** | Al-Bukhari 2227 |
+| **L'employé : fort et digne de confiance** | Al-Qasas 26 |
+| **Le crédit-bail** | Académie du fiqh, résolution 110 |
+
+---
+
+**Ô Seigneur, augmente ma science !** 📖`;

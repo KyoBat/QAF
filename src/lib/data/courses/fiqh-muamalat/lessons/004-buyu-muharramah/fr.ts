@@ -1,28 +1,6 @@
-export const contentFr = `# 🚫 Les Ventes Interdites — Attention aux pièges du marché !
+export const contentFr = `# 🚫 Les Ventes Interdites — Ce que le Prophète ﷺ a défendu au marché
 
-<div class="scene-box">
-
-**📖 Scène d'ouverture : Au marché de Médine**
-
-*Marché de Médine... Le Prophète ﷺ passe entre les vendeurs...*
-
-*Il s'arrête près d'un vendeur de nourriture... Il plonge sa main dans le tas de grain...*
-
-*Ses doigts se mouillent !*
-
-**Le Prophète ﷺ :** *"Qu'est-ce que cela, ô vendeur de nourriture ?"*
-
-**Le vendeur :** *La pluie l'a touché, ô Messager d'Allah !*
-
-**Le Prophète ﷺ :** *"Pourquoi ne l'as-tu pas mis dessus pour que les gens le voient ?!"*
-
-Puis il ﷺ dit d'une voix que tous au marché entendirent :
-
-**Le Prophète ﷺ :** *"Celui qui nous trompe n'est pas des nôtres !"*
-
-</div>
-
-> Cette leçon te révèle **les ventes que l'Islam a interdites**, leurs causes, et comment protéger toi-même et ton commerce de ces pièges.
+> **Cette leçon** présente les ventes que le Prophète ﷺ a interdites, chacune avec son texte.
 
 ---
 
@@ -30,627 +8,205 @@ Puis il ﷺ dit d'une voix que tous au marché entendirent :
 
 <div class="quote-box">
 
-**📜 Hadith sur le licite et l'illicite**
-
 Le Prophète ﷺ a dit :
 
-> **"Le licite est clair et l'illicite est clair, et entre les deux il y a des choses ambiguës que beaucoup de gens ne connaissent pas. Celui qui évite les ambiguïtés préserve sa religion et son honneur."**
+> **« Le licite est clair et l'illicite est clair. Entre les deux se trouvent des choses ambiguës que beaucoup de gens ne connaissent pas. Celui qui se garde des choses ambiguës préserve sa religion et son honneur. »**
 
-*[Unanimement reconnu]*
+*(Al-Bukhari 52, Muslim 1599)*
 
 </div>
 
 ---
 
-## 🔍 Les causes de l'interdiction des ventes
-
-<!-- DIAGRAM:forbidden-sales-reasons -->
-
----
-
-## ⚠️ Section 1 : Ventes interdites à cause de l'aléa (Gharar)
-
-### Qu'est-ce que le Gharar ?
+## ⚠️ Section 1 : Les ventes d'incertitude (Gharar)
 
 <div class="quote-box">
 
-**📜 Définition du Gharar**
+Abu Hurayra رضي الله عنه a dit : **« Le Messager d'Allah ﷺ a interdit la vente au caillou et la vente d'incertitude (gharar). »**
 
-> **Le Gharar : Ce dont l'issue est inconnue, on ne sait pas s'il existera ou non.**
-
-*— Définition des juristes*
+*(Muslim 1513)*
 
 </div>
 
----
-
-### 🎯 La vente aux cailloux
-
-<div class="scene-box">
-
-**📖 Scène : Ventes de la Jahiliyya**
-
-*Dans un marché de l'époque préislamique... un vendeur expose divers tissus...*
-
-**Le vendeur :** Lance ce caillou ! Ce sur quoi il tombera est à toi pour un dinar !
-
-**L'acheteur :** Mais je ne sais pas quel tissu j'aurai !
-
-**Le vendeur :** C'est la chance et l'aventure !
-
-</div>
+| Vente interdite | Ce qu'elle était | Preuve |
+|-----------------|------------------|--------|
+| **Vente au caillou** | La marchandise ou la parcelle désignée par un caillou lancé | Muslim 1513 |
+| **Mulamasa et munabadha** | La vente conclue par le simple toucher ou par le jet de l'étoffe | Al-Bukhari 2146 |
+| **Habal al-habala** | Une bête payable quand la chamelle mettra bas, puis que son petit mettra bas à son tour | Al-Bukhari 2143 |
+| **Fruits avant leur maturité** | Vendre la récolte avant que sa maturité n'apparaisse | Al-Bukhari 1486 |
 
 <div class="quote-box">
 
-**📜 Interdiction de la vente aux cailloux**
+Ibn 'Umar رضي الله عنهما a dit : **« Le Prophète ﷺ a interdit la vente des fruits avant que leur maturité n'apparaisse. »** Et quand on l'interrogeait sur leur maturité, il disait : « Quand le risque de maladie est passé. »
 
-> **Le Prophète ﷺ a interdit la vente aux cailloux.**
-
-*[Rapporté par Muslim]*
+*(Al-Bukhari 1486)*
 
 </div>
 
-**Formes de la vente aux cailloux :**
-
-| Forme | Description |
-|-------|-------------|
-| **Lancer le caillou** | Ce sur quoi il tombe est à toi |
-| **Distance du jet** | Je te vends de ma terre ce que ton caillou atteint |
-
-**Pourquoi est-ce interdit ?** 🔴 Ignorance de l'objet vendu = gharar !
-
 ---
 
-### 🎯 La vente au toucher et la vente au lancer
+## ⚔️ Section 2 : Les ventes qui lèsent autrui
 
 <div class="quote-box">
 
-**📜 Interdiction du toucher et du lancer**
+**📜 Un hadith qui en réunit plusieurs**
 
-> **Le Prophète ﷺ a interdit la Mulamasa et la Munabadha.**
+Le Messager d'Allah ﷺ a dit :
 
-*[Unanimement reconnu]*
+> **« N'allez pas au-devant des caravanes ; que certains d'entre vous ne vendent pas sur la vente des autres ; ne faites pas de fausses enchères ; que le citadin ne vende pas pour le bédouin ; et ne retenez pas le lait des brebis. »**
 
-</div>
-
-<!-- DIAGRAM:jahiliyyah-sales -->
-
----
-
-### 🎯 La vente de Habal al-Habala
-
-<div class="scene-box">
-
-**📖 Scène : Vendre le futur lointain**
-
-**Le vendeur :** Je te vends ce qui est dans le ventre de cette chamelle !
-
-**L'acheteur :** D'accord... et quand le recevrai-je ?
-
-**Le vendeur :** Mieux encore, je te vends ce que ma chamelle mettra bas, **puis ce que sa fille mettra bas !**
-
-**L'acheteur :** 😮 C'est dans des années !
+*(Al-Bukhari 2150)*
 
 </div>
+
+### 🔴 La fausse enchère (Najsh)
+
+Faire monter le prix sans vouloir acheter, pour tromper l'acheteur. **« Ne faites pas de fausses enchères »** *(Al-Bukhari 2150)* ; Ibn 'Umar رضي الله عنهما a dit : **« Le Messager d'Allah ﷺ a interdit le najsh. »** *(Al-Bukhari 6963)*
+
+### 🔴 Aller au-devant des caravanes
+
+Acheter aux marchands avant qu'ils n'arrivent au marché et ne connaissent les prix.
 
 <div class="quote-box">
 
-**📜 Interdiction de Habal al-Habala**
+Le Messager d'Allah ﷺ a dit : **« N'allez pas au-devant des marchandises apportées. Celui qui va au-devant et achète, le propriétaire, quand il arrive au marché, a le choix. »**
 
-> **Le Prophète ﷺ a interdit la vente de Habal al-Habala.**
-
-*[Unanimement reconnu]*
+*(Muslim 1519)*
 
 </div>
 
-**Les deux interprétations :**
-
-| Interprétation | Signification |
-|----------------|---------------|
-| **Progéniture de la progéniture** | Ce que la chamelle mettra bas puis ce que sa fille mettra bas |
-| **Terme lointain** | Vente jusqu'à ce que la chamelle mette bas et que sa fille mette bas |
-
-**La cause :** Aléa extrême — l'objet vendu n'existe pas et pourrait ne jamais exister !
-
----
-
-### 🎯 La vente des Madamin et Malaqih
-
-<!-- DIAGRAM:animal-forbidden-sales -->
-
----
-
-### 🎯 La vente des fruits avant leur maturité
+### 🔴 Le citadin qui vend pour le bédouin
 
 <div class="quote-box">
 
-**📜 Interdiction de la vente des fruits**
+Le Messager d'Allah ﷺ a dit : **« Que le citadin ne vende pas pour le bédouin. Laissez les gens : Allah fait subsister les uns par les autres. »**
 
-> **Le Prophète ﷺ a interdit la vente des fruits avant que leur maturité n'apparaisse.**
+*(Muslim 1522)*
 
-*[Unanimement reconnu]*
-
-</div>
-
-<div class="scene-box">
-
-**📖 Scène : Quand la vente est-elle permise ?**
-
-**Le fermier :** Je te vends les fruits de mon palmier.
-
-**L'acheteur :** Mais ils ne sont pas encore rouges !
-
-**Le fermier :** Ils rougiront bientôt, si Allah le veut !
-
-**L'acheteur :** Et si une calamité les frappe avant ?
+Ibn 'Abbas رضي الله عنهما a expliqué : « Qu'il ne soit pas son intermédiaire. » *(Al-Bukhari 2158)*
 
 </div>
-
-**Cause de l'interdiction :**
-
-| Raison | Explication |
-|--------|-------------|
-| **Risque de dommage** | Les fruits peuvent être endommagés avant maturité |
-| **Aléa** | On ne sait pas si le fruit sera bon ou non |
-
-**Quand la vente est-elle permise ?** ✅ Après l'apparition de la maturité (rougissement ou jaunissement)
-
----
-
-## ⚔️ Section 2 : Ventes interdites à cause de l'injustice
-
-### 🔴 La vente Najsh (enchères frauduleuses)
-
-<div class="scene-box">
-
-**📖 Scène : Complot aux enchères**
-
-*Enchères publiques... un homme veut vendre sa voiture...*
-
-**Le vendeur (secrètement à son ami) :** Enchéris sur la voiture pour faire monter le prix, tu auras ta part !
-
-*Aux enchères...*
-
-**L'ami :** Trente mille !
-
-**Un vrai acheteur :** Trente-cinq !
-
-**L'ami :** Quarante !
-
-*L'acheteur pense que la voiture le vaut... il achète à quarante-cinq !*
-
-</div>
-
-<div class="quote-box">
-
-**📜 Interdiction du Najsh**
-
-> **Le Prophète ﷺ a interdit le Najsh.**
-
-*[Unanimement reconnu]*
-
-</div>
-
-**Jugement du Najsh :**
-
-| Partie | Jugement |
-|--------|----------|
-| **Le faux enchérisseur** | Pécheur — il dévore les biens des gens injustement |
-| **Le vendeur complice** | Pécheur complice |
-| **Le contrat** | Valide avec péché selon la majorité |
-
----
-
-### 🔴 Intercepter les caravanes
-
-<div class="scene-box">
-
-**📖 Scène : Exploiter l'ignorant**
-
-*Une caravane marchande arrive du désert...*
-
-*Un homme de Médine sort les intercepter avant qu'ils n'entrent au marché...*
-
-**L'homme :** À combien vendez-vous les dattes ?
-
-**Le bédouin :** À dix dirhams le sa'.
-
-**L'homme :** (sachant que le prix est trente !) J'achète tout ce que vous avez !
-
-*Il achète à dix et revend à trente !*
-
-</div>
-
-<div class="quote-box">
-
-**📜 Interdiction d'intercepter les caravanes**
-
-> **Le Prophète ﷺ a interdit d'intercepter les caravanes pour la vente.**
-
-*[Unanimement reconnu]*
-
-</div>
-
-**La sagesse :**
-
-- 🔴 Protéger les vendeurs de la tromperie
-- ✅ Ils ont le droit de résilier s'ils découvrent le vrai prix
-
----
-
-### 🔴 Le citadin vendant pour le bédouin
-
-<div class="quote-box">
-
-**📜 Interdiction**
-
-> **Le Prophète ﷺ a dit : "Le citadin ne doit pas vendre pour le bédouin."**
-
-*[Unanimement reconnu]*
-
-</div>
-
-<div class="scene-box">
-
-**📖 Scène : L'intermédiaire cupide**
-
-*Un bédouin arrive au marché avec ses moutons pour les vendre...*
-
-**Le citadin :** Ne vends pas aujourd'hui ! Laisse-les moi, je les vendrai pour toi plus cher !
-
-**Le bédouin :** Mais je veux vendre et rentrer !
-
-**Le citadin :** Patience ! L'hiver approche et les prix monteront !
-
-</div>
-
-**La cause :**
-
-| Préjudice | Explication |
-|-----------|-------------|
-| **Sur les habitants du marché** | Ils sont privés de marchandise |
-| **Sur les prix** | Ils augmentent à cause du stockage |
-
----
 
 ### 🔴 L'accaparement (Ihtikar)
 
 <div class="quote-box">
 
-**📜 Menace sévère contre l'accapareur**
+Le Messager d'Allah ﷺ a dit : **« Celui qui accapare est un pécheur. »**
 
-> **Le Prophète ﷺ a dit : "Seul un pécheur accapare."**
-
-*[Rapporté par Muslim]*
+*(Muslim 1605)*
 
 </div>
 
-<div class="scene-box">
+### 🔴 Vendre sur la vente de son frère et enchérir sur son marchandage
 
-**📖 Scène : Cupidité pendant la crise**
+<div class="quote-box">
 
-*Une épidémie frappe le pays... les gens ont besoin de masques et de désinfectants...*
+Le Prophète ﷺ a dit : **« Que certains d'entre vous ne vendent pas sur la vente des autres. »**
 
-**Le commerçant :** Je vais acheter tout le stock et le cacher !
+*(Muslim 1412)*
 
-*Une semaine plus tard...*
+Et : **« Que l'homme ne marchande pas sur le marchandage de son frère. »**
 
-**Le commerçant :** Maintenant je vends à dix fois le prix !
-
-*Les gens n'ont pas d'alternative...*
+*(Muslim 1408)*
 
 </div>
-
-**Définition de l'accaparement :**
-
-<!-- DIAGRAM:hoarding-definition -->
-
-**Ce que le gouvernant peut faire :**
-
-- ✅ Fixer les prix de force sur les accapareurs
-- ✅ Vendre le stock de force au prix normal
 
 ---
 
-### 🔴 La vente 'Ina
+## 🍖 Section 3 : Les ventes interdites à cause de l'objet
 
-<div class="scene-box">
+<div class="quote-box">
 
-**📖 Scène : Usure déguisée**
+Le Prophète ﷺ a dit : **« Allah et Son Messager ont interdit la vente de l'alcool, de la charogne, du porc et des idoles. »**
 
-**Le nécessiteux :** J'ai besoin de mille riyals en liquide.
-
-**Le vendeur :** Prends cet appareil pour mille deux cents à terme.
-
-*Le nécessiteux le prend...*
-
-**Le vendeur :** Maintenant je te le rachète pour neuf cents comptant !
-
-*Résultat : il lui a donné 900 et récupérera 1200 !*
+*(Al-Bukhari 2236, Muslim 1581)*
 
 </div>
 
 <div class="quote-box">
 
-**📜 Menace sur la 'Ina**
+Abu Mas'ud al-Ansari رضي الله عنه a dit : **« Le Messager d'Allah ﷺ a interdit le prix du chien, le salaire de la prostituée et la rétribution du devin. »**
 
-> **Le Prophète ﷺ a dit : "Quand vous pratiquerez la 'Ina... Allah vous infligera une humiliation qu'Il ne lèvera pas jusqu'à ce que vous reveniez à votre religion."**
-
-*[Rapporté par Abu Dawud d'après Ibn 'Umar]*
-
-**⚠️ Note :** Ce hadith est **controversé quant à son authenticité** ; certains spécialistes l'ont affaibli en raison d'une faiblesse dans sa chaîne, et **al-Albani l'a authentifié** ainsi que d'autres. L'interdiction de la 'Ina est établie par d'autres preuves.
+*(Al-Bukhari 2237)*
 
 </div>
 
-**Pourquoi est-ce interdit ?**
-
-<!-- DIAGRAM:inah-sale-reality -->
-
 ---
 
-## 🍖 Section 3 : Ventes interdites à cause de l'objet
+## 🕌 Section 4 : Vendre pendant l'appel du vendredi
 
 <div class="quote-box">
 
-**📜 Le hadith global**
+> **﴿O vous qui avez cru ! Quand on appelle à la Salât du jour du Vendredi, accourez à l'invocation d'Allah et laissez tout négoce. Cela est bien meilleur pour vous, si vous saviez !﴾**
 
-> **Le Prophète ﷺ a dit : "Allah a interdit la vente de l'alcool, de la charogne, du porc et des idoles."**
-
-*[Unanimement reconnu]*
+[Al-Jumu'a : 9]
 
 </div>
-
-<!-- DIAGRAM:forbidden-goods -->
-
-### ⚠️ Exception pour le chien
-
-| Type de chien | Jugement |
-|---------------|----------|
-| **Chien de chasse** | Désaccord — certains l'ont permis |
-| **Chien de garde** | Désaccord — certains l'ont permis |
-| **Autre** | Interdit par consensus |
 
 ---
 
-## 🤝 Section 4 : Ventes interdites pour le droit d'autrui
+## 🎯 Cas pratiques — Teste ta compréhension !
 
-### Vendre sur la vente de son frère
-
-<div class="quote-box">
-
-**📜 Interdiction**
-
-> **Le Prophète ﷺ a dit : "Que l'un de vous ne vende pas sur la vente de son frère."**
-
-*[Unanimement reconnu]*
-
-</div>
+### Cas 1 : Les photos trompeuses
 
 <div class="scene-box">
 
-**📖 Scène : Intervention interdite**
-
-*Zayd et Amr se sont mis d'accord sur l'achat d'une voiture pour cinquante mille...*
-
-*Ils sont encore dans le délai d'option...*
-
-*Khalid arrive :*
-
-**Khalid :** Ô Amr ! Moi je te vends une meilleure voiture au même prix !
-
-</div>
-
-**Quand est-ce interdit ?**
-
-| Situation | Jugement |
-|-----------|----------|
-| **Avant l'accord** | ✅ Permis — la concurrence est légitime |
-| **Après l'accord et avant l'obligation** | ❌ Interdit — atteinte au droit de son frère |
-
----
-
-### Enchérir sur l'enchère de son frère
-
-<div class="quote-box">
-
-**📜 Interdiction**
-
-> **Le Prophète ﷺ a dit : "Que l'homme n'enchérisse pas sur l'enchère de son frère."**
-
-*[Unanimement reconnu]*
-
-</div>
-
-**L'enchère (sawm) :** La négociation et le marchandage.
-
-**Quand est-ce interdit ?** Après **l'inclinaison et l'accord mutuel** — c'est-à-dire après l'accord préliminaire.
-
----
-
-### La vente après l'appel de la prière du vendredi
-
-<div class="quote-box">
-
-**📜 Verset d'interdiction**
-
-> **﴿Ô vous qui croyez ! Quand on appelle à la prière du jour du vendredi, accourez vers le rappel d'Allah et laissez tout négoce﴾**
-
-*[Al-Jumu'a : 9]*
-
-</div>
-
-| Question | Réponse |
-|----------|---------|
-| **Pour qui est-ce interdit ?** | Pour qui la prière du vendredi est obligatoire (homme libre résident) |
-| **Le contrat est-il valide ?** | Désaccord — la majorité : valide avec péché |
-
----
-
-## 📊 Effets des ventes interdites sur le contrat
-
-<!-- DIAGRAM:prohibition-effects -->
-
----
-
-## 📖 Des histoires des pieux prédécesseurs : La piété de l'Imam Ahmad
-
-<div class="scene-box">
-
-**📖 Histoire : Scrupule dans l'argent**
-
-*L'Imam Ahmad ibn Hanbal, qu'Allah lui fasse miséricorde, était pauvre...*
-
-*On lui proposa de l'argent de l'État...*
-
-**L'envoyé :** C'est un don du Trésor public, prends-le ô Imam !
-
-**L'Imam Ahmad :** Je crains qu'il y ait une suspicion.
-
-**L'envoyé :** Mais c'est licite ! Et les gens le prennent !
-
-**L'Imam Ahmad :** "**Abandonner un daniq (petit sou) de haram vaut mieux que mille pèlerinages !**"
-
-</div>
-
-*Et on l'interrogea, qu'Allah lui fasse miséricorde, sur un argent suspect, il dit :*
-
-> **"Le tiers de l'argent des gens est illicite !"**
-
-*Il voulait dire : mettre en garde contre la négligence dans les transactions.*
-
-**La leçon :** 💎 Le scrupule dans les transactions est un signe de foi.
-
----
-
-## 🎯 Cas contemporains — Teste ta compréhension !
-
-### Cas 1 : Fraude dans le marketing en ligne
-
-<div class="scene-box">
-
-**Un vendeur sur Internet** affiche de belles photos du produit...
-
-Mais le vrai produit est **de bien moindre qualité !**
+**Un vendeur en ligne** publie des photos qui cachent les défauts de sa marchandise.
 
 **Question :** Quel est le jugement ?
 
 </div>
 
-**Réponse :**
-- ❌ **Fraude interdite** — "Celui qui nous trompe n'est pas des nôtres"
-- ✅ L'acheteur a droit au retour et au remboursement
-- ⚠️ L'avis négatif honnête : **permis, voire requis pour avertir les gens**
+**Réponse :** ❌ C'est la tromperie que le Prophète ﷺ a reprochée au vendeur qui cachait la nourriture mouillée sous la sèche : **« Celui qui triche n'est pas des miens. »** *(Muslim 102)*
 
 ---
 
-### Cas 2 : Gonfler les prix aux enchères électroniques
+### Cas 2 : Faire monter les enchères
 
 <div class="scene-box">
 
-**Quelqu'un** s'arrange avec son ami pour enchérir sur **eBay** afin de faire monter le prix sur les vrais acheteurs !
+**Un vendeur** demande à un ami d'enchérir sur son propre objet, sans intention d'acheter, pour en faire monter le prix.
 
 **Question :** Quel est le jugement ?
 
 </div>
 
-**Réponse :**
-- ❌ **C'est exactement le Najsh interdit !**
-- Même si c'est électronique, le jugement est le même
-- 🔴 Dévoreur de biens injustement
+**Réponse :** ❌ C'est le **najsh** : **« Ne faites pas de fausses enchères. »** *(Al-Bukhari 2150)*
 
 ---
 
-### Cas 3 : Accaparer les masques pendant l'épidémie
+### Cas 3 : Ouvrir le magasin à l'appel du vendredi
 
 <div class="scene-box">
 
-**Un commerçant** achète tous les masques et désinfectants pendant l'épidémie...
-
-Puis les vend **plusieurs fois leur prix !**
+**Yusuf** garde son magasin ouvert et continue de vendre après l'appel à la prière du vendredi.
 
 **Question :** Quel est le jugement ?
 
 </div>
 
-**Réponse :**
-- ❌ **Accaparement interdit** — "Seul un pécheur accapare"
-- 🔴 Parmi les pires injustices en temps de besoin
-- ✅ Le gouvernant peut fixer les prix et confisquer le stock
-
----
-
-### Cas 4 : Ouvrir le magasin pendant le vendredi
-
-<div class="scene-box">
-
-**Un commerçant** ouvre son magasin et vend pendant le sermon du vendredi.
-
-**Question :** Quel est le jugement ?
-
-</div>
-
-**Réponse :**
-- ❌ **Interdit** pour qui la prière du vendredi est obligatoire
-- ⚠️ Le contrat : valide avec péché selon la majorité
-- ✅ Le devoir : fermer le magasin et aller prier
-
----
-
-### Cas 5 : Acheter un téléphone volé
-
-<div class="scene-box">
-
-**Quelqu'un** trouve un téléphone neuf vendu à **moitié prix**...
-
-Il soupçonne qu'il est volé mais le vendeur nie !
-
-**Question :** Quel est le jugement ?
-
-</div>
-
-**Réponse :**
-- ❌ **Il n'est pas permis d'acheter avec un doute sérieux**
-- 🔴 L'acheteur est complice du péché s'il achète
-- ✅ Règle d'or : "Ce sur quoi les gens posent beaucoup de questions, laisse-le"
+**Réponse :** ❌ Allah ordonne à ceux qui ont cru d'**accourir à l'invocation d'Allah et de laisser tout négoce** quand on appelle à la prière du vendredi *(Al-Jumu'a : 9)*.
 
 ---
 
 ## 💎 Résumé de la leçon
 
-| Cause de l'interdiction | Exemples | Jugement |
-|-------------------------|----------|----------|
-| **Aléa** | Caillou, toucher, Habal al-Habala | Nul |
-| **Injustice** | Najsh, intercepter les caravanes, accaparement | Interdit (valide avec péché) |
-| **Objet illicite** | Alcool, porc, idoles | Nul |
-| **Droit d'autrui** | Vendre sur la vente, heure du vendredi | Interdit |
+| Catégorie | Ventes | Preuve |
+|-----------|--------|--------|
+| **Incertitude** | Caillou, toucher, jet, habal al-habala, fruits avant maturité | Muslim 1513 ; Al-Bukhari 2146, 2143, 1486 |
+| **Tort fait à autrui** | Najsh, caravanes, citadin pour le bédouin, accaparement, vente sur la vente | Al-Bukhari 2150 ; Muslim 1519, 1522, 1605, 1412, 1408 |
+| **Objet interdit** | Alcool, charogne, porc, idoles, chien | Al-Bukhari 2236, 2237 |
+| **Moment** | L'appel du vendredi | Al-Jumu'a 9 |
 
 ---
 
 ## 🤔 Pause et réflexion
 
-<div class="scene-box">
-
-**Question à méditer :**
-
-Tu es vendeur... et tout le marché triche : ils mélangent le bon et le mauvais.
-
-Si tu ne fais pas comme eux... **tu perdras des clients**.
-
-**Que fais-tu ?**
-
-</div>
-
 <div class="quote-box">
 
-**📜 Rappelle-toi toujours**
+Le Prophète ﷺ a dit : **« Les deux parties à une vente ont le choix tant qu'elles ne se sont pas séparées. Si elles sont sincères et expliquent clairement, leur vente est bénie. Si elles mentent et cachent, la bénédiction de leur vente est effacée. »**
 
-> **Le Prophète ﷺ a dit : "Les deux parties ont le choix tant qu'elles ne se sont pas séparées. S'ils sont honnêtes et transparents, leur vente sera bénie. S'ils cachent et mentent, la bénédiction de leur vente sera effacée."**
-
-*[Unanimement reconnu]*
-
-- 🔴 La fraude est interdite même si tout le monde la pratique
-- ✅ "Celui qui abandonne quelque chose pour Allah, Allah le lui remplace par mieux"
-- 💡 L'honnêteté est bénédiction, la fraude efface la bénédiction
+*(Al-Bukhari 2110, Muslim 1532)*
 
 </div>
 

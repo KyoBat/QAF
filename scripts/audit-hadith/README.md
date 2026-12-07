@@ -24,6 +24,11 @@ python3 align_arabic.py  $L             # l'arabe cité en fr/en figure dans l'a
 python3 find.py "إنما الأعمال بالنيات" bukhari muslim   # chercher un texte
 python3 ayah.py 2:255 7:205             # verset + Hamidullah + Saheeh International
 python3 structure.py $L --sections      # inventaire des sections (ancien)
+
+# Résolutions de l'Académie internationale du fiqh islamique (OCI)
+python3 iifa.py index                   # une fois : les ~260 résolutions dans .corpus/
+python3 iifa.py cherche "التأمين"       # numéro, titre et lien
+python3 iifa.py lit 9 ["التأمين التجاري"]  # texte entier, ou les phrases qui contiennent le mot
 ```
 
 `prune.py` : suppressions identiques dans les trois langues, par position (section, ligne
@@ -41,3 +46,8 @@ rapporteur non nommé ou seulement « maqbūl », combinaison critiquée) est
 retirée, même si al-Albānī la juge bonne. En cas de doute, ou pour toute
 information sans source (hadith, parole de savant, règle de fiqh, conseil
 présenté comme établi), on retire. Numérotation de Muslim : ‘Abd al-Bāqī.
+
+Verdicts contemporains (banque, assurance, devises…) : gardés seulement s'ils
+reprennent une résolution de l'Académie dont le numéro, la session et le texte
+ont été lus avec `iifa.py`. Citer « résolution n° 9, 2ᵉ session (Djeddah, 1985) » :
+le site écrit les numéros entre parenthèses dans un ordre qui varie.

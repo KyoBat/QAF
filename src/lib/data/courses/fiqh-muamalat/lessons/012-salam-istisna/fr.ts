@@ -1,414 +1,150 @@
-export const contentFr = `# Salam et Istisna' — La vente à terme licite
+export const contentFr = `# 🌾 Le Salam et l'Istisna' — Payer aujourd'hui, recevoir demain
 
-<div class="scene-box">
-
-**📖 La scène : Le marché de Médine — Première année de l'Hégire**
-
-*Le Messager d'Allah ﷺ arriva à Médine et trouva ses habitants pratiquant des transactions qu'ils avaient connues à l'époque pré-islamique. L'un d'eux venait voir l'agriculteur et lui donnait de l'argent à l'avance en échange d'une récolte qu'il obtiendrait dans un an ou deux...*
-
-**L'Ansari :** *(s'approchant d'un agriculteur au marché)*
-Ô Abu Untel, j'ai cinquante dinars. Je te les donne maintenant, et tu me donnes les dattes de ton palmier l'année prochaine.
-
-**L'agriculteur :** *(ayant besoin d'argent pour subvenir aux besoins de sa famille)*
-Oui, c'est ce que nous avons l'habitude de faire. Mais... *(regardant autour de lui avec hésitation)* le Prophète ﷺ est venu parmi nous, demandons-lui le jugement de cela.
-
-**Le Messager d'Allah ﷺ :** *(entendant leur question et répondant)*
-**« Quiconque fait une vente Salam, qu'il le fasse avec une mesure connue, un poids connu, jusqu'à un terme connu. »**
-
-*C'est ainsi que le Prophète ﷺ réglementa la transaction Salam : il ne l'interdit pas car les gens en avaient besoin, mais l'encadra avec des conditions qui préservent les droits de tous.*
-
-</div>
+> **Cette leçon** présente la vente Salam d'après la Sunna, puis les décisions de l'Académie internationale du fiqh islamique sur le Salam et sur l'Istisna' (la commande d'un objet à fabriquer).
 
 ---
 
-## Première partie : La vente Salam
+## Première partie : la vente Salam
 
 ### Définition du Salam
 
-<div class="quote-box">
-
-**📜 Définition juridique**
-
-**Étymologiquement :** Salam et Salaf ont le même sens, qui est **l'avancement** — c'est-à-dire avancer le paiement.
-
-**Techniquement :**
-> **Vente d'un bien décrit garanti par le vendeur, contre un prix payé d'avance**
->
-> C'est-à-dire : payer le prix **maintenant**, en échange d'une marchandise décrite qui sera livrée **plus tard**.
-
-</div>
-
-<!-- DIAGRAM:salam-definition -->
-
----
+Le **salam** (ou **salaf**) est une vente où **le prix est payé tout de suite** et où **la marchandise, décrite précisément, est livrée à un terme fixé**.
 
 ### Légitimité du Salam
 
 <div class="quote-box">
 
-**📜 Preuve du Coran**
+**📜 Le hadith du Salam**
 
-> Allah dit : ﴾Ô vous qui avez cru ! Quand vous contractez une dette à échéance déterminée, mettez-la par écrit﴿ [Al-Baqarah : 282]
+Ibn 'Abbas رضي الله عنهما a dit : le Prophète ﷺ arriva à Médine alors que les gens payaient d'avance les fruits pour un an et pour deux ans. Il dit :
 
-**Ibn Abbas رضي الله عنهما a dit :**
-*« J'atteste que le Salaf garanti jusqu'à un terme déterminé, Allah l'a rendu licite dans Son Livre et l'a autorisé. »*
+> **« Celui qui paie d'avance pour des dattes, qu'il le fasse pour une mesure connue et un poids connu, jusqu'à un terme connu. »**
+
+*(Al-Bukhari 2240, Muslim 1604)*
 
 </div>
 
 <div class="quote-box">
 
-**📜 Preuve de la Sunna**
+**📜 La pratique des Compagnons**
 
-> D'après Ibn Abbas رضي الله عنهما : **Le Prophète ﷺ arriva à Médine alors que les gens faisaient le Salam sur les fruits pour un an ou deux**, il dit :
->
-> **« Quiconque fait une vente Salam, qu'il le fasse avec une mesure connue, un poids connu, jusqu'à un terme connu. »**
->
-> [Bukhari et Muslim]
+'Abdullah ibn Abi Awfa رضي الله عنه a dit : **« Nous payions d'avance, à l'époque du Messager d'Allah ﷺ, d'Abu Bakr et de 'Umar, pour du blé, de l'orge, des raisins secs et des dattes. »**
+
+*(Al-Bukhari 2242)*
 
 </div>
 
-<!-- DIAGRAM:salam-legitimacy -->
+### Les conditions tirées du hadith
 
----
+| Condition | Preuve |
+|-----------|--------|
+| **Une mesure connue** (volume) | « une mesure connue » |
+| **Un poids connu** | « un poids connu » |
+| **Un terme connu** | « jusqu'à un terme connu » |
+| **Le prix payé d'avance** | Le sens même du salam : « payer d'avance » |
 
-### Conditions de validité du Salam
+*(Al-Bukhari 2240, Muslim 1604)*
 
-<div class="scene-box">
+### Ce qu'a décidé l'Académie du fiqh sur le Salam
 
-**📖 La scène : Une leçon dans un cercle de fiqh**
+<div class="quote-box">
 
-**Le cheikh :** Ô étudiants en science, le Salam a des conditions sur trois axes. Écoutez bien...
+**📜 Résolution n° 85, 9ᵉ session (Abou Dhabi, 1995)**
 
-</div>
-
-#### Premièrement : Conditions concernant le prix (capital du Salam)
-
-<!-- DIAGRAM:salam-price-conditions -->
-
-#### Deuxièmement : Conditions concernant le bien (l'objet du Salam)
-
-<!-- DIAGRAM:salam-object-conditions -->
-
-#### Troisièmement : Conditions concernant le terme
-
-<!-- DIAGRAM:salam-term-conditions -->
-
----
-
-### Ce qui n'est pas valide dans le Salam
-
-<!-- DIAGRAM:salam-invalid-items -->
-
----
-
-### Règles du Salam
-
-#### 1. Livraison de l'objet du Salam
-
-<!-- DIAGRAM:salam-delivery-rules -->
-
-#### 2. Vente de l'objet du Salam avant réception
-
-<!-- DIAGRAM:salam-sale-before-receipt -->
-
-#### 3. Prendre un substitut
-
-<!-- DIAGRAM:salam-substitute-rules -->
-
----
-
-## Deuxième partie : Le contrat Istisna'
-
-<div class="scene-box">
-
-**📖 La scène : Kufa — L'époque de l'Imam Abu Hanifa**
-
-*Un homme entre dans l'atelier d'un menuisier célèbre au marché de Kufa...*
-
-**L'homme :** Maître, je voudrais que tu me fabriques un lit en bois de noyer, avec ces dimensions *(lui montrant un papier)*, et je le veux dans un mois.
-
-**Le menuisier :** Le prix est vingt dinars. Tu paies maintenant ou à la livraison ?
-
-**L'homme :** La moitié maintenant, et la moitié à la livraison.
-
-**Le menuisier :** C'est convenu. *(lui serrant la main)*
-
-*Voici la forme de l'Istisna' que l'Imam Abu Hanifa رحمه الله a autorisée, il dit : « Les gens le pratiquent depuis l'époque du Prophète ﷺ jusqu'à nos jours sans objection. »*
+- Le salam porte sur **tout ce qu'on peut vendre** et dont on peut **décrire précisément les caractéristiques** : matières premières, récoltes ou produits fabriqués.
+- Le terme doit être **connu** : une date, ou un événement certain comme la saison de la récolte.
+- Le prix est en principe **versé dans la séance** ; un retard de deux ou trois jours est toléré.
+- L'acheteur peut demander **un gage ou un garant** au vendeur.
+- Si le vendeur ne peut livrer au terme, l'acheteur choisit **d'attendre** ou **d'annuler et de reprendre son capital** ; si c'est par gêne, on lui accorde un délai.
+- ❌ **Aucune pénalité de retard** ne peut être stipulée : la marchandise est une dette, et l'on ne peut pas augmenter une dette pour retard.
+- ❌ On ne peut pas faire d'une **dette existante** le prix d'un salam : ce serait vendre une dette contre une dette.
 
 </div>
+
+---
+
+## Deuxième partie : le contrat d'Istisna'
 
 ### Définition de l'Istisna'
 
-<div class="quote-box">
+L'**istisna'** est la commande d'un objet **à fabriquer** : le client demande à un fabricant de lui faire un meuble, une maison, une machine…, selon une description, pour un prix convenu.
 
-**📜 Définition juridique**
+### Différence avec le Salam
 
-**Étymologiquement :** Demander la fabrication.
+| | Salam | Istisna' |
+|--|-------|----------|
+| **Objet** | Tout bien qu'on peut décrire précisément | Un objet à fabriquer |
+| **Paiement** | D'avance, dans la séance | Peut être différé ou échelonné |
+| **Source** | Al-Bukhari 2240 ; résolution 85 | Résolution 65 |
 
-**Techniquement :**
-> **Contrat sur un bien garanti qui nécessite du travail**
->
-> Le fabricant le fabrique avec ses propres matériaux.
-
-</div>
-
-<!-- DIAGRAM:istisna-definition -->
-
----
-
-### Différence entre Salam et Istisna'
-
-<!-- DIAGRAM:salam-vs-istisna -->
-
-<!-- DIAGRAM:selling-exceptions-tree -->
-
----
-
-### Légitimité de l'Istisna'
-
-<!-- DIAGRAM:istisna-legitimacy -->
-
----
-
-### Conditions de validité de l'Istisna'
-
-<!-- DIAGRAM:istisna-conditions -->
-
----
-
-### Formes de l'Istisna'
-
-<!-- DIAGRAM:istisna-forms -->
-
----
-
-### Règles de l'Istisna'
-
-#### 1. Caractère obligatoire du contrat
-
-<!-- DIAGRAM:istisna-binding -->
-
-#### 2. Propriété du produit
-
-<!-- DIAGRAM:istisna-ownership-transfer -->
-
-#### 3. Responsabilité du fabricant
-
-<!-- DIAGRAM:istisna-manufacturer-guarantees -->
-
-#### 4. Retard de livraison
-
-<!-- DIAGRAM:istisna-delay-rules -->
-
----
-
-## Applications contemporaines
-
-### Le Salam dans les produits agricoles
-
-<!-- DIAGRAM:salam-agricultural-contemporary -->
-
-### L'Istisna' dans l'immobilier
-
-<!-- DIAGRAM:istisna-real-estate -->
-
-### L'Istisna' dans l'industrie
-
-<!-- DIAGRAM:istisna-industrial -->
-
----
-
-### Rôle du Salam et de l'Istisna' dans la finance islamique
-
-<!-- DIAGRAM:islamic-finance-role -->
-
----
-
-## 📖 Récits des Salaf
-
-<div class="scene-box">
-
-**📖 Ibn Abbas témoigne de la légitimité du Salam**
-
-*L'Imam Bukhari rapporte dans son Sahih...*
-
-**Abdullah ibn Abbas رضي الله عنهما :** *(debout dans une assemblée de science)*
-J'atteste que **le Salaf garanti jusqu'à un terme déterminé**, Allah l'a rendu licite dans Son Livre et l'a autorisé.
-
-**Un des présents :** Quelle est ta preuve, ô Ibn Abbas ?
-
-**Ibn Abbas :** *(récitant avec humilité)*
-﴾Ô vous qui avez cru ! Quand vous contractez une dette à échéance déterminée, mettez-la par écrit﴿
-
-Puis il dit : **Le Prophète ﷺ arriva à Médine alors que les gens faisaient le Salam sur les fruits pour un an, deux ans et trois ans. Le Prophète ﷺ réglementa cette transaction sans l'interdire, mais l'encadra en disant : « avec une mesure connue, un poids connu, jusqu'à un terme connu. »**
-
-</div>
-
----
-
-<div class="scene-box">
-
-**📖 La sagesse de l'Imam Abu Hanifa sur l'Istisna'**
-
-*Dans son cercle à la mosquée de Kufa, l'Imam Abu Hanifa رحمه الله fut interrogé...*
-
-**Le questionneur :** Ô Imam, certains disent : l'Istisna' c'est vendre ce que tu n'as pas, comment est-ce permis ?
-
-**Abu Hanifa :** *(souriant)*
-Mon fils, **les gens le pratiquent depuis l'époque du Prophète ﷺ jusqu'à nos jours sans objection**, c'est donc un consensus pratique.
-
-**Le questionneur :** Comment cela ?
-
-**Abu Hanifa :** Regarde autour de toi au marché de Kufa. Les gens demandent aux artisans :
-- La fabrication d'épées et d'armures
-- La fabrication de chaussures et de vêtements
-- La construction de maisons et de meubles
-
-Et ils leur paient le prix à l'avance ou à terme, **et aucun savant ne les a critiqués**. C'est le consensus de la Oumma par la pratique, et il est plus fort que le consensus par la parole.
-
-</div>
-
----
-
-## 🎯 Cas contemporains
-
-### Premier cas : La précommande (Pre-order) de téléphones
-
-<div class="case-box">
-
-**📱 Cas : Pre-order pour le nouveau téléphone**
-
-**Question :** Apple a annoncé un nouvel iPhone et a ouvert les précommandes. Est-il permis de payer maintenant et de recevoir dans deux mois ?
-
-**Réponse :** ✅ **Permis — sous forme de Salam**
-
-**Conditions remplies :**
-- ✓ Spécifications précises (type, capacité, couleur)
-- ✓ Date de livraison déterminée
-- ✓ Prix reçu à la commande
-- ✓ Bien décrit en responsabilité (pas un téléphone spécifique)
-
-</div>
-
----
-
-### Deuxième cas : Le financement participatif (Crowdfunding)
-
-<div class="case-box">
-
-**💡 Cas : Kickstarter pour une montre connectée**
-
-**Question :** Le site Kickstarter présente un projet de fabrication d'une montre connectée. Les acheteurs paient maintenant et le produit sera fabriqué et livré dans 8 mois. Quel est le jugement ?
-
-**Réponse :** ✅ **Permis — sous forme d'Istisna'**
-
-**À condition que :**
-- ✓ Les spécifications du produit soient précises
-- ✓ Le fabricant s'engage sur la date de livraison
-- ✓ Le fabricant assume les risques de fabrication
-
-**⚠️ Avertissement :** Si le projet échoue et que rien n'est produit → l'argent doit être remboursé aux acheteurs
-
-</div>
-
----
-
-### Troisième cas : Achat d'appartement sur plan
-
-<div class="case-box">
-
-**🏠 Cas : Achat d'un appartement en construction**
-
-**Question :** Une société immobilière vend des appartements qui seront construits dans deux ans. Quelle est la méthode conforme à la Charia pour contracter ?
-
-**Réponse :** ✅ **Permis — sous forme d'Istisna'**
-
-**Conditions légales :**
-1. Spécifications via les plans et dessins
-2. Calendrier des étapes de construction et livraisons partielles
-3. Paiements échelonnés permis
-4. Garantie du promoteur jusqu'à la livraison finale
-5. Droit de l'acheteur de résilier en cas de non-conformité
-
-**Mode de paiement :** 20% Contrat → 30% Fondations → 30% Structure → 20% Livraison
-
-</div>
-
----
-
-### Quatrième cas : Réservation de récoltes à l'avance
-
-<div class="case-box">
-
-**🌾 Cas : Achat de blé avant la récolte**
-
-**Question :** Un marchand veut acheter une récolte de blé d'un agriculteur six mois avant la récolte. Comment le contrat est-il valide ?
-
-**Réponse :** ✅ **Permis — sous forme de Salam**
-
-| Élément | Détail |
-|---|---|
-| 💰 Prix | Payé intégralement à la signature du contrat |
-| 📦 Quantité | 100 tonnes |
-| 🌾 Type | Blé égyptien première qualité |
-| 📅 Date | Après la récolte en août |
-| 📍 Lieu | Entrepôt du marchand dans telle ville |
-
-</div>
-
----
-
-### Cinquième cas : Fabrication de meubles sur mesure
-
-<div class="case-box">
-
-**🪑 Cas : Commande d'une chambre à coucher chez le menuisier**
-
-**Question :** J'ai demandé à un menuisier de fabriquer une chambre à coucher avec un design personnalisé. Nous avons convenu du prix et de la livraison dans un mois. Est-il permis de payer la moitié d'avance ?
-
-**Réponse :** ✅ **Permis — c'est de l'Istisna'**
-
-**Avantage de l'Istisna' concernant le prix :** Le prix dans l'Istisna' est **flexible** :
-- ✓ Paiement total anticipé
-- ✓ Paiement total différé
-- ✓ Paiement échelonné
-
-*(Contrairement au Salam où l'anticipation du paiement est requise)*
-
-</div>
-
----
-
-## 💡 Pause et réflexion
+### Ce qu'a décidé l'Académie du fiqh sur l'Istisna'
 
 <div class="quote-box">
 
-**📜 Question de réflexion**
+**📜 Résolution n° 65, 7ᵉ session (Djeddah, 1992)**
 
-À notre époque se sont répandues les plateformes de financement participatif (Crowdfunding) qui financent des projets qui n'existent pas encore.
-
-**Réfléchissez à ces questions :**
-
-1️⃣ Comment pouvons-nous bénéficier du fiqh des Salaf sur le Salam et l'Istisna' pour réglementer ces transactions ?
-
-2️⃣ Quelle est la différence entre l'investissement licite et le jeu de hasard sur ces plateformes ?
-
-3️⃣ Est-ce que la présence de conditions claires et de garanties transforme la transaction du gharar vers la licéité ?
-
-**La réponse :**
-Plus les spécifications sont précises, les garanties claires et les risques définis et connus, plus la transaction est proche de la licéité et éloignée du gharar interdit.
+- Le contrat d'istisna' **engage les deux parties** si ses piliers et conditions sont réunis.
+- Il faut préciser **la catégorie, le type, la quantité et les caractéristiques** de l'objet commandé, ainsi que **le délai**.
+- Le prix peut être **entièrement différé** ou **payé en échéances** connues.
+- Le contrat peut comporter une **clause pénale** convenue entre les parties, sauf en cas de force majeure.
 
 </div>
+
+---
+
+## 🎯 Cas pratiques
+
+### Cas 1 : Réserver la récolte à l'avance
+
+<div class="scene-box">
+
+**Un commerçant** paie aujourd'hui à un agriculteur 1000 kg de dattes d'une variété précise, livrables à la prochaine récolte.
+
+**Question :** Est-ce valide ?
+
+</div>
+
+**Réponse :** ✅ C'est le salam que pratiquaient les Compagnons *(Al-Bukhari 2242)*, avec une quantité connue et un terme connu *(Al-Bukhari 2240)*. La saison de la récolte peut servir de terme (résolution n° 85).
+
+---
+
+### Cas 2 : Les meubles sur mesure
+
+<div class="scene-box">
+
+**Ahmad** commande à un menuisier une cuisine sur mesure, décrite précisément, livrable dans trois mois, payée en trois fois.
+
+**Question :** Est-ce valide ?
+
+</div>
+
+**Réponse :** ✅ C'est un istisna' : la résolution n° 65 permet le paiement échelonné, et le contrat engage les deux parties.
+
+---
+
+### Cas 3 : La pénalité de retard
+
+<div class="scene-box">
+
+**L'acheteur d'un salam** veut stipuler : « Pour chaque semaine de retard dans la livraison, tu me devras 100 € de plus. »
+
+**Question :** Est-ce permis ?
+
+</div>
+
+**Réponse :** ❌ Non dans le salam : la résolution n° 85 interdit la clause pénale de retard, car la marchandise est une dette. Dans l'**istisna'**, en revanche, la résolution n° 65 l'autorise.
 
 ---
 
 ## Résumé de la leçon
 
-<!-- DIAGRAM:lesson-summary-table -->
-
-<!-- DIAGRAM:important-rules-summary -->
+| Élément | Preuve |
+|---------|--------|
+| **Le Salam est permis** | Al-Bukhari 2240, 2242 ; Muslim 1604 |
+| **Quantité, poids et terme connus** | Al-Bukhari 2240 ; Muslim 1604 |
+| **Les règles détaillées du Salam** | Académie du fiqh, résolution 85 |
+| **L'Istisna'** | Résolution 65 |
 
 ---
 
-*Rabbi Zidni 'Ilman — Seigneur, augmente ma science*
-`;
+**Ô Seigneur, augmente ma science !** 📖`;

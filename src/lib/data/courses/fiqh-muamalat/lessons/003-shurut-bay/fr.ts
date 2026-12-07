@@ -1,483 +1,183 @@
 export const contentFr = `# ⚖️ Les Conditions de la Vente — Les règles qui protègent vos contrats
 
-<div class="scene-box">
-
-**📖 Scène d'ouverture : Une leçon à la mosquée de Koufa**
-
-*Mosquée de Koufa... Un cercle de savoir entoure l'Imam Ibrahim an-Nakha'i, qu'Allah lui fasse miséricorde...*
-
-*Un jeune homme entre en hâte... s'assoit dans le cercle...*
-
-**Le jeune homme :** Ô Imam, je veux aller au marché pour commercer !
-
-**L'Imam Ibrahim :** As-tu appris les règles de la vente ?
-
-**Le jeune homme :** Non... Je les apprendrai par la pratique !
-
-*L'Imam se lève et dit fermement :*
-
-**L'Imam Ibrahim :** « Celui qui entre au marché sans connaissance du fiqh mangera l'usure, qu'il le veuille ou non ! »
-
-*Silence dans le cercle... puis l'Imam continue :*
-
-**L'Imam Ibrahim :** « Apprends les conditions de la vente avant de vendre... car combien de contrats ont une apparence valide mais un fond corrompu ! »
-
-</div>
-
-> **Cette leçon** t'enseignera les conditions qui rendent tes contrats valides ici-bas et dans l'au-delà.
+> **Cette leçon** présente les conditions de la vente que le Coran et la Sunna établissent : le consentement, la maturité, la propriété de ce qu'on vend, et la connaissance de la marchandise et de son prix.
 
 ---
 
-## 📖 Introduction : Pourquoi les conditions ?
+## 📖 Introduction : les conditions posées par les contractants
 
 <div class="quote-box">
 
-**📜 Le hadith fondamental**
+**📜 Les conditions engagent…**
 
-Le Prophète ﷺ a dit :
+Le Messager d'Allah ﷺ a dit : **« Les musulmans sont tenus par leurs conditions. »**
 
-> **« Les musulmans sont liés par leurs conditions, sauf une condition qui rend licite l'illicite ou illicite le licite. »**
-
-*(Rapporté par Abu Dawud et at-Tirmidhi)*
+*(Abu Dawud 3594)*
 
 </div>
-
-**Les conditions dans la vente ont deux fonctions :**
-
-1. **Protection des droits** — Prévenir l'injustice et la fraude
-2. **Garantie du consentement** — Assurer le vrai consentement mutuel
-
----
-
-## 📋 Catégories des conditions de la vente
-
-<!-- DIAGRAM:sale-conditions-categories -->
-
----
-
-## 👥 Conditions des contractants (vendeur et acheteur)
-
-### Première condition : La raison 🧠
-
-<div class="scene-box">
-
-**📖 Scène : Au magasin**
-
-*Un homme inconscient à cause de l'ivresse entre dans un magasin...*
-
-*Il désigne un article et donne de l'argent...*
-
-**Le propriétaire :** Est-ce une vente valide ?
-
-</div>
-
-**Réponse :** ❌ Non, car **la raison est une condition** chez le contractant.
-
-| État | Jugement |
-|------|----------|
-| **Le fou** | ❌ Son contrat est invalide absolument |
-| **L'ivre** | ❌ Son contrat est invalide selon l'avis correct |
-| **Le dormeur** | ❌ Son contrat est invalide |
-| **L'évanoui** | ❌ Son contrat est invalide |
-
-### Deuxième condition : Le discernement et la majorité 👦
-
-<!-- DIAGRAM:child-dispositions -->
-
-<div class="scene-box">
-
-**📖 Scène : L'enfant et l'épicerie**
-
-*Ahmad (10 ans) va à l'épicerie avec la permission de son père pour acheter du pain...*
-
-**Question :** Cette vente est-elle valide ?
-
-</div>
-
-**Réponse :** ✅ Oui, car c'est un **enfant discernant** et la transaction est **mineure et autorisée**.
-
-### Troisième condition : La maturité financière 💰
 
 <div class="quote-box">
 
-**📜 Le verset de la maturité**
+**📜 … sauf celles contraires au Livre d'Allah**
 
-Allah تعالى a dit :
+Le Prophète ﷺ a dit : **« Qu'ont donc des hommes à poser des conditions qui ne sont pas dans le Livre d'Allah ? Toute condition qui n'est pas dans le Livre d'Allah est nulle, même s'il y en avait cent. »**
 
-> **﴿Éprouvez les orphelins jusqu'à ce qu'ils atteignent l'âge du mariage. Si vous leur trouvez de la maturité, remettez-leur leurs biens﴾**
-
-[An-Nissa : 6]
+*(Al-Bukhari 2168, Muslim 1504)*
 
 </div>
 
-**La maturité (rushd) :** Bonne gestion des biens.
+**Exemple d'une condition acceptée :** Jabir رضي الله عنه vendit son chameau au Prophète ﷺ en se réservant de le monter jusqu'à sa famille *(Al-Bukhari 2718, Muslim 715)*.
 
-**Le prodigue (safih) :** Celui qui gaspille ses biens — on lui interdit de disposer.
+---
 
-### Quatrième condition : Le libre arbitre (consentement) 🤝
+## 👥 Conditions des contractants
+
+### Le consentement 🤝
 
 <div class="quote-box">
 
-**📜 Le verset du consentement mutuel**
+> **﴿Mais qu'il y ait du négoce (légal), entre vous, par consentement mutuel﴾**
 
-Allah تعالى a dit :
-
-> **﴿Sauf s'il s'agit d'un commerce par consentement mutuel﴾**
-
-[An-Nissa : 29]
+[An-Nisa : 29]
 
 </div>
 
-**Types de contrainte :**
+Une vente arrachée sans consentement ne remplit pas cette condition du verset.
 
-| Type | Définition | Exemple | Jugement |
-|------|------------|---------|----------|
-| **Contrainte absolue** | Menace de mort ou mutilation | « Vends ou je te tue ! » | ❌ Annule le contrat |
-| **Contrainte relative** | Menace de frapper ou emprisonner | « Vends ou je t'emprisonne ! » | ❌ Annule selon la majorité |
-
----
-
-## 📦 Conditions de la marchandise (objet du contrat)
-
-### Première condition : L'existence 🔍
-
-<div class="scene-box">
-
-**📖 Scène : Vente de l'inexistant**
-
-**Le vendeur :** Je te vends le fœtus dans le ventre de cette vache pour mille !
-
-**L'acheteur :** Quand naîtra-t-il ?
-
-**Le vendeur :** Je ne sais pas... peut-être dans un mois ou deux !
-
-</div>
-
-**Réponse :** ❌ **Invalide** — C'est la vente de l'inexistant.
-
-**Ce qu'on ne peut pas vendre :**
-
-- ❌ Le fœtus dans le ventre (avant la naissance)
-- ❌ Ce qui n'a pas encore été créé
-- ❌ Les fruits avant leur maturité (sauf condition de cueillette)
-
-**Exception : La vente Salam**
+### La maturité dans la gestion des biens 💰
 
 <div class="quote-box">
 
-**📜 Hadith du Salam**
+> **﴿Et éprouvez (la capacité) des orphelins jusqu'à ce qu'ils atteignent (l'aptitude) au mariage ; et si vous ressentez en eux une bonne conduite, remettez-leur leurs biens﴾**
 
-Le Prophète ﷺ a dit :
-
-> **« Celui qui fait un paiement anticipé, qu'il le fasse pour une mesure connue, un poids connu, jusqu'à un terme connu. »**
-
-*(Unanimement reconnu)*
+[An-Nisa : 6]
 
 </div>
 
-### Deuxième condition : Être un bien licite 💎
+Le verset lie la remise des biens à la **bonne conduite (rushd)** : la capacité de bien gérer ce qu'on possède.
 
-**Bien licite (mutaqawwam) :** Ce dont l'usage est permis légalement.
+---
 
-<!-- DIAGRAM:unlawful-items -->
+## 📦 Conditions de la marchandise
+
+### 1. Une chose dont la vente est permise 💎
 
 <div class="quote-box">
 
-**📜 Hadith de l'interdiction du prix**
+Le Prophète ﷺ a dit : **« Allah et Son Messager ont interdit la vente de l'alcool, de la charogne, du porc et des idoles. »**
 
-Le Prophète ﷺ a dit :
+*(Al-Bukhari 2236, Muslim 1581)*
 
-> **« Quand Allah interdit une chose, Il interdit son prix. »**
+Et il a dit : **« Quand Allah interdit à un peuple de manger une chose, Il leur interdit son prix. »**
 
-*(Rapporté par Ahmad et Abu Dawud)*
+*(Abu Dawud 3488)*
 
 </div>
 
-### Troisième condition : La propriété du vendeur 🔑
+### 2. La propriété du vendeur 🔑
 
 <div class="quote-box">
 
-**📜 Hadith interdisant de vendre ce qu'on ne possède pas**
+Hakim ibn Hizam رضي الله عنه dit : « Ô Messager d'Allah, un homme vient me demander de lui vendre ce que je n'ai pas ; dois-je l'acheter pour lui au marché ? » Il répondit : **« Ne vends pas ce que tu n'as pas. »**
 
-Le Prophète ﷺ a dit :
-
-> **« Ne vends pas ce que tu ne possèdes pas. »**
-
-*(Rapporté par Abu Dawud et at-Tirmidhi)*
+*(Abu Dawud 3503, at-Tirmidhi 1232)*
 
 </div>
 
-**Exception :** Le mandataire et le tuteur — ils vendent avec autorisation.
-
-### Quatrième condition : La capacité de livraison 🚚
-
-<div class="scene-box">
-
-**📖 Scène : Vente de l'impossible à livrer**
-
-**Le vendeur :** Je te vends ce pigeon qui vole dans le ciel !
-
-**L'acheteur :** Comment le prendre ?!
-
-**Le vendeur :** C'est ton problème !
-
-</div>
-
-**Réponse :** ❌ **Nul** — On ne peut vendre ce qu'on ne peut livrer.
-
-**Exemples d'invalidité :**
-
-| Objet vendu | Raison |
-|-------------|--------|
-| L'oiseau dans le ciel | Impossible à attraper |
-| Le poisson dans l'eau | Impossible à saisir |
-| L'esclave fugitif | Introuvable |
-| Le bien usurpé | Impossible à récupérer |
-
-### Cinquième condition : La connaissance de la marchandise 📋
+### 3. La connaissance de la marchandise 📋
 
 <div class="quote-box">
 
-**📜 Hadith interdisant l'incertitude**
+Abu Hurayra رضي الله عنه a dit : **« Le Messager d'Allah ﷺ a interdit la vente au caillou et la vente d'incertitude (gharar). »**
 
-Le Prophète ﷺ a dit :
-
-> **Il a interdit la vente aux cailloux et la vente d'incertitude (gharar).**
-
-*(Rapporté par Muslim)*
+*(Muslim 1513)*
 
 </div>
 
-**Moyens de connaître la marchandise :**
+**Ventes de la Jahiliyya interdites :**
 
-| Moyen | Exemple |
-|-------|---------|
-| **Vision directe** | J'ai vu la voiture et l'ai inspectée |
-| **Description précise** | Description détaillée des spécifications |
-| **Échantillon** | Échantillon de la marchandise |
+| Vente | Preuve |
+|-------|--------|
+| **Vente au caillou** | Muslim 1513 |
+| **Vente au toucher (mulamasa) et vente au jet (munabadha)** | Al-Bukhari 2146 |
+| **Vente « habal al-habala »** : payable quand la chamelle mettra bas, puis que son petit mettra bas | Al-Bukhari 2143 |
+| **Vente des fruits avant que leur maturité n'apparaisse** | Al-Bukhari 1486, 1487 |
 
-**Ventes de la Jahiliyya interdites (pour ignorance) :**
+### 4. L'exception de la vente Salam
 
-| Vente | Description |
-|-------|-------------|
-| **Vente aux cailloux** | Lance le caillou, ce sur quoi il tombe est à toi |
-| **Vente au toucher** | Ce que tu touches est à toi pour tel prix |
-| **Vente par jet** | Ce que je te jette est à toi |
-
----
-
-## 💵 Conditions du prix
-
-<!-- DIAGRAM:price-conditions -->
-
-**L'ignorance du prix vicie la vente !**
-
-<div class="scene-box">
-
-**📖 Scène : Le prix inconnu**
-
-**Le vendeur :** Je te vends la voiture au prix que tu jugeras convenable !
-
-**L'acheteur :** Donc je paie ce que je veux ?
-
-</div>
-
-**Réponse :** ❌ **Invalide** — Le prix est inconnu.
-
----
-
-## 📝 Conditions de la formule
-
-### 1. La concordance entre l'offre et l'acceptation
-
-<!-- DIAGRAM:offer-acceptance-correspondence -->
-
-### 2. La continuité entre l'offre et l'acceptation
-
-- Pas de long intervalle entre elles
-- Un court intervalle ne nuit pas
-
-### 3. L'absence de suspension à une condition future
-
-- Le principe dans la vente est **l'immédiateté**
-- La suspension à une condition inconnue : **désaccord** entre les savants
-
----
-
-## 📋 Les conditions dans la vente (ce qu'impose une partie)
-
-<!-- DIAGRAM:conditions-types -->
-
-### Conditions valides ✅
-
-| Type | Exemple |
-|------|---------|
-| **Condition implicite** | Garantie de la marchandise par le vendeur avant livraison |
-| **Condition d'intérêt** | Exiger une caution ou un garant |
-| **Condition de qualité** | Exiger une couleur spécifique pour la voiture |
-| **Condition de service** | Exiger la livraison à domicile |
-
-### Conditions viciées ❌
-
-| Type | Exemple |
-|------|---------|
-| **Condition contradictoire** | Interdire à l'acheteur de revendre ou de donner |
-| **Condition illicite** | Stipuler de l'usure ou de l'incertitude |
-| **Condition irréalisable** | Stipuler l'impossible |
-
----
-
-## 📊 Effet de l'absence des conditions
-
-| Condition absente | Effet sur le contrat | Exemple |
-|-------------------|----------------------|---------|
-| **Condition de conclusion** | Vente **nulle** dès l'origine | Vente du fou |
-| **Condition de validité** | Vente **viciée** (rectifiable) | Vente de l'inconnu |
-| **Condition d'exécution** | Vente **suspendue** (attend l'approbation) | Vente du non-propriétaire |
-| **Condition de fermeté** | Vente **valide mais résiliable** | Vente avec option |
-
----
-
-## 📖 Des histoires des pieux prédécesseurs : La piété de l'Imam Ahmad
-
-<div class="scene-box">
-
-**📖 Histoire : Honnêteté dans les conditions**
-
-*Un homme vint voir l'Imam Ahmad ibn Hanbal, qu'Allah lui fasse miséricorde...*
-
-**L'homme :** Ô Imam, j'ai acheté une marchandise d'un homme, puis j'ai découvert qu'il était **contraint** de vendre par son créancier !
-
-**L'Imam Ahmad :** « La vente du contraint n'est pas valide, car le consentement est une condition. **Rends-lui son bien et reprends ton argent.** »
-
-**L'homme :** Mais je ne savais pas qu'il était contraint au moment de l'achat !
-
-**L'Imam Ahmad :** « Cela te nuit-il de rendre le droit à son propriétaire ? Le Prophète ﷺ a dit : **Restitue le dépôt à celui qui te l'a confié, et ne trahis pas celui qui t'a trahi.** »
-
-</div>
-
-**La leçon :** Les conditions de la vente ont été établies pour protéger les droits. Le commerçant musulman veille à la **validité de ses contrats**, pas seulement à leur apparence.
-
----
-
-## 🎯 Cas contemporains — Teste ta compréhension !
-
-### Cas 1 : Achat par un enfant
-
-<div class="scene-box">
-
-Un **père** a envoyé son fils (**10 ans**) acheter du pain à l'épicerie.
-
-**Question :** Cette vente est-elle valide ?
-
-</div>
-
-**Réponse :** ✅ Oui, car :
-- L'enfant est **discernant**
-- La transaction est **mineure**
-- Elle est **autorisée** coutumièrement par le tuteur
-
----
-
-### Cas 2 : La vente avec arrhes
-
-<div class="scene-box">
-
-**Zayd** a versé des arrhes (5000) pour réserver un appartement à 200 000.
-
-Puis il s'est **rétracté** et n'a pas finalisé l'achat.
-
-**Question :** A-t-il droit au remboursement des arrhes ?
-
-</div>
-
-**Réponse :** ❌ Non, selon l'avis prépondérant.
+Le paiement d'avance d'une marchandise livrée plus tard est permis, à condition d'en fixer la mesure et le terme :
 
 <div class="quote-box">
 
-**📜 Règle des arrhes**
+Le Prophète ﷺ a dit : **« Celui qui paie d'avance pour une chose, qu'il le fasse pour une mesure connue et un poids connu, jusqu'à un terme connu. »**
 
-- Les arrhes sont **permises** selon les Hanbalites et le Conseil du Fiqh Islamique
-- **La majorité interdit les arrhes** (Hanafites, Malikites et Shafi'ites) en raison du hadith interdisant la vente avec arrhes (rapporté par Ahmad et Abu Dawud), bien que sa chaîne soit faible
-- **L'avis contemporain prépondérant :** La permission par nécessité, adoptée par le Conseil du Fiqh
-- Si la vente est conclue : elles sont déduites du prix
-- Sinon : le vendeur les garde (compensation pour avoir réservé le bien)
+*(Al-Bukhari 2240, Muslim 1604)*
 
 </div>
 
 ---
 
-### Cas 3 : Vente d'une voiture hypothéquée
+## 🎯 Cas pratiques — Teste ta compréhension !
+
+### Cas 1 : Vendre ce qu'on ne possède pas encore
 
 <div class="scene-box">
 
-**Ali** a vendu sa voiture alors qu'elle était **hypothéquée à la banque** sans en informer l'acheteur.
+**Le commerçant** vend au client une marchandise qu'il n'a **pas encore achetée** au fournisseur, en comptant l'acheter ensuite.
 
 **Question :** Quel est le jugement ?
 
 </div>
 
-**Réponse :** ❌ La vente est **viciée**.
+**Réponse :** ❌ C'est exactement la question de Hakim ibn Hizam : **« Ne vends pas ce que tu n'as pas. »** *(Abu Dawud 3503)*
 
-**Raison :**
-- Le bien hypothéqué est grevé d'un droit d'autrui
-- Le vendeur ne peut pas faire la livraison complète
-
-**Solution :** Lever l'hypothèque d'abord ou informer l'acheteur.
+**Alternative :** La vente Salam, avec un prix payé d'avance, une mesure connue et un terme connu *(Al-Bukhari 2240)*.
 
 ---
 
-### Cas 4 : Achat à tempérament à un prix plus élevé
+### Cas 2 : Comptant ou à tempérament
 
 <div class="scene-box">
 
-Prix du téléphone **au comptant : 1000 €**
-
-Prix **à tempérament : 1200 €**
+Prix du téléphone **au comptant : 1000 €**. Prix **à tempérament : 1200 €**.
 
 **Question :** Est-ce de l'usure ?
 
 </div>
 
-**Réponse :** ✅ **Non, c'est permis** — si le prix est déterminé au moment du contrat.
+**Réponse :** L'Académie internationale du fiqh islamique (résolution n° 51, 6ᵉ session, Djeddah, 1990) a décidé :
 
-<div class="quote-box">
-
-**📜 Ce qui est interdit :**
-
-Dire : « Prends-le pour 1000 au comptant ou 1200 à tempérament » **sans préciser** lequel — car c'est **deux ventes en une**.
-
-</div>
+- ✅ le prix à terme **peut être plus élevé** que le prix au comptant, et l'on peut annoncer les deux prix ;
+- ❌ mais la vente n'est valide que si les deux parties **choisissent fermement** l'un des deux prix au moment du contrat ; conclure en restant indécis entre les deux n'est pas permis ;
+- ❌ en cas de retard de paiement, **aucune majoration** ne peut être imposée à l'acheteur : c'est de l'usure.
 
 ---
 
-### Cas 5 : Vendre ce qu'on ne possède pas
+### Cas 3 : Les arrhes
 
 <div class="scene-box">
 
-**Le commerçant** a promis au client de lui vendre une marchandise **demain** alors qu'il ne l'a **pas encore achetée** au fournisseur.
+**Zayd** verse 5000 € d'arrhes pour réserver un appartement à 200 000 €, puis renonce à l'achat.
 
-**Question :** Quel est le jugement ?
+**Question :** Le vendeur peut-il garder les arrhes ?
 
 </div>
 
-**Réponse :** ❌ **Interdit** — vendre avant de posséder.
-
-**Alternatives correctes :**
-1. **Promesse non contraignante** — puis il achète puis il vend
-2. **Contrat Salam** — avec ses conditions
+**Réponse :** L'Académie internationale du fiqh islamique (résolution n° 72, 8ᵉ session, Brunei, 1993) a jugé la vente avec arrhes **permise** si le délai d'attente est **limité dans le temps**. Les arrhes sont déduites du prix si l'achat se fait, et reviennent au vendeur si l'acheteur renonce.
 
 ---
 
 ## 💎 Résumé de la leçon
 
-| Élément | Détail |
-|---------|--------|
-| **Conditions des contractants** | Raison, discernement, maturité, libre arbitre |
-| **Conditions de la marchandise** | Existence, licéité, propriété, capacité, connaissance |
-| **Conditions du prix** | Connaissance, capacité, propriété |
-| **Conditions de la formule** | Concordance, continuité, non-suspension |
-| **Effet de l'absence** | Nullité, vice ou suspension |
+| Condition | Preuve |
+|-----------|--------|
+| **Les conditions engagent, sauf celles contraires au Livre d'Allah** | Abu Dawud 3594 ; Al-Bukhari 2168 ; Muslim 1504 |
+| **Le consentement** | An-Nisa 29 |
+| **La maturité** | An-Nisa 6 |
+| **Une chose permise** | Al-Bukhari 2236 ; Muslim 1581 ; Abu Dawud 3488 |
+| **La propriété** | Abu Dawud 3503 ; at-Tirmidhi 1232 |
+| **La connaissance de la marchandise** | Muslim 1513 ; Al-Bukhari 2146, 2143, 1486 |
+| **Le Salam** | Al-Bukhari 2240 ; Muslim 1604 |
 
 ---
 
@@ -487,7 +187,7 @@ Dire : « Prends-le pour 1000 au comptant ou 1200 à tempérament » **sans pré
 
 **Question à méditer :**
 
-Si tu sais que le contrat que tu conclus a un **défaut légal** mais qu'il est **légal**...
+Si la loi de ton pays autorise un contrat que la Sunna interdit...
 
 **Le conclus-tu ?**
 
@@ -497,10 +197,7 @@ Si tu sais que le contrat que tu conclus a un **défaut légal** mais qu'il est 
 
 **📜 Rappelle-toi toujours**
 
-- Le jugement religieux prime sur la loi positive
-- « Les musulmans sont liés par leurs conditions sauf une qui rend licite l'illicite ou illicite le licite »
-- Apprends les conditions **avant** d'entrer dans les contrats
-- Parmi les pieux prédécesseurs, certains **apprenaient les règles de la vente avant d'entrer au marché**
+« Toute condition qui n'est pas dans le Livre d'Allah est nulle, même s'il y en avait cent. » *(Al-Bukhari 2168)*
 
 </div>
 
