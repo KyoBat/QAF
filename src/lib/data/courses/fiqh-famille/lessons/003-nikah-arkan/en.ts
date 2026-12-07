@@ -1,387 +1,259 @@
 /**
- * Family Fiqh - Lesson 003: Pillars of Marriage (Arkan al-Nikah)
- * English content - Immersive version
+ * Family Fiqh - Lesson 003: The Pillars of Marriage (Arkan an-Nikah)
+ * English Content - Immersive Version
  */
 
-export const contentEn = `# 📜 Pillars of Marriage — The Foundations of a Valid Union
+export const contentEn = `# 🏛️ The Pillars of Marriage — Without Which the Contract Does Not Exist
 
-> **The Prophet ﷺ said:**
+> **﴿And how could you take it while you have gone in unto each other and they have taken from you a solemn covenant?﴾**
 >
-> **"There is no marriage except with a guardian and two witnesses."**
->
-> — **[At-Tirmidhi and Ibn Majah]**
+> — **[An-Nisa: 21]**
 
 ---
 
 ## 📖 Introduction
 
-### 📜 Scene: The Invalid Marriage
+### A marriage without foundations
 
-> **A community center, years later...**
->
-> A woman came crying to the imam:
->
-> *"We married without my father's knowledge. He refused, so we did it ourselves with two friends as witnesses..."*
->
-> The imam asked: *"Who conducted the marriage?"*
->
-> She said: *"Just us and our friends. Is that not enough?"*
->
-> The imam said with sadness:
->
-> **"Sister, without a guardian (wali), the majority of scholars say your marriage is invalid..."**
->
-> She collapsed: *"But we have children now!"*
+🏚️ Imagine a house built without foundations...
 
-> ⚠️ **Not knowing the pillars of marriage can lead to tragedy!**
+*It may look beautiful from the outside. The walls are painted. The windows shine. But at the first earthquake... it collapses.*
+
+Marriage works the same way:
+
+| Appearance | What the texts say |
+|------------|--------------------|
+| 💒 A big ceremony, but no guardian | "Her marriage is void" (Abu Dawud 2083) |
+| 👗 A beautiful dress, but the woman did not consent | The Prophet ﷺ annulled such a marriage (Al-Bukhari 5138) |
+| 💍 A diamond ring, but with a forbidden woman | "Prohibited to you [for marriage] are…" (An-Nisa: 23) |
+| 📸 Perfect photos, but for a limited time | Allah has forbidden it until the Day of Resurrection (Muslim 1406) |
+
+> 🎯 **The Quran calls marriage "a solemn covenant"**: it has conditions that the Sunnah specifies.
 
 ---
 
-### 📜 Scene: The Proper Marriage
+## 1️⃣ The Two Spouses
 
-> **In a masjid...**
->
-> The father said: *"I give you my daughter in marriage according to the Book of Allah and the Sunnah of His Messenger."*
->
-> The groom said: *"I accept her in marriage according to the Book of Allah and the Sunnah of His Messenger."*
->
-> Two trustworthy witnesses were present.
->
-> The imam said:
->
-> **"The marriage is complete. May Allah bless you both."**
+### ❌ Women forbidden in marriage
 
-> 🎯 **Simple, clear, valid — this is the Islamic marriage!**
+> **﴿Prohibited to you [for marriage] are your mothers, your daughters, your sisters, your father's sisters, your mother's sisters, your brother's daughters, your sister's daughters, your [milk] mothers who nursed you, your sisters through nursing, your wives' mothers, and your step-daughters under your guardianship [born] of your wives unto whom you have gone in. But if you have not gone in unto them, there is no sin upon you. And [also prohibited are] the wives of your sons who are from your [own] loins, and that you take [in marriage] two sisters simultaneously﴾**
+>
+> — **[An-Nisa: 23]**
+
+| Type | Examples from the verse |
+|------|-------------------------|
+| 🩸 **By blood** | Mother, daughter, sister, aunts, nieces |
+| 🍼 **By nursing** | Milk mother, milk sister |
+| 💍 **By marriage** | Wife's mother, wife's daughter (after consummation), son's wife, two sisters together |
+
+> 💡 The impediments to marriage are detailed in **lesson 4**.
 
 ---
 
-## 📖 What Are the Pillars of Marriage?
+## 2️⃣ The Woman's Consent
 
-### Definition
+> The Prophet ﷺ said: **"A previously married woman is not married until she is consulted, and a virgin is not married until her permission is sought."** They said: *"O Messenger of Allah, and how is her permission?"* He said: **"That she remains silent."**
+>
+> — **[Al-Bukhari 5136, Muslim 1419]**
 
-> **Rukn (Pillar)**: An essential component without which the contract is invalid.
-
-### The Pillars According to Schools
-
-| School | The Pillars |
-|--------|-------------|
-| 🔵 Hanafi | Only the offer (ijab) and acceptance (qabul) |
-| 🟢 Maliki | Wali, mahr, spouses, contract wording |
-| 🟠 Shafi'i | Spouses, wali, two witnesses, offer and acceptance |
-| ⚫ Hanbali | Spouses, offer and acceptance |
-
-### What All Agree On
-
-| Element | Status |
-|---------|--------|
-| ✅ Offer and acceptance | Essential by all |
-| ✅ Two spouses | Obviously essential |
-| ⚖️ Wali | Required by majority |
-| ⚖️ Witnesses | Required by majority |
+> Khansa' bint Khidham (may Allah be pleased with her) had been married before. **Her father married her off while she disliked it.** She came to the Messenger of Allah ﷺ, and **he annulled her marriage**.
+>
+> — **[Al-Bukhari 5138]**
 
 ---
 
-## 1️⃣ The Offer and Acceptance (Ijab & Qabul)
+## 3️⃣ The Guardian (Al-Wali)
 
-### Definition
-
-| Term | Meaning |
-|------|---------|
-| **Ijab** | The statement from the wali's side |
-| **Qabul** | The statement from the groom's side |
-
-### Conditions
-
-| Condition | Explanation |
-|-----------|-------------|
-| 🗣️ Clear wording | "I marry you" or "I give you in marriage" |
-| ⚡ In one session | Both must happen together |
-| 🔊 Audible | Both parties must hear |
-| 🎯 Matching | Acceptance must match the offer |
-
-### Examples of Valid Wording
-
-| Wali Says | Groom Says |
-|-----------|------------|
-| "I give you my daughter Fatima in marriage" | "I accept her in marriage" |
-| "I marry you to my daughter" | "I accept this marriage" |
-
-### Invalid Wordings
-
-| Statement | Why Invalid |
-|-----------|-------------|
-| "I might give you..." | Uncertainty |
-| "I promise to marry you to her" | Promise, not contract |
-| "I give her temporarily" | Not a real marriage |
-
----
-
-## 2️⃣ The Two Spouses
-
-### Conditions for the Groom
-
-| Condition | Explanation |
-|-----------|-------------|
-| 👨 Male | Marriage is between man and woman |
-| 🕌 Muslim | If marrying a Muslim woman |
-| 🔒 Not prohibited to her | No impediment between them |
-| ✅ Specific person | Must be identified |
-
-### Conditions for the Bride
-
-| Condition | Explanation |
-|-----------|-------------|
-| 👩 Female | Marriage is between man and woman |
-| 🔒 Not prohibited to him | No impediment between them |
-| ✅ Specific person | Must be identified |
-| 🔓 Free to marry | Not married or in 'iddah |
-
----
-
-## 3️⃣ The Guardian (Wali)
-
-### The Evidence
+### 📜 The evidence
 
 > The Prophet ﷺ said:
 >
-> **"Any woman who marries without the permission of her guardian, her marriage is invalid, her marriage is invalid, her marriage is invalid."**
+> **"There is no marriage without a guardian."**
 >
-> — **[At-Tirmidhi]**
+> — **[Abu Dawud 2085, At-Tirmidhi 1101]**
 
-### Order of Guardianship
-
-| Priority | Guardian |
-|----------|----------|
-| 1️⃣ | Father |
-| 2️⃣ | Grandfather (father's father) |
-| 3️⃣ | Son (if she has one from previous marriage) |
-| 4️⃣ | Brother (full, then half from father) |
-| 5️⃣ | Nephew |
-| 6️⃣ | Uncle (paternal) |
-| 7️⃣ | Cousin (paternal uncle's son) |
-| 8️⃣ | Muslim judge (Sultan) |
-
-### Conditions for the Wali
-
-| Condition | Explanation |
-|-----------|-------------|
-| 👨 Male | By majority |
-| 🕌 Muslim | If the bride is Muslim |
-| 🔞 Adult | Has reached puberty |
-| 🧠 Sane | Sound mind |
-| ⚖️ Not disqualified | Not a sinner openly |
-
-### When There Is No Wali
-
-> The Prophet ﷺ said:
+> The Prophet ﷺ also said:
 >
-> **"The Sultan is the wali of whoever has no wali."**
+> **"Any woman who marries without the permission of her guardians, her marriage is void"** — three times — **"If he has consummated it, the dowry is hers for what he obtained from her. And if they dispute, the ruler is the guardian of the one who has no guardian."**
 >
-> — **[Abu Dawud and At-Tirmidhi]**
+> — **[Abu Dawud 2083]**
 
-> 💡 **In Muslim lands, the judge. In non-Muslim lands, the imam or community leader.**
+**Three times!** To stress its seriousness.
+
+### ⚠️ The guardian must not prevent the marriage
+
+The sister of Ma'qil ibn Yasar had been divorced. At the end of her waiting period, her former husband asked for her hand again, and Ma'qil refused out of pride. Allah revealed:
+
+> **﴿And when you divorce women and they have fulfilled their term, do not prevent them from remarrying their [former] husbands if they agree among themselves on an acceptable basis﴾**
+>
+> — **[Al-Baqarah: 232]**
+
+The Messenger of Allah ﷺ called him and recited the verse to him: **he gave up his pride and submitted to the command of Allah.**
+
+> — **[Al-Bukhari 5331]**
 
 ---
 
-## 4️⃣ The Witnesses
+## 4️⃣ Offer and Acceptance
 
-### The Evidence
+Marriage is a **contract** concluded by words: an **offer** (ijab) and an **acceptance** (qabul).
 
-> The Prophet ﷺ said:
+### 📜 A contract concluded by the Prophet ﷺ
+
+> A woman came to offer herself to the Messenger of Allah ﷺ. A man said: *"Marry her to me, if you have no need of her."* The Prophet ﷺ asked him whether he had something to give her as dowry. He had only his waist-wrapper. The Prophet ﷺ told him: **"Look for something, even an iron ring."** He found nothing. He asked him: **"Do you know anything of the Quran?"** He said: *"Yes, such and such surah."* The Prophet ﷺ said: **"We have married her to you for what you know of the Quran."**
 >
-> **"There is no marriage except with a wali and two witnesses of good character."**
+> — **[Al-Bukhari 5135]**
+
+| Step | In the hadith |
+|------|---------------|
+| 🙋 **The request** | "Marry her to me" |
+| 💰 **The dowry** | "Look for something, even an iron ring" |
+| 📜 **The contract formula** | "We have married her to you…" |
+
+### ❌ No marriage for a limited time (mut'ah)
+
+> 'Ali ibn Abi Talib (may Allah be pleased with him) reports that **the Messenger of Allah ﷺ forbade temporary marriage (mut'ah) on the day of Khaybar**.
 >
-> — **[Reported by Al-Bayhaqi]**
+> — **[Al-Bukhari 4216, Muslim 1407]**
 
-### Conditions for Witnesses
+> The Prophet ﷺ said: **"O people! I had permitted you temporary marriage with women. Allah has forbidden it until the Day of Resurrection."**
+>
+> — **[Muslim 1406]**
 
-| Condition | Explanation |
-|-----------|-------------|
-| 2️⃣ At least two | Minimum number |
-| 👨👨 Male | By majority (or one man and two women by some) |
-| 🕌 Muslim | By consensus |
-| 🔞 Adult | Of legal age |
-| 🧠 Sane | Sound mind |
-| ⚖️ Just ('Adl) | Of good character |
-| 👀👂 Present | Hear and understand the contract |
+---
+
+## 5️⃣ The Dowry (Mahr)
+
+> **﴿And give the women [upon marriage] their [bridal] gifts graciously. But if they give up willingly to you anything of it, then take it in satisfaction and ease.﴾**
+>
+> — **[An-Nisa: 4]**
+
+### 📜 Story: Fatimah's dowry
+
+'Ali (may Allah be pleased with him) relates that he married Fatimah, the daughter of the Prophet ﷺ:
+
+> **'Ali**: "O Messenger of Allah, let me consummate the marriage with her."
+>
+> **The Prophet ﷺ**: "Give her something."
+>
+> **'Ali**: "I have nothing."
+>
+> **The Prophet ﷺ**: "Where is your hutamiyyah coat of mail?"
+>
+> **'Ali**: "I have it."
+>
+> **The Prophet ﷺ**: "Give it to her."
+>
+> — **[An-Nasa'i 3375, Abu Dawud 2125]**
+
+> 💡 **Reflection**: The dowry of Fatimah, the daughter of the Prophet ﷺ, was a coat of mail. Why do we turn the dowry into an obstacle to marriage?
+
+---
+
+## 6️⃣ Announcing the Marriage
+
+> The Prophet ﷺ said: **"What distinguishes the lawful from the unlawful is the drum and the voice at the wedding."**
+>
+> — **[An-Nasa'i 3369]**
 
 ---
 
 ## 📊 Summary Table
 
-| Pillar | Condition | Evidence |
-|--------|-----------|----------|
-| 📜 Offer & Acceptance | Clear, matching, in one session | Consensus |
-| 👰🤵 Two Spouses | Specific, free to marry, no impediments | Quran & Sunnah |
-| 👨‍👧 Wali | Male, Muslim, adult, sane | Hadith |
-| 👥 Witnesses | Two Muslim men of good character | Hadith |
+| Element | Evidence | What the text says |
+|---------|----------|--------------------|
+| 👫 **Spouses without impediment** | An-Nisa: 23 | "Prohibited to you [for marriage] are…" |
+| 🙋‍♀️ **The woman's consent** | Al-Bukhari 5136, 5138 | The Prophet ﷺ annulled the marriage imposed on Khansa' |
+| 👨 **The guardian** | Abu Dawud 2085, 2083 | "There is no marriage without a guardian" |
+| 📜 **Offer and acceptance** | Al-Bukhari 5135 | "We have married her to you…" |
+| 💰 **The dowry** | An-Nisa: 4 | "And give the women [upon marriage] their [bridal] gifts" |
+| 📢 **Announcement** | An-Nasa'i 3369 | "What distinguishes the lawful from the unlawful…" |
 
 ---
 
-## 📜 Story: The Marriage of Fatimah
+## 🎯 Practical Cases
 
-### The Simplest of Weddings
+### 📱 Case 1: Marriage by video call
 
-> When **Ali** — may Allah be pleased with him — married **Fatimah** — the Prophet's ﷺ daughter:
+> **Situation**: Ahmad lives in France. Maryam lives in Egypt. They want to marry but cannot meet for months.
 >
-> - The mahr was his armor (simple)
-> - The ceremony was simple
-> - The Prophet ﷺ was her wali
-> - Witnesses were present
-> - A small walimah was held
-
-> 🎯 **The most blessed marriage was the simplest!**
-
----
-
-## 🎯 Contemporary Cases
-
-### 🏛️ Case 1: Civil Marriage Only
-
-> **Situation**: A couple had a civil marriage at the court but no Islamic ceremony.
-
-**❓ Are they Islamically married?**
+> May they conclude the contract by **video call**?
 
 <details>
-<summary>📜 Click for answer</summary>
+<summary>📜 See the answer</summary>
 
-**Analysis:**
-
-| Element | Status |
-|---------|--------|
-| 📜 Offer and acceptance | May be present |
-| 👨‍👧 Wali | Often not present |
-| 👥 Muslim witnesses | Usually not present |
-
-> 💡 **Civil marriage alone is usually insufficient. An Islamic contract must be done!**
+The International Islamic Fiqh Academy (resolution no. 52, 6th session, Jeddah, 1990) set out the rules for contracts concluded by modern means of communication, then specified that **these rules do not apply to marriage, because marriage requires witnesses**.
 
 </details>
 
 ---
 
-### 📱 Case 2: Marriage Over Phone/Video
+### 👩 Case 2: The woman who marries herself without a guardian
 
-> **Situation**: The groom is abroad and wants to conduct the nikah over video call.
-
-**❓ Is this valid?**
-
-<details>
-<summary>📜 Click for answer</summary>
-
-**Scholarly positions:**
-
-| View | Position |
-|------|----------|
-| 🟢 Permissible | If identity is verified, witnesses are present physically on both sides |
-| 🟡 Better | To have a representative (wakeel) |
-| ⚖️ Most scholars | Allow it with proper verification |
-
-> 💡 **The key is verification of identity and presence of witnesses!**
-
-</details>
-
----
-
-### 👨‍👧 Case 3: Father Refuses Without Valid Reason
-
-> **Situation**: The father refuses a pious, suitable suitor due to racism.
-
-**❓ What can she do?**
-
-<details>
-<summary>📜 Click for answer</summary>
-
-**The solution:**
-
-| Step | Action |
-|------|--------|
-| 1️⃣ | Try to convince the father |
-| 2️⃣ | Involve family elders |
-| 3️⃣ | If he persists in injustice, go to an Islamic authority |
-| 4️⃣ | The judge can act as wali |
-
-> 💡 **The wali cannot prevent marriage for invalid reasons!**
-
-</details>
-
----
-
-### 💒 Case 4: Secret Marriage
-
-> **Situation**: They married secretly without families knowing.
-
-**❓ Is this valid?**
-
-<details>
-<summary>📜 Click for answer</summary>
-
-**Important distinction:**
-
-| Element | Required? |
-|---------|-----------|
-| 👨‍👧 Wali | Yes (by majority) |
-| 👥 Witnesses | Yes |
-| 📢 Public announcement | Recommended, not a pillar |
-
-> 💡 **If wali and witnesses are present, it's valid but discouraged to hide it!**
-
-</details>
-
----
-
-### 👩‍⚖️ Case 5: Woman Acting as Her Own Wali
-
-> **Situation**: A woman says she doesn't need a wali because she's independent.
-
-**❓ What is the ruling?**
-
-<details>
-<summary>📜 Click for answer</summary>
-
-**Majority position:**
-
-| Opinion | View |
-|---------|------|
-| 🔵 Hanafi | Adult virgin may give herself in marriage (minority view) |
-| 🟢🟠⚫ Majority | Wali is essential; without him, marriage is invalid |
-
-> 💡 **The majority is that a wali is required regardless of her age or status!**
-
-</details>
-
----
-
-## ⚠️ Common Mistakes
-
-### What Invalidates the Marriage
-
-| Mistake | Problem |
-|---------|---------|
-| ❌ No wali | Invalid by majority |
-| ❌ No witnesses | Invalid |
-| ❌ One party not consenting | Invalid |
-| ❌ During her 'iddah | Invalid |
-| ❌ To a prohibited person | Invalid |
-
----
-
-## 💭 Reflection
-
-> **Umar ibn al-Khattab** — may Allah be pleased with him — said:
+> **Situation**: A 35-year-old woman, educated and responsible, no longer has a father. She marries herself off without going through her uncle.
 >
-> **"Marriage is not valid except with a wali and two just witnesses."**
+> Is her marriage valid?
 
-> 🎯 **The pillars protect the institution of marriage and the rights of all parties!**
+<details>
+<summary>📜 See the answer</summary>
+
+The Prophet ﷺ said: **"There is no marriage without a guardian."** [Abu Dawud 2085]
+
+And: **"Any woman who marries without the permission of her guardians, her marriage is void."** [Abu Dawud 2083]
+
+**And if she has no guardian?** The same hadith answers: **"The ruler is the guardian of the one who has no guardian."**
+
+</details>
 
 ---
 
-## 📚 Summary
+### 👨‍👧 Case 3: The father who marries off his daughter without her consent
 
-| Pillar | Requirement |
-|--------|-------------|
-| 📜 Offer & Acceptance | Clear words, matching, same session |
-| 👰🤵 Spouses | Specific, free, no impediments |
-| 👨‍👧 Wali | Required by majority, follows order |
-| 👥 Witnesses | Two just Muslim men |
-| 💰 Mahr | Required but not pillar (will study separately) |
+> **Situation**: Salma's father, she being divorced, announces that he has married her to a cousin back home. Salma does not want him.
+>
+> Does this marriage stand?
+
+<details>
+<summary>📜 See the answer</summary>
+
+This is exactly the case of Khansa' bint Khidham: **her father married her off while she disliked it, and the Prophet ﷺ annulled her marriage.** [Al-Bukhari 5138]
+
+The Prophet ﷺ said: **"A previously married woman is not married until she is consulted."** [Al-Bukhari 5136]
+
+</details>
+
+---
+
+## 💭 Pause for Reflection
+
+> 🤔 **A question for you**:
+>
+> The Sunnah requires a **guardian** and the woman's **consent** for marriage.
+>
+> **Reflect**:
+> - Why does marriage require both the woman's agreement and that of her guardian?
+> - How do these two conditions protect the woman?
+
+---
+
+## ✅ Lesson Summary
+
+| Element | Remember |
+|---------|----------|
+| 👫 **The two spouses** | Without impediment (An-Nisa: 23) |
+| 🙋‍♀️ **Consent** | The woman is consulted; the virgin's silence is her consent (Al-Bukhari 5136) |
+| 👨 **The guardian** | "There is no marriage without a guardian" (Abu Dawud 2085); he must not prevent the marriage (Al-Baqarah: 232) |
+| 📜 **Offer and acceptance** | "We have married her to you…" (Al-Bukhari 5135); no marriage for a limited time (Muslim 1406) |
+| 💰 **The dowry** | A right of the wife, even if modest (An-Nisa: 4) |
+| 📢 **Announcement** | The drum and the voice (An-Nasa'i 3369) |
+
+---
+
+## 🔜 Next Lesson
+
+**Valid vs Invalid Marriage**: Which marriages did the Sunnah forbid? What are the impediments to marriage?
+
+---
+
+*My Lord, increase me in knowledge* 📚
 `;

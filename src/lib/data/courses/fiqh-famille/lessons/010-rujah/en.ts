@@ -1,11 +1,11 @@
 /**
- * Family Fiqh - Lesson 010: Al-Raj'ah (Taking Back the Wife)
- * English content - Immersive version
+ * Family Fiqh - Lesson 010: Taking Back (Ar-Raj'ah)
+ * English Content - Immersive Version
  */
 
-export const contentEn = `# 🔄 Al-Raj'ah — Taking Back the Wife
+export const contentEn = `# 🔄 Taking Back (Ar-Raj'ah) — The Second Chance
 
-> **﴿ And their husbands have more right to take them back in this [period] if they want reconciliation ﴾**
+> **﴿And their husbands have more right to take them back in this [period] if they want reconciliation﴾**
 >
 > — **[Al-Baqarah: 228]**
 
@@ -13,376 +13,219 @@ export const contentEn = `# 🔄 Al-Raj'ah — Taking Back the Wife
 
 ## 📖 Introduction
 
-### 📜 Scene: A Second Chance
+### 📜 Scene: Regret after divorce
 
-> **The morning after...**
+> Ahmad divorced his wife in a moment of anger. A week later, he deeply regrets it.
 >
-> He woke up filled with regret. The words he said last night echoed in his mind:
+> He thinks of his children. Of their story. Of everything they have built.
 >
-> *"I divorce you!"*
->
-> Now his home felt empty. His children were crying.
->
-> He called the imam:
->
-> *"Sheikh, I made a terrible mistake. I divorced my wife in anger. Is there any way to fix this?"*
->
-> The imam asked: *"Is this the first or second divorce?"*
->
-> He said: *"The first..."*
->
-> The imam asked: *"How many days ago?"*
->
-> He said: *"Just last night..."*
->
-> The imam said:
->
-> **"Alhamdulillah, Allah has given you the right to take her back! This is called raj'ah. You can bring her back without a new contract — but don't waste this mercy!"**
+> *"If only I could go back..."*
 
-> 🎯 **Raj'ah is a door of mercy that Allah left open — don't let it close!**
+✅ **Good news: if it is a first or second divorce and the 'iddah is not over, he can take her back.**
+
+> 🎯 **Allah has given spouses a second chance: raj'ah (taking back).**
 
 ---
 
-## 📖 Definition of Raj'ah
+## 📖 What Is Raj'ah?
 
-### The Meaning
-
-| Term | Definition |
-|------|------------|
-| **Raj'ah** | The husband's right to return his wife to the marriage during her 'iddah from a revocable divorce |
-
-### The Evidence
-
-> **﴿ And their husbands have more right to take them back (bi-raj'atihinna) in this [period] if they want reconciliation ﴾**
->
-> — **[Al-Baqarah: 228]**
+| Term | Meaning |
+|------|---------|
+| **Raj'ah** (رَجْعة) | From the verb رَجَعَ = to return |
+| **Meaning** | The husband takes his wife back during the 'iddah of a first or second divorce |
 
 ---
 
-## ✅ Conditions for Valid Raj'ah
+## 📋 The Conditions of Raj'ah
 
-### Required Conditions
+| Condition | Evidence |
+|-----------|----------|
+| ⏳ **During the 'iddah** | "…in this [period]" (Al-Baqarah: 228) |
+| 🔢 **After a 1st or 2nd divorce** | "Divorce is twice" (Al-Baqarah: 229) |
+| 💑 **For reconciliation** | "…if they want reconciliation" (Al-Baqarah: 228) |
+| 🚫 **Never to cause harm** | "And do not keep them, intending harm, to transgress [against them]" (Al-Baqarah: 231) |
 
-| Condition | Explanation |
-|-----------|-------------|
-| 1️⃣ During 'iddah | Before the waiting period ends |
-| 2️⃣ From revocable divorce | First or second divorce |
-| 3️⃣ After consummation | The marriage was consummated |
-| 4️⃣ No compensation | Not khul' (wife-initiated) |
+### What prevents raj'ah
 
-### What Prevents Raj'ah
-
-| Situation | Can Take Back? |
-|-----------|----------------|
-| 🔴 Third divorce | No — major irrevocable |
-| 🔴 'Iddah ended | No — need new contract |
-| 🔴 Before consummation | No — no 'iddah exists |
-| 🔴 Khul' divorce | No — minor irrevocable |
+| Situation | Evidence |
+|-----------|----------|
+| 3️⃣ **The 3rd divorce** | "She is not lawful to him afterward until [after] she marries a husband other than him" (Al-Baqarah: 230) |
+| ⏰ **The 'iddah is over** | A new marriage is needed (Al-Baqarah: 232) |
+| 💍 **A divorce before consummation** | No 'iddah (Al-Ahzab: 49) |
 
 ---
 
-## 📊 Types of Return
+## 👥 Taking Back before Witnesses
 
-### By Timing
-
-| Timing | What Happens |
-|--------|--------------|
-| ⏳ During 'iddah | Raj'ah — just take her back |
-| ⌛ After 'iddah | Need new contract and mahr |
-
-### By Divorce Number
-
-| Which Divorce | Next Step |
-|---------------|-----------|
-| 1️⃣ First divorce | Raj'ah, then 2 divorces remain |
-| 2️⃣ Second divorce | Raj'ah, then 1 divorce remains |
-| 3️⃣ Third divorce | No raj'ah — need tahlil |
-
----
-
-## 📜 How to Perform Raj'ah
-
-### The Methods
-
-| Method | Example |
-|--------|---------|
-| 💬 By words | "I take you back" or "I return you" |
-| 💑 By action | Intimate relations (with intention) |
-
-### Does She Need to Know?
-
-| School | View |
-|--------|------|
-| 🔵 Hanafi | Valid even without her knowing |
-| 🔵 Majority | Should inform her |
-| 📢 Best practice | Inform her and have witnesses |
-
-### The Sunnah Method
-
-> **﴿ And bring to witness two just men from among you ﴾**
+> **﴿And when they have [nearly] fulfilled their term, either retain them according to acceptable terms or part with them according to acceptable terms. And bring to witness two just men from among you﴾**
 >
 > — **[At-Talaq: 2]**
 
-| Recommended | Action |
-|-------------|--------|
-| 👁️ Witnesses | Two just men |
-| 📝 Document | Record the date |
-| 📢 Inform | Tell her clearly |
-
----
-
-## 📜 Story: The Companion's Raj'ah
-
-### The Incident
-
-> A companion divorced his wife, then wanted to take her back as a joke.
+> 'Imran ibn Husayn (may Allah be pleased with him) was asked about a man who divorces his wife and then has relations with her, without having taken witnesses either of his divorce or of his taking back. He said: **"You divorced contrary to the Sunnah and took her back contrary to the Sunnah. Take witnesses of her divorce and of her taking back, and do not do it again."**
 >
-> When asked, the Prophet ﷺ said:
+> — **[Abu Dawud 2186]**
+
+---
+
+## 📊 After Taking Back
+
+| What remains | Evidence |
+|--------------|----------|
+| 🔢 **The pronounced divorce counts** | Ibn 'Umar took his wife back, and said: "It was counted against me as one divorce" (Al-Bukhari 5253) |
+| ➖ **Only one divorce remains after the 2nd** | "Divorce is twice" (Al-Baqarah: 229) |
+
+---
+
+## 🚫 If the 'Iddah Is Over
+
+Taking back is no longer possible: a **new marriage** is needed, with the agreement of both.
+
+> **﴿And when you divorce women and they have fulfilled their term, do not prevent them from remarrying their [former] husbands if they agree among themselves on an acceptable basis﴾**
 >
-> **"Raj'ah is not a game. If you take her back, mean it!"**
+> — **[Al-Baqarah: 232]**
 
-### The Lesson
-
-| Lesson | Explanation |
-|--------|-------------|
-| 🎯 Seriousness | Raj'ah is a commitment |
-| 🚫 Not a tool | Don't use to harm her |
-| ⚖️ Her rights | She deserves certainty |
+That is what happened to the sister of Ma'qil ibn Yasar: at the end of her 'iddah, her former husband **asked for her hand again** [Al-Bukhari 5331].
 
 ---
 
-## ⚠️ Important Rulings
+## 📜 Story: The Prophet ﷺ and Ibn 'Umar
 
-### He Cannot Use Raj'ah to Harm Her
+When **Ibn 'Umar** (may Allah be pleased with them) divorced his wife during her period, the Prophet ﷺ told 'Umar:
 
-> **﴿ And do not keep them to harm them and transgress ﴾**
+> **"Order him to take her back."**
 >
-> — **[Al-Baqarah: 231]**
+> — **[Al-Bukhari 5251, Muslim 1471]**
 
-| Forbidden | Example |
-|-----------|---------|
-| 🔴 Take back, then divorce again | Just to extend her suffering |
-| 🔴 Keep her "hanging" | Neither wife nor free |
-| 🔴 Take back to harm | To deprive her of rights |
+### 🎯 Lessons
 
-### If He Does This
-
-| If he takes back to harm... | Result |
-|-----------------------------|--------|
-| 😠 He is sinning | Great sin |
-| ⚖️ Judge can intervene | Force divorce or give her rights |
-
----
-
-## 📊 Comparison: Raj'ah vs. New Marriage
-
-| Aspect | 🔄 Raj'ah | 💍 New Marriage |
-|--------|----------|-----------------|
-| ⏰ When | During 'iddah | After 'iddah ends |
-| 📜 Contract | Not needed | Required |
-| 💰 Mahr | Not needed | Required |
-| 👨‍👩‍👧 Wali | Not needed | Required |
-| 👁️ Witnesses | Recommended | Required |
-| 🙋‍♀️ Her consent | Not required | Required |
-
----
-
-## 🤔 Does She Have to Consent?
-
-### The Discussion
-
-| View | Position |
-|------|----------|
-| 🔵 Majority | Her consent not required for raj'ah |
-| 📖 Evidence | "Their husbands have more right" |
-| ⚖️ Her protection | She can seek khul' if he harms |
-
-### Why This Ruling?
-
-| Reason | Explanation |
-|--------|-------------|
-| 🔗 She's still his wife | During 'iddah, marriage still exists |
-| 👨‍👩‍👧 Preserve family | Give chance for reconciliation |
-| ⚖️ Balance | She still has khul' option |
-
----
-
-## 🎯 Contemporary Cases
-
-### ⏰ Case 1: 'Iddah Ended Yesterday
-
-> **Situation**: He divorced her 3 months ago. Yesterday her third period ended. Today he says: "I take you back."
-
-**❓ Is this valid?**
-
-<details>
-<summary>📜 Click for answer</summary>
-
-**Clear answer:**
-
-| Factor | Status |
-|--------|--------|
-| ⌛ 'Iddah ended | She's no longer his wife |
-| ❌ Raj'ah invalid | Too late |
-| 🔧 Solution | New contract, new mahr, her consent |
-
-> 💡 **Once 'iddah ends, raj'ah is no longer possible!**
-
-</details>
-
----
-
-### 💬 Case 2: Text Message Raj'ah
-
-> **Situation**: He texted her: "I take you back." Is this valid?
-
-**❓ What is the ruling?**
-
-<details>
-<summary>📜 Click for answer</summary>
-
-**Analysis:**
-
-| Factor | Consideration |
+| Lesson | In the hadith |
 |--------|---------------|
-| 📱 Written words | Same as spoken |
-| 💬 Clear statement | "I take you back" is explicit |
-| ✅ Valid | If he meant it |
-| 📢 Best practice | Follow up with witnesses |
-
-> 💡 **Written raj'ah is valid, but should be witnessed!**
-
-</details>
+| 🔄 Taking back can repair a mistake | "Order him to take her back" |
+| ⏳ It is done during the 'iddah | His wife was still in her 'iddah |
 
 ---
 
-### 🤷 Case 3: Changed His Mind Again
+## 📜 Story: Why Divorce Was Limited to Two
 
-> **Situation**: He said raj'ah, then an hour later said: "Actually, forget it."
+Ibn 'Abbas (may Allah be pleased with them) explains that formerly, **a man who divorced his wife remained more entitled to take her back, even if he had divorced her three times**. That was abrogated, and Allah said:
 
-**❓ What is her status?**
-
-<details>
-<summary>📜 Click for answer</summary>
-
-**Important ruling:**
-
-| Factor | Status |
-|--------|--------|
-| ✅ Raj'ah happened | She's his wife again |
-| ❌ "Forget it" | This is a new divorce |
-| 📊 Count | Now second (or third) divorce |
-
-> 💡 **Raj'ah is serious — once done, she's his wife. Saying "forget it" is another divorce!**
-
-</details>
-
----
-
-### 💑 Case 4: Intimacy Without Words
-
-> **Situation**: During 'iddah, they had relations without him saying anything.
-
-**❓ Is this raj'ah?**
-
-<details>
-<summary>📜 Click for answer</summary>
-
-**Scholarly views:**
-
-| School | View |
-|--------|------|
-| 🔵 Hanafi | Valid raj'ah (action suffices) |
-| 🟢 Shafi'i | Must have intention |
-| 🟠 Hanbali | Valid even without intention |
-| ⚖️ Safe practice | Verbally confirm afterward |
-
-> 💡 **Intimacy during 'iddah is generally considered raj'ah, but verbalize it to be safe!**
-
-</details>
-
----
-
-### 🚫 Case 5: Third Divorce Then Regret
-
-> **Situation**: He used all three divorces. Now he regrets and wants her back.
-
-**❓ Is there any way?**
-
-<details>
-<summary>📜 Click for answer</summary>
-
-**The only path:**
-
-| Requirement | Explanation |
-|-------------|-------------|
-| 💍 She marries another | Real marriage, not arrangement |
-| 💑 That marriage is consummated | Must be real |
-| 💔 That marriage ends naturally | Divorce or death |
-| ⏳ She completes 'iddah | From second husband |
-| 💍 Then new contract | With first husband |
-
-> 💡 **This is tahlil — and it cannot be pre-arranged! The second marriage must be genuine!**
-
-</details>
-
----
-
-## 📊 After Raj'ah
-
-### What Changes?
-
-| Aspect | After Raj'ah |
-|--------|--------------|
-| 📊 Divorces used | Count doesn't reset |
-| 💍 Marriage status | Continues (not new) |
-| 💰 Mahr | Remains the same |
-| 📜 Contract | Same original contract |
-
-### What Remains
-
-| After raj'ah from first divorce | Remaining |
-|---------------------------------|-----------|
-| 🔢 Divorces left | 2 |
-
-| After raj'ah from second | Remaining |
-|--------------------------|-----------|
-| 🔢 Divorces left | 1 |
-
----
-
-## ⚠️ Warning: Losing Raj'ah
-
-### Situations Where Raj'ah Is Lost
-
-| Situation | Result |
-|-----------|--------|
-| ⌛ 'Iddah ends | No raj'ah (need new contract) |
-| 3️⃣ Third divorce | No raj'ah (need tahlil) |
-| 💔 She dies during 'iddah | Marriage ends |
-| ⚰️ He dies during 'iddah | She inherits, becomes widow |
-
----
-
-## 💭 Reflection
-
-> **Imam al-Shafi'i** — may Allah have mercy on him — said:
+> **﴿Divorce is twice. Then, either keep [her] in an acceptable manner or release [her] with good treatment﴾**
 >
-> **"Allah made raj'ah easy — no witnesses required, no mahr needed — as an encouragement for husbands to preserve their families."**
+> — **[Al-Baqarah: 229; Abu Dawud 2195]**
 
-> 🎯 **Allah's door of mercy is open — don't wait until it closes!**
+### 🎯 Lesson
+
+| Point | What the verse says |
+|-------|---------------------|
+| 2️⃣ **A limit** | "Divorce is twice" |
+| ⚖️ **Only two ways** | "…either keep [her] in an acceptable manner or release [her] with good treatment" |
 
 ---
 
-## 📚 Summary
+## 🎯 Practical Cases
 
-| Concept | Key Points |
-|---------|------------|
-| 🎯 Definition | Taking wife back during 'iddah |
-| ⏰ Timing | Must be during 'iddah |
-| 📊 Which divorces | First and second only |
-| 📜 Method | Words or action |
-| 👁️ Witnesses | Recommended, not required |
-| 🙋‍♀️ Her consent | Not required (majority) |
-| 💍 After 'iddah | Need new contract and mahr |
+### 😢 Case 1: The wife who does not want to go back
+
+> **Situation**: Fatima was divorced for the first time. Her husband wants to take her back. She says: "I don't want him any more!"
+
+**❓ What do the texts say?**
+
+<details>
+<summary>📜 See the answer</summary>
+
+**The verse gives this right to the husband, with a view to reconciliation:** **﴿And their husbands have more right to take them back in this [period] if they want reconciliation﴾** [Al-Baqarah: 228]
+
+**But never to harm her:** **﴿and do not keep them, intending harm, to transgress [against them]﴾** [Al-Baqarah: 231]
+
+**And if she can no longer live with him**, the Sunnah opens to her the **khul'**: Habibah bint Sahl complained to the Prophet ﷺ, who told her husband: **"Take part of her wealth and separate from her."** [Abu Dawud 2228] (lesson 11)
+
+</details>
+
+---
+
+### ⏰ Case 2: Taking back after the end of the 'iddah
+
+> **Situation**: Youssef divorced his wife for the first time. 4 months later, her 'iddah over, he wants her back.
+
+**❓ Can he take her back?**
+
+<details>
+<summary>📜 See the answer</summary>
+
+**Not by raj'ah**, which is done "in this [period]" [Al-Baqarah: 228]. He must marry her again, **if they agree among themselves on an acceptable basis** [Al-Baqarah: 232], like the former husband of Ma'qil ibn Yasar's sister [Al-Bukhari 5331].
+
+</details>
+
+---
+
+### 👥 Case 3: Taking back without witnesses
+
+> **Situation**: Khalid divorced his wife, then took her back a few days later, without anyone knowing.
+
+**❓ What does the Sunnah say?**
+
+<details>
+<summary>📜 See the answer</summary>
+
+'Imran ibn Husayn answered a man in this situation: **"You divorced contrary to the Sunnah and took her back contrary to the Sunnah. Take witnesses of her divorce and of her taking back, and do not do it again."** [Abu Dawud 2186]
+
+</details>
+
+---
+
+### 3️⃣ Case 4: Wanting to take back after the 3rd divorce
+
+> **Situation**: Ahmad divorced his wife 3 times over the years. He deeply regrets it and wants to take her back.
+
+**❓ May he?**
+
+<details>
+<summary>📜 See the answer</summary>
+
+**❌ No.** **﴿And if he has divorced her [for the third time], then she is not lawful to him afterward until [after] she marries a husband other than him﴾** [Al-Baqarah: 230]
+
+</details>
+
+---
+
+## 📊 Summary Table
+
+| Situation | Raj'ah possible? | Evidence |
+|-----------|------------------|----------|
+| 1st or 2nd divorce, during the 'iddah | ✅ Yes | Al-Baqarah: 228 |
+| 1st or 2nd divorce, after the 'iddah | ❌ No: a new marriage | Al-Baqarah: 232 |
+| 3rd divorce | ❌ No | Al-Baqarah: 230 |
+| Divorce before consummation | ❌ No: no 'iddah | Al-Ahzab: 49 |
+
+---
+
+## 💭 Pause for Reflection
+
+> 🤔 **A question for you**:
+>
+> The Quran leaves the couple an 'iddah to come back to each other, but forbids taking one's wife back to harm her.
+>
+> **Reflect**: How can this second chance save a home? And how do we prevent it from becoming a means of pressure?
+
+---
+
+## ✅ Lesson Summary
+
+| Point | Remember |
+|-------|----------|
+| 📖 **Definition** | Taking one's wife back during the 'iddah of a 1st or 2nd divorce |
+| ⏳ **Condition** | During the 'iddah (Al-Baqarah: 228) |
+| 🚫 **Forbidden** | Taking back to cause harm (Al-Baqarah: 231) |
+| 👥 **Witnesses** | "Take witnesses of her divorce and of her taking back" (Abu Dawud 2186) |
+| 🔢 **Limit** | Two revocable divorces (Al-Baqarah: 229) |
+
+---
+
+## 🔜 Next Lesson
+
+**Khul' — When the Wife Asks for Separation**: How can a wife free herself from a marriage she can no longer bear?
+
+---
+
+*My Lord, increase me in knowledge* 📚
 `;

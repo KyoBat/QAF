@@ -3,6 +3,7 @@
   ⟦H bukhari 5066|من استطاع|وجاء⟧   passage du hadith, du premier mot au dernier (inclus)
   ⟦H muslim 1400|…|…⟧               Muslim : numérotation de ‘Abd al-Bāqī
   ⟦H abudawud 2083|فنكاحها باطل|=⟧  seulement les mots repères
+  ⟦E 30:21|And of His|mercy⟧         passage de la traduction Saheeh International
   ⟦Q 30:21⟧                         verset entier (quran-simple, sans basmala)
   ⟦Q 30:21|ومن آياته|ورحمة⟧          passage d'un verset ; ⟦Q 4:22-23⟧ plusieurs versets
 
@@ -79,14 +80,14 @@ def hadiths(book, num):
     return _books[book].get(num, [])
 
 
-def ayah(s, a):
+def ayah(s, a, ed='quran-simple'):
     d = os.path.join(CORPUS, 'ayahs')
     os.makedirs(d, exist_ok=True)
     p = os.path.join(d, f'{s}_{a}.json')
     if not os.path.exists(p):
         urllib.request.urlretrieve(
             f'https://api.alquran.cloud/v1/ayah/{s}:{a}/editions/quran-simple,fr.hamidullah,en.sahih', p)
-    t = [e for e in json.load(open(p))['data'] if e['edition']['identifier'] == 'quran-simple'][0]['text']
+    t = [e for e in json.load(open(p))['data'] if e['edition']['identifier'] == ed][0]['text']
     if a == 1 and s not in (1, 9) and t.startswith('بِسْمِ'):
         t = t.split(' ', 4)[4]
     return t
@@ -98,6 +99,17 @@ def resolve(m):
     head = parts[0].strip()
     a = parts[1].strip() if len(parts) > 1 else ''
     b = parts[2].strip() if len(parts) > 2 else ''
+    if kind == 'E':
+        s, v = head.split(':')
+        v1, _, v2 = v.partition('-')
+        text = ' '.join(ayah(int(s), x, 'en.sahih') for x in range(int(v1), int(v2 or v1) + 1))
+        if not a:
+            return text
+        i = text.find(a)
+        j = text.find(b, i + len(a)) if b and b != '=' else -1
+        if i < 0 or (b and b != '=' and j < 0):
+            raise SystemExit(f'INTROUVABLE : {m.group(0)}')
+        return text[i:(j + len(b)) if j >= 0 else (i + len(a) if b == '=' else len(text))]
     if kind == 'Q':
         s, v = head.split(':')
         v1, _, v2 = v.partition('-')
@@ -117,7 +129,7 @@ def resolve(m):
     return r
 
 
-MARK = re.compile(r'⟦([HQ]) ([^⟧]+)⟧')
+MARK = re.compile(r'⟦([HQE]) ([^⟧]+)⟧')
 if __name__ == '__main__':
     path = sys.argv[1]
     src = open(path, encoding='utf-8').read()

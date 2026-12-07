@@ -1,336 +1,259 @@
 /**
- * Family Fiqh - Lesson 008: Sunni vs. Bid'i Divorce
- * English content - Immersive version
+ * Family Fiqh - Lesson 008: Sunni and Bid'i Divorce
+ * English Content - Immersive Version
  */
 
-export const contentEn = `# ☀️🌙 Sunni vs. Bid'i Divorce — The Right and Wrong Way
+export const contentEn = `# ☀️ Sunni vs Bid'i Divorce — The Right Way and the Wrong Way
 
-> **The Prophet ﷺ said to Ibn Umar when he divorced during menstruation:**
+> **﴿O Prophet, when you [Muslims] divorce women, divorce them for [the commencement of] their waiting period and keep count of the waiting period﴾**
 >
-> **"Order him to take her back."**
->
-> — **[Al-Bukhari and Muslim]**
+> — **[At-Talaq: 1]**
 
 ---
 
 ## 📖 Introduction
 
-### 📜 Scene: The Regretful Divorce
+### 📜 Two divorce scenes
 
-> **In the masjid after Fajr...**
->
-> A man approached the imam with worry on his face:
->
-> *"Sheikh, I divorced my wife last night during her period. I was angry and didn't think..."*
->
-> The imam asked: *"Did you know the ruling?"*
->
-> He said: *"I knew it was wrong, but I still did it..."*
->
-> The imam said:
->
-> **"This is called bid'i divorce — it is sinful, but according to the majority of scholars, it still counts. You must take her back immediately, then wait for the proper time if you still want to divorce."**
->
-> The man asked: *"There's a proper time for divorce?"*
->
-> The imam said:
->
-> **"Yes, everything in Islam has an adab — even divorce."**
+**Scene 1 — The chaotic divorce**
 
-> 🎯 **There is a right way and a wrong way to divorce — learn the difference!**
+> Khalid comes home from work, stressed. An argument breaks out.
+>
+> His wife is on her period.
+>
+> He shouts: *"You are divorced! Divorced! Divorced!"*
+>
+> Three divorces, during her period, in anger.
+
+❌ **This is what the Sunnah censured.**
 
 ---
 
-## 📖 The Two Categories
+**Scene 2 — Divorce according to the Sunnah**
 
-### Definition
+> Youssef and Maryam have tried everything. Nothing works.
+>
+> Youssef waits until she is pure from her period (tuhr).
+>
+> He has no relations with her during this period.
+>
+> He says calmly: *"You are divorced."* **Only once.**
+>
+> She stays in the house during her 'iddah. He can take her back if they change their minds.
 
-| Type | Arabic | Meaning |
-|------|--------|---------|
-| ☀️ Sunni | طلاق سُنّي | Divorce according to the Sunnah |
-| 🌙 Bid'i | طلاق بِدعي | Divorce violating the Sunnah |
+✅ **This is divorce in accordance with the Sunnah.**
 
 ---
 
-## ☀️ Sunni (Sunnah) Divorce
+## 📖 The Quranic Basis
 
-### Conditions
-
-| Condition | Explanation |
-|-----------|-------------|
-| 1️⃣ During purity (tuhr) | Not during menstruation |
-| 2️⃣ Without intercourse in that cycle | Hasn't had relations since she became pure |
-| 3️⃣ One divorce only | Not multiple at once |
-
-### Why These Conditions?
-
-| Condition | Wisdom |
-|-----------|--------|
-| 🩸 Not during menses | So 'iddah can be properly calculated |
-| 🚫 No recent intimacy | She might be pregnant (changes 'iddah) |
-| 1️⃣ Only one | Preserves chance of reconciliation |
-
-### The Evidence
-
-> When **Ibn Umar** divorced during menstruation, the Prophet ﷺ ordered him to take her back and wait:
+> **﴿O Prophet, when you [Muslims] divorce women, divorce them for [the commencement of] their waiting period and keep count of the waiting period, and fear Allah, your Lord. Do not turn them out of their [husbands'] houses, nor should they [themselves] leave [during that period] unless they are committing a clear immorality. And those are the limits [set by] Allah. And whoever transgresses the limits of Allah has certainly wronged himself. You know not; perhaps Allah will bring about after that a [different] matter﴾**
 >
-> **"...until she becomes pure, then menstruates again, then becomes pure again. Then if he wishes, he may keep her, or divorce her before having relations."**
->
-> — **[Al-Bukhari and Muslim]**
+> — **[At-Talaq: 1]**
 
 ---
 
-## 🌙 Bid'i (Innovated) Divorce
+## ☀️ Sunni Divorce — The Prophetic Way
 
-### What Makes It Bid'i
+### 📜 The hadith of Ibn 'Umar
 
-| Violation | Example |
-|-----------|---------|
-| 🩸 During menstruation | She is on her period |
-| 🤰 During nifas | Post-childbirth bleeding |
-| 💑 After intercourse | In purity cycle after intimacy |
-| 3️⃣ Multiple at once | "I divorce you three times!" |
+**Ibn 'Umar** (may Allah be pleased with them) divorced his wife **during her period**. His father 'Umar asked the Messenger of Allah ﷺ, who said:
 
-### Ruling on Bid'i Divorce
+> **"Order him to take her back, then keep her until she becomes pure, then has her period, then becomes pure. Then, if he wishes, he keeps her, and if he wishes, he divorces her before touching her. That is the waiting period according to which Allah has commanded that women be divorced."**
+>
+> — **[Al-Bukhari 5251, Muslim 1471]**
 
-| Aspect | Ruling |
-|--------|--------|
-| 🔴 Sinful | He is sinning |
-| ⚖️ Does it count? | Majority: Yes, it counts |
-| 🔄 What should he do? | Take her back, wait for proper time |
+In another version: **"Order him to take her back, then let him divorce her while she is pure or pregnant."**
 
-### The Disagreement
+> — **[Muslim 1471]**
 
-| View | Position |
-|------|----------|
-| 🔵 Majority | Bid'i divorce counts (but is sinful) |
-| 🟢 Some scholars | It doesn't count (Ibn Hazm's view) |
-| ⚖️ Strongest | It counts but he must repent |
+### The conditions drawn from the hadith
+
+| Condition | In the hadith |
+|-----------|---------------|
+| 📅 **During the tuhr** (period of purity) | "…until she becomes pure…" |
+| 🚫 **No relations during that tuhr** | "…he divorces her before touching her" |
+| 🤰 **Or during pregnancy** | "…let him divorce her while she is pure or pregnant" |
+
+---
+
+## 🌑 Bid'i Divorce — What the Sunnah Censured
+
+### 1️⃣ Divorcing during the period
+
+This is the case of Ibn 'Umar: the Prophet ﷺ ordered that he **take her back** [Al-Bukhari 5251].
+
+And did that divorce count? Ibn 'Umar himself said: **"It was counted against me as one divorce."**
+
+> — **[Al-Bukhari 5253]**
+
+### 2️⃣ Divorcing in a tuhr in which there were relations
+
+The hadith of Ibn 'Umar specifies: **"…he divorces her before touching her."** [Al-Bukhari 5251]
+
+### 3️⃣ Pronouncing three divorces at once
+
+The Quran gave **two** divorces in which taking back remains possible: **﴿Divorce is twice﴾** [Al-Baqarah: 229]. Pronouncing three at once closes that door.
+
+> Ibn 'Abbas (may Allah be pleased with them) said: **"In the time of the Messenger of Allah ﷺ, of Abu Bakr and during the first two years of 'Umar's caliphate, the triple divorce counted as one. Then 'Umar ibn al-Khattab said: 'People have hastened in a matter in which they had respite. What if we imposed it on them?' And he imposed it on them."**
+>
+> — **[Muslim 1472]**
 
 ---
 
 ## 📊 Comparison Table
 
-| Aspect | ☀️ Sunni | 🌙 Bid'i |
-|--------|----------|----------|
-| 🩸 Timing | During purity | During menses or nifas |
-| 💑 Relations | Not in that cycle | After intimacy |
-| 🔢 Number | One at a time | Multiple at once |
-| ⚖️ Ruling | Permissible | Sinful |
-| ✅ Valid? | Yes | Yes (but sinful) |
-| 🎯 Recommended? | No (divorce is disliked) | Absolutely not |
+| Aspect | ☀️ Sunni | 🌑 Bid'i |
+|--------|---------|---------|
+| **Timing** | Tuhr, or pregnancy | Period |
+| **Relations** | None in that tuhr | In that tuhr |
+| **Number** | Only one | Three at once |
+| **Evidence** | Al-Bukhari 5251; Muslim 1471 | Al-Bukhari 5251, 5253; Muslim 1472 |
 
 ---
 
-## 📜 Special Cases
+## 🏥 Special Cases
 
-### Divorced Before Consummation
+### 1️⃣ The pregnant woman
 
-| Situation | Ruling |
-|-----------|--------|
-| 💍 Never consummated | No 'iddah, so timing doesn't matter |
-| 🩸 Can divorce during menses | Since no 'iddah calculation |
+> **"…let him divorce her while she is pure or pregnant."** [Muslim 1471]
 
-### Pregnant Woman
-
-| Situation | Ruling |
-|-----------|--------|
-| 🤰 Confirmed pregnancy | Can divorce anytime |
-| 📊 Reason | 'Iddah is until birth, not by menstrual cycles |
-
-### Post-Menopausal Woman
-
-| Situation | Ruling |
-|-----------|--------|
-| 👩‍🦳 No menstruation | Can divorce anytime (no cycle to track) |
-
----
-
-## 📜 Story: The Prophet ﷺ Corrects Ibn Umar
-
-### The Full Story
-
-> **Abdullah ibn Umar** — may Allah be pleased with him — divorced his wife while she was menstruating during the time of the Prophet ﷺ.
+> **﴿And for those who are pregnant, their term is until they give birth﴾**
 >
-> **Umar ibn al-Khattab** asked the Prophet ﷺ about this.
+> — **[At-Talaq: 4]**
+
+### 2️⃣ The woman who has no periods, or no longer has them
+
+> **﴿And those who no longer expect menstruation among your women - if you doubt, then their period is three months, and [also for] those who have not menstruated﴾**
 >
-> The Prophet ﷺ became angry and said:
+> — **[At-Talaq: 4]**
+
+### 3️⃣ Divorce before consummation
+
+> **﴿when you marry believing women and then divorce them before you have touched them, then there is not for you any waiting period to count concerning them﴾**
 >
-> **"Order him to take her back and keep her until she becomes pure, then menstruates, then becomes pure again. Then after that, if he wants to keep her, he keeps her, and if he wants to divorce her, he divorces her before he touches her. That is the 'iddah which Allah commanded women to be divorced in."**
-
-### The Lessons
-
-| Lesson | Explanation |
-|--------|-------------|
-| 😠 Prophet's anger | Shows seriousness of violation |
-| 🔄 Must take back | Even though divorce counted |
-| 📚 Teaching moment | Established the Sunnah method |
+> — **[Al-Ahzab: 49]**
 
 ---
 
-## 🎯 Contemporary Cases
+## 🎯 Practical Cases
 
-### 🩸 Case 1: Divorced During Period Unknowingly
+### 🩸 Case 1: Divorce during the period
 
-> **Situation**: He didn't know she was menstruating when he said the words.
+> **Situation**: Khalid did not know it was censured. He divorced his wife during her period.
 
-**❓ What is the ruling?**
+**❓ What should he do?**
 
 <details>
-<summary>📜 Click for answer</summary>
+<summary>📜 See the answer</summary>
 
-**Analysis:**
-
-| Factor | Consideration |
-|--------|---------------|
-| ❓ Did he know the rule? | Ignorance of rule = still sinful |
-| ❓ Did he know her state? | Might reduce the sin |
-| ⚖️ Does it count? | Majority: Yes |
-| 🔧 What to do? | Take her back, divorce properly if needed |
-
-> 💡 **Knowledge of her state doesn't change the ruling — it affects the sin level!**
-
-</details>
-
----
-
-### 💑 Case 2: After Intimacy in That Cycle
-
-> **Situation**: They had relations two days ago; now he wants to divorce.
-
-**❓ Should he wait?**
-
-<details>
-<summary>📜 Click for answer</summary>
-
-**The Sunnah:**
-
-| Action | Status |
-|--------|--------|
-| 🔴 Divorce now | Bid'i (she might be pregnant) |
-| 🟢 Wait for next cycle | Proper Sunnah method |
-| 📊 Wisdom | Pregnancy changes 'iddah calculation |
-
-> 💡 **Wait until she completes her cycle and becomes pure again!**
-
-</details>
-
----
-
-### 3️⃣ Case 3: Wants to Divorce Three Times
-
-> **Situation**: "I want to make sure she can't come back. Can I say it three times?"
-
-**❓ Is this permissible?**
-
-<details>
-<summary>📜 Click for answer</summary>
-
-**Clear answer:**
-
-| Action | Ruling |
-|--------|--------|
-| 🔴 Three at once | Bid'i (sinful) |
-| ⚖️ Effect | Majority: counts as three |
-| ❌ Purpose | Destroys any chance of reconciliation |
-
-> 💡 **This is against the Sunnah and shows bad intention!**
-
-</details>
-
----
-
-### 🤔 Case 4: She Says She's Pure But Isn't
-
-> **Situation**: He asked, she said she was pure, but she wasn't. He divorced.
-
-**❓ Is he sinful?**
-
-<details>
-<summary>📜 Click for answer</summary>
-
-**Important distinction:**
-
-| Factor | Ruling |
-|--------|--------|
-| 🔍 He tried to verify | Reduced blame on him |
-| 🔴 Still bid'i | The timing was wrong |
-| ⚖️ Does it count? | Yes, according to majority |
-| 📝 Her deception | She bears the sin of lying |
-
-> 💡 **He should take her back if possible and verify next time!**
-
-</details>
-
----
-
-### 📅 Case 5: Irregular Periods
-
-> **Situation**: Her cycle is very irregular — sometimes months without a period.
-
-**❓ When can he divorce?**
-
-<details>
-<summary>📜 Click for answer</summary>
-
-**Practical guidance:**
-
-| Situation | Guidance |
-|-----------|----------|
-| 📅 Irregular cycles | Count by whatever her pattern is |
-| 🚫 No periods (medical) | Can divorce anytime |
-| ❓ Uncertain | Wait for clear purity state |
-
-> 💡 **Consult scholars for unusual medical situations!**
-
-</details>
-
----
-
-## 📊 Summary of the Sunni Method
-
-### Step by Step
+Exactly what the Prophet ﷺ ordered Ibn 'Umar [Al-Bukhari 5251]:
 
 | Step | Action |
 |------|--------|
-| 1️⃣ | Wait until she completes her menstruation |
-| 2️⃣ | Ensure he hasn't had relations in this purity |
-| 3️⃣ | Pronounce one divorce only |
-| 4️⃣ | Let her observe 'iddah |
-| 5️⃣ | Can take her back during 'iddah |
-| 6️⃣ | If 'iddah ends, need new contract |
+| 1️⃣ | **Take her back** |
+| 2️⃣ | **Keep her** until she becomes pure |
+| 3️⃣ | **Wait** for her next period |
+| 4️⃣ | **Wait** until she is pure again |
+| 5️⃣ | **Then**, if he still wishes, divorce **before touching her** |
+
+> 💡 **You know not; perhaps Allah will bring about after that a [different] matter!** [At-Talaq: 1]
+
+</details>
 
 ---
 
-## ⚠️ Why This Matters
+### 3️⃣ Case 2: Three divorces at once
 
-### The Wisdom
+> **Situation**: Youssef said "You are divorced three times!" in anger. It is the first time he divorces. He deeply regrets it.
 
-| Wisdom | Explanation |
-|--------|-------------|
-| 🤔 Time for reflection | Proper method gives time to reconsider |
-| 📊 Clear 'iddah | Knows exactly when 'iddah starts |
-| 🤰 Pregnancy clarity | If pregnant, different rules apply |
-| 🔄 Chance to reconcile | Revocable divorce allows taking back |
+**❓ Can he take her back?**
+
+<details>
+<summary>📜 See the answer</summary>
+
+Ibn 'Abbas reports that, in the time of the Prophet ﷺ, the triple divorce counted as one, then 'Umar applied it as three [Muslim 1472].
+
+> ⚠️ Youssef must put his case to a scholar. And never again pronounce "three" at once.
+
+</details>
 
 ---
 
-## 💭 Reflection
+### 💍 Case 3: Divorce after relations in the tuhr
 
-> **Imam Ibn Taymiyyah** — may Allah have mercy on him — said:
+> **Situation**: Ahmad had relations with his wife 3 days ago. Today, he wants to divorce her while she is still in that tuhr.
+
+**❓ What does the Sunnah say?**
+
+<details>
+<summary>📜 See the answer</summary>
+
+The hadith of Ibn 'Umar asks to divorce **before touching her** [Al-Bukhari 5251]. So Ahmad waits for the next period, then the following tuhr, and divorces **without relations** in that tuhr, if he still wishes.
+
+</details>
+
+---
+
+### 🤰 Case 4: Divorcing a pregnant wife
+
+> **Situation**: Fatima is 4 months pregnant. Her husband wants to divorce.
+
+**❓ May he?**
+
+<details>
+<summary>📜 See the answer</summary>
+
+**Yes**: **"…let him divorce her while she is pure or pregnant."** [Muslim 1471]
+
+| Rule | Evidence |
+|------|----------|
+| 📅 Her 'iddah lasts until she gives birth | At-Talaq: 4 |
+| 💰 He provides for her until she gives birth | "And if they should be pregnant, then spend on them until they give birth" (At-Talaq: 6) |
+
+</details>
+
+---
+
+## 📋 How to Divorce According to the Sunnah?
+
+| Step | Action | Evidence |
+|------|--------|----------|
+| 1️⃣ | Wait until she is in **tuhr**, or divorce during pregnancy | Muslim 1471 |
+| 2️⃣ | **No relations** during that tuhr | Al-Bukhari 5251 |
+| 3️⃣ | Pronounce **ONLY ONE** divorce | Al-Baqarah: 229 |
+| 4️⃣ | Leave her in **her home** during the 'iddah | At-Talaq: 1 |
+| 5️⃣ | If he wishes, **take her back** before the end of the 'iddah | Al-Baqarah: 228 |
+
+---
+
+## 💭 Pause for Reflection
+
+> 🤔 **A question for you**:
 >
-> **"The Sunnah divorce is that which allows the greatest opportunity for reconciliation and the least harm to all parties."**
-
-> 🎯 **Even in divorce, Islam teaches us mercy and wisdom!**
+> Allah prescribed a precise method for divorce. Yet many Muslims do not know it.
+>
+> - Why are these rules not learned before marriage?
+> - What is our responsibility to learn and to teach?
 
 ---
 
-## 📚 Summary
+## ✅ Lesson Summary
 
-| Type | Description | Ruling |
-|------|-------------|--------|
-| ☀️ Sunni | In purity, no prior intimacy, one at a time | Proper method |
-| 🌙 Bid'i | During menses, after intimacy, or multiple | Sinful but valid |
-| 🔄 After Bid'i | Must take back, divorce properly later | Obligation |
-| 📊 Special cases | Before consummation, pregnant, post-menopausal | Different rules |
+| Type | Characteristics |
+|------|-----------------|
+| ☀️ **Sunni** | Tuhr without relations, or pregnancy, and only one divorce (Al-Bukhari 5251; Muslim 1471) |
+| 🌑 **Bid'i** | During the period, or in a tuhr with relations, or three at once |
+| ⚠️ **Divorce during the period** | Counted against Ibn 'Umar (Al-Bukhari 5253) |
+| 🔧 **Correction** | Take her back, wait, then divorce according to the Sunnah if he still wishes (Al-Bukhari 5251) |
+
+---
+
+## 🔜 Next Lesson
+
+**The Waiting Period ('Iddah)**: How long does it last? What are the rules during this period?
+
+---
+
+*My Lord, increase me in knowledge* 📚
 `;

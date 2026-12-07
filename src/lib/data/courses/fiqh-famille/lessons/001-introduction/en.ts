@@ -1,11 +1,11 @@
 /**
  * Family Fiqh - Lesson 001: Introduction to Family Fiqh
- * English content - Immersive version
+ * English Content - Immersive Version
  */
 
 export const contentEn = `# 🏠 Family Fiqh — The Science That Builds Homes
 
-> **﴿ And of His signs is that He created for you from yourselves mates that you may find tranquility in them; and He placed between you affection and mercy ﴾**
+> **﴿And of His signs is that He created for you from yourselves mates that you may find tranquillity in them; and He placed between you affection and mercy﴾**
 >
 > — **[Ar-Rum: 21]**
 
@@ -13,299 +13,240 @@ export const contentEn = `# 🏠 Family Fiqh — The Science That Builds Homes
 
 ## 📖 Introduction
 
-### 📜 Scene: Questions That Repeat Daily
+### A science that concerns every home
 
-> A young man asks: *"I want to get married... but I know nothing about its rulings!"*
->
-> A young woman wonders: *"What are my rights as a wife? And what are my duties?"*
->
-> A confused father asks: *"How do I raise my children according to the Sharia?"*
+Imagine this scene...
 
-These questions — and many others — find their answers in **Family Fiqh**.
+A young man wants to get married. He has found "the right person"... but he does not know:
+- What are the conditions of a valid marriage?
+- What are his rights and those of his future wife?
+- How are marital conflicts resolved according to the Quran and the Sunnah?
 
----
+A couple is going through a crisis... The husband threatens divorce at every argument. The wife cries, not knowing whether she is still married or not...
 
-### 📜 Scene: The Marriage That Almost Failed
-
-> **In a Muslim community center...**
->
-> A couple came for counseling after only three months of marriage.
->
-> The husband said: *"She doesn't respect my authority!"*
->
-> The wife said: *"He doesn't fulfill his responsibilities!"*
->
-> The counselor asked: *"Did you learn about your rights and duties before marriage?"*
->
-> Both fell silent...
->
-> The counselor said:
->
-> **"Most marital problems stem from ignorance of the rules, not from bad intentions."**
-
-> 🎯 **Family Fiqh is not optional knowledge — it's essential for every Muslim!**
+> 💡 **These questions concern every Muslim** who wants to build or preserve a home: this course answers them from the Quran and the Sunnah.
 
 ---
 
-## 📖 What is Family Fiqh?
+## 📖 What Is Family Fiqh?
 
 ### Definition
 
 | Term | Meaning |
 |------|---------|
-| **Fiqh** (الفقه) | Deep understanding of Sharia rulings |
-| **Usra** (الأسرة) | The family, the household |
-| **Fiqh al-Usra** | The science of Islamic rulings governing family life |
+| **Fiqh** (الفقه) | Understanding the rulings of the Shariah |
+| **Usra** (الأسرة) | The family, the home |
+| **Fiqh al-Usra** | The Islamic rulings that govern family life |
 
-### What It Covers
+### What it covers
 
-| Domain | Main Topics |
-|--------|-------------|
-| 💍 **Marriage** | Engagement, contract, conditions, mahr, impediments |
-| 🤝 **Marital Life** | Mutual rights and duties of spouses |
-| 💔 **Separation** | Divorce, khul', annulment, waiting period |
-| 👶 **Children** | Lineage, breastfeeding, custody, education |
-| 💰 **Maintenance** | Nafaqa for wife, children, parents |
+| Area | Main topics |
+|------|-------------|
+| 💍 **Marriage** | Engagement, contract, conditions, dowry, impediments |
+| 🤝 **Married Life** | Mutual rights and duties of the spouses |
+| 💔 **Separation** | Divorce, khul', waiting period, taking back |
+| 👶 **Children** | Lineage, nursing, custody |
+| 💰 **Maintenance** | Nafaqa of the wife and children |
 
 ---
 
-## 🌟 Why is This Science So Important?
+## 🌟 Why Is This Science So Important?
 
-### 1. The Family is the Foundation of Society
+### 1. The family is the origin of humanity
 
-> **﴿ O mankind, fear your Lord, who created you from one soul and created from it its mate and dispersed from both of them many men and women ﴾**
+> **﴿O mankind, fear your Lord, who created you from one soul and created from it its mate and dispersed from both of them many men and women﴾**
 >
 > — **[An-Nisa: 1]**
 
-| Reality | Impact |
-|---------|--------|
-| 🏠 Strong family | Produces strong individuals |
-| 💔 Broken family | Produces lost generations |
+### 2. Marriage is a command from Allah
 
-### 2. The Five Objectives of Sharia Pass Through the Family
-
-| Objective (Maqsid) | How the Family Realizes It |
-|-------------------|---------------------------|
-| 🕌 **Preservation of Religion** | Islamic upbringing of children |
-| 💓 **Preservation of Life** | Mutual protection and care |
-| 🧠 **Preservation of Intellect** | Transmission of knowledge |
-| 👪 **Preservation of Lineage** | Lawful marriage, clear lineage |
-| 💎 **Preservation of Wealth** | Organized inheritance, defined nafaqa |
-
-### 3. Without This Science, Chaos Ensues
-
-> ⚠️ **Alarming Statistics**: In many Muslim countries, divorce rates exceed 30%. Most conflicts arise from **ignorance of the rules** rather than bad intentions.
-
----
-
-## 📜 The Sharia Evidence
-
-### From the Quran
-
-> **﴿ And marry the unmarried among you and the righteous among your male slaves and female slaves ﴾**
+> **﴿And marry the unmarried among you and the righteous among your male slaves and female slaves. If they should be poor, Allah will enrich them from His bounty﴾**
 >
 > — **[An-Nur: 32]**
 
-> **﴿ And live with them in kindness ﴾**
+### 3. Married life is lived in kindness
+
+> **﴿And live with them in kindness﴾**
 >
 > — **[An-Nisa: 19]**
 
-### From the Prophetic Sunnah
+---
 
-> The Prophet ﷺ said:
->
-> **"O young people, whoever among you can afford marriage, let him marry, for it is more effective in lowering the gaze and guarding chastity."**
->
-> — **[Al-Bukhari and Muslim]**
+## 📚 The Sources of Family Fiqh
 
-> And he ﷺ said:
+### 🔵 Source 1: The Quran
+
+Several surahs detail the rulings of the family:
+
+| Surah | Family topic |
+|-------|--------------|
+| **Al-Baqarah (2: 228-237)** | Divorce, waiting period, nursing, dowry |
+| **An-Nisa (4: 3-4, 19-25)** | Marriage, dowry, women forbidden in marriage |
+| **Al-Ma'idah (5: 5)** | Marriage with women of the People of the Book |
+| **An-Nur (24: 4-9, 32)** | Accusation of adultery, oath of condemnation, marriage |
+| **Al-Ahzab (33: 49)** | Divorce before consummation |
+| **At-Talaq (65: 1-7)** | Divorce, waiting period, housing and maintenance |
+| **At-Tahrim (66: 1-5)** | The household of the Prophet ﷺ |
+
+### 🟢 Source 2: The Prophetic Sunnah
+
+The Prophet ﷺ is our model in family life:
+
+> **"The best of you is the best to his family, and I am the best of you to my family."**
 >
-> **"The best of you is the one who is best to his family, and I am the best of you to my family."**
->
-> — **[At-Tirmidhi]**
+> — **[At-Tirmidhi 3895]**
 
 ---
 
-## 📊 Overview of the Course
+## 📜 The Prophet ﷺ — The Best of Husbands
 
-### What We Will Study
+### In the service of his family
 
-| Lesson | Topic |
-|--------|-------|
-| 002 | 💍 Engagement (Khitbah) |
-| 003 | 📜 Pillars of Marriage |
-| 004 | ✅❌ Valid and Invalid Marriage |
-| 005 | ⚖️ Rights of the Spouses |
-| 006 | ⚠️ Nushuz and Marital Discord |
-| 007 | 💔 Types of Divorce |
-| 008 | ☀️🌙 Sunni vs. Bid'i Divorce |
-| 009 | ⏳ The Waiting Period (Iddah) |
-| 010 | 🔄 Taking Back the Wife (Raj'ah) |
-| 011 | 🔓 Khul' (Wife-Initiated Divorce) |
-| 012 | 👶 Child Custody (Hadanah) |
-| 013 | 💰 Maintenance (Nafaqah) |
-| 014 | 🧬 Lineage and Breastfeeding |
+> 🏠 **At home**: 'A'ishah (may Allah be pleased with her) was asked: *"What did the Prophet ﷺ do at home?"*
+>
+> She replied: **"He would be in the service of his family, and when the time of prayer came, he went out to the prayer."**
+>
+> — **[Al-Bukhari 676]**
+
+### Never violent
+
+> 'A'ishah (may Allah be pleased with her) said: **"The Messenger of Allah ﷺ never struck anything with his hand, neither a woman nor a servant, except when fighting in the cause of Allah."**
+>
+> — **[Muslim 2328]**
+
+### Tenderness and cheerfulness
+
+> 🏃 **The race with 'A'ishah**: 'A'ishah was travelling with the Prophet ﷺ. She raced him on foot and outran him. Later, when she had put on weight, she raced him again and he outran her. He said: **"This one is for that one!"**
+>
+> — **[Abu Dawud 2578]**
+
+> 💕 **His declared love**: 'Amr ibn al-'As asked the Prophet ﷺ: *"Who is the person you love most?"* He replied: **"'A'ishah."**
+>
+> — **[Al-Bukhari 3662, Muslim 2384]**
 
 ---
 
-## 📜 Story: The Prophet ﷺ and His Family
+## 📊 Course Overview
 
-### The Best Example
-
-> **Aisha** — may Allah be pleased with her — was asked:
->
-> *"What did the Messenger of Allah ﷺ do at home?"*
->
-> She said:
->
-> **"He would be at the service of his family, and when the time for prayer came, he would go out to pray."**
->
-> — **[Al-Bukhari]**
-
-### His Kindness
-
-> **Anas ibn Malik** — may Allah be pleased with him — said:
->
-> **"I served the Prophet ﷺ for ten years, and he never said 'Uff' to me, nor 'Why did you do this?' or 'Why didn't you do that?'"**
->
-> — **[Al-Bukhari and Muslim]**
-
-> 🎯 **The Prophet ﷺ was the living model of ideal family life!**
+| Lesson | Topic | What you will learn |
+|--------|-------|---------------------|
+| 1 | Introduction | Importance and sources of family fiqh |
+| 2 | Engagement | How to propose marriage according to the Sunnah |
+| 3 | Pillars of Marriage | What makes a marriage valid |
+| 4 | Valid vs Invalid Marriage | Conditions and impediments |
+| 5 | Rights of the Spouses | Mutual rights and duties |
+| 6 | Marital Conflicts | How to handle disputes |
+| 7-8 | Divorce | Types, rulings, divorce according to the Sunnah or not |
+| 9 | The Waiting Period | Rulings of the 'iddah |
+| 10 | Taking Back | Rulings of raj'ah |
+| 11 | Khul' | When the wife asks for separation |
+| 12 | Child Custody | Rulings of hadanah |
+| 13 | Maintenance | Nafaqa of the wife and children |
+| 14 | Lineage and Nursing | Nasab and rada'ah |
 
 ---
 
-## 🎯 Contemporary Cases
+## 🎯 Practical Cases
 
-### 📱 Case 1: Delaying Marriage for Financial Stability
+### 📱 Case 1: Delaying marriage for financial reasons
 
-> **Situation**: A 28-year-old man keeps postponing marriage until he buys an apartment.
+> **Situation**: Ahmad, 28, engineer. He earns well but postpones marriage because he first wants to:
+> - Buy an apartment
+> - Save €100,000
+> - Be "psychologically ready"
+>
+> He says: *"I don't want to get married only to divorce afterwards!"*
 
-**❓ Is this appropriate?**
+**❓ Question**: What do the Quran and the Sunnah say to Ahmad?
 
 <details>
-<summary>📜 Click for answer</summary>
+<summary>📜 See the answer</summary>
 
-**The Sharia perspective:**
+The Prophet ﷺ said: **"O young men! Whoever among you is able, let him marry, for it is more effective in lowering the gaze and guarding chastity. And whoever is not able, let him fast, for it will be a shield for him."** [Al-Bukhari 5066, Muslim 1400]
 
-| Factor | Consideration |
-|--------|---------------|
-| 💰 Financial readiness | Important but not absolute |
-| ⚠️ Fear of sin | Makes marriage more urgent |
-| 🏠 Modest beginning | The Prophet ﷺ encouraged it |
+Allah promises His bounty to those who marry: **﴿If they should be poor, Allah will enrich them from His bounty﴾** [An-Nur: 32]
 
-> 💡 **The ability to marry means the minimum requirements, not the ideal!**
+> 💡 **A modest dowry is enough**: a man who had nothing asked the Prophet ﷺ to marry him to a woman. He told him: **"Look for something, even an iron ring."** The man found nothing, and the Prophet ﷺ married him to her for what he knew of the Quran. [Al-Bukhari 5135]
 
 </details>
 
 ---
 
-### 💍 Case 2: Parents Refusing a Suitable Suitor
+### 💒 Case 2: Marrying a Christian woman
 
-> **Situation**: Parents reject a suitable suitor because he's from a different culture.
+> **Situation**: Youssef lives in France. He has met Marie, a practising and virtuous Christian colleague. He wonders whether he may marry her, and what the Sunnah recommends in choosing a wife.
 
-**❓ What is the ruling?**
+**❓ Question**: Is this marriage permitted? Which criterion does the Sunnah put forward?
 
 <details>
-<summary>📜 Click for answer</summary>
+<summary>📜 See the answer</summary>
 
-**Important distinction:**
+**The Quran permits it:**
 
-| If the guardian's refusal is... | Ruling |
-|--------------------------------|--------|
-| 🔴 Based on valid Sharia reason | His right |
-| 🟢 Based on prejudice only | The matter goes to the judge |
+> **﴿chaste women from among the believers and chaste women from among those who were given the Scripture before you, when you have given them their due compensation, desiring chastity, not unlawful sexual intercourse or taking [secret] lovers﴾** [Al-Ma'idah: 5]
 
-> 💡 **The Prophet ﷺ said: "If someone whose religion and character please you comes to you, marry him."**
+**The Sunnah directs the choice towards religion:**
+
+The Prophet ﷺ said: **"A woman is married for four things: her wealth, her lineage, her beauty and her religion. Choose the one with religion, may your hands be covered in dust!"** [Al-Bukhari 5090, Muslim 1466]
 
 </details>
 
 ---
 
-### 📚 Case 3: Learning Fiqh Before Marriage
+### 👨‍👩‍👧 Case 3: A guardian who refuses because of origin
 
-> **Situation**: Someone says: "I'll learn about marriage after I get married."
-
-**❓ Is this wise?**
-
-<details>
-<summary>📜 Click for answer</summary>
-
-**The answer is clear:**
-
-| Approach | Result |
-|----------|--------|
-| 🔴 Learn after | Problems arise from ignorance |
-| 🟢 Learn before | Prevention is better than cure |
-
-> 💡 **Knowledge before action is a Sharia principle!**
-
-</details>
-
----
-
-### 🏠 Case 4: Mixed Marriages
-
-> **Situation**: A Muslim man wants to marry a non-Muslim woman.
-
-**❓ What are the conditions?**
-
-<details>
-<summary>📜 Click for answer</summary>
-
-**Sharia ruling:**
-
-| Woman's Religion | Ruling |
-|------------------|--------|
-| 🟢 Chaste from People of the Book | Permissible with conditions |
-| 🔴 Polytheist or atheist | Not permissible |
-| ⚠️ For Muslim women | Cannot marry non-Muslim men |
-
-> 💡 **Even when permissible, scholars advise caution for the children's upbringing!**
-
-</details>
-
----
-
-### 💔 Case 5: High Divorce Rates
-
-> **Situation**: Someone says: "Divorce rates prove marriage doesn't work anymore."
-
-**❓ What is the response?**
-
-<details>
-<summary>📜 Click for answer</summary>
-
-**The real analysis:**
-
-| Cause of High Divorce | Solution |
-|----------------------|----------|
-| ❌ Ignorance of rights and duties | Education in Family Fiqh |
-| ❌ Unrealistic expectations | Understanding marriage reality |
-| ❌ Weak religious commitment | Strengthening faith |
-
-> 💡 **Marriage works beautifully when built on knowledge and piety!**
-
-</details>
-
----
-
-## 💭 Reflection
-
-> **Ibn Qayyim** — may Allah have mercy on him — said:
+> **Situation**: Fatima wants to marry Bilal. He is pious, hard-working and of good character. But her father refuses because Bilal is of African origin and he is North African.
 >
-> **"The family is the first school, and the mother is the first teacher. If the school is upright, the nation is upright."**
+> The father says: *"No way is my daughter marrying a black man!"*
 
-> 🎯 **Family Fiqh is not academic knowledge — it's the foundation of a Muslim's practical life!**
+**❓ Question**: What do the Quran and the Sunnah say about this refusal?
+
+<details>
+<summary>📜 See the answer</summary>
+
+**Nobility lies in piety:**
+
+> **﴿O mankind, indeed We have created you from male and female and made you peoples and tribes that you may know one another. Indeed, the most noble of you in the sight of Allah is the most righteous of you﴾** [Al-Hujurat: 13]
+
+**The Prophet ﷺ himself advised such a marriage:** Fatimah bint Qays consulted him about her suitors. He told her: **"Marry Usamah ibn Zayd."** She did not want him; he repeated: **"Marry Usamah."** She married him: *"Allah placed good in him, and I was envied because of him."* [Muslim 1480]
+
+**A guardian must give up his pride:** The sister of Ma'qil ibn Yasar had been divorced by her husband; at the end of her waiting period, he asked for her hand again, and Ma'qil refused out of pride. Allah revealed: **﴿do not prevent them from remarrying their [former] husbands if they agree among themselves on an acceptable basis﴾** [Al-Baqarah: 232]. The Messenger of Allah ﷺ called him and recited the verse to him: he gave up his pride and submitted to the command of Allah. [Al-Bukhari 5331]
+
+**In case of dispute**, the Prophet ﷺ said: **"If they dispute, the ruler is the guardian of the one who has no guardian."** [Abu Dawud 2083]
+
+</details>
 
 ---
 
-## 📚 Summary
+## 💭 Pause for Reflection
 
-| Concept | Explanation |
-|---------|-------------|
-| 🎯 Definition | Science of Sharia rulings governing family life |
-| 📊 Scope | Marriage, divorce, custody, maintenance, lineage |
-| 🌟 Importance | Foundation of society, realizes Sharia objectives |
-| 📜 Evidence | Quran, Sunnah, scholarly consensus |
-| 👤 Who needs it | Every Muslim who is or will be married |
+> 🤔 **A question for you**:
+>
+> The Quran describes marriage as *tranquillity, affection and mercy*.
+>
+> Yet many young people today see marriage as *"a chain"*, *"a heavy responsibility"*, *"the end of freedom"*...
+>
+> **Reflect**: Where does this difference of perception come from? Is it marriage that has changed, or our understanding of it?
+
+---
+
+## ✅ Lesson Summary
+
+| Key point | Remember |
+|-----------|----------|
+| 📚 **Definition** | Family fiqh = Islamic rulings of family life |
+| 📖 **Sources** | The Quran and the Sunnah |
+| 💍 **Marriage** | A command from Allah (An-Nur: 32) |
+| 🎯 **Goal** | Building homes on affection and mercy (Ar-Rum: 21) |
+| 👤 **Model** | The Prophet ﷺ, the best to his family (At-Tirmidhi 3895) |
+
+---
+
+## 🔜 Next Lesson
+
+**Engagement (Al-Khitbah)**: How to propose marriage according to the Sunnah? May one see the fiancée? May one be alone with her?
+
+---
+
+*My Lord, increase me in knowledge* 📚
 `;

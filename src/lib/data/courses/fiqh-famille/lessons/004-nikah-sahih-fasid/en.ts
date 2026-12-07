@@ -1,386 +1,309 @@
 /**
  * Family Fiqh - Lesson 004: Valid and Invalid Marriage
- * English content - Immersive version
+ * English Content - Immersive Version
  */
 
-export const contentEn = `# ✅❌ Valid and Invalid Marriage — Knowing the Difference
+export const contentEn = `# ⚖️ Valid vs Invalid Marriage — When Is the Contract Accepted by Allah?
 
-> **﴿ And do not marry those women whom your fathers married ﴾**
+> **﴿And do not approach unlawful sexual intercourse. Indeed, it is ever an immorality and is evil as a way.﴾**
 >
-> — **[An-Nisa: 22]**
+> — **[Al-Isra': 32]**
 
 ---
 
 ## 📖 Introduction
 
-### 📜 Scene: The Shocking Discovery
+### 📜 Scene: Two marriages, two destinies
 
-> **Years after their marriage...**
->
-> A man discovered that his wife was breastfed by his mother when she was an infant.
->
-> He came to the scholar in shock:
->
-> *"I didn't know! We have children together!"*
->
-> The scholar asked carefully, verified the facts, and said:
->
-> **"If she was breastfed five times or more during the nursing period... she is your milk sister. This marriage should never have occurred."**
->
-> The man wept: *"What about our children?"*
->
-> The scholar said:
->
-> **"The children are legitimate because you didn't know. But you must separate."**
+**Marriage 1** — *Paris, 2024*
 
-> ⚠️ **Ignorance of marriage impediments can lead to tragedy!**
+Samira and Youssef meet at work. One day, they go together to the town hall, sign the papers before the registrar, then hold a beautiful party. Samira's father was not consulted.
+
+❓ **Question**: Are they married according to the Sunnah?
 
 ---
 
-### 📜 Scene: The Marriage That Was Fixed
+**Marriage 2** — *Madinah*
 
-> **In the imam's office...**
->
-> A young couple came saying:
->
-> *"We married abroad. The imam there just had us sign papers. There was no wali, and we're not sure about witnesses..."*
->
-> The imam asked questions, then said:
->
-> **"Let's redo the contract properly right now. Your wali is needed, witnesses must be present, and clear offer and acceptance must occur."**
->
-> They did so, and left with peace of mind.
+'Ali ibn Abi Talib marries Fatimah, the daughter of the Prophet ﷺ. The Prophet ﷺ tells him: **"Give her something."** 'Ali gives his coat of mail as dowry.
 
-> 🎯 **A doubtful marriage can often be corrected — better to fix it!**
+> — **[An-Nasa'i 3375]**
 
 ---
 
-## 📖 Types of Marriage by Validity
-
-### The Classification
-
-| Type | Arabic | Meaning |
-|------|--------|---------|
-| ✅ Valid (Sahih) | صحيح | All pillars and conditions met |
-| ⚠️ Defective (Fasid) | فاسد | Missing a condition (fixable) |
-| ❌ Void (Batil) | باطل | Missing a pillar or permanent impediment |
+> 🎯 **The difference**: Marriage is not a mere administrative formality. The Quran and the Sunnah set its conditions (lesson 3) and forbid certain unions (this lesson).
 
 ---
 
-## ✅ Valid Marriage (Nikah Sahih)
+## ✅ What Makes a Marriage Valid
 
-### Definition
+| Condition | Evidence |
+|-----------|----------|
+| 👨 **The guardian** | "There is no marriage without a guardian" (Abu Dawud 2085) |
+| 🙋‍♀️ **The woman's consent** | "A virgin is not married until her permission is sought" (Al-Bukhari 5136) |
+| 🚫 **No impediment** | "Prohibited to you [for marriage] are…" (An-Nisa: 23) |
+| 💰 **The dowry** | "And give the women [upon marriage] their [bridal] gifts" (An-Nisa: 4) |
 
-> A marriage where all pillars are present and all conditions are fulfilled.
+### 🎁 What marriage establishes
 
-### Requirements
-
-| Category | Requirements |
-|----------|--------------|
-| 📜 Pillars | Offer, acceptance, spouses, wali, witnesses |
-| ⚖️ Conditions | Consent, no impediments, proper wording |
-| 💰 Mahr | Agreed upon (even if not paid yet) |
-
-### Effects of Valid Marriage
-
-| Right | Explanation |
-|-------|-------------|
-| ✅ Intimacy becomes lawful | Husband and wife |
-| ✅ Mahr is due | Upon consummation |
-| ✅ Nafaqa is due | Wife's right |
-| ✅ Inheritance | Between spouses |
-| ✅ Children are legitimate | Lineage established |
-| ✅ In-laws become mahram | Mother-in-law, etc. |
+| Effect | Evidence |
+|--------|----------|
+| 💑 **Lawful intimacy** | "Except from their wives… for indeed, they will not be blamed" (Al-Mu'minun: 5-6) |
+| 💰 **The dowry** | An-Nisa: 4 |
+| 🏠 **Maintenance** | "Let a man of wealth spend from his wealth" (At-Talaq: 7) |
+| 👶 **Lineage** | "The child belongs to the marriage bed" (Al-Bukhari 2053) |
+| 🏛️ **Inheritance** | "And for you is half of what your wives leave…" (An-Nisa: 12) |
+| 👨‍👩‍👧 **Prohibitions through marriage** | "…your wives' mothers… the wives of your sons…" (An-Nisa: 23) |
 
 ---
 
-## ⚠️ Defective Marriage (Nikah Fasid)
+## 🚨 Marriages the Sunnah Forbade
 
-### Definition
+### 1️⃣ Shighar Marriage — An exchange without dowry
 
-> A marriage where a condition is missing but the pillar is present.
+> Ibn 'Umar (may Allah be pleased with them) reports that **the Messenger of Allah ﷺ forbade shighar**. Shighar is when a man gives his daughter in marriage on condition that the other gives him his own, **with no dowry between them**.
+>
+> — **[Al-Bukhari 5112, Muslim 1415]**
 
-### Examples
+> The Prophet ﷺ said: **"There is no shighar in Islam."**
+>
+> — **[Muslim 1415]**
 
-| Example | What's Missing | Fixable? |
-|---------|----------------|----------|
-| 📜 No witnesses | Condition of validity | Yes, redo with witnesses |
-| 💰 No mahr specified | Mahr requirement | Yes, mahr al-mithl applies |
-| ⏳ During 'iddah (by mistake) | Condition of timing | Wait and redo after 'iddah |
+📜 **Example**:
 
-### Effects Before Separation
+> *Karim*: "Give me your daughter Zaynab."
+>
+> *Omar*: "Agreed, but you give me your daughter Amina in exchange. No need for a dowry."
+>
+> ❌ **This is shighar!**
 
-| If Consummated | Ruling |
-|----------------|--------|
-| 🔴 Must separate | Until fixed |
-| 💰 Mahr is due | To protect her right |
-| ⏳ 'Iddah required | If they separate |
-| 👶 Children legitimate | Lineage is established |
+### 2️⃣ Tahlil Marriage — The "legaliser"
 
-### Difference of Opinion
+After a third divorce, Allah says:
 
-| School | View on Fasid |
-|--------|---------------|
-| 🔵 Hanafi | Distinguishes fasid from batil |
-| 🟢🟠⚫ Majority | Fasid = batil (both void) |
+> **﴿And if he has divorced her [for the third time], then she is not lawful to him afterward until [after] she marries a husband other than him﴾**
+>
+> — **[Al-Baqarah: 230]**
 
----
+Some then arrange a sham marriage, to make the woman "lawful" again for the first husband:
 
-## ❌ Void Marriage (Nikah Batil)
+> 'Abdullah ibn Mas'ud (may Allah be pleased with him) said: **"The Messenger of Allah ﷺ cursed… the one who makes lawful and the one for whom it is made lawful."**
+>
+> — **[An-Nasa'i 3416]**
 
-### Definition
+> The Prophet ﷺ said: **"Shall I tell you about the borrowed billy-goat?"** They said: *"Yes, O Messenger of Allah."* He said: **"He is the one who makes lawful. Allah has cursed the one who makes lawful and the one for whom it is made lawful."**
+>
+> — **[Ibn Majah 1936]**
 
-> A marriage where a pillar is missing or a permanent impediment exists.
+**The real second marriage**: The wife of Rifa'ah, divorced definitively, married another man and then wanted to go back to Rifa'ah. The Prophet ﷺ told her: **"Do you want to go back to Rifa'ah? No, not until you have tasted his sweetness and he has tasted yours."**
 
-### Examples
+> — **[Al-Bukhari 2639, Muslim 1433]**
 
-| Example | Why Void |
-|---------|----------|
-| 👩‍👧 Marrying mother | Permanent prohibition |
-| 👩 Marrying sister | Blood relationship |
-| 👶 Marrying milk sister | Breastfeeding prohibition |
-| 💍 Marrying fifth wife | Already has four |
-| 🕌 Non-Muslim man to Muslim woman | Religious prohibition |
-
-### Effects of Void Marriage
-
-| Effect | Ruling |
-|--------|--------|
-| ❌ No marriage exists | From the beginning |
-| 🚫 Intimacy is haram | Even if they didn't know |
-| 🔓 Must separate immediately | No option |
-| 👶 Children's status | Depends on knowledge |
-
----
-
-## 🚫 Permanent Prohibitions
-
-### Prohibitions by Blood (Nasab)
-
-| Prohibited | Relationship |
-|------------|--------------|
-| 👩‍👧 Mother | And grandmothers |
-| 👧 Daughter | And granddaughters |
-| 👩 Sister | Full, half |
-| 👩‍🦰 Aunt (paternal) | Father's sister |
-| 👩‍🦱 Aunt (maternal) | Mother's sister |
-| 👧 Niece (brother's daughter) | |
-| 👧 Niece (sister's daughter) | |
-
-### Prohibitions by Breastfeeding
+### 3️⃣ Mut'ah Marriage — Temporary marriage
 
 > The Prophet ﷺ said:
 >
-> **"What becomes prohibited by blood becomes prohibited by breastfeeding."**
+> **"O people! I had permitted you temporary marriage with women. Allah has forbidden it until the Day of Resurrection."**
 >
-> — **[Al-Bukhari and Muslim]**
-
-| Condition | Requirement |
-|-----------|-------------|
-| 🍼 Number | Five satisfying feeds (by majority) |
-| 📅 Timing | During first two years |
-
-### Prohibitions by Marriage (Musahara)
-
-| Prohibited After Marriage | Relationship |
-|---------------------------|--------------|
-| 👩 Mother-in-law | Immediately upon contract |
-| 👧 Stepdaughter | If mother was consummated with |
-| 👩 Father's wife | Permanently |
-| 👩 Son's wife | Permanently |
+> — **[Muslim 1406]**
 
 ---
 
-## ⏳ Temporary Prohibitions
+## ❌ The Women One May Not Marry
 
-### Prohibitions That End
+### 1️⃣ The forbidden women (Maharim)
 
-| Prohibition | When It Ends |
-|-------------|--------------|
-| 💍 Currently married woman | Divorce and 'iddah end |
-| ⏳ Woman in 'iddah | 'Iddah ends |
-| 👭 Two sisters together | Divorce one |
-| 👩‍👧 Woman with her aunt | Divorce one |
-| 4️⃣ Fifth wife | Divorce one of four |
-| 3️⃣ Three divorces | She marries another |
+> **﴿And do not marry those [women] whom your fathers married, except what has already occurred﴾**
+>
+> — **[An-Nisa: 22]**
 
-### The Evidence for Sisters
-
-> **﴿ And [prohibited is] that you take [in marriage] two sisters simultaneously ﴾**
+> **﴿Prohibited to you [for marriage] are your mothers, your daughters, your sisters, your father's sisters, your mother's sisters, your brother's daughters, your sister's daughters, your [milk] mothers who nursed you, your sisters through nursing, your wives' mothers, and your step-daughters under your guardianship [born] of your wives unto whom you have gone in﴾**
 >
 > — **[An-Nisa: 23]**
 
----
+| Prohibition | Examples |
+|-------------|----------|
+| 🩸 **By blood** | Mother, daughter, sister, aunts, nieces |
+| 🍼 **By nursing** | Milk mother, milk sister |
+| 💍 **By marriage** | Father's wife, wife's mother, wife's daughter (after consummation), son's wife |
 
-## 📊 Comparison Table
+### 2️⃣ Combining two close women
 
-| Aspect | Sahih | Fasid | Batil |
-|--------|-------|-------|-------|
-| 📜 Pillars | ✅ Complete | ✅ Present | ❌ Missing |
-| ⚖️ Conditions | ✅ Met | ⚠️ Some missing | ❌ Impediment exists |
-| 🔧 Fixable | N/A | Yes | No |
-| 👶 Children | Legitimate | Legitimate | Depends |
-| 💰 Mahr | Due | May be due | Not due |
+| Prohibition | Evidence |
+|-------------|----------|
+| Two sisters | "…and that you take [in marriage] two sisters simultaneously" (An-Nisa: 23) |
+| A woman and her aunt | "A woman may not be combined with her paternal aunt, nor a woman with her maternal aunt" (Al-Bukhari 5109, Muslim 1408) |
 
----
+### 3️⃣ A fifth wife
 
-## 🎯 Contemporary Cases
-
-### 🧬 Case 1: DNA Reveals Milk Siblings
-
-> **Situation**: After marriage, DNA testing reveals they share the same milk mother.
-
-**❓ What is the ruling?**
-
-<details>
-<summary>📜 Click for answer</summary>
-
-**Analysis:**
-
-| If... | Ruling |
-|-------|--------|
-| 🍼 Five feeds confirmed | Marriage is void (batil) |
-| 🍼 Less than five | Marriage is valid |
-| ❓ Number unknown | Investigate, default to validity |
-
-> 💡 **Verify the number of feeds before ruling!**
-
-</details>
-
----
-
-### 📱 Case 2: No Witnesses in Online Marriage
-
-> **Situation**: They did nikah over video without witnesses on either side.
-
-**❓ Is this valid?**
-
-<details>
-<summary>📜 Click for answer</summary>
-
-**Ruling:**
-
-| Element | Status |
-|---------|--------|
-| 👥 Witnesses | Missing (fasid/batil) |
-| 🔧 Solution | Redo with proper witnesses |
-
-> 💡 **Witnesses must be physically present and hear the contract!**
-
-</details>
-
----
-
-### 💍 Case 3: Marrying During 'Iddah
-
-> **Situation**: She married before her 'iddah ended, not knowing the rule.
-
-**❓ What happens?**
-
-<details>
-<summary>📜 Click for answer</summary>
-
-**The ruling:**
-
-| Action | Requirement |
-|--------|-------------|
-| 🔴 Must separate | Immediately |
-| ⏳ Complete 'iddah | From first husband |
-| ⏳ Then 'iddah | From this invalid marriage (if consummated) |
-| 💍 Then remarry | Properly |
-
-> 💡 **The prohibition during 'iddah is serious — verify before marriage!**
-
-</details>
-
----
-
-### 🕌 Case 4: Converting After Marriage
-
-> **Situation**: A couple married as non-Muslims. The wife accepted Islam, the husband didn't.
-
-**❓ What is their status?**
-
-<details>
-<summary>📜 Click for answer</summary>
-
-**Classical ruling:**
-
-| Situation | Ruling |
-|-----------|--------|
-| 🕌 Wife converts | Wait for 'iddah period |
-| ⏳ If he converts during | Marriage continues |
-| ❌ If he doesn't convert | Marriage ends |
-
-> 💡 **Some contemporary scholars allow more time for da'wah!**
-
-</details>
-
----
-
-### 👨‍👧 Case 5: Wali Was Not Muslim
-
-> **Situation**: Her father who gave her in marriage is not Muslim.
-
-**❓ Is the marriage valid?**
-
-<details>
-<summary>📜 Click for answer</summary>
-
-**The ruling:**
-
-| Principle | Application |
-|-----------|-------------|
-| 🚫 Non-Muslim cannot be wali for Muslim | By consensus |
-| 🔧 Solution | A Muslim relative or the Muslim judge should be wali |
-
-> 💡 **If she has Muslim male relatives, they take precedence. Otherwise, the imam.**
-
-</details>
-
----
-
-## ⚠️ Practical Advice
-
-### Before Marriage
-
-| Step | Action |
-|------|--------|
-| 1️⃣ | Verify no blood relationship |
-| 2️⃣ | Check for milk relationships |
-| 3️⃣ | Confirm she's not in 'iddah |
-| 4️⃣ | Ensure proper wali is present |
-| 5️⃣ | Have two qualified witnesses |
-| 6️⃣ | Clear offer and acceptance |
-
-### If In Doubt About Current Marriage
-
-| Step | Action |
-|------|--------|
-| 1️⃣ | Consult a knowledgeable scholar |
-| 2️⃣ | Provide accurate details |
-| 3️⃣ | Be willing to correct if needed |
-| 4️⃣ | Don't delay — get clarity |
-
----
-
-## 💭 Reflection
-
-> **Imam An-Nawawi** — may Allah have mercy on him — said:
+> **﴿then marry those that please you of [other] women, two or three or four. But if you fear that you will not be just, then [marry only] one﴾**
 >
-> **"The Muslim must know who is prohibited to him in marriage before he marries, just as he must know the conditions of prayer before he prays."**
+> — **[An-Nisa: 3]**
 
-> 🎯 **Knowledge before action protects from regret and sin!**
+### 4️⃣ A married woman
+
+> **﴿And [also prohibited to you are all] married women﴾**
+>
+> — **[An-Nisa: 24]**
+
+### 5️⃣ A woman in her waiting period ('iddah)
+
+> **﴿And do not determine to undertake a marriage contract until the decreed period reaches its end﴾**
+>
+> — **[Al-Baqarah: 235]**
+
+### 6️⃣ A Muslim woman with a non-Muslim man
+
+> **﴿And do not marry polytheistic men [to your women] until they believe. And a believing slave is better than a polytheist, even though he might please you﴾**
+>
+> — **[Al-Baqarah: 221]**
+
+> **﴿they are not lawful [wives] for them﴾**
+>
+> — **[Al-Mumtahanah: 10]**
+
+| Situation | Evidence |
+|-----------|----------|
+| 🕌 Muslim man + chaste woman of the People of the Book | ✅ Permitted (Al-Ma'idah: 5) |
+| 🕌 Muslim man + polytheist woman | ❌ Forbidden (Al-Baqarah: 221) |
+| 🕌 **Muslim woman** + non-Muslim man | ❌ Forbidden (Al-Baqarah: 221; Al-Mumtahanah: 10) |
 
 ---
 
-## 📚 Summary
+## 🎯 Practical Cases
 
-| Type | Definition | Fixable? |
-|------|------------|----------|
-| ✅ Sahih | All pillars and conditions met | N/A |
-| ⚠️ Fasid | Condition missing | Yes |
-| ❌ Batil | Pillar missing or permanent impediment | No |
-| 🚫 Permanent prohibitions | Blood, breastfeeding, in-laws | Never lawful |
-| ⏳ Temporary prohibitions | 'Iddah, number limit | Can become lawful |
+### 🏛️ Case 1: Civil marriage only
+
+> **Situation**: Samira and Youssef, both Muslims, marry only at the town hall. Samira's father was not consulted. They have lived together for 5 years.
+
+**❓ What do the texts say?**
+
+<details>
+<summary>📜 See the answer</summary>
+
+The Prophet ﷺ said: **"There is no marriage without a guardian."** [Abu Dawud 2085]
+
+And: **"Any woman who marries without the permission of her guardians, her marriage is void"** — three times. [Abu Dawud 2083]
+
+Their marriage must therefore be concluded according to the Sunnah, with Samira's guardian.
+
+</details>
+
+---
+
+### 📱 Case 2: Marriage "for the duration of studies"
+
+> **Situation**: Ahmad is studying in London for 4 years. Friends advise him:
+>
+> *"Marry a sister here with a 4-year contract. When you go back home, it's over!"*
+
+**❓ Is it permitted?**
+
+<details>
+<summary>📜 See the answer</summary>
+
+**❌ No.** A marriage concluded for a fixed period is temporary marriage (mut'ah), which **Allah has forbidden until the Day of Resurrection** [Muslim 1406].
+
+And to the one who cannot afford to marry, the Prophet ﷺ said: **"Let him fast, for it will be a shield for him."** [Al-Bukhari 5066]
+
+</details>
+
+---
+
+### 🍼 Case 3: A milk relationship revealed after marriage
+
+> **Situation**: After their marriage, a woman comes to tell Ahmad and Fatima: *"I nursed you both."*
+
+**❓ What must they do?**
+
+<details>
+<summary>📜 See the answer</summary>
+
+It happened to a Companion:
+
+> 'Uqbah ibn al-Harith married the daughter of Abu Ihab. A woman came to tell him: *"I nursed 'Uqbah and the woman he married."* 'Uqbah replied: *"I did not know that you nursed me, and you never told me."* He rode to Madinah to the Messenger of Allah ﷺ and asked him. The Messenger of Allah ﷺ said: **"How [can you keep her], when it has been said?"** 'Uqbah separated from her, and she married another man.
+>
+> — **[Al-Bukhari 88]**
+
+> 💡 **Lesson**: Better to ask the question BEFORE the marriage: "Has there been any nursing between our families?"
+
+</details>
+
+---
+
+### ⏳ Case 4: Marrying a woman in her 'iddah
+
+> **Situation**: Youssef meets Maryam, recently divorced. He wants to conclude the marriage after 1 month, while her 'iddah is not over.
+
+**❓ May he?**
+
+<details>
+<summary>📜 See the answer</summary>
+
+**❌ No.** Allah says: **﴿And do not determine to undertake a marriage contract until the decreed period reaches its end﴾** [Al-Baqarah: 235]
+
+During the 'iddah, the same verse only permits **alluding** to a marriage proposal.
+
+</details>
+
+---
+
+### 🐐 Case 5: An arranged tahlil marriage
+
+> **Situation**: Layla was divorced 3 times by her husband Khalid. They regret it. Khalid's brother proposes:
+>
+> *"I'll marry her, consummate the marriage, then divorce her. She'll become lawful for you again."*
+
+**❓ Is this a solution?**
+
+<details>
+<summary>📜 See the answer</summary>
+
+**❌ This is the "borrowed billy-goat" the Prophet ﷺ described:** **"He is the one who makes lawful. Allah has cursed the one who makes lawful and the one for whom it is made lawful."** [Ibn Majah 1936]
+
+The Quran requires that the woman **marry another man** [Al-Baqarah: 230], and the Sunnah specifies that it is a real, consummated marriage [Al-Bukhari 2639].
+
+</details>
+
+---
+
+## 💭 Pause for Reflection
+
+> 🤔 **A question for you**:
+>
+> Many people look for "tricks" to get around Allah's rulings: disguised temporary marriage, arranged tahlil, marriage without a guardian...
+>
+> **Reflect**:
+>
+> 1. Why did the Prophet ﷺ curse the one who makes lawful, when Allah permits remarriage after a real marriage?
+> 2. Do these rules protect the woman or harm her?
+
+---
+
+## ✅ Lesson Summary
+
+| Forbidden marriages | Evidence |
+|---------------------|----------|
+| 🔄 **Shighar** — exchanging daughters without dowry | Al-Bukhari 5112, Muslim 1415 |
+| 🐐 **Tahlil** — sham marriage to make lawful | An-Nasa'i 3416; Ibn Majah 1936 |
+| ⏱️ **Mut'ah** — marriage for a fixed period | Muslim 1406 |
+
+| Women one may not marry | Evidence |
+|-------------------------|----------|
+| 🩸 **The maharim** | An-Nisa: 22-23 |
+| 👭 **Two sisters, a woman and her aunt** | An-Nisa: 23; Al-Bukhari 5109 |
+| 5️⃣ **A fifth wife** | An-Nisa: 3 |
+| 💍 **A married woman** | An-Nisa: 24 |
+| ⏳ **A woman in 'iddah** | Al-Baqarah: 235 |
+| 🕌 **A Muslim woman with a non-Muslim man** | Al-Baqarah: 221; Al-Mumtahanah: 10 |
+
+---
+
+## 🔜 Next Lesson
+
+**The Rights of the Spouses**: What are the husband's rights over his wife? And the wife's rights over her husband? How do we build a balanced home?
+
+---
+
+*My Lord, increase me in knowledge* 📚
 `;

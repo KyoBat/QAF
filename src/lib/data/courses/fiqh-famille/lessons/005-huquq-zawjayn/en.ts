@@ -1,355 +1,304 @@
 /**
- * Family Fiqh - Lesson 005: Rights of the Spouses
- * English content - Immersive version
+ * Family Fiqh - Lesson 005: The Rights of the Spouses
+ * English Content - Immersive Version
  */
 
-export const contentEn = `# ⚖️ Rights of the Spouses — The Balance of Marriage
+export const contentEn = `# 💑 The Rights of the Spouses — A Divine Balance
 
-> **﴿ And they (women) have rights similar to those over them in kindness ﴾**
+> **﴿And live with them in kindness. For if you dislike them - perhaps you dislike a thing and Allah makes therein much good﴾**
 >
-> — **[Al-Baqarah: 228]**
+> — **[An-Nisa: 19]**
 
 ---
 
 ## 📖 Introduction
 
-### 📜 Scene: The Unbalanced Marriage
+### 📜 Scene: Three views of marriage
 
-> **In a counseling session...**
->
-> The wife said: *"He demands I serve him like a slave, but he provides nothing!"*
->
-> The husband said: *"She doesn't respect me or listen to anything I say!"*
->
-> The counselor asked: *"Do you both know what Islam actually says about your rights and duties?"*
->
-> Both fell silent...
->
-> The counselor said:
->
-> **"The problem is not Islam — it's your ignorance of it. Let me teach you what Allah has ordained."**
+**View 1 — The domestic tyrant**
 
-> 🎯 **Most marital problems stem from ignorance of rights and duties!**
+> *"I'm the man, she must obey me in everything! My coffee must be ready when I get home. Her rights? She has none."*
 
 ---
 
-### 📜 Scene: The Prophet's ﷺ Example
+**View 2 — The flat-share**
 
-> **Aisha** — may Allah be pleased with her — was asked:
->
-> *"What did the Messenger of Allah ﷺ do at home?"*
->
-> She said:
->
-> **"He would mend his sandals, sew his garment, and help with household chores like any of you would help at home. When the time for prayer came, he would go out to pray."**
->
-> — **[Al-Bukhari]**
-
-> 💡 **The Prophet ﷺ was the example of balance and partnership!**
+> *"There's no one in charge of the home any more. She does what she wants, I do what I want. Each his own money, each his own life."*
 
 ---
 
-## 📊 The Framework of Rights
+**View 3 — The prophetic example**
 
-### Overview
+> The Prophet ﷺ was in the service of his family (Al-Bukhari 676), raced 'A'ishah (Abu Dawud 2578) and often mentioned Khadijah after her death (Al-Bukhari 3818).
 
-| Category | Description |
-|----------|-------------|
-| 👨 Husband's rights over wife | Obedience, intimacy, home duties |
-| 👩 Wife's rights over husband | Nafaqa, housing, kind treatment |
-| 🤝 Mutual rights | Kindness, fidelity, cooperation |
+> 🎯 **The Quran gives rights to each of the two spouses**: neither tyranny nor indifference.
 
 ---
 
-## 👨 Rights of the Husband
+## 📖 The Fundamental Verse
 
-### 1. Obedience in Ma'ruf (What is Reasonable)
-
-> **﴿ Men are the protectors and maintainers of women ﴾**
+> **﴿And due to the wives is similar to what is expected of them, according to what is reasonable. But the men have a degree﴾**
 >
-> — **[An-Nisa: 34]**
-
-| What This Means | What This Doesn't Mean |
-|-----------------|------------------------|
-| ✅ Leadership in the family | ❌ Tyranny or abuse |
-| ✅ Final say in family decisions | ❌ Ignoring her input |
-| ✅ Her staying home without his permission | ❌ Imprisoning her |
-
-> **The Prophet ﷺ said:**
->
-> **"If I were to command anyone to prostrate to another, I would have commanded the wife to prostrate to her husband."**
->
-> — **[At-Tirmidhi]**
-
-### 2. Right to Intimacy
-
-| Ruling | Condition |
-|--------|-----------|
-| 🟢 Wife should respond | When he calls her |
-| ⚠️ She may delay | For valid excuse (illness, exhaustion) |
-| 🔴 Cannot refuse without reason | It is a serious matter |
-
-> **The Prophet ﷺ said:**
->
-> **"If a man calls his wife to bed and she refuses, and he spends the night angry with her, the angels curse her until morning."**
->
-> — **[Al-Bukhari and Muslim]**
-
-### 3. Guarding His Home and Honor
-
-| Duty | Explanation |
-|------|-------------|
-| 🏠 Guard his home | Care for property |
-| 👶 Guard his children | Raise them properly |
-| 💰 Guard his wealth | Don't waste it |
-| 🚫 Not admit whom he dislikes | Unless there's a valid reason |
+> — **[Al-Baqarah: 228]**
 
 ---
 
-## 👩 Rights of the Wife
+## 👩 The Wife's Rights over Her Husband
 
-### 1. Nafaqa (Financial Maintenance)
+### 💰 A. Financial Rights
 
-> **﴿ Let the wealthy man spend from his wealth, and let the one whose provision is restricted spend from what Allah has given him ﴾**
+#### 1️⃣ The Dowry (Al-Mahr)
+
+> **﴿And give the women [upon marriage] their [bridal] gifts graciously. But if they give up willingly to you anything of it, then take it in satisfaction and ease.﴾**
+>
+> — **[An-Nisa: 4]**
+
+> 🎯 **The dowry belongs to the wife**: it is she who may willingly give up part of it.
+
+#### 2️⃣ Maintenance (An-Nafaqah)
+
+> **﴿Let a man of wealth spend from his wealth, and he whose provision is restricted - let him spend from what Allah has given him. Allah does not charge a soul except [according to] what He has given it﴾**
 >
 > — **[At-Talaq: 7]**
 
-| Includes | Explanation |
-|----------|-------------|
-| 🍞 Food | According to his means |
-| 👗 Clothing | Appropriate to season and status |
-| 🏠 Housing | Suitable and safe |
-| 🏥 Medical care | Treatment costs |
+During the Farewell Pilgrimage, the Prophet ﷺ said about wives:
 
-> **She is not obligated to spend her own money on the household!**
+> **"You owe them their provision and their clothing, according to what is reasonable."**
+>
+> — **[Muslim 1218]**
 
-### 2. Kind Treatment
+> ⚠️ **The stingy husband**: Hind bint 'Utbah said: *"O Messenger of Allah, Abu Sufyan is a stingy man. He does not give me what suffices me and my child, except what I take from his wealth without his knowledge."* He said: **"Take what suffices you and your child, according to what is reasonable."**
+>
+> — **[Al-Bukhari 5364]**
 
-> **﴿ And live with them in kindness ﴾**
+---
+
+### ❤️ B. Non-Financial Rights
+
+#### 1️⃣ Living Together in Kindness (Al-Mu'asharah bil-Ma'ruf)
+
+> **﴿And live with them in kindness﴾**
 >
 > — **[An-Nisa: 19]**
 
-| What This Includes | Example |
-|-------------------|---------|
-| 💬 Good speech | No insults, no mockery |
-| 😊 Pleasant demeanor | Smiling, kind words |
-| 🎁 Gifts | Even if small |
-| 🕐 Quality time | Attention and presence |
-
-> **The Prophet ﷺ said:**
+> The Prophet ﷺ said:
 >
-> **"The best of you is the one who is best to his wife, and I am the best of you to my wives."**
+> **"The best of you is the best to his family, and I am the best of you to my family."**
 >
-> — **[At-Tirmidhi]**
+> — **[At-Tirmidhi 3895]**
 
-### 3. Fair Treatment (if Multiple Wives)
-
-| Equal | Not Required to Be Equal |
-|-------|--------------------------|
-| ⏰ Time spent | ❤️ Love and affection |
-| 🏠 Housing quality | 🤲 Dua and feelings |
-| 💰 Financial support | |
-
-### 4. Privacy of Marriage
-
-| Her Right | Explanation |
-|-----------|-------------|
-| 🤫 He doesn't share intimacy details | Prohibited in hadith |
-| 🔒 He guards her secrets | What happens at home |
-| 🚫 He doesn't speak badly of her | To others |
-
-> **The Prophet ﷺ said:**
+> 📜 **The Prophet ﷺ in practice**: 'A'ishah (may Allah be pleased with her) said: *"I would drink while I was menstruating, then hand [the vessel] to the Prophet ﷺ: he would put his mouth where mine had been and drink."*
 >
-> **"Among the worst people in position before Allah on the Day of Resurrection is a man who has intimate relations with his wife and then spreads her secrets."**
+> — **[Muslim 300]**
+
+#### 2️⃣ Justice between Wives (Al-'Adl)
+
+> **﴿But if you fear that you will not be just, then [marry only] one﴾**
 >
-> — **[Muslim]**
+> — **[An-Nisa: 3]**
+
+> **﴿And you will never be able to be equal [in feeling] between wives, even if you should strive [to do so]. So do not incline completely [toward one] and leave another hanging﴾**
+>
+> — **[An-Nisa: 129]**
+
+> 'A'ishah (may Allah be pleased with her) said: **"When the Messenger of Allah ﷺ wanted to travel, he would draw lots between his wives, and set out with the one whose name came out. And he gave each of them her day and her night."** Sawdah bint Zam'ah gave her day and her night to 'A'ishah.
+>
+> — **[Al-Bukhari 2593]**
+
+#### 3️⃣ Not Harming Her
+
+> 'A'ishah (may Allah be pleased with her) said: **"The Messenger of Allah ﷺ never struck anything with his hand, neither a woman nor a servant, except when fighting in the cause of Allah."**
+>
+> — **[Muslim 2328]**
+
+> The Prophet ﷺ said to 'Abdullah ibn 'Amr, who fasted every day and prayed all night: **"Your body has a right over you, your eyes have a right over you, and your wife has a right over you."**
+>
+> — **[Al-Bukhari 5199]**
 
 ---
 
-## 🤝 Mutual Rights
+## 👨 The Husband's Rights over His Wife
 
-### What Both Owe Each Other
+### 1️⃣ Obedience in What Is Right
 
-| Right | Explanation |
-|-------|-------------|
-| 💕 Affection and mercy | The foundation of marriage |
-| 🤝 Cooperation | Working together |
-| 👶 Caring for children | Shared responsibility |
-| 🔒 Fidelity | Physical and emotional |
-| 📿 Encouraging in deen | Pray together, learn together |
-| ✨ Beautification | Looking good for each other |
-
-### The Evidence
-
-> **﴿ He placed between you affection and mercy ﴾**
+> The Prophet ﷺ said:
 >
-> — **[Ar-Rum: 21]**
+> **"If I were to order anyone to prostrate to anyone, I would have ordered the woman to prostrate to her husband."**
+>
+> — **[At-Tirmidhi 1159]**
+
+⚠️ **But obedience has a limit**, which the Prophet ﷺ set:
+
+> **"There is no obedience in disobedience [to Allah]. Obedience is only in what is right."**
+>
+> — **[Al-Bukhari 7257, Muslim 1840]**
+
+### 2️⃣ His Permission in His Home
+
+> The Prophet ﷺ said:
+>
+> **"It is not lawful for a woman to fast [a voluntary fast] while her husband is present, except with his permission, nor to let anyone into his house without his permission."**
+>
+> — **[Al-Bukhari 5195]**
+
+> During the Farewell Pilgrimage: **"And you have the right over them that they do not let anyone you dislike into your homes."**
+>
+> — **[Muslim 1218]**
+
+> ✅ **And the husband must not stop her from going to the mosque**: **"If the wife of one of you asks his permission [to go to the mosque], let him not prevent her."**
+>
+> — **[Al-Bukhari 5238, Muslim 442]**
+
+### 3️⃣ Looking After His Home
+
+> The Prophet ﷺ said:
+>
+> **"The man is a shepherd over his family and responsible for his flock. The woman is a shepherd in her husband's house and responsible for her flock."**
+>
+> — **[Al-Bukhari 893]**
+
+### 4️⃣ Marital Intimacy
+
+> The Prophet ﷺ said:
+>
+> **"If a man calls his wife to his bed and she refuses, and he spends the night angry with her, the angels curse her until the morning."**
+>
+> — **[Al-Bukhari 3237, Muslim 1436]**
+
+> 💡 **It is a mutual right**: the Prophet ﷺ said to the man who neglected his wife for worship: **"Your wife has a right over you."** [Al-Bukhari 5199]
 
 ---
 
-## 📜 What Scholars Said About Balance
+## 🤝 What the Two Spouses Share
 
-### The Balance
-
-> **Ibn Abbas** — may Allah be pleased with him — said about the verse "And they have rights similar to those over them":
->
-> **"I beautify myself for my wife just as I like her to beautify herself for me."**
-
-### Imam Al-Qurtubi
-
-> **"Her rights over him are similar to his rights over her, except that he has one degree over her — which is leadership and responsibility."**
+| Right | Evidence |
+|-------|----------|
+| ⚖️ **Reciprocal rights** | "And due to the wives is similar to what is expected of them" (Al-Baqarah: 228) |
+| 💑 **Living together in kindness** | "And live with them in kindness" (An-Nisa: 19) |
+| 🏛️ **Inheritance** | "And for you is half of what your wives leave… And for the wives is one fourth…" (An-Nisa: 12) |
+| 👶 **Lineage** | "The child belongs to the marriage bed" (Al-Bukhari 2053) |
 
 ---
 
-## 🎯 Contemporary Cases
+## 📜 The Prophet ﷺ — A Model Husband
 
-### 🏠 Case 1: Wife Working Outside Home
+### 💔 With Khadijah — Loyalty after death
 
-> **Situation**: She wants to work; he says stay home.
+> 'A'ishah (may Allah be pleased with her) said:
+>
+> *"I was not jealous of any of the Prophet's ﷺ wives as I was of Khadijah, though I never saw her. But the Prophet ﷺ mentioned her often. Sometimes he would slaughter a sheep, cut it up, and send pieces to Khadijah's friends. I would sometimes say to him: It is as if there were no woman in the world except Khadijah!"*
+>
+> He would reply: **"She was such and such, and I had children from her."**
+>
+> — **[Al-Bukhari 3818]**
 
-**❓ What is the ruling?**
+🎯 **Lesson**: Love and gratitude continue even after death.
+
+---
+
+### 🏃 With 'A'ishah — The race
+
+> 'A'ishah (may Allah be pleased with her) was travelling with the Prophet ﷺ. She raced him on foot and outran him. Later, when she had put on weight, she raced him again and he outran her. He said: **"This one is for that one!"**
+>
+> — **[Abu Dawud 2578]**
+
+🎯 **Lesson**: The Prophet ﷺ shared cheerful moments with his wife.
+
+---
+
+### 😢 With Safiyyah — Consoling wounded hearts
+
+Safiyyah (may Allah be pleased with her) learned that Hafsah had called her *"the daughter of a Jew"*. She wept. The Prophet ﷺ came in while she was weeping and asked her why. Then he said:
+
+> **"You are the daughter of a prophet, your uncle is a prophet, and you are the wife of a prophet. So how could she boast over you?"** Then he said: **"Fear Allah, O Hafsah."**
+>
+> — **[At-Tirmidhi 3894]**
+
+🎯 **Lesson**: He consoled his hurt wife, and corrected the one who had hurt her.
+
+---
+
+## 🎯 Practical Cases
+
+### 💰 Case 1: The wife who earns more than her husband
+
+> **Situation**: Layla is a doctor; she earns 3 times her husband's salary. He says: "You have to pay the household expenses!"
+
+**❓ What do the texts say?**
 
 <details>
-<summary>📜 Click for answer</summary>
+<summary>📜 See the answer</summary>
 
-**Analysis:**
+**Household spending is asked of the husband:** **﴿Let a man of wealth spend from his wealth﴾** [At-Talaq: 7]
 
-| Condition | Ruling |
-|-----------|--------|
-| 📝 She stipulated in contract | Her right to work |
-| 🚫 No stipulation | He can prevent (with kindness) |
-| ⚖️ Better approach | Mutual agreement |
+**Layla's wealth belongs to her:** **﴿For men is a share of what they have earned, and for women is a share of what they have earned﴾** [An-Nisa: 32]
 
-> 💡 **The best marriages are built on consultation, not control!**
+**If she chooses to help him, she is rewarded:** Zaynab, the wife of Ibn Mas'ud, spent on her husband and on orphans in her care. She had the Prophet ﷺ asked whether that counted as charity. He said: **"Yes, she has two rewards: the reward of kinship and the reward of charity."** [Al-Bukhari 1466, Muslim 1000]
 
 </details>
 
 ---
 
-### 💰 Case 2: Her Salary
+### 😟 Case 2: The stingy husband
 
-> **Situation**: He demands her salary for household expenses.
+> **Situation**: Nadia's husband earns well, but he refuses to pay for the children's clothes and counts every euro of the shopping.
 
-**❓ Is she obligated?**
+**❓ What can Nadia do?**
 
 <details>
-<summary>📜 Click for answer</summary>
+<summary>📜 See the answer</summary>
 
-**Clear ruling:**
-
-| Her money | Status |
-|-----------|--------|
-| 💰 Belongs to her | Nafaqa is HIS obligation |
-| 🤝 She may contribute | Voluntarily |
-| ❌ He cannot force her | To spend on household |
-
-> 💡 **If she contributes, it's charity. If he takes by force, it's wrongdoing.**
+This is the question Hind bint 'Utbah asked about Abu Sufyan. The Prophet ﷺ answered her: **"Take what suffices you and your child, according to what is reasonable."** [Al-Bukhari 5364]
 
 </details>
 
 ---
 
-### 🏠 Case 3: Living with In-Laws
+### 🕌 Case 3: The wife who wants to go to the mosque
 
-> **Situation**: He wants to live with his parents; she wants separate housing.
+> **Situation**: Samia wants to attend the evening class at the local mosque. Her husband refuses: "Your place is at home!"
 
-**❓ What is her right?**
+**❓ What does the Sunnah say?**
 
 <details>
-<summary>📜 Click for answer</summary>
+<summary>📜 See the answer</summary>
 
-**Scholarly position:**
-
-| Right | Ruling |
-|-------|--------|
-| 🏠 Separate housing | Her right |
-| 👨‍👩‍👧 Private space | Minimum: separate room/bathroom/kitchen |
-| 🤝 Unless she agrees | To live with in-laws |
-
-> 💡 **She has the right to a space where she doesn't feel watched!**
+The Prophet ﷺ said: **"If the wife of one of you asks his permission [to go to the mosque], let him not prevent her."** [Al-Bukhari 5238, Muslim 442]
 
 </details>
 
 ---
 
-### 📱 Case 4: Checking Her Phone
+## 💭 Pause for Reflection
 
-> **Situation**: He demands to check her phone and messages.
-
-**❓ Is this his right?**
-
-<details>
-<summary>📜 Click for answer</summary>
-
-**Nuanced answer:**
-
-| Situation | Ruling |
-|-----------|--------|
-| 🟢 If trust exists | No need and not recommended |
-| 🟡 If suspicion exists | Discuss openly first |
-| 🔴 Spying without cause | Against Sharia principles |
-
-> 💡 **Marriage is built on trust, not surveillance!**
-
-</details>
-
----
-
-### 👩‍👧 Case 5: Visiting Her Family
-
-> **Situation**: He restricts her from visiting her parents.
-
-**❓ Is this permissible?**
-
-<details>
-<summary>📜 Click for answer</summary>
-
-**Balance needed:**
-
-| Situation | Ruling |
-|-----------|--------|
-| 🟢 Normal visits | Her right (with his knowledge) |
-| 🔴 Complete prevention | Oppression |
-| 🟡 Excessive visits | He may limit reasonably |
-
-> 💡 **Maintaining family ties is obligatory — he cannot prevent it entirely!**
-
-</details>
-
----
-
-## ⚠️ Common Misconceptions
-
-### What Islam Does NOT Say
-
-| Misconception | Reality |
-|---------------|---------|
-| ❌ "She's his slave" | She's his partner |
-| ❌ "He can hit her anytime" | Only very limited cases, symbolic |
-| ❌ "He doesn't need her permission for anything" | Consultation is encouraged |
-| ❌ "She has no voice" | She has clear rights |
-| ❌ "He owns her wealth" | Her wealth is her own |
-
----
-
-## 💭 Reflection
-
-> **The Prophet ﷺ said in his Farewell Sermon:**
+> 🤔 **A question for you**:
 >
-> **"Fear Allah regarding women, for you have taken them as a trust from Allah, and intimacy with them has been made lawful through Allah's word... They have rights over you: to be provided for and clothed in kindness."**
+> The Quran gives rights to both spouses. But often, each remembers only **his or her** rights and forgets **his or her duties**.
 >
-> — **[Muslim]**
-
-> 🎯 **Rights without kindness become oppression. Duties without love become burdens. Balance is the key.**
+> - The husband talks about obedience, but forgets maintenance and gentleness
+> - The wife talks about maintenance, but forgets her husband's rights
+>
+> **How do we build a home where each cares about the OTHER's rights before their own?**
 
 ---
 
-## 📚 Summary
+## ✅ Lesson Summary
 
-| Category | Key Rights |
-|----------|------------|
-| 👨 Husband's Rights | Obedience in ma'ruf, intimacy, home management |
-| 👩 Wife's Rights | Nafaqa, housing, kind treatment, privacy |
-| 🤝 Mutual Rights | Love, mercy, cooperation, fidelity, support in deen |
-| ⚖️ Balance | Both have obligations, both have limits |
+| The wife's rights | The husband's rights |
+|-------------------|----------------------|
+| 💰 Dowry (An-Nisa: 4) | 🙏 Obedience in what is right (At-Tirmidhi 1159; Al-Bukhari 7257) |
+| 🍽️ Provision and clothing (Muslim 1218) | 🚪 His permission for voluntary fasting and visitors (Al-Bukhari 5195) |
+| ❤️ Living together in kindness (An-Nisa: 19) | 🏠 Looking after the home (Al-Bukhari 893) |
+| ⚖️ Justice in polygamy (Al-Bukhari 2593) | 💑 Marital intimacy (Al-Bukhari 3237) |
+| 🚫 Not harming her (Muslim 2328) | |
+
+---
+
+## 🔜 Next Lesson
+
+**Marital Disobedience (An-Nushuz) and Conflicts**: What should be done when harmony breaks down? How does the Quran treat marital disputes?
+
+---
+
+*My Lord, increase me in knowledge* 📚
 `;

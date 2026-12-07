@@ -1,368 +1,196 @@
 /**
- * Family Fiqh - Lesson 012: Al-Hadanah (Child Custody)
- * English content - Immersive version
+ * Family Fiqh - Lesson 012: Child Custody (Al-Hadanah)
+ * English Content - Immersive Version
  */
 
-export const contentEn = `# 👶 Al-Hadanah — Child Custody
+export const contentEn = `# 👶 Child Custody — Al-Hadanah
 
-> **The Prophet ﷺ said to a woman:**
+> **﴿Mothers may breastfeed their children two complete years for whoever wishes to complete the nursing [period]. Upon the father is the mothers' provision and their clothing according to what is acceptable﴾**
 >
-> **"You have more right to him (your child) as long as you do not remarry."**
->
-> — **[Abu Dawud]**
+> — **[Al-Baqarah: 233]**
 
 ---
 
 ## 📖 Introduction
 
-### 📜 Scene: A Mother's Plea
+### 📜 Scene: The heartbreak
 
-> **In the time of the Prophet ﷺ...**
+> The divorce has been pronounced. Everything is settled... except one question:
 >
-> A woman came saying:
->
-> *"O Messenger of Allah, this son of mine — my womb was a vessel for him, my breast nursed him, my lap sheltered him, and now his father has divorced me and wants to take him from me!"*
->
-> The Prophet ﷺ said:
->
-> **"You have more right to him as long as you do not remarry."**
->
-> — **[Abu Dawud]**
+> **"And the children? Who keeps them?"**
 
-> 🎯 **Islam protects children's bonds with their mothers!**
+This question often turns a "civilised" divorce into open war.
+
+> 💔 **Children are not trophies.** The Quran says: **﴿No mother should be harmed through her child, and no father through his child﴾** [Al-Baqarah: 233]
 
 ---
 
-### 📜 Scene: The Father's Rights
+### 📜 Prophetic scene: The child who chooses
 
-> **After the divorce...**
+**A woman** came to the Prophet ﷺ and said:
+
+> *"O Messenger of Allah! My husband wants to take my son away, while he brings me water from the well of Abu 'Inabah and is useful to me."*
+
+The Prophet ﷺ said: **"Draw lots for him."** Her husband said: *"Who disputes my child with me?"*
+
+The Prophet ﷺ then said to the boy:
+
+> **"This is your father and this is your mother. Take the hand of whichever of them you wish."**
+
+The boy took his mother's hand, and she left with him.
+
+> — **[Abu Dawud 2277, An-Nasa'i 3496]**
+
+---
+
+## 📖 What Is Hadanah?
+
+| Term | Meaning |
+|------|---------|
+| **Hadanah** (حَضانة) | From حِضْن = the lap, the bosom |
+| **Meaning** | Raising the child, taking care of him, protecting him |
+
+---
+
+## 👩 The Mother First
+
+> A woman said: *"O Messenger of Allah! My womb was a vessel for this son of mine, my breast a water-skin for him and my lap a shelter for him. His father has divorced me and wants to tear him away from me."* The Messenger of Allah ﷺ said to her:
 >
-> A man asked: *"She has custody, but can I see my children?"*
+> **"You are more entitled to him, as long as you do not remarry."**
 >
-> The scholar said:
+> — **[Abu Dawud 2276]**
+
+## 👩‍👧 The Maternal Aunt Like the Mother
+
+When the Prophet ﷺ left Makkah after his 'Umrah, the daughter of Hamzah followed him crying: *"Uncle! Uncle!"* 'Ali, Ja'far and Zayd disputed over her custody. Ja'far said: *"She is the daughter of my uncle, and her maternal aunt is my wife."* **The Prophet ﷺ gave her to her maternal aunt** and said:
+
+> **"The maternal aunt has the rank of the mother."**
 >
-> **"Custody is hers for nurturing, but you remain their father. You have:**
-> - **The right to see them regularly**
-> - **The duty to provide for them**
-> - **Authority over major decisions**
+> — **[Al-Bukhari 2699]**
+
+---
+
+## 🧒 The Child's Choice
+
+| Story | What happened | Evidence |
+|-------|---------------|----------|
+| 👦 **The son who brought water to his mother** | "Take the hand of whichever of them you wish." He took his mother's hand. | Abu Dawud 2277 |
+| 👧 **The daughter of Rafi' ibn Sinan** | Rafi' had embraced Islam, his wife had refused. The child, barely weaned, was seated between them. She turned to her mother; the Prophet ﷺ said: **"O Allah, guide her!"** She turned to her father, who took her. | Abu Dawud 2244 |
+
+---
+
+## 💰 Spending on the Child
+
+| What the Quran says | Evidence |
+|---------------------|----------|
+| 👨 **The father provides and clothes** | "Upon the father is the mothers' provision and their clothing according to what is acceptable" (Al-Baqarah: 233) |
+| ⚖️ **According to his means** | "No person is charged with more than his capacity" (Al-Baqarah: 233) |
+| 🍼 **The divorced mother who nurses is paid** | "And if they breastfeed for you, then give them their payment" (At-Talaq: 6) |
+| 🤝 **The parents consult each other** | "And confer among yourselves in the acceptable way" (At-Talaq: 6) |
+
+---
+
+## 📜 Story: The Prophet's ﷺ Stepson
+
+When **Umm Salamah** married the Prophet ﷺ, she had children from her first husband, **Abu Salamah**. Her son 'Umar relates:
+
+> *"I was a boy under the care of the Messenger of Allah ﷺ, and my hand would wander all over the dish. The Messenger of Allah ﷺ said to me: **'O boy! Mention the name of Allah, eat with your right hand, and eat from what is in front of you.'**"*
 >
-> **The children need both parents."**
+> — **[Al-Bukhari 5376]**
 
-> 💡 **Custody is about the child's wellbeing — not about winning!**
-
----
-
-## 📖 Definition of Hadanah
-
-### The Meaning
-
-| Term | Definition |
-|------|------------|
-| **Hadanah** | The care, nurturing, and raising of a child who cannot care for themselves |
-
-### What It Includes
-
-| Aspect | Examples |
-|--------|----------|
-| 🏠 Physical care | Housing, feeding, clothing |
-| 🩺 Health | Medical care, cleanliness |
-| 🧠 Development | Education, socialization |
-| ❤️ Emotional | Love, security, stability |
+> 🎯 **The Prophet ﷺ raised his wife's child.**
 
 ---
 
-## 📊 Who Has Custody Rights?
+## 🎯 Practical Cases
 
-### The Order (General Principles)
+### 👩 Case 1: The mother wants custody
 
-| Order | Custodian | Notes |
-|-------|-----------|-------|
-| 1️⃣ | Mother | As long as she doesn't remarry (to non-relative) |
-| 2️⃣ | Maternal grandmother | Mother's mother |
-| 3️⃣ | Father | After female relatives |
-| 4️⃣ | Paternal grandmother | Father's mother |
-| 5️⃣ | Other female relatives | Aunts, sisters, etc. |
+> **Situation**: After the divorce, Fatima wants custody of her children (3 and 5 years old). Her ex-husband wants to take them from her.
 
-### School Variations
+**❓ What does the Sunnah say?**
 
-| School | Priority Order |
-|--------|----------------|
-| 🔵 Hanafi | Mother, maternal grandmother, paternal grandmother, then female relatives |
-| 🟢 Shafi'i | Mother, maternal grandmother, father, paternal grandmother |
-| 🟠 Hanbali | Similar to Shafi'i |
-| 🔴 Maliki | Mother, maternal grandmother, maternal aunt, then father |
+<details>
+<summary>📜 See the answer</summary>
+
+This is the question of the woman who came to tell the Prophet ﷺ: "His father has divorced me and wants to tear him away from me." He answered her: **"You are more entitled to him, as long as you do not remarry."** [Abu Dawud 2276]
+
+And the father continues to feed and clothe them: **﴿Upon the father is the mothers' provision and their clothing according to what is acceptable﴾** [Al-Baqarah: 233]
+
+</details>
 
 ---
 
-## ✅ Conditions for Custody
+### 💍 Case 2: The mother remarries
 
-### For the Custodian
+> **Situation**: Maryam had custody of her daughter. She remarries. Her ex-husband asks for custody.
 
-| Condition | Explanation |
-|-----------|-------------|
-| 🧠 Sanity | Must be mentally capable |
-| 🔞 Adulthood | Must be mature |
-| ⚖️ Trustworthiness | Not someone who would harm the child |
-| 💪 Ability | Physically and financially capable |
-| 🕌 Religion | Same religion (debated for non-Muslim mothers) |
-| 💍 Unmarried (for mother) | To non-mahram man |
+**❓ What does the Sunnah say?**
 
-### The Remarriage Question
+<details>
+<summary>📜 See the answer</summary>
 
-| If mother remarries... | Effect |
-|------------------------|--------|
-| 👨‍👩‍👧 To child's relative | May keep custody (mahram to child) |
-| 👤 To stranger | Loses custody (majority view) |
-| ❓ If he accepts | Some scholars allow |
+The hadith ties the mother's right to her not remarrying: **"You are more entitled to him, as long as you do not remarry."** [Abu Dawud 2276]
+
+</details>
 
 ---
 
-## ⏳ Duration of Custody
+### 🧒 Case 3: The 10-year-old child
 
-### When Does Mother's Custody End?
+> **Situation**: The two parents are separated. Each claims their 10-year-old son.
 
-| School | For Boys | For Girls |
-|--------|----------|-----------|
-| 🔵 Hanafi | Age 7 | Age 9 (puberty) |
-| 🟢 Shafi'i | Until mumayyiz (discerning) | Until marriage |
-| 🟠 Hanbali | Age 7 (then chooses) | Until marriage |
-| 🔴 Maliki | Until puberty | Until marriage |
+**❓ What did the Prophet ﷺ do in a similar case?**
 
-### After Mother's Custody
+<details>
+<summary>📜 See the answer</summary>
 
-| For boys | Transfer to |
-|----------|-------------|
-| 📚 Education/guidance | Father takes over |
+He said to the boy: **"This is your father and this is your mother. Take the hand of whichever of them you wish."** The boy took his mother's hand. [Abu Dawud 2277]
 
-| For girls | Transfer to |
-|-----------|-------------|
-| 👰 Until marriage | May stay with mother (some views) |
+</details>
 
 ---
 
-## 📊 Rights During Custody
+## 📊 Summary Table
 
-### Child's Rights
+| Aspect | What the texts say | Evidence |
+|--------|--------------------|----------|
+| 👩 **The mother** | "You are more entitled to him, as long as you do not remarry" | Abu Dawud 2276 |
+| 👩‍👧 **The maternal aunt** | "The maternal aunt has the rank of the mother" | Al-Bukhari 2699 |
+| 🧒 **The child's choice** | "Take the hand of whichever of them you wish" | Abu Dawud 2277 |
+| 💰 **Spending** | "Upon the father is the mothers' provision and their clothing" | Al-Baqarah: 233 |
+| 🍼 **Nursing after divorce** | "Then give them their payment" | At-Talaq: 6 |
 
-| Right | Provider |
+---
+
+## 💭 Pause for Reflection
+
+> 🤔 **A question for you**:
+>
+> Child custody is often a battlefield.
+>
+> **Reflect**:
+> - How can parents apply "No mother should be harmed through her child, and no father through his child"?
+> - How can the community help separated families?
+
+---
+
+## ✅ Lesson Summary
+
+| Point | Remember |
 |-------|----------|
-| 💰 Financial support | Father |
-| 🏠 Housing | Father provides |
-| 🩺 Medical care | Father pays |
-| 📚 Education | Father pays |
-| 🍽️ Food/clothing | Father pays |
-
-### Mother's Rights
-
-| Right | Explanation |
-|-------|-------------|
-| 💰 Nafaqa for herself | If in 'iddah (revocable) |
-| 💰 Hadanah wage | Some scholars say she gets paid for custody |
-| 🏠 Housing | Father provides for children |
-
-### Father's Rights
-
-| Right | Explanation |
-|-------|-------------|
-| 👁️ Visitation | Regular access to children |
-| 📝 Major decisions | Education, marriage, etc. |
-| 🕌 Religious upbringing | Authority over |
-| ✈️ Travel with children | With conditions |
+| 👩 **The mother** | More entitled, as long as she does not remarry (Abu Dawud 2276) |
+| 👩‍👧 **The maternal aunt** | Has the rank of the mother (Al-Bukhari 2699) |
+| 🎯 **The child** | The Prophet ﷺ let him choose (Abu Dawud 2277) |
+| 💰 **The father** | Feeds and clothes the child (Al-Baqarah: 233) |
 
 ---
 
-## 🚗 Travel and Custody
+## 🔜 Next Lesson
 
-### Can She Travel with the Child?
-
-| Situation | Ruling |
-|-----------|--------|
-| ✈️ To settle far away | Generally not allowed without consent |
-| 🚗 Short distance | Permitted (some conditions) |
-| ⚖️ Reason for travel | Affects permissibility |
-
-### Can He Take the Child?
-
-| Situation | Ruling |
-|-----------|--------|
-| 🔄 Visitation | Yes, then return |
-| ✈️ Relocating | Must consider child's interests |
-| 🏛️ Court involvement | Usually decides disputes |
+**Maintenance (An-Nafaqah)**: Who must spend on whom? What are the financial obligations after divorce?
 
 ---
 
-## 🎯 Contemporary Cases
-
-### 💍 Case 1: Mother Remarries
-
-> **Situation**: The mother remarried. Does she lose custody?
-
-**❓ What is the ruling?**
-
-<details>
-<summary>📜 Click for answer</summary>
-
-**Scholarly analysis:**
-
-| Factor | Consideration |
-|--------|---------------|
-| 👤 New husband | Is he related to the child (mahram)? |
-| 🔵 If related | She may keep custody |
-| 🔴 If stranger | Majority: custody transfers |
-| ⚖️ Modern courts | May consider child's best interest |
-
-> 💡 **The concern is the child's comfort with a stranger in the home!**
-
-</details>
-
----
-
-### ✈️ Case 2: Mother Wants to Move
-
-> **Situation**: She got a job offer in another city/country.
-
-**❓ Can she take the children?**
-
-<details>
-<summary>📜 Click for answer</summary>
-
-**Complex issue:**
-
-| Factor | Consideration |
-|--------|---------------|
-| 📍 Distance | How far? |
-| 👁️ Father's visitation | Will it be severely impacted? |
-| 👨‍👩‍👧 Child's interests | What's best for them? |
-| ⚖️ Court | Usually decides these cases |
-
-> 💡 **Moving should not deprive the father of reasonable access!**
-
-</details>
-
----
-
-### 😰 Case 3: Mother Is Not Practicing
-
-> **Situation**: She doesn't pray and lives an un-Islamic lifestyle.
-
-**❓ Does she keep custody?**
-
-<details>
-<summary>📜 Click for answer</summary>
-
-**Scholarly discussion:**
-
-| Factor | Consideration |
-|--------|---------------|
-| 🔴 Major sins | May affect trustworthiness |
-| ❓ Will she harm the child's religion? | Key question |
-| ⚖️ Court decision | Case-by-case |
-| 🔧 Solution | Father can stipulate Islamic education |
-
-> 💡 **The child's religious and moral upbringing is a major consideration!**
-
-</details>
-
----
-
-### 🔄 Case 4: Child Wants to Choose
-
-> **Situation**: A 10-year-old says: "I want to live with my dad."
-
-**❓ Does the child's choice matter?**
-
-<details>
-<summary>📜 Click for answer</summary>
-
-**The scholarly views:**
-
-| School | Position |
-|--------|----------|
-| 🟠 Hanbali | Child chooses after age 7 |
-| 🔵 Others | Child's preference considered |
-| ⚖️ Modern courts | Usually give weight to child's wishes |
-| ⚠️ But... | Child's interests may differ from wants |
-
-> 💡 **The child's voice matters, but adults must protect their interests!**
-
-</details>
-
----
-
-### 🚫 Case 5: Abusive Parent
-
-> **Situation**: Evidence of abuse by the custodial parent.
-
-**❓ What happens?**
-
-<details>
-<summary>📜 Click for answer</summary>
-
-**Clear answer:**
-
-| Action | Ruling |
-|--------|--------|
-| 🔴 Abusive parent | Loses custody |
-| 👶 Child's safety | Highest priority |
-| ⚖️ Court | Will transfer custody |
-| 🏛️ Authorities | May need to be involved |
-
-> 💡 **A child's safety overrides all other considerations!**
-
-</details>
-
----
-
-## 📊 Summary Table: Custody Rights
-
-| Party | Rights |
-|-------|--------|
-| 👶 Child | Support, care, both parents' involvement |
-| 👩 Mother | Custody (with conditions), housing, possibly wage |
-| 👨 Father | Visitation, authority, provides financially |
-
----
-
-## ⚠️ Important Principles
-
-### Best Interest of the Child
-
-| Principle | Application |
-|-----------|-------------|
-| 👶 Child first | All decisions consider child's wellbeing |
-| 👨‍👩‍👧 Both parents | Child needs both |
-| 🤝 Cooperation | Parents should work together |
-| 🚫 No weaponizing | Don't use children against each other |
-
-### The Child Is Not Property
-
-| Reminder | Explanation |
-|----------|-------------|
-| 🎁 Children are a trust | From Allah |
-| ⚖️ Not to fight over | Like property |
-| ❤️ Their emotional needs | Priority |
-
----
-
-## 💭 Reflection
-
-> **Umar ibn al-Khattab** — may Allah be pleased with him — said:
->
-> **"Do not force children to choose between parents, for this breaks their hearts. Let them feel loved by both."**
-
-> 🎯 **Custody disputes should never make children feel like they're the problem!**
-
----
-
-## 📚 Summary
-
-| Concept | Key Points |
-|---------|------------|
-| 🎯 Definition | Care and nurturing of children |
-| 👩 First right | Mother (with conditions) |
-| 💍 If she remarries | May lose custody (to stranger) |
-| ⏳ Duration | Until maturity (schools differ) |
-| 💰 Finances | Father provides |
-| 👁️ Visitation | Father's right |
-| 👶 Priority | Child's best interest |
+*My Lord, increase me in knowledge* 📚
 `;

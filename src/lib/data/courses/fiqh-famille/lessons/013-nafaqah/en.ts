@@ -1,11 +1,11 @@
 /**
- * Family Fiqh - Lesson 013: Al-Nafaqah (Maintenance)
- * English content - Immersive version
+ * Family Fiqh - Lesson 013: Maintenance (An-Nafaqah)
+ * English Content - Immersive Version
  */
 
-export const contentEn = `# 💰 Al-Nafaqah — Financial Maintenance
+export const contentEn = `# 💰 Maintenance — An-Nafaqah
 
-> **﴿ Let the wealthy man spend according to his means; and whoever has limited resources, let him spend according to what Allah has given him ﴾**
+> **﴿Let a man of wealth spend from his wealth, and he whose provision is restricted - let him spend from what Allah has given him. Allah does not charge a soul except [according to] what He has given it. Allah will bring about, after hardship, ease.﴾**
 >
 > — **[At-Talaq: 7]**
 
@@ -13,395 +13,227 @@ export const contentEn = `# 💰 Al-Nafaqah — Financial Maintenance
 
 ## 📖 Introduction
 
-### 📜 Scene: A Wife's Complaint
+### 📜 Scene: The man who refuses to spend
 
-> **Hind bint 'Utbah came to the Prophet ﷺ...**
+> Hind bint 'Utbah came to the Prophet ﷺ and said:
 >
-> She said:
->
-> *"O Messenger of Allah, Abu Sufyan is a stingy man and does not give me enough for myself and my children. Can I take from his wealth without his knowledge?"*
+> *"O Messenger of Allah! Abu Sufyan is a stingy man. He does not give me what suffices me and my child, except what I take from his wealth without his knowledge."*
 >
 > The Prophet ﷺ said:
 >
-> **"Take what is sufficient for you and your children, in a reasonable manner."**
+> **"Take what suffices you and your child, according to what is reasonable."**
 >
-> — **[Al-Bukhari and Muslim]**
-
-> 🎯 **This hadith established a wife's right to take what she needs if her husband doesn't provide!**
+> — **[Al-Bukhari 5364, Muslim 1714]**
 
 ---
 
-### 📜 Scene: The Balance
+### 📜 Scene: The warning
 
-> **At the marriage counseling session...**
+> The Prophet ﷺ said:
 >
-> He complained: *"She wants expensive things we can't afford!"*
+> **"It is sin enough for a man to withhold the sustenance of those in his charge."**
 >
-> She complained: *"He has money but won't spend on the family!"*
->
-> The counselor said:
->
-> **"Islam requires him to provide according to his ability — not less, not more. And it requires her to accept what is reasonable for their situation. Both extremes are wrong."**
+> — **[Muslim 996]**
 
-> 💡 **Nafaqah is balance — neither stinginess nor extravagance!**
+> And he said: **"It is sin enough for a man to neglect those he must feed."**
+>
+> — **[Abu Dawud 1692]**
 
 ---
 
-## 📖 Definition of Nafaqah
+## 📖 What Is Nafaqah?
 
-### The Meaning
-
-| Term | Definition |
-|------|------------|
-| **Nafaqah** | The financial maintenance a man owes to those under his care |
-
-### Who Receives Nafaqah?
-
-| Recipient | Obligation Level |
-|-----------|------------------|
-| 👰 Wife | Obligatory |
-| 👶 Children | Obligatory |
-| 👴👵 Parents | Obligatory (if in need) |
-| 👨‍👩‍👧‍👦 Other relatives | May be obligatory (conditions) |
+| Term | Meaning |
+|------|---------|
+| **Nafaqah** (نَفَقة) | From إنفاق = to spend |
+| **Meaning** | Providing for the needs of those in one's charge |
 
 ---
 
-## 💍 Nafaqah for the Wife
+## 🌟 Spending on One's Family Is Rewarded
 
-### The Obligation
+| Hadith | Evidence |
+|--------|----------|
+| "When a man spends on his family hoping for Allah's reward, it is charity for him." | Al-Bukhari 55 |
+| "You will not spend anything seeking the Face of Allah without being rewarded for it, even the morsel you put in your wife's mouth." | Al-Bukhari 1295 |
+| "A dinar you spend in the cause of Allah, a dinar you spend to free a slave, a dinar you give in charity to a poor person, and a dinar you spend on your family: the greatest in reward is the one you spend on your family." | Muslim 995 |
 
-> **﴿ Upon the father is their (mothers') provision and their clothing according to what is acceptable ﴾**
+---
+
+## 💍 The Wife's Maintenance
+
+> The Prophet ﷺ said about wives, during the Farewell Pilgrimage:
+>
+> **"You owe them their provision and their clothing, according to what is reasonable."**
+>
+> — **[Muslim 1218]**
+
+### The measure: according to the husband's means
+
+> **﴿Let a man of wealth spend from his wealth, and he whose provision is restricted - let him spend from what Allah has given him﴾**
+>
+> — **[At-Talaq: 7]**
+
+---
+
+## 💔 Maintenance after Divorce
+
+| Situation | Evidence |
+|-----------|----------|
+| 🏠 **During the 'iddah**: she stays in her home | "Do not turn them out of their [husbands'] houses" (At-Talaq: 1) |
+| 🏠 **Housing according to one's means** | "Lodge them [in a section] of where you dwell out of your means" (At-Talaq: 6) |
+| 🤰 **Pregnant**: until she gives birth | "And if they should be pregnant, then spend on them until they give birth" (At-Talaq: 6) |
+| 🍼 **If she nurses the child** | "And if they breastfeed for you, then give them their payment" (At-Talaq: 6) |
+| 💔 **Final divorce**: Fatimah bint Qays | "You are entitled to neither maintenance nor housing" (Muslim 1480) |
+
+---
+
+## 👶 The Children's Maintenance
+
+> **﴿Upon the father is the mothers' provision and their clothing according to what is acceptable. No person is charged with more than his capacity﴾**
 >
 > — **[Al-Baqarah: 233]**
 
-### What It Includes
+### Beginning with those in one's charge
 
-| Category | Examples |
-|----------|----------|
-| 🏠 Housing | Safe, private dwelling |
-| 🍽️ Food | Adequate nutrition |
-| 👗 Clothing | Appropriate to their status |
-| 🩺 Medical | Healthcare needs |
-| 🧹 Household | Basic necessities |
-| 👩‍🍳 Service | If accustomed to help (some views) |
-
-### The Amount
-
-| Factor | Consideration |
-|--------|---------------|
-| 💵 His wealth | According to his means |
-| 👸 Her status | What she was accustomed to |
-| 📍 Location | Cost of living in their area |
-| ⚖️ Reasonable | Neither extreme |
-
----
-
-## 📊 When Nafaqah Is Obligatory
-
-### Conditions for Wife's Nafaqah
-
-| Condition | Explanation |
-|-----------|-------------|
-| ✅ Valid marriage | Contract is sound |
-| ✅ Tamkin (access) | She allows him his rights |
-| ❌ Nushuz | Disobedience may forfeit nafaqah |
-
-### When Does It Stop?
-
-| Situation | Nafaqah? |
-|-----------|----------|
-| 🔄 Revocable divorce | She still receives |
-| 🔒 Irrevocable divorce | Only if pregnant |
-| ⚫ Widow | From estate |
-| 🚫 Nushuz (disobedience) | May be suspended |
-
----
-
-## 👶 Nafaqah for Children
-
-### The Obligation
-
-| Parent | Obligation |
-|--------|------------|
-| 👨 Father | Obligatory while children are in need |
-| 👩 Mother | Not obligatory (but rewarded) |
-
-### What It Includes
-
-| Need | Details |
-|------|---------|
-| 🍽️ Food | Nutrition |
-| 👕 Clothing | Appropriate |
-| 🏠 Housing | Safe home |
-| 📚 Education | Basic and necessary |
-| 🩺 Medical | Healthcare |
-
-### Duration
-
-| For sons | Until... |
-|----------|----------|
-| 📊 Working ability | Can support themselves |
-| 📚 Studying | Until they finish education |
-
-| For daughters | Until... |
-|----------------|----------|
-| 💍 Marriage | When husband takes over |
-| 🏠 Or remains single | Father continues |
-
----
-
-## 👴👵 Nafaqah for Parents
-
-### The Obligation
-
-> **﴿ And We have enjoined upon man [care] for his parents ﴾**
+> The Prophet ﷺ said: **"The best charity is that given while leaving [its giver] self-sufficient, and begin with those in your charge."**
 >
-> — **[Al-Ankabut: 8]**
+> — **[Al-Bukhari 1426]**
 
-### Conditions
-
-| Condition | Explanation |
-|-----------|-------------|
-| 😰 They are in need | Cannot support themselves |
-| 💵 Child has ability | Has extra after his needs |
-
-### Even Non-Muslim Parents
-
-| View | Position |
-|------|----------|
-| 📖 Evidence | Asma' asked about her non-Muslim mother |
-| ✅ Prophet said | "Maintain ties with your mother" |
-| ⚖️ Ruling | Nafaqah obligatory even for non-Muslim parents |
+> And he said: **"Begin with yourself and give charity to yourself. If anything is left over, it is for your family."**
+>
+> — **[Muslim 997]**
 
 ---
 
-## 📊 Calculating Nafaqah
+## 👴 The Parents' Maintenance
 
-### Factors to Consider
+> **﴿They ask you, [O Muhammad], what they should spend. Say, "Whatever you spend of good is [to be] for parents and relatives and orphans and the needy and the traveler﴾**
+>
+> — **[Al-Baqarah: 215]**
 
-| Factor | Weight |
-|--------|--------|
-| 💰 Husband's income | Primary factor |
-| 🏠 Cost of living | Where they live |
-| 👪 Family size | Number of dependents |
-| 📊 Standard of living | Accustomed lifestyle |
-| 💵 His debts | May reduce ability |
-
-### Categories by Wealth
-
-| Category | Standard |
-|----------|----------|
-| 💎 Wealthy | Higher standard |
-| 📊 Middle | Moderate standard |
-| 📉 Poor | Basic necessities |
+> A man said: *"O Messenger of Allah! I have wealth and children, and my father wants to seize my wealth."* He said: **"You and your wealth belong to your father."**
+>
+> — **[Ibn Majah 2291]**
 
 ---
 
-## 📜 Story: The Generous and the Stingy
+## 📜 Story: The Man with the Dinars
 
-### Ibn 'Abbas narrated:
+The Prophet ﷺ ordered charity. A man said:
 
-> **Abu Bakr** was known for his generosity to his family.
+> *"O Messenger of Allah, I have a dinar."* — **"Spend it in charity on yourself."**
 >
-> The Prophet ﷺ said:
+> *"I have another."* — **"Spend it in charity on your child."**
 >
-> **"The best of you is the one who is best to his family, and I am the best of you to my family."**
+> *"I have another."* — **"Spend it in charity on your wife."**
 >
-> — **[At-Tirmidhi]**
+> *"I have another."* — **"Spend it in charity on your servant."**
+>
+> *"I have another."* — **"You know best [where to put it]."**
+>
+> — **[Abu Dawud 1691, An-Nasa'i 2535]**
 
-### The Lesson
-
-| Character | Trait |
-|-----------|-------|
-| ✅ Generous | Praised |
-| ❌ Stingy | Blameworthy |
-| ⚖️ Balance | Neither extreme |
+> 🎯 **Spending begins with the family.**
 
 ---
 
-## 🎯 Contemporary Cases
+## 🎯 Practical Cases
 
-### 💵 Case 1: He Lost His Job
+### 💸 Case 1: The husband refuses to spend
 
-> **Situation**: He was providing well, but now he's unemployed.
+> **Situation**: Ahmad is rich but refuses to spend on his wife. She has to borrow from her family.
 
-**❓ What is required?**
+**❓ What does the Sunnah say?**
 
 <details>
-<summary>📜 Click for answer</summary>
+<summary>📜 See the answer</summary>
 
-**Islamic flexibility:**
+**He is sinning**: **"It is sin enough for a man to withhold the sustenance of those in his charge."** [Muslim 996]
 
-| Factor | Ruling |
-|--------|--------|
-| 📉 Reduced income | Obligation reduced proportionally |
-| ⚖️ Basic needs | Still required to try |
-| 🤝 Her patience | Recommended |
-| 💼 Finding work | His obligation |
-
-> 💡 **"According to what Allah has given him" — obligation adjusts with ability!**
+**She may take what suffices her**: **"Take what suffices you and your child, according to what is reasonable."** [Al-Bukhari 5364]
 
 </details>
 
 ---
 
-### 🏠 Case 2: She Wants Her Own House
+### 👶 Case 2: The father does not pay for the children
 
-> **Situation**: They live with his family. She wants separate housing.
+> **Situation**: After the divorce, Karim refuses to pay for his children.
 
-**❓ Is this her right?**
+**❓ What does the Quran say?**
 
 <details>
-<summary>📜 Click for answer</summary>
+<summary>📜 See the answer</summary>
 
-**Her right:**
+**Divorce does not remove his duty**: **﴿Upon the father is the mothers' provision and their clothing according to what is acceptable﴾** [Al-Baqarah: 233]
 
-| Factor | Ruling |
-|--------|--------|
-| 🏠 Private housing | Her right (majority view) |
-| 👨‍👩‍👧‍👦 Living with in-laws | She can refuse |
-| ⚠️ If she agreed before | Some say she must continue |
-| ⚖️ Best practice | Separate if possible |
-
-> 💡 **A wife's right to privacy in housing is established in fiqh!**
+And if the mother nurses the child after the divorce: **﴿then give them their payment﴾** [At-Talaq: 6]
 
 </details>
 
 ---
 
-### 💍 Case 3: She Works and Earns More
+### 👴 Case 3: Elderly parents
 
-> **Situation**: She earns more than him. Is he still obligated?
+> **Situation**: Yusuf's parents are elderly and poor. He is rich.
 
-**❓ What is the ruling?**
+**❓ What do the texts say?**
 
 <details>
-<summary>📜 Click for answer</summary>
+<summary>📜 See the answer</summary>
 
-**Clear answer:**
+**﴿Whatever you spend of good is [to be] for parents and relatives…﴾** [Al-Baqarah: 215]
 
-| Factor | Ruling |
-|--------|--------|
-| 💰 Her money | Remains hers |
-| ⚖️ His obligation | Unchanged by her income |
-| 🤝 She can contribute | Voluntarily only |
-| 🚫 He cannot demand | Her money |
+**﴿and to parents, good treatment﴾** [Al-Isra': 23]
 
-> 💡 **Her wealth doesn't reduce his obligation — but her contribution is sadaqa!**
+**"You and your wealth belong to your father."** [Ibn Majah 2291]
 
 </details>
 
 ---
 
-### 👶 Case 4: Nafaqah After Divorce
+## 📊 Summary Table
 
-> **Situation**: After divorce, who pays for the children?
-
-**❓ What is the ruling?**
-
-<details>
-<summary>📜 Click for answer</summary>
-
-**Analysis:**
-
-| Factor | Ruling |
-|--------|--------|
-| 👶 Children's nafaqah | Father's obligation continues |
-| 🏠 Housing | Father provides (where children live) |
-| 👩 Mother's nafaqah | Only if in 'iddah from revocable divorce |
-| 🤰 If pregnant | Father provides for her and child |
-
-> 💡 **Divorce ends spousal nafaqah but not parental obligations!**
-
-</details>
+| Who receives? | Who gives? | Evidence |
+|---------------|------------|----------|
+| 👩 **Wife** | Husband | Muslim 1218; At-Talaq: 7 |
+| 💔 **Divorced woman during the 'iddah** | Ex-husband | At-Talaq: 1, 6 |
+| 🤰 **Pregnant divorced woman** | Ex-husband | At-Talaq: 6 |
+| 👶 **Children** | Father | Al-Baqarah: 233 |
+| 👴 **Parents** | Children | Al-Baqarah: 215; Ibn Majah 2291 |
 
 ---
 
-### 📊 Case 5: His Parents Need Help Too
+## 💭 Pause for Reflection
 
-> **Situation**: His parents are elderly and need financial help. His wife says he should prioritize her.
-
-**❓ How to balance?**
-
-<details>
-<summary>📜 Click for answer</summary>
-
-**The priorities:**
-
-| Obligation | Level |
-|------------|-------|
-| 👰 Wife's basic needs | First priority |
-| 👶 Children's needs | Essential |
-| 👴👵 Parents' needs | Also obligatory |
-| ⚖️ If conflict | Basic needs first, then parents |
-
-> 💡 **Both are obligatory — he must balance wisely and seek to fulfill both!**
-
-</details>
-
----
-
-## 📊 If He Refuses to Pay
-
-### Her Options
-
-| Option | Explanation |
-|--------|-------------|
-| 🗣️ Reminder | Remind him of obligation |
-| 💰 Take what's needed | Like Hind's hadith |
-| ⚖️ Court | Can sue for nafaqah |
-| 💔 Khul' | Can seek divorce |
-
-### Debt Accumulation
-
-| View | Position |
-|------|----------|
-| 🔵 Hanafi | Unpaid nafaqah doesn't become debt (unless court-ordered) |
-| 🟢 Other schools | Becomes debt owed to her |
-
----
-
-## ⚠️ Important Principles
-
-### Balance in Spending
-
-| Extreme | Warning |
-|---------|---------|
-| 💸 Extravagance | Wasteful, forbidden |
-| 💵 Stinginess | Harms family, sinful |
-| ⚖️ Moderation | Required |
-
-### Her Gratitude
-
-| If he provides well | She should |
-|---------------------|------------|
-| 🙏 Be grateful | Not demanding |
-| ❤️ Appreciate | His efforts |
-| 🤲 Thank Allah | For provision |
-
----
-
-## 💭 Reflection
-
-> **The Prophet ﷺ said:**
+> 🤔 **A question for you**:
 >
-> **"A dinar you spend in the path of Allah, a dinar you spend to free a slave, a dinar you give in charity to a poor person, and a dinar you spend on your family — the greatest in reward is the one you spend on your family."**
+> The Prophet ﷺ said that the dinar spent on one's family is the greatest in reward.
 >
-> — **[Muslim]**
-
-> 🎯 **Providing for family is one of the best deeds — not just an obligation!**
+> **Reflect**:
+> - Why do some see spending on their family as a burden, and not as worship?
+> - How can the community help abandoned families?
 
 ---
 
-## 📚 Summary
+## ✅ Lesson Summary
 
-| Concept | Key Points |
-|---------|------------|
-| 🎯 Definition | Financial support for dependents |
-| 👰 Wife | Housing, food, clothing, medical |
-| 👶 Children | All needs until self-sufficient |
-| 👴👵 Parents | If in need |
-| 📊 Amount | According to his means |
-| 🔄 After divorce | Children's continues, wife's ends (mostly) |
-| ⚖️ Principle | Balance between means and needs |
+| Point | Remember |
+|-------|----------|
+| 💰 **Wife's maintenance** | Provision and clothing according to what is reasonable (Muslim 1218) |
+| 📏 **Measure** | According to the husband's means (At-Talaq: 7) |
+| 💔 **After divorce** | Housing during the 'iddah, and maintenance of the pregnant woman (At-Talaq: 6) |
+| 👶 **Children** | The father feeds and clothes them (Al-Baqarah: 233) |
+| 🌟 **Reward** | The dinar spent on one's family is the greatest in reward (Muslim 995) |
+
+---
+
+## 🔜 Next Lesson
+
+**Lineage and Nursing (An-Nasab wa Ar-Rada')**: How is lineage established? What is milk kinship?
+
+---
+
+*My Lord, increase me in knowledge* 📚
 `;

@@ -1,374 +1,240 @@
 /**
- * Family Fiqh - Lesson 007: Types of Divorce
- * English content - Immersive version
+ * Family Fiqh - Lesson 007: The Types of Divorce
+ * English Content - Immersive Version
  */
 
-export const contentEn = `# 💔 Types of Divorce — Understanding the Categories
+export const contentEn = `# 💔 The Types of Divorce — Understanding in Order to Avoid
 
-> **The Prophet ﷺ said:**
+> **﴿Divorce is twice. Then, either keep [her] in an acceptable manner or release [her] with good treatment﴾**
 >
-> **"The most hated of permissible things to Allah is divorce."**
->
-> — **[Abu Dawud and Ibn Majah]**
+> — **[Al-Baqarah: 229]**
 
 ---
 
 ## 📖 Introduction
 
-### 📜 Scene: The Word That Changed Everything
+### 📜 Scene: Two ways of divorcing
 
-> **In a moment of anger...**
->
-> He shouted: *"That's it! I divorce you!"*
->
-> She froze. The children started crying.
->
-> He immediately regretted it: *"I didn't mean it... I was just angry..."*
->
-> She asked through tears: *"Am I still your wife or not?"*
->
-> He didn't know the answer.
+**Scene 1 — Divorce out of ignorance**
 
-> ⚠️ **One word — spoken without knowledge — can destroy a family!**
+> Ahmad is angry. He shouts: *"You are divorced! You are divorced! You are divorced!"*
+>
+> His wife cries. The children do not understand.
+>
+> The next day, he regrets it. He says: *"I didn't mean what I said..."*
+
+❓ **Is she really divorced?** How many times? Can he take her back?
 
 ---
 
-### 📜 Scene: Understanding the Ruling
+**Scene 2 — Divorce according to the Sunnah**
 
-> **At the imam's office the next day...**
+> Youssef and Fatima have tried everything. Arbitration has failed.
 >
-> The imam asked: *"How many times have you said this before?"*
+> Youssef waits until she is pure from her period, without having had relations with her since.
 >
-> He said: *"This is the first time..."*
+> He says calmly: *"You are divorced."* **Only once.**
 >
-> The imam asked: *"Was she in her monthly period?"*
->
-> He said: *"No..."*
->
-> The imam asked: *"Did you have intimate relations in this purity cycle?"*
->
-> He said: *"No..."*
->
-> The imam said:
->
-> **"Then this is a revocable divorce. You may take her back before the 'iddah ends. But learn the rules before you speak such words again!"**
+> She stays in the house during her 'iddah. If they want to reconcile before the end of the 'iddah, he can take her back.
 
-> 🎯 **Knowledge of divorce types saves families from destruction!**
+✅ **This is divorce in accordance with the Sunnah** (lesson 8).
 
 ---
 
-## 📖 Definition of Talaq (Divorce)
+## 🗣️ The Words of Divorce
 
-### The Meaning
+### 1️⃣ The word counts, even in jest
 
-| Term | Definition |
-|------|------------|
-| **Talaq** | Dissolution of the marriage contract using specific words |
+> The Prophet ﷺ said:
+>
+> **"Three things are serious when said seriously, and serious when said in jest: marriage, divorce and taking back."**
+>
+> — **[At-Tirmidhi 1184, Abu Dawud 2194]**
 
-### The Ruling
+> ⚠️ **Beware**: Saying "you are divorced" even as a joke counts!
 
-| Category | Ruling |
-|----------|--------|
-| 🔴 In general | Hated but permissible (makruh) |
-| 🟢 May be recommended | If harm continues despite efforts |
-| 🔵 May be obligatory | If staying causes greater harm (like not praying) |
-| ⚫ May be forbidden | During menstruation (without valid reason) |
+### 2️⃣ A mere thought does not count
+
+> The Prophet ﷺ said:
+>
+> **"Allah has pardoned my nation what it says to itself, as long as it has not acted on it or spoken it."**
+>
+> — **[Al-Bukhari 5269, Muslim 127]**
+
+### 3️⃣ The same sentence, two intentions: "Join your family"
+
+| Who said it | What he meant | Evidence |
+|-------------|---------------|----------|
+| 💔 **The Prophet ﷺ to the daughter of al-Jawn**, who had said: "I seek refuge with Allah from you" | To separate from her: **"You have sought refuge with One Who is Great. Join your family."** | Al-Bukhari 5254 |
+| 🏠 **Ka'b ibn Malik to his wife**, during the trial of his ostracism | To send her to her parents for a while: **"Join your family, and stay with them until Allah decides this matter."** | Al-Bukhari 4418 |
+
+> 💡 **Lesson**: For a sentence that does not clearly say "divorce", it is **the intention** that makes the difference.
 
 ---
 
-## 📊 Types of Divorce by Count
+## 🔄 Revocable and Final Divorce
 
-### The Three Stages
+### 1️⃣ Revocable divorce: taking back during the 'iddah
 
-| Divorce | Status | What Happens |
-|---------|--------|--------------|
-| 1️⃣ First | Revocable | Can take back during 'iddah |
-| 2️⃣ Second | Revocable | Can take back during 'iddah |
-| 3️⃣ Third | Final | Marriage ends completely |
+> **﴿And their husbands have more right to take them back in this [period] if they want reconciliation﴾**
+>
+> — **[Al-Baqarah: 228]**
 
-### After the Third
+| During the 'iddah | Evidence |
+|-------------------|----------|
+| 🏠 **She stays in her home** | "Do not turn them out of their [husbands'] houses, nor should they [themselves] leave" (At-Talaq: 1) |
+| 🔄 **He may take her back** | "And their husbands have more right to take them back in this [period]" (Al-Baqarah: 228) |
+| 👥 **Before two witnesses** | "And bring to witness two just men from among you" (At-Talaq: 2) |
+| 🚫 **Never to cause harm** | "And do not keep them, intending harm, to transgress [against them]" (Al-Baqarah: 231) |
 
-> **﴿ And if he has divorced her [for the third time], then she is not lawful to him afterward until she marries a husband other than him ﴾**
+### 2️⃣ After the 'iddah: a new marriage
+
+When the 'iddah of a first or second divorce is over, taking back is no longer possible: a **new marriage** is needed. That is what happened to the sister of Ma'qil ibn Yasar: at the end of her 'iddah, her former husband **asked for her hand again**, and Allah forbade the guardian to prevent her [Al-Baqarah: 232; Al-Bukhari 5331].
+
+### 3️⃣ Before consummation: no 'iddah
+
+> **﴿O You who have believed, when you marry believing women and then divorce them before you have touched them, then there is not for you any waiting period to count concerning them﴾**
+>
+> — **[Al-Ahzab: 49]**
+
+### 4️⃣ After the third divorce
+
+> **﴿And if he has divorced her [for the third time], then she is not lawful to him afterward until [after] she marries a husband other than him. And if the latter husband divorces her [or dies], there is no blame upon the woman and her former husband for returning to each other if they think that they can keep [within] the limits of Allah﴾**
 >
 > — **[Al-Baqarah: 230]**
 
-| Condition | Requirement |
-|-----------|-------------|
-| 💍 She marries another man | Real marriage, not tahlil |
-| 🤝 That marriage is consummated | Actual intimacy |
-| 💔 That marriage ends naturally | Divorce or death |
-| ⏳ She completes 'iddah | From second husband |
-| 💍 Then she may remarry first | With new contract |
+| Step | Evidence |
+|------|----------|
+| 1️⃣ She marries **another man** | "…until [after] she marries a husband other than him" (Al-Baqarah: 230) |
+| 2️⃣ A **real**, consummated marriage | "No, not until you have tasted his sweetness and he has tasted yours" (Al-Bukhari 2639) |
+| 3️⃣ That husband **divorces** her | "And if the latter husband divorces her…" (Al-Baqarah: 230) |
+| 🚫 Never an arranged marriage | "Allah has cursed the one who makes lawful and the one for whom it is made lawful" (Ibn Majah 1936) |
 
 ---
 
-## 📊 Types by Effect
+## 🔢 The Number of Divorces
 
-### Revocable (Raj'i) vs. Irrevocable (Ba'in)
+| Number | What the Quran says |
+|--------|---------------------|
+| 1️⃣ First divorce | Taking back possible during the 'iddah (Al-Baqarah: 228-229) |
+| 2️⃣ Second divorce | "Divorce is twice" (Al-Baqarah: 229) |
+| 3️⃣ Third divorce | "She is not lawful to him afterward until [after] she marries a husband other than him" (Al-Baqarah: 230) |
 
-| Type | Arabic | Definition |
-|------|--------|------------|
-| 🔄 Revocable | رجعي | Husband can take her back during 'iddah |
-| 🔒 Minor Irrevocable | بائن بينونة صغرى | Need new contract and mahr |
-| 🚫 Major Irrevocable | بائن بينونة كبرى | Need tahlil (she marries another first) |
+### ⚠️ And "three divorces" pronounced at once?
 
-### When Is It Revocable?
+> Ibn 'Abbas (may Allah be pleased with them) said: **"In the time of the Messenger of Allah ﷺ, of Abu Bakr and during the first two years of 'Umar's caliphate, the triple divorce counted as one. Then 'Umar ibn al-Khattab said: 'People have hastened in a matter in which they had respite. What if we imposed it on them?' And he imposed it on them."**
+>
+> — **[Muslim 1472]**
 
-| Condition | Type |
-|-----------|------|
-| 1st or 2nd divorce + during 'iddah | Revocable |
-| 1st or 2nd + 'iddah ended | Minor irrevocable |
-| 3rd divorce | Major irrevocable |
-
-### When Is It Minor Irrevocable?
-
-| Situation | Status |
-|-----------|--------|
-| Before consummation | Immediately irrevocable |
-| After 'iddah from 1st or 2nd | Minor irrevocable |
-| Khul' (wife-initiated) | Minor irrevocable |
+> 💡 For a real case, one asks a scholar. And above all: **never pronounce "three" at once** (lesson 8).
 
 ---
 
-## 📜 Words of Divorce
+## 📊 Summary Table
 
-### Explicit (Sarih)
-
-| Words | Effect |
-|-------|--------|
-| "I divorce you" | Divorce occurs |
-| "You are divorced" | Divorce occurs |
-| "Talaq" | Divorce occurs |
-
-> **No intention needed for explicit words!**
-
-### Implicit/Kinaya (Indirect)
-
-| Words | Effect |
-|-------|--------|
-| "Go to your family" | Depends on intention |
-| "You are free" | Depends on intention |
-| "The matter is in your hands" | Depends on intention |
-
-> **For implicit words, intention determines the effect!**
+| Situation | Taking back possible? | Evidence |
+|-----------|-----------------------|----------|
+| 🔵 **1st or 2nd divorce, during the 'iddah** | ✅ Yes, by taking back | Al-Baqarah: 228 |
+| 🟡 **1st or 2nd divorce, after the 'iddah** | ✅ Yes, by a new marriage | Al-Baqarah: 232 |
+| 🟡 **Divorce before consummation** | ✅ Yes, by a new marriage (no 'iddah) | Al-Ahzab: 49 |
+| 🔴 **3rd divorce** | ❌ No, except after a real marriage to another | Al-Baqarah: 230 |
 
 ---
 
-## 📊 Divorce by Number
+## 🎯 Practical Cases
 
-### One at a Time
+### 😄 Case 1: "It was a joke!"
 
-| Method | Ruling |
-|--------|--------|
-| 🟢 One divorce at a time | The Sunnah |
-| 🔴 Three at once | Bid'ah (sinful) |
+> **Situation**: To tease his wife in front of his friends, Karim tells her: "You are divorced!" Everyone laughs.
 
-### Controversy: Three at Once
-
-| Opinion | View |
-|---------|------|
-| 🔵 Majority | Three at once = three divorces |
-| 🟢 Ibn Taymiyyah/Ibn al-Qayyim | Three at once = one divorce |
-| ⚖️ Each case | Consult local scholars |
-
----
-
-## 📜 Story: Ibn Umar's Divorce
-
-### The Incident
-
-> **Ibn Umar** — may Allah be pleased with him — divorced his wife while she was menstruating.
->
-> His father **Umar** asked the Prophet ﷺ about it.
->
-> The Prophet ﷺ said:
->
-> **"Order him to take her back, then keep her until she becomes pure, then menstruates again, then becomes pure again. Then if he wishes, he may keep her, or if he wishes, he may divorce her before having relations with her. That is the 'iddah which Allah commanded for divorcing women."**
->
-> — **[Al-Bukhari and Muslim]**
-
-> 🎯 **This established the Sunnah method of divorce!**
-
----
-
-## 📊 Conditions for Valid Divorce
-
-### The Divorcer Must Be
-
-| Condition | Explanation |
-|-----------|-------------|
-| 🧠 Sane | Not insane |
-| 🔞 Adult | Reached puberty |
-| 🆓 Acting by choice | Not forced |
-| 🎯 Intending | Not joking (scholars differ) |
-
-### Regarding Anger
-
-| Level | Ruling |
-|-------|--------|
-| 🟢 Mild anger | Divorce valid |
-| 🟡 Intense but aware | Divorce valid (majority) |
-| 🔴 Completely unaware | Divorce may not count |
-
-### Regarding Joking
-
-> **The Prophet ﷺ said:**
->
-> **"Three things are serious whether done seriously or jokingly: marriage, divorce, and taking back."**
->
-> — **[Abu Dawud and At-Tirmidhi]**
-
----
-
-## 🎯 Contemporary Cases
-
-### 📱 Case 1: Divorce by Text Message
-
-> **Situation**: He sent her: "You are divorced" via WhatsApp.
-
-**❓ Is this valid?**
+**❓ Does the divorce count?**
 
 <details>
-<summary>📜 Click for answer</summary>
+<summary>📜 See the answer</summary>
 
-**Scholarly analysis:**
-
-| Factor | Consideration |
-|--------|---------------|
-| 📝 Written divorce | Valid if intentional |
-| 📱 Text message | Is writing |
-| ⚖️ Majority view | Valid if he intended it |
-
-> 💡 **Writing is like speaking for explicit divorce words!**
+The Prophet ﷺ said: **"Three things are serious when said seriously, and serious when said in jest: marriage, divorce and taking back."** [At-Tirmidhi 1184]
 
 </details>
 
 ---
 
-### 😡 Case 2: Said in Extreme Anger
+### 💭 Case 2: Thinking about divorce
 
-> **Situation**: "I was so angry I don't even remember saying it!"
+> **Situation**: After an argument, Samir thought all night: "I'm going to divorce her." He said nothing.
 
-**❓ Does it count?**
+**❓ Is she divorced?**
 
 <details>
-<summary>📜 Click for answer</summary>
+<summary>📜 See the answer</summary>
 
-**Important distinction:**
-
-| State | Ruling |
-|-------|--------|
-| 🟢 Angry but aware | Divorce counts |
-| 🔴 So angry he lost control | May not count |
-| ⚖️ Burden of proof | On the one claiming |
-
-> 💡 **Mere anger is not an excuse — only complete loss of awareness!**
+**No.** **"Allah has pardoned my nation what it says to itself, as long as it has not acted on it or spoken it."** [Al-Bukhari 5269]
 
 </details>
 
 ---
 
-### 3️⃣ Case 3: Said "Divorce" Three Times Quickly
+### 🗣️ Case 3: "Join your family!"
 
-> **Situation**: In anger he said: "Talaq, talaq, talaq!"
+> **Situation**: In the middle of an argument, Ahmad tells his wife: "Join your family!" She goes to her parents.
 
-**❓ Is this one or three?**
+**❓ Is she divorced?**
 
 <details>
-<summary>📜 Click for answer</summary>
+<summary>📜 See the answer</summary>
 
-**The disagreement:**
-
-| View | Ruling |
-|------|--------|
-| 🔵 Majority (four schools) | Three divorces |
-| 🟢 Ibn Taymiyyah view | One divorce (used in some countries) |
-| ⚖️ Advice | Consult local scholars |
-
-> 💡 **Prevention is better: never utter divorce in anger!**
+**It depends on his intention.** The same sentence served the Prophet ﷺ to separate from the daughter of al-Jawn [Al-Bukhari 5254], and Ka'b ibn Malik to send his wife to her parents without divorcing her [Al-Bukhari 4418].
 
 </details>
 
 ---
 
-### 🤔 Case 4: "If You Do X, You Are Divorced"
+### 🔄 Case 4: The third divorce
 
-> **Situation**: He said: "If you visit your mother again, you are divorced." She visited.
+> **Situation**: Ahmad divorced Fatima a first time then took her back, a second time then took her back. Years later, he divorces her a third time. He regrets it.
 
-**❓ What is the ruling?**
+**❓ Can he take her back?**
 
 <details>
-<summary>📜 Click for answer</summary>
+<summary>📜 See the answer</summary>
 
-**Analysis:**
-
-| If his intention was... | Ruling |
-|------------------------|--------|
-| 🔴 Actual condition | Divorce occurs when condition is met |
-| 🟢 Just threatening | Some scholars say expiation suffices |
-| ⚖️ Majority | The divorce occurs |
-
-> 💡 **Conditional divorce is dangerous — avoid making such statements!**
+**❌ No.** **﴿And if he has divorced her [for the third time], then she is not lawful to him afterward until [after] she marries a husband other than him﴾** [Al-Baqarah: 230]
 
 </details>
 
 ---
 
-### 📜 Case 5: Said "Divorce" in Acting/Quote
+## 💭 Pause for Reflection
 
-> **Situation**: He was quoting a movie or teaching about divorce and said the words.
-
-**❓ Is this divorce?**
-
-<details>
-<summary>📜 Click for answer</summary>
-
-**Clear answer:**
-
-| Situation | Ruling |
-|-----------|--------|
-| 📚 Teaching/quoting | Not divorce (no intention) |
-| 📜 Acting in a play | Not divorce (no intention) |
-| 💬 Directed at his wife | Divorce if explicit |
-
-> 💡 **Context and intention matter for non-addressed statements!**
-
-</details>
-
----
-
-## ⚠️ Important Warnings
-
-### Don't Play with Divorce!
-
-| Warning | Reason |
-|---------|--------|
-| 🚫 Don't use as threat | May become reality |
-| 🚫 Don't say in anger | You may regret |
-| 🚫 Don't joke about it | It counts even as joke |
-| 🚫 Don't do it repeatedly | You lose the option to take back |
-
----
-
-## 💭 Reflection
-
-> **Ibn al-Qayyim** — may Allah have mercy on him — said:
+> 🤔 **A question for you**:
 >
-> **"Divorce is like an arrow. Once released, it cannot be recalled. The wise person thinks carefully before speaking such words."**
-
-> 🎯 **One word can destroy what took years to build. Guard your tongue!**
+> The Quran gives the husband **two** divorces in which taking back remains possible, and an 'iddah to reflect.
+>
+> Yet many pronounce divorce:
+> - In anger
+> - Without knowing the rules
+> - Without thinking of the consequences
+>
+> **Reflect**: How can we learn these rules BEFORE marriage?
 
 ---
 
-## 📚 Summary
+## ✅ Lesson Summary
 
-| Type | Explanation |
-|------|-------------|
-| 📊 By count | First, second (revocable), third (final) |
-| 🔄 Revocable | Can take back during 'iddah |
-| 🔒 Minor irrevocable | New contract needed |
-| 🚫 Major irrevocable | Tahlil required first |
-| 📜 Explicit words | No intention needed |
-| 📝 Implicit words | Intention determines |
-| ⚠️ Warning | Don't use divorce as a weapon! |
+| Point | Remember |
+|-------|----------|
+| 🗣️ **The word** | Counts even in jest (At-Tirmidhi 1184); a mere thought does not count (Al-Bukhari 5269) |
+| 🤫 **Ambiguous sentences** | The intention makes the difference (Al-Bukhari 5254, 4418) |
+| 🔄 **During the 'iddah** | Taking back possible after a 1st or 2nd divorce (Al-Baqarah: 228-229) |
+| 🔐 **After the 'iddah** | A new marriage (Al-Baqarah: 232) |
+| 🚫 **3rd divorce** | Not lawful before a real marriage to another (Al-Baqarah: 230) |
+
+---
+
+## 🔜 Next Lesson
+
+**Sunni and Bid'i Divorce**: What is divorce in accordance with the Sunnah? Which divorces did the Sunnah censure?
+
+---
+
+*My Lord, increase me in knowledge* 📚
 `;

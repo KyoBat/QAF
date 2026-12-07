@@ -1,11 +1,11 @@
 /**
- * Family Fiqh - Lesson 011: Al-Khul' (Wife-Initiated Divorce)
- * English content - Immersive version
+ * Family Fiqh - Lesson 011: Khul' (Dissolution of Marriage)
+ * English Content - Immersive Version
  */
 
-export const contentEn = `# 🔓 Al-Khul' — When She Seeks Freedom
+export const contentEn = `# 💔 Khul' — When the Wife Asks for Separation
 
-> **﴿ And it is not lawful for you to take anything of what you have given them unless both fear that they will not be able to keep [within] the limits of Allah ﴾**
+> **﴿But if you fear that they will not keep [within] the limits of Allah, then there is no blame upon either of them concerning that by which she ransoms herself﴾**
 >
 > — **[Al-Baqarah: 229]**
 
@@ -13,371 +13,206 @@ export const contentEn = `# 🔓 Al-Khul' — When She Seeks Freedom
 
 ## 📖 Introduction
 
-### 📜 Scene: A Woman's Distress
+### 📜 Scene: A prisoner wife?
 
-> **In the Prophet's ﷺ time...**
+> Fatima can no longer bear her husband. She does not love him, does not desire him. Every day is a nightmare.
 >
-> **Jamila bint Salul** came to the Prophet ﷺ:
->
-> *"O Messenger of Allah, I do not criticize Thabit ibn Qays in his character or his religion, but I dislike disbelief (being ungrateful) in Islam."*
->
-> The Prophet ﷺ asked: *"Will you return his garden (the mahr) to him?"*
+> She thinks: *"I'm trapped. Only he can divorce. I have no power..."*
+
+❌ **This is a false idea!**
+
+The Quran and the Sunnah have given the wife a way out: **khul'**.
+
+---
+
+### 📜 Prophetic scene: The wife of Thabit ibn Qays
+
+**The wife of Thabit ibn Qays** came to the Prophet ﷺ and said:
+
+> *"O Messenger of Allah! I do not blame Thabit ibn Qays for his character or his religion, but I dislike kufr in Islam."*
+
+> The Prophet ﷺ asked her: **"Will you give him back his garden?"**
 >
 > She said: *"Yes."*
 >
-> So the Prophet ﷺ said to Thabit:
+> The Prophet ﷺ said to Thabit: **"Accept the garden and divorce her once."**
 >
-> **"Accept the garden and divorce her once."**
->
-> — **[Al-Bukhari]**
+> — **[Al-Bukhari 5273, An-Nasa'i 3463]**
 
-> 🎯 **Islam gave women an exit when the marriage no longer works!**
+> 🎯 **Khul': the wife gives back what she received in order to obtain the separation.**
 
 ---
 
-### 📜 Scene: Understanding the Difference
+## 📖 What Is Khul'?
 
-> **A woman asked the scholar...**
->
-> *"What's the difference between khul' and regular divorce?"*
->
-> The scholar explained:
->
-> **"In regular divorce, the husband initiates and she keeps her mahr.**
->
-> **In khul', you initiate by asking for divorce and returning something (usually the mahr) to gain your freedom."**
->
-> She asked: *"Can he refuse?"*
->
-> The scholar said:
->
-> **"Scholars differ — but if the situation is harmful, a judge can order it even without his consent."**
-
-> 💡 **Khul' is a woman's door to freedom when marriage becomes unbearable!**
-
----
-
-## 📖 Definition of Khul'
-
-### The Meaning
-
-| Term | Definition |
-|------|------------|
-| **Khul'** | Separation initiated by the wife in exchange for compensation (usually returning the mahr) |
-
-### The Name
-
-| Arabic | Meaning |
-|--------|---------|
-| خُلع | "Taking off" — like removing a garment |
-
-> **﴿ They are a garment for you and you are a garment for them ﴾**
->
-> — **[Al-Baqarah: 187]**
-
----
-
-## ✅ Conditions for Valid Khul'
-
-### Required Elements
-
-| Element | Explanation |
-|---------|-------------|
-| 1️⃣ Valid marriage | Must be actually married |
-| 2️⃣ Her request | She initiates or agrees |
-| 3️⃣ Compensation | She gives something (usually mahr) |
-| 4️⃣ His agreement or judge's ruling | Depending on school |
-
-### The Compensation
-
-| Type | Example |
+| Term | Meaning |
 |------|---------|
-| 💰 Return of mahr | Full or partial |
-| 🏠 Property | Something of value |
-| 📝 Waiving rights | Like remaining nafaqa |
-| ❌ Cannot be | Future unknown rights |
+| **Khul'** (خُلع) | From the verb خَلَعَ = to take off, to remove (as one removes a garment) |
+| **Meaning** | The separation requested by the wife, in return for what she gives back to her husband |
 
 ---
 
-## 📊 Khul' vs. Talaq
+## ⚖️ The Legitimacy of Khul'
 
-| Aspect | 🔄 Talaq (Divorce) | 🔓 Khul' |
-|--------|-------------------|----------|
-| 👤 Initiated by | Husband | Wife |
-| 💰 Mahr | She keeps it | She returns it |
-| 🔢 Count | Uses one of three | Debated |
-| 🔙 Raj'ah | Possible (1st, 2nd) | Not possible |
-| 📜 Type | Revocable or irrevocable | Minor irrevocable |
+### 📗 In the Quran
+
+> **﴿And it is not lawful for you to take anything of what you have given them unless both fear that they will not be able to keep [within] the limits of Allah. But if you fear that they will not keep [within] the limits of Allah, then there is no blame upon either of them concerning that by which she ransoms herself﴾**
+>
+> — **[Al-Baqarah: 229]**
+
+### 📗 In the Sunnah
+
+| Story | What happened | Evidence |
+|-------|---------------|----------|
+| 🌳 **The wife of Thabit** | She blamed him for nothing, but could no longer live with him. She gave back the garden. | Al-Bukhari 5273 |
+| 🤕 **Habibah bint Sahl** | Thabit had struck her. The Prophet ﷺ said: "Take part of her wealth and separate from her." He took back the two gardens of the dowry. | Abu Dawud 2228 |
 
 ---
 
-## 🤔 Does He Have to Accept?
+## 🔍 The Difference between Khul' and Talaq
 
-### The Disagreement
-
-| View | Position |
-|------|----------|
-| 🔵 Majority | He must agree for khul' |
-| 🟢 Ibn Taymiyyah | Judge can force it if she suffers harm |
-| ⚖️ Modern practice | Many countries allow court-ordered khul' |
-
-### Evidence for Court-Ordered Khul'
-
-> The Prophet ﷺ ordered Thabit:
->
-> **"Accept the garden and divorce her once."**
-
-| Some scholars say | This was a command, not a request |
+| Aspect | 💔 Talaq (Divorce) | 💰 Khul' |
+|--------|--------------------|----------|
+| **Who asks for it?** | The husband divorces | The wife asks for the separation |
+| **Compensation?** | No: "It is not lawful for you to take anything of what you have given them" | Yes: "…that by which she ransoms herself" |
+| **Evidence** | Al-Baqarah: 229 | Al-Baqarah: 229; Al-Bukhari 5273 |
 
 ---
 
-## 📊 The 'Iddah of Khul'
+## 💰 The Compensation
 
-### The Disagreement
+In both stories, the wife gives back **the dowry** she had received:
 
-| View | 'Iddah Duration |
-|------|-----------------|
-| 🔵 Majority | Three quru' (like regular divorce) |
-| 🟢 Some scholars | One menstrual cycle |
-| 📖 Evidence for shorter | Hadith of the woman of Thabit |
-
-### Practical Application
-
-| Jurisdiction | May follow |
-|--------------|------------|
-| 🏛️ Some countries | One period (following some scholars) |
-| 🏛️ Others | Three periods (following majority) |
+| Story | What she gives back |
+|-------|---------------------|
+| The wife of Thabit | "Will you give him back his garden?" (Al-Bukhari 5273) |
+| Habibah bint Sahl | "I gave her two gardens as dowry…" — "Take them and separate from her." (Abu Dawud 2228) |
 
 ---
 
-## 📜 Effect on Divorce Count
+## ⚠️ Not Asking for Separation without Reason
 
-### The Debate
-
-| View | Effect |
-|------|--------|
-| 🔵 Some scholars | Khul' is a divorce (counts as one) |
-| 🟢 Others | Khul' is faskh (annulment, doesn't count) |
-
-### Practical Difference
-
-| If he had divorced twice before | After khul' |
-|---------------------------------|-------------|
-| 🔵 If khul' = divorce | He used all three |
-| 🟢 If khul' = faskh | He still has one left |
+> The Prophet ﷺ said:
+>
+> **"Any woman who asks her husband for divorce without any harm, the fragrance of Paradise is forbidden to her."**
+>
+> — **[Abu Dawud 2226]**
 
 ---
 
-## 📜 Story: Habiba and the Prophet ﷺ
+## 📜 The Lessons of Thabit's Story
 
-### Another Narration
-
-> **Habiba bint Sahl** was married to **Thabit ibn Qays**.
->
-> She came to the Prophet ﷺ at Fajr time, saying:
->
-> *"Thabit ibn Qays — I don't criticize his character or religion, but I cannot stay with him!"*
->
-> The Prophet ﷺ asked: *"Will you return his garden?"*
->
-> She said: *"Yes, and even more!"*
->
-> The Prophet ﷺ said: *"Not more, just the garden."*
->
-> And he said to Thabit: *"Accept it and let her go."*
-
-### Lessons
-
-| Lesson | Explanation |
-|--------|-------------|
-| 🌅 Came at Fajr | Shows her urgency |
-| 🙏 No blame on him | Just incompatibility |
-| ⚖️ Fair exchange | Not more than mahr |
-| 🤝 Resolution | Prophet facilitated |
+| Lesson | In the hadith |
+|--------|---------------|
+| 😢 **She did not have to prove a fault** | "I do not blame him for his character or his religion" |
+| 💰 **She gives back the dowry** | "Will you give him back his garden?" |
+| 👨 **The Prophet ﷺ ordered the separation** | "Accept the garden and divorce her once" |
 
 ---
 
-## ⚠️ When Is Khul' Recommended?
+## 🎯 Practical Cases
 
-### Valid Reasons
+### 😢 Case 1: She no longer loves him
 
-| Reason | Permissibility |
-|--------|----------------|
-| 😰 She dislikes him | Permitted |
-| 🔴 He is abusive | Recommended |
-| 🚫 He doesn't pray | May be obligatory |
-| 💔 Incompatibility | Permitted |
-| 🚫 Cannot fulfill his rights | Permitted |
+> **Situation**: Maryam no longer feels anything for her husband. He is kind, pious, but she can no longer bear living with him.
 
-### Invalid Reasons (for both)
-
-| Reason | Ruling |
-|--------|--------|
-| 🔴 Just to harm him | Sinful |
-| 🔴 He forces her to seek khul' | Sinful for him |
-
----
-
-## 🎯 Contemporary Cases
-
-### 💰 Case 1: She Can't Afford to Return Mahr
-
-> **Situation**: She desperately wants out but spent the mahr years ago.
-
-**❓ What are her options?**
+**❓ May she ask for khul'?**
 
 <details>
-<summary>📜 Click for answer</summary>
+<summary>📜 See the answer</summary>
 
-**Possible solutions:**
-
-| Option | Explanation |
-|--------|-------------|
-| 📝 Negotiate | He may accept less |
-| 🏠 Other compensation | Property, waiving rights |
-| ⏳ Installments | Pay over time |
-| ⚖️ Court | Judge may reduce amount |
-
-> 💡 **Khul' doesn't have to be the full mahr — it's what they agree upon!**
+**This is exactly the case of the wife of Thabit**, who blamed him neither for his character nor for his religion. The Prophet ﷺ asked her to give back the garden, and said to Thabit: **"Accept the garden and divorce her once."** [Al-Bukhari 5273]
 
 </details>
 
 ---
 
-### 🚫 Case 2: He Refuses to Accept
+### 🤕 Case 2: The wife who was struck
 
-> **Situation**: She wants khul', offers the mahr, but he refuses.
+> **Situation**: Salma's husband struck and injured her. She wants to separate from him.
+
+**❓ What does the Sunnah say?**
+
+<details>
+<summary>📜 See the answer</summary>
+
+This is the case of Habibah bint Sahl: Thabit had struck her and broken something of hers. She complained to the Prophet ﷺ, who told Thabit: **"Take part of her wealth and separate from her."** [Abu Dawud 2228]
+
+</details>
+
+---
+
+### 🚫 Case 3: The husband refuses
+
+> **Situation**: Fatima wants khul' and offers to give back her dowry. Her husband refuses: "You will stay my wife whether you like it or not!"
 
 **❓ What can she do?**
 
 <details>
-<summary>📜 Click for answer</summary>
+<summary>📜 See the answer</summary>
 
-**Options:**
-
-| Action | Possibility |
-|--------|-------------|
-| 🤝 Mediation | Family or imam intervention |
-| ⚖️ Court | In many countries, judge can order |
-| 📖 Ibn Taymiyyah's view | If she fears sin, he should accept |
-| 😓 If stuck | Patience and du'a |
-
-> 💡 **In most Muslim-majority countries today, courts can grant khul' even without his consent!**
+Bring her request, as the wife of Thabit and Habibah bint Sahl brought theirs to the Prophet ﷺ. In both cases, **it was the Prophet ﷺ who ordered the husband to accept the compensation and separate from her** [Al-Bukhari 5273; Abu Dawud 2228].
 
 </details>
 
 ---
 
-### 💍 Case 3: He Wants More Than the Mahr
+### 😤 Case 4: Asking for separation on a whim
 
-> **Situation**: The mahr was $5,000. He wants $20,000 for khul'.
+> **Situation**: Salma wants to separate from her husband because he refused to buy her a luxury car.
 
-**❓ Is this allowed?**
+**❓ What does the Sunnah say?**
 
 <details>
-<summary>📜 Click for answer</summary>
+<summary>📜 See the answer</summary>
 
-**The ruling:**
-
-| View | Position |
-|------|----------|
-| 🔵 Technically permissible | If she agrees |
-| 🟡 Makruh (disliked) | Taking more than mahr |
-| 📖 Prophet's example | "Just the garden" — not more |
-
-> 💡 **He shouldn't take more than what he gave — but it's her choice to agree!**
+> The Prophet ﷺ said: **"Any woman who asks her husband for divorce without any harm, the fragrance of Paradise is forbidden to her."** [Abu Dawud 2226]
 
 </details>
 
 ---
 
-### 🤰 Case 4: Khul' While Pregnant
+## 📊 Summary Table
 
-> **Situation**: She wants khul' while pregnant.
-
-**❓ Is this valid?**
-
-<details>
-<summary>📜 Click for answer</summary>
-
-**Analysis:**
-
-| Factor | Ruling |
-|--------|--------|
-| ✅ Khul' valid | Can do khul' while pregnant |
-| ⏳ 'Iddah | Until delivery (same as divorce) |
-| 💰 Nafaqa | She still gets it (for pregnancy) |
-| 👶 Child's rights | Unaffected |
-
-> 💡 **Pregnancy doesn't prevent khul' — her 'iddah will end at birth!**
-
-</details>
+| Aspect | Rule | Evidence |
+|--------|------|----------|
+| 📖 **Definition** | Separation requested by the wife, in return for compensation | Al-Baqarah: 229 |
+| 💰 **Compensation** | In the stories: the dowry | Al-Bukhari 5273; Abu Dawud 2228 |
+| 👨 **The separation** | "Accept the garden and divorce her once" | Al-Bukhari 5273 |
+| ⚠️ **Without reason** | "The fragrance of Paradise is forbidden to her" | Abu Dawud 2226 |
 
 ---
 
-### ⚠️ Case 5: He Forced Her to Ask
+## 💭 Pause for Reflection
 
-> **Situation**: He made her life so miserable that she had to seek khul'.
-
-**❓ Is this valid?**
-
-<details>
-<summary>📜 Click for answer</summary>
-
-**Important ruling:**
-
-| Factor | Status |
-|--------|--------|
-| 🔴 His sin | He is sinning by forcing her |
-| ❓ Khul' validity | Scholars differ |
-| ⚖️ Some say | Khul' invalid, he can't take mahr |
-| 🏛️ Court | May rule in her favor |
-
-> 💡 **A man who makes his wife's life miserable to extract money commits a great sin!**
-
-</details>
-
----
-
-## 📊 Rights After Khul'
-
-### What She Loses
-
-| Right | Status |
-|-------|--------|
-| 💰 Mahr | Returned to him |
-| 🔙 Raj'ah | He cannot take her back |
-| ❓ Remaining nafaqa | Depends on agreement |
-
-### What She Keeps
-
-| Right | Status |
-|-------|--------|
-| 👶 Child custody | Normal rules apply |
-| 💰 Child support | He still pays |
-| 🏠 Housing during 'iddah | By some scholars |
-
----
-
-## 💭 Reflection
-
-> **Ibn al-Qayyim** — may Allah have mercy on him — said:
+> 🤔 **A question for you**:
 >
-> **"Khul' is the exit Allah made for a woman who cannot remain in marriage. It is mercy, not disgrace. The Prophet ﷺ himself facilitated it without blame on the woman."**
-
-> 🎯 **Sometimes separation is the merciful option for everyone!**
+> Khul' shows that the Quran and the Sunnah give the wife a way out.
+>
+> Yet many think that the Muslim woman is "trapped" in her marriage.
+>
+> **Reflect**:
+> - Where does this false idea come from?
+> - Is khul' well enough known in our community?
 
 ---
 
-## 📚 Summary
+## ✅ Lesson Summary
 
-| Concept | Key Points |
-|---------|------------|
-| 🎯 Definition | Wife-initiated divorce with compensation |
-| 💰 Compensation | Usually mahr or its equivalent |
-| 🔢 Divorce count | Debated (divorce vs. faskh) |
-| 🔙 Raj'ah | Not possible after khul' |
-| ⏳ 'Iddah | One or three cycles (disputed) |
-| ⚖️ His consent | Required or court can order (disputed) |
-| 📜 Best practice | Mutual agreement is ideal |
+| Point | Remember |
+|-------|----------|
+| 📖 **Khul'** | The wife asks for the separation (Al-Baqarah: 229) |
+| 💰 **She gives back** | The dowry, in the stories (Al-Bukhari 5273) |
+| 📜 **Evidence** | The wife of Thabit (Al-Bukhari 5273); Habibah bint Sahl (Abu Dawud 2228) |
+| ⚠️ **Not on a whim** | Abu Dawud 2226 |
+
+---
+
+## 🔜 Next Lesson
+
+**Child Custody (Al-Hadanah)**: Who has custody after separation? What are the rules?
+
+---
+
+*My Lord, increase me in knowledge* 📚
 `;
