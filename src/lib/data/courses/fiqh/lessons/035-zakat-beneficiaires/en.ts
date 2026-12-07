@@ -1,305 +1,230 @@
 /**
- * Fiqh - Lesson 035: مصارف الزكاة (Zakat Beneficiaries)
- * English Content - Multi-Madhhab Approach (Maliki Priority)
+ * Fiqh - Lesson 035: The Recipients of Zakat (مصارف الزكاة)
+ * English content - aligned on the verified French version (sources: Qur'an, Bukhari, Muslim, Abu Dawud, Muwatta, Fiqh Academy)
  */
 
-export const content = `# Zakat Beneficiaries (مصارف الزكاة)
+export const content = `# 📜 مَصَارِفُ الزَّكَاةِ — The Recipients of Zakat
 
-Allah ﷻ has precisely defined the eight categories of Zakat beneficiaries in the Quran. This distribution is an act of worship that cannot be altered.
-
-> Allah ﷻ says: **"إِنَّمَا الصَّدَقَاتُ لِلْفُقَرَاءِ وَالْمَسَاكِينِ وَالْعَامِلِينَ عَلَيْهَا وَالْمُؤَلَّفَةِ قُلُوبُهُمْ وَفِي الرِّقَابِ وَالْغَارِمِينَ وَفِي سَبِيلِ اللَّهِ وَابْنِ السَّبِيلِ ۖ فَرِيضَةً مِّنَ اللَّهِ ۗ وَاللَّهُ عَلِيمٌ حَكِيمٌ"**
->
-> *"Zakah expenditures are only for the poor, the needy, those employed to collect [zakah], for bringing hearts together, for freeing captives, for those in debt, for the cause of Allah, and for the stranded traveler - an obligation from Allah. And Allah is Knowing and Wise."* — Surah At-Tawba (9:60)
+> **﴿ إِنَّمَا الصَّدَقَاتُ لِلْفُقَرَاءِ وَالْمَسَاكِينِ وَالْعَامِلِينَ عَلَيْهَا وَالْمُؤَلَّفَةِ قُلُوبُهُمْ وَفِي الرِّقَابِ وَالْغَارِمِينَ وَفِي سَبِيلِ اللَّهِ وَابْنِ السَّبِيلِ ۖ فَرِيضَةً مِنَ اللَّهِ ۗ وَاللَّهُ عَلِيمٌ حَكِيمٌ ﴾**
+> *"Zakah expenditures are only for the poor and for the needy and for those employed to collect [zakah] and for bringing hearts together [for Islam] and for freeing captives [or slaves] and for those in debt and for the cause of Allah and for the [stranded] traveler - an obligation [imposed] by Allah. And Allah is Knowing and Wise."* — [At-Tawba: 60]
 
 ---
 
-## 1. Overview of the 8 Categories
+## 📜 Foundational Texts (النصوص الأساسية)
 
-### 📋 The Eight Beneficiaries (الأصناف الثمانية)
+### The Qur'an
 
-| # | Category | Arabic | Description |
-|---|----------|--------|-------------|
-| 1 | **The Poor** | الفقراء | Those who cannot meet their needs |
-| 2 | **The Needy** | المساكين | Those with some insufficient resources |
-| 3 | **The Collectors** | العاملون عليها | Those who work in collection/distribution |
-| 4 | **Hearts to Reconcile** | المؤلفة قلوبهم | New Muslims or sympathizers |
-| 5 | **Freeing Captives** | في الرقاب | Liberation of slaves/captives |
-| 6 | **Those in Debt** | الغارمون | Those burdened with lawful debts |
-| 7 | **In Allah's Cause** | في سبيل الله | Jihad and Islamic causes |
-| 8 | **The Traveler** | ابن السبيل | The stranded traveler |
+> **﴿ لِلْفُقَرَاءِ الَّذِينَ أُحْصِرُوا فِي سَبِيلِ اللَّهِ لَا يَسْتَطِيعُونَ ضَرْبًا فِي الْأَرْضِ يَحْسَبُهُمُ الْجَاهِلُ أَغْنِيَاءَ مِنَ التَّعَفُّفِ تَعْرِفُهُمْ بِسِيمَاهُمْ لَا يَسْأَلُونَ النَّاسَ إِلْحَافًا ﴾**
+> *"[Charity is] for the poor who have been restricted for the cause of Allah, unable to move about in the land. An ignorant [person] would think them self-sufficient because of their restraint, but you will know them by their [characteristic] sign. They do not ask people persistently [or at all]."*
+> — Al-Baqara: 273
 
 ---
 
-## 2. Category 1: The Poor (الفقراء)
+### The Sunnah
 
-### 📌 Definition
+> عَنْ **أَبِي هُرَيْرَةَ** رَضِيَ اللهُ عَنْهُ أَنَّ رَسُولَ اللهِ ﷺ قَالَ:
+> **« لَيْسَ الْمِسْكِينُ الَّذِي يَطُوفُ عَلَى النَّاسِ تَرُدُّهُ اللُّقْمَةُ وَاللُّقْمَتَانِ وَالتَّمْرَةُ وَالتَّمْرَتَانِ، وَلَكِنِ الْمِسْكِينُ الَّذِي لاَ يَجِدُ غِنًى يُغْنِيهِ، وَلاَ يُفْطَنُ بِهِ فَيُتَصَدَّقُ عَلَيْهِ، وَلاَ يَقُومُ فَيَسْأَلُ النَّاسَ »**
+> *"The poor person is not the one who goes round to people and is turned away with a mouthful or two, a date or two; the poor person is the one who does not find enough to suffice him, who is not noticed so that charity is given to him, and who does not stand up to ask people."*
+> — Al-Bukhari (1479), Muslim (1039)
 
-| School | Definition of Poor |
-|--------|-------------------|
-| 🟡 **Maliki** | One who has **nothing** or very little (less than half their needs) |
-| 🟢 Hanafi | One who owns less than the nisab |
-| 🔵 Shafi'i | One who cannot meet their needs |
-| 🟣 Hanbali | One who has less than half their needs |
+> **Qabisa** رَضِيَ اللهُ عَنْهُ had taken on a debt as a guarantor. He came to ask the Prophet ﷺ for help with it, who told him: "Stay until the zakat comes to us, and we will order some of it for you." Then he said:
+> **« يَا قَبِيصَةُ إِنَّ الْمَسْأَلَةَ لاَ تَحِلُّ إِلاَّ لأَحَدِ ثَلاَثَةٍ رَجُلٍ تَحَمَّلَ حَمَالَةً فَحَلَّتْ لَهُ الْمَسْأَلَةُ حَتَّى يُصِيبَهَا ثُمَّ يُمْسِكُ وَرَجُلٍ أَصَابَتْهُ جَائِحَةٌ اجْتَاحَتْ مَالَهُ فَحَلَّتْ لَهُ الْمَسْأَلَةُ حَتَّى يُصِيبَ قِوَامًا مِنْ عَيْشٍ - أَوْ قَالَ سِدَادًا مِنْ عَيْشٍ »**
+> *"O Qabisa, asking is only permitted for one of three: a man who has taken on a debt as a guarantor, he may ask until he obtains it, then he stops; a man struck by a calamity that has destroyed his wealth, he may ask until he finds enough to live on; and a man struck by poverty, so that three sensible men of his people say: 'So-and-so has been struck by poverty', he may ask until he finds enough to live on."*
+> — Muslim (1044)
 
-### 📋 Maliki Criteria
-
-| Criterion | Explanation |
-|-----------|-------------|
-| **Insufficient resources** | Cannot afford food, clothing, shelter |
-| **No income** | No work or source of income |
-| **Incapacity** | Cannot work (illness, age, etc.) |
+> Two men came to ask the Prophet ﷺ for some of the zakat while he was distributing it. He looked them up and down and saw that they were strong. He said:
+> **« إِنْ شِئْتُمَا أَعْطَيْتُكُمَا وَلاَ حَظَّ فِيهَا لِغَنِيٍّ وَلاَ لِقَوِيٍّ مُكْتَسِبٍ »**
+> *"If you wish, I will give you some; but there is no share in it for a rich man, nor for a strong man who can earn a living."*
+> — Abu Dawud (1633), An-Nasa'i (2598)
 
 ---
 
-## 3. Category 2: The Needy (المساكين)
+## 🔍 Linguistic Analysis (التحليل اللغوي)
 
-### 📌 Definition
-
-| School | Definition of Needy |
-|--------|---------------------|
-| 🟡 **Maliki** | One who has **some resources** but insufficient (covers part of needs) |
-| 🟢 Hanafi | Worse than the poor (owns nothing) |
-| 🔵 Shafi'i | Has some insufficient resources |
-| 🟣 Hanbali | Has more than half their needs, but not all |
-
-### 📌 Difference: Poor vs Needy (Maliki)
-
-| Aspect | Poor (فقير) | Needy (مسكين) |
-|--------|-------------|---------------|
-| **Resources** | Almost nothing | Some resources |
-| **Coverage** | < 50% of needs | 50-100% of needs |
-| **Priority** | Higher priority | Lower priority |
+| Arabic Term | Transliteration | Meaning |
+|-------------|------------------|------|
+| **الفُقَرَاء** | Al-fuqara' | The poor |
+| **المَسَاكِين** | Al-masakin | The needy: "the one who does not find enough to suffice him" (Al-Bukhari 1479) |
+| **العَامِلُونَ عَلَيْهَا** | Al-'amiluna 'alayha | Those who work on it: collection and distribution |
+| **المُؤَلَّفَةُ قُلُوبُهُمْ** | Al-mu'allafa qulubuhum | Those whose hearts are to be won over |
+| **فِي الرِّقَاب** | Fi ar-riqab | For freeing people |
+| **الغَارِمُون** | Al-gharimun | Those heavily in debt |
+| **فِي سَبِيلِ الله** | Fi sabili-llah | In the way of Allah |
+| **ابْنُ السَّبِيل** | Ibn as-sabil | The stranded traveller |
 
 ---
 
-## 4. Category 3: The Collectors (العاملون عليها)
+## 📚 Detailed Explanation (الشرح المفصل)
 
-### 📌 Definition
+For each category: the verse, the hadiths, and what **the International Islamic Fiqh Academy** specified (🏛️ resolution no. 165, 18th session, Putrajaya, 2007).
 
-Those appointed to:
-- **Collect** the Zakat
-- **Calculate** amounts due
-- **Distribute** to beneficiaries
-- **Administer** Zakat funds
+### 🔷 1 and 2. The poor and the needy
 
-### 📋 Conditions
+| Point | Source |
+|-------|--------|
+| **Who is the needy person?** | The one who does not find enough to suffice him, who is not noticed, and who does not ask (Al-Bukhari 1479) |
+| **Those who do not ask** | *"An ignorant [person] would think them self-sufficient because of their restraint"* (Al-Baqara: 273) |
+| **Not for the rich nor for the strong man who can earn a living** | Abu Dawud (1633) |
+| 🏛️ **How much to give them?** | Enough to meet their needs and ensure their sufficiency, and that of their dependants |
+| 🏛️ **Helping them to work** | To the poor person who has a trade, enough to buy his tools; to the one who knows how to trade, enough to trade with; small projects may belong to them |
 
-| Condition | Explanation |
-|-----------|-------------|
-| **Islam** | Must be Muslim |
-| **Integrity** | Trustworthy (أمانة) |
-| **Competence** | Knows fiqh rules |
-| **Official mandate** | Appointed by competent authority |
+### 🔷 3. Those who work on it
 
-### 📌 Compensation
+| Point | Source |
+|-------|--------|
+| 🟡 **Their share** | Malik: "There is no fixed share for the collector of the zakat, except according to what the imam sees fit" (Al-Muwatta' 17, 27) |
+| 🏛️ **Today** | The institutions appointed to collect and distribute zakat; whoever hands his zakat to them is discharged of it |
 
-| School | How are they paid? |
-|--------|-------------------|
-| 🟡 **Maliki** | From Zakat itself, according to work done |
-| Consensus | They receive fair wages, not one-eighth |
+### 🔷 4. Those whose hearts are to be won over
 
----
+| Point | Source |
+|-------|--------|
+| 🏛️ **A share that remains** | It has neither lapsed nor been abrogated; it is used wherever there is a benefit or a need |
+| 🏛️ **For whom?** | The new Muslim, to strengthen his faith; the non-Muslim whose Islam is hoped for, or whose harm one wishes to avert; non-Muslim victims of disasters |
 
-## 5. Category 4: Hearts to Reconcile (المؤلفة قلوبهم)
+### 🔷 5. Freeing captives
 
-### 📌 Definition
+| Point | Source |
+|-------|--------|
+| 🏛️ **Today** | Ransoming Muslim prisoners; freeing kidnapped Muslims |
 
-People given Zakat to:
-- **Strengthen** their faith (new converts)
-- **Attract** to Islam (sympathizers)
-- **Prevent** their harm
-- **Hope** for others' conversion through their influence
+### 🔷 6. Those heavily in debt
 
-### 📊 Schools' Positions on Current Applicability
+| Point | Source |
+|-------|--------|
+| **The one who took on a debt as guarantor** | "a man who has taken on a debt as a guarantor" (Muslim 1044) |
+| 🏛️ **Who else?** | Whoever went into debt for himself; whoever went into debt to reconcile people; the blood-money owed by someone who killed by mistake and has no clan to pay it; the debts of a deceased person who left nothing, if the public treasury does not pay them |
 
-| School | Does this category still exist? |
-|--------|--------------------------------|
-| 🟡 **Maliki** | **Yes**, but rarely applied |
-| 🟢 Hanafi | Abolished after 'Umar's caliphate |
-| 🔵 Shafi'i | Still exists |
-| 🟣 Hanbali | Still exists |
+### 🔷 7. In the way of Allah
 
-### 📌 Maliki Position
+| Point | Source |
+|-------|--------|
+| 🏛️ **What the share covers** | Those who fight in the way of Allah, those who defend their country, and the legitimate needs of war |
 
-> 💡 The Maliki school maintains this category as valid, to be applied according to needs and circumstances, under the authority of the Muslim governor or Islamic institutions.
+### 🔷 8. The stranded traveller
 
----
+| Point | Source |
+|-------|--------|
+| 🏛️ **Who is he?** | The traveller who is not travelling for disobedience and does not have the means to return home, even if he is rich in his own country |
+| 🏛️ **Today** | People displaced by war or disasters; poor students abroad without a scholarship; stranded migrants who wish to return home |
 
-## 6. Category 5: Freeing Captives (في الرقاب)
+### 🔷 Must one give to all eight?
 
-### 📌 Definition
+| Point | Source |
+|-------|--------|
+| 🟡 **According to need** | Malik: the dividing up is up to the judgement of the man in charge; the categories in most need and most numerous are given preference, and this may change from one year to the next (Al-Muwatta' 17, 27) |
+| 🏛️ **The individual** | Whoever pays his zakat is not obliged to distribute it among the eight categories |
+| 🏛️ **Without delay** | In principle, zakat is paid as soon as it is due; it may be delayed for a benefit, to wait for a poor relative, or to pay it monthly to the poor who cannot work |
 
-| Application | Explanation |
-|-------------|-------------|
-| **Freeing slaves** | Liberating Muslim slaves |
-| **Ransoming captives** | Freeing Muslim prisoners of war |
-| **Helping مُكاتَب** | Helping slaves with liberation contracts |
+### 🔷 Those who do not receive it
 
-### 📌 Modern Application
+| Person | Proof |
+|----------|--------|
+| **The rich and the strong man who can earn a living** | "there is no share in it for a rich man, nor for a strong man who can earn a living" (Abu Dawud 1633) |
+| **The family of the Prophet ﷺ** | "These charities are only the impurities of people, and they are not permitted for Muhammad nor for the family of Muhammad" (Muslim 1072); al-Hasan put a date from the charity in his mouth, and the Prophet ﷺ said to him: "Spit it out, spit it out! Do you not know that we do not eat charity?" (Al-Bukhari 1491) |
 
-| Context | Application |
-|---------|-------------|
-| **Slavery abolished** | Category historically suspended |
-| **Modern captives** | Liberation of Muslim prisoners |
-| **Human trafficking** | Helping victims (according to some scholars) |
+### 🔷 Not taking back what one has given
 
----
-
-## 7. Category 6: Those in Debt (الغارمون)
-
-### 📌 Definition
-
-Indebted persons who cannot repay their debts.
-
-### 📋 Types of Debtors
-
-| Type | Description |
-|------|-------------|
-| **Debtor for themselves** | Personal lawful debts (needs, illness, etc.) |
-| **Debtor for reconciliation** | Paid debt to reconcile two parties |
-
-### 📋 Maliki Conditions
-
-| Condition | Explanation |
-|-----------|-------------|
-| **Lawful debt** | Not debt for sin (alcohol, gambling, etc.) |
-| **Inability to repay** | Has no means to repay |
-| **Due or near-due debt** | Debt is payable |
-
-### ⚠️ Luxury Debt
-
-| Type of Debt | Eligible? |
-|--------------|-----------|
-| **Essential needs** | ✅ Yes |
-| **Illness** | ✅ Yes |
-| **Education** | ✅ Yes |
-| **Marriage** | ✅ Yes |
-| **Excessive luxury** | ❌ No |
-| **Gambling/Alcohol** | ❌ No (sinful debt) |
+'Umar had given a horse for the way of Allah; the man who received it neglected it, and 'Umar wanted to buy it back, thinking he would get it cheaply. The Prophet ﷺ told him: "Do not buy it and do not take back your charity, even if he gives it to you for one dirham: whoever takes back his charity is like one who takes back his vomit" (Al-Bukhari 1490).
 
 ---
 
-## 8. Category 7: In Allah's Cause (في سبيل الله)
+## ⚖️ Points drawn from the texts
 
-### 📌 Classical Definition
-
-| School | Meaning |
-|--------|---------|
-| 🟡 **Maliki** | **Jihad** (military defense of Islam) primarily |
-| 🟢 Hanafi | Jihad only |
-| 🔵 Shafi'i | Jihad |
-| 🟣 Hanbali | Jihad + Hajj for the poor (divergence) |
-
-### 📌 Extended Interpretation (Contemporary)
-
-Some contemporary scholars include:
-
-| Application | Acceptance |
-|-------------|------------|
-| **Defensive Jihad** | ✅ Unanimous |
-| **Da'wah (preaching)** | ⚠️ Divergence |
-| **Building mosques** | ⚠️ Divergence (Maliki: no) |
-| **Islamic schools** | ⚠️ Divergence |
-| **General charity work** | ❌ No (according to Maliki) |
-
-### 📌 Strict Maliki Position
-
-> 💡 The Maliki school maintains the classical interpretation: "في سبيل الله" primarily means **Jihad** (fighters, equipment, logistics). Extension to other pious causes is not the primary meaning of the verse.
+1. **Eight categories, fixed by Allah:** *"an obligation [imposed] by Allah"* (At-Tawba: 60).
+2. **The truly poor person does not ask:** Al-Bukhari (1479); Al-Baqara: 273.
+3. **Not for the rich nor for the strong man who can earn a living:** Abu Dawud (1633).
+4. **Not for the family of the Prophet ﷺ:** Muslim (1072).
 
 ---
 
-## 9. Category 8: The Traveler (ابن السبيل)
+## 📌 Practical Cases
 
-### 📌 Definition
+### 💪 Case 1: Two strong men
 
-The stranded traveler, far from home, without resources to return.
+> **Situation**: Two young men in good health, who could work, ask for their share of the zakat.
 
-### 📋 Conditions
+<details>
+<summary>📜 See the answer</summary>
 
-| Condition | Explanation |
-|-----------|-------------|
-| **Lawful travel** | Not for disobedience |
-| **Real need** | In need during the journey |
-| **Cannot borrow** | Cannot get help otherwise |
+The Prophet ﷺ said to two strong men: **"If you wish, I will give you some; but there is no share in it for a rich man, nor for a strong man who can earn a living."** — Abu Dawud (1633)
 
-### 📌 What Is Given
-
-| Coverage | Included |
-|----------|----------|
-| **Transportation** | Return ticket |
-| **Food** | During the journey |
-| **Accommodation** | If necessary |
-
-### ⚠️ Note
-
-> A traveler who is wealthy at home but stranded during travel may receive Zakat for their travel needs.
+</details>
 
 ---
 
-## 10. Distribution Rules
+### 🤝 Case 2: He paid to reconcile two families
 
-### 📋 Must All 8 Categories Receive?
+> **Situation**: To end a conflict between two families, Ali committed himself to paying a sum he does not have.
 
-| School | Rule |
-|--------|------|
-| 🟡 **Maliki** | **Not obligatory** to cover all 8; give according to needs |
-| 🟢 Hanafi | Not obligatory |
-| 🔵 Shafi'i | **Obligatory** to distribute among present categories |
-| 🟣 Hanbali | Not obligatory |
+<details>
+<summary>📜 See the answer</summary>
 
-### 📌 Maliki Priorities
+"A man who has taken on a debt as a guarantor" may ask until he obtains it (Muslim 1044). 🏛️ The Fiqh Academy (resolution no. 165) counts among those in debt whoever went into debt to reconcile people.
 
-| Order | Priority |
-|-------|----------|
-| 1 | **The poor** (الفقراء) |
-| 2 | **The needy** (المساكين) |
-| 3 | Other categories according to need |
+</details>
 
 ---
 
-## 11. Excluded Persons
+### 🎓 Case 3: The student stranded abroad
 
-### 📋 Who CANNOT Receive Zakat
+> **Situation**: Bilal studies abroad, without a scholarship, and no longer has the means to live or to return home.
 
-| Person | Reason |
-|--------|--------|
-| **The wealthy** | They don't need it |
-| **Banu Hashim** (Prophet's family ﷺ) | Prophetic dignity |
-| **Ascendants** (parents, grandparents) | You owe them nafaqa |
-| **Descendants** (children, grandchildren) | You owe them nafaqa |
-| **Spouse** | You owe them nafaqa |
-| **Non-Muslims** | Except المؤلفة قلوبهم |
-| **Able to work** but refuses | Must work |
+<details>
+<summary>📜 See the answer</summary>
 
-### 📌 Hadith on the Prophet's Family
+🏛️ The Fiqh Academy (resolution no. 165) counts among stranded travellers poor students abroad who have no scholarship.
 
-> The Prophet ﷺ said: **"These charities (Zakat) are the impurities of people, and they are not lawful for Muhammad nor for the family of Muhammad."** — Muslim (1072)
+</details>
 
 ---
 
-## 🎯 Summary
+### 🏠 Case 4: The neighbour who asks for nothing
 
-| # | Category | Modern Application |
-|---|----------|-------------------|
-| 1 | الفقراء | Those without resources |
-| 2 | المساكين | Insufficient income |
-| 3 | العاملون | Collectors/distributors |
-| 4 | المؤلفة قلوبهم | New converts (rare) |
-| 5 | في الرقاب | Liberation of captives |
-| 6 | الغارمون | Debtors for lawful cause |
-| 7 | في سبيل الله | Jihad/defense of Islam |
-| 8 | ابن السبيل | Stranded travelers |
+> **Situation**: An elderly neighbour lives alone. She never asks for anything, but you know she lacks everything.
+
+<details>
+<summary>📜 See the answer</summary>
+
+"The poor person is the one who does not find enough to suffice him, who is not noticed so that charity is given to him, and who does not stand up to ask people." — Al-Bukhari (1479)
+
+</details>
 
 ---
 
-## 📚 Sources
+### 🐎 Case 5: Buying back what one has given
 
-1. Surah At-Tawba, verse 60
-2. Sahih Muslim, Hadith no. 1072
-3. Al-Muwatta by Imam Malik
-4. Al-Mudawwana by Imam Malik
-5. Mukhtasar Khalil
-6. Ash-Sharh Al-Kabir by Ad-Dardir
-7. Bidayat Al-Mujtahid by Ibn Rushd
-8. Fiqh Az-Zakat by Al-Qaradawi
+> **Situation**: Hamza gave a sheep as zakat. A week later, the recipient puts it up for sale at a low price.
+
+<details>
+<summary>📜 See the answer</summary>
+
+"Do not buy it and do not take back your charity, even if he gives it to you for one dirham." — Al-Bukhari (1490)
+
+</details>
+
+---
+
+## ❓ Self-assessment questions
+
+1. What are the eight categories of the verse?
+2. How does the Prophet ﷺ describe the truly poor person?
+3. Who are the three people allowed to ask, in the hadith of Qabisa?
+4. Must one give one's zakat to all eight categories?
+
+---
+
+## 📝 Lesson summary
+
+- Allah has fixed eight categories of recipients (At-Tawba: 60).
+- The truly poor person does not ask (Al-Bukhari 1479); the rich and the strong man who can earn a living have no share (Abu Dawud 1633).
+- Zakat is not permitted for the family of the Prophet ﷺ (Muslim 1072).
+- One gives according to need, without having to cover all eight (Malik, Al-Muwatta' 17, 27; resolution no. 165).
+
+---
+
+## 📝 Closing Invocation
+
+> **﴿ فَرِيضَةً مِنَ اللَّهِ ۗ وَاللَّهُ عَلِيمٌ حَكِيمٌ ﴾**
+> *"an obligation [imposed] by Allah. And Allah is Knowing and Wise."* — [At-Tawba: 60]
 `;

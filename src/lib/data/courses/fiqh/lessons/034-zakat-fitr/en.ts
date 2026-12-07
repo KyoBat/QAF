@@ -1,286 +1,196 @@
 /**
- * Fiqh - Lesson 034: زكاة الفطر (Zakat Al-Fitr)
- * English Content - Multi-Madhhab Approach (Maliki Priority)
+ * Fiqh - Lesson 034: Zakat Al-Fitr (زكاة الفطر)
+ * English content - aligned on the verified French version (sources: Qur'an, Bukhari, Muslim, Abu Dawud, Muwatta)
  */
 
-export const content = `# Zakat Al-Fitr (زكاة الفطر)
+export const content = `# 📜 زَكَاةُ الْفِطْرِ — Zakat al-Fitr
 
-Zakat Al-Fitr (صدقة الفطر) is an obligatory charity at the end of Ramadan. It purifies the fasting person and provides food for the poor on Eid day.
-
-> Ibn 'Umar رضي الله عنهما reported: **"The Messenger of Allah ﷺ prescribed Zakat Al-Fitr: a sa' of dates or a sa' of barley, upon the slave and the free, the male and the female, the young and the old among the Muslims. And he ordered it to be given before the people go out for the (Eid) prayer."** — Al-Bukhari (1503) and Muslim (984)
+> **« فَرَضَ رَسُولُ اللَّهِ ﷺ زَكَاةَ الْفِطْرِ طُهْرَةً لِلصَّائِمِ مِنَ اللَّغْوِ وَالرَّفَثِ وَطُعْمَةً لِلْمَسَاكِينِ »**
+> *"The Messenger of Allah ﷺ prescribed zakat al-Fitr as a purification for the fasting person from idle and indecent talk, and as food for the poor."* — Ibn 'Abbas (Abu Dawud 1609, graded good by all the verifiers)
 
 ---
 
-## 1. Legal Status
+## 📜 Foundational Texts (النصوص الأساسية)
 
-### 📌 Obligation (الوجوب)
+### The Qur'an
 
-| School | Status |
+> **﴿ قَدْ أَفْلَحَ مَنْ تَزَكَّىٰ وَذَكَرَ اسْمَ رَبِّهِ فَصَلَّىٰ ﴾**
+> *"He has certainly succeeded who purifies himself And mentions the name of his Lord and prays."*
+> — Al-A'la: 14-15
+
+---
+
+### The Sunnah
+
+> عَنِ **ابْنِ عُمَرَ** رَضِيَ اللهُ عَنْهُمَا قَالَ:
+> **« فَرَضَ رَسُولُ اللَّهِ ﷺ زَكَاةَ الْفِطْرِ صَاعًا مِنْ تَمْرٍ، أَوْ صَاعًا مِنْ شَعِيرٍ عَلَى الْعَبْدِ وَالْحُرِّ، وَالذَّكَرِ وَالأُنْثَى، وَالصَّغِيرِ وَالْكَبِيرِ مِنَ الْمُسْلِمِينَ، وَأَمَرَ بِهَا أَنْ تُؤَدَّى قَبْلَ خُرُوجِ النَّاسِ إِلَى الصَّلاَةِ »**
+> *"The Messenger of Allah ﷺ prescribed zakat al-Fitr: a sa' of dates or a sa' of barley, for the slave and the free, the male and the female, the young and the old among the Muslims; and he ordered that it be given before the people go out to the prayer."*
+> — Al-Bukhari (1503); Muslim (984, 986)
+
+> عَنْ **أَبِي سَعِيدٍ الْخُدْرِيِّ** رَضِيَ اللهُ عَنْهُ قَالَ:
+> **« كُنَّا نُخْرِجُ فِي عَهْدِ رَسُولِ اللَّهِ ﷺ يَوْمَ الْفِطْرِ صَاعًا مِنْ طَعَامٍ. وَقَالَ أَبُو سَعِيدٍ وَكَانَ طَعَامَنَا الشَّعِيرُ وَالزَّبِيبُ وَالأَقِطُ وَالتَّمْرُ »**
+> *"In the time of the Messenger of Allah ﷺ, we used to give on the day of Fitr a sa' of food." And Abu Sa'id said: "Our food was barley, raisins, dried curd and dates."*
+> — Al-Bukhari (1510)
+
+> **Nafi'** relates about **Ibn 'Umar**:
+> **« فَكَانَ ابْنُ عُمَرَ ـ رضى الله عنهما ـ يُعْطِي التَّمْرَ، فَأَعْوَزَ أَهْلُ الْمَدِينَةِ مِنَ التَّمْرِ فَأَعْطَى شَعِيرًا، فَكَانَ ابْنُ عُمَرَ يُعْطِي عَنِ الصَّغِيرِ وَالْكَبِيرِ، حَتَّى إِنْ كَانَ يُعْطِي عَنْ بَنِيَّ، وَكَانَ ابْنُ عُمَرَ ـ رضى الله عنهما ـ يُعْطِيهَا الَّذِينَ يَقْبَلُونَهَا، وَكَانُوا يُعْطُونَ قَبْلَ الْفِطْرِ بِيَوْمٍ أَوْ يَوْمَيْنِ »**
+> *"Ibn 'Umar used to give dates; one year dates ran short in Madina and he gave barley. He gave it for the young and the old, to the point that he gave it for my sons. He gave it to those who accepted it, and it was given a day or two before the Fitr."*
+> — Al-Bukhari (1511)
+
+---
+
+## 🔍 Linguistic Analysis (التحليل اللغوي)
+
+| Arabic Term | Transliteration | Meaning in the texts |
+|-------------|------------------|---------------------|
+| **الفِطْر** | Al-Fitr | Breaking the fast: the zakat "of the Fitr from Ramadan" (Muslim 984) |
+| **صَاع** | Sa' | The prescribed measure, with the sa' of the Prophet ﷺ (Al-Muwatta' 17, 50) |
+| **طُعْمَة** | Tu'ma | Food: "as food for the poor" (Abu Dawud 1609) |
+| **أَقِط** | Aqit | Dried curd (Al-Bukhari 1506) |
+
+---
+
+## 📚 Detailed Explanation (الشرح المفصل)
+
+### 🔷 An obligation for everyone
+
+| Point | Proof |
+|-------|--------|
+| **Prescribed** | "The Messenger of Allah ﷺ prescribed (فَرَضَ) zakat al-Fitr" (Al-Bukhari 1503) |
+| **For all Muslims** | "the slave and the free, the male and the female, the young and the old" (Al-Bukhari 1503) |
+| 🟡 **Nomads as well as settled people** | Malik: "The zakat al-fitr has to be paid by people living in the desert just as it has to be paid by people living in villages" (Al-Muwatta' 17, 48) |
+
+### 🔷 For whom does one pay it?
+
+| Point | Proof |
+|-------|--------|
+| 🟡 **Those one must support** | Malik: "a man has to pay for every person that he is responsible for supporting and whom he must support" (Al-Muwatta' 17, 48) |
+| **One's children** | Ibn 'Umar gave it for the young and the old, even for Nafi's sons (Al-Bukhari 1511) |
+| **One's distant servants** | Ibn 'Umar paid it for his servants at Wadi al-Qura and Khaybar (Al-Muwatta' 17, 48) |
+| 🟡 **Not for the employee** | Malik: one does not pay it for one's employee, except for anyone who serves him and whose services are indispensable to him (Al-Muwatta', Book of Zakat) |
+
+### 🔷 How much and what?
+
+| Point | Proof |
+|-------|--------|
+| **One sa' per person** | Al-Bukhari (1503) |
+| **With the sa' of the Prophet ﷺ** | Abu Sa'id (Al-Muwatta' 17, 50) |
+| **The foods mentioned** | Food, barley, dates, dried curd, raisins (Al-Bukhari 1506, Muslim 985) |
+| **The food of the land** | "Our food was barley, raisins, dried curd and dates" (Al-Bukhari 1510) |
+| **What one has** | When dates ran short in Madina, Ibn 'Umar gave barley (Al-Bukhari 1511) |
+
+> 📖 When Mu'awiya came, and with him the wheat of Syria, he considered that two mudd of wheat were worth a sa' of dates (Al-Bukhari 1508; Muslim 985). Abu Sa'id said: "As for me, I will keep giving it as before" (Muslim 985).
+
+> ⚠️ The texts of this lesson all speak of food. This course gives neither an equivalent in kilograms nor a rule for giving it in money: ask a person of knowledge.
+
+### 🔷 When to give it?
+
+| Time | Proof |
 |--------|--------|
-| 🟡 **Maliki** | **Obligatory** (واجب) |
-| 🟢 Hanafi | Obligatory (واجب) |
-| 🔵 Shafi'i | Obligatory (فرض) |
-| 🟣 Hanbali | Obligatory (فرض) |
+| **One or two days before the Fitr** | "It was given a day or two before the Fitr" (Al-Bukhari 1511); Ibn 'Umar sent it two or three days before to the one with whom it was collected (Al-Muwatta' 17, 52) |
+| **Before the 'Eid prayer** | "He ordered that it be given before the people go out to the prayer" (Al-Bukhari 1503; Muslim 986) |
+| 🟡 **On the morning of 'Eid** | Malik: the people of knowledge liked to pay it after dawn on the day of the Fitr, before going to the place of prayer (Al-Muwatta', Book of Zakat) |
+| **After the prayer** | "Whoever gives it before the prayer, it is an accepted zakat; whoever gives it after the prayer, it is one charity among others" (Abu Dawud 1609); 🟡 Malik sees some leeway in this (Al-Muwatta', Book of Zakat) |
 
-### 📌 Wisdom of Zakat Al-Fitr
+### 🔷 To whom to give it?
 
-| Wisdom | Explanation |
-|--------|-------------|
-| **Purification of the fast** | Repairs shortcomings (idle talk, etc.) |
-| **Feeding the poor** | So they don't have to beg on Eid day |
-| **Gratitude** | Thanking Allah for completing Ramadan |
-
-### 📌 Hadith on the Wisdom
-
-> Ibn 'Abbas رضي الله عنهما said: **"The Messenger of Allah ﷺ prescribed Zakat Al-Fitr as purification for the fasting person from idle talk and obscene speech, and as food for the poor."** — Abu Dawud (1609), Ibn Majah (1827)
+| Point | Proof |
+|-------|--------|
+| **To the poor** | "as food for the poor" (Abu Dawud 1609) |
+| **To those who accept it** | Ibn 'Umar gave it "to those who accepted it" (Al-Bukhari 1511) |
+| **To the collector** | Ibn 'Umar sent it to the one with whom it was collected (Al-Muwatta' 17, 52) |
 
 ---
 
-## 2. Upon Whom Is It Obligatory?
+## ⚖️ Points drawn from the texts
 
-### 📋 Persons Concerned
-
-| Condition | Detail |
-|-----------|--------|
-| **Islam** | Obligatory upon Muslims only |
-| **Ability** | Possessing surplus food for oneself and family |
-| **Presence** | Being present at the time of obligation |
-
-### 📌 For Whom to Pay?
-
-| Person | Who Pays? |
-|--------|-----------|
-| **Oneself** | Obligatory |
-| **Wife** | The husband (according to Maliki) |
-| **Minor children** | The father |
-| **Dependent parents** | The child who supports them |
-| **Servant** | The employer (according to some views) |
-
-### 📊 Schools' Positions on Dependents
-
-| School | Who is included? |
-|--------|------------------|
-| 🟡 **Maliki** | Oneself + **those whose maintenance (نفقة) is obligatory** |
-| 🟢 Hanafi | Those under one's care |
-| 🔵 Shafi'i | Those under one's care |
-| 🟣 Hanbali | Those under one's care |
+1. **It purifies the fasting person and feeds the poor:** Abu Dawud (1609).
+2. **One sa' for each Muslim, young or old:** Al-Bukhari (1503).
+3. **From the food of the land:** Al-Bukhari (1510).
+4. **Before the 'Eid prayer:** Al-Bukhari (1503).
 
 ---
 
-## 3. Obligatory Amount
+## 📌 Practical Cases
 
-### 📌 One Sa' (صاع) per Person
+### 👨‍👩‍👧‍👦 Case 1: A family of five
 
-| Measure | Equivalent |
-|---------|------------|
-| **1 Sa'** | 4 mudd |
-| **Weight (Maliki)** | ≈ **2.5 kg** to **3 kg** depending on the food |
-| **Volume** | About 2.5 to 3 liters |
+> **Situation**: Mehdi, his wife and their three children, one of them a baby a few months old.
 
-### 📌 Reference Hadith
+<details>
+<summary>📜 See the answer</summary>
 
-> The Prophet ﷺ prescribed: **"A sa' of dates, or a sa' of barley"** — Al-Bukhari (1503)
+One sa' for each, "the young and the old" (Al-Bukhari 1503): **five sa'**. Ibn 'Umar gave it even for small children (Al-Bukhari 1511).
 
-### 📋 Modern Equivalents
+🟡 Malik: one pays it for every person one is bound to support. — Al-Muwatta' 17, 48
 
-| Food | Approximate Quantity |
-|------|---------------------|
-| **Wheat / Flour** | 2.5 kg |
-| **Rice** | 2.5 - 3 kg |
-| **Dates** | 2.5 - 3 kg |
-| **Barley** | 2.5 kg |
-| **Semolina** | 2.5 kg |
+</details>
 
 ---
 
-## 4. Types of Accepted Foods
+### ⏰ Case 2: Forgotten until after the prayer
 
-### 📌 Principle
+> **Situation**: Karim remembers his zakat al-Fitr just after the 'Eid prayer.
 
-| School | Accepted Foods |
-|--------|----------------|
-| 🟡 **Maliki** | **Local staple food** (غالب قوت أهل البلد) |
-| 🟢 Hanafi | Wheat, barley, dates, raisins |
-| 🔵 Shafi'i | Staple food (rice, wheat, etc.) |
-| 🟣 Hanbali | Five foods mentioned in the hadith |
+<details>
+<summary>📜 See the answer</summary>
 
-### 📋 The 5 Foods from the Hadith
+"Whoever gives it after the prayer, it is one charity among others." — Abu Dawud (1609)
 
-| # | Food | Arabic |
-|---|------|--------|
-| 1 | Dates | تمر |
-| 2 | Barley | شعير |
-| 3 | Wheat | قمح / بُرّ |
-| 4 | Raisins | زبيب |
-| 5 | Dried cheese / Curdled milk | أقِط |
+🟡 Malik sees some leeway in giving it afterwards (Al-Muwatta', Book of Zakat). Karim gives it without delay.
 
-### 📌 Maliki Position on Foods
-
-> 💡 **The Maliki school** recommends giving the **dominant staple food** of the country. In Western countries, this would be wheat, rice, or flour. In Arab countries, it could be rice or dates.
+</details>
 
 ---
 
-## 5. Payment in Money
+### 🌾 Case 3: No more dates at the market
 
-### 📊 SCHOOLS' POSITIONS
+> **Situation**: Dates are scarce this year in Sarah's town.
 
-| School | Payment in Money? |
-|--------|-------------------|
-| 🟡 **Maliki** | **Not permitted** (preference for food) |
-| 🟢 Hanafi | **Permitted** and sometimes preferred |
-| 🔵 Shafi'i | Not permitted |
-| 🟣 Hanbali | Not permitted |
+<details>
+<summary>📜 See the answer</summary>
 
-### 📌 Maliki Position
+Dates ran short in Madina, and Ibn 'Umar gave barley. — Al-Bukhari (1511)
 
-> The Maliki school considers that Zakat Al-Fitr should be given **in food** in accordance with the texts. However, some contemporary Maliki scholars permit money if it is more beneficial to the poor.
+Abu Sa'id: "Our food was barley, raisins, dried curd and dates." — Al-Bukhari (1510)
 
-### 📌 Monetary Value (for reference)
-
-| Staple Food | Approximate Value |
-|-------------|-------------------|
-| **Wheat/Flour** | $5-10 per person |
-| **Rice** | $5-10 per person |
-| **Dates** | $10-20 per person |
-
-> ⚠️ Values vary by country and year. Consult local religious authorities.
+</details>
 
 ---
 
-## 6. Time of Obligation
+### 📦 Case 4: Giving it to the mosque association
 
-### 📌 When Does It Become Obligatory?
+> **Situation**: The local mosque collects zakat al-Fitr a few days before 'Eid in order to distribute it.
 
-| School | Timing |
-|--------|--------|
-| 🟡 **Maliki** | At **sunset** on the night of Eid (entry of 1st Shawwal) |
-| 🟢 Hanafi | At dawn on Eid day |
-| 🔵 Shafi'i | At sunset on the night of Eid |
-| 🟣 Hanbali | At sunset on the night of Eid |
+<details>
+<summary>📜 See the answer</summary>
 
-### 📋 Payment Periods
+Ibn 'Umar used to send his zakat al-Fitr to the one with whom it was collected, two or three days before the Fitr. — Al-Muwatta' 17, 52
 
-| Period | Status |
-|--------|--------|
-| **1-2 days before Eid** | ✅ Permitted (preferred by some) |
-| **Night of Eid** | ✅ Valid |
-| **Morning of Eid (before prayer)** | ✅ **Optimal** (Sunnah) |
-| **After Eid prayer** | ⚠️ Valid but makruh (disliked) |
-| **After Eid day** | ❌ Sin if delayed intentionally, but still owed |
-
-### 📌 Hadith on Timing
-
-> **"...and he ordered it to be given before the people go out for the prayer."** — Al-Bukhari (1503)
+</details>
 
 ---
 
-## 7. To Whom to Give It?
+## ❓ Self-assessment questions
 
-### 📋 Beneficiaries
-
-| Category | Eligible? |
-|----------|-----------|
-| **The poor (الفقراء)** | ✅ Yes (main category) |
-| **The needy (المساكين)** | ✅ Yes |
-| **Other Zakat categories** | Divergence |
-
-### 📌 Maliki Position
-
-> The Maliki school generally limits Zakat Al-Fitr to **the poor and needy**, as the hadith specifically mentions "food for the poor."
-
-### ⚠️ Restrictions
-
-| Not to Give To | Reason |
-|----------------|--------|
-| **Ascendants** | You already owe them nafaqa |
-| **Descendants** | You already owe them nafaqa |
-| **Spouse** | You already owe them nafaqa |
-| **The wealthy** | Not eligible |
-| **Non-Muslims** | Divergence (Maliki: no) |
+1. What are the two reasons for zakat al-Fitr given by Ibn 'Abbas?
+2. For whom does Malik say one pays it?
+3. Which foods does Abu Sa'id mention?
+4. What does it become if it is given after the prayer?
 
 ---
 
-## 8. Practical Rules
+## 📝 Lesson summary
 
-### 📋 Delegation
-
-| Action | Permitted? |
-|--------|------------|
-| **Appoint someone** | ✅ Yes |
-| **Give to an organization** | ✅ Yes (if reliable) |
-| **Pay in advance** | ✅ 1-2 days before |
-
-### 📋 Distribution
-
-| Question | Answer |
-|----------|--------|
-| **Can it be divided among several poor people?** | ✅ Yes |
-| **Can multiple portions go to one poor person?** | ✅ Yes |
-| **Can it be sent to another country?** | ⚠️ Preferable locally |
-
-### 📋 Case of Newborn
-
-| Situation | Maliki Rule |
-|-----------|-------------|
-| **Born before sunset of Eid** | ✅ Zakat obligatory |
-| **Born after sunset** | ❌ Not obligatory (but recommended) |
-
-### 📋 Case of Death
-
-| Situation | Rule |
-|-----------|------|
-| **Died before Maghrib of Eid** | ❌ No Zakat |
-| **Died after Maghrib of Eid** | ✅ Zakat due (taken from estate) |
+- Zakat al-Fitr is prescribed for every Muslim, young or old (Al-Bukhari 1503); one pays it for those one must support (Al-Muwatta' 17, 48).
+- One sa' of the food of the land: dates, barley, raisins, dried curd... (Al-Bukhari 1506, 1510).
+- It is given a day or two before the Fitr and before the 'Eid prayer (Al-Bukhari 1503, 1511).
+- It purifies the fasting person and feeds the poor (Abu Dawud 1609).
 
 ---
 
-## 9. Common Mistakes
+## 📝 Closing Invocation
 
-### ❌ To Avoid
-
-| Mistake | Correction |
-|---------|------------|
-| **Forgetting children** | Pay for all household members |
-| **Delaying after prayer** | Pay before Eid prayer |
-| **Giving spoiled food** | Give good quality |
-| **Giving to one's own family** | Give to external poor |
-
----
-
-## 🎯 Summary
-
-| Point | Maliki Rule |
-|-------|-------------|
-| **Status** | Obligatory (واجب) |
-| **Amount** | 1 sa' (≈ 2.5-3 kg) per person |
-| **Food** | Local staple food |
-| **Money** | Not preferred (food is priority) |
-| **Timing** | Before Eid prayer |
-| **Beneficiaries** | Poor and needy |
-| **For whom** | Self + dependents |
-
----
-
-## 📋 Practical Checklist
-
-| # | Action | ✓ |
-|---|--------|---|
-| 1 | Count household members | ☐ |
-| 2 | Calculate: number × 2.5 kg | ☐ |
-| 3 | Choose local staple food | ☐ |
-| 4 | Identify poor beneficiaries | ☐ |
-| 5 | Pay before Eid prayer | ☐ |
-
----
-
-## 📚 Sources
-
-1. Sahih Al-Bukhari, Hadith no. 1503
-2. Sahih Muslim, Hadith no. 984
-3. Sunan Abu Dawud, Hadith no. 1609
-4. Sunan Ibn Majah, Hadith no. 1827
-5. Al-Muwatta by Imam Malik
-6. Al-Mudawwana by Imam Malik
-7. Mukhtasar Khalil
-8. Ash-Sharh Al-Kabir by Ad-Dardir
+> **﴿ قَدْ أَفْلَحَ مَنْ تَزَكَّىٰ ﴾**
+> *"He has certainly succeeded who purifies himself"* — [Al-A'la: 14]
 `;
