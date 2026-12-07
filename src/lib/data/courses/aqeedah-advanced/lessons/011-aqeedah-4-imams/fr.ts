@@ -1,13 +1,15 @@
 /**
  * Leçon 011: La Croyance des Quatre Imams — Consensus et Méthode
  * عقيدة الأئمة الأربعة — الاتفاق والمنهج
+ * Version vérifiée (sources : Coran, Bukhari, Muslim ; Al-'Aqîda at-Tahâwiyya ; Sharh Usûl I'tiqâd Ahl as-Sunna ; Lum'at al-I'tiqâd ; Usûl as-Sunna)
  */
 
 const content = `
 # 📚 La Croyance des Quatre Imams — Consensus et Méthode
 
-> **« La meilleure génération est la mienne, puis celle qui la suit, puis celle qui la suit. »**
-> — Unanimement reconnu
+> **« خَيْرُ النَّاسِ قَرْنِي، ثُمَّ الَّذِينَ يَلُونَهُمْ، ثُمَّ الَّذِينَ يَلُونَهُمْ »**
+> *« Les meilleurs des gens sont ceux de ma génération, puis ceux qui les suivent, puis ceux qui les suivent. »*
+> — Al-Bukhari (2652), Muslim (2533)
 
 ---
 
@@ -15,18 +17,13 @@ const content = `
 
 ### Dans les fondements de la croyance
 
-| Question | Sa parole |
-|----------|-----------|
-| **Le Coran** | « Le Coran est la parole d'Allah, non créé » |
-| **Les Attributs** | « Allah ne se décrit que par ce dont Il S'est décrit » |
-| **L'Istiwâ'** | « Celui qui dit "je ne sais pas si mon Seigneur est au ciel ou sur terre" a mécru » |
-| **La foi** | « La foi est attestation de la langue et croyance du cœur » |
+At-Tahâwî a rédigé sa profession de foi « selon la doctrine des juristes Abû Hanîfa, Abû Yûsuf et Muhammad ibn al-Hasan » (Al-'Aqîda at-Tahâwiyya) :
 
-### Ses ouvrages sur la croyance
-
-- **Al-Fiqh al-Akbar**
-- **Al-Wasiyyah**
-- **Épître à 'Uthmân al-Battî**
+| Question | Ce qu'elle dit |
+|----------|----------------|
+| **Le Coran** | La parole d'Allah, non créée comme la parole des créatures |
+| **La Vision** | La vision d'Allah par les gens du Paradis est vraie, sans encerclement ni modalité |
+| **La foi** | La foi est l'attestation de la langue et l'adhésion du cœur |
 
 ---
 
@@ -36,16 +33,11 @@ const content = `
 
 | Question | Sa parole |
 |----------|-----------|
-| **L'Istiwâ'** | « L'Istiwâ' est connu, le comment est inconnu, y croire est obligatoire, questionner à son sujet est innovation » |
-| **Le Coran** | « Le Coran est la parole d'Allah, non créé » |
-| **Le destin** | « Il n'est pas interrogé sur ce qu'Il fait, mais eux seront interrogés » |
-| **Les Compagnons** | « Celui qui insulte les Compagnons n'a pas de part dans le butin » |
+| **L'Istiwâ'** | « L'istiwâ' n'est pas inconnu, le comment n'est pas concevable, y croire est obligatoire et questionner à son sujet est une innovation » (rapporté par al-Lâlikâ'î, Sharh Usûl I'tiqâd Ahl as-Sunna) |
 
 ### Sa méthode
 
-- S'attacher à la pratique des gens de Médine
-- Blâmer la théologie dialectique et les débats
-- Glorifier la Sunnah
+- S'attacher à la pratique des gens de Médine : « la chose sur laquelle on s'accorde chez nous », formule qui revient tout au long d'Al-Muwatta'
 
 ---
 
@@ -55,10 +47,7 @@ const content = `
 
 | Question | Sa parole |
 |----------|-----------|
-| **Le Coran** | « Celui qui dit que le Coran est créé est mécréant » |
-| **Les Attributs** | « J'ai cru en Allah et en ce qui vient d'Allah selon ce qu'Allah a voulu » |
-| **Le destin** | « Si Allah veut, parmi les gens de la Sunnah » |
-| **Le Kalâm** | « Mon jugement sur les gens du Kalâm est qu'ils soient frappés avec des palmes et promenés parmi les clans » |
+| **Les Attributs** | « J'ai cru en Allah et en ce qui vient d'Allah selon ce qu'Allah a voulu, et j'ai cru au Messager d'Allah et en ce qui vient du Messager d'Allah selon ce que le Messager d'Allah a voulu » (rapporté par Ibn Qudâma, Lum'at al-I'tiqâd) |
 
 ### Ses ouvrages
 
@@ -71,53 +60,32 @@ const content = `
 
 ### Dans les fondements de la croyance
 
-| Question | Sa parole |
-|----------|-----------|
-| **Le Coran** | A tenu ferme pendant l'épreuve sur le fait que le Coran est la parole d'Allah non créée |
-| **Les Attributs** | « Nous y croyons et n'en rejetons rien » |
-| **La foi** | « Parole et action, augmente et diminue » |
-| **Les Compagnons** | « Le meilleur de cette communauté après son Prophète est Abû Bakr, puis 'Umar, puis 'Uthmân, puis 'Alî » |
+| Question | Sa parole (Usûl as-Sunna) |
+|----------|---------------------------|
+| **Le Coran** | « Le Coran est la parole d'Allah, et il n'est pas créé » |
+| **La foi** | « La foi est parole et action, elle augmente et diminue » |
+| **Les Compagnons** | « Le meilleur de cette communauté après son Prophète est Abû Bakr, puis 'Umar, puis 'Uthmân » ; Ibn 'Umar : « Au temps du Prophète ﷺ, nous placions Abû Bakr en premier, puis 'Umar, puis 'Uthmân » (Al-Bukhari 3655) |
 
 ### L'Épreuve (Al-Mihnah)
 
-- A enduré le supplice sur la question de la création du Coran
-- A refusé la doctrine des Mu'tazilah
-- Surnommé **l'Imam d'Ahl as-Sunnah**
+- Il fut emprisonné et frappé pour avoir refusé de dire que le Coran est créé (Adh-Dhahabî, Siyar A'lâm an-Nubalâ')
 
 ---
 
-## ⚖️ Leur Consensus en Croyance
+## ⚖️ Les Fondements Communs et leurs Preuves
 
-### Les questions sur lesquelles ils sont unanimes
-
-| Question | Consensus |
-|----------|-----------|
-| **Le Tawhid** | Affirmation des Noms et Attributs |
-| **Le Coran** | Non créé |
-| **La Vision** | Voir Allah le Jour de la Résurrection est vrai |
-| **Le Destin** | Croire au destin, bon et mauvais |
-| **Les Compagnons** | Les honorer et agréer |
-| **L'Innovation** | Blâmer le Kalâm et les débats en religion |
-| **La foi** | Parole et action (avec différence dans les détails) |
-
----
-
-## 🚫 Ce qu'ils n'ont pas adopté
-
-| Fausse croyance | Leur position |
-|-----------------|---------------|
-| **Le Coran créé** | Unanimes sur la mécréance de celui qui le dit |
-| **Nier les Attributs** | Ont affirmé les Attributs |
-| **La vision d'Allah est impossible** | Ont affirmé la Vision |
-| **Le Kalâm et la philosophie** | Les ont blâmés |
-| **L'excès envers 'Alî** | L'ont réprouvé |
+| Question | Preuve |
+|----------|--------|
+| **La Vision** | « Vous verrez votre Seigneur comme vous voyez cette lune » (Al-Bukhari 554) |
+| **Le Destin** | « … et que tu croies au destin, son bien et son mal » (Muslim 8) |
+| **Les Compagnons** | « N'insultez pas mes Compagnons » (Al-Bukhari 3673) |
 
 ---
 ## 🎯 Cas Contemporains
 
-### ⚔️ Cas 1: Débat entre Salafis et Ash'aris sur les forums
+### ⚔️ Cas 1: Débats houleux sur les forums
 
-> **Situation:** Des discussions houlés sur les forums entre partisans du salafisme et de l'ash'arisme, chacun accusant l'autre d'égarement.
+> **Situation:** Des discussions houleuses sur les forums entre partisans d'écoles de croyance différentes, chacun accusant l'autre d'égarement.
 
 **❓ Comment gérer ces désaccords?**
 
@@ -128,108 +96,41 @@ const content = `
 
 | Critère | Application |
 |---------|-------------|
-| Les quatre imams | Tous sur la voie du Salaf |
-| But du débat | Atteindre la vérité, non vaincre |
-| Méthode | Avec science et sagesse |
-| Éviter | Accusations mutuelles et division |
+| L'union | ﴿ وَاعْتَصِمُوا بِحَبْلِ اللَّهِ جَمِيعًا وَلَا تَفَرَّقُوا ﴾ (Âl 'Imrân : 103) |
+| Les disputes | ﴿ وَلَا تَنَازَعُوا فَتَفْشَلُوا وَتَذْهَبَ رِيحُكُمْ ﴾ (Al-Anfâl : 46) |
+| La méthode | ﴿ وَجَادِلْهُم بِالَّتِي هِيَ أَحْسَنُ ﴾ (An-Nahl : 125) |
 
-> 💡 **Règle:** Le débat doit être scientifique et respectueux. Les quatre imams n'auraient pas approuvé les disputes sectaires.
+> 💡 **Règle:** Discuter de la meilleure manière (An-Nahl : 125), sans se disputer ni se diviser (Al-Anfâl : 46).
 
 </details>
 
 ---
 
-### 📚 Cas 2: Étudiant qui change de madhab en croyance
+### 📚 Cas 2: Étudiant qui change d'école en croyance
 
-> **Situation:** Un étudiant en sciences islamiques, après des lectures, décide de quitter l'ash'arisme pour le salafisme, causant des tensions familiales.
+> **Situation:** Un étudiant en sciences islamiques, après des lectures, change d'école de croyance, ce qui crée des tensions familiales.
 
 **❓ Comment gérer ce changement?**
 
 <details>
 <summary>📜 Voir la réponse</summary>
 
-**📖 Analyse:**
-
-| Critère | Application |
-|---------|-------------|
-| Liberté de recherche | Droit de chercher la vérité |
-| Sagesse | Présenter avec douceur |
-| Liens familiaux | À préserver absolument |
-| Patience | Changement progressif |
-
-> 💡 **Règle:** Chercher la vérité est louable, mais la sagesse dans la présentation et le maintien des liens familiaux sont obligatoires.
+> 💡 **Règle:** Même envers des parents qui appellent au shirk : ﴿ وَصَاحِبْهُمَا فِي الدُّنْيَا مَعْرُوفًا ﴾ (Luqmân : 15). Le lien et le bon comportement sont maintenus.
 
 </details>
 
 ---
 
-### 🎓 Cas 3: Université qui enseigne une seule école de aqeedah
+### 🤝 Cas 3: Imam qui refuse de prier derrière un autre
 
-> **Situation:** Une université islamique n'enseigne que l'école ash'arite sans mentionner l'approche athérite ou vice versa.
+> **Situation:** Un imam refuse de prier derrière un autre imam qui suit une autre école de croyance.
 
-**❓ Cette approche exclusive est-elle correcte?**
-
-<details>
-<summary>📜 Voir la réponse</summary>
-
-**📖 Analyse:**
-
-| Critère | Application |
-|---------|-------------|
-| Éducation complète | Connaître les différentes approches |
-| Unité des quatre imams | Tous suivaient le Salaf |
-| Formation du savant | Doit connaître les avis |
-| Objectivité | Présenter les preuves |
-
-> 💡 **Règle:** L'étudiant devrait connaître les différentes approches pour comprendre l'accord des quatre imams sur les fondements.
-
-</details>
-
----
-
-### 🤝 Cas 4: Imam qui refuse de prier derrière un Mâturîdite
-
-> **Situation:** Un imam refuse de prier derrière un autre imam car celui-ci est mâturîdite.
-
-**❓ Ce refus est-il justifié?**
+**❓ Que dit la Sunna ?**
 
 <details>
 <summary>📜 Voir la réponse</summary>
 
-**📖 Analyse:**
-
-| Critère | Application |
-|---------|-------------|
-| Les quatre imams | Priaient les uns derrière les autres malgré les différences |
-| Unité des musulmans | Priorité |
-| Conditions de la prière | L'imam est musulman |
-| Sectarisme | À éviter absolument |
-
-> 💡 **Règle:** On prie derrière tout imam musulman. Les quatre imams, malgré leurs différences, priaient ensemble.
-
-</details>
-
----
-
-### 📖 Cas 5: Lire des livres de kalam - permis ou interdit?
-
-> **Situation:** Un étudiant se demande s'il peut lire des livres de kalâm (théologie spéculative) pour comprendre les débats.
-
-**❓ Est-il permis d'étudier le kalâm?**
-
-<details>
-<summary>📜 Voir la réponse</summary>
-
-**📖 Analyse:**
-
-| Critère | Application |
-|---------|-------------|
-| Position des quatre imams | Ont blâmé le kalâm |
-| Niveau de l'étudiant | Le débutant s'en écarte |
-| Objectif | Si pour réfuter avec science |
-| Accompagnement | Avec un savant guide |
-
-> 💡 **Règle:** Le kalâm est à éviter pour le commun. L'étudiant avancé peut l'étudier pour réfuter, avec accompagnement.
+> 💡 **Règle:** Le Prophète ﷺ a dit des imams : « Ils prient pour vous : s'ils ont raison, c'est pour vous ; s'ils se trompent, c'est pour vous et contre eux » (Al-Bukhari 694).
 
 </details>
 
@@ -237,24 +138,14 @@ const content = `
 
 ## 💭 Réflexion
 
-> *« Les quatre imams sont unanimes sur les fondements de la croyance. Leur héritage est l'unité, non la division. »*
-
-— Enseignement des savants
+> *« Les meilleurs des gens sont ceux de ma génération, puis ceux qui les suivent, puis ceux qui les suivent. » (Al-Bukhari 2652)*
 
 ---
 ## ❓ Questions Fréquentes
 
-### Q1 : Les quatre Imams ont-ils divergé en croyance ?
+### Q1 : Les écoles ash'arite et mâturîdite existaient-elles au temps des quatre Imams ?
 
-**Réponse** : Non, ils sont unanimes dans les fondements de la croyance. Leur divergence juridique ne touche pas la croyance.
-
-### Q2 : Quelle est leur position sur les Ash'arites et Mâturîdites ?
-
-**Réponse** : Ces écoles sont venues après eux. Les quatre Imams sont sur la voie des Salaf dans l'affirmation des Attributs.
-
-### Q3 : Pourquoi certains Ash'arites sont-ils rattachés à Ash-Shâfi'î et Mâlik ?
-
-**Réponse** : C'est une erreur historique. Al-Ash'arî lui-même est revenu à la voie des Salaf à la fin de sa vie.
+**Réponse** : Non : al-Ash'arî est mort en 324 H et al-Mâturîdî en 333 H, après les quatre imams.
 
 ---
 
@@ -262,9 +153,13 @@ const content = `
 
 | Ouvrage | Auteur |
 |---------|--------|
-| I'tiqâd al-A'immah al-Arba'ah | Muhammad al-Khamîs |
-| Sharh Usûl I'tiqâd Ahl as-Sunnah | Al-Lâlikâ'î |
-| Al-Ibânah | Abû al-Hasan al-Ash'arî |
+| Le Coran | — |
+| Sahîh al-Bukhârî, Sahîh Muslim | — |
+| Al-'Aqîda at-Tahâwiyya | At-Tahâwî |
+| Sharh Usûl I'tiqâd Ahl as-Sunna | Al-Lâlikâ'î |
+| Lum'at al-I'tiqâd | Ibn Qudâmah |
+| Usûl as-Sunna | Ahmad ibn Hanbal |
+| Siyar A'lâm an-Nubalâ' | Adh-Dhahabî |
 
 ---
 

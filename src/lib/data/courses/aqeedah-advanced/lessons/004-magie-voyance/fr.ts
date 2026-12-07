@@ -1,13 +1,14 @@
 /**
  * Leçon 004: La Magie et la Voyance — Jugement et Dangers
  * السحر والكهانة — حكمهما وخطرهما
+ * Version vérifiée (sources : Coran, Bukhari, Muslim, Abu Dawud, Tirmidhi)
  */
 
 const content = `
 # 🔮 La Magie et la Voyance — Jugement et Dangers
 
 > **﴿ وَاتَّبَعُوا مَا تَتْلُو الشَّيَاطِينُ عَلَىٰ مُلْكِ سُلَيْمَانَ ﴾**
-> *« Et ils ont suivi ce que les diables racontent sur le règne de Sulayman. »*
+> *« Et ils suivirent ce que les diables racontent contre le règne de Sulayman. »*
 > — [Al-Baqarah : 102]
 
 ---
@@ -17,82 +18,43 @@ const content = `
 ### Sens linguistique
 **As-Sihr (السحر)** : ce dont la cause est cachée et subtile.
 
-### Sens terminologique
-| Type | Définition |
-|------|------------|
-| **Magie réelle** | Incantations, formules et nœuds affectant les cœurs et corps par la permission d'Allah |
-| **Magie illusoire** | Faire croire au spectateur ce qui n'est pas réel |
+### Réalité de la magie
+| Aspect | Preuve |
+|--------|--------|
+| **Un effet réel, par la permission d'Allah** | ﴿ وَمَا هُم بِضَارِّينَ بِهِ مِنْ أَحَدٍ إِلَّا بِإِذْنِ اللَّهِ ﴾ (Al-Baqarah : 102) ; le Prophète ﷺ fut ensorcelé par Labîd ibn al-A'sam, au point qu'il lui semblait avoir fait une chose qu'il n'avait pas faite (Al-Bukhari 5763) |
+| **Une part d'illusion** | Les cordes des magiciens de Pharaon : ﴿ يُخَيَّلُ إِلَيْهِ مِن سِحْرِهِمْ أَنَّهَا تَسْعَىٰ ﴾ (Tâ-Hâ : 66) |
 
 ---
 
-## 📋 Types de Magie
-
-### 1. Magie de séparation
+## 📋 Effet de la Magie
 
 | Description | Preuve |
 |-------------|--------|
-| **Séparation entre époux** | ﴿ فَيَتَعَلَّمُونَ مِنْهُمَا مَا يُفَرِّقُونَ بِهِ بَيْنَ الْمَرْءِ وَزَوْجِهِ ﴾ |
-| **Séparation entre proches** | Détruire les relations |
-
-### 2. Magie d'amour (At-Tiwalah)
-
-| Description | Danger |
-|-------------|--------|
-| **Forcer une personne à en aimer une autre** | Association à Allah |
-| **At-Tiwalah et At-Tawalah** | Font partie du Shirk |
-
-### 3. Magie du blocage
-
-| Type | Exemple |
-|------|---------|
-| **Bloquer l'homme de sa femme** | L'empêcher des rapports |
-| **Bloquer la femme** | L'empêcher de jouir |
-
-### 4. Magie de folie et maladie
-
-| Type | Effet |
-|------|-------|
-| **L'épilepsie** | Possession par les djinns |
-| **Les maladies** | Causer des douleurs physiques |
+| **Séparation entre époux** | ﴿ فَيَتَعَلَّمُونَ مِنْهُمَا مَا يُفَرِّقُونَ بِهِ بَيْنَ الْمَرْءِ وَزَوْجِهِ ﴾ (Al-Baqarah : 102) |
 
 ---
 
 ## ⚖️ Jugement de la Magie
 
-### Jugement de l'apprendre et l'enseigner
-
 | Jugement | Preuve |
 |----------|--------|
-| **Mécréance** | ﴿ وَمَا يُعَلِّمَانِ مِنْ أَحَدٍ حَتَّىٰ يَقُولَا إِنَّمَا نَحْنُ فِتْنَةٌ فَلَا تَكْفُرْ ﴾ |
-| **Péché majeur** | « Évitez les sept destructeurs... et la magie » |
-
-### Jugement du magicien
-
-| École | Jugement |
-|-------|----------|
-| **La majorité** | Le magicien est exécuté |
-| **Divergence** | Lui demande-t-on de se repentir ou non ? |
+| **Mécréance** | ﴿ وَمَا يُعَلِّمَانِ مِنْ أَحَدٍ حَتَّىٰ يَقُولَا إِنَّمَا نَحْنُ فِتْنَةٌ فَلَا تَكْفُرْ ﴾ (Al-Baqarah : 102) |
+| **L'un des sept péchés destructeurs** | « Évitez les sept péchés destructeurs » : parmi eux, l'association et la magie (Al-Bukhari 2766, Muslim 89) |
 
 ---
 
 ## 🔮 La Voyance et la Divination
 
-### Leurs définitions
+### D'où le devin tire ses nouvelles
 
-| Terme | Définition |
-|-------|------------|
-| **Le devin (Kâhin)** | Celui qui informe de l'invisible par ce que lui souffle le diable |
-| **Le voyant ('Arrâf)** | Celui qui prétend connaître les objets perdus et les vols |
+> Interrogé sur les devins, le Prophète ﷺ dit : **« Cette parole de vérité, le djinn la dérobe et la jette dans l'oreille de son allié, et ils y mêlent cent mensonges. »** (Al-Bukhari 5762)
 
 ### Jugement de consulter les devins
 
-| Jugement | Preuve |
-|----------|--------|
-| **Simple question** | Sa prière n'est pas acceptée 40 jours |
-| **Le croire** | Mécréance en ce qui a été révélé à Muhammad ﷺ |
-
-> **« Celui qui va chez un voyant ou un devin et le croit en ce qu'il dit a mécru en ce qui a été révélé à Muhammad. »**
-> — Ahmad, authentifié par Al-Albani
+| Point | Preuve |
+|-------|--------|
+| **L'invisible appartient à Allah** | ﴿ قُل لَّا يَعْلَمُ مَن فِي السَّمَاوَاتِ وَالْأَرْضِ الْغَيْبَ إِلَّا اللَّهُ ﴾ (An-Naml : 65) |
+| **Simple question** | « Quiconque va voir un devin et l'interroge sur quelque chose, sa prière n'est pas acceptée pendant quarante nuits » (Muslim 2230) |
 
 ---
 
@@ -100,20 +62,19 @@ const content = `
 
 ### Prévention contre la magie
 
-| Méthode | Détail |
+| Méthode | Preuve |
 |---------|--------|
-| **Préserver les invocations** | Adhkâr du matin et du soir |
-| **Lire les Sourates protectrices** | Al-Falaq, An-Nâs et Ayat al-Kursi |
-| **S'en remettre à Allah** | ﴿ وَمَن يَتَوَكَّلْ عَلَى اللَّهِ فَهُوَ حَسْبُهُ ﴾ |
-| **Éviter les péchés** | Ils affaiblissent la protection |
+| **Al-Ikhlâs, Al-Falaq et An-Nâs** | Trois fois le soir et le matin : « elles te suffiront contre toute chose » (Abu Dawud 5082, At-Tirmidhi 3575) |
+| **Ayat al-Kursi au coucher** | Un gardien d'Allah reste auprès de lui jusqu'au matin (Al-Bukhari 2311) |
+| **« A'ûdhu bi-kalimâti Llâhi t-tâmmâti min sharri mâ khalaq »** | Rien ne lui nuira tant qu'il est à cette halte (Muslim 2708) |
+| **S'en remettre à Allah** | ﴿ وَمَن يَتَوَكَّلْ عَلَى اللَّهِ فَهُوَ حَسْبُهُ ﴾ (At-Talâq : 3) |
 
 ### Traitement de la magie
 
-| Méthode | Jugement |
-|---------|----------|
-| **La Ruqyah légitime** | Recommandée |
-| **Extraire et annuler la magie** | Permis |
-| **An-Nushrah (annuler la magie par la magie)** | Interdit |
+| Méthode | Preuve |
+|---------|--------|
+| **La Ruqyah légitime** | « Il n'y a pas de mal aux ruqyas tant qu'il n'y a pas de shirk » (Muslim 2200) |
+| **An-Nushrah** | Interrogé sur la nushra, le Prophète ﷺ dit : « C'est une œuvre du diable » (Abu Dawud 3868) |
 
 ---
 
@@ -132,11 +93,10 @@ const content = `
 
 | Critère | Application |
 |---------|-------------|
-| Nature | Voyance sous forme numérique |
-| Même si c'est "pour jouer" | Interdit, ouvre la porte au shirk |
-| Conséquence | Prière non acceptée 40 jours (si on consulte) |
+| Interroger un devin | Prière non acceptée quarante nuits (Muslim 2230) |
+| L'astrologie | « Quiconque acquiert une science des étoiles acquiert une branche de la magie » (Abu Dawud 3905) |
 
-> 💡 **Règle:** Le support change (papier → application) mais le jugement reste le même. La voyance est interdite sous toutes ses formes.
+> 💡 **Règle:** Le hadith vise celui qui interroge, même sans y croire (Muslim 2230) ; le support ne change rien.
 
 </details>
 
@@ -155,11 +115,10 @@ const content = `
 
 | Critère | Application |
 |---------|-------------|
-| Utiliser les djinns | Forme de magie et sorcellerie |
-| Prétention de djinns "musulmans" | Ruse des charlatans |
-| La vraie ruqyah | Coran + invocations prophétiques uniquement |
+| Chercher refuge auprès des djinns | ﴿ وَأَنَّهُ كَانَ رِجَالٌ مِّنَ الْإِنسِ يَعُوذُونَ بِرِجَالٍ مِّنَ الْجِنِّ فَزَادُوهُمْ رَهَقًا ﴾ (Al-Jinn : 6) |
+| La ruqyah permise | Celle où il n'y a pas de shirk (Muslim 2200) |
 
-> 💡 **Règle:** Quiconque prétend utiliser des djinns pour guérir est soit un menteur soit un sorcier. La ruqyah légitime n'utilise que le Coran et la Sunnah.
+> 💡 **Règle:** On cherche refuge auprès d'Allah, pas auprès des djinns (Al-Jinn : 6).
 
 </details>
 
@@ -167,7 +126,7 @@ const content = `
 
 ### 🔑 Cas 3: Payer pour un "désenvoûtement"
 
-> **Situation:** Après des problèmes répétés, la famille de Khaled paie 500€ à quelqu'un pour "lever le mauvais sort" de leur maison.
+> **Situation:** Après des problèmes répétés, la famille de Khaled paie quelqu'un pour "lever le mauvais sort" de leur maison.
 
 **❓ Payer pour le désenvoûtement est-il permis ?**
 
@@ -178,57 +137,10 @@ const content = `
 
 | Critère | Application |
 |---------|-------------|
-| Si c'est un sorcier | Interdit absolument |
-| Si c'est un râqi légitime | Permis de rémunérer le travail |
-| Signes du charlatan | Demande d'objets personnels, écrit des talismans, isolé avec les femmes |
+| Si c'est un devin ou un magicien | Interdit d'aller le voir (Muslim 2230) ; la nushra est une œuvre du diable (Abu Dawud 3868) |
+| Si c'est une ruqyah par le Coran | « Ce qui mérite le plus qu'on en prenne un salaire, c'est le Livre d'Allah » (Al-Bukhari 5737) |
 
-> 💡 **Règle:** Distinguer le râqi légitime (Coran, invocations claires) du charlatan (rituels obscurs, demandes bizarres). Aller chez le sorcier est interdit même pour défaire la magie.
-
-</details>
-
----
-
-### 📖 Cas 4: Lire la ruqyah sur YouTube
-
-> **Situation:** Asmaa écoute des vidéos de ruqyah sur YouTube pour se soigner d'un mal qu'elle ressent.
-
-**❓ La ruqyah via YouTube est-elle efficace et permise ?**
-
-<details>
-<summary>📜 Voir la réponse</summary>
-
-**📖 Analyse:**
-
-| Critère | Application |
-|---------|-------------|
-| Légalité | Permis, le Coran bénit qui l'écoute |
-| Efficacité | Moins efficace que la ruqyah directe |
-| Le mieux | Se lire la ruqyah soi-même ou avoir un râqi présent |
-
-> 💡 **Règle:** Écouter le Coran est toujours bénéfique. Mais la ruqyah idéale est celle lue directement avec intention et souffle.
-
-</details>
-
----
-
-### 🌿 Cas 5: Médecines "spirituelles" avec invocations païennes
-
-> **Situation:** Un herboriste vend des produits "énergisés" avec des mantras et invocations de "l'énergie universelle".
-
-**❓ Utiliser ces produits est-il permis ?**
-
-<details>
-<summary>📜 Voir la réponse</summary>
-
-**📖 Analyse:**
-
-| Critère | Application |
-|---------|-------------|
-| Mantras et "énergie" | Concepts païens (hindouisme, bouddhisme) |
-| Même si le produit est naturel | L'invocation païenne l'entache |
-| Alternative | Produits naturels + ruqyah avec le Coran |
-
-> 💡 **Règle:** Se soigner avec les causes permises et la ruqyah légitime. Éviter tout ce qui a été "béni" par des rituels non-islamiques.
+> 💡 **Règle:** La rémunération d'une ruqyah par le Coran est permise (Al-Bukhari 5737) ; aller chez le magicien ne l'est pas.
 
 </details>
 
@@ -236,9 +148,7 @@ const content = `
 
 ## 💭 Réflexion
 
-> *« La magie et la voyance sont des portes vers le shirk et la perdition. Le croyant met sa confiance en Allah et se soigne avec le Coran et les causes permises. »*
-
-— Enseignement des savants
+> *« Ils ne sont capables de nuire à personne qu'avec la permission d'Allah. » (Al-Baqarah : 102)*
 
 ---
 
@@ -246,15 +156,15 @@ const content = `
 
 ### Q1 : La magie est-elle réalité ou illusion ?
 
-**Réponse** : La magie comprend ce qui est réel et affecte les corps, et ce qui est illusoire comme la magie des magiciens de Pharaon.
+**Réponse** : Les deux existent : le Prophète ﷺ fut atteint par la magie (Al-Bukhari 5763), et la magie des magiciens de Pharaon était une illusion (Tâ-Hâ : 66).
 
 ### Q2 : Quel est le jugement de lire les horoscopes ?
 
-**Réponse** : Interdit, car c'est prétendre connaître l'invisible, ce qui relève de la voyance.
+**Réponse** : « Quiconque acquiert une science des étoiles acquiert une branche de la magie » (Abu Dawud 3905).
 
 ### Q3 : Peut-on aller chez un magicien pour défaire la magie ?
 
-**Réponse** : **Non**, on traite par la Ruqyah légitime et l'extraction de la magie.
+**Réponse** : **Non** : la nushra est une œuvre du diable (Abu Dawud 3868) ; on traite par la ruqyah sans shirk (Muslim 2200).
 
 ---
 
@@ -262,9 +172,9 @@ const content = `
 
 | Ouvrage | Auteur |
 |---------|--------|
-| Kitâb at-Tawhîd | Muhammad ibn Abd al-Wahhab |
-| Ighâthat al-Lahfân | Ibn al-Qayyim |
-| As-Sârim al-Battâr | Wahîd Abd as-Salâm |
+| Le Coran | — |
+| Sahîh al-Bukhârî, Sahîh Muslim | — |
+| Sunan Abî Dâwûd, Jâmi' at-Tirmidhî | — |
 
 ---
 

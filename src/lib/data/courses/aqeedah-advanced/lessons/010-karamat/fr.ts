@@ -1,6 +1,7 @@
 /**
  * Leçon 010: Les Karamât — Réalité et Règles
  * الكرامات — حقيقتها وضوابطها
+ * Version vérifiée (sources : Coran, Bukhari, Muslim, Abu Dawud, Tirmidhi ; Al-'Aqîda al-Wâsitiyya)
  */
 
 const content = `
@@ -20,19 +21,8 @@ const content = `
 ### Sens terminologique
 | Terme | Définition |
 |-------|------------|
-| **La Karâmah** | Événement extraordinaire qu'Allah fait advenir par la main d'un saint qui n'est pas prophète |
-| **Le Walî (saint)** | Tout croyant pieux : ﴿ الَّذِينَ آمَنُوا وَكَانُوا يَتَّقُونَ ﴾ |
-
----
-
-## ⚡ Différence entre Karâmah et Miracle
-
-| Karâmah | Miracle (Mu'jizah) |
-|---------|---------------------|
-| Pour les saints | Pour les prophètes |
-| Sans défi | Avec défi |
-| N'exige pas la foi en son auteur | Exige la foi au prophète |
-| Peut être cachée | Manifestée aux gens |
+| **La Karâmah** | Ibn Taymiyya : ce qu'Allah fait advenir d'extraordinaire par la main de Ses alliés (Al-'Aqîda al-Wâsitiyya) |
+| **Le Walî (allié d'Allah)** | ﴿ الَّذِينَ آمَنُوا وَكَانُوا يَتَّقُونَ ﴾ (Yûnus : 63) |
 
 ---
 
@@ -40,41 +30,29 @@ const content = `
 
 ### L'affirmation
 
+Ibn Taymiyya compte parmi les fondements d'Ahl as-Sunnah le fait de croire aux karâmât des alliés d'Allah (Al-'Aqîda al-Wâsitiyya).
+
 | Preuve | Signification |
 |--------|---------------|
-| L'histoire de Maryam عليها السلام | ﴿ كُلَّمَا دَخَلَ عَلَيْهَا زَكَرِيَّا الْمِحْرَابَ وَجَدَ عِندَهَا رِزْقًا ﴾ |
-| L'histoire des gens de la caverne | Leur sommeil de trois cents ans |
-| L'histoire de celui qui avait une science du Livre | ﴿ أَنَا آتِيكَ بِهِ قَبْلَ أَن يَرْتَدَّ إِلَيْكَ طَرْفُكَ ﴾ |
+| L'histoire de Maryam عليها السلام | ﴿ كُلَّمَا دَخَلَ عَلَيْهَا زَكَرِيَّا الْمِحْرَابَ وَجَدَ عِندَهَا رِزْقًا ﴾ (Âl 'Imrân : 37) |
+| L'histoire des gens de la caverne | ﴿ وَلَبِثُوا فِي كَهْفِهِمْ ثَلَاثَ مِائَةٍ سِنِينَ وَازْدَادُوا تِسْعًا ﴾ (Al-Kahf : 25) |
+| L'histoire de celui qui avait une science du Livre | ﴿ أَنَا آتِيكَ بِهِ قَبْلَ أَن يَرْتَدَّ إِلَيْكَ طَرْفُكَ ﴾ (An-Naml : 40) |
 
-### De la Sunnah et des récits
+### De la Sunnah
 
-| Événement | Compagnon |
-|-----------|-----------|
-| Le bâton qui s'illumine | Usayd ibn Hudayr et 'Abbâd ibn Bishr |
-| Entendre la nourriture glorifier Allah | Les Compagnons du Prophète ﷺ |
-| S'adresser à Sâriyah depuis le minbar | 'Umar رضي الله عنه |
+| Événement | Source |
+|-----------|--------|
+| Usayd ibn Hudayr et 'Abbâd ibn Bishr quittèrent le Prophète ﷺ par une nuit noire, et une lumière les précéda | Al-Bukhari 3805 |
+| Khubayb, captif enchaîné à La Mecque, mangeait une grappe de raisin alors qu'il n'y avait aucun fruit à La Mecque : « une subsistance qu'Allah lui accordait » | Al-Bukhari 3045 |
 
 ---
 
-## 📋 Règles des Karâmât
+## 📋 Ce qui n'est pas une Karâmah
 
-### Critères de leur authenticité
-
-| Critère | Explication |
-|---------|-------------|
-| **Conformité à la Loi** | Ne contredit pas le Coran et la Sunnah |
-| **Véracité de son auteur** | Qu'il soit un vrai saint |
-| **Pas de prétention** | La Karâmah n'est pas demandée ni un sujet de fierté |
-| **Pas de contradiction avec la raison saine** | Pas rationnellement impossible |
-
-### Ce qui n'est pas une Karâmah
-
-| Chose | Raison |
+| Chose | Preuve |
 |-------|--------|
-| **Prodiges des pervers** | C'est de l'Istidrâj (épreuve) |
-| **Prodiges des devins** | Viennent des démons |
-| **Actes des magiciens** | Shirk et mécréance |
-| **Tours et illusions** | Pas vraiment extraordinaires |
+| **Les nouvelles des devins** | Le djinn dérobe une parole et ils y mêlent cent mensonges (Al-Bukhari 5762) |
+| **Les faveurs accordées à ceux qui démentent** | ﴿ سَنَسْتَدْرِجُهُم مِّنْ حَيْثُ لَا يَعْلَمُونَ ﴾ (Al-A'râf : 182) |
 
 ---
 
@@ -82,29 +60,18 @@ const content = `
 
 ### Formes d'excès
 
-| Forme | Danger |
+| Forme | Preuve |
 |-------|--------|
-| **Croire que les saints disposent de l'univers** | Shirk dans la Seigneurie |
-| **Demander secours aux saints** | Shirk majeur |
-| **Adorer les tombes** | Parmi les plus grands Shirk |
-| **Sanctifier les saints** | Excès menant au Shirk |
+| **Demander secours aux saints** | ﴿ فَلَا تَدْعُوا مَعَ اللَّهِ أَحَدًا ﴾ (Al-Jinn : 18) |
+| **Faire des tombes des lieux de prière** | « Malédiction d'Allah sur les Juifs et les Chrétiens : ils ont pris les tombes de leurs prophètes pour lieux de prière » (Al-Bukhari 435) |
 
-### Position des soufis déviants
+### Fausses croyances
 
 | Fausse croyance | Réfutation |
 |-----------------|------------|
-| Le saint connaît l'invisible | ﴿ قُل لَّا يَعْلَمُ مَن فِي السَّمَاوَاتِ وَالْأَرْضِ الْغَيْبَ إِلَّا اللَّهُ ﴾ |
-| Le saint dispose de l'univers | ﴿ قُلْ مَن يَرْزُقُكُم مِّنَ السَّمَاءِ وَالْأَرْضِ ﴾ |
-| Le saint n'est pas jugé | Tous sont sous la Loi d'Allah |
-
----
-
-## 🔍 Position des Mu'tazilah
-
-| Position | Réfutation |
-|----------|------------|
-| Nier les Karâmât | Contredit les textes explicites |
-| Les limiter aux prophètes | Les versets les attestent pour les non-prophètes |
+| Le saint connaît l'invisible | ﴿ قُل لَّا يَعْلَمُ مَن فِي السَّمَاوَاتِ وَالْأَرْضِ الْغَيْبَ إِلَّا اللَّهُ ﴾ (An-Naml : 65) |
+| Le saint dispose de l'univers | ﴿ قُلْ مَن يَرْزُقُكُم مِّنَ السَّمَاءِ وَالْأَرْضِ ﴾ (Yûnus : 31) |
+| Le saint n'est plus tenu par la Loi | ﴿ وَاعْبُدْ رَبَّكَ حَتَّىٰ يَأْتِيَكَ الْيَقِينُ ﴾ (Al-Hijr : 99) |
 
 ---
 
@@ -123,12 +90,10 @@ const content = `
 
 | Critère | Application |
 |---------|-------------|
-| Connaissance du futur | Réservée à Allah seul |
-| Prétention régulière | Le saint ne prétend pas la karâmah |
-| Istidrâj | Peut être un leurre d'Allah |
-| Vérification | Contraire aux fondements de la croyance |
+| Connaissance du futur | ﴿ عَالِمُ الْغَيْبِ فَلَا يُظْهِرُ عَلَىٰ غَيْبِهِ أَحَدًا ۝ إِلَّا مَنِ ارْتَضَىٰ مِن رَّسُولٍ ﴾ (Al-Jinn : 26-27) |
+| Les devins | Ils mêlent cent mensonges à une parole dérobée (Al-Bukhari 5762) |
 
-> 💡 **Règle:** Prétendre connaître le futur de manière régulière est contraire à la croyance. Le ghayb appartient à Allah seul.
+> 💡 **Règle:** L'invisible appartient à Allah seul (An-Naml : 65).
 
 </details>
 
@@ -147,12 +112,10 @@ const content = `
 
 | Critère | Application |
 |---------|-------------|
-| Source de guérison | Allah seul guérit |
-| Coïncidence | La guérison peut être naturelle |
-| Acte commis | Invoquer aux tombeaux est interdit |
-| Istidrâj | Peut être une épreuve |
+| Source de guérison | ﴿ وَإِذَا مَرِضْتُ فَهُوَ يَشْفِينِ ﴾ (Ash-Shu'arâ' : 80) |
+| Invoquer le mort | ﴿ إِن تَدْعُوهُمْ لَا يَسْمَعُوا دُعَاءَكُمْ ﴾ (Fâtir : 14) |
 
-> 💡 **Règle:** La guérison ne prouve pas la sainteté. L'acte d'invoquer aux tombeaux reste interdit quel que soit le résultat.
+> 💡 **Règle:** C'est Allah qui guérit ; un résultat ne rend pas licite l'invocation d'autre qu'Allah.
 
 </details>
 
@@ -167,16 +130,7 @@ const content = `
 <details>
 <summary>📜 Voir la réponse</summary>
 
-**📖 Analyse:**
-
-| Critère | Application |
-|---------|-------------|
-| Vérification | Souvent des montages ou coïncidences |
-| Besoin de preuves | L'Islam n'a pas besoin de ces "miracles" |
-| Croyance correcte | Ne pas fonder sa foi sur ces phénomènes |
-| Prudence | Éviter de partager sans vérification |
-
-> 💡 **Règle:** La foi se fonde sur le Coran et la Sunnah, non sur des vidéos douteuses. La prudence est de mise.
+> 💡 **Règle:** ﴿ إِن جَاءَكُمْ فَاسِقٌ بِنَبَإٍ فَتَبَيَّنُوا ﴾ (Al-Hujurât : 6) : vérifier avant de croire et de partager.
 
 </details>
 
@@ -186,7 +140,7 @@ const content = `
 
 > **Situation:** Un imam malade refuse de se soigner, affirmant qu'Allah lui accordera une karâmah de guérison s'il est vraiment pieux.
 
-**❓ Cette attitude est-elle conforme à la Sunnah?**
+**❓ Que dit la Sunna ?**
 
 <details>
 <summary>📜 Voir la réponse</summary>
@@ -195,12 +149,10 @@ const content = `
 
 | Critère | Application |
 |---------|-------------|
-| Ordre prophétique | "Soignez-vous, car Allah a créé le remède" |
-| Tawakkul | Prendre les causes puis s'en remettre à Allah |
-| Karâmah | Ne se demande pas, elle est accordée |
-| Prétention | S'attendre à une karâmah n'est pas correct |
+| Ordre prophétique | « Soignez-vous : Allah n'a pas créé de maladie sans lui créer un remède » (Abu Dawud 3855, At-Tirmidhi 2038) |
+| Le remède | « Quand le remède atteint la maladie, elle guérit par la permission d'Allah » (Muslim 2204) |
 
-> 💡 **Règle:** Se soigner est de la Sunnah. Refuser la médecine en attendant une karâmah est contraire au tawakkul correct.
+> 💡 **Règle:** Le Prophète ﷺ a ordonné de se soigner (Abu Dawud 3855).
 
 </details>
 
@@ -215,16 +167,7 @@ const content = `
 <details>
 <summary>📜 Voir la réponse</summary>
 
-**📖 Analyse:**
-
-| Critère | Application |
-|---------|-------------|
-| Source de la législation | Coran et Sunnah uniquement |
-| Rêves | Ne sont pas source de législation |
-| Vérification | Comparer au Coran et à la Sunnah |
-| Décision | Si conforme, permis; sinon, rejeté |
-
-> 💡 **Règle:** Les rêves ne légifèrent pas. On ne suit que ce qui est conforme au Coran et à la Sunnah.
+> 💡 **Règle:** ﴿ الْيَوْمَ أَكْمَلْتُ لَكُمْ دِينَكُمْ ﴾ (Al-Mâ'idah : 3) : la religion est complète ; on ne suit que ce qui est conforme au Coran et à la Sunnah.
 
 </details>
 
@@ -232,9 +175,7 @@ const content = `
 
 ## 💭 Réflexion
 
-> *« Le saint véritable est celui qui suit le Prophète ﷺ, non celui qui prétend des prodiges. »*
-
-— Enseignement des savants
+> *« En vérité, les alliés d'Allah seront à l'abri de toute crainte et ne seront point affligés : ceux qui croient et craignent Allah. » (Yûnus : 62-63)*
 
 ---
 
@@ -242,15 +183,15 @@ const content = `
 
 ### Q1 : Tout celui qui prétend la Karâmah est-il un saint ?
 
-**Réponse** : Non, le saint ne prétend pas la Karâmah. Celui qui la prétend peut être menteur ou en phase d'Istidrâj.
+**Réponse** : Non : ﴿ فَلَا تُزَكُّوا أَنفُسَكُمْ ۖ هُوَ أَعْلَمُ بِمَنِ اتَّقَىٰ ﴾ (An-Najm : 32).
 
-### Q2 : La Karâmah est-elle preuve de croyance correcte ?
+### Q2 : Un prodige est-il preuve de croyance correcte ?
 
-**Réponse** : Pas nécessairement, elle peut être Istidrâj. La mesure est la conformité au Coran et à la Sunnah.
+**Réponse** : Pas nécessairement : Allah peut laisser aller ceux qui démentent (Al-A'râf : 182). La mesure est la conformité au Coran et à la Sunnah.
 
-### Q3 : Peut-on demander la Karâmah ?
+### Q3 : Que faut-il rechercher ?
 
-**Réponse** : On ne la demande pas, car c'est une faveur d'Allah qu'Il donne à qui Il veut. Mieux vaut demander la droiture.
+**Réponse** : La droiture : « Dis : J'ai cru en Allah, puis sois droit » (Muslim 38).
 
 ---
 
@@ -258,9 +199,10 @@ const content = `
 
 | Ouvrage | Auteur |
 |---------|--------|
-| Al-Furqân bayna Awliyâ' ar-Rahmân wa Awliyâ' ash-Shaytân | Ibn Taymiyyah |
-| Sharh al-'Aqîdah at-Tahâwiyyah | Ibn Abî al-'Izz |
-| Awliyâ' Allâh bayna al-Mafhûm as-Sûfî wal-Manhaj as-Sunnî | Abd ar-Rahmân Dimashqiyyah |
+| Le Coran | — |
+| Sahîh al-Bukhârî, Sahîh Muslim | — |
+| Sunan Abî Dâwûd, Jâmi' at-Tirmidhî | — |
+| Al-'Aqîda al-Wâsitiyya | Ibn Taymiyyah |
 
 ---
 

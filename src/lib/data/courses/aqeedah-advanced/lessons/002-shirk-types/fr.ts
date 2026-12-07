@@ -1,6 +1,7 @@
 /**
  * Leçon 002: Le Shirk — Types et Causes
  * الشرك — أنواعه وأسبابه
+ * Version vérifiée (sources : Coran, Bukhari, Muslim, Tirmidhi, Abu Dawud)
  */
 
 const content = `
@@ -17,40 +18,23 @@ const content = `
 ### Sens linguistique
 **Shirk** : associer, donner un associé ou un partenaire à quelque chose.
 
-### Sens terminologique
-| Type | Définition |
-|------|------------|
-| **Shirk Akbar (majeur)** | Vouer une forme d'adoration à autre qu'Allah |
-| **Shirk Asghar (mineur)** | Ce qui mène au majeur ou est nommé shirk dans les textes |
+### Gravité
+| Point | Preuve |
+|-------|--------|
+| **La plus grande injustice** | ﴿ إِنَّ الشِّرْكَ لَظُلْمٌ عَظِيمٌ ﴾ (Luqmân : 13) |
+| **Non pardonné** | An-Nisâ' : 48 |
+| **Le Paradis interdit** | ﴿ إِنَّهُ مَن يُشْرِكْ بِاللَّهِ فَقَدْ حَرَّمَ اللَّهُ عَلَيْهِ الْجَنَّةَ ﴾ (Al-Mâ'idah : 72) |
 
 ---
 
-## ⚡ Types du Shirk Majeur
+## ⚡ Formes du Shirk Majeur
 
-### 1. Le Shirk dans la Seigneurie (Rubûbiyyah)
-
-| Type | Exemple |
-|------|---------|
-| **Shirk de négation** | Nier le Créateur (athéisme) |
-| **Shirk d'assimilation** | Assimiler le créé au Créateur |
-| **Shirk de l'associé** | Croire en un autre créateur avec Allah |
-
-### 2. Le Shirk dans la Divinité (Ulûhiyyah)
-
-| Forme | Exemple |
-|-------|---------|
-| **L'invocation d'autre qu'Allah** | Implorer les morts |
-| **L'immolation pour autre qu'Allah** | Le sacrifice aux saints |
-| **Le vœu pour autre qu'Allah** | Les vœux aux tombeaux |
-| **La prosternation pour autre qu'Allah** | Se prosterner devant les statues |
-
-### 3. Le Shirk dans les Noms et Attributs
-
-| Type | Exemple |
-|------|---------|
-| **La négation (Ta'tîl)** | Nier les attributs d'Allah |
-| **L'assimilation (Tamthîl)** | Assimiler les attributs d'Allah aux créatures |
-| **L'altération (Tahrîf)** | Détourner les textes de leur sens apparent |
+| Forme | Preuve |
+|-------|--------|
+| **Croire en un autre créateur** | ﴿ هَلْ مِنْ خَالِقٍ غَيْرُ اللَّهِ ﴾ (Fâtir : 3) |
+| **Invoquer autre qu'Allah** | ﴿ فَلَا تَدْعُوا مَعَ اللَّهِ أَحَدًا ﴾ (Al-Jinn : 18) |
+| **Immoler pour autre qu'Allah** | ﴿ قُلْ إِنَّ صَلَاتِي وَنُسُكِي وَمَحْيَايَ وَمَمَاتِي لِلَّهِ رَبِّ الْعَالَمِينَ ۝ لَا شَرِيكَ لَهُ ﴾ (Al-An'âm : 162-163) ; « Allah a maudit celui qui immole pour autre qu'Allah » (Muslim 1978) |
+| **Se prosterner pour autre qu'Allah** | ﴿ لَا تَسْجُدُوا لِلشَّمْسِ وَلَا لِلْقَمَرِ وَاسْجُدُوا لِلَّهِ الَّذِي خَلَقَهُنَّ ﴾ (Fussilat : 37) |
 
 ---
 
@@ -58,24 +42,22 @@ const content = `
 
 ### Ses différents types
 
-| Type | Exemple | Preuve |
-|------|---------|--------|
-| **L'ostentation (Riyâ')** | Œuvrer pour les gens | « Ce que je crains le plus pour vous est le shirk mineur : l'ostentation » |
-| **Le serment par autre qu'Allah** | Jurer par l'honneur | « Celui qui jure par autre qu'Allah a commis le shirk » |
-| **Dire : "Ce qu'Allah veut et ce que tu veux"** | Égaliser les volontés | « Dis : "Ce qu'Allah veut, puis ce que tu veux" » |
-| **Le présage (Tiyarah)** | Le pessimisme des jours | « Le présage est du shirk » |
+| Type | Preuve |
+|------|--------|
+| **L'ostentation (Riyâ')** | Allah dit : « Je suis Celui qui se passe le plus de tout associé : quiconque fait une œuvre en M'y associant un autre, Je le laisse, lui et son association » (Muslim 2985) |
+| **Le serment par autre qu'Allah** | « Quiconque jure par autre qu'Allah a mécru ou a associé » (At-Tirmidhi 1535) |
+| **Dire : "Ce qu'Allah veut et ce que veut untel"** | « Ne dites pas : "Ce qu'Allah veut et ce que veut untel", mais dites : "Ce qu'Allah veut, puis ce que veut untel" » (Abu Dawud 4980) |
+| **Le présage (Tiyarah)** | « Le présage est du shirk » (Abu Dawud 3910) |
 
 ---
 
 ## 🎯 Causes du Shirk
 
-| Cause | Explication |
-|-------|-------------|
-| **L'exagération envers les pieux** | Les élever au-dessus de leur rang |
-| **L'ignorance du Tawhid** | Ne pas connaître la croyance correcte |
-| **Suivre les passions** | Préférer les désirs à la Loi |
-| **Imiter les ancêtres** | ﴿ بَلْ نَتَّبِعُ مَا أَلْفَيْنَا عَلَيْهِ آبَاءَنَا ﴾ |
-| **Les insinuations du diable** | Embellir le faux |
+| Cause | Preuve |
+|-------|--------|
+| **L'exagération envers les pieux** | Ibn 'Abbas : Wadd, Suwâ', Yaghûth, Ya'ûq et Nasr étaient des hommes pieux du peuple de Nûh ; à leur mort, le diable inspira de dresser des stèles à leurs noms, qui finirent par être adorées (Al-Bukhari 4920) |
+| **Imiter les ancêtres** | ﴿ بَلْ نَتَّبِعُ مَا أَلْفَيْنَا عَلَيْهِ آبَاءَنَا ﴾ (Al-Baqarah : 170) |
+| **Suivre les passions** | ﴿ أَفَرَأَيْتَ مَنِ اتَّخَذَ إِلَٰهَهُ هَوَاهُ ﴾ (Al-Jâthiyah : 23) |
 
 ---
 
@@ -94,11 +76,10 @@ const content = `
 
 | Critère | Application |
 |---------|-------------|
-| Type d'invocation | Invocation d'adoration (du'â' 'ibâdah) |
-| Capacité du mort | Le mort ne peut ni entendre ni répondre |
-| Jugement | Shirk majeur (akbar) |
+| Celui qu'on invoque | ﴿ إِن تَدْعُوهُمْ لَا يَسْمَعُوا دُعَاءَكُمْ وَلَوْ سَمِعُوا مَا اسْتَجَابُوا لَكُمْ ﴾ (Fâtir : 14) |
+| Celui qui guérit | ﴿ وَإِذَا مَرِضْتُ فَهُوَ يَشْفِينِ ﴾ (Ash-Shu'arâ' : 80) |
 
-> 💡 **Règle:** Invoquer un mort pour obtenir ce qu'Allah seul peut accorder est du shirk majeur, même si la personne le fait par ignorance.
+> 💡 **Règle:** Invoquer autre qu'Allah est du shirk majeur (Al-Jinn : 18) ; le jugement sur la personne suit les empêchements vus en leçon 1.
 
 </details>
 
@@ -117,11 +98,11 @@ const content = `
 
 | Critère | Application |
 |---------|-------------|
-| Prétention | Connaissance de l'invisible (ghayb) |
-| Si on y croit | Shirk akbar (attribuer la connaissance du ghayb à autre qu'Allah) |
-| Si on lit sans y croire | Péché grave, prière non acceptée 40 jours |
+| La connaissance de l'invisible | ﴿ قُل لَّا يَعْلَمُ مَن فِي السَّمَاوَاتِ وَالْأَرْضِ الْغَيْبَ إِلَّا اللَّهُ ﴾ (An-Naml : 65) |
+| L'astrologie | « Quiconque acquiert une science des étoiles acquiert une branche de la magie » (Abu Dawud 3905) |
+| Consulter un devin | « Quiconque va voir un devin et l'interroge sur quelque chose, sa prière n'est pas acceptée pendant quarante nuits » (Muslim 2230) |
 
-> 💡 **Règle:** La connaissance de l'invisible appartient exclusivement à Allah. Y croire ou consulter ceux qui prétendent le connaître est interdit.
+> 💡 **Règle:** La connaissance de l'invisible appartient à Allah seul ; consulter ceux qui prétendent la détenir est interdit, même sans y croire (Muslim 2230).
 
 </details>
 
@@ -131,7 +112,7 @@ const content = `
 
 > **Situation:** Karima porte un pendentif "œil bleu" (nazar) que sa mère lui a offert pour la protéger du mauvais œil.
 
-**❓ Porter une amulette protectrice est-il du shirk ?**
+**❓ Que dit la Sunna sur la protection contre le mauvais œil ?**
 
 <details>
 <summary>📜 Voir la réponse</summary>
@@ -140,11 +121,10 @@ const content = `
 
 | Critère | Application |
 |---------|-------------|
-| Si on croit qu'elle protège par elle-même | Shirk akbar |
-| Si on croit qu'elle est une cause | Shirk asghar (mineur) |
-| Ce qui est permis | Ruqyah avec le Coran et les invocations prophétiques |
+| Les colliers des montures | Le Prophète ﷺ envoya dire qu'aucun collier de corde ne reste au cou d'un chameau sans être coupé (Al-Bukhari 3005) |
+| Ce qui est permis | « Il n'y a pas de mal aux ruqyas tant qu'il n'y a pas de shirk » (Muslim 2200) |
 
-> 💡 **Règle:** « Celui qui porte une amulette a commis du shirk » (Ahmad). La protection vient d'Allah seul.
+> 💡 **Règle:** La protection se demande à Allah, par la ruqya sans shirk (Muslim 2200).
 
 </details>
 
@@ -163,11 +143,10 @@ const content = `
 
 | Critère | Application |
 |---------|-------------|
-| Type de shirk | Shirk asghar (mineur) dans les paroles |
-| Hadith | « Celui qui jure par autre qu'Allah a mécru ou commis du shirk » (Tirmidhi) |
-| Exception | Si on croit que le juré est égal à Allah → shirk akbar |
+| Hadith | « Quiconque jure par autre qu'Allah a mécru ou a associé » (At-Tirmidhi 1535) |
+| Ce qui est demandé | « Allah vous interdit de jurer par vos pères : que celui qui jure, jure par Allah ou se taise » (Al-Bukhari 6646) |
 
-> 💡 **Règle:** On ne jure que par Allah ou Ses Noms et Attributs. Jurer par autre est du shirk mineur qui peut mener au majeur.
+> 💡 **Règle:** On ne jure que par Allah (Al-Bukhari 6646).
 
 </details>
 
@@ -177,7 +156,7 @@ const content = `
 
 > **Situation:** Après une opération réussie, Omar dit "C'est le docteur qui m'a guéri" sans mentionner Allah.
 
-**❓ Attribuer la guérison au médecin est-il du shirk ?**
+**❓ Que dire de la guérison ?**
 
 <details>
 <summary>📜 Voir la réponse</summary>
@@ -186,11 +165,10 @@ const content = `
 
 | Critère | Application |
 |---------|-------------|
-| Si on croit que le médecin guérit indépendamment | Shirk dans la Seigneurie (Rubûbiyyah) |
-| Si c'est une expression de reconnaissance | Shirk asghar (attribuer le bienfait à la cause) |
-| Expression correcte | "Allah m'a guéri à travers le médecin" |
+| Le remède | « À chaque maladie un remède : quand le remède atteint la maladie, elle guérit par la permission d'Allah » (Muslim 2204) |
+| Celui qui guérit | ﴿ وَإِذَا مَرِضْتُ فَهُوَ يَشْفِينِ ﴾ (Ash-Shu'arâ' : 80) |
 
-> 💡 **Règle:** Ibrahim عليه السلام a dit : « Et quand je suis malade, c'est Lui qui me guérit » (Ash-Shu'arâ': 80). Le médecin n'est qu'une cause.
+> 💡 **Règle:** Le médecin et le remède sont des causes ; la guérison vient d'Allah (Muslim 2204).
 
 </details>
 
@@ -198,25 +176,21 @@ const content = `
 
 ## 💭 Réflexion
 
-> *« Le shirk est la plus grande injustice, car c'est placer la créature au rang du Créateur dans ce qui Lui appartient exclusivement. »*
-
-— Enseignement des savants
+> *« Ô mon fils, n'associe rien à Allah : l'association est vraiment une injustice énorme. » (Luqmân : 13)*
 
 ---
 
 ## ❓ Questions Fréquentes
 
-### Q1 : Le musulman peut-il tomber dans le shirk majeur ?
+### Q1 : Le musulman peut-il demander une chose qui relève du shirk ?
 
-**Réponse** : Oui, le musulman peut tomber dans le shirk majeur par ignorance ou interprétation erronée. Mais on ne le juge pas mécréant avant d'établir la preuve.
+**Réponse** : Oui, par ignorance. En route vers Khaybar, des Compagnons demandèrent un arbre où suspendre leurs armes, comme celui des polythéistes. Le Prophète ﷺ dit : « Gloire à Allah ! C'est comme ce qu'a dit le peuple de Moussa : "Fais-nous une divinité comme ils ont des divinités" » (At-Tirmidhi 2180). Il les a enseignés.
 
 ### Q2 : Quelle différence entre shirk majeur et mineur ?
 
 | Shirk Majeur | Shirk Mineur |
 |--------------|--------------|
-| Fait sortir de la religion | Ne fait pas sortir |
-| Annule toutes les œuvres | Annule l'œuvre accompagnée |
-| Éternité en Enfer | Sous la volonté d'Allah |
+| Non pardonné, le Paradis interdit (An-Nisâ' : 48 ; Al-Mâ'idah : 72) | L'œuvre où il entre est laissée (Muslim 2985) |
 
 ---
 
@@ -224,9 +198,9 @@ const content = `
 
 | Ouvrage | Auteur |
 |---------|--------|
-| Kitâb at-Tawhîd | Sheikh Muhammad ibn Abd al-Wahhab |
-| Taysîr al-'Azîz al-Hamîd | Sheikh Sulayman Âl ash-Sheikh |
-| Al-Qawl al-Mufîd | Ibn Uthaymin |
+| Le Coran | — |
+| Sahîh al-Bukhârî, Sahîh Muslim | — |
+| Jâmi' at-Tirmidhî, Sunan Abî Dâwûd | — |
 
 ---
 

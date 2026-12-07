@@ -1,6 +1,7 @@
 /**
  * Leçon 012: La Modération en Croyance — Méthode Sunnite
  * الوسطية في العقيدة — منهج أهل السنة
+ * Version vérifiée (sources : Coran, Bukhari, Muslim, Nasa'i ; Al-'Aqîda al-Wâsitiyya)
  */
 
 const content = `
@@ -21,79 +22,50 @@ const content = `
 | Terme | Définition |
 |-------|------------|
 | **La modération (Wasatiyyah)** | L'équilibre entre l'excès et le laxisme |
-| **Méthode d'Ahl as-Sunnah** | Le milieu entre les différentes sectes |
+| **Méthode d'Ahl as-Sunnah** | Ibn Taymiyya : Ahl as-Sunna sont le milieu parmi les groupes de la communauté, comme la communauté est le milieu parmi les nations (Al-'Aqîda al-Wâsitiyya) |
 
 ---
 
-## ⚡ Ahl as-Sunnah : Milieu entre les Sectes
+## ⚡ Ahl as-Sunnah : Milieu entre les Groupes
+
+D'après Ibn Taymiyya (Al-'Aqîda al-Wâsitiyya) :
 
 ### Dans la foi
 
-| Secte excessive | Ahl as-Sunnah | Secte laxiste |
-|-----------------|---------------|---------------|
-| **Khawârij et Mu'tazilah** | La foi est parole et action, augmente et diminue | **Murji'ah** |
-| Déclarent mécréant pour les grands péchés | Le grand péché diminue la foi sans l'annuler | L'action n'a pas d'effet sur la foi |
+| D'un côté | Ahl as-Sunnah | De l'autre |
+|-----------|---------------|------------|
+| **Harûriyya (Khawârij) et Mu'tazilah** | La foi est parole et action, elle augmente et diminue (Al-Bukhari, livre de la foi) | **Murji'ah et Jahmiyyah** |
+| Ils font sortir de la foi pour les grands péchés | « Même s'il a forniqué et volé » (Al-Bukhari 1237) | Ils séparent l'action de la foi |
 
 ### Dans les Attributs
 
-| Secte excessive | Ahl as-Sunnah | Secte laxiste |
-|-----------------|---------------|---------------|
-| **Mushabbihah** | Affirmer sans assimiler, transcender sans nier | **Mu'attilah (Jahmiyyah)** |
-| Assimilent Allah à Sa création | ﴿ لَيْسَ كَمِثْلِهِ شَيْءٌ وَهُوَ السَّمِيعُ الْبَصِيرُ ﴾ | Nient les Attributs |
+| D'un côté | Ahl as-Sunnah | De l'autre |
+|-----------|---------------|------------|
+| **Mushabbihah** | Affirmer sans assimiler | **Jahmiyyah** |
+| Ils assimilent Allah à Sa création | ﴿ لَيْسَ كَمِثْلِهِ شَيْءٌ ۖ وَهُوَ السَّمِيعُ الْبَصِيرُ ﴾ (Ash-Shûrâ : 11) | Ils nient les Attributs |
 
-### Dans le Destin
+### Dans les actes d'Allah (le Destin)
 
-| Secte excessive | Ahl as-Sunnah | Secte laxiste |
-|-----------------|---------------|---------------|
-| **Jabriyyah** | Le serviteur agit vraiment et Allah crée ses actes | **Qadariyyah** |
-| Le serviteur n'a pas de volonté | L'homme est libre et responsable | Nient le destin |
+| D'un côté | Ahl as-Sunnah | De l'autre |
+|-----------|---------------|------------|
+| **Jabriyyah** | Le serviteur a une volonté, soumise à celle d'Allah : ﴿ لِمَن شَاءَ مِنكُمْ أَن يَسْتَقِيمَ ۝ وَمَا تَشَاءُونَ إِلَّا أَن يَشَاءَ اللَّهُ رَبُّ الْعَالَمِينَ ﴾ (At-Takwîr : 28-29) | **Qadariyyah** |
 
 ### Envers les Compagnons
 
-| Secte excessive | Ahl as-Sunnah | Secte laxiste |
-|-----------------|---------------|---------------|
-| **Nawâsib** | Les aimer tous et agréer | **Rawâfid** |
-| Détestent 'Alî | Le meilleur est Abû Bakr, puis 'Umar, puis 'Uthmân, puis 'Alî | Insultent les Compagnons |
+| D'un côté | Ahl as-Sunnah | De l'autre |
+|-----------|---------------|------------|
+| **Râfidah** | « N'insultez pas mes Compagnons » (Al-Bukhari 3673) ; Ibn Taymiyya : le meilleur après le Prophète ﷺ est Abû Bakr, puis 'Umar, puis 'Uthmân, puis 'Alî | **Khawârij** |
 
 ---
 
 ## 📋 Caractéristiques de la Méthode de Modération
 
-### Dans les sources
-
-| Caractéristique | Explication |
-|-----------------|-------------|
-| **S'appuyer sur les textes** | Le Coran et la Sunnah sont la référence |
-| **Compréhension des Salaf** | Les Compagnons et Suivants connaissent mieux le sens |
-| **Rejeter le Kalâm et la philosophie** | On ne les fait pas primer sur le texte |
-
-### Dans l'application
-
-| Caractéristique | Exemple |
-|-----------------|---------|
-| **Combiner les textes** | On ne prend pas certains et laisse d'autres |
-| **Pas de fanatisme** | La vérité est avec qui s'accorde avec la preuve |
-| **L'équité** | Ne pas être injuste envers l'opposant |
-
----
-
-## 🎯 Fruits de la Modération
-
-### Sur l'individu
-
-| Fruit | Explication |
-|-------|-------------|
-| **La sérénité** | Repos du cœur avec la vérité |
-| **La sauvegarde** | Des déviations doctrinales |
-| **L'équilibre** | Dans l'adoration et les relations |
-
-### Sur la communauté
-
-| Fruit | Explication |
-|-------|-------------|
-| **L'unité** | Se rassembler sur la vérité |
-| **La force** | Par l'attachement à la bonne méthode |
-| **Le témoignage sur les gens** | ﴿ لِّتَكُونُوا شُهَدَاءَ عَلَى النَّاسِ ﴾ |
+| Caractéristique | Preuve |
+|-----------------|--------|
+| **S'appuyer sur les textes** | ﴿ فَإِن تَنَازَعْتُمْ فِي شَيْءٍ فَرُدُّوهُ إِلَى اللَّهِ وَالرَّسُولِ ﴾ (An-Nisâ' : 59) |
+| **Suivre les premiers** | ﴿ وَالسَّابِقُونَ الْأَوَّلُونَ مِنَ الْمُهَاجِرِينَ وَالْأَنصَارِ وَالَّذِينَ اتَّبَعُوهُم بِإِحْسَانٍ ﴾ (At-Tawbah : 100) |
+| **Prendre tous les textes** | ﴿ أَفَتُؤْمِنُونَ بِبَعْضِ الْكِتَابِ وَتَكْفُرُونَ بِبَعْضٍ ﴾ (Al-Baqarah : 85) |
+| **L'équité** | ﴿ وَلَا يَجْرِمَنَّكُمْ شَنَآنُ قَوْمٍ عَلَىٰ أَلَّا تَعْدِلُوا ﴾ (Al-Mâ'idah : 8) |
 
 ---
 
@@ -101,25 +73,24 @@ const content = `
 
 ### L'excès (Ghuluw)
 
-| Forme | Danger |
+| Forme | Preuve |
 |-------|--------|
-| **Déclarer mécréant sans droit** | Sortir de la méthode sunnite |
-| **Le rigorisme en religion** | Contraire à la facilité |
-| **L'excès envers les personnes** | Peut mener au Shirk |
+| **L'excès en religion** | « Gardez-vous de l'excès en religion, car c'est l'excès en religion qui a fait périr ceux qui étaient avant vous » (An-Nasa'i 3057) |
+| **Le rigorisme** | « La religion est facilité, et nul ne s'y montre excessif sans qu'elle le vainque » (Al-Bukhari 39) |
+| **L'excès envers les personnes** | « Ne m'exaltez pas comme les Chrétiens ont exalté le fils de Marie : je ne suis que Son serviteur » (Al-Bukhari 3445) |
+| **Déclarer mécréant sans droit** | « Accuser un croyant de mécréance équivaut à le tuer » (Al-Bukhari 6105) |
 
 ### Le laxisme
 
-| Forme | Danger |
+| Forme | Preuve |
 |-------|--------|
-| **L'Irjâ'** | Supprimer l'action de la foi |
-| **La mollesse** | Ne pas s'attacher aux constantes |
-| **Le laxisme en croyance** | Mène à la déviation |
+| **Les concessions sur la religion** | ﴿ وَدُّوا لَوْ تُدْهِنُ فَيُدْهِنُونَ ﴾ (Al-Qalam : 9) |
 
 ---
 
 ## 🎯 Cas Contemporains
 
-### ⚖️ Cas 1: Entre laxisme (aller en boîte) et extrémisme (takfir général)
+### ⚖️ Cas 1: Entre laxisme et extrémisme
 
 > **Situation:** Un jeune hésite entre deux groupes d'amis: l'un qui va en boîte de nuit, l'autre qui fait le takfir de presque tout le monde.
 
@@ -132,18 +103,16 @@ const content = `
 
 | Critère | Application |
 |---------|-------------|
-| Laxisme | Abandonner les interdits clairement établis |
-| Extrémisme | Dépasser les limites dans le jugement |
-| Wasatiyyah | Suivre le Coran et la Sunnah sans excès ni négligence |
-| Fréquentations | Chercher des compagnons équilibrés |
+| L'excès | « La religion est facilité » (Al-Bukhari 39) ; le takfir injuste (Al-Bukhari 6105) |
+| Les fréquentations | Le porteur de musc et le souffleur de forge (Al-Bukhari 5534) |
 
-> 💡 **Règle:** Le juste milieu est de pratiquer l'Islam tel qu'enseigné par le Prophète ﷺ, sans excès ni laxisme.
+> 💡 **Règle:** Pratiquer l'Islam tel qu'enseigné par le Prophète ﷺ, sans excès (An-Nasa'i 3057) ni concession (Al-Qalam : 9).
 
 </details>
 
 ---
 
-### 🧕 Cas 2: Femme critiquée: trop libérale par certains, trop conservatrice par d'autres
+### 🧕 Cas 2: Femme critiquée de deux côtés
 
 > **Situation:** Une femme porte le hijab et travaille. Certains la critiquent pour son travail, d'autres pour son hijab.
 
@@ -156,42 +125,17 @@ const content = `
 
 | Critère | Application |
 |---------|-------------|
-| Référence | Le Coran et la Sunnah, non les gens |
-| Hijab | Obligation claire |
-| Travail | Permis avec conditions |
-| Critiques | Ne pas se laisser définir par les extrêmes |
+| Référence | ﴿ وَمَا كَانَ لِمُؤْمِنٍ وَلَا مُؤْمِنَةٍ إِذَا قَضَى اللَّهُ وَرَسُولُهُ أَمْرًا أَن يَكُونَ لَهُمُ الْخِيَرَةُ ﴾ (Al-Ahzâb : 36) |
+| Le voile | An-Nûr : 31 |
+| Sortir pour ses biens | La tante de Jâbir, en période de viduité, fut autorisée à sortir cueillir ses dattes (Muslim 1483) |
 
-> 💡 **Règle:** La référence est la révélation, non les opinions des gens. Suivre l'Islam avec équilibre.
-
-</details>
-
----
-
-### 🌍 Cas 3: Intégration en Occident: jusqu'où s'adapter?
-
-> **Situation:** Un musulman en Occident se demande jusqu'où il peut s'adapter à la société sans compromettre sa religion.
-
-**❓ Quelles sont les limites de l'adaptation?**
-
-<details>
-<summary>📜 Voir la réponse</summary>
-
-**📖 Analyse:**
-
-| Critère | Application |
-|---------|-------------|
-| Constantes | Ne jamais compromettre les fondements |
-| Variables | Flexibilité dans les coutumes permises |
-| Intégration | Participer au bien de la société |
-| Identité | Préserver sa foi et ses valeurs |
-
-> 💡 **Règle:** S'intégrer dans le bien, préserver les constantes. La wasatiyyah permet l'adaptation sans compromission.
+> 💡 **Règle:** La référence est la révélation, non les opinions des gens (Al-Ahzâb : 36).
 
 </details>
 
 ---
 
-### 📱 Cas 4: Réseaux sociaux: entre da'wa et polémiques
+### 📱 Cas 3: Réseaux sociaux: entre da'wa et polémiques
 
 > **Situation:** Un musulman sur les réseaux hésite entre faire de la da'wa positive et s'engager dans les polémiques.
 
@@ -204,36 +148,10 @@ const content = `
 
 | Critère | Application |
 |---------|-------------|
-| Da'wa positive | Prioritaire et bénéfique |
-| Polémiques | Souvent stériles et nuisibles |
-| Temps | Investir dans ce qui profite |
-| Sagesse | Appeler avec beauté |
+| La da'wa | ﴿ ادْعُ إِلَىٰ سَبِيلِ رَبِّكَ بِالْحِكْمَةِ وَالْمَوْعِظَةِ الْحَسَنَةِ ﴾ (An-Nahl : 125) |
+| La parole | « Que celui qui croit en Allah et au Jour dernier dise du bien ou se taise » (Al-Bukhari 6018) |
 
-> 💡 **Règle:** Privilégier la da'wa constructive. Les polémiques sont rarement productives.
-
-</details>
-
----
-
-### 🎓 Cas 5: Études mixtes: refuser ou s'adapter?
-
-> **Situation:** Un étudiant musulman dans une université mixte se demande s'il doit quitter ou s'adapter.
-
-**❓ Quelle décision prendre?**
-
-<details>
-<summary>📜 Voir la réponse</summary>
-
-**📖 Analyse:**
-
-| Critère | Application |
-|---------|-------------|
-| Nécessité | L'éducation est importante |
-| Alternatives | Si possibles, les privilégier |
-| Conditions | Baisser le regard, comportement correct |
-| Objectif | Acquérir des compétences utiles |
-
-> 💡 **Règle:** Si nécessaire et sans alternative, s'adapter avec les précautions requises est permis.
+> 💡 **Règle:** Dire du bien ou se taire (Al-Bukhari 6018), et appeler avec sagesse (An-Nahl : 125).
 
 </details>
 
@@ -251,35 +169,21 @@ const content = `
 
 ### Q1 : Comment connaître le juste milieu dans une question ?
 
-**Réponse** : En revenant au Coran, à la Sunnah et à la compréhension des Salaf. Ils sont la balance.
+**Réponse** : En revenant au Coran et à la Sunnah (An-Nisâ' : 59), et en suivant les premiers croyants (At-Tawbah : 100).
 
 ### Q2 : La modération signifie-t-elle le compromis sur la religion ?
 
-**Réponse** : Non, la modération est de suivre la vérité, pas de l'abandonner. La vérité n'est pas négociable.
-
-### Q3 : Quelle différence entre modération et mollesse ?
-
-| Modération | Mollesse |
-|------------|----------|
-| Suivre la vérité | Abandonner la vérité |
-| L'équilibre par la preuve | La complaisance aux dépens de la religion |
-| Louable | Blâmable |
+**Réponse** : Non : ﴿ وَدُّوا لَوْ تُدْهِنُ فَيُدْهِنُونَ ﴾ (Al-Qalam : 9).
 
 ---
 
-## 📌 Récit des Salaf : La modération de 'Umar ibn 'Abd al-'Azîz
+## 📌 Récit des Compagnons : Le Bédouin dans la mosquée
 
-Lorsque **'Umar ibn 'Abd al-'Azîz** رحمه الله devint calife, il voulut tout réformer immédiatement et rendre les droits à leurs ayants droit.
+Un Bédouin se mit à uriner dans la mosquée, et les gens se levèrent contre lui pour le réprimander.
 
-Son fils **'Abd al-Malik** lui dit : « Ô père ! Pourquoi n'appliques-tu pas la vérité entièrement maintenant ? Par Allah, peu m'importe que toi et moi bouillions dans les marmites pour la vérité ! »
+Le Prophète ﷺ dit : **« Laissez-le, et versez sur son urine un seau d'eau : vous avez été envoyés pour faciliter, et non pour rendre les choses difficiles. »** (Al-Bukhari 220)
 
-'Umar رحمه الله prononça une parole grandiose :
-
-> **« Ô mon fils ! Je crains d'imposer la vérité aux gens d'un seul coup, qu'ils la rejettent d'un seul coup, et qu'il en résulte une fitna ! »**
-
-Il réformait donc petit à petit, jusqu'à faire revivre la Sunnah et faire mourir l'innovation, en seulement deux ans et demi !
-
-**La leçon à retenir** : La modération n'est pas faiblesse, mais sagesse dans l'application. L'excès dans la réforme peut produire des résultats contraires.
+**La leçon à retenir** : La fermeté sur la vérité (la mosquée est purifiée) va avec la douceur dans la manière.
 
 ---
 
@@ -292,9 +196,9 @@ Il réformait donc petit à petit, jusqu'à faire revivre la Sunnah et faire mou
 **Question** : Qu'y a-t-il d'erroné dans sa méthode ?
 
 **Réponse** :
-- C'est **la méthode des Khawârij**, pas celle d'Ahl as-Sunnah
-- **Les grands péchés** ne rendent pas leur auteur mécréant selon Ahl as-Sunnah
-- **Le devoir** : Le conseil avec sagesse, pas le takfir
+- Ibn 'Umar décrivait les Khawârij comme ceux qui appliquent aux croyants les versets révélés sur les mécréants (cité par al-Bukhari)
+- **Les grands péchés** ne font pas sortir de l'Islam (Al-Bukhari 1237)
+- **Le devoir** : Le conseil (Muslim 55), pas le takfir
 
 ---
 
@@ -305,9 +209,8 @@ Il réformait donc petit à petit, jusqu'à faire revivre la Sunnah et faire mou
 **Question** : Est-ce de la modération ?
 
 **Réponse** :
-- Ce **n'est pas de la modération mais du laxisme**
-- La modération : Suivre la Sharî'ah comme Allah l'a ordonnée
-- Abandonner les obligations au nom de la « modération » : Égarement
+- La modération : Suivre ce qu'Allah et Son Messager ont décidé (Al-Ahzâb : 36)
+- La prière : « Entre l'homme et l'association et la mécréance, il y a l'abandon de la prière » (Muslim 82)
 
 ---
 
@@ -315,12 +218,11 @@ Il réformait donc petit à petit, jusqu'à faire revivre la Sunnah et faire mou
 
 **Les disciples du Sheikh untel** disent : « Notre sheikh ne se trompe pas ! » « Quiconque contredit notre sheikh est égaré ! »
 
-**Question** : Quel est le jugement ?
+**Question** : Que disent les textes ?
 
 **Réponse** :
-- **L'infaillibilité n'appartient qu'à Allah et Son Messager**
-- **Tout homme, on prend de lui et on laisse** sauf le Messager d'Allah ﷺ
-- **L'excès envers les savants** : Peut mener à quelque chose qui ressemble à leur adoration
+- **La référence** : ﴿ فَإِن تَنَازَعْتُمْ فِي شَيْءٍ فَرُدُّوهُ إِلَى اللَّهِ وَالرَّسُولِ ﴾ (An-Nisâ' : 59)
+- **L'excès envers les savants** : ﴿ اتَّخَذُوا أَحْبَارَهُمْ وَرُهْبَانَهُمْ أَرْبَابًا مِّن دُونِ اللَّهِ ﴾ (At-Tawbah : 31)
 
 ---
 
@@ -331,9 +233,8 @@ Il réformait donc petit à petit, jusqu'à faire revivre la Sunnah et faire mou
 **Question** : Est-ce de la modération ?
 
 **Réponse** :
-- C'est **une mécréance claire**, cela n'a rien à voir avec la modération
-- Allah dit : ﴿ وَمَن يَبْتَغِ غَيْرَ الْإِسْلَامِ دِينًا فَلَن يُقْبَلَ مِنْهُ ﴾
-- **La modération** : L'équilibre dans la vérité, pas l'abandonner
+- Allah dit : ﴿ وَمَن يَبْتَغِ غَيْرَ الْإِسْلَامِ دِينًا فَلَن يُقْبَلَ مِنْهُ ﴾ (Âl 'Imrân : 85)
+- Ne pas tenir les polythéistes pour mécréants ou approuver leur doctrine est le troisième annulateur de l'épître Nawâqid al-Islâm (leçon 1)
 
 ---
 
@@ -344,10 +245,10 @@ Il réformait donc petit à petit, jusqu'à faire revivre la Sunnah et faire mou
 À notre époque, les mots « modération » et « juste milieu » sont beaucoup utilisés, mais ils peuvent aussi être utilisés pour le faux !
 
 **Comment distingues-tu entre :**
-- **La vraie modération** : Suivre la méthode des Salaf
-- **Et la fausse modération** : Abandonner les constantes sous prétexte d'« évolution » ?
+- **La vraie modération** : Suivre le Coran et la Sunnah
+- **Et la fausse modération** : Abandonner ce qui est établi sous prétexte d'« évolution » ?
 
-La balance : **Ce qui s'accorde avec le Coran, la Sunnah et la compréhension des Salaf = vraie modération**
+La balance : ﴿ فَرُدُّوهُ إِلَى اللَّهِ وَالرَّسُولِ ﴾ (An-Nisâ' : 59).
 
 ---
 
@@ -355,9 +256,10 @@ La balance : **Ce qui s'accorde avec le Coran, la Sunnah et la compréhension de
 
 | Ouvrage | Auteur |
 |---------|--------|
-| Al-Wasatiyyah fî al-Islâm | Yûsuf al-Qaradâwî |
-| Manhaj Ahl as-Sunnah wal-Jamâ'ah | Sâlih al-Fawzân |
-| Sharh al-'Aqîdah al-Wâsitiyyah | Ibn 'Uthaymin |
+| Le Coran | — |
+| Sahîh al-Bukhârî, Sahîh Muslim | — |
+| Sunan an-Nasâ'î | — |
+| Al-'Aqîda al-Wâsitiyya | Ibn Taymiyyah |
 
 ---
 
@@ -369,10 +271,10 @@ Louange à Allah par la grâce de Qui les bonnes œuvres sont accomplies. Nous a
 |-------|---------|
 | **Les annulateurs** | Ce qui fait sortir de l'Islam |
 | **Le Shirk et le Kufr** | Leurs types et règles |
-| **Le Takfir** | Ses conditions et empêchements |
+| **Le Takfir** | Ses empêchements et la prudence |
 | **L'innovation** | Sa définition et ses règles |
 | **Le Tawassul et les Karâmât** | Le légitime et l'interdit |
-| **La croyance des Imams** | Leur consensus sur la voie des Salaf |
+| **La croyance des Imams** | Leurs paroles sur les fondements |
 | **La modération** | La méthode médiane d'Ahl as-Sunnah |
 
 Nous demandons à Allah de nous affermir sur la vérité et de nous compter parmi Ahl as-Sunnah wal-Jamâ'ah.

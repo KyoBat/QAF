@@ -1,6 +1,7 @@
 /**
  * Leçon 009: Le Tawassul — Permis et Interdit
- * التوسل المشروع والممنوع
+ * التوسل — المشروع والممنوع
+ * Version vérifiée (sources : Coran, Bukhari, Muslim, Abu Dawud, Tirmidhi ; Qâ'ida Jalîla fî at-Tawassul wal-Wasîla)
  */
 
 const content = `
@@ -17,13 +18,6 @@ const content = `
 ### Sens linguistique
 **At-Tawassul** : se rapprocher, de « wasîlah » qui est ce par quoi on se rapproche.
 
-### Sens terminologique
-| Type | Définition |
-|------|------------|
-| **Légitime** | Se rapprocher d'Allah par ce qu'Il a légiféré |
-| **Innovant** | Se rapprocher par ce qu'Allah n'a pas légiféré |
-| **Polythéiste** | Invoquer autre qu'Allah et Lui demander secours |
-
 ---
 
 ## ✅ Types de Tawassul Légitime
@@ -32,29 +26,29 @@ const content = `
 
 | Preuve | Exemple |
 |--------|---------|
-| ﴿ وَلِلَّهِ الْأَسْمَاءُ الْحُسْنَىٰ فَادْعُوهُ بِهَا ﴾ | Ô Miséricordieux, fais-moi miséricorde |
-| « Ô Allah, je Te demande car Tu es Allah, nul dieu que Toi » | Tawassul par l'Unicité |
+| ﴿ وَلِلَّهِ الْأَسْمَاءُ الْحُسْنَىٰ فَادْعُوهُ بِهَا ﴾ (Al-A'râf : 180) | Ô Miséricordieux, fais-moi miséricorde |
 
 ### 2. Le Tawassul par les bonnes œuvres
 
 | Preuve | Exemple |
 |--------|---------|
-| Hadith des compagnons de la grotte | Ils ont fait Tawassul par la piété filiale, la chasteté et l'honnêteté |
-| ﴿ رَبَّنَا إِنَّنَا آمَنَّا فَاغْفِرْ لَنَا ﴾ | Tawassul par la foi |
+| Les trois hommes de la grotte (Al-Bukhari 2272) | Ils ont invoqué par leur bonté envers les parents, leur chasteté et leur honnêteté |
+| ﴿ رَبَّنَا إِنَّنَا آمَنَّا فَاغْفِرْ لَنَا ذُنُوبَنَا ﴾ (Âl 'Imrân : 16) | Tawassul par la foi |
 
 ### 3. Le Tawassul par la foi et le Tawhid
 
 | Preuve | Signification |
 |--------|---------------|
-| « Ô Allah, je Te demande car j'atteste que Tu es Allah » | Tawassul par l'attestation |
-| ﴿ رَبَّنَا آمَنَّا بِمَا أَنزَلْتَ ﴾ | Tawassul par la foi aux Messagers |
+| Le Prophète ﷺ entendit un homme dire : « Ô Allah, je Te demande par le fait que j'atteste que Tu es Allah, nul dieu que Toi… » et dit qu'il avait invoqué Allah par Son Nom le plus grand (At-Tirmidhi 3475) | Tawassul par l'attestation |
+| ﴿ رَبَّنَا آمَنَّا بِمَا أَنزَلْتَ وَاتَّبَعْنَا الرَّسُولَ ﴾ (Âl 'Imrân : 53) | Tawassul par la foi au Messager |
 
 ### 4. Le Tawassul par l'invocation des pieux vivants
 
 | Preuve | Exemple |
 |--------|---------|
-| Les Compagnons demandant au Prophète ﷺ d'invoquer | Ô Messager d'Allah, invoque Allah pour nous |
-| 'Umar demandant à Al-'Abbâs | Demander la pluie par son invocation |
+| Un homme dit au Prophète ﷺ pendant le sermon du vendredi : « Le bétail périt, les chemins sont coupés : invoque Allah » (Al-Bukhari 1013) | Ô Messager d'Allah, invoque Allah pour nous |
+| 'Umar demandait la pluie par al-'Abbâs (Al-Bukhari 1010) | Demander la pluie par son invocation |
+| Le Prophète ﷺ dit à 'Umar que, s'il rencontrait Uways, il lui demande de prier pour son pardon (Muslim 2542) | Demander à un pieux vivant d'invoquer |
 
 ---
 
@@ -64,33 +58,23 @@ const content = `
 
 | Forme | Jugement |
 |-------|----------|
-| « Ô Allah, je Te demande par le rang de Ton Prophète » | Innovation non rapportée |
-| « Par le respect des saints » | Pas de fondement dans la Loi |
+| « Ô Allah, je Te demande par le rang de Ton Prophète » | Ibn Taymiyya : non rapporté des Compagnons (Qâ'ida Jalîla fî at-Tawassul wal-Wasîla) |
 
-### 2. Le Tawassul par les morts
+### 2. Invoquer les morts
 
-| Forme | Jugement |
-|-------|----------|
-| Demander au mort d'invoquer | Interdit, ils n'entendent pas |
-| Visiter les tombes pour le Tawassul | Innovation blâmable |
-
-### 3. L'Istighâthah (secours) par autre qu'Allah (Shirk majeur)
-
-| Forme | Jugement |
-|-------|----------|
-| « Ô Messager d'Allah, secoure-moi » | Shirk dans la Seigneurie |
-| « Ô Sidi al-Badawi » | Adoration d'autre qu'Allah |
-| Invoquer les morts | Shirk majeur |
+| Forme | Preuve |
+|-------|--------|
+| Demander quelque chose au mort | ﴿ إِن تَدْعُوهُمْ لَا يَسْمَعُوا دُعَاءَكُمْ ﴾ (Fâtir : 14) |
+| Invoquer autre qu'Allah | ﴿ وَلَا تَدْعُ مِن دُونِ اللَّهِ مَا لَا يَنفَعُكَ وَلَا يَضُرُّكَ ﴾ (Yûnus : 106) |
 
 ---
 
 ## ⚖️ Différence entre Tawassul et Istighâthah
 
-| Tawassul | Istighâthah |
-|----------|-------------|
-| Demander à Allah par un intermédiaire | Demander secours et aide |
-| Peut être légitime ou interdit | Par autre qu'Allah est Shirk |
-| L'invocation est pour Allah | L'invocation pour autre qu'Allah |
+| Tawassul légitime | Istighâthah par autre qu'Allah |
+|-------------------|--------------------------------|
+| L'invocation est adressée à Allah | L'invocation est adressée à autre qu'Allah |
+| « L'invocation, c'est l'adoration » (Abu Dawud 1479, At-Tirmidhi 2969) | ﴿ فَلَا تَدْعُوا مَعَ اللَّهِ أَحَدًا ﴾ (Al-Jinn : 18) |
 
 ---
 
@@ -100,15 +84,15 @@ const content = `
 
 | Ambiguïté | Réponse |
 |-----------|---------|
-| « Ô Allah, je Te demande et me tourne vers Toi par Ton Prophète » | C'est un Tawassul par l'invocation du Prophète ﷺ de son vivant |
-| On l'utilise pour le Tawassul par le rang | Le hadith indique le Tawassul par l'invocation, pas par la personne |
+| « Ô Allah, je Te demande et me tourne vers Toi par Ton Prophète… Ô Allah, accepte son intercession pour moi » (At-Tirmidhi 3578) | L'aveugle était venu dire : « Invoque Allah pour qu'Il me guérisse », et le Prophète ﷺ lui répondit : « Si tu veux, j'invoque » (At-Tirmidhi 3578) |
+| On l'utilise pour le Tawassul par le rang | Ibn Taymiyya : c'est un tawassul par l'invocation et l'intercession du Prophète ﷺ de son vivant (Qâ'ida Jalîla) |
 
 ### Ambiguïté : Le Tawassul de 'Umar par Al-'Abbâs
 
 | Ambiguïté | Réponse |
 |-----------|---------|
-| Tawassul par Al-'Abbâs et non par son invocation | Plutôt par son invocation : « Nous faisions Tawassul par Ton Prophète et Tu nous donnais la pluie » i.e. par son invocation |
-| Si c'était par la personne, ils auraient fait Tawassul par le Prophète ﷺ | Ils se sont tournés vers Al-'Abbâs car il est vivant et peut invoquer |
+| Le texte | « Ô Allah, nous faisions le tawassul vers Toi par notre Prophète et Tu nous donnais la pluie ; nous faisons le tawassul vers Toi par l'oncle de notre Prophète : donne-nous la pluie » (Al-Bukhari 1010) |
+| Pourquoi al-'Abbâs ? | Ibn Taymiyya : ils se sont tournés vers l'invocation d'al-'Abbâs vivant ; si le tawassul par la personne du Prophète ﷺ après sa mort avait été leur pratique, ils ne l'auraient pas délaissé (Qâ'ida Jalîla) |
 
 ---
 ## 🎯 Cas Contemporains
@@ -126,12 +110,11 @@ const content = `
 
 | Critère | Application |
 |---------|-------------|
-| Nature de la demande | Demander au Prophète ﷺ, non à Allah |
-| Catégorie | Du'a est une adoration |
-| Principe | L'adoration n'est qu'à Allah |
-| Danger | Associer autre qu'Allah dans l'invocation |
+| Nature de la demande | Une invocation adressée à autre qu'Allah |
+| L'invocation | « L'invocation, c'est l'adoration » (Abu Dawud 1479) |
+| Le Coran | ﴿ ادْعُونِي أَسْتَجِبْ لَكُمْ ﴾ (Ghâfir : 60) |
 
-> 💡 **Règle:** Demander directement au Prophète ﷺ après sa mort est interdit. Le du'a est une adoration exclusive à Allah.
+> 💡 **Règle:** L'invocation est une adoration (Abu Dawud 1479) : on la dirige vers Allah seul (Al-Jinn : 18).
 
 </details>
 
@@ -150,12 +133,10 @@ const content = `
 
 | Critère | Application |
 |---------|-------------|
-| Fondement | Non rapporté des Compagnons |
-| Nature | Tawassul par le jâh (rang) |
-| Avis des savants | La majorité le considère comme une innovation |
-| Alternative | Tawassul par les Noms d'Allah et les bonnes œuvres |
+| Fondement | Ibn Taymiyya : non rapporté des Compagnons (Qâ'ida Jalîla) |
+| Alternative | Tawassul par les Noms d'Allah (Al-A'râf : 180) et les bonnes œuvres (Al-Bukhari 2272) |
 
-> 💡 **Règle:** Le tawassul par le rang d'une personne n'a pas de fondement légitime. On invoque Allah par Ses Noms et Attributs.
+> 💡 **Règle:** On invoque Allah par Ses Noms et Attributs (Al-A'râf : 180) et par ses bonnes œuvres (Al-Bukhari 2272).
 
 </details>
 
@@ -170,22 +151,13 @@ const content = `
 <details>
 <summary>📜 Voir la réponse</summary>
 
-**📖 Analyse:**
-
-| Critère | Application |
-|---------|-------------|
-| Précédent | Hadith des trois hommes dans la grotte |
-| Catégorie | Tawassul légitime |
-| Principe | S'approcher d'Allah par les bonnes actions |
-| Condition | Sincérité dans l'action mentionnée |
-
-> 💡 **Règle:** Le tawassul par ses propres bonnes œuvres sincères est permis et prouvé par la Sunnah.
+> 💡 **Règle:** Oui : les trois hommes de la grotte ont invoqué Allah par leurs bonnes œuvres sincères, et le rocher s'est écarté (Al-Bukhari 2272).
 
 </details>
 
 ---
 
-### 👤 Cas 4: Demander à un imam de faire dua pour soi
+### 👤 Cas 4: Demander à un imam de faire du'a pour soi
 
 > **Situation:** Un fidèle demande à l'imam de la mosquée de faire du'a pour lui car il traverse une épreuve.
 
@@ -198,12 +170,10 @@ const content = `
 
 | Critère | Application |
 |---------|-------------|
-| Précédent | Les Compagnons demandaient au Prophète ﷺ |
-| Après lui | Ils demandaient à Al-'Âbbâs |
-| Nature | Demande d'intercession par un vivant |
-| Catégorie | Tawassul légitime |
+| Précédent | Les Compagnons demandaient au Prophète ﷺ d'invoquer (Al-Bukhari 1013) |
+| Après lui | 'Umar par l'invocation d'al-'Abbâs (Al-Bukhari 1010) ; Uways (Muslim 2542) |
 
-> 💡 **Règle:** Demander à un vivant de faire du'a pour nous est permis, c'est différent de demander au mort.
+> 💡 **Règle:** Demander à un vivant d'invoquer pour nous est permis (Al-Bukhari 1013, Muslim 2542).
 
 </details>
 
@@ -222,12 +192,10 @@ const content = `
 
 | Critère | Application |
 |---------|-------------|
-| Nature | Demande d'aide au mort |
-| Capacité du mort | Le mort ne peut rien faire |
-| Catégorie | Forme de shirk dans l'invocation |
-| Alternative | Invoquer Allah et faire du'a pour le parent |
+| Le mort | ﴿ إِن تَدْعُوهُمْ لَا يَسْمَعُوا دُعَاءَكُمْ ﴾ (Fâtir : 14) |
+| Ce qui profite au père | « … un enfant pieux qui invoque pour lui » (Muslim 1631) |
 
-> 💡 **Règle:** Demander l'aide au mort est interdit. On invoque Allah seul et on fait du'a pour le défunt, pas au défunt.
+> 💡 **Règle:** On invoque Allah seul et on fait du'a pour le défunt, pas au défunt (Muslim 1631).
 
 </details>
 
@@ -244,34 +212,30 @@ const content = `
 
 ### Q1 : Quel est le jugement du Tawassul par le rang du Prophète ﷺ ?
 
-**Réponse** : Innovation non rapportée des Compagnons. Le légitime est le Tawassul par les Noms d'Allah, Ses Attributs et les bonnes œuvres.
+**Réponse** : Ibn Taymiyya : il n'est pas rapporté des Compagnons (Qâ'ida Jalîla). Le tawassul légitime se fait par les Noms d'Allah, la foi et les bonnes œuvres.
 
 ### Q2 : Peut-on demander l'invocation au mort ?
 
-**Réponse** : Non, car le mort n'entend pas et ne répond pas. C'est une innovation menant au Shirk.
+**Réponse** : ﴿ إِن تَدْعُوهُمْ لَا يَسْمَعُوا دُعَاءَكُمْ وَلَوْ سَمِعُوا مَا اسْتَجَابُوا لَكُمْ ﴾ (Fâtir : 14).
 
 ### Q3 : Quelle différence entre Tabarruk et Tawassul ?
 
 | Tabarruk | Tawassul |
 |----------|----------|
-| Demander la bénédiction de quelque chose | Se rapprocher d'Allah par quelque chose |
-| Par la personne du Prophète ﷺ de son vivant : permis | Par les œuvres et les Noms : légitime |
+| Rechercher la bénédiction : quand le Prophète ﷺ faisait ses ablutions, les Compagnons se disputaient presque l'eau de ses ablutions (Al-Bukhari 189) | Se rapprocher d'Allah par Ses Noms (Al-A'râf : 180) et les bonnes œuvres (Al-Bukhari 2272) |
 
 ---
 
 ## 📌 Récit des Compagnons : La demande de pluie de 'Umar par al-'Abbâs
 
-Lorsque les gens furent frappés par la sécheresse à l'époque de 'Umar ibn al-Khattâb رضي الله عنه, il sortit avec les gens pour demander la pluie.
+Lorsque les gens étaient frappés par la sécheresse, 'Umar ibn al-Khattâb رضي الله عنه demandait la pluie par al-'Abbâs ibn 'Abd al-Muttalib.
 
-'Umar dit : **« Ô Allah ! Nous faisions le tawassul vers Toi par notre Prophète et Tu nous donnais la pluie. Nous faisons maintenant le tawassul vers Toi par l'oncle de notre Prophète, alors donne-nous la pluie. »**
+'Umar disait : **« Ô Allah ! Nous faisions le tawassul vers Toi par notre Prophète et Tu nous donnais la pluie. Nous faisons maintenant le tawassul vers Toi par l'oncle de notre Prophète : donne-nous la pluie. »**
 
-Puis il dit à al-'Abbâs : **« Lève-toi et invoque Allah. »**
+Et ils recevaient la pluie. (Al-Bukhari 1010)
 
-Al-'Abbâs se leva et invoqua, et ils reçurent la pluie.
-
-**La grande leçon :**
-- Si le tawassul par la personne du Prophète ﷺ ou son rang était permis, ils ne se seraient pas tournés vers al-'Abbâs !
-- Ils ont fait le tawassul **par l'invocation d'al-'Abbâs** car il était vivant et pouvait invoquer.
+**La leçon, selon Ibn Taymiyya (Qâ'ida Jalîla) :**
+- Ils ont fait le tawassul **par l'invocation d'al-'Abbâs**, vivant, et non par la personne du Prophète ﷺ après sa mort.
 
 ---
 
@@ -279,15 +243,15 @@ Al-'Abbâs se leva et invoqua, et ils reçurent la pluie.
 
 Trois hommes trouvèrent refuge dans une grotte pour passer la nuit, quand un rocher dévala et bloqua l'entrée de la grotte.
 
-L'un d'eux dit : **« Seul le fait d'invoquer Allah par vos bonnes œuvres peut vous sauver. »**
+Ils se dirent : **« Seul le fait d'invoquer Allah par vos bonnes œuvres peut vous sauver. »**
 
-- Le premier fit le tawassul par sa piété envers ses parents
+- Le premier fit le tawassul par sa bonté envers ses parents
 - Le deuxième fit le tawassul par sa chasteté face à la fornication
 - Le troisième fit le tawassul par son honnêteté à rendre le salaire
 
-À chaque invocation, le rocher s'écarta d'un tiers jusqu'à ce qu'ils sortent.
+À chaque invocation, le rocher s'écarta un peu, jusqu'à ce qu'ils sortent. (Al-Bukhari 2272)
 
-**La leçon** : Voilà le tawassul légitime — par les bonnes œuvres, pas par les personnes des créatures.
+**La leçon** : Voilà le tawassul légitime, par les bonnes œuvres.
 
 ---
 
@@ -300,9 +264,8 @@ L'un d'eux dit : **« Seul le fait d'invoquer Allah par vos bonnes œuvres peut 
 **Question** : Quel est le jugement ?
 
 **Réponse** :
-- ⚠️ **Innovation** non rapportée des Compagnons
-- ❌ Ce n'est pas du shirk car il invoque Allah
-- ✅ **Le mieux** : « Ô Allah, je Te demande par Tes Beaux Noms... » ou « par ma foi en Toi... »
+- ⚠️ Ibn Taymiyya : non rapporté des Compagnons (Qâ'ida Jalîla)
+- ✅ **Le mieux** : « Ô Allah, je Te demande par Tes Beaux Noms… » (Al-A'râf : 180), ou par l'attestation de Ton unicité (At-Tirmidhi 3475)
 
 ---
 
@@ -313,21 +276,8 @@ L'un d'eux dit : **« Seul le fait d'invoquer Allah par vos bonnes œuvres peut 
 **Question** : Quel est le jugement ?
 
 **Réponse** :
-- 🔴 **Demander l'intercession au mort = shirk**
-- Le mort n'entend pas et ne répond pas
-- ✅ Invoque Allah directement : ﴿ ادْعُونِي أَسْتَجِبْ لَكُمْ ﴾
-
----
-
-### Cas 3 : « Par le droit des saints et des pieux »
-
-**Quelqu'un** dit : « Ô Allah, par le droit de Tes saints pieux, accorde-moi ma subsistance. »
-
-**Question** : Quel est le jugement ?
-
-**Réponse** :
-- ⚠️ **Innovation** — les créatures n'ont pas de droit sur Allah
-- ✅ **Le correct** : Se tourner vers Allah par Ses Noms et Attributs
+- 🔴 **Placer des intermédiaires qu'on invoque et à qui l'on demande l'intercession** : deuxième annulateur de l'épître Nawâqid al-Islâm (leçon 1)
+- ✅ Invoque Allah directement : ﴿ ادْعُونِي أَسْتَجِبْ لَكُمْ ﴾ (Ghâfir : 60)
 
 ---
 
@@ -335,9 +285,11 @@ L'un d'eux dit : **« Seul le fait d'invoquer Allah par vos bonnes œuvres peut 
 
 | Ouvrage | Auteur |
 |---------|--------|
-| At-Tawassul Anwâ'uhu wa Ahkâmuhu | Al-Albani |
-| Qâ'idah Jalîlah fî at-Tawassul | Ibn Taymiyyah |
-| Fath al-Majîd | Abd ar-Rahmân Âl ash-Sheikh |
+| Le Coran | — |
+| Sahîh al-Bukhârî, Sahîh Muslim | — |
+| Sunan Abî Dâwûd, Jâmi' at-Tirmidhî | — |
+| Qâ'ida Jalîla fî at-Tawassul wal-Wasîla | Ibn Taymiyyah |
+| Nawâqid al-Islâm | Muhammad ibn 'Abd al-Wahhâb |
 
 ---
 

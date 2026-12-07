@@ -1,6 +1,7 @@
 /**
  * Leçon 005: L'Alliance et le Désaveu — Concept et Règles
  * الولاء والبراء — مفهومه وضوابطه
+ * Version vérifiée (sources : Coran, Bukhari, Muslim, Abu Dawud, Nasa'i)
  */
 
 const content = `
@@ -18,13 +19,7 @@ const content = `
 | Terme | Signification |
 |-------|---------------|
 | **Al-Walâ' (الولاء)** | La proximité, le soutien et l'amour |
-| **Al-Barâ' (البراء)** | L'éloignement, la séparation et la haine |
-
-### Sens terminologique
-| Terme | Définition |
-|-------|------------|
-| **Al-Walâ'** | Aimer les croyants, les soutenir et se rapprocher d'eux |
-| **Al-Barâ'** | Détester les mécréants, s'éloigner d'eux et les prendre comme ennemis pour Allah |
+| **Al-Barâ' (البراء)** | L'éloignement et la séparation |
 
 ---
 
@@ -34,54 +29,26 @@ const content = `
 
 | Preuve | Signification |
 |--------|---------------|
-| ﴿ إِنَّمَا وَلِيُّكُمُ اللَّهُ وَرَسُولُهُ وَالَّذِينَ آمَنُوا ﴾ | L'alliance est pour les croyants |
-| ﴿ وَالَّذِينَ كَفَرُوا بَعْضُهُمْ أَوْلِيَاءُ بَعْضٍ ﴾ | Les mécréants s'allient entre eux |
-| ﴿ لَّا تَجِدُ قَوْمًا يُؤْمِنُونَ بِاللَّهِ... يُوَادُّونَ مَنْ حَادَّ اللَّهَ ﴾ | Négation de la foi pour celui qui s'allie aux mécréants |
+| ﴿ إِنَّمَا وَلِيُّكُمُ اللَّهُ وَرَسُولُهُ وَالَّذِينَ آمَنُوا ﴾ (Al-Mâ'idah : 55) | L'alliance est pour les croyants |
+| ﴿ وَالَّذِينَ كَفَرُوا بَعْضُهُمْ أَوْلِيَاءُ بَعْضٍ ﴾ (Al-Anfâl : 73) | Les mécréants s'allient entre eux |
+| ﴿ لَّا تَجِدُ قَوْمًا يُؤْمِنُونَ بِاللَّهِ وَالْيَوْمِ الْآخِرِ يُوَادُّونَ مَنْ حَادَّ اللَّهَ وَرَسُولَهُ ﴾ (Al-Mujâdalah : 22) | La foi ne s'accorde pas avec l'affection pour ceux qui s'opposent à Allah et à Son Messager |
 
-### Le lien le plus fort de la foi
+### Aimer pour Allah
 
-> **« Le lien le plus fort de la foi : l'amour pour Allah et la haine pour Allah. »**
-> — Ahmad, jugé hasan par Al-Albani (Sahih al-Jami' 2539) — chaîne discutée mais le sens est soutenu par d'autres textes
+> **« Quiconque aime pour Allah, déteste pour Allah, donne pour Allah et refuse pour Allah a parachevé la foi. »**
+> — Abu Dawud (4681)
 
----
-
-## 📋 Niveaux de l'Alliance et du Désaveu
-
-### Niveaux d'alliance envers les croyants
-
-| Niveau | Exemple |
-|--------|---------|
-| **L'amour pour Allah** | Aimer les gens de foi et d'obéissance |
-| **Le soutien** | Les aider et les assister |
-| **L'alliance** | La proximité et le soutien |
-
-### Niveaux de désaveu des mécréants
-
-| Niveau | Jugement |
-|--------|----------|
-| **La haine pour Allah** | Obligatoire |
-| **Ne pas les imiter** | Obligatoire dans ce qui leur est spécifique |
-| **Ne pas les soutenir contre les musulmans** | Obligatoire, peut être un annulateur |
+> **« Trois choses, celui qui les possède goûte la douceur de la foi »**, dont : **« aimer une personne qu'il n'aime que pour Allah »**.
+> — Al-Bukhari (16), Muslim (43)
 
 ---
 
-## ⚠️ L'Alliance Interdite et Annulatrice
-
-### L'alliance qui annule l'Islam
+## ⚠️ L'Alliance Interdite
 
 | Forme | Preuve |
 |-------|--------|
-| **Aider les mécréants contre les musulmans** | ﴿ وَمَن يَتَوَلَّهُم مِّنكُمْ فَإِنَّهُ مِنْهُمْ ﴾ |
-| **Être satisfait de leur mécréance** | Fait sortir de la religion |
-| **Aimer leur mécréance et leur religion** | Fait sortir de la religion |
-
-### L'alliance interdite mais non annulatrice
-
-| Forme | Jugement |
-|-------|----------|
-| **Les flatter par peur** | Interdit mais pas mécréance |
-| **Pencher vers eux pour ce monde** | Grand péché |
-| **Les imiter dans ce qui n'est pas une adoration** | Interdit ou détestable |
+| **Soutenir les polythéistes et les aider contre les musulmans** | ﴿ وَمَن يَتَوَلَّهُم مِّنكُمْ فَإِنَّهُ مِنْهُمْ ﴾ (Al-Mâ'idah : 51) ; huitième annulateur de l'épître Nawâqid al-Islâm (leçon 1) |
+| **Imiter les autres** | « Quiconque imite un peuple fait partie d'eux » (Abu Dawud 4031) |
 
 ---
 
@@ -91,21 +58,21 @@ const content = `
 
 | Affaire | Preuve |
 |---------|--------|
-| **L'achat et la vente** | Le Prophète ﷺ a traité avec les Juifs |
-| **La justice envers eux** | ﴿ وَلَا يَجْرِمَنَّكُمْ شَنَآنُ قَوْمٍ عَلَىٰ أَلَّا تَعْدِلُوا ﴾ |
-| **La bienfaisance envers les non-combattants** | ﴿ لَّا يَنْهَاكُمُ اللَّهُ عَنِ الَّذِينَ لَمْ يُقَاتِلُوكُمْ ﴾ |
-| **Les liens de parenté mécréante** | Asmâ' bint Abî Bakr et sa mère |
-| **L'appel à l'Islam** | Les inviter à l'Islam |
+| **L'achat et la vente** | Le Prophète ﷺ acheta de la nourriture à un Juif, à terme, et lui laissa en gage une cotte de mailles (Al-Bukhari 2068) |
+| **La justice envers eux** | ﴿ وَلَا يَجْرِمَنَّكُمْ شَنَآنُ قَوْمٍ عَلَىٰ أَلَّا تَعْدِلُوا ﴾ (Al-Mâ'idah : 8) |
+| **La bienfaisance envers les non-combattants** | ﴿ لَّا يَنْهَاكُمُ اللَّهُ عَنِ الَّذِينَ لَمْ يُقَاتِلُوكُمْ فِي الدِّينِ ﴾ (Al-Mumtahanah : 8) |
+| **Les liens de parenté** | Asmâ' bint Abî Bakr demanda si elle devait recevoir sa mère polythéiste : « Oui, garde le lien avec ta mère » (Al-Bukhari 2620) |
+| **L'appel à l'Islam** | ﴿ ادْعُ إِلَىٰ سَبِيلِ رَبِّكَ بِالْحِكْمَةِ وَالْمَوْعِظَةِ الْحَسَنَةِ ﴾ (An-Nahl : 125) |
 
 ---
 
 ## 🎯 Cas Contemporains
 
-### 🎄 Cas 1: Participer à Noël avec la belle-famille non-musulmane
+### 🎄 Cas 1: Noël avec la belle-famille non-musulmane
 
 > **Situation:** Fatima est mariée à un converti. Sa belle-mère chrétienne les invite à Noël. Le mari veut y aller pour maintenir les liens familiaux.
 
-**❓ Peuvent-ils participer à la fête de Noël ?**
+**❓ Que disent les textes ?**
 
 <details>
 <summary>📜 Voir la réponse</summary>
@@ -114,11 +81,10 @@ const content = `
 
 | Critère | Application |
 |---------|-------------|
-| Participer aux rituels religieux | Interdit |
-| Simple repas familial après | Avis divergents, la prudence est préférable |
-| Alternative | Leur rendre visite un autre jour, offrir un cadeau |
+| Les fêtes des musulmans | « Vous aviez deux jours où vous vous divertissiez ; Allah vous les a remplacés par meilleurs : le jour du Fitr et le jour de l'Adha » (An-Nasa'i 1556) |
+| Le lien avec la mère non-musulmane | « Garde le lien avec ta mère » (Al-Bukhari 2620) |
 
-> 💡 **Règle:** On maintient les liens de parenté sans participer aux rituels religieux. La bienfaisance envers les non-combattants est permise, mais sans approuver leurs rites.
+> 💡 **Règle:** Les fêtes des musulmans sont le Fitr et l'Adha (An-Nasa'i 1556), et le lien avec les parents non-musulmans est maintenu (Al-Bukhari 2620).
 
 </details>
 
@@ -126,7 +92,7 @@ const content = `
 
 ### 🏢 Cas 2: Travailler dans une entreprise de produits haram
 
-> **Situation:** Youssef a reçu une offre bien payée dans une entreprise qui produit de l'alcool. Il serait comptable, sans toucher à l'alcool directement.
+> **Situation:** Youssef a reçu une offre bien payée dans une entreprise qui produit de l'alcool.
 
 **❓ Peut-il accepter ce travail ?**
 
@@ -137,11 +103,10 @@ const content = `
 
 | Critère | Application |
 |---------|-------------|
-| Aide au péché (i'ânah 'ala al-ithm) | Interdit par le Coran |
-| Comptabilité dans ce cas | Participe au fonctionnement de l'entreprise |
-| Même sans toucher le haram | Le salaire provient du haram |
+| Le Coran | ﴿ وَلَا تَعَاوَنُوا عَلَى الْإِثْمِ وَالْعُدْوَانِ ﴾ (Al-Mâ'idah : 2) |
+| La Sunna | « Allah a maudit le vin, celui qui le boit, celui qui le sert, celui qui le vend, celui qui l'achète, celui qui le presse, celui pour qui on le presse, celui qui le transporte et celui à qui on le transporte » (Abu Dawud 3674) |
 
-> 💡 **Règle:** Le Prophète ﷺ a maudit dix catégories liées à l'alcool, dont celui qui aide à sa production. Chercher un travail halal.
+> 💡 **Règle:** Ne pas s'entraider dans le péché (Al-Mâ'idah : 2).
 
 </details>
 
@@ -151,7 +116,7 @@ const content = `
 
 > **Situation:** Karim a un ami d'enfance, Marc, athée mais très respectueux de l'Islam. Il ne boit pas devant lui et pose des questions sincères.
 
-**❓ Peut-il maintenir cette amitié ?**
+**❓ Comment se comporter avec lui ?**
 
 <details>
 <summary>📜 Voir la réponse</summary>
@@ -160,57 +125,25 @@ const content = `
 
 | Critère | Application |
 |---------|-------------|
-| Amitié de cœur (mawâlah) | Déconseillée |
-| Relations cordiales (mudârah) | Permises |
-| Opportunité de da'wah | Recommandée |
+| La bienfaisance et la justice | Permises envers qui ne combat pas les musulmans (Al-Mumtahanah : 8) |
+| L'appel à l'Islam | Avec sagesse et bonne exhortation (An-Nahl : 125) |
 
-> 💡 **Règle:** On distingue l'alliance du cœur (mawâlah - interdite) de la fréquentation avec bienveillance pour l'appeler à l'Islam. Le Prophète ﷺ était bienveillant avec les non-musulmans sans les prendre pour alliés intimes.
+> 💡 **Règle:** Bienfaisance et justice envers lui (Al-Mumtahanah : 8), et l'appel à l'Islam avec sagesse (An-Nahl : 125).
 
 </details>
 
 ---
 
-### 🗳️ Cas 4: Voter pour un candidat non-musulman
+### 💑 Cas 4: Mariage avec une chrétienne
 
-> **Situation:** Aux élections locales, le seul candidat honnête et juste est non-musulman. L'autre candidat, "musulman", est corrompu.
+> **Situation:** Ahmed veut épouser Marie, chrétienne. Elle refuse de se convertir mais accepte d'élever les enfants musulmans.
 
-**❓ Peut-on voter pour le non-musulman ?**
-
-<details>
-<summary>📜 Voir la réponse</summary>
-
-**📖 Analyse:**
-
-| Critère | Application |
-|---------|-------------|
-| Principe de moindre mal | Appliqué par les savants contemporains |
-| Défendre les intérêts des musulmans | Permis |
-| Ce n'est pas une alliance de cœur | C'est un choix pragmatique |
-
-> 💡 **Règle:** Voter n'est pas une alliance religieuse mais un choix d'intérêt. Choisir le moins nuisible pour la communauté est permis selon de nombreux savants.
-
-</details>
-
----
-
-### 💑 Cas 5: Mariage avec une chrétienne pratiquante
-
-> **Situation:** Ahmed veut épouser Marie, chrétienne pratiquante. Elle refuse de se convertir mais accepte d'élever les enfants musulmans.
-
-**❓ Ce mariage est-il conseillé ?**
+**❓ Ce mariage est-il permis ?**
 
 <details>
 <summary>📜 Voir la réponse</summary>
 
-**📖 Analyse:**
-
-| Critère | Application |
-|---------|-------------|
-| Liceité de base | Permis d'épouser une kitabiyyah chaste |
-| Conditions | Qu'elle soit vraiment chrétienne (pas athée) et chaste |
-| Recommandation | Déconseillé si risque pour la foi des enfants |
-
-> 💡 **Règle:** Le mariage avec les gens du Livre est permis mais déconseillé par beaucoup de savants contemporains vu les défis éducatifs et identitaires.
+> 💡 **Règle:** ﴿ وَالْمُحْصَنَاتُ مِنَ الَّذِينَ أُوتُوا الْكِتَابَ مِن قَبْلِكُمْ ﴾ (Al-Mâ'idah : 5) : les femmes chastes parmi les gens du Livre sont permises en mariage.
 
 </details>
 
@@ -218,96 +151,37 @@ const content = `
 
 ## 💭 Réflexion
 
-> *« L'alliance et le désaveu sont le complément du Tawhid. Aimer pour Allah et détester pour Allah est le lien le plus solide de la foi. »*
-
-— Enseignement des savants
+> *« Quiconque aime pour Allah, déteste pour Allah, donne pour Allah et refuse pour Allah a parachevé la foi. » (Abu Dawud 4681)*
 
 ---
 
 ## ❓ Questions Fréquentes
 
-### Q1 : Est-il permis de féliciter les mécréants pour leurs fêtes ?
+### Q1 : La haine des mécréants signifie-t-elle l'injustice envers eux ?
 
-**Réponse** : Non, selon la majorité des savants, car c'est approuver leurs rites faux.
-
-### Q2 : Quelle différence entre l'alliance (Muwâlât) et la complaisance (Mudârât) ?
-
-| L'alliance (Muwâlât) | La complaisance (Mudârât) |
-|----------------------|---------------------------|
-| Amour du cœur et soutien | Adoucir la parole pour repousser le mal |
-| Interdite ou annulatrice | Permise par intérêt |
-
-### Q3 : La haine des mécréants signifie-t-elle l'injustice envers eux ?
-
-**Réponse** : Non, la haine est dans le cœur pour leur mécréance, mais la justice est obligatoire envers tous.
+**Réponse** : Non : ﴿ اعْدِلُوا هُوَ أَقْرَبُ لِلتَّقْوَىٰ ﴾ (Al-Mâ'idah : 8). La justice est due à tous.
 
 ---
 
-## 📌 Récit des Salaf : Abu Bakr et son fils 'Abd ar-Rahmân à Badr
+## 📌 Récit des Compagnons : Asmâ' et sa mère
 
-Lors de la bataille de Badr, **'Abd ar-Rahmân ibn Abî Bakr** était encore mécréant. Il sortit avec les polythéistes pour combattre les musulmans.
+Au temps du pacte avec Quraysh, la mère d'**Asmâ' bint Abî Bakr**, encore polythéiste, vint la voir, désireuse de son lien. Asmâ' demanda au Prophète ﷺ : « Dois-je garder le lien avec ma mère ? » Il répondit : **« Oui, garde le lien avec ta mère. »** (Al-Bukhari 2620)
 
-Dans la bataille, 'Abd ar-Rahmân cherchait son père **Abu Bakr as-Siddîq** رضي الله عنه pour le défier et le tuer !
-
-Après la conversion de 'Abd ar-Rahmân à l'Islam, il dit à son père : **« Ô père ! Je t'ai vu à Badr mais je me suis détourné et ne t'ai pas tué. »**
-
-Abu Bakr رضي الله عنه répondit : **« Quant à moi, si je t'avais vu, je t'aurais tué ! »**
-
-**La leçon à retenir** : Voilà la véritable alliance et le désaveu — l'amour d'Allah et de Son Messager au-dessus de tout amour, même s'il s'agit des plus proches. Mais vois comment 'Abd ar-Rahmân s'est converti ensuite et devint l'un des meilleurs Compagnons !
+**La leçon à retenir** : ﴿ لَّا يَنْهَاكُمُ اللَّهُ عَنِ الَّذِينَ لَمْ يُقَاتِلُوكُمْ فِي الدِّينِ ... أَن تَبَرُّوهُمْ وَتُقْسِطُوا إِلَيْهِمْ ﴾ (Al-Mumtahanah : 8).
 
 ---
 
 ## 🎯 Cas pratiques contemporains : L'alliance et le désaveu à notre époque
 
-### Cas 1 : Assister à un mariage à l'église
-
-**Ahmad** est invité au mariage de son collègue **Jean** à l'église. Jean est son ami au travail depuis des années.
-
-**Question** : Peut-il y assister ?
-
-**Réponse** :
-- **Assister aux rites religieux à l'église** : Interdit, car c'est participer aux rites de la mécréance
-- **Le féliciter hors de l'église** : Sujet à divergence, la prudence est de s'abstenir
-- **Alternative** : Il peut lui offrir un cadeau licite sans assister à la cérémonie religieuse
-
----
-
-### Cas 2 : Travailler dans une entreprise de boissons alcoolisées
-
-**Khalid** est ingénieur et a trouvé un excellent poste dans une entreprise qui fabrique des boissons alcoolisées.
-
-**Question** : Peut-il accepter ?
-
-**Réponse** :
-- **Travailler dans la fabrication de l'illicite** : Interdit car c'est aider au péché
-- ﴿ وَلَا تَعَاوَنُوا عَلَى الْإِثْمِ وَالْعُدْوَانِ ﴾
-- **Alternative** : Chercher un travail licite même avec un salaire moindre, et Allah pourvoit aux pieux
-
----
-
-### Cas 3 : Faire un don à une association caritative non-musulmane
-
-**Fatima** veut faire un don à une association qui aide les pauvres, mais c'est une association chrétienne.
-
-**Question** : Est-ce permis ?
-
-**Réponse** :
-- **Si elle aide uniquement les pauvres** : Permis, car c'est de la bienfaisance permise
-- **Si elle fait du prosélytisme** : Interdit car c'est soutenir l'évangélisation
-- **Le mieux** : Donner aux associations islamiques fiables
-
----
-
-### Cas 4 : Le soldat musulman dans une armée occidentale
+### Cas 1 : Le soldat musulman dans une armée occidentale
 
 **Muhammad** est soldat dans l'armée d'un pays occidental, et peut être envoyé combattre des musulmans.
 
 **Question** : Quelle est sa position ?
 
 **Réponse** :
-- **Combattre les musulmans au profit des mécréants** : Parmi les plus grands annulateurs de l'Islam
-- ﴿ وَمَن يَتَوَلَّهُم مِّنكُمْ فَإِنَّهُ مِنْهُمْ ﴾
-- **Le devoir** : Refuser les ordres de tuer les musulmans même s'il est emprisonné, et chercher à sortir de cette situation
+- **Aider les polythéistes contre les musulmans** : huitième annulateur de l'épître Nawâqid al-Islâm ; ﴿ وَمَن يَتَوَلَّهُم مِّنكُمْ فَإِنَّهُ مِنْهُمْ ﴾ (Al-Mâ'idah : 51)
+- **L'obéissance** : « Écouter et obéir est un devoir, tant qu'on n'ordonne pas un péché ; si l'on ordonne un péché, pas d'écoute ni d'obéissance » (Al-Bukhari 7144)
 
 ---
 
@@ -320,10 +194,9 @@ Abu Bakr رضي الله عنه répondit : **« Quant à moi, si je t'avais vu,
 **Comment équilibres-tu entre :**
 - Le devoir d'appeler à Allah
 - Et le bon comportement envers tous
-- Et la préservation de ton identité islamique
-- Et ne pas te dissoudre dans leur culture ?
+- Et la préservation de ton identité islamique ?
 
-Rappelle-toi : Le Prophète ﷺ avait le meilleur comportement envers tous, et malgré cela, il n'a jamais fait le moindre compromis sur sa religion !
+Rappelle-toi : ﴿ وَإِنَّكَ لَعَلَىٰ خُلُقٍ عَظِيمٍ ﴾ (Al-Qalam : 4), et ﴿ لَكُمْ دِينُكُمْ وَلِيَ دِينِ ﴾ (Al-Kâfirûn : 6).
 
 ---
 
@@ -331,9 +204,10 @@ Rappelle-toi : Le Prophète ﷺ avait le meilleur comportement envers tous, et m
 
 | Ouvrage | Auteur |
 |---------|--------|
-| Al-Walâ' wal-Barâ' fî al-Islâm | Muhammad Sa'îd al-Qahtâni |
-| Majmû' al-Fatâwâ | Ibn Taymiyyah |
-| Iqtidâ' as-Sirât al-Mustaqîm | Ibn Taymiyyah |
+| Le Coran | — |
+| Sahîh al-Bukhârî, Sahîh Muslim | — |
+| Sunan Abî Dâwûd, Sunan an-Nasâ'î | — |
+| Nawâqid al-Islâm | Muhammad ibn 'Abd al-Wahhâb |
 
 ---
 

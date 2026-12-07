@@ -1,13 +1,14 @@
 /**
  * Leçon 001: Les Annulateurs de l'Islam — Introduction
  * نواقض الإسلام — مقدمة
+ * Version vérifiée (sources : Coran, Bukhari, Muslim, Tirmidhi, Abu Dawud ; Nawâqid al-Islâm ; Madârij as-Sâlikîn)
  */
 
 const content = `
 # 📜 Les Annulateurs de l'Islam — Introduction
 
 > **﴿ إِنَّ الدِّينَ عِندَ اللَّهِ الْإِسْلَامُ ﴾**
-> *« Certes, la religion auprès d'Allah est l'Islam. »* — [Âl 'Imrân : 19]
+> *« Certes, la religion auprès d'Allah, c'est l'Islam. »* — [Âl 'Imrân : 19]
 
 ---
 
@@ -15,33 +16,22 @@ const content = `
 
 ### Sens linguistique
 
-**النواقض** (Nawâqid) : pluriel de Nâqid, de « naqada » = annuler, invalider, détruire.
+**النواقض** (Nawâqid) : pluriel de Nâqid, de « naqada » = annuler, invalider, défaire.
 
 ### Sens terminologique
 
 | Terme | Définition |
 |-------|------------|
-| **Annulateurs de l'Islam** | Paroles, actes ou croyances qui font sortir leur auteur de l'Islam |
-| **Kufr Akbar (majeur)** | Ce qui fait sortir de la religion et annule les œuvres |
-| **Kufr Asghar (mineur)** | Ce qui ne fait pas sortir mais constitue un péché grave |
+| **Annulateurs de l'Islam** | Croyances, paroles ou actes qui font sortir leur auteur de l'Islam |
+| **Kufr Akbar (majeur)** | Ibn al-Qayyim : il entraîne l'éternité en Enfer (Madârij as-Sâlikîn) |
+| **Kufr Asghar (mineur)** | Ibn al-Qayyim : il expose à la menace, sans l'éternité en Enfer (Madârij as-Sâlikîn) |
 
 ---
 
-## ⚠️ Importance de ce Sujet
+## ⚠️ Avertissement prophétique
 
-### Pourquoi étudier les annulateurs ?
-
-| Raison | Explication |
-|--------|-------------|
-| **Préserver sa foi** | Connaître ce qui invalide la croyance pour l'éviter |
-| **Corriger les erreurs** | Beaucoup tombent dans les annulateurs par ignorance |
-| **Répondre aux ambiguïtés** | Comprendre les limites de la foi et de la mécréance |
-| **Éviter l'excès** | Ne pas accuser les musulmans de mécréance injustement |
-
-### Avertissement prophétique
-
-> **« مَنْ قَالَ لأَخِيهِ: يَا كَافِرُ، فَقَدْ بَاءَ بِهَا أَحَدُهُمَا »**
-> *« Celui qui dit à son frère : "Ô mécréant !", cette parole retombe sur l'un des deux. »*
+> **« أَيُّمَا رَجُلٍ قَالَ لأَخِيهِ يَا كَافِرُ فَقَدْ بَاءَ بِهَا أَحَدُهُمَا »**
+> *« Quiconque dit à son frère : "Ô mécréant !", cette parole retombe sur l'un des deux. »*
 > — Al-Bukhari (6104), Muslim (60)
 
 ---
@@ -50,92 +40,62 @@ const content = `
 
 ### La mécréance majeure (qui fait sortir de l'Islam)
 
-| Type | Définition | Exemple |
-|------|------------|---------|
-| **Kufr al-Juhûd** | Nier ce qui est connu de la religion par nécessité | Nier l'existence d'Allah |
-| **Kufr at-Takdhîb** | Démentir Allah ou Son Messager | Démentir le Coran |
-| **Kufr al-Istikbâr** | Refus et orgueil malgré la connaissance | La mécréance d'Iblis |
-| **Kufr al-I'râd** | Délaisser totalement la religion | Ne rien apprendre ni pratiquer |
-| **Kufr an-Nifâq** | Afficher l'Islam en cachant la mécréance | Les hypocrites |
+Ibn al-Qayyim en compte cinq sortes (Madârij as-Sâlikîn) :
+
+| Type | Définition |
+|------|------------|
+| **Kufr at-Takdhîb** | Le démenti |
+| **Kufr al-Istikbâr** | Le refus par orgueil malgré la reconnaissance, comme Iblis : ﴿ أَبَىٰ وَاسْتَكْبَرَ وَكَانَ مِنَ الْكَافِرِينَ ﴾ (Al-Baqarah : 34) |
+| **Kufr al-I'râd** | Le fait de se détourner |
+| **Kufr ash-Shakk** | Le doute |
+| **Kufr an-Nifâq** | L'hypocrisie |
 
 ### La mécréance mineure
 
-| Type | Exemple | Preuve |
-|------|---------|--------|
-| **Ingratitude envers les bienfaits** | Nier les faveurs d'Allah | ﴿ وَضَرَبَ اللَّهُ مَثَلًا قَرْيَةً ﴾ |
-| **Combat entre musulmans** | Se battre entre croyants | « L'insulte du musulman est perversion, le combattre est mécréance » |
-| **Jurer par autre qu'Allah** | Jurer par les ancêtres ou les saints | « Celui qui jure par autre qu'Allah a mécru » |
+| Type | Preuve |
+|------|--------|
+| **Ingratitude envers les bienfaits** | ﴿ فَكَفَرَتْ بِأَنْعُمِ اللَّهِ ﴾ (An-Nahl : 112) |
+| **Combat entre musulmans** | « Insulter le musulman est une perversion, et le combattre est une mécréance » (Al-Bukhari 48, Muslim 64) |
+| **Attaquer les lignages et se lamenter sur le mort** | « Deux choses chez les gens sont de la mécréance : attaquer les lignages et se lamenter sur le mort » (Muslim 67) |
+| **Jurer par autre qu'Allah** | « Quiconque jure par autre qu'Allah a mécru ou a associé » (At-Tirmidhi 1535, Abu Dawud 3251) ; at-Tirmidhi rapporte que des savants le comprennent comme une mise en garde sévère |
 
 ---
 
 ## 🔟 Les Dix Annulateurs
 
-### Selon Sheikh Muhammad ibn Abd al-Wahhab رحمه الله
+### D'après l'épître Nawâqid al-Islâm de Muhammad ibn 'Abd al-Wahhâb
 
-| # | Annulateur | Explication résumée |
-|---|------------|---------------------|
-| 1 | **L'association à Allah (Shirk)** | Vouer l'adoration à autre qu'Allah |
-| 2 | **Prendre des intermédiaires** | Invoquer et implorer autre qu'Allah |
-| 3 | **Ne pas considérer les polythéistes comme mécréants** | Douter de la mécréance de ceux qu'Allah a déclarés mécréants |
-| 4 | **Croire qu'une autre voie est meilleure** | Préférer les lois humaines à la Shari'ah |
-| 5 | **Détester ce que le Messager a apporté** | Haïr les jugements de l'Islam |
-| 6 | **Se moquer de la religion** | Railler Allah, Son Messager ou Sa religion |
-| 7 | **La magie** | La pratiquer ou l'approuver |
-| 8 | **Soutenir les polythéistes contre les musulmans** | Aider les mécréants contre les croyants |
-| 9 | **Délaisser totalement la religion** | Ne rien apprendre ni pratiquer |
-| 10 | **Croire qu'on peut sortir de la Shari'ah** | Comme Al-Khadir avec Moussa |
+| # | Annulateur | Verset |
+|---|------------|--------|
+| 1 | **L'association dans l'adoration d'Allah (Shirk)** | An-Nisâ' : 48 ; Al-Mâ'idah : 72 |
+| 2 | **Placer entre soi et Allah des intermédiaires** qu'on invoque, à qui on demande l'intercession et sur qui on s'en remet | — |
+| 3 | **Ne pas tenir les polythéistes pour mécréants**, douter de leur mécréance ou approuver leur doctrine | — |
+| 4 | **Croire qu'une autre guidée est plus parfaite que celle du Prophète ﷺ**, ou qu'un autre jugement est meilleur que le sien | — |
+| 5 | **Détester quelque chose de ce que le Messager ﷺ a apporté**, même en le pratiquant | Muhammad : 9 |
+| 6 | **Se moquer de quelque chose de la religion du Messager ﷺ**, de sa récompense ou de son châtiment | At-Tawbah : 65-66 |
+| 7 | **La magie** : la pratiquer ou l'agréer | Al-Baqarah : 102 |
+| 8 | **Soutenir les polythéistes et les aider contre les musulmans** | Al-Mâ'idah : 51 |
+| 9 | **Croire que certains peuvent sortir de la Loi de Muhammad ﷺ**, comme al-Khadir a pu sortir de la Loi de Moussa | — |
+| 10 | **Se détourner de la religion d'Allah**, sans l'apprendre ni la pratiquer | As-Sajdah : 22 |
+
+L'épître conclut : il n'y a pas de différence, pour tous ces annulateurs, entre celui qui plaisante, celui qui est sérieux et celui qui a peur, sauf celui qui est contraint.
 
 ---
 
-## ⚖️ Conditions et Empêchements du Takfir
-
-### Conditions pour juger un individu
-
-| Condition | Explication |
-|-----------|-------------|
-| **La science** | Qu'il sache que son acte est mécréance |
-| **L'intention** | Qu'il ait voulu l'acte |
-| **Le libre arbitre** | Qu'il ne soit pas contraint |
-| **La maturité et la raison** | Qu'il soit pubère et sain d'esprit |
-
-### Empêchements du Takfir
+## ⚖️ Ce qui Empêche de Juger une Personne Mécréante
 
 | Empêchement | Preuve |
 |-------------|--------|
-| **L'ignorance** | ﴿ وَمَا كُنَّا مُعَذِّبِينَ حَتَّىٰ نَبْعَثَ رَسُولًا ﴾ |
-| **La contrainte** | ﴿ إِلَّا مَنْ أُكْرِهَ وَقَلْبُهُ مُطْمَئِنٌّ بِالْإِيمَانِ ﴾ |
-| **L'interprétation erronée** | L'ijtihad incorrect avec bonne intention |
-| **L'erreur** | La faute non intentionnelle |
+| **L'ignorance** | ﴿ وَمَا كُنَّا مُعَذِّبِينَ حَتَّىٰ نَبْعَثَ رَسُولًا ﴾ (Al-Isrâ' : 15) ; l'homme qui demanda qu'on brûle son corps en disant « si mon Seigneur me reprend, Il me châtiera », et à qui Allah pardonna (Al-Bukhari 3481) |
+| **La contrainte** | ﴿ إِلَّا مَنْ أُكْرِهَ وَقَلْبُهُ مُطْمَئِنٌّ بِالْإِيمَانِ ﴾ (An-Nahl : 106) |
+| **L'erreur** | ﴿ وَلَيْسَ عَلَيْكُمْ جُنَاحٌ فِيمَا أَخْطَأْتُم بِهِ ﴾ (Al-Ahzâb : 5) ; l'homme qui, fou de joie, dit « Ô Allah, Tu es mon serviteur et je suis Ton seigneur » : « il s'est trompé sous l'effet de la joie » (Muslim 2747) |
+| **L'enfance, la folie, le sommeil** | « La plume est levée pour trois : le dormeur jusqu'à ce qu'il se réveille, l'enfant jusqu'à ce qu'il grandisse, et le fou jusqu'à ce qu'il recouvre la raison » (At-Tirmidhi 1423) |
 
 ---
 
-## 🎯 Cas Contemporains
+## 🎯 Cas Contemporain
 
-### 🌐 Cas 1: Insultes sur les Réseaux Sociaux
-
-> **Situation:** Ahmed, 19 ans, dans un moment de colère sur un réseau social, a écrit des insultes contre Allah après avoir lu un commentaire provocateur. Il s'est rendu compte de son erreur immédiatement.
-
-**❓ Est-il sorti de l'Islam par ce post ?**
-
-<details>
-<summary>📜 Voir la réponse</summary>
-
-**📖 Analyse:**
-
-| Critère | Application |
-|---------|-------------|
-| **L'acte lui-même** | Insulter Allah est un annulateur majeur |
-| **La colère extrême** | Peut être un empêchement si perte de contrôle total |
-| **Le regret immédiat** | Signe que le cœur rejette l'acte |
-| **La solution** | Repentir sincère, Shahada, et effacer le post |
-
-> 💡 **Règle:** La colère extrême qui fait perdre la raison est un empêchement au Takfir, mais le repentir et le renouvellement de foi restent obligatoires.
-
-</details>
-
----
-
-### 🕌 Cas 2: Moquerie des Pratiquants
+### 🕌 Moquerie de la Prière
 
 > **Situation:** Lors d'une réunion familiale, Karim s'est moqué de son cousin qui prie en disant : "Tu perds ton temps avec ces rituels dépassés."
 
@@ -148,83 +108,10 @@ const content = `
 
 | Critère | Application |
 |---------|-------------|
-| **Cible de la moquerie** | La Salat elle-même (pilier de l'Islam) |
-| **Différence clé** | Se moquer de la religion ≠ se moquer de la personne |
-| **Verset** | ﴿ قُلْ أَبِاللَّهِ وَآيَاتِهِ وَرَسُولِهِ كُنتُمْ تَسْتَهْزِئُونَ ﴾ |
+| **Cible de la moquerie** | La prière elle-même |
+| **Verset** | ﴿ قُلْ أَبِاللَّهِ وَآيَاتِهِ وَرَسُولِهِ كُنتُمْ تَسْتَهْزِئُونَ ﴾ (At-Tawbah : 65) |
 
-> 💡 **Règle:** Se moquer de la religion, de ses rites ou de ses symboles est un annulateur de l'Islam. Se moquer d'une personne pour autre chose (son apparence, etc.) est interdit mais pas un annulateur.
-
-</details>
-
----
-
-### ⚖️ Cas 3: Préférer les Lois Civiles
-
-> **Situation:** Salim, avocat, déclare en public : "Les lois occidentales sont plus justes que la Charia car elles protègent mieux les droits des femmes."
-
-**❓ Cette déclaration est-elle un annulateur ?**
-
-<details>
-<summary>📜 Voir la réponse</summary>
-
-**📖 Analyse:**
-
-| Critère | Application |
-|---------|-------------|
-| **Le contenu** | Préférer une législation à celle d'Allah |
-| **L'intention** | Croit-il vraiment que la loi humaine est supérieure ? |
-| **Contexte** | Ignorance vs conviction claire |
-| **Solution** | Clarification et enseignement avant jugement |
-
-> 💡 **Règle:** Croire sincèrement qu'une législation humaine est meilleure que celle d'Allah est un annulateur. Mais il faut vérifier s'il s'agit d'ignorance, de mauvaise formulation, ou de conviction réelle.
-
-</details>
-
----
-
-### 📿 Cas 4: Port d'Amulettes "pour la Baraka"
-
-> **Situation:** Fatima porte un pendentif avec des versets coraniques "pour se protéger du mauvais œil", croyant que l'objet lui-même a un pouvoir protecteur.
-
-**❓ Est-ce du shirk annulateur de l'Islam ?**
-
-<details>
-<summary>📜 Voir la réponse</summary>
-
-**📖 Analyse:**
-
-| Critère | Application |
-|---------|-------------|
-| **Croyance en l'objet** | Croit-elle que l'objet protège indépendamment d'Allah ? |
-| **Différence** | Cause légitime vs cause inventée |
-| **Cas de Fatima** | Probablement shirk mineur (ignorance) |
-| **Si croyance en pouvoir propre** | Pourrait devenir shirk majeur |
-
-> 💡 **Règle:** Le port d'amulettes est au minimum interdit. Si la personne croit que l'objet protège par lui-même (sans Allah), c'est du shirk majeur. Si elle croit que c'est une cause bénie, c'est du shirk mineur.
-
-</details>
-
----
-
-### 📜 Cas 5: Jouer un Rôle Blasphématoire
-
-> **Situation:** Omar, acteur musulman, accepte un rôle dans un film où son personnage prononce des paroles de mécréance et se prosterne devant une idole.
-
-**❓ Est-il mécréant pour avoir joué ce rôle ?**
-
-<details>
-<summary>📜 Voir la réponse</summary>
-
-**📖 Analyse:**
-
-| Critère | Application |
-|---------|-------------|
-| **L'acte physique** | Prononciation de kufr, prosternation à autre qu'Allah |
-| **L'intention** | Jouer un personnage fictif |
-| **Avis savants** | Acte interdit même si "fiction" |
-| **Jugement sur la personne** | Nécessite étude des conditions |
-
-> 💡 **Règle:** Les paroles et actes de mécréance sont interdits même en jouant un rôle. Cependant, le jugement de mécréance sur l'acteur nécessite la vérification des conditions du Takfir. L'acte reste haram dans tous les cas.
+> 💡 **Règle:** Se moquer de quelque chose de la religion est le sixième annulateur de l'épître, et la plaisanterie n'excuse pas : ﴿ لَا تَعْتَذِرُوا قَدْ كَفَرْتُم بَعْدَ إِيمَانِكُمْ ﴾ (At-Tawbah : 66).
 
 </details>
 
@@ -232,9 +119,7 @@ const content = `
 
 ## 💭 Réflexion
 
-> *« La langue de l'homme peut le sauver ou le perdre. Combien de paroles prononcées sans réflexion ont fait sortir leur auteur de l'Islam ! »*
-
-— Enseignement des savants
+> *« Le serviteur prononce une parole qui provoque la colère d'Allah, sans y prêter attention, et elle le fait tomber en Enfer. » (Al-Bukhari 6478)*
 
 ---
 
@@ -242,17 +127,11 @@ const content = `
 
 ### Q1 : Celui qui commet un acte de mécréance devient-il automatiquement mécréant ?
 
-**Réponse** : Non, il faut distinguer :
-- **Le jugement sur l'acte** : Cet acte est une mécréance
-- **Le jugement sur l'individu** : Nécessite la vérification des conditions et l'absence d'empêchements
+**Réponse** : Non, il faut distinguer l'acte et la personne. L'homme qui doutait qu'Allah puisse le ressusciter a dit une parole de mécréance, et Allah lui a pardonné parce qu'il agissait par crainte de Lui (Al-Bukhari 3481).
 
-### Q2 : Qui a le droit de déclarer quelqu'un mécréant ?
+### Q2 : Quel est le danger du Takfir injuste ?
 
-**Réponse** : Le Takfir est un jugement d'Allah et de Son Messager. Seuls **les savants confirmés** peuvent le prononcer après avoir établi la preuve.
-
-### Q3 : Quel est le danger du Takfir injuste ?
-
-**Réponse** : Le Prophète ﷺ a dit : « Celui qui dit à son frère : "Ô mécréant !", cette parole retombe sur l'un des deux. » — C'est-à-dire que l'accusation revient sur l'accusateur si elle est fausse.
+**Réponse** : Le Prophète ﷺ a dit : « Quiconque dit à son frère : "Ô mécréant !", cette parole retombe sur l'un des deux : s'il est tel qu'il l'a dit [c'est le cas], sinon elle revient sur lui » (Muslim 60).
 
 ---
 
@@ -260,10 +139,10 @@ const content = `
 
 | Point | Règle |
 |-------|-------|
-| **Les annulateurs** | Paroles, actes et croyances qui font sortir de l'Islam |
-| **Deux types de mécréance** | Majeure (qui exclut) et mineure (qui n'exclut pas) |
-| **Le Takfir** | A des conditions et des empêchements |
-| **Prudence** | Ne pas accuser les musulmans de mécréance injustement |
+| **Les annulateurs** | Croyances, paroles et actes qui font sortir de l'Islam |
+| **Deux types de mécréance** | Majeure (éternité en Enfer) et mineure (menace sans éternité) |
+| **Le jugement sur la personne** | L'ignorance, la contrainte, l'erreur, l'enfance et la folie l'empêchent |
+| **Prudence** | Le takfir injuste retombe sur son auteur (Muslim 60) |
 
 ---
 
@@ -271,10 +150,11 @@ const content = `
 
 | Ouvrage | Auteur |
 |---------|--------|
-| Nawâqid al-Islâm | Sheikh Muhammad ibn Abd al-Wahhab |
-| Majmû' al-Fatâwâ | Ibn Taymiyyah |
-| Al-Qawâ'id al-Muthlâ | Ibn Uthaymin |
-| Sharh Nawâqid al-Islâm | Sheikh Salih al-Fawzan |
+| Le Coran | — |
+| Sahîh al-Bukhârî, Sahîh Muslim | — |
+| Jâmi' at-Tirmidhî, Sunan Abî Dâwûd | — |
+| Nawâqid al-Islâm | Muhammad ibn 'Abd al-Wahhâb |
+| Madârij as-Sâlikîn | Ibn al-Qayyim |
 
 ---
 

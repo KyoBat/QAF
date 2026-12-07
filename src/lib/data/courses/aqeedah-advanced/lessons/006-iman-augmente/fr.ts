@@ -1,6 +1,7 @@
 /**
  * Leçon 006: L'Augmentation et la Diminution de la Foi
  * زيادة الإيمان ونقصانه
+ * Version vérifiée (sources : Coran, Bukhari, Muslim, Abu Dawud, Tirmidhi)
  */
 
 const content = `
@@ -12,30 +13,21 @@ const content = `
 
 ---
 
-## 📚 Doctrines des Savants sur la Foi
+## 📚 Ce qu'est la Foi
 
-### Doctrine d'Ahl as-Sunnah wal-Jamâ'ah
+### La définition d'al-Bukhari
 
 | Élément | Détail |
 |---------|--------|
-| **Définition** | La foi est parole et action |
-| **Augmentation et diminution** | Augmente par l'obéissance, diminue par la désobéissance |
-| **Les actes font partie de la foi** | Partie intégrante sans laquelle la foi n'est pas complète |
+| **Définition** | Al-Bukhari ouvre le livre de la foi de son Sahih en disant : « Elle est parole et acte, elle augmente et diminue » |
+| **Les branches de la foi** | « La foi a soixante et quelques branches, et la pudeur est une branche de la foi » (Al-Bukhari 9, Muslim 35) |
 
-### Doctrine des Murji'ah
+### Le pécheur reste croyant
 
-| Secte | Position |
-|-------|----------|
-| **Murji'ah des juristes** | La foi est la croyance du cœur et l'attestation de la langue seulement |
-| **Les Jahmiyyah** | La foi est la connaissance du cœur seulement |
-| **Les Karrâmiyyah** | La foi est la prononciation de la langue seulement |
-
-### Doctrine des Khawârij et Mu'tazilah
-
-| Position | Erreur |
-|----------|--------|
-| **L'action est condition de validité** | Celui qui délaisse l'action mécroit |
-| **Le rang intermédiaire (Mu'tazilah)** | Le pécheur n'est ni croyant ni mécréant |
+| Preuve | Indication |
+|--------|------------|
+| ﴿ وَإِن طَائِفَتَانِ مِنَ الْمُؤْمِنِينَ اقْتَتَلُوا ﴾ (Al-Hujurât : 9) | Deux groupes qui se combattent restent appelés croyants |
+| « Quiconque de ma communauté meurt sans rien associer à Allah entrera au Paradis » — « Même s'il a forniqué et volé ? » — « Même s'il a forniqué et volé » (Al-Bukhari 1237) | Le grand péché ne fait pas sortir de l'Islam |
 
 ---
 
@@ -45,75 +37,49 @@ const content = `
 
 | Verset | Indication |
 |--------|------------|
-| ﴿ زَادَتْهُمْ إِيمَانًا ﴾ | Explicite sur l'augmentation |
-| ﴿ لِيَزْدَادُوا إِيمَانًا مَّعَ إِيمَانِهِمْ ﴾ | Foi avec la foi |
-| ﴿ وَيَزِيدُ اللَّهُ الَّذِينَ اهْتَدَوْا هُدًى ﴾ | Augmentation de la guidance |
+| ﴿ زَادَتْهُمْ إِيمَانًا ﴾ (Al-Anfâl : 2) | Explicite sur l'augmentation |
+| ﴿ لِيَزْدَادُوا إِيمَانًا مَّعَ إِيمَانِهِمْ ﴾ (Al-Fath : 4) | Foi avec la foi |
+| ﴿ وَيَزِيدُ اللَّهُ الَّذِينَ اهْتَدَوْا هُدًى ﴾ (Maryam : 76) | Augmentation de la guidance |
 
 ### De la Sunnah
 
-| Hadith | Rapporteur |
-|--------|------------|
-| « La foi comprend soixante et quelques ou soixante-dix et quelques branches » | Unanimement reconnu |
-| « Les croyants les plus complets en foi sont ceux au meilleur caractère » | Ahmad, authentique |
+| Hadith | Source |
+|--------|--------|
+| « Celui d'entre vous qui voit un mal, qu'il le change de sa main ; s'il ne peut pas, de sa langue ; s'il ne peut pas, de son cœur, et c'est là la foi la plus faible » | Muslim 49 |
+| « Les croyants les plus complets en foi sont ceux qui ont le meilleur caractère » | Abu Dawud 4682, At-Tirmidhi 1162 |
 
 ---
 
 ## 📊 Causes de l'Augmentation de la Foi
 
-### Causes liées au cœur
-
-| Cause | Effet |
-|-------|-------|
-| **Connaître Allah par Ses Noms et Attributs** | Le glorifier et L'aimer |
-| **Méditer sur les signes d'Allah** | Certitude et crainte |
-| **La sincérité** | Acceptation des œuvres |
-| **S'auto-évaluer** | Droiture |
-
-### Causes pratiques
-
-| Cause | Effet |
-|-------|-------|
-| **Préserver les obligations** | Base de la foi |
-| **Multiplier les surérogatoires** | Proximité d'Allah |
-| **Le rappel d'Allah** | Sérénité du cœur |
-| **La récitation du Coran** | Augmentation de la foi |
-| **Fréquenter les pieux** | Bien et bénédiction |
+| Cause | Preuve |
+|-------|--------|
+| **Accomplir les obligations, puis les œuvres surérogatoires** | « Mon serviteur ne se rapproche de Moi par rien que J'aime plus que ce que Je lui ai imposé, et il ne cesse de se rapprocher de Moi par les œuvres surérogatoires jusqu'à ce que Je l'aime » (Al-Bukhari 6502) |
+| **Le rappel d'Allah** | ﴿ أَلَا بِذِكْرِ اللَّهِ تَطْمَئِنُّ الْقُلُوبُ ﴾ (Ar-Ra'd : 28) |
+| **La récitation du Coran** | ﴿ وَإِذَا تُلِيَتْ عَلَيْهِمْ آيَاتُهُ زَادَتْهُمْ إِيمَانًا ﴾ (Al-Anfâl : 2) |
+| **Méditer sur les signes d'Allah** | ﴿ إِنَّ فِي خَلْقِ السَّمَاوَاتِ وَالْأَرْضِ ... لَآيَاتٍ لِّأُولِي الْأَلْبَابِ ﴾ (Âl 'Imrân : 190) |
+| **Fréquenter les pieux** | « Le bon compagnon et le mauvais sont comme le porteur de musc et le souffleur de forge » (Al-Bukhari 5534, Muslim 2628) |
 
 ---
 
 ## 📉 Causes de la Diminution de la Foi
 
-### Causes liées au cœur
-
-| Cause | Effet |
-|-------|-------|
-| **L'insouciance du rappel d'Allah** | Dureté du cœur |
-| **L'ostentation** | Annulation des œuvres |
-| **L'envie et la rancune** | Faiblesse de la foi |
-| **L'attachement au bas monde** | Oubli de l'Au-delà |
-
-### Causes pratiques
-
-| Cause | Effet |
-|-------|-------|
-| **Commettre les péchés** | Diminution de la foi |
-| **Délaisser les obligations** | Grande diminution |
-| **Consommer l'illicite** | L'invocation n'est pas exaucée |
-| **Fréquenter les mauvais** | Corruption et égarement |
+| Cause | Preuve |
+|-------|--------|
+| **Commettre les péchés** | « Le fornicateur ne fornique pas, au moment où il fornique, en étant croyant » (Al-Bukhari 2475) |
+| **L'ostentation** | « Quiconque fait une œuvre en M'y associant un autre, Je le laisse, lui et son association » (Muslim 2985) |
+| **Consommer l'illicite** | L'homme dont la nourriture, la boisson et le vêtement sont illicites : « comment lui répondrait-on ? » (Muslim 1015) |
+| **Fréquenter les mauvais** | Le souffleur de forge (Al-Bukhari 5534) |
 
 ---
 
 ## 🔄 Traitement de la Faiblesse de Foi
 
-### Les étapes
-
-| Étape | Détail |
+| Étape | Preuve |
 |-------|--------|
-| **1. Reconnaître** | Admettre la faiblesse |
-| **2. Se repentir** | Revenir à Allah |
-| **3. Renouveler la foi** | « Renouvelez votre foi, multipliez la parole Lâ ilâha illa Allâh » |
-| **4. Le savoir** | Connaître Allah et Sa Loi |
-| **5. L'action** | S'empresser vers les bonnes œuvres |
+| **Se repentir** | ﴿ لَا تَقْنَطُوا مِن رَّحْمَةِ اللَّهِ ۚ إِنَّ اللَّهَ يَغْفِرُ الذُّنُوبَ جَمِيعًا ﴾ (Az-Zumar : 53) |
+| **Le rappel** | Ar-Ra'd : 28 |
+| **La régularité** | « L'œuvre la plus aimée d'Allah est la plus régulière, même si elle est peu » (Al-Bukhari 6465, Muslim 783) |
 
 ---
 
@@ -132,34 +98,26 @@ const content = `
 
 | Critère | Application |
 |---------|-------------|
-| Les grands péchés | Diminuent la foi sans l'annuler |
-| Chez Ahl as-Sunnah | Le pécheur reste croyant avec une foi déficiente |
-| Ce qu'il doit faire | Se repentir sincèrement, ne pas désespérer |
+| Au moment du péché | Il n'est pas croyant pendant qu'il fornique (Al-Bukhari 2475) |
+| Après | Il ne sort pas de l'Islam : « même s'il a forniqué et volé » (Al-Bukhari 1237) |
+| Ce qu'il doit faire | Se repentir sans désespérer (Az-Zumar : 53) |
 
-> 💡 **Règle:** Le péché diminue la foi mais ne l'annule pas (contrairement aux Khawârij). La porte du repentir est ouverte. « Dis : Ô Mes serviteurs qui avez commis des excès à votre détriment, ne désespérez pas de la miséricorde d'Allah ».
+> 💡 **Règle:** « Dis : Ô Mes serviteurs qui avez commis des excès à votre propre détriment, ne désespérez pas de la miséricorde d'Allah » (Az-Zumar : 53).
 
 </details>
 
 ---
 
-### 🌅 Cas 2: Boost spirituel après Ramadan qui s'estompe
+### 🌅 Cas 2: L'élan de Ramadan qui s'estompe
 
 > **Situation:** Pendant Ramadan, Amina priait la nuit et lisait le Coran. Deux mois après, elle a tout abandonné et se sent coupable.
 
-**❓ Pourquoi cette baisse et comment la gérer ?**
+**❓ Comment retrouver l'élan ?**
 
 <details>
 <summary>📜 Voir la réponse</summary>
 
-**📖 Analyse:**
-
-| Critère | Application |
-|---------|-------------|
-| La nature de la foi | Elle augmente et diminue |
-| La fatrah (relâchement) | Phénomène normal mentionné dans les hadiths |
-| La solution | Actes réguliers même petits |
-
-> 💡 **Règle:** « L'œuvre la plus aimée d'Allah est la plus régulière, même si elle est peu » (Bukhari). Viser la constance plutôt que l'intensité passagère.
+> 💡 **Règle:** « L'œuvre la plus aimée d'Allah est la plus régulière, même si elle est peu » (Al-Bukhari 6465, Muslim 783). Viser la constance plutôt que l'intensité passagère.
 
 </details>
 
@@ -178,21 +136,21 @@ const content = `
 
 | Critère | Application |
 |---------|-------------|
-| Les pensées involontaires | Ne sont pas de la mécréance |
-| Ce que le Prophète ﷺ a dit | « C'est la foi pure » (détester ces pensées) |
-| Ce qui est dangereux | S'y complaire et les suivre |
+| Les pensées qu'on déteste | « C'est là la foi explicite » (Muslim 132) |
+| Ce qu'il doit dire | « Que celui qui en trouve quelque chose dise : J'ai cru en Allah » (Muslim 134) |
+| Ce qu'il doit faire | Chercher refuge auprès d'Allah et s'arrêter (Al-Bukhari 3276) |
 
-> 💡 **Règle:** Les Compagnons eurent des doutes (waswas) et le Prophète ﷺ leur dit de dire « J'ai cru en Allah » et de s'en détourner. Le doute combattu est signe de foi.
+> 💡 **Règle:** Dire « J'ai cru en Allah » (Muslim 134), chercher refuge auprès d'Allah et s'arrêter (Al-Bukhari 3276).
 
 </details>
 
 ---
 
-### 😢 Cas 4: Dépression et sentiment d'éloignement d'Allah
+### 😢 Cas 4: Maladie et difficulté à prier
 
 > **Situation:** Sara souffre de dépression clinique. Elle n'arrive plus à prier avec concentration et se sent « coupée d'Allah ».
 
-**❓ La maladie mentale affecte-t-elle la foi ?**
+**❓ Que lui demande Allah ?**
 
 <details>
 <summary>📜 Voir la réponse</summary>
@@ -201,34 +159,11 @@ const content = `
 
 | Critère | Application |
 |---------|-------------|
-| La dépression | Maladie, pas un péché |
-| Difficulté dans l'adoration | Excusée selon la capacité |
-| Le sentiment d'éloignement | Peut être symptomâtique, pas réel |
+| La capacité | ﴿ لَا يُكَلِّفُ اللَّهُ نَفْسًا إِلَّا وُسْعَهَا ﴾ (Al-Baqarah : 286) ; ﴿ فَاتَّقُوا اللَّهَ مَا اسْتَطَعْتُمْ ﴾ (At-Taghâbun : 16) |
+| La prière du malade | « Prie debout ; si tu ne peux pas, assis ; si tu ne peux pas, sur le côté » (Al-Bukhari 1117) |
+| Se soigner | « Quand le remède atteint la maladie, elle guérit par la permission d'Allah » (Muslim 2204) |
 
-> 💡 **Règle:** « Allah n'impose à aucune âme une charge supérieure à sa capacité ». Chercher un traitement est recommandé. La foi reste tant que la personne n'apostasie pas volontairement.
-
-</details>
-
----
-
-### 🔄 Cas 5: Cycle spirituel - hauts et bas de la foi
-
-> **Situation:** Omar remarque qu'il a des périodes de grande ferveur puis des périodes de relâchement, en cycle répétitif.
-
-**❓ Ce cycle est-il normal ? Comment le gérer ?**
-
-<details>
-<summary>📜 Voir la réponse</summary>
-
-**📖 Analyse:**
-
-| Critère | Application |
-|---------|-------------|
-| Les cœurs | Fluctuent par nature |
-| Ce qu'a dit le Prophète ﷺ | « Pour chaque chose il y a une ardeur, et pour chaque ardeur un relâchement » |
-| La clé | Que le relâchement ne sorte pas du permis |
-
-> 💡 **Règle:** Le cycle est normal. L'important est de maintenir les obligations pendant les périodes basses et de profiter des hauts pour les surrogéatoires.
+> 💡 **Règle:** Allah ne demande que selon la capacité (Al-Baqarah : 286).
 
 </details>
 
@@ -236,33 +171,26 @@ const content = `
 
 ## 💭 Réflexion
 
-> *« La foi est comme une plante : elle a besoin d'eau régulière (les actes) et de lumière (le savoir). Négligée, elle flétrit. Entretenue, elle s'épanouit. »*
-
-— Enseignement des savants
+> *« C'est Lui qui a fait descendre la quiétude dans les cœurs des croyants afin qu'ils ajoutent une foi à leur foi. » (Al-Fath : 4)*
 
 ---
 
 ## ❓ Questions Fréquentes
 
-### Q1 : Peut-on dire "Je suis croyant in shâ' Allâh" ?
+### Q1 : La foi disparaît-elle complètement par le péché ?
 
-**Réponse** : Oui, selon Ahl as-Sunnah, car la foi inclut les actions et on ne sait pas si on l'a parfaite ou non. C'est l'exception permise.
+| Péché | Preuve |
+|-------|--------|
+| **Les grands péchés** | Ils diminuent la foi (Al-Bukhari 2475) sans faire sortir de l'Islam (Al-Bukhari 1237) |
+| **Le shirk majeur** | ﴿ لَئِنْ أَشْرَكْتَ لَيَحْبَطَنَّ عَمَلُكَ ﴾ (Az-Zumar : 65) |
+| **Délaisser la prière** | « Entre l'homme et l'association et la mécréance, il y a l'abandon de la prière » (Muslim 82) |
 
-### Q2 : La foi disparaît-elle complètement par le péché ?
-
-| Péché | Jugement |
-|-------|----------|
-| **Les grands péchés** | Diminuent la foi sans l'annuler |
-| **Le shirk majeur** | Annule complètement la foi |
-| **Délaisser totalement la prière** | Divergence, le plus juste est que c'est mécréance |
-
-### Q3 : Quels sont les signes de la force de foi ?
+### Q2 : Quels sont les signes de la force de foi ?
 
 | Signe | Preuve |
 |-------|--------|
-| **La douceur de l'adoration** | « Trois qualités chez qui elles sont goûtera la douceur de la foi... » |
-| **La haine du péché** | Détester retourner à la mécréance comme être jeté au feu |
-| **L'intimité avec Allah** | Sérénité et quiétude |
+| **La douceur de la foi** | « Trois choses, celui qui les possède goûte la douceur de la foi » (Al-Bukhari 16) |
+| **La haine de la mécréance** | Dans le même hadith : détester revenir à la mécréance comme on déteste être jeté au feu |
 
 ---
 
@@ -270,63 +198,49 @@ const content = `
 
 <div class="story-box">
 
-**À Médine**, Handhala al-Usayyidî رضي الله عنه vint voir Abu Bakr as-Siddîq رضي الله عنه, affolé...
+Abu Bakr as-Siddîq رضي الله عنه rencontra Handhala al-Usayyidî رضي الله عنه et lui demanda comment il allait.
 
-Handhala dit : **« Handhala est devenu hypocrite, ô Abu Bakr ! »**
+Handhala dit : **« Handhala est devenu hypocrite ! »**
 
 Abu Bakr dit : Subhân Allâh ! Que dis-tu ?!
 
-Handhala dit : **« Nous sommes chez le Messager d'Allah ﷺ, il nous rappelle le Feu et le Paradis comme si nous les voyions. Puis quand nous quittons le Messager d'Allah ﷺ, nous nous occupons des épouses, des enfants et des affaires, et nous oublions beaucoup ! »**
+Handhala dit : **« Nous sommes chez le Messager d'Allah ﷺ, il nous rappelle le Feu et le Paradis comme si nous les voyions. Puis quand nous quittons le Messager d'Allah ﷺ, nous nous occupons des épouses, des enfants et des biens, et nous oublions beaucoup ! »**
 
 Abu Bakr dit : **« Par Allah, nous ressentons la même chose ! »**
 
 Ils allèrent voir le Prophète ﷺ et Handhala lui dit ce qu'il avait dit...
 
-Le Prophète ﷺ dit : **« Par Celui qui tient mon âme dans Sa main, si vous restiez dans l'état où vous êtes auprès de moi et dans le rappel, les anges vous serreraient la main dans vos lits et sur vos chemins. Mais ô Handhala : une heure et une heure. »** (Rapporté par Muslim)
+Le Prophète ﷺ dit : **« Par Celui qui tient mon âme dans Sa main, si vous restiez dans l'état où vous êtes auprès de moi et dans le rappel, les anges vous serreraient la main sur vos lits et sur vos chemins. Mais ô Handhala : une heure et une heure. »** (Muslim 2750)
 
 </div>
 
-**📌 La leçon à retenir** : Même les Compagnons ressentaient la fluctuation de la foi ! C'est naturel. L'important est de renouveler ta foi et de ne pas te laisser aller à l'insouciance.
+**📌 La leçon à retenir** : Même les Compagnons ressentaient la fluctuation de la foi, et le Prophète ﷺ les a rassurés.
 
 ---
 
 ## 🎯 Cas pratiques contemporains : Augmentation et diminution de la foi
 
-### Cas 1 : Après Ramadan
-
-**Situation** : Un musulman priait la nuit, récitait le Coran et faisait l'aumône pendant Ramadan. Mais dès la fin du Ramadan, il a tout abandonné !
-
-**Question** : Qu'est-il arrivé à sa foi ?
-
-**Réponse** : ❌ Sa foi a **diminué** en abandonnant les actes d'obéissance.
-
-✅ **Le remède** : Continuer certaines adorations même en moindre quantité. Le Prophète ﷺ a dit : **« Les œuvres les plus aimées d'Allah sont les plus régulières, même si elles sont peu nombreuses. »** (Al-Bukhârî)
-
----
-
-### Cas 2 : Le regard vers l'illicite
+### Cas 1 : Le regard vers l'illicite
 
 **Situation** : Un jeune dit : « Je ressens une dureté dans mon cœur et je ne trouve plus de plaisir dans la prière comme avant ! »
 
-Il s'avère qu'il laisse son regard errer vers l'illicite et regarde ce qui n'est pas permis.
+Il s'avère qu'il laisse son regard errer vers l'illicite.
 
-**Question** : Quelle est la cause de la dureté de son cœur ?
+**Question** : Que lui disent les textes ?
 
-**Réponse** : Les péchés diminuent la foi et endurcissent le cœur.
+**Réponse** : Les péchés diminuent la foi (Al-Bukhari 2475).
 
-Ibn al-Qayyim a dit : **« Le péché engendre une obscurité dans le cœur et une distance entre le serviteur et son Seigneur. »**
-
-✅ **Le remède** : Le repentir, baisser le regard et multiplier l'istighfâr.
+✅ **Le remède** : ﴿ قُل لِّلْمُؤْمِنِينَ يَغُضُّوا مِنْ أَبْصَارِهِمْ ﴾ (An-Nûr : 30), et le repentir (Az-Zumar : 53).
 
 ---
 
-### Cas 3 : Fréquenter les pieux
+### Cas 2 : Fréquenter les pieux
 
 **Situation** : Une personne était éloignée d'Allah, puis elle a rejoint un cercle de science et fréquenté les pieux, et sa vie a changé !
 
 **Question** : Qu'est-il arrivé à sa foi ?
 
-**Réponse** : ✅ Sa foi a **augmenté** en fréquentant les pieux et en acquérant le savoir bénéfique.
+**Réponse** : ✅ Le bon compagnon est comme le porteur de musc (Al-Bukhari 5534, Muslim 2628).
 
 ---
 
@@ -334,9 +248,10 @@ Ibn al-Qayyim a dit : **« Le péché engendre une obscurité dans le cœur et u
 
 | Ouvrage | Auteur |
 |---------|--------|
-| Kitâb al-Îmân | Ibn Taymiyyah |
-| Sharh at-Tahâwiyyah | Ibn Abî al-'Izz |
-| Al-Îmân al-Kabîr | Ibn Taymiyyah |
+| Le Coran | — |
+| Sahîh al-Bukhârî (dont le livre de la foi) | Al-Bukhârî |
+| Sahîh Muslim | — |
+| Sunan Abî Dâwûd, Jâmi' at-Tirmidhî | — |
 
 ---
 
