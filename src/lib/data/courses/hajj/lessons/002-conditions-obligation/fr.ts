@@ -18,23 +18,6 @@ export const content = `# 📜 شُرُوطُ وُجُوبِ الحَجّ — Le
 >
 > *« Et c'est un devoir envers Allah pour les gens qui ont la capacité (Istita'a), d'aller faire le pèlerinage de la Maison. »* [Âl-Imrân : 97]
 
-### 🔷 Le Hadith des Provisions et de la Monture
-
-عَنِ ابْنِ عُمَرَ رَضِيَ اللهُ عَنْهُمَا أَنَّ النَّبِيَّ ﷺ قَالَ:
-
-**« السَّبِيلُ: الزَّادُ وَالرَّاحِلَةُ »**
-
-*« La voie (Sabîl) [mentionnée dans le verset] c'est : les provisions et la monture. »*
-
-### 📚 Référencement (التخريج)
-
-| Source | Numéro | Statut |
-|--------|--------|--------|
-| **Sunan At-Tirmidhi** | 813 | ✔️ Hasan |
-| **Sunan Ibn Majah** | 2896 | ✔️ Hasan |
-| **Sunan Ad-Daraqutni** | 2677 | ✔️ Hasan bi-shawahid |
-| **Mustadrak Al-Hakim** | 1612 | ✅ Sahih (selon Al-Hakim) |
-
 ---
 
 ## 🎓 Paroles des Savants (أقوال العلماء)
@@ -109,9 +92,9 @@ L'enfant impubère n'a pas l'obligation du Hajj. S'il l'accomplit, c'est un Hajj
 
 Le fou (المجنون) n'est pas responsable et le Hajj ne lui est pas obligatoire.
 
-> **Hadith :** **« رُفِعَ الْقَلَمُ عَنْ ثَلاَثَةٍ: عَنِ النَّائِمِ حَتَّى يَسْتَيْقِظَ، وَعَنِ الصَّبِيِّ حَتَّى يَحْتَلِمَ، وَعَنِ الْمَجْنُونِ حَتَّى يَعْقِلَ »**
-> *« La plume est levée pour trois : le dormeur jusqu'à son réveil, l'enfant jusqu'à sa puberté, et le fou jusqu'à ce qu'il retrouve la raison. »*
-> — [Abu Dawud (4403)]
+> **Hadith :** **« رُفِعَ الْقَلَمُ عَنْ ثَلاَثَةٍ: عَنِ النَّائِمِ حَتَّى يَسْتَيْقِظَ، وَعَنِ الصَّبِيِّ حَتَّى يَشِبَّ، وَعَنِ الْمَعْتُوهِ حَتَّى يَعْقِلَ »**
+> *« La plume est levée pour trois : le dormeur jusqu'à son réveil, l'enfant jusqu'à ce qu'il grandisse, et le déficient mental jusqu'à ce qu'il recouvre la raison. »*
+> — [At-Tirmidhi (1423)]
 
 #### 📌 Condition 4 : La Liberté (الحرية)
 
@@ -223,7 +206,7 @@ C'est l'une des grandes différences d'avis en fiqh du Hajj :
 **1. La plume levée :**
 
 > **« رُفِعَ الْقَلَمُ عَنْ ثَلاَثَةٍ... »**
-> — [Abu Dawud (4403), At-Tirmidhi (1423)]
+> — [At-Tirmidhi (1423)]
 
 **2. Le Hajj pour autrui :**
 
@@ -232,7 +215,7 @@ C'est l'une des grandes différences d'avis en fiqh du Hajj :
 
 **3. Analogie avec la dette :**
 
-> Une femme dit : « Ma mère a fait vœu de Hajj mais est morte sans l'accomplir. Puis-je le faire pour elle ? » Le Prophète ﷺ dit : **« أَرَأَيْتِ لَوْ كَانَ عَلَى أُمِّكِ دَيْنٌ أَكُنْتِ قَاضِيَتَهُ؟ اقْضُوا اللَّهَ، فَاللَّهُ أَحَقُّ بِالْوَفَاءِ »**
+> Une femme dit : « Ma mère a fait vœu de Hajj mais est morte sans l'accomplir. Puis-je le faire pour elle ? » Le Prophète ﷺ dit : **« أَرَأَيْتِ لَوْ كَانَ عَلَى أُمِّكِ دَيْنٌ أَكُنْتِ قَاضِيَةً؟ اقْضُوا اللَّهَ، فَاللَّهُ أَحَقُّ بِالْوَفَاءِ »**
 > *« Si ta mère avait une dette, l'aurais-tu remboursée ? Remboursez donc à Allah, car Allah mérite le plus qu'on s'acquitte envers Lui. »*
 > — [Al-Bukhari (1852)]
 

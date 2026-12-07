@@ -18,23 +18,6 @@ export const content = `# 📜 شُرُوطُ وُجُوبِ الحَجّ — Co
 >
 > *"And [due] to Allah from the people is a pilgrimage to the House - for whoever is able to find thereto a way (Istita'a)."* [Âl-Imrân: 97]
 
-### 🔷 The Hadith of Provisions and Transport
-
-On the authority of Ibn Umar رضي الله عنهما that the Prophet ﷺ said:
-
-**« السَّبِيلُ: الزَّادُ وَالرَّاحِلَةُ »**
-
-*"The way (Sabîl) [mentioned in the verse] is: provisions and a mount."*
-
-### 📚 Referencing (التخريج)
-
-| Source | Number | Status |
-|--------|--------|--------|
-| **Sunan At-Tirmidhi** | 813 | ✔️ Hasan |
-| **Sunan Ibn Majah** | 2896 | ✔️ Hasan |
-| **Sunan Ad-Daraqutni** | 2677 | ✔️ Hasan bi-shawahid |
-| **Mustadrak Al-Hakim** | 1612 | ✅ Sahih (according to Al-Hakim) |
-
 ---
 
 ## 🎓 Statements of Scholars (أقوال العلماء)
@@ -109,9 +92,9 @@ A child who has not reached puberty is not obligated. If they perform Hajj, it c
 
 The insane person (المجنون) is not legally responsible and Hajj is not obligatory upon them.
 
-> **Hadith:** **« رُفِعَ الْقَلَمُ عَنْ ثَلاَثَةٍ: عَنِ النَّائِمِ حَتَّى يَسْتَيْقِظَ، وَعَنِ الصَّبِيِّ حَتَّى يَحْتَلِمَ، وَعَنِ الْمَجْنُونِ حَتَّى يَعْقِلَ »**
-> *"The pen is lifted from three: the sleeper until he wakes, the child until puberty, and the insane until he regains sanity."*
-> — [Abu Dawud (4403)]
+> **Hadith:** **« رُفِعَ الْقَلَمُ عَنْ ثَلاَثَةٍ: عَنِ النَّائِمِ حَتَّى يَسْتَيْقِظَ، وَعَنِ الصَّبِيِّ حَتَّى يَشِبَّ، وَعَنِ الْمَعْتُوهِ حَتَّى يَعْقِلَ »**
+> *"The pen is lifted from three: the sleeper until he wakes, the child until he grows up, and the mentally deficient until he regains reason."*
+> — [At-Tirmidhi (1423)]
 
 #### 📌 Condition 4: Freedom (الحرية)
 
@@ -223,7 +206,7 @@ This is one of the major disagreements in Hajj jurisprudence:
 **1. The pen is lifted:**
 
 > **« رُفِعَ الْقَلَمُ عَنْ ثَلاَثَةٍ... »**
-> — [Abu Dawud (4403), At-Tirmidhi (1423)]
+> — [At-Tirmidhi (1423)]
 
 **2. Hajj on behalf of others:**
 
@@ -232,7 +215,7 @@ This is one of the major disagreements in Hajj jurisprudence:
 
 **3. Analogy with debt:**
 
-> A woman said: "My mother made a vow to perform Hajj but died. May I do it for her?" The Prophet ﷺ said: **« أَرَأَيْتِ لَوْ كَانَ عَلَى أُمِّكِ دَيْنٌ أَكُنْتِ قَاضِيَتَهُ؟ اقْضُوا اللَّهَ، فَاللَّهُ أَحَقُّ بِالْوَفَاءِ »**
+> A woman said: "My mother made a vow to perform Hajj but died. May I do it for her?" The Prophet ﷺ said: **« أَرَأَيْتِ لَوْ كَانَ عَلَى أُمِّكِ دَيْنٌ أَكُنْتِ قَاضِيَةً؟ اقْضُوا اللَّهَ، فَاللَّهُ أَحَقُّ بِالْوَفَاءِ »**
 > *"If your mother had a debt, would you have paid it? Pay Allah, for Allah is most deserving of payment."*
 > — [Al-Bukhari (1852)]
 
