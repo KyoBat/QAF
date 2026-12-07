@@ -1,200 +1,122 @@
 /**
- * Hajj - Lesson 009: The Sacrifice and Stoning
- * English Content
+ * Hajj - Lesson 009: The Sacrifice and the Stoning
+ * English content - aligned on the verified French version
  */
 
-export const content = `# 📜 الهَدْيُ وَالرَّمْيُ — The Sacrifice and Stoning
+export const content = `# 📜 الهَدْيُ وَالرَّمْيُ — The Sacrifice and the Stoning
 
-> The sacrifice (Hady) and stoning (Ramy) are among the most important rites of Hajj, performed primarily on the day of Eid al-Adha (10th Dhul-Hijja) at Mina. The sacrifice commemorates the trial of Ibrahim عليه السلام with his son Isma'il, while stoning symbolizes the rejection of Satan. These rites are both acts of worship and profound symbols of faith and submission to Allah.
+> The sacrifice (Hady) and the stoning (Ramy) are rites of Hajj performed from the day of Sacrifice (10 Dhul-Hijja) at Mina.
 
 ---
 
-## 📖 Foundational Text (النص التأسيسي)
+## 📖 Foundational Texts
 
-### The Quran
+### The Qur'an
 
-> **"Whoever takes advantage of the 'Umra until Hajj, then whatever sacrifice is easily obtainable. And whoever cannot find one - then a fast of three days during Hajj and of seven when you have returned. Those are ten complete days."**
+> **﴿ فَمَن تَمَتَّعَ بِالْعُمْرَةِ إِلَى الْحَجِّ فَمَا اسْتَيْسَرَ مِنَ الْهَدْيِ ۚ فَمَن لَّمْ يَجِدْ فَصِيَامُ ثَلَاثَةِ أَيَّامٍ فِي الْحَجِّ وَسَبْعَةٍ إِذَا رَجَعْتُمْ ۗ تِلْكَ عَشَرَةٌ كَامِلَةٌ ﴾**
+> *"Whoever performs 'Umra [during the Hajj months] followed by Hajj [offers] what can be obtained with ease of sacrificial animals. And whoever cannot find [or afford such an animal] - then a fast of three days during Hajj and of seven when you have returned. Those are ten complete [days]."*
 > — [Al-Baqara: 196]
 
-> **"And proclaim to the people the Hajj... that they may witness benefits for themselves and mention the name of Allah on known days over what He has provided for them of [sacrificial] animals."**
-> — [Al-Hajj: 27-28]
+> **﴿ لِيَشْهَدُوا مَنَافِعَ لَهُمْ وَيَذْكُرُوا اسْمَ اللَّهِ فِي أَيَّامٍ مَّعْلُومَاتٍ عَلَىٰ مَا رَزَقَهُم مِّن بَهِيمَةِ الْأَنْعَامِ ﴾**
+> *"That they may witness benefits for themselves and mention the name of Allah on known days over what He has provided for them of [sacrificial] animals."*
+> — [Al-Hajj: 28]
 
-> **"And remember Allah during the numbered days."**
-> — [Al-Baqara: 203]
+> **﴿ لَن يَنَالَ اللَّهَ لُحُومُهَا وَلَا دِمَاؤُهَا وَلَٰكِن يَنَالُهُ التَّقْوَىٰ مِنكُمْ ﴾**
+> *"Their meat will not reach Allah, nor will their blood, but what reaches Him is piety from you."*
+> — [Al-Hajj: 37]
 
-### The Sunnah
+### The Sunna
 
-> The Prophet ﷺ said: **"The days of Tashriq are days of eating, drinking and remembering Allah."**
+> The Prophet ﷺ said: **« أَيَّامُ التَّشْرِيقِ أَيَّامُ أَكْلٍ وَشُرْبٍ »**
+> *"The days of Tashriq are days of eating and drinking."*
 > — [Muslim (1141)]
 
-> The Prophet ﷺ said regarding sacrificial animals: **"Four are not acceptable for sacrifice: the one-eyed animal with an obvious defect, the sick animal whose illness is obvious, the lame animal whose lameness is obvious, and the emaciated animal with no marrow."**
-> — [At-Tirmidhi (1497), An-Nasa'i (4371)]
-
----
-
-## 🎓 Scholarly Statements (أقوال العلماء)
-
-| Scholar | Source | Quote |
-|---------|--------|-------|
-| **Imam Malik** رحمه الله | *Al-Mudawwana* | "The sacrifice of the Mutamatti' (one performing Hajj Tamattu') and the Qarin (one combining Hajj and 'Umra) is obligatory. If he cannot find something to sacrifice, he fasts three days during Hajj, the best being the last one on the day of Arafat, and seven days when he returns home." |
-| **Imam Ibn Rushd** رحمه الله | *Bidayat al-Mujtahid* | "The scholars are unanimous on the obligation of sacrifice for the Mutamatti' and Qarin. They differ on the question: is it gratitude for the ease of combining two acts of worship, or compensation for abandoning Hajj Ifrad which was the practice of the people of Makkah?" |
-| **Imam al-Qurtubi** رحمه الله | *Al-Jami' li Ahkam al-Quran* | "The stoning of the pillars is a purely ritual act of worship (ta'abbudi). Its meaning is not to stone Satan himself, as he is not there, but to commemorate the act of Ibrahim عليه السلام and manifest obedience to Allah." |
-| **Ibn al-Qayyim** رحمه الله | *Zad al-Ma'ad* | "Know that the purpose of sacrifice is neither the meat nor the blood, but the piety that accompanies it. Allah says: 'Their meat will not reach Allah, nor will their blood, but what reaches Him is piety from you.'" |
+> **« أَرْبَعٌ لاَ يَجُزْنَ: الْعَوْرَاءُ الْبَيِّنُ عَوَرُهَا، وَالْمَرِيضَةُ الْبَيِّنُ مَرَضُهَا، وَالْعَرْجَاءُ الْبَيِّنُ ظَلْعُهَا، وَالْكَسِيرَةُ الَّتِي لاَ تُنْقِي »**
+> *"Four are not acceptable [for sacrifice]: the one-eyed animal whose loss of an eye is evident, the sick animal whose sickness is evident, the lame animal whose lameness is evident, and the broken-down animal with no marrow."*
+> — [An-Nasa'i (4369); Al-Muwatta', Book of Sacrifices]
 
 ---
 
 ## 🔍 Linguistic Analysis (التحليل اللغوي)
 
-| Term | Root | Original Meaning | Meaning in Context |
-|------|------|------------------|-------------------|
-| **الهَدْي (al-Hady)** | h-d-y | To guide, to offer | Animal offered in sacrifice at the Haram |
-| **النَّحْر (an-Nahr)** | n-ḥ-r | To slaughter at the throat | Sacrificing camels (standing) |
-| **الذَّبْح (adh-Dhabh)** | dh-b-ḥ | To slaughter | Sacrificing sheep and cattle (lying down) |
-| **الرَّمْي (ar-Ramy)** | r-m-y | To throw, to cast | Throwing pebbles at the pillars |
-| **الجَمَرات (al-Jamarat)** | j-m-r | Embers, pebbles | The three pillars at Mina |
-| **العَقَبة (al-'Aqaba)** | ʿ-q-b | Steep incline | The large pillar (first to be stoned on the 10th) |
-| **التَّحَلُّل (at-Tahallul)** | ḥ-l-l | To become permissible | Exiting the state of Ihram |
-
-> **Linguistic note**: A distinction is made between النَّحر (nahr) for camels which are sacrificed standing with a strike at the base of the neck, and الذَّبح (dhabh) for sheep and cattle which are slaughtered lying down.
+| Term | Root | Meaning |
+|------|------|---------|
+| **الهَدْي (al-Hady)** | هـ-د-ي | Animal offered in sacrifice, driven to the Haram |
+| **النَّحْر (an-Nahr)** | ن-ح-ر | Immolation (yawm an-nahr: the day of Sacrifice) |
+| **الذَّبْح (adh-Dhabh)** | ذ-ب-ح | Slaughtering |
+| **الرَّمْي (ar-Ramy)** | ر-م-ي | Throwing pebbles at the pillars |
+| **الجَمَرات (al-Jamarat)** | ج-م-ر | The three pillars of Mina |
+| **العَقَبة (al-'Aqaba)** | ع-ق-ب | The pillar stoned alone on the 10th |
+| **التَّحَلُّل (at-Tahallul)** | ح-ل-ل | Leaving the state of Ihram |
 
 ---
 
 ## 📚 Detailed Explanation (الشرح المفصل)
 
-### 4.1 The Sacrifice (al-Hady)
+### 1. The Sacrifice (al-Hady)
 
-#### Upon Whom is it Obligatory?
+#### On whom is it obligatory?
 
-| Type of Hajj | Sacrifice | Reason |
-|--------------|-----------|--------|
-| **Hajj Tamattu'** | Obligatory | Combined 'Umra and Hajj in one journey |
-| **Hajj Qiran** | Obligatory | Joined 'Umra and Hajj in one Ihram |
-| **Hajj Ifrad** | Not obligatory | Performed Hajj alone |
+| Case | Source |
+|------|--------|
+| **Tamattu'** ('Umra in the months of Hajj, then Hajj the same year) | Al-Baqara: 196; Ibn 'Umar (Al-Muwatta' 20, 61) |
+| **Qiran** (Hajj and 'Umra together) | 🟡 Malik: one who combines them and misses the Hajj performs both again and offers two sacrifices, one for the Qiran and one for the missed Hajj (Al-Muwatta' 20, 158) |
+| **Compensation for a forgotten rite** | Ibn 'Abbas (Al-Muwatta' 20, 189) |
 
-#### Types of Animals Accepted
+#### The animals
 
-| Animal | Minimum Age | Note |
-|--------|-------------|------|
-| **Sheep (Ovine)** | 6 months (jadha'a) or 1 year (thaniyya) | One sheep = 1 person |
-| **Goat (Caprine)** | 1 year | One goat = 1 person |
-| **Cow (Bovine)** | 2 years | One cow = 7 people |
-| **Camel (Cameline)** | 5 years | One camel = 7 people |
+| Rule | Source |
+|------|--------|
+| **The minimum: a sheep** | Ibn 'Abbas: "The easiest of sacrifices is a sheep"; Malik: that is what I prefer (Al-Muwatta' 20, 163) |
+| **Age** | "Sacrifice only a mature animal (musinna), unless that is difficult for you: then a young sheep (jadha'a)" (Muslim 1963) |
+| **Camel or cow for seven** | "We sacrificed with the Messenger of Allah ﷺ in the year of Al-Hudaybiya a camel for seven and a cow for seven" (Muslim 1318; Al-Muwatta' 23, 9) |
+| **Sharing** | 🟡 Malik: it is disliked for a group to buy an animal sharing its price and meat; the people of one household may share (Al-Muwatta', Book of Sacrifices) |
 
-#### Defects That Invalidate the Sacrifice
+#### The defects
 
-| Defect | Status | Evidence |
-|--------|--------|----------|
-| **Obviously one-eyed** | ❌ Invalid | Hadith of the four defects |
-| **Obviously sick** | ❌ Invalid | Hadith of the four defects |
-| **Obviously lame** | ❌ Invalid | Hadith of the four defects |
-| **Emaciated without marrow** | ❌ Invalid | Hadith of the four defects |
-| **Broken horn (without blood)** | 🟡 Valid | Maliki opinion |
-| **Split ear** | 🟡 Valid | If less than half |
-
-#### Time and Place of Sacrifice
-
-| Period | Status |
+| Defect | Source |
 |--------|--------|
-| **10th Dhul-Hijja (after stoning)** | ✅ Start of the time |
-| **11th Dhul-Hijja** | ✅ Allowed |
-| **12th Dhul-Hijja** | ✅ Allowed |
-| **13th Dhul-Hijja (Sunset)** | ⚠️ End of optimal time |
+| **One-eyed, sick, lame — evidently — and emaciated** | An-Nasa'i 4369 |
+| **Defect of horn or tooth** | "What you dislike, leave it, but forbid it to no one" (An-Nasa'i 4369); Ibn 'Umar avoided animals that were too young or defective, and Malik preferred that (Al-Muwatta' 23, 2) |
 
-| Place | Status |
-|-------|--------|
-| **Mina** | ✅ Preferred (Sunnah) |
-| **Makkah** | ✅ Allowed |
-| **All of the Haram** | ✅ Allowed |
+#### Time and place
 
-### 4.2 The Stoning (ar-Ramy)
+| Element | Source |
+|---------|--------|
+| **Not before dawn on the day of Sacrifice** | 🟡 Malik (Al-Muwatta' 20, 184) |
+| **Up to two days after** | 🟡 Ibn 'Umar; Malik also heard it from 'Ali (Al-Muwatta' 23, 12) |
+| **Mina and Makka** | "I sacrificed here, and all of Mina is a place of sacrifice" (Muslim 1218); "All the paths of Makka are a road and a place of sacrifice" (Abu Dawud 1937) |
+| **The compensation Hady** | 🟡 Malik: it is sacrificed only in Makka, for Allah says: "an offering reaching the Ka'ba" (Al-Muwatta' 20, 167) |
 
-#### The Complete Schedule
+#### The meat
 
-| Day | Pillar(s) | Number | Timing |
-|-----|-----------|--------|--------|
-| **10th Dhul-Hijja** | Large ('Aqaba) only | 7 | After Fajr (sunrise preferred) |
-| **11th Dhul-Hijja** | Small → Medium → Large | 7+7+7 = 21 | After zenith |
-| **12th Dhul-Hijja** | Small → Medium → Large | 7+7+7 = 21 | After zenith |
-| **13th Dhul-Hijja** | Small → Medium → Large | 7+7+7 = 21 | After zenith |
+| Rule | Source |
+|------|--------|
+| **Eating from it** | The Prophet ﷺ ate of the meat of his animals and drank of their broth (Muslim 1218) |
+| **Giving and keeping** | "Eat, give in charity and store up" (Al-Muwatta' 23, 6) |
+| **Compensation Hady** | 🟡 Malik heard the scholars say that one does not eat from it (Al-Muwatta' 20, 154) |
+| **Delegating the sacrifice** | The Prophet ﷺ sacrificed some of his animals, then entrusted the rest to 'Ali (Muslim 1218) |
 
-**Total**: 70 pebbles (or 49 if leaving on the 12th)
+### 2. The Stoning (ar-Ramy)
 
-#### Conditions of Validity for Stoning
+| Day | Pillar(s) | Source |
+|-----|-----------|--------|
+| **10 Dhul-Hijja** | Al-'Aqaba only, 7 pebbles, in the morning | Muslim 1218; Muslim 1299 |
+| **11, 12 (and 13)** | The first, the middle, then Al-'Aqaba, 7 pebbles each, after the meridian | Al-Bukhari 1751; Al-Muwatta' 20, 216 |
 
-| Condition | Explanation |
-|-----------|-------------|
-| **Nature** | Stone/pebble (not wood, not dung) |
-| **Size** | Like a chickpea (not too small, not too large) |
-| **Method** | Must be thrown (not placed) |
-| **Target** | Must fall in the basin of the pillar |
-| **Separation** | Each pebble separately with Takbir |
+| Rule | Source |
+|------|--------|
+| **A takbir with each pebble** | Al-Bukhari 1751 |
+| **Pebbles the size of sling stones** | Muslim 1218; 🟡 Malik: "a little bigger" (Al-Muwatta' 20, 212) |
+| **Supplicating facing the qibla after the first two, not after Al-'Aqaba** | Al-Bukhari 1751; Al-Muwatta' 20, 211 |
 
-#### What to Say While Stoning
+### 3. Fasting for One Without an Animal
 
-> For each pebble, one pronounces: **"اللهُ أَكْبَر"** (Allahu Akbar)
-> 
-> After the first two pillars (small and medium), one makes a long supplication facing the Qibla.
-> After the large pillar, one leaves without supplicating.
-
----
-
-## ⚖️ Differences Between Schools (الخلاف الفقهي)
-
-### 5.1 Start of Stoning Time on Day 10
-
-| Madhhab | Opinion | Evidence |
-|---------|---------|----------|
-| 🟡 **Maliki** | **After sunrise** | Practice of the Prophet ﷺ |
-| 🟢 Hanafi | After sunrise | Practice of the Prophet ﷺ |
-| 🔵 Shafi'i | After midnight | Permission for the weak |
-| 🟣 Hanbali | After Fajr begins | The Prophet ﷺ stoned after Fajr |
-
-### 5.2 Stoning Before Zenith on Tashriq Days
-
-| Madhhab | Opinion |
-|---------|---------|
-| 🟡 **Maliki** | **Not permitted** |
-| 🟢 Hanafi | Not permitted |
-| 🔵 Shafi'i | Not permitted (except with excuse) |
-| 🟣 Hanbali | Permitted on the 13th day |
-
-### 5.3 Alternative to Sacrifice for Those Unable
-
-| Madhhab | Fasting During Hajj | Fasting Upon Return |
-|---------|---------------------|---------------------|
-| 🟡 **Maliki** | **3 days, the last on the day of Arafat** | **7 days after return** |
-| 🟢 Hanafi | 3 days before the Day of Sacrifice | 7 days after return |
-| 🔵 Shafi'i | 3 days, can be during Tashriq | 7 days after return |
-| 🟣 Hanbali | 3 days before the day of Arafat | 7 days after return |
-
----
-
-## 🌍 Modern Applications (التطبيقات المعاصرة)
-
-### 6.1 Sacrifice by Proxy (via Sacrifice Banks)
-
-- **Majority opinion**: Permissible to delegate sacrifice to a reliable organization.
-- **Conditions**: The organization must sacrifice within the Haram, within required times.
-- **Advantage**: Meat is distributed to the poor of the Muslim world.
-- **Caution**: Ensure the organization is trustworthy.
-
-### 6.2 Modern Levels of the Jamarat
-
-- All three constructed levels are valid for stoning.
-- Modern facilities help avoid deadly stampedes.
-- Stoning from any level = valid.
-
-### 6.3 Postponing the Sacrifice
-
-- If the pilgrim cannot find an animal on the day of sacrifice, he may:
-  1. Borrow money to purchase one
-  2. Fast the 10 days as mentioned in the Quran
-  3. Postpone the sacrifice after Hajj (some opinions)
-
-### 6.4 Freezing the Meat
-
-- It is permissible to freeze the meat of the sacrifice for later use.
-- It is recommended to eat from it, give gifts from it, and give charity from it.
+| Rule | Source |
+|------|--------|
+| **Three days during Hajj, seven on return** | Al-Baqara: 196 |
+| **When?** | 'Aisha and Ibn 'Umar: from entering Ihram for Hajj until the day of Arafat; otherwise during the days of Mina (Al-Muwatta', Book of Hajj) |
+| **Days of Tashriq** | Fasting them was only permitted for one who finds no animal (Al-Bukhari 1997) |
 
 ---
 
@@ -202,143 +124,94 @@ export const content = `# 📜 الهَدْيُ وَالرَّمْيُ — The S
 
 | Mistake | Correction |
 |---------|-----------|
-| Believing we are stoning Satan himself | It is a symbolic act commemorating Ibrahim عليه السلام |
-| Throwing shoes or other objects | Only pebbles are valid |
-| Throwing all pebbles at once | Each pebble must be thrown separately |
-| Cursing Satan while stoning | The Sunnah is only the Takbir |
-| Dangerous pushing and shoving | Safety comes first, delegation is permissible |
-| Believing the sacrifice absolves all sins | It is an act of worship, not automatic expiation |
-| Sacrificing before stoning on the 10th | The recommended order is: stoning, then sacrifice, then shaving |
-| Not checking the animal for defects | The four major defects invalidate the sacrifice |
+| Throwing all the pebbles at once | One pebble at a time with a takbir (Al-Bukhari 1751) |
+| Stoning before the meridian on the days of Tashriq | After the meridian (Al-Muwatta' 20, 216) |
+| Sacrificing before dawn on the day of Sacrifice | 🟡 Malik: not before dawn (Al-Muwatta' 20, 184) |
+| Not checking the animal's defects | The four evident defects (An-Nasa'i 4369) |
+| Believing the meat and blood reach Allah | "What reaches Him is piety" (Al-Hajj: 37) |
 
 ---
 
 ## ❓ FAQ (الأسئلة الشائعة)
 
-**Q1: Can I delegate my sacrifice to an Islamic bank?**
-> Yes, it is permissible as long as the organization sacrifices within the required times and places. Verify the reliability of the organization.
+**Q1: May I entrust my sacrifice to someone?**
+> The Prophet ﷺ entrusted part of his sacrifices to 'Ali (Muslim 1218).
 
-**Q2: What if a pebble doesn't reach the basin?**
-> You must replace it with another. Only pebbles that fall into the basin count.
+**Q2: Is it permitted to eat from one's own sacrifice?**
+> Yes, the Prophet ﷺ ate from it (Muslim 1218); "eat, give and keep" (Al-Muwatta' 23, 6). 🟡 Except the compensation Hady (Al-Muwatta' 20, 154).
 
-**Q3: Can I throw all 21 pebbles at one pillar?**
-> No, that is invalid. You must follow the order: small, medium, then large, with 7 pebbles each.
+**Q3: What if I cannot find an animal to sacrifice?**
+> Fast three days during Hajj and seven on return (Al-Baqara: 196).
 
-**Q4: Is it permissible to eat from my own sacrifice?**
-> Yes, the Prophet ﷺ used to eat from his sacrifice. It is recommended to eat from it, give gifts, and give to the poor.
-
-**Q5: What if I cannot find an animal to sacrifice?**
-> You fast 3 days during Hajj (best before Arafat) and 7 days after returning, totaling 10 days.
-
-**Q6: Can I stone at night during the Tashriq days?**
-> Yes, the stoning time extends from after zenith until the dawn of the following day. However, delaying without excuse is disliked (makruh).
+**Q4: May I keep the meat for later?**
+> "Eat, give in charity and store up" (Al-Muwatta' 23, 6).
 
 ---
 
 ## 🎯 Contemporary Cases
 
-### 🐑 Case 1: Sacrifice made in home country by proxy
+### 🐑 Case 1: Sacrifice Done at Home by the Family
 
-> **Situation:** A pilgrim asks their family back home to make a sacrifice in their name on Eid day, thinking it counts as their Hajj Hady. The animal is sacrificed at home, not in Makkah.
+> **Situation:** A pilgrim performing Tamattu' asks his family back home to sacrifice on his behalf on the day of 'Eid, thinking it counts as his Hady.
 
 **❓ Does this sacrifice count as Hady?**
 
 <details>
-<summary>📜 View the ruling</summary>
+<summary>📜 See the answer</summary>
 
-**📖 Analysis:**
-
-| Criterion | Application |
-|-----------|-------------|
-| **Location of Hady** | Must be within the Haram (Mina, Makkah) |
-| **Sacrifice outside Haram** | Does not count as Hady |
-| **Distinction** | Hady ≠ Udhiya (Eid sacrifice) |
-
-> 💡 **Key Rule:** The obligatory Hady of the Mutamatti' or Qarin **must** be sacrificed within the Haram limits. The sacrifice at home is an Udhiya (Eid sacrifice), not a Hady. The pilgrim must organize a sacrifice through official Hady banks in Makkah.
+> 💡 **Rule:** The Hady is "an offering reaching the Ka'ba" (Al-Ma'ida: 95); its place is "the Ancient House" (Al-Hajj: 33). It is sacrificed at Mina or in Makka (Muslim 1218; Abu Dawud 1937). A sacrifice made at home does not replace the Hady.
 
 </details>
 
-### 💳 Case 2: Online payment for collective sacrifice
+### 💳 Case 2: Online Payment for the Hady
 
-> **Situation:** A pilgrim pays online for a "shared cow sacrifice among 7" via an official application. They never see the animal nor know exactly when it is sacrificed.
+> **Situation:** A pilgrim pays online an organisation that sacrifices the Hady at Mina on his behalf. He does not see the animal.
 
 **❓ Is this sacrifice valid?**
 
 <details>
-<summary>📜 View the ruling</summary>
+<summary>📜 See the answer</summary>
 
-**📖 Analysis:**
-
-| Criterion | Application |
-|-----------|-------------|
-| **Proxy (tawkīl)** | Permitted for sacrifice |
-| **Reliable organization** | Condition of validity |
-| **Time of sacrifice** | The organization handles it |
-
-> 💡 **Key Rule:** Sacrifice by proxy through an accredited organization is **perfectly valid**. Official Hady banks (like the Saudi project) guarantee sacrifice within required times and places. The pilgrim does not need to see the animal or attend the sacrifice.
+> 💡 **Rule:** The Prophet ﷺ entrusted part of his sacrifices to 'Ali (Muslim 1218): delegating the sacrifice is permitted, to a trustworthy organisation that sacrifices at Mina or in Makka within the time of sacrifice.
 
 </details>
 
-### 🪨 Case 3: Stoning by proxy for elderly person
+### 🪨 Case 3: Stoning by Proxy for an Elderly Person
 
-> **Situation:** An 85-year-old man, unable to walk to the Jamarat, asks his son to throw the stones on his behalf for all the Tashriq days.
+> **Situation:** An 85-year-old man, unable to walk to the Jamarat, asks his son to throw the pebbles for him.
 
 **❓ Is this delegation permitted?**
 
 <details>
-<summary>📜 View the ruling</summary>
+<summary>📜 See the answer</summary>
 
-**📖 Analysis:**
-
-| Criterion | Application |
-|-----------|-------------|
-| **Physical incapacity** | Established and permanent (age + mobility) |
-| **Opinion of schools** | Unanimously permitted in case of incapacity |
-| **Procedure** | Son throws for him then for himself |
-
-> 💡 **Key Rule:** Delegation for stoning is **permitted** for those truly incapable (illness, old age, disability). The proxy throws first for the represented person, then repeats the circuit for themselves. Fatigue alone is not sufficient as an excuse.
+> 💡 **Rule:** 🟡 Malik: others throw for the sick person; he says the takbir where he is and offers a sacrifice; if he recovers during the days of Tashriq, he repeats what was thrown for him (Al-Muwatta' 20, 215).
 
 </details>
 
-### ⏰ Case 4: Stoning at night to avoid crowds
+### ⏰ Case 4: Arriving Late at Mina on the Day of Sacrifice
 
-> **Situation:** To avoid the extreme afternoon crowds, a pilgrim decides to throw their pebbles at 2:00 AM on the 12th day.
+> **Situation:** Delayed by the crowd, a pilgrim only reaches Mina to stone Al-'Aqaba after sunset on the 10th.
 
-**❓ Is this stoning valid?**
+**❓ May she still stone?**
 
 <details>
-<summary>📜 View the ruling</summary>
+<summary>📜 See the answer</summary>
 
-**📖 Analysis:**
-
-| Criterion | Application |
-|-----------|-------------|
-| **End of stoning time** | Until dawn of the following day |
-| **Stoning at night** | Permitted but makruh without excuse |
-| **Valid excuse** | Avoiding dangerous crowds is an excuse |
-
-> 💡 **Key Rule:** Stoning at night during Tashriq days is **valid** because the time extends until dawn. However, it is disliked (makruh) without reason. Avoiding dangerous stampedes is considered a valid excuse, especially since the tragic incidents of the past.
+> 💡 **Rule:** Ibn 'Umar had two delayed women stone on arrival, after sunset, without requiring anything of them (Al-Muwatta' 20, 219).
 
 </details>
 
-### 🦴 Case 5: Animal sacrificed found to have defect afterward
+### 🦴 Case 5: Defect Discovered After the Sacrifice
 
-> **Situation:** After sacrificing a sheep, the butcher notices the animal had an internal illness not visible before slaughter. The animal appeared healthy externally.
+> **Situation:** After the sacrifice, the butcher notices that the animal had an internal illness that could not be seen.
 
 **❓ Is the sacrifice valid?**
 
 <details>
-<summary>📜 View the ruling</summary>
+<summary>📜 See the answer</summary>
 
-**📖 Analysis:**
-
-| Criterion | Application |
-|-----------|-------------|
-| **Prior knowledge** | The defect was hidden |
-| **External appearance** | The animal appeared healthy |
-| **Invalidating defects** | Only "obvious" ones (البيّن) |
-
-> 💡 **Key Rule:** The sacrifice is **valid** because the hadith mentions "obvious" defects (البيّن عورها, البيّن مرضها). An undetectable internal defect does not invalidate the sacrifice. The pilgrim's intention and effort count. Allah does not burden a soul beyond its capacity.
+> 💡 **Rule:** The hadith refers to "evident" defects (البَيِّن) (An-Nasa'i 4369). An invisible internal illness is not one of them.
 
 </details>
 
@@ -346,57 +219,42 @@ export const content = `# 📜 الهَدْيُ وَالرَّمْيُ — The S
 
 ## 💭 Reflection
 
-> *"The sacrifice is not the blood that flows, but the piety that rises to Allah."*
-
-— Teaching of the scholars
+> **﴿ لَن يَنَالَ اللَّهَ لُحُومُهَا وَلَا دِمَاؤُهَا وَلَٰكِن يَنَالُهُ التَّقْوَىٰ مِنكُمْ ﴾**
+>
+> *"Their meat will not reach Allah, nor will their blood, but what reaches Him is piety from you."* [Al-Hajj: 37]
 
 ---
 
 ## 🎯 Practical Action: Prepare Your Sacrifice
 
-**This week, plan the practical aspects of your sacrifice:**
+1. **Learn the 4 defects** that make an animal unfit (An-Nasa'i 4369)
+2. **Arrange** who will sacrifice for you, at Mina or in Makka (Muslim 1218)
+3. **Remember** the takbir with each pebble (Al-Bukhari 1751)
 
-1. **Identify a reliable sacrifice bank** (Islamic Development Bank, local organizations)
-2. **Calculate your budget** for a sheep or 1/7 of a cow/camel
-3. **Memorize the 4 major defects** that invalidate the animal
-4. **Memorize the Takbir** to pronounce while stoning
-
-| Day | Act | Your Preparation |
-|-----|-----|------------------|
-| 10th | Stone 7 pebbles + Sacrifice + Shaving | ☐ Sacrifice bank contacted |
-| 10th | Tawaf al-Ifada + Sa'i | ☐ Regular clothes prepared |
-| 11-12-13 | Stone 21 pebbles per day | ☐ Pebbles collected (70 or 49) |
-
-> **Challenge**: Practice the throwing motion with the correct intention and Takbir.
+| Day | Act | Source |
+|-----|-----|--------|
+| 10 | Stoning of Al-'Aqaba with 7 pebbles, sacrifice, shaving | Muslim 1218, 1305 |
+| 11-12-13 | Stoning of the 3 pillars after the meridian | Al-Muwatta' 20, 216 |
 
 ---
 
 ## 📝 Closing Supplication
 
-<div dir="rtl">
-
-**اللَّهُمَّ تَقَبَّلْ مِنَّا إِنَّكَ أَنتَ السَّمِيعُ الْعَلِيم، وَتُبْ عَلَيْنَا إِنَّكَ أَنتَ التَّوَّابُ الرَّحِيم**
-
-**اللَّهُمَّ اجْعَلْ ذَبِيحَتَنَا خَالِصَةً لِوَجْهِكَ الْكَرِيم، وَاجْعَلْ رَمْيَنَا رَمْيًا لِلشَّيْطَانِ الرَّجِيم**
-
-</div>
-
-> O Allah, accept from us, You are indeed the All-Hearing, the All-Knowing. Accept our repentance, You are indeed the Accepter of Repentance, the Merciful. O Allah, make our sacrifice sincere for Your noble Face, and make our stoning a rejection of Satan the accursed.
+> **﴿ رَبَّنَا وَاجْعَلْنَا مُسْلِمَيْنِ لَكَ وَمِن ذُرِّيَّتِنَا أُمَّةً مُّسْلِمَةً لَّكَ وَأَرِنَا مَنَاسِكَنَا وَتُبْ عَلَيْنَا ۖ إِنَّكَ أَنتَ التَّوَّابُ الرَّحِيمُ ﴾**
+>
+> *"Our Lord, and make us Muslims [in submission] to You and from our descendants a Muslim nation [in submission] to You. And show us our rites and accept our repentance. Indeed, You are the Accepting of repentance, the Merciful."* [Al-Baqara: 128] — the supplication of Ibrahim and Isma'il
 
 ---
 
-## 📚 Sources and References
+## 📚 Sources
 
-1. **Sahih Al-Bukhari** - Book of Hajj, chapters on sacrifice and stoning
-2. **Sahih Muslim** - Book of Hajj and sacrifices
-3. **Sunan At-Tirmidhi** - Chapters on sacrifices (1497)
-4. **Sunan Abu Dawud** - Manasik al-Hajj (1937)
-5. **Al-Mudawwana** - Imam Malik (179H)
-6. **Bidayat al-Mujtahid** - Ibn Rushd (595H)
-7. **Al-Jami' li Ahkam al-Quran** - Imam al-Qurtubi (671H)
-8. **Zad al-Ma'ad** - Ibn al-Qayyim (751H)
+1. **Al-Muwaṭṭa'** — Imam Mālik (recension of Yaḥyā)
+2. **Ṣaḥīḥ al-Bukhārī**
+3. **Ṣaḥīḥ Muslim**
+4. **Sunan an-Nasā'ī**
+5. **Sunan Abī Dāwūd**
 
 ---
 
-And Allah the Most High knows best
-`
+**والله أعلم**
+`;

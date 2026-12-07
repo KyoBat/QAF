@@ -1,81 +1,51 @@
 /**
  * Hajj - Lesson 004: The Pillars of Hajj
- * The Fundamental Foundations of Pilgrimage
- * English Content - Scholarly and Qualitative Approach
+ * English content - aligned on the verified French version
  */
 
 export const content = `# 📜 أَرْكَانُ الحَجّ — The Pillars of Hajj
 
-> The pillars (Arkân) are the **fundamental acts** without which Hajj is not valid. Unlike obligations (Wajibât), their omission **cannot be compensated** by a sacrifice. The pilgrim must perform them for their Hajj to be accepted.
+> The pillars (Arkan) are the **fundamental acts** of Hajj: Ihram, the standing at Arafat, Tawaf Al-Ifada and Sa'i. Whoever misses Arafat has missed the Hajj, and whoever forgets the Tawaf or the Sa'i must go back and perform it.
 
 ---
 
-## 📖 Foundational Text (النص التأسيسي)
+## 📖 Foundational Texts
 
 ### 🔷 The Hadith of Arafat
 
-Narrated by 'Abd Ar-Rahman ibn Ya'mur Ad-Dili رضي الله عنه that the Prophet ﷺ said:
-
-**« الحَجُّ عَرَفَةُ، فَمَنْ أَدْرَكَ لَيْلَةَ عَرَفَةَ قَبْلَ طُلُوعِ الْفَجْرِ مِنْ لَيْلَةِ جَمْعٍ فَقَدْ تَمَّ حَجُّهُ »**
-
-*"Hajj is Arafat. Whoever reaches Arafat before dawn of the night of Muzdalifa, their Hajj is complete."*
+> **« الْحَجُّ عَرَفَةُ، فَمَنْ أَدْرَكَ لَيْلَةَ عَرَفَةَ قَبْلَ طُلُوعِ الْفَجْرِ مِنْ لَيْلَةِ جَمْعٍ فَقَدْ تَمَّ حَجُّهُ »**
+>
+> *"Hajj is Arafat. Whoever catches the night of Arafat before dawn on the night of Muzdalifa, his Hajj is complete."*
+> — [An-Nasa'i (3016), At-Tirmidhi (889), Abu Dawud (1949), Ibn Majah (3015)]
 
 ### 🔷 The Verse of Tawaf
 
 > **﴿ ثُمَّ لْيَقْضُوا تَفَثَهُمْ وَلْيُوفُوا نُذُورَهُمْ وَلْيَطَّوَّفُوا بِالْبَيْتِ الْعَتِيقِ ﴾**
 >
-> *"Then let them end their untidiness, fulfill their vows, and perform Tawaf around the Ancient House."* [Al-Hajj: 29]
-
-### 📚 Source References (التخريج)
-
-| Source | Number | Status |
-|--------|--------|--------|
-| **Sunan At-Tirmidhi** | 889 | ✅ Sahih |
-| **Sunan An-Nasai** | 3016 | ✅ Sahih |
-| **Sunan Abu Dawud** | 1949 | ✅ Sahih |
-| **Sunan Ibn Majah** | 3015 | ✅ Sahih |
-
----
-
-## 🎓 Scholarly Statements (أقوال العلماء)
-
-| Scholar | Quote |
-|---------|-------|
-| **Imam Malik** رحمه الله | *"The pillars of Hajj are four: Ihram, Wuquf at Arafat, Tawaf Al-Ifada, and Sa'i. Whoever omits one, their Hajj is **invalid** until they perform it."* — *Al-Mudawwana* |
-| **Ibn Rushd Al-Jadd** رحمه الله | *"Wuquf at Arafat is the **supreme pillar** because the Prophet ﷺ said: 'Hajj is Arafat.' No other pillar received this distinction."* — *Al-Muqaddimat* |
-| **Al-Qadi 'Iyad** رحمه الله | *"Tawaf Al-Ifada is mentioned in the Quran with an imperative command, proving it is an **obligatory pillar**."* — *Ikmal Al-Mu'lim* |
-| **Sheikh Khalil** رحمه الله | *"The pillars are: Ihram, Wuquf even for a moment, Tawaf Al-Ifada, and Sa'i between Safa and Marwa."* — *Mukhtasar Khalil* |
-| **Ibn Abd Al-Barr** رحمه الله | *"Scholars are unanimous that missing Arafat **invalidates the Hajj**, and the pilgrim must exit Ihram with 'Umra and return the following year."* — *Al-Istidhkar* |
+> *"Then let them end their untidiness and fulfil their vows and perform Tawaf around the Ancient House."* [Al-Hajj: 29]
 
 ---
 
 ## 🔍 Linguistic Analysis (التحليل اللغوي)
 
-### 📜 Pillar Vocabulary
+### 📜 Vocabulary of the Pillars
 
 | Term | Arabic | Root | Meaning |
 |------|--------|------|---------|
 | **الرُّكْن** | Ar-Rukn | ر ك ن | Pillar, essential foundation (pl. أركان) |
-| **الوُقُوف** | Al-Wuquf | و ق ف | Standing, remaining in place |
-| **عَرَفَة** | 'Arafa | ع ر ف | Place of knowledge/recognition |
-| **الطَّوَاف** | At-Tawaf | ط و ف | Circumambulation, circling around |
-| **الإِفَاضَة** | Al-Ifada | ف ي ض | Overflow, departure (from Arafat) |
+| **الوُقُوف** | Al-Wuquf | و ق ف | Standing, staying |
+| **الطَّوَاف** | At-Tawaf | ط و ف | Circumambulation, going around |
+| **الإِفَاضَة** | Al-Ifada | ف ي ض | Surging forth (departing en masse) |
 | **السَّعْي** | As-Sa'i | س ع ي | Brisk walking, effort |
-| **الصَّفَا** | As-Safa | ص ف و | Smooth stone, purity |
-| **المَرْوَة** | Al-Marwa | م ر و | White stone |
 
-### 📐 Hadith Analysis
+### 📐 Analysis of the Hadith
 
 | Segment | Analysis |
 |---------|----------|
-| **الحَجُّ عَرَفَةُ** | Nominal sentence — subject and predicate |
-| **عَرَفَةُ** | Predicate in nominative (Hajj = Arafat) |
-| **مَنْ أَدْرَكَ** | Conditional pronoun (whoever reaches) |
-| **فَقَدْ تَمَّ** | Conditional response (then it is complete) |
-
-### 💡 Rhetorical Point
-
-The expression **"الحَجُّ عَرَفَةُ"** is a **metonymy** (مجاز مرسل): the entire Hajj is identified with just one of its pillars, showing the **paramount importance** of Wuquf. It's like saying "prayer is prostration" — highlighting the noblest element.
+| **الحَجُّ عَرَفَةُ** | جملة اسمية — nominal sentence of identification |
+| **عَرَفَةُ** | خبر مرفوع — predicate in the nominative (Hajj = Arafat) |
+| **فَمَنْ أَدْرَكَ** | اسم شرط — conditional pronoun (whoever catches) |
+| **فَقَدْ تَمَّ** | جواب الشرط — conditional answer (then it is complete) |
 
 ---
 
@@ -83,143 +53,54 @@ The expression **"الحَجُّ عَرَفَةُ"** is a **metonymy** (مجاز
 
 ### 1️⃣ First Pillar: Ihram (الإحرام)
 
-#### 📌 Definition
-The firm intention to enter the state of sanctity to perform Hajj.
-
-#### 📌 Components
-
-| Element | Status | Detail |
-|---------|--------|--------|
-| **Intention** | Pillar | Must specifically intend Hajj |
-| **Talbiya** | Confirmed Sunnah | Strongly recommended |
-| **Place** | Condition | Before or at the Miqat |
-| **Time** | Condition | During the months of Hajj |
-
-> ⚠️ **Important:** Simply wearing white garments without intention does NOT constitute Ihram.
+Entering Hajj through intention: "Whoever has made Hajj obligatory upon himself therein (فَمَن فَرَضَ فِيهِنَّ الْحَجَّ)…" (Al-Baqara: 197); "Deeds are only by intentions" (Al-Bukhari 1). The Prophet ﷺ began the Talbiya once his camel stood up at Dhul-Hulaifa (Al-Muwatta' 20, 30).
 
 ---
 
-### 2️⃣ Second Pillar: Wuquf at Arafat (الوقوف بعرفة)
+### 2️⃣ Second Pillar: The Standing at Arafat (الوقوف بعرفة)
 
-#### 📌 The Supreme Pillar
+| Element | Source |
+|---------|--------|
+| **Hajj is Arafat** | An-Nasa'i 3016 |
+| **Last moment** | Ibn 'Umar: whoever has not stood at Arafat on the night of Muzdalifa before dawn has missed the Hajj (Al-Muwatta' 20, 171) |
+| **The place** | "I stood here, and all of Arafat is a place of standing" (Muslim 1218); Ibn az-Zubayr: except the hollow of 'Urana (Al-Muwatta' 20, 170) |
+| **On one's mount** | Malik: one may stand at Arafat mounted (Al-Muwatta', Book of Hajj) |
+| **Without wudu** | 🟡 Malik: whatever a menstruating woman may do of the Hajj, a man without wudu may do; it is better to be in wudu (Al-Muwatta', Book of Hajj) |
 
-This is the **most important pillar** of Hajj. The Prophet ﷺ identified it with Hajj itself.
+#### 📌 One Who Misses Arafat
 
-#### 📌 Conditions of Wuquf
-
-| Condition | Detail | Evidence |
-|-----------|--------|----------|
-| **Day** | 9th Dhul-Hijja | Prophetic practice |
-| **Time** | From Zawal until dawn of 10th | Hadith |
-| **Place** | Boundaries of Arafat (except 'Uranah valley) | Hadith |
-| **State** | In Ihram | Consensus |
-| **Duration** | A moment suffices | 🟡 Maliki position |
-
-#### 📌 Minimum Duration by School
-
-| Madhhab | Duration | Notes |
-|---------|----------|-------|
-| 🟡 **Maliki** | **A moment, day or night** | Most lenient |
-| 🟢 Hanafi | A moment after Zawal | Daytime required |
-| 🔵 Shafi'i | A moment, day or night | Like Malikis |
-| 🟣 Hanbali | Part of the night obligatory | Strictest |
-
-#### 📌 Consequence of Missing
-
-| Situation | Ruling |
-|-----------|--------|
-| **Reaches Arafat before Fajr of 10th** | Hajj valid |
-| **Misses Arafat completely** | Hajj **invalid** → exit with 'Umra → return next year |
+> 'Umar told Habbar ibn al-Aswad, who arrived on the day of sacrifice: "Go to Makka, do Tawaf, sacrifice your animal if you have one, shave or shorten your hair, then go home. The following year, perform Hajj and sacrifice an animal; if you find none, fast three days during Hajj and seven when you return." [Al-Muwatta' 20, 158]
 
 ---
 
 ### 3️⃣ Third Pillar: Tawaf Al-Ifada (طواف الإفاضة)
 
-#### 📌 Definition
-Also called **Tawaf Az-Ziyara**, it is the circumambulation around the Ka'ba after returning from Arafat. It is the **obligatory** Tawaf of Hajj.
+| Element | Source |
+|---------|--------|
+| **Commanded by the Qur'an** | "And perform Tawaf around the Ancient House" (Al-Hajj: 29) |
+| **7 circuits, from the Black Stone** | The Prophet ﷺ touched the corner, walked briskly for three circuits and walked normally for four (Muslim 1218) |
+| **The Hijr is part of the House** | "Is the wall [of the Hijr] part of the House?" — "Yes" (Al-Bukhari 1584) |
+| **Purity** | "Do what the pilgrim does, except Tawaf of the House, until you are pure" (Al-Bukhari 305) |
+| **Forgetting it** | 🟡 Malik: one who forgot it until returning home goes back to perform it (Al-Muwatta' 20, 161) |
+| **Doubt about the number of circuits** | 🟡 Malik: one completes until certain (Al-Muwatta' 20, 113) |
 
-#### 📌 Conditions of Validity
+#### 📌 Before Tawaf Al-Ifada
 
-| Condition | Explanation |
-|-----------|-------------|
-| **Number** | 7 complete circuits |
-| **Starting point** | The Black Stone (الحجر الأسود) |
-| **Direction** | Ka'ba on the left (counterclockwise) |
-| **Include Hijr** | Circumambulate around Hijr Ismail |
-| **Ritual purity** | 🟡 Condition of validity (Maliki) |
-| **Covering 'awra** | Required |
-| **Inside the Masjid** | Required |
-
-#### 📌 Time of Tawaf Al-Ifada
-
-| Time | Status |
-|------|--------|
-| **After midnight of 10th Dhul-Hijja** | Permissible to begin |
-| **Day of 10th (Day of Eid)** | Optimal time |
-| **11th, 12th, 13th Dhul-Hijja** | Permissible without penalty |
-| **After the days of Mina** | Permissible with dislike |
-| **After Dhul-Hijja** | 🟡 Dam obligatory (Maliki) |
+> 'Umar: after stoning the Jamra, shaving and sacrificing, everything that was forbidden becomes permitted, except women and perfume, until the Tawaf of the House. [Al-Muwatta' 20, 221]
 
 ---
 
 ### 4️⃣ Fourth Pillar: Sa'i (السعي)
 
-#### 📌 Definition
-Walking between the hills of **Safa** and **Marwa**, commemorating **Hajar** عليها السلام who searched for water for her son Ismail.
+The walk between **Safa** and **Marwa**. The Prophet ﷺ said of Hajar عليها السلام running between the two hills: "That is the Sa'i of the people between them" (Al-Bukhari 3364).
 
-#### 📌 Conditions of Validity
-
-| Condition | Detail |
-|-----------|--------|
-| **Number** | 7 laps (going = 1, returning = 2, etc.) |
-| **Start** | Begin at Safa |
-| **End** | Finish at Marwa |
-| **Order** | After a valid Tawaf |
-| **Complete the distance** | Required |
-
-#### 📌 Status of Sa'i: Pillar or Obligation?
-
-| Madhhab | Status | If Omitted |
-|---------|--------|------------|
-| 🟡 **Maliki** | **Pillar (Rukn)** | Hajj invalid until performed |
-| 🟢 Hanafi | Obligation (Wajib) | Compensable with dam |
-| 🔵 Shafi'i | Pillar (Rukn) | Hajj invalid until performed |
-| 🟣 Hanbali | Pillar (Rukn) | Hajj invalid until performed |
-
----
-
-## ⚖️ Points of Scholarly Difference (مسائل الخلاف)
-
-### 🔹 Number of Pillars
-
-| Madhhab | Number | Pillars |
-|---------|--------|---------|
-| 🟡 **Maliki** | **4** | Ihram, Wuquf, Tawaf, Sa'i |
-| 🟢 Hanafi | 2 | Wuquf, Tawaf (Ihram = condition, Sa'i = wajib) |
-| 🔵 Shafi'i | 4 | Ihram, Wuquf, Tawaf, Sa'i + Shaving (5 for some) |
-| 🟣 Hanbali | 4 | Ihram, Wuquf, Tawaf, Sa'i |
-
-### 🔹 Ritual Purity for Tawaf
-
-| Madhhab | Status of Tahara |
-|---------|------------------|
-| 🟡 **Maliki** | **Condition of validity** |
-| 🟢 Hanafi | Obligation (if omitted: dam) |
-| 🔵 Shafi'i | Condition of validity |
-| 🟣 Hanbali | Condition of validity |
-
----
-
-## 📊 Modern Applications (التطبيقات المعاصرة)
-
-| Situation | Ruling |
-|-----------|--------|
-| **Tawaf in wheelchair** | Valid, can be pushed by another |
-| **Sa'i on upper floors** | Valid (same vertical space) |
-| **Tawaf with menstrual bleeding** | Must wait for purification |
-| **Forgetting a circuit of Tawaf** | Must complete it |
-| **Wuquf from Mount Rahma** | Valid and recommended |
-| **Wuquf while unconscious** | 🟡 Invalid (Maliki: consciousness required) |
+| Element | Source |
+|---------|--------|
+| **Without it, Hajj is not complete** | 'Aisha: "Allah has not completed the Hajj or 'Umra of one who does not do Sa'i between Safa and Marwa" (Muslim 1277) |
+| **Begin with Safa** | "I begin with what Allah began with" (Muslim 1218) |
+| **End at Marwa** | His last lap ended on Marwa (Muslim 1218) |
+| **After Tawaf** | The Prophet ﷺ did Sa'i after his Tawaf (Muslim 1218) |
+| **Forgetting it** | 🟡 Malik: one who forgets the Sa'i of his 'Umra and remembers it far from Makka goes back to do it (Al-Muwatta' 20, 127) |
 
 ---
 
@@ -227,115 +108,74 @@ Walking between the hills of **Safa** and **Marwa**, commemorating **Hajar** ع�
 
 ### 🚗 Case 1: Traffic Jam on the Day of Arafat
 
-> **Situation:** Ahmad is stuck in a massive traffic jam on the 9th of Dhul-Hijja. His bus only arrives at Arafat after Maghrib, and he hears some say that the time for Arafat ends at sunset.
+> **Situation:** Ahmad is stuck in traffic on the 9th of Dhul-Hijja. His bus only reaches Arafat after Maghrib.
 
 **❓ Is his Hajj valid if he arrives after Maghrib?**
 
 <details>
-<summary>📜 View the Ruling</summary>
+<summary>📜 See the answer</summary>
 
-**📖 Analysis:**
-
-| Criterion | Application |
-|-----------|-------------|
-| Time of Wuquf | From Zawal of 9th until dawn of 10th |
-| Arrival after Maghrib | ✅ Valid — time is not over |
-| Maliki position | A moment at night suffices |
-
-> 💡 **Key Rule:** Wuquf at Arafat remains valid until **dawn of the 10th Dhul-Hijja**. Arriving after Maghrib is perfectly valid. The Hajj is complete, alhamdulillah.
+> 💡 **Rule:** "Whoever catches the night of Arafat before dawn on the night of Muzdalifa, his Hajj is complete" (An-Nasa'i 3016; Ibn 'Umar, Al-Muwatta' 20, 171). Arriving at night, before dawn, Ahmad has caught the Hajj.
 
 </details>
 
 ---
 
-### 🤒 Case 2: Ill on the Day of Arafat
+### 📍 Case 2: Lost and Missed Arafat
 
-> **Situation:** Khadija falls seriously ill on the 9th of Dhul-Hijja. She is transported by ambulance to Arafat but remains unconscious throughout the entire duration of the standing.
-
-**❓ Is her Wuquf valid?**
-
-<details>
-<summary>📜 View the Ruling</summary>
-
-**📖 Analysis:**
-
-| Criterion | Application |
-|-----------|-------------|
-| Physical presence | ✅ Yes, she was at Arafat |
-| Consciousness | ❌ Absent (unconscious) |
-| Maliki position | Consciousness is required |
-
-> 💡 **Key Rule:** According to Malikis, Wuquf requires a minimum level of **consciousness** (يقظة). If she was unconscious the entire time, her Wuquf is **invalid** and her Hajj does not count this year. She must redo it the following year.
-
-</details>
-
----
-
-### 🌙 Case 3: Tawaf al-Ifadah Delayed Several Days
-
-> **Situation:** Omar performed Wuquf at Arafat and the rites at Mina, but due to extreme crowds, he could only perform Tawaf al-Ifadah on the 15th of Dhul-Hijja. During this time, he remained in a state of "partial desacralization" (tahallul awwal).
-
-**❓ Is his Tawaf valid? Is there a penalty?**
-
-<details>
-<summary>📜 View the Ruling</summary>
-
-**📖 Analysis:**
-
-| Criterion | Application |
-|-----------|-------------|
-| Permitted delay | Until end of Dhul-Hijja without penalty |
-| Desacralization state | Partial — conjugal relations forbidden |
-| After Dhul-Hijja | Dam obligatory |
-
-> 💡 **Key Rule:** Tawaf al-Ifadah on the 15th of Dhul-Hijja is **valid without penalty**. However, conjugal relations remained forbidden until the Tawaf. If delayed past the end of Dhul-Hijja, a Dam becomes obligatory according to Malikis.
-
-</details>
-
----
-
-### 📍 Case 4: Lost in Mina and Missed Arafat
-
-> **Situation:** Youssef, an elderly pilgrim, got lost in the crowd at Mina on the 9th of Dhul-Hijja. Disoriented, he never found his group and never reached Arafat before dawn of the 10th.
+> **Situation:** Youssef, an elderly pilgrim, got lost in the crowd on the 9th of Dhul-Hijja and never reached Arafat before dawn on the 10th.
 
 **❓ What recourse does he have?**
 
 <details>
-<summary>📜 View the Ruling</summary>
+<summary>📜 See the answer</summary>
 
-**📖 Analysis:**
-
-| Criterion | Application |
-|-----------|-------------|
-| Missed Wuquf | ❌ Pillar not accomplished |
-| Consequence | Hajj invalid |
-| Recourse | Exit Ihram through 'Umra |
-
-> 💡 **Key Rule:** Wuquf at Arafat is the supreme pillar. If missed, the Hajj is **invalid**. He must exit Ihram by performing an **'Umra** (Tawaf + Sa'i + Taqsir), then return the following year to redo Hajj.
+> 💡 **Rule:** He has missed the Hajj (Al-Muwatta' 20, 171). As 'Umar ordered Habbar: he does Tawaf, sacrifices if he has an animal, shaves or shortens his hair and goes home; he performs Hajj again another year with a sacrifice, or three days of fasting during Hajj and seven on return if he finds none (Al-Muwatta' 20, 158).
 
 </details>
 
 ---
 
-### 🏃 Case 5: Menstruating Woman — Delayed Tawaf al-Ifadah
+### 🌙 Case 3: Tawaf al-Ifada Delayed
 
-> **Situation:** Fatima gets her period on the 10th of Dhul-Hijja and the following days. She cannot perform Tawaf al-Ifadah before her scheduled return flight on the 14th of Dhul-Hijja.
+> **Situation:** Omar has stood at Arafat, stoned, sacrificed and shaved, but because of the crowd he has not yet done Tawaf al-Ifada.
+
+**❓ What remains forbidden for him in the meantime?**
+
+<details>
+<summary>📜 See the answer</summary>
+
+> 💡 **Rule:** 'Umar: everything is permitted to him except women and perfume, until the Tawaf of the House (Al-Muwatta' 20, 221).
+
+</details>
+
+---
+
+### 🏃 Case 4: Menstruation Before Tawaf al-Ifada
+
+> **Situation:** Fatima has her period on the 10th of Dhul-Hijja and the following days. She has not yet done Tawaf al-Ifada, and her return flight is on the 14th.
 
 **❓ What should she do?**
 
 <details>
-<summary>📜 View the Ruling</summary>
+<summary>📜 See the answer</summary>
 
-**📖 Analysis:**
+> 💡 **Rule:** She does not do Tawaf before becoming pure (Al-Bukhari 305). 🟡 Malik: a woman menstruating at Mina stays until she has done Tawaf of the House: there is no escape from that for her; one who has already done Tawaf al-Ifada may leave (Al-Muwatta', Book of Hajj). Fatima must therefore postpone her return.
 
-| Criterion | Application |
-|-----------|-------------|
-| Tawaf with menses | ❌ Forbidden for Malikis (purity is a condition) |
-| Option 1 | Delay departure if possible |
-| Option 2 | Stay until purification |
-| Extreme necessity | Consult a scholar on site |
+</details>
 
-> 💡 **Key Rule:** Tawaf al-Ifadah is a **pillar** that requires ritual purity according to Malikis. She **must wait** for her purification to perform this Tawaf. If impossible, she must consult a scholar for possible options (some Hanafis permit it with Dam in extreme necessity).
+---
+
+### ♿ Case 5: Tawaf of a Sick Person
+
+> **Situation:** Ibrahim is ill and cannot walk around the Ka'ba.
+
+**❓ How does he do his Tawaf?**
+
+<details>
+<summary>📜 See the answer</summary>
+
+> 💡 **Rule:** Umm Salama complained that she was ill; the Prophet ﷺ told her: "Do Tawaf behind the people, riding" (Al-Bukhari 464). Ibrahim may do Tawaf carried (in a wheelchair).
 
 </details>
 
@@ -343,69 +183,61 @@ Walking between the hills of **Safa** and **Marwa**, commemorating **Hajar** ع�
 
 ## 💭 Reflection
 
-> *"The pillars of Hajj are like the foundations of a house: without them, nothing stands. They represent the very essence of this worship, the minimum without which the journey to Allah is not accomplished."*
-
-— Wisdom of Hajj scholars
+> *The Prophet ﷺ said of Hajar running between Safa and Marwa in search of water for her son: "That is the Sa'i of the people between them" (Al-Bukhari 3364). Every pilgrim retraces the steps of a mother who put her trust in Allah.*
 
 ---
 
 ## ❓ Frequently Asked Questions (FAQ)
 
-### Q1: What if I miss Wuquf at Arafat?
-**A:** Your Hajj is invalid. You must exit Ihram with 'Umra and perform Hajj the following year.
+### Q1: What if I miss the standing at Arafat?
+**A:** The Hajj is missed; one leaves Ihram through Tawaf and shaving, and performs Hajj again another year with a sacrifice ('Umar, Al-Muwatta' 20, 158).
 
-### Q2: Can I perform Tawaf Al-Ifada before the Day of Eid?
-**A:** According to the majority, Tawaf Al-Ifada cannot begin until after midnight of the 10th Dhul-Hijja.
+### Q2: Can Sa'i be done before Tawaf?
+**A:** The Prophet ﷺ did it after his Tawaf (Muslim 1218).
 
-### Q3: Can Sa'i be performed before Tawaf?
-**A:** No, according to the Malikis. Sa'i must follow a valid Tawaf.
-
-### Q4: How long do I have to perform Tawaf Al-Ifada?
-**A:** Until the end of Dhul-Hijja without penalty. After that, a dam is due according to the Malikis.
-
-### Q5: Can Tawaf and Sa'i be delegated?
-**A:** No, these are personal pillars that must be performed by the pilgrim themselves.
+### Q3: I forgot Tawaf Al-Ifada and went home.
+**A:** 🟡 Malik: one must go back and perform it (Al-Muwatta' 20, 161).
 
 ---
 
 ## 🎯 Summary (الخلاصة)
 
-| Pillar | Essence | Time | If Not Done = |
-|--------|---------|------|---------------|
-| **Ihram** | Intention to enter rites | Hajj months, at Miqat | Hajj not begun |
-| **Wuquf** | Presence at Arafat | 9th Dhul-Hijja (Zawal → Fajr) | Hajj invalid |
-| **Tawaf Al-Ifada** | 7 circuits of Ka'ba | After 10th Dhul-Hijja | Hajj incomplete |
-| **Sa'i** | 7 laps Safa-Marwa | After Tawaf | Hajj incomplete |
+| Pillar | Source | If missed |
+|--------|--------|-----------|
+| **Ihram** | Al-Baqara: 197; Al-Bukhari 1 | Hajj has not begun |
+| **Arafat** | An-Nasa'i 3016 | Hajj missed (Al-Muwatta' 20, 171) |
+| **Tawaf Al-Ifada** | Al-Hajj: 29 | Go back and perform it (Al-Muwatta' 20, 161) |
+| **Sa'i** | Muslim 1277 | Go back and perform it (Al-Muwatta' 20, 127) |
 
 ---
 
 ## ✅ Practical Action / Challenge
 
 **This week:**
-1. 📝 Memorize the 4 pillars and their order
-2. 🗺️ Visualize the route: Miqat → Arafat → Muzdalifa → Mina → Ka'ba → Safa-Marwa
-3. 💭 Reflect on the wisdom of each pillar
+1. 📝 Memorise the 4 pillars and their evidence
+2. 🗺️ Visualise the route: Miqat → Arafat → Muzdalifa → Mina → Ka'ba → Safa-Marwa
 
 ---
 
 ## 🤲 Supplication (دعاء)
 
-<div class="duaa">
-
-**اللَّهُمَّ أَعِنِّي عَلَى أَدَاءِ مَنَاسِكِي كَمَا يُرْضِيكَ عَنِّي**
-
-*"O Allah, help me perform my rites in a way that pleases You."*
-
-</div>
+> **﴿ رَبَّنَا آتِنَا فِي الدُّنْيَا حَسَنَةً وَفِي الْآخِرَةِ حَسَنَةً وَقِنَا عَذَابَ النَّارِ ﴾**
+>
+> *"Our Lord, give us in this world [that which is] good and in the Hereafter [that which is] good and protect us from the punishment of the Fire."* [Al-Baqara: 201] — the supplication the Qur'an mentions at the end of the rites (Al-Baqara: 200-201)
 
 ---
 
-## 📚 References
+## 📚 Sources
 
-1. **Sahih Al-Bukhari** — Imam Al-Bukhari
-2. **Sahih Muslim** — Imam Muslim
-3. **Sunan At-Tirmidhi** — Imam At-Tirmidhi
-4. **Al-Mudawwana** — Imam Malik / Sahnun
-5. **Mukhtasar Khalil** — Sheikh Khalil Al-Maliki
-6. **Bidayat Al-Mujtahid** — Ibn Rushd Al-Hafid
-`
+1. **Al-Muwaṭṭa'** — Imam Mālik (recension of Yaḥyā)
+2. **Ṣaḥīḥ al-Bukhārī**
+3. **Ṣaḥīḥ Muslim**
+4. **Sunan an-Nasā'ī**
+5. **Jāmi' at-Tirmidhī**
+6. **Sunan Abī Dāwūd**
+7. **Sunan Ibn Mājah**
+
+---
+
+**والله أعلم**
+`;

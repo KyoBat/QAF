@@ -1,44 +1,34 @@
 /**
  * Hajj - Lesson 007: Tawaf and Sa'i (الطواف والسعي)
- * English Content - Following redaction guidelines
+ * English content - aligned on the verified French version
  */
 
 export const content = `# 📜 الطَّوَافُ وَالسَّعْيُ — Tawaf and Sa'i
 
-> Tawaf (circumambulation) around the Ka'ba and Sa'i (walking) between Safa and Marwa are among the most emblematic rites of pilgrimage. **Tawaf al-Ifada is a pillar of Hajj, while Sa'i is also a pillar according to the majority of scholars.** These two rites connect the pilgrim to prophetic history: Tawaf recalls the devotion of prophets since Ibrahim عليه السلام, and Sa'i commemorates Hajar's عليها السلام search for water for her son Isma'il.
+> The Tawaf around the Ka'ba and the Sa'i between Safa and Marwa are two central rites of the pilgrimage. The Sa'i retraces the steps of Hajar عليها السلام searching for water for her son Isma'il (Al-Bukhari 3364).
 
 ---
 
-## 📖 Foundational Quranic Texts
+## 📖 Foundational Qur'anic Texts
 
 > **﴿ وَلْيَطَّوَّفُوا بِالْبَيْتِ الْعَتِيقِ ﴾**
-> *"And let them circumambulate the Ancient House"*
+> *"And let them perform Tawaf around the Ancient House"*
 > — [Al-Hajj: 29]
 
 > **﴿ إِنَّ الصَّفَا وَالْمَرْوَةَ مِن شَعَائِرِ اللَّهِ ۖ فَمَنْ حَجَّ الْبَيْتَ أَوِ اعْتَمَرَ فَلَا جُنَاحَ عَلَيْهِ أَن يَطَّوَّفَ بِهِمَا ﴾**
-> *"Indeed, Safa and Marwa are among the rites of Allah. So whoever makes Hajj or 'Umrah, there is no blame upon him for walking between them"*
+> *"Indeed, as-Safa and al-Marwah are among the symbols of Allah. So whoever makes Hajj to the House or performs 'Umra - there is no blame upon him for walking between them"*
 > — [Al-Baqara: 158]
+
+> 'Aisha explained this "no blame": the Ansar hesitated to walk between Safa and Marwa because of what they used to do before Islam; the verse removed their unease. "Allah has not completed the Hajj or 'Umra of one who does not do Sa'i between Safa and Marwa." [Muslim (1277)]
 
 ---
 
 ## 📜 Reference Hadith
 
-> عَنْ جَابِرٍ رَضِيَ اللَّهُ عَنْهُ في وَصْفِ حَجَّةِ النَّبِيِّ ﷺ قَالَ: **« حَتَّى إِذَا أَتَيْنَا الْبَيْتَ مَعَهُ اسْتَلَمَ الرُّكْنَ فَرَمَلَ ثَلاَثًا وَمَشَى أَرْبَعًا، ثُمَّ نَفَذَ إِلَى مَقَامِ إِبْرَاهِيمَ فَقَرَأَ: ﴿ وَاتَّخِذُوا مِن مَّقَامِ إِبْرَاهِيمَ مُصَلًّى ﴾ فَصَلَّى رَكْعَتَيْنِ »**
-
-From Jabir رضي الله عنه describing the Prophet's ﷺ Hajj: **"When we arrived at the House with him, he touched the Corner (Black Stone), then performed Raml (brisk walking) for three circuits and walked normally for four. Then he proceeded to the Maqam of Ibrahim and recited: 'And take the Maqam of Ibrahim as a place of prayer' — then he prayed two rak'at."**
-
-— [Muslim (1218)]
-
----
-
-## 🎓 Scholarly Statements
-
-| Scholar | Source | Quote |
-|---------|--------|-------|
-| **Imam Malik** رحمه الله | *Al-Muwatta'* | "Tawaf al-Ifada is the obligatory Tawaf (of Hajj), it is the Tawaf of the rite (tawaf az-ziyara), and without it Hajj is not complete." |
-| **Ibn Rushd** رحمه الله | *Bidayat al-Mujtahid* | "Scholars are unanimous on the obligation of Tawaf al-Ifada. They differ on Sa'i: the majority considers it a pillar, the Hanafis consider it obligatory (wajib) but not a pillar." |
-| **Al-Qurtubi** رحمه الله | *Tafsir* | "The expression 'no blame' was revealed because some Companions hesitated to perform Sa'i, thinking it was a practice of Jahiliyya. The verse confirms its obligation." |
-| **Khalil ibn Ishaq** رحمه الله | *Al-Mukhtasar* | "The pillars of Hajj are four: Ihram, Wuquf, Tawaf al-Ifada, and Sa'i." |
+> **« حَتَّى إِذَا أَتَيْنَا الْبَيْتَ مَعَهُ اسْتَلَمَ الرُّكْنَ فَرَمَلَ ثَلاَثًا وَمَشَى أَرْبَعًا، ثُمَّ نَفَذَ إِلَى مَقَامِ إِبْرَاهِيمَ فَقَرَأَ: ﴿ وَاتَّخِذُوا مِن مَّقَامِ إِبْرَاهِيمَ مُصَلًّى ﴾ »**
+>
+> *"When we came to the House with him, he touched the Corner (the Black Stone), walked briskly (Raml) for three circuits and walked normally for four. Then he went to the Maqam of Ibrahim and recited: 'And take the Maqam of Ibrahim as a place of prayer'."*
+> — [Muslim (1218), from Jabir رضي الله عنه describing the Hajj of the Prophet ﷺ]
 
 ---
 
@@ -46,139 +36,85 @@ From Jabir رضي الله عنه describing the Prophet's ﷺ Hajj: **"When we 
 
 | Arabic Term | Transliteration | Root | Technical Definition |
 |-------------|-----------------|------|---------------------|
-| **طواف** | Tawaf | ط-و-ف | Circling around — ritual circumambulation |
-| **سعي** | Sa'y | س-ع-ي | Effort, walking — traversing between Safa and Marwa |
-| **رَمَل** | Ramal | ر-م-ل | Brisk walking with short steps (like on sand) |
-| **اضطباع** | Idtiba' | ض-ب-ع | Uncovering right shoulder under Rida' |
-| **استلام** | Istilam | س-ل-م | Touching, greeting — gesture toward Black Stone |
-| **الحجر الأسود** | Al-Hajar al-Aswad | — | The Black Stone, southeast corner of Ka'ba |
-| **الركن اليماني** | Ar-Rukn al-Yamani | — | The Yemeni Corner, southwest corner |
+| **طواف** | Tawâf | ط-و-ف | Going around — ritual circumambulation |
+| **سعي** | Sa'y | س-ع-ي | Effort, walking — the walk between Safa and Marwa |
+| **رَمَل** | Ramal | ر-م-ل | Brisk walking with short steps |
+| **اضطباع** | Idtibâ' | ض-ب-ع | Uncovering the right shoulder under the Rida' |
+| **استلام** | Istilâm | س-ل-م | Touching the Black Stone or the Yemeni Corner |
+| **الحجر الأسود** | Al-Hajar al-Aswad | — | The Black Stone |
+| **الركن اليماني** | Ar-Rukn al-Yamânî | — | The Yemeni Corner |
 
 ---
 
 ## 📚 Detailed Explanation
 
-### 1. Types of Tawaf
+### 1. The Types of Tawaf
 
-| Type of Tawaf | Timing | Status | Description |
-|---------------|--------|--------|-------------|
-| **Tawaf al-Qudum** | Upon arrival in Makkah | Sunnah (🟡 Maliki) | Welcome Tawaf |
-| **Tawaf al-Ifada** | After Wuquf at Arafat (10+) | **Pillar** | Also called Tawaf az-Ziyara |
-| **Tawaf al-Wada'** | Before leaving Makkah | Wajib | Farewell Tawaf |
-| **Tawaf an-Nafl** | Any time | Recommended | Voluntary Tawaf |
+| Type of Tawaf | When | Source |
+|---------------|------|--------|
+| **Tawaf of arrival (al-Qudum)** | On arriving in Makka | The Prophet ﷺ began with Tawaf on arrival (Muslim 1218); 🟡 Sa'd ibn Abi Waqqas, arriving late, went to Arafat first; Malik: "There is ample leeway" (Al-Muwatta' 20, 122) |
+| **Tawaf al-Ifada** | After Arafat | A pillar (Al-Hajj: 29) — lesson 4 |
+| **Farewell Tawaf (al-Wada')** | Before leaving Makka | Muslim 1327 — lesson 5 |
+| **Voluntary Tawaf** | At any time | 'Urwa prayed two rak'as after each set of seven circuits (Al-Muwatta' 20, 113) |
 
-### 2. Conditions for Valid Tawaf
+### 2. The Rules of Tawaf
 
-| Condition | Explanation | Status for 🟡 Malikis |
-|-----------|-------------|----------------------|
-| **Intention (niyyah)** | Formulated at the start of Tawaf | **Condition** |
-| **Ritual purity (tahara)** | Wudu required | **Condition of validity** |
-| **Covering 'awra** | Appropriate clothing | **Condition** |
-| **Seven complete circuits** | From Hajar Aswad to Hajar Aswad | **Condition** |
-| **Ka'ba on one's left** | Counter-clockwise direction | **Condition** |
-| **Within Masjid precincts** | Around the Ka'ba | **Condition** |
-| **Continuity of circuits** | Except for legal interruption | **Condition** |
+| Rule | Source |
+|------|--------|
+| **Tawaf is a prayer** | "Tawaf around the House is a prayer, so speak little" (An-Nasa'i 2922) |
+| **Purity** | "Except Tawaf of the House, until you are pure" (Al-Bukhari 305); 🟡 Malik: only one who is pure does Tawaf and Sa'i (Al-Muwatta' 20, 122) |
+| **Seven circuits, from the Black Stone** | Three brisk circuits and four walking (Muslim 1218) |
+| **The Hijr is part of the House** | Al-Bukhari 1584 |
+| **Talking during Tawaf** | 🟡 Malik: "I do not like" one to stop to talk (Al-Muwatta' 20, 122) |
+| **The prayer begins during Tawaf** | 🟡 Malik: he prays with the imam then completes his circuits (Al-Muwatta' 20, 116) |
+| **Doubt about the number of circuits** | 🟡 Malik: he completes until certain (Al-Muwatta' 20, 113) |
 
-> The Prophet ﷺ said: **"Tawaf around the House is a prayer, except that Allah has permitted speech in it."**
-> — [At-Tirmidhi (960), An-Nasa'i]
+### 3. Sunna Acts of Tawaf
 
-### 3. Sunnah Acts of Tawaf
-
-#### 🟡 Al-Idtiba' (uncovering right shoulder)
-
-| Detail | Rule |
-|--------|------|
-| **When** | During Tawaf al-Qudum and Tawaf preceding Sa'i |
-| **For whom** | Men only |
-| **How** | Pass Rida' under right armpit, over left shoulder |
-
-#### 🟡 Ar-Ramal (brisk walking)
-
-| Circuits | Description |
-|----------|-------------|
-| **Circuits 1-2-3** | Brisk walking with short steps (ramal) |
-| **Circuits 4-5-6-7** | Normal walking |
-
-> The Prophet ﷺ performed "ramal" in the first three circuits.
-> — [Al-Bukhari (1644), Muslim (1261)]
-
-#### 🟡 Gestures Toward Black Stone and Yemeni Corner
-
-| Element | Optimal Gesture | If Unable |
-|---------|-----------------|-----------|
-| **Black Stone** | Kiss it | Touch with hand → Point from afar |
-| **Yemeni Corner** | Touch with hand | Point (difference of opinion) |
+| Act | Source |
+|-----|--------|
+| **Al-Idtiba'** (right shoulder uncovered) | The Prophet ﷺ did Idtiba', touched the corner, said the takbir and walked briskly for three circuits (Abu Dawud 1889) |
+| **Ar-Ramal** (brisk walking) | The first three circuits of the Tawaf of arrival (Al-Bukhari 1603, Muslim 1218) |
+| **Kissing the Black Stone** | 'Umar: "You are only a stone; had I not seen the Messenger of Allah ﷺ kiss you, I would not kiss you" (Al-Muwatta' 20, 112) |
+| **Touching the two Yemeni corners** | Ibn 'Umar: I only saw the Prophet ﷺ touch the two Yemeni corners of the House (Al-Bukhari 1609) |
+| **Pointing in a crowd** | He did Tawaf on a camel, pointing to the corner each time he passed it (Al-Bukhari 1612) |
 
 > **﴿ رَبَّنَا آتِنَا فِي الدُّنْيَا حَسَنَةً وَفِي الْآخِرَةِ حَسَنَةً وَقِنَا عَذَابَ النَّارِ ﴾**
-> *Between the Yemeni Corner and Black Stone, the Prophet ﷺ would recite this supplication.*
+> *Between the two corners, the Prophet ﷺ recited this supplication.*
 > — [Abu Dawud (1892)]
 
-### 4. The Two Rak'at After Tawaf
+### 4. The Two Rak'as After Tawaf
 
 > **﴿ وَاتَّخِذُوا مِن مَّقَامِ إِبْرَاهِيمَ مُصَلًّى ﴾**
 > *"And take the Maqam of Ibrahim as a place of prayer"*
 > — [Al-Baqara: 125]
 
-| Detail | Rule |
-|--------|------|
-| **Ideal location** | Behind the Maqam of Ibrahim |
-| **If not possible** | Anywhere in the Masjid |
-| **Recommended surahs** | Al-Kafirun (1st) and Al-Ikhlas (2nd) |
-| **Status** | Confirmed Sunnah |
+| Detail | Source |
+|--------|--------|
+| **Behind the Maqam** | He placed the Maqam between himself and the House (Muslim 1218) |
+| **Elsewhere** | 'Urwa sometimes prayed at the Maqam, sometimes elsewhere (Al-Muwatta' 20, 113) |
+| **Surahs** | Al-Ikhlas and Al-Kafirun (Muslim 1218) |
+| **After each set of seven circuits** | 🟡 Malik: "The sunna is two rak'as after every seven circuits" (Al-Muwatta' 20, 113) |
 
 ---
 
-### 5. Sa'i: Definition and Conditions
+### 5. The Sa'i
 
-Sa'i commemorates Hajar's عليها السلام running in search of water for her son Isma'il. She climbed seven times on Safa and Marwa, scanning the horizon. Allah caused the spring of Zamzam to gush forth.
+| Rule | Source |
+|------|--------|
+| **Begin with Safa** | "I begin with what Allah began with" (Muslim 1218) |
+| **End at Marwa** | His last lap ended on Marwa (Muslim 1218) |
+| **After Tawaf** | 🟡 Malik: one who did Sa'i before Tawaf out of ignorance goes back to do Tawaf then Sa'i (Al-Muwatta', Book of Hajj) |
+| **Without wudu** | 🟡 Malik: he has nothing to repeat, but should not make a habit of it (Al-Muwatta' 20, 215) |
 
-| Condition for Sa'i | Explanation |
-|--------------------|-------------|
-| **Intention** | Formulated at the start |
-| **Begin at Safa** | Imperative |
-| **End at Marwa** | The 7th lap ends at Marwa |
-| **Seven complete laps** | Safa → Marwa = 1, Marwa → Safa = 2, etc. |
-| **After a valid Tawaf** | Tawaf al-Qudum or Tawaf al-Ifada |
-| **In state of Ihram** | For Hajj or 'Umra |
+### 6. Sunna Acts of Sa'i
 
-> The Prophet ﷺ said: **"We begin with what Allah began with."**
-> — [Muslim (1218)]
-
-### 6. Sunnah Acts of Sa'i
-
-| Act | Description |
-|-----|-------------|
-| **Climb on Safa** | Until seeing the Ka'ba if possible |
-| **Face the Ka'ba** | And raise hands in supplication |
-| **Say Takbir** | "Allahu Akbar" three times |
-| **Recite Tahlil** | "La ilaha illa Allah wahdahu..." |
-| **Make free supplication** | Repeat three times |
-| **Walk briskly (Ramal)** | Between the two green markers (for men) |
-| **Same at Marwa** | Same supplications |
-
----
-
-## ⚖️ Differences Between Schools
-
-| Aspect | 🟡 Maliki | 🟢 Hanafi | 🔵 Shafi'i | 🟣 Hanbali |
-|--------|----------|----------|-----------|-----------|
-| **Purity for Tawaf** | **Condition** | Wajib (not condition) | Condition | Condition |
-| **Is Sa'i a Pillar?** | **Yes** | No (wajib) | Yes | Yes |
-| **Purity for Sa'i** | Recommended | Recommended | Recommended | Recommended |
-| **Sa'i before Tawaf** | **Invalid** | Invalid | Invalid | Valid (with excuse) |
-
----
-
-## 🌍 Modern Applications
-
-| Contemporary Situation | Jurisprudential Solution |
-|------------------------|--------------------------|
-| **Tawaf in wheelchair** | Valid — ability to walk is not a condition |
-| **Tawaf on upper floors** | Valid according to most contemporary scholars |
-| **Interruption for prayer** | Resume from the circuit where one stopped |
-| **Loss of Wudu during Tawaf** | 🟡 Start over; others: renew Wudu and continue |
-| **Sa'i on Mas'a floors** | Valid as it is part of the legal path |
-| **Crowds preventing touching the Stone** | Pointing from afar (ishara) suffices |
+| Act | Source |
+|-----|--------|
+| **Climbing Safa until the House is seen, facing the qibla** | Muslim 1218 |
+| **Proclaiming Allah's oneness and greatness and supplicating, three times** | Muslim 1218 |
+| **Running in the bottom of the valley** | "When his feet came down into the bottom of the valley, he ran; when they climbed, he walked" (Muslim 1218; Al-Muwatta' 20, 128) |
+| **Doing the same at Marwa** | Muslim 1218 |
 
 ---
 
@@ -186,135 +122,77 @@ Sa'i commemorates Hajar's عليها السلام running in search of water for
 
 | Mistake | Correction |
 |---------|------------|
-| Counting Safa-Marwa-Safa as 1 lap | Safa → Marwa = 1, Marwa → Safa = 2 |
-| Starting at Marwa | Always start at Safa |
-| Running entire Sa'i | Run only between the two green markers |
-| Collective loud invocations | Invoke individually and quietly |
-| Doing Sa'i before Tawaf | Tawaf must precede Sa'i |
-| Neglecting two rak'at after Tawaf | Confirmed Sunnah not to be abandoned |
+| Starting the Sa'i at Marwa | Start at Safa (Muslim 1218) |
+| Running the whole Sa'i | Only in the bottom of the valley (Muslim 1218) |
+| Doing Sa'i before Tawaf | Do Tawaf, then Sa'i (Al-Muwatta', Book of Hajj) |
+| Chaining sets of Tawaf without praying | Two rak'as after each set (Al-Muwatta' 20, 113) |
 
 ---
 
 ## ❓ Frequently Asked Questions (FAQ)
 
-**Q1: Can I do Tawaf without Wudu?**
-> 🟡 According to Malikis, no. Wudu is a condition of validity. According to Hanafis, Tawaf is valid but with fidya.
+**Q1: Can I perform Tawaf without wudu?**
+> 🟡 Malik: only one who is pure does Tawaf (Al-Muwatta' 20, 122).
 
-**Q2: How many laps is Sa'i?**
-> 7 laps: Safa → Marwa (1), Marwa → Safa (2), etc., until ending at Marwa (7).
+**Q2: How many laps does the Sa'i have?**
+> Seven, from Safa to Marwa, the last ending at Marwa (Muslim 1218).
 
-**Q3: What if I lose count of circuits?**
-> Take the lower number you are certain of and continue.
-
-**Q4: Should women do Ramal?**
-> No. Ramal is for men only, both in Tawaf and Sa'i.
+**Q3: What if I lose count of the circuits?**
+> 🟡 Malik: complete until certain (Al-Muwatta' 20, 113).
 
 ---
 
 ## 🎯 Contemporary Cases
 
-### 🦽 Case 1: Tawaf in wheelchair — pushed by someone
+### 🦽 Case 1: Tawaf in a Wheelchair
 
-> **Situation:** An elderly person who cannot walk performs Tawaf in a wheelchair, pushed by their son. Has the son also performed a Tawaf? Must the elderly person have the intention?
+> **Situation:** An elderly person cannot walk and does Tawaf in a wheelchair, pushed by his son.
 
-**❓ Is this Tawaf valid for both?**
+**❓ Is this Tawaf valid?**
 
 <details>
-<summary>📜 View the ruling</summary>
+<summary>📜 See the answer</summary>
 
-**📖 Analysis:**
-
-| Criterion | Application |
-|-----------|-------------|
-| **Condition of walking** | Not required — Tawaf is valid while sitting |
-| **Intention of person pushed** | Obligatory for them |
-| **Tawaf of the pusher** | Counts if they intend it |
-
-> 💡 **Key Rule:** Tawaf in a wheelchair is **perfectly valid**. The person being pushed must have their own intention. The pusher can simultaneously intend their own Tawaf while helping, thus receiving double reward.
+> 💡 **Rule:** Umm Salama, being ill, was told to do Tawaf behind the people on her mount (Al-Bukhari 464; Al-Muwatta' 20, 120). The Prophet ﷺ himself did Tawaf on a camel (Al-Bukhari 1612).
 
 </details>
 
-### 📱 Case 2: Reciting Quran on phone during Tawaf
+### 🤰 Case 2: Tired Pregnant Woman During Sa'i
 
-> **Situation:** A pilgrim performs Tawaf while reading Quran on their phone. They don't know any supplications by heart and prefer reading rather than remaining silent.
+> **Situation:** A woman seven months pregnant does the Sa'i very slowly and often has to stop.
 
-**❓ Is this practice permitted?**
+**❓ Is her Sa'i valid?**
 
 <details>
-<summary>📜 View the ruling</summary>
+<summary>📜 See the answer</summary>
 
-**📖 Analysis:**
-
-| Criterion | Application |
-|-----------|-------------|
-| **Quran recitation** | Permitted during Tawaf |
-| **Phone usage** | Reading tool, no prohibition |
-| **Better than silence** | Yes, Tawaf is prayer (speech permitted) |
-
-> 💡 **Key Rule:** Reciting Quran during Tawaf is **permitted and meritorious**. The phone as a reading support does not diminish the merit. However, it is preferable to memorize some prophetic supplications and invoke freely.
+> 💡 **Rule:** Sawda bint 'Abdullah ibn 'Umar, a heavy woman, began her Sa'i after 'Isha and only finished it between the two calls of dawn (Al-Muwatta' 20, 127). Slowness does not prevent the Sa'i.
 
 </details>
 
-### 🤰 Case 3: Pregnant woman fatigued — prolonged break during Sa'i
+### 🕌 Case 3: The Prayer Begins During Tawaf
 
-> **Situation:** A woman 7 months pregnant performs Sa'i. On her 4th lap, she is exhausted and must sit for 45 minutes. Can she resume where she stopped?
+> **Situation:** At the 5th circuit, the iqama for 'Asr is called.
 
-**❓ Is the continuity of Sa'i broken?**
+**❓ What should he do?**
 
 <details>
-<summary>📜 View the ruling</summary>
+<summary>📜 See the answer</summary>
 
-**📖 Analysis:**
-
-| Criterion | Application |
-|-----------|-------------|
-| **Continuity of Sa'i** | Less strict than Tawaf |
-| **Rest break** | Permitted if justified |
-| **Time limit** | No strict limit according to majority |
-
-> 💡 **Key Rule:** Sa'i can be interrupted for a valid reason (fatigue, physiological need). She resumes from the lap where she stopped. Pregnancy is a major legal excuse. Using a wheelchair if available is advised.
+> 💡 **Rule:** 🟡 Malik: he prays with the imam, then completes the rest of his circuits (Al-Muwatta' 20, 116).
 
 </details>
 
-### 🚽 Case 4: Interruption for bathroom — where to resume?
+### 🌊 Case 4: Doubt About the Number of Circuits
 
-> **Situation:** On the 5th circuit of Tawaf, a pilgrim urgently needs to use the bathroom. He leaves the Tawaf, relieves himself, renews Wudu, then returns. Where does he resume?
+> **Situation:** After a fall in the crowd, a pilgrim no longer knows whether he is at his 3rd or 4th circuit.
 
-**❓ Must he restart the Tawaf or continue?**
-
-<details>
-<summary>📜 View the ruling</summary>
-
-**📖 Analysis:**
-
-| Criterion | Application |
-|-----------|-------------|
-| **Cause of interruption** | Physiological need — valid excuse |
-| **Wudu renewed** | Condition to resume (for Malikis) |
-| **Point of resumption** | From the stopping point |
-
-> 💡 **Key Rule:** According to Malikis, if the interruption is long, Tawaf must restart from the beginning. According to other schools, one resumes from the circuit where they stopped after renewing Wudu. For precaution, restarting the current circuit is preferable.
-
-</details>
-
-### 🌊 Case 5: Tawaf during rain — slipping and falling
-
-> **Situation:** During Tawaf in the rain, the floor becomes slippery. A pilgrim slips and falls on their 3rd circuit. They get up but are disoriented. How should they continue?
-
-**❓ Must they restart the circuit or the entire Tawaf?**
+**❓ How should he continue?**
 
 <details>
-<summary>📜 View the ruling</summary>
+<summary>📜 See the answer</summary>
 
-**📖 Analysis:**
-
-| Criterion | Application |
-|-----------|-------------|
-| **Involuntary interruption** | Does not invalidate Tawaf |
-| **Lost orientation** | Resume from most probable point |
-| **In case of doubt** | Take the lowest certain number |
-
-> 💡 **Key Rule:** Falling does not invalidate Tawaf. The pilgrim gets up and resumes from where they estimate they stopped. In case of doubt about the number of circuits, take the lower number they are certain of (e.g., doubt between 3 and 4 → count 3).
+> 💡 **Rule:** 🟡 Malik: one who doubts his Tawaf completes it until certain (Al-Muwatta' 20, 113). He therefore counts 3 and continues.
 
 </details>
 
@@ -322,42 +200,37 @@ Sa'i commemorates Hajar's عليها السلام running in search of water for
 
 ## 💭 Reflection
 
-> *"Tawaf is a prayer around Allah's House. Every step is a supplication, every circuit an elevation."*
-
-— Teaching of the scholars
+> *'Umar kissed the Black Stone saying: "You are only a stone; had I not seen the Messenger of Allah ﷺ kiss you, I would not kiss you" (Al-Muwatta' 20, 112). Tawaf is following the Prophet ﷺ, not venerating a stone.*
 
 ---
 
 ## ✅ Practical Action / Challenge
 
-**Practical Preparation:**
-1. **Memorize** the supplication between Yemeni Corner and Black Stone (Rabbana atina...)
-2. **Learn** to distinguish Idtiba' and Ramal — practice the movements at home
-3. **Visualize** the Sa'i route with the green markers via map/video
+**Practical preparation:**
+1. **Memorise** the supplication between the two corners (Abu Dawud 1892)
+2. **Memorise** the dhikr of Safa (Muslim 1218)
 
 ---
 
-## 🤲 Du'a of the Day
+## 🤲 Supplication of the Day
 
-> **لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ، وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ**
+> **لاَ إِلَهَ إِلاَّ اللَّهُ وَحْدَهُ لاَ شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ، وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ، لاَ إِلَهَ إِلاَّ اللَّهُ وَحْدَهُ، أَنْجَزَ وَعْدَهُ، وَنَصَرَ عَبْدَهُ، وَهَزَمَ الأَحْزَابَ وَحْدَهُ**
 
-*"There is no deity except Allah Alone, without partner. To Him belongs the dominion and the praise, and He is Omnipotent"*
+*"There is no god but Allah alone, without partner. His is the dominion and His is the praise, and He has power over all things. There is no god but Allah alone: He fulfilled His promise, supported His servant and defeated the confederates alone"*
 
-*(To be recited on Safa and Marwa, facing the Ka'ba)*
-
----
-
-## 📚 References
-
-1. **Al-Muwatta'** — Imam Malik ibn Anas
-2. **Bidayat al-Mujtahid** — Ibn Rushd al-Hafid
-3. **Al-Mukhtasar** — Khalil ibn Ishaq
-4. **Tafsir al-Qurtubi** — Imam Al-Qurtubi
-5. **Sahih Al-Bukhari** — Imam Al-Bukhari
-6. **Sahih Muslim** — Imam Muslim
-7. **Sunan At-Tirmidhi** — Imam At-Tirmidhi
+*(On Safa and Marwa, facing the Ka'ba — Muslim 1218)*
 
 ---
 
-*Wa Allahu a'lam* — And Allah knows best
-`
+## 📚 Sources
+
+1. **Al-Muwaṭṭa'** — Imam Mālik (recension of Yaḥyā)
+2. **Ṣaḥīḥ al-Bukhārī**
+3. **Ṣaḥīḥ Muslim**
+4. **Sunan Abī Dāwūd**
+5. **Sunan an-Nasā'ī**
+
+---
+
+**والله أعلم**
+`;
