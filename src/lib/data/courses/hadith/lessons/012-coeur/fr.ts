@@ -6,7 +6,7 @@
 
 export const content = `# 📜 Allah Regarde les Cœurs — إِنَّ اللَّهَ لا يَنْظُرُ إِلَى صُوَرِكُمْ
 
-> Ce hadith fondamental établit un principe essentiel de l'Islam : ce qui compte réellement aux yeux d'Allah n'est pas l'apparence extérieure ni la richesse matérielle, mais la **pureté du cœur** et la **sincérité des actes**.
+> Un homme passe devant le Prophète ﷺ, assis avec ses Compagnons. *« Que pensez-vous de lui ? »* On lui répond : *« C'est un homme de la noblesse : s'il demande une femme en mariage, on la lui accorde ; s'il intercède, on accepte son intercession. »* Le Prophète ﷺ se tait. Passe un autre homme. *« Et de lui ? »* — *« C'est un pauvre parmi les musulmans : s'il demande une femme, on ne la lui donne pas ; s'il intercède, on ne l'écoute pas ; s'il parle, personne ne l'entend. »* Le Prophète ﷺ dit alors : *« Celui-ci vaut mieux que la terre entière remplie d'hommes comme l'autre. »* (al-Bukhārī 6447). Les gens avaient regardé les apparences. Le hadith de cette leçon dit ce qu'Allah regarde.
 
 ---
 
@@ -16,7 +16,7 @@ export const content = `# 📜 Allah Regarde les Cœurs — إِنَّ اللَ�
 
 D'après **Abū Hurayra** رضي الله عنه, le Messager d'Allah ﷺ a dit :
 
-**« إِنَّ اللَّهَ لا يَنْظُرُ إِلَى صُوَرِكُمْ وَأَمْوَالِكُمْ، وَلَكِنْ يَنْظُرُ إِلَى قُلُوبِكُمْ وَأَعْمَالِكُمْ »**
+**« إِنَّ اللَّهَ لاَ يَنْظُرُ إِلَى صُوَرِكُمْ وَأَمْوَالِكُمْ وَلَكِنْ يَنْظُرُ إِلَى قُلُوبِكُمْ وَأَعْمَالِكُمْ »**
 
 *« Certes, Allah ne regarde pas vos apparences ni vos biens, mais Il regarde vos cœurs et vos actes. »*
 
@@ -28,32 +28,30 @@ D'après **Abū Hurayra** رضي الله عنه, le Messager d'Allah ﷺ a dit 
 |--------|--------|--------|
 | **Ṣaḥīḥ Muslim** | 2564 | ✅ Authentique |
 | **Sunan Ibn Mājah** | 4143 | ✅ Authentique |
-| **Musnad Aḥmad** | 7481 | ✅ Authentique |
 
-> 💡 Ce hadith est particulièrement pertinent dans notre époque où l'apparence et la richesse sont souvent survalorisées.
+> 💡 **Le geste.** Dans une autre version rapportée par Muslim, ce hadith suit une série de recommandations : *« Ne vous enviez pas… Le musulman est le frère du musulman : il ne l'opprime pas, ne l'abandonne pas, ne le méprise pas. La piété est ici »*, et le Prophète ﷺ **désigna sa poitrine trois fois**. *« Il suffit comme mal à un homme de mépriser son frère musulman. »* (Muslim 2564)
 
 ---
 
 ## 🎓 Statut de ce Hadith
 
-### 📌 Paroles des Savants
+### 📌 Ce qu'en dit an-Nawawī (*Sharḥ Ṣaḥīḥ Muslim*)
 
-| Savant | Citation |
-|--------|----------|
-| **Imam An-Nawawī** رحمه الله | *« Ce hadith établit que les critères de valeur chez Allah sont différents de ceux des gens. Les hommes jugent souvent sur l'apparence, la beauté, la richesse et le statut social. Mais Allah ne considère que ce qui est caché. »* — *Sharḥ Ṣaḥīḥ Muslim* |
-| **Ibn Rajab al-Ḥanbalī** رحمه الله | *« Allah a mentionné le cœur avant les actes car le cœur est le roi des membres. Si le cœur est sain, tous les actes seront sains. »* — *Jāmi' al-'Ulūm wal-Ḥikam* |
-| **Al-Qurṭubī** رحمه الله | *« Ce hadith réfute ceux qui s'enorgueillissent de leur apparence ou de leur richesse. La vraie noblesse est celle du cœur. »* |
-| **Ibn al-Qayyim** رحمه الله | *« Le cœur est le véritable adorateur. Les membres ne sont que des soldats qui exécutent les ordres du cœur. »* |
+| Point | Explication |
+|-------|-------------|
+| **Le sens du « regard » d'Allah** | *« Le regard d'Allah, ici, c'est Sa rétribution et Son jugement : ils se font selon ce qui est dans le cœur, et non selon les formes extérieures. »* |
+| **Allah voit tout** | Sa vue, elle, embrasse toute chose : le hadith parle d'autre chose que la vision |
+| **Le but du hadith** | *« Ce qui compte en tout cela, c'est le cœur »*, comme dans le hadith : *« Il y a dans le corps un morceau de chair… »* |
 
 ### 📌 Pourquoi ce Hadith est-il Fondamental ?
 
 | # | Raison | Explication |
 |---|--------|-------------|
 | 1️⃣ | **Critères divins vs humains** | Les standards d'Allah diffèrent des nôtres |
-| 2️⃣ | **Égalité fondamentale** | Pauvre et riche sont égaux si leurs cœurs sont purs |
+| 2️⃣ | **Égalité fondamentale** | Pauvre et riche sont jugés sur leur cœur et leurs actes |
 | 3️⃣ | **Libération des apparences** | Se détacher de la tyrannie de l'image |
-| 4️⃣ | **Encouragement des humbles** | Ceux qui sont modestes ont espoir |
-| 5️⃣ | **Priorité à l'intérieur** | Le cœur est plus important que l'extérieur |
+| 4️⃣ | **Encouragement des humbles** | « Celui-ci vaut mieux que la terre entière… » |
+| 5️⃣ | **Priorité à l'intérieur** | Le cœur, puis les actes qui en sortent |
 
 ---
 
@@ -74,15 +72,15 @@ D'après **Abū Hurayra** رضي الله عنه, le Messager d'Allah ﷺ a dit 
 | Élément | Analyse |
 |---------|---------|
 | **إِنَّ** | Particule d'emphase |
-| **يَنْظُرُ** | Verbe mudāri' (regard d'évaluation) |
-| **لَكِنْ** | Particule d'exception |
-| **قُلُوب / أَعْمَال** | Ce qui est évalué par Allah |
+| **يَنْظُرُ** | Verbe mudāri' |
+| **لَكِنْ** | Particule de rectification (« mais ») |
+| **قُلُوب / أَعْمَال** | Ce sur quoi porte le jugement d'Allah |
 
-### 🔎 Subtilité Linguistique
+### 🔎 Subtilité : « regarder »
 
-Le verbe **يَنْظُر** (yanẓur) ne désigne pas simplement la vision physique, mais plutôt le regard d'**évaluation** et de **jugement**.
+Le verbe **يَنْظُر** ne désigne pas ici la simple vision, explique an-Nawawī : Allah voit tout. Il s'agit du regard qui **rétribue et juge**.
 
-> Allah voit tout, mais ici il s'agit du regard qui **détermine la valeur spirituelle** d'une personne.
+> Le hadith ne dit pas non plus que les actes ne comptent pas : il nomme **les cœurs et les actes** ensemble.
 
 ---
 
@@ -90,50 +88,31 @@ Le verbe **يَنْظُر** (yanẓur) ne désigne pas simplement la vision phys
 
 ### 🔷 Le Narrateur : Abū Hurayra رضي الله عنه
 
-| Aspect | Détails |
-|--------|---------|
-| **Nom complet** | 'Abd ar-Raḥmān ibn Ṣakhr ad-Dawsī |
-| **Surnom** | Abū Hurayra (père du petit chat) |
-| **Conversion** | An 7 de l'Hégire (Khaybar) |
-| **Hadiths** | 5374 hadiths (le plus prolifique) |
-| **Décès** | 57 H (678 CE) à Médine |
+Abū Hurayra explique lui-même pourquoi il rapporte tant de hadiths : *« Vous dites qu'Abū Hurayra rapporte beaucoup du Prophète ﷺ… Mes frères Muhājirūn étaient occupés par leurs affaires au marché, et mes frères Anṣār par le travail de leurs biens. Moi, j'étais un pauvre qui restait collé au Messager d'Allah ﷺ, content d'avoir de quoi remplir mon ventre. J'étais présent quand ils étaient absents, et je retenais quand ils oubliaient. »* — al-Bukhārī (2047)
 
 ### 🔷 Ce qu'Allah Ne Regarde Pas
 
-| Aspect | Ce qui n'a pas de valeur en soi |
-|--------|--------------------------------|
-| **Apparence physique** | Beauté, laideur, taille, couleur |
-| **Richesse matérielle** | Fortune, statut social, possessions |
-| **Habillement** | Au-delà de la pudeur requise |
-| **Lignée** | Origine, héritage familial |
+| Aspect | Ce qui ne fait pas la valeur d'une personne |
+|--------|--------------------------------------------|
+| **Apparence physique** | Beauté, taille, couleur |
+| **Richesse matérielle** | Fortune, possessions |
+| **Statut social** | « S'il demande une femme, on la lui accorde… » (al-Bukhārī 6447) |
 
 ### 🔷 Ce qu'Allah Regarde
 
 | Aspect | Ce qui a de la valeur |
 |--------|----------------------|
-| **Le cœur** | Sincérité, foi, amour d'Allah, humilité |
-| **Les actes** | Conformité à la Sunna, excellence, persévérance |
+| **Le cœur** | La piété est « ici » (Muslim 2564) : sincérité, foi, humilité |
+| **Les actes** | Ce que le cœur produit dans les membres |
 
 ### 🔷 Les Maladies du Cœur à Éviter
 
-| Maladie | Description |
-|---------|-------------|
-| **L'ostentation (الرياء)** | Faire les actes pour être vu |
-| **L'orgueil (الكِبْر)** | Se considérer supérieur |
-| **L'envie (الحسد)** | Souhaiter la disparition des bienfaits d'autrui |
-| **La rancœur (الحقد)** | Garder de la haine dans le cœur |
-| **L'attachement au monde** | Priorité absolue aux biens |
-
----
-
-## 🕌 Positions des Madhāhib
-
-| Madhhab | Position sur la Pureté du Cœur | Référence |
-|---------|-------------------------------|-----------|
-| 🟢 **Ḥanafī** | Le cœur sain est condition d'acceptation des actes | *Rad al-Muḥtār* |
-| 🟡 **Mālikī** | La sincérité est l'âme de toute adoration | *Al-Mudawwanah* |
-| 🔵 **Shāfi'ī** | L'intention est le pilier de l'acte | *Al-Majmū'* |
-| 🟣 **Ḥanbalī** | L'œuvre du cœur précède l'œuvre des membres | *Al-Mughnī* |
+| Maladie | Ce qu'en disent les textes |
+|---------|----------------------------|
+| **Le mépris d'autrui** | *« Il suffit comme mal à un homme de mépriser son frère musulman »* (Muslim 2564) |
+| **L'envie (الحسد)** | *« Ne vous enviez pas »* (Muslim 2564) |
+| **L'ostentation (الرياء)** | Voir la leçon 1 (Muslim 2985) |
+| **L'orgueil (الكِبْر)** | *« N'entrera pas au Paradis celui qui a dans le cœur le poids d'un atome d'orgueil »* (Muslim 91) |
 
 ---
 
@@ -143,29 +122,29 @@ Le verbe **يَنْظُر** (yanẓur) ne désigne pas simplement la vision phys
 
 #### 1. La Vraie Noblesse
 
-> **﴾ إِنَّ أَكْرَمَكُمْ عِندَ اللَّهِ أَتْقَاكُمْ ﴿**
+> **﴿ إِنَّ أَكْرَمَكُمْ عِندَ اللَّهِ أَتْقَاكُمْ ﴾**
 >
-> *« Le plus noble d'entre vous auprès d'Allah est le plus pieux. »*
+> *« Le plus noble d'entre vous, auprès d'Allah, est le plus pieux. »*
 >
-> — **[Al-Ḥujurāt : 13]**
+> — **[Al-Hujurat : 13]**
 
 #### 2. Le Cœur Sain
 
-> **﴾ يَوْمَ لا يَنفَعُ مَالٌ وَلا بَنُونَ إِلَّا مَنْ أَتَى اللَّهَ بِقَلْبٍ سَلِيمٍ ﴿**
+> **﴿ يَوْمَ لَا يَنفَعُ مَالٌ وَلَا بَنُونَ ۝ إِلَّا مَنْ أَتَى اللَّهَ بِقَلْبٍ سَلِيمٍ ﴾**
 >
-> *« Le jour où ni les biens ni les enfants ne seront utiles, sauf celui qui viendra à Allah avec un cœur sain. »*
+> *« le jour où ni les biens, ni les enfants ne seront d'aucune utilité, sauf celui qui vient à Allah avec un cœur sain »*
 >
-> — **[Ash-Shu'arā' : 88-89]**
+> — **[Ash-Shu'ara' : 88-89]**
 
 ### De la Sunnah
 
 #### Le Cœur : Roi du Corps
 
-> **« أَلا وَإِنَّ فِي الجَسَدِ مُضْغَةً إِذَا صَلَحَتْ صَلَحَ الجَسَدُ كُلُّهُ، وَإِذَا فَسَدَتْ فَسَدَ الجَسَدُ كُلُّهُ، أَلا وَهِيَ القَلْبُ »**
+> **« أَلاَ وَإِنَّ فِي الْجَسَدِ مُضْغَةً إِذَا صَلَحَتْ صَلَحَ الْجَسَدُ كُلُّهُ، وَإِذَا فَسَدَتْ فَسَدَ الْجَسَدُ كُلُّهُ. أَلاَ وَهِيَ الْقَلْبُ »**
 >
-> *« Il y a dans le corps un morceau de chair qui, s'il est sain, tout le corps est sain, et s'il est corrompu, tout le corps est corrompu : c'est le cœur. »*
+> *« Il y a dans le corps un morceau de chair : s'il est sain, tout le corps est sain, et s'il est corrompu, tout le corps est corrompu. C'est le cœur. »*
 >
-> — **[Al-Bukhārī et Muslim]**
+> — **[Al-Bukhārī (52) et Muslim (1599)]**
 
 ---
 
@@ -176,9 +155,9 @@ Le verbe **يَنْظُر** (yanẓur) ne désigne pas simplement la vision phys
 | Erreur courante | Correction |
 |-----------------|------------|
 | Juger sur l'apparence | Considérer les actes et le caractère |
-| Mépriser les pauvres | Respecter la dignité de chacun |
-| Idolâtrer les riches | Valoriser la piété, non la fortune |
-| Chercher l'apparence | Travailler l'intérieur d'abord |
+| Mépriser les pauvres | « Celui-ci vaut mieux que la terre entière… » |
+| Idolâtrer les riches et les célébrités | Valoriser la piété, non la fortune ni le nombre d'abonnés |
+| Soigner son image avant tout | Travailler l'intérieur d'abord |
 
 ### 🕌 Dans la Pratique Religieuse
 
@@ -186,8 +165,8 @@ Le verbe **يَنْظُر** (yanẓur) ne désigne pas simplement la vision phys
 |-----------------|------------|
 | Prière mécanique | Prière avec présence du cœur |
 | Actes pour être vu | Actes pour Allah seul |
-| Charité ostentatoire | Charité secrète |
-| Religion d'apparence | Religion du cœur |
+| Charité ostentatoire | Charité discrète |
+| Religion d'apparence | Religion du cœur, qui se voit dans les actes |
 
 ---
 
@@ -199,8 +178,8 @@ Le verbe **يَنْظُر** (yanẓur) ne désigne pas simplement la vision phys
 | **Le dhikr (الذكر)** | Rappel constant d'Allah |
 | **La lecture du Coran** | Avec méditation |
 | **L'examen de conscience** | Se questionner régulièrement |
-| **Les bonnes fréquentations** | S'entourer de gens pieux |
 | **Le repentir (التوبة)** | Revenir constamment à Allah |
+| **L'invocation** | Demander à Allah de purifier l'âme (Muslim 2722) |
 
 ---
 
@@ -210,17 +189,17 @@ Le verbe **يَنْظُر** (yanẓur) ne désigne pas simplement la vision phys
 
 | Principe | Application |
 |----------|-------------|
-| **La pudeur est obligatoire** | Se vêtir conformément à la Sharī'a |
-| **La propreté est recommandée** | Sunna du Prophète ﷺ |
-| **Mais ce n'est pas le critère ultime** | Le cœur reste prioritaire |
+| **Le hadith ne dit pas de négliger l'extérieur** | Il dit que ce n'est pas lui qui fait notre valeur auprès d'Allah |
+| **Les actes comptent** | « … vos cœurs **et vos actes** » |
+| **Le cœur reste le critère** | Le corps suit le cœur (al-Bukhārī 52) |
 
 ### « Comment savoir si mon cœur est sain ? »
 
 | Signe | Explication |
 |-------|-------------|
-| **Amour des bonnes actions** | Joie dans l'adoration |
-| **Aversion du péché** | Malaise quand on désobéit |
-| **Attachement à l'au-delà** | Le monde n'est pas la priorité |
+| **Pas de mépris pour les autres** | « Il suffit comme mal… » (Muslim 2564) |
+| **Pas d'envie** | Se réjouir du bien d'autrui (voir leçon 8) |
+| **Des actes droits** | Si le cœur est sain, tout le corps l'est |
 
 ---
 
@@ -231,14 +210,14 @@ Le verbe **يَنْظُر** (yanẓur) ne désigne pas simplement la vision phys
 | Question | Réflexion |
 |----------|-----------|
 | Mes actes sont-ils sincères ? | Pour Allah ou pour les gens ? |
-| Mon cœur est-il attaché au monde ? | Ou à l'au-delà ? |
+| Ai-je méprisé quelqu'un aujourd'hui ? | Pour son apparence, son argent, son statut ? |
 | Ai-je purifié mon cœur aujourd'hui ? | Dhikr, repentir, méditation ? |
 
 ### 📝 Du'ā'
 
-> **« اللَّهُمَّ آتِ نَفْسِي تَقْوَاهَا، وَزَكِّهَا أَنْتَ خَيْرُ مَنْ زَكَّاهَا، أَنْتَ وَلِيُّهَا وَمَوْلاهَا »**
+> **« اللَّهُمَّ آتِ نَفْسِي تَقْوَاهَا وَزَكِّهَا أَنْتَ خَيْرُ مَنْ زَكَّاهَا أَنْتَ وَلِيُّهَا وَمَوْلاَهَا »**
 >
-> *« Ô Allah, accorde à mon âme sa piété et purifie-la, Tu es le meilleur de ceux qui la purifient. »*
+> *« Ô Allah, donne à mon âme sa piété et purifie-la, Tu es le meilleur à la purifier ; Tu es son protecteur et son maître. »* — Muslim (2722)
 
 ---
 
@@ -246,12 +225,11 @@ Le verbe **يَنْظُر** (yanẓur) ne désigne pas simplement la vision phys
 
 | # | Point |
 |---|-------|
-| 1️⃣ | Le regard d'Allah porte sur le cœur et les actes |
-| 2️⃣ | L'apparence et la richesse n'ont aucune valeur spirituelle en soi |
-| 3️⃣ | Le cœur est le véritable siège de l'adoration |
-| 4️⃣ | Les actes doivent être accompagnés de sincérité |
-| 5️⃣ | La purification du cœur est une obligation permanente |
-| 6️⃣ | Les critères divins diffèrent des critères humains |
+| 1️⃣ | Le regard d'Allah (Sa rétribution) porte sur le cœur et les actes |
+| 2️⃣ | L'apparence, la richesse et le statut ne font pas la valeur d'une personne |
+| 3️⃣ | « La piété est ici » : le cœur est son siège |
+| 4️⃣ | Mépriser son frère suffit comme mal |
+| 5️⃣ | Les critères divins diffèrent des critères humains |
 
 ---
 
@@ -259,17 +237,16 @@ Le verbe **يَنْظُر** (yanẓur) ne désigne pas simplement la vision phys
 
 | Ouvrage | Auteur |
 |---------|--------|
-| **Ṣaḥīḥ Muslim** | Imam Muslim |
-| **Jāmi' al-'Ulūm wal-Ḥikam** | Ibn Rajab al-Ḥanbalī |
+| **Ṣaḥīḥ Muslim** — n° 2564 | Imam Muslim |
+| **Ṣaḥīḥ al-Bukhārī** — n° 52, 6447 | Imam al-Bukhārī |
 | **Sharḥ Ṣaḥīḥ Muslim** | Imam An-Nawawī |
-| **Madārij as-Sālikīn** | Ibn al-Qayyim |
 
 ---
 
-**يَوْمَ لا يَنفَعُ مَالٌ وَلا بَنُونَ إِلَّا مَنْ أَتَى اللَّهَ بِقَلْبٍ سَلِيمٍ**
+**يَوْمَ لَا يَنفَعُ مَالٌ وَلَا بَنُونَ إِلَّا مَنْ أَتَى اللَّهَ بِقَلْبٍ سَلِيمٍ**
 
-*« Le jour où ni les biens ni les enfants ne seront d'aucune utilité, sauf celui qui viendra à Allah avec un cœur sain. »*
-— **[Ash-Shu'arā' : 88-89]**
+*« le jour où ni les biens, ni les enfants ne seront d'aucune utilité, sauf celui qui vient à Allah avec un cœur sain »*
+— **[Ash-Shu'ara' : 88-89]**
 
 **والله أعلم**
 `;
