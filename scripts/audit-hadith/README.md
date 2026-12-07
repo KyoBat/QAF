@@ -29,6 +29,13 @@ python3 structure.py $L --sections      # inventaire des sections (ancien)
 python3 iifa.py index                   # une fois : les ~260 résolutions dans .corpus/
 python3 iifa.py cherche "التأمين"       # numéro, titre et lien
 python3 iifa.py lit 9 ["التأمين التجاري"]  # texte entier, ou les phrases qui contiennent le mot
+
+# Livres de référence hors corpus (turath.io = numéros de shamela.ws)
+python3 turath.py cherche "إن هذا العلم دين" muslim   # dans un livre (alias ou numéro)
+python3 turath.py page ibnsalah 96                   # texte entier d'une page
+python3 turath.py livres                             # alias : muslim (avec la Muqaddima),
+                                                     # bukhari (titres de chapitres), ibnsalah,
+                                                     # nukhba, nuzha, siyar, mizan, maqasid, mawduat
 ```
 
 `prune.py` : suppressions identiques dans les trois langues, par position (section, ligne
@@ -51,3 +58,10 @@ Verdicts contemporains (banque, assurance, devises…) : gardés seulement s'ils
 reprennent une résolution de l'Académie dont le numéro, la session et le texte
 ont été lus avec `iifa.py`. Citer « résolution n° 9, 2ᵉ session (Djeddah, 1985) » :
 le site écrit les numéros entre parenthèses dans un ordre qui varie.
+
+Paroles de savants, définitions et faits d'histoire (cours de Mustalah) : gardés
+seulement s'ils ont été lus avec `turath.py` dans l'ouvrage cité (Muqaddima
+d'Ibn as-Salah, Nukhbat al-Fikar et Nuzhat an-Nazar d'Ibn Hajar, introduction
+du Sahih de Muslim, Siyar et Mizan d'adh-Dhahabi…). Le corpus ne contient pas
+l'introduction de Muslim (numéros vides) : la citer « Muslim, introduction de
+son Sahih, n° 5 », pas « Muslim 5 ».

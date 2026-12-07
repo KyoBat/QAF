@@ -1,245 +1,170 @@
 /**
  * Mustalah al-Hadith - Leçon 003: السند والإسناد
- * La Chaîne de Transmission (Isnad)
+ * La Chaîne de Transmission
  * Contenu en Français
  */
 
-export const content = `# 📜 السند والإسناد — La Chaîne de Transmission
+export const content = `# 📜 السند والإسناد — La chaîne de transmission
 
-> **« الإسناد من الدين، ولولا الإسناد لقال من شاء ما شاء »**
-> — **Ibn al-Mubarak** رحمه الله
+<div class="scene-box">
 
----
+**🎬 Un mois de route pour un seul hadith**
 
-## 📖 Introduction (تمهيد)
+Dans le Livre de la science de son Sahih, al-Bukhari intitule un chapitre « Partir en quête de la science », et il écrit en tête :
 
-L'Isnad (chaîne de transmission) est **l'ADN du hadith**. C'est ce qui distingue les sciences islamiques de toutes les autres traditions religieuses. Aucune civilisation n'a développé un système aussi rigoureux pour préserver les paroles de son fondateur.
+> **« Jabir ibn 'Abdillah voyagea un mois de route jusqu'à 'Abdullah ibn Unays, pour un seul hadith. »**
 
----
+Sous ce titre, il rapporte l'histoire de Moïse partant à la recherche d'al-Khadir pour apprendre de lui *(Al-Bukhari 78)*.
 
-## 📚 Définitions (التعريفات)
+*(Al-Bukhari, Livre de la science, chapitre « Partir en quête de la science »)*
 
-### 🔷 Isnad vs Sanad
+</div>
 
-| Terme | Arabe | Définition |
-|-------|-------|------------|
-| **Sanad** | السَّنَد | La chaîne elle-même (les noms des narrateurs) |
-| **Isnad** | الإِسْنَاد | L'action d'attribuer le hadith à sa source |
-
-> 💡 Dans l'usage courant, les deux termes sont souvent utilisés de façon interchangeable.
-
-### 🔷 Structure d'une Chaîne
-
-<!-- DIAGRAM:isnad-structure -->
-
-| ⬇️ Position | Arabe | Rôle | Exemple |
-|------------|-------|------|--------|
-| **1** | المصنف (Musannif) | Le compilateur | Al-Bukhari |
-| **2** | الشيخ (Shaykh) | Son maître | |
-| **3** | ... | Autres narrateurs | |
-| **4** | التابعي (Tabi'i) | Le Successeur | |
-| **5** | الصحابي (Sahabi) | Le Compagnon | |
-| **6** | النبي ﷺ | Le Prophète ﷺ | |
+> **Cette leçon** montre comment les savants lisent une chaîne : est-elle continue ? combien de voies la portent ? par quelle formule chaque rapporteur dit-il avoir reçu le hadith ? et qui sont ces rapporteurs ?
 
 ---
 
-## 📊 Types de Chaînes (أنواع الأسانيد)
+## 📖 Quelques mots à connaître
 
-### 🔷 Selon la Continuité
-
-| Type | Arabe | Définition | Statut |
-|------|-------|------------|--------|
-| **Muttasil** | مُتَّصِل | Chaîne continue sans interruption | ✅ Accepté |
-| **Mursal** | مُرْسَل | Tabi'i dit « Le Prophète a dit » sans Sahabi | ⚠️ Débattu |
-| **Munqati'** | مُنْقَطِع | Un narrateur manque au milieu | ❌ Rejeté |
-| **Mu'allaq** | مُعَلَّق | Début de la chaîne manque | ❌ Rejeté |
-| **Mu'dal** | مُعْضَل | 2+ narrateurs consécutifs manquent | ❌ Rejeté |
-
-### 🔷 Selon le Nombre de Voies
-
-| Type | Arabe | Définition | Caractéristique |
-|------|-------|------------|-----------------|
-| **Mutawatir** | مُتَوَاتِر | Rapporté par tant de gens qu'il est impossible qu'ils aient menti | Certitude absolue |
-| **Ahad** | آحَاد | Moins que Mutawatir | Peut être Sahih, Hasan ou Da'if |
-
-### 📊 Sous-types de Ahad
-
-| Type | Arabe | Nombre de narrateurs à un niveau |
-|------|-------|----------------------------------|
-| **Gharib** | غَرِيب | 1 seul narrateur |
-| **'Aziz** | عَزِيز | 2 narrateurs |
-| **Mashhur** | مَشْهُور | 3+ narrateurs (sans atteindre Mutawatir) |
+| Terme | Définition | Source |
+|-------|------------|--------|
+| **Isnad** | Le chemin qui mène au texte | Nuzhat an-Nazar |
+| **Muttasil** (continu) | Une chaîne sans chute : chaque rapporteur a entendu ce récit de son maître | Nuzhat an-Nazar |
+| **Musnad** | Un hadith remontant au Prophète ﷺ, rapporté par un Compagnon, avec une chaîne apparemment continue | Nukhbat al-Fikar |
+| **Tabaqa** (génération) | Un groupe de gens qui ont le même âge et ont rencontré les mêmes maîtres | Nuzhat an-Nazar |
 
 ---
 
-## 📚 Les Formules de Transmission (صيغ الأداء والتحمل)
+## ✂️ Quand un maillon manque
 
-### 🔷 Hiérarchie des Formules
+Ibn Hajar *(Nukhbat al-Fikar)* : la chute (saqt) peut se trouver au début de la chaîne, à sa fin après le Successeur, ou ailleurs.
 
-| # | Formule | Arabe | Force | Signification |
-|---|---------|-------|-------|---------------|
-| 1️⃣ | **Sami'tu** | سَمِعْتُ | 🟢 Plus forte | « J'ai entendu » |
-| 2️⃣ | **Haddathani** | حَدَّثَنِي | 🟢 Très forte | « Il m'a raconté » |
-| 3️⃣ | **Haddathana** | حَدَّثَنَا | 🟢 Forte | « Il nous a raconté » |
-| 4️⃣ | **Akhbarani** | أَخْبَرَنِي | 🟢 Forte | « Il m'a informé » |
-| 5️⃣ | **'An** | عَنْ | 🟡 Acceptable | « De » — peut cacher Tadlis |
-| 6️⃣ | **Qala** | قَالَ | 🟡 Acceptable | « Il a dit » |
-| 7️⃣ | **Anna** | أَنَّ | ⚠️ Faible | « Que » — souvent interrompue |
+| Nom | Où manque-t-il quelqu'un ? |
+|-----|---------------------------|
+| **Mu'allaq** (suspendu) | Au début de la chaîne, du côté de l'auteur |
+| **Mursal** | À la fin : le Successeur rapporte directement du Prophète ﷺ |
+| **Mu'dal** | Deux rapporteurs ou plus, l'un après l'autre |
+| **Munqati'** (coupé) | Un rapporteur ailleurs, ou plusieurs non consécutifs |
 
-### 📌 Pourquoi cette Hiérarchie ?
+### Une chute visible, ou cachée
 
-> **Ibn as-Salah** رحمه الله : *« "J'ai entendu" est la plus forte car elle indique une audition directe sans ambiguïté. "De" ('An) peut cacher un Tadlis (dissimulation). »*
-
----
-
-## 📚 Problèmes dans la Chaîne (عيوب السند)
-
-### 🔷 Le Tadlis (التدليس)
-
-| Type | Arabe | Description |
-|------|-------|-------------|
-| **Tadlis al-Isnad** | تدليس الإسناد | Dire « 'An Un tel » alors qu'on ne l'a pas entendu directement |
-| **Tadlis at-Taswiya** | تدليس التسوية | Supprimer un narrateur faible de la chaîne |
-| **Tadlis ash-Shuyukh** | تدليس الشيوخ | Décrire son Shaykh de façon à ce qu'on ne le reconnaisse pas |
-
-### 🔷 L'Ikhtalat (الاختلاط)
-
-> Quand un narrateur fiable **perd sa mémoire** en fin de vie (maladie, vieillesse, cécité, perte de livres).
-
-| Règle | Explication |
-|-------|-------------|
-| **Avant Ikhtalat** | ✅ Ses hadiths sont acceptés |
-| **Après Ikhtalat** | ❌ Ses hadiths sont rejetés |
-| **Doute** | ⚠️ On s'abstient sauf preuve |
-
-### 🔷 La Jahala (الجهالة)
-
-| Type | Arabe | Description |
-|------|-------|-------------|
-| **Majhul al-'Ayn** | مجهول العين | Inconnu — un seul narrateur rapporte de lui |
-| **Majhul al-Hal** | مجهول الحال | Connu mais sa fiabilité n'est pas établie |
-| **Mastur** | مستور | Apparemment probe mais pas vérifié |
+Ibn Hajar poursuit :
+- la chute **visible** se repère quand deux rapporteurs **ne se sont pas rencontrés** : c'est pourquoi les savants ont eu besoin **des dates** (naissances, décès, voyages) ;
+- la chute **cachée** : c'est le **mudallas**, quand un rapporteur emploie une formule qui laisse croire qu'il a entendu, comme **« de » ('an)** ou **« il a dit » (qala)**, alors qu'il ne tient pas ce hadith de celui qu'il nomme. S'il employait une formule explicite d'audition, ce serait un **mensonge**.
 
 ---
 
-## 📚 Les Générations de Narrateurs (طبقات الرواة)
+## 🔢 Combien de voies ?
 
-### 📊 Les 12 Tabaqat selon Ibn Hajar
+<div class="quote-box">
 
-| # | Génération | Période | Exemples |
-|---|------------|---------|----------|
-| 1 | **Sahaba** | Ont vu le Prophète ﷺ en étant musulmans | Abu Hurayra, 'Aisha |
-| 2 | **Kibar at-Tabi'in** | Grands Tabi'in | Sa'id ibn al-Musayyab |
-| 3 | **Awsat at-Tabi'in** | Tabi'in moyens | Al-Hasan al-Basri |
-| 4 | **Sighar at-Tabi'in** | Petits Tabi'in | Az-Zuhri |
-| 5 | **Tabi' at-Tabi'in** | Atba' at-Tabi'in | Imam Malik |
-| 6-12 | Générations suivantes | Jusqu'aux compilateurs | Bukhari, Muslim... |
+**📜 La division d'Ibn Hajar**
 
----
+Un récit a :
+- des voies **sans nombre limité** : c'est le **mutawatir**, qui donne une **connaissance certaine** ;
+- des voies **limitées à plus de deux** : le **mashhur** ;
+- **deux** voies : le **'aziz** ;
+- **une seule** voie : le **gharib**.
 
-## 🕌 L'Éthique de la Chaîne (آداب الإسناد)
+Tous, sauf le premier, sont des hadiths **ahad**. Parmi eux, il y a l'**accepté** et le **rejeté**, car il faut examiner l'état de leurs rapporteurs. Et Ibn Hajar précise que le 'aziz **n'est pas une condition du sahih**.
 
-### 📌 Paroles des Savants
+*(Ibn Hajar, Nukhbat al-Fikar)*
 
-| Savant | Citation |
-|--------|----------|
-| **Ibn Sirin** رحمه الله | *« إن هذا العلم دين، فانظروا عمن تأخذون دينكم »* — Cette science est religion, regardez de qui vous la prenez |
-| **Sufyan ath-Thawri** رحمه الله | *« L'Isnad est l'arme du croyant. Sans arme, avec quoi combattrait-il ? »* |
-| **'Abdullah ibn al-Mubarak** رحمه الله | *« Entre nous et les gens, il y a les Qawa'im (piliers) »* — i.e. les chaînes |
+</div>
 
----
+### Deux exemples réels
 
-## 🌍 Applications Modernes (التطبيقات المعاصرة)
+**Un hadith gharib, pourtant authentique :** après le hadith des intentions, at-Tirmidhi écrit : **« Malik ibn Anas, Sufyan ath-Thawri et plusieurs imams l'ont rapporté de Yahya ibn Sa'id, et nous ne le connaissons que par le hadith de Yahya ibn Sa'id al-Ansari. »** *(at-Tirmidhi 1647)*
 
-### 📱 Parallèles Contemporains
+Une seule voie jusqu'à Yahya, puis une foule après lui. Et il est dans le Sahih d'al-Bukhari, au tout premier rang *(Al-Bukhari 1)*.
 
-| Concept Hadith | Équivalent Moderne |
-|----------------|-------------------|
-| **Isnad continu** | Source vérifiable, lien vers l'original |
-| **Narrateur Thiqa** | Journaliste/Source fiable |
-| **Tadlis** | Manipulation des sources, citation tronquée |
-| **Jahala** | Source anonyme non vérifiable |
-| **Ikhtalat** | Témoignage d'une personne atteinte de démence |
+**Un hadith mutawatir :** pour Ibn as-Salah, « Celui qui ment sur moi délibérément, qu'il prenne sa place en Enfer » en est un exemple : **un très grand nombre de Compagnons l'ont transmis**, et il figure dans les deux Sahih par plusieurs d'entre eux. Il cite al-Bazzar : **une quarantaine de Compagnons** l'ont rapporté. *(Ibn as-Salah, Muqaddima)*
 
-### 💡 Leçons pour Aujourd'hui
-
-| Principe Hadith | Application |
-|-----------------|-------------|
-| Vérifier la chaîne | Toujours remonter à la source originale |
-| Connaître les narrateurs | Vérifier la crédibilité de l'auteur |
-| Se méfier du 'An' | Les « on dit que... » sont suspects |
-| Préférer Sami'tu | Les témoignages directs sont plus forts |
+Al-Bukhari le rapporte par exemple d'après Abu Hurayra *(Al-Bukhari 110)* et d'après Anas *(Al-Bukhari 108)*.
 
 ---
 
-## ⚠️ Erreurs Courantes (المحاذير)
+## 🗣️ Les formules de transmission
 
-| # | Erreur | Correction |
-|---|--------|------------|
-| 1️⃣ | Ignorer l'Isnad | L'Isnad est aussi important que le Matn |
-| 2️⃣ | « Peu importe la chaîne si le texte est beau » | Non, une belle parole peut être inventée |
-| 3️⃣ | Faire confiance à tout narrateur | Chaque narrateur doit être vérifié |
-| 4️⃣ | Croire que Mursal = Sahih | Le Mursal est débattu, pas automatiquement accepté |
+<div class="quote-box">
 
----
+**📜 L'ordre d'Ibn Hajar**
 
-## ❓ Questions Fréquentes
+**« Les formules de transmission sont : j'ai entendu (sami'tu) et il m'a rapporté (haddathani) ; puis il m'a informé (akhbarani) et j'ai lu devant lui (qara'tu 'alayh) ; puis on a lu devant lui pendant que j'écoutais ; puis il m'a fait savoir (anba'ani) ; puis il m'a remis (nawalani) ; puis il m'a dit de vive voix (shafahani) ; puis il m'a écrit (kataba ilayya) ; puis « de » ('an) et ce qui lui ressemble. »**
 
-### Q1 : Pourquoi les savants ont-ils autant insisté sur l'Isnad ?
+*(Ibn Hajar, Nukhbat al-Fikar)*
 
-> **Réponse** : Parce que sans Isnad, n'importe qui pourrait inventer des hadiths. L'Isnad est le **certificat d'authenticité** de chaque parole prophétique.
+</div>
 
-### Q2 : Un hadith peut-il avoir plusieurs chaînes ?
+| Formule | Ce qu'elle indique (Nukhbat al-Fikar) |
+|---------|---------------------------------------|
+| **Sami'tu / haddathani** | Il a entendu seul les paroles du maître. Au pluriel (haddathana), il était avec d'autres |
+| **Akhbarani / qara'tu 'alayh** | Il a lui-même lu le texte devant le maître |
+| **« De » ('an)** | Elle ne précise pas comment il a reçu le hadith |
 
-> **Réponse** : Oui ! C'est même souhaitable. Plus un hadith a de chaînes indépendantes (طُرُق), plus il est fort. C'est le principe du Tawatur et du renforcement (التقوية).
+**La règle du « 'an » :** venant d'un contemporain, elle est comprise comme une audition, **sauf s'il s'agit d'un mudallis**. Certains ont exigé en plus la preuve qu'ils se sont **rencontrés au moins une fois**, et Ibn Hajar dit : **« C'est l'avis retenu. »** *(Nukhbat al-Fikar)*
 
-### Q3 : Que signifie « Muttafaq 'Alayhi » ?
-
-> **Réponse** : Un hadith rapporté à la fois par **Bukhari ET Muslim**. C'est le plus haut degré d'authenticité, car les deux plus grands experts l'ont accepté.
+La leçon 4 montre que cette question a opposé l'exigence d'al-Bukhari et l'avis défendu par Muslim.
 
 ---
 
-## 🎯 Action Concrète
+## 👤 Qui sont les rapporteurs ?
 
-### 📌 Défi de la Semaine
+### L'inconnu
 
-1. **Analysez** la chaîne d'un hadith dans Riyad as-Salihin
-2. **Identifiez** : Qui est le Sahabi ? Qui est le Tabi'i ?
-3. **Cherchez** la biographie d'un narrateur sur Islamweb ou Wikipedia arabe
+Ibn Hajar *(Nukhbat al-Fikar)* :
 
-### 📝 Invocation de l'Étudiant
+| Cas | Nom |
+|-----|-----|
+| Il est nommé, mais **un seul** rapporteur transmet de lui | **Majhul al-'ayn** (inconnu de personne) |
+| **Deux ou plus** transmettent de lui, mais **personne ne l'a déclaré fiable** | **Majhul al-hal**, c'est le **mastur** (inconnu d'état) |
+| Il **n'est pas nommé** (« un homme », « un shaykh ») | **Mubham** : il n'est pas accepté, **même si on le qualifie de fiable sans le nommer**, selon l'avis le plus juste |
 
-*Ô Allah, relie mon cœur à la chaîne des pieux qui ont préservé la Sunna de Ton Prophète ﷺ.*
+### Le rapporteur dont la mémoire a changé
 
----
-
-## 📝 Résumé des Points Clés
-
-| # | Point | Détail |
-|---|-------|--------|
-| 1 | Isnad = chaîne | Série de narrateurs jusqu'au Prophète ﷺ |
-| 2 | Muttasil | Chaîne continue = acceptée |
-| 3 | Formules | Sami'tu > 'An — hiérarchie importante |
-| 4 | Tadlis | Dissimulation — défaut grave |
-| 5 | Tabaqat | 12 générations de Ibn Hajar |
+Ibn Hajar : si la mauvaise mémoire est **survenue après coup**, le rapporteur est **mukhtalit** (sa mémoire s'est altérée). *(Nukhbat al-Fikar)*
 
 ---
 
-## 📚 Sources et Références
+## 🎯 Cas pratique : le cahier ouvert
 
-| Ouvrage | Auteur | Utilité |
-|---------|--------|---------|
-| *Muqaddima Ibn as-Salah* | Ibn as-Salah | Définitions des types de chaînes |
-| *Taqrib at-Tahdhib* | Ibn Hajar | Biographies condensées des narrateurs |
-| *Tahdhib al-Kamal* | Al-Mizzi | Encyclopédie des narrateurs |
-| *Mizan al-I'tidal* | Adh-Dhahabi | Narrateurs critiqués |
-| *Siyar A'lam an-Nubala* | Adh-Dhahabi | Biographies détaillées |
+<div class="scene-box">
+
+Khalifa ibn Musa raconte : « J'entrai chez Ghalib ibn 'Ubaydillah. Il se mit à me dicter : **Makhul m'a rapporté… Makhul m'a rapporté…** Puis il dut sortir pour un besoin. Je regardai dans son cahier : il y avait écrit **Aban, d'après Anas**, et **Aban, d'après un tel**. Je l'ai laissé, et je suis parti. »
+
+*(Muslim, introduction de son Sahih)*
+
+**Question :** qu'a découvert Khalifa ?
+
+</div>
+
+**Réponse :** Ghalib attribuait à Makhul des hadiths que son propre cahier attribuait à quelqu'un d'autre. Le nom du rapporteur avait été changé : la chaîne qu'il dictait n'était pas la vraie. C'est pourquoi les savants **comparaient les chaînes** et vérifiaient de qui chacun tenait réellement ce qu'il rapportait.
 
 ---
 
-**والله أعلم**
+## 📝 Résumé de la leçon
 
-*Qu'Allah nous accorde la compréhension des chaînes qui nous relient à Son Prophète ﷺ.*
+| Point | À retenir | Source |
+|-------|-----------|--------|
+| **Chute dans la chaîne** | Mu'allaq, mursal, mu'dal, munqati' ; visible ou cachée (mudallas) | Nukhbat al-Fikar |
+| **Nombre de voies** | Mutawatir, mashhur, 'aziz, gharib | Nukhbat al-Fikar |
+| **Gharib et authentique** | Le hadith des intentions | At-Tirmidhi 1647 ; Al-Bukhari 1 |
+| **Mutawatir** | « Celui qui ment sur moi délibérément… » | Ibn as-Salah ; Al-Bukhari 108, 110 |
+| **Formules** | Sami'tu et haddathani en tête, « 'an » en dernier | Nukhbat al-Fikar |
+| **Rapporteurs** | Inconnu, mastur, mubham, mukhtalit | Nukhbat al-Fikar |
 
-**اللَّهُمَّ ارْزُقْنَا فَهْمَ أَسَانِيدِ سُنَّةِ نَبِيِّكَ ﷺ وَاجْعَلْنَا مِنْ حَمَلَتِهَا**
-`;
+---
+
+## 💡 Pause et réflexion
+
+<div class="quote-box">
+
+Muhammad ibn Sirin a dit : **« Cette science est une religion : regardez donc de qui vous prenez votre religion. »**
+
+*(Muslim, introduction de son Sahih)*
+
+</div>
+
+---
+
+**Ô Seigneur, augmente ma science !** 📖`;

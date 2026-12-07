@@ -1,269 +1,204 @@
 /**
  * Mustalah al-Hadith - Leçon 001: مقدمة في علوم الحديث
  * Introduction aux Sciences du Hadith
- * Contenu en Français - Approche Savante et Immersive
+ * Contenu en Français
  */
 
-export const content = `# 📜 مقدمة في علوم الحديث — Introduction aux Sciences du Hadith
+export const content = `# 📜 مقدمة في علوم الحديث — Introduction aux sciences du hadith
 
-> **« L'Isnad fait partie de la religion. Sans l'Isnad, quiconque dirait ce qu'il veut. »**
-> — **Ibn al-Mubarak** رحمه الله
+<div class="scene-box">
 
----
+**🎬 Le jour où l'on a demandé : « Qui te l'a dit ? »**
 
-## 📖 Qu'est-ce que le Hadith ? (تعريف الحديث)
+Muhammad ibn Sirin, l'un des grands Successeurs, raconte ce qui a changé pour toujours la façon de transmettre les paroles du Prophète ﷺ :
 
-### 🔷 Définition Linguistique
+> **« Ils ne demandaient pas l'isnad. Puis, quand la discorde (al-fitna) est survenue, ils ont dit : Nommez-nous vos hommes ! On regardait alors les gens de la Sunna, et l'on prenait leur hadith ; on regardait les gens de l'innovation, et l'on ne prenait pas leur hadith. »**
 
-| Terme | Arabe | Signification |
-|-------|-------|---------------|
-| **Hadith** | حَدِيث | Ce qui est nouveau, récit, parole |
-| **Racine** | ح د ث | Nouveauté (opposé de قديم - ancien) |
-
-### 🔷 Définition Technique
-
-> **الحديث** : ما أُضيف إلى النبي ﷺ من قول أو فعل أو تقرير أو صفة خَلقية أو خُلقية
->
-> *Le Hadith est ce qui est attribué au Prophète ﷺ : parole, acte, approbation tacite, ou description physique/morale.*
-
-### 📊 Les Quatre Types de Hadith
-
-| Type | Arabe | Exemple |
-|------|-------|---------|
-| **Parole (Qawl)** | قَوْل | « Les actes ne valent que par les intentions » |
-| **Acte (Fi'l)** | فِعْل | Description de la prière du Prophète ﷺ |
-| **Approbation (Taqrir)** | تَقْرِير | Le Prophète ﷺ voit quelqu'un faire un acte et ne le blâme pas |
-| **Description (Sifa)** | صِفَة | « Il était le plus beau des hommes, de taille moyenne... » |
-
----
-
-## 🎓 Pourquoi Étudier les Sciences du Hadith ? (أهمية علوم الحديث)
-
-### 📌 Paroles des Savants
-
-| Savant | Citation |
-|--------|----------|
-| **Imam Ash-Shafi'i** رحمه الله | *« Toute science autre que le Coran est une distraction, sauf le Hadith et le Fiqh dans la religion. »* |
-| **Imam Ahmad** رحمه الله | *« Je n'ai pas écrit un hadith sans l'avoir appliqué, jusqu'à lire que le Prophète ﷺ s'est fait faire la hijama et a payé le cupping — alors je me suis fait faire la hijama et j'ai payé. »* |
-| **Sufyan ath-Thawri** رحمه الله | *« Les anges sont les gardiens du ciel, et les Muhaddithin sont les gardiens de la terre. »* |
-| **Ibn Hazm** رحمه الله | *« Après la prophétie, il n'y a pas de rang plus noble que la transmission du hadith. »* |
-
-### 📌 Les Fruits de cette Science
-
-| # | Bénéfice | Explication |
-|---|----------|-------------|
-| 1️⃣ | **Protection de la Sunna** | Distinguer l'authentique du fabriqué |
-| 2️⃣ | **Fondement du Fiqh** | Les règles juridiques s'appuient sur les hadiths |
-| 3️⃣ | **Connexion au Prophète ﷺ** | Une chaîne nous relie à lui |
-| 4️⃣ | **Réponse aux Shubuhaat** | Réfuter les critiques des orientalistes |
-| 5️⃣ | **Récompense immense** | Faire vivre la Sunna |
-
----
-
-## 📚 Différence : Hadith, Sunna, Athar, Khabar (الفروقات)
-
-### 📊 Tableau Comparatif
-
-| Terme | Définition | Exemple |
-|-------|------------|---------|
-| **Hadith** (حديث) | Ce qui est attribué au Prophète ﷺ spécifiquement | « Priez comme vous m'avez vu prier » |
-| **Sunna** (سُنَّة) | Voie, méthode — sens plus large incluant ses habitudes | Sa façon de manger, dormir, s'habiller |
-| **Athar** (أَثَر) | Parole ou acte d'un Compagnon ou Tabi'i | Ibn Mas'ud a dit : « ... » |
-| **Khabar** (خَبَر) | Information transmise (synonyme de Hadith chez certains) | Terme utilisé parfois de façon interchangeable |
-
-> 💡 **Note importante** : Certains savants utilisent ces termes de façon interchangeable, d'autres les distinguent strictement.
-
----
-
-## 🔍 Les Deux Parties du Hadith (مكونات الحديث)
-
-<div class="hadith-anatomy">
-
-### 📜 Exemple Pratique
-
-**عَنْ أَبِي هُرَيْرَةَ رَضِيَ اللهُ عَنْهُ، عَنِ النَّبِيِّ ﷺ قَالَ: « مَنْ كَذَبَ عَلَيَّ مُتَعَمِّدًا فَلْيَتَبَوَّأْ مَقْعَدَهُ مِنَ النَّارِ »**
+*(Muslim, introduction de son Sahih)*
 
 </div>
 
-| Partie | Arabe | Contenu | Couleur |
-|--------|-------|---------|---------|
-| **Isnad** (السَّنَد) | السند | عَنْ أَبِي هُرَيْرَةَ، عَنِ النَّبِيِّ ﷺ | 🔵 Bleu |
-| **Matn** (المَتْن) | المتن | مَنْ كَذَبَ عَلَيَّ مُتَعَمِّدًا فَلْيَتَبَوَّأْ مَقْعَدَهُ مِنَ النَّارِ | 🟢 Vert |
-
-### 🔷 L'Isnad (La Chaîne)
-
-> **السَّنَد** : سلسلة الرواة الموصلة إلى المتن
->
-> *La chaîne des narrateurs menant au texte.*
-
-**Exemple de chaîne complète :**
-
-<!-- DIAGRAM:isnad-chain-example -->
-
-| Maillon | Rôle |
-|---------|------|
-| **Al-Bukhari** | المصنف — Le compilateur |
-| **Son Shaykh** | Le maître du compilateur |
-| **...** | Narrateurs intermédiaires |
-| **Tabi'i** | Le Successeur (2ème génération) |
-| **Sahabi** | Le Compagnon |
-| **النبي ﷺ** | Le Prophète ﷺ |
-
-### 🔷 Le Matn (Le Texte)
-
-> **المَتْن** : ألفاظ الحديث التي تتم بها المعاني
->
-> *Les mots du hadith qui portent le sens.*
+> **Cette leçon** présente ce qu'est un hadith, ses deux parties, la place de l'écrit dès l'époque du Prophète ﷺ, et pourquoi la chaîne de transmission (l'isnad) est devenue la clé de toute cette science.
 
 ---
 
-## 🏛️ Histoire des Sciences du Hadith (تاريخ علوم الحديث)
+## 📖 Qu'est-ce qu'un hadith ?
 
-### 📅 Les Étapes Majeures
+<div class="quote-box">
 
-| Époque | Événement | Figures Clés |
-|--------|-----------|--------------|
-| **Époque prophétique** | Mémorisation + écriture partielle | Les Compagnons |
-| **1er siècle H** | Transmission orale rigoureuse | Tabi'un |
-| **Fin 1er siècle** | 'Umar ibn 'Abd al-'Aziz ordonne la compilation | Ibn Shihab az-Zuhri |
-| **2ème siècle H** | Premiers recueils (Muwatta, Musannafat) | Imam Malik |
-| **3ème siècle H** | Âge d'or — Kutub as-Sitta | Bukhari, Muslim, Abu Dawud... |
-| **4ème siècle H+** | Commentaires, recueils complémentaires | Ibn Hibban, al-Hakim... |
+**📜 La définition d'Ibn Hajar**
 
-### 📜 Le Premier à Compiler par Ordre du Calife
+Dans sa **Nukhbat al-Fikar**, Ibn Hajar classe un récit d'après celui auquel s'arrête sa chaîne :
+- s'il remonte au Prophète ﷺ, à **sa parole, son acte ou son approbation**, c'est un hadith **marfu'** (élevé jusqu'au Prophète) ;
+- s'il s'arrête à un **Compagnon**, c'est un **mawquf** ;
+- s'il s'arrête à un **Successeur**, c'est un **maqtu'**.
 
-> **أول من دوّن الحديث بأمر الخليفة**: الإمام محمد بن شهاب **الزُّهري** رحمه الله
->
-> *Le premier à avoir compilé le hadith par ordre du calife fut l'Imam az-Zuhri, sur demande de 'Umar ibn 'Abd al-'Aziz.*
+Et il précise : **« On appelle les deux derniers : al-athar. »**
 
----
+</div>
 
-## 📚 Les Branches des Sciences du Hadith (فروع علوم الحديث)
+Dans son commentaire, la **Nuzhat an-Nazar**, il ajoute que le mot **khabar** (information), chez les spécialistes, est synonyme de hadith.
 
-### 📊 Arbre des Sciences
+### Qui est Compagnon, qui est Successeur ?
 
-| Branche | Arabe | Objet d'Étude |
-|---------|-------|---------------|
-| **Mustalah al-Hadith** | مصطلح الحديث | Terminologie et classification |
-| **'Ilm ar-Rijal** | علم الرجال | Biographies des narrateurs |
-| **'Ilm al-Jarh wa at-Ta'dil** | الجرح والتعديل | Critique et approbation des narrateurs |
-| **'Ilm al-'Ilal** | علم العلل | Défauts cachés des hadiths |
-| **'Ilm Gharib al-Hadith** | غريب الحديث | Mots rares dans les hadiths |
-| **'Ilm Mukhtalif al-Hadith** | مختلف الحديث | Résolution des contradictions apparentes |
-| **'Ilm an-Nasikh wa al-Mansukh** | الناسخ والمنسوخ | Abrogation dans les hadiths |
+| Terme | Définition d'Ibn Hajar (Nukhbat al-Fikar) |
+|-------|-------------------------------------------|
+| **Sahabi** (Compagnon) | Celui qui a rencontré le Prophète ﷺ en croyant en lui, et qui est mort musulman |
+| **Tabi'i** (Successeur) | Celui qui a rencontré un Compagnon de la même manière |
+
+### Les visages d'un hadith
+
+| Ce qui est rapporté | Exemple authentique | Source |
+|---------------------|---------------------|--------|
+| **Une parole** | « Les actes ne valent que par les intentions » | Al-Bukhari 1 |
+| **Un acte** | 'Aisha : « Le Prophète ﷺ aimait commencer par la droite pour se chausser, se coiffer, se purifier, et dans toutes ses affaires » | Al-Bukhari 168 |
+| **Une approbation** | Khalid ibn al-Walid mange du lézard (dabb) : « Je l'ai tiré vers moi et je l'ai mangé, pendant que le Messager d'Allah ﷺ me regardait » | Al-Bukhari 5391, Muslim 1946 |
+| **Une description** | Al-Bara' : « Le Messager d'Allah ﷺ était le plus beau des hommes de visage et le meilleur de constitution ; il n'était ni très grand ni petit » | Al-Bukhari 3549 |
 
 ---
 
-## 🕌 L'Unicité du Système d'Isnad (تفرد الإسناد)
+## 🔍 Les deux parties d'un hadith
 
-### 📌 Paroles des Savants
+Ibn Hajar définit, dans la **Nuzhat an-Nazar** :
+- l'**isnad** : **le chemin qui mène au texte** ;
+- le **matn** : **les paroles auxquelles aboutit l'isnad**.
 
-| Savant | Citation |
-|--------|----------|
-| **Ibn al-Mubarak** رحمه الله | *« الإسناد من الدين، ولولا الإسناد لقال من شاء ما شاء »* — L'Isnad fait partie de la religion |
-| **Ibn Sirin** رحمه الله | *« Cette science est religion, regardez bien de qui vous prenez votre religion. »* |
-| **Imam Muslim** رحمه الله | Il a placé ces paroles dans l'introduction de son Sahih |
+### Une vraie chaîne, maillon par maillon
 
-### 📌 Témoignages d'Orientalistes
+Voici l'isnad du tout premier hadith du Sahih d'al-Bukhari :
 
-| Orientaliste | Citation |
-|--------------|----------|
-| **Bernard Lewis** | *« Les Arabes ont développé la science de la critique historique bien avant l'Occident. »* |
-| **Margoliouth** | *« Le système d'Isnad est unique à l'Islam parmi les civilisations. »* |
+| Maillon | Ce qu'il dit |
+|---------|--------------|
+| **Al-Bukhari** | « Al-Humaydi nous a rapporté (haddathana)… » |
+| **Al-Humaydi** | « Sufyan nous a rapporté… » |
+| **Sufyan** | « Yahya ibn Sa'id al-Ansari nous a rapporté… » |
+| **Yahya ibn Sa'id** | « Muhammad ibn Ibrahim at-Taymi m'a informé (akhbarani)… » |
+| **Muhammad ibn Ibrahim** | Il a entendu 'Alqama ibn Waqqas al-Laythi dire… |
+| **'Alqama** | « J'ai entendu 'Umar ibn al-Khattab, sur la chaire, dire… » |
+| **'Umar** رضي الله عنه | « J'ai entendu le Messager d'Allah ﷺ dire : » |
 
-> 💡 Aucune autre civilisation n'a développé un système aussi rigoureux de vérification des sources orales.
+Et le **matn** : **« Les actes ne valent que par les intentions, et chacun n'aura que ce qu'il a eu comme intention… »** *(Al-Bukhari 1)*
 
----
-
-## 🌍 Applications Modernes (التطبيقات المعاصرة)
-
-### 📱 Parallèles avec Notre Époque
-
-| Concept Hadith | Application Moderne |
-|----------------|---------------------|
-| **Isnad** | Vérifier la source d'une information |
-| **Thiqa** | Les sources fiables vs les fake news |
-| **Jarh wa Ta'dil** | Fact-checking, vérification des auteurs |
-| **Tadlis** | Manipulation des sources/citations |
-
-### 💡 Leçon pour Aujourd'hui
-
-| ❌ Mauvaise pratique | ✅ Bonne pratique |
-|---------------------|-------------------|
-| Partager un hadith sans vérifier | Vérifier dans les sources authentiques |
-| Faire confiance à tout site internet | Consulter les savants et leurs livres |
-| « J'ai lu quelque part... » | « Rapporté par Bukhari (n°...) » |
+Sept maillons, chacun nommé, chacun disant de qui il tient la parole : c'est cela, un isnad.
 
 ---
 
-## ⚠️ Erreurs Courantes (المحاذير)
+## ✍️ L'écrit dès l'époque du Prophète ﷺ
 
-| # | Erreur | Correction |
-|---|--------|------------|
-| 1️⃣ | Croire que tous les hadiths sont authentiques | Il y a Sahih, Hasan, Da'if, Mawdu' |
-| 2️⃣ | Rejeter tous les hadiths (position Coraniste) | La Sunna est révélation (Wahy) aussi |
-| 3️⃣ | Citer un hadith sans vérifier sa source | Toujours vérifier dans les Kutub as-Sitta |
-| 4️⃣ | Penser que seuls les savants peuvent comprendre | La base est accessible, les détails demandent étude |
+<div class="quote-box">
 
----
+**📜 'Abdullah ibn 'Amr écrivait**
 
-## ❓ Questions Fréquentes
+Abu Hurayra رضي الله عنه a dit : **« Aucun des Compagnons du Prophète ﷺ ne rapporte plus de hadiths que moi, sauf 'Abdullah ibn 'Amr : lui écrivait, et moi je n'écrivais pas. »**
 
-### Q1 : Les hadiths ont-ils été écrits 200 ans après le Prophète ﷺ ?
+*(Al-Bukhari 113)*
 
-> **Réponse** : C'est une idée fausse. L'écriture existait dès l'époque prophétique (Sahifa de 'Abdullah ibn 'Amr). Ce qui s'est passé au 2ème/3ème siècle est la **compilation officielle organisée**, pas le début de l'écriture.
+</div>
 
-### Q2 : Pourquoi l'Isnad est-il si important ?
+<div class="quote-box">
 
-> **Réponse** : Sans Isnad, n'importe qui pourrait inventer un hadith. L'Isnad permet de vérifier chaque maillon jusqu'au Prophète ﷺ.
+**📜 « Écrivez pour Abu Shah »**
 
-### Q3 : Quelle est la différence entre Hadith et Hadith Qudsi ?
+Le jour de la conquête de La Mecque, le Prophète ﷺ fit un sermon. Un homme du Yémen, Abu Shah, se leva : **« Écrivez-le-moi, ô Messager d'Allah ! »** Le Prophète ﷺ dit : **« Écrivez pour Abu Shah. »**
 
-> **Réponse** : Le Hadith Qudsi est une parole dont le sens vient d'Allah mais les mots sont du Prophète ﷺ. Le Coran, lui, est parole d'Allah en sens ET en mots.
+*(Al-Bukhari 2434)*
 
----
+</div>
 
-## 🎯 Action Concrète
+<div class="quote-box">
 
-### 📌 Défi de la Semaine
+**📜 La lettre d'un calife**
 
-1. **Apprenez** les deux parties du hadith : Isnad et Matn
-2. **Identifiez** dans 3 hadiths que vous connaissez : qui est le Sahabi rapporteur ?
-3. **Installez** l'application « Hadith Collection » ou « حديث » pour vérifier les hadiths
+Al-Bukhari rapporte que **'Umar ibn 'Abd al-'Aziz** écrivit à Abu Bakr ibn Hazm : **« Regarde ce qui existe du hadith du Messager d'Allah ﷺ et écris-le, car je crains que la science ne s'efface et que les savants ne disparaissent. »**
 
-### 📝 Invocation de l'Étudiant
+*(Al-Bukhari, Livre de la science, chapitre « Comment la science est enlevée »)*
 
-*Ô Allah, accorde-moi la compréhension des sciences de Ton Prophète ﷺ, et fais-moi parmi ceux qui préservent sa Sunna et la transmettent avec fidélité.*
+</div>
 
 ---
 
-## 📝 Résumé des Points Clés
+## 🛡️ Pourquoi l'isnad ?
 
-| # | Point | Détail |
-|---|-------|--------|
-| 1 | Hadith = 4 types | Qawl, Fi'l, Taqrir, Sifa |
-| 2 | Deux parties | Isnad (chaîne) + Matn (texte) |
-| 3 | L'Isnad est unique | Aucune autre civilisation ne l'a |
-| 4 | Sciences multiples | Mustalah, Rijal, Jarh, 'Ilal... |
-| 5 | Compilation | 2ème-3ème siècle = âge d'or |
+<div class="quote-box">
+
+**📜 Ce que rapporte l'introduction du Sahih de Muslim**
+
+- 'Abdullah ibn al-Mubarak : **« L'isnad fait partie de la religion. Sans l'isnad, n'importe qui dirait n'importe quoi. »**
+- Et il disait : **« Entre nous et les gens, il y a les pattes (al-qawa'im) »**, c'est-à-dire l'isnad.
+- Abu az-Zinad : **« J'ai connu à Médine cent hommes, tous dignes de confiance (ma'mun), dont on ne prenait pas le hadith. On disait : il n'est pas de ce métier. »**
+
+*(Muslim, introduction de son Sahih)*
+
+</div>
+
+**Ce que l'on retient :** la piété ne suffit pas. Pour transmettre le hadith, il faut être fiable **et** précis.
+
+Muslim appuie cette exigence sur le Coran, dans son introduction :
+
+<div class="quote-box">
+
+> **﴿O vous qui avez cru! Si un pervers vous apporte une nouvelle, voyez bien clair [de crainte] que par inadvertance vous ne portiez atteinte à des gens et que vous ne regrettiez par la suite ce que vous avez fait﴾**
+
+[Al-Hujurat : 6]
+
+</div>
 
 ---
 
-## 📚 Sources et Références
+## 📚 Une science aux nombreuses branches
 
-| Ouvrage | Auteur | Utilité |
-|---------|--------|---------|
-| *Muqaddima Ibn as-Salah* | Ibn as-Salah | Référence fondatrice |
-| *Tadrib ar-Rawi* | As-Suyuti | Explication de la Muqaddima |
-| *Nukhbat al-Fikar* | Ibn Hajar | Résumé brillant |
-| *Taysir Mustalah al-Hadith* | Mahmud at-Tahhan | Manuel moderne accessible |
-| *Introduction de Sahih Muslim* | Imam Muslim | Méthodologie des Muhaddithin |
+Au début de sa **Muqaddima**, Ibn as-Salah recense **soixante-cinq « types »** de sciences du hadith, et précise que ce n'est pas la fin du possible : les états des rapporteurs et des textes ne se comptent pas. Puis il ouvre le premier chapitre par : **« Le hadith, chez ses spécialistes, se divise en sahih, hasan et da'if. »**
+
+Ibn Hajar en nomme plusieurs dans la **Nukhbat al-Fikar** :
+
+| Branche | Ce qu'elle étudie |
+|---------|-------------------|
+| **Les rapporteurs** | Leurs générations, naissances, décès, pays, et leur état : fiables, critiqués ou inconnus |
+| **Les défauts cachés ('ilal)** | L'erreur d'un rapporteur, découverte en réunissant les chaînes |
+| **Les hadiths en apparence contraires** | Les concilier quand c'est possible |
+| **L'abrogeant et l'abrogé** | Quand l'un est postérieur à l'autre |
+| **Les mots rares (gharib)** | Expliquer le vocabulaire difficile |
 
 ---
 
-**والله أعلم**
+## 🎯 À toi de jouer
 
-*Qu'Allah nous accorde la science bénéfique et l'action conforme.*
+<div class="scene-box">
 
-**اللَّهُمَّ انْفَعْنَا بِمَا عَلَّمْتَنَا، وَعَلِّمْنَا مَا يَنْفَعُنَا، وَزِدْنَا عِلْمًا**
-`;
+**Exercice :** reprends la chaîne du hadith des intentions ci-dessus.
+
+1. Qui est le **Compagnon** ?
+2. Qui est le **Successeur** ?
+3. Quelle formule 'Umar emploie-t-il pour montrer qu'il a entendu lui-même le Prophète ﷺ ?
+
+</div>
+
+**Réponses :** 1. 'Umar ibn al-Khattab. 2. 'Alqama ibn Waqqas. 3. « J'ai entendu (sami'tu) ».
+
+---
+
+## 📝 Résumé de la leçon
+
+| Point | À retenir | Source |
+|-------|-----------|--------|
+| **Marfu', mawquf, maqtu'** | Selon que la chaîne s'arrête au Prophète ﷺ, à un Compagnon ou à un Successeur | Nukhbat al-Fikar |
+| **Isnad et matn** | Le chemin, puis le texte | Nuzhat an-Nazar |
+| **L'écrit** | 'Abdullah ibn 'Amr écrivait ; « Écrivez pour Abu Shah » | Al-Bukhari 113, 2434 |
+| **La compilation** | La lettre de 'Umar ibn 'Abd al-'Aziz | Al-Bukhari, Livre de la science |
+| **L'isnad** | « Nommez-nous vos hommes » ; « L'isnad fait partie de la religion » | Muslim, introduction |
+
+---
+
+## 💡 Pause et réflexion
+
+<div class="quote-box">
+
+Zayd ibn Thabit رضي الله عنه a entendu le Messager d'Allah ﷺ dire : **« Qu'Allah illumine le visage d'un homme qui a entendu de nous un hadith, l'a retenu jusqu'à le transmettre. Car tel porte un savoir à quelqu'un de plus savant que lui, et tel porte un savoir sans en être lui-même savant. »**
+
+*(Abu Dawud 3660, at-Tirmidhi 2656)*
+
+</div>
+
+---
+
+**Ô Seigneur, augmente ma science !** 📖`;

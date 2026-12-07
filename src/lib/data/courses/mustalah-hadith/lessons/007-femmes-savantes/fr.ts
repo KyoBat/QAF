@@ -4,266 +4,180 @@
  * Contenu en Français
  */
 
-export const content = `# 👩‍🎓 المحدثات من النساء — Les Femmes Savantes du Hadith
+export const content = `# 👩‍🎓 المحدثات من النساء — Les femmes savantes du hadith
 
-> **« مَا أَشْكَلَ عَلَيْنَا أَصْحَابَ رَسُولِ اللَّهِ ﷺ حَدِيثٌ قَطُّ فَسَأَلْنَا عَائِشَةَ إِلَّا وَجَدْنَا عِنْدَهَا مِنْهُ عِلْمًا »**
->
-> « Jamais un hadith ne nous a posé de difficulté, à nous les Compagnons du Messager d'Allah ﷺ, sans que nous trouvions auprès de 'Āisha, en l'interrogeant, une science à son sujet. »
-> — **Abū Mūsā al-Ash'arī** رضي الله عنه [at-Tirmidhī 3883, ṣaḥīḥ]
+<div class="scene-box">
 
----
+**🎬 Masruq se redresse**
 
-## 📖 Introduction (تمهيد)
+Masruq, l'un des grands Successeurs, est à demi allongé chez 'Aisha, la Mère des croyants. Elle lui dit : « Ô Abu 'Aisha, il y a trois choses : celui qui en dit une seule a forgé contre Allah un énorme mensonge. Celui qui prétend que Muhammad ﷺ a vu son Seigneur… »
 
-L'histoire des sciences du hadith est marquée par la contribution **exceptionnelle et continue** des femmes musulmanes. De l'époque des Sahaba jusqu'aux grands siècles de l'Islam, les femmes ont été des **piliers de la transmission** de la Sunna prophétique.
+Masruq raconte : « J'étais allongé ; je me suis assis et j'ai dit : **Ô Mère des croyants, laisse-moi parler, ne me presse pas ! Allah n'a-t-Il pas dit : ﴿il l'a effectivement vu, au clair horizon﴾, et : ﴿Il l'a pourtant vu, lors d'une autre descente﴾ ?** »
 
----
+'Aisha répond :
 
-## 🌟 L'Âge d'Or : Les Épouses du Prophète ﷺ
+> **« Je suis la première de cette communauté à avoir interrogé le Messager d'Allah ﷺ à ce sujet. Il a dit : C'est Gabriel. Je ne l'ai vu sous la forme dans laquelle il a été créé que ces deux fois-là. »**
 
-### 📊 Classement par Nombre de Hadiths
+*(Muslim 177, Al-Bukhari 4855)*
 
-| Rang | Épouse | Hadiths Rapportés | Particularité |
-|------|--------|-------------------|---------------|
-| 1 | **'Aisha bint Abi Bakr** رضي الله عنها | **2210** | Faqiha, plus grande Muhaditha |
-| 2 | **Umm Salama** رضي الله عنها | **378** | Sagesse et précision |
-| 3 | **Maymuna bint al-Harith** رضي الله عنها | 76 | Dernière épouse décédée |
-| 4 | **Hafsa bint 'Umar** رضي الله عنها | 60 | Gardienne du Mushaf |
-| 5 | **Umm Habiba** رضي الله عنها | 65 | Fille d'Abu Sufyan |
+</div>
+
+> **Cette leçon** présente des femmes qui ont transmis, vérifié et enseigné le hadith : 'Aisha d'abord, puis des Compagnes, des Successeures et des savantes des siècles suivants, avec ce qu'en disent les sources.
 
 ---
 
-## 👑 'Aisha رضي الله عنها : La Plus Grande Muhaditha
+## 👑 'Aisha, la référence des Compagnons
 
-### 🔷 Biographie
+<div class="quote-box">
 
-| Élément | Détail |
-|---------|--------|
-| **Nom complet** | 'Aisha bint Abi Bakr as-Siddiq |
-| **Surnom** | أم المؤمنين — Mère des Croyants |
-| **Autre surnom** | الحميراء — La Rousse |
-| **Père** | Abu Bakr as-Siddiq رضي الله عنه |
-| **Décès** | 58 H à Médine |
-| **Hadiths** | 2210 (4ème plus grand transmetteur) |
+Abu Musa al-Ash'ari رضي الله عنه a dit : **« Jamais un hadith ne nous a posé de difficulté, à nous les Compagnons du Messager d'Allah ﷺ, sans que nous trouvions auprès de 'Aisha, en l'interrogeant, une science à son sujet. »**
 
-### 📌 Paroles des Savants sur 'Aisha
+*(at-Tirmidhi 3883)*
 
-| Savant/Sahabi | Citation |
-|---------------|----------|
-| **Abu Musa al-Ash'ari** رضي الله عنه | *« Jamais nous n'avons eu un problème sur un hadith sans que 'Aisha ne nous trouve la solution. »* |
-| **'Urwa ibn az-Zubayr** (son neveu) | *« Je n'ai vu personne plus savant en Fiqh, en médecine et en poésie que 'Aisha. »* |
-| **Az-Zuhri** رحمه الله | *« Si on réunissait le savoir de 'Aisha à celui de toutes les femmes, le savoir de 'Aisha serait supérieur. »* |
-| **Imam adh-Dhahabi** رحمه الله | *« Il n'y a dans l'Umma de Muhammad, et même dans toute l'histoire des femmes, de plus savante qu'elle. »* |
+</div>
 
-### 📊 Domaines d'Excellence de 'Aisha
+### Ce que dit adh-Dhahabi
 
-| Domaine | Contribution |
-|---------|--------------|
-| **Hadith** | 2210 hadiths rapportés |
-| **Fiqh** | Corrections de plusieurs Sahaba |
-| **Tafsir** | Explication du Coran par la pratique |
-| **Médecine** | Connaissances de la médecine arabe |
-| **Poésie** | Connaissance des généalogies |
-| **Éloquence** | Discours célèbres |
+Dans les **Siyar A'lam an-Nubala'**, adh-Dhahabi écrit :
+- **« Le musnad de 'Aisha atteint deux mille deux cent dix hadiths. »** Al-Bukhari et Muslim en ont rapporté ensemble **174** ; al-Bukhari seul **54**, Muslim seul **69** ;
+- **« Je ne connais, dans la communauté de Muhammad ﷺ, et même parmi les femmes en général, aucune femme plus savante qu'elle. »**
 
-### 🔷 Les Corrections de 'Aisha (الاستدراكات)
-
-> **'Aisha رضي الله عنها** a corrigé des hadiths rapportés par des grands Sahaba !
-
-| Sahabi Corrigé | Hadith Corrigé | Correction de 'Aisha |
-|----------------|----------------|----------------------|
-| **Ibn 'Umar** | « Le mort est puni pour les pleurs de sa famille » | « Il ne portait pas le péché des autres » (cf. Coran) |
-| **Abu Hurayra** | « L'enfant illégitime est le pire des trois » | « Le Prophète ﷺ n'a pas dit cela ainsi » |
-| **Ibn 'Abbas** | « Le Prophète a vu son Seigneur » | « Qui dit cela a menti sur Allah » |
-
-*Compilées dans le livre "Al-Ijaba li-Irad ma Istadrakathu 'Aisha 'ala as-Sahaba" par l'Imam az-Zarkashi.*
+Parmi ceux qui ont rapporté d'elle, il cite de nombreux hommes, et aussi des femmes : **'Amra bint 'Abd ar-Rahman**, **Mu'adha al-'Adawiyya**, **Safiyya bint Shayba**, **'Aisha bint Talha**, Hafsa, la fille de son frère 'Abd ar-Rahman, et d'autres.
 
 ---
 
-## 🌟 Autres Sahabiyyat Muhaddithat
+## 🔎 'Aisha vérifie ce qu'on rapporte
 
-### 📊 Tableau des Sahabiyyat
+'Aisha ne se contentait pas de transmettre : elle **vérifiait**. Quand on lui rapportait un hadith, elle le confrontait à ce qu'elle avait elle-même vu et entendu, et au Coran.
 
-| Sahabiyya | Lien avec le Prophète ﷺ | Hadiths | Particularité |
-|-----------|-------------------------|---------|---------------|
-| **Fatima az-Zahra** | Fille du Prophète ﷺ | 18 | Sayyidat Nisa' al-'Alamin |
-| **Asma' bint Abi Bakr** | Sœur de 'Aisha | 58 | Dhat an-Nitaqayn |
-| **Umm 'Atiyya al-Ansariyya** | Compagnonne | 40 | Experte du lavage mortuaire |
-| **Khawla bint Hakim** | Compagnonne | 15 | Pieuse servante |
-| **Umm Hani bint Abi Talib** | Cousine du Prophète | 46 | Isra' et Mi'raj |
+<div class="quote-box">
 
----
+**📜 « Il n'a pas menti, mais il a oublié ou s'est trompé »**
 
-## 📚 Les Muhaddithat à Travers les Siècles
+On rapporte à 'Aisha que Ibn 'Umar dit : « Le mort est châtié à cause des pleurs des vivants. » Elle répond : **« Qu'Allah pardonne à Abu 'Abd ar-Rahman ! Il n'a pas menti, mais il a oublié ou s'est trompé. Le Messager d'Allah ﷺ est passé près d'une femme juive que l'on pleurait, et il a dit : Ils la pleurent, et elle est châtiée dans sa tombe. »**
 
-### 🔷 Siècle 2-3 H : Les Tabi'iyyat
+*(Muslim 932)*
 
-| Savante | Époque | Contribution |
-|---------|--------|--------------|
-| **'Amra bint 'Abd ar-Rahman** | 98 H | Élève de 'Aisha, autorité à Médine |
-| **Hafsa bint Sirin** | 101 H | Sœur de Muhammad ibn Sirin |
-| **Fatima bint al-Mundhir** | 2ème s. | Épouse de Hisham ibn 'Urwa |
+</div>
 
-### 📌 Citation sur 'Amra
+<div class="quote-box">
 
-| Savant | Citation |
-|--------|----------|
-| **Imam az-Zuhri** | *« Va voir 'Amra, car elle a bu à la source de 'Aisha. »* |
+**📜 La 'umra de rajab**
 
-### 🔷 Siècles 4-7 H : L'Âge d'Or des Muhaddithat
+Mujahid et 'Urwa demandent à Ibn 'Umar combien de 'umra le Prophète ﷺ a accomplies. Il répond : « Quatre, dont une en rajab. » Ils entendent 'Aisha dans sa chambre, et 'Urwa l'appelle : « Ô Mère des croyants, n'entends-tu pas ce que dit Abu 'Abd ar-Rahman ? » Elle répond : **« Qu'Allah lui fasse miséricorde ! Le Prophète ﷺ n'a pas accompli une seule 'umra sans qu'il y soit présent, et il n'en a jamais accompli en rajab. »**
 
-| Savante | Décès | Particularité |
-|---------|-------|---------------|
-| **Fatima bint 'Abd ar-Rahman** | 4ème s. | Enseignait à Baghdad |
-| **Shuhda "Fakhira al-Katibin"** | 574 H | « La fierté des scribes », Ijaza universelle |
-| **Khadija bint al-Imam al-Maqdisi** | 7ème s. | Descendante de l'Imam al-Maqdisi |
-| **Zaynab bint al-Kamal** | 740 H | Plus haute chaîne de son temps |
-| **'Aisha bint Muhammad ibn 'Abd al-Hadi** | 816 H | Musnida de Damas |
+*(Al-Bukhari 1776, Muslim 1255)*
 
-### 📌 Citation sur Shuhda
+</div>
 
-| Savant | Citation |
-|--------|----------|
-| **Ibn al-Jawzi** رحمه الله | *« Elle est la fierté des femmes savantes, les étudiants voyageaient de loin pour obtenir son Ijaza. »* |
+<div class="quote-box">
+
+**📜 « Vous nous avez comparées aux ânes et aux chiens ! »**
+
+On évoque devant elle que la prière est interrompue par le chien, l'âne et la femme. Elle dit : **« Vous nous avez comparées aux ânes et aux chiens ! Par Allah, j'ai vu le Prophète ﷺ prier alors que j'étais allongée sur le lit, entre lui et la qibla. »**
+
+*(Al-Bukhari 514)*
+
+</div>
+
+L'imam az-Zarkashi a réuni ces corrections dans un livre : **al-Ijaba li-irad ma istadrakathu 'Aisha 'ala as-Sahaba**.
 
 ---
 
-## 📊 Statistiques Remarquables
+## 🌸 De femme en femme : la chaîne continue
 
-### 🔷 Femmes dans les Chaînes de Hadith
+<div class="quote-box">
 
-| Fait | Détail |
-|------|--------|
-| **Narratrices dans Bukhari** | Des dizaines de femmes citées |
-| **Narratrices dans les Six Livres** | Plus de 100 femmes |
-| **Aucune femme accusée de mensonge** | Fait unique dans le Jarh wa Ta'dil |
-| **Étudiants de 'Aisha** | Plus de 200 rapporteurs directs |
+**📜 Hafsa bint Sirin vérifie auprès d'Umm 'Atiyya**
 
-### 📌 Parole Remarquable
+Hafsa bint Sirin raconte : « Nous empêchions nos jeunes filles de sortir le jour de l'Aïd. Une femme arriva ; elle rapporta, d'après sa sœur, ce que le Prophète ﷺ avait dit à ce sujet. **Quand Umm 'Atiyya arriva, j'allai la voir et je lui demandai : L'as-tu entendu à ce sujet ?** Elle dit : Oui, et elle ne mentionnait presque jamais le Prophète ﷺ sans dire : que mon père lui soit offert en rançon ! Il a dit : **Que sortent les jeunes filles et celles qui restent d'ordinaire à l'abri, ainsi que les femmes en menstrues ; que celles-ci se tiennent à l'écart du lieu de prière ; et qu'elles assistent au bien et à l'invocation des croyants.** »
 
-| Savant | Citation |
-|--------|----------|
-| **Imam adh-Dhahabi** رحمه الله | *« Je ne connais pas dans l'histoire des femmes transmettant le hadith une seule femme accusée de mensonge ou de fabrication. »* |
+*(Al-Bukhari 980)*
 
----
+</div>
 
-## 🔷 Le Système de l'Ijaza
+Hafsa ne se contente pas d'un récit de seconde main : elle remonte à la Compagne qui l'a entendu elle-même. C'est l'esprit de l'isnad.
 
-### 📚 Comment les Femmes Enseignaient
+Elle rapporte aussi d'Umm 'Atiyya ce que le Prophète ﷺ dit aux femmes qui lavaient sa fille défunte : **« Commencez par son côté droit et par les parties lavées aux ablutions. »** *(Al-Bukhari 167)*
 
-| Méthode | Description |
-|---------|-------------|
-| **Sama'** | Lecture en présence (derrière un voile) |
-| **Ijaza** | Autorisation écrite de transmettre |
-| **Kitaba** | Correspondance écrite |
-| **Wijada** | Trouver un manuscrit et le transmettre |
+### Umm ad-Darda', « une juriste »
 
-### 📌 Exemple Concret
+Dans un titre de chapitre de son Sahih, al-Bukhari écrit : **« Umm ad-Darda' s'asseyait dans sa prière comme s'assoit l'homme, et c'était une juriste (faqiha). »** *(Al-Bukhari, Livre de l'appel à la prière, chapitre « La sunna de la position assise dans le tashahhud »)*
 
-> **L'Imam adh-Dhahabi** a rapporté de plus de 100 femmes.
-> **Ibn Hajar al-'Asqalani** a eu pour Shaykha Sitt al-Wuzara' (53 ans d'enseignement).
+### 'Amra bint 'Abd ar-Rahman
+
+Dans la chaîne de Muslim 932 ci-dessus, on lit : Malik, d'après 'Abdullah ibn Abi Bakr, d'après son père, **d'après 'Amra bint 'Abd ar-Rahman**, qui a entendu 'Aisha. Une Successeure transmet la correction de 'Aisha, et c'est par elle que l'imam de Médine la reçoit.
 
 ---
 
-## 🌍 Applications Modernes
+## 📜 Une savante du Ve siècle : Karima al-Marwaziyya
 
-### 💡 Leçons à Retenir
+Adh-Dhahabi la décrit ainsi dans les **Siyar** : **« la shaykha, la savante, la vertueuse, la transmettrice »**, qui avait entendu le **Sahih d'al-Bukhari** et le transmit **de nombreuses fois**, dont une fois lu par **al-Khatib al-Baghdadi** pendant la saison du pèlerinage.
 
-| Leçon | Application |
-|-------|-------------|
-| **La science n'a pas de genre** | Encourager les femmes à étudier le hadith |
-| **L'excellence est possible** | 'Aisha : 4ème plus grand transmetteur |
-| **La fiabilité** | Aucune Muhaditha accusée de mensonge |
-| **L'enseignement** | Les femmes peuvent enseigner aux hommes |
+<div class="scene-box">
 
-### 📊 Initiatives Contemporaines
+Abu al-Ghana'im an-Narsi raconte : « Karima me sortit son exemplaire du Sahih. Je m'assis face à elle, je copiai sept feuillets et je les lus. Je voulais les comparer seul au modèle. Elle me dit : **Non, pas avant que tu les compares avec moi.** Alors je les ai comparés avec elle. »
 
-| Initiative | Lieu |
-|------------|------|
-| **Programmes d'Ijaza pour femmes** | Monde arabe |
-| **Instituts féminins de hadith** | Syrie, Jordanie, Mauritanie |
-| **Plateformes en ligne** | Cours de Mustalah pour femmes |
+*(Adh-Dhahabi, Siyar A'lam an-Nubala')*
+
+</div>
+
+Adh-Dhahabi ajoute que, **quand elle rapportait, elle comparait avec son exemplaire d'origine**, et retient l'an **463** pour sa mort.
 
 ---
 
-## 📜 Les Ouvrages sur les Muhaddithat
+## ⚖️ Le témoignage d'adh-Dhahabi
 
-| Livre | Auteur | Contenu |
-|-------|--------|---------|
-| **Al-Wafi bil-Wafayat** | As-Safadi | Biographies incluant des femmes |
-| **Siyar A'lam an-Nubala'** | Adh-Dhahabi | Nombreuses notices féminines |
-| **Al-Mu'jam al-Mufahras** | Ibn Hajar | Ses Shuyukh dont des femmes |
-| **Al-Muhaddithat** | Dr. Akram Nadwi | Encyclopédie moderne (40+ volumes) |
+<div class="quote-box">
 
-### 📌 Le Travail du Dr. Akram Nadwi
+Dans le **Mizan al-I'tidal**, son grand livre sur les rapporteurs critiqués, adh-Dhahabi ouvre le chapitre des femmes inconnues par cette phrase :
 
-> Le Dr. Akram Nadwi (Oxford) a compilé une encyclopédie de **plus de 8000 femmes savantes** du hadith à travers l'histoire islamique.
+**« Je ne connais, parmi les femmes, aucune qui ait été accusée [de mensonge], ni aucune que les critiques aient abandonnée. »**
 
----
+*(Adh-Dhahabi, Mizan al-I'tidal)*
 
-## ❓ Questions Fréquentes
-
-### Q1 : Pourquoi aucune femme n'a été accusée de mensonge ?
-
-> **Réponse** : La piété, la pudeur et le sérieux des femmes savantes. Elles ne cherchaient pas la célébrité mais le service de la religion.
-
-### Q2 : Une femme peut-elle donner l'Ijaza à un homme ?
-
-> **Réponse** : Absolument. De nombreux grands savants ont reçu l'Ijaza de femmes : adh-Dhahabi, Ibn Hajar, as-Suyuti...
-
-### Q3 : Comment les femmes enseignaient-elles aux hommes ?
-
-> **Réponse** : Généralement derrière un voile, par lecture, ou par correspondance écrite.
-
-### Q4 : Qui est la plus grande Muhaditha de l'histoire ?
-
-> **Réponse** : 'Aisha رضي الله عنها, sans conteste. 2210 hadiths, corrections des Sahaba, référence absolue.
+</div>
 
 ---
 
-## 🎯 Action Concrète
+## 🎯 À toi de jouer
 
-### 📌 Défi de la Semaine
+<div class="scene-box">
 
-1. **Mémoriser** les noms de 5 Muhaddithat célèbres
-2. **Lire** quelques hadiths rapportés par 'Aisha
-3. **Partager** cette leçon avec les femmes de votre entourage
-4. **Rechercher** une école de hadith pour femmes dans votre région
+**Exercice :** voici la chaîne de Muslim 932 : *Qutayba ibn Sa'id, d'après Malik ibn Anas, d'après 'Abdullah ibn Abi Bakr, d'après son père, d'après 'Amra bint 'Abd ar-Rahman, qui a entendu 'Aisha.*
 
-### 📝 Invocation
+1. Combien de femmes y a-t-il dans cette chaîne ?
+2. Laquelle est une Compagne ? Laquelle est une Successeure ?
 
-*Ô Allah, récompense les femmes savantes qui ont préservé la Sunna, et accorde à nos sœurs de suivre leur exemple.*
+</div>
 
-**اللَّهُمَّ اجْزِ النِّسَاءَ الْعَالِمَاتِ اللَّاتِي حَفِظْنَ السُّنَّةَ وَارْزُقْ أَخَوَاتِنَا أَنْ يَسِرْنَ عَلَى نَهْجِهِنَّ**
+**Réponses :** 1. Deux. 2. 'Aisha est une Compagne ; 'Amra bint 'Abd ar-Rahman est une Successeure.
 
 ---
 
-## 📝 Résumé des Points Clés
+## 📝 Résumé de la leçon
 
-| # | Point | Détail |
-|---|-------|--------|
-| 1 | **'Aisha رضي الله عنها** | 2210 hadiths, plus grande autorité |
-| 2 | **Aucune menteuse** | Fait unique dans le Jarh wa Ta'dil |
-| 3 | **Shuyukh de grands savants** | Dhahabi, Ibn Hajar eurent des Shaykhat |
-| 4 | **Contribution continue** | De l'époque prophétique à nos jours |
-| 5 | **Modèle à suivre** | Pour les femmes musulmanes d'aujourd'hui |
-
----
-
-## 📚 Sources et Références
-
-| Ouvrage | Auteur | Utilité |
-|---------|--------|---------|
-| *Al-Ijaba* | Az-Zarkashi | Corrections de 'Aisha |
-| *Siyar A'lam an-Nubala'* | Adh-Dhahabi | Biographies des savantes |
-| *Al-Muhaddithat* | Akram Nadwi | Encyclopédie moderne |
-| *Tabaqat Ibn Sa'd* | Ibn Sa'd | Biographies des Sahabiyyat |
+| Point | À retenir | Source |
+|-------|-----------|--------|
+| **'Aisha, référence** | Les Compagnons la consultaient | At-Tirmidhi 3883 |
+| **Son musnad** | 2 210 hadiths | Siyar A'lam an-Nubala' |
+| **Elle vérifiait** | Ibn 'Umar, la 'umra de rajab, la prière | Muslim 932 ; Al-Bukhari 1776, 514 |
+| **De femme en femme** | Hafsa bint Sirin, Umm 'Atiyya, 'Amra | Al-Bukhari 980, 167 ; Muslim 932 |
+| **Karima al-Marwaziyya** | Elle a transmis le Sahih d'al-Bukhari, en exigeant la comparaison | Siyar A'lam an-Nubala' |
+| **Aucune accusée de mensonge** | Le constat d'adh-Dhahabi | Mizan al-I'tidal |
 
 ---
 
-**والله أعلم**
+## 💡 Pause et réflexion
 
-*Les femmes sont les gardiennes invisibles de la Sunna, qu'Allah les récompense.*
+<div class="quote-box">
 
-**رضي الله عن أمهات المؤمنين وعن الصحابيات والتابعيات ومن تبعهن بإحسان إلى يوم الدين**
-`;
+> **﴿Et gardez dans vos mémoires ce qui, dans vos foyers, est récité des versets d'Allah et de la sagesse. Allah est Doux et Parfaitement Connaisseur﴾**
+
+[Al-Ahzab : 34]
+
+</div>
+
+---
+
+**Ô Seigneur, augmente ma science !** 📖`;
