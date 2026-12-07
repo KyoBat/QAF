@@ -203,6 +203,7 @@ const content = `
 
 ## 💭 Réflexion
 
+> **﴿ وَإِذَا سَأَلَكَ عِبَادِي عَنِّي فَإِنِّي قَرِيبٌ ۖ أُجِيبُ دَعْوَةَ الدَّاعِ إِذَا دَعَانِ ﴾**
 > *« Et quand Mes serviteurs t'interrogent sur Moi, Je suis proche. Je réponds à l'appel de celui qui invoque quand il M'invoque. »*
 
 — Coran [2:186]

@@ -176,6 +176,7 @@ const content = `
 
 ## 💭 Réflexion
 
+> **﴿ يَا بُنَيَّ لَا تُشْرِكْ بِاللَّهِ ۖ إِنَّ الشِّرْكَ لَظُلْمٌ عَظِيمٌ ﴾**
 > *« Ô mon fils, n'associe rien à Allah : l'association est vraiment une injustice énorme. » (Luqmân : 13)*
 
 ---

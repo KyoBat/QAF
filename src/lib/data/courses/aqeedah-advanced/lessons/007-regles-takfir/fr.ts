@@ -152,6 +152,7 @@ const content = `
 
 ## 💭 Réflexion
 
+> **﴿ فَتَبَيَّنُوا وَلَا تَقُولُوا لِمَنْ أَلْقَىٰ إِلَيْكُمُ السَّلَامَ لَسْتَ مُؤْمِنًا ﴾**
 > *« Vérifiez, et ne dites pas à quiconque vous adresse le salut : "Tu n'es pas croyant". » (An-Nisâ' : 94)*
 
 ---

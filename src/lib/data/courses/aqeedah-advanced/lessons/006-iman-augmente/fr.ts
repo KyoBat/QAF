@@ -171,6 +171,7 @@ const content = `
 
 ## 💭 Réflexion
 
+> **﴿ هُوَ الَّذِي أَنزَلَ السَّكِينَةَ فِي قُلُوبِ الْمُؤْمِنِينَ لِيَزْدَادُوا إِيمَانًا مَّعَ إِيمَانِهِمْ ﴾**
 > *« C'est Lui qui a fait descendre la quiétude dans les cœurs des croyants afin qu'ils ajoutent une foi à leur foi. » (Al-Fath : 4)*
 
 ---

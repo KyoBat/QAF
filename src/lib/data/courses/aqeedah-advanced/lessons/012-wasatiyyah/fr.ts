@@ -159,6 +159,7 @@ D'après Ibn Taymiyya (Al-'Aqîda al-Wâsitiyya) :
 
 ## 💭 Réflexion
 
+> **﴿ وَكَذَٰلِكَ جَعَلْنَاكُمْ أُمَّةً وَسَطًا لِّتَكُونُوا شُهَدَاءَ عَلَى النَّاسِ ﴾**
 > *« Nous avons fait de vous une communauté du juste milieu, afin que vous soyez témoins pour les gens. »*
 
 — Coran [2:143]

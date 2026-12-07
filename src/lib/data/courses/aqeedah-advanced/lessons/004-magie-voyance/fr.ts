@@ -148,6 +148,7 @@ const content = `
 
 ## 💭 Réflexion
 
+> **﴿ وَمَا هُم بِضَارِّينَ بِهِ مِنْ أَحَدٍ إِلَّا بِإِذْنِ اللَّهِ ﴾**
 > *« Ils ne sont capables de nuire à personne qu'avec la permission d'Allah. » (Al-Baqarah : 102)*
 
 ---
