@@ -122,19 +122,6 @@ const content = `
 
 ---
 
-## 📌 Story of the Salaf: Al-Fudayl ibn 'Iyad
-
-Adh-Dhahabi reports in **Siyar A'lam an-Nubala'** that **Al-Fudayl ibn 'Iyad** was a highwayman. One night, as he was climbing a wall, he heard someone reciting:
-
-> **﴿ أَلَمْ يَأْنِ لِلَّذِينَ آمَنُوا أَن تَخْشَعَ قُلُوبُهُمْ لِذِكْرِ اللَّهِ ﴾** [Al-Hadid: 16]
-> *"Has the time not come for those who have believed that their hearts should become humbly submissive at the remembrance of Allah?"*
-
-He said: **"Yes, O Lord, the time has come!"**, and repented. He became one of the great ascetics and scholars.
-
-**The lesson**: ﴿ إِنَّ اللَّهَ يَغْفِرُ الذُّنُوبَ جَمِيعًا ﴾ (Az-Zumar: 53).
-
----
-
 ## 🎯 Contemporary Practical Cases
 
 ### Case 1: Doubting the existence of Allah
@@ -183,7 +170,6 @@ Remember:
 | The Qur'an | — |
 | Sahih al-Bukhari, Sahih Muslim | — |
 | Jami' at-Tirmidhi | — |
-| Siyar A'lam an-Nubala' | Adh-Dhahabi |
 
 ---
 

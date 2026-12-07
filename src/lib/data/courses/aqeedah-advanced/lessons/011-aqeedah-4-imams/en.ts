@@ -29,12 +29,6 @@ At-Tahawi wrote his creed "according to the doctrine of the jurists Abu Hanifa, 
 
 ## 📖 Imam Malik (93-179 AH)
 
-### On the foundations of creed
-
-| Matter | His statement |
-|--------|---------------|
-| **Al-Istiwa'** | "Istiwa' is not unknown, the how is not conceivable, believing in it is obligatory and asking about it is an innovation" (reported by al-Lalika'i, Sharh Usul I'tiqad Ahl as-Sunna) |
-
 ### His method
 
 - Holding to the practice of the people of Medina: "the matter agreed upon among us", a formula that recurs throughout Al-Muwatta'
@@ -42,12 +36,6 @@ At-Tahawi wrote his creed "according to the doctrine of the jurists Abu Hanifa, 
 ---
 
 ## 📖 Imam Ash-Shafi'i (150-204 AH)
-
-### On the foundations of creed
-
-| Matter | His statement |
-|--------|---------------|
-| **The Attributes** | "I believe in Allah and in what has come from Allah as Allah intended, and I believe in the Messenger of Allah and in what has come from the Messenger of Allah as the Messenger of Allah intended" (reported by Ibn Qudama, Lum'at al-I'tiqad) |
 
 ### His works
 
@@ -156,8 +144,6 @@ At-Tahawi wrote his creed "according to the doctrine of the jurists Abu Hanifa, 
 | The Qur'an | — |
 | Sahih al-Bukhari, Sahih Muslim | — |
 | Al-'Aqida at-Tahawiyya | At-Tahawi |
-| Sharh Usul I'tiqad Ahl as-Sunna | Al-Lalika'i |
-| Lum'at al-I'tiqad | Ibn Qudama |
 | Usul as-Sunna | Ahmad ibn Hanbal |
 | Siyar A'lam an-Nubala' | Adh-Dhahabi |
 

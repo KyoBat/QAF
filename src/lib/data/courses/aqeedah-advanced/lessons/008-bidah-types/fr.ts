@@ -53,12 +53,6 @@ const content = `
 | « Quiconque fait un acte non conforme à notre affaire, il sera rejeté » (Muslim 1718) | L'innovation est rejetée |
 | « Gardez-vous des choses nouvelles, car toute chose nouvelle est innovation, et toute innovation est égarement » (Abu Dawud 4607) | Tout ce qui est nouveau en religion est innovation |
 
-### Chez les Salaf
-
-| Savant | Parole |
-|--------|--------|
-| **Mâlik** | « Celui qui innove en Islam une innovation qu'il voit bonne prétend que Muhammad ﷺ a trahi le message », car Allah dit : ﴿ الْيَوْمَ أَكْمَلْتُ لَكُمْ دِينَكُمْ ﴾ (rapporté par Ash-Shâtibî, Al-I'tisâm) |
-
 ---
 
 ## 🎯 Cas Contemporains

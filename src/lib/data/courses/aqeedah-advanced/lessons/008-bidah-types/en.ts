@@ -53,12 +53,6 @@ const content = `
 | "Whoever does a deed that is not in accordance with our affair, it will be rejected" (Muslim 1718) | Innovation is rejected |
 | "Beware of newly invented matters, for every newly invented matter is an innovation, and every innovation is misguidance" (Abu Dawud 4607) | Everything new in religion is innovation |
 
-### Among the Salaf
-
-| Scholar | Statement |
-|---------|-----------|
-| **Malik** | "Whoever introduces into Islam an innovation he considers good claims that Muhammad ﷺ betrayed the message", for Allah says: ﴿ الْيَوْمَ أَكْمَلْتُ لَكُمْ دِينَكُمْ ﴾ (reported by Ash-Shatibi, Al-I'tisam) |
-
 ---
 
 ## 🎯 Contemporary Cases

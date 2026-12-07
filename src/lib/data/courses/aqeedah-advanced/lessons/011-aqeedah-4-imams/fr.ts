@@ -1,7 +1,7 @@
 /**
  * Leçon 011: La Croyance des Quatre Imams — Consensus et Méthode
  * عقيدة الأئمة الأربعة — الاتفاق والمنهج
- * Version vérifiée (sources : Coran, Bukhari, Muslim ; Al-'Aqîda at-Tahâwiyya ; Sharh Usûl I'tiqâd Ahl as-Sunna ; Lum'at al-I'tiqâd ; Usûl as-Sunna)
+ * Version vérifiée (sources : Coran, Bukhari, Muslim ; Al-'Aqîda at-Tahâwiyya ; Usûl as-Sunna)
  */
 
 const content = `
@@ -29,12 +29,6 @@ At-Tahâwî a rédigé sa profession de foi « selon la doctrine des juristes Ab
 
 ## 📖 L'Imam Mâlik (93-179 H)
 
-### Dans les fondements de la croyance
-
-| Question | Sa parole |
-|----------|-----------|
-| **L'Istiwâ'** | « L'istiwâ' n'est pas inconnu, le comment n'est pas concevable, y croire est obligatoire et questionner à son sujet est une innovation » (rapporté par al-Lâlikâ'î, Sharh Usûl I'tiqâd Ahl as-Sunna) |
-
 ### Sa méthode
 
 - S'attacher à la pratique des gens de Médine : « la chose sur laquelle on s'accorde chez nous », formule qui revient tout au long d'Al-Muwatta'
@@ -42,12 +36,6 @@ At-Tahâwî a rédigé sa profession de foi « selon la doctrine des juristes Ab
 ---
 
 ## 📖 L'Imam Ash-Shâfi'î (150-204 H)
-
-### Dans les fondements de la croyance
-
-| Question | Sa parole |
-|----------|-----------|
-| **Les Attributs** | « J'ai cru en Allah et en ce qui vient d'Allah selon ce qu'Allah a voulu, et j'ai cru au Messager d'Allah et en ce qui vient du Messager d'Allah selon ce que le Messager d'Allah a voulu » (rapporté par Ibn Qudâma, Lum'at al-I'tiqâd) |
 
 ### Ses ouvrages
 
@@ -156,8 +144,6 @@ At-Tahâwî a rédigé sa profession de foi « selon la doctrine des juristes Ab
 | Le Coran | — |
 | Sahîh al-Bukhârî, Sahîh Muslim | — |
 | Al-'Aqîda at-Tahâwiyya | At-Tahâwî |
-| Sharh Usûl I'tiqâd Ahl as-Sunna | Al-Lâlikâ'î |
-| Lum'at al-I'tiqâd | Ibn Qudâmah |
 | Usûl as-Sunna | Ahmad ibn Hanbal |
 | Siyar A'lâm an-Nubalâ' | Adh-Dhahabî |
 

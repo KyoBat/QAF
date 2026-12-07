@@ -1,7 +1,7 @@
 /**
  * Leçon 003: La Mécréance et l'Apostasie — Règles
  * الكفر والردة — أحكام وضوابط
- * Version vérifiée (sources : Coran, Bukhari, Muslim, Tirmidhi ; Siyar A'lâm an-Nubalâ')
+ * Version vérifiée (sources : Coran, Bukhari, Muslim, Tirmidhi)
  */
 
 const content = `
@@ -122,19 +122,6 @@ const content = `
 
 ---
 
-## 📌 Récit des Salaf : L'histoire d'Al-Fudayl ibn 'Iyâd
-
-Adh-Dhahabi rapporte dans **Siyar A'lâm an-Nubalâ'** qu'**Al-Fudayl ibn 'Iyâd** était un brigand qui coupait la route. Une nuit, alors qu'il escaladait un mur, il entendit quelqu'un réciter :
-
-> **﴿ أَلَمْ يَأْنِ لِلَّذِينَ آمَنُوا أَن تَخْشَعَ قُلُوبُهُمْ لِذِكْرِ اللَّهِ ﴾** [Al-Hadîd : 16]
-> *« Le moment n'est-il pas venu pour ceux qui ont cru, que leurs cœurs s'humilient à l'évocation d'Allah ? »*
-
-Il dit : **« Si, ô Seigneur, le moment est venu ! »**, et se repentit. Il devint l'un des grands ascètes et savants.
-
-**La leçon à retenir** : ﴿ إِنَّ اللَّهَ يَغْفِرُ الذُّنُوبَ جَمِيعًا ﴾ (Az-Zumar : 53).
-
----
-
 ## 🎯 Cas pratiques contemporains
 
 ### Cas 1 : Le doute sur l'existence d'Allah
@@ -183,7 +170,6 @@ Rappelle-toi :
 | Le Coran | — |
 | Sahîh al-Bukhârî, Sahîh Muslim | — |
 | Jâmi' at-Tirmidhî | — |
-| Siyar A'lâm an-Nubalâ' | Adh-Dhahabi |
 
 ---
 
