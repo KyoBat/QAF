@@ -1,174 +1,174 @@
 /**
- * Fiqh - Lesson 005: Ritual Bath (Ghusl)
- * English Content - Standardized Format
+ * Fiqh Course - Lesson 005: Al-Ghusl (The Ritual Bath)
+ * English content - aligned on the verified French version (sources: Qur'an, Bukhari, Muslim, Muwatta)
  */
 
-export const content = `# 📜 Ritual Bath (Ghusl) — Major Purification
+export const content = `# 📜 الغُسْلُ — The Ritual Bath (Al-Ghusl)
 
-> *"Purification is the key to prayer, and Ghusl removes major ritual impurity, opening the doors of worship."*
-
----
-
-## 📜 Foundational Texts
-
-### The Quran
-
-> **﴿ And if you are in a state of janabah, then purify yourselves ﴾**
-> — Al-Ma'idah: 6
-
-> **﴿ They ask you about menstruation. Say, "It is harm, so keep away from women during menstruation. And do not approach them until they are pure" ﴾**
-> — Al-Baqarah: 222
-
-### The Prophetic Tradition
-
-> The Prophet ﷺ said:
-> **"Water (Ghusl) is only from water (semen)."**
-> — Sahih Muslim
-
-> The Prophet ﷺ said:
-> **"If he sits between her four parts and strives (has intercourse), then Ghusl is obligatory."**
-> — Agreed upon
+> *"And if you are in a state of janabah, then purify yourselves."* — [Al-Ma'ida: 6]
 
 ---
 
-## 🎓 Scholars' Statements
+## 📜 Foundational Texts (النصوص الأساسية)
 
-> **Aisha** (may Allah be pleased with her) described the Prophet's Ghusl:
-> *"He would begin by washing his hands, then pour water over his private part with his left hand, then perform Wudu like for prayer, then take water and run his fingers through his hair to the roots, then pour three handfuls over his head, then pour water over his entire body."*
-> — Agreed upon
+### The Qur'an
+
+> **﴿ وَإِنْ كُنْتُمْ جُنُبًا فَاطَّهَّرُوا ﴾**
+> *"And if you are in a state of janabah, then purify yourselves."*
+> — Al-Ma'ida: 6
+
+> **﴿ وَلَا جُنُبًا إِلَّا عَابِرِي سَبِيلٍ حَتَّىٰ تَغْتَسِلُوا ﴾**
+> *"or in a state of janabah, except those passing through [a place of prayer], until you have washed [your whole body]."*
+> — An-Nisa: 43
+
+### The Sunnah
+
+> عَنْ **عَائِشَةَ** رَضِيَ اللهُ عَنْهَا قَالَتْ:
+> **« كَانَ رَسُولُ اللهِ ﷺ إِذَا اغْتَسَلَ مِنَ الْجَنَابَةِ يَبْدَأُ فَيَغْسِلُ يَدَيْهِ، ثُمَّ يُفْرِغُ بِيَمِينِهِ عَلَى شِمَالِهِ فَيَغْسِلُ فَرْجَهُ، ثُمَّ يَتَوَضَّأُ وُضُوءَهُ لِلصَّلَاةِ، ثُمَّ يَأْخُذُ الْمَاءَ فَيُدْخِلُ أَصَابِعَهُ فِي أُصُولِ الشَّعَرِ، حَتَّى إِذَا رَأَى أَنْ قَدِ اسْتَبْرَأَ حَفَنَ عَلَى رَأْسِهِ ثَلَاثَ حَفَنَاتٍ، ثُمَّ أَفَاضَ عَلَى سَائِرِ جَسَدِهِ، ثُمَّ غَسَلَ رِجْلَيْهِ »**
+> *"When the Messenger of Allah ﷺ bathed from janabah, he would begin by washing his hands, then pour water with his right hand onto his left and wash his private parts; then he would perform ablution as for prayer. Then he would take water and run his fingers into the roots of his hair; when he saw that the water had reached them, he poured three handfuls over his head, then poured water over the rest of his body, and finally washed his feet."*
+> — Al-Bukhari (248), Muslim (316)
+
+> عَنْ **أَبِي هُرَيْرَةَ** رَضِيَ اللهُ عَنْهُ أَنَّ النَّبِيَّ ﷺ قَالَ:
+> **« إِذَا جَلَسَ بَيْنَ شُعَبِهَا الْأَرْبَعِ ثُمَّ جَهَدَهَا فَقَدْ وَجَبَ الْغُسْلُ »**
+> *"When he sits between her four limbs and then has intercourse with her, the bath becomes obligatory."*
+> — Al-Bukhari (291), Muslim (348); Muslim adds: "even if he does not ejaculate"
+
+> عَنْ **أُمِّ سَلَمَةَ** رَضِيَ اللهُ عَنْهَا: جَاءَتْ أُمُّ سُلَيْمٍ إِلَى رَسُولِ اللهِ ﷺ فَقَالَتْ: يَا رَسُولَ اللهِ، إِنَّ اللهَ لَا يَسْتَحْيِي مِنَ الْحَقِّ، هَلْ عَلَى الْمَرْأَةِ مِنْ غُسْلٍ إِذَا هِيَ احْتَلَمَتْ؟ فَقَالَ رَسُولُ اللهِ ﷺ:
+> **« نَعَمْ، إِذَا رَأَتِ الْمَاءَ »**
+> *Umm Sulaym asked: "O Messenger of Allah, Allah is not shy of the truth: must a woman bathe when she has a wet dream?" He replied: "Yes, if she sees the fluid."*
+> — Al-Bukhari (282), Muslim (313)
 
 ---
 
-## 🔍 Linguistic Analysis
+## 🔍 Linguistic Analysis (التحليل اللغوي)
 
 ### Vocabulary Table
 
-| Term | Root | Definition |
-|------|------|------------|
-| **Ghusl** | gh-s-l | Washing the entire body with water |
-| **Janabah** | j-n-b | Major ritual impurity from intercourse or emission |
-| **Hayd** | h-y-d | Menstruation |
-| **Nifas** | n-f-s | Postpartum bleeding |
+| Arabic Term | Transliteration | Root | Technical Definition |
+|-------------|------------------|--------|---------------------|
+| **غُسْل** | Ghusl | غ-س-ل | Washing the whole body to lift the major impurity |
+| **جَنَابَة** | Janabah | ج-ن-ب | State of major impurity that requires the bath |
+| **جُنُب** | Junub | ج-ن-ب | A person in a state of janabah |
+| **حَيْض** | Hayd | ح-ي-ض | Menstruation |
+| **نِفَاس** | Nifas | ن-ف-س | Bleeding that follows childbirth |
+| **إِفَاضَة** | Ifada | ف-ي-ض | Pouring water over the body |
 
 ---
 
-## 📚 Detailed Explanation
+## 📚 Detailed Explanation (الشرح المفصل)
 
 ### 🔷 Definition of Ghusl
 
-**Linguistically:** Washing the entire body with water.
+**Linguistically:** washing.
 
-**Legally (Shari'ah):** Washing the entire body with pure water, with intention (Niyyah) to remove major ritual impurity (Hadath Akbar).
+**In the Shari'ah:** pouring water over the whole body with the intention of lifting the major impurity.
 
-### 🔷 When is Ghusl Obligatory?
+### 🔷 What makes the bath obligatory
 
-| Cause | Details |
-|-------|---------|
-| **Emission of Semen** | With pleasure, awake or asleep (wet dream) |
-| **Sexual Intercourse** | Mere penetration requires Ghusl, even without emission |
-| **End of Menstruation** | After seeing sign of purity |
-| **End of Postpartum Bleeding** | When bleeding stops or after 40 days |
-| **Death** | Obligatory to wash the deceased Muslim |
-| **Entering Islam** | Obligatory or highly recommended for new converts |
+| Cause | Proof |
+|-------|--------|
+| **Marital intercourse, even without ejaculation** | "When he sits between her four limbs and then has intercourse with her, the bath becomes obligatory" (Al-Bukhari 291, Muslim 348); 'Umar, 'Uthman and 'Aisha used to say: "When the circumcised part touches the circumcised part, the bath is obligatory" (Al-Muwatta' 2, 71) |
+| **Emission of semen, including in sleep** | "Yes, if she sees the fluid" (Al-Bukhari 282, Muslim 313) |
+| **The end of menstruation** | "When it ends, wash the blood from yourself and pray" (Al-Bukhari 228); "leave the prayer for the length of your usual days, then bathe and pray" (Al-Bukhari 325) |
+| **Death** | The Prophet ﷺ said to the women washing his daughter: "Wash her three or five times, or more if you see fit, with water and lote leaves" (Al-Bukhari 1253); the martyrs of Uhud were buried in their blood and were not washed (Al-Bukhari 1343) |
 
-### 🔷 Pillars (Obligatory Acts) of Ghusl
+> 🟡 **What Malik said:** whoever finds a trace of a wet dream on his garment without knowing when it happened bathes and repeats the prayers performed since his last sleep, as 'Umar did (Al-Muwatta' 2, 83).
 
-1. **Intention (Niyyah):** To intend purification from major impurity
-2. **Generalizing Water:** Water must reach every part of the body, including scalp and hidden areas
+### 🔷 The Prophet's ﷺ bath
 
-> **Note:** Many scholars consider rinsing the mouth (Madmadah) and nose (Istinshaq) obligatory in Ghusl.
+According to the hadith of 'Aisha (Al-Bukhari 248, Muslim 316):
 
-### 🔷 Recommended Acts (Sunan) of Ghusl
+1. **Washing the hands**
+2. **Washing the private parts**, pouring water from the right hand onto the left
+3. **Performing ablution** as for prayer
+4. **Running water** into the roots of the hair with the fingers
+5. **Pouring three handfuls of water** over the head
+6. **Pouring water** over the rest of the body
+7. **Washing the feet**
 
-1. Saying "Bismillah"
-2. Washing hands three times at the beginning
-3. Washing private parts and removing impurity
-4. Performing complete Wudu before washing the body
-5. Pouring water over the head three times
-6. Starting with the right side, then the left
-7. Rubbing the body (Dalk) to ensure water reaches everywhere
+> Maymuna describes the same bath: he rinsed his mouth and nose, washed his face and arms, poured water over his head and then over his body, then moved aside and washed his feet (Al-Bukhari 274).
 
-### 🔷 Description of the Prophet's Ghusl
+### 🔷 Practical points drawn from the texts
 
-1. **Intention:** Intend to remove major impurity
-2. **Bismillah:** Say "In the name of Allah"
-3. **Wash Hands:** Three times
-4. **Wash Private Parts:** Remove any impurity
-5. **Perform Wudu:** Complete ablution (may delay feet)
-6. **Wash Head:** Three times, reaching the roots
-7. **Wash Body:** Right side first, then left
-8. **Wash Feet:** If not done during Wudu
-
-### 🔷 Types of Ghusl
-
-| Type | Description | Validity |
-|------|-------------|----------|
-| **Sufficient (Mujzi')** | Intention + washing entire body | ✅ Valid |
-| **Complete (Kamil)** | Following Prophet's method exactly | ✅ Valid & Rewarded |
+| Point | Proof |
+|-------|--------|
+| **Braids need not be undone** | Umm Salama: "I braid my hair tightly; must I undo it for the bath of janabah?" — "No, it is enough for you to pour three handfuls of water over your head, then pour water over yourself: you are then purified" (Muslim 330) |
+| **The bath suffices for prayer** | Salim saw his father Ibn 'Umar bathe and then perform ablution: "Does the bath not suffice you?" — "It does, but sometimes I touch my private part, so I perform ablution" (Al-Muwatta' 2, 62) |
+| **The amount of water** | He bathed with a sa' up to five mudds (Al-Bukhari 201) |
+| **Starting with the right** | Al-Bukhari (168) |
+| **After menstruation, a scented cloth** | "Take a piece of cloth perfumed with musk and purify yourself with it" (Al-Bukhari 314, Muslim 332) |
 
 ---
 
-## ⚖️ Schools' Perspectives
+## ⚖️ Points drawn from the texts
 
-| Issue | 🟡 Maliki | 🟢 Hanafi | 🔵 Shafi'i | 🟣 Hanbali |
-|-------|-----------|-----------|------------|------------|
-| **Mouth/nose rinsing** | Sunnah | Obligatory | Sunnah | Obligatory |
-| **Rubbing the body** | Obligatory | Sunnah | Sunnah | Sunnah |
-| **Intention** | Obligatory | Obligatory | Obligatory | Obligatory |
-
----
-
-## 🌍 Contemporary Applications
-
-| Situation | Ruling |
-|-----------|--------|
-| 🚿 **Shower for Ghusl** | Valid if water reaches entire body |
-| 🏊 **Swimming pool** | Valid if intention is made |
-| 💇 **Braided hair** | Must ensure water reaches roots |
-| 🦻 **Piercings/jewelry** | Must ensure water reaches skin |
+1. **Marital intercourse requires the bath,** even without ejaculation — Muslim (348).
+2. **The woman also bathes** after a wet dream if she sees the fluid — Al-Bukhari (282).
+3. **The Prophet's bath** begins with ablution and ends with the feet — Al-Bukhari (248), Muslim (316).
+4. **The believer in janabah is not impure** — Al-Bukhari (283).
 
 ---
 
-## ⚠️ Common Mistakes
+## 📌 Practical Cases
 
-| ❌ Mistake | ✅ Correction |
-|-----------|--------------|
-| Not making intention | Intention is obligatory |
-| Not reaching hair roots | Water must reach roots |
-| Forgetting hidden areas | Must wash armpits, navel, between toes |
-| Thinking only intercourse requires Ghusl | Emission of semen also requires it |
+### 💇‍♀️ Case 1: Braided hair
 
----
+> **Situation**: A sister wears tight braids. Must she undo them for the bath of janabah?
 
-## ❓ Frequently Asked Questions
+<details>
+<summary>📜 See the answer</summary>
 
-**Q1: Is Wudu required after Ghusl?**
-> If Ghusl is performed correctly with intention, it replaces Wudu. No separate Wudu needed.
+Umm Salama asked the question; the Prophet ﷺ answered: **"No, it is enough for you to pour three handfuls of water over your head, then pour water over yourself: you are then purified."** — Muslim (330)
 
-**Q2: Can I pray multiple prayers with one Ghusl?**
-> Yes, as long as you don't break your purity.
-
-**Q3: Is it required to wash hair for every Ghusl?**
-> Yes, water must reach the roots of the hair.
+</details>
 
 ---
 
-## 🎯 Practical Action
+### 🌙 Case 2: A trace found in the morning
 
-**This week, commit to:**
+> **Situation**: On waking, you find on your garment a trace of a wet dream you do not remember.
 
-1. **Learn** the complete method of Ghusl
-2. **Ensure** water reaches all body parts
-3. **Start** with Wudu before washing the body
-4. **Remember** the intention before starting
+<details>
+<summary>📜 See the answer</summary>
 
----
+"Yes, if she sees the fluid" (Al-Bukhari 282): it is the fluid that counts. 🟡 Malik: one bathes and repeats the prayers performed since the last sleep, as 'Umar did (Al-Muwatta' 2, 83).
 
-## 📝 Closing Reminder
-
-> *The Prophet ﷺ said: "Purification is half of faith."* — Sahih Muslim
+</details>
 
 ---
 
-**And Allah knows best**
+### 🚿 Case 3: Repeating ablution after the bath?
+
+> **Situation**: You have just taken the complete bath. Must you perform ablution again to pray?
+
+<details>
+<summary>📜 See the answer</summary>
+
+The Prophet's bath contains the ablution (Al-Bukhari 248). Ibn 'Umar only performed ablution after the bath if he had touched his private part: "Does the bath not suffice you?" — "It does" (Al-Muwatta' 2, 62).
+
+</details>
+
+---
+
+## ❓ Self-assessment questions
+
+1. Name two causes that make the bath obligatory, with their proof.
+2. Describe the Prophet's ﷺ bath according to 'Aisha.
+3. Must a woman undo her braids for the bath of janabah?
+4. What did 'Umar say about the circumcised part touching the circumcised part?
+
+---
+
+## 📝 Lesson summary
+
+- The bath is obligatory after marital intercourse, emission of semen, the end of menstruation, and for the deceased.
+- The Prophet's bath: hands, private parts, ablution, head, body, feet.
+- A woman does not have to undo her braids (Muslim 330).
+
+---
+
+## 📝 Closing Invocation
+
+> **﴿ إِنَّ اللَّهَ يُحِبُّ التَّوَّابِينَ وَيُحِبُّ الْمُتَطَهِّرِينَ ﴾**
+> *"Indeed, Allah loves those who are constantly repentant and loves those who purify themselves."* — [Al-Baqara: 222]
 `;

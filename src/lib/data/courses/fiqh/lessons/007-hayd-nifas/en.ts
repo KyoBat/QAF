@@ -1,229 +1,186 @@
 /**
- * Fiqh - Lesson 007: Menstruation and Postpartum Bleeding
- * English Content - Standardized Format
+ * Fiqh - Lesson 007: Menstruation and Postnatal Bleeding
+ * English content - aligned on the verified French version (sources: Qur'an, Bukhari, Muslim, Muwatta)
  */
 
-export const content = `# 📜 Menstruation (Hayd) and Postpartum Bleeding (Nifas)
+export const content = `# 📜 الحَيْضُ وَالنِّفَاسُ — Menstruation and Postnatal Bleeding
 
-> **"This is something that Allah has decreed for the daughters of Adam."**
-> — Agreed upon
-
----
-
-## 📜 Foundational Texts
-
-### The Quran
-
-> **﴿ They ask you about menstruation. Say, "It is harm, so keep away from women during menstruation. And do not approach them until they are pure" ﴾**
-> — Al-Baqarah: 222
-
-### The Prophetic Tradition
-
-> The Prophet ﷺ said to Aisha when she menstruated during Hajj:
-> **"This is something that Allah has decreed for the daughters of Adam."**
-> — Agreed upon
-
-> The Prophet ﷺ said:
-> **"Isn't it that when she menstruates, she neither prays nor fasts?"**
-> — Agreed upon
+> *« إِنَّ هَذَا أَمْرٌ كَتَبَهُ اللهُ عَلَى بَنَاتِ آدَمَ »*
+> *"This is something Allah has decreed for the daughters of Adam."* — The Prophet ﷺ (Al-Bukhari 294)
 
 ---
 
-## 🎓 Scholars' Statements
+## 📖 Foundational Texts (النصوص الأساسية)
 
-> **Ibn Qudamah** (may Allah have mercy on him) said:
-> *"Menstruation is natural blood that exits from a woman's uterus at known times, not due to illness."*
+### The Qur'an
 
----
+> **﴿ وَيَسْأَلُونَكَ عَنِ الْمَحِيضِ ۖ قُلْ هُوَ أَذًى فَاعْتَزِلُوا النِّسَاءَ فِي الْمَحِيضِ ۖ وَلَا تَقْرَبُوهُنَّ حَتَّىٰ يَطْهُرْنَ ۖ فَإِذَا تَطَهَّرْنَ فَأْتُوهُنَّ مِنْ حَيْثُ أَمَرَكُمُ اللَّهُ ۚ إِنَّ اللَّهَ يُحِبُّ التَّوَّابِينَ وَيُحِبُّ الْمُتَطَهِّرِينَ ﴾**
+> *"And they ask you about menstruation. Say, 'It is harm, so keep away from wives during menstruation. And do not approach them until they are pure. And when they have purified themselves, then come to them from where Allah has ordained for you. Indeed, Allah loves those who are constantly repentant and loves those who purify themselves.'"*
+> — Al-Baqara: 222
 
-## 🔍 Linguistic Analysis
+> **﴿ وَالْمُطَلَّقَاتُ يَتَرَبَّصْنَ بِأَنْفُسِهِنَّ ثَلَاثَةَ قُرُوءٍ ﴾**
+> *"Divorced women remain in waiting for three periods."*
+> — Al-Baqara: 228
 
-### Vocabulary Table
+### The Sunnah
 
-| Term | Root | Definition |
-|------|------|------------|
-| **Hayd** | h-y-d | Flowing; menstruation |
-| **Nifas** | n-f-s | Postpartum bleeding after childbirth |
-| **Istihada** | h-y-d | Abnormal uterine bleeding outside menses |
-| **Qassah Bayda** | q-s-s | White discharge marking end of menstruation |
+> عَنْ **عَائِشَةَ** رَضِيَ اللهُ عَنْهَا قَالَتْ: خَرَجْنَا مَعَ النَّبِيِّ ﷺ لَا نَذْكُرُ إِلَّا الْحَجَّ، فَلَمَّا جِئْنَا سَرِفَ طَمِثْتُ، فَدَخَلَ عَلَيَّ النَّبِيُّ ﷺ وَأَنَا أَبْكِي، فَقَالَ: **« مَا يُبْكِيكِ؟ »** قُلْتُ: لَوَدِدْتُ وَاللهِ أَنِّي لَمْ أَحُجَّ الْعَامَ. قَالَ: **« لَعَلَّكِ نُفِسْتِ؟ »** قُلْتُ: نَعَمْ. قَالَ:
+> **« فَإِنَّ ذَلِكِ شَيْءٌ كَتَبَهُ اللهُ عَلَى بَنَاتِ آدَمَ، فَافْعَلِي مَا يَفْعَلُ الْحَاجُّ، غَيْرَ أَنْ لَا تَطُوفِي بِالْبَيْتِ حَتَّى تَطْهُرِي »**
+> *"What makes you cry?" I said: "By Allah, I wish I had not come for Hajj this year." He said: "Perhaps you have your period?" I said: "Yes." He said: "This is something Allah has decreed for the daughters of Adam. Do what the pilgrim does, except the circumambulation of the House, until you are pure."*
+> — Al-Bukhari (305), Muslim (1211)
 
----
-
-## 📚 Detailed Explanation
-
-### 🔷 Part One: Menstruation (Hayd)
-
-#### Definition
-**Linguistically:** Flowing; it is said "the valley menstruated" when it flowed.
-**Legally:** Natural blood that exits from a woman's uterus at known times, not due to illness.
-
-#### Age Limits
-
-| Limit | Details |
-|-------|---------|
-| **Earliest age** | Nine lunar years |
-| **Menopause** | Usually between 45-55 years |
-
-#### Duration
-
-| Limit | Duration |
-|-------|----------|
-| **Minimum** | No minimum (even an hour) |
-| **Maximum** | Fifteen days |
-| **Average** | Six or seven days |
-
-#### Characteristics of Menstrual Blood
-
-1. **Color:** Black or dark red
-2. **Smell:** Distinctive unpleasant odor
-3. **Consistency:** Thick and heavy
-4. **Clotting:** Usually does not clot
-
-#### Signs of Purity
-
-1. **White Discharge (Al-Qassah Al-Bayda'):** White fluid at the end
-2. **Complete Dryness:** Blood stops completely
-
-### 🔷 Part Two: Postpartum Bleeding (Nifas)
-
-#### Definition
-Blood that exits from the uterus due to childbirth.
-
-#### Duration
-
-| Limit | Duration |
-|-------|----------|
-| **Minimum** | No minimum |
-| **Maximum** | Forty days |
-| **Average** | Forty days or less |
-
-### 🔷 Part Three: What is Prohibited
-
-| Ruling | Evidence |
-|--------|----------|
-| **Prayer** | "She neither prays nor fasts" |
-| **Fasting** | Same hadith |
-| **Circumambulating Ka'bah** | "Do what the pilgrim does except Tawaf" |
-| **Staying in mosque** | "I do not permit the mosque for menstruating woman" (Abu Dawud 232, authenticity disputed: weak according to al-Albani) |
-| **Sexual intercourse** | "Keep away from women during menstruation" |
-| **Touching Mushaf** | Majority opinion |
-
-### 🔷 What is Permissible
-
-1. Dhikr, supplication, and glorification
-2. Reciting Quran without touching Mushaf (stronger opinion)
-3. Passing through mosque without staying
-4. Intimacy without intercourse
-5. Attending gatherings of knowledge
-6. All Hajj acts except Tawaf
-
-### 🔷 Part Four: Abnormal Bleeding (Istihada)
-
-#### Characteristics
-
-| Menstrual Blood | Istihada Blood |
-|-----------------|----------------|
-| Black or dark red | Light red or yellow |
-| Thick and heavy | Thin and light |
-| Unpleasant odor | No odor |
-| Does not clot | Clots |
-
-#### Ruling
-The woman with Istihada is **pure**. She must:
-- Pray at its time
-- Fast if Ramadan
-- Perform Wudu for each prayer
+> عَنْ **عَائِشَةَ** رَضِيَ اللهُ عَنْهَا قَالَتْ: قَالَتْ فَاطِمَةُ بِنْتُ أَبِي حُبَيْشٍ لِرَسُولِ اللهِ ﷺ: يَا رَسُولَ اللهِ، إِنِّي لَا أَطْهُرُ، أَفَأَدَعُ الصَّلَاةَ؟ فَقَالَ رَسُولُ اللهِ ﷺ:
+> **« إِنَّمَا ذَلِكِ عِرْقٌ، وَلَيْسَ بِالْحَيْضَةِ، فَإِذَا أَقْبَلَتِ الْحَيْضَةُ فَاتْرُكِي الصَّلَاةَ، فَإِذَا ذَهَبَ قَدْرُهَا فَاغْسِلِي عَنْكِ الدَّمَ وَصَلِّي »**
+> *Fatima bint Abi Hubaysh said: "O Messenger of Allah, I do not become pure: should I leave the prayer?" He replied: "That is only a vein, it is not menstruation. When menstruation comes, leave the prayer; and when its length has passed, wash the blood from yourself and pray."*
+> — Al-Bukhari (306)
 
 ---
 
-## ⚖️ Schools' Perspectives
+## 🔍 Linguistic Analysis (التحليل اللغوي)
 
-| Issue | 🟡 Maliki | 🟢 Hanafi | 🔵 Shafi'i | 🟣 Hanbali |
-|-------|-----------|-----------|------------|------------|
-| **Maximum menstruation** | 15 days | 10 days | 15 days | 15 days |
-| **Maximum nifas** | 60 days | 40 days | 60 days | 40 days |
-| **Quran recitation** | Permitted | Forbidden | Forbidden | Permitted |
+### Vocabulary table
 
----
-
-## 🌍 Contemporary Applications
-
-| Situation | Ruling |
-|-----------|--------|
-| 💊 **Pills to delay period** | Permissible if no health harm |
-| 🤰 **IUD bleeding** | Follow habit pattern |
-| 🏥 **Medical procedures causing bleeding** | Not menstruation |
-| 📱 **Quran apps** | May use without touching screen on verse |
+| Arabic Term | Transliteration | Root | Technical Definition |
+|-------------|------------------|--------|---------------------|
+| **الْحَيْضُ** | Al-Hayd | ح-ي-ض | Menstrual blood |
+| **النِّفَاسُ** | An-Nifas | ن-ف-س | Bleeding that follows childbirth |
+| **الاسْتِحَاضَةُ** | Al-Istihada | ح-ي-ض | Bleeding outside menstruation ("a vein", Al-Bukhari 306) |
+| **الْمُسْتَحَاضَةُ** | Al-Mustahada | ح-ي-ض | A woman affected by this bleeding |
+| **الطُّهْرُ** | At-Tuhr | ط-ه-ر | The state of purity after the blood stops |
 
 ---
 
-## ⚠️ Common Mistakes
+## 📚 Detailed Explanation (الشرح المفصل)
 
-| ❌ Mistake | ✅ Correction |
-|-----------|--------------|
-| Making up missed prayers | Prayers are not made up |
-| Not making up fasts | Fasts must be made up |
-| Avoiding all Quran | Recitation is permitted by many scholars |
-| Delaying Ghusl after purity | Should pray immediately after Ghusl |
+### 1. Menstruation (Al-Hayd)
 
----
+Menstruation is **something Allah has decreed for the daughters of Adam** (Al-Bukhari 305). It takes nothing away from a woman's worth: 'Aisha combed the Prophet's ﷺ hair during her period (Al-Bukhari 295), and he recited the Qur'an with his head in her lap while she had her period (Al-Bukhari 297).
 
-## ❓ Frequently Asked Questions
+#### What a woman does not do during menstruation
 
-**Q1: Does menstruating woman make up missed prayers?**
-> ❌ No, she does not make up prayers.
+| Act | Proof |
+|:---|:---|
+| **Prayer** | "Is it not so that when she menstruates, she neither prays nor fasts?" (Al-Bukhari 304) |
+| **Fasting** | The same hadith (Al-Bukhari 304) |
+| **Circumambulation (tawaf)** | "Do what the pilgrim does, except the circumambulation of the House, until you are pure" (Al-Bukhari 305) |
+| **Intercourse** | ﴿ فَاعْتَزِلُوا النِّسَاءَ فِي الْمَحِيضِ ﴾ (Al-Baqara: 222); "Do everything except intercourse" (Muslim 302) |
+| **The place of the Eid prayer** | Menstruating women attend the good and the supplication of the believers, and keep away from the place of prayer (Al-Bukhari 324, Muslim 890) |
 
-**Q2: Does she make up missed fasts?**
-> ✅ Yes, she must make up fasts.
+#### What remains permitted
 
-**Q3: Can she recite Quran?**
-> ✅ Yes, according to the stronger opinion, without touching the Mushaf.
+| Act | Proof |
+|:---|:---|
+| **Intimacy without intercourse** | "Do everything except intercourse" (Muslim 302); 'Aisha: "He would tell me to put on a waist-wrapper, then he would caress me while I had my period" (Al-Bukhari 300) |
+| **Taking an object from the mosque** | "Hand me the mat from the mosque." — "I have my period." — "Your period is not in your hand" (Muslim 298) |
+| **Being beside her husband as he recites the Qur'an** | Al-Bukhari (297) |
+| **The rites of pilgrimage, except tawaf** | Al-Bukhari (305) |
 
-**Q4: What if she becomes pure just before Fajr?**
-> She should pray the obligatory prayer of that time after Ghusl.
+#### What she makes up
 
----
+'Aisha: "That used to happen to us at the time of the Messenger of Allah ﷺ: we were ordered to make up the fast, and we were not ordered to make up the prayer." — Muslim (335)
 
-## 🎯 Practical Action
+#### Turbid or yellowish discharge
 
-**This week, commit to:**
+Umm 'Atiyya: "We did not count turbid and yellowish discharge as anything." — Al-Bukhari (326)
 
-1. **Learn** the signs of purity
-2. **Know** what is prohibited and permitted
-3. **Remember** this is Allah's decree, not punishment
-4. **Continue** dhikr and supplication during this time
+#### 🟡 The pregnant woman who sees blood
 
----
+Ibn Shihab: "She refrains from prayer." Malik: "That is the practice with us." — Al-Muwatta' 2, 100
 
-## 📝 Description of Ghusl from Menstruation
+### 2. Postnatal Bleeding (An-Nifas)
 
-Same as Ghusl from Janabah, with the recommendation to:
-1. Remove traces of blood well
-2. Use something with pleasant scent (musk) on the area
+The Prophet ﷺ used the same word for menstruation: "Perhaps you have your period (nufisti)?" (Al-Bukhari 305). Likewise with Umm Salama, when her period came: "Do you have your period (anufisti)?" (Al-Bukhari 298). The verified texts of this lesson set no duration in days for postnatal bleeding.
 
----
+> 🟡 **What Malik said:** a woman who has given birth and sees blood after reaching the longest period during which bleeding usually keeps women back is like the mustahada: her husband may have relations with her (Al-Muwatta' 2, 107).
 
-## Summary of Rulings
+### 3. Istihada (Bleeding outside menstruation)
 
-### The Menstruating Woman and the One in Nifas:
-- ❌ Does not pray or fast
-- ❌ Does not circumambulate the House
-- ❌ Does not stay in the mosque
-- ❌ Her husband does not have intercourse with her
-- ✅ Remembers Allah and supplicates
-- ✅ Recites Quran (according to the stronger opinion)
-- ✅ Attends gatherings of knowledge
+| Point | Proof |
+|:---|:---|
+| **It is not menstrual blood** | "That is only a vein, it is not menstruation" (Al-Bukhari 306) |
+| **She follows her usual days** | "Leave the prayer for the length of the days in which you used to menstruate, then bathe and pray" (Al-Bukhari 325) |
+| **She prays the rest of the time** | "When its length has passed, wash the blood from yourself and pray" (Al-Bukhari 306) |
+| 🟡 **Ablution for each prayer** | 'Urwa: "The mustahada only does one bath, then she performs ablution for each prayer." Malik: "The practice with us regarding the mustahada follows the hadith of Hisham ibn 'Urwa from his father; it is what I prefer of what I have heard" (Al-Muwatta' 2, 107) |
+| 🟡 **Married life** | Malik: "The practice with us is that when the mustahada prays, her husband may have relations with her" (Al-Muwatta' 2, 107) |
 
-### After Becoming Pure:
-- ✅ Performs Ghusl immediately
-- ✅ Prays whatever time she caught
-- ✅ Makes up the missed fasts
+### 4. The Bath at the End of Menstruation
+
+- It is obligatory: "then bathe and pray" (Al-Bukhari 325).
+- It is done like the bath of janabah (see the lesson on ghusl).
+- **The scented cloth**: "Take a piece of cloth perfumed with musk and purify yourself with it" (Al-Bukhari 314, Muslim 332).
+- 🟡 **Without water**: Malik: "Let her perform tayammum, for she is like the person in janabah who finds no water" (Al-Muwatta' 2, 98).
 
 ---
 
-*Aisha (may Allah be pleased with her) said: "We went out with the Prophet ﷺ mentioning nothing but Hajj. When we came to Sarif, I got my period. The Prophet ﷺ entered upon me while I was crying and said: 'What makes you cry?' I said: 'By Allah, I wish I had not come out this year.' He said: 'What is the matter with you? Perhaps you got your period?' I said: 'Yes.' He said: 'This is something that Allah has decreed for the daughters of Adam. Do what the pilgrim does except do not circumambulate the House until you become pure.'"* (Agreed upon).
+## ⚖️ Points drawn from the texts
+
+1. **Something decreed by Allah:** menstruation is not a fault; the Prophet ﷺ comforted 'Aisha (Al-Bukhari 305).
+2. **No making up of prayer,** but making up of the fast (Muslim 335).
+3. **The mustahada prays:** "that is only a vein" (Al-Bukhari 306).
+4. **Closeness remains permitted,** except intercourse (Muslim 302).
 
 ---
 
-**And Allah knows best**
+## 📌 Practical Cases
+
+### 🕋 Case 1: Menstruation during Hajj
+
+> **Situation**: A sister gets her period during Hajj. What can she do?
+
+<details>
+<summary>📜 See the answer</summary>
+
+**"Do what the pilgrim does, except the circumambulation of the House, until you are pure."** — Al-Bukhari (305), Muslim (1211)
+
+</details>
+
+---
+
+### 📿 Case 2: The missed prayers
+
+> **Situation**: After her period, a sister wonders whether she must make up the prayers of those days.
+
+<details>
+<summary>📜 See the answer</summary>
+
+'Aisha: "We were ordered to make up the fast, and we were not ordered to make up the prayer." — Muslim (335)
+
+</details>
+
+---
+
+### 🩸 Case 3: Bleeding that does not stop
+
+> **Situation**: A sister bleeds beyond her usual days.
+
+<details>
+<summary>📜 See the answer</summary>
+
+"Leave the prayer for the length of the days in which you used to menstruate, then bathe and pray." — Al-Bukhari (325). 🟡 Malik follows the hadith of Hisham ibn 'Urwa: one bath, then ablution for each prayer (Al-Muwatta' 2, 107).
+
+</details>
+
+---
+
+## ❓ Self-assessment questions
+
+1. What did the Prophet ﷺ say to 'Aisha when she got her period during Hajj?
+2. Does a woman make up the prayer? And the fast?
+3. What is the difference between menstruation and istihada?
+4. What remains permitted between spouses during menstruation?
+
+---
+
+## 📝 Lesson summary
+
+- During menstruation, a woman does not pray, fast or perform tawaf, and intercourse is forbidden.
+- She makes up the fast, not the prayer (Muslim 335).
+- The mustahada follows her usual days, then prays (Al-Bukhari 325).
+
+---
+
+## 📝 Closing Invocation
+
+> **﴿ إِنَّ اللَّهَ يُحِبُّ التَّوَّابِينَ وَيُحِبُّ الْمُتَطَهِّرِينَ ﴾**
+> *"Indeed, Allah loves those who are constantly repentant and loves those who purify themselves."* — [Al-Baqara: 222]
 `;

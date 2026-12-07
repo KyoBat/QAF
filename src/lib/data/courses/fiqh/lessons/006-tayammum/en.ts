@@ -1,157 +1,168 @@
 /**
- * Fiqh - Lesson 006: Dry Ablution (Tayammum)
- * English Content - Standardized Format
+ * Fiqh - Lesson 006: At-Tayammum (التَّيَمُّم)
+ * English content - aligned on the verified French version (sources: Qur'an, Bukhari, Muslim, Muwatta)
  */
 
-export const content = `# 📜 Dry Ablution (Tayammum) — The Lawful Substitute
+export const content = `# 📜 التَّيَمُّمُ — Tayammum (Dry Ablution)
 
-> *"The earth has been made for me a place of prayer and a means of purification."* — Agreed upon
-
----
-
-## 📜 Foundational Texts
-
-### The Quran
-
-> **﴿ And if you are ill or on a journey or one of you comes from the place of relieving himself or you have contacted women and find no water, then seek clean earth and wipe over your faces and your hands ﴾**
-> — An-Nisa: 43
-
-> **﴿ Allah does not intend to make difficulty for you, but He intends to purify you ﴾**
-> — Al-Ma'idah: 6
-
-### The Prophetic Tradition
-
-> The Prophet ﷺ said:
-> **"The earth has been made for me a place of prayer and a means of purification."**
-> — Agreed upon
-
-> The Prophet ﷺ approved of Amr ibn al-As when he performed Tayammum due to severe cold during the expedition of Dhat as-Salasil.
-> — Narrated by Abu Dawud, authenticated
+> *"The earth has been made for me a place of prayer and a means of purification."* — The Prophet ﷺ (Al-Bukhari 335)
 
 ---
 
-## 🎓 Scholars' Statements
+## 📜 Foundational Texts (النصوص الأساسية)
 
-> **Ibn Qudamah** (may Allah have mercy on him) said:
-> *"Tayammum is one of the unique blessings granted to the Ummah of Prophet Muhammad ﷺ."*
+### The Qur'an
 
----
-
-## 🔍 Linguistic Analysis
-
-### Vocabulary Table
-
-| Term | Root | Definition |
-|------|------|------------|
-| **Tayammum** | y-m-m | To intend or aim for |
-| **Sa'id** | s-'-d | Pure earth/soil |
-| **Tayyib** | t-y-b | Pure, clean, good |
+> **﴿ وَإِنْ كُنْتُمْ مَرْضَىٰ أَوْ عَلَىٰ سَفَرٍ أَوْ جَاءَ أَحَدٌ مِنْكُمْ مِنَ الْغَائِطِ أَوْ لَامَسْتُمُ النِّسَاءَ فَلَمْ تَجِدُوا مَاءً فَتَيَمَّمُوا صَعِيدًا طَيِّبًا فَامْسَحُوا بِوُجُوهِكُمْ وَأَيْدِيكُمْ مِنْهُ ۚ مَا يُرِيدُ اللَّهُ لِيَجْعَلَ عَلَيْكُمْ مِنْ حَرَجٍ وَلَٰكِنْ يُرِيدُ لِيُطَهِّرَكُمْ ﴾**
+> *"But if you are ill or on a journey or one of you comes from the place of relieving himself or you have contacted women and do not find water, then seek clean earth and wipe over your faces and hands with it. Allah does not intend to make difficulty for you, but He intends to purify you."*
+> — Al-Ma'ida: 6
 
 ---
 
-## 📚 Detailed Explanation
+### The Sunnah
 
-### 🔷 Definition of Tayammum
+> عَنْ **جَابِرِ بْنِ عَبْدِ اللَّهِ** رَضِيَ اللهُ عَنْهُمَا أَنَّ النَّبِيَّ ﷺ قَالَ:
+> **« أُعْطِيتُ خَمْسًا لَمْ يُعْطَهُنَّ أَحَدٌ قَبْلِي... وَجُعِلَتْ لِيَ الْأَرْضُ مَسْجِدًا وَطَهُورًا، فَأَيُّمَا رَجُلٍ مِنْ أُمَّتِي أَدْرَكَتْهُ الصَّلَاةُ فَلْيُصَلِّ »**
+> *"I have been given five things that no one before me was given... The earth has been made for me a place of prayer and a means of purification: so any man of my community whom the time of prayer reaches, let him pray."*
+> — Al-Bukhari (335), Muslim (521)
 
-**Linguistically:** It means "to intend" or "to aim for."
+> عَنْ **عَمَّارِ بْنِ يَاسِرٍ** رَضِيَ اللهُ عَنْهُ قَالَ لِعُمَرَ: كُنَّا فِي سَفَرٍ أَنَا وَأَنْتَ، فَأَمَّا أَنْتَ فَلَمْ تُصَلِّ، وَأَمَّا أَنَا فَتَمَعَّكْتُ فَصَلَّيْتُ، فَذَكَرْتُ لِلنَّبِيِّ ﷺ فَقَالَ النَّبِيُّ ﷺ:
+> **« إِنَّمَا كَانَ يَكْفِيكَ هَكَذَا »** فَضَرَبَ النَّبِيُّ ﷺ بِكَفَّيْهِ الْأَرْضَ وَنَفَخَ فِيهِمَا، ثُمَّ مَسَحَ بِهِمَا وَجْهَهُ وَكَفَّيْهِ
+> *'Ammar reminded 'Umar, about janabah without water: "We were on a journey, you and I; you did not pray, while I rolled in the earth and prayed. I mentioned it to the Prophet ﷺ, who said: 'It would have been enough for you to do this', then he struck the ground with his palms, blew on them, and wiped his face and hands with them."*
+> — Al-Bukhari (338); Muslim (368): "a single strike"
 
-**Legally (Shari'ah):** Wiping the face and hands with pure earth (Sa'id Tayyib) with the intention of purification when water cannot be used.
-
-### 🔷 When is Tayammum Permitted?
-
-| Excuse | Details |
-|--------|---------|
-| **Absence of Water** | After searching and not finding it |
-| **Illness** | Fear of worsening illness or delaying recovery |
-| **Extreme Cold** | Genuine fear of harm with no way to heat water |
-| **Need to Preserve Water** | Water needed for drinking |
-
-### 🔷 What Can Be Used for Tayammum?
-
-**Pure Earth (Sa'id Tayyib)** includes anything from the earth's surface:
-- Dust
-- Sand
-- Rocks
-- Walls made of mud or stone
-
-### 🔷 How to Perform Tayammum
-
-1. **Intention:** Intend to purify yourself for prayer
-2. **Say Bismillah:** "In the name of Allah"
-3. **Strike the Earth Once:** With the palms of both hands
-4. **Wipe the Face:** Entire face with your palms
-5. **Wipe the Hands:** Back of right hand with left palm, and vice versa
-
-**Evidence:** Ammar ibn Yasir reported that the Prophet ﷺ showed him and said: **"It would have been sufficient for you to do this,"** then struck the ground once, dusted his hands, wiped his face, then wiped his hands. (Agreed upon)
-
-### 🔷 What Invalidates Tayammum?
-
-1. **Everything that nullifies Wudu**
-2. **Finding Water:** For those who did Tayammum due to its absence
-3. **Removal of the Excuse:** Recovery from illness, cold becoming bearable, etc.
+> عَنْ **عِمْرَانَ بْنِ حُصَيْنٍ** رَضِيَ اللهُ عَنْهُ: فَلَمَّا انْفَتَلَ النَّبِيُّ ﷺ مِنْ صَلَاتِهِ إِذَا هُوَ بِرَجُلٍ مُعْتَزِلٍ لَمْ يُصَلِّ مَعَ الْقَوْمِ، قَالَ: « مَا مَنَعَكَ يَا فُلَانُ أَنْ تُصَلِّيَ مَعَ الْقَوْمِ؟ » قَالَ: أَصَابَتْنِي جَنَابَةٌ وَلَا مَاءَ. قَالَ:
+> **« عَلَيْكَ بِالصَّعِيدِ فَإِنَّهُ يَكْفِيكَ »**
+> *After the prayer, the Prophet ﷺ saw a man sitting apart who had not prayed with the people: "What prevented you, so-and-so, from praying with the people?" — "I was in a state of janabah and there was no water." — "Use the earth: it is enough for you."*
+> — Al-Bukhari (344)
 
 ---
 
-## ⚖️ Schools' Perspectives
+## 🔍 Linguistic Analysis (التحليل اللغوي)
 
-| Issue | 🟡 Maliki | 🟢 Hanafi | 🔵 Shafi'i | 🟣 Hanbali |
-|-------|-----------|-----------|------------|------------|
-| **Striking once or twice** | Once | Twice | Twice | Once |
-| **Wiping to wrists or elbows** | Wrists | Elbows | Elbows | Wrists |
+### Vocabulary table
 
----
-
-## 🌍 Contemporary Applications
-
-| Situation | Ruling |
-|-----------|--------|
-| 🏥 **Hospital patient** | If using water harms, Tayammum is valid |
-| ✈️ **Airplane travel** | If no water access, Tayammum permitted |
-| 🏜️ **Desert travel** | Classic case of Tayammum permission |
-| 🧱 **Using wall/stone** | Valid if made of natural earth materials |
+| Arabic Term | Transliteration | Root | Technical Definition |
+|-------------|------------------|--------|---------------------|
+| **تَيَمُّم** | Tayammum | ي-م-م | To aim for. In the Shari'ah: purifying oneself with clean earth |
+| **صَعِيد** | Sa'id | ص-ع-د | The surface of the earth |
+| **طَيِّب** | Tayyib | ط-ي-ب | Clean, pure |
+| **مَسْح** | Mash | م-س-ح | Passing the hand over a surface |
 
 ---
 
-## ⚠️ Common Mistakes
+## 📚 Detailed Explanation (الشرح المفصل)
 
-| ❌ Mistake | ✅ Correction |
-|-----------|--------------|
-| Thinking Tayammum needs dust | Any pure earth surface works |
-| Blowing off hands excessively | Light dusting is sufficient |
-| Thinking it's only for Wudu | Also replaces Ghusl |
-| Not searching for water first | Must search before Tayammum |
+### 🔷 Definition
+
+**Tayammum** is purification with clean earth: one strikes the earth with the hands and passes them over the face and hands. It replaces ablution and the bath when water is lacking or cannot be used.
+
+### 🔷 How tayammum was revealed
+
+'Aisha lost a necklace on a journey; the Prophet ﷺ and the people stopped to look for it, in a place without water, and they had none with them. In the morning, Allah revealed the verse of tayammum. Usayd ibn Hudayr said: "This is not your first blessing, O family of Abu Bakr!" — Al-Bukhari (334), Al-Muwatta' 2, 89
+
+### 🔷 When to resort to tayammum
+
+| Case | Proof |
+|-----|--------|
+| **Water is lacking** | *"and do not find water"* (Al-Ma'ida: 6); "Use the earth: it is enough for you" (Al-Bukhari 344) |
+| **Illness** | *"But if you are ill"* (Al-Ma'ida: 6) |
+| **For major impurity too** | 'Ammar, in a state of janabah (Al-Bukhari 338); the man in Al-Bukhari (344) |
+| 🟡 **What Malik said** | On a journey, one who has a wet dream and only has water for ablution, without needing it to drink: "Let him wash with this water his private part and what the impurity reached, then perform tayammum with clean earth, as Allah has commanded him" (Al-Muwatta' 2, 92) |
+| 🟡 **The woman whose menstruation ends without water** | Malik: "Yes, let her perform tayammum, for she is like the person in janabah who finds no water" (Al-Muwatta' 2, 98) |
+
+### 🔷 The manner of performing it
+
+| Source | Description |
+|--------|-------------|
+| **The hadith of 'Ammar** | He struck the ground with his palms, blew on them, and wiped his face and hands with them (Al-Bukhari 338); "a single strike" (Muslim 368) |
+| 🟡 **What Malik said** | "One strikes once for the face and once for the hands, and wipes them up to the elbows" (Al-Muwatta' 2, 91) |
+| 🟡 **What Ibn 'Umar did** | He performed tayammum on clean earth, wiped his face and hands up to the elbows, then prayed (Al-Muwatta' 2, 90) |
+
+### 🔷 What to perform it on
+
+| Point | Proof |
+|-------|--------|
+| **The earth** | "The earth has been made for me a place of prayer and a means of purification" (Al-Bukhari 335) |
+| 🟡 **Salty earth** | Malik: "There is no harm in praying on salty earth or performing tayammum with it, for Allah said: 'then seek clean earth'. Everything that is earth (sa'id) may be used for tayammum, salty or not" (Al-Muwatta' 2, 92) |
+
+### 🟡 Other answers of Malik
+
+In the book of purification of *Al-Muwatta'*, Malik answers:
+- **One tayammum for each prayer**: "He performs tayammum for each prayer, for he must look for water for each prayer; if he looks for it and does not find it, he performs tayammum."
+- **Water arrives after the prayer has begun**: one who began his prayer with tayammum does not interrupt it; he completes it and performs ablution for the following prayers.
+- **Leading the prayer**: "I prefer that someone else lead them; but I see no harm in his leading them."
 
 ---
 
-## ❓ Frequently Asked Questions
+## ⚖️ Points drawn from the texts
 
-**Q1: Can I pray multiple prayers with one Tayammum?**
-> Yes, a single Tayammum is valid for multiple prayers as long as it's not invalidated.
-
-**Q2: What if I find water after praying with Tayammum?**
-> Your prayer is valid. No need to repeat it.
-
-**Q3: Can I do Tayammum on a carpet?**
-> Only if it has collected natural dust from the earth.
+1. **Tayammum is an ease:** *"Allah does not intend to make difficulty for you"* (Al-Ma'ida: 6).
+2. **It is valid for major impurity:** "Use the earth: it is enough for you" (Al-Bukhari 344).
+3. **It is simple:** the Prophet ﷺ showed 'Ammar that it was enough to strike the earth and wipe the face and hands (Al-Bukhari 338).
 
 ---
 
-## 🎯 Practical Action
+## 📌 Practical Cases
 
-**This week, commit to:**
+### 🏜️ Case 1: On a journey, in janabah and without water
 
-1. **Learn** the simple method of Tayammum
-2. **Know** when it's permitted to use
-3. **Remember** that Islam is a religion of ease
-4. **Trust** in Allah's mercy and facilitation
+> **Situation**: You wake up in a state of janabah during a journey, without water, at the time of prayer.
 
----
+<details>
+<summary>📜 See the answer</summary>
 
-## 📝 Closing Reminder
+The Prophet ﷺ said to the man who had not prayed for this reason: **"Use the earth: it is enough for you."** — Al-Bukhari (344)
 
-> *Islam is a religion of ease. Allah says: "Allah does not intend to make difficulty for you, but He intends to purify you."*
+</details>
 
 ---
 
-**And Allah knows best**
+### 💧 Case 2: Just enough water for ablution
+
+> **Situation**: On a journey, after a wet dream, you only have water for ablution and do not need it to drink.
+
+<details>
+<summary>📜 See the answer</summary>
+
+🟡 Malik: "Let him wash with this water his private part and what the impurity reached, then perform tayammum with clean earth, as Allah has commanded him." — Al-Muwatta' 2, 92
+
+</details>
+
+---
+
+### 🕌 Case 3: Water arrives during the prayer
+
+> **Situation**: You began the prayer with tayammum, and someone arrives with water.
+
+<details>
+<summary>📜 See the answer</summary>
+
+🟡 Malik: he does not interrupt his prayer; he completes it with tayammum and performs ablution for the following prayers. — *Al-Muwatta'*, book of purification
+
+</details>
+
+---
+
+## ❓ Self-assessment questions
+
+1. On what occasion was the verse of tayammum revealed?
+2. What did the Prophet ﷺ show 'Ammar?
+3. How does Malik describe tayammum?
+4. Is tayammum valid for one in a state of janabah?
+
+---
+
+## 📝 Lesson summary
+
+- Tayammum replaces ablution and the bath when water is lacking or in case of illness (Al-Ma'ida: 6).
+- The hadith of 'Ammar describes one strike for the face and hands; Malik taught two strikes, up to the elbows.
+- For Malik, tayammum is performed for each prayer, after looking for water.
+
+---
+
+## 📝 Closing Invocation
+
+> **﴿ إِنَّ اللَّهَ كَانَ عَفُوًّا غَفُورًا ﴾**
+> *"Indeed, Allah is ever Pardoning and Forgiving."* — [An-Nisa: 43]
 `;

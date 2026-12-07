@@ -1,166 +1,151 @@
 /**
- * Fiqh - Leçon 001: Introduction au Fiqh
- * Contenu en Anglais
+ * Fiqh - Lesson 001: Introduction to Fiqh
+ * English content - aligned on the verified French version (sources: Qur'an, Bukhari, Muslim)
  */
 
-export const content = `# Introduction to Islamic Fiqh
+export const content = `# 📜 الفِقْهُ الإِسْلَامِيُّ — Introduction to Islamic Fiqh
 
-## ✨ Welcome to this Noble Science
-
-All praise is due to Allah who taught by the pen, who taught mankind what they knew not. May peace and blessings be upon the teacher of humanity and guide of the Ummah, our Prophet Muhammad ﷺ.
-
-Dear brother, dear sister in Islam, welcome to the first step of an extraordinary journey — the journey of learning **Islamic Fiqh**, the science that illuminates every moment of your life, from your prayer to your dealings, from your purification to your worship.
-
-> The Prophet ﷺ said: **"Whoever Allah wants good for, He grants him understanding of the religion"**
-> — Agreed upon (Bukhari & Muslim)
-
-This blessed hadith reveals the high status of Fiqh with Allah. When Allah wants good for someone, He opens for them the door of understanding His religion!
+> **« مَنْ يُرِدِ اللهُ بِهِ خَيْرًا يُفَقِّهْهُ فِي الدِّينِ »**
+> *"Whoever Allah wants good for, He grants him understanding of the religion"*
+> — Al-Bukhari (71), Muslim (1037)
 
 ---
 
-## 📖 What is Fiqh?
+## 📜 Foundational Texts (النصوص الأساسية)
 
-### Linguistic Definition
-**Al-Fiqh** (الفقه) in Arabic means: **deep and precise understanding**, not mere superficial knowledge.
+### The Qur'an
 
-Allah تعالى says:
-> ﴾ What is wrong with these people that they can hardly **understand** (يَفْقَهُونَ) any word? ﴿
-> — Surah An-Nisa: 78
+> **﴿ فَلَوْلَا نَفَرَ مِنْ كُلِّ فِرْقَةٍ مِنْهُمْ طَائِفَةٌ لِيَتَفَقَّهُوا فِي الدِّينِ وَلِيُنْذِرُوا قَوْمَهُمْ إِذَا رَجَعُوا إِلَيْهِمْ لَعَلَّهُمْ يَحْذَرُونَ ﴾**
+> *"For there should separate from every division of them a group [remaining] to obtain understanding in the religion and warn their people when they return to them that they might be cautious."*
+> — At-Tawba: 122
 
-### Technical Definition
-Fiqh in Islamic terminology is:
+> **﴿ فَاسْأَلُوا أَهْلَ الذِّكْرِ إِنْ كُنْتُمْ لَا تَعْلَمُونَ ﴾**
+> *"So ask the people of the message if you do not know."*
+> — An-Nahl: 43
 
-> **The science of practical Sharia rulings derived from their detailed evidences**
+### The Sunnah
 
-Let's break down this definition:
-- **Science**: certain or highly probable knowledge
-- **Sharia rulings**: divine commands and prohibitions
-- **Practical**: relating to actions of legally responsible people (not beliefs)
-- **From detailed evidences**: from the Quran, Sunnah, consensus, and analogy
+> عَنْ **مُعَاوِيَةَ بْنِ أَبِي سُفْيَانَ** رَضِيَ اللهُ عَنْهُ قَالَ: سَمِعْتُ النَّبِيَّ ﷺ يَقُولُ:
+> **« مَنْ يُرِدِ اللهُ بِهِ خَيْرًا يُفَقِّهْهُ فِي الدِّينِ »**
+> *"Whoever Allah wants good for, He grants him understanding of the religion"*
+> — Al-Bukhari (71), Muslim (1037)
 
----
+> عَنْ **أَبِي هُرَيْرَةَ** رَضِيَ اللهُ عَنْهُ قَالَ: قَالَ رَسُولُ اللهِ ﷺ:
+> **« مَنْ سَلَكَ طَرِيقًا يَلْتَمِسُ فِيهِ عِلْمًا سَهَّلَ اللهُ لَهُ بِهِ طَرِيقًا إِلَى الْجَنَّةِ »**
+> *"Whoever travels a path seeking knowledge, Allah makes easy for him through it a path to Paradise"*
+> — Muslim (2699)
 
-## 🌟 Why Learn Fiqh?
-
-### 1. It's an obligation upon every Muslim
-Allah تعالى says:
-> ﴾ And it is not proper for the believers to go out all together. Of every group, let a party go forth to **gain understanding in the religion** and warn their people when they return ﴿
-> — Surah At-Tawba: 122
-
-### 2. To worship Allah with knowledge
-Worship without knowledge may be invalid or incomplete. Fiqh teaches you how to pray as the Prophet ﷺ prayed, how to fast, give Zakat, and perform Hajj.
-
-### 3. To distinguish the lawful from the unlawful
-Allah تعالى says:
-> ﴾ Allah has made trade lawful and has forbidden usury ﴿
-> — Surah Al-Baqara: 275
+> عَنِ **ابْنِ عَبَّاسٍ** رَضِيَ اللهُ عَنْهُمَا: أَنَّ النَّبِيَّ ﷺ دَخَلَ الْخَلَاءَ، فَوَضَعْتُ لَهُ وَضُوءًا، قَالَ: « مَنْ وَضَعَ هَذَا؟ » فَأُخْبِرَ، فَقَالَ:
+> **« اللَّهُمَّ فَقِّهْهُ فِي الدِّينِ »**
+> *The Prophet ﷺ entered the toilet and Ibn 'Abbas placed water for his ablution. He asked: "Who put this here?" He was told, and he said: "O Allah, grant him understanding of the religion."*
+> — Al-Bukhari (143)
 
 ---
 
-## 📚 Sources of Islamic Fiqh
+## 🔍 Linguistic Analysis (التحليل اللغوي)
 
-| Source | Description | Authority |
-|--------|-------------|-----------|
-| **The Quran** | The word of Allah revealed to the Prophet ﷺ | Absolute authenticity |
-| **The Sunnah** | Words, actions, and approvals of the Prophet ﷺ | Proof by consensus |
-| **Ijma'** | Consensus of scholars of an era on a ruling | Definitive proof |
-| **Qiyas** | Analogy between a new case and an established one | Proof according to majority |
+### Vocabulary table
 
----
-
-## 🏛️ The Four Schools of Jurisprudence
-
-Know that all four schools are upon the truth. They are efforts of interpretation of the Quran and Sunnah:
-
-<div class="madhahib-grid">
-
-<div class="madhab-card hanafi">
-
-### 🟢 The Hanafi School
-
-| | |
-|---|---|
-| **Founder** | Imam Abu Hanifa An-Nu'man ibn Thabit (80-150 AH) |
-| **Methodology** | Frequent use of analogy and reasoning |
-| **Prevalence** | 🇹🇷 Turkey • 🇮🇳 India • 🇵🇰 Pakistan • 🇦🇫 Afghanistan |
-
-</div>
-
-<div class="madhab-card maliki">
-
-### 🟡 The Maliki School
-
-| | |
-|---|---|
-| **Founder** | Imam Malik ibn Anas (93-179 AH) |
-| **Methodology** | Relies on the practice of the people of Madinah |
-| **Prevalence** | 🇲🇦 Morocco • 🇩🇿 Algeria • 🇹🇳 Tunisia • 🇱🇾 Libya |
-
-</div>
-
-<div class="madhab-card shafii">
-
-### 🔵 The Shafi'i School
-
-| | |
-|---|---|
-| **Founder** | Imam Muhammad ibn Idris Ash-Shafi'i (150-204 AH) |
-| **Methodology** | Codified the principles of Fiqh (Usul al-Fiqh) |
-| **Prevalence** | 🇪🇬 Egypt • 🇾🇪 Yemen • 🇮🇩 Indonesia • 🇲🇾 Malaysia |
-
-</div>
-
-<div class="madhab-card hanbali">
-
-### 🟣 The Hanbali School
-
-| | |
-|---|---|
-| **Founder** | Imam Ahmad ibn Hanbal (164-241 AH) |
-| **Methodology** | Prioritizes text over opinion |
-| **Prevalence** | 🇸🇦 Saudi Arabia • 🇶🇦 Qatar • 🇰🇼 Kuwait • 🇦🇪 UAE |
-
-</div>
-
-</div>
+| Arabic Term | Transliteration | Root | Technical Definition |
+|-------------|------------------|--------|---------------------|
+| **الفِقْهُ** | Al-Fiqh | ف-ق-ه | Deep and precise understanding of religious rulings |
+| **الشَّرِيعَةُ** | Ash-Shari'ah | ش-ر-ع | The body of laws revealed by Allah |
+| **الحُكْمُ** | Al-Hukm | ح-ك-م | The legal status of an act (obligatory, permitted, forbidden...) |
+| **الدَّلِيلُ** | Ad-Dalil | د-ل-ل | Proof drawn from the Qur'an or the Sunnah |
+| **الاجْتِهَادُ** | Al-Ijtihad | ج-ه-د | The effort of a qualified scholar to derive a ruling from the texts |
 
 ---
 
-## 📋 The Five Legal Rulings
+## 📚 Detailed Explanation (الشرح المفصل)
 
-Every action in Islam falls under one of these rulings:
+### 🔷 Definition of Fiqh
 
-| Ruling | Definition | Example |
-|--------|------------|---------|
-| **Obligatory (Wajib)** | Rewarded if done, punished if left | The 5 daily prayers |
-| **Recommended (Mustahab)** | Rewarded if done, not punished if left | Duha prayer |
-| **Permissible (Mubah)** | Neither reward nor punishment | Eating, drinking |
-| **Disliked (Makruh)** | Rewarded if left, not punished if done | Excessive talking |
-| **Forbidden (Haram)** | Rewarded if left, punished if done | Drinking alcohol |
+**Linguistic definition**: The word **الفِقْه** (Al-Fiqh) means understanding.
+
+**Technical definition** among the scholars of the principles (usul):
+
+> **العِلْمُ بِالأَحْكَامِ الشَّرْعِيَّةِ العَمَلِيَّةِ المُكْتَسَبُ مِنْ أَدِلَّتِهَا التَّفْصِيلِيَّةِ**
+> *"Knowledge of the practical rulings of the Shari'ah, drawn from their detailed proofs"*
+
+**Breaking down this definition:**
+- **The rulings of the Shari'ah**: Allah's commands and prohibitions
+- **Practical**: relating to actions (belief belongs to 'Aqidah)
+- **From their detailed proofs**: each ruling rests on a text
+
+### 🔷 Returning to Allah and His Messenger
+
+| Source | Text |
+|--------|-------|
+| **The Qur'an** | *"O you who have believed, obey Allah and obey the Messenger"* (An-Nisa: 59) |
+| **The Sunnah** | *"And whatever the Messenger has given you - take; and what he has forbidden you - refrain from"* (Al-Hashr: 7) |
+| **In case of disagreement** | *"And if you disagree over anything, refer it to Allah and the Messenger"* (An-Nisa: 59) |
+
+### 🔷 The five legal rulings (الأحكام الخمسة)
+
+| Ruling | Arabic | Definition | Example and its proof |
+|--------|-------|------------|---------|
+| **Obligatory** | الوَاجِبُ | Rewarded if done, punished if abandoned | "Five prayers in the day and the night" — "Is anything else due from me?" — "No, unless you do it voluntarily" (Al-Bukhari 46) |
+| **Recommended** | المَنْدُوبُ | Rewarded if done, not punished if abandoned | Abu Hurayra: "My close friend ﷺ advised me to do three things", among them the Duha prayer (Al-Bukhari 1178) |
+| **Permitted** | المُبَاحُ | Neither reward nor punishment in itself | *"and eat and drink, but be not excessive"* (Al-A'raf: 31) |
+| **Disliked** | المَكْرُوهُ | Rewarded if avoided, not punished if done | "Allah has disliked three things for you: gossip, wasting wealth and asking too many questions" (Al-Bukhari 1477) |
+| **Forbidden** | الحَرَامُ | Rewarded if avoided, punished if done | Wine (Al-Ma'ida: 90); *"But Allah has permitted trade and has forbidden interest"* (Al-Baqara: 275) |
 
 ---
 
-## 🎯 Our Program in This Course
+## ⚖️ The four schools of jurisprudence
 
-In this blessed course, we will cover in detail the **Fiqh of Worship**:
+| School | Founder | Years (Hijri) |
+|-------|-----------|-----------------|
+| 🟡 **Maliki** | Imam Malik ibn Anas, author of *Al-Muwatta'* | 93 - 179 |
+| 🟢 **Hanafi** | Imam Abu Hanifa an-Nu'man | 80 - 150 |
+| 🔵 **Shafi'i** | Imam Muhammad ibn Idris ash-Shafi'i | 150 - 204 |
+| 🟣 **Hanbali** | Imam Ahmad ibn Hanbal | 164 - 241 |
 
-1. 🚿 **Tahara (Purification)**: its types and rulings
-2. 💧 **Wudu (Ablution)**: pillars, sunnahs, and nullifiers
-3. 🛁 **Ghusl (Ritual Bath)**: its causes and manner
-4. 🏜️ **Tayammum**: when, why, and how
-5. 🩸 **Rulings of menstruation and postnatal bleeding**
-6. 🍽️ **Toilet etiquette and Istinja**
-7. 🪥 **Siwak and practices of the Fitra**
+### 📌 What the texts say about the scholars' effort
+
+> عَنْ **عَمْرِو بْنِ الْعَاصِ** رَضِيَ اللهُ عَنْهُ أَنَّهُ سَمِعَ رَسُولَ اللهِ ﷺ يَقُولُ:
+> **« إِذَا حَكَمَ الْحَاكِمُ فَاجْتَهَدَ ثُمَّ أَصَابَ فَلَهُ أَجْرَانِ، وَإِذَا حَكَمَ فَاجْتَهَدَ ثُمَّ أَخْطَأَ فَلَهُ أَجْرٌ »**
+> *"When a judge rules after striving and is right, he has two rewards; and when he rules after striving and errs, he has one reward."*
+> — Al-Bukhari (7352), Muslim (1716)
 
 ---
 
-## 💎 Golden Advice
+## ⚖️ Points drawn from the texts
 
-> Imam Ash-Shafi'i رحمه الله said:
-> **"Whoever learns the Quran, their value increases. Whoever studies Fiqh, their rank elevates"**
+1. **Learning the religion is a good:** "Whoever Allah wants good for, He grants him understanding of the religion" — Al-Bukhari (71).
+2. **Asking those who know:** *"So ask the people of the message if you do not know"* (An-Nahl: 43).
+3. **Returning to the text:** in case of disagreement, the matter is referred to Allah and the Messenger (An-Nisa: 59).
+4. **Respecting the scholars' effort:** whoever strives and errs still has a reward — Al-Bukhari (7352), Muslim (1716).
 
-Begin this journey with a sincere intention, ask Allah to open the doors of understanding for you, and always remember:
+---
 
-> **﴿ And say: My Lord, increase me in knowledge! ﴾** — Surah Ta-Ha: 114
+## ❓ Self-assessment questions
 
-And all praise is due to Allah, Lord of all the worlds 🤲`
+1. What does the word "fiqh" mean?
+2. Which hadith shows that understanding the religion is a sign of the good Allah wants for someone?
+3. Give an example of a recommended act and its proof.
+4. What does a Muslim do when he does not know a ruling?
+
+---
+
+## 🎯 Practical Action
+
+1. **Write down 3 questions** about your daily practice whose ruling you do not know.
+2. **Ask a person of knowledge**: *"So ask the people of the message if you do not know"* (An-Nahl: 43).
+3. **Write down each answer with its proof** (verse or hadith).
+
+---
+
+## 📝 Lesson summary
+
+- Fiqh is the understanding of the practical rulings of the religion, drawn from their proofs.
+- Understanding the religion is a sign of the good Allah wants for His servant (Al-Bukhari 71).
+- In case of disagreement, one returns to Allah and His Messenger (An-Nisa: 59).
+
+---
+
+## 📝 Closing Invocation
+
+> **﴿ رَبِّ زِدْنِي عِلْمًا ﴾**
+> *"My Lord, increase me in knowledge."* — [Ta-Ha: 114]
+`

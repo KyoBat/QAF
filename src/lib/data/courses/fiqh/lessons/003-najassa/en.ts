@@ -1,172 +1,159 @@
 /**
- * Fiqh - Lesson 003: Impurities (Najassa)
- * English Content - Standardized Format
+ * Fiqh Course - Lesson 003: Impurities (An-Najassa)
+ * English content - aligned on the verified French version (sources: Qur'an, Bukhari, Muslim, Muwatta)
  */
 
-export const content = `# 📜 Impurities (Najassa) and Their Rulings
+export const content = `# 📜 النَّجَاسَةُ وَأَحْكَامُهَا — Impurities and their Rulings
 
-> *"Indeed, Allah loves those who are constantly repentant and loves those who purify themselves."* — Al-Baqarah: 222
+> *"You have been sent to make things easy, not to make them difficult."* — The Prophet ﷺ (Al-Bukhari 220)
 
 ---
 
-## 📜 Foundational Texts
+## 📜 Foundational Texts (النصوص الأساسية)
 
-### The Quran
+### The Qur'an
 
-> **﴿ Say, "I do not find within that which was revealed to me [anything] forbidden to one who would eat it unless it be a dead animal or spilled blood or the flesh of swine - for indeed, it is impure (rijs)" ﴾**
+> **﴿ قُلْ لَا أَجِدُ فِي مَا أُوحِيَ إِلَيَّ مُحَرَّمًا عَلَىٰ طَاعِمٍ يَطْعَمُهُ إِلَّا أَنْ يَكُونَ مَيْتَةً أَوْ دَمًا مَسْفُوحًا أَوْ لَحْمَ خِنْزِيرٍ فَإِنَّهُ رِجْسٌ ﴾**
+> *"Say, 'I do not find within that which was revealed to me [anything] forbidden to one who would eat it unless it be a dead animal or blood spilled out or the flesh of swine - for indeed, it is impure.'"*
 > — Al-An'am: 145
 
-### The Prophetic Tradition
+> **﴿ وَثِيَابَكَ فَطَهِّرْ ﴾**
+> *"And your clothing purify."*
+> — Al-Muddathir: 4
 
-> The Prophet ﷺ said regarding a Bedouin who urinated in the mosque:
-> **"Pour a bucket of water over his urine."**
-> — Sahih Al-Bukhari
+### The Sunnah
 
----
+> عَنْ **أَبِي هُرَيْرَةَ** رَضِيَ اللهُ عَنْهُ قَالَ: قَامَ أَعْرَابِيٌّ فَبَالَ فِي الْمَسْجِدِ فَتَنَاوَلَهُ النَّاسُ، فَقَالَ لَهُمُ النَّبِيُّ ﷺ:
+> **« دَعُوهُ وَهَرِيقُوا عَلَى بَوْلِهِ سَجْلًا مِنْ مَاءٍ، أَوْ ذَنُوبًا مِنْ مَاءٍ، فَإِنَّمَا بُعِثْتُمْ مُيَسِّرِينَ، وَلَمْ تُبْعَثُوا مُعَسِّرِينَ »**
+> *"Leave him, and pour a bucket of water over his urine: you have been sent to make things easy, not to make them difficult."*
+> — Al-Bukhari (220)
 
-## 🎓 Scholars' Statements
+> عَنْ **أَبِي هُرَيْرَةَ** رَضِيَ اللهُ عَنْهُ أَنَّ رَسُولَ اللهِ ﷺ قَالَ:
+> **« طُهُورُ إِنَاءِ أَحَدِكُمْ إِذَا وَلَغَ فِيهِ الْكَلْبُ أَنْ يَغْسِلَهُ سَبْعَ مَرَّاتٍ أُولَاهُنَّ بِالتُّرَابِ »**
+> *"The purification of the vessel of one of you, when a dog laps from it, is to wash it seven times, the first of them with earth."*
+> — Muslim (279); without mention of earth: "If a dog drinks from the vessel of one of you, let him wash it seven times" — Al-Bukhari (172), Al-Muwatta' 2, 34
 
-> **Ibn Qudamah** (may Allah have mercy on him) said:
-> *"Impurity (Najassa) is that which one is obligated to avoid and purify oneself from for prayer."*
-> — *Al-Mughni*
-
----
-
-## 🔍 Linguistic Analysis
-
-### Vocabulary Table
-
-| Term | Root | Definition |
-|------|------|------------|
-| **Najassa** | n-j-s | Filth or dirtiness; opposite of purity |
-| **Tahara** | t-h-r | Cleanliness and freedom from impurity |
-| **Khabath** | kh-b-th | Physical impurity that must be removed |
+> عَنْ **أَسْمَاءَ بِنْتِ أَبِي بَكْرٍ** رَضِيَ اللهُ عَنْهُمَا: جَاءَتِ امْرَأَةٌ النَّبِيَّ ﷺ فَقَالَتْ: أَرَأَيْتَ إِحْدَانَا تَحِيضُ فِي الثَّوْبِ، كَيْفَ تَصْنَعُ؟ قَالَ:
+> **« تَحُتُّهُ، ثُمَّ تَقْرُصُهُ بِالْمَاءِ، وَتَنْضَحُهُ، وَتُصَلِّي فِيهِ »**
+> *A woman asked: "What should one of us do when menstrual blood gets on her garment?" He said: "She scrapes it, then rubs it with water, rinses it, and prays in it."*
+> — Al-Bukhari (227), Muslim (291)
 
 ---
 
-## 📚 Detailed Explanation
+## 🔍 Linguistic Analysis (التحليل اللغوي)
+
+### Vocabulary table
+
+| Arabic Term | Transliteration | Root | Technical Definition |
+|-------------|------------------|--------|---------------------|
+| **نَجَاسَة** | Najassa | ن-ج-س | Filth to be removed before prayer |
+| **رِجْس** | Rijs | ر-ج-س | Filth (the word in the verse of Al-An'am) |
+| **مَيْتَة** | Mayta | م-و-ت | An animal that died without lawful slaughter |
+| **دَم مَسْفُوح** | Dam Masfuh | د-م / س-ف-ح | Blood spilled out |
+| **وَلَغَ** | Walagh | و-ل-غ | To lap (said of a dog) |
+| **مَذْي** | Madhy | م-ذ-ي | Thin fluid released during arousal |
+
+---
+
+## 📚 Detailed Explanation (الشرح المفصل)
 
 ### 🔷 Definition of Najassa
 
-**Linguistically:** It means filth or dirtiness; its opposite is cleanliness and purity.
+**Linguistically:** dirt, the opposite of cleanliness.
 
-**Legally (Shari'ah):** It is a specific filth that prevents the validity of prayer and other acts of worship where purity is a condition.
+**In the Shari'ah:** filth that must be removed from the body, clothing and place of prayer.
 
-### 🔷 Types of Impurities
+### 🔷 The impurities mentioned in the texts
 
-Among the most important impure substances that a Muslim must know are:
+| Impurity | Proof | How to purify it |
+|-----------|--------|---------------------|
+| **Urine** | The Bedouin in the mosque (Al-Bukhari 220); one of the two men punished in their graves "did not protect himself from urine" (Al-Bukhari 218) | Pouring water over it |
+| **Dung** | Ibn Mas'ud brought the Prophet ﷺ two stones and a piece of dung; he took the stones, threw away the dung and said: "It is filth (riks)" (Al-Bukhari 156) | Not used for cleaning oneself |
+| **Madhy** | 'Ali: "Perform ablution and wash your private part" (Al-Bukhari 269, Muslim 303) | Washing the private part and ablution |
+| **Menstrual blood** | "She scrapes it, then rubs it with water, rinses it, and prays in it" (Al-Bukhari 227) | Scraping, rubbing with water, rinsing |
+| **An infant's urine** | 'Aisha: an infant urinated on the Prophet's ﷺ garment; he called for water and poured it over it (Al-Bukhari 222). Umm Qays: her son, not yet eating food, urinated on him; he called for water, sprinkled it and did not wash it (Al-Bukhari 223) | Pouring or sprinkling water |
+| **A dog lapping from a vessel** | Muslim (279); Al-Bukhari (172); Al-Muwatta' 2, 34 | Washing the vessel seven times |
+| **Dead animals, spilled blood, swine** | *"for indeed, it is impure"* (Al-An'am: 145) | Forbidden to eat; the hide of a dead animal becomes pure by tanning (Muslim 366) |
 
-### A. Urine and Feces of Humans
-Both are impure by the consensus of scholars.
-**Proof:** The Hadith of the Bedouin who urinated in the mosque, whereupon the Prophet ﷺ said: "Pour a bucket of water over his urine." (Narrated by Al-Bukhari).
+### 🔷 What the texts do not make impure
 
-### B. Al-Madhy and Al-Wadi
-- **Al-Madhy (Pre-seminal fluid):** A thin, sticky white fluid released during foreplay or sexual thoughts. It is impure; one must wash the private part and perform Wudu (ablution).
-- **Al-Wadi:** A thick white fluid that comes out after urination. It is impure like urine.
-
-### C. Dung and Urine of Animals Whose Meat is Not Eaten
-Such as the dung of donkeys and predatory animals.
-**Proof:** The Prophet ﷺ said regarding dung: "It is Riks (filth)." (Narrated by Al-Bukhari).
-
-### D. Spilled Blood (Dam Masfuh)
-This refers to a large amount of flowing blood. Small amounts of blood are overlooked and excused.
-**Proof:** Allah says: ﴿or spilled blood or the flesh of swine - for indeed, it is impure﴾ [Al-An'am: 145].
-
-### E. Swine Flesh (Pork)
-It is impure in all its parts.
-**Proof:** The previous verse: ﴿for indeed, it is impure (Rijs)﴾.
-
-### F. The Dog
-The saliva of a dog is impure.
-**Proof:** The Prophet ﷺ said: "The purification of the vessel of one of you, if a dog licks it, is to wash it seven times, the first of them with soil." (Narrated by Muslim).
-
-### G. Dead Animals (Carrion)
-This refers to what has died naturally without lawful slaughter (except for fish, locusts, and insects that do not have flowing blood).
-**Proof:** The Prophet ﷺ said: "Two dead things and two types of blood have been made lawful for us. As for the two dead things, they are the fish and the locust..." (Narrated by Ibn Majah).
-
-![Illustration of types of impurities](/images/courses/fiqh/najassa-types.jpg)
-
-### 🔷 Categories of Impurity
-
-#### Physical Impurity (Ayni / Hissiyya)
-This is an impurity that has a physical substance or essence, such as feces or blood. This cannot be purified in itself; rather, it must be removed.
-
-#### Ritual Impurity (Hukmi)
-This is a legal status preventing the validity of prayer, occurring when impurity falls onto a pure place (like a garment affected by urine). This becomes pure by removing the essence and trace of the impurity.
-
-### 🔷 How to Purify Impurities
-
-The general rule for purification is to use **pure water** (Mutlaq), which removes the essence, color, and smell of the impurity.
-
-| Situation | Method |
-|-----------|--------|
-| **Impurity on ground** | Pour water until the essence is gone |
-| **Impurity on clothes/body** | Wash until essence is removed |
-| **Dog licked vessel** | Wash seven times, first with soil |
+| Case | Proof |
+|-----|--------|
+| **The believer, even in janabah** | "Glory be to Allah! The believer does not become impure" (Al-Bukhari 283, Muslim 371) |
+| **The sweat of one in janabah** | Ibn 'Umar would sweat in his garment while in janabah, then pray in it (Al-Muwatta' 2, 87) |
+| **Sheep pens** | The Prophet ﷺ prayed in sheep pens before the mosque was built (Al-Bukhari 234) |
 
 ---
 
-## ⚖️ Schools' Perspectives
+## ⚖️ Points drawn from the texts
 
-| Issue | 🟡 Maliki | 🟢 Hanafi | 🔵 Shafi'i | 🟣 Hanbali |
-|-------|-----------|-----------|------------|------------|
-| **Dog saliva** | Major impurity | Major impurity | Major impurity | Major impurity |
-| **Amount for dog purification** | Dog is pure; washing the vessel 7 times is a recommended act of devotion, without soil | 3 washes | 7 washes + soil | 7 washes + soil |
-| **Small blood amount** | Excused | Excused | Not excused | Excused |
-
----
-
-## 🌍 Contemporary Applications
-
-| Situation | Ruling |
-|-----------|--------|
-| 🧴 **Alcohol-based sanitizers** | Pure according to many scholars, impure according to others |
-| 🐕 **Guide dogs touching** | Dry contact does not transfer impurity |
-| 🥩 **Gelatin from animals** | If transformation is complete, some scholars consider it pure |
-| 💉 **Blood tests** | Small amounts are excused |
+1. **The affected spot is washed:** the Prophet ﷺ had water poured over the Bedouin's urine, not over the whole mosque — Al-Bukhari (220).
+2. **Ease:** "you have been sent to make things easy, not to make them difficult" — Al-Bukhari (220).
+3. **What is seen and what is not:** 'Umar found a trace of a wet dream on his garment and said: "I wash what I have seen and sprinkle what I have not seen" — Al-Muwatta' 2, 83.
+4. **Water suffices:** menstrual blood is scraped, rubbed with water and rinsed — Al-Bukhari (227).
 
 ---
 
-## ⚠️ Common Mistakes
+## 📌 Practical Cases
 
-| ❌ Mistake | ✅ Correction |
-|-----------|--------------|
-| Thinking small blood invalidates prayer | Small amounts are excused |
-| Not washing dog contact with soil | Must use soil/earth with first wash |
-| Thinking all dead animals are impure | Fish and locusts are exceptions |
-| Excessive worry about impurity | Build upon certainty, ignore doubts |
+### 🩸 Case 1: Menstrual blood on a garment
 
----
+> **Situation**: A sister finds a stain of menstrual blood on her garment. May she pray in it after washing it?
 
-## ❓ Frequently Asked Questions
+<details>
+<summary>📜 See the answer</summary>
 
-**Q1: Is all blood impure?**
-> Small amounts are excused. Only "spilled blood" (large flowing amounts) is impure.
+The Prophet ﷺ said: **"She scrapes it, then rubs it with water, rinses it, and prays in it."** — Al-Bukhari (227), Muslim (291)
 
-**Q2: What about baby urine?**
-> Boy's urine (before eating food): sprinkle water. Girl's urine: must be washed.
-
-**Q3: Is sweat impure?**
-> No, human sweat is pure even if a person is in a state of major impurity.
+</details>
 
 ---
 
-## 🎯 Practical Action
+### 👶 Case 2: The infant who urinates
 
-**This week, commit to:**
+> **Situation**: An infant who does not yet eat food urinates on your garment.
 
-1. **Learn** the types of impurities
-2. **Know** how to purify each type
-3. **Avoid** excessive doubt (waswasa)
-4. **Remember** that Islam is a religion of ease
+<details>
+<summary>📜 See the answer</summary>
 
----
+Umm Qays bint Mihsan brought her little son, who did not yet eat food, to the Prophet ﷺ; he urinated on his garment. The Prophet ﷺ called for water, sprinkled it and did not wash it. — Al-Bukhari (223)
 
-## 📝 Closing Reminder
-
-> *Always remember that Islam is a religion of cleanliness and purity. Striving for purity is one of the reasons for gaining the love of Allah: "Indeed, Allah loves those who are constantly repentant and loves those who purify themselves."*
+</details>
 
 ---
 
-**And Allah knows best**
+### 🐕 Case 3: A dog drank from a bowl
+
+> **Situation**: A dog drank from a vessel in the house.
+
+<details>
+<summary>📜 See the answer</summary>
+
+"The purification of the vessel of one of you, when a dog laps from it, is to wash it seven times, the first of them with earth." — Muslim (279)
+
+</details>
+
+---
+
+## ❓ Self-assessment questions
+
+1. What did the Prophet ﷺ order when the Bedouin urinated in the mosque?
+2. How is a garment touched by menstrual blood purified?
+3. What must one who has emitted madhy do?
+4. Does the believer become impure when in a state of janabah?
+
+---
+
+## 📝 Lesson summary
+
+- The texts mention as impurities urine, dung, madhy, menstrual blood, dead animals, spilled blood and swine.
+- The affected spot is washed with water, without exaggeration.
+- The believer does not become impure (Al-Bukhari 283).
+
+---
+
+## 📝 Closing Invocation
+
+> **﴿ مَا يُرِيدُ اللَّهُ لِيَجْعَلَ عَلَيْكُمْ مِنْ حَرَجٍ وَلَٰكِنْ يُرِيدُ لِيُطَهِّرَكُمْ وَلِيُتِمَّ نِعْمَتَهُ عَلَيْكُمْ لَعَلَّكُمْ تَشْكُرُونَ ﴾**
+> *"Allah does not intend to make difficulty for you, but He intends to purify you and complete His favor upon you that you may be grateful."* — [Al-Ma'ida: 6]
 `;

@@ -1,193 +1,186 @@
 /**
- * Fiqh - Lesson 010: The Siwak and Acts of Natural Disposition (Fitra)
- * English Content - Standardized Format
+ * Fiqh - Lesson 010: The Siwak and the Acts of the Fitra
+ * English content - aligned on the verified French version (sources: Qur'an, Bukhari, Muslim, Sunan, Muwatta)
  */
 
-export const content = `# 📜 The Siwak and Acts of Natural Disposition (Fitra)
+export const content = `# 📜 السِّوَاكُ وَخِصَالُ الفِطْرَة — The Siwak and the Acts of the Fitra
 
-> **"The Siwak is purifying for the mouth and pleasing to the Lord."**
-> — An-Nasa'i (5); Al-Bukhari without chain (mu'allaq)
-
----
-
-## 📜 Foundational Texts
-
-### The Prophetic Tradition
-
-> Abu Hurayrah (may Allah be pleased with him) narrated:
-> **"Were it not that I would burden my Ummah, I would have commanded them to use the Siwak before every prayer."**
-> — Agreed upon
-
-> The Prophet ﷺ said:
-> **"The Siwak is purifying for the mouth and pleasing to the Lord."**
-> — An-Nasa'i (5); Al-Bukhari without chain (mu'allaq)
-
-> Abu Hurayrah (may Allah be pleased with him) narrated:
-> **"Five things are from the Fitra: circumcision, shaving the pubic hair, trimming the nails, plucking the armpit hair, and trimming the mustache."**
-> — Agreed upon
+> *"The siwak purifies the mouth and pleases the Lord."* — The Prophet ﷺ (An-Nasa'i 5)
 
 ---
 
-## 🎓 Scholars' Statements
+## 📜 Foundational Texts (النصوص الأساسية)
 
-> **Ibn Al-Qayyim** (may Allah have mercy on him) said:
-> *"The acts of Fitra combine purification of the outward and inward, and they are among the beauties of Islam."*
+### The Qur'an
 
----
-
-## 🔍 Linguistic Analysis
-
-### Vocabulary Table
-
-| Term | Root | Definition |
-|------|------|------------|
-| **Siwak** | s-w-k | Rubbing; toothstick |
-| **Fitra** | f-t-r | Natural disposition |
-| **Khitan** | kh-t-n | Circumcision |
-| **Istihdad** | h-d-d | Shaving pubic hair |
+> **﴿ وَثِيَابَكَ فَطَهِّرْ ﴾**
+> *"And your clothing purify."*
+> — Al-Muddathir: 4
 
 ---
 
-## 📚 Detailed Explanation
+### The Sunnah
 
-### 🔷 Part One: The Siwak
+> عَنْ **أَبِي هُرَيْرَةَ** رَضِيَ اللهُ عَنْهُ أَنَّ رَسُولَ اللهِ ﷺ قَالَ:
+> **« لَوْلَا أَنْ أَشُقَّ عَلَى أُمَّتِي أَوْ عَلَى النَّاسِ لَأَمَرْتُهُمْ بِالسِّوَاكِ مَعَ كُلِّ صَلَاةٍ »**
+> *"Had I not feared making things hard for my community — or: for the people —, I would have ordered them to use the siwak with every prayer."*
+> — Al-Bukhari (887); Muslim (252): "at every prayer (عِنْدَ كُلِّ صَلَاةٍ)"
 
-#### Definition
-**Linguistically:** Rubbing.
-**Legally:** Using a stick on the teeth to remove what is on them.
+> عَنْ **عَائِشَةَ** رَضِيَ اللهُ عَنْهَا أَنَّ النَّبِيَّ ﷺ قَالَ:
+> **« السِّوَاكُ مَطْهَرَةٌ لِلْفَمِ مَرْضَاةٌ لِلرَّبِّ »**
+> *"The siwak purifies the mouth and pleases the Lord."*
+> — An-Nasa'i (5)
 
-#### Ruling
-**Emphasized Sunnah** at all times.
+> عَنْ **أَبِي هُرَيْرَةَ** رَضِيَ اللهُ عَنْهُ عَنِ النَّبِيِّ ﷺ قَالَ:
+> **« الْفِطْرَةُ خَمْسٌ - أَوْ خَمْسٌ مِنَ الْفِطْرَةِ -: الْخِتَانُ، وَالِاسْتِحْدَادُ، وَتَقْلِيمُ الْأَظْفَارِ، وَنَتْفُ الْإِبْطِ، وَقَصُّ الشَّارِبِ »**
+> *"The fitra is five things — or: five things are part of the fitra —: circumcision, shaving the pubic hair, clipping the nails, plucking the armpit hair and trimming the moustache."*
+> — Al-Bukhari (5889), Muslim (257)
 
-#### Times When Recommended
+> عَنْ **عَائِشَةَ** رَضِيَ اللهُ عَنْهَا قَالَتْ: قَالَ رَسُولُ اللهِ ﷺ:
+> **« عَشْرٌ مِنَ الْفِطْرَةِ: قَصُّ الشَّارِبِ، وَإِعْفَاءُ اللِّحْيَةِ، وَالسِّوَاكُ، وَاسْتِنْشَاقُ الْمَاءِ، وَقَصُّ الْأَظْفَارِ، وَغَسْلُ الْبَرَاجِمِ، وَنَتْفُ الْإِبْطِ، وَحَلْقُ الْعَانَةِ، وَانْتِقَاصُ الْمَاءِ »**
+> *"Ten things are part of the fitra: trimming the moustache, letting the beard grow, the siwak, drawing water into the nose, clipping the nails, washing the finger joints, plucking the armpit hair, shaving the pubic hair and cleaning oneself with water."*
+> — Muslim (261)
 
-| Time | Evidence |
-|------|----------|
-| **Before every prayer** | "I would have commanded before every prayer" |
-| **With every Wudu** | "With every Wudu" |
-| **When entering the house** | First thing Prophet ﷺ did |
-| **Upon waking from sleep** | He ﷺ used Siwak when waking at night |
-| **When reciting Quran** | To purify the mouth |
-| **When mouth changes** | From food, drink, or sleep |
-| **When entering mosque** | Out of respect |
+> عَنْ **أَنَسٍ** رَضِيَ اللهُ عَنْهُ قَالَ:
+> **« وُقِّتَ لَنَا فِي قَصِّ الشَّارِبِ، وَتَقْلِيمِ الْأَظْفَارِ، وَنَتْفِ الْإِبْطِ، وَحَلْقِ الْعَانَةِ: أَنْ لَا نَتْرُكَ أَكْثَرَ مِنْ أَرْبَعِينَ لَيْلَةً »**
+> *"A time limit was set for us for trimming the moustache, clipping the nails, plucking the armpit hair and shaving the pubic hair: that we not leave them more than forty nights."*
+> — Muslim (258)
 
-#### How to Use the Siwak
+---
 
-1. Start with the **right side**
-2. Brush **horizontally** across teeth
-3. With right or left hand (flexible)
-4. Clean the **tongue** as well
+## 🔍 Linguistic Analysis (التحليل اللغوي)
 
-#### Siwak for the Fasting Person
+| Arabic Term | Transliteration | Root | Technical Definition |
+|-------------|------------------|--------|---------------------|
+| **السِّوَاك** | As-Siwāk | س-و-ك | A stick for rubbing the teeth |
+| **الفِطْرَة** | Al-Fiṭra | ف-ط-ر | The original nature upon which Allah created mankind |
+| **الخِتَان** | Al-Khitān | خ-ت-ن | Circumcision |
+| **الِاسْتِحْدَاد** | Al-Istiḥdād | ح-د-د | Shaving the pubic hair |
+| **إِعْفَاء اللِّحْيَة** | I'fā' al-liḥya | ع-ف-و | Letting the beard grow |
+| **قَصُّ الشَّارِب** | Qaṣṣ ash-shārib | ق-ص-ص | Trimming the moustache |
+| **البَرَاجِم** | Al-Barājim | ب-ر-ج-م | The finger joints |
 
-| Time | Ruling |
+---
+
+## 📚 Detailed Explanation (الشرح المفصل)
+
+### 🔷 The Siwak
+
+**Definition:** rubbing the teeth and mouth with a stick to clean them.
+
+**Status:** recommended; the Prophet ﷺ did not make it obligatory so as not to impose hardship (Al-Bukhari 887).
+
+### 🔷 The Times of the Siwak in the texts
+
+| Time | Proof |
+|--------|--------|
+| **At every prayer** | "I would have ordered them to use the siwak with every prayer" (Al-Bukhari 887, Muslim 252) |
+| **At every ablution** | Abu Hurayra: "Had he not feared making things hard for his community, he would have ordered them to use the siwak with every ablution" (Al-Muwatta' 2, 114) |
+| **On entering the house** | 'Aisha: "When the Prophet ﷺ entered his house, he would begin with the siwak" (Muslim 253) |
+| **On rising at night** | Hudhayfa: "When the Prophet ﷺ got up at night, he would rub his mouth with the siwak" (Al-Bukhari 245, Muslim 255) |
+
+---
+
+### 🔷 The Acts of the Fitra
+
+| Act | Proof |
 |------|--------|
-| Early in the day | ✅ Recommended without dispute |
-| Later in the day | ✅ Recommended (correct opinion) |
+| **Circumcision** (الخِتَان) | Al-Bukhari (5889), Muslim (257); "Ibrahim circumcised himself at the age of eighty" (Al-Bukhari 3356) |
+| **Trimming the moustache** (قَصُّ الشَّارِب) | Al-Bukhari (5889); "Trim the moustaches closely" (Muslim 259) |
+| **Letting the beard grow** (إِعْفَاء اللِّحْيَة) | "Be different from the polytheists: let the beard grow abundant and trim the moustache" (Al-Bukhari 5892); "Let the beard grow" (Muslim 259) |
+| **The siwak** | Muslim (261) |
+| **Drawing water into the nose** | Muslim (261) |
+| **Clipping the nails** | Al-Bukhari (5889), Muslim (261) |
+| **Washing the finger joints** | Muslim (261) |
+| **Plucking the armpit hair** | Al-Bukhari (5889), Muslim (261) |
+| **Shaving the pubic hair** | Al-Bukhari (5889), Muslim (261) |
+| **Cleaning oneself with water** | Muslim (261) |
 
-### 🔷 Part Two: Acts of Fitra
+> ℹ️ The hadith of the ten acts (Muslim 261) only mentions nine: the narrator says he forgot the tenth, "unless it was rinsing the mouth". Circumcision is in the hadith of the five acts (Al-Bukhari 5889, Muslim 257).
 
-#### The Ten Acts of Fitra
+### 🔷 The Limit of Forty Nights
 
-| # | Act | Ruling |
-|---|-----|--------|
-| 1 | **Circumcision** (males) | Obligatory |
-| 2 | **Shaving pubic hair** | Emphasized Sunnah |
-| 3 | **Trimming nails** | Emphasized Sunnah |
-| 4 | **Plucking armpit hair** | Emphasized Sunnah |
-| 5 | **Trimming mustache** | Emphasized Sunnah |
-| 6 | **Growing the beard** | Obligatory |
-| 7 | **Siwak** | Emphasized Sunnah |
-| 8 | **Rinsing nose** | Sunnah (some: obligatory) |
-| 9 | **Washing finger joints** | Sunnah |
-| 10 | **Istinja** | Obligatory |
+According to Anas, a limit was set: not to leave the moustache, nails, armpits and pubic hair more than **forty nights** (Muslim 258).
 
-#### Time Limit for Acts of Fitra
+### 🟡 What Al-Muwatta' reports
 
-> Anas said: **"Not to leave it for more than forty nights."** — Sahih Muslim
-
-| Act | Maximum Duration |
-|-----|------------------|
-| Trimming mustache | 40 days |
-| Trimming nails | 40 days |
-| Plucking armpit hair | 40 days |
-| Shaving pubic hair | 40 days |
+| Point | Text |
+|-------|-------|
+| **The five acts** | Abu Hurayra: "Five things are part of the fitra: clipping the nails, trimming the moustache, plucking the armpit hair, shaving the pubic hair and circumcision" (Al-Muwatta' 49, 3) |
+| **The moustache** | Malik: "One takes from the moustache until the edge of the lip shows; one does not shave it off entirely, which would be disfiguring oneself" (Al-Muwatta' 49, 4) |
+| **Ibn 'Umar's beard** | When he performed Hajj or 'Umrah, Ibn 'Umar would take hold of his beard and cut what exceeded his grip (Al-Bukhari 5892) |
 
 ---
 
-## ⚖️ Schools' Perspectives
+## ⚖️ Points drawn from the texts
 
-| Issue | 🟡 Maliki | 🟢 Hanafi | 🔵 Shafi'i | 🟣 Hanbali |
-|-------|-----------|-----------|------------|------------|
-| **Circumcision** | Obligatory | Sunnah | Obligatory | Obligatory |
-| **Beard shaving** | Haram | Haram | Disliked | Haram |
-| **Siwak while fasting** | Permissible | Disliked later | Disliked later | Permissible |
-
----
-
-## 🌍 Contemporary Applications
-
-| Situation | Ruling |
-|-----------|--------|
-| 🪥 **Modern toothbrush** | Valid substitute for Siwak |
-| 🪒 **Laser hair removal** | Permissible for pubic/armpit |
-| 💅 **Nail clipping order** | Start with right hand |
-| 🧔 **Trimming beard** | Permitted beyond fist length |
+1. **The siwak is strongly recommended:** the Prophet ﷺ would have ordered it at every prayer had he not feared hardship (Al-Bukhari 887).
+2. **The fitra is cleanliness of the body:** nails, armpits, pubic hair, moustache (Al-Bukhari 5889).
+3. **A limit of forty nights** for this care (Muslim 258).
+4. **Letting the beard grow** is a command of the Prophet ﷺ (Al-Bukhari 5892, Muslim 259).
 
 ---
 
-## ⚠️ Common Mistakes
+## 📌 Practical Cases
 
-| ❌ Mistake | ✅ Correction |
-|-----------|--------------|
-| Shaving the beard | Forbidden according to majority |
-| Leaving Fitra acts > 40 days | Should be maintained regularly |
-| Thinking Siwak is outdated | Still Sunnah even with toothbrush |
-| Ignoring finger joints | Wash them in Wudu |
+### 🏠 Case 1: Coming home
 
----
+> **Situation**: You come home from work. What did the Prophet ﷺ do first on entering his house?
 
-## ❓ Frequently Asked Questions
+<details>
+<summary>📜 See the answer</summary>
 
-**Q1: Can I use a toothbrush instead of Siwak?**
-> ✅ Yes, but using actual Siwak is better for the Sunnah.
+'Aisha: **"When the Prophet ﷺ entered his house, he would begin with the siwak."** — Muslim (253)
 
-**Q2: Is shaving the beard permitted?**
-> ❌ No, it's forbidden according to the majority of scholars.
-
-**Q3: Can I use any method for hair removal?**
-> ✅ Yes, shaving, plucking, waxing, or laser are all permissible.
-
-**Q4: Is circumcision obligatory for converts?**
-> According to majority, yes, before puberty or upon conversion.
+</details>
 
 ---
 
-## 🎯 Practical Action
+### 💅 Case 2: Nails and hair
 
-**This week, commit to:**
+> **Situation**: How long may nails and the hair of the pubic area and armpits be left without care?
 
-1. **Use Siwak** at least once daily
-2. **Check** your Fitra acts (nails, etc.)
-3. **Don't exceed** 40 days without trimming
-4. **Grow** your beard if you shave it
+<details>
+<summary>📜 See the answer</summary>
 
----
+Anas: "A time limit was set for us [...]: that we not leave them more than forty nights." — Muslim (258)
 
-## 📝 Summary Table
-
-| Act | Ruling |
-|-----|--------|
-| Circumcision (males) | Obligatory |
-| Growing the beard | Obligatory |
-| Trimming the mustache | Emphasized Sunnah |
-| Shaving pubic hair | Emphasized Sunnah |
-| Plucking armpit hair | Emphasized Sunnah |
-| Trimming nails | Emphasized Sunnah |
-| The Siwak | Emphasized Sunnah |
-| Istinja | Obligatory |
+</details>
 
 ---
 
-**And Allah knows best**
+### 🧔 Case 3: The moustache
+
+> **Situation**: How should the moustache be trimmed?
+
+<details>
+<summary>📜 See the answer</summary>
+
+"Trim the moustaches closely" (Muslim 259). 🟡 Malik: "One takes from the moustache until the edge of the lip shows; one does not shave it off entirely." — Al-Muwatta' 49, 4
+
+</details>
+
+---
+
+## ❓ Self-assessment questions
+
+1. Why did the Prophet ﷺ not make the siwak obligatory?
+2. Name three times when the Prophet ﷺ used the siwak.
+3. What are the five acts of the fitra in the hadith of Abu Hurayra?
+4. What limit does Anas report for this care?
+
+---
+
+## 📝 Lesson summary
+
+- The siwak purifies the mouth and pleases the Lord (An-Nasa'i 5).
+- The acts of the fitra: circumcision, shaving the pubic hair, nails, armpits, moustache, beard, siwak...
+- No more than forty nights for nails and hair (Muslim 258).
+
+---
+
+## 📝 Closing Invocation
+
+> **﴿ إِنَّ اللَّهَ يُحِبُّ التَّوَّابِينَ وَيُحِبُّ الْمُتَطَهِّرِينَ ﴾**
+> *"Indeed, Allah loves those who are constantly repentant and loves those who purify themselves."* — [Al-Baqara: 222]
 `;
