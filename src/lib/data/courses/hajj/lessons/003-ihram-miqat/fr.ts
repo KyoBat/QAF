@@ -1,51 +1,28 @@
 /**
  * Hajj - Leçon 003: L'Ihram et les Miqat
- * Entrée en État de Sacralisation - Les Limites Spatiales et Temporelles
- * Contenu en Français - Approche Savante et Qualitative
+ * Contenu en Français - version vérifiée (sources : Coran, Bukhari, Muslim, Muwatta)
  */
 
 export const content = `# 📜 الإِحْرَامُ وَالمَوَاقِيت — L'Ihram et les Miqat
 
-> L'Ihram est la **porte d'entrée** dans les rites du Hajj et de la 'Umra. C'est un état spirituel et physique qui transforme le pèlerin en un serviteur dévoué, dépouillé de tout ornement mondain. Les Miqat sont les **frontières sacrées** établies par le Prophète ﷺ que nul ne peut franchir sans être en état de sacralisation.
+> L'Ihram est l'**entrée** dans les rites du Hajj et de la 'Umra. Les Miqat sont les lieux fixés par le Prophète ﷺ pour y entrer.
 
 ---
 
-## 📖 Texte Fondateur (النص التأسيسي)
+## 📖 Textes Fondateurs
 
 ### 🔷 Le Hadith des Miqat
 
-عَنِ ابْنِ عَبَّاسٍ رَضِيَ اللهُ عَنْهُمَا قَالَ:
-
-**« وَقَّتَ رَسُولُ اللهِ ﷺ لِأَهْلِ الْمَدِينَةِ ذَا الْحُلَيْفَةِ، وَلِأَهْلِ الشَّامِ الْجُحْفَةَ، وَلِأَهْلِ نَجْدٍ قَرْنَ الْمَنَازِلِ، وَلِأَهْلِ الْيَمَنِ يَلَمْلَمَ، هُنَّ لَهُنَّ وَلِمَنْ أَتَى عَلَيْهِنَّ مِنْ غَيْرِ أَهْلِهِنَّ مِمَّنْ أَرَادَ الْحَجَّ وَالْعُمْرَةَ »**
-
-*« Le Messager d'Allah ﷺ a fixé comme Miqat : pour les habitants de Médine, Dhul-Hulaifa ; pour ceux du Sham, Al-Juhfa ; pour ceux du Najd, Qarn Al-Manazil ; pour ceux du Yémen, Yalamlam. Ces lieux sont pour eux et pour quiconque y passe venant d'ailleurs, s'il veut accomplir le Hajj ou la 'Umra. »*
+> **« وَقَّتَ رَسُولُ اللَّهِ ﷺ لأَهْلِ الْمَدِينَةِ ذَا الْحُلَيْفَةِ، وَلأَهْلِ الشَّأْمِ الْجُحْفَةَ، وَلأَهْلِ نَجْدٍ قَرْنَ الْمَنَازِلِ، وَلأَهْلِ الْيَمَنِ يَلَمْلَمَ، فَهُنَّ لَهُنَّ وَلِمَنْ أَتَى عَلَيْهِنَّ مِنْ غَيْرِ أَهْلِهِنَّ، لِمَنْ كَانَ يُرِيدُ الْحَجَّ وَالْعُمْرَةَ »**
+>
+> *« Le Messager d'Allah ﷺ a fixé comme Miqat : pour les habitants de Médine, Dhul-Hulaifa ; pour ceux du Sham, Al-Juhfa ; pour ceux du Najd, Qarn Al-Manazil ; pour ceux du Yémen, Yalamlam. Ces lieux sont pour eux et pour quiconque y passe venant d'ailleurs, s'il veut accomplir le Hajj ou la 'Umra. »*
+> — [Al-Bukhari (1526), Muslim (1181) ; Al-Muwaṭṭa' 20, 24 (hadith d'Ibn 'Umar)]
 
 ### 🔷 Le Verset des Mois du Hajj
 
 > **﴿ الْحَجُّ أَشْهُرٌ مَعْلُومَاتٌ فَمَن فَرَضَ فِيهِنَّ الْحَجَّ فَلَا رَفَثَ وَلَا فُسُوقَ وَلَا جِدَالَ فِي الْحَجِّ ﴾**
 >
 > *« Le Hajj a lieu dans des mois connus. Quiconque s'y engage, point de rapport [conjugal], point de perversité, point de dispute durant le Hajj. »* [Al-Baqara : 197]
-
-### 📚 Référencement (التخريج)
-
-| Source | Numéro | Statut |
-|--------|--------|--------|
-| **Sahih Al-Bukhari** | 1526 | ✅ Sahih |
-| **Sahih Muslim** | 1181 | ✅ Sahih |
-| **Sunan An-Nasai** | 2656 | ✅ Sahih |
-| **Sunan Abu Dawud** | 1737 | ✅ Sahih |
-
----
-
-## 🎓 Paroles des Savants (أقوال العلماء)
-
-| Savant | Citation |
-|--------|----------|
-| **Imam Malik** رحمه الله | *« L'Ihram est l'**intention** d'entrer dans les rites. C'est un pilier (rukn) du Hajj sans lequel le pèlerinage n'est pas valide. »* — *Al-Mudawwana* |
-| **Ibn Rushd Al-Jadd** رحمه الله | *« Les Miqat sont des **limites divines** (حدود الله). Les dépasser sans Ihram est une transgression qui nécessite une expiation. »* — *Al-Muqaddimat* |
-| **Al-Qadi 'Iyad** رحمه الله | *« La sagesse des Miqat est de **préparer spirituellement** le pèlerin avant d'entrer dans le territoire sacré. »* — *Ikmal Al-Mu'lim* |
-| **Sheikh Khalil** رحمه الله | *« L'Ihram comprend : l'intention, puis la Talbiya, avec interdiction des vêtements cousus pour l'homme et du voile facial pour la femme. »* — *Mukhtasar Khalil* |
-| **Ibn Abd Al-Barr** رحمه الله | *« Le consensus (Ijma') est établi sur les cinq Miqat mentionnés dans le hadith d'Ibn 'Abbas. »* — *Al-Istidhkar* |
 
 ---
 
@@ -61,8 +38,6 @@ export const content = `# 📜 الإِحْرَامُ وَالمَوَاقِيت
 | **الإِزَار** | Al-Izar | أ ز ر | Pagne noué à la taille |
 | **الرِّدَاء** | Ar-Rida' | ر د ي | Étoffe portée sur les épaules |
 | **النُّسُك** | An-Nusuk | ن س ك | Rite, acte d'adoration |
-| **ذُو الحُلَيْفَة** | Dhul-Hulaifa | ح ل ف | Lieu planté de "Halfa" (jonc) |
-| **الجُحْفَة** | Al-Juhfa | ج ح ف | Lieu emporté par les crues |
 
 ### 📐 Analyse Grammaticale
 
@@ -70,261 +45,109 @@ export const content = `# 📜 الإِحْرَامُ وَالمَوَاقِيت
 |---------|---------|
 | **وَقَّتَ** | فعل ماض مضعف — verbe au passé intensif (fixer précisément) |
 | **لِأَهْلِ** | جار ومجرور — pour les habitants de |
-| **هُنَّ لَهُنَّ** | ضمير عائد على المواقيت — pronom renvoyant aux Miqat |
-| **مِمَّنْ أَرَادَ** | من الموصولة — pronom relatif "quiconque veut" |
+| **فَهُنَّ لَهُنَّ** | ضمير عائد على المواقيت — pronom renvoyant aux Miqat |
+| **لِمَنْ كَانَ يُرِيدُ** | من الموصولة — pronom relatif "quiconque veut" |
 
-### 💡 Point de Balaghah
-
-L'expression **« هُنَّ لَهُنَّ وَلِمَنْ أَتَى عَلَيْهِنَّ »** (Ces lieux sont pour eux et pour quiconque y passe) montre l'**universalité** de ces limites : elles s'appliquent aux résidents ET aux voyageurs de passage.
+> 💡 **« فَهُنَّ لَهُنَّ وَلِمَنْ أَتَى عَلَيْهِنَّ »** : chaque Miqat vaut pour ses habitants et pour quiconque y passe en venant d'ailleurs.
 
 ---
 
 ## 📚 Explication Détaillée (الشرح المفصل)
 
-### 1️⃣ Définition de l'Ihram
+### 1️⃣ Les Miqat Spatiaux (المواقيت المكانية)
 
-#### 📌 Sens Linguistique
-**Ihram** vient de la racine **ح ر م** (haram) qui signifie "rendre interdit" ou "rendre sacré". Le pèlerin s'interdit des choses qui lui étaient permises.
+| Miqat | Pour | Source |
+|-------|------|--------|
+| **ذُو الحُلَيْفَة** | Médine | Al-Bukhari 1526 |
+| **الجُحْفَة** | Le Sham | Al-Bukhari 1526 |
+| **قَرْن المَنَازِل** | Le Najd | Al-Bukhari 1526 |
+| **يَلَمْلَم** | Le Yémen | Al-Bukhari 1526 |
+| **ذَات عِرْق** | L'Irak | Fixé par 'Umar (Al-Bukhari 1531) |
 
-#### 📌 Sens Technique
-L'Ihram est l'**intention ferme** d'entrer dans les rites du Hajj ou de la 'Umra, accompagnée de la Talbiya et de l'interdiction de certains actes.
+> Celui qui habite en deçà des Miqat entre en Ihram de chez lui, et ainsi de suite jusqu'aux gens de La Mecque, qui entrent en Ihram depuis La Mecque (Al-Bukhari 1526).
 
-| Composante | Explication |
-|------------|-------------|
-| **L'intention (النية)** | Pilier selon tous les savants |
-| **La Talbiya** | Sunnah mu'akkada (recommandée fortement) |
-| **Les interdictions** | Découlent de l'entrée en Ihram |
+### 2️⃣ Les Miqat Temporels (المواقيت الزمانية)
 
-### 2️⃣ Les Miqat Spatiaux (المواقيت المكانية)
-
-Les cinq Miqat établis par le Prophète ﷺ :
-
-| Miqat | Nom Actuel | Distance de La Mecque | Pour les habitants de |
-|-------|------------|----------------------|----------------------|
-| **ذُو الحُلَيْفَة** | Abyar Ali | ~450 km | Médine et au-delà (nord) |
-| **الجُحْفَة** | Rabigh | ~183 km | Égypte, Maghreb, Syrie, Europe |
-| **قَرْن المَنَازِل** | As-Sayl Al-Kabir | ~75 km | Najd, Taïf, pays du Golfe |
-| **يَلَمْلَم** | As-Sa'diyya | ~92 km | Yémen, Inde, Asie du Sud-Est |
-| **ذَات عِرْق** | Ad-Dariba | ~94 km | Irak, Iran, Asie centrale |
-
-### 3️⃣ Les Miqat Temporels (المواقيت الزمانية)
-
-Le Hajj ne peut être accompli qu'à une période précise :
-
-| Période | Détail |
+| Élément | Source |
 |---------|--------|
-| **Début** | 1er Shawwal |
-| **Fin de l'Ihram** | Jusqu'à l'aube du 10 Dhul-Hijja (avant Arafat) |
-| **Fin des rites** | 13 Dhul-Hijja (Ayyam At-Tashriq) |
+| **Les mois du Hajj** | « Des mois connus » (Al-Baqara : 197) ; Ibn 'Umar : Shawwal, Dhul-Qi'da et Dhul-Hijja (Al-Muwaṭṭa' 20, 61) |
+| **Dernier moment pour Arafat** | Ibn 'Umar : celui qui ne s'est pas tenu à Arafat avant l'aube de la nuit de Muzdalifa a manqué le Hajj (Al-Muwaṭṭa' 20, 171) |
+| **La 'Umra hors des mois du Hajj** | 'Umar conseillait de séparer Hajj et 'Umra, en faisant la 'Umra hors des mois du Hajj (Al-Muwaṭṭa' 20, 65) |
 
-> **Note :** La 'Umra peut être accomplie toute l'année.
+### 3️⃣ Avant l'Ihram
 
-### 4️⃣ Les Actes Sunnah avant l'Ihram
+| Acte | Source |
+|------|--------|
+| **Le Ghusl** | Le Prophète ﷺ ordonna à Asmâ' bint 'Umays, qui venait d'accoucher, de faire le Ghusl et d'entrer en Ihram (Muslim 1218) ; Ibn 'Umar faisait le Ghusl pour l'Ihram (Al-Muwaṭṭa', livre du Hajj) |
+| **Se peigner, s'huiler, mettre Izar et Rida'** | Le Prophète ﷺ partit de Médine après s'être peigné, huilé et vêtu de son Izar et de son Rida' (Al-Bukhari 1545) |
+| **Le parfum** | 🟡 'Aïsha : « J'ai parfumé le Messager d'Allah ﷺ pour son Ihram avant qu'il n'y entre » (Al-Bukhari 1539, Muslim 1189) ; mais 'Umar, sentant le parfum de Mu'awiya au Miqat, lui ordonna d'aller le laver (Al-Muwaṭṭa', livre du Hajj) |
+| **Prier puis entrer en Ihram** | Le Prophète ﷺ priait deux rak'as à la mosquée de Dhul-Hulaifa, puis commençait la Talbiya une fois sa chamelle debout (Al-Muwaṭṭa' 20, 30) |
 
-| Acte | Statut | Dalil |
-|------|--------|-------|
-| **Le Ghusl** | Sunnah mu'akkada | Pratique du Prophète ﷺ |
-| **Couper les ongles** | Sunnah | Pour la propreté |
-| **Tailler les poils** | Sunnah | Aisselles et pubis |
-| **Se parfumer** | Sunnah | Avant l'Ihram seulement |
-| **Porter des vêtements blancs** | Sunnah | Pour l'homme |
-
-### 5️⃣ Les Vêtements de l'Ihram
+### 4️⃣ Les Vêtements de l'Ihram
 
 #### 👨 Pour l'homme :
 
-| Élément | Description | Règle |
-|---------|-------------|-------|
-| **Izar** | Pagne blanc non cousu | Obligatoire |
-| **Rida'** | Étoffe sur les épaules | Obligatoire |
-| **Sandales** | Découvrant le talon et le dessus du pied | Sunnah |
-| **Interdit** | Vêtements cousus, couvre-chef | Péché + Fidya |
+> Le Prophète ﷺ dit : le Muhrim ne porte ni chemise, ni turban, ni pantalon, ni burnous, ni chaussons, sauf celui qui ne trouve pas de sandales : qu'il porte des chaussons coupés sous les chevilles ; et pas de vêtement touché par le safran ou le wars. [Al-Bukhari (1542), Muslim (1177)]
 
 #### 👩 Pour la femme :
 
-| Élément | Description | Règle |
-|---------|-------------|-------|
-| **Vêtements normaux** | Tout habit pudique | Permis |
-| **Visage** | Doit être découvert | Interdit de porter le Niqab |
-| **Mains** | Doivent être découvertes | Interdit de porter les gants |
+> « La femme en Ihram ne porte pas le niqab ni les gants. » [Al-Bukhari (1838)]
 
 ---
 
-## 6️⃣ La Talbiya (التلبية)
+## 5️⃣ La Talbiya (التلبية)
 
 ### 📌 La Formule
 
 > **« لَبَّيْكَ اللَّهُمَّ لَبَّيْكَ، لَبَّيْكَ لاَ شَرِيكَ لَكَ لَبَّيْكَ، إِنَّ الْحَمْدَ وَالنِّعْمَةَ لَكَ وَالْمُلْكَ، لاَ شَرِيكَ لَكَ »**
+>
+> *« Me voici, ô Allah, me voici ! Me voici, Tu n'as pas d'associé, me voici ! Certes, la louange, la grâce et la royauté T'appartiennent. Tu n'as pas d'associé. »*
+> — [Al-Bukhari (1549), Muslim (1184) ; Al-Muwaṭṭa' 20, 29]
 
-*« Me voici, ô Allah, me voici ! Me voici, Tu n'as pas d'associé, me voici ! Certes, la louange, la grâce et la royauté T'appartiennent. Tu n'as pas d'associé. »*
+### 📌 Élever la voix
 
-### 📌 Signification de "Labbayk"
+| Règle | Source |
+|-------|--------|
+| **Les hommes élèvent la voix** | « Jibril vint me dire d'ordonner à mes compagnons d'élever la voix dans la Talbiya » (Al-Muwaṭṭa' 20, 35) |
+| **Les femmes** | 🟡 Mālik rapporte des savants : la femme ne la dit qu'à voix assez haute pour s'entendre elle-même (Al-Muwaṭṭa', livre du Hajj) |
+| **Après les prières et en montant une côte** | 🟡 Mālik a entendu des savants le recommander (Al-Muwaṭṭa', livre du Hajj) |
 
-| Interprétation | Savant |
-|----------------|--------|
-| *« Je réponds à Ton appel encore et encore »* | Al-Khalil ibn Ahmad |
-| *« Je suis à Ton service constamment »* | Ibn Al-Athir |
-| *« Mon amour et ma soumission sont pour Toi »* | Al-Azhari |
+### 📌 Quand cesse-t-on la Talbiya ?
 
-### 📌 Moments de la Talbiya
-
-| Moment | Statut |
-|--------|--------|
-| Au début de l'Ihram | Sunnah mu'akkada |
-| En montant une côte | Sunnah |
-| En descendant une vallée | Sunnah |
-| Après chaque prière | Sunnah |
-| À la rencontre de groupes | Sunnah |
-
----
-
-## ⚖️ Points de vue des Écoles (مسائل الخلاف)
-
-### 🔹 Quand cesse-t-on la Talbiya ?
-
-| Madhhab | Moment de l'arrêt | Dalil |
-|---------|-------------------|-------|
-| 🟡 **Malikite** | Après le premier jet à Jamarat Al-'Aqaba | *« Le Prophète ﷺ cessa la Talbiya au jet »* |
-| 🟢 Hanafite | Au début du jet | Même hadith, interprétation différente |
-| 🔵 Shafiite | À la vue de la Ka'ba (pour la 'Umra) | Athar de 'Umar |
-| 🟣 Hanbalite | Au début du jet | Comme les Hanafites |
-
-### 🔹 Celui qui passe le Miqat sans Ihram
-
-| Madhhab | Règle |
-|---------|-------|
-| 🟡 **Malikite** | S'il revient au Miqat : pas de dam. S'il ne revient pas : **dam obligatoire** |
-| 🟢 Hanafite | Dam obligatoire dans tous les cas |
-| 🔵 Shafiite | Dam obligatoire s'il ne revient pas |
-| 🟣 Hanbalite | Dam obligatoire s'il ne revient pas |
-
----
-
-## 📊 Applications Modernes (التطبيقات المعاصرة)
-
-| Situation | Règle |
-|-----------|-------|
-| **Voyage en avion** | Ihram avant d'atteindre le Miqat aérien (annoncé par la compagnie) |
-| **Transit à Jeddah** | Jeddah est après les Miqat ; Ihram avant d'atterrir |
-| **Résident de Jeddah** | Son Miqat est sa maison (il est dans le Hil) |
-| **Habitant de La Mecque** | Pour le Hajj : de sa maison. Pour la 'Umra : sortir au Hil (Tan'im) |
-| **Vêtements d'Ihram médicaux** | Permis pour nécessité avec Fidya |
-| **Ceinture avec poches** | Permise pour l'homme |
+| Cas | Source |
+|-----|--------|
+| **Hajj** | 🟡 'Ali la disait jusqu'au déclin du soleil le jour d'Arafat ; Mālik : « C'est ce que font toujours les savants de notre ville » (Al-Muwaṭṭa' 20, 42) |
+| **'Umra** | 🟡 Mālik : celui qui est entré en Ihram à un Miqat cesse la Talbiya en arrivant au Haram (Al-Muwaṭṭa' 20, 58) |
 
 ---
 
 ## 🎯 Cas Contemporains
 
-### ✈️ Cas 1: Vol Direct vers Jeddah Sans Passer par un Miqat Terrestre
+### ✈️ Cas 1: Vol Direct vers Jeddah
 
-> **Situation:** Moussa prend un vol direct Paris-Jeddah. L'avion ne survole aucun des Miqat terrestres traditionnels. À quel moment doit-il entrer en état d'Ihram ?
+> **Situation:** Moussa prend un vol direct Paris-Jeddah pour la 'Umra. À quel moment doit-il entrer en état d'Ihram ?
 
 **❓ Comment déterminer le bon moment pour l'Ihram en vol ?**
 
 <details>
 <summary>📜 Voir la réponse</summary>
 
-**📖 Analyse:**
-
-| Critère | Application |
-|---------|-------------|
-| Miqat aérien | Aligné avec le Miqat terrestre le plus proche |
-| Annonce pilote | Généralement 30-45 min avant l'atterrissage |
-| Précaution | Faire l'Ihram avant le survol du point |
-
-> 💡 **Règle:** Les compagnies aériennes annoncent généralement le passage du Miqat. Il faut être en Ihram **avant** ce point. En cas de doute, mieux vaut faire l'Ihram plus tôt (avant le décollage ou à l'aéroport) que risquer de dépasser le Miqat.
+> 💡 **Règle:** Les Miqat valent « pour quiconque y passe venant d'ailleurs, s'il veut accomplir le Hajj ou la 'Umra » (Al-Bukhari 1526). Moussa entre donc en Ihram avant de passer le Miqat de sa route.
 
 </details>
 
 ---
 
-### 📍 Cas 2: Transit à Dubaï puis Jeddah
+### 🚿 Cas 2: Vêtements d'Ihram Mis à l'Hôtel
 
-> **Situation:** Salma voyage de Kuala Lumpur à Jeddah avec une escale de 6 heures à Dubaï. Elle se demande si elle doit entrer en Ihram avant le premier vol ou pendant l'escale.
-
-**❓ Où et quand doit-elle prendre l'Ihram ?**
-
-<details>
-<summary>📜 Voir la réponse</summary>
-
-**📖 Analyse:**
-
-| Critère | Application |
-|---------|-------------|
-| Premier vol (KL-Dubaï) | Ne traverse pas de Miqat vers La Mecque |
-| Second vol (Dubaï-Jeddah) | Traverse les Miqat |
-| Recommandation | Ihram avant le second vol |
-
-> 💡 **Règle:** Elle peut attendre l'aéroport de Dubaï pour faire le Ghusl et entrer en Ihram avant d'embarquer sur le vol vers Jeddah. C'est plus pratique et parfaitement valide, tant qu'elle est en Ihram avant le survol du Miqat.
-
-</details>
-
----
-
-### 🚿 Cas 3: Ihram à l'Hôtel Avant l'Aéroport
-
-> **Situation:** Abdallah veut faire le Ghusl et porter ses vêtements d'Ihram à l'hôtel avant de partir à l'aéroport, mais il fera l'intention (Niyyah) et la Talbiya seulement dans l'avion au niveau du Miqat.
+> **Situation:** Abdallah veut faire le Ghusl et porter ses vêtements d'Ihram à l'hôtel avant de partir à l'aéroport, mais il fera l'intention et la Talbiya seulement au niveau du Miqat.
 
 **❓ Cette méthode est-elle correcte ?**
 
 <details>
 <summary>📜 Voir la réponse</summary>
 
-**📖 Analyse:**
-
-| Critère | Application |
-|---------|-------------|
-| Porter les vêtements | Permis à l'avance |
-| Ghusl | Peut être fait à l'hôtel |
-| Niyyah + Talbiya | Ce qui constitue l'Ihram réel |
-
-> 💡 **Règle:** **Parfaitement valide.** Porter les vêtements d'Ihram n'est pas l'Ihram lui-même. L'Ihram commence avec l'**intention** et la **Talbiya**. Il peut se préparer physiquement à l'hôtel et faire l'intention dans l'avion au bon moment.
-
-</details>
-
----
-
-### 👗 Cas 4: Oubli du Ridaa dans le Bagage en Soute
-
-> **Situation:** Yusuf réalise après le décollage qu'il a laissé son Ridaa (tissu supérieur d'Ihram) dans sa valise en soute. Il n'a que son Izar avec lui. Le Miqat approche.
-
-**❓ Que doit-il faire ?**
-
-<details>
-<summary>📜 Voir la réponse</summary>
-
-**📖 Analyse:**
-
-| Critère | Application |
-|---------|-------------|
-| Urgence | Doit entrer en Ihram au Miqat |
-| Solution temporaire | Utiliser une serviette, couverture d'avion |
-| Récupération | Mettre le Ridaa à l'arrivée |
-
-> 💡 **Règle:** Il doit entrer en Ihram au Miqat avec ce qu'il a. Une **serviette** ou une **couverture d'avion blanche** peut servir temporairement de Ridaa. L'essentiel est qu'elle ne soit pas cousue. À l'arrivée, il récupère son Ridaa sans aucune pénalité.
-
-</details>
-
----
-
-### 🏥 Cas 5: Arrivé Malade à Jeddah
-
-> **Situation:** Fatou est arrivée à Jeddah très malade (fièvre élevée, déshydratation). Elle n'a pas pu faire l'Ihram dans l'avion. Peut-elle se reposer d'abord et entrer en Ihram plus tard ?
-
-**❓ Quelle est la solution pour sa situation ?**
-
-<details>
-<summary>📜 Voir la réponse</summary>
-
-**📖 Analyse:**
-
-| Critère | Application |
-|---------|-------------|
-| Dépassement du Miqat | A eu lieu sans Ihram |
-| Option 1 | Retourner au Miqat après guérison |
-| Option 2 | Ihram sur place + Dam |
-
-> 💡 **Règle:** Elle a deux options : (1) Une fois guérie, **retourner à un Miqat** (Tan'im est le plus proche) et faire l'Ihram là-bas — pas de Dam. (2) Faire l'Ihram **à Jeddah** et offrir un **Dam** (sacrifice) pour avoir dépassé le Miqat. La maladie excuse le péché mais pas la compensation.
+> 💡 **Règle:** Oui. Le Prophète ﷺ partit de Médine déjà vêtu de son Izar et de son Rida', puis n'entra en Ihram qu'à Dhul-Hulaifa (Al-Bukhari 1545).
 
 </details>
 
@@ -332,28 +155,20 @@ Le Hajj ne peut être accompli qu'à une période précise :
 
 ## 💭 Réflexion
 
-> *« L'Ihram est le premier pas vers le détachement des parures de ce monde. C'est revêtir la simplicité pour se présenter devant Le Roi des rois. »*
-
-— Enseignement des savants du Hajj
+> *Le Prophète ﷺ priait à Dhul-Hulaifa, montait sur sa chamelle, et dès qu'elle se levait, il répondait à son Seigneur : « Labbayka Allâhumma labbayk » (Al-Muwaṭṭa' 20, 30).*
 
 ---
 
 ## ❓ Questions Fréquentes (FAQ)
 
 ### Q1 : Puis-je me parfumer pendant l'Ihram ?
-**R :** Non, le parfum est strictement interdit pendant l'Ihram. Le parfum appliqué avant l'Ihram peut rester sur le corps.
+**R :** Non : le Muhrim ne porte pas de vêtement touché par le safran ou le wars (Al-Bukhari 1542). Pour le parfum mis **avant** l'Ihram, voir le tableau ci-dessus (🟡).
 
-### Q2 : Que faire si j'oublie de faire l'Ihram avant le Miqat dans l'avion ?
-**R :** Faites l'Ihram immédiatement dès que vous vous en rendez compte. Si possible, revenez au Miqat. Sinon, vous devez offrir un sacrifice (dam).
+### Q2 : La femme peut-elle porter ses vêtements habituels ?
+**R :** Oui ; elle ne porte pas le niqab ni les gants (Al-Bukhari 1838).
 
-### Q3 : La femme peut-elle porter des vêtements colorés ?
-**R :** Oui, la femme peut porter n'importe quel vêtement pudique. Le blanc n'est pas obligatoire pour elle.
-
-### Q4 : Les enfants doivent-ils faire l'Ihram ?
-**R :** Si l'enfant fait le Hajj, il doit être en état d'Ihram. C'est le tuteur qui fait l'intention pour lui.
-
-### Q5 : Peut-on changer ses vêtements d'Ihram pendant le Hajj ?
-**R :** Oui, on peut changer l'Izar et le Rida' autant de fois que nécessaire.
+### Q3 : Les enfants peuvent-ils faire l'Ihram ?
+**R :** Oui, le Hajj de l'enfant est valide (Muslim 1336).
 
 ---
 
@@ -361,43 +176,38 @@ Le Hajj ne peut être accompli qu'à une période précise :
 
 | Élément | Résumé |
 |---------|--------|
-| **Ihram** | Intention + Talbiya = entrée dans les rites |
-| **5 Miqat spatiaux** | Dhul-Hulaifa, Al-Juhfa, Qarn, Yalamlam, Dhat 'Irq |
-| **Miqat temporel** | Shawwal → 13 Dhul-Hijja |
-| **Sunnah avant Ihram** | Ghusl, parfum, couper les ongles |
-| **Vêtement homme** | Izar + Rida' (non cousus) |
-| **Vêtement femme** | Tout habit pudique (sans Niqab ni gants) |
-| **Passer Miqat sans Ihram** | Dam obligatoire si pas de retour |
+| **5 Miqat** | Dhul-Hulaifa, Al-Juhfa, Qarn, Yalamlam (Al-Bukhari 1526), Dhat 'Irq (Al-Bukhari 1531) |
+| **Mois du Hajj** | Shawwal, Dhul-Qi'da, Dhul-Hijja (Al-Muwaṭṭa' 20, 61) |
+| **Avant l'Ihram** | Ghusl (Muslim 1218) |
+| **Vêtement homme** | Sans chemise, turban, pantalon, burnous ni chaussons (Al-Bukhari 1542) |
+| **Vêtement femme** | Sans niqab ni gants (Al-Bukhari 1838) |
+| **Fin de la Talbiya** | 🟡 Au déclin du soleil le jour d'Arafat (Al-Muwaṭṭa' 20, 42) |
 
 ---
 
 ## ✅ Action Concrète / Défi
 
 **Cette semaine :**
-1. 📍 Identifiez le Miqat qui vous concerne selon votre lieu de résidence
-2. 📝 Mémorisez la formule complète de la Talbiya en arabe
-3. 🛍️ Préparez mentalement une liste des objets nécessaires pour l'Ihram
+1. 📍 Identifiez le Miqat qui vous concerne selon votre route (Al-Bukhari 1526)
+2. 📝 Mémorisez la formule de la Talbiya en arabe (Al-Bukhari 1549)
 
 ---
 
 ## 🤲 Invocation (دعاء)
 
-<div class="duaa">
-
-**اللَّهُمَّ إِنِّي أُرِيدُ الْحَجَّ فَيَسِّرْهُ لِي وَتَقَبَّلْهُ مِنِّي**
-
-*« Ô Allah, je veux accomplir le Hajj, facilite-le moi et accepte-le de moi. »*
-
-</div>
+> **لَبَّيْكَ اللَّهُمَّ لَبَّيْكَ، لَبَّيْكَ لاَ شَرِيكَ لَكَ لَبَّيْكَ، إِنَّ الْحَمْدَ وَالنِّعْمَةَ لَكَ وَالْمُلْكَ، لاَ شَرِيكَ لَكَ**
+>
+> *La Talbiya du Prophète ﷺ (Al-Bukhari 1549).*
 
 ---
 
-## 📚 Références
+## 📚 Sources
 
-1. **Sahih Al-Bukhari** — Imam Al-Bukhari
-2. **Sahih Muslim** — Imam Muslim
-3. **Al-Mudawwana** — Imam Malik / Sahnun
-4. **Al-Muqaddimat** — Ibn Rushd Al-Jadd
-5. **Mukhtasar Khalil** — Sheikh Khalil Al-Maliki
-6. **Bidayat Al-Mujtahid** — Ibn Rushd Al-Hafid
-`
+1. **Al-Muwaṭṭa'** — Imam Mālik (recension de Yaḥyā)
+2. **Ṣaḥīḥ al-Bukhārī**
+3. **Ṣaḥīḥ Muslim**
+
+---
+
+**والله أعلم**
+`;

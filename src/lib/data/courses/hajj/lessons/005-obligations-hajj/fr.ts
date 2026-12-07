@@ -1,15 +1,15 @@
 /**
  * Hajj - Leçon 005: Les Obligations du Hajj (واجبات الحج)
- * Contenu en Français - Conforme au guide de rédaction
+ * Contenu en Français - version vérifiée (sources : Coran, Bukhari, Muslim, Muwatta)
  */
 
 export const content = `# 📜 وَاجِبَاتُ الحَجّ — Les Obligations du Hajj
 
-> Les obligations du Hajj (wājibāt) constituent un niveau intermédiaire entre les piliers (arkān) et les actes recommandés (sunan). **Leur omission n'invalide pas le Hajj mais nécessite une compensation par le sacrifice** (dam).
+> À côté des piliers, le Hajj comporte d'autres rites : la nuit à Muzdalifa, les nuits de Mina, le jet des pierres, le rasage et le Tawaf d'adieu. **Celui qui en oublie un ne perd pas son Hajj, mais le compense par un sacrifice.**
 
 ---
 
-## 📖 Texte Fondateur (النص التأسيسي)
+## 📖 Texte Fondateur
 
 ### 🔷 Le Verset de l'Accomplissement
 
@@ -17,30 +17,10 @@ export const content = `# 📜 وَاجِبَاتُ الحَجّ — Les Obligat
 > *« Accomplissez pour Allah le Hajj et la 'Umra dans leur intégralité »*
 > — [Al-Baqara : 196]
 
-Cette injonction divine englobe l'accomplissement de tous les actes du pèlerinage : piliers, obligations et recommandations. L'intégralité (itmâm) implique de ne rien négliger des rites prescrits.
+### 🔷 Le Principe de la Compensation
 
----
-
-## 📜 Hadith Référence
-
-> عَنْ عَبْدِ الرَّحْمَنِ بْنِ يَعْمَرَ الدِّيلِيِّ قَالَ: شَهِدْتُ رَسُولَ اللَّهِ ﷺ وَهُوَ وَاقِفٌ بِعَرَفَةَ وَأَتَاهُ نَاسٌ مِنْ أَهْلِ نَجْدٍ فَقَالُوا: يَا رَسُولَ اللَّهِ، كَيْفَ الْحَجُّ؟ قَالَ: **« الْحَجُّ عَرَفَةُ، فَمَنْ جَاءَ قَبْلَ صَلَاةِ الْفَجْرِ مِنْ لَيْلَةِ جَمْعٍ فَقَدْ تَمَّ حَجُّهُ »**
-
-D'après 'Abd ar-Rahmân ibn Ya'mar ad-Dîlî : « J'étais présent auprès du Messager d'Allah ﷺ alors qu'il stationnait à 'Arafat. Des gens de Najd vinrent lui demander : "Ô Messager d'Allah, comment s'accomplit le Hajj ?" Il répondit : **"Le Hajj, c'est 'Arafat. Quiconque arrive avant la prière du Fajr de la nuit de Jam' (Muzdalifa), son Hajj est complet."** »
-
-— [Rapporté par At-Tirmidhi (889), An-Nasâ'î (3016), Abû Dâwûd (1949) — Authentifié]
-
-Ce hadith distingue le pilier essentiel ('Arafat) des autres actes obligatoires ou recommandés.
-
----
-
-## 🎓 Paroles des Savants (أقوال العلماء)
-
-| Savant | Citation |
-|--------|----------|
-| **Imam Mālik** رحمه الله | *« Les obligations du Hajj sont des actes que l'on doit accomplir, et si on les délaisse, on doit un sacrifice, mais le Hajj reste valide. »* — *Al-Muwatta'* |
-| **Ibn Rushd** رحمه الله | *« Les savants sont unanimes sur le fait que l'omission d'un wājib ne rend pas le Hajj invalide, contrairement à l'omission d'un rukn. »* — *Bidāyat al-Mujtahid* |
-| **Al-Qurtubī** رحمه الله | *« L'ordre d'accomplir le Hajj dans son intégralité (itmām) implique tous ses actes : ce qui est obligatoire par nature et ce qui est obligatoire comme complément. »* — *Tafsīr* |
-| **Khalīl ibn Ishāq** رحمه الله | *« Les wājibāt sont au nombre de six : l'Ihram depuis le Miqat, le Mabit à Muzdalifa, le Mabit à Mina, le jet des Jamarat, le rasage ou la coupe, et le Tawaf d'adieu. »* — *Al-Mukhtaṣar* |
+> Ibn 'Abbas : **« Celui qui oublie l'un de ses rites doit sacrifier un animal. »** Mālik s'y appuie.
+> — [Al-Muwaṭṭa' 20, 189]
 
 ---
 
@@ -50,131 +30,87 @@ Ce hadith distingue le pilier essentiel ('Arafat) des autres actes obligatoires 
 
 | Terme | Arabe | Racine | Signification |
 |-------|-------|--------|---------------|
-| **واجب** | Wâjib | و-ج-ب | Ce qui est établi, requis — acte dont l'accomplissement est exigé |
-| **دم** | Dam | د-م-م | Sang — par extension, sacrifice expiatoire |
-| **مبيت** | Mabît | ب-ي-ت | Passer la nuit — séjour nocturne obligatoire |
-| **رمي** | Ramy | ر-م-ي | Jet, lancer — action de lapider les stèles |
-| **حلق** | Halq | ح-ل-ق | Rasage — action de raser entièrement la tête |
-| **تقصير** | Taqsîr | ق-ص-ر | Raccourcissement — couper une partie des cheveux |
-| **وداع** | Wadâ' | و-د-ع | Adieu — dernier tawaf avant le départ |
+| **واجب** | Wâjib | و-ج-ب | Ce qui est établi, requis |
+| **دم** | Dam | د-م-م | Sang — par extension, sacrifice compensatoire |
+| **مبيت** | Mabît | ب-ي-ت | Passer la nuit |
+| **رمي** | Ramy | ر-م-ي | Jet, lancer des pierres |
+| **حلق** | Halq | ح-ل-ق | Rasage de la tête |
+| **تقصير** | Taqsîr | ق-ص-ر | Raccourcissement des cheveux |
+| **وداع** | Wadâ' | و-د-ع | Adieu — dernier Tawaf avant le départ |
 
 ---
 
 ## 📚 Explication Détaillée
 
-### 1. Différence Fondamentale : Pilier vs Obligation
+### 1. Pilier ou Obligation
 
-| Aspect | Pilier (Rukn) | Obligation (Wâjib) |
-|--------|---------------|-------------------|
-| **Nature** | Élément constitutif du Hajj | Acte complémentaire requis |
-| **Omission** | **Invalide le Hajj** | Ne l'invalide pas |
-| **Compensation** | Impossible — doit être accompli | Par un sacrifice (dam) |
-| **Remplacement** | Aucun remplacement possible | Sacrifice ou jeûne |
+| Aspect | Pilier (leçon 4) | Autres rites |
+|--------|------------------|--------------|
+| **Arafat manqué** | Hajj manqué (Al-Muwaṭṭa' 20, 171) | — |
+| **Tawaf ou Sa'i oublié** | Revenir l'accomplir (Al-Muwaṭṭa' 20, 161 et 20, 127) | — |
+| **Rite oublié** | — | Sacrifice (Ibn 'Abbas, Al-Muwaṭṭa' 20, 189) |
+| **Sans animal** | — | Trois jours de jeûne pendant le Hajj et sept au retour ('Umar, Al-Muwaṭṭa' 20, 158) |
 
-### 2. Les Six Obligations selon le Madhhab Malikite
+### 2. Les Rites
 
-#### 🟡 Première Obligation : L'Ihram depuis le Miqat
+#### 🟡 L'Ihram depuis le Miqat
 
-> Le Prophète ﷺ a dit : **« هُنَّ لَهُنَّ وَلِمَنْ أَتَى عَلَيْهِنَّ مِنْ غَيْرِ أَهْلِهِنَّ مِمَّنْ أَرَادَ الْحَجَّ وَالْعُمْرَةَ »**
-> *« Ces Miqat sont pour leurs habitants et pour quiconque y passe venant d'ailleurs avec l'intention du Hajj ou de la 'Umra »*
-> — [Al-Bukhârî (1526), Muslim (1181)]
+> Les Miqat sont « pour leurs habitants et pour quiconque y passe venant d'ailleurs, s'il veut accomplir le Hajj ou la 'Umra » (Al-Bukhârî 1526, Muslim 1181). Voir la leçon 3.
 
-| Situation | Statut |
-|-----------|--------|
-| Ihram avant le Miqat | Valide mais makrûh |
-| Ihram au Miqat | Conforme à la Sunna |
-| Ihram après le Miqat | **Sacrifice obligatoire (dam)** |
-| Retour au Miqat pour l'Ihram | Annule l'obligation du dam |
-
-#### 🟡 Deuxième Obligation : Le Mabit à Muzdalifa
+#### 🟡 La Nuit à Muzdalifa
 
 > **﴿ فَإِذَا أَفَضْتُم مِّنْ عَرَفَاتٍ فَاذْكُرُوا اللَّهَ عِندَ الْمَشْعَرِ الْحَرَامِ ﴾**
 > *« Puis, quand vous déferlez depuis 'Arafat, invoquez Allah près du Mash'ar al-Harâm (Muzdalifa) »*
 > — [Al-Baqara : 198]
 
-C'est la nuit du 9 au 10 Dhul-Hijja, après le départ de 'Arafat.
+| Élément | Source |
+|---------|--------|
+| **Maghrib et 'Isha regroupées** | Le Prophète ﷺ pria le Maghrib et l'Isha ensemble à Muzdalifa (Al-Muwaṭṭa' 20, 197) |
+| **Départ anticipé des faibles** | Sawda, femme lente, demanda la permission de partir avant la foule, et il la lui donna (Al-Bukhârî 1681) ; Ibn 'Umar envoyait sa famille en avance à Mina (Al-Muwaṭṭa' 20, 173) |
 
-| Madhhab | Durée Minimale Requise |
-|---------|------------------------|
-| 🟡 **Malikite** | **Un arrêt, même bref (nuzûl)** |
-| 🟢 Hanafite | Présence à l'aube (du Fajr au lever) |
-| 🔵 Shafiite | Un instant après minuit |
-| 🟣 Hanbalite | La majeure partie de la nuit |
+#### 🟡 Les Nuits de Mina
 
-#### 🟡 Troisième Obligation : Le Mabit à Mina
+| Élément | Source |
+|---------|--------|
+| **Passer les nuits à Mina** | 'Umar : « Qu'aucun pèlerin ne passe les nuits de Mina au-delà d'Al-'Aqaba » (Al-Muwaṭṭa' 20, 208) |
+| **Dispense pour un besoin** | Al-'Abbâs demanda la permission de passer les nuits de Mina à La Mecque pour abreuver les pèlerins, et le Prophète ﷺ la lui donna (Al-Bukhârî 1745, Muslim 1315) ; il permit aussi aux bergers de passer la nuit hors de Mina (Al-Muwaṭṭa' 20, 217) |
 
-Les nuits des jours de Tashrîq (11, 12, 13 Dhul-Hijja).
+#### 🟡 Le Jet des Pierres (Ramy)
 
-> Le Prophète ﷺ **« رَخَّصَ لِلْعَبَّاسِ بْنِ عَبْدِ الْمُطَّلِبِ أَنْ يَبِيتَ بِمَكَّةَ لَيَالِيَ مِنًى مِنْ أَجْلِ سِقَايَتِهِ »**
-> *« a accordé une dispense à Al-'Abbâs ibn 'Abd al-Muttalib de passer les nuits de Mina à La Mecque en raison de son rôle d'abreuvement (des pèlerins) »*
-> — [Al-Bukhârî (1745), Muslim (1315)]
+| Jour | Stèles à lapider | Source |
+|------|------------------|--------|
+| 10 Dhul-Hijja (Yawm an-Nahr) | Al-'Aqaba uniquement, 7 cailloux | Muslim 1218 |
+| 11, 12 (et 13) Dhul-Hijja | La première, puis la moyenne, puis Al-'Aqaba, 7 cailloux chacune | Al-Bukhârî 1751 |
+| Départ le 12 | Permis : « Quiconque se hâte en deux jours, nul péché sur lui » | Al-Baqara : 203 |
 
-Cette dispense montre que le Mabit est une obligation, car seules les obligations peuvent faire l'objet de dispenses légales.
+| Situation | Source |
+|-----------|--------|
+| **Enfant ou malade** | 🟡 Mālik : on lance pour eux ; le malade dit le takbir chez lui et offre un sacrifice (Al-Muwaṭṭa' 20, 215) |
+| **Jet oublié** | 🟡 Mālik : il lance dès qu'il s'en souvient, de jour comme de nuit ; s'il s'en souvient après être rentré à La Mecque ou parti, il sacrifie un animal (Al-Muwaṭṭa' 20, 219) |
 
-#### 🟡 Quatrième Obligation : Le Jet des Jamarat (Ramy)
+#### 🟡 Le Rasage ou le Raccourcissement
 
-| Jour | Stèles à Lapider | Nombre Total |
-|------|------------------|--------------|
-| 10 Dhul-Hijja (Yawm an-Nahr) | Al-'Aqaba uniquement | 7 cailloux |
-| 11 Dhul-Hijja | Petite → Moyenne → Grande | 21 cailloux |
-| 12 Dhul-Hijja | Petite → Moyenne → Grande | 21 cailloux |
-| 13 Dhul-Hijja (si non ta'ajjul) | Petite → Moyenne → Grande | 21 cailloux |
+> **« اللَّهُمَّ اغْفِرْ لِلْمُحَلِّقِينَ »** قَالُوا: وَلِلْمُقَصِّرِينَ؟ ...
+> *« Ô Allah, pardonne à ceux qui se rasent. » Ils dirent : « Et ceux qui raccourcissent ? » Il répéta pour ceux qui se rasent, puis ajouta ceux qui raccourcissent.*
+> — [Al-Bukhârî (1728), Muslim (1302)]
 
-**Total : 70 cailloux** (ou 49 en cas de départ anticipé le 12)
+| Catégorie | Source |
+|-----------|--------|
+| **Homme** | Le rasage est préféré (Al-Bukhârî 1728) ; le raccourcissement est permis |
+| **Femme** | « Les femmes n'ont pas à se raser ; elles raccourcissent seulement » (Abu Dawud 1985) ; Ibn 'Umar : elle coupe quelques mèches (Al-Muwaṭṭa' 20, 167) |
+| **Ordre** | 🟡 Mālik : nul ne se rase avant d'avoir sacrifié son animal, s'il en a un (Al-Muwaṭṭa' 20, 184) ; à qui avait inversé, le Prophète ﷺ dit : « Fais-le, il n'y a pas de mal » (Muslim 1306) |
 
-#### 🟡 Cinquième Obligation : Le Halq ou Taqsir
+#### 🟡 Le Tawaf d'Adieu (Tawaf al-Wadâ')
 
-> Le Prophète ﷺ a invoqué : **« اللَّهُمَّ اغْفِرْ لِلْمُحَلِّقِينَ »** ثَلَاثًا، قَالُوا: وَالْمُقَصِّرِينَ؟ قَالَ: **« وَالْمُقَصِّرِينَ »**
-> *« Ô Allah, pardonne à ceux qui rasent » — trois fois. Ils dirent : "Et ceux qui raccourcissent ?" Il dit : « Et ceux qui raccourcissent »*
-> — [Al-Bukhârî (1727), Muslim (1301)]
-
-| Catégorie | Prescription |
-|-----------|--------------|
-| Homme | Halq (rasage) préférable, Taqsir permis |
-| Femme | Taqsir uniquement (longueur d'une phalange) |
-
-#### 🟡 Sixième Obligation : Le Tawaf d'Adieu (Tawaf al-Wadâ')
-
-> Le Prophète ﷺ a dit : **« لَا يَنْفِرَنَّ أَحَدٌ حَتَّى يَكُونَ آخِرُ عَهْدِهِ بِالْبَيْتِ »**
-> *« Que personne ne parte sans que son dernier acte soit (la visite) de la Maison »*
+> **« لَا يَنْفِرَنَّ أَحَدٌ حَتَّى يَكُونَ آخِرُ عَهْدِهِ بِالْبَيْتِ »**
+> *« Que personne ne parte sans que son dernier acte soit [le Tawaf de] la Maison »*
 > — [Muslim (1327)]
 
-**Exemptions :** La femme en menstrues ou en lochies est dispensée (hadith d'Ibn 'Abbâs).
-
----
-
-## ⚖️ Points de vue des Écoles
-
-| Obligation | 🟡 Malikite | 🟢 Hanafite | 🔵 Shafiite | 🟣 Hanbalite |
-|------------|-------------|-------------|-------------|--------------|
-| **Ihram au Miqat** | Wâjib | Wâjib | Wâjib | Wâjib |
-| **Mabit à Muzdalifa** | Wâjib | Sunna (présence au Fajr wâjib) | Wâjib | Wâjib |
-| **Mabit à Mina** | Wâjib | Sunna | Wâjib | Wâjib |
-| **Ramy** | Wâjib | Wâjib | Wâjib | Wâjib |
-| **Halq/Taqsir** | Wâjib | Wâjib | **Rukn** | Wâjib |
-| **Tawaf al-Wadâ'** | Wâjib | Wâjib | Wâjib | Wâjib |
-
-**Note :** Pour les Shafiites, le Halq/Taqsir est un pilier (rukn) et non une simple obligation.
-
----
-
-## 🌍 Applications Modernes
-
-### Gestion des Foules et Dispenses
-
-| Situation Contemporaine | Solution Jurisprudentielle |
-|------------------------|---------------------------|
-| **Incapacité de rester à Mina** (manque de place) | Rester dans les zones adjacentes autorisées |
-| **Impossibilité de lapider en journée** | Les savants autorisent le ramy de nuit selon les besoins |
-| **Délégation du Ramy** | Permise pour les malades, personnes âgées, femmes enceintes |
-| **Halq collectif le jour du Eid** | Valide, l'essentiel est qu'il soit accompli |
-
-### Compensation Financière du Dam
-
-Le pèlerin qui omet une obligation doit :
-1. **Sacrifier un mouton** à La Mecque (préférablement)
-2. **Distribuer la viande aux pauvres** du Haram
-3. **En cas d'incapacité financière** : jeûner 10 jours (3 pendant le Hajj + 7 au retour)
+| Élément | Source |
+|---------|--------|
+| **Femme en règles** | Dispensée : « sauf qu'il fut allégé pour la femme en règles » (Al-Bukhârî 1755) |
+| **Celui qui l'ignorait** | 🟡 Mālik : il ne doit rien, sauf s'il est encore proche et peut revenir le faire (Al-Muwaṭṭa' 20, 119) |
+| **Celui qui en est empêché** | 'Urwa : Allah a complété le Hajj de celui qui a fait le Tawaf al-Ifada ; si un obstacle l'empêche de faire l'adieu, Allah a complété son Hajj (Al-Muwaṭṭa' 20, 119) |
 
 ---
 
@@ -182,11 +118,10 @@ Le pèlerin qui omet une obligation doit :
 
 | Erreur | Correction |
 |--------|------------|
-| Croire qu'omettre un wâjib annule le Hajj | Le Hajj reste valide mais incomplet — dam obligatoire |
-| Négliger le Tawaf d'adieu par oubli | Revenir si possible, sinon dam |
-| Lapider avant le temps prescrit | Invalide — à refaire dans le temps |
-| Quitter Mina avant le coucher du soleil le 12 pour éviter le 13 | Permis par le Coran [Al-Baqara : 203] |
-| Penser que la femme doit faire le Halq | Elle ne fait que le Taqsir |
+| Croire qu'oublier un rite annule le Hajj | Il se compense par un sacrifice (Al-Muwaṭṭa' 20, 189) |
+| Se croire obligé de rester à Mina le 13 | « Quiconque se hâte en deux jours, nul péché sur lui » (Al-Baqara : 203) |
+| Penser que la femme doit se raser | Elle raccourcit seulement (Abu Dawud 1985) |
+| Croire que la femme en règles doit attendre pour l'adieu | Elle en est dispensée (Al-Bukhârî 1755) |
 
 ---
 
@@ -194,114 +129,44 @@ Le pèlerin qui omet une obligation doit :
 
 ### 🌅 Cas 1: Départ de Muzdalifa Avant Fajr pour Raison de Santé
 
-> **Situation:** Maryam, 68 ans, souffre de problèmes cardiaques. Son médecin lui a conseillé d'éviter les grandes foules. Son groupe décide de quitter Muzdalifa vers 2h du matin pour éviter le rush.
+> **Situation:** Maryam, 68 ans, souffre de problèmes cardiaques. Son groupe décide de quitter Muzdalifa vers 2h du matin pour éviter la foule.
 
 **❓ Son départ anticipé est-il permis ?**
 
 <details>
 <summary>📜 Voir la réponse</summary>
 
-**📖 Analyse:**
-
-| Critère | Application |
-|---------|-------------|
-| Mabit obligatoire | Minimum de présence requis |
-| Excuse de santé | Raison valide pour départ anticipé |
-| Position Malikite | Un simple arrêt suffit (نزول) |
-
-> 💡 **Règle:** Selon les Malikites, le Mabit à Muzdalifa exige un **arrêt** même bref. Si elle s'est arrêtée même un moment, l'obligation est remplie. Le départ anticipé pour raison de santé est permis sans Dam.
+> 💡 **Règle:** Le Prophète ﷺ permit à Sawda, femme lente, de partir avant la foule (Al-Bukhârî 1681), et Ibn 'Umar envoyait les siens en avance à Mina (Al-Muwaṭṭa' 20, 173). Maryam peut partir avec son groupe.
 
 </details>
 
 ---
 
-### 🏠 Cas 2: Nuit à Mina dans Tente Hors des Limites Officielles
+### 🪨 Cas 2: Lapidation Manquée un Jour
 
-> **Situation:** Le groupe de Hassan a été logé dans une tente située juste en dehors des limites officielles de Mina, à cause du manque de places. Ils ont passé les nuits du 11, 12 et 13 Dhul-Hijja dans cette tente.
+> **Situation:** Bilal était très malade le 11 Dhul-Hijja et n'a pas pu faire la lapidation. Le 12, il se sent mieux.
 
-**❓ Le Mabit compte-t-il comme valide ?**
+**❓ Que doit-il faire ?**
 
 <details>
 <summary>📜 Voir la réponse</summary>
 
-**📖 Analyse:**
-
-| Critère | Application |
-|---------|-------------|
-| Limites de Mina | Doivent être respectées |
-| Zone adjacente | Tolérée en cas de nécessité |
-| Fatwa contemporaine | Les débordements autorisés par nécessité |
-
-> 💡 **Règle:** Les savants contemporains ont permis de séjourner dans les **zones adjacentes** quand Mina est pleine. Si le campement a été assigné par les autorités du Hajj et qu'il n'y avait pas d'alternative, le Mabit est valide sans Dam.
+> 💡 **Règle:** 🟡 Mālik : il lance dès qu'il le peut, comme on rattrape une prière oubliée ; s'il ne s'en souvient qu'après être rentré à La Mecque ou parti, il sacrifie un animal (Al-Muwaṭṭa' 20, 219). Malade, il pouvait aussi faire lancer pour lui (Al-Muwaṭṭa' 20, 215).
 
 </details>
 
 ---
 
-### 🪨 Cas 3: Lapidation Manquée un Jour — Rattrapage le Jour Suivant
+### 🚶 Cas 3: Départ Sans Tawaf d'Adieu — Urgence
 
-> **Situation:** Bilal était très malade le 11 Dhul-Hijja et n'a pas pu faire la lapidation des trois Jamarat. Le 12, il se sent mieux et veut rattraper.
+> **Situation:** Fatou, qui a fait le Tawaf al-Ifada, apprend que son père est gravement malade. Elle doit prendre un vol d'urgence et n'a pas le temps de faire le Tawaf d'adieu.
 
-**❓ Peut-il rattraper la lapidation du 11 le jour du 12 ?**
-
-<details>
-<summary>📜 Voir la réponse</summary>
-
-**📖 Analyse:**
-
-| Critère | Application |
-|---------|-------------|
-| Ordre des jours | Doit être respecté |
-| Rattrapage | Possible le jour suivant |
-| Méthode | D'abord celles du 11, puis celles du 12 |
-
-> 💡 **Règle:** Il peut rattraper la lapidation du 11 le jour du 12, **avant** de faire celle du 12. L'ordre doit être respecté : les trois Jamarat du 11, puis les trois Jamarat du 12. Si rattrapage impossible, un Dam est dû.
-
-</details>
-
----
-
-### ✂️ Cas 4: Rasage de la Tête Fait Avant la Lapidation
-
-> **Situation:** Ahmed, dans la confusion du jour de l'Aïd, s'est fait raser la tête avant de faire la lapidation de Jamarat al-'Aqaba. Il n'a réalisé son erreur qu'après.
-
-**❓ Y a-t-il une conséquence pour cette inversion d'ordre ?**
+**❓ Doit-elle un sacrifice ?**
 
 <details>
 <summary>📜 Voir la réponse</summary>
 
-**📖 Analyse:**
-
-| Critère | Application |
-|---------|-------------|
-| Ordre sunna le jour du 10 | Lapidation → Sacrifice → Rasage → Tawaf |
-| Position Malikite | L'ordre est recommandé, pas obligatoire |
-| Inversion | Pas de Dam, mais contraire à la Sunna |
-
-> 💡 **Règle:** Selon les Malikites, l'ordre des actes du jour du 10 est **recommandé** (mustahabb) mais non obligatoire. L'inversion ne nécessite **pas de Dam**. Le Hajj reste valide, mais il a manqué l'ordre optimal.
-
-</details>
-
----
-
-### 🚶 Cas 5: Quitter La Mecque Sans Tawaf d'Adieu — Urgence Médicale
-
-> **Situation:** Fatou apprend que son père est gravement malade dans son pays. Elle doit prendre un vol d'urgence et n'a pas le temps de faire le Tawaf al-Wadaa avant de partir.
-
-**❓ Doit-elle un Dam pour avoir omis le Tawaf d'adieu ?**
-
-<details>
-<summary>📜 Voir la réponse</summary>
-
-**📖 Analyse:**
-
-| Critère | Application |
-|---------|-------------|
-| Tawaf al-Wadaa | Obligation (Wajib) |
-| Excuse valide | Urgence médicale familiale |
-| Règle de base | Omission = Dam |
-
-> 💡 **Règle:** Le Tawaf d'adieu est une **obligation**. Son omission sans excuse nécessite un Dam. Cependant, les savants divergent sur l'urgence médicale. La position prudente est d'offrir un Dam par précaution, mais certains savants excusent l'urgence véritable. Elle devrait consulter un savant et, si possible, envoyer quelqu'un pour sacrifier en son nom à La Mecque.
+> 💡 **Règle:** 'Urwa : si un obstacle empêche de faire l'adieu, Allah a complété son Hajj (Al-Muwaṭṭa' 20, 119). 🟡 Mālik ne demande rien à celui qui est parti sans l'avoir fait, sauf s'il est encore proche et peut revenir (même référence).
 
 </details>
 
@@ -309,55 +174,47 @@ Le pèlerin qui omet une obligation doit :
 
 ## 💭 Réflexion
 
-> *« Les obligations du Hajj sont les ornements du voyage. Sans elles, le Hajj est comme un corps sans beauté. Leur omission est réparable, mais leur accomplissement est la voie de l'excellence. »*
-
-— Sagesse des savants du Hajj
+> *'Umar disait : « Que personne ne quitte le Hajj avant d'avoir fait le Tawaf de la Maison, car le Tawaf de la Maison est le dernier rite. » Mālik : tous les rites aboutissent à l'Antique Maison (Al-Muwaṭṭa' 20, 117).*
 
 ---
 
 ## ❓ Questions Fréquentes (FAQ)
 
-**Q1 : Que faire si j'ai omis une obligation par ignorance ?**
-> L'ignorance n'annule pas l'obligation du dam. Cependant, on n'encourt pas de péché si l'omission était involontaire.
+**Q1 : Que faire si j'ai oublié un rite ?**
+> Ibn 'Abbas : un sacrifice (Al-Muwaṭṭa' 20, 189).
 
-**Q2 : Peut-on cumuler plusieurs dam pour plusieurs omissions ?**
-> Selon la majorité, chaque obligation omise nécessite son propre dam. Certains hanafites permettent un seul dam pour des omissions de même nature.
+**Q2 : Que faire si je ne trouve pas d'animal à sacrifier ?**
+> Jeûner trois jours pendant le Hajj et sept au retour ('Umar, Al-Muwaṭṭa' 20, 158 ; Al-Baqara : 196).
 
-**Q3 : Le Tawaf al-Wadâ' s'applique-t-il aux résidents de La Mecque ?**
-> 🟡 Selon les Malikites, non. Les autres écoles l'exigent même des Mecquois.
-
-**Q4 : Que faire si je ne peux pas sacrifier ?**
-> Jeûner 10 jours : 3 pendant le Hajj et 7 après le retour chez soi.
+**Q3 : Puis-je faire lancer les pierres pour moi ?**
+> 🟡 Mālik le permet pour l'enfant et le malade, avec un sacrifice pour le malade (Al-Muwaṭṭa' 20, 215).
 
 ---
 
 ## ✅ Action Concrète / Défi
 
 **Avant votre Hajj :**
-1. **Mémorisez** la liste des 6 obligations malikites et leur ordre chronologique
-2. **Préparez** un budget pour un éventuel dam (environ 100-150€ actuellement)
-3. **Identifiez** les situations où une délégation est permise (ramy pour les personnes vulnérables)
+1. **Notez** l'ordre des rites : Muzdalifa, jet d'Al-'Aqaba, sacrifice, rasage, Tawaf al-Ifada, nuits de Mina, Tawaf d'adieu
+2. **Retenez** la règle d'Ibn 'Abbas sur le rite oublié (Al-Muwaṭṭa' 20, 189)
 
 ---
 
 ## 🤲 Invocation du Jour
 
-> **اللَّهُمَّ أَعِنِّي عَلَى إِتْمَامِ مَنَاسِكِي، وَاجْعَلْ حَجِّي مَبْرُورًا وَذَنْبِي مَغْفُورًا**
-
-*« Ô Allah, aide-moi à accomplir mes rites dans leur intégralité, rends mon Hajj agréé et pardonne mes péchés »*
-
----
-
-## 📚 Références
-
-1. **Al-Muwatta'** — Imam Mâlik ibn Anas
-2. **Bidâyat al-Mujtahid** — Ibn Rushd al-Hafîd
-3. **Al-Mukhtasar** — Khalîl ibn Ishâq
-4. **Tafsîr al-Qurtubî** — Imam Al-Qurtubî
-5. **Sahîh Al-Bukhârî** — Imam Al-Bukhârî
-6. **Sahîh Muslim** — Imam Muslim
+> **﴿ وَاذْكُرُوا اللَّهَ فِي أَيَّامٍ مَّعْدُودَاتٍ ﴾**
+>
+> *« Et invoquez Allah pendant des jours comptés. »* [Al-Baqara : 203] — les jours de Mina
 
 ---
 
-*Wa Allâhu a'lam* — واللَّهُ أَعْلَم
-`
+## 📚 Sources
+
+1. **Al-Muwaṭṭa'** — Imam Mālik (recension de Yaḥyā)
+2. **Ṣaḥīḥ al-Bukhārī**
+3. **Ṣaḥīḥ Muslim**
+4. **Sunan Abī Dāwūd**
+
+---
+
+**والله أعلم**
+`;

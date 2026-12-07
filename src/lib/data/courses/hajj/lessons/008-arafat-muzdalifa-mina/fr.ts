@@ -1,196 +1,108 @@
 /**
  * Hajj - Leçon 008: Arafat, Muzdalifa et Mina
- * Les étapes essentielles du Hajj - Version Française
+ * Contenu en Français - version vérifiée (sources : Coran, Bukhari, Muslim, Muwatta)
  */
 
 export const content = `# 📜 عَرَفَةُ وَمُزْدَلِفَةُ وَمِنَى — Arafat, Muzdalifa et Mina
 
-> Ces trois lieux sacrés constituent le cœur même du pèlerinage. Arafat, Muzdalifa et Mina forment un parcours spirituel que chaque pèlerin doit accomplir dans un ordre précis et des temps déterminés. Le Wuquf à Arafat est l'essence même du Hajj, la nuit à Muzdalifa une obligation majeure, et le séjour à Mina avec ses rites de lapidation couronne ce voyage spirituel. Comprendre ces étapes est essentiel pour accomplir un Hajj valide et accepté.
+> Arafat, Muzdalifa et Mina forment le cœur du pèlerinage : la station à Arafat, la nuit à Muzdalifa, puis les jours de Mina et leurs jets de pierres.
 
 ---
 
-## 📖 Texte Fondateur (النص التأسيسي)
+## 📖 Textes Fondateurs
 
 ### Le Coran
 
 > **﴿ فَإِذَا أَفَضْتُم مِّنْ عَرَفَاتٍ فَاذْكُرُوا اللَّهَ عِندَ الْمَشْعَرِ الْحَرَامِ ۖ وَاذْكُرُوهُ كَمَا هَدَاكُمْ وَإِن كُنتُم مِّن قَبْلِهِ لَمِنَ الضَّالِّينَ ﴾**
-> « Puis, quand vous déferlеrez d'Arafat, invoquez Allah près du Monument Sacré (Muzdalifa). Et invoquez-Le comme Il vous a guidés, bien qu'avant cela vous étiez du nombre des égarés. »
+> *« Puis, quand vous déferlerez d'Arafat, invoquez Allah près du Monument Sacré (Muzdalifa). Et invoquez-Le comme Il vous a guidés, bien qu'avant cela vous étiez du nombre des égarés. »*
 > — [Al-Baqara : 198]
 
 > **﴿ ثُمَّ أَفِيضُوا مِنْ حَيْثُ أَفَاضَ النَّاسُ وَاسْتَغْفِرُوا اللَّهَ ۚ إِنَّ اللَّهَ غَفُورٌ رَّحِيمٌ ﴾**
-> « Ensuite, déferlez par où les gens déferlent, et implorez le pardon d'Allah. Car Allah est Pardonneur et Miséricordieux. »
+> *« Ensuite, déferlez par où les gens déferlent, et implorez le pardon d'Allah. Car Allah est Pardonneur et Miséricordieux. »*
 > — [Al-Baqara : 199]
 
 > **﴿ وَاذْكُرُوا اللَّهَ فِي أَيَّامٍ مَّعْدُودَاتٍ ۚ فَمَن تَعَجَّلَ فِي يَوْمَيْنِ فَلَا إِثْمَ عَلَيْهِ وَمَن تَأَخَّرَ فَلَا إِثْمَ عَلَيْهِ ۚ لِمَنِ اتَّقَىٰ ﴾**
-> « Et invoquez Allah pendant des jours comptés. Quiconque se hâte en deux jours ne commet pas de péché. Et quiconque retarde ne commet pas de péché non plus, pour celui qui craint Allah. »
+> *« Et invoquez Allah pendant des jours comptés. Quiconque se hâte en deux jours ne commet pas de péché. Et quiconque retarde ne commet pas de péché non plus, pour celui qui craint Allah. »*
 > — [Al-Baqara : 203]
 
-### La Sunnah
+### La Sunna
 
-> Le Prophète ﷺ a dit : **« الحَجُّ عَرَفَةُ، مَنْ جَاءَ لَيْلَةَ جَمْعٍ قَبْلَ طُلُوعِ الفَجْرِ فَقَدْ أَدْرَكَ »**
-> « Le Hajj c'est Arafat. Celui qui arrive la nuit de Jam' (Muzdalifa) avant l'aube du Fajr a atteint le Hajj. »
+> Le Prophète ﷺ a dit : **« الْحَجُّ عَرَفَةُ، مَنْ جَاءَ لَيْلَةَ جَمْعٍ قَبْلَ طُلُوعِ الْفَجْرِ فَقَدْ أَدْرَكَ الْحَجَّ »**
+> *« Le Hajj c'est Arafat. Celui qui arrive la nuit de Jam' (Muzdalifa) avant l'aube a atteint le Hajj. »*
 > — [At-Tirmidhi (889), An-Nasa'i (3016)]
 
-> Le Prophète ﷺ a dit : **« خَيْرُ الدُّعَاءِ دُعَاءُ يَوْمِ عَرَفَةَ، وَخَيْرُ مَا قُلْتُ أَنَا وَالنَّبِيُّونَ مِنْ قَبْلِي: لَا إِلَهَ إِلَّا اللهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ المُلْكُ وَلَهُ الحَمْدُ، وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ »**
-> « La meilleure invocation est celle du jour d'Arafat, et la meilleure chose que j'ai dite, moi et les prophètes avant moi : Il n'y a de dieu qu'Allah, Seul, sans associé. À Lui la royauté et à Lui la louange, et Il est capable de toute chose. »
-> — [At-Tirmidhi (3585)]
-
----
-
-## 🎓 Paroles des Savants (أقوال العلماء)
-
-| Savant | Ouvrage | Citation |
-|--------|---------|----------|
-| **L'Imam Malik** رحمه الله | *Al-Mudawwana* | « Celui qui manque Arafat a manqué le Hajj. Et celui qui arrive à Arafat de nuit, avant l'aube du jour du Sacrifice, même un instant, a atteint le Hajj. » |
-| **L'Imam Ibn Rushd** رحمه الله | *Bidayat al-Mujtahid* | « Les savants sont unanimes sur le fait que le Wuquf à Arafat est le pilier le plus important du Hajj, car le Prophète ﷺ a dit : 'Le Hajj c'est Arafat'. Et ils divergent sur le statut de la nuit à Muzdalifa et du jet des pierres. » |
-| **L'Imam an-Nawawi** رحمه الله | *Al-Majmu'* | « La station à Arafat commence après le zénith du 9ème jour et s'étend jusqu'à l'aube du 10ème. Il est obligatoire de rester jusqu'au coucher du soleil selon notre école, et c'est une recommandation selon les autres. » |
-| **Ibn al-Qayyim** رحمه الله | *Zad al-Ma'ad* | « Muzdalifa est appelée 'al-Mash'ar al-Haram' (le Monument Sacré), et 'Jam'' car les pèlerins s'y rassemblent, et 'Muzdalifa' car on s'y rapproche d'Allah après le déferlement d'Arafat. » |
+> **« مَا مِنْ يَوْمٍ أَكْثَرَ مِنْ أَنْ يُعْتِقَ اللَّهُ فِيهِ عَبْدًا مِنَ النَّارِ مِنْ يَوْمِ عَرَفَةَ، وَإِنَّهُ لَيَدْنُو ثُمَّ يُبَاهِي بِهِمُ الْمَلاَئِكَةَ »**
+> *« Il n'est pas de jour où Allah affranchit du Feu plus de serviteurs que le jour d'Arafat. Il S'approche, puis Se vante d'eux auprès des anges. »*
+> — [Muslim (1348)]
 
 ---
 
 ## 🔍 Analyse Linguistique (التحليل اللغوي)
 
-| Terme | Racine | Signification | Sens dans le contexte |
-|-------|--------|---------------|----------------------|
-| **عَرَفَة (Arafat)** | ع-ر-ف | Connaître, reconnaître | Lieu où Adam et Ève se reconnurent, ou lieu de connaissance d'Allah |
-| **الوُقوف (al-Wuquf)** | و-ق-ف | Se tenir debout | La station/présence à Arafat |
-| **مُزدَلِفة (Muzdalifa)** | ز-ل-ف | Se rapprocher | Lieu où l'on se rapproche d'Allah |
-| **المَشعَر (al-Mash'ar)** | ش-ع-ر | Sentir, percevoir | Monument/lieu sacré de perception spirituelle |
-| **مِنى (Mina)** | م-ن-ي | Souhaiter, désirer | Lieu où les vœux sont exaucés |
-| **التَّشريق (at-Tashriq)** | ش-ر-ق | Se lever (soleil), sécher | Jours où la viande est séchée au soleil |
-| **الإفاضة (al-Ifada)** | ف-ي-ض | Déferler, déborder | Déferlement des pèlerins d'un lieu à l'autre |
-
-> **Note linguistique** : Le mot « عرفة » (Arafat) est au singulier, mais le Coran utilise « عَرَفَاتٍ » au pluriel pour indiquer l'immensité du lieu. L'alif final dans عَرَفَة indique un nom propre (اسم علم).
+| Terme | Racine | Signification |
+|-------|--------|---------------|
+| **عَرَفَة (Arafat)** | ع-ر-ف | Le lieu de la station du 9 Dhul-Hijja |
+| **الوُقوف (al-Wuquf)** | و-ق-ف | La station/présence à Arafat |
+| **مُزدَلِفة (Muzdalifa)** | ز-ل-ف | Lieu de la nuit entre Arafat et Mina, aussi appelé Jam' |
+| **المَشعَر الحَرَام (al-Mash'ar al-Haram)** | ش-ع-ر | Le Monument Sacré, à Muzdalifa (Al-Baqara : 198) |
+| **مِنى (Mina)** | م-ن-ي | Lieu des jets de pierres et des nuits de Tashriq |
+| **التَّشريق (at-Tashriq)** | ش-ر-ق | Les jours qui suivent le jour du Sacrifice |
+| **الإفاضة (al-Ifada)** | ف-ي-ض | Le déferlement des pèlerins d'un lieu à l'autre |
 
 ---
 
 ## 📚 Explication Détaillée (الشرح المفصل)
 
-### 4.1 Arafat : Le Pilier Suprême
+### 1. Le 8 Dhul-Hijja à Mina
 
-#### Les limites d'Arafat
+> Ibn 'Umar priait à Mina le Dhuhr, le 'Asr, le Maghrib, l'Isha et le Subh, puis partait pour Arafat après le lever du soleil. [Al-Muwaṭṭa' 20, 196]
 
-| Zone | Statut | Description |
-|------|--------|-------------|
-| **Plaine d'Arafat** | ✅ Valide | Toute la plaine est lieu de Wuquf |
-| **Jabal ar-Rahma** | ✅ Valide | Partie intégrante d'Arafat |
-| **Wadi 'Uranah** | ⚠️ Hors limites | Ne compte pas pour le Wuquf |
-| **Mosquée Namira** | ⚠️ Partiellement | Partie avant hors d'Arafat |
+### 2. Arafat : Le Pilier Suprême
 
-#### Le temps du Wuquf
+| Élément | Source |
+|---------|--------|
+| **Le lieu** | « Je me suis tenu ici, et tout Arafat est lieu de station » (Muslim 1218) ; sauf le creux de 'Urana (Ibn az-Zubayr, Al-Muwaṭṭa' 20, 170) |
+| **Le Ghusl** | Ibn 'Umar faisait le Ghusl pour la station de l'après-midi d'Arafat (Al-Muwaṭṭa', livre du Hajj) |
+| **La prière** | 🟡 Mālik : l'imam fait un sermon ; la prière d'Arafat est un Dhuhr raccourci pour le voyage, récité à voix basse, même un vendredi (Al-Muwaṭṭa' 20, 196) |
+| **Face à la qibla jusqu'au coucher du soleil** | Il se tint face à la qibla et resta jusqu'au coucher du soleil (Muslim 1218) |
+| **Dernier moment** | Avant l'aube de la nuit de Muzdalifa (An-Nasa'i 3016 ; Ibn 'Umar, Al-Muwaṭṭa' 20, 171) |
+| **Fin de la Talbiya** | 🟡 Au déclin du soleil le jour d'Arafat (Al-Muwaṭṭa' 20, 42) |
 
-| Période | Moment | Statut |
-|---------|--------|--------|
-| **Début** | Après le zénith du 9 Dhul-Hijja | Unanime |
-| **Fin** | Aube du 10 Dhul-Hijja | Unanime |
-| **Meilleur temps** | De l'après-midi au coucher du soleil | Sunnah |
+### 3. Muzdalifa : Le Monument Sacré
 
-#### Les actes recommandés à Arafat
+| Ordre | Acte | Source |
+|-------|------|--------|
+| 1 | Départ d'Arafat après le coucher du soleil, à allure modérée, plus vite là où il y a de la place | Muslim 1218 ; Al-Muwaṭṭa' 20, 177 |
+| 2 | Maghrib et 'Isha regroupées à l'arrivée, sans prière entre les deux | Al-Muwaṭṭa' 20, 198 |
+| 3 | Prière du Fajr dès que l'aube est claire | Muslim 1218 |
+| 4 | Invocations au Mash'ar al-Haram, face à la qibla, jusqu'à la grande clarté | Muslim 1218 |
+| 5 | Départ vers Mina avant le lever du soleil | Muslim 1218 |
 
-1. **Combiner Dhuhr et 'Asr** en raccourcissant (qasr) au temps de Dhuhr
-2. **Multiplier les invocations** car c'est le meilleur jour de l'année
-3. **Prononcer la Talbiya** et le Takbir
-4. **Faire face à la Qibla** lors des invocations (pas vers le mont)
-5. **Rester debout ou assis** - les deux sont permis
+| Les faibles | Source |
+|-------------|--------|
+| **Départ pendant la nuit** | Asmâ' partit après le coucher de la lune : « Le Messager d'Allah ﷺ l'a permis aux femmes » (Al-Bukhari 1679) ; Sawda obtint de partir avant la foule (Al-Bukhari 1681) |
 
-### 4.2 Muzdalifa : Le Monument Sacré
+### 4. Mina : Le Jour du Sacrifice (10 Dhul-Hijja)
 
-#### Le programme à Muzdalifa
+| Acte | Source |
+|------|--------|
+| **Jamrat al-'Aqaba : 7 pierres, takbir à chacune, depuis le creux de la vallée** | Muslim 1218 |
+| **La taille des pierres** | Comme celles de la fronde (Muslim 1218) ; 🟡 Mālik : « Je préfère un peu plus grosses » (Al-Muwaṭṭa' 20, 212) |
+| **Jet, sacrifice, puis rasage** | Il lapida, alla à sa tente à Mina, sacrifia, puis dit au barbier : « Prends » (Muslim 1305) |
+| **Tawaf al-Ifada** | Puis il monta et déferla vers la Maison (Muslim 1218) |
+| **L'ordre inversé** | « On ne l'interrogea ce jour-là sur rien d'avancé ou de retardé sans qu'il dise : Fais, il n'y a pas de mal » (Al-Bukhari 1736) ; 🟡 Mālik : nul ne se rase avant d'avoir sacrifié son animal (Al-Muwaṭṭa' 20, 184) |
+| **Arrivée après le coucher du soleil** | Ibn 'Umar fit lapider à leur arrivée deux femmes retardées, sans rien leur demander (Al-Muwaṭṭa' 20, 219) |
 
-| Ordre | Acte | Détails |
-|-------|------|---------|
-| 1 | Départ d'Arafat | Après le coucher du soleil |
-| 2 | Combinaison Maghrib + 'Isha | À l'arrivée à Muzdalifa |
-| 3 | Repos nocturne | Dormir sous les étoiles |
-| 4 | Ramassage des cailloux | 7 ou 70 pierres |
-| 5 | Prière du Fajr | Au premier temps |
-| 6 | Invocations au Mash'ar | Jusqu'à l'Isfar (clarté de l'aube) |
-| 7 | Départ vers Mina | Avant le lever du soleil |
+### 5. Les Jours de Tashriq (11-12-13 Dhul-Hijja)
 
-### 4.3 Mina : Le Séjour et les Rites
-
-#### Les actes du jour du Sacrifice (10 Dhul-Hijja)
-
-1. **Jet de Jamrat al-'Aqaba** (la grande) : 7 pierres
-2. **Sacrifice de l'animal** (pour les Mutamatti' et Qarin)
-3. **Rasage ou raccourcissement** des cheveux
-4. **Tawaf al-Ifada** (pilier du Hajj)
-5. **Sa'i** (si pas fait après le Tawaf d'arrivée)
-
-#### Les jours de Tashriq (11-12-13 Dhul-Hijja)
-
-| Jour | Actes | Horaire |
-|------|-------|---------|
-| **11e** | Jet des 3 Jamarat (7×3 = 21 pierres) | Après le zénith |
-| **12e** | Jet des 3 Jamarat + départ possible | Après le zénith, avant Maghrib |
-| **13e** | Jet des 3 Jamarat (si resté) | Après le zénith |
-
----
-
-## ⚖️ Points de vue des Écoles (الخلاف الفقهي)
-
-### 5.1 Durée minimale à Muzdalifa
-
-| Madhhab | Avis | Preuve |
-|---------|------|--------|
-| 🟡 **Malikite** | **Descendre même brièvement suffit** | Obligation de passage seulement |
-| 🟢 Hanafite | Du Fajr au lever du soleil | Obligation de passer le temps du Fajr |
-| 🔵 Shafiite | Un instant après minuit suffit | Permission de partir après la moitié |
-| 🟣 Hanbalite | La majeure partie de la nuit | Plus de prudence |
-
-### 5.2 Statut de la nuit à Muzdalifa
-
-| Madhhab | Statut | Compensation |
-|---------|--------|--------------|
-| 🟡 **Malikite** | **Wajib (obligation)** | **Dam si abandonnée sans excuse** |
-| 🟢 Hanafite | Wajib | Dam obligatoire |
-| 🔵 Shafiite | Sunnah mu'akkada | Pas de dam |
-| 🟣 Hanbalite | Wajib | Dam obligatoire |
-
-### 5.3 Ordre des actes du jour du Sacrifice
-
-| Madhhab | Ordre préféré | Obligation de l'ordre |
-|---------|---------------|----------------------|
-| 🟡 **Malikite** | **Jet → Sacrifice → Rasage → Tawaf** | **Recommandé, non obligatoire** |
-| 🟢 Hanafite | Jet → Sacrifice → Rasage → Tawaf | Recommandé |
-| 🔵 Shafiite | Jet → Sacrifice → Rasage → Tawaf | Recommandé |
-| 🟣 Hanbalite | Jet → Sacrifice → Rasage → Tawaf | Recommandé |
-
-> **Preuve** : Le Prophète ﷺ a été interrogé sur celui qui a sacrifié avant de jeter, ou rasé avant de sacrifier, et il répondait : **« افْعَلْ وَلَا حَرَجَ »** « Fais, il n'y a pas de mal. » — [Al-Bukhari (1721)]
-
-### 5.4 Délégation pour le jet des pierres
-
-| Madhhab | Avis |
-|---------|------|
-| 🟡 **Malikite** | **Permis pour le malade incapable de se déplacer** |
-| 🟢 Hanafite | Permis pour le malade et l'incapable |
-| 🔵 Shafiite | Permis pour l'incapable |
-| 🟣 Hanbalite | Permis en cas de nécessité absolue |
-
----
-
-## 🌍 Applications Modernes (التطبيقات المعاصرة)
-
-### 6.1 Le jet avant le zénith les jours de Tashriq
-
-- **Avis contemporain** : Plusieurs savants permettent le jet avant le zénith en cas de grande foule, par souci de facilité et pour éviter les bousculades mortelles.
-- **Avis de l'Assemblée du Fiqh Islamique** : Permis en cas de nécessité impérieuse (الضرورة).
-
-### 6.2 Les étages des Jamarat
-
-- Les trois niveaux construits sont tous valides pour le jet.
-- Le jet depuis n'importe quel niveau compte, car les piliers sont reliés.
-
-### 6.3 La nuit à Muzdalifa avec la foule moderne
-
-- Les personnes faibles, les femmes avec enfants et les malades peuvent partir après minuit.
-- L'accompagnateur peut partir avec eux.
-- En cas d'impossibilité totale d'atteindre Muzdalifa (accident, blocage), certains savants dispensent avec un dam.
-
-### 6.4 Le Tawaf al-Ifada le jour du Sacrifice
-
-- Peut être retardé jusqu'à la fin des jours de Tashriq.
-- Il est préférable de le faire le jour du Sacrifice pour suivre la Sunnah.
+| Règle | Source |
+|-------|--------|
+| **Après le zénith** | Ibn 'Umar : on ne lapide pas pendant les trois jours avant que le soleil ait passé le zénith (Al-Muwaṭṭa' 20, 216 ; Al-Bukhari 1746) |
+| **Les trois Jamarat dans l'ordre, 7 pierres chacune** | Al-Bukhari 1751 |
+| **Invoquer après les deux premières** | Ibn 'Umar s'arrêtait longuement aux deux premières pour invoquer, pas à celle d'Al-'Aqaba (Al-Muwaṭṭa' 20, 211) |
+| **Départ le 12** | « Quiconque se hâte en deux jours, nul péché sur lui » (Al-Baqara : 203) ; Ibn 'Umar : celui qui est encore à Mina au coucher du soleil du jour du milieu ne part pas avant d'avoir lapidé le lendemain (Al-Muwaṭṭa' 20, 213) |
+| **Les nuits** | « Que personne ne passe la nuit ailleurs qu'à Mina » ('Urwa, Al-Muwaṭṭa' 20, 209) |
+| **Délégation** | 🟡 Mālik : on lance pour l'enfant et le malade ; le malade offre un sacrifice (Al-Muwaṭṭa' 20, 215) |
 
 ---
 
@@ -198,36 +110,25 @@ export const content = `# 📜 عَرَفَةُ وَمُزْدَلِفَةُ و�
 
 | Erreur | Correction |
 |--------|-----------|
-| Croire que grimper sur Jabal ar-Rahma est obligatoire | C'est une innovation, toute la plaine d'Arafat est lieu de Wuquf |
-| Partir d'Arafat avant le coucher du soleil | Obligation de rester jusqu'au Maghrib selon la majorité |
-| Prier Maghrib et 'Isha séparément sur la route | Il faut les combiner à Muzdalifa |
-| Croire que le jet doit toucher la stèle | Il suffit que la pierre tombe dans le bassin |
-| Jeter toutes les pierres en une seule fois | Chaque pierre doit être jetée séparément avec Takbir |
-| Ramasser les cailloux à Muzdalifa uniquement | On peut les ramasser n'importe où |
-| Injurier le Shaytan lors du jet | La Sunnah est le Takbir seulement |
-| Quitter Mina avant le Maghrib le 12e jour (pressé) | On doit partir avant le coucher du soleil sinon rester le 13e |
+| Rester dans le creux de 'Urana | Il ne fait pas partie du lieu de station (Al-Muwaṭṭa' 20, 170) |
+| Quitter Arafat avant le coucher du soleil | Le Prophète ﷺ resta jusqu'au coucher du soleil (Muslim 1218) |
+| Prier Maghrib et 'Isha séparément sur la route | « La prière est devant toi » : il les pria ensemble à Muzdalifa (Al-Muwaṭṭa' 20, 198) |
+| Jeter toutes les pierres en une seule fois | Une à une, avec un takbir à chacune (Muslim 1218) |
+| Lapider avant le zénith les jours de Tashriq | Après le zénith (Al-Muwaṭṭa' 20, 216) |
+| Être encore à Mina au coucher du soleil le 12 et partir | Rester et lapider le 13 (Al-Muwaṭṭa' 20, 213) |
 
 ---
 
 ## ❓ FAQ (الأسئلة الشائعة)
 
 **Q1 : Que faire si j'arrive à Arafat après le coucher du soleil du 9 ?**
-> Tant que vous arrivez avant l'aube du 10, votre Hajj est valide. Le Prophète ﷺ a dit : « Celui qui arrive avant l'aube a atteint le Hajj. »
+> Tant que vous arrivez avant l'aube du 10, vous avez atteint le Hajj (An-Nasa'i 3016).
 
-**Q2 : Puis-je dormir tout le temps à Arafat sans faire d'invocations ?**
-> Votre Wuquf est valide, mais vous perdez une immense récompense. C'est le meilleur jour pour les invocations.
+**Q2 : Puis-je faire lancer les pierres pour moi ?**
+> 🟡 Mālik le permet pour l'enfant et le malade, avec un sacrifice pour le malade (Al-Muwaṭṭa' 20, 215).
 
-**Q3 : Puis-je déléguer quelqu'un pour jeter à ma place si je suis fatigué ?**
-> La fatigue seule ne justifie pas la délégation. Il faut une incapacité réelle (maladie, impossibilité de marcher, etc.).
-
-**Q4 : Que se passe-t-il si je manque la nuit à Muzdalifa ?**
-> Selon les Malikites et la majorité, vous devez un dam (sacrifice). Mais si vous aviez une excuse valable, rien n'est dû.
-
-**Q5 : Puis-je jeter les pierres après le Maghrib les jours de Tashriq ?**
-> Oui, le temps du jet s'étend jusqu'à l'aube du jour suivant, mais après le coucher du soleil est makruh (déconseillé) sauf nécessité.
-
-**Q6 : Si je suis pressé, puis-je quitter Mina le 12e jour ?**
-> Oui, mais vous devez partir avant le coucher du soleil. Si le soleil se couche alors que vous êtes à Mina, vous devez rester pour le jet du 13e.
+**Q3 : Si je suis pressé, puis-je quitter Mina le 12e jour ?**
+> Oui (Al-Baqara : 203), mais si le soleil se couche alors que vous êtes encore à Mina, vous restez lapider le 13 (Al-Muwaṭṭa' 20, 213).
 
 ---
 
@@ -235,106 +136,53 @@ export const content = `# 📜 عَرَفَةُ وَمُزْدَلِفَةُ و�
 
 ### 🚌 Cas 1: Bus en panne avant Arafat — arrivé pendant la nuit
 
-> **Situation:** Un groupe de pèlerins est en route vers Arafat le 9 Dhul-Hijja quand leur bus tombe en panne. Après des heures de réparation, ils n'arrivent à Arafat qu'à 23h00, bien après le coucher du soleil.
+> **Situation:** Un groupe de pèlerins n'arrive à Arafat qu'à 23h00 le 9 Dhul-Hijja, après une panne de bus.
 
 **❓ Leur Hajj est-il valide ?**
 
 <details>
 <summary>📜 Voir la réponse</summary>
 
-**📖 Analyse:**
-
-| Critère | Application |
-|---------|-------------|
-| **Heure d'arrivée** | Avant l'aube du 10 Dhul-Hijja |
-| **Durée de présence** | Même un instant suffit |
-| **Hadith applicable** | « من أدرك عرفة قبل طلوع الفجر فقد أدرك الحج » |
-
-> 💡 **Règle:** Le Hajj est **parfaitement valide**. Le Prophète ﷺ a dit : « Celui qui arrive à Arafat avant l'aube du Fajr a atteint le Hajj. » L'important est d'y être avant l'aube, même pour un instant.
+> 💡 **Règle:** « Celui qui arrive la nuit de Jam' avant l'aube a atteint le Hajj » (At-Tirmidhi 889). Ibn 'Umar : celui qui se tient à Arafat la nuit de Muzdalifa avant l'aube a atteint le Hajj (Al-Muwaṭṭa' 20, 171).
 
 </details>
 
-### 🏨 Cas 2: Groupe logé à un hôtel hors limites de Mina
+### 📍 Cas 2: Stationné dans le creux de 'Urana
 
-> **Situation:** Un groupe de pèlerins découvre que leur hôtel, vendu comme « à Mina », est en réalité situé à Aziziyah, hors des limites officielles de Mina. Ils y passent les nuits de Tashriq.
+> **Situation:** Un pèlerin passe l'après-midi du 9 dans le creux de 'Urana, croyant être à Arafat.
 
-**❓ Doivent-ils une compensation ?**
+**❓ Que doit-il faire ?**
 
 <details>
 <summary>📜 Voir la réponse</summary>
 
-**📖 Analyse:**
-
-| Critère | Application |
-|---------|-------------|
-| **Obligation du Mabit** | Passer la nuit dans les limites de Mina |
-| **Situation réelle** | Hors limites sans le savoir |
-| **Compensation** | Dam (sacrifice) pour chaque nuit manquée |
-
-> 💡 **Règle:** Le séjour hors de Mina les nuits de Tashriq nécessite un dam selon la majorité des savants. Cependant, si les pèlerins ne trouvent pas de place à Mina (excuse valable), certains savants les dispensent. Vérifiez toujours l'emplacement exact avant de réserver.
+> 💡 **Règle:** Tout Arafat est lieu de station, sauf le creux de 'Urana (Al-Muwaṭṭa' 20, 170). Il doit entrer dans Arafat avant l'aube du 10 ; sinon il a manqué le Hajj (Al-Muwaṭṭa' 20, 171).
 
 </details>
 
-### 📍 Cas 3: GPS indiquant Arafat mais zone limitrophe
+### 🌙 Cas 3: Départ de Muzdalifa pendant la nuit — personne âgée
 
-> **Situation:** Un pèlerin suit son GPS qui indique « Arafat » mais il est en réalité stationné à Wadi 'Uranah, hors des limites officielles. Il y reste tout l'après-midi sans savoir.
+> **Situation:** Une femme âgée, exténuée, demande à quitter Muzdalifa pendant la nuit avec sa fille.
 
-**❓ Son Wuquf est-il valide ?**
+**❓ Peut-elle partir avant l'aube ?**
 
 <details>
 <summary>📜 Voir la réponse</summary>
 
-**📖 Analyse:**
-
-| Critère | Application |
-|---------|-------------|
-| **Wadi 'Uranah** | Zone hors limites d'Arafat |
-| **Wuquf dans cette zone** | Ne compte pas |
-| **Conséquence** | Hajj non accompli si pas rattrapé |
-
-> 💡 **Règle:** Le Wuquf à Wadi 'Uranah **ne compte pas**. Si le pèlerin réalise son erreur avant l'aube du 10, il doit se déplacer vers Arafat immédiatement. S'il ne réalise qu'après, son Hajj est manqué et il doit le refaire l'année suivante. Il est crucial de vérifier les limites officielles.
+> 💡 **Règle:** Asmâ' partit de Muzdalifa après le coucher de la lune, en disant que le Prophète ﷺ l'avait permis aux femmes (Al-Bukhari 1679) ; Sawda, femme lente, obtint de partir avant la foule (Al-Bukhari 1681).
 
 </details>
 
-### 🌙 Cas 4: Départ de Muzdalifa avant minuit — fatigue extrême
+### 🏕️ Cas 4: Tente écroulée à Mina — passer la nuit dehors
 
-> **Situation:** Une femme âgée accompagnée de sa fille est exténuée. Elle demande à partir de Muzdalifa à 22h00 car elle ne tient plus. Son groupe refuse, disant qu'il faut attendre minuit.
+> **Situation:** Une tempête fait s'écrouler la tente d'un groupe à Mina. Ils passent la nuit dans les allées de Mina.
 
-**❓ Peut-elle partir avant minuit ?**
+**❓ Ont-ils accompli la nuit à Mina ?**
 
 <details>
 <summary>📜 Voir la réponse</summary>
 
-**📖 Analyse:**
-
-| Critère | Application |
-|---------|-------------|
-| **Catégorie de la personne** | Faible (personne âgée) |
-| **Avis Malikite** | Descendre même brièvement suffit |
-| **Permission de partir tôt** | Accordée aux faibles |
-
-> 💡 **Règle:** Les personnes faibles (personnes âgées, malades, femmes avec enfants) peuvent partir de Muzdalifa **avant minuit**. La permission est accordée par le Prophète ﷺ qui a autorisé les faibles de sa famille à partir tôt. Son accompagnante peut partir avec elle.
-
-</details>
-
-### 🏕️ Cas 5: Tente écroulée à Mina — passer la nuit dehors
-
-> **Situation:** Une violente tempête fait s'écrouler la tente d'un groupe à Mina. Ils passent la nuit à l'extérieur, dans les allées, en attendant les réparations.
-
-**❓ Ont-ils accompli le Mabit (nuit à Mina) ?**
-
-<details>
-<summary>📜 Voir la réponse</summary>
-
-**📖 Analyse:**
-
-| Critère | Application |
-|---------|-------------|
-| **Lieu de la nuit** | Dans les limites de Mina |
-| **Condition de la tente** | Non exigée — c'est le lieu qui compte |
-| **Situation d'urgence** | N'affecte pas la validité |
-
-> 💡 **Règle:** Le Mabit à Mina est **valide** tant qu'on passe la nuit dans les limites de Mina, que ce soit sous tente, à l'hôtel ou à l'extérieur. Le Prophète ﷺ et les Compagnons dormaient sous les étoiles. La tente est un confort moderne, pas une condition.
+> 💡 **Règle:** Ce qui est demandé, c'est de passer la nuit à Mina ('Urwa, Al-Muwaṭṭa' 20, 209 ; 'Umar, Al-Muwaṭṭa' 20, 208). Ils sont restés à Mina.
 
 </details>
 
@@ -342,56 +190,39 @@ export const content = `# 📜 عَرَفَةُ وَمُزْدَلِفَةُ و�
 
 ## 💭 Réflexion
 
-> *« Arafat est le jour où Allah descend vers le ciel de ce monde et Se vante de Ses serviteurs auprès des anges. »*
-
-— Enseignement des savants
+> *« Il n'est pas de jour où Allah affranchit du Feu plus de serviteurs que le jour d'Arafat » (Muslim 1348).*
 
 ---
 
 ## 🎯 Action Concrète : Planifier son Hajj
 
-**Cette semaine, créez votre chronogramme personnel du Hajj :**
-
-| Jour | Lieu | Actes | Horaires |
-|------|------|-------|----------|
-| 8 Dhul-Hijja | Mina | Prières à Mina, nuit | Toute la journée |
-| 9 Dhul-Hijja matin | Arafat | Départ vers Arafat | Après le lever |
-| 9 Dhul-Hijja après-midi | Arafat | Wuquf, Dhuhr+'Asr, invocations | Jusqu'au Maghrib |
-| Nuit du 10 | Muzdalifa | Maghrib+'Isha, repos, Fajr, dhikr | Jusqu'avant le lever |
-| 10 Dhul-Hijja | Mina | Jet, sacrifice, rasage, Tawaf, Sa'i | Toute la journée |
-| 11-12(-13) | Mina | Jet des 3 Jamarat, nuits | Après le zénith |
-
-> **Défi** : Mémorisez les invocations du jour d'Arafat et de Muzdalifa avant votre Hajj.
+| Jour | Lieu | Actes | Source |
+|------|------|-------|--------|
+| 8 Dhul-Hijja | Mina | Les cinq prières | Al-Muwaṭṭa' 20, 196 |
+| 9 Dhul-Hijja | Arafat | Station, Dhuhr et 'Asr, invocations jusqu'au coucher du soleil | Muslim 1218 |
+| Nuit du 10 | Muzdalifa | Maghrib et 'Isha, Fajr, invocations | Muslim 1218 |
+| 10 Dhul-Hijja | Mina, La Mecque | Jet d'Al-'Aqaba, sacrifice, rasage, Tawaf al-Ifada | Muslim 1305, Muslim 1218 |
+| 11-12(-13) | Mina | Jet des 3 Jamarat après le zénith, nuits à Mina | Al-Muwaṭṭa' 20, 216 |
 
 ---
 
 ## 📝 Invocation de Clôture
 
-<div dir="rtl">
-
-**اللَّهُمَّ ارْزُقْنَا حَجًّا مَبْرُورًا، وَسَعْيًا مَشْكُورًا، وَذَنْبًا مَغْفُورًا**
-
-**اللَّهُمَّ اجْعَلْنَا مِمَّنْ وَقَفَ بِعَرَفَةَ فَغُفِرَ لَهُ، وَبَاتَ بِمُزْدَلِفَةَ فَقُبِلَ مِنْهُ، وَرَمَى الجِمَارَ فَأُعْتِقَ مِنَ النَّارِ**
-
-</div>
-
-> Ô Allah, accorde-nous un pèlerinage agréé, un effort récompensé et un péché pardonné. Ô Allah, fais de nous ceux qui se sont tenus à Arafat et à qui Tu as pardonné, qui ont passé la nuit à Muzdalifa et dont Tu as accepté les œuvres, et qui ont lapidé les stèles et que Tu as affranchis du Feu.
+> **﴿ رَبَّنَا آتِنَا فِي الدُّنْيَا حَسَنَةً وَفِي الْآخِرَةِ حَسَنَةً وَقِنَا عَذَابَ النَّارِ ﴾**
+>
+> *« Seigneur ! Accorde-nous belle part ici-bas, et belle part aussi dans l'au-delà ; et protège-nous du châtiment du Feu ! »* [Al-Baqara : 201]
 
 ---
 
-## 📚 Sources et Références
+## 📚 Sources
 
-1. **Sahih Al-Bukhari** - Livre du Hajj, chapitres sur Arafat, Muzdalifa et le jet
-2. **Sahih Muslim** - Livre du Hajj
-3. **Sunan At-Tirmidhi** - Chapitres du Hajj
-4. **Sunan An-Nasa'i** - Manasik al-Hajj
-5. **Al-Mudawwana** - Imam Malik (179H)
-6. **Al-Majmu' Sharh al-Muhadhdhab** - Imam an-Nawawi (676H)
-7. **Bidayat al-Mujtahid** - Ibn Rushd (595H)
-8. **Zad al-Ma'ad** - Ibn al-Qayyim (751H)
-9. **Manasik al-Hajj wal-'Umra** - Cheikh al-Albani
+1. **Al-Muwaṭṭa'** — Imam Mālik (recension de Yaḥyā)
+2. **Ṣaḥīḥ al-Bukhārī**
+3. **Ṣaḥīḥ Muslim**
+4. **Jāmi' at-Tirmidhī**
+5. **Sunan an-Nasā'ī**
 
 ---
 
-واللَّهُ تَعَالَى أَعْلَى وَأَعْلَم
-`
+**والله أعلم**
+`;

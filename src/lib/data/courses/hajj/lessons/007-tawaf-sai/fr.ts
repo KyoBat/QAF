@@ -1,11 +1,11 @@
 /**
  * Hajj - Leçon 007: Le Tawaf et le Sa'i (الطواف والسعي)
- * Contenu en Français - Conforme au guide de rédaction
+ * Contenu en Français - version vérifiée (sources : Coran, Bukhari, Muslim, Muwatta)
  */
 
 export const content = `# 📜 الطَّوَافُ وَالسَّعْيُ — Le Tawaf et le Sa'i
 
-> Le Tawaf (circumambulation) autour de la Ka'ba et le Sa'i (parcours) entre Safa et Marwa sont parmi les rites les plus emblématiques du pèlerinage. **Le Tawaf al-Ifâda est un pilier du Hajj, tandis que le Sa'i en est également un pilier selon la majorité des savants.** Ces deux rites relient le pèlerin à l'histoire prophétique : le Tawaf rappelle la dévotion des prophètes depuis Ibrahim عليه السلام, et le Sa'i commémore la recherche d'eau de Hâjar عليها السلام pour son fils Ismâ'îl.
+> Le Tawaf autour de la Ka'ba et le Sa'i entre Safa et Marwa sont deux rites centraux du pèlerinage. Le Sa'i refait les pas de Hâjar عليها السلام cherchant de l'eau pour son fils Ismâ'îl (Al-Bukhârî 3364).
 
 ---
 
@@ -19,26 +19,16 @@ export const content = `# 📜 الطَّوَافُ وَالسَّعْيُ — L
 > *« Certes, Safa et Marwa sont parmi les rites d'Allah. Quiconque fait le Hajj ou la 'Umra, nulle faute à lui de les parcourir »*
 > — [Al-Baqara : 158]
 
+> 'Aïsha expliqua ce « nulle faute » : les Ansar hésitaient à parcourir Safa et Marwa à cause de ce qu'ils faisaient avant l'Islam ; le verset leva leur gêne. « Allah n'a pas complété le Hajj ni la 'Umra de celui qui ne fait pas le Sa'i entre Safa et Marwa. » [Muslim (1277)]
+
 ---
 
 ## 📜 Hadith Référence
 
-> عَنْ جَابِرٍ رَضِيَ اللَّهُ عَنْهُ في وَصْفِ حَجَّةِ النَّبِيِّ ﷺ قَالَ: **« حَتَّى إِذَا أَتَيْنَا الْبَيْتَ مَعَهُ اسْتَلَمَ الرُّكْنَ فَرَمَلَ ثَلاَثًا وَمَشَى أَرْبَعًا، ثُمَّ نَفَذَ إِلَى مَقَامِ إِبْرَاهِيمَ فَقَرَأَ: ﴿ وَاتَّخِذُوا مِن مَّقَامِ إِبْرَاهِيمَ مُصَلًّى ﴾ فَصَلَّى رَكْعَتَيْنِ »**
-
-D'après Jâbir رضي الله عنه décrivant le Hajj du Prophète ﷺ : **« Lorsque nous arrivâmes à la Maison avec lui, il toucha le Coin (la Pierre Noire) puis fit le Raml (marche rapide) pendant trois tours et marcha normalement pendant quatre. Puis il se dirigea vers le Maqâm d'Ibrahim et récita : ﴾ Et prenez le Maqâm d'Ibrahim comme lieu de prière ﴿ — puis il pria deux rak'at. »**
-
-— [Muslim (1218)]
-
----
-
-## 🎓 Paroles des Savants
-
-| Savant | Ouvrage | Citation |
-|--------|---------|----------|
-| **L'Imam Mâlik** رحمه الله | *Al-Muwatta'* | « Le Tawaf al-Ifâda est le Tawaf obligatoire (du Hajj), c'est le Tawaf du rite (tawâf az-ziyâra), et sans lui le Hajj n'est pas complet. » |
-| **Ibn Rushd** رحمه الله | *Bidâyat al-Mujtahid* | « Les savants sont unanimes sur l'obligation du Tawaf al-Ifâda. Ils divergent sur le Sa'i : la majorité en fait un pilier, les Hanafites le considèrent comme obligatoire (wâjib) mais non pilier. » |
-| **Al-Qurtubî** رحمه الله | *Tafsîr* | « L'expression "nulle faute" fut révélée car certains Compagnons hésitaient à faire le Sa'i, pensant que c'était une pratique de la Jâhiliyya. Le verset confirme son obligation. » |
-| **Khalîl ibn Ishâq** رحمه الله | *Al-Mukhtasar* | « Les piliers du Hajj sont quatre : l'Ihram, le Wuqûf, le Tawaf al-Ifâda, et le Sa'i. » |
+> **« حَتَّى إِذَا أَتَيْنَا الْبَيْتَ مَعَهُ اسْتَلَمَ الرُّكْنَ فَرَمَلَ ثَلاَثًا وَمَشَى أَرْبَعًا، ثُمَّ نَفَذَ إِلَى مَقَامِ إِبْرَاهِيمَ فَقَرَأَ: ﴿ وَاتَّخِذُوا مِن مَّقَامِ إِبْرَاهِيمَ مُصَلًّى ﴾ »**
+>
+> *« Lorsque nous arrivâmes à la Maison avec lui, il toucha le Coin (la Pierre Noire), fit le Raml (marche rapide) pendant trois tours et marcha pendant quatre. Puis il alla au Maqâm d'Ibrahim et récita : "Et prenez le Maqâm d'Ibrahim comme lieu de prière". »*
+> — [Muslim (1218), d'après Jâbir رضي الله عنه décrivant le Hajj du Prophète ﷺ]
 
 ---
 
@@ -48,11 +38,11 @@ D'après Jâbir رضي الله عنه décrivant le Hajj du Prophète ﷺ : **�
 |-------------|------------------|--------|---------------------|
 | **طواف** | Tawâf | ط-و-ف | Tourner autour — circumambulation rituelle |
 | **سعي** | Sa'y | س-ع-ي | Effort, marche — parcours entre Safa et Marwa |
-| **رَمَل** | Ramal | ر-م-ل | Marche rapide à petits pas (sable) |
+| **رَمَل** | Ramal | ر-م-ل | Marche rapide à petits pas |
 | **اضطباع** | Idtibâ' | ض-ب-ع | Découvrir l'épaule droite sous le Ridâ' |
-| **استلام** | Istilâm | س-ل-م | Toucher, saluer — geste vers la Pierre Noire |
-| **الحجر الأسود** | Al-Hajar al-Aswad | — | La Pierre Noire, angle sud-est de la Ka'ba |
-| **الركن اليماني** | Ar-Rukn al-Yamânî | — | Le Coin Yéménite, angle sud-ouest |
+| **استلام** | Istilâm | س-ل-م | Toucher la Pierre Noire ou le Coin Yéménite |
+| **الحجر الأسود** | Al-Hajar al-Aswad | — | La Pierre Noire |
+| **الركن اليماني** | Ar-Rukn al-Yamânî | — | Le Coin Yéménite |
 
 ---
 
@@ -60,58 +50,37 @@ D'après Jâbir رضي الله عنه décrivant le Hajj du Prophète ﷺ : **�
 
 ### 1. Les Types de Tawaf
 
-| Type de Tawaf | Moment | Statut | Description |
-|---------------|--------|--------|-------------|
-| **Tawaf al-Qudûm** | À l'arrivée à La Mecque | Sunna (🟡 Malikite) | Tawaf de bienvenue |
-| **Tawaf al-Ifâda** | Après le Wuqûf d'Arafat (10+) | **Pilier** | Aussi appelé Tawaf az-Ziyâra |
-| **Tawaf al-Wadâ'** | Avant de quitter La Mecque | Wâjib | Tawaf d'adieu |
-| **Tawaf an-Nafl** | À tout moment | Recommandé | Tawaf surérogatoire |
+| Type de Tawaf | Moment | Source |
+|---------------|--------|--------|
+| **Tawaf de l'arrivée (al-Qudûm)** | À l'arrivée à La Mecque | Le Prophète ﷺ commença par le Tawaf en arrivant (Muslim 1218) ; 🟡 Sa'd ibn Abî Waqqâs, arrivé tard, alla d'abord à Arafat ; Mālik : « La marge est large » (Al-Muwaṭṭa' 20, 122) |
+| **Tawaf al-Ifâda** | Après Arafat | Pilier (Al-Hajj : 29) — leçon 4 |
+| **Tawaf d'adieu (al-Wadâ')** | Avant de quitter La Mecque | Muslim 1327 — leçon 5 |
+| **Tawaf surérogatoire** | À tout moment | 'Urwa priait deux rak'as après chaque série de sept tours (Al-Muwaṭṭa' 20, 113) |
 
-### 2. Conditions de Validité du Tawaf
+### 2. Les Règles du Tawaf
 
-| Condition | Explication | Statut selon 🟡 Malikites |
-|-----------|-------------|--------------------------|
-| **L'intention (niyya)** | Formulée au début du Tawaf | **Condition** |
-| **La pureté rituelle (tahâra)** | Wudû' exigé | **Condition de validité** |
-| **Couverture de la 'awra** | Vêtements appropriés | **Condition** |
-| **Sept tours complets** | Du Hajar Aswad au Hajar Aswad | **Condition** |
-| **La Ka'ba à sa gauche** | Sens anti-horaire | **Condition** |
-| **Être dans l'enceinte de la Mosquée** | Autour de la Ka'ba | **Condition** |
-| **Continuité des tours** | Sauf interruption légale | **Condition** |
-
-> Le Prophète ﷺ a dit : **« الطَّوَافُ بِالْبَيْتِ صَلاَةٌ، إِلاَّ أَنَّ اللَّهَ أَحَلَّ فِيهِ الْكَلاَمَ »**
-> *« Le Tawaf autour de la Maison est une prière, sauf qu'Allah y a permis la parole. »*
-> — [At-Tirmidhî (960), An-Nasâ'î]
+| Règle | Source |
+|-------|--------|
+| **Le Tawaf est une prière** | « Le Tawaf autour de la Maison est une prière, alors parlez peu » (An-Nasâ'î 2922) |
+| **La pureté** | « Sauf le Tawaf de la Maison, jusqu'à ce que tu sois pure » (Al-Bukhârî 305) ; 🟡 Mālik : seul celui qui est pur fait le Tawaf et le Sa'i (Al-Muwaṭṭa' 20, 122) |
+| **Sept tours, depuis la Pierre Noire** | Trois tours rapides et quatre en marchant (Muslim 1218) |
+| **Le Hijr fait partie de la Maison** | Al-Bukhârî 1584 |
+| **Parler pendant le Tawaf** | 🟡 Mālik : « Je n'aime pas » qu'on s'arrête pour parler (Al-Muwaṭṭa' 20, 122) |
+| **La prière commence pendant le Tawaf** | 🟡 Mālik : il prie avec l'imam puis complète ses tours (Al-Muwaṭṭa' 20, 116) |
+| **Doute sur le nombre de tours** | 🟡 Mālik : il complète jusqu'à être certain (Al-Muwaṭṭa' 20, 113) |
 
 ### 3. Actes Sunna du Tawaf
 
-#### 🟡 Al-Idtibâ' (découvrir l'épaule droite)
-
-| Détail | Règle |
-|--------|-------|
-| **Quand** | Durant le Tawaf al-Qudûm et le Tawaf qui précède le Sa'i |
-| **Pour qui** | Hommes uniquement |
-| **Comment** | Passer le Ridâ' sous l'aisselle droite, sur l'épaule gauche |
-
-#### 🟡 Ar-Ramal (marche rapide)
-
-| Tours | Description |
-|-------|-------------|
-| **Tours 1-2-3** | Marche rapide à petits pas (ramal) |
-| **Tours 4-5-6-7** | Marche normale |
-
-> Le Prophète ﷺ « ramala » dans les trois premiers tours.
-> — [Al-Bukhârî (1644), Muslim (1261)]
-
-#### 🟡 Gestes envers la Pierre Noire et le Coin Yéménite
-
-| Élément | Geste Optimal | Si Impossible |
-|---------|---------------|---------------|
-| **Pierre Noire** | Embrasser | Toucher avec la main → Faire signe de loin |
-| **Coin Yéménite** | Toucher avec la main | Faire signe (divergence) |
+| Acte | Source |
+|------|--------|
+| **Al-Idtibâ'** (épaule droite découverte) | Le Prophète ﷺ fit l'Idtibâ', toucha le coin, dit le takbir et fit le Raml trois tours (Abû Dâwûd 1889) |
+| **Ar-Ramal** (marche rapide) | Les trois premiers tours du Tawaf de l'arrivée (Al-Bukhârî 1603, Muslim 1218) |
+| **Embrasser la Pierre Noire** | 'Umar : « Tu n'es qu'une pierre ; si je n'avais pas vu le Messager d'Allah ﷺ t'embrasser, je ne t'embrasserais pas » (Al-Muwaṭṭa' 20, 112) |
+| **Toucher les deux coins yéménites** | Ibn 'Umar : je n'ai vu le Prophète ﷺ toucher de la Maison que les deux coins yéménites (Al-Bukhârî 1609) |
+| **Faire signe en cas de foule** | Il faisait le Tawaf sur un chameau, et faisait signe vers le coin à chaque passage (Al-Bukhârî 1612) |
 
 > **﴿ رَبَّنَا آتِنَا فِي الدُّنْيَا حَسَنَةً وَفِي الْآخِرَةِ حَسَنَةً وَقِنَا عَذَابَ النَّارِ ﴾**
-> *Entre le Coin Yéménite et la Pierre Noire, le Prophète ﷺ récitait cette invocation.*
+> *Entre les deux coins, le Prophète ﷺ récitait cette invocation.*
 > — [Abû Dâwûd (1892)]
 
 ### 4. Les Deux Rak'at après le Tawaf
@@ -120,67 +89,32 @@ D'après Jâbir رضي الله عنه décrivant le Hajj du Prophète ﷺ : **�
 > *« Et prenez le Maqâm d'Ibrahim comme lieu de prière »*
 > — [Al-Baqara : 125]
 
-| Détail | Règle |
-|--------|-------|
-| **Lieu idéal** | Derrière le Maqâm d'Ibrahim |
-| **Si impossible** | N'importe où dans la Mosquée |
-| **Sourates recommandées** | Al-Kâfirûn (1ère) et Al-Ikhlâs (2ème) |
-| **Statut** | Sunna mu'akkada |
+| Détail | Source |
+|--------|--------|
+| **Derrière le Maqâm** | Il plaça le Maqâm entre lui et la Maison (Muslim 1218) |
+| **Ailleurs** | 'Urwa priait parfois au Maqâm, parfois ailleurs (Al-Muwaṭṭa' 20, 113) |
+| **Sourates** | Al-Ikhlâs et Al-Kâfirûn (Muslim 1218) |
+| **Après chaque série de sept tours** | 🟡 Mālik : « La sunna est deux rak'as après chaque sept tours » (Al-Muwaṭṭa' 20, 113) |
 
 ---
 
-### 5. Le Sa'i : Définition et Conditions
+### 5. Le Sa'i
 
-Le Sa'i commémore la course de Hâjar عليها السلام cherchant de l'eau pour son fils Ismâ'îl. Elle monta sept fois sur Safa et Marwa, scrutant l'horizon. Allah fit jaillir la source de Zamzam.
-
-| Condition du Sa'i | Explication |
-|-------------------|-------------|
-| **Intention** | Formulée au début |
-| **Commencer par Safa** | Impératif |
-| **Terminer à Marwa** | Le 7ème trajet finit à Marwa |
-| **Sept trajets complets** | Safa → Marwa = 1, Marwa → Safa = 2, etc. |
-| **Après un Tawaf valide** | Tawaf al-Qudûm ou Tawaf al-Ifâda |
-| **En état d'Ihram** | Pour le Hajj ou la 'Umra |
-
-> Le Prophète ﷺ a dit : **« نَبْدَأُ بِمَا بَدَأَ اللَّهُ بِهِ »**
-> *« Nous commençons par ce par quoi Allah a commencé. »*
-> — [Muslim (1218)]
+| Règle | Source |
+|-------|--------|
+| **Commencer par Safa** | « Je commence par ce par quoi Allah a commencé » (Muslim 1218) |
+| **Finir à Marwa** | Son dernier parcours s'acheva sur Marwa (Muslim 1218) |
+| **Après le Tawaf** | 🟡 Mālik : celui qui a fait le Sa'i avant le Tawaf par ignorance revient faire le Tawaf puis le Sa'i (Al-Muwaṭṭa', livre du Hajj) |
+| **Sans ablutions** | 🟡 Mālik : il n'a rien à refaire, mais ne doit pas en faire une habitude (Al-Muwaṭṭa' 20, 215) |
 
 ### 6. Actes Sunna du Sa'i
 
-| Acte | Description |
-|------|-------------|
-| **Monter sur Safa** | Jusqu'à voir la Ka'ba si possible |
-| **Faire face à la Ka'ba** | Et lever les mains en invocation |
-| **Dire le Takbîr** | « Allâhu Akbar » trois fois |
-| **Réciter le Tahlîl** | « Lâ ilâha illa Allâh wahdahu... » |
-| **Invoquer librement** | Répéter trois fois |
-| **Marcher rapidement (Ramal)** | Entre les deux repères verts (pour les hommes) |
-| **Même chose à Marwa** | Mêmes invocations |
-
----
-
-## ⚖️ Points de vue des Écoles
-
-| Aspect | 🟡 Malikite | 🟢 Hanafite | 🔵 Shafiite | 🟣 Hanbalite |
-|--------|-------------|-------------|-------------|--------------|
-| **Pureté pour le Tawaf** | **Condition** | Wâjib (non condition) | Condition | Condition |
-| **Le Sa'i est-il un Pilier ?** | **Oui** | Non (wâjib) | Oui | Oui |
-| **Pureté pour le Sa'i** | Recommandée | Recommandée | Recommandée | Recommandée |
-| **Sa'i avant Tawaf** | **Invalide** | Invalide | Invalide | Valide (excuse) |
-
----
-
-## 🌍 Applications Modernes
-
-| Situation Contemporaine | Solution Jurisprudentielle |
-|------------------------|---------------------------|
-| **Tawaf en fauteuil roulant** | Valide — la capacité de marcher n'est pas condition |
-| **Tawaf aux étages supérieurs** | Valide selon la majorité moderne |
-| **Interruption pour la prière** | Reprendre du tour où on s'est arrêté |
-| **Perte de Wudû' pendant le Tawaf** | 🟡 Recommencer ; d'autres : refaire le Wudû' et continuer |
-| **Sa'i sur les étages du Mas'â** | Valide car fait partie du parcours légal |
-| **Foule empêchant de toucher la Pierre** | Faire signe de loin (ishâra) suffit |
+| Acte | Source |
+|------|--------|
+| **Monter sur Safa jusqu'à voir la Maison, face à la qibla** | Muslim 1218 |
+| **Proclamer l'unicité et la grandeur d'Allah, invoquer, trois fois** | Muslim 1218 |
+| **Courir dans le creux de la vallée** | « Quand ses pieds descendirent dans le creux de la vallée, il courut ; quand ils remontèrent, il marcha » (Muslim 1218 ; Al-Muwaṭṭa' 20, 128) |
+| **Faire de même à Marwa** | Muslim 1218 |
 
 ---
 
@@ -188,135 +122,77 @@ Le Sa'i commémore la course de Hâjar عليها السلام cherchant de l'ea
 
 | Erreur | Correction |
 |--------|------------|
-| Compter Safa-Marwa-Safa comme 1 tour | Safa → Marwa = 1, Marwa → Safa = 2 |
-| Commencer par Marwa | Toujours commencer par Safa |
-| Courir tout le Sa'i | Courir uniquement entre les deux repères verts |
-| Invocations collectives à voix haute | Invoquer individuellement et silencieusement |
-| Faire le Sa'i sans avoir fait de Tawaf | Le Tawaf doit précéder le Sa'i |
-| Négliger les deux rak'at après le Tawaf | Sunna mu'akkada à ne pas délaisser |
+| Commencer le Sa'i par Marwa | Commencer par Safa (Muslim 1218) |
+| Courir tout le Sa'i | Seulement dans le creux de la vallée (Muslim 1218) |
+| Faire le Sa'i avant le Tawaf | Faire le Tawaf puis le Sa'i (Al-Muwaṭṭa', livre du Hajj) |
+| Enchaîner les séries de Tawaf sans prier | Deux rak'as après chaque série (Al-Muwaṭṭa' 20, 113) |
 
 ---
 
 ## ❓ Questions Fréquentes (FAQ)
 
 **Q1 : Puis-je faire le Tawaf sans Wudû' ?**
-> 🟡 Selon les Malikites, non. Le Wudû' est une condition de validité. Selon les Hanafites, le Tawaf est valide mais avec fidya.
+> 🟡 Mālik : seul celui qui est pur fait le Tawaf (Al-Muwaṭṭa' 20, 122).
 
-**Q2 : Combien de tours fait le Sa'i ?**
-> 7 trajets : Safa → Marwa (1), Marwa → Safa (2), etc., jusqu'à finir à Marwa (7).
+**Q2 : Combien de parcours fait le Sa'i ?**
+> Sept, de Safa à Marwa, le dernier finissant à Marwa (Muslim 1218).
 
 **Q3 : Que faire si je perds le compte des tours ?**
-> Prendre le nombre le plus bas dont on est certain et continuer.
-
-**Q4 : La femme doit-elle faire le Ramal ?**
-> Non. Le Ramal est réservé aux hommes, tant pour le Tawaf que pour le Sa'i.
+> 🟡 Mālik : compléter jusqu'à être certain (Al-Muwaṭṭa' 20, 113).
 
 ---
 
 ## 🎯 Cas Contemporains
 
-### 🦽 Cas 1: Tawaf en fauteuil roulant — poussé par quelqu'un
+### 🦽 Cas 1: Tawaf en fauteuil roulant
 
-> **Situation:** Une personne âgée ne peut pas marcher et fait le Tawaf en fauteuil roulant, poussée par son fils. Le fils a-t-il aussi accompli un Tawaf ? La personne âgée doit-elle avoir l'intention ?
+> **Situation:** Une personne âgée ne peut pas marcher et fait le Tawaf en fauteuil roulant, poussée par son fils.
 
-**❓ Ce Tawaf est-il valide pour les deux ?**
+**❓ Ce Tawaf est-il valide ?**
 
 <details>
 <summary>📜 Voir la réponse</summary>
 
-**📖 Analyse:**
-
-| Critère | Application |
-|---------|-------------|
-| **Condition de marcher** | Non exigée — le Tawaf est valide assis |
-| **Intention de la personne poussée** | Obligatoire pour elle |
-| **Tawaf du pousseur** | Compte s'il en a l'intention |
-
-> 💡 **Règle:** Le Tawaf en fauteuil roulant est **parfaitement valide**. La personne poussée doit avoir son intention propre. Le pousseur peut simultanément avoir l'intention de faire son propre Tawaf et aider, recevant ainsi double récompense.
+> 💡 **Règle:** Umm Salama, malade, reçut l'ordre de faire le Tawaf derrière les gens sur sa monture (Al-Bukhârî 464 ; Al-Muwaṭṭa' 20, 120). Le Prophète ﷺ lui-même fit le Tawaf sur un chameau (Al-Bukhârî 1612).
 
 </details>
 
-### 📱 Cas 2: Réciter le Coran sur téléphone pendant le Tawaf
+### 🤰 Cas 2: Femme enceinte fatiguée pendant le Sa'i
 
-> **Situation:** Un pèlerin fait le Tawaf tout en lisant le Coran sur son téléphone. Il ne connaît pas d'invocations par cœur et préfère lire plutôt que de rester silencieux.
+> **Situation:** Une femme enceinte de 7 mois fait le Sa'i très lentement et doit souvent s'arrêter.
 
-**❓ Cette pratique est-elle permise ?**
+**❓ Son Sa'i est-il valide ?**
 
 <details>
 <summary>📜 Voir la réponse</summary>
 
-**📖 Analyse:**
-
-| Critère | Application |
-|---------|-------------|
-| **Récitation du Coran** | Permise pendant le Tawaf |
-| **Utilisation du téléphone** | Outil de lecture, pas d'interdiction |
-| **Mieux que le silence** | Oui, le Tawaf est prière (parole permise) |
-
-> 💡 **Règle:** Réciter le Coran pendant le Tawaf est **permis et méritoire**. Le téléphone comme support de lecture n'altère pas le mérite. Cependant, il est préférable de mémoriser quelques invocations prophétiques et d'invoquer librement.
+> 💡 **Règle:** Sawda bint 'Abdullah ibn 'Umar, femme lourde, commença son Sa'i après l'Isha et ne le termina qu'entre les deux appels de l'aube (Al-Muwaṭṭa' 20, 127). La lenteur n'empêche pas le Sa'i.
 
 </details>
 
-### 🤰 Cas 3: Femme enceinte fatiguée — pause prolongée pendant le Sa'i
+### 🕌 Cas 3: La prière commence pendant le Tawaf
 
-> **Situation:** Une femme enceinte de 7 mois fait le Sa'i. À son 4ème trajet, elle est épuisée et doit s'asseoir pendant 45 minutes. Peut-elle reprendre là où elle s'est arrêtée ?
+> **Situation:** Au 5ème tour, l'iqama de la prière du 'Asr retentit.
 
-**❓ La continuité du Sa'i est-elle rompue ?**
+**❓ Que doit-il faire ?**
 
 <details>
 <summary>📜 Voir la réponse</summary>
 
-**📖 Analyse:**
-
-| Critère | Application |
-|---------|-------------|
-| **Continuité du Sa'i** | Moins stricte que celle du Tawaf |
-| **Pause pour repos** | Permise si justifiée |
-| **Limite de temps** | Pas de limite stricte selon la majorité |
-
-> 💡 **Règle:** Le Sa'i peut être interrompu pour une raison valable (fatigue, besoin physiologique). Elle reprend du trajet où elle s'est arrêtée. La grossesse est une excuse légale majeure. Il est conseillé d'utiliser un fauteuil roulant si disponible.
+> 💡 **Règle:** 🟡 Mālik : il prie avec l'imam, puis complète le reste de ses tours (Al-Muwaṭṭa' 20, 116).
 
 </details>
 
-### 🚽 Cas 4: Interruption pour aller aux toilettes — reprendre où ?
+### 🌊 Cas 4: Doute sur le nombre de tours
 
-> **Situation:** Au 5ème tour du Tawaf, un pèlerin a un besoin urgent d'aller aux toilettes. Il quitte le Tawaf, se soulage, refait le Wudû', puis revient. D'où reprend-il ?
+> **Situation:** Après une chute dans la foule, un pèlerin ne sait plus s'il en est à son 3ème ou 4ème tour.
 
-**❓ Doit-il recommencer le Tawaf ou continuer ?**
-
-<details>
-<summary>📜 Voir la réponse</summary>
-
-**📖 Analyse:**
-
-| Critère | Application |
-|---------|-------------|
-| **Cause de l'interruption** | Besoin physiologique — excuse valable |
-| **Wudû' renouvelé** | Condition pour reprendre (chez les Malikites) |
-| **Point de reprise** | À partir du point d'arrêt |
-
-> 💡 **Règle:** Selon les Malikites, si l'interruption est longue, il faut recommencer le Tawaf depuis le début. Selon d'autres écoles, on reprend du tour où on s'est arrêté après avoir refait le Wudû'. Par précaution, recommencer le tour en cours est préférable.
-
-</details>
-
-### 🌊 Cas 5: Tawaf pendant la pluie — glissade et chute
-
-> **Situation:** Pendant un Tawaf sous la pluie, le sol devient glissant. Un pèlerin glisse et tombe à son 3ème tour. Il se relève mais est désorienté. Comment continuer ?
-
-**❓ Doit-il recommencer le tour ou le Tawaf entier ?**
+**❓ Comment continuer ?**
 
 <details>
 <summary>📜 Voir la réponse</summary>
 
-**📖 Analyse:**
-
-| Critère | Application |
-|---------|-------------|
-| **Interruption involontaire** | Ne rompt pas le Tawaf |
-| **Orientation perdue** | Reprendre du point le plus probable |
-| **En cas de doute** | Prendre le nombre le plus bas certain |
-
-> 💡 **Règle:** La chute n'invalide pas le Tawaf. Le pèlerin se relève et reprend de là où il estime s'être arrêté. En cas de doute sur le nombre de tours, il prend le nombre inférieur dont il est certain (ex: doute entre 3 et 4 → compter 3).
+> 💡 **Règle:** 🟡 Mālik : celui qui doute de son Tawaf le complète jusqu'à être certain (Al-Muwaṭṭa' 20, 113). Il compte donc 3 et continue.
 
 </details>
 
@@ -324,42 +200,37 @@ Le Sa'i commémore la course de Hâjar عليها السلام cherchant de l'ea
 
 ## 💭 Réflexion
 
-> *« Le Tawaf est une prière autour de la Maison d'Allah. Chaque pas est une invocation, chaque tour une élévation. »*
-
-— Enseignement des savants
+> *'Umar embrassa la Pierre Noire en disant : « Tu n'es qu'une pierre ; si je n'avais pas vu le Messager d'Allah ﷺ t'embrasser, je ne t'embrasserais pas » (Al-Muwaṭṭa' 20, 112). Le Tawaf est suivi du Prophète ﷺ, non vénération d'une pierre.*
 
 ---
 
 ## ✅ Action Concrète / Défi
 
 **Préparation pratique :**
-1. **Mémorisez** l'invocation entre le Coin Yéménite et la Pierre Noire (Rabbanâ âtinâ...)
-2. **Apprenez** à distinguer Idtibâ' et Ramal — pratiquez les gestes chez vous
-3. **Visualisez** le parcours du Sa'i avec les repères verts sur une carte/vidéo
+1. **Mémorisez** l'invocation entre les deux coins (Abû Dâwûd 1892)
+2. **Mémorisez** l'invocation de Safa (Muslim 1218)
 
 ---
 
 ## 🤲 Invocation du Jour
 
-> **لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ، وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ**
+> **لاَ إِلَهَ إِلاَّ اللَّهُ وَحْدَهُ لاَ شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ، وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ، لاَ إِلَهَ إِلاَّ اللَّهُ وَحْدَهُ، أَنْجَزَ وَعْدَهُ، وَنَصَرَ عَبْدَهُ، وَهَزَمَ الأَحْزَابَ وَحْدَهُ**
 
-*« Il n'y a de divinité qu'Allah Seul, sans associé. À Lui la royauté et la louange, et Il est Omnipotent »*
+*« Il n'y a de divinité qu'Allah Seul, sans associé. À Lui la royauté et la louange, et Il est capable de toute chose. Il n'y a de divinité qu'Allah Seul : Il a tenu Sa promesse, secouru Son serviteur et vaincu seul les coalisés »*
 
-*(À réciter sur Safa et Marwa, face à la Ka'ba)*
-
----
-
-## 📚 Références
-
-1. **Al-Muwatta'** — Imam Mâlik ibn Anas
-2. **Bidâyat al-Mujtahid** — Ibn Rushd al-Hafîd
-3. **Al-Mukhtasar** — Khalîl ibn Ishâq
-4. **Tafsîr al-Qurtubî** — Imam Al-Qurtubî
-5. **Sahîh Al-Bukhârî** — Imam Al-Bukhârî
-6. **Sahîh Muslim** — Imam Muslim
-7. **Sunan At-Tirmidhî** — Imam At-Tirmidhî
+*(Sur Safa et Marwa, face à la Ka'ba — Muslim 1218)*
 
 ---
 
-*Wa Allâhu a'lam* — واللَّهُ أَعْلَم
-`
+## 📚 Sources
+
+1. **Al-Muwaṭṭa'** — Imam Mālik (recension de Yaḥyā)
+2. **Ṣaḥīḥ al-Bukhārī**
+3. **Ṣaḥīḥ Muslim**
+4. **Sunan Abî Dâwûd**
+5. **Sunan an-Nasâ'î**
+
+---
+
+**والله أعلم**
+`;
