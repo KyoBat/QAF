@@ -1,184 +1,316 @@
 /**
  * Mustalah al-Hadith - Lesson 005: التحقق من الحديث
  * How to Verify a Hadith
- * English Content
+ * English Content — translation of the reference Arabic version
  */
 
 export const content = `# 🔍 التحقق من الحديث — How to Verify a Hadith
 
-> **"Verify (information), lest you harm a people in ignorance..."**
-> — **Surah Al-Hujurat (49:6)**
+> **﴿ O you who have believed, if there comes to you a disobedient one with information, investigate, lest you harm a people out of ignorance and become, over what you have done, regretful. ﴾**
+>
+> — **[Al-Hujurat: 6]**
 
 ---
 
 ## 📖 Introduction
 
-In the information age, false hadiths spread massively on social media. Every Muslim has the **duty to verify** before sharing.
+A message arrives on your phone: "The Messenger of Allah ﷺ said…", and below it: "Share it and be rewarded". Your finger is already on the send button. **Stop for a moment.** This lesson gives you **practical tools** to verify before sharing.
+
+<div class="scene-box">
+
+**🎬 "You Will Bring Me Proof of It!"**
+
+Abu Sa'id al-Khudri relates: I was in one of the gatherings of the Ansar when Abu Musa came, as if frightened, and said: "I asked 'Umar's permission three times, it was not given to me, so I went back." 'Umar had said to him: what stopped you from coming in? He had replied: I asked permission three times, it was not given to me, so I went back; and the Messenger of Allah ﷺ said: "If one of you asks permission three times and it is not given to him, let him go back."
+
+'Umar had said: "By Allah, you will bring me proof of it!"
+
+Abu Musa asked the Ansar: did any of you hear it from the Prophet ﷺ? Ubayy ibn Ka'b answered: "By Allah, only the youngest of us will go with you." Abu Sa'id said: I was the youngest; I stood up with him and told 'Umar that the Prophet ﷺ had said it. [Al-Bukhari 6245]
+
+'Umar then said: "Was this part of the Messenger of Allah's ﷺ teaching hidden from me? Trading in the markets kept me busy" [Al-Bukhari 2062]
+
+And he said to Abu Musa: "I did not suspect you, but narrating from the Messenger of Allah ﷺ is a serious matter" [Abu Dawud 5183]
+
+</div>
+
+> 💡 'Umar did not doubt Abu Musa's sincerity; but he taught the ummah that narrating from the Messenger of Allah ﷺ is a weighty matter that must be verified.
+
+Imam Muslim cites this same verse in the introduction to his Sahih to show that **the report of a sinful person falls and is not accepted**.
 
 ---
 
 ## 📌 Why Verify?
 
-### 🚨 The Danger of Lying
+### 🚨 The Gravity of Lying About the Prophet ﷺ
 
-| Hadith | Status |
-|--------|--------|
-| *"Whoever lies upon me deliberately, let him prepare his seat in the Fire."* | **Mutawatir** (Bukhari & Muslim) |
+> **"Whoever lies about me deliberately, let him take his seat in the Fire."**
+>
+> — **[Al-Bukhari 110]**
+
+Ibn as-Salah says of this hadith: **"We consider it an example of that"** (of the mutawatir), **"for it was transmitted by a great number of Companions, and it is reported in the two Sahihs from a group of them."**
+
+> **"It is enough of a lie for a person to narrate everything he hears."**
+>
+> — **[Introduction to Sahih Muslim]**
+
+### 📊 Common Mistakes
+
+| ❌ Bad Practice | ✅ Good Practice |
+|----------------|-----------------|
+| Sharing a beautiful text without checking | Always verify before sharing |
+| "I read that the Prophet ﷺ said…" | "Al-Bukhari reported (no.…) that…" |
+| Believing everything written in Arabic | Arabic does not guarantee authenticity |
+| Trusting messaging groups | Going back to the original sources |
 
 ---
 
-## 📚 Verification Steps
+## 📚 The Steps of Verification
 
 ### 🔷 Step 1: Identify the Exact Text
 
 | Action | Detail |
 |--------|--------|
-| **Copy** | The original Arabic text |
-| **Note** | The alleged source |
+| **Copy** | The original Arabic text if possible |
+| **Note** | The claimed source: the book and the number |
+| **Avoid** | Approximate translations |
 
-### 🔷 Step 2: Search in Sources
+### 🔷 Step 2: Search the Sources
 
 | Source | Type | Reliability |
 |--------|------|-------------|
-| **Kutub as-Sitta** | Primary | ⭐⭐⭐⭐⭐ |
-| **Hadith encyclopedias** | Secondary | ⭐⭐⭐⭐ |
-| **Verified websites** | Online | ⭐⭐⭐⭐ |
+| **The six collections** | Primary | ⭐⭐⭐⭐⭐ |
+| **Hadith encyclopaedias** | Secondary | ⭐⭐⭐⭐ |
+| **Reliable websites** | Online | ⭐⭐⭐⭐ |
+| **Social media** | Danger | ⭐ |
 
-### 🔷 Step 3: Analyze the Verdict
+### 🔷 Step 3: Understand the Verdict
 
 | Term | Meaning | Action |
 |------|---------|--------|
-| **Sahih** | Authentic | ✅ Share |
-| **Hasan** | Good | ✅ Share |
-| **Da'if** | Weak | ⚠️ Indicate weakness |
-| **Mawdu'** | Fabricated | ❌ NEVER share |
+| **Sahih** | Established | ✅ Share it with its source |
+| **Hasan** | Established, below the sahih | ✅ Share it with its source |
+| **Da'if** | Not established | ⚠️ Do not attribute it with certainty |
+| **Mawdu'** | A lie | ❌ Share it only to warn against it |
+| **La asla lahu** | No chain is known for it | ❌ Do not share it |
+
+### 🔷 Step 4: Mind How You Quote
+
+Ibn as-Salah writes: **"If you want to narrate a weak hadith without its isnad, do not say: "The Messenger of Allah ﷺ said such-and-such"… Rather say: "It is narrated from the Messenger of Allah ﷺ such-and-such"… You only say "The Messenger of Allah ﷺ said" for what has become clear to you to be authentic."**
 
 ---
 
 ## 🌐 Online Verification Tools
 
-### 📱 Site #1: Dorar.net
+### 📱 Site No. 1: Dorar (ad-Durar as-Saniyya)
 
-| Element | Detail |
-|---------|--------|
-| **URL** | dorar.net/hadith |
-| **Function** | Search + scholars' verdicts |
-| **Advantage** | Multiple expert opinions |
+| Item | Detail |
+|------|--------|
+| **Address** | dorar.net/hadith |
+| **Language** | Arabic |
+| **Function** | Searching the texts, with the scholars' verdicts |
+| **Advantage** | It gathers the verdicts of several scholars |
 
-### 💡 How to Use Dorar
+#### 💡 How to Use Dorar?
 
 1. Go to dorar.net/hadith
-2. Type the Arabic hadith text
-3. Read the **Takhrij** — sources
-4. Read the **Hukm** — verdict
-5. Note the **scholars cited**
+2. Type part of the hadith's text in Arabic
+3. Read the **takhrij**: the sources
+4. Read the **hukm**: the grade of the hadith
+5. Note **the scholar who gave the verdict**
 
-### 📱 Site #2: Sunnah.com
+### 📱 Site No. 2: Sunnah.com
 
-| Element | Detail |
-|---------|--------|
-| **URL** | sunnah.com |
-| **Function** | Kutub as-Sitta online |
+| Item | Detail |
+|------|--------|
+| **Address** | sunnah.com |
+| **Language** | Arabic and English |
+| **Function** | The six collections and others, with numbering |
+| **Advantage** | Checking the number and the text |
 
----
+### 📱 Site No. 3: Islamweb
 
-## 📊 Understanding Scholars' Verdicts
+| Item | Detail |
+|------|--------|
+| **Address** | islamweb.net |
+| **Language** | Arabic, French and English |
+| **Function** | The hadith library, its commentaries, and fatwas |
 
-### 🔷 Positive Verdicts
+### 📱 Site No. 4: IslamQA
 
-| Arabic Term | Meaning |
-|-------------|---------|
-| صحيح (Sahih) | Authentic |
-| حسن (Hasan) | Good |
-| إسناده صحيح | Its chain is authentic |
-| رجاله ثقات | Its narrators are reliable |
-
-### 🔷 Negative Verdicts
-
-| Arabic Term | Meaning |
-|-------------|---------|
-| ضعيف (Da'if) | Weak |
-| موضوع (Mawdu') | Fabricated |
-| لا أصل له | No foundation |
-| باطل (Batil) | False |
+| Item | Detail |
+|------|--------|
+| **Address** | islamqa.info |
+| **Language** | Several languages |
+| **Function** | Answers that include the sourcing of hadiths |
 
 ---
 
-## 🚨 Famous Hadiths to Verify
+## 📊 Understanding the Scholars' Verdicts
 
-### ❌ Widespread Weak/Fabricated "Hadiths"
+### 🔷 Verdicts of Acceptance
 
-| "Hadith" | Verdict |
-|----------|---------|
-| "Paradise is under the mothers' feet" | **Weak** in this wording |
-| "Difference in my Ummah is mercy" | **No authentic chain** |
-| "Love of homeland is from faith" | **Fabricated** |
-| "Cleanliness is from faith" | **Weak** in this wording |
+| Term | Meaning |
+|------|---------|
+| Sahih | Established |
+| Hasan | Established, below the sahih |
+| Sahih li-ghayrihi | A hasan strengthened by the multiplicity of its routes |
+| Isnaduhu sahih | A verdict on the chain |
+| Rijaluhu thiqat | Its transmitters are reliable, which does not guarantee the absence of a hidden defect |
 
-### ✅ Authentic Versions
+### 🔷 Verdicts of Rejection
 
-| Weak | Authentic |
-|------|-----------|
-| "Paradise under mothers' feet" | "Stay with her, Paradise is at her feet" (Nasa'i) |
-| "Cleanliness is from faith" | "Purification is half of faith" (Muslim) |
+| Term | Meaning |
+|------|---------|
+| Da'if | It does not meet the conditions of acceptance |
+| Da'if jiddan | Very weak |
+| Munkar | Ibn Hajar, in the Nukhba: **"If the contradiction comes with weakness, the preferred one is the ma'ruf, and its opposite is the munkar"** |
+| Mawdu' | A lie |
+| La asla lahu | No chain is known for it |
+| Batil | False |
+
+### 🔷 Verdicts That Need Reflection
+
+| Term | Meaning |
+|------|---------|
+| **Isnaduhu da'if** | Ibn as-Salah: **"If you see a hadith with a weak chain, you may say: it is weak, meaning that it is weak through that chain; but you may not say: it is weak, meaning that the text of the hadith itself is weak merely because that chain is weak, for it may be narrated through another, authentic chain"** |
+| **Mukhtalaf fihi** | The scholars differed in their verdict on it |
+| **Fihi maqal** | It has been criticised, without necessarily being rejected |
 
 ---
 
-## 📌 Golden Rules for Sharing
+## 📌 Quick Verification: The Roadmap
+
+<div class="scene-box">
+
+**🔍 The steps for verifying a hadith you received**
+
+| Step | Question | If yes | If no |
+|------|----------|--------|-------|
+| **1** | Is the source cited (al-Bukhari, Muslim…)? | → Step 2 | 🚨 Caution → search on Dorar |
+| **2** | Did you find the number and the text in the source? | ✅ Move on to the verdict | 🔍 Search in another source |
+| **3** | What is the scholars' verdict? | Sahih or hasan → ✅ | Da'if or mawdu' → ⚠️ do not attribute it with certainty |
+
+</div>
+
+---
+
+## 🚨 Famous Phrases: What Do the Scholars Say?
+
+### ❌ Phrases Not Established from the Prophet ﷺ
+
+The verdicts come from *al-Maqasid al-Hasana fi bayan kathir min al-ahadith al-mushtahira 'ala al-alsina* by as-Sakhawi:
+
+| The phrase | What as-Sakhawi says |
+|------------|----------------------|
+| "Seek knowledge even in China" | **"It is weak through both routes; Ibn Hibban even said: it is false, without basis; and Ibn al-Jawzi included it among the fabricated hadiths"** |
+| "Love of the homeland is part of faith" | **"I have not found it"** |
+| "The best of matters is the middle one" | Reported **with an unknown chain** from 'Ali, attributed to the Prophet |
+
+### ✅ Common Phrases, and the Text Established in the Sunnah
+
+| The common wording | The established text |
+|--------------------|----------------------|
+| "Paradise lies under the feet of mothers" | "Stay with her, for Paradise is beneath her feet" [An-Nasa'i 3104] |
+| "Cleanliness is part of faith" | "Purification is half of faith" [Muslim 223] |
+
+> 💡 When you want to pass on a beautiful meaning, look for **its established wording** and attribute it to its source.
+
+---
+
+## 📌 The Golden Rules of Sharing
 
 ### ✅ Do
 
 | Rule | Application |
 |------|-------------|
-| **Always cite the source** | "Reported by Bukhari, no..." |
-| **Indicate the grade** | "Sahih/Hasan/Da'if hadith" |
-| **Verify before sharing** | Even from a scholar's video |
+| **Always cite the source** | "Reported by al-Bukhari, no.…" |
+| **State the grade** | "Sahih hadith" or "hasan" |
+| **Verify before sharing** | Even if you heard it from a preacher |
+| **Correct your mistake** | If you shared a hadith that is not established |
 
 ### ❌ Avoid
 
-| Mistake | Risk |
-|---------|------|
-| Sharing without verifying | Lying upon the Prophet ﷺ |
-| Trusting images | Text photos often fake |
-| "It's a beautiful message" | Beauty doesn't guarantee authenticity |
+| Mistake | The danger |
+|---------|------------|
+| Sharing without verifying | "It is enough of a lie for a person to narrate everything he hears." |
+| Ignoring the verdicts | Spreading in the religion what is not authentic |
+| Trusting images | Images of texts are often altered |
+| "A beautiful message" | Beauty does not guarantee authenticity |
+
+---
+
+## 📚 Practical Case
+
+### 📌 Exercise: Verify This Hadith
+
+> "Whoever prays the dawn prayer is under the protection of Allah"
+
+<div class="scene-box">
+
+**✅ The Solution**
+
+1. **The Arabic text**: « مَنْ صَلَّى الصُّبْحَ فَهُوَ فِي ذِمَّةِ اللَّهِ »
+2. **The search on Dorar**: found
+3. **The source**: Sahih Muslim, no. 657
+4. **The verdict**: it is in Sahih Muslim, so it is authentic
+5. **The action**: ✅ share it with its source: [Muslim 657]
+
+</div>
+
+---
+
+## 🌍 In Your Everyday Life
+
+| Situation | What to do? |
+|-----------|-------------|
+| **A message on your phone** | Do not forward it before verifying |
+| **The Friday sermon** | Note the hadith and verify it afterwards |
+| **Reading** | Prefer books whose hadiths have been verified |
+| **When in doubt** | Do not share |
 
 ---
 
 ## ❓ Frequently Asked Questions
 
-### Q1: Can I use weak hadiths for encouragement?
+### Q1: Can I use a weak hadith to encourage good?
 
-> **Answer**: Some scholars allow it for virtues with strict conditions. Better to stick with authentic ones.
+> **Answer**: Some people of hadith were lenient in narrating it in exhortations and the merits of deeds, as Ibn as-Salah reports, provided it is not attributed with certainty. The safest is to keep to the sahih and the hasan: they are more than enough.
 
-### Q2: What if I can't find the hadith?
+### Q2: And if I cannot find the hadith?
 
-> **Answer**: If not in any known source, it's probably invented. Don't share.
+> **Answer**: If it is in no known source, do not attribute it to the Prophet ﷺ and do not share it.
+
+### Q3: Are all hadith qudsi authentic?
+
+> **Answer**: No. Each hadith qudsi is judged by its isnad, like all hadiths.
 
 ---
 
-## 🎯 Practical Action
+## 🎯 Putting It into Practice
 
-### 📌 Weekly Challenge
+### 📌 This Week's Challenge
 
-1. **Install** Dorar app or Jawami' al-Kalim
-2. **Verify** 3 hadiths you recently shared
-3. **Correct** if you shared a weak hadith
-4. **Learn** 5 verdict terms
+1. **Save** the address of Dorar: dorar.net/hadith
+2. **Verify** 3 hadiths you shared recently
+3. **Correct** if you shared a hadith that is not established
+4. **Memorise** five verdicts: sahih, hasan, da'if, mawdu', la asla lahu
 
 ---
 
 ## 📝 Key Points Summary
 
-| # | Point |
-|---|-------|
-| 1 | **Verify BEFORE sharing** |
-| 2 | **Dorar.net** = main tool |
-| 3 | **Sahih/Hasan** = ✅ Share |
-| 4 | **Mawdu'** = ❌ NEVER share |
+| # | Point | Action |
+|---|-------|--------|
+| 1 | **Verify before sharing** | An obligation |
+| 2 | **Dorar** | The main tool |
+| 3 | **Sahih or hasan** | ✅ Share with the source |
+| 4 | **Mawdu'** | ❌ Share only to warn |
+| 5 | **Cite the source** | Always |
 
 ---
 
-**والله أعلم**
+**And Allah knows best**
 
-**قَالَ ابْنُ سِيرِينَ: « إِنَّ هَذَا الْعِلْمَ دِينٌ، فَانْظُرُوا عَمَّنْ تَأْخُذُونَ دِينَكُمْ »**
+> **Muhammad ibn Sirin said: "This knowledge is religion, so look carefully at whom you take your religion from."**
+>
+> — **Introduction to Sahih Muslim**
 `;

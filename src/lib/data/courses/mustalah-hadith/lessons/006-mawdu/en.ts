@@ -1,169 +1,282 @@
 /**
  * Mustalah al-Hadith - Lesson 006: الأحاديث الموضوعة
  * Fabricated Hadiths
- * English Content
+ * English Content — translation of the reference Arabic version
  */
 
-export const content = `# 🚨 الأحاديث الموضوعة — Fabricated Hadiths
+export const content = `# 🚨 الأحاديث الموضوعة — Lies Attributed to the Prophet ﷺ
 
-> **"Whoever lies upon me deliberately, let him prepare his seat in the Fire."**
-> — **Mutawatir Hadith** (Bukhari & Muslim)
+> **"Whoever lies about me deliberately, let him take his seat in the Fire."**
+>
+> — **[Al-Bukhari 110]** — a mutawatir hadith, the example Ibn as-Salah gives of the mutawatir
 
 ---
 
 ## 📖 Introduction
 
-The **Mawdu' hadith** (موضوع) is the most severe type of rejected hadith. It is an **invented lie** falsely attributed to the Prophet ﷺ.
+The **mawdu' hadith** is a saying made up by a man, who then dressed it in an isnad and falsely attributed it to the Prophet ﷺ. Knowing this chapter means **standing guard over the religion**: the intruder is recognised, and rejected.
 
 ---
 
-## 📚 Definition and Terminology
+## 📚 Definition and Vocabulary
 
-### 🔷 What is a Mawdu'?
+### 🔷 What Is the Mawdu'?
 
-| Term | Definition |
-|------|------------|
-| **Mawdu'** | Fabricated, invented hadith |
-| **Mukhtalaq** | Invented |
-| **Masnu'** | Manufactured |
-| **Batil** | False, void |
+> **"Know that the fabricated hadith is the worst of the weak hadiths. It is not permitted for anyone who knows its status to narrate it, in any sense whatsoever, without stating at the same time that it is fabricated."**
+>
+> — **Ibn as-Salah, Ma'rifat anwa' 'ulum al-hadith**
 
----
-
-## 🕵️ How to Recognize a Mawdu'?
-
-### 🔷 Signs in the Text (Matn)
-
-| Sign | Example |
+| Term | Meaning |
 |------|---------|
-| **Contradiction with Quran** | A "hadith" clearly contradicting the Quran |
-| **Historical impossibility** | Impossible dates or events |
-| **Exaggerated promises** | "Who does X will have a million palaces" |
-| **Absurd content** | Obviously invented stories |
+| **Al-mawdu'** | The lying hadith attributed to the Prophet ﷺ |
+| **Al-mukhtalaq, al-masnu'** | Its other names; Ibn as-Salah titles this chapter: **"It is the invented, the manufactured"** |
+| **Al-batil** | What is not authentic |
+| **La asla lahu** | No chain is known for it |
 
-### 🔷 Signs in the Chain (Isnad)
+### 📌 Its Place Among the Rejected Hadiths
+
+Ibn Hajar writes in the Nukhba: **"The criticism concerns either the transmitter's lying, or his being suspected of it, or the enormity of his errors… The first is the mawdu', the second the matruk, the third the munkar according to one view."**
+
+| Grade | Its cause | Status |
+|-------|-----------|--------|
+| **Sahih** | All the conditions | ✅ |
+| **Hasan** | Lighter precision | ✅ |
+| **Da'if** | A condition is missing | ⚠️ |
+| **Munkar, matruk** | Enormous errors, suspicion of lying | ⚠️⚠️ |
+| **Mawdu'** | The transmitter's lying | ❌ **The worst of the weak hadiths** |
+
+---
+
+## 🕵️ How to Recognise the Mawdu'?
+
+### 🔷 Ibn as-Salah's Rule
+
+> **"A hadith is known to be fabricated by the admission of its fabricator, or by what amounts to his admission. The scholars also understand fabrication from an indication in the state of the transmitter or of what is narrated: long hadiths have been fabricated whose poor wording and meaning bear witness to their fabrication."**
+>
+> — **Ibn as-Salah, Ma'rifat anwa' 'ulum al-hadith**
+
+### 🔷 Signs in the Isnad
 
 | Sign | Meaning |
 |------|---------|
-| **Known liar narrator** | Kadhdhab, Wadda' |
-| **Confession** | Narrator admitted fabrication |
-| **Anachronism** | Impossible for A to meet B |
+| **The fabricator's admission** | He admits he invented it |
+| **A lying transmitter** | Ibn Hajar: the hadith of the one criticised for **his lying** is called the mawdu' |
+| **No chain** | A phrase that circulates with no known chain |
 
-### 📌 Scholars' Statements
+### 🔷 Signs in the Text
 
-| Scholar | Quote |
-|---------|-------|
-| **Ibn al-Jawzi** | *"Any hadith contradicting sound reason, know it is fabricated."* |
-| **Ibn al-Qayyim** | *"The fabricated hadith bears the marks of falsehood like darkness bears night's marks."* |
+| Sign | Meaning |
+|------|---------|
+| **Poor wording** | It lacks the light of prophetic speech |
+| **Poor meaning** | An absurd or confused meaning |
+| **An indication in what is narrated** | What its very context shows to be fabricated |
 
----
+### 📌 The Critic's Insight
 
-## 📊 Categories of Fabricators
-
-| Type | Motivation |
-|------|------------|
-| **🔴 Zanadiqa** | Destroying Islam |
-| **🟠 Partisans** | Defending their sect |
-| **🟡 Ignorant ascetics** | Encouraging worship |
-| **🟢 Flatterers** | Pleasing rulers |
-| **🔵 Preachers** | Attracting people |
+> **Ar-Rabi' ibn Khuthaym said: "Some hadiths have a light like the light of day, by which we recognise them; and some hadiths have a darkness like the darkness of night, by which we recognise them."**
+>
+> — **Al-Hakim, Ma'rifat 'ulum al-hadith** (with his chain to Waki', from Sufyan, from his father, from ar-Rabi')
 
 ---
 
-## 📚 Examples of Fabricated Hadiths
+## 📊 The Categories of Fabricators
 
-### ❌ Famous Fabricated "Hadiths"
+Ibn as-Salah writes: **"The fabricators of hadith are of several kinds. The most harmful of them are people affiliated with asceticism, who fabricated hadiths hoping, as they claimed, for reward: people accepted their inventions out of trust in them and reliance on them. Then the great critics of hadith rose to expose their flaws and wipe out their disgrace, praise be to Allah."**
 
-| "Hadith" | Reality |
-|----------|---------|
-| "I am the city of knowledge and Ali is its gate" | Fabricated according to majority (Ibn al-Jawzi, Adh-Dhahabi) |
-| "Love of homeland is from faith" | No chain known — fabricated |
-| "My companions are like stars" | Fabricated (Ibn Hazm, Ibn 'Abd al-Barr, Al-Albani) |
-| "Seek knowledge even in China" | Very weak (Ibn al-Jawzi: Mawdu' / Al-Albani: Da'if Jiddan) |
+<div class="scene-box">
 
-### ⚠️ Widespread Problematic "Hadiths"
+**🎭 A Fabricator's Confession**
 
-| "Hadith" | Reality |
-|----------|---------|
-| "Paradise is under mothers' feet" | Weak in this wording |
-| "Difference in my Ummah is mercy" | No authentic chain |
-| "Cleanliness is from faith" | Weak in this wording |
+Ibn as-Salah reports that Abu 'Isma, **Nuh ibn Abi Maryam**, was asked: where do you get, from 'Ikrima, from Ibn 'Abbas, these hadiths on the merits of the Qur'an, surah by surah? He replied:
+
+**"I saw that people had turned away from the Qur'an and were busy with the fiqh of Abu Hanifa and the campaign narratives of Muhammad ibn Ishaq; so I fabricated these hadiths for the reward."**
+
+</div>
+
+> 💡 His "good intention" did not excuse him: lying about the Prophet ﷺ never becomes an act of worship.
+
+| Category | Motive | Evidence in Ibn as-Salah |
+|----------|--------|--------------------------|
+| **🟡 Those affiliated with asceticism** | Encouraging worship "for the reward" | **The most harmful** |
+| **🟠 Some Karramites** | They allowed fabrication to encourage and warn | Reported from Abu Bakr as-Sam'ani |
+| **🔴 The one who invents sayings** | Words of his own that he narrates | **"The fabricator sometimes makes up words of his own and narrates them"** |
+| **🔵 The one who attributes another's words** | He takes a wise saying and attributes it to the Prophet | **"Sometimes he takes the words of a sage or someone else and attributes them to the Messenger of Allah ﷺ"** |
+| **🟣 The one who errs** | Unintentionally | **"Sometimes someone makes a mistake and falls into something resembling fabrication without intending it"** |
+
+<div class="scene-box">
+
+**⚠️ A Mistake Without Intent**
+
+For the one who errs, Ibn as-Salah gives the example of **Thabit ibn Musa the ascetic** in the hadith: "Whoever prays much at night, his face becomes beautiful by day." A pious man who did not intend to lie, and yet a saying that is not the Prophet's ﷺ began to circulate in his name.
+
+</div>
+
+---
+
+## 📚 Examples
+
+### ❌ Famous Phrases That Are Not Established
+
+| The phrase | Its verdict |
+|------------|-------------|
+| "Seek knowledge even in China" | As-Sakhawi, in al-Maqasid al-Hasana: **"It is weak through both routes; Ibn Hibban even said: it is false, without basis; and Ibn al-Jawzi included it among the fabricated hadiths"** |
+| "Love of the homeland is part of faith" | As-Sakhawi: **"I have not found it"** |
+| "Whoever prays much at night, his face becomes beautiful by day" | Ibn as-Salah's example of an unintentional mistake |
+| The long hadith of Ubayy ibn Ka'b on the merits of the Qur'an, surah by surah | Cited by Ibn as-Salah as an example of a fabricated hadith |
+
+### ⚠️ Common Phrases, and What Is Established
+
+| The common wording | What is established |
+|--------------------|---------------------|
+| "Paradise lies under the feet of mothers" | "Stay with her, for Paradise is beneath her feet" [An-Nasa'i 3104] |
+| "Cleanliness is part of faith" | "Purification is half of faith" [Muslim 223] |
+| "The best of matters is the middle one" | As-Sakhawi: reported **with an unknown chain** from 'Ali, attributed to the Prophet |
 
 ---
 
 ## 📜 Books on Fabricated Hadiths
 
-| Book | Author |
-|------|--------|
-| **Al-Mawdu'at** | Ibn al-Jawzi |
-| **Al-La'ali al-Masnu'a** | As-Suyuti |
-| **Silsilat al-Da'ifa** | Al-Albani |
+| Book | Author | Feature |
+|------|--------|---------|
+| **Al-Mawdu'at** | Ibn al-Jawzi (d. 597 AH) | Among the largest; Ibn as-Salah says of it: **"He put in it many hadiths with no proof that they are fabricated, whose place was among the weak hadiths in general"** |
+| **Al-La'ali' al-Masnu'a** | As-Suyuti (d. 911 AH) | A review of Ibn al-Jawzi's book |
+| **Tanzih ash-Shari'a al-Marfu'a** | Ibn 'Arraq (d. 963 AH) | A collection arranged by chapters |
+| **Al-Fawa'id al-Majmu'a** | Ash-Shawkani (d. 1250 AH) | On fabricated hadiths |
+| **Al-Maqasid al-Hasana** | As-Sakhawi (d. 902 AH) | Hadiths that circulate on people's tongues, and their verdicts |
+| **Silsilat al-Ahadith ad-Da'ifa** | Al-Albani (d. 1420 AH) | A modern numbered encyclopaedia |
+
+---
+
+## 📊 The Harm Done by Fabricated Hadiths
+
+| Field | The harm |
+|-------|----------|
+| **Belief** | Beliefs built on lying reports |
+| **Fiqh** | Rulings without basis |
+| **The Sira** | Invented stories about the Prophet ﷺ |
+| **Merits** | Exaggerated rewards for small deeds |
+| **Trust** | Non-specialists come to doubt the whole Sunnah |
+
+> **Muhammad ibn Sirin said: "This knowledge is religion, so look carefully at whom you take your religion from."**
+>
+> — **Introduction to Sahih Muslim**
 
 ---
 
 ## 🛡️ How to Protect Ourselves?
 
+### 🔷 Rules of Protection
+
 | Rule | Application |
 |------|-------------|
-| **Never share without verifying** | Check on Dorar.net |
-| **Beware emotional messages** | Fabricated often "beautiful" |
-| **Demand the source** | Bukhari, Muslim, number? |
+| **1. Do not share without verifying** | Search on Dorar |
+| **2. Beware of moving messages** | The lie is often "beautiful" |
+| **3. Ask for the source** | Al-Bukhari? Muslim? Which number? |
+| **4. Learn the basics** | This lesson! |
+| **5. Ask people of knowledge** | When in doubt |
 
-### 📌 Authentic Hadith
+### 📌 From the Introduction to Sahih Muslim
 
-| Text | Source |
-|------|--------|
-| *"It is enough as a lie for a person to narrate everything he hears."* | Muslim |
+| Text | Speaker |
+|------|---------|
+| "It is enough of a lie for a person to narrate everything he hears." | The Prophet ﷺ |
+| *"It is enough of a lie for a person to narrate everything he hears."* | 'Umar ibn al-Khattab رضي الله عنه |
 
 ---
 
-## 🌍 Modern Application
+## 📊 The Detection Map
 
-### 📱 Today's Fabrications
+<div class="scene-box">
 
-| Channel | Type |
-|---------|------|
-| **WhatsApp** | Chain messages |
-| **Facebook** | Images with Arabic text |
-| **YouTube** | Preachers without sources |
+**🔍 How to spot a lying hadith?**
+
+| Step | Question | Answer | Action |
+|------|----------|--------|--------|
+| **1** | Are its wording or meaning obviously poor? | ❌ Yes | 🚨 Caution |
+| | | ✅ No | → Step 2 |
+| **2** | Does it have a known source? | ❌ No | 🚨 Do not attribute it to the Prophet ﷺ |
+| | | ✅ Yes | → Look for its verdict |
+| **3** | What is the scholars' verdict? | Mawdu' | ❌ Reject it and warn against it |
+| | | Sahih or hasan | ✅ Accept it and cite its source |
+
+</div>
+
+---
+
+## 🌍 Fabricated Hadiths Today
+
+### 📱 Their Channels
+
+| Channel | Type of lie |
+|---------|-------------|
+| **Messaging apps** | Chain messages with "hadiths" |
+| **Social networks** | Images with invented Arabic texts |
+| **Videos** | Preachers quoting without sources |
+| **Short videos** | Viral "hadiths" with no chain |
+
+### 💡 The Right Reflex
+
+| ❌ Before | ✅ After |
+|----------|---------|
+| "It's beautiful, I'll share it" | "It's beautiful, I'll check first" |
+| "An imam said it in a sermon" | "What is the original source?" |
+| "It's in Arabic, so it's authentic" | "Arabic does not guarantee authenticity" |
 
 ---
 
 ## ❓ Frequently Asked Questions
 
-### Q1: Can I mention a Mawdu' to warn against it?
+### Q1: May one quote a fabricated hadith to warn against it?
 
-> **Answer**: Yes, as scholars do in their books.
+> **Answer**: Yes, provided one says so. Ibn as-Salah writes: **"It is not permitted for anyone who knows its status to narrate it, in any sense whatsoever, without stating at the same time that it is fabricated."**
 
-### Q2: Is someone punished for unknowingly transmitting a Mawdu'?
+### Q2: And the one who passes on a fabricated hadith without knowing?
 
-> **Answer**: Not like the intentional liar, but must correct it.
+> **Answer**: He is not like the deliberate liar, but he must verify and correct once he learns the truth. In the introduction to Sahih Muslim: "Whoever narrates from me a hadith knowing that it is a lie is one of the liars." And remember Thabit ibn Musa: an ascetic who fell into error without intending it.
+
+### Q3: How can I find al-Albani's or another scholar's verdict on a hadith?
+
+> **Answer**: The Dorar website (dorar.net) gives the verdicts of several scholars, including al-Albani.
 
 ---
 
-## 🎯 Practical Action
+## 🎯 Putting It into Practice
 
-### 📌 Weekly Challenge
+### 📌 This Week's Challenge
 
-1. **Identify** 3 "hadiths" you previously shared
-2. **Verify** each on Dorar.net
-3. **Correct** publicly if any was fabricated
-4. **Memorize** 5 signs of Mawdu'
+1. **Find** 3 "hadiths" you have shared in the past
+2. **Verify** each one on Dorar
+3. **Correct** if one of them was a lie
+4. **Memorise** the ways of recognising fabrication according to Ibn as-Salah
 
 ---
 
 ## 📝 Key Points Summary
 
-| # | Point |
-|---|-------|
-| 1 | **Mawdu' = invented** |
-| 2 | **Text signs** = contradiction, exaggeration |
-| 3 | **Chain signs** = liar, anachronism |
-| 4 | **Protection** = ALWAYS verify |
+| # | Point | Detail |
+|---|-------|--------|
+| 1 | **The mawdu'** | The worst of the weak hadiths |
+| 2 | **How to recognise it** | The fabricator's admission, an indication in the transmitter or the text |
+| 3 | **The most dangerous fabricators** | Those affiliated with asceticism, says Ibn as-Salah |
+| 4 | **Narrating it** | Forbidden, except when stating it is fabricated |
+| 5 | **Protection** | Always verify before sharing |
 
 ---
 
-**والله أعلم**
+## 📚 Further Reading
 
-**قَالَ عَبْدُ اللَّهِ بْنُ الْمُبَارَكِ: « الْإِسْنَادُ مِنَ الدِّينِ، وَلَوْلَا الْإِسْنَادُ لَقَالَ مَنْ شَاءَ مَا شَاءَ »**
+| Book | Author | Use |
+|------|--------|-----|
+| *Ma'rifat anwa' 'ulum al-hadith* | Ibn as-Salah | The twenty-first type: the mawdu' |
+| *Al-Mawdu'at* | Ibn al-Jawzi | An early, extensive reference |
+| *Al-Maqasid al-Hasana* | As-Sakhawi | Hadiths that circulate on people's tongues |
+| *Silsilat al-Ahadith ad-Da'ifa* | Al-Albani | A modern reference |
+
+---
+
+**And Allah knows best**
+
+> **'Abdullah ibn al-Mubarak said: "The isnad is part of the religion; were it not for the isnad, anyone would say whatever he wished."**
+>
+> — **Introduction to Sahih Muslim**
 `;

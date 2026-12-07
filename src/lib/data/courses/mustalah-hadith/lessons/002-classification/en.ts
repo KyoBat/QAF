@@ -1,188 +1,307 @@
 /**
  * Mustalah al-Hadith - Lesson 002: تصنيف الأحاديث
  * Classification of Hadiths: Sahih, Hasan, Da'if
- * English Content
+ * English Content — translation of the reference Arabic version
  */
 
-export const content = `# 📜 تصنيف الأحاديث — Hadith Classification
+export const content = `# 📜 تصنيف الأحاديث — Classifying Hadiths: Sahih, Hasan, Da'if
 
-> **"Whoever does not know the men does not know the hadith."**
-> — **Imam Malik** رحمه الله
+> **Imam Muslim said: "The duty of everyone able to distinguish the sound reports from the defective ones, and the reliable transmitters from the suspect ones, is to narrate only what he knows to have sound sources and upright transmitters."**
+>
+> — **Introduction to Sahih Muslim**
 
 ---
 
 ## 📖 Introduction
 
-Hadith classification is the **heart of Mustalah al-Hadith**. Knowing how to distinguish an authentic hadith from a weak one is an obligation for every student of Islamic sciences.
+<div class="scene-box">
 
-### 🔷 The Main Division
+**🎬 Ibn 'Abbas No Longer Believes Everything He Hears**
 
-<!-- DIAGRAM:hadith-classification-tree -->
+Tawus relates: Bushayr ibn Ka'b came to Ibn 'Abbas and began narrating hadiths to him. Ibn 'Abbas said to him: **"Repeat such-and-such a hadith."** He repeated it. Then he went on, and Ibn 'Abbas said again: **"Repeat such-and-such a hadith."** He repeated it. So Bushayr said to him: **"I do not know: did you recognise all my hadiths and reject this one? Or did you reject all my hadiths and recognise this one?"**
 
-| Category | Arabic | Sub-types | Status |
-|----------|--------|-----------|--------|
-| **Maqbul** (Accepted) | مقبول | Sahih صحيح, Hasan حسن | ✅ Usable as proof |
-| **Mardud** (Rejected) | مردود | Da'if ضعيف (various degrees) | ⚠️ Not usable as proof |
-| **Mawdu'** (Fabricated) | موضوع | — | ❌ Forbidden to transmit |
+Ibn 'Abbas answered him: **"We used to narrate from the Messenger of Allah ﷺ when no lies were told about him. But when people began riding the difficult camel and the docile one, we stopped narrating from him."**
 
----
+— **Introduction to Sahih Muslim**
 
-## 📚 The Sahih Hadith (الحديث الصحيح)
+</div>
 
-### 🔷 Definition
+A saying attributed to the Prophet ﷺ reaches you. Before acting on it or passing it on, the muhaddith asks one single question: **is it accepted or rejected?** The classification of hadiths is built on this question: it is the **heart of hadith terminology**.
 
-> **الصحيح**: A hadith with continuous chain, transmitted by a narrator of probity and precision, from his like, to its source, without anomaly or hidden defect.
+### 🔷 The Great Division
 
-### 📊 The 5 Conditions of Sahih
+Ibn Hajar writes in Nukhbat al-Fikar, about reports transmitted through a limited number of routes (ahad): **"Among them are the accepted and the rejected."**
 
-| # | Condition | Arabic | Explanation |
-|---|-----------|--------|-------------|
-| 1️⃣ | **Continuous chain** | اتصال السند | Each narrator received from the one before |
-| 2️⃣ | **Narrator's probity** | عدالة الراوي | Muslim, adult, sane, no major sins |
-| 3️⃣ | **Narrator's precision** | ضبط الراوي | Exact memory or preserved book |
-| 4️⃣ | **No anomaly** | عدم الشذوذ | Doesn't contradict more reliable narrators |
-| 5️⃣ | **No hidden defect** | عدم العلة | No 'Illa discovered by experts |
-
-### 🔷 Levels of Sahih
-
-| Level | Description |
-|-------|-------------|
-| **1. Muttafaq 'Alayhi** | Reported by Bukhari AND Muslim |
-| **2. Bukhari alone** | In Sahih al-Bukhari only |
-| **3. Muslim alone** | In Sahih Muslim only |
-| **4. On their conditions** | Meets their criteria but not in their books |
-| **5. Other Sahih** | In Sunan with valid chain |
+| Category | Types | Status |
+|----------|-------|--------|
+| **Accepted** (maqbul) | Sahih, hasan | ✅ Used as evidence |
+| **Rejected** (mardud) | The da'if in all its forms | ⚠️ Not used as evidence |
+| **Fabricated** (mawdu') | The worst of the rejected | ❌ Forbidden to narrate without stating it is fabricated |
 
 ---
 
-## 📚 The Hasan Hadith (الحديث الحسن)
+## 📚 The Sahih Hadith
+
+### 🔷 Ibn as-Salah's Definition
+
+> **"The sahih hadith is the musnad hadith whose isnad is connected, through the transmission of an upright and precise person from an upright and precise person, up to its end, and which is neither anomalous (shadhdh) nor defective (mu'allal)."**
+>
+> — **Ibn as-Salah, Ma'rifat anwa' 'ulum al-hadith**
+
+Then he adds: **"This is the hadith judged authentic without disagreement among the people of hadith."**
+
+### 🔷 Ibn Hajar's Definition
+
+> **"The ahad report transmitted by an upright person of complete precision, with a connected chain, without hidden defect or anomaly: that is the sahih in itself."**
+>
+> — **Ibn Hajar, Nukhbat al-Fikar**
+
+### 📊 The Five Conditions of the Sahih
+
+| # | Condition | Meaning |
+|---|-----------|---------|
+| 1️⃣ | **A connected chain** | Each transmitter received it from the one before him |
+| 2️⃣ | **The transmitter's uprightness** ('adala) | Ibn as-Salah: **"That he be Muslim, adult, of sound mind, free of the causes of sinfulness and of what ruins dignity"** |
+| 3️⃣ | **The transmitter's precision** (dabt) | Ibn as-Salah: **"Alert and not heedless; memorising well if he narrates from memory; keeping his book accurately if he narrates from his book"** |
+| 4️⃣ | **Absence of anomaly** (shudhudh) | That the reliable transmitter does not contradict someone more solid than him |
+| 5️⃣ | **Absence of hidden defect** ('illa) | That there is no hidden defect that ruins the hadith |
+
+### 🔷 The Ranks of the Sahih According to Ibn as-Salah
+
+| Rank | Description |
+|------|-------------|
+| **1** | Sahih reported by both al-Bukhari and Muslim |
+| **2** | Sahih reported by al-Bukhari alone |
+| **3** | Sahih reported by Muslim alone |
+| **4** | Sahih according to both their conditions, but which they did not report |
+| **5** | Sahih according to al-Bukhari's condition, which he did not report |
+| **6** | Sahih according to Muslim's condition, which he did not report |
+| **7** | Sahih according to others, without meeting the condition of either of them |
+
+> 💡 Ibn Hajar writes in the Nukhba: **"Its ranks vary according to the degree of these qualities; this is why the Sahih of al-Bukhari was put first, then Muslim's, then what meets their conditions."**
+
+---
+
+## 📚 The Hasan Hadith
 
 ### 🔷 Definition
 
-> **الحسن**: A hadith with continuous chain, transmitted by a narrator of probity but whose precision is slightly less, without anomaly or defect.
+> **"If the precision is lighter: it is the hasan in itself; and, through the multiplicity of its routes, it becomes sahih."**
+>
+> — **Ibn Hajar, Nukhbat al-Fikar**
 
-### 📊 Difference from Sahih
+### 📊 What Distinguishes It from the Sahih
 
 | Criterion | Sahih | Hasan |
 |-----------|-------|-------|
-| **'Adalah (Probity)** | ✅ Complete | ✅ Complete |
-| **Dabt (Precision)** | ✅ Full | ⚠️ Light |
+| **Uprightness** | ✅ Complete | ✅ Complete |
+| **Precision** | ✅ Complete | ⚠️ Lighter |
+| **Connection** | ✅ | ✅ |
+| **No anomaly** | ✅ | ✅ |
+| **No hidden defect** | ✅ | ✅ |
 
-### 🔷 Types of Hasan
+### 🔷 The Two Kinds of Hasan
 
-| Type | Explanation |
-|------|-------------|
-| **Hasan li-Dhatihi** | Good by itself (slightly weak narrator) |
-| **Hasan li-Ghayrihi** | Weak but strengthened by other routes |
-
----
-
-## 📚 The Da'if Hadith (الحديث الضعيف)
-
-### 🔷 Definition
-
-> **الضعيف**: A hadith that doesn't meet the conditions of Sahih or Hasan.
-
-### 📊 Causes of Weakness
-
-| Cause | Example |
-|-------|---------|
-| **Broken chain** | Mursal, Mu'allaq, Munqati', Mu'dal |
-| **Criticized narrator** | Liar, weak memory, unknown |
-| **Anomaly** | Contradicts more reliable |
-| **Hidden defect** | Subtle error detected by experts |
-
-### 🔷 Degrees of Weakness
-
-| Degree | Description | Ruling |
-|--------|-------------|--------|
-| **Light** | Slightly weak narrator | May be strengthened |
-| **Medium** | Criticized narrator | Doesn't strengthen easily |
-| **Severe** | Very weak narrator | Never strengthens |
-| **Fabricated** | Lie attributed to Prophet ﷺ | Forbidden to report |
-
----
-
-## 📚 The Mawdu' Hadith (Fabricated)
-
-### 🔷 Definition
-
-> **الموضوع**: What is falsely attributed to the Prophet ﷺ.
-
-### ⚠️ Severity
-
-> The Prophet ﷺ said: **"Whoever lies upon me intentionally, let him prepare his seat in the Fire."** — Agreed Upon
-
-### 📊 Signs of Fabrication
-
-| Sign | Example |
+| Kind | Meaning |
 |------|---------|
-| Fabricator's confession | "I invented this hadith..." |
-| Liar in the chain | Known lying narrator |
-| Contradicts Quran | Impossible for Prophet ﷺ to say |
-| Exaggerated reward | Huge reward for minor act |
-| Weak language | Not prophetic eloquence |
+| **Hasan in itself** (li-dhatihi) | Its transmitter is upright, of lighter precision, with the other conditions |
+| **Hasan through others** (li-ghayrihi) | Ibn Hajar, in the Nukhba: **"When the one with poor memory is corroborated by a route that counts, and likewise the one of unknown condition (mastur), the mursal and the mudallas, their hadith becomes hasan, not in itself, but through the whole."** |
+
+### 📌 The Standing of the Hasan
+
+| Scholar | Saying | Source |
+|---------|--------|--------|
+| **Al-Khattabi** | *"The hasan is the one whose origin is known and whose transmitters are well known. Most hadiths revolve around it; it is the one most scholars accept and the jurists generally use."* | Reported by Ibn as-Salah |
+| **Ibn as-Salah** | *"The book of Abu 'Isa at-Tirmidhi is a reference for knowing the hasan hadith: he is the one who made its name known and mentioned it often in his Jami'."* | Ma'rifat anwa' 'ulum al-hadith |
+
+<div class="scene-box">
+
+**🔬 Ibn as-Salah's Example: A Hadith Rising from Hasan to Sahih**
+
+The hadith of Muhammad ibn 'Amr, from Abu Salama, from Abu Hurayra: the Messenger of Allah ﷺ said: "Were it not that I would burden my ummah, I would have ordered them to use the siwak at every prayer" [At-Tirmidhi 22].
+
+Ibn as-Salah explains: **"Muhammad ibn 'Amr ibn 'Alqama is well known for truthfulness and integrity, but he was not among the people of mastery… So his hadith is hasan from this angle. Then, since it was also reported through other routes, what we feared from his poor memory disappeared, that small deficiency was made good, and this isnad became sound and joined the rank of the sahih."**
+
+</div>
 
 ---
 
-## 🕌 Jarh wa Ta'dil Terminology
+## 📚 The Da'if Hadith
 
-### 📊 Ta'dil Terms (Approval)
+### 🔷 Definition
 
-| Term | Arabic | Meaning |
-|------|--------|---------|
-| **Thiqa** | ثِقَة | Reliable (highest) |
-| **Thabt** | ثَبْت | Solid |
-| **Hujja** | حُجَّة | Proof |
-| **Saduq** | صَدُوق | Truthful |
-| **La ba'sa bihi** | لا بأس به | Acceptable |
+> **"Every hadith that combines neither the qualities of the sahih hadith nor those of the hasan hadith mentioned above is a da'if (weak) hadith."**
+>
+> — **Ibn as-Salah, Ma'rifat anwa' 'ulum al-hadith**
 
-### 📊 Jarh Terms (Criticism)
+### 📊 The Causes of Rejection According to Ibn Hajar
 
-| Term | Arabic | Meaning |
-|------|--------|---------|
-| **Layyin** | لَيِّن | Soft (light weakness) |
-| **Da'if** | ضَعِيف | Weak |
-| **Matruk** | مَتْرُوك | Abandoned |
-| **Kadhdhab** | كَذَّاب | Liar |
-| **Wadda'** | وَضَّاع | Fabricator |
+He writes in the Nukhba: **"The rejected is rejected either because of a drop (in the isnad) or because of a criticism."**
+
+| Cause | Detail in the Nukhba |
+|-------|----------------------|
+| **A drop in the isnad** | The mu'allaq, the mursal, the mu'dal, the munqati', and the mudallas |
+| **A criticism of the transmitter** | **"His lying, or being suspected of it, or the enormity of his errors, or his heedlessness, or his sinfulness, or his mistakes, or his contradiction, or his being unknown, or his innovation, or his poor memory"** |
+
+### 🔷 A Weakness That Can Be Repaired, and One That Cannot
+
+Ibn as-Salah writes: **"Not every weakness in a hadith disappears because it comes through several routes: that varies."**
+
+| Kind of weakness | Ibn as-Salah's verdict |
+|------------------|------------------------|
+| **The weak memory of a truthful transmitter** | It disappears if the hadith comes through another route |
+| **The mursal of a hafiz imam** | A small weakness that disappears if it is reported through another route |
+| **A transmitter suspected of lying, or an anomalous hadith** | **"A weakness that does not disappear in this way, because of the strength of the weakness and the inadequacy of this support to repair it"** |
+
+### 📌 Can One Act on a Da'if Hadith?
+
+Ibn as-Salah writes: **"It is permitted, among the people of hadith and others, to be lenient regarding chains and to narrate the kinds of weak hadiths other than the fabricated… outside the attributes of Allah and the rulings of the Shari'ah, the lawful and the unlawful, and so on. This concerns exhortations, stories and the merits of deeds."**
+
+| Field | Verdict |
+|-------|---------|
+| **Belief** | ❌ The da'if is not evidence |
+| **Rulings: lawful and unlawful** | ❌ The da'if is not evidence |
+| **Exhortations and merits of deeds** | ⚠️ Some scholars were lenient in narrating it, as Ibn as-Salah reports |
+
+> 💡 **Our method on this site**: we keep to the sahih and the hasan, following the words of Imam Muslim quoted at the start of this lesson.
+
+---
+
+## 📚 The Mawdu' (Fabricated) Hadith
+
+### 🔷 Definition
+
+> **"Know that the fabricated hadith is the worst of the weak hadiths. It is not permitted for anyone who knows its status to narrate it, in any sense whatsoever, without stating at the same time that it is fabricated."**
+>
+> — **Ibn as-Salah, Ma'rifat anwa' 'ulum al-hadith**
+
+### ⚠️ The Gravity
+
+> **"Whoever lies about me deliberately, let him take his seat in the Fire."**
+>
+> — **[Al-Bukhari 110]**
+
+### 📊 How Is Fabrication Recognised?
+
+Ibn as-Salah writes: **"A hadith is known to be fabricated by the admission of its fabricator, or by what amounts to his admission. The scholars also understand fabrication from an indication in the state of the transmitter or of what is narrated: long hadiths have been fabricated whose poor wording and meaning bear witness to their fabrication."**
+
+| Sign | Meaning |
+|------|---------|
+| **The fabricator's admission** | He admits he invented the hadith |
+| **An indication in the transmitter** | The transmitter's state reveals the lie |
+| **An indication in the text** | Poor wording and meaning |
+
+> 📖 The sixth lesson covers fabricated hadiths in more detail.
+
+---
+
+## 🕌 The Vocabulary of Jarh wa Ta'dil
+
+### 📊 The Twelve Ranks According to Ibn Hajar (Taqrib at-Tahdhib)
+
+| Rank | Description | Terms |
+|------|-------------|-------|
+| **1** | The Companions | He states it, out of honour for them |
+| **2** | One whose praise is emphasised | The most reliable of people, thiqa thiqa, thiqa hafiz |
+| **3** | One given a single qualifier | Thiqa, mutqin, thabt, 'adl |
+| **4** | Slightly below the third | Saduq, la ba'sa bihi, laysa bihi ba's |
+| **5** | Slightly below the fourth | Saduq with poor memory, saduq who errs, has errors, makes mistakes, changed late in life |
+| **6** | One with only a few hadiths | Maqbul if corroborated, otherwise layyin al-hadith |
+| **7** | More than one narrated from him, without his being declared reliable | Mastur, majhul al-hal |
+| **8** | One described as weak | Da'if |
+| **9** | Only one narrated from him, without his being declared reliable | Majhul |
+| **10** | One weakened for a serious cause | Matruk, wahi al-hadith, saqit |
+| **11** | One suspected of lying | Muttaham bil-kadhib |
+| **12** | One described as a liar and fabricator | Kadhdhab, wadda' |
+
+---
+
+## 🌍 Lessons for Today
+
+### 📱 How to Check a Hadith Today
+
+| Step | Action | Tool |
+|------|--------|------|
+| 1️⃣ | Look for the source | Dorar (dorar.net), Islamweb (islamweb.net) |
+| 2️⃣ | Read the verdict | Sahih, hasan, da'if? |
+| 3️⃣ | See who judged it | The verdicts of the hadith scholars |
+| 4️⃣ | Do not share what is not established | Abstaining is safer |
+
+### ❌ ✅ Practices
+
+| ❌ Bad Practice | ✅ Good Practice |
+|----------------|-----------------|
+| Sharing every hadith seen on social media | Checking first in a reliable source |
+| "A beautiful hadith, never mind the source" | Beauty does not guarantee authenticity |
+| Ignoring the grade of the hadith | Always mention it: "Sahih, reported by al-Bukhari" |
+
+---
+
+## ⚠️ Common Mistakes
+
+| # | Mistake | Correction |
+|---|---------|------------|
+| 1️⃣ | "All hadiths are authentic" | There are ranks: sahih, hasan, da'if, mawdu' |
+| 2️⃣ | "Da'if = invented" | No, the da'if is not the mawdu' |
+| 3️⃣ | "The da'if can be used for everything" | It is evidence neither in belief nor in rulings |
+| 4️⃣ | "If the meaning is beautiful, it is authentic" | What counts is the isnad |
 
 ---
 
 ## ❓ Frequently Asked Questions
 
-### Q1: Can we act upon a Da'if hadith?
+### Q1: Can one act on a da'if hadith?
 
-> **Answer**: For virtues (Fadha'il), some scholars allow it with strict conditions. For rulings (Ahkam) and creed (Aqida), never.
+> **Answer**: It is evidence neither in belief nor for the lawful and the unlawful. Some people of hadith were lenient in narrating it in exhortations and the merits of deeds, as Ibn as-Salah reports. We keep to what is established.
 
-### Q2: What's the difference between Da'if and Mawdu'?
+### Q2: What is the difference between the da'if and the mawdu'?
 
-> **Answer**: Da'if has weakness but isn't necessarily invented. Mawdu' is a **deliberate lie**.
+> **Answer**: The da'if falls short of the conditions of acceptance, but may have a basis. The mawdu' is an **invented lie**: it is the worst of the weak hadiths, as Ibn as-Salah says.
+
+### Q3: Who judges the hadiths?
+
+> **Answer**: The hadith scholars. Ibn as-Salah says that the way to know the sahih and the hasan now lies in **referring to the two Sahihs and the other reference books**. Ordinary people rely on the verdicts of the scholars.
 
 ---
 
-## 🎯 Practical Action
+## 🎯 Putting It into Practice
 
-### 📌 Weekly Challenge
+### 📌 This Week's Challenge
 
-1. **Memorize** the 5 conditions of Sahih
-2. **Verify** 3 hadiths you know on Dorar.net
-3. **Identify** their classification (Sahih, Hasan, Da'if)
+1. **Memorise** the five conditions of the sahih
+2. **Check** 3 hadiths you know on the Dorar website
+3. **Note** their grade: sahih, hasan, da'if
+4. **Share** only what is established
 
 ---
 
 ## 📝 Key Points Summary
 
-| # | Point |
-|---|-------|
-| 1 | **Sahih**: 5 complete conditions — Proof |
-| 2 | **Hasan**: Slightly less precision — Proof |
-| 3 | **Da'if**: Missing a condition — Not proof |
-| 4 | **Mawdu'**: Fabricated — Forbidden to report |
+| # | Point | Detail |
+|---|-------|--------|
+| 1 | **Sahih** | All five conditions met: evidence |
+| 2 | **Hasan** | Lighter precision: evidence |
+| 3 | **Da'if** | A condition is missing: not evidence |
+| 4 | **Mawdu'** | A lie: forbidden to narrate without stating it is fabricated |
+| 5 | **Verifying** | An obligation before sharing |
 
 ---
 
-**والله أعلم**
+## 📚 Further Reading
 
-**اللَّهُمَّ أَرِنَا الحَقَّ حَقًّا وَارْزُقْنَا اتِّبَاعَهُ**
+| Book | Author | Use |
+|------|--------|-----|
+| *Ma'rifat anwa' 'ulum al-hadith* | Ibn as-Salah | The founding definitions |
+| *Nukhbat al-Fikar* | Ibn Hajar | A complete summary |
+| *Taqrib at-Tahdhib* | Ibn Hajar | The twelve ranks of transmitters |
+| *Taysir Mustalah al-Hadith* | Mahmud at-Tahhan | A modern textbook |
+| *Ad-Durar as-Saniyya* (dorar.net) | Online encyclopaedia | Searching a hadith and its verdict |
+
+---
+
+**And Allah knows best**
+
+> **"Guide me, by Your permission, to the truth on which they differed: You guide whom You will to a straight path."**
+>
+> — **[Muslim 770]**
 `;
