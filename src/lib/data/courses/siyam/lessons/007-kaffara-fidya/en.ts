@@ -41,8 +41,8 @@ export const content = `# 📜 الكَفَّارَةُ وَالفِدْيَةُ
 | الفِدْيَة | Al-Fidya | Ransom | Compensation for incapacity |
 | الإِطْعَام | Al-Iṭ'âm | Feeding | Giving food to the poor |
 | الرَّقَبَة | Ar-Raqaba | Neck/slave | Freeing a slave |
-| المُدّ | Al-Mudd | Measure | ≈ 750g of food |
-| الصَّاع | Aṣ-Ṣâ' | Measure | 4 mudds ≈ 3 kg |
+| المُدّ | Al-Mudd | Measure | The mudd of the Prophet ﷺ, measure of expiations (Al-Muwaṭṭa', Book of Zakat) |
+| الصَّاع | Aṣ-Ṣâ' | Measure | 4 mudds |
 | التَّتَابُع | At-Tatâbu' | Succession | Consecutiveness of the days |
 
 ---
@@ -53,16 +53,16 @@ export const content = `# 📜 الكَفَّارَةُ وَالفِدْيَةُ
 
 #### Definition
 
-The **kaffara** is an obligatory expiation for whoever intentionally breaks the fast of Ramadan without a valid excuse: by intercourse (all schools), or by deliberately eating or drinking (🟡 Malikis and Hanafis).
+The **kaffara** is the expiation of whoever deliberately breaks the fast of Ramadan: by intercourse (al-Bukhārī 1936), or, according to the hadith reported by Mālik, by any deliberate breaking: "a man broke the fast in Ramadan and the Prophet ﷺ ordered him to make kaffara" (Al-Muwaṭṭa' 18, 30).
 
 #### Cases requiring the Kaffara
 
 | Act | Kaffara required? |
 |-----|-------------------|
-| Intentional intercourse | ✅ Yes (unanimity) |
-| Eating/drinking intentionally | 🟡 Yes among the Malikis and Hanafis; no among the Shafi'is and Hanbalis |
-| Breaking by forgetfulness | ❌ No |
-| Breaking under coercion | ❌ No |
+| Intentional intercourse | ✅ Yes (al-Bukhārī 1936) |
+| Eating/drinking intentionally | ✅ According to the hadith reported by Mālik, which does not specify how the man broke the fast (Al-Muwaṭṭa' 18, 30) |
+| Breaking by forgetfulness | ❌ No: "It is Allah who fed him" (al-Bukhārī 1933); make-up of an obligatory fast for Mālik (Al-Muwaṭṭa' 18, 49) |
+| Breaking a make-up day | ❌ No: Mālik says only that day is to be made up (Al-Muwaṭṭa', Book of Fasting) |
 
 #### The Three Forms of the Kaffara
 
@@ -72,89 +72,33 @@ The **kaffara** is an obligatory expiation for whoever intentionally breaks the 
 | **2nd** | Fast 60 consecutive days | The most common |
 | **3rd** | Feed 60 poor people | If unable to fast |
 
-> 🟡 Among the Malikis, the choice between these three forms is free, and feeding sixty poor people is the best; the other schools follow the order of the hadith (al-Bukhārī 1936, Muslim 1111).
+> 🟡 In the hadith reported by Mālik, the three expiations are joined by "or" (Al-Muwaṭṭa' 18, 30); in the one of al-Bukhārī and Muslim, they are offered one after the other (al-Bukhārī 1936, Muslim 1111).
 
 **Rules of the 60-day fast:**
 - The days must be **consecutive**
-- Permitted interruption: menstruation, sudden illness
-- Interruption that cancels it: voluntary travel, breaking without excuse
+- A woman who menstruates resumes, once pure, where she left off (Mālik, Al-Muwaṭṭa', Book of I'tikaf)
 
 **Rules of feeding 60 poor people:**
-- 1 mudd (≈ 750g) per poor person
-- Staple food of the country
-- 60 different poor people (or equivalent)
-- Total ≈ 45 kg of food
+- One mudd per poor person, using the mudd of the Prophet ﷺ (Mālik, Al-Muwaṭṭa', Book of Zakat)
 
 ### The Fidya (الفدية) — Compensation
 
 #### Definition
 
-The **fidya** is a food compensation owed by whoever cannot fast and will never be able to make it up.
+The **fidya** is a compensation in food: one mudd per day, for whoever can no longer fast (Al-Muwaṭṭa' 18, 52).
 
 #### People concerned
 
 | Category | Obligation |
 |----------|------------|
-| Very old person | Fidya only (🟡 recommended among the Malikis) |
-| Incurable chronically ill person | Fidya only (🟡 recommended among the Malikis) |
-| Delaying the Qada without excuse | Fidya + Qada |
+| Person too old to fast | Fidya: Anas ibn Mālik used to pay it; Mālik did not consider it obligatory (Al-Muwaṭṭa' 18, 52) |
+| Delaying the Qada without excuse | Fidya + Qada (Al-Muwaṭṭa' 18, 54) |
 
 #### Amount of the Fidya
 
 | School | Quantity per day |
 |--------|------------------|
-| 🟡 **Maliki** | 1 mudd (≈ 750g) |
-| 🟢 **Hanafi** | 1/2 sa' (≈ 1.5 kg) |
-| 🔵 **Shafi'i** | 1 mudd |
-| 🟣 **Hanbali** | 1 mudd |
-
-**Practical calculation 🟡:**
-- Per day: 1 mudd ≈ 750g
-- For 30 days: ≈ 22.5 kg
-
----
-
-## ⚖️ Views of the Schools
-
-### Kaffara for eating/drinking
-
-| School | Position |
-|--------|----------|
-| 🟢 **Hanafi** | Kaffara obligatory |
-| 🟡 **Maliki** | Kaffara obligatory |
-| 🔵 **Shafi'i** | No Kaffara |
-| 🟣 **Hanbali** | No Kaffara |
-
-### Several days broken by intercourse
-
-| School | Position |
-|--------|----------|
-| 🟢 **Hanafi** | A single Kaffara for the same Ramadan |
-| 🟡 **Maliki** | 1 Kaffara per day broken |
-| 🔵 **Shafi'i** | 1 Kaffara per day broken |
-| 🟣 **Hanbali** | 1 Kaffara per day broken (adopted view) |
-
-### Fidya in money
-
-| School | Position |
-|--------|----------|
-| 🟢 **Hanafi** | Money allowed |
-| 🟡 **Maliki** | Food; the value in money does not suffice according to the school's view |
-| 🔵 **Shafi'i** | Food obligatory |
-| 🟣 **Hanbali** | Food obligatory |
-
----
-
-## 🌍 Modern Applications
-
-| Situation | Applicable Rule |
-|-----------|-----------------|
-| Giving the fidya through a charity | ✅ Allowed |
-| Paying the fidya at the start of Ramadan | ✅ Allowed |
-| Giving the fidya to a single poor person (30 days) | 🟡 Allowed among the Malikis |
-| Converting the fidya into prepared meals | ✅ Allowed |
-| Buying food in bulk for the fidya | ✅ Allowed |
-| Total inability to pay (poverty) | The kaffara falls away |
+| 🟡 **Maliki** | 1 mudd per day, using the mudd of the Prophet ﷺ (Al-Muwaṭṭa' 18, 52) |
 
 ---
 
@@ -162,11 +106,10 @@ The **fidya** is a food compensation owed by whoever cannot fast and will never 
 
 | Mistake | Correction |
 |---------|------------|
-| Believing that eating intentionally in Ramadan only requires a make-up | 🟡 Among the Malikis, the kaffara is also required |
-| Thinking a single kaffara suffices for several days | Among the Malikis, 1 kaffara per day |
-| Believing the order of the 3 levels applies in all schools | 🟡 Among the Malikis, the choice is free (feeding is preferred); the other schools follow the order of the hadith |
+| Believing that eating intentionally in Ramadan only requires a make-up | The hadith reported by Mālik imposes the expiation on "a man who broke the fast in Ramadan" (Al-Muwaṭṭa' 18, 30) |
+| Believing the order of the 3 levels applies everywhere | In the hadith reported by Mālik, they are joined by "or" (Al-Muwaṭṭa' 18, 30) |
 | Confusing fidya and kaffara | Fidya = incapacity; Kaffara = sin |
-| Giving money instead of food without checking | Food is preferable |
+| Giving money instead of food | The fidya is one mudd of food per day (Al-Muwaṭṭa' 18, 52) |
 
 ---
 
@@ -174,10 +117,7 @@ The **fidya** is a food compensation owed by whoever cannot fast and will never 
 
 | Question | Answer |
 |----------|--------|
-| How much does the fidya cost today? | About €5-7 per day (value of a meal). For 30 days: €150-210 |
-| Can I give the fidya to a poor family member? | Yes, as long as you are not responsible for their upkeep |
-| I broke 3 days through intercourse, how many kaffaras? | 🟡 Malikis, Shafi'is and Hanbalis: 3 kaffaras (1 per day). Hanafis: a single kaffara |
-| I am too poor to pay the kaffara, what should I do? | In total incapacity, the kaffara falls away (hadith of the man) |
+| I am too poor for the kaffara, what should I do? | In the hadith, the man could do nothing: the Prophet ﷺ gave him dates to give away, then allowed him to eat them (Al-Muwaṭṭa' 18, 30; al-Bukhārī 1936) |
 
 ---
 
@@ -192,23 +132,7 @@ The **fidya** is a food compensation owed by whoever cannot fast and will never 
 <details>
 <summary>📜 See the answer</summary>
 
-**Analysis:**
-
-| Criterion | Application |
-|-----------|-------------|
-| Type of breaking | Eating intentionally |
-| Valid excuse | None |
-| School concerned | Maliki vs others |
-
-Among the **Malikis** and the **Hanafis**, eating intentionally in Ramadan without excuse is a grave sin that **entails the kaffara**, in addition to the make-up. Among the Shafi'is and the Hanbalis, only intercourse entails the kaffara.
-
-| School | Consequence |
-|--------|-------------|
-| 🟡 Maliki | Qada + kaffara + sincere repentance |
-| 🟢 Hanafi | Qada + kaffara |
-| 🔵 Shafi'i / 🟣 Hanbali | Qada + sincere repentance |
-
-> 💡 **Rule:** Among the Malikis, Karim must **make up the day**, perform the **kaffara** (preferably feeding sixty poor people) and make **sincere repentance** (tawba).
+> 💡 **Rule:** "A man broke the fast in Ramadan, and the Prophet ﷺ ordered him to make kaffara by freeing a slave, or fasting two consecutive months, or feeding sixty poor people" (Al-Muwaṭṭa' 18, 30). Karim makes up the day, performs one of these expiations and repents.
 
 </details>
 
@@ -216,60 +140,12 @@ Among the **Malikis** and the **Hanafis**, eating intentionally in Ramadan witho
 
 > **Situation:** Hajja Aicha, 85, can no longer fast because of extreme weakness. She wants to know how to calculate her fidya for 30 days.
 
-**❓ How is the fidya calculated in euros?**
+**❓ How is her fidya calculated?**
 
 <details>
 <summary>📜 See the answer</summary>
 
-**Analysis:**
-
-| Criterion | Application |
-|-----------|-------------|
-| Age | 85, permanent incapacity |
-| Type of obligation | Fidya (🟡 recommended among the Malikis, obligatory in the other schools) |
-| Calculation | 1 mudd per day |
-
-To calculate the fidya:
-1. **1 mudd** = about 750g of staple food
-2. **Value of a meal** = €5-7 depending on the country
-3. **30 days** × €7 = **€210** (high estimate)
-
-| Calculation | Amount |
-|-------------|--------|
-| In food | 30 × 750g = 22.5 kg of rice/wheat |
-| In money | 30 × €6-7 = €180-210 |
-
-> 💡 **Rule:** Hajja Aicha gives **22.5 kg of food** to poor people, to one or spread out. 🟡 Among the Malikis, the fidya is given in food; the equivalent in money is only accepted among the Hanafis.
-
-</details>
-
-### 🔄 Case 3: Repeated violations in the same Ramadan
-
-> **Situation:** Omar had intimate relations with his wife on 3 different days of Ramadan. He asks how many kaffaras he owes.
-
-**❓ Are several kaffaras needed for several days?**
-
-<details>
-<summary>📜 See the answer</summary>
-
-**Analysis:**
-
-| Criterion | Application |
-|-----------|-------------|
-| Type of violation | Intimate relations (kaffara required) |
-| Days concerned | 3 different days |
-| School | Major difference |
-
-This is a question on which the schools differ strongly:
-
-| School | Number of kaffaras |
-|--------|--------------------|
-| 🟡 **Maliki** | **3 kaffaras** (1 per day) |
-| 🟢 Hanafi | A single kaffara |
-| 🔵 Shafi'i | 3 kaffaras (1 per day) |
-| 🟣 Hanbali | 3 kaffaras (1 per day, adopted view) |
-
-> 💡 **Maliki rule:** Omar owes **3 kaffaras** + making up the 3 days. Each kaffara = fasting 60 consecutive days OR feeding 60 poor people.
+> 💡 **Rule:** Anas ibn Mālik, when he became too old to fast, used to pay the fidya. Mālik did not consider it obligatory; whoever pays it gives, for each day, one mudd using the mudd of the Prophet ﷺ (Al-Muwaṭṭa' 18, 52). For 30 days: 30 mudds of food.
 
 </details>
 
@@ -282,25 +158,7 @@ This is a question on which the schools differ strongly:
 <details>
 <summary>📜 See the answer</summary>
 
-**Analysis:**
-
-| Criterion | Application |
-|-----------|-------------|
-| Financial capacity | Poor |
-| Physical capacity | Cannot fast 60 days |
-| Situation | Total incapacity |
-
-The hadith of the man who came to the Prophet ﷺ shows the solution:
-
-| Level | Option | Bilal's status |
-|-------|--------|----------------|
-| 1 | Free a slave | Impossible (no longer exists) |
-| 2 | Fast 60 days | Unable (work) |
-| 3 | Feed 60 poor people | Unable (poor) |
-
-The Prophet ﷺ gave this man dates to distribute, then when the man said he was the poorest, the Prophet allowed him to eat them.
-
-> 💡 **Rule:** In case of **total incapacity**, the kaffara **falls away temporarily** but remains a debt. When he becomes able, he must perform it.
+> 💡 **Rule:** The man in the hadith could neither free a slave, nor fast, nor feed; a basket of dates was brought to the Prophet ﷺ, who told him to give them away, and when the man said no one needed them more than he did, he told him: "Eat them" (Al-Muwaṭṭa' 18, 30; al-Bukhārī 1936).
 
 </details>
 
@@ -313,27 +171,7 @@ The Prophet ﷺ gave this man dates to distribute, then when the man said he was
 <details>
 <summary>📜 See the answer</summary>
 
-**Analysis:**
-
-| Criterion | Application |
-|-----------|-------------|
-| Length of delay | 2 years |
-| Reason for delay | Pregnancy then breastfeeding |
-| Type of excuse | Continuous valid excuse |
-
-A delay due to a **valid excuse** (illness, pregnancy, breastfeeding) does not generate an additional fidya.
-
-| Situation | Consequence |
-|-----------|-------------|
-| Delay with a valid excuse | Qada only |
-| Delay without excuse (negligence) | Qada + Fidya per day of delay |
-
-For Salma:
-- Pregnancy then breastfeeding = **continuous valid excuse**
-- Therefore: **15 days of Qada only**
-- No fidya for the delay
-
-> 💡 **Rule:** Salma must make up her 15 days as soon as possible. As her excuse was valid, **no fidya** for the delay. Had the delay been through negligence, she would owe 15 × fidya.
+> 💡 **Rule:** Al-Qāsim ibn Muḥammad: whoever has not made up before the following Ramadan **although he was able to fast** feeds a poor person one mudd per day, in addition to the make-up (Al-Muwaṭṭa' 18, 54). Salma could not fast (pregnancy then nursing, dispensations of at-Tirmidhī 715): she makes up her 15 days.
 
 </details>
 
@@ -350,7 +188,7 @@ For Salma:
 | Phase | Actions |
 |-------|---------|
 | **Kaffara** | Repent sincerely • Distinguish kaffara (sin) and fidya (incapacity) • Plan the 60-day fast |
-| **Fidya** | Calculate the amount • Identify poor people or charities • Preferably give food |
+| **Fidya** | Give one mudd of food per day (Al-Muwaṭṭa' 18, 52) |
 
 ---
 
@@ -370,14 +208,10 @@ For Salma:
 
 ## 📚 Sources
 
-1. **Al-Mudawwana** — Imam Malik رحمه الله
-2. **Bidayat Al-Mujtahid** — Ibn Rushd رحمه الله
-3. **Mukhtasar Khalil** — Khalil ibn Ishaq رحمه الله
-4. **Ash-Sharh Al-Kabir** — Ad-Dardir رحمه الله
-5. **Al-Qawanin Al-Fiqhiyya** — Ibn Juzayy رحمه الله
-6. **Sahih Al-Bukhari** — Kitab As-Sawm
-7. **Sahih Muslim** — Kitab As-Siyam
-8. **Zad Al-Ma'ad** — Ibn Al-Qayyim رحمه الله
+1. **Al-Muwaṭṭa'** — Imam Mālik (recension of Yaḥyā)
+2. **Ṣaḥīḥ al-Bukhārī**
+3. **Ṣaḥīḥ Muslim**
+4. **Jāmi' at-Tirmidhī**
 
 ---
 

@@ -66,127 +66,53 @@ export const content = `# 📜 الرُّخَصُ وَالقَضَاءُ — Les
 
 | Catégorie | Description | Preuve |
 |-----------|-------------|--------|
-| Le voyageur | Distance ≥ 80 km | Coran 2:185 |
+| Le voyageur | En voyage | Coran 2:185 |
 | Le malade temporaire | Espoir de guérison | Coran 2:185 |
 | La femme en menstrues | Période des règles | Hadith 'Aisha |
-| La femme en lochies | Après l'accouchement | Consensus |
-| La femme enceinte | Si elle craint pour elle ou l'enfant | At-Tirmidhī 715 |
-| La femme allaitante | Si elle craint pour elle ou l'enfant (🟡 + fidya chez les malikites) | At-Tirmidhī 715 |
+| La femme enceinte | Si elle craint pour son enfant et que le jeûne lui devient pénible | At-Tirmidhī 715 ; Ibn 'Umar et les savants cités par Mālik (Al-Muwaṭṭa' 18, 53) |
+| La femme allaitante | Dispensée du jeûne | At-Tirmidhī 715 |
 
 #### Dispense avec Fidya uniquement (sans Qada)
 
 | Catégorie | Statut |
 |-----------|--------|
-| Le vieillard très âgé | Incapable de jeûner définitivement |
-| Le malade chronique | Sans espoir de guérison |
+| Le vieillard trop âgé pour jeûner | Anas ibn Mālik, devenu vieux, donnait la fidya (Al-Muwaṭṭa' 18, 52) |
 
-> 🟡 Chez les malikites, cette fidya est **recommandée** ; elle est obligatoire chez les hanafites, les shafiites et les hanbalites.
+> 🟡 Mālik : « Je ne la considère pas obligatoire », et il préfère qu'on la donne ; celui qui la donne nourrit un mudd par jour, au mudd du Prophète ﷺ (Al-Muwaṭṭa' 18, 52).
 
 ### Le Voyage (As-Safar)
 
-| Condition | École Malikite 🟡 |
-|-----------|-------------------|
-| Distance minimale | 4 burud (≈ 81 km) |
-| Type de voyage | Licite obligatoirement |
-| Intention de séjour | Moins de 4 jours |
-
-**Meilleure option :**
-
-| Position 🟡 | Avis |
-|-------------|------|
-| Malikite | Jeûner est préférable si pas de difficulté |
-
-### La Maladie (Al-Marad)
-
-**Types de maladie dispensant :**
-1. Maladie aggravée par le jeûne
-2. Maladie retardant la guérison
-3. Maladie causant une difficulté insupportable
+| Question | Source |
+|----------|--------|
+| Le choix | « Si tu veux, jeûne, et si tu veux, romps le jeûne » (Al-Muwaṭṭa' 18, 26 ; Muslim 1121) |
+| La distance | Quatre burud : la distance où Mālik préférait raccourcir la prière (Al-Muwaṭṭa' 9, 17) |
+| Le départ | Mālik : celui qui veut voyager et que l'aube surprend chez lui jeûne ce jour (Al-Muwaṭṭa' 18, 29) |
 
 ### Les Règles Féminines
 
 | État | Règle |
 |------|-------|
-| Menstrues | ❌ Interdit de jeûner + Qada obligatoire |
-| Lochies | ❌ Interdit de jeûner + Qada obligatoire |
-| Grossesse/allaitement | Dispense possible + Qada |
+| Menstrues | ❌ Interdit de jeûner + Qada (Muslim 335) |
+| Grossesse/allaitement | Dispense (at-Tirmidhī 715) |
 
-**Position Malikite 🟡 :** La femme enceinte ne doit que le Qada ; la femme qui allaite doit le Qada et la fidya (nourrir un pauvre par jour).
+**Position Malikite 🟡 :** les savants cités par Mālik demandent le rattrapage à la femme enceinte, sa grossesse étant traitée comme une maladie (Al-Muwaṭṭa' 18, 53).
 
 ### Modalités du Rattrapage (Qada)
 
 | Aspect | Règle 🟡 |
 |--------|---------|
-| Délai | Avant le Ramadan suivant |
-| Consécutivité | Non obligatoire (recommandée) |
-| Intention | Depuis la veille |
-| Priorité | Avant le jeûne surérogatoire |
-
-**Le retard sans excuse :**
-
-| Situation | Conséquence 🟡 |
-|-----------|----------------|
-| Retard sans excuse avant Ramadan suivant | Qada + Fidya |
-| Retard avec excuse valable | Qada seulement |
-
----
-
-## ⚖️ Points de vue des Écoles
-
-### Le meilleur choix pour le voyageur
-
-| École | Position |
-|-------|----------|
-| 🟢 **Hanafite** | Jeûner est préférable |
-| 🟡 **Malikite** | Jeûner est préférable si pas de difficulté |
-| 🔵 **Shafi'ite** | Jeûner est préférable si pas de nuisance |
-| 🟣 **Hanbalite** | Rompre est préférable (facilité) |
-
-### La fidya pour la femme enceinte/allaitante
-
-| École | Position |
-|-------|----------|
-| 🟢 **Hanafite** | Qada seulement |
-| 🟡 **Malikite** | Enceinte : Qada seulement ; allaitante : Qada + Fidya |
-| 🔵 **Shafi'ite** | Qada + Fidya si rupture pour l'enfant |
-| 🟣 **Hanbalite** | Qada + Fidya si rupture pour l'enfant |
-
-### Le jeûne par un proche après le décès
-
-| École | Position |
-|-------|----------|
-| 🟢 **Hanafite** | Pas de jeûne à sa place ; fidya s'il l'a léguée |
-| 🟡 **Malikite** | Pas de jeûne à sa place ; fidya s'il l'a léguée |
-| 🔵 **Shafi'ite** | Le tuteur peut jeûner à sa place, ou nourrir un pauvre par jour |
-| 🟣 **Hanbalite** | Ramadan : nourrir un pauvre par jour ; le tuteur jeûne les jours voués |
-
-> Hadith : « Celui qui meurt en devant des jours de jeûne, son proche jeûne à sa place » (al-Bukhārī 1952, Muslim 1147). Les hanafites et les malikites l'interprètent autrement et ne font pas jeûner pour autrui.
-
----
-
-## 🌍 Applications Modernes
-
-| Situation Contemporaine | Règle Applicable |
-|------------------------|------------------|
-| Voyage en avion (+ de 80 km) | Peut choisir de rompre et rattraper |
-| Voyage en TGV même destination le soir | Considéré comme voyage |
-| Diabétique insulino-dépendant | Consulter médecin, fidya si incapacité permanente |
-| Travailleur manuel épuisant | Pas de dispense, doit jeûner |
-| Dialyse régulière | Fidya si incapacité permanente |
-| Grossesse à risque | Peut rompre et rattraper |
-| Allaitement prolongé | Qada à faire après sevrage |
-
----
+| Délai | ʿĀʾisha rattrapait ses jours jusqu'en Sha'bān (Al-Muwaṭṭa', livre du jeûne ; al-Bukhārī 1950) |
+| Consécutivité | Mālik : rattraper de façon séparée suffit ; consécutivement est préférable (Al-Muwaṭṭa' 18, 49) |
+| Intention | Avant l'aube (Al-Muwaṭṭa' 18, 5) |
+| Retard sans excuse jusqu'au Ramadan suivant | Nourrir un pauvre d'un mudd par jour, en plus du rattrapage (al-Qāsim ibn Muḥammad, Al-Muwaṭṭa' 18, 54) |
 
 ## ⚠️ Erreurs Courantes
 
 | Erreur | Correction |
 |--------|------------|
-| Croire que le voyageur doit obligatoirement rompre | Il a le choix |
-| Penser que la femme enceinte doit payer une fidya | Pas de fidya pour elle chez les Malikites (mais oui pour celle qui allaite) |
-| Attendre le dernier moment pour rattraper | Rattraper régulièrement après Ramadan |
-| Oublier la fidya pour retard sans excuse | Qada + Fidya obligatoires |
-| Croire que le jeûneur fatigué peut rompre | La fatigue n'est pas une excuse |
+| Croire que le voyageur doit obligatoirement rompre | Il a le choix (Al-Muwaṭṭa' 18, 26) |
+| Penser que la femme enceinte ne doit que la fidya | Les savants cités par Mālik lui demandent le rattrapage (Al-Muwaṭṭa' 18, 53) |
+| Oublier la fidya pour retard sans excuse | Qada + un mudd par jour (Al-Muwaṭṭa' 18, 54) |
 
 ---
 
@@ -194,10 +120,10 @@ export const content = `# 📜 الرُّخَصُ وَالقَضَاءُ — Les
 
 | Question | Réponse |
 |----------|--------|
-| Je voyage pendant 3 jours, puis-je rompre tous les jours ? | Oui, le voyageur peut rompre chaque jour. Malikites : jeûner préférable si pas de difficulté |
-| Je suis enceinte de 7 mois, dois-je jeûner ? | Si crainte pour santé (vous ou bébé), vous pouvez rompre et rattraper plus tard |
-| J'ai 80 ans et ne peux plus jeûner, que faire ? | Fidya : nourrir un pauvre par jour (un mudd de nourriture de base). 🟡 Recommandée chez les malikites, obligatoire chez les autres écoles |
-| J'ai oublié de rattraper avant le Ramadan suivant, que faire ? | Qada après ce Ramadan + fidya par jour pour retard injustifié |
+| Je voyage pendant 3 jours, puis-je rompre tous les jours ? | Oui, le voyageur a le choix (Al-Muwaṭṭa' 18, 26) ; s'il est encore chez lui à l'aube du départ, il jeûne ce jour (18, 29) |
+| Je suis enceinte de 7 mois, dois-je jeûner ? | Si vous craignez pour votre enfant et que le jeûne vous est pénible, vous rompez (Ibn 'Umar, Al-Muwaṭṭa' 18, 53) et rattrapez ensuite |
+| J'ai 80 ans et ne peux plus jeûner, que faire ? | Comme Anas ibn Mālik, donner un mudd par jour ; Mālik ne le juge pas obligatoire (Al-Muwaṭṭa' 18, 52) |
+| J'ai laissé passer le Ramadan suivant sans rattraper, que faire ? | Rattraper, et nourrir un pauvre d'un mudd par jour si vous pouviez jeûner (Al-Muwaṭṭa' 18, 54) |
 
 ---
 
@@ -212,17 +138,7 @@ export const content = `# 📜 الرُّخَصُ وَالقَضَاءُ — Les
 <details>
 <summary>📜 Voir la réponse</summary>
 
-**Analyse :**
-
-| Critère | Application |
-|---------|-------------|
-| Crainte fondée | Consultation médicale nécessaire |
-| Avis médical | Le médecin dit que c'est possible |
-| Incertitude | L'inquiétude seule ne suffit pas |
-
-La dispense est accordée en cas de **crainte réelle** pour la santé de la mère ou du bébé, pas uniquement par précaution. Si le médecin confirme que le jeûne est possible, elle doit jeûner.
-
-> 💡 **Règle :** Chez les Malikites, si elle rompt par crainte justifiée, elle ne doit que le **Qada** sans fidya additionnelle.
+> 💡 **Règle :** Ibn 'Umar fut interrogé sur la femme enceinte qui craint pour son enfant et à qui le jeûne devient pénible : elle rompt le jeûne (Al-Muwaṭṭa' 18, 53). La dispense suppose donc la crainte et la difficulté ; les savants cités par Mālik lui demandent ensuite le rattrapage.
 
 </details>
 
@@ -235,78 +151,7 @@ La dispense est accordée en cas de **crainte réelle** pour la santé de la mè
 <details>
 <summary>📜 Voir la réponse</summary>
 
-**Analyse :**
-
-| Critère | Application |
-|---------|-------------|
-| Allaitement exclusif | Bébé dépend entièrement du lait maternel |
-| Diminution du lait | Effet observable |
-| Impact sur l'enfant | Pleurs, faim du nourrisson |
-
-La femme allaitante peut rompre si elle craint pour elle-même ou pour son enfant. La diminution du lait affectant le nourrisson est une crainte légitime.
-
-> 💡 **Règle :** Elle rompt et **rattrape plus tard**. Chez les Malikites, la femme qui allaite donne aussi la **fidya** : nourrir un pauvre pour chaque jour rompu.
-
-</details>
-
-### 💉 Cas 3 : Le diabétique sous insuline
-
-> **Situation :** Ahmed, 55 ans, est diabétique de type 2 sous insuline. Il doit s'injecter de l'insuline et surveiller sa glycémie plusieurs fois par jour. Il souhaite quand même jeûner.
-
-**❓ Quand le diabète devient-il une excuse valable ?**
-
-<details>
-<summary>📜 Voir la réponse</summary>
-
-**Analyse :**
-
-| Critère | Application |
-|---------|-------------|
-| Type de diabète | Type 2 sous insuline = risque modéré à élevé |
-| Risque médical | Hypoglycémie, déséquilibre |
-| Avis médical | Indispensable |
-
-Le diabète devient une excuse valable quand :
-1. Le médecin déconseille formellement le jeûne
-2. L'expérience passée montre des complications
-3. Le risque vital ou de dommage permanent existe
-
-| Situation | Statut |
-|-----------|--------|
-| Diabète équilibré sans risque | Doit jeûner |
-| Diabète à risque modéré | Peut rompre + Qada |
-| Diabète non contrôlable | Fidya définitive |
-
-> 💡 **Règle :** La **consultation médicale** est obligatoire. L'injection d'insuline **n'annule pas** le jeûne.
-
-</details>
-
-### 📚 Cas 4 : Période d'examens et épuisement mental
-
-> **Situation :** Youssef est étudiant en médecine. Ses examens finaux tombent pendant Ramadan. Il dit que le jeûne l'empêche de se concentrer et qu'il risque de rater son année.
-
-**❓ Les examens sont-ils une excuse pour rompre ?**
-
-<details>
-<summary>📜 Voir la réponse</summary>
-
-**Analyse :**
-
-| Critère | Application |
-|---------|-------------|
-| Difficulté mentale | Non reconnue comme excuse |
-| Fatigue/concentration | Pas une maladie |
-| Enjeux académiques | Ne justifient pas la rupture |
-
-La difficulté intellectuelle et la fatigue mentale **ne sont pas des excuses** valables pour rompre le jeûne. Des millions de musulmans étudient et passent des examens pendant Ramadan.
-
-| Excuse valable | Excuse non valable |
-|----------------|-------------------|
-| Maladie physique | Fatigue mentale |
-| Voyage | Examens |
-| Grossesse/allaitement | Travail intellectuel |
-
-> 💡 **Règle :** Youssef doit jeûner et **adapter son rythme** : réviser après Fajr, bien manger au Suhur et à l'Iftar.
+> 💡 **Règle :** « Allah a dispensé … la femme qui allaite du jeûne » (at-Tirmidhī 715). Fatima rompt le jeûne et rattrape ensuite : ﴿ فَعِدَّةٌ مِّنْ أَيَّامٍ أُخَرَ ﴾ (Al-Baqara : 185).
 
 </details>
 
@@ -319,23 +164,7 @@ La difficulté intellectuelle et la fatigue mentale **ne sont pas des excuses** 
 <details>
 <summary>📜 Voir la réponse</summary>
 
-**Analyse :**
-
-| Critère | Application |
-|---------|-------------|
-| Délai légal | Avant le Ramadan suivant |
-| Jours restants | 2 semaines = 14 jours |
-| Jours à rattraper | 10 jours |
-
-Maryam peut encore rattraper 10 jours en 14 jours. Elle doit commencer immédiatement.
-
-| Situation | Conséquence |
-|-----------|-------------|
-| Rattrapage avant Ramadan | Qada seulement |
-| Retard sans excuse | Qada + Fidya par jour |
-| Retard avec excuse (maladie continue) | Qada seulement |
-
-> 💡 **Règle :** Si elle ne rattrape pas à temps sans excuse valable, elle devra faire le **Qada après ce Ramadan** + payer la **Fidya** (nourrir 1 pauvre par jour de retard).
+> 💡 **Règle :** ʿĀʾisha rattrapait parfois ses jours jusqu'en Sha'bān (al-Bukhārī 1950) : Maryam peut encore rattraper avant Ramadan. Si elle laisse arriver le Ramadan suivant alors qu'elle pouvait jeûner, elle rattrape et nourrit un pauvre d'un mudd par jour (al-Qāsim ibn Muḥammad, Al-Muwaṭṭa' 18, 54).
 
 </details>
 
@@ -371,14 +200,10 @@ Maryam peut encore rattraper 10 jours en 14 jours. Elle doit commencer immédiat
 
 ## 📚 Sources
 
-1. **Al-Mudawwana** — Imam Malik رحمه الله
-2. **Al-Muqaddimât Al-Mumahhadât** — Ibn Rushd Al-Jadd رحمه الله
-3. **Mukhtasar Khalil** — Khalil ibn Ishaq رحمه الله
-4. **Ach-Charh Al-Kabir** — Ad-Dardir رحمه الله
-5. **Al-Qawanin Al-Fiqhiyya** — Ibn Juzayy رحمه الله
-6. **Sahih Al-Bukhari** — Kitab As-Sawm
-7. **Sahih Muslim** — Kitab As-Siyam
-8. **Bidayat Al-Mujtahid** — Ibn Rushd رحمه الله
+1. **Al-Muwaṭṭa'** — Imam Mālik (recension de Yaḥyā)
+2. **Ṣaḥīḥ al-Bukhārī**
+3. **Ṣaḥīḥ Muslim**
+4. **Jāmi' at-Tirmidhī**
 
 ---
 

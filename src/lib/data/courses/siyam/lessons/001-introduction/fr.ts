@@ -104,11 +104,8 @@ Ici, le jeûne signifie l'abstention de **parler**.
 | # | Sagesse | Description |
 |---|---------|-------------|
 | 1️⃣ | **Atteindre la piété** | Objectif mentionné dans le verset (لَعَلَّكُمْ تَتَّقُونَ) |
-| 2️⃣ | **Purifier l'âme** | Se détacher des désirs matériels |
-| 3️⃣ | **Solidarité sociale** | Ressentir la faim des pauvres |
-| 4️⃣ | **Renforcer la volonté** | Maîtriser ses instincts |
-| 5️⃣ | **Bienfaits physiques** | Repos du système digestif |
-| 6️⃣ | **Gratitude** | Apprécier les bienfaits d'Allah |
+| 2️⃣ | **Une protection** | « الصِّيَامُ جُنَّةٌ » : le jeûne est un bouclier (al-Bukhārī 1894) |
+| 3️⃣ | **Gratitude** | ﴿ وَلَعَلَّكُمْ تَشْكُرُونَ ﴾ (Al-Baqara : 185) |
 
 ### 🔷 Types de Jeûne
 
@@ -117,32 +114,7 @@ Ici, le jeûne signifie l'abstention de **parler**.
 | **Obligatoire (فَرْض)** | Wājib | Ramadan, rattrapage (Qaḍā'), vœu (Nadhr) |
 | **Recommandé (مُسْتَحَبّ)** | Sunnah | Lundi et jeudi, jours blancs (13-14-15), 'Arafah |
 | **Interdit (حَرَام)** | Ḥarām | Les deux 'Eids, jours de Tashrīq |
-| **Détestable (مَكْرُوه)** | Makrūh | Le vendredi seul (al-Bukhārī 1985, Muslim 1144) |
-
----
-
-## ⚖️ Points de vue des Écoles (الخلاف الفقهي)
-
-| Question | 🟡 Malikite | 🟢 Hanafite | 🔵 Shafiite | 🟣 Hanbalite |
-|----------|-------------|-------------|-------------|--------------|
-| **Intention pour Ramadan** | Une seule pour tout le mois | Une pour chaque jour | Chaque nuit obligatoire | Chaque nuit (avis retenu) |
-| **Moment de l'intention** | Avant le Fajr | De la veille jusqu'avant la mi-journée | Avant le Fajr | Avant le Fajr |
-| **Eau avalée involontairement (ablutions)** | Rattrapage (Qaḍā') | Rattrapage (Qaḍā') | N'annule pas, sans excès | N'annule pas |
-| **Kaffāra pour manger volontairement** | Oui | Oui | Non (Qaḍā' seul) | Non (Qaḍā' seul) |
-
-> 💡 **Spécificité Malikite** : Une seule intention au début de Ramadan suffit pour tout le mois, car le jeûne de Ramadan est considéré comme une adoration continue (عبادة متصلة).
-
----
-
-## 🌍 Applications Modernes (التطبيقات المعاصرة)
-
-| Situation | Problème | Solution Jurisprudentielle |
-|-----------|----------|---------------------------|
-| 📱 **Applications Horaires** | Quel calendrier suivre ? | Suivre le calendrier de sa mosquée locale ou ISNA/UOIF |
-| ✈️ **Voyage en avion** | Jour très court/long | Rompre au coucher du soleil là où l'on se trouve |
-| 🏥 **Prises de sang** | Rompt le jeûne ? | 🟡 Non selon les Malikites (n'est pas nourriture) |
-| 💉 **Injections médicales** | Intraveineuse/intramusculaire ? | 🟡 N'annule pas si non nutritive |
-| 🌍 **Pays nordiques** | Journée de 20h+ | Jeûner selon les horaires locaux ; qui ne le supporte pas rompt et rattrape plus tard |
+| **Détestable (مَكْرُوه)** | Makrūh | Le vendredi seul, d'après le hadith (al-Bukhārī 1985, Muslim 1144) ; Mālik dit n'avoir entendu aucun savant l'interdire (Al-Muwaṭṭa', livre du jeûne) |
 
 ---
 
@@ -150,11 +122,9 @@ Ici, le jeûne signifie l'abstention de **parler**.
 
 | Erreur | ❌ Ce que les gens font | ✅ Ce qu'il faut faire |
 |--------|------------------------|------------------------|
-| **L'intention** | La prononcer à voix haute | La former dans le cœur uniquement |
-| **Le Suhūr** | L'abandonner | Le prendre, même avec de l'eau |
-| **L'Iftār** | Le retarder | Le hâter dès le coucher du soleil |
-| **Les péchés** | Jeûner mais médire | Le jeûne englobe la langue et les membres |
-| **Le calcul** | Suivre un autre pays | Suivre la vision locale ou son pays |
+| **Le Suhūr** | L'abandonner | Le prendre : « تَسَحَّرُوا فَإِنَّ فِي السَّحُورِ بَرَكَةً » (al-Bukhārī 1923) |
+| **L'Iftār** | Le retarder | Le hâter dès le coucher du soleil (al-Bukhārī 1957) |
+| **Les péchés** | Jeûner mais médire | « Que le jeûneur ne dise pas d'obscénités et ne se conduise pas en ignorant » (al-Bukhārī 1894) |
 
 ---
 
@@ -162,8 +132,7 @@ Ici, le jeûne signifie l'abstention de **parler**.
 
 | Question | Réponse |
 |----------|---------|
-| Peut-on jeûner sans avoir mangé au Suhūr ? | Oui, le Suhūr est **recommandé** (Sunnah) mais pas obligatoire. Le jeûne reste valide sans lui |
-| Si j'oublie de faire l'intention la nuit, mon jeûne est-il valide ? | 🟡 Selon les **Malikites** : oui si l'intention a été faite au début du mois, car elle couvre tout Ramadan ; sans aucune intention avant l'aube, le jeûne de Ramadan n'est pas valide |
+| Si je n'ai pas fait l'intention avant l'aube, mon jeûne est-il valide ? | Ibn 'Umar disait : « Ne jeûne que celui qui a résolu de jeûner avant l'aube » (Al-Muwaṭṭa' 18, 5) ; ʿĀʾisha et Ḥafṣa disaient de même (18, 6) |
 | Le jeûne est-il valide si on se réveille en état de Janāba ? | Oui. L'aube surprenait parfois le Prophète ﷺ en état de Janāba ; il faisait le Ghusl et jeûnait (al-Bukhārī 1926, Muslim 1109) |
 | Les enfants doivent-ils jeûner ? | Non obligatoire avant la puberté, mais **recommandé** de les y habituer progressivement : les Compagnons faisaient jeûner leurs enfants le jour de 'Āshūrā' (al-Bukhārī 1960) |
 
@@ -180,16 +149,7 @@ Ici, le jeûne signifie l'abstention de **parler**.
 <details>
 <summary>📜 Voir la réponse</summary>
 
-**Analyse :**
-
-| Critère | Application |
-|---------|-------------|
-| Obligation | Le jeûne devient obligatoire dès la conversion |
-| Progressivité | Recommandé de commencer par l'essentiel |
-| Communauté | S'entourer de frères/sœurs pour l'accompagner |
-| Indulgence | Allah récompense l'effort sincère |
-
-> 💡 **Règle :** Le nouveau musulman n'est pas tenu de rattraper les jours avant sa conversion. Il commence son premier jeûne avec son cœur pur et Allah multiplie ses récompenses.
+> 💡 **Règle :** Mālik fut interrogé sur celui qui embrasse l'Islam le dernier jour de Ramadan : il n'a pas à rattraper les jours passés, il jeûne à partir de ce jour, et Mālik préfère qu'il rattrape le jour de sa conversion (Al-Muwaṭṭa' 18, 50).
 
 </details>
 
@@ -204,16 +164,7 @@ Ici, le jeûne signifie l'abstention de **parler**.
 <details>
 <summary>📜 Voir la réponse</summary>
 
-**Analyse :**
-
-| Critère | Application |
-|---------|-------------|
-| Spiritualité | Le jeûne purifie l'âme et renforce la foi |
-| Santé | Le jeûne intermittent est reconnu médicalement bénéfique |
-| Solidarité | Ressentir la faim des pauvres |
-| Discipline | Maîtriser ses désirs pour s'élever |
-
-> 💡 **Règle :** Le jeûne n'est pas une privation mais une élévation. Comme le dit le verset : *« لَعَلَّكُمْ تَتَّقُونَ »* — afin que vous atteigniez la piété. C'est un entraînement spirituel annuel.
+> 💡 **Règle :** Le Coran donne le but du jeûne : *« لَعَلَّكُمْ تَتَّقُونَ »* — afin que vous atteigniez la piété (Al-Baqara : 183). Le jeûne est aussi « un bouclier » (al-Bukhārī 1894).
 
 </details>
 
@@ -228,39 +179,7 @@ Ici, le jeûne signifie l'abstention de **parler**.
 <details>
 <summary>📜 Voir la réponse</summary>
 
-**Analyse :**
-
-| Critère | Application |
-|---------|-------------|
-| Obligation | Le jeûne n'est obligatoire qu'après la puberté |
-| Éducation | L'habituer progressivement, comme les Compagnons (al-Bukhārī 1960) |
-| Santé | Adapter selon sa capacité (demi-journée, quelques heures) |
-| Récompense | L'enfant est récompensé pour son jeûne même s'il n'est pas obligatoire |
-
-> 💡 **Règle :** Selon les Malikites, on habitue l'enfant au jeûne dès qu'il en est physiquement capable, progressivement. Commencer par quelques heures, puis une demi-journée, jusqu'à la journée complète.
-
-</details>
-
----
-
-### 🌍 Cas 4 : Le jeûne dans les pays nordiques
-
-> **Situation :** Khalid vit en Suède où, en été, le soleil se couche à 23h et se lève à 3h. Les journées de jeûne dépassent 20 heures.
-
-**❓ Comment jeûner dans ces conditions extrêmes ?**
-
-<details>
-<summary>📜 Voir la réponse</summary>
-
-**Analyse :**
-
-| Critère | Application |
-|---------|-------------|
-| Avis majoritaire | Suivre les horaires locaux tant que le jour et la nuit se distinguent |
-| Difficulté réelle | Celui qui ne peut pas tenir rompt le jeûne et rattrape plus tard |
-| Avis minoritaire | Suivre les horaires de La Mecque ou du pays le plus proche |
-
-> 💡 **Règle :** Selon la majorité des savants contemporains, on jeûne selon les horaires locaux dès lors que le jour et la nuit se distinguent. Celui que la longueur du jour met réellement en difficulté rompt son jeûne et le rattrape à une période plus courte, comme le malade.
+> 💡 **Règle :** Le jeûne n'est obligatoire qu'après la puberté : la plume est levée « de l'enfant jusqu'à ce qu'il grandisse » (at-Tirmidhī 1423). Les Compagnons faisaient jeûner leurs enfants le jour de 'Āshūrā' et leur donnaient un jouet de laine pour patienter jusqu'à la rupture (al-Bukhārī 1960).
 
 </details>
 
@@ -275,16 +194,7 @@ Ici, le jeûne signifie l'abstention de **parler**.
 <details>
 <summary>📜 Voir la réponse</summary>
 
-**Analyse :**
-
-| Critère | Application |
-|---------|-------------|
-| Communication | Expliquer brièvement et positivement |
-| Rassurer | Affirmer que c'est un choix personnel bénéfique |
-| Limites | Refuser poliment mais fermement |
-| Témoignage | Montrer par son comportement la beauté de l'Islam |
-
-> 💡 **Règle :** Le musulman peut dire : « C'est un mois spirituel important pour moi. Je jeûne du lever au coucher du soleil, et cela me fait du bien physiquement et spirituellement. Ne vous inquiétez pas pour moi ! » La bonne attitude est la meilleure da'wa.
+> 💡 **Règle :** Le Prophète ﷺ a enseigné : « si quelqu'un le provoque ou l'insulte, qu'il dise : je jeûne, je jeûne » (al-Bukhārī 1894). Nadia peut donc dire simplement qu'elle jeûne, avec calme.
 
 </details>
 
@@ -301,7 +211,7 @@ Ici, le jeûne signifie l'abstention de **parler**.
 | Objectif | Action |
 |----------|--------|
 | **Parfaire l'intention** | Chaque soir, renouvelez consciemment votre intention de jeûner pour Allah |
-| **Ne jamais délaisser le Suhūr** | Même un verre d'eau et quelques dattes |
+| **Ne jamais délaisser le Suhūr** | « Il y a dans le suhur une bénédiction » (al-Bukhārī 1923) |
 | **Garder sa langue** | Évitez la médisance et les paroles vaines |
 
 > 💡 **Conseil** : Tenez un petit carnet où vous notez vos réflexions spirituelles chaque jour de Ramadan.
@@ -320,15 +230,11 @@ Ici, le jeûne signifie l'abstention de **parler**.
 
 ## 📚 Sources et Références
 
-| Ouvrage | Auteur |
-|---------|--------|
-| **Al-Muwaṭṭa'** | Imam Mālik ibn Anas |
-| **Al-Mudawwanah** | Saḥnūn / Imam Mālik |
-| **Bidāyat al-Mujtahid** | Ibn Rushd al-Ḥafīd |
-| **Al-Mukhtaṣar** | Khalīl ibn Isḥāq |
-| **Ṣaḥīḥ Al-Bukhārī** | Imam Al-Bukhārī |
-| **Ṣaḥīḥ Muslim** | Imam Muslim |
-| **Al-Qawānīn al-Fiqhiyyah** | Ibn Juzayy |
+1. **Al-Muwaṭṭa'** — Imam Mālik (recension de Yaḥyā)
+2. **Ṣaḥīḥ al-Bukhārī**
+3. **Ṣaḥīḥ Muslim**
+4. **Sunan Abī Dāwūd**
+5. **Jāmi' at-Tirmidhī**
 
 ---
 

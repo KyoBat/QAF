@@ -59,31 +59,24 @@ export const content = `# 📜 لَيْلَةُ القَدْرِ وَالاعْ�
 
 ### Part 1: Laylat al-Qadr (ليلة القدر)
 
-#### Meanings of the name
-
-- **The Night of Decree**: when the decrees of the year are set
-- **The Night of Value**: because of its immense value
-- **The Night of Power**: from the power of worship on this night
-
 #### Merits
 
-| Merit | Description |
-|-------|-------------|
-| Better than 1000 months | More than 83 years of worship |
-| Forgiveness of sins | For whoever stands in it with faith |
-| Descent of the angels | The angels descend in abundance |
-| Peace until dawn | Night of peace and serenity |
-| Revelation of the Qur'an | Beginning of the revelation |
+| Merit | Source |
+|-------|--------|
+| Better than a thousand months | Al-Qadr: 3 |
+| Forgiveness of past sins for whoever stands in it with faith | al-Bukhārī 1901 |
+| Descent of the angels and the Spirit | Al-Qadr: 4 |
+| Peace until dawn | Al-Qadr: 5 |
+| Revelation of the Qur'an | Al-Qadr: 1 |
 
 #### When to seek it?
 
-| Night | Priority |
-|-------|----------|
-| 21st night | ⭐⭐ |
-| 23rd night | ⭐⭐⭐ |
-| 25th night | ⭐⭐ |
-| **27th night** | ⭐⭐⭐⭐ (most likely) |
-| 29th night | ⭐⭐ |
+| Where to seek it | Source |
+|------------------|--------|
+| In the last ten nights | al-Bukhārī 2017 |
+| In the odd nights of the last ten | al-Bukhārī 2017 |
+| In the last seven nights | Al-Muwaṭṭa' 19, 10 and 19, 13 |
+| Its exact date was lifted | al-Bukhārī 2023 |
 
 #### Signs of Laylat al-Qadr
 
@@ -94,14 +87,9 @@ export const content = `# 📜 لَيْلَةُ القَدْرِ وَالاعْ�
 
 #### Recommended acts on this night
 
-| Act | Priority |
-|-----|----------|
-| Night prayer (Qiyam) | ⭐⭐⭐ |
-| Supplications | ⭐⭐⭐ |
-| Reciting the Qur'an | ⭐⭐⭐ |
-| Sincere repentance | ⭐⭐⭐ |
-| Dhikr | ⭐⭐ |
-| Charity | ⭐⭐ |
+| Act | Source |
+|-----|--------|
+| Night prayer (Qiyam), with faith and hope of reward | al-Bukhārī 1901 |
 
 ### Part 2: I'tikaf (الاعتكاف)
 
@@ -111,92 +99,46 @@ The **I'tikaf** is the spiritual retreat in a mosque with the intention of devot
 
 #### Legal status
 
-| Type | Status |
+| Type | Source |
 |------|--------|
-| I'tikaf of the last 10 days | Sunna Mu'akkada |
-| Voluntary I'tikaf | Mustahab |
-| Vowed I'tikaf (nadhr) | Wajib (obligatory) |
+| I'tikaf of the last 10 days | The Prophet ﷺ practised it until his death (al-Bukhārī 2026) |
+| Voluntary I'tikaf | Mālik: the Prophet ﷺ only ever did it voluntarily (Al-Muwaṭṭa' 19, 7) |
+| Vowed I'tikaf (nadhr) | To be fulfilled: "Fulfil your vow", the Prophet ﷺ told 'Umar (al-Bukhārī 2032) |
 
 #### Conditions of I'tikaf 🟡
 
-| Condition | Details |
-|-----------|---------|
-| Islam | Obligatory |
-| Sanity | Obligatory |
-| Intention | Obligatory |
-| Fasting | 🟡 Obligatory among the Malikis: "no I'tikaf without fasting" (Mālik, Al-Muwaṭṭa' 19, 4) |
-| Mosque | Preferably one where Jumu'a is held |
-| Minimum duration | One day and one night |
+| Condition | Source |
+|-----------|--------|
+| Fasting | "No i'tikaf without fasting"; Mālik: "That is what we go by here" (Al-Muwaṭṭa' 19, 4) |
+| Mosque | Any mosque; one where Jumu'a is held if the retreat includes a Friday (Mālik, Al-Muwaṭṭa' 19, 3) |
+| Entry | Before sunset of the night on which one begins (Mālik, Al-Muwaṭṭa' 19, 3) |
+| Night | One sleeps in the mosque (Mālik, Al-Muwaṭṭa' 19, 3) |
 
 #### What is permitted during I'tikaf
 
-| Act | Permitted? |
-|-----|------------|
-| Eating and drinking | ✅ Yes (in the mosque) |
-| Sleeping | ✅ Yes |
-| Receiving visitors | ✅ Yes (briefly) |
-| Talking | ✅ Yes (useful speech) |
-| Going out for natural needs | ✅ Yes (necessarily) |
+| Act | Source |
+|-----|--------|
+| Going out for natural needs | The Prophet ﷺ only entered the house for a need (al-Bukhārī 2029) |
+| Receiving a visit | Ṣafiyya came to visit him during his retreat (al-Bukhārī 2035) |
+| Grooming the hair, using oil and perfume | ʿĀʾisha used to comb his hair (Al-Muwaṭṭa' 19, 1); Mālik (19, 8) |
+| Asking someone to see to a simple matter | Mālik, Al-Muwaṭṭa' 19, 3 |
 
 #### What invalidates I'tikaf
 
-| Act | Invalidates? |
-|-----|--------------|
-| Intimate relations | ✅ Absolutely |
-| Going out without necessity | ✅ Yes |
-| Menstruation/postnatal bleeding | ✅ Yes |
-| Loss of reason | ✅ Yes |
-
----
-
-## ⚖️ Views of the Schools
-
-### Place of I'tikaf
-
-| School | Valid mosque |
-|--------|--------------|
-| 🟢 **Hanafi** | Any neighbourhood mosque |
-| 🟡 **Maliki** | Mosque where Jumu'a is held (preferable) |
-| 🔵 **Shafi'i** | Any mosque |
-| 🟣 **Hanbali** | Any mosque with congregational prayer |
-
-### I'tikaf of women
-
-| School | Position |
-|--------|----------|
-| 🟢 **Hanafi** | Preferably in the prayer corner of her home |
-| 🟡 **Maliki** | In the mosque only |
-| 🔵 **Shafi'i** | In the mosque (adopted view) |
-| 🟣 **Hanbali** | In the mosque only |
-
-### Entering and leaving I'tikaf
-
-| School | Entry | Exit |
-|--------|-------|------|
-| 🟡 **Maliki** | Before sunset on the 20th, to include the 21st night | At sunset on the last day; it is recommended to stay until the 'Eid prayer |
-
----
-
-## 🌍 Modern Applications
-
-| Situation | Applicable Rule |
-|-----------|-----------------|
-| Using one's phone in I'tikaf | ⚠️ Discouraged except when necessary |
-| Working on a computer | ⚠️ Discouraged except for professional necessity |
-| Partial I'tikaf (a few hours) | ✅ Rewarded but not a full I'tikaf |
-| I'tikaf for employees | ✅ Take leave if possible |
-| Mosque without Jumu'a | 🟡 Allowed but a Jumu'a mosque is preferable |
-
----
+| Act | Effect | Source |
+|-----|--------|--------|
+| Intimate relations, and even kissing | Forbidden | Al-Baqara: 187; Mālik, Al-Muwaṭṭa' 19, 8 |
+| Going out without necessity | The person in retreat only goes out for his needs, not to visit the sick nor for a funeral | Mālik, Al-Muwaṭṭa' 19, 2 and 19, 7 |
+| Menstruation | The woman goes home, then resumes where she left off once pure | Mālik, Al-Muwaṭṭa' 19, 7 |
 
 ## ⚠️ Common Mistakes
 
 | Mistake | Correction |
 |---------|------------|
-| Focusing only on the 27th night | Seek it in all the odd nights |
+| Focusing only on the 27th night | Seek it in the odd nights of the last ten (al-Bukhārī 2017) |
 | Believing no school requires fasting for I'tikaf | 🟡 Among the Malikis, no I'tikaf without fasting (Al-Muwaṭṭa' 19, 4) |
-| Frequently leaving the mosque | Minimise outings to what is strictly necessary |
-| Spending the I'tikaf on the phone | Devote oneself to worship |
+| Frequently leaving the mosque | One only goes out for one's needs (Mālik, Al-Muwaṭṭa' 19, 2) |
+| Spending the I'tikaf on the phone | Mālik: the person in retreat is occupied with his retreat, not with matters that distract him (Al-Muwaṭṭa' 19, 3) |
 
 ---
 
@@ -204,49 +146,13 @@ The **I'tikaf** is the spiritual retreat in a mosque with the intention of devot
 
 | Question | Answer |
 |----------|--------|
-| How do I know whether I lived Laylat al-Qadr? | You may not know. What matters is having sought it with faith and hope of reward |
-| Can I do I'tikaf for a single day? | 🟡 Malikis: minimum duration = 1 day + 1 night. Less is rewarded but is not a full I'tikaf |
-| Can a woman do I'tikaf at home? | Hanafis: preferably in the prayer corner of her home. 🟡 Malikis, Shafi'is and Hanbalis: at the mosque |
-| What should I say on Laylat al-Qadr? | Increase supplications, prayer and seeking forgiveness |
+| How do I know whether I lived Laylat al-Qadr? | Its exact date was lifted (al-Bukhārī 2023). What counts: standing in it with faith and hope of reward (al-Bukhārī 1901) |
+| Can a woman do I'tikaf at home? | I'tikaf is done in mosques (Al-Baqara: 187); the wives of the Prophet ﷺ pitched their tents in the mosque (al-Bukhārī 2034) |
+| What should I do on Laylat al-Qadr? | Pray at night with faith and hope of reward (al-Bukhārī 1901) |
 
 ---
 
 ## 🎯 Contemporary Cases
-
-### 💼 Case 1: The worker and minimal I'tikaf
-
-> **Situation:** Karim works full time and cannot take 10 days off. He still wants to perform I'tikaf during Ramadan.
-
-**❓ What is the minimum valid duration of I'tikaf?**
-
-<details>
-<summary>📜 See the answer</summary>
-
-**Analysis:**
-
-| Criterion | Application |
-|-----------|-------------|
-| Situation | Full-time employee |
-| Constraint | Impossible to take 10 days |
-| Question | Minimum duration |
-
-The schools differ on the minimum duration:
-
-| School | Minimum duration |
-|--------|------------------|
-| 🟡 **Maliki** | **1 day + 1 night** |
-| 🟢 Hanafi | No minimum |
-| 🔵 Shafi'i | A moment (a few instants) |
-| 🟣 Hanbali | An hour or more |
-
-Options for Karim:
-1. **Full weekend**: Friday evening → Sunday morning
-2. **The last 3 nights**: take 2-3 days of leave
-3. **Extended stay**: remain at the mosque as much as possible without it being a formal I'tikaf
-
-> 💡 **Maliki rule:** A full I'tikaf requires at least **1 day and 1 night**. Less than that is rewarded but is not considered an I'tikaf in the technical sense.
-
-</details>
 
 ### 🏠 Case 2: The woman and I'tikaf at home
 
@@ -257,29 +163,7 @@ Options for Karim:
 <details>
 <summary>📜 See the answer</summary>
 
-**Analysis:**
-
-| Criterion | Application |
-|-----------|-------------|
-| Situation | Mother with young children |
-| Constraint | Cannot leave home |
-| Question | Validity of I'tikaf at home |
-
-This is a classic question with a difference of opinion:
-
-| School | Position |
-|--------|----------|
-| 🟡 **Maliki** | Mosque only |
-| 🟢 **Hanafi** | Allowed, preferably, in the **prayer corner of the home** |
-| 🔵 Shafi'i | Mosque (adopted view) |
-| 🟣 Hanbali | Mosque only |
-
-Options for Aisha:
-1. **Follow the Hanafi view**: designate a prayer corner of the home and stay there
-2. **Partial I'tikaf**: a few hours a day at the mosque when possible
-3. **Intensify worship at home**: without calling it I'tikaf
-
-> 💡 **Rule:** The majority, including the Malikis, require the mosque. But the Hanafi view allows a woman to perform I'tikaf in the **prayer corner** of her home. She must stay there and only leave it for essential needs.
+> 💡 **Rule:** I'tikaf is done "in the mosques" (Al-Baqara: 187), and the wives of the Prophet ﷺ pitched their tents in the mosque (al-Bukhārī 2034). Without calling it i'tikaf, Aisha can increase her worship at home, and go to the mosque when she is able.
 
 </details>
 
@@ -292,61 +176,7 @@ Options for Aisha:
 <details>
 <summary>📜 See the answer</summary>
 
-**Analysis:**
-
-| Criterion | Application |
-|-----------|-------------|
-| Sign observed | Soft sun the following morning |
-| Source | Hadith of the Prophet ﷺ |
-| Certainty | Impossible to be sure |
-
-The signs mentioned in the hadiths:
-
-| Sign | Description |
-|------|-------------|
-| **Morning sun** | Rises white, without rays (Muslim 762) |
-| **Moon** | Rises like half of a plate (Muslim 1170) |
-
-Important to understand:
-- These signs are **indications**, not definitive
-- They are only noticed **after** the night (in the morning)
-- What matters is not knowing, but having worshipped
-
-> 💡 **Rule:** Even if Omar observed these signs, he cannot be **certain** that it was Laylat al-Qadr. What matters is that he worshipped Allah that night with faith and hope of reward. The hadith says: "Whoever stands in prayer on it out of faith and seeking its reward..." (al-Bukhārī 1901, Muslim 760) — not "whoever recognises it".
-
-</details>
-
-### 🚨 Case 4: Leaving I'tikaf for an emergency
-
-> **Situation:** Ibrahim has been in I'tikaf at the mosque for 3 days. He receives a call: his father has been hospitalised urgently.
-
-**❓ Can he leave the I'tikaf for this emergency?**
-
-<details>
-<summary>📜 See the answer</summary>
-
-**Analysis:**
-
-| Criterion | Application |
-|-----------|-------------|
-| Type of I'tikaf | Sunna (not vowed) |
-| Emergency | Father hospitalised |
-| Necessity | Visit imperative |
-
-I'tikaf can be interrupted for a **compelling necessity**:
-
-| Situation | Effect on the I'tikaf |
-|-----------|-----------------------|
-| Going out for a natural need | ✅ No invalidation |
-| Going out for a serious family emergency | ⚠️ Interrupts the I'tikaf |
-| Going out without reason | ❌ Invalidates the I'tikaf |
-
-For Ibrahim:
-- A parent's medical emergency is a **legitimate necessity**
-- He may go out and must visit his father
-- His I'tikaf is **interrupted**, not invalidated through sin
-
-> 💡 **Rule:** Ibrahim must visit his father — it is a duty. If his I'tikaf was **vowed** (nadhr), he must complete the missing days. If it was **sunna**, he has the reward of the days completed and may resume if possible.
+> 💡 **Rule:** The reported signs: the morning sun rises white, without rays (Muslim 762), and the moon rises like half of a plate (Muslim 1170). The hadith promises forgiveness to "whoever stands in it with faith and hope of reward" (al-Bukhārī 1901), not to whoever recognises it.
 
 </details>
 
@@ -359,31 +189,7 @@ For Ibrahim:
 <details>
 <summary>📜 See the answer</summary>
 
-**Analysis:**
-
-| Criterion | Application |
-|-----------|-------------|
-| Tool | Phone/tablet |
-| Uses | Qur'an, lessons, messages |
-| Essence of I'tikaf | Devoting oneself to worship |
-
-I'tikaf aims at **total concentration** on worship. Let us analyse the uses:
-
-| Use | Status |
-|-----|--------|
-| Reading the Qur'an (app) | ✅ Allowed and good |
-| Islamic lessons | ✅ Allowed in moderation |
-| Family messages (necessity) | ⚠️ Tolerable if brief |
-| Social media, entertainment | ❌ Contrary to the spirit |
-| Professional work | ❌ Discouraged |
-
-For Fatima:
-- **Qur'an on the app**: excellent
-- **Lessons**: good, but without excess
-- **Messages**: limit to what is strictly necessary
-- **The rest**: to be avoided
-
-> 💡 **Rule:** Using the phone for worship (Qur'an, adhkar, lessons) is **allowed**. But the spirit of I'tikaf is to **disconnect from the world** in order to connect with Allah. Using the phone for worldly matters cancels the spiritual benefit even if it does not technically invalidate the I'tikaf.
+> 💡 **Rule:** Mālik: the person in retreat is occupied with his retreat and not with what distracts him from it, such as trade; he may, however, ask someone to settle a simple matter concerning his family or property (Al-Muwaṭṭa' 19, 3). Fatima keeps the Qur'an and the lessons, and limits messages to what her family needs.
 
 </details>
 
@@ -420,14 +226,9 @@ For Fatima:
 
 ## 📚 Sources
 
-1. **Al-Mudawwana** — Imam Malik رحمه الله
-2. **Al-Muqaddimât Al-Mumahhadât** — Ibn Rushd Al-Jadd رحمه الله
-3. **Mukhtasar Khalil** — Khalil ibn Ishaq رحمه الله
-4. **Ash-Sharh Al-Kabir** — Ad-Dardir رحمه الله
-5. **Al-Qawanin Al-Fiqhiyya** — Ibn Juzayy رحمه الله
-6. **Sahih Al-Bukhari** — Kitab Al-I'tikaf
-7. **Sahih Muslim** — Kitab Al-I'tikaf
-8. **Tafsir Ibn Kathir** — Surah Al-Qadr
+1. **Al-Muwaṭṭa'** — Imam Mālik (recension of Yaḥyā)
+2. **Ṣaḥīḥ al-Bukhārī**
+3. **Ṣaḥīḥ Muslim**
 
 ---
 

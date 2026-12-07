@@ -7,6 +7,7 @@ une section par son numéro dans la liste des titres (## à ####, sans les titre
   L.drop(i)                                supprime la section i et ses sous-sections
   L.rows(i, [k, ...])                      supprime les lignes de données k (0 = 1re) du tableau de la section i
   L.items(i, [k, ...])                     supprime les puces / items numérotés k de la section i
+  L.details(i, {fr, en, ar})               remplace le contenu d'un <details> (réponse d'un cas pratique)
   L.sub(lang, old, new)                    remplacement exact (une seule occurrence) dans une langue
   L.save()                                 écrit les trois fichiers (contrôle : même nombre de titres)
 """
@@ -93,6 +94,16 @@ class Lesson:
             m = re.search(r'\n---', body)
             end = a + (m.start() if m else len(body))
             self.t[l] = self.t[l][:a] + '\n\n' + new[l].strip() + '\n' + self.t[l][end:]
+
+    def details(self, i, new):
+        """Remplace le contenu d'un <details> de la section i (après <summary>) ; new = {langue: texte}."""
+        for l in self.t:
+            a, b = self._body(l, i)
+            body = self.t[l][a:b]
+            m = re.search(r'(<summary>.*?</summary>\n)(.*?)(</details>)', body, re.S)
+            assert m, (l, i)
+            body = body[:m.start(2)] + '\n' + new[l].strip() + '\n\n' + body[m.end(2):]
+            self.t[l] = self.t[l][:a] + body + self.t[l][b:]
 
     def faq(self, i, ks):
         """Supprime les questions ks (0 = 1re) d'une section de FAQ en paragraphes séparés par ---."""

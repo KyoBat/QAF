@@ -41,8 +41,8 @@ export const content = `# 📜 الكَفَّارَةُ وَالفِدْيَةُ
 | الفِدْيَة | Al-Fidya | Rançon | Compensation pour incapacité |
 | الإِطْعَام | Al-Iṭ'âm | Action de nourrir | Donner à manger aux pauvres |
 | الرَّقَبَة | Ar-Raqaba | Cou/esclave | Affranchissement |
-| المُدّ | Al-Mudd | Mesure | ≈ 750g de nourriture |
-| الصَّاع | Aṣ-Ṣâ' | Mesure | 4 mudds ≈ 3 kg |
+| المُدّ | Al-Mudd | Mesure | Le mudd du Prophète ﷺ, mesure des expiations (Al-Muwaṭṭa', livre de la zakāt) |
+| الصَّاع | Aṣ-Ṣâ' | Mesure | 4 mudds |
 | التَّتَابُع | At-Tatâbu' | Succession | Consécutivité des jours |
 
 ---
@@ -53,16 +53,16 @@ export const content = `# 📜 الكَفَّارَةُ وَالفِدْيَةُ
 
 #### Définition
 
-La **kaffara** est une expiation obligatoire pour celui qui rompt intentionnellement le jeûne de Ramadan sans excuse valable : par un rapport intime (toutes les écoles), ou en mangeant ou buvant volontairement (🟡 malikites et hanafites).
+La **kaffara** est l'expiation de celui qui rompt volontairement le jeûne de Ramadan : par un rapport intime (al-Bukhārī 1936), ou, d'après le hadith rapporté par Mālik, par toute rupture volontaire : « un homme rompit le jeûne en Ramadan, et le Prophète ﷺ lui ordonna l'expiation » (Al-Muwaṭṭa' 18, 30).
 
 #### Cas nécessitant la Kaffara
 
 | Acte | Kaffara requise ? |
 |------|-------------------|
-| Rapport intime intentionnel | ✅ Oui (unanimité) |
-| Manger/boire intentionnellement | 🟡 Oui chez les malikites et les hanafites ; non chez les shafiites et les hanbalites |
-| Rupture par oubli | ❌ Non |
-| Rupture sous contrainte | ❌ Non |
+| Rapport intime intentionnel | ✅ Oui (al-Bukhārī 1936) |
+| Manger/boire intentionnellement | ✅ D'après le hadith rapporté par Mālik, qui ne précise pas comment l'homme rompit (Al-Muwaṭṭa' 18, 30) |
+| Rupture par oubli | ❌ Non : « C'est Allah qui l'a nourri » (al-Bukhārī 1933) ; rattrapage d'un jeûne obligatoire chez Mālik (Al-Muwaṭṭa' 18, 49) |
+| Rupture d'un jour de rattrapage | ❌ Non : Mālik dit que seul ce jour est à rattraper (Al-Muwaṭṭa', livre du jeûne) |
 
 #### Les Trois Formes de la Kaffara
 
@@ -72,89 +72,33 @@ La **kaffara** est une expiation obligatoire pour celui qui rompt intentionnelle
 | **2ème** | Jeûner 60 jours consécutifs | Le plus courant |
 | **3ème** | Nourrir 60 pauvres | Si incapable de jeûner |
 
-> 🟡 Chez les malikites, le choix est libre entre ces trois formes, et nourrir soixante pauvres est la meilleure ; les autres écoles suivent l'ordre du hadith (al-Bukhārī 1936, Muslim 1111).
+> 🟡 Dans le hadith rapporté par Mālik, les trois expiations sont reliées par « ou » (Al-Muwaṭṭa' 18, 30) ; dans celui d'al-Bukhārī et Muslim, elles sont proposées l'une après l'autre (al-Bukhārī 1936, Muslim 1111).
 
 **Règles du jeûne de 60 jours :**
 - Les jours doivent être **consécutifs**
-- Interruption permise : menstrues, maladie soudaine
-- Interruption annulant : voyage volontaire, rupture sans excuse
+- La femme qui a ses menstrues reprend, une fois pure, là où elle s'était arrêtée (Mālik, Al-Muwaṭṭa', livre de l'i'tikāf)
 
 **Règles de nourrir 60 pauvres :**
-- 1 mudd (≈ 750g) par pauvre
-- Nourriture de base du pays
-- 60 pauvres différents (ou équivalent)
-- Total ≈ 45 kg de nourriture
+- Un mudd par pauvre, au mudd du Prophète ﷺ (Mālik, Al-Muwaṭṭa', livre de la zakāt)
 
 ### La Fidya (الفدية) — La Compensation
 
 #### Définition
 
-La **fidya** est une compensation alimentaire due par celui qui ne peut pas jeûner et ne pourra jamais rattraper.
+La **fidya** est une compensation en nourriture : un mudd par jour, pour celui qui ne peut plus jeûner (Al-Muwaṭṭa' 18, 52).
 
 #### Personnes concernées
 
 | Catégorie | Obligation |
 |-----------|------------|
-| Vieillard très âgé | Fidya uniquement (🟡 recommandée chez les malikites) |
-| Malade chronique incurable | Fidya uniquement (🟡 recommandée chez les malikites) |
-| Retard de Qada sans excuse | Fidya + Qada |
+| Vieillard trop âgé pour jeûner | Fidya : Anas ibn Mālik la donnait ; Mālik ne la juge pas obligatoire (Al-Muwaṭṭa' 18, 52) |
+| Retard de Qada sans excuse | Fidya + Qada (Al-Muwaṭṭa' 18, 54) |
 
 #### Montant de la Fidya
 
 | École | Quantité par jour |
 |-------|-------------------|
-| 🟡 **Malikite** | 1 mudd (≈ 750g) |
-| 🟢 **Hanafite** | 1/2 sa' (≈ 1,5 kg) |
-| 🔵 **Shafi'ite** | 1 mudd |
-| 🟣 **Hanbalite** | 1 mudd |
-
-**Calcul pratique 🟡 :**
-- Par jour : 1 mudd ≈ 750g
-- Pour 30 jours : ≈ 22,5 kg
-
----
-
-## ⚖️ Points de vue des Écoles
-
-### La Kaffara pour manger/boire
-
-| École | Position |
-|-------|----------|
-| 🟢 **Hanafite** | Kaffara obligatoire |
-| 🟡 **Malikite** | Kaffara obligatoire |
-| 🔵 **Shafi'ite** | Pas de Kaffara |
-| 🟣 **Hanbalite** | Pas de Kaffara |
-
-### Plusieurs jours rompus par rapport intime
-
-| École | Position |
-|-------|----------|
-| 🟢 **Hanafite** | 1 seule Kaffara pour le même Ramadan |
-| 🟡 **Malikite** | 1 Kaffara par jour rompu |
-| 🔵 **Shafi'ite** | 1 Kaffara par jour rompu |
-| 🟣 **Hanbalite** | 1 Kaffara par jour rompu (avis retenu) |
-
-### La fidya en argent
-
-| École | Position |
-|-------|----------|
-| 🟢 **Hanafite** | Argent permis |
-| 🟡 **Malikite** | Nourriture ; la valeur en argent ne suffit pas selon l'avis de l'école |
-| 🔵 **Shafi'ite** | Nourriture obligatoire |
-| 🟣 **Hanbalite** | Nourriture obligatoire |
-
----
-
-## 🌍 Applications Modernes
-
-| Situation | Règle Applicable |
-|-----------|------------------|
-| Donner la fidya via association caritative | ✅ Permis |
-| Payer la fidya en début de Ramadan | ✅ Permis |
-| Donner la fidya à un seul pauvre (30 jours) | 🟡 Permis chez les Malikites |
-| Convertir la fidya en repas préparés | ✅ Permis |
-| Acheter des denrées en gros pour la fidya | ✅ Permis |
-| Incapacité totale de payer (pauvreté) | La kaffara tombe |
+| 🟡 **Malikite** | 1 mudd par jour, au mudd du Prophète ﷺ (Al-Muwaṭṭa' 18, 52) |
 
 ---
 
@@ -162,11 +106,10 @@ La **fidya** est une compensation alimentaire due par celui qui ne peut pas jeû
 
 | Erreur | Correction |
 |--------|------------|
-| Croire que manger intentionnellement en Ramadan n'oblige qu'au rattrapage | 🟡 Chez les Malikites, il faut aussi la kaffara |
-| Penser qu'une seule kaffara suffit pour plusieurs jours | Chez les Malikites, 1 kaffara par jour |
-| Croire que l'ordre des 3 niveaux s'impose dans toutes les écoles | 🟡 Chez les malikites, le choix est libre (nourrir est préféré) ; les autres écoles suivent l'ordre du hadith |
+| Croire que manger intentionnellement en Ramadan n'oblige qu'au rattrapage | Le hadith rapporté par Mālik impose l'expiation à « un homme qui rompit le jeûne en Ramadan » (Al-Muwaṭṭa' 18, 30) |
+| Croire que l'ordre des 3 niveaux s'impose partout | Dans le hadith rapporté par Mālik, ils sont reliés par « ou » (Al-Muwaṭṭa' 18, 30) |
 | Confondre fidya et kaffara | Fidya = incapacité ; Kaffara = péché |
-| Donner l'argent au lieu de nourriture sans vérifier | La nourriture est préférable |
+| Donner de l'argent au lieu de nourriture | La fidya est un mudd de nourriture par jour (Al-Muwaṭṭa' 18, 52) |
 
 ---
 
@@ -174,10 +117,7 @@ La **fidya** est une compensation alimentaire due par celui qui ne peut pas jeû
 
 | Question | Réponse |
 |----------|--------|
-| Combien coûte la fidya aujourd'hui ? | Environ 5-7 € par jour (valeur d'un repas). Pour 30 jours : 150-210 € |
-| Puis-je donner la fidya à un membre de ma famille pauvre ? | Oui, tant qu'il n'est pas à votre charge |
-| J'ai rompu 3 jours par rapport intime, combien de kaffara ? | 🟡 Malikites, shafiites et hanbalites : 3 kaffara (1 par jour). Hanafites : 1 seule kaffara |
-| Je suis trop pauvre pour payer la kaffara, que faire ? | En incapacité totale, la kaffara tombe (hadith de l'homme) |
+| Je suis trop pauvre pour la kaffara, que faire ? | Dans le hadith, l'homme ne pouvait rien : le Prophète ﷺ lui donna des dattes à distribuer, puis lui permit de les manger (Al-Muwaṭṭa' 18, 30 ; al-Bukhārī 1936) |
 
 ---
 
@@ -192,23 +132,7 @@ La **fidya** est une compensation alimentaire due par celui qui ne peut pas jeû
 <details>
 <summary>📜 Voir la réponse</summary>
 
-**Analyse :**
-
-| Critère | Application |
-|---------|-------------|
-| Type de rupture | Manger intentionnellement |
-| Excuse valable | Aucune |
-| École concernée | Malikite vs autres |
-
-Chez les **Malikites** et les **Hanafites**, manger intentionnellement en Ramadan sans excuse est un péché grave qui **entraîne la kaffara**, en plus du rattrapage. Chez les Shafi'ites et les Hanbalites, seul le rapport intime entraîne la kaffara.
-
-| École | Conséquence |
-|-------|-------------|
-| 🟡 Malikite | Qada + kaffara + repentir sincère |
-| 🟢 Hanafite | Qada + kaffara |
-| 🔵 Shafi'ite / 🟣 Hanbalite | Qada + repentir sincère |
-
-> 💡 **Règle :** Chez les Malikites, Karim doit **rattraper ce jour**, accomplir la **kaffara** (de préférence nourrir soixante pauvres) et faire un **repentir sincère** (tawba).
+> 💡 **Règle :** « Un homme rompit le jeûne en Ramadan, et le Prophète ﷺ lui ordonna d'expier en affranchissant un esclave, ou en jeûnant deux mois consécutifs, ou en nourrissant soixante pauvres » (Al-Muwaṭṭa' 18, 30). Karim rattrape ce jour, accomplit l'une de ces expiations et se repent.
 
 </details>
 
@@ -216,60 +140,12 @@ Chez les **Malikites** et les **Hanafites**, manger intentionnellement en Ramada
 
 > **Situation :** Hajja Aicha, 85 ans, ne peut plus jeûner à cause de sa faiblesse extrême. Elle veut savoir comment calculer sa fidya pour 30 jours.
 
-**❓ Comment calculer la fidya en euros ?**
+**❓ Comment calculer sa fidya ?**
 
 <details>
 <summary>📜 Voir la réponse</summary>
 
-**Analyse :**
-
-| Critère | Application |
-|---------|-------------|
-| Âge | 85 ans, incapacité permanente |
-| Type d'obligation | Fidya (🟡 recommandée chez les malikites, obligatoire chez les autres écoles) |
-| Calcul | 1 mudd par jour |
-
-Pour calculer la fidya :
-1. **1 mudd** = environ 750g de nourriture de base
-2. **Valeur d'un repas** = 5-7 € selon le pays
-3. **30 jours** × 7 € = **210 €** (estimation haute)
-
-| Calcul | Montant |
-|--------|---------|
-| En nourriture | 30 × 750g = 22,5 kg de riz/blé |
-| En argent | 30 × 6-7 € = 180-210 € |
-
-> 💡 **Règle :** Hajja Aicha donne **22,5 kg de nourriture** à des pauvres, à un seul ou réparti. 🟡 Chez les malikites, la fidya se donne en nourriture ; l'équivalent en argent n'est accepté que chez les hanafites.
-
-</details>
-
-### 🔄 Cas 3 : Infractions répétées le même Ramadan
-
-> **Situation :** Omar a eu des rapports intimes avec sa femme pendant 3 jours différents de Ramadan. Il demande combien de kaffara il doit.
-
-**❓ Faut-il plusieurs kaffara pour plusieurs jours ?**
-
-<details>
-<summary>📜 Voir la réponse</summary>
-
-**Analyse :**
-
-| Critère | Application |
-|---------|-------------|
-| Type d'infraction | Rapports intimes (kaffara requise) |
-| Jours concernés | 3 jours différents |
-| École | Grande divergence |
-
-C'est une question où les écoles divergent fortement :
-
-| École | Nombre de kaffara |
-|-------|-------------------|
-| 🟡 **Malikite** | **3 kaffara** (1 par jour) |
-| 🟢 Hanafite | 1 seule kaffara |
-| 🔵 Shafi'ite | 3 kaffara (1 par jour) |
-| 🟣 Hanbalite | 3 kaffara (1 par jour, avis retenu) |
-
-> 💡 **Règle Malikite :** Omar doit **3 kaffara** + rattraper les 3 jours. Chaque kaffara = jeûner 60 jours consécutifs OU nourrir 60 pauvres.
+> 💡 **Règle :** Anas ibn Mālik, devenu trop âgé pour jeûner, donnait la fidya. Mālik ne la juge pas obligatoire ; celui qui la donne nourrit, pour chaque jour, un mudd au mudd du Prophète ﷺ (Al-Muwaṭṭa' 18, 52). Pour 30 jours : 30 mudds de nourriture.
 
 </details>
 
@@ -282,25 +158,7 @@ C'est une question où les écoles divergent fortement :
 <details>
 <summary>📜 Voir la réponse</summary>
 
-**Analyse :**
-
-| Critère | Application |
-|---------|-------------|
-| Capacité financière | Pauvre |
-| Capacité physique | Ne peut jeûner 60 jours |
-| Situation | Incapacité totale |
-
-Le hadith de l'homme qui vint au Prophète ﷺ montre la solution :
-
-| Niveau | Option | Statut de Bilal |
-|--------|--------|-----------------|
-| 1 | Affranchir un esclave | Impossible (n'existe plus) |
-| 2 | Jeûner 60 jours | Incapable (travail) |
-| 3 | Nourrir 60 pauvres | Incapable (pauvre) |
-
-Le Prophète ﷺ a donné des dattes à cet homme pour qu'il les distribue, puis quand l'homme a dit qu'il était le plus pauvre, le Prophète lui a permis de les manger.
-
-> 💡 **Règle :** En cas d'**incapacité totale**, la kaffara **tombe temporairement** mais reste une dette. Quand il en aura la capacité, il devra l'accomplir.
+> 💡 **Règle :** L'homme du hadith ne pouvait ni affranchir, ni jeûner, ni nourrir ; on apporta au Prophète ﷺ un panier de dattes, il lui dit de les donner en aumône, et quand l'homme dit que personne n'en avait plus besoin que lui, il lui dit : « Mange-les » (Al-Muwaṭṭa' 18, 30 ; al-Bukhārī 1936).
 
 </details>
 
@@ -313,27 +171,7 @@ Le Prophète ﷺ a donné des dattes à cet homme pour qu'il les distribue, puis
 <details>
 <summary>📜 Voir la réponse</summary>
 
-**Analyse :**
-
-| Critère | Application |
-|---------|-------------|
-| Délai de retard | 2 ans |
-| Raison du retard | Grossesse puis allaitement |
-| Type d'excuse | Excuse valable continue |
-
-Le retard pour **excuse valable** (maladie, grossesse, allaitement) ne génère pas de fidya additionnelle.
-
-| Situation | Conséquence |
-|-----------|-------------|
-| Retard avec excuse valable | Qada seulement |
-| Retard sans excuse (négligence) | Qada + Fidya par jour de retard |
-
-Pour Salma :
-- Grossesse puis allaitement = **excuse valable continue**
-- Donc : **15 jours de Qada seulement**
-- Pas de fidya pour le retard
-
-> 💡 **Règle :** Salma doit rattraper ses 15 jours dès que possible. Comme son excuse était valable, **pas de fidya** pour le retard. Si le retard avait été par négligence, elle devrait 15 × fidya.
+> 💡 **Règle :** Al-Qāsim ibn Muḥammad : celui qui n'a pas rattrapé avant le Ramadan suivant **alors qu'il pouvait jeûner** nourrit un pauvre d'un mudd par jour, en plus du rattrapage (Al-Muwaṭṭa' 18, 54). Salma n'a pas pu jeûner (grossesse puis allaitement, dispenses d'at-Tirmidhī 715) : elle rattrape ses 15 jours.
 
 </details>
 
@@ -350,7 +188,7 @@ Pour Salma :
 | Phase | Actions |
 |-------|--------|
 | **Kaffara** | Repentez-vous sincèrement • Distinguez kaffara (péché) et fidya (incapacité) • Planifiez le jeûne de 60 jours |
-| **Fidya** | Calculez le montant • Identifiez pauvres ou associations • Donnez en nourriture de préférence |
+| **Fidya** | Donnez un mudd de nourriture par jour (Al-Muwaṭṭa' 18, 52) |
 
 ---
 
@@ -370,14 +208,10 @@ Pour Salma :
 
 ## 📚 Sources
 
-1. **Al-Mudawwana** — Imam Malik رحمه الله
-2. **Bidayat Al-Mujtahid** — Ibn Rushd رحمه الله
-3. **Mukhtasar Khalil** — Khalil ibn Ishaq رحمه الله
-4. **Ach-Charh Al-Kabir** — Ad-Dardir رحمه الله
-5. **Al-Qawanin Al-Fiqhiyya** — Ibn Juzayy رحمه الله
-6. **Sahih Al-Bukhari** — Kitab As-Sawm
-7. **Sahih Muslim** — Kitab As-Siyam
-8. **Zad Al-Ma'ad** — Ibn Al-Qayyim رحمه الله
+1. **Al-Muwaṭṭa'** — Imam Mālik (recension de Yaḥyā)
+2. **Ṣaḥīḥ al-Bukhārī**
+3. **Ṣaḥīḥ Muslim**
+4. **Jāmi' at-Tirmidhī**
 
 ---
 

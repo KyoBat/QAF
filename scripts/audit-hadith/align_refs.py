@@ -18,7 +18,10 @@ SUR = {3: r"Aal 'Imran|Al-?\s?'?Imran|Al 'Imran|ال عمران", 7: r"Al-A'raf|
        39: r"Az-Zumar|الزمر", 37: r"As-Saffat|الصافات", 14: r"Ibrahim|ابراهيم", 50: r"Qaf|(?<![ا-ي])ق(?![ا-ي])",
        20: r"Ta-?[Hh]a|طه", 71: r"Nuh|نوح", 25.1: r"Al-Furqan", 23: r"Al-Mu'minun|المومنون", 59: r"Al-Hashr|الحشر",
        66: r"At-Tahrim|التحريم", 46: r"Al-Ahqaf|الاحقاف", 28: r"Al-Qasas|القصص", 27: r"An-Naml|النمل"}
-tok = [f"(?P<B_{k}>{a})" for k, a in BOOKS]
+# Muwaṭṭa' cité en (livre, hadith) : « Al-Muwaṭṭa' 18, 5 », « الموطأ 18، 5 », « 19, 10 et 19, 13 »
+MW_PAIR = r"\d{1,2}\s*[,،]\s*\d{1,3}"
+tok = [rf"(?P<MW>(?:Muwatta'?|الموطا)\s*{MW_PAIR}(?:\s*(?:;|؛|et|and|و)\s*{MW_PAIR})*)"]
+tok += [f"(?P<B_{k}>{a})" for k, a in BOOKS]
 tok += [f"(?P<S_{str(n).replace('.', '_')}>(?:{a})(?=\\s*:))" for n, a in SUR.items()]
 tok.append(r"(?P<SL>(?:Sourates?|Surahs?|سور)\s+\d[\d\s,،\-–]*(?:,?\s*versets?\s+\d+(?:\s*[-–]\s*\d+)?)?)")
 tok.append(r"(?P<N>(?<![\d.×#])\d{1,5}(?:\s*[-–]\s*\d{1,3})?(?!\d|\.\d))")
@@ -30,7 +33,11 @@ def refs_of_line(line):
     out, cur, last, prev = [], None, 0, False
     for m in TOK.finditer(line):
         g = m.lastgroup
-        if g.startswith('B_'):
+        if g == 'MW':
+            for bk, h in re.findall(r"(\d{1,2})\s*[,،]\s*(\d{1,3})", m.group(0)):
+                out.append(f"malik {bk}.{h}")
+            cur, prev = None, False
+        elif g.startswith('B_'):
             cur, last, prev = ('H', g[2:]), m.end(), False
         elif g.startswith('S_'):
             cur, last, prev = ('Q', int(float(g[2:].replace('_', '.')))), m.end(), False

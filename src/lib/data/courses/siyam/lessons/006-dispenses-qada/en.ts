@@ -66,127 +66,53 @@ export const content = `# 📜 الرُّخَصُ وَالقَضَاءُ — Dis
 
 | Category | Description | Evidence |
 |----------|-------------|----------|
-| The traveller | Distance ≥ 80 km | Qur'an 2:185 |
+| The traveller | On a journey | Qur'an 2:185 |
 | The temporarily ill | Hope of recovery | Qur'an 2:185 |
 | The menstruating woman | Period of menstruation | Hadith of 'Aisha |
-| The woman with postnatal bleeding | After childbirth | Consensus |
-| The pregnant woman | If she fears for herself or the child | At-Tirmidhī 715 |
-| The nursing woman | If she fears for herself or the child (🟡 + fidya among the Malikis) | At-Tirmidhī 715 |
+| The pregnant woman | If she fears for her child and fasting becomes hard for her | At-Tirmidhī 715; Ibn 'Umar and the scholars cited by Mālik (Al-Muwaṭṭa' 18, 53) |
+| The nursing woman | Exempted from fasting | At-Tirmidhī 715 |
 
 #### Dispensation with Fidya only (without Qada)
 
 | Category | Status |
 |----------|--------|
-| The very old person | Permanently unable to fast |
-| The chronically ill | Without hope of recovery |
+| The person too old to fast | Anas ibn Mālik, when he grew old, used to pay the fidya (Al-Muwaṭṭa' 18, 52) |
 
-> 🟡 Among the Malikis, this fidya is **recommended**; it is obligatory among the Hanafis, the Shafi'is and the Hanbalis.
+> 🟡 Mālik: "I do not consider it obligatory", and he preferred that it be given; whoever gives it feeds one mudd per day, using the mudd of the Prophet ﷺ (Al-Muwaṭṭa' 18, 52).
 
 ### Travel (As-Safar)
 
-| Condition | Maliki School 🟡 |
-|-----------|------------------|
-| Minimum distance | 4 burud (≈ 81 km) |
-| Type of journey | Must be lawful |
-| Intention of stay | Less than 4 days |
-
-**Best option:**
-
-| Position 🟡 | View |
-|-------------|------|
-| Maliki | Fasting is preferable if there is no hardship |
-
-### Illness (Al-Marad)
-
-**Types of illness that exempt:**
-1. Illness aggravated by fasting
-2. Illness whose recovery is delayed by fasting
-3. Illness causing unbearable hardship
+| Question | Source |
+|----------|--------|
+| The choice | "If you want, fast, and if you want, break the fast" (Al-Muwaṭṭa' 18, 26; Muslim 1121) |
+| The distance | Four burud: the distance at which Mālik preferred to shorten the prayer (Al-Muwaṭṭa' 9, 17) |
+| The departure | Mālik: someone who intends to travel and is still at home when dawn breaks fasts that day (Al-Muwaṭṭa' 18, 29) |
 
 ### Women's States
 
 | State | Rule |
 |-------|------|
-| Menstruation | ❌ Forbidden to fast + Qada obligatory |
-| Postnatal bleeding | ❌ Forbidden to fast + Qada obligatory |
-| Pregnancy/nursing | Dispensation possible + Qada |
+| Menstruation | ❌ Forbidden to fast + Qada (Muslim 335) |
+| Pregnancy/nursing | Dispensation (at-Tirmidhī 715) |
 
-**Maliki position 🟡:** the pregnant woman owes only the Qada; the nursing woman owes the Qada and the fidya (feeding a poor person per day).
+**Maliki position 🟡:** the scholars cited by Mālik require the pregnant woman to make up the days, her pregnancy being treated as an illness (Al-Muwaṭṭa' 18, 53).
 
 ### How to Make Up (Qada)
 
 | Aspect | Rule 🟡 |
 |--------|---------|
-| Deadline | Before the following Ramadan |
-| Consecutiveness | Not obligatory (recommended) |
-| Intention | From the night before |
-| Priority | Before voluntary fasting |
-
-**Delay without excuse:**
-
-| Situation | Consequence 🟡 |
-|-----------|----------------|
-| Delay without excuse until the following Ramadan | Qada + Fidya |
-| Delay with a valid excuse | Qada only |
-
----
-
-## ⚖️ Views of the Schools
-
-### The best choice for the traveller
-
-| School | Position |
-|--------|----------|
-| 🟢 **Hanafi** | Fasting is preferable |
-| 🟡 **Maliki** | Fasting is preferable if there is no hardship |
-| 🔵 **Shafi'i** | Fasting is preferable if there is no harm |
-| 🟣 **Hanbali** | Breaking the fast is preferable (ease) |
-
-### Fidya for the pregnant/nursing woman
-
-| School | Position |
-|--------|----------|
-| 🟢 **Hanafi** | Qada only |
-| 🟡 **Maliki** | Pregnant: Qada only; nursing: Qada + Fidya |
-| 🔵 **Shafi'i** | Qada + Fidya if she broke the fast for the child |
-| 🟣 **Hanbali** | Qada + Fidya if she broke the fast for the child |
-
-### Fasting by a relative after death
-
-| School | Position |
-|--------|----------|
-| 🟢 **Hanafi** | No fasting on his behalf; fidya if he bequeathed it |
-| 🟡 **Maliki** | No fasting on his behalf; fidya if he bequeathed it |
-| 🔵 **Shafi'i** | The guardian may fast on his behalf, or feed a poor person per day |
-| 🟣 **Hanbali** | Ramadan: feed a poor person per day; the guardian fasts the vowed days |
-
-> Hadith: "Whoever dies owing days of fasting, his relative fasts on his behalf" (al-Bukhārī 1952, Muslim 1147). The Hanafis and the Malikis interpret it differently and do not have anyone fast for another.
-
----
-
-## 🌍 Modern Applications
-
-| Contemporary Situation | Applicable Rule |
-|------------------------|-----------------|
-| Air travel (over 80 km) | May choose to break the fast and make it up |
-| High-speed train, same destination, back in the evening | Considered a journey |
-| Insulin-dependent diabetic | Consult a doctor, fidya if permanently incapable |
-| Exhausting manual worker | No dispensation, must fast |
-| Regular dialysis | Fidya if permanently incapable |
-| High-risk pregnancy | May break the fast and make it up |
-| Prolonged nursing | Qada to be done after weaning |
-
----
+| Deadline | ʿĀʾisha used to make up her days until Sha'bān (Al-Muwaṭṭa', Book of Fasting; al-Bukhārī 1950) |
+| Consecutiveness | Mālik: making up separately suffices; consecutively is preferable (Al-Muwaṭṭa' 18, 49) |
+| Intention | Before dawn (Al-Muwaṭṭa' 18, 5) |
+| Delay without excuse until the following Ramadan | Feed a poor person one mudd per day, in addition to the make-up (al-Qāsim ibn Muḥammad, Al-Muwaṭṭa' 18, 54) |
 
 ## ⚠️ Common Mistakes
 
 | Mistake | Correction |
 |---------|------------|
-| Believing the traveller must break the fast | He has the choice |
-| Thinking the pregnant woman must pay a fidya | No fidya for her among the Malikis (but yes for the nursing woman) |
-| Waiting until the last moment to make up | Make up regularly after Ramadan |
-| Forgetting the fidya for delay without excuse | Qada + Fidya obligatory |
-| Believing a tired fasting person may break the fast | Tiredness is not an excuse |
+| Believing the traveller must break the fast | He has the choice (Al-Muwaṭṭa' 18, 26) |
+| Thinking the pregnant woman owes only a fidya | The scholars cited by Mālik require her to make up the days (Al-Muwaṭṭa' 18, 53) |
+| Forgetting the fidya for delay without excuse | Qada + one mudd per day (Al-Muwaṭṭa' 18, 54) |
 
 ---
 
@@ -194,10 +120,10 @@ export const content = `# 📜 الرُّخَصُ وَالقَضَاءُ — Dis
 
 | Question | Answer |
 |----------|--------|
-| I am travelling for 3 days, can I break the fast every day? | Yes, the traveller may break the fast every day. Malikis: fasting preferable if there is no hardship |
-| I am 7 months pregnant, must I fast? | If you fear for health (yours or the baby's), you may break the fast and make it up later |
-| I am 80 and can no longer fast, what should I do? | Fidya: feed a poor person per day (one mudd of staple food). 🟡 Recommended among the Malikis, obligatory in the other schools |
-| I forgot to make up before the following Ramadan, what should I do? | Qada after this Ramadan + a fidya per day for the unjustified delay |
+| I am travelling for 3 days, can I break the fast every day? | Yes, the traveller has the choice (Al-Muwaṭṭa' 18, 26); if he is still at home at dawn on the day he leaves, he fasts that day (18, 29) |
+| I am 7 months pregnant, must I fast? | If you fear for your child and fasting is hard for you, you break the fast (Ibn 'Umar, Al-Muwaṭṭa' 18, 53) and make it up later |
+| I am 80 and can no longer fast, what should I do? | Like Anas ibn Mālik, give one mudd per day; Mālik did not consider it obligatory (Al-Muwaṭṭa' 18, 52) |
+| I let the following Ramadan come without making up, what should I do? | Make up, and feed a poor person one mudd per day if you were able to fast (Al-Muwaṭṭa' 18, 54) |
 
 ---
 
@@ -212,17 +138,7 @@ export const content = `# 📜 الرُّخَصُ وَالقَضَاءُ — Dis
 <details>
 <summary>📜 See the answer</summary>
 
-**Analysis:**
-
-| Criterion | Application |
-|-----------|-------------|
-| Founded fear | Medical consultation necessary |
-| Medical opinion | The doctor says it is possible |
-| Uncertainty | Worry alone is not enough |
-
-The dispensation is granted in case of **real fear** for the health of the mother or the baby, not merely as a precaution. If the doctor confirms that fasting is possible, she must fast.
-
-> 💡 **Rule:** Among the Malikis, if she breaks the fast out of justified fear, she owes only the **Qada**, without additional fidya.
+> 💡 **Rule:** Ibn 'Umar was asked about a pregnant woman who fears for her child and for whom fasting becomes hard: she breaks the fast (Al-Muwaṭṭa' 18, 53). The dispensation therefore assumes fear and hardship; the scholars cited by Mālik then require her to make up the days.
 
 </details>
 
@@ -235,78 +151,7 @@ The dispensation is granted in case of **real fear** for the health of the mothe
 <details>
 <summary>📜 See the answer</summary>
 
-**Analysis:**
-
-| Criterion | Application |
-|-----------|-------------|
-| Exclusive breastfeeding | The baby depends entirely on breast milk |
-| Decrease in milk | Observable effect |
-| Impact on the child | Crying, hunger of the infant |
-
-The nursing woman may break the fast if she fears for herself or for her child. A decrease in milk affecting the infant is a legitimate fear.
-
-> 💡 **Rule:** She breaks the fast and **makes it up later**. Among the Malikis, the nursing woman also gives the **fidya**: feeding a poor person for each day broken.
-
-</details>
-
-### 💉 Case 3: The diabetic on insulin
-
-> **Situation:** Ahmed, 55, is a type 2 diabetic on insulin. He must inject insulin and monitor his blood sugar several times a day. He still wishes to fast.
-
-**❓ When does diabetes become a valid excuse?**
-
-<details>
-<summary>📜 See the answer</summary>
-
-**Analysis:**
-
-| Criterion | Application |
-|-----------|-------------|
-| Type of diabetes | Type 2 on insulin = moderate to high risk |
-| Medical risk | Hypoglycaemia, imbalance |
-| Medical opinion | Indispensable |
-
-Diabetes becomes a valid excuse when:
-1. The doctor formally advises against fasting
-2. Past experience shows complications
-3. There is a risk to life or of permanent harm
-
-| Situation | Status |
-|-----------|--------|
-| Balanced diabetes without risk | Must fast |
-| Diabetes with moderate risk | May break the fast + Qada |
-| Uncontrollable diabetes | Permanent fidya |
-
-> 💡 **Rule:** **Medical consultation** is obligatory. The insulin injection **does not invalidate** the fast.
-
-</details>
-
-### 📚 Case 4: Exam period and mental exhaustion
-
-> **Situation:** Youssef is a medical student. His final exams fall during Ramadan. He says fasting prevents him from concentrating and he risks failing his year.
-
-**❓ Are exams an excuse to break the fast?**
-
-<details>
-<summary>📜 See the answer</summary>
-
-**Analysis:**
-
-| Criterion | Application |
-|-----------|-------------|
-| Mental difficulty | Not recognised as an excuse |
-| Fatigue/concentration | Not an illness |
-| Academic stakes | Do not justify breaking the fast |
-
-Intellectual difficulty and mental fatigue **are not valid excuses** for breaking the fast. Millions of Muslims study and sit exams during Ramadan.
-
-| Valid excuse | Invalid excuse |
-|--------------|----------------|
-| Physical illness | Mental fatigue |
-| Travel | Exams |
-| Pregnancy/nursing | Intellectual work |
-
-> 💡 **Rule:** Youssef must fast and **adapt his rhythm**: revise after Fajr, eat well at Suhur and Iftar.
+> 💡 **Rule:** "Allah has relieved … the nursing woman of fasting" (at-Tirmidhī 715). Fatima breaks the fast and makes it up later: ﴿ فَعِدَّةٌ مِّنْ أَيَّامٍ أُخَرَ ﴾ (Al-Baqara: 185).
 
 </details>
 
@@ -319,23 +164,7 @@ Intellectual difficulty and mental fatigue **are not valid excuses** for breakin
 <details>
 <summary>📜 See the answer</summary>
 
-**Analysis:**
-
-| Criterion | Application |
-|-----------|-------------|
-| Legal deadline | Before the following Ramadan |
-| Remaining days | 2 weeks = 14 days |
-| Days to make up | 10 days |
-
-Maryam can still make up 10 days in 14 days. She must start immediately.
-
-| Situation | Consequence |
-|-----------|-------------|
-| Make-up before Ramadan | Qada only |
-| Delay without excuse | Qada + Fidya per day |
-| Delay with excuse (continuous illness) | Qada only |
-
-> 💡 **Rule:** If she does not make up in time without a valid excuse, she will have to do the **Qada after this Ramadan** + pay the **Fidya** (feed 1 poor person per day of delay).
+> 💡 **Rule:** ʿĀʾisha sometimes made up her days until Sha'bān (al-Bukhārī 1950): Maryam can still make up before Ramadan. If she lets the following Ramadan come although she could fast, she makes up and feeds a poor person one mudd per day (al-Qāsim ibn Muḥammad, Al-Muwaṭṭa' 18, 54).
 
 </details>
 
@@ -371,14 +200,10 @@ Maryam can still make up 10 days in 14 days. She must start immediately.
 
 ## 📚 Sources
 
-1. **Al-Mudawwana** — Imam Malik رحمه الله
-2. **Al-Muqaddimât Al-Mumahhadât** — Ibn Rushd Al-Jadd رحمه الله
-3. **Mukhtasar Khalil** — Khalil ibn Ishaq رحمه الله
-4. **Ash-Sharh Al-Kabir** — Ad-Dardir رحمه الله
-5. **Al-Qawanin Al-Fiqhiyya** — Ibn Juzayy رحمه الله
-6. **Sahih Al-Bukhari** — Kitab As-Sawm
-7. **Sahih Muslim** — Kitab As-Siyam
-8. **Bidayat Al-Mujtahid** — Ibn Rushd رحمه الله
+1. **Al-Muwaṭṭa'** — Imam Mālik (recension of Yaḥyā)
+2. **Ṣaḥīḥ al-Bukhārī**
+3. **Ṣaḥīḥ Muslim**
+4. **Jāmi' at-Tirmidhī**
 
 ---
 

@@ -54,6 +54,11 @@ for k, texts in KNOWN.items():
         TEXT[k] += '|' + norm(t).replace(' ', '')
 
 
+# Muwaṭṭa' : numérotation (livre, hadith) ; on vérifie seulement que le texte s'y trouve
+MUW = '|'.join(norm(h['text']).replace(' ', '') for h in load('ara-malik'))
+CITES_MUW = re.compile(r"Muwa[ṭt]+a|الموطأ")
+
+
 def where(seg):
     seg = seg.replace(' ', '')
     return {k for k, t in TEXT.items() if seg in t}
@@ -82,6 +87,8 @@ def check(path, show_all):
                 if not hits:
                     continue
                 matched |= hits & refs
+                if not (hits & refs) and CITES_MUW.search(body) and seg.replace(' ', '') in MUW:
+                    break  # texte du Muwaṭṭa', cité comme tel dans la section
                 if not (hits & refs) and len(seg.split()) >= 5:
                     found = ', '.join(f"{NAMES[b]} {n}" for b, n in sorted(hits)[:5])
                     cited = ', '.join(f"{NAMES[b]} {n}" for b, n in sorted(refs))

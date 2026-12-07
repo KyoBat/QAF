@@ -70,13 +70,11 @@ The **intention** is the heart's resolve to perform the fast for Allah تعال�
 
 | Type of Fast | Time of the Intention |
 |--------------|-----------------------|
-| Ramadan | Obligatorily at night, before Fajr |
+| Ramadan | At night, before Fajr: "Only someone who resolves to fast before dawn fasts" (Ibn 'Umar, Al-Muwaṭṭa' 18, 5) |
 | Obligatory fast (vow, expiation) | Obligatorily at night, before Fajr |
-| Voluntary fast | 🟡 Malikis: at night, before Fajr; the other schools accept it during the day |
 
 **Important rules:**
 - The intention is made **in the heart**, not on the tongue
-- ❌ Saying "Nawaytu an aṣūma ghadan..." is not a sunna
 - ✅ Having firm resolve in one's heart is enough
 
 #### Pillar 2: Abstention (الإمساك)
@@ -85,7 +83,7 @@ Abstaining from **what breaks the fast** from dawn until sunset.
 
 | الفجر الكاذب (False dawn) | الفجر الصادق (True dawn) |
 |---------------------------|--------------------------|
-| Vertical light then darkness | Horizontal light that spreads |
+| Vertical light, "the column of dawn": it does not count (Muslim 1094) | Light that spreads across the horizon (Muslim 1094) |
 | Eating still allowed | Start of the abstention |
 | Fajr prayer not valid | Fajr prayer valid |
 
@@ -94,55 +92,9 @@ Abstaining from **what breaks the fast** from dawn until sunset.
 | Condition | Description |
 |-----------|-------------|
 | **Islam** | The fast is only valid from a Muslim |
-| **Discernment** | Capacity to understand (generally 7 years) |
-| **Absence of menstruation/postnatal bleeding** | The woman must be pure |
-| **The appropriate time** | Avoiding the forbidden days ('Eid, Tashriq) |
-
----
-
-## ⚖️ Views of the Schools
-
-### Renewing the intention for Ramadan
-
-| School | Position |
-|--------|----------|
-| 🟢 **Hanafi** | One intention for each day |
-| 🟡 **Maliki** | A single intention at the start of the month suffices (**الراجح**) |
-| 🔵 **Shafi'i** | Renew the intention every night |
-| 🟣 **Hanbali** | Renew the intention every night |
-
-### The intention for the voluntary fast
-
-| School | Position |
-|--------|----------|
-| 🟢 **Hanafi** | Possible during the day before Zawâl |
-| 🟡 **Maliki** | Before dawn like the obligatory fast (stricter) |
-| 🔵 **Shafi'i** | Possible during the day before Zawâl |
-| 🟣 **Hanbali** | Possible during the day, even after Zawâl (adopted view) |
-
-### Waking up in a state of Janaba
-
-| School | Position |
-|--------|----------|
-| 🟢 **Hanafi** | Fast valid, perform ghusl promptly |
-| 🟡 **Maliki** | Fast valid, perform ghusl promptly |
-| 🔵 **Shafi'i** | Fast valid, perform ghusl promptly |
-| 🟣 **Hanbali** | Fast valid, perform ghusl promptly |
-
-**Unanimity**: 'Aisha and Umm Salama رضي الله عنهما reported that the Prophet ﷺ would sometimes wake up in a state of janaba, then perform ghusl and fast. [Al-Bukhari (1925)]
-
----
-
-## 🌍 Modern Applications
-
-| Contemporary Situation | Applicable Rule |
-|------------------------|-----------------|
-| Using a calendar with prayer times | Allowed, considered a reliable indicator |
-| Relying on the adhan on radio/TV | Allowed if the source is reliable |
-| Eating during the adhan | Forbidden from the start of the Fajr adhan |
-| Night worker sleeping during the day | The intention before sleeping suffices |
-| Traveller crossing several time zones | Follows the local time where he is |
-| Countries with very long days | Local times as long as day and night are distinguishable; whoever cannot bear it breaks the fast and makes it up |
+| **Discernment** | Capacity to understand; the Companions made their children fast (al-Bukhārī 1960) |
+| **Absence of menstruation** | The menstruating woman does not fast and makes up (Muslim 335) |
+| **The appropriate time** | No fasting on the day of Fitr nor the day of Adha (Al-Muwaṭṭa' 18, 38) |
 
 ---
 
@@ -150,12 +102,9 @@ Abstaining from **what breaks the fast** from dawn until sunset.
 
 | Mistake | Correction |
 |---------|------------|
-| Saying the intention aloud | The intention is in the heart only |
-| Thinking that waking up in janaba breaks the fast | The fast is valid; perform ghusl afterwards |
-| Continuing to eat after the adhan | Stop from the start of the adhan |
-| Waiting for darkness to break the fast | Break it as soon as the sun disappears |
-| Believing that swallowing saliva breaks the fast | Saliva does not break the fast |
-| Renewing the intention every day (Maliki) | A single intention suffices for all of Ramadan |
+| Thinking that waking up in janaba breaks the fast | The Prophet ﷺ would get up in a state of janaba, perform ghusl and fast (al-Bukhārī 1925, Al-Muwaṭṭa' 18, 10) |
+| Continuing to eat after dawn | Stop when dawn becomes distinct: ﴿ حَتَّىٰ يَتَبَيَّنَ لَكُمُ الْخَيْطُ الْأَبْيَضُ ﴾ (Al-Baqara: 187) |
+| Waiting for darkness to break the fast | Break it as soon as the sun disappears (al-Bukhārī 1957) |
 
 ---
 
@@ -163,10 +112,8 @@ Abstaining from **what breaks the fast** from dawn until sunset.
 
 | Question | Answer |
 |----------|--------|
-| What if I forget the intention before Fajr? | 🟡 Malikis: the intention made at the start of the month covers all of Ramadan. Without any intention, the fast is not valid: abstain out of respect and make up that day |
-| Does the intention to break the fast, without any act, invalidate it? | 🟡 Malikis: the preponderant view is that a firm intention invalidates the fast |
 | May I fast the day of doubt (30 Sha'bān) in case it is Ramadan? | No: "None of you should precede Ramadan by fasting a day or two, except a man who has a habit of fasting that day" (al-Bukhārī 1914, Muslim 1082) |
-| Is the fast of an 8-year-old child valid? | Yes, because he has discernment. Valid but not obligatory |
+| Is the fast of an 8-year-old child valid? | Yes: the Companions made their children fast (al-Bukhārī 1960). It is only obligatory after puberty (at-Tirmidhī 1423) |
 
 ---
 
@@ -181,40 +128,7 @@ Abstaining from **what breaks the fast** from dawn until sunset.
 <details>
 <summary>📜 See the answer</summary>
 
-**Analysis:**
-
-| Criterion | Application |
-|-----------|-------------|
-| Required intention | Obligatory before Fajr for Ramadan |
-| Absence of intention | The obligatory fast is not valid |
-| What to do | Abstain out of respect, but make up the day |
-| Maliki exception | One intention at the start of Ramadan suffices for the whole month |
-
-> 💡 **Rule:** Among the Malikis, if Amina made an intention at the start of Ramadan, it covers the whole month. Otherwise, she abstains that day out of respect but must make it up after Ramadan.
-
-</details>
-
----
-
-### ⏰ Case 2: Eating suhur after Fajr (clock error)
-
-> **Situation:** Omar checks his phone, which shows 4:30, and calmly eats his suhur. A few minutes later he discovers his phone was 20 minutes off — Fajr was actually at 4:25.
-
-**❓ Is his fast that day valid?**
-
-<details>
-<summary>📜 See the answer</summary>
-
-**Analysis:**
-
-| Criterion | Application |
-|-----------|-------------|
-| Eating after Fajr | Normally breaks the fast |
-| Ignorance/error | Scholars differ |
-| Maliki view | Make-up obligatory, without expiation or sin |
-| Cautious position | Make up the day as a precaution |
-
-> 💡 **Rule:** Among the Malikis, Omar must make up the day, because he ate after the time of abstention had begun. He has neither sin nor expiation, because the error was sincere.
+> 💡 **Rule:** "Only someone who resolves to fast before dawn fasts" (Ibn 'Umar, Al-Muwaṭṭa' 18, 5; ʿĀʾisha and Ḥafṣa likewise, 18, 6). Without an intention before dawn, that day does not count: Amina makes it up after Ramadan (﴿ فَعِدَّةٌ مِّنْ أَيَّامٍ أُخَرَ ﴾, Al-Baqara: 185).
 
 </details>
 
@@ -229,64 +143,7 @@ Abstaining from **what breaks the fast** from dawn until sunset.
 <details>
 <summary>📜 See the answer</summary>
 
-**Analysis:**
-
-| Criterion | Application |
-|-----------|-------------|
-| Breaking before Maghrib | Invalidates the fast |
-| Technical error | She sincerely thought it was time |
-| Consequence | Make-up obligatory (Qada) |
-| Kaffara | No kaffara, since there was no intention to violate the fast |
-
-> 💡 **Rule:** Khadija must make up the day. Even though the error was involuntary, she broke the fast before the real time. Advice: always check with a second source and wait a few minutes as a margin.
-
-</details>
-
----
-
-### 🔄 Case 4: Changing the intention during the day
-
-> **Situation:** Youssef starts his day with the intention of fasting a make-up day (Qada). At noon, he learns it is the day of 'Arafat and wants to change his intention to the voluntary fast of 'Arafat.
-
-**❓ Can he change his intention during the day?**
-
-<details>
-<summary>📜 See the answer</summary>
-
-**Analysis:**
-
-| Criterion | Application |
-|-----------|-------------|
-| Initial intention | Qada (obligatory) |
-| Switching to Nafl | No: the intention of an obligatory fast is fixed from dawn |
-| The reverse | A voluntary fast does not become obligatory during the day: the obligatory fast requires the intention before dawn |
-| This day | Complete it as Qada |
-
-> 💡 **Rule:** The intention of an obligatory fast is fixed before dawn and does not change during the day. Youssef completes his Qada; the fast of 'Arafat is done with its own intention, formed the night before.
-
-</details>
-
----
-
-### 😴 Case 5: Sleeping through the whole fasting day
-
-> **Situation:** Tariq, exhausted by his night work, sleeps from Fajr until Maghrib without waking up once. He has neither eaten nor drunk.
-
-**❓ Is his fast valid even though he was unconscious the whole time?**
-
-<details>
-<summary>📜 See the answer</summary>
-
-**Analysis:**
-
-| Criterion | Application |
-|-----------|-------------|
-| Prior intention | If he made it before sleeping, it counts |
-| Sleep | Does not break the fast |
-| Abstention | Achieved (nothing eaten or drunk) |
-| Validity | The fast is valid |
-
-> 💡 **Rule:** Sleep does not break the fast. If Tariq made the intention to fast before falling asleep (even at the start of Ramadan for the Malikis), his fast is valid. However, he misses the spiritual dimension and the acts of worship of the day.
+> 💡 **Rule:** 'Umar once broke the fast on a cloudy day, thinking the sun had set; he was told that the sun had come out again, and he said: "That's an easy matter, we made our effort." Mālik explains: one fasts another day in its place (Al-Muwaṭṭa' 18, 45). Khadija therefore makes up the day, without sin.
 
 </details>
 
@@ -302,9 +159,9 @@ Abstaining from **what breaks the fast** from dawn until sunset.
 
 | Phase | Actions |
 |-------|---------|
-| **Preparation** | Make the intention from the first night • Check the Fajr and Maghrib times |
-| **Suhur** | Delay it until close to Fajr • Avoid saying the intention aloud |
-| **Iftar** | Hasten it as soon as the sun sets |
+| **Preparation** | Resolve to fast before dawn (Al-Muwaṭṭa' 18, 5) • Check the Fajr and Maghrib times |
+| **Suhur** | Delay it: between suhur and the prayer, the time to recite fifty verses (al-Bukhārī 1921) |
+| **Iftar** | Hasten it as soon as the sun sets (al-Bukhārī 1957) |
 
 ---
 
@@ -320,20 +177,16 @@ Abstaining from **what breaks the fast** from dawn until sunset.
 
 *"Our Lord, accept [this] from us. Indeed You are the Hearing, the Knowing."* [Al-Baqara: 127]
 
-*The intention is formed in the heart: no formula of intention is to be pronounced. No formula specific to breaking the fast has an undisputed chain: one says Bismillāh, as before any meal.*
-
 ---
 
 ## 📚 Sources
 
-1. **Al-Mudawwana** — Imam Malik رحمه الله
-2. **Al-Muqaddimât Al-Mumahhadât** — Ibn Rushd Al-Jadd رحمه الله
-3. **Mukhtasar Khalil** — Khalil ibn Ishaq رحمه الله
-4. **Ash-Sharh As-Saghir** — Ad-Dardir رحمه الله
-5. **Al-Qawanin Al-Fiqhiyya** — Ibn Juzayy رحمه الله
-6. **Sahih Al-Bukhari** — Kitab As-Sawm
-7. **Sahih Muslim** — Kitab As-Siyam
-8. **Kifayat At-Talib Ar-Rabbani** — Abu Al-Hassan Al-Maliki رحمه الله
+1. **Al-Muwaṭṭa'** — Imam Mālik (recension of Yaḥyā)
+2. **Ṣaḥīḥ al-Bukhārī**
+3. **Ṣaḥīḥ Muslim**
+4. **Sunan Abī Dāwūd**
+5. **Jāmi' at-Tirmidhī**
+6. **Sunan an-Nasā'ī**
 
 ---
 

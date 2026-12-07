@@ -64,7 +64,7 @@ Le jeûne n'est obligatoire que pour le **musulman**. Le non-musulman n'est pas 
 |-----------|--------|
 | Pendant sa mécréance | Non tenu de jeûner |
 | Après sa conversion | Tenu de jeûner dès l'entrée en Islam |
-| Rattrapage des jours avant conversion | Non requis |
+| Rattrapage des jours avant conversion | Non requis ; Mālik préfère qu'il rattrape le jour de sa conversion (Al-Muwaṭṭa' 18, 50) |
 
 #### 2. La Puberté (البلوغ)
 
@@ -75,10 +75,8 @@ La **puberté** marque l'entrée dans la responsabilité légale (التكليف
 | Pour les garçons | Pour les filles |
 |------------------|-----------------|
 | Éjaculation (الاحتلام) | Menstruation (الحيض) |
-| Apparition des poils pubiens | Apparition des poils pubiens |
-| Atteindre 15 ans lunaires (🟡 18 ans chez les malikites) | Atteindre 15 ans lunaires (🟡 18 ans chez les malikites) |
 
-🟡 **Position Malikite** : L'enfant n'est pas tenu de jeûner, mais il est recommandé de l'habituer progressivement dès qu'il en est capable physiquement.
+Avant la puberté, l'enfant n'est pas tenu de jeûner ; les Compagnons faisaient pourtant jeûner leurs enfants le jour de 'Āshūrā' (al-Bukhārī 1960).
 
 #### 3. La Raison (العقل)
 
@@ -86,9 +84,8 @@ La **raison** est la faculté de distinguer le bien du mal et de comprendre les 
 
 | Personne | Statut du jeûne |
 |----------|-----------------|
-| Le fou permanent | Pas d'obligation, pas de rattrapage |
+| Celui qui a perdu la raison | Pas d'obligation tant qu'il ne l'a pas recouvrée (at-Tirmidhī 1423) |
 | Le fou intermittent | Obligatoire pendant ses moments de lucidité |
-| La personne inconsciente | Jeûne non valide pendant l'inconscience ; rattrapage ensuite (majorité) |
 
 #### 4. La Capacité (القدرة)
 
@@ -98,20 +95,17 @@ La **capacité** signifie être physiquement et mentalement apte à supporter le
 |-----------|--------|
 | Le malade | Dispense + rattrapage |
 | Le voyageur | Dispense + rattrapage |
-| La femme enceinte/allaitante | Dispense + rattrapage (🟡 + fidya pour celle qui allaite chez les malikites) |
-| Le vieillard incapable | Dispense + fidya (🟡 recommandée chez les malikites) |
-| Le malade chronique | Dispense + fidya |
+| La femme enceinte/allaitante | Dispense (at-Tirmidhī 715) ; rattrapage pour la femme enceinte selon les savants cités par Mālik (Al-Muwaṭṭa' 18, 53) |
+| Le vieillard incapable | Dispense ; fidya d'un mudd par jour, que Mālik ne juge pas obligatoire (Al-Muwaṭṭa' 18, 52) |
 
-**La Fidya** : Un mudd (≈ 750g) de nourriture de base par jour manqué.
+**La Fidya** : un mudd de nourriture par jour, au mudd du Prophète ﷺ (Al-Muwaṭṭa' 18, 52).
 
 #### 5. La Résidence (الإقامة)
 
-Le voyageur a le choix entre jeûner ou rompre :
+Le voyageur a le choix entre jeûner ou rompre : « Si tu veux, jeûne, et si tu veux, romps le jeûne » (Al-Muwaṭṭa' 18, 26 ; Muslim 1121).
 
 🟡 **Position Malikite** :
-- Distance minimale : ≈ 80 km (4 burud)
-- Jeûner est préférable si pas de difficulté
-- Voyage doit être licite
+- Distance : quatre burud, la distance où Mālik préférait raccourcir la prière (Al-Muwaṭṭa' 9, 17)
 
 #### 6. L'Absence d'Empêchements (عدم الموانع)
 
@@ -119,43 +113,7 @@ Le voyageur a le choix entre jeûner ou rompre :
 
 | État | Statut |
 |------|--------|
-| Les menstrues (الحيض) | Interdit de jeûner + rattrapage obligatoire |
-| Les lochies (النفاس) | Interdit de jeûner + rattrapage obligatoire |
-
----
-
-## ⚖️ Points de vue des Écoles
-
-### L'habituation de l'enfant au jeûne
-
-| École | Position |
-|-------|----------|
-| 🟢 **Hanafite** | Recommandé à partir de 7 ans |
-| 🟡 **Malikite** | Recommandé dès la capacité physique |
-| 🔵 **Shafi'ite** | Obligation pour les parents d'entraîner l'enfant capable |
-| 🟣 **Hanbalite** | Recommandé à partir de 10 ans, plus insistant |
-
-### Le meilleur choix pour le voyageur
-
-| École | Position |
-|-------|----------|
-| 🟢 **Hanafite** | Jeûner est préférable |
-| 🟡 **Malikite** | Jeûner est préférable si pas de difficulté |
-| 🔵 **Shafi'ite** | Jeûner est préférable si pas de difficulté |
-| 🟣 **Hanbalite** | Ne pas jeûner est préférable (facilité) |
-
----
-
-## 🌍 Applications Modernes
-
-| Situation Contemporaine | Règle Applicable |
-|------------------------|------------------|
-| Travailleur en horaires décalés | Jeûne obligatoire s'il en est capable |
-| Voyage en avion (+ de 80 km) | Peut choisir de rompre et rattraper |
-| Diabétique insulino-dépendant | Consulter un médecin, fidya si incapacité permanente |
-| Sportif professionnel | Jeûne obligatoire sauf danger réel pour la santé |
-| Femme sous contraceptif sans menstrues | Jeûne obligatoire normalement |
-| Étudiant en période d'examens | Jeûne obligatoire (pas de dispense) |
+| Les menstrues (الحيض) | Interdit de jeûner + rattrapage : « on nous ordonnait de rattraper le jeûne » (Muslim 335) |
 
 ---
 
@@ -164,10 +122,10 @@ Le voyageur a le choix entre jeûner ou rompre :
 | Erreur | Correction |
 |--------|------------|
 | Croire que l'enfant doit jeûner obligatoirement | Non, c'est recommandé pour l'habituation |
-| Penser que le voyageur doit obligatoirement rompre | Il a le choix, jeûner est même préférable chez les Malikites |
+| Penser que le voyageur doit obligatoirement rompre | Il a le choix (Al-Muwaṭṭa' 18, 26) |
 | Croire que la femme en menstrues peut jeûner si elle le souhaite | Interdit catégoriquement |
-| Ignorer la fidya pour le vieillard incapable | Obligatoire pour la majorité ; 🟡 recommandée chez les malikites |
-| Convertir la fidya en argent sans acheter de nourriture | Préférable de donner de la nourriture directement |
+| Croire que la fidya du vieillard est obligatoire chez Mālik | Mālik ne la juge pas obligatoire, mais la recommande (Al-Muwaṭṭa' 18, 52) |
+| Convertir la fidya en argent sans acheter de nourriture | On donne un mudd de nourriture par jour (Al-Muwaṭṭa' 18, 52) |
 
 ---
 
@@ -176,9 +134,8 @@ Le voyageur a le choix entre jeûner ou rompre :
 | Question | Réponse |
 |----------|---------|
 | Un enfant de 12 ans qui jeûne, son jeûne est-il valide ? | Oui, valide et récompensé, mais non obligatoire avant la puberté |
-| Une personne se convertit le 15 Ramadan, doit-elle rattraper les jours précédents ? | Non, l'Islam efface ce qui l'a précédé. Elle jeûne à partir du jour de sa conversion |
-| Le voyageur qui rompt doit-il se cacher pour manger ? | Non obligé, mais préférable par respect pour les jeûneurs |
-| La femme enceinte qui rompt par crainte pour son bébé, doit-elle payer une fidya ? | 🟡 Chez les Malikites, non. Rattrapage seul, sans fidya |
+| Une personne se convertit le 15 Ramadan, doit-elle rattraper les jours précédents ? | Non : « l'Islam efface ce qui l'a précédé » (Muslim 121). Elle jeûne à partir de ce jour ; Mālik préfère qu'elle rattrape le jour de sa conversion (Al-Muwaṭṭa' 18, 50) |
+| La femme enceinte qui rompt par crainte pour son bébé doit-elle payer une fidya ? | Mālik rapporte que les savants lui demandent le rattrapage, sa grossesse étant traitée comme une maladie (Al-Muwaṭṭa' 18, 53) |
 
 ---
 
@@ -193,16 +150,7 @@ Le voyageur a le choix entre jeûner ou rompre :
 <details>
 <summary>📜 Voir la réponse</summary>
 
-**Analyse :**
-
-| Critère | Application |
-|---------|-------------|
-| Avant la puberté | Jeûne non obligatoire (Nafl) |
-| Dès la puberté | Devient obligatoire immédiatement |
-| Jours précédents | Pas de rattrapage requis |
-| Ce jour | Compléter le jeûne obligatoirement |
-
-> 💡 **Règle :** Bilal n'a pas à rattraper les 9 premiers jours car il n'était pas encore mukallaf (responsable légalement). Dès qu'il atteint la puberté, le jeûne devient obligatoire à partir de ce moment précis.
+> 💡 **Règle :** La plume est levée « de l'enfant jusqu'à ce qu'il grandisse » (at-Tirmidhī 1423) : les jours d'avant sa puberté n'étaient pas obligatoires pour Bilal, il n'a pas à les rattraper.
 
 </details>
 
@@ -217,16 +165,7 @@ Le voyageur a le choix entre jeûner ou rompre :
 <details>
 <summary>📜 Voir la réponse</summary>
 
-**Analyse :**
-
-| Critère | Application |
-|---------|-------------|
-| Jours avant conversion | Aucun rattrapage (« الإِسْلاَمَ يَهْدِمُ مَا كَانَ قَبْلَهُ », Muslim 121) |
-| Le jour de la conversion | Elle s'abstient par respect, mais pas de rattrapage |
-| Jours suivants | Jeûne obligatoire |
-| Conseil | Commencer à apprendre les règles progressivement |
-
-> 💡 **Règle :** Selon le hadith « L'Islam efface ce qui l'a précédé », Sophie ne rattrape rien des 15 jours. Elle s'abstient le reste de ce jour par respect et commence son jeûne obligatoire dès le lendemain.
+> 💡 **Règle :** « L'Islam efface ce qui l'a précédé » (Muslim 121). Interrogé sur celui qui se convertit pendant Ramadan, Mālik répond qu'il ne rattrape pas les jours passés, qu'il jeûne à partir de ce jour, et qu'il est préférable qu'il rattrape le jour de sa conversion (Al-Muwaṭṭa' 18, 50).
 
 </details>
 
@@ -241,16 +180,7 @@ Le voyageur a le choix entre jeûner ou rompre :
 <details>
 <summary>📜 Voir la réponse</summary>
 
-**Analyse :**
-
-| Critère | Application |
-|---------|-------------|
-| Début du jeûne | Fajr de Paris (lieu de départ) |
-| Pendant le vol | Continuer le jeûne selon le soleil visible |
-| Fin du jeûne | Maghrib de New York (lieu d'arrivée) |
-| Durée totale | Peut être plus longue que d'habitude |
-
-> 💡 **Règle :** Karim suit le soleil réel. S'il vole vers l'ouest, sa journée sera plus longue. Il rompt quand le soleil se couche là où il se trouve (à l'atterrissage ou pendant le vol s'il voit le coucher).
+> 💡 **Règle :** Le jeûne dure jusqu'à la nuit : ﴿ ثُمَّ أَتِمُّوا الصِّيَامَ إِلَى اللَّيْلِ ﴾ (Al-Baqara : 187). Karim rompt quand le soleil se couche là où il se trouve, même si sa journée a été plus longue.
 
 </details>
 
@@ -265,16 +195,7 @@ Le voyageur a le choix entre jeûner ou rompre :
 <details>
 <summary>📜 Voir la réponse</summary>
 
-**Analyse :**
-
-| Critère | Application |
-|---------|-------------|
-| Jours de lucidité | Jeûne obligatoire normalement |
-| Jours sans lucidité | Pas de faute ; rattrapage des jours d'inconscience (majorité) |
-| Médicaments nécessaires | Peut prendre et rattraper si nécessaire |
-| Consultation | Demander l'avis d'un médecin et d'un savant |
-
-> 💡 **Règle :** Le hadith dit : « La plume est levée pour trois : le dormeur, l'enfant et celui qui a perdu la raison » (at-Tirmidhī 1423). Yasmine n'est responsable que des jours où elle a pleine conscience. Elle consulte un médecin musulman pour évaluer sa capacité.
+> 💡 **Règle :** La plume est levée de « celui qui a perdu la raison jusqu'à ce qu'il la recouvre » (at-Tirmidhī 1423). Yasmine n'est responsable que des jours où elle a sa lucidité.
 
 </details>
 
@@ -289,16 +210,7 @@ Le voyageur a le choix entre jeûner ou rompre :
 <details>
 <summary>📜 Voir la réponse</summary>
 
-**Analyse :**
-
-| Critère | Application |
-|---------|-------------|
-| Capacité | S'il peut jeûner sans danger, c'est obligatoire |
-| Incapacité temporaire | Dispense + rattrapage plus tard |
-| Incapacité permanente | Dispense + fidya (nourrir un pauvre/jour ; 🟡 recommandée chez les malikites) |
-| Montant fidya | ~750g de nourriture de base par jour |
-
-> 💡 **Règle :** Si le médecin confirme que le jeûne est dangereux pour Hassan, il est dispensé et verse la fidya : nourrir un pauvre (environ 5-7€) pour chaque jour manqué. C'est une miséricorde d'Allah, pas une faiblesse.
+> 💡 **Règle :** Anas ibn Mālik, devenu trop âgé pour jeûner, donnait la fidya. Mālik dit : « Je ne la considère pas obligatoire » ; celui qui la donne nourrit, pour chaque jour, un mudd au mudd du Prophète ﷺ (Al-Muwaṭṭa' 18, 52).
 
 </details>
 
@@ -338,14 +250,11 @@ Le voyageur a le choix entre jeûner ou rompre :
 
 ## 📚 Sources
 
-1. **Al-Mudawwana** — Imam Malik رحمه الله
-2. **Al-Muqaddimât Al-Mumahhadât** — Ibn Rushd Al-Jadd رحمه الله
-3. **Mukhtasar Khalil** — Khalil ibn Ishaq رحمه الله
-4. **Ach-Charh Al-Kabir** — Ad-Dardir رحمه الله
-5. **Al-Qawanin Al-Fiqhiyya** — Ibn Juzayy رحمه الله
-6. **Sahih Al-Bukhari** — Kitab As-Sawm
-7. **Sahih Muslim** — Kitab As-Siyam
-8. **Sunan Abu Dawud** — Kitab As-Sawm
+1. **Al-Muwaṭṭa'** — Imam Mālik (recension de Yaḥyā)
+2. **Ṣaḥīḥ al-Bukhārī**
+3. **Ṣaḥīḥ Muslim**
+4. **Sunan Abī Dāwūd**
+5. **Jāmi' at-Tirmidhī**
 
 ---
 

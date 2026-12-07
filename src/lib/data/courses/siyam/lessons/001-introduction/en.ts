@@ -103,11 +103,8 @@ Here, fasting means abstaining from **speaking**.
 | # | Wisdom | Description |
 |---|--------|-------------|
 | 1️⃣ | **Reaching piety** | Goal stated in the verse (لَعَلَّكُمْ تَتَّقُونَ) |
-| 2️⃣ | **Purifying the soul** | Detaching oneself from material desires |
-| 3️⃣ | **Social solidarity** | Feeling the hunger of the poor |
-| 4️⃣ | **Strengthening the will** | Mastering one's instincts |
-| 5️⃣ | **Physical benefits** | Rest for the digestive system |
-| 6️⃣ | **Gratitude** | Appreciating Allah's blessings |
+| 2️⃣ | **A protection** | « الصِّيَامُ جُنَّةٌ »: fasting is a shield (al-Bukhārī 1894) |
+| 3️⃣ | **Gratitude** | ﴿ وَلَعَلَّكُمْ تَشْكُرُونَ ﴾ (Al-Baqara: 185) |
 
 ### 🔷 Types of Fasting
 
@@ -116,32 +113,7 @@ Here, fasting means abstaining from **speaking**.
 | **Obligatory (فَرْض)** | Wājib | Ramadan, make-up (Qaḍā'), vow (Nadhr) |
 | **Recommended (مُسْتَحَبّ)** | Sunnah | Monday and Thursday, the white days (13-14-15), 'Arafah |
 | **Forbidden (حَرَام)** | Ḥarām | The two 'Eids, the days of Tashrīq |
-| **Disliked (مَكْرُوه)** | Makrūh | Friday alone (al-Bukhārī 1985, Muslim 1144) |
-
----
-
-## ⚖️ Views of the Schools (الخلاف الفقهي)
-
-| Question | 🟡 Maliki | 🟢 Hanafi | 🔵 Shafi'i | 🟣 Hanbali |
-|----------|-----------|-----------|------------|------------|
-| **Intention for Ramadan** | A single one for the whole month | One for each day | Every night, obligatory | Every night (adopted view) |
-| **Time of the intention** | Before Fajr | From the night before until before midday | Before Fajr | Before Fajr |
-| **Water swallowed involuntarily (ablution)** | Make-up (Qaḍā') | Make-up (Qaḍā') | Does not break it, without excess | Does not break it |
-| **Kaffāra for eating deliberately** | Yes | Yes | No (Qaḍā' only) | No (Qaḍā' only) |
-
-> 💡 **Maliki specificity**: a single intention at the start of Ramadan suffices for the whole month, because the fast of Ramadan is considered one continuous act of worship (عبادة متصلة).
-
----
-
-## 🌍 Modern Applications (التطبيقات المعاصرة)
-
-| Situation | Problem | Juristic Solution |
-|-----------|---------|-------------------|
-| 📱 **Timetable apps** | Which calendar to follow? | Follow the calendar of one's local mosque or ISNA/UOIF |
-| ✈️ **Air travel** | Very short/long day | Break the fast at sunset wherever one is |
-| 🏥 **Blood tests** | Does it break the fast? | 🟡 No according to the Malikis (it is not food) |
-| 💉 **Medical injections** | Intravenous/intramuscular? | 🟡 Does not break it if non-nutritive |
-| 🌍 **Northern countries** | Days of 20h+ | Fast according to local times; whoever cannot bear it breaks the fast and makes it up later |
+| **Disliked (مَكْرُوه)** | Makrūh | Friday alone, according to the hadith (al-Bukhārī 1985, Muslim 1144); Mālik says he never heard any scholar forbid it (Al-Muwaṭṭa', Book of Fasting) |
 
 ---
 
@@ -149,11 +121,9 @@ Here, fasting means abstaining from **speaking**.
 
 | Mistake | ❌ What people do | ✅ What should be done |
 |---------|-------------------|------------------------|
-| **The intention** | Saying it aloud | Forming it in the heart only |
-| **The Suhūr** | Abandoning it | Taking it, even with water |
-| **The Iftār** | Delaying it | Hastening it as soon as the sun sets |
-| **Sins** | Fasting while backbiting | Fasting includes the tongue and the limbs |
-| **The calculation** | Following another country | Following the local sighting or one's own country |
+| **The Suhūr** | Abandoning it | Taking it: « تَسَحَّرُوا فَإِنَّ فِي السَّحُورِ بَرَكَةً » (al-Bukhārī 1923) |
+| **The Iftār** | Delaying it | Hastening it as soon as the sun sets (al-Bukhārī 1957) |
+| **Sins** | Fasting while backbiting | "Let the fasting person not speak obscenely nor behave ignorantly" (al-Bukhārī 1894) |
 
 ---
 
@@ -161,8 +131,7 @@ Here, fasting means abstaining from **speaking**.
 
 | Question | Answer |
 |----------|--------|
-| Can one fast without having eaten Suhūr? | Yes, Suhūr is **recommended** (Sunnah) but not obligatory. The fast remains valid without it |
-| If I forget to make the intention at night, is my fast valid? | 🟡 According to the **Malikis**: yes if the intention was made at the start of the month, since it covers all of Ramadan; without any intention before dawn, the Ramadan fast is not valid |
+| If I did not make the intention before dawn, is my fast valid? | Ibn 'Umar used to say: "Only someone who resolves to fast before dawn fasts" (Al-Muwaṭṭa' 18, 5); ʿĀʾisha and Ḥafṣa said the same (18, 6) |
 | Is the fast valid if one wakes up in a state of Janāba? | Yes. Dawn sometimes came upon the Prophet ﷺ while he was in a state of Janāba; he would perform Ghusl and fast (al-Bukhārī 1926, Muslim 1109) |
 | Must children fast? | Not obligatory before puberty, but **recommended** to accustom them gradually: the Companions made their children fast on the day of 'Āshūrā' (al-Bukhārī 1960) |
 
@@ -179,16 +148,7 @@ Here, fasting means abstaining from **speaking**.
 <details>
 <summary>📜 See the answer</summary>
 
-**Analysis:**
-
-| Criterion | Application |
-|-----------|-------------|
-| Obligation | Fasting becomes obligatory from the moment of conversion |
-| Gradualness | Recommended to start with the essentials |
-| Community | Surround himself with brothers/sisters to support him |
-| Leniency | Allah rewards sincere effort |
-
-> 💡 **Rule:** The new Muslim is not required to make up the days before his conversion. He begins his first fast with a pure heart and Allah multiplies his rewards.
+> 💡 **Rule:** Mālik was asked about someone who becomes Muslim on the last day of Ramadan: he does not have to make up the days that have passed, he fasts from that day on, and Mālik preferred that he make up the day on which he became Muslim (Al-Muwaṭṭa' 18, 50).
 
 </details>
 
@@ -203,16 +163,7 @@ Here, fasting means abstaining from **speaking**.
 <details>
 <summary>📜 See the answer</summary>
 
-**Analysis:**
-
-| Criterion | Application |
-|-----------|-------------|
-| Spirituality | Fasting purifies the soul and strengthens faith |
-| Health | Intermittent fasting is medically recognised as beneficial |
-| Solidarity | Feeling the hunger of the poor |
-| Discipline | Mastering one's desires to rise higher |
-
-> 💡 **Rule:** Fasting is not deprivation but elevation. As the verse says: *« لَعَلَّكُمْ تَتَّقُونَ »* — that you may become righteous. It is an annual spiritual training.
+> 💡 **Rule:** The Qur'an gives the purpose of fasting: *« لَعَلَّكُمْ تَتَّقُونَ »* — that you may become righteous (Al-Baqara: 183). Fasting is also "a shield" (al-Bukhārī 1894).
 
 </details>
 
@@ -227,39 +178,7 @@ Here, fasting means abstaining from **speaking**.
 <details>
 <summary>📜 See the answer</summary>
 
-**Analysis:**
-
-| Criterion | Application |
-|-----------|-------------|
-| Obligation | Fasting is only obligatory after puberty |
-| Education | Accustom him gradually, like the Companions (al-Bukhārī 1960) |
-| Health | Adapt to his capacity (half a day, a few hours) |
-| Reward | The child is rewarded for his fast even though it is not obligatory |
-
-> 💡 **Rule:** According to the Malikis, the child is accustomed to fasting gradually as soon as he is physically able. Start with a few hours, then half a day, up to the full day.
-
-</details>
-
----
-
-### 🌍 Case 4: Fasting in northern countries
-
-> **Situation:** Khalid lives in Sweden where, in summer, the sun sets at 11 pm and rises at 3 am. Fasting days exceed 20 hours.
-
-**❓ How should one fast in these extreme conditions?**
-
-<details>
-<summary>📜 See the answer</summary>
-
-**Analysis:**
-
-| Criterion | Application |
-|-----------|-------------|
-| Majority view | Follow local times as long as day and night are distinguishable |
-| Real hardship | Whoever cannot hold on breaks the fast and makes it up later |
-| Minority view | Follow the times of Makkah or of the nearest country |
-
-> 💡 **Rule:** According to the majority of contemporary scholars, one fasts by local times as long as day and night are distinguishable. Whoever is truly put in hardship by the length of the day breaks the fast and makes it up in a shorter period, like the sick person.
+> 💡 **Rule:** Fasting is only obligatory after puberty: the pen is lifted "from the child until he grows up" (at-Tirmidhī 1423). The Companions made their children fast on the day of 'Āshūrā' and gave them a wool toy to keep them patient until the fast was broken (al-Bukhārī 1960).
 
 </details>
 
@@ -274,16 +193,7 @@ Here, fasting means abstaining from **speaking**.
 <details>
 <summary>📜 See the answer</summary>
 
-**Analysis:**
-
-| Criterion | Application |
-|-----------|-------------|
-| Communication | Explain briefly and positively |
-| Reassure | Affirm that it is a beneficial personal choice |
-| Limits | Decline politely but firmly |
-| Witness | Show the beauty of Islam through her conduct |
-
-> 💡 **Rule:** The Muslim can say: "It's an important spiritual month for me. I fast from sunrise to sunset, and it does me good physically and spiritually. Don't worry about me!" Good conduct is the best da'wa.
+> 💡 **Rule:** The Prophet ﷺ taught: "if someone fights with him or insults him, let him say: I am fasting, I am fasting" (al-Bukhārī 1894). Nadia can therefore simply say, calmly, that she is fasting.
 
 </details>
 
@@ -300,7 +210,7 @@ Here, fasting means abstaining from **speaking**.
 | Goal | Action |
 |------|--------|
 | **Perfect the intention** | Each evening, consciously renew your intention to fast for Allah |
-| **Never neglect Suhūr** | Even a glass of water and a few dates |
+| **Never neglect Suhūr** | "In suhur there is blessing" (al-Bukhārī 1923) |
 | **Guard your tongue** | Avoid backbiting and idle talk |
 
 > 💡 **Tip**: Keep a small notebook in which you write your spiritual reflections each day of Ramadan.
@@ -319,15 +229,11 @@ Here, fasting means abstaining from **speaking**.
 
 ## 📚 Sources and References
 
-| Work | Author |
-|------|--------|
-| **Al-Muwaṭṭa'** | Imam Mālik ibn Anas |
-| **Al-Mudawwanah** | Saḥnūn / Imam Mālik |
-| **Bidāyat al-Mujtahid** | Ibn Rushd al-Ḥafīd |
-| **Al-Mukhtaṣar** | Khalīl ibn Isḥāq |
-| **Ṣaḥīḥ Al-Bukhārī** | Imam Al-Bukhārī |
-| **Ṣaḥīḥ Muslim** | Imam Muslim |
-| **Al-Qawānīn al-Fiqhiyyah** | Ibn Juzayy |
+1. **Al-Muwaṭṭa'** — Imam Mālik (recension of Yaḥyā)
+2. **Ṣaḥīḥ al-Bukhārī**
+3. **Ṣaḥīḥ Muslim**
+4. **Sunan Abī Dāwūd**
+5. **Jāmi' at-Tirmidhī**
 
 ---
 

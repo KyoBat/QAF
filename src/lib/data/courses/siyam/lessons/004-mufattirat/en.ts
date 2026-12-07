@@ -58,21 +58,15 @@ export const content = `# 📜 المُفَطِّرَاتُ — What Invalidates
 
 | Category | Consequence | Examples |
 |----------|-------------|----------|
-| **Invalidators requiring Qada only** | Make-up | Making oneself vomit; eating out of forgetfulness (among the Malikis); eating under coercion (Malikis and Hanafis) |
-| **Invalidators requiring Qada + Kaffara** | Make-up + Expiation | Deliberate intercourse in Ramadan (all schools); deliberately eating or drinking in Ramadan (Malikis and Hanafis); deliberately provoked ejaculation (Malikis) |
+| **Invalidators requiring Qada only** | Make-up | Making oneself vomit (Ibn 'Umar, Al-Muwaṭṭa' 18, 48); eating or drinking out of forgetfulness during an obligatory fast, according to Mālik (18, 49) |
+| **Invalidators requiring Qada + Kaffara** | Make-up + Expiation | Intercourse during the day in Ramadan (al-Bukhārī 1936); deliberately breaking the fast in Ramadan: "a man broke the fast in Ramadan and the Prophet ﷺ ordered him to make kaffara" (Al-Muwaṭṭa' 18, 30) |
 
 ### 1. Deliberate Eating and Drinking
 
-**Conditions for invalidation:**
-- Intent (القصد): the act is voluntary
-- Awareness (التذكر): the person knows he is fasting
-- Absence of coercion (عدم الإكراه)
-
 | Situation | Status of the fast |
 |-----------|--------------------|
-| Eating/drinking out of forgetfulness | Continue the fast; no make-up for the majority (hadith of Abū Hurayra); 🟡 make-up of an obligatory fast among the Malikis |
-| Eating/drinking deliberately | ❌ Invalidated — Qada, and Kaffara in Ramadan among the Malikis and Hanafis |
-| Eating/drinking under coercion | No sin; make-up among the Malikis and Hanafis, fast valid among the Shafi'is and Hanbalis |
+| Eating/drinking out of forgetfulness | Continue the fast (al-Bukhārī 1933); Mālik requires making up an obligatory fast (Al-Muwaṭṭa' 18, 49), not a voluntary one (18, 52) |
+| Eating/drinking deliberately | ❌ Invalidated; in Ramadan, expiation according to the hadith reported by Mālik (Al-Muwaṭṭa' 18, 30) |
 
 ### 2. Intimate Relations (الجماع)
 
@@ -88,83 +82,31 @@ Intimate relations during the day in Ramadan entail:
 | 2 | Fasting 2 consecutive months | If unable to free a slave |
 | 3 | Feeding 60 poor people | If unable to fast |
 
-> 🟡 Among the Malikis, the choice between these three expiations is free, and feeding sixty poor people is preferred; the other schools follow the order of the hadith of the man who came to confess his fault (al-Bukhārī 1936, Muslim 1111).
+> 🟡 In the hadith reported by Mālik, the three expiations are joined by "or" (Al-Muwaṭṭa' 18, 30); in the one of al-Bukhārī and Muslim, they are offered one after the other (al-Bukhārī 1936, Muslim 1111).
 
-### 3. Provoked Ejaculation
-
-| Situation | Status |
-|-----------|--------|
-| Ejaculation by masturbation | ❌ Invalidates — Qada; 🟡 and Kaffara in Ramadan among the Malikis |
-| Ejaculation in a dream (ihtilam) | ✅ Does not invalidate |
-| Provoked madhi (pre-seminal fluid) | 🟡 Invalidates among the Malikis |
-
-### 4. Vomiting
+### 3. Vomiting
 
 | Type | Status |
 |------|--------|
-| Involuntary (غلبه القيء) | ✅ Valid |
-| Voluntary (استقاء) | ❌ Invalidated — Qada |
-| Involuntary then swallowed | ❌ Invalidated — Qada |
+| Involuntary (غلبه القيء) | ✅ Valid (Ibn 'Umar, Al-Muwaṭṭa' 18, 48) |
+| Voluntary (استقاء) | ❌ Invalidated — Qada (Ibn 'Umar, Al-Muwaṭṭa' 18, 48) |
 
-### 5. Menstruation and Postnatal Bleeding
+### 4. Menstruation
 
-The onset of menstruation or postnatal bleeding, even just before Maghrib, invalidates that day's fast.
+A woman who sees menstrual blood breaks her fast and makes it up; when the blood stops, she performs ghusl and fasts (Mālik, Al-Muwaṭṭa' 18, 50; Muslim 335).
 
 | Situation | Status |
 |-----------|--------|
 | Menstruation begins before Maghrib | Fast invalidated — Qada |
-| Menstruation ends after Fajr | Does not fast that day — Qada |
-| Menstruation ends before Fajr | Must fast (even without ghusl) |
 
-### 6. What Does NOT Invalidate the Fast
+### 5. What Does NOT Invalidate the Fast
 
 | Act | Status | Note |
 |-----|--------|------|
-| Swallowing one's saliva | ✅ Does not invalidate | Natural and unavoidable |
-| Waking up in janaba | ✅ Does not invalidate | Perform ghusl and continue |
-| Wet dream | ✅ Does not invalidate | Involuntary |
-| Kissing (if in control of oneself) | ✅ Does not invalidate | Makruh if there is a risk |
-| Tasting without swallowing | ✅ Does not invalidate | Legitimate need |
-| Siwak | ✅ Does not invalidate | Sunna |
-| Non-nutritive injection | ✅ Does not invalidate | Preponderant view |
-
----
-
-## ⚖️ Views of the Schools
-
-### Kaffara for deliberate eating/drinking
-
-| School | Position |
-|--------|----------|
-| 🟢 **Hanafi** | Kaffara obligatory for eating/drinking intentionally |
-| 🟡 **Maliki** | Kaffara obligatory for eating/drinking intentionally in Ramadan |
-| 🔵 **Shafi'i** | No Kaffara, only Qada |
-| 🟣 **Hanbali** | No Kaffara, only Qada |
-
-### Kaffara: several days broken
-
-| School | Position |
-|--------|----------|
-| 🟢 **Hanafi** | A single Kaffara for several days of the same Ramadan |
-| 🟡 **Maliki** | 1 Kaffara per day broken |
-| 🔵 **Shafi'i** | 1 Kaffara per day broken |
-| 🟣 **Hanbali** | 1 Kaffara per day broken (adopted view) |
-
----
-
-## 🌍 Modern Applications
-
-| Contemporary Situation | Applicable Rule |
-|------------------------|-----------------|
-| Asthma mouth spray | ⚠️ Disputed — avoid if possible, otherwise make up |
-| Non-nutritive injection (vaccine) | ✅ Does not invalidate |
-| Nutritive injection (glucose) | ❌ Invalidates the fast |
-| Eye drops | Disputed: does not invalidate for many; 🟡 make-up among the Malikis if the taste reaches the throat |
-| Suppositories | 🟡 Among the Malikis, a solid suppository does not invalidate; a liquid enema invalidates (make-up) |
-| Gastric endoscopy | ❌ Invalidates if lubricant is swallowed |
-| Kidney dialysis | ❌ Invalidates if nutrients are added |
-| Local anaesthesia | ✅ Does not invalidate |
-| Blood test | ✅ Does not invalidate |
+| Waking up in janaba | ✅ Does not invalidate | Perform ghusl and fast (al-Bukhārī 1925) |
+| Kissing | ✅ Does not invalidate | The Prophet ﷺ used to kiss while fasting (al-Bukhārī 1927); Ibn 'Abbās allowed it for old men and disapproved of it for young men (Al-Muwaṭṭa' 18, 21) |
+| Siwak | ✅ Does not invalidate | Mālik never heard any scholar disapprove of it, at any hour of the day (Al-Muwaṭṭa', Book of Fasting) |
+| Cupping (hijāma) | ✅ Does not invalidate | Mālik: disliked only for fear of weakening, with no make-up (Al-Muwaṭṭa' 18, 34) |
 
 ---
 
@@ -172,11 +114,7 @@ The onset of menstruation or postnatal bleeding, even just before Maghrib, inval
 
 | Mistake | Correction |
 |---------|------------|
-| Believing that after eating out of forgetfulness one may stop fasting | Continue the fast; 🟡 the Malikis require making up that day if it is obligatory |
-| Thinking a wet dream invalidates the fast | It does not; perform ghusl |
-| Believing swallowing saliva breaks the fast | Saliva never invalidates it |
-| Using a spray without making up | Preferable to make up as a precaution |
-| Thinking that tasting without swallowing invalidates | It does not if nothing is swallowed |
+| Believing that after eating out of forgetfulness one may stop fasting | Continue the fast (al-Bukhārī 1933); Mālik requires making up that day if it is obligatory (Al-Muwaṭṭa' 18, 49) |
 
 ---
 
@@ -184,86 +122,12 @@ The onset of menstruation or postnatal bleeding, even just before Maghrib, inval
 
 | Question | Answer |
 |----------|--------|
-| I ate out of forgetfulness, should I continue? | Yes: "It is Allah who fed him and gave him drink" (al-Bukhārī 1933, Muslim 1155). For the majority, the fast remains valid; 🟡 among the Malikis, one makes up that day if it is an obligatory fast |
-| Does blood from a wound invalidate the fast? | No, blood leaving the body does not invalidate the fast |
-| Can I brush my teeth with toothpaste? | Yes, without swallowing anything. Preferable to use the siwak or brush before Fajr |
-| Does kissing my wife invalidate my fast? | No, as long as there is no ejaculation or intercourse. Makruh if one fears losing control |
+| I ate out of forgetfulness, should I continue? | Yes: "It is Allah who fed him and gave him drink" (al-Bukhārī 1933, Muslim 1155). Mālik requires making up that day if it is an obligatory fast (Al-Muwaṭṭa' 18, 49) |
+| Does kissing my wife invalidate my fast? | No: the Prophet ﷺ used to kiss while fasting (al-Bukhārī 1927). ʿĀʾisha added: "Who among you is more able to control himself than him?" (Al-Muwaṭṭa' 18, 19) |
 
 ---
 
 ## 🎯 Contemporary Cases
-
-### 🦷 Case 1: Accidentally swallowing toothpaste
-
-> **Situation:** Mariam brushes her teeth during Ramadan. A small amount of toothpaste slips down her throat against her will.
-
-**❓ Is her fast invalidated?**
-
-<details>
-<summary>📜 See the answer</summary>
-
-**Analysis:**
-
-| Criterion | Application |
-|-----------|-------------|
-| Quantity | Minimal, involuntary |
-| Intention | No intention to swallow |
-| Status | Disputed depending on the quantity |
-| Advice | Avoid toothpaste or be very careful |
-
-> 💡 **Rule:** If the quantity swallowed is minimal and involuntary, the fast remains valid according to the preponderant view. As a precaution, it is advisable to brush one's teeth before Fajr or use the siwak during the day.
-
-</details>
-
----
-
-### 💨 Case 2: Using an asthma inhaler
-
-> **Situation:** Yassine suffers from severe asthma. During Ramadan, he has an attack and must use his inhaler to breathe.
-
-**❓ Does the inhaler invalidate his fast?**
-
-<details>
-<summary>📜 See the answer</summary>
-
-**Analysis:**
-
-| Criterion | Application |
-|-----------|-------------|
-| Nature | Gas + medicinal particles |
-| Destination | Lungs (not the stomach) |
-| Necessity | Vital for breathing |
-| Majority view | Does not invalidate the fast |
-
-> 💡 **Rule:** Most contemporary scholars (including the fiqh councils) consider that the inhaler does not invalidate the fast because the particles go to the lungs, not the stomach, and do not nourish. In case of doubt, Yassine can make up the day as a precaution.
-
-</details>
-
----
-
-### 💉 Case 3: Blood test or injection at the hospital
-
-> **Situation:** Fatou must have a fasting blood test for medical analyses. She also wonders whether she can receive a vitamin B12 injection.
-
-**❓ Do these medical acts invalidate the fast?**
-
-<details>
-<summary>📜 See the answer</summary>
-
-**Analysis:**
-
-| Act | Status | Reason |
-|-----|--------|--------|
-| Blood test | ✅ Does not invalidate | Blood leaves, nothing enters |
-| Intramuscular injection | ✅ Does not invalidate | No nutrition |
-| Non-nutritive intravenous injection | ✅ Does not invalidate | No nutrition |
-| Nutritive drip (glucose) | ❌ Invalidates | Equivalent to eating |
-
-> 💡 **Rule:** Blood tests and non-nutritive injections do not invalidate the fast. Only drips that nourish (glucose, nutritive solutions) invalidate it, because they replace food.
-
-</details>
-
----
 
 ### 🤮 Case 4: Involuntary vs voluntary vomiting
 
@@ -287,30 +151,6 @@ The onset of menstruation or postnatal bleeding, even just before Maghrib, inval
 
 ---
 
-### 💑 Case 5: Relations by mistake (believing Fajr had not come in)
-
-> **Situation:** A married couple have intimate relations at the end of the night. They thought there was still time before Fajr, but then discover that it had already passed by 10 minutes.
-
-**❓ What is the consequence for their fast?**
-
-<details>
-<summary>📜 See the answer</summary>
-
-**Analysis:**
-
-| Criterion | Application |
-|-----------|-------------|
-| Act | Intimate relations after Fajr |
-| Intention | No intention to violate the fast |
-| Error | Sincere, based on a wrong estimate of the time |
-| Consequence | Make-up (Qada) obligatory |
-
-> 💡 **Rule:** Even though the error was sincere, the fast is invalidated because the act took place after Fajr. 🟡 Among the Malikis, there is no Kaffara, because they sincerely thought it was still night; the make-up remains obligatory.
-
-</details>
-
----
-
 ## 💭 Reflection
 
 > *"Knowing what invalidates the fast means protecting this precious act of worship. The Sharia distinguishes between a sincere error and a deliberate act, between what reaches the stomach and what does not. This precision is not rigidity but a mercy that makes things clear."*
@@ -321,9 +161,9 @@ The onset of menstruation or postnatal bleeding, even just before Maghrib, inval
 
 | Phase | Actions |
 |-------|---------|
-| **Memorise** | The 3 conditions of invalidation: intent, awareness, absence of coercion |
-| **Remember** | Forgetfulness and coercion remove the sin; the make-up depends on the schools |
-| **Avoid** | Risky situations (excessive tasting, caresses with one's spouse) |
+| **Memorise** | The fasting person leaves "his food, his drink and his desire" (al-Bukhārī 1894) |
+| **Remember** | In case of forgetfulness, continue the fast (al-Bukhārī 1933) |
+| **Avoid** | What puts the fast at risk: Ibn 'Umar forbade kissing and fondling for the fasting person (Al-Muwaṭṭa' 18, 22) |
 | **Consult** | A scholar for complex medical cases |
 
 ---
@@ -344,14 +184,10 @@ The onset of menstruation or postnatal bleeding, even just before Maghrib, inval
 
 ## 📚 Sources
 
-1. **Al-Mudawwana** — Imam Malik رحمه الله
-2. **Al-Muqaddimât Al-Mumahhadât** — Ibn Rushd Al-Jadd رحمه الله
-3. **Mukhtasar Khalil** — Khalil ibn Ishaq رحمه الله
-4. **Ash-Sharh Al-Kabir** — Ad-Dardir رحمه الله
-5. **Al-Qawanin Al-Fiqhiyya** — Ibn Juzayy رحمه الله
-6. **Sahih Al-Bukhari** — Kitab As-Sawm
-7. **Sahih Muslim** — Kitab As-Siyam
-8. **Fatawa Al-Lajnah Ad-Da'imah** — Contemporary rulings
+1. **Al-Muwaṭṭa'** — Imam Mālik (recension of Yaḥyā)
+2. **Ṣaḥīḥ al-Bukhārī**
+3. **Ṣaḥīḥ Muslim**
+4. **Sunan Abī Dāwūd**
 
 ---
 

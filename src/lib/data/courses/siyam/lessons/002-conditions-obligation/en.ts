@@ -64,7 +64,7 @@ Fasting is only obligatory for the **Muslim**. The non-Muslim is not required to
 |-----------|--------|
 | While in disbelief | Not required to fast |
 | After conversion | Required to fast from entering Islam |
-| Making up the days before conversion | Not required |
+| Making up the days before conversion | Not required; Mālik preferred that he make up the day of his conversion (Al-Muwaṭṭa' 18, 50) |
 
 #### 2. Puberty (البلوغ)
 
@@ -75,10 +75,8 @@ Puberty marks the entry into **legal responsibility** (التكليف).
 | For boys | For girls |
 |----------|-----------|
 | Ejaculation (الاحتلام) | Menstruation (الحيض) |
-| Growth of pubic hair | Growth of pubic hair |
-| Reaching 15 lunar years (🟡 18 among the Malikis) | Reaching 15 lunar years (🟡 18 among the Malikis) |
 
-🟡 **Maliki position**: the child is not required to fast, but it is recommended to accustom him gradually as soon as he is physically able.
+Before puberty, the child is not required to fast; yet the Companions made their children fast on the day of 'Āshūrā' (al-Bukhārī 1960).
 
 #### 3. Reason (العقل)
 
@@ -86,9 +84,8 @@ Reason is **the faculty** of distinguishing good from evil and understanding obl
 
 | Person | Status of the fast |
 |--------|--------------------|
-| The permanently insane | No obligation, no make-up |
+| The one who has lost his mind | No obligation until he regains it (at-Tirmidhī 1423) |
 | The intermittently insane | Obligatory during his lucid periods |
-| The unconscious person | Fast not valid during unconsciousness; make-up afterwards (majority) |
 
 #### 4. Capacity (القدرة)
 
@@ -98,20 +95,17 @@ Capacity means being **physically and mentally able** to bear the fast without s
 |----------|--------|
 | The sick person | Exemption + make-up |
 | The traveller | Exemption + make-up |
-| The pregnant/nursing woman | Exemption + make-up (🟡 + fidya for the nursing woman among the Malikis) |
-| The incapable elderly person | Exemption + fidya (🟡 recommended among the Malikis) |
-| The chronically ill | Exemption + fidya |
+| The pregnant/nursing woman | Exemption (at-Tirmidhī 715); make-up for the pregnant woman according to the scholars cited by Mālik (Al-Muwaṭṭa' 18, 53) |
+| The incapable elderly person | Exemption; fidya of one mudd per day, which Mālik did not consider obligatory (Al-Muwaṭṭa' 18, 52) |
 
-**The Fidya**: one mudd (≈ 750g) of staple food per day missed.
+**The Fidya**: one mudd of food per day, using the mudd of the Prophet ﷺ (Al-Muwaṭṭa' 18, 52).
 
 #### 5. Residence (الإقامة)
 
-The traveller has the choice between fasting and breaking the fast:
+The traveller has the choice between fasting and breaking the fast: "If you want, fast, and if you want, break the fast" (Al-Muwaṭṭa' 18, 26; Muslim 1121).
 
 🟡 **Maliki position**:
-- Minimum distance: ≈ 80 km (4 burud)
-- Fasting is preferable if there is no hardship
-- The journey must be lawful
+- Distance: four burud, the distance at which Mālik preferred to shorten the prayer (Al-Muwaṭṭa' 9, 17)
 
 #### 6. Absence of Impediments (عدم الموانع)
 
@@ -119,43 +113,7 @@ The traveller has the choice between fasting and breaking the fast:
 
 | State | Status |
 |-------|--------|
-| Menstruation (الحيض) | Forbidden to fast + make-up obligatory |
-| Postnatal bleeding (النفاس) | Forbidden to fast + make-up obligatory |
-
----
-
-## ⚖️ Views of the Schools
-
-### Accustoming the child to fasting
-
-| School | Position |
-|--------|----------|
-| 🟢 **Hanafi** | Recommended from 7 years old |
-| 🟡 **Maliki** | Recommended from physical capacity |
-| 🔵 **Shafi'i** | Obligation on parents to train the capable child |
-| 🟣 **Hanbali** | Recommended from 10 years old, more insistently |
-
-### The best choice for the traveller
-
-| School | Position |
-|--------|----------|
-| 🟢 **Hanafi** | Fasting is preferable |
-| 🟡 **Maliki** | Fasting is preferable if there is no hardship |
-| 🔵 **Shafi'i** | Fasting is preferable if there is no hardship |
-| 🟣 **Hanbali** | Not fasting is preferable (ease) |
-
----
-
-## 🌍 Modern Applications
-
-| Contemporary Situation | Applicable Rule |
-|------------------------|-----------------|
-| Shift worker | Fasting obligatory if able |
-| Air travel (over 80 km) | May choose to break the fast and make it up |
-| Insulin-dependent diabetic | Consult a doctor, fidya if permanently incapable |
-| Professional athlete | Fasting obligatory unless real danger to health |
-| Woman on contraception without periods | Fasting obligatory as normal |
-| Student during exams | Fasting obligatory (no exemption) |
+| Menstruation (الحيض) | Forbidden to fast + make-up: "we were ordered to make up the fast" (Muslim 335) |
 
 ---
 
@@ -164,10 +122,10 @@ The traveller has the choice between fasting and breaking the fast:
 | Mistake | Correction |
 |---------|------------|
 | Believing the child must fast | No, it is recommended for habituation |
-| Thinking the traveller must break the fast | He has the choice; fasting is even preferable among the Malikis |
+| Thinking the traveller must break the fast | He has the choice (Al-Muwaṭṭa' 18, 26) |
 | Believing a menstruating woman may fast if she wishes | Categorically forbidden |
-| Ignoring the fidya for the incapable elderly | Obligatory for the majority; 🟡 recommended among the Malikis |
-| Converting the fidya into money without buying food | Preferable to give food directly |
+| Believing the fidya of the elderly is obligatory for Mālik | Mālik did not consider it obligatory, but preferred it (Al-Muwaṭṭa' 18, 52) |
+| Converting the fidya into money without buying food | One gives one mudd of food per day (Al-Muwaṭṭa' 18, 52) |
 
 ---
 
@@ -176,9 +134,8 @@ The traveller has the choice between fasting and breaking the fast:
 | Question | Answer |
 |----------|--------|
 | A 12-year-old child who fasts: is his fast valid? | Yes, valid and rewarded, but not obligatory before puberty |
-| A person converts on the 15th of Ramadan: must they make up the previous days? | No, Islam wipes out what came before it. They fast from the day of their conversion |
-| Must the traveller who breaks the fast hide to eat? | Not obliged, but preferable out of respect for those fasting |
-| Must a pregnant woman who breaks the fast out of fear for her baby pay a fidya? | 🟡 Among the Malikis, no. Make-up only, without fidya |
+| A person converts on the 15th of Ramadan: must they make up the previous days? | No: "Islam wipes out what came before it" (Muslim 121). They fast from that day; Mālik preferred that they make up the day of their conversion (Al-Muwaṭṭa' 18, 50) |
+| Must a pregnant woman who breaks the fast out of fear for her baby pay a fidya? | Mālik reports that the scholars require her to make up the days, her pregnancy being treated as an illness (Al-Muwaṭṭa' 18, 53) |
 
 ---
 
@@ -193,16 +150,7 @@ The traveller has the choice between fasting and breaking the fast:
 <details>
 <summary>📜 See the answer</summary>
 
-**Analysis:**
-
-| Criterion | Application |
-|-----------|-------------|
-| Before puberty | Fast not obligatory (Nafl) |
-| From puberty | Becomes obligatory immediately |
-| Previous days | No make-up required |
-| This day | He must complete the fast |
-
-> 💡 **Rule:** Bilal does not have to make up the first 9 days because he was not yet mukallaf (legally responsible). As soon as he reaches puberty, fasting becomes obligatory from that precise moment.
+> 💡 **Rule:** The pen is lifted "from the child until he grows up" (at-Tirmidhī 1423): the days before his puberty were not obligatory for Bilal, so he does not make them up.
 
 </details>
 
@@ -217,16 +165,7 @@ The traveller has the choice between fasting and breaking the fast:
 <details>
 <summary>📜 See the answer</summary>
 
-**Analysis:**
-
-| Criterion | Application |
-|-----------|-------------|
-| Days before conversion | No make-up (« الإِسْلاَمَ يَهْدِمُ مَا كَانَ قَبْلَهُ », Muslim 121) |
-| The day of conversion | She abstains out of respect, but no make-up |
-| Following days | Fasting obligatory |
-| Advice | Start learning the rules gradually |
-
-> 💡 **Rule:** According to the hadith "Islam wipes out what came before it", Sophie makes up none of the 15 days. She abstains for the rest of the day out of respect and begins her obligatory fast the next day.
+> 💡 **Rule:** "Islam wipes out what came before it" (Muslim 121). Asked about someone who becomes Muslim during Ramadan, Mālik answered that he does not make up the days that have passed, that he fasts from that day on, and that it is preferable for him to make up the day of his conversion (Al-Muwaṭṭa' 18, 50).
 
 </details>
 
@@ -241,16 +180,7 @@ The traveller has the choice between fasting and breaking the fast:
 <details>
 <summary>📜 See the answer</summary>
 
-**Analysis:**
-
-| Criterion | Application |
-|-----------|-------------|
-| Start of the fast | Fajr of Paris (place of departure) |
-| During the flight | Continue fasting according to the visible sun |
-| End of the fast | Maghrib of New York (place of arrival) |
-| Total duration | May be longer than usual |
-
-> 💡 **Rule:** Karim follows the actual sun. If he flies west, his day will be longer. He breaks the fast when the sun sets where he is (on landing, or during the flight if he sees the sunset).
+> 💡 **Rule:** The fast lasts until the night: ﴿ ثُمَّ أَتِمُّوا الصِّيَامَ إِلَى اللَّيْلِ ﴾ (Al-Baqara: 187). Karim breaks the fast when the sun sets where he is, even if his day has been longer.
 
 </details>
 
@@ -265,16 +195,7 @@ The traveller has the choice between fasting and breaking the fast:
 <details>
 <summary>📜 See the answer</summary>
 
-**Analysis:**
-
-| Criterion | Application |
-|-----------|-------------|
-| Lucid days | Fasting obligatory as normal |
-| Days without lucidity | No sin; make-up of the days of unconsciousness (majority) |
-| Necessary medication | May take it and make up if necessary |
-| Consultation | Seek the advice of a doctor and a scholar |
-
-> 💡 **Rule:** The hadith says: "The pen is lifted from three: the sleeper, the child and the one who has lost his mind" (at-Tirmidhī 1423). Yasmine is only responsible for the days when she is fully conscious. She consults a Muslim doctor to assess her capacity.
+> 💡 **Rule:** The pen is lifted from "the one who has lost his mind until he regains it" (at-Tirmidhī 1423). Yasmine is only responsible for the days when she is lucid.
 
 </details>
 
@@ -289,16 +210,7 @@ The traveller has the choice between fasting and breaking the fast:
 <details>
 <summary>📜 See the answer</summary>
 
-**Analysis:**
-
-| Criterion | Application |
-|-----------|-------------|
-| Capacity | If he can fast without danger, it is obligatory |
-| Temporary incapacity | Exemption + make-up later |
-| Permanent incapacity | Exemption + fidya (feed one poor person per day; 🟡 recommended among the Malikis) |
-| Fidya amount | ~750g of staple food per day |
-
-> 💡 **Rule:** If the doctor confirms that fasting is dangerous for Hassan, he is exempted and pays the fidya: feeding a poor person (about €5-7) for each day missed. It is a mercy from Allah, not a weakness.
+> 💡 **Rule:** Anas ibn Mālik, when he became too old to fast, used to pay the fidya. Mālik said: "I do not consider it obligatory"; whoever pays it gives, for each day, one mudd using the mudd of the Prophet ﷺ (Al-Muwaṭṭa' 18, 52).
 
 </details>
 
@@ -338,14 +250,11 @@ The traveller has the choice between fasting and breaking the fast:
 
 ## 📚 Sources
 
-1. **Al-Mudawwana** — Imam Malik رحمه الله
-2. **Al-Muqaddimât Al-Mumahhadât** — Ibn Rushd Al-Jadd رحمه الله
-3. **Mukhtasar Khalil** — Khalil ibn Ishaq رحمه الله
-4. **Ash-Sharh Al-Kabir** — Ad-Dardir رحمه الله
-5. **Al-Qawanin Al-Fiqhiyya** — Ibn Juzayy رحمه الله
-6. **Sahih Al-Bukhari** — Kitab As-Sawm
-7. **Sahih Muslim** — Kitab As-Siyam
-8. **Sunan Abu Dawud** — Kitab As-Sawm
+1. **Al-Muwaṭṭa'** — Imam Mālik (recension of Yaḥyā)
+2. **Ṣaḥīḥ al-Bukhārī**
+3. **Ṣaḥīḥ Muslim**
+4. **Sunan Abī Dāwūd**
+5. **Jāmi' at-Tirmidhī**
 
 ---
 

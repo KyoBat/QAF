@@ -59,26 +59,18 @@ export const content = `# 📜 صِيَامُ التَّطَوُّعِ — Volun
 
 ### The Six Days of Shawwal
 
-> 🟡 **Maliki position:** Mālik did not fast them and reports in Al-Muwaṭṭa' that he never saw any scholar of Madinah fast them; he feared they would be attached to Ramadan. Al-Qāḍī 'Iyāḍ explains that this reservation concerns days joined to the 'Eid; fasted separately, they remain in line with the hadith (Muslim 1164).
-
-**Exceptional merit:**
-- Ramadan (30 days) × 10 = 300 days
-- 6 days of Shawwal × 10 = 60 days
-- Total = 360 days = 1 year
+> 🟡 **Maliki position:** Mālik says he never saw any of the people of knowledge and fiqh fast these six days; they disapproved of it, fearing that people would join to Ramadan what does not belong to it (Al-Muwaṭṭa', Book of Fasting). The hadith giving their merit is authentic (Muslim 1164).
 
 | Aspect | Rule 🟡 |
 |--------|---------|
-| Time | Any time in Shawwal |
-| Consecutiveness | Not obligatory |
-| Before the Qada | Qada first recommended |
-| First day | Never the day of 'Eid; 🟡 among the Malikis, better not to join them to the 'Eid |
+| First day | Never the day of 'Eid (Al-Muwaṭṭa' 18, 38) |
 
 ### The Day of 'Arafat (9 Dhul-Hijja)
 
 | Person | Fast recommended? |
 |--------|-------------------|
-| Non-pilgrim | ✅ Strongly recommended (expiates 2 years) |
-| Pilgrim | ❌ Not recommended (needs strength) |
+| Non-pilgrim | ✅ Recommended: it expiates two years (Muslim 1162) |
+| Pilgrim | The Prophet ﷺ did not fast at 'Arafa: he drank a bowl of milk in front of the people (al-Bukhārī 1988) |
 
 ### The Day of 'Ashura (10 Muharram)
 
@@ -109,45 +101,11 @@ export const content = `# 📜 صِيَامُ التَّطَوُّعِ — Volun
 
 | Day | Prohibition |
 |-----|-------------|
-| 'Eid Al-Fitr | ❌ Haram |
-| 'Eid Al-Adha | ❌ Haram |
-| Days of Tashriq (11-13 Dhul-Hijja) | ❌ Haram (except for the pilgrim without a sacrificial animal) |
-| Friday alone | ⚠️ Makruh |
-| Day of doubt (30 Sha'ban) | ❌ Forbidden to fast it for Ramadan; allowed for whoever habitually fasts that day (al-Bukhārī 1914) |
-
----
-
-## ⚖️ Views of the Schools
-
-### The intention for the voluntary fast
-
-| School | Position |
-|--------|----------|
-| 🟢 **Hanafi** | Possible during the day before Zawâl |
-| 🟡 **Maliki** | Before dawn (like the obligatory fast) |
-| 🔵 **Shafi'i** | Possible during the day before Zawâl |
-| 🟣 **Hanbali** | Possible during the day, even after Zawâl (adopted view) |
-
-### Breaking the voluntary fast
-
-| School | Position | Make-up? |
-|--------|----------|----------|
-| 🟢 **Hanafi** | Not without excuse | Make-up obligatory |
-| 🟡 **Maliki** | Forbidden without excuse | Make-up obligatory if broken without excuse |
-| 🔵 **Shafi'i** | Allowed | Make-up recommended |
-| 🟣 **Hanbali** | Allowed | Make-up recommended |
-
----
-
-## 🌍 Modern Applications
-
-| Situation | Applicable Rule |
-|-----------|-----------------|
-| Fasting the 6 of Shawwal while working | ✅ Allowed and recommended |
-| Combining 'Arafat with a make-up day | ⚠️ Disputed (better to separate) |
-| Fasting on Monday at the office | ✅ Recommended |
-| Fasting every other day to lose weight | ✅ Allowed if there is also an intention of worship |
-| Fasting the whole of Sha'ban | ✅ Prophetic practice |
+| 'Eid Al-Fitr | ❌ Forbidden (Al-Muwaṭṭa' 18, 38) |
+| 'Eid Al-Adha | ❌ Forbidden (Al-Muwaṭṭa' 18, 38) |
+| Days of Tashriq (11-13 Dhul-Hijja) | ❌ Not permitted, except for the pilgrim who finds no sacrificial animal (al-Bukhārī 1997) |
+| Friday alone | ⚠️ The hadith forbids it alone (al-Bukhārī 1985, Muslim 1144); Mālik says he never heard any scholar forbid it and saw one of them fast it (Al-Muwaṭṭa', Book of Fasting) |
+| Day of doubt (30 Sha'ban) | ❌ Not for Ramadan; allowed for whoever habitually fasts that day (al-Bukhārī 1914); Mālik reports that the scholars saw no harm in fasting it voluntarily (Al-Muwaṭṭa', Book of Fasting) |
 
 ---
 
@@ -155,11 +113,10 @@ export const content = `# 📜 صِيَامُ التَّطَوُّعِ — Volun
 
 | Mistake | Correction |
 |---------|------------|
-| Believing the 6 of Shawwal must be consecutive | Not obligatory |
-| Fasting 'Arafat while on pilgrimage | Not recommended for the pilgrim |
-| Fasting Friday alone | Makruh; add a day before or after |
-| Neglecting 'Ashura | It is an important sunna |
-| Fasting the day of doubt | Forbidden |
+| Fasting 'Arafat while on pilgrimage | The Prophet ﷺ did not fast at 'Arafa (al-Bukhārī 1988) |
+| Fasting Friday alone | The hadith forbids it alone (al-Bukhārī 1985, Muslim 1144); Mālik says he never heard any scholar forbid it and saw one of them fast it (Al-Muwaṭṭa', Book of Fasting) |
+| Neglecting 'Ashura | It expiates the previous year (Muslim 1162) |
+| Fasting the day of doubt for Ramadan | Forbidden, except by habit (al-Bukhārī 1914) |
 
 ---
 
@@ -167,10 +124,8 @@ export const content = `# 📜 صِيَامُ التَّطَوُّعِ — Volun
 
 | Question | Answer |
 |----------|--------|
-| Can I fast the 6 of Shawwal before making up Ramadan? | 🟡 Recommended to do the Qada first, but some allow Shawwal first |
-| If I start a voluntary fast and am invited, can I break it? | One answers the invitation without breaking the fast: "If he is fasting, let him supplicate for his hosts" (Muslim 1431). 🟡 Among the Malikis, breaking without excuse is not allowed and requires a make-up |
-| Does the Monday fast count with an intention of make-up? | Disputed. Better to separate the intentions |
-| How many days to get the reward of the year? | 3 days/month (white days) or Ramadan + 6 of Shawwal |
+| If I start a voluntary fast and am invited, can I break it? | One answers the invitation without breaking the fast: "if he is fasting, let him supplicate" (Muslim 1431). Mālik: whoever starts a voluntary fast completes it, unless prevented (Al-Muwaṭṭa' 18, 52) |
+| How many days to get the reward of the year? | 3 days a month (al-Bukhārī 1976) or Ramadan + 6 of Shawwal (Muslim 1164) |
 
 ---
 
@@ -185,92 +140,7 @@ export const content = `# 📜 صِيَامُ التَّطَوُّعِ — Volun
 <details>
 <summary>📜 See the answer</summary>
 
-**Analysis:**
-
-| Criterion | Application |
-|-----------|-------------|
-| Type of fast | Voluntary (not obligatory) |
-| Reason for breaking | Social/professional invitation |
-| Sunna | Answer the invitation and supplicate for one's hosts, without breaking the fast (Muslim 1431) |
-
-"If one of you is invited, let him answer; if he is fasting, let him supplicate (for his hosts), and if he is not fasting, let him eat" (Muslim 1431). The schools differ on breaking the fast itself:
-
-| School | Rule if broken |
-|--------|----------------|
-| 🟡 **Maliki** | Not allowed without excuse; **make-up obligatory** |
-| 🟢 Hanafi | Not without excuse; make-up obligatory |
-| 🔵 Shafi'i | Allowed; make-up recommended |
-| 🟣 Hanbali | Allowed; make-up recommended |
-
-> 💡 **Rule:** Youssef accepts the invitation, keeps his fast and supplicates for his host. Among the Malikis, an invitation is not an excuse for breaking the fast; if he breaks it, he must make up that day.
-
-</details>
-
-### 📅 Case 2: Fasting Monday/Thursday while having days to make up
-
-> **Situation:** Amina has 5 days of Ramadan to make up. She also wants to benefit from the rewards of fasting Monday and Thursday. She asks whether she can combine both intentions.
-
-**❓ Can one combine the intention of Qada and of a voluntary fast?**
-
-<details>
-<summary>📜 See the answer</summary>
-
-**Analysis:**
-
-| Criterion | Application |
-|-----------|-------------|
-| Qada days | 5 obligatory days |
-| Monday/Thursday fast | Voluntary |
-| Combining intentions | Disputed question |
-
-Scholars differ on combining intentions:
-
-| View | Position |
-|------|----------|
-| View 1 | The Qada suffices, no double reward |
-| View 2 | One may hope for both rewards |
-| **Cautious** | Separating the intentions is safer |
-
-For Amina:
-- **Priority**: make up her 5 obligatory days
-- She may choose to do them on Mondays/Thursdays
-- But the main intention must be the Qada
-
-> 💡 **Rule:** The Qada takes **priority** over the voluntary fast. Some scholars say one may hope for the reward of the day (Monday/Thursday) by doing the Qada on that day, but this is disputed.
-
-</details>
-
-### 🌙 Case 3: The 6 of Shawwal before finishing the Qada
-
-> **Situation:** Khadija has 15 days of Ramadan to make up. Shawwal has only 29 days this year. She is determined to fast the 6 of Shawwal to get the reward of the whole year.
-
-**❓ Can she fast Shawwal before finishing her Qada?**
-
-<details>
-<summary>📜 See the answer</summary>
-
-**Analysis:**
-
-| Criterion | Application |
-|-----------|-------------|
-| Qada days | 15 days (obligatory) |
-| 6 of Shawwal | Voluntary |
-| Available time | 29 days - 1 ('Eid) = 28 days |
-
-This is a classic question with several views:
-
-| View | Argument |
-|------|----------|
-| **Qada first** | The obligatory takes precedence over the voluntary |
-| **Shawwal first allowed** | Its time is limited; the Qada can be done all year |
-| **Alternate** | Do both in parallel |
-
-Calculation for Khadija:
-- 28 days available
-- 15 days of Qada + 6 of Shawwal = 21 days
-- **It is possible** to do both!
-
-> 💡 **Rule:** The **cautious** view is to finish the Qada first. But some scholars allow doing Shawwal first because its time is limited, whereas the Qada can be done until the following Ramadan.
+> 💡 **Rule:** "If one of you is invited, let him answer; if he is fasting, let him supplicate (for his hosts), and if he is not fasting, let him eat" (Muslim 1431). Mālik: whoever begins a voluntary fast does not break it before the end of the day, unless prevented, as by illness (Al-Muwaṭṭa' 18, 52). Youssef accepts the invitation, keeps his fast and supplicates for his host.
 
 </details>
 
@@ -283,16 +153,7 @@ Calculation for Khadija:
 <details>
 <summary>📜 See the answer</summary>
 
-**Analysis:**
-
-| Criterion | Application |
-|-----------|-------------|
-| The hadith on Saturday | Abū Dāwūd (2421) reports it, then says himself that it is abrogated; Mālik rejected it |
-| The practice of the Prophet ﷺ | He allowed fasting Friday with the day before or after (al-Bukhārī 1985) |
-| 'Āshūrā' | Is fasted whatever the day of the week |
-| The Sunna | Add the 9th of Muharram (Muslim 1134) |
-
-> 💡 **Rule:** Ali fasts 'Āshūrā' without hesitation, preferably also the 9th of Muharram, here the Friday.
+> 💡 **Rule:** The merit of 'Āshūrā' is attached to that day (Muslim 1162), whatever the day of the week on which it falls; the Sunna is to add the 9th of Muharram (Muslim 1134). Ali therefore fasts on Saturday, and preferably also the Friday before it.
 
 </details>
 
@@ -307,28 +168,7 @@ Calculation for Khadija:
 <details>
 <summary>📜 See the answer</summary>
 
-**Analysis:**
-
-| Criterion | Application |
-|-----------|-------------|
-| Type of fast | Voluntary (not obligatory) |
-| Husband's request | Legitimate |
-| Marital rights | To be taken into account |
-
-The hadith is clear: "A woman should not fast [a voluntary fast] while her husband is present except with his permission." (al-Bukhārī 5192)
-
-| Situation | Rule |
-|-----------|------|
-| Husband present and unhappy | Permission required |
-| Husband absent (travelling) | May fast without permission |
-| Obligatory fast (Qada) | No permission needed |
-
-For Fatima:
-- Her fast is **voluntary**
-- Her husband has expressed his displeasure
-- She should **seek a compromise**
-
-> 💡 **Rule:** For the voluntary fast, the **husband's permission** is required. Fatima can negotiate: reduce to one day a week, or choose days when he is away. Marital harmony takes priority over the voluntary.
+> 💡 **Rule:** "A woman does not fast while her husband is present except with his permission" (al-Bukhārī 5192). For her voluntary fast, Fatima needs her husband's permission when he is present.
 
 </details>
 
@@ -367,14 +207,11 @@ For Fatima:
 
 ## 📚 Sources
 
-1. **Al-Mudawwana** — Imam Malik رحمه الله
-2. **Al-Muqaddimât Al-Mumahhadât** — Ibn Rushd Al-Jadd رحمه الله
-3. **Mukhtasar Khalil** — Khalil ibn Ishaq رحمه الله
-4. **Ash-Sharh As-Saghir** — Ad-Dardir رحمه الله
-5. **Al-Qawanin Al-Fiqhiyya** — Ibn Juzayy رحمه الله
-6. **Sahih Al-Bukhari** — Kitab As-Sawm
-7. **Sahih Muslim** — Kitab As-Siyam
-8. **Zad Al-Ma'ad** — Ibn Al-Qayyim رحمه الله
+1. **Al-Muwaṭṭa'** — Imam Mālik (recension of Yaḥyā)
+2. **Ṣaḥīḥ al-Bukhārī**
+3. **Ṣaḥīḥ Muslim**
+4. **Jāmi' at-Tirmidhī**
+5. **Sunan an-Nasā'ī**
 
 ---
 
