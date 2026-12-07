@@ -158,6 +158,23 @@ Marriage is a **contract** concluded by words: an **offer** (ijab) and an **acce
 
 ---
 
+## 7️⃣ The Witnesses
+
+The scholars of the first generations made witnesses a condition of marriage. At-Tirmidhi notes it in his Jami':
+
+> **"The scholars among the Companions of the Prophet ﷺ, then the Tabi'in and others after them, acted on this. They said: there is no marriage without witnesses. Those of the past did not differ on this, except some scholars of later generations."**
+>
+> — **[At-Tirmidhi, Jami', following hadith 1104]**
+
+At-Tirmidhi also reports, from Ishaq, the view of some scholars of Madinah, including Malik: if the witnesses are taken one after the other, the marriage is valid **when it has been announced**.
+
+| What supports it | Source |
+|------------------|--------|
+| 🏛️ **The International Islamic Fiqh Academy** | Marriage requires witnesses (resolution no. 52, 6th session, Jeddah, 1990) |
+| 📖 **The Quran, for divorce and taking back** | "…And bring to witness two just men from among you" (At-Talaq: 2) |
+
+---
+
 ## 📊 Summary Table
 
 | Element | Evidence | What the text says |
@@ -168,6 +185,7 @@ Marriage is a **contract** concluded by words: an **offer** (ijab) and an **acce
 | 📜 **Offer and acceptance** | Al-Bukhari 5135 | "We have married her to you…" |
 | 💰 **The dowry** | An-Nisa: 4 | "And give the women [upon marriage] their [bridal] gifts" |
 | 📢 **Announcement** | An-Nasa'i 3369 | "What distinguishes the lawful from the unlawful…" |
+| 👥 **The witnesses** | At-Tirmidhi, Jami' (following hadith 1104) | No marriage without witnesses, according to the Companions and the Tabi'in |
 
 ---
 
@@ -228,7 +246,7 @@ The Prophet ﷺ said: **"A previously married woman is not married until she is 
 
 > 🤔 **A question for you**:
 >
-> The Sunnah requires a **guardian** and the woman's **consent** for marriage.
+> The Sunnah requires a **guardian** and the woman's **consent** for marriage, and the Companions **witnesses**.
 >
 > **Reflect**:
 > - Why does marriage require both the woman's agreement and that of her guardian?
@@ -246,6 +264,7 @@ The Prophet ﷺ said: **"A previously married woman is not married until she is 
 | 📜 **Offer and acceptance** | "We have married her to you…" (Al-Bukhari 5135); no marriage for a limited time (Muslim 1406) |
 | 💰 **The dowry** | A right of the wife, even if modest (An-Nisa: 4) |
 | 📢 **Announcement** | The drum and the voice (An-Nasa'i 3369) |
+| 👥 **The witnesses** | A condition, according to the Companions and the Tabi'in (At-Tirmidhi, Jami') |
 
 ---
 

@@ -41,6 +41,7 @@ Samira et Youssef se rencontrent au travail. Un jour, ils vont ensemble à la ma
 |-----------|--------|
 | 👨 **Le tuteur** | « Pas de mariage sans tuteur » (Abû Dâwûd 2085) |
 | 🙋‍♀️ **Le consentement de la femme** | « La vierge n'est mariée qu'après avoir donné sa permission » (Al-Bukhârî 5136) |
+| 👥 **Les témoins** | Pas de mariage sans témoins, selon les Compagnons et les Tâbiʿîn (at-Tirmidhî, Jâmiʿ, leçon 3) |
 | 🚫 **L'absence d'empêchement** | « Vous sont interdites… » (An-Nisâ' : 23) |
 | 💰 **La dot** | « Et donnez aux épouses leur mahr » (An-Nisâ' : 4) |
 
@@ -185,7 +186,7 @@ Le Prophète ﷺ a dit : **« Pas de mariage sans tuteur. »** [Abû Dâwûd 208
 
 Et : **« Toute femme qui se marie sans la permission de ses tuteurs, son mariage est nul »** — trois fois. [Abû Dâwûd 2083]
 
-Leur mariage doit donc être conclu selon la Sunna, avec le tuteur de Samira.
+Leur mariage doit donc être conclu selon la Sunna, avec le tuteur de Samira et des témoins (leçon 3).
 
 </details>
 

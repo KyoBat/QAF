@@ -41,6 +41,7 @@ Samira and Youssef meet at work. One day, they go together to the town hall, sig
 |-----------|----------|
 | 👨 **The guardian** | "There is no marriage without a guardian" (Abu Dawud 2085) |
 | 🙋‍♀️ **The woman's consent** | "A virgin is not married until her permission is sought" (Al-Bukhari 5136) |
+| 👥 **The witnesses** | No marriage without witnesses, according to the Companions and the Tabi'in (At-Tirmidhi, Jami', lesson 3) |
 | 🚫 **No impediment** | "Prohibited to you [for marriage] are…" (An-Nisa: 23) |
 | 💰 **The dowry** | "And give the women [upon marriage] their [bridal] gifts" (An-Nisa: 4) |
 
@@ -185,7 +186,7 @@ The Prophet ﷺ said: **"There is no marriage without a guardian."** [Abu Dawud 
 
 And: **"Any woman who marries without the permission of her guardians, her marriage is void"** — three times. [Abu Dawud 2083]
 
-Their marriage must therefore be concluded according to the Sunnah, with Samira's guardian.
+Their marriage must therefore be concluded according to the Sunnah, with Samira's guardian and witnesses (lesson 3).
 
 </details>
 

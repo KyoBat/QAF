@@ -158,6 +158,23 @@ Le mariage est un **contrat** qui se conclut par des paroles : une **offre** (î
 
 ---
 
+## 7️⃣ Les Témoins
+
+Les savants des premières générations ont fait des témoins une condition du mariage. At-Tirmidhî le constate dans son Jâmiʿ :
+
+> **« Les savants parmi les Compagnons du Prophète ﷺ, puis les Tâbiʿîn et d'autres après eux, appliquaient cela. Ils disaient : pas de mariage sans témoins. Ceux d'autrefois n'ont pas divergé là-dessus, sauf quelques savants des générations tardives. »**
+>
+> — **[At-Tirmidhî, Jâmiʿ, à la suite du hadith 1104]**
+
+At-Tirmidhî rapporte aussi, d'après Isḥâq, l'avis de certains savants de Médine, dont Mālik : si les témoins sont pris l'un après l'autre, le mariage est valide **quand il a été annoncé**.
+
+| Ce qui l'appuie | Source |
+|-----------------|--------|
+| 🏛️ **L'Académie internationale du fiqh islamique** | Le mariage exige des témoins (résolution n° 52, 6ᵉ session, Djeddah, 1990) |
+| 📖 **Le Coran, pour le divorce et la reprise** | « …et prenez deux hommes intègres parmi vous comme témoins » (At-Talâq : 2) |
+
+---
+
 ## 📊 Tableau Récapitulatif
 
 | Élément | Preuve | Ce que dit le texte |
@@ -168,6 +185,7 @@ Le mariage est un **contrat** qui se conclut par des paroles : une **offre** (î
 | 📜 **Offre et acceptation** | Al-Bukhârî 5135 | « Nous te l'avons donnée en mariage… » |
 | 💰 **La dot** | An-Nisâ' : 4 | « Donnez aux épouses leur mahr » |
 | 📢 **L'annonce** | An-Nasâ'î 3369 | « Ce qui distingue le licite de l'illicite… » |
+| 👥 **Les témoins** | At-Tirmidhî, Jâmiʿ (à la suite du hadith 1104) | Pas de mariage sans témoins, selon les Compagnons et les Tâbiʿîn |
 
 ---
 
@@ -228,7 +246,7 @@ Le Prophète ﷺ a dit : **« La femme qui a déjà été mariée n'est mariée 
 
 > 🤔 **Question pour toi** :
 >
-> La Sunna exige un **tuteur** et le **consentement** de la femme pour le mariage.
+> La Sunna exige un **tuteur** et le **consentement** de la femme pour le mariage, et les Compagnons des **témoins**.
 >
 > **Réfléchis** :
 > - Pourquoi le mariage demande-t-il à la fois l'accord de la femme et celui de son tuteur ?
@@ -246,6 +264,7 @@ Le Prophète ﷺ a dit : **« La femme qui a déjà été mariée n'est mariée 
 | 📜 **Offre et acceptation** | « Nous te l'avons donnée en mariage… » (Al-Bukhârî 5135) ; pas de mariage à durée limitée (Muslim 1406) |
 | 💰 **La dot** | Un droit de l'épouse, même modeste (An-Nisâ' : 4) |
 | 📢 **L'annonce** | Le tambourin et la voix (An-Nasâ'î 3369) |
+| 👥 **Les témoins** | Une condition, selon les Compagnons et les Tâbiʿîn (at-Tirmidhî, Jâmiʿ) |
 
 ---
 
