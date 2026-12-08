@@ -1,365 +1,173 @@
-export const contentEn = `# 🕌 The Shi'a — Origins, Branches and Responses
+/**
+ * Sects and Refutations - Lesson 007: The Shi'ah
+ * English content — verified version (Qur'an; al-Bukhārī, Muslim; al-Ash'arī, Maqālāt al-Islāmiyyīn; Ibn Ḥajar, Fatḥ al-Bārī)
+ */
 
-## Introduction
+export const contentEn = `# 🕌 The Shi'a — Origin and Branches
 
-The Shi'a constitute one of the largest and oldest sects in Islamic history. This lesson explores their emergence, doctrinal evolution, their numerous branches, and the response of Ahl as-Sunnah to their beliefs.
-
----
-
-# Part 1: The Birth of a Division
-
-## 📜 Definition of the Shi'a
-
-### Etymology
-**Shi'a** (شِيعة): Followers and supporters, as in the verse:
-> ﴾And indeed, among his followers (شِيعَتِهِ) was Ibrahim﴿ [As-Saffat: 83]
-
-### Technical Meaning
-They are those who supported 'Ali رضي الله عنه and claimed his right to the caliphate **directly** after the Prophet ﷺ, believing that the first three caliphs usurped a right that belonged to him.
+> A son questions his father. The son is Muḥammad, known as Ibn al-Ḥanafiyyah. The father is 'Alī ibn Abī Ṭālib, cousin and son-in-law of the Prophet ﷺ. The question is the one that would later divide millions of Muslims.
 
 ---
 
-## 📜 Scene 1: The Day of Saqifa — When the Ummah Chose
+## 💬 "Who Is the Best After the Messenger of Allah?"
 
 <div class="scene-box">
 
-**Medina — Year 11 of Hijra — Hours after the death of the Prophet ﷺ**
+**💬 BETWEEN A FATHER AND HIS SON**
 
-*The news of the death of the Messenger of Allah ﷺ spreads like shockwaves. While 'Ali and the Banu Hashim prepare the blessed body, the Ansar gather at the Saqifa (portico) of Banu Sa'ida.*
+*Muḥammad ibn al-Ḥanafiyyah relates: "I asked my father: Who is the best of people after the Messenger of Allah ﷺ? He said: Abū Bakr. I said: Then who? He said: Then 'Umar. And I feared he would say 'Uthmān, so I said: Then you? He replied:"*
 
-**Abu Bakr** *(arriving with 'Umar and Abu 'Ubayda)*: We heard that you have gathered. What is your matter?
-
-**Sa'd ibn 'Ubadah** *(chief of the Ansar, weakened by illness)*: We propose: "One emir from us, and one emir from you."
-
-**Abu Bakr** *(with calm and wisdom)*: The Arabs will never accept to be ruled by other than Quraysh. The Prophet ﷺ said: "The Imams are from Quraysh."
-
-*The debate intensifies. 'Umar fears the fitna.*
-
-**Abu Bakr** *(extending his hand toward 'Umar and Abu 'Ubayda)*: Pledge allegiance to one of these two men.
-
-**'Umar** *(grasping Abu Bakr's hand)*: Rather to you, O companion of the Prophet in the cave! I pledge allegiance to you!
-
-*The Ansar and the Muhajirun present pledge allegiance to Abu Bakr. Thus the first caliph was chosen.*
+> **« مَا أَنَا إِلاَّ رَجُلٌ مِنَ الْمُسْلِمِينَ »**
+> *"I am only a man among the Muslims."*
+> — Al-Bukhari (3671)
 
 </div>
 
-<div class="quote-box">
-
-**Key Question**: Where was 'Ali?
-
-'Ali رضي الله عنه was busy preparing the body of the Prophet ﷺ for burial — a responsibility that he and the Banu Hashim assumed. He pledged allegiance to Abu Bakr a few days later.
-
-</div>
+> 🎯 **Lesson:** the answer does not come from an opponent of 'Alī, but from 'Alī himself, to his own son.
 
 ---
 
-## ⏳ The Evolution of Shi'ism
-
-### The Beginning: A Political Position (36 H)
-Initially, Shi'ism was merely **political support** for 'Ali during his conflict with Mu'awiya:
-- Those who supported 'Ali = "Shi'at 'Ali"
-- It was not a doctrinal disagreement
-
-### The Doctrinal Transformation
+## 🏛️ The Saqīfah: How Abū Bakr Became Caliph
 
 <div class="scene-box">
 
-**📜 Scene 2: The Entry of the Wolf — 'Abdullah ibn Saba'**
+**🏛️ THE DAY THE PROPHET ﷺ DIED**
 
-**Yemen then Medina — Era of 'Uthman رضي الله عنه**
+*'Ā'ishah relates: the Messenger of Allah ﷺ died; 'Umar, overwhelmed, refused to believe it. Abū Bakr came, uncovered his face, kissed him and said: "You are pure, living and dead." Then he went out and said to the people: "Whoever worshipped Muḥammad, Muḥammad has died; and whoever worships Allah, Allah is living and does not die." The Anṣār had gathered around Sa'd ibn 'Ubādah, under the shelter (saqīfah) of Banū Sā'idah: "A leader from us and a leader from you!" Abū Bakr, 'Umar and Abū 'Ubaydah went to them. Abū Bakr spoke: "We are the leaders, and you are the ministers." He proposed 'Umar or Abū 'Ubaydah. 'Umar said:*
 
-*A Jew named 'Abdullah ibn Saba' feigns Islam. He travels between Muslim cities, sowing discord.*
+> **« بَلْ نُبَايِعُكَ أَنْتَ، فَأَنْتَ سَيِّدُنَا وَخَيْرُنَا وَأَحَبُّنَا إِلَى رَسُولِ اللَّهِ صلى الله عليه وسلم »**
+> *"No, it is to you that we pledge allegiance: you are our master, the best of us and the most beloved of us to the Messenger of Allah ﷺ."*
+> — Al-Bukhari (3668)
 
-**Ibn Saba'** *(whispering to his secret followers)*: How can you accept that 'Ali be the fourth? Every prophet has an heir! Moses had Joshua, 'Isa had Peter... and Muhammad ﷺ has 'Ali!
-
-**A naive person**: But Abu Bakr, 'Umar and 'Uthman...
-
-**Ibn Saba'**: Usurpers! They stole 'Ali's right! Is he not his cousin and son-in-law? Was he not the first man to embrace Islam?
-
-*His poisonous words find listening ears. Later, he would go so far as to claim that 'Ali is divine.*
-
-**'Ali** *(learning of Ibn Saba's excesses)*: I disavow before Allah this man and what he says!
-
-*He ordered the burning of the extremists who deified him.*
+*'Umar took his hand and pledged allegiance to him, and the people pledged allegiance to him.*
 
 </div>
 
----
+'Alī did not pledge allegiance during the months Fāṭimah lived. After her death, he sent for Abū Bakr and said to him: "We know your merit and what Allah has given you; we do not envy you a good that Allah has granted you; but you decided without us, while we thought we had a share, through our kinship with the Messenger of Allah ﷺ." Abū Bakr wept and replied: "By the One in whose hand is my soul, honouring the kin of the Messenger of Allah ﷺ is dearer to me than honouring my own kin." That same day, after the midday prayer, each explained himself publicly, and 'Alī acknowledged Abū Bakr's rights:
 
-## 🌳 The Tree of Shi'ite Branches
+> **« وَتَشَهَّدَ عَلِيٌّ فَعَظَّمَ حَقَّ أَبِي بَكْرٍ، وَحَدَّثَ أَنَّهُ لَمْ يَحْمِلْهُ عَلَى الَّذِي صَنَعَ نَفَاسَةً عَلَى أَبِي بَكْرٍ، وَلاَ إِنْكَارًا لِلَّذِي فَضَّلَهُ اللَّهُ بِهِ »**
+> *"'Alī pronounced the testimony, extolled the right of Abū Bakr, and said that what he had done was due neither to envy of Abū Bakr nor to denial of the superiority Allah had granted him."*
+> — Al-Bukhari (4240)
 
-| Branch | Founder/Position | Presence |
-|--------|-----------------|----------|
-| 🟢 **Zaydiyyah** (closest to Sunnah) | Zayd ibn 'Ali (d. 122H), accept Abu Bakr and 'Umar | Yemen |
-| 🔵 **Imamiyyah Twelvers** | 12 Infallible Imams | Iran, Iraq, Lebanon, Bahrain |
-| 🟣 **Isma'iliyyah** | Separated at 7th Imam, esoteric doctrines | Dispersed |
-| ⚫ **Ghulat** (Extremists) | Deify 'Ali (Nusayriyyah, Druze) | Outside Islam by consensus |
+*The Muslims were glad of it and said: "You have done well."*
 
 ---
 
-# Part 2: The Beliefs of the Imamiyyah Twelvers
+## 📜 Who Are the Shi'ah?
 
-## 🏛️ The Twelve Imams
+Abū al-Ḥasan al-Ash'arī, in his survey of doctrines, divides the Shi'ah into three groups: the **extremists** (*ghulāt*), the **Rāfiḍah** and the **Zaydīs** (*Maqālāt al-Islāmiyyīn*, vol. 1 p. 33). He describes the Rāfiḍah, the main branch, thus:
 
-<div class="quote-box">
+> *"They were called the Rāfiḍah because they rejected the imamate of Abū Bakr and 'Umar. They agree that the Prophet ﷺ designated 'Alī ibn Abī Ṭālib by name as successor, made it manifest and proclaimed it; that most of the Companions went astray by not following him after the Prophet's ﷺ death; that the imamate is obtained only by designation; and that the imam, in a state of dissimulation (taqiyyah), may say that he is not the imam."*
+> — Al-Ash'arī, *Maqālāt al-Islāmiyyīn*, vol. 1 p. 33
 
-**The Chain of Twelve Imams According to the Imamiyyah**:
-
-| # | Imam | Relation | Death |
-|---|------|----------|-------|
-| 1 | 'Ali ibn Abi Talib | Son-in-law of the Prophet ﷺ | 40 H |
-| 2 | Al-Hasan ibn 'Ali | Son of 'Ali | 50 H |
-| 3 | Al-Husayn ibn 'Ali | Son of 'Ali | 61 H |
-| 4 | 'Ali Zayn al-'Abidin | Son of Husayn | 94 H |
-| 5 | Muhammad al-Baqir | Son of Zayn al-'Abidin | 114 H |
-| 6 | Ja'far as-Sadiq | Son of al-Baqir | 148 H |
-| 7 | Musa al-Kazim | Son of Ja'far | 183 H |
-| 8 | 'Ali ar-Rida | Son of Musa | 203 H |
-| 9 | Muhammad al-Jawad | Son of ar-Rida | 220 H |
-| 10 | 'Ali al-Hadi | Son of al-Jawad | 254 H |
-| 11 | Al-Hasan al-'Askari | Son of al-Hadi | 260 H |
-| 12 | Muhammad al-Mahdi | Son of al-'Askari | **Occluded** (according to them) |
-
-</div>
-
-**The 12th Imam — The Hidden Imam**:
-According to the Imamiyyah, the 12th Imam entered into "occultation" in 260 H at the age of 5 and is still living in a cellar, awaiting to reappear at the end of times.
-
----
-
-## ⚖️ The Foundations of Their Belief
-
-### 1. The Imamate (الإمامة)
-
-| Imamite Belief | What They Claim |
-|----------------|-----------------|
-| The Imamate is a **pillar of faith** | Greater than prayer and zakat |
-| The Imamate by **text** (nass) | The Prophet ﷺ explicitly designated 'Ali |
-| The Imams are **infallible** | They never err, like the prophets |
-| The Imams have **knowledge of the unseen** | They know what was and what will be |
-
-### 2. Taqiyyah (التقية) — Dissimulation
-
-<div class="quote-box">
-
-**Definition**: Showing the opposite of what one hides for protection or deception.
-
-**In their books**:
-> "Taqiyyah is nine-tenths of the religion, and whoever has no Taqiyyah has no religion." — Al-Kafi
-
-**The problem**: This doctrine allows them to lie to Sunnis about their true beliefs.
-
-</div>
-
-### 3. Position Toward the Companions — The Heart of the Conflict
+The largest of their branches, which al-Ash'arī calls "the majority of the Shi'ah", believes in **twelve imams** designated one after another: 'Alī, al-Ḥasan, al-Ḥusayn, then nine descendants of al-Ḥusayn, down to Muḥammad ibn al-Ḥasan, *"the absent awaited one who, they claim, will appear and fill the earth with justice"* (vol. 1 p. 34).
 
 <div class="scene-box">
 
-**📜 Scene 3: What They Actually Say in Their Books**
+**⚔️ "YOU HAVE REJECTED ME"**
 
-*In al-Kafi, their most authentic book:*
+*Al-Ash'arī relates: Zayd ibn 'Alī ibn al-Ḥusayn, great-grandson of 'Alī, rose up in Kufa. He preferred 'Alī to all the Companions, but he loved and supported Abū Bakr and 'Umar. When he heard some of those who had pledged allegiance to him criticise Abū Bakr and 'Umar, he reproached them for it. They abandoned him. He said to them: "You have rejected me" (rafaḍtumūnī).*
 
-**Imamite text**: "The people became apostates after the death of the Prophet ﷺ, except for three persons."
-
-*In another passage:*
-
-**Imamite text**: "'Umar is the greatest sinner of this Ummah after Pharaoh and Haman."
-
-*In their 'Ashura rituals:*
-
-**Mourning crowds**: Curse upon those who usurped the right of Fatima! Curse upon those who broke her rib!
+*— Al-Ash'arī, Maqālāt al-Islāmiyyīn, vol. 1 p. 68-69*
 
 </div>
 
-**What they believe about the Companions**:
-- ❌ Abu Bakr, 'Umar, 'Uthman = usurping disbelievers
-- ❌ 'A'ishah = slandered and cursed
-- ❌ The majority of the Companions = apostates
-- ✅ Only a few Companions remained faithful according to them
+Those who stayed with him are the **Zaydīs**: they prefer 'Alī without rejecting Abū Bakr and 'Umar.
 
 ---
 
-### 4. The Return (الرجعة)
+## 💚 The People of the Prophet's ﷺ House
 
-Belief in the return of some dead before the Day of Judgment:
-- The Imams will return to rule
-- Their enemies (Abu Bakr, 'Umar...) will return to be punished
-- ⚠️ No basis in the Quran or authentic Sunnah
-
----
-
-# Part 3: Refutation by Proofs
-
-## 📖 On the Imamate of 'Ali by Text
+Ahl as-Sunnah love the family of the Prophet ﷺ, by his command:
 
 <div class="scene-box">
 
-**📜 Scene 4: 'Ali Himself Refutes This Claim**
+**💚 BY THE POOL OF KHUMM**
 
-**A man**: O Commander of the Believers! Did the Prophet ﷺ entrust you with something that he did not entrust to others?
+*Zayd ibn Arqam relates: one day the Messenger of Allah ﷺ stood up to address us, by a watering place called Khumm, between Mecca and Medina. He praised Allah, exhorted and reminded, then said:*
 
-**'Ali رضي الله عنه**: No, by the One Who split the grain and created the soul! I have nothing except the understanding that Allah grants a man of the Book, and what is in this paper.
+> **« أَمَّا بَعْدُ أَلاَ أَيُّهَا النَّاسُ فَإِنَّمَا أَنَا بَشَرٌ يُوشِكُ أَنْ يَأْتِيَ رَسُولُ رَبِّي فَأُجِيبَ وَأَنَا تَارِكٌ فِيكُمْ ثَقَلَيْنِ أَوَّلُهُمَا كِتَابُ اللَّهِ فِيهِ الْهُدَى وَالنُّورُ فَخُذُوا بِكِتَابِ اللَّهِ وَاسْتَمْسِكُوا بِهِ »**
+> *"O people, I am only a man: the messenger of my Lord will soon come and I shall answer. I am leaving among you two weighty things: the first is the Book of Allah, in which is guidance and light; so take the Book of Allah and hold fast to it."*
+> — Muslim (2408)
 
-**The man**: What is in this paper?
-
-**'Ali**: The rulings of blood money, the liberation of captives, and that a Muslim is not killed for a disbeliever.
-
-*[Reported by al-Bukhari]*
+*He urged them to follow the Book of Allah, then said: "And the people of my house: I remind you of Allah concerning the people of my house", three times. Zayd was asked who they were; he named the family of 'Alī, of 'Aqīl, of Ja'far and of al-'Abbās.*
 
 </div>
 
-<div class="quote-box">
+'Alī himself would swear:
 
-**Decisive Arguments Against the "Nass"** (textual designation):
+> **« وَالَّذِي فَلَقَ الْحَبَّةَ وَبَرَأَ النَّسَمَةَ إِنَّهُ لَعَهْدُ النَّبِيِّ الأُمِّيِّ صلى الله عليه وسلم إِلَىَّ أَنْ لاَ يُحِبَّنِي إِلاَّ مُؤْمِنٌ وَلاَ يُبْغِضَنِي إِلاَّ مُنَافِقٌ »**
+> *"By the One who split the seed and created the soul, it is a covenant of the unlettered Prophet ﷺ to me: none loves me but a believer, and none hates me but a hypocrite."*
+> — Muslim (78)
 
-1. **If the Prophet ﷺ had designated 'Ali**, why did 'Ali pledge allegiance to Abu Bakr, 'Umar, and 'Uthman?
+And the Prophet ﷺ said to him, when setting out for Tabūk:
 
-2. **If the Prophet ﷺ had designated 'Ali**, why did 'Ali never use this argument when he needed it most (Saqifa, 'Umar's Shura)?
-
-3. **The sons of 'Ali** — Al-Hasan and al-Husayn — pledged allegiance to Mu'awiya and never claimed any "divine right."
-
-</div>
-
----
-
-## 📖 On the Infallibility of the Imams
-
-**No proof** in the Quran or authentic Sunnah.
-
-**Moreover, the "Imams" themselves never claimed infallibility**:
-
-> Ja'far as-Sadiq said: "I am only a man, I am right and I err."
+> **« أَلاَ تَرْضَى أَنْ تَكُونَ مِنِّي بِمَنْزِلَةِ هَارُونَ مِنْ مُوسَى إِلاَّ أَنَّهُ لَيْسَ نَبِيٌّ بَعْدِي »**
+> *"Are you not pleased to be to me as Aaron was to Moses, except that there is no prophet after me?"*
+> — Al-Bukhari (4416)
 
 ---
 
-## 📖 On Insulting the Companions — Verses of Defense
+## 🔍 What 'Alī Himself Said
 
-<div class="quote-box">
+Ibn Ḥajar explains that Abū Juḥayfah asked this question because some Shi'ah claimed that the people of the House, especially 'Alī, held things of revelation which the Prophet ﷺ had reserved for them (*Fatḥ al-Bārī*, vol. 1 p. 204):
 
-**Allah تعالى has promised Paradise to the Companions**:
+> **« قُلْتُ لِعَلِيٍّ هَلْ عِنْدَكُمْ كِتَابٌ قَالَ لاَ، إِلاَّ كِتَابُ اللَّهِ، أَوْ فَهْمٌ أُعْطِيَهُ رَجُلٌ مُسْلِمٌ، أَوْ مَا فِي هَذِهِ الصَّحِيفَةِ »**
+> *"I said to 'Alī: Do you have any [special] writing? He said: No, nothing but the Book of Allah, or an understanding given to a Muslim man, or what is in this sheet."*
+> — Al-Bukhari (111)
 
-> ﴾Allah was pleased with the believers when they pledged allegiance to you under the tree﴿ [Al-Fath: 18]
-
-> ﴾The first forerunners among the Emigrants and the Helpers, and those who followed them in goodness, Allah is pleased with them and they are pleased with Him﴿ [At-Tawbah: 100]
-
-**The Prophet ﷺ said**:
-> "Do not insult my Companions! By the One in Whose Hand is my soul, if one of you spent the equivalent of Mount Uhud in gold, he would not reach the mudd of one of them nor even half of it." [Al-Bukhari & Muslim]
-
-</div>
+The sheet contained the rules of blood money, of freeing the captive, and "a Muslim is not killed for a disbeliever".
 
 ---
 
-## 🔍 The Fatal Contradiction
+## 🛡️ The Companions in the Qur'an
 
-<div class="scene-box">
+> **﴿ لَقَدْ رَضِيَ اللَّهُ عَنِ الْمُؤْمِنِينَ إِذْ يُبَايِعُونَكَ تَحْتَ الشَّجَرَةِ فَعَلِمَ مَا فِي قُلُوبِهِمْ ﴾**
+> *"Certainly was Allah pleased with the believers when they pledged allegiance to you, [O Muhammad], under the tree, and He knew what was in their hearts"* [Al-Fath : 18]
 
-**📜 Scene 5: The Reasoning That Confounds Them**
+> **﴿ وَالسَّابِقُونَ الْأَوَّلُونَ مِنَ الْمُهَاجِرِينَ وَالْأَنْصَارِ وَالَّذِينَ اتَّبَعُوهُمْ بِإِحْسَانٍ رَضِيَ اللَّهُ عَنْهُمْ وَرَضُوا عَنْهُ ﴾**
+> *"And the first forerunners [in the faith] among the Muhajireen and the Ansar and those who followed them with good conduct - Allah is pleased with them and they are pleased with Him"* [At-Tawbah : 100]
 
-**Teacher**: Think carefully... According to them, the Imams are infallible and know the unseen.
+> **« لاَ تَسُبُّوا أَصْحَابِي، فَلَوْ أَنَّ أَحَدَكُمْ أَنْفَقَ مِثْلَ أُحُدٍ ذَهَبًا مَا بَلَغَ مُدَّ أَحَدِهِمْ وَلاَ نَصِيفَهُ »**
+> *"Do not insult my Companions: if one of you spent the like of Mount Uḥud in gold, it would not reach a handful of one of them, nor half of it."*
+> — Al-Bukhari (3673)
 
-**Student**: Yes, that's what they claim.
+The Prophet ﷺ also forbade the gestures of wailing, whatever the bereavement and whoever is mourned:
 
-**Teacher**: Al-Hasan, the 2nd Imam, ceded the caliphate to Mu'awiya and made peace with him. Mu'awiya is, according to them, the sworn enemy of the Ahl al-Bayt.
-
-**Student**: That's what they say.
-
-**Teacher**: So either Al-Hasan was not infallible — since he made peace with "the enemy" — or his peace with Mu'awiya was the right decision, which refutes all their hatred toward the Companions.
-
-**Student**: They cannot have both...
-
-**Teacher**: Exactly. Their system collapses from within.
-
-</div>
+> **« لَيْسَ مِنَّا مَنْ لَطَمَ الْخُدُودَ، وَشَقَّ الْجُيُوبَ، وَدَعَا بِدَعْوَى الْجَاهِلِيَّةِ »**
+> *"He is not one of us who strikes his cheeks, tears his garments and utters the cries of the age of ignorance."*
+> — Al-Bukhari (1294)
 
 ---
 
-# Part 4: Contemporary Case Studies
+## ⚖️ Two Readings of the Same History
 
-## 🎯 Case 1: "Sunnis and Shi'ites are the same, right?"
-
-**A friend tells you**: "The differences between Sunnis and Shi'ites are minor, it's just politics."
-
-**Question**: How do you respond?
-
-**Answer**:
-| Subject | Sunnis | Shi'ite Imamiyyah |
-|---------|--------|-------------------|
-| The Companions | All honored | The majority excommunicated |
-| The Imamate | Not a pillar | Pillar of faith |
-| Abu Bakr, 'Umar | Best after the Prophet ﷺ | Cursed usurpers |
-| 'A'ishah | Mother of the Believers | Slandered |
-| The Quran | Preserved | Some say it is falsified |
-
-⚠️ **These are not minor differences** — it is insulting the best of the Ummah.
+| Question | The Rāfiḍah (according to al-Ash'arī) | The authentic texts |
+|:--|:--|:--|
+| **The succession** | 'Alī designated by name | 'Alī: "Abū Bakr, then 'Umar" (Al-Bukhari 3671); public allegiance (Al-Bukhari 4240) |
+| **The Companions** | Most of them astray | Allah is pleased with them (Al-Fath 18, At-Tawbah 100) |
+| **'Alī's knowledge** | Knowledge handed down to the imams | The Book of Allah and a sheet (Al-Bukhari 111) |
+| **Ahl al-Bayt** | Designated imams | Loved and honoured (Muslim 2408, 78) |
 
 ---
 
-## 🎯 Case 2: Visiting Shrines (Tombs of the Imams)
+## 🤲 Supplication
 
-**Question**: What is the ruling on the Shi'ite pilgrimage to the tombs of the Imams?
-
-**Answer**:
-- 🔴 **Calling upon the dead** = Major shirk
-- 🔴 **Circumambulating the tombs** = Imitation of Hajj rites
-- 🔴 **Believing that the Imam hears and responds** = Attributing a divine attribute
+> **﴿ رَبَّنَا اغْفِرْ لَنَا وَلِإِخْوَانِنَا الَّذِينَ سَبَقُونَا بِالْإِيمَانِ وَلَا تَجْعَلْ فِي قُلُوبِنَا غِلًّا لِلَّذِينَ آمَنُوا رَبَّنَا إِنَّكَ رَءُوفٌ رَحِيمٌ ﴾**
+> *"Our Lord, forgive us and our brothers who preceded us in faith and put not in our hearts [any] resentment toward those who have believed. Our Lord, indeed You are Kind and Merciful."* [Al-Hashr : 10]
 
 ---
 
-## 🎯 Case 3: The 'Ashura Beatings
+## 🗺️ Mind Map: Lesson Summary
 
-**Question**: What is the ruling on the flagellations and self-inflicted wounds that some Shi'ites perform during 'Ashura?
+| 🎯 Point | 📋 What to remember | 📝 Proof |
+|:---|:---|:---|
+| **💬 'ALĪ'S WORDS** | Abū Bakr, then 'Umar | Al-Bukhari 3671 |
+| **🏛️ THE SAQĪFAH** | Allegiance to Abū Bakr, then 'Alī's reconciliation | Al-Bukhari 3668, 4240 |
+| **📜 THE BRANCHES** | Extremists, Rāfiḍah, Zaydīs; twelve imams | Maqālāt vol. 1 p. 33-34, 68-69 |
+| **💚 AHL AL-BAYT** | The Book of Allah, and "I remind you of Allah concerning the people of my house" | Muslim 2408, 78, Al-Bukhari 4416 |
+| **🔍 NO SECRET** | The Book of Allah and a sheet | Al-Bukhari 111, Fatḥ al-Bārī vol. 1 p. 204 |
+| **🛡️ THE COMPANIONS** | Allah is pleased with them; do not insult them | Al-Fath 18, At-Tawbah 100, Al-Bukhari 3673 |
 
-**Answer**:
-- ❌ **The Prophet ﷺ forbade** striking the face and tearing garments in mourning
-- ❌ **Al-Husayn رضي الله عنه** would never have approved of this
-- ❌ These practices come from **pre-Islamic pagan rituals**
-
----
-
-# Part 5: Summary Table of Branches
-
-| Branch | Position Toward the Sahaba | Doctrinal Excesses | Ruling |
-|--------|---------------------------|-------------------|--------|
-| **Zaydiyyah** | Accept Abu Bakr and 'Umar | Few excesses | Closest to the Sunnah |
-| **Imamiyyah** | Excommunicate the majority | Imamate, Taqiyyah, Raj'ah | Grave innovators |
-| **Isma'iliyyah** | Reject the Companions | Esotericism, Batiniyyah | Dangerous sects |
-| **Ghulat** (Nusayris, Druze) | Total rejection | Deification of 'Ali | **Disbelievers** by consensus |
-
----
-
-## 💡 The Balanced Position of Ahl as-Sunnah
-
-<div class="quote-box">
-
-**Toward 'Ali and Ahl al-Bayt**:
-- ✅ We love them for Allah
-- ✅ We recognize their immense virtues
-- ✅ 'Ali is the 4th Rightly-Guided Caliph
-
-**Toward the other Companions**:
-- ✅ We love them all
-- ✅ We refuse to judge in their conflicts
-- ✅ We ask Allah to be pleased with them all
-
-**We reject**:
-- ❌ The excess of the Nawasib (those who hate 'Ali)
-- ❌ The excess of the Rawafid (those who reject the Companions)
-
-</div>
-
-> The Prophet ﷺ said concerning 'Ali: "Only a believer will love you, and only a hypocrite will hate you." [Muslim]
-
-But loving 'Ali does not mean hating Abu Bakr and 'Umar!
-
----
-
-## ✅ Conclusion
-
-1. **Shi'ism began** as a political position, then transformed into a doctrinal sect
-2. **The branches vary** — from moderates (Zaydiyyah) to extremists (Ghulat)
-3. **The Imamate by text, infallibility, and rejection of the Companions** are grave innovations
-4. **Ahl as-Sunnah** love all the Companions and the Ahl al-Bayt without excess or neglect
-
----
-
-*O Lord, increase me in knowledge*`;
+> 💡 **Where do these words come from?** The description of the Shi'ah and the account of Zayd ibn 'Alī were read in Abū al-Ḥasan al-Ash'arī's *Maqālāt al-Islāmiyyīn* (Nu'aym Zarzūr ed., al-Maktabah al-'Aṣriyyah, 1426/2005), vol. 1 p. 33-34 and 68-69; Ibn Ḥajar's explanation in *Fatḥ al-Bārī* (as-Salafiyyah ed., Cairo), vol. 1 p. 204. To go further, study these sources with a teacher: draw close to the scholars and trusted teachers of your town, and put your questions to them. ﴿ So ask the people of the message if you do not know ﴾ [An-Nahl : 43]
+`;

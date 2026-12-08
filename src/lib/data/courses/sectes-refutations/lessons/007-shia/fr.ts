@@ -1,365 +1,173 @@
-export const contentFr = `# 🕌 Les Shi'a — Origine, Branches et Réponses
+/**
+ * Courants et réfutations - Leçon 007 : Les Chiites
+ * Contenu en Français — version vérifiée (Coran ; al-Bukhārī, Muslim ; al-Ash'arī, Maqālāt al-Islāmiyyīn)
+ */
 
-## Introduction
+export const contentFr = `# 🕌 Les Shi'a — Origine et Branches
 
-Les Shi'a constituent l'une des plus grandes et anciennes sectes de l'histoire islamique. Cette leçon explore leur naissance, leur évolution doctrinale, leurs nombreuses branches, et la réponse d'Ahl as-Sunnah à leurs croyances.
-
----
-
-# Partie 1 : Naissance d'une division
-
-## 📜 Définition des Shi'a
-
-### Étymologie
-**Shi'a** (شِيعة) : Les partisans et alliés, comme dans le verset :
-> ﴾Et Ibrahim était certes de ses partisans (شِيعَتِهِ)﴿ [As-Saffat : 83]
-
-### Terminologie technique
-Ce sont ceux qui ont soutenu 'Ali رضي الله عنه et ont affirmé son droit au califat **directement** après le Prophète ﷺ, estimant que les trois premiers califes ont usurpé un droit qui lui revenait.
+> Un fils interroge son père. Le fils, c'est Muḥammad, qu'on appelle Ibn al-Ḥanafiyya. Le père, c'est 'Alī ibn Abī Ṭālib, cousin et gendre du Prophète ﷺ. La question est celle qui, plus tard, divisera des millions de musulmans.
 
 ---
 
-## 📜 Scène 1 : Le Jour de la Saqifa — Quand la Oumma a choisi
+## 💬 « Qui Est le Meilleur Après le Messager d'Allah ? »
 
 <div class="scene-box">
 
-**Médine — An 11 de l'Hégire — Quelques heures après la mort du Prophète ﷺ**
+**💬 ENTRE UN PÈRE ET SON FILS**
 
-*La nouvelle de la mort du Messager d'Allah ﷺ se répand comme une onde de choc. Pendant que 'Ali et les Banu Hashim préparent le corps béni, les Ansar se réunissent dans la Saqifa (le porche) des Banu Sa'ida.*
+*Muḥammad ibn al-Ḥanafiyya raconte : « J'ai demandé à mon père : Qui est le meilleur des gens après le Messager d'Allah ﷺ ? Il dit : Abū Bakr. Je dis : Puis qui ? Il dit : Puis 'Umar. Et j'ai craint qu'il ne dise 'Uthmān, alors j'ai dit : Puis toi ? Il répondit : »*
 
-**Abu Bakr** *(arrivant avec 'Umar et Abu 'Ubayda)* : Nous avons entendu que vous vous étiez réunis. Qu'avez-vous ?
-
-**Sa'd ibn 'Ubadah** *(chef des Ansar, affaibli par la maladie)* : Nous proposons : "Un émir parmi nous, et un émir parmi vous."
-
-**Abu Bakr** *(avec calme et sagesse)* : Les Arabes n'accepteront jamais d'être gouvernés par d'autres que Quraysh. Le Prophète ﷺ a dit : "Les imams sont de Quraysh."
-
-*Le débat s'intensifie. 'Umar craint la fitna.*
-
-**Abu Bakr** *(tendant sa main vers 'Umar et Abu 'Ubayda)* : Prêtez allégeance à l'un de ces deux hommes.
-
-**'Umar** *(saisissant la main d'Abu Bakr)* : Plutôt à toi, ô compagnon du Prophète dans la grotte ! Je te fais allégeance !
-
-*Les Ansar et les Muhajirin présents prêtent allégeance à Abu Bakr. Ainsi fut choisi le premier calife.*
+> **« مَا أَنَا إِلاَّ رَجُلٌ مِنَ الْمُسْلِمِينَ »**
+> *« Je ne suis qu'un homme parmi les musulmans. »*
+> — Al-Bukhari (3671)
 
 </div>
 
-<div class="quote-box">
-
-**Question clé** : Où était 'Ali ?
-
-'Ali رضي الله عنه était occupé à préparer le corps du Prophète ﷺ pour l'enterrement — une responsabilité que lui et les Banu Hashim assumaient. Il prêtera allégeance à Abu Bakr quelques jours plus tard.
-
-</div>
+> 🎯 **Leçon :** la réponse ne vient pas d'un adversaire de 'Alī, mais de 'Alī lui-même, à son propre fils.
 
 ---
 
-## ⏳ L'évolution du Chi'isme
-
-### Le début : Une position politique (36 H)
-Au départ, le chi'isme n'était qu'un **soutien politique** à 'Ali lors de son conflit avec Mu'awiya :
-- Ceux qui soutenaient 'Ali = "Shi'at 'Ali"
-- Ce n'était pas un désaccord doctrinal
-
-### La transformation doctrinale
+## 🏛️ La Saqīfa : Comment Abū Bakr Devint Calife
 
 <div class="scene-box">
 
-**📜 Scène 2 : L'entrée du loup — 'Abdullah ibn Saba'**
+**🏛️ LE JOUR DE LA MORT DU PROPHÈTE ﷺ**
 
-**Yémen puis Médine — Époque de 'Uthman رضي الله عنه**
+*'Ā'isha raconte : le Messager d'Allah ﷺ mourut ; 'Umar, bouleversé, refusait d'y croire. Abū Bakr arriva, découvrit son visage, l'embrassa et dit : « Tu es pur, vivant et mort. » Puis il sortit et dit aux gens : « Quiconque adorait Muḥammad, Muḥammad est mort ; et quiconque adore Allah, Allah est vivant et ne meurt pas. » Les Anṣār s'étaient réunis autour de Sa'd ibn 'Ubāda, sous l'auvent (saqīfa) des Banū Sā'ida : « Un chef de chez nous et un chef de chez vous ! » Abū Bakr, 'Umar et Abū 'Ubayda allèrent les trouver. Abū Bakr parla : « Nous sommes les chefs, et vous êtes les conseillers. » Il proposa 'Umar ou Abū 'Ubayda. 'Umar dit :*
 
-*Un homme juif nommé 'Abdullah ibn Saba' feint l'Islam. Il voyage entre les villes musulmanes, semant la discorde.*
+> **« بَلْ نُبَايِعُكَ أَنْتَ، فَأَنْتَ سَيِّدُنَا وَخَيْرُنَا وَأَحَبُّنَا إِلَى رَسُولِ اللَّهِ صلى الله عليه وسلم »**
+> *« Non, c'est à toi que nous prêtons allégeance : tu es notre maître, le meilleur d'entre nous et le plus aimé du Messager d'Allah ﷺ. »*
+> — Al-Bukhari (3668)
 
-**Ibn Saba'** *(murmurant à ses adeptes secrets)* : Comment pouvez-vous accepter que 'Ali soit le quatrième ? Chaque prophète a un héritier ! Moïse avait Josué, 'Isa avait Pierre... et Muhammad ﷺ a 'Ali !
-
-**Un naïf** : Mais Abu Bakr, 'Umar et 'Uthman...
-
-**Ibn Saba'** : Des usurpateurs ! Ils ont volé le droit de 'Ali ! N'est-il pas son cousin et gendre ? N'a-t-il pas été le premier homme à embrasser l'Islam ?
-
-*Ses paroles empoisonnées trouvent des oreilles. Plus tard, il ira jusqu'à prétendre que 'Ali est divin.*
-
-**'Ali** *(apprenant les excès d'Ibn Saba')* : Je me désavoue devant Allah de cet homme et de ce qu'il dit !
-
-*Il ordonna de brûler les extrémistes qui le divinisaient.*
+*'Umar prit sa main et lui prêta allégeance, et les gens lui prêtèrent allégeance.*
 
 </div>
 
----
+'Alī ne prêta pas allégeance pendant les mois où vécut Fāṭima. Après sa mort, il fit venir Abū Bakr chez lui et lui dit : « Nous connaissons ton mérite et ce qu'Allah t'a donné ; nous ne t'envions pas un bien qu'Allah t'a accordé ; mais tu as décidé sans nous, alors que nous pensions avoir une part, par notre parenté avec le Messager d'Allah ﷺ. » Abū Bakr pleura et répondit : « Par Celui qui tient mon âme, honorer la parenté du Messager d'Allah ﷺ m'est plus cher que d'honorer ma propre parenté. » Le jour même, après la prière du midi, chacun s'expliqua publiquement, et 'Alī reconnut les droits d'Abū Bakr :
 
-## 🌳 L'arbre des branches Shi'ites
+> **« وَتَشَهَّدَ عَلِيٌّ فَعَظَّمَ حَقَّ أَبِي بَكْرٍ، وَحَدَّثَ أَنَّهُ لَمْ يَحْمِلْهُ عَلَى الَّذِي صَنَعَ نَفَاسَةً عَلَى أَبِي بَكْرٍ، وَلاَ إِنْكَارًا لِلَّذِي فَضَّلَهُ اللَّهُ بِهِ »**
+> *« 'Alī prononça l'attestation, exalta le droit d'Abū Bakr, et dit que ce qu'il avait fait n'était dû ni à la jalousie envers Abū Bakr, ni au refus de la supériorité qu'Allah lui avait accordée. »*
+> — Al-Bukhari (4240)
 
-| Branche | Fondateur/Position | Présence |
-|---------|-------------------|----------|
-| 🟢 **Zaydiyyah** (les plus proches de la Sunnah) | Zayd ibn 'Ali (m. 122H), acceptent Abu Bakr et 'Umar | Yémen |
-| 🔵 **Imamiyyah Duodécimains** | 12 Imams infaillibles | Iran, Irak, Liban, Bahreïn |
-| 🟣 **Isma'iliyyah** | Séparés au 7ème imam, doctrines ésotériques | Dispersés |
-| ⚫ **Ghulat** (Extrémistes) | Divinisent 'Ali (Nusayriyyah, Druzes) | Sortis de l'Islam par consensus |
+*Les musulmans s'en réjouirent et dirent : « Tu as bien fait. »*
 
 ---
 
-# Partie 2 : Les croyances des Imamiyyah Duodécimains
+## 📜 Qui Sont les Chiites ?
 
-## 🏛️ Les Douze Imams
+Abū al-Ḥasan al-Ash'arī, dans son recensement des doctrines, classe les Chiites en trois groupes : les **extrémistes** (*ghulāt*), les **Rāfiḍa** et les **Zaydites** (*Maqālāt al-Islāmiyyīn*, t. 1 p. 33). Il décrit ainsi les Rāfiḍa, la branche principale :
 
-<div class="quote-box">
+> *« On les a appelés Rāfiḍa parce qu'ils ont rejeté l'imamat d'Abū Bakr et de 'Umar. Ils s'accordent pour dire que le Prophète ﷺ a désigné nommément 'Alī ibn Abī Ṭālib comme successeur, qu'il l'a manifesté et proclamé ; que la plupart des Compagnons se sont égarés en ne le suivant pas après la mort du Prophète ﷺ ; que l'imamat ne s'obtient que par désignation ; et qu'il est permis à l'imam, en état de dissimulation (taqiyya), de dire qu'il n'est pas imam. »*
+> — Al-Ash'arī, *Maqālāt al-Islāmiyyīn*, t. 1 p. 33
 
-**La chaîne des Douze Imams selon les Imamiyyah** :
-
-| # | Imam | Relation | Décès |
-|---|------|----------|-------|
-| 1 | 'Ali ibn Abi Talib | Gendre du Prophète ﷺ | 40 H |
-| 2 | Al-Hasan ibn 'Ali | Fils de 'Ali | 50 H |
-| 3 | Al-Husayn ibn 'Ali | Fils de 'Ali | 61 H |
-| 4 | 'Ali Zayn al-'Abidin | Fils de Husayn | 94 H |
-| 5 | Muhammad al-Baqir | Fils de Zayn al-'Abidin | 114 H |
-| 6 | Ja'far as-Sadiq | Fils d'al-Baqir | 148 H |
-| 7 | Musa al-Kazim | Fils de Ja'far | 183 H |
-| 8 | 'Ali ar-Rida | Fils de Musa | 203 H |
-| 9 | Muhammad al-Jawad | Fils d'ar-Rida | 220 H |
-| 10 | 'Ali al-Hadi | Fils d'al-Jawad | 254 H |
-| 11 | Al-Hasan al-'Askari | Fils d'al-Hadi | 260 H |
-| 12 | Muhammad al-Mahdi | Fils d'al-'Askari | **Occulté** (selon eux) |
-
-</div>
-
-**Le 12ème Imam — L'Imam caché** :
-Selon les Imamiyyah, le 12ème imam serait entré dans une "occultation" en 260 H à l'âge de 5 ans et vivrait toujours dans une grotte, attendant de réapparaître à la fin des temps.
-
----
-
-## ⚖️ Les fondements de leur croyance
-
-### 1. L'Imamat (الإمامة)
-
-| Croyance Imamite | Ce qu'ils disent |
-|------------------|------------------|
-| L'Imamat est un **pilier de la foi** | Plus important que la prière et la zakat |
-| L'Imamat par le **texte** (nass) | Le Prophète ﷺ aurait désigné 'Ali explicitement |
-| Les Imams sont **infaillibles** | Ils ne se trompent jamais, comme les prophètes |
-| Les Imams ont la **science de l'invisible** | Ils savent ce qui fut et ce qui sera |
-
-### 2. La Taqiyyah (التقية) — La dissimulation
-
-<div class="quote-box">
-
-**Définition** : Montrer le contraire de ce qu'on cache pour se protéger ou tromper.
-
-**Dans leurs livres** :
-> "La Taqiyyah est neuf dixièmes de la religion, et celui qui n'a pas de Taqiyyah n'a pas de religion." — Al-Kafi
-
-**Le problème** : Cette doctrine leur permet de mentir aux sunnites sur leurs vraies croyances.
-
-</div>
-
-### 3. Position envers les Compagnons — Le cœur du conflit
+La plus grande de leurs branches, qu'al-Ash'arī appelle « la majorité des Chiites », croit en **douze imams** désignés l'un après l'autre : 'Alī, al-Ḥasan, al-Ḥusayn, puis neuf descendants d'al-Ḥusayn, jusqu'à Muḥammad ibn al-Ḥasan, *« l'absent attendu, qui, disent-ils, apparaîtra et remplira la terre de justice »* (t. 1 p. 34).
 
 <div class="scene-box">
 
-**📜 Scène 3 : Ce qu'ils disent vraiment dans leurs livres**
+**⚔️ « VOUS M'AVEZ REJETÉ »**
 
-*Dans al-Kafi, leur livre le plus authentique :*
+*Al-Ash'arī raconte : Zayd ibn 'Alī ibn al-Ḥusayn, arrière-petit-fils de 'Alī, se souleva à Kūfa. Il préférait 'Alī à tous les Compagnons, mais il aimait et soutenait Abū Bakr et 'Umar. Quand il entendit certains de ceux qui lui avaient prêté allégeance critiquer Abū Bakr et 'Umar, il le leur reprocha. Ils l'abandonnèrent. Il leur dit : « Vous m'avez rejeté » (rafaḍtumūnī).*
 
-**Texte Imamite** : "Les gens sont devenus apostats après la mort du Prophète ﷺ, sauf trois personnes."
-
-*Dans un autre passage :*
-
-**Texte Imamite** : "'Umar est le plus grand pécheur de cette Oumma après Pharaon et Haman."
-
-*Dans leurs rituels de 'Ashura :*
-
-**Foules en deuil** : Malédiction sur ceux qui ont usurpé le droit de Fatima ! Malédiction sur ceux qui ont brisé sa côte !
+*— Al-Ash'arī, Maqālāt al-Islāmiyyīn, t. 1 p. 68-69*
 
 </div>
 
-**Ce qu'ils croient sur les Compagnons** :
-- ❌ Abu Bakr, 'Umar, 'Uthman = usurpateurs mécréants
-- ❌ 'A'ishah = diffamée et maudite
-- ❌ La majorité des Compagnons = apostats
-- ✅ Seuls quelques Compagnons sont restés fidèles selon eux
+Ceux qui restèrent avec lui sont les **Zaydites** : ils préfèrent 'Alī sans rejeter Abū Bakr et 'Umar.
 
 ---
 
-### 4. Le Retour (الرجعة)
+## 💚 Les Gens de la Maison du Prophète ﷺ
 
-Croyance au retour de certains morts avant le Jour du Jugement :
-- Les Imams reviendront pour gouverner
-- Leurs ennemis (Abu Bakr, 'Umar...) reviendront pour être châtiés
-- ⚠️ Aucune base coranique ou dans la Sunnah authentique
-
----
-
-# Partie 3 : Réfutation par les preuves
-
-## 📖 Sur l'Imamat de 'Ali par le texte
+Ahl as-Sunna aiment la famille du Prophète ﷺ, sur son ordre :
 
 <div class="scene-box">
 
-**📜 Scène 4 : 'Ali lui-même réfute cette prétention**
+**💚 AU BORD DE L'ÉTANG DE KHUMM**
 
-**Un homme** : Ô Commandeur des Croyants ! Le Prophète ﷺ t'a-t-il confié quelque chose qu'il n'a pas confié aux autres ?
+*Zayd ibn Arqam raconte : un jour, le Messager d'Allah ﷺ se leva pour nous parler, près d'un point d'eau appelé Khumm, entre La Mecque et Médine. Il loua Allah, exhorta et rappela, puis dit :*
 
-**'Ali رضي الله عنه** : Non, par Celui qui a fendu le grain et créé l'âme ! Je n'ai rien qu'il ne leur a pas donné, sauf la compréhension qu'Allah accorde à un homme du Livre, et ce qui est dans cette feuille.
+> **« أَمَّا بَعْدُ أَلاَ أَيُّهَا النَّاسُ فَإِنَّمَا أَنَا بَشَرٌ يُوشِكُ أَنْ يَأْتِيَ رَسُولُ رَبِّي فَأُجِيبَ وَأَنَا تَارِكٌ فِيكُمْ ثَقَلَيْنِ أَوَّلُهُمَا كِتَابُ اللَّهِ فِيهِ الْهُدَى وَالنُّورُ فَخُذُوا بِكِتَابِ اللَّهِ وَاسْتَمْسِكُوا بِهِ »**
+> *« Ô gens, je ne suis qu'un homme : le messager de mon Seigneur va bientôt venir et je répondrai. Je laisse parmi vous deux choses précieuses : la première est le Livre d'Allah, qui contient la guidance et la lumière ; prenez le Livre d'Allah et tenez-vous-y. »*
+> — Muslim (2408)
 
-**L'homme** : Qu'y a-t-il dans cette feuille ?
-
-**'Ali** : Les règles du prix du sang, la libération du captif, et que le musulman ne soit pas tué pour un mécréant.
-
-*[Rapporté par al-Bukhari]*
+*Il encouragea à suivre le Livre d'Allah, puis dit : « Et les gens de ma maison : je vous rappelle Allah au sujet des gens de ma maison », trois fois. On demanda à Zayd qui ils étaient ; il cita la famille de 'Alī, celle de 'Aqīl, celle de Ja'far et celle d'al-'Abbās.*
 
 </div>
 
-<div class="quote-box">
+'Alī lui-même jurait :
 
-**Arguments décisifs contre le "Nass"** (la désignation textuelle) :
+> **« وَالَّذِي فَلَقَ الْحَبَّةَ وَبَرَأَ النَّسَمَةَ إِنَّهُ لَعَهْدُ النَّبِيِّ الأُمِّيِّ صلى الله عليه وسلم إِلَىَّ أَنْ لاَ يُحِبَّنِي إِلاَّ مُؤْمِنٌ وَلاَ يُبْغِضَنِي إِلاَّ مُنَافِقٌ »**
+> *« Par Celui qui a fendu la graine et créé l'âme, c'est un engagement du Prophète illettré ﷺ envers moi : ne m'aimera qu'un croyant, et ne me détestera qu'un hypocrite. »*
+> — Muslim (78)
 
-1. **Si le Prophète ﷺ avait désigné 'Ali**, pourquoi 'Ali a-t-il prêté allégeance à Abu Bakr, 'Umar et 'Uthman ?
+Et le Prophète ﷺ lui dit, en partant pour Tabūk :
 
-2. **Si le Prophète ﷺ avait désigné 'Ali**, pourquoi 'Ali n'a-t-il jamais utilisé cet argument quand il en avait le plus besoin (Saqifa, Shura de 'Umar) ?
-
-3. **Les fils de 'Ali** — Al-Hasan et al-Husayn — ont prêté allégeance à Mu'awiya et n'ont jamais réclamé un "droit divin".
-
-</div>
-
----
-
-## 📖 Sur l'infaillibilité des Imams
-
-**Aucune preuve** dans le Coran ou la Sunnah authentique.
-
-**De plus, les "Imams" eux-mêmes n'ont jamais revendiqué l'infaillibilité** :
-
-> Ja'far as-Sadiq a dit : "Je suis seulement un homme, j'ai raison et je me trompe."
+> **« أَلاَ تَرْضَى أَنْ تَكُونَ مِنِّي بِمَنْزِلَةِ هَارُونَ مِنْ مُوسَى إِلاَّ أَنَّهُ لَيْسَ نَبِيٌّ بَعْدِي »**
+> *« Ne te satisfais-tu pas d'être pour moi ce qu'Aaron était pour Moïse, sauf qu'il n'y a pas de prophète après moi ? »*
+> — Al-Bukhari (4416)
 
 ---
 
-## 📖 Sur l'insulte des Compagnons — Les versets de la défense
+## 🔍 Ce Que 'Alī a Dit Lui-Même
 
-<div class="quote-box">
+Ibn Ḥajar explique qu'Abū Juḥayfa posa cette question parce que des Chiites prétendaient que les gens de la Maison, surtout 'Alī, détenaient des choses de la révélation que le Prophète ﷺ leur aurait réservées (*Fatḥ al-Bārī*, t. 1 p. 204) :
 
-**Allah تعالى a promis le Paradis aux Compagnons** :
+> **« قُلْتُ لِعَلِيٍّ هَلْ عِنْدَكُمْ كِتَابٌ قَالَ لاَ، إِلاَّ كِتَابُ اللَّهِ، أَوْ فَهْمٌ أُعْطِيَهُ رَجُلٌ مُسْلِمٌ، أَوْ مَا فِي هَذِهِ الصَّحِيفَةِ »**
+> *« J'ai demandé à 'Alī : Avez-vous un écrit [particulier] ? Il dit : Non, rien d'autre que le Livre d'Allah, ou une compréhension donnée à un musulman, ou ce qui est dans cette feuille. »*
+> — Al-Bukhari (111)
 
-> ﴾Allah a été satisfait des croyants quand ils t'ont prêté le serment d'allégeance sous l'arbre﴿ [Al-Fath : 18]
-
-> ﴾Les premiers devanciers parmi les Émigrés et les Auxiliaires, et ceux qui les ont suivis dans le bien, Allah les agrée et ils L'agréent﴿ [At-Tawbah : 100]
-
-**Le Prophète ﷺ a dit** :
-> "N'insultez pas mes Compagnons ! Par Celui qui tient mon âme, si l'un de vous dépensait l'équivalent du mont Uhud en or, il n'atteindrait pas le mudd de l'un d'eux ni même sa moitié." [Al-Bukhari & Muslim]
-
-</div>
+La feuille contenait les règles du prix du sang, de la libération du captif, et « un musulman n'est pas tué pour un mécréant ».
 
 ---
 
-## 🔍 La contradiction fatale
+## 🛡️ Les Compagnons dans le Coran
 
-<div class="scene-box">
+> **﴿ لَقَدْ رَضِيَ اللَّهُ عَنِ الْمُؤْمِنِينَ إِذْ يُبَايِعُونَكَ تَحْتَ الشَّجَرَةِ فَعَلِمَ مَا فِي قُلُوبِهِمْ ﴾**
+> *« Allah a très certainement agréé les croyants quand ils t'ont prêté le serment d'allégeance sous l'arbre. Il a su ce qu'il y avait dans leurs cœurs »* [Al-Fath : 18]
 
-**📜 Scène 5 : Le raisonnement qui les confond**
+> **﴿ وَالسَّابِقُونَ الْأَوَّلُونَ مِنَ الْمُهَاجِرِينَ وَالْأَنْصَارِ وَالَّذِينَ اتَّبَعُوهُمْ بِإِحْسَانٍ رَضِيَ اللَّهُ عَنْهُمْ وَرَضُوا عَنْهُ ﴾**
+> *« Les tout premiers [croyants] parmi les Emigrés et les Auxiliaires et ceux qui les ont suivis dans un beau comportement, Allah les agrée, et ils L'agréent. »* [At-Tawbah : 100]
 
-**Enseignant** : Réfléchis bien... Selon eux, les Imams sont infaillibles et connaissent l'invisible.
+> **« لاَ تَسُبُّوا أَصْحَابِي، فَلَوْ أَنَّ أَحَدَكُمْ أَنْفَقَ مِثْلَ أُحُدٍ ذَهَبًا مَا بَلَغَ مُدَّ أَحَدِهِمْ وَلاَ نَصِيفَهُ »**
+> *« N'insultez pas mes Compagnons : si l'un de vous dépensait l'équivalent du mont Uḥud en or, il n'atteindrait pas la poignée de l'un d'eux, ni même sa moitié. »*
+> — Al-Bukhari (3673)
 
-**Étudiant** : Oui, c'est ce qu'ils prétendent.
+Le Prophète ﷺ a aussi interdit les gestes de la lamentation, quels que soient le deuil et la personne pleurée :
 
-**Enseignant** : Al-Hasan, le 2ème Imam, a cédé le califat à Mu'awiya et a fait la paix avec lui. Mu'awiya serait, selon eux, l'ennemi juré des Ahl al-Bayt.
-
-**Étudiant** : C'est ce qu'ils disent.
-
-**Enseignant** : Donc, soit Al-Hasan n'était pas infaillible — puisqu'il a fait la paix avec "l'ennemi" — soit sa paix avec Mu'awiya était la bonne décision, ce qui réfute toute leur haine envers les Compagnons.
-
-**Étudiant** : Ils ne peuvent pas avoir les deux...
-
-**Enseignant** : Exactement. Leur système s'effondre de l'intérieur.
-
-</div>
+> **« لَيْسَ مِنَّا مَنْ لَطَمَ الْخُدُودَ، وَشَقَّ الْجُيُوبَ، وَدَعَا بِدَعْوَى الْجَاهِلِيَّةِ »**
+> *« N'est pas des nôtres celui qui se frappe les joues, déchire ses vêtements et lance les cris de l'ignorance. »*
+> — Al-Bukhari (1294)
 
 ---
 
-# Partie 4 : Cas pratiques contemporains
+## ⚖️ Deux Lectures de la Même Histoire
 
-## 🎯 Cas 1 : "Les Sunnites et Shi'ites, c'est pareil, non ?"
-
-**Un ami vous dit** : "Les différences entre Sunnites et Shi'ites sont mineures, c'est de la politique."
-
-**Question** : Comment répondre ?
-
-**Réponse** :
-| Sujet | Sunnites | Shi'ites Imamiyyah |
-|-------|----------|-------------------|
-| Les Compagnons | Tous honorés | La majorité excommuniée |
-| L'Imamat | Pas un pilier | Pilier de la foi |
-| Abu Bakr, 'Umar | Meilleurs après le Prophète ﷺ | Usurpateurs maudits |
-| 'A'ishah | Mère des Croyants | Diffamée |
-| Le Coran | Préservé | Certains disent qu'il est falsifié |
-
-⚠️ **Ce ne sont pas des différences mineures** — c'est l'insulte des meilleurs de la Oumma.
+| Question | Les Rāfiḍa (d'après al-Ash'arī) | Les textes authentiques |
+|:--|:--|:--|
+| **La succession** | 'Alī désigné nommément | 'Alī : « Abū Bakr, puis 'Umar » (Al-Bukhari 3671) ; allégeance publique (Al-Bukhari 4240) |
+| **Les Compagnons** | La plupart égarés | Agréés par Allah (Al-Fath 18, At-Tawbah 100) |
+| **La science de 'Alī** | Un savoir transmis aux imams | Le Livre d'Allah et une feuille (Al-Bukhari 111) |
+| **Ahl al-Bayt** | Imams désignés | Aimés et respectés (Muslim 2408, 78) |
 
 ---
 
-## 🎯 Cas 2 : Visite des sanctuaires (tombes des Imams)
+## 🤲 Invocation
 
-**Question** : Quel est le jugement sur le pèlerinage aux tombes des Imams que font les Shi'ites ?
-
-**Réponse** :
-- 🔴 **Appeler les morts** = Shirk majeur
-- 🔴 **Tourner autour des tombes** = Imitation des rites du Hajj
-- 🔴 **Croire que l'Imam entend et exauce** = Attribution d'un attribut divin
+> **﴿ رَبَّنَا اغْفِرْ لَنَا وَلِإِخْوَانِنَا الَّذِينَ سَبَقُونَا بِالْإِيمَانِ وَلَا تَجْعَلْ فِي قُلُوبِنَا غِلًّا لِلَّذِينَ آمَنُوا رَبَّنَا إِنَّكَ رَءُوفٌ رَحِيمٌ ﴾**
+> *« Seigneur, pardonne-nous, ainsi qu'à nos frères qui nous ont précédés dans la foi; et ne mets dans nos cœurs aucune rancœur pour ceux qui ont cru. Seigneur, Tu es Compatissant et Très Miséricordieux »* [Al-Hashr : 10]
 
 ---
 
-## 🎯 Cas 3 : Les frappes de 'Ashura
+## 🗺️ Carte Mentale : Résumé de la Leçon
 
-**Question** : Quel est le jugement sur les flagellations et les blessures que s'infligent certains Shi'ites pendant 'Ashura ?
+| 🎯 Point | 📋 Ce qu'il faut retenir | 📝 Preuve |
+|:---|:---|:---|
+| **💬 LA PAROLE DE 'ALĪ** | Abū Bakr, puis 'Umar | Al-Bukhari 3671 |
+| **🏛️ LA SAQĪFA** | Allégeance à Abū Bakr, puis réconciliation de 'Alī | Al-Bukhari 3668, 4240 |
+| **📜 LES BRANCHES** | Extrémistes, Rāfiḍa, Zaydites ; douze imams | Maqālāt t. 1 p. 33-34, 68-69 |
+| **💚 AHL AL-BAYT** | Le Livre d'Allah, et « je vous rappelle Allah au sujet des gens de ma maison » | Muslim 2408, 78, Al-Bukhari 4416 |
+| **🔍 PAS DE SECRET** | Le Livre d'Allah et une feuille | Al-Bukhari 111, Fatḥ al-Bārī t. 1 p. 204 |
+| **🛡️ LES COMPAGNONS** | Agréés par Allah ; ne pas les insulter | Al-Fath 18, At-Tawbah 100, Al-Bukhari 3673 |
 
-**Réponse** :
-- ❌ **Le Prophète ﷺ a interdit** de se frapper le visage et de déchirer les vêtements en deuil
-- ❌ **Al-Husayn رضي الله عنه** n'aurait jamais approuvé cela
-- ❌ Ces pratiques viennent de **rituels païens** pré-islamiques
-
----
-
-# Partie 5 : Tableau récapitulatif des branches
-
-| Branche | Position envers les Sahaba | Excès doctrinaux | Jugement |
-|---------|---------------------------|------------------|----------|
-| **Zaydiyyah** | Acceptent Abu Bakr et 'Umar | Peu d'excès | Les plus proches de la Sunnah |
-| **Imamiyyah** | Excommunient la majorité | Imamat, Taqiyyah, Raj'ah | Innovateurs graves |
-| **Isma'iliyyah** | Rejettent les Compagnons | Ésotérisme, Batiniyyah | Sectes dangereuses |
-| **Ghulat** (Nusayris, Druzes) | Rejettent totalement | Divinisation de 'Ali | **Mécréants** par consensus |
-
----
-
-## 💡 La position équilibrée d'Ahl as-Sunnah
-
-<div class="quote-box">
-
-**Envers 'Ali et Ahl al-Bayt** :
-- ✅ Nous les aimons pour Allah
-- ✅ Nous reconnaissons leurs mérites immenses
-- ✅ 'Ali est le 4ème calife bien-guidé
-
-**Envers les autres Compagnons** :
-- ✅ Nous les aimons tous
-- ✅ Nous refusons de trancher dans leurs conflits
-- ✅ Nous demandons à Allah d'être satisfait d'eux tous
-
-**Nous rejetons** :
-- ❌ L'excès des Nawasib (ceux qui haïssent 'Ali)
-- ❌ L'excès des Rawafid (ceux qui rejettent les Compagnons)
-
-</div>
-
-> Le Prophète ﷺ a dit concernant 'Ali : "Seul un croyant t'aimera, et seul un hypocrite te haïra." [Muslim]
-
-Mais aimer 'Ali ne signifie pas haïr Abu Bakr et 'Umar !
-
----
-
-## ✅ Conclusion
-
-1. **Le Chi'isme a commencé** comme position politique, puis s'est transformé en secte doctrinale
-2. **Les branches varient** — des modérés (Zaydiyyah) aux extrémistes (Ghulat)
-3. **L'Imamat par le texte, l'infaillibilité, et le rejet des Compagnons** sont des innovations graves
-4. **Ahl as-Sunnah** aiment tous les Compagnons et les Ahl al-Bayt sans excès ni négligence
-
----
-
-*Ô Seigneur, augmente ma science*`;
+> 💡 **D'où viennent ces paroles ?** La description des Chiites et le récit de Zayd ibn 'Alī ont été lus dans *Maqālāt al-Islāmiyyīn* d'Abū al-Ḥasan al-Ash'arī (éd. Nu'aym Zarzūr, al-Maktaba al-'Aṣriyya, 1426/2005), t. 1 p. 33-34 et 68-69 ; l'explication d'Ibn Ḥajar dans *Fatḥ al-Bārī* (éd. as-Salafiyya, Le Caire), t. 1 p. 204. Pour aller plus loin, étudie ces sources auprès d'un maître : rapproche-toi des savants et des enseignants de confiance de ta ville, et pose-leur tes questions. ﴿ Demandez donc aux gens du rappel si vous ne savez pas ﴾ [An-Nahl : 43]
+`;
