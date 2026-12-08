@@ -150,6 +150,8 @@ And the following sura says what Quraysh owed to this protection:
 >
 > — **[Quraysh : 1-4]**
 
+That same year the Prophet ﷺ was born. The authentic collections do not say so, but the scholars of the Sīra agree on it. Ibn al-Qayyim writes: *"There is no disagreement that he was born in the heart of Mecca, and that his birth was in the Year of the Elephant. What happened to the Elephant was a sign Allah sent ahead for His Prophet and His House"* (Ibn al-Qayyim, *Zād al-Ma'ād*, ar-Risāla ed., vol. 1, p. 74).
+
 ---
 
 ## 📚 What this Lesson Teaches Us
@@ -177,8 +179,9 @@ Zayd ibn 'Amr left his land and questioned scholars to find the religion of Abra
 |------|--------|
 | **Sahih Al-Bukhari** — no. 3364, 3374, 3521, 3827, 4287, 4520 and 4920 | Imam Al-Bukhari |
 | **Sahih Muslim** — no. 1355, 2530 and 3028 | Imam Muslim |
+| **Zād al-Ma'ād** (ar-Risāla ed.) — vol. 1, p. 74 | Ibn al-Qayyim |
 
-> 💡 **Where do these words come from?** Every account in this lesson comes from the Quran or from the *Ṣaḥīḥ* of al-Bukhārī and Muslim, with its number. The books of Sīra and history add dates, maps, tables of the empires, poets and clans that the authentic collections do not report: we have not included them. They also place the Prophet's ﷺ birth in the Year of the Elephant; the only hadith in the corpus that says so (at-Tirmidhī 3619) has a chain graded weak by Shākir and al-Albānī. To go further, study the Sīra with a teacher: draw close to the scholars and trusted teachers of your town, and put your questions to them. ﴿ So ask the people of the message if you do not know ﴾ [An-Nahl : 43]
+> 💡 **Where do these words come from?** Every account in this lesson comes from the Quran or from the *Ṣaḥīḥ* of al-Bukhārī and Muslim, with its number. The Prophet's ﷺ birth in the Year of the Elephant does not come from an authentic hadith (at-Tirmidhī 3619 has a chain graded weak by Shākir and al-Albānī), but the scholars of the Sīra agree on it: we give it with the words of Ibn al-Qayyim, read in the edition indicated. The books of Sīra and history also add dates, maps, tables of empires, poets and clans that the authentic collections do not report: we have not included them. To go further, study the Sīra with a teacher: draw close to the scholars and trusted teachers of your town, and put your questions to them. ﴿ So ask the people of the message if you do not know ﴾ [An-Nahl : 43]
 
 ---
 

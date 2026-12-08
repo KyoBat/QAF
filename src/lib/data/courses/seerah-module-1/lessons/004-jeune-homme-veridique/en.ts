@@ -44,6 +44,16 @@ On the day he called Quraysh from the top of aṣ-Ṣafā, he began by asking wh
 
 A lifetime: forty years (al-Bukhārī 3851) during which no one had caught him out.
 
+Quraysh even gave him a name. Years before the revelation, while rebuilding the Ka'ba, the clans quarrelled over the honour of putting the Black Stone back in its place, and agreed to let the first man who appeared be the judge. A man who worked on the building relates:
+
+> **« فَجَاءَ النَّبِيُّ ﷺ فَقَالُوا: أَتَاكُمُ الْأَمِينُ، فَقَالُوا لَهُ، فَوَضَعَهُ فِي ثَوْبٍ، ثُمَّ دَعَا بُطُونَهُمْ فَأَخَذُوا بِنَوَاحِيهِ مَعَهُ، فَوَضَعَهُ هُوَ ﷺ »**
+>
+> *"The Prophet ﷺ came. They said: 'Here is al-Amīn, the trustworthy one!' They told him the matter. He placed the Stone on a cloth, called the clans, each of which took a side of it with him, then he set it in its place himself."*
+>
+> — **[Musnad Ahmad (15504), chain graded authentic by al-Arna'ūṭ]**
+
+Ibn Isḥāq's account, which Ibn Hishām reports, gives their words: *"Here is al-Amīn, we accept him: it is Muḥammad"* (Ibn Hishām, *as-Sīra an-Nabawiyya*, as-Saqqā ed., vol. 1, p. 197).
+
 ---
 
 ## 🏠 What Khadīja Knew
@@ -96,8 +106,10 @@ When Heraclius looked for a flaw, Abū Sufyān, who wanted nothing more than to 
 | Work | Author |
 |------|--------|
 | **Sahih Al-Bukhari** — no. 3, 7, 3851 and 4770 | Imam Al-Bukhari |
+| **Musnad Aḥmad** (ar-Risāla ed., with al-Arna'ūṭ's grading) — no. 15504, vol. 24, p. 261-262 | Aḥmad ibn Ḥanbal |
+| **as-Sīra an-Nabawiyya** (as-Saqqā ed.) — vol. 1, p. 197 | Ibn Hishām |
 
-> 💡 **Where do these words come from?** Every account in this lesson comes from the Quran or from the *Ṣaḥīḥ* of al-Bukhārī, with its number. The nickname "al-Amīn" and the arbitration over the Black Stone are found only in books of Sīra and history (al-Azraqī, aṭ-Ṭabarī); the hadith of the partner who "neither evaded nor disputed" (Abū Dāwūd 4836) is graded weak by al-Arna'ūṭ and Zubayr 'Alī Zay; the trading journey for Khadīja with Maysara, the war of Fijār and the Ḥilf al-Fuḍūl come from the books of Sīra. We have not included them. To go further, study the Sīra with a teacher: draw close to the scholars and trusted teachers of your town, and put your questions to them. ﴿ So ask the people of the message if you do not know ﴾ [An-Nahl : 43]
+> 💡 **Where do these words come from?** Every account in this lesson comes from the Quran or the hadith collections, with its number; the hadith of the *Musnad* and Ibn Hishām's account were read in the edition indicated, at the volume and page given. The hadith of the partner "who neither contended nor disputed" (Abū Dāwūd 4836) is graded weak by al-Arna'ūṭ and Zubayr 'Alī Zay, and his taking part in the war of Fijār is not established: we have not included them. The trading journey for Khadīja is told in the next lesson. To go further, study the Sīra with a teacher: draw close to the scholars and trusted teachers of your town, and put your questions to them. ﴿ So ask the people of the message if you do not know ﴾ [An-Nahl : 43]
 
 ---
 

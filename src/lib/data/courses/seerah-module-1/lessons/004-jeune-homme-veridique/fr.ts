@@ -44,6 +44,16 @@ Le jour où il appela Quraysh du haut d'aṣ-Ṣafā, il commença par leur dema
 
 Tout un âge : quarante ans (al-Bukhārī 3851) pendant lesquels personne ne l'avait pris en défaut.
 
+Quraysh lui donnait même un nom. Des années avant la révélation, en rebâtissant la Ka'ba, les clans se disputèrent l'honneur de remettre la Pierre noire à sa place, et convinrent de laisser juger le premier homme qui paraîtrait. Un homme qui travaillait à la construction raconte :
+
+> **« فَجَاءَ النَّبِيُّ ﷺ فَقَالُوا: أَتَاكُمُ الْأَمِينُ، فَقَالُوا لَهُ، فَوَضَعَهُ فِي ثَوْبٍ، ثُمَّ دَعَا بُطُونَهُمْ فَأَخَذُوا بِنَوَاحِيهِ مَعَهُ، فَوَضَعَهُ هُوَ ﷺ »**
+>
+> *« Le Prophète ﷺ arriva. Ils dirent : "Voici al-Amīn, l'homme de confiance !" Ils lui exposèrent l'affaire. Il posa la Pierre sur une étoffe, appela les clans, qui en prirent chacun un bord avec lui, puis il la mit lui-même à sa place. »*
+>
+> — **[Musnad Ahmad (15504), chaîne jugée authentique par al-Arna'ūṭ]**
+
+Le récit d'Ibn Isḥāq, que rapporte Ibn Hishām, donne leurs mots : *« Voici al-Amīn, nous l'acceptons : c'est Muḥammad »* (Ibn Hishām, *as-Sīra an-Nabawiyya*, éd. as-Saqqā, t. 1, p. 197).
+
 ---
 
 ## 🏠 Ce que Savait Khadīja
@@ -96,8 +106,10 @@ Quand Héraclius chercha une faille, Abū Sufyān, qui ne demandait qu'à le dé
 | Ouvrage | Auteur |
 |---------|--------|
 | **Sahih Al-Bukhari** — n° 3, 7, 3851 et 4770 | Imam Al-Bukhari |
+| **Musnad Aḥmad** (éd. ar-Risāla, avec le jugement d'al-Arna'ūṭ) — n° 15504, t. 24, p. 261-262 | Aḥmad ibn Ḥanbal |
+| **as-Sīra an-Nabawiyya** (éd. as-Saqqā) — t. 1, p. 197 | Ibn Hishām |
 
-> 💡 **D'où viennent ces paroles ?** Chaque récit de cette leçon vient du Coran ou du *Ṣaḥīḥ* d'al-Bukhārī, avec son numéro. Le surnom « al-Amīn » et l'arbitrage de la pierre noire ne se trouvent que dans des livres de Sîra et d'histoire (al-Azraqī, aṭ-Ṭabarī) ; le hadith de l'associé « qui ne contestait ni ne disputait » (Abū Dāwūd 4836) est jugé faible par al-Arna'ūṭ et Zubayr 'Alī Zay ; le voyage de commerce pour Khadīja avec Maysara, la guerre de Fijār et le Ḥilf al-Fuḍūl viennent des livres de Sîra. Nous ne les avons pas repris. Pour aller plus loin, étudiez la Sîra auprès d'un maître : rapprochez-vous des savants et des enseignants de confiance de votre ville, et posez-leur vos questions. ﴿ Demandez donc aux gens du rappel si vous ne savez pas ﴾ [An-Nahl : 43]
+> 💡 **D'où viennent ces paroles ?** Chaque récit de cette leçon vient du Coran ou des recueils de hadiths, avec son numéro ; le hadith du *Musnad* et le récit d'Ibn Hishām ont été lus dans l'édition indiquée, au tome et à la page donnés. Le hadith de l'associé « qui ne contestait ni ne disputait » (Abū Dāwūd 4836) est jugé faible par al-Arna'ūṭ et Zubayr 'Alī Zay, et sa participation à la guerre de Fijār n'est pas établie : nous ne les avons pas repris. Le voyage de commerce pour Khadīja est raconté dans la leçon suivante. Pour aller plus loin, étudiez la Sîra auprès d'un maître : rapprochez-vous des savants et des enseignants de confiance de votre ville, et posez-leur vos questions. ﴿ Demandez donc aux gens du rappel si vous ne savez pas ﴾ [An-Nahl : 43]
 
 ---
 

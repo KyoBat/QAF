@@ -30,6 +30,8 @@ He presents his love for her not as a choice, but as a gift from Allah. This les
 
 And she adds: *"He married me three years after her"* (al-Bukhārī 3817). As long as Khadīja lived, there was only one household.
 
+How this marriage came about, the scholars of the Sīra relate. Khadīja was a merchant of standing and wealth, who entrusted her goods to men. What she heard of the Prophet's ﷺ truthfulness, his trustworthiness and his character led her to entrust hers to him for Syria, with her servant Maysara (Ibn Hishām, *as-Sīra an-Nabawiyya*, as-Saqqā ed., vol. 1, p. 187-188). He was twenty-five; he went as far as Buṣrā, then married her on his return (Ibn al-Qayyim, *Zād al-Ma'ād*, ar-Risāla ed., vol. 1, p. 75-76). Khadīja's age, however, is disputed: forty has been said, but other figures have been put forward, and nothing authentic settles it.
+
 ---
 
 ## 🏠 The First Refuge
@@ -121,8 +123,10 @@ Years after her death, he still sent meat to Khadīja's friends, and answered je
 | **Sahih Al-Bukhari** — no. 3, 516, 3130, 3432, 3714, 3817, 3818, 3820 and 4782 | Imam Al-Bukhari |
 | **Sahih Muslim** — no. 2435 and 2436 | Imam Muslim |
 | **Jami' at-Tirmidhi** — no. 3876 | At-Tirmidhi |
+| **as-Sīra an-Nabawiyya** (as-Saqqā ed.) — vol. 1, p. 187-188 | Ibn Hishām |
+| **Zād al-Ma'ād** (ar-Risāla ed.) — vol. 1, p. 75-76 | Ibn al-Qayyim |
 
-> 💡 **Where do these words come from?** Every account in this lesson comes from the Quran or from the *Ṣaḥīḥ* of al-Bukhārī and Muslim, with its number. The books of Sīra also tell how Khadīja employed him for her trade, the journey with Maysara, the marriage proposal through Nafīsa, their ages, the dowry and Abū Ṭālib's speech: the authentic collections do not report them, and we have not included them. To go further, study the Sīra with a teacher: draw close to the scholars and trusted teachers of your town, and put your questions to them. ﴿ So ask the people of the message if you do not know ﴾ [An-Nahl : 43]
+> 💡 **Where do these words come from?** Every account in this lesson comes from the Quran or from the *Ṣaḥīḥ* of al-Bukhārī and Muslim, with its number. The trading for Khadīja with Maysara and the Prophet's ﷺ age at his marriage are not in these collections, but the scholars of the Sīra report them: we give them after Ibn Hishām and Ibn al-Qayyim, read in the edition indicated. The proposal through Nafīsa, the dowry, Abū Ṭālib's speech and Khadīja's age are not established with the same agreement: we have not included them. To go further, study the Sīra with a teacher: draw close to the scholars and trusted teachers of your town, and put your questions to them. ﴿ So ask the people of the message if you do not know ﴾ [An-Nahl : 43]
 
 ---
 

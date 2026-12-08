@@ -16,6 +16,8 @@ export const content = `# 🌙 The Birth of the Prophet ﷺ: a Monday in Mecca
 
 A Monday to be born, a Monday to receive the revelation. The exact day, the month and the year, the authentic collections do not give; they have kept something else: his lineage, his names, those who nursed him, and an event from his childhood. This lesson follows them.
 
+The year, the scholars of the Sīra give by common agreement: it is the Year of the Elephant, when Allah held back the army that came to destroy the Ka'ba. Ibn al-Qayyim writes: *"There is no disagreement that he was born in the heart of Mecca, and that his birth was in the Year of the Elephant"* (Ibn al-Qayyim, *Zād al-Ma'ād*, ar-Risāla ed., vol. 1, p. 74). The day of the month, however, is disputed.
+
 ---
 
 ## 🌳 A Chosen Lineage
@@ -70,6 +72,8 @@ He was nursed by a woman other than his mother. He said so himself, one day when
 
 Abū Salama was therefore his foster brother. The ties created by nursing, he respected like ties of kinship.
 
+After Thuwayba, the scholars of the Sīra report that he was entrusted to a nurse of the Banū Sa'd, Ḥalīma as-Sa'diyya (Ibn al-Qayyim, *Zād al-Ma'ād*, ar-Risāla ed., vol. 1, p. 81). It is his nurse that the account of the washed heart, below, mentions.
+
 ---
 
 ## ❤️ The Washed Heart
@@ -102,6 +106,8 @@ Once a Prophet, he did not forget his mother. Abū Hurayra relates:
 >
 > — **[Muslim (976)]**
 
+The scholars of the Sīra explain how he became an orphan. His father, 'Abd Allāh, died while he was still in his mother's womb: that is the sounder view. His mother, Āmina bint Wahb, died at al-Abwā', between Mecca and Medina, on the way back from a visit to his maternal uncles, before he was seven; on this there is no disagreement. His grandfather 'Abd al-Muṭṭalib took charge of him, then, at his death, when the boy was about eight, his uncle Abū Ṭālib (Ibn al-Qayyim, *Zād al-Ma'ād*, ar-Risāla ed., vol. 1, p. 75 and 82).
+
 ---
 
 ## 📚 What this Lesson Teaches Us
@@ -129,8 +135,9 @@ Asked about fasting on Mondays, the Prophet ﷺ answered: it is the day I was bo
 |------|--------|
 | **Sahih Al-Bukhari** — no. 2864, 3532 and 5101 | Imam Al-Bukhari |
 | **Sahih Muslim** — no. 162, 976, 1162 and 2276 | Imam Muslim |
+| **Zād al-Ma'ād** (ar-Risāla ed.) — vol. 1, p. 74-75, 81-82 | Ibn al-Qayyim |
 
-> 💡 **Where do these words come from?** Every account in this lesson comes from the Quran or from the *Ṣaḥīḥ* of al-Bukhārī and Muslim, with its number. The books of Sīra give the date of the birth, the signs said to have accompanied it, the story of Ḥalīma and her she-camel, the death of his father, that of his mother at al-Abwā', or the name given by 'Abd al-Muṭṭalib: the authentic collections do not report them, and we have not included them. The only hadith in the corpus that places his birth in the Year of the Elephant (at-Tirmidhī 3619) has a chain graded weak by Shākir and al-Albānī. To go further, study the Sīra with a teacher: draw close to the scholars and trusted teachers of your town, and put your questions to them. ﴿ So ask the people of the message if you do not know ﴾ [An-Nahl : 43]
+> 💡 **Where do these words come from?** Every account in this lesson comes from the Quran or from the *Ṣaḥīḥ* of al-Bukhārī and Muslim, with its number. The year of the birth, the nurse Ḥalīma, the death of his father and that of his mother at al-Abwā' are not in these collections, but the scholars of the Sīra report them by common agreement: we give them after Ibn al-Qayyim, read in the edition indicated. The only hadith in the corpus that places his birth in the Year of the Elephant (at-Tirmidhī 3619) has a chain graded weak by Shākir and al-Albānī. The day of the month of the birth, the signs said to have accompanied it and the story of Ḥalīma's she-camel are not established: we have not included them. To go further, study the Sīra with a teacher: draw close to the scholars and trusted teachers of your town, and put your questions to them. ﴿ So ask the people of the message if you do not know ﴾ [An-Nahl : 43]
 
 ---
 

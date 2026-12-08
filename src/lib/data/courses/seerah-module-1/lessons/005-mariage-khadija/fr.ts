@@ -30,6 +30,8 @@ Son amour, il ne le présente pas comme un choix, mais comme un don d'Allah. Cet
 
 Et elle précise : *« Il m'épousa trois ans après elle »* (al-Bukhārī 3817). Tant que Khadīja vécut, il n'y eut qu'un seul foyer.
 
+Comment ce mariage se fit, les savants de la Sîra le racontent. Khadīja était une commerçante d'honneur et de fortune, qui confiait ses marchandises à des hommes. Ce qu'on lui rapportait de la véracité du Prophète ﷺ, de sa loyauté et de son caractère la décida à lui confier les siennes pour la Syrie, avec son serviteur Maysara (Ibn Hishām, *as-Sīra an-Nabawiyya*, éd. as-Saqqā, t. 1, p. 187-188). Il avait vingt-cinq ans ; il alla jusqu'à Buṣrā, puis l'épousa à son retour (Ibn al-Qayyim, *Zād al-Ma'ād*, éd. ar-Risāla, t. 1, p. 75-76). L'âge de Khadīja, lui, est discuté : on a dit quarante ans, mais d'autres chiffres ont été avancés, et rien d'authentique ne le tranche.
+
 ---
 
 ## 🏠 Le Premier Refuge
@@ -121,8 +123,10 @@ Des années après sa mort, il envoyait encore de la viande aux amies de Khadīj
 | **Sahih Al-Bukhari** — n° 3, 516, 3130, 3432, 3714, 3817, 3818, 3820 et 4782 | Imam Al-Bukhari |
 | **Sahih Muslim** — n° 2435 et 2436 | Imam Muslim |
 | **Jami' at-Tirmidhi** — n° 3876 | At-Tirmidhi |
+| **as-Sīra an-Nabawiyya** (éd. as-Saqqā) — t. 1, p. 187-188 | Ibn Hishām |
+| **Zād al-Ma'ād** (éd. ar-Risāla) — t. 1, p. 75-76 | Ibn al-Qayyim |
 
-> 💡 **D'où viennent ces paroles ?** Chaque récit de cette leçon vient du Coran ou des *Ṣaḥīḥ* d'al-Bukhārī et de Muslim, avec son numéro. Les livres de Sîra racontent aussi comment Khadīja l'employa pour son commerce, le voyage avec Maysara, la demande en mariage par l'intermédiaire de Nafīsa, leurs âges, la dot et le discours d'Abū Ṭālib : les recueils authentiques ne les rapportent pas, et nous ne les avons pas repris. Pour aller plus loin, étudiez la Sîra auprès d'un maître : rapprochez-vous des savants et des enseignants de confiance de votre ville, et posez-leur vos questions. ﴿ Demandez donc aux gens du rappel si vous ne savez pas ﴾ [An-Nahl : 43]
+> 💡 **D'où viennent ces paroles ?** Chaque récit de cette leçon vient du Coran ou des *Ṣaḥīḥ* d'al-Bukhārī et de Muslim, avec son numéro. Le commerce pour Khadīja avec Maysara et l'âge du Prophète ﷺ à son mariage ne sont pas dans ces recueils, mais les savants de la Sîra les rapportent : nous les donnons d'après Ibn Hishām et Ibn al-Qayyim, lus dans l'édition indiquée. La demande en mariage par l'intermédiaire de Nafīsa, la dot, le discours d'Abū Ṭālib et l'âge de Khadīja ne sont pas établis avec le même accord : nous ne les avons pas repris. Pour aller plus loin, étudiez la Sîra auprès d'un maître : rapprochez-vous des savants et des enseignants de confiance de votre ville, et posez-leur vos questions. ﴿ Demandez donc aux gens du rappel si vous ne savez pas ﴾ [An-Nahl : 43]
 
 ---
 

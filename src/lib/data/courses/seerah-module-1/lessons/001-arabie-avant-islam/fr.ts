@@ -150,6 +150,8 @@ Et la sourate suivante dit ce que Quraysh devait à cette protection :
 >
 > — **[Quraysh : 1-4]**
 
+C'est cette année-là que naquit le Prophète ﷺ. Les recueils authentiques ne le précisent pas, mais les savants de la Sîra sont d'accord sur ce point. Ibn al-Qayyim écrit : *« Il n'y a pas de divergence : il est né au cœur de La Mecque, et sa naissance eut lieu l'année de l'Éléphant. Ce qui arriva à l'Éléphant fut un signe qu'Allah fit précéder, pour Son Prophète et pour Sa Maison »* (Ibn al-Qayyim, *Zād al-Ma'ād*, éd. ar-Risāla, t. 1, p. 74).
+
 ---
 
 ## 📚 Ce que cette Leçon Nous Apprend
@@ -177,8 +179,9 @@ Zayd ibn 'Amr a quitté son pays et interrogé des savants pour trouver la relig
 |---------|--------|
 | **Sahih Al-Bukhari** — n° 3364, 3374, 3521, 3827, 4287, 4520 et 4920 | Imam Al-Bukhari |
 | **Sahih Muslim** — n° 1355, 2530 et 3028 | Imam Muslim |
+| **Zād al-Ma'ād** (éd. ar-Risāla) — t. 1, p. 74 | Ibn al-Qayyim |
 
-> 💡 **D'où viennent ces paroles ?** Chaque récit de cette leçon vient du Coran ou des *Ṣaḥīḥ* d'al-Bukhārī et de Muslim, avec son numéro. Les livres de Sîra et d'histoire ajoutent des dates, des cartes, des tableaux des empires, des poètes et des clans que les recueils authentiques ne rapportent pas : nous ne les avons pas repris. Ils placent aussi la naissance du Prophète ﷺ l'année de l'Éléphant ; le seul hadith du corpus qui le dit (at-Tirmidhī 3619) a une chaîne jugée faible par Shākir et al-Albānī. Pour aller plus loin, étudiez la Sîra auprès d'un maître : rapprochez-vous des savants et des enseignants de confiance de votre ville, et posez-leur vos questions. ﴿ Demandez donc aux gens du rappel si vous ne savez pas ﴾ [An-Nahl : 43]
+> 💡 **D'où viennent ces paroles ?** Chaque récit de cette leçon vient du Coran ou des *Ṣaḥīḥ* d'al-Bukhārī et de Muslim, avec son numéro. La naissance du Prophète ﷺ l'année de l'Éléphant ne vient pas d'un hadith authentique (at-Tirmidhī 3619 a une chaîne jugée faible par Shākir et al-Albānī), mais les savants de la Sîra s'accordent sur elle : nous la donnons avec la parole d'Ibn al-Qayyim, lue dans l'édition indiquée. Les livres de Sîra et d'histoire ajoutent aussi des dates, des cartes, des tableaux des empires, des poètes et des clans que les recueils authentiques ne rapportent pas : nous ne les avons pas repris. Pour aller plus loin, étudiez la Sîra auprès d'un maître : rapprochez-vous des savants et des enseignants de confiance de votre ville, et posez-leur vos questions. ﴿ Demandez donc aux gens du rappel si vous ne savez pas ﴾ [An-Nahl : 43]
 
 ---
 

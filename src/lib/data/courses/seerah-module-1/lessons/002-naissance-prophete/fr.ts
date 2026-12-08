@@ -16,6 +16,8 @@ export const content = `# 🌙 La Naissance du Prophète ﷺ : un Lundi à La Me
 
 Un lundi pour naître, un lundi pour recevoir la révélation. Le jour exact, le mois et l'année, les recueils authentiques ne les donnent pas ; ils ont gardé autre chose : sa lignée, ses noms, celles qui l'ont allaité, et un événement de son enfance. Cette leçon les suit.
 
+L'année, les savants de la Sîra la donnent d'un commun accord : c'est l'année de l'Éléphant, celle où Allah retint l'armée venue détruire la Ka'ba. Ibn al-Qayyim écrit : *« Il n'y a pas de divergence : il est né au cœur de La Mecque, et sa naissance eut lieu l'année de l'Éléphant »* (Ibn al-Qayyim, *Zād al-Ma'ād*, éd. ar-Risāla, t. 1, p. 74). Le jour du mois, lui, est discuté.
+
 ---
 
 ## 🌳 Une Lignée Choisie
@@ -70,6 +72,8 @@ Il fut allaité par une autre femme que sa mère. Il le dit lui-même, un jour o
 
 Abū Salama était donc son frère de lait. Les liens créés par l'allaitement, il les respectait comme des liens de parenté.
 
+Après Thuwayba, les savants de la Sîra rapportent qu'il fut confié à une nourrice des Banū Sa'd, Ḥalīma as-Sa'diyya (Ibn al-Qayyim, *Zād al-Ma'ād*, éd. ar-Risāla, t. 1, p. 81). C'est sa nourrice que mentionne, plus bas, le récit du cœur lavé.
+
 ---
 
 ## ❤️ Le Cœur Lavé
@@ -102,6 +106,8 @@ Devenu Prophète, il n'oublia pas sa mère. Abū Hurayra raconte :
 >
 > — **[Muslim (976)]**
 
+Les savants de la Sîra précisent comment il devint orphelin. Son père, 'Abd Allāh, mourut alors qu'il était encore dans le ventre de sa mère : c'est l'avis le plus juste. Sa mère, Āmina bint Wahb, mourut à al-Abwā', entre La Mecque et Médine, en revenant d'une visite chez ses oncles maternels, alors qu'il n'avait pas encore sept ans ; sur ce point il n'y a pas de divergence. Son grand-père 'Abd al-Muṭṭalib le prit en charge, puis, à sa mort, quand l'enfant avait environ huit ans, son oncle Abū Ṭālib (Ibn al-Qayyim, *Zād al-Ma'ād*, éd. ar-Risāla, t. 1, p. 75 et 82).
+
 ---
 
 ## 📚 Ce que cette Leçon Nous Apprend
@@ -129,8 +135,9 @@ Interrogé sur le jeûne du lundi, le Prophète ﷺ a répondu : c'est le jour o
 |---------|--------|
 | **Sahih Al-Bukhari** — n° 2864, 3532 et 5101 | Imam Al-Bukhari |
 | **Sahih Muslim** — n° 162, 976, 1162 et 2276 | Imam Muslim |
+| **Zād al-Ma'ād** (éd. ar-Risāla) — t. 1, p. 74-75, 81-82 | Ibn al-Qayyim |
 
-> 💡 **D'où viennent ces paroles ?** Chaque récit de cette leçon vient du Coran ou des *Ṣaḥīḥ* d'al-Bukhārī et de Muslim, avec son numéro. Les livres de Sîra donnent la date de la naissance, les signes qui l'auraient accompagnée, l'histoire d'Ḥalīma et de sa chamelle, la mort de son père et celle de sa mère à al-Abwā', ou le nom donné par 'Abd al-Muṭṭalib : les recueils authentiques ne les rapportent pas, et nous ne les avons pas repris. Le seul hadith du corpus qui place sa naissance l'année de l'Éléphant (at-Tirmidhī 3619) a une chaîne jugée faible par Shākir et al-Albānī. Pour aller plus loin, étudiez la Sîra auprès d'un maître : rapprochez-vous des savants et des enseignants de confiance de votre ville, et posez-leur vos questions. ﴿ Demandez donc aux gens du rappel si vous ne savez pas ﴾ [An-Nahl : 43]
+> 💡 **D'où viennent ces paroles ?** Chaque récit de cette leçon vient du Coran ou des *Ṣaḥīḥ* d'al-Bukhārī et de Muslim, avec son numéro. L'année de la naissance, la nourrice Ḥalīma, la mort de son père et celle de sa mère à al-Abwā' ne sont pas dans ces recueils, mais les savants de la Sîra les rapportent d'un commun accord : nous les donnons d'après Ibn al-Qayyim, lu dans l'édition indiquée. Le seul hadith du corpus qui place sa naissance l'année de l'Éléphant (at-Tirmidhī 3619) a une chaîne jugée faible par Shākir et al-Albānī. Le jour du mois de la naissance, les signes qui l'auraient accompagnée et l'histoire de la chamelle de Ḥalīma ne sont pas établis : nous ne les avons pas repris. Pour aller plus loin, étudiez la Sîra auprès d'un maître : rapprochez-vous des savants et des enseignants de confiance de votre ville, et posez-leur vos questions. ﴿ Demandez donc aux gens du rappel si vous ne savez pas ﴾ [An-Nahl : 43]
 
 ---
 
