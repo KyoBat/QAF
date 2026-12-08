@@ -1,266 +1,128 @@
 /**
- * Leçon 020 — La Bataille de Khaybar : La Fin de la Menace Juive
- * Module 3 : Médine et l'Édification de l'État Islamique
+ * Leçon 020 — La Bataille de Khaybar
+ * Module 3 : Médine et l'État Islamique
+ * Version française : scène authentique, récits des recueils authentiques numérotés
  */
 
-export const content = `# ⚔️ La Bataille de Khaybar : La Fin de la Menace Juive
+export const content = `# 🏰 La Bataille de Khaybar : « Un Homme qui Aime Allah et Son Messager »
+
+> Devant les forteresses de Khaybar, le siège dure. Un soir, le Prophète ﷺ fait une annonce, et personne ne dort plus guère dans le camp. Sahl ibn Sa'd raconte. (al-Bukhārī 4210)
+
+> **« لأُعْطِيَنَّ هَذِهِ الرَّايَةَ غَدًا رَجُلاً، يَفْتَحُ اللَّهُ عَلَى يَدَيْهِ، يُحِبُّ اللَّهَ وَرَسُولَهُ، وَيُحِبُّهُ اللَّهُ وَرَسُولُهُ . قَالَ فَبَاتَ النَّاسُ يَدُوكُونَ لَيْلَتَهُمْ أَيُّهُمْ يُعْطَاهَا فَلَمَّا أَصْبَحَ النَّاسُ غَدَوْا عَلَى رَسُولِ اللَّهِ ﷺ، كُلُّهُمْ يَرْجُو أَنْ يُعْطَاهَا فَقَالَ أَيْنَ عَلِيُّ بْنُ أَبِي طَالِبٍ . فَقِيلَ هُوَ يَا رَسُولَ اللَّهِ يَشْتَكِي عَيْنَيْهِ. قَالَ فَأَرْسِلُوا إِلَيْهِ . فَأُتِيَ بِهِ فَبَصَقَ رَسُولُ اللَّهِ ﷺ فِي عَيْنَيْهِ، وَدَعَا لَهُ، فَبَرَأَ حَتَّى كَأَنْ لَمْ يَكُنْ بِهِ وَجَعٌ، فَأَعْطَاهُ الرَّايَةَ، فَقَالَ عَلِيٌّ يَا رَسُولَ اللَّهِ أُقَاتِلُهُمْ حَتَّى يَكُونُوا مِثْلَنَا، فَقَالَ انْفُذْ عَلَى رِسْلِكَ حَتَّى تَنْزِلَ بِسَاحَتِهِمْ، ثُمَّ ادْعُهُمْ إِلَى الإِسْلاَمِ، وَأَخْبِرْهُمْ بِمَا يَجِبُ عَلَيْهِمْ مِنْ حَقِّ اللَّهِ فِيهِ، فَوَاللَّهِ لأَنْ يَهْدِيَ اللَّهُ بِكَ رَجُلاً وَاحِدًا خَيْرٌ لَكَ مِنْ أَنْ يَكُونَ لَكَ حُمْرُ النَّعَمِ »**
+>
+> *« "Je donnerai demain cet étendard à un homme par les mains de qui Allah accordera la victoire : il aime Allah et Son Messager, et Allah et Son Messager l'aiment." Les gens passèrent la nuit à se demander lequel d'entre eux le recevrait. Au matin, ils allèrent tous trouver le Messager d'Allah ﷺ, chacun espérant le recevoir. Il dit : "Où est 'Alī ibn Abī Ṭālib ?" On lui dit : "Ô Messager d'Allah, il souffre des yeux." Il dit : "Envoyez-le chercher." On l'amena ; le Messager d'Allah ﷺ cracha dans ses yeux et invoqua pour lui, et il guérit comme s'il n'avait jamais eu mal. Il lui donna l'étendard. 'Alī dit : "Ô Messager d'Allah, je les combattrai jusqu'à ce qu'ils soient comme nous." Il dit : "Va doucement jusqu'à arriver dans leur territoire ; puis appelle-les à l'islam, et informe-les de ce qu'ils doivent à Allah. Par Allah, qu'Allah guide par toi un seul homme vaut mieux pour toi que de posséder les chameaux rouges." »*
+>
+> — **[Al-Bukhari (4210)]**
+
+Même en pleine bataille, le but restait le même : qu'un homme soit guidé. Voici comment Khaybar fut ouverte.
 
 ---
 
-## 📅 Introduction et contexte de l'expédition
+## 🌙 1. La Marche de Nuit
 
-Immédiatement après le traité de Hudaybiya, en **Muharram** de la septième année de l'Hégire, le Prophète ﷺ partit pour neutraliser le danger juif concentré à Khaybar.
+Sur la route de Khaybar, de nuit, un homme demanda à 'Āmir ibn al-Akwa', qui était poète, de leur chanter quelque chose. 'Āmir se mit à chanter pour faire avancer les montures : *« Ô Allah, sans Toi nous n'aurions pas été guidés, nous n'aurions ni donné l'aumône ni prié… »* Le Prophète ﷺ demanda : *« Qui est ce chanteur ? »* On lui dit : *« 'Āmir ibn al-Akwa'. »* Il dit : *« Qu'Allah lui fasse miséricorde »* (al-Bukhārī 4196). Puis ils arrivèrent. Anas raconte :
 
-### Pourquoi Khaybar ?
-
-| Raison | Détail |
-|--------|--------|
-| L'instigation | Les juifs de Khaybar avaient incité les Coalisés contre les musulmans |
-| Les complots | Centre de conspirations contre l'Islam |
-| La puissance | Les forteresses juives les plus puissantes de la péninsule |
-| La menace | Danger permanent pour Médine |
+> **« أَتَى خَيْبَرَ لَيْلاً، وَكَانَ إِذَا أَتَى قَوْمًا بِلَيْلٍ لَمْ يُغِرْ بِهِمْ حَتَّى يُصْبِحَ، فَلَمَّا أَصْبَحَ خَرَجَتِ الْيَهُودُ بِمَسَاحِيهِمْ وَمَكَاتِلِهِمْ، فَلَمَّا رَأَوْهُ قَالُوا مُحَمَّدٌ وَاللَّهِ، مُحَمَّدٌ وَالْخَمِيسُ، فَقَالَ النَّبِيُّ ﷺ خَرِبَتْ خَيْبَرُ، إِنَّا إِذَا نَزَلْنَا بِسَاحَةِ قَوْمٍ فَسَاءَ صَبَاحُ الْمُنْذَرِينَ »**
+>
+> *« Il arriva à Khaybar de nuit ; et quand il arrivait de nuit chez un peuple, il ne l'attaquait pas avant le matin. Au matin, les juifs sortirent avec leurs pelles et leurs paniers. Quand ils le virent, ils dirent : "Muhammad, par Allah ! Muhammad et l'armée !" Le Prophète ﷺ dit : "Khaybar est ruinée ! Quand nous descendons dans la cour d'un peuple, mauvais est le matin de ceux qui ont été avertis." »*
+>
+> — **[Al-Bukhari (4197)]**
 
 ---
 
-## 🏰 Les forteresses imprenables de Khaybar
+## ⚔️ 2. Marḥab et 'Alī
 
-### Les fortifications
+Le siège fut long, et la faim sévère (al-Bukhārī 4196). 'Āmir, le poète, tomba dans un combat singulier : son propre sabre, trop court, revint sur lui. Certains dirent que ses œuvres étaient perdues, puisqu'il s'était tué lui-même. Salama ibn al-Akwa' alla trouver le Prophète ﷺ en pleurant ; il répondit : *« Celui qui a dit cela a menti : il a deux récompenses »*, et il joignit ses deux doigts (al-Bukhārī 4196). Puis vint le jour de l'étendard. Salama ibn al-Akwa' raconte :
 
-| Zone | Forteresses | Fonction |
-|------|-------------|----------|
-| Zone de Natât | 3 forteresses | Hommes et combattants |
-| Zone de Shiqq | 3 forteresses | Richesses et armes |
-| Zone de Katîba | 2 forteresses | Femmes et enfants |
-
-> 📜 **Scène** :
-> 
-> Khaybar abritait les citadelles les plus puissantes de la péninsule arabique, entourées de palmiers et d'eau, habitées par les plus vaillants guerriers juifs.
-> 
-> — **Source : Sîra d'Ibn Hichâm**
+> **« وَخَرَجَ مَرْحَبٌ فَقَالَ قَدْ عَلِمَتْ خَيْبَرُ أَنِّي مَرْحَبُ شَاكِي السِّلاَحِ بَطَلٌ مُجَرَّبُ إِذَا الْحُرُوبُ أَقْبَلَتْ تَلَهَّبُ فَقَالَ عَلِيٌّ أَنَا الَّذِي سَمَّتْنِي أُمِّي حَيْدَرَهْ كَلَيْثِ غَابَاتٍ كَرِيهِ الْمَنْظَرَهْ أُوفِيهِمُ بِالصَّاعِ كَيْلَ السَّنْدَرَهْ قَالَ فَضَرَبَ رَأْسَ مَرْحَبٍ فَقَتَلَهُ ثُمَّ كَانَ الْفَتْحُ عَلَى يَدَيْهِ »**
+>
+> *« Marḥab sortit et dit : "Khaybar sait que je suis Marḥab, armé jusqu'aux dents, héros éprouvé, quand les guerres s'avancent et flambent." 'Alī dit : "Je suis celui que sa mère a nommé Ḥaydara, comme le lion des forêts, à l'aspect terrible ; je leur rends coup pour coup, à pleine mesure." Il frappa Marḥab à la tête et le tua ; puis la victoire fut obtenue par ses mains. »*
+>
+> — **[Muslim (1807)]**
 
 ---
 
-## 🚀 La marche vers Khaybar
+## 🌾 3. La Terre et Ses Habitants
 
-### L'armée islamique
+Khaybar ouverte, ses terres appartenaient désormais à Allah, à Son Messager et aux musulmans. Le Prophète ﷺ voulut d'abord en faire partir les juifs ; ils lui demandèrent de les laisser y rester. 'Abd Allāh ibn 'Umar raconte :
 
-| Élément | Détail |
+> **« فَسَأَلَتِ الْيَهُودُ رَسُولَ اللَّهِ ﷺ لِيُقِرَّهُمْ بِهَا أَنْ يَكْفُوا عَمَلَهَا وَلَهُمْ نِصْفُ الثَّمَرِ، فَقَالَ لَهُمْ رَسُولُ اللَّهِ ﷺ نُقِرُّكُمْ بِهَا عَلَى ذَلِكَ مَا شِئْنَا »**
+>
+> *« Les juifs demandèrent au Messager d'Allah ﷺ de les laisser sur place, à condition qu'ils se chargent du travail et qu'ils aient la moitié des fruits. Le Messager d'Allah ﷺ leur dit : "Nous vous y laissons à cette condition, aussi longtemps que nous le voudrons." »*
+>
+> — **[Al-Bukhari (2338)]**
+
+---
+
+## ☠️ 4. La Brebis Empoisonnée
+
+Après la victoire, on offrit au Prophète ﷺ une brebis empoisonnée. Il fit rassembler les juifs qui se trouvaient là, et les interrogea. Abū Hurayra rapporte la fin de l'échange :
+
+> **« هَلْ جَعَلْتُمْ فِي هَذِهِ الشَّاةِ سُمًّا . قَالُوا نَعَمْ. قَالَ مَا حَمَلَكُمْ عَلَى ذَلِكَ . قَالُوا أَرَدْنَا إِنْ كُنْتَ كَاذِبًا نَسْتَرِيحُ، وَإِنْ كُنْتَ نَبِيًّا لَمْ يَضُرَّكَ »**
+>
+> *« "Avez-vous mis du poison dans cette brebis ?" Ils dirent : "Oui." Il dit : "Qu'est-ce qui vous y a poussés ?" Ils dirent : "Nous voulions, si tu étais un menteur, être débarrassés de toi ; et si tu étais un prophète, cela ne te nuirait pas." »*
+>
+> — **[Al-Bukhari (3169)]**
+
+Il en garda la douleur. Dans sa dernière maladie, il disait à 'Ā'isha : *« 'Ā'isha, je ne cesse de ressentir la douleur de la nourriture que j'ai mangée à Khaybar »* (al-Bukhārī 4428).
+
+---
+
+## 👰 5. Le Mariage avec Ṣafiyya
+
+Parmi les captifs se trouvait Ṣafiyya, fille de Ḥuyayy ibn Akhṭab. Le Prophète ﷺ l'affranchit et l'épousa, faisant de son affranchissement sa dot (al-Bukhārī 4200). Anas vit, sur le chemin du retour, un geste qu'il n'oublia pas :
+
+> **« فَرَأَيْتُ النَّبِيَّ ﷺ يُحَوِّي لَهَا وَرَاءَهُ بِعَبَاءَةٍ، ثُمَّ يَجْلِسُ عِنْدَ بَعِيرِهِ، فَيَضَعُ رُكْبَتَهُ، وَتَضَعُ صَفِيَّةُ رِجْلَهَا عَلَى رُكْبَتِهِ حَتَّى تَرْكَبَ »**
+>
+> *« Je vis le Prophète ﷺ lui préparer une place derrière lui avec un manteau ; puis il s'asseyait près de son chameau, posait son genou, et Ṣafiyya posait son pied sur son genou pour monter. »*
+>
+> — **[Al-Bukhari (4211)]**
+
+---
+
+## ⚠️ 6. Un Manteau qui Brûle
+
+Abū Hurayra raconte qu'au retour, un esclave du Prophète ﷺ fut tué par une flèche perdue, et les gens dirent : *« Heureux est-il, il a obtenu le martyre ! »* Le Prophète ﷺ répondit :
+
+> **« إِنَّ الشَّمْلَةَ الَّتِي أَصَابَهَا يَوْمَ خَيْبَرَ مِنَ الْمَغَانِمِ لَمْ تُصِبْهَا الْمَقَاسِمُ لَتَشْتَعِلُ عَلَيْهِ نَارًا . فَجَاءَ رَجُلٌ حِينَ سَمِعَ ذَلِكَ مِنَ النَّبِيِّ ﷺ بِشِرَاكٍ أَوْ بِشِرَاكَيْنِ، فَقَالَ هَذَا شَىْءٌ كُنْتُ أَصَبْتُهُ. فَقَالَ رَسُولُ اللَّهِ ﷺ شِرَاكٌ أَوْ شِرَاكَانِ مِنْ نَارٍ »**
+>
+> *« "Le manteau qu'il a pris le jour de Khaybar sur le butin, avant le partage, brûle sur lui comme un feu." En l'entendant, un homme apporta un ou deux lacets de sandale et dit : "C'est une chose que j'avais prise." Le Messager d'Allah ﷺ dit : "Un lacet, ou deux lacets, de feu." »*
+>
+> — **[Al-Bukhari (4234)]**
+
+C'est aussi à Khaybar que les émigrés d'Abyssinie, avec Ja'far ibn Abī Ṭālib, rejoignirent enfin le Prophète ﷺ (al-Bukhārī 4230). Il leur dit : *« Vous, les gens du bateau, vous avez deux émigrations »* (al-Bukhārī 4231).
+
+---
+
+## 📚 Ce que Khaybar Nous Apprend
+
+| Leçon | Le texte |
+|-------|----------|
+| 🧭 **Guider vaut mieux que vaincre** | *« Qu'Allah guide par toi un seul homme… »* (al-Bukhārī 4210) |
+| ❤️ **L'amour d'Allah et de Son Messager** | *« Il aime Allah et Son Messager, et Allah et Son Messager l'aiment »* (al-Bukhārī 4210) |
+| ⚖️ **Ne pas juger à la place d'Allah** | *« Il a deux récompenses »* (al-Bukhārī 4196) |
+| 🤝 **Un accord tenu** | *« Nous vous y laissons à cette condition »* (al-Bukhārī 2338) |
+| 🌸 **La délicatesse envers son épouse** | Son genou, pour que Ṣafiyya monte (al-Bukhārī 4211) |
+| 🔥 **Rien n'est petit dans le bien d'autrui** | *« Un lacet, ou deux lacets, de feu »* (al-Bukhārī 4234) |
+
+---
+
+## 💭 Réflexion
+
+Toute une armée espérait l'étendard, et la mission qui l'accompagnait était de guider, non d'abattre. Et vous, si une seule personne pouvait être guidée vers le bien grâce à vous cette année, par quel geste commenceriez-vous ?
+
+---
+
+## 📚 Sources et Références
+
+| Ouvrage | Auteur |
 |---------|--------|
-| Effectifs | 1400 combattants (les compagnons de Hudaybiya) |
-| Cavalerie | 200 chevaux |
-| Commandant | Le Prophète ﷺ |
+| **Sahih Al-Bukhari** — n° 2338, 3169, 4196, 4197, 4200, 4210, 4211, 4230, 4231, 4234 et 4428 | Imam Al-Bukhari |
+| **Sahih Muslim** — n° 1807 | Imam Muslim |
 
-### L'arrivée de nuit
-
-> 📜 **Scène** :
-> 
-> Les musulmans arrivèrent de nuit et ne bougèrent pas avant l'aube.
-> 
-> Le Prophète ﷺ pria al-Fajr, puis monta son cheval.
-> 
-> Quand les juifs sortirent avec leurs bêches et paniers (outils agricoles) vers leurs champs, ils virent l'armée !
-> 
-> Ils crièrent : "Muhammad et l'armée !"
-> 
-> Le Prophète ﷺ dit : "Allâhu Akbar ! Khaybar est détruite ! Quand nous descendons sur le terrain d'un peuple, funeste est le matin des avertis !"
-> 
-> — **Source : Sahîh al-Bukhârî**
+> 💡 **D'où viennent ces paroles ?** Chaque récit de cette leçon vient du Coran ou des recueils de hadiths, avec son numéro. Les livres de Sîra ajoutent les raisons de l'expédition présentées en tableau, la liste des forteresses et la manière dont chacune fut prise, les deux cents chevaux, la porte de Khaybar arrachée par 'Alī (rapportée par al-Bayhaqī, sans chaîne authentique) ou le rêve de Ṣafiyya : ces détails ne figurent pas dans les recueils authentiques que suit ce cours, et nous ne les avons pas repris. Pour aller plus loin, étudiez la Sîra auprès d'un maître : rapprochez-vous des savants et des enseignants de confiance de votre ville, et posez-leur vos questions. ﴿ Demandez donc aux gens du rappel si vous ne savez pas ﴾ [An-Nahl : 43]
 
 ---
 
-## ⚔️ Le siège et le combat
-
-### Un long siège
-
-Le siège de Khaybar dura plusieurs jours, les forteresses tombant une après l'autre.
-
-### La maladie du Prophète ﷺ
-
-> 📜 **Scène** :
-> 
-> Le Prophète ﷺ fut atteint d'un violent mal de tête. Il donna l'étendard à Abû Bakr un jour, qui revint.
-> Puis il le donna à 'Umar un jour, qui revint également.
-> 
-> — **Source : Sahîh al-Bukhârî**
-
----
-
-## 🦁 'Alî ibn Abî Tâlib, le conquérant de Khaybar
-
-### L'annonce de la victoire
-
-> 📜 **Scène** :
-> 
-> La nuit suivante, le Prophète ﷺ dit :
-> 
-> "Je donnerai certainement l'étendard demain à un homme qui aime Allah et Son Messager, et qu'Allah et Son Messager aiment. Allah accordera la victoire par ses mains !"
-> 
-> Les compagnons passèrent la nuit à se demander : qui est-ce ?
-> 
-> Chacun espérait que ce soit lui !
-> 
-> — **Source : Sahîh al-Bukhârî**
-
-### 'Alî, porteur de l'étendard
-
-> 📜 **Scène** :
-> 
-> Le matin, le Prophète ﷺ dit : "Où est 'Alî ?"
-> 
-> On lui dit : "Il a mal aux yeux, ô Messager d'Allah." (une inflammation sévère)
-> 
-> Il dit : "Amenez-le-moi !"
-> 
-> On amena 'Alî, guidé car il ne voyait presque pas !
-> 
-> Le Prophète ﷺ cracha dans ses yeux et les essuya de sa main. 'Alî fut guéri instantanément, comme s'il n'avait jamais eu mal !
-> 
-> Il lui donna l'étendard et dit : "Avance tranquillement jusqu'à ce que tu descendes sur leur terrain, puis invite-les à l'Islam..."
-> 
-> — **Source : Sahîh al-Bukhârî**
-
----
-
-## 🗡️ Le duel célèbre
-
-### Marhab le juif
-
-> 📜 **Scène** :
-> 
-> De la forteresse sortit le plus grand champion des juifs : **Marhab**, d'une stature imposante, entièrement armé, déclamant :
-> 
-> **"Khaybar sait que je suis Marhab... Armé jusqu'aux dents, héros éprouvé"**
-> 
-> 'Alî رضي الله عنه s'avança et dit :
-> 
-> **"Je suis celui que ma mère a nommé Haydar (le lion)... Comme un lion des forêts à l'aspect terrible... Je vous mesure au sabre comme on mesure au boisseau"**
-> 
-> Puis il le frappa à la tête, fendant son casque et son crâne jusqu'à ce que l'épée atteigne ses dents !
-> 
-> — **Source : Sahîh al-Bukhârî et Muslim**
-
-### La porte de Khaybar
-
-> 📜 **Scène** :
-> 
-> Le bouclier de 'Alî tomba pendant le combat. Il arracha la porte de la forteresse et s'en servit comme bouclier !
-> 
-> Abû Râfi' dit : "Puis il combattit jusqu'à ce qu'Allah nous accorde la victoire. Nous avons ensuite essayé de porter cette porte à sept hommes, mais nous n'avons pas pu !"
-> 
-> — **Source : Dalâ'il an-Nubuwwa d'al-Bayhaqî**
-
----
-
-## 📋 Résultats de la conquête
-
-### La chute des forteresses
-
-| Forteresse | Méthode de conquête |
-|------------|---------------------|
-| Forteresse de Nâ'im | Combat |
-| Forteresse d'as-Sa'b | Combat |
-| Forteresse d'al-Qamûs | Traité |
-| Forteresse de Shiqq | Traité |
-| Forteresse de Katîba | Reddition |
-
-### Le système de traitement
-
-Les gens de Khaybar proposèrent de rester sur leurs terres en échange de la moitié de la récolte :
-
-| Condition | Détail |
-|-----------|--------|
-| Le maintien | Ils restent et travaillent la terre |
-| Le partage | La moitié des fruits pour les musulmans |
-| L'expulsion | Les musulmans peuvent les expulser quand ils le souhaitent |
-
-> Le Prophète ﷺ dit : "Nous vous y maintenons aussi longtemps que nous le voudrons."
-
----
-
-## 🥘 Tentative d'assassinat du Prophète ﷺ
-
-### Le mouton empoisonné
-
-> 📜 **Scène** :
-> 
-> Zaynab bint al-Hârith, une juive, offrit au Prophète ﷺ un mouton rôti dans lequel elle avait mis du poison !
-> 
-> Elle demanda : "Quelle partie du mouton Muhammad préfère-t-il ?"
-> On lui dit : "L'épaule."
-> Elle y mit donc une double dose de poison !
-> 
-> Le Prophète ﷺ prit une bouchée, puis dit : "Retirez vos mains ! Cette épaule m'informe qu'elle est empoisonnée !"
-> 
-> Mais Bishr ibn al-Barâ' avait déjà avalé une bouchée, et il en mourut !
-> 
-> — **Source : Sahîh al-Bukhârî**
-
----
-
-## 👰 Le mariage du Prophète ﷺ avec Safiyya
-
-### L'histoire de Safiyya bint Huyayy
-
-> 📜 **Scène** :
-> 
-> Safiyya bint Huyayy ibn Akhtab, descendante de Hârûn عليه السلام, fut capturée à Khaybar.
-> 
-> Elle avait vu en rêve qu'une lune tombait dans son giron. Son mari juif la frappa en disant : "Tu veux le roi de Yathrib ?!"
-> 
-> Le Prophète ﷺ l'affranchit et l'épousa. Sa dot fut son affranchissement.
-> 
-> Elle se convertit et son Islam fut excellent. Elle aima le Prophète ﷺ jusqu'à la mort.
-> 
-> — **Source : Sahîh al-Bukhârî**
-
----
-
-## 🔍 Leçons de la bataille de Khaybar
-
-### Première leçon : Le mérite de 'Alî رضي الله عنه
-
-Le Prophète ﷺ témoigna qu'il aime Allah et Son Messager, et qu'Allah et Son Messager l'aiment.
-
-### Deuxième leçon : Les miracles prophétiques
-
-- Guérison de l'œil de 'Alî
-- L'information sur le mouton empoisonné
-
-### Troisième leçon : La justice envers les vaincus
-
-Le Prophète ﷺ les laissa sur leurs terres pour y travailler, sans les expulser.
-
-### Quatrième leçon : Le système de métayage
-
-Première application du système de métayage (partage des récoltes) en Islam.
-
----
-
-## 💡 Synthèse de la leçon
-
-| Élément | Enseignement |
-|---------|--------------|
-| Khaybar | Fin de la menace juive |
-| 'Alî | Son mérite et son courage |
-| Les forteresses | Conquises successivement |
-| Le métayage | Justice de l'Islam envers les vaincus |
-| Safiyya | Épouse du Prophète ﷺ |
-
-> 🌟 **À méditer** :
-> 
-> À Khaybar, les musulmans virent les miracles du Prophète ﷺ de leurs propres yeux : la guérison instantanée de l'œil de 'Alî, et le mouton qui informait du poison. Tel est le Prophète que nous suivons : soutenu par Allah à chaque pas.
-
----
-
-## ✅ Questions de révision
-
-1. Pourquoi le Prophète ﷺ décida-t-il de conquérir Khaybar ?
-2. Que dit le Prophète ﷺ avant de donner l'étendard à 'Alî ?
-3. Comment 'Alî tua-t-il Marhab le juif ?
-4. Comment le Prophète ﷺ sut-il que le mouton était empoisonné ?
-5. Quel fut le système de traitement avec les gens de Khaybar après la conquête ?
-
----
-
-*Dans la prochaine leçon : Les Lettres du Prophète ﷺ aux Rois* 📜
+**والله أعلم**
 `

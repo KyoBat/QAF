@@ -1,312 +1,194 @@
 /**
  * Lesson — The Wives of the Prophet ﷺ (Mothers of the Believers)
- * English Version — In-depth Academic Content
+ * English version: an authentic scene, accounts from the authentic collections with their numbers
  */
 
 export const lessonEpousesEn = {
   title: 'The Wives of the Prophet ﷺ: Mothers of the Believers',
-  content: `# 👑 The Wives of the Prophet ﷺ — أُمَّهَات المُؤْمِنِين
+  content: `# 👑 The Wives of the Prophet ﷺ: "I Want Allah and His Messenger"
 
-## Introduction
+> One day Allah commanded His Prophet ﷺ to give his wives the choice: the life of this world and its adornment, or Allah, His Messenger and the Home of the Hereafter. He began with 'Ā'isha. She relates. (al-Bukhārī 4786)
 
-> "The Prophet is more worthy of the believers than themselves, and his wives are their mothers."
-> 
-> — **Surah Al-Ahzab (33:6)**
+> **« لَمَّا أُمِرَ رَسُولُ اللَّهِ ﷺ بِتَخْيِيرِ أَزْوَاجِهِ بَدَأَ بِي فَقَالَ إِنِّي ذَاكِرٌ لَكِ أَمْرًا فَلاَ عَلَيْكِ أَنْ لاَ تَعْجَلِي حَتَّى تَسْتَأْمِرِي أَبَوَيْكِ . قَالَتْ وَقَدْ عَلِمَ أَنَّ أَبَوَىَّ لَمْ يَكُونَا يَأْمُرَانِي بِفِرَاقِهِ، قَالَتْ ثُمَّ قَالَ إِنَّ اللَّهَ جَلَّ ثَنَاؤُهُ قَالَ يَا أَيُّهَا النَّبِيُّ قُلْ لأَزْوَاجِكَ إِنْ كُنْتُنَّ تُرِدْنَ الْحَيَاةَ الدُّنْيَا وَزِينَتَهَا إِلَى أَجْرًا عَظِيمًا . قَالَتْ فَقُلْتُ فَفِي أَىِّ هَذَا أَسْتَأْمِرُ أَبَوَىَّ فَإِنِّي أُرِيدُ اللَّهَ وَرَسُولَهُ وَالدَّارَ الآخِرَةَ، قَالَتْ ثُمَّ فَعَلَ أَزْوَاجُ النَّبِيِّ ﷺ مِثْلَ مَا فَعَلْتُ »**
+>
+> *"When the Messenger of Allah ﷺ was commanded to give his wives the choice, he began with me and said: 'I am going to mention something to you: you need not hurry until you have consulted your parents.' He knew well that my parents would never tell me to leave him. Then he said: 'Allah, exalted be His praise, has said: "O Prophet, say to your wives: if you should desire the worldly life and its adornment…", up to: "…a great reward".' I said: 'Is it about this that I should consult my parents? I want Allah, His Messenger and the Home of the Hereafter.' Then the other wives of the Prophet ﷺ did as I did."*
+>
+> — **[Al-Bukhari (4786)]**
 
-The wives of the Prophet ﷺ were not merely women he married. They are the **Mothers of the Believers** (Ummahāt al-Mu'minīn), a Quranic title conferring upon them a unique status in human history. Each marriage had a **divine wisdom**: political, social, humanitarian, or legislative.
+> **﴿ وَإِنْ كُنْتُنَّ تُرِدْنَ اللَّهَ وَرَسُولَهُ وَالدَّارَ الْآخِرَةَ فَإِنَّ اللَّهَ أَعَدَّ لِلْمُحْسِنَاتِ مِنْكُنَّ أَجْرًا عَظِيمًا ﴾**
+>
+> *"But if you should desire Allah and His Messenger and the home of the Hereafter - then indeed, Allah has prepared for the doers of good among you a great reward."*
+>
+> — **[Al-Ahzab : 29]**
 
-Imam adh-Dhahabi (may Allah have mercy on him) said in his *Siyar A'lām an-Nubalā'*: "His marriages were alliances, protection for widows, legislative examples, and schools for transmitting knowledge."
-
----
-
-## 📊 Summary Table of the Prophet's Wives
-
-| # | Name | Date of Marriage | Age at Marriage | Status Before | Wisdom of Marriage |
-|---|------|------------------|-----------------|---------------|-------------------|
-| 1 | Khadijah bint Khuwaylid | 595 CE (25 yrs before Hijra) | 40 years | Widow (2 marriages) | Love, support, first believer |
-| 2 | Sawdah bint Zam'ah | 620 CE (after Khadijah's death) | ~55 years | Widow (Hijra to Abyssinia) | Protection of elderly widow |
-| 3 | 'Aisha bint Abi Bakr | 623 CE (consummated 2 AH) | Young | Virgin | Alliance with Abu Bakr, scholar |
-| 4 | Hafsa bint 'Umar | 625 CE (3 AH) | ~20 years | Widow (Badr martyr) | Alliance with 'Umar, Mushaf guardian |
-| 5 | Zaynab bint Khuzaymah | 625 CE (3 AH) | ~30 years | Widow (Uhud martyr) | Mother of the Poor |
-| 6 | Umm Salamah (Hind) | 626 CE (4 AH) | ~29 years | Widow (Abu Salamah) | Wisdom, political counsel |
-| 7 | Zaynab bint Jahsh | 627 CE (5 AH) | ~35 years | Divorced (Zayd) | Abolition of pre-Islamic adoption |
-| 8 | Juwayriyah bint al-Harith | 627 CE (5 AH) | ~20 years | Captive (Banu Mustaliq) | Liberation of 100 families |
-| 9 | Umm Habibah (Ramlah) | 628 CE (6-7 AH) | ~35 years | Widow (Abyssinia) | Protection of isolated woman |
-| 10 | Safiyyah bint Huyayy | 628 CE (7 AH) | ~17 years | Captive (Khaybar) | Reconciliation with Jews |
-| 11 | Maymunah bint al-Harith | 629 CE (7 AH) | ~36 years | Widow | Last wife, alliances |
+They all made the same choice. Allah called them the mothers of the believers: *"The Prophet is more worthy of the believers than themselves, and his wives are [in the position of] their mothers"* [Al-Ahzab : 6]. This lesson presents those whose story the authentic collections have preserved.
 
 ---
 
-## 👑 1. Khadijah bint Khuwaylid (may Allah be pleased with her) — The First and Only
+## 🌹 1. Our Mother Khadīja
 
-### 1.1 Her Exceptional Status
+She was his first wife, and the Prophet ﷺ never forgot her. 'Ā'isha relates:
 
-Khadijah holds an **unparalleled** position among the wives. The Prophet ﷺ loved her with such deep love that even after her death, he continuously mentioned her.
+> **« مَا غِرْتُ عَلَى أَحَدٍ مِنْ نِسَاءِ النَّبِيِّ ﷺ مَا غِرْتُ عَلَى خَدِيجَةَ، وَمَا رَأَيْتُهَا، وَلَكِنْ كَانَ النَّبِيُّ ﷺ يُكْثِرُ ذِكْرَهَا، وَرُبَّمَا ذَبَحَ الشَّاةَ، ثُمَّ يُقَطِّعُهَا أَعْضَاءً، ثُمَّ يَبْعَثُهَا فِي صَدَائِقِ خَدِيجَةَ، فَرُبَّمَا قُلْتُ لَهُ كَأَنَّهُ لَمْ يَكُنْ فِي الدُّنْيَا امْرَأَةٌ إِلاَّ خَدِيجَةُ. فَيَقُولُ إِنَّهَا كَانَتْ وَكَانَتْ، وَكَانَ لِي مِنْهَا وَلَدٌ »**
+>
+> *"I was never as jealous of any of the Prophet's ﷺ wives as I was of Khadīja, though I never saw her. But the Prophet ﷺ mentioned her often. Sometimes he would slaughter a sheep, cut it into pieces, then send them to Khadīja's friends. I would sometimes say to him: 'It is as if there had never been any woman in the world but Khadīja!' He would reply: 'She was this, and she was that, and it was from her that I had children.'"*
+>
+> — **[Al-Bukhari (3818)]**
 
-**'Aisha narrated**:
-> "I was never jealous of any of the Prophet's wives as I was of Khadijah, though I never saw her. But he used to mention her so often! And whenever he slaughtered a sheep, he would send portions to Khadijah's friends. I once said to him: 'It's as if there is no other woman in the world except Khadijah!' He replied: 'She was this and that... and I had children from her.'"
-> 
-> — **Sahih al-Bukhari (3818) and Muslim (2435)**
-
-### 1.2 Her Unique Virtues
-
-1. **First believer**: She believed before all men
-2. **Financial support**: Her wealth in service of Islam
-3. **Emotional support**: "Never! By Allah, Allah will never disgrace you!"
-4. **Mother of his offspring**: All his children except Ibrahim
-5. **Greetings from Allah**: Jibril conveyed Allah's salām to her
-
-**Hadith**:
-> "Jibril came to the Prophet ﷺ and said: 'O Messenger of Allah! Here is Khadijah coming to you with a container of food and drink. When she reaches you, convey to her greetings of peace from her Lord and from me, and give her glad tidings of a palace in Paradise made of hollow pearls, wherein there will be neither noise nor fatigue.'"
-> 
-> — **Sahih al-Bukhari (3820) and Muslim (2432)**
-
-### 1.3 Her Death — The Year of Sorrow
-
-Khadijah died in **619 CE**, the same year as Abu Talib. The Prophet ﷺ called this period **'Ām al-Ḥuzn** (عام الحُزن — the Year of Sorrow). He lost his emotional support (Khadijah) and social protection (Abu Talib) simultaneously.
+One day Jibrīl came to the Prophet ﷺ and said: *"Here is Khadīja coming with a vessel of food: when she comes to you, convey to her the greeting of her Lord and my greeting, and give her the glad tidings of a house in Paradise, of hollow pearl, in which there is neither noise nor toil"* (al-Bukhārī 3820).
 
 ---
 
-## 📚 2. 'Aisha bint Abi Bakr (may Allah be pleased with her) — The Scholar of the Ummah
+## 🤍 2. Our Mother Sawda
 
-### 2.1 The Greatest Female Scholar in Islam
-
-'Aisha was not merely a wife: she is the **greatest female scholar** in Islamic history and one of the greatest scholars altogether.
-
-**Transmission statistics**:
-- **2,210 hadiths** narrated (4th overall)
-- Corrected errors of major companions (Abu Hurayrah, Ibn 'Umar, Ibn 'Abbas)
-- Primary source for family fiqh, purification, and prayer
-
-**Imam az-Zuhri** said:
-> "If the knowledge of 'Aisha were gathered and the knowledge of all other women gathered, 'Aisha's knowledge would be superior."
-> 
-> — **Reported by al-Hakim, Mustadrak**
-
-### 2.2 Her Eloquence and Poetry
-
-Abu Musa al-Ash'ari reported:
-> "Never did a hadith pose difficulty to us, the companions of the Prophet ﷺ, except that when we asked 'Aisha, we found she had knowledge of it."
-> 
-> — **Jami' at-Tirmidhi (3883), Hasan**
-
-### 2.3 The Prophet's Love for Her
-
-'Amr ibn al-'As asked the Prophet ﷺ:
-> "O Messenger of Allah! Who is the most beloved person to you?"
-> He said: "'Aisha."
-> "And among men?"
-> "Her father (Abu Bakr)."
-> 
-> — **Sahih al-Bukhari (3662) and Muslim (2384)**
-
-### 2.4 The Ifk Incident (The Slander)
-
-One of the most painful trials was the **slander** launched by the hypocrites against 'Aisha after the Banu Mustaliq expedition.
-
-- **For a month**, the Prophet ﷺ suffered in silence
-- **Divine revelation**: Allah exonerated 'Aisha through 10 Quranic verses (Surah An-Nur 24:11-21)
-- **Eternal lesson**: Never spread rumors without evidence (4 witnesses required for zina accusation)
+'Ā'isha admired Sawda: *"I never saw a woman in whose skin I would rather have been than Sawda"*; and when she grew old, Sawda gave her day to 'Ā'isha (Muslim 1463; al-Bukhārī 5212).
 
 ---
 
-## 🏛️ 3. Hafsa bint 'Umar (may Allah be pleased with her) — Guardian of the Quran
+## 📚 3. Our Mother 'Ā'isha
 
-### 3.1 Her Status
+'Amr ibn al-'Āṣ once asked the Prophet ﷺ: *"Who is the person you love most?"* He answered: *"'Ā'isha."* *"And among men?"* *"Her father"* (al-Bukhārī 3662). He also said: *"The superiority of 'Ā'isha over women is like that of tharīd over other food"* (al-Bukhārī 3770). And one day:
 
-Daughter of 'Umar ibn al-Khattab, she became a widow after her husband Khunays ibn Hudhafah was martyred at Badr. 'Umar offered her hand to Abu Bakr then to 'Uthman, who declined. The Prophet ﷺ married her, consolidating the alliance with 'Umar.
+> **« يَا عَائِشَ، هَذَا جِبْرِيلُ يُقْرِئُكِ السَّلاَمَ . فَقُلْتُ وَعَلَيْهِ السَّلاَمُ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ، تَرَى مَا لاَ أَرَى »**
+>
+> *"'Ā'isha, here is Jibrīl conveying the greeting of peace to you.' I said: 'And upon him be peace, and the mercy of Allah and His blessings.' You see what I do not see. She was speaking to the Messenger of Allah ﷺ."*
+>
+> — **[Al-Bukhari (3768)]**
 
-### 3.2 Guardian of the Mushaf
-
-After the Quran's compilation under Abu Bakr, the **original Mushaf** was entrusted to Hafsa. It was from this Mushaf that 'Uthman made the official copies.
-
-> "The Mushaf was with Abu Bakr until his death, then with 'Umar until his death, then with Hafsa bint 'Umar."
-> 
-> — **Sahih al-Bukhari (4987)**
+The Companions came to consult her. Abū Mūsā al-Ash'arī said: *"Never did a hadith cause us, the Companions of the Messenger of Allah ﷺ, any difficulty without our asking 'Ā'isha and finding knowledge about it with her"* (At-Tirmidhi 3883). When the hypocrites slandered her, Allah Himself revealed her innocence, in ten verses of Sūrat an-Nūr (al-Bukhārī 4750; [An-Nur : 11]).
 
 ---
 
-## 💎 4. Umm Salamah (may Allah be pleased with her) — The Wise Counselor
+## 📖 4. Our Mother Ḥafṣa
 
-### 4.1 Her Political Wisdom
+When Ḥafṣa, daughter of 'Umar, was widowed, her father offered her in marriage to 'Uthmān, then to Abū Bakr, who said nothing. A few nights later, the Prophet ﷺ asked for her hand. Abū Bakr later explained to 'Umar:
 
-At **Hudaybiyah**, when the companions hesitated to shave their heads (sign of abandoning 'Umrah), the Prophet ﷺ entered his tent distressed. **Umm Salamah** advised him:
+> **« فَإِنَّهُ لَمْ يَمْنَعْنِي أَنْ أَرْجِعَ إِلَيْكَ فِيمَا عَرَضْتَ إِلاَّ أَنِّي قَدْ عَلِمْتُ أَنَّ رَسُولَ اللَّهِ ﷺ قَدْ ذَكَرَهَا، فَلَمْ أَكُنْ لأُفْشِيَ سِرَّ رَسُولِ اللَّهِ ﷺ، وَلَوْ تَرَكَهَا لَقَبِلْتُهَا »**
+>
+> *"'Nothing kept me from answering you except that I knew the Messenger of Allah ﷺ had mentioned her: I was not going to disclose the secret of the Messenger of Allah ﷺ. Had he left her, I would have accepted her.'"*
+>
+> — **[Al-Bukhari (4005)]**
 
-> "O Messenger of Allah! Go out and speak to no one. Shave your head and slaughter your sacrifice."
-
-The Prophet ﷺ followed her counsel. Seeing him, the companions immediately followed suit.
-
-**Lesson**: The importance of women's counsel in major decisions.
-
-### 4.2 Her Famous Du'a
-
-When her husband Abu Salamah died, she said the du'a he had taught her:
-> "O Allah! Reward me for my affliction and replace it with something better."
-
-She thought: "Who could be better than Abu Salamah?" Allah replaced him with the Prophet ﷺ himself.
-
-> — **Sahih Muslim (918)**
+It was with her that the sheets of the Quran gathered under Abū Bakr were kept: *"The sheets were with Abū Bakr until he died, then with 'Umar throughout his life, then with Ḥafṣa, daughter of 'Umar"* (al-Bukhārī 4986).
 
 ---
 
-## ⚖️ 5. Zaynab bint Jahsh (may Allah be pleased with her) — The Marriage Ordained by Allah
+## 💎 5. Our Mother Umm Salama
 
-### 5.1 Context: Abolition of Pre-Islamic Adoption
+The Prophet ﷺ had taught a supplication for misfortune: *"We belong to Allah and to Him we return. O Allah, reward me in my misfortune and replace it for me with something better."* Umm Salama relates:
 
-Zaynab was the Prophet's **cousin** (daughter of his aunt Umaymah). She was married to **Zayd ibn Haritha**, the Prophet's former adopted slave.
+> **« فَلَمَّا مَاتَ أَبُو سَلَمَةَ قُلْتُ أَىُّ الْمُسْلِمِينَ خَيْرٌ مِنْ أَبِي سَلَمَةَ أَوَّلُ بَيْتٍ هَاجَرَ إِلَى رَسُولِ اللَّهِ ﷺ . ثُمَّ إِنِّي قُلْتُهَا فَأَخْلَفَ اللَّهُ لِي رَسُولَ اللَّهِ ﷺ »**
+>
+> *"When Abū Salama died, I said to myself: 'Which Muslim is better than Abū Salama, the first household to emigrate to the Messenger of Allah ﷺ?' Then I said it anyway, and Allah gave me in exchange the Messenger of Allah ﷺ."*
+>
+> — **[Muslim (918)]**
 
-The marriage was difficult due to social status differences. Zayd repeatedly requested divorce. Finally, Allah revealed:
-
-> "So when Zayd had no longer any need for her, We married her to you, so that there would not be upon the believers any discomfort concerning the wives of their adopted sons when they no longer have need of them."
-> 
-> — **Surah Al-Ahzab (33:37)**
-
-### 5.2 Wisdoms of This Marriage
-
-1. **Abolition of pre-Islamic adoption**: An adopted child is not a biological son
-2. **Legality of marrying the ex-wife of an adopted son**: Forbidden in Jahiliyyah
-3. **Test for the Prophet ﷺ**: He feared public opinion but obeyed Allah
-
-### 5.3 Her Legitimate Pride
-
-Zaynab would say to the other wives:
-> "Your families married you off, but Allah married me from above the seven heavens!"
-> 
-> — **Sahih al-Bukhari (7420)**
+It was also her advice, at al-Ḥudaybiya, that unblocked a whole army (al-Bukhārī 2731).
 
 ---
 
-## 🕊️ 6. Juwayriyah bint al-Harith (may Allah be pleased with her) — Liberator of Her People
+## ⚖️ 6. Our Mother Zaynab bint Jaḥsh
 
-### 6.1 Her Story
+Her marriage was decreed by Allah, to abolish a custom: *"So when Zayd had no longer any need for her, We married her to you in order that there not be upon the believers any discomfort concerning the wives of their adopted sons when they no longer have need of them"* [Al-Ahzab : 37]. Anas relates:
 
-After the Battle of **Banu Mustaliq** (5 AH), Juwayriyah was among the captives. Daughter of the tribal chief, she came to ask the Prophet ﷺ to help pay her ransom.
+> **« فَكَانَتْ زَيْنَبُ تَفْخَرُ عَلَى أَزْوَاجِ النَّبِيِّ ﷺ تَقُولُ زَوَّجَكُنَّ أَهَالِيكُنَّ، وَزَوَّجَنِي اللَّهُ تَعَالَى مِنْ فَوْقِ سَبْعِ سَمَوَاتٍ »**
+>
+> *"Zaynab would take pride before the other wives of the Prophet ﷺ, saying: 'Your families married you off, and as for me, Allah married me from above the seven heavens.'"*
+>
+> — **[Al-Bukhari (7420)]**
 
-The Prophet ﷺ offered better: **he paid her ransom and married her**.
-
-### 6.2 Extraordinary Impact
-
-**'Aisha narrated**:
-> "When the Muslims heard that the Prophet ﷺ had married Juwayriyah, they said: 'They are now the in-laws of the Messenger of Allah!' They then freed all the captives they held. Her marriage caused the liberation of **one hundred families** of Banu Mustaliq. I know of no woman more blessed for her people than her."
-> 
-> — **Sunan Abi Dawud (3931), Musnad Ahmad**
+The Prophet ﷺ had said to his wives: *"The first of you to join me will be the one with the longest hand."* They would measure their hands; but *"the one with the longest hand was Zaynab, because she worked with her hands and gave in charity"* (Muslim 2452).
 
 ---
 
-## 🌟 7. Safiyyah bint Huyayy (may Allah be pleased with her) — From Jewish Nobility to Islam
+## 🕊️ 7. Our Mother Juwayriya
 
-### 7.1 Her Exceptional Lineage
+Juwayriya, daughter of al-Ḥārith, of the Banū al-Muṣṭaliq, was among her tribe's captives. When the Prophet ﷺ married her, the Muslims freed the captives, saying: *"They are the in-laws of the Messenger of Allah ﷺ!"* 'Ā'isha said: *"We never saw a woman more blessed for her people than she: because of her, a hundred households of the Banū al-Muṣṭaliq were freed"* (Abu Dawud 3931). One morning, the Prophet ﷺ left her after the dawn prayer, sitting in her place of prayer, and found her mid-morning still sitting there. He told her that in the meantime he had said four phrases that would outweigh everything she had said since morning:
 
-Safiyyah was of **prophetic lineage**:
-- Descendant of **Harun** (Aaron) peace be upon him
-- Daughter of **Huyayy ibn Akhtab**, chief of Banu Nadir
-- Granddaughter of a Jewish chief of Khaybar
-
-### 7.2 Her Premonitory Dream
-
-Before the Battle of Khaybar, she dreamed that a moon fell into her lap. Her husband struck her saying: "You desire the King of Hijaz!"
-
-After Khaybar, the Prophet ﷺ freed her and married her. She chose Islam willingly.
-
-### 7.3 Protection Against Mockery
-
-One day, Safiyyah came to the Prophet ﷺ crying because the other wives had called her "Jewess." He said:
-> "Why did you not reply: 'My father is Harun, my uncle is Musa, and my husband is Muhammad'?"
-> 
-> — **Jami' at-Tirmidhi (3894), Hasan**
+> **« سُبْحَانَ اللَّهِ وَبِحَمْدِهِ عَدَدَ خَلْقِهِ وَرِضَا نَفْسِهِ وَزِنَةَ عَرْشِهِ وَمِدَادَ كَلِمَاتِهِ »**
+>
+> *"Glory and praise be to Allah, as many times as the number of His creatures, as much as pleases Him, as much as the weight of His Throne, and as much as the ink of His words."*
+>
+> — **[Muslim (2726)]**
 
 ---
 
-## 📜 8. The Other Wives
+## 🌙 8. Our Mother Umm Ḥabība
 
-### 8.1 Sawdah bint Zam'ah
-- **First wife after Khadijah**
-- Elderly, she gave her night to 'Aisha to remain a Mother of the Believers
-- **Lesson**: Sacrifice and wisdom
+The daughter of Abū Sufyān, she reported a saying of the Prophet ﷺ that she never let go of:
 
-### 8.2 Zaynab bint Khuzaymah (Mother of the Poor)
-- **Called "Mother of the Poor"** for her generosity
-- Widow of an Uhud martyr
-- Died only **2-3 months** after the marriage
-
-### 8.3 Umm Habibah (Ramlah bint Abi Sufyan)
-- Daughter of the Prophet's greatest enemy (Abu Sufyan)
-- Emigrated to Abyssinia, her husband apostatized
-- The Negus married her to the Prophet ﷺ by proxy
-- **Wisdom**: Protection of an isolated woman, pressure on Abu Sufyan
-
-### 8.4 Maymunah bint al-Harith
-- **Last wife** of the Prophet ﷺ
-- Maternal aunt of Ibn 'Abbas
-- Died at Sarif, where she was married
+> **« مَنْ صَلَّى اثْنَتَىْ عَشْرَةَ رَكْعَةً فِي يَوْمٍ وَلَيْلَةٍ بُنِيَ لَهُ بِهِنَّ بَيْتٌ فِي الْجَنَّةِ . قَالَتْ أُمُّ حَبِيبَةَ فَمَا تَرَكْتُهُنَّ مُنْذُ سَمِعْتُهُنَّ مِنْ رَسُولِ اللَّهِ ﷺ »**
+>
+> *"'Whoever prays twelve rak'as in a day and a night, a house is built for him in Paradise because of them.' Umm Ḥabība said: 'I have never abandoned them since I heard them from the Messenger of Allah ﷺ.'"*
+>
+> — **[Muslim (728)]**
 
 ---
 
-## ⚖️ Wisdoms of Multiple Marriages
+## 🌟 9. Our Mother Ṣafiyya
 
-### Reasons Compiled by Scholars
+The daughter of Ḥuyayy ibn Akhṭab, she became his wife after Khaybar (al-Bukhārī 4200). One day she was told that Ḥafṣa had called her "the daughter of a Jew", and she wept. The Prophet ﷺ came in and said to her:
 
-| Category | Examples | Wisdom |
-|----------|----------|--------|
-| **Political alliances** | 'Aisha (Abu Bakr), Hafsa ('Umar), Umm Habibah (Abu Sufyan) | Uniting tribes and clans |
-| **Widow protection** | Sawdah, Umm Salamah, Hafsa, Zaynab bint Khuzaymah | Social responsibility |
-| **Reconciliation** | Safiyyah (Jews), Juwayriyah (Banu Mustaliq) | Easing tensions |
-| **Legislation** | Zaynab bint Jahsh | Abolishing pre-Islamic adoption |
-| **Knowledge transmission** | 'Aisha, Umm Salamah, Hafsa | Educating the Ummah |
+> **« إِنَّكِ لاَبْنَةُ نَبِيٍّ وَإِنَّ عَمَّكِ لَنَبِيٌّ وَإِنَّكِ لَتَحْتَ نَبِيٍّ فَفِيمَ تَفْخَرُ عَلَيْكِ . ثُمَّ قَالَ اتَّقِي اللَّهَ يَا حَفْصَةُ »**
+>
+> *"'You are the daughter of a prophet, your uncle is a prophet, and you are the wife of a prophet: so in what could she boast over you?' Then he said: 'Fear Allah, Ḥafṣa.'"*
+>
+> — **[At-Tirmidhi (3894)]**
 
-### Quote from Imam Ibn Kathir
-
-> "Whoever examines the marriages of the Prophet ﷺ with insight will see they were all for superior religious and communal interests, not out of desire. Had he been motivated by desire, he would have married young beautiful virgins, not elderly widows."
-> 
-> — **Ibn Kathir, al-Bidāya wa-n-Nihāya**
+When she came to visit him during his retreat in the mosque, he stood up to walk her back (al-Bukhārī 2035).
 
 ---
 
-## 📿 Their Life After the Prophet ﷺ
+## 🌿 10. Our Mother Maymūna
 
-### The Eternal Choice
-
-Before the revelation of the verse of choice (Surah Al-Ahzab 33:28-29), the Prophet ﷺ offered his wives a choice between worldly life (divorce) or him and the Hereafter. **All chose Allah and His Messenger**.
-
-### Prohibition of Marrying Them
-
-> "And it is not for you to harm the Messenger of Allah or to marry his wives after him, ever. Indeed, that would be in the sight of Allah an enormity."
-> 
-> — **Surah Al-Ahzab (33:53)**
+She was the maternal aunt of Ibn 'Abbās. It was at her home that he spent a night: he saw the Prophet ﷺ talk with his wife for a while, then sleep; in the last third of the night he sat up, looked at the sky and recited the closing verses of Āl 'Imrān, then he stood up to pray (al-Bukhārī 138, 4569).
 
 ---
 
-## 🎓 Lessons for Today
+## 🏠 After Him
 
-### 1. Valorization of Women
-The Prophet ﷺ showed that women can be:
-- **Scholars** ('Aisha)
-- **Political advisors** (Umm Salamah)
-- **Philanthropists** (Zaynab bint Khuzaymah)
-- **Heritage guardians** (Hafsa)
+Allah forbade the believers to marry the wives of the Prophet ﷺ after him:
 
-### 2. Marriage: Alliance, Not Ownership
-Each marriage had a **higher purpose** beyond the individual.
-
-### 3. Protection of the Vulnerable
-Marrying widows, divorcees, freed captives: **a model of social responsibility**.
-
-### 4. Diversity in Unity
-Arab and non-Arab wives, young and elderly, noble and freed: Islam transcends barriers.
+> **﴿ وَمَا كَانَ لَكُمْ أَنْ تُؤْذُوا رَسُولَ اللَّهِ وَلَا أَنْ تَنْكِحُوا أَزْوَاجَهُ مِنْ بَعْدِهِ أَبَدًا ۚ إِنَّ ذَٰلِكُمْ كَانَ عِنْدَ اللَّهِ عَظِيمًا ﴾**
+>
+> *"And it is not [conceivable or lawful] for you to harm the Messenger of Allah or to marry his wives after him, ever. Indeed, that would be in the sight of Allah an enormity."*
+>
+> — **[Al-Ahzab : 53]**
 
 ---
 
-## 📖 Sources and References
+## 📚 What This Lesson Teaches Us
 
-- **Sahih al-Bukhari** and **Sahih Muslim** — The Two Sahihs
-- **Jami' at-Tirmidhi** — Chapters on Virtues
-- **Ibn Sa'd** — *at-Tabaqāt al-Kubrā*
-- **Adh-Dhahabi** — *Siyar A'lām an-Nubalā'*
-- **Ibn Kathir** — *al-Bidāya wa-n-Nihāya*
-- **Ibn Hajar** — *al-Isāba fī Tamyīz as-Sahāba*
+| Lesson | The text |
+|--------|----------|
+| 🕋 **Choosing the Hereafter** | *"I want Allah, His Messenger and the Home of the Hereafter"* (al-Bukhārī 4786) |
+| 🌹 **Faithfulness** | The pieces of mutton sent to Khadīja's friends (al-Bukhārī 3818) |
+| 🤐 **Keeping a secret** | Abū Bakr: *"I was not going to disclose the secret of the Messenger of Allah ﷺ"* (al-Bukhārī 4005) |
+| 🤲 **Patience in misfortune** | *"Allah gave me in exchange the Messenger of Allah ﷺ"* (Muslim 918) |
+| 🎁 **Giving with one's hands** | *"She worked with her hands and gave in charity"* (Muslim 2452) |
+| 🛡️ **Defending everyone's dignity** | *"You are the daughter of a prophet"* (At-Tirmidhi 3894) |
 
 ---
 
-**May Allah be pleased with them all — رضي الله عنهن أجمعين**
-`
+## 💭 Reflection
+
+They were given the choice between the adornment of this world and Allah, and they all chose Allah and His Messenger. And you, among this week's choices, small or large, which one could you make thinking first of the Home of the Hereafter?
+
+---
+
+## 📚 Sources and References
+
+| Work | Author |
+|------|--------|
+| **Sahih Al-Bukhari** — no. 138, 2035, 2731, 3662, 3768, 3770, 3818, 3820, 4005, 4200, 4569, 4750, 4786, 4986, 5212 and 7420 | Imam Al-Bukhari |
+| **Sahih Muslim** — no. 728, 918, 1463, 2452 and 2726 | Imam Muslim |
+| **Jami' At-Tirmidhi** — no. 3883 and 3894 | At-Tirmidhi |
+| **Sunan Abi Dawud** — no. 3931 | Abu Dawud |
+
+> 💡 **Where do these words come from?** Every account in this lesson comes from the Quran or the collections of hadith, with its number. We have removed the table of marriage dates and ages, the table of dates of death, the sentence attributed to adh-Dhahabī without a reference, that of Ibn Kathīr, the saying of az-Zuhrī taken from al-Mustadrak, the figure of "2,210 hadiths", the nickname "mother of the poor", Ṣafiyya's dream, and the words "my father is Hārūn, my uncle is Mūsā" (At-Tirmidhi 3892, weak chain), replaced by the authentic version (At-Tirmidhi 3894). We have not found, in the collections this course follows, any account about Zaynab bint Khuzayma. The wisdom behind these marriages is a subject the scholars have explained with their evidence: study it with them rather than through unsourced tables. To go further, study the Sīra with a teacher: draw close to the scholars and trusted teachers of your town, and put your questions to them. ﴿ So ask the people of the message if you do not know ﴾ [An-Nahl : 43]
+
+---
+
+**رضي الله عنهن أجمعين**
+`,
 }
