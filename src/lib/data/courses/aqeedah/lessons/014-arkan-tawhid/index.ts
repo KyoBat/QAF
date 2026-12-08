@@ -36,9 +36,9 @@ export const lesson014: Lesson = {
     {
       id: 'shurut-kalimah',
       title: {
-        fr: 'Les Conditions de La ilaha illa Allah',
-        ar: 'شروط لا إله إلا الله',
-        en: 'Conditions of La ilaha illa Allah',
+        fr: 'Lā ilāha illā Allāh : la clé et ses dents',
+        ar: 'لا إله إلا الله: المفتاح وأسنانه',
+        en: 'Lā ilāha illā Allāh: the Key and its Teeth',
       },
       data: shurutKalimahMindMap,
     },

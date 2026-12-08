@@ -1,323 +1,224 @@
 /**
  * Aqeedah - Leçon 014: Les Piliers et Catégories du Tawhid
- * Contenu en Français - Style narratif et immersif
+ * Contenu en Français — version vérifiée (Coran, al-Bukhārī, Muslim ; Ibn Baṭṭa, al-Ibāna al-Kubrā)
  */
 
 export const content = `# 🌟 Les Piliers et Catégories du Tawhid — أقسام التوحيد الثلاثة
 
-> *« Le Tawhid est le trésor pour lequel les Prophètes ont été envoyés, les Livres ont été révélés, et les épées du Jihad ont été dégainées. C'est le droit d'Allah sur Ses serviteurs. »*
+> Une route de Médine. Le Prophète ﷺ avance sur un âne nommé **'Ufayr** ; derrière lui, en croupe, le jeune **Mu'ādh ibn Jabal**. Le Prophète ﷺ se tourne vers lui et lui pose une question : *« Ô Mu'ādh, sais-tu quel est le droit d'Allah sur Ses serviteurs, et quel est le droit des serviteurs sur Allah ? »* Mu'ādh répond : *« Allah et Son Messager savent mieux. »* (al-Bukhārī 2856).
 
 ---
 
-## 📖 Prologue : Le Droit Suprême d'Allah
+## 💠 Le Droit d'Allah sur Ses Serviteurs
 
-<div class="scene-box">
+> **« فَإِنَّ حَقَّ اللَّهِ عَلَى الْعِبَادِ أَنْ يَعْبُدُوهُ وَلاَ يُشْرِكُوا بِهِ شَيْئًا، وَحَقَّ الْعِبَادِ عَلَى اللَّهِ أَنْ لاَ يُعَذِّبَ مَنْ لاَ يُشْرِكُ بِهِ شَيْئًا »**
+> *« Le droit d'Allah sur les serviteurs est qu'ils L'adorent sans rien Lui associer ; et le droit des serviteurs sur Allah est qu'Il ne châtie pas celui qui ne Lui associe rien. »*
+> — Al-Bukhari (2856), Muslim (30)
 
-**💠 LA QUESTION DE MU'ÂDH**
+Mu'ādh demanda : « Ô Messager d'Allah, n'annoncerai-je pas cette bonne nouvelle aux gens ? » Il répondit : **« Ne la leur annonce pas, ils s'en remettraient à elle »** (et délaisseraient les œuvres).
 
-*Le Prophète ﷺ chevauche une monture, Mu'âdh ibn Jabal رضي الله عنه derrière lui. Le Prophète ﷺ se tourne et demande :*
-
-**Le Prophète ﷺ :** « Ô Mu'âdh ! Sais-tu quel est le droit d'Allah sur Ses serviteurs ? »
-
-**Mu'âdh :** « Allah et Son Messager savent mieux. »
-
-**Le Prophète ﷺ :** **« حَقُّ اللَّهِ عَلَى الْعِبَادِ أَنْ يَعْبُدُوهُ وَلَا يُشْرِكُوا بِهِ شَيْئًا »**
-*« Le droit d'Allah sur Ses serviteurs est qu'ils L'adorent et ne Lui associent rien. »*
-
-**Le Prophète ﷺ :** « Et sais-tu quel est le droit des serviteurs sur Allah s'ils font cela ? »
-
-**Mu'âdh :** « Allah et Son Messager savent mieux. »
-
-**Le Prophète ﷺ :** **« أَنْ لَا يُعَذِّبَهُمْ »** — *« Qu'Il ne les châtie pas. »*
-> (Sahih Bukhari 2856, Sahih Muslim 30)
-
-</div>
-
-Allah ﷻ dit :
-
-> **﴿قُلْ هُوَ اللَّهُ أَحَدٌ ۝ اللَّهُ الصَّمَدُ ۝ لَمْ يَلِدْ وَلَمْ يُولَدْ ۝ وَلَمْ يَكُن لَهُ كُفُوًا أَحَدٌ﴾**
-> *« Dis : 'Il est Allah, Unique. Allah, le Seul à être imploré. Il n'a jamais engendré, n'a pas été engendré. Et nul n'est égal à Lui.' »* [Al-Ikhlâs : 1-4]
+> **﴿ قُلْ هُوَ اللَّهُ أَحَدٌ ۝ اللَّهُ الصَّمَدُ ۝ لَمْ يَلِدْ وَلَمْ يُولَدْ ۝ وَلَمْ يَكُنْ لَهُ كُفُوًا أَحَدٌ ﴾**
+> *« Dis: «Il est Allah, Unique. Allah, Le Seul à être imploré pour ce que nous désirons. Il n'a jamais engendré, n'a pas été engendré non plus. Et nul n'est égal à Lui». »* [Al-Ikhlas : 1-4]
 
 ---
 
-## 🏗️ Les Trois Catégories du Tawhid — Vue d'Ensemble
+## 🏗️ Les Trois Catégories du Tawḥīd
 
-<div class="scene-box">
+Au IVᵉ siècle de l'Hégire déjà, Ibn Baṭṭa (mort en 387 H) écrivait que la foi en Allah, que chacun doit tenir pour vraie, repose sur **trois choses** : croire qu'Il **existe**, contre ceux qui nient tout Créateur ; croire qu'Il est **Unique**, contre ceux qui reconnaissent le Créateur mais Lui associent d'autres dans l'adoration ; et Le croire **décrit par Ses attributs**, ceux par lesquels Il S'est décrit dans Son Livre (Ibn Baṭṭa, *al-Ibāna al-Kubrā*). Un seul verset réunit les trois :
 
-**🔶 LE TRIANGLE DU TAWHID**
+> **﴿ رَبُّ السَّمَاوَاتِ وَالْأَرْضِ وَمَا بَيْنَهُمَا فَاعْبُدْهُ وَاصْطَبِرْ لِعِبَادَتِهِ ۚ هَلْ تَعْلَمُ لَهُ سَمِيًّا ﴾**
+> *« Il est le Seigneur des cieux et de la terre et de tout ce qui est entre eux. Adore-Le donc, et sois constant dans Son adoration. Lui connais-tu un homonyme? »* [Maryam : 65]
 
-*Les savants, par induction des textes du Coran et de la Sunna, ont classé le Tawhid en trois catégories interconnectées, comme un triangle parfait :*
-
-| 🔷 Catégorie | 📌 Définition | 📝 Question clé |
+| 🔷 Catégorie | 📌 Ce qu'elle affirme | 📝 Dans le verset |
 |:-----------|:------------|:--------------|
-| **ربوبية** Tawhid Ar-Rububîyya | Unicité d'Allah dans **Ses actes** | Qui a créé ? Qui gère ? |
-| **ألوهية** Tawhid Al-Uluhîyya | Unicité d'Allah dans **les actes des serviteurs** | Qui dois-je adorer ? |
-| **أسماء وصفات** Tawhid Al-Asmâ' was-Sifât | Unicité d'Allah dans **Ses Noms et Attributs** | Qui est Allah ? |
-
-</div>
+| **ربوبية** Tawḥīd ar-Rubūbiyya | Allah seul crée, possède et gère | ﴿ رَبُّ السَّمَاوَاتِ وَالْأَرْضِ ﴾ |
+| **ألوهية** Tawḥīd al-Ulūhiyya | Allah seul est adoré | ﴿ فَاعْبُدْهُ وَاصْطَبِرْ لِعِبَادَتِهِ ﴾ |
+| **أسماء وصفات** Tawḥīd al-Asmā' wa-ṣ-Ṣifāt | Nul ne partage Ses noms et Ses attributs | ﴿ هَلْ تَعْلَمُ لَهُ سَمِيًّا ﴾ |
 
 ---
 
-## 1️⃣ Tawhid Ar-Rububîyya (توحيد الربوبية) — Il est le Seigneur
+## 1️⃣ Tawḥīd ar-Rubūbiyya — Il est le Seigneur
 
-### 🌟 Reconnaître Allah comme l'Unique Seigneur
+### 🌍 La question qui démasque
+
+> **﴿ قُلْ مَنْ يَرْزُقُكُمْ مِنَ السَّمَاءِ وَالْأَرْضِ أَمَّنْ يَمْلِكُ السَّمْعَ وَالْأَبْصَارَ وَمَنْ يُخْرِجُ الْحَيَّ مِنَ الْمَيِّتِ وَيُخْرِجُ الْمَيِّتَ مِنَ الْحَيِّ وَمَنْ يُدَبِّرُ الْأَمْرَ ۚ فَسَيَقُولُونَ اللَّهُ ﴾**
+> *« Dis: «Qui vous attribue de la nourriture du ciel et de la terre? Qui détient l'ouïe et la vue, et qui fait sortir le vivant du mort et fait sortir le mort du vivant, et qui administre tout?» Ils diront: «Allah». »* [Yunus : 31]
+
+### 🔑 Ce qu'elle contient
+
+| Élément | Preuve |
+|---------|--------|
+| 🌟 **La création** | ﴿ اللَّهُ خَالِقُ كُلِّ شَيْءٍ ﴾ — *« Allah est le Créateur de toute chose »* [Az-Zumar : 62] |
+| 🌾 **La subsistance** | ﴿ إِنَّ اللَّهَ هُوَ الرَّزَّاقُ ﴾ — *« En vérité, c'est Allah qui est le Grand Pourvoyeur »* [Adh-Dhariyat : 58] |
+| ⚙️ **La gestion de tout** | ﴿ وَمَنْ يُدَبِّرُ الْأَمْرَ ﴾ — *« et qui administre tout? »* [Yunus : 31] |
+
+### ⚠️ Elle ne suffit pas seule
+
+Les polythéistes de La Mecque la reconnaissaient :
+
+> **﴿ وَلَئِنْ سَأَلْتَهُمْ مَنْ خَلَقَ السَّمَاوَاتِ وَالْأَرْضَ لَيَقُولُنَّ اللَّهُ ﴾**
+> *« Si tu leur demandes: «Qui a créé les cieux et la terre?», ils diront, certes: «Allah!» »* [Luqman : 25]
+
+Ils restaient pourtant polythéistes, car ils adoraient d'autres que Lui.
+
+---
+
+## 2️⃣ Tawḥīd al-Ulūhiyya — Lui Seul est Adoré
+
+### 💠 L'appel de tous les prophètes
+
+> **﴿ وَمَا أَرْسَلْنَا مِنْ قَبْلِكَ مِنْ رَسُولٍ إِلَّا نُوحِي إِلَيْهِ أَنَّهُ لَا إِلَٰهَ إِلَّا أَنَا فَاعْبُدُونِ ﴾**
+> *« Et Nous n'avons envoyé avant toi aucun Messager à qui Nous n'ayons révélé: «Point de divinité en dehors de Moi. Adorez-Moi donc». »* [Al-Anbiya' : 25]
+
+| Prophète | Sa parole | Référence |
+|:--|:--|:--|
+| **Noé** | *« O mon peuple, adorez Allah. Pour vous, pas d'autre divinité que Lui. »* | [Al-A'raf : 59] |
+| **Hūd** | *« O mon peuple, dit-il, adorez Allah. Pour vous, pas d'autre divinité que Lui. »* | [Al-A'raf : 65] |
+| **Ṣāliḥ** | *« O mon peuple, dit-il, adorez Allah. Pour vous, pas d'autre divinité que Lui. »* | [Al-A'raf : 73] |
+| **Jésus** | *« Adorez Allah, mon Seigneur et votre Seigneur »* | [Al-Ma'idah : 117] |
+
+> **﴿ وَمَا خَلَقْتُ الْجِنَّ وَالْإِنْسَ إِلَّا لِيَعْبُدُونِ ﴾**
+> *« Je n'ai créé les djinns et les hommes que pour qu'ils M'adorent. »* [Adh-Dhariyat : 56]
+
+### 🕌 Toute ma vie pour Allah
+
+> **﴿ قُلْ إِنَّ صَلَاتِي وَنُسُكِي وَمَحْيَايَ وَمَمَاتِي لِلَّهِ رَبِّ الْعَالَمِينَ ۝ لَا شَرِيكَ لَهُ ﴾**
+> *« Dis: «En vérité, ma Salât, mes actes de dévotion, ma vie et ma mort appartiennent à Allah, Seigneur de l'Univers. A Lui nul associé! »* [Al-An'am : 162-163]
+
+### 🎯 Une adoration acceptée
+
+Elle est **sincère**, pour Allah seul :
+
+> **﴿ وَمَا أُمِرُوا إِلَّا لِيَعْبُدُوا اللَّهَ مُخْلِصِينَ لَهُ الدِّينَ ﴾**
+> *« Il ne leur a été commandé, cependant, que d'adorer Allah, Lui vouant un culte exclusif »* [Al-Bayyinah : 5]
+
+Et elle suit **la voie du Prophète ﷺ** : « Quiconque introduit dans notre affaire que voici ce qui n'en fait pas partie, cela est rejeté » (al-Bukhārī 2697, Muslim 1718).
+
+### ⚠️ La gravité de l'association
+
+> **﴿ إِنَّ اللَّهَ لَا يَغْفِرُ أَنْ يُشْرَكَ بِهِ وَيَغْفِرُ مَا دُونَ ذَٰلِكَ لِمَنْ يَشَاءُ ﴾**
+> *« Certes Allah ne pardonne pas qu'on Lui donne quelqu'associé. A part cela, Il pardonne à qui Il veut. »* [An-Nisa' : 48]
+
+> **« مَنْ مَاتَ وَهْوَ يَدْعُو مِنْ دُونِ اللَّهِ نِدًّا دَخَلَ النَّارَ »**
+> *« Quiconque meurt en invoquant un égal en dehors d'Allah entre en Enfer. »*
+> — Al-Bukhari (4497)
+
+---
+
+## 3️⃣ Tawḥīd al-Asmā' wa-ṣ-Ṣifāt — Ses Noms et Ses Attributs
+
+### 💛 L'homme qui aimait la sourate al-Ikhlāṣ
 
 <div class="scene-box">
 
-**🌍 LA QUESTION QUI DÉMASQUE**
+**💛 « PARCE QU'ELLE EST LA DESCRIPTION DU MISÉRICORDIEUX »**
 
-*Allah pose cette question aux polythéistes de Quraysh :*
+*Le Prophète ﷺ envoie un homme à la tête d'une expédition. Chaque fois qu'il dirige la prière, il termine sa récitation par « Qul huwa Allāhu aḥad ». À leur retour, ses compagnons le racontent au Prophète ﷺ, qui dit : « Demandez-lui pourquoi il fait cela. » L'homme répond :*
 
-> **﴿قُلْ مَن يَرْزُقُكُم مِّنَ السَّمَاءِ وَالْأَرْضِ أَمَّن يَمْلِكُ السَّمْعَ وَالْأَبْصَارَ وَمَن يُخْرِجُ الْحَيَّ مِنَ الْمَيِّتِ وَيُخْرِجُ الْمَيِّتَ مِنَ الْحَيِّ وَمَن يُدَبِّرُ الْأَمْرَ ۖ فَسَيَقُولُونَ اللَّهُ﴾**
+> **« لأَنَّهَا صِفَةُ الرَّحْمَنِ، وَأَنَا أُحِبُّ أَنْ أَقْرَأَ بِهَا »**
+> *« Parce qu'elle est la description du Tout Miséricordieux, et j'aime la réciter. »*
 
-*« Dis : 'Qui vous attribue de la nourriture du ciel et de la terre ? Qui détient l'ouïe et la vue ? Qui fait sortir le vivant du mort et fait sortir le mort du vivant ? Et qui administre tout ?' **Ils diront : 'Allah.'** »* [Yûnus : 31]
+*Le Prophète ﷺ dit :*
 
-*Même les idôlatres reconnaissaient cela ! Mais ce n'était pas suffisant...*
-
-</div>
-
-### 📝 Définition
-
-**Vouer exclusivement à Allah Ses actes** : la création, la provision, la vie, la mort, la gestion de l'univers.
-
-### 🔑 Éléments du Tawhid Ar-Rububîyya
-
-| Élément | Signification | Preuve |
-|---------|---------------|--------|
-| 🌟 **La création** | Allah seul est le Créateur | ﴿اللَّهُ خَالِقُ كُلِّ شَيْءٍ﴾ |
-| 👑 **La royauté** | Allah seul est le véritable Propriétaire | ﴿لَهُ مُلْكُ السَمَاوَاتِ وَالْأَرْضِ﴾ |
-| ⚙️ **La gestion** | Allah seul gère l'univers | ﴿يُدَبِّرُ الْأَمْرَ﴾ |
-| 🌾 **La provision** | Allah seul est le Pourvoyeur | ﴿إِنَّ اللَّهَ هُوَ الرَّزَّاقُ﴾ |
-| 💔❤️ **Vie et mort** | Entre les mains d'Allah seul | ﴿يُحْيِي وَيُمِيتُ﴾ |
-
-### ⚠️ Remarque Capitale
-
-> **🚨 Le Tawhid Ar-Rububîyya seul NE SUFFIT PAS !**
-
-Les polythéistes arabes le reconnaissaient, et pourtant ils étaient polythéistes car ils n'adoraient pas Allah seul :
-
-> **﴿وَلَئِن سَأَلْتَهُم مَّنْ خَلَقَ السَمَاوَاتِ وَالْأَرْضَ لَيَقُولُنَّ اللَّهُ﴾**
-> *« Et si tu leur demandes : 'Qui a créé les cieux et la terre ?', ils diront très certainement : 'Allah.' »* [Luqmân : 25]
-
----
-
-## 2️⃣ Tawhid Al-Uluhîyya (توحيد الألوهية) — Il est le Seul à Être Adoré
-
-### 🌟 Le Tawhid pour Lequel les Prophètes ont Été Envoyés
-
-<div class="scene-box">
-
-**💠 L'APPEL DE TOUS LES PROPHÈTES**
-
-*D'Adam à Muhammad ﷺ, un seul message, une seule parole :*
-
-> **﴿وَمَا أَرْسَلْنَا مِن قَبْلِكَ مِن رَّسُولٍ إِلَّا نُوحِي إِلَيْهِ أَنَّهُ لَا إِلَٰهَ إِلَّا أَنَا فَاعْبُدُونِ﴾**
-> *« Nous n'avons envoyé avant toi aucun Messager à qui Nous n'ayons révélé : 'Point de divinité en dehors de Moi. **Adorez-Moi donc.**' »* [Al-Anbiyâ' : 25]
-
-*Nouh عليه السلام dit :* « Adorez Allah !»
-*Ibrâhîm عليه السلام dit :* « Adorez Allah ! »
-*Mûsa عليه السلام dit :* « Adorez Allah ! »
-*'Îsa عليه السلام dit :* « Adorez Allah ! »
-*Muhammad ﷺ dit :* « Adorez Allah ! »
-
-*Un seul message. Une seule vérité. Le Tawhid Al-Uluhîyya.*
+> **« أَخْبِرُوهُ أَنَّ اللَّهَ يُحِبُّهُ »**
+> *« Dites-lui qu'Allah l'aime. »*
+> — Al-Bukhari (7375), Muslim (813)
 
 </div>
 
-### 📝 Définition
+### 📖 Les preuves
 
-**Vouer exclusivement à Allah TOUS les types d'adoration**, apparents et cachés.
+> **﴿ وَلِلَّهِ الْأَسْمَاءُ الْحُسْنَىٰ فَادْعُوهُ بِهَا ﴾**
+> *« C'est à Allah qu'appartiennent les noms les plus beaux. Invoquez-Le par ces noms »* [Al-A'raf : 180]
 
-> **﴿وَمَا خَلَقْتُ الْجِنَّ وَالْإِنسَ إِلَّا لِيَعْبُدُونِ﴾**
-> *« Je n'ai créé les djinns et les hommes que pour qu'ils M'adorent. »* [Adh-Dhâriyât : 56]
+> **﴿ لَيْسَ كَمِثْلِهِ شَيْءٌ ۖ وَهُوَ السَّمِيعُ الْبَصِيرُ ﴾**
+> *« Il n'y a rien qui Lui ressemble; et c'est Lui l'Audient, le Clairvoyant. »* [Ash-Shura : 11]
 
-### 🏗️ Les Trois Piliers de l'Adoration Acceptée
+### 🔑 Ce que les textes enseignent
 
-| Pilier | Signification | Preuve |
-|--------|---------------|--------|
-| ❤️ **L'amour** | Adorer avec amour et vénération | ﴿وَالَّذِينَ آمَنُوا أَشَدُّ حُبًّا لِلَّهِ﴾ |
-| 🎯 **La sincérité** | Pour Allah seul (Ikhlas) | ﴿مُخْلِصِينَ لَهُ الدِّينَ﴾ |
-| 📝 **Le suivi** | Selon la Sunna du Prophète ﷺ | ﴿وَمَا آتَاكُمُ الرَسُولُ فَخُذُوهُ﴾ |
-
-### 📊 Types d'Adoration
-
-| 💚 Adorations du cœur | 🗣️ Adorations verbales | 🧑‍🤝‍🧑 Adorations corporelles | 💰 Adorations financières |
-|:----------------------|:-----------------------|:-------------------------|:------------------------|
-| La crainte d'Allah | L'invocation (du'â') | La prière | La zakât |
-| L'espoir en Sa miséricorde | Le dhikr | Le jeûne | L'aumône |
-| La confiance en Lui | La demande de pardon | Le pèlerinage | Le vœu pour Allah |
-| L'amour pour Lui | La talbiya | Le jihâd | Le sacrifice |
-
-### Gravité du shirk dans le Tawhid Al-Uluhiyyah
-
-> "Certes Allah ne pardonne pas qu'on Lui donne des associés. À part cela, Il pardonne à qui Il veut." (An-Nisa 4:48)
-
-Le Prophète ﷺ a dit:
-
-> **«Quiconque meurt en invoquant un égal à Allah entrera en Enfer.»**
-> (Sahih Bukhari 4497)
+| Principe | Preuve |
+|:--|:--|
+| **Affirmer sans comparer** | Le même verset nie toute ressemblance (﴿ لَيْسَ كَمِثْلِهِ شَيْءٌ ﴾) et affirme l'ouïe et la vue (﴿ وَهُوَ السَّمِيعُ الْبَصِيرُ ﴾) [Ash-Shura : 11] |
+| **Ne pas chercher le « comment »** | *« alors qu'eux-mêmes ne Le cernent pas de leur science. »* [Ta-Ha : 110] |
+| **Ne rien dire sans savoir** | *« Et ne poursuis pas ce dont tu n'as aucune connaissance. »* [Al-Isra' : 36] |
 
 ---
 
-## Troisième Catégorie: Tawhid Al-Asma was-Sifat (Unicité des Noms et Attributs)
+## 🔗 Les Trois Sont Liés
 
-### Définition
+Le Coran part de ce que tout le monde reconnaît, la seigneurie d'Allah, pour appeler à Son adoration :
 
-Vouer exclusivement à Allah Ses plus beaux Noms et Ses Attributs suprêmes, en affirmant ce qu'Il a affirmé pour Lui-même ou ce que Son Messager ﷺ a affirmé pour Lui, et en niant ce qu'Il a nié de Lui-même.
+> **﴿ يَا أَيُّهَا النَّاسُ اعْبُدُوا رَبَّكُمُ الَّذِي خَلَقَكُمْ وَالَّذِينَ مِنْ قَبْلِكُمْ لَعَلَّكُمْ تَتَّقُونَ ﴾**
+> *« O hommes! Adorez votre Seigneur, qui vous a créés vous et ceux qui vous ont précédés. Ainsi atteindriez-vous à la piété. »* [Al-Baqarah : 21]
 
-### Preuves
-
-> "C'est à Allah qu'appartiennent les plus beaux Noms. Invoquez-Le par ces Noms." (Al-A'raf 7:180)
-
-> "Il n'y a rien qui Lui ressemble; et c'est Lui l'Audient, le Clairvoyant." (Ash-Shura 42:11)
-
-### Règles du Tawhid des Noms et Attributs
-
-#### Première règle: Affirmation sans ressemblance
-
-Nous affirmons les Attributs tels qu'ils sont venus, sans les comparer aux créatures.
-
-> "Il n'y a rien qui Lui ressemble." (Ash-Shura 42:11)
-
-#### Deuxième règle: Transcendance sans négation
-
-Nous transcendons Allah au-dessus des défauts, mais nous ne nions pas Ses Attributs.
-
-> "Et c'est Lui l'Audient, le Clairvoyant." (Ash-Shura 42:11)
-
-#### Troisième règle: Ne pas s'aventurer dans le "comment"
-
-Nous affirmons l'Attribut sans demander sa modalité.
-
-L'Imam Malik رحمه الله a dit:
-
-> **"L'Istawa (l'Établissement) est connu, le comment est inconnu, y croire est obligatoire, et questionner à ce sujet est une innovation."**
-
-#### Quatrième règle: S'en tenir au texte
-
-Nous n'affirmons pour Allah que ce qu'Il a affirmé pour Lui-même, et ne nions que ce qu'Il a nié.
+Puis il conclut : *« ne Lui cherchez donc pas des égaux, alors que vous savez (tout cela). »* [Al-Baqarah : 22]
 
 ---
 
-## La Relation entre les Trois Catégories du Tawhid
+## 🔑 La Parole du Tawḥīd : لا إله إلا الله
 
-### L'interdépendance entre elles
+### 🚫✅ Une négation, puis une affirmation
 
-1. **Le Tawhid Ar-Rububiyyah implique le Tawhid Al-Uluhiyyah:**
-   Celui qui reconnaît qu'Allah est le Créateur et le Pourvoyeur doit L'adorer Lui seul.
+> **﴿ فَمَنْ يَكْفُرْ بِالطَّاغُوتِ وَيُؤْمِنْ بِاللَّهِ فَقَدِ اسْتَمْسَكَ بِالْعُرْوَةِ الْوُثْقَىٰ ﴾**
+> *« Donc, quiconque mécroit au Rebelle tandis qu'il croit en Allah saisit l'anse la plus solide »* [Al-Baqarah : 256]
 
-2. **Le Tawhid Al-Uluhiyyah contient le Tawhid Ar-Rububiyyah:**
-   Celui qui adore Allah seul a reconnu Sa Seigneurie.
+Abraham l'a dite à son père et à son peuple :
 
-3. **Le Tawhid des Noms et Attributs est la base des deux:**
-   Connaître les Noms et Attributs d'Allah nécessite de L'aimer, de Le craindre et de L'adorer.
+> **﴿ إِنَّنِي بَرَاءٌ مِمَّا تَعْبُدُونَ ۝ إِلَّا الَّذِي فَطَرَنِي فَإِنَّهُ سَيَهْدِينِ ۝ وَجَعَلَهَا كَلِمَةً بَاقِيَةً فِي عَقِبِهِ ﴾**
+> *« Je désavoue totalement ce que vous adorez, à l'exception de Celui qui m'a créé, car c'est Lui en vérité qui me guidera». Et il en fit une parole qui devait se perpétuer parmi sa descendance. »* [Az-Zukhruf : 26-28]
 
-### Manquer à une catégorie, c'est manquer au Tawhid
+| | Partie | Sens |
+|:-:|:-------|:-----|
+| 🚫 | **لا إله** — *lā ilāha* | Rien n'est en droit d'être adoré |
+| ✅ | **إلا الله** — *illā Allāh* | Sauf Allah |
 
-| Manquement | Résultat |
-|------------|----------|
-| Nier la Seigneurie | Mécréance explicite (athéisme) |
-| Shirk dans l'adoration | Shirk majeur (adorer autre qu'Allah) |
-| Déformer les Noms et Attributs | Innovation pouvant mener à la mécréance |
+### 🗝️ Une clé, avec ses dents
 
----
+Al-Bukhārī rapporte, en tête du Livre des funérailles de son Ṣaḥīḥ, qu'on demanda à **Wahb ibn Munabbih** : « Lā ilāha illā Allāh n'est-elle pas la clé du Paradis ? » Il répondit : **« Si. Mais il n'est pas de clé sans dents : si tu viens avec une clé qui a ses dents, on t'ouvre ; sinon, on ne t'ouvre pas. »**
 
-## 🔑 La Parole du Tawhid : لا إله إلا الله
+Les textes disent avec quoi cette parole doit être dite :
 
-### 🌟 La Clé du Paradis
-
-<div class="scene-box">
-
-**📜 LES DEUX PILIERS DE LA PAROLE SUPRÊME**
-
-| | Pilier | Arabe | Sens |
-|:-:|:-------|:------|:-----|
-| 🚫 | **Négation** | لا إله | Nulle divinité [n'est digne d'adoration] |
-| ✅ | **Affirmation** | إلا الله | Sauf Allah |
-
-*D'abord tu vides ton cœur de toute idole, puis tu le remplis de l'amour et de l'adoration d'Allah seul.*
-
-</div>
-
-### 🔐 Les 7 Conditions de La ilaha illa Allah
-
-> **⚠️ Cette parole a une clé, et la clé a des dents. Si tu viens avec les dents, on t'ouvrira. Sinon, on ne t'ouvrira pas.**
-
-| # | Condition | عربي | Signification | ❌ Son opposé |
-|:-:|:----------|:-----|:--------------|:------------|
-| 1 | 📚 **La science** | العلم | Connaître sa signification | L'ignorance |
-| 2 | 💠 **La certitude** | اليقين | Conviction ferme | Le doute |
-| 3 | ✅ **L'acceptation** | القبول | Accepter ses implications | Le rejet |
-| 4 | 🫡 **La soumission** | الانقياد | Agir selon elle | L'abandon |
-| 5 | 💯 **La véracité** | الصدق | Cœur conforme à la langue | Le mensonge (hypocrisie) |
-| 6 | 🎯 **La sincérité** | الإخلاص | Vouloir le Visage d'Allah | L'ostentation |
-| 7 | ❤️ **L'amour** | المحبة | Aimer Allah et Son Messager | La haine |
+| Ce que demandent les textes | Preuve |
+|:--|:--|
+| 📚 **La savoir** | « Quiconque meurt **en sachant** qu'il n'y a de divinité qu'Allah entre au Paradis » (Muslim 26) |
+| 💠 **Sans douter** | « Aucun serviteur ne rencontre Allah avec ces deux attestations, **sans douter** d'elles, sans entrer au Paradis » (Muslim 27) |
+| 💯 **Avec sincérité du cœur** | « …**véridique, de son cœur**, sans qu'Allah ne l'interdise au Feu » (al-Bukhārī 128) |
+| 🎯 **Pour Allah seul** | « Le plus heureux de mon intercession sera celui qui a dit lā ilāha illā Allāh **pur, de son cœur** » (al-Bukhārī 99) |
+| ❤️ **Avec amour** | *« Or les croyants sont les plus ardents en l'amour d'Allah. »* [Al-Baqarah : 165] |
 
 ---
 
-## 💎 Paroles des Savants
+## 🌟 Le Fruit du Tawḥīd : la Sécurité
 
-### Shaykh al-Islam Ibn Taymiyyah رحمه الله
+> **﴿ الَّذِينَ آمَنُوا وَلَمْ يَلْبِسُوا إِيمَانَهُمْ بِظُلْمٍ أُولَٰئِكَ لَهُمُ الْأَمْنُ وَهُمْ مُهْتَدُونَ ﴾**
+> *« Ceux qui ont cru et n'ont point troublé la pureté de leur foi par quelqu'inéquité (association), ceux-là ont la sécurité; et ce sont eux les bien-guidés». »* [Al-An'am : 82]
 
-> **"Le Tawhid pour lequel Allah a envoyé les Messagers est le Tawhid de l'adoration, qui contient le Tawhid de la Seigneurie."**
+Quand ce verset descendit, les Compagnons furent bouleversés : « Lequel d'entre nous n'a jamais été injuste envers lui-même ? » Le Prophète ﷺ leur dit :
 
----
+> **« لَيْسَ كَمَا تَظُنُّونَ إِنَّمَا هُوَ كَمَا قَالَ لُقْمَانُ لاِبْنِهِ »**
+> *« Ce n'est pas comme vous le pensez : c'est comme Luqmān l'a dit à son fils : »*
+> — Al-Bukhari (6937), Muslim (124)
 
-### Imam Ibn al-Qayyim رحمه الله
-
-> **"Le Tawhid est le premier appel des Messagers, la première station du chemin, et le premier rang où se tient le cheminant vers Allah."**
-
----
-
-### Shaykh Muhammad ibn Abdel-Wahhab رحمه الله
-
-> **"Sache que le Tawhid est de vouer l'adoration à Allah seul, et c'est la religion de tous les Messagers."**
+> **﴿ يَا بُنَيَّ لَا تُشْرِكْ بِاللَّهِ ۖ إِنَّ الشِّرْكَ لَظُلْمٌ عَظِيمٌ ﴾**
+> *« O mon fils, ne donne pas d'associé à Allah, car l'association à [Allah] est vraiment une injustice énorme. »* [Luqman : 13]
 
 ---
 
-### Shaykh Ibn Baz رحمه الله
+## 🤲 Invocation
 
-> **"Les catégories du Tawhid sont au nombre de trois, et elles sont tirées de l'induction des textes du Livre et de la Sunna."**
+L'invocation d'Abraham, l'ami d'Allah, celui qui brisa les idoles :
 
----
-
-## Les Fruits du Tawhid
-
-1. **Le salut du Feu**: ﴿Quiconque associe à Allah, Allah lui interdit le Paradis﴾
-2. **L'entrée au Paradis**: «Quiconque meurt sans rien associer à Allah entre au Paradis» (Sahih Bukhari)
-3. **La sécurité et la guidée**: ﴿Ceux qui ont cru et n'ont pas obscurci leur foi par une injustice, ceux-là ont la sécurité﴾
-4. **La sérénité du cœur**: Il ne craint qu'Allah
-5. **La libération de l'esprit**: De la servitude envers autre qu'Allah
-6. **La force et la dignité**: En comptant sur Allah seul
-
----
-
-## Invocation
-
-> Ô Allah, fais de nous des gens du Tawhid, et fais-nous mourir sur le Tawhid.
-> Ô Allah, nous cherchons refuge auprès de Toi contre le fait de T'associer quelque chose que nous savons, et nous Te demandons pardon pour ce que nous ne savons pas.
-
-وَقُل رَّبِّ زِدْنِي عِلْمًا. 📖
+> **﴿ وَاجْنُبْنِي وَبَنِيَّ أَنْ نَعْبُدَ الْأَصْنَامَ ﴾**
+> *« et préserve-moi ainsi que mes enfants de l'adoration des idoles. »* [Ibrahim : 35]
 
 ---
 
 ## 🗺️ Carte Mentale : Les Catégories du Tawhid
 
-| 🎯 Catégorie | 📋 Définition | 📝 Exemples | ⚠️ Son Opposé |
+| 🎯 Catégorie | 📋 Ce qu'elle affirme | 📝 Preuve | ⚠️ Son contraire |
 |:---|:---|:---|:---|
-| **🔷 TAWHID AR-RUBUBIYYAH** | Unicité d'Allah dans Ses actes | Création, Provision, Vie/Mort | Nier l'existence d'Allah |
-| | | Souveraineté, Gestion | Associer dans Ses actes |
-| **🔶 TAWHID AL-ULUHIYYAH** | Unicité d'Allah dans les actes des serviteurs | Invocation, Sacrifice, Vœu | Shirk dans l'adoration |
-| | | Crainte, Espoir, Amour, Confiance | Diriger l'adoration vers autre qu'Allah |
-| **🔹 TAWHID AL-ASMA WAS-SIFAT** | Unicité d'Allah dans Ses Noms & Attributs | Le Savant, Le Miséricordieux | Négation (Ta'til) |
-| | | L'Entendant, Le Voyant | Anthropomorphisme (Tamthil) |
-| | | L'Établissement sur le Trône | Déformation (Tahrif) |
-| **📜 LA ILAHA ILLA ALLAH** | 🚫 Négation | Pas de divinité digne d'adoration | --- |
-| | ✅ Affirmation | Sauf Allah | --- |
-| **🔑 SES CONDITIONS** | 1. La Science | Connaître sa signification | L'ignorance |
-| | 2. La Certitude | Conviction ferme | Le doute |
-| | 3. L'Acceptation | Accepter ses implications | Le rejet |
-| | 4. La Soumission | Agir selon elle | L'abandon |
-| | 5. La Véracité | Cœur conforme à la langue | Le mensonge |
-| | 6. La Sincérité | Vouloir le Visage d'Allah | L'ostentation |
-| | 7. L'Amour | Aimer Allah & Son Messager | La haine |`
+| **🔷 RUBŪBIYYA** | Allah seul crée, pourvoit et gère | Yunus 31, Az-Zumar 62 | Nier le Créateur, ou Lui donner un associé dans Ses actes |
+| **🔶 ULŪHIYYA** | Allah seul est adoré | Al-Anbiya' 25, Al-An'am 162-163 | Adorer un autre que Lui |
+| **🔹 ASMĀ' WA-Ṣ-ṢIFĀT** | Ses noms et attributs, sans ressemblance | Al-A'raf 180, Ash-Shura 11 | Les nier, ou Le comparer aux créatures |
+| **📜 LĀ ILĀHA ILLĀ ALLĀH** | Négation, puis affirmation | Al-Baqarah 256, Az-Zukhruf 26-28 | --- |
+| **🗝️ SES DENTS** | Savoir, certitude, véracité, sincérité, amour | Muslim 26, 27 ; Al-Bukhari 128, 99 ; Al-Baqarah 165 | --- |`

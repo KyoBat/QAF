@@ -1,509 +1,305 @@
 /**
  * Aqeedah - Leçon 001: Introduction et les Piliers de la Foi
- * Contenu en Français - Approche Savante et Qualitative
+ * Contenu en Français — version vérifiée (Coran, al-Bukhārī, Muslim, Ibn Mājah ; al-Wābil aṣ-Ṣayyib)
  */
 
-export const content = `# 📜 العَقِيدَة — Introduction à la 'Aqeedah et les Piliers de la Foi
+export const content = `# 📜 العَقِيدَة — Introduction à la 'Aqîda et les Piliers de la Foi
+
+> Bassora, quelques décennies après la mort du Prophète ﷺ. Un homme, Ma'bad al-Juhanī, s'est mis à dire qu'il n'y a pas de destin. Deux jeunes savants, **Yaḥyā ibn Ya'mar** et **Ḥumayd ibn 'Abd ar-Raḥmān**, partent pour le pèlerinage avec une seule idée en tête : trouver un Compagnon et l'interroger. À Médine, ils aperçoivent **'Abd Allāh ibn 'Umar** qui entre dans la mosquée. Ils l'encadrent, l'un à sa droite, l'autre à sa gauche, et lui exposent l'affaire. Ibn 'Umar répond : *« Si tu rencontres ces gens, dis-leur que je suis innocent d'eux et qu'ils sont innocents de moi. Par Celui au nom de qui jure 'Abd Allāh ibn 'Umar, si l'un d'eux possédait l'équivalent du mont Uḥud en or et le dépensait, Allah ne l'accepterait pas de lui tant qu'il ne croit pas au destin. »* Puis il ajoute : *« Mon père, 'Umar ibn al-Khaṭṭāb, m'a raconté… »* (Muslim 8).
+
+---
+
+## 🕌 Le Hadith de Jibrīl (حديث جبريل)
+
+### 🔷 Texte arabe
+
+قَالَ عُمَرُ بْنُ الْخَطَّابِ رَضِيَ اللَّهُ عَنْهُ: **« بَيْنَمَا نَحْنُ عِنْدَ رَسُولِ اللَّهِ ذَاتَ يَوْمٍ إِذْ طَلَعَ عَلَيْنَا رَجُلٌ شَدِيدُ بَيَاضِ الثِّيَابِ شَدِيدُ سَوَادِ الشَّعَرِ لاَ يُرَى عَلَيْهِ أَثَرُ السَّفَرِ وَلاَ يَعْرِفُهُ مِنَّا أَحَدٌ »**
+
+وَقَالَ ﷺ: **« أَنْ تُؤْمِنَ بِاللَّهِ وَمَلاَئِكَتِهِ وَكُتُبِهِ وَرُسُلِهِ وَالْيَوْمِ الآخِرِ وَتُؤْمِنَ بِالْقَدَرِ خَيْرِهِ وَشَرِّهِ »** — مسلم 8
 
 <div class="scene-box">
 
-**🌙 PROLOGUE : La nuit qui changea tout**
+**👤 L'INCONNU AUX VÊTEMENTS BLANCS**
 
-*An 610, grotte de Hira. Un homme tremble, enveloppé dans un manteau. Il vient de recevoir les premières paroles divines.*
+*'Umar raconte : « Un jour, alors que nous étions auprès du Messager d'Allah ﷺ, surgit devant nous un homme aux vêtements d'une blancheur intense, aux cheveux d'un noir intense. On ne voyait sur lui aucune trace de voyage, et aucun de nous ne le connaissait. Il vint s'asseoir face au Prophète ﷺ, appuya ses genoux contre les siens et posa ses mains sur ses cuisses. »*
 
-*Quelques années plus tard, ce même homme est entouré de Compagnons assis autour de lui dans la mosquée de Médine. Un étranger mystérieux apparaît...*
+**L'homme :** « Ô Muhammad, informe-moi sur l'Islam. »
 
-*C'est Jibril عليه السلام, venu enseigner aux musulmans les fondements de leur religion.*
+**Le Prophète ﷺ :** « L'Islam, c'est que tu attestes qu'il n'y a de divinité qu'Allah et que Muhammad est le Messager d'Allah, que tu accomplisses la prière, que tu t'acquittes de la zakāt, que tu jeûnes le Ramadan et que tu fasses le pèlerinage à la Maison si tu en as les moyens. »
 
-Ce jour-là, le Prophète ﷺ a dit : **« C'était Jibril, venu vous enseigner votre religion. »**
+**L'homme :** « Tu as dit vrai. »
 
-</div>
+*'Umar : « Nous fûmes étonnés : il l'interroge, puis il lui donne raison ! »*
 
-> La 'Aqeedah est le **fondement** sur lequel repose tout dans la vie du musulman. Sans elle, les adorations deviennent des mouvements sans âme, la morale des règles sans sens, et la vie un voyage sans destination.
+**L'homme :** « Informe-moi sur la foi (al-īmān). »
 
----
+**Le Prophète ﷺ :** « C'est que tu croies en Allah, en Ses anges, en Ses Livres, en Ses messagers et au Jour dernier, et que tu croies au destin, en son bien et en son mal. »
 
-## 📖 Texte Fondateur (النص التأسيسي)
+**L'homme :** « Tu as dit vrai. Informe-moi sur l'excellence (al-iḥsān). »
 
-### 🔷 Le Verset Fondamental
+**Le Prophète ﷺ :** « C'est que tu adores Allah comme si tu Le voyais ; car si tu ne Le vois pas, Lui te voit. »
 
-> **﴿أَفَمَنْ أَسَّسَ بُنْيَانَهُ عَلَىٰ تَقْوَىٰ مِنَ اللَّهِ وَرِضْوَانٍ خَيْرٌ أَم مَّنْ أَسَّسَ بُنْيَانَهُ عَلَىٰ شَفَا جُرُفٍ هَارٍ فَانْهَارَ بِهِ فِي نَارِ جَهَنَّمَ﴾**
->
-> *« Lequel est le meilleur : celui qui a fondé son édifice sur la piété et l'agrément d'Allah, ou celui qui l'a fondé sur le bord d'une falaise croulante qui s'est écroulée avec lui dans le feu de l'Enfer ? »* [At-Tawbah : 109]
+**L'homme :** « Informe-moi sur l'Heure. »
 
----
+**Le Prophète ﷺ :** « Celui qui est interrogé à son sujet n'en sait pas plus que celui qui interroge. »
 
-## 🎓 Pourquoi la 'Aqeedah ?
+**L'homme :** « Informe-moi donc de ses signes. »
 
-<div class="scene-box">
+**Le Prophète ﷺ :** « Que la servante enfante sa maîtresse, et que tu voies les va-nu-pieds, les dénudés, les indigents, les bergers de moutons rivaliser dans la hauteur des constructions. »
 
-**🏗️ LA MÉTAPHORE DU BÂTISSEUR**
+*'Umar : « Puis il s'en alla. Je restai un long moment. Puis il me dit : »*
 
-*Imagine un architecte qui commence à construire un gratte-ciel de 100 étages. Il dessine les fenêtres, choisit les meubles, planifie l'ascenseur...*
+**Le Prophète ﷺ :** « Ô 'Umar, sais-tu qui était celui qui interrogeait ? »
 
-*« Et les fondations ? » lui demande-t-on.*
+**'Umar :** « Allah et Son Messager savent mieux. »
 
-*« Oh, on verra plus tard ! »*
+**Le Prophète ﷺ :** « C'était Jibrīl : il est venu vous enseigner votre religion. »
 
-**Que va-t-il se passer ?** 💥
-
-C'est exactement ce que fait celui qui néglige la 'Aqeedah pour se concentrer uniquement sur les pratiques.
+*(Muslim 8)*
 
 </div>
 
-## 🔍 Qu'est-ce que la 'Aqeedah ? (التعريف)
-
-### 📜 Définition linguistique
-
-**Al-'Aqeedah** (العَقِيدَة) vient de "al-'aqd" (العَقْد) qui signifie nouer, lier fermement. On dit : j'ai noué la corde, c'est-à-dire je l'ai attachée solidement.
-
-### 📌 Définition religieuse
-
-C'est la **foi ferme** qui n'admet aucun doute, en Allah, Ses anges, Ses livres, Ses messagers, au Jour Dernier et au destin, son bien et son mal.
-
-Ce n'est pas simplement des informations à mémoriser, mais une **certitude qui habite ton cœur** et se traduit dans ta vie.
+> 💡 Ce hadith réunit toute la religion en trois degrés : **l'Islam** (les actes apparents), **l'Īmān** (la foi du cœur) et **l'Iḥsān** (adorer Allah comme si on Le voyait). Ce cours porte sur le deuxième degré : **la foi et ses six piliers**.
 
 ---
 
-## 📚 Pourquoi la 'Aqeedah en premier ?
+## 🔍 Qu'est-ce que la 'Aqîda ? (التعريف)
 
-### 1️⃣ La première chose à laquelle ont appelé les prophètes
+### 📜 Le mot
 
-Réfléchis... Quelle est la première parole que chaque prophète a dite à son peuple ?
+**Al-'aqîda** (العَقِيدَة) vient de la racine **'a-q-d** (عقد), « nouer, lier ». Le Coran emploie cette racine pour le lien le plus solide entre deux personnes, le contrat de mariage (عُقْدَةَ النِّكَاحِ, Al-Baqarah : 235), et pour les engagements qu'on doit tenir :
 
-> ﴿وَلَقَدْ بَعَثْنَا فِي كُلِّ أُمَّةٍ رَّسُولًا أَنِ اعْبُدُوا اللَّهَ وَاجْتَنِبُوا الطَّاغُوتَ﴾
-> "Nous avons envoyé dans chaque communauté un Messager, pour leur dire : 'Adorez Allah et écartez-vous du Taghut.'" (An-Nahl 16:36)
+> **﴿ يَا أَيُّهَا الَّذِينَ آمَنُوا أَوْفُوا بِالْعُقُودِ ﴾**
+> *« O les croyants! Remplissez fidèlement vos engagements. »* [Al-Ma'idah : 1]
 
-Avant la prière, avant la zakat, avant tout : **connais ton Seigneur.**
+### 📌 Son contenu
 
-### 2️⃣ Treize années à la Mecque
-
-Que faisait le Prophète ﷺ à la Mecque pendant 13 ans ?
-
-Les cinq prières n'ont été rendues obligatoires que la dernière année. La zakat, le jeûne et le hajj n'ont été prescrits qu'à Médine.
-
-**13 années entières pour construire la 'aqeedah dans les cœurs.**
-
-Cette génération éduquée sur la 'aqeedah est celle qui a ouvert le monde.
-
-### 3️⃣ Les questions de la tombe
-
-Quand l'homme est placé dans sa tombe, on ne lui demandera pas : combien de rak'at as-tu priées ? Combien as-tu donné en aumône ?
-
-On lui demandera :
-- **Qui est ton Seigneur ?**
-- **Quelle est ta religion ?**
-- **Qui est ton prophète ?**
-
-Des questions de 'aqeedah. Celui qui a vécu sur elle répondra, et celui qui ne la connaît pas balbutiera.
-
-### 4️⃣ Condition d'acceptation des œuvres
-
-Allah ﷻ dit :
-
-> ﴿وَمَن يَعْمَلْ مِنَ الصَّالِحَاتِ مِن ذَكَرٍ أَوْ أُنثَىٰ وَهُوَ مُؤْمِنٌ فَأُولَٰئِكَ يَدْخُلُونَ الْجَنَّةَ﴾
-> "Quiconque, homme ou femme, fait une bonne œuvre tout en étant croyant, ceux-là entreront au Paradis." (An-Nisa 4:124)
-
-Remarque la condition : **"tout en étant croyant"**
-
-L'œuvre pieuse sans foi correcte = poussière dispersée.
+La 'aqîda, c'est ce que le cœur **noue** fermement et ne dénoue plus : ce que le Prophète ﷺ a appelé, dans le hadith de Jibrīl, **al-īmān**. Croire en Allah, en Ses anges, en Ses Livres, en Ses messagers, au Jour dernier, et au destin, en son bien et en son mal (Muslim 8).
 
 ---
 
-## 🌟 L'importance d'une 'Aqeedah correcte
+## 📚 Pourquoi commencer par la 'Aqîda ?
 
-### 📌 Elle te donne les réponses aux grandes questions
+### 1️⃣ C'est le premier appel de chaque prophète
 
-Chaque être humain se demande :
-- D'où viens-je ? ← **Allah t'a créé**
-- Pourquoi suis-je ici ? ← **Pour adorer Allah**
-- Où vais-je ? ← **Vers Allah, puis le Paradis ou l'Enfer**
+> **﴿ وَلَقَدْ بَعَثْنَا فِي كُلِّ أُمَّةٍ رَسُولًا أَنِ اعْبُدُوا اللَّهَ وَاجْتَنِبُوا الطَّاغُوتَ ﴾**
+> *« Nous avons envoyé dans chaque communauté un Messager, [pour leur dire]: «Adorez Allah et écartez-vous du Tâgût». »* [An-Nahl : 36]
 
-La 'aqeedah répond à toutes ces questions avec une clarté absolue.
+Le premier mot de Noé à son peuple :
 
-### 📌 Elle t'accorde la sérénité dans la vie
+> **﴿ يَا قَوْمِ اعْبُدُوا اللَّهَ مَا لَكُمْ مِنْ إِلَٰهٍ غَيْرُهُ ﴾**
+> *« O mon peuple, adorez Allah. Pour vous, pas d'autre divinité que Lui. »* [Al-A'raf : 59]
 
-> ﴿الَّذِينَ آمَنُوا وَتَطْمَئِنُّ قُلُوبُهُم بِذِكْرِ اللَّهِ ۗ أَلَا بِذِكْرِ اللَّهِ تَطْمَئِنُّ الْقُلُوبُ﴾
-> "Ceux qui ont cru, et dont les cœurs se tranquillisent à l'évocation d'Allah. N'est-ce pas par l'évocation d'Allah que se tranquillisent les cœurs ?" (Ar-Ra'd 13:28)
+### 2️⃣ C'est l'ordre que le Prophète ﷺ donna à Mu'ādh
 
-Celui qui connaît Allah ne craint pas l'avenir, ne s'inquiète pas pour sa subsistance, ne redoute pas la mort.
+Quand il envoya Mu'ādh ibn Jabal au Yémen, le Prophète ﷺ lui fixa l'ordre de son enseignement :
 
-### 📌 Elle te protège de la déviation
+> **« إِنَّكَ تَقْدَمُ عَلَى قَوْمٍ أَهْلِ كِتَابٍ، فَلْيَكُنْ أَوَّلَ مَا تَدْعُوهُمْ إِلَيْهِ عِبَادَةُ اللَّهِ، فَإِذَا عَرَفُوا اللَّهَ فَأَخْبِرْهُمْ أَنَّ اللَّهَ قَدْ فَرَضَ عَلَيْهِمْ خَمْسَ صَلَوَاتٍ فِي يَوْمِهِمْ وَلَيْلَتِهِمْ »**
+> *« Tu vas arriver chez un peuple de gens du Livre. Que la première chose à laquelle tu les appelles soit l'adoration d'Allah. Quand ils auront connu Allah, informe-les qu'Allah leur a prescrit cinq prières dans leur jour et leur nuit. »*
+> — Al-Bukhari (1458), Muslim (19)
 
-À l'époque des épreuves et des ambiguïtés, une 'aqeedah solide est ton **ancre** qui te maintient stable.
+D'abord **connaître Allah**, ensuite la prière.
 
-> ﴿يُثَبِّتُ اللَّهُ الَّذِينَ آمَنُوا بِالْقَوْلِ الثَّابِتِ فِي الْحَيَاةِ الدُّنْيَا وَفِي الْآخِرَةِ﴾
-> "Allah affermit les croyants par une parole ferme, dans la vie présente et dans l'au-delà." (Ibrahim 14:27)
+### 3️⃣ C'est ce que le Coran a fait descendre en premier
 
----
+Un homme venu d'Irak demanda à 'Ā'isha de lui montrer son exemplaire du Coran, pour savoir dans quel ordre le réciter. Elle lui répondit :
 
-## 📖 Le Hadith de Jibril : La constitution de la religion
+> **« إِنَّمَا نَزَلَ أَوَّلَ مَا نَزَلَ مِنْهُ سُورَةٌ مِنَ الْمُفَصَّلِ فِيهَا ذِكْرُ الْجَنَّةِ وَالنَّارِ، حَتَّى إِذَا ثَابَ النَّاسُ إِلَى الإِسْلاَمِ نَزَلَ الْحَلاَلُ وَالْحَرَامُ، وَلَوْ نَزَلَ أَوَّلَ شَىْءٍ لاَ تَشْرَبُوا الْخَمْرَ لَقَالُوا لاَ نَدَعُ الْخَمْرَ أَبَدًا »**
+> *« Ce qui en descendit d'abord, ce fut une sourate du Mufaṣṣal où sont mentionnés le Paradis et l'Enfer. Puis, quand les gens se furent tournés vers l'Islam, descendirent le licite et l'interdit. Si la première chose descendue avait été : « Ne buvez pas de vin », ils auraient dit : « Nous ne laisserons jamais le vin ! » »*
+> — Al-Bukhari (4993)
 
-<div class="scene-box">
+Le Prophète ﷺ resta **treize ans à La Mecque**, recevant la Révélation, avant d'émigrer (al-Bukhārī 3902).
 
-**👼 LE HADITH DE JIBRIL**
+### 4️⃣ C'est la question de la tombe
 
-*D'après 'Umar ibn al-Khattāb رضي الله عنه :*
+> **﴿ يُثَبِّتُ اللَّهُ الَّذِينَ آمَنُوا بِالْقَوْلِ الثَّابِتِ فِي الْحَيَاةِ الدُّنْيَا وَفِي الْآخِرَةِ ﴾**
+> *« Allah affermit les croyants par une parole ferme, dans la vie présente et dans l'au-delà. »* [Ibrahim : 27]
 
-*Alors que nous étions assis auprès du Messager d'Allah ﷺ un jour, un homme aux vêtements d'une blancheur éclatante et aux cheveux d'un noir intense apparut. Aucune trace de voyage n'était visible sur lui, et personne parmi nous ne le connaissait.*
+Le Prophète ﷺ a expliqué ce verset :
 
-*Il s'assit face au Prophète ﷺ, posa ses genoux contre les siens et plaça ses mains sur ses cuisses.*
+> **« نَزَلَتْ فِي عَذَابِ الْقَبْرِ فَيُقَالُ لَهُ مَنْ رَبُّكَ فَيَقُولُ رَبِّيَ اللَّهُ وَنَبِيِّيَ مُحَمَّدٌ »**
+> *« Il est descendu au sujet du châtiment de la tombe. On lui dit : « Qui est ton Seigneur ? » Il répond : « Mon Seigneur est Allah, et mon Prophète est Muhammad. » »*
+> — Muslim (2871)
 
----
+Dans la tombe, on t'interroge sur ta **foi**.
 
-**🔵 Jibril :** « Ô Muhammad, informe-moi sur l'Islam. »
+### 5️⃣ Sans la foi, l'œuvre ne pèse rien
 
-**🟢 Le Prophète ﷺ :** **« L'Islam, c'est que tu attestes qu'il n'y a de divinité qu'Allah et que Muhammad est le Messager d'Allah, que tu accomplisses la prière, que tu t'acquittes de la zakāt, que tu jeûnes le Ramadan, et que tu fasses le pèlerinage si tu en as la capacité. »**
+> **﴿ وَمَنْ يَعْمَلْ مِنَ الصَّالِحَاتِ مِنْ ذَكَرٍ أَوْ أُنْثَىٰ وَهُوَ مُؤْمِنٌ فَأُولَٰئِكَ يَدْخُلُونَ الْجَنَّةَ ﴾**
+> *« Et quiconque, homme ou femme, fait de bonnes œuvres, tout en étant croyant... les voilà ceux qui entreront au Paradis »* [An-Nisa' : 124]
 
-**🔵 Jibril :** « Tu as dit vrai. Informe-moi sur la foi (Iman). »
+Et Allah dit, dans un hadith qudsī :
 
-**🟢 Le Prophète ﷺ :** **« C'est que tu croies en Allah, en Ses anges, en Ses livres, en Ses messagers, au Jour Dernier, et que tu croies au destin, son bien et son mal. »**
-
-**🔵 Jibril :** « Tu as dit vrai. Informe-moi sur l'excellence (Ihsan). »
-
-**🟢 Le Prophète ﷺ :** **« C'est que tu adores Allah comme si tu Le voyais, car si tu ne Le vois pas, Lui te voit. »**
-
-**🔵 Jibril :** « Informe-moi sur l'Heure. »
-
-**🟢 Le Prophète ﷺ :** **« Celui qui est interrogé n'en sait pas plus que celui qui interroge. »**
-
-**🔵 Jibril :** « Informe-moi sur ses signes. »
-
-**🟢 Le Prophète ﷺ :** **« Quand la servante enfantera sa maîtresse, et que tu verras les va-nu-pieds, les miséreux, les bergers rivaliser dans la construction d'édifices. »**
+> **« أَنَا أَغْنَى الشُّرَكَاءِ عَنِ الشِّرْكِ مَنْ عَمِلَ عَمَلاً أَشْرَكَ فِيهِ مَعِي غَيْرِي تَرَكْتُهُ وَشِرْكَهُ »**
+> *« Je suis, de tous les associés, Celui qui se passe le mieux d'association. Quiconque accomplit une œuvre en M'y associant un autre, Je le laisse, lui et son association. »*
+> — Muslim (2985)
 
 ---
 
-*Puis il partit. Après un moment, le Prophète ﷺ me dit :*
+## 🏗️ Les Six Piliers de la Foi (أركان الإيمان)
 
-**🟢 Le Prophète ﷺ :** « Ô 'Umar, sais-tu qui était celui qui m'a interrogé ? »
+1. 🔷 **La foi en Allah** — Son existence, Sa seigneurie, Sa divinité, Ses noms et attributs
+2. 👼 **La foi aux anges**
+3. 📖 **La foi aux Livres**
+4. 🕌 **La foi aux messagers**
+5. ⚖️ **La foi au Jour dernier**
+6. 📜 **La foi au destin**, en son bien et en son mal
 
-**🟡 'Umar :** « Allah et Son Messager savent mieux. »
+> 📌 Les cinq leçons suivantes posent les fondations : les sources de la croyance, les preuves de l'existence d'Allah, le Tawḥīd, les traits de la croyance authentique et les causes de la déviation. Chaque pilier est ensuite étudié en détail dans le cours **« Approfondissement de la Foi — Niveau 2 »**.
 
-**🟢 Le Prophète ﷺ :** **« C'était Jibril, venu vous enseigner votre religion. »**
+### 📖 Les preuves du Coran
 
-*(Sahih Muslim 8)*
+> **﴿ آمَنَ الرَّسُولُ بِمَا أُنْزِلَ إِلَيْهِ مِنْ رَبِّهِ وَالْمُؤْمِنُونَ ۚ كُلٌّ آمَنَ بِاللَّهِ وَمَلَائِكَتِهِ وَكُتُبِهِ وَرُسُلِهِ ﴾**
+> *« Le Messager a cru en ce qu'on a fait descendre vers lui venant de son Seigneur, et aussi les croyants: tous ont cru en Allah, en Ses anges, à Ses livres et en Ses messagers »* [Al-Baqarah : 285]
 
-</div>
+> **﴿ وَمَنْ يَكْفُرْ بِاللَّهِ وَمَلَائِكَتِهِ وَكُتُبِهِ وَرُسُلِهِ وَالْيَوْمِ الْآخِرِ فَقَدْ ضَلَّ ضَلَالًا بَعِيدًا ﴾**
+> *« Quiconque ne croit pas en Allah, en Ses anges, en Ses Livres, en Ses messagers et au Jour dernier, s'égare, loin dans l'égarement. »* [An-Nisa' : 136]
 
----
-
-## 🏗️ Les Six Piliers de la Foi
-
-### 📚 Vue d'ensemble
-
-1. 🔷 **Foi en Allah** — Le Tawhid sous ses trois formes → *Leçons 2-4*
-2. 👼 **Foi aux Anges** — Créatures de lumière honorées → *Leçon 5*
-3. 📖 **Foi aux Livres** — Le Coran et les livres précédents → *Leçon 6*
-4. 🕌 **Foi aux Messagers** — D'Adam à Muhammad ﷺ → *Leçon 7*
-5. ⚖️ **Foi au Jour Dernier** — Résurrection, Jugement, Paradis et Enfer → *Leçon 8*
-6. 📜 **Foi au Destin** — Science d'Allah, écriture, volonté et création → *Leçon 9*
-
-### Preuve du Coran
-
-> ﴿آمَنَ الرَّسُولُ بِمَا أُنزِلَ إِلَيْهِ مِن رَّبِّهِ وَالْمُؤْمِنُونَ ۚ كُلٌّ آمَنَ بِاللَّهِ وَمَلَائِكَتِهِ وَكُتُبِهِ وَرُسُلِهِ لَا نُفَرِّقُ بَيْنَ أَحَدٍ مِّن رُّسُلِهِ﴾
-> "Le Messager a cru en ce qui lui a été révélé de la part de son Seigneur, ainsi que les croyants. Tous ont cru en Allah, en Ses anges, en Ses livres et en Ses messagers. Nous ne faisons aucune distinction entre Ses messagers." (Al-Baqara 2:285)
-
-> ﴿لَّيْسَ الْبِرَّ أَن تُوَلُّوا وُجُوهَكُمْ قِبَلَ الْمَشْرِقِ وَالْمَغْرِبِ وَلَٰكِنَّ الْبِرَّ مَنْ آمَنَ بِاللَّهِ وَالْيَوْمِ الْآخِرِ وَالْمَلَائِكَةِ وَالْكِتَابِ وَالنَّبِيِّينَ﴾
-> "La bonté pieuse n'est pas que vous tourniez vos visages vers l'Orient et l'Occident. Mais la bonté pieuse est de croire en Allah, au Jour Dernier, aux Anges, au Livre et aux prophètes." (Al-Baqara 2:177)
+> **﴿ إِنَّا كُلَّ شَيْءٍ خَلَقْنَاهُ بِقَدَرٍ ﴾**
+> *« Nous avons créé toute chose avec mesure »* [Al-Qamar : 49]
 
 ---
 
-## 🔍 Que signifie "Iman" (la foi) ?
+## 🔍 Que veut dire « croire » ? (معنى الإيمان)
 
-### 📌 Ce n'est pas une simple connaissance
+### 📌 Savoir ne suffit pas
 
-Iblis (Satan) sait qu'Allah existe, mais il n'est pas croyant.
+Le peuple de Pharaon a vu les signes de Moïse. Allah dit d'eux :
 
-Pharaon connaissait la vérité :
-> ﴿قَالَ لَقَدْ عَلِمْتَ مَا أَنزَلَ هَٰؤُلَاءِ إِلَّا رَبُّ السَّمَاوَاتِ وَالْأَرْضِ بَصَائِرَ﴾
-> "Il dit : 'Tu sais bien que c'est le Seigneur des cieux et de la terre qui a fait descendre ces miracles comme preuves évidentes.'" (Al-Isra 17:102)
+> **﴿ وَجَحَدُوا بِهَا وَاسْتَيْقَنَتْهَا أَنْفُسُهُمْ ظُلْمًا وَعُلُوًّا ﴾**
+> *« Ils les nièrent injustement et orgueilleusement, tandis qu'en eux-mêmes ils y croyaient avec certitude. »* [An-Naml : 14]
 
-Mais il n'a pas cru.
+Abū Ṭālib, l'oncle du Prophète ﷺ, l'avait protégé toute sa vie. À son lit de mort, le Prophète ﷺ le supplia :
 
-### 📌 La foi véritable
+> **« أَىْ عَمِّ، قُلْ لاَ إِلَهَ إِلاَّ اللَّهُ، كَلِمَةً أُحَاجُّ لَكَ بِهَا عِنْدَ اللَّهِ »**
+> *« Ô mon oncle, dis : « Lā ilāha illā Allāh », une parole par laquelle je plaiderai pour toi auprès d'Allah. »*
+> — Al-Bukhari (3884)
 
-**La foi = croyance du cœur + reconnaissance de la langue + actes des membres**
+Abū Jahl et 'Abd Allāh ibn Abī Umayya lui dirent : « Vas-tu renier la religion de 'Abd al-Muṭṭalib ? » Ils ne cessèrent de lui parler, jusqu'à ce que ses derniers mots soient : **« Sur la religion de 'Abd al-Muṭṭalib. »**
 
-- **Le cœur** : croit, aime, craint et espère
-- **La langue** : prononce les deux témoignages et évoque Allah
-- **Les membres** : agissent selon ce qui plaît à Allah
+### 📌 Parole, acte et cœur
 
----
+> **« الإِيمَانُ بِضْعٌ وَسَبْعُونَ أَوْ بِضْعٌ وَسِتُّونَ شُعْبَةً فَأَفْضَلُهَا قَوْلُ لاَ إِلَهَ إِلاَّ اللَّهُ وَأَدْنَاهَا إِمَاطَةُ الأَذَى عَنِ الطَّرِيقِ وَالْحَيَاءُ شُعْبَةٌ مِنَ الإِيمَانِ »**
+> *« La foi comporte soixante-dix et quelques branches, ou soixante et quelques. La meilleure est de dire « Lā ilāha illā Allāh », la plus humble est d'écarter du chemin ce qui gêne, et la pudeur est une branche de la foi. »*
+> — Muslim (35)
 
-## Notre voyage dans ce cours
+Dans ce seul hadith, la foi est **une parole** (dire lā ilāha illā Allāh), **un acte** (écarter ce qui gêne) et **un état du cœur** (la pudeur). Al-Bukhārī a intitulé le premier chapitre de son Livre de la foi : *« Elle est parole et acte, elle augmente et diminue »* (Ṣaḥīḥ al-Bukhārī, Livre de la foi, chapitre 1). Allah dit :
 
-Nous naviguerons ensemble dans les profondeurs de ces six piliers :
-
-1. **Le Tawhid** sous ses trois formes (Rububiyyah, Uluhiyyah, Asma wa Sifat)
-2. Le monde fascinant des **Anges**
-3. Les **Livres célestes** dont le Coran est le sceau
-4. Les récits des **Prophètes** et leurs enseignements
-5. Les événements extraordinaires du **Jour Dernier**
-6. La sagesse du **Destin** et ses secrets
-
-Chaque leçon est fondée sur les preuves du **Coran et de la Sunnah authentique uniquement**.
+> **﴿ إِنَّمَا الْمُؤْمِنُونَ الَّذِينَ إِذَا ذُكِرَ اللَّهُ وَجِلَتْ قُلُوبُهُمْ وَإِذَا تُلِيَتْ عَلَيْهِمْ آيَاتُهُ زَادَتْهُمْ إِيمَانًا ﴾**
+> *« Les vrais croyants sont ceux dont les cœurs frémissent quand on mentionne Allah. Et quand Ses versets leur sont récités, cela fait augmenter leur foi. »* [Al-Anfal : 2]
 
 ---
 
-## 🛡️ Réfutation des Doutes (الشُّبُهات والرد عليها)
+## 🛡️ Trois Questions qu'on Entend Souvent
 
-### Premier doute : "La Aqeedah divise les musulmans"
+### ❓ « Il suffit d'être quelqu'un de bien »
 
-**❌ Le doute :** Certains disent : "Pourquoi étudier la Aqeedah ? Cela divise la Oumma et crée des conflits !"
+'Ā'isha demanda au Prophète ﷺ : « Ô Messager d'Allah, Ibn Jud'ān, du temps de l'ignorance, entretenait les liens de parenté et nourrissait le pauvre. Cela lui servira-t-il ? » Il répondit :
 
-**✅ La réfutation :**
+> **« لاَ يَنْفَعُهُ إِنَّهُ لَمْ يَقُلْ يَوْمًا رَبِّ اغْفِرْ لِي خَطِيئَتِي يَوْمَ الدِّينِ »**
+> *« Cela ne lui servira pas : il n'a jamais dit un seul jour : « Seigneur, pardonne-moi ma faute au Jour de la Rétribution. » »*
+> — Muslim (214)
 
-1. **La Aqeedah correcte unifie, elle ne divise pas :**
-   > ﴿وَاعْتَصِمُوا بِحَبْلِ اللَّهِ جَمِيعًا وَلَا تَفَرَّقُوا﴾
-   > "Et cramponnez-vous tous ensemble au câble d'Allah et ne soyez pas divisés." [Âl-'Imrân : 103]
-   
-   Le câble d'Allah est Sa religion et Sa Aqeedah correcte.
+> **﴿ وَقَدِمْنَا إِلَىٰ مَا عَمِلُوا مِنْ عَمَلٍ فَجَعَلْنَاهُ هَبَاءً مَنْثُورًا ﴾**
+> *« Nous avons considéré l'œuvre qu'ils ont accomplie et Nous l'avons réduite en poussière éparpillée. »* [Al-Furqan : 23]
 
-2. **La division vient de l'abandon de la Aqeedah correcte :**
-   L'Imam Malik رحمه الله a dit : *"Rien ne réformera la fin de cette communauté si ce n'est ce qui a réformé son début."*
+### ❓ « Étudier la 'aqîda divise les musulmans »
 
-3. **Les Compagnons se sont unis sur une seule Aqeedah** et furent la meilleure génération.
+C'est l'inverse : le Prophète ﷺ a lié l'unité à l'adoration d'Allah seul.
 
----
+> **« إِنَّ اللَّهَ يَرْضَى لَكُمْ ثَلاَثًا ... فَيَرْضَى لَكُمْ أَنْ تَعْبُدُوهُ وَلاَ تُشْرِكُوا بِهِ شَيْئًا وَأَنْ تَعْتَصِمُوا بِحَبْلِ اللَّهِ جَمِيعًا وَلاَ تَفَرَّقُوا »**
+> *« Allah agrée pour vous trois choses… Il agrée pour vous que vous L'adoriez sans rien Lui associer, et que vous vous cramponniez tous ensemble au câble d'Allah sans vous diviser. »*
+> — Muslim (1715)
 
-### Deuxième doute : "Il suffit d'être une bonne personne"
+> **﴿ وَاعْتَصِمُوا بِحَبْلِ اللَّهِ جَمِيعًا وَلَا تَفَرَّقُوا ﴾**
+> *« Et cramponnez-vous tous ensemble au «Habl» (câble) d'Allah et ne soyez pas divisés »* [Al 'Imran : 103]
 
-**❌ Le doute :** "L'important c'est d'avoir bon cœur, pas besoin d'étudier la Aqeedah !"
+### ❓ « Comment croire à ce que je ne vois pas ? »
 
-**✅ La réfutation :**
+Croire à l'invisible est précisément la première qualité des pieux que cite le Coran :
 
-1. **Les œuvres sans Aqeedah correcte ne sont pas acceptées :**
-   > ﴿وَقَدِمْنَا إِلَىٰ مَا عَمِلُوا مِنْ عَمَلٍ فَجَعَلْنَاهُ هَبَاءً مَّنثُورًا﴾
-   > "Nous avons considéré les œuvres qu'ils ont accomplies et Nous en avons fait de la poussière éparpillée." [Al-Furqân : 23]
+> **﴿ الَّذِينَ يُؤْمِنُونَ بِالْغَيْبِ ﴾**
+> *« qui croient à l'invisible »* [Al-Baqarah : 3]
 
-2. **Hadith du Prophète ﷺ :**
-   > « مَنْ عَمِلَ عَمَلًا لَيْسَ عَلَيْهِ أَمْرُنَا فَهُوَ رَدٌّ »
-   > "Quiconque accomplit une œuvre non conforme à notre ordre, elle sera rejetée." (Sahih Muslim 1718)
+Et celui qui nous informe de cet invisible est Allah :
 
-3. **Exemple :** Abou Talib, l'oncle du Prophète ﷺ, le défendait et le protégeait, mais il mourut sur le polythéisme et cela ne lui a pas profité.
-
----
-
-### Troisième doute : "Les sciences profanes sont plus importantes à notre époque"
-
-**❌ Le doute :** "Nous sommes à l'ère de la technologie, les sciences profanes sont prioritaires !"
-
-**✅ La réfutation :**
-
-1. **La science du monde est utile mais ne suffit pas :**
-   > ﴿يَعْلَمُونَ ظَاهِرًا مِّنَ الْحَيَاةِ الدُّنْيَا وَهُمْ عَنِ الْآخِرَةِ هُمْ غَافِلُونَ﴾
-   > "Ils connaissent un aspect apparent de la vie présente, tandis que de l'au-delà ils sont insouciants." [Ar-Rûm : 7]
-
-2. **Qârûn** était le plus riche et le plus savant en chimie :
-   > ﴿فَخَسَفْنَا بِهِ وَبِدَارِهِ الْأَرْضَ﴾
-   > "Nous fîmes donc qu'il s'engloutît dans la terre, ainsi que sa maison." [Al-Qasas : 81]
-
-3. **Combiner les deux sciences est possible** et l'Islam l'encourage.
+> **﴿ وَمَنْ أَصْدَقُ مِنَ اللَّهِ حَدِيثًا ﴾**
+> *« Et qui est plus véridique qu'Allah en parole? »* [An-Nisa' : 87]
 
 ---
 
-### Quatrième doute : "Je ne peux pas comprendre l'invisible"
+## 📜 Ils Ont Tenu Bon
 
-**❌ Le doute :** "Comment croire en ce que je ne vois pas ? Les anges, le Paradis, l'Enfer..."
+### 🔥 Bilāl : « Aḥad, Aḥad »
 
-**✅ La réfutation :**
+'Abd Allāh ibn Mas'ūd raconte que les premiers à montrer publiquement leur Islam furent sept : le Messager d'Allah ﷺ, Abū Bakr, 'Ammār et sa mère Sumayya, Ṣuhayb, Bilāl et al-Miqdād. Allah protégea le Prophète ﷺ par son oncle Abū Ṭālib, et Abū Bakr par son clan. Les autres, les polythéistes les saisirent, les revêtirent de cottes de mailles en fer et les exposèrent au soleil brûlant. Tous finirent par leur concéder ce qu'ils exigeaient, sauf un :
 
-1. **L'invisible est le signe de la vraie foi :**
-   > ﴿الَّذِينَ يُؤْمِنُونَ بِالْغَيْبِ﴾
-   > "Ceux qui croient à l'invisible." [Al-Baqarah : 3]
+> **« إِلاَّ بِلاَلاً فَإِنَّهُ قَدْ هَانَتْ عَلَيْهِ نَفْسُهُ فِي اللَّهِ وَهَانَ عَلَى قَوْمِهِ فَأَخَذُوهُ فَأَعْطَوْهُ الْوِلْدَانَ فَجَعَلُوا يَطُوفُونَ بِهِ فِي شِعَابِ مَكَّةَ وَهُوَ يَقُولُ أَحَدٌ أَحَدٌ »**
+> *« … sauf Bilāl : sa propre vie ne comptait plus pour lui, pour Allah, et il ne comptait plus pour son clan. Ils le livrèrent aux enfants, qui le promenèrent dans les ravins de La Mecque, tandis qu'il répétait : « Aḥad, Aḥad » (Un, Un). »*
+> — Ibn Majah (150)
 
-2. **Tu crois en des choses invisibles chaque jour :**
-   - As-tu vu ton cerveau ? Pourtant tu crois en son existence.
-   - As-tu vu l'électricité ? Pourtant tu y crois.
-   - As-tu vu tes ancêtres lointains ? Pourtant tu crois en leur existence.
+### ⏳ Khabbāb : « Mais vous êtes pressés »
 
-3. **Allah nous a informé de l'invisible** et Il est le Véridique :
-   > ﴿وَمَنْ أَصْدَقُ مِنَ اللَّهِ حَدِيثًا﴾
-   > "Et qui est plus véridique qu'Allah en parole ?" [An-Nisâ' : 87]
+Khabbāb ibn al-Aratt et ses compagnons vinrent se plaindre au Prophète ﷺ, adossé à son manteau à l'ombre de la Ka'ba : « Ne demandes-tu pas la victoire pour nous ? N'invoques-tu pas Allah pour nous ? » Il répondit :
 
----
+> **« كَانَ الرَّجُلُ فِيمَنْ قَبْلَكُمْ يُحْفَرُ لَهُ فِي الأَرْضِ فَيُجْعَلُ فِيهِ، فَيُجَاءُ بِالْمِنْشَارِ، فَيُوضَعُ عَلَى رَأْسِهِ فَيُشَقُّ بِاثْنَتَيْنِ، وَمَا يَصُدُّهُ ذَلِكَ عَنْ دِينِهِ »**
+> *« Parmi ceux qui vous ont précédés, on creusait pour un homme une fosse dans la terre et on l'y plaçait ; puis on apportait la scie, on la posait sur sa tête et on le fendait en deux ; et cela ne le détournait pas de sa religion. »*
+> — Al-Bukhari (3612)
 
-## 📜 Récits et Traditions des Pieux Prédécesseurs
+Et il conclut : **« Par Allah, Il parachèvera cette affaire… mais vous êtes pressés. »**
 
-### L'histoire de la fermeté de Bilal رضي الله عنه
+### 🏰 Ibn Taymiyya dans la citadelle de Damas
 
-<div class="scene-box">
+Ibn al-Qayyim raconte que son maître Ibn Taymiyya lui dit un jour :
 
-**📜 LA FERMETÉ DE BILAL**
+**« Que peuvent me faire mes ennemis ? Mon paradis et mon jardin sont dans ma poitrine : où que j'aille, ils sont avec moi et ne me quittent pas. Ma prison est une retraite, ma mise à mort serait un martyre, et mon exil de mon pays un voyage. »**
 
-*Bilal ibn Rabah était un esclave abyssin torturé sous le soleil brûlant de La Mecque...*
+Et une autre fois : **« Le prisonnier est celui dont le cœur est retenu loin de son Seigneur, et le captif est celui que sa passion a capturé. »** Quand on le fit entrer dans la citadelle et qu'il se trouva derrière ses murailles, il les regarda et récita :
 
-**Oumayya ibn Khalaf** le faisait sortir à midi, posait une énorme pierre sur sa poitrine...
+> **﴿ فَضُرِبَ بَيْنَهُمْ بِسُورٍ لَهُ بَابٌ بَاطِنُهُ فِيهِ الرَّحْمَةُ وَظَاهِرُهُ مِنْ قِبَلِهِ الْعَذَابُ ﴾**
+> *« C'est alors qu'on éleva entre eux une muraille ayant une porte dont l'intérieur contient la miséricorde, et dont la face apparente a devant elle le châtiment [l'Enfer]. »* [Al-Hadid : 13]
 
-**Oumayya :** « Tu resteras ainsi jusqu'à ce que tu meures ou que tu renies Muhammad ! »
+Ibn al-Qayyim ajoute : *« Allah sait que je n'ai jamais vu personne vivre plus heureux que lui. »* (Ibn al-Qayyim, *al-Wābil aṣ-Ṣayyib*)
 
-*Et Bilal, sous le poids écrasant, ne cessait de répéter :*
-
-**Bilal :** **« Ahad... Ahad »** *(Un seul... Un seul)*
-
-</div>
-
-> 🎯 **Leçon :** La Aqeedah fermement ancrée dans le cœur donne à son possesseur une force supérieure à toute torture.
+> 🎯 **Leçon :** une foi nouée solidement dans le cœur donne une force que rien ne brise.
 
 ---
 
-### L'histoire de Rab'i ibn 'Amir رضي الله عنه
-
-<div class="scene-box">
-
-**📜 RAB'I DEVANT RUSTUM**
-
-*Il entra chez Rustum, le commandant des Perses...*
-
-**Rustum :** « Qu'est-ce qui vous amène ? »
-
-**Rab'i ibn 'Amir :** « **Allah nous a envoyés pour sortir qui Il veut de l'adoration des serviteurs vers l'adoration du Seigneur des serviteurs, de l'étroitesse de ce monde vers son immensité, et de l'injustice des religions vers la justice de l'Islam.** »
-
-</div>
-
-> 🎯 **Leçon :** La compréhension correcte de la Aqeedah donne à son possesseur une vision claire et une mission dans la vie.
-
----
-
-### L'histoire de l'Imam Ahmad lors de l'épreuve
-
-<div class="scene-box">
-
-**📜 L'ÉPREUVE DE L'IMAM AHMAD**
-
-*Lors de la fitna de la création du Coran, l'Imam Ahmad ibn Hanbal fut fouetté et emprisonné pendant des années...*
-
-*On le fouettait jusqu'à l'évanouissement, puis il reprenait conscience et disait :*
-
-**L'Imam Ahmad :** « **Apportez-moi une preuve du Livre d'Allah ou de la Sunnah de Son Messager !** »
-
-*Quelqu'un lui demanda :* « Comment as-tu patienté ? »
-
-**L'Imam Ahmad :** « Quand on m'a déshabillé pour le fouet, un prisonnier m'a donné son pagne et m'a dit : *« Ô Abou 'Abdillah, j'ai été fouetté deux fois pour fornication, alors patiente toi pour la Sunnah ! »* **Ce fut la parole qui me donna le plus de force.** »
-
-</div>
-
-> 🎯 **Leçon :** La fermeté sur la Aqeedah correcte est un dépôt qui mérite le sacrifice.
-
----
-
-### L'histoire de Cheikh al-Islam Ibn Taymiyyah en prison
-
-<div class="scene-box">
-
-**📜 IBN TAYMIYYAH EN PRISON**
-
-*Lorsque Cheikh al-Islam Ibn Taymiyyah fut emprisonné dans la citadelle de Damas, il dit :*
-
-**Ibn Taymiyyah :** « **Que peuvent me faire mes ennemis ? Mon paradis et mon jardin sont dans mon cœur, où que j'aille ils sont avec moi, ils ne me quittent pas. Mon emprisonnement est une retraite spirituelle, ma mort est un martyre, et mon expulsion de mon pays est un voyage !** »
-
-*Il dit aussi :*
-
-**Ibn Taymiyyah :** « **Le prisonnier est celui dont le cœur est emprisonné loin de son Seigneur, et le captif est celui que ses passions ont capturé.** »
-
-</div>
-
-> 🎯 **Leçon :** Celui dont le cœur est rempli de la connaissance d'Allah, rien ne peut lui nuire.
-
----
-
-## 💎 Paroles des Savants sur l'Importance de la Aqeedah
-
-### L'Imam Abou Hanifa رحمه الله (150H)
-
-> **"La compréhension du Deen est meilleure que la compréhension des règles juridiques, et qu'un homme comprenne comment adorer son Seigneur est meilleur pour lui que d'accumuler beaucoup de science."**
-
----
-
-### L'Imam Ash-Shafi'i رحمه الله (204H)
-
-> **"J'ai cru en Allah et en ce qui vient d'Allah selon ce qu'Allah a voulu, et j'ai cru au Messager d'Allah et en ce qui vient du Messager d'Allah selon ce que le Messager d'Allah a voulu."**
-
----
-
-### L'Imam Ahmad ibn Hanbal رحمه الله (241H)
-
-On lui demanda : Qu'est-ce que la science ?
-
-Il répondit : **"La science : Lâ ilâha illa Allah."**
-
----
-
-### L'Imam Ibn Al-Qayyim رحمه الله (751H)
-
-> **"Dans le cœur il y a un déchirement que seul le retour vers Allah peut réparer, une solitude que seul l'intimité avec Lui peut dissiper, une tristesse que seule la joie de Le connaître et de Le traiter sincèrement peut ôter, et une anxiété que seule la fuite vers Lui peut apaiser."**
-
----
-
-### Cheikh Muhammad ibn 'Abd al-Wahhab رحمه الله (1206H)
-
-> **"Sache que le Tawheed consiste à vouer l'adoration à Allah seul, et c'est la religion de tous les Messagers qu'Allah a envoyés à Ses serviteurs."**
-
----
-
-### Cheikh Ibn Baz رحمه الله (1420H)
-
-> **"La Aqeedah correcte est le fondement sur lequel la religion est bâtie, et l'œuvre pieuse n'est acceptée qu'avec elle. Le musulman doit donc lui accorder le plus grand soin."**
-
----
-
-## 📿 Hadiths sur le Mérite de la Science de la Aqeedah
-
-### Hadith de Mu'awiya رضي الله عنه
-
-Le Messager d'Allah ﷺ a dit :
+## 📿 Le Mérite de Cette Science
 
 > **« مَنْ يُرِدِ اللَّهُ بِهِ خَيْرًا يُفَقِّهْهُ فِي الدِّينِ »**
-> "Celui à qui Allah veut du bien, Il lui accorde la compréhension de la religion." (Sahih al-Bukhari 71, Sahih Muslim 1037)
+> *« Celui à qui Allah veut du bien, Il lui donne la compréhension de la religion. »*
+> — Al-Bukhari (71), Muslim (1037)
 
-La compréhension de la religion commence par la Aqeedah avant tout.
+> **« مَنْ مَاتَ وَهُوَ يَعْلَمُ أَنَّهُ لاَ إِلَهَ إِلاَّ اللَّهُ دَخَلَ الْجَنَّةَ »**
+> *« Quiconque meurt en sachant qu'il n'y a de divinité qu'Allah entre au Paradis. »*
+> — Muslim (26)
 
----
-
-### Hadith d'Abou Hourayra رضي الله عنه
-
-Le Messager d'Allah ﷺ a dit :
-
-> **« الإِيمَانُ بِضْعٌ وَسَبْعُونَ شُعْبَةً، أَعْلَاهَا قَوْلُ لاَ إِلَهَ إِلاَّ اللَّهُ، وَأَدْنَاهَا إِمَاطَةُ الأَذَى عَنِ الطَّرِيقِ »**
-> "La foi comporte soixante-dix et quelques branches, la plus élevée est la parole Lâ ilâha illa Allah, et la plus basse est d'écarter un obstacle du chemin." (Sahih Muslim 35)
-
-La branche la plus élevée de la foi : **la parole du Tawheed** — qui est le fondement de la Aqeedah.
+> **« فَإِنَّ اللَّهَ قَدْ حَرَّمَ عَلَى النَّارِ مَنْ قَالَ لاَ إِلَهَ إِلاَّ اللَّهُ، يَبْتَغِي بِذَلِكَ وَجْهَ اللَّهِ »**
+> *« Allah a interdit au Feu quiconque dit « Lā ilāha illā Allāh » en recherchant par là le Visage d'Allah. »*
+> — Al-Bukhari (425), Muslim (33)
 
 ---
 
-### Hadith de 'Itban ibn Malik رضي الله عنه
+## 🤲 Invocation
 
-Le Messager d'Allah ﷺ a dit :
+> **﴿ رَبَّنَا لَا تُزِغْ قُلُوبَنَا بَعْدَ إِذْ هَدَيْتَنَا وَهَبْ لَنَا مِنْ لَدُنْكَ رَحْمَةً ۚ إِنَّكَ أَنْتَ الْوَهَّابُ ﴾**
+> *« Seigneur! Ne laisse pas dévier nos cœurs après que Tu nous aies guidés; et accorde-nous Ta miséricorde. C'est Toi, certes, le Grand Donateur! »* [Al 'Imran : 8]
 
-> **« إِنَّ اللَّهَ حَرَّمَ عَلَى النَّارِ مَنْ قَالَ: لاَ إِلَهَ إِلاَّ اللَّهُ، يَبْتَغِي بِذَلِكَ وَجْهَ اللَّهِ »**
-> "Certes Allah a interdit à l'Enfer quiconque dit Lâ ilâha illa Allah, recherchant par cela le Visage d'Allah." (Sahih al-Bukhari 415, Sahih Muslim 33)
-
----
-
-## Invocation
-
-> Ô Allah, montre-nous la vérité comme vérité et accorde-nous de la suivre, et montre-nous le faux comme faux et accorde-nous de l'éviter.
-> Ô Allah, enseigne-nous ce qui nous est utile, fais-nous bénéficier de ce que Tu nous as enseigné, et augmente-nous en science.
-> Seigneur, augmente ma science. 📖
+> **﴿ وَقُلْ رَبِّ زِدْنِي عِلْمًا ﴾**
+> *« Et dis: «O mon Seigneur, accroît mes connaissances!» »* [Ta-Ha : 114]
 
 ---
 
 ## 🗺️ Carte Mentale : Résumé de la Leçon
 
-| 🎯 Concept Principal | 📋 Éléments | 📝 Détails |
+| 🎯 Concept | 📋 Élément | 📝 Preuve |
 |:---|:---|:---|
-| **🔷 LA AQEEDAH** | 📖 Signification | Croyance ferme sans doute |
-| | ⚖️ Importance | Fondement de l'Islam |
-| | 🔑 Source | Coran & Sunna authentique |
-| **🏛️ LES 6 PILIERS DE LA FOI** | 1️⃣ Allah | Existence, Seigneurie, Divinité, Noms & Attributs |
-| | 2️⃣ Anges | Créatures de lumière, obéissent à Allah |
-| | 3️⃣ Livres | Torah, Évangile, Psaumes, Coran |
-| | 4️⃣ Messagers | D'Adam à Muhammad ﷺ |
-| | 5️⃣ Jour Dernier | Résurrection, Jugement, Paradis, Enfer |
-| | 6️⃣ Destin | Science, Écriture, Volonté, Création |
-| **📜 HADITH DE JIBRIL** | 📍 Lieu | Assemblée des Compagnons avec le Prophète ﷺ |
-| | ❓ Questions | Islam, Iman, Ihsan, l'Heure |
-| | 🎯 But | «Pour vous enseigner votre religion» |
-| **💡 QU'EST-CE QUE LA FOI ?** | ❌ Pas juste | Une simple connaissance |
-| | ✅ Mais | Cœur + Langue + Membres |
-| | 🔍 Exemple | Iblis sait mais ne croit pas |`
+| **🔷 LA 'AQÎDA** | Ce que le cœur noue fermement | Racine 'a-q-d (Al-Ma'idah 1) |
+| | Le premier appel des prophètes | An-Nahl 36, Al-A'raf 59 |
+| | Avant la prière | Al-Bukhari 1458, Muslim 19 |
+| **🏛️ LES 6 PILIERS** | Allah, anges, Livres, messagers, Jour dernier, destin | Muslim 8, Al-Baqarah 285 |
+| **📜 HADITH DE JIBRĪL** | Islam, Īmān, Iḥsān, l'Heure et ses signes | Muslim 8 |
+| **💡 LA FOI** | Parole, acte et cœur | Muslim 35 |
+| | Augmente et diminue | Al-Anfal 2 |
+| | Savoir ne suffit pas | An-Naml 14, Al-Bukhari 3884 |`

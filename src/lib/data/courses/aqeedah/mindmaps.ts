@@ -349,8 +349,8 @@ export const aqsamTawhidMindMap: MindMapData = {
 }
 
 /**
- * شروط لا إله إلا الله
- * Conditions of La ilaha illa Allah
+ * لا إله إلا الله: المفتاح وأسنانه (مسلم 26، 27 ؛ البخاري 128، 99 ؛ البقرة 165)
+ * La ilaha illa Allah: the key and its teeth
  */
 export const shurutKalimahMindMap: MindMapData = {
   id: 'kalimah',
@@ -382,51 +382,39 @@ export const shurutKalimahMindMap: MindMapData = {
     },
     {
       id: 'shurut',
-      label: 'Seven Conditions',
-      labelAr: 'الشروط السبعة',
+      label: 'The Teeth of the Key',
+      labelAr: 'أسنان المفتاح',
       icon: '🔑',
       color: '#059669',
       children: [
         {
           id: 'ilm',
-          label: 'Knowledge',
-          labelAr: '١. العلم',
+          label: 'Knowledge (Muslim 26)',
+          labelAr: '١. العلم (مسلم 26)',
           color: '#10b981',
         },
         {
           id: 'yaqin',
-          label: 'Certainty',
-          labelAr: '٢. اليقين',
-          color: '#10b981',
-        },
-        {
-          id: 'qabul',
-          label: 'Acceptance',
-          labelAr: '٣. القبول',
-          color: '#10b981',
-        },
-        {
-          id: 'inqiyad',
-          label: 'Submission',
-          labelAr: '٤. الانقياد',
+          label: 'Certainty (Muslim 27)',
+          labelAr: '٢. اليقين (مسلم 27)',
           color: '#10b981',
         },
         {
           id: 'sidq',
-          label: 'Truthfulness',
-          labelAr: '٥. الصدق',
+          label: 'Truthfulness (al-Bukhari 128)',
+          labelAr: '٣. الصدق (البخاري 128)',
           color: '#10b981',
         },
         {
           id: 'ikhlas',
-          label: 'Sincerity',
-          labelAr: '٦. الإخلاص',
+          label: 'Sincerity (al-Bukhari 99)',
+          labelAr: '٤. الإخلاص (البخاري 99)',
           color: '#10b981',
         },
         {
           id: 'mahabbah',
-          label: 'Love',
-          labelAr: '٧. المحبة',
+          label: 'Love (Al-Baqarah 165)',
+          labelAr: '٥. المحبة (البقرة 165)',
           color: '#10b981',
         },
       ],

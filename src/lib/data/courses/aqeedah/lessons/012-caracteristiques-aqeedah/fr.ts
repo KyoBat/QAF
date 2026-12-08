@@ -1,292 +1,180 @@
 /**
  * Aqeedah - Leçon 012: Les Caractéristiques de la Croyance Authentique
- * Contenu en Français - Style narratif et immersif
+ * Contenu en Français — version vérifiée (Coran, al-Bukhārī, Muslim, Ibn Mājah)
  */
 
 export const content = `# 💎 Les Caractéristiques de la Croyance Islamique Authentique — مميزات العقيدة الإسلامية
 
-> *« Comme un diamant se distingue du verre par sa pureté, sa dureté et son éclat, la croyance islamique se distingue par des caractéristiques uniques qui prouvent son origine divine. »*
+> Médine. Un homme du Najd, les cheveux en bataille, s'approche du Prophète ﷺ. On entend le bourdonnement de sa voix sans comprendre ce qu'il dit, jusqu'à ce qu'il soit tout près : il demande ce qu'est l'Islam. Le Prophète ﷺ lui répond : cinq prières dans le jour et la nuit, le jeûne du Ramadan, la zakāt. À chaque fois, l'homme demande : *« Ai-je autre chose à faire ? »* — *« Non, sauf ce que tu fais de toi-même. »* L'homme s'en va en disant : *« Par Allah, je n'y ajouterai rien et n'en retrancherai rien. »* Et le Prophète ﷺ dit : *« Il a réussi, s'il dit vrai »* (al-Bukhārī 46, Muslim 11).
 
 ---
 
-## 📖 Prologue : Le Sceau de l'Authenticité
+## 📖 Une Religion Claire, à la Portée de Tous
 
-<div class="scene-box">
+Ce Bédouin est venu de loin, il a posé ses questions, et il est reparti en sachant ce qu'Allah attend de lui. Allah dit :
 
-**💎 LE DIAMANT ET LE VERRE**
+> **﴿ إِنَّ الدِّينَ عِنْدَ اللَّهِ الْإِسْلَامُ ﴾**
+> *« Certes, la religion acceptée d'Allah, c'est l'Islam. »* [Al 'Imran : 19]
 
-*Un joaillier expert peut distinguer un diamant d'une imitation en quelques secondes. Comment ? Par des caractéristiques uniques que seul le vrai diamant possède : sa dureté incomparable, sa réfraction de la lumière, sa pureté cristalline...*
-
-*De même, la croyance islamique porte en elle des caractéristiques qui prouvent, sans l'ombre d'un doute, qu'elle vient du Créateur et non de la créature.*
-
-*Partons à la découverte de ces joyaux qui font briller notre foi...*
-
-</div>
-
-Allah ﷻ dit :
-
-> **﴿إِنَّ الدِّينَ عِندَ اللَّهِ الْإِسْلَامُ﴾**
-> *« Certes, la religion acceptée d'Allah, c'est l'Islam. »* [Âl-'Imrân : 19]
+Voici les traits de cette croyance, chacun avec sa preuve.
 
 ---
 
-## 1️⃣ Source Divine (ربانية المصدر) — Du Ciel, Non de la Terre
+## 1️⃣ Elle Vient d'Allah (ربانية المصدر)
 
-### 🌟 Elle vient du Créateur, non de la créature
+> **﴿ وَتَمَّتْ كَلِمَتُ رَبِّكَ صِدْقًا وَعَدْلًا ۚ لَا مُبَدِّلَ لِكَلِمَاتِهِ ﴾**
+> *« Et la parole de ton Seigneur s'est accomplie en toute vérité et équité. Nul ne peut modifier Ses paroles. »* [Al-An'am : 115]
 
-<div class="scene-box">
-
-**📝 LA DIFFÉRENCE ENTRE DEUX GUIDES**
-
-*Imagine que tu doives traverser une forêt dangereuse. Qui choisirais-tu comme guide ?*
-
-**❌ Option 1 :** Un homme qui n'a jamais mis les pieds dans cette forêt, qui invente le chemin au fur et à mesure, qui peut se tromper...
-
-**✅ Option 2 :** Celui qui a créé cette forêt, qui connaît chaque arbre, chaque piège, chaque raccourci...
-
-*La croyance islamique est le guide du Créateur. Les philosophies humaines sont les tâtonnements des créatures.*
-
-</div>
-
-> **﴿وَمَا يَنطِقُ عَنِ الْهَوَىٰ ۝ إِنْ هُوَ إِلَّا وَحْيٌ يُوحَىٰ﴾**
-> *« Et il ne prononce rien sous l'effet de la passion ; ce n'est rien d'autre qu'une révélation inspirée. »* [An-Najm : 3-4]
-
-### 🌟 Fruits de cette origine divine
-
-| Fruit | Explication |
+| Ce qu'elle apporte | Preuve |
 |-------|-------------|
-| ✅ **Préservée de l'erreur** | Car elle vient du Savant, du Sage |
-| ✅ **Parfaite** | Car Allah est parfait, sans défaut |
-| ✅ **Stable** | Elle ne change pas avec le temps |
-| ✅ **Preuve décisive** | Argument du Créateur, non de la créature |
+| ✅ **Vraie dans ce qu'elle annonce** | ﴿ صِدْقًا ﴾ — *« en toute vérité »* [Al-An'am : 115] |
+| ✅ **Juste dans ce qu'elle ordonne** | ﴿ وَعَدْلًا ﴾ — *« et équité »* [Al-An'am : 115] |
+| ✅ **Sans contradiction** | *« S'il provenait d'un autre qu'Allah, ils y trouveraient certes maintes contradictions! »* [An-Nisa' : 82] |
 
 ---
 
-## 2️⃣ Clarté et Évidence (الوضوح والبيان) — Lumière, Non Obscurité
-
-### 🌟 Une foi claire comme le soleil de midi
+## 2️⃣ Elle Est Claire (الوضوح والبيان)
 
 <div class="scene-box">
 
-**☀️ LA ROUTE ILLUMINÉE**
+**☀️ « UNE VOIE BLANCHE, DONT LA NUIT EST COMME LE JOUR »**
 
-*Le Prophète ﷺ a dit :*
+*Al-'Irbāḍ ibn Sāriya raconte : « Le Messager d'Allah ﷺ nous fit une exhortation dont les yeux pleurèrent et les cœurs frémirent. Nous dîmes : « Ô Messager d'Allah, c'est l'exhortation de quelqu'un qui fait ses adieux : que nous recommandes-tu ? » Il dit : »*
 
-> **« تَرَكْتُكُمْ عَلَى الْمَحَجَّةِ الْبَيْضَاءِ، لَيْلُهَا كَنَهَارِهَا، لَا يَزِيغُ عَنْهَا بَعْدِي إِلَّا هَالِكٌ »**
-> *« Je vous ai laissés sur une voie claire, dont la nuit est comme le jour. Nul ne s'en écartera après moi sans périr. »*
-> (Sahih Ibn Majah, authentifié par Al-Albani)
-
-*Une voie si claire que même dans l'obscurité de la nuit, elle reste visible comme en plein jour !*
+> **« قَدْ تَرَكْتُكُمْ عَلَى الْبَيْضَاءِ لَيْلُهَا كَنَهَارِهَا لاَ يَزِيغُ عَنْهَا بَعْدِي إِلاَّ هَالِكٌ »**
+> *« Je vous ai laissés sur la voie blanche, dont la nuit est comme le jour. Nul ne s'en écarte après moi sans périr. »*
+> — Ibn Majah (43)
 
 </div>
 
-> **﴿كِتَابٌ أُحْكِمَتْ آيَاتُهُ ثُمَّ فُصِّلَتْ مِن لَدُنْ حَكِيمٍ خَبِيرٍ﴾**
-> *« Un Livre dont les versets sont parfaits en style et en sens, émanant d'un Sage, Parfaitement Connaisseur. »* [Hûd : 1]
-
-### 💡 Exemples de clarté
-
-| Concept | Clarté |
-|---------|--------|
-| 🔷 **Le Tawhid** | ﴿قُلْ هُوَ اللَّهُ أَحَدٌ﴾ — Compris par tous |
-| 🔷 **Les piliers de la foi** | Six piliers bien définis, sans ambiguïté |
-| 🔷 **Le licite et l'illicite** | Clairs, sans confusion |
-| 🔷 **Le sens de la vie** | Adorer Allah → Réponse limpide |
+> **﴿ وَلَقَدْ يَسَّرْنَا الْقُرْآنَ لِلذِّكْرِ فَهَلْ مِنْ مُدَّكِرٍ ﴾**
+> *« En effet, Nous avons rendu le Coran facile pour la méditation. Y a-t-il quelqu'un pour réfléchir? »* [Al-Qamar : 17]
 
 ---
 
-## 3️⃣ Troisièmement: Conformité à la Nature Innée (Fitra)
+## 3️⃣ Elle Répond à la Fiṭra et Parle à la Raison
 
-### Signification
+La croyance islamique rejoint la nature sur laquelle Allah a créé les hommes (Ar-Rum : 30, voir la leçon sur les preuves de l'existence d'Allah). Et le Coran s'adresse sans cesse à la raison :
 
-La croyance islamique est en accord avec la nature saine sur laquelle Allah a créé les gens.
+Après avoir énuméré les cieux, la terre, la nuit et le jour, les navires, la pluie et les vents, le verset conclut :
 
-### Preuve
-
-> "Dirige tout ton être vers la religion exclusivement, telle est la nature qu'Allah a originellement donnée aux hommes. Pas de changement à la création d'Allah." (Ar-Rum 30:30)
-
-### Exemples
-
-1. **La foi au Créateur**: Tout être humain ressent son besoin d'un créateur
-2. **Le Tawhid**: La nature saine répugne au polythéisme
-3. **La pudeur**: Fait partie de la nature saine
-4. **L'amour du bien**: Ancré dans les âmes
+> **﴿ لَآيَاتٍ لِقَوْمٍ يَعْقِلُونَ ﴾**
+> *« en tout cela il y a des signes, pour un peuple qui raisonne. »* [Al-Baqarah : 164]
 
 ---
 
-## 4️⃣ Quatrièmement: Conformité à la Raison Saine
+## 4️⃣ Elle Est Complète (الشمول)
 
-### Signification
-
-Il n'y a jamais de contradiction entre la croyance authentique et la raison saine.
-
-### Preuve
-
-> "Ne méditent-ils pas sur le Coran? S'il provenait d'un autre qu'Allah, ils y trouveraient certes maintes contradictions." (An-Nisa 4:82)
-
-### Règle importante
-
-Shaykh al-Islam Ibn Taymiyyah رحمه الله a dit:
-
-> **"Un texte authentique ne contredit jamais une raison claire."**
-
-Si une contradiction semble exister:
-- Soit le texte n'est pas authentique
-- Soit la raison n'est pas claire (il y a une ambiguïté)
-
----
-
-## 5️⃣ Cinquièmement: Globalité et Perfection
-
-### Signification
-
-La croyance islamique englobe tout ce dont l'être humain a besoin dans sa vie et son au-delà.
-
-### Preuve
-
-> "Aujourd'hui, J'ai parachevé pour vous votre religion, et accompli sur vous Mon bienfait. Et J'agrée l'Islam comme religion pour vous." (Al-Ma'ida 5:3)
-
-### Domaines de globalité
-
-1. **La théologie**: Connaissance d'Allah, de Ses Noms et Attributs
-2. **La prophétologie**: Foi aux prophètes et aux livres
-3. **L'eschatologie**: Les choses invisibles comme les Anges et le Jour Dernier
-4. **Les adorations**: Comment adorer Allah
-5. **Les transactions**: Les relations entre les gens
-6. **L'éthique**: Les valeurs et le comportement
-
----
-
-## 6️⃣ Modération et Équilibre (الوسطية) — Le Juste Milieu Doré
-
-### 🌟 Ni Excès, Ni Laxisme
+> **﴿ الْيَوْمَ أَكْمَلْتُ لَكُمْ دِينَكُمْ وَأَتْمَمْتُ عَلَيْكُمْ نِعْمَتِي وَرَضِيتُ لَكُمُ الْإِسْلَامَ دِينًا ﴾**
+> *« Aujourd'hui, J'ai parachevé pour vous votre religion, et accompli sur vous Mon bienfait. Et J'agrée l'Islam comme religion pour vous. »* [Al-Ma'idah : 3]
 
 <div class="scene-box">
 
-**⚖️ LA BALANCE PARFAITE**
+**😏 « IL VOUS A TOUT APPRIS ! »**
 
-*Imagine une balance. Sur un plateau, l'excès qui écrase. Sur l'autre, le laxisme qui néglige. Au centre, l'équilibre parfait.*
+*Un polythéiste lance à Salmān al-Fārisī, pour se moquer :*
 
-*L'Islam est cette balance parfaite, cette communauté du juste milieu (Oumma wasat).*
+> **« قَدْ عَلَّمَكُمْ نَبِيُّكُمْ كُلَّ شَىْءٍ حَتَّى الْخِرَاءَةَ »**
+> *« Votre prophète vous a tout appris, même la façon de faire vos besoins ! »*
+
+*Salmān ne se laisse pas troubler : « Oui ! Il nous a interdit de nous tourner vers la qibla pour faire nos besoins, de nous nettoyer de la main droite… »* — Muslim (262)
 
 </div>
 
-> **﴿وَكَذَٰلِكَ جَعَلْنَاكُمْ أُمَّةً وَسَطًا لِتَكُونُوا شُهَدَاءَ عَلَى النَّاسِ﴾**
-> *« Et aussi Nous avons fait de vous une communauté du juste milieu pour que vous soyez témoins aux gens. »* [Al-Baqara : 143]
-
-### 📊 Tableau Comparatif : L'Équilibre Islamique
-
-| 📌 Sujet | 🔴 Excès | 🟡 Laxisme | 🟢 **Islam (Juste Milieu)** |
-|:---------|:---------|:----------|:----------------------------|
-| **Les prophètes** | Les diviniser (chrétiens avec Jésus) | Les tuer/renier (certains juifs) | **Les respecter et les suivre** |
-| **Les Attributs d'Allah** | L'assimilation (Le comparer aux créatures) | La négation (Nier Ses Attributs) | **Affirmation sans ressemblance** |
-| **Les œuvres** | Se fier uniquement aux œuvres (Mu'tazilites) | Délaisser les œuvres (Murji'a) | **Œuvrer avec confiance en Allah** |
-| **Le destin** | Le fatalisme total (Jabriyya) | Nier le destin (Qadariyya) | **Affirmer le destin ET le libre choix** |
-| **Le pécheur musulman** | Le déclarer mécréant (Khawarij) | Nier que le péché nuit à la foi (Murji'a) | **Croyant déficient, ni mécréant ni parfait** |
+> 🎯 **Leçon :** ce que le moqueur croyait être un défaut, Salmān le revendique : rien de la vie du croyant n'échappe à la guidance.
 
 ---
 
-## Septièmement: Stabilité avec Flexibilité
+## 5️⃣ Elle Est le Juste Milieu (الوسطية)
 
-### Signification
+> **﴿ وَكَذَٰلِكَ جَعَلْنَاكُمْ أُمَّةً وَسَطًا لِتَكُونُوا شُهَدَاءَ عَلَى النَّاسِ ﴾**
+> *« Et aussi Nous avons fait de vous une communauté de justes pour que vous soyez témoins aux gens »* [Al-Baqarah : 143]
 
-Les fondements sont stables et ne changent pas, tandis que les branches ont une flexibilité selon le temps et le lieu.
+### 🔥 Les trois hommes qui voulaient en faire plus
 
-### Ce qui est stable
+<div class="scene-box">
 
-- Les piliers de la foi
-- Les piliers de l'Islam
-- Le licite et l'illicite catégoriques
-- Les croyances fondamentales
+**🔥 « QUI SE DÉTOURNE DE MA SUNNA N'EST PAS DES MIENS »**
 
-### Ce qui est flexible
+*Trois hommes viennent aux maisons des épouses du Prophète ﷺ s'informer de ses adorations. Quand on les leur décrit, ils les trouvent peu de chose : « Où sommes-nous, par rapport au Prophète ﷺ ? Allah lui a pardonné ses péchés passés et futurs ! » L'un dit : « Moi, je prierai toute la nuit, toujours. » Un autre : « Moi, je jeûnerai toute l'année sans interruption. » Le troisième : « Moi, je me tiendrai à l'écart des femmes et ne me marierai jamais. » Le Prophète ﷺ arrive :*
 
-- Les efforts d'interprétation juridique
-- Les applications des adorations
-- Les nouvelles transactions
+> **« أَمَا وَاللَّهِ إِنِّي لأَخْشَاكُمْ لِلَّهِ وَأَتْقَاكُمْ لَهُ، لَكِنِّي أَصُومُ وَأُفْطِرُ، وَأُصَلِّي وَأَرْقُدُ وَأَتَزَوَّجُ النِّسَاءَ، فَمَنْ رَغِبَ عَنْ سُنَّتِي فَلَيْسَ مِنِّي »**
+> *« Par Allah, je suis celui d'entre vous qui craint le plus Allah et qui Le redoute le plus. Mais je jeûne et je romps le jeûne, je prie et je dors, et j'épouse des femmes. Celui qui se détourne de ma Sunna n'est pas des miens. »*
+> — Al-Bukhari (5063)
 
----
+</div>
 
-## Huitièmement: Équilibre entre ce Monde et l'Au-delà
+### ⚖️ Ni exagération envers les prophètes
 
-### Signification
+> **﴿ يَا أَهْلَ الْكِتَابِ لَا تَغْلُوا فِي دِينِكُمْ وَلَا تَقُولُوا عَلَى اللَّهِ إِلَّا الْحَقَّ ﴾**
+> *« O gens du Livre (Chrétiens), n'exagérez pas dans votre religion, et ne dites d'Allah que la vérité. »* [An-Nisa' : 171]
 
-Ni monachisme qui abandonne ce monde, ni matérialisme qui oublie l'au-delà.
-
-### Preuve
-
-> ﴿وَابْتَغِ فِيمَا آتَاكَ اللَّهُ الدَّارَ الْآخِرَةَ ۖ وَلَا تَنسَ نَصِيبَكَ مِنَ الدُّنْيَا﴾
-> *"Et recherche à travers ce qu'Allah t'a donné, la Demeure dernière. Et n'oublie pas ta part en cette vie."* (Al-Qasas 28:77)
-
-Ce verset coranique suffit comme preuve de l'équilibre islamique entre ce monde et l'au-delà.
+> **« لاَ تُطْرُونِي كَمَا أَطْرَتِ النَّصَارَى ابْنَ مَرْيَمَ، فَإِنَّمَا أَنَا عَبْدُهُ، فَقُولُوا عَبْدُ اللَّهِ وَرَسُولُهُ »**
+> *« Ne me louez pas à l'excès comme les chrétiens l'ont fait pour le fils de Marie. Je ne suis que Son serviteur : dites donc « le serviteur d'Allah et Son Messager ». »*
+> — Al-Bukhari (3445)
 
 ---
 
-## Neuvièmement: Alliance entre Crainte et Espoir
+## 6️⃣ Elle Équilibre ce Monde et l'Au-delà
 
-### Signification
+> **﴿ وَابْتَغِ فِيمَا آتَاكَ اللَّهُ الدَّارَ الْآخِرَةَ ۖ وَلَا تَنْسَ نَصِيبَكَ مِنَ الدُّنْيَا ﴾**
+> *« Et recherche à travers ce qu'Allah t'a donné, la Demeure dernière. Et n'oublie pas ta part en cette vie. »* [Al-Qasas : 77]
 
-Le croyant craint le châtiment d'Allah tout en espérant Sa miséricorde, sans faire prévaloir l'un sur l'autre.
+<div class="scene-box">
 
-### Preuves
+**🌙 SALMĀN CHEZ ABŪ AD-DARDĀ'**
 
-> "Informe Mes serviteurs que c'est Moi le Pardonneur, le Très Miséricordieux, et que Mon châtiment est certes le châtiment douloureux." (Al-Hijr 15:49-50)
+*Le Prophète ﷺ avait établi la fraternité entre Salmān et Abū ad-Dardā'. Salmān rend visite à son frère et trouve Umm ad-Dardā' négligée : « Qu'as-tu ? » — « Ton frère Abū ad-Dardā' n'a plus aucun besoin de ce monde. » Abū ad-Dardā' arrive et lui prépare un repas : « Mange, moi je jeûne. » — « Je ne mangerai pas tant que tu ne mangeras pas. » Il mange. La nuit venue, Abū ad-Dardā' se lève pour prier : « Dors », lui dit Salmān. Il dort, puis se relève : « Dors. » À la fin de la nuit, Salmān lui dit : « Lève-toi maintenant. » Ils prient ensemble, puis Salmān lui dit :*
 
-> "Ceux qu'ils invoquent cherchent eux-mêmes à qui mieux-mieux le moyen de se rapprocher le plus de leur Seigneur. Ils espèrent Sa miséricorde et craignent Son châtiment." (Al-Isra 17:57)
+> **« إِنَّ لِرَبِّكَ عَلَيْكَ حَقًّا، وَلِنَفْسِكَ عَلَيْكَ حَقًّا، وَلأَهْلِكَ عَلَيْكَ حَقًّا، فَأَعْطِ كُلَّ ذِي حَقٍّ حَقَّهُ »**
+> *« Ton Seigneur a un droit sur toi, ton âme a un droit sur toi, ta famille a un droit sur toi : donne à chacun son droit. »*
 
----
+*Abū ad-Dardā' va le raconter au Prophète ﷺ, qui dit : « Salmān a dit vrai. »* — Al-Bukhari (1968)
 
-## Dixièmement: Libération de l'Esprit et de l'Homme
-
-### Signification
-
-La croyance islamique libère l'homme de la servitude envers autre qu'Allah.
-
-### Preuve
-
-> "Dis: 'Ô gens du Livre, venez à une parole commune entre nous et vous: que nous n'adorions qu'Allah, sans rien Lui associer, et que nous ne prenions point les uns les autres pour seigneurs en dehors d'Allah.'" (Al Imran 3:64)
-
-### De quoi elle libère
-
-1. La servitude aux idoles et statues
-2. La servitude des hommes envers les hommes
-3. La servitude aux passions et désirs
-4. La servitude aux superstitions et illusions
+</div>
 
 ---
 
-## 💎 Paroles des Savants
+## 7️⃣ Elle Unit la Crainte et l'Espoir
 
-### Shaykh al-Islam Ibn Taymiyyah رحمه الله
+> **﴿ نَبِّئْ عِبَادِي أَنِّي أَنَا الْغَفُورُ الرَّحِيمُ ۝ وَأَنَّ عَذَابِي هُوَ الْعَذَابُ الْأَلِيمُ ﴾**
+> *« Informe Mes serviteurs que c'est Moi le Pardonneur, le Très Miséricordieux, et que Mon châtiment est certes le châtiment douloureux. »* [Al-Hijr : 49-50]
 
-> **"La croyance des Gens de la Sunna et du Groupe est la nature sur laquelle Allah a créé les gens."**
-
----
-
-### Imam Ibn al-Qayyim رحمه الله
-
-> **"La croyance authentique est en accord avec la raison, la nature innée et les textes, tous ensemble."**
+> **« لَوْ يَعْلَمُ الْمُؤْمِنُ مَا عِنْدَ اللَّهِ مِنَ الْعُقُوبَةِ مَا طَمِعَ بِجَنَّتِهِ أَحَدٌ وَلَوْ يَعْلَمُ الْكَافِرُ مَا عِنْدَ اللَّهِ مِنَ الرَّحْمَةِ مَا قَنِطَ مِنْ جَنَّتِهِ أَحَدٌ »**
+> *« Si le croyant savait ce qu'il y a auprès d'Allah comme châtiment, personne n'espérerait Son Paradis ; et si le mécréant savait ce qu'il y a auprès d'Allah comme miséricorde, personne ne désespérerait de Son Paradis. »*
+> — Muslim (2755)
 
 ---
 
-### Shaykh Ibn Baz رحمه الله
+## 8️⃣ Elle Libère l'Homme
 
-> **"Parmi les caractéristiques de la croyance islamique, c'est qu'elle est claire et comprise par tous."**
+> **﴿ ضَرَبَ اللَّهُ مَثَلًا رَجُلًا فِيهِ شُرَكَاءُ مُتَشَاكِسُونَ وَرَجُلًا سَلَمًا لِرَجُلٍ هَلْ يَسْتَوِيَانِ مَثَلًا ﴾**
+> *« Allah a cité comme parabole un homme appartenant à des associés se querellant à son sujet et un [autre] homme appartenant à un seul homme: sont-ils égaux en exemple? »* [Az-Zumar : 29]
 
----
+> **﴿ وَلَا يَتَّخِذَ بَعْضُنَا بَعْضًا أَرْبَابًا مِنْ دُونِ اللَّهِ ﴾**
+> *« et que nous ne prenions point les uns les autres pour seigneurs en dehors d'Allah »* [Al 'Imran : 64]
 
-## 🌟 Les fruits de la croyance authentique
-
-1. **Paix de l'esprit**: Ni confusion ni doute
-2. **Fermeté**: Dans les épreuves et tribulations
-3. **Bonheur**: Dans ce monde et l'au-delà
-4. **Sécurité**: Contre l'égarement et la déviation
-5. **Force**: Pour affronter les défis de la vie
+Celui qui n'adore qu'Allah n'a qu'un seul Maître à satisfaire ; celui qui sert mille maîtres est tiraillé entre eux.
 
 ---
 
-## Invocation
+## 🤲 Invocation
 
-> Ô Allah, fais de nous des gens de la croyance authentique, et affermis-nous sur elle jusqu'à ce que nous Te rencontrions.
-> Ô Allah, montre-nous la vérité comme vérité et accorde-nous de la suivre.
+> **« اللَّهُمَّ أَصْلِحْ لِي دِينِيَ الَّذِي هُوَ عِصْمَةُ أَمْرِي وَأَصْلِحْ لِي دُنْيَاىَ الَّتِي فِيهَا مَعَاشِي وَأَصْلِحْ لِي آخِرَتِي الَّتِي فِيهَا مَعَادِي »**
+> *« Ô Allah, rends bonne pour moi ma religion, qui est la sauvegarde de mon affaire ; rends bonne pour moi ma vie d'ici-bas, où se trouve ma subsistance ; et rends bonne pour moi ma vie dernière, où sera mon retour. »*
+> — Muslim (2720)
 
-وَقُل رَّبِّ زِدْنِي عِلْمًا. 📖`
+---
+
+## 🗺️ Carte Mentale : Résumé de la Leçon
+
+| 🎯 Trait | 📋 Ce qu'il veut dire | 📝 Preuve |
+|:---|:---|:---|
+| **1️⃣ D'ORIGINE DIVINE** | Vraie, juste, sans contradiction | Al-An'am 115, An-Nisa' 82 |
+| **2️⃣ CLAIRE** | Une voie blanche, un Coran facile | Ibn Majah 43, Al-Qamar 17 |
+| **3️⃣ FIṬRA ET RAISON** | Elle parle à ceux qui raisonnent | Al-Baqarah 164 |
+| **4️⃣ COMPLÈTE** | Religion parachevée, rien n'échappe à sa guidance | Al-Ma'idah 3, Muslim 262 |
+| **5️⃣ JUSTE MILIEU** | Ni excès dans l'adoration, ni exagération envers les prophètes | Al-Bukhari 5063, 3445 |
+| **6️⃣ ÉQUILIBRÉE** | Donner à chacun son droit | Al-Qasas 77, Al-Bukhari 1968 |
+| **7️⃣ CRAINTE ET ESPOIR** | Les deux ensemble | Al-Hijr 49-50, Muslim 2755 |
+| **8️⃣ LIBÉRATRICE** | Un seul Maître | Az-Zumar 29, Al 'Imran 64 |`
