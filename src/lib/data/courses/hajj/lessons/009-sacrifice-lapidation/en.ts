@@ -94,7 +94,7 @@ export const content = `# 📜 الهَدْيُ وَالرَّمْيُ — The S
 |------|--------|
 | **Eating from it** | The Prophet ﷺ ate of the meat of his animals and drank of their broth (Muslim 1218) |
 | **Giving and keeping** | "Eat, give in charity and store up" (Al-Muwatta' 23, 6) |
-| **Compensation Hady** | 🟡 Malik heard the scholars say that one does not eat from it (Al-Muwatta' 20, 154) |
+| **Compensation Hady** | 🟡 Malik heard the scholars say that one does not eat from it (Al-Muwatta', Book of Hajj) |
 | **Delegating the sacrifice** | The Prophet ﷺ sacrificed some of his animals, then entrusted the rest to 'Ali (Muslim 1218) |
 
 ### 2. The Stoning (ar-Ramy)
@@ -138,7 +138,7 @@ export const content = `# 📜 الهَدْيُ وَالرَّمْيُ — The S
 > The Prophet ﷺ entrusted part of his sacrifices to 'Ali (Muslim 1218).
 
 **Q2: Is it permitted to eat from one's own sacrifice?**
-> Yes, the Prophet ﷺ ate from it (Muslim 1218); "eat, give and keep" (Al-Muwatta' 23, 6). 🟡 Except the compensation Hady (Al-Muwatta' 20, 154).
+> Yes, the Prophet ﷺ ate from it (Muslim 1218); "eat, give and keep" (Al-Muwatta' 23, 6). 🟡 Except the compensation Hady (Al-Muwatta', Book of Hajj).
 
 **Q3: What if I cannot find an animal to sacrifice?**
 > Fast three days during Hajj and seven on return (Al-Baqara: 196).

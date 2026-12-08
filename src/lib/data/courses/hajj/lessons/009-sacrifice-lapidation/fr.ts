@@ -94,7 +94,7 @@ export const content = `# 📜 الهَدْيُ وَالرَّمْيُ — Le Sa
 |-------|--------|
 | **En manger** | Le Prophète ﷺ mangea de la viande de ses bêtes et but de leur bouillon (Muslim 1218) |
 | **En donner et en garder** | « Mangez, faites-en l'aumône et faites des réserves » (Al-Muwaṭṭa' 23, 6) |
-| **Hady de compensation** | 🟡 Mālik a entendu des savants dire qu'on n'en mange pas (Al-Muwaṭṭa' 20, 154) |
+| **Hady de compensation** | 🟡 Mālik a entendu des savants dire qu'on n'en mange pas (Al-Muwaṭṭa', livre du Hajj) |
 | **Déléguer le sacrifice** | Le Prophète ﷺ sacrifia une partie de ses bêtes, puis confia le reste à 'Ali (Muslim 1218) |
 
 ### 2. La Lapidation (ar-Ramy)
@@ -138,7 +138,7 @@ export const content = `# 📜 الهَدْيُ وَالرَّمْيُ — Le Sa
 > Le Prophète ﷺ confia une partie de ses sacrifices à 'Ali (Muslim 1218).
 
 **Q2 : Est-il permis de manger de son propre sacrifice ?**
-> Oui, le Prophète ﷺ en mangea (Muslim 1218) ; « mangez, donnez et gardez » (Al-Muwaṭṭa' 23, 6). 🟡 Sauf le Hady de compensation (Al-Muwaṭṭa' 20, 154).
+> Oui, le Prophète ﷺ en mangea (Muslim 1218) ; « mangez, donnez et gardez » (Al-Muwaṭṭa' 23, 6). 🟡 Sauf le Hady de compensation (Al-Muwaṭṭa', livre du Hajj).
 
 **Q3 : Que faire si je ne trouve pas d'animal à sacrifier ?**
 > Jeûner trois jours pendant le Hajj et sept au retour (Al-Baqara : 196).
