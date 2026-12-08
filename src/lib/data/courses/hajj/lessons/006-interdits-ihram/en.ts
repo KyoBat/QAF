@@ -98,7 +98,7 @@ export const content = `# 📜 مَحْظُورَاتُ الإِحْرَام —
 | Act | Consequence | Source |
 |-----|-------------|--------|
 | **Intercourse during Hajj** | Both spouses complete their Hajj, perform it again another year and sacrifice an animal; 🟡 Malik: each offers a camel | 🟡 Sa'id ibn al-Musayyab; Malik (Al-Muwatta' 20, 156) |
-| **Intercourse at Mina before Tawaf al-Ifada** | An 'Umra and a sacrifice | Ibn 'Abbas (Al-Muwatta' 20, 159 and 20, 160) |
+| **Intercourse at Mina before Tawaf al-Ifada** | A camel | Ibn 'Abbas (Al-Muwatta' 20, 159) |
 | **Intercourse during 'Umra** | 🟡 Malik: a sacrifice and another 'Umra | Al-Muwatta' 20, 66 |
 
 > **« لاَ يَنْكِحُ الْمُحْرِمُ وَلاَ يُنْكَحُ وَلاَ يَخْطُبُ »**

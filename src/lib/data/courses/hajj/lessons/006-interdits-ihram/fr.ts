@@ -98,7 +98,7 @@ export const content = `# 📜 مَحْظُورَاتُ الإِحْرَام —
 | Acte | Conséquence | Source |
 |------|-------------|--------|
 | **Rapport pendant le Hajj** | Les deux époux achèvent leur Hajj, le refont une autre année et sacrifient un animal ; 🟡 Mālik : chacun offre un chameau | 🟡 Sa'îd ibn al-Musayyab ; Mālik (Al-Muwaṭṭa' 20, 156) |
-| **Rapport à Mina avant le Tawaf al-Ifada** | Une 'Umra et un sacrifice | Ibn 'Abbas (Al-Muwaṭṭa' 20, 159 et 20, 160) |
+| **Rapport à Mina avant le Tawaf al-Ifada** | Un chameau | Ibn 'Abbas (Al-Muwaṭṭa' 20, 159) |
 | **Rapport pendant la 'Umra** | 🟡 Mālik : un sacrifice et une autre 'Umra | Al-Muwaṭṭa' 20, 66 |
 
 > **« لاَ يَنْكِحُ الْمُحْرِمُ وَلاَ يُنْكَحُ وَلاَ يَخْطُبُ »**
