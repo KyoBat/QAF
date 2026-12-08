@@ -614,9 +614,9 @@ export const lessonEntries: BankEntry[] = [
     lessonId: 'lesson-007',
     kind: 'lesson',
     question: {
-      fr: "Bilāl رضي الله عنه, écrasé sous une pierre en plein soleil, ne répétait qu'un seul mot. Lequel — et qu'est-il devenu ensuite auprès du Prophète ﷺ ?",
-      ar: 'بلالٌ رضي الله عنه، تحت الصخرة في رمضاء مكّة، لم يكن يُردّد إلّا كلمةً واحدة. فما هي؟ وإلامَ صار بعدُ عند رسول الله ﷺ؟',
-      en: 'Bilāl رضي الله عنه, crushed under a rock in the blazing sun, kept repeating one single word. Which one — and what did he later become beside the Prophet ﷺ?',
+      fr: "Bilāl رضي الله عنه, livré aux enfants qui le traînaient dans les ravins de La Mecque, ne répétait qu'un seul mot. Lequel — et qu'est-il devenu ensuite auprès du Prophète ﷺ ?",
+      ar: 'بلالٌ رضي الله عنه، يطوف به الولدان في شعاب مكّة، لم يكن يُردّد إلّا كلمةً واحدة. فما هي؟ وإلامَ صار بعدُ عند رسول الله ﷺ؟',
+      en: 'Bilāl رضي الله عنه, handed over to boys who dragged him through the ravines of Mecca, kept repeating one single word. Which one — and what did he later become beside the Prophet ﷺ?',
     },
   },
   {
