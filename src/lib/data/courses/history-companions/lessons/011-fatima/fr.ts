@@ -1,355 +1,134 @@
 /**
- * Histoire Islamique - Leçon 11 : Fāṭima et Ahl al-Bayt — La Famille du Prophète
- * Fāṭima and Ahl al-Bayt — The Prophet's Family
+ * Les Compagnons Illustres — Leçon 011 : Fāṭima et Ahl al-Bayt
+ * Version française : scène authentique, récits des recueils authentiques numérotés
  */
 
-export const content = `# 👨‍👩‍👧 FĀṬIMA ET AHL AL-BAYT — La Famille du Prophète
+export const content = `# 🌹 Fāṭima et Ahl al-Bayt : « Ne Veux-tu pas Être la Maîtresse des Femmes du Paradis ? »
 
-> **« فَاطِمَةُ بَضْعَةٌ مِنِّي، فَمَنْ أَغْضَبَهَا أَغْضَبَنِي »**
-> *"Fāṭima est une partie de moi. Celui qui la met en colère me met en colère."*
+> La dernière maladie du Prophète ﷺ. Fāṭima entre ; sa démarche ressemble à celle de son père. 'Ā'isha est là et observe la scène. (al-Bukhārī 3624)
+
+> **« أَقْبَلَتْ فَاطِمَةُ تَمْشِي، كَأَنَّ مِشْيَتَهَا مَشْىُ النَّبِيِّ ﷺ فَقَالَ النَّبِيُّ ﷺ مَرْحَبًا بِابْنَتِي . ثُمَّ أَجْلَسَهَا عَنْ يَمِينِهِ أَوْ عَنْ شِمَالِهِ، ثُمَّ أَسَرَّ إِلَيْهَا حَدِيثًا، فَبَكَتْ فَقُلْتُ لَهَا لِمَ تَبْكِينَ ثُمَّ أَسَرَّ إِلَيْهَا حَدِيثًا فَضَحِكَتْ فَقُلْتُ مَا رَأَيْتُ كَالْيَوْمِ فَرَحًا أَقْرَبَ مِنْ حُزْنٍ، فَسَأَلْتُهَا عَمَّا قَالَ. فَقَالَتْ مَا كُنْتُ لأُفْشِيَ سِرَّ رَسُولِ اللَّهِ ﷺ حَتَّى قُبِضَ النَّبِيُّ ﷺ فَسَأَلْتُهَا فَقَالَتْ أَسَرَّ إِلَىَّ إِنَّ جِبْرِيلَ كَانَ يُعَارِضُنِي الْقُرْآنَ كُلَّ سَنَةٍ مَرَّةً، وَإِنَّهُ عَارَضَنِي الْعَامَ مَرَّتَيْنِ، وَلاَ أُرَاهُ إِلاَّ حَضَرَ أَجَلِي، وَإِنَّكِ أَوَّلُ أَهْلِ بَيْتِي لَحَاقًا بِي . فَبَكَيْتُ فَقَالَ أَمَا تَرْضَيْنَ أَنْ تَكُونِي سَيِّدَةَ نِسَاءِ أَهْلِ الْجَنَّةِ ـ أَوْ نِسَاءِ الْمُؤْمِنِينَ . فَضَحِكْتُ لِذَلِكَ »**
 >
-> — **Le Prophète ﷺ** [al-Bukhārī]
+> *« Fāṭima arriva en marchant, et sa démarche était celle du Prophète ﷺ. Le Prophète ﷺ dit : "Bienvenue à ma fille !" Puis il la fit asseoir à sa droite, ou à sa gauche, et lui confia une parole en secret ; elle pleura. Je lui dis : "Pourquoi pleures-tu ?" Puis il lui confia une autre parole en secret, et elle rit. Je dis : "Je n'ai jamais vu comme aujourd'hui une joie si proche d'une tristesse." Je lui demandai ce qu'il avait dit. Elle dit : "Je ne vais pas divulguer le secret du Messager d'Allah ﷺ." Quand le Prophète ﷺ fut mort, je lui redemandai. Elle dit : "Il m'a confié : Gabriel me faisait réciter le Coran une fois chaque année, et cette année il me l'a fait réciter deux fois ; je ne pense pas que ce soit autre chose que l'approche de mon terme. Et tu seras la première de ma famille à me rejoindre. J'ai pleuré. Il a dit : Ne veux-tu pas être la maîtresse des femmes du Paradis, ou des femmes des croyants ? Et j'ai ri." »*
+>
+> — **[Al-Bukhari (3624)]**
+
+Une fille qui garde le secret de son père jusqu'au bout, qui pleure sa mort annoncée et sourit à la promesse du Paradis : voici Fāṭima. Cette leçon vous fait rencontrer la famille du Prophète ﷺ, ceux qu'on appelle Ahl al-Bayt, « les gens de la maison ».
 
 ---
 
-## 📖 Introduction
+## 🏠 1. Qui Sont Ahl al-Bayt ?
 
-**Ahl al-Bayt** — la famille du Prophète ﷺ — occupe une place unique dans l'Islam.
+'Ā'isha raconte qu'un matin, le Prophète ﷺ sortit vêtu d'un manteau de laine noire :
 
-Allah les a purifiés dans le Coran.
+> **« خَرَجَ النَّبِيُّ ﷺ غَدَاةً وَعَلَيْهِ مِرْطٌ مُرَحَّلٌ مِنْ شَعْرٍ أَسْوَدَ فَجَاءَ الْحَسَنُ بْنُ عَلِيٍّ فَأَدْخَلَهُ ثُمَّ جَاءَ الْحُسَيْنُ فَدَخَلَ مَعَهُ ثُمَّ جَاءَتْ فَاطِمَةُ فَأَدْخَلَهَا ثُمَّ جَاءَ عَلِيٌّ فَأَدْخَلَهُ ثُمَّ قَالَ إِنَّمَا يُرِيدُ اللَّهُ لِيُذْهِبَ عَنْكُمُ الرِّجْسَ أَهْلَ الْبَيْتِ وَيُطَهِّرَكُمْ تَطْهِيرًا »**
+>
+> *« Le Prophète ﷺ sortit un matin, vêtu d'un manteau de laine noire brodé. Al-Ḥasan ibn 'Alī arriva, et il le fit entrer sous le manteau ; puis al-Ḥusayn arriva et entra avec lui ; puis Fāṭima arriva, et il la fit entrer ; puis 'Alī arriva, et il le fit entrer. Puis il récita : Allah ne veut que vous débarrasser de toute souillure, ô gens de la maison [du prophète], et veut vous purifier pleinement. »*
+>
+> — **[Muslim (2424)]**
 
-Le Prophète ﷺ les a aimés d'un amour profond.
+Le verset récité est [Al-Ahzab : 33]. Et à Khumm, sur la route entre La Mecque et Médine, le Prophète ﷺ fit un sermon que rapporte Zayd ibn Arqam :
 
-Parmi eux, **Fāṭima al-Zahrā'** brille d'une lumière particulière — la fille la plus proche du cœur du Prophète ﷺ.
-
----
-
-## 📖 Qui sont Ahl al-Bayt ?
-
-### Le Verset
-
-> **﴿ إِنَّمَا يُرِيدُ اللَّهُ لِيُذْهِبَ عَنكُمُ الرِّجْسَ أَهْلَ الْبَيْتِ وَيُطَهِّرَكُمْ تَطْهِيرًا ﴾**
-> *"Allah veut seulement éloigner de vous la souillure, Ô Gens de la Maison, et vous purifier totalement."*
-> — **[al-Aḥzāb : 33]**
-
-### Définitions
-
-| Définition | Membres |
-|------------|---------|
-| **Sens restreint** | Le Prophète ﷺ, 'Alī, Fāṭima, al-Ḥasan, al-Ḥusayn |
-| **Sens élargi** | + les épouses du Prophète ﷺ + les Banū Hāshim |
-
-Le hadith du « manteau » (al-Kisā') cite spécifiquement les cinq premiers.
+> **« أَلاَ أَيُّهَا النَّاسُ فَإِنَّمَا أَنَا بَشَرٌ يُوشِكُ أَنْ يَأْتِيَ رَسُولُ رَبِّي فَأُجِيبَ وَأَنَا تَارِكٌ فِيكُمْ ثَقَلَيْنِ أَوَّلُهُمَا كِتَابُ اللَّهِ فِيهِ الْهُدَى وَالنُّورُ فَخُذُوا بِكِتَابِ اللَّهِ وَاسْتَمْسِكُوا بِهِ . فَحَثَّ عَلَى كِتَابِ اللَّهِ وَرَغَّبَ فِيهِ ثُمَّ قَالَ وَأَهْلُ بَيْتِي أُذَكِّرُكُمُ اللَّهَ فِي أَهْلِ بَيْتِي أُذَكِّرُكُمُ اللَّهَ فِي أَهْلِ بَيْتِي أُذَكِّرُكُمُ اللَّهَ فِي أَهْلِ بَيْتِي . فَقَالَ لَهُ حُصَيْنٌ وَمَنْ أَهْلُ بَيْتِهِ يَا زَيْدُ أَلَيْسَ نِسَاؤُهُ مِنْ أَهْلِ بَيْتِهِ قَالَ نِسَاؤُهُ مِنْ أَهْلِ بَيْتِهِ وَلَكِنْ أَهْلُ بَيْتِهِ مَنْ حُرِمَ الصَّدَقَةَ بَعْدَهُ . قَالَ وَمَنْ هُمْ قَالَ هُمْ آلُ عَلِيٍّ وَآلُ عَقِيلٍ وَآلُ جَعْفَرٍ وَآلُ عَبَّاسٍ »**
+>
+> *« "Ô gens, je ne suis qu'un homme : bientôt viendra le messager de mon Seigneur et je répondrai. Je laisse parmi vous deux choses lourdes : la première est le Livre d'Allah, où sont la guidance et la lumière ; prenez le Livre d'Allah et tenez-vous-y." Il encouragea à suivre le Livre d'Allah et le fit aimer, puis il dit : "Et les gens de ma maison : je vous rappelle Allah au sujet des gens de ma maison, je vous rappelle Allah au sujet des gens de ma maison, je vous rappelle Allah au sujet des gens de ma maison." Ḥuṣayn lui dit : "Et qui sont les gens de sa maison, ô Zayd ? Ses épouses ne font-elles pas partie des gens de sa maison ?" Il dit : "Ses épouses font partie des gens de sa maison ; mais les gens de sa maison sont ceux à qui l'aumône est interdite après lui." Il dit : "Et qui sont-ils ?" Il dit : "Ce sont la famille de 'Alī, la famille de 'Aqīl, la famille de Ja'far et la famille d'al-'Abbās." »*
+>
+> — **[Muslim (2408)]**
 
 ---
 
-# Partie I : Fāṭima al-Zahrā' 🌹
+## 🌹 2. Fāṭima : « Une Part de Moi »
 
-## 📋 Carte d'Identité
+Le Prophète ﷺ disait :
 
-| Information | Détail |
-|-------------|--------|
-| **Nom** | Fāṭima bint Muḥammad |
-| **Surnoms** | al-Zahrā' (la Resplendissante), al-Batūl |
-| **Naissance** | ~5 ans avant la mission prophétique |
-| **Mère** | Khadīja bint Khuwaylid |
-| **Époux** | 'Alī ibn Abī Ṭālib |
-| **Enfants** | al-Ḥasan, al-Ḥusayn, Zaynab, Umm Kulthūm |
-| **Décès** | 6 mois après le Prophète ﷺ (11 AH) |
+> **« فَاطِمَةُ بَضْعَةٌ مِنِّي، فَمَنْ أَغْضَبَهَا أَغْضَبَنِي »**
+>
+> *« Fāṭima est une part de moi : celui qui la met en colère me met en colère. »*
+>
+> — **[Al-Bukhari (3714)]**
 
----
+Son mariage avec 'Alī fut des plus simples. 'Alī raconte :
 
-## 💔 L'Enfance Difficile
+> **« تَزَوَّجْتُ فَاطِمَةَ رضى الله عنها فَقُلْتُ يَا رَسُولَ اللَّهِ ابْنِ بِي . قَالَ أَعْطِهَا شَيْئًا . قُلْتُ مَا عِنْدِي مِنْ شَىْءٍ . قَالَ فَأَيْنَ دِرْعُكَ الْحُطَمِيَّةُ . قُلْتُ هِيَ عِنْدِي . قَالَ فَأَعْطِهَا إِيَّاهُ »**
+>
+> *« J'épousai Fāṭima, et je dis : "Ô Messager d'Allah, laisse-moi aller vivre avec elle." Il dit : "Donne-lui quelque chose." Je dis : "Je n'ai rien." Il dit : "Où est ta cotte de mailles ḥuṭamiyya ?" Je dis : "Je l'ai." Il dit : "Donne-la-lui." »*
+>
+> — **[An-Nasa'i (3375)]**
 
-Fāṭima grandit dans la **persécution**.
-
-### Les Épreuves
-
-<div class="scene-box">
-
-**📜 Scènes de son Enfance**
-
-**🗑️ LES DÉCHETS SUR SON PÈRE**
-Un jour, alors que le Prophète ﷺ priait près de la Ka'ba, les Quraysh jetèrent des intestins de chameau sur lui. La petite Fāṭima vint nettoyer son père en pleurant.
-
-**😢 LA MORT DE SA MÈRE**
-Khadīja mourut quand Fāṭima avait ~10 ans. Elle perdit sa protectrice.
-
-**🏃 L'ÉMIGRATION**
-Elle émigra à Médine avec les autres, laissant sa maison natale.
-
-</div>
-
-On l'appelait **"Umm Abīhā"** (la mère de son père) tant elle prenait soin de lui.
+Vous avez vu, dans la leçon 4, leur vie rude : les mains abîmées par la meule, et le serviteur remplacé par une invocation avant de dormir (al-Bukhārī 3705). Fāṭima vécut six mois après son père (al-Bukhārī 4240) : elle fut bien, comme il le lui avait confié, la première de sa famille à le rejoindre. Et Abū Bakr disait : *« Par Celui qui tient mon âme dans Sa main, les proches du Messager d'Allah ﷺ me sont plus chers à soutenir que mes propres proches »* (al-Bukhārī 3712).
 
 ---
 
-## 💍 Le Mariage avec 'Alī
+## 👦 3. Al-Ḥasan : le Réconciliateur
 
-### Les Prétendants Refusés
+Al-Barā' vit un jour le Prophète ﷺ porter al-Ḥasan sur ses épaules en disant : *« Ô Allah, je l'aime : aime-le »* (al-Bukhārī 3749). Et Abū Bakra l'entendit annoncer, du haut de la chaire :
 
-Plusieurs Compagnons éminents demandèrent Fāṭima en mariage :
-- Abū Bakr — refusé
-- 'Umar — refusé
+> **« سَمِعْتُ النَّبِيَّ ﷺ عَلَى الْمِنْبَرِ وَالْحَسَنُ إِلَى جَنْبِهِ، يَنْظُرُ إِلَى النَّاسِ مَرَّةً وَإِلَيْهِ مَرَّةً، وَيَقُولُ ابْنِي هَذَا سَيِّدٌ، وَلَعَلَّ اللَّهَ أَنْ يُصْلِحَ بِهِ بَيْنَ فِئَتَيْنِ مِنَ الْمُسْلِمِينَ »**
+>
+> *« J'ai entendu le Prophète ﷺ sur la chaire, al-Ḥasan à côté de lui ; il regardait tantôt les gens, tantôt lui, et disait : "Mon fils que voici est un maître, et peut-être Allah réconciliera-t-Il par lui deux groupes de musulmans." »*
+>
+> — **[Al-Bukhari (3746)]**
 
-Le Prophète ﷺ leur répondit : « إِنَّهَا صَغِيرَةٌ » — « Elle est jeune. » [an-Nasā'ī 3221]
+Des années plus tard, la prophétie se réalisa. Al-Ḥasan avait face à lui l'armée de Mu'āwiya ; celui-ci lui envoya deux émissaires pour proposer la paix. Al-Ḥasan al-Baṣrī rapporte la réponse d'al-Ḥasan ibn 'Alī :
 
-### 'Alī se Présente
-
-'Alī, timide et pauvre, hésitait.
-
-Quand il vint finalement, le Prophète ﷺ sourit :
-
-> « Je t'ai gardé une perle. »
-
-### La Dot Modeste
-
-'Alī n'avait que son **armure**. Il la vendit pour 400 à 500 dirhams selon les récits.
-
-Le Prophète ﷺ acheta avec cela :
-- Un lit simple
-- Un oreiller de fibres de palmier
-- Une outre en peau
-- Quelques ustensiles
-
-C'était **tout** ce qu'ils possédaient.
+> **« فَقَالَ لَهُمَا الْحَسَنُ بْنُ عَلِيٍّ إِنَّا بَنُو عَبْدِ الْمُطَّلِبِ، قَدْ أَصَبْنَا مِنْ هَذَا الْمَالِ، وَإِنَّ هَذِهِ الأُمَّةَ قَدْ عَاثَتْ فِي دِمَائِهَا. قَالاَ فَإِنَّهُ يَعْرِضُ عَلَيْكَ كَذَا وَكَذَا وَيَطْلُبُ إِلَيْكَ وَيَسْأَلُكَ. قَالَ فَمَنْ لِي بِهَذَا قَالاَ نَحْنُ لَكَ بِهِ. فَمَا سَأَلَهُمَا شَيْئًا إِلاَّ قَالاَ نَحْنُ لَكَ بِهِ. فَصَالَحَهُ »**
+>
+> *« Al-Ḥasan ibn 'Alī leur dit : "Nous sommes les fils de 'Abd al-Muṭṭalib ; nous avons obtenu de ces biens, et cette communauté a fait couler son propre sang." Ils dirent : "Il te propose ceci et cela, il te le demande et t'en prie." Il dit : "Qui m'en est garant ?" Ils dirent : "Nous t'en sommes garants." Et il ne leur demanda rien sans qu'ils disent : "Nous t'en sommes garants." Alors il fit la paix avec lui. »*
+>
+> — **[Al-Bukhari (2704)]**
 
 ---
 
-## 🏠 La Vie Simple
+## 🩸 4. Al-Ḥusayn : le Petit-Fils Tué
 
-### Le Travail Quotidien
+Le Prophète ﷺ disait de ses deux petits-fils :
 
-Fāṭima faisait **tout** elle-même :
-- Moudre le grain (ses mains en portaient les traces)
-- Porter l'eau
-- Balayer
-- Cuisiner
+> **« الْحَسَنُ وَالْحُسَيْنُ سَيِّدَا شَبَابِ أَهْلِ الْجَنَّةِ »**
+>
+> *« Al-Ḥasan et al-Ḥusayn sont les maîtres des jeunes gens du Paradis. »*
+>
+> — **[At-Tirmidhi (3768)]**
 
-Un jour, elle demanda à son père une servante.
+Al-Ḥusayn fut tué. Anas ibn Mālik était présent quand on apporta sa tête au gouverneur 'Ubayd Allāh ibn Ziyād, qui se mit à la tapoter et fit une remarque sur sa beauté ; Anas dit : *« Il était celui qui ressemblait le plus au Messager d'Allah ﷺ »* (al-Bukhārī 3748). Plus tard, un homme d'Irak vint demander à Ibn 'Umar si le pèlerin en état de sacralisation pouvait tuer une mouche :
 
-Le Prophète ﷺ lui enseigna plutôt le **tasbīḥ** :
-
-> **« Dis 33 fois Subḥān Allāh, 33 fois al-Ḥamdu lillāh, 34 fois Allāhu Akbar. C'est meilleur pour toi qu'une servante. »**
-
----
-
-## 🌟 Sa Place Auprès du Prophète ﷺ
-
-### L'Accueil Spécial
-
-Quand Fāṭima entrait chez le Prophète ﷺ :
-
-> Il **se levait**, l'embrassait sur le front, et la faisait asseoir **à sa place**.
-
-### La Ressemblance
-
-'Ā'isha dit :
-
-> « Je n'ai vu personne ressembler plus au Prophète ﷺ dans sa façon de parler et de s'asseoir que Fāṭima. »
-
-### Le Dernier Secret
-
-<div class="scene-box">
-
-**💔 LES MURMURES D'ADIEU**
-
-*Le Prophète ﷺ, sur son lit de mort, appelle sa fille bien-aimée Fāṭima...*
-
-*Il lui murmure quelque chose à l'oreille.*
-
-*Elle pleure.*
-
-*Il lui murmure autre chose.*
-
-*Elle rit.*
+> **« فَقَالَ أَهْلُ الْعِرَاقِ يَسْأَلُونَ عَنِ الذُّبَابِ وَقَدْ قَتَلُوا ابْنَ ابْنَةِ رَسُولِ اللَّهِ ﷺ، وَقَالَ النَّبِيُّ ﷺ هُمَا رَيْحَانَتَاىَ مِنَ الدُّنْيَا »**
+>
+> *« Il dit : "Les gens d'Irak demandent au sujet des mouches, alors qu'ils ont tué le fils de la fille du Messager d'Allah ﷺ ! Et le Prophète ﷺ a dit : Ce sont mes deux basilics de ce monde." »*
+>
+> — **[Al-Bukhari (3753)]**
 
 ---
 
-*Après sa mort, 'Ā'isha lui demanda ce qu'il avait dit :*
+## 📚 Ce que Cette Leçon Nous Apprend
 
-**🟢 Premier murmure :** « Je vais mourir de cette maladie. » → *Elle pleura.*
-
-**🟢 Second murmure :** « Tu seras la première de ma famille à me rejoindre, et tu seras la maîtresse des femmes du Paradis. » → *Elle rit.*
-
-</div>
-
----
-
-## 🌙 Sa Mort
-
-### Les Six Mois
-
-Fāṭima ne se remit **jamais** de la mort de son père.
-
-Elle resta six mois dans le deuil.
-
-### La Demande Finale
-
-Elle demanda à être enterrée **de nuit**, pour éviter les regards.
-
-'Alī respecta son vœu.
-
-Le Prophète ﷺ avait dit vrai : elle fut **la première** de sa famille à le rejoindre.
+| Leçon | Le texte |
+|-------|----------|
+| 🤫 **Garder un secret** | *« Je ne vais pas divulguer le secret du Messager d'Allah ﷺ »* (al-Bukhārī 3624) |
+| 📖 **Le Livre d'abord, et les gens de sa maison** | *« Je vous rappelle Allah au sujet des gens de ma maison »* (Muslim 2408) |
+| 💍 **La simplicité du mariage** | *« Donne-la-lui »* : une cotte de mailles pour toute dot (an-Nasā'ī 3375) |
+| 🕊️ **Préférer la paix au pouvoir** | Al-Ḥasan : *« Cette communauté a fait couler son propre sang »* (al-Bukhārī 2704) |
+| ⚖️ **Ne pas s'inquiéter du détail en oubliant le grave** | La mouche et le sang d'al-Ḥusayn (al-Bukhārī 3753) |
 
 ---
 
-# Partie II : Al-Ḥasan et Al-Ḥusayn 👦👦
+## 💭 Réflexion
 
-## 📋 Les Deux Maîtres
-
-| Information | Al-Ḥasan | Al-Ḥusayn |
-|-------------|----------|-----------|
-| **Naissance** | 3 AH | 4 AH |
-| **Signification** | Le beau | Le très beau |
-| **Caractère** | Conciliant, généreux | Ferme, courageux |
-| **Décès** | 49 AH (empoisonné) | 61 AH (Karbala) |
+Al-Ḥasan avait une armée et le droit pour lui, et il a choisi d'arrêter le sang. Et vous, dans une dispute où vous avez raison, êtes-vous capable de renoncer pour préserver l'union ?
 
 ---
 
-## 💕 L'Amour du Prophète ﷺ
-
-### Les Scènes Tendres
-
-<div class="scene-box">
-
-**💕 Le Prophète ﷺ et ses Petits-Fils**
-
-**🙇 LA PROSTERNATION**
-Le Prophète ﷺ était en sajda. Al-Ḥasan monta sur son dos. Il prolongea sa prosternation jusqu'à ce que l'enfant descende de lui-même.
-
-**👃 LE PARFUM**
-Il embrassait al-Ḥasan et al-Ḥusayn et disait : « Ils sont mon parfum dans ce monde. »
-
-**🎤 LE MINBAR**
-Pendant un sermon, al-Ḥusayn trébucha. Le Prophète ﷺ interrompit son discours pour le porter.
-
-</div>
-
-### Le Hadith Central
-
-> **« الحَسَنُ وَالحُسَيْنُ سَيِّدَا شَبَابِ أَهْلِ الجَنَّةِ »**
-> *"Al-Ḥasan et al-Ḥusayn sont les maîtres de la jeunesse du Paradis."*
-
----
-
-## 📜 Al-Ḥasan : Le Réconciliateur
-
-### Le Califat et l'Abdication
-
-Après l'assassinat de 'Alī (40 AH), al-Ḥasan devint calife.
-
-Il avait une grande armée face à Mu'āwiya.
-
-Mais il vit que la guerre **détruirait** la Oumma.
-
-### La Décision
-
-Il **abdiqua** en faveur de Mu'āwiya, à des conditions.
-
-Le Prophète ﷺ avait prédit :
-
-> **« إِنَّ ابْنِي هَذَا سَيِّدٌ، وَلَعَلَّ اللَّهَ أَنْ يُصْلِحَ بِهِ بَيْنَ فِئَتَيْنِ عَظِيمَتَيْنِ مِنَ الْمُسْلِمِينَ »**
-> *"Ce fils à moi est un maître, et peut-être qu'Allah réconciliera par lui deux grands groupes de musulmans."*
-
-L'année de l'abdication fut appelée **'Ām al-Jamā'a** (l'Année de l'Unité).
-
----
-
-## 💔 Al-Ḥusayn : Le Martyr de Karbala
-
-### Le Contexte
-
-Après la mort de Mu'āwiya, son fils Yazīd prit le pouvoir.
-
-Les gens de Kūfa appelèrent al-Ḥusayn : « Viens ! Nous te soutiendrons ! »
-
-### Le Voyage Fatal
-
-Al-Ḥusayn partit avec ~70 personnes de sa famille.
-
-Mais à Karbala, l'armée de Yazīd (des milliers) les encercla.
-
-Les Kūfīs l'avaient **abandonné**.
-
-### Le 10 Muḥarram 61 AH
-
-Al-Ḥusayn et ses compagnons furent tués.
-
-Sa tête fut envoyée à Yazīd.
-
-Cette tragédie reste **une blessure** dans l'histoire islamique.
-
----
-
-## 💎 Leçons à Retenir
-
-### 1. Aimer Ahl al-Bayt : C'est la Religion
-
-Aimer la famille du Prophète ﷺ **fait partie de l'Islam** — sans excès ni négligence.
-
-Le Prophète ﷺ : **« Fāṭima est un morceau de moi. Quiconque lui nuit m'a nui. »**
-
-### 2. La Simplicité Malgré le Rang
-
-La fille du Prophète ﷺ vivait plus simplement que beaucoup de musulmans ordinaires :
-- Elle broyait le grain de ses mains
-- Elle portait l'eau elle-même
-- Elle n'eut pas de servante pendant des années
-
-**La lignée ne dispense pas du travail.**
-
-### 3. Al-Ḥasan : L'Unité Avant l'Ego
-
-Il renonça au califat en faveur de Mu'āwiya. Pourquoi ?
-
-> « Pour unir la Oumma de Muḥammad ﷺ. »
-
-Le Prophète ﷺ l'appela **« Sayyid »** — parce qu'il sut quand céder pour l'intérêt général.
-
-### 4. Al-Ḥusayn : La Fermeté sur les Principes
-
-Il refusa de prêter allégeance à Yazīd — sachant le danger.
-
-Il ne dit pas : « Je prête allégeance pour sauver ma peau. » Il dit : **« Je ne donne pas ma main comme le fait le soumis. »**
-
-Le principe est plus précieux que la vie.
-
----
-
-## ⚖️ L'Équilibre
-
-L'Islam sunnite enseigne :
-
-1. **Aimer** Ahl al-Bayt sincèrement
-2. **Ne pas** les diviniser ou leur attribuer l'infaillibilité
-3. **Aimer aussi** les Compagnons, y compris Abū Bakr et 'Umar
-4. **Ne pas** utiliser Ahl al-Bayt pour diviser la Oumma
-
----
-
-## 📊 Résumé
-
-| Membre | Titre | Héritage |
-|--------|-------|----------|
-| **Fāṭima** | Sayyida Nisā' al-'Ālamīn | La patience et la dévotion |
-| **Al-Ḥasan** | Sayyid | La réconciliation |
-| **Al-Ḥusayn** | Sayyid al-Shuhadā' | Le sacrifice pour les principes |
-
----
-
-## 📚 Sources
+## 📚 Sources et Références
 
 | Ouvrage | Auteur |
 |---------|--------|
-| *Ṣaḥīḥ al-Bukhārī* | al-Bukhārī |
-| *Ṣaḥīḥ Muslim* | Muslim |
-| *Siyar A'lām al-Nubalā'* | al-Dhahabī |
-| *al-Bidāya wa al-Nihāya* | Ibn Kathīr |
+| **Sahih Al-Bukhari** — n° 2704, 3624, 3705, 3712, 3714, 3746, 3748, 3749, 3753 et 4240 | Imam Al-Bukhari |
+| **Sahih Muslim** — n° 2408 et 2424 | Imam Muslim |
+| **Sunan An-Nasa'i** — n° 3375 | Imam An-Nasa'i |
+| **Jami' At-Tirmidhi** — n° 3768 | Imam At-Tirmidhi |
+
+> 💡 **D'où viennent ces paroles ?** Chaque récit de cette leçon vient du Coran ou des recueils de hadiths, avec son numéro. Nous avons retiré ce qui ne vient que des livres de Sîra et d'histoire, sans chaîne authentique : les épreuves de l'enfance de Fāṭima, la vente de la cotte de mailles et son prix, les dialogues de la demande en mariage, sa dernière volonté, les dates, l'empoisonnement d'al-Ḥasan, et le récit détaillé de Karbalā' (le voyage, le 10 Muḥarram, les nombres de combattants). Selon le récit d'Anas (al-Bukhārī 3748), la tête d'al-Ḥusayn fut apportée au gouverneur 'Ubayd Allāh ibn Ziyād ; nous n'avons pas repris les autres récits. Aimer Ahl al-Bayt fait partie de la religion, sans exagération : le Prophète ﷺ a recommandé le Livre d'Allah d'abord, puis les gens de sa maison, et ses Compagnons, Abū Bakr en tête, les aimaient. Pour aller plus loin, étudiez la vie des Compagnons auprès d'un maître : rapprochez-vous des savants et des enseignants de confiance de votre ville, et posez-leur vos questions. ﴿ Demandez donc aux gens du rappel si vous ne savez pas ﴾ [An-Nahl : 43]
 
 ---
 
-**Et Allah est plus Savant**
-
-**رَبِّ زِدْنِي عِلْمًا**
-`;
+**والله أعلم**
+`

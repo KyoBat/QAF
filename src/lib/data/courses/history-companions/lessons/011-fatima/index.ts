@@ -18,9 +18,9 @@ export const lesson011 = {
     en: 'Fāṭima and Ahl al-Bayt — The Prophet\'s Family'
   },
   description: {
-    fr: 'La fille bien-aimée du Prophète ﷺ, al-Ḥasan le réconciliateur, al-Ḥusayn le martyr de Karbala.',
-    ar: 'ابنة النبي ﷺ الحبيبة، الحسن المصالح، الحسين شهيد كربلاء.',
-    en: 'The beloved daughter of the Prophet ﷺ, al-Ḥasan the reconciler, al-Ḥusayn the martyr of Karbala.'
+    fr: 'La fille bien-aimée du Prophète ﷺ, al-Ḥasan le réconciliateur, et al-Ḥusayn, le petit-fils qui fut tué.',
+    ar: 'ابنة النبي ﷺ الحبيبة، والحسن المصلح، والحسين السبط المقتول.',
+    en: 'The beloved daughter of the Prophet ﷺ, al-Ḥasan the reconciler, and al-Ḥusayn, the grandson who was killed.'
   },
   content: {
     fr: contentFr,
