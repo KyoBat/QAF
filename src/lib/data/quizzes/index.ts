@@ -58,6 +58,8 @@ export { quizTajweed };
 // Quizzes - Hadith Sciences
 import quizHadithSciences from './hadith/quiz-hadith-sciences';
 export { quizHadithSciences };
+import quizHadithsEssentiels from './hadith/quiz-hadiths-essentiels';
+export { quizHadithsEssentiels };
 
 // Quizzes - Placement (Évaluation de niveau)
 import { quizPlacement, allPlacementQuestions } from './placement/quiz-placement';
@@ -101,6 +103,7 @@ const allQuizzes: Quiz[] = [
   quizTajweed,
   // Hadith
   quizHadithSciences,
+  quizHadithsEssentiels,
   // Placement
   quizPlacement,
 ];
