@@ -18,9 +18,9 @@ export const lesson001 = {
     en: 'Abū Bakr al-Ṣiddīq — The Truthful'
   },
   description: {
-    fr: 'Le premier à croire, le Compagnon de la Grotte, celui qui a tout donné pour l\'Islam.',
-    ar: 'أول من آمن، صاحب الغار، الذي أعطى كل شيء للإسلام.',
-    en: 'The first to believe, the Companion of the Cave, the one who gave everything for Islam.'
+    fr: 'Celui qui a dit « Il dit vrai » quand les autres disaient « Tu mens », le compagnon de la grotte, le premier calife.',
+    ar: 'الذي قال « صدق » حين قال الناس « كذبت »، صاحب الغار، والخليفة الأول.',
+    en: 'The one who said "He speaks the truth" when others said "You are lying", the companion of the cave, the first caliph.'
   },
   content: {
     fr: frContent,
