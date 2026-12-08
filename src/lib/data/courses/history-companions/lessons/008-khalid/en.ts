@@ -1,381 +1,136 @@
 /**
- * Islamic History - Lesson 8: The Sword of Allah — Khālid ibn al-Walīd
- * L'Épée d'Allah — Khālid ibn al-Walīd
+ * The Illustrious Companions — Lesson 008: Khālid ibn al-Walīd
+ * English version: an authentic scene, accounts from the authentic collections with their numbers
  */
 
-export const content = `# ⚔️ THE SWORD OF ALLAH — Khālid ibn al-Walīd
+export const content = `# ⚔️ Khālid ibn al-Walīd: "A Sword Among the Swords of Allah"
 
-> **"O Allah, I dissociate myself from what Khālid has done."**
+> Medina. The army has gone far to the north, to Mu'ta, on the borders of Syria. No messenger has come back yet. The Prophet ﷺ stands up before the people. Anas recounts. (al-Bukhārī 4262)
+
+> **« نَعَى زَيْدًا وَجَعْفَرًا وَابْنَ رَوَاحَةَ لِلنَّاسِ، قَبْلَ أَنْ يَأْتِيَهُمْ خَبَرُهُمْ فَقَالَ أَخَذَ الرَّايَةَ زَيْدٌ فَأُصِيبَ، ثُمَّ أَخَذَ جَعْفَرٌ فَأُصِيبَ، ثُمَّ أَخَذَ ابْنُ رَوَاحَةَ فَأُصِيبَ ـ وَعَيْنَاهُ تَذْرِفَانِ ـ حَتَّى أَخَذَ الرَّايَةَ سَيْفٌ مِنْ سُيُوفِ اللَّهِ حَتَّى فَتَحَ اللَّهُ عَلَيْهِمْ »**
 >
-> — **The Prophet ﷺ** [al-Bukhārī]
+> *"He announced to the people the deaths of Zayd, Ja'far and Ibn Rawāḥa before the news reached them. He said: 'Zayd took the banner, and he was struck down; then Ja'far took it, and he was struck down; then Ibn Rawāḥa took it, and he was struck down', and his eyes were shedding tears, 'until the banner was taken by a sword among the swords of Allah, and Allah granted them the outcome.'"*
 >
-> Yet he kept him as commander. That's Khālid.
+> — **[Al-Bukhari (4262)]**
+
+Three commanders fallen, an army in danger, and a man who takes up the banner. A few years earlier, this same man was leading the cavalry of Quraysh against the Muslims.
 
 ---
 
-## 📖 Introduction
+## 📋 Who Was Khālid?
 
-He is **the greatest general** in Islamic history—and perhaps in world military history.
-
-He fought **against** Islam at Uhud, then fought **for** Islam from his conversion until his death.
-
-He **never lost a single battle**.
-
-Not under Quraysh. Not under the Prophet ﷺ. Not under Abū Bakr. Not under 'Umar.
-
-This is the story of **Khālid ibn al-Walīd**, the Sword of Allah.
+| Information | What the texts say |
+|-------------|--------------------|
+| **His nickname** | *"The one called the sword of Allah"* (al-Bukhārī 5391) |
+| **His family** | Nephew of Maymūna, the wife of the Prophet ﷺ, and cousin of Ibn 'Abbās (al-Bukhārī 5391) |
+| **Before Islam** | Leading a cavalry of Quraysh against the Prophet ﷺ (al-Bukhārī 2731) |
+| **At Mu'ta** | Nine swords broken in his hand (al-Bukhārī 4265) |
+| **His wealth** | His armour and equipment dedicated to the path of Allah (al-Bukhārī 1468) |
 
 ---
 
-# Part I: The Warrior of Quraysh 🗡️
+## 🐎 1. In the Opposite Camp
 
-## 📋 Identity Card
+In the year of Ḥudaybiyya, the Prophet ﷺ was marching towards Mecca for the 'umra. On the way, he warned his Companions:
 
-| Information | Details |
-|-------------|---------|
-| **Name** | Khālid ibn al-Walīd ibn al-Mughīra |
-| **Clan** | Banū Makhzūm (Quraysh aristocracy) |
-| **Father** | al-Walīd ibn al-Mughīra, chief of Makhzūm |
-| **Initial Role** | Commander of Quraysh cavalry |
-| **Conversion** | 8 AH, just before the conquest of Mecca |
-| **Death** | 21 AH, Homs (Syria) |
+> **« إِنَّ خَالِدَ بْنَ الْوَلِيدِ بِالْغَمِيمِ فِي خَيْلٍ لِقُرَيْشٍ طَلِيعَةً فَخُذُوا ذَاتَ الْيَمِينِ »**
+>
+> *"Khālid ibn al-Walīd is at al-Ghamīm, with a cavalry of Quraysh as a vanguard: take the right-hand path."*
+>
+> — **[Al-Bukhari (2731)]**
 
----
-
-## ⚔️ Against Islam
-
-### Uhud: The Defeat of the Muslims
-
-At the Battle of Uhud (3 AH), the Muslims had the advantage.
-
-The Prophet ﷺ had stationed **50 archers** on Mount 'Aynān with the order:
-
-> "Do not move, whether we win or lose!"
-
-When the Muslims appeared victorious, **40 archers** left their posts to collect spoils.
-
-Khālid, commander of the Quraysh cavalry, saw the opening.
-
-He circled around the mountain and **charged from behind**.
-
-<div class="scene-box">
-
-**⚔️ Battle of Uhud — Khālid's Maneuver**
-
-| Phase | What Happened |
-|-------|---------------|
-| **1. Position** | 50 archers on Mount 'Aynān 🏝️ |
-| **2. Order** | "Do not move, win or lose!" |
-| **3. Error** | 40 archers leave for spoils 💰 |
-| **4. Breach** | Only 10 archers remain ⚠️ |
-| **5. Genius** | Khālid sees the opportunity 👁️ |
-| **6. Maneuver** | Circles around with cavalry 🐎 |
-| **7. Attack** | Strikes Muslim army from behind ⚔️ |
-
-**😢 Result:**
-- Muslim defeat
-- 70 Companions martyred
-- The Prophet ﷺ injured
-
-</div>
-
-The battle was lost due to disobedience—and Khālid's military genius.
+The Prophet ﷺ avoided the fight and took another route. The authentic reports do not tell of Khālid's conversion; but some time later, we find him in the Muslim army, and it is to him that the banner of Mu'ta passes.
 
 ---
 
-## 🤔 The Conversion
+## ⚔️ 2. Mu'ta: Nine Broken Swords
 
-After the Treaty of Ḥudaybiyya, the Prophet ﷺ sent a message:
+Qays ibn Abī Ḥāzim heard him tell of that day himself:
 
-> **"Someone like Khālid, if he put his intelligence in service of Islam..."**
+> **« لَقَدِ انْقَطَعَتْ فِي يَدِي يَوْمَ مُوتَةَ تِسْعَةُ أَسْيَافٍ، فَمَا بَقِيَ فِي يَدِي إِلاَّ صَفِيحَةٌ يَمَانِيَةٌ »**
+>
+> *"On the day of Mu'ta, nine swords broke in my hand, and nothing remained in my hand but a broad Yemeni blade."*
+>
+> — **[Al-Bukhari (4265)]**
 
-These words reached Khālid. He reflected.
-
-He saw Islam growing, Quraysh weakening.
-
-But more than that, he felt **the truth**.
-
-### The Journey
-
-He departed for Medina with 'Amr ibn al-'Āṣ (another future general) and 'Uthmān ibn Ṭalḥa.
-
-<div class="scene-box">
-
-**🌙 THE SWORD'S CONVERSION**
-
-*Khālid ibn al-Walīd arrives in Medina with his travel companions...*
-
-*The Prophet ﷺ welcomes them with a smile:*
-
-**🟢 The Prophet ﷺ:** **"Mecca has given us its liver."** *(its best men)*
-
-*Khālid pronounces the shahāda, then humbly asks:*
-
-**🔵 Khālid:** "O Messenger of Allah, ask Allah to forgive my past hostility."
-
-**🟢 The Prophet ﷺ:** **"Islam erases what came before."**
-
-</div>
+At the conquest of Mecca, the Prophet ﷺ entrusted him with one of the two flanks of the army, the other being under az-Zubayr (Muslim 1780). The former leader of Quraysh's cavalry entered Mecca on the other side.
 
 ---
 
-# Part II: The Drawn Sword ⚔️
+## ⚠️ 3. "O Allah, I Disavow Before You What Khālid Has Done"
 
-## 🏆 Mu'ta: The Nickname
+A great Companion can make mistakes, and the Prophet ﷺ did not cover up the error. 'Abd Allāh ibn 'Umar, who was on the expedition, recounts:
 
-Three months after his conversion, Khālid participated in the **Battle of Mu'ta** (8 AH).
-
-A Muslim army of **3,000** men faced a Byzantine army of **200,000**.
-
-### The Catastrophe
-
-The three designated commanders were killed successively:
-
-1. **Zayd ibn Ḥāritha** — killed
-2. **Ja'far ibn Abī Ṭālib** — killed ('Alī's brother)
-3. **'Abd Allāh ibn Rawāḥa** — killed
-
-The army was leaderless, facing a force 70 times their size.
-
-### Khālid's Miracle
-
-Khālid took command without being appointed.
-
-In **one night**, he reorganized the army:
-
-<div class="scene-box">
-
-**🧠 Khālid's Strategy at Mu'ta**
-
-**🌙 Night:**
-- Exchange positions (right wing ↔ left wing)
-- Send a detachment to make noise from behind
-
-**🌅 Dawn:**
-- The Byzantines see "new" fresh troops
-- They hear reinforcements arriving from behind
-- They think it's a TRAP...
-
-**📊 Result:**
-
-| Army | Size |
-|------|------|
-| Muslims | 3,000 |
-| Byzantines | 200,000 |
-| **Survivors** | **3,000 ✓** |
-
-*The Byzantines hesitate, Khālid organizes an orderly retreat!*
-
-</div>
-
-Khālid broke **9 swords** that day. ⚔️
-
-<div class="scene-box">
-
-**⚔️ THE SWORD OF ALLAH**
-
-*The survivors of Mu'ta return to Medina. Some jeer at them:*
-
-**🔴 Some Medinans:** "Deserters!"
-
-*According to a report by Ibn Isḥāq (weak chain), the Prophet ﷺ defended them: "They are kurrār (those who return to fight), not furrār (deserters)."*
-
-*But it was during the battle itself, while announcing it to the people of Medina, that the Prophet ﷺ had given Khālid his nickname:*
-
-**🟢 The Prophet ﷺ:** **"…حَتَّى أَخَذَ الرَّايَةَ سَيْفٌ مِنْ سُيُوفِ اللَّهِ"** — *"…until the banner was taken by a sword among the swords of Allah"* [al-Bukhārī 4262]
-
-</div>
+> **« بَعَثَ النَّبِيُّ ﷺ خَالِدَ بْنَ الْوَلِيدِ إِلَى بَنِي جَذِيمَةَ، فَدَعَاهُمْ إِلَى الإِسْلاَمِ فَلَمْ يُحْسِنُوا أَنْ يَقُولُوا أَسْلَمْنَا. فَجَعَلُوا يَقُولُونَ صَبَأْنَا، صَبَأْنَا. فَجَعَلَ خَالِدٌ يَقْتُلُ مِنْهُمْ وَيَأْسِرُ، وَدَفَعَ إِلَى كُلِّ رَجُلٍ مِنَّا أَسِيرَهُ، حَتَّى إِذَا كَانَ يَوْمٌ أَمَرَ خَالِدٌ أَنْ يَقْتُلَ كُلُّ رَجُلٍ مِنَّا أَسِيرَهُ فَقُلْتُ وَاللَّهِ لاَ أَقْتُلُ أَسِيرِي، وَلاَ يَقْتُلُ رَجُلٌ مِنْ أَصْحَابِي أَسِيرَهُ، حَتَّى قَدِمْنَا عَلَى النَّبِيِّ ﷺ فَذَكَرْنَاهُ، فَرَفَعَ النَّبِيُّ ﷺ يَدَهُ فَقَالَ اللَّهُمَّ إِنِّي أَبْرَأُ إِلَيْكَ مِمَّا صَنَعَ خَالِدٌ . مَرَّتَيْنِ »**
+>
+> *"The Prophet ﷺ sent Khālid ibn al-Walīd to the Banū Jadhīma. He called them to Islam, and they did not know how to say: 'We have become Muslims'; they began saying: 'We have changed religion, we have changed religion.' Khālid began killing some of them and taking others prisoner, and he handed each of us his prisoner. Then one day, Khālid ordered each of us to kill his prisoner. I said: 'By Allah, I will not kill my prisoner, and none of my companions will kill his.' When we came to the Prophet ﷺ, we told him about it. The Prophet ﷺ raised his hand and said: 'O Allah, I disavow before You what Khālid has done', twice."*
+>
+> — **[Al-Bukhari (4339)]**
 
 ---
 
-## 📊 Conquests Under Abū Bakr
+## 🤝 4. "Do Not Insult Any of My Companions"
 
-After the Prophet's ﷺ death, Abū Bakr charged Khālid with two missions:
+Another time, Khālid quarrelled with 'Abd ar-Raḥmān ibn 'Awf, one of the very first Muslims. Abū Sa'īd al-Khudrī recounts:
 
-### 1. The Wars of Apostasy (Riddah)
+> **« كَانَ بَيْنَ خَالِدِ بْنِ الْوَلِيدِ وَبَيْنَ عَبْدِ الرَّحْمَنِ بْنِ عَوْفٍ شَىْءٌ فَسَبَّهُ خَالِدٌ فَقَالَ رَسُولُ اللَّهِ ﷺ لاَ تَسُبُّوا أَحَدًا مِنْ أَصْحَابِي فَإِنَّ أَحَدَكُمْ لَوْ أَنْفَقَ مِثْلَ أُحُدٍ ذَهَبًا مَا أَدْرَكَ مُدَّ أَحَدِهِمْ وَلاَ نَصِيفَهُ »**
+>
+> *"There was something between Khālid ibn al-Walīd and 'Abd ar-Raḥmān ibn 'Awf, and Khālid insulted him. The Messenger of Allah ﷺ said: 'Do not insult any of my Companions. If one of you spent the equivalent of Mount Uḥud in gold, he would not reach a handful of one of them, nor even half of it.'"*
+>
+> — **[Muslim (2541)]**
 
-Several tribes had left Islam.
-
-Khālid subdued them one by one with **terrifying efficiency**.
-
-The Battle of Yamāma against Musaylama the false prophet was particularly bloody—but Khālid triumphed.
-
-### 2. The Conquest of Iraq
-
-Khālid conquered Persian Mesopotamia in legendary battles:
-
-| Battle | Date | Opponent | Result |
-|--------|------|----------|--------|
-| Chains | 12 AH | Persians | Victory |
-| Ullays | 12 AH | Persians | Victory |
-| Walaja | 12 AH | Persians | Victory |
-| Ḥīra | 12 AH | Persians | Victory |
+Khālid was a hero; but those who had believed in the years of weakness kept a rank that no feat could catch up with.
 
 ---
 
-## 🏜️ The Desert March
+## 🛡️ 5. "You Are Wronging Khālid"
 
-In 13 AH, Abū Bakr needed Khālid **in Syria** against the Byzantines.
+When Khālid was accused of refusing to pay the charity, the Prophet ﷺ took his side:
 
-Problem: Khālid was **in Iraq**, weeks of marching away.
+> **« وَأَمَّا خَالِدٌ فَإِنَّكُمْ تَظْلِمُونَ خَالِدًا، قَدِ احْتَبَسَ أَدْرَاعَهُ وَأَعْتُدَهُ فِي سَبِيلِ اللَّهِ »**
+>
+> *"As for Khālid, you are wronging Khālid: he has dedicated his armour and his equipment to the path of Allah."*
+>
+> — **[Al-Bukhari (1468)]**
 
-### The Impossible
+And we keep from him a very simple scene. At the house of his aunt Maymūna, a roasted lizard was served to the Prophet ﷺ. He withdrew his hand; Khālid recounts:
 
-Khālid decided to cross the **Syrian Desert**—a route deemed impossible.
-
-<div class="scene-box">
-
-**🏔️ The Desert March (18 days, ~800 km)**
-
-**📍 Route:** Iraq → Desert → Syria
-
-| Challenge | Solution |
-|-----------|----------|
-| 800 km of desert | Forced march |
-| 18 days without water | Camels as living "tanks" 🐫 |
-| Enemy alerted | SURPRISE arrival behind lines |
-
-*Ḥīra →→→ 🏔️ →→→ Damascus*
-
-</div>
-
-The Byzantines didn't see him coming. Literally.
+> **« فَقَالَ خَالِدُ بْنُ الْوَلِيدِ أَحَرَامٌ الضَّبُّ يَا رَسُولَ اللَّهِ قَالَ لاَ وَلَكِنْ لَمْ يَكُنْ بِأَرْضِ قَوْمِي فَأَجِدُنِي أَعَافُهُ . قَالَ خَالِدٌ فَاجْتَرَرْتُهُ فَأَكَلْتُهُ وَرَسُولُ اللَّهِ ﷺ يَنْظُرُ إِلَىَّ »**
+>
+> *"Khālid ibn al-Walīd said: 'Is the lizard forbidden, O Messenger of Allah?' He said: 'No, but it was not found in the land of my people, and I find that I have no taste for it.' Khālid said: I pulled it towards me and ate it, while the Messenger of Allah ﷺ was looking at me."*
+>
+> — **[Al-Bukhari (5391)]**
 
 ---
 
-## 🏆 Yarmouk: The Masterpiece
+## 📚 What This Lesson Teaches Us
 
-The **Battle of Yarmouk** (15 AH) is considered one of history's most decisive battles.
-
-| Army | Size |
-|------|------|
-| Muslims | ~30,000 |
-| Byzantines | ~100,000+ |
-
-### Tactical Genius
-
-<div class="scene-box">
-
-**⚔️ Battle of Yarmouk**
-
-| Army | Size |
-|------|------|
-| Muslims | ~30,000 |
-| Byzantines | ~100,000+ |
-
-**🧠 Tactic:**
-- Lure the Byzantines toward the ravines
-- Massive counter-attack
-- The ravines prevent any Byzantine retreat
-
-**📊 Result:**
-- In **6 days**, the Byzantine army was annihilated
-- The Empire lost Syria, Palestine, and Egypt
-
-</div>
-
-**One man** had changed the map of the world.
+| Lesson | The text |
+|--------|----------|
+| 🔄 **Yesterday's opponent can be tomorrow's sword** | From the cavalry of Quraysh to the banner of Mu'ta (al-Bukhārī 2731, 4262) |
+| ⚔️ **Not letting go of the banner** | *"Nine swords broke in my hand"* (al-Bukhārī 4265) |
+| ⚠️ **Disavowing a mistake, even a hero's** | *"I disavow before You what Khālid has done"* (al-Bukhārī 4339) |
+| 🤝 **Respecting the first ones** | *"Do not insult any of my Companions"* (Muslim 2541) |
+| 🛡️ **Defending an accused brother** | *"You are wronging Khālid"* (al-Bukhārī 1468) |
 
 ---
 
-# Part III: Disgrace and Death 💔
+## 💭 Reflection
 
-## 😢 Dismissed by 'Umar
-
-In the middle of the Battle of Yarmouk, 'Umar became caliph (Abū Bakr had just died).
-
-His first decision: **dismiss Khālid**.
-
-Why? Several reasons:
-
-1. **Excesses** — Khālid had sometimes exceeded orders
-2. **Popularity** — 'Umar feared people would attribute victories to Khālid, not Allah
-3. **Pride** — Khālid had a certain ego
-
-Khālid accepted without protest:
-
-> "I hear and obey the Commander of the Believers."
-
-He then served as an **ordinary soldier** under Abū 'Ubayda.
+The Prophet ﷺ defended Khālid when he was wrongly accused, and disavowed what he did when he made a mistake. And you, can you do both with those you admire: defend them against injustice, without justifying their mistakes?
 
 ---
 
-## 🌙 Death in His Bed
+## 📚 Sources and References
 
-Khālid died in Homs in 21 AH—**in his bed**.
-
-<div class="scene-box">
-
-**💔 THE LION'S LAST WORDS**
-
-*Khālid ibn al-Walīd, on his deathbed in Homs, looks at his body scarred by battles...*
-
-**🔵 Khālid:** "I have fought in a hundred battles or so. There is not a spot on my body the size of a hand without a scar from a sword or spear. And here I am dying in my bed like a camel dies! May the eyes of cowards never sleep!"
-
-*He had dreamed of dying a **shahīd** (martyr) on the battlefield.*
-
-*Allah had decided otherwise.*
-
-</div>
-
----
-
-## 💎 Key Lessons
-
-### 1. Repentance Erases Everything
-
-Khālid **killed Muslims** at Uhud. Yet when he embraced Islam, everything was erased.
-
-Don't say: "It's too late." **The door of repentance is open as long as the soul hasn't reached the throat.**
-
-### 2. Talent Is an Amāna
-
-His military genius was a **gift from Allah**. He used it to spread Islam.
-
-Your talent — whatever it is — is an **amāna**. What are you using it for?
-
-### 3. Obedience Above Ego
-
-When 'Umar dismissed him, Khālid had a **loyal army** at his command.
-
-But he **obeyed** the Caliph without hesitation. Obedience is greater than victory.
-
-### 4. Death Is in Allah's Hands Alone
-
-"The Sword of Allah" didn't die on the battlefield. He died in his bed.
-
-On his deathbed, he said:
-
-> "There isn't a span on my body without a wound from a spear or sword... And here I am dying in my bed like cattle die. May the eyes of cowards never sleep!"
-
-**Allah decides. Not the sword or the spear.**
-
----
-
-## 📊 Military Record
-
-| Statistic | Data |
-|-----------|------|
-| **Battles fought** | ~100 |
-| **Battles lost** | 0 |
-| **Empires defeated** | 2 (Persia + Byzantium) |
-| **Territory conquered** | Millions of km² |
-| **Title** | سيف الله المسلول |
-
----
-
-## 📚 Sources
-
-| Book | Author |
+| Work | Author |
 |------|--------|
-| *Ṣaḥīḥ al-Bukhārī* | al-Bukhārī |
-| *Sīra of Ibn Hishām* | Ibn Hishām |
-| *Tārīkh al-Rusul wa al-Mulūk* | al-Ṭabarī |
-| *al-Bidāya wa al-Nihāya* | Ibn Kathīr |
+| **Sahih Al-Bukhari** — no. 1468, 2731, 4262, 4265, 4339 and 5391 | Imam Al-Bukhari |
+| **Sahih Muslim** — no. 1780 and 2541 | Imam Muslim |
+
+> 💡 **Where do these words come from?** Every account in this lesson comes from the collections of hadith, with its number. Most of what is told about Khālid comes from the books of history and maghāzī (al-Wāqidī, aṭ-Ṭabarī, Ibn 'Asākir…), without an authentic chain: we have removed it. This concerns the manoeuvre of his cavalry at Uḥud, the account of his conversion and his journey to Medina, the retreat from Mu'ta presented as a stratagem, the wars of apostasy and Musaylima, the conquest of Iraq, the desert crossing, Yarmūk, his dismissal by 'Umar, his last words on his deathbed, the dates and the "military record". To go further, study the lives of the Companions with a teacher: draw close to the scholars and trusted teachers of your town, and put your questions to them. ﴿ So ask the people of the message if you do not know ﴾ [An-Nahl : 43]
 
 ---
 
-**And Allah knows best**
-
-**Rabbi Zidnī 'Ilmā — My Lord, increase me in knowledge**
-`;
+**والله أعلم**
+`

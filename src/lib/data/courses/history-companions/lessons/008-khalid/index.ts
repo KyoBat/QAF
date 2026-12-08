@@ -18,9 +18,9 @@ export const lesson008 = {
     en: 'The Sword of Allah — Khālid ibn al-Walīd'
   },
   description: {
-    fr: 'Le plus grand général de l\'histoire islamique : d\'ennemi de l\'Islam à son défenseur invaincu.',
-    ar: 'أعظم قائد في التاريخ الإسلامي: من عدو للإسلام إلى مدافع عنه لم يُهزم قط.',
-    en: 'The greatest general in Islamic history: from enemy of Islam to its undefeated defender.'
+    fr: 'De la cavalerie de Quraysh à l\'étendard de Mu\'ta : un héros que le Prophète ﷺ défendit, et dont il désavoua aussi l\'erreur.',
+    ar: 'من خيل قريش إلى راية مؤتة: بطل دافع عنه النبي ﷺ، وتبرأ من خطئه أيضا.',
+    en: 'From the cavalry of Quraysh to the banner of Mu\'ta: a hero whom the Prophet ﷺ defended, and whose mistake he also disavowed.'
   },
   content: {
     fr: contentFr,
