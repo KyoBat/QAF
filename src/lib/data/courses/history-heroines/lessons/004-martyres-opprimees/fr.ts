@@ -1,309 +1,134 @@
 /**
- * Les Femmes Héroïques de l'Islam - Leçon 004 : Les Premières Martyres — Sumayyah et les Opprimées
- * الشهيدات الأوائل — سُمَيَّة والمُستضعَفات
+ * Les Femmes Héroïques de l'Islam - Leçon 004 : Les premières croyantes, Sumayya et les opprimées
+ * Version française : scène authentique, Coran et hadiths authentiques numérotés
  */
 
-export const content = `
-# 📜 الشهيدات الأوائل — Les Premières Martyres رضي الله عنهن, La Foi Plus Forte que la Torture
+export const content = `# ⛓️ Les Premières Croyantes : Sumayya et les Opprimées
 
-> **صَبْرًا آلَ يَاسِرٍ، فَإِنَّ مَوْعِدَكُمُ الْجَنَّة**
+> La Mecque, sous un soleil de plomb. Une poignée de gens a osé dire publiquement : « Je suis musulman. » Le Prophète ﷺ est protégé par son oncle, Abū Bakr par son clan. Les autres n'ont personne. Parmi eux, une femme : Sumayya, la mère de 'Ammār. 'Abd Allāh ibn Mas'ūd raconte. (Ibn Majah 150)
+
+> **« كَانَ أَوَّلَ مَنْ أَظْهَرَ إِسْلاَمَهُ سَبْعَةٌ رَسُولُ اللَّهِ ـ ﷺ ـ وَأَبُو بَكْرٍ وَعَمَّارٌ وَأُمُّهُ سُمَيَّةُ وَصُهَيْبٌ وَبِلاَلٌ وَالْمِقْدَادُ فَأَمَّا رَسُولُ اللَّهِ ـ ﷺ ـ فَمَنَعَهُ اللَّهُ بِعَمِّهِ أَبِي طَالِبٍ وَأَمَّا أَبُو بَكْرٍ فَمَنَعَهُ اللَّهُ بِقَوْمِهِ وَأَمَّا سَائِرُهُمْ فَأَخَذَهُمُ الْمُشْرِكُونَ وَأَلْبَسُوهُمْ أَدْرَاعَ الْحَدِيدِ وَصَهَرُوهُمْ فِي الشَّمْسِ فَمَا مِنْهُمْ مِنْ أَحَدٍ إِلاَّ وَقَدْ وَاتَاهُمْ عَلَى مَا أَرَادُوا إِلاَّ بِلاَلاً فَإِنَّهُ قَدْ هَانَتْ عَلَيْهِ نَفْسُهُ فِي اللَّهِ وَهَانَ عَلَى قَوْمِهِ فَأَخَذُوهُ فَأَعْطَوْهُ الْوِلْدَانَ فَجَعَلُوا يَطُوفُونَ بِهِ فِي شِعَابِ مَكَّةَ وَهُوَ يَقُولُ أَحَدٌ أَحَدٌ »**
 >
-> *« Patience, ô famille de Yāsir ! Votre rendez-vous est au Paradis. »*
+> *« Les premiers à montrer publiquement leur Islam furent sept : le Messager d'Allah ﷺ, Abū Bakr, 'Ammār et sa mère Sumayya, Ṣuhayb, Bilāl et al-Miqdād. Le Messager d'Allah ﷺ, Allah le protégea par son oncle Abū Ṭālib ; Abū Bakr, Allah le protégea par son clan. Les autres, les associateurs les prirent, les revêtirent de cottes de mailles de fer et les firent cuire au soleil. Il n'y en eut aucun qui ne finît par leur céder ce qu'ils voulaient, sauf Bilāl : son âme ne comptait plus pour lui en Allah, et il ne comptait pas pour les siens. Ils le prirent et le livrèrent aux enfants, qui le traînaient dans les ravins de La Mecque, tandis qu'il disait : "Un ! Un !" »*
 >
-> — **[Al-Ḥākim, authentifié]**
+> — **[Ibn Majah (150)]**
+
+Al-Albānī, al-Arna'ūṭ et Zubayr 'Alī Zay jugent cette chaîne bonne. Elle dit les choses comme elles furent : sous la torture, presque tous cédèrent en paroles. Cette leçon raconte ces femmes qui ont cru quand croire coûtait tout.
 
 ---
 
-## 📖 Mise en Contexte
+## ⛓️ 1. Sumayya, Mère de 'Ammār
 
-Dans les premières années de l'Islam, les convertis les plus **vulnérables** — esclaves, affranchis, femmes sans protection — payèrent le prix le plus lourd. Parmi eux, des femmes extraordinaires choisirent la **mort** plutôt que l'apostasie. Leur sang fonda les bases de notre religion.
+Sumayya est l'une des sept premières personnes à avoir affiché leur Islam, et une femme sans protection (Ibn Majah 150). Son fils 'Ammār se souvenait de ce temps où la communauté tenait en quelques personnes : *« J'ai vu le Messager d'Allah ﷺ, et il n'avait avec lui que cinq esclaves, deux femmes et Abū Bakr »* (al-Bukhārī 3660).
 
-### 1️⃣ La Persécution Mecquoise
+Et pour celui qu'on force à renier, Allah a dit :
 
-| Période | Situation |
-|---------|-----------|
-| **1-3 H avant Hégire** | Persécution individuelle |
-| **4-6 H avant Hégire** | Torture systématique |
-| **7-10 H avant Hégire** | Boycott de Banū Hāshim |
-| **11-13 H avant Hégire** | Intensification, émigration |
-
-### 2️⃣ Les Cibles Principales
-
-Les Quraysh ciblaient particulièrement :
-- Les **esclaves** (sans protection tribale)
-- Les **affranchis** (statut social faible)
-- Les **femmes seules** (vulnérables)
-- Les **jeunes** (sans influence)
+> **﴿ مَنْ كَفَرَ بِاللَّهِ مِنْ بَعْدِ إِيمَانِهِ إِلَّا مَنْ أُكْرِهَ وَقَلْبُهُ مُطْمَئِنٌّ بِالْإِيمَانِ ﴾**
+>
+> *« Quiconque a renié Allah après avoir cru... - sauf celui qui y a été contraint alors que son cœur demeure plein de la sérénité de la foi »*
+>
+> — **[An-Nahl : 106]**
 
 ---
 
-## ⚔️ Sumayyah bint Khayyāṭ — La Première Martyre de l'Islam
+## 🪢 2. Ligotée par son Propre Frère
 
-### 1️⃣ Identité et Statut
+Avant de devenir le grand 'Umar, 'Umar ibn al-Khaṭṭāb fut un persécuteur, jusque dans sa propre famille. Des années plus tard, Sa'īd ibn Zayd le racontait dans la mosquée de Kūfa :
 
-| Information | Détail |
-|-------------|--------|
-| **Nom complet** | Sumayyah bint Khayyāṭ (ou bint Khubbāṭ) |
-| **Statut** | Ancienne esclave, affranchie |
-| **Mari** | Yāsir ibn 'Āmir (du Yémen) |
-| **Fils** | 'Ammār ibn Yāsir |
-| **Tribu protectrice** | Aucune — famille isolée |
-| **Conversion** | Parmi les 7 premiers musulmans |
-
-### 2️⃣ La Famille Bénie
-
-La famille de Yāsir représente un cas **unique** :
-- **Yāsir** : Yéménite venu à La Mecque pour chercher son frère
-- **Sumayyah** : Esclave de Abū Ḥudhayfa ibn al-Mughīra, affranchie après son mariage
-- **'Ammār** : Né de leur union, sans protection tribale
-
-> **🏠 LA FAMILLE YĀSIR**
-> 
-> Yāsir (père) ← Mari → Sumayyah (mère)
->           ↓
->        'Ammār (fils)
->           ↓
-> **Les TROIS sont martyrs ou torturés**
-
-### 3️⃣ La Conversion et la Persécution
-
-Les trois membres de la famille se convertirent parmi les **tout premiers**.
-
-| Persécuteur | Torture infligée |
-|-------------|------------------|
-| **Abū Jahl** | Chef des persécutions |
-| **Banū Makhzūm** | Clan responsable |
-| **Méthode** | Exposition au soleil, armures brûlantes, coups |
-
-> Le Prophète ﷺ passait près d'eux pendant la torture et disait :
+> **« لَوْ رَأَيْتُنِي مُوثِقِي عُمَرُ عَلَى الإِسْلاَمِ أَنَا وَأُخْتُهُ وَمَا أَسْلَمَ »**
 >
-> **صَبْرًا آلَ يَاسِرٍ، فَإِنَّ مَوْعِدَكُمُ الْجَنَّة**
+> *« Si vous m'aviez vu : 'Umar me tenait ligoté à cause de l'Islam, moi et sa sœur, alors que lui-même n'était pas encore musulman. »*
 >
-> *« Patience, ô famille de Yāsir ! Votre rendez-vous est au Paradis. »*
->
-> — **[Al-Ḥākim, authentifié]**
+> — **[Al-Bukhari (3867)]**
 
-### 4️⃣ Le Martyre de Sumayyah
-
-Sumayyah refusa catégoriquement de renier sa foi.
-
-> **📜 RÉCIT DU MARTYRE**
->
-> Abū Jahl, frustré par sa résistance, lui dit : 
-> « *Tu n'as embrassé l'Islam que par amour pour Muḥammad !* »
->
-> Elle répondit fermement, refusant de blasphémer.
->
-> Fou de rage, **Abū Jahl la transperça de sa lance** au niveau des parties intimes.
->
-> Elle mourut sur le coup — **la première martyre de l'Islam**.
-
-| Détail | Information |
-|--------|-------------|
-| **Date** | Vers la 7ᵉ année avant l'Hégire |
-| **Âge** | Âgée (certains disent 90 ans) |
-| **Meurtrier** | Abū Jahl ('Amr ibn Hishām) |
-| **Méthode** | Coup de lance |
-| **Rang** | **Première martyre (shahīda) de l'Islam** |
-
-### 5️⃣ Le Destin de la Famille
-
-| Membre | Destin |
-|--------|--------|
-| **Sumayyah** | Première martyre, tuée par Abū Jahl |
-| **Yāsir** | Martyr, mort sous la torture |
-| **'Ammār** | Survécut, prononça la mécréance sous contrainte (excusé par le Coran) |
-
-> **Le Coran sur 'Ammār** : « *...sauf celui qui y est contraint alors que son cœur demeure plein de foi.* »
-> — **[Al-Naḥl 16:106]**
+Une sœur ligotée par son frère, et qui ne lâcha pas sa foi. Le frère, lui, devint musulman.
 
 ---
 
-## 🌍 Autres Femmes Torturées et Martyrisées
+## 👩‍👦 3. « Ma Mère et Moi, Parmi les Opprimés »
 
-### 1️⃣ Umm 'Ubays — L'Esclave de Banū Zuhra
+À La Mecque restaient des croyants qui ne pouvaient pas partir. Allah dit :
 
-| Information | Détail |
-|-------------|--------|
-| **Statut** | Esclave |
-| **Maîtres** | Banū Zuhra (ou Banū Taym) |
-| **Persécuteur** | Al-Aswad ibn 'Abd Yaghūth |
-| **Torture** | Exposée au soleil, battue |
-| **Libérateur** | Abū Bakr al-Ṣiddīq (l'acheta et l'affranchit) |
-
-### 2️⃣ Zinīra al-Rūmiyya — L'Esclave Romaine
-
-| Information | Détail |
-|-------------|--------|
-| **Origine** | Romaine (Rūm) |
-| **Statut** | Esclave |
-| **Persécuteur** | Abū Jahl |
-| **Torture** | Battue jusqu'à perdre la vue |
-| **Miracle** | Sa vue lui fut rendue |
-| **Libérateur** | Abū Bakr al-Ṣiddīq |
-
-> Quand elle perdit la vue, Abū Jahl dit : « *Al-Lāt et Al-'Uzzā l'ont rendue aveugle !* »
+> **﴿ وَمَا لَكُمْ لَا تُقَاتِلُونَ فِي سَبِيلِ اللَّهِ وَالْمُسْتَضْعَفِينَ مِنَ الرِّجَالِ وَالنِّسَاءِ وَالْوِلْدَانِ ﴾**
 >
-> Elle répondit : « *Al-Lāt et Al-'Uzzā ne peuvent ni nuire ni profiter !* »
+> *« Et qu'avez-vous à ne pas combattre dans le sentier d'Allah, et pour la cause des faibles: hommes, femmes et enfants »*
 >
-> Allah lui rendit la vue.
-> — **[Al-Siyar]**
+> — **[An-Nisa' : 75]**
 
-### 3️⃣ Al-Nahdiyya et Sa Fille — Les Esclaves de Banū 'Abd al-Dār
-
-| Information | Détail |
-|-------------|--------|
-| **Statut** | Esclaves (mère et fille) |
-| **Maîtresse** | Une femme de Banū 'Abd al-Dār |
-| **Torture** | Contraintes à moudre le grain sans cesse |
-| **Libérateur** | Abū Bakr al-Ṣiddīq |
-
-> La maîtresse leur dit : « *Par Allah, je ne vous affranchirai jamais !* »
->
-> Abū Bakr répondit : « *Par Allah, moi je les affranchis !* » Et il les acheta.
-
-### 4️⃣ Lubayna — L'Esclave de 'Umar (avant sa conversion)
-
-| Information | Détail |
-|-------------|--------|
-| **Statut** | Esclave |
-| **Persécuteur** | 'Umar ibn al-Khaṭṭāb (avant l'Islam) |
-| **Torture** | Battue par 'Umar lui-même |
-| **Libérateur** | Abū Bakr al-Ṣiddīq |
-
-> 'Umar la battait jusqu'à se fatiguer, puis disait : « *Je ne m'arrête que par fatigue !* »
->
-> Elle répondait : « *Qu'Allah te fasse de même !* »
-
-### 5️⃣ Umm Sharīk — La Femme de Quraysh
-
-| Information | Détail |
-|-------------|--------|
-| **Statut** | Femme libre de Quraysh (Banū 'Āmir) |
-| **Situation** | Convertie secrètement, prêchait aux femmes |
-| **Torture** | Découverte, privée d'eau sous le soleil pendant 3 jours |
-| **Miracle** | Une outre d'eau descendit du ciel |
-| **Destin** | Survécut, émigra à Médine |
+Ibn 'Abbās disait : *« Ma mère et moi étions parmi les opprimés : moi parmi les enfants, ma mère parmi les femmes »* (al-Bukhārī 1357). Il récitait ﴿ A l'exception des impuissants: hommes, femmes et enfants, incapables de se débrouiller, et qui ne trouvent aucune voie ﴾ [An-Nisa' : 98] et ajoutait : *« Ma mère et moi étions de ceux qu'Allah a excusés »* (al-Bukhārī 4588). Sa mère, Umm al-Faḍl, l'entendit un jour réciter la sourate al-Mursalāt et lui dit : *« Mon fils, tu m'as rappelé, en récitant cette sourate, que c'est la dernière que j'ai entendu le Messager d'Allah ﷺ réciter, à la prière du maghrib »* (al-Bukhārī 763).
 
 ---
 
-## 💎 Abū Bakr : Le Libérateur des Opprimées
+## 🌊 4. Asmā' bint 'Umays : Deux Émigrations
 
-### 1️⃣ Sa Mission
+Asmā' bint 'Umays avait émigré en Abyssinie, loin de tout. Rentrée à Médine au temps de Khaybar, elle rendait visite à Ḥafṣa quand 'Umar entra :
 
-Abū Bakr al-Ṣiddīq رضي الله عنه dépensa sa fortune pour **affranchir les esclaves torturés** :
-
-| Esclave affranchi(e) | Statut |
-|---------------------|--------|
-| **Bilāl ibn Rabāḥ** | Esclave abyssin, muezzin |
-| **'Āmir ibn Fuhayra** | Esclave, combattit à Badr |
-| **Umm 'Ubays** | Esclave torturée |
-| **Zinīra al-Rūmiyya** | Esclave romaine aveuglée |
-| **Al-Nahdiyya et sa fille** | Esclaves mère-fille |
-| **Lubayna** | Esclave battue par 'Umar |
-| **Autres** | Plusieurs autres femmes |
-
-### 2️⃣ La Réponse à Son Père
-
-> Le père d'Abū Bakr lui dit : « *Ô mon fils, je vois que tu affranchis des esclaves faibles. Si tu affranchissais des hommes forts, ils te protégeraient !* »
+> **« فَقَالَ عُمَرُ حِينَ رَأَى أَسْمَاءَ مَنْ هَذِهِ قَالَتْ أَسْمَاءُ بِنْتُ عُمَيْسٍ. قَالَ عُمَرُ الْحَبَشِيَّةُ هَذِهِ الْبَحْرِيَّةُ هَذِهِ قَالَتْ أَسْمَاءُ نَعَمْ. قَالَ سَبَقْنَاكُمْ بِالْهِجْرَةِ، فَنَحْنُ أَحَقُّ بِرَسُولِ اللَّهِ ﷺ مِنْكُمْ. فَغَضِبَتْ وَقَالَتْ كَلاَّ وَاللَّهِ، كُنْتُمْ مَعَ رَسُولِ اللَّهِ ﷺ يُطْعِمُ جَائِعَكُمْ، وَيَعِظُ جَاهِلَكُمْ، وَكُنَّا فِي دَارِ أَوْ فِي أَرْضِ الْبُعَدَاءِ الْبُغَضَاءِ بِالْحَبَشَةِ، وَذَلِكَ فِي اللَّهِ وَفِي رَسُولِهِ ﷺ وَايْمُ اللَّهِ، لاَ أَطْعَمُ طَعَامًا، وَلاَ أَشْرَبُ شَرَابًا حَتَّى أَذْكُرَ مَا قُلْتَ لِرَسُولِ اللَّهِ ﷺ وَنَحْنُ كُنَّا نُؤْذَى وَنُخَافُ، وَسَأَذْكُرُ ذَلِكَ لِلنَّبِيِّ ﷺ وَأَسْأَلُهُ، وَاللَّهِ لاَ أَكْذِبُ وَلاَ أَزِيغُ وَلاَ أَزِيدُ عَلَيْهِ »**
 >
-> Abū Bakr répondit : « *Ô père, je ne cherche que le visage d'Allah.* »
+> *« Quand 'Umar vit Asmā', il dit : "Qui est-ce ?" Ḥafṣa dit : "Asmā' bint 'Umays." 'Umar dit : "L'Abyssinienne ? La femme de la mer ?" Asmā' dit : "Oui." Il dit : "Nous vous avons devancés dans l'émigration : nous avons plus de droit que vous sur le Messager d'Allah ﷺ." Elle se fâcha et dit : "Jamais, par Allah ! Vous étiez avec le Messager d'Allah ﷺ, qui nourrissait vos affamés et instruisait vos ignorants ; et nous, nous étions dans la terre des lointains et des hostiles, en Abyssinie, et cela pour Allah et pour Son Messager ﷺ. Par Allah, je ne mangerai ni ne boirai avant d'avoir rapporté ce que tu as dit au Messager d'Allah ﷺ. Nous étions maltraités, nous avions peur. Je le rapporterai au Prophète ﷺ et je l'interrogerai ; par Allah, je ne mentirai pas, je ne déformerai pas, je n'ajouterai rien." »*
 >
-> Allah révéla : « *...celui qui donne et craint Allah, et croit en la plus belle récompense...* »
-> — **[Al-Layl 92:5-7]**
+> — **[Al-Bukhari (4230)]**
 
-### 3️⃣ Le Verset Révélé
-
-> **Sourate Al-Layl (92:17-21)** :
-> « *En sera écarté le plus pieux, qui donne ses biens pour se purifier, sans attendre de quiconque une récompense, mais seulement pour rechercher le visage de son Seigneur le Très-Haut. Et certes, il sera satisfait !* »
-
-Ces versets furent révélés à propos d'**Abū Bakr** et de son affranchissement des esclaves.
+Le Prophète ﷺ lui répondit : *« Il n'a pas plus de droit sur moi que vous. Lui et ses compagnons ont une seule émigration ; vous, les gens du bateau, vous en avez deux. »* Et elle raconte que les compagnons du bateau venaient la voir par groupes pour se faire répéter cette parole : rien au monde ne les réjouissait davantage (al-Bukhārī 4231).
 
 ---
 
-## 📖 Leçons
+## 🏃‍♀️ 5. Umm Kulthūm bint 'Uqba : Celle qu'on ne Rendit Pas
 
-### 1️⃣ La Foi Transcende le Statut Social
+Le traité d'al-Ḥudaybiya obligeait les musulmans à rendre à La Mecque tout homme venu d'elle, même musulman. Puis des croyantes arrivèrent :
 
-| Leçon | Application |
-|-------|-------------|
-| Sumayyah était esclave | La foi élève au-dessus de la naissance |
-| Zinīra était romaine | L'Islam est universel |
-| Bilāl était abyssin | La taqwā seule compte |
-
-### 2️⃣ La Femme Peut Être Martyre
-
-| Point | Signification |
-|-------|---------------|
-| Sumayyah = 1ère martyre | Avant tout homme |
-| Son sang fonda l'Islam | Sacrifice suprême |
-| Modèle pour les croyantes | Le courage n'a pas de genre |
-
-### 3️⃣ La Patience Face à l'Oppression
-
-> **« Patience, ô famille de Yāsir ! »**
-
-| Étape | Enseignement |
-|-------|--------------|
-| La torture | Épreuve de la foi |
-| La patience | Condition de la victoire |
-| Le Paradis | Récompense promise |
-
-### 4️⃣ Le Devoir de Solidarité
-
-| Action d'Abū Bakr | Leçon |
-|-------------------|-------|
-| Dépensa sa fortune | L'argent au service de la foi |
-| Affranchit les faibles | Protéger les opprimés |
-| Sans chercher la gloire | Sincérité (ikhlāṣ) |
-
----
-
-## 🎓 Héritage
-
-### 1️⃣ Fondation de la Communauté
-
-Les martyres et torturés établirent :
-- **La légitimité du sacrifice** pour la foi
-- **L'égalité** des esclaves et des libres devant Allah
-- **Le rôle des femmes** dans le jihad
-
-### 2️⃣ Mémoire Éternelle
-
-| Martyre | Mémoire |
-|---------|---------|
-| **Sumayyah** | "Première martyre de l'Islam" |
-| **Famille Yāsir** | Modèle de la famille croyante |
-| **Les affranchies** | Fondatrices de la Umma |
-
----
-
-## 🎯 Conclusion
-
-Les premières martyres de l'Islam — Sumayyah en tête — nous rappellent que la foi **n'a pas de prix**. Ces femmes esclaves, sans pouvoir ni protection, choisirent la mort plutôt que de trahir leur Seigneur.
-
-Leur sang irrigua les fondations de l'Islam.
-
-> **صَبْرًا آلَ يَاسِرٍ، فَإِنَّ مَوْعِدَكُمُ الْجَنَّة**
+> **« وَكَانَتْ أُمُّ كُلْثُومٍ بِنْتُ عُقْبَةَ بْنِ أَبِي مُعَيْطٍ مِمَّنْ خَرَجَ إِلَى رَسُولِ اللَّهِ ﷺ يَوْمَئِذٍ وَهْىَ عَاتِقٌ، فَجَاءَ أَهْلُهَا يَسْأَلُونَ النَّبِيَّ ﷺ أَنْ يَرْجِعَهَا إِلَيْهِمْ، فَلَمْ يَرْجِعْهَا إِلَيْهِمْ لِمَا أَنْزَلَ اللَّهُ فِيهِنَّ إِذَا جَاءَكُمُ الْمُؤْمِنَاتُ مُهَاجِرَاتٍ فَامْتَحِنُوهُنَّ اللَّهُ أَعْلَمُ بِإِيمَانِهِنَّ إِلَى قَوْلِهِ وَلاَ هُمْ يَحِلُّونَ لَهُنَّ »**
 >
-> *« Patience, ô famille de Yāsir ! Votre rendez-vous est au Paradis. »*
+> *« Umm Kulthūm, fille de 'Uqba ibn Abī Mu'ayṭ, fut de celles qui rejoignirent alors le Messager d'Allah ﷺ ; c'était une jeune fille. Sa famille vint demander au Prophète ﷺ de la leur rendre. Il ne la leur rendit pas, à cause de ce qu'Allah avait fait descendre à leur sujet : "Quand les croyantes viennent à vous en émigrées, éprouvez-les; Allah connaît mieux leur foi", jusqu'à : "et eux non plus ne sont pas licites [en tant qu'époux] pour elles". »*
 >
-> — **[Al-Ḥākim]**
+> — **[Al-Bukhari (2711)]**
+
+Son père, 'Uqba ibn Abī Mu'ayṭ, était celui qui avait un jour serré son vêtement autour du cou du Prophète ﷺ en prière (al-Bukhārī 3678). Elle, jeune fille, quitta tout pour Allah, et un verset la protégea : ﴿ si vous constatez qu'elles sont croyantes, ne les renvoyez pas aux mécréants ﴾ [Al-Mumtahanah : 10].
 
 ---
 
-## 📊 Points Clés
+## 🤝 6. L'Allégeance des Croyantes
 
-| # | Point |
-|---|-------|
-| 1 | **Sumayyah** = Première martyre de l'Islam (avant tout homme) |
-| 2 | **Tuée par Abū Jahl** d'un coup de lance |
-| 3 | **Famille Yāsir** = Les trois torturés, le Prophète ﷺ leur promit le Paradis |
-| 4 | **Abū Bakr** = Affranchit 7+ esclaves torturés avec sa fortune |
-| 5 | **Versets révélés** = Sourate Al-Layl (92) sur Abū Bakr |
+Les femmes qui émigraient vers le Prophète ﷺ lui prêtaient allégeance, sur les termes d'un verset :
+
+> **﴿ يَا أَيُّهَا النَّبِيُّ إِذَا جَاءَكَ الْمُؤْمِنَاتُ يُبَايِعْنَكَ عَلَىٰ أَنْ لَا يُشْرِكْنَ بِاللَّهِ شَيْئًا وَلَا يَسْرِقْنَ وَلَا يَزْنِينَ وَلَا يَقْتُلْنَ أَوْلَادَهُنَّ ﴾**
+>
+> *« O Prophète! Quand les croyantes viennent te prêter serment d'allégeance, [et en jurent] qu'elles n'associeront rien à Allah, qu'elles ne voleront pas, qu'elles ne se livreront pas à l'adultère, qu'elles ne tueront pas leurs propres enfants »*
+>
+> — **[Al-Mumtahanah : 12]**
+
+'Ā'isha précise comment se faisait cette allégeance : *« Par Allah, sa main n'a jamais touché la main d'une femme lors de l'allégeance ; il ne recevait leur allégeance que par sa parole : "Je reçois ton allégeance là-dessus" »* (al-Bukhārī 4891).
+
+---
+
+## 📚 Ce que Cette Leçon Nous Apprend
+
+| Leçon | Le texte |
+|-------|----------|
+| ⛓️ **Croire quand cela coûte** | Sumayya, sans protection, parmi les sept premiers (Ibn Majah 150) |
+| 🤲 **La miséricorde envers les contraints** | *« sauf celui qui y a été contraint »* [An-Nahl : 106] |
+| 🌊 **Le sacrifice caché compte** | *« Vous, les gens du bateau, vous en avez deux »* (al-Bukhārī 4231) |
+| 🗣️ **Rapporter sans déformer** | *« Je ne mentirai pas, je ne déformerai pas, je n'ajouterai rien »* (al-Bukhārī 4230) |
+| 🏃‍♀️ **Tout quitter pour Allah** | Umm Kulthūm, qu'on ne rendit pas (al-Bukhārī 2711) |
+
+---
+
+## 💭 Réflexion
+
+Asmā' aurait pu se taire devant 'Umar. Elle ne mangea pas avant d'avoir posé la question au Prophète ﷺ, et elle promit de ne rien ajouter. Quand une parole vous blesse, allez-vous chercher la vérité auprès de qui sait, en rapportant les faits sans rien y ajouter ?
+
+---
+
+## 📚 Sources et Références
+
+| Ouvrage | Auteur |
+|---------|--------|
+| **Sahih Al-Bukhari** — n° 763, 1357, 2711, 3660, 3678, 3867, 4230, 4231, 4588 et 4891 | Imam Al-Bukhari |
+| **Sunan Ibn Majah** — n° 150 | Ibn Majah |
+
+> 💡 **D'où viennent ces paroles ?** Chaque récit de cette leçon vient du Coran ou des recueils de hadiths, avec son numéro. Nous avons retiré la parole « Patience, famille de Yāsir, votre rendez-vous est le Paradis », citée « al-Ḥākim, authentifié » : ses chaînes sont discutées, et al-Arna'ūṭ juge coupée celle du Musnad (n° 439, éd. ar-Risāla, t. 1 p. 493). Le récit de la mort de Sumayya sous la lance d'Abū Jahl, le titre de « première martyre », son âge et la mort de Yāsir ne figurent pas dans les recueils suivis par ce cours : ils viennent des livres de Sīra. Nous avons aussi retiré les récits d'Umm 'Ubays, de Zinnīra et de sa vue rendue, d'an-Nahdiyya et de sa fille, de Lubayna et d'Umm Sharīk (l'outre descendue du ciel), le dialogue d'Abū Bakr avec son père et la révélation de la sourate al-Layl à ce sujet, le récit de 'Ammār lié au verset 106 d'an-Nahl, le tableau des périodes de persécution et le schéma de la famille de Yāsir. Pour aller plus loin, étudiez la Sîra auprès d'un maître : rapprochez-vous des savants et des enseignants de confiance de votre ville, et posez-leur vos questions. ﴿ Demandez donc aux gens du rappel si vous ne savez pas ﴾ [An-Nahl : 43]
 
 ---
 
 **رضي الله عنهن أجمعين**
-*Qu'Allah soit satisfait d'elles toutes*
 `;
