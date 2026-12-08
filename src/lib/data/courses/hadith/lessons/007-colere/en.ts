@@ -1,18 +1,24 @@
 /**
- * Sciences du Hadith - Lesson 007: لا تغضب
- * Do Not Get Angry - Self-Control and Anger Management
- * English Content - Scholarly Approach and Quality References
+ * Hadith Sciences - Lesson 007: لا تغضب
+ * Do Not Get Angry - Self-Mastery
+ * English Content - Scholarly Approach
  */
 
-export const content = `# 📜 لَا تَغْضَبْ — Do Not Get Angry
+export const content = `# 📜 لا تغضب — Do Not Get Angry
 
-> This hadith is a **universal prophetic prescription** for inner peace, self-control, and the preservation of relationships. Two words that transform a life.
+> Two men are insulting each other in front of the Prophet ﷺ. One of them has **a face gone red**. The Prophet ﷺ says to those present: *"I know a word which, if he said it, would take away what he feels: 'I seek refuge in Allah from the accursed devil.'"* The sentence is repeated to the man. His answer, still burning: *"Am I mad?"* (al-Bukhārī 6115). Anger does not recognise itself: that is why the advice of this lesson is so precious.
 
 ---
 
 ## 📖 Text of the Hadith (متن الحديث)
 
-### 🔷 Arabic Text with Full Tashkil
+### 🔷 Arabic Text
+
+عَنْ **أَبِي هُرَيْرَةَ** رَضِيَ اللهُ عَنْهُ أَنَّ رَجُلاً قَالَ لِلنَّبِيِّ ﷺ: أَوْصِنِي. قَالَ:
+
+**« لاَ تَغْضَبْ »**
+
+فَرَدَّدَ مِرَارًا، قَالَ: **« لاَ تَغْضَبْ »**
 
 <div class="scene-box">
 
@@ -22,19 +28,19 @@ export const content = `# 📜 لَا تَغْضَبْ — Do Not Get Angry
 
 **🔵 A man:** O Messenger of Allah, **advise me!**
 
-**🟢 The Prophet ﷺ:** "لَا تَغْضَبْ" — *Do not get angry.*
+**🟢 The Prophet ﷺ:** « لَا تَغْضَبْ » — *Do not get angry.*
 
 ---
 
 **🔵 The man:** Advise me!
 
-**🟢 The Prophet ﷺ:** "لَا تَغْضَبْ" — *Do not get angry.*
+**🟢 The Prophet ﷺ:** « لَا تَغْضَبْ » — *Do not get angry.*
 
 ---
 
 **🔵 The man:** Advise me!
 
-**🟢 The Prophet ﷺ:** "لَا تَغْضَبْ" — *Do not get angry.*
+**🟢 The Prophet ﷺ:** « لَا تَغْضَبْ » — *Do not get angry.*
 
 ---
 
@@ -42,39 +48,37 @@ export const content = `# 📜 لَا تَغْضَبْ — Do Not Get Angry
 
 </div>
 
+> 💬 In at-Tirmidhī's version, the man had specified his request: *"Teach me something, but not too much, so that I can retain it."* (at-Tirmidhī 2020)
+
 ---
 
-### 📚 Source References (التخريج)
+### 📚 References (التخريج)
 
-| Source | Number | Ruling |
+| Source | Number | Status |
 |--------|--------|--------|
 | **Sahih Al-Bukhari** | 6116 | ✅ Sahih |
-| **Musnad Ahmad** | 9711 | ✅ Sahih |
 | **Sunan At-Tirmidhi** | 2020 | ✅ Sahih |
-| **Al-Adab Al-Mufrad** | Al-Bukhari, 245 | ✅ Sahih |
-
-> 💡 This hadith is reported by **multiple Companions** with slightly different wordings, which demonstrates its paramount importance.
 
 ---
 
-## 🎓 Importance of This Hadith (منزلة الحديث)
+## 🎓 Importance of this Hadith (منزلة الحديث)
 
-### 📌 Scholarly Statements
+### 📌 Statements of the Scholars
 
-| Scholar | Statement |
-|---------|-----------|
-| **Ibn Hajar Al-'Asqalani** رحمه الله | *"The Prophet ﷺ gathered the good of this world and the Hereafter in these words, for anger leads to severing ties and regret."* — *Fath Al-Bari* |
-| **Ibn Rajab Al-Hanbali** رحمه الله | *"This advice encompasses the good of this world and the Hereafter."* — *Jami' Al-'Ulum wal-Hikam* |
-| **Imam An-Nawawi** رحمه الله | *"This hadith contains immense advice because anger produces blameworthy words and actions."* — *Riyad As-Salihin* |
-| **Ibn Al-Qayyim** رحمه الله | *"Anger is the key to all evil."* — *Al-Fawa'id* |
+Ibn Rajab reports in *Jāmi' al-'Ulūm wa-l-Ḥikam*:
 
-### 📌 Why Is This Hadith Fundamental?
+| Who | What he said |
+|-----|--------------|
+| **A Companion** to whom the Prophet ﷺ gave the same advice | *"I reflected on what he had told me, and I saw that anger gathers all evil."* (Aḥmad 23171, authentic chain according to al-Arna'ūṭ) |
+| **'Abd Allāh ibn al-Mubārak** | He was asked: *"Sum up good character for us in one word."* He replied: *"Leaving anger."* |
+| **Imams Aḥmad and Isḥāq ibn Rāhawayh** | They too explained good character as leaving anger |
 
-1. **Universal remedy**: Anger is the source of many sins
-2. **Immediately applicable**: Practical and direct advice
-3. **Protection of relationships**: Preserves family, friendship, work
-4. **Physical and mental health**: Anger destroys body and spirit
-5. **Prophetic wisdom**: Two words, infinite impact
+### 📌 Why is this Hadith Fundamental?
+
+1. **Universal remedy**: anger is at the origin of many sins
+2. **Immediately applicable**: practical, direct advice
+3. **Protecting ties**: preserves family, friendship, work
+4. **Prophetic wisdom**: two words, which the man could retain
 
 ---
 
@@ -95,19 +99,17 @@ export const content = `# 📜 لَا تَغْضَبْ — Do Not Get Angry
 | Element | Function | Explanation |
 |---------|----------|-------------|
 | **لَا** | حرف نهي | Particle of prohibition |
-| **تَغْضَبْ** | فعل مضارع مجزوم | Present tense verb apocopated by لا |
+| **تَغْضَبْ** | فعل مضارع مجزوم | Present verb, jussive after لا |
 | **أَوْصِنِي** | فعل أمر + ياء المتكلم | Imperative + 1st person pronoun |
 
-### 🔎 Linguistic Subtlety
-
-The verb **تَغْضَبْ** can have two meanings:
+### 🔎 The two meanings of "لا تغضب" according to Ibn Rajab
 
 | Meaning | Explanation |
 |---------|-------------|
-| **Do not enter into anger** | Do not let anger overtake you |
-| **Do not do what angers you** | Avoid the causes of anger |
+| **Prevention** | Acquiring the qualities that stop anger from arising: generosity, gentleness, modesty, humility, pardon. When they become a habit, they repel anger when its causes occur |
+| **Not obeying anger** | When it comes, not doing what it orders. For anger, when it masters someone, becomes like a chief who commands and forbids him |
 
-Both meanings are valid and complementary.
+> Ibn Rajab quotes this verse: **﴿ وَلَمَّا سَكَتَ عَن مُّوسَى الْغَضَبُ ﴾** — *"And when the anger subsided in Moses"* [Al-A'raf : 154]. The Quran speaks of anger as a voice that commands, then "falls silent".
 
 ---
 
@@ -117,71 +119,47 @@ Both meanings are valid and complementary.
 
 | Element | Explanation |
 |---------|-------------|
-| **The request** | The man seeks **one** wasiyyah (وَصِيَّة) - a precious advice |
-| **The expectation** | Perhaps he expected a long speech |
-| **The response** | Only two words |
-| **The repetition** | The man asks again, thinking it's not enough |
+| **The request** | The man asks for short advice that he can retain |
+| **The answer** | Only two words |
+| **The repetition** | The man asks again, perhaps thinking it is not enough |
 | **The insistence** | The Prophet ﷺ repeats the same advice |
 
-### 🔷 Why Did He Repeat?
-
-The repetition shows:
+### 🔷 Why Repeat?
 
 | Lesson | Explanation |
 |--------|-------------|
-| **Sufficiency** | This advice is enough - no need for more |
-| **Importance** | This is THE most important advice |
-| **Depth** | Meditate on it, it contains everything |
-| **Personalization** | This advice was suited to this man |
+| **Sufficiency** | This advice is enough, nothing else is needed |
+| **Importance** | Anger gathers all evil, as the Companion understood |
+| **Personalisation** | The Prophet ﷺ gives each person the advice he needs |
 
-### 🔷 Meanings of the Hadith
+### 🔷 The Harms of Anger
 
-| Interpretation | Application |
-|----------------|-------------|
-| **Preventive** | Avoid situations that anger you |
-| **Curative** | When anger comes, control it |
-| **Educational** | Train your soul not to be angry |
-
-### 🔷 The Damage of Anger
-
-| Domain | Damage |
-|--------|--------|
+| Area | Harms |
+|------|-------|
 | **Spiritual** | Sins of the tongue, injustice, regret |
-| **Relational** | Divorce, family break-up, loss of friends |
-| **Physical** | Hypertension, heart disease, stress |
-| **Mental** | Anxiety, depression, loss of control |
+| **Relational** | Divorce, family breakdown, loss of friends |
 | **Social** | Violence, conflicts, bad reputation |
 
-### 🔷 Derived Benefits (الفوائد المستنبطة)
+### 🔷 Lessons Drawn (الفوائد المستنبطة)
 
-| # | Benefit | Explanation |
-|---|---------|-------------|
-| 1️⃣ | **Anger is the source of many evils** | Control it, you control everything |
-| 2️⃣ | **Brevity is wisdom** | Sometimes few words suffice |
-| 3️⃣ | **Personalized advice** | The Prophet ﷺ gives each what they need |
-| 4️⃣ | **Repetition for emphasis** | What is important deserves repeating |
-| 5️⃣ | **Importance of seeking advice** | The Companions asked, so should we |
+| # | Lesson | Explanation |
+|---|--------|-------------|
+| 1️⃣ | **Anger is the source of many evils** | Control it, and you control much |
+| 2️⃣ | **Concision is wisdom** | Sometimes few words are enough |
+| 3️⃣ | **Personalised advice** | The Prophet ﷺ gives each person what he needs |
+| 4️⃣ | **The importance of asking for advice** | The Companions asked, so should we |
 
 ---
 
-## 🕌 Positions of the Madhahib (آراء المذاهب)
+## 🕌 Blameworthy Anger and Anger for Allah
 
-### Position on Anger
+'Ā'isha relates: *"The Messenger of Allah ﷺ never took revenge for himself, except when something forbidden by Allah was violated: then he punished for Allah."* — al-Bukhārī (6126)
 
-| Madhab | Position | Reference |
-|--------|----------|-----------|
-| 🟢 **Hanafi** | Anger leading to sin is forbidden; controlling it is obligatory | *Al-Bahr Ar-Ra'iq* |
-| 🟡 **Maliki** | Suppressing anger is an act of piety that is rewarded | *Al-Mudawwana* |
-| 🔵 **Shafi'i** | Anger for Allah is praiseworthy, anger for the ego is blameworthy | *Al-Umm* |
-| 🟣 **Hanbali** | Whoever controls his anger, Allah will fill him with faith and tranquility | *Al-Mughni* |
-
-### Permissible vs. Forbidden Anger
-
-| Type | Ruling | Example |
+| Type | Status | Example |
 |------|--------|---------|
-| **Anger for Allah** | ✅ Praiseworthy | Seeing a sin committed openly |
-| **Anger for the ego** | ❌ Blameworthy | Being hurt in one's pride |
-| **Uncontrolled anger** | ❌ Forbidden | Violence, insults, injustice |
+| **Anger for Allah** | ✅ Praiseworthy | A prohibition of Allah violated |
+| **Anger for oneself** | ❌ What the hadith targets | Being wounded in one's pride |
+| **Anger that commands** | ❌ Forbidden when it leads to sin | Violence, insults, injustice |
 
 ---
 
@@ -189,59 +167,41 @@ The repetition shows:
 
 ### From the Quran (من القرآن)
 
-#### 1. Praise of Those Who Suppress Anger
+#### 1. Praise of those who restrain anger
 
 > **﴿ وَالْكَاظِمِينَ الْغَيْظَ وَالْعَافِينَ عَنِ النَّاسِ ۗ وَاللَّهُ يُحِبُّ الْمُحْسِنِينَ ﴾**
 >
-> *"Those who suppress their anger and pardon people. And Allah loves the doers of good."*
+> *"who restrain anger and who pardon the people - and Allah loves the doers of good"*
 >
-> — **[Aal 'Imran: 134]**
+> — **[Al 'Imran : 134]**
 
-#### 2. Forgiveness Is Better
+#### 2. Forgiving in anger
 
 > **﴿ وَإِذَا مَا غَضِبُوا هُمْ يَغْفِرُونَ ﴾**
 >
-> *"And who forgive when they are angry."*
+> *"and when they are angry, they forgive"*
 >
-> — **[Ash-Shura: 37]**
+> — **[Ash-Shura : 37]**
 
-#### 3. Luqman's Advice
+### From the Sunna (من السنة)
 
-> **﴿ وَاصْبِرْ عَلَىٰ مَا أَصَابَكَ ۖ إِنَّ ذَٰلِكَ مِنْ عَزْمِ الْأُمُورِ ﴾**
->
-> *"And bear with patience whatever befalls you. Surely, this is of matters requiring determination."*
->
-> — **[Luqman: 17]**
-
-### From the Sunnah (من السنة)
-
-#### The True Strong Person
+#### The truly strong
 
 > **« لَيْسَ الشَّدِيدُ بِالصُّرَعَةِ، إِنَّمَا الشَّدِيدُ الَّذِي يَمْلِكُ نَفْسَهُ عِنْدَ الْغَضَبِ »**
 >
-> *"The strong person is not the one who can wrestle others down. The strong person is the one who controls himself when angry."*
+> *"The strong one is not the one who overcomes others in wrestling; the strong one is the one who controls himself at the moment of anger."*
 >
 > — **[Al-Bukhari (6114) and Muslim (2609)]**
 
-#### Seeking Refuge with Allah from Shaytan
-
-Two men were insulting each other in front of the Prophet ﷺ; one of them was red in the face with anger. The Prophet ﷺ said:
+#### Seeking refuge in Allah from the devil
 
 > **« إِنِّي لأَعْلَمُ كَلِمَةً لَوْ قَالَهَا لَذَهَبَ عَنْهُ مَا يَجِدُ، لَوْ قَالَ: أَعُوذُ بِاللَّهِ مِنَ الشَّيْطَانِ الرَّجِيمِ »**
 >
-> *"I know a word which, if he said it, what he feels would leave him: if he said 'I seek refuge with Allah from Shaytan the accursed.'"*
+> *"I know a word which, if he said it, would take away what he feels: if he said 'I seek refuge in Allah from the accursed devil'."*
 >
 > — **[Al-Bukhari (6115) and Muslim (2610)]**
 
-> ⚠️ The hadith "Anger is from Shaytan… so if one of you becomes angry, let him make wudu" (Abu Dawud 4784) has a **weak** chain (al-Albani, Shu'ayb al-Arna'ut). It is therefore not attributed to the Prophet ﷺ as a remedy.
-
-#### Sit Down If Standing
-
-> **« إِذَا غَضِبَ أَحَدُكُمْ وَهُوَ قَائِمٌ فَلْيَجْلِسْ، فَإِنْ ذَهَبَ عَنْهُ الْغَضَبُ وَإِلَّا فَلْيَضْطَجِعْ »**
->
-> *"If one of you becomes angry while standing, let him sit down. If the anger goes away, [that is good], otherwise let him lie down."*
->
-> — **[Abu Dawud (4782)]**
+> ⚠️ Two often-quoted remedies are not retained here: ablution against anger (Abū Dāwūd 4784), whose chain is **weak** (al-Albānī, Shu'ayb al-Arna'ūṭ), and "if he is standing, let him sit down" (Abū Dāwūd 4782), of which Abū Dāwūd himself judges the version **without a Companion** (mursal) to be sounder.
 
 ---
 
@@ -249,124 +209,112 @@ Two men were insulting each other in front of the Prophet ﷺ; one of them was r
 
 ### 📱 In the Digital World
 
-| Situation | ❌ Angry Reaction | ✅ Self-Control |
+| Situation | ❌ Angry Reaction | ✅ Self-Mastery |
 |-----------|------------------|-----------------|
-| **Hurtful comment** | Respond with insults | Ignore or respond wisely |
-| **Fake news** | Get angry and share | Verify and correct calmly |
-| **Debate that degenerates** | Continue until insults | Withdraw with dignity |
-| **Online criticism** | Defend aggressively | Accept or ignore |
+| **Hurtful comment** | Replying with insults | Ignoring or replying wisely |
+| **False news** | Getting worked up and sharing one's anger | Checking and correcting calmly |
+| **Debate that degenerates** | Continuing until insults | Withdrawing with dignity |
+| **Online criticism** | Defending aggressively | Accepting or ignoring |
 
 ### 🚗 In Daily Life
 
 | Situation | ❌ Anger | ✅ Patience |
 |-----------|---------|------------|
-| **Traffic jam** | Honking, cursing | Du'a, dhikr, podcast |
-| **Disobedient child** | Yelling, hitting | Dialogue, education |
-| **Difficult colleague** | Open conflict | Assertive communication |
-| **Suffering injustice** | Violence, revenge | Legal recourse, forgiveness |
+| **Traffic jam** | Honking, insulting | Supplication, dhikr |
+| **Disobedient child** | Shouting, hitting | Dialogue, education |
+| **Difficult colleague** | Open conflict | Speaking calmly, later |
+| **Injustice suffered** | Violence, revenge | Legal recourse, pardon |
 
 ### 👨‍👩‍👧‍👦 In the Family
 
 | Situation | Consequence of Anger | Solution |
 |-----------|---------------------|----------|
-| **Marital dispute** | Divorce, regretted words | Pause, isti'adha, talk later |
-| **Child makes a mistake** | Trauma, fear | Correction with love |
-| **Conflict between siblings** | Family break-up | Mediation, forgiveness |
+| **Marital dispute** | Divorce, regretted words | Pause, isti'ādha, talk later |
+| **Child's misbehaviour** | Fear, hurt | Correction with gentleness |
+| **Conflict between siblings** | Family breakdown | Mediation, pardon |
 
 ---
 
-## 💊 Prophetic Remedies for Anger
+## 💊 Remedies for Anger
 
-### 🔵 Practical Remedies
+### 📌 What the Prophet ﷺ taught
 
 | # | Remedy | Source |
 |---|--------|--------|
-| 1️⃣ | **Say أَعُوذُ بِاللهِ مِنَ الشَّيْطَانِ الرَّجِيمِ** | Al-Bukhari, Muslim |
-| 2️⃣ | **Change position**: standing → sitting → lying | Abu Dawud |
-| 3️⃣ | **Stay silent**: say nothing while angry | Ahmad |
-| 4️⃣ | **Leave the room**: move away | Wisdom of the Salaf |
+| 1️⃣ | **Saying أَعُوذُ بِاللهِ مِنَ الشَّيْطَانِ الرَّجِيمِ** | Al-Bukhari (6115), Muslim (2610) |
+| 2️⃣ | **Not doing what anger commands** | The meaning of "لا تغضب" according to Ibn Rajab |
+| 3️⃣ | **Pardoning** | Ash-Shura 37; Al 'Imran 134 |
 
-### 🧠 Cognitive Remedies
+### 🧠 To reflect on calmly
 
-| # | Remedy | Explanation |
-|---|--------|-------------|
-| 1️⃣ | **Think of consequences** | What will happen if I get angry? |
-| 2️⃣ | **Think of the reward** | كاظمين الغيظ = beloved to Allah |
-| 3️⃣ | **Think of death** | Is this anger worth it? |
-| 4️⃣ | **Empathy** | Why did the other person act this way? |
-| 5️⃣ | **Perspective** | In a year, will this matter? |
+| # | Question | Explanation |
+|---|----------|-------------|
+| 1️⃣ | **The consequences** | What will happen if I get angry? |
+| 2️⃣ | **The reward** | "Allah loves the doers of good" who restrain anger |
+| 3️⃣ | **The other person** | Why did he act like that? |
+| 4️⃣ | **Proportion** | In a year, will this matter? |
 
 ---
 
-## ⚠️ Pitfalls to Avoid (المحاذير)
+## ⚠️ Mistakes to Avoid (المحاذير)
 
 ### 🚨 False Interpretations
 
-| Error | Correction |
-|-------|------------|
-| "Never get angry" | Anger for Allah is permitted and sometimes obligatory |
-| "Suppressing = repressing" | No, it's managing and channeling, not bottling up |
-| "Anger is always bad" | Anger against injustice is praiseworthy |
-| "I'm angry by nature" | Character can be trained and refined |
+| Mistake | Correction |
+|---------|------------|
+| "Never feel anything" | The hadith targets what one does with anger; anger for Allah is praiseworthy |
+| "I am hot-tempered by nature" | The first meaning of the hadith, according to Ibn Rajab, is precisely to acquire a character that repels anger |
 
 ### 🔴 Common Mistakes
 
 | Mistake | Consequence |
 |---------|-------------|
-| **Speaking while angry** | Regretted words, wounds |
-| **Making decisions while angry** | Pronouncing divorce, resignation, rupture |
-| **Punishing while angry** | Injustice, trauma |
-| **Driving while angry** | Accidents, danger |
+| **Speaking in anger** | Regretted words, wounds |
+| **Making decisions in anger** | Divorce pronounced, resignation, break-up |
+| **Punishing in anger** | Injustice |
+| **Driving in anger** | Accidents, danger |
 
 ---
 
 ## ❓ Frequently Asked Questions
 
-### "Is anger always haram?"
+### "Is anger always forbidden?"
 
-| Type of Anger | Ruling |
-|---------------|--------|
-| **For Allah** (غضب لله) | ✅ Permitted, sometimes obligatory |
-| **For the ego** (غضب للنفس) | ⚠️ To be avoided, often blameworthy |
-| **Uncontrolled** | ❌ Forbidden if it leads to sin |
+No. The Prophet ﷺ never took revenge for himself, but he punished for Allah when a prohibition was violated (al-Bukhārī 6126). What the hadith targets is anger for oneself, and above all **obeying one's anger**.
 
-> The Prophet ﷺ would get angry when Allah's limits were transgressed, but never for himself.
+### "How do I know whether my anger is for Allah or for myself?"
 
-### "How do I know if my anger is for Allah or for my ego?"
+| Test | For Allah | For myself |
+|------|-----------|------------|
+| **Cause** | Sin, injustice towards others | Personal offence |
+| **Reaction** | Calm, fair | Explosive, unfair |
+| **Afterwards** | Inner peace | Regret, shame |
 
-| Test | For Allah | For Ego |
-|------|-----------|---------|
-| **Cause** | Sin, injustice to others | Personal offense |
-| **Reaction** | Calm, constructive | Explosive, destructive |
-| **Afterward** | Inner peace | Regret, shame |
-
-### "How do I deal with intense anger in the moment?"
+### "How do I handle intense anger in the moment?"
 
 | Step | Action |
 |------|--------|
-| 1️⃣ | **STOP**: Say nothing, do nothing |
-| 2️⃣ | **Breathe**: 3 deep breaths |
-| 3️⃣ | **Isti'adha**: أَعُوذُ بِاللهِ مِنَ الشَّيْطَانِ الرَّجِيمِ |
-| 4️⃣ | **Move**: Sit down or leave |
-| 5️⃣ | **Stay silent**: wait for the anger to settle before speaking |
+| 1️⃣ | **Say nothing, do nothing**: do not obey anger |
+| 2️⃣ | **Isti'ādha**: أَعُوذُ بِاللهِ مِنَ الشَّيْطَانِ الرَّجِيمِ |
+| 3️⃣ | **Wait** for anger to "fall silent" before speaking |
 
 ---
 
-## 🎯 Practical Action
+## 🎯 Concrete Action
 
-### 📌 Weekly Challenge
+### 📌 Challenge of the Week
 
 **For 7 days:**
 
 | Day | Action |
 |-----|--------|
-| **Day 1** | Identify what makes you most angry |
-| **Day 2** | Practice the STOP technique at every irritation |
-| **Day 3** | Say "a'udhu billahi mina sh-shaytani r-rajim" as soon as you feel anger rising |
-| **Day 4** | Note each time you successfully control yourself |
-| **Day 5** | Practice empathy: Why did the other person act that way? |
+| **Day 1** | Identify what makes you angriest |
+| **Day 2** | At each irritation, say nothing for one minute |
+| **Day 3** | Say "a'ûdhu billâhi mina sh-shayṭâni r-rajîm" as soon as you feel anger rising |
+| **Day 4** | Note each time you manage to control yourself |
+| **Day 5** | Ask yourself: why does the other person act like this? |
 | **Day 6** | Forgive someone who hurt you |
-| **Day 7** | Evaluate: How many conflicts did you avoid this week? |
+| **Day 7** | Assess: how many conflicts avoided this week? |
 
 ### 📝 Anger Journal
 
@@ -377,11 +325,11 @@ Two men were insulting each other in front of the Prophet ﷺ; one of them was r
 
 ### 📝 Supplication
 
-> **اللَّهُمَّ إِنِّي أَسْأَلُكَ كَلِمَةَ الْحَقِّ فِي الْغَضَبِ وَالرِّضَا**
+> **وَأَسْأَلُكَ كَلِمَةَ الْحَقِّ فِي الرِّضَا وَالْغَضَبِ**
 >
-> *"O Allah, I ask You for words of truth in anger and in contentment."*
+> *"And I ask You for the word of truth in contentment and in anger."*
 >
-> — **[An-Nasa'i]**
+> — **[An-Nasa'i (1305)]**
 
 ---
 
@@ -389,12 +337,12 @@ Two men were insulting each other in front of the Prophet ﷺ; one of them was r
 
 | # | Key Point |
 |---|-----------|
-| 1️⃣ | "Do not get angry" encompasses the good of dunya and akhira |
-| 2️⃣ | The repetition shows the importance and sufficiency of this advice |
-| 3️⃣ | Anger is the key to many sins and problems |
-| 4️⃣ | The truly strong person controls himself when angry |
-| 5️⃣ | Prophetic remedies exist: isti'adha, changing position, staying silent |
-| 6️⃣ | Anger for Allah is permitted, anger for ego should be avoided |
+| 1️⃣ | "Do not get angry": short advice, to be retained |
+| 2️⃣ | Two meanings: acquiring a character that prevents anger, and not obeying anger |
+| 3️⃣ | Anger gathers all evil, a Companion understood |
+| 4️⃣ | The truly strong one controls himself at the moment of anger |
+| 5️⃣ | Taught remedy: seeking refuge in Allah from the devil |
+| 6️⃣ | Anger for Allah is praiseworthy; anger for oneself is the one to tame |
 
 ---
 
@@ -402,18 +350,15 @@ Two men were insulting each other in front of the Prophet ﷺ; one of them was r
 
 | Work | Author |
 |------|--------|
-| **Sahih Al-Bukhari** | Imam Al-Bukhari |
-| **Fath Al-Bari** | Ibn Hajar Al-'Asqalani |
+| **Sahih Al-Bukhari** — no. 6114, 6115, 6116, 6126 | Imam Al-Bukhari |
 | **Jami' Al-'Ulum wal-Hikam** | Ibn Rajab Al-Hanbali |
-| **Riyad As-Salihin** | Imam An-Nawawi |
-| **Al-Fawa'id** | Ibn Al-Qayyim |
-| **Sunan Abu Dawud** | Imam Abu Dawud |
+| **Sunan At-Tirmidhi** — no. 2020 | Imam At-Tirmidhi |
 
 ---
 
 **والله أعلم**
 
-*O Allah, grant us self-control and protect us from the harms of anger.*
+*O Allah, grant us self-mastery and protect us from the harms of anger.*
 
 **اللَّهُمَّ اجْعَلْنَا مِنَ الْكَاظِمِينَ الْغَيْظَ وَالْعَافِينَ عَنِ النَّاسِ**
 `;
