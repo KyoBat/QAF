@@ -1,206 +1,79 @@
 /**
- * Islamic History - Lesson 18: Women Jurists of the Golden Age
+ * Islamic History - Lesson 018: Women Jurists of the Golden Age
+ * English content: authentic scene (al-Bukhārī 2731), biographies read in adh-Dhahabī's Siyar
  */
 
-export const content = `# 👩‍⚖️ Women Jurists of the Golden Age
+export const content = `# 👩‍🏫 Women Jurists of the Golden Age
 
-> **« مَا أَشْكَلَ عَلَيْنَا أَصْحَابَ رَسُولِ اللَّهِ ﷺ حَدِيثٌ قَطُّ فَسَأَلْنَا عَائِشَةَ إِلَّا وَجَدْنَا عِنْدَهَا مِنْهُ عِلْمًا »**
->
-> "Never was a hadith unclear to us, the Companions of the Messenger of Allah ﷺ, and we asked 'Āisha, without finding that she had knowledge of it."
-> — **Abū Mūsā al-Ash'arī** رضي الله عنه [at-Tirmidhī 3883, ṣaḥīḥ]
+> At al-Ḥudaybiya, the treaty has just been concluded. The Prophet ﷺ says to his Companions: *"Get up, sacrifice your animals, then shave your heads."* No one gets up, even after he has repeated it three times. He goes in to Umm Salama and tells her what he has met with. She says to him: *"O Prophet of Allah, do you want them to do it? Go out, do not say a word to any of them, until you have sacrificed your animals and called your barber to shave you."* He went out, spoke to no one, sacrificed and had his head shaved. When they saw him, they got up, sacrificed, and began shaving one another. (al-Bukhārī 2731)
 
----
-
-## 📖 Introduction
-
-Islamic history is full of **women scholar jurists** who contributed to the transmission and teaching of knowledge. This lesson highlights brilliant examples of women who taught scholars and granted them ijazas.
+A woman's advice resolves in an instant a situation in which the greatest Companions had stood frozen. After her, women scholars carried knowledge all the way to the teachers of the four imams. This lesson presents a few of them.
 
 ---
 
-## 🌟 Eminent Scholars
+## 🌟 The Most Learned: 'Ā'isha
 
-### 1. Fatima bint Muhammad al-Samarqandi
+Adh-Dhahabī writes of her: *"I know of no woman in the community of Muḥammad ﷺ, nor even among all women, more learned than her."* (*Siyar A'lām an-Nubalā'*, vol. 2 p. 140)
 
-| Information | Details |
-|-------------|---------|
-| **Era** | 6th century Hijri |
-| **Madhab** | Hanafi |
-| **Specialization** | Fiqh and fatwa |
-| **Renown** | She corrected the fatawas of her husband al-Kasani |
-
-<div class="quote-box">
-
-**Her unique accomplishment:**
-- Her husband al-Kasani wrote the book "Bada'i al-Sana'i"
-- She reviewed and corrected his fatawas
-- Judges consulted her on complex matters
-
-</div>
-
-### 2. Umm al-Darda al-Sughra
-
-| Information | Details |
-|-------------|---------|
-| **Name** | Hujaima bint Hayy |
-| **Era** | 1st century Hijri |
-| **Location** | Damascus |
-| **Specialization** | Hadith and Fiqh |
-
-<div class="scene-box">
-
-**📜 SCENE: The Teacher at the Mosque — Damascus**
-
-*Umm al-Darda teaches at the Umayyad Mosque.*
-
-**A student**: "O Umm al-Darda, where should we sit?"
-
-**Umm al-Darda**: "With me, in the rows. Knowledge makes no distinction between man and woman."
-
-*She taught both men and women, and Caliph 'Abd al-Malik ibn Marwan was among her students.*
-
-</div>
-
-### 3. Karima al-Marwaziyya
-
-| Information | Details |
-|-------------|---------|
-| **Full name** | Karima bint Ahmad al-Marwaziyya |
-| **Era** | 5th century Hijri (died 463 H) |
-| **Specialization** | Transmission of Sahih al-Bukhari |
-| **Age** | Lived nearly 100 years |
-
-<div class="quote-box">
-
-**Her importance:**
-- The highest chain for narrating Sahih al-Bukhari
-- Great muhaddithun transmitted from her
-- She taught in the Haram of Mecca
-
-</div>
-
-### 4. Zaynab bint al-Kamal
-
-| Information | Details |
-|-------------|---------|
-| **Name** | Zaynab bint Ahmad ibn 'Abd al-Rahim |
-| **Title** | Bint al-Kamal |
-| **Era** | 8th century Hijri (died 740 H) |
-| **Number of students** | Over 400 scholars |
-
-### 5. 'Aisha bint Sa'd
-
-| Information | Details |
-|-------------|---------|
-| **Specialization** | Fatwa according to the Maliki madhab |
-| **Location** | Maghreb |
-| **Role** | Mufti and teacher |
+He counted her hadiths: *"The Musnad of 'Ā'isha reaches two thousand two hundred and ten hadiths. Al-Bukhārī and Muslim narrated one hundred and seventy-four of them together; al-Bukhārī alone fifty-four, and Muslim alone sixty-nine."* (*Siyar*, vol. 2 p. 139). Among those who narrated from her were men and women, including Ḥafṣa bint 'Abd ar-Raḥmān, her niece, and Khayra, the mother of al-Ḥasan al-Baṣrī (*Siyar*, vol. 2 p. 139).
 
 ---
 
-## 📊 Historical Statistics
+## 📖 The Student of 'Ā'isha: 'Amra bint 'Abd ar-Raḥmān
 
-### Number of Female Scholars through the Centuries
+*"The jurist, raised by 'Ā'isha and her student"*, writes adh-Dhahabī. *"She was learned, a jurist, an authority, of abundant knowledge."* Among those who narrated from her: az-Zuhrī and Yaḥyā ibn Sa'īd al-Anṣārī (*Siyar*, vol. 4 p. 507-508).
 
-| Century | Number of documented scholars |
-|---------|------------------------------|
-| **Centuries 1-3 H** | Dozens |
-| **Centuries 4-6 H** | Hundreds |
-| **Centuries 7-9 H** | Thousands |
-
-### Their Fields of Specialization
-
-| Field | Examples |
-|-------|----------|
-| **Hadith** | Karima al-Marwaziyya, Fatima bint al-Layth |
-| **Fiqh** | Fatima al-Samarqandiyya, 'Aisha bint Sa'd |
-| **Quranic readings** | Umm Muhammad al-Ishbiliyya |
-| **Sufism** | Rabi'a al-'Adawiyya |
+Now these two men are teachers of Mālik. Open al-Bukhārī's *Ṣaḥīḥ* at hadith 869, and you will read this chain: *"Mālik, from Yaḥyā ibn Sa'īd, from 'Amra, from 'Ā'isha"*. A woman stands at the heart of the knowledge Mālik transmitted.
 
 ---
 
-## 🎓 Their Role in Education
+## 🕌 The Jurist of Basra: Ḥafṣa bint Sīrīn
 
-### 1. Granting Ijaza to Men
-
-| Scholar | Those she authorized |
-|---------|---------------------|
-| **Karima al-Marwaziyya** | Al-Khatib al-Baghdadi |
-| **Zaynab bint al-Kamal** | Al-Dhahabi |
-| **Umm al-Darda** | 'Abd al-Malik ibn Marwan |
-
-### 2. Teaching in Mosques
-
-- The Sacred Mosque in Mecca
-- The Prophet's Mosque in Medina
-- The Umayyad Mosque
-- The great mosques of Cairo
-
-### 3. Issuing Certificates
-
-<div class="quote-box">
-
-**Ijaza from a woman:**
-- Was accepted by scholarly consensus
-- No difference between a man's and a woman's ijaza
-- Many great scholars received their ijazas from women
-
-</div>
+Adh-Dhahabī calls her *"Umm al-Hudhayl, the jurist"*. She narrated from Umm 'Aṭiyya and Anas ibn Mālik; her brother Muḥammad ibn Sīrīn, Qatāda and Ayyūb narrated from her. Mahdī ibn Maymūn relates: *"Ḥafṣa bint Sīrīn spent thirty years without leaving her place of prayer, except for the midday rest or a need."* (*Siyar*, vol. 4 p. 507)
 
 ---
 
-## 🎯 Lessons Learned
+## 📿 Umm ad-Dardā', the Jurist of Damascus
 
-### 1. No Restriction on Knowledge
+*"The lady, the scholar, the jurist"*: an orphan, she was raised in the household of Abū ad-Dardā', whom she later married. As a girl she went about with him, prayed in the men's rows and sat in the reciters' circles to learn the Qur'an, until the day he told her to join the women's rows (*Siyar*, vol. 4 p. 277-278).
 
-- Women are capable of knowledge and teaching
-- History testifies to hundreds of female scholars
-- The Imams learned from women
-
-### 2. Competence as the Criterion
-
-- Gender was not a criterion
-- Knowledge and piety were the criteria
-- She who mastered a science taught it
-
-### 3. Transmission between Generations
-
-- Women transmitted knowledge to generations
-- They were part of the chain of transmission
-- They preserved Islamic heritage
+She narrated a great deal of knowledge from Abū ad-Dardā', from Salmān, from 'Ā'isha and from Abū Hurayra. Makḥūl used to say: *"Umm ad-Dardā' was a jurist."* And 'Awn ibn 'Abd Allāh: *"We used to come to Umm ad-Dardā' to remember Allah with her."* (*Siyar*, vol. 4 p. 277-278). Among those who narrated from her: Makḥūl, Rajā' ibn Ḥaywa and Ibrāhīm ibn Abī 'Abla, from whom Mālik also narrated (*Siyar*, vol. 4 p. 277; vol. 8 p. 52).
 
 ---
 
-## 📋 Summary
+## 📜 Karīma al-Marwaziyya, Guardian of al-Bukhārī
 
-| Scholar | Madhab | Accomplishment |
-|---------|--------|----------------|
-| **Fatima al-Samarqandiyya** | Hanafi | Corrected her husband's fatawas |
-| **Umm al-Darda** | - | Taught caliphs |
-| **Karima al-Marwaziyya** | - | Highest chain for Bukhari |
-| **Zaynab bint al-Kamal** | - | 400+ students |
-| **'Aisha bint Sa'd** | Maliki | Mufti |
+Later, in the fifth century of the Hijra, a woman was transmitting al-Bukhārī's *Ṣaḥīḥ* in Mecca. Adh-Dhahabī calls her *"the shaykha, the scholar, the transmitter"*: *"When she narrated, she compared with her original copy. She had understanding and knowledge, along with goodness and devotion. She narrated the Ṣaḥīḥ a great many times."* Among her students: al-Khaṭīb al-Baghdādī (*Siyar*, vol. 18 p. 233-234).
+
+Abū al-Ghanā'im an-Narsī relates: *"Karīma brought out her copy of the Ṣaḥīḥ for me. I sat facing her, copied seven leaves and read them. I wanted to check them on my own; she said to me: No, not until you have checked them with me. So I checked them with her."* (*Siyar*, vol. 18 p. 234)
 
 ---
 
-## 🎯 Conclusion
+## 💭 Reflection
 
-Muslim female scholars were an **essential pillar** in transmitting knowledge:
-
-- ✅ They taught **thousands of scholars**
-- ✅ They granted ijaza to **great muhaddithun**
-- ✅ They gave fatawas on the **most complex issues**
-- ✅ They preserved **Islamic heritage**
-
-<div class="quote-box">
-
-**"I have not seen anyone more knowledgeable in Sunna, more competent in opinion, more learned in poetry and grammar than 'Aisha"**
-— **'Ata ibn Abi Rabah**
-
-</div>
+One woman advises the Prophet ﷺ at a difficult moment; another transmits 'Ā'isha's knowledge to Mālik's teachers; another refuses to let the *Ṣaḥīḥ* be copied without checking every line with her. Knowledge, in those centuries, had no gender: it had standards. Who are, around you today, the women who transmit knowledge with such rigour?
 
 ---
 
-**May Allah reward the scholars of this Ummah, men and women, with the best reward**
+## 📚 Summary
 
-والله الموفق والهادي إلى سواء السبيل
+| Scholar | Key takeaway | Source |
+|---------|--------------|--------|
+| 💡 Umm Salama | Her advice at al-Ḥudaybiya | al-Bukhārī 2731 |
+| 🌟 'Ā'isha | "No woman more learned"; 2,210 hadiths | *Siyar*, vol. 2 p. 139-140 |
+| 📖 'Amra | 'Ā'isha's student, a source of Mālik's teachers | *Siyar*, vol. 4 p. 507-508; al-Bukhārī 869 |
+| 🕌 Ḥafṣa bint Sīrīn | The jurist of Basra | *Siyar*, vol. 4 p. 507 |
+| 📿 Umm ad-Dardā' | The jurist of Damascus | *Siyar*, vol. 4 p. 277-278 |
+| 📜 Karīma | Rigorous transmitter of al-Bukhārī's *Ṣaḥīḥ* | *Siyar*, vol. 18 p. 233-234 |
+
+---
+
+## 📚 Sources and References
+
+| Work | Author |
+|------|--------|
+| **Sahih Al-Bukhari** — no. 869 and 2731 | Imam Al-Bukhari |
+| **Siyar A'lām an-Nubalā'** (ar-Risāla ed.) — vol. 2 p. 139-140; vol. 4 p. 277-278 and 507-508; vol. 8 p. 52; vol. 18 p. 233-234 | adh-Dhahabī |
+
+> 💡 **Where do these words come from?** The scholars' words in this lesson were read in the books above, at the volumes and pages given. To go further, study these sources with a teacher: draw close to the scholars and trusted teachers of your town, and put your questions to them. ﴿ So ask the people of the message if you do not know ﴾ [An-Nahl : 43]
 `;

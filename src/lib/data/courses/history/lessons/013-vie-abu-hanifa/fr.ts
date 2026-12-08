@@ -1,318 +1,128 @@
 /**
- * Histoire Islamique - Leçon 13 : La Vie d'Abu Hanifa
- * Biographie complète de l'Imam al-A'zam (80-150 H)
+ * Histoire Islamique - Leçon 013 : La Vie d'Abū Ḥanīfa (80-150 H)
+ * Contenu en français : scène authentique, récits lus dans le Siyar d'adh-Dhahabī (t. 6 p. 390-403)
  */
 
-export const content = `# 🕌 La Vie d'Abu Hanifa (80-150 H)
+export const content = `# 🟢 La Vie d'Abū Ḥanīfa (80-150 H)
 
-> **« Abu Hanifa a embelli le fiqh par son ascétisme et sa piété »**
-> — **L'Imam al-Shafi'i**
+> Abū Ḥanīfa raconte : *« J'arrivai à Basra en pensant qu'on ne me poserait aucune question sans que j'y réponde. On m'interrogea sur des choses auxquelles je n'avais pas de réponse. Je m'imposai alors de ne pas quitter Ḥammād jusqu'à sa mort ; et je l'accompagnai dix-huit ans. »* (rapporté par al-'Ijlī d'après son père ; adh-Dhahabī, *Siyar A'lām an-Nubalā'*, t. 6 p. 398)
 
----
-
-## 📖 Introduction
-
-Il est **l'Imam al-A'zam** (le plus grand imam), chef des mujtahidun, et le premier à avoir codifié le fiqh islamique de manière systématique. Il vécut **70 ans** remplis de savoir, d'ascétisme et de fermeté face à l'injustice.
-
-<!-- TIMELINE:abu-hanifa-life -->
+Le futur « juriste de la communauté » commence par une leçon d'humilité : il croyait savoir, il découvre qu'il ne sait pas, et il retourne s'asseoir aux pieds de son maître pour dix-huit ans. Voici sa vie.
 
 ---
 
-## 🌅 Partie 1 : Enfance et Jeunesse
+## 👤 Qui Était-il ?
 
-### Naissance et Origines
+Adh-Dhahabī ouvre sa notice ainsi : *« L'imam, le juriste de la communauté, le savant de l'Irak, Abū Ḥanīfa an-Nu'mān ibn Thābit ibn Zūṭā at-Taymī, de Koufa, client des Banū Taym Allāh ibn Tha'laba. On dit qu'il descendait des Persans. »* (*Siyar*, t. 6 p. 390)
 
-| Information | Détails |
-|-------------|---------|
-| **Nom complet** | Nu'man ibn Thabit ibn Zuta |
-| **Surnom** | Abu Hanifa |
-| **Naissance** | Kufa, 80 H (699 CE) |
-| **Origine** | Famille perse |
-| **Métier** | Marchand de soie (khazzaz) |
+Son petit-fils 'Umar ibn Ḥammād précise : *« Zūṭā était de Kaboul ; Thābit, lui, naquit musulman. »* (*Siyar*, t. 6 p. 394)
 
-### Sa Famille
-
-- **Son grand-père Zuta** : Capturé lors de la conquête de la Perse, puis affranchi
-- **Son père Thabit** : Né libre et musulman, a rencontré l'Imam Ali ibn Abi Talib رضي الله عنه
-- **Son éducation** : Dans un foyer de piété et de commerce honnête
-
-### La Rencontre qui Changea sa Vie
-
-<div class="scene-box">
-
-**📜 SCÈNE : La Décision de Sa Vie — Marché de Kufa, ~95 H**
-
-*Un jeune homme de 15 ans vend de la soie dans le souk. Le grand savant Sha'bi passe près de lui.*
-
-**Sha'bi** *(observant)* : « Ô jeune homme, je te vois intelligent et vif d'esprit. Va chercher la science ! »
-
-**Nu'man** *(hésitant)* : « Mais je suis commerçant, ô sheikh. C'est mon gagne-pain. »
-
-**Sha'bi** *(avec fermeté)* : « La science est meilleure que le commerce. Tu as un esprit brillant, ne le gaspille pas uniquement dans le commerce. »
-
-*Cette rencontre changea le cours de l'histoire du fiqh islamique.*
-
-</div>
-
-### Le Début de la Quête
-
-- **Touché par le conseil de Sha'bi** : Il commença à assister aux cercles de science
-- **Hammad ibn Abi Sulayman** : Son premier et principal maître
-- **Concilier science et commerce** : Il n'abandonna pas son commerce, qui lui assurait son indépendance
+Il naquit en 80, *« du vivant des derniers Compagnons »*, et vit Anas ibn Mālik quand celui-ci vint à Koufa (*Siyar*, t. 6 p. 391).
 
 ---
 
-## 📚 Partie 2 : Formation et Maîtrise
+## 🧵 Le Marchand de Koufa
 
-### 18 Ans avec Hammad
+Abū Ḥanīfa gagnait sa vie par le commerce. Al-'Ijlī : *« Il était khazzāz : il vendait le khazz »*, une étoffe. Son petit-fils ajoute : *« Sa boutique était connue, dans la maison de 'Amr ibn Ḥurayth. »* (*Siyar*, t. 6 p. 394)
 
-| Période | Détails |
-|---------|---------|
-| **Durée d'apprentissage** | 18 années complètes |
-| **Méthode** | Présence constante, apprentissage oral |
-| **Spécialisation** | Fiqh et raisonnement juridique |
-| **Confiance** | Hammad lui délègue en son absence |
-
-### La Mort du Maître
-
-- **120 H** : Décès de Hammad ibn Abi Sulayman
-- **Succession** : Abu Hanifa lui succède à la tête de son cercle à 40 ans
-- **Reconnaissance** : Les savants de Kufa le reconnaissent comme imam
-
-### Sa Méthodologie Unique
-
-| Caractéristique | Description |
-|-----------------|-------------|
-| **Questions hypothétiques** | Il étudie ce qui pourrait arriver avant que cela n'arrive |
-| **Débat collectif** | 40+ étudiants discutent chaque question |
-| **Ijtihad** | Il déduit les règles par qiyas et istihsan |
-| **Révision** | Il reconsidère ses fatawas s'il trouve une preuve plus forte |
-
-<div class="quote-box">
-
-**« Ce qui nous vient du Prophète ﷺ, nous l'acceptons sur la tête et les yeux. Ce qui nous vient des Compagnons, nous choisissons. Ce qui nous vient des Tabi'un, nous sommes des hommes et eux sont des hommes. »**
-
-— **Abu Hanifa**
-
-</div>
-
-### Son Cercle Scientifique
-
-- **Lieu** : Mosquée de Kufa
-- **Nombre d'étudiants** : Plus de 40 savants parmi les grands juristes
-- **Méthode** : Dialogue et discussion, pas de dictée
-- **Résultat** : La première école juridique méthodique
+Et il était généreux de ce qu'il gagnait. Al-Muthannā ibn Rajā' rapporte : *« Abū Ḥanīfa s'était imposé, s'il jurait par Allah, même en disant vrai, de donner un dinar en aumône ; et chaque fois qu'il dépensait pour sa famille, il donnait en aumône autant. »* (*Siyar*, t. 6 p. 400)
 
 ---
 
-## 💰 Partie 3 : Ascétisme et Intégrité
+## 📚 Ses Maîtres
 
-### Refus des Postes
+| Maître | Ce qu'en dit adh-Dhahabī | Source |
+|--------|---------------------------|--------|
+| **'Aṭā' ibn Abī Rabāḥ** | *« Son plus grand maître, et le meilleur d'entre eux, selon ce qu'il disait »* | *Siyar*, t. 6 p. 391 |
+| **Ḥammād ibn Abī Sulaymān** | *« Auprès de lui, il apprit le fiqh »* ; il l'accompagna dix-huit ans | *Siyar*, t. 6 p. 391 et 398 |
+| **Nāfi', az-Zuhrī, Hishām ibn 'Urwa…** | Parmi une longue liste de maîtres ; il rapporta même de Mālik, plus jeune que lui | *Siyar*, t. 6 p. 391-392 |
 
-| Offre | Sa Position |
-|-------|-------------|
-| **Juge sous les Omeyyades** | Refus catégorique |
-| **Juge sous les Abbassides** | Refus répété |
-| **Argent des gouvernants** | Refus de tout don |
-
-### Son Indépendance Financière
-
-- **Commerce de soie** : Source de revenus indépendante
-- **Honnêteté** : Réputé pour sa sincérité dans les transactions
-- **Générosité** : Il paie les dettes de ses étudiants et les aide
-
-<div class="scene-box">
-
-**📜 SCÈNE : L'Honnêteté en Commerce — Marché de Kufa**
-
-*Une femme vient à Abu Hanifa avec un tissu de soie à vendre.*
-
-**Abu Hanifa** : « À combien veux-tu le vendre ? »
-
-**La femme** : « Cent dirhams. »
-
-**Abu Hanifa** *(après examen)* : « Ceci vaut plus que cent. »
-
-**La femme** : « Deux cents alors. »
-
-**Abu Hanifa** : « Ceci vaut plus que cela. »
-
-*Elle continua à augmenter jusqu'à cinq cents dirhams, et il l'acheta à ce prix juste.*
-
-</div>
+Adh-Dhahabī ajoute : *« Il s'appliqua à chercher les traditions et voyagea pour cela. Quant au fiqh et à la finesse dans l'opinion et ses subtilités, c'est à lui qu'on aboutit ; les gens dépendent de lui en cela. »* (*Siyar*, t. 6 p. 392)
 
 ---
 
-## ⚔️ Partie 4 : L'Épreuve et la Prison
+## 🌙 L'Homme de la Nuit
 
-### Le Conflit avec le Pouvoir
+Abū Yūsuf raconte : *« Je marchais avec Abū Ḥanīfa quand j'entendis un homme dire à un autre : Voici Abū Ḥanīfa, qui ne dort pas la nuit. Abū Ḥanīfa dit : Par Allah, on ne dira pas de moi ce que je ne fais pas. »* Et depuis, il passait ses nuits en prière, en humilité et en invocation (*Siyar*, t. 6 p. 399).
 
-#### Sous les Omeyyades
+Al-Qāsim ibn Ma'n le vit passer une nuit entière à répéter ce verset en pleurant, jusqu'à l'aube (*Siyar*, t. 6 p. 401) :
 
-- **Yazid ibn Umar ibn Hubayra** : Lui proposa le poste de juge
-- **Son refus** : « Je n'en suis pas digne »
-- **La menace** : Il le menaça de le fouetter
-- **Sa fermeté** : Il accepta le fouet mais pas le poste
+> **﴿ بَلِ السَّاعَةُ مَوْعِدُهُمْ وَالسَّاعَةُ أَدْهَىٰ وَأَمَرُّ ﴾**
+>
+> *« L'Heure, plutôt, sera leur rendez-vous, et l'Heure sera plus terrible et plus amère »*
+>
+> — **[Al-Qamar : 46]**
 
-#### Sous les Abbassides
-
-- **Le Calife Abu Ja'far al-Mansur** : Le voulait comme juge de Bagdad
-- **Son refus répété** : « Je ne suis pas apte à juger »
-- **Sa ruse intelligente** : Quand al-Mansur insista, il argua de son inaptitude
-
-<div class="scene-box">
-
-**📜 SCÈNE : Fermeté Face au Calife — Prison de Kufa, 146 H**
-
-**Al-Mansur** *(furieux)* : « Pourquoi refuses-tu d'être mon juge ? »
-
-**Abu Hanifa** *(calmement)* : « Je ne suis pas digne de ce poste. »
-
-**Al-Mansur** *(indigné)* : « Tu mens ! Tu es le plus savant des hommes ! »
-
-**Abu Hanifa** *(avec sagesse)* : « Si je mens, je ne suis pas apte à juger car un menteur ne peut rendre la justice. Et si je dis vrai, croyez-moi : je n'en suis pas digne. »
-
-*Le calife ordonna de le fouetter, dix coups par jour pendant des semaines.*
-
-</div>
-
-### La Prison et la Torture
-
-| Détail | Description |
-|--------|-------------|
-| **Cause** | Refus du poste de juge |
-| **Punition** | Prison et flagellation |
-| **Nombre de coups** | Dix coups quotidiens |
-| **Durée** | Plusieurs semaines |
-| **Son attitude** | Jamais il ne céda |
-
-<div class="quote-box">
-
-**« Je ne vendrai pas ma religion pour leur monde. »**
-
-— **Abu Hanifa**
-
-</div>
+Un homme lui dit un jour : *« Crains Allah ! »* Il tressaillit, pâlit, baissa la tête, puis dit : *« Qu'Allah te récompense ! Comme les gens ont besoin, en tout temps, de quelqu'un qui leur dise cela ! »* (*Siyar*, t. 6 p. 400)
 
 ---
 
-## 🕌 Partie 5 : Caractère et Adoration
+## 🤝 Son Caractère
 
-### Son Adoration
-
-| Pratique | Description |
-|----------|-------------|
-| **Prière nocturne** | Debout toute la nuit durant toute sa vie |
-| **Lecture du Coran** | Nombreuses khatmas là où il mourut (selon les chroniqueurs) |
-| **Jeûne** | Il jeûnait fréquemment |
-| **Pèlerinage** | Entre 30 et 55 hajj selon les sources |
-
-### Son Caractère
-
-- **Humilité** : « Je suis un homme, je peux me tromper »
-- **Patience** : Il ne se mettait pas en colère contre ses contradicteurs
-- **Pardon** : Il ne gardait aucune rancune
-- **Générosité** : Il dépensait pour ses étudiants et payait leurs dettes
-
-<div class="quote-box">
-
-**Abu Yusuf dit** : « J'ai accompagné Abu Hanifa pendant **17 ans**, et je ne l'ai jamais vu dormir la nuit. »
-
-</div>
-
-### Son Prestige et sa Dignité
-
-- **Belle apparence** : Élégant dans sa tenue
-- **Parfumé** : On le reconnaissait à son parfum avant son arrivée
-- **Peu de paroles** : Il ne parlait que de science
-- **Respect** : Les princes le craignaient
+| Qui parle | Ce qu'il a vu | Source |
+|-----------|---------------|--------|
+| Son fils **Ḥammād** | *« Mon père était beau, le teint brun, de belle allure, très parfumé, imposant ; il ne parlait que pour répondre, et ne se mêlait pas de ce qui ne le regardait pas. »* | *Siyar*, t. 6 p. 399-400 |
+| **Ibn al-Mubārak** | *« Je n'ai jamais vu d'homme plus digne dans son assemblée, ni de meilleure tenue et de plus grande douceur qu'Abū Ḥanīfa. »* | *Siyar*, t. 6 p. 400 |
+| **Yazīd ibn Hārūn** | *« Je n'ai vu personne de plus indulgent qu'Abū Ḥanīfa. »* | *Siyar*, t. 6 p. 401 |
+| **Sharīk** | *« Abū Ḥanīfa gardait longtemps le silence, et avait une grande intelligence. »* | *Siyar*, t. 6 p. 400 |
 
 ---
 
-## 🌿 Partie 6 : Mort et Héritage
+## ⚖️ Le Refus et la Mort
 
-### Sa Mort
-
-| Information | Détails |
-|-------------|---------|
-| **Date du décès** | 150 H (767 CE) |
-| **Lieu** | Bagdad |
-| **Âge** | 70 ans |
-| **Cause** | En prison (selon certains) ou peu après sa libération |
-
-### Ses Funérailles
-
-- **Nombre de personnes** : Des dizaines de milliers prièrent sur lui (selon les chroniqueurs)
-- **Prières répétées** : On pria sur lui **6 fois** à cause de la foule
-- **Présence** : Savants, princes et gens du peuple
-- **Lieu d'enterrement** : Cimetière de Khayzuran, Bagdad
-
-<div class="scene-box">
-
-**📜 SCÈNE : Les Funérailles de l'Imam — Bagdad, 150 H**
-
-*Des foules immenses remplissent les rues de Bagdad. Les gens pleurent.*
-
-**Un homme présent** : « Par Allah, je n'ai jamais vu des funérailles pareilles ! »
-
-**Un autre** : « Aujourd'hui, le fiqh est mort. »
-
-*On pria sur lui six fois à cause de la multitude, et il fut enterré au cimetière de Khayzuran.*
-
-</div>
-
-### Ses Grands Disciples
-
-<!-- MINDMAP:abu-hanifa-students -->
-
-| Disciple | Accomplissement |
-|----------|-----------------|
-| **Abu Yusuf** | Grand Juge, diffusa le madhab |
-| **Muhammad ibn al-Hasan al-Shaybani** | Codifia les livres du madhab |
-| **Zufar ibn al-Hudhayl** | Le plus fort en qiyas |
-| **Al-Hasan ibn Ziyad al-Lu'lu'i** | Juriste et traditionniste |
-
-### Son Héritage Éternel
-
-- **Ses suiveurs aujourd'hui** : Plus de **500 millions** de musulmans
-- **Extension de son madhab** : Turquie, sous-continent indien, Asie centrale
-- **Son influence** : Premier à organiser le fiqh scientifiquement
-- **Ses livres** (transmis par ses élèves) : Al-Fiqh al-Akbar, Al-'Alim wal-Muta'allim
+Abū Ḥanīfa refusa toute sa vie la charge de juge. Ibn Hubayra le fit battre pour l'y contraindre, puis le calife al-Manṣūr le fit emprisonner (voir la leçon « Les Imams Face au Pouvoir »). Il mourut en 150, à soixante-dix ans (*Siyar*, t. 6 p. 395, 401 et 403).
 
 ---
 
-## 📊 Résumé de sa Vie
+## 🎓 Ses Élèves
 
-| Période | Années | Événements Majeurs |
-|---------|--------|-------------------|
-| **Enfance** | 80-95 H | Naissance, commerce, rencontre avec Sha'bi |
-| **Études** | 95-120 H | 18 ans avec Hammad |
-| **Leadership** | 120-146 H | Chef du cercle de Kufa |
-| **Épreuve** | 146-150 H | Prison et fermeté |
-| **Décès** | 150 H | Bagdad, 70 ans |
+Adh-Dhahabī en cite des dizaines, dont **Abū Yūsuf** le juge, **Muḥammad ibn al-Ḥasan ash-Shaybānī**, **Zufar ibn al-Hudhayl**, **'Abd Allāh ibn al-Mubārak**, **Wakī'** et **'Abd ar-Razzāq** (*Siyar*, t. 6 p. 393-394).
+
+Ibn al-Mubārak disait : *« Si Allah ne m'avait pas aidé par Abū Ḥanīfa et Sufyān, j'aurais été comme le reste des gens. »* Et al-Qāsim ibn Ma'n : *« Les gens ne se sont jamais assis auprès de quelqu'un de plus profitable qu'Abū Ḥanīfa. »* (*Siyar*, t. 6 p. 398)
 
 ---
 
-## 🎯 Conclusion
+## 🌟 Ce qu'on a Dit de Lui
 
-Abu Hanifa est le modèle du savant **ascète et indépendant** :
-
-- ✅ **Savoir immense** avec **grand ascétisme**
-- ✅ **Richesse licite** avec **refus des postes**
-- ✅ **Intelligence vive** avec **grande humilité**
-- ✅ **Fermeté** face à la torture et l'emprisonnement
-
-<div class="quote-box">
-
-**« Si le hadith est authentique, c'est mon madhab. »**
-
-— **Attribué à Abu Hanifa**
-
-</div>
+- **Yaḥyā ibn Ma'īn** : *« Abū Ḥanīfa était digne de confiance ; il ne rapportait un hadith que s'il le savait par cœur. »* (*Siyar*, t. 6 p. 395)
+- **Ash-Shāfi'ī** : *« En fiqh, les gens dépendent tous d'Abū Ḥanīfa. »* (*Siyar*, t. 6 p. 403)
+- **Adh-Dhahabī** : *« La primauté en fiqh et dans ses subtilités revient à cet imam : cela ne fait aucun doute. Sa vie mériterait deux volumes à elle seule. »* (*Siyar*, t. 6 p. 403)
 
 ---
 
-**Qu'Allah fasse miséricorde à l'Imam al-A'zam et le récompense pour l'Islam et les musulmans de la meilleure récompense**
+## 👨‍👦 Le Dépôt de son Fils
 
-والله الموفق والهادي إلى سواء السبيل
+Adh-Dhahabī raconte qu'à la mort d'Abū Ḥanīfa, il avait chez lui de nombreux dépôts dont les propriétaires étaient absents. Son fils Ḥammād les porta au juge pour qu'il les prenne. Le juge dit : *« Garde-les plutôt : tu en es digne. »* Ḥammād répondit : *« Pèse-les et prends-les, pour que mon père en soit quitte ; ensuite, fais ce que tu jugeras bon. »* Le juge passa des jours à les peser et à les compter ; Ḥammād resta caché jusqu'à ce qu'il les ait confiés à un homme sûr (*Siyar*, t. 6 p. 403).
+
+Le père avait gagné la confiance de tout Koufa ; le fils la lui rendit jusqu'au dernier dirham.
+
+---
+
+## 💭 Réflexion
+
+Abū Ḥanīfa arrive à Basra sûr de lui, et repart convaincu qu'il doit encore apprendre. Il a laissé une école entière parce qu'il a accepté, ce jour-là, de ne pas savoir. Quand as-tu découvert pour la dernière fois que tu ne savais pas ce que tu croyais savoir ?
+
+---
+
+## 📚 Résumé
+
+| Point | À retenir | Source |
+|-------|-----------|--------|
+| 👤 Identité | An-Nu'mān ibn Thābit, de Koufa, né en 80 | *Siyar*, t. 6 p. 390-391 |
+| 🧵 Métier | Marchand d'étoffes, généreux en aumônes | *Siyar*, t. 6 p. 394 et 400 |
+| 📚 Maîtres | 'Aṭā', et surtout Ḥammād, dix-huit ans | *Siyar*, t. 6 p. 391 et 398 |
+| 🌙 Piété | Ses nuits en prière ; « Comme les gens ont besoin de qui leur dise : Crains Allah » | *Siyar*, t. 6 p. 399-401 |
+| ⚖️ Fin | Refus de la charge de juge, mort en 150 | *Siyar*, t. 6 p. 401-403 |
+| 🌟 Rang | « En fiqh, les gens dépendent tous d'Abū Ḥanīfa » (ash-Shāfi'ī) | *Siyar*, t. 6 p. 403 |
+
+---
+
+## 📚 Sources et Références
+
+| Ouvrage | Auteur |
+|---------|--------|
+| **Le Coran** — Al-Qamar : 46 | — |
+| **Siyar A'lām an-Nubalā'** (éd. ar-Risāla) — t. 6 p. 390-403 | adh-Dhahabī |
+
+> 💡 **D'où viennent ces paroles ?** Les paroles de savants de cette leçon ont été lues dans l'ouvrage ci-dessus, aux tomes et pages indiqués. Pour aller plus loin, étudie ces sources auprès d'un maître : rapproche-toi des savants et des enseignants de confiance de ta ville, et pose-leur tes questions. ﴿ Demandez donc aux gens du rappel si vous ne savez pas ﴾ [An-Nahl : 43]
 `;

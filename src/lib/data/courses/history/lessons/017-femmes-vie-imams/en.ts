@@ -1,227 +1,85 @@
 /**
- * Islamic History - Lesson 17: Women in the Lives of the Imams
- * The role of mothers, wives, and daughters in forming the 4 Imams
+ * Islamic History - Lesson 017: Women in the Lives of the Imams
+ * English content: authentic scene, accounts read in adh-Dhahabī's Siyar
  */
 
-export const content = `# 👩‍🏫 Women in the Lives of the Imams
+export const content = `# 👩 Women in the Lives of the Imams
 
-> **"فَالْزَمْهَا فَإِنَّ الْجَنَّةَ تَحْتَ رِجْلَيْهَا"**
-> "Stay with her, for Paradise is beneath her feet." — the Prophet ﷺ, to a man who wanted to go to battle while his mother was alive
-> — **[an-Nasāʾī 3104, hasan sahih]**
+> Aḥmad ibn Ḥanbal told his son Ṣāliḥ: *"My mother had pierced my ears and put two pearls in them. When I grew up, I took them out; she kept them, then gave them to me. I sold them for about thirty dirhams."* (adh-Dhahabī, *Siyar A'lām an-Nubalā'*, vol. 11 p. 179)
 
----
-
-## 📖 Introduction
-
-Behind every great imam, there are **exceptional women**. Mothers who raised, wives who supported, and daughters who transmitted knowledge. This lesson reveals the crucial role of women in shaping these giants.
+A widow raising her son alone, keeping his two pearls for years, then giving them back to him when he needs them. Behind the four imams there are mothers, sisters, wives. This lesson gives them back their place.
 
 ---
 
-## 👩 Part 1: The Mothers of the Imams
+## 🤱 Mothers Who Raised Orphans
 
-### The Mother of Abu Hanifa
+**Ash-Shāfi'ī's mother.** Her husband died young. *"Fearing her son would be lost"*, she left Gaza with him, at the age of two, for Mecca, the land of his ancestors (*Siyar*, vol. 10 p. 6). Ash-Shāfi'ī remembered: *"I was an orphan, raised by my mother, and she had nothing to give the schoolteacher."* (*Siyar*, vol. 10 p. 11)
 
-| Information | Details |
-|-------------|---------|
-| **Name** | Not specified |
-| **Origin** | Persian |
-| **Her role** | Raised him in piety and honest trade |
+**Aḥmad's mother.** Her husband, a soldier of Marw, also died young. Her son Ṣāliḥ relates: *"My father was brought from Marw while still in his mother's womb; his father died young, and his mother took care of him."* (*Siyar*, vol. 11 p. 179)
 
-### The Mother of Imam Malik
+Two of the four imams were raised by mothers on their own. It was they who led them to the teachers' doors.
 
-<div class="scene-box">
-
-**📜 SCENE: The Eternal Advice — Family Home in Medina, ~105 H**
-
-*The mother dresses her son Malik in his finest clothes.*
-
-**Malik** *(enthusiastically)*: "I want to seek knowledge, O mother!"
-
-**The mother** *(wisely)*: "Go to Rabi'a, sit with him, and **learn his manners before his knowledge**."
-
-*Malik kept this advice all his life, and became the very example of dignity and respect.*
-
-</div>
-
-| Impact | Result |
-|--------|--------|
-| **Manners before knowledge** | Malik became the most respected of scholars |
-| **Early guidance** | She chose the best teachers for him |
-| **Continuous support** | She supported him throughout his journey |
-
-### The Mother of Imam al-Shafi'i
-
-| Information | Details |
-|-------------|---------|
-| **Name** | From Banu al-Azd |
-| **Situation** | Poor widow |
-| **The great decision** | Brought him from Gaza to Mecca when he was 2 years old |
-
-<div class="quote-box">
-
-**Why did she move him?**
-- So he would be near his family and clan
-- So he would grow up in Mecca near the Haram
-- To preserve his Qurayshi lineage
-
-</div>
-
-### The Mother of Imam Ahmad
-
-| Information | Details |
-|-------------|---------|
-| **Name** | Safiyya bint Maymuna |
-| **Situation** | Poor widow |
-| **Sacrifice** | Raised him alone in difficult conditions |
-
-<div class="scene-box">
-
-**📜 SCENE: Before Dawn — Baghdad, ~170 H**
-
-*A cold winter night. Ahmad's mother wakes her little boy.*
-
-**The mother**: "Get up, my son, I've prepared warm water for ablution."
-
-**Ahmad** *(6 years old)*: "It's cold, mother!"
-
-**The mother**: "Seeking knowledge is worth it. Let's go."
-
-*She carried him on her shoulders in the darkness to the mosque, and waited for him until the lesson ended.*
-
-</div>
+**Mālik's mother.** Adh-Dhahabī gives us her name: **'Āliya bint Sharīk al-Azdiyya** (*Siyar*, vol. 8 p. 49).
 
 ---
 
-## 💑 Part 2: The Wives of the Imams
+## 🏠 Mālik's Sister
 
-### The Wives of Abu Hanifa
+Mālik's sister was asked what her brother did at home, far from the crowds pressing at his door. She answered in two words: *"The Qur'an, recitation."* (from Ibn Wahb, *Siyar*, vol. 8 p. 111)
 
-- **Few details** are mentioned about his wife
-- **One son**: Hammad, who was a scholar
-- **Independence**: He devoted himself to knowledge and commerce
+It is through her that we know what the imam of Medina did when no one could see him.
 
-### The Wives of Imam Malik
+---
 
-| Wife | Impact |
+## 💞 Aḥmad's Wives
+
+Aḥmad used to say: *"I married at forty, and Allah granted me much good."* (from Ḥanbal, *Siyar*, vol. 11 p. 185)
+
+His first wife, **'Abbāsa**, gave him his son Ṣāliḥ; after her death, he married **Rayḥāna**, mother of 'Abd Allāh (from his grandson Zuhayr, *Siyar*, vol. 11 p. 332). One day he mentioned 'Abbāsa, asked mercy for her, and said:
+
+*"We stayed together twenty years without disagreeing over a single word."* (from al-Marrūdhī, *Siyar*, vol. 11 p. 332)
+
+**Ḥusn**, the mother of his last children, told of their poverty: she suggested to him that he sell one of her anklets; he asked her: *"Are you willing?"* It was sold for eight and a half dinars, which he spent during her pregnancy. When their son was born, he said: *"Ḥusn, I own nothing but this dirham."* And she adds: *"When he had nothing, he was glad that day."* (*Siyar*, vol. 11 p. 332)
+
+---
+
+## 📚 A Woman among Mālik's Sources
+
+Among those from whom Mālik narrated sayings, adh-Dhahabī names a woman: **'Ā'isha bint Sa'd** (*Siyar*, vol. 8 p. 51-52). The next lesson presents other women scholars of those early centuries.
+
+---
+
+## 🕊️ Sixty Thousand Women
+
+At Aḥmad's funeral, 'Abd al-Wahhāb al-Warrāq relates that nearly sixty thousand women were counted at the graves, come to pray for him (*Siyar*, vol. 11 p. 339).
+
+---
+
+## 💭 Reflection
+
+A mother who keeps two pearls for her son, a sister who knows what her brother does in private, a wife who sells her jewellery and rejoices with her husband on the days he has nothing: the history books keep only a few lines about them, and yet, without them, we would not have these imams. Who are, in your life, those discreet people without whom you would not be where you are?
+
+---
+
+## 📚 Summary
+
+| Woman | What we know of her | Source |
+|-------|---------------------|--------|
+| 🤱 Ash-Shāfi'ī's mother | A widow, she takes him to Mecca and raises him in poverty | *Siyar*, vol. 10 p. 6 and 11 |
+| 🤱 Aḥmad's mother | A widow, she raises him; the two pearls | *Siyar*, vol. 11 p. 179 |
+| 🤱 Mālik's mother | 'Āliya bint Sharīk al-Azdiyya | *Siyar*, vol. 8 p. 49 |
+| 🏠 Mālik's sister | "The Qur'an, recitation" | *Siyar*, vol. 8 p. 111 |
+| 💞 'Abbāsa | Twenty years without a word of disagreement | *Siyar*, vol. 11 p. 332 |
+| 💞 Ḥusn | The anklet sold, the dirham shared | *Siyar*, vol. 11 p. 332 |
+| 📚 'Ā'isha bint Sa'd | Among Mālik's sources | *Siyar*, vol. 8 p. 52 |
+
+---
+
+## 📚 Sources and References
+
+| Work | Author |
 |------|--------|
-| **Fatima bint Anas** | Mother of his children |
-| **Umm walad (slave)** | Gave him some of his children |
+| **Siyar A'lām an-Nubalā'** (ar-Risāla ed.) — vol. 8 p. 49, 51-52 and 111; vol. 10 p. 6 and 11; vol. 11 p. 179, 185, 332 and 339 | adh-Dhahabī |
 
-### The Wife of Imam al-Shafi'i
-
-| Information | Details |
-|-------------|---------|
-| **Lineage** | Descendant of 'Uthman ibn 'Affan رضي الله عنه |
-| **Patience** | Endured his many travels |
-| **Children** | Gave him Abu 'Uthman and Zaynab |
-
-### The Wives of Imam Ahmad
-
-| Wife | Impact |
-|------|--------|
-| **'Abbasa bint al-Fadl** | Mother of Salih, patient during the trial |
-| **Rayhana** | Mother of 'Abd Allah, narrator of the Musnad |
-
-<div class="quote-box">
-
-**The role of wives during trials:**
-- They patiently bore their husbands' absence
-- They raised the children alone
-- They supported their husbands emotionally
-- They kept their homes during hardships
-
-</div>
-
----
-
-## 👧 Part 3: The Daughters of the Imams
-
-### The Daughters of Imam Malik
-
-- **Fatima bint Malik**: Memorized the Muwatta and transmitted it
-- She passed on her father's knowledge to future generations
-
-### Zaynab bint al-Shafi'i
-
-- **Knowledge**: She learned from her father
-- **Transmission**: She reported some of his sayings
-
----
-
-## 📚 Part 4: Women Who Studied with the Imams
-
-### Students of Imam Malik
-
-| Student | Role |
-|---------|------|
-| **'Aisha bint Sa'd** | Transmitted from him |
-| **Women of Medina** | Attended his lessons in the mosque |
-
-### Ijaza for Women
-
-<div class="quote-box">
-
-**The Imams authorized women:**
-- Malik granted ijaza to women for transmission
-- Al-Shafi'i taught in the presence of women
-- Ahmad was asked about teaching women and authorized it
-
-</div>
-
----
-
-## 🌟 Part 5: Lessons Learned
-
-### 1. The Decisive Role of the Mother
-
-| Mother | Impact |
-|--------|--------|
-| **Malik's mother** | Taught him manners before knowledge |
-| **Al-Shafi'i's mother** | Moved him to a better environment |
-| **Ahmad's mother** | Sacrificed her sleep and comfort |
-
-### 2. The Patience of Wives
-
-- They were patient with poverty
-- They were patient with travel
-- They were patient with trials
-
-### 3. Knowledge Transmission through Daughters
-
-- Daughters memorized their fathers' knowledge
-- They transmitted it to the next generations
-- They were part of the chain of transmission
-
----
-
-## 📊 Summary
-
-| Imam | Mother | Wife | Daughters |
-|------|--------|------|-----------|
-| **Abu Hanifa** | Raised him in piety | Supported him | - |
-| **Malik** | Advice on manners | Patient with him | Fatima memorized the Muwatta |
-| **Al-Shafi'i** | Moved him to Mecca | From 'Uthman's family | Zaynab |
-| **Ahmad** | Carried him to the mosque | Patient in the trial | - |
-
----
-
-## 🎯 Conclusion
-
-Women were an **essential pillar** in the lives of the Imams:
-
-- ✅ **Mothers** educated, sacrificed, and guided
-- ✅ **Wives** were patient, supportive, and kept the homes
-- ✅ **Daughters** learned and transmitted knowledge
-
-<div class="quote-box">
-
-**"May Allah have mercy on a mother who carried her child toward knowledge."**
-
-</div>
-
----
-
-**May Allah reward the women of this Ummah with the best reward**
-
-والله الموفق والهادي إلى سواء السبيل
+> 💡 **Where do these words come from?** The words in this lesson were read in the book above, at the volumes and pages given. To go further, study these sources with a teacher: draw close to the scholars and trusted teachers of your town, and put your questions to them. ﴿ So ask the people of the message if you do not know ﴾ [An-Nahl : 43]
 `;

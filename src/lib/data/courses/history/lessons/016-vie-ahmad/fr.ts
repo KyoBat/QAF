@@ -1,380 +1,92 @@
 /**
- * Histoire Islamique - Leçon 16 : La Vie de l'Imam Ahmad ibn Hanbal
- * Biographie complète de l'Imam des Gens de la Sunna (164-241 H)
+ * Histoire Islamique - Leçon 016 : La Vie de l'Imam Aḥmad ibn Ḥanbal (164-241 H)
+ * Contenu en français : scène authentique, récits lus dans le Siyar d'adh-Dhahabī (t. 11 p. 177-339)
  */
 
-export const content = `# 🕌 La Vie de l'Imam Ahmad ibn Hanbal (164-241 H)
+export const content = `# 🟣 La Vie de l'Imam Aḥmad ibn Ḥanbal (164-241 H)
 
-> **« Ahmad est trop grand pour que quiconque dise qu'il est le meilleur »**
-> — **L'Imam al-Shafi'i**
+> Aḥmad a raconté à son fils 'Abd Allāh : *« J'arrivai à Ṣan'ā' avec Yaḥyā ibn Ma'īn. Je partis chez 'Abd ar-Razzāq, dans son village. Comme j'allais frapper à la porte, un épicier, en face de sa maison, me dit : Chut ! Ne frappe pas : le shaykh inspire la crainte. Je m'assis donc jusqu'à peu avant le coucher du soleil. Il sortit ; je bondis vers lui, des hadiths que j'avais choisis à la main. Je le saluai et lui dis : Rapporte-moi ceux-ci, qu'Allah te fasse miséricorde, car je suis un étranger. Il me demanda : Qui es-tu ? — et il me rabroua. Je dis : Je suis Aḥmad ibn Ḥanbal. Alors il se fit petit, me serra contre lui et dit : Par Allah, c'est toi, Abū 'Abd Allāh ? Puis il prit les hadiths et se mit à les lire jusqu'à ce qu'il fasse nuit. »* (adh-Dhahabī, *Siyar A'lām an-Nubalā'*, t. 11 p. 192)
 
----
-
-## 📖 Introduction
-
-Il est **l'Imam des Gens de la Sunna et de la Communauté**, l'auteur du grand Musnad, et le symbole de la fermeté sur la vérité. Il vécut **77 ans** remplis de jihad scientifique, et endura une épreuve que personne n'avait endurée avant ou après lui. Ses funérailles furent suivies par **des centaines de milliers** de personnes.
-
-<!-- TIMELINE:ahmad-life -->
+Un homme déjà célèbre attend des heures devant une porte, sans frapper, pour quelques hadiths. Voici la vie de celui qui a traversé l'Arabie pour la science, et a tenu tête aux califes.
 
 ---
 
-## 🌅 Partie 1 : Enfance et Formation
+## 👤 Qui Était-il ?
 
-### Naissance et Origines
+*« Aḥmad ibn Muḥammad ibn Ḥanbal… ash-Shaybānī, de Marw puis de Bagdad, l'un des imams illustres »* (*Siyar*, t. 11 p. 177-178).
 
-| Information | Détails |
-|-------------|---------|
-| **Nom complet** | Ahmad ibn Muhammad ibn Hanbal al-Shaybani |
-| **Surnom** | Abu 'Abd Allah |
-| **Naissance** | Bagdad, 164 H (780 CE) |
-| **Lignée** | Arabe Shaybani, de Dhu Madhhij |
-| **Orphelin** | Son père mourut avant ou peu après sa naissance |
-
-### Sa Famille
-
-- **Son père Muhammad** : Était soldat, mourut jeune
-- **Sa mère Safiyya** : Veuve pauvre, l'éleva seule
-- **La condition** : Une famille pauvre et démunie
-
-<div class="scene-box">
-
-**📜 SCÈNE : La Mère Patiente — Bagdad, ~170 H**
-
-*La mère d'Ahmad le réveille des heures avant l'aube.*
-
-**La mère** *(tendrement)* : « Lève-toi, mon fils. »
-
-**Le petit Ahmad** *(à six ans)* : « Où allons-nous, mère ? »
-
-**La mère** : « À la mosquée. Je t'ai préparé de l'eau chaude pour les ablutions. Le froid est intense et la nuit est sombre. Mais la quête du savoir en vaut la peine. »
-
-*Elle le porta sur ses épaules dans l'obscurité jusqu'à la mosquée, et l'attendit jusqu'à la fin du cours.*
-
-</div>
-
-### Le Début de la Quête
-
-- **Son âge au début** : 15 ans
-- **Ses premiers maîtres** : Abu Yusuf (disciple d'Abu Hanifa)
-- **La première spécialisation** : Le hadith prophétique
-- **La passion** : L'amour de collecter les hadiths
+Son père, un soldat de Marw, mourut jeune, vers trente ans ; Aḥmad fut élevé orphelin. Il disait : *« Je suis né au mois de Rabī' al-Awwal de l'an 164. »* Son fils Ṣāliḥ : *« Mon père fut apporté de Marw alors qu'il était encore dans le ventre de sa mère ; son père mourut jeune, et sa mère s'occupa de lui. »* (*Siyar*, t. 11 p. 179)
 
 ---
 
-## 📚 Partie 2 : Le Collecteur de Hadiths
+## 📚 La Quête
 
-### Ses Voyages en Quête du Savoir
+Il commença à chercher la science *« à quinze ans, l'année de la mort de Mālik »*, et entendit beaucoup Hushaym (*Siyar*, t. 11 p. 180). Puis il voyagea, jusqu'au Yémen.
 
-| Lieu | But |
-|------|-----|
-| **Bagdad** | Formation initiale |
-| **Kufa** | Hadiths d'Iraq |
-| **Basra** | Les muhaddithun de Basra |
-| **La Mecque et Médine** | Pèlerinage et hadiths du Hijaz |
-| **Yémen** | 'Abd al-Razzaq al-San'ani |
-| **Syrie** | Hadiths de Syrie |
+Le voyage coûtait cher. Isḥāq ibn Rāhawayh raconte : *« Quand Aḥmad partit chez 'Abd ar-Razzāq, il n'eut plus d'argent ; il se loua alors à des chameliers jusqu'à arriver à Ṣan'ā'. Ses compagnons lui proposèrent de l'aider : il refusa. »* (*Siyar*, t. 11 p. 214)
 
-<div class="scene-box">
-
-**📜 SCÈNE : Le Voyageur Infatigable — Route vers Sanaa, ~185 H**
-
-*Ahmad marche pieds nus des centaines de miles à travers le désert.*
-
-**Compagnon de voyage** : « Ô Ahmad, pourquoi toute cette souffrance ? »
-
-**Ahmad** *(avec foi)* : « Pour un seul hadith du Messager d'Allah ﷺ, je traverserais le désert. »
-
-*Selon les chroniqueurs, il collecta des centaines de milliers de hadiths, et en sélectionna environ 27 000 pour son Musnad (plus de 30 000 avec les répétitions).*
-
-</div>
-
-### Ses Grands Maîtres
-
-| Maître | Ce qu'il apprit de lui |
-|--------|------------------------|
-| **Abu Yusuf** | Le fiqh hanafite |
-| **Al-Shafi'i** | Les Usul al-Fiqh, la méthodologie de déduction |
-| **Sufyan ibn 'Uyayna** | Le hadith |
-| **'Abd al-Razzaq al-San'ani** | Le grand Musannaf |
-| **Yahya ibn Sa'id al-Qattan** | La science des hommes |
-
-### Le Nombre de ses Maîtres
-
-- **Plus de 280 sheikhs** : Il apprit d'eux
-- **La précision** : Il ne rapportait que de personnes fiables
-- **La mémorisation** : Selon les traditionnistes, il mémorisait des centaines de milliers de hadiths avec leurs chaînes
+Et 'Abd ar-Razzāq lui-même, les larmes aux yeux, racontait : *« J'appris qu'il n'avait plus d'argent. Je le pris par la main, l'emmenai derrière la porte, sans personne avec nous, et lui dis : Nous n'avons jamais beaucoup de dinars chez nous ; mais j'en ai trouvé dix chez les femmes : prends-les. Il me répondit : Ô Abū Bakr, si j'acceptais quelque chose de quelqu'un, je l'accepterais de toi. »* (*Siyar*, t. 11 p. 192-193)
 
 ---
 
-## 📖 Partie 3 : Le Musnad
+## 🧠 Sa Mémoire
 
-### Son Plus Grand Ouvrage
-
-| Information | Détails |
-|-------------|---------|
-| **Nom** | Al-Musnad |
-| **Nombre de hadiths** | Environ 27 000 (plus de 30 000 avec les répétitions) |
-| **Méthode** | Classé par noms des Compagnons |
-| **Sources** | Sélectionné parmi des centaines de milliers de hadiths |
-
-<div class="quote-box">
-
-**« Ne rapportez que de ceux dont vous avez confiance en leur religion et leur intégrité. »**
-
-— **L'Imam Ahmad**
-
-</div>
-
-### Ses Autres Livres
-
-- **Al-Zuhd** : Sur la piété et l'ascétisme
-- **Al-Sunna** : Sur la croyance
-- **Al-Ashriba** : Les règles des boissons
-- **Al-Risala** : Sur le fiqh et les règles
+Abū Zur'a dit à son fils 'Abd Allāh : *« Ton père connaît par cœur un million de hadiths. »* — *« Comment le sais-tu ? »* — *« Je les ai révisés avec lui, et j'ai pris de lui les chapitres. »* Adh-Dhahabī commente : *« C'est un récit authentique sur l'étendue de la science d'Abū 'Abd Allāh. Ils comptaient dans ce nombre les répétitions, les traditions des Compagnons, les fatwas des Successeurs, les explications… »* (*Siyar*, t. 11 p. 187)
 
 ---
 
-## ⚔️ Partie 4 : La Grande Épreuve (Al-Mihna)
+## 🌾 Son Ascèse
 
-### Le Contexte
+Isḥāq ibn Hāni' voulut un jour lui préparer une natte et un coussin pour s'asseoir. Aḥmad sortit avec ses livres et son encrier : *« Qu'est-ce que cela ? Enlève-le. Le renoncement ne sied qu'avec le renoncement. »* Et il s'assit sur la terre (*Siyar*, t. 11 p. 325).
 
-| Information | Détails |
-|-------------|---------|
-| **Début** | 218 H |
-| **Cause** | Le Calife al-Ma'mun adopte la doctrine des Mu'tazilites |
-| **La question** | Affirmer que le Coran est créé |
-| **L'obligation** | Forcer les savants à adopter cette croyance |
-
-### La Position d'Ahmad
-
-<div class="scene-box">
-
-**📜 SCÈNE : Le Début de l'Épreuve — Bagdad, 218 H**
-
-*Les soldats emmènent Ahmad enchaîné au palais du calife.*
-
-**Al-Ma'mun** *(par lettre)* : « Dites-lui : Dis que le Coran est créé ! »
-
-**Ahmad** *(calmement)* : « Apportez-moi un verset ou un hadith. Où est la preuve ? »
-
-**Le vizir** : « Soit tu le dis, soit la prison et la mort ! »
-
-**Ahmad** : « Le Livre d'Allah n'est pas créé. C'est ce que je crois. »
-
-*Il fut mis en prison, enchaîné.*
-
-</div>
-
-### 28 Mois de Torture
-
-| Détail | Description |
-|--------|-------------|
-| **Prison** | 28 mois dans l'obscurité |
-| **Chaînes** | Enchaîné avec de lourdes chaînes |
-| **Flagellation** | Plus de 80 coups (certains disent 100+) |
-| **Évanouissements** | Il s'évanouit plusieurs fois |
-| **Attitude** | Il ne céda jamais |
-
-<div class="scene-box">
-
-**📜 SCÈNE : Le Martyr Fouetté — Prison de Bagdad, 220 H**
-
-*Ahmad est suspendu entre deux poteaux, son dos saigne.*
-
-**Le bourreau** *(après chaque coup)* : « Dis : Le Coran est créé ! Et tu seras libéré ! »
-
-**Ahmad** *(d'une voix faible)* : « Apportez-moi une preuve du Livre ou de la Sunna. »
-
-**Le Calife al-Mu'tasim** *(furieux)* : « Frappez-le ! »
-
-*Après le 80e coup, il tomba évanoui. Le calife ordonna d'arrêter.*
-
-**Ahmad** *(plus tard)* : « J'ai pardonné à tous ceux qui m'ont fouetté, sauf aux innovateurs. »
-
-</div>
-
-### La Chute des Autres Savants
-
-- **Beaucoup de savants** : Dirent que le Coran est créé sous la torture
-- **Certains** : Moururent sous la torture
-- **Ahmad** : Seul à tenir jusqu'au bout
-
-<div class="quote-box">
-
-**« S'ils me disaient : Dis ce que nous avons dit et tu seras libre, je ne le dirais pas. »**
-
-— **L'Imam Ahmad**
-
-</div>
+'Abd ar-Razzāq, qui avait connu ath-Thawrī, Mālik et Ibn Jurayj, disait : *« Je n'ai vu personne de plus versé en fiqh ni de plus scrupuleux qu'Aḥmad ibn Ḥanbal. »* (*Siyar*, t. 11 p. 195)
 
 ---
 
-## 🌟 Partie 5 : Victoire et Honneur
+## ⚖️ L'Épreuve
 
-### La Fin de l'Épreuve
-
-| Événement | Date |
-|-----------|------|
-| **Mort d'al-Ma'mun** | 218 H (avant l'exécution de la sentence) |
-| **Règne d'al-Mu'tasim** | L'épreuve continua |
-| **Règne d'al-Wathiq** | L'épreuve continua |
-| **Règne d'al-Mutawakkil** | 234 H : Fin officielle de l'épreuve |
-
-### La Réhabilitation
-
-- **Al-Mutawakkil** : Réhabilita Ahmad
-- **Refus des cadeaux** : Ahmad refusa l'argent du calife
-- **Humilité** : Il vécut pauvrement jusqu'à sa mort
-- **Enseignement** : Son cercle reprit avec des milliers d'étudiants
-
-<div class="quote-box">
-
-**« La vérité ne se négocie pas. »**
-
-— **L'Imam Ahmad**
-
-</div>
+Quand on voulut imposer aux savants de dire que le Coran est « créé », Aḥmad refusa. Il fut emprisonné vingt-huit mois et fouetté devant le calife al-Mu'taṣim, en répétant : *« Donnez-moi quelque chose du Livre d'Allah ou de la Sunna de Son Messager, et je le dirai. »* (voir la leçon « Les Imams Face au Pouvoir » ; *Siyar*, t. 11 p. 251-252)
 
 ---
 
-## 🕌 Partie 6 : Caractère et Adoration
+## 🌅 Sa Mort
 
-### Son Ascétisme
+Son fils Ṣāliḥ raconte : *« Au début de Rabī' al-Awwal de l'an 241, mon père eut de la fièvre, la nuit du mercredi. »* (*Siyar*, t. 11 p. 334). Il mourut le vendredi 12 Rabī' al-Awwal ; *« les gens crièrent, les voix s'élevèrent en pleurs, au point qu'on aurait dit que le monde tremblait ; les ruelles et les rues furent pleines »* (*Siyar*, t. 11 p. 337).
 
-| Qualité | Description |
-|---------|-------------|
-| **L'argent** | Refusa tout l'argent des califes |
-| **Vêtements** | Un habit rapiécé |
-| **Nourriture** | Mangeait très peu |
-| **Maison** | Une demeure modeste |
-
-### Son Adoration
-
-- **Prière nocturne** : Toute sa vie
-- **Jeûne** : Jeûnait fréquemment
-- **Le Coran** : Le complétait chaque sept jours
-- **Invocation** : Longues invocations en prosternation
-
-<div class="quote-box">
-
-**« Je n'ai jamais écrit un hadith sans l'avoir pratiqué. Même quand j'ai lu que le Prophète ﷺ s'est fait faire une saignée et a payé le médecin, je me suis fait faire une saignée et j'ai payé. »**
-
-— **L'Imam Ahmad**
-
-</div>
-
-### Son Humilité
-
-- **Il ne se voyait pas** : Il disait « Qui suis-je ? »
-- **Il détestait les éloges** : Il souffrait quand on le louait
-- **L'isolement** : Il aimait se retirer pour le savoir et l'adoration
+'Abd al-Wahhāb al-Warrāq rapporte qu'on estima la foule de ses funérailles à près d'un million de personnes, et qu'on compta près de soixante mille femmes ; *« les gens ouvrirent les portes de leurs maisons dans les rues et les ruelles, en appelant : Qui veut faire ses ablutions ? »* (*Siyar*, t. 11 p. 339)
 
 ---
 
-## 🌿 Partie 7 : Mort et Héritage
+## 🎓 Ses Fils et ses Élèves
 
-### Sa Maladie
-
-- **Début de la maladie** : Rabi' al-Awwal 241 H
-- **Durée** : Plusieurs jours
-- **Sa patience** : Il ne se plaignit pas
-
-### Sa Mort
-
-| Information | Détails |
-|-------------|---------|
-| **Date du décès** | 12 Rabi' al-Awwal 241 H (855 CE) |
-| **Lieu** | Bagdad |
-| **Âge** | 77 ans |
-| **Dernières paroles** | « Pas encore, pas encore » (refusant Satan) |
-
-### Ses Funérailles Légendaires
-
-<div class="scene-box">
-
-**📜 SCÈNE : Des Funérailles Jamais Vues — Bagdad, 241 H**
-
-*Tout Bagdad sort pour accompagner l'Imam.*
-
-**Un témoin oculaire** : « Par Allah, je n'ai jamais vu des funérailles pareilles ! »
-
-**Un autre** : « Des foules immenses ! Les chroniqueurs parlent de centaines de milliers de personnes ! »
-
-*On pria sur lui à la mosquée, puis dans les rues, et les gens continuèrent à prier sur sa tombe pendant trois jours.*
-
-</div>
-
-### Les Chiffres des Funérailles
-
-| Détail | Nombre |
-|--------|--------|
-| **Nombre de personnes** | Centaines de milliers (selon les chroniqueurs) |
-| **Jours de deuil** | 3 jours à Bagdad |
-| **Convertis ce jour-là** | Des milliers (selon les sources) |
-| **Repentis** | Des milliers revinrent à la prière |
-
-### Le Lieu d'Enterrement
-
-- **Cimetière d'al-Karkh** : À Bagdad
-- **Aujourd'hui** : Le mausolée de l'Imam Ahmad existe toujours
+Ses deux fils transmirent sa science : **Ṣāliḥ**, et **'Abd Allāh**, *« le transmetteur de son père, parmi les grands imams »*, mort en 290 (*Siyar*, t. 11 p. 333). La leçon « Leurs Élèves » présente ceux qui ont porté son école.
 
 ---
 
-## 👥 Partie 8 : Disciples et Héritage
+## 💭 Réflexion
 
-### Ses Grands Disciples
-
-<!-- MINDMAP:ahmad-students -->
-
-| Disciple | Accomplissement |
-|----------|-----------------|
-| **Salih ibn Ahmad** | Son fils, narrateur de ses paroles |
-| **'Abd Allah ibn Ahmad** | Son fils, compila le Musnad |
-| **Abu Dawud al-Sijistani** | Auteur des Sunan |
-| **Al-Athram** | Grand juriste |
-
-### Son Héritage Éternel
-
-- **Ses suiveurs aujourd'hui** : Plus de **50 millions** de musulmans
-- **Extension de son madhab** : Arabie Saoudite, Golfe, parties de Syrie et d'Iraq
-- **Le Musnad** : Parmi les plus grands livres de hadith
-- **La fermeté** : Symbole de résistance dans la vérité
+Aḥmad a refusé les dix dinars d'un maître qui l'aimait, l'argent de Yazīd ibn Hārūn, la natte d'Isḥāq ibn Hāni'. Il a préféré se louer aux chameliers. Ce n'était pas de la fierté : il voulait que rien ne le lie, sinon la science. Qu'est-ce qui, aujourd'hui, nous lie et nous empêche de dire la vérité ?
 
 ---
 
-## 📊 Résumé de sa Vie
+## 📚 Résumé
 
-| Période | Années | Événements Majeurs |
-|---------|--------|-------------------|
-| **Enfance** | 164-179 H | Naissance orphelin, début de la quête |
-| **Voyages** | 179-200 H | Collecte de hadiths des pays |
-| **Enseignement** | 200-218 H | Grands cercles de Bagdad |
-| **Épreuve** | 218-234 H | Prison, torture et résistance |
-| **Honneur** | 234-241 H | Retour du statut, enseignement |
-| **Décès** | 241 H | Bagdad, 77 ans |
-
----
-
-## 🎯 Conclusion
-
-Ahmad ibn Hanbal est le modèle du savant **résistant et patient** :
-
-- ✅ **Orphelin pauvre** devenu l'imam de la Oumma
-- ✅ **Collecta** plus de 30 000 hadiths
-- ✅ **Résista** à la torture et ne céda jamais
-- ✅ **Accompagné** par des foules immenses à ses funérailles
-
-<div class="quote-box">
-
-**« La vérité ne se négocie pas. »**
-
-— **L'Imam Ahmad ibn Hanbal**
-
-</div>
+| Point | À retenir | Source |
+|-------|-----------|--------|
+| 👤 Identité | Aḥmad ibn Ḥanbal ash-Shaybānī, né en 164, orphelin | *Siyar*, t. 11 p. 177-179 |
+| 📚 Quête | À quinze ans ; jusqu'au Yémen, loué aux chameliers | *Siyar*, t. 11 p. 180 et 214 |
+| 🧠 Mémoire | « Un million de hadiths », répétitions comprises | *Siyar*, t. 11 p. 187 |
+| 🌾 Ascèse | Il refuse les dons ; « le renoncement ne sied qu'avec le renoncement » | *Siyar*, t. 11 p. 192-193 et 325 |
+| ⚖️ Épreuve | Prison et fouet, pour un verset ou un hadith | *Siyar*, t. 11 p. 251-252 |
+| 🌅 Fin | Mort en 241 ; des funérailles immenses | *Siyar*, t. 11 p. 334-339 |
 
 ---
 
-**Qu'Allah fasse miséricorde à l'Imam des Gens de la Sunna et le récompense pour l'Islam et les musulmans de la meilleure récompense**
+## 📚 Sources et Références
 
-والله الموفق والهادي إلى سواء السبيل
+| Ouvrage | Auteur |
+|---------|--------|
+| **Siyar A'lām an-Nubalā'** (éd. ar-Risāla) — t. 11 p. 177-180, 187, 192-195, 214, 251-252, 325 et 333-339 | adh-Dhahabī |
+
+> 💡 **D'où viennent ces paroles ?** Les paroles de savants de cette leçon ont été lues dans l'ouvrage ci-dessus, aux tomes et pages indiqués. Pour aller plus loin, étudie ces sources auprès d'un maître : rapproche-toi des savants et des enseignants de confiance de ta ville, et pose-leur tes questions. ﴿ Demandez donc aux gens du rappel si vous ne savez pas ﴾ [An-Nahl : 43]
 `;

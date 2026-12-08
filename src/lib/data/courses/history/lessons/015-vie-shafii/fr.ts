@@ -1,376 +1,105 @@
 /**
- * Histoire Islamique - Leçon 15 : La Vie de l'Imam al-Shafi'i
- * Biographie complète du Défenseur de la Sunna (150-204 H)
+ * Histoire Islamique - Leçon 015 : La Vie de l'Imam ash-Shāfi'ī (150-204 H)
+ * Contenu en français : scène authentique, récits lus dans le Siyar d'adh-Dhahabī (t. 10 p. 5-76)
  */
 
-export const content = `# 🕌 La Vie de l'Imam al-Shafi'i (150-204 H)
+export const content = `# 🔵 La Vie de l'Imam ash-Shāfi'ī (150-204 H)
 
-> **« Al-Shafi'i est le rénovateur du deuxième siècle »**
-> — **Description des savants**
+> Ash-Shāfi'ī raconte à son élève al-Ḥumaydī : *« J'étais orphelin, élevé par ma mère, et elle n'avait rien à donner au maître d'école. Le maître accepta que je surveille les enfants quand il s'absentait, pour le soulager. »* Et encore : *« Notre maison, à La Mecque, était dans le vallon d'al-Khayf. Quand je voyais un os blanchir au soleil, j'y écrivais un hadith ou une question. Nous avions une vieille jarre : quand l'os était plein, je le jetais dedans. »* (adh-Dhahabī, *Siyar A'lām an-Nubalā'*, t. 10 p. 11 et 86)
 
----
-
-## 📖 Introduction
-
-Il est **le Défenseur de la Sunna**, le fondateur de la science des Usul al-Fiqh (fondements du droit), et le génie qui unifia le fiqh du Hijaz et de l'Iraq. Il naquit **l'année de la mort d'Abu Hanifa** (150 H), et mourut jeune à seulement **54 ans**, mais il laissa un héritage éternel dans la pensée islamique.
-
-<!-- TIMELINE:shafii-life -->
+Un enfant pauvre qui paie ses leçons en surveillant les autres élèves, et qui écrit la science sur des os faute de papier. Il deviendra l'imam dont les livres traverseront les siècles. Voici sa vie.
 
 ---
 
-## 🌅 Partie 1 : L'Orphelin Génial
+## 👤 Qui Était-il ?
 
-### Naissance et Origines
+Muḥammad ibn Idrīs ash-Shāfi'ī, *« le Qurashite, puis le Muṭṭalibite, né à Gaza, parent du Messager d'Allah ﷺ et fils de son oncle : al-Muṭṭalib est le frère de Hāshim, père de 'Abd al-Muṭṭalib »* (*Siyar*, t. 10 p. 6).
 
-| Information | Détails |
-|-------------|---------|
-| **Nom complet** | Muhammad ibn Idris ibn al-'Abbas al-Shafi'i |
-| **Surnom** | Abu 'Abd Allah |
-| **Naissance** | Gaza, 150 H (767 CE) — même année que la mort d'Abu Hanifa |
-| **Lignée** | Qurayshite Muttalibide, rejoint le Prophète ﷺ par son ancêtre |
-| **Orphelin** | Son père mourut avant ou peu après sa naissance |
-
-### Une Enfance Difficile
-
-- **La pauvreté** : Une famille démunie
-- **La mère sage** : Elle décida de retourner avec lui à La Mecque
-- **Son âge au départ** : Seulement 2 ans
-- **La sagesse** : Elle voulait qu'il grandisse près de sa famille et de son environnement
-
-<div class="scene-box">
-
-**📜 SCÈNE : L'Orphelin Talentueux — La Mecque, ~160 H**
-
-*Un garçon de 10 ans récite le Muwatta entier de mémoire devant Muslim ibn Khalid al-Zanji.*
-
-**Al-Zanji** *(stupéfait)* : « Qui t'a appris cela ? »
-
-**Le jeune Shafi'i** : « Je l'ai mémorisé seul, ô sheikh. »
-
-**Al-Zanji** *(avec conviction)* : « Par Allah, tu seras grand ! Va étudier auprès de Malik à Médine. »
-
-</div>
-
-### La Précocité
-
-| Âge | Accomplissement |
-|-----|-----------------|
-| **7 ans** | Mémorisation du Coran |
-| **10 ans** | Mémorisation complète du Muwatta |
-| **15 ans** | Autorisé à donner des fatawas |
-| **Début de jeunesse** | Voyage vers Malik |
+Il dit lui-même : *« Je suis né à Gaza en 150, et l'on m'emmena à La Mecque à deux ans. »* (*Siyar*, t. 10 p. 10). Adh-Dhahabī explique : son père Idrīs mourut jeune, et sa mère, *« craignant qu'il ne soit perdu »*, l'emmena dans le pays de ses ancêtres (*Siyar*, t. 10 p. 6).
 
 ---
 
-## 📚 Partie 2 : Formation Complète
+## 🏹 L'Archer
 
-### Chez les Bédouins
+Avant la science, il y eut l'arc. Ash-Shāfi'ī raconte : *« Je m'exerçais sans cesse au tir, au point que le médecin me dit : Je crains que tu n'attrapes la phtisie à force de rester debout dans la chaleur. Je touchais neuf fois sur dix. »* (d'après ar-Rabī' al-Mu'adhdhin, *Siyar*, t. 10 p. 11)
 
-Avant de chercher le fiqh, il voulut maîtriser la langue arabe.
-
-| Aspect | Détails |
-|--------|---------|
-| **Tribu** | Hudhayl (les plus éloquents des Arabes) |
-| **Durée** | Plusieurs années |
-| **Ce qu'il apprit** | Poésie, langue, généalogies, équitation |
-| **Tir à l'arc** | 9 flèches sur 10 dans la cible |
-
-<div class="quote-box">
-
-**« Je suis allé dans le désert et j'ai accompagné Hudhayl pour apprendre leur langue, car ils étaient les plus éloquents des Arabes. »**
-
-— **L'Imam al-Shafi'i**
-
-</div>
-
-### Chez l'Imam Malik
-
-<div class="scene-box">
-
-**📜 SCÈNE : Le Jeune Homme devant l'Imam de Médine — Médine, ~170 H**
-
-*Un jeune homme mince portant une lettre de recommandation se tient devant Malik.*
-
-**Malik** *(lisant la lettre)* : « On me recommande de toi. Qu'as-tu mémorisé ? »
-
-**Al-Shafi'i** : « J'ai mémorisé ton Muwatta, ô Imam. »
-
-**Malik** *(sceptique)* : « Récite. »
-
-*Al-Shafi'i commence à réciter. Il ne se trompe pas d'une lettre. Malik écoute, émerveillé.*
-
-**Malik** : « Crains Allah, car tu auras un grand destin. »
-
-</div>
-
-### Chez Muhammad ibn al-Hasan al-Shaybani
-
-- **Lieu** : Bagdad
-- **Spécialisation** : Le fiqh hanafite irakien
-- **Durée** : Plusieurs années
-- **Fruit** : Compréhension profonde de la méthode des gens du Ra'y
-
-### La Formation Intégrée
-
-<!-- MINDMAP:shafii-formation -->
-
-| Source | Ce qu'il en prit |
-|--------|------------------|
-| **Hudhayl** | Langue, poésie et éloquence |
-| **Malik** | Hadith et fiqh de Médine |
-| **Al-Shaybani** | Fiqh d'Iraq et raisonnement |
-| **Expérience** | La judicature au Yémen |
+À 'Amr ibn Sawwād, il confia : *« Ma passion était le tir et la science. Au tir, j'arrivai à toucher dix fois sur dix. »* Et il se tut sur la science. 'Amr lui dit : *« Par Allah, tu es plus grand dans la science que dans le tir ! »* (*Siyar*, t. 10 p. 11)
 
 ---
 
-## ✈️ Partie 3 : Le Grand Voyageur
+## 📚 La Formation
 
-### Ses Voyages
+Adh-Dhahabī résume le parcours (*Siyar*, t. 10 p. 6-7) :
 
-| Lieu | But | Période |
-|------|-----|---------|
-| **Gaza** | Naissance | 150 H |
-| **La Mecque** | Éducation et apprentissage | 152-170 H |
-| **Médine** | Études avec Malik | ~170-175 H |
-| **Yémen** | Travail comme juge | ~175-184 H |
-| **Bagdad (1ère fois)** | Enseignement | ~184-188 H |
-| **La Mecque** | Enseignement | ~188-195 H |
-| **Bagdad (2ème fois)** | Enseignement | ~195-199 H |
-| **Égypte** | Installation finale | 199-204 H |
+| Étape | Ce qu'il y fit |
+|-------|----------------|
+| 🕋 **La Mecque** | La langue arabe et la Loi ; il apprend de Muslim ibn Khālid az-Zanjī, *« le mufti de La Mecque »*, et de Sufyān ibn 'Uyayna |
+| 🌴 **Médine** | *« À un peu plus de vingt ans, après avoir déjà donné des fatwas »*, il reçoit de Mālik le *Muwaṭṭa'*, en le lui récitant de mémoire |
+| 🏔️ **Le Yémen** | Il y prend de Muṭarrif ibn Māzin et de Hishām ibn Yūsuf |
+| 🏛️ **Bagdad** | Il fréquente Muḥammad ibn al-Ḥasan, *« le juriste de l'Irak »*, et en emporte *« la charge d'un chameau »* |
 
-### Les Deux Madhabs : L'Ancien et le Nouveau
-
-<div class="quote-box">
-
-**Le Madhab Ancien** : Ce qu'il dit en Iraq
-**Le Madhab Nouveau** : Ce qu'il dit en Égypte
-
-*Il révisa beaucoup de ses opinions après son installation en Égypte.*
-
-</div>
+Sa langue était un trésor à elle seule. Al-Aṣma'ī disait : *« J'ai pris la poésie des Hudhayl d'ash-Shāfi'ī. »* (*Siyar*, t. 10 p. 49)
 
 ---
 
-## 📖 Partie 4 : Le Fondateur des Usul
+## 🌙 Ses Nuits
 
-### Al-Risala
-
-| Information | Détails |
-|-------------|---------|
-| **Nom** | Al-Risala (L'Épître) |
-| **Importance** | Premier livre d'Usul al-Fiqh |
-| **Demande** | Écrit à la demande de 'Abd al-Rahman ibn Mahdi |
-| **Révolution** | Systématisa les règles de déduction des jugements |
-
-### Les Quatre Sources
-
-<!-- MINDMAP:four-sources -->
-
-| Source | Rang |
-|--------|------|
-| **1. Le Coran** | La source première |
-| **2. La Sunna** | L'explication du Coran |
-| **3. L'Ijma'** | Le consensus des savants |
-| **4. Le Qiyas** | L'analogie du dérivé à l'original |
-
-<div class="quote-box">
-
-**« Si le hadith est authentique, c'est mon madhab. »**
-
-— **L'Imam al-Shafi'i**
-
-</div>
-
-### Son Influence Scientifique
-
-- **Tous les madhabs** : Adoptèrent sa méthodologie des Usul
-- **Les Usul** : Devinrent une science indépendante grâce à lui
-- **L'unification** : Il unit les Ahl al-Hadith et les Ahl al-Ra'y
+Ar-Rabī' ibn Sulaymān, son élève : *« Ash-Shāfi'ī avait partagé la nuit : le premier tiers, il écrivait ; le deuxième, il priait ; le troisième, il dormait. »* Adh-Dhahabī commente : *« Ses trois actes sont des actes d'adoration, par l'intention. »* (*Siyar*, t. 10 p. 35)
 
 ---
 
-## 🤝 Partie 5 : Al-Shafi'i et Ahmad
+## 🤝 Débattre sans Vaincre
 
-### L'Amitié des Savants
+Yūnus aṣ-Ṣadafī : *« Je n'ai jamais vu d'homme plus sensé qu'ash-Shāfi'ī. Je débattis un jour avec lui sur une question, puis nous nous séparâmes ; il me retrouva, me prit la main et dit : Ô Abū Mūsā, ne pouvons-nous pas rester frères, même si nous ne sommes pas d'accord sur une question ? »* (*Siyar*, t. 10 p. 16)
 
-<div class="scene-box">
-
-**📜 SCÈNE : La Première Rencontre — Bagdad, ~184 H**
-
-*Ahmad ibn Hanbal, un jeune homme, assiste au cours d'al-Shafi'i.*
-
-**Al-Shafi'i** *(le remarquant)* : « Qui est ce jeune homme qui ne rate rien ? »
-
-**Un des présents** : « Ahmad ibn Hanbal, parmi les gens du hadith. »
-
-**Al-Shafi'i** : « Si vous me demandez quelque chose et que je ne sais pas, demandez à ce jeune homme. »
-
-*Ainsi commença une amitié qui influença le fiqh islamique.*
-
-</div>
-
-### L'Influence Mutuelle
-
-| Al-Shafi'i influença Ahmad | Ahmad influença al-Shafi'i |
-|---------------------------|---------------------------|
-| Lui enseigna les Usul al-Fiqh | L'informa de hadiths qu'il ne connaissait pas |
-| Méthodologie de déduction | Précision dans la narration du hadith |
-| Union des deux écoles | Vérification et validation |
+Et sur son lit de malade, il dit à ar-Rabī' : *« Je n'ai jamais débattu avec quelqu'un pour l'emporter. J'aimerais que toutes les créatures apprennent ce savoir — il voulait dire ses livres — sans que rien n'en soit attribué à moi. »* (*Siyar*, t. 10 p. 76)
 
 ---
 
-## ⚔️ Partie 6 : Épreuves et Patience
+## 📖 Son Œuvre
 
-### L'Épreuve du Yémen
+À la demande de 'Abd ar-Raḥmān ibn Mahdī, il composa *ar-Risāla*, sur les sens du Coran, l'acceptation des récits, la preuve du consensus, l'abrogeant et l'abrogé (*Siyar*, t. 10 p. 44). Ibn Mahdī disait ensuite : *« Je ne fais pas une prière sans y invoquer Allah pour ash-Shāfi'ī. »* (*Siyar*, t. 10 p. 44)
 
-- **Cause** : Accusé de soutenir les Alides
-- **Résultat** : Amené enchaîné à Bagdad
-- **Délivrance** : Intercession de Muhammad ibn al-Hasan al-Shaybani
-- **Leçon** : Une expérience qui lui apprit à se méfier de la politique
-
-### L'Agression contre lui
-
-<div class="scene-box">
-
-**📜 SCÈNE : Le Pardon du Noble — Le Caire, ~203 H**
-
-*Al-Shafi'i est malade dans son lit après avoir été battu par un extrémiste.*
-
-**Un disciple** : « Ô Imam, nous avons arrêté celui qui t'a frappé. Que veux-tu ? »
-
-**Al-Shafi'i** *(faiblement)* : « Je lui pardonne. Libérez-le. Je ne veux pas qu'il porte mon sang le Jour du Jugement. »
-
-*Il mourut quelques jours plus tard, à cinquante-quatre ans.*
-
-</div>
+Adh-Dhahabī : *« Il composa des ouvrages, mit la science par écrit… et écrivit sur les fondements du fiqh et sur ses branches ; sa renommée s'étendit et les étudiants affluèrent vers lui. »* (*Siyar*, t. 10 p. 7)
 
 ---
 
-## 🕌 Partie 7 : Caractère et Adoration
+## 🎓 Ses Élèves
 
-### Son Ascétisme et sa Piété
-
-| Qualité | Description |
-|---------|-------------|
-| **Prière nocturne** | Divisait la nuit en trois : un tiers pour la science, un tiers pour le sommeil, un tiers pour la prière |
-| **Le Coran** | Nombreuses khatmas en Ramadan (les chroniqueurs mentionnent 60) |
-| **Générosité** | Dépensait tout ce qu'il possédait |
-| **Humilité** | Acceptait la vérité de quiconque |
-
-### Sa Poésie Immortelle
-
-<div class="quote-box">
-
-**« Plus le temps m'éduque, plus il me montre l'insuffisance de mon intelligence**
-**Et plus j'augmente en savoir, plus j'augmente en connaissance de mon ignorance »**
-
-— **L'Imam al-Shafi'i**
-
-</div>
-
-<div class="quote-box">
-
-**« Nous blâmons notre époque alors que le défaut est en nous**
-**Notre époque n'a pas de défaut si ce n'est nous »**
-
-— **L'Imam al-Shafi'i**
-
-</div>
-
-### Son Intelligence Vive
-
-- **Mémoire** : Il n'oubliait rien de ce qu'il mémorisait
-- **Compréhension** : Il assimilait extrêmement vite
-- **Argumentation** : Invaincu dans les débats
-- **Éloquence** : Grand poète et littérateur
+Parmi ceux qui ont rapporté de lui : al-Ḥumaydī, Abū 'Ubayd al-Qāsim ibn Sallām, **Aḥmad ibn Ḥanbal**, al-Buwayṭī, Abū Thawr et Ḥarmala (*Siyar*, t. 10 p. 7). Aḥmad disait : *« Je n'ai vu personne suivre les traditions plus que ash-Shāfi'ī. »* (*Siyar*, t. 10 p. 87)
 
 ---
 
-## 🌿 Partie 8 : Mort et Héritage
+## 🌅 Sa Mort
 
-### Sa Maladie
-
-- **Causes** : Hémorroïdes chroniques, blessures de l'agression
-- **Souffrance** : Saignement continu
-- **Patience** : Il ne se plaignit pas
-
-### Sa Mort
-
-| Information | Détails |
-|-------------|---------|
-| **Date du décès** | Dernière nuit de Rajab 204 H (820 CE) |
-| **Lieu** | Fustat, Égypte |
-| **Âge** | Seulement 54 ans |
-| **Lieu d'enterrement** | Cimetière du Caire (mausolée aujourd'hui) |
-
-### Ses Funérailles
-
-<div class="scene-box">
-
-**📜 SCÈNE : L'Adieu au Génie — Le Caire, 204 H**
-
-*Des foules immenses remplissent les rues de Fustat.*
-
-**Un homme en pleurs** : « Un jeune homme qui a ravivé la Sunna est mort. »
-
-**Un autre** : « Il n'a pas vécu longtemps mais il a laissé ce qui demeure. »
-
-*Il fut enterré à al-Qarafa, et son mausolée est toujours debout jusqu'à aujourd'hui.*
-
-</div>
-
-### Ses Grands Disciples
-
-<!-- MINDMAP:shafii-students -->
-
-| Disciple | Rôle |
-|----------|------|
-| **Al-Rabi' ibn Sulayman al-Muradi** | Narrateur de ses livres en Égypte |
-| **Al-Muzani** | Propagateur du nouveau madhab |
-| **Al-Buwayti** | Son successeur dans son cercle |
-| **Harmala ibn Yahya** | Parmi les grands narrateurs de ses livres |
-
-### Son Héritage Éternel
-
-- **Ses suiveurs aujourd'hui** : Plus de **350 millions** de musulmans
-- **Extension de son madhab** : Indonésie, Malaisie, Égypte, Yémen, Afrique de l'Est
-- **Al-Risala** : La base des Usul al-Fiqh
-- **Ses livres** : Al-Umm, Al-Risala, Ahkam al-Quran
+Ar-Rabī' raconte la fin : *« Il dit cela un dimanche, et il mourut le jeudi. Nous revînmes de son enterrement la nuit du vendredi, et nous vîmes le croissant de Sha'bān de l'an 204. Il avait un peu plus de cinquante ans. »* (*Siyar*, t. 10 p. 76)
 
 ---
 
-## 📊 Résumé de sa Vie
+## 💭 Réflexion
 
-| Période | Années | Événements Majeurs |
-|---------|--------|-------------------|
-| **Enfance** | 150-160 H | Naissance orphelin, déménagement à La Mecque |
-| **Formation** | 160-179 H | Hudhayl, Malik, mémorisation du Muwatta |
-| **Voyages** | 175-199 H | Yémen, Bagdad, La Mecque |
-| **Installation** | 199-204 H | Égypte, le nouveau madhab |
-| **Décès** | 204 H | Le Caire, 54 ans |
+L'orphelin qui écrivait sur des os a souhaité, à la fin de sa vie, que tout le monde apprenne ce qu'il avait écrit… sans que son nom y soit attaché. Il ne cherchait ni à gagner les débats ni à être cité. Qu'est-ce qui change dans ce que tu fais quand tu ne cherches plus à ce qu'on te le reconnaisse ?
 
 ---
 
-## 🎯 Conclusion
+## 📚 Résumé
 
-Al-Shafi'i est le modèle du savant **rénovateur et unificateur** :
-
-- ✅ **Orphelin pauvre** devenu imam
-- ✅ **Unifia** le fiqh du Hijaz et de l'Iraq
-- ✅ **Fonda** la science des Usul al-Fiqh
-- ✅ **Pardonna** à celui qui l'a blessé alors qu'il mourait
-
-<div class="quote-box">
-
-**« Si le hadith est authentique, c'est mon madhab. »**
-
-— **L'Imam al-Shafi'i**
-
-</div>
+| Point | À retenir | Source |
+|-------|-----------|--------|
+| 👤 Identité | Qurashite muṭṭalibite, né à Gaza en 150, orphelin | *Siyar*, t. 10 p. 6 et 10 |
+| 🧒 Enfance | Pauvre, il écrit sur des os ; excellent archer | *Siyar*, t. 10 p. 11 et 86 |
+| 📚 Formation | La Mecque, Médine (Mālik), le Yémen, Bagdad (Muḥammad ibn al-Ḥasan) | *Siyar*, t. 10 p. 6-7 |
+| 📖 Œuvre | *Ar-Risāla*, à la demande d'Ibn Mahdī | *Siyar*, t. 10 p. 44 |
+| 🤝 Caractère | « Ne pouvons-nous pas rester frères ? » ; débattre sans chercher à vaincre | *Siyar*, t. 10 p. 16 et 76 |
+| 🌅 Fin | Mort en 204, à un peu plus de cinquante ans | *Siyar*, t. 10 p. 76 |
 
 ---
 
-**Qu'Allah fasse miséricorde au Défenseur de la Sunna et le récompense pour l'Islam et les musulmans de la meilleure récompense**
+## 📚 Sources et Références
 
-والله الموفق والهادي إلى سواء السبيل
+| Ouvrage | Auteur |
+|---------|--------|
+| **Siyar A'lām an-Nubalā'** (éd. ar-Risāla) — t. 10 p. 6-7, 10-11, 16, 35, 44, 49, 76 et 86-87 | adh-Dhahabī |
+
+> 💡 **D'où viennent ces paroles ?** Les paroles de savants de cette leçon ont été lues dans l'ouvrage ci-dessus, aux tomes et pages indiqués. Pour aller plus loin, étudie ces sources auprès d'un maître : rapproche-toi des savants et des enseignants de confiance de ta ville, et pose-leur tes questions. ﴿ Demandez donc aux gens du rappel si vous ne savez pas ﴾ [An-Nahl : 43]
 `;

@@ -1,363 +1,111 @@
 /**
- * Histoire Islamique - Leçon 14 : La Vie de l'Imam Malik
- * Biographie complète de l'Imam de Médine (93-179 H)
+ * Histoire Islamique - Leçon 014 : La Vie de l'Imam Mālik (93-179 H)
+ * Contenu en français : scène authentique, récits lus dans le Siyar d'adh-Dhahabī (t. 8 p. 48-130)
  */
 
-export const content = `# 🕌 La Vie de l'Imam Malik (93-179 H)
+export const content = `# 🟡 La Vie de l'Imam Mālik (93-179 H)
 
-> **« Quand on mentionne les savants, Malik est l'étoile »**
-> — **L'Imam al-Shafi'i**
+> Mālik raconte : *« Quand je résolus de quitter l'assemblée de Rabī'a, je m'assis avec Sulaymān ibn Bilāl dans un coin de la mosquée. Lorsque Rabī'a se leva, il vint vers nous et dit : Mālik, tu joues avec toi-même ! Tu as dansé, et Sulaymān a battu des mains pour toi. Te voilà rendu à prendre une assemblée pour toi seul ? Retourne à ta place ! »* (rapporté par az-Zubayr ibn Bakkār ; adh-Dhahabī, *Siyar A'lām an-Nubalā'*, t. 8 p. 77)
 
----
-
-## 📖 Introduction
-
-Il est **l'Imam de Dar al-Hijra** (la demeure de l'émigration), celui des quatre imams qui vécut le plus longtemps, et le plus respecté pour sa dignité et son prestige. Il vécut **86 ans** dans la ville du Prophète ﷺ, ne la quittant que pour le pèlerinage. Il fonda une école suivie aujourd'hui par plus de **250 millions** de musulmans.
-
-<!-- TIMELINE:malik-life -->
+Le maître rappelle l'élève à l'ordre : il est trop tôt. Mālik dira plus tard : *« Je n'ai donné de fatwa qu'après que soixante-dix eurent témoigné que j'en étais capable. »* (*Siyar*, t. 8 p. 96). Voici la vie de celui qui sut attendre son heure.
 
 ---
 
-## 🌅 Partie 1 : L'Enfant de Médine
+## 👤 Qui Était-il ?
 
-### Naissance et Origines
+*« Shaykh al-islām, preuve de la communauté, imam de la Demeure de l'Hégire, Abū 'Abd Allāh Mālik ibn Anas ibn Mālik ibn Abī 'Āmir al-Aṣbaḥī, de Médine »* : c'est ainsi qu'adh-Dhahabī le présente (*Siyar*, t. 8 p. 48-49).
 
-| Information | Détails |
-|-------------|---------|
-| **Nom complet** | Malik ibn Anas ibn Malik ibn Abi 'Amir al-Asbahi |
-| **Surnom** | Abu 'Abd Allah |
-| **Naissance** | Médine, 93 H (711 CE) |
-| **Lignée** | Yéménite (Dhu Asbah), Himyarite |
-| **La ville** | Né, vécut et mourut dans la ville du Prophète ﷺ |
-
-### Sa Famille Savante
-
-- **Son grand-père Malik ibn Abi 'Amir** : Parmi les grands Tabi'in
-- **Nafi', affranchi d'Ibn 'Umar** : Un des grands narrateurs de hadith
-- **Son frère al-Nadr** : Était un ascète dévot
-
-### L'Environnement Béni
-
-<div class="quote-box">
-
-**Il grandit à Médine où :**
-- Le Prophète ﷺ marcha dans ses rues
-- Les Compagnons vécurent dans ses maisons
-- Le meilleur des hommes fut enterré dans sa mosquée
-
-</div>
-
-### L'Attachement au Savoir dès l'Enfance
-
-<div class="scene-box">
-
-**📜 SCÈNE : L'Enfant Ambitieux — Maison familiale à Médine, ~105 H**
-
-*Le petit Malik demande à sa mère.*
-
-**Malik** *(avec enthousiasme)* : « Ô ma mère ! Je veux chercher le savoir ! »
-
-**La mère** *(avec tendresse)* : « Va, mon fils, mais apprends d'abord les manières de Rabi'a avant son savoir. »
-
-**Malik** : « Comment cela, ma mère ? »
-
-**La mère** : « Les bonnes manières précèdent le savoir. Assieds-toi avec Rabi'a al-Ra'y, et prends de son caractère avant de prendre de son fiqh. »
-
-*Malik garda ce conseil toute sa vie.*
-
-</div>
+Sa mère s'appelait **'Āliya bint Sharīk al-Azdiyya**. Il naquit en 93, *« l'année de la mort d'Anas, serviteur du Messager d'Allah ﷺ »*, et grandit *« dans la protection, l'aisance et l'élégance »*. Il chercha la science tout jeune, peu après la mort d'al-Qāsim et de Sālim, deux grands Successeurs de Médine (*Siyar*, t. 8 p. 49).
 
 ---
 
-## 📚 Partie 2 : Formation Exceptionnelle
+## 📚 Ses Maîtres
 
-### Ses Grands Maîtres
+Mālik apprit de Nāfi', d'az-Zuhrī, de Rabī'a, de 'Abd Allāh ibn Dīnār, de Hishām ibn 'Urwa et de bien d'autres (*Siyar*, t. 8 p. 49-51). Adh-Dhahabī a compté ce qu'il rapporte d'eux dans le *Muwaṭṭa'* : *« six cent trente-six hadiths »* de maîtres qu'il nomme (*Siyar*, t. 8 p. 51).
 
-| Maître | Spécialisation | Importance |
-|--------|----------------|------------|
-| **Nafi', affranchi d'Ibn 'Umar** | Hadith | La chaîne d'or |
-| **Ibn Shihab al-Zuhri** | Hadith | Le plus grand muhaddith de son époque |
-| **Rabi'a al-Ra'y** | Fiqh | Son maître en fiqh et ijtihad |
-| **'Abd al-Rahman ibn Hurmuz** | Lectures | 7 ans de fréquentation |
-
-### Le Nombre de ses Maîtres
-
-- **Environ 300 maîtres** : Il prit le savoir d'eux
-- **Vérification rigoureuse** : Il ne rapportait que de personnes fiables
-- **Sélection stricte** : Il refusa de rapporter de nombreux sheikhs qu'il n'approuvait pas
-
-### La Chaîne d'Or
-
-<!-- MINDMAP:golden-chain -->
-
-<div class="golden-chain">
-
-**Malik ← Nafi' ← Ibn 'Umar ← Le Prophète ﷺ**
-
-*La plus authentique des chaînes selon beaucoup de muhaddithun*
-
-</div>
-
-### Sa Méthode d'Apprentissage
-
-- **L'assiduité** : Il accompagnait le maître pendant des années
-- **La mémorisation** : Il ne prenait pas de notes au début, il mémorisait
-- **La vérification** : Il vérifiait chaque narration
-- **Les manières** : Il s'asseyait devant son maître avec humilité
+Il retint aussi leur manière d'être. De son maître Ibn Hurmuz, il rapportait : *« Le savant doit léguer à ceux qui s'assoient avec lui la parole "je ne sais pas", pour qu'elle devienne pour eux un refuge. »* (*Siyar*, t. 8 p. 77)
 
 ---
 
-## 📖 Partie 3 : Le Muwatta
+## 🕌 Le Cercle de Médine
 
-### Son Plus Grand Ouvrage
+Shu'ba raconte : *« Je vins à Médine un an après la mort de Nāfi' : le cercle était à Mālik. »* (*Siyar*, t. 8 p. 96). Et Ibn Wahb : *« Je fis le pèlerinage en l'an 148 ; un crieur criait : Que personne ne donne de fatwa aux gens, sinon Mālik ibn Anas et Ibn al-Mājishūn ! »* (*Siyar*, t. 8 p. 108)
 
-| Information | Détails |
-|-------------|---------|
-| **Nom** | Al-Muwatta |
-| **Type** | Premier livre combinant hadith et fiqh |
-| **Durée de rédaction** | 40 ans de révision et d'affinement |
-| **Nombre de hadiths** | Commença avec 10 000, garda 1 720 |
-
-### Les Étapes de sa Rédaction
-
-<div class="scene-box">
-
-**📜 SCÈNE : Le Livre Approuvé — Mosquée du Prophète, ~150 H**
-
-*Malik présente son Muwatta à 70 juristes de Médine.*
-
-**Malik** *(humblement)* : « J'ai compilé ce livre. Si vous y trouvez une erreur, corrigez-moi. »
-
-*Silence. Tous approuvent.*
-
-**Un des savants** : « Ton livre est une lumière pour la Oumma, ô Abu 'Abd Allah. »
-
-*Jusqu'à sa mort, Malik ne cessa de réviser et d'affiner son chef-d'œuvre.*
-
-</div>
-
-### Les Caractéristiques du Muwatta
-
-| Caractéristique | Description |
-|-----------------|-------------|
-| **Combinaison** | Hadith + Fiqh + Pratique des gens de Médine |
-| **Sélection** | La plus rigoureuse dans la narration |
-| **Méthodologie** | Chapitres juridiques ordonnés |
-| **Acceptation** | Accepté par les savants d'est en ouest |
-
-<div class="quote-box">
-
-**Al-Shafi'i a dit** : « Il n'y a pas de livre sur terre après le Livre d'Allah plus authentique que le Muwatta de Malik. »
-
-</div>
+Son élève Abū Muṣ'ab décrit la scène : *« Les gens se bousculaient à la porte de Mālik au point de se battre à cause de la foule. Quand nous étions chez lui, personne ne se tournait vers son voisin. Les puissants le craignaient. Il disait "non" et "oui", et personne ne lui demandait : D'où tiens-tu cela ? »* (*Siyar*, t. 8 p. 111)
 
 ---
 
-## ⚔️ Partie 4 : L'Épreuve du Fouet
+## 🤲 Le Respect du Hadith
 
-### Sa Cause
-
-- **Une fatwa courageuse** : Il déclara que le divorce sous contrainte est invalide
-- **Le contexte** : Le Calife al-Mansur voulait forcer un homme à un divorce politique
-- **L'interprétation du pouvoir** : Ils considérèrent cela comme une incitation contre l'allégeance au calife
-
-### La Punition Sévère
-
-<div class="scene-box">
-
-**📜 SCÈNE : La Fermeté du Savant — Médine, ~147 H**
-
-*Malik est fouetté publiquement sur ordre du gouverneur de Médine.*
-
-**Le bourreau** : « Rétracte ta fatwa ! »
-
-**Malik** *(fermement)* : « Le divorce sous contrainte est invalide. C'est le jugement d'Allah. »
-
-*Il reçoit 70 coups de fouet. Son épaule se démet. Mais il ne cède pas.*
-
-**Un homme dans la foule** *(murmurant)* : « Regardez la fermeté des savants ! »
-
-</div>
-
-### Les Conséquences de l'Épreuve
-
-| Impact | Détail |
-|--------|--------|
-| **Physique** | Son épaule se déboîta, douleur permanente |
-| **Moral** | Son statut augmenta auprès des gens |
-| **La fatwa** | Il ne la rétracta jamais |
-| **L'opinion publique** | Les gens sympathisèrent avec lui |
+- Abū Muṣ'ab : *« Mālik ne rapportait de hadith qu'en état de pureté, par respect pour le hadith. »* (*Siyar*, t. 8 p. 96)
+- On demanda à sa sœur à quoi Mālik s'occupait chez lui : *« Le Coran, la récitation. »* (d'après Ibn Wahb, *Siyar*, t. 8 p. 111)
+- 'Abd ar-Raḥmān ibn Mahdī : *« Je n'ai vu personne de plus imposant ni d'une raison plus accomplie que Mālik, ni de plus pieux. »* (*Siyar*, t. 8 p. 113)
+- Ibn Wahb : *« Ce que nous avons pris des manières de Mālik dépasse ce que nous avons appris de sa science. »* (*Siyar*, t. 8 p. 113)
 
 ---
 
-## 🕌 Partie 5 : L'Imam de Dar al-Hijra
+## ❓ « Je ne Sais Pas »
 
-### Son Amour pour Médine
+Al-Haytham ibn Jamīl raconte : *« J'ai entendu Mālik être interrogé sur quarante-huit questions ; il répondit à trente-deux d'entre elles : Je ne sais pas. »* (*Siyar*, t. 8 p. 77)
 
-<div class="quote-box">
-
-**« Je ne suis jamais sorti de Médine sauf pour le pèlerinage. »**
-
-— **L'Imam Malik**
-
-</div>
-
-### Son Respect pour le Prophète ﷺ
-
-- **Il ne montait pas à cheval à Médine** : Par respect pour le Prophète ﷺ
-- **Il ne rapportait pas de hadith sans ablutions** : Même à la fin de sa vie
-- **Il se parfumait et s'embellissait** : Avant de rapporter un hadith
-
-<div class="scene-box">
-
-**📜 SCÈNE : La Dignité de la Transmission — Maison de Malik à Médine**
-
-*Un étudiant demande à Malik un hadith.*
-
-**Malik** : « Attends. »
-
-*Il va faire ses ablutions, met ses plus beaux vêtements, se parfume, s'assied dignement sur son siège.*
-
-**L'étudiant** *(étonné)* : « Tout cela pour un seul hadith ? »
-
-**Malik** : « Je vénère le hadith du Messager d'Allah ﷺ. »
-
-</div>
-
-### Son Cercle à la Mosquée du Prophète
-
-- **L'emplacement** : La place où s'asseyait 'Umar ibn al-Khattab رضي الله عنه
-- **Le prestige** : Les gens baissaient la voix dans son assemblée
-- **La méthode** : On lui posait des questions, il répondait calmement et posément
-- **Reconnaître l'ignorance** : « Je ne sais pas » était un tiers de ses réponses
-
-<div class="quote-box">
-
-**On lui posa 48 questions, il répondit à 16, et dit pour le reste : « Je ne sais pas ».**
-
-*On lui dit : Nous sommes venus du Maghreb pour demander pour notre peuple !*
-
-**Malik** : « Dites-leur que Malik ne sait pas. »
-
-</div>
+L'imam de Médine, celui pour qui on se bousculait à la porte, n'avait pas peur de décevoir. Il préférait se taire que de parler sans savoir.
 
 ---
 
-## 🤝 Partie 6 : Malik et les Califes
+## 📖 Le Muwaṭṭa'
 
-### La Relation Complexe
+Ash-Shāfi'ī disait : *« Il n'y a pas sur terre de livre de science plus juste que le Muwaṭṭa' de Mālik. »* Adh-Dhahabī précise : *« Il a dit cela avant que les deux Ṣaḥīḥ ne soient composés. »* (*Siyar*, t. 8 p. 111)
 
-| Calife | Relation |
-|--------|----------|
-| **Al-Mansur** | Désaccord, mais l'honora plus tard |
-| **Al-Mahdi** | Le visita et l'honora |
-| **Harun al-Rashid** | Vint écouter le Muwatta |
-
-### Le Refus d'Unifier le Madhab
-
-<div class="scene-box">
-
-**📜 SCÈNE : Refus de l'Imposition — Médine, époque d'al-Mansur**
-
-**Al-Mansur** *(à Malik)* : « Je veux faire de ton livre la loi pour tous les musulmans. »
-
-**Malik** : « Ne fais pas cela, ô Commandeur des Croyants. »
-
-**Al-Mansur** *(surpris)* : « Pourquoi ? »
-
-**Malik** : « Les Compagnons se sont dispersés dans les pays, et chaque peuple a son savoir. Laisse-les sur ce qu'ils sont. »
-
-*Malik refusa que son madhab soit imposé à la Oumma.*
-
-</div>
+Quand le calife voulut suspendre le *Muwaṭṭa'* dans la Ka'ba et obliger les gens à suivre ce qu'il contient, Mālik refusa : *« Les Compagnons ont divergé dans les questions de détail, ils se sont dispersés dans les pays, et chacun, à ses propres yeux, était dans le vrai. »* Adh-Dhahabī juge la chaîne de ce récit bonne (*Siyar*, t. 8 p. 98).
 
 ---
 
-## 🌿 Partie 7 : Mort et Héritage
+## 🏛️ Devant les Puissants
 
-### Ses Derniers Jours
+On lui reprocha : *« Tu entres chez le souverain, alors qu'ils sont injustes et oppriment ! »* Il répondit : *« Qu'Allah te fasse miséricorde : et où serait alors celui qui leur dit la vérité ? »* (d'après 'Abd al-Muta'āl ibn Ṣāliḥ, *Siyar*, t. 8 p. 111)
 
-- **La maladie** : Dura 22 jours
-- **Le testament** : Il recommanda l'humilité dans son enterrement
-- **Les derniers instants** : « Il n'y a de dieu qu'Allah, Muhammad est le Messager d'Allah »
-
-### Sa Mort
-
-| Information | Détails |
-|-------------|---------|
-| **Date du décès** | 179 H (795 CE) |
-| **Lieu** | Médine |
-| **Âge** | 86 ans |
-| **Lieu d'enterrement** | Al-Baqi' (le cimetière de Médine) |
-
-### Ses Funérailles
-
-<div class="scene-box">
-
-**📜 SCÈNE : L'Adieu à l'Imam de Médine — Al-Baqi', 179 H**
-
-*Toute Médine sort pour son cortège funèbre.*
-
-**Un homme en pleurs** : « Aujourd'hui est mort le savant du Hijaz. »
-
-**Un autre** : « Nous ne verrons jamais son pareil. »
-
-*Il fut enterré à al-Baqi', près des Compagnons du Messager d'Allah ﷺ.*
-
-</div>
-
-### Ses Grands Disciples
-
-<!-- MINDMAP:malik-students -->
-
-| Disciple | Accomplissement |
-|----------|-----------------|
-| **L'Imam al-Shafi'i** | Transmetteur et propagateur du madhab |
-| **Yahya ibn Yahya al-Laythi** | Transmit le Muwatta en Andalousie |
-| **Ibn al-Qasim** | Auteur de la Mudawwana |
-| **Ashhab** | Parmi les grands juristes malikites |
-
-### Son Héritage Éternel
-
-- **Ses suiveurs aujourd'hui** : Plus de **250 millions** de musulmans
-- **Extension de son madhab** : Maroc, Afrique du Nord, Afrique de l'Ouest
-- **Le Muwatta** : Enseigné dans le monde jusqu'à aujourd'hui
-- **Sa méthode** : La pratique des gens de Médine comme source législative
+Il en paya le prix : le gouverneur de Médine le fit fouetter et on lui démit l'épaule ; *« Mālik ne cessa plus, depuis, de s'élever »* (voir la leçon « Les Imams Face au Pouvoir » ; *Siyar*, t. 8 p. 80-81).
 
 ---
 
-## 📊 Résumé de sa Vie
+## 🎓 Ses Élèves
 
-| Période | Années | Événements Majeurs |
-|---------|--------|-------------------|
-| **Enfance** | 93-110 H | Naissance, apprentissage du Coran, conseil de la mère |
-| **Études** | 110-130 H | 900 maîtres, al-Zuhri, Nafi' |
-| **Leadership** | 130-179 H | Le Muwatta, l'enseignement, les fatawas |
-| **Épreuve** | ~147 H | Le fouet, la fermeté |
-| **Décès** | 179 H | Médine, 86 ans |
+Adh-Dhahabī dit avoir rassemblé les noms de ceux qui ont rapporté de lui *« dans un grand cahier : près de mille quatre cents »* (*Siyar*, t. 8 p. 52). Parmi eux : ash-Shāfi'ī, Muḥammad ibn al-Ḥasan, 'Abd ar-Raḥmān ibn al-Qāsim, 'Abd Allāh ibn Wahb, Ibn Mahdī, Yaḥyā al-Qaṭṭān et Wakī' (*Siyar*, t. 8 p. 52).
+
+Aḥmad ibn Ḥanbal, à qui l'on demandait quels hadiths apprendre si l'on devait choisir un seul homme, répondit : *« Ceux de Mālik. »* — *« Et pour l'opinion ? »* — *« L'opinion de Mālik. »* (*Siyar*, t. 8 p. 111)
 
 ---
 
-## 🎯 Conclusion
+## 🌅 Sa Mort
 
-Malik est le modèle du savant **ancré et vérifié** :
-
-- ✅ **Amour de Médine** : Il ne la quitta que pour le pèlerinage
-- ✅ **Vénération du hadith** : Il ne le rapportait qu'en état d'ablution et parfumé
-- ✅ **Humilité** : « Je ne sais pas » était sa devise
-- ✅ **Fermeté** : Fouetté mais ne céda jamais
-
-<div class="quote-box">
-
-**« Quand on mentionne les savants, Malik est l'étoile. »**
-
-— **L'Imam al-Shafi'i**
-
-</div>
+Mālik mourut en 179. L'émir 'Abd Allāh ibn Muḥammad, de la famille d'al-'Abbās, dirigea sa prière funéraire (*Siyar*, t. 8 p. 130).
 
 ---
 
-**Qu'Allah fasse miséricorde à l'Imam de Dar al-Hijra et le récompense pour l'Islam et les musulmans de la meilleure récompense**
+## 💭 Réflexion
 
-والله الموفق والهادي إلى سواء السبيل
+Mālik a attendu que soixante-dix témoins le jugent capable avant de répondre aux gens ; et même alors, il a répondu « je ne sais pas » plus souvent qu'à son tour. Aujourd'hui, chacun peut donner son avis sur la religion en quelques secondes. Que changerait la règle de Mālik dans nos discussions ?
+
+---
+
+## 📚 Résumé
+
+| Point | À retenir | Source |
+|-------|-----------|--------|
+| 👤 Identité | Mālik ibn Anas al-Aṣbaḥī, de Médine, né en 93 | *Siyar*, t. 8 p. 48-49 |
+| 📚 Maîtres | Nāfi', az-Zuhrī, Rabī'a, Ibn Hurmuz… | *Siyar*, t. 8 p. 49-51 et 77 |
+| 🕌 Le cercle | Après Nāfi', le cercle de Médine est à lui | *Siyar*, t. 8 p. 96 |
+| ❓ L'humilité | Trente-deux « je ne sais pas » sur quarante-huit questions | *Siyar*, t. 8 p. 77 |
+| 📖 Le Muwaṭṭa' | « Pas de livre de science plus juste » (ash-Shāfi'ī) | *Siyar*, t. 8 p. 111 |
+| 🌅 Fin | Mort en 179 | *Siyar*, t. 8 p. 130 |
+
+---
+
+## 📚 Sources et Références
+
+| Ouvrage | Auteur |
+|---------|--------|
+| **Siyar A'lām an-Nubalā'** (éd. ar-Risāla) — t. 8 p. 48-52, 77, 80-81, 96, 98, 108, 111, 113 et 130 | adh-Dhahabī |
+
+> 💡 **D'où viennent ces paroles ?** Les paroles de savants de cette leçon ont été lues dans l'ouvrage ci-dessus, aux tomes et pages indiqués. Pour aller plus loin, étudie ces sources auprès d'un maître : rapproche-toi des savants et des enseignants de confiance de ta ville, et pose-leur tes questions. ﴿ Demandez donc aux gens du rappel si vous ne savez pas ﴾ [An-Nahl : 43]
 `;

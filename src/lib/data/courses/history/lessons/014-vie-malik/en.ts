@@ -1,363 +1,111 @@
 /**
- * Islamic History - Lesson 14: The Life of Imam Malik
- * Complete Biography of the Imam of Medina (93-179 H)
+ * Islamic History - Lesson 014: The Life of Imam Mālik (93-179 AH)
+ * English content: authentic scene, accounts read in adh-Dhahabī's Siyar (vol. 8 p. 48-130)
  */
 
-export const content = `# 🕌 The Life of Imam Malik (93-179 H)
+export const content = `# 🟡 The Life of Imam Mālik (93-179 AH)
 
-> **"When scholars are mentioned, Malik is the star"**
-> — **Imam al-Shafi'i**
+> Mālik relates: *"When I resolved to leave Rabī'a's assembly, I sat with Sulaymān ibn Bilāl in a corner of the mosque. When Rabī'a rose, he came over to us and said: Mālik, you are playing with yourself! You danced, and Sulaymān clapped for you. Have you come to the point of taking an assembly for yourself? Go back to your place!"* (narrated by az-Zubayr ibn Bakkār; adh-Dhahabī, *Siyar A'lām an-Nubalā'*, vol. 8 p. 77)
 
----
-
-## 📖 Introduction
-
-He is **the Imam of Dar al-Hijra** (the Abode of Migration), the longest-lived of the four imams, and the most revered for his dignity and prestige. He lived **86 years** in the city of the Prophet ﷺ, never leaving it except for pilgrimage. He founded a school followed today by over **250 million** Muslims.
-
-<!-- TIMELINE:malik-life -->
+The teacher calls the student to order: it is too early. Mālik would later say: *"I did not give fatwa until seventy had testified that I was capable of it."* (*Siyar*, vol. 8 p. 96). Here is the life of the one who knew how to wait for his time.
 
 ---
 
-## 🌅 Part 1: The Child of Medina
+## 👤 Who Was He?
 
-### Birth and Origins
+*"Shaykh al-islām, the proof of the community, the imam of the Abode of the Hijra, Abū 'Abd Allāh Mālik ibn Anas ibn Mālik ibn Abī 'Āmir al-Aṣbaḥī, of Medina"*: this is how adh-Dhahabī introduces him (*Siyar*, vol. 8 p. 48-49).
 
-| Information | Details |
-|-------------|---------|
-| **Full Name** | Malik ibn Anas ibn Malik ibn Abi 'Amir al-Asbahi |
-| **Nickname** | Abu 'Abd Allah |
-| **Birth** | Medina, 93 H (711 CE) |
-| **Lineage** | Yemeni (Dhu Asbah), Himyarite |
-| **The City** | Born, lived, and died in the city of the Prophet ﷺ |
-
-### His Scholarly Family
-
-- **His grandfather Malik ibn Abi 'Amir**: Among the great Tabi'in
-- **Nafi', freedman of Ibn 'Umar** : One of the great hadith narrators
-- **His brother al-Nadr**: Was an ascetic worshipper
-
-### The Blessed Environment
-
-<div class="quote-box">
-
-**He grew up in Medina where:**
-- The Prophet ﷺ walked in its streets
-- The Companions lived in its houses
-- The best of mankind was buried in its mosque
-
-</div>
-
-### Attachment to Knowledge from Childhood
-
-<div class="scene-box">
-
-**📜 SCENE: The Ambitious Child — Family Home in Medina, ~105 H**
-
-*Little Malik asks his mother.*
-
-**Malik** *(enthusiastically)*: "O my mother! I want to seek knowledge!"
-
-**The mother** *(tenderly)*: "Go, my son, but first learn Rabi'a's manners before his knowledge."
-
-**Malik**: "How so, my mother?"
-
-**The mother**: "Good manners precede knowledge. Sit with Rabi'a al-Ra'y, and take from his character before you take from his fiqh."
-
-*Malik kept this advice throughout his life.*
-
-</div>
+His mother was named **'Āliya bint Sharīk al-Azdiyya**. He was born in 93, *"the year of the death of Anas, servant of the Messenger of Allah ﷺ"*, and grew up *"in protection, comfort and elegance"*. He sought knowledge while still very young, shortly after the death of al-Qāsim and Sālim, two great Successors of Medina (*Siyar*, vol. 8 p. 49).
 
 ---
 
-## 📚 Part 2: Exceptional Formation
+## 📚 His Teachers
 
-### His Great Teachers
+Mālik learned from Nāfi', az-Zuhrī, Rabī'a, 'Abd Allāh ibn Dīnār, Hishām ibn 'Urwa and many others (*Siyar*, vol. 8 p. 49-51). Adh-Dhahabī counted what he narrates from them in the *Muwaṭṭa'*: *"six hundred and thirty-six hadiths"* from teachers he names (*Siyar*, vol. 8 p. 51).
 
-| Teacher | Specialization | Importance |
-|---------|----------------|------------|
-| **Nafi', freedman of Ibn 'Umar** | Hadith | The Golden Chain |
-| **Ibn Shihab al-Zuhri** | Hadith | The greatest muhaddith of his era |
-| **Rabi'a al-Ra'y** | Fiqh | His master in fiqh and ijtihad |
-| **'Abd al-Rahman ibn Hurmuz** | Readings | 7 years of accompaniment |
-
-### The Number of His Teachers
-
-- **About 300 teachers** : He took knowledge from them
-- **Rigorous verification** : He only narrated from trustworthy people
-- **Strict selection** : He refused to narrate from many sheikhs he didn't approve of
-
-### The Golden Chain
-
-<!-- MINDMAP:golden-chain -->
-
-<div class="golden-chain">
-
-**Malik ← Nafi' ← Ibn 'Umar ← The Prophet ﷺ**
-
-*The most authentic of chains according to many muhaddithun*
-
-</div>
-
-### His Method of Learning
-
-- **Dedication**: He accompanied the teacher for years
-- **Memorization**: He didn't write notes at first, he memorized
-- **Verification**: He verified every narration
-- **Manners**: He sat before his teacher with humility
+He also kept their way of being. From his teacher Ibn Hurmuz he narrated: *"The scholar should bequeath to those who sit with him the words 'I do not know', so that they become a refuge for them."* (*Siyar*, vol. 8 p. 77)
 
 ---
 
-## 📖 Part 3: The Muwatta
+## 🕌 The Circle of Medina
 
-### His Greatest Work
+Shu'ba relates: *"I came to Medina a year after Nāfi''s death: the circle belonged to Mālik."* (*Siyar*, vol. 8 p. 96). And Ibn Wahb: *"I made the pilgrimage in the year 148; a crier was calling out: Let no one give fatwa to the people except Mālik ibn Anas and Ibn al-Mājishūn!"* (*Siyar*, vol. 8 p. 108)
 
-| Information | Details |
-|-------------|---------|
-| **Name** | Al-Muwatta |
-| **Type** | First book combining hadith and fiqh |
-| **Duration of writing** | 40 years of revision and refinement |
-| **Number of hadiths** | Started with 10,000, kept 1,720 |
-
-### The Stages of Its Compilation
-
-<div class="scene-box">
-
-**📜 SCENE: The Approved Book — Prophet's Mosque, ~150 H**
-
-*Malik presents his Muwatta to 70 jurists of Medina.*
-
-**Malik** *(humbly)*: "I have compiled this book. If you find an error in it, correct me."
-
-*Silence. Everyone approves.*
-
-**One of the scholars**: "Your book is a light for the Ummah, O Abu 'Abd Allah."
-
-*Until his death, Malik never stopped revising and refining his masterpiece.*
-
-</div>
-
-### The Features of the Muwatta
-
-| Feature | Description |
-|---------|-------------|
-| **Combination** | Hadith + Fiqh + Practice of the people of Medina |
-| **Selection** | The most rigorous in narration |
-| **Methodology** | Ordered juridical chapters |
-| **Acceptance** | Accepted by scholars from east to west |
-
-<div class="quote-box">
-
-**Al-Shafi'i said**: "There is no book on earth after the Book of Allah more authentic than Malik's Muwatta."
-
-</div>
+His student Abū Muṣ'ab describes the scene: *"People crowded at Mālik's door to the point of fighting because of the crush. When we were with him, no one turned towards his neighbour. The powerful feared him. He would say 'no' and 'yes', and no one would ask him: Where do you get that from?"* (*Siyar*, vol. 8 p. 111)
 
 ---
 
-## ⚔️ Part 4: The Trial of Flogging
+## 🤲 Reverence for Hadith
 
-### Its Cause
-
-- **A courageous fatwa**: He declared that divorce under duress is invalid
-- **The context**: Caliph al-Mansur wanted to force a man into a political divorce
-- **The authority's interpretation**: They considered it incitement against allegiance to the caliph
-
-### The Severe Punishment
-
-<div class="scene-box">
-
-**📜 SCENE: The Scholar's Steadfastness — Medina, ~147 H**
-
-*Malik is flogged publicly by order of the governor of Medina.*
-
-**The executioner**: "Retract your fatwa!"
-
-**Malik** *(firmly)*: "Divorce under duress is invalid. This is Allah's judgment."
-
-*He receives 70 lashes. His shoulder dislocates. But he does not yield.*
-
-**A man in the crowd** *(whispering)*: "Look at the steadfastness of scholars!"
-
-</div>
-
-### The Consequences of the Trial
-
-| Impact | Detail |
-|--------|--------|
-| **Physical** | His shoulder was dislocated, permanent pain |
-| **Moral** | His status increased among the people |
-| **The fatwa** | He never retracted it |
-| **Public opinion** | People sympathized with him |
+- Abū Muṣ'ab: *"Mālik only narrated hadith in a state of purity, out of reverence for hadith."* (*Siyar*, vol. 8 p. 96)
+- His sister was asked what Mālik busied himself with at home: *"The Qur'an, recitation."* (from Ibn Wahb, *Siyar*, vol. 8 p. 111)
+- 'Abd ar-Raḥmān ibn Mahdī: *"I have seen no one more imposing or of more complete intelligence than Mālik, nor more God-fearing."* (*Siyar*, vol. 8 p. 113)
+- Ibn Wahb: *"What we took of Mālik's manners exceeds what we learned of his knowledge."* (*Siyar*, vol. 8 p. 113)
 
 ---
 
-## 🕌 Part 5: The Imam of Dar al-Hijra
+## ❓ "I Do Not Know"
 
-### His Love for Medina
+Al-Haytham ibn Jamīl relates: *"I heard Mālik being asked forty-eight questions; to thirty-two of them he answered: I do not know."* (*Siyar*, vol. 8 p. 77)
 
-<div class="quote-box">
-
-**"I never left Medina except for pilgrimage."**
-
-— **Imam Malik**
-
-</div>
-
-### His Respect for the Prophet ﷺ
-
-- **He didn't ride in Medina**: Out of respect for the Prophet ﷺ
-- **He didn't narrate hadith without ablution**: Even at the end of his life
-- **He perfumed and adorned himself**: Before narrating a hadith
-
-<div class="scene-box">
-
-**📜 SCENE: The Dignity of Transmission — Malik's House in Medina**
-
-*A student asks Malik for a hadith.*
-
-**Malik**: "Wait."
-
-*He goes to make ablution, puts on his finest clothes, applies perfume, sits dignified on his seat.*
-
-**The student** *(amazed)*: "All this for one hadith?"
-
-**Malik**: "I venerate the hadith of the Messenger of Allah ﷺ."
-
-</div>
-
-### His Circle at the Prophet's Mosque
-
-- **The location**: The place where 'Umar ibn al-Khattab رضي الله عنه used to sit
-- **The prestige**: People lowered their voices in his assembly
-- **The method**: He was asked questions and answered calmly and deliberately
-- **Acknowledging ignorance**: "I don't know" was a third of his answers
-
-<div class="quote-box">
-
-**He was asked 48 questions, answered 16, and said for the rest: "I don't know."**
-
-*They said: We came from the Maghreb to ask for our people!*
-
-**Malik**: "Tell them that Malik doesn't know."
-
-</div>
+The imam of Medina, for whom people crowded at the door, was not afraid of disappointing. He preferred to keep silent rather than speak without knowledge.
 
 ---
 
-## 🤝 Part 6: Malik and the Caliphs
+## 📖 The Muwaṭṭa'
 
-### The Complex Relationship
+Ash-Shāfi'ī used to say: *"There is no book of knowledge on earth more correct than the Muwaṭṭa' of Mālik."* Adh-Dhahabī specifies: *"He said this before the two Ṣaḥīḥs were composed."* (*Siyar*, vol. 8 p. 111)
 
-| Caliph | Relationship |
-|--------|--------------|
-| **Al-Mansur** | Disagreement, but honored him later |
-| **Al-Mahdi** | Visited and honored him |
-| **Harun al-Rashid** | Came to listen to the Muwatta |
-
-### Refusing to Unify the Madhab
-
-<div class="scene-box">
-
-**📜 SCENE: Refusing Imposition — Medina, al-Mansur's Era**
-
-**Al-Mansur** *(to Malik)*: "I want to make your book the law for all Muslims."
-
-**Malik**: "Don't do that, O Commander of the Believers."
-
-**Al-Mansur** *(surprised)*: "Why?"
-
-**Malik**: "The Companions dispersed in the lands, and each people has their knowledge. Leave them on what they are."
-
-*Malik refused to have his madhab imposed on the Ummah.*
-
-</div>
+When the caliph wanted to hang the *Muwaṭṭa'* in the Ka'ba and oblige people to follow what it contains, Mālik refused: *"The Companions disagreed on matters of detail, they dispersed throughout the lands, and each, in his own eyes, was right."* Adh-Dhahabī judges the chain of this account good (*Siyar*, vol. 8 p. 98).
 
 ---
 
-## 🌿 Part 7: Death and Legacy
+## 🏛️ Before the Powerful
 
-### His Final Days
+He was reproached: *"You go in to the ruler, when they are unjust and oppress!"* He answered: *"May Allah have mercy on you: and where then would be the one who tells them the truth?"* (from 'Abd al-Muta'āl ibn Ṣāliḥ, *Siyar*, vol. 8 p. 111)
 
-- **The illness**: Lasted 22 days
-- **The will**: He recommended humility in his burial
-- **The final moments**: "There is no god but Allah, Muhammad is the Messenger of Allah"
-
-### His Death
-
-| Information | Details |
-|-------------|---------|
-| **Date of death** | 179 H (795 CE) |
-| **Place** | Medina |
-| **Age** | 86 years |
-| **Burial place** | Al-Baqi' (Medina's cemetery) |
-
-### His Funeral
-
-<div class="scene-box">
-
-**📜 SCENE: Farewell to the Imam of Medina — Al-Baqi', 179 H**
-
-*All of Medina comes out for his funeral procession.*
-
-**A man weeping**: "Today the scholar of Hijaz has died."
-
-**Another**: "We will never see his like."
-
-*He was buried in al-Baqi', near the Companions of the Messenger of Allah ﷺ.*
-
-</div>
-
-### His Great Disciples
-
-<!-- MINDMAP:malik-students -->
-
-| Disciple | Accomplishment |
-|----------|----------------|
-| **Imam al-Shafi'i** | Transmitter and propagator of the madhab |
-| **Yahya ibn Yahya al-Laythi** | Transmitted the Muwatta to Andalusia |
-| **Ibn al-Qasim** | Author of the Mudawwana |
-| **Ashhab** | Among the great Maliki jurists |
-
-### His Eternal Legacy
-
-- **His followers today**: Over **250 million** Muslims
-- **Spread of his madhab**: Morocco, North Africa, West Africa
-- **The Muwatta**: Taught around the world to this day
-- **His method**: The practice of the people of Medina as a legislative source
+He paid the price for it: the governor of Medina had him flogged and his shoulder dislocated; *"Mālik never ceased, from then on, to rise in esteem"* (see the lesson "The Imams Facing Power"; *Siyar*, vol. 8 p. 80-81).
 
 ---
 
-## 📊 Summary of His Life
+## 🎓 His Students
 
-| Period | Years | Major Events |
-|--------|-------|--------------|
-| **Childhood** | 93-110 H | Birth, Quran learning, mother's advice |
-| **Studies** | 110-130 H | 900 teachers, al-Zuhri, Nafi' |
-| **Leadership** | 130-179 H | The Muwatta, teaching, fatawas |
-| **Trial** | ~147 H | Flogging, steadfastness |
-| **Death** | 179 H | Medina, 86 years old |
+Adh-Dhahabī says he gathered the names of those who narrated from him *"in a large volume: close to one thousand four hundred"* (*Siyar*, vol. 8 p. 52). Among them: ash-Shāfi'ī, Muḥammad ibn al-Ḥasan, 'Abd ar-Raḥmān ibn al-Qāsim, 'Abd Allāh ibn Wahb, Ibn Mahdī, Yaḥyā al-Qaṭṭān and Wakī' (*Siyar*, vol. 8 p. 52).
+
+Aḥmad ibn Ḥanbal, asked whose hadiths to learn if one had to choose a single man, answered: *"Those of Mālik."* — *"And for opinion?"* — *"The opinion of Mālik."* (*Siyar*, vol. 8 p. 111)
 
 ---
 
-## 🎯 Conclusion
+## 🌅 His Death
 
-Malik is the model of the **grounded and verified** scholar:
-
-- ✅ **Love of Medina**: He only left it for pilgrimage
-- ✅ **Veneration of hadith**: He only narrated it in ablution and perfumed
-- ✅ **Humility**: "I don't know" was his motto
-- ✅ **Steadfastness**: Flogged but never yielded
-
-<div class="quote-box">
-
-**"When scholars are mentioned, Malik is the star."**
-
-— **Imam al-Shafi'i**
-
-</div>
+Mālik died in 179. The emir 'Abd Allāh ibn Muḥammad, of the family of al-'Abbās, led his funeral prayer (*Siyar*, vol. 8 p. 130).
 
 ---
 
-**May Allah have mercy on the Imam of Dar al-Hijra and reward him for Islam and Muslims with the best reward**
+## 💭 Reflection
 
-والله الموفق والهادي إلى سواء السبيل
+Mālik waited until seventy witnesses judged him capable before answering people; and even then, he answered "I do not know" more often than not. Today, anyone can give an opinion on religion in a few seconds. What would Mālik's rule change in our discussions?
+
+---
+
+## 📚 Summary
+
+| Point | Key takeaway | Source |
+|-------|--------------|--------|
+| 👤 Identity | Mālik ibn Anas al-Aṣbaḥī, of Medina, born in 93 | *Siyar*, vol. 8 p. 48-49 |
+| 📚 Teachers | Nāfi', az-Zuhrī, Rabī'a, Ibn Hurmuz… | *Siyar*, vol. 8 p. 49-51 and 77 |
+| 🕌 The circle | After Nāfi', the circle of Medina is his | *Siyar*, vol. 8 p. 96 |
+| ❓ Humility | Thirty-two "I do not know" out of forty-eight questions | *Siyar*, vol. 8 p. 77 |
+| 📖 The Muwaṭṭa' | "No book of knowledge more correct" (ash-Shāfi'ī) | *Siyar*, vol. 8 p. 111 |
+| 🌅 End | Died in 179 | *Siyar*, vol. 8 p. 130 |
+
+---
+
+## 📚 Sources and References
+
+| Work | Author |
+|------|--------|
+| **Siyar A'lām an-Nubalā'** (ar-Risāla ed.) — vol. 8 p. 48-52, 77, 80-81, 96, 98, 108, 111, 113 and 130 | adh-Dhahabī |
+
+> 💡 **Where do these words come from?** The scholars' words in this lesson were read in the book above, at the volumes and pages given. To go further, study these sources with a teacher: draw close to the scholars and trusted teachers of your town, and put your questions to them. ﴿ So ask the people of the message if you do not know ﴾ [An-Nahl : 43]
 `;
