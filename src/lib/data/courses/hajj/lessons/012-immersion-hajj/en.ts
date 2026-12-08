@@ -1,5 +1,5 @@
 /**
- * Hajj - Lesson 011: Your Hajj Step by Step (immersion)
+ * Hajj - Lesson 012: Your Hajj Step by Step (immersion)
  * English content - aligned on the verified French version
  * Every act comes from an earlier lesson (1 to 10), with its source.
  */
@@ -44,7 +44,7 @@ export const content = `# 📜 حَجُّكَ خُطْوَةً خُطْوَةً 
 | **11, 12 (and 13)** | Mina | The three Jamarat, the nights at Mina | 5, 8 and 9 |
 | **Before leaving Makka** | Makka | The farewell Tawaf | 5 |
 
-> 💡 This is the path of **Tamattu'**: performing 'Umra during the months of Hajj, then staying in Makka until the Hajj (Ibn 'Umar, Al-Muwatta' 20, 61). It is what the Companions did who had not brought sacrificial animals: they left Ihram and shortened their hair, except the Prophet ﷺ and those who had brought their animals (Muslim 1218). It makes you owe a sacrifice, or ten days of fasting if you cannot find one (Al-Baqara: 196).
+> 💡 This is the path of **Tamattu'**: performing 'Umra during the months of Hajj, then staying in Makka until the Hajj (Ibn 'Umar, Al-Muwatta' 20, 61). It is what the Companions did who had not brought sacrificial animals: they left Ihram and shortened their hair, except the Prophet ﷺ and those who had brought their animals (Muslim 1218). It makes you owe a sacrifice, or ten days of fasting if you cannot find one (Al-Baqara: 196). The two other ways of performing Hajj, Ifrad and Qiran, are in lesson 11.
 
 ---
 
@@ -168,7 +168,7 @@ The sun has risen over Mina. You set out for the heart of your Hajj: "Hajj is Ar
 |-------------|--------|
 | **Ghusl** for the standing | Ibn 'Umar (Al-Muwatta', Book of Hajj) |
 | **Checking that you are inside Arafat**: all of Arafat is a place of standing, except the hollow of 'Urana | Muslim 1218; Al-Muwatta' 20, 170 |
-| **Stopping the Talbiya** when the sun declines | 🟡 'Ali; Malik (Al-Muwatta' 20, 42) |
+| **Stopping the Talbiya** when the sun declines | 🟡 Malik: this is what the people of knowledge in his city have always done (Al-Muwatta' 20, 42) |
 | **After the sermon, Dhuhr then 'Asr**, praying nothing between them | Muslim 1218; 🟡 Malik: Dhuhr shortened, recited quietly, even on a Friday (Al-Muwatta' 20, 196) |
 | **Facing the qibla, supplicating to Allah until sunset** | Muslim 1218 |
 | **Sheltering from the sun** under shade held above you | Muslim 1298 |
@@ -264,7 +264,7 @@ Your bag is ready. One last act before leaving Makka:
 |-------------|--------|
 | **The farewell Tawaf**, your last act in Makka | Muslim 1327; 'Umar (Al-Muwatta' 20, 117) |
 | **A menstruating woman:** exempted | Al-Bukhari 1755 |
-| **Prevented by an obstacle:** Allah has completed your Hajj | 'Urwa (Al-Muwatta' 20, 119) |
+| **Left without it, out of ignorance:** nothing is owed, unless you are still close and can go back to perform it | 🟡 Malik (Al-Muwatta' 20, 119) |
 
 ---
 
@@ -284,7 +284,7 @@ You return home. If you found no animal, seven days of fasting remain (Al-Baqara
 | **The iqama during your Tawaf** | Pray with the imam, then complete your circuits | 🟡 Malik (Al-Muwatta' 20, 116) |
 | **Too ill to walk around the Ka'ba** | Perform the Tawaf carried, behind the people | Al-Bukhari 464 |
 | **A forgotten rite** | A sacrifice | Ibn 'Abbas (Al-Muwatta' 20, 189) |
-| **Arafat missed** | Tawaf, sacrifice if you have an animal, shaving or shortening, then perform Hajj again another year with a sacrifice | 'Umar (Al-Muwatta' 20, 158) |
+| **Arafat missed** | The Hajj is missed: ask a scholar you trust what remains for you to do | An-Nasa'i 3016; Ibn 'Umar (Al-Muwatta' 20, 171) |
 
 ---
 

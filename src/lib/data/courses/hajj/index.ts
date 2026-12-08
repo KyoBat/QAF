@@ -14,7 +14,8 @@ import { lesson007 } from './lessons/007-tawaf-sai'
 import { lesson008 } from './lessons/008-arafat-muzdalifa-mina'
 import { lesson009 } from './lessons/009-sacrifice-lapidation'
 import { lesson010 } from './lessons/010-umra'
-import { lesson011 } from './lessons/011-immersion-hajj'
+import { lesson011 } from './lessons/011-choisir-hajj'
+import { lesson012 } from './lessons/012-immersion-hajj'
 
 export const hajjCourse = {
   ...hajjMeta,
@@ -29,7 +30,8 @@ export const hajjCourse = {
     lesson008,
     lesson009,
     lesson010,
-    lesson011
+    lesson011,
+    lesson012
   ]
 }
 

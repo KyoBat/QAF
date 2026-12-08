@@ -1,5 +1,5 @@
 /**
- * Hajj - Leçon 011: Ton Hajj pas à pas (immersion)
+ * Hajj - Leçon 012: Ton Hajj pas à pas (immersion)
  * Index du module
  */
 
@@ -8,10 +8,10 @@ import { content as contentFr } from './fr'
 import { content as contentAr } from './ar'
 import { content as contentEn } from './en'
 
-export const lesson011: Lesson = {
-  id: 'lesson-011',
+export const lesson012: Lesson = {
+  id: 'lesson-012',
   duration: '50 min',
-  order: 11,
+  order: 12,
   title: {
     fr: 'Ton Hajj pas à pas : une immersion',
     ar: 'حجُّك خطوةً خطوة: رحلة الحج كأنك فيها',
@@ -24,4 +24,4 @@ export const lesson011: Lesson = {
   }
 }
 
-export default lesson011
+export default lesson012

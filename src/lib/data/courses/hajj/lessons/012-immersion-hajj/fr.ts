@@ -1,5 +1,5 @@
 /**
- * Hajj - Leçon 011: Ton Hajj pas à pas (immersion)
+ * Hajj - Leçon 012: Ton Hajj pas à pas (immersion)
  * Contenu en Français - version vérifiée (sources : Coran, Bukhari, Muslim, Muwatta)
  * Chaque geste reprend une leçon précédente (1 à 10), avec sa source.
  */
@@ -44,7 +44,7 @@ export const content = `# 📜 حَجُّكَ خُطْوَةً خُطْوَةً 
 | **11, 12 (et 13)** | Mina | Les trois Jamarat, les nuits à Mina | 5, 8 et 9 |
 | **Avant de partir** | La Mecque | Le Tawaf d'adieu | 5 |
 
-> 💡 Ce parcours est celui du **Tamattu'** : faire la 'Umra pendant les mois du Hajj, puis rester à La Mecque jusqu'au Hajj (Ibn 'Umar, Al-Muwaṭṭa' 20, 61). C'est ce que firent les Compagnons qui n'avaient pas amené de bête : ils sortirent de l'Ihram et raccourcirent leurs cheveux, sauf le Prophète ﷺ et ceux qui avaient amené leur bête (Muslim 1218). Il te rend redevable d'un sacrifice, ou de dix jours de jeûne si tu n'en trouves pas (Al-Baqara : 196).
+> 💡 Ce parcours est celui du **Tamattu'** : faire la 'Umra pendant les mois du Hajj, puis rester à La Mecque jusqu'au Hajj (Ibn 'Umar, Al-Muwaṭṭa' 20, 61). C'est ce que firent les Compagnons qui n'avaient pas amené de bête : ils sortirent de l'Ihram et raccourcirent leurs cheveux, sauf le Prophète ﷺ et ceux qui avaient amené leur bête (Muslim 1218). Il te rend redevable d'un sacrifice, ou de dix jours de jeûne si tu n'en trouves pas (Al-Baqara : 196). Les deux autres façons de faire le Hajj, l'Ifrâd et le Qirân, sont dans la leçon 11.
 
 ---
 
@@ -168,7 +168,7 @@ Le soleil s'est levé sur Mina. Tu pars vers le cœur de ton Hajj : « Le Hajj, 
 |----------------|--------|
 | **Le Ghusl** pour la station | Ibn 'Umar (Al-Muwaṭṭa', livre du Hajj) |
 | **Vérifier que tu es dans Arafat** : tout Arafat est lieu de station, sauf le creux de 'Urana | Muslim 1218 ; Al-Muwaṭṭa' 20, 170 |
-| **Cesser la Talbiya** au déclin du soleil | 🟡 'Ali ; Mālik (Al-Muwaṭṭa' 20, 42) |
+| **Cesser la Talbiya** au déclin du soleil | 🟡 Mālik : c'est ce que les savants de sa ville n'ont cessé de faire (Al-Muwaṭṭa' 20, 42) |
 | **Après le sermon, Dhuhr puis 'Asr**, sans rien prier entre elles | Muslim 1218 ; 🟡 Mālik : Dhuhr raccourci, à voix basse, même un vendredi (Al-Muwaṭṭa' 20, 196) |
 | **Face à la qibla, invoquer Allah jusqu'au coucher du soleil** | Muslim 1218 |
 | **T'abriter du soleil** sous une ombre tenue au-dessus de toi | Muslim 1298 |
@@ -264,7 +264,7 @@ Ton sac est prêt. Un dernier geste avant de quitter La Mecque :
 |----------------|--------|
 | **Le Tawaf d'adieu**, dernier acte à La Mecque | Muslim 1327 ; 'Umar (Al-Muwaṭṭa' 20, 117) |
 | **Femme en règles :** dispensée | Al-Bukhari 1755 |
-| **Empêché par un obstacle :** Allah a complété ton Hajj | 'Urwa (Al-Muwaṭṭa' 20, 119) |
+| **Parti sans l'avoir fait, par ignorance :** rien à devoir, sauf si tu es encore proche et peux revenir le faire | 🟡 Mālik (Al-Muwaṭṭa' 20, 119) |
 
 ---
 
@@ -284,7 +284,7 @@ Tu rentres chez toi. Si tu n'as pas trouvé de bête, il te reste sept jours de 
 | **L'iqama pendant ton Tawaf** | Prier avec l'imam, puis compléter tes tours | 🟡 Mālik (Al-Muwaṭṭa' 20, 116) |
 | **Trop malade pour marcher autour de la Ka'ba** | Faire le Tawaf porté, derrière les gens | Al-Bukhari 464 |
 | **Un rite oublié** | Un sacrifice | Ibn 'Abbas (Al-Muwaṭṭa' 20, 189) |
-| **Arafat manqué** | Tawaf, sacrifice si tu as une bête, rasage ou raccourcissement, puis refaire le Hajj une autre année avec un sacrifice | 'Umar (Al-Muwaṭṭa' 20, 158) |
+| **Arafat manqué** | Le Hajj est manqué : demande à un savant de confiance ce qu'il te reste à faire | An-Nasa'i 3016 ; Ibn 'Umar (Al-Muwaṭṭa' 20, 171) |
 
 ---
 
