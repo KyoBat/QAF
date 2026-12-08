@@ -1,311 +1,126 @@
 /**
- * Histoire Islamique - Leçon 007 : Les Opprimés — Bilāl, Ṣuhayb, 'Ammār
- * المستضعفون
- * 
- * Ceux qui ont souffert le plus pour l'Islam
+ * Les Compagnons Illustres — Leçon 007 : Les Opprimés
+ * Version française : scène authentique, récits des recueils authentiques numérotés
  */
 
-export const content = `# ⛓️ الْمُسْتَضْعَفُونَ — Les Opprimés Victorieux
+export const content = `# ⛓️ Les Opprimés : « Si Tu les as Mis en Colère, Tu as Mis en Colère Ton Seigneur »
 
-> **« صُهَيْبٌ سَابِقُ الرُّومِ، وَسَلْمَانُ سَابِقُ فَارِسَ، وَبِلَالٌ سَابِقُ الْحَبَشَةِ »**
+> Abū Sufyān, le chef de Quraysh, passe devant un petit groupe : Salmān le Persan, Ṣuhayb le « Romain », Bilāl l'Abyssin. Tous trois ont été des étrangers ou des esclaves. 'Ā'idh ibn 'Amr raconte. (Muslim 2504)
+
+> **« أَنَّ أَبَا سُفْيَانَ، أَتَى عَلَى سَلْمَانَ وَصُهَيْبٍ وَبِلاَلٍ فِي نَفَرٍ فَقَالُوا وَاللَّهِ مَا أَخَذَتْ سُيُوفُ اللَّهِ مِنْ عُنُقِ عَدُوِّ اللَّهِ مَأْخَذَهَا . قَالَ فَقَالَ أَبُو بَكْرٍ أَتَقُولُونَ هَذَا لِشَيْخِ قُرَيْشٍ وَسَيِّدِهِمْ فَأَتَى النَّبِيَّ ﷺ فَأَخْبَرَهُ فَقَالَ يَا أَبَا بَكْرٍ لَعَلَّكَ أَغْضَبْتَهُمْ لَئِنْ كُنْتَ أَغْضَبْتَهُمْ لَقَدْ أَغْضَبْتَ رَبَّكَ . فَأَتَاهُمْ أَبُو بَكْرٍ فَقَالَ يَا إِخْوَتَاهْ أَغْضَبْتُكُمْ قَالُوا لاَ يَغْفِرُ اللَّهُ لَكَ يَا أُخَىَّ »**
 >
-> "Ṣuhayb est le pionnier des Romains, Salmān le pionnier des Perses, et Bilāl le pionnier des Abyssins."
-> — **Le Prophète ﷺ** [Ḥākim]
+> *« Abū Sufyān passa près de Salmān, de Ṣuhayb et de Bilāl, qui étaient avec d'autres. Ils dirent : "Par Allah, les épées d'Allah n'ont pas encore pris au cou de l'ennemi d'Allah ce qui leur revient." Abū Bakr dit : "Dites-vous cela au doyen de Quraysh et à leur chef ?" Puis il alla voir le Prophète ﷺ et le lui raconta. Il dit : "Ô Abū Bakr, peut-être les as-tu mis en colère ? Si tu les as mis en colère, tu as mis en colère ton Seigneur." Abū Bakr retourna les voir et dit : "Mes frères, vous ai-je mis en colère ?" Ils dirent : "Non. Qu'Allah te pardonne, mon frère." »*
+>
+> — **[Muslim (2504)]**
+
+Abū Bakr, le plus noble des Compagnons, court s'excuser auprès d'anciens esclaves, et ils l'appellent « mon frère ». Pour comprendre ce que pesaient ces hommes auprès d'Allah, il faut revenir aux premières années de La Mecque.
 
 ---
 
-## 📖 Introduction
+## ⛓️ 1. Les Sept Premiers
 
-Dans les premières années de l'Islam, les plus **persécutés** n'étaient pas les nobles de Quraysh — ils avaient la protection de leurs clans.
+'Abd Allāh ibn Mas'ūd raconte qui furent les premiers à montrer leur islam, et ce qu'ils endurèrent :
 
-Les plus torturés étaient les **esclaves** et les **étrangers** : ceux qui n'avaient personne pour les défendre.
+> **« كَانَ أَوَّلَ مَنْ أَظْهَرَ إِسْلاَمَهُ سَبْعَةٌ رَسُولُ اللَّهِ ـ ﷺ ـ وَأَبُو بَكْرٍ وَعَمَّارٌ وَأُمُّهُ سُمَيَّةُ وَصُهَيْبٌ وَبِلاَلٌ وَالْمِقْدَادُ فَأَمَّا رَسُولُ اللَّهِ ـ ﷺ ـ فَمَنَعَهُ اللَّهُ بِعَمِّهِ أَبِي طَالِبٍ وَأَمَّا أَبُو بَكْرٍ فَمَنَعَهُ اللَّهُ بِقَوْمِهِ وَأَمَّا سَائِرُهُمْ فَأَخَذَهُمُ الْمُشْرِكُونَ وَأَلْبَسُوهُمْ أَدْرَاعَ الْحَدِيدِ وَصَهَرُوهُمْ فِي الشَّمْسِ فَمَا مِنْهُمْ مِنْ أَحَدٍ إِلاَّ وَقَدْ وَاتَاهُمْ عَلَى مَا أَرَادُوا إِلاَّ بِلاَلاً فَإِنَّهُ قَدْ هَانَتْ عَلَيْهِ نَفْسُهُ فِي اللَّهِ وَهَانَ عَلَى قَوْمِهِ فَأَخَذُوهُ فَأَعْطَوْهُ الْوِلْدَانَ فَجَعَلُوا يَطُوفُونَ بِهِ فِي شِعَابِ مَكَّةَ وَهُوَ يَقُولُ أَحَدٌ أَحَدٌ »**
+>
+> *« Les premiers à montrer leur islam furent sept : le Messager d'Allah ﷺ, Abū Bakr, 'Ammār, sa mère Sumayya, Ṣuhayb, Bilāl et al-Miqdād. Le Messager d'Allah ﷺ, Allah le protégea par son oncle Abū Ṭālib ; Abū Bakr, Allah le protégea par son clan. Quant aux autres, les associateurs les prirent, les revêtirent de cottes de mailles de fer et les firent brûler au soleil. Il n'y en eut aucun qui ne finit par leur céder ce qu'ils voulaient, sauf Bilāl : son âme lui était devenue sans valeur pour Allah, et il était sans valeur aux yeux de son peuple. Ils le prirent et le livrèrent aux enfants, qui le promenaient dans les ravins de La Mecque, et il disait : "Un ! Un !" »*
+>
+> — **[Ibn Majah (150)]**
 
-Pourtant, ce sont eux qui **brillent** le plus dans l'histoire de l'Islam.
+Ceux qui cédèrent sous la torture ne sont pas blâmés : le Coran excepte *« celui qui y a été contraint alors que son cœur demeure plein de la sérénité de la foi »* [An-Nahl : 106]. Et un autre de ces premiers, Khabbāb ibn al-Aratt, raconte comment le Prophète ﷺ les soutenait :
 
----
-
-# Partie 1 : Bilāl ibn Rabāḥ 🎵
-
-## 📋 Fiche d'Identité
-
-| Information | Détail |
-|-------------|--------|
-| **Nom** | Bilāl ibn Rabāḥ al-Ḥabashī |
-| **Origine** | Abyssinie (Éthiopie) |
-| **Statut** | Esclave de Umayya ibn Khalaf |
-| **Conversion** | Parmi les 7 premiers musulmans |
-| **Titre** | Mu'adhdhin al-Rasūl — Le Muezzin du Prophète ﷺ |
-| **Décès** | ~20 H, Damas |
+> **« أَتَيْتُ النَّبِيَّ ﷺ وَهْوَ مُتَوَسِّدٌ بُرْدَةً، وَهْوَ فِي ظِلِّ الْكَعْبَةِ، وَقَدْ لَقِينَا مِنَ الْمُشْرِكِينَ شِدَّةً فَقُلْتُ أَلاَ تَدْعُو اللَّهَ فَقَعَدَ وَهْوَ مُحْمَرٌّ وَجْهُهُ فَقَالَ لَقَدْ كَانَ مَنْ قَبْلَكُمْ لَيُمْشَطُ بِمِشَاطِ الْحَدِيدِ مَا دُونَ عِظَامِهِ مِنْ لَحْمٍ أَوْ عَصَبٍ مَا يَصْرِفُهُ ذَلِكَ عَنْ دِينِهِ، وَيُوضَعُ الْمِنْشَارُ عَلَى مَفْرِقِ رَأْسِهِ، فَيُشَقُّ بِاثْنَيْنِ، مَا يَصْرِفُهُ ذَلِكَ عَنْ دِينِهِ، وَلَيُتِمَّنَّ اللَّهُ هَذَا الأَمْرَ حَتَّى يَسِيرَ الرَّاكِبُ مِنْ صَنْعَاءَ إِلَى حَضْرَمَوْتَ مَا يَخَافُ إِلاَّ اللَّهَ »**
+>
+> *« Je vins au Prophète ﷺ alors qu'il était adossé à son manteau, à l'ombre de la Ka'ba. Nous avions beaucoup souffert des associateurs. Je dis : "N'invoques-tu pas Allah ?" Il s'assit, le visage rouge, et dit : "Parmi ceux qui étaient avant vous, on raclait un homme avec des peignes de fer jusqu'à ce qu'il ne reste que les os, et cela ne le détournait pas de sa religion. On posait la scie au sommet de sa tête et on le fendait en deux, et cela ne le détournait pas de sa religion. Allah mènera cette affaire à son terme, au point que le cavalier ira de Ṣan'ā' à Ḥaḍramawt sans rien craindre d'autre qu'Allah." »*
+>
+> — **[Al-Bukhari (3852)]**
 
 ---
 
-## 😢 La Torture
+## 🎵 2. Bilāl ibn Rabāḥ : « Un ! Un ! »
 
-Bilāl était l'esclave de **Umayya ibn Khalaf**, l'un des pires ennemis de l'Islam.
+C'est Abū Bakr qui l'affranchit ; 'Umar disait : *« Abū Bakr est notre maître, et il a affranchi notre maître »* (al-Bukhārī 3754). À Médine, quand les musulmans cherchaient comment appeler à la prière, 'Umar proposa d'envoyer un homme appeler ; le Prophète ﷺ dit : *« Ô Bilāl, lève-toi et appelle à la prière »* (al-Bukhārī 604). L'ancien esclave torturé devint la voix de la prière. Un jour, à l'aube, le Prophète ﷺ lui dit :
 
-Quand Umayya découvrit que son esclave était devenu musulman, il décida de le **briser**.
+> **« يَا بِلاَلُ حَدِّثْنِي بِأَرْجَى عَمَلٍ عَمِلْتَهُ فِي الإِسْلاَمِ، فَإِنِّي سَمِعْتُ دَفَّ نَعْلَيْكَ بَيْنَ يَدَىَّ فِي الْجَنَّةِ . قَالَ مَا عَمِلْتُ عَمَلاً أَرْجَى عِنْدِي أَنِّي لَمْ أَتَطَهَّرْ طُهُورًا فِي سَاعَةِ لَيْلٍ أَوْ نَهَارٍ إِلاَّ صَلَّيْتُ بِذَلِكَ الطُّهُورِ مَا كُتِبَ لِي أَنْ أُصَلِّيَ »**
+>
+> *« "Ô Bilāl, raconte-moi l'œuvre qui te donne le plus d'espoir parmi celles que tu as faites en islam, car j'ai entendu le bruit de tes sandales devant moi au Paradis." Il dit : "Je n'ai pas fait d'œuvre qui me donne plus d'espoir que celle-ci : je ne me suis jamais purifié, à une heure de la nuit ou du jour, sans prier avec cette purification ce qu'il m'a été donné de prier." »*
+>
+> — **[Al-Bukhari (1149)]**
 
-### Le Supplice
+Pourtant, l'exil lui pesait. À l'arrivée à Médine, il tomba malade de fièvre, et quand elle le quittait, il élevait la voix pour chanter sa nostalgie des vallées de La Mecque (al-Bukhārī 1889). Après la mort du Prophète ﷺ, il voulut partir, et dit à Abū Bakr :
 
-<div class="scene-box">
-
-**📜 La Scène de Torture**
-
-**• Heure :** Midi, le soleil au zénith
-**• Lieu :** Les rochers brûlants du désert mecquois
-
-Umayya traînait Bilāl, lui retirait ses vêtements, et le couchait sur les rochers incandescents.
-
-Puis il plaçait une **ÉNORME PIERRE** sur sa poitrine.
-
-**Umayya :** « Tu resteras ainsi jusqu'à ce que tu meures ou que tu renies Muḥammad ! »
-
-Bilāl, étouffant sous le poids, répétait :
-
-**« أَحَدٌ... أَحَدٌ... »**
-*« Un... Un... » (Allah est Un)*
-
-</div>
-
-Ce mot — **Aḥad** — devint le symbole de la résistance des opprimés.
+> **« إِنْ كُنْتَ إِنَّمَا اشْتَرَيْتَنِي لِنَفْسِكَ فَأَمْسِكْنِي، وَإِنْ كُنْتَ إِنَّمَا اشْتَرَيْتَنِي لِلَّهِ فَدَعْنِي وَعَمَلَ اللَّهِ »**
+>
+> *« Si tu m'as acheté pour toi-même, garde-moi ; mais si tu m'as acheté pour Allah, laisse-moi aller à l'œuvre d'Allah. »*
+>
+> — **[Al-Bukhari (3755)]**
 
 ---
 
-## 🏆 La Libération
+## 💰 3. L'Enfant Enlevé : Ṣuhayb
 
-Un jour, **Abū Bakr** passa et vit Bilāl torturé.
+Un jour, 'Abd ar-Raḥmān ibn 'Awf soupçonna Ṣuhayb de se rattacher à une ascendance qui n'était pas la sienne :
 
-Il demanda à Umayya : « Combien pour cet esclave ? »
+> **« اتَّقِ اللَّهَ وَلاَ تَدَّعِ إِلَى غَيْرِ أَبِيكَ. فَقَالَ صُهَيْبٌ مَا يَسُرُّنِي أَنَّ لِي كَذَا وَكَذَا، وَأَنِّي قُلْتُ ذَلِكَ، وَلَكِنِّي سُرِقْتُ وَأَنَا صَبِيٌّ »**
+>
+> *« "Crains Allah, et ne te rattache pas à un autre que ton père." Ṣuhayb dit : "Je n'aimerais pas, même pour telle et telle fortune, avoir dit cela. Mais j'ai été enlevé quand j'étais enfant." »*
+>
+> — **[Al-Bukhari (2219)]**
 
-Umayya, méprisant : « Prends-le pour ce que tu veux, il ne vaut rien. »
+Un enfant volé, vendu, grandi loin des siens : c'est pourtant lui qui transmit l'une des plus belles paroles du Prophète ﷺ sur l'épreuve :
 
-Abū Bakr paya une somme énorme et **libéra** Bilāl sur-le-champ.
-
-Quand on dit à Abū Bakr qu'il avait payé trop cher, il répondit :
-
-> « Même s'il m'avait demandé cent fois plus, je l'aurais payé. »
-
----
-
-## 🌟 Sa Gloire
-
-### Le Premier Muezzin
-
-À Médine, le Prophète ﷺ chercha comment appeler les gens à la prière.
-
-'Umar proposa d'envoyer quelqu'un appeler à la prière, et le Prophète ﷺ dit :
-
-> **« يَا بِلاَلُ قُمْ فَنَادِ بِالصَّلاَةِ »**
-> "Ô Bilāl, lève-toi et appelle à la prière." [al-Bukhārī 604]
-
-Puis, après le rêve de 'Abdullāh ibn Zayd, le Prophète ﷺ lui demanda d'enseigner l'adhān à Bilāl, « car sa voix porte plus que la tienne » [Abū Dāwūd 499].
-
-Sa voix magnifique résonna pour la **première fois** dans le ciel de Médine.
-
-### La Conquête de La Mecque
-
-Le jour de la conquête de La Mecque, le Prophète ﷺ ordonna à Bilāl de monter sur la **Ka'ba** et de faire l'adhān.
-
-L'ancien esclave torturé appelait maintenant à la prière depuis le **toit du sanctuaire** de Quraysh.
-
-La revanche divine.
-
-### Après le Prophète ﷺ
-
-À la mort du Prophète ﷺ, Bilāl ne put plus faire l'adhān à Médine. Chaque fois qu'il essayait, il **pleurait** tellement qu'il ne pouvait pas continuer.
-
-Il partit à Damas et ne fit plus jamais l'adhān — sauf une fois, quand 'Umar vint à Jérusalem et le supplia. Les Compagnons pleurèrent en entendant sa voix, se rappelant l'époque du Prophète ﷺ.
+> **« عَجَبًا لأَمْرِ الْمُؤْمِنِ إِنَّ أَمْرَهُ كُلَّهُ خَيْرٌ وَلَيْسَ ذَاكَ لأَحَدٍ إِلاَّ لِلْمُؤْمِنِ إِنْ أَصَابَتْهُ سَرَّاءُ شَكَرَ فَكَانَ خَيْرًا لَهُ »**
+>
+> *« Étonnante est l'affaire du croyant : toute son affaire est un bien pour lui, et cela n'appartient qu'au croyant. S'il lui arrive une joie, il remercie, et c'est un bien pour lui ; s'il lui arrive un malheur, il patiente, et c'est un bien pour lui. »*
+>
+> — **[Muslim (2999)]**
 
 ---
 
-# Partie 2 : Ṣuhayb al-Rūmī 💰
+## 🧱 4. Deux Briques à la Fois : 'Ammār ibn Yāsir
 
-## 📋 Fiche d'Identité
+'Ammār était là dès le début : *« J'ai vu le Messager d'Allah ﷺ et il n'avait avec lui que cinq esclaves, deux femmes et Abū Bakr »* (al-Bukhārī 3660). À Médine, on bâtit la mosquée. Abū Sa'īd al-Khudrī raconte :
 
-| Information | Détail |
-|-------------|--------|
-| **Nom** | Ṣuhayb ibn Sinān |
-| **Surnom** | Al-Rūmī (le Romain) — capturé enfant par les Byzantins |
-| **Origine** | Arabe, de la tribu de Namīr |
-| **Statut** | Affranchi, devenu riche marchand |
-| **Conversion** | Très tôt, avec 'Ammār |
-| **Décès** | ~38 H, Médine |
+> **« كُنَّا نَحْمِلُ لَبِنَةً لَبِنَةً، وَعَمَّارٌ لَبِنَتَيْنِ لَبِنَتَيْنِ، فَرَآهُ النَّبِيُّ ﷺ فَيَنْفُضُ التُّرَابَ عَنْهُ وَيَقُولُ وَيْحَ عَمَّارٍ تَقْتُلُهُ الْفِئَةُ الْبَاغِيَةُ، يَدْعُوهُمْ إِلَى الْجَنَّةِ، وَيَدْعُونَهُ إِلَى النَّارِ . قَالَ يَقُولُ عَمَّارٌ أَعُوذُ بِاللَّهِ مِنَ الْفِتَنِ »**
+>
+> *« Nous portions les briques une à une, et 'Ammār deux à deux. Le Prophète ﷺ le vit, et il se mit à lui épousseter la poussière en disant : "Pauvre 'Ammār ! Le groupe rebelle le tuera ; il les appelle au Paradis, et ils l'appellent au Feu." 'Ammār disait : "Je cherche refuge auprès d'Allah contre les troubles." »*
+>
+> — **[Al-Bukhari (447)]**
 
----
-
-## 💪 Son Histoire
-
-### L'Enfant Capturé
-
-Ṣuhayb était fils d'un gouverneur arabe. Enfant, il fut **capturé** par les Byzantins et vécu parmi eux — d'où son surnom « al-Rūmī ».
-
-Il fut ensuite vendu comme esclave à La Mecque, où il fut affranchi et devint un **riche marchand**.
-
-### Le Sacrifice de la Richesse
-
-Quand Ṣuhayb voulut émigrer à Médine, les Quraysh l'arrêtèrent :
-
-> « Tu es venu chez nous pauvre, et tu es devenu riche parmi nous. Tu penses partir avec ta fortune ? »
-
-Ṣuhayb proposa :
-
-> **« أَرَأَيْتُمْ إِنْ تَرَكْتُ لَكُمْ مَالِي، أَتُخَلُّونَ سَبِيلِي؟ »**
-> "Si je vous laisse tous mes biens, me laisserez-vous partir ?"
-
-Ils acceptèrent. Il leur indiqua où était cachée **toute sa fortune** et partit à Médine **sans rien**.
-
-Quand il arriva, le Prophète ﷺ l'accueillit avec joie :
-
-> **« رَبِحَ الْبَيْعُ أَبَا يَحْيَى، رَبِحَ الْبَيْعُ »**
-> "La transaction est gagnante, Abū Yaḥyā ! La transaction est gagnante !"
-
-Allah révéla à son sujet :
-
-> **﴿ وَمِنَ النَّاسِ مَن يَشْرِي نَفْسَهُ ابْتِغَاءَ مَرْضَاتِ اللَّهِ ﴾**
-> "Et parmi les gens, il en est qui se vendent pour la satisfaction d'Allah."
-> — **[Al-Baqara : 207]**
+Des années plus tard, Abū Ad-Dardā' le désignait encore comme *« celui qu'Allah a protégé du diable par la bouche de Son Prophète ﷺ »* (al-Bukhārī 3742).
 
 ---
 
-# Partie 3 : 'Ammār ibn Yāsir 🩸
+## 📚 Ce que Cette Leçon Nous Apprend
 
-## 📋 Fiche d'Identité
-
-| Information | Détail |
-|-------------|--------|
-| **Nom** | 'Ammār ibn Yāsir ibn 'Āmir |
-| **Origine** | Yémen, famille émigrée à La Mecque |
-| **Statut** | Famille d'affranchis, sans protection tribale |
-| **Parents** | Yāsir (père) et Sumayya (mère) |
-| **Conversion** | Parmi les tout premiers |
-| **Décès** | 37 H, Bataille de Ṣiffīn |
+| Leçon | Le texte |
+|-------|----------|
+| ⚖️ **La valeur n'est pas dans la naissance** | *« Si tu les as mis en colère, tu as mis en colère ton Seigneur »* (Muslim 2504) |
+| ⛓️ **Tenir bon, sans juger ceux qui ont plié** | Bilāl : *« Un ! Un ! »* (Ibn Mājah 150) ; [An-Nahl : 106] |
+| 🌅 **L'espoir au cœur de l'épreuve** | *« Allah mènera cette affaire à son terme »* (al-Bukhārī 3852) |
+| 🕌 **La constance dans les petites œuvres** | Deux unités après chaque ablution (al-Bukhārī 1149) |
+| 💚 **Tout est bien pour le croyant** | *« S'il lui arrive un malheur, il patiente »* (Muslim 2999) |
+| 🧱 **Donner plus que sa part** | 'Ammār et ses deux briques (al-Bukhārī 447) |
 
 ---
 
-## 😢 La Famille Martyre
+## 💭 Réflexion
 
-La famille de 'Ammār — son père **Yāsir**, sa mère **Sumayya**, et lui-même — fut la plus **torturée** de toutes.
-
-### La Torture Collective
-
-Abū Jahl les torturait personnellement, en plein soleil :
-
-- **Yāsir** — battu jusqu'à l'épuisement
-- **Sumayya** — une vieille femme, ligotée et frappée
-- **'Ammār** — brûlé au fer rouge, noyé dans l'eau
-
-Le Prophète ﷺ passait devant eux, impuissant à les sauver physiquement. Il disait :
-
-> **« صَبْرًا آلَ يَاسِرٍ، فَإِنَّ مَوْعِدَكُمُ الْجَنَّةُ »**
-> "Patience, famille de Yāsir ! Votre rendez-vous est le Paradis."
-
-### Les Premiers Martyrs
-
-**Sumayya** refusa de renier l'Islam. Abū Jahl, furieux, prit une lance et la **transperça**.
-
-Elle devint la **première martyre de l'Islam**.
-
-Peu après, **Yāsir** mourut aussi sous la torture.
-
-### La Contrainte
-
-'Ammār, à bout de forces, finit par prononcer des paroles de mécréance **sous la contrainte**.
-
-Dévasté, il vint voir le Prophète ﷺ en pleurant :
-
-> « Ô Messager d'Allah, ils ne m'ont pas lâché avant que je ne dise du mal de toi et du bien de leurs dieux ! »
-
-Le Prophète ﷺ demanda :
-
-> « Comment trouves-tu ton cœur ? »
-
-> « Serein dans la foi. »
-
-Le Prophète ﷺ sourit :
-
-> **« إِنْ عَادُوا فَعُدْ »**
-> "S'ils recommencent, recommence (à dire ces paroles)."
-
-Et Allah révéla :
-
-> **﴿ إِلَّا مَنْ أُكْرِهَ وَقَلْبُهُ مُطْمَئِنٌّ بِالْإِيمَانِ ﴾**
-> "Sauf celui qui y est contraint alors que son cœur reste serein dans la foi."
-> — **[Al-Naḥl : 106]**
+Abū Bakr est allé demander pardon à d'anciens esclaves. Et vous, y a-t-il quelqu'un que vous avez blessé parce que vous le jugiez « moins important », et à qui vous pourriez demander : « Est-ce que je t'ai fait de la peine ? »
 
 ---
 
-## 🏆 La Prophétie
-
-Le Prophète ﷺ dit à 'Ammār :
-
-> **« تَقْتُلُكَ الْفِئَةُ الْبَاغِيَةُ »**
-> "Tu seras tué par le groupe rebelle."
-
-À Ṣiffīn (37 H), 'Ammār, très âgé, combattit du côté de 'Alī. Il fut tué.
-
-La prophétie s'accomplit.
-
----
-
-## 💎 Leçons à Retenir
-
-### 1. La Faiblesse Apparente Cache la Force Réelle
-
-Les esclaves et les étrangers étaient considérés comme **les plus faibles** aux yeux de Quraysh.
-
-Mais leur foi était **la plus forte**. Bilāl sous les rochers : « Aḥad, aḥad. » Il ne fléchit pas.
-
-La leçon : **ne juge personne sur son apparence.**
-
-### 2. La Richesse Est un Test
-
-Ṣuhayb abandonna **toute sa fortune** à Quraysh en échange de son départ.
-
-Le Prophète ﷺ dit : **« La transaction est gagnante ! »**
-
-Question pour nous : qu'abandonnons-nous pour notre religion ? **Ou rien du tout ?**
-
-### 3. La Contrainte Est Excusée
-
-'Ammār insulta l'Islam sous la torture. Il vint au Prophète ﷺ en pleurant.
-
-Le Prophète : **« Comment trouves-tu ton cœur ? »** Il répondit : « Paisible dans la foi. »
-
-Allah révéla : **« Sauf celui qui y a été contraint et dont le cœur reste paisible dans la foi. »**
-
-### 4. Le Paradis Pour les Persécutés
-
-Le Prophète ﷺ ne pouvait pas sauver la famille de Yāsir de la torture.
-
-Mais il leur promit : **« Patience, famille de Yāsir ! Votre rendez-vous est le Paradis. »**
-
-La souffrance a une fin. **Le Paradis n'en a pas.**
-
----
-
-## 📊 Résumé
-
-| Compagnon | Épreuve | Victoire |
-|-----------|---------|----------|
-| **Bilāl** | Torturé sous les pierres brûlantes | Premier muezzin, adhān sur la Ka'ba |
-| **Ṣuhayb** | Dépouillé de toute sa fortune | "La transaction est gagnante" |
-| **'Ammār** | Famille martyrisée devant lui | Prophétie du Prophète ﷺ accomplie |
-| **Sumayya** | Tuée par Abū Jahl | Première martyre de l'Islam |
-
----
-
-## 📚 Sources
+## 📚 Sources et Références
 
 | Ouvrage | Auteur |
 |---------|--------|
-| *Ṣaḥīḥ al-Bukhārī* | Al-Bukhārī |
-| *Sīra Ibn Hishām* | Ibn Hishām |
-| *Siyar A'lām an-Nubalā'* | Adh-Dhahabī |
-| *Al-Iṣāba fī Tamyīz al-Ṣaḥāba* | Ibn Ḥajar |
+| **Sahih Al-Bukhari** — n° 447, 604, 1149, 1889, 2219, 3660, 3742, 3754, 3755 et 3852 | Imam Al-Bukhari |
+| **Sahih Muslim** — n° 2504 et 2999 | Imam Muslim |
+| **Sunan Ibn Majah** — n° 150 | Imam Ibn Majah |
+
+> 💡 **D'où viennent ces paroles ?** Chaque récit de cette leçon vient du Coran ou des recueils de hadiths, avec son numéro. Nous avons retiré ce qui ne vient que des livres de Sîra et d'histoire, sans chaîne authentique : les rochers brûlants et les dialogues avec Umayya ibn Khalaf, le prix de l'affranchissement de Bilāl, l'adhān sur la Ka'ba le jour de la conquête, son refus de faire l'adhān après la mort du Prophète ﷺ et l'adhān de Jérusalem, les dates. Pour Ṣuhayb : le récit de la fortune abandonnée aux Mecquois et la parole « Le commerce a été fructueux », ainsi que le verset d'Al-Baqara (207) qui y serait rattaché, ne sont pas rapportés par une chaîne authentique. Pour la famille de 'Ammār : la parole « Patience, famille de Yāsir, votre rendez-vous est le Paradis », la mort de Sumayya sous la lance d'Abū Jahl et le rattachement du verset d'An-Nahl (106) à 'Ammār viennent de récits dont la chaîne est discutée ; nous avons gardé le verset pour lui-même. Pour aller plus loin, étudiez la vie des Compagnons auprès d'un maître : rapprochez-vous des savants et des enseignants de confiance de votre ville, et posez-leur vos questions. ﴿ Demandez donc aux gens du rappel si vous ne savez pas ﴾ [An-Nahl : 43]
 
 ---
 
 **والله أعلم**
-
-**رَبِّ زِدْنِي عِلْمًا — « Ô mon Seigneur, augmente ma science »**
-`;
+`

@@ -1,288 +1,126 @@
 /**
- * Islamic History - Lesson 7: The Oppressed — Bilāl, Ṣuhayb, 'Ammār
- * Les Opprimés — Bilāl, Ṣuhayb, 'Ammār
+ * The Illustrious Companions — Lesson 007: The Oppressed
+ * English version: an authentic scene, accounts from the authentic collections with their numbers
  */
 
-export const content = `# ⛓️ THE OPPRESSED — The Victorious
+export const content = `# ⛓️ The Oppressed: "If You Have Angered Them, You Have Angered Your Lord"
 
-> **"Ṣuhayb is the forerunner of the Romans, Salmān is the forerunner of the Persians, and Bilāl is the forerunner of the Abyssinians."**
+> Abū Sufyān, the chief of Quraysh, passes a small group: Salmān the Persian, Ṣuhayb the "Roman", Bilāl the Abyssinian. All three had been foreigners or slaves. 'Ā'idh ibn 'Amr recounts. (Muslim 2504)
+
+> **« أَنَّ أَبَا سُفْيَانَ، أَتَى عَلَى سَلْمَانَ وَصُهَيْبٍ وَبِلاَلٍ فِي نَفَرٍ فَقَالُوا وَاللَّهِ مَا أَخَذَتْ سُيُوفُ اللَّهِ مِنْ عُنُقِ عَدُوِّ اللَّهِ مَأْخَذَهَا . قَالَ فَقَالَ أَبُو بَكْرٍ أَتَقُولُونَ هَذَا لِشَيْخِ قُرَيْشٍ وَسَيِّدِهِمْ فَأَتَى النَّبِيَّ ﷺ فَأَخْبَرَهُ فَقَالَ يَا أَبَا بَكْرٍ لَعَلَّكَ أَغْضَبْتَهُمْ لَئِنْ كُنْتَ أَغْضَبْتَهُمْ لَقَدْ أَغْضَبْتَ رَبَّكَ . فَأَتَاهُمْ أَبُو بَكْرٍ فَقَالَ يَا إِخْوَتَاهْ أَغْضَبْتُكُمْ قَالُوا لاَ يَغْفِرُ اللَّهُ لَكَ يَا أُخَىَّ »**
 >
-> — **The Prophet ﷺ** [al-Ḥākim]
+> *"Abū Sufyān passed by Salmān, Ṣuhayb and Bilāl, who were with some others. They said: 'By Allah, the swords of Allah have not yet taken from the neck of the enemy of Allah what is due to them.' Abū Bakr said: 'Do you say this to the elder of Quraysh and their chief?' Then he went to the Prophet ﷺ and told him. He said: 'O Abū Bakr, perhaps you have angered them? If you have angered them, you have angered your Lord.' Abū Bakr went back to them and said: 'My brothers, have I angered you?' They said: 'No. May Allah forgive you, my brother.'"*
+>
+> — **[Muslim (2504)]**
+
+Abū Bakr, the noblest of the Companions, hurries to apologise to former slaves, and they call him "my brother". To understand what these men weighed before Allah, we must go back to the first years in Mecca.
 
 ---
 
-## 📖 Introduction
+## ⛓️ 1. The First Seven
 
-In the first years of Islam, the **most persecuted** were not the nobles of Quraysh—they had tribal protection.
+'Abd Allāh ibn Mas'ūd tells who were the first to show their Islam, and what they endured:
 
-The most tortured were **slaves** and **foreigners**: those with no one to defend them.
+> **« كَانَ أَوَّلَ مَنْ أَظْهَرَ إِسْلاَمَهُ سَبْعَةٌ رَسُولُ اللَّهِ ـ ﷺ ـ وَأَبُو بَكْرٍ وَعَمَّارٌ وَأُمُّهُ سُمَيَّةُ وَصُهَيْبٌ وَبِلاَلٌ وَالْمِقْدَادُ فَأَمَّا رَسُولُ اللَّهِ ـ ﷺ ـ فَمَنَعَهُ اللَّهُ بِعَمِّهِ أَبِي طَالِبٍ وَأَمَّا أَبُو بَكْرٍ فَمَنَعَهُ اللَّهُ بِقَوْمِهِ وَأَمَّا سَائِرُهُمْ فَأَخَذَهُمُ الْمُشْرِكُونَ وَأَلْبَسُوهُمْ أَدْرَاعَ الْحَدِيدِ وَصَهَرُوهُمْ فِي الشَّمْسِ فَمَا مِنْهُمْ مِنْ أَحَدٍ إِلاَّ وَقَدْ وَاتَاهُمْ عَلَى مَا أَرَادُوا إِلاَّ بِلاَلاً فَإِنَّهُ قَدْ هَانَتْ عَلَيْهِ نَفْسُهُ فِي اللَّهِ وَهَانَ عَلَى قَوْمِهِ فَأَخَذُوهُ فَأَعْطَوْهُ الْوِلْدَانَ فَجَعَلُوا يَطُوفُونَ بِهِ فِي شِعَابِ مَكَّةَ وَهُوَ يَقُولُ أَحَدٌ أَحَدٌ »**
+>
+> *"The first to show their Islam were seven: the Messenger of Allah ﷺ, Abū Bakr, 'Ammār, his mother Sumayya, Ṣuhayb, Bilāl and al-Miqdād. As for the Messenger of Allah ﷺ, Allah protected him through his uncle Abū Ṭālib; as for Abū Bakr, Allah protected him through his clan. As for the rest, the polytheists seized them, dressed them in coats of iron mail and scorched them in the sun. There was not one of them who did not end up giving them what they wanted, except Bilāl: his own soul had become worthless to him for the sake of Allah, and he was worthless in the eyes of his people. They took him and handed him over to the boys, who dragged him around the ravines of Mecca, and he kept saying: 'One! One!'"*
+>
+> — **[Ibn Majah (150)]**
 
-Yet they are the ones who **shine brightest** in Islamic history.
+Those who gave in under torture are not blamed: the Quran makes an exception for *"one who is forced [to renounce his religion] while his heart is secure in faith"* [An-Nahl : 106]. And another of those first ones, Khabbāb ibn al-Aratt, tells how the Prophet ﷺ strengthened them:
 
----
-
-# Part I: Bilāl ibn Rabāḥ 🎵
-
-## 📋 Identity Card
-
-| Information | Details |
-|-------------|---------|
-| **Name** | Bilāl ibn Rabāḥ al-Ḥabashī |
-| **Origin** | Abyssinia (Ethiopia) |
-| **Status** | Slave of Umayya ibn Khalaf |
-| **Conversion** | Among the first seven |
-| **Title** | Muezzin of the Messenger |
-| **Death** | ~20 AH, Damascus |
+> **« أَتَيْتُ النَّبِيَّ ﷺ وَهْوَ مُتَوَسِّدٌ بُرْدَةً، وَهْوَ فِي ظِلِّ الْكَعْبَةِ، وَقَدْ لَقِينَا مِنَ الْمُشْرِكِينَ شِدَّةً فَقُلْتُ أَلاَ تَدْعُو اللَّهَ فَقَعَدَ وَهْوَ مُحْمَرٌّ وَجْهُهُ فَقَالَ لَقَدْ كَانَ مَنْ قَبْلَكُمْ لَيُمْشَطُ بِمِشَاطِ الْحَدِيدِ مَا دُونَ عِظَامِهِ مِنْ لَحْمٍ أَوْ عَصَبٍ مَا يَصْرِفُهُ ذَلِكَ عَنْ دِينِهِ، وَيُوضَعُ الْمِنْشَارُ عَلَى مَفْرِقِ رَأْسِهِ، فَيُشَقُّ بِاثْنَيْنِ، مَا يَصْرِفُهُ ذَلِكَ عَنْ دِينِهِ، وَلَيُتِمَّنَّ اللَّهُ هَذَا الأَمْرَ حَتَّى يَسِيرَ الرَّاكِبُ مِنْ صَنْعَاءَ إِلَى حَضْرَمَوْتَ مَا يَخَافُ إِلاَّ اللَّهَ »**
+>
+> *"I came to the Prophet ﷺ while he was leaning on his cloak in the shade of the Ka'ba. We had suffered much from the polytheists. I said: 'Will you not invoke Allah?' He sat up, his face red, and said: 'Among those before you, a man would be combed with iron combs until only his bones remained, and that did not turn him away from his religion. The saw would be placed on the top of his head and he would be split in two, and that did not turn him away from his religion. Allah will complete this matter, until the rider travels from Ṣan'ā' to Ḥaḍramawt fearing none but Allah.'"*
+>
+> — **[Al-Bukhari (3852)]**
 
 ---
 
-## 😢 The Torture
+## 🎵 2. Bilāl ibn Rabāḥ: "One! One!"
 
-Bilāl was the slave of **Umayya ibn Khalaf**, one of Islam's fiercest enemies.
+It was Abū Bakr who freed him; 'Umar used to say: *"Abū Bakr is our master, and he freed our master"* (al-Bukhārī 3754). In Medina, when the Muslims were looking for a way to call to prayer, 'Umar suggested sending a man to call; the Prophet ﷺ said: *"O Bilāl, get up and call to the prayer"* (al-Bukhārī 604). The tortured former slave became the voice of the prayer. One day, at dawn, the Prophet ﷺ said to him:
 
-When Umayya discovered his slave had embraced Islam, he decided to **break him**.
+> **« يَا بِلاَلُ حَدِّثْنِي بِأَرْجَى عَمَلٍ عَمِلْتَهُ فِي الإِسْلاَمِ، فَإِنِّي سَمِعْتُ دَفَّ نَعْلَيْكَ بَيْنَ يَدَىَّ فِي الْجَنَّةِ . قَالَ مَا عَمِلْتُ عَمَلاً أَرْجَى عِنْدِي أَنِّي لَمْ أَتَطَهَّرْ طُهُورًا فِي سَاعَةِ لَيْلٍ أَوْ نَهَارٍ إِلاَّ صَلَّيْتُ بِذَلِكَ الطُّهُورِ مَا كُتِبَ لِي أَنْ أُصَلِّيَ »**
+>
+> *"'O Bilāl, tell me of the deed you have done in Islam that gives you the most hope, for I heard the sound of your sandals ahead of me in Paradise.' He said: 'I have done no deed that gives me more hope than this: I have never purified myself, at any hour of the night or day, without praying with that purification whatever was written for me to pray.'"*
+>
+> — **[Al-Bukhari (1149)]**
 
-### The Torment
+Yet exile weighed on him. On arriving in Medina he fell ill with fever, and when it left him he would raise his voice and sing of his longing for the valleys of Mecca (al-Bukhārī 1889). After the death of the Prophet ﷺ, he wanted to leave, and said to Abū Bakr:
 
-<div class="scene-box">
-
-**📜 Scene of Torture**
-
-**• Time:** Midday, the sun at its zenith
-**• Place:** The burning rocks of Mecca's desert
-
-Umayya would drag Bilāl, strip off his clothes, and throw him on the scorching rocks.
-
-Then place a **massive boulder** on his chest.
-
-**Umayya:** "You will stay like this until you die or renounce Muḥammad!"
-
-Bilāl, gasping under the weight, repeating:
-
-**"Aḥad... Aḥad..."**
-*(One... One...)*
-
-</div>
-
-This word — **Aḥad** — became the symbol of resistance for the oppressed.
+> **« إِنْ كُنْتَ إِنَّمَا اشْتَرَيْتَنِي لِنَفْسِكَ فَأَمْسِكْنِي، وَإِنْ كُنْتَ إِنَّمَا اشْتَرَيْتَنِي لِلَّهِ فَدَعْنِي وَعَمَلَ اللَّهِ »**
+>
+> *"If you bought me for yourself, keep me; but if you bought me for Allah, let me go to the work of Allah."*
+>
+> — **[Al-Bukhari (3755)]**
 
 ---
 
-## 🏆 Liberation
+## 💰 3. The Stolen Child: Ṣuhayb
 
-One day, **Abū Bakr** passed by and saw Bilāl being tortured.
+One day, 'Abd ar-Raḥmān ibn 'Awf suspected Ṣuhayb of claiming a lineage that was not his own:
 
-He asked Umayya: "How much for this slave?"
+> **« اتَّقِ اللَّهَ وَلاَ تَدَّعِ إِلَى غَيْرِ أَبِيكَ. فَقَالَ صُهَيْبٌ مَا يَسُرُّنِي أَنَّ لِي كَذَا وَكَذَا، وَأَنِّي قُلْتُ ذَلِكَ، وَلَكِنِّي سُرِقْتُ وَأَنَا صَبِيٌّ »**
+>
+> *"'Fear Allah, and do not attribute yourself to someone other than your father.' Ṣuhayb said: 'I would not like, even for such and such a fortune, to have said that. But I was stolen when I was a child.'"*
+>
+> — **[Al-Bukhari (2219)]**
 
-Umayya, with contempt: "Take him for whatever you want, he's worthless."
+A child stolen, sold, raised far from his people: yet it is he who passed on one of the most beautiful sayings of the Prophet ﷺ about hardship:
 
-Abū Bakr paid a huge sum and **freed** Bilāl immediately.
-
-When Abū Bakr was told he paid too much, he replied:
-
-> "If he had asked for a hundred times more, I would have paid it."
-
----
-
-## 🌟 His Glory
-
-### First Muezzin
-
-In Medina, the Prophet ﷺ sought a way to call people to prayer.
-
-'Umar suggested sending someone to call to prayer, and the Prophet ﷺ said:
-
-> **"O Bilāl, rise and call to prayer!"** [al-Bukhārī 604]
-
-Then, after 'Abd Allāh ibn Zayd's dream, the Prophet ﷺ told him to teach the adhān to Bilāl, "for his voice carries further than yours" [Abū Dāwūd 499].
-
-His beautiful voice rang out **for the first time** across Medina's sky.
-
-### The Conquest of Mecca
-
-On the day of Mecca's conquest, the Prophet ﷺ ordered Bilāl to climb **the Ka'ba** and give the call to prayer.
-
-The former tortured slave now calling to prayer from **the roof of Quraysh's sanctuary**.
-
-Divine vindication.
+> **« عَجَبًا لأَمْرِ الْمُؤْمِنِ إِنَّ أَمْرَهُ كُلَّهُ خَيْرٌ وَلَيْسَ ذَاكَ لأَحَدٍ إِلاَّ لِلْمُؤْمِنِ إِنْ أَصَابَتْهُ سَرَّاءُ شَكَرَ فَكَانَ خَيْرًا لَهُ »**
+>
+> *"How wonderful is the affair of the believer: his whole affair is good for him, and that belongs to none but the believer. If something pleasing befalls him, he gives thanks, and that is good for him; if something harmful befalls him, he is patient, and that is good for him."*
+>
+> — **[Muslim (2999)]**
 
 ---
 
-# Part II: Ṣuhayb al-Rūmī 💰
+## 🧱 4. Two Bricks at a Time: 'Ammār ibn Yāsir
 
-## 📋 Identity Card
+'Ammār was there from the start: *"I saw the Messenger of Allah ﷺ with no one but five slaves, two women and Abū Bakr"* (al-Bukhārī 3660). In Medina, the mosque was being built. Abū Sa'īd al-Khudrī recounts:
 
-| Information | Details |
-|-------------|---------|
-| **Name** | Ṣuhayb ibn Sinān |
-| **Title** | al-Rūmī — captured as a child by the Byzantines |
-| **Origin** | Arab, from the Numayr tribe |
-| **Status** | Freedman, became a wealthy merchant |
-| **Conversion** | Very early, with 'Ammār |
-| **Death** | ~38 AH, Medina |
+> **« كُنَّا نَحْمِلُ لَبِنَةً لَبِنَةً، وَعَمَّارٌ لَبِنَتَيْنِ لَبِنَتَيْنِ، فَرَآهُ النَّبِيُّ ﷺ فَيَنْفُضُ التُّرَابَ عَنْهُ وَيَقُولُ وَيْحَ عَمَّارٍ تَقْتُلُهُ الْفِئَةُ الْبَاغِيَةُ، يَدْعُوهُمْ إِلَى الْجَنَّةِ، وَيَدْعُونَهُ إِلَى النَّارِ . قَالَ يَقُولُ عَمَّارٌ أَعُوذُ بِاللَّهِ مِنَ الْفِتَنِ »**
+>
+> *"We carried the bricks one at a time, and 'Ammār two at a time. The Prophet ﷺ saw him, and began brushing the dust off him, saying: 'Poor 'Ammār! The rebellious group will kill him; he calls them to Paradise, and they call him to the Fire.' 'Ammār would say: 'I seek refuge in Allah from trials.'"*
+>
+> — **[Al-Bukhari (447)]**
 
----
-
-## 💪 His Story
-
-### Sacrifice of Wealth
-
-When Ṣuhayb wanted to emigrate to Medina, Quraysh stopped him:
-
-> "You came to us poor and became rich among us. Do you think you'll leave with your wealth?"
-
-Ṣuhayb offered:
-
-> **"What if I leave you all my wealth? Will you let me go?"**
-
-They accepted. He showed them where **all his fortune** was hidden and left for Medina **with nothing**.
-
-When he arrived, the Prophet ﷺ welcomed him joyfully:
-
-> **"The trade was profitable, O Abū Yaḥyā! The trade was profitable!"**
-
-Allah revealed about him:
-
-> **﴾ And among people is he who sells himself seeking the pleasure of Allah ﴿**
-> — **[al-Baqara: 207]**
+Years later, Abū Ad-Dardā' still described him as *"the one whom Allah protected from the devil by the tongue of His Prophet ﷺ"* (al-Bukhārī 3742).
 
 ---
 
-# Part III: 'Ammār ibn Yāsir 🩸
+## 📚 What This Lesson Teaches Us
 
-## 📋 Identity Card
-
-| Information | Details |
-|-------------|---------|
-| **Name** | 'Ammār ibn Yāsir ibn 'Āmir |
-| **Origin** | Yemen, family emigrated to Mecca |
-| **Status** | Family of clients, without tribal protection |
-| **Parents** | Yāsir (father) and Sumayya (mother) |
-| **Conversion** | Among the earliest Muslims |
-| **Death** | 37 AH, Battle of Ṣiffīn |
+| Lesson | The text |
+|--------|----------|
+| ⚖️ **Worth is not in birth** | *"If you have angered them, you have angered your Lord"* (Muslim 2504) |
+| ⛓️ **Standing firm, without judging those who gave in** | Bilāl: *"One! One!"* (Ibn Mājah 150); [An-Nahl : 106] |
+| 🌅 **Hope at the heart of the trial** | *"Allah will complete this matter"* (al-Bukhārī 3852) |
+| 🕌 **Constancy in small deeds** | Two units of prayer after every ablution (al-Bukhārī 1149) |
+| 💚 **Everything is good for the believer** | *"If something harmful befalls him, he is patient"* (Muslim 2999) |
+| 🧱 **Giving more than one's share** | 'Ammār and his two bricks (al-Bukhārī 447) |
 
 ---
 
-## 😢 The Martyred Family
+## 💭 Reflection
 
-'Ammār's family—his father **Yāsir**, his mother **Sumayya**, and he himself—were the **most tortured** family.
-
-### Collective Torture
-
-Abū Jahl would torture them personally, under the scorching sun:
-
-- **Yāsir** — beaten until exhaustion
-- **Sumayya** — elderly woman, bound and beaten
-- **'Ammār** — branded with fire, drowned in water
-
-The Prophet ﷺ would pass by them, unable to physically rescue them. He would say:
-
-> **"Patience, O family of Yāsir! Your meeting place is Paradise!"**
-
-### The First Martyrs
-
-**Sumayya** refused to renounce Islam. Abū Jahl, enraged, took a spear and **stabbed her**.
-
-She became **the first martyr in Islam**.
-
-Shortly after, **Yāsir** also died under torture.
-
-### Under Duress
-
-'Ammār, exhausted beyond endurance, uttered words of disbelief **under compulsion**.
-
-Devastated, he came to the Prophet ﷺ weeping:
-
-> "O Messenger of Allah, they did not leave me until I insulted you and praised their gods!"
-
-The Prophet ﷺ asked:
-
-> "How do you find your heart?"
-
-> "Firm in faith."
-
-The Prophet ﷺ smiled:
-
-> **"If they do it again, do the same."**
-
-And Allah revealed:
-
-> **﴾ Except for one who is compelled while his heart is secure in faith ﴿**
-> — **[al-Naḥl: 106]**
+Abū Bakr went to ask forgiveness of former slaves. And you, is there someone you hurt because you considered them "less important", whom you could ask: "Did I hurt you?"
 
 ---
 
-## 🏆 The Prophecy
+## 📚 Sources and References
 
-The Prophet ﷺ told 'Ammār:
-
-> **"You will be killed by the transgressing group."**
-
-At Ṣiffīn (37 AH), 'Ammār, advanced in age, fought alongside 'Alī. He was killed.
-
-The prophecy was fulfilled.
-
----
-
-## 💎 Key Lessons
-
-### 1. Apparent Weakness Hides Real Strength
-
-Slaves and foreigners were considered **the weakest** in Quraysh's eyes.
-
-But their faith was **the strongest**. Bilāl under the rocks: "Aḥad, aḥad." He didn't break.
-
-The lesson: **don't judge anyone by their appearance.**
-
-### 2. Wealth Is a Test
-
-Ṣuhayb gave up **all his fortune** to Quraysh in exchange for his departure.
-
-The Prophet ﷺ said: **"The trade was profitable!"**
-
-Question for us: what do we give up for our religion? **Or nothing at all?**
-
-### 3. Duress Is Excused
-
-'Ammār insulted Islam under torture. He came to the Prophet ﷺ weeping.
-
-The Prophet: **"How do you find your heart?"** He said: "At peace in faith."
-
-Allah revealed: **"Except for one who is compelled while his heart is at peace in faith."**
-
-### 4. Paradise for the Persecuted
-
-The Prophet ﷺ could not save Yāsir's family from torture.
-
-But he promised them: **"Patience, family of Yāsir! Your appointment is Paradise."**
-
-Suffering has an end. **Paradise has no end.**
-
----
-
-## 📊 Summary
-
-| Companion | Trial | Victory |
-|-----------|-------|---------|
-| **Bilāl** | Tortured under hot rocks | First muezzin, adhān from Ka'ba |
-| **Ṣuhayb** | Stripped of all wealth | "The trade was profitable" |
-| **'Ammār** | Family martyred before him | Prophecy of the Prophet ﷺ fulfilled |
-| **Sumayya** | Killed by Abū Jahl | First martyr in Islam |
-
----
-
-## 📚 Sources
-
-| Book | Author |
+| Work | Author |
 |------|--------|
-| *Ṣaḥīḥ al-Bukhārī* | al-Bukhārī |
-| *Sīra of Ibn Hishām* | Ibn Hishām |
-| *Siyar A'lām al-Nubalā'* | al-Dhahabī |
-| *al-Iṣāba fī Tamyīz al-Ṣaḥāba* | Ibn Ḥajar |
+| **Sahih Al-Bukhari** — no. 447, 604, 1149, 1889, 2219, 3660, 3742, 3754, 3755 and 3852 | Imam Al-Bukhari |
+| **Sahih Muslim** — no. 2504 and 2999 | Imam Muslim |
+| **Sunan Ibn Majah** — no. 150 | Imam Ibn Majah |
+
+> 💡 **Where do these words come from?** Every account in this lesson comes from the Quran or the collections of hadith, with its number. We have removed what comes only from the books of Sīra and history, without an authentic chain: the burning rocks and the dialogues with Umayya ibn Khalaf, the price of Bilāl's freedom, the adhān on the Ka'ba on the day of the conquest, his refusal to call the adhān after the death of the Prophet ﷺ and the adhān in Jerusalem, the dates. For Ṣuhayb: the account of the fortune left to the Meccans and the words "The trade has been profitable", and the verse of Al-Baqarah (207) said to be linked to it, are not reported with an authentic chain. For the family of 'Ammār: the words "Patience, family of Yāsir, your meeting place is Paradise", the death of Sumayya by Abū Jahl's spear and the linking of the verse of An-Nahl (106) to 'Ammār come from reports whose chains are disputed; we have kept the verse for its own sake. To go further, study the lives of the Companions with a teacher: draw close to the scholars and trusted teachers of your town, and put your questions to them. ﴿ So ask the people of the message if you do not know ﴾ [An-Nahl : 43]
 
 ---
 
-**And Allah knows best**
-
-**Rabbi Zidnī 'Ilmā — My Lord, increase me in knowledge**
-`;
+**والله أعلم**
+`

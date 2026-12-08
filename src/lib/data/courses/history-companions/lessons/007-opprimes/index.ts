@@ -18,9 +18,9 @@ export const lesson007 = {
     en: 'The Oppressed — Bilāl, Ṣuhayb, \'Ammār'
   },
   description: {
-    fr: 'Ceux qui ont le plus souffert pour l\'Islam : Bilāl sous les rochers, Ṣuhayb qui abandonna sa fortune, la famille d\'\'Ammār martyrisée.',
-    ar: 'الذين عانوا أكثر من أجل الإسلام: بلال تحت الصخور، صهيب الذي ترك ثروته، عائلة عمار الشهيدة.',
-    en: 'Those who suffered most for Islam: Bilāl under the rocks, Ṣuhayb who gave up his fortune, \'Ammār\'s martyred family.'
+    fr: 'Bilāl qui répétait « Un ! Un ! », Ṣuhayb l\'enfant enlevé, \'Ammār et ses deux briques : ceux qu\'Allah a élevés après les avoir éprouvés.',
+    ar: 'بلال الذي كان يقول: أحد أحد، وصهيب الصبي المسروق، وعمار ولبنتاه: الذين رفعهم الله بعد أن ابتلاهم.',
+    en: 'Bilāl who kept saying "One! One!", Ṣuhayb the stolen child, \'Ammār and his two bricks: those whom Allah raised after testing them.'
   },
   content: {
     fr: contentFr,
