@@ -1,264 +1,153 @@
 /**
- * The Heroic Women of Islam - Lesson 003: Fāṭima al-Zahrā' — The Lady of Paradise
- * فاطمة الزهراء — سيدة نساء أهل الجنة
+ * Heroic Women of Islam - Lesson 003: Fāṭima, daughter of the Prophet ﷺ
+ * English version: an authentic scene, the Quran and authentic hadiths with their numbers
  */
 
-export const content = `# 📜 فَاطِمَةُ الزَّهْرَاء — Fāṭima al-Zahrā', Lady of the Women of Paradise
+export const content = `# 🌸 Fāṭima, Daughter of the Prophet ﷺ: "A Part of Me"
 
-> **فَاطِمَةُ بَضْعَةٌ مِنِّي، فَمَنْ أَغْضَبَهَا أَغْضَبَنِي**
+> The Kaaba, in Mecca. The Prophet ﷺ is standing in prayer; the chiefs of Quraysh are sitting in their circles. One of them calls out: *"Who will fetch the entrails of so-and-so's she-camel, to put them between his shoulders when he prostrates?"* The most wretched of them gets up. The Prophet ﷺ prostrates, and the filth falls onto his back. He stays in prostration. They laugh until they lean on one another. 'Abd Allāh ibn Mas'ūd, who witnessed the scene, tells what happened next. (al-Bukhārī 520)
+
+> **« فَانْطَلَقَ مُنْطَلِقٌ إِلَى فَاطِمَةَ ـ عَلَيْهَا السَّلاَمُ ـ وَهْىَ جُوَيْرِيَةٌ، فَأَقْبَلَتْ تَسْعَى وَثَبَتَ النَّبِيُّ ﷺ سَاجِدًا حَتَّى أَلْقَتْهُ عَنْهُ، وَأَقْبَلَتْ عَلَيْهِمْ تَسُبُّهُمْ »**
 >
-> *"Fāṭima is a part of me. Whoever angers her, angers me."*
+> *"Someone ran to tell Fāṭima, who was only a little girl. She came running, while the Prophet ﷺ remained in prostration, and she removed from him what had been thrown on him; then she turned on them and berated them."*
 >
-> — **[Al-Bukhārī 3714, Muslim 2449]**
+> — **[Al-Bukhari (520)]**
+
+A little girl on her own, facing the chiefs of Mecca. This lesson tells the story of the one her father called *"a part of me"*.
 
 ---
 
-## 📖 Introduction
+## 🚶‍♀️ 1. She Walked Like Him
 
-Fāṭima bint Muḥammad رضي الله عنها is the **beloved daughter** of the Prophet ﷺ and Khadīja, the only one whose lineage survived. She is the mother of Ḥasan and Ḥusayn, the masters of the youth of Paradise. Her rank is so high that she is called "**Sayyidat Nisā' al-'Ālamīn**" (Lady of the Women of the Worlds).
+'Ā'isha would see her coming from afar: *"Fāṭima came walking; her gait was the gait of the Prophet ﷺ"* (al-Bukhārī 3623). She also described their meetings:
 
-### 1️⃣ Titles and Nicknames
-
-| Title | Meaning |
-|-------|---------|
-| **الزَّهراء** (Al-Zahrā') | The Radiant, the Luminous |
-| **البَتُول** (Al-Batūl) | The Pure, devoted to worship |
-| **سيدة نساء العالمين** | Lady of the Women of the Worlds |
-| **سيدة نساء أهل الجنة** | Lady of the Women of Paradise |
-| **أم الحسنين** | Mother of Ḥasan and Ḥusayn |
-| **أم أبيها** | "Mother of her father" (for her devotion to him) |
-
----
-
-## 🌍 Biography
-
-### 1️⃣ Blessed Birth
-
-| Information | Detail |
-|-------------|--------|
-| **Birth** | 5 years before the prophetic mission (circa 605 CE) |
-| **Mother** | Khadīja bint Khuwaylid |
-| **Place** | Mecca |
-| **Rank among sisters** | The youngest daughter of the Prophet ﷺ |
-
-### 2️⃣ A Difficult Childhood
-
-Fāṭima grew up amidst **trials**:
-- Witnessed the persecution of her father
-- Lived through the boycott of Banū Hāshim (3 years)
-- Lost her mother Khadīja at around 10 years old
-- Emigrated to Medina with her father
-
-> **📜 SCENE — Defending Her Father**
+> **« مَا رَأَيْتُ أَحَدًا أَشْبَهَ سَمْتًا وَدَلاًّ وَهَدْيًا بِرَسُولِ اللَّهِ فِي قِيَامِهَا وَقُعُودِهَا مِنْ فَاطِمَةَ بِنْتِ رَسُولِ اللَّهِ ﷺ . قَالَتْ وَكَانَتْ إِذَا دَخَلَتْ عَلَى النَّبِيِّ ﷺ قَامَ إِلَيْهَا فَقَبَّلَهَا وَأَجْلَسَهَا فِي مَجْلِسِهِ وَكَانَ النَّبِيُّ ﷺ إِذَا دَخَلَ عَلَيْهَا قَامَتْ مِنْ مَجْلِسِهَا فَقَبَّلَتْهُ وَأَجْلَسَتْهُ فِي مَجْلِسِهَا »**
 >
-> *Abū Jahl throws the entrails of a camel on the Prophet ﷺ while prostrating...*
+> *"I have not seen anyone resemble the Messenger of Allah ﷺ more, in bearing, manner and conduct, in the way of standing and sitting, than Fāṭima, the daughter of the Messenger of Allah ﷺ. When she came in to the Prophet ﷺ, he would rise to her, kiss her and seat her in his place; and when the Prophet ﷺ came in to her, she would rise from her place, kiss him and seat him in her place."*
 >
-> *Young Fāṭima, furious, removes the filth and rebukes the persecutors.*
+> — **[At-Tirmidhi (3872), Abu Dawud (5217)]**
+
+---
+
+## 💍 2. A Marriage Without Wealth
+
+Abū Bakr and 'Umar asked for her hand. The Prophet ﷺ answered: *"She is young."* Then 'Alī asked for her, and he gave her to him in marriage (an-Nasā'ī 3221). 'Alī had almost nothing. He relates:
+
+> **« تَزَوَّجْتُ فَاطِمَةَ رضى الله عنها فَقُلْتُ يَا رَسُولَ اللَّهِ ابْنِ بِي . قَالَ أَعْطِهَا شَيْئًا . قُلْتُ مَا عِنْدِي مِنْ شَىْءٍ . قَالَ فَأَيْنَ دِرْعُكَ الْحُطَمِيَّةُ . قُلْتُ هِيَ عِنْدِي . قَالَ فَأَعْطِهَا إِيَّاهُ »**
 >
-> **The Prophet ﷺ**: "*Do not grieve, my daughter. Allah will protect your father.*"
-
----
-
-## 💍 Marriage to 'Alī ibn Abī Ṭālib
-
-### 1️⃣ Suitors Refused
-
-Before 'Alī, several illustrious Companions asked for her hand:
-- **Abū Bakr** and **'Umar** — The Prophet ﷺ replied: "إِنَّهَا صَغِيرَةٌ" — "*She is young.*" [an-Nasā'ī 3221]
-
-### 2️⃣ 'Alī's Proposal
-
-> 'Alī said: "*I had nothing except my armor. I sold it for 400 dirhams and brought it to the Prophet ﷺ.*"
-
-| Detail | Information |
-|--------|-------------|
-| **Date** | 2nd year of Hijra (624 CE) |
-| **Dowry (Mahr)** | An armor (400 dirhams) |
-| **Fāṭima's age** | Approximately 18 years |
-| **'Alī's age** | Approximately 21 years |
-| **Marriage performed by** | The Prophet ﷺ himself |
-
-### 3️⃣ Prophetic Blessings
-
-> The Prophet ﷺ prayed for them: "*O Allah, bless them and bless their union.*"
-
----
-
-## 🏠 Her Married Life: A Model of Patience
-
-### 1️⃣ A Modest Life
-
-Fāṭima and 'Alī lived in **poverty**:
-
-| Aspect | Description |
-|--------|-------------|
-| **House** | Simple, near the mosque |
-| **Furniture** | A mat, a water skin, a grinding stone |
-| **Food** | Often insufficient |
-| **Work** | Fāṭima ground the grain herself |
-
-> Fāṭima said: "*My hands are wounded from grinding.*"
-> — **[Al-Bukhārī]**
-
-### 2️⃣ Servant Refused
-
-When the Prophet ﷺ received servants as spoils of war, Fāṭima came to ask for one to help her.
-
-> The Prophet ﷺ replied: "*Shall I not tell you something better than a servant? When you go to sleep, say 'Subḥān Allāh' 33 times, 'Al-ḥamdulillāh' 33 times, and 'Allāhu Akbar' 34 times. That is better for you than a servant.*"
-> — **[Al-Bukhārī 3113, Muslim 2727]**
-
-### 3️⃣ Children of Fāṭima
-
-| Child | Merit |
-|-------|-------|
-| **Al-Ḥasan** | "Master of the youth of Paradise," the reconciler |
-| **Al-Ḥusayn** | "Master of the youth of Paradise," martyr of Karbala |
-| **Umm Kulthūm** | Married 'Umar ibn al-Khaṭṭāb |
-| **Zaynab** | Heroine of Karbala |
-| **(Muḥsin)** | Died in infancy according to some narrations |
-
----
-
-## ❤️ The Prophet's Love for His Daughter
-
-### 1️⃣ Resemblance
-
-> 'Āisha said: "*I have not seen anyone who resembled the Prophet ﷺ more in speech than Fāṭima.*"
-> — **[Al-Tirmidhī 3872]**
-
-### 2️⃣ Exceptional Welcome
-
-> 'Āisha narrates: "*When Fāṭima entered, the Prophet ﷺ would stand for her, kiss her forehead, and seat her in his place. And when the Prophet ﷺ entered upon her, she would do the same.*"
-> — **[Abū Dāwūd 5217]**
-
-### 3️⃣ "A Part of Me"
-
-> The Prophet ﷺ said: "*Fāṭima is a part of me (Fāṭima baḍ'atun minnī). Whoever angers her, angers me.*"
-> — **[Al-Bukhārī 3714, Muslim 2449]**
-
----
-
-## 💎 Virtues and Exceptional Rank
-
-### 1️⃣ Lady of the Women of Paradise
-
-> The Prophet ﷺ said: "*The best women of Paradise are: Khadīja bint Khuwaylid, Fāṭima bint Muḥammad, Maryam bint 'Imrān, and Āsiya wife of Pharaoh.*"
-> — **[Aḥmad 2903]**
-
-### 2️⃣ Lady of the Women of This Ummah
-
-> The Prophet ﷺ said to Fāṭima: "*Would you not be pleased to be the lady of the believing women — or of the women of this Ummah?*"
-> — **[Al-Bukhārī 3623]**
-
-### 3️⃣ First to Rejoin the Prophet ﷺ
-
-> The Prophet ﷺ told Fāṭima during his final illness: "*Jibrīl used to review the Quran with me once a year, and this year he did so twice. I think my time has come. You will be the first of my family to join me.*" She wept, then he said: "*Would you not be pleased to be the lady of the women of Paradise?*" Then she smiled.
-> — **[Al-Bukhārī 3624]**
-
----
-
-## ⚔️ The Death of the Prophet ﷺ and Fāṭima's Grief
-
-### 1️⃣ The Final Secret
-
-> 'Āisha narrates: "*During his final illness, the Prophet ﷺ called Fāṭima and whispered something to her. She wept. Then he whispered something else and she smiled.*"
+> *"I married Fāṭima, and I said: 'Messenger of Allah, let me take her to my home.' He said: 'Give her something.' I said: 'I have nothing.' He said: 'Where is your ḥuṭamiyya coat of mail?' I said: 'I have it.' He said: 'Then give it to her.'"*
 >
-> After the death of the Prophet ﷺ, 'Āisha asked: "*What did he tell you?*"
+> — **[An-Nasa'i (3375), Abu Dawud (2125)]**
+
+---
+
+## 🌙 3. Better Than a Servant
+
+The millstone was hurting her hands. One day captives arrived in Medina; she went to ask her father for a servant, did not find him, and left the message with 'Ā'isha. 'Alī tells what followed:
+
+> **« فَجَاءَ النَّبِيُّ ﷺ إِلَيْنَا، وَقَدْ أَخَذْنَا مَضَاجِعَنَا، فَذَهَبْتُ لأَقُومَ فَقَالَ عَلَى مَكَانِكُمَا . فَقَعَدَ بَيْنَنَا حَتَّى وَجَدْتُ بَرْدَ قَدَمَيْهِ عَلَى صَدْرِي وَقَالَ أَلاَ أُعَلِّمُكُمَا خَيْرًا مِمَّا سَأَلْتُمَانِي إِذَا أَخَذْتُمَا مَضَاجِعَكُمَا تُكَبِّرَا أَرْبَعًا وَثَلاَثِينَ، وَتُسَبِّحَا ثَلاَثًا وَثَلاَثِينَ، وَتَحْمَدَا ثَلاَثَةً وَثَلاَثِينَ، فَهْوَ خَيْرٌ لَكُمَا مِنْ خَادِمٍ »**
 >
-> Fāṭima replied: "*The first time, he told me he was going to die. So I wept. The second time, he told me I would be the first of his family to join him and that I would be the lady of the women of Paradise. So I smiled.*"
-> — **[Al-Bukhārī 3623-3626]**
-
-### 2️⃣ Fāṭima's Mourning
-
-> Fāṭima said after his death: "*O my father! He answered the call of his Lord. O my father! Paradise of Firdaws is his abode. O my father! We announce his death to Jibrīl.*"
-> — **[Al-Bukhārī 4462]**
-
-> "*After the Messenger of Allah ﷺ, I found no joy.*"
-
----
-
-## ⏳ End of Life
-
-### 1️⃣ Duration of Life After the Prophet ﷺ
-
-Fāṭima lived only **6 months** after the death of her father.
-
-| Information | Detail |
-|-------------|--------|
-| **Death of the Prophet ﷺ** | 12 Rabī' al-Awwal 11 AH |
-| **Death of Fāṭima** | 3 Ramaḍān 11 AH (most known opinion) |
-| **Duration** | Approximately 6 months |
-| **Age** | Approximately 29 years |
-
-### 2️⃣ Fāṭima's Death
-
-> She asked to be washed by Asmā' bint 'Umays and buried at night with few people present.
-
----
-
-## 🎓 Legacy
-
-### 1️⃣ The Prophet's Descendants
-
-All descendants of the Prophet ﷺ come through **Fāṭima**:
-- The Hasanids (descendants of Ḥasan)
-- The Husaynids (descendants of Ḥusayn)
-- The Sharifs and Sayyids of the Muslim world
-
-### 2️⃣ Model for Women
-
-| Quality | Manifestation |
-|---------|---------------|
-| **Patience** | Endured poverty without complaint |
-| **Piety** | Intense devotion, constant dhikr |
-| **Modesty** | Simple life despite her rank |
-| **Filial love** | Total devotion to her father |
-| **Marital love** | Fidelity to 'Alī |
-| **Motherhood** | Raised the masters of Paradise |
-
----
-
-## 📖 Lessons
-
-### 1️⃣ For Women
-
-1. **True wealth is spiritual** — Preferred dhikr over a servant
-2. **Patience in hardship** — Endured poverty with dignity
-3. **Respect for parents** — Model of filial piety
-4. **Modesty** — Simplicity despite rank
-
-### 2️⃣ For Families
-
-1. **Fatherly love** — The Prophet ﷺ honored her publicly
-2. **Marriage based on faith** — 'Alī only had an armor
-3. **Raising pious children** — Ḥasan and Ḥusayn
-
----
-
-## 🎯 Conclusion
-
-Fāṭima al-Zahrā' رضي الله عنها is the **link** between the Prophet ﷺ and his eternal descendants. Lady of the women of Paradise, mother of the Imams, she embodies piety, patience, and filial love.
-
-> **فَاطِمَةُ بَضْعَةٌ مِنِّي**
+> *"The Prophet ﷺ came to us when we had already gone to bed. I went to get up; he said: 'Stay where you are.' He sat between us, so that I felt the coolness of his feet on my chest, and he said: 'Shall I not teach you something better than what you asked me for? When you go to bed, say Allāhu akbar thirty-four times, Subḥān Allāh thirty-three times and al-ḥamdu lillāh thirty-three times: that is better for you than a servant.'"*
 >
-> *"Fāṭima is a part of me."*
->
-> — **[Al-Bukhārī 3714]**
+> — **[Al-Bukhari (3705), Muslim (2727)]**
+
+The father who governed Medina did not give his daughter a servant; he came at night, sat between her and her husband, and left them words that never wear out.
 
 ---
 
-## 📊 Key Points
+## 🫀 4. A Part of Me
 
-| # | Point |
-|---|-------|
-| 1 | **Lady of the women of Paradise** — with Khadīja, Maryam, and Āsiya |
-| 2 | **"A part of me"** — the Prophet's ﷺ words about her |
-| 3 | **Only surviving lineage** — all Sharifs descend from her |
-| 4 | **Lived 6 months** after her father — first to join him |
-| 5 | **Model of patience** — preferred dhikr over wealth |
+> **« فَاطِمَةُ بَضْعَةٌ مِنِّي، فَمَنْ أَغْضَبَهَا أَغْضَبَنِي »**
+>
+> *"Fāṭima is a part of me: whoever angers her angers me."*
+>
+> — **[Al-Bukhari (3714), Muslim (2449)]**
+
+---
+
+## 🏠 5. The People of His House
+
+'Ā'isha relates that one morning the Prophet ﷺ went out wearing a cloak of black hair:
+
+> **« فَجَاءَ الْحَسَنُ بْنُ عَلِيٍّ فَأَدْخَلَهُ ثُمَّ جَاءَ الْحُسَيْنُ فَدَخَلَ مَعَهُ ثُمَّ جَاءَتْ فَاطِمَةُ فَأَدْخَلَهَا ثُمَّ جَاءَ عَلِيٌّ فَأَدْخَلَهُ ثُمَّ قَالَ إِنَّمَا يُرِيدُ اللَّهُ لِيُذْهِبَ عَنْكُمُ الرِّجْسَ أَهْلَ الْبَيْتِ وَيُطَهِّرَكُمْ تَطْهِيرًا »**
+>
+> *"Al-Ḥasan ibn 'Alī came, and he brought him in under the cloak; then al-Ḥusayn came and went in with him; then Fāṭima came, and he brought her in; then 'Alī came, and he brought him in. Then he recited: 'Allah intends only to remove from you the impurity [of sin], O people of the [Prophet's] household, and to purify you with [extensive] purification.'"*
+>
+> — **[Muslim (2424)]**
+
+The verse is addressed first to the wives of the Prophet ﷺ: ﴿ Allah intends only to remove from you the impurity [of sin], O people of the [Prophet's] household, and to purify you with [extensive] purification ﴾ [Al-Ahzab : 33]. That morning he recited it over Fāṭima, her husband and their two sons. Of her sons he said: *"Al-Ḥasan and al-Ḥusayn are the masters of the youth of Paradise"* (At-Tirmidhi 3768), and: *"They are my two sweet basils of this world"* (al-Bukhārī 3753).
+
+---
+
+## 🤫 6. The Secret
+
+During the Prophet's ﷺ last illness, Fāṭima came to see him. 'Ā'isha was there:
+
+> **« مَرْحَبًا بِابْنَتِي . ثُمَّ أَجْلَسَهَا عَنْ يَمِينِهِ أَوْ عَنْ شِمَالِهِ، ثُمَّ أَسَرَّ إِلَيْهَا حَدِيثًا، فَبَكَتْ فَقُلْتُ لَهَا لِمَ تَبْكِينَ ثُمَّ أَسَرَّ إِلَيْهَا حَدِيثًا فَضَحِكَتْ فَقُلْتُ مَا رَأَيْتُ كَالْيَوْمِ فَرَحًا أَقْرَبَ مِنْ حُزْنٍ، فَسَأَلْتُهَا عَمَّا قَالَ. فَقَالَتْ مَا كُنْتُ لأُفْشِيَ سِرَّ رَسُولِ اللَّهِ ﷺ حَتَّى قُبِضَ النَّبِيُّ »**
+>
+> *"He said: 'Welcome, my daughter!' Then he seated her on his right, or on his left, and whispered a secret to her: she wept. I asked her: 'Why are you weeping?' Then he whispered another secret to her: she laughed. I said: 'I have never seen, as today, a joy so close to a sorrow.' I asked her what he had said. She replied: 'I would not disclose the secret of the Messenger of Allah ﷺ.' Until the Prophet ﷺ was taken back to Allah."*
+>
+> — **[Al-Bukhari (3623)]**
+
+Only then did she tell what he had confided to her:
+
+> **« إِنَّ جِبْرِيلَ كَانَ يُعَارِضُنِي الْقُرْآنَ كُلَّ سَنَةٍ مَرَّةً، وَإِنَّهُ عَارَضَنِي الْعَامَ مَرَّتَيْنِ، وَلاَ أُرَاهُ إِلاَّ حَضَرَ أَجَلِي، وَإِنَّكِ أَوَّلُ أَهْلِ بَيْتِي لَحَاقًا بِي . فَبَكَيْتُ فَقَالَ أَمَا تَرْضَيْنَ أَنْ تَكُونِي سَيِّدَةَ نِسَاءِ أَهْلِ الْجَنَّةِ ـ أَوْ نِسَاءِ الْمُؤْمِنِينَ . فَضَحِكْتُ لِذَلِكَ »**
+>
+> *"'Jibrīl used to review the Quran with me once every year; this year he reviewed it with me twice. I see in this only the approach of my term. And you will be the first of my family to join me.' I wept. He said: 'Would you not be pleased to be the mistress of the women of the people of Paradise, or of the women of the believers?' And I laughed at that."*
+>
+> — **[Al-Bukhari (3624), Muslim (2450)]**
+
+---
+
+## 💧 7. "O My Father!"
+
+Anas ibn Mālik was present:
+
+> **« لَمَّا ثَقُلَ النَّبِيُّ ﷺ جَعَلَ يَتَغَشَّاهُ، فَقَالَتْ فَاطِمَةُ ـ عَلَيْهَا السَّلاَمُ ـ وَاكَرْبَ أَبَاهُ. فَقَالَ لَهَا لَيْسَ عَلَى أَبِيكِ كَرْبٌ بَعْدَ الْيَوْمِ . فَلَمَّا مَاتَ قَالَتْ يَا أَبَتَاهْ، أَجَابَ رَبًّا دَعَاهُ، يَا أَبَتَاهْ مَنْ جَنَّةُ الْفِرْدَوْسِ مَأْوَاهُ، يَا أَبَتَاهْ إِلَى جِبْرِيلَ نَنْعَاهْ. فَلَمَّا دُفِنَ قَالَتْ فَاطِمَةُ ـ عَلَيْهَا السَّلاَمُ ـ يَا أَنَسُ، أَطَابَتْ أَنْفُسُكُمْ أَنْ تَحْثُوا عَلَى رَسُولِ اللَّهِ ﷺ التُّرَابَ »**
+>
+> *"When the Prophet's ﷺ illness grew heavy, he kept losing consciousness. Fāṭima said: 'Oh, the distress of my father!' He said to her: 'There will be no distress for your father after today.' When he died, she said: 'O my father, he has answered a Lord who called him! O my father, the Paradise of Firdaws is his abode! O my father, to Jibrīl we announce his death!' And when he was buried, Fāṭima said: 'Anas, did your hearts allow you to throw earth upon the Messenger of Allah ﷺ?'"*
+>
+> — **[Al-Bukhari (4462)]**
+
+---
+
+## 🌑 8. Six Months After Him
+
+The secret came true. 'Ā'isha relates: *"She lived six months after the Prophet ﷺ. When she died, her husband 'Alī buried her at night"* (al-Bukhārī 4240). She was the first of his family to join him, as he had whispered to her.
+
+---
+
+## 📚 What This Lesson Teaches Us
+
+| Lesson | The text |
+|--------|----------|
+| 🛡️ **Courage, even when small** | She ran alone to clear her father (al-Bukhārī 520) |
+| 🤝 **Honouring parents and children** | He rose to her, she rose to him (At-Tirmidhi 3872) |
+| 🌙 **Remembrance before comfort** | *"That is better for you than a servant"* (al-Bukhārī 3705) |
+| 🤫 **Keeping a secret** | *"I would not disclose the secret of the Messenger of Allah ﷺ"* (al-Bukhārī 3623) |
+| 💧 **Weeping without revolt** | *"He has answered a Lord who called him"* (al-Bukhārī 4462) |
+
+---
+
+## 💭 Reflection
+
+Fāṭima asked for a servant; she was given three words to say before sleeping. Tonight, as you go to bed, will you say these thirty-three, thirty-three and thirty-four, remembering the coolness of the Prophet's ﷺ feet on 'Alī's chest?
+
+---
+
+## 📚 Sources and References
+
+| Work | Author |
+|------|--------|
+| **Sahih Al-Bukhari** — no. 520, 3623, 3624, 3705, 3714, 3753, 4240 and 4462 | Imam Al-Bukhari |
+| **Sahih Muslim** — no. 2424, 2449, 2450 and 2727 | Imam Muslim |
+| **Jami' At-Tirmidhi** — no. 3768 and 3872 | At-Tirmidhi |
+| **Sunan Abi Dawud** — no. 2125 and 5217 | Abu Dawud |
+| **Sunan An-Nasa'i** — no. 3221 and 3375 | An-Nasa'i |
+
+> 💡 **Where do these words come from?** Every account in this lesson comes from the Quran or the collections of hadith, with its number. We have removed the unsourced titles ("al-Batūl", "mother of her father", "mother of the imams"), the dates and ages (birth, marriage, death), the "400 dirhams" for the coat of mail, the wedding supplication, the table of furniture, the sentence "Do not be sad, my daughter" put in the Prophet's ﷺ mouth in the Kaaba scene (the hadith does not contain it; it was "the most wretched of them" who threw the entrails, not Abū Jahl), the sentence "after him I found no joy", the table of children with Muḥsin and Karbala, the washing of her body by Asmā' bint 'Umays and the table of descendants. The hadith of the four best women of Paradise, cited as "Aḥmad 2903", is given with its correct number in the lesson on Khadīja. To go further, study the Sīra and the virtues of the people of the Prophet's ﷺ house with a teacher: draw close to the scholars and trusted teachers of your town, and put your questions to them. ﴿ So ask the people of the message if you do not know ﴾ [An-Nahl : 43]
 
 ---
 
 **رضي الله عنها وأرضاها**
-*May Allah be pleased with her and please her*
 `;
