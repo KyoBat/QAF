@@ -720,9 +720,9 @@ export const lessonEntries: BankEntry[] = [
     lessonId: 'lesson-001',
     kind: 'lesson',
     question: {
-      fr: "Pour mesurer ce que l'Islam a changé, il faut savoir ce qu'il a trouvé. À quoi ressemblait vraiment l'Arabie — droit, femmes, croyances — avant la révélation ?",
-      ar: 'لتُدرك ما غيَّره الإسلام، لا بدّ أن تعرف ما وجده. فكيف كانت الجزيرةُ العربية حقًّا — في القضاء، وحال المرأة، والمعتقد — قبل الوحي؟',
-      en: 'To measure what Islam changed, you must know what it found. What was Arabia really like — law, women, beliefs — before the revelation?',
+      fr: "Pour mesurer ce que l'Islam a changé, il faut savoir ce qu'il a trouvé. Comment la Maison bâtie par Abraham pour Allah seul s'est-elle retrouvée entourée d'idoles ?",
+      ar: 'لتُدرك ما غيَّره الإسلام، لا بدّ أن تعرف ما وجده. فكيف صار البيتُ الذي بناه إبراهيم لله وحده محاطًا بالأوثان؟',
+      en: 'To measure what Islam changed, you must know what it found. How did the House that Abraham built for Allah alone end up surrounded by idols?',
     },
   },
   {
@@ -731,9 +731,9 @@ export const lessonEntries: BankEntry[] = [
     lessonId: 'lesson-002',
     kind: 'lesson',
     question: {
-      fr: "L'année de sa naissance ﷺ, une armée entière s'est brisée devant La Mecque. Que s'est-il exactement passé — et pourquoi le Coran en a-t-il fait une sourate ?",
-      ar: 'في عام مولده ﷺ تحطَّم جيشٌ كاملٌ أمام مكّة. فماذا جرى بالضبط؟ ولماذا خصَّه القرآنُ بسورة؟',
-      en: 'In the year of his birth ﷺ, an entire army broke before Mecca. What exactly happened — and why did the Quran devote a sura to it?',
+      fr: "Interrogé sur le jeûne du lundi, le Prophète ﷺ a répondu par une phrase qui parle de sa naissance. Laquelle — et que savons-nous vraiment de son enfance ?",
+      ar: 'سُئل النبي ﷺ عن صوم يوم الاثنين، فأجاب بجملة تتحدث عن مولده. فما هي؟ وماذا نعرف حقًّا عن طفولته؟',
+      en: 'Asked about fasting on Mondays, the Prophet ﷺ answered with a sentence about his own birth. What was it — and what do we really know of his childhood?',
     },
   },
   {
@@ -742,9 +742,9 @@ export const lessonEntries: BankEntry[] = [
     lessonId: 'lesson-005',
     kind: 'lesson',
     question: {
-      fr: "C'est elle qui a demandé sa main, et c'est elle qui l'a rassuré au premier jour du Waḥy. Que lui a dit exactement Khadîja رضي الله عنها ce jour-là ?",
-      ar: 'هي التي عرضت عليه الزواج، وهي التي ثبَّتته أوّلَ يومٍ من الوحي. فماذا قالت له خديجةُ رضي الله عنها في ذلك اليوم بالضبط؟',
-      en: 'She was the one who proposed, and she was the one who steadied him on the first day of revelation. What exactly did Khadija رضي الله عنها say to him that day?',
+      fr: "Des années après sa mort, il envoyait encore de la viande à ses amies. Qu'a répondu le Prophète ﷺ à la jalousie de 'Âisha au sujet de Khadîja رضي الله عنها ?",
+      ar: 'بعد سنين من وفاتها كان لا يزال يُرسل اللحم إلى صدائقها. فبماذا أجاب النبي ﷺ غيرةَ عائشة من خديجة رضي الله عنها؟',
+      en: "Years after her death, he was still sending meat to her friends. What did the Prophet ﷺ answer to 'Aisha's jealousy of Khadija رضي الله عنها?",
     },
   },
   {
