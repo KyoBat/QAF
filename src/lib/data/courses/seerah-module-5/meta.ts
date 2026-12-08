@@ -20,7 +20,7 @@ export const seerahModule5Meta: CourseMeta = {
   category: 'seerah',
   level: 'beginner',
   duration: '1h',
-  instructor: 'Zad Academy',
+  instructor: 'TahaLearn Academy',
   image: '/images/courses/seerah.svg',
   tags: ['seerah', 'lessons', 'applications', 'tarbiya', 'akhlaq', 'leadership', 'patience'],
   featured: true,
