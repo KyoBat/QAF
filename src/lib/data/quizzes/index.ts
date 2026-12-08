@@ -18,6 +18,8 @@ import quizUsulFiqh from './fiqh/quiz-usul-fiqh';
 export { quizUsulFiqh };
 import quizMuamalat from './fiqh/quiz-muamalat';
 export { quizMuamalat };
+import quizSalawatKhassa from './fiqh/quiz-salawat-khassa';
+export { quizSalawatKhassa };
 
 // Quizzes - Aqeedah
 import quizFondementsFoi from './aqeedah/quiz-fondements-foi';
@@ -85,6 +87,7 @@ const allQuizzes: Quiz[] = [
   quizZakat,
   quizUsulFiqh,
   quizMuamalat,
+  quizSalawatKhassa,
   // Aqeedah
   quizFondementsFoi,
   quizAqeedahNiveau2,
