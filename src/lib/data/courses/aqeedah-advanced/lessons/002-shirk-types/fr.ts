@@ -8,7 +8,7 @@ const content = `
 # 🚫 Le Shirk — Types et Causes
 
 > **﴿ إِنَّ اللَّهَ لَا يَغْفِرُ أَن يُشْرَكَ بِهِ وَيَغْفِرُ مَا دُونَ ذَٰلِكَ لِمَن يَشَاءُ ﴾**
-> *« Certes Allah ne pardonne pas qu'on Lui associe, mais Il pardonne ce qui est moindre à qui Il veut. »*
+> *« Certes Allah ne pardonne pas qu'on Lui donne quelqu'associé. A part cela, Il pardonne à qui Il veut. »*
 > — [An-Nisâ' : 48]
 
 ---
@@ -177,7 +177,7 @@ const content = `
 ## 💭 Réflexion
 
 > **﴿ يَا بُنَيَّ لَا تُشْرِكْ بِاللَّهِ ۖ إِنَّ الشِّرْكَ لَظُلْمٌ عَظِيمٌ ﴾**
-> *« Ô mon fils, n'associe rien à Allah : l'association est vraiment une injustice énorme. » (Luqmân : 13)*
+> *« O mon fils, ne donne pas d'associé à Allah, car l'association à [Allah] est vraiment une injustice énorme. » (Luqmân : 13)*
 
 ---
 

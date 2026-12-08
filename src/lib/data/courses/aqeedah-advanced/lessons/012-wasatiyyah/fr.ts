@@ -8,7 +8,7 @@ const content = `
 # ⚖️ La Modération en Croyance — Méthode Sunnite
 
 > **﴿ وَكَذَٰلِكَ جَعَلْنَاكُمْ أُمَّةً وَسَطًا لِّتَكُونُوا شُهَدَاءَ عَلَى النَّاسِ ﴾**
-> *« Et ainsi Nous avons fait de vous une communauté du juste milieu pour que vous soyez témoins sur les gens. »*
+> *« Et aussi Nous avons fait de vous une communauté de justes pour que vous soyez témoins aux gens. »*
 > — [Al-Baqarah : 143]
 
 ---

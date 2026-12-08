@@ -8,7 +8,7 @@ const content = `
 # ⚖️ Les Règles du Takfir — Méthodologie Sunnite
 
 > **﴿ وَمَا كُنَّا مُعَذِّبِينَ حَتَّىٰ نَبْعَثَ رَسُولًا ﴾**
-> *« Et Nous n'avons jamais puni avant d'avoir envoyé un Messager. »*
+> *« Et Nous n'avons jamais puni [un peuple] avant de [lui] avoir envoyé un Messager. »*
 > — [Al-Isrâ' : 15]
 
 ---
@@ -38,7 +38,7 @@ const content = `
 ### Dans le Coran
 
 > **﴿ فَتَبَيَّنُوا وَلَا تَقُولُوا لِمَنْ أَلْقَىٰ إِلَيْكُمُ السَّلَامَ لَسْتَ مُؤْمِنًا ﴾**
-> *« Vérifiez, et ne dites pas à quiconque vous adresse le salut : "Tu n'es pas croyant". »*
+> *« voyez bien clair (ne vous hâtez pas) et ne dites pas à quiconque vous adresse le salut (de l'Islam): «Tu n'es pas croyant». »*
 > — [An-Nisâ' : 94]
 
 ---
@@ -153,7 +153,7 @@ const content = `
 ## 💭 Réflexion
 
 > **﴿ فَتَبَيَّنُوا وَلَا تَقُولُوا لِمَنْ أَلْقَىٰ إِلَيْكُمُ السَّلَامَ لَسْتَ مُؤْمِنًا ﴾**
-> *« Vérifiez, et ne dites pas à quiconque vous adresse le salut : "Tu n'es pas croyant". » (An-Nisâ' : 94)*
+> *« voyez bien clair (ne vous hâtez pas) et ne dites pas à quiconque vous adresse le salut (de l'Islam): «Tu n'es pas croyant». » (An-Nisâ' : 94)*
 
 ---
 

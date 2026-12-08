@@ -8,7 +8,7 @@ const content = `
 # 📈 L'Augmentation et la Diminution de la Foi
 
 > **﴿ وَإِذَا تُلِيَتْ عَلَيْهِمْ آيَاتُهُ زَادَتْهُمْ إِيمَانًا ﴾**
-> *« Et lorsque Ses versets leur sont récités, cela augmente leur foi. »*
+> *« Et quand Ses versets leur sont récités, cela fait augmenter leur foi. »*
 > — [Al-Anfâl : 2]
 
 ---

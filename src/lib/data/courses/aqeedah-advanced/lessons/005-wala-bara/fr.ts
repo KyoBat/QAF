@@ -8,7 +8,7 @@ const content = `
 # 🤝 L'Alliance et le Désaveu — Concept et Règles
 
 > **﴿ يَا أَيُّهَا الَّذِينَ آمَنُوا لَا تَتَّخِذُوا الْيَهُودَ وَالنَّصَارَىٰ أَوْلِيَاءَ ﴾**
-> *« Ô vous qui avez cru, ne prenez pas les Juifs et les Chrétiens comme alliés. »*
+> *« O les croyants! Ne prenez pas pour alliés les Juifs et les Chrétiens. »*
 > — [Al-Mâ'idah : 51]
 
 ---

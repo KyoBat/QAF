@@ -8,7 +8,7 @@ const content = `
 # ✨ Les Karamât — Réalité et Règles
 
 > **﴿ أَلَا إِنَّ أَوْلِيَاءَ اللَّهِ لَا خَوْفٌ عَلَيْهِمْ وَلَا هُمْ يَحْزَنُونَ ﴾**
-> *« En vérité, les alliés d'Allah seront à l'abri de toute crainte et ne seront point affligés. »*
+> *« En vérité, les bien-aimés d'Allah seront à l'abri de toute crainte, et ils ne seront point affligés. »*
 > — [Yûnus : 62]
 
 ---
@@ -176,7 +176,7 @@ Ibn Taymiyya compte parmi les fondements d'Ahl as-Sunnah le fait de croire aux k
 ## 💭 Réflexion
 
 > **﴿ أَلَا إِنَّ أَوْلِيَاءَ اللَّهِ لَا خَوْفٌ عَلَيْهِمْ وَلَا هُمْ يَحْزَنُونَ ۝ الَّذِينَ آمَنُوا وَكَانُوا يَتَّقُونَ ﴾**
-> *« En vérité, les alliés d'Allah seront à l'abri de toute crainte et ne seront point affligés : ceux qui croient et craignent Allah. » (Yûnus : 62-63)*
+> *« En vérité, les bien-aimés d'Allah seront à l'abri de toute crainte, et ils ne seront point affligés, ceux qui croient et qui craignent [Allah]. » (Yûnus : 62-63)*
 
 ---
 

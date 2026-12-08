@@ -8,7 +8,7 @@ const content = `
 # ⚖️ La Mécréance et l'Apostasie — Règles
 
 > **﴿ وَمَن يَرْتَدِدْ مِنكُمْ عَن دِينِهِ فَيَمُتْ وَهُوَ كَافِرٌ فَأُولَٰئِكَ حَبِطَتْ أَعْمَالُهُمْ ﴾**
-> *« Et quiconque parmi vous abjure sa religion et meurt mécréant, vaines seront ses œuvres. »*
+> *« Et ceux qui parmi vous abjureront leur religion et mourront infidèles, vaines seront pour eux leurs actions. »*
 > — [Al-Baqarah : 217]
 
 ---

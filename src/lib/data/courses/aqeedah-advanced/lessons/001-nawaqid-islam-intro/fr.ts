@@ -8,7 +8,7 @@ const content = `
 # 📜 Les Annulateurs de l'Islam — Introduction
 
 > **﴿ إِنَّ الدِّينَ عِندَ اللَّهِ الْإِسْلَامُ ﴾**
-> *« Certes, la religion auprès d'Allah, c'est l'Islam. »* — [Âl 'Imrân : 19]
+> *« Certes, la religion acceptée d'Allah, c'est l'Islam. »* — [Âl 'Imrân : 19]
 
 ---
 

@@ -8,7 +8,7 @@ const content = `
 # 🔮 La Magie et la Voyance — Jugement et Dangers
 
 > **﴿ وَاتَّبَعُوا مَا تَتْلُو الشَّيَاطِينُ عَلَىٰ مُلْكِ سُلَيْمَانَ ﴾**
-> *« Et ils suivirent ce que les diables racontent contre le règne de Sulayman. »*
+> *« Et ils suivirent ce que les diables racontent contre le règne de Solayman. »*
 > — [Al-Baqarah : 102]
 
 ---

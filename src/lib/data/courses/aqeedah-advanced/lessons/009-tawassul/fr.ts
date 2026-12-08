@@ -8,7 +8,7 @@ const content = `
 # 🤲 Le Tawassul — Permis et Interdit
 
 > **﴿ يَا أَيُّهَا الَّذِينَ آمَنُوا اتَّقُوا اللَّهَ وَابْتَغُوا إِلَيْهِ الْوَسِيلَةَ ﴾**
-> *« Ô vous qui avez cru, craignez Allah et recherchez le moyen de vous rapprocher de Lui. »*
+> *« O les croyants! Craignez Allah, cherchez le moyen de vous rapprocher de Lui. »*
 > — [Al-Mâ'idah : 35]
 
 ---
