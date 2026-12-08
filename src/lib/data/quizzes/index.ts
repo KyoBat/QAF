@@ -60,6 +60,8 @@ import quizFiqhPratique from './history/quiz-fiqh-pratique';
 export { quizFiqhPratique };
 import quizViesDesSavants from './history/quiz-vies-des-savants';
 export { quizViesDesSavants };
+import quizHeroines from './history/quiz-heroines';
+export { quizHeroines };
 
 // Quizzes - Seerah
 import quizSeerahModule1 from './seerah/quiz-seerah-module-1';
@@ -126,6 +128,7 @@ const allQuizzes: Quiz[] = [
   quizCompagnons,
   quizFiqhPratique,
   quizViesDesSavants,
+  quizHeroines,
   // Seerah
   quizSeerahModule1,
   quizSeerahModule2,
