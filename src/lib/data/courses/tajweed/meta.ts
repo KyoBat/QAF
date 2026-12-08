@@ -21,7 +21,7 @@ export const tajweedMeta: CourseMeta = {
   category: 'tajweed',
   level: 'beginner',
   duration: '6h 30min',
-  instructor: 'Sheikh Ahmad Al-Qari',
+  instructor: 'TahaLearn Academy',
   image: '/images/courses/tajweed.svg',
   tags: ['tajweed', 'quran', 'recitation', 'beginner'],
   featured: false,

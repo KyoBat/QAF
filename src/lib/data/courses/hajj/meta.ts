@@ -21,7 +21,7 @@ export const hajjMeta: CourseMeta = {
   category: 'fiqh',
   level: 'beginner',
   duration: '6h 00min',
-  instructor: 'Sheikh Muhammad Al-Faqih',
+  instructor: 'TahaLearn Academy',
   image: '/images/courses/fiqh/hajj.svg',
   tags: ['fiqh', 'hajj', 'umrah', 'pilgrimage', 'worship', 'makkah'],
   featured: true,

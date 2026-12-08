@@ -16,7 +16,7 @@ export const fiqhMuamalatMeta: CourseMeta = {
   category: 'fiqh',
   level: 'intermediate',
   duration: '8h',
-  instructor: 'Cheikh Ahmad',
+  instructor: 'TahaLearn Academy',
   image: '/images/courses/fiqh/muamalat.svg',
   tags: ['fiqh', 'muamalat', 'commerce', 'transactions', 'halal'],
   featured: false,

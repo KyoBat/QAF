@@ -21,7 +21,7 @@ export const seerahModule1Meta: CourseMeta = {
   category: 'seerah',
   level: 'beginner',
   duration: '2h 30min',
-  instructor: 'Dr. Yasir Al-Siyari',
+  instructor: 'TahaLearn Academy',
   image: '/images/courses/seerah.svg',
   tags: ['seerah', 'prophet', 'mecca', 'biography', 'module-1'],
   featured: true,

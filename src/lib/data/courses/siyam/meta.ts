@@ -21,7 +21,7 @@ export const siyamMeta: CourseMeta = {
   category: 'fiqh',
   level: 'beginner',
   duration: '5h 20min',
-  instructor: 'Sheikh Muhammad Al-Faqih',
+  instructor: 'TahaLearn Academy',
   image: '/images/courses/fiqh/siyam.svg',
   tags: ['fiqh', 'siyam', 'fasting', 'ramadan', 'worship'],
   featured: true,
