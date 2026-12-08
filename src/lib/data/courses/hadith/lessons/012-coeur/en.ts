@@ -1,335 +1,252 @@
 /**
- * Lesson 012: Allah Looks at Hearts
- * إن الله لا ينظر إلى صوركم وأموالكم
- * 
- * Hadith of Abū Hurayra رضي الله عنه
- * Source: Muslim 2564
+ * Hadith Sciences - Lesson 012: إن الله لا ينظر إلى صوركم وأموالكم
+ * Allah Looks at the Hearts
+ * English Content - Academic methodology with verified references
  */
 
-export const content = `
-## 1. Introduction and Context
+export const content = `# 📜 Allah Looks at the Hearts — إِنَّ اللَّهَ لا يَنْظُرُ إِلَى صُوَرِكُمْ
 
-### The Importance of the Heart in Islam
-
-This fundamental hadith establishes an essential principle of Islam: what truly matters in Allah's sight is not external appearance or material wealth, but the purity of the heart and the sincerity of one's deeds. This message corrects a superficial view of religion that would focus only on visible aspects.
-
-The Prophet ﷺ pronounced this hadith to remind believers that the true value of an individual is not measured by their possessions, social status, or physical appearance, but by the state of their heart and the quality of their intentions.
-
-This hadith is particularly relevant in our era where appearance and wealth are often overvalued, reminding us that divine criteria are fundamentally different from human criteria.
+> A man passes in front of the Prophet ﷺ, who is sitting with his Companions. *"What do you think of him?"* They answer: *"He is a man of nobility: if he asks for a woman's hand, it is granted; if he intercedes, his intercession is accepted."* The Prophet ﷺ remains silent. Another man passes. *"And of him?"* — *"He is one of the poor Muslims: if he asks for a woman's hand, it is not granted; if he intercedes, he is not listened to; if he speaks, no one hears him."* The Prophet ﷺ then says: *"This one is better than the whole earth filled with men like the other."* (al-Bukhārī 6447). People had looked at appearances. The hadith of this lesson says what Allah looks at.
 
 ---
 
-## 2. Complete Text of the Hadith
+## 📖 Text of the Hadith
 
-### In Arabic with Full Tashkil
+### 🔷 Vocalised Arabic Text
 
-<div dir="rtl" lang="ar" class="hadith-text">
+On the authority of **Abū Hurayra** رضي الله عنه, the Messenger of Allah ﷺ said:
 
-عَنْ أَبِي هُرَيْرَةَ رَضِيَ اللَّهُ عَنْهُ قَالَ : قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ :
+**« إِنَّ اللَّهَ لاَ يَنْظُرُ إِلَى صُوَرِكُمْ وَأَمْوَالِكُمْ وَلَكِنْ يَنْظُرُ إِلَى قُلُوبِكُمْ وَأَعْمَالِكُمْ »**
 
-« إِنَّ اللَّهَ لا يَنْظُرُ إِلَى صُوَرِكُمْ وَأَمْوَالِكُمْ، وَلَكِنْ يَنْظُرُ إِلَى قُلُوبِكُمْ وَأَعْمَالِكُمْ »
-
-</div>
-
-### Precise English Translation
-
-On the authority of Abū Hurayra رضي الله عنه who said: The Messenger of Allah ﷺ said:
-
-> "Indeed, Allah does not look at your appearances or your wealth, but He looks at your hearts and your deeds."
-
-### References and Authentication
-
-| Source | Number | Grade |
-|--------|--------|-------|
-| Sahih Muslim | 2564 | Sahih |
-| Ibn Majah | 4143 | Sahih |
-| Musnad Ahmad | 7481 | Sahih |
+*"Indeed, Allah does not look at your forms or your wealth, but He looks at your hearts and your deeds."*
 
 ---
 
-## 3. Biography of the Narrator
+### 📚 Classification of the Hadith (Takhrīj)
 
-### Abū Hurayra رضي الله عنه
+| Source | Number | Status |
+|--------|--------|--------|
+| **Ṣaḥīḥ Muslim** | 2564 | ✅ Authentic |
+| **Sunan Ibn Mājah** | 4143 | ✅ Authentic |
 
-**Full name**: 'Abd ar-Raḥmān ibn Ṣakhr ad-Dawsī
-
-**Nickname**: Abū Hurayra (Father of the Kitten), because he often carried a small cat with him.
-
-**Conversion**: In the year 7 AH (628 CE), during the Battle of Khaybar.
-
-**Remarkable distinction**:
-- He is the Companion who narrated the most hadiths (5,374 hadiths)
-- He accompanied the Prophet ﷺ for approximately 3 years
-- He dedicated his life to memorizing and transmitting hadiths
-
-**Distinctive qualities**:
-- Exceptional memory
-- Voluntary poverty to stay close to the Prophet ﷺ
-- Intense devotion to knowledge
-- Piety and asceticism
-
-**Famous story**: The Prophet ﷺ prayed to Allah for him so that he would not forget anything he heard.
-
-**Death**: In 57 AH (678 CE) in Medina, at approximately 78 years old.
+> 💡 **The gesture.** In another version reported by Muslim, this hadith follows a series of recommendations: *"Do not envy one another… The Muslim is the brother of the Muslim: he does not wrong him, does not forsake him, does not despise him. Piety is here"*, and the Prophet ﷺ **pointed to his chest three times**. *"It is evil enough for a man to despise his Muslim brother."* (Muslim 2564)
 
 ---
 
-## 4. Linguistic Analysis and Vocabulary
+## 🎓 Status of this Hadith
 
-### Study of Key Terms
+### 📌 What an-Nawawī says (*Sharḥ Ṣaḥīḥ Muslim*)
 
-| Arabic Term | Transliteration | Linguistic Meaning |
-|-------------|-----------------|-------------------|
-| يَنْظُرُ | yanẓur | He looks, He considers, He takes into account |
-| صُوَرِكُمْ | ṣuwarikum | Your forms, your physical appearances |
-| أَمْوَالِكُمْ | amwālikum | Your wealth, your riches |
-| قُلُوبِكُمْ | qulūbikum | Your hearts (seat of intentions) |
-| أَعْمَالِكُمْ | a'mālikum | Your deeds, your actions |
+| Point | Explanation |
+|-------|-------------|
+| **The meaning of Allah's "look"** | *"Allah's look, here, is His recompense and His reckoning: they are according to what is in the heart, not according to outward forms."* |
+| **Allah sees everything** | His sight encompasses all things: the hadith speaks of something other than vision |
+| **The aim of the hadith** | *"What counts in all this is the heart"*, as in the hadith: *"There is in the body a piece of flesh…"* |
 
-### Semantic Notes
+### 📌 Why is this Hadith Fundamental?
 
-**يَنْظُر (yanẓur)**: This verb does not simply designate physical vision, but rather the gaze of evaluation, consideration, and judgment. Allah sees everything, but here it refers to the gaze that determines spiritual value.
-
-**صُوَر (ṣuwar)**: Plural of صُورَة (ṣūra), designates external appearance, physical form, apparent beauty or ugliness.
-
-**قُلُوب (qulūb)**: Plural of قَلْب (qalb), the spiritual heart, seat of faith, intentions, and sincerity.
-
----
-
-## 5. In-Depth Explanation (Sharh)
-
-### Imam An-Nawawi رحمه الله
-
-In his commentary on Sahih Muslim, An-Nawawi explains:
-
-> "This hadith establishes that the criteria of value with Allah differ from those of people. People often judge based on appearance, beauty, wealth, and social status. But Allah only considers what is hidden: the purity of the heart, the sincerity of intention, and the conformity of the deed to His law."
-
-> "The 'gaze' of Allah mentioned here is the gaze of consideration, acceptance, and reward, not the gaze of knowledge because Allah knows everything."
-
-### Imam Ibn Rajab al-Hanbali رحمه الله
-
-In Jāmi' al-'Ulūm wal-Ḥikam, Ibn Rajab develops:
-
-> "Allah mentioned the heart before deeds because the heart is the king of the limbs. If it is sound, all deeds will be sound; if it is corrupt, all deeds will be corrupt. This is why the Prophet ﷺ said: 'Is it not that there is in the body a piece of flesh which, if it is sound, the whole body is sound, and if it is corrupt, the whole body is corrupt? Is it not that it is the heart?'"
-
-### Imam Al-Qurtubi رحمه الله
-
-Al-Qurtubi comments:
-
-> "This hadith refutes those who take pride in their appearance or wealth. It also refutes those who despise the poor or people of modest appearance. True nobility is that of the heart, true wealth is that of piety."
-
-### Imam Ibn al-Qayyim رحمه الله
-
-In his works, Ibn al-Qayyim clarifies:
-
-> "The heart is the true worshipper. The limbs are merely soldiers who execute the orders of the heart. When the heart is oriented toward Allah with sincerity and love, all limbs naturally follow. When the heart is sick or distracted, the deeds of the limbs become empty shells."
+| # | Reason | Explanation |
+|---|--------|-------------|
+| 1️⃣ | **Divine vs human criteria** | Allah's standards differ from ours |
+| 2️⃣ | **Fundamental equality** | Poor and rich are judged by their hearts and deeds |
+| 3️⃣ | **Freedom from appearances** | Breaking away from the tyranny of image |
+| 4️⃣ | **Encouragement for the humble** | "This one is better than the whole earth…" |
+| 5️⃣ | **Priority to the inner** | The heart, then the deeds that come from it |
 
 ---
 
-## 6. What Allah's Gaze Does Not Consider
+## 🔍 Linguistic Analysis
 
-### Physical Appearance (الصورة)
+### 📜 Key Vocabulary
 
-Allah does not judge based on:
-- Physical beauty or ugliness
-- Height or weight
-- Skin color
-- Clothing (beyond modesty)
-- Age or signs of aging
+| Term | Transliteration | Meaning |
+|------|-----------------|---------|
+| **يَنْظُرُ** | yanẓur | He looks, He considers |
+| **صُوَرِكُمْ** | ṣuwarikum | Your forms, your appearances |
+| **أَمْوَالِكُمْ** | amwālikum | Your wealth, your riches |
+| **قُلُوبِكُمْ** | qulūbikum | Your hearts |
+| **أَعْمَالِكُمْ** | a'mālikum | Your deeds, your works |
 
-### Material Wealth (الأموال)
+### 📐 Grammatical Analysis
 
-Allah does not judge based on:
-- Level of fortune
-- Social status
-- Material possessions
-- Economic power
-- Inheritance or lineage
+| Element | Analysis |
+|---------|----------|
+| **إِنَّ** | Particle of emphasis |
+| **يَنْظُرُ** | Mudāri' verb |
+| **لَكِنْ** | Particle of correction ("but") |
+| **قُلُوب / أَعْمَال** | What Allah's judgment bears upon |
 
----
+### 🔎 Subtlety: "looking"
 
-## 7. What Allah's Gaze Considers
+The verb **يَنْظُر** does not mean mere sight here, explains an-Nawawī: Allah sees everything. It is the look that **recompenses and judges**.
 
-### The Heart (القلب)
-
-Allah looks at in the heart:
-- Sincerity (الإخلاص)
-- Faith (الإيمان)
-- Love of Allah (محبة الله)
-- Fear of Allah (خوف الله)
-- Hope in Allah (رجاء الله)
-- Humility (التواضع)
-- Purity of intention (صفاء النية)
-
-### Deeds (الأعمال)
-
-Allah looks at in deeds:
-- Conformity to the Sunnah (الموافقة للسنة)
-- Excellence in execution (الإتقان)
-- Perseverance (المداومة)
-- Sincerity of motive (صدق الدافع)
-- Absence of ostentation (عدم الرياء)
+> Nor does the hadith say that deeds do not count: it names **hearts and deeds** together.
 
 ---
 
-## 8. The Relationship Between Heart and Deeds
+## 📚 Detailed Explanation
 
-### The Heart: King of the Body
+### 🔷 The Narrator: Abū Hurayra رضي الله عنه
 
-The Prophet ﷺ said in another hadith:
+Abū Hurayra himself explains why he reports so many hadiths: *"You say that Abū Hurayra reports a great deal from the Prophet ﷺ… My brothers among the Muhājirūn were busy with their dealings in the market, and my brothers among the Anṣār with working their property. I was a poor man who stayed close to the Messenger of Allah ﷺ, content with enough to fill my stomach. I was present when they were absent, and I memorised when they forgot."* — al-Bukhārī (2047)
 
-<div dir="rtl" lang="ar">
-أَلا وَإِنَّ فِي الجَسَدِ مُضْغَةً إِذَا صَلَحَتْ صَلَحَ الجَسَدُ كُلُّهُ، وَإِذَا فَسَدَتْ فَسَدَ الجَسَدُ كُلُّهُ، أَلا وَهِيَ القَلْبُ
-</div>
+### 🔷 What Allah Does Not Look At
 
-"Is it not that there is in the body a piece of flesh which, if it is sound, the whole body is sound, and if it is corrupt, the whole body is corrupt? Is it not that it is the heart?" [Al-Bukhari & Muslim]
+| Aspect | What does not make a person's worth |
+|--------|-------------------------------------|
+| **Physical appearance** | Beauty, height, colour |
+| **Material wealth** | Fortune, possessions |
+| **Social status** | "If he asks for a woman's hand, it is granted…" (al-Bukhārī 6447) |
 
-### The Interdependence
+### 🔷 What Allah Looks At
 
-| State of the Heart | State of Deeds |
-|--------------------|----------------|
-| Sincere heart | Deeds accepted |
-| Corrupt heart | Deeds rejected |
-| Present heart | Living deeds |
-| Distracted heart | Soulless deeds |
+| Aspect | What has value |
+|--------|----------------|
+| **The heart** | Piety is "here" (Muslim 2564): sincerity, faith, humility |
+| **The deeds** | What the heart produces in the limbs |
 
----
+### 🔷 Diseases of the Heart to Avoid
 
-## 9. Diseases of the Heart to Avoid
-
-### Major Spiritual Diseases
-
-1. **Ostentation (الرياء)**: Doing deeds to be seen by people
-2. **Arrogance (الكِبْر)**: Considering oneself superior to others
-3. **Envy (الحسد)**: Wishing for others' blessings to disappear
-4. **Grudge (الحقد)**: Harboring hatred in the heart
-5. **Love of the world (حب الدنيا)**: Making the world the absolute priority
-
-### Signs of a Diseased Heart
-
-- Difficulty performing acts of worship
-- Absence of khushu' (concentration) in prayer
-- Indifference toward sin
-- Excessive attachment to material goods
-- Constant seeking of people's approval
+| Disease | What the texts say |
+|---------|--------------------|
+| **Despising others** | *"It is evil enough for a man to despise his Muslim brother"* (Muslim 2564) |
+| **Envy (الحسد)** | *"Do not envy one another"* (Muslim 2564) |
+| **Showing off (الرياء)** | See lesson 1 (Muslim 2985) |
+| **Arrogance (الكِبْر)** | *"He will not enter Paradise who has an atom's weight of arrogance in his heart"* (Muslim 91) |
 
 ---
 
-## 10. How to Purify the Heart
+## 📖 Supporting Evidence
 
-### Means of Purification
+### From the Quran
 
-1. **Sincerity (الإخلاص)**: Doing everything exclusively for Allah
-2. **Dhikr (الذكر)**: Constant remembrance of Allah
-3. **Quran recitation**: With contemplation and reflection
-4. **Self-accounting (المحاسبة)**: Regularly questioning oneself
-5. **Good company**: Surrounding oneself with pious people
-6. **Repentance (التوبة)**: Constantly returning to Allah
+#### 1. True Nobility
 
-### Supplication for Heart Purification
+> **﴿ إِنَّ أَكْرَمَكُمْ عِندَ اللَّهِ أَتْقَاكُمْ ﴾**
+>
+> *"Indeed, the most noble of you in the sight of Allah is the most righteous of you."*
+>
+> — **[Al-Hujurat : 13]**
 
-<div dir="rtl" lang="ar">
-اللَّهُمَّ آتِ نَفْسِي تَقْوَاهَا، وَزَكِّهَا أَنْتَ خَيْرُ مَنْ زَكَّاهَا، أَنْتَ وَلِيُّهَا وَمَوْلاهَا
-</div>
+#### 2. The Sound Heart
 
-"O Allah, grant my soul its piety and purify it, You are the best of those who purify it, You are its Protector and Master." [Muslim]
+> **﴿ يَوْمَ لَا يَنفَعُ مَالٌ وَلَا بَنُونَ ۝ إِلَّا مَنْ أَتَى اللَّهَ بِقَلْبٍ سَلِيمٍ ﴾**
+>
+> *"The Day when there will not benefit [anyone] wealth or children, but only one who comes to Allah with a sound heart"*
+>
+> — **[Ash-Shu'ara' : 88-89]**
+
+### From the Sunnah
+
+#### The Heart: King of the Body
+
+> **« أَلاَ وَإِنَّ فِي الْجَسَدِ مُضْغَةً إِذَا صَلَحَتْ صَلَحَ الْجَسَدُ كُلُّهُ، وَإِذَا فَسَدَتْ فَسَدَ الْجَسَدُ كُلُّهُ. أَلاَ وَهِيَ الْقَلْبُ »**
+>
+> *"There is in the body a piece of flesh: if it is sound, the whole body is sound, and if it is corrupt, the whole body is corrupt. It is the heart."*
+>
+> — **[Al-Bukhārī (52) and Muslim (1599)]**
 
 ---
 
-## 11. Contemporary Practical Applications
+## 🌍 Contemporary Applications
 
-### In Social Life
+### 📱 In Social Life
 
 | Common mistake | Correction |
 |----------------|------------|
 | Judging by appearance | Considering deeds and character |
-| Despising the poor | Respecting everyone's dignity |
-| Idolizing the rich | Valuing piety, not fortune |
-| Seeking appearance | Working on the inside first |
+| Despising the poor | "This one is better than the whole earth…" |
+| Idolising the rich and celebrities | Valuing piety, not wealth or follower counts |
+| Caring for one's image above all | Working on the inside first |
 
-### In Religious Practice
-
-| Common mistake | Correction |
-|----------------|------------|
-| Mechanical prayer | Prayer with heart presence |
-| Deeds for people | Deeds for Allah alone |
-| Ostentatious charity | Secret charity |
-| Religion of appearance | Religion of the heart |
-
-### In Professional Life
+### 🕌 In Religious Practice
 
 | Common mistake | Correction |
 |----------------|------------|
-| Working for prestige | Working for Allah with excellence |
-| Appearance of competence | Real competence and integrity |
-| Material success only | Success with ethics |
+| Mechanical prayer | Prayer with presence of heart |
+| Deeds done to be seen | Deeds for Allah alone |
+| Ostentatious charity | Discreet charity |
+| A religion of appearances | A religion of the heart, seen in deeds |
 
 ---
 
-## 12. Wisdom and Spiritual Benefits
+## ⚠️ How to Purify One's Heart
 
-### Liberation from the Slavery of Appearances
-
-This hadith liberates the believer:
-- From the tyranny of beauty standards
-- From the obsession with image
-- From the race to enrichment
-- From the gaze of others
-
-### Equality Before Allah
-
-This hadith establishes fundamental equality:
-- The poor and rich are equal if their hearts are pure
-- The beautiful and less beautiful are equal before Allah
-- The powerful and weak are judged by the same criteria
-
-### Encouragement for the Humble
-
-This hadith encourages:
-- Those who are materially modest
-- Those who struggle with appearance complexes
-- Those who are socially marginalized
-- All to focus on what truly matters
+| Means | Application |
+|-------|-------------|
+| **Sincerity (الإخلاص)** | Doing everything for Allah alone |
+| **Dhikr (الذكر)** | Constant remembrance of Allah |
+| **Reading the Quran** | With reflection |
+| **Self-examination** | Questioning oneself regularly |
+| **Repentance (التوبة)** | Constantly returning to Allah |
+| **Supplication** | Asking Allah to purify the soul (Muslim 2722) |
 
 ---
 
-## 13. Summary and Essential Points
+## ❓ Frequently Asked Questions
 
-### Major Teachings
+### "Does appearance not matter at all?"
 
-1. **Allah's gaze** is directed at the heart and deeds, not appearance
-2. **Appearance and wealth** have no spiritual value in themselves
-3. **The heart** is the true seat of worship
-4. **Deeds** must be accompanied by sincerity of heart
-5. **Purification of the heart** is a permanent obligation
-6. **Divine criteria** differ from human criteria
+| Principle | Application |
+|-----------|-------------|
+| **The hadith does not say to neglect the outward** | It says it is not what makes our worth with Allah |
+| **Deeds count** | "… your hearts **and your deeds**" |
+| **The heart remains the criterion** | The body follows the heart (al-Bukhārī 52) |
 
-### Complementary Quranic Verse
+### "How do I know if my heart is sound?"
 
-Allah تعالى says:
-
-<div dir="rtl" lang="ar">
-إِنَّ أَكْرَمَكُمْ عِندَ اللَّهِ أَتْقَاكُمْ
-</div>
-
-"Indeed, the most noble of you in the sight of Allah is the most righteous of you." [Al-Hujurat: 13]
-
-### Daily Application
-
-- Regularly examine your heart
-- Verify the sincerity of your intentions
-- Do not judge others by their appearance
-- Work on the quality of deeds, not just their quantity
-- Remember that only Allah knows the reality of hearts
+| Sign | Explanation |
+|------|-------------|
+| **No contempt for others** | "It is evil enough…" (Muslim 2564) |
+| **No envy** | Rejoicing in others' good (see lesson 8) |
+| **Upright deeds** | If the heart is sound, the whole body is |
 
 ---
 
-**يَوْمَ لا يَنفَعُ مَالٌ وَلا بَنُونَ إِلَّا مَنْ أَتَى اللَّهَ بِقَلْبٍ سَلِيمٍ**
+## 🎯 Concrete Action Plan
 
-*"The Day when neither wealth nor children will benefit, except one who comes to Allah with a sound heart."*
-[Ash-Shu'arā': 88-89]
+### 📌 Daily Self-Assessment
+
+| Question | Reflection |
+|----------|------------|
+| Are my deeds sincere? | For Allah or for people? |
+| Did I despise anyone today? | For his appearance, his money, his status? |
+| Did I purify my heart today? | Dhikr, repentance, reflection? |
+
+### 📝 Du'ā'
+
+> **« اللَّهُمَّ آتِ نَفْسِي تَقْوَاهَا وَزَكِّهَا أَنْتَ خَيْرُ مَنْ زَكَّاهَا أَنْتَ وَلِيُّهَا وَمَوْلاَهَا »**
+>
+> *"O Allah, give my soul its piety and purify it, You are the best to purify it; You are its Protector and its Master."* — Muslim (2722)
 
 ---
 
-And Allah knows best. May Allah's peace and blessings be upon our Prophet Muhammad and upon his family and all his companions.
+## 📝 Summary of Key Points
+
+| # | Point |
+|---|-------|
+| 1️⃣ | Allah's look (His recompense) bears on the heart and the deeds |
+| 2️⃣ | Appearance, wealth and status do not make a person's worth |
+| 3️⃣ | "Piety is here": the heart is its seat |
+| 4️⃣ | Despising one's brother is evil enough |
+| 5️⃣ | Divine criteria differ from human criteria |
+
+---
+
+## 📚 Sources and References
+
+| Work | Author |
+|------|--------|
+| **Ṣaḥīḥ Muslim** — no. 2564 | Imam Muslim |
+| **Ṣaḥīḥ al-Bukhārī** — no. 52, 6447 | Imam al-Bukhārī |
+| **Sharḥ Ṣaḥīḥ Muslim** | Imam an-Nawawī |
+
+---
+
+**يَوْمَ لَا يَنفَعُ مَالٌ وَلَا بَنُونَ إِلَّا مَنْ أَتَى اللَّهَ بِقَلْبٍ سَلِيمٍ**
+
+*"The Day when there will not benefit [anyone] wealth or children, but only one who comes to Allah with a sound heart"*
+— **[Ash-Shu'ara' : 88-89]**
+
+**والله أعلم**
 `;
