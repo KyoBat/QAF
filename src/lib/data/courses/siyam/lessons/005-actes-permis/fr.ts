@@ -15,7 +15,7 @@ export const content = `# 📜 مَا يُبَاحُ لِلصَّائِمِ — 
 
 > **﴿ يُرِيدُ اللَّهُ بِكُمُ الْيُسْرَ وَلَا يُرِيدُ بِكُمُ الْعُسْرَ ﴾**
 >
-> *« Allah veut pour vous la facilité et ne veut pas pour vous la difficulté. »*
+> *« Allah veut pour vous la facilité, Il ne veut pas la difficulté pour vous. »*
 > — [Sourate Al-Baqara : 185]
 
 ### Hadiths

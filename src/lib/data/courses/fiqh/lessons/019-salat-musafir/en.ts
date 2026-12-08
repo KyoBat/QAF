@@ -60,7 +60,7 @@ export const content = `# 📜 صَلَاةُ الْمُسَافِرِ — The T
 |--------------|--------|
 | **Shortening (القصر)** | An-Nisa: 101; Al-Bukhari 1102 |
 | **Combining (الجمع)** | Al-Bukhari 1107; Muslim 706 |
-| **Breaking the fast, then making it up** | "Whoever among you is ill or on a journey - then an equal number of days" (Al-Baqara: 184) |
+| **Breaking the fast, then making it up** | "Whoever among you is ill or on a journey [during them] - then an equal number of days [are to be made up]" (Al-Baqara: 184) |
 | **Wiping over the khuff for three days** | The Prophet ﷺ set three days and their nights for the traveler, a day and a night for the resident (Muslim 276) |
 | **Voluntary prayers on one's mount** | He prayed voluntary prayers on his mount in whatever direction it went, but never the obligatory prayer (Al-Bukhari 1097, 1098) |
 

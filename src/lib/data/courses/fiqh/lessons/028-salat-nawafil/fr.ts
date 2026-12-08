@@ -18,7 +18,7 @@ export const content = `# 📜 صَلَاةُ النَّوَافِلِ — Les P
 > — [As-Sajda : 16]
 
 > **﴿ وَمِنَ اللَّيْلِ فَتَهَجَّدْ بِهِ نَافِلَةً لَّكَ عَسَىٰ أَن يَبْعَثَكَ رَبُّكَ مَقَامًا مَّحْمُودًا ﴾**
-> *« Et de la nuit consacre une partie [avant l'aube] à des Salâts surérogatoires : afin que ton Seigneur te ressuscite en une position de gloire. »*
+> *« Et de la nuit consacre une partie [avant l'aube] pour des Salât surérogatoires : afin que ton Seigneur te ressuscite en une position de gloire. »*
 > — [Al-Isra : 79]
 
 ### La Sunnah — Le Hadith Qudsi des Nawafil

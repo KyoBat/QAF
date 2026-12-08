@@ -15,7 +15,7 @@ export const content = `# 📜 صِيَامُ التَّطَوُّعِ — Le Je
 
 > **﴿ وَمَن تَطَوَّعَ خَيْرًا فَإِنَّ اللَّهَ شَاكِرٌ عَلِيمٌ ﴾**
 >
-> *« Et quiconque fait le bien de son plein gré, alors Allah est Reconnaissant et Omniscient. »*
+> *« Et quiconque fait de son propre gré une bonne œuvre, alors Allah est Reconnaissant, Omniscient. »*
 > — [Sourate Al-Baqara : 158]
 
 ### Hadiths

@@ -16,13 +16,13 @@ export const content = `# 📜 الصِّيَامُ — Introduction au Jeûne
 
 > **﴿ يَا أَيُّهَا الَّذِينَ آمَنُوا كُتِبَ عَلَيْكُمُ الصِّيَامُ كَمَا كُتِبَ عَلَى الَّذِينَ مِن قَبْلِكُمْ لَعَلَّكُمْ تَتَّقُونَ ﴾**
 >
-> *« Ô vous qui croyez ! Le jeûne vous a été prescrit comme il a été prescrit à ceux qui vous ont précédés, afin que vous atteigniez la piété. »*
+> *« Ô les croyants ! On vous a prescrit as-Siyâm comme on l'a prescrit à ceux d'avant vous, ainsi atteindrez-vous la piété. »*
 >
 > — **[Al-Baqara : 183]**
 
 > **﴿ شَهْرُ رَمَضَانَ الَّذِي أُنزِلَ فِيهِ الْقُرْآنُ هُدًى لِّلنَّاسِ وَبَيِّنَاتٍ مِّنَ الْهُدَىٰ وَالْفُرْقَانِ ۚ فَمَن شَهِدَ مِنكُمُ الشَّهْرَ فَلْيَصُمْهُ ﴾**
 >
-> *« Le mois de Ramadan au cours duquel le Coran a été descendu comme guide pour les gens. Quiconque d'entre vous est présent en ce mois, qu'il jeûne ! »*
+> *« Le mois de Ramadân au cours duquel le Coran a été descendu comme guide pour les gens, et preuves claires de la bonne direction et du discernement. Donc, quiconque d'entre vous est présent en ce mois, qu'il jeûne ! »*
 >
 > — **[Al-Baqara : 185]**
 

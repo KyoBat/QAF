@@ -15,12 +15,12 @@ export const content = `# 📜 شُرُوطُ وُجُوبِ الصِّيَام�
 
 > **﴿ فَمَن شَهِدَ مِنكُمُ الشَّهْرَ فَلْيَصُمْهُ ۖ وَمَن كَانَ مَرِيضًا أَوْ عَلَىٰ سَفَرٍ فَعِدَّةٌ مِّنْ أَيَّامٍ أُخَرَ ﴾**
 >
-> *« Donc quiconque d'entre vous est présent en ce mois, qu'il jeûne ! Et quiconque est malade ou en voyage, alors qu'il jeûne un nombre équivalent d'autres jours. »*
+> *« Donc, quiconque d'entre vous est présent en ce mois, qu'il jeûne ! Et quiconque est malade ou en voyage, alors qu'il jeûne un nombre égal d'autres jours. »*
 > — [Sourate Al-Baqara : 185]
 
 > **﴿ وَعَلَى الَّذِينَ يُطِيقُونَهُ فِدْيَةٌ طَعَامُ مِسْكِينٍ ﴾**
 >
-> *« Et pour ceux qui le supportent avec grande difficulté, il y a une compensation : nourrir un pauvre. »*
+> *« Mais pour ceux qui ne pourraient le supporter qu'(avec grande difficulté), il y a une compensation : nourrir un pauvre. »*
 > — [Sourate Al-Baqara : 184]
 
 ### Hadiths

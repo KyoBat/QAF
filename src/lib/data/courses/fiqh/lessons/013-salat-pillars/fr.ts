@@ -20,7 +20,7 @@ Cette leçon présente les actes qui forment la prière, chacun avec le texte qu
 | 1 | **Se tenir debout, pour qui le peut** | « Prie debout ; si tu ne le peux pas, alors assis ; et si tu ne le peux pas, alors sur le côté » — Al-Bukhari (1117) |
 | 2 | **Le takbir d'ouverture** | « Quand tu te lèves pour la prière, parfais tes ablutions, puis tourne-toi vers la Qibla et fais le takbir » — Al-Bukhari (6251), Muslim (397) |
 | 3 | **La récitation de la Fatiha** | « Pas de prière pour celui qui ne récite pas la Fatiha » — Al-Bukhari (756) |
-| 4 | **L'inclinaison (ruku')** | *« Ô les croyants ! Inclinez-vous, prosternez-vous »* (Al-Hajj : 77) ; « Puis incline-toi jusqu'à être tranquille dans ton inclinaison » — Al-Bukhari (757) |
+| 4 | **L'inclinaison (ruku')** | *« Ô vous qui croyez ! Inclinez-vous, prosternez-vous »* (Al-Hajj : 77) ; « Puis incline-toi jusqu'à être tranquille dans ton inclinaison » — Al-Bukhari (757) |
 | 5 | **Se redresser de l'inclinaison** | « Puis relève-toi jusqu'à te tenir droit » — Al-Bukhari (757) |
 | 6 | **La prosternation sur sept os** | « J'ai reçu l'ordre de me prosterner sur sept os » — Al-Bukhari (812), Muslim (490) |
 | 7 | **L'assise entre les deux prosternations** | « Puis prosterne-toi jusqu'à être tranquille dans ta prosternation, puis relève-toi jusqu'à être tranquille assis » — Al-Bukhari (757) |

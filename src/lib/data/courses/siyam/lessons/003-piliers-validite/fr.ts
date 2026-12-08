@@ -15,7 +15,7 @@ export const content = `# 📜 أَرْكَانُ الصِّيَامِ وَشُ�
 
 > **﴿ وَكُلُوا وَاشْرَبُوا حَتَّىٰ يَتَبَيَّنَ لَكُمُ الْخَيْطُ الْأَبْيَضُ مِنَ الْخَيْطِ الْأَسْوَدِ مِنَ الْفَجْرِ ۖ ثُمَّ أَتِمُّوا الصِّيَامَ إِلَى اللَّيْلِ ﴾**
 >
-> *« Mangez et buvez jusqu'à ce que se distingue pour vous le fil blanc du fil noir de l'aube. Puis accomplissez le jeûne jusqu'à la nuit. »*
+> *« Mangez et buvez jusqu'à ce que se distingue, pour vous, le fil blanc de l'aube du fil noir de la nuit. Puis accomplissez le jeûne jusqu'à la nuit. »*
 > — [Sourate Al-Baqara : 187]
 
 ### Hadiths

@@ -76,7 +76,7 @@ The Prophet ﷺ said: **"Allah said: There are three whose adversary I will be o
 
 ## The qualities of the employee
 
-The Qur'an sums them up in two words: **"strong and trustworthy"** [Al-Qasas : 26]: able to do the work, and honest in what he is entrusted with.
+The Qur'an sums them up in two words: **"the strong and the trustworthy"** [Al-Qasas : 26]: able to do the work, and honest in what he is entrusted with.
 
 ---
 

@@ -15,12 +15,12 @@ export const content = `# 📜 لَيْلَةُ القَدْرِ وَالاعْ�
 
 > **﴿ إِنَّا أَنزَلْنَاهُ فِي لَيْلَةِ الْقَدْرِ ۝ وَمَا أَدْرَاكَ مَا لَيْلَةُ الْقَدْرِ ۝ لَيْلَةُ الْقَدْرِ خَيْرٌ مِّنْ أَلْفِ شَهْرٍ ﴾**
 >
-> *« Nous l'avons fait descendre durant la Nuit de la Destinée. Et qui te dira ce qu'est la Nuit de la Destinée ? La Nuit de la Destinée est meilleure que mille mois. »*
+> *« Nous l'avons certes, fait descendre (le Coran) pendant la nuit d'Al-Qadr. Et qui te dira ce qu'est la nuit d'Al-Qadr ? La nuit d'Al-Qadr est meilleure que mille mois. »*
 > — [Sourate Al-Qadr : 1-3]
 
 > **﴿ وَلَا تُبَاشِرُوهُنَّ وَأَنتُمْ عَاكِفُونَ فِي الْمَسَاجِدِ ﴾**
 >
-> *« Et ne cohabitez pas avec elles pendant que vous êtes en retraite spirituelle dans les mosquées. »*
+> *« Mais ne cohabitez pas avec elles pendant que vous êtes en retraite rituelle dans les mosquées. »*
 > — [Sourate Al-Baqara : 187]
 
 ### Hadiths

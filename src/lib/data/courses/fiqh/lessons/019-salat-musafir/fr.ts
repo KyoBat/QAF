@@ -14,7 +14,7 @@ export const content = `# 📜 صَلَاةُ الْمُسَافِرِ — La Pr
 ### Le Coran
 
 > **﴿ وَإِذَا ضَرَبْتُمْ فِي الْأَرْضِ فَلَيْسَ عَلَيْكُمْ جُنَاحٌ أَن تَقْصُرُوا مِنَ الصَّلَاةِ ﴾**
-> *« Et quand vous parcourez la terre, ce n'est pas un péché pour vous de raccourcir la prière. »*
+> *« Et quand vous parcourez la terre, ce n'est pas un péché pour vous de raccourcir la Salât… »*
 > — [An-Nisa : 101]
 
 ### La Sunnah

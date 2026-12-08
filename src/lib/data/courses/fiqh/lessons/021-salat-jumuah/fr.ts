@@ -14,7 +14,7 @@ export const content = `# 📜 صَلَاةُ الْجُمُعَةِ — La Pri�
 ### Le Coran
 
 > **﴿ يَا أَيُّهَا الَّذِينَ آمَنُوا إِذَا نُودِيَ لِلصَّلَاةِ مِن يَوْمِ الْجُمُعَةِ فَاسْعَوْا إِلَىٰ ذِكْرِ اللَّهِ وَذَرُوا الْبَيْعَ ﴾**
-> *« Ô vous qui avez cru ! Quand on appelle à la prière du vendredi, accourez à l'invocation d'Allah et laissez tout négoce. »*
+> *« Ô vous qui avez cru ! Quand on appelle à la Salât du jour du Vendredi, accourez à l'invocation d'Allah et laissez tout négoce. »*
 > — [Al-Jumu'a : 9]
 
 ### La Sunnah

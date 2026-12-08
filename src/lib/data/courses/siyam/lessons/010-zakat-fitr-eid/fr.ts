@@ -12,11 +12,11 @@ export const content = `
 ### Coran
 
 > ﴿ قَدْ أَفْلَحَ مَن تَزَكَّىٰ ۝ وَذَكَرَ اسْمَ رَبِّهِ فَصَلَّىٰ ﴾
-> *« Réussit certes celui qui se purifie, invoque le nom de son Seigneur et prie »*
+> *« Réussit, certes, celui qui se purifie, et se rappelle le nom de son Seigneur, puis célèbre la Salât »*
 > — [Sourate Al-A'lā : 14-15]
 
 > ﴿ وَأَقِيمُوا الصَّلَاةَ وَآتُوا الزَّكَاةَ ﴾
-> *« Accomplissez la prière et acquittez la Zakat »*
+> *« Et accomplissez la Salât, et acquittez la Zakât »*
 > — [Sourate Al-Baqara : 43]
 
 ### Hadiths

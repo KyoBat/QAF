@@ -20,7 +20,7 @@ export const content = `# 📜 الرُّخَصُ وَالقَضَاءُ — Les
 
 > **﴿ وَعَلَى الَّذِينَ يُطِيقُونَهُ فِدْيَةٌ طَعَامُ مِسْكِينٍ ﴾**
 >
-> *« Et pour ceux qui le supportent avec grande difficulté, une compensation : nourrir un pauvre. »*
+> *« Mais pour ceux qui ne pourraient le supporter qu'(avec grande difficulté), il y a une compensation : nourrir un pauvre. »*
 > — [Sourate Al-Baqara : 184]
 
 ### Hadiths

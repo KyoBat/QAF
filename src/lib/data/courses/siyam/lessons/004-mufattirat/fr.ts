@@ -15,7 +15,7 @@ export const content = `# 📜 المُفَطِّرَاتُ — Les Actes qui An
 
 > **﴿ ثُمَّ أَتِمُّوا الصِّيَامَ إِلَى اللَّيْلِ ۚ وَلَا تُبَاشِرُوهُنَّ وَأَنتُمْ عَاكِفُونَ فِي الْمَسَاجِدِ ﴾**
 >
-> *« Puis accomplissez le jeûne jusqu'à la nuit. Et ne cohabitez pas avec elles pendant que vous êtes en retraite spirituelle dans les mosquées. »*
+> *« Puis accomplissez le jeûne jusqu'à la nuit. Mais ne cohabitez pas avec elles pendant que vous êtes en retraite rituelle dans les mosquées. »*
 > — [Sourate Al-Baqara : 187]
 
 ### Hadiths
