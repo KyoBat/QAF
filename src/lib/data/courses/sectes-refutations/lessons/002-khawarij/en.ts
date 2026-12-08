@@ -1,519 +1,193 @@
+/**
+ * Sects and Refutations - Lesson 002: The Khawārij
+ * English content — verified version (Qur'an; al-Bukhārī, Muslim, Abū Dāwūd, at-Tirmidhī; Ibn Ḥajar, Fatḥ al-Bārī)
+ */
+
 export const contentEn = `# ⚔️ The Khawarij — The First Sect to Divide the Ummah
 
-> **"They recite the Quran, but it does not go beyond their throats. They pass through the religion as an arrow passes through its prey."**
-> — **The Prophet ﷺ** [Bukhari 5058, Muslim 1066]
+> Gold arrives from Yemen. The Prophet ﷺ divides it among a few tribal chiefs whose hearts he wants to draw to Islam. A man steps forward, eyes sunken, forehead protruding, beard thick, head shaved: *"Fear Allah, O Muḥammad!"*
 
 ---
 
-## 📖 Introduction
-
-The Khawarij are **the first sect** to divide the Ummah and spill Muslim blood. Their story is an eternal warning against the dangers of religious extremism and hasty excommunication (takfir).
-
-They killed **the fourth of the Rightly-Guided Caliphs**, 'Ali ibn Abi Talib رضي الله عنه. Their ideology has reappeared throughout history in various forms, even in our present age.
-
-<!-- TIMELINE:khawarij-history -->
-
----
-
-## 📜 Part 1: Historical Context
-
-### The Civil Strife and Arbitration
-
-| Event | Date | Description |
-|-------|------|-------------|
-| **Murder of 'Uthman** | 35 AH | Beginning of the Great Fitnah |
-| **Battle of the Camel** | 36 AH | 'Ali vs. 'Aisha, Talha, and Zubayr |
-| **Battle of Siffin** | 37 AH | 'Ali vs. Mu'awiya — 70,000 dead |
-| **The Arbitration** | 37 AH | Agreement between both parties |
-| **Secession of the Khawarij** | 37 AH | 12,000 men break away from 'Ali |
-| **Battle of Nahrawan** | 38 AH | 'Ali crushes the Khawarij |
-| **Assassination of 'Ali** | 40 AH | Ibn Muljam kills him at Fajr prayer |
-
-### The Fateful Night of Siffin
+## ⚡ "Who Will Be Just If I Am Not?"
 
 <div class="scene-box">
 
-**📜 Scene: 'Amr ibn al-'As's Ruse — Battle of Siffin, 37 AH**
+**⚡ THE DISTRIBUTION**
 
-*'Ali's armies are on the verge of victory. Mu'awiya's army is retreating.*
+*Abū Sa'īd al-Khudrī relates: we were with the Messenger of Allah ﷺ while he was making a distribution. Dhū al-Khuwayṣirah, a man of Banū Tamīm, came and said: "O Messenger of Allah, be just!" He replied: "Woe to you! Who will be just if I am not just?" 'Umar said: "O Messenger of Allah, allow me to strike his neck." He said:*
 
-**'Amr ibn al-'As** *(advising Mu'awiya)*: "Order your men to raise the Qurans on their spear tips and cry out: 'The Book of Allah between us!'"
-
-*500 Qurans are raised. 'Ali's army hesitates.*
-
-**Voices in 'Ali's army**: "This is the Book of Allah! How can we fight a people who call to the Quran?"
-
-**'Ali** *(with his insight)*: "O servants of Allah, continue on your truth and your fighting! It is a trick!"
-
-**Future Khawarij** *(threatening)*: "No! Accept the arbitration or we will do to you what we did to 'Uthman!"
-
-*'Ali was forced to accept arbitration.*
+> **« دَعْهُ فَإِنَّ لَهُ أَصْحَابًا، يَحْقِرُ أَحَدُكُمْ صَلاَتَهُ مَعَ صَلاَتِهِمْ وَصِيَامَهُ مَعَ صِيَامِهِمْ، يَقْرَءُونَ الْقُرْآنَ لاَ يُجَاوِزُ تَرَاقِيَهُمْ، يَمْرُقُونَ مِنَ الدِّينِ كَمَا يَمْرُقُ السَّهْمُ مِنَ الرَّمِيَّةِ »**
+> *"Leave him, for he will have companions: one of you will look down on his own prayer next to their prayer, and on his own fasting next to their fasting. They recite the Qur'an, but it does not go beyond their collarbones. They pass out of the religion as an arrow passes through the game."*
+> — Al-Bukhari (3610), Muslim (1064)
 
 </div>
 
+In another account of the same distribution, the Prophet ﷺ adds:
+
+> **« يَقْرَءُونَ الْقُرْآنَ، لاَ يُجَاوِزُ حَنَاجِرَهُمْ، يَمْرُقُونَ مِنَ الدِّينِ مُرُوقَ السَّهْمِ مِنَ الرَّمِيَّةِ، يَقْتُلُونَ أَهْلَ الإِسْلاَمِ، وَيَدَعُونَ أَهْلَ الأَوْثَانِ »**
+> *"They recite the Qur'an, but it does not go beyond their throats; they pass out of the religion as an arrow passes out of the game; they kill the people of Islam and leave the idol-worshippers alone."*
+> — Al-Bukhari (3344)
+
+> 🎯 **Lesson:** the first objection of this movement was addressed to the Prophet ﷺ himself. Much prayer, much Qur'an, and yet an understanding that never reaches the heart.
+
 ---
 
-## 🔥 Part 2: The Birth of the Khawarij
+## 📜 From Ṣiffīn to Ḥarūrā'
 
-### The Revolt
+Ibn Ḥajar summarises their beginnings as follows (*Fatḥ al-Bārī*, vol. 12 p. 283-284):
+
+| Stage | What happened |
+|:--|:--|
+| **The "reciters"** | People of Iraq called *al-qurrā'* for their zeal in recitation and worship, but who interpreted the Qur'an against its meaning |
+| **Ṣiffīn** | During the war between 'Alī and Mu'āwiyah, the people of Syria raise copies of the Qur'an; an arbitration is accepted |
+| **Ḥarūrā'** | They reject the arbitration, leave 'Alī and camp at Ḥarūrā': hence the name *Ḥarūriyyah* |
+| **The debate** | 'Alī sends Ibn 'Abbās to them, who debates with them: many return |
+| **The break** | They declare disbelievers all who do not share their creed and kill 'Abdullāh, son of the Companion Khabbāb |
+| **Nahrawān** | 'Alī fights them at Nahrawān |
+| **The end of 'Alī** | One of them, 'Abd ar-Raḥmān ibn Muljam, kills 'Alī after he has begun the dawn prayer |
+
+Their slogan sounded true. 'Ubaydullāh ibn Abī Rāfi', who was with 'Alī, relates:
+
+> **« قَالُوا لاَ حُكْمَ إِلاَّ لِلَّهِ. قَالَ عَلِيٌّ كَلِمَةُ حَقٍّ أُرِيدَ بِهَا بَاطِلٌ »**
+> *"They said: 'No judgement except Allah's!' 'Alī said: 'A word of truth by which falsehood is intended.'"*
+> — Muslim (1066)
+
+When the Khawārij and their attitude towards the Qur'an were mentioned to Ibn 'Abbās, he said: *"They believe in what is clear in it and perish at what is ambiguous."* (reported by aṭ-Ṭabarī with an authentic chain according to Ibn Ḥajar, *Fatḥ al-Bārī*, vol. 12 p. 300). This is exactly the cause seen in the first lesson.
+
+---
+
+## ⚔️ Nahrawān: "Allah Has Spoken the Truth"
 
 <div class="scene-box">
 
-**📜 Scene: "There is no judgment except for Allah!" — After the Arbitration, 37 AH**
+**⚔️ 'ALĪ'S ARMY**
 
-*'Ali returns to Kufa after accepting arbitration. Suddenly, 12,000 men break away from his army.*
+*Zayd ibn Wahb was in the army that marched with 'Alī against the Khawārij. 'Alī said: "O people, I heard the Messenger of Allah ﷺ say:"*
 
-**The Khawarij** *(shouting)*: "LĀ ḤUKMA ILLĀ LILLĀH! You made men judge in Allah's religion!"
+> **« يَخْرُجُ قَوْمٌ مِنْ أُمَّتِي يَقْرَءُونَ الْقُرْآنَ لَيْسَ قِرَاءَتُكُمْ إِلَى قِرَاءَتِهِمْ بِشَىْءٍ وَلاَ صَلاَتُكُمْ إِلَى صَلاَتِهِمْ بِشَىْءٍ وَلاَ صِيَامُكُمْ إِلَى صِيَامِهِمْ بِشَىْءٍ يَقْرَءُونَ الْقُرْآنَ يَحْسِبُونَ أَنَّهُ لَهُمْ وَهُوَ عَلَيْهِمْ »**
+> *"A people will come out of my nation who recite the Qur'an: your recitation is nothing next to theirs, nor your prayer next to theirs, nor your fasting next to theirs. They recite the Qur'an thinking it is in their favour, while it is against them."*
+> — Muslim (1066)
 
-**'Ali** *(calmly)*: "A word of truth by which falsehood is intended. Yes, there is no judgment except for Allah, but these people say: there is no authority except for Allah. And people must have a leader, whether righteous or wicked."
-
-*They withdrew to Harura', refusing any dialogue.*
+*He gave the foretold sign: among them, a man with an upper arm but no forearm. The two sides met; on 'Alī's side only two men were killed. 'Alī said: "Look among them for the maimed man." He was not found. 'Alī rose himself, went to bodies fallen one upon another and said: "Move them aside." He was found right against the ground. 'Alī said: "Allāhu akbar! Allah has spoken the truth, and His Messenger has conveyed." 'Abīdah as-Salmānī stood up: "O Commander of the Believers, by Allah besides whom there is no god, did you hear this hadith from the Messenger of Allah ﷺ?" — "Yes, by Allah besides whom there is no god." He made him swear three times, and 'Alī swore three times.*
 
 </div>
 
-### Their Many Names
-
-| Name | Origin | Meaning |
-|------|--------|---------|
-| **Khawarij** | kharaja (to exit) | Those who seceded from 'Ali |
-| **Muhakkimah** | ḥakkama (to arbitrate) | Their slogan "LĀ ḤUKMA ILLĀ LILLĀH" |
-| **Haruriyyah** | Harura' | Their first gathering place |
-| **Shurat** | sharā (to sell) | They claimed to have "sold themselves to Allah" |
-| **Ahl an-Nahrawan** | Nahrawan | Place of their defeat against 'Ali |
-| **Mariqah** | maraqa (to pass through) | From the hadith: "They pass through the religion" |
+> 🎯 **Lesson:** 'Alī did not fight these men over power: he recognised in them the description the Prophet ﷺ had given years earlier.
 
 ---
 
-## 📚 Part 3: Their Core Beliefs
+## 📚 What They Believed
 
-### 1. Excommunication of Major Sin Committers
+According to Abū Bakr ibn al-'Arabī, quoted by Ibn Ḥajar, the Khawārij were of two kinds: those who declared 'Uthmān, 'Alī, the people of the Camel and of Ṣiffīn and all who accepted the arbitration to be disbelievers; and those who declared **anyone who commits a major sin** a disbeliever, eternally in Hell (*Fatḥ al-Bārī*, vol. 12 p. 285).
 
-| Khawarij Belief | Ahl as-Sunnah Position |
-|-----------------|------------------------|
-| Major sin = disbelief | Major sin ≠ disbelief (except with declaring it lawful) |
-| The sinner is a disbeliever | The sinner is a sinful Muslim |
-| Eternally in Hell | Under Allah's will |
-| Must be killed if he doesn't repent | Called to repentance, judgment is for the judge |
+Ibn 'Umar put his finger on their method; al-Bukhārī quotes his words at the head of the chapter on the Khawārij:
 
-<div class="quote-box">
+> *"They went to verses revealed about the disbelievers and applied them to the believers."*
+> — Al-Bukhārī, *Ṣaḥīḥ*, chapter "Fighting the Khawārij" (as-Sulṭāniyyah ed., vol. 9 p. 16)
 
-**The Quranic Response:**
-
-﴾ Indeed, Allah does not forgive association with Him, but He forgives what is less than that for whom He wills ﴿
-
-**[An-Nisa: 48]**
-
-</div>
-
-### 2. Armed Rebellion
-
-| Their Position | Ahl as-Sunnah Position |
-|----------------|------------------------|
-| Obligatory against the unjust ruler | Prohibited except under strict conditions |
-| No need for capability | Capability is a condition |
-| No assessment of consequences | Avoid greater harm |
-
-<div class="quote-box">
-
-**The Prophet ﷺ said:**
-
-**"Whoever leaves obedience and separates from the group, then dies, dies a death of Jahiliyyah (pre-Islamic ignorance)."**
-
-**[Muslim 1848]**
-
-</div>
-
-### 3. Excommunication of the Companions
-
-| Companion | Reason for Excommunication |
-|-----------|---------------------------|
-| **'Ali ibn Abi Talib** رضي الله عنه | For accepting arbitration |
-| **Mu'awiya ibn Abi Sufyan** رضي الله عنه | For opposing 'Ali |
-| **'Amr ibn al-'As** رضي الله عنه | Mu'awiya's arbiter |
-| **Abu Musa al-Ash'ari** رضي الله عنه | 'Ali's arbiter |
-| **'Uthman ibn 'Affan** رضي الله عنه | Accused of favoritism |
-| **All who accepted arbitration** | Acceptance of falsehood |
-
-### 4. Extreme Literalism
-
-| Khawarij Method | Ahl as-Sunnah Method |
-|-----------------|----------------------|
-| Literal text only | Text + Context + Objectives |
-| No nuances | Distinction between fundamentals and branches |
-| Rejection of Companions' ijtihad | Respect for their understanding |
-
----
-
-## ⚡ Part 4: The Prophetic Description
-
-### Hadiths About the Khawarij
-
-The Prophet ﷺ described the Khawarij with astonishing precision, **years before they appeared**:
-
-| Hadith | Source | Characteristic |
-|--------|--------|----------------|
-| "They recite the Quran but it does not go beyond their throats" | Bukhari/Muslim | Worship without understanding |
-| "They pass through the religion as an arrow passes through its prey" | Bukhari/Muslim | Swift exit from Islam |
-| "Foolish minds, young in age" | Bukhari/Muslim | Youth and hastiness |
-| "Their mark is shaved heads" | Bukhari/Muslim | Distinguishing sign |
-| "They speak the best words of creation" | Bukhari/Muslim | Good speech, bad actions |
-| "They kill the people of Islam and leave the idol worshippers" | Bukhari/Muslim | Target: Muslims |
+Their severity went as far as imposing what Allah does not impose:
 
 <div class="scene-box">
 
-**📜 Scene: The First Kharijite — The Prophetic Era**
+**🌸 "ARE YOU A ḤARŪRIYYAH?"**
 
-*The Prophet ﷺ is distributing spoils. A man approaches.*
+*A woman asked 'Ā'ishah: "Must one of us make up the prayers of her period once she is pure?" 'Ā'ishah replied:*
 
-**Dhu al-Khuwaysira**: "O Muhammad, be just!"
-
-**The Prophet ﷺ** *(astonished)*: "Woe to you! Who would be just if I am not just? You are indeed doomed and lost if I am not just."
-
-**'Umar** *(angrily)*: "O Messenger of Allah, permit me to strike his neck!"
-
-**The Prophet ﷺ**: "Leave him. He has companions whom one of you would belittle his prayer compared to their prayer, and his fasting compared to their fasting. They recite the Quran but it does not go beyond their throats. They pass through the religion as an arrow passes through its prey."
-
-*[Bukhari 3610, Muslim 1064]*
+> **« أَحَرُورِيَّةٌ أَنْتِ كُنَّا نَحِيضُ مَعَ النَّبِيِّ صلى الله عليه وسلم فَلاَ يَأْمُرُنَا بِهِ »**
+> *"Are you a Ḥarūriyyah? We used to menstruate in the time of the Prophet ﷺ, and he did not command us to do so."*
+> — Al-Bukhari (321)
 
 </div>
 
-### Characteristics Table
-
-<!-- DIAGRAM:khawarij-characteristics -->
+Ibn Ḥajar reports that in the time of Nāfi' ibn al-Azraq and Najdah ibn 'Āmir they went further: they made prayer obligatory for a woman during her period, cut off the thief's hand at the armpit, and spared the protected non-Muslims while killing and plundering those who claimed Islam (*Fatḥ al-Bārī*, vol. 12 p. 284-285). He also quotes Ibn Ḥazm: the closest of them to the people of truth were the **Ibāḍīs** (vol. 12 p. 285).
 
 ---
 
-## 🗡️ Part 5: Branches of the Khawarij
+## 🛡️ The Answer of the Qur'an and the Sunnah
 
-### Historical Classification
+**1. Two groups of believers who fight remain believers:**
 
-| Sect | Founder | Distinctive Feature | Extremism Level |
-|------|---------|---------------------|-----------------|
-| **Muhakkimah** | The first | Origin of the Khawarij | ⚠️⚠️⚠️ |
-| **Azariqah** | Nafi' ibn al-Azraq (d. 65H) | Kill women and children of dissenters | 🔴🔴🔴🔴🔴 |
-| **Najdat** | Najdah ibn 'Amir (d. 69H) | Permit taqiyyah | ⚠️⚠️⚠️ |
-| **Sufriyyah** | Ziyad ibn al-Asfar | Less extreme than Azariqah | ⚠️⚠️ |
-| **Ibadiyyah** | 'Abdullah ibn Ibad (d. ~86H) | Closest to Sunnah | ⚠️ |
+> **﴿ وَإِنْ طَائِفَتَانِ مِنَ الْمُؤْمِنِينَ اقْتَتَلُوا فَأَصْلِحُوا بَيْنَهُمَا ﴾**
+> *"And if two factions among the believers should fight, then make settlement between the two."* [Al-Hujurat : 9]
 
-### The Azariqah: Most Extreme Khawarij
+**2. The killer remains the "brother" of the victim's family:**
 
-<div class="scene-box">
+> **﴿ فَمَنْ عُفِيَ لَهُ مِنْ أَخِيهِ شَيْءٌ فَاتِّبَاعٌ بِالْمَعْرُوفِ وَأَدَاءٌ إِلَيْهِ بِإِحْسَانٍ ﴾**
+> *"But whoever overlooks from his brother anything, then there should be a suitable follow-up and payment to him with good conduct."* [Al-Baqarah : 178]
 
-**📜 Scene: Terror of the Azariqah — Ahwaz, ~65 AH**
+**3. Allah forgives everything below association:**
 
-*The Azariqah attack a town. A Muslim man flees with his family.*
+> **﴿ إِنَّ اللَّهَ لَا يَغْفِرُ أَنْ يُشْرَكَ بِهِ وَيَغْفِرُ مَا دُونَ ذَٰلِكَ لِمَنْ يَشَاءُ ﴾**
+> *"Indeed, Allah does not forgive association with Him, but He forgives what is less than that for whom He wills."* [An-Nisa : 48]
 
-**Azraqi commander**: "Stop him! Test him!"
+**4. "Even if he committed adultery, even if he stole":**
 
-**Azraqi** *(to the man)*: "What is your position on Abu Bakr and 'Umar?"
+> **« أَنَّهُ مَنْ مَاتَ مِنْ أُمَّتِي لاَ يُشْرِكُ بِاللَّهِ شَيْئًا دَخَلَ الْجَنَّةَ. قُلْتُ وَإِنْ زَنَى وَإِنْ سَرَقَ قَالَ وَإِنْ زَنَى وَإِنْ سَرَقَ »**
+> *"Whoever of my nation dies without associating anything with Allah will enter Paradise. — Even if he committed adultery, even if he stole? — Even if he committed adultery, even if he stole."*
+> — Al-Bukhari (1237)
 
-**The man**: "I love them! They are the best people after the Prophet ﷺ!"
+**5. Punishment in this world expiates the sin; otherwise, the matter is with Allah:**
 
-**Azraqi**: "And 'Uthman and 'Ali?"
+> **« وَمَنْ أَصَابَ مِنْ ذَلِكَ شَيْئًا فَعُوقِبَ فِي الدُّنْيَا فَهُوَ كَفَّارَةٌ لَهُ، وَمَنْ أَصَابَ مِنْ ذَلِكَ شَيْئًا ثُمَّ سَتَرَهُ اللَّهُ، فَهُوَ إِلَى اللَّهِ »**
+> *"Whoever commits any of these and is punished for it in this world, that is an expiation for him; and whoever commits any of these and Allah conceals it, his matter is with Allah."*
+> — Al-Bukhari (18)
 
-**The man**: "I love them too!"
+**6. Intercession is promised to those who commit major sins:**
 
-**Azraqi**: "He loves the apostates! Kill him and his family!"
-
-*They killed the man, his wife, and his children.*
-
-</div>
-
-The Azariqah believed:
-- All Muslims outside their group are disbelievers
-- Their land is "territory of disbelief"
-- It is permissible to kill their women and children
-- The child of a "disbeliever" is in Hell
-
-### The Ibadiyyah: The Mildest
-
-| Difference | Ibadiyyah | Other Khawarij |
-|------------|-----------|----------------|
-| **Ruling on dissenters** | Ungrateful disbelievers, not polytheists | Polytheists |
-| **Marriage to them** | Permissible | Prohibited |
-| **Their slaughtered animals** | Lawful | Unlawful |
-| **Armed rebellion** | Not obligatory | Obligatory |
-
-**Current presence**: Oman, Zanzibar, Libya (Nafusa Mountain), Algeria (Mzab)
+> **« شَفَاعَتِي لأَهْلِ الْكَبَائِرِ مِنْ أُمَّتِي »**
+> *"My intercession is for those of my nation who commit major sins."*
+> — Abu Dawud (4739), At-Tirmidhi (2435)
 
 ---
 
-## 📖 Part 6: Ibn 'Abbas's Historic Debate
+## ⚖️ Are They Disbelievers?
 
-### The Context
+The scholars differed. Ibn Ḥajar sets out both views, then writes: *"Most of the scholars of the foundations among the people of the Sunnah hold that the Khawārij are sinful, and that the ruling of Islam applies to them, because they pronounce the two testimonies and persevere in the pillars of Islam."* He quotes al-Khaṭṭābī: *"The scholars of the Muslims agree that the Khawārij, despite their misguidance, are one of the sects of the Muslims; marrying them and eating their slaughtered animals is allowed; and they are not declared disbelievers as long as they hold to the foundation of Islam."* (*Fatḥ al-Bārī*, vol. 12 p. 300)
 
-When 12,000 men broke away from 'Ali, he decided to send **the most knowledgeable of the Ummah** to bring them back to the truth.
-
-<div class="scene-box">
-
-**📜 Scene: Ibn 'Abbas Before the Khawarij — Harura', 37 AH**
-
-*Ibn 'Abbas رضي الله عنهما arrives at the Khawarij camp. He wears his finest clothes.*
-
-**The Khawarij** *(surprised)*: "Welcome, O Ibn 'Abbas! What brings you?"
-
-**Ibn 'Abbas**: "I come to you from the Companions of the Messenger of Allah ﷺ — the Muhajirun and Ansar — and from the Prophet's cousin. Upon them the Quran was revealed, and they are more knowledgeable of its interpretation than you."
-
-**The Khawarij**: "Speak, we will listen to you."
-
-**Ibn 'Abbas**: "What do you hold against the Commander of the Faithful?"
-
-</div>
-
-### The Three Accusations and Their Refutation
-
-| Accusation | Ibn 'Abbas's Response |
-|------------|----------------------|
-| **1. Arbitration by men** | ﴾Let two just persons among you judge﴿ [Al-Ma'idah: 95] — If arbitration is allowed for a rabbit, is it not allowed for the blood of Muslims? |
-| **2. No spoils or captives** | Would you take 'Aisha as a captive? She is your mother by the Quran! |
-| **3. Erased the title "Commander of the Faithful"** | The Prophet ﷺ erased "Messenger of Allah" at Hudaybiyyah. Did he leave prophethood? |
-
-### The Result
-
-<div class="quote-box">
-
-**Result of the Debate:**
-
-- ✅ **2,000** returned to the truth
-- ✅ **4,000** hesitated then returned
-- ❌ **6,000** persisted in their error
-
-**The lesson**: Dialogue with evidence can bring back half the misguided!
-
-</div>
+> 🎯 **Lesson:** even towards those who declared everyone a disbeliever, the scholars refused to declare anyone a disbeliever without proof. That is the method of the first lesson.
 
 ---
 
-## ⚔️ Part 7: The Assassination of 'Ali
+## 🧭 Signs to Recognise
 
-### The Conspiracy
+Without judging anyone, remember the traits the Prophet ﷺ described:
 
-<div class="scene-box">
+| Trait | Proof |
+|:--|:--|
+| **Young in age, foolish in mind** | Al-Bukhari 6930, Muslim 1066 |
+| **Much worship, little understanding** | Al-Bukhari 3610, Muslim 1066 |
+| **The Qur'an turned against the believers** | Ibn 'Umar, in al-Bukhārī; Muslim 1066 |
+| **Muslim blood shed, idolaters spared** | Al-Bukhari 3344 |
+| **Severity the Sunnah does not impose** | Al-Bukhari 321 |
 
-**📜 Scene: The Assassins' Pact — Mecca, 40 AH**
+And the Prophet's ﷺ warning against whoever strikes the community without distinction:
 
-*Three Khawarij meet during the Hajj season.*
-
-**'Abd ar-Rahman ibn Muljam**: "What if we killed these three — 'Ali, Mu'awiya, and 'Amr — who have corrupted the affairs of the people?"
-
-**Al-Burak ibn 'Abdullah**: "I will take care of Mu'awiya."
-
-**'Amr ibn Bakr**: "And I will take care of 'Amr ibn al-'As."
-
-**Ibn Muljam**: "And I will take care of 'Ali. Our appointment is the 17th of Ramadan — we strike all at once."
-
-*They dipped their swords in poison.*
-
-</div>
-
-### The Night of 17th Ramadan 40 AH
-
-<div class="scene-box">
-
-**📜 Scene: The Martyrdom of 'Ali — Kufa Mosque, Dawn of 17th Ramadan 40 AH**
-
-*'Ali رضي الله عنه comes out for Fajr prayer. Ibn Muljam awaits him.*
-
-**'Ali** *(to the people)*: "The prayer, the prayer!"
-
-*Ibn Muljam strikes 'Ali with his poisoned sword on his head.*
-
-**Ibn Muljam**: "The judgment belongs to Allah, not to you or your companions!"
-
-**'Ali** *(mortally wounded)*: "Do not let the man escape you!"
-
-*He was caught. 'Ali lived three days then passed away. Before his death, he said:*
-
-**'Ali**: "Feed him and give him drink. If I live, I am the guardian of my blood: if I wish, I will pardon, and if I wish, I will take retaliation. And if I die, kill him as he killed me."
-
-</div>
-
-### The Fate of the Three Assassins
-
-| Assassin | Target | Result |
-|----------|--------|--------|
-| **Ibn Muljam** | 'Ali | ✅ Succeeded — 'Ali died a martyr |
-| **Al-Burak** | Mu'awiya | ⚠️ Wounded him but didn't kill him |
-| **'Amr ibn Bakr** | 'Amr ibn al-'As | ❌ Killed someone else by mistake |
+> **« وَمَنْ خَرَجَ عَلَى أُمَّتِي يَضْرِبُ بَرَّهَا وَفَاجِرَهَا وَلاَ يَتَحَاشَ مِنْ مُؤْمِنِهَا وَلاَ يَفِي لِذِي عَهْدٍ عَهْدَهُ فَلَيْسَ مِنِّي وَلَسْتُ مِنْهُ »**
+> *"And whoever rises against my nation, striking the righteous and the wicked alike, sparing not its believer and not keeping faith with the one who has a covenant, is not of me and I am not of him."*
+> — Muslim (1848)
 
 ---
 
-## ⚖️ Part 8: The Ahl as-Sunnah Ruling
+## 🤲 Supplication
 
-### Are They Disbelievers?
+After describing those who follow the ambiguous, the Qur'an teaches the prayer of those firm in knowledge:
 
-| Position | Proponents | Evidence |
-|----------|------------|----------|
-| **Innovators, not disbelievers** | Majority of Ahl as-Sunnah | 'Ali fought them but didn't treat them as apostates |
-| **Disbelievers** | Some scholars | Their takfir of the Companions |
-
-<div class="quote-box">
-
-**Imam Ahmad said:**
-
-**"The Khawarij are evil people; I know no people more evil than them."**
-
-*But he did not excommunicate them.*
-
-</div>
-
-### How to Deal with Them
-
-| Stage | Actions |
-|-------|---------|
-| 1️⃣ **Dialogue First** | Send scholars (like Ibn 'Abbas), Refute their doubts, Give them time to return |
-| 2️⃣ **If They Persist** | Cut ties, Warn against them, Isolate them |
-| 3️⃣ **If They Shed Blood** | Fighting them becomes obligatory, Protection of Muslims, As 'Ali did at Nahrawan |
+> **﴿ رَبَّنَا لَا تُزِغْ قُلُوبَنَا بَعْدَ إِذْ هَدَيْتَنَا وَهَبْ لَنَا مِنْ لَدُنْكَ رَحْمَةً ۚ إِنَّكَ أَنْتَ الْوَهَّابُ ﴾**
+> *"Our Lord, let not our hearts deviate after You have guided us and grant us from Yourself mercy. Indeed, You are the Bestower."* [Al 'Imran : 8]
 
 ---
 
-## 🎯 Part 9: Contemporary Case Studies
+## 🗺️ Mind Map: Lesson Summary
 
-### Case 1: Easy Takfir
+| 🎯 Point | 📋 What to remember | 📝 Proof |
+|:---|:---|:---|
+| **⚡ THE ANNOUNCEMENT** | Much worship, Qur'an that does not pass the throat | Al-Bukhari 3610, 3344, Muslim 1064 |
+| **📜 THE HISTORY** | Ṣiffīn, Ḥarūrā', Nahrawān, the killing of 'Alī | Fatḥ al-Bārī vol. 12 p. 283-285 |
+| **🗣️ THE SLOGAN** | "A word of truth by which falsehood is intended" | Muslim 1066 |
+| **📚 THE CREED** | The major sinner declared a disbeliever | Fatḥ al-Bārī vol. 12 p. 285, Ibn 'Umar in al-Bukhārī |
+| **🛡️ THE ANSWER** | The sinner remains a believer, his fate is with Allah | Al-Hujurat 9, An-Nisa 48, Al-Bukhari 1237, 18 |
+| **⚖️ THEIR STATUS** | Most scholars: sinful, but Muslims | Fatḥ al-Bārī vol. 12 p. 300 |
 
-<div class="scene-box">
-
-**📜 Scene: The Young "Scholar" — Local Mosque, Today**
-
-**Young man**: "The one who abandons prayer is a disbeliever! He must be killed!"
-
-**Wise sheikh**: "And who gave you the right to judge and execute?"
-
-**Young man**: "The hadith says the one who abandons prayer is a disbeliever!"
-
-**Sheikh**: "And the conditions? And the preventive factors? And the competent authority? Do you think you know more than the Companions who differed on this issue?"
-
-</div>
-
-**Ruling**:
-- ⚠️ Legitimate scholarly disagreement on the ruling of one who abandons prayer
-- ❌ Judgment and execution **is not for individuals**
-- ✅ This is the role of **the judge** after establishing the proof
-
----
-
-### Case 2: Armed Rebellion
-
-**Situation**: A group says: "This ruler is corrupt! Let us take up arms!"
-
-| Condition | Explanation |
-|-----------|-------------|
-| **Clear disbelief** | Not just oppression or sin, but **explicit disbelief** |
-| **Proof from Allah** | Explicit text, not ijtihad |
-| **Real capability** | Ability to change without destruction |
-| **No greater harm** | Civil war, chaos, more victims |
-
-<div class="quote-box">
-
-**The Prophet ﷺ said:**
-
-**"You hear and obey, even if your back is beaten and your wealth is taken."**
-
-**[Muslim 1847]**
-
-</div>
-
----
-
-### Case 3: "Quranists"
-
-**Situation**: "I am a Quranist, I reject hadiths!"
-
-| Symptom | Connection to Khawarij |
-|---------|------------------------|
-| Rejection of Sunnah | Khawarij took the Quran without prophetic understanding |
-| Literal interpretation | Same methodological errors |
-| Claim of purity | Same spiritual arrogance |
-
-**Ruling**: ❌ This is a revival of the Khawarij methodology. The Quran commands following the Prophet ﷺ.
-
----
-
-### Case 4: Contemporary Extremist Groups
-
-**Question**: Are today's terrorist groups Khawarij?
-
-| Characteristic | Historical Khawarij | Contemporary Groups |
-|----------------|---------------------|---------------------|
-| Takfir of Muslims | ✅ | ✅ |
-| Killing Muslims | ✅ | ✅ |
-| Armed rebellion | ✅ | ✅ |
-| Youth and lack of knowledge | ✅ | ✅ |
-| Good speech | ✅ | ✅ |
-| Leaving the true enemies of the religion | ✅ | ✅ |
-
-<div class="quote-box">
-
-**The Prophet ﷺ said:**
-
-**"They kill the people of Islam and leave the idol worshippers."**
-
-**[Bukhari 3344]**
-
-</div>
-
----
-
-## 💡 Pause for Reflection
-
-### The Difference Between Zeal and Extremism
-
-| Praiseworthy Zeal | Blameworthy Excess |
-|-------------------|-------------------|
-| Based on knowledge | Based on emotion |
-| Observes nuances | Black and white only |
-| Mercy toward Muslims | Harshness toward Muslims |
-| Wisdom in action | Hastiness and violence |
-| Following scholars | Claiming to know more |
-| Patience under oppression | Immediate revolt |
-
-### Personal Questions
-
-- Do you tend to excommunicate easily?
-- Are you harsher on Muslims than on non-Muslims?
-- Do you study before you judge?
-- Do you consult scholars before you act?
-
----
-
-## 📊 Lesson Summary
-
-| Concept | Definition |
-|---------|------------|
-| **The Khawarij** | First sect to divide the Ummah (37 AH) |
-| **Origin** | Rejection of Siffin arbitration |
-| **Core belief** | Major sin = disbelief |
-| **Characteristics** | Worship without knowledge, easy takfir, violence |
-| **Branches** | Azariqah (extreme), Ibadiyyah (moderate) |
-| **Ruling** | Innovators, some say disbelievers |
-| **Dealing with them** | Dialogue first, fight if necessary |
-
----
-
-## 🎯 Conclusion
-
-<div class="quote-box">
-
-**"The Khawarij are the dogs of the Hellfire."**
-
-— **The Prophet ﷺ** [Ibn Majah 176, Authentic]
-
-</div>
-
-### Eternal Lessons
-
-- ✅ **Extremism leads to deviation**, even with good intentions
-- ✅ **Knowledge before action** — enthusiasm alone is not enough
-- ✅ **Takfir has conditions** — we don't excommunicate by whim
-- ✅ **Dialogue before fighting** — like Ibn 'Abbas
-- ✅ **Beware of good speech** — look at the actions
-
----
-
-**Next lesson: The Murji'ah — The Other Extreme in Defining Faith.**
-
-And Allah is the Granter of success and the Guide to the right path
-
----
-
-*My Lord, increase me in knowledge*`;
+> 💡 **Where do these words come from?** The historical summary and the words of Ibn al-'Arabī, Ibn Ḥazm, al-Khaṭṭābī and Ibn 'Abbās were read in Ibn Ḥajar's *Fatḥ al-Bārī* (as-Salafiyyah ed., Cairo), vol. 12 p. 283-285 and 300; Ibn 'Umar's words in al-Bukhārī's *Ṣaḥīḥ* (as-Sulṭāniyyah ed.), vol. 9 p. 16. To go further, study these sources with a teacher: draw close to the scholars and trusted teachers of your town, and put your questions to them. ﴿ So ask the people of the message if you do not know ﴾ [An-Nahl : 43]
+`;

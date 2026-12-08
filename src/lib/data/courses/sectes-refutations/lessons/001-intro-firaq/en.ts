@@ -1,354 +1,204 @@
+/**
+ * Sects and Refutations - Lesson 001: Introduction and method
+ * English content — verified version (Qur'an; al-Bukhārī, Muslim, Abū Dāwūd, at-Tirmidhī; Ibn Taymiyyah, Majmū' al-Fatāwā)
+ */
+
 export const contentEn = `# 🕌 Sects in Islam — Introduction and Methodology
 
-> **"The people used to ask the Messenger of Allah ﷺ about the good, and I used to ask him about evil fearing it would reach me."**
-> — **Hudhayfah ibn al-Yaman رضي الله عنه** [Al-Bukhari and Muslim]
+> People ask the Messenger of Allah ﷺ about the good. One Companion asks him about the evil: Ḥudhayfah ibn al-Yamān, *"for fear that it might overtake me."* That day he hears the announcement of what you are about to study in this course.
 
 ---
 
-## 📖 Introduction
-
-The study of Islamic sects is a **fundamental science** for every student of religious knowledge. Its purpose is not to divide or excommunicate, but to **protect the creed**, **distinguish truth from falsehood**, and **understand the intellectual history of Islam**.
-
-This series will guide you through the major sects that emerged in Islamic history, their origins, beliefs, and the response of Ahl as-Sunnah wal-Jama'ah.
-
-<!-- TIMELINE:islamic-sects -->
-
----
-
-## 📜 Part 1: Why Study Sects?
-
-### The Hadith of Division
-
-| Source | Text |
-|--------|------|
-| **Abu Hurayrah رضي الله عنه** | The Messenger of Allah ﷺ said: "The Jews divided into **71 groups**, the Christians divided into **72 groups**, and my nation will divide into **73 groups**." |
-| **Reference** | Abu Dawud 4596, At-Tirmidhi 2640 — Hadith hasan |
-| **Addition by At-Tirmidhi** | "All of them in the Fire except one: what I and my companions are upon." |
-
-<div class="quote-box">
-
-**"The bonds of Islam will be undone one by one. Each time a bond is undone, people will cling to the one after it."**
-
-— **'Umar ibn al-Khattab رضي الله عنه**
-
-</div>
-
-### Reasons to Study Sects
-
-| Reason | Explanation |
-|--------|-------------|
-| **🛡️ Protection** | Know evil to guard against it |
-| **⚖️ Justice** | Distinguish between legitimate disagreement and deviation |
-| **📚 History** | Understand the intellectual evolution of the Ummah |
-| **🎯 Clarity** | Know why you believe what you believe |
-| **💬 Dialogue** | Respond to doubts with knowledge |
-
----
-
-## 📖 Part 2: Fundamental Definitions
-
-### What is a Sect (Firqah)?
-
-| Aspect | Definition |
-|--------|------------|
-| **Linguistically** | From *faraqa* (فَرَقَ) = to separate, divide |
-| **Technically** | A group that contradicted Ahl as-Sunnah in one or more **fundamentals** of the religion |
-| **Distinction** | Different from mere jurisprudential disagreement |
-
-### The Criterion for Distinction
-
-<!-- DIAGRAM:firaq-types-khilaf -->
+## 🌫️ "Good, But With Some Smoke"
 
 <div class="scene-box">
 
-**📜 SCENE: Understanding the Difference — Study Circle, Madinah**
+**🌫️ ḤUDHAYFAH'S QUESTIONS**
 
-*Two students discuss after class.*
+*Ḥudhayfah relates: "People used to ask the Messenger of Allah ﷺ about the good, and I used to ask him about the evil, for fear that it might overtake me. I said: O Messenger of Allah, we were in ignorance and evil, then Allah brought us this good; will there be evil after this good? — Yes. — And after that evil, will there be good? — Yes, but there will be some smoke in it. — What is its smoke?"*
 
-**First student**: "My sheikh raises his hands in prayer, yours doesn't. Are we from different sects?"
+> **« قَوْمٌ يَهْدُونَ بِغَيْرِ هَدْىٍ، تَعْرِفُ مِنْهُمْ وَتُنْكِرُ »**
+> *"People who guide without following my guidance: you will approve of some of what they do and disapprove of some."*
+> — Al-Bukhari (7084), Muslim (1847)
 
-**Second student**: "No! This is a disagreement in branches. Both opinions have evidence. We're on the same creed."
+*"And after that good, will there be evil? — Yes: callers at the gates of Hell; whoever answers them, they throw him into it. — Describe them to us. — They are of our own skin and speak our tongues. — What do you command me if that reaches me?"*
 
-**First student**: "But what if someone denied that the Quran is Allah's speech?"
+> **« تَلْزَمُ جَمَاعَةَ الْمُسْلِمِينَ وَإِمَامَهُمْ »**
+> *"Hold to the community of the Muslims and their imam."*
+> — Al-Bukhari (7084)
 
-**Second student**: "That's a fundamental. Everything changes."
+*"And if they have neither community nor imam? — Then keep away from all those sects, even if you have to bite on the root of a tree, until death comes to you while you are like that."*
 
 </div>
 
+> 🎯 **Lesson:** Ḥudhayfah did not study evil out of curiosity, but to protect himself from it. That is the spirit of this course.
+
 ---
 
-## ⚠️ Part 3: Causes of the Emergence of Sects
+## 📜 The Division Foretold
 
-### Internal Causes
+The Qur'an commands unity and warns against division:
 
-| Cause | Description | Example |
-|-------|-------------|---------|
-| **Extremism (ghuluw)** | Excess in religion | The Khawarij who excommunicated sinners |
-| **Negligence (jafa')** | Laxity and carelessness | The Murji'ah who minimized sins |
-| **Following desires** | Prioritizing opinion over revelation | The Mu'tazilah and the priority of reason |
-| **Fanaticism** | Blind following of ancestors or personalities | Excess regarding 'Ali among the Shi'a |
+> **﴿ وَاعْتَصِمُوا بِحَبْلِ اللَّهِ جَمِيعًا وَلَا تَفَرَّقُوا ﴾**
+> *"And hold firmly to the rope of Allah all together and do not become divided."* [Al 'Imran : 103]
 
-### External Causes
+> **﴿ وَلَا تَكُونُوا كَالَّذِينَ تَفَرَّقُوا وَاخْتَلَفُوا مِنْ بَعْدِ مَا جَاءَهُمُ الْبَيِّنَاتُ ۚ وَأُولَٰئِكَ لَهُمْ عَذَابٌ عَظِيمٌ ﴾**
+> *"And do not be like the ones who became divided and differed after the clear proofs had come to them. And those will have a great punishment."* [Al 'Imran : 105]
 
-| Cause | Description | Historical Example |
-|-------|-------------|-------------------|
-| **Foreign philosophies** | Infiltration of Greek and Persian ideas | Influence on Jahmiyyah and Mu'tazilah |
-| **Jewish infiltration** | Planted agents | 'Abdullah ibn Saba' and the origin of Shi'ism |
-| **Political turmoil** | Power struggles | The fitnah after 'Uthman's assassination |
+Yet the Prophet ﷺ foretold that division would come:
+
+> **« افْتَرَقَتِ الْيَهُودُ عَلَى إِحْدَى أَوْ ثِنْتَيْنِ وَسَبْعِينَ فِرْقَةً وَتَفَرَّقَتِ النَّصَارَى عَلَى إِحْدَى أَوْ ثِنْتَيْنِ وَسَبْعِينَ فِرْقَةً وَتَفْتَرِقُ أُمَّتِي عَلَى ثَلاَثٍ وَسَبْعِينَ فِرْقَةً »**
+> *"The Jews split into seventy-one or seventy-two sects, the Christians split into seventy-one or seventy-two sects, and my nation will split into seventy-three sects."*
+> — Abu Dawud (4596), At-Tirmidhi (2640)
+
+Mu'āwiyah reports the continuation, spoken by the Prophet ﷺ standing among his Companions:
+
+> **« ثِنْتَانِ وَسَبْعُونَ فِي النَّارِ وَوَاحِدَةٌ فِي الْجَنَّةِ وَهِيَ الْجَمَاعَةُ »**
+> *"Seventy-two will be in the Fire and one in Paradise: it is the Jamā'ah."*
+> — Abu Dawud (4597)
+
+It is the same word as in the answer given to Ḥudhayfah: **the Jamā'ah**, the community of the Muslims gathered on the way of the Prophet ﷺ.
+
+---
+
+## 🧭 The Remedy Left by the Prophet ﷺ
 
 <div class="scene-box">
 
-**📜 SCENE: 'Abdullah ibn Saba' — The Seed of Fitnah (~35 AH)**
+**🧭 A FAREWELL EXHORTATION**
 
-*A man from Yemen, a Jew who recently professed Islam, travels from city to city.*
+*Al-'Irbāḍ ibn Sāriyah relates: one day, after leading the prayer, the Messenger of Allah ﷺ turned to them and gave them an exhortation so moving that eyes wept and hearts trembled. Someone said: "O Messenger of Allah, it is as if this were a farewell exhortation: what do you enjoin upon us?" He said:*
 
-**Ibn Saba'** *(in Basra, then Kufa, then Egypt)*: "How can 'Isa return but not Muhammad ﷺ? 'Ali was the designated successor! Abu Bakr and 'Umar usurped his right!"
-
-*His ideas poisoned weak minds and sowed division.*
-
-**'Ali رضي الله عنه** *(when he heard of him)*: "What do you have to do with this, wretch?!"
-
-*He wanted to punish him but some people interceded. Ibn Saba' was exiled to al-Mada'in.*
+> **« فَإِنَّهُ مَنْ يَعِشْ مِنْكُمْ بَعْدِي فَسَيَرَى اخْتِلاَفًا كَثِيرًا فَعَلَيْكُمْ بِسُنَّتِي وَسُنَّةِ الْخُلَفَاءِ الْمَهْدِيِّينَ الرَّاشِدِينَ تَمَسَّكُوا بِهَا وَعَضُّوا عَلَيْهَا بِالنَّوَاجِذِ وَإِيَّاكُمْ وَمُحْدَثَاتِ الأُمُورِ فَإِنَّ كُلَّ مُحْدَثَةٍ بِدْعَةٌ وَكُلَّ بِدْعَةٍ ضَلاَلَةٌ »**
+> *"Whoever of you lives after me will see much disagreement. So hold to my Sunnah and the Sunnah of the rightly guided caliphs: cling to it and bite on it with your molars. And beware of newly invented matters, for every newly invented matter is an innovation, and every innovation is misguidance."*
+> — Abu Dawud (4607), At-Tirmidhi (2676)
 
 </div>
 
----
+> **﴿ وَأَنَّ هَٰذَا صِرَاطِي مُسْتَقِيمًا فَاتَّبِعُوهُ ۖ وَلَا تَتَّبِعُوا السُّبُلَ فَتَفَرَّقَ بِكُمْ عَنْ سَبِيلِهِ ﴾**
+> *"And, [moreover], this is My path, which is straight, so follow it; and do not follow [other] ways, for you will be separated from His way."* [Al-An'am : 153]
 
-## 📊 Part 4: Classification of Major Sects
+And the truth will never disappear:
 
-### Overview
-
-| Category | Sects | Central Issue |
-|----------|-------|---------------|
-| **Theology (Attributes)** | Jahmiyyah, Mu'tazilah, Asha'irah, Maturidiyyah | Names and Attributes of Allah |
-| **Predestination (Qadar)** | Qadariyyah, Jabriyyah | Divine decree and free will |
-| **Faith (Iman)** | Murji'ah, Khawarij | Definition of faith and status of sinners |
-| **Leadership (Imamate)** | Shi'a (and its branches), Ibadiyyah | Succession after the Prophet ﷺ |
-| **Sufism** | Sufi orders | Spirituality and its excesses |
-
-### Chronological Timeline
-
-<!-- DIAGRAM:firaq-timeline -->
+> **« لاَ تَزَالُ طَائِفَةٌ مِنْ أُمَّتِي ظَاهِرِينَ عَلَى الْحَقِّ لاَ يَضُرُّهُمْ مَنْ خَذَلَهُمْ حَتَّى يَأْتِيَ أَمْرُ اللَّهِ وَهُمْ كَذَلِكَ »**
+> *"A group of my nation will not cease to hold to the truth; those who forsake them will not harm them, until the command of Allah comes while they are like that."*
+> — Muslim (1920)
 
 ---
 
-## ⚖️ Part 5: The Methodology of Ahl as-Sunnah
-
-### Fundamental Principles
-
-| Principle | Application |
-|-----------|-------------|
-| **Justice and fairness** | Acknowledge truth even from opponents, reject falsehood even from affiliates |
-| **Distinguish statement from speaker** | A statement may be kufr without its speaker being kafir |
-| **Refute with evidence** | Arguments from Quran, Sunnah, and reason |
-| **Respect levels of disagreement** | No breaking ties over branch issues |
-
-### The Golden Rule
-
-<div class="quote-box">
-
-**"We declare statements disbelief without declaring individuals disbelievers, until the proof is established and obstacles are removed."**
-
-— **Shaykh al-Islam Ibn Taymiyyah**
-
-</div>
-
-### Conditions for Judging an Individual
-
-| Condition | Detail |
-|-----------|--------|
-| 1. **Knowledge** | They must know their statement contradicts the Shari'ah |
-| 2. **Intent** | They must intend the contradiction deliberately |
-| 3. **Absence of Obstacles** | Ignorance, Erroneous interpretation (ta'wil), Coercion (ikrah), Unintentional error |
-
----
-
-## 🎯 Part 6: Goals of This Series
-
-### What You Will Learn
-
-| Lesson | Topic | Content |
-|--------|-------|---------|
-| **002** | The Khawarij | Origin, characteristics, refutation |
-| **003** | The Murji'ah | Irja' and the definition of faith |
-| **004** | Qadariyyah & Jabriyyah | Predestination between two extremes |
-| **005** | Jahmiyyah & Mu'tazilah | Denial of attributes |
-| **006** | Asha'irah & Maturidiyyah | Kalam and its history |
-| **007** | The Shi'a | Branches and beliefs |
-| **008** | Sufism | Between legitimate asceticism and deviation |
-| **009** | Contemporary sects | Qadianiyyah and Baha'ism |
-| **010** | Methodology of refutation | How to refute with wisdom |
-
----
-
-## 📖 Stories from the Salaf: Hudhayfah ibn al-Yaman — The Keeper of the Secret
-
-**Hudhayfah ibn al-Yaman رضي الله عنه** was unique among the Companions: the Prophet ﷺ entrusted him with **the names of the hypocrites**. 'Umar رضي الله عنه would ask him: Am I among them?!
+## 🔍 Where Does Misguidance Come From?
 
 <div class="scene-box">
 
-**📜 SCENE: Hudhayfah's Question — Madinah, Prophetic Era**
+**🔍 "THOSE ARE THE ONES ALLAH HAS NAMED"**
 
-*Hudhayfah approaches the Prophet ﷺ with a question no one else dared to ask.*
+*'Ā'ishah relates that the Messenger of Allah ﷺ recited this verse:*
 
-**Hudhayfah**: "O Messenger of Allah, we were in ignorance and evil, then Allah brought us this good. Will there be evil after this good?"
+> **﴿ هُوَ الَّذِي أَنْزَلَ عَلَيْكَ الْكِتَابَ مِنْهُ آيَاتٌ مُحْكَمَاتٌ هُنَّ أُمُّ الْكِتَابِ وَأُخَرُ مُتَشَابِهَاتٌ ﴾**
+> *"It is He who has sent down to you, [O Muhammad], the Book; in it are verses [that are] precise - they are the foundation of the Book - and others unspecific."* [Al 'Imran : 7]
 
-**The Prophet ﷺ**: "Yes."
+*to the end of the verse, then he said:*
 
-**Hudhayfah**: "And will there be good after that evil?"
-
-**The Prophet ﷺ**: "Yes, but with smoke (dukhan)."
-
-**Hudhayfah**: "What is its smoke?"
-
-**The Prophet ﷺ**: "People who guide by other than my guidance. You will recognize some and disapprove of others."
-
-**Hudhayfah**: "And will there be evil after that good?"
-
-**The Prophet ﷺ**: "Yes. Callers at the gates of Hell. Whoever answers them, they will throw him into it."
-
-**Hudhayfah** *(worried)*: "Describe them to me, O Messenger of Allah!"
-
-**The Prophet ﷺ**: "They are from our skin and speak our tongue."
-
-*[Al-Bukhari 7084, Muslim 1847]*
+> **« فَإِذَا رَأَيْتَ الَّذِينَ يَتَّبِعُونَ مَا تَشَابَهَ مِنْهُ، فَأُولَئِكَ الَّذِينَ سَمَّى اللَّهُ، فَاحْذَرُوهُمْ »**
+> *"When you see those who follow what is unspecific in it, they are the ones Allah has named: so beware of them."*
+> — Al-Bukhari (4547)
 
 </div>
 
-### Lessons Learned
-
-| Lesson | Application |
-|--------|-------------|
-| **Knowing evil** | To guard against it, not to boast |
-| **Anticipating trials** | The Prophet ﷺ foretold the divisions |
-| **Linguistic caution** | The misguiders "speak our tongue" |
-| **Asking the right questions** | Seeking beneficial knowledge |
+Every group in this course took an isolated text and left aside the clear texts that explain it. Ḥudhayfah heard their description: they **"guide without following my guidance."** Protection lies in reading the texts together, as the Companions understood them.
 
 ---
 
-## 🎯 Contemporary Practical Cases
+## ⚖️ Permitted Disagreement and Division
 
-### Case 1: The Excessive Classifier
+The Companions themselves disagreed, without dividing:
 
 <div class="scene-box">
 
-**📜 SCENE: The Young Preacher — Local Mosque, Today**
+**⚖️ THE AFTERNOON PRAYER ON THE WAY**
 
-*A young man returns from a study trip. He begins classifying everyone he meets.*
+*On returning from the Battle of the Trench, the Prophet ﷺ told them: "Let no one pray the afternoon prayer ('aṣr) except at Banū Qurayẓah." The time of prayer overtook them on the way. Some said: "We will not pray until we get there." Others said: "We will pray; that is not what he wanted from us."*
 
-**Young man**: "This imam is Ash'ari! That sheikh is Sufi! This one is Murji'i! Don't take from them!"
-
-**Wise elder**: "Have you verified each accusation? Do you know their exact statements? Or are you repeating what you heard?"
-
-**Young man** *(embarrassed)*: "But everyone says..."
-
-**Elder**: "'Everyone' is not evidence. Justice is obligatory even toward those you consider opponents."
+> **« فَذُكِرَ لِلنَّبِيِّ صلى الله عليه وسلم فَلَمْ يُعَنِّفْ وَاحِدًا مِنْهُمْ »**
+> *"This was mentioned to the Prophet ﷺ, and he did not rebuke either of them."*
+> — Al-Bukhari (946)
 
 </div>
 
-**Verdict**: ❌ This is **not** the methodology of Ahl as-Sunnah. Justice, verification, and distinguishing between statements and speakers is obligatory.
+The groups studied here differed on other questions: faith and the status of the sinner, destiny, the names and attributes of Allah, the Companions, the imamate. Ibn Taymiyyah notes that the first of these major questions of principle was that of the **divine threat** against the sinner (*al-wa'īd*), the one that separated the Khawārij and the Murji'ah (*Majmū' al-Fatāwā*, vol. 3 p. 230).
 
 ---
 
-### Case 2: Refusing to Learn
+## 🧑‍⚖️ Judging the Statement, Not Hastily Condemning the Person
 
-**Situation**: A Muslim says: *"Why study sects? What matters is that we're Muslims!"*
+Ibn Taymiyyah, who fought these doctrines all his life, writes:
 
-| Argument | Response |
-|----------|----------|
-| "No need for classifications" | 'Umar رضي الله عنه: "The bonds of Islam will be undone..." |
-| "This divides" | No, it protects and clarifies |
-| "I'm Muslim, that's enough" | The Prophet ﷺ foretold 73 groups |
+> *"Everyone who has sat with me knows this of me: I am among those who most strongly forbid that a specific person be accused of disbelief, sinfulness or disobedience, unless it is known that the proof brought by the Messenger has been established against him, the proof which whoever contradicts is sometimes a disbeliever, sometimes sinful and sometimes disobedient."*
+> — Ibn Taymiyyah, *Majmū' al-Fatāwā*, vol. 3 p. 229
 
-**Verdict**: ❌ Deliberate ignorance is dangerous. Knowledge is protection.
+He adds that a statement of the Salaf such as "whoever says this is a disbeliever" is true, but that one must **distinguish the general ruling from the ruling on a specific person** (vol. 3 p. 230). For a man may be new to Islam, may have grown up in a remote desert, may not have heard the texts, may have heard them without their being established for him, or may have interpreted them wrongly (vol. 3 p. 231). And he would always mention this hadith:
 
----
+<div class="scene-box">
 
-### Case 3: Confusing Branches and Fundamentals
+**🔥 "WHAT MADE YOU DO THAT?"**
 
-**Situation**: *"Disagreement on raising hands = disagreement on Allah's attributes!"*
+*The Prophet ﷺ related: a man had been excessive against himself. When death approached, he said to his sons:*
 
-| Type | Example | Consequence |
-|------|---------|-------------|
-| **Branch (furu')** | Raising hands | ✅ Tolerance, no breaking ties |
-| **Fundamental (usul)** | Allah's attributes | ❌ Methodological separation |
+> **« إِذَا أَنَا مُتُّ فَأَحْرِقُونِي ثُمَّ اطْحَنُونِي ثُمَّ ذَرُّونِي فِي الرِّيحِ، فَوَاللَّهِ لَئِنْ قَدَرَ عَلَىَّ رَبِّي لَيُعَذِّبَنِّي عَذَابًا مَا عَذَّبَهُ أَحَدًا »**
+> *"When I die, burn me, then grind me, then scatter me in the wind; for by Allah, if my Lord gets hold of me, He will punish me with a punishment He has inflicted on no one."*
+> — Al-Bukhari (3481), Muslim (2756)
 
-**Verdict**: ❌ Confusing the two is a grave error leading to either laxity or excess.
-
----
-
-### Case 4: Rejecting All Knowledge from Opponents
-
-**Situation**: *"I won't read any book by an Ash'ari scholar!"*
-
-<div class="quote-box">
-
-**"Ibn Hajar and an-Nawawi are Ash'ari in some issues, yet their services to the Sunnah are immense. We take the truth and reject the error."**
-
-— **Principle of Ahl as-Sunnah**
+*They did so. Allah commanded the earth to gather what it held of him, and there he stood. "What made you do what you did?" — "Fear of You, O Lord." And He forgave him.*
 
 </div>
 
-**Verdict**: ❌ Fairness requires distinguishing between persons and their statements. We benefit from what's correct and clarify the errors.
+> 🎯 **Lesson:** this man doubted Allah's power to resurrect him, which is disbelief, but he was ignorant and feared his Lord: Allah forgave him. Ibn Taymiyyah concludes that the one who interprets while sincerely seeking to follow the Messenger is even more deserving of forgiveness (*Majmū' al-Fatāwā*, vol. 3 p. 231). The opposite warning is just as clear:
+
+> **« أَيُّمَا رَجُلٍ قَالَ لأَخِيهِ يَا كَافِرُ. فَقَدْ بَاءَ بِهَا أَحَدُهُمَا »**
+> *"Whoever says to his brother 'O disbeliever!', one of the two deserves it."*
+> — Al-Bukhari (6104)
 
 ---
 
-## 💡 Pause for Reflection
+## 🗺️ The Plan of This Course
 
-### Personal Questions
+| Lesson | Subject | Central question |
+|:--|:--|:--|
+| **002** | The Khawārij | Is the sinner a disbeliever? |
+| **003** | The Murji'ah | Are deeds part of faith? |
+| **004** | Qadariyyah and Jabriyyah | Destiny and man's will |
+| **005** | Jahmiyyah and Mu'tazilah | Allah's attributes and His Speech |
+| **006** | Ash'ariyyah and Māturīdiyyah | Kalām and the attributes |
+| **007** | The Shi'ah | The Companions and the imamate |
+| **008** | Sufism | Asceticism and its excesses |
+| **009** | Qadianism and Baha'ism | The finality of prophethood |
+| **010** | The method of refutation | Answering with knowledge and justice |
+| **011** | Contemporary atheism | The existence of Allah |
 
-| Question | Reflection |
-|----------|------------|
-| Do you truly know what you believe? | Or did you inherit your creed without understanding? |
-| Can you explain the difference between Ahl as-Sunnah and others? | With evidence and arguments? |
-| Are you just toward those you consider opponents? | Or do you rely on hearsay? |
-
-### Pitfalls to Avoid
-
-| Pitfall | Description |
-|---------|-------------|
-| ❌ **Arrogance** | Feeling superior |
-| ❌ **Injustice** | Accusing without proof |
-| ❌ **Excess** | Excommunicating wrongly |
-| ❌ **Laxity** | Accepting everything |
-| ✅ **Balance** | Justice with firmness |
+Each group is described from the Qur'an, the authentic hadiths and the works that recorded the doctrines, with volume and page.
 
 ---
 
-## 📊 Lesson Summary
+## 🤲 Supplication
 
-| Concept | Definition |
-|---------|------------|
-| **Firqah** | A group that deviated from a fundamental of Ahl as-Sunnah |
-| **Hadith of 73 groups** | Prophetic foretelling of division |
-| **Internal causes** | Extremism, negligence, desires, fanaticism |
-| **External causes** | Foreign philosophies, infiltration, politics |
-| **Sunnah methodology** | Justice, distinguishing statement from speaker, evidence |
+The Prophet ﷺ would open his night prayer with this supplication, reported by 'Ā'ishah:
+
+> **« اللَّهُمَّ رَبَّ جِبْرَائِيلَ وَمِيكَائِيلَ وَإِسْرَافِيلَ فَاطِرَ السَّمَوَاتِ وَالأَرْضِ عَالِمَ الْغَيْبِ وَالشَّهَادَةِ أَنْتَ تَحْكُمُ بَيْنَ عِبَادِكَ فِيمَا كَانُوا فِيهِ يَخْتَلِفُونَ اهْدِنِي لِمَا اخْتُلِفَ فِيهِ مِنَ الْحَقِّ بِإِذْنِكَ إِنَّكَ تَهْدِي مَنْ تَشَاءُ إِلَى صِرَاطٍ مُسْتَقِيمٍ »**
+> *"O Allah, Lord of Gabriel, Michael and Isrāfīl, Originator of the heavens and the earth, Knower of the unseen and the seen, You judge between Your servants in that wherein they used to differ: guide me, by Your permission, to the truth over which they differed. Indeed You guide whom You will to a straight path."*
+> — Muslim (770)
 
 ---
 
-## 🎯 Conclusion
+## 🗺️ Mind Map: Lesson Summary
 
-<div class="quote-box">
+| 🎯 Point | 📋 What to remember | 📝 Proof |
+|:---|:---|:---|
+| **🌫️ THE ANNOUNCEMENT** | Misguided callers "of our own skin" | Al-Bukhari 7084, Muslim 1847 |
+| **📜 THE DIVISION** | Seventy-three sects, one in Paradise: the Jamā'ah | Abu Dawud 4596, 4597 |
+| **🧭 THE REMEDY** | The Sunnah and that of the rightly guided caliphs | Abu Dawud 4607, Al-An'am 153 |
+| **🔍 THE CAUSE** | Following the unspecific and leaving the clear | Al 'Imran 7, Al-Bukhari 4547 |
+| **⚖️ DISAGREEMENT** | The Companions disagreed without dividing | Al-Bukhari 946 |
+| **🧑‍⚖️ JUSTICE** | Judge the statement, verify before judging the person | Majmū' al-Fatāwā vol. 3 p. 229-231, Al-Bukhari 3481, 6104 |
 
-**"The study of sects is not for sectarianism or excommunication, but to distinguish truth from falsehood, and to preserve the purity of the creed."**
-
-</div>
-
-### Key Takeaways
-
-- ✅ **Know evil** to protect yourself from it
-- ✅ **Distinguish** between branches and fundamentals
-- ✅ **Justice** even toward opponents
-- ✅ **Evidence** before judgments
-- ✅ **Humility** in learning
-
----
-
-**Ready to discover the sects one by one? Next lesson: The Khawarij — the first to divide the Ummah.**
-
-والله الموفق والهادي إلى سواء السبيل
-
----
-
-*My Lord, increase me in knowledge*`;
+> 💡 **Where do these words come from?** Ibn Taymiyyah's words were read in *Majmū' al-Fatāwā* (compiled by Ibn Qāsim, King Fahd Complex ed., Medina, 1425/2004), vol. 3 p. 229-231. To go further, study these sources with a teacher: draw close to the scholars and trusted teachers of your town, and put your questions to them. ﴿ So ask the people of the message if you do not know ﴾ [An-Nahl : 43]
+`;

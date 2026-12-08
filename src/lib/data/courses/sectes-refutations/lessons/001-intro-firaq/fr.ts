@@ -1,354 +1,204 @@
+/**
+ * Courants et réfutations - Leçon 001 : Introduction et méthode
+ * Contenu en Français — version vérifiée (Coran ; al-Bukhārī, Muslim, Abū Dāwūd, at-Tirmidhī ; Ibn Taymiyya, Majmū' al-Fatāwā)
+ */
+
 export const contentFr = `# 🕌 Les Sectes en Islam — Introduction et Méthodologie
 
-> **« Les gens interrogeaient le Messager d'Allah ﷺ sur le bien, et moi je l'interrogeais sur le mal de peur qu'il ne m'atteigne. »**
-> — **Hudhayfah ibn al-Yaman رضي الله عنه** [Al-Bukhari et Muslim]
+> Les gens interrogent le Messager d'Allah ﷺ sur le bien. Un Compagnon, lui, l'interroge sur le mal : Ḥudhayfa ibn al-Yamān, *« de peur qu'il ne m'atteigne »*. Ce jour-là, il entend l'annonce de ce que tu vas étudier dans ce cours.
 
 ---
 
-## 📖 Introduction
-
-L'étude des sectes islamiques est une **science fondamentale** pour tout étudiant en sciences religieuses. Elle n'est pas faite pour diviser ou excommunier, mais pour **protéger la croyance**, **distinguer le vrai du faux**, et **comprendre l'histoire intellectuelle de l'Islam**.
-
-Cette série vous guidera à travers les principales sectes qui ont émergé dans l'histoire islamique, leurs origines, leurs croyances, et la réponse d'Ahl as-Sunnah wal-Jama'ah.
-
-<!-- TIMELINE:sectes-islamiques -->
-
----
-
-## 📜 Partie 1 : Pourquoi Étudier les Sectes ?
-
-### Le Hadith de la Division
-
-| Source | Texte |
-|--------|-------|
-| **Abu Hurayrah رضي الله عنه** | Le Messager d'Allah ﷺ a dit : « Les Juifs se sont divisés en **71 groupes**, les Chrétiens se sont divisés en **72 groupes**, et ma communauté se divisera en **73 groupes**. » |
-| **Référence** | Abu Dawud 4596, At-Tirmidhi 2640 — Hadith hasan |
-| **Ajout d'At-Tirmidhi** | « Toutes au Feu sauf une : celle qui suit ce sur quoi je suis, moi et mes Compagnons. » |
-
-<div class="quote-box">
-
-**« Les liens de l'Islam se déferont un par un, lorsque naîtront dans l'Islam des gens qui ne connaissent pas la jahiliyyah. »**
-
-— **'Umar ibn al-Khattab رضي الله عنه**
-
-</div>
-
-### Les Raisons d'Étudier les Sectes
-
-| Raison | Explication |
-|--------|-------------|
-| **🛡️ Protection** | Connaître le mal pour s'en prémunir |
-| **⚖️ Justice** | Distinguer entre divergence légitime et déviation |
-| **📚 Histoire** | Comprendre l'évolution intellectuelle de la Oumma |
-| **🎯 Clarté** | Savoir pourquoi on croit ce qu'on croit |
-| **💬 Dialogue** | Répondre aux ambiguïtés avec science |
-
----
-
-## 📖 Partie 2 : Définitions Fondamentales
-
-### Qu'est-ce qu'une Secte (Firqah) ?
-
-| Aspect | Définition |
-|--------|------------|
-| **Étymologie** | Du verbe *faraqa* (فَرَقَ) = séparer, diviser |
-| **Terminologie** | Groupe qui a contredit Ahl as-Sunnah dans un ou plusieurs **fondements** de la religion |
-| **Distinction** | Différente de la simple divergence jurisprudentielle |
-
-### Le Critère de Distinction
-
-<!-- DIAGRAM:firaq-types-khilaf -->
+## 🌫️ « Du Bien, Mais Avec de la Fumée »
 
 <div class="scene-box">
 
-**📜 SCÈNE : Comprendre la Différence — Cercle de Science, Médine**
+**🌫️ LES QUESTIONS DE ḤUDHAYFA**
 
-*Deux étudiants discutent après le cours.*
+*Ḥudhayfa raconte : « Les gens interrogeaient le Messager d'Allah ﷺ sur le bien, et moi je l'interrogeais sur le mal, de peur qu'il ne m'atteigne. Je dis : Ô Messager d'Allah, nous étions dans l'ignorance et le mal, puis Allah nous a apporté ce bien ; y aura-t-il du mal après ce bien ? — Oui. — Et après ce mal, y aura-t-il du bien ? — Oui, mais il s'y mêlera une fumée. — Quelle est cette fumée ? »*
 
-**Premier étudiant** : « Mon sheikh lève les mains dans la prière, le tien ne les lève pas. Sommes-nous de sectes différentes ? »
+> **« قَوْمٌ يَهْدُونَ بِغَيْرِ هَدْىٍ، تَعْرِفُ مِنْهُمْ وَتُنْكِرُ »**
+> *« Des gens qui guident sans suivre ma guidance : tu approuves chez eux certaines choses et tu en désapprouves d'autres. »*
+> — Al-Bukhari (7084), Muslim (1847)
 
-**Deuxième étudiant** : « Non ! C'est une divergence dans les branches. Les deux positions ont des preuves. Nous restons sur la même 'aqidah. »
+*« Et après ce bien, y aura-t-il du mal ? — Oui : des prêcheurs aux portes de l'Enfer ; quiconque leur répond, ils l'y jettent. — Décris-les-nous. — Ils sont de notre peau et parlent nos langues. — Que m'ordonnes-tu si cela m'atteint ? »*
 
-**Premier étudiant** : « Mais si quelqu'un niait que le Coran est la parole d'Allah ? »
+> **« تَلْزَمُ جَمَاعَةَ الْمُسْلِمِينَ وَإِمَامَهُمْ »**
+> *« Tu restes attaché à la communauté des musulmans et à leur imam. »*
+> — Al-Bukhari (7084)
 
-**Deuxième étudiant** : « Là, c'est un fondement. Cela change tout. »
+*« Et s'ils n'ont ni communauté ni imam ? — Alors écarte-toi de tous ces groupes, dusses-tu mordre la racine d'un arbre, jusqu'à ce que la mort te trouve ainsi. »*
 
 </div>
 
+> 🎯 **Leçon :** Ḥudhayfa n'étudiait pas le mal par curiosité, mais pour s'en protéger. C'est l'esprit de ce cours.
+
 ---
 
-## ⚠️ Partie 3 : Les Causes de l'Apparition des Sectes
+## 📜 La Division Annoncée
 
-### Causes Internes
+Le Coran ordonne l'union et met en garde contre la division :
 
-| Cause | Description | Exemple |
-|-------|-------------|---------|
-| **L'excès (ghuluw)** | Extrémisme dans la religion | Les Khawarij qui excommunièrent les pécheurs |
-| **Le relâchement (jafa')** | Laxisme et négligence | Les Murji'ah qui minimisèrent les péchés |
-| **Le suivi des passions** | Privilégier l'opinion sur la révélation | Les Mu'tazilah et la priorité de la raison |
-| **Le fanatisme** | Pour les ancêtres ou les personnalités | L'excès concernant 'Ali chez les Shi'a |
+> **﴿ وَاعْتَصِمُوا بِحَبْلِ اللَّهِ جَمِيعًا وَلَا تَفَرَّقُوا ﴾**
+> *« Et cramponnez-vous tous ensemble au “Habl” (câble) d'Allah et ne soyez pas divisés »* [Al 'Imran : 103]
 
-### Causes Externes
+> **﴿ وَلَا تَكُونُوا كَالَّذِينَ تَفَرَّقُوا وَاخْتَلَفُوا مِنْ بَعْدِ مَا جَاءَهُمُ الْبَيِّنَاتُ ۚ وَأُولَٰئِكَ لَهُمْ عَذَابٌ عَظِيمٌ ﴾**
+> *« Et ne soyez pas comme ceux qui se sont divisés et se sont mis à disputer, après que les preuves leur furent venues, et ceux-là auront un énorme châtiment. »* [Al 'Imran : 105]
 
-| Cause | Description | Exemple Historique |
-|-------|-------------|-------------------|
-| **Philosophies étrangères** | Infiltration des idées grecques et perses | Influence sur les Jahmiyyah et Mu'tazilah |
-| **Infiltration juive** | Agents provocateurs | 'Abdullah ibn Saba' et l'origine du Chi'isme |
-| **Troubles politiques** | Conflits de pouvoir | La fitna après le meurtre de 'Uthman |
+Le Prophète ﷺ a pourtant annoncé que la division viendrait :
+
+> **« افْتَرَقَتِ الْيَهُودُ عَلَى إِحْدَى أَوْ ثِنْتَيْنِ وَسَبْعِينَ فِرْقَةً وَتَفَرَّقَتِ النَّصَارَى عَلَى إِحْدَى أَوْ ثِنْتَيْنِ وَسَبْعِينَ فِرْقَةً وَتَفْتَرِقُ أُمَّتِي عَلَى ثَلاَثٍ وَسَبْعِينَ فِرْقَةً »**
+> *« Les Juifs se sont divisés en soixante et onze ou soixante-douze groupes, les Chrétiens en soixante et onze ou soixante-douze groupes, et ma communauté se divisera en soixante-treize groupes. »*
+> — Abu Dawud (4596), At-Tirmidhi (2640)
+
+Mu'āwiya rapporte la suite, prononcée par le Prophète ﷺ debout devant ses Compagnons :
+
+> **« ثِنْتَانِ وَسَبْعُونَ فِي النَّارِ وَوَاحِدَةٌ فِي الْجَنَّةِ وَهِيَ الْجَمَاعَةُ »**
+> *« Soixante-douze seront dans le Feu et une seule au Paradis : c'est la Jamā'a. »*
+> — Abu Dawud (4597)
+
+Le mot est le même que dans la réponse faite à Ḥudhayfa : **la Jamā'a**, la communauté des musulmans rassemblée sur la voie du Prophète ﷺ.
+
+---
+
+## 🧭 Le Remède Laissé par le Prophète ﷺ
 
 <div class="scene-box">
 
-**📜 SCÈNE : 'Abdullah ibn Saba' — La Graine de la Fitna (~35 H)**
+**🧭 UNE EXHORTATION D'ADIEU**
 
-*Un homme du Yémen, juif récemment converti, voyage de ville en ville.*
+*Al-'Irbāḍ ibn Sāriya raconte : un jour, après avoir dirigé la prière, le Messager d'Allah ﷺ se tourna vers eux et leur fit une exhortation si forte que les yeux pleurèrent et que les cœurs tremblèrent. Quelqu'un dit : « Ô Messager d'Allah, on dirait l'exhortation de quelqu'un qui fait ses adieux : que nous recommandes-tu ? » Il dit :*
 
-**Ibn Saba'** *(à Basra, puis Kufa, puis Égypte)* : « Comment 'Isa reviendra-t-il et pas Muhammad ﷺ ? 'Ali était le successeur désigné ! Abu Bakr et 'Umar ont usurpé son droit ! »
-
-*Ses idées empoisonnèrent les esprits faibles et semèrent la division.*
-
-**'Ali رضي الله عنه** *(quand il en fut informé)* : « Qu'as-tu à voir avec cela, malheureux ? »
-
-*Il voulut le punir mais des gens intercédèrent. Ibn Saba' fut exilé à al-Mada'in.*
+> **« فَإِنَّهُ مَنْ يَعِشْ مِنْكُمْ بَعْدِي فَسَيَرَى اخْتِلاَفًا كَثِيرًا فَعَلَيْكُمْ بِسُنَّتِي وَسُنَّةِ الْخُلَفَاءِ الْمَهْدِيِّينَ الرَّاشِدِينَ تَمَسَّكُوا بِهَا وَعَضُّوا عَلَيْهَا بِالنَّوَاجِذِ وَإِيَّاكُمْ وَمُحْدَثَاتِ الأُمُورِ فَإِنَّ كُلَّ مُحْدَثَةٍ بِدْعَةٌ وَكُلَّ بِدْعَةٍ ضَلاَلَةٌ »**
+> *« Celui d'entre vous qui vivra après moi verra beaucoup de divergences. Attachez-vous donc à ma Sunna et à la Sunna des califes bien guidés : tenez-vous-y et mordez-la de vos molaires. Et prenez garde aux choses nouvelles, car toute chose nouvelle est une innovation, et toute innovation est un égarement. »*
+> — Abu Dawud (4607), At-Tirmidhi (2676)
 
 </div>
 
----
+> **﴿ وَأَنَّ هَٰذَا صِرَاطِي مُسْتَقِيمًا فَاتَّبِعُوهُ ۖ وَلَا تَتَّبِعُوا السُّبُلَ فَتَفَرَّقَ بِكُمْ عَنْ سَبِيلِهِ ﴾**
+> *« Et voilà Mon chemin dans toute sa rectitude, suivez-le donc; et ne suivez pas les sentiers qui vous écartent de Sa voie. »* [Al-An'am : 153]
 
-## 📊 Partie 4 : Classification des Sectes Majeures
+Et la vérité ne disparaîtra jamais :
 
-### Vue d'Ensemble
-
-| Catégorie | Sectes | Question Centrale |
-|-----------|--------|-------------------|
-| **Théologie (Attributs)** | Jahmiyyah, Mu'tazilah, Asha'irah, Maturidiyyah | Les noms et attributs d'Allah |
-| **Le Destin (Qadar)** | Qadariyyah, Jabriyyah | Le décret divin et le libre arbitre |
-| **La Foi (Iman)** | Murji'ah, Khawarij | La définition de la foi et le statut du pécheur |
-| **L'Imamat** | Shi'a (et ses branches), Ibadiyyah | La succession du Prophète ﷺ |
-| **Le Soufisme** | Confréries soufies | La spiritualité et ses excès |
-
-### Chronologie d'Apparition
-
-<!-- DIAGRAM:firaq-timeline -->
+> **« لاَ تَزَالُ طَائِفَةٌ مِنْ أُمَّتِي ظَاهِرِينَ عَلَى الْحَقِّ لاَ يَضُرُّهُمْ مَنْ خَذَلَهُمْ حَتَّى يَأْتِيَ أَمْرُ اللَّهِ وَهُمْ كَذَلِكَ »**
+> *« Un groupe de ma communauté ne cessera d'être attaché à la vérité ; ceux qui les abandonnent ne leur nuiront pas, jusqu'à ce que vienne l'ordre d'Allah, et ils seront toujours ainsi. »*
+> — Muslim (1920)
 
 ---
 
-## ⚖️ Partie 5 : La Méthodologie d'Ahl as-Sunnah
-
-### Principes Fondamentaux
-
-| Principe | Application |
-|----------|-------------|
-| **Justice et équité** | Reconnaître le bien chez l'opposant, rejeter le mal même chez l'affilié |
-| **Distinction parole/personne** | La parole peut être kufr sans que son auteur soit kafir |
-| **Réfutation par la preuve** | Arguments du Coran, de la Sunnah et de la raison |
-| **Respect des niveaux** | Pas de rupture pour une divergence de branche |
-
-### La Règle d'Or
-
-<div class="quote-box">
-
-**« Nous excommunions les paroles sans excommunier les personnes, jusqu'à ce que les conditions soient remplies et les obstacles levés. »**
-
-— **Shaykh al-Islam Ibn Taymiyyah**
-
-</div>
-
-### Les Conditions pour Juger un Individu
-
-| Condition | Détail |
-|-----------|--------|
-| 1. **La Science** | Qu'il sache que sa parole contredit la Loi |
-| 2. **L'Intention** | Qu'il vise la contradiction volontairement |
-| 3. **L'Absence d'Obstacles** | Ignorance, Interprétation erronée (ta'wil), Contrainte (ikrah), Erreur non intentionnelle |
-
----
-
-## 🎯 Partie 6 : Objectifs de Cette Série
-
-### Ce que Vous Apprendrez
-
-| Leçon | Sujet | Contenu |
-|-------|-------|---------|
-| **002** | Les Khawarij | Origine, caractéristiques, réfutation |
-| **003** | Les Murji'ah | L'Irja' et la définition de la foi |
-| **004** | Qadariyyah & Jabriyyah | Le destin entre deux extrêmes |
-| **005** | Jahmiyyah & Mu'tazilah | La négation des attributs |
-| **006** | Asha'irah & Maturidiyyah | Le kalam et son histoire |
-| **007** | Les Shi'a | Branches et croyances |
-| **008** | Le Soufisme | Entre ascétisme légitime et déviation |
-| **009** | Sectes contemporaines | Qadianiyyah et Baha'isme |
-| **010** | Méthodologie de réfutation | Comment réfuter avec sagesse |
-
----
-
-## 📖 Récits des Salaf : Hudhayfah ibn al-Yaman — Le Confident du Secret
-
-**Hudhayfah ibn al-Yaman رضي الله عنه** était unique parmi les Compagnons : le Prophète ﷺ lui avait confié les **noms des hypocrites**. 'Umar رضي الله عنه le consultait pour savoir s'il était parmi eux !
+## 🔍 D'où Vient l'Égarement ?
 
 <div class="scene-box">
 
-**📜 SCÈNE : La Question de Hudhayfah — Médine, Époque Prophétique**
+**🔍 « CE SONT CEUX QU'ALLAH A NOMMÉS »**
 
-*Hudhayfah s'approche du Prophète ﷺ avec une question que personne d'autre n'osait poser.*
+*'Ā'isha raconte que le Messager d'Allah ﷺ récita ce verset :*
 
-**Hudhayfah** : « Ô Messager d'Allah, nous étions dans la jahiliyyah et le mal, puis Allah nous a apporté ce bien. Y aura-t-il du mal après ce bien ? »
+> **﴿ هُوَ الَّذِي أَنْزَلَ عَلَيْكَ الْكِتَابَ مِنْهُ آيَاتٌ مُحْكَمَاتٌ هُنَّ أُمُّ الْكِتَابِ وَأُخَرُ مُتَشَابِهَاتٌ ﴾**
+> *« C'est Lui qui a fait descendre sur toi le Livre: il s'y trouve des versets sans équivoque, qui sont la base du Livre, et d'autres versets qui peuvent prêter à d'interprétations diverses. »* [Al 'Imran : 7]
 
-**Le Prophète ﷺ** : « Oui. »
+*jusqu'à la fin du verset, puis il dit :*
 
-**Hudhayfah** : « Et y aura-t-il du bien après ce mal ? »
-
-**Le Prophète ﷺ** : « Oui, mais avec de la fumée (dukhan). »
-
-**Hudhayfah** : « Quelle est cette fumée ? »
-
-**Le Prophète ﷺ** : « Des gens qui guideront autrement que selon ma guidance. Tu reconnaîtras d'eux certaines choses et tu en désapprouveras d'autres. »
-
-**Hudhayfah** : « Et y aura-t-il du mal après ce bien ? »
-
-**Le Prophète ﷺ** : « Oui. Des prédicateurs aux portes de l'Enfer. Quiconque leur répond, ils l'y précipitent. »
-
-**Hudhayfah** *(inquiet)* : « Décris-les-moi, ô Messager d'Allah ! »
-
-**Le Prophète ﷺ** : « Ils sont de notre peau et parlent notre langue. »
-
-*[Al-Bukhari 7084, Muslim 1847]*
+> **« فَإِذَا رَأَيْتَ الَّذِينَ يَتَّبِعُونَ مَا تَشَابَهَ مِنْهُ، فَأُولَئِكَ الَّذِينَ سَمَّى اللَّهُ، فَاحْذَرُوهُمْ »**
+> *« Si tu vois ceux qui suivent ce qui y est équivoque, ce sont ceux qu'Allah a nommés : prenez garde à eux. »*
+> — Al-Bukhari (4547)
 
 </div>
 
-### La Leçon à Retenir
-
-| Enseignement | Application |
-|--------------|-------------|
-| **Connaître le mal** | Pour s'en protéger, pas pour s'en vanter |
-| **Anticiper les épreuves** | Le Prophète ﷺ a annoncé les divisions |
-| **Vigilance linguistique** | Les égarés « parlent notre langue » |
-| **Poser les bonnes questions** | Chercher la science utile |
+Tous les courants de ce cours ont pris un texte isolé et laissé les textes clairs qui l'expliquent. Ḥudhayfa l'a entendu : ils **« guident sans suivre ma guidance »**. La protection est de lire les textes ensemble, comme les Compagnons les ont compris.
 
 ---
 
-## 🎯 Cas Pratiques Contemporains
+## ⚖️ Divergence Permise et Division
 
-### Cas 1 : Le Classificateur Excessif
+Les Compagnons eux-mêmes ont divergé, sans se diviser :
 
 <div class="scene-box">
 
-**📜 SCÈNE : Le Jeune Prédicateur — Mosquée Locale, Aujourd'hui**
+**⚖️ LA PRIÈRE DE L'APRÈS-MIDI EN ROUTE**
 
-*Un jeune homme revient d'un voyage d'études. Il commence à classifier tous ceux qu'il rencontre.*
+*Au retour de la bataille du Fossé, le Prophète ﷺ leur dit : « Que personne ne prie l'après-midi ('aṣr) ailleurs que chez les Banū Qurayẓa. » L'heure de la prière les surprit en chemin. Les uns dirent : « Nous ne prierons qu'une fois arrivés. » Les autres : « Nous prions ; ce n'est pas cela qu'il voulait de nous. »*
 
-**Le jeune** : « Cet imam est ash'arite ! Ce sheikh est soufi ! Celui-là est murji' ! Ne prenez pas d'eux ! »
-
-**Un sage ancien** : « As-tu vérifié chacune de tes accusations ? Connais-tu leurs propos exacts ? Ou répètes-tu ce que tu as entendu ? »
-
-**Le jeune** *(embarrassé)* : « Mais tout le monde dit que... »
-
-**Le sage** : « 'Tout le monde' n'est pas une preuve. La justice est un devoir, même envers celui que tu considères opposant. »
+> **« فَذُكِرَ لِلنَّبِيِّ صلى الله عليه وسلم فَلَمْ يُعَنِّفْ وَاحِدًا مِنْهُمْ »**
+> *« On le rapporta au Prophète ﷺ, et il ne blâma aucun des deux groupes. »*
+> — Al-Bukhari (946)
 
 </div>
 
-**Verdict** : ❌ Ce n'est **pas** la méthodologie d'Ahl as-Sunnah. La justice, la vérification et la distinction entre parole et personne sont obligatoires.
+Les courants étudiés ici ont divergé sur d'autres questions : la foi et le statut du pécheur, le destin, les noms et attributs d'Allah, les Compagnons, l'imamat. Ibn Taymiyya note que la première de ces grandes questions de principe fut celle de la **menace divine** contre le pécheur (*al-wa'īd*), celle qui sépara les Khawārij et les Murji'a (*Majmū' al-Fatāwā*, t. 3 p. 230).
 
 ---
 
-### Cas 2 : Le Refus d'Apprendre
+## 🧑‍⚖️ Juger la Parole, Ne Pas Condamner Hâtivement la Personne
 
-**Situation** : Un musulman dit : *« Pourquoi étudier les sectes ? L'important c'est que nous sommes musulmans ! »*
+Ibn Taymiyya, qui a combattu ces doctrines toute sa vie, écrit :
 
-| Argument | Réponse |
-|----------|---------|
-| « Pas besoin de classifications » | 'Umar رضي الله عنه : « Les liens de l'Islam se déferont... » |
-| « Cela divise » | Non, cela protège et clarifie |
-| « Je suis musulman, ça suffit » | Le Prophète ﷺ a averti des 73 groupes |
+> *« Tous ceux qui m'ont fréquenté le savent : je suis de ceux qui interdisent le plus fermement d'attribuer à une personne précise la mécréance, la perversité ou la désobéissance, à moins de savoir que la preuve venue du Messager s'est établie contre elle, preuve qu'on ne peut contredire sans être tantôt mécréant, tantôt pervers, tantôt désobéissant. »*
+> — Ibn Taymiyya, *Majmū' al-Fatāwā*, t. 3 p. 229
 
-**Verdict** : ❌ L'ignorance volontaire est dangereuse. La connaissance protège.
+Il ajoute qu'une parole des Salaf comme « celui qui dit ceci est mécréant » est vraie, mais qu'il faut **distinguer le jugement général du jugement d'une personne précise** (t. 3 p. 230). Car l'homme peut être nouveau dans l'Islam, avoir grandi dans un désert lointain, ne pas avoir entendu les textes, les avoir entendus sans qu'ils soient établis pour lui, ou les avoir interprétés en se trompant (t. 3 p. 231). Et il rappelait toujours ce hadith :
 
----
+<div class="scene-box">
 
-### Cas 3 : Confondre Branches et Fondements
+**🔥 « QU'EST-CE QUI T'A POUSSÉ À FAIRE CELA ? »**
 
-**Situation** : *« La divergence sur le lever des mains = divergence sur les attributs d'Allah ! »*
+*Le Prophète ﷺ raconta : un homme avait été excessif envers lui-même. À l'approche de la mort, il dit à ses fils :*
 
-| Type | Exemple | Conséquence |
-|------|---------|-------------|
-| **Branche (furu')** | Lever les mains | ✅ Tolérance, pas de rupture |
-| **Fondement (usul)** | Attributs d'Allah | ❌ Séparation méthodologique |
+> **« إِذَا أَنَا مُتُّ فَأَحْرِقُونِي ثُمَّ اطْحَنُونِي ثُمَّ ذَرُّونِي فِي الرِّيحِ، فَوَاللَّهِ لَئِنْ قَدَرَ عَلَىَّ رَبِّي لَيُعَذِّبَنِّي عَذَابًا مَا عَذَّبَهُ أَحَدًا »**
+> *« Quand je serai mort, brûlez-moi, puis broyez-moi, puis dispersez-moi dans le vent ; car, par Allah, si mon Seigneur me retrouve, Il me châtiera d'un châtiment qu'Il n'a infligé à personne. »*
+> — Al-Bukhari (3481), Muslim (2756)
 
-**Verdict** : ❌ Mélanger les deux est une erreur grave qui mène soit au laxisme soit à l'excès.
-
----
-
-### Cas 4 : Tout Rejeter des Opposants
-
-**Situation** : *« Je ne lis aucun livre d'un savant ash'arite ! »*
-
-<div class="quote-box">
-
-**« Ibn Hajar et an-Nawawi sont ash'arites dans certaines questions, et pourtant leurs œuvres sont incontournables pour la Oumma. On prend la vérité et on rejette l'erreur. »**
-
-— **Principe d'Ahl as-Sunnah**
+*Ils le firent. Allah ordonna à la terre de rassembler ce qu'elle contenait de lui, et il se tint debout. « Qu'est-ce qui t'a poussé à faire ce que tu as fait ? — Ta crainte, ô Seigneur. » Et Il lui pardonna.*
 
 </div>
 
-**Verdict** : ❌ L'équité exige de distinguer entre les personnes et leurs propos. On profite du bien et on clarifie l'erreur.
+> 🎯 **Leçon :** cet homme doutait du pouvoir d'Allah de le ressusciter, ce qui est de la mécréance, mais il l'ignorait et craignait son Seigneur : Allah lui a pardonné. Ibn Taymiyya en conclut que celui qui interprète en cherchant sincèrement à suivre le Messager mérite encore plus le pardon (*Majmū' al-Fatāwā*, t. 3 p. 231). L'avertissement inverse est tout aussi clair :
+
+> **« أَيُّمَا رَجُلٍ قَالَ لأَخِيهِ يَا كَافِرُ. فَقَدْ بَاءَ بِهَا أَحَدُهُمَا »**
+> *« Quiconque dit à son frère : « Ô mécréant ! », l'un des deux le mérite. »*
+> — Al-Bukhari (6104)
 
 ---
 
-## 💡 Pause Réflexion
+## 🗺️ Le Plan de Ce Cours
 
-### Questions Personnelles
+| Leçon | Sujet | Question centrale |
+|:--|:--|:--|
+| **002** | Les Khawārij | Le pécheur est-il mécréant ? |
+| **003** | Les Murji'a | Les actes font-ils partie de la foi ? |
+| **004** | Qadariyya et Jabriyya | Le destin et la volonté de l'homme |
+| **005** | Jahmiyya et Mu'tazila | Les attributs d'Allah et la Parole d'Allah |
+| **006** | Ash'ariyya et Māturīdiyya | Le kalām et les attributs |
+| **007** | Les Chiites | Les Compagnons et l'imamat |
+| **008** | Le soufisme | L'ascèse et ses excès |
+| **009** | Qadianisme et bahaïsme | La fin de la prophétie |
+| **010** | La méthode de réfutation | Répondre avec science et justice |
+| **011** | L'athéisme contemporain | L'existence d'Allah |
 
-| Question | Réflexion |
-|----------|-----------|
-| Connais-tu vraiment ce en quoi tu crois ? | Ou as-tu hérité ta croyance sans compréhension ? |
-| Saurais-tu expliquer la différence entre Ahl as-Sunnah et les autres ? | Avec preuves et arguments ? |
-| Es-tu juste envers ceux que tu considères opposants ? | Ou te bases-tu sur des ouï-dire ? |
-
-### Les Pièges à Éviter
-
-| Piège | Description |
-|-------|-------------|
-| ❌ **L'arrogance** | Se croire supérieur |
-| ❌ **L'injustice** | Accuser sans preuve |
-| ❌ **L'excès** | Excommunier à tort |
-| ❌ **Le laxisme** | Tout accepter |
-| ✅ **L'équilibre** | Justice avec fermeté |
+Chaque courant est décrit à partir du Coran, des hadiths authentiques et des ouvrages qui ont recensé les doctrines, avec le tome et la page.
 
 ---
 
-## 📊 Résumé de la Leçon
+## 🤲 Invocation
 
-| Concept | Définition |
-|---------|------------|
-| **Firqah** | Groupe déviant d'un fondement d'Ahl as-Sunnah |
-| **Hadith des 73 groupes** | Annonce prophétique de la division |
-| **Causes internes** | Excès, laxisme, passions, fanatisme |
-| **Causes externes** | Philosophies étrangères, infiltration, politique |
-| **Méthodologie sunnite** | Justice, distinction parole/personne, preuves |
+Le Prophète ﷺ ouvrait sa prière de la nuit par cette invocation, rapportée par 'Ā'isha :
+
+> **« اللَّهُمَّ رَبَّ جِبْرَائِيلَ وَمِيكَائِيلَ وَإِسْرَافِيلَ فَاطِرَ السَّمَوَاتِ وَالأَرْضِ عَالِمَ الْغَيْبِ وَالشَّهَادَةِ أَنْتَ تَحْكُمُ بَيْنَ عِبَادِكَ فِيمَا كَانُوا فِيهِ يَخْتَلِفُونَ اهْدِنِي لِمَا اخْتُلِفَ فِيهِ مِنَ الْحَقِّ بِإِذْنِكَ إِنَّكَ تَهْدِي مَنْ تَشَاءُ إِلَى صِرَاطٍ مُسْتَقِيمٍ »**
+> *« Ô Allah, Seigneur de Gabriel, de Michel et d'Isrāfīl, Créateur des cieux et de la terre, Connaisseur de l'invisible et du visible, c'est Toi qui juges entre Tes serviteurs sur ce en quoi ils divergeaient : guide-moi, par Ta permission, vers la vérité sur laquelle on a divergé. Tu guides qui Tu veux vers un chemin droit. »*
+> — Muslim (770)
 
 ---
 
-## 🎯 Conclusion
+## 🗺️ Carte Mentale : Résumé de la Leçon
 
-<div class="quote-box">
+| 🎯 Point | 📋 Ce qu'il faut retenir | 📝 Preuve |
+|:---|:---|:---|
+| **🌫️ L'ANNONCE** | Des prêcheurs égarés « de notre peau » | Al-Bukhari 7084, Muslim 1847 |
+| **📜 LA DIVISION** | Soixante-treize groupes, une seule au Paradis : la Jamā'a | Abu Dawud 4596, 4597 |
+| **🧭 LE REMÈDE** | La Sunna et celle des califes bien guidés | Abu Dawud 4607, Al-An'am 153 |
+| **🔍 LA CAUSE** | Suivre l'équivoque et laisser le clair | Al 'Imran 7, Al-Bukhari 4547 |
+| **⚖️ LA DIVERGENCE** | Les Compagnons ont divergé sans se diviser | Al-Bukhari 946 |
+| **🧑‍⚖️ LA JUSTICE** | Juger la parole, vérifier avant de juger la personne | Majmū' al-Fatāwā t. 3 p. 229-231, Al-Bukhari 3481, 6104 |
 
-**« L'étude des sectes n'est pas pour le sectarisme ou l'excommunication, mais pour distinguer le vrai du faux, et pour préserver la pureté de la croyance. »**
-
-</div>
-
-### Les Clés à Retenir
-
-- ✅ **Connaître le mal** pour s'en protéger
-- ✅ **Distinguer** entre branches et fondements
-- ✅ **Justice** même envers les opposants
-- ✅ **Preuves** avant les jugements
-- ✅ **Humilité** dans l'apprentissage
-
----
-
-**Prêt à découvrir les sectes une par une ? La prochaine leçon : Les Khawarij — les premiers à avoir divisé la Oumma.**
-
-والله الموفق والهادي إلى سواء السبيل
-
----
-
-*Ô Seigneur, augmente ma science*`;
+> 💡 **D'où viennent ces paroles ?** Les paroles d'Ibn Taymiyya ont été lues dans *Majmū' al-Fatāwā* (compilation d'Ibn Qāsim, éd. du Complexe du Roi Fahd, Médine, 1425/2004), t. 3 p. 229-231. Pour aller plus loin, étudie ces sources auprès d'un maître : rapproche-toi des savants et des enseignants de confiance de ta ville, et pose-leur tes questions. ﴿ Demandez donc aux gens du rappel si vous ne savez pas ﴾ [An-Nahl : 43]
+`;
