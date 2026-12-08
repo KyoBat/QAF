@@ -753,9 +753,9 @@ export const lessonEntries: BankEntry[] = [
     lessonId: 'seerah-012',
     kind: 'lesson',
     question: {
-      fr: "De toutes les obligations de l'Islam, une seule a été prescrite au ciel et non sur terre. Laquelle — et pourquoi cela devrait changer votre rapport à elle ?",
-      ar: 'من بين فرائض الإسلام كلِّها، فريضةٌ واحدة فُرضت في السماء لا في الأرض. فأيُّها هي؟ ولماذا ينبغي أن يُغيّر ذلك علاقتك بها؟',
-      en: 'Of all the obligations of Islam, only one was ordained in the heavens and not on earth. Which one — and why should that change your relationship with it?',
+      fr: "Une obligation de l'Islam a été prescrite au-delà des sept cieux, et non sur terre. Laquelle ? Et pourquoi Allah en a-t-Il fait cinq qui en valent cinquante ?",
+      ar: 'فريضةٌ من فرائض الإسلام فُرضت فوق السماوات السبع لا في الأرض. فأيُّها هي؟ ولماذا جعلها الله خمسًا بأجر خمسين؟',
+      en: 'One obligation of Islam was ordained beyond the seven heavens, not on earth. Which one? And why did Allah make it five that are worth fifty?',
     },
   },
   {
