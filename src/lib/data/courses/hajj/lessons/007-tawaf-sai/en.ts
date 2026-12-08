@@ -52,7 +52,7 @@ export const content = `# 📜 الطَّوَافُ وَالسَّعْيُ — T
 
 | Type of Tawaf | When | Source |
 |---------------|------|--------|
-| **Tawaf of arrival (al-Qudum)** | On arriving in Makka | The Prophet ﷺ began with Tawaf on arrival (Muslim 1218); 🟡 Sa'd ibn Abi Waqqas, arriving late, went to Arafat first; Malik: "There is ample leeway" (Al-Muwatta' 20, 122) |
+| **Tawaf of arrival (al-Qudum)** | On arriving in Makka | The Prophet ﷺ began with Tawaf on arrival (Muslim 1218); 🟡 Malik: one arriving late may go to Arafat before this Tawaf: "There is ample leeway" (Al-Muwatta' 20, 122) |
 | **Tawaf al-Ifada** | After Arafat | A pillar (Al-Hajj: 29) — lesson 4 |
 | **Farewell Tawaf (al-Wada')** | Before leaving Makka | Muslim 1327 — lesson 5 |
 | **Voluntary Tawaf** | At any time | 'Urwa prayed two rak'as after each set of seven circuits (Al-Muwatta' 20, 113) |

@@ -284,7 +284,7 @@ Tu rentres chez toi. Si tu n'as pas trouvé de bête, il te reste sept jours de 
 | **L'iqama pendant ton Tawaf** | Prier avec l'imam, puis compléter tes tours | 🟡 Mālik (Al-Muwaṭṭa' 20, 116) |
 | **Trop malade pour marcher autour de la Ka'ba** | Faire le Tawaf porté, derrière les gens | Al-Bukhari 464 |
 | **Un rite oublié** | Un sacrifice | Ibn 'Abbas (Al-Muwaṭṭa' 20, 189) |
-| **Arafat manqué** | Le Hajj est manqué : demande à un savant de confiance ce qu'il te reste à faire | An-Nasa'i 3016 ; Ibn 'Umar (Al-Muwaṭṭa' 20, 171) |
+| **Arafat manqué** | Le Hajj est manqué : Tawaf et Sa'i, sortie de l'Ihram, puis refaire le Hajj une autre année avec un sacrifice, ou jeûner si tu n'en trouves pas | An-Nasa'i 3016 ; Ibn 'Umar (Al-Bukhari 1810) |
 
 ---
 

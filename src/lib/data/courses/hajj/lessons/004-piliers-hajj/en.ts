@@ -69,7 +69,7 @@ Entering Hajj through intention: "Whoever has made Hajj obligatory upon himself 
 
 #### 📌 One Who Misses Arafat
 
-> 'Umar told Habbar ibn al-Aswad, who arrived on the day of sacrifice: "Go to Makka, do Tawaf, sacrifice your animal if you have one, shave or shorten your hair, then go home. The following year, perform Hajj and sacrifice an animal; if you find none, fast three days during Hajj and seven when you return." [Al-Muwatta' 20, 158]
+> Ibn 'Umar used to say: "Is not the Sunna of the Messenger of Allah ﷺ enough for you? If one of you is held back from the Hajj, he performs Tawaf of the House and [goes] between Safa and Marwa, then leaves Ihram entirely, until he performs Hajj another year: he then offers a sacrifice, or fasts if he finds none." [Al-Bukhari 1810] 🟡 This is also Malik's rule for one held back by something other than an enemy (Al-Muwatta' 20, 100).
 
 ---
 
@@ -130,7 +130,7 @@ The walk between **Safa** and **Marwa**. The Prophet ﷺ said of Hajar عليه�
 <details>
 <summary>📜 See the answer</summary>
 
-> 💡 **Rule:** He has missed the Hajj (Al-Muwatta' 20, 171). As 'Umar ordered Habbar: he does Tawaf, sacrifices if he has an animal, shaves or shortens his hair and goes home; he performs Hajj again another year with a sacrifice, or three days of fasting during Hajj and seven on return if he finds none (Al-Muwatta' 20, 158).
+> 💡 **Rule:** He has missed the Hajj (Al-Muwatta' 20, 171). According to the Sunna reported by Ibn 'Umar, he performs Tawaf and Sa'i, leaves Ihram, then performs Hajj again another year with a sacrifice, or fasts if he finds none (Al-Bukhari 1810).
 
 </details>
 
@@ -190,7 +190,7 @@ The walk between **Safa** and **Marwa**. The Prophet ﷺ said of Hajar عليه�
 ## ❓ Frequently Asked Questions (FAQ)
 
 ### Q1: What if I miss the standing at Arafat?
-**A:** The Hajj is missed; one leaves Ihram through Tawaf and shaving, and performs Hajj again another year with a sacrifice ('Umar, Al-Muwatta' 20, 158).
+**A:** The Hajj is missed; one leaves Ihram through Tawaf and Sa'i, and performs Hajj again another year with a sacrifice, or a fast if one finds none (Ibn 'Umar, Al-Bukhari 1810).
 
 ### Q2: Can Sa'i be done before Tawaf?
 **A:** The Prophet ﷺ did it after his Tawaf (Muslim 1218).

@@ -80,7 +80,7 @@ export const content = `# 📜 الإِحْرَامُ وَالمَوَاقِيت
 |------|--------|
 | **Le Ghusl** | Le Prophète ﷺ ordonna à Asmâ' bint 'Umays, qui venait d'accoucher, de faire le Ghusl et d'entrer en Ihram (Muslim 1218) ; Ibn 'Umar faisait le Ghusl pour l'Ihram (Al-Muwaṭṭa', livre du Hajj) |
 | **Se peigner, s'huiler, mettre Izar et Rida'** | Le Prophète ﷺ partit de Médine après s'être peigné, huilé et vêtu de son Izar et de son Rida' (Al-Bukhari 1545) |
-| **Le parfum** | 🟡 'Aïsha : « J'ai parfumé le Messager d'Allah ﷺ pour son Ihram avant qu'il n'y entre » (Al-Bukhari 1539, Muslim 1189) ; mais 'Umar, sentant le parfum de Mu'awiya au Miqat, lui ordonna d'aller le laver (Al-Muwaṭṭa', livre du Hajj) |
+| **Le parfum** | 'Aïsha : « J'ai parfumé le Messager d'Allah ﷺ pour son Ihram avant qu'il n'y entre » (Al-Bukhari 1539, Muslim 1189) ; 🟡 Mālik : pas de mal à s'huiler avant l'Ihram avec une huile sans parfum (Al-Muwaṭṭa', livre du Hajj) |
 | **Prier puis entrer en Ihram** | Le Prophète ﷺ priait deux rak'as à la mosquée de Dhul-Hulaifa, puis commençait la Talbiya une fois sa chamelle debout (Al-Muwaṭṭa' 20, 30) |
 
 ### 4️⃣ Les Vêtements de l'Ihram
@@ -116,7 +116,7 @@ export const content = `# 📜 الإِحْرَامُ وَالمَوَاقِيت
 
 | Cas | Source |
 |-----|--------|
-| **Hajj** | 🟡 'Ali la disait jusqu'au déclin du soleil le jour d'Arafat ; Mālik : « C'est ce que font toujours les savants de notre ville » (Al-Muwaṭṭa' 20, 42) |
+| **Hajj** | 🟡 Au déclin du soleil le jour d'Arafat ; Mālik : « C'est ce que font toujours les savants de notre ville » (Al-Muwaṭṭa' 20, 42) |
 | **'Umra** | 🟡 Mālik : celui qui est entré en Ihram à un Miqat cesse la Talbiya en arrivant au Haram (Al-Muwaṭṭa' 20, 58) |
 
 ---

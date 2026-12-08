@@ -77,7 +77,7 @@ export const content = `# 📜 مَحْظُورَاتُ الإِحْرَام —
 | Règle | Source |
 |-------|--------|
 | **Interdit en Ihram** | Pas de vêtement touché par le safran ou le wars (Al-Bukhârî 1542) |
-| **Parfum mis avant l'Ihram** | 🟡 'Aïsha parfumait le Prophète ﷺ avant son Ihram (Al-Bukhârî 1539) ; 'Umar fit laver son parfum à Mu'awiya (Al-Muwaṭṭa', livre du Hajj) — voir la leçon 3 |
+| **Parfum mis avant l'Ihram** | 'Aïsha parfumait le Prophète ﷺ avant son Ihram (Al-Bukhârî 1539) ; 🟡 Mālik : pas de mal à s'huiler avant l'Ihram avec une huile sans parfum (Al-Muwaṭṭa', livre du Hajj) — voir la leçon 3 |
 | **Celui qui s'est parfumé** | Le Prophète ﷺ dit à l'homme parfumé en Ihram : « Lave le parfum qui est sur toi trois fois, et retire ta tunique » (Al-Bukhârî 1536) |
 | **Nourriture au safran** | 🟡 Mālik : permise si elle est cuite (Al-Muwaṭṭa', livre du Hajj) |
 
@@ -97,15 +97,13 @@ export const content = `# 📜 مَحْظُورَاتُ الإِحْرَام —
 
 | Acte | Conséquence | Source |
 |------|-------------|--------|
-| **Rapport pendant le Hajj** | Les deux époux achèvent leur Hajj, le refont une autre année et sacrifient un animal | 'Umar, 'Ali et Abu Hurayra (Al-Muwaṭṭa' 20, 155) |
+| **Rapport pendant le Hajj** | Les deux époux achèvent leur Hajj, le refont une autre année et sacrifient un animal ; 🟡 Mālik : chacun offre un chameau | 🟡 Sa'îd ibn al-Musayyab ; Mālik (Al-Muwaṭṭa' 20, 156) |
 | **Rapport à Mina avant le Tawaf al-Ifada** | Une 'Umra et un sacrifice | Ibn 'Abbas (Al-Muwaṭṭa' 20, 159 et 20, 160) |
 | **Rapport pendant la 'Umra** | 🟡 Mālik : un sacrifice et une autre 'Umra | Al-Muwaṭṭa' 20, 66 |
 
 > **« لاَ يَنْكِحُ الْمُحْرِمُ وَلاَ يُنْكَحُ وَلاَ يَخْطُبُ »**
 > *« Le muhrim ne se marie pas, ne donne pas en mariage, et ne fait pas de demande en mariage. »*
 > — [Muslim (1409) ; Al-Muwaṭṭa' 20, 68]
-
-> 'Umar annula le mariage d'un homme qui s'était marié en Ihram. [Al-Muwaṭṭa' 20, 69]
 
 ### 6. La Chasse
 
@@ -129,7 +127,7 @@ export const content = `# 📜 مَحْظُورَاتُ الإِحْرَام —
 |--------|------------|
 | Croire que la femme ne peut pas se couvrir le visage | Elle ne porte pas le niqab (Al-Bukhârî 1838) ; 🟡 les femmes se couvraient le visage avec Asmâ' (Al-Muwaṭṭa') |
 | Croire qu'on peut transgresser puisqu'on paiera | 🟡 Mālik : seulement par nécessité (Al-Muwaṭṭa', livre du Hajj) |
-| Croire que le mariage en Ihram est seulement déconseillé | Interdit (Muslim 1409) ; 'Umar l'annula (Al-Muwaṭṭa' 20, 69) |
+| Croire que le mariage en Ihram est seulement déconseillé | Interdit (Muslim 1409) |
 
 ---
 

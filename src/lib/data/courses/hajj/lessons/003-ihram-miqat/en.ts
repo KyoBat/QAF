@@ -80,7 +80,7 @@ export const content = `# 📜 الإِحْرَامُ وَالمَوَاقِيت
 |-----|--------|
 | **Ghusl** | The Prophet ﷺ told Asma' bint 'Umays, who had just given birth, to do Ghusl and enter Ihram (Muslim 1218); Ibn 'Umar did Ghusl for Ihram (Al-Muwatta', Book of Hajj) |
 | **Combing, oiling, putting on Izar and Rida'** | The Prophet ﷺ left Madina after combing his hair, oiling it and putting on his Izar and Rida' (Al-Bukhari 1545) |
-| **Perfume** | 🟡 'Aisha: "I perfumed the Messenger of Allah ﷺ for his Ihram before he entered it" (Al-Bukhari 1539, Muslim 1189); but 'Umar, smelling Mu'awiya's perfume at the Miqat, ordered him to go and wash it off (Al-Muwatta', Book of Hajj) |
+| **Perfume** | 'Aisha: "I perfumed the Messenger of Allah ﷺ for his Ihram before he entered it" (Al-Bukhari 1539, Muslim 1189); 🟡 Malik: no harm in oiling oneself before Ihram with an oil containing no perfume (Al-Muwatta', Book of Hajj) |
 | **Praying, then entering Ihram** | The Prophet ﷺ prayed two rak'as in the mosque of Dhul-Hulaifa, then began the Talbiya once his camel stood up (Al-Muwatta' 20, 30) |
 
 ### 4️⃣ The Garments of Ihram
@@ -116,7 +116,7 @@ export const content = `# 📜 الإِحْرَامُ وَالمَوَاقِيت
 
 | Case | Source |
 |------|--------|
-| **Hajj** | 🟡 'Ali said it until the sun passed the meridian on the day of Arafat; Malik: "This is what the scholars of our city still do" (Al-Muwatta' 20, 42) |
+| **Hajj** | 🟡 When the sun passes the meridian on the day of Arafat; Malik: "This is what the scholars of our city still do" (Al-Muwatta' 20, 42) |
 | **'Umra** | 🟡 Malik: one who entered Ihram at a Miqat stops the Talbiya on reaching the Haram (Al-Muwatta' 20, 58) |
 
 ---

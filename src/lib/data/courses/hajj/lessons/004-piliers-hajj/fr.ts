@@ -69,7 +69,7 @@ L'entrée dans le Hajj par l'intention : « Si l'on se décide de l'accomplir (�
 
 #### 📌 Celui qui manque Arafat
 
-> 'Umar dit à Habbar ibn al-Aswad, arrivé le jour du sacrifice : « Va à La Mecque, fais le Tawaf, sacrifie ton animal si tu en as un, rase-toi ou raccourcis tes cheveux, puis rentre chez toi. L'année suivante, fais le Hajj et sacrifie un animal ; si tu n'en trouves pas, jeûne trois jours pendant le Hajj et sept à ton retour. » [Al-Muwaṭṭa' 20, 158]
+> Ibn 'Umar disait : « La Sunna du Messager d'Allah ﷺ ne vous suffit-elle pas ? Si l'un de vous est retenu loin du Hajj, il fait le Tawaf de la Maison et [le parcours] entre Safa et Marwa, puis il sort de tout l'Ihram, jusqu'à ce qu'il fasse le Hajj une année suivante : il offre alors un sacrifice, ou jeûne s'il n'en trouve pas. » [Al-Bukhari 1810] 🟡 C'est aussi la règle de Mālik pour celui qui est retenu par autre chose qu'un ennemi (Al-Muwaṭṭa' 20, 100).
 
 ---
 
@@ -130,7 +130,7 @@ Le parcours entre **Safa** et **Marwa**. Le Prophète ﷺ dit de Hajar عليه�
 <details>
 <summary>📜 Voir la réponse</summary>
 
-> 💡 **Règle:** Il a manqué le Hajj (Al-Muwaṭṭa' 20, 171). Comme 'Umar l'ordonna à Habbar : il fait le Tawaf, sacrifie s'il a un animal, se rase ou raccourcit ses cheveux et rentre ; il refait le Hajj une autre année avec un sacrifice, ou trois jours de jeûne pendant le Hajj et sept au retour s'il n'en trouve pas (Al-Muwaṭṭa' 20, 158).
+> 💡 **Règle:** Il a manqué le Hajj (Al-Muwaṭṭa' 20, 171). Selon la Sunna rapportée par Ibn 'Umar, il fait le Tawaf et le Sa'i, sort de l'Ihram, puis refait le Hajj une autre année avec un sacrifice, ou jeûne s'il n'en trouve pas (Al-Bukhari 1810).
 
 </details>
 
@@ -190,7 +190,7 @@ Le parcours entre **Safa** et **Marwa**. Le Prophète ﷺ dit de Hajar عليه�
 ## ❓ Questions Fréquentes (FAQ)
 
 ### Q1 : Que faire si je manque la station à Arafat ?
-**R :** Le Hajj est manqué ; on sort de l'Ihram par le Tawaf et le rasage, et on refait le Hajj une autre année avec un sacrifice ('Umar, Al-Muwaṭṭa' 20, 158).
+**R :** Le Hajj est manqué ; on sort de l'Ihram par le Tawaf et le Sa'i, et on refait le Hajj une autre année avec un sacrifice, ou un jeûne si l'on n'en trouve pas (Ibn 'Umar, Al-Bukhari 1810).
 
 ### Q2 : Le Sa'i peut-il être fait avant le Tawaf ?
 **R :** Le Prophète ﷺ l'a fait après son Tawaf (Muslim 1218).

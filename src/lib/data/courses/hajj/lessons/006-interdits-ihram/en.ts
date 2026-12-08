@@ -77,7 +77,7 @@ export const content = `# 📜 مَحْظُورَاتُ الإِحْرَام —
 | Rule | Source |
 |------|--------|
 | **Forbidden in Ihram** | No garment touched by saffron or wars (Al-Bukhari 1542) |
-| **Perfume applied before Ihram** | 🟡 'Aisha perfumed the Prophet ﷺ before his Ihram (Al-Bukhari 1539); 'Umar had Mu'awiya wash off his perfume (Al-Muwatta', Book of Hajj) — see lesson 3 |
+| **Perfume applied before Ihram** | 'Aisha perfumed the Prophet ﷺ before his Ihram (Al-Bukhari 1539); 🟡 Malik: no harm in oiling oneself before Ihram with an oil containing no perfume (Al-Muwatta', Book of Hajj) — see lesson 3 |
 | **One who has perfumed himself** | The Prophet ﷺ told the man wearing perfume in Ihram: "Wash off the perfume on you three times, and take off your cloak" (Al-Bukhari 1536) |
 | **Food containing saffron** | 🟡 Malik: permitted if it has been cooked (Al-Muwatta', Book of Hajj) |
 
@@ -97,15 +97,13 @@ export const content = `# 📜 مَحْظُورَاتُ الإِحْرَام —
 
 | Act | Consequence | Source |
 |-----|-------------|--------|
-| **Intercourse during Hajj** | Both spouses complete their Hajj, perform it again another year and sacrifice an animal | 'Umar, 'Ali and Abu Hurayra (Al-Muwatta' 20, 155) |
+| **Intercourse during Hajj** | Both spouses complete their Hajj, perform it again another year and sacrifice an animal; 🟡 Malik: each offers a camel | 🟡 Sa'id ibn al-Musayyab; Malik (Al-Muwatta' 20, 156) |
 | **Intercourse at Mina before Tawaf al-Ifada** | An 'Umra and a sacrifice | Ibn 'Abbas (Al-Muwatta' 20, 159 and 20, 160) |
 | **Intercourse during 'Umra** | 🟡 Malik: a sacrifice and another 'Umra | Al-Muwatta' 20, 66 |
 
 > **« لاَ يَنْكِحُ الْمُحْرِمُ وَلاَ يُنْكَحُ وَلاَ يَخْطُبُ »**
 > *"The muhrim does not marry, is not given in marriage, and does not propose."*
 > — [Muslim (1409); Al-Muwatta' 20, 68]
-
-> 'Umar annulled the marriage of a man who had married in Ihram. [Al-Muwatta' 20, 69]
 
 ### 6. Hunting
 
@@ -129,7 +127,7 @@ export const content = `# 📜 مَحْظُورَاتُ الإِحْرَام —
 |---------|------------|
 | Believing a woman may not cover her face | She does not wear the niqab (Al-Bukhari 1838); 🟡 the women covered their faces with Asma' (Al-Muwatta') |
 | Believing one may transgress since one will pay | 🟡 Malik: only out of necessity (Al-Muwatta', Book of Hajj) |
-| Believing marriage in Ihram is merely disliked | Forbidden (Muslim 1409); 'Umar annulled it (Al-Muwatta' 20, 69) |
+| Believing marriage in Ihram is merely disliked | Forbidden (Muslim 1409) |
 
 ---
 

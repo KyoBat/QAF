@@ -49,7 +49,7 @@ export const content = `# 📜 وَاجِبَاتُ الحَجّ — Les Obligat
 | **Arafat manqué** | Hajj manqué (Al-Muwaṭṭa' 20, 171) | — |
 | **Tawaf ou Sa'i oublié** | Revenir l'accomplir (Al-Muwaṭṭa' 20, 161 et 20, 127) | — |
 | **Rite oublié** | — | Sacrifice (Ibn 'Abbas, Al-Muwaṭṭa' 20, 189) |
-| **Sans animal** | — | Trois jours de jeûne pendant le Hajj et sept au retour ('Umar, Al-Muwaṭṭa' 20, 158) |
+| **Sans animal** | — | Trois jours de jeûne pendant le Hajj et sept au retour (Al-Baqara : 196 ; 🟡 Mālik, Al-Muwaṭṭa' 20, 100) |
 
 ### 2. Les Rites
 
@@ -110,7 +110,6 @@ export const content = `# 📜 وَاجِبَاتُ الحَجّ — Les Obligat
 |---------|--------|
 | **Femme en règles** | Dispensée : « sauf qu'il fut allégé pour la femme en règles » (Al-Bukhârî 1755) |
 | **Celui qui l'ignorait** | 🟡 Mālik : il ne doit rien, sauf s'il est encore proche et peut revenir le faire (Al-Muwaṭṭa' 20, 119) |
-| **Celui qui en est empêché** | 'Urwa : Allah a complété le Hajj de celui qui a fait le Tawaf al-Ifada ; si un obstacle l'empêche de faire l'adieu, Allah a complété son Hajj (Al-Muwaṭṭa' 20, 119) |
 
 ---
 
@@ -157,21 +156,6 @@ export const content = `# 📜 وَاجِبَاتُ الحَجّ — Les Obligat
 
 ---
 
-### 🚶 Cas 3: Départ Sans Tawaf d'Adieu — Urgence
-
-> **Situation:** Fatou, qui a fait le Tawaf al-Ifada, apprend que son père est gravement malade. Elle doit prendre un vol d'urgence et n'a pas le temps de faire le Tawaf d'adieu.
-
-**❓ Doit-elle un sacrifice ?**
-
-<details>
-<summary>📜 Voir la réponse</summary>
-
-> 💡 **Règle:** 'Urwa : si un obstacle empêche de faire l'adieu, Allah a complété son Hajj (Al-Muwaṭṭa' 20, 119). 🟡 Mālik ne demande rien à celui qui est parti sans l'avoir fait, sauf s'il est encore proche et peut revenir (même référence).
-
-</details>
-
----
-
 ## 💭 Réflexion
 
 > *'Umar disait : « Que personne ne quitte le Hajj avant d'avoir fait le Tawaf de la Maison, car le Tawaf de la Maison est le dernier rite. » Mālik : tous les rites aboutissent à l'Antique Maison (Al-Muwaṭṭa' 20, 117).*
@@ -184,7 +168,7 @@ export const content = `# 📜 وَاجِبَاتُ الحَجّ — Les Obligat
 > Ibn 'Abbas : un sacrifice (Al-Muwaṭṭa' 20, 189).
 
 **Q2 : Que faire si je ne trouve pas d'animal à sacrifier ?**
-> Jeûner trois jours pendant le Hajj et sept au retour ('Umar, Al-Muwaṭṭa' 20, 158 ; Al-Baqara : 196).
+> Jeûner trois jours pendant le Hajj et sept au retour (Al-Baqara : 196 ; 🟡 Mālik, Al-Muwaṭṭa' 20, 100).
 
 **Q3 : Puis-je faire lancer les pierres pour moi ?**
 > 🟡 Mālik le permet pour l'enfant et le malade, avec un sacrifice pour le malade (Al-Muwaṭṭa' 20, 215).

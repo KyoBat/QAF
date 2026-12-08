@@ -49,7 +49,7 @@ export const content = `# 📜 وَاجِبَاتُ الحَجّ — The Obligat
 | **Missing Arafat** | Hajj missed (Al-Muwatta' 20, 171) | — |
 | **Forgetting Tawaf or Sa'i** | Go back and perform it (Al-Muwatta' 20, 161 and 20, 127) | — |
 | **Forgetting a rite** | — | Sacrifice (Ibn 'Abbas, Al-Muwatta' 20, 189) |
-| **No animal available** | — | Three days of fasting during Hajj and seven on return ('Umar, Al-Muwatta' 20, 158) |
+| **No animal available** | — | Three days of fasting during Hajj and seven on return (Al-Baqara: 196; 🟡 Malik, Al-Muwatta' 20, 100) |
 
 ### 2. The Rites
 
@@ -110,7 +110,6 @@ export const content = `# 📜 وَاجِبَاتُ الحَجّ — The Obligat
 |---------|--------|
 | **Menstruating woman** | Exempted: "except that it was lightened for the menstruating woman" (Al-Bukhari 1755) |
 | **One who did not know** | 🟡 Malik: he owes nothing, unless he is still near and can go back to do it (Al-Muwatta' 20, 119) |
-| **One who is prevented** | 'Urwa: Allah has completed the Hajj of whoever did Tawaf al-Ifada; if an obstacle prevents the farewell, Allah has completed his Hajj (Al-Muwatta' 20, 119) |
 
 ---
 
@@ -157,21 +156,6 @@ export const content = `# 📜 وَاجِبَاتُ الحَجّ — The Obligat
 
 ---
 
-### 🚶 Case 3: Leaving Without the Farewell Tawaf — Emergency
-
-> **Situation:** Fatou, who has done Tawaf al-Ifada, learns that her father is seriously ill. She must take an emergency flight and has no time for the Farewell Tawaf.
-
-**❓ Does she owe a sacrifice?**
-
-<details>
-<summary>📜 See the answer</summary>
-
-> 💡 **Rule:** 'Urwa: if an obstacle prevents the farewell, Allah has completed his Hajj (Al-Muwatta' 20, 119). 🟡 Malik requires nothing of one who left without it, unless he is still near and can go back (same reference).
-
-</details>
-
----
-
 ## 💭 Reflection
 
 > *'Umar used to say: "Let no one leave the Hajj before doing Tawaf of the House, for the Tawaf of the House is the last rite." Malik: all the rites end at the Ancient House (Al-Muwatta' 20, 117).*
@@ -184,7 +168,7 @@ export const content = `# 📜 وَاجِبَاتُ الحَجّ — The Obligat
 > Ibn 'Abbas: a sacrifice (Al-Muwatta' 20, 189).
 
 **Q2: What if I cannot find an animal to sacrifice?**
-> Fast three days during Hajj and seven on return ('Umar, Al-Muwatta' 20, 158; Al-Baqara: 196).
+> Fast three days during Hajj and seven on return (Al-Baqara: 196; 🟡 Malik, Al-Muwatta' 20, 100).
 
 **Q3: Can I have someone throw the pebbles for me?**
 > 🟡 Malik allows it for a child and a sick person, with a sacrifice for the sick person (Al-Muwatta' 20, 215).

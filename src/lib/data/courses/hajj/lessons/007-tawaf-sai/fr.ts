@@ -52,7 +52,7 @@ export const content = `# 📜 الطَّوَافُ وَالسَّعْيُ — L
 
 | Type de Tawaf | Moment | Source |
 |---------------|--------|--------|
-| **Tawaf de l'arrivée (al-Qudûm)** | À l'arrivée à La Mecque | Le Prophète ﷺ commença par le Tawaf en arrivant (Muslim 1218) ; 🟡 Sa'd ibn Abî Waqqâs, arrivé tard, alla d'abord à Arafat ; Mālik : « La marge est large » (Al-Muwaṭṭa' 20, 122) |
+| **Tawaf de l'arrivée (al-Qudûm)** | À l'arrivée à La Mecque | Le Prophète ﷺ commença par le Tawaf en arrivant (Muslim 1218) ; 🟡 Mālik : celui qui arrive tard peut aller à Arafat avant ce Tawaf : « La marge est large » (Al-Muwaṭṭa' 20, 122) |
 | **Tawaf al-Ifâda** | Après Arafat | Pilier (Al-Hajj : 29) — leçon 4 |
 | **Tawaf d'adieu (al-Wadâ')** | Avant de quitter La Mecque | Muslim 1327 — leçon 5 |
 | **Tawaf surérogatoire** | À tout moment | 'Urwa priait deux rak'as après chaque série de sept tours (Al-Muwaṭṭa' 20, 113) |

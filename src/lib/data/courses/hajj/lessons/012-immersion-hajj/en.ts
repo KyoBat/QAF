@@ -284,7 +284,7 @@ You return home. If you found no animal, seven days of fasting remain (Al-Baqara
 | **The iqama during your Tawaf** | Pray with the imam, then complete your circuits | 🟡 Malik (Al-Muwatta' 20, 116) |
 | **Too ill to walk around the Ka'ba** | Perform the Tawaf carried, behind the people | Al-Bukhari 464 |
 | **A forgotten rite** | A sacrifice | Ibn 'Abbas (Al-Muwatta' 20, 189) |
-| **Arafat missed** | The Hajj is missed: ask a scholar you trust what remains for you to do | An-Nasa'i 3016; Ibn 'Umar (Al-Muwatta' 20, 171) |
+| **Arafat missed** | The Hajj is missed: Tawaf and Sa'i, leave Ihram, then perform Hajj again another year with a sacrifice, or fast if you find none | An-Nasa'i 3016; Ibn 'Umar (Al-Bukhari 1810) |
 
 ---
 
