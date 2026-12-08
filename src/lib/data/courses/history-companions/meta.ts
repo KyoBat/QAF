@@ -14,9 +14,9 @@ export const historyCompanionsMeta: CourseMeta = {
     en: 'The Illustrious Companions',
   },
   description: {
-    fr: 'Découvrez les histoires captivantes des Compagnons du Prophète ﷺ : Abū Bakr, \'Umar, \'Uthmān, \'Alī, et bien d\'autres. Leurs sacrifices, leur foi inébranlable et les leçons qu\'ils nous transmettent.',
-    ar: 'اكتشف القصص المثيرة لصحابة النبي ﷺ: أبو بكر وعمر وعثمان وعلي وغيرهم. تضحياتهم وإيمانهم الراسخ والدروس التي يقدمونها لنا.',
-    en: 'Discover the captivating stories of the Prophet\'s ﷺ Companions: Abū Bakr, \'Umar, \'Uthmān, \'Alī, and many others. Their sacrifices, their unwavering faith, and the lessons they teach us.',
+    fr: 'Les Compagnons du Prophète ﷺ racontés par le Coran et les hadiths authentiques : Abū Bakr, \'Umar, \'Uthmān, \'Alī, Khadīja, \'Ā\'isha, Bilāl, les Anṣār et bien d\'autres. Des scènes vraies, avec leurs sources, et les leçons qu\'elles nous laissent.',
+    ar: 'صحابة النبي ﷺ كما يرويهم القرآن والأحاديث الصحيحة: أبو بكر وعمر وعثمان وعلي وخديجة وعائشة وبلال والأنصار وغيرهم. مشاهد حقيقية بمصادرها، والدروس التي تتركها لنا.',
+    en: 'The Companions of the Prophet ﷺ as told by the Quran and the authentic hadiths: Abū Bakr, \'Umar, \'Uthmān, \'Alī, Khadīja, \'Ā\'isha, Bilāl, the Anṣār and many others. True scenes, with their sources, and the lessons they leave us.',
   },
   category: 'history',
   level: 'beginner',

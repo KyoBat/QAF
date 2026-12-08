@@ -1,327 +1,123 @@
 /**
- * Histoire Islamique - Leçon 12 : L'Héritage des Compagnons — Leur Legs Aujourd'hui
- * The Legacy of the Companions — Their Impact Today
+ * Les Compagnons Illustres — Leçon 012 : L'Héritage des Compagnons
+ * Version française : scène authentique, récits des recueils authentiques numérotés
  */
 
-export const content = `# 🌍 L'HÉRITAGE DES COMPAGNONS — Leur Legs Aujourd'hui
+export const content = `# 📜 L'Héritage des Compagnons : « Que Celui qui Est Présent Transmette à Celui qui Est Absent »
 
-> **« خَيْرُ النَّاسِ قَرْنِي، ثُمَّ الَّذِينَ يَلُونَهُمْ، ثُمَّ الَّذِينَ يَلُونَهُمْ »**
-> *"Les meilleurs des gens sont ceux de ma génération, puis ceux qui les suivent, puis ceux qui les suivent."*
+> Après la mort du Prophète ﷺ, les gens s'étonnent : comment Abū Hurayra, qui ne l'a accompagné que trois ans (al-Bukhārī 3591), peut-il rapporter autant de hadiths ? Il leur répond. (al-Bukhārī 118)
+
+> **« إِنَّ النَّاسَ يَقُولُونَ أَكْثَرَ أَبُو هُرَيْرَةَ، وَلَوْلاَ آيَتَانِ فِي كِتَابِ اللَّهِ مَا حَدَّثْتُ حَدِيثًا، ثُمَّ يَتْلُو إِنَّ الَّذِينَ يَكْتُمُونَ مَا أَنْزَلْنَا مِنَ الْبَيِّنَاتِ إِلَى قَوْلِهِ الرَّحِيمُ إِنَّ إِخْوَانَنَا مِنَ الْمُهَاجِرِينَ كَانَ يَشْغَلُهُمُ الصَّفْقُ بِالأَسْوَاقِ، وِإِنَّ إِخْوَانَنَا مِنَ الأَنْصَارِ كَانَ يَشْغَلُهُمُ الْعَمَلُ فِي أَمْوَالِهِمْ، وَإِنَّ أَبَا هُرَيْرَةَ كَانَ يَلْزَمُ رَسُولَ اللَّهِ ﷺ بِشِبَعِ بَطْنِهِ وَيَحْضُرُ مَا لاَ يَحْضُرُونَ، وَيَحْفَظُ مَا لاَ يَحْفَظُونَ »**
 >
-> — **Le Prophète ﷺ** [al-Bukhārī]
-
----
-
-## 📖 Introduction
-
-Nous avons étudié les Compagnons — leurs vies, leurs sacrifices, leurs épreuves.
-
-Mais **pourquoi** les étudier aujourd'hui ?
-
-Ce ne sont pas des figures de musée. Ce sont des **modèles vivants**.
-
-Chaque Compagnon nous enseigne quelque chose que nous pouvons **appliquer maintenant**.
-
----
-
-## 📚 Ce que Chaque Compagnon Nous Enseigne
-
-### Tableau Récapitulatif
-
-| Leçon | Compagnon | Enseignement Principal |
-|-------|-----------|------------------------|
-| 1 | **Abū Bakr** | La foi sans hésitation |
-| 2 | **'Umar** | La transformation par la vérité |
-| 3 | **'Uthmān** | La pudeur et la générosité silencieuse |
-| 4 | **'Alī** | Le savoir et le courage |
-| 5 | **Les Dix Promis** | L'excellence dans différents domaines |
-| 6 | **Khadīja & 'Ā'isha** | Le soutien et la transmission du savoir |
-| 7 | **Les Opprimés** | La résistance par la foi |
-| 8 | **Khālid** | Mettre ses talents au service d'Allah |
-| 9 | **Ibn 'Abbās & Ibn 'Umar** | La quête du savoir et le suivi scrupuleux |
-| 10 | **Les Anṣār** | L'accueil et le partage |
-| 11 | **Fāṭima & Ahl al-Bayt** | L'amour et l'équilibre |
-
----
-
-# Partie I : Les Leçons Transversales 🎯
-
-## 💪 1. La Foi Face aux Épreuves
-
-### Le Modèle des Opprimés
-
-Bilāl sous les rochers : **« Aḥad, Aḥad »**
-
-<div class="scene-box">
-
-**💪 Application Aujourd'hui**
-
-**😰 QUAND TU SOUFFRES POUR TA FOI**
-- Moqueries pour ta pratique
-- Pression au travail pour des compromis
-- Difficultés familiales à cause de l'Islam
-
-**💡 RAPPELLE-TOI**
-Les Compagnons ont été TORTURÉS. Tes épreuves sont réelles — mais tu peux les surmonter.
-
-**🤲 DIS COMME BILĀL**
-« Aḥad » — Allah est Un. Il me suffit.
-
-</div>
-
----
-
-## 📖 2. Le Savoir Comme Priorité
-
-### Le Modèle d'Ibn 'Abbās
-
-Il dormait **devant les portes** des Compagnons pour apprendre.
-
-### Application Pratique
-
-| Son Exemple | Ton Application |
-|-------------|-----------------|
-| Chercher le savoir activement | Prendre des cours, lire, questionner |
-| Vérifier les sources | Ne pas croire tout ce qui circule |
-| Enseigner à d'autres | Partager ce que tu apprends |
-
----
-
-## 🤝 3. L'Unité de la Oumma
-
-### Le Modèle d'al-Ḥasan
-
-Il a **abdiqué** pour éviter une guerre civile.
-
-> « L'unité de la Oumma vaut plus que mon pouvoir personnel. »
-
-### Questions à se Poser
-
-- Est-ce que je divise ou je rassemble ?
-- Est-ce que mes paroles créent de la fitna ?
-- Suis-je prêt à renoncer à « avoir raison » pour la paix ?
-
----
-
-## 💰 4. La Générosité Sans Limites
-
-### Le Modèle de 'Uthmān
-
-Il a acheté le puits de Rūma pour **tous** les musulmans — gratuitement.
-
-### Le Modèle des Anṣār
-
-> **﴿ وَيُؤْثِرُونَ عَلَىٰ أَنفُسِهِمْ وَلَوْ كَانَ بِهِمْ خَصَاصَةٌ ﴾**
-
-### Échelle de Générosité
-
-<div class="scene-box">
-
-**📈 Niveaux de Générosité**
-
-**Niveau 1 :** Donner son SURPLUS (ce dont tu n'as pas besoin)
-
-**Niveau 2 :** Donner une PART SIGNIFICATIVE (ça te coûte quelque chose)
-
-**Niveau 3 :** Donner ALORS QUE TU ES DANS LE BESOIN (niveau des Anṣār)
-
-**📍 Où es-tu sur cette échelle ?**
-
-</div>
-
----
-
-## 🔄 5. La Capacité de Changer
-
-### Le Modèle de 'Umar et Khālid
-
-Deux hommes qui ont combattu **contre** l'Islam.
-
-Puis ils sont devenus ses **plus grands défenseurs**.
-
-### La Leçon
-
-- **Personne** n'est trop loin pour revenir
-- Le passé ne définit pas le futur
-- L'Islam efface ce qui précède
-
----
-
-# Partie II : Comment Ils ont Transmis l'Islam 📜
-
-## 🕌 La Chaîne du Savoir
-
-<div class="scene-box">
-
-**📜 La Transmission**
-
-Le Prophète ﷺ
-↓
-Les Compagnons (1200+ rapporteurs de hadiths)
-↓
-Les Tābi'ūn (ceux qui les ont rencontrés)
-↓
-Les Tābi' al-Tābi'īn
-↓
-Les grands Imams (Mālik, Abū Ḥanīfa, al-Shāfi'ī, Aḥmad)
-↓
-[...]
-↓
-**TOI** (aujourd'hui)
-
-</div>
-
-### Ce que les Compagnons ont Transmis
-
-| Domaine | Contribution |
-|---------|--------------|
-| **Coran** | Mémorisation et écriture |
-| **Hadith** | Transmission des paroles et actes du Prophète ﷺ |
-| **Fiqh** | Premiers jugements et fatāwā |
-| **Sīra** | Récits de la vie du Prophète ﷺ |
-| **Exemple** | Modèle vivant de l'Islam |
-
----
-
-## 📊 Les Chiffres de la Transmission
-
-| Compagnon | Hadiths Rapportés |
-|-----------|-------------------|
-| Abū Hurayra | ~5374 |
-| Ibn 'Umar | ~2630 |
-| Anas ibn Mālik | ~2286 |
-| 'Ā'isha | ~2210 |
-| Ibn 'Abbās | ~1660 |
-| Jābir ibn 'Abd Allāh | ~1540 |
-
-Sans eux, nous n'aurions **rien** de la Sunna.
-
----
-
-# Partie III : Les Compagnons et Nous 🪞
-
-## 🤔 Questions de Réflexion
-
-### Sur Abū Bakr
-
-> Est-ce que je suis le **premier** à répondre quand l'Islam a besoin de moi ?
-> Ou est-ce que j'attends que les autres agissent ?
-
-### Sur 'Umar
-
-> Est-ce que je suis capable de reconnaître mes **erreurs** et de changer ?
-> Ou est-ce que mon ego me bloque ?
-
-### Sur 'Uthmān
-
-> Ma générosité est-elle **visible** pour impressionner ?
-> Ou **secrète** pour plaire à Allah seul ?
-
-### Sur 'Alī
-
-> Est-ce que je cherche le **savoir** autant que je cherche le confort ?
-> Est-ce que je transmets ce que j'apprends ?
-
-### Sur les Opprimés
-
-> Dans mes petites épreuves quotidiennes, ai-je leur **patience** ?
-
-### Sur les Anṣār
-
-> Est-ce que j'**accueille** vraiment les autres ?
-> Ou est-ce que je reste dans ma zone de confort ?
-
----
-
-## 💎 Leçons à Retenir — Synthèse du Cours
-
-### Ce qu'ils nous ont Laissé
-
-Les Compagnons ne nous ont pas laissé d'argent ou de palais — ils nous ont laissé **bien plus** :
-
-1. **Le Coran** — ils l'ont mémorisé et nous l'ont transmis lettre par lettre
-2. **La Sunna** — ils l'ont vécue avec le Prophète ﷺ et l'ont rapportée fidèlement
-3. **L'exemple** — ils nous ont montré comment vivre l'Islam concrètement
-4. **L'unité** — ils ont construit une Oumma unie à partir de tribus rivales
-5. **L'espoir** — ils ont prouvé que des humains ordinaires peuvent accomplir l'extraordinaire
-
-### Le Message Final
-
-Ils étaient **des humains comme nous** : ils erraient, se repentaient, patientaient, triomphaient.
-
-Ils n'étaient pas des anges — mais **des humains qui ont choisi Allah, et qu'Allah a choisis**.
-
-Et toi... **que choisis-tu ?**
-
----
-
-## 🌟 Ton Rôle Maintenant
-
-### Tu es un Maillon de la Chaîne
-
-<div class="scene-box">
-
-**🔗 Le Relais de la Foi**
-
-Les Compagnons ont reçu du Prophète ﷺ
-↓
-Ils ont transmis aux générations suivantes
-↓
-[14 siècles de transmission]
-↓
-**TU AS REÇU** cet héritage
-↓
-❓ **QU'EN FAIS-TU ?**
-
-✓ Le vis-tu ?
-✓ Le transmets-tu ?
-✓ Le défends-tu ?
-
-</div>
-
----
-
-## 🤲 Du'ā' Final
-
-> **اللَّهُمَّ ارْضَ عَنْ أَصْحَابِ نَبِيِّكَ، وَاجْعَلْنَا مِمَّنْ يَتَّبِعُ آثَارَهُمْ**
+> *« Les gens disent : "Abū Hurayra rapporte beaucoup !" S'il n'y avait pas deux versets dans le Livre d'Allah, je n'aurais rapporté aucun hadith. Puis il récitait les versets sur ceux qui cachent ce qu'Allah a fait descendre. Nos frères parmi les émigrés étaient occupés par les affaires des marchés, et nos frères parmi les Anṣār étaient occupés par le travail de leurs biens ; et Abū Hurayra restait collé au Messager d'Allah ﷺ, pour de quoi se remplir le ventre : il assistait à ce à quoi ils n'assistaient pas, et il retenait ce qu'ils ne retenaient pas. »*
 >
-> *"Ô Allah, sois satisfait des Compagnons de Ton Prophète, et fais de nous de ceux qui suivent leurs traces."*
+> — **[Al-Bukhari (118)]**
+
+Les deux versets sont [Al-Baqarah : 159-160]. Abū Hurayra raconte aussi qu'il se plaignit un jour d'oublier ; le Prophète ﷺ lui dit d'étendre son manteau, y fit un geste des deux mains, puis lui dit de le refermer : *« Je n'ai plus rien oublié après cela »* (al-Bukhārī 119). Voilà pourquoi nous connaissons aujourd'hui la Sunna : des hommes et des femmes ont tout laissé pour la retenir, puis l'ont transmise.
 
 ---
 
-## 📊 Résumé du Cours
+## 🌟 1. Ce que le Coran Dit d'Eux
 
-| # | Leçon | Thème Central |
-|---|-------|---------------|
-| 1 | Abū Bakr | La foi immédiate |
-| 2 | 'Umar | La transformation |
-| 3 | 'Uthmān | La générosité pudique |
-| 4 | 'Alī | Le savoir et le courage |
-| 5 | Les Dix | L'excellence diverse |
-| 6 | Khadīja & 'Ā'isha | Le soutien féminin |
-| 7 | Les Opprimés | La résistance |
-| 8 | Khālid | Le talent au service de l'Islam |
-| 9 | Les Jeunes | La quête du savoir |
-| 10 | Les Anṣār | L'accueil et le partage |
-| 11 | Ahl al-Bayt | L'amour équilibré |
-| 12 | L'Héritage | Ton rôle aujourd'hui |
+> **﴿ وَالسَّابِقُونَ الْأَوَّلُونَ مِنَ الْمُهَاجِرِينَ وَالْأَنْصَارِ وَالَّذِينَ اتَّبَعُوهُمْ بِإِحْسَانٍ رَضِيَ اللَّهُ عَنْهُمْ وَرَضُوا عَنْهُ وَأَعَدَّ لَهُمْ جَنَّاتٍ تَجْرِي تَحْتَهَا الْأَنْهَارُ خَالِدِينَ فِيهَا أَبَدًا ۚ ذَٰلِكَ الْفَوْزُ الْعَظِيمُ ﴾**
+>
+> *« Les tout premiers [croyants] parmi les Emigrés et les Auxiliaires et ceux qui les ont suivis dans un beau comportement, Allah les agrée, et ils L'agréent. Il a préparé pour eux des Jardins sous lesquels coulent les ruisseaux, et ils y demeureront éternellement. Voilà l'énorme succès! »*
+>
+> — **[At-Tawbah : 100]**
 
----
+> **﴿ مُحَمَّدٌ رَسُولُ اللَّهِ ۚ وَالَّذِينَ مَعَهُ أَشِدَّاءُ عَلَى الْكُفَّارِ رُحَمَاءُ بَيْنَهُمْ ﴾**
+>
+> *« Muhammad est le Messager d'Allah. Et ceux qui sont avec lui sont durs envers les mécréants, miséricordieux entre eux. »*
+>
+> — **[Al-Fath : 29]**
 
-## 📚 Pour Aller Plus Loin
-
-| Type | Recommandation |
-|------|----------------|
-| **Livre** | *Hayāt al-Ṣaḥāba* de al-Kandahlawī |
-| **Livre** | *al-Iṣāba* d'Ibn Ḥajar |
-| **Série** | *Siyar A'lām al-Nubalā'* de al-Dhahabī |
-| **Audio** | Cours sur les Compagnons (nombreux shuyūkh) |
+Vous les avez vus, dans ce cours, « miséricordieux entre eux » : Abū Bakr à genoux pour défendre 'Umar, Sa'īd ibn Zayd défendant 'Alī, Ibn 'Umar défendant 'Uthmān, Zaynab refusant de calomnier 'Ā'isha.
 
 ---
 
-**رَضِيَ اللَّهُ عَنْهُمْ أَجْمَعِينَ**
+## 🛡️ 2. Leur Rang
 
-**Et Allah est plus Savant**
+> **« خَيْرُ النَّاسِ قَرْنِي، ثُمَّ الَّذِينَ يَلُونَهُمْ، ثُمَّ الَّذِينَ يَلُونَهُمْ، ثُمَّ يَجِيءُ قَوْمٌ تَسْبِقُ شَهَادَةُ أَحَدِهِمْ يَمِينَهُ وَيَمِينُهُ شَهَادَتَهُ »**
+>
+> *« Les meilleurs des gens sont ceux de ma génération, puis ceux qui les suivent, puis ceux qui les suivent. Puis viendront des gens dont le témoignage devance le serment, et le serment devance le témoignage. »*
+>
+> — **[Al-Bukhari (3651)]**
 
-**رَبِّ زِدْنِي عِلْمًا**
-`;
+> **« لاَ تَسُبُّوا أَصْحَابِي، فَلَوْ أَنَّ أَحَدَكُمْ أَنْفَقَ مِثْلَ أُحُدٍ ذَهَبًا مَا بَلَغَ مُدَّ أَحَدِهِمْ وَلاَ نَصِيفَهُ »**
+>
+> *« N'insultez pas mes Compagnons : si l'un de vous dépensait l'équivalent du mont Uḥud en or, il n'atteindrait pas la poignée de l'un d'eux, ni même sa moitié. »*
+>
+> — **[Al-Bukhari (3673)]**
+
+> **« النُّجُومُ أَمَنَةٌ لِلسَّمَاءِ فَإِذَا ذَهَبَتِ النُّجُومُ أَتَى السَّمَاءَ مَا تُوعَدُ وَأَنَا أَمَنَةٌ لأَصْحَابِي فَإِذَا ذَهَبْتُ أَتَى أَصْحَابِي مَا يُوعَدُونَ وَأَصْحَابِي أَمَنَةٌ لأُمَّتِي فَإِذَا ذَهَبَ أَصْحَابِي أَتَى أُمَّتِي مَا يُوعَدُونَ »**
+>
+> *« Les étoiles sont une sécurité pour le ciel : quand les étoiles disparaîtront, viendra au ciel ce qui lui est promis. Je suis une sécurité pour mes Compagnons : quand je m'en irai, viendra à mes Compagnons ce qui leur est promis. Et mes Compagnons sont une sécurité pour ma communauté : quand mes Compagnons s'en iront, viendra à ma communauté ce qui lui est promis. »*
+>
+> — **[Muslim (2531)]**
+
+---
+
+## 📜 3. Une Chaîne qui Arrive Jusqu'à Vous
+
+Le jour du sacrifice, à Minā, le Prophète ﷺ termina son sermon par une consigne :
+
+> **« لِيُبَلِّغِ الشَّاهِدُ الْغَائِبَ، فَإِنَّ الشَّاهِدَ عَسَى أَنْ يُبَلِّغَ مَنْ هُوَ أَوْعَى لَهُ مِنْهُ »**
+>
+> *« Que celui qui est présent transmette à celui qui est absent : il se peut que celui qui est présent transmette à quelqu'un qui comprendra mieux que lui. »*
+>
+> — **[Al-Bukhari (67)]**
+
+Les Compagnons ont obéi. 'Uthmān a réuni la communauté sur un même texte du Coran (leçon 3), Ibn 'Abbās a passé un an à attendre une réponse (leçon 9), et les Compagnons allaient interroger 'Ā'isha (leçon 6). Et leur prudence était à la mesure de cette mission : 'Alī disait que tomber du ciel lui était plus cher que de mentir sur le Prophète ﷺ (al-Bukhārī 6930).
+
+---
+
+## 📋 4. Ce que Chacun Nous Laisse
+
+| Compagnon | Ce qu'il nous laisse | Le texte |
+|-----------|----------------------|----------|
+| **Abū Bakr** | Reconnaître ses torts | *« C'est moi qui ai été le plus injuste »* (al-Bukhārī 3661) |
+| **'Umar** | S'arrêter devant le Livre d'Allah | (al-Bukhārī 4642) |
+| **'Uthmān** | La pudeur, et l'unité de la prière | (Muslim 2401 ; al-Bukhārī 695) |
+| **'Alī** | Ne rien attribuer au Prophète ﷺ sans certitude | (al-Bukhārī 6930) |
+| **Les dix promis** | Craindre que la richesse soit une avance | (al-Bukhārī 1274) |
+| **Khadīja et 'Ā'isha** | Rassurer, et protéger sa langue | (al-Bukhārī 3, 4141) |
+| **Les opprimés** | Tenir bon : *« Un ! Un ! »* | (Ibn Mājah 150) |
+| **Khālid** | Défendre sans justifier l'erreur | (al-Bukhārī 1468, 4339) |
+| **Ibn 'Abbās et Ibn 'Umar** | Chercher le savoir et suivre la Sunna | (al-Bukhārī 4913, 166) |
+| **Les Anṣār** | Préférer les autres à soi-même | (al-Bukhārī 3798) |
+| **Fāṭima et al-Ḥasan** | Garder un secret, préférer la paix | (al-Bukhārī 3624, 2704) |
+
+---
+
+## 🤲 5. L'Invocation de Ceux qui Viennent Après
+
+Allah a enseigné aux générations suivantes ce qu'elles doivent dire de ces hommes et de ces femmes :
+
+> **﴿ وَالَّذِينَ جَاءُوا مِنْ بَعْدِهِمْ يَقُولُونَ رَبَّنَا اغْفِرْ لَنَا وَلِإِخْوَانِنَا الَّذِينَ سَبَقُونَا بِالْإِيمَانِ وَلَا تَجْعَلْ فِي قُلُوبِنَا غِلًّا لِلَّذِينَ آمَنُوا رَبَّنَا إِنَّكَ رَءُوفٌ رَحِيمٌ ﴾**
+>
+> *« Et [il appartient également] à ceux qui sont venus après eux en disant: “Seigneur, pardonne-nous, ainsi qu'à nos frères qui nous ont précédés dans la foi; et ne mets dans nos cœurs aucune rancœur pour ceux qui ont cru. Seigneur, Tu es Compatissant et Très Miséricordieux”. »*
+>
+> — **[Al-Hashr : 10]**
+
+---
+
+## 💭 Réflexion
+
+Abū Hurayra a retenu ce que d'autres n'avaient pas le temps d'entendre, puis il l'a transmis. Et vous, qu'avez-vous appris dans ce cours que vous pourriez transmettre cette semaine à quelqu'un qui en profitera peut-être mieux que vous ?
+
+---
+
+## 📚 Sources et Références
+
+| Ouvrage | Auteur |
+|---------|--------|
+| **Sahih Al-Bukhari** — n° 3, 67, 118, 119, 166, 695, 1274, 1468, 2704, 3591, 3624, 3651, 3661, 3673, 3798, 4141, 4339, 4642, 4913 et 6930 | Imam Al-Bukhari |
+| **Sahih Muslim** — n° 2401 et 2531 | Imam Muslim |
+| **Sunan Ibn Majah** — n° 150 | Imam Ibn Majah |
+
+> 💡 **D'où viennent ces paroles ?** Chaque récit de cette leçon vient du Coran ou des recueils de hadiths, avec son numéro. Nous avons retiré les « chiffres de la transmission » (nombres de hadiths par Compagnon) et les tableaux sans source de l'ancienne version, ainsi que les questions qui supposaient des récits non authentiques. Ce cours a été entièrement revu pour ne garder que le Coran et des hadiths authentiques numérotés : beaucoup de récits célèbres sur les Compagnons viennent des livres de Sîra et d'histoire, sans chaîne authentique, et nous les avons laissés de côté. Les savants ont consacré des livres entiers à la vie des Compagnons et à la critique de ces récits : pour aller plus loin, étudiez-les auprès d'un maître. Rapprochez-vous des savants et des enseignants de confiance de votre ville, et posez-leur vos questions. ﴿ Demandez donc aux gens du rappel si vous ne savez pas ﴾ [An-Nahl : 43]
+
+---
+
+**والله أعلم**
+`
