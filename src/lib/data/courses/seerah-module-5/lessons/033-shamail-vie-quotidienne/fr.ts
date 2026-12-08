@@ -1,289 +1,194 @@
 /**
- * Seerah Module 5 - Leçon 033 : La Vie Quotidienne du Prophète ﷺ
- * الشمائل النبوية
+ * Seerah Module 5 - Leçon 033 : La Vie Quotidienne du Prophète ﷺ (الشمائل)
+ * Version française : scène authentique, Coran et recueils authentiques numérotés
  */
 
-export const content = `# 📜 الشَّمَائِلُ النَّبَوِيَّة — La Vie Quotidienne du Prophète ﷺ
+export const content = `# 📜 La Vie Quotidienne du Prophète ﷺ : « Non, Comme la Lune »
 
-> **« وَإِنَّكَ لَعَلَىٰ خُلُقٍ عَظِيمٍ »**
-> 
-> « Et tu es certes d'un caractère immense. »
-> — **[Sourate Al-Qalam, 68:4]**
+> Des années après sa mort, ceux qui ne l'ont jamais vu interrogent ceux qui l'ont connu. Quelqu'un demande à al-Barā' ibn 'Āzib si son visage était comme un sabre : long et brillant comme une lame. La réponse vient aussitôt. (al-Bukhārī 3552)
 
----
+> **« أَكَانَ وَجْهُ النَّبِيِّ ﷺ مِثْلَ السَّيْفِ قَالَ لاَ بَلْ مِثْلَ الْقَمَرِ »**
+>
+> *« Le visage du Prophète ﷺ était-il comme un sabre ? » Il dit : « Non : comme la lune. »*
+>
+> — **[Al-Bukhari (3552)]**
 
-## 📖 Mise en Contexte
+À la même question, Jābir ibn Samura répondit : *« Non, il était comme le soleil et la lune, et il était rond »* (Muslim 2344). Les Compagnons ont gardé de lui des détails que seuls des proches remarquent : son visage, sa démarche, sa table, son sommeil, son sourire. On appelle *Shamā'il* ces qualités et ces habitudes. Allah a dit de lui :
 
-Le terme **Shamā'il** (شمائل) désigne les **qualités**, **caractéristiques** et **habitudes quotidiennes** du Prophète ﷺ. Cette science a été codifiée par l'Imam al-Tirmidhī (m. 279 H) dans son ouvrage *Al-Shamā'il al-Muḥammadiyya*.
-
-### 📋 Pourquoi Étudier les Shamā'il ?
-
-| Raison | Explication |
-|--------|-------------|
-| **Amour du Prophète** | Connaître ses habitudes intensifie notre attachement |
-| **Ittibā' (Suivi)** | Imiter sa vie quotidienne est une adoration |
-| **Uswa Ḥasana** | Il est notre « beau modèle » (Sourate 33:21) |
-| **Humaniser sans diminuer** | Voir sa grandeur dans les détails |
+> **﴿ وَإِنَّكَ لَعَلَىٰ خُلُقٍ عَظِيمٍ ﴾**
+>
+> *« Et tu es certes, d'une moralité éminente. »*
+>
+> — **[Al-Qalam : 4]**
 
 ---
 
-## 🌟 Description Physique
+## 🌕 1. Son Visage et son Allure
 
-### 1️⃣ Portrait Général
+Anas ibn Mālik le décrit :
 
-> **« كَانَ رَسُولُ اللهِ ﷺ لَيْسَ بِالطَّوِيلِ البَائِنِ وَلاَ بِالقَصِيرِ، وَلاَ بِالأَبْيَضِ الأَمْهَقِ وَلاَ بِالآدَمِ، وَلاَ بِالجَعْدِ القَطَطِ وَلاَ بِالسَّبْطِ »**
-> 
-> Anas dit : « Le Messager d'Allah ﷺ n'était ni excessivement grand ni petit, ni d'une blancheur éclatante ni brun foncé. Ses cheveux n'étaient ni très bouclés ni complètement lisses. »
-> — **[Al-Bukhārī 3547, Muslim 2338]**
+> **« كَانَ رَسُولُ اللَّهِ ﷺ لَيْسَ بِالطَّوِيلِ الْبَائِنِ وَلاَ بِالْقَصِيرِ، وَلاَ بِالأَبْيَضِ الأَمْهَقِ، وَلَيْسَ بِالآدَمِ وَلَيْسَ بِالْجَعْدِ الْقَطَطِ وَلاَ بِالسَّبْطِ »**
+>
+> *« Le Messager d'Allah ﷺ n'était ni d'une grande taille excessive, ni petit ; ni d'un blanc blafard, ni brun ; ses cheveux n'étaient ni crépus, ni raides. »*
+>
+> — **[Al-Bukhari (3548)]**
 
-### 2️⃣ Caractéristiques Distinctives
+Et il ajoute qu'à sa mort, *« il n'y avait pas vingt cheveux blancs dans sa tête et sa barbe »* (al-Bukhārī 3548). Al-Barā' précise qu'il était de taille moyenne, large d'épaules, avec des cheveux qui atteignaient le lobe de ses oreilles : *« Je l'ai vu dans un habit rouge : je n'ai jamais rien vu de plus beau que lui »* (al-Bukhārī 3551).
 
-| Trait | Description |
-|-------|-------------|
-| **Visage** | Lumineux comme la pleine lune, légèrement rond |
-| **Yeux** | Noirs avec un blanc pur, longs cils |
-| **Sourcils** | Arqués, fins, ne se rejoignant pas |
-| **Nez** | Droit, légèrement aquilin, distingué |
-| **Barbe** | Fournie, noire avec quelques poils blancs |
-| **Cheveux** | Noirs, ondulés, jusqu'aux épaules |
-| **Teint** | Lumineux, rosé sur blanc |
-| **Mains** | Douces comme la soie, parfumées |
+Anas, qui le servit dix ans, se souvenait de sa main et de son parfum :
 
-> **« كَانَ وَجْهُ رَسُولِ اللهِ ﷺ مِثْلَ الشَّمْسِ وَالقَمَر، وَكَانَ مُسْتَدِيرًا »**
-> 
-> Jābir ibn Samura dit : « Le visage du Messager d'Allah ﷺ était comme le soleil et la lune, et il était rond. »
-> — **[Muslim 2344]**
+> **« مَا مَسِسْتُ حَرِيرًا وَلاَ دِيبَاجًا أَلْيَنَ مِنْ كَفِّ النَّبِيِّ ﷺ، وَلاَ شَمِمْتُ رِيحًا قَطُّ أَوْ عَرْفًا قَطُّ أَطْيَبَ مِنْ رِيحِ أَوْ عَرْفِ النَّبِيِّ ﷺ »**
+>
+> *« Je n'ai jamais touché de soie ni de brocart plus doux que la paume du Prophète ﷺ, et je n'ai jamais senti de parfum ni d'odeur plus agréable que le parfum ou l'odeur du Prophète ﷺ. »*
+>
+> — **[Al-Bukhari (3561)]**
 
-### 3️⃣ Le Sceau de la Prophétie (خاتم النبوة)
-
-> **« رَأَيْتُ خَاتَمَ النُّبُوَّةِ بَيْنَ كَتِفَيْهِ، كَبَيْضَةِ الحَمَامَةِ »**
-> 
-> « J'ai vu le sceau de la prophétie entre ses épaules, comme un œuf de pigeon. »
-> — **[Muslim 2346]**
+Entre ses épaules, Jābir ibn Samura vit le sceau de la prophétie, *« comme un œuf de pigeon, semblable à son corps »* (Muslim 2344).
 
 ---
 
-## 👘 Ses Vêtements
+## 👘 2. Ses Vêtements
 
-### 1️⃣ Style Vestimentaire
+> **« كَانَ أَحَبُّ الثِّيَابِ إِلَى النَّبِيِّ ﷺ أَنْ يَلْبَسَهَا الْحِبَرَةَ »**
+>
+> *« Le vêtement que le Prophète ﷺ préférait porter était la ḥibara », une étoffe rayée du Yémen.*
+>
+> — **[Al-Bukhari (5813)]**
 
-| Vêtement | Description |
-|----------|-------------|
-| **Qamīṣ (chemise)** | Sa pièce préférée, jusqu'aux mi-tibias |
-| **Izār (pagne)** | Tissu enroulé à la taille |
-| **Ridā' (manteau)** | Drapé sur les épaules |
-| **Burda (cape)** | Cape rayée du Yémen qu'il affectionnait |
-| **'Imāma (turban)** | Noir, parfois avec queue pendante |
-| **Na'layn (sandales)** | Deux lanières, cuir simple |
+Il recommandait le blanc : *« Le meilleur de vos vêtements est le blanc : portez-le, et ensevelissez-y vos morts »* (Ibn Mājah 3566). Le jour de la conquête de La Mecque, il entra coiffé d'un turban noir (Muslim 1358). Ses sandales avaient deux lanières (al-Bukhārī 3107). Et il aimait commencer par la droite :
 
-### 2️⃣ Couleurs Préférées
-
-> **« أَحَبُّ الثِّيَابِ إِلَى رَسُولِ اللهِ ﷺ القَمِيصُ الأَبْيَضُ »**
-> 
-> « Les vêtements les plus aimés du Prophète ﷺ étaient les blancs. »
-> — **[Ibn Mājah 3566]**
-
-### 3️⃣ Commencer par la Droite
-
-> **« كَانَ النَّبِيُّ ﷺ يُحِبُّ التَّيَمُّنَ فِي تَنَعُّلِهِ وَتَرَجُّلِهِ وَطُهُورِهِ »**
-> 
-> « Le Prophète ﷺ aimait commencer par la droite en mettant ses chaussures, en se peignant et en se purifiant. »
-> — **[Al-Bukhārī 168]**
+> **« كَانَ النَّبِيُّ ﷺ يُعْجِبُهُ التَّيَمُّنُ فِي تَنَعُّلِهِ وَتَرَجُّلِهِ وَطُهُورِهِ »**
+>
+> *« Le Prophète ﷺ aimait commencer par la droite pour se chausser, se peigner et se purifier. »*
+>
+> — **[Al-Bukhari (168)]**
 
 ---
 
-## 🍽️ Son Alimentation
+## 🍽️ 3. Sa Table
 
-### 1️⃣ Principes Alimentaires
+> **« مَا عَابَ النَّبِيُّ ﷺ طَعَامًا قَطُّ، إِنِ اشْتَهَاهُ أَكَلَهُ، وَإِلاَّ تَرَكَهُ »**
+>
+> *« Le Prophète ﷺ n'a jamais critiqué un plat : s'il en avait envie, il le mangeait ; sinon, il le laissait. »*
+>
+> — **[Al-Bukhari (3563)]**
 
-> **« مَا مَلأَ آدَمِيٌّ وِعَاءً شَرًّا مِنْ بَطْنٍ، بِحَسْبِ ابْنِ آدَمَ أُكُلاَتٌ يُقِمْنَ صُلْبَهُ، فَإِنْ كَانَ لاَ مَحَالَةَ: فَثُلُثٌ لِطَعَامِهِ، وَثُلُثٌ لِشَرَابِهِ، وَثُلُثٌ لِنَفَسِهِ »**
-> 
-> « Le fils d'Adam ne remplit pas de récipient pire que son ventre. Quelques bouchées suffisent pour maintenir son dos. S'il doit manger plus : un tiers pour la nourriture, un tiers pour la boisson, un tiers pour le souffle. »
-> — **[Al-Tirmidhī 2380]**
+'Umar ibn Abī Salama, élevé dans sa maison, se souvenait d'un repas de son enfance :
 
-### 2️⃣ Aliments Favoris
+> **« كُنْتُ غُلاَمًا فِي حَجْرِ رَسُولِ اللَّهِ ﷺ وَكَانَتْ يَدِي تَطِيشُ فِي الصَّحْفَةِ فَقَالَ لِي رَسُولُ اللَّهِ ﷺ يَا غُلاَمُ سَمِّ اللَّهَ، وَكُلْ بِيَمِينِكَ وَكُلْ مِمَّا يَلِيكَ . فَمَا زَالَتْ تِلْكَ طِعْمَتِي بَعْدُ »**
+>
+> *« J'étais un garçon sous la tutelle du Messager d'Allah ﷺ, et ma main allait de tous côtés dans le plat. Le Messager d'Allah ﷺ me dit : "Mon garçon, prononce le nom d'Allah, mange de ta main droite, et mange de ce qui est devant toi." Depuis, c'est ainsi que je mange. »*
+>
+> — **[Al-Bukhari (5376)]**
 
-| Aliment | Hadith |
-|---------|--------|
-| **Miel** | Il l'aimait beaucoup — **[Al-Bukhārī 5682]** |
-| **Dattes** | Nourriture de base à Médine |
-| **Viande d'épaule** | Sa partie préférée — **[Al-Bukhārī 5408]** |
-| **Tharīd** | Pain émietté dans la viande — **[Al-Bukhārī 5419]** |
-| **Citrouille (Dubbā')** | Il la recherchait dans le plat — **[Muslim 2041]** |
+Il aimait les douceurs et le miel (al-Bukhārī 5431). Un tailleur l'invita un jour à un repas : Anas le vit chercher la courge tout autour du plat, *« et depuis ce jour, je n'ai cessé d'aimer la courge »* (al-Bukhārī 2092). Il enseignait aussi la mesure :
 
-### 3️⃣ Manières de Table
+> **« مَا مَلأَ آدَمِيٌّ وِعَاءً شَرًّا مِنْ بَطْنٍ بِحَسْبِ ابْنِ آدَمَ أُكُلاَتٌ يُقِمْنَ صُلْبَهُ فَإِنْ كَانَ لاَ مَحَالَةَ فَثُلُثٌ لِطَعَامِهِ وَثُلُثٌ لِشَرَابِهِ وَثُلُثٌ لِنَفَسِهِ »**
+>
+> *« Le fils d'Adam ne remplit pas de récipient pire que son ventre. Il suffit au fils d'Adam de quelques bouchées qui lui tiennent le dos droit ; s'il doit absolument manger plus, alors un tiers pour sa nourriture, un tiers pour sa boisson et un tiers pour son souffle. »*
+>
+> — **[At-Tirmidhi (2380)]**
 
-| Règle | Pratique |
+Et sa table était souvent vide. 'Ā'isha le raconta à son neveu 'Urwa :
+
+> **« إِنْ كُنَّا لَنَنْظُرُ إِلَى الْهِلاَلِ ثُمَّ الْهِلاَلِ، ثَلاَثَةَ أَهِلَّةٍ فِي شَهْرَيْنِ، وَمَا أُوقِدَتْ فِي أَبْيَاتِ رَسُولِ اللَّهِ ﷺ نَارٌ. فَقُلْتُ يَا خَالَةُ مَا كَانَ يُعِيشُكُمْ قَالَتِ الأَسْوَدَانِ التَّمْرُ وَالْمَاءُ، إِلاَّ أَنَّهُ قَدْ كَانَ لِرَسُولِ اللَّهِ ﷺ جِيرَانٌ مِنَ الأَنْصَارِ كَانَتْ لَهُمْ مَنَائِحُ، وَكَانُوا يَمْنَحُونَ رَسُولَ اللَّهِ ﷺ مِنْ أَلْبَانِهِمْ، فَيَسْقِينَا »**
+>
+> *« Nous regardions le croissant de lune, puis un autre, puis un autre : trois croissants en deux mois, et aucun feu n'était allumé dans les maisons du Messager d'Allah ﷺ. » Je dis : « Ma tante, de quoi viviez-vous ? » Elle dit : « Des deux noirs : les dattes et l'eau. Mais le Messager d'Allah ﷺ avait des voisins parmi les Anṣār, qui avaient des bêtes laitières : ils lui offraient de leur lait, et il nous en donnait à boire. »*
+>
+> — **[Al-Bukhari (2567)]**
+
+---
+
+## 🛏️ 4. Son Sommeil
+
+> **« كَانَ فِرَاشُ رَسُولِ اللَّهِ ﷺ مِنْ أَدَمٍ، وَحَشْوُهُ مِنْ لِيفٍ »**
+>
+> *« Le matelas du Messager d'Allah ﷺ était de cuir, rembourré de fibres de palmier. »*
+>
+> — **[Al-Bukhari (6456)]**
+
+Il enseigna à al-Barā' : *« Quand tu vas te coucher, fais tes ablutions comme pour la prière, puis allonge-toi sur le côté droit »* (al-Bukhārī 247). Il recommandait d'épousseter son lit avant de s'y coucher (al-Bukhārī 6320) ; il récitait les trois dernières sourates en soufflant dans ses mains (al-Bukhārī 5017), et au réveil il louait Celui qui rend la vie après le sommeil (al-Bukhārī 6312).
+
+---
+
+## 😊 5. Son Sourire et sa Parole
+
+Anas raconte :
+
+> **« كَانَ النَّبِيُّ ﷺ أَحْسَنَ النَّاسِ خُلُقًا، وَكَانَ لِي أَخٌ يُقَالُ لَهُ أَبُو عُمَيْرٍ ـ قَالَ أَحْسِبُهُ فَطِيمٌ ـ وَكَانَ إِذَا جَاءَ قَالَ يَا أَبَا عُمَيْرٍ مَا فَعَلَ النُّغَيْرُ . نُغَرٌ كَانَ يَلْعَبُ بِهِ »**
+>
+> *« Le Prophète ﷺ était le meilleur des hommes par le caractère. J'avais un petit frère, appelé Abū 'Umayr, qui venait d'être sevré, je crois. Quand il venait, il lui disait : "Abū 'Umayr, qu'a fait le petit moineau ?", un petit oiseau avec lequel il jouait. »*
+>
+> — **[Al-Bukhari (6203)]**
+
+Il ne riait pas aux éclats : *« Je n'ai jamais vu le Prophète ﷺ rire aux éclats au point de voir le fond de sa gorge : il ne faisait que sourire »*, dit 'Ā'isha (al-Bukhārī 6092). Jarīr ibn 'Abd Allāh ajoute : *« Depuis que j'ai embrassé l'islam, il ne m'a jamais refusé sa porte, et il ne m'a jamais vu sans me sourire »* (al-Bukhārī 3035).
+
+Sa parole était posée :
+
+> **« كَانَ يُحَدِّثُ حَدِيثًا لَوْ عَدَّهُ الْعَادُّ لأَحْصَاهُ »**
+>
+> *« Il parlait de telle façon que, si quelqu'un avait voulu compter ses mots, il l'aurait pu. »*
+>
+> — **[Al-Bukhari (3567)]**
+
+Et elle était claire : *« un discours distinct, que comprenaient tous ceux qui l'entendaient »* (Abū Dāwūd 4839).
+
+---
+
+## 🏠 6. Sa Maison et ses Nuits
+
+La nuit, 'Ā'isha dormait devant lui pendant qu'il priait :
+
+> **« كُنْتُ أَنَامُ بَيْنَ يَدَىْ رَسُولِ اللَّهِ ﷺ وَرِجْلاَىَ فِي قِبْلَتِهِ، فَإِذَا سَجَدَ غَمَزَنِي، فَقَبَضْتُ رِجْلَىَّ، فَإِذَا قَامَ بَسَطْتُهُمَا. قَالَتْ وَالْبُيُوتُ يَوْمَئِذٍ لَيْسَ فِيهَا مَصَابِيحُ »**
+>
+> *« Je dormais devant le Messager d'Allah ﷺ, les jambes dans la direction de sa prière. Quand il se prosternait, il me touchait, et je repliais les jambes ; quand il se relevait, je les étendais. Il n'y avait pas de lampes dans les maisons, en ce temps-là. »*
+>
+> — **[Al-Bukhari (382)]**
+
+Le jour, il était au service de sa famille (al-Bukhārī 676) ; la nuit, il priait longuement :
+
+> **« إِنْ كَانَ النَّبِيُّ ﷺ لَيَقُومُ لِيُصَلِّيَ حَتَّى تَرِمُ قَدَمَاهُ أَوْ سَاقَاهُ، فَيُقَالُ لَهُ فَيَقُولُ أَفَلاَ أَكُونُ عَبْدًا شَكُورًا »**
+>
+> *« Le Prophète ﷺ se tenait debout en prière jusqu'à ce que ses pieds, ou ses jambes, enflent. On lui en parlait, et il disait : "Ne serais-je pas un serviteur reconnaissant ?" »*
+>
+> — **[Al-Bukhari (1130)]**
+
+Il jeûnait aussi : 'Ā'isha ne le vit jamais jeûner un mois entier en dehors de Ramadan, *« et je ne l'ai vu jeûner nulle part autant qu'en Sha'bān »* (al-Bukhārī 1969).
+
+---
+
+## 📚 Ce que cette Leçon Nous Apprend
+
+| Leçon | Le texte |
 |-------|----------|
-| **Bismillah** | Toujours avant de manger |
-| **Main droite** | Manger de la main droite |
-| **Ce qui est devant soi** | Ne pas étendre la main au loin |
-| **Alhamdulillah** | Après avoir fini |
-
-> **« سَمِّ اللهَ، وَكُلْ بِيَمِينِكَ، وَكُلْ مِمَّا يَلِيكَ »**
-> 
-> « Prononce le nom d'Allah, mange de ta main droite, et mange de ce qui est devant toi. »
-> — **[Al-Bukhārī 5376, Muslim 2022]**
+| 🌕 **Une beauté que l'on se racontait** | *« Non : comme la lune »* (al-Bukhārī 3552) |
+| 🍽️ **Ne pas critiquer la nourriture** | *« Il n'a jamais critiqué un plat »* (al-Bukhārī 3563) |
+| 🤲 **Les manières de table** | *« Prononce le nom d'Allah, mange de ta main droite »* (al-Bukhārī 5376) |
+| 🌾 **Se contenter de peu** | *« Les dattes et l'eau »* (al-Bukhārī 2567) |
+| 😊 **Le sourire et la tendresse** | *« Abū 'Umayr, qu'a fait le petit moineau ? »* (al-Bukhārī 6203) |
+| 🌙 **L'adoration par gratitude** | *« Ne serais-je pas un serviteur reconnaissant ? »* (al-Bukhārī 1130) |
 
 ---
 
-## 🛏️ Son Sommeil
+## 💭 Réflexion
 
-### 1️⃣ Avant le Coucher
-
-| Pratique | Hadith |
-|----------|--------|
-| **Wuḍū'** | Faire les ablutions — **[Al-Bukhārī 247]** |
-| **Dépoussiérer le lit** | Trois fois avec le bord du vêtement — **[Al-Bukhārī 6320]** |
-| **Āyat al-Kursī** | Protection nocturne — **[Al-Bukhārī 2311]** |
-| **Les 3 Qul** | Souffler dans les mains et passer sur le corps — **[Al-Bukhārī 5017]** |
-| **Côté droit** | Dormir sur le côté droit |
-
-### 2️⃣ Son Lit
-
-> **« كَانَ فِرَاشُ النَّبِيِّ ﷺ مِنْ أَدَمٍ حَشْوُهُ لِيفٌ »**
-> 
-> « Le lit du Prophète ﷺ était en cuir rempli de fibres de palmier. »
-> — **[Al-Bukhārī 6456]**
-
-### 3️⃣ Au Réveil
-
-> **« الحَمْدُ للهِ الَّذِي أَحْيَانَا بَعْدَ مَا أَمَاتَنَا وَإِلَيْهِ النُّشُورُ »**
-> 
-> « Louange à Allah qui nous a redonné la vie après nous avoir fait mourir, et vers Lui est la résurrection. »
-> — **[Al-Bukhārī 6312]**
+Un enfant qu'il appelait par son surnom, un garçon à qui il apprenait à manger, des voisins qui partageaient leur lait : sa grandeur se voyait dans les petites choses. Et vous, quelle habitude de sa journée pourriez-vous faire vôtre cette semaine : un sourire, une parole posée, un repas sans critique ?
 
 ---
 
-## 😊 Son Caractère
+## 📚 Sources et Références
 
-### 1️⃣ Avec les Gens
+| Ouvrage | Auteur |
+|---------|--------|
+| **Sahih Al-Bukhari** — n° 168, 247, 382, 676, 1130, 1969, 2092, 2567, 3035, 3107, 3548, 3551, 3552, 3561, 3563, 3567, 5017, 5376, 5431, 5813, 6092, 6203, 6312, 6320 et 6456 | Imam Al-Bukhari |
+| **Sahih Muslim** — n° 1358 et 2344 | Imam Muslim |
+| **Jami' at-Tirmidhi** — n° 2380 | At-Tirmidhi |
+| **Sunan Abu Dawud** — n° 4839 | Abu Dawud |
+| **Sunan Ibn Majah** — n° 3566 | Ibn Majah |
 
-| Qualité | Manifestation |
-|---------|---------------|
-| **Douceur** | Jamais de parole blessante |
-| **Sourire** | Souriait constamment aux gens |
-| **Écoute** | Ne coupait jamais la parole |
-| **Modestie** | S'asseyait où il y avait de la place |
-| **Accessibilité** | Recevait tout le monde |
-
-> **« كَانَ رَسُولُ اللهِ ﷺ أَحْسَنَ النَّاسِ خُلُقًا »**
-> 
-> « Le Messager d'Allah ﷺ avait le meilleur caractère parmi les gens. »
-> — **[Al-Bukhārī 6203]**
-
-### 2️⃣ Son Rire
-
-> **« كَانَ ضَحِكُهُ ﷺ تَبَسُّمًا »**
-> 
-> « Son rire ﷺ était un sourire. »
-> — **[Al-Tirmidhī, Shamā'il 225]**
-
-### 3️⃣ Sa Parole
-
-> **« كَانَ كَلاَمُهُ ﷺ فَصْلاً يَفْهَمُهُ كُلُّ مَنْ سَمِعَهُ »**
-> 
-> « Sa parole ﷺ était claire et distincte, comprise par tous ceux qui l'entendaient. »
-> — **[Abū Dāwūd 4839]**
+> 💡 **D'où viennent ces paroles ?** Chaque récit de cette leçon vient du Coran ou des recueils de hadiths, avec son numéro. Nous n'avons pas repris le tableau de ses traits (nez, sourcils, yeux, teint), qui ne vient pas de ces recueils, ni la phrase « son rire était un sourire » attribuée aux *Shamā'il* d'at-Tirmidhī, que nous n'avons pas vérifiée (le récit de 'Ā'isha rapporté par al-Bukhārī dit la même chose) ; ni la description de sa maison (matériaux, lampes à huile : al-Bukhārī 382 dit au contraire qu'il n'y avait pas de lampes), la liste de ses tâches domestiques ou le détail de ses turbans, faute de source vérifiée. Pour aller plus loin, étudiez les *Shamā'il* auprès d'un maître : rapprochez-vous des savants et des enseignants de confiance de votre ville, et posez-leur vos questions. ﴿ Demandez donc aux gens du rappel si vous ne savez pas ﴾ [An-Nahl : 43]
 
 ---
 
-## 🏠 Sa Maison
-
-### 1️⃣ Description
-
-| Aspect | Détail |
-|--------|--------|
-| **Taille** | Petites pièces (ḥujurāt) |
-| **Matériaux** | Briques d'argile, toit de palmes |
-| **Mobilier** | Très simple, le strict nécessaire |
-| **Éclairage** | Lampes à huile |
-
-### 2️⃣ Vie Familiale
-
-> **« كَانَ ﷺ فِي مِهْنَةِ أَهْلِهِ، فَإِذَا حَضَرَتِ الصَّلاَةُ خَرَجَ إِلَى الصَّلاَةِ »**
-> 
-> 'Āisha dit : « Il ﷺ était au service de sa famille, et quand venait l'heure de la prière, il sortait prier. »
-> — **[Al-Bukhārī 676]**
-
-### 3️⃣ Ses Tâches Domestiques
-
-- Raccommodait ses vêtements
-- Réparait ses sandales
-- Trayait sa chèvre
-- Se servait lui-même
-
----
-
-## 🤲 Sa Dévotion
-
-### 1️⃣ Prière Nocturne
-
-> **« كَانَ يَقُومُ حَتَّى تَتَفَطَّرَ قَدَمَاهُ »**
-> 
-> 'Āisha dit : « Il priait la nuit jusqu'à ce que ses pieds se fendillent. »
-> — **[Al-Bukhārī 4837]**
-
-### 2️⃣ Son Jeûne
-
-| Type | Fréquence |
-|------|-----------|
-| **Lundi et Jeudi** | Régulièrement — **[Al-Tirmidhī 747]** |
-| **Jours blancs** | 13, 14, 15 de chaque mois — **[Al-Nasā'ī 2345]** |
-| **Sha'bān** | La majeure partie du mois — **[Al-Bukhārī 1969]** |
-| **'Āshūrā'** | 10 Muḥarram — **[Al-Bukhārī 2004]** |
-
-### 3️⃣ Ses Invocations
-
-Il avait des invocations pour **chaque situation** : réveil, repas, sortie, entrée, voyage, etc.
-
----
-
-## 📖 Leçons pour Aujourd'hui
-
-### 1️⃣ Équilibre de Vie
-
-- **Dévotion + vie familiale** — Il excellait dans les deux
-- **Travail + repos** — Ni excès ni négligence
-- **Sérieux + joie** — Plaisantait avec vérité
-
-### 2️⃣ Simplicité
-
-- **Mobilier minimal** — Contentement avec peu
-- **Nourriture simple** — Pas d'extravagance
-- **Vêtements modestes** — Propres mais simples
-
-### 3️⃣ Excellence du Caractère
-
-- **Patience** avec les ignorants
-- **Pardon** envers ceux qui l'offensaient
-- **Générosité** sans limites
-
----
-
-## 🎯 Conclusion
-
-Étudier les Shamā'il du Prophète ﷺ nous rapproche de lui et nous offre un modèle **complet et pratique** pour notre vie quotidienne. Chaque détail de sa vie est une leçon d'excellence.
-
-> **« لَقَدْ كَانَ لَكُمْ فِي رَسُولِ اللهِ أُسْوَةٌ حَسَنَةٌ »**
-> 
-> « Vous avez certes dans le Messager d'Allah un excellent modèle. »
-> — **[Sourate Al-Aḥzāb, 33:21]**
-
----
-
-## 📊 Points Clés à Retenir
-
-| # | Point |
-|---|-------|
-| 1 | **Shamā'il** = qualités et habitudes quotidiennes du Prophète ﷺ |
-| 2 | **Description physique** — Visage lumineux, taille moyenne, parfumé |
-| 3 | **Règle des tiers** — Un tiers nourriture, un tiers boisson, un tiers air |
-| 4 | **Service familial** — Il aidait à la maison |
-| 5 | **Excellence du caractère** — Le meilleur des gens en moralité |
-
----
-
-**صلى الله عليه وسلم**
-*Que la paix et les bénédictions soient sur lui*
+**والله أعلم**
 `;

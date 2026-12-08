@@ -1,470 +1,246 @@
 /**
- * Leçon — Réfutation des Accusations contre le Prophète ﷺ (الرد على الشبهات)
- * Version française — Contenu académique approfondi
+ * Leçon 031 — Réponse aux Accusations contre le Prophète ﷺ (الرد على الشبهات)
+ * Version française : scène authentique, Coran et recueils authentiques numérotés
  */
 
 export const lessonShubuhattFr = {
   title: 'Réponse aux Accusations : Défense du Prophète ﷺ',
-  content: `# 🛡️ Réponse aux Accusations contre le Prophète ﷺ — الرَّدُّ على الشُّبُهَات
+  content: `# 🛡️ Répondre aux Accusations contre le Prophète ﷺ : « Ils Insultent un Mudhammam »
 
-## Introduction
+> À La Mecque, les insultes de Quraysh ne visent pas « Muhammad », le loué : elles visent un « Mudhammam », le blâmé, un nom à l'opposé du sien. Le Prophète ﷺ en fait la remarque à ses compagnons. (al-Bukhārī 3533)
 
-> « Nous te suffisons contre les moqueurs. »
-> 
-> — **Sourate Al-Hijr (15:95)**
+> **« أَلاَ تَعْجَبُونَ كَيْفَ يَصْرِفُ اللَّهُ عَنِّي شَتْمَ قُرَيْشٍ وَلَعْنَهُمْ يَشْتِمُونَ مُذَمَّمًا وَيَلْعَنُونَ مُذَمَّمًا وَأَنَا مُحَمَّدٌ »**
+>
+> *« Ne vous étonnez-vous pas de la manière dont Allah détourne de moi les insultes et les malédictions de Quraysh ? Ils insultent un Mudhammam, ils maudissent un Mudhammam, et moi, je suis Muhammad. »*
+>
+> — **[Al-Bukhari (3533)]**
 
-À notre époque, le Prophète Muhammad ﷺ fait l'objet d'attaques médiatiques, académiques et populaires sans précédent. Ces accusations (شُبُهَات — *shubuhāt*), souvent reprises sans vérification, troublent les musulmans et déforment l'image de l'Islam.
+Les accusations contre lui ne datent pas d'aujourd'hui. Le Coran les a gardées : *« tu es certainement fou ! »* (Al-Hijr : 6), *« C'est un magicien et un grand menteur »* (Sad : 4), *« c'est plutôt un poète »* (Al-Anbiya : 5). Et Allah a répondu :
 
-Le Qadi 'Iyad (رحمه الله) a consacré son chef-d'œuvre *ash-Shifā bi-Ta'rīf Ḥuqūq al-Muṣṭafā* (La Guérison par la Connaissance des Droits de l'Élu) à la défense de l'honneur prophétique. Il dit : « Défendre le Prophète ﷺ est un devoir pour tout musulman selon sa capacité. »
+> **﴿ إِنَّا كَفَيْنَاكَ الْمُسْتَهْزِئِينَ ﴾**
+>
+> *« Nous t'avons effectivement défendu vis-à-vis des railleurs. »*
+>
+> — **[Al-Hijr : 95]**
 
-**Notre approche** : Académique, sourcée, dépassionnée. Nous citons les sources islamiques ET les études historiques contemporaines pour répondre de manière complète.
-
----
-
-## ⚠️ Préambule Méthodologique
-
-### Règles d'Or pour Répondre aux Accusations
-
-| Principe | Application |
-|----------|-------------|
-| **Contexte historique** | Juger le 7ème siècle avec les normes du 7ème siècle |
-| **Sources primaires** | Revenir aux textes originaux, pas aux interprétations hostiles |
-| **Cohérence** | Appliquer les mêmes standards à toutes les figures historiques |
-| **Objectivité** | Reconnaître les points de divergence légitimes |
-| **Sérénité** | Répondre avec science, pas avec émotion |
-
-### Citation de l'Imam Ibn Taymiyya
-
-> « La vérité est une forteresse imprenable. Elle n'a pas besoin de mensonge pour se défendre, ni de violence pour s'imposer. »
-> 
-> — **Ibn Taymiyya, Majmū' al-Fatāwā**
+Cette leçon reprend les accusations les plus répandues aujourd'hui, et laisse parler les textes authentiques eux-mêmes, en entier et dans leur contexte.
 
 ---
 
-## 📚 1. Le Mariage avec 'Aisha (رضي الله عنها)
+## 🧭 Avant de Répondre : Vérifier
 
-### 1.1 L'Accusation
+Beaucoup d'accusations circulent de bouche en bouche, coupées de leur source. Le Coran donne la première règle :
 
-> « Muhammad a épousé une enfant de 6/9 ans. C'est de la pédophilie. »
+> **﴿ يَا أَيُّهَا الَّذِينَ آمَنُوا إِنْ جَاءَكُمْ فَاسِقٌ بِنَبَإٍ فَتَبَيَّنُوا أَنْ تُصِيبُوا قَوْمًا بِجَهَالَةٍ فَتُصْبِحُوا عَلَىٰ مَا فَعَلْتُمْ نَادِمِينَ ﴾**
+>
+> *« O vous qui avez cru! Si un pervers vous apporte une nouvelle, voyez bien clair [de crainte] que par inadvertance vous ne portiez atteinte à des gens et que vous ne regrettiez par la suite ce que vous avez fait. »*
+>
+> — **[Al-Hujurat : 6]**
 
-### 1.2 Analyse Contextuelle et Historique
-
-#### A. Les Normes du 7ème Siècle
-
-Le mariage précoce était la **norme universelle** jusqu'au 20ème siècle :
-
-| Époque/Région | Âge typique du mariage | Exemples |
-|--------------|------------------------|----------|
-| **Europe médiévale** | 12-14 ans | Marguerite Beaufort (12 ans, mère d'Henri VII) |
-| **Angleterre** | 12 ans (filles), 14 ans (garçons) | Common Law jusqu'en 1929 |
-| **Rome antique** | 12 ans (filles) | Droit romain |
-| **Grèce antique** | 12-14 ans | Pratique attestée |
-| **Inde traditionnelle** | Avant puberté | Pratique millénaire |
-| **Amérique coloniale** | 12-13 ans | Delaware : 7 ans jusqu'en 1970 |
-
-**Conclusion** : Accuser le Prophète ﷺ de pédophilie revient à accuser **toute l'humanité prémoderne**.
-
-#### B. La Puberté comme Critère
-
-Dans **toutes** les civilisations anciennes, le mariage était autorisé dès la puberté. La puberté marquait le passage à l'âge adulte.
-
-**L'historien Will Durant** (non-musulman) écrit :
-> « Le mariage précoce était universel dans le monde antique. Juger les anciens par nos standards modernes est un anachronisme historique. »
-> 
-> — *The Story of Civilization*
-
-#### C. 'Aisha Elle-Même
-
-'Aisha (رضي الله عنها) n'a **jamais** exprimé de traumatisme. Au contraire :
-- Elle décrivait son enfance heureuse avec le Prophète ﷺ
-- Elle jouait avec ses poupées et ses amies chez lui
-- Elle devint la plus grande savante de l'Islam, transmettant 2210 hadiths
-- Elle vécut 48 ans après sa mort, honorant sa mémoire
-
-**'Aisha raconte** :
-> « Le Prophète ﷺ venait me voir alors que je jouais avec mes amies. Elles se cachaient de lui, mais il les appelait pour qu'elles reviennent jouer avec moi. »
-> 
-> — **Sahih al-Bukhari (6130)**
-
-#### D. Aucune Critique à l'Époque
-
-Les **ennemis du Prophète ﷺ** (Quraysh, hypocrites, Juifs de Médine) l'ont accusé de tout :
-- Fou (مَجْنُون)
-- Poète (شَاعِر)
-- Sorcier (سَاحِر)
-- Menteur (كَذَّاب)
-
-**Jamais** ils ne l'ont accusé de ce mariage. Pourquoi ? Parce que c'était **parfaitement normal** dans leur contexte.
-
-#### E. L'Âge Exact : Débat Académique
-
-Des chercheurs musulmans contemporains (comme l'historien égyptien **Akram Diya' al-'Umari**) ont remis en question l'âge traditionnel :
-- Certains calculs suggèrent 14-16 ans
-- Basés sur la comparaison avec l'âge d'Asma (sœur de 'Aisha)
-- Le consensus reste 9 ans pour la consommation
-
-**Important** : Même si l'âge était 9 ans, cela reste conforme aux normes de l'époque.
-
-### 1.3 Réponse Synthétique
-
-| Point | Réponse |
-|-------|---------|
-| **Norme historique** | Pratique universelle jusqu'au 20ème siècle |
-| **Critère** | Puberté = âge adulte dans toutes les civilisations anciennes |
-| **Témoignage de 'Aisha** | Aucun traumatisme, vie épanouie, plus grande savante |
-| **Critiques contemporaines** | Aucun ennemi de l'époque n'a critiqué ce mariage |
-| **Anachronisme** | Juger le passé avec les normes du présent est fallacieux |
+Vérifier, c'est revenir au texte complet, à sa chaîne et à ce qui l'entoure. C'est ce que fait chacune des parties qui suivent.
 
 ---
 
-## ⚔️ 2. Les Guerres et la Violence
+## 💍 1. Son Mariage avec 'Ā'isha
 
-### 2.1 L'Accusation
+Les recueils authentiques ne cachent rien. 'Ā'isha elle-même rapporte :
 
-> « L'Islam s'est répandu par l'épée. Muhammad était un guerrier violent. »
+> **« تَزَوَّجَهَا وَهْىَ بِنْتُ سِتِّ سِنِينَ، وَأُدْخِلَتْ عَلَيْهِ وَهْىَ بِنْتُ تِسْعٍ، وَمَكَثَتْ عِنْدَهُ تِسْعًا »**
+>
+> *« Le Prophète ﷺ l'épousa alors qu'elle avait six ans ; elle fut conduite chez lui à neuf ans, et elle resta auprès de lui neuf ans. »*
+>
+> — **[Al-Bukhari (5133)]**
 
-### 2.2 Analyse Factuelle
+Ces mêmes recueils racontent ce que fut ce mariage. Avant lui, le Prophète ﷺ l'avait vu en rêve :
 
-#### A. La Légitime Défense
+> **« أُرِيتُكِ فِي الْمَنَامِ مَرَّتَيْنِ، أَرَى أَنَّكِ فِي سَرَقَةٍ مِنْ حَرِيرٍ وَيَقُولُ هَذِهِ امْرَأَتُكَ فَاكْشِفْ عَنْهَا فَإِذَا هِيَ أَنْتِ فَأَقُولُ إِنْ يَكُ هَذَا مِنْ عِنْدِ اللَّهِ يُمْضِهِ »**
+>
+> *« Tu m'as été montrée en rêve deux fois : je te voyais dans une pièce de soie, et l'on me disait : "Voici ta femme." Je découvrais son visage, et c'était toi. Je disais : "Si cela vient d'Allah, Il le réalisera." »*
+>
+> — **[Al-Bukhari (3895)]**
 
-Les premières batailles furent **défensives** :
+Chez lui, elle continuait de jouer :
 
-| Bataille | Date | Contexte | Initiative |
-|----------|------|----------|------------|
-| **Badr** | 2 H | Quraysh venait détruire Médine | Défense |
-| **Uhud** | 3 H | Quraysh venait se venger | Défense |
-| **Khandaq** | 5 H | Coalition de 10,000 pour anéantir les musulmans | Défense |
+> **« كُنْتُ أَلْعَبُ بِالْبَنَاتِ عِنْدَ النَّبِيِّ ﷺ وَكَانَ لِي صَوَاحِبُ يَلْعَبْنَ مَعِي، فَكَانَ رَسُولُ اللَّهِ ﷺ إِذَا دَخَلَ يَتَقَمَّعْنَ مِنْهُ، فَيُسَرِّبُهُنَّ إِلَىَّ فَيَلْعَبْنَ مَعِي »**
+>
+> *« Je jouais avec les poupées chez le Prophète ﷺ, et j'avais des amies qui jouaient avec moi. Quand le Messager d'Allah ﷺ entrait, elles se cachaient de lui ; il me les renvoyait alors, et elles jouaient avec moi. »*
+>
+> — **[Al-Bukhari (6130)]**
 
-Pendant **13 ans** à La Mecque, les musulmans ont subi :
-- Tortures (Bilal, Sumayyah, Yasir)
-- Boycott (3 ans dans le ravin)
-- Assassinats (Sumayyah = première martyre)
-- Expulsion de leurs maisons
+Et quand 'Amr ibn al-'Āṣ lui demanda qui il aimait le plus, il répondit : *« 'Ā'isha »* ; et parmi les hommes : *« son père »* (al-Bukhārī 3662). Quand une calomnie fut répandue contre elle, c'est Allah Lui-même qui révéla son innocence, dans la sourate an-Nūr (al-Bukhārī 4750) :
 
-**Jamais** ils n'ont riposté par la violence. C'est seulement à Médine, après la constitution d'un État, qu'Allah autorisa la défense :
+> **﴿ إِنَّ الَّذِينَ جَاءُوا بِالْإِفْكِ عُصْبَةٌ مِنْكُمْ ۚ لَا تَحْسَبُوهُ شَرًّا لَكُمْ ۖ بَلْ هُوَ خَيْرٌ لَكُمْ ﴾**
+>
+> *« Ceux qui sont venus avec la calomnie sont un groupe d'entre vous. Ne pensez pas que c'est un mal pour vous, mais plutôt, c'est un bien pour vous. »*
+>
+> — **[An-Nur : 11]**
 
-> « Permission est donnée à ceux qui sont combattus, car ils ont été lésés. Et Allah est certes capable de les secourir. »
-> 
-> — **Sourate Al-Hajj (22:39)**
+C'est elle-même qui a transmis tous ces récits. Pour ce que signifiait l'âge du mariage à cette époque, et pour ce qu'en disent les juristes, interrogez des savants de confiance : c'est une question d'histoire et de fiqh qui demande plus qu'une leçon.
 
-#### B. Les Règles Éthiques de la Guerre
+---
 
-Le Prophète ﷺ a établi des règles **révolutionnaires** pour son époque :
+## ⚔️ 2. Les Combats
 
-> « Partez au nom d'Allah... Ne tuez pas d'enfant, ni de vieillard, ni de femme. Ne coupez pas d'arbre fruitier. Ne détruisez pas de construction. Ne tuez pas de mouton ou de chameau sauf pour manger. Ne noyez pas les palmiers. Ne trahissez pas. Ne mutilez pas. »
-> 
-> — **Rapporté par Malik dans al-Muwatta' et al-Bayhaqi**
+Quand la permission de combattre fut donnée, le Coran en donna la raison :
 
-**Comparaison** :
+> **﴿ أُذِنَ لِلَّذِينَ يُقَاتَلُونَ بِأَنَّهُمْ ظُلِمُوا ۚ وَإِنَّ اللَّهَ عَلَىٰ نَصْرِهِمْ لَقَدِيرٌ الَّذِينَ أُخْرِجُوا مِنْ دِيَارِهِمْ بِغَيْرِ حَقٍّ إِلَّا أَنْ يَقُولُوا رَبُّنَا اللَّهُ ﴾**
+>
+> *« Autorisation est donnée à ceux qui sont attaqués (de se défendre) - parce que vraiment ils sont lésés; et Allah est certes Capable de les secourir - ceux qui ont été expulsés de leurs demeures, - contre toute justice, simplement parce qu'ils disaient: “Allah est notre Seigneur”. »*
+>
+> — **[Al-Hajj : 39-40]**
 
-| Aspect | Pratique de l'époque | Règles prophétiques |
-|--------|---------------------|---------------------|
-| **Civils** | Massacrés | Protégés |
-| **Arbres** | Brûlés (tactique terre brûlée) | Interdiction de couper |
-| **Prisonniers** | Exécutés ou réduits en esclavage | Libérés, rançonnés ou convertis |
-| **Femmes captives** | Violées | Mariées ou libérées |
-| **Lieux de culte** | Détruits | Protégés |
+Avec une limite : *« Combattez dans le sentier d'Allah ceux qui vous combattent, et ne transgressez pas »* (Al-Baqarah : 190) ; et une porte toujours ouverte : *« Et s'ils inclinent à la paix, incline vers celle-ci (toi aussi) »* (Al-Anfal : 61).
 
-#### C. Le Bilan Humain
+Le Prophète ﷺ ne souhaitait pas la guerre. Un jour d'expédition, il attendit que le soleil décline, puis se leva devant les gens :
 
-Sur **23 ans** de mission prophétique :
-- Nombre total de batailles : environ 27
-- **Pertes totales (tous camps)** : ~1 000 personnes (estimation haute)
+> **« أَيُّهَا النَّاسُ، لاَ تَتَمَنَّوْا لِقَاءَ الْعَدُوِّ، وَسَلُوا اللَّهَ الْعَافِيَةَ، فَإِذَا لَقِيتُمُوهُمْ فَاصْبِرُوا »**
+>
+> *« Ô gens, ne souhaitez pas rencontrer l'ennemi, et demandez à Allah la préservation ; mais si vous le rencontrez, soyez endurants. »*
+>
+> — **[Al-Bukhari (2966)]**
 
-**Comparaison historique** :
-- Croisades : 1-3 millions de morts
-- Inquisition : 30 000 - 300 000 morts
-- Conquête des Amériques : 50-100 millions de morts
-- Première Guerre mondiale : 17 millions de morts
+Quand il nommait le chef d'une armée, il lui donnait ces consignes :
 
-Le Prophète ﷺ a accompli une **révolution civilisationnelle** avec un minimum de violence.
+> **« وَ لاَ تَغُلُّوا وَلاَ تَغْدِرُوا وَلاَ تَمْثُلُوا وَلاَ تَقْتُلُوا وَلِيدًا »**
+>
+> *« Ne volez pas sur le butin, ne trahissez pas, ne mutilez pas, et ne tuez pas d'enfant. »*
+>
+> — **[Muslim (1731), At-Tirmidhi (1408)]**
 
-#### D. La Conquête de La Mecque
+Et quand on trouva une femme tuée lors d'une expédition, *« le Messager d'Allah ﷺ interdit de tuer les femmes et les enfants »* (al-Bukhārī 3015). À ceux qui lui demandaient de maudire les polythéistes, il répondit : *« Je n'ai pas été envoyé pour maudire ; j'ai été envoyé comme une miséricorde »* (Muslim 2599). Et le jour où La Mecque fut prise, il déclara en sécurité quiconque fermait sa porte (Muslim 1780).
 
-L'exemple suprême de sa miséricorde : la conquête de La Mecque (630 CE).
+Envers ceux qui ne combattent pas, la règle est claire :
 
-- **10 000 soldats** entrent sans combat
-- **Amnistie générale** pour tous, y compris ses pires ennemis
-- **« Allez, vous êtes libres »** (إذهبوا فأنتم الطُّلَقَاء)
-- Hind, qui avait mutilé le corps de Hamza, fut pardonnée
-- Abu Sufyan, chef de l'opposition, fut pardonné
-
-**L'historien français Gustave Le Bon** écrit :
-> « Si nous jugions la valeur des hommes par la grandeur des œuvres qu'ils ont fondées, nous pourrions dire que Mohammed fut l'un des plus grands hommes qu'ait connus l'histoire. »
-> 
-> — *La Civilisation des Arabes* (1884)
-
-### 2.3 Réponse Synthétique
-
-| Point | Réponse |
-|-------|---------|
-| **Contexte** | 13 ans de persécution passive avant toute riposte |
-| **Nature des batailles** | Défensives dans leur grande majorité |
-| **Règles éthiques** | Révolutionnaires pour l'époque (protection des civils, arbres, prisonniers) |
-| **Bilan humain** | ~1 000 morts en 23 ans (minime pour une révolution mondiale) |
-| **Conquête de La Mecque** | Amnistie générale = modèle de clémence |
+> **﴿ لَا يَنْهَاكُمُ اللَّهُ عَنِ الَّذِينَ لَمْ يُقَاتِلُوكُمْ فِي الدِّينِ وَلَمْ يُخْرِجُوكُمْ مِنْ دِيَارِكُمْ أَنْ تَبَرُّوهُمْ وَتُقْسِطُوا إِلَيْهِمْ ۚ إِنَّ اللَّهَ يُحِبُّ الْمُقْسِطِينَ ﴾**
+>
+> *« Allah ne vous défend pas d'être bienfaisants et équitables envers ceux qui ne vous ont pas combattus pour la religion et ne vous ont pas chassés de vos demeures. Car Allah aime les équitables. »*
+>
+> — **[Al-Mumtahanah : 8]**
 
 ---
 
 ## ⛓️ 3. L'Esclavage
 
-### 3.1 L'Accusation
+Al-Ma'rūr ibn Suwayd rencontra un jour Abū Dharr à ar-Rabadha : Abū Dharr portait un vêtement, et son serviteur portait le même. Il lui en demanda la raison. Abū Dharr raconta qu'il avait insulté un homme en lui reprochant sa mère, et que le Prophète ﷺ lui avait dit :
 
-> « L'Islam autorise l'esclavage. Muhammad possédait des esclaves. »
+> **« يَا أَبَا ذَرٍّ أَعَيَّرْتَهُ بِأُمِّهِ إِنَّكَ امْرُؤٌ فِيكَ جَاهِلِيَّةٌ، إِخْوَانُكُمْ خَوَلُكُمْ، جَعَلَهُمُ اللَّهُ تَحْتَ أَيْدِيكُمْ، فَمَنْ كَانَ أَخُوهُ تَحْتَ يَدِهِ فَلْيُطْعِمْهُ مِمَّا يَأْكُلُ، وَلْيُلْبِسْهُ مِمَّا يَلْبَسُ، وَلاَ تُكَلِّفُوهُمْ مَا يَغْلِبُهُمْ »**
+>
+> *« Abū Dharr, tu lui as reproché sa mère ? Tu es un homme en qui il reste de la Jāhiliyya. Vos serviteurs sont vos frères : Allah les a placés sous votre autorité. Que celui dont le frère est sous son autorité le nourrisse de ce qu'il mange, l'habille de ce qu'il porte, et ne les chargez pas de ce qui les dépasse. »*
+>
+> — **[Al-Bukhari (30)]**
 
-### 3.2 Analyse Historique et Juridique
+Le Coran appelle à les libérer. Il nomme « la voie difficile » :
 
-#### A. Le Contexte Mondial
+> **﴿ فَلَا اقْتَحَمَ الْعَقَبَةَ وَمَا أَدْرَاكَ مَا الْعَقَبَةُ فَكُّ رَقَبَةٍ ﴾**
+>
+> *« Or, il ne s'engage pas dans la voie difficile! Et qui te dira ce qu'est la voie difficile? C'est délier un joug [affranchir un esclave], »*
+>
+> — **[Al-Balad : 11-13]**
 
-L'esclavage existait dans **toutes** les civilisations de l'histoire :
-- Grèce antique (Aristote le justifiait philosophiquement)
-- Rome antique (jusqu'à 40% de la population)
-- Afrique préislamique
-- Amériques (jusqu'au 19ème siècle)
-- Europe médiévale (servage)
+Il ordonne d'accorder à l'esclave qui le demande un contrat d'affranchissement, et de l'aider de ses biens (An-Nur : 33). Le Prophète ﷺ promit : *« Quiconque affranchit un esclave musulman, Allah affranchit du Feu, pour chacun de ses membres, un membre de son corps »* (al-Bukhārī 6715) ; et il dit : *« Quiconque gifle ou frappe son esclave, son expiation est de l'affranchir »* (Muslim 1657).
 
-**L'Islam est arrivé dans un monde esclavagiste**.
+Bilāl fut affranchi par Abū Bakr ; et 'Umar disait :
 
-#### B. La Stratégie d'Abolition Progressive
-
-L'Islam n'a pas aboli l'esclavage d'un coup (ce qui aurait causé un chaos économique et social), mais a mis en place une **stratégie d'abolition progressive** :
-
-**1. Fermeture des sources de nouveaux esclaves** :
-- Interdiction de l'esclavage pour dettes
-- Interdiction d'asservir un homme libre
-- Seuls les prisonniers de guerre (alternative à l'exécution)
-
-**2. Ouverture massive des portes de libération** :
-- Affranchissement = expiation de nombreux péchés (Coran 5:89, 58:3)
-- Affranchissement = l'une des 8 catégories de la Zakat (Coran 9:60)
-- Contrat de libération progressive (مُكَاتَبَة — mukātaba)
-- Affranchissement de la mère d'un enfant né du maître (أُمّ وَلَد)
-
-**3. Amélioration radicale de leur condition** :
-> « Vos esclaves sont vos frères. Allah les a placés sous votre autorité. Celui qui a son frère sous son autorité doit le nourrir de ce dont il se nourrit, le vêtir de ce dont il se vêt. Ne leur imposez pas des tâches qui les dépassent, et si vous le faites, aidez-les. »
-> 
-> — **Sahih al-Bukhari (30) et Muslim (1661)**
-
-#### C. L'Exemple du Prophète ﷺ
-
-Le Prophète ﷺ a **libéré tous les esclaves** qu'il a possédés ou qui lui ont été offerts :
-- **Zayd ibn Haritha** : Affranchi, adopté comme fils, général d'armée
-- **Bilal ibn Rabah** : Affranchi par Abu Bakr, premier muezzin, honoré parmi les compagnons
-- **Maria la Copte** : Mère de son fils Ibrahim, élevée au rang de mère des croyants
-
-**Hadith** :
-> « Affranchis un esclave, et Allah affranchira chaque membre de ton corps du Feu, membre par membre. »
-> 
-> — **Sahih Muslim (1509)**
-
-#### D. Comparaison avec l'Occident
-
-| Aspect | Islam (7ème siècle) | Occident (jusqu'au 19ème siècle) |
-|--------|---------------------|----------------------------------|
-| **Source** | Prisonniers de guerre uniquement | Razzia, dettes, naissance |
-| **Traitement** | « Vos frères » | Bétail, code noir |
-| **Libération** | Encouragée, récompensée | Découragée, punie |
-| **Mariage** | Autorisé avec des libres | Interdit |
-| **Éducation** | Encouragée | Interdite |
-
-**L'historien britannique Arnold Toynbee** :
-> « L'extinction de la discrimination raciale entre les musulmans est l'une des réalisations morales les plus remarquables de l'Islam. »
-> 
-> — *Civilization on Trial* (1948)
-
-### 3.3 Réponse Synthétique
-
-| Point | Réponse |
-|-------|---------|
-| **Contexte** | L'esclavage était universel ; l'Islam l'a hérité |
-| **Stratégie** | Abolition progressive : tarissement des sources + libération massive |
-| **Condition des esclaves** | Révolutionnaire : « vos frères », nourris/vêtus comme vous |
-| **Exemple prophétique** | A libéré tous ses esclaves, élevé Bilal et Zayd |
-| **Comparaison** | L'Occident a pratiqué un esclavage bien plus brutal jusqu'au 19ème siècle |
+> **« أَبُو بَكْرٍ سَيِّدُنَا، وَأَعْتَقَ سَيِّدَنَا. يَعْنِي بِلاَلاً »**
+>
+> *« Abū Bakr est notre maître, et il a affranchi notre maître », c'est-à-dire Bilāl.*
+>
+> — **[Al-Bukhari (3754)]**
 
 ---
 
-## 👰 4. La Polygamie
+## 👨‍👩‍👧 4. La Polygamie
 
-### 4.1 L'Accusation
+Le Coran permet d'épouser jusqu'à quatre femmes, à une condition :
 
-> « Muhammad avait 11 femmes. L'Islam encourage la luxure des hommes. »
+> **﴿ فَانْكِحُوا مَا طَابَ لَكُمْ مِنَ النِّسَاءِ مَثْنَىٰ وَثُلَاثَ وَرُبَاعَ ۖ فَإِنْ خِفْتُمْ أَلَّا تَعْدِلُوا فَوَاحِدَةً ﴾**
+>
+> *« Il est permis d'épouser deux, trois ou quatre, parmi les femmes qui vous plaisent, mais, si vous craignez de n'être pas justes avec celles-ci, alors une seule »*
+>
+> — **[An-Nisa : 3]**
 
-### 4.2 Analyse Contextuelle
+Et il prévient : *« Vous ne pourrez jamais être équitables entre vos femmes, même si vous en êtes soucieux. Ne vous penchez pas tout à fait vers l'une d'elles, au point de laisser l'autre comme en suspens »* (An-Nisa : 129).
 
-#### A. La Polygamie dans l'Histoire
+Quant au Prophète ﷺ, il resta marié à la seule Khadīja jusqu'à sa mort (Muslim 2436). Sawda, quand elle eut vieilli, resta son épouse, et c'est elle qui donna son tour à 'Ā'isha (Muslim 1463). Le mariage avec Zaynab bint Jaḥsh fut une législation, dont le Coran donne la raison :
 
-La polygamie était pratiquée par :
-- Les prophètes bibliques (Abraham, Jacob, David, Salomon)
-- Les rois et nobles de toutes civilisations
-- Les sociétés africaines, asiatiques, amérindiennes
+> **﴿ فَلَمَّا قَضَىٰ زَيْدٌ مِنْهَا وَطَرًا زَوَّجْنَاكَهَا لِكَيْ لَا يَكُونَ عَلَى الْمُؤْمِنِينَ حَرَجٌ فِي أَزْوَاجِ أَدْعِيَائِهِمْ إِذَا قَضَوْا مِنْهُنَّ وَطَرًا ﴾**
+>
+> *« Puis quand Zayd eut cessé toute relation avec elle, Nous te la fîmes épouser, afin qu'il n'y ait aucun empêchement pour les croyants d'épouser les femmes de leurs fils adoptifs, quand ceux-ci cessent toute relation avec elles. »*
+>
+> — **[Al-Ahzab : 37]**
 
-**Salomon** (عليه السلام) selon la Bible : 700 épouses et 300 concubines (1 Rois 11:3).
-
-#### B. L'Encadrement Islamique
-
-L'Islam a **limité et encadré** une pratique illimitée :
-
-> « Épousez deux, trois ou quatre femmes parmi celles qui vous plaisent. Mais si vous craignez de ne pas être justes, alors une seule. »
-> 
-> — **Sourate An-Nisa (4:3)**
-
-**Conditions** :
-1. Maximum de 4 (alors qu'avant : illimité)
-2. Justice obligatoire entre elles
-3. Capacité financière
-4. Accord possible dans le contrat de mariage
-
-#### C. Les Mariages du Prophète ﷺ
-
-Nous avons traité ce sujet en détail dans la leçon sur les Épouses. Rappelons :
-
-| Sagesse | Exemples |
-|---------|----------|
-| **Alliances politiques** | 'Aisha (Abu Bakr), Hafsa ('Umar), Umm Habiba (Abu Sufyan) |
-| **Protection des veuves** | Sawda, Umm Salama, Zaynab bint Khuzayma |
-| **Réconciliation** | Juwayriya (100 familles libérées), Safiyya (Juifs) |
-| **Législation** | Zaynab bint Jahsh (abolition de l'adoption préislamique) |
-| **Transmission du savoir** | 'Aisha (2210 hadiths) |
-
-**Si le Prophète ﷺ avait été motivé par le désir** :
-- Pourquoi épouser Sawda, veuve âgée de 55 ans ?
-- Pourquoi épouser Zaynab bint Khuzayma, qui mourut 2 mois après ?
-- Pourquoi rester 25 ans monogame avec Khadija (plus âgée que lui) ?
-
-#### D. Le Cas Particulier du Prophète ﷺ
-
-Le Prophète ﷺ avait une **dispense divine** pour dépasser 4 épouses :
-
-> « Ô Prophète ! Nous t'avons rendu licites tes épouses... »
-> 
-> — **Sourate Al-Ahzab (33:50)**
-
-Mais cette dispense venait avec des **restrictions sévères** :
-- Interdiction de divorcer de ses épouses (33:52)
-- Ses épouses ne pouvaient se remarier après lui (33:53)
-- Leur statut de « Mères des Croyants » impliquait des devoirs spéciaux
-
-### 4.3 Réponse Synthétique
-
-| Point | Réponse |
-|-------|---------|
-| **Contexte** | Polygamie universelle ; l'Islam l'a limitée et encadrée |
-| **Limite** | Maximum 4 (avant : illimité) avec condition de justice |
-| **Mariages du Prophète** | Sagesses politiques, humanitaires, législatives, éducatives |
-| **Contre-argument** | 25 ans monogame avec Khadija ; épouses veuves/âgées |
+Puis Allah lui interdit d'en épouser d'autres : *« Il ne t'est plus permis désormais de prendre [d'autres] femmes, ni de changer d'épouses »* (Al-Ahzab : 52).
 
 ---
 
-## 🔮 5. La Prétendue Violence du Coran
+## 📖 5. Les Versets de Combat
 
-### 5.1 L'Accusation
+On cite souvent ce verset seul :
 
-> « Le Coran contient des versets violents appelant à tuer les non-musulmans. »
+> **﴿ فَإِذَا انْسَلَخَ الْأَشْهُرُ الْحُرُمُ فَاقْتُلُوا الْمُشْرِكِينَ حَيْثُ وَجَدْتُمُوهُمْ وَخُذُوهُمْ وَاحْصُرُوهُمْ وَاقْعُدُوا لَهُمْ كُلَّ مَرْصَدٍ ۚ فَإِنْ تَابُوا وَأَقَامُوا الصَّلَاةَ وَآتَوُا الزَّكَاةَ فَخَلُّوا سَبِيلَهُمْ ۚ إِنَّ اللَّهَ غَفُورٌ رَحِيمٌ ﴾**
+>
+> *« Après que les mois sacrés expirent, tuez les associateurs où que vous les trouviez. Capturez-les, assiégez-les et guettez-les dans toute embuscade. Si ensuite ils se repentent, accomplissent la Salât et acquittent la Zakât, alors laissez-leur la voie libre, car Allah est Pardonneur et Miséricordieux. »*
+>
+> — **[At-Tawbah : 5]**
 
-### 5.2 Analyse Exégétique
+Le verset qui le précède en excepte ceux qui ont respecté leur pacte (At-Tawbah : 4), et celui qui le suit dit aussitôt :
 
-#### A. Le Verset le Plus Cité (9:5)
+> **﴿ وَإِنْ أَحَدٌ مِنَ الْمُشْرِكِينَ اسْتَجَارَكَ فَأَجِرْهُ حَتَّىٰ يَسْمَعَ كَلَامَ اللَّهِ ثُمَّ أَبْلِغْهُ مَأْمَنَهُ ۚ ذَٰلِكَ بِأَنَّهُمْ قَوْمٌ لَا يَعْلَمُونَ ﴾**
+>
+> *« Et si l'un des associateurs te demande asile, accorde-le lui, afin qu'il entende la parole d'Allah, puis fais-le parvenir à son lieu de sécurité. Car ce sont des gens qui ne savent pas. »*
+>
+> — **[At-Tawbah : 6]**
 
-> « Tuez les polythéistes où que vous les trouviez... »
+Un peu plus loin, le Coran dit de qui il parle :
 
-**Contexte COMPLET** :
+> **﴿ أَلَا تُقَاتِلُونَ قَوْمًا نَكَثُوا أَيْمَانَهُمْ وَهَمُّوا بِإِخْرَاجِ الرَّسُولِ وَهُمْ بَدَءُوكُمْ أَوَّلَ مَرَّةٍ ﴾**
+>
+> *« Ne combattrez-vous pas des gens qui ont violé leurs serments, qui ont voulu bannir le Messager et alors que ce sont eux qui vous ont attaqués les premiers? »*
+>
+> — **[At-Tawbah : 13]**
 
-Ce verset fait partie d'une séquence (9:1-14) concernant un **traité spécifique** rompu par les polythéistes mecquois. Lisons le verset suivant (9:6) :
-
-> « Et si l'un des polythéistes te demande asile, accorde-le lui afin qu'il entende la parole d'Allah, puis fais-le parvenir à son lieu de sécurité. »
-> 
-> — **Sourate At-Tawba (9:6)**
-
-**Et le contexte précédent (9:4)** :
-> « À l'exception des polythéistes avec lesquels vous avez conclu un pacte et qui ensuite ne vous ont manqué en rien et n'ont soutenu personne contre vous. Respectez votre pacte envers eux jusqu'à son terme. »
-
-**Conclusion** : Ce verset concerne un groupe **spécifique** qui avait trahi un traité, en état de guerre. Il ne s'applique pas aux non-musulmans en général.
-
-#### B. Les Versets de Tolérance
-
-Le Coran contient des dizaines de versets de tolérance :
-
-> « Pas de contrainte en religion. »
-> — **Sourate Al-Baqara (2:256)**
-
-> « À vous votre religion, à moi la mienne. »
-> — **Sourate Al-Kafirun (109:6)**
-
-> « Si ton Seigneur l'avait voulu, tous ceux qui sont sur terre auraient cru. Est-ce à toi de contraindre les gens à être croyants ? »
-> — **Sourate Yunus (10:99)**
-
-> « Invite au sentier de ton Seigneur par la sagesse et la bonne exhortation, et discute avec eux de la meilleure manière. »
-> — **Sourate An-Nahl (16:125)**
-
-#### C. La Règle d'Interprétation
-
-Les savants musulmans ont toujours appliqué la règle de **contextualisation** (أسباب النزول — *asbāb an-nuzūl*) :
-- Chaque verset a un **contexte de révélation**
-- Les versets de guerre concernent des **situations de guerre**
-- Les versets de paix concernent les **situations normales**
-
-**L'imam ash-Shafi'i** (رحمه الله) :
-> « Quiconque interprète le Coran sans connaître la langue arabe, les circonstances de révélation et les sciences de l'exégèse, s'égare et égare les autres. »
-
-### 5.3 Réponse Synthétique
-
-| Point | Réponse |
-|-------|---------|
-| **Versets « violents »** | Concernent des situations de guerre spécifiques, après trahison |
-| **Contexte** | Toujours lire les versets précédents et suivants |
-| **Versets de tolérance** | « Pas de contrainte » ; « À vous votre religion » ; « par la sagesse » |
-| **Méthodologie** | Les savants ont toujours contextualisé depuis 14 siècles |
+Et le même Coran pose : *« Nulle contrainte en religion! »* (Al-Baqarah : 256), et *« Par la sagesse et la bonne exhortation appelle (les gens) au sentier de ton Seigneur »* (An-Nahl : 125). Lire un verset avec ce qui l'entoure : c'est toute la méthode. Pour le reste, l'exégèse est une science, qui s'apprend auprès de ceux qui la maîtrisent.
 
 ---
 
-## 📊 Tableau Récapitulatif des Principales Accusations
+## 📚 Ce que cette Leçon Nous Apprend
 
-| Accusation | Contexte Ignoré | Réponse Clé |
-|------------|-----------------|-------------|
-| **Mariage avec 'Aisha** | Normes de l'époque | Pratique universelle jusqu'au 20ème siècle |
-| **Guerres** | 13 ans de persécution | Légitime défense + règles éthiques révolutionnaires |
-| **Esclavage** | Monde esclavagiste | Stratégie d'abolition progressive |
-| **Polygamie** | Pratique illimitée avant | Limitation à 4 + justice obligatoire |
-| **Versets violents** | Contexte de guerre | Versets spécifiques + versets de tolérance |
-
----
-
-## 🎓 Conseils pour le Musulman
-
-### Face aux Accusations
-
-1. **Ne pas paniquer** : Ces accusations existent depuis 1400 ans
-2. **Se former** : Étudier la Seerah et les sciences islamiques
-3. **Contextualiser** : Toujours demander le contexte
-4. **Comparer** : Appliquer les mêmes standards aux autres figures
-5. **Rester digne** : Répondre avec science, pas avec colère
-
-### Hadith Consolant
-
-> « L'Islam a commencé étranger et reviendra étranger comme il a commencé. Alors bienheureux les étrangers ! »
-> 
-> — **Sahih Muslim (145)**
+| Leçon | Le texte |
+|-------|----------|
+| 🛡️ **Allah défend Son Messager** | *« Nous t'avons effectivement défendu vis-à-vis des railleurs »* [Al-Hijr : 95] |
+| 🧭 **Vérifier avant de croire** | *« voyez bien clair »* [Al-Hujurat : 6] |
+| 💍 **'Ā'isha, la plus aimée** | *« Qui aimes-tu le plus ? — 'Ā'isha »* (al-Bukhārī 3662) |
+| ⚔️ **Ni guerre souhaitée, ni transgression** | *« Ne souhaitez pas rencontrer l'ennemi »* (al-Bukhārī 2966) ; *« ne tuez pas d'enfant »* (Muslim 1731) |
+| ⛓️ **Le serviteur est un frère** | *« Vos serviteurs sont vos frères »* (al-Bukhārī 30) |
+| ⚖️ **La justice, ou une seule** | *« si vous craignez de n'être pas justes… alors une seule »* [An-Nisa : 3] |
+| 📖 **Lire le verset dans son contexte** | *« si l'un des associateurs te demande asile, accorde-le lui »* [At-Tawbah : 6] |
 
 ---
 
-## 📖 Sources et Références
+## 💭 Réflexion
 
-### Sources Islamiques
-- **Qadi 'Iyad** — *ash-Shifā bi-Ta'rīf Ḥuqūq al-Muṣṭafā*
-- **Ibn Taymiyya** — *as-Sārim al-Maslūl 'alā Shātim ar-Rasūl*
-- **Ibn Kathir** — *al-Bidāya wa-n-Nihāya*
-- **Ibn al-Qayyim** — *Zād al-Ma'ād*
+Les insultes de Quraysh visaient un « Mudhammam » : un homme qui n'existait pas. Beaucoup d'accusations d'aujourd'hui visent, elles aussi, un portrait que les textes ne connaissent pas. Et vous, la prochaine fois qu'une accusation vous trouble, prendrez-vous le temps d'aller lire le texte complet, et d'interroger un savant de confiance ?
 
-### Sources Académiques Occidentales
-- **Will Durant** — *The Story of Civilization*
-- **Gustave Le Bon** — *La Civilisation des Arabes*
-- **Arnold Toynbee** — *Civilization on Trial*
-- **Karen Armstrong** — *Muhammad: A Prophet for Our Time*
-- **Montgomery Watt** — *Muhammad at Medina*
+> **« بَدَأَ الإِسْلاَمُ غَرِيبًا وَسَيَعُودُ كَمَا بَدَأَ غَرِيبًا فَطُوبَى لِلْغُرَبَاءِ »**
+>
+> *« L'islam a commencé étranger, et il redeviendra étranger comme il a commencé : bienheureux soient les étrangers ! »*
+>
+> — **[Muslim (145)]**
 
 ---
 
-**وَاللَّهُ يَدْفَعُ عَنِ الَّذِينَ آمَنُوا — Allah défend ceux qui croient (22:38)**
+## 📚 Sources et Références
+
+| Ouvrage | Auteur |
+|---------|--------|
+| **Sahih Al-Bukhari** — n° 30, 2966, 3015, 3533, 3662, 3754, 3895, 4750, 5133, 6130 et 6715 | Imam Al-Bukhari |
+| **Sahih Muslim** — n° 145, 1463, 1657, 1731, 1780, 2436 et 2599 | Imam Muslim |
+| **Jami' at-Tirmidhi** — n° 1408 | At-Tirmidhi |
+
+> 💡 **D'où viennent ces paroles ?** Chaque texte de cette leçon vient du Coran ou des recueils de hadiths, avec son numéro. Nous n'avons pas repris les citations prêtées à des auteurs occidentaux (Will Durant, Gustave Le Bon, Arnold Toynbee) ni celles attribuées à Ibn Taymiyya, au Qāḍī 'Iyāḍ et à ash-Shāfi'ī, faute de les avoir lues dans leurs ouvrages ; ni les statistiques (âges légaux en Europe, nombre de morts, comparaisons), le nombre des hadiths de 'Ā'isha, les âges et les raisons prêtés aux mariages du Prophète ﷺ, ou la phrase « Allez, vous êtes libres ». Les consignes de guerre attribuées au Prophète ﷺ d'après le *Muwaṭṭa'* sont en réalité des recommandations d'Abū Bakr à Yazīd ibn Abī Sufyān, rapportées par Mālik sans chaîne continue : nous les avons remplacées par la parole du Prophète ﷺ rapportée par Muslim. Pour aller plus loin, étudiez ces questions auprès d'un maître : rapprochez-vous des savants et des enseignants de confiance de votre ville, et posez-leur vos questions. ﴿ Demandez donc aux gens du rappel si vous ne savez pas ﴾ [An-Nahl : 43]
+
+---
+
+**والله أعلم**
 `
 }

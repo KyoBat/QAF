@@ -1,259 +1,194 @@
 /**
- * Seerah Module 5 - Lesson 033: The Daily Life of the Prophet ﷺ
- * الشمائل النبوية
+ * Seerah Module 5 - Lesson 033 : The Daily Life of the Prophet ﷺ (الشمائل)
+ * English version: authentic opening scene, Quran and numbered reports from the authentic collections
  */
 
-export const content = `# 📜 الشَّمَائِلُ النَّبَوِيَّة — The Daily Life of the Prophet ﷺ
+export const content = `# 📜 The Daily Life of the Prophet ﷺ: "No, Like the Moon"
 
-> **« وَإِنَّكَ لَعَلَىٰ خُلُقٍ عَظِيمٍ »**
-> 
-> "And indeed, you are of a great moral character."
-> — **[Surah Al-Qalam, 68:4]**
+> Years after his death, those who never saw him question those who knew him. Someone asks al-Barā' ibn 'Āzib whether his face was like a sword: long and gleaming like a blade. The answer comes at once. (al-Bukhārī 3552)
 
----
+> **« أَكَانَ وَجْهُ النَّبِيِّ ﷺ مِثْلَ السَّيْفِ قَالَ لاَ بَلْ مِثْلَ الْقَمَرِ »**
+>
+> *"Was the face of the Prophet ﷺ like a sword?" He said: "No: like the moon."*
+>
+> — **[Al-Bukhari (3552)]**
 
-## 📖 Introduction
+To the same question, Jābir ibn Samura answered: *"No, it was like the sun and the moon, and it was round"* (Muslim 2344). The Companions kept details of him that only those close to him notice: his face, his bearing, his table, his sleep, his smile. These qualities and habits are called the *Shamā'il*. Allah said of him:
 
-The term **Shamā'il** (شمائل) refers to the **qualities**, **characteristics**, and **daily habits** of the Prophet ﷺ. This science was codified by Imam al-Tirmidhī (d. 279 AH) in his work *Al-Shamā'il al-Muḥammadiyya*.
-
-### 📋 Why Study the Shamā'il?
-
-| Reason | Explanation |
-|--------|-------------|
-| **Love of the Prophet** | Knowing his habits deepens our attachment |
-| **Ittibā' (Following)** | Imitating his daily life is worship |
-| **Uswa Ḥasana** | He is our "excellent example" (Surah 33:21) |
-| **Humanize without diminishing** | See his greatness in the details |
+> **﴿ وَإِنَّكَ لَعَلَىٰ خُلُقٍ عَظِيمٍ ﴾**
+>
+> *"And indeed, you are of a great moral character."*
+>
+> — **[Al-Qalam : 4]**
 
 ---
 
-## 🌟 Physical Description
+## 🌕 1. His Face and his Bearing
 
-### 1️⃣ General Portrait
+Anas ibn Mālik describes him:
 
-> **"The Messenger of Allah ﷺ was neither very tall nor short, neither extremely white nor dark brown. His hair was neither very curly nor completely straight."**
-> — **[Al-Bukhārī 3547, Muslim 2338]**
+> **« كَانَ رَسُولُ اللَّهِ ﷺ لَيْسَ بِالطَّوِيلِ الْبَائِنِ وَلاَ بِالْقَصِيرِ، وَلاَ بِالأَبْيَضِ الأَمْهَقِ، وَلَيْسَ بِالآدَمِ وَلَيْسَ بِالْجَعْدِ الْقَطَطِ وَلاَ بِالسَّبْطِ »**
+>
+> *"The Messenger of Allah ﷺ was neither excessively tall nor short; neither pale white nor dark; his hair was neither tightly curled nor straight."*
+>
+> — **[Al-Bukhari (3548)]**
 
-### 2️⃣ Distinctive Characteristics
+And he adds that at his death *"there were not twenty white hairs in his head and his beard"* (al-Bukhārī 3548). Al-Barā' specifies that he was of medium height, broad-shouldered, with hair that reached his earlobes: *"I saw him in a red garment: I have never seen anything more beautiful than him"* (al-Bukhārī 3551).
 
-| Trait | Description |
-|-------|-------------|
-| **Face** | Luminous like the full moon, slightly round |
-| **Eyes** | Black with pure white, long lashes |
-| **Eyebrows** | Arched, thin, not joined |
-| **Nose** | Straight, slightly aquiline, distinguished |
-| **Beard** | Full, black with some white hairs |
-| **Hair** | Black, wavy, reaching the shoulders |
-| **Complexion** | Luminous, rosy on white |
-| **Hands** | Soft as silk, fragrant |
+Anas, who served him for ten years, remembered his hand and his scent:
 
-> **"The face of the Messenger of Allah ﷺ was like the sun and the moon, and it was round."**
-> — **[Muslim 2344]**
+> **« مَا مَسِسْتُ حَرِيرًا وَلاَ دِيبَاجًا أَلْيَنَ مِنْ كَفِّ النَّبِيِّ ﷺ، وَلاَ شَمِمْتُ رِيحًا قَطُّ أَوْ عَرْفًا قَطُّ أَطْيَبَ مِنْ رِيحِ أَوْ عَرْفِ النَّبِيِّ ﷺ »**
+>
+> *"I have never touched silk or brocade softer than the palm of the Prophet ﷺ, and I have never smelled a scent or fragrance more pleasant than the scent or fragrance of the Prophet ﷺ."*
+>
+> — **[Al-Bukhari (3561)]**
 
-### 3️⃣ The Seal of Prophethood (خاتم النبوة)
-
-> **"I saw the seal of prophethood between his shoulders, like a pigeon's egg."**
-> — **[Muslim 2346]**
+Between his shoulders, Jābir ibn Samura saw the seal of prophethood, *"like a pigeon's egg, resembling his body"* (Muslim 2344).
 
 ---
 
-## 👘 His Clothing
+## 👘 2. His Clothing
 
-### 1️⃣ Dress Style
+> **« كَانَ أَحَبُّ الثِّيَابِ إِلَى النَّبِيِّ ﷺ أَنْ يَلْبَسَهَا الْحِبَرَةَ »**
+>
+> *"The garment the Prophet ﷺ loved most to wear was the ḥibara"*, a striped cloth from Yemen.
+>
+> — **[Al-Bukhari (5813)]**
 
-| Garment | Description |
-|---------|-------------|
-| **Qamīṣ (shirt)** | His favorite piece, to mid-shin |
-| **Izār (waist-wrap)** | Cloth wrapped around the waist |
-| **Ridā' (cloak)** | Draped over the shoulders |
-| **Burda (cape)** | Striped Yemeni cape he loved |
-| **'Imāma (turban)** | Black, sometimes with a tail |
-| **Na'layn (sandals)** | Two straps, simple leather |
+He recommended white: *"The best of your clothes is white: wear it, and shroud your dead in it"* (Ibn Majah 3566). On the day of the conquest of Mecca, he entered wearing a black turban (Muslim 1358). His sandals had two straps (al-Bukhārī 3107). And he liked to begin with the right:
 
-### 2️⃣ Preferred Colors
-
-> **"The most beloved garments to the Prophet ﷺ were white shirts."**
-> — **[Ibn Mājah 3566]**
-
-### 3️⃣ Starting with the Right
-
-> **"The Prophet ﷺ loved to start with the right when putting on shoes, combing his hair, and purifying himself."**
-> — **[Al-Bukhārī 168]**
+> **« كَانَ النَّبِيُّ ﷺ يُعْجِبُهُ التَّيَمُّنُ فِي تَنَعُّلِهِ وَتَرَجُّلِهِ وَطُهُورِهِ »**
+>
+> *"The Prophet ﷺ liked to begin with the right when putting on his sandals, combing his hair and purifying himself."*
+>
+> — **[Al-Bukhari (168)]**
 
 ---
 
-## 🍽️ His Food and Drink
+## 🍽️ 3. His Table
 
-### 1️⃣ The Rule of Thirds
+> **« مَا عَابَ النَّبِيُّ ﷺ طَعَامًا قَطُّ، إِنِ اشْتَهَاهُ أَكَلَهُ، وَإِلاَّ تَرَكَهُ »**
+>
+> *"The Prophet ﷺ never criticised any food: if he wanted it, he ate it; otherwise, he left it."*
+>
+> — **[Al-Bukhari (3563)]**
 
-> **"The son of Adam does not fill any vessel worse than his stomach. A few morsels are enough to keep his back straight. If he must eat more: one third for food, one third for drink, and one third for breathing."**
-> — **[Al-Tirmidhī 2380]**
+'Umar ibn Abī Salama, raised in his house, remembered a meal from his childhood:
 
-### 2️⃣ Favorite Foods
+> **« كُنْتُ غُلاَمًا فِي حَجْرِ رَسُولِ اللَّهِ ﷺ وَكَانَتْ يَدِي تَطِيشُ فِي الصَّحْفَةِ فَقَالَ لِي رَسُولُ اللَّهِ ﷺ يَا غُلاَمُ سَمِّ اللَّهَ، وَكُلْ بِيَمِينِكَ وَكُلْ مِمَّا يَلِيكَ . فَمَا زَالَتْ تِلْكَ طِعْمَتِي بَعْدُ »**
+>
+> *"I was a boy in the care of the Messenger of Allah ﷺ, and my hand would wander all over the dish. The Messenger of Allah ﷺ said to me: 'Young man, mention the name of Allah, eat with your right hand, and eat from what is in front of you.' Since then, that has been my way of eating."*
+>
+> — **[Al-Bukhari (5376)]**
 
-| Food | Hadith |
+He loved sweets and honey (al-Bukhārī 5431). A tailor once invited him to a meal: Anas saw him seeking out the gourd all around the dish, *"and since that day I have never stopped loving gourd"* (al-Bukhārī 2092). He also taught moderation:
+
+> **« مَا مَلأَ آدَمِيٌّ وِعَاءً شَرًّا مِنْ بَطْنٍ بِحَسْبِ ابْنِ آدَمَ أُكُلاَتٌ يُقِمْنَ صُلْبَهُ فَإِنْ كَانَ لاَ مَحَالَةَ فَثُلُثٌ لِطَعَامِهِ وَثُلُثٌ لِشَرَابِهِ وَثُلُثٌ لِنَفَسِهِ »**
+>
+> *"The son of Adam fills no vessel worse than his stomach. A few mouthfuls that keep his back straight are enough for the son of Adam; if he must eat more, then a third for his food, a third for his drink and a third for his breath."*
+>
+> — **[At-Tirmidhi (2380)]**
+
+And his table was often empty. 'Ā'isha told her nephew 'Urwa:
+
+> **« إِنْ كُنَّا لَنَنْظُرُ إِلَى الْهِلاَلِ ثُمَّ الْهِلاَلِ، ثَلاَثَةَ أَهِلَّةٍ فِي شَهْرَيْنِ، وَمَا أُوقِدَتْ فِي أَبْيَاتِ رَسُولِ اللَّهِ ﷺ نَارٌ. فَقُلْتُ يَا خَالَةُ مَا كَانَ يُعِيشُكُمْ قَالَتِ الأَسْوَدَانِ التَّمْرُ وَالْمَاءُ، إِلاَّ أَنَّهُ قَدْ كَانَ لِرَسُولِ اللَّهِ ﷺ جِيرَانٌ مِنَ الأَنْصَارِ كَانَتْ لَهُمْ مَنَائِحُ، وَكَانُوا يَمْنَحُونَ رَسُولَ اللَّهِ ﷺ مِنْ أَلْبَانِهِمْ، فَيَسْقِينَا »**
+>
+> *"We would look at the new moon, then another, then another: three new moons in two months, and no fire was lit in the houses of the Messenger of Allah ﷺ." I said: "Aunt, what did you live on?" She said: "The two black things: dates and water. But the Messenger of Allah ﷺ had neighbours among the Anṣār who had milk animals: they would give him some of their milk, and he would give it to us to drink."*
+>
+> — **[Al-Bukhari (2567)]**
+
+---
+
+## 🛏️ 4. His Sleep
+
+> **« كَانَ فِرَاشُ رَسُولِ اللَّهِ ﷺ مِنْ أَدَمٍ، وَحَشْوُهُ مِنْ لِيفٍ »**
+>
+> *"The bed of the Messenger of Allah ﷺ was of leather, stuffed with palm fibre."*
+>
+> — **[Al-Bukhari (6456)]**
+
+He taught al-Barā': *"When you go to bed, make ablution as for prayer, then lie down on your right side"* (al-Bukhārī 247). He advised shaking out one's bed before lying on it (al-Bukhārī 6320); he recited the last three suras while blowing into his hands (al-Bukhārī 5017), and on waking he praised the One who gives life back after sleep (al-Bukhārī 6312).
+
+---
+
+## 😊 5. His Smile and his Speech
+
+Anas relates:
+
+> **« كَانَ النَّبِيُّ ﷺ أَحْسَنَ النَّاسِ خُلُقًا، وَكَانَ لِي أَخٌ يُقَالُ لَهُ أَبُو عُمَيْرٍ ـ قَالَ أَحْسِبُهُ فَطِيمٌ ـ وَكَانَ إِذَا جَاءَ قَالَ يَا أَبَا عُمَيْرٍ مَا فَعَلَ النُّغَيْرُ . نُغَرٌ كَانَ يَلْعَبُ بِهِ »**
+>
+> *"The Prophet ﷺ was the best of people in character. I had a little brother called Abū 'Umayr, who had just been weaned, I think. When he came, he would say to him: 'Abū 'Umayr, what happened to the little sparrow?', a little bird he used to play with."*
+>
+> — **[Al-Bukhari (6203)]**
+
+He did not laugh out loud: *"I never saw the Prophet ﷺ laugh so fully that I could see the back of his throat: he would only smile"*, said 'Ā'isha (al-Bukhārī 6092). Jarīr ibn 'Abd Allāh adds: *"Since I embraced Islam, he never kept me from his door, and he never saw me without smiling at me"* (al-Bukhārī 3035).
+
+His speech was measured:
+
+> **« كَانَ يُحَدِّثُ حَدِيثًا لَوْ عَدَّهُ الْعَادُّ لأَحْصَاهُ »**
+>
+> *"He spoke in such a way that, if someone had wanted to count his words, he could have done so."*
+>
+> — **[Al-Bukhari (3567)]**
+
+And it was clear: *"distinct speech, understood by everyone who heard it"* (Abu Dawud 4839).
+
+---
+
+## 🏠 6. His House and his Nights
+
+At night, 'Ā'isha would sleep in front of him while he prayed:
+
+> **« كُنْتُ أَنَامُ بَيْنَ يَدَىْ رَسُولِ اللَّهِ ﷺ وَرِجْلاَىَ فِي قِبْلَتِهِ، فَإِذَا سَجَدَ غَمَزَنِي، فَقَبَضْتُ رِجْلَىَّ، فَإِذَا قَامَ بَسَطْتُهُمَا. قَالَتْ وَالْبُيُوتُ يَوْمَئِذٍ لَيْسَ فِيهَا مَصَابِيحُ »**
+>
+> *"I used to sleep in front of the Messenger of Allah ﷺ, with my legs in the direction of his prayer. When he prostrated, he would nudge me and I would draw up my legs; when he stood up, I would stretch them out. There were no lamps in the houses in those days."*
+>
+> — **[Al-Bukhari (382)]**
+
+By day, he was in the service of his family (al-Bukhārī 676); at night, he prayed at length:
+
+> **« إِنْ كَانَ النَّبِيُّ ﷺ لَيَقُومُ لِيُصَلِّيَ حَتَّى تَرِمُ قَدَمَاهُ أَوْ سَاقَاهُ، فَيُقَالُ لَهُ فَيَقُولُ أَفَلاَ أَكُونُ عَبْدًا شَكُورًا »**
+>
+> *"The Prophet ﷺ would stand in prayer until his feet, or his legs, became swollen. When this was mentioned to him, he would say: 'Should I not be a grateful servant?'"*
+>
+> — **[Al-Bukhari (1130)]**
+
+He also fasted: 'Ā'isha never saw him fast a whole month apart from Ramadan, *"and I never saw him fast more in any month than in Sha'bān"* (al-Bukhārī 1969).
+
+---
+
+## 📚 What this Lesson Teaches Us
+
+| Lesson | The text |
+|-------|----------|
+| 🌕 **A beauty people spoke of** | *"No: like the moon"* (al-Bukhārī 3552) |
+| 🍽️ **Not criticising food** | *"He never criticised any food"* (al-Bukhārī 3563) |
+| 🤲 **Table manners** | *"Mention the name of Allah, eat with your right hand"* (al-Bukhārī 5376) |
+| 🌾 **Content with little** | *"Dates and water"* (al-Bukhārī 2567) |
+| 😊 **The smile and tenderness** | *"Abū 'Umayr, what happened to the little sparrow?"* (al-Bukhārī 6203) |
+| 🌙 **Worship out of gratitude** | *"Should I not be a grateful servant?"* (al-Bukhārī 1130) |
+
+---
+
+## 💭 Reflection
+
+A child he called by his nickname, a boy he taught how to eat, neighbours who shared their milk: his greatness showed in small things. And you, which habit of his day could you make yours this week: a smile, measured speech, a meal without criticism?
+
+---
+
+## 📚 Sources and References
+
+| Work | Author |
 |------|--------|
-| **Honey** | He loved it greatly — **[Al-Bukhārī 5682]** |
-| **Dates** | Staple food in Medina |
-| **Shoulder meat** | His favorite cut — **[Al-Bukhārī 5408]** |
-| **Tharīd** | Bread crumbled in broth — **[Al-Bukhārī 5419]** |
-| **Pumpkin (Dubbā')** | He would seek it in the dish — **[Muslim 2041]** |
+| **Sahih Al-Bukhari** — no. 168, 247, 382, 676, 1130, 1969, 2092, 2567, 3035, 3107, 3548, 3551, 3552, 3561, 3563, 3567, 5017, 5376, 5431, 5813, 6092, 6203, 6312, 6320 and 6456 | Imam Al-Bukhari |
+| **Sahih Muslim** — no. 1358 and 2344 | Imam Muslim |
+| **Jami' at-Tirmidhi** — no. 2380 | At-Tirmidhi |
+| **Sunan Abu Dawud** — no. 4839 | Abu Dawud |
+| **Sunan Ibn Majah** — no. 3566 | Ibn Majah |
 
-### 3️⃣ Table Manners
-
-| Rule | Practice |
-|------|----------|
-| **Bismillah** | Always before eating |
-| **Right hand** | Eat with the right hand |
-| **From what is near** | Don't reach far |
-| **Alhamdulillah** | After finishing |
-
-> **"Say Bismillah, eat with your right hand, and eat from what is near you."**
-> — **[Al-Bukhārī 5376, Muslim 2022]**
+> 💡 **Where do these words come from?** Every account in this lesson comes from the Quran or from the collections of hadith, with its number. We have not included the table of his features (nose, eyebrows, eyes, complexion), which does not come from these collections, nor the phrase "his laughter was a smile" attributed to at-Tirmidhī's *Shamā'il*, which we have not verified ('Ā'isha's account reported by al-Bukhārī says the same thing); nor the description of his house (building materials, oil lamps: al-Bukhārī 382 says on the contrary that there were no lamps), the list of his household tasks or the details of his turbans, for lack of a verified source. To go further, study the *Shamā'il* with a teacher: draw close to the scholars and trusted teachers of your town, and put your questions to them. ﴿ So ask the people of the message if you do not know ﴾ [An-Nahl : 43]
 
 ---
 
-## 🛏️ His Sleep
-
-### 1️⃣ Before Sleeping
-
-| Practice | Source |
-|----------|--------|
-| **Wuḍū'** | Make ablution — **[Al-Bukhārī 247]** |
-| **Dust the bed** | Three times — **[Al-Bukhārī 6320]** |
-| **Āyat al-Kursī** | Night protection — **[Al-Bukhārī 2311]** |
-| **The 3 Qul** | Blow in hands and wipe body — **[Al-Bukhārī 5017]** |
-| **Right side** | Sleep on the right side |
-
-### 2️⃣ His Bed
-
-> **"The bed of the Prophet ﷺ was made of leather stuffed with palm fiber."**
-> — **[Al-Bukhārī 6456]**
-
-### 3️⃣ Upon Waking
-
-> **"Praise be to Allah who gave us life after He caused us to die, and to Him is the resurrection."**
-> — **[Al-Bukhārī 6312]**
-
----
-
-## 😊 His Character
-
-### 1️⃣ With People
-
-| Quality | Manifestation |
-|---------|---------------|
-| **Gentleness** | Never a hurtful word |
-| **Smile** | Constantly smiled at people |
-| **Listening** | Never interrupted |
-| **Modesty** | Sat wherever there was space |
-| **Accessibility** | Received everyone |
-
-> **"The Messenger of Allah ﷺ had the best character among people."**
-> — **[Al-Bukhārī 6203]**
-
-### 2️⃣ His Laughter
-
-> **"His laughter ﷺ was a smile."**
-> — **[Al-Tirmidhī, Shamā'il 225]**
-
-### 3️⃣ His Speech
-
-> **"His speech ﷺ was clear and distinct, understood by all who heard him."**
-> — **[Abū Dāwūd 4839]**
-
----
-
-## 🏠 His Home
-
-### 1️⃣ Description
-
-| Aspect | Detail |
-|--------|--------|
-| **Size** | Small rooms (ḥujurāt) |
-| **Materials** | Clay bricks, palm roof |
-| **Furniture** | Very simple, bare necessities |
-| **Lighting** | Oil lamps |
-
-### 2️⃣ Family Life
-
-> **'Āisha said: "He ﷺ was in the service of his family, and when prayer time came, he would go out to pray."**
-> — **[Al-Bukhārī 676]**
-
-### 3️⃣ His Household Tasks
-
-- Mended his clothes
-- Repaired his sandals
-- Milked his goat
-- Served himself
-
----
-
-## 🤲 His Devotion
-
-### 1️⃣ Night Prayer
-
-> **'Āisha said: "He would pray at night until his feet cracked."**
-> — **[Al-Bukhārī 4837]**
-
-### 2️⃣ His Fasting
-
-| Type | Frequency |
-|------|-----------|
-| **Monday and Thursday** | Regularly — **[Al-Tirmidhī 747]** |
-| **White days** | 13, 14, 15 of each month — **[Al-Nasā'ī 2345]** |
-| **Sha'bān** | Most of the month — **[Al-Bukhārī 1969]** |
-| **'Āshūrā'** | 10 Muḥarram — **[Al-Bukhārī 2004]** |
-
-### 3️⃣ His Supplications
-
-He had supplications for **every situation**: waking, eating, leaving, entering, traveling, etc.
-
----
-
-## 📖 Lessons for Today
-
-### 1️⃣ Life Balance
-
-- **Devotion + family life** — He excelled in both
-- **Work + rest** — Neither excess nor neglect
-- **Seriousness + joy** — Joked with truth
-
-### 2️⃣ Simplicity
-
-- **Minimal furniture** — Contentment with little
-- **Simple food** — No extravagance
-- **Modest clothing** — Clean but simple
-
-### 3️⃣ Excellence of Character
-
-- **Patience** with the ignorant
-- **Forgiveness** toward those who offended him
-- **Generosity** without limits
-
----
-
-## 🎯 Conclusion
-
-Studying the Shamā'il of the Prophet ﷺ brings us closer to him and offers us a **complete and practical model** for our daily life. Every detail of his life is a lesson in excellence.
-
-> **"There has certainly been for you in the Messenger of Allah an excellent pattern."**
-> — **[Surah Al-Aḥzāb, 33:21]**
-
----
-
-## 📊 Key Points to Remember
-
-| # | Point |
-|---|-------|
-| 1 | **Shamā'il** = qualities and daily habits of the Prophet ﷺ |
-| 2 | **Physical description** — Luminous face, medium height, fragrant |
-| 3 | **Rule of thirds** — One third food, one third drink, one third air |
-| 4 | **Family service** — He helped at home |
-| 5 | **Excellence of character** — The best of people in morality |
-
----
-
-**ﷺ**
-*May peace and blessings be upon him*
+**والله أعلم**
 `;

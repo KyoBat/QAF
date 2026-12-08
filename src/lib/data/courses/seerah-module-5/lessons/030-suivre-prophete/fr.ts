@@ -1,379 +1,220 @@
 /**
  * Leçon 030 — Comment Suivre l'Exemple du Prophète ﷺ (Version française)
+ * Module 5 : Leçons et Applications
+ * Scène authentique, récits des recueils authentiques numérotés
  */
 
 export const lesson030Fr = {
   title: 'Comment Suivre l\'Exemple du Prophète ﷺ',
-  content: `# 🌟 Comment Suivre l'Exemple du Prophète ﷺ
+  content: `# 🌟 Comment Suivre l'Exemple du Prophète ﷺ : « Qui Délaisse ma Sunna… »
 
-## Introduction
+> Trois hommes viennent frapper aux portes des épouses du Prophète ﷺ. Ils veulent savoir comment il adore Allah. Quand on le leur dit, ils trouvent cela peu, et se donnent une excuse : lui, ses péchés passés et futurs sont pardonnés. Alors chacun prend sa résolution. Le Prophète ﷺ arrive. (al-Bukhārī 5063)
 
-> « Dis : Si vous aimez vraiment Allah, suivez-moi, Allah vous aimera et vous pardonnera vos péchés. Et Allah est Pardonneur et Miséricordieux. »
-> 
-> — **Sourate Āl 'Imrān (3:31)**
+> **« قَالَ أَحَدُهُمْ أَمَّا أَنَا فَإِنِّي أُصَلِّي اللَّيْلَ أَبَدًا. وَقَالَ آخَرُ أَنَا أَصُومُ الدَّهْرَ وَلاَ أُفْطِرُ. وَقَالَ آخَرُ أَنَا أَعْتَزِلُ النِّسَاءَ فَلاَ أَتَزَوَّجُ أَبَدًا. فَجَاءَ رَسُولُ اللَّهِ ﷺ فَقَالَ أَنْتُمُ الَّذِينَ قُلْتُمْ كَذَا وَكَذَا أَمَا وَاللَّهِ إِنِّي لأَخْشَاكُمْ لِلَّهِ وَأَتْقَاكُمْ لَهُ، لَكِنِّي أَصُومُ وَأُفْطِرُ، وَأُصَلِّي وَأَرْقُدُ وَأَتَزَوَّجُ النِّسَاءَ، فَمَنْ رَغِبَ عَنْ سُنَّتِي فَلَيْسَ مِنِّي »**
+>
+> *« L'un d'eux dit : "Moi, je prierai toute la nuit, toujours." Un autre dit : "Moi, je jeûnerai toute l'année sans jamais rompre." Un autre dit : "Moi, je me tiendrai à l'écart des femmes et ne me marierai jamais." Le Messager d'Allah ﷺ vint et dit : "C'est vous qui avez dit ceci et cela ? Par Allah, je suis celui d'entre vous qui craint le plus Allah et qui Le redoute le plus ; pourtant je jeûne et je romps le jeûne, je prie et je dors, et j'épouse des femmes. Qui délaisse ma sunna n'est pas des miens." »*
+>
+> — **[Al-Bukhari (5063)]**
 
-Ce verset établit une équation claire : **l'amour d'Allah passe par le suivi du Prophète ﷺ**. La Seerah n'est pas une simple histoire à lire, mais un **modèle à imiter** dans tous les aspects de notre vie.
+Le suivre, ce n'est pas en faire plus que lui : c'est faire comme lui. Allah l'a dit :
 
-Les savants du Salaf disaient :
+> **﴿ قُلْ إِنْ كُنْتُمْ تُحِبُّونَ اللَّهَ فَاتَّبِعُونِي يُحْبِبْكُمُ اللَّهُ وَيَغْفِرْ لَكُمْ ذُنُوبَكُمْ ۗ وَاللَّهُ غَفُورٌ رَحِيمٌ ﴾**
+>
+> *« Dis: “Si vous aimez vraiment Allah, suivez-moi, Allah vous aimera alors et vous pardonnera vos péchés. Allah est Pardonneur et Miséricordieux.” »*
+>
+> — **[Al-'Imran : 31]**
 
-> « La Sunna est l'Arche de Noé : quiconque y monte est sauvé, et quiconque reste en arrière est noyé. »
-> 
-> — **Parole attribuée à certains Salaf, citée par Ibn Taymiyyah**
-
----
-
-## 🕌 1. Le Suivre dans l'Adoration (العبادة)
-
-### 1.1 La Prière — Le Pilier de la Religion
-
-Le Prophète ﷺ a dit :
-
-> « Priez comme vous m'avez vu prier. »
-> 
-> — **Sahih al-Bukhari, n°631**
-
-#### Sunnahs de la Prière à Appliquer
-
-| Sunnah | Description | Source |
-|--------|-------------|--------|
-| **Lever les mains** | Au takbir, avant et après le ruku' | Muslim n°391 |
-| **Poser la main droite sur la gauche** | Sur la poitrine ou au-dessus du nombril | Abu Dawud n°759 |
-| **Regarder le lieu de prosternation** | Concentration, khushu' | Nasai n°1193 |
-| **Sérénité (tuma'nina)** | Rester immobile dans chaque position | Bukhari n°757 |
-| **Prières surérogatoires** | 12 rak'at = maison au Paradis | Muslim n°728 |
-
-#### Les 12 Rak'at Sunna Régulières (Rawatib)
-
-| Moment | Nombre | Avant/Après |
-|--------|--------|-------------|
-| Fajr | 2 rak'at | Avant |
-| Dhuhr | 4 rak'at | 2 avant, 2 après |
-| Maghrib | 2 rak'at | Après |
-| 'Isha | 2 rak'at | Après |
-| **Total** | **12 rak'at** | |
-
-Le Prophète ﷺ a dit :
-
-> « Quiconque prie douze rak'at le jour et la nuit, on lui bâtira une maison au Paradis. »
-> 
-> — **Sahih Muslim, n°728**
-
-### 1.2 Le Jeûne — Suivre Sa Pratique
-
-| Type de Jeûne | Quand | Source |
-|---------------|-------|--------|
-| **Lundi et jeudi** | Chaque semaine | Tirmidhi n°745 |
-| **Jours blancs (13, 14, 15)** | Chaque mois lunaire | Nasai n°2423 |
-| **'Arafah** | 9 Dhul Hijja | Muslim n°1162 |
-| **'Ashura** | 10 Muharram (+ 9 ou 11) | Bukhari n°2004 |
-| **6 jours de Shawwal** | Après l'Aïd | Muslim n°1164 |
-
-### 1.3 Le Dhikr Quotidien
-
-Le Prophète ﷺ pratiquait ces adhkar régulièrement :
-
-| Moment | Dhikr | Nombre |
-|--------|-------|--------|
-| **Après le Fajr** | Tasbih, Tahmid, Takbir | 33 + 33 + 33 |
-| **Matin et soir** | Adhkar as-Sabah wal-Masa' | Complet |
-| **Avant dormir** | Ayat al-Kursi, Sourates 112-113-114 | 3 fois |
-| **Au réveil** | « Al-hamdu lillah alladhi ahyana... » | 1 fois |
-
-> « Celui qui dit 'Subhan Allah wa bihamdihi' 100 fois dans la journée, ses péchés seront effacés, même s'ils étaient comme l'écume de la mer. »
-> 
-> — **Sahih al-Bukhari, n°6405**
+Cette leçon parcourt sa journée et ses relations, telles que les recueils authentiques les rapportent, pour que chacun y trouve quelque chose à reprendre.
 
 ---
 
-## 📜 2. Le Suivre dans le Comportement (الأخلاق)
+## 🕌 1. Dans l'Adoration
 
-### 2.1 La Véracité (الصدق)
+Mālik ibn al-Ḥuwayrith et des jeunes gens de son âge restèrent vingt jours auprès du Prophète ﷺ, qui était, dit-il, miséricordieux et doux. Quand il sentit qu'ils avaient la nostalgie des leurs, il les renvoya chez eux pour enseigner, avec cette consigne :
 
-Le Prophète ﷺ a dit :
+> **« وَصَلُّوا كَمَا رَأَيْتُمُونِي أُصَلِّي »**
+>
+> *« Priez comme vous m'avez vu prier. »*
+>
+> — **[Al-Bukhari (631)]**
 
-> « Soyez véridiques, car la véracité mène à la piété, et la piété mène au Paradis. L'homme ne cesse d'être véridique et de rechercher la véracité jusqu'à ce qu'il soit inscrit auprès d'Allah comme véridique (siddiq). »
-> 
-> — **Sahih Muslim, n°2607**
+Au-delà des prières obligatoires, il promit :
 
-**Application pratique :**
-- Ne jamais mentir, même pour plaisanter
-- Tenir ses promesses, même si difficile
-- Être honnête en affaires
-- Reconnaître ses erreurs
+> **« مَنْ صَلَّى اثْنَتَىْ عَشْرَةَ رَكْعَةً فِي يَوْمٍ وَلَيْلَةٍ بُنِيَ لَهُ بِهِنَّ بَيْتٌ فِي الْجَنَّةِ . قَالَتْ أُمُّ حَبِيبَةَ فَمَا تَرَكْتُهُنَّ مُنْذُ سَمِعْتُهُنَّ مِنْ رَسُولِ اللَّهِ ﷺ »**
+>
+> *« "Quiconque prie douze rak'a en un jour et une nuit, on lui bâtit par elles une maison au Paradis." Umm Ḥabība dit : "Je ne les ai plus jamais délaissées depuis que je l'ai entendu du Messager d'Allah ﷺ." »*
+>
+> — **[Muslim (728)]**
 
-### 2.2 La Générosité (الكرم)
+Pour le jeûne, un seul hadith rassemble plusieurs de ses conseils : le lundi, *« jour où je suis né et jour où j'ai reçu la mission »* ; trois jours chaque mois ; et ces deux journées :
 
-Ibn 'Abbas (رضي الله عنهما) rapporte :
+> **« صِيَامُ يَوْمِ عَرَفَةَ أَحْتَسِبُ عَلَى اللَّهِ أَنْ يُكَفِّرَ السَّنَةَ الَّتِي قَبْلَهُ وَالسَّنَةَ الَّتِي بَعْدَهُ وَصِيَامُ يَوْمِ عَاشُورَاءَ أَحْتَسِبُ عَلَى اللَّهِ أَنْ يُكَفِّرَ السَّنَةَ الَّتِي قَبْلَهُ »**
+>
+> *« Le jeûne du jour de 'Arafa, j'espère d'Allah qu'il efface l'année qui le précède et l'année qui le suit ; et le jeûne du jour de 'Āshūrā', j'espère d'Allah qu'il efface l'année qui le précède. »*
+>
+> — **[Muslim (1162)]**
 
-> « Le Messager d'Allah ﷺ était le plus généreux des gens, et il était encore plus généreux en Ramadan, quand Jibril le rencontrait. Jibril le rencontrait chaque nuit de Ramadan pour l'étude du Coran. Le Messager d'Allah ﷺ était alors plus généreux que le vent qui porte la pluie. »
-> 
-> — **Sahih al-Bukhari, n°6**
+Il y ajouta six jours de Shawwāl après Ramadan, *« comme le jeûne de toute l'année »* (Muslim 1164).
 
-**Échelle de générosité prophétique :**
+Et son souvenir d'Allah ne s'arrêtait pas à la prière : trente-trois fois *subḥān Allāh*, trente-trois fois *al-ḥamdu li-llāh* et trente-trois fois *Allāhu akbar* après chaque prière (Muslim 597) ; *« subḥān Allāh wa bi-ḥamdih »* cent fois dans la journée, qui efface les fautes *« même si elles étaient comme l'écume de la mer »* (al-Bukhārī 6405) ; avant de dormir, il soufflait dans ses mains, y récitait les trois dernières sourates et les passait sur son corps (al-Bukhārī 5017) ; au réveil, il disait :
 
-| Niveau | Description | Exemple |
-|--------|-------------|---------|
-| 1 | Donner le surplus | Zakat obligatoire |
-| 2 | Donner ce qu'on aime | Sadaqa du bien-aimé |
-| 3 | Préférer autrui à soi-même (ithar) | Ansar avec Muhajirin |
-
-### 2.3 L'Humilité (التواضع)
-
-Malgré sa position unique, le Prophète ﷺ :
-
-- **S'asseyait par terre** avec ses compagnons
-- **Marchait dans les marchés** comme les gens ordinaires
-- **Acceptait les invitations** de tous, même des esclaves
-- **Raccommodait ses sandales** lui-même
-- **Aidait aux tâches domestiques**
-
-Aisha (رضي الله عنها) rapporte :
-
-> « Il était au service de sa famille, et lorsque l'heure de la prière arrivait, il sortait pour prier. »
-> 
-> — **Sahih al-Bukhari, n°676**
-
-### 2.4 La Maîtrise de la Colère (ضبط الغضب)
-
-Le Prophète ﷺ a dit :
-
-> « Le fort n'est pas celui qui terrasse les gens, mais le fort est celui qui se maîtrise lors de la colère. »
-> 
-> — **Sahih al-Bukhari, n°6114**
-
-**Remèdes prophétiques contre la colère :**
-
-| Remède | Hadith |
-|--------|--------|
-| Dire « A'udhu billah min ash-shaytani ar-rajim » | Bukhari n°6115 |
-| S'asseoir si on est debout, se coucher si on est assis | Abu Dawud n°4782 |
-| Se taire | Ahmad n°2136 |
+> **« الْحَمْدُ لِلَّهِ الَّذِي أَحْيَانَا بَعْدَ مَا أَمَاتَنَا وَإِلَيْهِ النُّشُورُ »**
+>
+> *« Louange à Allah qui nous a rendu la vie après nous avoir fait mourir, et c'est vers Lui la résurrection. »*
+>
+> — **[Al-Bukhari (6312)]**
 
 ---
 
-## 👨‍👩‍👧‍👦 3. Le Suivre dans la Vie Familiale (الحياة الأسرية)
+## 📜 2. Dans le Caractère
 
-### 3.1 En Tant que Mari
+La véracité d'abord :
 
-Le Prophète ﷺ a dit :
+> **« عَلَيْكُمْ بِالصِّدْقِ فَإِنَّ الصِّدْقَ يَهْدِي إِلَى الْبِرِّ وَإِنَّ الْبِرَّ يَهْدِي إِلَى الْجَنَّةِ وَمَا يَزَالُ الرَّجُلُ يَصْدُقُ وَيَتَحَرَّى الصِّدْقَ حَتَّى يُكْتَبَ عِنْدَ اللَّهِ صِدِّيقًا »**
+>
+> *« Tenez-vous à la véracité, car la véracité mène à la bonté, et la bonté mène au Paradis. L'homme ne cesse d'être véridique et de rechercher la véracité, jusqu'à être inscrit auprès d'Allah comme véridique. »*
+>
+> — **[Muslim (2607)]**
 
-> « Les meilleurs d'entre vous sont les meilleurs envers leurs femmes, et je suis le meilleur d'entre vous envers mes femmes. »
-> 
-> — **Jami' at-Tirmidhi, n°3895 (Sahih)**
+La générosité ensuite. Ibn 'Abbās dit :
 
-**Sunnahs maritales à appliquer :**
+> **« كَانَ رَسُولُ اللَّهِ ﷺ أَجْوَدَ النَّاسِ، وَكَانَ أَجْوَدُ مَا يَكُونُ فِي رَمَضَانَ حِينَ يَلْقَاهُ جِبْرِيلُ، وَكَانَ يَلْقَاهُ فِي كُلِّ لَيْلَةٍ مِنْ رَمَضَانَ فَيُدَارِسُهُ الْقُرْآنَ، فَلَرَسُولُ اللَّهِ ﷺ أَجْوَدُ بِالْخَيْرِ مِنَ الرِّيحِ الْمُرْسَلَةِ »**
+>
+> *« Le Messager d'Allah ﷺ était le plus généreux des hommes, et il l'était plus encore en Ramadan, quand Gabriel le rencontrait. Gabriel le rencontrait chaque nuit de Ramadan pour étudier avec lui le Coran. Le Messager d'Allah ﷺ était alors plus généreux que le vent envoyé. »*
+>
+> — **[Al-Bukhari (6)]**
 
-| Sunnah | Description |
-|--------|-------------|
-| **Complimenter** | Il disait à Aisha qu'elle était son amour |
-| **Aider à la maison** | Il participait aux tâches ménagères |
-| **Jouer ensemble** | Course à pied avec Aisha |
-| **Écouter** | Il écoutait les longues histoires |
-| **Surnoms affectueux** | « Ya Humayra » pour Aisha |
-| **Manger ensemble** | Du même plat, au même endroit |
+L'humilité à la maison. On demanda à 'Ā'isha ce qu'il faisait chez lui :
 
-### 3.2 En Tant que Père
+> **« كَانَ يَكُونُ فِي مِهْنَةِ أَهْلِهِ ـ تَعْنِي خِدْمَةَ أَهْلِهِ ـ فَإِذَا حَضَرَتِ الصَّلاَةُ خَرَجَ إِلَى الصَّلاَةِ »**
+>
+> *« Il était au service de sa famille, et quand venait l'heure de la prière, il sortait pour la prière. »*
+>
+> — **[Al-Bukhari (676)]**
 
-Anas (رضي الله عنه) rapporte :
+Et la maîtrise de soi :
 
-> « Je n'ai jamais vu quelqu'un plus miséricordieux envers les enfants que le Messager d'Allah ﷺ. »
-> 
-> — **Sahih Muslim, n°2316**
+> **« لَيْسَ الشَّدِيدُ بِالصُّرَعَةِ، إِنَّمَا الشَّدِيدُ الَّذِي يَمْلِكُ نَفْسَهُ عِنْدَ الْغَضَبِ »**
+>
+> *« Le fort n'est pas celui qui terrasse les autres ; le fort est celui qui se maîtrise dans la colère. »*
+>
+> — **[Al-Bukhari (6114)]**
 
-**Pratiques prophétiques avec les enfants :**
-
-- **Porter ses petits-enfants** pendant la prière
-- **Les embrasser** fréquemment
-- **Jouer avec eux** et les porter sur ses épaules
-- **Les traiter avec équité** entre eux
-- **Leur enseigner** la religion de manière douce
-
-Quand Al-Aqra' ibn Habis vit le Prophète ﷺ embrasser son petit-fils, il dit : « J'ai dix enfants et je n'ai jamais embrassé aucun d'eux. » Le Prophète ﷺ répondit :
-
-> « Celui qui ne fait pas miséricorde ne recevra pas miséricorde. »
-> 
-> — **Sahih al-Bukhari, n°5997**
-
-### 3.3 Envers les Parents et la Famille Élargie
-
-Le Prophète ﷺ a dit :
-
-> « Celui qui rompt les liens de parenté n'entrera pas au Paradis. »
-> 
-> — **Sahih al-Bukhari, n°5984**
-
-**Comment entretenir les liens (silat ar-rahim) :**
-
-| Action | Fréquence |
-|--------|-----------|
-| Appeler ses parents | Quotidiennement si possible |
-| Visiter la famille | Régulièrement |
-| Aider financièrement | Selon les besoins |
-| Prendre des nouvelles | Des proches éloignés |
-| Pardonner les offenses | Toujours |
+Un jour, deux hommes s'insultaient devant lui ; le visage de l'un était rouge de colère. Il dit : *« Je connais une parole qui, s'il la disait, ferait partir ce qu'il ressent : s'il disait "Je cherche refuge auprès d'Allah contre Satan le maudit" »* (al-Bukhārī 6115).
 
 ---
 
-## 🌍 4. Le Suivre dans les Relations Sociales (المعاملات)
+## 👨‍👩‍👧‍👦 3. En Famille
 
-### 4.1 Avec les Voisins
+> **« خَيْرُكُمْ خَيْرُكُمْ لأَهْلِهِ وَأَنَا خَيْرُكُمْ لأَهْلِي »**
+>
+> *« Le meilleur d'entre vous est le meilleur envers sa famille, et je suis le meilleur d'entre vous envers ma famille. »*
+>
+> — **[At-Tirmidhi (3895)]**
 
-Le Prophète ﷺ a dit :
+Anas raconte sa tendresse pour son fils Ibrāhīm, mis en nourrice dans les hauteurs de Médine :
 
-> « Jibril ne cessait de me recommander le voisin au point que j'ai cru qu'il allait lui donner une part d'héritage. »
-> 
-> — **Sahih al-Bukhari, n°6014**
+> **« مَا رَأَيْتُ أَحَدًا كَانَ أَرْحَمَ بِالْعِيَالِ مِنْ رَسُولِ اللَّهِ ﷺ - قَالَ - كَانَ إِبْرَاهِيمُ مُسْتَرْضِعًا لَهُ فِي عَوَالِي الْمَدِينَةِ فَكَانَ يَنْطَلِقُ وَنَحْنُ مَعَهُ فَيَدْخُلُ الْبَيْتَ وَإِنَّهُ لَيُدَّخَنُ وَكَانَ ظِئْرُهُ قَيْنًا فَيَأْخُذُهُ فَيُقَبِّلُهُ ثُمَّ يَرْجِعُ »**
+>
+> *« Je n'ai vu personne plus miséricordieux envers les enfants que le Messager d'Allah ﷺ. Ibrāhīm était en nourrice dans les hauteurs de Médine. Il s'y rendait, et nous avec lui ; il entrait dans la maison, qui était pleine de fumée, car le mari de la nourrice était forgeron. Il le prenait, l'embrassait, puis s'en retournait. »*
+>
+> — **[Muslim (2316)]**
 
-**Droits du voisin :**
+Quand al-Aqra' ibn Ḥābis le vit embrasser al-Ḥasan et dit qu'il avait dix enfants et n'en avait jamais embrassé un seul, le Prophète ﷺ le regarda et dit : *« Qui ne fait pas miséricorde ne reçoit pas miséricorde »* (al-Bukhārī 5997).
 
-| Droit | Application |
-|-------|-------------|
-| Ne pas lui nuire | Bruit, odeurs, déchets |
-| Le protéger | De tout mal en son absence |
-| Partager la nourriture | Offrir de ce qu'on cuisine |
-| Prendre ses nouvelles | Régulièrement |
-| L'aider | En cas de besoin |
+Et pour la famille plus large :
 
-### 4.2 En Affaires et Commerce
-
-Le Prophète ﷺ a dit :
-
-> « Le commerçant honnête et digne de confiance sera avec les prophètes, les véridiques et les martyrs. »
-> 
-> — **Jami' at-Tirmidhi, n°1209 (Hasan)**
-
-**Éthique commerciale prophétique :**
-
-| Principe | Interdit |
-|----------|----------|
-| Transparence | Cacher les défauts |
-| Honnêteté | Mensonge sur la qualité |
-| Pas de tromperie | Gonfler les prix |
-| Pas d'usure | Riba sous toutes formes |
-| Respect des contrats | Violer les accords |
-
-### 4.3 Avec les Animaux et l'Environnement
-
-Le Prophète ﷺ a dit :
-
-> « Une femme est entrée en Enfer à cause d'une chatte qu'elle avait enfermée sans la nourrir ni la laisser manger des insectes de la terre. »
-> 
-> — **Sahih al-Bukhari, n°3318**
-
-Et aussi :
-
-> « Pendant qu'un homme marchait sur un chemin, il fut pris d'une grande soif. Il trouva un puits et y descendit pour boire. Quand il remonta, il vit un chien haletant, léchant la terre humide tant il avait soif. L'homme dit : 'Ce chien a autant soif que j'avais soif.' Il descendit à nouveau, remplit sa chaussure d'eau et abreuva le chien. Allah lui en sut gré et lui pardonna ses péchés. »
-> 
-> — **Sahih al-Bukhari, n°2466**
+> **« مَنْ سَرَّهُ أَنْ يُبْسَطَ لَهُ فِي رِزْقِهِ، وَأَنْ يُنْسَأَ لَهُ فِي أَثَرِهِ، فَلْيَصِلْ رَحِمَهُ »**
+>
+> *« Que celui qui aime voir sa subsistance élargie et sa vie prolongée entretienne ses liens de parenté. »*
+>
+> — **[Al-Bukhari (5985)]**
 
 ---
 
-## 💎 5. Le Suivre dans la Spiritualité (الروحانية)
+## 🌍 4. Avec les Autres
 
-### 5.1 La Sincérité (الإخلاص)
+Les voisins d'abord :
 
-Le Prophète ﷺ a dit :
+> **« مَا زَالَ يُوصِينِي جِبْرِيلُ بِالْجَارِ حَتَّى ظَنَنْتُ أَنَّهُ سَيُوَرِّثُهُ »**
+>
+> *« Gabriel n'a cessé de me recommander le voisin, au point que j'ai cru qu'il allait le faire héritier. »*
+>
+> — **[Al-Bukhari (6014)]**
 
-> « Les actes ne valent que par les intentions, et chaque homme n'aura que ce qu'il a eu comme intention. »
-> 
-> — **Sahih al-Bukhari, n°1**
+Et concrètement, à Abū Dharr : *« Quand tu prépares une soupe, mets-y beaucoup d'eau, et pense à tes voisins »* (Muslim 2625).
 
-**Vérifier son intention :**
+Au marché, il passa un jour près d'un tas de grain et y plongea la main :
 
-| Avant l'acte | Pendant l'acte | Après l'acte |
-|--------------|----------------|--------------|
-| Pourquoi je fais cela ? | Est-ce que je montre ? | Ai-je fait du riya' ? |
-| Pour qui ? | Est-ce pour Allah ? | Puis-je l'améliorer ? |
+> **« فَأَدْخَلَ يَدَهُ فِيهَا فَنَالَتْ أَصَابِعُهُ بَلَلاً فَقَالَ مَا هَذَا يَا صَاحِبَ الطَّعَامِ . قَالَ أَصَابَتْهُ السَّمَاءُ يَا رَسُولَ اللَّهِ . قَالَ أَفَلاَ جَعَلْتَهُ فَوْقَ الطَّعَامِ كَىْ يَرَاهُ النَّاسُ مَنْ غَشَّ فَلَيْسَ مِنِّي »**
+>
+> *« Il y plongea la main, et ses doigts touchèrent de l'humidité. Il dit : "Qu'est-ce que cela, marchand ?" L'homme dit : "La pluie l'a mouillé, Messager d'Allah." Il dit : "Pourquoi ne l'as-tu pas mis au-dessus du grain, pour que les gens le voient ? Qui trompe n'est pas des miens." »*
+>
+> — **[Muslim (102)]**
 
-### 5.2 La Confiance en Allah (التوكل)
+Et la règle de toute vente : *« Si les deux parties disent vrai et montrent les défauts, leur vente est bénie ; si elles cachent et mentent, la bénédiction de leur vente est effacée »* (al-Bukhārī 2079).
 
-Le Prophète ﷺ a dit :
-
-> « Si vous vous en remettiez à Allah avec une vraie confiance, Il vous nourrirait comme Il nourrit les oiseaux : ils partent le matin le ventre vide et reviennent le soir rassasiés. »
-> 
-> — **Jami' at-Tirmidhi, n°2344 (Sahih)**
-
-**Équilibre prophétique :**
-- **Tawakkul ≠ Paresse** : Il planifiait méticuleusement
-- **Tawakkul ≠ Anxiété** : Il avait confiance totale en Allah
-- **Tawakkul = Effort + Remise à Allah**
-
-### 5.3 La Patience et la Gratitude (الصبر والشكر)
-
-Le Prophète ﷺ a dit :
-
-> « L'affaire du croyant est étonnante : tout lui est bénéfique, et cela n'est réservé qu'au croyant. Si un bonheur l'atteint, il remercie et c'est un bien pour lui. Si un malheur l'atteint, il patiente et c'est un bien pour lui. »
-> 
-> — **Sahih Muslim, n°2999**
-
-### 5.4 Le Repentir Constant (التوبة)
-
-Le Prophète ﷺ a dit :
-
-> « Par Allah ! Je demande pardon à Allah et je me repens vers Lui plus de soixante-dix fois par jour. »
-> 
-> — **Sahih al-Bukhari, n°6307**
-
-**Formule de repentir prophétique :**
-
-> « أَسْتَغْفِرُ اللَّهَ الَّذِي لاَ إِلَهَ إِلاَّ هُوَ الْحَىُّ الْقَيُّومُ وَأَتُوبُ إِلَيْهِ »
-> 
-> « Je demande pardon à Allah, il n'y a de divinité que Lui, le Vivant, l'Immuable, et je me repens vers Lui. »
-> 
-> — **Abu Dawud n°1517, Tirmidhi n°3577**
+Sa miséricorde allait jusqu'aux animaux : une femme entra en Enfer à cause d'une chatte qu'elle avait attachée sans la nourrir ni la laisser manger les petites bêtes de la terre (al-Bukhārī 3318), et un homme fut pardonné pour avoir rempli sa chaussure d'eau afin d'abreuver un chien assoiffé (al-Bukhārī 6009).
 
 ---
 
-## 📊 Plan d'Action Hebdomadaire
+## 💎 5. Dans le Cœur
 
-### Défis Progressifs pour Suivre la Sunnah
+Tout commence par l'intention :
 
-| Semaine | Domaine | Objectif |
-|---------|---------|----------|
-| 1 | Prière | Ajouter les 12 rak'at Sunna |
-| 2 | Dhikr | Adhkar matin et soir complets |
-| 3 | Jeûne | Lundi et jeudi |
-| 4 | Famille | 30 min de qualité avec le conjoint/enfants |
-| 5 | Voisins | Offrir un plat à un voisin |
-| 6 | Colère | Appliquer les remèdes prophétiques |
-| 7 | Charité | Sadaqa hebdomadaire régulière |
-| 8 | Repentir | 100 istighfar quotidiens |
+> **« إِنَّمَا الْأَعْمَالُ بِالنِّيَّاتِ، وَإِنَّمَا لِكُلِّ امْرِئٍ مَا نَوَى »**
+>
+> *« Les actes ne valent que par les intentions, et chacun n'aura que ce qu'il a eu l'intention de faire. »*
+>
+> — **[Al-Bukhari (1)]**
 
----
+La confiance en Allah :
 
-## 🎓 Conclusion
+> **« لَوْ أَنَّكُمْ كُنْتُمْ تَوَكَّلُونَ عَلَى اللَّهِ حَقَّ تَوَكُّلِهِ لَرُزِقْتُمْ كَمَا تُرْزَقُ الطَّيْرُ تَغْدُو خِمَاصًا وَتَرُوحُ بِطَانًا »**
+>
+> *« Si vous vous en remettiez à Allah comme il se doit, Il vous donnerait votre subsistance comme Il la donne aux oiseaux : ils partent le matin le ventre vide et reviennent le soir rassasiés. »*
+>
+> — **[At-Tirmidhi (2344)]**
 
-Suivre le Prophète ﷺ n'est pas une option pour le musulman — c'est une **obligation** et la **clé de l'amour d'Allah**.
+Et le retour vers Allah, chaque jour :
 
-Le chemin est clair :
-
-1. **Apprendre** sa vie (Seerah)
-2. **Connaître** sa Sunna (Hadiths)
-3. **Appliquer** progressivement
-4. **Persévérer** malgré les difficultés
-5. **Transmettre** à la génération suivante
-
-L'imam ash-Shafi'i (رحمه الله) a dit :
-
-> « Toute parole que j'ai dite ou que je dirai, si elle contredit ce que dit le Messager d'Allah ﷺ, alors jetez ma parole au mur. »
-> 
-> — **Cité par Ibn Hajar dans Fath al-Bari**
-
-Que nous soyons de ceux qui aiment le Prophète ﷺ, qui le suivent dans cette vie, et qui boiront de sa main au Bassin le Jour de la Résurrection.
-
-> « Celui qui fait revivre ma Sunna m'aime vraiment, et celui qui m'aime sera avec moi au Paradis. »
-> 
-> — **Jami' at-Tirmidhi, n°2678 (Hasan)**
+> **« وَاللَّهِ إِنِّي لأَسْتَغْفِرُ اللَّهَ وَأَتُوبُ إِلَيْهِ فِي الْيَوْمِ أَكْثَرَ مِنْ سَبْعِينَ مَرَّةً »**
+>
+> *« Par Allah, je demande pardon à Allah et je me repens à Lui plus de soixante-dix fois par jour. »*
+>
+> — **[Al-Bukhari (6307)]**
 
 ---
 
-## 📝 Points Clés à Retenir
+## 📚 Ce que cette Leçon Nous Apprend
 
-1. ✅ **Adoration** : Prier et jeûner comme lui ﷺ
-2. ✅ **Comportement** : Véracité, générosité, humilité, maîtrise de soi
-3. ✅ **Famille** : Être un mari/père exemplaire comme lui
-4. ✅ **Société** : Droits des voisins, éthique en affaires
-5. ✅ **Spiritualité** : Ikhlas, tawakkul, sabr, tawba
+| Leçon | Le texte |
+|-------|----------|
+| ⚖️ **Suivre, c'est l'équilibre** | *« Je jeûne et je romps le jeûne, je prie et je dors »* (al-Bukhārī 5063) |
+| 🕌 **Prier comme lui** | *« Priez comme vous m'avez vu prier »* (al-Bukhārī 631) |
+| 🗣️ **La véracité mène au Paradis** | *« Tenez-vous à la véracité »* (Muslim 2607) |
+| 🏠 **La grandeur se voit à la maison** | *« Il était au service de sa famille »* (al-Bukhārī 676) |
+| 👶 **La miséricorde envers les enfants** | *« Qui ne fait pas miséricorde ne reçoit pas miséricorde »* (al-Bukhārī 5997) |
+| 🏘️ **Le voisin et le client** | *« Pense à tes voisins »* (Muslim 2625) ; *« Qui trompe n'est pas des miens »* (Muslim 102) |
+| 💎 **L'intention et le repentir** | *« Les actes ne valent que par les intentions »* (al-Bukhārī 1) ; *« plus de soixante-dix fois par jour »* (al-Bukhārī 6307) |
+
+---
+
+## 💭 Réflexion
+
+Trois hommes voulaient faire plus que lui ; il leur a répondu qu'il jeûnait et mangeait, priait et dormait, et vivait en famille. Le suivre commence souvent par un petit geste tenu dans la durée, comme Umm Ḥabība qui ne délaissa plus jamais ses douze rak'a. Et vous, quelle sunna de cette leçon allez-vous reprendre dès demain, et garder ?
+
+---
+
+## 📚 Sources et Références
+
+| Ouvrage | Auteur |
+|---------|--------|
+| **Sahih Al-Bukhari** — n° 1, 6, 631, 676, 2079, 3318, 5017, 5063, 5985, 5997, 6009, 6014, 6114, 6115, 6307, 6312 et 6405 | Imam Al-Bukhari |
+| **Sahih Muslim** — n° 102, 597, 728, 1162, 1164, 2316, 2607 et 2625 | Imam Muslim |
+| **Jami' at-Tirmidhi** — n° 2344 et 3895 | At-Tirmidhi |
+
+> 💡 **D'où viennent ces paroles ?** Chaque récit de cette leçon vient du Coran ou des recueils de hadiths, avec son numéro. Nous n'avons pas repris la phrase « la Sunna est l'arche de Noé », attribuée aux pieux prédécesseurs sans source vérifiée, ni la parole prêtée à ash-Shāfi'ī « jetez ma parole au mur ». Nous avons aussi retiré des hadiths jugés faibles ou discutés : « le commerçant honnête sera avec les prophètes » (at-Tirmidhī 1209, faible selon Shākir et al-Albānī), « celui qui fait revivre ma sunna m'aime » (at-Tirmidhī 2678, faible selon Shākir, al-Albānī et Zubayr 'Alī Zay), « s'asseoir quand on est en colère » (Abū Dāwūd 4782, dont Abū Dāwūd lui-même juge plus authentique la version *mursal* de Bakr al-Muzanī, au n° 4783), ainsi que le surnom « Ḥumayrā' » et des références non vérifiées (Aḥmad, an-Nasā'ī). Pour aller plus loin, étudiez la Sunna auprès d'un maître : rapprochez-vous des savants et des enseignants de confiance de votre ville, et posez-leur vos questions. ﴿ Demandez donc aux gens du rappel si vous ne savez pas ﴾ [An-Nahl : 43]
 
 ---
 

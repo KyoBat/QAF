@@ -1,285 +1,216 @@
 /**
  * Lesson 029 — Lessons from the Seerah for Today (English version)
+ * Module 5: Lessons and Applications
+ * Authentic opening scene, numbered reports from the authentic collections
  */
 
 export const lesson029En = {
   title: 'Lessons from the Seerah for Today',
-  content: `# 🎯 Lessons from the Seerah for Today
+  content: `# 🎯 Lessons from the Seerah for Today: "An Excellent Pattern"
 
-## Introduction
+> Medina is under threat: the confederates are approaching, and a trench must be dug. Among those carrying the earth, al-Barā' ibn 'Āzib notices a man whose belly is covered in dust. It is the Messenger of Allah ﷺ. He carries the earth like the others, and he chants with them verses of Ibn Rawāḥa. (al-Bukhārī 4106)
 
-> "There has certainly been for you in the Messenger of Allah an excellent example for anyone whose hope is in Allah and the Last Day and who remembers Allah often."
-> 
-> — **Surah Al-Ahzab (33:21)**
+> **« رَأَيْتُهُ يَنْقُلُ مِنْ تُرَابِ الْخَنْدَقِ حَتَّى وَارَى عَنِّي الْغُبَارُ جِلْدَةَ بَطْنِهِ، وَكَانَ كَثِيرَ الشَّعَرِ، فَسَمِعْتُهُ يَرْتَجِزُ بِكَلِمَاتِ ابْنِ رَوَاحَةَ، وَهْوَ يَنْقُلُ مِنَ التُّرَابِ يَقُولُ اللَّهُمَّ لَوْلاَ أَنْتَ مَا اهْتَدَيْنَا وَلاَ تَصَدَّقْنَا وَلاَ صَلَّيْنَا فَأَنْزِلَنْ سَكِينَةً عَلَيْنَا وَثَبِّتِ الأَقْدَامَ إِنْ لاَقَيْنَا إِنَّ الأُلَى قَدْ بَغَوْا عَلَيْنَا وَإِنْ أَرَادُوا فِتْنَةً أَبَيْنَا قَالَ ثُمَّ يَمُدُّ صَوْتَهُ بِآخِرِهَا »**
+>
+> *"I saw him carrying the earth of the trench, until the dust hid the skin of his belly from me; he was very hairy. I heard him reciting, as he carried the earth, the verses of Ibn Rawāḥa: 'O Allah, without You we would not have been guided, nor given charity, nor prayed. So send down tranquillity upon us, and make our feet firm if we meet the enemy. These people have wronged us; if they want to put us to trial, we refuse.' And he would draw out his voice on the last words."*
+>
+> — **[Al-Bukhari (4106)]**
 
-The Seerah is not merely a historical biography. It is a **complete life manual**, revealed through the lived experience of the best of mankind ﷺ. Every event contains eternal teachings applicable to every time and place.
+It was in the sura that tells of this battle, al-Aḥzāb, that Allah said:
 
-Imam Ibn al-Qayyim (رحمه الله) emphasized in his masterwork *Zād al-Ma'ād* the paramount importance of the Seerah for understanding the Quran, applying the Sunnah, and achieving success in both worlds.
+> **﴿ لَقَدْ كَانَ لَكُمْ فِي رَسُولِ اللَّهِ أُسْوَةٌ حَسَنَةٌ لِمَنْ كَانَ يَرْجُو اللَّهَ وَالْيَوْمَ الْآخِرَ وَذَكَرَ اللَّهَ كَثِيرًا ﴾**
+>
+> *"There has certainly been for you in the Messenger of Allah an excellent pattern for anyone whose hope is in Allah and the Last Day and [who] remembers Allah often."*
+>
+> — **[Al-Ahzab : 21]**
 
----
-
-## 📚 1. Patience in Hardship (الصبر على البلاء)
-
-### 1.1 Thirteen Years of Persecution
-
-The Prophet ﷺ endured in Mecca:
-- **Daily mockery and insults**
-- **Physical persecution**: camel entrails thrown on his back during prayer
-- **Economic boycott**: 3 years in the valley of Banu Hashim
-- **Loss of loved ones**: Abu Talib and Khadijah in a single year
-- **Stoning at Ta'if**: rejected and bloodied
-
-### 1.2 His Reaction to Trials
-
-Despite all this, he ﷺ **never abandoned** his mission. At Ta'if, bloodied, he said:
-
-> "O Allah! To You I complain of my weakness, my lack of resources, and my humiliation before the people. O Most Merciful of the merciful! You are the Lord of the oppressed, and You are my Lord. To whom do You entrust me? To a distant enemy who treats me harshly? Or to a close enemy to whom You have given power over me?  
-> If You are not angry with me, then I do not care, but Your protection is more expansive for me."
-> 
-> — **Reported by at-Tabarani, authenticated by al-Albani**
-
-### 1.3 Modern Application
-
-| Situation | Lesson from Seerah | Application |
-|-----------|-------------------|-------------|
-| Professional failure | 13 years of perseverance | Never abandon noble goals |
-| Social rejection | Ta'if and hope in Allah | True worth comes from Allah, not people |
-| Illness | Patience = expiation of sins | Every trial is purification |
-| Loss of loved one | Death of Khadijah, Ibrahim | Hope for reunion in Paradise |
-
-### 1.4 Key Hadith
-
-> "How wonderful is the affair of the believer! Everything is good for him, and this is only for the believer: if something good happens to him, he gives thanks to Allah and it is good for him; if something bad happens to him, he is patient and it is good for him."
-> 
-> — **Sahih Muslim, no. 2999**
+A pattern is something you look at closely. This lesson takes five authentic scenes from his life, and what each one can change in yours.
 
 ---
 
-## 🧠 2. Strategy and Planning (التخطيط والحكمة)
+## 🌊 1. Holding Firm in Hardship
 
-### 2.1 The Hijra: A Model of Planning
+In Mecca, the Muslims were suffering. Khabbāb ibn al-Aratt relates that one day they came to complain to the Prophet ﷺ, who was lying in the shade of the Ka'ba:
 
-The migration to Medina was not an improvised flight, but a **meticulously planned operation**:
+> **« شَكَوْنَا إِلَى رَسُولِ اللَّهِ ﷺ وَهْوَ مُتَوَسِّدٌ بُرْدَةً لَهُ فِي ظِلِّ الْكَعْبَةِ، قُلْنَا لَهُ أَلاَ تَسْتَنْصِرُ لَنَا أَلاَ تَدْعُو اللَّهَ لَنَا قَالَ كَانَ الرَّجُلُ فِيمَنْ قَبْلَكُمْ يُحْفَرُ لَهُ فِي الأَرْضِ فَيُجْعَلُ فِيهِ، فَيُجَاءُ بِالْمِنْشَارِ، فَيُوضَعُ عَلَى رَأْسِهِ فَيُشَقُّ بِاثْنَتَيْنِ، وَمَا يَصُدُّهُ ذَلِكَ عَنْ دِينِهِ، وَيُمْشَطُ بِأَمْشَاطِ الْحَدِيدِ، مَا دُونَ لَحْمِهِ مِنْ عَظْمٍ أَوْ عَصَبٍ، وَمَا يَصُدُّهُ ذَلِكَ عَنْ دِينِهِ، وَاللَّهِ لَيُتِمَّنَّ هَذَا الأَمْرَ حَتَّى يَسِيرَ الرَّاكِبُ مِنْ صَنْعَاءَ إِلَى حَضْرَمَوْتَ، لاَ يَخَافُ إِلاَّ اللَّهَ أَوِ الذِّئْبَ عَلَى غَنَمِهِ، وَلَكِنَّكُمْ تَسْتَعْجِلُونَ »**
+>
+> *"We complained to the Messenger of Allah ﷺ while he was resting his head on his cloak in the shade of the Ka'ba. We said to him: 'Will you not ask for help for us? Will you not pray to Allah for us?' He said: 'Among those before you, a pit would be dug for a man in the ground and he would be put in it; then a saw would be brought, placed on his head, and he would be split in two, and that did not turn him away from his religion. He would be combed with iron combs, down to the bones and sinews, and that did not turn him away from his religion. By Allah, Allah will complete this matter, until a rider travels from Ṣan'ā' to Ḥaḍramawt fearing nothing but Allah, or the wolf for his sheep. But you are in a hurry.'"*
+>
+> — **[Al-Bukhari (3612)]**
 
-1. **Advance preparation**: Pledges of Aqaba (1 year before)
-2. **Support network**: The Ansar in Medina
-3. **Logistics**: Abu Bakr prepares the camels
-4. **Diversion**: Ali sleeps in the Prophet's bed
-5. **Secret route**: Cave of Thawr (south instead of north)
-6. **Professional guide**: Abdullah ibn Urayqit (trusted polytheist)
-7. **Communication**: Abdullah ibn Abi Bakr relays news
+He himself knew a day harder than the day of Uḥud: the day he presented himself to Ibn 'Abd Yālīl and was turned away. The angel of the mountains offered to crush those who had rejected him. He answered:
 
-### 2.2 Table of Prophetic Strategies
+> **« بَلْ أَرْجُو أَنْ يُخْرِجَ اللَّهُ مِنْ أَصْلاَبِهِمْ مَنْ يَعْبُدُ اللَّهَ وَحْدَهُ لاَ يُشْرِكُ بِهِ شَيْئًا »**
+>
+> *"No: I hope that Allah will bring forth from their loins people who will worship Allah alone, associating nothing with Him."*
+>
+> — **[Al-Bukhari (3231)]**
 
-| Event | Challenge | Strategy | Result |
-|-------|-----------|----------|--------|
-| **Badr** | 1000 vs 313 | Terrain selection, secure wells | Decisive victory |
-| **Khandaq** | 10,000 Confederates | Trench (Persian innovation) | Siege lifted |
-| **Hudaybiyah** | Blocked from Mecca | Diplomatic negotiation | "Manifest victory" |
-| **Conquest of Mecca** | Avoid bloodshed | Night march, element of surprise | Peaceful entry |
+And he summed up the believer's life in one sentence:
 
-### 2.3 Lesson: Tawakkul ≠ Passivity
-
-The Prophet ﷺ said to a bedouin who had left his camel untied:
-
-> "Tie it first, then place your trust in Allah."
-> 
-> — **Jami' at-Tirmidhi, no. 2517 (Hasan)**
-
-**Prophetic Equation:** Maximum Effort + Complete Trust in Allah = Success
-
-### 2.4 Modern Application
-
-- **Studies**: Plan, review, then make du'a
-- **Career**: Train, apply, accept qadar
-- **Marriage**: Actively search, pray istikhara
-- **Da'wah**: Strategy adapted to target audience
+> **« عَجَبًا لأَمْرِ الْمُؤْمِنِ إِنَّ أَمْرَهُ كُلَّهُ خَيْرٌ وَلَيْسَ ذَاكَ لأَحَدٍ إِلاَّ لِلْمُؤْمِنِ إِنْ أَصَابَتْهُ سَرَّاءُ شَكَرَ فَكَانَ خَيْرًا لَهُ وَإِنْ أَصَابَتْهُ ضَرَّاءُ صَبَرَ فَكَانَ خَيْرًا لَهُ »**
+>
+> *"How wonderful is the affair of the believer! All of his affair is good, and that belongs to no one but the believer: if something pleasing befalls him, he gives thanks, and that is good for him; if hardship befalls him, he is patient, and that is good for him."*
+>
+> — **[Muslim (2999)]**
 
 ---
 
-## 🕊️ 3. Forgiveness and Mercy (العفو والرحمة)
+## 🧭 2. Prepare, then Rely on Allah
 
-### 3.1 The Conquest of Mecca: Complete Forgiveness
+The emigration to Medina was carefully prepared. 'Ā'isha relates that the Prophet ﷺ and Abū Bakr hired an experienced guide from the Banū ad-Dīl, still a polytheist, to whom they entrusted their mounts, and whom they arranged to meet at the cave of Thawr three nights later. During those three nights, 'Abd Allāh, Abū Bakr's son, slept near them, left before dawn to spend the day among Quraysh as if he had slept in Mecca, and came back at nightfall with the news; 'Āmir ibn Fuhayra grazed sheep near them whose milk they drank (al-Bukhārī 3905).
 
-After 21 years of persecution, torture, and murder of companions, the Prophet ﷺ entered Mecca victorious with 10,000 men. Quraysh was at his mercy.
+Everything had been planned. And yet, in the cave, the pursuers reached the entrance. Abū Bakr relates:
 
-**Question to Quraysh**:
+> **« لَوْ أَنَّ أَحَدَهُمْ نَظَرَ تَحْتَ قَدَمَيْهِ لأَبْصَرَنَا. فَقَالَ مَا ظَنُّكَ يَا أَبَا بَكْرٍ بِاثْنَيْنِ اللَّهُ ثَالِثُهُمَا »**
+>
+> *"If one of them looked beneath his feet, he would see us." He said: "What do you think, Abū Bakr, of two whose third is Allah?"*
+>
+> — **[Al-Bukhari (3653)]**
 
-> "O people of Quraysh! What do you think I will do to you?"
+> **﴿ إِذْ هُمَا فِي الْغَارِ إِذْ يَقُولُ لِصَاحِبِهِ لَا تَحْزَنْ إِنَّ اللَّهَ مَعَنَا ﴾**
+>
+> *"when they were in the cave and he said to his companion, 'Do not grieve; indeed Allah is with us.'"*
+>
+> — **[At-Tawbah : 40]**
 
-**Their answer**:
-
-> "A noble brother, son of a noble brother."
-
-**His answer ﷺ**:
-
-> "Go! You are the freed ones (اذْهَبُوا فَأَنْتُمُ الطُّلَقَاءُ)."
-> 
-> — **Sunan al-Bayhaqi, Musannaf Ibn Abi Shayba**
-
-### 3.2 Individual Cases of Forgiveness
-
-| Person | Crime | Forgiveness |
-|--------|-------|-------------|
-| **Hind bint Utba** | Mutilated Hamza, chewed his liver | Complete pardon |
-| **Wahshi** | Killer of Hamza | Pardoned, became Muslim |
-| **Ikrimah ibn Abi Jahl** | War commander against Islam | Pardoned, became companion |
-| **Abu Sufyan** | 20 years of war against the Prophet | Pardoned, became Muslim |
-| **Safwan ibn Umayya** | Fierce enemy | Given 4 months to decide |
-
-### 3.3 The Prophet ﷺ Never Took Personal Revenge
-
-Aisha (رضي الله عنها) reported:
-
-> "The Messenger of Allah ﷺ never took revenge for himself in anything, unless the sacred limits of Allah were violated; then he would take revenge for Allah."
-> 
-> — **Sahih al-Bukhari, no. 6853**
-
-### 3.4 Modern Application
-
-- **Family**: Forgive relatives who hurt you
-- **Work**: Do not hold grudges against colleagues
-- **Society**: Respond to insult with silence or kindness
-- **Da'wah**: Patience with mockers
+Effort first, trust to the end: the two together.
 
 ---
 
-## 👑 4. Prophetic Leadership (القيادة النبوية)
+## 🕊️ 3. Forgiving when One Can Punish
 
-### 4.1 Consultation (الشورى)
+'Ā'isha bears witness:
 
-The Prophet ﷺ always consulted his companions:
+> **« مَا انْتَقَمَ رَسُولُ اللَّهِ ﷺ لِنَفْسِهِ فِي شَىْءٍ يُؤْتَى إِلَيْهِ حَتَّى تُنْتَهَكَ مِنْ حُرُمَاتِ اللَّهِ فَيَنْتَقِمَ لِلَّهِ »**
+>
+> *"The Messenger of Allah ﷺ never took revenge for himself for anything done to him, unless the sacred limits of Allah were violated: then he would punish for Allah's sake."*
+>
+> — **[Al-Bukhari (6853)]**
 
-| Battle | Consultation | Result |
-|--------|-------------|--------|
-| **Badr** | Choice of campsite | Hubab proposes the well |
-| **Uhud** | Go out or stay in Medina? | Youth want to go out |
-| **Khandaq** | How to defend? | Salman proposes the trench |
+On the day of the conquest of Mecca, those who had driven him out were at his mercy. Abū Hurayra relates what he announced:
 
-**Quranic Verse**:
+> **« مَنْ دَخَلَ دَارَ أَبِي سُفْيَانَ فَهُوَ آمِنٌ وَمَنْ أَلْقَى السِّلاَحَ فَهُوَ آمِنٌ وَمَنْ أَغْلَقَ بَابَهُ فَهُوَ آمِنٌ »**
+>
+> *"Whoever enters the house of Abū Sufyān is safe; whoever lays down his weapons is safe; whoever closes his door is safe."*
+>
+> — **[Muslim (1780)]**
 
-> "And consult them in affairs. Then when you have decided, place your trust in Allah."
-> 
-> — **Surah Āl 'Imrān (3:159)**
+Hind bint 'Utba, Abū Sufyān's wife, came to him afterwards and said:
 
-### 4.2 Humility of the Leader
+> **« مَا كَانَ عَلَى ظَهْرِ الأَرْضِ مِنْ أَهْلِ خِبَاءٍ أَحَبُّ إِلَىَّ أَنْ يَذِلُّوا مِنْ أَهْلِ خِبَائِكَ، ثُمَّ مَا أَصْبَحَ الْيَوْمَ عَلَى ظَهْرِ الأَرْضِ أَهْلُ خِبَاءٍ أَحَبَّ إِلَىَّ أَنْ يَعِزُّوا مِنْ أَهْلِ خِبَائِكَ »**
+>
+> *"There was no household on the face of the earth that I wished more to see humiliated than yours; and today there is no household on the face of the earth that I wish more to see honoured than yours."*
+>
+> — **[Al-Bukhari (3825)]**
 
-- **Building the mosque**: He ﷺ carried stones with the workers
-- **Preparing meals**: He cooked with his companions during expeditions
-- **Domestic service**: He mended his shoes, sewed his clothes
+Even Waḥshī, who had killed his uncle Ḥamza, was able to come to him. The Prophet ﷺ did not turn him away, but he did not hide his pain from him:
 
-Anas ibn Malik (رضي الله عنه) said:
+> **« فَلَمَّا رَآنِي قَالَ آنْتَ وَحْشِيٌّ . قُلْتُ نَعَمْ. قَالَ أَنْتَ قَتَلْتَ حَمْزَةَ . قُلْتُ قَدْ كَانَ مِنَ الأَمْرِ مَا بَلَغَكَ. قَالَ فَهَلْ تَسْتَطِيعُ أَنْ تُغَيِّبَ وَجْهَكَ عَنِّي »**
+>
+> *"When he saw me, he said: 'Are you Waḥshī?' I said: 'Yes.' He said: 'Are you the one who killed Ḥamza?' I said: 'What has reached you is what happened.' He said: 'Can you keep your face out of my sight?'"*
+>
+> — **[Al-Bukhari (4072)]**
 
-> "I served the Prophet ﷺ for ten years, and he never said 'uff' to me for anything I did or did not do."
-> 
-> — **Sahih al-Bukhari, no. 6038**
-
-### 4.3 Absolute Justice
-
-In the case of the Makhzumi woman who had stolen:
-
-> "By Allah! If Fatima, daughter of Muhammad, were to steal, I would cut off her hand."
-> 
-> — **Sahih al-Bukhari, no. 3475**
-
-### 4.4 Modern Application for Leaders
-
-| Quality | Prophetic Example | Application |
-|---------|-------------------|-------------|
-| **Consultation** | Shura before battles | Participatory meetings |
-| **Exemplarity** | Carrying stones | Working with the team |
-| **Accessibility** | Open door to all | Listening to subordinates |
-| **Justice** | No favoritism | Equitable treatment |
-| **Humility** | Domestic service | Not considering oneself superior |
+Forgiving is not forgetting: it is giving up revenge, even when the wound remains.
 
 ---
 
-## 🌍 5. Long-Term Vision (الرؤية البعيدة)
+## 👑 4. Leading by Serving
 
-### 5.1 From 1 Man to 1.8 Billion
+Allah said to him:
 
-| Year | Number of Muslims |
-|------|------------------|
-| 610 CE | 1 (the Prophet ﷺ) |
-| 613 CE | ~40 (Dar al-Arqam) |
-| 622 CE | ~200 (Hijra) |
-| 630 CE | ~10,000 (Conquest of Mecca) |
-| 632 CE | ~124,000 (Farewell Pilgrimage) |
-| Today | ~1.8 billion |
+> **﴿ فَبِمَا رَحْمَةٍ مِنَ اللَّهِ لِنْتَ لَهُمْ ۖ وَلَوْ كُنْتَ فَظًّا غَلِيظَ الْقَلْبِ لَانْفَضُّوا مِنْ حَوْلِكَ ۖ فَاعْفُ عَنْهُمْ وَاسْتَغْفِرْ لَهُمْ وَشَاوِرْهُمْ فِي الْأَمْرِ ۖ فَإِذَا عَزَمْتَ فَتَوَكَّلْ عَلَى اللَّهِ ﴾**
+>
+> *"So by mercy from Allah, [O Muhammad], you were lenient with them. And if you had been rude [in speech] and harsh in heart, they would have disbanded from about you. So pardon them and ask forgiveness for them and consult them in the matter. And when you have decided, then rely upon Allah."*
+>
+> — **[Al-'Imran : 159]**
 
-### 5.2 Prophecies of Expansion
+In Medina, when the mosque was built, he worked alongside the others. Anas relates:
 
-The Prophet ﷺ said while digging the Trench, hungry and exhausted:
+> **« وَجَعَلُوا يَنْقُلُونَ الصَّخْرَ، وَهُمْ يَرْتَجِزُونَ، وَالنَّبِيُّ ﷺ مَعَهُمْ وَهُوَ يَقُولُ اللَّهُمَّ لاَ خَيْرَ إِلاَّ خَيْرُ الآخِرَهْ فَاغْفِرْ لِلأَنْصَارِ وَالْمُهَاجِرَهْ »**
+>
+> *"They began carrying the stones while chanting, and the Prophet ﷺ was with them. He was saying: 'O Allah, there is no good except the good of the Hereafter: so forgive the Anṣār and the Muhājirūn.'"*
+>
+> — **[Al-Bukhari (428)]**
 
-> "I have been given the keys of Syria! By Allah, I can see its red palaces from here. I have been given the keys of Persia! By Allah, I can see the white palace of Mada'in. I have been given the keys of Yemen! By Allah, I can see the gates of Sana'a from here."
-> 
-> — **Musnad Ahmad, no. 18694 (authenticated)**
+Anas, who served him as a boy, kept this memory of him:
 
-**All these prophecies were fulfilled within 20 years of his death.**
+> **« خَدَمْتُ النَّبِيَّ ﷺ عَشْرَ سِنِينَ، فَمَا قَالَ لِي أُفٍّ. وَلاَ لِمَ صَنَعْتَ وَلاَ أَلاَّ صَنَعْتَ »**
+>
+> *"I served the Prophet ﷺ for ten years: he never said 'uff' to me, nor 'why did you do that?', nor 'why didn't you do it?'."*
+>
+> — **[Al-Bukhari (6038)]**
 
-### 5.3 Lesson: Think Beyond Your Lifetime
+And when people wanted to intercede for a noblewoman who had stolen, he refused the privilege:
 
-The Prophet ﷺ planted seeds whose fruits are still harvested today:
-- **The Quran**: Preserved word for word
-- **The Sunnah**: Millions of hadiths compiled
-- **The Ummah**: A united global community
-- **Values**: Justice, mercy, knowledge
-
-### 5.4 Modern Application
-
-- **Raising children**: Investing for future generations
-- **Waqf (endowments)**: Sadaqa jariya that endures
-- **Teaching**: Spreading beneficial knowledge
-- **Writing**: Leaving an intellectual legacy
+> **« إِنَّمَا أَهْلَكَ الَّذِينَ قَبْلَكُمْ أَنَّهُمْ كَانُوا إِذَا سَرَقَ فِيهِمُ الشَّرِيفُ تَرَكُوهُ، وَإِذَا سَرَقَ فِيهِمُ الضَّعِيفُ أَقَامُوا عَلَيْهِ الْحَدَّ، وَايْمُ اللَّهِ، لَوْ أَنَّ فَاطِمَةَ ابْنَةَ مُحَمَّدٍ سَرَقَتْ لَقَطَعْتُ يَدَهَا »**
+>
+> *"What destroyed those before you was that when a noble among them stole, they let him go, and when a weak one stole, they applied the punishment to him. By Allah, if Fāṭima, the daughter of Muhammad, had stolen, I would have cut off her hand."*
+>
+> — **[Al-Bukhari (3475)]**
 
 ---
 
-## 📊 Summary Table of Lessons
+## 🌍 5. Seeing Far Ahead
 
-| Domain | Main Lesson | Key Verse/Hadith |
-|--------|-------------|------------------|
-| **Patience** | Endure without giving up | "Seek help in patience and prayer" (2:45) |
-| **Planning** | Effort + Tawakkul | "Tie it, then place your trust" |
-| **Forgiveness** | Respond to evil with good | "You are the freed ones" |
-| **Leadership** | Consult and serve | "Consult them in affairs" (3:159) |
-| **Vision** | Think long-term | Prophecies of the Trench |
+'Adī ibn Ḥātim was with the Prophet ﷺ when a man came complaining of poverty, then another complaining of highwaymen. The Prophet ﷺ turned to him:
 
----
+> **« يَا عَدِيُّ هَلْ رَأَيْتَ الْحِيرَةَ . قُلْتُ لَمْ أَرَهَا وَقَدْ أُنْبِئْتُ عَنْهَا. قَالَ فَإِنْ طَالَتْ بِكَ حَيَاةٌ لَتَرَيَنَّ الظَّعِينَةَ تَرْتَحِلُ مِنَ الْحِيرَةِ، حَتَّى تَطُوفَ بِالْكَعْبَةِ، لاَ تَخَافُ أَحَدًا إِلاَّ اللَّهَ »**
+>
+> *"'O 'Adī, have you seen al-Ḥīra?' I said: 'I have not seen it, but I have been told about it.' He said: 'If your life is prolonged, you will see a woman travelling in a litter from al-Ḥīra until she circles the Ka'ba, fearing no one but Allah.'"*
+>
+> — **[Al-Bukhari (3595)]**
 
-## 🎓 Conclusion
+He also announced that the treasures of Kisrā would be opened. Years later, 'Adī bore witness:
 
-The Seerah is an **inexhaustible treasure** of wisdom. Every page contains lessons for:
-- The family man
-- The business leader
-- The struggling student
-- The preacher
-- The political leader
-- The ordinary Muslim
+> **« فَرَأَيْتُ الظَّعِينَةَ تَرْتَحِلُ مِنَ الْحِيرَةِ حَتَّى تَطُوفَ بِالْكَعْبَةِ، لاَ تَخَافُ إِلاَّ اللَّهَ، وَكُنْتُ فِيمَنِ افْتَتَحَ كُنُوزَ كِسْرَى بْنِ هُرْمُزَ »**
+>
+> *"I saw the woman travelling in a litter from al-Ḥīra until she circled the Ka'ba, fearing no one but Allah; and I was among those who opened the treasures of Kisrā, son of Hurmuz."*
+>
+> — **[Al-Bukhari (3595)]**
 
-Imam az-Zuhri (رحمه الله) said:
+Seeing far ahead also means preparing what will continue after you:
 
-> "In the knowledge of the Seerah and military expeditions lies the knowledge of this world and the Hereafter."
-> 
-> — **Cited by al-Khatib al-Baghdadi**
-
-Let us study the Seerah not as ancient history, but as a **living guide** for navigating the challenges of our era.
-
-> "Say: If you love Allah, then follow me, Allah will love you and forgive you your sins."
-> 
-> — **Surah Āl 'Imrān (3:31)**
+> **« إِذَا مَاتَ الإِنْسَانُ انْقَطَعَ عَنْهُ عَمَلُهُ إِلاَّ مِنْ ثَلاَثَةٍ إِلاَّ مِنْ صَدَقَةٍ جَارِيَةٍ أَوْ عِلْمٍ يُنْتَفَعُ بِهِ أَوْ وَلَدٍ صَالِحٍ يَدْعُو لَهُ »**
+>
+> *"When a person dies, his deeds come to an end except for three: a continuing charity, knowledge that is benefited from, or a righteous child who prays for him."*
+>
+> — **[Muslim (1631)]**
 
 ---
 
-## 📝 Key Takeaways
+## 📚 What this Lesson Teaches Us
 
-1. ✅ **Patience**: 13 years of persecution = school of perseverance
-2. ✅ **Planning**: The Hijra = model of meticulous preparation
-3. ✅ **Forgiveness**: Conquest of Mecca = triumph of mercy
-4. ✅ **Leadership**: Consultation + Humility + Justice
-5. ✅ **Vision**: Planting seeds for future generations
+| Lesson | The text |
+|-------|----------|
+| 🌊 **Holding firm without haste** | *"But you are in a hurry"* (al-Bukhārī 3612) |
+| 🤲 **Hoping for those who reject us** | *"I hope that Allah will bring forth from their loins people who will worship Allah alone"* (al-Bukhārī 3231) |
+| 🧭 **Prepare, then rely on Allah** | *"What do you think of two whose third is Allah?"* (al-Bukhārī 3653) |
+| 🕊️ **Forgiving when one can punish** | *"Whoever closes his door is safe"* (Muslim 1780) |
+| 👑 **Leading by serving** | He carried the stones of the mosque with the others (al-Bukhārī 428) |
+| ⚖️ **The same law for all** | *"If Fāṭima, the daughter of Muhammad, had stolen…"* (al-Bukhārī 3475) |
+| 🌍 **Preparing what lasts** | *"A continuing charity, knowledge that is benefited from, or a righteous child"* (Muslim 1631) |
 
 ---
 
-**سبحان الله وبحمده، سبحان الله العظيم**
+## 💭 Reflection
+
+Covered in dust at the trench, he chanted with those who were digging; to those who complained, he announced safety on the roads, and 'Adī saw it with his own eyes. And you, what hardship are you going through right now, and what act of patience, preparation or forgiveness could you bring to it this week?
+
+---
+
+## 📚 Sources and References
+
+| Work | Author |
+|------|--------|
+| **Sahih Al-Bukhari** — no. 428, 3231, 3475, 3595, 3612, 3653, 3825, 3905, 4072, 4106, 6038 and 6853 | Imam Al-Bukhari |
+| **Sahih Muslim** — no. 1631, 1780 and 2999 | Imam Muslim |
+
+> 💡 **Where do these words come from?** Every account in this lesson comes from the Quran or from the *Ṣaḥīḥ* of al-Bukhārī and Muslim, with its number. We have not included the supplication said to have been made at Ṭā'if (reported by aṭ-Ṭabarānī), the phrase "Go, you are free" (outside the two *Ṣaḥīḥ*), the hadith "Tie it, then rely on Allah" (at-Tirmidhī 2517, which Yaḥyā al-Qaṭṭān judged *munkar*, according to at-Tirmidhī himself), nor the announcement of the keys of Syria and Persia (Musnad Aḥmad), the saying attributed to az-Zuhrī, the sizes of the armies, the dates and the growth figures of the community, which come from the books of Sīra and history. To go further, study the Sīra with a teacher: draw close to the scholars and trusted teachers of your town, and put your questions to them. ﴿ So ask the people of the message if you do not know ﴾ [An-Nahl : 43]
+
+---
+
+**والله أعلم**
 `,
 }

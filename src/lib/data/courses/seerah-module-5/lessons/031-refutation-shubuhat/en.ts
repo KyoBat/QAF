@@ -1,470 +1,246 @@
 /**
- * Lesson — Response to Allegations Against the Prophet ﷺ
- * English Version — In-depth Academic Content
+ * Lesson — Answering the Accusations against the Prophet ﷺ (الرد على الشبهات)
+ * English version: authentic opening scene, Quran and numbered reports from the authentic collections
  */
 
 export const lessonShubuhattEn = {
   title: 'Responding to Allegations: Defending the Prophet ﷺ',
-  content: `# 🛡️ Response to Allegations Against the Prophet ﷺ — الرَّدُّ على الشُّبُهَات
+  content: `# 🛡️ Answering the Accusations against the Prophet ﷺ: "They Insult a Mudhammam"
 
-## Introduction
+> In Mecca, the insults of Quraysh do not target "Muhammad", the praised one: they target a "Mudhammam", the blamed one, a name that is the opposite of his. The Prophet ﷺ points this out to his companions. (al-Bukhārī 3533)
 
-> "We are sufficient for you against the mockers."
-> 
-> — **Surah Al-Hijr (15:95)**
+> **« أَلاَ تَعْجَبُونَ كَيْفَ يَصْرِفُ اللَّهُ عَنِّي شَتْمَ قُرَيْشٍ وَلَعْنَهُمْ يَشْتِمُونَ مُذَمَّمًا وَيَلْعَنُونَ مُذَمَّمًا وَأَنَا مُحَمَّدٌ »**
+>
+> *"Do you not wonder how Allah turns away from me the insults and curses of Quraysh? They insult a Mudhammam, they curse a Mudhammam, and I am Muhammad."*
+>
+> — **[Al-Bukhari (3533)]**
 
-In our era, the Prophet Muhammad ﷺ faces unprecedented media, academic, and popular attacks. These allegations (شُبُهَات — *shubuhāt*), often repeated without verification, trouble Muslims and distort the image of Islam.
+The accusations against him are nothing new. The Quran has preserved them: *"indeed you are mad"* (Al-Hijr : 6), *"This is a magician and a liar"* (Sad : 4), *"rather, he is a poet"* (Al-Anbiya : 5). And Allah answered:
 
-Qadi 'Iyad (may Allah have mercy on him) dedicated his masterpiece *ash-Shifā bi-Ta'rīf Ḥuqūq al-Muṣṭafā* (The Healing Through the Knowledge of the Rights of the Chosen One) to defending prophetic honor. He said: "Defending the Prophet ﷺ is an obligation upon every Muslim according to their capacity."
+> **﴿ إِنَّا كَفَيْنَاكَ الْمُسْتَهْزِئِينَ ﴾**
+>
+> *"Indeed, We are sufficient for you against the mockers"*
+>
+> — **[Al-Hijr : 95]**
 
-**Our approach**: Academic, sourced, dispassionate. We cite both Islamic sources AND contemporary historical studies to respond comprehensively.
-
----
-
-## ⚠️ Methodological Preamble
-
-### Golden Rules for Responding to Allegations
-
-| Principle | Application |
-|-----------|-------------|
-| **Historical context** | Judge the 7th century by 7th century standards |
-| **Primary sources** | Return to original texts, not hostile interpretations |
-| **Consistency** | Apply the same standards to all historical figures |
-| **Objectivity** | Acknowledge legitimate points of divergence |
-| **Serenity** | Respond with knowledge, not emotion |
-
-### Quote from Imam Ibn Taymiyya
-
-> "Truth is an impregnable fortress. It needs no lies for its defense, nor violence to impose itself."
-> 
-> — **Ibn Taymiyya, Majmū' al-Fatāwā**
+This lesson takes up the most widespread accusations today, and lets the authentic texts themselves speak, in full and in their context.
 
 ---
 
-## 📚 1. The Marriage to 'Aisha (may Allah be pleased with her)
+## 🧭 Before Answering: Verify
 
-### 1.1 The Allegation
+Many accusations pass from mouth to mouth, cut off from their source. The Quran gives the first rule:
 
-> "Muhammad married a 6/9-year-old child. That's pedophilia."
+> **﴿ يَا أَيُّهَا الَّذِينَ آمَنُوا إِنْ جَاءَكُمْ فَاسِقٌ بِنَبَإٍ فَتَبَيَّنُوا أَنْ تُصِيبُوا قَوْمًا بِجَهَالَةٍ فَتُصْبِحُوا عَلَىٰ مَا فَعَلْتُمْ نَادِمِينَ ﴾**
+>
+> *"O you who have believed, if there comes to you a disobedient one with information, investigate, lest you harm a people out of ignorance and become, over what you have done, regretful."*
+>
+> — **[Al-Hujurat : 6]**
 
-### 1.2 Contextual and Historical Analysis
-
-#### A. 7th Century Norms
-
-Early marriage was the **universal norm** until the 20th century:
-
-| Era/Region | Typical Marriage Age | Examples |
-|------------|---------------------|----------|
-| **Medieval Europe** | 12-14 years | Margaret Beaufort (12 years, mother of Henry VII) |
-| **England** | 12 years (girls), 14 years (boys) | Common Law until 1929 |
-| **Ancient Rome** | 12 years (girls) | Roman Law |
-| **Ancient Greece** | 12-14 years | Attested practice |
-| **Traditional India** | Before puberty | Millennial practice |
-| **Colonial America** | 12-13 years | Delaware: 7 years until 1970 |
-
-**Conclusion**: Accusing the Prophet ﷺ of pedophilia amounts to accusing **all of pre-modern humanity**.
-
-#### B. Puberty as the Criterion
-
-In **all** ancient civilizations, marriage was permitted upon puberty. Puberty marked the transition to adulthood.
-
-**Historian Will Durant** (non-Muslim) wrote:
-> "Early marriage was universal in the ancient world. Judging the ancients by our modern standards is a historical anachronism."
-> 
-> — *The Story of Civilization*
-
-#### C. 'Aisha Herself
-
-'Aisha (may Allah be pleased with her) **never** expressed trauma. On the contrary:
-- She described her happy childhood with the Prophet ﷺ
-- She played with her dolls and friends at his home
-- She became the greatest female scholar in Islam, transmitting 2,210 hadiths
-- She lived 48 years after his death, honoring his memory
-
-**'Aisha narrated**:
-> "The Prophet ﷺ would come to me while I was playing with my friends. They would hide from him, but he would call them back to play with me."
-> 
-> — **Sahih al-Bukhari (6130)**
-
-#### D. No Criticism at the Time
-
-The **enemies of the Prophet ﷺ** (Quraysh, hypocrites, Jews of Medina) accused him of everything:
-- Madman (مَجْنُون)
-- Poet (شَاعِر)
-- Sorcerer (سَاحِر)
-- Liar (كَذَّاب)
-
-They **never** criticized this marriage. Why? Because it was **perfectly normal** in their context.
-
-#### E. The Exact Age: Academic Debate
-
-Contemporary Muslim researchers (such as Egyptian historian **Akram Diya' al-'Umari**) have questioned the traditional age:
-- Some calculations suggest 14-16 years
-- Based on comparison with Asma's age ('Aisha's sister)
-- The consensus remains 9 years for consummation
-
-**Important**: Even if the age was 9, this still conforms to the era's norms.
-
-### 1.3 Summary Response
-
-| Point | Response |
-|-------|----------|
-| **Historical norm** | Universal practice until the 20th century |
-| **Criterion** | Puberty = adulthood in all ancient civilizations |
-| **'Aisha's testimony** | No trauma, flourishing life, greatest female scholar |
-| **Contemporary critics** | No enemy of the era criticized this marriage |
-| **Anachronism** | Judging the past by present standards is fallacious |
+Verifying means going back to the complete text, to its chain and to what surrounds it. That is what each of the following parts does.
 
 ---
 
-## ⚔️ 2. Wars and Violence
+## 💍 1. His Marriage to 'Ā'isha
 
-### 2.1 The Allegation
+The authentic collections hide nothing. 'Ā'isha herself relates:
 
-> "Islam spread by the sword. Muhammad was a violent warrior."
+> **« تَزَوَّجَهَا وَهْىَ بِنْتُ سِتِّ سِنِينَ، وَأُدْخِلَتْ عَلَيْهِ وَهْىَ بِنْتُ تِسْعٍ، وَمَكَثَتْ عِنْدَهُ تِسْعًا »**
+>
+> *"The Prophet ﷺ married her when she was six years old; she was brought to his house at nine, and she remained with him for nine years."*
+>
+> — **[Al-Bukhari (5133)]**
 
-### 2.2 Factual Analysis
+These same collections tell what this marriage was. Before it, the Prophet ﷺ had seen her in a dream:
 
-#### A. Legitimate Defense
+> **« أُرِيتُكِ فِي الْمَنَامِ مَرَّتَيْنِ، أَرَى أَنَّكِ فِي سَرَقَةٍ مِنْ حَرِيرٍ وَيَقُولُ هَذِهِ امْرَأَتُكَ فَاكْشِفْ عَنْهَا فَإِذَا هِيَ أَنْتِ فَأَقُولُ إِنْ يَكُ هَذَا مِنْ عِنْدِ اللَّهِ يُمْضِهِ »**
+>
+> *"You were shown to me in a dream twice: I saw you in a piece of silk, and I was told: 'This is your wife.' I uncovered her face, and it was you. I said: 'If this is from Allah, He will bring it to pass.'"*
+>
+> — **[Al-Bukhari (3895)]**
 
-The first battles were **defensive**:
+In his house, she went on playing:
 
-| Battle | Date | Context | Initiative |
-|--------|------|---------|------------|
-| **Badr** | 2 AH | Quraysh came to destroy Medina | Defense |
-| **Uhud** | 3 AH | Quraysh came for revenge | Defense |
-| **Khandaq** | 5 AH | Coalition of 10,000 to annihilate Muslims | Defense |
+> **« كُنْتُ أَلْعَبُ بِالْبَنَاتِ عِنْدَ النَّبِيِّ ﷺ وَكَانَ لِي صَوَاحِبُ يَلْعَبْنَ مَعِي، فَكَانَ رَسُولُ اللَّهِ ﷺ إِذَا دَخَلَ يَتَقَمَّعْنَ مِنْهُ، فَيُسَرِّبُهُنَّ إِلَىَّ فَيَلْعَبْنَ مَعِي »**
+>
+> *"I used to play with dolls in the house of the Prophet ﷺ, and I had friends who played with me. When the Messenger of Allah ﷺ came in, they would hide from him; he would then send them back to me, and they would play with me."*
+>
+> — **[Al-Bukhari (6130)]**
 
-For **13 years** in Mecca, Muslims endured:
-- Torture (Bilal, Sumayyah, Yasir)
-- Boycott (3 years in the ravine)
-- Assassinations (Sumayyah = first martyr)
-- Expulsion from their homes
+And when 'Amr ibn al-'Āṣ asked him whom he loved most, he answered: *"'Ā'isha"*; and among men: *"her father"* (al-Bukhārī 3662). When a slander was spread about her, it was Allah Himself who revealed her innocence, in Sūrat an-Nūr (al-Bukhārī 4750):
 
-They **never** retaliated with violence. Only in Medina, after establishing a state, did Allah permit defense:
+> **﴿ إِنَّ الَّذِينَ جَاءُوا بِالْإِفْكِ عُصْبَةٌ مِنْكُمْ ۚ لَا تَحْسَبُوهُ شَرًّا لَكُمْ ۖ بَلْ هُوَ خَيْرٌ لَكُمْ ﴾**
+>
+> *"Indeed, those who came with falsehood are a group among you. Do not think it bad for you; rather it is good for you."*
+>
+> — **[An-Nur : 11]**
 
-> "Permission has been given to those who are being fought, because they were wronged. And indeed, Allah is competent to give them victory."
-> 
-> — **Surah Al-Hajj (22:39)**
+It is she herself who passed on all these accounts. As for what the age of marriage meant at that time, and what the jurists say about it, ask trusted scholars: it is a question of history and fiqh that needs more than a lesson.
 
-#### B. Ethical Rules of War
+---
 
-The Prophet ﷺ established **revolutionary** rules for his time:
+## ⚔️ 2. The Battles
 
-> "Go forth in the name of Allah... Do not kill a child, nor an elderly person, nor a woman. Do not cut down a fruit-bearing tree. Do not destroy a building. Do not slaughter a sheep or camel except for food. Do not drown palm trees. Do not betray. Do not mutilate."
-> 
-> — **Reported by Malik in al-Muwatta' and al-Bayhaqi**
+When permission to fight was given, the Quran stated the reason:
 
-**Comparison**:
+> **﴿ أُذِنَ لِلَّذِينَ يُقَاتَلُونَ بِأَنَّهُمْ ظُلِمُوا ۚ وَإِنَّ اللَّهَ عَلَىٰ نَصْرِهِمْ لَقَدِيرٌ الَّذِينَ أُخْرِجُوا مِنْ دِيَارِهِمْ بِغَيْرِ حَقٍّ إِلَّا أَنْ يَقُولُوا رَبُّنَا اللَّهُ ﴾**
+>
+> *"Permission [to fight] has been given to those who are being fought, because they were wronged. And indeed, Allah is competent to give them victory. [They are] those who have been evicted from their homes without right - only because they say, 'Our Lord is Allah.'"*
+>
+> — **[Al-Hajj : 39-40]**
 
-| Aspect | Practice of the Era | Prophetic Rules |
-|--------|---------------------|-----------------|
-| **Civilians** | Massacred | Protected |
-| **Trees** | Burned (scorched earth) | Cutting prohibited |
-| **Prisoners** | Executed or enslaved | Released, ransomed, or converted |
-| **Female captives** | Raped | Married or freed |
-| **Places of worship** | Destroyed | Protected |
+With a limit: *"Fight in the way of Allah those who fight you but do not transgress"* (Al-Baqarah : 190); and a door always open: *"And if they incline to peace, then incline to it [also]"* (Al-Anfal : 61).
 
-#### C. The Human Toll
+The Prophet ﷺ did not wish for war. On one of his campaigns, he waited until the sun had declined, then stood before the people:
 
-Over **23 years** of prophetic mission:
-- Total number of battles: approximately 27
-- **Total casualties (all sides)**: ~1,000 people (high estimate)
+> **« أَيُّهَا النَّاسُ، لاَ تَتَمَنَّوْا لِقَاءَ الْعَدُوِّ، وَسَلُوا اللَّهَ الْعَافِيَةَ، فَإِذَا لَقِيتُمُوهُمْ فَاصْبِرُوا »**
+>
+> *"O people, do not wish to meet the enemy, and ask Allah for well-being; but if you meet them, be steadfast."*
+>
+> — **[Al-Bukhari (2966)]**
 
-**Historical comparison**:
-- Crusades: 1-3 million dead
-- Inquisition: 30,000 - 300,000 dead
-- Conquest of the Americas: 50-100 million dead
-- World War I: 17 million dead
+When he appointed the commander of an army, he gave him these instructions:
 
-The Prophet ﷺ accomplished a **civilizational revolution** with minimal violence.
+> **« وَ لاَ تَغُلُّوا وَلاَ تَغْدِرُوا وَلاَ تَمْثُلُوا وَلاَ تَقْتُلُوا وَلِيدًا »**
+>
+> *"Do not steal from the spoils, do not betray, do not mutilate, and do not kill a child."*
+>
+> — **[Muslim (1731), At-Tirmidhi (1408)]**
 
-#### D. The Conquest of Mecca
+And when a woman was found killed on one expedition, *"the Messenger of Allah ﷺ forbade the killing of women and children"* (al-Bukhārī 3015). To those who asked him to curse the polytheists, he answered: *"I was not sent to curse; I was sent as a mercy"* (Muslim 2599). And on the day Mecca was taken, he declared safe whoever closed his door (Muslim 1780).
 
-The supreme example of his mercy: the Conquest of Mecca (630 CE).
+Towards those who do not fight, the rule is clear:
 
-- **10,000 soldiers** enter without combat
-- **General amnesty** for everyone, including his worst enemies
-- **"Go, you are free"** (إذهبوا فأنتم الطُّلَقَاء)
-- Hind, who had mutilated Hamza's body, was pardoned
-- Abu Sufyan, opposition leader, was pardoned
-
-**French historian Gustave Le Bon** wrote:
-> "If we were to judge the value of men by the greatness of the works they founded, we could say that Mohammed was one of the greatest men history has known."
-> 
-> — *The Civilization of the Arabs* (1884)
-
-### 2.3 Summary Response
-
-| Point | Response |
-|-------|----------|
-| **Context** | 13 years of passive persecution before any retaliation |
-| **Nature of battles** | Defensive in their vast majority |
-| **Ethical rules** | Revolutionary for the era (protection of civilians, trees, prisoners) |
-| **Human toll** | ~1,000 deaths in 23 years (minimal for a world revolution) |
-| **Conquest of Mecca** | General amnesty = model of clemency |
+> **﴿ لَا يَنْهَاكُمُ اللَّهُ عَنِ الَّذِينَ لَمْ يُقَاتِلُوكُمْ فِي الدِّينِ وَلَمْ يُخْرِجُوكُمْ مِنْ دِيَارِكُمْ أَنْ تَبَرُّوهُمْ وَتُقْسِطُوا إِلَيْهِمْ ۚ إِنَّ اللَّهَ يُحِبُّ الْمُقْسِطِينَ ﴾**
+>
+> *"Allah does not forbid you from those who do not fight you because of religion and do not expel you from your homes - from being righteous toward them and acting justly toward them. Indeed, Allah loves those who act justly."*
+>
+> — **[Al-Mumtahanah : 8]**
 
 ---
 
 ## ⛓️ 3. Slavery
 
-### 3.1 The Allegation
+Al-Ma'rūr ibn Suwayd once met Abū Dharr at ar-Rabadha: Abū Dharr was wearing a garment, and his servant was wearing the same. He asked him why. Abū Dharr told him that he had insulted a man by reproaching him for his mother, and that the Prophet ﷺ had said to him:
 
-> "Islam permits slavery. Muhammad owned slaves."
+> **« يَا أَبَا ذَرٍّ أَعَيَّرْتَهُ بِأُمِّهِ إِنَّكَ امْرُؤٌ فِيكَ جَاهِلِيَّةٌ، إِخْوَانُكُمْ خَوَلُكُمْ، جَعَلَهُمُ اللَّهُ تَحْتَ أَيْدِيكُمْ، فَمَنْ كَانَ أَخُوهُ تَحْتَ يَدِهِ فَلْيُطْعِمْهُ مِمَّا يَأْكُلُ، وَلْيُلْبِسْهُ مِمَّا يَلْبَسُ، وَلاَ تُكَلِّفُوهُمْ مَا يَغْلِبُهُمْ »**
+>
+> *"Abū Dharr, did you reproach him for his mother? You are a man in whom there is still some Jāhiliyya. Your servants are your brothers: Allah has placed them under your authority. Whoever has his brother under his authority, let him feed him from what he eats, clothe him from what he wears, and do not burden them with what overwhelms them."*
+>
+> — **[Al-Bukhari (30)]**
 
-### 3.2 Historical and Legal Analysis
+The Quran calls for freeing them. It names "the difficult pass":
 
-#### A. The Global Context
+> **﴿ فَلَا اقْتَحَمَ الْعَقَبَةَ وَمَا أَدْرَاكَ مَا الْعَقَبَةُ فَكُّ رَقَبَةٍ ﴾**
+>
+> *"But he has not broken through the difficult pass. And what can make you know what is [breaking through] the difficult pass? It is the freeing of a slave"*
+>
+> — **[Al-Balad : 11-13]**
 
-Slavery existed in **all** civilizations throughout history:
-- Ancient Greece (Aristotle justified it philosophically)
-- Ancient Rome (up to 40% of the population)
-- Pre-Islamic Africa
-- The Americas (until the 19th century)
-- Medieval Europe (serfdom)
+It commands granting a contract of emancipation to the slave who asks for it, and helping him from one's wealth (An-Nur : 33). The Prophet ﷺ promised: *"Whoever frees a Muslim slave, Allah will free from the Fire, for each of his limbs, a limb of his body"* (al-Bukhārī 6715); and he said: *"Whoever slaps or beats his slave, his expiation is to free him"* (Muslim 1657).
 
-**Islam arrived in a slaveholding world**.
+Bilāl was freed by Abū Bakr; and 'Umar used to say:
 
-#### B. The Strategy of Gradual Abolition
+> **« أَبُو بَكْرٍ سَيِّدُنَا، وَأَعْتَقَ سَيِّدَنَا. يَعْنِي بِلاَلاً »**
+>
+> *"Abū Bakr is our master, and he freed our master", meaning Bilāl.*
+>
+> — **[Al-Bukhari (3754)]**
 
-Islam did not abolish slavery overnight (which would have caused economic and social chaos) but implemented a **strategy of gradual abolition**:
+---
 
-**1. Closing sources of new slaves**:
-- Prohibition of debt slavery
-- Prohibition of enslaving a free person
-- Only prisoners of war (alternative to execution)
+## 👨‍👩‍👧 4. Polygamy
 
-**2. Widely opening doors of liberation**:
-- Manumission = expiation for many sins (Quran 5:89, 58:3)
-- Manumission = one of the 8 categories of Zakat (Quran 9:60)
-- Contract of gradual liberation (مُكَاتَبَة — mukātaba)
-- Manumission of the mother of a child born to the master (أُمّ وَلَد)
+The Quran allows marrying up to four women, on one condition:
 
-**3. Radical improvement of their condition**:
-> "Your slaves are your brothers. Allah has placed them under your authority. Whoever has his brother under his authority should feed him from what he eats and clothe him from what he wears. Do not burden them with tasks beyond their capacity, and if you do, help them."
-> 
-> — **Sahih al-Bukhari (30) and Muslim (1661)**
+> **﴿ فَانْكِحُوا مَا طَابَ لَكُمْ مِنَ النِّسَاءِ مَثْنَىٰ وَثُلَاثَ وَرُبَاعَ ۖ فَإِنْ خِفْتُمْ أَلَّا تَعْدِلُوا فَوَاحِدَةً ﴾**
+>
+> *"then marry those that please you of [other] women, two or three or four. But if you fear that you will not be just, then [marry only] one"*
+>
+> — **[An-Nisa : 3]**
 
-#### C. The Prophet's Example
+And it warns: *"And you will never be able to be equal [in feeling] between wives, even if you should strive [to do so]. So do not incline completely [toward one] and leave another hanging"* (An-Nisa : 129).
 
-The Prophet ﷺ **freed all the slaves** he owned or was gifted:
-- **Zayd ibn Haritha**: Freed, adopted as son, army general
-- **Bilal ibn Rabah**: Freed by Abu Bakr, first muezzin, honored among companions
-- **Maria the Copt**: Mother of his son Ibrahim, elevated to Mother of the Believers
+As for the Prophet ﷺ, he remained married to Khadīja alone until her death (Muslim 2436). Sawda, when she had grown old, remained his wife, and it was she who gave her turn to 'Ā'isha (Muslim 1463). His marriage to Zaynab bint Jaḥsh was a piece of legislation, whose reason the Quran gives:
 
-**Hadith**:
-> "Free a slave, and Allah will free each limb of your body from the Fire, limb by limb."
-> 
-> — **Sahih Muslim (1509)**
+> **﴿ فَلَمَّا قَضَىٰ زَيْدٌ مِنْهَا وَطَرًا زَوَّجْنَاكَهَا لِكَيْ لَا يَكُونَ عَلَى الْمُؤْمِنِينَ حَرَجٌ فِي أَزْوَاجِ أَدْعِيَائِهِمْ إِذَا قَضَوْا مِنْهُنَّ وَطَرًا ﴾**
+>
+> *"So when Zayd had no longer any need for her, We married her to you in order that there not be upon the believers any discomfort concerning the wives of their adopted sons when they no longer have need of them."*
+>
+> — **[Al-Ahzab : 37]**
 
-#### D. Comparison with the West
+Then Allah forbade him to marry any others: *"Not lawful to you, [O Muhammad], are [any additional] women after [this], nor [is it] for you to exchange them for [other] wives"* (Al-Ahzab : 52).
 
-| Aspect | Islam (7th century) | West (until 19th century) |
-|--------|---------------------|---------------------------|
-| **Source** | Prisoners of war only | Raids, debts, birth |
-| **Treatment** | "Your brothers" | Cattle, Black Codes |
-| **Liberation** | Encouraged, rewarded | Discouraged, punished |
-| **Marriage** | Allowed with free persons | Prohibited |
-| **Education** | Encouraged | Prohibited |
+---
 
-**British historian Arnold Toynbee**:
-> "The extinction of race discrimination among Muslims is one of the outstanding moral achievements of Islam."
-> 
-> — *Civilization on Trial* (1948)
+## 📖 5. The Verses of Fighting
 
-### 3.3 Summary Response
+This verse is often quoted on its own:
 
-| Point | Response |
+> **﴿ فَإِذَا انْسَلَخَ الْأَشْهُرُ الْحُرُمُ فَاقْتُلُوا الْمُشْرِكِينَ حَيْثُ وَجَدْتُمُوهُمْ وَخُذُوهُمْ وَاحْصُرُوهُمْ وَاقْعُدُوا لَهُمْ كُلَّ مَرْصَدٍ ۚ فَإِنْ تَابُوا وَأَقَامُوا الصَّلَاةَ وَآتَوُا الزَّكَاةَ فَخَلُّوا سَبِيلَهُمْ ۚ إِنَّ اللَّهَ غَفُورٌ رَحِيمٌ ﴾**
+>
+> *"And when the sacred months have passed, then kill the polytheists wherever you find them and capture them and besiege them and sit in wait for them at every place of ambush. But if they should repent, establish prayer, and give zakah, let them [go] on their way. Indeed, Allah is Forgiving and Merciful."*
+>
+> — **[At-Tawbah : 5]**
+
+The verse before it makes an exception for those who kept their treaty (At-Tawbah : 4), and the one after it says straight away:
+
+> **﴿ وَإِنْ أَحَدٌ مِنَ الْمُشْرِكِينَ اسْتَجَارَكَ فَأَجِرْهُ حَتَّىٰ يَسْمَعَ كَلَامَ اللَّهِ ثُمَّ أَبْلِغْهُ مَأْمَنَهُ ۚ ذَٰلِكَ بِأَنَّهُمْ قَوْمٌ لَا يَعْلَمُونَ ﴾**
+>
+> *"And if any one of the polytheists seeks your protection, then grant him protection so that he may hear the words of Allah. Then deliver him to his place of safety. That is because they are a people who do not know."*
+>
+> — **[At-Tawbah : 6]**
+
+A little further on, the Quran says whom it is speaking about:
+
+> **﴿ أَلَا تُقَاتِلُونَ قَوْمًا نَكَثُوا أَيْمَانَهُمْ وَهَمُّوا بِإِخْرَاجِ الرَّسُولِ وَهُمْ بَدَءُوكُمْ أَوَّلَ مَرَّةٍ ﴾**
+>
+> *"Would you not fight a people who broke their oaths and determined to expel the Messenger, and they had begun [the attack upon] you the first time?"*
+>
+> — **[At-Tawbah : 13]**
+
+And the same Quran lays down: *"There shall be no compulsion in [acceptance of] the religion"* (Al-Baqarah : 256), and *"Invite to the way of your Lord with wisdom and good instruction"* (An-Nahl : 125). Reading a verse with what surrounds it: that is the whole method. Beyond that, exegesis is a science, learned from those who master it.
+
+---
+
+## 📚 What this Lesson Teaches Us
+
+| Lesson | The text |
 |-------|----------|
-| **Context** | Slavery was universal; Islam inherited it |
-| **Strategy** | Gradual abolition: drying up sources + massive liberation |
-| **Slaves' condition** | Revolutionary: "your brothers," fed/clothed like you |
-| **Prophetic example** | Freed all his slaves, elevated Bilal and Zayd |
-| **Comparison** | The West practiced far more brutal slavery until the 19th century |
+| 🛡️ **Allah defends His Messenger** | *"Indeed, We are sufficient for you against the mockers"* [Al-Hijr : 95] |
+| 🧭 **Verify before believing** | *"investigate"* [Al-Hujurat : 6] |
+| 💍 **'Ā'isha, the most beloved** | *"Whom do you love most? — 'Ā'isha"* (al-Bukhārī 3662) |
+| ⚔️ **Neither wishing for war nor transgressing** | *"Do not wish to meet the enemy"* (al-Bukhārī 2966); *"do not kill a child"* (Muslim 1731) |
+| ⛓️ **The servant is a brother** | *"Your servants are your brothers"* (al-Bukhārī 30) |
+| ⚖️ **Justice, or only one** | *"But if you fear that you will not be just, then [marry only] one"* [An-Nisa : 3] |
+| 📖 **Reading the verse in its context** | *"if any one of the polytheists seeks your protection, then grant him protection"* [At-Tawbah : 6] |
 
 ---
 
-## 👰 4. Polygamy
+## 💭 Reflection
 
-### 4.1 The Allegation
+The insults of Quraysh targeted a "Mudhammam": a man who did not exist. Many of today's accusations also target a portrait that the texts do not know. And you, the next time an accusation troubles you, will you take the time to read the complete text, and to ask a trusted scholar?
 
-> "Muhammad had 11 wives. Islam encourages male lust."
-
-### 4.2 Contextual Analysis
-
-#### A. Polygamy in History
-
-Polygamy was practiced by:
-- Biblical prophets (Abraham, Jacob, David, Solomon)
-- Kings and nobles of all civilizations
-- African, Asian, and Native American societies
-
-**Solomon** (peace be upon him) according to the Bible: 700 wives and 300 concubines (1 Kings 11:3).
-
-#### B. Islamic Regulation
-
-Islam **limited and regulated** an unlimited practice:
-
-> "Marry those that please you of women, two or three or four. But if you fear that you will not be just, then only one."
-> 
-> — **Surah An-Nisa (4:3)**
-
-**Conditions**:
-1. Maximum of 4 (previously: unlimited)
-2. Justice between them is mandatory
-3. Financial capability
-4. Possible stipulation in the marriage contract
-
-#### C. The Prophet's Marriages
-
-We addressed this topic in detail in the lesson on the Wives. Recall:
-
-| Wisdom | Examples |
-|--------|----------|
-| **Political alliances** | 'Aisha (Abu Bakr), Hafsa ('Umar), Umm Habiba (Abu Sufyan) |
-| **Widow protection** | Sawdah, Umm Salamah, Zaynab bint Khuzaymah |
-| **Reconciliation** | Juwayriyah (100 families freed), Safiyyah (Jews) |
-| **Legislation** | Zaynab bint Jahsh (abolition of pre-Islamic adoption) |
-| **Knowledge transmission** | 'Aisha (2,210 hadiths) |
-
-**If the Prophet ﷺ had been motivated by desire**:
-- Why marry Sawdah, a 55-year-old widow?
-- Why marry Zaynab bint Khuzaymah, who died 2 months later?
-- Why remain monogamous for 25 years with Khadijah (older than him)?
-
-#### D. The Prophet's Special Case
-
-The Prophet ﷺ had a **divine dispensation** to exceed 4 wives:
-
-> "O Prophet, We have made lawful to you your wives..."
-> 
-> — **Surah Al-Ahzab (33:50)**
-
-But this dispensation came with **severe restrictions**:
-- Prohibition of divorcing his wives (33:52)
-- His wives could not remarry after him (33:53)
-- Their status as "Mothers of the Believers" entailed special duties
-
-### 4.3 Summary Response
-
-| Point | Response |
-|-------|----------|
-| **Context** | Universal polygamy; Islam limited and regulated it |
-| **Limit** | Maximum 4 (previously: unlimited) with justice condition |
-| **Prophet's marriages** | Political, humanitarian, legislative, educational wisdoms |
-| **Counter-argument** | 25 years monogamous with Khadijah; elderly/widowed wives |
+> **« بَدَأَ الإِسْلاَمُ غَرِيبًا وَسَيَعُودُ كَمَا بَدَأَ غَرِيبًا فَطُوبَى لِلْغُرَبَاءِ »**
+>
+> *"Islam began as something strange, and it will return to being strange as it began: so blessed are the strangers!"*
+>
+> — **[Muslim (145)]**
 
 ---
 
-## 🔮 5. Alleged Quranic Violence
+## 📚 Sources and References
 
-### 5.1 The Allegation
+| Work | Author |
+|------|--------|
+| **Sahih Al-Bukhari** — no. 30, 2966, 3015, 3533, 3662, 3754, 3895, 4750, 5133, 6130 and 6715 | Imam Al-Bukhari |
+| **Sahih Muslim** — no. 145, 1463, 1657, 1731, 1780, 2436 and 2599 | Imam Muslim |
+| **Jami' at-Tirmidhi** — no. 1408 | At-Tirmidhi |
 
-> "The Quran contains violent verses calling to kill non-Muslims."
-
-### 5.2 Exegetical Analysis
-
-#### A. The Most Cited Verse (9:5)
-
-> "Kill the polytheists wherever you find them..."
-
-**COMPLETE context**:
-
-This verse is part of a sequence (9:1-14) concerning a **specific treaty** broken by the Meccan polytheists. Let's read the following verse (9:6):
-
-> "And if any one of the polytheists seeks your protection, then grant him protection so that he may hear the words of Allah. Then deliver him to his place of safety."
-> 
-> — **Surah At-Tawba (9:6)**
-
-**And the preceding context (9:4)**:
-> "Except those of the polytheists with whom you made a treaty and who have not failed you in anything and have not supported anyone against you. So complete for them their treaty until their term."
-
-**Conclusion**: This verse concerns a **specific** group that had betrayed a treaty, in a state of war. It does not apply to non-Muslims in general.
-
-#### B. Verses of Tolerance
-
-The Quran contains dozens of tolerance verses:
-
-> "There is no compulsion in religion."
-> — **Surah Al-Baqara (2:256)**
-
-> "For you is your religion, and for me is my religion."
-> — **Surah Al-Kafirun (109:6)**
-
-> "And if your Lord had willed, those on earth would have believed - all of them entirely. Then would you compel the people in order that they become believers?"
-> — **Surah Yunus (10:99)**
-
-> "Invite to the way of your Lord with wisdom and good instruction, and argue with them in a way that is best."
-> — **Surah An-Nahl (16:125)**
-
-#### C. The Rule of Interpretation
-
-Muslim scholars have always applied the rule of **contextualization** (أسباب النزول — *asbāb an-nuzūl*):
-- Each verse has a **context of revelation**
-- War verses concern **war situations**
-- Peace verses concern **normal situations**
-
-**Imam ash-Shafi'i** (may Allah have mercy on him):
-> "Whoever interprets the Quran without knowing the Arabic language, the circumstances of revelation, and the sciences of exegesis, goes astray and leads others astray."
-
-### 5.3 Summary Response
-
-| Point | Response |
-|-------|----------|
-| **"Violent" verses** | Concern specific war situations, after betrayal |
-| **Context** | Always read preceding and following verses |
-| **Tolerance verses** | "No compulsion"; "For you your religion"; "with wisdom" |
-| **Methodology** | Scholars have contextualized for 14 centuries |
+> 💡 **Where do these words come from?** Every text in this lesson comes from the Quran or from the collections of hadith, with its number. We have not included the quotations attributed to Western authors (Will Durant, Gustave Le Bon, Arnold Toynbee) or those attributed to Ibn Taymiyya, al-Qāḍī 'Iyāḍ and ash-Shāfi'ī, since we have not read them in their works; nor the statistics (legal ages in Europe, numbers of dead, comparisons), the number of 'Ā'isha's hadiths, the ages and reasons attributed to the Prophet's marriages ﷺ, or the phrase "Go, you are free". The rules of war attributed to the Prophet ﷺ from the *Muwaṭṭa'* are in fact the recommendations of Abū Bakr to Yazīd ibn Abī Sufyān, reported by Mālik without a connected chain: we have replaced them with the words of the Prophet ﷺ reported by Muslim. To go further, study these questions with a teacher: draw close to the scholars and trusted teachers of your town, and put your questions to them. ﴿ So ask the people of the message if you do not know ﴾ [An-Nahl : 43]
 
 ---
 
-## 📊 Summary Table of Main Allegations
-
-| Allegation | Ignored Context | Key Response |
-|------------|-----------------|--------------|
-| **Marriage to 'Aisha** | Era's norms | Universal practice until 20th century |
-| **Wars** | 13 years of persecution | Legitimate defense + revolutionary ethical rules |
-| **Slavery** | Slaveholding world | Gradual abolition strategy |
-| **Polygamy** | Unlimited practice before | Limited to 4 + justice mandatory |
-| **Violent verses** | War context | Specific verses + tolerance verses |
-
----
-
-## 🎓 Advice for the Muslim
-
-### Facing Allegations
-
-1. **Don't panic**: These allegations have existed for 1,400 years
-2. **Learn**: Study the Seerah and Islamic sciences
-3. **Contextualize**: Always ask for context
-4. **Compare**: Apply the same standards to other figures
-5. **Stay dignified**: Respond with knowledge, not anger
-
-### Consoling Hadith
-
-> "Islam began as something strange and will return to being strange as it began. So blessed are the strangers!"
-> 
-> — **Sahih Muslim (145)**
-
----
-
-## 📖 Sources and References
-
-### Islamic Sources
-- **Qadi 'Iyad** — *ash-Shifā bi-Ta'rīf Ḥuqūq al-Muṣṭafā*
-- **Ibn Taymiyya** — *as-Sārim al-Maslūl 'alā Shātim ar-Rasūl*
-- **Ibn Kathir** — *al-Bidāya wa-n-Nihāya*
-- **Ibn al-Qayyim** — *Zād al-Ma'ād*
-
-### Western Academic Sources
-- **Will Durant** — *The Story of Civilization*
-- **Gustave Le Bon** — *La Civilisation des Arabes*
-- **Arnold Toynbee** — *Civilization on Trial*
-- **Karen Armstrong** — *Muhammad: A Prophet for Our Time*
-- **Montgomery Watt** — *Muhammad at Medina*
-
----
-
-**وَاللَّهُ يَدْفَعُ عَنِ الَّذِينَ آمَنُوا — Allah defends those who believe (22:38)**
+**والله أعلم**
 `
 }
