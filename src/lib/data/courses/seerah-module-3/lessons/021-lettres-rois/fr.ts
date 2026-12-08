@@ -1,238 +1,126 @@
 /**
- * Leçon 021 — Les Lettres du Prophète ﷺ aux Rois
- * Module 3 : Médine et l'Édification de l'État Islamique
+ * Leçon 021 — Les Lettres aux Rois
+ * Module 3 : Médine et l'État Islamique
+ * Version française : scène authentique, récits des recueils authentiques numérotés
  */
 
-export const content = `# 📜 Les Lettres du Prophète ﷺ aux Rois : L'Islam s'adresse au Monde
+export const content = `# ✉️ Les Lettres aux Rois : « Embrasse l'Islam, Tu Seras Sauf »
+
+> Īliyā', c'est-à-dire Jérusalem. Des marchands de Quraysh sont convoqués devant Héraclius, l'empereur de Rome, entouré des grands de son empire. Parmi eux, Abū Sufyān, alors ennemi du Prophète ﷺ. Héraclius fait approcher celui qui est le plus proche parent de « cet homme qui prétend être prophète », et place ses compagnons derrière lui, pour qu'ils le démentent s'il ment. Abū Sufyān avouera plus tard : « Par Allah, sans la honte qu'ils rapportent de moi un mensonge, j'aurais menti sur lui. » (al-Bukhārī 7)
+
+> **« ثُمَّ كَانَ أَوَّلَ مَا سَأَلَنِي عَنْهُ أَنْ قَالَ كَيْفَ نَسَبُهُ فِيكُمْ قُلْتُ هُوَ فِينَا ذُو نَسَبٍ. قَالَ فَهَلْ قَالَ هَذَا الْقَوْلَ مِنْكُمْ أَحَدٌ قَطُّ قَبْلَهُ قُلْتُ لاَ. قَالَ فَهَلْ كَانَ مِنْ آبَائِهِ مِنْ مَلِكٍ قُلْتُ لاَ. قَالَ فَأَشْرَافُ النَّاسِ يَتَّبِعُونَهُ أَمْ ضُعَفَاؤُهُمْ فَقُلْتُ بَلْ ضُعَفَاؤُهُمْ. قَالَ أَيَزِيدُونَ أَمْ يَنْقُصُونَ قُلْتُ بَلْ يَزِيدُونَ. قَالَ فَهَلْ يَرْتَدُّ أَحَدٌ مِنْهُمْ سَخْطَةً لِدِينِهِ بَعْدَ أَنْ يَدْخُلَ فِيهِ قُلْتُ لاَ. قَالَ فَهَلْ كُنْتُمْ تَتَّهِمُونَهُ بِالْكَذِبِ قَبْلَ أَنْ يَقُولَ مَا قَالَ قُلْتُ لاَ. قَالَ فَهَلْ يَغْدِرُ قُلْتُ لاَ، وَنَحْنُ مِنْهُ فِي مُدَّةٍ لاَ نَدْرِي مَا هُوَ فَاعِلٌ فِيهَا. قَالَ وَلَمْ تُمْكِنِّي كَلِمَةٌ أُدْخِلُ فِيهَا شَيْئًا غَيْرُ هَذِهِ الْكَلِمَةِ. قَالَ فَهَلْ قَاتَلْتُمُوهُ قُلْتُ نَعَمْ. قَالَ فَكَيْفَ كَانَ قِتَالُكُمْ إِيَّاهُ قُلْتُ الْحَرْبُ بَيْنَنَا وَبَيْنَهُ سِجَالٌ، يَنَالُ مِنَّا وَنَنَالُ مِنْهُ. قَالَ مَاذَا يَأْمُرُكُمْ قُلْتُ يَقُولُ اعْبُدُوا اللَّهَ وَحْدَهُ، وَلاَ تُشْرِكُوا بِهِ شَيْئًا، وَاتْرُكُوا مَا يَقُولُ آبَاؤُكُمْ، وَيَأْمُرُنَا بِالصَّلاَةِ وَالصِّدْقِ وَالْعَفَافِ وَالصِّلَةِ »**
+>
+> *« La première question qu'il me posa fut : "Quelle est sa lignée parmi vous ?" Je dis : "Il est chez nous de haute lignée." Il dit : "Quelqu'un parmi vous a-t-il déjà tenu ce discours avant lui ?" Je dis : "Non." Il dit : "Y a-t-il eu un roi parmi ses ancêtres ?" Je dis : "Non." Il dit : "Sont-ce les nobles qui le suivent, ou les faibles ?" Je dis : "Les faibles." Il dit : "Augmentent-ils ou diminuent-ils ?" Je dis : "Ils augmentent." Il dit : "Y en a-t-il qui renient sa religion, par dépit, après y être entrés ?" Je dis : "Non." Il dit : "L'accusiez-vous de mentir avant qu'il ne dise ce qu'il a dit ?" Je dis : "Non." Il dit : "Trahit-il ?" Je dis : "Non ; et nous sommes avec lui dans une trêve, nous ne savons pas ce qu'il y fera." (Je ne trouvai pas d'autre phrase où glisser quelque chose contre lui.) Il dit : "L'avez-vous combattu ?" Je dis : "Oui." Il dit : "Comment s'est passé votre combat contre lui ?" Je dis : "La guerre entre lui et nous est tour à tour : il l'emporte sur nous, et nous l'emportons sur lui." Il dit : "Que vous ordonne-t-il ?" Je dis : "Il dit : Adorez Allah seul, ne Lui associez rien, et laissez ce que disent vos pères. Et il nous ordonne la prière, la véracité, la chasteté et le lien de parenté." »*
+>
+> — **[Al-Bukhari (7)]**
+
+Héraclius reprit chaque réponse, une à une : ainsi sont les messagers, ils viennent d'une noble lignée, ne trahissent pas, et la foi, quand sa douceur se mêle aux cœurs, ne les quitte plus (al-Bukhārī 7). Puis il conclut :
+
+> **« فَإِنْ كَانَ مَا تَقُولُ حَقًّا فَسَيَمْلِكُ مَوْضِعَ قَدَمَىَّ هَاتَيْنِ، وَقَدْ كُنْتُ أَعْلَمُ أَنَّهُ خَارِجٌ، لَمْ أَكُنْ أَظُنُّ أَنَّهُ مِنْكُمْ، فَلَوْ أَنِّي أَعْلَمُ أَنِّي أَخْلُصُ إِلَيْهِ لَتَجَشَّمْتُ لِقَاءَهُ، وَلَوْ كُنْتُ عِنْدَهُ لَغَسَلْتُ عَنْ قَدَمِهِ »**
+>
+> *« Si ce que tu dis est vrai, il possédera l'endroit où se tiennent mes deux pieds que voici. Je savais qu'il allait paraître, mais je ne pensais pas qu'il serait des vôtres. Si je savais pouvoir parvenir jusqu'à lui, je ferais tout pour le rencontrer ; et si j'étais auprès de lui, je laverais ses pieds. »*
+>
+> — **[Al-Bukhari (7)]**
 
 ---
 
-## 📅 Introduction et contexte des lettres
+## 📜 1. La Lettre
 
-> **﴿ Et Nous ne t'avons envoyé qu'en tant qu'annonciateur et avertisseur pour toute l'humanité ﴾**
-> — **[Sourate Saba' : 28]**
+Héraclius demanda alors la lettre que le Prophète ﷺ avait envoyée par Diḥya au gouverneur de Buṣrā, et la lut :
 
-Immédiatement après le traité de Hudaybiya, en **Muharram** de la septième année de l'Hégire, le Prophète ﷺ décida de s'adresser aux rois du monde pour les inviter à l'Islam.
+> **« بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ. مِنْ مُحَمَّدٍ عَبْدِ اللَّهِ وَرَسُولِهِ إِلَى هِرَقْلَ عَظِيمِ الرُّومِ. سَلاَمٌ عَلَى مَنِ اتَّبَعَ الْهُدَى، أَمَّا بَعْدُ فَإِنِّي أَدْعُوكَ بِدِعَايَةِ الإِسْلاَمِ، أَسْلِمْ تَسْلَمْ، يُؤْتِكَ اللَّهُ أَجْرَكَ مَرَّتَيْنِ، فَإِنْ تَوَلَّيْتَ فَإِنَّ عَلَيْكَ إِثْمَ الأَرِيسِيِّينَ »**
+>
+> *« Au nom d'Allah, le Tout Miséricordieux, le Très Miséricordieux. De Muhammad, serviteur d'Allah et Son Messager, à Héraclius, le grand de Rome. Paix sur celui qui suit la guidance. Ceci dit, je t'appelle à l'appel de l'islam : embrasse l'islam, tu seras sauf, et Allah te donnera ta récompense deux fois. Si tu te détournes, tu porteras le péché de tes sujets. »*
+>
+> — **[Al-Bukhari (7)]**
 
-### Pourquoi ce moment ?
+La lettre se terminait par ce verset :
 
-| Raison | Détail |
-|--------|--------|
-| La trêve | Le traité de Hudaybiya assurait la sécurité |
-| La stabilité | Les ennemis internes avaient été neutralisés |
-| L'universalité | L'Islam est un message pour tous les êtres humains |
+> **﴿ قُلْ يَا أَهْلَ الْكِتَابِ تَعَالَوْا إِلَىٰ كَلِمَةٍ سَوَاءٍ بَيْنَنَا وَبَيْنَكُمْ أَلَّا نَعْبُدَ إِلَّا اللَّهَ وَلَا نُشْرِكَ بِهِ شَيْئًا وَلَا يَتَّخِذَ بَعْضُنَا بَعْضًا أَرْبَابًا مِنْ دُونِ اللَّهِ ۚ فَإِنْ تَوَلَّوْا فَقُولُوا اشْهَدُوا بِأَنَّا مُسْلِمُونَ ﴾**
+>
+> *« Dis: «O gens du Livre, venez à une parole commune entre nous et vous: que nous n'adorions qu'Allah, sans rien Lui associer, et que nous ne prenions point les uns les autres pour seigneurs en dehors d'Allah». Puis, s'ils tournent le dos, dites: «Soyez témoins que nous, nous sommes soumis». »*
+>
+> — **[Al-Imran : 64]**
 
----
-
-## ✉️ La lettre à Héraclius (César de Rome)
-
-### Le messager : Dihya al-Kalbî
-
-> 📜 **Scène** :
-> 
-> La lettre du Prophète ﷺ parvint à Héraclius alors qu'il était à Jérusalem, célébrant sa victoire sur les Perses.
-> 
-> Texte de la lettre :
-> 
-> **"Au nom d'Allah, le Tout Miséricordieux, le Très Miséricordieux**
-> 
-> **De Muhammad, serviteur d'Allah et Son Messager, à Héraclius, le grand de Rome.**
-> 
-> **Paix sur celui qui suit la guidance.**
-> 
-> **Ceci dit, je t'invite à l'appel de l'Islam. Soumets-toi et tu seras sauf, Allah te donnera ta récompense deux fois. Si tu te détournes, tu porteras le péché des Arisiyin (tes sujets).**
-> 
-> **﴿ Dis : "Ô gens du Livre, venez à une parole commune entre nous et vous..." ﴾"**
-> 
-> — **Source : Sahîh al-Bukhârî**
-
-### L'interrogatoire d'Abû Sufyân
-
-> 📜 **Scène** :
-> 
-> Héraclius demanda qu'on lui amène des marchands de Quraysh. On amena Abû Sufyân (avant sa conversion) et ses compagnons.
-> 
-> Héraclius lui posa des questions :
-> 
-> | Question | Réponse d'Abû Sufyân |
-> |----------|---------------------|
-> | Quelle est sa lignée parmi vous ? | De la plus noble lignée |
-> | Quelqu'un a-t-il dit cela avant lui ? | Non |
-> | Trahit-il ? | Non, et nous sommes dans une trêve sans savoir ce qu'il fera |
-> | Qui le suit ? | Les faibles |
-> | Augmentent-ils ou diminuent-ils ? | Ils augmentent |
-> | Quelqu'un apostate-t-il ? | Non |
-> 
-> — **Source : Sahîh al-Bukhârî**
-
-### L'analyse d'Héraclius
-
-> 📜 **Scène** :
-> 
-> Héraclius dit :
-> 
-> "Je t'ai interrogé sur sa lignée, et tu as mentionné qu'il est de noble lignée parmi vous. Ainsi sont envoyés les messagers, dans la lignée de leur peuple.
-> 
-> Je t'ai demandé si quelqu'un avait dit cela avant lui, et tu as dit non. Si quelqu'un l'avait dit avant lui, j'aurais dit qu'il imite une parole prononcée avant lui.
-> 
-> Je t'ai demandé s'il trahit, et tu as mentionné qu'il ne trahit pas. Ainsi les messagers ne trahissent pas.
-> 
-> Si ce que tu dis est vrai, il régnera sur l'endroit où se trouvent mes pieds. Si j'étais près de lui, je laverais ses pieds !"
-> 
-> — **Source : Sahîh al-Bukhârî**
-
-### La position d'Héraclius
-
-Héraclius ne se convertit pas publiquement par crainte de perdre son royaume, mais il savait que c'était un vrai prophète.
+Les voix s'élevèrent dans la salle, et l'on fit sortir les Arabes. Abū Sufyān dit à ses compagnons : *« L'affaire du fils d'Abū Kabsha est devenue grande : même le roi des Byzantins le craint ! »* Et il ajoute : *« Je ne cessai d'être certain qu'il triompherait, jusqu'à ce qu'Allah me fasse entrer dans l'islam »* (al-Bukhārī 7). Héraclius, lui, réunit plus tard les grands de Rome dans son palais de Ḥimṣ, portes fermées, et leur proposa de suivre ce prophète. Ils se précipitèrent vers les portes comme des ânes sauvages ; quand il vit leur fuite et désespéra de leur foi, il les fit revenir et prétendit avoir seulement voulu éprouver leur attachement à leur religion. *« Ce fut la fin de l'affaire d'Héraclius »* (al-Bukhārī 7).
 
 ---
 
-## ✉️ La lettre à Chosroès (Roi de Perse)
+## 🔏 2. Un Sceau d'Argent
 
-### Le messager : 'Abdullah ibn Hudhâfa
+Pourquoi un sceau ? Anas raconte :
 
-> 📜 **Scène** :
-> 
-> Quand Chosroès (Abrawîz) lut la lettre et vit qu'elle commençait par le nom de Muhammad avant le sien, il s'emporta et cria :
-> 
-> "Un esclave parmi mes esclaves écrit son nom avant le mien ?!"
-> 
-> Puis il déchira la lettre !
-> 
-> Quand cela parvint au Prophète ﷺ, il dit :
-> 
-> **"Qu'Allah déchire son royaume !"**
-> 
-> — **Source : Sahîh al-Bukhârî**
+> **« كَتَبَ النَّبِيُّ ﷺ كِتَابًا ـ أَوْ أَرَادَ أَنْ يَكْتُبَ ـ فَقِيلَ لَهُ إِنَّهُمْ لاَ يَقْرَءُونَ كِتَابًا إِلاَّ مَخْتُومًا. فَاتَّخَذَ خَاتَمًا مِنْ فِضَّةٍ نَقْشُهُ مُحَمَّدٌ رَسُولُ اللَّهِ. كَأَنِّي أَنْظُرُ إِلَى بَيَاضِهِ فِي يَدِهِ »**
+>
+> *« Le Prophète ﷺ écrivit une lettre, ou voulut en écrire une. On lui dit : "Ils ne lisent une lettre que si elle est scellée." Il se fit alors faire une bague en argent, gravée : "Muhammad, Messager d'Allah". C'est comme si je voyais encore sa blancheur à sa main. »*
+>
+> — **[Al-Bukhari (65)]**
 
-### La réalisation de l'invocation
+Anas rapporte aussi que le Prophète ﷺ écrivit à Chosroès, à César, au Négus et à tous les puissants, pour les appeler à Allah (Muslim 1774). Un message pour tous les hommes :
 
-| Événement | Date |
-|-----------|------|
-| Déchira la lettre | An 7 de l'Hégire |
-| Tué par son fils Shîrûya | An 7 de l'Hégire (même année) |
-| Chute de l'empire perse | 14-21 de l'Hégire |
+> **﴿ وَمَا أَرْسَلْنَاكَ إِلَّا كَافَّةً لِلنَّاسِ بَشِيرًا وَنَذِيرًا وَلَٰكِنَّ أَكْثَرَ النَّاسِ لَا يَعْلَمُونَ ﴾**
+>
+> *« Et Nous ne t'avons envoyé qu'en tant qu'annonciateur et avertisseur pour toute l'humanité. Mais la plupart des gens ne savent pas. »*
+>
+> — **[Saba : 28]**
 
-> 🌟 **Les rois de Perse ne se transmirent plus jamais le pouvoir par succession, tout comme la lettre fut déchirée !**
+Il le disait lui-même : chaque prophète était envoyé à son peuple seul, et lui a été envoyé à tous les hommes (al-Bukhārī 335).
 
 ---
 
-## ✉️ La lettre au Muqawqis (Grand des Coptes)
+## 👑 3. Chosroès Déchire la Lettre
 
-### Le messager : Hâtib ibn Abî Balta'a
+Ibn 'Abbās raconte que le Prophète ﷺ envoya sa lettre par un messager, avec ordre de la remettre au gouverneur de Baḥrayn, qui la fit parvenir à Chosroès, le roi de Perse : *« Quand il la lut, il la déchira »* (al-Bukhārī 64). Le Prophète ﷺ avait annoncé ce qui allait arriver :
 
-> 📜 **Scène** :
-> 
-> Le Muqawqis reçut Hâtib avec respect et lut la lettre attentivement.
-> 
-> Il dit : "Je savais qu'il restait un prophète à venir, et je pensais qu'il sortirait de Syrie. J'ai honoré ton messager."
-> 
-> Puis il envoya des cadeaux au Prophète ﷺ :
-> 
-> - Mille mithqâl d'or
-> - Vingt habits
-> - Une mule grise (Duldul)
-> - Un âne (Ya'fûr)
-> - Deux servantes : Mâriya et sa sœur Sîrîn
-> 
-> — **Source : Sîra d'Ibn Hichâm**
-
-### Mâriya la Copte
-
-Le Prophète ﷺ l'épousa, et elle lui donna son fils Ibrâhîm qui mourut en bas âge.
+> **« إِذَا هَلَكَ كِسْرَى فَلاَ كِسْرَى بَعْدَهُ، وَإِذَا هَلَكَ قَيْصَرُ فَلاَ قَيْصَرَ بَعْدَهُ، وَالَّذِي نَفْسِي بِيَدِهِ، لَتُنْفِقُنَّ كُنُوزَهُمَا فِي سَبِيلِ اللَّهِ »**
+>
+> *« Quand Chosroès périra, il n'y aura plus de Chosroès après lui ; et quand César périra, il n'y aura plus de César après lui. Par Celui qui tient mon âme dans Sa main, vous dépenserez leurs trésors dans le sentier d'Allah. »*
+>
+> — **[Al-Bukhari (3120)]**
 
 ---
 
-## ✉️ La lettre au Négus (Roi d'Abyssinie)
+## 🕊️ 4. Le Négus
 
-### Le messager : 'Amr ibn Umayya ad-Damrî
+Il y eut deux Négus dans cette histoire. Anas précise que le Négus à qui le Prophète ﷺ écrivit, avec Chosroès et César, *« n'est pas le Négus sur qui le Prophète ﷺ a prié »* (Muslim 1774). Celui sur qui il pria s'appelait Aṣḥama. Le jour de sa mort, le Prophète ﷺ dit :
 
-> 📜 **Scène** :
-> 
-> Le Négus Ashama s'était déjà converti secrètement auparavant.
-> 
-> Quand il lut la lettre du Prophète ﷺ, il la posa sur ses yeux par respect !
-> 
-> Puis il descendit de son trône et s'assit par terre par humilité, et dit :
-> 
-> "Je témoigne qu'il est le Messager d'Allah, et qu'il est celui dont 'Îsâ fils de Maryam a annoncé la venue."
-> 
-> — **Source : Sîra d'Ibn Hichâm**
-
-### La mort du Négus
-
-Quand le Négus mourut, le Prophète ﷺ pria sur lui la prière de l'absent et dit :
-
-> **"Un homme pieux est mort aujourd'hui. Levez-vous et priez sur votre frère Ashama."**
-> — **Source : Sahîh al-Bukhârî**
+> **« مَاتَ الْيَوْمَ رَجُلٌ صَالِحٌ، فَقُومُوا فَصَلُّوا عَلَى أَخِيكُمْ أَصْحَمَةَ »**
+>
+> *« Un homme vertueux est mort aujourd'hui : levez-vous, et priez sur votre frère Aṣḥama. »*
+>
+> — **[Al-Bukhari (3877)]**
 
 ---
 
-## ✉️ Autres lettres
+## 📚 Ce que Ces Lettres Nous Apprennent
 
-### Tableau des lettres
-
-| Destinataire | Messager | Réponse |
-|-------------|----------|---------|
-| Al-Mundhir ibn Sâwâ (Bahreïn) | Al-'Alâ' ibn al-Hadramî | Se convertit |
-| Hawdha ibn 'Alî (Yamâma) | Salît ibn 'Amr | Refusa sauf avec le pouvoir |
-| Al-Hârith le Ghassanide (Syrie) | Shujâ' ibn Wahb | Menaça de guerre |
-| Les deux rois d'Oman | 'Amr ibn al-'Âs | Se convertirent |
-
----
-
-## 🔍 Leçons des lettres
-
-### Première leçon : L'universalité de l'Islam
-
-L'Islam n'est pas une religion arabe, mais un message pour le monde entier.
-
-### Deuxième leçon : La diplomatie prophétique
-
-- Discours respectueux même envers les mécréants
-- Utilisation de leurs titres (le grand de Rome)
-- Pas de contrainte, mais invitation
-
-### Troisième leçon : La réalisation des prophéties
-
-- Le royaume de Chosroès fut déchiré comme il déchira la lettre
-- Les musulmans régnèrent là où se trouvaient les pieds d'Héraclius
-
-### Quatrième leçon : La diversité des réponses
-
-| Réponse | Roi |
-|---------|-----|
-| Foi sincère | Le Négus |
-| Respect sans foi | Le Muqawqis, Héraclius |
-| Rejet et arrogance | Chosroès |
+| Leçon | Le texte |
+|-------|----------|
+| 🌍 **Un message pour tous** | *« Pour toute l'humanité »* [Saba : 28] |
+| ✉️ **Inviter avec respect** | *« À Héraclius, le grand de Rome. Paix sur celui qui suit la guidance »* (al-Bukhārī 7) |
+| 🤝 **Une parole commune** | *« Venez à une parole commune entre nous et vous »* [Al-Imran : 64] |
+| 🗣️ **La vérité, même chez l'adversaire** | Abū Sufyān n'osa pas mentir (al-Bukhārī 7) |
+| 👑 **Le regard des grands peut empêcher de suivre la vérité** | Héraclius recula devant les grands de Rome (al-Bukhārī 7) |
+| 🕊️ **La fraternité de foi** | *« Priez sur votre frère Aṣḥama »* (al-Bukhārī 3877) |
 
 ---
 
-## 💡 Synthèse de la leçon
+## 💭 Réflexion
 
-| Élément | Enseignement |
-|---------|--------------|
-| Les lettres | L'Islam s'adresse au monde |
-| Héraclius | Connut la vérité mais ne la suivit pas |
-| Chosroès | S'enorgueillit et fut détruit |
-| Le Négus | Crut et le Prophète ﷺ pria sur lui |
-| Le Muqawqis | Honora le messager et offrit des cadeaux |
-
-> 🌟 **À méditer** :
-> 
-> Il y a 1400 ans, le Prophète ﷺ s'adressa aux plus grands rois de la terre avec un seul message : l'Islam. Aujourd'hui, ces empires ont disparu, et l'Islam demeure, se répandant dans chaque coin du monde.
+Héraclius avait tout compris ; il savait même qu'il aurait voulu laver les pieds du Prophète ﷺ. Mais quand les grands de son empire s'enfuirent vers les portes, il recula. Et vous, qu'est-ce qui (une habitude, le regard des autres, une place) vous retient parfois de suivre ce que vous savez être vrai ?
 
 ---
 
-## ✅ Questions de révision
+## 📚 Sources et Références
 
-1. Pourquoi le Prophète ﷺ choisit-il ce moment pour envoyer les lettres ?
-2. Que déduisit Héraclius de ses questions à Abû Sufyân ?
-3. Que fit Chosroès de la lettre et que dit le Prophète ﷺ ?
-4. Comment le Négus reçut-il la lettre du Prophète ﷺ ?
-5. Qu'offrit le Muqawqis au Prophète ﷺ ?
+| Ouvrage | Auteur |
+|---------|--------|
+| **Sahih Al-Bukhari** — n° 7, 64, 65, 335, 3120 et 3877 | Imam Al-Bukhari |
+| **Sahih Muslim** — n° 1774 | Imam Muslim |
+
+> 💡 **D'où viennent ces paroles ?** Chaque récit de cette leçon vient du Coran ou des recueils de hadiths, avec son numéro. Les livres de Sîra ajoutent la lettre au Muqawqis et ses cadeaux, les paroles du Négus sur 'Īsā, la mort de Chosroès tué par son fils et ses dates, ou le tableau des autres lettres (Baḥrayn, Yamāma, Ghassān, Oman) : ces détails ne figurent pas dans les recueils authentiques que suit ce cours, et nous ne les avons pas repris. La phrase « Qu'Allah déchire son royaume » n'est pas rapportée comme une parole du Prophète ﷺ : dans al-Bukhārī (64), az-Zuhrī dit seulement « je pense qu'Ibn al-Musayyib a dit » qu'il invoqua contre eux ; nous ne l'avons pas reprise. Pour aller plus loin, étudiez la Sîra auprès d'un maître : rapprochez-vous des savants et des enseignants de confiance de votre ville, et posez-leur vos questions. ﴿ Demandez donc aux gens du rappel si vous ne savez pas ﴾ [An-Nahl : 43]
 
 ---
 
-*Dans la prochaine leçon : La Conquête de La Mecque — Le Retour Triomphal* 🕋
+**والله أعلم**
 `

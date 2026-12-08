@@ -1,238 +1,126 @@
 /**
- * Lesson 021 — The Prophet's ﷺ Letters to the Kings
- * Module 3: Medina and the Building of the Islamic State
+ * Lesson 021 — The Letters to the Kings
+ * Module 3: Medina and the Islamic State
+ * English version: an authentic scene, accounts from the authentic collections with their numbers
  */
 
-export const content = `# 📜 The Prophet's ﷺ Letters to the Kings: Islam Addresses the World
+export const content = `# ✉️ The Letters to the Kings: "Embrace Islam and You Will Be Safe"
+
+> Īliyā', that is, Jerusalem. Merchants of Quraysh are summoned before Heraclius, the emperor of Rome, surrounded by the great men of his empire. Among them is Abū Sufyān, at that time an enemy of the Prophet ﷺ. Heraclius brings forward the closest relative of "this man who claims to be a prophet", and places his companions behind him, so that they may contradict him if he lies. Abū Sufyān later admitted: "By Allah, had I not been ashamed that they would report a lie from me, I would have lied about him." (al-Bukhārī 7)
+
+> **« ثُمَّ كَانَ أَوَّلَ مَا سَأَلَنِي عَنْهُ أَنْ قَالَ كَيْفَ نَسَبُهُ فِيكُمْ قُلْتُ هُوَ فِينَا ذُو نَسَبٍ. قَالَ فَهَلْ قَالَ هَذَا الْقَوْلَ مِنْكُمْ أَحَدٌ قَطُّ قَبْلَهُ قُلْتُ لاَ. قَالَ فَهَلْ كَانَ مِنْ آبَائِهِ مِنْ مَلِكٍ قُلْتُ لاَ. قَالَ فَأَشْرَافُ النَّاسِ يَتَّبِعُونَهُ أَمْ ضُعَفَاؤُهُمْ فَقُلْتُ بَلْ ضُعَفَاؤُهُمْ. قَالَ أَيَزِيدُونَ أَمْ يَنْقُصُونَ قُلْتُ بَلْ يَزِيدُونَ. قَالَ فَهَلْ يَرْتَدُّ أَحَدٌ مِنْهُمْ سَخْطَةً لِدِينِهِ بَعْدَ أَنْ يَدْخُلَ فِيهِ قُلْتُ لاَ. قَالَ فَهَلْ كُنْتُمْ تَتَّهِمُونَهُ بِالْكَذِبِ قَبْلَ أَنْ يَقُولَ مَا قَالَ قُلْتُ لاَ. قَالَ فَهَلْ يَغْدِرُ قُلْتُ لاَ، وَنَحْنُ مِنْهُ فِي مُدَّةٍ لاَ نَدْرِي مَا هُوَ فَاعِلٌ فِيهَا. قَالَ وَلَمْ تُمْكِنِّي كَلِمَةٌ أُدْخِلُ فِيهَا شَيْئًا غَيْرُ هَذِهِ الْكَلِمَةِ. قَالَ فَهَلْ قَاتَلْتُمُوهُ قُلْتُ نَعَمْ. قَالَ فَكَيْفَ كَانَ قِتَالُكُمْ إِيَّاهُ قُلْتُ الْحَرْبُ بَيْنَنَا وَبَيْنَهُ سِجَالٌ، يَنَالُ مِنَّا وَنَنَالُ مِنْهُ. قَالَ مَاذَا يَأْمُرُكُمْ قُلْتُ يَقُولُ اعْبُدُوا اللَّهَ وَحْدَهُ، وَلاَ تُشْرِكُوا بِهِ شَيْئًا، وَاتْرُكُوا مَا يَقُولُ آبَاؤُكُمْ، وَيَأْمُرُنَا بِالصَّلاَةِ وَالصِّدْقِ وَالْعَفَافِ وَالصِّلَةِ »**
+>
+> *"The first thing he asked me was: 'What is his lineage among you?' I said: 'He is of noble lineage among us.' He said: 'Has anyone among you ever said this before him?' I said: 'No.' He said: 'Was there a king among his forefathers?' I said: 'No.' He said: 'Is it the nobles who follow him, or the weak?' I said: 'The weak.' He said: 'Are they increasing or decreasing?' I said: 'Increasing.' He said: 'Does anyone renounce his religion out of displeasure after entering it?' I said: 'No.' He said: 'Did you accuse him of lying before he said what he said?' I said: 'No.' He said: 'Does he betray?' I said: 'No; and we are in a truce with him, we do not know what he will do in it.' (I found no other sentence in which to slip something against him.) He said: 'Have you fought him?' I said: 'Yes.' He said: 'How did your fighting with him go?' I said: 'The war between us and him goes back and forth: he gets the better of us, and we get the better of him.' He said: 'What does he command you?' I said: 'He says: Worship Allah alone, associate nothing with Him, and leave what your forefathers say. And he commands us to pray, to be truthful, to be chaste and to keep the ties of kinship.'"*
+>
+> — **[Al-Bukhari (7)]**
+
+Heraclius went over each answer one by one: so are the messengers, they come from a noble lineage, they do not betray, and faith, once its delight mingles with hearts, does not leave them (al-Bukhārī 7). Then he concluded:
+
+> **« فَإِنْ كَانَ مَا تَقُولُ حَقًّا فَسَيَمْلِكُ مَوْضِعَ قَدَمَىَّ هَاتَيْنِ، وَقَدْ كُنْتُ أَعْلَمُ أَنَّهُ خَارِجٌ، لَمْ أَكُنْ أَظُنُّ أَنَّهُ مِنْكُمْ، فَلَوْ أَنِّي أَعْلَمُ أَنِّي أَخْلُصُ إِلَيْهِ لَتَجَشَّمْتُ لِقَاءَهُ، وَلَوْ كُنْتُ عِنْدَهُ لَغَسَلْتُ عَنْ قَدَمِهِ »**
+>
+> *"If what you say is true, he will possess the very place where these two feet of mine stand. I knew he was going to appear, but I did not think he would be one of you. If I knew I could reach him, I would go to great lengths to meet him; and if I were with him, I would wash his feet."*
+>
+> — **[Al-Bukhari (7)]**
 
 ---
 
-## 📅 Introduction and Context of the Letters
+## 📜 1. The Letter
 
-> **﴿ And We have not sent you except as a bringer of good tidings and a warner to all mankind ﴾**
-> — **[Surah Saba': 28]**
+Heraclius then called for the letter that the Prophet ﷺ had sent with Diḥya to the governor of Buṣrā, and read it:
 
-Immediately after the Treaty of Hudaybiya, in **Muharram** of the seventh year of Hijra, the Prophet ﷺ decided to address the kings of the world and invite them to Islam.
+> **« بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ. مِنْ مُحَمَّدٍ عَبْدِ اللَّهِ وَرَسُولِهِ إِلَى هِرَقْلَ عَظِيمِ الرُّومِ. سَلاَمٌ عَلَى مَنِ اتَّبَعَ الْهُدَى، أَمَّا بَعْدُ فَإِنِّي أَدْعُوكَ بِدِعَايَةِ الإِسْلاَمِ، أَسْلِمْ تَسْلَمْ، يُؤْتِكَ اللَّهُ أَجْرَكَ مَرَّتَيْنِ، فَإِنْ تَوَلَّيْتَ فَإِنَّ عَلَيْكَ إِثْمَ الأَرِيسِيِّينَ »**
+>
+> *"In the name of Allah, the Most Merciful, the Especially Merciful. From Muhammad, the servant of Allah and His Messenger, to Heraclius, the great one of Rome. Peace be upon whoever follows the guidance. To proceed: I call you with the call of Islam: embrace Islam and you will be safe, and Allah will give you your reward twice. If you turn away, you will bear the sin of your subjects."*
+>
+> — **[Al-Bukhari (7)]**
 
-### Why This Timing?
+The letter ended with this verse:
 
-| Reason | Detail |
-|--------|--------|
-| The truce | The Treaty of Hudaybiya provided security |
-| Stability | Internal enemies had been neutralized |
-| Universality | Islam is a message for all human beings |
+> **﴿ قُلْ يَا أَهْلَ الْكِتَابِ تَعَالَوْا إِلَىٰ كَلِمَةٍ سَوَاءٍ بَيْنَنَا وَبَيْنَكُمْ أَلَّا نَعْبُدَ إِلَّا اللَّهَ وَلَا نُشْرِكَ بِهِ شَيْئًا وَلَا يَتَّخِذَ بَعْضُنَا بَعْضًا أَرْبَابًا مِنْ دُونِ اللَّهِ ۚ فَإِنْ تَوَلَّوْا فَقُولُوا اشْهَدُوا بِأَنَّا مُسْلِمُونَ ﴾**
+>
+> *"Say, "O People of the Scripture, come to a word that is equitable between us and you - that we will not worship except Allah and not associate anything with Him and not take one another as lords instead of Allah." But if they turn away, then say, "Bear witness that we are Muslims [submitting to Him].""*
+>
+> — **[Al-Imran : 64]**
 
----
-
-## ✉️ The Letter to Heraclius (Caesar of Rome)
-
-### The Messenger: Dihya al-Kalbî
-
-> 📜 **Scene**:
-> 
-> The Prophet's ﷺ letter reached Heraclius while he was in Jerusalem, celebrating his victory over the Persians.
-> 
-> Text of the letter:
-> 
-> **"In the name of Allah, the Most Gracious, the Most Merciful**
-> 
-> **From Muhammad, the servant of Allah and His Messenger, to Heraclius, the great one of Rome.**
-> 
-> **Peace be upon whoever follows the guidance.**
-> 
-> **To proceed: I invite you to the call of Islam. Submit and you will be safe, Allah will give you your reward twice. If you turn away, you will bear the sin of the Arisiyin (your subjects).**
-> 
-> **﴿ Say: "O People of the Book, come to a word common between us and you..." ﴾"**
-> 
-> — **Source: Sahîh al-Bukhârî**
-
-### The Interrogation of Abû Sufyân
-
-> 📜 **Scene**:
-> 
-> Heraclius asked that merchants from Quraysh be brought to him. They brought Abû Sufyân (before his conversion) and his companions.
-> 
-> Heraclius asked him:
-> 
-> | Question | Abû Sufyân's Answer |
-> |----------|---------------------|
-> | What is his lineage among you? | Of the noblest lineage |
-> | Has anyone said this before him? | No |
-> | Does he betray? | No, and we are in a truce not knowing what he will do |
-> | Who follows him? | The weak people |
-> | Are they increasing or decreasing? | Increasing |
-> | Does anyone apostatize? | No |
-> 
-> — **Source: Sahîh al-Bukhârî**
-
-### Heraclius's Analysis
-
-> 📜 **Scene**:
-> 
-> Heraclius said:
-> 
-> "I asked you about his lineage, and you mentioned he is of noble lineage among you. Thus are messengers sent, in the lineage of their people.
-> 
-> I asked if anyone had said this before him, and you said no. If someone had said it before him, I would have said he is imitating words said before him.
-> 
-> I asked if he betrays, and you mentioned he does not betray. Thus messengers do not betray.
-> 
-> If what you say is true, he will rule the place where my feet are now. If I were near him, I would wash his feet!"
-> 
-> — **Source: Sahîh al-Bukhârî**
-
-### Heraclius's Position
-
-Heraclius did not convert publicly for fear of losing his kingdom, but he knew he was a true prophet.
+Voices rose in the hall, and the Arabs were sent out. Abū Sufyān said to his companions: *"The affair of the son of Abū Kabsha has grown great: even the king of the Byzantines fears him!"* And he adds: *"I never stopped being certain that he would prevail, until Allah brought me into Islam"* (al-Bukhārī 7). As for Heraclius, he later gathered the great men of Rome in his palace at Ḥimṣ, with the doors shut, and proposed that they follow this prophet. They rushed to the doors like wild donkeys; when he saw their flight and despaired of their faith, he had them brought back and claimed he had only wanted to test their attachment to their religion. *"That was the end of the affair of Heraclius"* (al-Bukhārī 7).
 
 ---
 
-## ✉️ The Letter to Chosroes (King of Persia)
+## 🔏 2. A Silver Seal
 
-### The Messenger: 'Abdullah ibn Hudhâfa
+Why a seal? Anas relates:
 
-> 📜 **Scene**:
-> 
-> When Chosroes (Abrawîz) read the letter and saw it began with Muhammad's name before his, he flew into rage and shouted:
-> 
-> "A slave among my slaves writes his name before mine?!"
-> 
-> Then he tore up the letter!
-> 
-> When this reached the Prophet ﷺ, he said:
-> 
-> **"May Allah tear up his kingdom!"**
-> 
-> — **Source: Sahîh al-Bukhârî**
+> **« كَتَبَ النَّبِيُّ ﷺ كِتَابًا ـ أَوْ أَرَادَ أَنْ يَكْتُبَ ـ فَقِيلَ لَهُ إِنَّهُمْ لاَ يَقْرَءُونَ كِتَابًا إِلاَّ مَخْتُومًا. فَاتَّخَذَ خَاتَمًا مِنْ فِضَّةٍ نَقْشُهُ مُحَمَّدٌ رَسُولُ اللَّهِ. كَأَنِّي أَنْظُرُ إِلَى بَيَاضِهِ فِي يَدِهِ »**
+>
+> *"The Prophet ﷺ wrote a letter, or wanted to write one. He was told: 'They only read a letter if it is sealed.' So he had a silver ring made, engraved: 'Muhammad, the Messenger of Allah'. It is as if I can still see its whiteness on his hand."*
+>
+> — **[Al-Bukhari (65)]**
 
-### The Fulfillment of the Supplication
+Anas also reports that the Prophet ﷺ wrote to Chosroes, to Caesar, to the Negus and to every tyrant, calling them to Allah (Muslim 1774). A message for all people:
 
-| Event | Date |
-|-------|------|
-| Tore the letter | Year 7 of Hijra |
-| Killed by his son Shîrûya | Year 7 of Hijra (same year) |
-| Fall of the Persian Empire | 14-21 of Hijra |
+> **﴿ وَمَا أَرْسَلْنَاكَ إِلَّا كَافَّةً لِلنَّاسِ بَشِيرًا وَنَذِيرًا وَلَٰكِنَّ أَكْثَرَ النَّاسِ لَا يَعْلَمُونَ ﴾**
+>
+> *"And We have not sent you except comprehensively to mankind as a bringer of good tidings and a warner. But most of the people do not know."*
+>
+> — **[Saba : 28]**
 
-> 🌟 **The kings of Persia never passed power by succession again, just as the letter was torn!**
+He said so himself: every prophet was sent to his own people only, and he was sent to all people (al-Bukhārī 335).
 
 ---
 
-## ✉️ The Letter to the Muqawqis (Great One of the Copts)
+## 👑 3. Chosroes Tears Up the Letter
 
-### The Messenger: Hâtib ibn Abî Balta'a
+Ibn 'Abbās relates that the Prophet ﷺ sent his letter with a messenger, ordering him to hand it to the governor of Baḥrayn, who passed it on to Chosroes, the king of Persia: *"When he read it, he tore it up"* (al-Bukhārī 64). The Prophet ﷺ had foretold what would happen:
 
-> 📜 **Scene**:
-> 
-> The Muqawqis received Hâtib with respect and read the letter carefully.
-> 
-> He said: "I knew that a prophet was yet to come, and I thought he would emerge from Syria. I have honored your messenger."
-> 
-> Then he sent gifts to the Prophet ﷺ:
-> 
-> - A thousand mithqâl of gold
-> - Twenty garments
-> - A gray mule (Duldul)
-> - A donkey (Ya'fûr)
-> - Two maidservants: Mâriya and her sister Sîrîn
-> 
-> — **Source: Sīra of Ibn Hishām**
-
-### Mâriya the Copt
-
-The Prophet ﷺ married her, and she bore him his son Ibrâhîm who died in infancy.
+> **« إِذَا هَلَكَ كِسْرَى فَلاَ كِسْرَى بَعْدَهُ، وَإِذَا هَلَكَ قَيْصَرُ فَلاَ قَيْصَرَ بَعْدَهُ، وَالَّذِي نَفْسِي بِيَدِهِ، لَتُنْفِقُنَّ كُنُوزَهُمَا فِي سَبِيلِ اللَّهِ »**
+>
+> *"When Chosroes perishes, there will be no Chosroes after him; and when Caesar perishes, there will be no Caesar after him. By the One in whose hand is my soul, you will spend their treasures in the path of Allah."*
+>
+> — **[Al-Bukhari (3120)]**
 
 ---
 
-## ✉️ The Letter to the Negus (King of Abyssinia)
+## 🕊️ 4. The Negus
 
-### The Messenger: 'Amr ibn Umayya ad-Damrî
+There were two Negus in this story. Anas explains that the Negus to whom the Prophet ﷺ wrote, along with Chosroes and Caesar, *"is not the Negus over whom the Prophet ﷺ prayed"* (Muslim 1774). The one over whom he prayed was named Aṣḥama. On the day he died, the Prophet ﷺ said:
 
-> 📜 **Scene**:
-> 
-> The Negus Ashama had already secretly converted earlier.
-> 
-> When he read the Prophet's ﷺ letter, he placed it on his eyes out of respect!
-> 
-> Then he descended from his throne and sat on the ground out of humility, and said:
-> 
-> "I bear witness that he is the Messenger of Allah, and that he is the one whom 'Îsâ son of Maryam foretold."
-> 
-> — **Source: Sīra of Ibn Hishām**
-
-### The Death of the Negus
-
-When the Negus died, the Prophet ﷺ prayed the funeral prayer in absentia for him and said:
-
-> **"A righteous man has died today. Rise and pray for your brother Ashama."**
-> — **Source: Sahîh al-Bukhârî**
+> **« مَاتَ الْيَوْمَ رَجُلٌ صَالِحٌ، فَقُومُوا فَصَلُّوا عَلَى أَخِيكُمْ أَصْحَمَةَ »**
+>
+> *"A righteous man has died today: stand up and pray over your brother Aṣḥama."*
+>
+> — **[Al-Bukhari (3877)]**
 
 ---
 
-## ✉️ Other Letters
+## 📚 What These Letters Teach Us
 
-### Table of Letters
-
-| Recipient | Messenger | Response |
-|-----------|-----------|----------|
-| Al-Mundhir ibn Sâwâ (Bahrain) | Al-'Alâ' ibn al-Hadramî | Converted |
-| Hawdha ibn 'Alî (Yamâma) | Salît ibn 'Amr | Refused unless given power |
-| Al-Hârith the Ghassanid (Syria) | Shujâ' ibn Wahb | Threatened war |
-| The two kings of Oman | 'Amr ibn al-'Âs | Converted |
-
----
-
-## 🔍 Lessons from the Letters
-
-### First Lesson: The Universality of Islam
-
-Islam is not an Arab religion, but a message for the entire world.
-
-### Second Lesson: Prophetic Diplomacy
-
-- Respectful discourse even toward disbelievers
-- Using their titles (the great one of Rome)
-- No compulsion, but invitation
-
-### Third Lesson: The Fulfillment of Prophecies
-
-- Chosroes's kingdom was torn as he tore the letter
-- Muslims ruled where Heraclius's feet stood
-
-### Fourth Lesson: The Diversity of Responses
-
-| Response | King |
-|----------|------|
-| Sincere faith | The Negus |
-| Respect without faith | The Muqawqis, Heraclius |
-| Rejection and arrogance | Chosroes |
+| Lesson | The text |
+|--------|----------|
+| 🌍 **A message for all** | *"Comprehensively to mankind"* [Saba : 28] |
+| ✉️ **Inviting with respect** | *"To Heraclius, the great one of Rome. Peace be upon whoever follows the guidance"* (al-Bukhārī 7) |
+| 🤝 **A common word** | *"Come to a word that is equitable between us and you"* [Al-Imran : 64] |
+| 🗣️ **Truth, even from an opponent** | Abū Sufyān did not dare to lie (al-Bukhārī 7) |
+| 👑 **The gaze of the powerful can keep one from the truth** | Heraclius backed down before the great men of Rome (al-Bukhārī 7) |
+| 🕊️ **Brotherhood in faith** | *"Pray over your brother Aṣḥama"* (al-Bukhārī 3877) |
 
 ---
 
-## 💡 Lesson Summary
+## 💭 Reflection
 
-| Element | Teaching |
-|---------|----------|
-| The letters | Islam addresses the world |
-| Heraclius | Knew the truth but did not follow it |
-| Chosroes | Was arrogant and was destroyed |
-| The Negus | Believed and the Prophet ﷺ prayed for him |
-| The Muqawqis | Honored the messenger and sent gifts |
-
-> 🌟 **To Reflect**:
-> 
-> 1,400 years ago, the Prophet ﷺ addressed the greatest kings of the earth with one message: Islam. Today, those empires have vanished, and Islam remains, spreading to every corner of the world.
+Heraclius had understood everything; he even said he would have washed the Prophet's ﷺ feet. But when the great men of his empire rushed to the doors, he backed down. And you, what (a habit, the gaze of others, a position) sometimes keeps you from following what you know to be true?
 
 ---
 
-## ✅ Review Questions
+## 📚 Sources and References
 
-1. Why did the Prophet ﷺ choose this moment to send the letters?
-2. What did Heraclius deduce from his questions to Abû Sufyân?
-3. What did Chosroes do with the letter and what did the Prophet ﷺ say?
-4. How did the Negus receive the Prophet's ﷺ letter?
-5. What did the Muqawqis offer to the Prophet ﷺ?
+| Work | Author |
+|------|--------|
+| **Sahih Al-Bukhari** — no. 7, 64, 65, 335, 3120 and 3877 | Imam Al-Bukhari |
+| **Sahih Muslim** — no. 1774 | Imam Muslim |
+
+> 💡 **Where do these words come from?** Every account in this lesson comes from the Quran or the collections of hadith, with its number. The books of Sīra add the letter to the Muqawqis and his gifts, the Negus's words about 'Īsā, the killing of Chosroes by his son and its dates, or the table of other letters (Baḥrayn, Yamāma, Ghassān, Oman): these details are not in the authentic collections this course follows, and we have not included them. The sentence "May Allah tear his kingdom apart" is not reported as a saying of the Prophet ﷺ: in al-Bukhārī (64), az-Zuhrī only says "I think Ibn al-Musayyib said" that he supplicated against them; we have not included it. To go further, study the Sīra with a teacher: draw close to the scholars and trusted teachers of your town, and put your questions to them. ﴿ So ask the people of the message if you do not know ﴾ [An-Nahl : 43]
 
 ---
 
-*In the next lesson: The Conquest of Mecca — The Triumphant Return* 🕋
+**والله أعلم**
 `
