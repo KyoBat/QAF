@@ -1,264 +1,147 @@
 /**
- * Leçon 019 — Le Traité de Hudaybiya : La Victoire Éclatante
- * Module 3 : Médine et l'Édification de l'État Islamique
+ * Leçon 019 — Le Traité d'al-Ḥudaybiya
+ * Module 3 : Médine et l'État Islamique
+ * Version française : scène authentique, récits des recueils authentiques numérotés
  */
 
-export const content = `# 🤝 Le Traité de Hudaybiya : La Victoire Éclatante
+export const content = `# 🕊️ Le Traité d'al-Ḥudaybiya : « Est-ce une Victoire ? — Oui »
+
+> Al-Ḥudaybiya, aux portes de La Mecque. Le traité entre le Prophète ﷺ et Quraysh vient d'être rédigé. Il prévoit que tout homme de Quraysh qui viendra au Prophète ﷺ, même musulman, sera rendu. C'est alors qu'un homme entre dans le camp, traînant ses chaînes. (al-Bukhārī 2731)
+
+> **« فَبَيْنَمَا هُمْ كَذَلِكَ إِذْ دَخَلَ أَبُو جَنْدَلِ بْنُ سُهَيْلِ بْنِ عَمْرٍو يَرْسُفُ فِي قُيُودِهِ، وَقَدْ خَرَجَ مِنْ أَسْفَلِ مَكَّةَ، حَتَّى رَمَى بِنَفْسِهِ بَيْنَ أَظْهُرِ الْمُسْلِمِينَ. فَقَالَ سُهَيْلٌ هَذَا يَا مُحَمَّدُ أَوَّلُ مَا أُقَاضِيكَ عَلَيْهِ أَنْ تَرُدَّهُ إِلَىَّ. فَقَالَ النَّبِيُّ ﷺ إِنَّا لَمْ نَقْضِ الْكِتَابَ بَعْدُ . قَالَ فَوَاللَّهِ إِذًا لَمْ أُصَالِحْكَ عَلَى شَىْءٍ أَبَدًا. قَالَ النَّبِيُّ ﷺ فَأَجِزْهُ لِي . قَالَ مَا أَنَا بِمُجِيزِهِ لَكَ. قَالَ بَلَى، فَافْعَلْ . قَالَ مَا أَنَا بِفَاعِلٍ. قَالَ مِكْرَزٌ بَلْ قَدْ أَجَزْنَاهُ لَكَ. قَالَ أَبُو جَنْدَلٍ أَىْ مَعْشَرَ الْمُسْلِمِينَ، أُرَدُّ إِلَى الْمُشْرِكِينَ وَقَدْ جِئْتُ مُسْلِمًا أَلاَ تَرَوْنَ مَا قَدْ لَقِيتُ وَكَانَ قَدْ عُذِّبَ عَذَابًا شَدِيدًا فِي اللَّهِ »**
+>
+> *« C'est alors qu'entra Abū Jandal, fils de Suhayl ibn 'Amr, traînant ses chaînes : il s'était échappé par le bas de La Mecque, et il se jeta au milieu des musulmans. Suhayl dit : "Voici, Muhammad, la première chose que je te demande en vertu du traité : que tu me le rendes." Le Prophète ﷺ dit : "Nous n'avons pas encore fini d'écrire le traité." Il dit : "Alors, par Allah, je ne conclurai jamais rien avec toi." Le Prophète ﷺ dit : "Accorde-le-moi." Il dit : "Je ne te l'accorderai pas." Il dit : "Si, fais-le." Il dit : "Je ne le ferai pas." Mikraz dit : "Si, nous te l'accordons." Abū Jandal dit : "Musulmans ! Me rendra-t-on aux associateurs alors que je suis venu musulman ? Ne voyez-vous pas ce que j'ai subi ?" Il avait été durement torturé pour Allah. »*
+>
+> — **[Al-Bukhari (2731)]**
+
+Ce jour-là, beaucoup de Compagnons eurent le cœur brisé. Et pourtant, Allah allait appeler ce traité *« une victoire éclatante »*. Voici comment.
 
 ---
 
-## 📅 Introduction et vision du Prophète ﷺ
+## 🐪 1. « Celui qui a Retenu l'Éléphant l'a Retenue »
 
-> **﴿ En vérité, Nous t'avons accordé une victoire éclatante ﴾**
-> — **[Sourate Al-Fath : 1]**
+Le Prophète ﷺ était parti avec mille quatre cents Compagnons, à qui il dit ce jour-là : *« Vous êtes les meilleurs des gens de la terre »* (al-Bukhārī 4154). Ils venaient pour la 'umra. Près de La Mecque, sa chamelle s'arrêta :
 
-En la sixième année de l'Hégire, le Prophète ﷺ vit en rêve qu'il entrait à La Mecque pour la 'Umra avec ses compagnons.
+> **« وَسَارَ النَّبِيُّ ﷺ حَتَّى إِذَا كَانَ بِالثَّنِيَّةِ الَّتِي يُهْبَطُ عَلَيْهِمْ مِنْهَا، بَرَكَتْ بِهِ رَاحِلَتُهُ. فَقَالَ النَّاسُ حَلْ حَلْ. فَأَلَحَّتْ، فَقَالُوا خَلأَتِ الْقَصْوَاءُ، خَلأَتِ الْقَصْوَاءُ. فَقَالَ النَّبِيُّ ﷺ مَا خَلأَتِ الْقَصْوَاءُ، وَمَا ذَاكَ لَهَا بِخُلُقٍ، وَلَكِنْ حَبَسَهَا حَابِسُ الْفِيلِ، ثُمَّ قَالَ وَالَّذِي نَفْسِي بِيَدِهِ لاَ يَسْأَلُونِي خُطَّةً يُعَظِّمُونَ فِيهَا حُرُمَاتِ اللَّهِ إِلاَّ أَعْطَيْتُهُمْ إِيَّاهَا »**
+>
+> *« Le Prophète ﷺ avança jusqu'au col par lequel on descend vers eux ; là, sa monture s'agenouilla. Les gens dirent : "Hal ! Hal !" Elle s'entêta. Ils dirent : "Al-Qaṣwā' est rétive ! Al-Qaṣwā' est rétive !" Le Prophète ﷺ dit : "Al-Qaṣwā' n'est pas rétive, ce n'est pas dans sa nature : c'est Celui qui a retenu l'éléphant qui l'a retenue." Puis il dit : "Par Celui qui tient mon âme dans Sa main, ils ne me demanderont aucun arrangement par lequel ils honorent ce qu'Allah a rendu sacré, sans que je le leur accorde." »*
+>
+> — **[Al-Bukhari (2731)]**
 
-### La vision véridique
-
-> 📜 **Scène** :
-> 
-> Le Prophète ﷺ se réveilla et informa ses compagnons :
-> 
-> "J'ai vu que j'entrais dans la Maison Sacrée avec mes compagnons, en sécurité, les têtes rasées ou les cheveux raccourcis."
-> 
-> Les compagnons se réjouirent immensément, car ils n'avaient pas vu la Ka'ba depuis des années !
-> 
-> — **Source : Sahîh al-Bukhârî**
+Il campa au bout d'al-Ḥudaybiya, près d'un point d'eau presque à sec. Les gens se plaignirent de la soif : il tira une flèche de son carquois et leur dit de la planter dans le puits, et l'eau ne cessa de jaillir jusqu'à ce qu'ils aient tous bu (al-Bukhārī 2731). Aux messagers de Quraysh, il fit dire : *« Nous ne sommes pas venus combattre qui que ce soit, nous sommes venus faire la 'umra »* (al-Bukhārī 2731).
 
 ---
 
-## 🕋 Le départ pour la 'Umra
+## 👑 2. Ce que Vit 'Urwa ibn Mas'ūd
 
-### L'ihrâm et la talbiya
+Quraysh envoya 'Urwa ibn Mas'ūd négocier. Il observa longuement les Compagnons, puis revint vers les siens :
 
-| Élément | Détail |
+> **« أَىْ قَوْمِ، وَاللَّهِ لَقَدْ وَفَدْتُ عَلَى الْمُلُوكِ، وَوَفَدْتُ عَلَى قَيْصَرَ وَكِسْرَى وَالنَّجَاشِيِّ وَاللَّهِ إِنْ رَأَيْتُ مَلِكًا قَطُّ، يُعَظِّمُهُ أَصْحَابُهُ مَا يُعَظِّمُ أَصْحَابُ مُحَمَّدٍ ﷺ مُحَمَّدًا، وَاللَّهِ إِنْ تَنَخَّمَ نُخَامَةً إِلاَّ وَقَعَتْ فِي كَفِّ رَجُلٍ مِنْهُمْ، فَدَلَكَ بِهَا وَجْهَهُ وَجِلْدَهُ، وَإِذَا أَمَرَهُمُ ابْتَدَرُوا أَمْرَهُ وَإِذَا تَوَضَّأَ كَادُوا يَقْتَتِلُونَ عَلَى وَضُوئِهِ، وَإِذَا تَكَلَّمَ خَفَضُوا أَصْوَاتَهُمْ عِنْدَهُ، وَمَا يُحِدُّونَ إِلَيْهِ النَّظَرَ تَعْظِيمًا لَهُ، وَإِنَّهُ قَدْ عَرَضَ عَلَيْكُمْ خُطَّةَ رُشْدٍ، فَاقْبَلُوهَا »**
+>
+> *« Mon peuple ! Par Allah, j'ai été envoyé auprès des rois : auprès de César, de Chosroès et du Négus. Par Allah, je n'ai jamais vu un roi que ses compagnons vénèrent comme les compagnons de Muhammad ﷺ vénèrent Muhammad. Par Allah, il ne crache pas sans que cela tombe dans la paume de l'un d'eux, qui s'en frotte le visage et la peau. Quand il leur ordonne, ils se précipitent pour obéir ; quand il fait ses ablutions, ils manquent de se battre pour l'eau de ses ablutions ; quand il parle, ils baissent la voix devant lui ; et ils ne le fixent pas du regard, par respect pour lui. Il vous a proposé un arrangement raisonnable : acceptez-le. »*
+>
+> — **[Al-Bukhari (2731)]**
+
+---
+
+## 🌳 3. Le Serment sous l'Arbre
+
+Le Prophète ﷺ envoya 'Uthmān à La Mecque, car personne n'y était plus respecté que lui. C'est après son départ qu'eut lieu le serment de l'Agrément. Le Prophète ﷺ leva sa main droite et dit : *« Voici la main de 'Uthmān »*, puis il en frappa son autre main et dit : *« Ceci est pour 'Uthmān »* (al-Bukhārī 3698).
+
+> **﴿ ۞ لَقَدْ رَضِيَ اللَّهُ عَنِ الْمُؤْمِنِينَ إِذْ يُبَايِعُونَكَ تَحْتَ الشَّجَرَةِ فَعَلِمَ مَا فِي قُلُوبِهِمْ فَأَنْزَلَ السَّكِينَةَ عَلَيْهِمْ وَأَثَابَهُمْ فَتْحًا قَرِيبًا ﴾**
+>
+> *« Allah a très certainement agréé les croyants quand ils t'ont prêté le serment d'allégeance sous l'arbre. Il a su ce qu'il y avait dans leurs cœurs, et a fait descendre sur eux la quiétude, et Il les a récompensés par une victoire proche. »*
+>
+> — **[Al-Fath : 18]**
+
+Et le Prophète ﷺ a dit : *« N'entrera pas en Enfer, si Allah le veut, un seul des gens de l'arbre, de ceux qui ont prêté serment sous lui »* (Muslim 2496).
+
+---
+
+## ✍️ 4. L'Écrit
+
+Puis vint Suhayl ibn 'Amr, pour Quraysh. Le Prophète ﷺ appela le scribe :
+
+> **« فَقَالَ النَّبِيُّ ﷺ بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ . قَالَ سُهَيْلٌ أَمَّا الرَّحْمَنُ فَوَاللَّهِ مَا أَدْرِي مَا هُوَ وَلَكِنِ اكْتُبْ بِاسْمِكَ اللَّهُمَّ. كَمَا كُنْتَ تَكْتُبُ. فَقَالَ الْمُسْلِمُونَ وَاللَّهِ لاَ نَكْتُبُهَا إِلاَّ بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ. فَقَالَ النَّبِيُّ ﷺ اكْتُبْ بِاسْمِكَ اللَّهُمَّ . ثُمَّ قَالَ هَذَا مَا قَاضَى عَلَيْهِ مُحَمَّدٌ رَسُولُ اللَّهِ . فَقَالَ سُهَيْلٌ وَاللَّهِ لَوْ كُنَّا نَعْلَمُ أَنَّكَ رَسُولُ اللَّهِ مَا صَدَدْنَاكَ عَنِ الْبَيْتِ وَلاَ قَاتَلْنَاكَ، وَلَكِنِ اكْتُبْ مُحَمَّدُ بْنُ عَبْدِ اللَّهِ. فَقَالَ النَّبِيُّ ﷺ وَاللَّهِ إِنِّي لَرَسُولُ اللَّهِ وَإِنْ كَذَّبْتُمُونِي. اكْتُبْ مُحَمَّدُ بْنُ عَبْدِ اللَّهِ . قَالَ الزُّهْرِيُّ وَذَلِكَ لِقَوْلِهِ لاَ يَسْأَلُونِي خُطَّةً يُعَظِّمُونَ فِيهَا حُرُمَاتِ اللَّهِ إِلاَّ أَعْطَيْتُهُمْ إِيَّاهَا . فَقَالَ لَهُ النَّبِيُّ ﷺ عَلَى أَنْ تُخَلُّوا بَيْنَنَا وَبَيْنَ الْبَيْتِ فَنَطُوفَ بِهِ . فَقَالَ سُهَيْلٌ وَاللَّهِ لاَ تَتَحَدَّثُ الْعَرَبُ أَنَّا أُخِذْنَا ضُغْطَةً وَلَكِنْ ذَلِكَ مِنَ الْعَامِ الْمُقْبِلِ فَكَتَبَ. فَقَالَ سُهَيْلٌ وَعَلَى أَنَّهُ لاَ يَأْتِيكَ مِنَّا رَجُلٌ، وَإِنْ كَانَ عَلَى دِينِكَ، إِلاَّ رَدَدْتَهُ إِلَيْنَا »**
+>
+> *« Le Prophète ﷺ dit : "Au nom d'Allah, le Tout Miséricordieux, le Très Miséricordieux." Suhayl dit : "Le Tout Miséricordieux, par Allah, je ne sais pas ce que c'est ; écris plutôt : En Ton nom, ô Allah, comme tu écrivais autrefois." Les musulmans dirent : "Par Allah, nous n'écrirons que : Au nom d'Allah, le Tout Miséricordieux, le Très Miséricordieux." Le Prophète ﷺ dit : "Écris : En Ton nom, ô Allah." Puis il dit : "Voici ce sur quoi s'est accordé Muhammad, le Messager d'Allah." Suhayl dit : "Par Allah, si nous savions que tu es le Messager d'Allah, nous ne t'aurions pas empêché d'accéder à la Maison et nous ne t'aurions pas combattu ; écris plutôt : Muhammad fils de 'Abd Allāh." Le Prophète ﷺ dit : "Par Allah, je suis le Messager d'Allah, même si vous me traitez de menteur. Écris : Muhammad fils de 'Abd Allāh." (Az-Zuhrī dit : cela, à cause de sa parole : "Ils ne me demanderont aucun arrangement par lequel ils honorent ce qu'Allah a rendu sacré, sans que je le leur accorde.") Le Prophète ﷺ lui dit : "À condition que vous nous laissiez accéder à la Maison pour en faire le tour." Suhayl dit : "Par Allah, que les Arabes ne disent pas qu'on nous a forcé la main ! Ce sera plutôt l'année prochaine." Et il l'écrivit. Suhayl dit : "Et à condition que tout homme de chez nous qui viendra à toi, même s'il suit ta religion, tu nous le rendes." »*
+>
+> — **[Al-Bukhari (2731)]**
+
+Les deux parties convinrent aussi d'arrêter la guerre pendant dix ans, durant lesquels les gens seraient en sécurité (Abu Dawud 2766). C'est à ce moment qu'arriva Abū Jandal.
+
+---
+
+## 💔 5. « Il Est le Messager d'Allah »
+
+'Umar ne put le supporter. Il raconte :
+
+> **« فَأَتَيْتُ نَبِيَّ اللَّهِ ﷺ فَقُلْتُ أَلَسْتَ نَبِيَّ اللَّهِ حَقًّا قَالَ بَلَى . قُلْتُ أَلَسْنَا عَلَى الْحَقِّ وَعَدُوُّنَا عَلَى الْبَاطِلِ قَالَ بَلَى . قُلْتُ فَلِمَ نُعْطِي الدَّنِيَّةَ فِي دِينِنَا إِذًا قَالَ إِنِّي رَسُولُ اللَّهِ، وَلَسْتُ أَعْصِيهِ وَهْوَ نَاصِرِي . قُلْتُ أَوَلَيْسَ كُنْتَ تُحَدِّثُنَا أَنَّا سَنَأْتِي الْبَيْتَ فَنَطُوفُ بِهِ قَالَ بَلَى، فَأَخْبَرْتُكَ أَنَّا نَأْتِيهِ الْعَامَ . قَالَ قُلْتُ لاَ. قَالَ فَإِنَّكَ آتِيهِ وَمُطَّوِّفٌ بِهِ »**
+>
+> *« J'allai trouver le Prophète d'Allah ﷺ et je dis : "N'es-tu pas vraiment le Prophète d'Allah ?" Il dit : "Si." Je dis : "Ne sommes-nous pas dans le vrai, et notre ennemi dans le faux ?" Il dit : "Si." Je dis : "Alors pourquoi accepter l'humiliation dans notre religion ?" Il dit : "Je suis le Messager d'Allah, je ne Lui désobéis pas, et c'est Lui qui me donnera la victoire." Je dis : "Ne nous disais-tu pas que nous viendrions à la Maison et que nous en ferions le tour ?" Il dit : "Si. Mais t'ai-je dit que nous y viendrions cette année ?" Je dis : "Non." Il dit : "Tu y viendras, et tu en feras le tour." »*
+>
+> — **[Al-Bukhari (2731)]**
+
+'Umar alla poser les mêmes questions à Abū Bakr, qui lui fit la même réponse, et ajouta : *« Tiens-toi fermement à son étrier, car, par Allah, il est dans le vrai »* (al-Bukhārī 2731).
+
+---
+
+## 💡 6. Le Conseil d'Umm Salama
+
+Le traité conclu, le Prophète ﷺ dit à ses Compagnons : *« Levez-vous, sacrifiez vos bêtes, puis rasez-vous. »* Personne ne se leva, même après qu'il l'eut répété trois fois. Il entra chez Umm Salama et lui raconta :
+
+> **« فَقَالَتْ أُمُّ سَلَمَةَ يَا نَبِيَّ اللَّهِ، أَتُحِبُّ ذَلِكَ اخْرُجْ ثُمَّ لاَ تُكَلِّمْ أَحَدًا مِنْهُمْ كَلِمَةً حَتَّى تَنْحَرَ بُدْنَكَ، وَتَدْعُوَ حَالِقَكَ فَيَحْلِقَكَ. فَخَرَجَ فَلَمْ يُكَلِّمْ أَحَدًا مِنْهُمْ، حَتَّى فَعَلَ ذَلِكَ نَحَرَ بُدْنَهُ، وَدَعَا حَالِقَهُ فَحَلَقَهُ. فَلَمَّا رَأَوْا ذَلِكَ، قَامُوا فَنَحَرُوا، وَجَعَلَ بَعْضُهُمْ يَحْلِقُ بَعْضًا، حَتَّى كَادَ بَعْضُهُمْ يَقْتُلُ بَعْضًا غَمًّا »**
+>
+> *« Umm Salama dit : "Ô Prophète d'Allah, veux-tu qu'ils le fassent ? Sors, puis ne dis pas un mot à aucun d'eux avant d'avoir sacrifié tes bêtes et appelé ton barbier pour qu'il te rase." Il sortit et ne parla à personne avant de l'avoir fait : il sacrifia ses bêtes et appela son barbier, qui le rasa. Quand ils virent cela, ils se levèrent, sacrifièrent, et se mirent à se raser les uns les autres, au point que, de tristesse, ils faillirent s'entretuer. »*
+>
+> — **[Al-Bukhari (2731)]**
+
+---
+
+## 🏆 7. « Une Victoire Éclatante »
+
+Puis le Coran descendit sur le Prophète ﷺ, annonçant la victoire :
+
+> **﴿ إِنَّا فَتَحْنَا لَكَ فَتْحًا مُبِينًا ﴾**
+>
+> *« En vérité Nous t'avons accordé une victoire éclatante, »*
+>
+> — **[Al-Fath : 1]**
+
+Le Prophète ﷺ la fit réciter à 'Umar. 'Umar demanda : *« Ô Messager d'Allah, est-ce donc une victoire ? »* Il répondit : *« Oui »*, et 'Umar s'apaisa (Muslim 1785). La suite le montra : un musulman de La Mecque, Abū Baṣīr, s'échappa ; Abū Jandal le rejoignit, puis d'autres, jusqu'à former une troupe qui barrait la route des caravanes de Quraysh. C'est Quraysh qui supplia alors le Prophète ﷺ, au nom d'Allah et des liens de parenté, de faire venir ces hommes auprès de lui : désormais, quiconque viendrait à lui serait en sécurité (al-Bukhārī 2731).
+
+---
+
+## 📚 Ce qu'al-Ḥudaybiya Nous Apprend
+
+| Leçon | Le texte |
+|-------|----------|
+| 🕊️ **Préférer la paix** | *« Nous ne sommes pas venus combattre »* (al-Bukhārī 2731) |
+| 🕋 **Honorer ce qu'Allah a rendu sacré** | *« Ils ne me demanderont aucun arrangement… sans que je le leur accorde »* (al-Bukhārī 2731) |
+| ❤️ **Aimer et respecter le Prophète ﷺ** | Le témoignage de 'Urwa ibn Mas'ūd (al-Bukhārī 2731) |
+| 🤲 **S'en remettre à Allah** | *« Je suis le Messager d'Allah, je ne Lui désobéis pas »* (al-Bukhārī 2731) |
+| 💡 **Écouter un bon conseil** | Umm Salama : *« Sors… avant d'avoir sacrifié tes bêtes »* (al-Bukhārī 2731) |
+| 🏆 **La victoire n'est pas toujours visible** | *« Est-ce donc une victoire ? — Oui »* (Muslim 1785) |
+
+---
+
+## 💭 Réflexion
+
+Ce que les Compagnons prirent pour une humiliation, Allah l'appela une victoire éclatante. Et vous, y a-t-il dans votre vie une porte qui s'est fermée, et derrière laquelle Allah vous préparait peut-être une ouverture que vous ne voyez pas encore ?
+
+---
+
+## 📚 Sources et Références
+
+| Ouvrage | Auteur |
 |---------|--------|
-| Nombre | 1400 compagnons |
-| Date | Dhû al-Qa'da, an 6 de l'Hégire |
-| Intention | 'Umra uniquement (pas de combat) |
-| Offrandes | 70 chameaux pour le sacrifice |
+| **Sahih Al-Bukhari** — n° 2731, 3698 et 4154 | Imam Al-Bukhari |
+| **Sahih Muslim** — n° 1785 et 2496 | Imam Muslim |
+| **Sunan Abi Dawud** — n° 2766 | Abu Dawud |
 
-> 📜 **Scène** :
-> 
-> Les musulmans sortirent en état d'ihrâm, prononçant la talbiya pour la 'Umra, ne portant que les épées de voyage dans leurs fourreaux.
-> 
-> Le Prophète ﷺ dit : "Labbayk Allâhumma labbayk, labbayka lâ sharîka laka labbayk !"
-> 
-> — **Source : Sahîh Muslim**
+> 💡 **D'où viennent ces paroles ?** Chaque récit de cette leçon vient du Coran ou des recueils de hadiths, avec son numéro. Les livres de Sîra ajoutent les soixante-dix chameaux du sacrifice, le premier messager Khirāsh ibn Umayya, la rumeur de la mort de 'Uthmān, les milliers de conversions qui auraient suivi le traité ou les dates de conversion de Khālid et de 'Amr : ces détails ne figurent pas dans les recueils authentiques que suit ce cours, et nous ne les avons pas repris. Pour aller plus loin, étudiez la Sîra auprès d'un maître : rapprochez-vous des savants et des enseignants de confiance de votre ville, et posez-leur vos questions. ﴿ Demandez donc aux gens du rappel si vous ne savez pas ﴾ [An-Nahl : 43]
 
 ---
 
-## 🚫 Quraysh empêche les musulmans
-
-### L'attitude hostile
-
-> 📜 **Scène** :
-> 
-> Quand Quraysh apprit la sortie des musulmans, elle envoya Khâlid ibn al-Walîd à la tête de 200 cavaliers pour les arrêter.
-> 
-> Le Prophète ﷺ dit : "Malheur à Quraysh ! La guerre les a consumés. Que leur coûterait-il de me laisser libre face au reste des Arabes ?"
-> 
-> — **Source : Sahîh al-Bukhârî**
-
-### La route alternative
-
-Certains compagnons suggérèrent un chemin escarpé à travers les montagnes. Les musulmans l'empruntèrent jusqu'à atteindre **Hudaybiya**.
-
----
-
-## 🐪 L'agenouillement de la chamelle du Prophète ﷺ
-
-### Al-Qaswâ' s'arrête
-
-> 📜 **Scène** :
-> 
-> Quand ils arrivèrent à Hudaybiya, la chamelle du Prophète ﷺ (al-Qaswâ') s'agenouilla et refusa d'avancer.
-> 
-> Les gens dirent : "Al-Qaswâ' est rétive !"
-> 
-> Le Prophète ﷺ dit : "Al-Qaswâ' n'est pas rétive, ce n'est pas dans son caractère. Mais c'est Celui qui a retenu l'éléphant qui l'a arrêtée !"
-> 
-> Autrement dit : Allah, qui avait empêché les gens de l'éléphant d'entrer à La Mecque, l'a arrêtée ici pour une sagesse.
-> 
-> — **Source : Sahîh al-Bukhârî**
-
----
-
-## 🕊️ Les négociations
-
-### Les délégations échangées
-
-| Délégation | Envoyeur | Mission |
-|------------|----------|---------|
-| Khirâsh ibn Umayya | Le Prophète ﷺ | Premier messager vers Quraysh |
-| Budayl ibn Warqâ' | Quraysh | Sonder les intentions des musulmans |
-| 'Urwa ibn Mas'ûd | Quraysh | Négociations officielles |
-
-### L'attitude des compagnons envers 'Urwa
-
-> 📜 **Scène** :
-> 
-> 'Urwa ibn Mas'ûd vint négocier et remarqua quelque chose d'étonnant :
-> 
-> Chaque fois que le Prophète ﷺ crachait, ses compagnons se précipitaient pour recueillir sa salive !
-> Quand il faisait ses ablutions, ils se disputaient l'eau de ses ablutions !
-> Quand il parlait, ils baissaient la voix !
-> Ils ne le fixaient pas du regard par respect !
-> 
-> 'Urwa retourna vers Quraysh et dit :
-> 
-> "Ô gens de Quraysh ! Par Allah, j'ai été délégué auprès des rois, chez Chosroès, César et le Négus. Par Allah, je n'ai jamais vu un roi dont les sujets le vénèrent comme les compagnons de Muhammad vénèrent Muhammad !"
-> 
-> — **Source : Sahîh al-Bukhârî**
-
----
-
-## 🌳 Le Serment de l'Agrément (Bay'at ar-Ridwân)
-
-### La cause du serment
-
-> 📜 **Scène** :
-> 
-> Le Prophète ﷺ envoya 'Uthmân ibn 'Affân رضي الله عنه négocier avec Quraysh.
-> 
-> 'Uthmân tarda, et la rumeur se répandit qu'il avait été tué !
-> 
-> Le Prophète ﷺ rassembla ses compagnons sous un arbre et dit : "Nous ne partirons pas avant d'avoir affronté ces gens !"
-> 
-> Les compagnons lui prêtèrent serment de mourir pour lui, et le Prophète ﷺ posa sa main sur son autre main en disant : "Ceci est pour 'Uthmân."
-> 
-> — **Source : Sahîh al-Bukhârî**
-
-### Le mérite du serment
-
-> **﴿ Allah a très certainement agréé les croyants quand ils t'ont prêté le serment sous l'arbre ﴾**
-> — **[Sourate Al-Fath : 18]**
-
-Le Prophète ﷺ dit : "N'entrera pas en Enfer quiconque a prêté serment sous l'arbre." — **Source : Sahîh Muslim**
-
----
-
-## 📜 Les clauses du traité
-
-### Le négociateur : Suhayl ibn 'Amr
-
-Suhayl ibn 'Amr vint négocier au nom de Quraysh, et l'accord fut conclu :
-
-| Clause | Signification |
-|--------|---------------|
-| La trêve | 10 ans sans guerre entre eux |
-| Le retour | Les musulmans retournent cette année et reviennent pour la 'Umra l'année suivante |
-| Les fugitifs | Qui vient de Quraysh musulman est rendu, qui va de chez eux vers Quraysh n'est pas rendu |
-| Les tribus | Chaque tribu est libre de s'allier avec qui elle veut |
-
-### La rédaction du document
-
-> 📜 **Scène** :
-> 
-> Le Prophète ﷺ dicta à 'Alî : "Bismillâh ar-Rahmân ar-Rahîm..."
-> 
-> Suhayl dit : "Nous ne connaissons pas cela ! Écris : Bismika Allâhumma."
-> 
-> Le Prophète ﷺ dit : "Écris : Bismika Allâhumma."
-> 
-> Puis il dicta : "Voici ce que Muhammad, le Messager d'Allah, a conclu..."
-> 
-> Suhayl dit : "Si nous savions que tu es le Messager d'Allah, nous ne t'aurions pas empêché ! Écris : Muhammad ibn 'Abdillâh."
-> 
-> Certains compagnons s'indignèrent, mais le Prophète ﷺ dit : "Efface-le, ô 'Alî."
-> 
-> 'Alî dit : "Par Allah, je ne l'effacerai pas !"
-> 
-> Le Prophète ﷺ prit le document et l'effaça lui-même.
-> 
-> — **Source : Sahîh al-Bukhârî**
-
----
-
-## 💔 Le renvoi d'Abû Jandal
-
-### Le moment le plus difficile
-
-> 📜 **Scène** :
-> 
-> Pendant la rédaction du traité, Abû Jandal fils de Suhayl arriva en traînant ses chaînes, s'étant échappé de la prison de son père !
-> 
-> Il tomba aux pieds du Prophète ﷺ en criant : "Ô musulmans ! Serai-je rendu aux polythéistes qui me torturent pour ma religion ?!"
-> 
-> Les larmes coulèrent des yeux des compagnons...
-> 
-> Suhayl dit : "C'est la première chose sur laquelle je te juge ! Tu dois me le rendre !"
-> 
-> Le Prophète ﷺ dit avec douleur : "Ô Abû Jandal, patiente et espère la récompense. Allah accordera à toi et à ceux qui sont avec toi une issue et une délivrance."
-> 
-> — **Source : Sîra d'Ibn Hichâm**
-
----
-
-## 🔍 Pourquoi le traité était-il une victoire ?
-
-### La colère des compagnons
-
-> 📜 **Scène** :
-> 
-> 'Umar vint au Prophète ﷺ en colère :
-> 
-> "Ne sommes-nous pas dans le vrai et eux dans le faux ? Nos morts ne sont-ils pas au Paradis et les leurs en Enfer ? Alors pourquoi acceptons-nous l'humiliation dans notre religion ?"
-> 
-> Le Prophète ﷺ dit : "Je suis le Messager d'Allah. Je ne lui désobéis pas, et Il est mon soutien."
-> 
-> 'Umar dit : "Ne nous disais-tu pas que nous irions à la Maison Sacrée et ferions le tawâf ?"
-> 
-> Le Prophète ﷺ dit : "T'ai-je dit que tu irais cette année ?"
-> 
-> 'Umar dit : "Non."
-> 
-> Le Prophète ﷺ dit : "Tu iras et tu en feras le tawâf."
-> 
-> — **Source : Sahîh al-Bukhârî**
-
-### Les fruits du traité
-
-| Fruit | Impact |
-|-------|--------|
-| Reconnaissance | Quraysh reconnut implicitement l'État islamique |
-| Sécurité | 10 ans pour la prédication pacifique |
-| Expansion | Des milliers entrèrent dans l'Islam |
-| Khaybar | Les musulmans purent conquérir Khaybar |
-| Khâlid et 'Amr | Ils se convertirent après le traité |
-
-> 🌟 **Deux ans plus tard seulement** :
-> 
-> Plus de gens entrèrent dans l'Islam qu'au cours de toutes les années précédentes ! Et en l'an 8, La Mecque fut conquise avec dix mille musulmans !
-
----
-
-## 💡 Synthèse de la leçon
-
-| Élément | Enseignement |
-|---------|--------------|
-| Hudaybiya | Un traité qui semblait une défaite mais était une victoire |
-| Le Serment de l'Agrément | Allah les a agréés |
-| Les clauses | Concessions apparentes = gains réels |
-| La patience | Abû Jandal et d'autres patientèrent et Allah les secourut |
-| La sagesse | Le Prophète ﷺ voyait ce que les autres ne voyaient pas |
-
-> 🌟 **À méditer** :
-> 
-> Ce qui sembla aux compagnons une défaite, Allah l'appela **victoire éclatante**. Parfois, la vraie victoire se trouve dans ce que nous pensons être un recul. Telle est la sagesse prophétique qui dépasse l'apparence pour atteindre la réalité.
-
----
-
-## ✅ Questions de révision
-
-1. Pourquoi le Prophète ﷺ et les compagnons sont-ils sortis vers La Mecque ?
-2. Qu'est-ce que 'Urwa ibn Mas'ûd remarqua chez les compagnons ?
-3. Quelle fut la cause du Serment de l'Agrément et quel est son mérite ?
-4. Citez trois clauses du traité de Hudaybiya ?
-5. Pourquoi Allah appela-t-il le traité une victoire éclatante ?
-
----
-
-*Dans la prochaine leçon : La Bataille de Khaybar — La Fin de la Menace Juive* ⚔️
+**والله أعلم**
 `
