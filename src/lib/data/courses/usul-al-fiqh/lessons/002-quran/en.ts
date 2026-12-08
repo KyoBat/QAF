@@ -161,7 +161,7 @@ A man from Iraq asked 'Ā'isha to show him her copy of the Qur'an so that he cou
 <details>
 <summary>📜 Click for the answer</summary>
 
-**Form**: a prohibition ("do not approach"). According to al-Juwaynī (*al-Waraqāt*, p. 15)'s definition, it requests abandonment by way of obligation: the act is **forbidden**. The verse forbids even approaching it.
+**Form**: a prohibition ("do not approach"). According to al-Juwaynī's definition (*al-Waraqāt*, p. 15), it requests abandonment by way of obligation: the act is **forbidden**. The verse forbids even approaching it.
 
 </details>
 

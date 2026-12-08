@@ -13,7 +13,7 @@ Une réponse à une question précise. Mais les savants y ont vu une règle qui 
 
 ## 📖 Usul et Maximes : Quelle Différence ?
 
-Al-Qarāfī ouvre son livre *al-Furūq* par cette distinction. La Loi, dit-il, contient des fondements et des branches, et ses fondements sont de deux sortes :
+Al-Qarāfī ouvre son livre *al-Furūq* (t. 1 p. 2) par cette distinction. La Loi, dit-il, contient des fondements et des branches, et ses fondements sont de deux sortes :
 
 | Sorte | Ce qu'en dit al-Qarāfī |
 |-------|------------------------|
@@ -26,7 +26,7 @@ Al-Qarāfī ouvre son livre *al-Furūq* par cette distinction. La Loi, dit-il, c
 
 ## 🏛️ Les Cinq Grandes Maximes
 
-As-Suyūṭī consacre le premier livre de *al-Ashbāh wa-n-Naẓā'ir* aux cinq maximes *« auxquelles, selon nos compagnons, reviennent toutes les questions du fiqh »*. Il rapporte, d'après le juge Abū Sa'īd al-Harawī, que le juge Ḥusayn ramenait toute l'école d'ash-Shāfi'ī à quatre maximes, et que d'autres y ont ajouté une cinquième : *« les choses valent par leurs intentions »*.
+As-Suyūṭī consacre le premier livre de *al-Ashbāh wa-n-Naẓā'ir* (p. 7) aux cinq maximes *« auxquelles, selon nos compagnons, reviennent toutes les questions du fiqh »*. Il rapporte, d'après le juge Abū Sa'īd al-Harawī, que le juge Ḥusayn ramenait toute l'école d'ash-Shāfi'ī à quatre maximes, et que d'autres y ont ajouté une cinquième : *« les choses valent par leurs intentions »*.
 
 | # | Maxime | En arabe |
 |---|--------|----------|
@@ -40,7 +40,7 @@ As-Suyūṭī consacre le premier livre de *al-Ashbāh wa-n-Naẓā'ir* aux cinq
 
 ## 1️⃣ Les Choses Valent par leurs Intentions
 
-As-Suyūṭī : *« Le fondement de cette maxime est sa parole ﷺ : »*
+As-Suyūṭī (*al-Ashbāh wa-n-Naẓā'ir*, p. 8) : *« Le fondement de cette maxime est sa parole ﷺ : »*
 
 > **« إِنَّمَا الأَعْمَالُ بِالنِّيَّاتِ »**
 >
@@ -60,7 +60,7 @@ Et il cite, parmi ses appuis, ce que le Prophète ﷺ dit à Sa'd ibn Abī Waqq�
 
 ## 2️⃣ La Certitude ne Disparaît pas par le Doute
 
-As-Suyūṭī en donne pour fondement le hadith de la scène (*al-Ashbāh*). Un autre hadith l'applique au nombre des unités de prière :
+As-Suyūṭī en donne pour fondement le hadith de la scène (*al-Ashbāh*, p. 50). Un autre hadith l'applique au nombre des unités de prière :
 
 > **« إِذَا شَكَّ أَحَدُكُمْ فِي صَلاَتِهِ فَلَمْ يَدْرِ كَمْ صَلَّى ثَلاَثًا أَمْ أَرْبَعًا فَلْيَطْرَحِ الشَّكَّ وَلْيَبْنِ عَلَى مَا اسْتَيْقَنَ »**
 >
@@ -70,7 +70,7 @@ As-Suyūṭī en donne pour fondement le hadith de la scène (*al-Ashbāh*). Un 
 
 ### Une maxime qui en découle
 
-As-Suyūṭī : *« De cette maxime relèvent plusieurs autres, dont : "la règle est que demeure ce qui était". Par exemple : celui qui est certain d'avoir ses ablutions et doute de les avoir perdues les a toujours ; celui qui est certain de les avoir perdues et doute de les avoir refaites ne les a pas. »*
+As-Suyūṭī (*al-Ashbāh wa-n-Naẓā'ir*, p. 51) : *« De cette maxime relèvent plusieurs autres, dont : "la règle est que demeure ce qui était". Par exemple : celui qui est certain d'avoir ses ablutions et doute de les avoir perdues les a toujours ; celui qui est certain de les avoir perdues et doute de les avoir refaites ne les a pas. »*
 
 ---
 
@@ -94,7 +94,7 @@ As-Suyūṭī : *« De cette maxime relèvent plusieurs autres, dont : "la règl
 >
 > — **[Al-Bukhari (39)]**
 
-As-Suyūṭī rapporte que, selon les savants, *« toutes les dispenses de la Loi et ses allègements »* découlent de cette maxime. Parmi les causes d'allègement qu'il énumère : **le voyage, la maladie, la contrainte, l'oubli, l'ignorance, la difficulté et l'épreuve générale** (*al-Ashbāh*).
+As-Suyūṭī (*al-Ashbāh wa-n-Naẓā'ir*, p. 77) rapporte que, selon les savants, *« toutes les dispenses de la Loi et ses allègements »* découlent de cette maxime. Parmi les causes d'allègement qu'il énumère : **le voyage, la maladie, la contrainte, l'oubli, l'ignorance, la difficulté et l'épreuve générale** (*al-Ashbāh*).
 
 ---
 
@@ -114,7 +114,7 @@ Le Coran interdit de nuire, jusque dans la famille :
 >
 > — **[Al-Baqarah : 233]**
 
-As-Suyūṭī montre que de nombreux chapitres du fiqh reposent sur cette maxime, comme le droit de rendre une marchandise défectueuse, ou la préemption (*shuf'a*), *« instituée pour écarter le préjudice du partage »* (*al-Ashbāh*).
+As-Suyūṭī (*al-Ashbāh wa-n-Naẓā'ir*, p. 83-84) montre que de nombreux chapitres du fiqh reposent sur cette maxime, comme le droit de rendre une marchandise défectueuse, ou la préemption (*shuf'a*), *« instituée pour écarter le préjudice du partage »* (*al-Ashbāh*).
 
 ### Une maxime qui en découle : la nécessité
 
@@ -122,7 +122,7 @@ As-Suyūṭī montre que de nombreux chapitres du fiqh reposent sur cette maxime
 >
 > *« Les nécessités rendent permis les interdits, à condition qu'elles ne leur soient pas inférieures. »*
 >
-> — as-Suyūṭī, *al-Ashbāh wa-n-Naẓā'ir*
+> — as-Suyūṭī, *al-Ashbāh wa-n-Naẓā'ir*, p. 84
 
 Ses exemples : manger de la bête morte en cas de famine, prononcer une parole de mécréance sous la contrainte. Le Coran dit :
 
@@ -147,7 +147,7 @@ La leçon 8 l'a étudiée : *« Prends ce qui te suffit, à toi et à ton enfant
 <details>
 <summary>📜 Cliquez pour la réponse</summary>
 
-**2️⃣ La certitude ne disparaît pas par le doute** : tu as toujours tes ablutions. C'est l'exemple même d'as-Suyūṭī, fondé sur le hadith de la scène (al-Bukhārī 137).
+**2️⃣ La certitude ne disparaît pas par le doute** : tu as toujours tes ablutions. C'est l'exemple même d'as-Suyūṭī (*al-Ashbāh wa-n-Naẓā'ir*, p. 50), fondé sur le hadith de la scène (al-Bukhārī 137).
 
 </details>
 
@@ -156,7 +156,7 @@ La leçon 8 l'a étudiée : *« Prends ce qui te suffit, à toi et à ton enfant
 <details>
 <summary>📜 Cliquez pour la réponse</summary>
 
-**3️⃣ La difficulté amène la facilité** : le voyage est la première des causes d'allègement qu'énumère as-Suyūṭī.
+**3️⃣ La difficulté amène la facilité** : le voyage est la première des causes d'allègement qu'énumère as-Suyūṭī (*al-Ashbāh wa-n-Naẓā'ir*, p. 76-77).
 
 </details>
 
@@ -165,7 +165,7 @@ La leçon 8 l'a étudiée : *« Prends ce qui te suffit, à toi et à ton enfant
 <details>
 <summary>📜 Cliquez pour la réponse</summary>
 
-**4️⃣ Le préjudice doit être écarté**, par sa maxime dérivée : *« les nécessités rendent permis les interdits »*. C'est l'exemple d'as-Suyūṭī, et le Coran le dit : ﴿ Il n'y a pas de péché sur celui qui est contraint sans toutefois abuser ni transgresser ﴾ [Al-Baqarah : 173].
+**4️⃣ Le préjudice doit être écarté**, par sa maxime dérivée : *« les nécessités rendent permis les interdits »*. C'est l'exemple d'as-Suyūṭī (*al-Ashbāh wa-n-Naẓā'ir*, p. 84), et le Coran le dit : ﴿ Il n'y a pas de péché sur celui qui est contraint sans toutefois abuser ni transgresser ﴾ [Al-Baqarah : 173].
 
 </details>
 
@@ -204,8 +204,10 @@ Un homme inquiet pendant sa prière, une femme qui ne sait pas combien prendre p
 |---------|--------|
 | **Sahih Al-Bukhari** — n° 1, 39, 56, 137 et 5364 | Imam Al-Bukhari |
 | **Sahih Muslim** — n° 361, 571 et 1907 | Imam Muslim |
-| **Al-Ashbāh wa-n-Naẓā'ir** | as-Suyūṭī |
-| **Al-Furūq** | al-Qarāfī |
+| **Al-Ashbāh wa-n-Naẓā'ir** (éd. Dār al-Kutub al-'Ilmiyya) — p. 7-8, 50-51, 76-77 et 83-84 | as-Suyūṭī |
+| **Al-Furūq** (éd. 'Ālam al-Kutub) — t. 1 p. 2 | al-Qarāfī |
+
+> 💡 **D'où viennent ces paroles ?** Les paroles de savants de cette leçon ont été lues dans les ouvrages ci-dessus, aux tomes et pages indiqués. Pour aller plus loin, étudie ces sources auprès d'un maître : rapproche-toi des savants et des enseignants de confiance de ta ville, et pose-leur tes questions. ﴿ Demandez donc aux gens du rappel si vous ne savez pas ﴾ [An-Nahl : 43]
 
 ---
 

@@ -13,20 +13,20 @@ export const contentFr = `# ⚖️ Les Statuts Légaux (Al-Aḥkām) — Obligat
 
 ## 📖 Les Deux Sortes de Statuts
 
-Ibn Qudāma distingue deux sortes de statuts (*Rawḍat an-Nāẓir*) :
+Ibn Qudāma distingue deux sortes de statuts (*Rawḍat an-Nāẓir*, t. 1 p. 175-177) :
 
 | Sorte | Ce qu'elle dit | Exemple d'Ibn Qudāma |
 |-------|----------------|----------------------|
 | 📋 **Le statut d'obligation (*taklīfī*)** | Ce qui est demandé, défendu ou laissé au choix | La peine est obligatoire contre le fornicateur |
 | 🔗 **Le statut déclaratif (*waḍ'ī*)** | Ce que la Loi a établi comme cause d'un statut | La fornication est rendue cause de la peine |
 
-Ibn Qudāma explique : *« Comme il était difficile aux gens de connaître le discours du Législateur en toute situation, Il le leur a rendu visible par des choses perceptibles, qu'Il a établies comme entraînant leurs statuts. »* Et il ajoute : *« Allah a, pour le fornicateur, deux statuts : rendre la peine obligatoire contre lui, et faire de la fornication ce qui l'entraîne. »*
+Ibn Qudāma (*Rawḍat an-Nāẓir*, t. 1 p. 175-176) explique : *« Comme il était difficile aux gens de connaître le discours du Législateur en toute situation, Il le leur a rendu visible par des choses perceptibles, qu'Il a établies comme entraînant leurs statuts. »* Et il ajoute : *« Allah a, pour le fornicateur, deux statuts : rendre la peine obligatoire contre lui, et faire de la fornication ce qui l'entraîne. »*
 
 ---
 
 ## 📊 Les Statuts d'Obligation
 
-Al-Juwaynī en donne les définitions (*al-Waraqāt*) :
+Al-Juwaynī en donne les définitions (*al-Waraqāt*, p. 8) :
 
 | Statut | Définition d'al-Juwaynī |
 |--------|-------------------------|
@@ -42,11 +42,11 @@ Al-Juwaynī en donne les définitions (*al-Waraqāt*) :
 
 ### Définitions d'Ibn Qudāma
 
-Ibn Qudāma rapporte trois définitions (*Rawḍat an-Nāẓir*) : *« ce dont l'abandon est menacé de châtiment »* ; *« ce dont celui qui le délaisse est puni »* ; *« ce dont celui qui le délaisse est blâmé par la Loi »*.
+Ibn Qudāma rapporte trois définitions (*Rawḍat an-Nāẓir*, t. 1 p. 101-102) : *« ce dont l'abandon est menacé de châtiment »* ; *« ce dont celui qui le délaisse est puni »* ; *« ce dont celui qui le délaisse est blâmé par la Loi »*.
 
 ### Fard et wājib : la même chose ?
 
-| Avis | Ce qu'en dit Ibn Qudāma |
+| Avis | Ce qu'en dit Ibn Qudāma (*Rawḍat an-Nāẓir*, t. 1 p. 102-103) |
 |------|--------------------------|
 | 🟰 **Synonymes** | *« Le fard est le wājib, selon l'une des deux versions [rapportées d'Aḥmad], car leurs définitions sont identiques ; c'est l'avis d'ash-Shāfi'ī »* |
 | 🔺 **Le fard est plus fort** | Selon l'autre version : *« le fard est plus appuyé »* ; on a dit que c'est *« ce dont l'obligation est certaine, comme dans l'école d'Abū Ḥanīfa »*, ou *« ce qu'on ne tolère pas de laisser, ni volontairement ni par oubli, comme les piliers de la prière »* |
@@ -61,7 +61,7 @@ Ibn Qudāma rapporte trois définitions (*Rawḍat an-Nāẓir*) : *« ce dont l
 >
 > *« Sa définition dans la Loi : ce qui est ordonné, sans que son abandon, en tant que tel, entraîne de blâme, sans qu'il faille le remplacer par autre chose. Et l'on a dit : ce dont l'accomplissement est récompensé, sans châtiment pour l'abandon. »*
 >
-> — Ibn Qudāma, *Rawḍat an-Nāẓir*
+> — Ibn Qudāma, *Rawḍat an-Nāẓir*, t. 1 p. 124-125
 
 ### Le siwāk : un ordre retenu par miséricorde
 
@@ -71,7 +71,7 @@ Ibn Qudāma rapporte trois définitions (*Rawḍat an-Nāẓir*) : *« ce dont l
 >
 > — **[Al-Bukhari (887) et Muslim (252)]**
 
-Ibn Qudāma cite ce hadith dans sa discussion du recommandé : le Prophète ﷺ encourage le siwāk, mais ne l'a pas imposé. Le recommandé est demandé, sans être exigé.
+Ibn Qudāma (*Rawḍat an-Nāẓir*, t. 1 p. 125) cite ce hadith dans sa discussion du recommandé : le Prophète ﷺ encourage le siwāk, mais ne l'a pas imposé. Le recommandé est demandé, sans être exigé.
 
 ---
 
@@ -91,7 +91,7 @@ Le permis n'apporte, en lui-même, ni récompense ni péché. Mais l'intention p
 
 ### Définition d'Ibn Qudāma
 
-Ibn Qudāma : *« C'est ce dont l'abandon vaut mieux que l'accomplissement. »* Il précise que le mot est parfois employé pour l'interdit, et parfois pour *« ce qui a fait l'objet d'une interdiction de délicatesse (tanzīh), dont l'accomplissement n'entraîne pas de châtiment »* (*Rawḍat an-Nāẓir*).
+Ibn Qudāma : *« C'est ce dont l'abandon vaut mieux que l'accomplissement. »* Il précise que le mot est parfois employé pour l'interdit, et parfois pour *« ce qui a fait l'objet d'une interdiction de délicatesse (tanzīh), dont l'accomplissement n'entraîne pas de châtiment »* (*Rawḍat an-Nāẓir*, t. 1 p. 137).
 
 ### Exemple : marcher avec une seule sandale
 
@@ -101,19 +101,19 @@ Ibn Qudāma : *« C'est ce dont l'abandon vaut mieux que l'accomplissement. »* 
 >
 > — **[Al-Bukhari (5856) et Muslim (2097)]**
 
-An-Nawawī en tire : *« Il est déconseillé de marcher avec une seule sandale, un seul chausson ou une seule chaussure, sans excuse ; sa preuve, ce sont ces hadiths »* (*Sharḥ Ṣaḥīḥ Muslim*).
+An-Nawawī en tire : *« Il est déconseillé de marcher avec une seule sandale, un seul chausson ou une seule chaussure, sans excuse ; sa preuve, ce sont ces hadiths »* (*Sharḥ Ṣaḥīḥ Muslim*, t. 14 p. 75).
 
 ---
 
 ## ❌ L'Interdit (Al-Maḥẓūr)
 
-Al-Juwaynī : *« Ce dont l'abandon est récompensé et l'accomplissement puni. »* Il précise, au chapitre de l'interdiction, que celle-ci *« indique la corruption de ce qui est interdit »* (*al-Waraqāt*).
+Al-Juwaynī : *« Ce dont l'abandon est récompensé et l'accomplissement puni. »* Il précise, au chapitre de l'interdiction, que celle-ci *« indique la corruption de ce qui est interdit »* (*al-Waraqāt*, p. 8 et 15).
 
 ---
 
 ## ✔️ Valide et Nul
 
-Al-Juwaynī ajoute deux statuts aux cinq précédents (*al-Waraqāt*) :
+Al-Juwaynī ajoute deux statuts aux cinq précédents (*al-Waraqāt*, p. 8) :
 
 | Statut | Définition |
 |--------|------------|
@@ -156,7 +156,7 @@ Al-Juwaynī ajoute deux statuts aux cinq précédents (*al-Waraqāt*) :
 <details>
 <summary>📜 Cliquez pour la réponse</summary>
 
-**Déconseillé**, selon an-Nawawī, d'après les hadiths qui l'interdisent (al-Bukhārī 5856 ; Muslim 2097).
+**Déconseillé**, selon an-Nawawī (*Sharḥ Ṣaḥīḥ Muslim*, t. 14 p. 75), d'après les hadiths qui l'interdisent (al-Bukhārī 5856 ; Muslim 2097).
 
 </details>
 
@@ -170,7 +170,7 @@ Le Najdi a juré de ne rien ajouter ni retrancher, et le Prophète ﷺ a dit : *
 
 ## 📚 Résumé
 
-| Statut | Définition (al-Juwaynī) |
+| Statut | Définition (al-Juwaynī, *al-Waraqāt*, p. 8) |
 |--------|-------------------------|
 | ✅ Wājib | Récompensé si accompli, puni si délaissé |
 | 💚 Mandūb | Récompensé si accompli, non puni si délaissé |
@@ -187,9 +187,11 @@ Le Najdi a juré de ne rien ajouter ni retrancher, et le Prophète ﷺ a dit : *
 |---------|--------|
 | **Sahih Al-Bukhari** — n° 46, 887 et 5856 | Imam Al-Bukhari |
 | **Sahih Muslim** — n° 11, 252, 1006 et 2097 | Imam Muslim |
-| **Al-Waraqāt** | Imām al-Ḥaramayn al-Juwaynī |
-| **Rawḍat an-Nāẓir** | Ibn Qudāma |
-| **Sharḥ Ṣaḥīḥ Muslim** | an-Nawawī |
+| **Al-Waraqāt** (éd. 'Abd al-Laṭīf al-'Abd) — p. 8 et 15 | Imām al-Ḥaramayn al-Juwaynī |
+| **Rawḍat an-Nāẓir** (éd. Mu'assasat ar-Rayyān) — t. 1 p. 101-137 et 175-177 | Ibn Qudāma |
+| **Sharḥ Ṣaḥīḥ Muslim** (éd. Dār Iḥyā' at-Turāth al-'Arabī) — t. 14 p. 75 | an-Nawawī |
+
+> 💡 **D'où viennent ces paroles ?** Les paroles de savants de cette leçon ont été lues dans les ouvrages ci-dessus, aux tomes et pages indiqués. Pour aller plus loin, étudie ces sources auprès d'un maître : rapproche-toi des savants et des enseignants de confiance de ta ville, et pose-leur tes questions. ﴿ Demandez donc aux gens du rappel si vous ne savez pas ﴾ [An-Nahl : 43]
 
 ---
 

@@ -7,7 +7,7 @@ export const contentEn = `# ⚖️ Istiḥsān — When the General Rule Admits 
 
 > Medina. The Messenger of Allah ﷺ forbade exchanging dates still on the palm for picked, dried dates. Then he makes an exception: the *'ariyya*, whose crop may be sold for dried dates, by estimation, *"so that its people may eat it fresh"*. Zayd ibn Thābit specifies: he allowed it *"and did not allow it for anything else"* (al-Bukhārī 2184, 2191; Muslim 1540).
 
-A general rule, a narrow exception, a reason of mercy. Ash-Shāṭibī cites the *'ariyya* precisely among the proofs of what jurists call *istiḥsān* (*al-Muwāfaqāt*).
+A general rule, a narrow exception, a reason of mercy. Ash-Shāṭibī cites the *'ariyya* precisely among the proofs of what jurists call *istiḥsān* (*al-Muwāfaqāt*, vol. 5 p. 194).
 
 ---
 
@@ -19,19 +19,19 @@ A general rule, a narrow exception, a reason of mercy. Ash-Shāṭibī cites the
 >
 > *"Istiḥsān, in the school of Mālik, is adopting a particular interest against a general proof."*
 >
-> — ash-Shāṭibī, *al-Muwāfaqāt*
+> — ash-Shāṭibī, *al-Muwāfaqāt*, vol. 5 p. 193-194
 
-Ash-Shāṭibī immediately adds: *"The one who practises istiḥsān does not go back to his mere taste or desire; he goes back to what he knows of the Lawgiver's intention, as a whole, in similar cases."*
+Ash-Shāṭibī (*al-Muwāfaqāt*, vol. 5 p. 194) immediately adds: *"The one who practises istiḥsān does not go back to his mere taste or desire; he goes back to what he knows of the Lawgiver's intention, as a whole, in similar cases."*
 
 ### According to Ibn al-'Arabī
 
-Ash-Shāṭibī reports that Judge Abū Bakr Ibn al-'Arabī defined it as *"preferring to leave what a proof requires, by way of exception and concession, because something else opposes it in part of what it requires"* (*al-Muwāfaqāt*).
+Ash-Shāṭibī (*al-Muwāfaqāt*, vol. 5 p. 195-196) reports that Judge Abū Bakr Ibn al-'Arabī defined it as *"preferring to leave what a proof requires, by way of exception and concession, because something else opposes it in part of what it requires"* (*al-Muwāfaqāt*).
 
 ---
 
 ## ⚖️ Who Accepts It?
 
-Ash-Shāṭibī writes in *al-I'tiṣām*:
+Ash-Shāṭibī writes in *al-I'tiṣām* (vol. 2 p. 637):
 
 | Imam | Position reported by ash-Shāṭibī |
 |------|----------------------------------|
@@ -39,19 +39,19 @@ Ash-Shāṭibī writes in *al-I'tiṣām*:
 | 🟢 **Abū Ḥanīfa** | He takes it into account in rulings |
 | 🔴 **Ash-Shāfi'ī** | *"He rejects it strongly"* |
 
-He then reports from Ibn al-'Arabī that, for Mālik and Abū Ḥanīfa, istiḥsān comes down to **"acting on the stronger of two proofs"**: *"Mālik deems it good to restrict a general rule by interest, and Abū Ḥanīfa by the word of a single Companion that goes against analogy."*
+He then reports from Ibn al-'Arabī (*al-I'tiṣām*, vol. 2 p. 637) that, for Mālik and Abū Ḥanīfa, istiḥsān comes down to **"acting on the stronger of two proofs"**: *"Mālik deems it good to restrict a general rule by interest, and Abū Ḥanīfa by the word of a single Companion that goes against analogy."*
 
 ---
 
 ## 🔴 Ash-Shāfi'ī's Critique
 
-In *ar-Risāla*, ash-Shāfi'ī explains that one does not ask a jurist who does not know prices to value a slave: without a model to compare with, he would speak at random. He concludes:
+In *ar-Risāla* (p. 507), ash-Shāfi'ī explains that one does not ask a jurist who does not know prices to value a slave: without a model to compare with, he would speak at random. He concludes:
 
 > **« كان حلال الله وحرامه أولى أن لا يقال فيهما بالتعسف والاستحسان، وإنما الاستحسان تلذذ »**
 >
 > *"The lawful and the unlawful of Allah deserve all the more not to be spoken of at random and by istiḥsān. Istiḥsān is nothing but indulging oneself."*
 >
-> — ash-Shāfi'ī, *ar-Risāla* (§ 1463-1464)
+> — ash-Shāfi'ī, *ar-Risāla* (§ 1463-1464, p. 507)
 
 And he adds: *"The scholar must speak only by way of knowledge, and the way of knowledge is the binding report, and analogy based on indications."* (§ 1466)
 
@@ -59,7 +59,7 @@ And he adds: *"The scholar must speak only by way of knowledge, and the way of k
 
 ## 🔍 What Istiḥsān Is Not
 
-Ash-Shāṭibī asks the question in *al-I'tiṣām*: when something is said to be "deemed good", who deems it good?
+Ash-Shāṭibī asks the question in *al-I'tiṣām* (vol. 2 p. 635): when something is said to be "deemed good", who deems it good?
 
 | If it is… | Then, according to ash-Shāṭibī |
 |-----------|--------------------------------|
@@ -73,7 +73,7 @@ Ash-Shāṭibī asks the question in *al-I'tiṣām*: when something is said to 
 
 ## 📊 The Kinds of Istiḥsān According to Ibn al-'Arabī
 
-Ash-Shāṭibī reports that Ibn al-'Arabī distinguished several (*al-Muwāfaqāt*):
+Ash-Shāṭibī reports that Ibn al-'Arabī distinguished several (*al-Muwāfaqāt*, vol. 5 p. 195-196):
 
 | Kind | Example given |
 |------|---------------|
@@ -86,7 +86,7 @@ Ash-Shāṭibī reports that Ibn al-'Arabī distinguished several (*al-Muwāfaq�
 
 ## 📜 Exceptions the Law Makes Itself
 
-Ash-Shāṭibī shows that the Law contains such exceptions, and that it is on them that Mālik and his companions built the rule (*al-Muwāfaqāt*):
+Ash-Shāṭibī shows that the Law contains such exceptions, and that it is on them that Mālik and his companions built the rule (*al-Muwāfaqāt*, vol. 5 p. 194-195):
 
 | Exception | What ash-Shāṭibī says |
 |-----------|-----------------------|
@@ -103,7 +103,7 @@ Ash-Shāṭibī shows that the Law contains such exceptions, and that it is on t
 <details>
 <summary>📜 Click for the answer</summary>
 
-**An exception based on a text**: the Prophet ﷺ allowed it himself (al-Bukhārī 2191). Ash-Shāṭibī cites it among the proofs on which the rule of istiḥsān rests.
+**An exception based on a text**: the Prophet ﷺ allowed it himself (al-Bukhārī 2191). Ash-Shāṭibī (*al-Muwāfaqāt*, vol. 5 p. 194) cites it among the proofs on which the rule of istiḥsān rests.
 
 </details>
 
@@ -114,7 +114,7 @@ Someone lends a hundred dirhams, to be repaid to him in a month.
 <details>
 <summary>📜 Click for the answer</summary>
 
-**An exception the Law makes itself.** Ash-Shāṭibī: *"It is riba in principle, since it is a dirham for a dirham deferred; but it was permitted for the ease and relief it brings to those in need"* (*al-Muwāfaqāt*).
+**An exception the Law makes itself.** Ash-Shāṭibī (*al-Muwāfaqāt*, vol. 5 p. 194): *"It is riba in principle, since it is a dirham for a dirham deferred; but it was permitted for the ease and relief it brings to those in need"* (*al-Muwāfaqāt*).
 
 </details>
 
@@ -125,7 +125,7 @@ Someone adds an act of worship because he finds it beautiful, without any proof.
 <details>
 <summary>📜 Click for the answer</summary>
 
-**This is not the jurists' istiḥsān.** Ash-Shāṭibī: when reason deems something good without proof, *"that is the innovation that is deemed good"* (*al-I'tiṣām*). And ash-Shāfi'ī: *"Istiḥsān is nothing but indulging oneself"* (*ar-Risāla*).
+**This is not the jurists' istiḥsān.** Ash-Shāṭibī: when reason deems something good without proof, *"that is the innovation that is deemed good"* (*al-I'tiṣām*, vol. 2 p. 635). And ash-Shāfi'ī: *"Istiḥsān is nothing but indulging oneself"* (*ar-Risāla*, p. 507).
 
 </details>
 
@@ -141,10 +141,10 @@ The real question is what a jurist may do on his own, when no text speaks. Ash-S
 
 | Concept | Explanation |
 |---------|-------------|
-| 🎯 Maliki definition | Adopting a particular interest against a general proof (ash-Shāṭibī) |
+| 🎯 Maliki definition | Adopting a particular interest against a general proof (ash-Shāṭibī, *al-Muwāfaqāt*, vol. 5 p. 193-194) |
 | ⚖️ Positions | Accepted by Mālik and Abū Ḥanīfa, rejected by ash-Shāfi'ī |
-| 🔴 Critique | *"Istiḥsān is nothing but indulging oneself"* (ash-Shāfi'ī) |
-| 🔍 Limit | Without proof, it is innovation deemed good (ash-Shāṭibī) |
+| 🔴 Critique | *"Istiḥsān is nothing but indulging oneself"* (ash-Shāfi'ī, *ar-Risāla*, p. 507) |
+| 🔍 Limit | Without proof, it is innovation deemed good (ash-Shāṭibī, *al-I'tiṣām*, vol. 2 p. 635) |
 | 📜 Basis | The exceptions the Law makes itself: loan, *'ariyya*, dispensations |
 
 ---
@@ -155,9 +155,11 @@ The real question is what a jurist may do on his own, when no text speaks. Ash-S
 |------|--------|
 | **Sahih Al-Bukhari** — no. 2184 and 2191 | Imam Al-Bukhari |
 | **Sahih Muslim** — no. 1540 | Imam Muslim |
-| **Ar-Risāla** | ash-Shāfi'ī |
-| **Al-Muwāfaqāt** | ash-Shāṭibī |
-| **Al-I'tiṣām** | ash-Shāṭibī |
+| **Ar-Risāla** (Aḥmad Shākir ed., al-Ḥalabī) — p. 507 | ash-Shāfi'ī |
+| **Al-Muwāfaqāt** (Mashhūr Āl Salmān ed., Dār Ibn 'Affān) — vol. 5 p. 193-196 | ash-Shāṭibī |
+| **Al-I'tiṣām** (al-Hilālī ed., Dār Ibn 'Affān) — vol. 2 p. 635-637 | ash-Shāṭibī |
+
+> 💡 **Where do these words come from?** The scholars' words in this lesson were read in the books above, at the volumes and pages given. To go further, study these sources with a teacher: draw close to the scholars and trusted teachers of your town, and put your questions to them. ﴿ So ask the people of the message if you do not know ﴾ [An-Nahl : 43]
 
 ---
 

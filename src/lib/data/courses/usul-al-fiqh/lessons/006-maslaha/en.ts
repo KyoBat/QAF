@@ -15,7 +15,7 @@ No text commanded that the Qur'an be collected into a book. No text forbade it. 
 
 ### According to ash-Shāṭibī
 
-In *al-I'tiṣām*, ash-Shāṭibī divides the reasons (*ma'nā munāsib*) to which a ruling is attached into three:
+In *al-I'tiṣām* (vol. 2 p. 609-610), ash-Shāṭibī divides the reasons (*ma'nā munāsib*) to which a ruling is attached into three:
 
 | Category | What ash-Shāṭibī says | His example |
 |----------|-----------------------|-------------|
@@ -23,7 +23,7 @@ In *al-I'tiṣām*, ash-Shāṭibī divides the reasons (*ma'nā munāsib*) to w
 | ❌ **What the Law has rejected** | *"There is no way to accept it"* | See the example of the king below |
 | 🔄 **What no specific text recognises or rejects** | Accepted if it accords with the way the Law acts, that is, if the Law has taken reasons of this kind into account in general | *"This is what is called unrestricted interests (al-maṣāliḥ al-mursala)"* |
 
-Ash-Shāṭibī sums up: unrestricted interests come down to *"taking into account an appropriate reason that no specific foundation attests"*.
+Ash-Shāṭibī (*al-I'tiṣām*, vol. 2 p. 607) sums up: unrestricted interests come down to *"taking into account an appropriate reason that no specific foundation attests"*.
 
 ### Retaliation: a recognised interest
 
@@ -37,15 +37,15 @@ Ash-Shāṭibī sums up: unrestricted interests come down to *"taking into accou
 
 ## ❌ A Rejected Interest: the King and the Kaffāra
 
-Ash-Shāṭibī relates, from al-Ghazālī, the story of a great scholar who entered upon a king, who asked him about marital relations during a day of Ramadan. The scholar said to him: *"You must fast two consecutive months."* Some jurists then asked him why he had not begun with freeing a slave, since the king owned countless slaves. He replied: *"Had I told him to free a slave, he would have made light of it and freed slaves again and again; it would not have restrained him."*
+Ash-Shāṭibī (*al-I'tiṣām*, vol. 2 p. 609-610) relates, from al-Ghazālī, the story of a great scholar who entered upon a king, who asked him about marital relations during a day of Ramadan. The scholar said to him: *"You must fast two consecutive months."* Some jurists then asked him why he had not begun with freeing a slave, since the king owned countless slaves. He replied: *"Had I told him to free a slave, he would have made light of it and freed slaves again and again; it would not have restrained him."*
 
-The reasoning seems clever: the kaffāra aims to deter, and fasting deters a king better. But ash-Shāṭibī rules:
+The reasoning seems clever: the kaffāra aims to deter, and fasting deters a king better. But ash-Shāṭibī (*al-I'tiṣām*, vol. 2 p. 610) rules:
 
 > **« وهذه الفتيا باطلة، لأن العلماء بين قائلين : قائل بالتخيير، وقائل بالترتيب فيقدم العتق على الصيام، فتقديم الصيام بالنسبة إلى الغني لا قائل به »**
 >
 > *"This fatwa is void: the scholars say either that there is a choice, or that there is an order in which freeing a slave comes before fasting. Putting fasting first for a rich man is something no one has said."*
 >
-> — ash-Shāṭibī, *al-I'tiṣām*
+> — ash-Shāṭibī, *al-I'tiṣām*, vol. 2 p. 610
 
 > ⚠️ An interest that goes against what the Law has fixed is not a legal interest, however clever it may seem.
 
@@ -53,7 +53,7 @@ The reasoning seems clever: the kaffāra aims to deter, and fasting deters a kin
 
 ## ⚖️ The Scholars and Unrestricted Interest
 
-Ash-Shāṭibī recalls that the question *"is not agreed upon: the people of Usul differed on it with four views"* (*al-I'tiṣām*). The first three are those reported by Imām al-Juwaynī; ash-Shāṭibī adds al-Ghazālī's:
+Ash-Shāṭibī recalls that the question *"is not agreed upon: the people of Usul differed on it with four views"* (*al-I'tiṣām*, vol. 2 p. 607-608). The first three are those reported by Imām al-Juwaynī; ash-Shāṭibī adds al-Ghazālī's:
 
 | Position | What ash-Shāṭibī says |
 |----------|-----------------------|
@@ -64,7 +64,7 @@ Ash-Shāṭibī recalls that the question *"is not agreed upon: the people of Us
 
 ### The conditions ash-Shāṭibī draws from it
 
-After his ten examples, ash-Shāṭibī draws out what they have in common (*al-I'tiṣām*):
+After his ten examples, ash-Shāṭibī draws out what they have in common (*al-I'tiṣām*, vol. 2 p. 627-628):
 
 | Condition | Ash-Shāṭibī's text |
 |-----------|--------------------|
@@ -75,9 +75,9 @@ After his ten examples, ash-Shāṭibī draws out what they have in common (*al-
 
 ## 🏛️ The Three Levels of Interests
 
-In *al-Muwāfaqāt*, ash-Shāṭibī explains that the obligations of the Law aim to preserve its purposes in creation, and that these purposes are of three levels:
+In *al-Muwāfaqāt* (vol. 2 p. 17), ash-Shāṭibī explains that the obligations of the Law aim to preserve its purposes in creation, and that these purposes are of three levels:
 
-| Level | Ash-Shāṭibī's definition (*al-Muwāfaqāt*) | Examples he gives |
+| Level | Ash-Shāṭibī's definition (*al-Muwāfaqāt*, vol. 2 p. 17-22) | Examples he gives |
 |-------|-------------------------------------------|-------------------|
 | 🔴 **Necessities** (*ḍarūriyyāt*) | *"Indispensable for the interests of religion and of this world to be upheld: if they are lost, this world does not run straight, but towards corruption, turmoil and loss of life"* | Faith, prayer, zakah, fasting, pilgrimage; eating and drinking |
 | 🟡 **Needs** (*ḥājiyyāt*) | *"They are needed to widen and to remove the narrowness that mostly leads to hardship and difficulty"* | Concessions for the sick and the traveller; salam |
@@ -89,7 +89,7 @@ In *al-Muwāfaqāt*, ash-Shāṭibī explains that the obligations of the Law ai
 >
 > *"The necessities are five in all: the preservation of religion, life, lineage, wealth and reason."*
 >
-> — ash-Shāṭibī, *al-Muwāfaqāt*
+> — ash-Shāṭibī, *al-Muwāfaqāt*, vol. 2 p. 20
 
 | Necessity | What preserves it, according to ash-Shāṭibī |
 |-----------|---------------------------------------------|
@@ -103,7 +103,7 @@ In *al-Muwāfaqāt*, ash-Shāṭibī explains that the obligations of the Law ai
 
 ## 📜 Two Examples Given by ash-Shāṭibī
 
-Ash-Shāṭibī illustrates unrestricted interests with ten examples (*al-I'tiṣām*). The first two:
+Ash-Shāṭibī illustrates unrestricted interests with ten examples (*al-I'tiṣām*, vol. 2 p. 612-613). The first two:
 
 | Example | What he says about it |
 |---------|-----------------------|
@@ -128,7 +128,7 @@ Ash-Shāṭibī illustrates unrestricted interests with ten examples (*al-I'ti�
 <details>
 <summary>📜 Click for the answer</summary>
 
-**A rejected interest**: it contradicts what the scholars established for the kaffāra. Ash-Shāṭibī judges the fatwa *"void"*.
+**A rejected interest**: it contradicts what the scholars established for the kaffāra. Ash-Shāṭibī (*al-I'tiṣām*, vol. 2 p. 610) judges the fatwa *"void"*.
 
 </details>
 
@@ -137,7 +137,7 @@ Ash-Shāṭibī illustrates unrestricted interests with ten examples (*al-I'ti�
 <details>
 <summary>📜 Click for the answer</summary>
 
-**An unrestricted interest**: no text commanded or forbade it, and it preserves the religion. It is the first of ash-Shāṭibī's ten examples.
+**An unrestricted interest**: no text commanded or forbade it, and it preserves the religion. It is the first of ash-Shāṭibī's ten examples (*al-I'tiṣām*, vol. 2 p. 612).
 
 </details>
 
@@ -145,7 +145,7 @@ Ash-Shāṭibī illustrates unrestricted interests with ten examples (*al-I'ti�
 
 ## 💭 Reflection
 
-Zayd first asked the question that protects the religion: *"How can you do something the Messenger of Allah ﷺ did not do?"* He only accepted once he was convinced that it was good. Ash-Shāṭibī devotes this very chapter to distinguishing unrestricted interests from innovations (*al-I'tiṣām*): the unrestricted interest serves a purpose the Law already pursues, and it has no place in acts of worship.
+Zayd first asked the question that protects the religion: *"How can you do something the Messenger of Allah ﷺ did not do?"* He only accepted once he was convinced that it was good. Ash-Shāṭibī (*al-I'tiṣām*, vol. 2 p. 607-628) devotes this very chapter to distinguishing unrestricted interests from innovations (*al-I'tiṣām*): the unrestricted interest serves a purpose the Law already pursues, and it has no place in acts of worship.
 
 ---
 
@@ -153,10 +153,10 @@ Zayd first asked the question that protects the religion: *"How can you do somet
 
 | Concept | Explanation |
 |---------|-------------|
-| 🎯 Definition | An appropriate reason that no specific foundation attests, but of the kind the Law takes into account (ash-Shāṭibī) |
+| 🎯 Definition | An appropriate reason that no specific foundation attests, but of the kind the Law takes into account (ash-Shāṭibī, *al-I'tiṣām*, vol. 2 p. 607) |
 | 📊 Three categories | Recognised, rejected, unrestricted |
 | ⚖️ Disagreement | Rejection, acceptance by Mālik, conditional acceptance by ash-Shāfi'ī, al-Ghazālī's distinction |
-| 🏛️ Levels | Necessity, need, refinement (*al-Muwāfaqāt*) |
+| 🏛️ Levels | Necessity, need, refinement (*al-Muwāfaqāt*, vol. 2 p. 17-22) |
 | 🔐 Five necessities | Religion, life, lineage, wealth, reason |
 | 📖 Example | The collection of the Qur'an by Abū Bakr |
 
@@ -167,8 +167,10 @@ Zayd first asked the question that protects the religion: *"How can you do somet
 | Work | Author |
 |------|--------|
 | **Sahih Al-Bukhari** — no. 4986 and 4987 | Imam Al-Bukhari |
-| **Al-I'tiṣām** | ash-Shāṭibī |
-| **Al-Muwāfaqāt** | ash-Shāṭibī |
+| **Al-I'tiṣām** (al-Hilālī ed., Dār Ibn 'Affān) — vol. 2 p. 607-613 and 627-628 | ash-Shāṭibī |
+| **Al-Muwāfaqāt** (Mashhūr Āl Salmān ed., Dār Ibn 'Affān) — vol. 2 p. 17-22 | ash-Shāṭibī |
+
+> 💡 **Where do these words come from?** The scholars' words in this lesson were read in the books above, at the volumes and pages given. To go further, study these sources with a teacher: draw close to the scholars and trusted teachers of your town, and put your questions to them. ﴿ So ask the people of the message if you do not know ﴾ [An-Nahl : 43]
 
 ---
 

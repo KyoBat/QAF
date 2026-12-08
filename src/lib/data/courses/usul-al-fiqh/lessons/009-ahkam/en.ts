@@ -13,20 +13,20 @@ export const contentEn = `# ⚖️ Legal Rulings (Al-Aḥkām) — Obligatory, R
 
 ## 📖 The Two Kinds of Rulings
 
-Ibn Qudāma distinguishes two kinds of rulings (*Rawḍat an-Nāẓir*):
+Ibn Qudāma distinguishes two kinds of rulings (*Rawḍat an-Nāẓir*, vol. 1 p. 175-177):
 
 | Kind | What it says | Ibn Qudāma's example |
 |------|--------------|----------------------|
 | 📋 **The obligation-ruling (*taklīfī*)** | What is requested, forbidden or left to choice | The penalty is obligatory on the fornicator |
 | 🔗 **The declaratory ruling (*waḍ'ī*)** | What the Law has established as the cause of a ruling | Fornication is made the cause of the penalty |
 
-Ibn Qudāma explains: *"Since it was difficult for people to know the Lawgiver's address in every situation, He made it visible to them through perceptible things, which He established as entailing their rulings."* And he adds: *"Allah has, for the fornicator, two rulings: making the penalty obligatory on him, and making fornication what entails it."*
+Ibn Qudāma (*Rawḍat an-Nāẓir*, vol. 1 p. 175-176) explains: *"Since it was difficult for people to know the Lawgiver's address in every situation, He made it visible to them through perceptible things, which He established as entailing their rulings."* And he adds: *"Allah has, for the fornicator, two rulings: making the penalty obligatory on him, and making fornication what entails it."*
 
 ---
 
 ## 📊 The Obligation-Rulings
 
-Al-Juwaynī gives their definitions (*al-Waraqāt*):
+Al-Juwaynī gives their definitions (*al-Waraqāt*, p. 8):
 
 | Ruling | Al-Juwaynī's definition |
 |--------|-------------------------|
@@ -42,11 +42,11 @@ Al-Juwaynī gives their definitions (*al-Waraqāt*):
 
 ### Ibn Qudāma's definitions
 
-Ibn Qudāma reports three definitions (*Rawḍat an-Nāẓir*): *"that whose omission is threatened with punishment"*; *"that whose neglecter is punished"*; *"that whose neglecter is blamed by the Law"*.
+Ibn Qudāma reports three definitions (*Rawḍat an-Nāẓir*, vol. 1 p. 101-102): *"that whose omission is threatened with punishment"*; *"that whose neglecter is punished"*; *"that whose neglecter is blamed by the Law"*.
 
 ### Farḍ and wājib: the same thing?
 
-| View | What Ibn Qudāma says |
+| View | What Ibn Qudāma (*Rawḍat an-Nāẓir*, vol. 1 p. 102-103) says |
 |------|----------------------|
 | 🟰 **Synonyms** | *"The farḍ is the wājib, according to one of the two reports [from Aḥmad], since their definitions are the same; this is the view of ash-Shāfi'ī"* |
 | 🔺 **The farḍ is stronger** | According to the other report: *"the farḍ is more emphatic"*; it has been said to be *"that whose obligation is certain, as in the school of Abū Ḥanīfa"*, or *"that whose omission is not tolerated, neither deliberately nor through forgetfulness, such as the pillars of prayer"* |
@@ -61,7 +61,7 @@ Ibn Qudāma reports three definitions (*Rawḍat an-Nāẓir*): *"that whose omi
 >
 > *"Its definition in the Law: what is commanded, without its omission, as such, incurring blame, and without needing to be replaced by something else. And it has been said: that whose performance is rewarded, with no punishment for its omission."*
 >
-> — Ibn Qudāma, *Rawḍat an-Nāẓir*
+> — Ibn Qudāma, *Rawḍat an-Nāẓir*, vol. 1 p. 124-125
 
 ### The siwāk: a command withheld out of mercy
 
@@ -71,7 +71,7 @@ Ibn Qudāma reports three definitions (*Rawḍat an-Nāẓir*): *"that whose omi
 >
 > — **[Al-Bukhari (887) and Muslim (252)]**
 
-Ibn Qudāma cites this hadith in his discussion of the recommended: the Prophet ﷺ encouraged the siwāk, but did not impose it. The recommended is requested, without being required.
+Ibn Qudāma (*Rawḍat an-Nāẓir*, vol. 1 p. 125) cites this hadith in his discussion of the recommended: the Prophet ﷺ encouraged the siwāk, but did not impose it. The recommended is requested, without being required.
 
 ---
 
@@ -91,7 +91,7 @@ The permissible brings, in itself, neither reward nor sin. But intention can mak
 
 ### Ibn Qudāma's definition
 
-Ibn Qudāma: *"It is that whose omission is better than its performance."* He specifies that the word is sometimes used for the forbidden, and sometimes for *"what has been the object of a prohibition of refinement (tanzīh), whose performance entails no punishment"* (*Rawḍat an-Nāẓir*).
+Ibn Qudāma: *"It is that whose omission is better than its performance."* He specifies that the word is sometimes used for the forbidden, and sometimes for *"what has been the object of a prohibition of refinement (tanzīh), whose performance entails no punishment"* (*Rawḍat an-Nāẓir*, vol. 1 p. 137).
 
 ### Example: walking in a single sandal
 
@@ -101,19 +101,19 @@ Ibn Qudāma: *"It is that whose omission is better than its performance."* He sp
 >
 > — **[Al-Bukhari (5856) and Muslim (2097)]**
 
-An-Nawawī concludes: *"It is disliked to walk in a single sandal, a single leather sock or a single shoe, without an excuse; its proof is these hadiths"* (*Sharḥ Ṣaḥīḥ Muslim*).
+An-Nawawī concludes: *"It is disliked to walk in a single sandal, a single leather sock or a single shoe, without an excuse; its proof is these hadiths"* (*Sharḥ Ṣaḥīḥ Muslim*, vol. 14 p. 75).
 
 ---
 
 ## ❌ The Forbidden (Al-Maḥẓūr)
 
-Al-Juwaynī: *"That whose omission is rewarded and whose performance is punished."* He specifies, in the chapter on prohibition, that it *"indicates the invalidity of what is forbidden"* (*al-Waraqāt*).
+Al-Juwaynī: *"That whose omission is rewarded and whose performance is punished."* He specifies, in the chapter on prohibition, that it *"indicates the invalidity of what is forbidden"* (*al-Waraqāt*, p. 8 and 15).
 
 ---
 
 ## ✔️ Valid and Void
 
-Al-Juwaynī adds two rulings to the five above (*al-Waraqāt*):
+Al-Juwaynī adds two rulings to the five above (*al-Waraqāt*, p. 8):
 
 | Ruling | Definition |
 |--------|------------|
@@ -156,7 +156,7 @@ Al-Juwaynī adds two rulings to the five above (*al-Waraqāt*):
 <details>
 <summary>📜 Click for the answer</summary>
 
-**Disliked**, according to an-Nawawī, on the basis of the hadiths that forbid it (al-Bukhārī 5856; Muslim 2097).
+**Disliked**, according to an-Nawawī (*Sharḥ Ṣaḥīḥ Muslim*, vol. 14 p. 75), on the basis of the hadiths that forbid it (al-Bukhārī 5856; Muslim 2097).
 
 </details>
 
@@ -170,7 +170,7 @@ The man from Najd swore to add nothing and take nothing away, and the Prophet �
 
 ## 📚 Summary
 
-| Ruling | Definition (al-Juwaynī) |
+| Ruling | Definition (al-Juwaynī, *al-Waraqāt*, p. 8) |
 |--------|-------------------------|
 | ✅ Wājib | Rewarded if performed, punished if omitted |
 | 💚 Mandūb | Rewarded if performed, not punished if omitted |
@@ -187,9 +187,11 @@ The man from Najd swore to add nothing and take nothing away, and the Prophet �
 |------|--------|
 | **Sahih Al-Bukhari** — no. 46, 887 and 5856 | Imam Al-Bukhari |
 | **Sahih Muslim** — no. 11, 252, 1006 and 2097 | Imam Muslim |
-| **Al-Waraqāt** | Imām al-Ḥaramayn al-Juwaynī |
-| **Rawḍat an-Nāẓir** | Ibn Qudāma |
-| **Sharḥ Ṣaḥīḥ Muslim** | an-Nawawī |
+| **Al-Waraqāt** ('Abd al-Laṭīf al-'Abd ed.) — p. 8 and 15 | Imām al-Ḥaramayn al-Juwaynī |
+| **Rawḍat an-Nāẓir** (Mu'assasat ar-Rayyān ed.) — vol. 1 p. 101-137 and 175-177 | Ibn Qudāma |
+| **Sharḥ Ṣaḥīḥ Muslim** (Dār Iḥyā' at-Turāth al-'Arabī ed.) — vol. 14 p. 75 | an-Nawawī |
+
+> 💡 **Where do these words come from?** The scholars' words in this lesson were read in the books above, at the volumes and pages given. To go further, study these sources with a teacher: draw close to the scholars and trusted teachers of your town, and put your questions to them. ﴿ So ask the people of the message if you do not know ﴾ [An-Nahl : 43]
 
 ---
 

@@ -13,7 +13,7 @@ An answer to a specific question. But the scholars saw in it a rule that goes be
 
 ## 📖 Usul and Maxims: What Is the Difference?
 
-Al-Qarāfī opens his book *al-Furūq* with this distinction. The Law, he says, contains foundations and branches, and its foundations are of two kinds:
+Al-Qarāfī opens his book *al-Furūq* (vol. 1 p. 2) with this distinction. The Law, he says, contains foundations and branches, and its foundations are of two kinds:
 
 | Kind | What al-Qarāfī says |
 |------|---------------------|
@@ -26,7 +26,7 @@ Al-Qarāfī opens his book *al-Furūq* with this distinction. The Law, he says, 
 
 ## 🏛️ The Five Major Maxims
 
-As-Suyūṭī devotes the first book of *al-Ashbāh wa-n-Naẓā'ir* to the five maxims *"to which, according to our colleagues, all the questions of fiqh go back"*. He reports, from Judge Abū Sa'īd al-Harawī, that Judge Ḥusayn reduced the whole school of ash-Shāfi'ī to four maxims, and that others added a fifth: *"matters are judged by their purposes"*.
+As-Suyūṭī devotes the first book of *al-Ashbāh wa-n-Naẓā'ir* (p. 7) to the five maxims *"to which, according to our colleagues, all the questions of fiqh go back"*. He reports, from Judge Abū Sa'īd al-Harawī, that Judge Ḥusayn reduced the whole school of ash-Shāfi'ī to four maxims, and that others added a fifth: *"matters are judged by their purposes"*.
 
 | # | Maxim | In Arabic |
 |---|-------|-----------|
@@ -40,7 +40,7 @@ As-Suyūṭī devotes the first book of *al-Ashbāh wa-n-Naẓā'ir* to the five
 
 ## 1️⃣ Matters Are Judged by Their Purposes
 
-As-Suyūṭī: *"The basis of this maxim is his saying ﷺ:"*
+As-Suyūṭī (*al-Ashbāh wa-n-Naẓā'ir*, p. 8): *"The basis of this maxim is his saying ﷺ:"*
 
 > **« إِنَّمَا الأَعْمَالُ بِالنِّيَّاتِ »**
 >
@@ -60,7 +60,7 @@ And he cites, among its supports, what the Prophet ﷺ said to Sa'd ibn Abī Waq
 
 ## 2️⃣ Certainty Is Not Removed by Doubt
 
-As-Suyūṭī gives as its basis the hadith of the opening scene (*al-Ashbāh*). Another hadith applies it to the number of units of prayer:
+As-Suyūṭī gives as its basis the hadith of the opening scene (*al-Ashbāh*, p. 50). Another hadith applies it to the number of units of prayer:
 
 > **« إِذَا شَكَّ أَحَدُكُمْ فِي صَلاَتِهِ فَلَمْ يَدْرِ كَمْ صَلَّى ثَلاَثًا أَمْ أَرْبَعًا فَلْيَطْرَحِ الشَّكَّ وَلْيَبْنِ عَلَى مَا اسْتَيْقَنَ »**
 >
@@ -70,7 +70,7 @@ As-Suyūṭī gives as its basis the hadith of the opening scene (*al-Ashbāh*).
 
 ### A maxim derived from it
 
-As-Suyūṭī: *"Several maxims fall under this one, among them: 'the rule is that what was remains as it was'. For example: whoever is certain of having ablution and doubts having lost it still has it; whoever is certain of having lost it and doubts having renewed it does not have it."*
+As-Suyūṭī (*al-Ashbāh wa-n-Naẓā'ir*, p. 51): *"Several maxims fall under this one, among them: 'the rule is that what was remains as it was'. For example: whoever is certain of having ablution and doubts having lost it still has it; whoever is certain of having lost it and doubts having renewed it does not have it."*
 
 ---
 
@@ -94,7 +94,7 @@ As-Suyūṭī: *"Several maxims fall under this one, among them: 'the rule is th
 >
 > — **[Al-Bukhari (39)]**
 
-As-Suyūṭī reports that, according to the scholars, *"all the concessions of the Law and its alleviations"* derive from this maxim. Among the causes of alleviation he lists: **travel, illness, coercion, forgetfulness, ignorance, hardship and widespread affliction** (*al-Ashbāh*).
+As-Suyūṭī (*al-Ashbāh wa-n-Naẓā'ir*, p. 77) reports that, according to the scholars, *"all the concessions of the Law and its alleviations"* derive from this maxim. Among the causes of alleviation he lists: **travel, illness, coercion, forgetfulness, ignorance, hardship and widespread affliction** (*al-Ashbāh*).
 
 ---
 
@@ -114,7 +114,7 @@ The Qur'an forbids causing harm, even within the family:
 >
 > — **[Al-Baqarah : 233]**
 
-As-Suyūṭī shows that many chapters of fiqh rest on this maxim, such as the right to return defective goods, or pre-emption (*shuf'a*), *"instituted to ward off the harm of division"* (*al-Ashbāh*).
+As-Suyūṭī (*al-Ashbāh wa-n-Naẓā'ir*, p. 83-84) shows that many chapters of fiqh rest on this maxim, such as the right to return defective goods, or pre-emption (*shuf'a*), *"instituted to ward off the harm of division"* (*al-Ashbāh*).
 
 ### A maxim derived from it: necessity
 
@@ -122,7 +122,7 @@ As-Suyūṭī shows that many chapters of fiqh rest on this maxim, such as the r
 >
 > *"Necessities make the forbidden permissible, on condition that they are not lesser than it."*
 >
-> — as-Suyūṭī, *al-Ashbāh wa-n-Naẓā'ir*
+> — as-Suyūṭī, *al-Ashbāh wa-n-Naẓā'ir*, p. 84
 
 His examples: eating carrion in famine, uttering a word of disbelief under coercion. The Qur'an says:
 
@@ -147,7 +147,7 @@ Lesson 8 studied it: *"Take what suffices you and your child, according to what 
 <details>
 <summary>📜 Click for the answer</summary>
 
-**2️⃣ Certainty is not removed by doubt**: you still have your ablution. It is as-Suyūṭī's very example, based on the hadith of the opening scene (al-Bukhārī 137).
+**2️⃣ Certainty is not removed by doubt**: you still have your ablution. It is as-Suyūṭī's very example (*al-Ashbāh wa-n-Naẓā'ir*, p. 50), based on the hadith of the opening scene (al-Bukhārī 137).
 
 </details>
 
@@ -156,7 +156,7 @@ Lesson 8 studied it: *"Take what suffices you and your child, according to what 
 <details>
 <summary>📜 Click for the answer</summary>
 
-**3️⃣ Hardship brings ease**: travel is the first of the causes of alleviation that as-Suyūṭī lists.
+**3️⃣ Hardship brings ease**: travel is the first of the causes of alleviation that as-Suyūṭī (*al-Ashbāh wa-n-Naẓā'ir*, p. 76-77) lists.
 
 </details>
 
@@ -165,7 +165,7 @@ Lesson 8 studied it: *"Take what suffices you and your child, according to what 
 <details>
 <summary>📜 Click for the answer</summary>
 
-**4️⃣ Harm must be removed**, through its derived maxim: *"necessities make the forbidden permissible"*. It is as-Suyūṭī's example, and the Qur'an says: ﴿ But whoever is forced [by necessity], neither desiring [it] nor transgressing [its limit], there is no sin upon him ﴾ [Al-Baqarah : 173].
+**4️⃣ Harm must be removed**, through its derived maxim: *"necessities make the forbidden permissible"*. It is as-Suyūṭī's example (*al-Ashbāh wa-n-Naẓā'ir*, p. 84), and the Qur'an says: ﴿ But whoever is forced [by necessity], neither desiring [it] nor transgressing [its limit], there is no sin upon him ﴾ [Al-Baqarah : 173].
 
 </details>
 
@@ -204,8 +204,10 @@ A man worried during his prayer, a woman who does not know how much to take to f
 |------|--------|
 | **Sahih Al-Bukhari** — no. 1, 39, 56, 137 and 5364 | Imam Al-Bukhari |
 | **Sahih Muslim** — no. 361, 571 and 1907 | Imam Muslim |
-| **Al-Ashbāh wa-n-Naẓā'ir** | as-Suyūṭī |
-| **Al-Furūq** | al-Qarāfī |
+| **Al-Ashbāh wa-n-Naẓā'ir** (Dār al-Kutub al-'Ilmiyya ed.) — p. 7-8, 50-51, 76-77 and 83-84 | as-Suyūṭī |
+| **Al-Furūq** ('Ālam al-Kutub ed.) — vol. 1 p. 2 | al-Qarāfī |
+
+> 💡 **Where do these words come from?** The scholars' words in this lesson were read in the books above, at the volumes and pages given. To go further, study these sources with a teacher: draw close to the scholars and trusted teachers of your town, and put your questions to them. ﴿ So ask the people of the message if you do not know ﴾ [An-Nahl : 43]
 
 ---
 

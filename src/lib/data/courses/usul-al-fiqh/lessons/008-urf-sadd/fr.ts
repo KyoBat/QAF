@@ -17,7 +17,7 @@ Combien est « ce qui suffit » ? Le hadith ne le dit pas : il renvoie à ce que
 
 ## 📖 « La Coutume Fait Loi »
 
-As-Suyūṭī en fait la sixième des grandes maximes du fiqh (*al-Ashbāh wa-n-Naẓā'ir*) :
+As-Suyūṭī en fait la sixième des grandes maximes du fiqh (*al-Ashbāh wa-n-Naẓā'ir*, p. 89) :
 
 > **« الْعَادَةُ مُحَكَّمَةٌ »**
 >
@@ -29,7 +29,7 @@ Et il écrit :
 >
 > *« Sache qu'on s'est référé à la coutume et à l'usage, en fiqh, dans des questions trop nombreuses pour être comptées. »*
 >
-> — as-Suyūṭī, *al-Ashbāh wa-n-Naẓā'ir*
+> — as-Suyūṭī, *al-Ashbāh wa-n-Naẓā'ir*, p. 89
 
 ### Le Coran renvoie au convenable
 
@@ -41,7 +41,7 @@ Et il écrit :
 
 ### ⚠️ Une parole souvent mal attribuée
 
-On cite souvent, pour fonder cette maxime, la phrase *« Ce que les musulmans jugent bon est bon auprès d'Allah »* comme une parole du Prophète ﷺ. As-Suyūṭī rapporte la mise au point d'al-'Alā'ī : *« Je ne l'ai trouvée attribuée au Prophète dans aucun livre de hadith, pas même avec une chaîne faible, après de longues recherches ; c'est une parole de 'Abd Allāh ibn Mas'ūd, rapportée par Aḥmad dans son Musnad. »*
+On cite souvent, pour fonder cette maxime, la phrase *« Ce que les musulmans jugent bon est bon auprès d'Allah »* comme une parole du Prophète ﷺ. As-Suyūṭī (*al-Ashbāh wa-n-Naẓā'ir*, p. 89) rapporte la mise au point d'al-'Alā'ī : *« Je ne l'ai trouvée attribuée au Prophète dans aucun livre de hadith, pas même avec une chaîne faible, après de longues recherches ; c'est une parole de 'Abd Allāh ibn Mas'ūd, rapportée par Aḥmad dans son Musnad. »*
 
 > 💡 On ne l'attribue donc pas au Prophète ﷺ.
 
@@ -49,7 +49,7 @@ On cite souvent, pour fonder cette maxime, la phrase *« Ce que les musulmans ju
 
 ## 📊 Où la Coutume Tranche
 
-As-Suyūṭī énumère des domaines où le fiqh s'en remet à la coutume (*al-Ashbāh wa-n-Naẓā'ir*). En voici quelques-uns :
+As-Suyūṭī énumère des domaines où le fiqh s'en remet à la coutume (*al-Ashbāh wa-n-Naẓā'ir*, p. 89-90). En voici quelques-uns :
 
 | Domaine | Ce que la coutume détermine |
 |---------|-----------------------------|
@@ -67,13 +67,13 @@ As-Suyūṭī énumère des domaines où le fiqh s'en remet à la coutume (*al-A
 
 ## 📖 Définition
 
-Al-Qarāfī, juriste malikite, explique le terme dans *al-Furūq* :
+Al-Qarāfī, juriste malikite, explique le terme dans *al-Furūq* (t. 2 p. 32) :
 
 > **« سد الذرائع، ومعناه حسم مادة وسائل الفساد دفعا لها »**
 >
 > *« La fermeture des moyens, c'est couper à la racine les moyens qui mènent à la corruption, pour l'écarter. »*
 >
-> — al-Qarāfī, *al-Furūq*
+> — al-Qarāfī, *al-Furūq*, t. 2 p. 32
 
 Il précise : *« Quand un acte, en lui-même exempt de corruption, est un moyen vers la corruption, Mālik l'interdit dans de nombreux cas. »*
 
@@ -115,7 +115,7 @@ Le Prophète ﷺ dit à 'Ā'isha : *« Si ton peuple n'était pas si proche de l
 
 ## 📊 Les Trois Sortes de Moyens selon al-Qarāfī
 
-Al-Qarāfī écrit : *« La fermeture des moyens n'est pas propre à l'école de Mālik, comme beaucoup de malikites se l'imaginent. Les moyens sont de trois sortes »* (*al-Furūq*) :
+Al-Qarāfī écrit : *« La fermeture des moyens n'est pas propre à l'école de Mālik, comme beaucoup de malikites se l'imaginent. Les moyens sont de trois sortes »* (*al-Furūq*, t. 2 p. 32) :
 
 | Sorte | Exemples d'al-Qarāfī |
 |-------|----------------------|
@@ -133,7 +133,7 @@ Il conclut : *« Mālik l'applique plus que d'autres, mais le principe de la fer
 >
 > *« Sache que, de même qu'un moyen doit parfois être fermé, il doit parfois être ouvert ; il peut aussi être déconseillé, recommandé ou permis. »*
 >
-> — al-Qarāfī, *al-Furūq*
+> — al-Qarāfī, *al-Furūq*, t. 2 p. 32-33
 
 Il explique : *« Le moyen de l'interdit est interdit, et le moyen de l'obligatoire est obligatoire, comme se rendre à la prière du vendredi et au pèlerinage. »*
 
@@ -146,7 +146,7 @@ Il explique : *« Le moyen de l'interdit est interdit, et le moyen de l'obligato
 <details>
 <summary>📜 Cliquez pour la réponse</summary>
 
-**Fermé par l'unanimité.** C'est le premier exemple d'al-Qarāfī : *« c'est un moyen de les faire périr »*.
+**Fermé par l'unanimité.** C'est le premier exemple d'al-Qarāfī (*al-Furūq*, t. 2 p. 32) : *« c'est un moyen de les faire périr »*.
 
 </details>
 
@@ -155,7 +155,7 @@ Il explique : *« Le moyen de l'interdit est interdit, et le moyen de l'obligato
 <details>
 <summary>📜 Cliquez pour la réponse</summary>
 
-**Laissé ouvert par l'unanimité.** Al-Qarāfī : *« personne ne l'a dit »*. Tout moyen lointain vers un péché n'est pas interdit.
+**Laissé ouvert par l'unanimité.** Al-Qarāfī (*al-Furūq*, t. 2 p. 32) : *« personne ne l'a dit »*. Tout moyen lointain vers un péché n'est pas interdit.
 
 </details>
 
@@ -164,7 +164,7 @@ Il explique : *« Le moyen de l'interdit est interdit, et le moyen de l'obligato
 <details>
 <summary>📜 Cliquez pour la réponse</summary>
 
-**Discuté.** Mālik y voit un prêt à intérêt déguisé et le ferme ; ash-Shāfi'ī juge la vente sur sa forme (al-Qarāfī, *al-Furūq*).
+**Discuté.** Mālik y voit un prêt à intérêt déguisé et le ferme ; ash-Shāfi'ī juge la vente sur sa forme (al-Qarāfī, *al-Furūq*, t. 2 p. 32).
 
 </details>
 
@@ -173,7 +173,7 @@ Il explique : *« Le moyen de l'interdit est interdit, et le moyen de l'obligato
 <details>
 <summary>📜 Cliquez pour la réponse</summary>
 
-**Un moyen ouvert, et même obligatoire** : *« le moyen de l'obligatoire est obligatoire, comme se rendre à la prière du vendredi »* (al-Qarāfī).
+**Un moyen ouvert, et même obligatoire** : *« le moyen de l'obligatoire est obligatoire, comme se rendre à la prière du vendredi »* (al-Qarāfī, *al-Furūq*, t. 2 p. 33).
 
 </details>
 
@@ -189,9 +189,9 @@ Le Prophète ﷺ a renoncé à rebâtir la Ka'ba comme il le souhaitait, et a la
 
 | Concept | Explication |
 |---------|-------------|
-| 🏘️ La coutume | *« La coutume fait autorité »* (as-Suyūṭī) ; le Coran renvoie au *ma'rūf* [Al-Baqarah : 233] |
+| 🏘️ La coutume | *« La coutume fait autorité »* (as-Suyūṭī, *al-Ashbāh wa-n-Naẓā'ir*, p. 89) ; le Coran renvoie au *ma'rūf* [Al-Baqarah : 233] |
 | ⚠️ Attribution | *« Ce que les musulmans jugent bon… »* est une parole d'Ibn Mas'ūd, pas du Prophète ﷺ |
-| 🚪 Fermeture des moyens | Couper les moyens qui mènent à la corruption (al-Qarāfī) |
+| 🚪 Fermeture des moyens | Couper les moyens qui mènent à la corruption (al-Qarāfī, *al-Furūq*, t. 2 p. 32) |
 | 📊 Trois sortes | Fermés par l'unanimité, laissés ouverts par l'unanimité, discutés |
 | 🔓 Ouverture | Le moyen de l'obligatoire est obligatoire |
 
@@ -203,8 +203,10 @@ Le Prophète ﷺ a renoncé à rebâtir la Ka'ba comme il le souhaitait, et a la
 |---------|--------|
 | **Sahih Al-Bukhari** — n° 126, 2211, 4905, 5364 et 5973, et leurs chapitres | Imam Al-Bukhari |
 | **Sahih Muslim** — n° 90 et 1714 | Imam Muslim |
-| **Al-Ashbāh wa-n-Naẓā'ir** | as-Suyūṭī |
-| **Al-Furūq** | al-Qarāfī |
+| **Al-Ashbāh wa-n-Naẓā'ir** (éd. Dār al-Kutub al-'Ilmiyya) — p. 89-90 | as-Suyūṭī |
+| **Al-Furūq** (éd. 'Ālam al-Kutub) — t. 2 p. 32-33 | al-Qarāfī |
+
+> 💡 **D'où viennent ces paroles ?** Les paroles de savants de cette leçon ont été lues dans les ouvrages ci-dessus, aux tomes et pages indiqués. Pour aller plus loin, étudie ces sources auprès d'un maître : rapproche-toi des savants et des enseignants de confiance de ta ville, et pose-leur tes questions. ﴿ Demandez donc aux gens du rappel si vous ne savez pas ﴾ [An-Nahl : 43]
 
 ---
 

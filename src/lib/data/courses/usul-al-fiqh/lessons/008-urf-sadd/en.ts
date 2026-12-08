@@ -17,7 +17,7 @@ How much is "what suffices"? The hadith does not say: it refers to what people r
 
 ## 📖 "Custom Is Authoritative"
 
-As-Suyūṭī makes it the sixth of the major maxims of fiqh (*al-Ashbāh wa-n-Naẓā'ir*):
+As-Suyūṭī makes it the sixth of the major maxims of fiqh (*al-Ashbāh wa-n-Naẓā'ir*, p. 89):
 
 > **« الْعَادَةُ مُحَكَّمَةٌ »**
 >
@@ -29,7 +29,7 @@ And he writes:
 >
 > *"Know that custom and usage have been referred to, in fiqh, in questions too many to be counted."*
 >
-> — as-Suyūṭī, *al-Ashbāh wa-n-Naẓā'ir*
+> — as-Suyūṭī, *al-Ashbāh wa-n-Naẓā'ir*, p. 89
 
 ### The Qur'an refers to what is customary
 
@@ -41,7 +41,7 @@ And he writes:
 
 ### ⚠️ A saying often wrongly attributed
 
-To ground this maxim, people often quote the sentence *"What the Muslims deem good is good with Allah"* as a saying of the Prophet ﷺ. As-Suyūṭī reports al-'Alā'ī's clarification: *"I did not find it attributed to the Prophet in any book of hadith, not even with a weak chain, after long searching; it is a saying of 'Abd Allāh ibn Mas'ūd, reported by Aḥmad in his Musnad."*
+To ground this maxim, people often quote the sentence *"What the Muslims deem good is good with Allah"* as a saying of the Prophet ﷺ. As-Suyūṭī (*al-Ashbāh wa-n-Naẓā'ir*, p. 89) reports al-'Alā'ī's clarification: *"I did not find it attributed to the Prophet in any book of hadith, not even with a weak chain, after long searching; it is a saying of 'Abd Allāh ibn Mas'ūd, reported by Aḥmad in his Musnad."*
 
 > 💡 So it is not attributed to the Prophet ﷺ.
 
@@ -49,7 +49,7 @@ To ground this maxim, people often quote the sentence *"What the Muslims deem go
 
 ## 📊 Where Custom Decides
 
-As-Suyūṭī lists areas in which fiqh defers to custom (*al-Ashbāh wa-n-Naẓā'ir*). Here are some of them:
+As-Suyūṭī lists areas in which fiqh defers to custom (*al-Ashbāh wa-n-Naẓā'ir*, p. 89-90). Here are some of them:
 
 | Area | What custom determines |
 |------|------------------------|
@@ -67,13 +67,13 @@ As-Suyūṭī lists areas in which fiqh defers to custom (*al-Ashbāh wa-n-Naẓ
 
 ## 📖 Definition
 
-Al-Qarāfī, the Maliki jurist, explains the term in *al-Furūq*:
+Al-Qarāfī, the Maliki jurist, explains the term in *al-Furūq* (vol. 2 p. 32):
 
 > **« سد الذرائع، ومعناه حسم مادة وسائل الفساد دفعا لها »**
 >
 > *"Blocking the means is cutting off at the root the means that lead to corruption, in order to ward it off."*
 >
-> — al-Qarāfī, *al-Furūq*
+> — al-Qarāfī, *al-Furūq*, vol. 2 p. 32
 
 He specifies: *"When an act, in itself free of corruption, is a means to corruption, Mālik forbade it in many cases."*
 
@@ -115,7 +115,7 @@ The Prophet ﷺ said to 'Ā'isha: *"Were your people not so recently out of disb
 
 ## 📊 The Three Kinds of Means According to al-Qarāfī
 
-Al-Qarāfī writes: *"Blocking the means is not peculiar to the school of Mālik, as many Malikis imagine. The means are of three kinds"* (*al-Furūq*):
+Al-Qarāfī writes: *"Blocking the means is not peculiar to the school of Mālik, as many Malikis imagine. The means are of three kinds"* (*al-Furūq*, vol. 2 p. 32):
 
 | Kind | Al-Qarāfī's examples |
 |------|----------------------|
@@ -133,7 +133,7 @@ He concludes: *"Mālik applies it more than others, but the principle of blockin
 >
 > *"Know that, just as a means must sometimes be blocked, it must sometimes be opened; it may also be disliked, recommended or permissible."*
 >
-> — al-Qarāfī, *al-Furūq*
+> — al-Qarāfī, *al-Furūq*, vol. 2 p. 32-33
 
 He explains: *"The means to the forbidden is forbidden, and the means to the obligatory is obligatory, such as going to the Friday prayer and to the pilgrimage."*
 
@@ -146,7 +146,7 @@ He explains: *"The means to the forbidden is forbidden, and the means to the obl
 <details>
 <summary>📜 Click for the answer</summary>
 
-**Blocked unanimously.** It is al-Qarāfī's first example: *"it is a means of destroying them"*.
+**Blocked unanimously.** It is al-Qarāfī's first example (*al-Furūq*, vol. 2 p. 32): *"it is a means of destroying them"*.
 
 </details>
 
@@ -155,7 +155,7 @@ He explains: *"The means to the forbidden is forbidden, and the means to the obl
 <details>
 <summary>📜 Click for the answer</summary>
 
-**Left open unanimously.** Al-Qarāfī: *"no one has said it"*. Not every remote means to a sin is forbidden.
+**Left open unanimously.** Al-Qarāfī (*al-Furūq*, vol. 2 p. 32): *"no one has said it"*. Not every remote means to a sin is forbidden.
 
 </details>
 
@@ -164,7 +164,7 @@ He explains: *"The means to the forbidden is forbidden, and the means to the obl
 <details>
 <summary>📜 Click for the answer</summary>
 
-**Disputed.** Mālik sees it as a disguised interest-bearing loan and blocks it; ash-Shāfi'ī judges the sale by its form (al-Qarāfī, *al-Furūq*).
+**Disputed.** Mālik sees it as a disguised interest-bearing loan and blocks it; ash-Shāfi'ī judges the sale by its form (al-Qarāfī, *al-Furūq*, vol. 2 p. 32).
 
 </details>
 
@@ -173,7 +173,7 @@ He explains: *"The means to the forbidden is forbidden, and the means to the obl
 <details>
 <summary>📜 Click for the answer</summary>
 
-**An open means, and even an obligatory one**: *"the means to the obligatory is obligatory, such as going to the Friday prayer"* (al-Qarāfī).
+**An open means, and even an obligatory one**: *"the means to the obligatory is obligatory, such as going to the Friday prayer"* (al-Qarāfī, *al-Furūq*, vol. 2 p. 33).
 
 </details>
 
@@ -189,9 +189,9 @@ The Prophet ﷺ gave up rebuilding the Ka'ba as he wished, and let a hypocrite l
 
 | Concept | Explanation |
 |---------|-------------|
-| 🏘️ Custom | *"Custom is authoritative"* (as-Suyūṭī); the Qur'an refers to the *ma'rūf* [Al-Baqarah : 233] |
+| 🏘️ Custom | *"Custom is authoritative"* (as-Suyūṭī, *al-Ashbāh wa-n-Naẓā'ir*, p. 89); the Qur'an refers to the *ma'rūf* [Al-Baqarah : 233] |
 | ⚠️ Attribution | *"What the Muslims deem good…"* is a saying of Ibn Mas'ūd, not of the Prophet ﷺ |
-| 🚪 Blocking the means | Cutting off the means that lead to corruption (al-Qarāfī) |
+| 🚪 Blocking the means | Cutting off the means that lead to corruption (al-Qarāfī, *al-Furūq*, vol. 2 p. 32) |
 | 📊 Three kinds | Blocked unanimously, left open unanimously, disputed |
 | 🔓 Opening | The means to the obligatory is obligatory |
 
@@ -203,8 +203,10 @@ The Prophet ﷺ gave up rebuilding the Ka'ba as he wished, and let a hypocrite l
 |------|--------|
 | **Sahih Al-Bukhari** — no. 126, 2211, 4905, 5364 and 5973, and their chapters | Imam Al-Bukhari |
 | **Sahih Muslim** — no. 90 and 1714 | Imam Muslim |
-| **Al-Ashbāh wa-n-Naẓā'ir** | as-Suyūṭī |
-| **Al-Furūq** | al-Qarāfī |
+| **Al-Ashbāh wa-n-Naẓā'ir** (Dār al-Kutub al-'Ilmiyya ed.) — p. 89-90 | as-Suyūṭī |
+| **Al-Furūq** ('Ālam al-Kutub ed.) — vol. 2 p. 32-33 | al-Qarāfī |
+
+> 💡 **Where do these words come from?** The scholars' words in this lesson were read in the books above, at the volumes and pages given. To go further, study these sources with a teacher: draw close to the scholars and trusted teachers of your town, and put your questions to them. ﴿ So ask the people of the message if you do not know ﴾ [An-Nahl : 43]
 
 ---
 

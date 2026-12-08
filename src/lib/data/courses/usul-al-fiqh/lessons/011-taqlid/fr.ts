@@ -19,13 +19,13 @@ Ce père n'était pas savant. Il a d'abord écouté « on m'a dit », et cela lu
 >
 > *« Le taqlīd, c'est accepter la parole de quelqu'un sans preuve. »*
 >
-> — al-Juwaynī, *al-Waraqāt*
+> — al-Juwaynī, *al-Waraqāt*, p. 30
 
 Il rapporte une autre définition : *« accepter la parole de quelqu'un sans savoir d'où il la tient »*.
 
 ### Taqlīd et ittibā'
 
-Ibn 'Abd al-Barr rapporte la distinction d'Ibn Khuwayz Mindād, juriste malikite de Bassora (*Jāmi' Bayān al-'Ilm wa Faḍlih*) :
+Ibn 'Abd al-Barr rapporte la distinction d'Ibn Khuwayz Mindād, juriste malikite de Bassora (*Jāmi' Bayān al-'Ilm wa Faḍlih*, t. 2 p. 992) :
 
 > **« التقليد معناه في الشرع الرجوع إلى قول لا حجة لقائله عليه… والاتباع ما ثبت عليه حجة »**
 >
@@ -39,7 +39,7 @@ Ibn 'Abd al-Barr rapporte la distinction d'Ibn Khuwayz Mindād, juriste malikite
 
 ## ⚖️ Qui Doit Suivre un Savant ?
 
-Al-Juwaynī répond nettement (*al-Waraqāt*) :
+Al-Juwaynī répond nettement (*al-Waraqāt*, p. 30) :
 
 > **« ومن شروط المستفتي أن يكون من أهل التقليد، وليس للعالم أن يقلد »**
 >
@@ -53,7 +53,7 @@ Le Coran ordonne à celui qui ne sait pas de demander :
 >
 > — **[An-Nahl : 43]**
 
-| Qui ? | Selon al-Juwaynī |
+| Qui ? | Selon al-Juwaynī (*al-Waraqāt*, p. 30) |
 |-------|------------------|
 | 🎓 Le savant qui possède les outils de l'ijtihād (leçon 10) | Il ne suit pas un autre savant |
 | 👤 Celui qui n'a pas ces outils | Il demande à un savant et suit sa réponse |
@@ -80,11 +80,11 @@ Les imams eux-mêmes ont demandé qu'on ne fasse pas passer leur parole avant la
 
 | Imam | Parole | Source |
 |------|--------|--------|
-| **Mālik** | **« إنما أنا بشر أخطئ وأصيب، فانظروا في رأيي، فكلما وافق الكتاب والسنة فخذوا به، وكلما لم يوافق الكتاب والسنة فاتركوه »** — *« Je ne suis qu'un homme : je me trompe et j'ai raison. Examinez mon avis : tout ce qui s'accorde avec le Livre et la Sunna, prenez-le ; tout ce qui ne s'y accorde pas, laissez-le. »* | Ibn 'Abd al-Barr, *Jāmi' Bayān al-'Ilm*, d'après Ma'n ibn 'Īsā |
-| **Ash-Shāfi'ī** | **« إذا وجدتم في كتابي خلاف سنة رسول الله ﷺ فقولوا بسنة رسول الله ﷺ ودعوا ما قلت »** — *« Si vous trouvez dans mon livre quelque chose de contraire à la Sunna du Messager d'Allah ﷺ, dites ce que dit la Sunna, et laissez ce que j'ai dit. »* | al-Bayhaqī, *Ma'rifat as-Sunan wa-l-Āthār*, d'après ar-Rabī' ibn Sulaymān |
-| **Aḥmad** | Abū Dāwūd lui demanda si al-Awzā'ī suivait mieux la Sunna que Mālik. Il répondit : **« لا تقلد دينك أحدا من هؤلاء، ما جاء عن النبي ﷺ وأصحابه فخذ به »** — *« Ne suis aveuglément aucun d'eux dans ta religion. Ce qui vient du Prophète ﷺ et de ses Compagnons, prends-le. »* | Abū Dāwūd, *Masā'il al-Imām Aḥmad* |
+| **Mālik** | **« إنما أنا بشر أخطئ وأصيب، فانظروا في رأيي، فكلما وافق الكتاب والسنة فخذوا به، وكلما لم يوافق الكتاب والسنة فاتركوه »** — *« Je ne suis qu'un homme : je me trompe et j'ai raison. Examinez mon avis : tout ce qui s'accorde avec le Livre et la Sunna, prenez-le ; tout ce qui ne s'y accorde pas, laissez-le. »* | Ibn 'Abd al-Barr, *Jāmi' Bayān al-'Ilm*, t. 1 p. 775, d'après Ma'n ibn 'Īsā |
+| **Ash-Shāfi'ī** | **« إذا وجدتم في كتابي خلاف سنة رسول الله ﷺ فقولوا بسنة رسول الله ﷺ ودعوا ما قلت »** — *« Si vous trouvez dans mon livre quelque chose de contraire à la Sunna du Messager d'Allah ﷺ, dites ce que dit la Sunna, et laissez ce que j'ai dit. »* | al-Bayhaqī, *Ma'rifat as-Sunan wa-l-Āthār*, t. 1 p. 217, d'après ar-Rabī' ibn Sulaymān |
+| **Aḥmad** | Abū Dāwūd lui demanda si al-Awzā'ī suivait mieux la Sunna que Mālik. Il répondit : **« لا تقلد دينك أحدا من هؤلاء، ما جاء عن النبي ﷺ وأصحابه فخذ به »** — *« Ne suis aveuglément aucun d'eux dans ta religion. Ce qui vient du Prophète ﷺ et de ses Compagnons, prends-le. »* | Abū Dāwūd, *Masā'il al-Imām Aḥmad*, n° 1793, p. 369 |
 
-> 💡 Ces paroles ne dispensent pas celui qui ne sait pas de demander aux savants (al-Juwaynī) ; elles rappellent qu'aucun savant n'est infaillible.
+> 💡 Ces paroles ne dispensent pas celui qui ne sait pas de demander aux savants (al-Juwaynī, *al-Waraqāt*, p. 30) ; elles rappellent qu'aucun savant n'est infaillible.
 
 ---
 
@@ -95,7 +95,7 @@ Les imams eux-mêmes ont demandé qu'on ne fasse pas passer leur parole avant la
 <details>
 <summary>📜 Cliquez pour la réponse</summary>
 
-**Demander à un savant** : *« Demandez donc aux gens du rappel si vous ne savez pas »* [An-Nahl : 43]. Al-Juwaynī compte celui qui demande une fatwa parmi ceux qui suivent un savant.
+**Demander à un savant** : *« Demandez donc aux gens du rappel si vous ne savez pas »* [An-Nahl : 43]. Al-Juwaynī (*al-Waraqāt*, p. 30) compte celui qui demande une fatwa parmi ceux qui suivent un savant.
 
 </details>
 
@@ -129,9 +129,9 @@ Le Bédouin n'avait pas les moyens de juger seul : il a eu raison de demander. S
 
 | Concept | Explication |
 |---------|-------------|
-| 🎯 Taqlīd | Accepter la parole de quelqu'un sans preuve (al-Juwaynī) |
+| 🎯 Taqlīd | Accepter la parole de quelqu'un sans preuve (al-Juwaynī, *al-Waraqāt*, p. 30) |
 | ✅ Ittibā' | Suivre ce qui repose sur une preuve (Ibn Khuwayz Mindād) |
-| 👤 Qui suit | Celui qui n'a pas les outils de l'ijtihād ; le savant ne suit pas (al-Juwaynī) |
+| 👤 Qui suit | Celui qui n'a pas les outils de l'ijtihād ; le savant ne suit pas (al-Juwaynī, *al-Waraqāt*, p. 30) |
 | 📖 Preuve | ﴿ Demandez donc aux gens du rappel si vous ne savez pas ﴾ [An-Nahl : 43] |
 | ⚠️ Mise en garde | Les ignorants qui répondent sans savoir (al-Bukhārī 100) |
 | 📜 Les imams | Mālik, ash-Shāfi'ī et Aḥmad font passer la Sunna avant leur avis |
@@ -144,10 +144,12 @@ Le Bédouin n'avait pas les moyens de juger seul : il a eu raison de demander. S
 |---------|--------|
 | **Sahih Al-Bukhari** — n° 100 et 2695-2696 | Imam Al-Bukhari |
 | **Sahih Muslim** — n° 1697-1698 et 2673 | Imam Muslim |
-| **Al-Waraqāt** | Imām al-Ḥaramayn al-Juwaynī |
-| **Jāmi' Bayān al-'Ilm wa Faḍlih** | Ibn 'Abd al-Barr |
-| **Ma'rifat as-Sunan wa-l-Āthār** | al-Bayhaqī |
-| **Masā'il al-Imām Aḥmad** | Abū Dāwūd |
+| **Al-Waraqāt** (éd. 'Abd al-Laṭīf al-'Abd) — p. 30 | Imām al-Ḥaramayn al-Juwaynī |
+| **Jāmi' Bayān al-'Ilm wa Faḍlih** (éd. az-Zuhayrī, Dār Ibn al-Jawzī) — t. 1 p. 775 ; t. 2 p. 992 | Ibn 'Abd al-Barr |
+| **Ma'rifat as-Sunan wa-l-Āthār** (éd. Qal'ajī) — t. 1 p. 217 | al-Bayhaqī |
+| **Masā'il al-Imām Aḥmad** (éd. Ṭāriq ibn 'Awaḍ Allāh, Maktabat Ibn Taymiyya) — n° 1793, p. 369 | Abū Dāwūd |
+
+> 💡 **D'où viennent ces paroles ?** Les paroles de savants de cette leçon ont été lues dans les ouvrages ci-dessus, aux tomes et pages indiqués. Pour aller plus loin, étudie ces sources auprès d'un maître : rapproche-toi des savants et des enseignants de confiance de ta ville, et pose-leur tes questions. ﴿ Demandez donc aux gens du rappel si vous ne savez pas ﴾ [An-Nahl : 43]
 
 ---
 

@@ -19,13 +19,13 @@ This father was not a scholar. He first listened to "I was told", and it cost hi
 >
 > *"Taqlīd is accepting someone's word without proof."*
 >
-> — al-Juwaynī, *al-Waraqāt*
+> — al-Juwaynī, *al-Waraqāt*, p. 30
 
 He reports another definition: *"accepting someone's word without knowing where he took it from"*.
 
 ### Taqlīd and ittibā'
 
-Ibn 'Abd al-Barr reports the distinction made by Ibn Khuwayz Mindād, a Maliki jurist of Basra (*Jāmi' Bayān al-'Ilm wa Faḍlih*):
+Ibn 'Abd al-Barr reports the distinction made by Ibn Khuwayz Mindād, a Maliki jurist of Basra (*Jāmi' Bayān al-'Ilm wa Faḍlih*, vol. 2 p. 992):
 
 > **« التقليد معناه في الشرع الرجوع إلى قول لا حجة لقائله عليه… والاتباع ما ثبت عليه حجة »**
 >
@@ -39,7 +39,7 @@ Ibn 'Abd al-Barr reports the distinction made by Ibn Khuwayz Mindād, a Maliki j
 
 ## ⚖️ Who Should Follow a Scholar?
 
-Al-Juwaynī answers clearly (*al-Waraqāt*):
+Al-Juwaynī answers clearly (*al-Waraqāt*, p. 30):
 
 > **« ومن شروط المستفتي أن يكون من أهل التقليد، وليس للعالم أن يقلد »**
 >
@@ -53,7 +53,7 @@ The Qur'an commands the one who does not know to ask:
 >
 > — **[An-Nahl : 43]**
 
-| Who? | According to al-Juwaynī |
+| Who? | According to al-Juwaynī (*al-Waraqāt*, p. 30) |
 |------|-------------------------|
 | 🎓 The scholar who possesses the tools of ijtihād (lesson 10) | He does not follow another scholar |
 | 👤 The one who lacks these tools | He asks a scholar and follows his answer |
@@ -80,11 +80,11 @@ The imams themselves asked that their word not be put before the Sunna:
 
 | Imam | Saying | Source |
 |------|--------|--------|
-| **Mālik** | **« إنما أنا بشر أخطئ وأصيب، فانظروا في رأيي، فكلما وافق الكتاب والسنة فخذوا به، وكلما لم يوافق الكتاب والسنة فاتركوه »** — *"I am only a man: I err and I am right. Examine my opinion: whatever agrees with the Book and the Sunna, take it; whatever does not agree with them, leave it."* | Ibn 'Abd al-Barr, *Jāmi' Bayān al-'Ilm*, from Ma'n ibn 'Īsā |
-| **Ash-Shāfi'ī** | **« إذا وجدتم في كتابي خلاف سنة رسول الله ﷺ فقولوا بسنة رسول الله ﷺ ودعوا ما قلت »** — *"If you find in my book anything contrary to the Sunna of the Messenger of Allah ﷺ, say what the Sunna says, and leave what I said."* | al-Bayhaqī, *Ma'rifat as-Sunan wa-l-Āthār*, from ar-Rabī' ibn Sulaymān |
-| **Aḥmad** | Abū Dāwūd asked him whether al-Awzā'ī followed the Sunna more closely than Mālik. He replied: **« لا تقلد دينك أحدا من هؤلاء، ما جاء عن النبي ﷺ وأصحابه فخذ به »** — *"Do not blindly follow any of them in your religion. What comes from the Prophet ﷺ and his Companions, take it."* | Abū Dāwūd, *Masā'il al-Imām Aḥmad* |
+| **Mālik** | **« إنما أنا بشر أخطئ وأصيب، فانظروا في رأيي، فكلما وافق الكتاب والسنة فخذوا به، وكلما لم يوافق الكتاب والسنة فاتركوه »** — *"I am only a man: I err and I am right. Examine my opinion: whatever agrees with the Book and the Sunna, take it; whatever does not agree with them, leave it."* | Ibn 'Abd al-Barr, *Jāmi' Bayān al-'Ilm*, vol. 1 p. 775, from Ma'n ibn 'Īsā |
+| **Ash-Shāfi'ī** | **« إذا وجدتم في كتابي خلاف سنة رسول الله ﷺ فقولوا بسنة رسول الله ﷺ ودعوا ما قلت »** — *"If you find in my book anything contrary to the Sunna of the Messenger of Allah ﷺ, say what the Sunna says, and leave what I said."* | al-Bayhaqī, *Ma'rifat as-Sunan wa-l-Āthār*, vol. 1 p. 217, from ar-Rabī' ibn Sulaymān |
+| **Aḥmad** | Abū Dāwūd asked him whether al-Awzā'ī followed the Sunna more closely than Mālik. He replied: **« لا تقلد دينك أحدا من هؤلاء، ما جاء عن النبي ﷺ وأصحابه فخذ به »** — *"Do not blindly follow any of them in your religion. What comes from the Prophet ﷺ and his Companions, take it."* | Abū Dāwūd, *Masā'il al-Imām Aḥmad*, no. 1793, p. 369 |
 
-> 💡 These sayings do not exempt the one who does not know from asking the scholars (al-Juwaynī); they remind us that no scholar is infallible.
+> 💡 These sayings do not exempt the one who does not know from asking the scholars (al-Juwaynī, *al-Waraqāt*, p. 30); they remind us that no scholar is infallible.
 
 ---
 
@@ -95,7 +95,7 @@ The imams themselves asked that their word not be put before the Sunna:
 <details>
 <summary>📜 Click for the answer</summary>
 
-**Ask a scholar**: *"So ask the people of the message if you do not know"* [An-Nahl : 43]. Al-Juwaynī counts the one who asks for a fatwa among those who follow a scholar.
+**Ask a scholar**: *"So ask the people of the message if you do not know"* [An-Nahl : 43]. Al-Juwaynī (*al-Waraqāt*, p. 30) counts the one who asks for a fatwa among those who follow a scholar.
 
 </details>
 
@@ -129,9 +129,9 @@ The Bedouin was not able to judge on his own: he was right to ask. His mistake w
 
 | Concept | Explanation |
 |---------|-------------|
-| 🎯 Taqlīd | Accepting someone's word without proof (al-Juwaynī) |
+| 🎯 Taqlīd | Accepting someone's word without proof (al-Juwaynī, *al-Waraqāt*, p. 30) |
 | ✅ Ittibā' | Following what rests on a proof (Ibn Khuwayz Mindād) |
-| 👤 Who follows | The one who lacks the tools of ijtihād; the scholar does not follow (al-Juwaynī) |
+| 👤 Who follows | The one who lacks the tools of ijtihād; the scholar does not follow (al-Juwaynī, *al-Waraqāt*, p. 30) |
 | 📖 Proof | ﴿ So ask the people of the message if you do not know ﴾ [An-Nahl : 43] |
 | ⚠️ Warning | The ignorant who give answers without knowledge (al-Bukhārī 100) |
 | 📜 The imams | Mālik, ash-Shāfi'ī and Aḥmad put the Sunna before their own opinion |
@@ -144,10 +144,12 @@ The Bedouin was not able to judge on his own: he was right to ask. His mistake w
 |------|--------|
 | **Sahih Al-Bukhari** — no. 100 and 2695-2696 | Imam Al-Bukhari |
 | **Sahih Muslim** — no. 1697-1698 and 2673 | Imam Muslim |
-| **Al-Waraqāt** | Imām al-Ḥaramayn al-Juwaynī |
-| **Jāmi' Bayān al-'Ilm wa Faḍlih** | Ibn 'Abd al-Barr |
-| **Ma'rifat as-Sunan wa-l-Āthār** | al-Bayhaqī |
-| **Masā'il al-Imām Aḥmad** | Abū Dāwūd |
+| **Al-Waraqāt** ('Abd al-Laṭīf al-'Abd ed.) — p. 30 | Imām al-Ḥaramayn al-Juwaynī |
+| **Jāmi' Bayān al-'Ilm wa Faḍlih** (az-Zuhayrī ed., Dār Ibn al-Jawzī) — vol. 1 p. 775; vol. 2 p. 992 | Ibn 'Abd al-Barr |
+| **Ma'rifat as-Sunan wa-l-Āthār** (Qal'ajī ed.) — vol. 1 p. 217 | al-Bayhaqī |
+| **Masā'il al-Imām Aḥmad** (Ṭāriq ibn 'Awaḍ Allāh ed., Maktabat Ibn Taymiyya) — no. 1793, p. 369 | Abū Dāwūd |
+
+> 💡 **Where do these words come from?** The scholars' words in this lesson were read in the books above, at the volumes and pages given. To go further, study these sources with a teacher: draw close to the scholars and trusted teachers of your town, and put your questions to them. ﴿ So ask the people of the message if you do not know ﴾ [An-Nahl : 43]
 
 ---
 

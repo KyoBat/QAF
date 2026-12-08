@@ -162,7 +162,7 @@ Mālik ibn al-Ḥuwayrith and young men of his age stay twenty days with the Pro
 <details>
 <summary>📜 Click for the answer</summary>
 
-**A word that refers to acts**: the word commands imitating his prayer; it is his acts that show how to pray. This is ash-Shāfi'ī (*ar-Risāla*, p. 92)'s second kind: the Sunna explains ﴿ And establish prayer ﴾ [Al-Baqarah : 43].
+**A word that refers to acts**: the word commands imitating his prayer; it is his acts that show how to pray. This is ash-Shāfi'ī's second kind (*ar-Risāla*, p. 92): the Sunna explains ﴿ And establish prayer ﴾ [Al-Baqarah : 43].
 
 </details>
 

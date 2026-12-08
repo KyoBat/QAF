@@ -15,7 +15,7 @@ Aucun texte n'ordonnait de rassembler le Coran en un livre. Aucun texte ne l'int
 
 ### Chez ash-Shāṭibī
 
-Dans *al-I'tiṣām*, ash-Shāṭibī classe en trois les raisons (*ma'nā munāsib*) auxquelles on rattache un statut :
+Dans *al-I'tiṣām* (t. 2 p. 609-610), ash-Shāṭibī classe en trois les raisons (*ma'nā munāsib*) auxquelles on rattache un statut :
 
 | Catégorie | Ce qu'en dit ash-Shāṭibī | Exemple qu'il donne |
 |-----------|---------------------------|---------------------|
@@ -23,7 +23,7 @@ Dans *al-I'tiṣām*, ash-Shāṭibī classe en trois les raisons (*ma'nā munā
 | ❌ **Ce que la Loi a rejeté** | *« Il n'y a aucun moyen de l'accepter »* | Voir l'exemple du roi plus bas |
 | 🔄 **Ce qu'aucun texte précis ne reconnaît ni ne rejette** | Accepté s'il s'accorde avec la manière dont la Loi agit, c'est-à-dire si la Loi a pris en compte, globalement, des raisons de ce genre | *« C'est ce qu'on appelle les intérêts non liés (al-maṣāliḥ al-mursala) »* |
 
-Ash-Shāṭibī résume : les intérêts non liés reviennent à *« prendre en compte une raison appropriée qu'aucun fondement précis ne vient attester »*.
+Ash-Shāṭibī (*al-I'tiṣām*, t. 2 p. 607) résume : les intérêts non liés reviennent à *« prendre en compte une raison appropriée qu'aucun fondement précis ne vient attester »*.
 
 ### Le talion : un intérêt reconnu
 
@@ -37,15 +37,15 @@ Ash-Shāṭibī résume : les intérêts non liés reviennent à *« prendre en 
 
 ## ❌ Un Intérêt Rejeté : le Roi et la Kaffāra
 
-Ash-Shāṭibī rapporte, d'après al-Ghazālī, l'histoire d'un grand savant entré chez un roi, qui l'interrogea sur le rapport conjugal en plein jour de Ramadan. Le savant lui dit : *« Tu dois jeûner deux mois consécutifs. »* Des juristes lui demandèrent ensuite pourquoi il n'avait pas commencé par l'affranchissement d'un esclave, puisque le roi en possédait d'innombrables. Il répondit : *« Si je lui avais dit d'affranchir un esclave, il l'aurait pris à la légère et en aurait affranchi encore et encore ; cela ne l'aurait pas retenu. »*
+Ash-Shāṭibī (*al-I'tiṣām*, t. 2 p. 609-610) rapporte, d'après al-Ghazālī, l'histoire d'un grand savant entré chez un roi, qui l'interrogea sur le rapport conjugal en plein jour de Ramadan. Le savant lui dit : *« Tu dois jeûner deux mois consécutifs. »* Des juristes lui demandèrent ensuite pourquoi il n'avait pas commencé par l'affranchissement d'un esclave, puisque le roi en possédait d'innombrables. Il répondit : *« Si je lui avais dit d'affranchir un esclave, il l'aurait pris à la légère et en aurait affranchi encore et encore ; cela ne l'aurait pas retenu. »*
 
-Le raisonnement semble habile : la kaffāra vise à dissuader, et le jeûne dissuade mieux un roi. Mais ash-Shāṭibī tranche :
+Le raisonnement semble habile : la kaffāra vise à dissuader, et le jeûne dissuade mieux un roi. Mais ash-Shāṭibī (*al-I'tiṣām*, t. 2 p. 610) tranche :
 
 > **« وهذه الفتيا باطلة، لأن العلماء بين قائلين : قائل بالتخيير، وقائل بالترتيب فيقدم العتق على الصيام، فتقديم الصيام بالنسبة إلى الغني لا قائل به »**
 >
 > *« Cette fatwa est nulle : les savants disent soit qu'on a le choix, soit qu'il faut un ordre où l'affranchissement passe avant le jeûne. Faire passer le jeûne en premier pour un riche, personne ne l'a dit. »*
 >
-> — ash-Shāṭibī, *al-I'tiṣām*
+> — ash-Shāṭibī, *al-I'tiṣām*, t. 2 p. 610
 
 > ⚠️ Un intérêt qui va contre ce que la Loi a fixé n'est pas un intérêt légal, même s'il paraît intelligent.
 
@@ -53,7 +53,7 @@ Le raisonnement semble habile : la kaffāra vise à dissuader, et le jeûne diss
 
 ## ⚖️ Les Savants et l'Intérêt Non Lié
 
-Ash-Shāṭibī rappelle que la question *« n'est pas l'objet d'un accord : les gens des Usul ont divergé sur quatre avis »* (*al-I'tiṣām*). Les trois premiers sont ceux que rapporte l'imam al-Juwaynī ; ash-Shāṭibī y ajoute celui d'al-Ghazālī :
+Ash-Shāṭibī rappelle que la question *« n'est pas l'objet d'un accord : les gens des Usul ont divergé sur quatre avis »* (*al-I'tiṣām*, t. 2 p. 607-608). Les trois premiers sont ceux que rapporte l'imam al-Juwaynī ; ash-Shāṭibī y ajoute celui d'al-Ghazālī :
 
 | Position | Ce qu'en dit ash-Shāṭibī |
 |----------|---------------------------|
@@ -64,7 +64,7 @@ Ash-Shāṭibī rappelle que la question *« n'est pas l'objet d'un accord : les
 
 ### Les conditions qu'en tire ash-Shāṭibī
 
-Après ses dix exemples, ash-Shāṭibī dégage ce qu'ils ont en commun (*al-I'tiṣām*) :
+Après ses dix exemples, ash-Shāṭibī dégage ce qu'ils ont en commun (*al-I'tiṣām*, t. 2 p. 627-628) :
 
 | Condition | Texte d'ash-Shāṭibī |
 |-----------|---------------------|
@@ -75,9 +75,9 @@ Après ses dix exemples, ash-Shāṭibī dégage ce qu'ils ont en commun (*al-I'
 
 ## 🏛️ Les Trois Niveaux des Intérêts
 
-Dans *al-Muwāfaqāt*, ash-Shāṭibī explique que les obligations de la Loi visent à préserver ses finalités dans la création, et que ces finalités sont de trois niveaux :
+Dans *al-Muwāfaqāt* (t. 2 p. 17), ash-Shāṭibī explique que les obligations de la Loi visent à préserver ses finalités dans la création, et que ces finalités sont de trois niveaux :
 
-| Niveau | Définition d'ash-Shāṭibī (*al-Muwāfaqāt*) | Exemples qu'il donne |
+| Niveau | Définition d'ash-Shāṭibī (*al-Muwāfaqāt*, t. 2 p. 17-22) | Exemples qu'il donne |
 |--------|-------------------------------------------|----------------------|
 | 🔴 **Nécessaires** (*ḍarūriyyāt*) | *« Indispensables à la bonne marche des intérêts de la religion et de ce monde : s'ils disparaissent, ce monde ne va plus droit, mais vers la corruption, les troubles et la perte de la vie »* | La foi, la prière, la zakat, le jeûne, le pèlerinage ; manger et boire |
 | 🟡 **De besoin** (*ḥājiyyāt*) | *« On en a besoin pour élargir et lever l'étroitesse qui mène le plus souvent à la gêne et à la peine »* | Les allègements pour le malade et le voyageur ; le salam |
@@ -89,7 +89,7 @@ Dans *al-Muwāfaqāt*, ash-Shāṭibī explique que les obligations de la Loi vi
 >
 > *« Les nécessités sont au nombre de cinq : la préservation de la religion, de la vie, de la descendance, des biens et de la raison. »*
 >
-> — ash-Shāṭibī, *al-Muwāfaqāt*
+> — ash-Shāṭibī, *al-Muwāfaqāt*, t. 2 p. 20
 
 | Nécessité | Ce qui la préserve, selon ash-Shāṭibī |
 |-----------|----------------------------------------|
@@ -103,7 +103,7 @@ Dans *al-Muwāfaqāt*, ash-Shāṭibī explique que les obligations de la Loi vi
 
 ## 📜 Deux Exemples Donnés par ash-Shāṭibī
 
-Ash-Shāṭibī illustre les intérêts non liés par dix exemples (*al-I'tiṣām*). Les deux premiers :
+Ash-Shāṭibī illustre les intérêts non liés par dix exemples (*al-I'tiṣām*, t. 2 p. 612-613). Les deux premiers :
 
 | Exemple | Ce qu'il en dit |
 |---------|-----------------|
@@ -128,7 +128,7 @@ Ash-Shāṭibī illustre les intérêts non liés par dix exemples (*al-I'tiṣ�
 <details>
 <summary>📜 Cliquez pour la réponse</summary>
 
-**Un intérêt rejeté** : il contredit ce que les savants ont établi pour la kaffāra. Ash-Shāṭibī juge la fatwa *« nulle »*.
+**Un intérêt rejeté** : il contredit ce que les savants ont établi pour la kaffāra. Ash-Shāṭibī (*al-I'tiṣām*, t. 2 p. 610) juge la fatwa *« nulle »*.
 
 </details>
 
@@ -137,7 +137,7 @@ Ash-Shāṭibī illustre les intérêts non liés par dix exemples (*al-I'tiṣ�
 <details>
 <summary>📜 Cliquez pour la réponse</summary>
 
-**Un intérêt non lié** : aucun texte ne l'ordonnait ni ne l'interdisait, et il préserve la religion. C'est le premier des dix exemples d'ash-Shāṭibī.
+**Un intérêt non lié** : aucun texte ne l'ordonnait ni ne l'interdisait, et il préserve la religion. C'est le premier des dix exemples d'ash-Shāṭibī (*al-I'tiṣām*, t. 2 p. 612).
 
 </details>
 
@@ -145,7 +145,7 @@ Ash-Shāṭibī illustre les intérêts non liés par dix exemples (*al-I'tiṣ�
 
 ## 💭 Réflexion
 
-Zayd a d'abord posé la question qui protège la religion : *« Comment faites-vous une chose que le Messager d'Allah ﷺ n'a pas faite ? »* Il n'a accepté qu'une fois convaincu que c'était un bien. Ash-Shāṭibī consacre justement ce chapitre à distinguer les intérêts non liés des innovations (*al-I'tiṣām*) : l'intérêt non lié sert une finalité que la Loi poursuit déjà, et il n'a aucune place dans les actes d'adoration.
+Zayd a d'abord posé la question qui protège la religion : *« Comment faites-vous une chose que le Messager d'Allah ﷺ n'a pas faite ? »* Il n'a accepté qu'une fois convaincu que c'était un bien. Ash-Shāṭibī (*al-I'tiṣām*, t. 2 p. 607-628) consacre justement ce chapitre à distinguer les intérêts non liés des innovations (*al-I'tiṣām*) : l'intérêt non lié sert une finalité que la Loi poursuit déjà, et il n'a aucune place dans les actes d'adoration.
 
 ---
 
@@ -153,10 +153,10 @@ Zayd a d'abord posé la question qui protège la religion : *« Comment faites-v
 
 | Concept | Explication |
 |---------|-------------|
-| 🎯 Définition | Une raison appropriée qu'aucun fondement précis n'atteste, mais du genre de celles que la Loi prend en compte (ash-Shāṭibī) |
+| 🎯 Définition | Une raison appropriée qu'aucun fondement précis n'atteste, mais du genre de celles que la Loi prend en compte (ash-Shāṭibī, *al-I'tiṣām*, t. 2 p. 607) |
 | 📊 Trois catégories | Reconnue, rejetée, non liée |
 | ⚖️ Divergence | Rejet, acceptation par Mālik, acceptation conditionnelle par ash-Shāfi'ī, distinction d'al-Ghazālī |
-| 🏛️ Niveaux | Nécessaire, de besoin, de raffinement (*al-Muwāfaqāt*) |
+| 🏛️ Niveaux | Nécessaire, de besoin, de raffinement (*al-Muwāfaqāt*, t. 2 p. 17-22) |
 | 🔐 Cinq nécessités | Religion, vie, descendance, biens, raison |
 | 📖 Exemple | Le rassemblement du Coran par Abū Bakr |
 
@@ -167,8 +167,10 @@ Zayd a d'abord posé la question qui protège la religion : *« Comment faites-v
 | Ouvrage | Auteur |
 |---------|--------|
 | **Sahih Al-Bukhari** — n° 4986 et 4987 | Imam Al-Bukhari |
-| **Al-I'tiṣām** | ash-Shāṭibī |
-| **Al-Muwāfaqāt** | ash-Shāṭibī |
+| **Al-I'tiṣām** (éd. al-Hilālī, Dār Ibn 'Affān) — t. 2 p. 607-613 et 627-628 | ash-Shāṭibī |
+| **Al-Muwāfaqāt** (éd. Mashhūr Āl Salmān, Dār Ibn 'Affān) — t. 2 p. 17-22 | ash-Shāṭibī |
+
+> 💡 **D'où viennent ces paroles ?** Les paroles de savants de cette leçon ont été lues dans les ouvrages ci-dessus, aux tomes et pages indiqués. Pour aller plus loin, étudie ces sources auprès d'un maître : rapproche-toi des savants et des enseignants de confiance de ta ville, et pose-leur tes questions. ﴿ Demandez donc aux gens du rappel si vous ne savez pas ﴾ [An-Nahl : 43]
 
 ---
 

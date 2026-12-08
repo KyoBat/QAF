@@ -17,9 +17,9 @@ Les uns ont suivi la lettre de l'ordre, les autres ce qu'ils ont compris de son 
 >
 > *« L'ijtihād, c'est déployer tout son effort pour atteindre le but recherché. »*
 >
-> — al-Juwaynī, *al-Waraqāt*
+> — al-Juwaynī, *al-Waraqāt*, p. 31
 
-Rappelle-toi la leçon 5 : pour ash-Shāfi'ī, *« l'ijtihād et l'analogie sont deux noms pour une même réalité »* (*ar-Risāla*, § 1324).
+Rappelle-toi la leçon 5 : pour ash-Shāfi'ī, *« l'ijtihād et l'analogie sont deux noms pour une même réalité »* (*ar-Risāla*, § 1324, p. 477).
 
 ---
 
@@ -33,7 +33,7 @@ Rappelle-toi la leçon 5 : pour ash-Shāfi'ī, *« l'ijtihād et l'analogie sont
 
 ### Chaque mujtahid a-t-il raison ?
 
-Al-Juwaynī rapporte deux avis (*al-Waraqāt*) :
+Al-Juwaynī rapporte deux avis (*al-Waraqāt*, p. 31) :
 
 | Avis | Ce qu'en dit al-Juwaynī |
 |------|-------------------------|
@@ -70,7 +70,7 @@ Le Prophète ﷺ raconte une autre affaire. Deux femmes avaient chacune un fils 
 
 ### Selon ash-Shāfi'ī
 
-Ash-Shāfi'ī énumère, dans *ar-Risāla* (§ 1469-1473), ce que doit réunir celui qui pratique l'analogie :
+Ash-Shāfi'ī énumère, dans *ar-Risāla* (§ 1469-1473, p. 509-510), ce que doit réunir celui qui pratique l'analogie :
 
 | Condition | Texte d'ash-Shāfi'ī |
 |-----------|---------------------|
@@ -82,13 +82,13 @@ Ash-Shāfi'ī énumère, dans *ar-Risāla* (§ 1469-1473), ce que doit réunir c
 
 ### Selon al-Juwaynī
 
-Pour le mufti, al-Juwaynī exige *« qu'il connaisse le fiqh, ses fondements et ses branches, ses divergences et ses écoles ; qu'il possède pleinement les outils de l'ijtihād ; qu'il sache ce dont on a besoin pour tirer les statuts, l'interprétation des versets et des hadiths qui portent sur les statuts »* (*al-Waraqāt*).
+Pour le mufti, al-Juwaynī (*al-Waraqāt*, p. 29) exige *« qu'il connaisse le fiqh, ses fondements et ses branches, ses divergences et ses écoles ; qu'il possède pleinement les outils de l'ijtihād ; qu'il sache ce dont on a besoin pour tirer les statuts, l'interprétation des versets et des hadiths qui portent sur les statuts »* (*al-Waraqāt*).
 
 ---
 
 ## 🔍 Où l'Ijtihād a-t-il sa Place ?
 
-Ash-Shāfi'ī : *« Pour tout ce qui arrive à un musulman, il existe un statut qui s'impose, ou une indication sur le chemin de la vérité. S'il y a un statut, il doit le suivre ; s'il n'y en a pas de précis, on cherche l'indication par l'effort d'interprétation »* (*ar-Risāla*, § 1326).
+Ash-Shāfi'ī (*ar-Risāla*, p. 476-477) : *« Pour tout ce qui arrive à un musulman, il existe un statut qui s'impose, ou une indication sur le chemin de la vérité. S'il y a un statut, il doit le suivre ; s'il n'y en a pas de précis, on cherche l'indication par l'effort d'interprétation »* (*ar-Risāla*, § 1326).
 
 | Situation | Ce qu'on fait |
 |-----------|---------------|
@@ -122,7 +122,7 @@ Ash-Shāfi'ī : *« Pour tout ce qui arrive à un musulman, il existe un statut 
 <details>
 <summary>📜 Cliquez pour la réponse</summary>
 
-**Il n'a pas les outils.** Ash-Shāfi'ī exige de connaître *« les sunnas passées, les paroles des Anciens, le consensus des gens et leurs divergences, et la langue des Arabes »* (*ar-Risāla*, § 1471). La leçon 11 dit ce qu'il doit faire : demander aux savants.
+**Il n'a pas les outils.** Ash-Shāfi'ī (*ar-Risāla*, p. 509-510) exige de connaître *« les sunnas passées, les paroles des Anciens, le consensus des gens et leurs divergences, et la langue des Arabes »* (*ar-Risāla*, § 1471). La leçon 11 dit ce qu'il doit faire : demander aux savants.
 
 </details>
 
@@ -130,7 +130,7 @@ Ash-Shāfi'ī : *« Pour tout ce qui arrive à un musulman, il existe un statut 
 
 ## 💭 Réflexion
 
-Ash-Shāfi'ī demande au mujtahid de *« ne pas refuser d'écouter celui qui le contredit »*. L'ijtihād n'est pas l'assurance d'avoir raison : c'est un effort sincère, récompensé même dans l'erreur, et qui reste ouvert à la correction.
+Ash-Shāfi'ī (*ar-Risāla*, p. 510) demande au mujtahid de *« ne pas refuser d'écouter celui qui le contredit »*. L'ijtihād n'est pas l'assurance d'avoir raison : c'est un effort sincère, récompensé même dans l'erreur, et qui reste ouvert à la correction.
 
 ---
 
@@ -138,10 +138,10 @@ Ash-Shāfi'ī demande au mujtahid de *« ne pas refuser d'écouter celui qui le 
 
 | Concept | Explication |
 |---------|-------------|
-| 🎯 Définition | Déployer tout son effort pour atteindre le but (al-Juwaynī) |
+| 🎯 Définition | Déployer tout son effort pour atteindre le but (al-Juwaynī, *al-Waraqāt*, p. 31) |
 | ⚖️ Récompense | Deux s'il a raison, une s'il se trompe (al-Bukhārī 7352) |
-| 🔍 Domaine | Là où aucun statut précis n'existe (ash-Shāfi'ī) |
-| 📋 Conditions | Le Livre, la Sunna, le consensus et les divergences, la langue arabe, une raison saine, l'écoute (ash-Shāfi'ī) |
+| 🔍 Domaine | Là où aucun statut précis n'existe (ash-Shāfi'ī, *ar-Risāla*, p. 476-477) |
+| 📋 Conditions | Le Livre, la Sunna, le consensus et les divergences, la langue arabe, une raison saine, l'écoute (ash-Shāfi'ī, *ar-Risāla*, p. 509-510) |
 | 📜 Exemple | Les Banū Qurayẓa ; Dāwūd et Sulaymān |
 
 ---
@@ -152,8 +152,10 @@ Ash-Shāfi'ī demande au mujtahid de *« ne pas refuser d'écouter celui qui le 
 |---------|--------|
 | **Sahih Al-Bukhari** — n° 946, 3427 et 7352 | Imam Al-Bukhari |
 | **Sahih Muslim** — n° 1716, 1720 et 1770 | Imam Muslim |
-| **Ar-Risāla** | ash-Shāfi'ī |
-| **Al-Waraqāt** | Imām al-Ḥaramayn al-Juwaynī |
+| **Ar-Risāla** (éd. Aḥmad Shākir, al-Ḥalabī) — p. 476-477 et 509-510 | ash-Shāfi'ī |
+| **Al-Waraqāt** (éd. 'Abd al-Laṭīf al-'Abd) — p. 29-31 | Imām al-Ḥaramayn al-Juwaynī |
+
+> 💡 **D'où viennent ces paroles ?** Les paroles de savants de cette leçon ont été lues dans les ouvrages ci-dessus, aux tomes et pages indiqués. Pour aller plus loin, étudie ces sources auprès d'un maître : rapproche-toi des savants et des enseignants de confiance de ta ville, et pose-leur tes questions. ﴿ Demandez donc aux gens du rappel si vous ne savez pas ﴾ [An-Nahl : 43]
 
 ---
 
