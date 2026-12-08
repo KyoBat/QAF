@@ -1,394 +1,252 @@
 /**
- * Lesson 014: Taqwa and Good Character
- * اتق الله حيثما كنت
- * 
- * Hadith of Abū Dharr al-Ghifārī and Mu'ādh ibn Jabal رضي الله عنهما
- * Source: Tirmidhi 1987, Ahmad 21354
+ * Hadith Sciences - Lesson 014: البر حسن الخلق
+ * Taqwa and Good Character
+ * English Content - Academic methodology with verified references
  */
 
-export const content = `
-## 1. Introduction and Context
+export const content = `# 📜 Taqwa and Good Character — الْبِرُّ حُسْنُ الْخُلُقِ
 
-### A Comprehensive Guidance for Life
-
-This great hadith constitutes a complete prophetic guidance that encompasses the three fundamental dimensions of a Muslim's life: their relationship with Allah, their relationship with themselves, and their relationship with others.
-
-The Prophet ﷺ addressed these words to two of his most illustrious Companions, Abū Dharr and Mu'ādh رضي الله عنهما, transmitting to them a spiritual provision for life's journey.
-
-This hadith is considered by scholars as one of the foundations of Islamic ethics, as it unites piety towards Allah (التقوى), repentance and rectification of faults (التوبة), and excellence in behavior with others (حسن الخلق).
+> An-Nawwās ibn Sam'ān lives **a whole year** in Medina with the Prophet ﷺ, without ever settling there for good. Why? *"Nothing prevented me from emigrating except the questions: whoever among us had emigrated no longer asked the Messenger of Allah ﷺ questions."* So he remains a visitor, to keep the right to ask. And one day, he asks the question of his life: what is goodness, and what is sin? (Muslim 2553).
 
 ---
 
-## 2. Complete Text of the Hadith
+## 📖 Text of the Hadith
 
-### In Arabic with Full Tashkil
+### 🔷 Vocalised Arabic Text
 
-<div dir="rtl" lang="ar" class="hadith-text">
+On the authority of **an-Nawwās ibn Sam'ān al-Anṣārī** رضي الله عنه: I asked the Messenger of Allah ﷺ about righteousness and sin. He said:
 
-عَنْ أَبِي ذَرٍّ جُنْدُبِ بْنِ جُنَادَةَ وَأَبِي عَبْدِ الرَّحْمَنِ مُعَاذِ بْنِ جَبَلٍ رَضِيَ اللَّهُ عَنْهُمَا عَنْ رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ قَالَ :
+**« الْبِرُّ حُسْنُ الْخُلُقِ وَالإِثْمُ مَا حَاكَ فِي صَدْرِكَ وَكَرِهْتَ أَنْ يَطَّلِعَ عَلَيْهِ النَّاسُ »**
 
-« اتَّقِ اللَّهَ حَيْثُمَا كُنْتَ، وَأَتْبِعِ السَّيِّئَةَ الحَسَنَةَ تَمْحُهَا، وَخَالِقِ النَّاسَ بِخُلُقٍ حَسَنٍ »
-
-</div>
-
-### Precise English Translation
-
-On the authority of Abū Dharr Jundub ibn Junāda and Abū 'Abd ar-Raḥmān Mu'ādh ibn Jabal رضي الله عنهما, the Messenger of Allah ﷺ said:
-
-> "Fear Allah wherever you are, follow up a bad deed with a good deed and it will erase it, and treat people with good character."
-
-### References and Authentication
-
-| Source | Number | Grade |
-|--------|--------|-------|
-| Jāmi' at-Tirmidhi | 1987 | Hasan |
-| Musnad Ahmad | 21354 | Hasan |
-| Ad-Dārimi | 2791 | Hasan |
-| Al-Hakim | 179 | Sahih according to his criteria |
+*"Righteousness is good character; and sin is what stirs in your chest and that you would hate for people to find out about."*
 
 ---
 
-## 3. Biography of the Narrators
+### 📚 Classification of the Hadith (Takhrīj)
 
-### Abū Dharr al-Ghifārī رضي الله عنه
+| Source | Number | Status |
+|--------|--------|--------|
+| **Ṣaḥīḥ Muslim** | 2553 | ✅ Authentic |
 
-**Full name**: Jundub ibn Junāda al-Ghifārī
-
-**Conversion**: Among the very first to embrace Islam (the 4th or 5th)
-
-**Particularities**:
-- Known for his extreme asceticism (الزهد)
-- His complete honesty and refusal of falsehood
-- Defender of the poor and opposed to hoarding wealth
-- The Prophet ﷺ said of him: "The earth has not carried and the sky has not covered a more truthful man than Abū Dharr"
-
-**Death**: In 32 AH (652 CE) at ar-Rabadha, living in seclusion by his choice
-
-### Mu'ādh ibn Jabal رضي الله عنه
-
-**Full name**: Abū 'Abd ar-Raḥmān Mu'ādh ibn Jabal al-Anṣārī
-
-**Birth**: Around 603 CE in Medina
-
-**Distinction**:
-- The most knowledgeable of the Ummah regarding halal and haram
-- The Prophet ﷺ sent him to Yemen as judge and teacher
-- Will be resurrected on the Day of Judgment ahead of the scholars "by an arrow's throw"
-
-**Qualities**:
-- Exceptional knowledge
-- Wisdom in judgment
-- Eloquence and clarity of expression
-
-**Death**: In 18 AH (639 CE) during the plague of Emmaus (طاعون عمواس)
+> 💡 **Why not "Fear Allah wherever you are"?** This famous hadith (at-Tirmidhī 1987) has a **disputed** chain. Ibn Rajab explains in *Jāmi' al-'Ulūm wa-l-Ḥikam* that ad-Dāraquṭnī preferred the version without a Companion, and that its narrator, Maymūn ibn Abī Shabīb, did not hear from any Companion. Its three ideas (taqwa, the good deed that erases the bad one, good character) are found in authentic texts: these are what this lesson studies.
 
 ---
 
-## 4. Linguistic Analysis and Vocabulary
+## 🎓 Status of this Hadith
 
-### Study of Key Terms
+### 📌 Statements of the Scholars
 
-| Arabic Term | Transliteration | Linguistic Meaning |
-|-------------|-----------------|-------------------|
-| اتَّقِ | ittaqi | Fear, protect yourself (imperative) |
-| التقوى | at-taqwā | Pious fear, God-consciousness |
-| حَيْثُمَا | ḥaythumā | Wherever, in any place |
-| أَتْبِعْ | atbi' | Follow up (imperative) |
-| السَّيِّئَة | as-sayyi'a | The bad deed |
-| الحَسَنَة | al-ḥasana | The good deed |
-| تَمْحُهَا | tamḥuhā | It will erase it |
-| خَالِقْ | khāliq | Treat, deal with (imperative) |
-| خُلُق حَسَن | khuluq ḥasan | Good character, fine manners |
+| Scholar | What he said | Where to read it |
+|---------|--------------|------------------|
+| **Imam An-Nawawī** رحمه الله | The scholars say that **al-birr** refers to keeping ties with relatives, gentleness, kindness, good companionship and obedience: *"these are the foundations of good character."* | *Sharḥ Ṣaḥīḥ Muslim* |
+| **Imam An-Nawawī** رحمه الله | *"'What stirs in your chest': what moves and hesitates in it, which the chest is not at ease with, and which leaves in the heart a doubt and the fear that it is a sin."* | *Sharḥ Ṣaḥīḥ Muslim* |
 
-### Origin of the Word Taqwa
+### 📌 Taqwa and good character: the door of Paradise
 
-The word **تقوى** (taqwā) comes from the root **و-ق-ي** which means "to protect, to guard."
+The Prophet ﷺ was asked what most causes people to enter Paradise. He replied: **« تَقْوَى اللَّهِ وَحُسْنُ الْخُلُقِ »** — *"Fear of Allah and good character."* — at-Tirmidhī (2004)
 
-Taqwa therefore means: placing between oneself and Allah's anger a protection by obeying His commands and avoiding His prohibitions.
+| # | Dimension | Text |
+|---|-----------|------|
+| 1️⃣ | **Taqwa**: the relationship with Allah | "Fear of Allah…" (at-Tirmidhī 2004) |
+| 2️⃣ | **The good deed after the fault**: the relationship with oneself | "Indeed, good deeds do away with misdeeds" (Hud : 114) |
+| 3️⃣ | **Good character**: the relationship with people | "Righteousness is good character" (Muslim 2553) |
 
 ---
 
-## 5. In-Depth Explanation (Sharh)
+## 🔍 Linguistic Analysis
 
-### Imam An-Nawawi رحمه الله
+### 📜 Key Vocabulary
 
-An-Nawawi comments in Al-Arba'īn:
+| Term | Transliteration | Meaning |
+|------|-----------------|---------|
+| **الْبِرّ** | al-birr | Righteousness, beneficent piety |
+| **حُسْن الْخُلُق** | ḥusn al-khuluq | Good character |
+| **الإِثْم** | al-ithm | Sin |
+| **حَاكَ** | ḥāka | Stirred, worked (in the heart) |
+| **صَدْرِك** | ṣadrik | Your chest |
+| **يَطَّلِعَ** | yaṭṭali'a | That he finds out, sees |
 
-> "This hadith is of considerable importance. It contains essential recommendations and unites the rights of Allah and the rights of servants. The first recommendation concerns the relationship with Allah through Taqwa, the second concerns the relationship with oneself through repentance and rectification, and the third concerns the relationship with creation through good conduct."
+### 🔎 Origin of the Word Taqwa
 
-> "The expression 'ḥaythumā kunta' (wherever you are) indicates that Taqwa must be maintained at all times, in all places, in public and in private."
-
-### Imam Ibn Rajab al-Hanbali رحمه الله
-
-In Jāmi' al-'Ulūm wal-Ḥikam, Ibn Rajab develops:
-
-> "This hadith contains all the foundations of Islamic ethics. Taqwa is the foundation of all good, for whoever fears Allah does what He commands and leaves what He forbids, in secret as in public."
-
-> "As for following up the bad deed with a good one, this includes sincere repentance (التوبة النصوح) and the good works that erase sins, like the five prayers, fasting Ramadan, and other acts of worship."
-
-### Imam Al-Mubarakfuri رحمه الله
-
-In Tuḥfat al-Aḥwadhī, he explains:
-
-> "The statement 'khāliq an-nās bi khuluqin ḥasan' (treat people with good character) encompasses all social interactions: gentleness, forbearance, forgiveness, cheerfulness, kindness in words and deeds, helping others, and repelling harm with good."
-
-### Imam Ibn al-Qayyim رحمه الله
-
-In his works, Ibn al-Qayyim clarifies:
-
-> "Taqwa is the spirit of religion and the secret of success in this world and the Hereafter. It is of two degrees: public Taqwa, which prevents apparent sins, and private Taqwa, which prevents hidden sins. The second is higher and more difficult."
+The word **تقوى** comes from the root **و-ق-ي** (to protect, to guard oneself): protecting oneself from Allah's anger by obeying His commands and avoiding His prohibitions.
 
 ---
 
-## 6. The Three Recommendations of the Hadith
+## 📚 Detailed Explanation
 
-### First Recommendation: Taqwa
+### 🔷 Sin has two signs
 
-**"Fear Allah wherever you are"**
+| Sign | Explanation |
+|------|-------------|
+| **It stirs in the chest** | The heart hesitates and fears it is a sin (an-Nawawī) |
+| **One would want to hide it** | "… and that you would hate for people to find out about" |
 
-This recommendation implies:
+> The hadith gives an inner compass. But it does not replace knowledge: it helps the one who hesitates over a matter he cannot settle.
 
-1. **Taqwa in all places**: in public and in private
-2. **Taqwa at all times**: day and night
-3. **Taqwa in all situations**: ease and hardship
-4. **Taqwa at all levels**: heart, tongue, and limbs
+### 🔷 Definitions of Taqwa reported by Ibn Rajab
 
-### Second Recommendation: Rectification
+| Who | Definition |
+|-----|------------|
+| **Ṭalq ibn Ḥabīb** | *"Taqwa is to obey Allah upon a light from Allah, hoping for His reward, and to leave disobedience to Allah upon a light from Allah, fearing His punishment."* |
+| **'Umar ibn 'Abd al-'Azīz** | *"Taqwa is not fasting by day and praying by night while mixing up the rest; it is leaving what Allah has forbidden and doing what He has made obligatory. Whatever good one receives after that is good upon good."* |
+| **Ibn Mas'ūd**, on "fear Allah as He should be feared" [Al 'Imran : 102] | *"That He be obeyed and not disobeyed, remembered and not forgotten, thanked and not denied."* (Ibn Rajab specifies that these words are Ibn Mas'ūd's and not the Prophet's ﷺ) |
 
-**"Follow up a bad deed with a good deed and it will erase it"**
+### 🔷 The Degrees of Taqwa according to Ibn Rajab
 
-This includes:
-- Sincere repentance (التوبة)
-- Good works that erase sins
-- Ablution and prayers
-- Charity and fasting
-- Any good deed performed after a sin
+| Degree | Content |
+|--------|---------|
+| **Complete taqwa** | Fulfilling obligations, leaving prohibitions and doubtful matters |
+| **The highest degree** | Adding recommended acts and leaving what is disliked |
 
-### Third Recommendation: Good Character
+### 🔷 Deeds that Wipe Away Faults (المكفرات)
 
-**"Treat people with good character"**
-
-Manifestations of good character:
-- A smiling and welcoming face
-- Gentle and kind speech
-- Patience with others' wrongs
-- Forgiveness and clemency
-- Help and mutual support
-
----
-
-## 7. The Definition of Taqwa According to the Salaf
-
-### Definition of Talq ibn Habib رحمه الله
-
-> "Taqwa is to act in obedience to Allah, upon a light from Allah, hoping for Allah's reward; and to leave disobedience to Allah, upon a light from Allah, fearing Allah's punishment."
-
-### Definition of 'Ali ibn Abi Talib رضي الله عنه
-
-> "Taqwa is: fear of the Majestic (الجليل), acting according to the Revelation (التنزيل), contentment with little (القليل), and preparation for the day of departure (يوم الرحيل)."
-
-### Definition of Ibn Mas'ūd رضي الله عنه
-
-> "Taqwa of Allah is that He be obeyed and not disobeyed, remembered and not forgotten, thanked and not denied."
+| Deed | Proof |
+|------|-------|
+| **The five prayers, Friday, Ramadan** | *"… wipe out what is between them, as long as major sins are avoided"* (Muslim 233) |
+| **Ablution done well** | *"His faults come out of his body, even from under his nails"* (Muslim 245) |
+| **'Umra and Hajj** | *"'Umra to the next 'Umra wipes out what is between them, and the accepted Hajj has no reward but Paradise"* (al-Bukhārī 1773) |
 
 ---
 
-## 8. The Levels of Taqwa
+## 📖 Supporting Evidence
 
-### First Level: Avoiding Sins
+### From the Quran
 
-This is the fundamental level:
-- Abandoning major sins (الكبائر)
-- Avoiding minor sins (الصغائر)
-- Fleeing from manifest prohibitions
+#### 1. Good Deeds Do Away with Misdeeds
 
-### Second Level: Fulfilling Obligations
+A man had kissed a woman. He came to confess it to the Prophet ﷺ. Allah sent down this verse. The man asked: *"Messenger of Allah, is this for me alone?"* He replied: *"For all of my community."* — al-Bukhārī (526)
 
-This level includes:
-- The five prayers at their times
-- Fasting Ramadan
-- Obligatory Zakat
-- Hajj for those who are able
-- All religious duties
+> **﴿ وَأَقِمِ الصَّلَاةَ طَرَفَيِ النَّهَارِ وَزُلَفًا مِّنَ اللَّيْلِ ۚ إِنَّ الْحَسَنَاتِ يُذْهِبْنَ السَّيِّئَاتِ ﴾**
+>
+> *"And establish prayer at the two ends of the day and at the approach of the night. Indeed, good deeds do away with misdeeds."*
+>
+> — **[Hud : 114]**
 
-### Third Level: Avoiding Doubtful Matters
+#### 2. A Way Out for the One who Fears Allah
 
-A higher level:
-- Staying away from ambiguous things
-- Taking a margin of safety
-- Preferring caution
+> **﴿ وَمَن يَتَّقِ اللَّهَ يَجْعَل لَّهُ مَخْرَجًا ﴾**
+>
+> *"And whoever fears Allah - He will make for him a way out"*
+>
+> — **[At-Talaq : 2]**
 
-### Fourth Level: Leaving the Superfluous
+### From the Sunnah
 
-The highest degree:
-- Turning away from what does not concern one
-- Focusing on essentials
-- Purifying the heart from all blameworthy attachments
+#### Good Character
 
----
-
-## 9. Good Deeds Erase Bad Deeds
-
-### Quranic Foundation
-
-Allah تعالى says:
-
-<div dir="rtl" lang="ar">
-وَأَقِمِ الصَّلَاةَ طَرَفَيِ النَّهَارِ وَزُلَفًا مِّنَ اللَّيْلِ ۚ إِنَّ الْحَسَنَاتِ يُذْهِبْنَ السَّيِّئَاتِ ۚ ذَٰلِكَ ذِكْرَىٰ لِلذَّاكِرِينَ
-</div>
-
-"And establish prayer at the two ends of the day and at the approach of the night. Indeed, good deeds do away with misdeeds. That is a reminder for those who remember." [Hūd: 114]
-
-### Expiating Actions (المكفرات)
-
-| Action | Proof |
-|--------|-------|
-| The five prayers | "The five prayers... expiate what is between them" [Muslim] |
-| Friday to Friday | "From one Friday to the next is an expiation for what is between them" [Muslim] |
-| Ramadan to Ramadan | "From one Ramadan to another" [Muslim] |
-| Accepted Hajj | "Has no reward except Paradise" [Bukhari] |
-| Ablution | "Sins come out with the water" [Muslim] |
-| Charity | "Charity extinguishes sin as water extinguishes fire" [Tirmidhi] |
-
-### Conditions for Erasure
-
-For good deeds to erase bad deeds:
-
-1. **Avoiding major sins**: they require specific repentance
-2. **Sincerity**: the action must be for Allah
-3. **Conformity**: according to the Sunnah of the Prophet ﷺ
+> **« إِنَّ مِنْ خِيَارِكُمْ أَحْسَنَكُمْ أَخْلاَقًا »**
+>
+> *"The best of you are those with the best character."*
+>
+> — **[Al-Bukhārī (3559)]**
 
 ---
 
-## 10. Good Character (حُسْن الخُلُق)
+## 🌍 Contemporary Applications
 
-### Definition of Good Character
-
-The Prophet ﷺ described good character:
-
-<div dir="rtl" lang="ar">
-البِرُّ حُسْنُ الخُلُقِ، وَالإِثْمُ مَا حَاكَ فِي صَدْرِكَ وَكَرِهْتَ أَنْ يَطَّلِعَ عَلَيْهِ النَّاسُ
-</div>
-
-"Righteousness is good character. And sin is what wavers in your heart and you dislike that people would discover it." [Muslim]
-
-### Manifestations of Good Character
-
-| Aspect | Manifestation |
-|--------|---------------|
-| The face | Smiling, welcoming |
-| Speech | Kind, respectful, truthful |
-| Attitude | Humble, patient, forgiving |
-| Actions | Generous, helpful, just |
-| The heart | Free from grudges, envy, arrogance |
-
-### The Merit of Good Character
-
-The Prophet ﷺ said:
-
-<div dir="rtl" lang="ar">
-إِنَّ مِنْ أَحَبِّكُمْ إِلَيَّ وَأَقْرَبِكُمْ مِنِّي مَجْلِسًا يَوْمَ القِيَامَةِ أَحَاسِنَكُمْ أَخْلاقًا
-</div>
-
-"Indeed, the most beloved of you to me and the nearest of you to me in sitting on the Day of Resurrection are those of you with the best character." [Tirmidhi]
-
----
-
-## 11. Taqwa in Private: The Ultimate Test
-
-### The Importance of Private Taqwa
-
-True Taqwa is manifested when one is alone:
-
-- No human observer, only Allah's gaze
-- No reputation to protect, only sincerity
-- This is where true faith is revealed
-
-### The Hadith of the Three in the Cave
-
-The Prophet ﷺ narrated the story of three men trapped in a cave. One of them invoked Allah by a good deed done in secret: he had renounced committing a sin with a woman when he had every means to do so, solely out of fear of Allah. [Bukhari and Muslim]
-
-### Statement of 'Umar ibn al-Khattab رضي الله عنه
-
-> "Take account of yourselves before you are taken to account, weigh your deeds before they are weighed, and prepare for the great presentation before Allah."
-
----
-
-## 12. Contemporary Practical Applications
-
-### In Professional Life
-
-| Situation | Application of Taqwa |
-|-----------|----------------------|
-| Alone in the office | Work with the same diligence |
-| Transactions | Honesty even without supervision |
-| Internet | Avoid what displeases Allah |
-| Money | Not accepting the haram |
-
-### In Personal Life
+### 📱 Taqwa in Secret
 
 | Situation | Application |
 |-----------|-------------|
-| With family | Patience and good character |
-| In front of screens | Taqwa of the eyes and heart |
-| On social media | Truthfulness and respect |
-| Facing temptation | Remember that Allah sees |
+| Alone at the office | Working with the same diligence |
+| Transaction | Honesty even without supervision |
+| Internet | What I would hate people to find out about, I avoid |
+| Money | Not accepting the haram |
 
-### After Committing a Sin
+### 💼 Good Character
+
+| Aspect | Manifestation |
+|--------|---------------|
+| **The face** | Smiling, welcoming |
+| **Speech** | Gentle, respectful |
+| **Attitude** | Humble, patient |
+| **Deeds** | Generous, helpful |
+
+### 🔄 After a Sin
 
 | Step | Action |
 |------|--------|
-| 1 | Immediate regret (الندم) |
-| 2 | Seeking forgiveness (الاستغفار) |
-| 3 | Reparative good deed |
-| 4 | Resolution not to repeat |
-| 5 | Restitution if necessary |
+| 1️⃣ | Regret (الندم) |
+| 2️⃣ | Asking forgiveness (الاستغفار) |
+| 3️⃣ | A good deed: "good deeds do away with misdeeds" |
+| 4️⃣ | Resolving not to do it again |
+| 5️⃣ | Restitution if another's right is at stake |
 
 ---
 
-## 13. Summary and Essential Points
+## ⚠️ Mistakes to Avoid
 
-### The Three Pillars of the Hadith
-
-1. **Taqwa**: Fear Allah everywhere and always
-2. **Rectification**: Erase sins with good deeds
-3. **Good Character**: Treat people with excellence
-
-### Major Teachings
-
-| Teaching | Explanation |
-|----------|-------------|
-| Taqwa is permanent | In public and in private |
-| The door of repentance is open | Good deeds erase bad deeds |
-| Good character is worship | It is a right of creation |
-| These three recommendations are linked | They form a coherent whole |
-
-### Complementary Quranic Verse
-
-Allah تعالى says:
-
-<div dir="rtl" lang="ar">
-وَمَن يَتَّقِ اللَّهَ يَجْعَل لَّهُ مَخْرَجًا ۝ وَيَرْزُقْهُ مِنْ حَيْثُ لَا يَحْتَسِبُ
-</div>
-
-"And whoever fears Allah - He will make for him a way out and will provide for him from where he does not expect." [At-Talaq: 2-3]
-
-### Daily Application
-
-- Remember that Allah sees you at all times
-- After every fault, hasten to do good
-- Constantly improve your character with people
-- Make Taqwa the companion of every moment
-- Invoke Allah to grant you Taqwa
+| Mistake | Correction |
+|---------|------------|
+| Taqwa only in public | "… that you would hate for people to find out about": taqwa is also measured in secret |
+| Sinning, then despairing | Follow it with a good deed: it is "for all of my community" |
+| Prayer and fasting, but bad character | 'Umar ibn 'Abd al-'Azīz: taqwa is not only fasting and prayer |
+| Selective good character | With everyone, not only those close to us |
 
 ---
 
-**اللَّهُمَّ آتِ نَفْسِي تَقْوَاهَا، وَزَكِّهَا أَنْتَ خَيْرُ مَنْ زَكَّاهَا، أَنْتَ وَلِيُّهَا وَمَوْلاهَا**
+## ❓ Frequently Asked Questions
 
-*"O Allah! Grant my soul its Taqwa, and purify it, You are the Best to purify it, You are its Protector and Master."*
-[Muslim]
+### "How do I maintain Taqwa in private?"
+
+| Means | Application |
+|-------|-------------|
+| **Remembering that Allah sees** | See lesson 2 (Ihsan) |
+| **Listening to one's chest** | What stirs in it is a signal (Muslim 2553) |
+| **Self-examination** | Daily muhāsaba |
+| **Supplication** | Asking Allah for taqwa (Muslim 2722) |
+
+### "Do all good deeds wipe away sins?"
+
+The prayers, Friday and Ramadan wipe out what is between them **"as long as major sins are avoided"** (Muslim 233). Major sins require repentance.
 
 ---
 
-And Allah knows best. May Allah's peace and blessings be upon our Prophet Muhammad and upon his family and all his companions.
+## 🎯 Concrete Action Plan
+
+### 📌 The Three Pillars in Daily Life
+
+| Pillar | Daily application |
+|--------|-------------------|
+| **Taqwa** | Watching one's deeds in private as in public |
+| **Repair** | Doing good after every fault |
+| **Good character** | Smile, patience, gentleness with everyone |
+
+### 📝 Du'ā'
+
+> **« اللَّهُمَّ آتِ نَفْسِي تَقْوَاهَا وَزَكِّهَا أَنْتَ خَيْرُ مَنْ زَكَّاهَا أَنْتَ وَلِيُّهَا وَمَوْلاَهَا »**
+>
+> *"O Allah, give my soul its piety and purify it, You are the best to purify it; You are its Protector and its Master."* — Muslim (2722)
+
+---
+
+## 📝 Summary of Key Points
+
+| # | Point |
+|---|-------|
+| 1️⃣ | Righteousness is good character (Muslim 2553) |
+| 2️⃣ | Sin stirs in the chest and hides from view |
+| 3️⃣ | Taqwa and good character most cause people to enter Paradise |
+| 4️⃣ | Good deeds do away with misdeeds, for the whole community |
+| 5️⃣ | Taqwa is first leaving the forbidden and fulfilling the obligatory |
+
+---
+
+## 📚 Sources and References
+
+| Work | Author |
+|------|--------|
+| **Ṣaḥīḥ Muslim** — no. 2553 | Imam Muslim |
+| **Jāmi' at-Tirmidhī** — no. 2004 | Imam at-Tirmidhī |
+| **Jāmi' al-'Ulūm wal-Ḥikam** | Ibn Rajab al-Ḥanbalī |
+| **Sharḥ Ṣaḥīḥ Muslim** | Imam An-Nawawī |
+
+---
+
+**وَمَن يَتَّقِ اللَّهَ يَجْعَل لَّهُ مَخْرَجًا ۝ وَيَرْزُقْهُ مِنْ حَيْثُ لَا يَحْتَسِبُ**
+
+*"And whoever fears Allah - He will make for him a way out, and will provide for him from where he does not expect."*
+— **[At-Talaq : 2-3]**
+
+**والله أعلم**
 `;
