@@ -1,384 +1,129 @@
-export const contentFr = `# 🕌 Les Sectes Contemporaines — Qadianiyyah et Baha'isme
+/**
+ * Courants et réfutations - Leçon 009 : Qadianisme et bahaïsme
+ * Contenu en Français — version vérifiée (Coran ; al-Bukhārī, Muslim ; résolutions 4 (2/4) et 34 (4/9) de l'Académie internationale du fiqh islamique)
+ */
 
-## Introduction
+export const contentFr = `# 🚨 Les Sectes Contemporaines — Qadianiyyah et Baha'isme
 
-À l'époque moderne, sous l'ère coloniale, des mouvements sont apparus prétendant appartenir à l'Islam tout en niant ses fondements les plus sacrés : la clôture de la prophétie. Cette leçon étudie deux de ces sectes dangereuses.
-
----
-
-# Partie 1 : La Qadianiyyah (Ahmadiyyah)
-
-## 📜 Fiche d'identité
-
-| Caractéristique | Détail |
-|-----------------|--------|
-| **Fondateur** | Mirza Ghulam Ahmad al-Qadiani (1835-1908) |
-| **Lieu de naissance** | Qadian, Pendjab, Inde |
-| **Contexte** | Sous occupation britannique |
-| **Date de fondation** | 1889 |
-| **Siège actuel** | Rabwah, Pakistan ; Londres, Royaume-Uni |
-| **Nombre estimé** | 10-20 millions |
+> Médine. Un homme arrive avec une foule de gens de sa tribu. Il pose ses conditions : si Muḥammad lui laisse le pouvoir après lui, il le suivra. Le Prophète ﷺ s'avance vers lui, une tige de palmier à la main. L'homme s'appelle Musaylima.
 
 ---
 
-## 📜 Scène 1 : La naissance d'un imposteur
+## 🌴 « Même Ce Morceau de Palme »
 
 <div class="scene-box">
 
-**Qadian, Inde — 1880**
+**🌴 FACE À MUSAYLIMA**
 
-*Mirza Ghulam Ahmad, un homme chétif aux yeux perçants, est assis dans sa chambre. Dehors, l'Empire britannique contrôle l'Inde. Les musulmans sont affaiblis après l'échec de la révolte de 1857.*
+*Ibn 'Abbās raconte : Musaylima le menteur vint du vivant du Messager d'Allah ﷺ et se mit à dire : « Si Muḥammad me donne le pouvoir après lui, je le suivrai. » Il était venu avec beaucoup de gens de son peuple. Le Messager d'Allah ﷺ s'avança vers lui, accompagné de Thābit ibn Qays, un morceau de tige de palmier à la main, et s'arrêta devant Musaylima au milieu de ses compagnons :*
 
-**Mirza** *(écrivant)* : Les musulmans ont besoin d'un rénovateur... Quelqu'un qui les guide dans cette époque difficile.
+> **« لَوْ سَأَلْتَنِي هَذِهِ الْقِطْعَةَ مَا أَعْطَيْتُكَهَا، وَلَنْ تَعْدُوَ أَمْرَ اللَّهِ فِيكَ »**
+> *« Si tu me demandais ce morceau, je ne te le donnerais pas ; et tu n'échapperas pas au décret d'Allah te concernant. »*
+> — Al-Bukhari (3620)
 
-*Quelques années plus tard, ses prétentions évoluent...*
-
-**Mirza** *(à ses disciples)* : Je suis venu pour confirmer que le Jihad par l'épée est abrogé. Les Britanniques sont nos bienfaiteurs.
-
-**Un disciple** : Mais Maître, le Prophète ﷺ...
-
-**Mirza** : Je suis le Messie promis ! 'Isa n'est pas monté au ciel, il est mort au Cachemire ! C'est moi le Messie descendu !
-
-*Plus tard encore...*
-
-**Mirza** *(écrivant dans son livre)* : "Allah m'a révélé que je suis prophète et messager..."
-
-**Les savants musulmans** : C'est un imposteur ! Un agent des Britanniques !
+*Abū Hurayra rapporta ensuite que le Prophète ﷺ avait vu en rêve deux bracelets d'or à ses mains ; on lui inspira de souffler dessus, ils s'envolèrent, et il les interpréta comme deux menteurs qui sortiraient après lui. L'un fut al-'Ansī, l'autre Musaylima.*
 
 </div>
 
----
-
-## ⏳ L'escalade des prétentions
-
-<div class="quote-box">
-
-**Les quatre étapes de Mirza Ghulam Ahmad** :
-
-| Étape | Prétention | Date approximative |
-|-------|------------|-------------------|
-| **1ère** | Rénovateur (Mujaddid) et inspiré | 1882 |
-| **2ème** | Le Mahdi attendu | 1891 |
-| **3ème** | Le Messie ('Isa) promis | 1891 |
-| **4ème** | Prophète et messager | 1901 |
-
-**Le mensonge s'amplifie** : De simple réformateur à prophète en moins de 20 ans.
-
-</div>
+> 🎯 **Leçon :** la prophétie ne se négocie pas. Le Prophète ﷺ n'a même pas cédé un morceau de palme à celui qui prétendait la partager.
 
 ---
 
-## ⚔️ Les fondements de la croyance Qadianite
+## 🧱 La Dernière Brique
 
-### 1. La prétention à la prophétie
+> **﴿ مَا كَانَ مُحَمَّدٌ أَبَا أَحَدٍ مِنْ رِجَالِكُمْ وَلَٰكِنْ رَسُولَ اللَّهِ وَخَاتَمَ النَّبِيِّينَ ﴾**
+> *« Muhammad n'a jamais été le père de l'un de vos hommes, mais le messager d'Allah et le dernier des prophètes. »* [Al-Ahzab : 40]
 
-<div class="scene-box">
+> **« إِنَّ مَثَلِي وَمَثَلَ الأَنْبِيَاءِ مِنْ قَبْلِي كَمَثَلِ رَجُلٍ بَنَى بَيْتًا فَأَحْسَنَهُ وَأَجْمَلَهُ، إِلاَّ مَوْضِعَ لَبِنَةٍ مِنْ زَاوِيَةٍ، فَجَعَلَ النَّاسُ يَطُوفُونَ بِهِ وَيَعْجَبُونَ لَهُ، وَيَقُولُونَ هَلاَّ وُضِعَتْ هَذِهِ اللَّبِنَةُ قَالَ فَأَنَا اللَّبِنَةُ، وَأَنَا خَاتِمُ النَّبِيِّينَ »**
+> *« Mon exemple et celui des prophètes avant moi est celui d'un homme qui a bâti une maison, l'a rendue belle et parfaite, sauf l'emplacement d'une brique dans un coin. Les gens en faisaient le tour, l'admiraient et disaient : « Si seulement cette brique avait été posée ! » Je suis cette brique, et je suis le sceau des prophètes. »*
+> — Al-Bukhari (3535)
 
-**📜 Scène 2 : L'hérésie mise à nu**
+> **« وَإِنَّهُ لاَ نَبِيَّ بَعْدِي، وَسَيَكُونُ خُلَفَاءُ فَيَكْثُرُونَ »**
+> *« Il n'y a pas de prophète après moi ; il y aura des califes, et ils seront nombreux. »*
+> — Al-Bukhari (3455)
 
-**Dialogue entre un musulman et un Qadiani**
+Et la religion est complète :
 
-**Musulman** : Le Prophète Muhammad ﷺ n'est-il pas le sceau des prophètes ?
-
-**Qadiani** : Si, mais "sceau" (khatam) signifie le meilleur, le plus beau, pas le dernier !
-
-**Musulman** : Le Prophète ﷺ a dit clairement : "Il n'y a pas de prophète après moi" (La nabiyya ba'di). Comment interprètes-tu cela ?
-
-**Qadiani** *(confus)* : Euh... cela signifie pas de prophète indépendant, mais un prophète qui confirme Muhammad ﷺ peut venir...
-
-**Musulman** : C'est exactement ce que tous les faux prophètes ont dit ! Musaylimah le menteur prétendait la même chose !
-
-</div>
-
-**Preuves décisives de la clôture de la prophétie** :
-
-> Allah تعالى dit : ﴾Muhammad n'a jamais été le père d'aucun homme parmi vous, mais le Messager d'Allah et le **Sceau des prophètes** (خَاتَمَ النَّبِيِّينَ)﴿ [Al-Ahzab : 40]
-
-> Le Prophète ﷺ a dit : "Je suis le Sceau des prophètes, il n'y a pas de prophète après moi." [Al-Bukhari & Muslim]
-
-> Le Prophète ﷺ a dit : "Il viendra dans ma Oumma trente grands menteurs, chacun prétendra être prophète. Et je suis le Sceau des prophètes, il n'y a pas de prophète après moi." [Ahmad, Tirmidhi]
+> **﴿ الْيَوْمَ أَكْمَلْتُ لَكُمْ دِينَكُمْ وَأَتْمَمْتُ عَلَيْكُمْ نِعْمَتِي وَرَضِيتُ لَكُمُ الْإِسْلَامَ دِينًا ﴾**
+> *« Aujourd'hui, J'ai parachevé pour vous votre religion, et accompli sur vous Mon bienfait. Et J'agrée l'Islam comme religion pour vous. »* [Al-Ma'idah : 3]
 
 ---
 
-### 2. La négation de la mort de 'Isa عليه السلام
+## ⚠️ Trente Menteurs
 
-| Croyance islamique | Croyance Qadianite |
-|-------------------|-------------------|
-| 'Isa a été élevé vivant au ciel | 'Isa est mort naturellement |
-| 'Isa descendra à la fin des temps | 'Isa ne reviendra pas, Mirza l'a remplacé |
-| Le vrai Messie reviendra à Damas | Mirza est le "Messie métaphorique" |
+Le Prophète ﷺ a annoncé que d'autres viendraient :
 
-**Leur affirmation** : 'Isa serait mort au Cachemire à 120 ans et sa tombe s'y trouverait !
+> **« وَلاَ تَقُومُ السَّاعَةُ حَتَّى يُبْعَثَ دَجَّالُونَ كَذَّابُونَ قَرِيبًا مِنْ ثَلاَثِينَ، كُلُّهُمْ يَزْعُمُ أَنَّهُ رَسُولُ اللَّهِ »**
+> *« L'Heure ne viendra pas avant que ne surgissent des imposteurs menteurs, près de trente, chacun prétendant être le messager d'Allah. »*
+> — Al-Bukhari (3609)
 
 ---
 
-### 3. L'abolition du Jihad
+## 📜 La Qadianiyya (Aḥmadiyya)
 
-<div class="quote-box">
+L'Académie internationale du fiqh islamique a examiné la question à la demande du Conseil du fiqh islamique du Cap (Afrique du Sud). Sa résolution constate que Mirza Ghulām Aḥmad al-Qādiyānī, apparu en Inde au siècle dernier, **a prétendu être un prophète envoyé recevant la révélation**, que cela est établi dans ses écrits, dont il disait que certains lui avaient été révélés, qu'il a appelé toute sa vie les gens à croire en sa prophétie, et qu'il a nié des choses connues de la religion par nécessité, comme le jihad.
 
-**Mirza Ghulam Ahmad a écrit** :
+| Point | Ce que décide l'Académie |
+|:--|:--|
+| **Sa prétention** | Une négation explicite de ce qui est établi de façon certaine : la clôture de la prophétie et du message avec Muḥammad ﷺ, et l'absence de toute révélation après lui |
+| **Son statut et celui de ses partisans** | Apostats, hors de l'Islam |
+| **Les « Lahoris »** | Même jugement, bien qu'ils présentent Mirza Ghulām Aḥmad comme une « ombre » du Prophète ﷺ |
+| **Qui peut juger** | Un tribunal non musulman ne peut pas statuer sur l'islam ou l'apostasie d'une personne |
 
-> "J'ai grandi sous l'ombre de ce gouvernement bienfaiteur [britannique]... Le Jihad par l'épée n'a plus de raison d'être aujourd'hui."
-
-**La raison cachée** : Satisfaire le colonialisme britannique qui craignait le Jihad des musulmans indiens.
-
-**Le contexte** : Les Britanniques ont soutenu et financé ce mouvement pour neutraliser la résistance islamique.
-
-</div>
-
----
-
-## 🏛️ La position du monde musulman
-
-<div class="quote-box">
-
-**Les décisions officielles** :
-
-| Organisation | Année | Décision |
-|--------------|-------|----------|
-| **Rabitat al-'Alam al-Islami** | 1974 | Secte mécréante hors de l'Islam |
-| **Organisation de la Conférence Islamique** | 1974 | Excommunication |
-| **Assemblée Nationale du Pakistan** | 1974 | Déclarés non-musulmans |
-| **Majma' al-Fiqh al-Islami** | 1985 | Confirmation de la mécréance |
-
-**Le consensus** : Les Qadianis sont des **mécréants apostats** (kuffar murtaddun).
-
-</div>
+> 📌 Résolution n° 4 (2/4), 2ᵉ session (Djeddah, 1406/1985), *Majallat al-Majma'*, n° 2, t. 1 p. 209.
 
 ---
 
-# Partie 2 : Le Baha'isme
+## 📜 Le Bahaïsme
 
-## 📜 Fiche d'identité
+L'Académie a constaté qu'al-Bahā', fondateur de ce groupe, **prétend être un messager**, affirme que ses écrits sont une révélation, nie que Muḥammad ﷺ soit le dernier des messagers et dit que ses livres abrogent le Coran ; il professe aussi la réincarnation des âmes. Elle relève les changements apportés à la Loi :
 
-| Caractéristique | Détail |
-|-----------------|--------|
-| **Origine** | S'est séparé du Babisme (secte shi'ite) |
-| **Fondateur** | Husayn 'Ali an-Nuri "Baha'ullah" (1817-1892) |
-| **Lieu** | Iran → Irak → Palestine ottomane |
-| **Siège actuel** | Haïfa, Palestine occupée |
-| **Nombre estimé** | 5-8 millions |
+| Domaine | Changement relevé par l'Académie |
+|:--|:--|
+| **La prière** | Neuf unités en trois fois : le matin, le soir et à midi |
+| **Le jeûne** | Dix-neuf jours, finissant à la fête de Nowrouz, le 21 mars |
+| **La qibla** | Tournée vers la maison d'al-Bahā' à Acre |
+| **Le reste** | Jihad interdit, peines légales abolies, héritage égal entre homme et femme, intérêt usuraire permis |
 
----
+Sa décision : prétendre à la prophétie, à la révélation, à l'abrogation du Coran et changer des règles établies par transmission massive, **c'est nier ce qui est connu de la religion par nécessité** ; celui qui le nie relève, par consensus des musulmans, des statuts des mécréants.
 
-## ⏳ Généalogie du Baha'isme
-
-### Arbre généalogique du Baha'isme
-
-| Étape | Fondateur | Date | Description |
-|-------|-----------|------|-------------|
-| **Origine** | Shi'isme duodécimain | — | Doctrine originelle |
-| **Shaykisme** | Ahmad al-Ahsa'i | — | Mouvement préparatoire |
-| **Babisme** | 'Ali Muhammad ash-Shirazi "le Bab" | m. 1850 | Prétendit être la "Porte" puis le Mahdi |
-| **Baha'isme** | Husayn 'Ali "Baha'ullah" | m. 1892 | Prétendit à la prophétie et divinité |
-| **'Abd al-Baha'** | Fils | m. 1921 | Deuxième dirigeant |
-| **Shawqi Effendi** | Petit-fils | m. 1957 | Troisième dirigeant |
-| **Maison de Justice** | — | Haïfa | Direction actuelle |
+> 📌 Résolution n° 34 (4/9), 4ᵉ session (Djeddah, 1408/1988), *Majallat al-Majma'*, n° 4, t. 3 p. 2189.
 
 ---
 
-## 📜 Scène 3 : Les prétentions à la divinité
+## 🔍 Comment Reconnaître Ces Mouvements ?
 
-<div class="scene-box">
+| Signe | Preuve |
+|:--|:--|
+| **Une prophétie ou une révélation après Muḥammad ﷺ** | Al-Ahzab 40, Al-Bukhari 3535, 3455 |
+| **Un livre qui abroge le Coran** | Al-Ma'idah 3 |
+| **Des obligations changées ou abolies** | Résolutions 4 (2/4) et 34 (4/9) |
+| **Un « prophète » annoncé comme menteur** | Al-Bukhari 3609, 3620 |
 
-**Acre (Saint-Jean d'Acre), Palestine ottomane — 1868**
-
-*Husayn 'Ali an-Nuri, surnommé "Baha'ullah" (Splendeur de Dieu), est en exil. Mais son ego ne connaît pas de limites.*
-
-**Baha'ullah** *(écrivant à ses disciples)* : Je suis Celui qu'attendaient tous les prophètes. Moïse attendait ma venue, 'Isa attendait ma venue, Muhammad ﷺ attendait ma venue...
-
-**Un disciple** : Maître, êtes-vous un prophète ?
-
-**Baha'ullah** : Je suis plus qu'un prophète. Je suis la "Manifestation de Dieu" (Mazhar Ilahi). Dieu Se manifeste à travers moi.
-
-**Le disciple** : Mais alors... vous êtes Dieu ?
-
-**Baha'ullah** *(souriant)* : Je suis le miroir dans lequel tu vois Dieu. Adore-moi et tu adores Dieu.
-
-*Il écrit dans son livre sacré "al-Aqdas" des lois nouvelles : pas de Jihad, pas de voile obligatoire, nouvelle prière, nouveau jeûne...*
-
-</div>
+> 🎯 **Leçon :** ici, le jugement n'est pas celui d'un individu : il vient d'une assemblée de savants qui a examiné les écrits eux-mêmes, et il porte sur la doctrine. Face à une personne précise, la méthode de la première leçon s'applique : expliquer, établir la preuve, et laisser le jugement aux savants.
 
 ---
 
-## ⚔️ Les fondements de la croyance Baha'ie
+## 🤲 Invocation
 
-### 1. La prétention à la divinité incarnée
+'Ā'isha rapporte que le Messager d'Allah ﷺ invoquait ainsi dans la prière :
 
-| Concept | Explication |
-|---------|-------------|
-| **Mazhar Ilahi** | Dieu S'incarne dans des "Manifestations" |
-| **Toutes les religions sont vraies** | Krishna, Bouddha, Moïse, 'Isa, Muhammad, le Bab, Baha'ullah = manifestations du même Dieu |
-| **Baha'ullah est la plus récente** | Donc la plus importante |
+> **« اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ عَذَابِ الْقَبْرِ وَأَعُوذُ بِكَ مِنْ فِتْنَةِ الْمَسِيحِ الدَّجَّالِ، وَأَعُوذُ بِكَ مِنْ فِتْنَةِ الْمَحْيَا وَفِتْنَةِ الْمَمَاتِ »**
+> *« Ô Allah, je cherche refuge auprès de Toi contre le châtiment de la tombe ; je cherche refuge auprès de Toi contre l'épreuve du faux Messie ; et je cherche refuge auprès de Toi contre l'épreuve de la vie et l'épreuve de la mort. »*
+> — Al-Bukhari (832)
 
 ---
 
-### 2. L'abrogation de l'Islam
+## 🗺️ Carte Mentale : Résumé de la Leçon
 
-<div class="quote-box">
+| 🎯 Point | 📋 Ce qu'il faut retenir | 📝 Preuve |
+|:---|:---|:---|
+| **🌴 MUSAYLIMA** | La prophétie ne se partage pas | Al-Bukhari 3620 |
+| **🧱 LE SCEAU** | Muḥammad ﷺ est le dernier des prophètes | Al-Ahzab 40, Al-Bukhari 3535, 3455 |
+| **⚠️ LES MENTEURS** | Près de trente prétendront être messagers | Al-Bukhari 3609 |
+| **📜 LA QADIANIYYA** | Prétention à la prophétie : apostasie | Résolution 4 (2/4) |
+| **📜 LE BAHAÏSME** | Prétention au message, Loi changée : mécréance | Résolution 34 (4/9) |
+| **🔍 LES SIGNES** | Révélation après le Prophète ﷺ, Coran abrogé, obligations changées | Al-Ma'idah 3 |
 
-**Ce qu'ils croient** :
-
-| Élément | Position Baha'ie |
-|---------|-----------------|
-| Le Coran | Abrogé par le "Kitab al-Aqdas" |
-| La Shari'ah | Remplacée par les lois de Baha'ullah |
-| Le Hajj | Pèlerinage à la maison de Baha'ullah (Acre) |
-| La prière | 3 prières par jour, pas 5 |
-| Le jeûne | 19 jours, pas 30 |
-| La Qiblah | Vers Acre, pas La Mecque |
-
-</div>
-
----
-
-### 3. L'unité des religions
-
-**Leur slogan** : "Toutes les religions sont une."
-
-**Ce que cela implique** :
-- ❌ Pas de différence entre Islam et polythéisme
-- ❌ Pas de différence entre Tawhid et Trinité
-- ❌ Toutes les religions mènent au même but
-
-**La réponse** : Allah تعالى dit : ﴾Quiconque désire autre que l'Islam comme religion, cela ne sera pas accepté de lui﴿ [Aal 'Imran : 85]
-
----
-
-### 4. L'abolition du Jihad et des peines
-
-| Ce qu'ils abolissent | La raison cachée |
-|---------------------|-----------------|
-| Le Jihad | Pas de résistance aux colonisateurs |
-| Les peines légales (hudud) | "Tolérance" occidentale |
-| L'obligation du voile | Modernisme |
-
----
-
-## 🔍 Leur relation avec le colonialisme et le sionisme
-
-<div class="quote-box">
-
-**Faits troublants** :
-
-1. **Soutien britannique** : Les Britanniques ont protégé Baha'ullah et ses successeurs
-2. **Siège à Haïfa** : Leur centre mondial est en Palestine occupée
-3. **Coopération avec Israël** : Ils n'ont jamais critiqué le sionisme
-4. **Temple à Haïfa** : Construit avec la permission israélienne
-5. **Exemption du service militaire** : Accordée par Israël aux Baha'is
-
-**La question** : Pourquoi cette amitié si étroite entre une "religion" née de l'Islam et l'entité qui occupe Al-Quds ?
-
-</div>
-
----
-
-# Partie 3 : Comparaison et jugement
-
-## ⚖️ Tableau comparatif
-
-| Aspect | Qadianiyyah | Baha'isme |
-|--------|-------------|-----------|
-| **Fondateur** | Mirza Ghulam Ahmad | Husayn 'Ali "Baha'ullah" |
-| **Origine** | Se dit islamique | Se dit religion universelle |
-| **Prophétie** | Mirza = prophète | Baha'ullah = manifestation divine |
-| **Le Coran** | Prétendent l'accepter | Prétendent qu'il est abrogé |
-| **La Shari'ah** | Modifications | Abrogation complète |
-| **Le Jihad** | Abrogé | Aboli |
-| **Lien colonial** | Britanniques | Britanniques + Sionistes |
-| **Jugement** | **Kufr** | **Kufr** |
-
----
-
-## 🎯 Cas pratiques contemporains
-
-### Cas 1 : Un ami Ahmadi (Qadiani)
-
-**Situation** : Votre collègue se dit "Ahmadi" ou "Muslim Ahmadiyya". Il prie, jeûne, dit la shahada...
-
-**Question** : Comment le considérer ?
-
-**Réponse** :
-| Question à poser | Si oui... |
-|------------------|-----------|
-| Crois-tu que Mirza est prophète ? | C'est un **mécréant** |
-| Crois-tu que la prophétie est close avec Muhammad ﷺ ? | Il n'est plus Ahmadi |
-
-⚠️ **Attention** : Ils utilisent la **Taqiyyah** et peuvent cacher leurs vraies croyances.
-
----
-
-### Cas 2 : Mariage avec un Qadiani/Baha'i
-
-**Question** : Une femme musulmane peut-elle épouser un Qadiani ou un Baha'i ?
-
-**Réponse** :
-- 🔴 **Absolument interdit** — C'est comme épouser un non-musulman
-- 🔴 Le mariage est **invalide** (batil)
-- 🔴 Si elle était déjà mariée et qu'il s'est converti → le mariage est rompu
-
----
-
-### Cas 3 : Manger leur viande
-
-**Question** : Peut-on manger la viande égorgée par un Qadiani ou un Baha'i ?
-
-**Réponse** :
-- 🔴 **Non** — Leur sacrifice n'est pas halal
-- 🔴 Ils ne sont pas des Gens du Livre (Ahl al-Kitab)
-- 🔴 Ce sont des **apostats**, et le sacrifice de l'apostat n'est pas permis
-
----
-
-### Cas 4 : "Toutes les religions se valent"
-
-**Situation** : Un Baha'i vous dit : "Nous croyons que toutes les religions sont vraies et mènent à Dieu."
-
-**Question** : Comment répondre ?
-
-**Réponse** :
-1. Allah تعالى dit : ﴾La religion auprès d'Allah est l'Islam﴿ [Aal 'Imran : 19]
-2. Si toutes les religions sont vraies, pourquoi Baha'ullah a-t-il créé une nouvelle religion ?
-3. Leur "unité des religions" = **négation de l'Islam** comme religion finale
-
----
-
-## 💡 Comment reconnaître ces sectes ?
-
-<div class="quote-box">
-
-**Signes d'alerte** :
-
-| Signe | Signification |
-|-------|---------------|
-| Ils disent "prophète après Muhammad" | **Qadianiyyah** |
-| Ils prient vers Acre/Haïfa | **Baha'isme** |
-| Ils célèbrent le "Festival de Ridwan" | **Baha'isme** |
-| Ils parlent de "Manifestation de Dieu" | **Baha'isme** |
-| Ils ont des "19 jours" de jeûne | **Baha'isme** |
-| Ils lisent "al-Kitab al-Aqdas" | **Baha'isme** |
-
-</div>
-
----
-
-## ✅ Conclusion
-
-1. **La Qadianiyyah et le Baha'isme** sont deux sectes **mécréantes** par consensus des musulmans
-2. **Leur point commun** : Nier la clôture de la prophétie
-3. **Leur contexte** : Nées sous le colonialisme, servant ses intérêts
-4. **Notre devoir** : Connaître leurs croyances pour protéger notre foi et celle de nos familles
-
-<div class="quote-box">
-
-**Le Prophète ﷺ nous a avertis** :
-
-> "Il viendra dans ma Oumma trente grands menteurs, chacun prétendra être prophète. Et je suis le Sceau des prophètes, il n'y a pas de prophète après moi."
-
-*[Ahmad, Tirmidhi]*
-
-</div>
-
----
-
-*Ô Seigneur, augmente ma science*`;
+> 💡 **D'où viennent ces paroles ?** Les décisions sur la Qadianiyya et le bahaïsme sont celles de l'Académie internationale du fiqh islamique (Organisation de la coopération islamique, Djeddah), résolutions n° 4 (2/4) et 34 (4/9), lues sur son site officiel (iifa-aifi.org) et publiées dans sa revue, *Majallat al-Majma'*. Pour aller plus loin, étudie ces sources auprès d'un maître : rapproche-toi des savants et des enseignants de confiance de ta ville, et pose-leur tes questions. ﴿ Demandez donc aux gens du rappel si vous ne savez pas ﴾ [An-Nahl : 43]
+`;
