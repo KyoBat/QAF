@@ -1,332 +1,171 @@
-export const content = `
-# 🕌 Construction de la Mosquée et Fraternité — Les Fondements de l'État Islamique
+/**
+ * Leçon 014 — La Mosquée et la Fraternité
+ * Module 3 : Médine et l'État Islamique
+ * Version française : scène authentique, récits des recueils authentiques numérotés
+ */
 
-> **﴿ Une mosquée fondée sur la piété dès le premier jour est plus digne que tu t'y tiennes debout. On y trouve des hommes qui aiment se purifier, et Allah aime ceux qui se purifient ﴾**
-> — **Sourate At-Tawba, verset 108**
+export const content = `# 🕌 La Mosquée et la Fraternité : « Où Est Votre Marché ? »
+
+> Les émigrés de La Mecque viennent d'arriver à Médine. Le Prophète ﷺ fait de 'Abd ar-Raḥmān ibn 'Awf, un émigré, et de Sa'd ibn ar-Rabī', un homme des Anṣār, deux frères. Sa'd se tourne aussitôt vers son nouveau frère. (al-Bukhārī 3780)
+
+> **« قَالَ لِعَبْدِ الرَّحْمَنِ إِنِّي أَكْثَرُ الأَنْصَارِ مَالاً فَأَقْسِمُ مَالِي نِصْفَيْنِ، وَلِي امْرَأَتَانِ، فَانْظُرْ أَعْجَبَهُمَا إِلَيْكَ فَسَمِّهَا لِي أُطَلِّقْهَا، فَإِذَا انْقَضَتْ عِدَّتُهَا فَتَزَوَّجْهَا. قَالَ بَارَكَ اللَّهُ لَكَ فِي أَهْلِكَ وَمَالِكَ، أَيْنَ سُوقُكُمْ فَدَلُّوهُ عَلَى سُوقِ بَنِي قَيْنُقَاعَ، فَمَا انْقَلَبَ إِلاَّ وَمَعَهُ فَضْلٌ مِنْ أَقِطٍ وَسَمْنٍ، ثُمَّ تَابَعَ الْغُدُوَّ، ثُمَّ جَاءَ يَوْمًا وَبِهِ أَثَرُ صُفْرَةٍ فَقَالَ النَّبِيُّ ﷺ مَهْيَمْ . قَالَ تَزَوَّجْتُ. قَالَ كَمْ سُقْتَ إِلَيْهَا . قَالَ نَوَاةً مِنْ ذَهَبٍ »**
+>
+> *« Il dit à 'Abd ar-Raḥmān : "Je suis celui des Anṣār qui a le plus de biens : je partage mes biens en deux moitiés. Et j'ai deux épouses : regarde celle qui te plaît le plus, nomme-la-moi, je la divorcerai, et quand son délai sera écoulé, épouse-la." Il répondit : "Qu'Allah te bénisse dans ta famille et dans tes biens ! Où est votre marché ?" On lui indiqua le marché des Banū Qaynuqā'. Il n'en revint qu'avec un surplus de fromage séché et de beurre. Puis il y retourna chaque matin. Un jour, il arriva avec une trace de parfum jaune. Le Prophète ﷺ lui demanda : "Qu'y a-t-il ?" Il dit : "Je me suis marié." Il demanda : "Que lui as-tu donné en dot ?" Il dit : "Un noyau d'or." »*
+>
+> — **[Al-Bukhari (3780)]**
+
+D'un côté, un frère prêt à tout partager ; de l'autre, un frère qui refuse de devenir une charge. C'est sur ces deux noblesses que Médine s'est construite. Cette leçon raconte les premiers mois : une mosquée, un appel à la prière, une fraternité et une nouvelle qibla.
 
 ---
 
-## 📍 Médine l'Illuminée — La Nouvelle Capitale de l'Islam
+## 🧱 1. Une Mosquée de Briques et de Palmes
 
-Le Prophète ﷺ arriva à Médine en Rabi' al-Awwal de la première année de l'Hégire. Médine — qui s'appelait "Yathrib" — attendait ce jour béni.
+La leçon précédente a laissé le Prophète ﷺ dans la cour d'Abū Ayyūb, et les Banū an-Najjār refusant de vendre leur enclos : *« Nous n'en demandons le prix qu'à Allah »* (al-Bukhārī 3932). C'est là que s'éleva la mosquée. 'Abd Allāh ibn 'Umar la décrit :
 
-> 📜 **La Scène** :
+> **« أَنَّ الْمَسْجِدَ كَانَ عَلَى عَهْدِ رَسُولِ اللَّهِ ﷺ مَبْنِيًّا بِاللَّبِنِ، وَسَقْفُهُ الْجَرِيدُ، وَعُمُدُهُ خَشَبُ النَّخْلِ »**
 >
-> Le Prophète ﷺ s'installa chez Abu Ayyub al-Ansari رضي الله عنه. Il passa sept mois sous son hospitalité généreuse, jusqu'à ce que la Mosquée Prophétique et les appartements des Mères des Croyants soient construits.
+> *« Au temps du Messager d'Allah ﷺ, la mosquée était bâtie de briques crues ; son toit était fait de palmes, et ses piliers de troncs de palmiers. »*
+>
+> — **[Al-Bukhari (446)]**
+
+Le Prophète ﷺ portait les pierres avec ses Compagnons (al-Bukhārī 3932). Abū Sa'īd al-Khudrī se souvenait d'un homme en particulier :
+
+> **« كُنَّا نَحْمِلُ لَبِنَةً لَبِنَةً، وَعَمَّارٌ لَبِنَتَيْنِ لَبِنَتَيْنِ، فَرَآهُ النَّبِيُّ ﷺ فَيَنْفُضُ التُّرَابَ عَنْهُ »**
+>
+> *« Nous portions les briques une à une, et 'Ammār deux par deux. Le Prophète ﷺ le vit, et se mit à secouer la poussière de sur lui. »*
+>
+> — **[Al-Bukhari (447)]**
+
+Allah parle d'une mosquée *« fondée sur la piété dès le premier jour »*. Abū Sa'īd demanda au Prophète ﷺ de quelle mosquée il s'agissait : il prit une poignée de petits cailloux, la jeta à terre et dit : *« C'est votre mosquée que voici »*, la mosquée de Médine (Muslim 1398).
+
+> **﴿ لَمَسْجِدٌ أُسِّسَ عَلَى التَّقْوَىٰ مِنْ أَوَّلِ يَوْمٍ أَحَقُّ أَنْ تَقُومَ فِيهِ ۚ فِيهِ رِجَالٌ يُحِبُّونَ أَنْ يَتَطَهَّرُوا ۚ وَاللَّهُ يُحِبُّ الْمُطَّهِّرِينَ ﴾**
+>
+> *« Car une Mosquée fondée dès le premier jour, sur la piété, est plus digne que tu t'y tiennes debout [pour y prier]. On y trouve des gens qui aiment bien se purifier, et Allah aime ceux qui se purifient. »*
+>
+> — **[At-Tawbah : 108]**
 
 ---
 
-## 🏗️ Construction de la Mosquée Prophétique
+## 🥛 2. Les Gens de la Ṣuffa
 
-### Le Choix du Site
+La mosquée abritait aussi des hommes qui n'avaient nulle part où aller. Abū Hurayra, qui était l'un d'eux, raconte : *« J'ai vu soixante-dix des gens de la Ṣuffa : aucun d'eux n'avait de manteau »* (al-Bukhārī 442). Il les décrit ainsi :
 
-La chamelle du Prophète ﷺ s'agenouilla sur un terrain de séchage de dattes appartenant à deux orphelins des Banu Najjar : **Sahl et Suhayl, fils de 'Amr**.
-
-> 📜 **La Scène** :
+> **« وَأَهْلُ الصُّفَّةِ أَضْيَافُ الإِسْلاَمِ، لاَ يَأْوُونَ إِلَى أَهْلٍ وَلاَ مَالٍ، وَلاَ عَلَى أَحَدٍ، إِذَا أَتَتْهُ صَدَقَةٌ بَعَثَ بِهَا إِلَيْهِمْ، وَلَمْ يَتَنَاوَلْ مِنْهَا شَيْئًا، وَإِذَا أَتَتْهُ هَدِيَّةٌ أَرْسَلَ إِلَيْهِمْ، وَأَصَابَ مِنْهَا وَأَشْرَكَهُمْ فِيهَا »**
 >
-> Le Prophète ﷺ voulut acheter le terrain. Les deux garçons dirent : *« Nous te l'offrons plutôt, ô Messager d'Allah ! »*
+> *« Les gens de la Ṣuffa étaient les hôtes de l'islam : ils n'avaient ni famille, ni biens, ni personne chez qui se réfugier. Quand on apportait au Prophète ﷺ une aumône, il la leur envoyait sans en rien prendre ; quand on lui offrait un cadeau, il le leur envoyait, en prenait une part et les y associait. »*
 >
-> Le Messager d'Allah ﷺ refusa et insista pour l'acheter. Il l'acheta pour dix dinars, payés par Abu Bakr رضي الله عنه.
+> — **[Al-Bukhari (6452)]**
+
+Un jour, Abū Hurayra avait si faim qu'il s'était assis sur le chemin des Compagnons. Le Prophète ﷺ passa, sourit en le voyant, et comprit ce qu'il y avait sur son visage. Chez lui, il trouva un bol de lait qu'on lui avait offert, et dit à Abū Hurayra d'aller appeler tous les gens de la Ṣuffa. Abū Hurayra fut peiné : que resterait-il pour lui ? Mais il obéit, et c'est lui qui dut faire passer le bol, de l'un à l'autre (al-Bukhārī 6452). Il raconte la fin :
+
+> **« حَتَّى انْتَهَيْتُ إِلَى النَّبِيِّ ﷺ وَقَدْ رَوِيَ الْقَوْمُ كُلُّهُمْ، فَأَخَذَ الْقَدَحَ فَوَضَعَهُ عَلَى يَدِهِ فَنَظَرَ إِلَىَّ فَتَبَسَّمَ فَقَالَ أَبَا هِرٍّ . قُلْتُ لَبَّيْكَ يَا رَسُولَ اللَّهِ. قَالَ بَقِيتُ أَنَا وَأَنْتَ . قُلْتُ صَدَقْتَ يَا رَسُولَ اللَّهِ. قَالَ اقْعُدْ فَاشْرَبْ . فَقَعَدْتُ فَشَرِبْتُ. فَقَالَ اشْرَبْ . فَشَرِبْتُ، فَمَا زَالَ يَقُولُ اشْرَبْ . حَتَّى قُلْتُ لاَ وَالَّذِي بَعَثَكَ بِالْحَقِّ، مَا أَجِدُ لَهُ مَسْلَكًا. قَالَ فَأَرِنِي . فَأَعْطَيْتُهُ الْقَدَحَ فَحَمِدَ اللَّهَ وَسَمَّى، وَشَرِبَ الْفَضْلَةَ »**
+>
+> *« J'arrivai enfin au Prophète ﷺ, et tous avaient bu à leur soif. Il prit le bol, le posa sur sa main, me regarda, sourit et dit : "Abū Hirr !" Je dis : "À tes ordres, ô Messager d'Allah." Il dit : "Il ne reste que moi et toi." Je dis : "Tu dis vrai, ô Messager d'Allah." Il dit : "Assieds-toi et bois." Je m'assis et je bus. Il dit : "Bois." Je bus. Et il ne cessa de dire : "Bois", jusqu'à ce que je dise : "Non, par Celui qui t'a envoyé avec la vérité, je ne lui trouve plus de place !" Il dit : "Montre-moi." Je lui donnai le bol : il loua Allah, prononça Son nom, et but ce qui restait. »*
+>
+> — **[Al-Bukhari (6452)]**
 
 ---
 
-### Les Caractéristiques de la Première Mosquée
+## 📢 3. L'Appel à la Prière
 
-| Élément | Description |
-|---------|-------------|
-| **Longueur** | 100 coudées (environ 50 mètres) |
-| **Largeur** | 100 coudées |
-| **Murs** | Briques de terre crue (adobe) |
-| **Piliers** | Troncs de palmiers |
-| **Toit** | Branches de palmiers |
-| **Sol** | Gravier et sable |
-| **Qibla** | Vers Jérusalem (au début) |
+Comment rassembler les gens pour la prière ? 'Abd Allāh ibn 'Umar raconte :
+
+> **« كَانَ الْمُسْلِمُونَ حِينَ قَدِمُوا الْمَدِينَةَ يَجْتَمِعُونَ فَيَتَحَيَّنُونَ الصَّلاَةَ، لَيْسَ يُنَادَى لَهَا، فَتَكَلَّمُوا يَوْمًا فِي ذَلِكَ، فَقَالَ بَعْضُهُمْ اتَّخِذُوا نَاقُوسًا مِثْلَ نَاقُوسِ النَّصَارَى. وَقَالَ بَعْضُهُمْ بَلْ بُوقًا مِثْلَ قَرْنِ الْيَهُودِ. فَقَالَ عُمَرُ أَوَلاَ تَبْعَثُونَ رَجُلاً يُنَادِي بِالصَّلاَةِ. فَقَالَ رَسُولُ اللَّهِ ﷺ يَا بِلاَلُ قُمْ فَنَادِ بِالصَّلاَةِ »**
+>
+> *« Quand les musulmans arrivèrent à Médine, ils se rassemblaient en guettant l'heure de la prière ; personne n'appelait à elle. Un jour, ils en parlèrent. Certains dirent : "Prenez une cloche, comme la cloche des chrétiens." D'autres dirent : "Plutôt une trompe, comme la corne des juifs." 'Umar dit : "N'enverrez-vous pas plutôt un homme qui appelle à la prière ?" Le Messager d'Allah ﷺ dit : "Bilāl, lève-toi et appelle à la prière." »*
+>
+> — **[Al-Bukhari (604)]**
+
+'Abd Allāh ibn Zayd vit alors en rêve un homme qui portait une cloche. Il lui demanda de la lui vendre, pour appeler à la prière. L'homme répondit : *« Ne veux-tu pas que je t'indique mieux que cela ? »*, et il lui enseigna les paroles de l'adhān (Abu Dawud 499). La suite :
+
+> **« فَلَمَّا أَصْبَحْتُ أَتَيْتُ رَسُولَ اللَّهِ ﷺ فَأَخْبَرْتُهُ بِمَا رَأَيْتُ فَقَالَ إِنَّهَا لَرُؤْيَا حَقٌّ إِنْ شَاءَ اللَّهُ فَقُمْ مَعَ بِلاَلٍ فَأَلْقِ عَلَيْهِ مَا رَأَيْتَ فَلْيُؤَذِّنْ بِهِ فَإِنَّهُ أَنْدَى صَوْتًا مِنْكَ . فَقُمْتُ مَعَ بِلاَلٍ فَجَعَلْتُ أُلْقِيهِ عَلَيْهِ وَيُؤَذِّنُ بِهِ - قَالَ - فَسَمِعَ ذَلِكَ عُمَرُ بْنُ الْخَطَّابِ وَهُوَ فِي بَيْتِهِ فَخَرَجَ يَجُرُّ رِدَاءَهُ وَيَقُولُ وَالَّذِي بَعَثَكَ بِالْحَقِّ يَا رَسُولَ اللَّهِ لَقَدْ رَأَيْتُ مِثْلَ مَا رَأَى . فَقَالَ رَسُولُ اللَّهِ ﷺ فَلِلَّهِ الْحَمْدُ »**
+>
+> *« Au matin, j'allai trouver le Messager d'Allah ﷺ et je lui racontai ce que j'avais vu. Il dit : "C'est une vision vraie, si Allah le veut. Lève-toi avec Bilāl et dicte-lui ce que tu as vu, qu'il appelle avec ces paroles, car sa voix porte plus que la tienne." Je me levai avec Bilāl : je les lui dictais, et il appelait. 'Umar ibn al-Khaṭṭāb l'entendit de chez lui ; il sortit en traînant son manteau et dit : "Par Celui qui t'a envoyé avec la vérité, ô Messager d'Allah, j'ai vu la même chose que lui !" Le Messager d'Allah ﷺ dit : "Louange à Allah !" »*
+>
+> — **[Abu Dawud (499)]**
 
 ---
 
-### Le Prophète ﷺ Travaille de Ses Mains
+## 🤝 4. Frères en Allah
 
-> 📜 **La Scène** :
+Anas ibn Mālik se souvenait que cette fraternité avait été scellée chez lui : *« Le Prophète ﷺ a lié par un pacte Quraysh et les Anṣār, dans ma maison »* (al-Bukhārī 2294). Les Anṣār voulurent aller plus loin encore :
+
+> **« قَالَتِ الأَنْصَارُ لِلنَّبِيِّ ﷺ اقْسِمْ بَيْنَنَا وَبَيْنَ إِخْوَانِنَا النَّخِيلَ. قَالَ لاَ . فَقَالُوا تَكْفُونَا الْمَئُونَةَ وَنُشْرِكُكُمْ فِي الثَّمَرَةِ. قَالُوا سَمِعْنَا وَأَطَعْنَا »**
 >
-> Le Prophète ﷺ ne resta pas simplement à donner des ordres. Il retroussa ses manches et porta les briques et les pierres avec ses Compagnons !
+> *« Les Anṣār dirent au Prophète ﷺ : "Partage les palmiers entre nous et nos frères." Il dit : "Non." Ils dirent alors : "Vous nous déchargez du travail, et nous vous associons à la récolte." Ils dirent : "Nous avons entendu et nous obéissons." »*
 >
-> Les Compagnons chantaient en travaillant :
+> — **[Al-Bukhari (2325)]**
+
+Allah a décrit ces hommes dans Son Livre :
+
+> **﴿ وَالَّذِينَ تَبَوَّءُوا الدَّارَ وَالْإِيمَانَ مِنْ قَبْلِهِمْ يُحِبُّونَ مَنْ هَاجَرَ إِلَيْهِمْ وَلَا يَجِدُونَ فِي صُدُورِهِمْ حَاجَةً مِمَّا أُوتُوا وَيُؤْثِرُونَ عَلَىٰ أَنْفُسِهِمْ وَلَوْ كَانَ بِهِمْ خَصَاصَةٌ ۚ وَمَنْ يُوقَ شُحَّ نَفْسِهِ فَأُولَٰئِكَ هُمُ الْمُفْلِحُونَ ﴾**
 >
-> 🎵 *« Ô Allah, il n'y a de vie que la vie de l'Au-delà »* 🎵
-> *« Pardonne aux Ansar et aux Muhajirin »*
+> *« Il [appartient également] à ceux qui, avant eux, se sont installés dans le pays et dans la foi, qui aiment ceux qui émigrent vers eux, et ne ressentent dans leurs cœurs aucune envie pour ce que [ces immigrés] ont reçu, et qui [les] préfèrent à eux-mêmes, même s'il y a pénurie chez eux. Quiconque se prémunit contre sa propre avarice, ceux-là sont ceux qui réussissent. »*
 >
-> Et le Prophète ﷺ chantait avec eux !
+> — **[Al-Hashr : 9]**
+
+Ces frères veillaient aussi sur la religion l'un de l'autre. Le Prophète ﷺ avait fait de Salmān et d'Abū ad-Dardā' deux frères. Salmān trouva Abū ad-Dardā' qui jeûnait le jour et veillait toute la nuit, au point de délaisser sa famille. Il le fit manger, le fit dormir, puis le réveilla à la fin de la nuit pour prier, et lui dit :
+
+> **« إِنَّ لِرَبِّكَ عَلَيْكَ حَقًّا، وَلِنَفْسِكَ عَلَيْكَ حَقًّا، وَلأَهْلِكَ عَلَيْكَ حَقًّا، فَأَعْطِ كُلَّ ذِي حَقٍّ حَقَّهُ. فَأَتَى النَّبِيَّ ﷺ فَذَكَرَ ذَلِكَ لَهُ، فَقَالَ النَّبِيُّ ﷺ صَدَقَ سَلْمَانُ »**
+>
+> *« "Ton Seigneur a un droit sur toi, ton âme a un droit sur toi, et ta famille a un droit sur toi : donne à chacun son droit." Abū ad-Dardā' alla trouver le Prophète ﷺ et le lui rapporta. Le Prophète ﷺ dit : "Salmān a dit vrai." »*
+>
+> — **[Al-Bukhari (1968)]**
+
+Au début, l'émigré héritait même de son frère anṣārī, à la place de ses proches parents, à cause de cette fraternité ; puis le verset des héritiers (An-Nisa : 33) abrogea cet héritage. Restèrent le secours, l'entraide et le bon conseil (al-Bukhārī 2292).
 
 ---
 
-### La Suffa — La Première École Islamique
+## 🧭 5. Vers la Ka'ba
 
-On construisit dans la mosquée **la Suffa** — un espace couvert pour les pauvres parmi les Muhajirin qui n'avaient pas de logement :
+À Médine, les musulmans priaient d'abord en direction de Jérusalem. Al-Barā' ibn 'Āzib raconte :
 
-| Caractéristique | Détails |
-|-----------------|---------|
-| **Emplacement** | À l'arrière de la mosquée |
-| **Résidents** | Les pauvres parmi les Muhajirin |
-| **But** | Apprentissage et adoration |
-| **Plus célèbre résident** | Abu Hurayra رضي الله عنه |
-| **Nombre** | Atteignit parfois 70 hommes |
-
-> 💬 Abu Hurayra رضي الله عنه dit :
+> **« وَأَنَّهُ صَلَّى قِبَلَ بَيْتِ الْمَقْدِسِ سِتَّةَ عَشَرَ شَهْرًا، أَوْ سَبْعَةَ عَشَرَ شَهْرًا، وَكَانَ يُعْجِبُهُ أَنْ تَكُونَ قِبْلَتُهُ قِبَلَ الْبَيْتِ »**
 >
-> *« Je me voyais tomber évanoui entre le minbar du Messager d'Allah ﷺ et la chambre de 'Aisha. Quelqu'un venait et posait son pied sur mon cou, pensant que j'étais fou ! Je n'étais pas fou, ce n'était que la faim ! »*
+> *« Il pria en direction de Bayt al-Maqdis seize ou dix-sept mois, et il aimait que sa qibla soit tournée vers la Maison. La première prière qu'il pria vers elle fut la prière de l'après-midi, et des gens prièrent avec lui. Un homme parmi ceux qui avaient prié avec lui sortit, et passa devant les gens d'une mosquée qui étaient en inclinaison. Il dit : "J'atteste par Allah que je viens de prier avec le Messager d'Allah ﷺ en direction de La Mecque." Et ils se tournèrent, tels qu'ils étaient, vers la Maison. »*
+>
+> — **[Al-Bukhari (40)]**
+
+> **﴿ قَدْ نَرَىٰ تَقَلُّبَ وَجْهِكَ فِي السَّمَاءِ ۖ فَلَنُوَلِّيَنَّكَ قِبْلَةً تَرْضَاهَا ۚ فَوَلِّ وَجْهَكَ شَطْرَ الْمَسْجِدِ الْحَرَامِ ۚ وَحَيْثُ مَا كُنْتُمْ فَوَلُّوا وُجُوهَكُمْ شَطْرَهُ ﴾**
+>
+> *« Certes nous te voyons tourner le visage en tous sens dans le ciel. Nous te faisons donc orienter vers une direction qui te plaît. Tourne donc ton visage vers la Mosquée sacrée. Où que vous soyez, tournez-y vos visages. »*
+>
+> — **[Al-Baqarah : 144]**
+
+Des musulmans étaient morts avant ce changement, et les Compagnons se demandaient ce qu'il en était de leurs prières. Allah répondit : *« Et ce n'est pas Allah qui vous fera perdre [la récompense de] votre foi »* [Al-Baqarah : 143] (al-Bukhārī 40).
 
 ---
 
-## 📢 L'Adhan — L'Appel du Ciel
+## 📚 Ce que Cette Leçon Nous Apprend
 
-### Comment l'Adhan Fut-il Institué ?
-
-Les musulmans se demandaient : Comment rassembler les gens pour la prière ?
-
-| Proposition | Auteur | Décision |
-|-------------|--------|----------|
-| **La cloche** | Certains Compagnons | Refusée (symbole chrétien) |
-| **La corne** | Certains Compagnons | Refusée (symbole juif) |
-| **Le feu** | Certains Compagnons | Refusé (symbole mazdéen) |
-| **L'appel vocal** | Abdullah ibn Zayd | **Accepté après une vision** |
+| Leçon | Le texte |
+|-------|----------|
+| 🤝 **Donner sans compter** | *« Je partage mes biens en deux moitiés »* (al-Bukhārī 3780) |
+| 💪 **Ne pas devenir une charge** | *« Où est votre marché ? »* (al-Bukhārī 3780) |
+| 🧱 **Bâtir ensemble** | 'Ammār porte les briques deux par deux (al-Bukhārī 447) |
+| 🥛 **Servir les autres d'abord** | *« Il ne reste que moi et toi »* (al-Bukhārī 6452) |
+| ⚖️ **L'équilibre** | *« Donne à chacun son droit »* (al-Bukhārī 1968) |
+| 🧭 **Obéir aussitôt** | Ils se tournèrent, tels qu'ils étaient, vers la Maison (al-Bukhārī 40) |
 
 ---
 
-### La Vision d'Abdullah ibn Zayd
+## 💭 Réflexion
 
-> 📜 **La Scène** :
->
-> Abdullah ibn Zayd رضي الله عنه vint au Prophète ﷺ et dit :
->
-> *« Ô Messager d'Allah ! J'ai vu en rêve un homme vêtu de deux habits verts, portant une cloche. Je lui ai dit : Ô serviteur d'Allah, vends-tu cette cloche ? Il a dit : Qu'en feras-tu ? J'ai dit : Nous appellerons à la prière avec. Il a dit : Ne veux-tu pas que je t'indique quelque chose de meilleur ? J'ai dit : Si. Il a dit : Tu dis :*
->
-> **Allahu Akbar, Allahu Akbar...**»
->
-> Quand il informa le Prophète ﷺ, celui-ci dit : *« C'est une vision véridique, si Allah le veut ! Lève-toi avec Bilal et dicte-la-lui pour qu'il fasse l'appel, car sa voix porte mieux que la tienne »*
+Sa'd a offert la moitié de tout ce qu'il possédait ; 'Abd ar-Raḥmān a demandé le chemin du marché. Le Prophète ﷺ, lui, a laissé tous les gens de la Ṣuffa boire avant lui. Et vous, qui est votre frère en Allah, et que pourriez-vous partager avec lui cette semaine ?
 
 ---
 
-### Bilal — Le Premier Muezzin de l'Islam
+## 📚 Sources et Références
 
-> 📜 **La Scène** :
->
-> Bilal رضي الله عنه monta sur la maison la plus haute de Médine et éleva sa voix mélodieuse pour le premier adhan :
->
-> **Allahu Akbar, Allahu Akbar**
-> (Allah est le Plus Grand, Allah est le Plus Grand)
-> **Allahu Akbar, Allahu Akbar**
-> **Ashhadu an la ilaha illa Allah**
-> (J'atteste qu'il n'y a de divinité qu'Allah)
-> **Ashhadu an la ilaha illa Allah**
-> **Ashhadu anna Muhammadan Rasulullah**
-> (J'atteste que Muhammad est le Messager d'Allah)
-> **Ashhadu anna Muhammadan Rasulullah**
-> **Hayya 'ala as-Salah, Hayya 'ala as-Salah**
-> (Venez à la prière)
-> **Hayya 'ala al-Falah, Hayya 'ala al-Falah**
-> (Venez au succès)
-> **Allahu Akbar, Allahu Akbar**
-> **La ilaha illa Allah**
-> (Il n'y a de divinité qu'Allah)
->
-> 'Umar ibn al-Khattab رضي الله عنه l'entendit et se précipita vers le Prophète ﷺ en disant : *« Par Allah, ô Messager d'Allah ! J'ai vu la même chose que lui ! »*
-
----
-
-## 🤝 La Mu'akhat — La Plus Grande Expérience Sociale
-
-### Le Problème
-
-Les Muhajirin arrivèrent à Médine ayant tout laissé à La Mecque :
-- **Pas d'argent** — confisqué par Quraysh
-- **Pas de maisons** — laissées derrière eux
-- **Pas de travail** — ils ne connaissaient pas l'agriculture
-- **Pas de famille** — tous leurs proches à La Mecque
-
----
-
-### La Solution Prophétique : La Fraternité
-
-> 📜 **La Scène** :
->
-> Le Prophète ﷺ rassembla les Muhajirin et les Ansar dans la maison d'Anas ibn Malik رضي الله عنه. Il se tint parmi eux et dit :
->
-> *« Fraternisez en Allah, deux par deux »*
->
-> Puis il établit la fraternité entre eux — chaque Muhajir avec un Ansari — jusqu'à ce qu'ils atteignent **90 hommes** : 45 Muhajirin et 45 Ansar.
-
----
-
-### Exemples Immortels de Fraternité
-
-#### 1. 'Abd ar-Rahman ibn 'Awf et Sa'd ibn ar-Rabi'
-
-> 📜 **La Scène** :
->
-> Le Prophète ﷺ établit la fraternité entre **'Abd ar-Rahman ibn 'Awf** (le Muhajir) et **Sa'd ibn ar-Rabi'** (l'Ansari).
->
-> Sa'd dit à 'Abd ar-Rahman : *« Mon frère ! Je suis le plus riche des gens de Médine. Regarde la moitié de mes biens et prends-la ! Et j'ai deux épouses, regarde celle qui te plaît le plus pour que je divorce d'elle pour toi ! »*
->
-> 'Abd ar-Rahman dit : *« Qu'Allah bénisse ta famille et tes biens ! Indique-moi le marché »*
->
-> Il alla au marché, acheta et vendit, jusqu'à devenir l'un des Compagnons les plus riches ! Il épousa une femme des Ansar pour le poids d'un noyau de datte en or.
-
----
-
-#### 2. Abu Bakr et Kharija ibn Zayd
-
-| Muhajir | Ansari |
+| Ouvrage | Auteur |
 |---------|--------|
-| Abu Bakr as-Siddiq | Kharija ibn Zayd |
+| **Sahih Al-Bukhari** — n° 40, 442, 446, 447, 604, 1968, 2292, 2294, 2325, 3780, 3932 et 6452 | Imam Al-Bukhari |
+| **Sahih Muslim** — n° 1398 | Imam Muslim |
+| **Sunan Abi Dawud** — n° 499 | Abu Dawud |
+
+> 💡 **D'où viennent ces paroles ?** Chaque récit de cette leçon vient du Coran ou des recueils de hadiths, avec son numéro. Les livres de Sîra ajoutent les sept mois passés chez Abū Ayyūb, les deux orphelins Sahl et Suhayl et les dix dinars, les dimensions de la mosquée, les quatre-vingt-dix hommes de la fraternité, Abū Bakr et Khārija ibn Zayd, ou la prière des Banū Salama et la « mosquée des deux qiblas » : ces détails ne figurent pas dans les recueils authentiques que suit ce cours, et nous ne les avons pas repris. La parole « tu es pour moi ce qu'Aaron était pour Moïse » est authentique, mais elle a été dite à 'Alī lors de l'expédition de Tabūk (al-Bukhārī 4416), non lors de la fraternité. Pour aller plus loin, étudiez la Sîra auprès d'un maître : rapprochez-vous des savants et des enseignants de confiance de votre ville, et posez-leur vos questions. ﴿ Demandez donc aux gens du rappel si vous ne savez pas ﴾ [An-Nahl : 43]
 
 ---
 
-#### 3. 'Ali ibn Abi Talib... et le Prophète ﷺ !
-
-> 📜 **La Scène** :
->
-> Quand le Prophète ﷺ établit la fraternité entre les Compagnons, 'Ali رضي الله عنه resta sans frère. Ses yeux se remplirent de larmes.
->
-> Le Prophète ﷺ lui dit : *« N'es-tu pas satisfait d'être pour moi ce qu'Aaron était pour Moïse, sauf qu'il n'y a pas de prophète après moi ? Tu es mon frère dans ce monde et dans l'au-delà »*
-
----
-
-### Ce que Comprenait la Fraternité
-
-| Droit | Détails |
-|-------|---------|
-| **Le logement** | Le Muhajir habitait avec l'Ansari |
-| **Les biens** | Ils partageaient les richesses |
-| **Le travail** | Il lui enseignait l'agriculture et le commerce |
-| **L'héritage** | Ils héritaient l'un de l'autre (au début) |
-| **Le soutien** | Chacun défendait l'autre |
-
-> 💬 Allah تعالى dit :
->
-> **﴿ Ceux qui se sont installés dans la demeure et dans la foi avant eux aiment ceux qui ont émigré vers eux et ne trouvent dans leurs cœurs aucun besoin de ce qui leur a été donné. Ils les préfèrent à eux-mêmes, même s'ils sont dans le besoin. Quiconque est préservé de sa propre avarice, ceux-là sont les gagnants ﴾**
-> — Sourate Al-Hashr, verset 9
-
----
-
-## 🏘️ Organisation de la Nouvelle Société
-
-### La Composition Démographique de Médine
-
-| Groupe | Détails |
-|--------|---------|
-| **Les Muhajirin** | De La Mecque et d'ailleurs |
-| **Les Ansar (Aws)** | Tribu arabe |
-| **Les Ansar (Khazraj)** | Tribu arabe |
-| **Les Juifs** | Banu Qaynuqa', Banu Nadir, Banu Qurayza |
-| **Les Hypocrites** | Feignaient l'Islam (plus tard) |
-
----
-
-### La Mosquée — Le Cœur de la Société
-
-La Mosquée Prophétique devint le centre de toute la vie :
-
-| Fonction | Explication |
-|----------|-------------|
-| **🙏 L'adoration** | Les cinq prières, le vendredi, les fêtes |
-| **📚 L'enseignement** | Cercles de science, la Suffa |
-| **⚖️ La justice** | Règlement des conflits, jugements |
-| **🏛️ Le gouvernement** | Réception des délégations, décisions |
-| **🤝 Les réunions** | Consultation, annonces |
-| **🏥 Les soins** | Traitement des blessés (lors des batailles) |
-
----
-
-## 🕌 Le Changement de Qibla
-
-### La Première Qibla : Jérusalem
-
-Les musulmans prièrent vers Jérusalem pendant **16 ou 17 mois** après l'Hégire.
-
----
-
-### La Nostalgie de la Ka'ba
-
-> 📜 **La Scène** :
->
-> Le Prophète ﷺ tournait son regard vers le ciel, espérant être orienté vers la qibla d'Ibrahim عليه السلام — la Ka'ba sacrée.
->
-> Allah تعالى dit :
->
-> **﴿ Nous voyons le tournoiement de ton visage vers le ciel. Nous te ferons tourner vers une qibla qui te satisfera. Tourne donc ton visage vers la Mosquée Sacrée. Où que vous soyez, tournez vos visages vers elle ﴾**
-> — Sourate Al-Baqara, verset 144
-
----
-
-### Le Moment du Changement
-
-> 📜 **La Scène** :
->
-> Le Prophète ﷺ priait avec ses Compagnons la prière du dhuhr dans la mosquée des Banu Salama. Au milieu de la prière, Jibril descendit avec l'ordre du changement !
->
-> Le Prophète ﷺ se tourna de Jérusalem vers la Ka'ba, et les Compagnons se tournèrent derrière lui !
->
-> La mosquée fut appelée après cela : **Masjid al-Qiblatayn** (la Mosquée des Deux Qiblas) — la seule mosquée où l'on pria vers deux qiblas dans une même prière !
-
----
-
-### Les Réactions
-
-| Groupe | Position |
-|--------|----------|
-| **Les Musulmans** | Ils entendirent et obéirent |
-| **Les Juifs** | Ils protestèrent et condamnèrent |
-| **Les Hypocrites** | Ils doutèrent et semèrent la discorde |
-| **Quraysh** | Ils s'étonnèrent (il se tourne vers notre Ka'ba !) |
-
-> **﴿ Les insensés parmi les gens diront : « Qu'est-ce qui les a détournés de leur qibla vers laquelle ils s'orientaient ? » Dis : « À Allah appartiennent l'Orient et l'Occident. Il guide qui Il veut vers un chemin droit » ﴾**
-> — Sourate Al-Baqara, verset 142
-
----
-
-## 📊 Résumé des Premières Réalisations
-
-| Réalisation | Impact |
-|-------------|--------|
-| **Construction de la Mosquée** | Centre de la vie islamique |
-| **La Suffa** | Première école résidentielle |
-| **L'Adhan** | Identité sonore des musulmans |
-| **La Fraternité** | Unité sociale unique |
-| **Changement de Qibla** | Identité distincte des Gens du Livre |
-
----
-
-## 🎯 Leçons et Enseignements
-
-### 1. 🏗️ La Construction Commence par la Mosquée
-La première chose que fit le Prophète ﷺ fut de construire la mosquée — centre d'éducation, d'adoration et de gouvernance.
-
-### 2. 🤝 La Fraternité Au-dessus du Tribalisme
-L'Islam abolit le fanatisme tribal et fit du lien de foi un lien plus fort que celui du sang.
-
-### 3. 💪 Le Travail et la Dignité
-'Abd ar-Rahman ibn 'Awf refusa la charité et demanda du travail — « Indique-moi le marché ».
-
-### 4. 🎁 L'Altruisme
-Les Ansar offrirent tout ce qu'ils possédaient aux Muhajirin — un exemple immortel de sacrifice.
-
-### 5. 📢 L'Identité Islamique
-L'Adhan et le changement de Qibla donnèrent aux musulmans une identité distincte et unique.
-
----
-
-## 🌅 Conclusion
-
-En quelques mois, Médine passa d'un ensemble de tribus en conflit à **une société islamique unie** :
-
-- Une mosquée qui les rassemble
-- Un adhan qui les appelle
-- Une qibla qui les unit
-- Une fraternité qui les lie
-
-Tels sont les fondements de l'État islamique qui allait changer le cours de l'histoire.
-
----
-
-**Dans la prochaine leçon** : La Constitution de Médine — le premier texte constitutionnel écrit de l'histoire... 📜
-`;
+**والله أعلم**
+`

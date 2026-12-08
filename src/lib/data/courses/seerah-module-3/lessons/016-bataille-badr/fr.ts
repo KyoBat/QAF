@@ -1,268 +1,145 @@
 /**
- * Leçon 016 — La Bataille de Badr : Le Jour du Discernement
- * Module 3 : Médine et l'Édification de l'État Islamique
+ * Leçon 016 — La Bataille de Badr
+ * Module 3 : Médine et l'État Islamique
+ * Version française : scène authentique, récits des recueils authentiques numérotés
  */
 
-export const content = `# ⚔️ La Bataille de Badr : Le Jour du Discernement
+export const content = `# ⚔️ La Bataille de Badr : « Nous Combattrons à ta Droite et à ta Gauche »
+
+> Des années plus tard, 'Abd Allāh ibn Mas'ūd parlait encore d'une scène qu'il avait vue avant Badr, et qu'il aurait voulu vivre lui-même plus que tout au monde. Le Prophète ﷺ invoquait Allah contre les associateurs, quand al-Miqdād ibn al-Aswad s'avança vers lui. (al-Bukhārī 3952)
+
+> **« لاَ نَقُولُ كَمَا قَالَ قَوْمُ مُوسَى اذْهَبْ أَنْتَ وَرَبُّكَ فَقَاتِلاَ وَلَكِنَّا نُقَاتِلُ عَنْ يَمِينِكَ وَعَنْ شِمَالِكَ وَبَيْنَ يَدَيْكَ وَخَلْفَكَ. فَرَأَيْتُ النَّبِيَّ ﷺ أَشْرَقَ وَجْهُهُ وَسَرَّهُ »**
+>
+> *« Il dit : "Nous ne te dirons pas ce que le peuple de Moïse a dit : 'Va, toi et ton Seigneur, et combattez tous deux'. Nous combattrons au contraire à ta droite et à ta gauche, devant toi et derrière toi." Et je vis le visage du Prophète ﷺ s'illuminer, et ses paroles le réjouirent. »*
+>
+> — **[Al-Bukhari (3952)]**
+
+Allah appelle ce jour *« le jour du Discernement : le jour où les deux groupes s'étaient rencontrés »* [Al-Anfal : 41]. Voici comment il s'est déroulé, tel que l'ont raconté ceux qui y étaient.
 
 ---
 
-## 📅 Introduction et contexte de la bataille
+## 🐪 1. Une Caravane, et un Rendez-vous que Personne n'Avait Fixé
 
-> **﴿ Allah vous a certes secourus à Badr, alors que vous étiez en position de faiblesse. Craignez donc Allah, afin que vous soyez reconnaissants ﴾**
-> — **[Sourate Âl-'Imrân : 123]**
+Ka'b ibn Mālik, qui n'y était pas, explique pourquoi personne ne fut blâmé de ne pas y être allé :
 
-Le **17 Ramadan** de la deuxième année de l'Hégire eut lieu la première bataille décisive de l'histoire de l'Islam.
+> **« إِنَّمَا خَرَجَ رَسُولُ اللَّهِ ﷺ يُرِيدُ عِيرَ قُرَيْشٍ، حَتَّى جَمَعَ اللَّهُ بَيْنَهُمْ وَبَيْنَ عَدُوِّهِمْ عَلَى غَيْرِ مِيعَادٍ »**
+>
+> *« Le Messager d'Allah ﷺ était sorti seulement pour la caravane de Quraysh, jusqu'à ce qu'Allah les réunisse avec leur ennemi, sans rendez-vous. »*
+>
+> — **[Al-Bukhari (3951)]**
 
-### Les causes de la bataille
+> **﴿ وَإِذْ يَعِدُكُمُ اللَّهُ إِحْدَى الطَّائِفَتَيْنِ أَنَّهَا لَكُمْ وَتَوَدُّونَ أَنَّ غَيْرَ ذَاتِ الشَّوْكَةِ تَكُونُ لَكُمْ وَيُرِيدُ اللَّهُ أَنْ يُحِقَّ الْحَقَّ بِكَلِمَاتِهِ وَيَقْطَعَ دَابِرَ الْكَافِرِينَ ﴾**
+>
+> *« (Rappelez-vous), quand Allah vous promettait qu'une des deux bandes sera à vous. Vous désiriez vous emparer de celle qui était sans armes, alors qu'Allah voulait par Ses paroles faire triompher la vérité et anéantir les mécréants jusqu'au dernier. »*
+>
+> — **[Al-Anfal : 7]**
 
-| Cause | Détail |
-|-------|--------|
-| Interception de la caravane | Caravane d'Abû Sufyân revenant de Syrie |
-| Récupération des biens | Biens des Muhâjirîn confisqués à La Mecque |
-| Briser le blocus | Lever l'étranglement économique des musulmans |
+Quand on lui apprit l'arrivée d'Abū Sufyān, le Prophète ﷺ consulta ses Compagnons. Abū Bakr parla, puis 'Umar ; il se détourna d'eux. Il attendait la réponse des Anṣār. Anas raconte :
 
----
-
-## 🎯 Préparation et consultation
-
-### Le Prophète ﷺ apprend la nouvelle de la caravane
-
-> 📜 **Scène** :
-> 
-> La nouvelle parvint au Prophète ﷺ qu'une importante caravane de Quraysh, dirigée par Abû Sufyân, passait près de Médine, transportant des richesses considérables.
-> 
-> Il ﷺ rassembla ses compagnons et dit : "Voici la caravane de Quraysh avec leurs biens. Sortez à sa rencontre, peut-être Allah vous en fera-t-il butin."
-> 
-> — **Source : Sahîh al-Bukhârî**
-
-### La consultation militaire
-
-Le Prophète ﷺ consulta ses compagnons, et trois d'entre eux prononcèrent des paroles immortelles :
-
-**Abû Bakr as-Siddîq رضي الله عنه :**
-> "Va, ô Messager d'Allah, vers ce qu'Allah t'a ordonné, nous sommes avec toi."
-
-**'Umar ibn al-Khattâb رضي الله عنه :**
-> "Ô Messager d'Allah, c'est Quraysh et sa puissance. Par Allah, elle ne s'est jamais abaissée depuis qu'elle s'est élevée, et n'a jamais cru depuis qu'elle a mécru. Mais nous combattrons à tes côtés."
-
-**Al-Miqdâd ibn 'Amr رضي الله عنه :**
-> 📜 **Scène** :
-> 
-> "Ô Messager d'Allah, va vers ce qu'Allah t'a montré, nous sommes avec toi. Par Allah, nous ne te dirons pas comme les Fils d'Israël à Moïse : 'Va, toi et ton Seigneur, et combattez, nous restons ici.' Mais plutôt : 'Va, toi et ton Seigneur, et combattez, nous combattrons avec vous !'"
-> 
-> Le visage du Prophète ﷺ s'illumina de joie.
-> 
-> — **Source : Sahîh Muslim**
-
-**Sa'd ibn Mu'âdh رضي الله عنه (chef des Ansars) :**
-> 📜 **Scène** :
-> 
-> "Ô Messager d'Allah, nous avons cru en toi et t'avons reconnu véridique. Va où tu voudras, nous sommes avec toi. Par Celui qui t'a envoyé avec la vérité, si tu nous conduisais vers cette mer et y plongeais, nous y plongerions avec toi, pas un seul d'entre nous ne resterait en arrière !"
-> 
-> — **Source : Sîra d'Ibn Hichâm**
+> **« فَقَامَ سَعْدُ بْنُ عُبَادَةَ فَقَالَ إِيَّانَا تُرِيدُ يَا رَسُولَ اللَّهِ وَالَّذِي نَفْسِي بِيَدِهِ لَوْ أَمَرْتَنَا أَنْ نُخِيضَهَا الْبَحْرَ لأَخَضْنَاهَا وَلَوْ أَمَرْتَنَا أَنْ نَضْرِبَ أَكْبَادَهَا إِلَى بَرْكِ الْغِمَادِ لَفَعَلْنَا »**
+>
+> *« Sa'd ibn 'Ubāda se leva et dit : "C'est nous que tu veux, ô Messager d'Allah ? Par Celui qui tient mon âme dans Sa main, si tu nous ordonnais de lancer nos montures dans la mer, nous les y lancerions ; et si tu nous ordonnais de les pousser jusqu'à Bark al-Ghimād, nous le ferions." »*
+>
+> — **[Muslim (1779)]**
 
 ---
 
-## 📊 Le rapport de forces
+## 📍 2. La Veille
 
-### L'écart immense
+Les musulmans arrivèrent à Badr. Ils capturèrent un jeune garçon qui puisait l'eau pour Quraysh et le frappèrent pour le faire parler d'Abū Sufyān, alors qu'il leur disait la vérité. Le Prophète ﷺ, qui priait, termina sa prière et les reprit : *« Vous le frappez quand il vous dit vrai, et vous le laissez quand il vous ment ! »* (Muslim 1779). Puis il fit une chose étonnante :
 
-| Élément | Musulmans | Quraysh |
-|---------|-----------|---------|
-| Effectifs | 313 hommes | 1000 combattants |
-| Cavalerie | 2 chevaux seulement | 100 chevaux |
-| Chameaux | 70 chameaux | 700 chameaux |
-| Armures | Très peu | Pleinement équipés |
+> **« هَذَا مَصْرَعُ فُلاَنٍ . قَالَ وَيَضَعُ يَدَهُ عَلَى الأَرْضِ هَا هُنَا وَهَا هُنَا قَالَ فَمَا مَاطَ أَحَدُهُمْ عَنْ مَوْضِعِ يَدِ رَسُولِ اللَّهِ ﷺ »**
+>
+> *« "Ici tombera untel", disait-il, en posant la main sur le sol, ici, puis là. Et aucun d'eux ne tomba ailleurs qu'à l'endroit où le Messager d'Allah ﷺ avait posé la main. »*
+>
+> — **[Muslim (1779)]**
 
-### Le campement des musulmans
+Cette nuit-là, Allah leur fit un double don :
 
-Al-Hubâb ibn al-Mundhir choisit une position stratégique :
-
-> 📜 **Scène** :
-> 
-> Al-Hubâb dit : "Ô Messager d'Allah, cet emplacement est-il un endroit qu'Allah t'a ordonné d'occuper, dont nous ne devons ni avancer ni reculer, ou bien est-ce l'avis, la stratégie et la ruse ?"
-> 
-> Il ﷺ répondit : "C'est plutôt l'avis, la stratégie et la ruse."
-> 
-> Il dit : "Alors ce n'est pas le bon emplacement. Allons jusqu'au point d'eau le plus proche de l'ennemi, installons-nous là, puis comblons les autres puits derrière nous."
-> 
-> Le Prophète ﷺ dit : "Tu as donné un bon conseil."
-> 
-> — **Source : Sîra d'Ibn Hichâm**
+> **﴿ إِذْ يُغَشِّيكُمُ النُّعَاسَ أَمَنَةً مِنْهُ وَيُنَزِّلُ عَلَيْكُمْ مِنَ السَّمَاءِ مَاءً لِيُطَهِّرَكُمْ بِهِ وَيُذْهِبَ عَنْكُمْ رِجْزَ الشَّيْطَانِ وَلِيَرْبِطَ عَلَىٰ قُلُوبِكُمْ وَيُثَبِّتَ بِهِ الْأَقْدَامَ ﴾**
+>
+> *« Et quand Il vous enveloppa de sommeil comme d'une sécurité de Sa part, et du ciel Il fit descendre de l'eau sur vous afin de vous en purifier, d'écarter de vous la souillure du Diable, de renforcer les cœurs et d'en raffermir les pas! [vos pas]. »*
+>
+> — **[Al-Anfal : 11]**
 
 ---
 
-## 🌙 La nuit avant la bataille
+## 🤲 3. Les Mains Levées vers le Ciel
 
-### L'invocation du Prophète ﷺ
+Ils étaient trois cent et quelques, le nombre des compagnons de Ṭālūt qui traversèrent le fleuve avec lui (al-Bukhārī 3957). 'Umar ibn al-Khaṭṭāb raconte le matin de la bataille :
 
-> 📜 **Scène** :
-> 
-> Le Prophète ﷺ se leva pour prier et invoquer toute la nuit, levant ses mains vers le ciel :
-> 
-> "Ô Allah ! Si Tu anéantis ce groupe, Tu ne seras plus adoré sur terre !"
-> 
-> Il continua d'invoquer jusqu'à ce que son manteau tombe de ses épaules. Abû Bakr vint, le prit par derrière, remit son manteau et dit :
-> 
-> "Cela suffit, ô Messager d'Allah, tu as assez insisté auprès de ton Seigneur !"
-> 
-> — **Source : Sahîh Muslim**
+> **« نَظَرَ رَسُولُ اللَّهِ ﷺ إِلَى الْمُشْرِكِينَ وَهُمْ أَلْفٌ وَأَصْحَابُهُ ثَلاَثُمِائَةٍ وَتِسْعَةَ عَشَرَ رَجُلاً فَاسْتَقْبَلَ نَبِيُّ اللَّهِ ﷺ الْقِبْلَةَ ثُمَّ مَدَّ يَدَيْهِ فَجَعَلَ يَهْتِفُ بِرَبِّهِ اللَّهُمَّ أَنْجِزْ لِي مَا وَعَدْتَنِي اللَّهُمَّ آتِ مَا وَعَدْتَنِي اللَّهُمَّ إِنْ تَهْلِكْ هَذِهِ الْعِصَابَةُ مِنْ أَهْلِ الإِسْلاَمِ لاَ تُعْبَدْ فِي الأَرْضِ . فَمَازَالَ يَهْتِفُ بِرَبِّهِ مَادًّا يَدَيْهِ مُسْتَقْبِلَ الْقِبْلَةِ حَتَّى سَقَطَ رِدَاؤُهُ عَنْ مَنْكِبَيْهِ فَأَتَاهُ أَبُو بَكْرٍ فَأَخَذَ رِدَاءَهُ فَأَلْقَاهُ عَلَى مَنْكِبَيْهِ ثُمَّ الْتَزَمَهُ مِنْ وَرَائِهِ . وَقَالَ يَا نَبِيَّ اللَّهِ كَذَاكَ مُنَاشَدَتُكَ رَبَّكَ فَإِنَّهُ سَيُنْجِزُ لَكَ مَا وَعَدَكَ فَأَنْزَلَ اللَّهُ عَزَّ وَجَلَّ إِذْ تَسْتَغِيثُونَ رَبَّكُمْ فَاسْتَجَابَ لَكُمْ أَنِّي مُمِدُّكُمْ بِأَلْفٍ مِنَ الْمَلاَئِكَةِ مُرْدِفِينَ فَأَمَدَّهُ اللَّهُ بِالْمَلاَئِكَةِ »**
+>
+> *« Le Messager d'Allah ﷺ regarda les associateurs : ils étaient mille, et ses Compagnons trois cent dix-neuf hommes. Le Prophète d'Allah ﷺ se tourna vers la qibla, tendit les mains, et se mit à implorer son Seigneur à voix haute : "Ô Allah, accomplis pour moi ce que Tu m'as promis ! Ô Allah, donne-moi ce que Tu m'as promis ! Ô Allah, si cette petite troupe des gens de l'islam périt, Tu ne seras plus adoré sur la terre." Il ne cessa d'implorer son Seigneur, les mains tendues, tourné vers la qibla, jusqu'à ce que son manteau tombe de ses épaules. Abū Bakr vint, prit son manteau, le lui remit sur les épaules, puis le serra contre lui par derrière et dit : "Ô Prophète d'Allah, cela suffit, ton insistance auprès de ton Seigneur : Il accomplira pour toi ce qu'Il t'a promis." Allah révéla alors le verset où Il dit : ﴿ Je vais vous aider d'un millier d'Anges déferlant les uns à la suite des autres. ﴾ [Al-Anfal : 9]. Et Allah le secourut par les anges. »*
+>
+> — **[Muslim (1763)]**
 
-### La descente des anges
-
-> **﴿ Quand vous imploriez le secours de votre Seigneur et qu'Il vous exauça : "Je vais vous renforcer d'un millier d'anges déferlant les uns à la suite des autres" ﴾**
-> — **[Sourate Al-Anfâl : 9]**
-
-Le Prophète ﷺ annonça à ses compagnons :
-> "Réjouissez-vous ! Voici Jibrîl tenant la bride de son cheval, revêtu de son équipement de guerre."
+Le Prophète ﷺ sortit alors en récitant : *« Leur rassemblement sera bientôt mis en déroute, et ils fuiront »* [Al-Qamar : 45] (al-Bukhārī 3953). Et il dit ce jour-là : *« Voici Jibrīl, qui tient la tête de son cheval, équipé pour la guerre »* (al-Bukhārī 3995).
 
 ---
 
-## ⚔️ Le début de la bataille
+## ⚔️ 4. « Oncle, Connais-tu Abū Jahl ? »
 
-### Le duel
+La bataille s'ouvrit par des combats singuliers : Ḥamza, 'Alī et 'Ubayda ibn al-Ḥārith sortirent face à 'Utba, Shayba et al-Walīd ibn 'Utba. C'est à leur sujet, jurait Abū Dharr, que fut révélé : *« Voici deux clans adverses qui disputaient au sujet de leur Seigneur »* [Al-Hajj : 19] (al-Bukhārī 3969). Puis 'Abd ar-Raḥmān ibn 'Awf vécut, dans les rangs, une scène qu'il n'oublia jamais :
 
-Trois champions de Quraysh sortirent demander le combat singulier :
+> **« بَيْنَا أَنَا وَاقِفٌ، فِي الصَّفِّ يَوْمَ بَدْرٍ فَنَظَرْتُ عَنْ يَمِينِي، وَشِمَالِي، فَإِذَا أَنَا بِغُلاَمَيْنِ، مِنَ الأَنْصَارِ حَدِيثَةٍ أَسْنَانُهُمَا، تَمَنَّيْتُ أَنْ أَكُونَ بَيْنَ أَضْلَعَ مِنْهُمَا، فَغَمَزَنِي أَحَدُهُمَا فَقَالَ يَا عَمِّ، هَلْ تَعْرِفُ أَبَا جَهْلٍ قُلْتُ نَعَمْ، مَا حَاجَتُكَ إِلَيْهِ يَا ابْنَ أَخِي قَالَ أُخْبِرْتُ أَنَّهُ يَسُبُّ رَسُولَ اللَّهِ ﷺ، وَالَّذِي نَفْسِي بِيَدِهِ لَئِنْ رَأَيْتُهُ لاَ يُفَارِقُ سَوَادِي سَوَادَهُ حَتَّى يَمُوتَ الأَعْجَلُ مِنَّا. فَتَعَجَّبْتُ لِذَلِكَ، فَغَمَزَنِي الآخَرُ فَقَالَ لِي مِثْلَهَا، فَلَمْ أَنْشَبْ أَنْ نَظَرْتُ إِلَى أَبِي جَهْلٍ يَجُولُ فِي النَّاسِ، قُلْتُ أَلاَ إِنَّ هَذَا صَاحِبُكُمَا الَّذِي سَأَلْتُمَانِي. فَابْتَدَرَاهُ بِسَيْفَيْهِمَا فَضَرَبَاهُ حَتَّى قَتَلاَهُ، ثُمَّ انْصَرَفَا إِلَى رَسُولِ اللَّهُ ﷺ فَأَخْبَرَاهُ فَقَالَ أَيُّكُمَا قَتَلَهُ . قَالَ كُلُّ وَاحِدٍ مِنْهُمَا أَنَا قَتَلْتُهُ. فَقَالَ هَلْ مَسَحْتُمَا سَيْفَيْكُمَا . قَالاَ لاَ. فَنَظَرَ فِي السَّيْفَيْنِ فَقَالَ كِلاَكُمَا قَتَلَهُ »**
+>
+> *« Alors que je me tenais dans le rang, le jour de Badr, je regardai à ma droite et à ma gauche : j'étais entre deux garçons des Anṣār, tout jeunes. J'aurais aimé être entre deux hommes plus robustes. L'un d'eux me fit signe et dit : "Oncle, connais-tu Abū Jahl ?" Je dis : "Oui. Que lui veux-tu, fils de mon frère ?" Il dit : "On m'a appris qu'il insulte le Messager d'Allah ﷺ. Par Celui qui tient mon âme dans Sa main, si je le vois, mon ombre ne quittera pas la sienne jusqu'à ce que meure le premier de nous deux." Cela m'étonna. L'autre me fit signe et me dit la même chose. Peu après, je vis Abū Jahl qui allait et venait parmi les gens. Je dis : "Le voilà, celui dont vous m'avez parlé." Ils se précipitèrent sur lui avec leurs sabres et le frappèrent jusqu'à le tuer. Puis ils revinrent auprès du Messager d'Allah ﷺ et le lui apprirent. Il dit : "Lequel de vous deux l'a tué ?" Chacun dit : "C'est moi qui l'ai tué." Il dit : "Avez-vous essuyé vos sabres ?" Ils dirent : "Non." Il regarda les deux sabres et dit : "Vous l'avez tué tous les deux." »*
+>
+> — **[Al-Bukhari (3141)]**
 
-| De Quraysh | Des Musulmans | Résultat |
-|------------|---------------|----------|
-| 'Utba ibn Rabî'a | Hamza ibn 'Abd al-Muttalib | 'Utba tué |
-| Shayba ibn Rabî'a | 'Alî ibn Abî Tâlib | Shayba tué |
-| Al-Walîd ibn 'Utba | 'Ubayda ibn al-Hârith | Al-Walîd tué ('Ubayda martyrisé) |
-
-### L'attitude d'Abû Jahl
-
-> 📜 **Scène** :
-> 
-> Abû Jahl se tenait debout avec arrogance, incitant son armée :
-> 
-> "Ô Allah ! Celui de nous deux qui a le plus rompu les liens de parenté et apporté ce que nous ne connaissons pas, anéantis-le aujourd'hui !"
-> 
-> Alors Allah révéla : **﴿ Si vous réclamiez une victoire décisive, la voici venue à vous ﴾**
-> 
-> — **Source : Tafsîr at-Tabarî**
+Ces deux garçons étaient Mu'ādh ibn 'Afrā' et Mu'ādh ibn 'Amr ibn al-Jamūḥ (al-Bukhārī 3141). Ibn Mas'ūd trouva ensuite Abū Jahl à terre et lui demanda : *« Est-ce toi, Abū Jahl ? »* (al-Bukhārī 3962).
 
 ---
 
-## 🏆 La victoire éclatante
+## 🕳️ 5. Après la Victoire
 
-### Le déroulement de la bataille
+Les musulmans tuèrent ce jour-là soixante-dix hommes et en firent soixante-dix prisonniers (Muslim 1763). Vingt-quatre chefs de Quraysh furent jetés dans un puits de Badr. Le troisième jour, le Prophète ﷺ se rendit au bord du puits. Abū Ṭalḥa raconte :
 
-| Phase | Ce qui s'est passé |
-|-------|-------------------|
-| L'assaut | Le Prophète ﷺ ordonna l'attaque générale |
-| Le sommeil | Allah jeta sur les musulmans un sommeil réparateur la nuit précédente |
-| La pluie | Allah fit descendre une pluie légère qui raffermit le sol pour les musulmans |
-| Les anges | Les anges combattirent aux côtés des musulmans |
+> **« فَجَعَلَ يُنَادِيهِمْ بِأَسْمَائِهِمْ وَأَسْمَاءِ آبَائِهِمْ يَا فُلاَنُ بْنَ فُلاَنٍ، وَيَا فُلاَنُ بْنَ فُلاَنٍ، أَيَسُرُّكُمْ أَنَّكُمْ أَطَعْتُمُ اللَّهَ وَرَسُولَهُ فَإِنَّا قَدْ وَجَدْنَا مَا وَعَدَنَا رَبُّنَا حَقًّا، فَهَلْ وَجَدْتُمْ مَا وَعَدَ رَبُّكُمْ حَقًّا . قَالَ فَقَالَ عُمَرُ يَا رَسُولَ اللَّهِ، مَا تُكَلِّمُ مِنْ أَجْسَادٍ لاَ أَرْوَاحَ لَهَا فَقَالَ رَسُولُ اللَّهِ ﷺ وَالَّذِي نَفْسُ مُحَمَّدٍ بِيَدِهِ، مَا أَنْتُمْ بِأَسْمَعَ لِمَا أَقُولُ مِنْهُمْ »**
+>
+> *« Il se mit à les appeler par leurs noms et les noms de leurs pères : "Untel fils d'untel, untel fils d'untel ! Auriez-vous aimé avoir obéi à Allah et à Son Messager ? Nous avons trouvé vrai ce que notre Seigneur nous avait promis : avez-vous trouvé vrai ce que votre Seigneur vous avait promis ?" 'Umar dit : "Ô Messager d'Allah, que dis-tu à des corps sans âme ?" Le Messager d'Allah ﷺ dit : "Par Celui qui tient l'âme de Muhammad dans Sa main, vous n'entendez pas mieux qu'eux ce que je dis." »*
+>
+> — **[Al-Bukhari (3976)]**
 
-### La mort des chefs mécréants
+Restaient les prisonniers. Le Prophète ﷺ consulta Abū Bakr et 'Umar. Abū Bakr dit : *« Ô Prophète d'Allah, ce sont nos cousins et notre clan. Je suis d'avis que tu prennes d'eux une rançon : elle sera pour nous une force face aux mécréants, et peut-être Allah les guidera-t-Il vers l'islam. »* 'Umar fut d'un autre avis ; le Prophète ﷺ penchait pour celui d'Abū Bakr, et la rançon fut acceptée. Puis Allah révéla les versets d'al-Anfāl (67-69) sur les prisonniers, et rendit le butin licite (Muslim 1763).
 
-| Tué | Par | Son importance |
-|-----|-----|----------------|
-| Abû Jahl | Mu'âdh et Mu'awwidh, fils de 'Afrâ' | Le Pharaon de cette communauté |
-| Umayya ibn Khalaf | Bilâl ibn Rabâh | Le tortionnaire de Bilâl |
-| 'Utba ibn Rabî'a | Hamza | Grand-père de al-Hasan et al-Husayn (mécréant) |
-
-### Le moment de la mort d'Abû Jahl
-
-> 📜 **Scène** :
-> 
-> Deux jeunes garçons des Ansars s'approchèrent de 'Abd ar-Rahmân ibn 'Awf :
-> 
-> "Ô mon oncle, lequel est Abû Jahl ?"
-> 
-> Il dit : "Et pourquoi le demandez-vous ?"
-> 
-> Ils dirent : "Nous avons entendu qu'il insultait le Messager d'Allah ﷺ. Par Celui qui tient mon âme en Sa main, si je le vois, mon ombre ne quittera pas la sienne jusqu'à ce que le plus prompt de nous deux à mourir meure !"
-> 
-> Il leur indiqua, et ils fondirent sur lui comme deux faucons jusqu'à le tuer.
-> 
-> — **Source : Sahîh al-Bukhârî**
+> **﴿ وَلَقَدْ نَصَرَكُمُ اللَّهُ بِبَدْرٍ وَأَنْتُمْ أَذِلَّةٌ ۖ فَاتَّقُوا اللَّهَ لَعَلَّكُمْ تَشْكُرُونَ ﴾**
+>
+> *« Allah vous a donné la victoire, à Badr, alors que vous étiez humiliés. Craignez Allah donc. Afin que vous soyez reconnaissants! »*
+>
+> — **[Al-Imran : 123]**
 
 ---
 
-## 📋 Les résultats de la bataille
+## 📚 Ce que Badr Nous Apprend
 
-### Les pertes
-
-| Camp | Martyrs/Tués | Prisonniers |
-|------|-------------|-------------|
-| Musulmans | 14 martyrs | - |
-| Quraysh | 70 tués | 70 prisonniers |
-
-### Le traitement des prisonniers
-
-Le Prophète ﷺ fit preuve d'une grande miséricorde :
-
-| Mode de rachat | Application |
-|----------------|-------------|
-| L'argent | De 1000 à 4000 dirhams |
-| L'enseignement | Celui qui apprend à lire et écrire à 10 enfants musulmans est libéré |
-| La grâce | Certains furent libérés sans rançon |
-
-> 📜 **Scène** :
-> 
-> Le Prophète ﷺ dit à ses compagnons : "Traitez bien les prisonniers."
-> 
-> Les compagnons donnaient le pain aux prisonniers et eux-mêmes ne mangeaient que des dattes !
-> 
-> — **Source : At-Tabaqât al-Kubrâ d'Ibn Sa'd**
+| Leçon | Le texte |
+|-------|----------|
+| 🤝 **Consulter** | Il attendit la réponse des Anṣār : *« C'est nous que tu veux ? »* (Muslim 1779) |
+| ⚖️ **La justice, même en guerre** | *« Vous le frappez quand il vous dit vrai ! »* (Muslim 1779) |
+| 🤲 **L'invocation, avec les moyens** | Les mains levées jusqu'à ce que le manteau tombe (Muslim 1763) |
+| 🔥 **Le zèle des jeunes** | Deux garçons des Anṣār et Abū Jahl (al-Bukhārī 3141) |
+| 🌟 **La victoire vient d'Allah** | *« Allah vous a donné la victoire, à Badr, alors que vous étiez humiliés »* [Al-Imran : 123] |
 
 ---
 
-## 🔍 Leçons de la bataille de Badr
+## 💭 Réflexion
 
-### Leçons militaires
-
-1. **La consultation** — Consulter les gens d'expérience
-2. **Le choix du terrain** — L'importance de la planification stratégique
-3. **Le moral** — La foi est l'arme la plus puissante
-
-### Leçons de foi
-
-1. **La confiance en Allah avec la prise des moyens**
-2. **L'invocation est l'arme du croyant**
-3. **La victoire d'Allah ne vient pas que par le nombre et l'équipement**
-
-> **﴿ Combien de fois une troupe peu nombreuse a vaincu une troupe très nombreuse, par la permission d'Allah ﴾**
-> — **[Sourate Al-Baqara : 249]**
-
-### Leçons morales
-
-1. **Traiter les prisonniers avec humanité**
-2. **Pardonner quand on en a le pouvoir**
-3. **Exploiter les compétences** (l'enseignement contre la liberté)
+Le Prophète ﷺ avait tout préparé, et pourtant il passa la nuit et le matin les mains levées vers le ciel. Et vous, quand vous avez fait tout ce que vous pouviez, savez-vous encore lever les mains et demander à Allah ce qu'Il vous a promis ?
 
 ---
 
-## 💡 Synthèse de la leçon
+## 📚 Sources et Références
 
-| Élément | Enseignement |
-|---------|--------------|
-| Le Jour du Discernement | Allah distingua le vrai du faux |
-| 313 contre 1000 | La victoire vient d'Allah, non du nombre |
-| Les anges | Allah secourt Ses alliés |
-| Les prisonniers | La miséricorde de l'Islam même envers les ennemis |
-| La consultation | L'importance de la participation aux décisions |
+| Ouvrage | Auteur |
+|---------|--------|
+| **Sahih Al-Bukhari** — n° 3141, 3951, 3952, 3953, 3957, 3962, 3969, 3976 et 3995 | Imam Al-Bukhari |
+| **Sahih Muslim** — n° 1763 et 1779 | Imam Muslim |
 
-> 🌟 **À méditer** :
-> 
-> À Badr, Jibrîl et les anges descendirent combattre aux côtés de seulement trois cents hommes. La victoire ne fut pas due au nombre ou à l'équipement, mais à la foi, à la confiance en Allah et à l'invocation.
-> 
-> Tel est le secret de la victoire en tout temps et en tout lieu.
+> 💡 **D'où viennent ces paroles ?** Chaque récit de cette leçon vient du Coran ou des recueils de hadiths, avec son numéro. Les livres de Sîra ajoutent la date du 17 ramaḍān, les tableaux des effectifs, des chevaux et des chameaux, le conseil d'al-Ḥubāb sur les puits, le discours de Sa'd ibn Mu'ādh, la prière d'Abū Jahl, le nombre des martyrs, le montant des rançons, les prisonniers qui apprenaient à écrire aux enfants ou le pain qu'on leur donnait : ces détails ne figurent pas dans les recueils authentiques que suit ce cours, et nous ne les avons pas repris. Dans Muslim (1779), la parole « si tu nous ordonnais de lancer nos montures dans la mer » est de Sa'd ibn 'Ubāda. Pour aller plus loin, étudiez la Sîra auprès d'un maître : rapprochez-vous des savants et des enseignants de confiance de votre ville, et posez-leur vos questions. ﴿ Demandez donc aux gens du rappel si vous ne savez pas ﴾ [An-Nahl : 43]
 
 ---
 
-## ✅ Questions de révision
-
-1. Quelles étaient les causes de la bataille de Badr ?
-2. Que dirent al-Miqdâd et Sa'd ibn Mu'âdh lors de la consultation ?
-3. Combien de musulmans et de mécréants participèrent à la bataille ?
-4. Qui tua Abû Jahl et comment ?
-5. Comment le Prophète ﷺ traita-t-il les prisonniers ?
-
----
-
-*Dans la prochaine leçon : La Bataille d'Uhud — Une leçon d'obéissance et de constance* 🏔️
+**والله أعلم**
 `

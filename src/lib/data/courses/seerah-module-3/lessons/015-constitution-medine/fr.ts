@@ -1,199 +1,136 @@
 /**
- * Leçon 015 — La Constitution de Médine : Premier Contrat Social de l'Histoire
- * Module 3 : Médine et l'Édification de l'État Islamique
+ * Leçon 015 — La Constitution de Médine
+ * Module 3 : Médine et l'État Islamique
+ * Version française : scène authentique, récits des recueils authentiques numérotés
  */
 
-export const content = `# 📜 La Constitution de Médine : Premier Contrat Social de l'Histoire
+export const content = `# 📜 La Constitution de Médine : « La Protection des Musulmans Est Une »
+
+> Le Prophète ﷺ part rendre visite à Sa'd ibn 'Ubāda, malade, monté sur un âne, Usāma ibn Zayd en croupe derrière lui. C'est avant Badr. Sur le chemin, il passe près d'une assemblée. (al-Bukhārī 4566)
+
+> **« حَتَّى مَرَّ بِمَجْلِسٍ فِيهِ عَبْدُ اللَّهِ بْنُ أُبَىٍّ، ابْنُ سَلُولَ، وَذَلِكَ قَبْلَ أَنْ يُسْلِمَ عَبْدُ اللَّهِ بْنُ أُبَىٍّ فَإِذَا فِي الْمَجْلِسِ أَخْلاَطٌ مِنَ الْمُسْلِمِينَ وَالْمُشْرِكِينَ عَبَدَةِ الأَوْثَانِ وَالْيَهُودِ وَالْمُسْلِمِينَ، وَفِي الْمَجْلِسِ عَبْدُ اللَّهِ بْنُ رَوَاحَةَ، فَلَمَّا غَشِيَتِ الْمَجْلِسَ عَجَاجَةُ الدَّابَّةِ خَمَّرَ عَبْدُ اللَّهِ بْنُ أُبَىٍّ أَنْفَهُ بِرِدَائِهِ، ثُمَّ قَالَ لاَ تُغَبِّرُوا عَلَيْنَا. فَسَلَّمَ رَسُولُ اللَّهِ ﷺ عَلَيْهِمْ ثُمَّ وَقَفَ فَنَزَلَ فَدَعَاهُمْ إِلَى اللَّهِ، وَقَرَأَ عَلَيْهِمُ الْقُرْآنَ، فَقَالَ عَبْدُ اللَّهِ بْنُ أُبَىٍّ ابْنُ سَلُولَ أَيُّهَا الْمَرْءُ، إِنَّهُ لاَ أَحْسَنَ مِمَّا تَقُولُ، إِنْ كَانَ حَقًّا، فَلاَ تُؤْذِينَا بِهِ فِي مَجْلِسِنَا، ارْجِعْ إِلَى رَحْلِكَ، فَمَنْ جَاءَكَ فَاقْصُصْ عَلَيْهِ. فَقَالَ عَبْدُ اللَّهِ بْنُ رَوَاحَةَ بَلَى يَا رَسُولَ اللَّهِ، فَاغْشَنَا بِهِ فِي مَجَالِسِنَا، فَإِنَّا نُحِبُّ ذَلِكَ. فَاسْتَبَّ الْمُسْلِمُونَ وَالْمُشْرِكُونَ وَالْيَهُودُ حَتَّى كَادُوا يَتَثَاوَرُونَ، فَلَمْ يَزَلِ النَّبِيُّ ﷺ يُخَفِّضُهُمْ حَتَّى سَكَنُوا »**
+>
+> *« Il passa près d'une assemblée où se trouvait 'Abd Allāh ibn Ubayy ibn Salūl, et c'était avant que 'Abd Allāh ibn Ubayy ne se dise musulman. Il y avait dans l'assemblée un mélange de musulmans, d'associateurs adorateurs d'idoles et de juifs ; 'Abd Allāh ibn Rawāḥa était aussi dans l'assemblée. Quand la poussière soulevée par la monture couvrit l'assemblée, 'Abd Allāh ibn Ubayy se couvrit le nez de son manteau, puis dit : "Ne nous couvrez pas de poussière !" Le Messager d'Allah ﷺ les salua, puis s'arrêta, descendit, les appela à Allah et leur récita le Coran. 'Abd Allāh ibn Ubayy ibn Salūl dit : "Homme ! Rien n'est meilleur que ce que tu dis, si c'est la vérité ; mais ne viens pas nous importuner avec cela dans notre assemblée. Retourne chez toi, et raconte-le à qui viendra te trouver." 'Abd Allāh ibn Rawāḥa dit : "Si, ô Messager d'Allah ! Viens nous le dire dans nos assemblées, car nous aimons cela." Musulmans, associateurs et juifs s'insultèrent, au point de presque en venir aux mains ; et le Prophète ﷺ ne cessa de les apaiser, jusqu'à ce qu'ils se calment. »*
+>
+> — **[Al-Bukhari (4566)]**
+
+Arrivé chez Sa'd, le Prophète ﷺ lui raconta ce qu'avait dit Ibn Ubayy. Sa'd répondit : *« Ô Messager d'Allah, pardonne-lui. Les gens de cette ville s'étaient accordés pour le couronner ; quand Allah a refusé cela par la vérité qu'Il t'a donnée, il en a été étouffé de dépit »* (al-Bukhārī 4566). Le récit poursuit :
+
+> **« فَعَفَا عَنْهُ رَسُولُ اللَّهِ ﷺ وَكَانَ النَّبِيُّ ﷺ وَأَصْحَابُهُ يَعْفُونَ عَنِ الْمُشْرِكِينَ وَأَهْلِ الْكِتَابِ كَمَا أَمَرَهُمُ اللَّهُ، وَيَصْبِرُونَ عَلَى الأَذَى »**
+>
+> *« Le Messager d'Allah ﷺ lui pardonna. Le Prophète ﷺ et ses Compagnons pardonnaient aux associateurs et aux gens du Livre, comme Allah le leur avait ordonné, et ils patientaient face aux torts. »*
+>
+> — **[Al-Bukhari (4566)]**
+
+Voilà Médine telle qu'elle était : une ville mêlée, où il fallait vivre ensemble. Cette leçon montre, par les textes authentiques, comment le Prophète ﷺ l'a organisée.
 
 ---
 
-## 🌍 La réalité de Médine avant la Constitution
+## 🏘️ 1. Les Juifs de Médine et 'Abd Allāh ibn Salām
 
-Lorsque le Prophète ﷺ arriva à Médine, il découvrit une société diverse et complexe :
+Parmi les juifs de Médine, un savant vint trouver le Prophète ﷺ dès son arrivée : 'Abd Allāh ibn Salām. Il lui posa trois questions que seul un prophète, disait-il, pouvait connaître, entendit les réponses, et attesta qu'il était le Messager d'Allah. Puis il dit : *« Les juifs sont un peuple de calomnie : interroge-les sur moi avant qu'ils n'apprennent mon islam »* (al-Bukhārī 3938). La suite :
 
-### Les tribus arabes
-
-| Tribu | Appartenance | Position |
-|-------|-------------|----------|
-| Les Aws | Ansars | Majoritairement musulmans |
-| Les Khazraj | Ansars | Majoritairement musulmans |
-| Aws et Khazraj | Ancienne inimitié | Guerre de Bu'ath quelques années plus tôt |
-
-### Les tribus juives
-
-| Tribu | Métier | Localisation |
-|-------|--------|-------------|
-| Banû Qaynuqâ' | Orfèvrerie et forge | Centre de Médine |
-| Banû an-Nadîr | Agriculture et commerce | Périphérie de Médine |
-| Banû Qurayza | Fabrication d'armes | Sud de Médine |
-
-### Les Hypocrites
-
-> 📜 **Scène** :
-> 
-> 'Abdullah ibn Ubayy ibn Salûl était sur le point d'être couronné roi de Médine lorsque l'Islam vint bouleverser ses plans. Il entra dans l'Islam en apparence, mais son cœur bouillonnait de rancœur et de haine.
-> 
-> — **Source : Sîra d'Ibn Hichâm**
+> **« فَجَاءَتِ الْيَهُودُ فَقَالَ النَّبِيُّ ﷺ أَىُّ رَجُلٍ عَبْدُ اللَّهِ بْنُ سَلاَمٍ فِيكُمْ . قَالُوا خَيْرُنَا وَابْنُ خَيْرِنَا وَأَفْضَلُنَا وَابْنُ أَفْضَلِنَا. فَقَالَ النَّبِيُّ ﷺ أَرَأَيْتُمْ إِنْ أَسْلَمَ عَبْدُ اللَّهِ بْنُ سَلاَمٍ . قَالُوا أَعَاذَهُ اللَّهُ مِنْ ذَلِكَ. فَأَعَادَ عَلَيْهِمْ، فَقَالُوا مِثْلَ ذَلِكَ، فَخَرَجَ إِلَيْهِمْ عَبْدُ اللَّهِ فَقَالَ أَشْهَدُ أَنْ لاَ إِلَهَ إِلاَّ اللَّهُ وَأَنَّ مُحَمَّدًا رَسُولُ اللَّهِ. قَالُوا شَرُّنَا وَابْنُ شَرِّنَا. وَتَنَقَّصُوهُ. قَالَ هَذَا كُنْتُ أَخَافُ يَا رَسُولَ اللَّهِ »**
+>
+> *« Les juifs vinrent. Le Prophète ﷺ leur dit : "Quel homme est 'Abd Allāh ibn Salām parmi vous ?" Ils dirent : "Le meilleur d'entre nous et le fils du meilleur, le plus éminent d'entre nous et le fils du plus éminent." Le Prophète ﷺ dit : "Que diriez-vous s'il embrassait l'islam ?" Ils dirent : "Qu'Allah l'en préserve !" Il leur répéta la question, et ils dirent la même chose. Alors 'Abd Allāh sortit vers eux et dit : "J'atteste qu'il n'y a de divinité qu'Allah, et que Muhammad est le Messager d'Allah." Ils dirent : "Le pire d'entre nous et le fils du pire !", et ils le rabaissèrent. Il dit : "Voilà ce que je craignais, ô Messager d'Allah." »*
+>
+> — **[Al-Bukhari (3938)]**
 
 ---
 
-## 📋 Le besoin d'organiser la société
+## ✍️ 2. Des Règles Écrites
 
-Le Prophète ﷺ comprit qu'il était impossible de bâtir un État fort sans :
+Le Prophète ﷺ ne laissa pas la vie commune au hasard : il mit des règles par écrit. Jābir ibn 'Abd Allāh rapporte :
 
-1. **Une loi claire** régissant les relations
-2. **Une justice** englobant tous
-3. **Une coexistence** entre les différentes composantes
-4. **Une défense commune** contre les ennemis
+> **« كَتَبَ النَّبِيُّ ﷺ عَلَى كُلِّ بَطْنٍ عُقُولَهُ ثُمَّ كَتَبَ أَنَّهُ لاَ يَحِلُّ لِمُسْلِمٍ أَنْ يَتَوَالَى مَوْلَى رَجُلٍ مُسْلِمٍ بِغَيْرِ إِذْنِهِ »**
+>
+> *« Le Prophète ﷺ mit par écrit, pour chaque clan, le prix du sang dont il était responsable ; puis il écrivit : "Il n'est pas permis à un musulman de prendre pour allié l'affranchi d'un autre musulman sans sa permission." »*
+>
+> — **[Muslim (1507)]**
 
-> 📜 **Scène de la fondation** :
-> 
-> Le Prophète ﷺ s'assit avec les notables des Muhâjirîn, des Ansars et les chefs des tribus juives. Il déroula devant eux un long parchemin et dit :
-> 
-> "Ceci est un écrit de Muhammad le Prophète, entre les croyants et les musulmans de Quraysh et Yathrib, et ceux qui les ont suivis, se sont joints à eux et ont combattu avec eux..."
-> 
-> — **Source : Sîra d'Ibn Hichâm**
+'Alī ibn Abī Ṭālib gardait lui aussi une feuille écrite d'après le Prophète ﷺ. On lui demanda ce qu'elle contenait ; il répondit : *« Le prix du sang, et la libération du captif »* (al-Bukhārī 3047). Il en citait ces paroles du Prophète ﷺ :
 
----
+> **« الْمَدِينَةُ حَرَامٌ مَا بَيْنَ عَائِرٍ إِلَى كَذَا … وَذِمَّةُ الْمُسْلِمِينَ وَاحِدَةٌ يَسْعَى بِهَا أَدْنَاهُمْ »**
+>
+> *« Médine est un sanctuaire, de 'Ā'ir jusqu'à tel endroit… La protection accordée par les musulmans est une : le plus humble d'entre eux peut l'accorder. »*
+>
+> — **[Al-Bukhari (3179)]**
 
-## 📖 Le texte de la Constitution et ses principes
-
-### Premier principe : La nation unique
-
-> **"Ils constituent une nation unique à l'exclusion des autres peuples"**
-
-C'est la première déclaration de l'histoire plaçant le lien confessionnel au-dessus du lien tribal et ethnique.
-
-### Deuxième principe : L'égalité des droits et des devoirs
-
-> **"Les croyants sont alliés les uns des autres à l'exclusion des autres"**
-
-| Droit | Application |
-|-------|-------------|
-| Liberté de croyance | Les juifs ont leur religion, les musulmans la leur |
-| Liberté de commerce | Tous commercent librement |
-| Droit au recours judiciaire | Le Prophète ﷺ juge les litiges |
-| Droit à la sécurité | Nul n'est opprimé, nul oppresseur n'est soutenu |
-
-### Troisième principe : La solidarité sociale
-
-> **"Les croyants rachètent leurs captifs avec équité et justice entre musulmans"**
-
-- Rachat des prisonniers
-- Secours aux opprimés
-- Accueil des faibles
-
-### Quatrième principe : La défense commune
-
-> **"Entre eux existe l'entraide contre quiconque combat les gens de cette constitution"**
-
-| Clause | Signification |
-|--------|---------------|
-| Entraide mutuelle | Tous défendent Médine |
-| Interdiction de trahison | Nul ne protège un idolâtre de Quraysh |
-| Paix et guerre | S'ils sont appelés à la paix, tous répondent ensemble |
-
-### Cinquième principe : L'autorité suprême
-
-> **"Tout différend ou conflit entre les gens de cette constitution, dont on craint les conséquences, sera référé à Allah et à Muhammad, le Messager d'Allah ﷺ"**
+Une ville sacrée, des responsabilités partagées, une parole donnée qui engage tous les musulmans, même quand c'est le plus humble d'entre eux qui l'a donnée.
 
 ---
 
-## 🏛️ Applications pratiques de la Constitution
+## ⚖️ 3. Un Juif Vient se Plaindre
 
-### Récit de la première application
+Dans cette ville, un juif pouvait se plaindre d'un musulman auprès du Prophète ﷺ, et être écouté. Abū Hurayra raconte :
 
-> 📜 **Scène** :
-> 
-> Un homme des Banû Qaynuqâ' vint se plaindre au Prophète ﷺ qu'un homme des Ansars l'avait lésé dans une transaction commerciale.
-> 
-> Le Prophète ﷺ examina l'affaire, puis trancha en faveur du juif contre le musulman, lui ordonnant de restituer intégralement son dû.
-> 
-> Le juif s'exclama, étonné : "Je n'ai jamais vu homme plus juste que celui-ci !"
-> 
-> — **Source : Dalâ'il an-Nubuwwa d'al-Bayhaqî**
-
-### Le marché et le commerce
-
-Le Prophète ﷺ établit un nouveau marché pour les musulmans, concurrent de celui des Banû Qaynuqâ' :
-
-| Marché des Banû Qaynuqâ' | Marché des Musulmans |
-|--------------------------|---------------------|
-| Taxes élevées | Aucune taxe |
-| Monopole | Commerce libre |
-| Usure | Interdiction de l'usure |
+> **« اسْتَبَّ رَجُلاَنِ رَجُلٌ مِنَ الْمُسْلِمِينَ وَرَجُلٌ مِنَ الْيَهُودِ، قَالَ الْمُسْلِمُ وَالَّذِي اصْطَفَى مُحَمَّدًا عَلَى الْعَالَمِينَ، فَقَالَ الْيَهُودِيُّ وَالَّذِي اصْطَفَى مُوسَى عَلَى الْعَالَمِينَ. فَرَفَعَ الْمُسْلِمُ يَدَهُ عِنْدَ ذَلِكَ فَلَطَمَ وَجْهَ الْيَهُودِيِّ، فَذَهَبَ الْيَهُودِيُّ إِلَى النَّبِيِّ ﷺ فَأَخْبَرَهُ بِمَا كَانَ مِنْ أَمْرِهِ وَأَمْرِ الْمُسْلِمِ، فَدَعَا النَّبِيُّ ﷺ الْمُسْلِمَ فَسَأَلَهُ عَنْ ذَلِكَ، فَأَخْبَرَهُ فَقَالَ النَّبِيُّ ﷺ لاَ تُخَيِّرُونِي عَلَى مُوسَى »**
+>
+> *« Deux hommes s'insultèrent, un musulman et un juif. Le musulman dit : "Par Celui qui a choisi Muhammad au-dessus des mondes !" Le juif dit : "Par Celui qui a choisi Moïse au-dessus des mondes !" Le musulman leva alors la main et gifla le juif. Le juif alla trouver le Prophète ﷺ et lui raconta ce qui s'était passé entre lui et le musulman. Le Prophète ﷺ fit venir le musulman et l'interrogea ; celui-ci lui raconta. Le Prophète ﷺ dit : "Ne me préférez pas à Moïse." »*
+>
+> — **[Al-Bukhari (2411)]**
 
 ---
 
-## 📊 Caractéristiques uniques de la Constitution
+## 🤲 4. Vivre Côte à Côte
 
-### Premier document de ce type dans l'histoire
+La vie de tous les jours se partageait. Un jeune juif servait le Prophète ﷺ ; quand il tomba malade, le Prophète ﷺ alla le voir et s'assit à son chevet (al-Bukhārī 1356). Et jusqu'à la fin, il commerça avec ses voisins juifs :
 
-| Caractéristique | Explication |
-|-----------------|-------------|
-| Pluralisme religieux | Première reconnaissance officielle des droits d'une minorité religieuse |
-| Citoyenneté civile | Appartenance au territoire, non à la tribu |
-| Contrat social | Accord entre gouvernant et gouvernés |
-| Constitution écrite | Premier texte constitutionnel rédigé de l'histoire |
+> **« تُوُفِّيَ رَسُولُ اللَّهِ ﷺ وَدِرْعُهُ مَرْهُونَةٌ عِنْدَ يَهُودِيٍّ بِثَلاَثِينَ صَاعًا مِنْ شَعِيرٍ »**
+>
+> *« Le Messager d'Allah ﷺ mourut alors que sa cotte de mailles était en gage chez un juif, pour trente ṣā' d'orge. »*
+>
+> — **[Al-Bukhari (2916)]**
 
-### Comparaison avec les civilisations contemporaines
-
-| Principe | Constitution de Médine | Rome | Perse |
-|----------|----------------------|------|-------|
-| Liberté religieuse | ✅ Oui | ❌ Non | ❌ Non |
-| Égalité | ✅ Oui | ❌ Esclavage | ❌ Castes |
-| Constitution écrite | ✅ Oui | ❌ Coutume | ❌ Coutume |
+> **﴿ لَا يَنْهَاكُمُ اللَّهُ عَنِ الَّذِينَ لَمْ يُقَاتِلُوكُمْ فِي الدِّينِ وَلَمْ يُخْرِجُوكُمْ مِنْ دِيَارِكُمْ أَنْ تَبَرُّوهُمْ وَتُقْسِطُوا إِلَيْهِمْ ۚ إِنَّ اللَّهَ يُحِبُّ الْمُقْسِطِينَ ﴾**
+>
+> *« Allah ne vous défend pas d'être bienfaisants et équitables envers ceux qui ne vous ont pas combattus pour la religion et ne vous ont pas chassés de vos demeures. Car Allah aime les équitables. »*
+>
+> — **[Al-Mumtahanah : 8]**
 
 ---
 
-## 🔍 Leçons de la Constitution de Médine
+## 🤝 5. Tenir Parole
 
-### Pour l'individu
+Ce qui tient une ville ensemble, ce sont les engagements tenus. Allah dit : *« Et remplissez l'engagement, car on sera interrogé au sujet des engagements »* [Al-Isra : 34]. Et le Prophète ﷺ a dit :
 
-1. **Respect des contrats** — La fidélité aux engagements relève de la foi
-2. **Coexistence** — On peut vivre en paix avec ceux qui sont différents
-3. **Citoyenneté** — L'appartenance à la patrie est une responsabilité
-
-### Pour la société
-
-1. **Organisation** — Pas d'État sans loi
-2. **Justice** — Fondement du pouvoir et de la stabilité
-3. **Pluralité** — La force réside dans la diversité, non dans l'exclusion
-
-### Pour la communauté
-
-> **﴿ Cette communauté qui est la vôtre est une communauté unique, et Je suis votre Seigneur. Craignez-Moi donc ﴾**
-> — **[Sourate Al-Mu'minûn : 52]**
+> **« مَنْ قَتَلَ مُعَاهَدًا لَمْ يَرَحْ رَائِحَةَ الْجَنَّةِ، وَإِنَّ رِيحَهَا تُوجَدُ مِنْ مَسِيرَةِ أَرْبَعِينَ عَامًا »**
+>
+> *« Celui qui tue une personne liée aux musulmans par un pacte ne sentira pas l'odeur du Paradis, alors que son odeur se sent à quarante ans de marche. »*
+>
+> — **[Al-Bukhari (3166)]**
 
 ---
 
-## 💡 Synthèse de la leçon
+## 📚 Ce que Cette Leçon Nous Apprend
 
-| Élément | Enseignement |
-|---------|--------------|
-| Constitution de Médine | Premier texte constitutionnel civil écrit |
-| Pluralisme | Reconnaissance des droits de tous |
-| Justice | Égalité devant la loi |
-| Unité | Une nation unique malgré la diversité |
-| Autorité | Le Prophète ﷺ comme arbitre et référence |
-
-> 🌟 **À méditer** :
-> 
-> Il y a 1400 ans, le Prophète ﷺ posa les fondements d'un État civil respectant le pluralisme et les libertés, à une époque où les empires asservissaient les peuples et imposaient une religion unique à tous.
-> 
-> Tel est le véritable Islam : justice, miséricorde et civilisation.
+| Leçon | Le texte |
+|-------|----------|
+| 🕊️ **Apaiser plutôt qu'attiser** | *« Il ne cessa de les apaiser, jusqu'à ce qu'ils se calment »* (al-Bukhārī 4566) |
+| 🤲 **Pardonner et patienter** | Ils pardonnaient *« comme Allah le leur avait ordonné »* (al-Bukhārī 4566) |
+| ✍️ **Écrire les règles** | Le prix du sang mis par écrit pour chaque clan (Muslim 1507) |
+| 🛡️ **Une parole qui engage tous** | *« Le plus humble d'entre eux peut l'accorder »* (al-Bukhārī 3179) |
+| ⚖️ **Écouter chacun** | Le juif se plaint, le musulman est interrogé (al-Bukhārī 2411) |
+| 🤝 **Tenir ses engagements** | *« Il ne sentira pas l'odeur du Paradis »* (al-Bukhārī 3166) |
 
 ---
 
-## ✅ Questions de révision
+## 💭 Réflexion
 
-1. Quelles circonstances ont rendu nécessaire la rédaction de la Constitution de Médine ?
-2. Citez trois principes fondamentaux de la Constitution ?
-3. Comment le Prophète ﷺ traitait-il les juifs dans les affaires judiciaires ?
-4. Qu'est-ce qui distingue la Constitution de Médine des lois de son époque ?
-5. Quelles leçons en tirer pour nos sociétés actuelles ?
+Dans une assemblée où l'on s'insultait, le Prophète ﷺ n'a pas haussé le ton : il a apaisé, puis pardonné. Et vous, dans votre quartier, votre travail ou votre famille, quelle dispute pourriez-vous apaiser, et quelle parole donnée devez-vous encore tenir ?
 
 ---
 
-*Dans la prochaine leçon : La Bataille de Badr — Le Jour du Discernement* ⚔️
+## 📚 Sources et Références
+
+| Ouvrage | Auteur |
+|---------|--------|
+| **Sahih Al-Bukhari** — n° 1356, 2411, 2916, 3047, 3166, 3179, 3938 et 4566 | Imam Al-Bukhari |
+| **Sahih Muslim** — n° 1507 | Imam Muslim |
+
+> 💡 **D'où viennent ces paroles ?** Chaque récit de cette leçon vient du Coran ou des recueils de hadiths, avec son numéro. Le long texte de la « Constitution de Médine », avec ses articles, est rapporté par les livres de Sîra, comme celui d'Ibn Hishām, sans chaîne de transmission authentique : nous n'avons gardé que ce que les recueils authentiques confirment (des règles mises par écrit, le prix du sang, la libération des captifs, la protection accordée). Abū Dāwūd (3000) mentionne une feuille écrite entre le Prophète ﷺ et les juifs, mais sa chaîne est discutée : nous ne l'avons pas reprise. Nous avons aussi retiré le récit du commerçant juif des Banū Qaynuqā' (sans référence vérifiable), le marché sans taxe (Ibn Mājah 2233, faible), les tableaux des métiers des tribus et les comparaisons avec Rome et la Perse. Pour aller plus loin, étudiez la Sîra auprès d'un maître : rapprochez-vous des savants et des enseignants de confiance de votre ville, et posez-leur vos questions. ﴿ Demandez donc aux gens du rappel si vous ne savez pas ﴾ [An-Nahl : 43]
+
+---
+
+**والله أعلم**
 `
