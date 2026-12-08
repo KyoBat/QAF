@@ -1,468 +1,205 @@
 /**
- * Seerah - Leçon 008: L'Appel Public
- * Contenu en français
+ * Leçon 008 — L'Appel Public
+ * Module 2 : La Révélation à La Mecque
+ * Version française : scène authentique, récits des recueils authentiques numérotés
  */
 
-export const content = `# 📢 L'Appel Public — Le Proclamation sur le Mont Safa
+export const content = `# 📢 L'Appel Public : « Je Suis pour Vous un Avertisseur »
 
-> **﴿ Et avertis les gens qui te sont les plus proches. Et abaisse ton aile [sois bienveillant] pour ceux qui te suivent parmi les croyants. ﴾**
+> Un verset vient de descendre : ﴿ Et avertis les gens qui te sont les plus proches ﴾. Le Prophète ﷺ gravit le mont aṣ-Ṣafā et se met à appeler les clans de Quraysh, un par un : *« Ô Banū Fihr ! Ô Banū 'Adī ! »* Les gens se rassemblent ; celui qui ne peut pas sortir envoie quelqu'un voir ce qui se passe. Abū Lahab arrive, et Quraysh avec lui. (al-Bukhārī 4770)
+
+> **« أَرَأَيْتَكُمْ لَوْ أَخْبَرْتُكُمْ أَنَّ خَيْلاً بِالْوَادِي تُرِيدُ أَنْ تُغِيرَ عَلَيْكُمْ، أَكُنْتُمْ مُصَدِّقِيَّ . قَالُوا نَعَمْ، مَا جَرَّبْنَا عَلَيْكَ إِلاَّ صِدْقًا. قَالَ فَإِنِّي نَذِيرٌ لَكُمْ بَيْنَ يَدَىْ عَذَابٍ شَدِيدٍ . فَقَالَ أَبُو لَهَبٍ تَبًّا لَكَ سَائِرَ الْيَوْمِ، أَلِهَذَا جَمَعْتَنَا فَنَزَلَتْ تَبَّتْ يَدَا أَبِي لَهَبٍ وَتَبَّ * مَا أَغْنَى عَنْهُ مَالُهُ وَمَا كَسَبَ »**
 >
-> — **[Ash-Shu'ara : 214-215]**
+> *« "Dites-moi : si je vous annonçais que des cavaliers, dans la vallée, s'apprêtent à fondre sur vous, me croiriez-vous ?" Ils dirent : "Oui, nous n'avons jamais connu de toi que la vérité." Il dit : "Eh bien, je suis pour vous un avertisseur, avant un châtiment terrible." Abū Lahab dit : "Que tu périsses pour le reste de ce jour ! C'est pour cela que tu nous as réunis ?" Alors descendit : ﴿ Que périssent les deux mains d'Abû-Lahab et que lui-même périsse. Sa fortune ne lui sert à rien, ni ce qu'il a acquis ﴾. »*
+>
+> — **[Al-Bukhari (4770)]**
 
----
-
-## 📖 Introduction
-
-### La Fin de la Phase Secrète
-
-Après **trois ans** de prédication secrète...
-
-Le nombre des musulmans atteignait environ **quarante** hommes et femmes...
-
-Priant en cachette... Étudiant le Coran dans la maison d'Al-Arqam...
-
-Puis **l'ordre divin** qui allait changer le cours de l'histoire descendit !
-
-**L'heure de la proclamation avait sonné !**
+Jusque-là, le message se transmettait de bouche à oreille, entre quelques croyants. Ce jour-là, il est proclamé du haut d'une colline, devant toute la tribu. Cette leçon suit cet appel, et ce qu'il a soulevé.
 
 ---
 
-## 🍽️ Le Banquet des Banu Hashim — Commencer par les Plus Proches
+## ⛰️ « Nous n'Avons Connu de Toi que la Vérité »
 
-### 📅 Le Contexte
+Tout part d'un ordre :
 
-| Information | Détails |
-|-------------|---------|
-| **L'ordre** | ﴿Et avertis les gens qui te sont les plus proches﴾ |
-| **La sagesse** | Commencer par la famille avant les étrangers |
-| **Les invités** | Les Banu 'Abd al-Muttalib (environ 40 hommes) |
-| **L'exécutant** | Ali ibn Abi Talib رضي الله عنه |
+> **﴿ وَأَنْذِرْ عَشِيرَتَكَ الْأَقْرَبِينَ ﴾**
+>
+> *« Et avertis les gens qui te sont les plus proches. »*
+>
+> — **[Ash-Shu'ara' : 214]**
 
----
-
-### 📜 Première Scène — Le Premier Banquet
-
-> **Le lieu** : La maison d'Abu Talib...
->
-> La nourriture est peu abondante... mais elle suffit pour tous !
->
-> Les hommes s'assirent pour manger...
->
-> Ils furent tous rassasiés d'une quantité qui normalement n'aurait suffi qu'à quelques personnes !
->
-> Les gens se regardèrent **étonnés**...
->
-> Mais avant que Muhammad ﷺ ne puisse parler...
->
-> **Abu Lahab se leva** et dit :
->
-> **« Votre compagnon vous a ensorcelés ! »**
->
-> L'assemblée se dispersa avant qu'ils n'entendent les paroles du Prophète ﷺ !
+Avant d'annoncer quoi que ce soit, le Prophète ﷺ pose une question : me croiriez-vous si je vous annonçais une armée ? Et Quraysh répond d'une seule voix : *« Nous n'avons jamais connu de toi que la vérité »* (al-Bukhārī 4770). Ceux qui vont le traiter de menteur viennent de témoigner de sa sincérité. Le message est ensuite très court : un châtiment approche, et je vous en avertis.
 
 ---
 
-### 📜 Deuxième Scène — Le Second Banquet
+## 👨‍👩‍👧 « Achetez Vos Âmes »
 
-> Le Messager d'Allah ﷺ ne désespéra pas...
->
-> Il ordonna à Ali de préparer la nourriture une nouvelle fois...
->
-> Les Banu Hashim se rassemblèrent à nouveau...
->
-> Le Prophète ﷺ se leva pour s'adresser à eux :
+Quand ce verset descendit, rapporte Abū Hurayra, il s'adressa aussi à chacun par son nom :
 
-> **« Ô Banu 'Abd al-Muttalib ! »**
+> **« يَا مَعْشَرَ قُرَيْشٍ ـ أَوْ كَلِمَةً نَحْوَهَا ـ اشْتَرُوا أَنْفُسَكُمْ، لاَ أُغْنِي عَنْكُمْ مِنَ اللَّهِ شَيْئًا، يَا بَنِي عَبْدِ مَنَافٍ لاَ أُغْنِي عَنْكُمْ مِنَ اللَّهِ شَيْئًا، يَا عَبَّاسُ بْنَ عَبْدِ الْمُطَّلِبِ لاَ أُغْنِي عَنْكَ مِنَ اللَّهِ شَيْئًا، وَيَا صَفِيَّةُ عَمَّةَ رَسُولِ اللَّهِ لاَ أُغْنِي عَنْكِ مِنَ اللَّهِ شَيْئًا، وَيَا فَاطِمَةُ بِنْتَ مُحَمَّدٍ سَلِينِي مَا شِئْتِ مِنْ مَالِي لاَ أُغْنِي عَنْكِ مِنَ اللَّهِ شَيْئًا »**
 >
-> **« Par Allah, je ne connais pas de jeune homme parmi les Arabes qui ait apporté à son peuple quelque chose de meilleur que ce que je vous ai apporté »**
+> *« "Gens de Quraysh (ou une parole semblable), achetez vos âmes ! Je ne vous serai d'aucune utilité auprès d'Allah. Banū 'Abd Manāf, je ne vous serai d'aucune utilité auprès d'Allah. 'Abbās ibn 'Abd al-Muṭṭalib, je ne te serai d'aucune utilité auprès d'Allah. Ṣafiyya, tante du Messager d'Allah, je ne te serai d'aucune utilité auprès d'Allah. Fāṭima, fille de Muhammad, demande-moi ce que tu veux de mes biens : je ne te serai d'aucune utilité auprès d'Allah." »*
 >
-> **« Je vous ai apporté le bien de ce monde et de l'au-delà »**
->
-> **« Allah le Très-Haut m'a ordonné de vous appeler à Lui »**
->
-> **« Qui parmi vous me soutiendra dans cette affaire, à condition d'être mon frère, mon successeur et mon représentant parmi vous ? »**
+> — **[Al-Bukhari (2753)]**
 
-> **Tous gardèrent le silence**...
->
-> Personne ne parla...
->
-> Alors **Ali ibn Abi Talib** se leva — le plus jeune d'entre eux ! — et dit :
->
-> **« Moi, ô Messager d'Allah ! Je serai ton ministre en cela ! »**
-
-> Le Prophète ﷺ posa sa main sur le cou d'Ali et dit :
->
-> **« Celui-ci est mon frère, mon successeur et mon représentant parmi vous. Écoutez-le et obéissez-lui ! »**
->
-> Les gens se levèrent en riant, se moquant d'Abu Talib :
->
-> *« Il t'a ordonné d'écouter ton fils et de lui obéir ! »*
+Son oncle, sa tante, sa propre fille : il les nomme un à un. Le lien du sang ne sauve personne ; chacun doit « acheter son âme » par sa foi et ses actes.
 
 ---
 
-## ⛰️ L'Appel sur le Mont Safa — Le Jour Décisif
+## 🔥 La Sourate d'Abū Lahab
 
-### 📍 Le Lieu et le Moment
+À l'insulte d'Abū Lahab, ce n'est pas un homme qui répond, c'est Allah, par une sourate entière :
 
-| Information | Détails |
-|-------------|---------|
-| **Le lieu** | Le Mont Safa — au cœur de La Mecque |
-| **La vue** | Surplombe directement la Kaaba |
-| **L'appel** | « Yâ Sabâhâh ! » — le cri d'alerte au danger |
-| **L'assistance** | Tous les clans de Quraysh |
-
----
-
-### 📜 La Scène — L'Ascension et l'Appel
-
-> Un matin lumineux...
+> **﴿ تَبَّتْ يَدَا أَبِي لَهَبٍ وَتَبَّ مَا أَغْنَىٰ عَنْهُ مَالُهُ وَمَا كَسَبَ سَيَصْلَىٰ نَارًا ذَاتَ لَهَبٍ وَامْرَأَتُهُ حَمَّالَةَ الْحَطَبِ فِي جِيدِهَا حَبْلٌ مِنْ مَسَدٍ ﴾**
 >
-> Muhammad ﷺ monta sur le rocher de Safa...
+> *« Que périssent les deux mains d'Abû-Lahab et que lui-même périsse. Sa fortune ne lui sert à rien, ni ce qu'il a acquis. Il sera brûlé dans un Feu plein de flammes, de même sa femme, la porteuse de bois, à son cou, une corde de fibres. »*
 >
-> Sa voix résonnant dans les vallées de La Mecque :
->
-> **« Yâ Sabâhâh ! Yâ Sabâhâh ! »**
->
-> C'était le cri des Arabes lorsqu'ils voulaient avertir leur peuple d'un danger imminent !
->
-> Les gens accoururent de partout...
->
-> Ceux qui ne pouvaient venir envoyèrent quelqu'un pour voir ce qui se passait...
->
-> **Les clans de Quraysh** se rassemblèrent autour de Safa :
->
-> Banu Hashim... Banu 'Abd Manaf... Banu Zuhra... Banu Taym... Banu Makhzum... Banu Asad...
+> — **[Al-Masad : 1-5]**
 
 ---
 
-### 💬 Le Discours Historique
+## 🕋 Le Jour où Tous se Prosternèrent
 
-> **« Ô gens de Quraysh ! »**
+Un autre jour, à La Mecque, le Prophète ﷺ récita la sourate an-Najm devant tous. 'Abd Allāh ibn Mas'ūd était présent :
+
+> **« قَرَأَ النَّبِيُّ ﷺ النَّجْمَ بِمَكَّةَ فَسَجَدَ فِيهَا، وَسَجَدَ مَنْ مَعَهُ، غَيْرَ شَيْخٍ أَخَذَ كَفًّا مِنْ حَصًى أَوْ تُرَابٍ فَرَفَعَهُ إِلَى جَبْهَتِهِ وَقَالَ يَكْفِينِي هَذَا. فَرَأَيْتُهُ بَعْدَ ذَلِكَ قُتِلَ كَافِرًا »**
 >
-> Les têtes se tournèrent... Le silence s'installa...
+> *« Le Prophète ﷺ récita an-Najm à La Mecque et se prosterna à sa fin, et tous ceux qui étaient avec lui se prosternèrent, sauf un vieil homme qui prit une poignée de cailloux ou de terre, la porta à son front et dit : "Cela me suffit." Je l'ai vu ensuite tué, mécréant. »*
 >
-> **« Si je vous disais qu'il y a une armée de cavaliers dans la vallée, prête à vous attaquer, me croiriez-vous ? »**
->
-> Ils répondirent d'une seule voix :
->
-> *« Oui ! Nous ne t'avons jamais connu menteur. Tu es le Véridique, le Digne de Confiance ! »*
->
-> Le Prophète ﷺ prit une inspiration et dit :
->
-> **« Alors je suis un avertisseur pour vous devant un châtiment sévère ! »**
+> — **[Al-Bukhari (1067)]**
+
+Ibn 'Abbās précise que se prosternèrent avec lui *« les musulmans, les associateurs, les djinns et les hommes »* (al-Bukhārī 1071). Même ceux qui refusaient le message ont plié devant le Coran récité.
 
 ---
 
-### 📢 L'Appel aux Tribus
+## 🗣️ « Un Magicien et un Grand Menteur »
 
-> **« Ô Banu Ka'b ibn Lu'ayy ! Sauvez-vous du Feu ! »**
+Que disaient-ils de lui ? Le Coran a gardé leurs paroles :
+
+> **﴿ وَعَجِبُوا أَنْ جَاءَهُمْ مُنْذِرٌ مِنْهُمْ ۖ وَقَالَ الْكَافِرُونَ هَٰذَا سَاحِرٌ كَذَّابٌ أَجَعَلَ الْآلِهَةَ إِلَٰهًا وَاحِدًا ۖ إِنَّ هَٰذَا لَشَيْءٌ عُجَابٌ ﴾**
 >
-> **« Ô Banu Murra ibn Ka'b ! Sauvez-vous du Feu ! »**
+> *« Et ils (les Mecquois) s'étonnèrent qu'un avertisseur parmi eux leur soit venu, et les infidèles disent: “C'est un magicien et un grand menteur, Réduira-t-il les divinités à un Seul Dieu? Voilà une chose vraiment étonnante”. »*
 >
-> **« Ô Banu 'Abd Shams ! Sauvez-vous du Feu ! »**
+> — **[Sad : 4-5]**
+
+Et pour que personne n'écoute :
+
+> **﴿ وَقَالَ الَّذِينَ كَفَرُوا لَا تَسْمَعُوا لِهَٰذَا الْقُرْآنِ وَالْغَوْا فِيهِ لَعَلَّكُمْ تَغْلِبُونَ ﴾**
 >
-> **« Ô Banu 'Abd Manaf ! Sauvez-vous du Feu ! »**
+> *« Et ceux qui avaient mécru dirent: “Ne prêtez pas l'oreille à ce Coran, et faites du chahut (pendant sa récitation), afin d'avoir le dessus”. »*
 >
-> **« Ô Banu Hashim ! Sauvez-vous du Feu ! »**
+> — **[Fussilat : 26]**
+
+Ils guettaient la moindre occasion. Un jour, Gabriel tarda à venir. Jundub ibn 'Abd Allāh raconte :
+
+> **« احْتَبَسَ جِبْرِيلُ ﷺ عَلَى النَّبِيِّ ﷺ فَقَالَتِ امْرَأَةٌ مِنْ قُرَيْشٍ أَبْطَأَ عَلَيْهِ شَيْطَانُهُ. فَنَزَلَتْ وَالضُّحَى * وَاللَّيْلِ إِذَا سَجَى * مَا وَدَّعَكَ رَبُّكَ وَمَا قَلَى »**
 >
-> **« Ô Banu 'Abd al-Muttalib ! Sauvez-vous du Feu ! »**
+> *« Gabriel tarda à venir au Prophète ﷺ. Une femme de Quraysh dit alors : "Son démon tarde à venir à lui." Alors descendit : ﴿ Par le Jour Montant! Et par la nuit quand elle couvre tout! Ton Seigneur ne t'a ni abandonné, ni détesté ﴾. »*
 >
-> **« Ô Fatima fille de Muhammad ! Sauve-toi du Feu ! »**
+> — **[Al-Bukhari (1125)]**
+
+> **﴿ وَالضُّحَىٰ وَاللَّيْلِ إِذَا سَجَىٰ مَا وَدَّعَكَ رَبُّكَ وَمَا قَلَىٰ ﴾**
 >
-> **« Car je ne peux rien pour vous devant Allah ! »**
+> *« Par le Jour Montant! Et par la nuit quand elle couvre tout! Ton Seigneur ne t'a ni abandonné, ni détesté. »*
 >
-> Tous restèrent silencieux... **choqués**...
+> — **[Ad-Duha : 1-3]**
 
 ---
 
-## 🔥 La Réponse d'Abu Lahab — La Damnation Éternelle
+## 🔍 Pourquoi Refusaient-ils ?
 
-### 📜 La Scène
+Ils avaient reconnu sa sincérité. Alors pourquoi ? Le Coran rapporte leurs propres raisons. La première, c'est l'habitude des pères :
 
-> Au milieu du silence solennel...
+> **﴿ بَلْ قَالُوا إِنَّا وَجَدْنَا آبَاءَنَا عَلَىٰ أُمَّةٍ وَإِنَّا عَلَىٰ آثَارِهِمْ مُهْتَدُونَ ﴾**
 >
-> **Abu Lahab** s'avança — l'oncle du Prophète ﷺ —
+> *« Mais plutôt ils dirent: “Nous avons trouvé nos ancêtres sur une religion, et nous nous guidons sur leurs traces”. »*
 >
-> Le visage empli de colère...
+> — **[Az-Zukhruf : 22]**
+
+La deuxième, c'est le rang : le message aurait dû venir d'un notable.
+
+> **﴿ وَقَالُوا لَوْلَا نُزِّلَ هَٰذَا الْقُرْآنُ عَلَىٰ رَجُلٍ مِنَ الْقَرْيَتَيْنِ عَظِيمٍ ﴾**
 >
-> Il cria :
+> *« Et ils dirent: “Pourquoi n'a-t-on pas fait descendre ce Coran sur un haut personnage de l'une des deux cités?” (la Mecque et Tâ'îf). »*
 >
-> **« Que tu périsses pour le reste de la journée ! Est-ce pour cela que tu nous as rassemblés ?! »**
+> — **[Az-Zukhruf : 31]**
+
+La troisième, c'est la peur de perdre leur sécurité :
+
+> **﴿ وَقَالُوا إِنْ نَتَّبِعِ الْهُدَىٰ مَعَكَ نُتَخَطَّفْ مِنْ أَرْضِنَا ﴾**
 >
-> Il ramassa une pierre voulant la jeter sur son neveu !
+> *« Et ils dirent: “Si nous suivons avec toi la bonne voie, on nous arrachera de notre terre”. »*
 >
-> L'assemblée se dispersa... chacun rentra chez soi...
+> — **[Al-Qasas : 57]**
+
+Et la suite du verset leur répond aussitôt : n'est-ce pas Allah qui leur a donné un sanctuaire sûr ?
 
 ---
 
-### 📜 La Réponse Divine — Sourate Al-Masad
+## 🛡️ Abū Jahl et le Fossé de Feu
 
-> La réponse descendit du ciel, rapide et tranchante :
+L'hostilité alla jusqu'à la menace. Abū Hurayra raconte :
 
-> **﴿ Que périssent les deux mains d'Abu Lahab et que lui-même périsse. Ses richesses et tout ce qu'il a acquis ne lui serviront à rien. Il sera brûlé dans un Feu ardent. De même sa femme, la porteuse de bois. À son cou, une corde de fibres. ﴾**
+> **« قَالَ أَبُو جَهْلٍ هَلْ يُعَفِّرُ مُحَمَّدٌ وَجْهَهُ بَيْنَ أَظْهُرِكُمْ قَالَ فَقِيلَ نَعَمْ . فَقَالَ وَاللاَّتِ وَالْعُزَّى لَئِنْ رَأَيْتُهُ يَفْعَلُ ذَلِكَ لأَطَأَنَّ عَلَى رَقَبَتِهِ أَوْ لأُعَفِّرَنَّ وَجْهَهُ فِي التُّرَابِ - قَالَ - فَأَتَى رَسُولَ اللَّهِ ﷺ وَهُوَ يُصَلِّي زَعَمَ لِيَطَأَ عَلَى رَقَبَتِهِ - قَالَ - فَمَا فَجِئَهُمْ مِنْهُ إِلاَّ وَهُوَ يَنْكِصُ عَلَى عَقِبَيْهِ وَيَتَّقِي بِيَدَيْهِ - قَالَ - فَقِيلَ لَهُ مَا لَكَ فَقَالَ إِنَّ بَيْنِي وَبَيْنَهُ لَخَنْدَقًا مِنْ نَارٍ وَهَوْلاً وَأَجْنِحَةً . فَقَالَ رَسُولُ اللَّهِ ﷺ لَوْ دَنَا مِنِّي لاَخْتَطَفَتْهُ الْمَلاَئِكَةُ عُضْوًا عُضْوًا »**
 >
-> — **[Sourate Al-Masad]**
+> *« Abū Jahl dit : "Muhammad se couvre-t-il le visage de poussière au milieu de vous ?" On lui répondit : "Oui." Il dit : "Par al-Lāt et al-'Uzzā, si je le vois faire cela, je lui écraserai la nuque, ou je lui enfoncerai le visage dans la terre !" Il vint au Messager d'Allah ﷺ pendant qu'il priait, prétendant lui écraser la nuque. Mais soudain, on le vit reculer sur ses talons en se protégeant de ses mains. On lui demanda : "Qu'as-tu ?" Il dit : "Entre lui et moi, il y a un fossé de feu, une terreur, et des ailes." Le Messager d'Allah ﷺ dit : "S'il s'était approché de moi, les anges l'auraient arraché, membre par membre." »*
+>
+> — **[Muslim (2797)]**
+
+Se « couvrir le visage de poussière », c'est se prosterner. Abū Jahl voulait l'empêcher de prier ; c'est lui qui a reculé.
 
 ---
 
-### 💡 Réflexion Remarquable
+## 🤲 Ni Compromis, ni Abandon
 
-| Observation | Signification |
-|-------------|---------------|
-| **Défi ouvert** | Si Abu Lahab s'était converti — même hypocritement — il aurait invalidé le Coran ! |
-| **Le résultat** | Il mourut dans la mécréance, confirmant la promesse divine |
-| **Le miracle** | C'est l'un des miracles prophétiques du Coran |
+Faute de le faire taire, ils auraient voulu un arrangement. Le Coran le dit :
+
+> **﴿ فَلَا تُطِعِ الْمُكَذِّبِينَ وَدُّوا لَوْ تُدْهِنُ فَيُدْهِنُونَ ﴾**
+>
+> *« N'obéis pas à ceux qui crient au mensonge, Ils aimeraient bien que tu transiges avec eux afin qu'ils transigent avec toi. »*
+>
+> — **[Al-Qalam : 8-9]**
+
+Et la sourate al-Kāfirūn trace la limite, avec calme et sans retour :
+
+> **﴿ قُلْ يَا أَيُّهَا الْكَافِرُونَ لَا أَعْبُدُ مَا تَعْبُدُونَ وَلَا أَنْتُمْ عَابِدُونَ مَا أَعْبُدُ وَلَا أَنَا عَابِدٌ مَا عَبَدْتُمْ وَلَا أَنْتُمْ عَابِدُونَ مَا أَعْبُدُ لَكُمْ دِينُكُمْ وَلِيَ دِينِ ﴾**
+>
+> *« Dis: “O vous les infidèles! Je n'adore pas ce que vous adorez. Et vous n'êtes pas adorateurs de ce que j'adore. Je ne suis pas adorateur de ce que vous adorez. Et vous n'êtes pas adorateurs de ce que j'adore. A vous votre religion, et à moi ma religion”. »*
+>
+> — **[Al-Kafirun : 1-6]**
 
 ---
 
-## ⚔️ Les Stratégies de Quraysh — L'Opposition Totale
+## 📚 Ce que l'Appel Public Nous Apprend
 
-### 1️⃣ La Diffamation et la Moquerie
-
-| Accusation | Réponse Coranique |
-|------------|-------------------|
-| **Magicien** | ﴿Les mécréants dirent : « C'est un magicien menteur »﴾ |
-| **Fou** | ﴿Votre compagnon n'est pas un possédé﴾ |
-| **Poète** | ﴿Ce n'est pas la parole d'un poète﴾ |
-| **Devin** | ﴿Ni la parole d'un devin﴾ |
-| **Légendes anciennes** | ﴿Ils dirent : « Ce sont des contes d'anciens qu'il s'est fait écrire »﴾ |
-| **Un humain lui enseigne** | ﴿La langue de celui auquel ils font allusion est étrangère﴾ |
-
----
-
-### 2️⃣ La Pression sur Abu Talib
-
-> Les notables de Quraysh allèrent voir **Abu Talib** à plusieurs reprises...
+| Leçon | Le texte |
+|-------|----------|
+| 🤝 **La confiance d'abord** | *« Nous n'avons jamais connu de toi que la vérité »* (al-Bukhārī 4770) |
+| 🏠 **Commencer par les siens** | ﴿ Et avertis les gens qui te sont les plus proches ﴾ [Ash-Shu'ara' : 214] |
+| ⚖️ **Chacun répond de lui-même** | *« Fāṭima, fille de Muhammad… je ne te serai d'aucune utilité auprès d'Allah »* (al-Bukhārī 2753) |
+| 🕊️ **Laisser Allah répondre** | À l'insulte d'Abū Lahab, Allah répond par une sourate [Al-Masad : 1-5] |
+| 🙏 **Prier malgré les menaces** | Abū Jahl menace, et c'est lui qui recule (Muslim 2797) |
+| 🧭 **Ne pas suivre par habitude** | ﴿ Nous avons trouvé nos ancêtres sur une religion ﴾ [Az-Zukhruf : 22] |
+| 🧱 **Une limite claire** | ﴿ A vous votre religion, et à moi ma religion ﴾ [Al-Kafirun : 6] |
 
 ---
 
-#### 📜 La Première Délégation
+## 💭 Réflexion
 
-> **Quraysh** : Ô Abu Talib ! Ton neveu a insulté nos dieux, critiqué notre religion, traité nos ancêtres d'insensés et égaré nos pères.
->
-> Soit tu le fais cesser, soit tu nous laisses régler nos comptes avec lui !
->
-> **Abu Talib** : Il répondit avec des mots doux... et ils partirent.
+Avant de parler d'Allah, le Prophète ﷺ a pu s'appuyer sur une chose : une sincérité que personne, ce jour-là, n'a contestée. Et vous, sur quoi s'appuie la confiance que les vôtres vous accordent, et comment la faire grandir ?
 
 ---
 
-#### 📜 La Deuxième Délégation — La Menace
+## 📚 Sources et Références
 
-> Ils revinrent avec une délégation plus ferme :
->
-> **Quraysh** : Ô Abu Talib ! Tu as de l'âge, de l'honneur et du rang parmi nous.
->
-> Nous t'avons demandé de faire cesser ton neveu mais tu ne l'as pas fait !
->
-> **Par Allah, nous ne supporterons plus cela jusqu'à ce que tu le fasses cesser, ou nous te combattrons toi et lui jusqu'à ce que l'un des deux camps périsse !**
+| Ouvrage | Auteur |
+|---------|--------|
+| **Sahih Al-Bukhari** — n° 1067, 1071, 1125, 2753 et 4770 | Imam Al-Bukhari |
+| **Sahih Muslim** — n° 2797 | Imam Muslim |
 
----
-
-#### 📜 La Scène de la Confrontation — Le Soleil et la Lune
-
-> L'affaire devint lourde pour Abu Talib...
->
-> Il envoya chercher Muhammad ﷺ et dit :
->
-> *« Ô fils de mon frère ! Ton peuple est venu me voir et m'a dit telle et telle chose... »*
->
-> *« Épargne-moi et épargne-toi, et ne me charge pas de ce que je ne peux supporter ! »*
->
-> Le Prophète ﷺ pensa que son oncle l'avait abandonné...
->
-> Alors il prononça ces paroles **immortelles** :
-
-> **« Ô mon oncle ! Par Allah, s'ils mettaient le soleil dans ma main droite et la lune dans ma main gauche pour que j'abandonne cette affaire jusqu'à ce qu'Allah la fasse triompher ou que je périsse en la défendant, je ne l'abandonnerais pas ! »**
-
-> Puis il **pleura** ﷺ et se leva pour partir...
->
-> Abu Talib l'appela :
->
-> *« Reviens, fils de mon frère ! »*
->
-> Quand il revint, il dit :
->
-> **« Va, fils de mon frère, et dis ce que tu veux. Par Allah, je ne te livrerai jamais à quoi que ce soit ! »**
+> 💡 **D'où viennent ces paroles ?** Chaque récit de cette leçon vient du Coran ou des *Ṣaḥīḥ* d'al-Bukhārī et de Muslim, avec son numéro. Les livres de Sîra racontent des banquets, des négociations et des offres de Quraysh que les recueils authentiques ne rapportent pas : nous ne les avons pas repris. Pour aller plus loin, étudiez la Sîra auprès d'un maître : rapprochez-vous des savants et des enseignants de confiance de votre ville, et posez-leur vos questions. ﴿ Demandez donc aux gens du rappel si vous ne savez pas ﴾ [An-Nahl : 43]
 
 ---
 
-### 3️⃣ La Négociation et la Tentation
-
-> Quand la pression échoua... Quraysh eut recours à **la tentation** :
-
----
-
-#### 📜 La Scène de 'Utba ibn Rabi'a
-
-> **Le lieu** : Près de la Kaaba...
->
-> 'Utba ibn Rabi'a — l'un des sages de Quraysh — s'assied devant le Prophète ﷺ :
-
-> **'Utba** : Ô fils de mon frère ! Tu es de nous, de la meilleure lignée et du rang le plus élevé.
->
-> Mais tu as apporté à ton peuple une affaire grave qui a divisé leur communauté...
->
-> Écoute-moi, je vais te proposer des choses :
->
-> - **Si tu veux de la richesse** — nous rassemblerons pour toi de nos biens jusqu'à ce que tu sois le plus riche d'entre nous
-> - **Si tu veux de l'honneur** — nous te ferons notre chef et ne déciderons de rien sans toi
-> - **Si tu veux la royauté** — nous te ferons roi sur nous
-> - **Si ce qui te vient est un esprit de djinn** — nous chercherons pour toi un médecin et dépenserons nos biens pour te guérir
-
-> Le Prophète ﷺ garda le silence jusqu'à ce que 'Utba eût fini, puis il dit :
->
-> **« As-tu fini, Abu al-Walid ? »**
->
-> Il dit : Oui.
->
-> **« Alors écoute-moi. »**
-
-> Puis il récita :
->
-> **﴿ Hâ Mîm. C'est une Révélation du Tout Miséricordieux, du Très Miséricordieux. Un Livre dont les versets sont détaillés, un Coran arabe pour des gens qui savent... ﴾**
->
-> — **[Fussilat : 1-3]**
-
-> Il continua à réciter jusqu'à atteindre le verset de la prosternation, puis il se prosterna ﷺ.
->
-> 'Utba resta **stupéfait**...
->
-> Ayant posé ses mains derrière son dos en s'appuyant dessus...
->
-> Écoutant de toute son âme !
-
----
-
-#### 💬 Le Témoignage de 'Utba
-
-> 'Utba retourna vers Quraysh avec un visage changé...
->
-> **Quraysh** : Que s'est-il passé, Abu al-Walid ?
->
-> **'Utba** : Par Allah, j'ai entendu des paroles comme je n'en ai jamais entendues !
->
-> Par Allah, ce n'est ni de la poésie, ni de la magie, ni de la divination !
->
-> **Ô gens de Quraysh, obéissez-moi et considérez cela comme mon affaire. Laissez cet homme tranquille !**
->
-> **Par Allah, ces paroles que j'ai entendues auront une grande portée !**
->
-> **Quraysh** (moqueurs) : Il t'a ensorcelé par sa langue, Abu al-Walid !
-
----
-
-### 📊 Tableau des Offres de Quraysh et du Refus du Prophète ﷺ
-
-| L'Offre | La Réponse Prophétique |
-|---------|------------------------|
-| **La richesse** — Nous te rendrons le plus riche | « Je ne suis pas venu chercher vos richesses » |
-| **La royauté** — Nous te ferons roi | « Ni l'honneur parmi vous ni la royauté sur vous » |
-| **Le traitement** — Nous te guérirons du djinn | « Allah m'a envoyé comme messager » |
-| **L'échange** — Nous adorons ton dieu un jour, tu adores les nôtres un jour | ﴿Dis : « Ô mécréants ! Je n'adore pas ce que vous adorez »﴾ |
-
----
-
-## 🔍 Pourquoi Quraysh s'Opposa-t-elle ?
-
-### 🔴 Raisons Religieuses
-
-| Raison | Preuve Coranique |
-|--------|------------------|
-| **L'attachement aux ancêtres** | ﴿Nous avons trouvé nos pères suivant une religion﴾ |
-| **La peur du courroux des idoles** | Ils croyaient que les statues les protégeaient |
-| **Le déni de la résurrection** | ﴿Quand nous serons morts et devenus poussière, voilà un retour bien éloigné﴾ |
-
----
-
-### 🟠 Raisons Économiques
-
-| Raison | Explication |
-|--------|-------------|
-| **Le pèlerinage et le commerce** | Les idoles attirent les pèlerins = richesse |
-| **Le statut de La Mecque** | Le monothéisme menace leur suprématie commerciale |
-| **Les intérêts financiers** | Le culte des idoles est une entreprise lucrative |
-
----
-
-### 🟡 Raisons Sociales
-
-| Raison | Preuve |
-|--------|--------|
-| **L'orgueil et la jalousie** | ﴿Pourquoi ce Coran n'a-t-il pas été révélé à un grand homme des deux cités ?﴾ |
-| **L'égalité** | L'Islam met l'esclave au même niveau que le maître |
-| **Le pouvoir** | Les chefs craignent de perdre leur influence |
-
----
-
-### 🔵 Raisons Tribales
-
-| Raison | Explication |
-|--------|-------------|
-| **La rivalité entre clans** | Pourquoi le choix des Banu Hashim ? |
-| **La peur de l'hégémonie** | Prophétie + Siqaya = domination totale |
-
----
-
-## 💎 Perles de Constance
-
-### 📜 Le Hadith
-
-> Le Messager d'Allah ﷺ dit à son oncle Abu Talib :
->
-> **« Par Allah, s'ils mettaient le soleil dans ma main droite et la lune dans ma main gauche pour que j'abandonne cette affaire jusqu'à ce qu'Allah la fasse triompher ou que je périsse en la défendant, je ne l'abandonnerais pas ! »**
->
-> — **[Sîra d'Ibn Hisham]**
-
----
-
-### 💡 La Leçon
-
-> Ces paroles résument la position du Prophète ﷺ face à tout compromis :
->
-> L'affaire n'était pas négociable !
->
-> Ni le soleil ni la lune...
->
-> Ni la richesse ni la royauté...
->
-> Ni les menaces ni les tentations...
->
-> **Ne pouvaient le détourner de sa mission !**
-
----
-
-## 📝 Résumé de la Leçon
-
-### 🎯 Événements Principaux
-
-| Événement | Détails |
-|-----------|---------|
-| **L'ordre de proclamation** | Révélation de ﴿Et avertis les gens qui te sont les plus proches﴾ |
-| **Le banquet des Banu Hashim** | Deux invitations, Ali premier soutien |
-| **L'appel de Safa** | « Yâ Sabâhâh ! » — L'avertissement général |
-| **La réponse d'Abu Lahab** | « Que tu périsses ! » et révélation de Sourate Al-Masad |
-| **Les tentatives de Quraysh** | Diffamation, pression, tentation, boycott |
-| **La constance du Prophète ﷺ** | « S'ils mettaient le soleil dans ma main droite... » |
-
----
-
-### ✅ Leçons Tirées
-
-| Leçon | Application |
-|-------|-------------|
-| **Proclamer la vérité** | Est un devoir quelles que soient les conséquences |
-| **Le message ne se vend pas** | À aucun prix |
-| **L'épreuve est une constante** | Sur le chemin de la vérité |
-| **La constance** | Est la clé de la victoire |
-
----
-
-## ❓ Questions de Réflexion et de Révision
-
-1. Pourquoi Allah a-t-Il ordonné au Prophète ﷺ de commencer par ses proches ?
-2. Quelle fut la réaction d'Abu Lahab ? Et quelle fut la réponse divine ?
-3. Quelles offres Quraysh fit-elle au Prophète ﷺ ?
-4. Expliquez le sens des paroles du Prophète ﷺ : « S'ils mettaient le soleil dans ma main droite... »
-5. Pourquoi Quraysh refusa-t-elle l'Islam malgré leur reconnaissance de la véracité du Prophète ﷺ ?
-
-`;
+**والله أعلم**
+`

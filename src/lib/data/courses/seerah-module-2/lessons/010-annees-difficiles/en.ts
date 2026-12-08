@@ -1,514 +1,150 @@
 /**
- * Seerah - Lesson 010: The Difficult Years
- * English content
+ * Lesson 010 — The Difficult Years
+ * Module 2: The Revelation in Mecca
+ * English version: authentic opening scene, numbered reports from the authentic collections
  */
 
-export const content = `# 💔 The Difficult Years — The Year of Sorrow
+export const content = `# 💔 The Difficult Years: the Boycott, Abū Ṭālib and Khadīja
 
-> **﴿ And We will surely test you with something of fear and hunger and a loss of wealth and lives and fruits, but give good tidings to the patient. ﴾**
+> Many years have passed. The Prophet ﷺ is at Minā, among the pilgrims, the day after the day of sacrifice. He announces where he will spend the following night: not just anywhere, but at the very spot where, long ago, they had sworn to abandon him. (al-Bukhārī 1590)
+
+> **« نَحْنُ نَازِلُونَ غَدًا بِخَيْفِ بَنِي كِنَانَةَ حَيْثُ تَقَاسَمُوا عَلَى الْكُفْرِ . يَعْنِي ذَلِكَ الْمُحَصَّبَ، وَذَلِكَ أَنَّ قُرَيْشًا وَكِنَانَةَ تَحَالَفَتْ عَلَى بَنِي هَاشِمٍ وَبَنِي عَبْدِ الْمُطَّلِبِ، أَوْ بَنِي الْمُطَّلِبِ أَنْ لاَ يُنَاكِحُوهُمْ، وَلاَ يُبَايِعُوهُمْ حَتَّى يُسْلِمُوا إِلَيْهِمُ النَّبِيَّ ﷺ »**
 >
-> — **[Al-Baqara: 155]**
+> *"'Tomorrow we will camp at Khayf Banī Kināna, where they swore to one another upon disbelief', meaning al-Muḥaṣṣab. For Quraysh and Kināna had allied against the Banū Hāshim and the Banū 'Abd al-Muṭṭalib (or the Banū al-Muṭṭalib): they would not intermarry with them nor trade with them until they handed the Prophet ﷺ over to them."*
+>
+> — **[Al-Bukhari (1590)]**
 
----
-
-## 📖 Introduction
-
-### Three Years of Siege... Then the Year of Sorrows
-
-After the failure of all of Quraysh's attempts to stop the message...
-
-They resorted to **a new weapon**: total economic and social blockade!
-
-Then came **the Year of Sorrow** (619 CE)...
-
-The year in which the Prophet ﷺ lost **his two fundamental pillars**:
-- **Abu Talib**: The protector and support
-- **Khadija**: The wife and comfort
+No more marriages, no more trade: a whole clan cast out of Mecca, so that one man would be handed over. He had announced it even before the conquest of Mecca: *"Our camp, if Allah wills, when Allah grants us victory, will be al-Khayf, where they swore to one another upon disbelief"* (al-Bukhārī 4284). He returns as victor to the very place where they had sworn against him. This lesson tells of those years, and of the two supports he lost in them.
 
 ---
 
-## ⛔ The Total Boycott — The Siege of Abu Talib's Valley
+## ⛔ A Clan Cast Out
 
-### 📅 Timeline
+The authentic account fits into one sentence: Quraysh and Kināna swore not to intermarry with the Banū Hāshim and the Banū al-Muṭṭalib any more, nor to sell to them or buy from them, until they handed over the Prophet ﷺ (al-Bukhārī 1590). Al-Bukhārī himself, after quoting the two versions, notes that *"Banū al-Muṭṭalib is more likely"* (al-Bukhārī 1590).
 
-| Information | Details |
-|-------------|---------|
-| **Beginning** | Muharram, 7th year of prophethood (617 CE) |
-| **End** | Muharram, 10th year of prophethood (619 CE) |
-| **Duration** | Three complete years |
-| **Location** | Shi'b Abi Talib (narrow valley in the mountains of Mecca) |
+The pact targeted the whole clan, believers or not. And the clan did not hand him over.
 
 ---
 
-### 📜 The Text of the Pact — The Boycott Document
+## 🛡️ Abū Ṭālib, the Uncle Who Protected Him
 
-Quraysh gathered and wrote a pact which they hung inside the Kaaba:
+Among them was his uncle Abū Ṭālib. Ibn Mas'ūd said: *"As for the Messenger of Allah ﷺ, Allah protected him through his uncle Abū Ṭālib"* (Ibn Majah 150). Al-'Abbās, another of his uncles, once asked the Prophet ﷺ:
 
-> **Clauses of the Unjust Pact:**
+> **« مَا أَغْنَيْتَ عَنْ عَمِّكَ فَإِنَّهُ كَانَ يَحُوطُكَ وَيَغْضَبُ لَكَ »**
 >
-> 1. **No marriage**: Neither marry from them nor give in marriage to them
-> 2. **No selling**: Sell nothing to them
-> 3. **No buying**: Buy nothing from them
-> 4. **No association**: Do not sit with them or mix with them
-> 5. **No mercy**: Accept no reconciliation from them ever
-> 6. **No respite**: Until they hand over Muhammad ﷺ to be killed!
+> *"How have you benefited your uncle? He used to protect you, and he would get angry for your sake."*
+>
+> — **[Al-Bukhari (3883)]**
 
-| Signatories | Tribe |
-|-------------|-------|
-| Abu Jahl | Banu Makhzum |
-| Abu Lahab | Banu Hashim (traitor!) |
-| Abu Sufyan | Banu Umayya |
-| And others | Rest of Quraysh |
+He protected him and got angry for him. But he had not embraced his religion.
 
 ---
 
-### 👥 The Besieged
+## ⚰️ "O My Uncle, Say: Lā ilāha illā Allāh"
 
-| Category | Details |
-|----------|---------|
-| **Banu Hashim** | The entire clan of the Prophet ﷺ (Muslims and non-Muslims) |
-| **Banu al-Muttalib** | His cousins |
-| **The Leader** | Abu Talib (did not convert but protected his nephew!) |
-| **The Exception** | Abu Lahab sided with Quraysh against his own clan! |
+Then came the day when Abū Ṭālib lay dying:
 
----
+> **« لَمَّا حَضَرَتْهُ الْوَفَاةُ دَخَلَ عَلَيْهِ النَّبِيُّ ﷺ وَعِنْدَهُ أَبُو جَهْلٍ فَقَالَ أَىْ عَمِّ، قُلْ لاَ إِلَهَ إِلاَّ اللَّهُ. كَلِمَةً أُحَاجُّ لَكَ بِهَا عِنْدَ اللَّهِ . فَقَالَ أَبُو جَهْلٍ وَعَبْدُ اللَّهِ بْنُ أَبِي أُمَيَّةَ يَا أَبَا طَالِبٍ، تَرْغَبُ عَنْ مِلَّةِ عَبْدِ الْمُطَّلِبِ فَلَمْ يَزَالاَ يُكَلِّمَانِهِ حَتَّى قَالَ آخِرَ شَىْءٍ كَلَّمَهُمْ بِهِ عَلَى مِلَّةِ عَبْدِ الْمُطَّلِبِ. فَقَالَ النَّبِيُّ ﷺ لأَسْتَغْفِرَنَّ لَكَ مَا لَمْ أُنْهَ عَنْهُ . فَنَزَلَتْ مَا كَانَ لِلنَّبِيِّ وَالَّذِينَ آمَنُوا أَنْ يَسْتَغْفِرُوا لِلْمُشْرِكِينَ وَلَوْ كَانُوا أُولِي قُرْبَى مِنْ بَعْدِ مَا تَبَيَّنَ لَهُمْ أَنَّهُمْ أَصْحَابُ الْجَحِيمِ وَنَزَلَتْ إِنَّكَ لاَ تَهْدِي مَنْ أَحْبَبْتَ »**
+>
+> *"When death came to Abū Ṭālib, the Prophet ﷺ went in to him. Abū Jahl was with him. He said: 'O my uncle, say: Lā ilāha illā Allāh, a word by which I will plead for you before Allah.' Abū Jahl and 'Abd Allāh ibn Abī Umayya said: 'Abū Ṭālib, will you turn away from the religion of 'Abd al-Muṭṭalib?' They kept talking to him, until the last thing he said to them was: 'Upon the religion of 'Abd al-Muṭṭalib.' The Prophet ﷺ said: 'I will surely ask forgiveness for you, as long as I am not forbidden to do so.' Then was revealed: ﴿ It is not for the Prophet and those who have believed to ask forgiveness for the polytheists, even if they were relatives, after it has become clear to them that they are companions of Hellfire ﴾, and was revealed: ﴿ Indeed, [O Muhammad], you do not guide whom you like ﴾."*
+>
+> — **[Al-Bukhari (3884)]**
 
-## 🥀 The Suffering — Three Years of Hunger and Cold
+The first verse is in the sura at-Tawba [At-Tawbah : 113], the second in the sura al-Qaṣaṣ. Abū Hurayra reports what held Abū Ṭālib back:
 
-### 📜 Scenes from the Siege
+> **« لَوْلاَ أَنْ تُعَيِّرَنِي قُرَيْشٌ يَقُولُونَ إِنَّمَا حَمَلَهُ عَلَى ذَلِكَ الْجَزَعُ لأَقْرَرْتُ بِهَا عَيْنَكَ »**
+>
+> *"Were it not that Quraysh would shame me, saying that it was fear of death that drove me to it, I would have delighted your eyes by saying it."*
+>
+> — **[Muslim (25)]**
 
-> **First Scene — The Deadly Hunger**
+> **﴿ إِنَّكَ لَا تَهْدِي مَنْ أَحْبَبْتَ وَلَٰكِنَّ اللَّهَ يَهْدِي مَنْ يَشَاءُ ۚ وَهُوَ أَعْلَمُ بِالْمُهْتَدِينَ ﴾**
 >
-> The valley is besieged... no food enters...
+> *"Indeed, [O Muhammad], you do not guide whom you like, but Allah guides whom He wills. And He is most knowing of the [rightly] guided."*
 >
-> Children cry from hunger...
->
-> Their screams were heard from outside the valley!
->
-> **Sa'd ibn Abi Waqqas** narrates:
->
-> *"I saw myself stepping on dry dung and camel skin, taking it, roasting it over fire, and eating it!"*
+> — **[Al-Qasas : 56]**
 
----
+The verse says it: the Prophet ﷺ loved his uncle, and he called him until his last breath. But guidance is passed on neither by love nor by blood: it belongs to Allah. And what people would say, *"Quraysh would shame me"*, weighed more than everything else.
 
-> **Second Scene — The Night Smuggling**
+And his protection was not forgotten. To al-'Abbās's question, the Prophet ﷺ answered:
+
+> **« هُوَ فِي ضَحْضَاحٍ مِنْ نَارٍ، وَلَوْلاَ أَنَا لَكَانَ فِي الدَّرَكِ الأَسْفَلِ مِنَ النَّارِ »**
 >
-> Some men of Quraysh took pity...
+> *"He is in a shallow part of the Fire; and were it not for me, he would have been in the lowest depth of the Fire."*
 >
-> They smuggled food at night!
->
-> **Hakim ibn Hizam** (Khadija's nephew):
->
-> He secretly carried wheat to his aunt Khadija!
->
-> One night, **Abu Jahl** caught him:
->
-> **Abu Jahl**: You carry food to Banu Hashim? By Allah, I will not leave you until I disgrace you in Mecca!
->
-> **Abu al-Bakhtari** came:
->
-> **Abu al-Bakhtari**: What do you want with him? He's carrying food to his aunt! Let him pass!
->
-> They fought... and Abu al-Bakhtari won!
+> — **[Al-Bukhari (3883)]**
 
 ---
 
-> **Third Scene — The Leaves of Trees**
+## 🌹 Khadīja: "She Was, and She Was…"
+
+The other support was Khadīja. 'Urwa ibn az-Zubayr reports:
+
+> **« تُوُفِّيَتْ خَدِيجَةُ قَبْلَ مَخْرَجِ النَّبِيِّ ﷺ إِلَى الْمَدِينَةِ بِثَلاَثِ سِنِينَ »**
 >
-> The food completely ran out...
+> *"Khadīja died three years before the Prophet ﷺ left for Medina."*
 >
-> They ate **the leaves of trees**!
+> — **[Al-Bukhari (3896)]**
+
+She had been there from the very first evening, when he came back from Ḥirā' trembling (al-Bukhārī 3). And Allah Himself greeted her. Abū Hurayra relates:
+
+> **« أَتَى جِبْرِيلُ النَّبِيَّ ﷺ فَقَالَ يَا رَسُولَ اللَّهِ هَذِهِ خَدِيجَةُ قَدْ أَتَتْ مَعَهَا إِنَاءٌ فِيهِ إِدَامٌ أَوْ طَعَامٌ أَوْ شَرَابٌ، فَإِذَا هِيَ أَتَتْكَ فَاقْرَأْ عَلَيْهَا السَّلاَمَ مِنْ رَبِّهَا وَمِنِّي، وَبَشِّرْهَا بِبَيْتٍ فِي الْجَنَّةِ مِنْ قَصَبٍ، لاَ صَخَبَ فِيهِ وَلاَ نَصَبَ »**
 >
-> They ate **tanned skins**!
+> *"Gabriel came to the Prophet ﷺ and said: 'O Messenger of Allah, here is Khadīja coming, with a vessel containing a dish, food or drink. When she reaches you, convey to her the greeting of her Lord and my own, and give her the good news of a house in Paradise made of qaṣab, in which there is neither noise nor fatigue.'"*
 >
-> Three years... and the Prophet ﷺ was patient!
+> — **[Al-Bukhari (3820)]**
+
+What is this *qaṣab*? In the collection of at-Tirmidhī, a clarification follows the same hadith: *"what is meant is only hollow pearls"* (at-Tirmidhī 3876). And 'Alī heard the Prophet ﷺ say:
+
+> **« خَيْرُ نِسَائِهَا مَرْيَمُ ابْنَةُ عِمْرَانَ، وَخَيْرُ نِسَائِهَا خَدِيجَةُ »**
+>
+> *"The best of its women is Mary, daughter of 'Imrān; and the best of its women is Khadīja."*
+>
+> — **[Al-Bukhari (3432)]**
+
+Years after her death, he still spoke of her. 'Ā'isha admits:
+
+> **« مَا غِرْتُ عَلَى أَحَدٍ مِنْ نِسَاءِ النَّبِيِّ ﷺ مَا غِرْتُ عَلَى خَدِيجَةَ، وَمَا رَأَيْتُهَا، وَلَكِنْ كَانَ النَّبِيُّ ﷺ يُكْثِرُ ذِكْرَهَا، وَرُبَّمَا ذَبَحَ الشَّاةَ، ثُمَّ يُقَطِّعُهَا أَعْضَاءً، ثُمَّ يَبْعَثُهَا فِي صَدَائِقِ خَدِيجَةَ، فَرُبَّمَا قُلْتُ لَهُ كَأَنَّهُ لَمْ يَكُنْ فِي الدُّنْيَا امْرَأَةٌ إِلاَّ خَدِيجَةُ. فَيَقُولُ إِنَّهَا كَانَتْ وَكَانَتْ، وَكَانَ لِي مِنْهَا وَلَدٌ »**
+>
+> *"I was not jealous of any of the Prophet's wives ﷺ as I was of Khadīja, though I never saw her. But the Prophet ﷺ mentioned her often. Sometimes he would slaughter a sheep, cut it up, then send pieces to Khadīja's friends. I would say to him: 'It is as if there had never been any woman in the world but Khadīja!' He would answer: 'She was, and she was… and it was from her that I had children.'"*
+>
+> — **[Al-Bukhari (3818)]**
+
+One day Hāla, Khadīja's sister, asked permission to come in. In her way of asking he recognised Khadīja's; he was startled and said: *"O Allah, it is Hāla!"* (al-Bukhārī 3821)
 
 ---
 
-### 📊 Summary of Suffering
+## 📚 What These Years Teach Us
 
-| Type of Suffering | Details |
-|-------------------|---------|
-| **Hunger** | No food except what was smuggled |
-| **Thirst** | Limited water |
-| **Cold** | Harsh winter without sufficient cover |
-| **Heat** | Burning summer without sufficient shade |
-| **Illness** | Weakened immunity, hunger-related diseases |
-| **Isolation** | No contact with anyone |
-| **Humiliation** | Hearing the mockery of enemies |
-
----
-
-## 🕊️ The Annulment of the Pact — The Termites Eat the Injustice
-
-### 📜 The Scene — The Miracle
-
-> After three years...
->
-> Allah revealed to His Prophet ﷺ:
->
-> **"The termites have eaten everything unjust in the pact!"**
->
-> Only **"Bismika Allahumma"** (In Your Name, O Allah) remained!
-
-> The Prophet ﷺ informed his uncle Abu Talib...
->
-> Abu Talib went to Quraysh:
->
-> **Abu Talib**: My nephew has informed me that Allah sent termites upon your pact. They left no name of Allah except that they preserved it, and erased the injustice and severing of ties!
->
-> If he speaks truth... return from your boycott!
->
-> If he lies... I will hand him over to you!
->
-> **Quraysh**: You are fair!
+| Lesson | The text |
+|-------|----------|
+| 🤝 **The solidarity of one's own** | A whole clan cast out rather than hand over the Prophet ﷺ (al-Bukhārī 1590) |
+| 🏕️ **Allah turns things around** | He camps, victorious, where they had sworn against him (al-Bukhārī 1590, 4284) |
+| 🧭 **Guidance comes from Allah** | ﴿ Indeed, [O Muhammad], you do not guide whom you like ﴾ [Al-Qasas : 56] |
+| 👀 **What people say does not save** | *"Were it not that Quraysh would shame me…"* (Muslim 25) |
+| 🌹 **Loyalty after death** | He honours Khadīja's friends years later (al-Bukhārī 3818) |
+| 🏡 **A wife's support** | Allah Himself sends His greeting to Khadīja (al-Bukhārī 3820) |
 
 ---
 
-### 📜 Opening the Pact
+## 💭 Reflection
 
-> They went to the Kaaba...
->
-> They brought down the pact...
->
-> They opened it...
->
-> **And it was eaten except for "Bismika Allahumma"!**
-
-> Quraysh was shocked!
->
-> But they did not believe!
->
-> They said: This is Muhammad's magic!
+Abū Ṭālib had protected his nephew, got angry for him, and heard him calling him at his bedside. Only one thing held him back, by his own admission: what Quraysh would say. And you, is there some good you keep postponing for fear of what others will think? And to whom could you show your loyalty today, as the Prophet ﷺ did with Khadīja's friends?
 
 ---
 
-### 👥 Those Who Annulled the Pact
+## 📚 Sources and References
 
-Men from Quraysh refused the injustice and demanded the annulment of the pact:
+| Work | Author |
+|------|--------|
+| **Sahih Al-Bukhari** — no. 3, 1590, 3432, 3818, 3820, 3821, 3883, 3884, 3896 and 4284 | Imam Al-Bukhari |
+| **Sahih Muslim** — no. 25 | Imam Muslim |
+| **Jami' at-Tirmidhi** — no. 3876 | At-Tirmidhi |
+| **Sunan Ibn Majah** — no. 150 | Ibn Majah |
 
-| Name | Tribe | Note |
-|------|-------|------|
-| **Hisham ibn 'Amr** | Banu 'Amir | The initiator |
-| **Zuhayr ibn Abi Umayya** | Banu Makhzum | Son of 'Atika bint 'Abd al-Muttalib |
-| **Al-Mut'im ibn 'Adi** | Banu Nawfal | Would later give protection to the Prophet ﷺ |
-| **Abu al-Bakhtari** | Banu Asad | Defended Hakim |
-| **Zam'a ibn al-Aswad** | Banu Asad | Refused the injustice |
-
-> Hisham ibn 'Amr stood and said:
->
-> **"O people of Quraysh! We eat and clothe ourselves, while Banu Hashim perish, unable to buy or sell?"**
->
-> **"By Allah, I will not sit until this unjust pact is torn up!"**
+> 💡 **Where do these words come from?** Every account in this lesson comes from the Quran or the collections of hadith, with its number. The books of Sīra also tell of three years of siege in the ravine of Abū Ṭālib, of hunger, of the document eaten by termites and the men who had the pact annulled, and call this period "the year of sorrow": these accounts are not in the authentic collections this course follows, and we have not included them. To go further, study the Sīra with a teacher: draw close to the scholars and trusted teachers of your town, and put your questions to them. ﴿ So ask the people of the message if you do not know ﴾ [An-Nahl : 43]
 
 ---
 
-## 💔 The Year of Sorrow — 619 CE
-
-### 📅 Timeline
-
-| Event | Date |
-|-------|------|
-| **Death of Abu Talib** | Rajab, 10th year of prophethood |
-| **Death of Khadija** | Ramadan, 10th year of prophethood |
-| **The Gap** | Only two months! |
-
----
-
-## ⚰️ The Death of Abu Talib — Loss of the Protector
-
-### 📋 Identity Card
-
-| Information | Details |
-|-------------|---------|
-| **Name** | 'Abd Manaf ibn 'Abd al-Muttalib |
-| **Nickname** | Abu Talib |
-| **Relation** | Paternal uncle of the Prophet ﷺ |
-| **Wife** | Fatima bint Asad |
-| **Children** | Talib, 'Aqil, Ja'far, 'Ali |
-| **Age at Death** | Over 80 years |
-
----
-
-### 🛡️ Abu Talib's Protection — 42 Years of Care
-
-| Period | Protection |
-|--------|------------|
-| **Childhood** | Took him in after the death of 'Abd al-Muttalib (age 8) |
-| **Youth** | Took him on his trading journeys |
-| **Marriage** | Helped him marry Khadija |
-| **Prophethood** | Protected him from Quraysh for 10 full years |
-| **The Siege** | Entered the valley with him despite his disbelief |
-
----
-
-### 📜 The Scene — The Final Moments
-
-> Abu Talib on his deathbed...
->
-> Quraysh surrounds him: Abu Jahl, 'Abdullah ibn Abi Umayya...
->
-> And the Prophet ﷺ sitting near his head!
-
-> **The Prophet ﷺ** (with passion): O my uncle! Say: La ilaha illa Allah... a word with which I will plead for you before Allah!
->
-> **Abu Jahl**: O Abu Talib! Will you abandon the religion of 'Abd al-Muttalib?
->
-> **The Prophet ﷺ**: O my uncle! La ilaha illa Allah!
->
-> **Abu Jahl**: Will you abandon the religion of 'Abd al-Muttalib?
-
-> The dialogue repeated...
->
-> And Abu Talib hesitated...
->
-> Until his last words were:
->
-> **"He is upon the religion of 'Abd al-Muttalib!"**
->
-> And he died!
-
-> The Prophet ﷺ wept and said:
->
-> **"I will certainly seek forgiveness for you as long as I am not forbidden from doing so!"**
-
----
-
-### 📜 The Revelation of Verses
-
-> Then Allah revealed:
->
-> **﴿ Indeed, you do not guide whom you like, but Allah guides whom He wills. And He is most knowing of the [rightly] guided. ﴾**
->
-> — **[Al-Qasas: 56]**
-
-> And He revealed:
->
-> **﴿ It is not for the Prophet and those who have believed to ask forgiveness for the polytheists, even if they were relatives, after it has become clear to them that they are companions of Hellfire. ﴾**
->
-> — **[At-Tawba: 113]**
-
----
-
-### 💔 The Impact of the Death
-
-> After the death of Abu Talib...
->
-> **Quraysh dared** to harm the Prophet ﷺ!
->
-> What they would not do while his uncle was alive!
-
-> The Prophet ﷺ said:
->
-> **"Quraysh did nothing to me that I hated until Abu Talib died!"**
-
-| Before Abu Talib's Death | After Abu Talib's Death |
-|--------------------------|-------------------------|
-| Tribal protection | No protection |
-| Relative respect | Direct humiliation |
-| Verbal threats | Physical attacks |
-| Boycott | Personal harm to the Prophet ﷺ |
-
----
-
-## ⚰️ The Death of Khadija — Loss of Comfort
-
-### 📋 Identity Card
-
-| Information | Details |
-|-------------|---------|
-| **Name** | Khadija bint Khuwaylid ibn Asad |
-| **Title** | Mother of the Believers, the Pure |
-| **Lineage** | Qurayshite from Banu Asad |
-| **Marriage** | 15 years before prophethood |
-| **Duration of Marriage** | 25 years |
-| **Children** | Al-Qasim, 'Abdullah, Zaynab, Ruqayya, Umm Kulthum, Fatima |
-| **Age at Death** | 65 years |
-
----
-
-### 💎 Khadija's Rank — Pioneer of All Good
-
-| Primacy | Details |
-|---------|---------|
-| **First to believe** | First believer ever |
-| **First to pray** | Prayed behind the Prophet ﷺ |
-| **First to support** | Stood by him from the first moment |
-| **First to spend** | Gave all her wealth to the cause |
-| **First to console** | "Never, by Allah! Allah will never disgrace you!" |
-
----
-
-### 📜 The Scene — The Final Farewell
-
-> Khadija on her sickbed...
->
-> 25 years of love and support...
->
-> The Prophet ﷺ sitting beside her...
-
-> **Khadija** (in a weak voice): O Messenger of Allah... take care of yourself...
->
-> **The Prophet ﷺ**: O Khadija... you are the mistress of the women of Paradise!
-
----
-
-### 💬 The Good News from Allah
-
-> The Prophet ﷺ said:
->
-> **"Jibril came to me and said: O Muhammad! Here is Khadija coming to you with a vessel containing food or drink. When she arrives, convey to her greetings of peace from her Lord and from me, and give her glad tidings of a house in Paradise made of hollow pearl, where there will be no noise nor fatigue!"**
->
-> — **[Sahih al-Bukhari]**
-
-| Good News | Meaning |
-|-----------|---------|
-| **Greetings from Allah** | An honor no one else received! |
-| **Greetings from Jibril** | Great privilege |
-| **House of hollow pearl** | Hollow pearl in Paradise |
-| **No noise** | No clamor (rest after trials) |
-| **No fatigue** | Reward for her patience |
-
----
-
-### 😢 A Love Without End
-
-> Years after Khadija's death...
->
-> The Prophet ﷺ always mentioned her!
-
-> **Aisha** said:
->
-> *"I was never jealous of any woman as I was of Khadija! And I never saw her!"*
->
-> *"But the Prophet ﷺ used to mention her often, and sometimes he would slaughter a sheep then cut it into pieces and send them to Khadija's friends!"*
->
-> *"Sometimes I would say to him: It's as if there was no woman in the world except Khadija!"*
->
-> *"He would say ﷺ: She was this and that... and I had children from her!"*
-
----
-
-### 💔 Khadija and the Siege
-
-> Khadija suffered from the siege while elderly...
->
-> From **Quraysh's noblewoman** of wealth...
->
-> To **a besieged, starving woman** in the valley!
->
-> Three years of hunger and cold...
->
-> Weakened her body... until she died months after the siege!
-
----
-
-## 🌑 The Darkest Moments — The Prophet ﷺ Alone
-
-### 😢 After the Double Loss
-
-> In just two months...
->
-> The Prophet ﷺ lost:
->
-> - **The External Protector**: Abu Talib
-> - **The Internal Support**: Khadija
->
-> He became **alone** as never before!
-
----
-
-### 📜 Quraysh's Audacity
-
-> After the death of Abu Talib...
->
-> The Prophet ﷺ was walking in Mecca...
->
-> A man from Quraysh came...
->
-> **And threw dirt on his noble head!**
-
-> The Prophet ﷺ entered his home with dirt on his head...
->
-> One of his daughters rose to wash the dirt while crying...
->
-> **The Prophet ﷺ**: Do not cry, my daughter! Allah will protect your father!
-
----
-
-### 📊 Quraysh's Crimes after Abu Talib's Death
-
-| Crime | Perpetrator |
-|-------|-------------|
-| Throwing dirt on his head | A thug from Quraysh |
-| Throwing garbage in front of his house | His disbelieving neighbors |
-| Camel entrails on his back while prostrating | Abu Jahl and his companions |
-| Public mockery | Common Quraysh |
-| Death threats | Chiefs of Quraysh |
-
----
-
-## 💡 Lessons from the Difficult Years
-
-### 🎯 For the Contemporary Muslim
-
-| Lesson | Application |
-|--------|-------------|
-| **Trial is a rule** | Every believer will be tested |
-| **Patience is the key to relief** | Three years then relief came |
-| **Allah helps His allies** | The termites ate the pact |
-| **Do not despair** | After sorrow came Al-Isra wal-Mi'raj! |
-| **Means do not replace Decree** | Abu Talib's protection ended with his death |
-
----
-
-### 📊 Comparison: Before and After the Year of Sorrow
-
-| Before the Year of Sorrow | After the Year of Sorrow |
-|---------------------------|--------------------------|
-| Abu Talib protects | No human protector |
-| Khadija consoles | No comfort |
-| Some security | Constant danger |
-| Hope in Quraysh | Despair of Quraysh |
-| Mecca is a homeland | Mecca is a prison |
-
----
-
-## ❓ Questions for Reflection and Review
-
-1. How many years did the siege of the valley last? Who were the besieged?
-2. What were the clauses of the boycott pact?
-3. How was the pact annulled? What proof of the Prophet's ﷺ truthfulness?
-4. Why was this year called "the Year of Sorrow"?
-5. What were Abu Talib's last words? Why did he not embrace Islam?
-6. What good news did Khadija رضي الله عنها receive?
-7. How did the Prophet's ﷺ situation change after the death of his uncle and wife?
-
----
-
-## 📝 Lesson Summary
-
-| Event | Impact |
-|-------|--------|
-| **Siege of the Valley (3 years)** | Hunger, isolation, and patience |
-| **Annulment of the Pact** | Miracle of the termites |
-| **Death of Abu Talib** | Loss of tribal protection |
-| **Death of Khadija** | Loss of emotional support |
-| **Quraysh's Audacity** | Beginning of a new phase of harm |
-| **Divine Wisdom** | Preparation for the Hijra and Isra |
-
----
-
-### ✨ And from the Womb of Trial... Hope is Born
-
-> After the Year of Sorrow...
->
-> Came **Al-Isra wal-Mi'raj**!
->
-> Allah's consolation for His Prophet ﷺ
->
-> **﴿ For indeed, with hardship comes ease. Indeed, with hardship comes ease. ﴾**
->
-> — **[Ash-Sharh: 5-6]**
-
-`;
+**والله أعلم**
+`

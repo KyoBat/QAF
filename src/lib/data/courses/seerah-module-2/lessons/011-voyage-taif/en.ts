@@ -1,488 +1,123 @@
 /**
- * Seerah - Lesson 011: The Journey to Ta'if
- * English content
+ * Lesson 011 — The Day of Ta'if
+ * Module 2: The Revelation in Mecca
+ * English version: authentic opening scene, numbered reports from the authentic collections
  */
 
-export const content = `# 🏔️ The Journey to Ta'if — The Most Difficult Day of His Life ﷺ
+export const content = `# 🌄 Ṭā'if: the Hardest Day
 
-> **﴿ Perhaps you would kill yourself with grief that they will not be believers. ﴾**
+> Many years later, in Medina, 'Ā'isha asks the Prophet ﷺ a question: *"Has there come upon you a day harder than the day of Uḥud?"* The answer takes her back to another day, much earlier: the day of al-'Aqaba. (al-Bukhārī 3231)
+
+> **« لَقَدْ لَقِيتُ مِنْ قَوْمِكِ مَا لَقِيتُ، وَكَانَ أَشَدُّ مَا لَقِيتُ مِنْهُمْ يَوْمَ الْعَقَبَةِ، إِذْ عَرَضْتُ نَفْسِي عَلَى ابْنِ عَبْدِ يَالِيلَ بْنِ عَبْدِ كُلاَلٍ، فَلَمْ يُجِبْنِي إِلَى مَا أَرَدْتُ، فَانْطَلَقْتُ وَأَنَا مَهْمُومٌ عَلَى وَجْهِي، فَلَمْ أَسْتَفِقْ إِلاَّ وَأَنَا بِقَرْنِ الثَّعَالِبِ »**
 >
-> — **[Al-Kahf: 6]**
+> *"I suffered from your people what I suffered. And the hardest thing I suffered from them was on the day of al-'Aqaba, when I presented myself to Ibn 'Abd Yālīl ibn 'Abd Kulāl, and he did not answer me as I wished. I went off, overwhelmed with grief, straight ahead, and I did not come to myself until I was at Qarn ath-Tha'ālib."*
+>
+> — **[Al-Bukhari (3231)]**
 
----
-
-## 📖 Introduction
-
-### After the Year of Sorrow... The Search for a New Horizon
-
-The Prophet ﷺ had lost his uncle and his wife...
-
-Mecca had become **a suffocating prison**...
-
-Quraysh dared to harm him more than ever before...
-
-He ﷺ decided to seek **support outside of Mecca**!
+Who was this man? Ibn Ḥajar, commenting on this hadith, explains: *"Ibn 'Abd Yālīl was one of the great men of Ṭā'if, of the tribe of Thaqīf"*; and Qarn ath-Tha'ālib is *"the place where the people of Najd enter the state of consecration, a day and a night from Mecca"* (*Fatḥ al-Bārī*, vol. 6, p. 315). So the Prophet ﷺ had presented himself to a notable of Ṭā'if, who had turned him away; and he had set off so overwhelmed that he walked without knowing where he was going. This lesson tells of that day, and of what he made of it.
 
 ---
 
-## 🗺️ Why Ta'if?
+## 🚪 Knocking on Every Door
 
-### 📋 City Profile
+Quraysh had closed Mecca to him. So he went to others. Jābir ibn 'Abd Allāh saw him do it:
 
-| Information | Details |
-|-------------|---------|
-| **Location** | 100 km southeast of Mecca |
-| **Tribe** | Thaqif |
-| **Importance** | Second largest city in Hijaz |
-| **Climate** | Moderate, mountainous, many orchards |
-| **Economy** | Agriculture (grapes, fruits) |
-| **Relation to Mecca** | Trade and tribal alliances |
+> **« كَانَ رَسُولُ اللَّهِ ﷺ يَعْرِضُ نَفْسَهُ عَلَى النَّاسِ فِي الْمَوْقِفِ فَقَالَ أَلاَ رَجُلٌ يَحْمِلُنِي إِلَى قَوْمِهِ فَإِنَّ قُرَيْشًا قَدْ مَنَعُونِي أَنْ أُبَلِّغَ كَلاَمَ رَبِّي »**
+>
+> *"The Messenger of Allah ﷺ would present himself to people where they gathered and say: 'Is there no man who will take me to his people? For Quraysh have prevented me from conveying the word of my Lord.'"*
+>
+> — **[Abu Dawud (4734), graded authentic by al-Albānī and al-Arna'ūṭ]**
 
----
-
-### 🤔 Reasons for Choosing Ta'if
-
-| Reason | Explanation |
-|--------|-------------|
-| **Strength** | Thaqif is a powerful and fortified tribe |
-| **Kinship** | The Prophet's ﷺ maternal uncles from Banu Sa'd were close to them |
-| **Alternative** | If Quraysh refuses, perhaps Thaqif will accept |
-| **Location** | Close enough to influence Mecca |
-| **Independence** | Not directly subject to Quraysh |
+One man, one tribe: that is all he was asking, in order to convey. And in Ṭā'if, the answer was no.
 
 ---
 
-## 🚶 The Journey — On Foot
+## ☁️ The Cloud and the Angel of the Mountains
 
-### 📅 The Details
+He walks with his head bowed. Then he raises his eyes:
 
-| Information | Details |
-|-------------|---------|
-| **Date** | Shawwal, 10th year of prophethood (619 CE) |
-| **After the Year of Sorrow** | A few weeks |
-| **Distance** | About 100 km |
-| **Companion** | Zayd ibn Haritha only |
-| **Duration of Stay** | 10 days |
+> **« فَرَفَعْتُ رَأْسِي، فَإِذَا أَنَا بِسَحَابَةٍ قَدْ أَظَلَّتْنِي، فَنَظَرْتُ فَإِذَا فِيهَا جِبْرِيلُ فَنَادَانِي فَقَالَ إِنَّ اللَّهَ قَدْ سَمِعَ قَوْلَ قَوْمِكَ لَكَ وَمَا رَدُّوا عَلَيْكَ، وَقَدْ بَعَثَ إِلَيْكَ مَلَكَ الْجِبَالِ لِتَأْمُرَهُ بِمَا شِئْتَ فِيهِمْ، فَنَادَانِي مَلَكُ الْجِبَالِ، فَسَلَّمَ عَلَىَّ ثُمَّ قَالَ يَا مُحَمَّدُ، فَقَالَ ذَلِكَ فِيمَا شِئْتَ، إِنْ شِئْتَ أَنْ أُطْبِقَ عَلَيْهِمِ الأَخْشَبَيْنِ »**
+>
+> *"I raised my head: a cloud was shading me. I looked, and Gabriel was in it. He called me and said: 'Allah has heard what your people said to you and how they answered you. He is sending you the angel of the mountains, so that you may order him whatever you wish concerning them.' The angel of the mountains called me, greeted me, then said: 'O Muhammad, it shall be as you wish. If you wish, I will bring the two Akhshab together upon them.'"*
+>
+> — **[Al-Bukhari (3231)]**
 
----
-
-### 📜 The Scene — The Departure
-
-> The path is long... mountainous... difficult...
->
-> The Prophet ﷺ walks with Zayd ibn Haritha...
->
-> A man in his fifties...
->
-> Saddened by the loss of his uncle and wife...
->
-> But he **does not stop**!
->
-> The mission is greater than the pain!
+The two Akhshab, explains Ibn Ḥajar, *"are the two mountains of Mecca, Abū Qubays and the one facing it"*, and bringing them together means *"that they meet upon those who are in Mecca"* (*Fatḥ al-Bārī*, vol. 6, p. 316). One word would have been enough.
 
 ---
 
-## 👥 The Meeting with the Chiefs of Thaqif
+## 🌱 "I Hope That Allah Will Bring Forth from Their Loins…"
 
-### 📋 The Three Chiefs of Thaqif
-
-| Name | Details |
-|------|---------|
-| **'Abd Yalil ibn 'Amr** | Among the great ones of Thaqif |
-| **Mas'ud ibn 'Amr** | His brother |
-| **Habib ibn 'Amr** | Their third brother |
-
-> They were **three brothers** who ruled Ta'if...
+> **« بَلْ أَرْجُو أَنْ يُخْرِجَ اللَّهُ مِنْ أَصْلاَبِهِمْ مَنْ يَعْبُدُ اللَّهَ وَحْدَهُ لاَ يُشْرِكُ بِهِ شَيْئًا »**
 >
-> And the wife of one of them was **Qurayshite** from Banu Jumah!
-
----
-
-### 📜 The Scene — At the Council of Thaqif
-
-> The Prophet ﷺ entered Ta'if...
+> *"Rather, I hope that Allah will bring forth from their loins people who will worship Allah alone, associating nothing with Him."*
 >
-> He asked to meet its chiefs...
->
-> He sat with them... and presented Islam to them...
+> — **[Al-Bukhari (3231)]**
 
-> **The Prophet ﷺ**: I am the Messenger of Allah sent to you. I call you to Allah, and I ask you to support me and shelter me until I convey what Allah has sent me with!
+That day, he was overwhelmed, and an angel was awaiting his order. He chose to hope for the children of those who had turned him away. Ibn Ḥajar sees in it *"the compassion of the Prophet ﷺ for his people, and the extent of his patience and forbearance"*, in agreement with two verses (*Fatḥ al-Bārī*, vol. 6, p. 316):
+
+> **﴿ فَبِمَا رَحْمَةٍ مِنَ اللَّهِ لِنْتَ لَهُمْ ﴾**
+>
+> *"So by mercy from Allah, [O Muhammad], you were lenient with them."*
+>
+> — **[Al 'Imran : 159]**
+
+> **﴿ وَمَا أَرْسَلْنَاكَ إِلَّا رَحْمَةً لِلْعَالَمِينَ ﴾**
+>
+> *"And We have not sent you, [O Muhammad], except as a mercy to the worlds."*
+>
+> — **[Al-Anbiya' : 107]**
 
 ---
 
-### 🗣️ The Responses of the Three Chiefs
+## 🌙 Those Who Listened
 
-> **The First** (mocking): I will tear the covers of the Kaaba if Allah has sent you!
->
-> *Meaning: I swear by tearing off the covers of the Kaaba that Allah did not send you!*
+People refused to listen; other creatures listened. On another occasion, the Prophet ﷺ was on his way with some Companions to the market of 'Ukāẓ. Ibn 'Abbās relates that the jinn, recently cut off from the news of heaven, were searching everywhere for what had changed:
 
-> **The Second** (ridiculing): Did Allah not find anyone else but you to send?!
+> **« فَانْصَرَفَ أُولَئِكَ الَّذِينَ تَوَجَّهُوا نَحْوَ تِهَامَةَ إِلَى النَّبِيِّ ﷺ وَهْوَ بِنَخْلَةَ، عَامِدِينَ إِلَى سُوقِ عُكَاظٍ وَهْوَ يُصَلِّي بِأَصْحَابِهِ صَلاَةَ الْفَجْرِ، فَلَمَّا سَمِعُوا الْقُرْآنَ اسْتَمَعُوا لَهُ فَقَالُوا هَذَا وَاللَّهِ الَّذِي حَالَ بَيْنَكُمْ وَبَيْنَ خَبَرِ السَّمَاءِ. فَهُنَالِكَ حِينَ رَجَعُوا إِلَى قَوْمِهِمْ وَقَالُوا يَا قَوْمَنَا إِنَّا سَمِعْنَا قُرْآنًا عَجَبًا * يَهْدِي إِلَى الرُّشْدِ فَآمَنَّا بِهِ وَلَنْ نُشْرِكَ بِرَبِّنَا أَحَدًا »**
+>
+> *"Those of them who had headed towards Tihāma came upon the Prophet ﷺ, who was at Nakhla, on his way to the market of 'Ukāẓ, leading his Companions in the dawn prayer. When they heard the Quran, they listened attentively and said: 'This, by Allah, is what has come between you and the news of heaven!' Then, returning to their people, they said: 'O our people, ﴿ Indeed, we have heard an amazing Qur'an. It guides to the right course, and we have believed in it. And we will never associate with our Lord anyone ﴾.'"*
+>
+> — **[Al-Bukhari (773)]**
 
-> **The Third** (arrogant): By Allah, I will never speak to you!
+> **﴿ قُلْ أُوحِيَ إِلَيَّ أَنَّهُ اسْتَمَعَ نَفَرٌ مِنَ الْجِنِّ فَقَالُوا إِنَّا سَمِعْنَا قُرْآنًا عَجَبًا يَهْدِي إِلَى الرُّشْدِ فَآمَنَّا بِهِ ۖ وَلَنْ نُشْرِكَ بِرَبِّنَا أَحَدًا ﴾**
 >
-> If you are a Messenger from Allah as you say, you are too dangerous for me to respond to!
+> *"Say, [O Muhammad], “It has been revealed to me that a group of the jinn listened and said, Indeed, we have heard an amazing Qur'an. It guides to the right course, and we have believed in it. And we will never associate with our Lord anyone.”"*
 >
-> And if you are lying about Allah, it is not fitting that I speak to you!
-
----
-
-### 😔 The Result of the Meeting
-
-> Ten days...
->
-> The Prophet ﷺ called them...
->
-> He visited them one by one...
->
-> **No one responded!**
-
-> Rather, they ordered him to leave their city!
->
-> And asked him not to corrupt their youth!
+> — **[Al-Jinn : 1-2]**
 
 ---
 
-## 🩸 The Stoning — The Worst Day
+## 📚 What This Day Teaches Us
 
-### 📜 The Scene — Leaving Ta'if
-
-> The Prophet ﷺ left Ta'if with a broken heart...
->
-> But the chiefs were not satisfied with just rejection!
->
-> They incited **their ruffians, slaves, and children**!
-
-> They **lined them up in two rows** on either side of the road!
->
-> And ordered them to stone him!
+| Lesson | The text |
+|-------|----------|
+| 🚪 **Never stop knocking on doors** | *"Is there no man who will take me to his people?"* (Abu Dawud 4734) |
+| 💔 **The Prophet too was overwhelmed** | *"I went off, overwhelmed with grief, straight ahead"* (al-Bukhārī 3231) |
+| 🌱 **Hope rather than revenge** | *"Rather, I hope that Allah will bring forth from their loins…"* (al-Bukhārī 3231) |
+| 🤲 **Allah hears** | *"Allah has heard what your people said to you"* (al-Bukhārī 3231) |
+| 🕊️ **Mercy is his mission** | ﴿ And We have not sent you, [O Muhammad], except as a mercy to the worlds ﴾ [Al-Anbiya' : 107] |
+| 👂 **The Quran reaches whoever listens** | *"We have believed in it"* (al-Bukhārī 773) |
 
 ---
 
-### 📜 The Scene — The Bloody Stoning
+## 💭 Reflection
 
-> The Prophet ﷺ walks...
->
-> Stones rain upon him from every side!
->
-> **They strike his noble feet!**
->
-> Blood flows... fills his sandals!
->
-> Every time he wanted to sit to rest... **they hit him until he stood up!**
->
-> Every time he stood... **they stoned him until he fell!**
-
-> **Zayd ibn Haritha** tries to protect him with his body!
->
-> He receives the stones instead of him!
->
-> **His head was wounded!** His blood flowed!
->
-> But he never abandoned his master ﷺ!
+On the hardest day of his life, the Prophet ﷺ had the means of revenge, and he chose hope for children not yet born. And you, whom do you still hold a grudge against today? And what if, instead, you made a prayer of good for them?
 
 ---
 
-### 😭 The Bloody Distance
+## 📚 Sources and References
 
-> From **Ta'if** to the **orchard of the two sons of Rabi'a**...
->
-> A long distance under a hail of stones!
->
-> And the children scream... mock... throw!
->
-> Until he reached the orchard of **'Utba and Shayba, sons of Rabi'a**!
->
-> He hid in the shade of a grapevine...
->
-> **Alone... bloodied... broken...**
+| Work | Author |
+|------|--------|
+| **Sahih Al-Bukhari** — no. 773 and 3231 | Imam Al-Bukhari |
+| **Sunan Abi Dawud** — no. 4734 | Abu Dawud |
+| **Fatḥ al-Bārī** (as-Salafiyya ed.) — vol. 6, p. 315-316 | Ibn Ḥajar al-'Asqalānī |
+
+> 💡 **Where do these words come from?** The accounts in this lesson come from the Quran and the collections of hadith, with their numbers; Ibn Ḥajar's explanations were read in his *Fatḥ al-Bārī*, at the volumes and pages given. The books of Sīra also tell of the date of this journey, the children set upon him, the bleeding feet, the garden and 'Addās, or a long supplication he is said to have made that day: these accounts are not in the authentic collections this course follows, and we have not included them. To go further, study the Sīra with a teacher: draw close to the scholars and trusted teachers of your town, and put your questions to them. ﴿ So ask the people of the message if you do not know ﴾ [An-Nahl : 43]
 
 ---
 
-## 🤲 The Du'a of Ta'if — The Immortal Words
-
-### 📜 The Scene — Under the Tree
-
-> The Prophet ﷺ sat under the tree...
->
-> Blood flowing from his feet...
->
-> Zayd trying to bandage his wounds...
->
-> And his heart breaking from sorrow...
-
-> He ﷺ raised his hands to the sky...
->
-> And spoke this magnificent supplication:
-
----
-
-### 📜 The Full Text of the Supplication
-
-> **"O Allah! To You I complain of the weakness of my strength, the scarcity of my resources, and my humiliation in the eyes of people!"**
->
-> **"O Most Merciful of those who show mercy!"**
->
-> **"You are the Lord of the oppressed, and You are my Lord!"**
->
-> **"To whom do You entrust me?"**
->
-> **"To a distant one who looks at me with hostility?"**
->
-> **"Or to an enemy to whom You have given power over me?"**
->
-> **"If You are not angry with me, I do not care!"**
->
-> **"But Your protection is more expansive for me!"**
->
-> **"I seek refuge in the light of Your Face by which darkness is illuminated, and by which the affairs of this world and the Hereafter are set right,"**
->
-> **"from Your anger descending upon me, or Your displeasure befalling me!"**
->
-> **"I will make concessions to You until You are pleased!"**
->
-> **"And there is no power nor might except with You!"**
-
----
-
-### 💎 Analysis of the Supplication
-
-| Phrase | Meaning |
-|--------|---------|
-| **"I complain of my weakness"** | Acknowledgment of human weakness |
-| **"The scarcity of my resources"** | I have no power or ability |
-| **"My humiliation in the eyes of people"** | People do not value me |
-| **"You are the Lord of the oppressed"** | Allah is the Supporter of the weak |
-| **"To whom do You entrust me?"** | No refuge except to You |
-| **"If You are not angry"** | What matters is Your pleasure, not my comfort |
-| **"Your protection is more expansive"** | But I aspire to Your mercy |
-| **"I will make concessions"** | I will please You whatever it costs me |
-
----
-
-## 👼 The Angel of the Mountains — The Offer of Revenge
-
-### 📜 The Scene — The Angel Appears
-
-> After the supplication...
->
-> **Jibril عليه السلام** came!
->
-> And with him **the Angel of the Mountains**!
-
-> **Jibril**: O Muhammad! Allah has heard what your people said to you and how they responded to you!
->
-> He has sent you the Angel of the Mountains so that you may command him with whatever you wish regarding them!
-
-> **The Angel of the Mountains**: O Muhammad! If you wish, I will crush them between **the two Akhshabayns**!
->
-> *(The two Akhshabayns: the two mountains of Mecca, Abu Qubays and Qu'ayqi'an)*
-
----
-
-### 📜 The Scene — Mercy Triumphs
-
-> A decisive moment...
->
-> He could take revenge...
->
-> Destroy those who had harmed him!
->
-> But he ﷺ said:
-
-> **The Prophet ﷺ**: **No!**
->
-> **Rather, I hope that Allah will bring forth from their loins people who will worship Allah alone without associating anything with Him!**
-
----
-
-### 💡 Lessons from this Situation
-
-| Lesson | Application |
-|--------|-------------|
-| **Mercy over Revenge** | He did not take revenge despite having the power |
-| **Vision for the Future** | He thought of future generations |
-| **Forbearance** | He bore harm with patience |
-| **Hope** | He did not despair of guiding people |
-| **The Supreme Goal** | The mission is more important than the self |
-
----
-
-## 🍇 'Addas the Christian — A Human Moment
-
-### 📜 The Scene — In the Orchard
-
-> **'Utba and Shayba** saw the Prophet ﷺ in their orchard...
->
-> Although they were among the leaders of Quraysh and his enemies...
->
-> They **felt pity for him**!
->
-> They sent their servant **'Addas** to him with a bunch of grapes!
-
----
-
-### 📜 The Dialogue with 'Addas
-
-> 'Addas came with the grapes...
->
-> The Prophet ﷺ said: **"Bismillah"** then ate.
-
-> **'Addas** (amazed): By Allah, these words are not said by the people of this land!
->
-> **The Prophet ﷺ**: From which land are you? And what is your religion?
->
-> **'Addas**: I am a Christian, from the people of Nineveh.
->
-> **The Prophet ﷺ**: From the village of the righteous man **Jonah son of Matthew**!
->
-> **'Addas** (astonished): And how do you know about Jonah son of Matthew?!
->
-> **The Prophet ﷺ**: He is my brother! He was a prophet and I am a prophet!
-
-> **'Addas prostrated** and kissed the head, hands, and feet of the Prophet ﷺ!
-
----
-
-### 😠 The Reaction of the Masters
-
-> 'Utba and Shayba saw what 'Addas had done...
->
-> They were angry!
->
-> **'Utba**: Woe to you, 'Addas! Do not let him turn you away from your religion! For your religion is better than his!
-
----
-
-## 🏠 The Return to Mecca — The Problem of Protection
-
-### 😰 Entering without Protection
-
-> He could not return without protection...
->
-> Who would give him refuge?
->
-> He sent to **Al-Akhnas ibn Shariq**... refused!
->
-> He sent to **Suhayl ibn 'Amr**... refused!
-
----
-
-### 🛡️ Al-Mut'im ibn 'Adi — The Nobility of a Disbeliever
-
-> Finally... **Al-Mut'im ibn 'Adi** accepted!
->
-> A polytheist man... but noble!
->
-> He was among those who had annulled the boycott pact!
-
-> **Al-Mut'im**: Yes! I grant him my protection!
->
-> He and his sons armed themselves (put on their armor)...
->
-> And went out until they came to the Sacred Mosque!
-
-> **Al-Mut'im** (to Quraysh): O people of Quraysh! I have granted my protection to Muhammad! Let no one of you harm him!
-
-> And the Prophet ﷺ entered Mecca... under the protection of a polytheist!
-
----
-
-### 💬 The Prophet's ﷺ Loyalty to Al-Mut'im
-
-> After the Battle of Badr... there were among the prisoners some sons of Quraysh...
->
-> The Prophet ﷺ said:
->
-> **"If Al-Mut'im ibn 'Adi were alive and had spoken to me about these wretches, I would have left them for him!"**
->
-> — **[Sahih al-Bukhari]**
-
----
-
-## 📊 Comparison: Reactions to the Call
-
-| Situation | Quraysh | Thaqif |
-|-----------|---------|--------|
-| **First Reaction** | Mockery | Mockery |
-| **Second Reaction** | Torture | Stoning |
-| **Third Reaction** | Boycott | Expulsion |
-| **Fourth Reaction** | Attempted murder | ... |
-
----
-
-## 💡 Lessons from the Journey to Ta'if
-
-### 🎯 For the Contemporary Caller
-
-| Lesson | Application |
-|--------|-------------|
-| **The Call does not stop** | Continue despite rejection |
-| **Alternatives** | If one door closes, look for another |
-| **Patience with harm** | Wounds do not stop the march |
-| **Turning to Allah** | Complain to Allah alone |
-| **Not seeking revenge** | Mercy is better than punishment |
-| **Hope** | Perhaps Allah will bring forth believers from their offspring |
-
----
-
-### 📊 Results of the Journey to Ta'if
-
-| Short Term | Long Term |
-|------------|-----------|
-| Apparent failure | Great success |
-| Pain and stoning | Thaqif converted years later! |
-| No supporter | 'Addas believed |
-| Broken return | Al-Isra wal-Mi'raj as compensation! |
-
-> A year after the conquest of Mecca...
->
-> A delegation from Thaqif came as Muslims!
->
-> The Prophet's ﷺ supplication was fulfilled!
-
----
-
-## ❓ Questions for Reflection and Review
-
-1. Why did the Prophet ﷺ choose Ta'if after Mecca?
-2. How many days did he spend in Ta'if? Who accompanied him?
-3. What did the three chiefs of Thaqif say to the Prophet ﷺ?
-4. Describe the stoning scene. How did Zayd act?
-5. Write the supplication of Ta'if in full. What is its most important phrase?
-6. What did the Angel of the Mountains offer? What did the Prophet ﷺ answer?
-7. Who is 'Addas? What happened with him?
-8. Who granted the Prophet ﷺ protection for his return to Mecca?
-
----
-
-## 📝 Lesson Summary
-
-| Event | Impact |
-|-------|--------|
-| **Going to Ta'if** | Search for alternative support |
-| **Rejection by the Chiefs of Thaqif** | Response with mockery and humiliation |
-| **The Stoning** | The most difficult day of his life ﷺ |
-| **The Supplication of Ta'if** | Model of turning to Allah |
-| **The Refusal of Revenge** | Mercy triumphs over pain |
-| **The Conversion of 'Addas** | A small fruit in the midst of trial |
-| **Al-Mut'im's Protection** | Return to Mecca under protection of a polytheist |
-
----
-
-### ✨ After Ta'if
-
-> After this painful day...
->
-> Came **the Great Consolation**:
->
-> **Al-Isra wal-Mi'raj!**
->
-> A journey to the heavens... to Sidrat al-Muntaha...
->
-> Where no human being had gone before!
-
-> **﴿ Indeed, with hardship comes ease. ﴾**
->
-> — **[Ash-Sharh: 6]**
-
-`;
+**والله أعلم**
+`

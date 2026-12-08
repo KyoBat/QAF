@@ -13,9 +13,9 @@ export const lesson011: Lesson = {
   order: 11,
   duration: '30 min',
   title: {
-    ar: 'الرحلة إلى الطائف',
-    fr: 'Le Voyage à Ta\'if',
-    en: 'The Journey to Ta\'if',
+    ar: 'الطائف: أشد يوم',
+    fr: "Ta'if : le Jour le Plus Dur",
+    en: "Ta'if: the Hardest Day",
   },
   content: {
     ar: contentAr,

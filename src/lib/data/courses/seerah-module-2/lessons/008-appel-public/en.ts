@@ -1,468 +1,205 @@
 /**
- * Seerah - Lesson 008: The Public Call
- * English content
+ * Lesson 008 — The Public Call
+ * Module 2: The Revelation in Mecca
+ * English version: authentic opening scene, numbered reports from the authentic collections
  */
 
-export const content = `# 📢 The Public Call — The Proclamation at Mount Safa
+export const content = `# 📢 The Public Call: "I Am a Warner to You"
 
-> **﴿ And warn your closest kindred. And lower your wing [show kindness] to those who follow you among the believers. ﴾**
+> A verse has just come down: ﴿ And warn, [O Muhammad], your closest kindred ﴾. The Prophet ﷺ climbs the hill of aṣ-Ṣafā and begins calling the clans of Quraysh, one by one: *"O Banū Fihr! O Banū 'Adī!"* People gather; whoever cannot come out sends someone to see what is happening. Abū Lahab arrives, and Quraysh with him. (al-Bukhārī 4770)
+
+> **« أَرَأَيْتَكُمْ لَوْ أَخْبَرْتُكُمْ أَنَّ خَيْلاً بِالْوَادِي تُرِيدُ أَنْ تُغِيرَ عَلَيْكُمْ، أَكُنْتُمْ مُصَدِّقِيَّ . قَالُوا نَعَمْ، مَا جَرَّبْنَا عَلَيْكَ إِلاَّ صِدْقًا. قَالَ فَإِنِّي نَذِيرٌ لَكُمْ بَيْنَ يَدَىْ عَذَابٍ شَدِيدٍ . فَقَالَ أَبُو لَهَبٍ تَبًّا لَكَ سَائِرَ الْيَوْمِ، أَلِهَذَا جَمَعْتَنَا فَنَزَلَتْ تَبَّتْ يَدَا أَبِي لَهَبٍ وَتَبَّ * مَا أَغْنَى عَنْهُ مَالُهُ وَمَا كَسَبَ »**
 >
-> — **[Ash-Shu'ara: 214-215]**
+> *"'Tell me: if I informed you that horsemen in the valley are about to attack you, would you believe me?' They said: 'Yes, we have never known anything from you but the truth.' He said: 'Then I am a warner to you, ahead of a severe punishment.' Abū Lahab said: 'May you perish for the rest of this day! Is this why you gathered us?' Then was revealed: ﴿ May the hands of Abu Lahab be ruined, and ruined is he. His wealth will not avail him or that which he gained ﴾."*
+>
+> — **[Al-Bukhari (4770)]**
 
----
-
-## 📖 Introduction
-
-### The End of the Secret Phase
-
-After **three years** of secret preaching...
-
-The number of Muslims reached about **forty** men and women...
-
-Praying in secret... Studying the Quran in the house of Al-Arqam...
-
-Then **the divine command** that would change the course of history descended!
-
-**The time for proclamation had come!**
+Until then, the message had passed from mouth to ear among a few believers. That day, it was proclaimed from the top of a hill, before the whole tribe. This lesson follows that call, and what it stirred up.
 
 ---
 
-## 🍽️ The Banquet of Banu Hashim — Starting with the Nearest
+## ⛰️ "We Have Never Known Anything from You but the Truth"
 
-### 📅 The Context
+It all starts with a command:
 
-| Information | Details |
-|-------------|---------|
-| **The command** | ﴿And warn your closest kindred﴾ |
-| **The wisdom** | Start with family before strangers |
-| **The guests** | Banu 'Abd al-Muttalib (about 40 men) |
-| **The executor** | Ali ibn Abi Talib رضي الله عنه |
+> **﴿ وَأَنْذِرْ عَشِيرَتَكَ الْأَقْرَبِينَ ﴾**
+>
+> *"And warn, [O Muhammad], your closest kindred."*
+>
+> — **[Ash-Shu'ara' : 214]**
 
----
-
-### 📜 First Scene — The First Banquet
-
-> **The place**: The house of Abu Talib...
->
-> The food is little... but it suffices for all!
->
-> The men sat down to eat...
->
-> They were all satisfied from an amount that normally would have sufficed only for a few!
->
-> The people looked at each other **amazed**...
->
-> But before Muhammad ﷺ could speak...
->
-> **Abu Lahab stood up** and said:
->
-> **"Your companion has bewitched you!"**
->
-> The gathering dispersed before they could hear the Prophet's ﷺ words!
+Before announcing anything, the Prophet ﷺ asks a question: would you believe me if I told you of an army? And Quraysh answers with one voice: *"We have never known anything from you but the truth"* (al-Bukhārī 4770). Those who are about to call him a liar have just testified to his truthfulness. The message itself is then very short: a punishment is coming, and I am warning you.
 
 ---
 
-### 📜 Second Scene — The Second Banquet
+## 👨‍👩‍👧 "Buy Your Souls"
 
-> The Messenger of Allah ﷺ did not despair...
->
-> He ordered Ali to prepare the food again...
->
-> The Banu Hashim gathered once more...
->
-> The Prophet ﷺ rose to address them:
+When this verse came down, reports Abū Hurayra, he also addressed each one by name:
 
-> **"O Banu 'Abd al-Muttalib!"**
+> **« يَا مَعْشَرَ قُرَيْشٍ ـ أَوْ كَلِمَةً نَحْوَهَا ـ اشْتَرُوا أَنْفُسَكُمْ، لاَ أُغْنِي عَنْكُمْ مِنَ اللَّهِ شَيْئًا، يَا بَنِي عَبْدِ مَنَافٍ لاَ أُغْنِي عَنْكُمْ مِنَ اللَّهِ شَيْئًا، يَا عَبَّاسُ بْنَ عَبْدِ الْمُطَّلِبِ لاَ أُغْنِي عَنْكَ مِنَ اللَّهِ شَيْئًا، وَيَا صَفِيَّةُ عَمَّةَ رَسُولِ اللَّهِ لاَ أُغْنِي عَنْكِ مِنَ اللَّهِ شَيْئًا، وَيَا فَاطِمَةُ بِنْتَ مُحَمَّدٍ سَلِينِي مَا شِئْتِ مِنْ مَالِي لاَ أُغْنِي عَنْكِ مِنَ اللَّهِ شَيْئًا »**
 >
-> **"By Allah, I know of no young man among the Arabs who has brought to his people anything better than what I have brought to you"**
+> *"'People of Quraysh (or a similar word), buy your souls! I will be of no use to you before Allah. Banū 'Abd Manāf, I will be of no use to you before Allah. 'Abbās ibn 'Abd al-Muṭṭalib, I will be of no use to you before Allah. Ṣafiyya, aunt of the Messenger of Allah, I will be of no use to you before Allah. Fāṭima, daughter of Muhammad, ask me whatever you want of my wealth: I will be of no use to you before Allah.'"*
 >
-> **"I have brought you the good of this world and the Hereafter"**
->
-> **"Allah the Most High has commanded me to call you to Him"**
->
-> **"So which of you will support me in this matter, on the condition of being my brother, my successor, and my representative among you?"**
+> — **[Al-Bukhari (2753)]**
 
-> **Everyone remained silent**...
->
-> No one spoke...
->
-> Then **Ali ibn Abi Talib** stood up — the youngest among them! — and said:
->
-> **"I, O Messenger of Allah! I will be your minister in this!"**
-
-> The Prophet ﷺ placed his hand on Ali's neck and said:
->
-> **"This is my brother, my successor, and my representative among you. Listen to him and obey him!"**
->
-> The people rose laughing, mocking Abu Talib:
->
-> *"He has ordered you to listen to your son and obey him!"*
+His uncle, his aunt, his own daughter: he names them one by one. Blood ties save no one; each must "buy his soul" through his faith and his deeds.
 
 ---
 
-## ⛰️ The Call at Mount Safa — The Decisive Day
+## 🔥 The Sura of Abū Lahab
 
-### 📍 The Place and Time
+To Abū Lahab's insult, it is not a man who replies, it is Allah, with a whole sura:
 
-| Information | Details |
-|-------------|---------|
-| **The place** | Mount Safa — in the heart of Mecca |
-| **The view** | Directly overlooks the Kaaba |
-| **The call** | "Yā Ṣabāḥāh!" — the cry of warning of danger |
-| **The attendance** | All the clans of Quraysh |
-
----
-
-### 📜 The Scene — The Ascent and the Call
-
-> A bright morning...
+> **﴿ تَبَّتْ يَدَا أَبِي لَهَبٍ وَتَبَّ مَا أَغْنَىٰ عَنْهُ مَالُهُ وَمَا كَسَبَ سَيَصْلَىٰ نَارًا ذَاتَ لَهَبٍ وَامْرَأَتُهُ حَمَّالَةَ الْحَطَبِ فِي جِيدِهَا حَبْلٌ مِنْ مَسَدٍ ﴾**
 >
-> Muhammad ﷺ climbed onto the rock of Safa...
+> *"May the hands of Abu Lahab be ruined, and ruined is he. His wealth will not avail him or that which he gained. He will [enter to] burn in a Fire of [blazing] flame And his wife [as well] - the carrier of firewood. Around her neck is a rope of [twisted] fiber."*
 >
-> His voice echoing through the valleys of Mecca:
->
-> **"Yā Ṣabāḥāh! Yā Ṣabāḥāh!"**
->
-> This was the Arabs' cry when they wanted to warn their people of imminent danger!
->
-> People rushed from everywhere...
->
-> Those who couldn't come sent someone to see what was happening...
->
-> **The clans of Quraysh** gathered around Safa:
->
-> Banu Hashim... Banu 'Abd Manaf... Banu Zuhra... Banu Taym... Banu Makhzum... Banu Asad...
+> — **[Al-Masad : 1-5]**
 
 ---
 
-### 💬 The Historic Speech
+## 🕋 The Day Everyone Prostrated
 
-> **"O people of Quraysh!"**
+Another day, in Mecca, the Prophet ﷺ recited the sura an-Najm before everyone. 'Abd Allāh ibn Mas'ūd was there:
+
+> **« قَرَأَ النَّبِيُّ ﷺ النَّجْمَ بِمَكَّةَ فَسَجَدَ فِيهَا، وَسَجَدَ مَنْ مَعَهُ، غَيْرَ شَيْخٍ أَخَذَ كَفًّا مِنْ حَصًى أَوْ تُرَابٍ فَرَفَعَهُ إِلَى جَبْهَتِهِ وَقَالَ يَكْفِينِي هَذَا. فَرَأَيْتُهُ بَعْدَ ذَلِكَ قُتِلَ كَافِرًا »**
 >
-> Heads turned... Silence fell...
+> *"The Prophet ﷺ recited an-Najm in Mecca and prostrated at its end, and everyone with him prostrated, except an old man who took a handful of pebbles or earth, raised it to his forehead and said: 'This is enough for me.' I later saw him killed as a disbeliever."*
 >
-> **"If I told you that there is an army of horsemen in the valley ready to attack you, would you believe me?"**
->
-> They answered with one voice:
->
-> *"Yes! We have never known you to lie. You are the Truthful One, the Trustworthy!"*
->
-> The Prophet ﷺ took a breath and said:
->
-> **"Then I am a warner to you before a severe punishment!"**
+> — **[Al-Bukhari (1067)]**
+
+Ibn 'Abbās adds that there prostrated with him *"the Muslims, the polytheists, the jinn and mankind"* (al-Bukhārī 1071). Even those who rejected the message bowed before the Quran recited.
 
 ---
 
-### 📢 The Call to the Tribes
+## 🗣️ "A Magician and a Liar"
 
-> **"O Banu Ka'b ibn Lu'ayy! Save yourselves from the Fire!"**
+What did they say about him? The Quran has kept their words:
+
+> **﴿ وَعَجِبُوا أَنْ جَاءَهُمْ مُنْذِرٌ مِنْهُمْ ۖ وَقَالَ الْكَافِرُونَ هَٰذَا سَاحِرٌ كَذَّابٌ أَجَعَلَ الْآلِهَةَ إِلَٰهًا وَاحِدًا ۖ إِنَّ هَٰذَا لَشَيْءٌ عُجَابٌ ﴾**
 >
-> **"O Banu Murra ibn Ka'b! Save yourselves from the Fire!"**
+> *"And they wonder that there has come to them a warner from among themselves. And the disbelievers say, “This is a magician and a liar. Has he made the gods [only] one God? Indeed, this is a curious thing.”"*
 >
-> **"O Banu 'Abd Shams! Save yourselves from the Fire!"**
+> — **[Sad : 4-5]**
+
+And so that no one would listen:
+
+> **﴿ وَقَالَ الَّذِينَ كَفَرُوا لَا تَسْمَعُوا لِهَٰذَا الْقُرْآنِ وَالْغَوْا فِيهِ لَعَلَّكُمْ تَغْلِبُونَ ﴾**
 >
-> **"O Banu 'Abd Manaf! Save yourselves from the Fire!"**
+> *"And those who disbelieve say, “Do not listen to this Qur'an and speak noisily during [the recitation of] it that perhaps you will overcome.”"*
 >
-> **"O Banu Hashim! Save yourselves from the Fire!"**
+> — **[Fussilat : 26]**
+
+They watched for every opportunity. One day, Gabriel was slow to come. Jundub ibn 'Abd Allāh relates:
+
+> **« احْتَبَسَ جِبْرِيلُ ﷺ عَلَى النَّبِيِّ ﷺ فَقَالَتِ امْرَأَةٌ مِنْ قُرَيْشٍ أَبْطَأَ عَلَيْهِ شَيْطَانُهُ. فَنَزَلَتْ وَالضُّحَى * وَاللَّيْلِ إِذَا سَجَى * مَا وَدَّعَكَ رَبُّكَ وَمَا قَلَى »**
 >
-> **"O Banu 'Abd al-Muttalib! Save yourselves from the Fire!"**
+> *"Gabriel was slow to come to the Prophet ﷺ. A woman of Quraysh then said: 'His devil is slow to come to him.' Then was revealed: ﴿ By the morning brightness And [by] the night when it covers with darkness, Your Lord has not taken leave of you, [O Muhammad], nor has He detested [you] ﴾."*
 >
-> **"O Fatima daughter of Muhammad! Save yourself from the Fire!"**
+> — **[Al-Bukhari (1125)]**
+
+> **﴿ وَالضُّحَىٰ وَاللَّيْلِ إِذَا سَجَىٰ مَا وَدَّعَكَ رَبُّكَ وَمَا قَلَىٰ ﴾**
 >
-> **"For I cannot avail you anything before Allah!"**
+> *"By the morning brightness And [by] the night when it covers with darkness, Your Lord has not taken leave of you, [O Muhammad], nor has He detested [you]."*
 >
-> Everyone remained silent... **shocked**...
+> — **[Ad-Duha : 1-3]**
 
 ---
 
-## 🔥 Abu Lahab's Response — Eternal Damnation
+## 🔍 Why Did They Refuse?
 
-### 📜 The Scene
+They had acknowledged his truthfulness. So why? The Quran reports their own reasons. The first is the habit of the fathers:
 
-> Amid the solemn silence...
+> **﴿ بَلْ قَالُوا إِنَّا وَجَدْنَا آبَاءَنَا عَلَىٰ أُمَّةٍ وَإِنَّا عَلَىٰ آثَارِهِمْ مُهْتَدُونَ ﴾**
 >
-> **Abu Lahab** stepped forward — the Prophet's ﷺ uncle —
+> *"Rather, they say, “Indeed, we found our fathers upon a religion, and we are in their footsteps [rightly] guided.”"*
 >
-> His face filled with anger...
+> — **[Az-Zukhruf : 22]**
+
+The second is rank: the message should have come from a notable.
+
+> **﴿ وَقَالُوا لَوْلَا نُزِّلَ هَٰذَا الْقُرْآنُ عَلَىٰ رَجُلٍ مِنَ الْقَرْيَتَيْنِ عَظِيمٍ ﴾**
 >
-> He shouted:
+> *"And they said, “Why was this Qur'an not sent down upon a great man from [one of] the two cities?”"*
 >
-> **"May you perish for the rest of the day! Is this what you gathered us for?!"**
+> — **[Az-Zukhruf : 31]**
+
+The third is fear of losing their security:
+
+> **﴿ وَقَالُوا إِنْ نَتَّبِعِ الْهُدَىٰ مَعَكَ نُتَخَطَّفْ مِنْ أَرْضِنَا ﴾**
 >
-> He picked up a stone intending to throw it at his nephew!
+> *"And they say, “If we were to follow the guidance with you, we would be swept from our land.”"*
 >
-> The gathering dispersed... everyone went home...
+> — **[Al-Qasas : 57]**
+
+And the rest of the verse answers them at once: was it not Allah who gave them a safe sanctuary?
 
 ---
 
-### 📜 The Divine Response — Surah Al-Masad
+## 🛡️ Abū Jahl and the Trench of Fire
 
-> The response came down from heaven, swift and decisive:
+Hostility went as far as threats. Abū Hurayra relates:
 
-> **﴿ May the hands of Abu Lahab perish, and may he perish. His wealth and what he has earned will not avail him. He will burn in a Fire of blazing flames. And his wife, the carrier of firewood. Around her neck is a rope of palm fiber. ﴾**
+> **« قَالَ أَبُو جَهْلٍ هَلْ يُعَفِّرُ مُحَمَّدٌ وَجْهَهُ بَيْنَ أَظْهُرِكُمْ قَالَ فَقِيلَ نَعَمْ . فَقَالَ وَاللاَّتِ وَالْعُزَّى لَئِنْ رَأَيْتُهُ يَفْعَلُ ذَلِكَ لأَطَأَنَّ عَلَى رَقَبَتِهِ أَوْ لأُعَفِّرَنَّ وَجْهَهُ فِي التُّرَابِ - قَالَ - فَأَتَى رَسُولَ اللَّهِ ﷺ وَهُوَ يُصَلِّي زَعَمَ لِيَطَأَ عَلَى رَقَبَتِهِ - قَالَ - فَمَا فَجِئَهُمْ مِنْهُ إِلاَّ وَهُوَ يَنْكِصُ عَلَى عَقِبَيْهِ وَيَتَّقِي بِيَدَيْهِ - قَالَ - فَقِيلَ لَهُ مَا لَكَ فَقَالَ إِنَّ بَيْنِي وَبَيْنَهُ لَخَنْدَقًا مِنْ نَارٍ وَهَوْلاً وَأَجْنِحَةً . فَقَالَ رَسُولُ اللَّهِ ﷺ لَوْ دَنَا مِنِّي لاَخْتَطَفَتْهُ الْمَلاَئِكَةُ عُضْوًا عُضْوًا »**
 >
-> — **[Surah Al-Masad]**
+> *"Abū Jahl said: 'Does Muhammad cover his face with dust in your midst?' He was told: 'Yes.' He said: 'By al-Lāt and al-'Uzzā, if I see him doing that, I will trample on his neck, or rub his face in the dust!' He came to the Messenger of Allah ﷺ while he was praying, intending to trample on his neck. But suddenly they saw him stepping back on his heels and shielding himself with his hands. He was asked: 'What is wrong with you?' He said: 'Between him and me there is a trench of fire, terror, and wings.' The Messenger of Allah ﷺ said: 'Had he come near me, the angels would have snatched him away limb by limb.'"*
+>
+> — **[Muslim (2797)]**
+
+To "cover one's face with dust" is to prostrate. Abū Jahl wanted to stop him from praying; it was he who stepped back.
 
 ---
 
-### 💡 Remarkable Reflection
+## 🤲 No Compromise, No Retreat
 
-| Observation | Significance |
-|-------------|--------------|
-| **Open challenge** | If Abu Lahab had accepted Islam — even hypocritically — he would have invalidated the Quran! |
-| **The result** | He died in disbelief, confirming the divine promise |
-| **The miracle** | This is one of the prophetic miracles of the Quran |
+Unable to silence him, they would have liked an arrangement. The Quran says:
+
+> **﴿ فَلَا تُطِعِ الْمُكَذِّبِينَ وَدُّوا لَوْ تُدْهِنُ فَيُدْهِنُونَ ﴾**
+>
+> *"Then do not obey the deniers. They wish that you would soften [in your position], so they would soften [toward you]."*
+>
+> — **[Al-Qalam : 8-9]**
+
+And the sura al-Kāfirūn draws the line, calmly and for good:
+
+> **﴿ قُلْ يَا أَيُّهَا الْكَافِرُونَ لَا أَعْبُدُ مَا تَعْبُدُونَ وَلَا أَنْتُمْ عَابِدُونَ مَا أَعْبُدُ وَلَا أَنَا عَابِدٌ مَا عَبَدْتُمْ وَلَا أَنْتُمْ عَابِدُونَ مَا أَعْبُدُ لَكُمْ دِينُكُمْ وَلِيَ دِينِ ﴾**
+>
+> *"Say, “O disbelievers, I do not worship what you worship. Nor are you worshippers of what I worship. Nor will I be a worshipper of what you worship. Nor will you be worshippers of what I worship. For you is your religion, and for me is my religion.”"*
+>
+> — **[Al-Kafirun : 1-6]**
 
 ---
 
-## ⚔️ Quraysh's Strategies — Total Confrontation
+## 📚 What the Public Call Teaches Us
 
-### 1️⃣ Defamation and Mockery
-
-| Accusation | Quranic Response |
-|------------|------------------|
-| **Magician** | ﴿The disbelievers said, "This is a lying magician"﴾ |
-| **Madman** | ﴿Your companion is not possessed﴾ |
-| **Poet** | ﴿It is not the word of a poet﴾ |
-| **Soothsayer** | ﴿Nor the word of a soothsayer﴾ |
-| **Ancient legends** | ﴿They said, "Tales of the ancients which he has written down"﴾ |
-| **A human teaches him** | ﴿The tongue of the one they refer to is foreign﴾ |
-
----
-
-### 2️⃣ Pressure on Abu Talib
-
-> The leaders of Quraysh went to **Abu Talib** repeatedly...
+| Lesson | The text |
+|-------|----------|
+| 🤝 **Trust first** | *"We have never known anything from you but the truth"* (al-Bukhārī 4770) |
+| 🏠 **Begin with your own** | ﴿ And warn, [O Muhammad], your closest kindred ﴾ [Ash-Shu'ara' : 214] |
+| ⚖️ **Each answers for himself** | *"Fāṭima, daughter of Muhammad… I will be of no use to you before Allah"* (al-Bukhārī 2753) |
+| 🕊️ **Let Allah answer** | To Abū Lahab's insult, Allah answers with a sura [Al-Masad : 1-5] |
+| 🙏 **Praying despite threats** | Abū Jahl threatens, and it is he who steps back (Muslim 2797) |
+| 🧭 **Not following out of habit** | ﴿ Indeed, we found our fathers upon a religion ﴾ [Az-Zukhruf : 22] |
+| 🧱 **A clear line** | ﴿ For you is your religion, and for me is my religion ﴾ [Al-Kafirun : 6] |
 
 ---
 
-#### 📜 The First Delegation
+## 💭 Reflection
 
-> **Quraysh**: O Abu Talib! Your nephew has insulted our gods, criticized our religion, called our ancestors fools, and led our fathers astray.
->
-> Either you make him stop, or you let us deal with him!
->
-> **Abu Talib**: He responded with gentle words... and they left.
+Before speaking of Allah, the Prophet ﷺ could rely on one thing: a truthfulness that no one, that day, disputed. And you, what does the trust your family places in you rest on, and how can you make it grow?
 
 ---
 
-#### 📜 The Second Delegation — The Threat
+## 📚 Sources and References
 
-> They returned with a firmer delegation:
->
-> **Quraysh**: O Abu Talib! You have age, honor, and rank among us.
->
-> We asked you to make your nephew stop but you haven't!
->
-> **By Allah, we will not tolerate this anymore until you make him stop, or we will fight both you and him until one of the two sides perishes!**
+| Work | Author |
+|------|--------|
+| **Sahih Al-Bukhari** — no. 1067, 1071, 1125, 2753 and 4770 | Imam Al-Bukhari |
+| **Sahih Muslim** — no. 2797 | Imam Muslim |
 
----
-
-#### 📜 The Scene of Confrontation — The Sun and the Moon
-
-> The matter became heavy for Abu Talib...
->
-> He sent for Muhammad ﷺ and said:
->
-> *"O son of my brother! Your people have come to me and said such and such..."*
->
-> *"Spare me and spare yourself, and do not burden me with what I cannot bear!"*
->
-> The Prophet ﷺ thought his uncle had abandoned him...
->
-> So he spoke these **immortal** words:
-
-> **"O my uncle! By Allah, if they put the sun in my right hand and the moon in my left hand to make me abandon this matter until Allah makes it prevail or I perish in its defense, I would not abandon it!"**
-
-> Then he **wept** ﷺ and rose to leave...
->
-> Abu Talib called out to him:
->
-> *"Come back, son of my brother!"*
->
-> When he returned, he said:
->
-> **"Go, son of my brother, and say whatever you wish. By Allah, I will never hand you over to anything!"**
+> 💡 **Where do these words come from?** Every account in this lesson comes from the Quran or from the *Ṣaḥīḥ* of al-Bukhārī and Muslim, with its number. The books of Sīra tell of banquets, negotiations and offers from Quraysh that the authentic collections do not report: we have not included them. To go further, study the Sīra with a teacher: draw close to the scholars and trusted teachers of your town, and put your questions to them. ﴿ So ask the people of the message if you do not know ﴾ [An-Nahl : 43]
 
 ---
 
-### 3️⃣ Negotiation and Temptation
-
-> When pressure failed... Quraysh resorted to **temptation**:
-
----
-
-#### 📜 The Scene of 'Utba ibn Rabi'a
-
-> **The place**: Near the Kaaba...
->
-> 'Utba ibn Rabi'a — one of the wise men of Quraysh — sits before the Prophet ﷺ:
-
-> **'Utba**: O son of my brother! You are one of us, of the best lineage and highest rank.
->
-> But you have brought to your people a grave matter that has divided their community...
->
-> Listen to me, I will offer you things:
->
-> - **If you want wealth** — we will gather for you from our wealth until you are the richest among us
-> - **If you want honor** — we will make you our chief and decide nothing without you
-> - **If you want kingship** — we will make you king over us
-> - **If what comes to you is a spirit of jinn** — we will seek a physician for you and spend our wealth to cure you
-
-> The Prophet ﷺ remained silent until 'Utba finished, then he said:
->
-> **"Have you finished, Abu al-Walid?"**
->
-> He said: Yes.
->
-> **"Then listen to me."**
-
-> Then he recited:
->
-> **﴿ Ha Mim. A revelation from the Most Gracious, the Most Merciful. A Book whose verses have been detailed, an Arabic Quran for people who know... ﴾**
->
-> — **[Fussilat: 1-3]**
-
-> He continued reciting until he reached the verse of prostration, then he prostrated ﷺ.
->
-> 'Utba stood **amazed**...
->
-> Having placed his hands behind his back leaning on them...
->
-> Listening with his whole being!
-
----
-
-#### 💬 'Utba's Testimony
-
-> 'Utba returned to Quraysh with a changed expression...
->
-> **Quraysh**: What happened, Abu al-Walid?
->
-> **'Utba**: By Allah, I have heard words the like of which I have never heard!
->
-> By Allah, it is not poetry, nor magic, nor soothsaying!
->
-> **O people of Quraysh, obey me and consider this my affair. Leave this man alone!**
->
-> **By Allah, these words that I have heard will have great consequence!**
->
-> **Quraysh** (mockingly): He has bewitched you with his tongue, Abu al-Walid!
-
----
-
-### 📊 Table of Quraysh's Offers and the Prophet's ﷺ Refusal
-
-| The Offer | The Prophetic Response |
-|-----------|------------------------|
-| **Wealth** — We will make you the richest | "I did not come seeking your wealth" |
-| **Kingship** — We will make you king | "Nor honor among you nor kingship over you" |
-| **Treatment** — We will cure you of the jinn | "Allah has sent me as a messenger" |
-| **Exchange** — We worship your god one day, you worship ours one day | ﴿Say: "O disbelievers! I do not worship what you worship"﴾ |
-
----
-
-## 🔍 Why Did Quraysh Oppose?
-
-### 🔴 Religious Reasons
-
-| Reason | Quranic Evidence |
-|--------|------------------|
-| **Attachment to ancestors** | ﴿We found our fathers following a religion﴾ |
-| **Fear of the idols' wrath** | They believed the statues protected them |
-| **Denial of resurrection** | ﴿When we are dead and turned to dust, that is a remote return﴾ |
-
----
-
-### 🟠 Economic Reasons
-
-| Reason | Explanation |
-|--------|-------------|
-| **Pilgrimage and trade** | Idols attract pilgrims = wealth |
-| **Mecca's status** | Monotheism threatens their commercial supremacy |
-| **Financial interests** | Idol worship is a lucrative business |
-
----
-
-### 🟡 Social Reasons
-
-| Reason | Evidence |
-|--------|----------|
-| **Pride and jealousy** | ﴿Why was this Quran not revealed to a great man of the two cities?﴾ |
-| **Equality** | Islam puts the slave on the same level as the master |
-| **Power** | The leaders fear losing their influence |
-
----
-
-### 🔵 Tribal Reasons
-
-| Reason | Explanation |
-|--------|-------------|
-| **Rivalry between clans** | Why the choice of Banu Hashim? |
-| **Fear of hegemony** | Prophethood + Siqaya = total domination |
-
----
-
-## 💎 Pearls of Steadfastness
-
-### 📜 The Hadith
-
-> The Messenger of Allah ﷺ said to his uncle Abu Talib:
->
-> **"By Allah, if they put the sun in my right hand and the moon in my left hand to make me abandon this matter until Allah makes it prevail or I perish in its defense, I would not abandon it!"**
->
-> — **[Sira of Ibn Hisham]**
-
----
-
-### 💡 The Lesson
-
-> These words summarize the Prophet's ﷺ position on any compromise:
->
-> The matter was not negotiable!
->
-> Neither the sun nor the moon...
->
-> Neither wealth nor kingship...
->
-> Neither threats nor temptations...
->
-> **Could turn him away from his mission!**
-
----
-
-## 📝 Lesson Summary
-
-### 🎯 Main Events
-
-| Event | Details |
-|-------|---------|
-| **The command to proclaim** | Revelation of ﴿And warn your closest kindred﴾ |
-| **The Banu Hashim banquet** | Two invitations, Ali first supporter |
-| **The Safa call** | "Yā Ṣabāḥāh!" — The general warning |
-| **Abu Lahab's response** | "May you perish!" and revelation of Surah Al-Masad |
-| **Quraysh's attempts** | Defamation, pressure, temptation, boycott |
-| **The Prophet's ﷺ steadfastness** | "If they put the sun in my right hand..." |
-
----
-
-### ✅ Lessons Learned
-
-| Lesson | Application |
-|--------|-------------|
-| **Proclaiming the truth** | Is a duty regardless of the consequences |
-| **The message is not for sale** | At any price |
-| **Trial is a constant** | On the path of truth |
-| **Steadfastness** | Is the key to victory |
-
----
-
-## ❓ Questions for Reflection and Review
-
-1. Why did Allah command the Prophet ﷺ to start with his closest relatives?
-2. What was Abu Lahab's reaction? And what was the divine response?
-3. What offers did Quraysh make to the Prophet ﷺ?
-4. Explain the meaning of the Prophet's ﷺ words: "If they put the sun in my right hand..."
-5. Why did Quraysh reject Islam despite acknowledging the Prophet's ﷺ truthfulness?
-
-`;
+**والله أعلم**
+`

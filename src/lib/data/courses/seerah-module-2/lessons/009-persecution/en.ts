@@ -1,537 +1,197 @@
 /**
- * Seerah - Lesson 009: The Persecution of the Muslims
- * English content
+ * Lesson 009 — Persecution and the Emigration to Abyssinia
+ * Module 2: The Revelation in Mecca
+ * English version: authentic opening scene, numbered reports from the authentic collections
  */
 
-export const content = `# ⛓️ The Persecution of the Muslims — Ahadun Ahad
+export const content = `# ⛓️ The Trial: Persecution and the Emigration to Abyssinia
 
-> **﴿ Do people think they will be left alone because they say: "We believe," and will not be tested? And We indeed tested those who were before them. And Allah will certainly make known those who are true, and will certainly make known those who are liars. ﴾**
+> In the shade of the Ka'ba, the Prophet ﷺ is lying with his head resting on his cloak. Some believers approach. Among them is Khabbāb ibn al-Aratt. They can no longer bear what they are suffering, and they come to say so. (al-Bukhārī 3612)
+
+> **« شَكَوْنَا إِلَى رَسُولِ اللَّهِ ﷺ وَهْوَ مُتَوَسِّدٌ بُرْدَةً لَهُ فِي ظِلِّ الْكَعْبَةِ، قُلْنَا لَهُ أَلاَ تَسْتَنْصِرُ لَنَا أَلاَ تَدْعُو اللَّهَ لَنَا قَالَ كَانَ الرَّجُلُ فِيمَنْ قَبْلَكُمْ يُحْفَرُ لَهُ فِي الأَرْضِ فَيُجْعَلُ فِيهِ، فَيُجَاءُ بِالْمِنْشَارِ، فَيُوضَعُ عَلَى رَأْسِهِ فَيُشَقُّ بِاثْنَتَيْنِ، وَمَا يَصُدُّهُ ذَلِكَ عَنْ دِينِهِ، وَيُمْشَطُ بِأَمْشَاطِ الْحَدِيدِ، مَا دُونَ لَحْمِهِ مِنْ عَظْمٍ أَوْ عَصَبٍ، وَمَا يَصُدُّهُ ذَلِكَ عَنْ دِينِهِ، وَاللَّهِ لَيُتِمَّنَّ هَذَا الأَمْرَ حَتَّى يَسِيرَ الرَّاكِبُ مِنْ صَنْعَاءَ إِلَى حَضْرَمَوْتَ، لاَ يَخَافُ إِلاَّ اللَّهَ أَوِ الذِّئْبَ عَلَى غَنَمِهِ، وَلَكِنَّكُمْ تَسْتَعْجِلُونَ »**
 >
-> — **[Al-'Ankabut: 2-3]**
+> *"We complained to the Messenger of Allah ﷺ while he was leaning on his cloak in the shade of the Ka'ba. We said to him: 'Will you not ask for victory for us? Will you not pray to Allah for us?' He said: 'Among those before you, a pit would be dug in the earth for a man and he would be placed in it; then a saw would be brought, placed on his head and he would be split in two, and that did not turn him away from his religion. His flesh would be torn from his bones and sinews with iron combs, and that did not turn him away from his religion. By Allah, this matter will be completed until a rider travels from Ṣan'ā' to Ḥaḍramawt fearing nothing but Allah, or the wolf for his sheep. But you are in a hurry.'"*
+>
+> — **[Al-Bukhari (3612)]**
 
----
-
-## 📖 Introduction
-
-### The Beginning of the Great Trial
-
-After the public proclamation on Mount Safa...
-
-Quraysh realized that this religion **would not stop** through mockery and threats...
-
-They moved to **a new phase**: physical torture!
-
-They targeted **the weak** among the Muslims:
-- Slaves and freedmen
-- The poor without clans
-- Women and children
-
-**Why the weak?** Because no one protects them... no tribe will avenge them!
+He does not promise them that the suffering will end tomorrow. He shows them those who held firm before them, and announces a peace that will come. This lesson tells of those years of trial, and of the door Allah opened beyond the sea.
 
 ---
 
-## ⛓️ Images of Torture — The Testimony of Blood
+## 🔥 "Aḥad, Aḥad"
 
-### 📊 List of the Tortured
+'Abd Allāh ibn Mas'ūd remembered the first who made their Islam known:
 
-| Name | Social Status | Torturer | Type of Torture |
-|------|---------------|----------|-----------------|
-| **Bilal ibn Rabah** | Abyssinian slave | Umayya ibn Khalaf | The burning rock |
-| **Sumayyah bint Khayyat** | Slave woman | Abu Jahl | Spear thrust |
-| **Yasir ibn 'Amir** | Ally | Abu Jahl | Torture to death |
-| **'Ammar ibn Yasir** | Their son | Abu Jahl | Drowning and burning |
-| **Khabbab ibn al-Aratt** | Blacksmith | His masters | Embers on his back |
-| **Suhayb ar-Rumi** | Merchant | Quraysh | Beating and starvation |
-| **Abu Fukayha** | Slave | Safwan ibn Umayya | Dragged with ropes |
-| **'Amir ibn Fuhayra** | Slave | His master | Severe beating |
-| **Umm 'Ubays** | Slave woman | Al-Aswad ibn 'Abd Yaghuth | Beating |
-| **Zinnira** | Slave woman | Abu Jahl | Beaten until blind |
+> **« كَانَ أَوَّلَ مَنْ أَظْهَرَ إِسْلاَمَهُ سَبْعَةٌ رَسُولُ اللَّهِ ـ ﷺ ـ وَأَبُو بَكْرٍ وَعَمَّارٌ وَأُمُّهُ سُمَيَّةُ وَصُهَيْبٌ وَبِلاَلٌ وَالْمِقْدَادُ فَأَمَّا رَسُولُ اللَّهِ ـ ﷺ ـ فَمَنَعَهُ اللَّهُ بِعَمِّهِ أَبِي طَالِبٍ وَأَمَّا أَبُو بَكْرٍ فَمَنَعَهُ اللَّهُ بِقَوْمِهِ وَأَمَّا سَائِرُهُمْ فَأَخَذَهُمُ الْمُشْرِكُونَ وَأَلْبَسُوهُمْ أَدْرَاعَ الْحَدِيدِ وَصَهَرُوهُمْ فِي الشَّمْسِ فَمَا مِنْهُمْ مِنْ أَحَدٍ إِلاَّ وَقَدْ وَاتَاهُمْ عَلَى مَا أَرَادُوا إِلاَّ بِلاَلاً فَإِنَّهُ قَدْ هَانَتْ عَلَيْهِ نَفْسُهُ فِي اللَّهِ وَهَانَ عَلَى قَوْمِهِ فَأَخَذُوهُ فَأَعْطَوْهُ الْوِلْدَانَ فَجَعَلُوا يَطُوفُونَ بِهِ فِي شِعَابِ مَكَّةَ وَهُوَ يَقُولُ أَحَدٌ أَحَدٌ »**
+>
+> *"The first to make their Islam known were seven: the Messenger of Allah ﷺ, Abū Bakr, 'Ammār, his mother Sumayya, Ṣuhayb, Bilāl and al-Miqdād. As for the Messenger of Allah ﷺ, Allah protected him through his uncle Abū Ṭālib; as for Abū Bakr, Allah protected him through his clan. As for the rest, the polytheists seized them, dressed them in coats of iron mail and left them to scorch in the sun. There was not one of them who did not end up giving them what they wanted, except Bilāl: his own life counted for nothing to him, for Allah, and he himself counted for nothing in the eyes of his clan. They took him and handed him over to the children, who began dragging him through the ravines of Mecca, while he kept saying: 'Aḥad, Aḥad!' (One, One!)"*
+>
+> — **[Ibn Majah (150), graded ḥasan by al-Albānī, al-Arna'ūṭ and Zubayr 'Alī Zay]**
+
+The Quran excuses the one who gives way in words under compulsion: ﴿ except for one who is forced [to renounce his religion] while his heart is secure in faith ﴾ [An-Nahl : 106]. And the one who held firm, Bilāl, had only one word to set against his tormentors: Allah is One.
 
 ---
 
-## 🔥 Bilal ibn Rabah — Ahadun Ahad
+## ⚒️ "Not Until Allah Makes You Die"
 
-### 📋 Identity Card
+Khabbāb was a blacksmith. He relates:
 
-| Information | Details |
-|-------------|---------|
-| **Name** | Bilal ibn Rabah al-Habashi |
-| **Origin** | Abyssinian (Ethiopian) |
-| **Profession** | Slave of Umayya ibn Khalaf |
-| **Title** | The Muezzin of the Prophet ﷺ |
-| **Death** | Damascus, 20 H |
+> **« كُنْتُ قَيْنًا فِي الْجَاهِلِيَّةِ، وَكَانَ لِي عَلَى الْعَاصِ بْنِ وَائِلٍ دَيْنٌ، فَأَتَيْتُهُ أَتَقَاضَاهُ قَالَ لاَ أُعْطِيكَ حَتَّى تَكْفُرَ بِمُحَمَّدٍ ﷺ. فَقُلْتُ لاَ أَكْفُرُ حَتَّى يُمِيتَكَ اللَّهُ، ثُمَّ تُبْعَثَ. قَالَ دَعْنِي حَتَّى أَمُوتَ وَأُبْعَثَ، فَسَأُوتَى مَالاً وَوَلَدًا فَأَقْضِيَكَ فَنَزَلَتْ أَفَرَأَيْتَ الَّذِي كَفَرَ بِآيَاتِنَا وَقَالَ لأُوتَيَنَّ مَالاً وَوَلَدًا * أَطَّلَعَ الْغَيْبَ أَمِ اتَّخَذَ عِنْدَ الرَّحْمَنِ عَهْدًا »**
+>
+> *"I was a blacksmith in the time of the Jāhiliyya, and al-'Āṣ ibn Wā'il owed me money. I went to claim what was due to me. He said: 'I will not pay you until you disbelieve in Muhammad ﷺ.' I said: 'I will not disbelieve in him until Allah makes you die and then you are raised again.' He said: 'Then leave me until I die and am raised: I will be given wealth and children, and I will repay you.' Then was revealed: ﴿ Then, have you seen he who disbelieved in Our verses and said, I will surely be given wealth and children [in the next life]? Has he looked into the unseen, or has he taken from the Most Merciful a promise? ﴾"*
+>
+> — **[Al-Bukhari (2091)]**
 
----
-
-### 📜 The Scene — The Burning Rock
-
-> **The time**: A scorching summer noon...
+> **﴿ أَفَرَأَيْتَ الَّذِي كَفَرَ بِآيَاتِنَا وَقَالَ لَأُوتَيَنَّ مَالًا وَوَلَدًا أَطَّلَعَ الْغَيْبَ أَمِ اتَّخَذَ عِنْدَ الرَّحْمَٰنِ عَهْدًا ﴾**
 >
-> **The place**: The desert of Mecca, the sand on fire...
+> *"Then, have you seen he who disbelieved in Our verses and said, “I will surely be given wealth and children [in the next life]?” Has he looked into the unseen, or has he taken from the Most Merciful a promise?"*
 >
-> Umayya ibn Khalaf drags Bilal to the desert...
->
-> He throws him on his back... naked under the burning sun...
->
-> Then he places on his chest **a huge rock** that two men could not carry!
-
-> **Umayya**: Deny Muhammad! Deny the Lord of Muhammad!
->
-> **Bilal** (in a voice broken by pain): **Ahad... Ahad...**
->
-> **Umayya** (furious): Say: Al-Lat and Al-'Uzza!
->
-> **Bilal**: **Ahad... Ahad...**
->
-> **Umayya**: I will not leave you until you die or apostatize!
->
-> **Bilal** (with astonishing firmness): **Ahad... Ahad...**
-
-> **Abu Bakr as-Siddiq** رضي الله عنه passes by...
->
-> He sees the scene... his heart breaks...
->
-> **Abu Bakr**: O Umayya! Do you not fear Allah regarding this poor man? Until when?
->
-> **Umayya**: You corrupted him! Save him if you can!
->
-> **Abu Bakr**: I will sell you a black slave stronger and more robust than him, and you sell me this one?
->
-> **Umayya**: Agreed!
->
-> Abu Bakr bought him for **seven ounces of gold** (or nine according to some)...
->
-> Then he **freed him for the sake of Allah**!
+> — **[Maryam : 77-78]**
 
 ---
 
-### 💬 The Testimony of the Prophet ﷺ
+## 🧕 Even Within Families
 
-> The Messenger of Allah ﷺ said:
->
-> **"The master of martyrs is Hamza, and a man who stood up to an unjust ruler, commanded and forbade him, and was killed."**
->
-> — **[Sahih al-Jami']**
+The trial sometimes came from those closest. Sa'īd ibn Zayd said, years later, in the mosque of Kufa:
 
-> And he ﷺ said about Bilal:
+> **« وَاللَّهِ لَقَدْ رَأَيْتُنِي وَإِنَّ عُمَرَ لَمُوثِقِي عَلَى الإِسْلاَمِ قَبْلَ أَنْ يُسْلِمَ عُمَرُ »**
 >
-> **"He is a man from the people of Paradise."**
+> *"By Allah, I can see myself: 'Umar kept me tied up because of Islam, before 'Umar himself embraced Islam."*
 >
-> — **[Reported by Ahmad]**
+> — **[Al-Bukhari (3862)]**
+
+In another version, he adds that 'Umar had tied up *"me and his sister"* (al-Bukhārī 3867). Yet the one who tied them up would become a strength for the believers: *"We have never ceased to be strong since 'Umar embraced Islam"*, said Ibn Mas'ūd (al-Bukhārī 3684). No one knows what the one who wrongs us today will become.
 
 ---
 
-## 🩸 The Family of Yasir — The First Martyrs of Islam
+## 🕋 The Prophet ﷺ Himself
 
-### 📋 Family Card
+He was not spared. 'Abd Allāh ibn Mas'ūd tells of a scene he never forgot:
 
-| Member | Information |
-|--------|-------------|
-| **Yasir ibn 'Amir** | The father, ally of Banu Makhzum, first martyr (male) |
-| **Sumayyah bint Khayyat** | The mother, **first female martyr of Islam** |
-| **'Ammar ibn Yasir** | The son, noble Companion, among the first |
+> **« أَنَّ النَّبِيَّ ﷺ كَانَ يُصَلِّي عِنْدَ الْبَيْتِ، وَأَبُو جَهْلٍ وَأَصْحَابٌ لَهُ جُلُوسٌ، إِذْ قَالَ بَعْضُهُمْ لِبَعْضٍ أَيُّكُمْ يَجِيءُ بِسَلَى جَزُورِ بَنِي فُلاَنٍ فَيَضَعُهُ عَلَى ظَهْرِ مُحَمَّدٍ إِذَا سَجَدَ فَانْبَعَثَ أَشْقَى الْقَوْمِ فَجَاءَ بِهِ، فَنَظَرَ حَتَّى إِذَا سَجَدَ النَّبِيُّ ﷺ وَضَعَهُ عَلَى ظَهْرِهِ بَيْنَ كَتِفَيْهِ وَأَنَا أَنْظُرُ، لاَ أُغَيِّرُ شَيْئًا، لَوْ كَانَ لِي مَنْعَةٌ. قَالَ فَجَعَلُوا يَضْحَكُونَ وَيُحِيلُ بَعْضُهُمْ عَلَى بَعْضٍ، وَرَسُولُ اللَّهِ ﷺ سَاجِدٌ لاَ يَرْفَعُ رَأْسَهُ، حَتَّى جَاءَتْهُ فَاطِمَةُ، فَطَرَحَتْ عَنْ ظَهْرِهِ، فَرَفَعَ رَأْسَهُ ثُمَّ قَالَ اللَّهُمَّ عَلَيْكَ بِقُرَيْشٍ »**
+>
+> *"The Prophet ﷺ was praying near the House, and Abū Jahl and his companions were sitting. One of them said to the others: 'Which of you will fetch the entrails of the she-camel of the Banū so-and-so, to put them on Muhammad's back when he prostrates?' The most wretched of them got up, brought them, waited, and when the Prophet ﷺ prostrated, he put them on his back, between his shoulders. And I was watching, unable to change anything: if only I had had the means to protect him! They began to laugh, falling over one another, and the Messenger of Allah ﷺ remained in prostration without raising his head, until Fāṭima came and removed them from his back. Then he raised his head and said: 'O Allah, I leave Quraysh to You!'"*
+>
+> — **[Al-Bukhari (240)]**
 
----
+He said it three times, then named them one by one; and Ibn Mas'ūd swears that he later saw them dead in the well of Badr (al-Bukhārī 240). When 'Abd Allāh ibn 'Amr was asked what was the worst thing the polytheists did to the Prophet ﷺ, he told this:
 
-### 📜 The Scene — A Family Under Torture
+> **« رَأَيْتُ عُقْبَةَ بْنَ أَبِي مُعَيْطٍ جَاءَ إِلَى النَّبِيِّ ﷺ وَهُوَ يُصَلِّي، فَوَضَعَ رِدَاءَهُ فِي عُنُقِهِ فَخَنَقَهُ بِهِ خَنْقًا شَدِيدًا، فَجَاءَ أَبُو بَكْرٍ حَتَّى دَفَعَهُ عَنْهُ فَقَالَ أَتَقْتُلُونَ رَجُلاً أَنْ يَقُولَ رَبِّيَ اللَّهُ. وَقَدْ جَاءَكُمْ بِالْبَيِّنَاتِ مِنْ رَبِّكُمْ »**
+>
+> *"I saw 'Uqba ibn Abī Mu'ayṭ come towards the Prophet ﷺ while he was praying. He put his cloak around his neck and strangled him violently. Abū Bakr arrived and pushed him away, saying: ﴿ Do you kill a man [merely] because he says, My Lord is Allah while he has brought you clear proofs from your Lord? ﴾"*
+>
+> — **[Al-Bukhari (3678)]**
 
-> **The place**: The burning sands of Mecca...
->
-> **Abu Jahl** and his men surround the family of Yasir...
->
-> The father... The mother... The son... all three tortured together!
-
-> **Yasir** (thrown on the ground, beaten): There is no god but Allah...
->
-> **Sumayyah** (dragged on the sand): O Lord... patience...
->
-> **'Ammar** (drowned in water): ...
-
-> The **Messenger of Allah ﷺ** passes by them...
->
-> His heart breaks... but he has no power to save them...
->
-> So he speaks his immortal words:
->
-> **"Patience, O family of Yasir! Your appointment is Paradise!"**
+Abū Bakr was answering with the words of the believer from the family of Pharaoh, quoted in the Quran [Ghafir : 28].
 
 ---
 
-### 🩸 The Martyrdom of Sumayyah — First Female Martyr
+## 🏃 Abū Bakr on the Road to Abyssinia
 
-> Abu Jahl raged at her steadfastness...
->
-> He grabbed a **spear**...
->
-> And stabbed her in **her private parts**!
->
-> Sumayyah fell as a martyr...
->
-> **The first female martyr of Islam!**
+'Ā'isha relates that when the Muslims were put to the test, her father Abū Bakr himself set out to emigrate to Abyssinia. At Bark al-Ghimād he met Ibn ad-Dughunna, chief of the tribe of al-Qāra:
 
-> Then **Yasir** died under torture...
+> **« أَيْنَ تُرِيدُ يَا أَبَا بَكْرٍ فَقَالَ أَبُو بَكْرٍ أَخْرَجَنِي قَوْمِي، فَأُرِيدُ أَنْ أَسِيحَ فِي الأَرْضِ وَأَعْبُدَ رَبِّي. قَالَ ابْنُ الدَّغِنَةِ فَإِنَّ مِثْلَكَ يَا أَبَا بَكْرٍ لاَ يَخْرُجُ وَلاَ يُخْرَجُ، إِنَّكَ تَكْسِبُ الْمَعْدُومَ، وَتَصِلُ الرَّحِمَ وَتَحْمِلُ الْكَلَّ، وَتَقْرِي الضَّيْفَ، وَتُعِينُ عَلَى نَوَائِبِ الْحَقِّ، فَأَنَا لَكَ جَارٌ، ارْجِعْ وَاعْبُدْ رَبَّكَ بِبَلَدِكَ »**
 >
-> **The first male martyr of Islam!**
+> *"'Where are you going, Abū Bakr?' Abū Bakr said: 'My people have driven me out. I want to travel the earth and worship my Lord.' Ibn ad-Dughunna said: 'A man like you, Abū Bakr, does not leave and is not driven out. You give to the one who has nothing, you keep the ties of kinship, you carry the burden of the one who cannot manage, you honour your guest, and you support those struck by hardship. I take you under my protection: go back and worship your Lord in your own land.'"*
+>
+> — **[Al-Bukhari (3905)]**
 
----
+These are, almost word for word, the words of Khadīja on the evening of the first revelation (al-Bukhārī 3). Quraysh accepted this protection, on one condition: that Abū Bakr worship his Lord at home, without making it public. But he built himself a place of prayer in front of his house and recited the Quran there. The women and children of the polytheists crowded around him in wonder, for *"Abū Bakr was a man who wept much: he could not hold back his tears when he recited the Quran"*. The notables took fright and demanded that he hide or give up the protection. Abū Bakr replied:
 
-### 💔 'Ammar and the Permission
-
-> The torture continued on 'Ammar...
+> **« فَإِنِّي أَرُدُّ إِلَيْكَ جِوَارَكَ وَأَرْضَى بِجِوَارِ اللَّهِ عَزَّ وَجَلَّ »**
 >
-> They plunged him in water until he nearly died...
+> *"I give you back your protection, and I am content with the protection of Allah, the Mighty and Majestic."*
 >
-> They said: Deny Muhammad!
->
-> **He uttered the word of disbelief** while his heart was serene with faith!
-
-> He came to the Prophet ﷺ crying:
->
-> **'Ammar**: O Messenger of Allah! They did not leave me until I insulted you and spoke well of their gods!
->
-> **The Prophet ﷺ**: How do you find your heart?
->
-> **'Ammar**: Serene with faith!
->
-> **The Prophet ﷺ**: **If they do it again, do it again!**
-
-> And Allah revealed:
->
-> **﴿ Except one who is forced while his heart is at peace with faith. ﴾**
->
-> — **[An-Nahl: 106]**
+> — **[Al-Bukhari (3905)]**
 
 ---
 
-## 🔥 Khabbab ibn al-Aratt — Embers on the Back
+## ⛵ The People of the Ship
 
-### 📜 The Scene
+Others really did leave for Abyssinia, across the sea, and were still there years later. Abū Mūsā al-Ash'arī, who had set out from Yemen with his people, saw his ship set him down with the Negus, in Abyssinia. There he found Ja'far ibn Abī Ṭālib, who said to him:
 
-> Khabbab was a **blacksmith** who made swords...
+> **« إِنَّ رَسُولَ اللَّهِ ﷺ بَعَثَنَا هَا هُنَا، وَأَمَرَنَا بِالإِقَامَةِ فَأَقِيمُوا مَعَنَا »**
 >
-> He embraced Islam and **his mistress** tortured him!
+> *"The Messenger of Allah ﷺ sent us here, and he ordered us to stay: so stay with us."*
 >
-> She would take the **heated iron** from the fire...
->
-> And place it on **his head and back**!
->
-> Nothing extinguished the fire except **the melted fat of his back**!
+> — **[Al-Bukhari (3136)]**
 
-> Years later... 'Umar ibn al-Khattab saw his back...
+They only came back at the time of Khaybar. One day in Medina, 'Umar met Asmā' bint 'Umays, one of these emigrants, and said to her: *"We preceded you in emigration: we have more right than you to the Messenger of Allah ﷺ."* She grew angry:
+
+> **« كَلاَّ وَاللَّهِ، كُنْتُمْ مَعَ رَسُولِ اللَّهِ ﷺ يُطْعِمُ جَائِعَكُمْ، وَيَعِظُ جَاهِلَكُمْ، وَكُنَّا فِي دَارِ أَوْ فِي أَرْضِ الْبُعَدَاءِ الْبُغَضَاءِ بِالْحَبَشَةِ، وَذَلِكَ فِي اللَّهِ وَفِي رَسُولِهِ ﷺ وَايْمُ اللَّهِ، لاَ أَطْعَمُ طَعَامًا، وَلاَ أَشْرَبُ شَرَابًا حَتَّى أَذْكُرَ مَا قُلْتَ لِرَسُولِ اللَّهِ ﷺ وَنَحْنُ كُنَّا نُؤْذَى وَنُخَافُ »**
 >
-> **'Umar**: I have never seen anything like this!
+> *"No, by Allah! You were with the Messenger of Allah ﷺ, who fed the hungry among you and exhorted the ignorant among you. And we were in the land of the distant and the hostile, in Abyssinia, and that was for Allah and for His Messenger ﷺ. By Allah, I will neither eat nor drink anything until I have reported to the Messenger of Allah ﷺ what you said. We were harmed, and we were afraid."*
 >
-> **Khabbab**: O Commander of the Believers, a fire was lit for me, and nothing extinguished it except the fat of my back!
+> — **[Al-Bukhari (4230)]**
+
+The Prophet ﷺ answered her:
+
+> **« لَيْسَ بِأَحَقَّ بِي مِنْكُمْ، وَلَهُ وَلأَصْحَابِهِ هِجْرَةٌ وَاحِدَةٌ، وَلَكُمْ أَنْتُمْ أَهْلَ السَّفِينَةِ هِجْرَتَانِ »**
+>
+> *"He has no more right to me than you. He and his companions have one emigration; and you, the people of the ship, have two."*
+>
+> — **[Al-Bukhari (4231)]**
+
+Asmā' relates that afterwards Abū Mūsā and the people of the ship came to her in groups to hear her repeat these words: nothing in the world gladdened them more (al-Bukhārī 4231). Among those who came back from Abyssinia was also 'Abd Allāh ibn Mas'ūd, who relates: *"We used to greet the Prophet ﷺ while he was praying, and he would answer us. When we came back from the Negus, we greeted him and he did not answer us"*, then he explained to them: *"Prayer is a complete occupation"* (al-Bukhārī 1199).
 
 ---
 
-### 💬 Khabbab's Complaint to the Prophet ﷺ
+## 👑 The Negus, "a Righteous Man"
 
-> Khabbab came to the Prophet ﷺ while he was reclining on his cloak in the shade of the Kaaba...
+The king who had sheltered the emigrants was called Aṣḥama. Years later, the Prophet ﷺ announced his death to his Companions on the very day he died, went out with them to the place of prayer and prayed over him (al-Bukhārī 1245). He said to them:
+
+> **« مَاتَ الْيَوْمَ رَجُلٌ صَالِحٌ، فَقُومُوا فَصَلُّوا عَلَى أَخِيكُمْ أَصْحَمَةَ »**
 >
-> **Khabbab**: O Messenger of Allah! Will you not ask for victory for us? Will you not supplicate Allah for us?
+> *"Today a righteous man has died. Stand up and pray over your brother Aṣḥama."*
 >
-> **The Prophet ﷺ sat up, his face reddened**, and said:
->
-> **"Among those before you, a man would be taken and a pit would be dug for him in the ground and he would be placed in it. Then a saw would be brought and placed on his head and he would be cut in two. He would be combed with iron combs down to his flesh and bones. This would not turn him away from his religion!"**
->
-> **"By Allah, Allah will complete this matter until the traveler goes from Sanaa to Hadramawt fearing nothing but Allah and the wolf for his sheep, but you are impatient!"**
->
-> — **[Sahih al-Bukhari]**
+> — **[Al-Bukhari (3877)]**
+
+A distant king, across the sea: the Prophet ﷺ calls him "your brother".
 
 ---
 
-## 🏃 The First Hijra to Abyssinia — Fleeing to Preserve the Religion
+## 🌱 A Promise
 
-### 📅 The Context
+The Quran promises those who leave their land for Allah:
 
-| Information | Details |
-|-------------|---------|
-| **Date** | Rajab, 5th year of prophethood (615 CE) |
-| **Cause** | Intensification of torture on Muslims |
-| **Destination** | Abyssinia (present-day Ethiopia) |
-| **Why Abyssinia?** | There is a just king where no one is oppressed |
-| **Distance** | Across the Red Sea |
+> **﴿ وَالَّذِينَ هَاجَرُوا فِي اللَّهِ مِنْ بَعْدِ مَا ظُلِمُوا لَنُبَوِّئَنَّهُمْ فِي الدُّنْيَا حَسَنَةً ۖ وَلَأَجْرُ الْآخِرَةِ أَكْبَرُ ۚ لَوْ كَانُوا يَعْلَمُونَ الَّذِينَ صَبَرُوا وَعَلَىٰ رَبِّهِمْ يَتَوَكَّلُونَ ﴾**
+>
+> *"And those who emigrated for [the cause of] Allah after they had been wronged - We will surely settle them in this world in a good place; but the reward of the Hereafter is greater, if only they could know. [They are] those who endured patiently and upon their Lord relied."*
+>
+> — **[An-Nahl : 41-42]**
 
 ---
 
-### 👥 The First Emigration
+## 📚 What the Trial Teaches Us
 
-| Information | Details |
-|-------------|---------|
-| **Number** | 12 men + 4 women (or 11 men + 4 women) |
-| **Leader** | 'Uthman ibn Maz'un |
-| **Notable Emigrants** | 'Uthman ibn 'Affan and Ruqayya daughter of the Prophet ﷺ |
-
-> The Prophet ﷺ said about 'Uthman and Ruqayya:
->
-> **"They are the first to emigrate to Allah after Lot عليه السلام."**
-
----
-
-### 👥 The Second Emigration (The Great One)
-
-| Information | Details |
-|-------------|---------|
-| **Number** | 83 men + 18 women (or more) |
-| **Leader** | Ja'far ibn Abi Talib |
-| **Cause** | Increased persecution after some returned |
+| Lesson | The text |
+|-------|----------|
+| ⏳ **Patience sees further** | *"This matter will be completed… But you are in a hurry"* (al-Bukhārī 3612) |
+| 🔥 **One word is enough** | Bilāl: *"Aḥad, Aḥad"* (Ibn Majah 150) |
+| 🛡️ **Defending the oppressed** | Abū Bakr pushes 'Uqba away (al-Bukhārī 3678) |
+| 🤲 **Allah's protection first** | *"I am content with the protection of Allah"* (al-Bukhārī 3905) |
+| ⛵ **Leaving to save one's faith** | *"You, the people of the ship, have two"* (al-Bukhārī 4231) |
+| 🤝 **Recognising good, wherever it comes from** | *"Pray over your brother Aṣḥama"* (al-Bukhārī 3877) |
+| 🌱 **A promise for those who endure** | ﴿ [They are] those who endured patiently and upon their Lord relied ﴾ [An-Nahl : 42] |
 
 ---
 
-### 🗺️ Map of the Emigration
+## 💭 Reflection
 
-| Stage | Description |
-|-------|-------------|
-| **1. Mecca** | Starting point in secret |
-| **2. Shu'ayba** | Port near Mecca |
-| **3. Red Sea** | Crossing by ship |
-| **4. Abyssinia** | Arrival in the kingdom of the Negus |
+Khabbāb was asking for an immediate victory; the Prophet ﷺ answered him with a long-term promise: *"But you are in a hurry."* And you, which trial are you waiting to see end tomorrow, and what could you build while you wait?
 
 ---
 
-## 👑 The Negus — The Just King
+## 📚 Sources and References
 
-### 📋 Identity Card
+| Work | Author |
+|------|--------|
+| **Sahih Al-Bukhari** — no. 3, 240, 1199, 1245, 2091, 3136, 3612, 3678, 3684, 3862, 3867, 3877, 3905, 4230 and 4231 | Imam Al-Bukhari |
+| **Sunan Ibn Majah** — no. 150 | Ibn Majah |
 
-| Information | Details |
-|-------------|---------|
-| **Name** | Ashama ibn Abjar |
-| **Title** | An-Najashi (title of Abyssinian kings) |
-| **Religion** | Christian |
-| **Quality** | Just king where no one is oppressed |
-| **Fate** | He embraced Islam later, the Prophet ﷺ prayed the funeral prayer in absentia for him |
+> 💡 **Where do these words come from?** Every account in this lesson comes from the Quran or the collections of hadith, with its number; the only hadith taken from outside the two *Ṣaḥīḥ* (Ibn Majah 150) is graded sound by the verifiers named. The books of Sīra tell many other scenes, such as the dates of the two emigrations, the delegation of Quraysh to the Negus or Ja'far's speech at his court: they are not in the *Ṣaḥīḥ* of al-Bukhārī and Muslim, and we have not included them. To go further, study the Sīra with a teacher: draw close to the scholars and trusted teachers of your town, and put your questions to them. ﴿ So ask the people of the message if you do not know ﴾ [An-Nahl : 43]
 
 ---
 
-## 📜 The Great Confrontation — At the Court of the Negus
-
-### Quraysh's Delegation Pursues the Muslims
-
-> Quraysh was not satisfied with the Muslims' escape...
->
-> They sent a **delegation** to bring them back:
->
-> - **'Amr ibn al-'As** (before his Islam)
-> - **'Abdullah ibn Abi Rabi'a**
->
-> They brought **precious gifts** to the Negus and his patriarchs!
-
----
-
-### 📜 The Scene — At the Palace of the Negus
-
-> **The place**: The palace of the Negus, in Abyssinia...
->
-> The patriarchs (ministers) are seated... The gifts have been presented...
->
-> **'Amr ibn al-'As** enters:
-
-> **'Amr**: O King! Some foolish youth have taken refuge in your land. They left the religion of their people, and have not entered your religion. They came with a religion they invented, which neither we nor you know!
->
-> Their nobles, their fathers, their uncles, and their clans have sent us to you so that you return them to them!
->
-> **The Patriarchs**: He speaks the truth, O King! Hand them over to their people!
-
-> **The Negus** (with wisdom): No, by Allah! I will not hand them over until I hear their words!
->
-> Send for these people, let them come!
-
----
-
-### 📜 Ja'far Speaks — The Speech of Islam
-
-> The Muslims entered upon the Negus...
->
-> **They did not prostrate to him** as was the custom!
->
-> **The Negus**: What is this religion for which you left your people, without entering my religion or the religion of any of these communities?
-
-> **Ja'far ibn Abi Talib** rose to speak:
-
-> **Ja'far**: O King!
->
-> **We were a people of ignorance (Jahiliyya):**
-> - We worshipped idols
-> - We ate carrion
-> - We committed immoralities
-> - We cut off family ties
-> - We mistreated our neighbors
-> - The strong among us devoured the weak
->
-> **We were like that...**
->
-> **Until Allah sent us a Messenger from among us:**
-> - Whose lineage we know
-> - His truthfulness
-> - His trustworthiness
-> - And his chastity
->
-> **He called us:**
-> - To Allah to unify Him and worship Him alone
-> - To abandon what we and our fathers worshipped of stones and idols
->
-> **He commanded us:**
-> - Truthfulness in speech
-> - Returning trusts
-> - Maintaining family ties
-> - Good neighborliness
-> - Abstaining from prohibitions and bloodshed
->
-> **He forbade us:**
-> - Immoralities
-> - False testimony
-> - Consuming the wealth of orphans
-> - Slandering chaste women
->
-> **He commanded us:**
-> - To worship Allah alone without associating anything with Him
-> - Prayer, charity, and fasting...
->
-> **We believed in him, had faith in him, and followed him in what he brought from Allah...**
->
-> **Then our people attacked us:**
-> - They tortured us
-> - They tried us in our religion
-> - To make us return to idol worship
->
-> **When they overpowered us, oppressed us, overwhelmed us, and separated us from our religion...**
->
-> **We left for your land!**
->
-> **We chose you over all others!**
->
-> **We hoped not to be oppressed under you, O King!**
-
----
-
-### 📜 The Recitation of Surah Maryam
-
-> **The Negus** (moved): Do you have anything from what your prophet brought from Allah?
->
-> **Ja'far**: Yes.
->
-> **The Negus**: Recite it to me.
-
-> Ja'far recited from **Surah Maryam**:
->
-> **﴿ Kaf Ha Ya 'Ayn Sad. This is a mention of the mercy of your Lord to His servant Zachariah. When he called to his Lord a private call... ﴾**
->
-> Then he recited the story of **Mary and Jesus عليهما السلام**:
->
-> **﴿ And mention, in the Book, Mary, when she withdrew from her family to a place toward the east... ﴾**
-
----
-
-### 😭 The Tears of the Negus
-
-> **The Negus wept** until his beard was wet!
->
-> **And his bishops wept** until their manuscripts were soaked!
-
-> **The Negus**: This and what Jesus brought **come from the same source!**
->
-> Go! By Allah, I will never hand them over to you!
-
----
-
-### 📜 'Amr's Last Attempt — The Jesus Trap
-
-> 'Amr ibn al-'As did not give up...
->
-> The next day, he returned to the Negus:
-
-> **'Amr**: O King! They say something terrible about Jesus son of Mary!
->
-> Ask them about him!
-
-> **The Negus** (to the Muslims): What do you say about Jesus son of Mary?
-
-> **Ja'far** (with firmness): We say about him what our Prophet ﷺ brought:
->
-> **He is the servant of Allah, His Messenger, His Spirit, and His Word which He cast to Mary the Virgin, the Pure!**
-
-> **The Negus picked up a stick from the ground** and said:
->
-> **"By Allah, Jesus son of Mary does not exceed what you have said by the length of this stick!"**
-
-> The patriarchs grunted (showed disapproval)...
->
-> The Negus said:
->
-> **"Even if you grunt, by Allah!"**
->
-> **"Go, you are safe in my land!"** — (Shuyum = protected)
->
-> **"Whoever insults you will be punished!"**
->
-> **"I would not like to have a mountain of gold and harm one of you!"**
-
-> Then he returned the gifts to 'Amr and 'Abdullah!
-
----
-
-## 📊 Reasons for the Muslims' Success with the Negus
-
-| Reason | Explanation |
-|--------|-------------|
-| **Sincerity** | They spoke according to their faith, not to please |
-| **Wisdom** | They chose verses that touch the heart of a Christian |
-| **Firmness** | They made no concession on their belief about Jesus |
-| **The justice of the Negus** | A king who seeks truth, not interest |
-| **The Quran** | The Word of Allah touches sincere hearts |
-
----
-
-## 💡 Lessons from the Persecution
-
-### 🎯 For the Contemporary Muslim
-
-| Lesson | Application |
-|--------|-------------|
-| **Steadfastness on the truth** | Whatever the cost |
-| **Patience in trial** | "Patience, O family of Yasir!" |
-| **The permission of compulsion** | What is done under compulsion is not sin |
-| **Seeking safety** | Emigration is legitimate to preserve religion |
-| **Defense through argument** | Ja'far's speech is a model |
-
----
-
-## 📝 Lesson Summary
-
-### 🎯 Main Events
-
-| Event | Details |
-|-------|---------|
-| **Torture of Bilal** | "Ahad... Ahad" under the rock |
-| **Martyrdom of Sumayyah** | First female martyr of Islam |
-| **Martyrdom of Yasir** | First male martyr of Islam |
-| **Permission for 'Ammar** | ﴿Except one who is forced...﴾ |
-| **Emigration to Abyssinia** | Fleeing to preserve religion to a just king |
-| **Ja'far's Speech** | Islam presented to the Negus |
-| **Protection of the Negus** | Refusal to hand them over to Quraysh |
-
----
-
-### ✅ Lessons Learned
-
-| Lesson | Proof |
-|--------|-------|
-| **Sincere faith is invincible** | The steadfastness of Bilal and the family of Yasir |
-| **Brotherhood transcends money** | Abu Bakr buys Bilal |
-| **Truth triumphs** | The Negus protects the Muslims |
-| **Wisdom in da'wah** | Ja'far chooses Surah Maryam |
-
----
-
-## ❓ Questions for Reflection and Review
-
-1. Why did Quraysh target the weak for torture?
-2. What did Bilal repeat under torture? And why that word?
-3. Who is the first female martyr of Islam? How was she martyred?
-4. Why did the Muslims choose Abyssinia for emigration?
-5. How did Ja'far defend Islam before the Negus?
-6. Why did the Negus weep when hearing the Quran?
-7. What is the permission that was revealed concerning 'Ammar ibn Yasir?
-
-`;
+**والله أعلم**
+`

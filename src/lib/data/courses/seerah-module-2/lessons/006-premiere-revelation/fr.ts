@@ -1,376 +1,162 @@
 /**
- * Seerah - Leçon 006: La Première Révélation
- * Contenu en Français
+ * Leçon 006 — La Première Révélation
+ * Module 2 : La Révélation à La Mecque
+ * Version française : scène authentique, récits des recueils authentiques numérotés
  */
 
-export const content = `# 📜 Lis ! — La Nuit de la Première Révélation
+export const content = `# 📜 Lis ! La Nuit de la Première Révélation
 
-> **« Lis, au nom de ton Seigneur qui a créé ۞ qui a créé l'homme d'une adhérence ۞ Lis ! Et ton Seigneur est le Très Noble ۞ qui a enseigné par la plume ۞ a enseigné à l'homme ce qu'il ne savait pas »**
->
-> — **[Al-'Alaq : 1-5]** — Les premiers versets révélés du Coran
+> Il a quarante ans. Depuis quelque temps, chacun de ses rêves se réalise, aussi clair que l'aube qui se lève. Puis la solitude lui devient chère. Il emporte des provisions, monte à la grotte de Ḥirā' et y reste des nuits entières à adorer son Seigneur, avant de redescendre vers Khadīja reprendre de quoi repartir. Une nuit, dans la grotte, un ange se tient devant lui et lui dit un seul mot : *« Lis ! »* (al-Bukhārī 3)
 
----
-
-## 📖 Introduction
-
-### Une nuit qui changea l'Histoire
-
-Durant une nuit de **Ramadan 610 ap. J.-C.**...
-
-Dans une petite grotte sur la montagne de la Lumière...
-
-Un homme de quarante ans méditait seul...
-
-**Il ne savait pas** que cette nuit allait changer le cours de l'histoire humaine !
+Cet homme, c'est Muhammad ﷺ. Ibn 'Abbās précise : *« La révélation descendit sur le Messager d'Allah ﷺ alors qu'il avait quarante ans »* (al-Bukhārī 3851). Ce qui se passe cette nuit-là, c'est lui-même qui l'a raconté, et 'Ā'isha qui nous l'a transmis. Cette leçon suit son récit, pas à pas.
 
 ---
 
-## 🏔️ La Grotte de Hirâ' — La Retraite en Quête de Vérité
+## 🌅 Avant la Révélation : les Rêves et la Grotte
 
-### 📍 Localisation
+'Ā'isha, la mère des croyants, raconte comment tout a commencé :
 
-| Information | Détail |
-|-------------|--------|
-| **Nom** | Grotte de Hirâ' |
-| **Emplacement** | Mont de la Lumière (Jabal an-Nûr) — nord-est de La Mecque |
-| **Distance** | Environ 4 km de la Ka'ba |
-| **Altitude** | 634 mètres au-dessus du niveau de la mer |
-| **Taille** | Petite — peut accueillir une ou deux personnes |
+> **« أَوَّلُ مَا بُدِئَ بِهِ رَسُولُ اللَّهِ ﷺ مِنَ الْوَحْىِ الرُّؤْيَا الصَّالِحَةُ فِي النَّوْمِ، فَكَانَ لاَ يَرَى رُؤْيَا إِلاَّ جَاءَتْ مِثْلَ فَلَقِ الصُّبْحِ، ثُمَّ حُبِّبَ إِلَيْهِ الْخَلاَءُ، وَكَانَ يَخْلُو بِغَارِ حِرَاءٍ فَيَتَحَنَّثُ فِيهِ ـ وَهُوَ التَّعَبُّدُ ـ اللَّيَالِيَ ذَوَاتِ الْعَدَدِ قَبْلَ أَنْ يَنْزِعَ إِلَى أَهْلِهِ، وَيَتَزَوَّدُ لِذَلِكَ، ثُمَّ يَرْجِعُ إِلَى خَدِيجَةَ، فَيَتَزَوَّدُ لِمِثْلِهَا »**
+>
+> *« La première forme que prit la révélation pour le Messager d'Allah ﷺ fut le rêve véridique pendant le sommeil : il ne voyait pas un rêve sans qu'il se réalise comme la clarté de l'aube. Puis la solitude lui fut rendue chère. Il se retirait dans la grotte de Ḥirā' pour s'y livrer au taḥannuth, c'est-à-dire à l'adoration, plusieurs nuits de suite, avant de revenir vers sa famille. Il emportait des provisions pour cela, puis revenait auprès de Khadīja et en reprenait pour une autre retraite. »*
+>
+> — **[Al-Bukhari (3)]**
+
+Avant les mots, il y a donc eu des rêves qui se réalisaient, et ce besoin de se retirer loin du bruit de La Mecque. Le Coran dira plus tard en quel mois il a été descendu :
+
+> **﴿ شَهْرُ رَمَضَانَ الَّذِي أُنْزِلَ فِيهِ الْقُرْآنُ هُدًى لِلنَّاسِ وَبَيِّنَاتٍ مِنَ الْهُدَىٰ وَالْفُرْقَانِ ﴾**
+>
+> *« le mois de Ramadân au cours duquel le Coran a été descendu comme guide pour les gens, et preuves claires de la bonne direction et du discernement. »*
+>
+> — **[Al-Baqarah : 185]**
 
 ---
 
-### 🕯️ Le Tahannuth — L'Adoration avant la Prophétie
+## 👼 « Lis ! »
 
-| Question | Réponse |
-|----------|---------|
-| **Qu'est-ce que le Tahannuth ?** | Adoration et méditation en retraite |
-| **Quand a-t-il commencé ?** | Des années avant la Prophétie |
-| **Combien de temps restait-il ?** | Des nuits entières (jours et nuits) |
-| **Que faisait-il ?** | Il méditait sur l'univers, cherchait la vérité |
-| **Qui le nourrissait ?** | Khadîja lui envoyait de la nourriture |
+Le récit se poursuit. Cette fois, c'est le Prophète ﷺ qui parle :
+
+> **« حَتَّى جَاءَهُ الْحَقُّ وَهُوَ فِي غَارِ حِرَاءٍ، فَجَاءَهُ الْمَلَكُ فَقَالَ اقْرَأْ. قَالَ مَا أَنَا بِقَارِئٍ . قَالَ فَأَخَذَنِي فَغَطَّنِي حَتَّى بَلَغَ مِنِّي الْجَهْدَ، ثُمَّ أَرْسَلَنِي فَقَالَ اقْرَأْ. قُلْتُ مَا أَنَا بِقَارِئٍ. فَأَخَذَنِي فَغَطَّنِي الثَّانِيَةَ حَتَّى بَلَغَ مِنِّي الْجَهْدَ، ثُمَّ أَرْسَلَنِي فَقَالَ اقْرَأْ. فَقُلْتُ مَا أَنَا بِقَارِئٍ. فَأَخَذَنِي فَغَطَّنِي الثَّالِثَةَ، ثُمَّ أَرْسَلَنِي فَقَالَ اقْرَأْ بِاسْمِ رَبِّكَ الَّذِي خَلَقَ * خَلَقَ الإِنْسَانَ مِنْ عَلَقٍ * اقْرَأْ وَرَبُّكَ الأَكْرَمُ »**
+>
+> *« Jusqu'au jour où la Vérité lui vint, alors qu'il était dans la grotte de Ḥirā'. L'ange vint à lui et dit : "Lis !" Il répondit : "Je ne sais pas lire." Il raconte : "Il me saisit et me serra jusqu'à l'épuisement, puis me relâcha et dit : 'Lis !' Je dis : 'Je ne sais pas lire.' Il me saisit et me serra une deuxième fois jusqu'à l'épuisement, puis me relâcha et dit : 'Lis !' Je dis : 'Je ne sais pas lire.' Il me saisit et me serra une troisième fois, puis me relâcha et dit : ﴿ Lis, au nom de ton Seigneur qui a créé, qui a créé l'homme d'une adhérence. Lis! Ton Seigneur est le Très Noble ﴾." »*
+>
+> — **[Al-Bukhari (3)]**
+
+Dans une autre version du même récit, l'ange va jusqu'au cinquième verset (al-Bukhārī 4953). Voici ces cinq versets, les tout premiers du Coran :
+
+> **﴿ اقْرَأْ بِاسْمِ رَبِّكَ الَّذِي خَلَقَ خَلَقَ الْإِنْسَانَ مِنْ عَلَقٍ اقْرَأْ وَرَبُّكَ الْأَكْرَمُ الَّذِي عَلَّمَ بِالْقَلَمِ عَلَّمَ الْإِنْسَانَ مَا لَمْ يَعْلَمْ ﴾**
+>
+> *« Lis, au nom de ton Seigneur qui a créé, qui a créé l'homme d'une adhérence. Lis! Ton Seigneur est le Très Noble, qui a enseigné par la plume [le calame], a enseigné à l'homme ce qu'il ne savait pas. »*
+>
+> — **[Al-'Alaq : 1-5]**
+
+Un homme qui ne sait pas lire reçoit, pour premier ordre, celui de lire. Et la lecture commence par un nom : celui de son Seigneur.
 
 ---
 
-### 💭 Pourquoi méditait-il ?
+## 🏠 « Couvrez-moi ! »
 
-> 📜 **La Scène** : Dans l'obscurité de la grotte...
->
-> Muhammad ﷺ contemplait le ciel et les étoiles...
->
-> Il se demandait : **Qui a créé cet univers ?**
->
-> Il voyait son peuple adorer des idoles qui ne profitent ni ne nuisent...
->
-> **Et il sentait** qu'il y avait une vérité plus grande...
->
-> **Mais il ne savait pas comment l'atteindre !**
+Il redescend de la montagne. Les versets sont en lui, et son cœur tremble :
 
-> 💡 **La Sagesse** : Allah le préparait pour la grande mission — la méditation et la retraite purifiaient son cœur des impuretés de la Jâhiliyya.
+> **« فَرَجَعَ بِهَا رَسُولُ اللَّهِ ﷺ يَرْجُفُ فُؤَادُهُ، فَدَخَلَ عَلَى خَدِيجَةَ بِنْتِ خُوَيْلِدٍ رضى الله عنها فَقَالَ زَمِّلُونِي زَمِّلُونِي . فَزَمَّلُوهُ حَتَّى ذَهَبَ عَنْهُ الرَّوْعُ، فَقَالَ لِخَدِيجَةَ وَأَخْبَرَهَا الْخَبَرَ لَقَدْ خَشِيتُ عَلَى نَفْسِي . فَقَالَتْ خَدِيجَةُ كَلاَّ وَاللَّهِ مَا يُخْزِيكَ اللَّهُ أَبَدًا، إِنَّكَ لَتَصِلُ الرَّحِمَ، وَتَحْمِلُ الْكَلَّ، وَتَكْسِبُ الْمَعْدُومَ، وَتَقْرِي الضَّيْفَ، وَتُعِينُ عَلَى نَوَائِبِ الْحَقِّ »**
+>
+> *« Le Messager d'Allah ﷺ revint avec ces versets, le cœur tremblant. Il entra chez Khadīja bint Khuwaylid et dit : "Couvrez-moi ! Couvrez-moi !" On le couvrit jusqu'à ce que la frayeur le quitte. Puis il raconta à Khadīja ce qui s'était passé et lui dit : "J'ai eu peur pour moi-même." Khadīja répondit : "Non, par Allah ! Allah ne t'humiliera jamais. Tu maintiens les liens de parenté, tu portes la charge de celui qui ne peut se suffire, tu donnes à celui qui n'a rien, tu honores ton hôte, et tu soutiens ceux que frappent les épreuves." »*
+>
+> — **[Al-Bukhari (3)]**
+
+Khadīja ne lui oppose ni panique ni doute. Elle lui rappelle qui il est : un homme qui tient les liens de parenté, qui porte les faibles, qui nourrit l'hôte. Allah n'humilie pas un tel homme. Sa certitude, elle la tire de ce qu'elle a vu de lui, jour après jour.
 
 ---
 
-## 👼 La Descente de Jibrîl — Le Moment Décisif
+## 📖 Waraqa ibn Nawfal : « C'est le Nāmūs de Moïse »
 
-### 📅 La Date
+Khadīja ne s'arrête pas là. Elle l'emmène chez quelqu'un qui connaît les Écritures :
 
-| Information | Détail |
-|-------------|--------|
-| **Mois** | Ramadan |
-| **Année** | 610 ap. J.-C. |
-| **Jour** | La nuit du 21 ou 24 (probablement la Nuit du Destin) |
-| **Âge du Prophète ﷺ** | 40 ans |
+> **« فَانْطَلَقَتْ بِهِ خَدِيجَةُ حَتَّى أَتَتْ بِهِ وَرَقَةَ بْنَ نَوْفَلِ بْنِ أَسَدِ بْنِ عَبْدِ الْعُزَّى ابْنَ عَمِّ خَدِيجَةَ ـ وَكَانَ امْرَأً تَنَصَّرَ فِي الْجَاهِلِيَّةِ، وَكَانَ يَكْتُبُ الْكِتَابَ الْعِبْرَانِيَّ، فَيَكْتُبُ مِنَ الإِنْجِيلِ بِالْعِبْرَانِيَّةِ مَا شَاءَ اللَّهُ أَنْ يَكْتُبَ، وَكَانَ شَيْخًا كَبِيرًا قَدْ عَمِيَ ـ فَقَالَتْ لَهُ خَدِيجَةُ يَا ابْنَ عَمِّ اسْمَعْ مِنَ ابْنِ أَخِيكَ. فَقَالَ لَهُ وَرَقَةُ يَا ابْنَ أَخِي مَاذَا تَرَى فَأَخْبَرَهُ رَسُولُ اللَّهِ ﷺ خَبَرَ مَا رَأَى. فَقَالَ لَهُ وَرَقَةُ هَذَا النَّامُوسُ الَّذِي نَزَّلَ اللَّهُ عَلَى مُوسَى ﷺ يَا لَيْتَنِي فِيهَا جَذَعًا، لَيْتَنِي أَكُونُ حَيًّا إِذْ يُخْرِجُكَ قَوْمُكَ. فَقَالَ رَسُولُ اللَّهِ ﷺ أَوَمُخْرِجِيَّ هُمْ . قَالَ نَعَمْ، لَمْ يَأْتِ رَجُلٌ قَطُّ بِمِثْلِ مَا جِئْتَ بِهِ إِلاَّ عُودِيَ، وَإِنْ يُدْرِكْنِي يَوْمُكَ أَنْصُرْكَ نَصْرًا مُؤَزَّرًا. ثُمَّ لَمْ يَنْشَبْ وَرَقَةُ أَنْ تُوُفِّيَ وَفَتَرَ الْوَحْىُ »**
+>
+> *« Khadīja l'emmena alors chez Waraqa ibn Nawfal ibn Asad ibn 'Abd al-'Uzzā, son cousin. C'était un homme qui s'était fait chrétien au temps de la Jāhiliyya ; il écrivait l'écriture hébraïque et copiait de l'Évangile, en hébreu, ce qu'Allah voulait qu'il copie. C'était un vieil homme devenu aveugle. Khadīja lui dit : "Mon cousin, écoute ce que dit le fils de ton frère." Waraqa lui demanda : "Fils de mon frère, qu'as-tu vu ?" Le Messager d'Allah ﷺ lui raconta ce qu'il avait vu. Waraqa lui dit : "C'est le Nāmūs qu'Allah a fait descendre sur Moïse. Ah, si seulement j'étais jeune en ces jours ! Si seulement j'étais encore en vie quand ton peuple te chassera !" Le Messager d'Allah ﷺ demanda : "Vont-ils donc me chasser ?" Il répondit : "Oui. Jamais un homme n'a apporté ce que tu apportes sans être pris pour ennemi. Et si ton jour me trouve encore en vie, je te soutiendrai de toutes mes forces." Mais Waraqa ne tarda pas à mourir, et la révélation s'interrompit. »*
+>
+> — **[Al-Bukhari (3)]**
+
+Le *Nāmūs*, c'est le porteur du secret, l'ange que Waraqa reconnaît : celui-là même qui était venu à Moïse. Et sa réponse annonce toute la suite de cette leçon et des suivantes : *« Jamais un homme n'a apporté ce que tu apportes sans être pris pour ennemi. »*
 
 ---
 
-### 📜 La Scène Suprême — Le Moment de la Révélation
+## 🌟 Le Silence, puis « Lève-toi et avertis ! »
 
-> **Dans l'obscurité de la grotte**...
+La révélation s'est tue. Puis un jour, le Prophète ﷺ marche. Il raconte, d'après Jābir ibn 'Abd Allāh :
+
+> **« بَيْنَا أَنَا أَمْشِي، إِذْ سَمِعْتُ صَوْتًا، مِنَ السَّمَاءِ، فَرَفَعْتُ بَصَرِي فَإِذَا الْمَلَكُ الَّذِي جَاءَنِي بِحِرَاءٍ جَالِسٌ عَلَى كُرْسِيٍّ بَيْنَ السَّمَاءِ وَالأَرْضِ، فَرُعِبْتُ مِنْهُ، فَرَجَعْتُ فَقُلْتُ زَمِّلُونِي. فَأَنْزَلَ اللَّهُ تَعَالَى يَا أَيُّهَا الْمُدَّثِّرُ * قُمْ فَأَنْذِرْ إِلَى قَوْلِهِ وَالرُّجْزَ فَاهْجُرْ فَحَمِيَ الْوَحْىُ وَتَتَابَعَ »**
 >
-> Muhammad ﷺ était seul en méditation...
+> *« Alors que je marchais, j'entendis une voix venant du ciel. Je levai les yeux : l'ange qui était venu à moi à Ḥirā' était assis sur un siège, entre le ciel et la terre. J'en fus saisi d'effroi. Je rentrai et dis : "Enveloppez-moi !" Allah révéla alors : ﴿ O, toi (Muhammad)! Le revêtu d'un manteau! Lève-toi et avertis ﴾, jusqu'à : ﴿ Et de tout péché, écarte-toi ﴾. Puis la révélation se fit ardente et se succéda sans interruption. »*
 >
-> **Soudain** — un ange immense lui apparut !
+> — **[Al-Bukhari (4)]**
+
+> **﴿ يَا أَيُّهَا الْمُدَّثِّرُ قُمْ فَأَنْذِرْ وَرَبَّكَ فَكَبِّرْ وَثِيَابَكَ فَطَهِّرْ وَالرُّجْزَ فَاهْجُرْ ﴾**
 >
-> Il **le serra** si fort qu'il atteignit l'extrême de l'effort...
+> *« O, toi (Muhammad)! Le revêtu d'un manteau! Lève-toi et avertis. Et de ton Seigneur, célèbre la grandeur. Et tes vêtements, purifie-les. Et de tout péché, écarte-toi. »*
 >
-> Puis le relâcha et dit :
+> — **[Al-Muddathir : 1-5]**
+
+Pour le mot *ar-rujz* du dernier verset, Abū Salama, qui rapporte ce hadith de Jābir, précise : *« Ce sont les idoles qu'adoraient les gens de la Jāhiliyya »* (al-Bukhārī 4954). Le premier ordre était « Lis » ; voici le second : « Lève-toi ». Après la foi, l'appel.
 
 ---
 
-### 📜 Le Premier Dialogue
+## 🔔 Comment Venait la Révélation
 
-| Jibrîl عليه السلام | Muhammad ﷺ |
-|--------------------|-----------|
-| **« Lis ! »** | « Je ne sais pas lire » |
-| *(Il le serra une deuxième fois)* | |
-| **« Lis ! »** | « Je ne sais pas lire » |
-| *(Il le serra une troisième fois)* | |
-| **« Lis ! »** | « Je ne sais pas lire » |
+Des années plus tard, un Compagnon, al-Ḥārith ibn Hishām, osa demander au Prophète ﷺ ce que l'on ressent quand la révélation arrive :
 
-> Puis Jibrîl dit :
+> **« أَحْيَانًا يَأْتِينِي مِثْلَ صَلْصَلَةِ الْجَرَسِ ـ وَهُوَ أَشَدُّهُ عَلَىَّ ـ فَيُفْصَمُ عَنِّي وَقَدْ وَعَيْتُ عَنْهُ مَا قَالَ، وَأَحْيَانًا يَتَمَثَّلُ لِيَ الْمَلَكُ رَجُلاً فَيُكَلِّمُنِي فَأَعِي مَا يَقُولُ . قَالَتْ عَائِشَةُ رضى الله عنها وَلَقَدْ رَأَيْتُهُ يَنْزِلُ عَلَيْهِ الْوَحْىُ فِي الْيَوْمِ الشَّدِيدِ الْبَرْدِ، فَيَفْصِمُ عَنْهُ وَإِنَّ جَبِينَهُ لَيَتَفَصَّدُ عَرَقًا »**
 >
-> **« Lis, au nom de ton Seigneur qui a créé ۞ qui a créé l'homme d'une adhérence ۞ Lis ! Et ton Seigneur est le Très Noble ۞ qui a enseigné par la plume ۞ a enseigné à l'homme ce qu'il ne savait pas »**
+> *« "Parfois, elle me vient comme le tintement d'une cloche, et c'est la forme la plus pénible pour moi ; puis elle me quitte, et j'ai retenu ce qu'il a dit. Parfois, l'ange prend devant moi l'apparence d'un homme : il me parle, et je retiens ce qu'il dit." 'Ā'isha a dit : "Je l'ai vu recevoir la révélation par un jour de grand froid ; quand elle le quittait, son front ruisselait de sueur." »*
+>
+> — **[Al-Bukhari (2)]**
+
+Au début, il craignait d'oublier. Ibn 'Abbās raconte qu'il remuait les lèvres pendant la révélation, pressé de la retenir, et il les remuait lui-même devant ses élèves pour le leur montrer. Allah fit alors descendre :
+
+> **﴿ لَا تُحَرِّكْ بِهِ لِسَانَكَ لِتَعْجَلَ بِهِ إِنَّ عَلَيْنَا جَمْعَهُ وَقُرْآنَهُ فَإِذَا قَرَأْنَاهُ فَاتَّبِعْ قُرْآنَهُ ثُمَّ إِنَّ عَلَيْنَا بَيَانَهُ ﴾**
+>
+> *« Ne remue pas ta langue pour hâter sa récitation: Son rassemblement (dans ton cœur et sa fixation dans ta mémoire) Nous incombent, ainsi que la façon de le réciter. Quand donc Nous le récitons, suis sa récitation. A Nous, ensuite incombera son explication. »*
+>
+> — **[Al-Qiyamah : 16-19]**
+
+> **« فَكَانَ رَسُولُ اللَّهِ ﷺ بَعْدَ ذَلِكَ إِذَا أَتَاهُ جِبْرِيلُ اسْتَمَعَ، فَإِذَا انْطَلَقَ جِبْرِيلُ قَرَأَهُ النَّبِيُّ ﷺ كَمَا قَرَأَهُ »**
+>
+> *« Après cela, quand Gabriel venait à lui, le Messager d'Allah ﷺ écoutait ; et quand Gabriel était parti, le Prophète ﷺ le récitait comme il le lui avait récité. »*
+>
+> — **[Al-Bukhari (5)]**
 
 ---
 
-### 💡 Analyse des Premiers Versets
+## 📚 Ce que la Première Révélation Nous Apprend
 
-| Verset | Signification | Indication |
-|--------|---------------|------------|
-| **Lis au nom de ton Seigneur** | Commence par mentionner Allah | Toute action commence par Allah |
-| **Qui a créé** | Allah est le Créateur | Le Tawhîd est le fondement du message |
-| **A créé l'homme d'une adhérence** | D'un caillot de sang | Rappel de l'origine humble de l'homme |
-| **Lis et ton Seigneur est le Très Noble** | Allah est le plus Généreux | Message de générosité et de don |
-| **Qui a enseigné par la plume** | Source du savoir | Importance de l'écriture |
-| **A enseigné à l'homme ce qu'il ne savait pas** | Allah est la source de tout savoir | Le savoir est une grâce d'Allah |
-
----
-
-## 🏠 Le Retour vers Khadîja — Couvre-moi !
-
-### 📜 La Scène du Retour
-
-> **Il descendit de la montagne** le cœur tremblant...
->
-> Son cœur battait violemment...
->
-> Que s'était-il passé ? Qui était-ce ?
->
-> **Il entra chez Khadîja** en tremblant...
->
-> Et dit d'une voix frissonnante :
-
-> **« Zammilûnî ! Zammilûnî ! »**
->
-> (Couvrez-moi ! Couvrez-moi !)
+| Leçon | Le texte |
+|-------|----------|
+| 📖 **Tout commence par Allah** | ﴿ Lis, au nom de ton Seigneur qui a créé ﴾ [Al-'Alaq : 1] |
+| ✍️ **Le savoir est un don** | ﴿ a enseigné à l'homme ce qu'il ne savait pas ﴾ [Al-'Alaq : 5] |
+| 🤝 **Le bien que l'on fait parle pour nous** | Khadīja : *« Allah ne t'humiliera jamais. Tu maintiens les liens de parenté… »* (al-Bukhārī 3) |
+| 🏠 **Le soutien des siens** | Elle le couvre, l'écoute, puis l'emmène chez Waraqa (al-Bukhārī 3) |
+| ⚔️ **La vérité dérange** | *« Jamais un homme n'a apporté ce que tu apportes sans être pris pour ennemi »* (al-Bukhārī 3) |
+| 📢 **Après la foi, l'appel** | ﴿ Lève-toi et avertis ﴾ [Al-Muddathir : 2] |
+| 🎧 **Écouter avant de réciter** | Il écoutait Gabriel, puis récitait comme lui (al-Bukhārī 5) |
 
 ---
 
-### 💬 Le Dialogue de l'Apaisement
+## 💭 Réflexion
 
-> **Khadîja** : Que s'est-il passé, Abû al-Qâsim ?
->
-> **Muhammad ﷺ** : « J'ai craint pour moi-même ! »
->
-> **Khadîja** (avec fermeté et sagesse) :
->
-> **« Non, par Allah ! Allah ne te déshonorera jamais ! »**
->
-> **« Tu maintiens les liens de parenté »** — tu préserves les relations familiales
->
-> **« Tu portes le fardeau des autres »** — tu aides le faible et le nécessiteux
->
-> **« Tu donnes à celui qui n'a rien »** — tu donnes à ceux qui ne possèdent rien
->
-> **« Tu reçois l'invité »** — tu honores les invités
->
-> **« Tu secours dans les épreuves de la vie »** — tu aides dans les difficultés
->
-> [Sahîh al-Bukhârî]
+Le premier mot descendu du ciel n'a pas été « combats », ni même « prie » : ce fut « Lis ». Et la première personne à l'entendre raconter cette nuit a répondu par une liste de bonnes actions. Et vous, quelle page lirez-vous ce soir, et quel bien ferez-vous demain, que l'on pourrait un jour rappeler de vous ?
 
 ---
 
-### 💎 Leçons de l'Attitude de Khadîja
+## 📚 Sources et Références
 
-| Leçon | Explication |
-|-------|-------------|
-| **Stabilité face au choc** | Elle ne paniqua pas, mais le rassura |
-| **Argument par le caractère** | Elle utilisa ses vertus comme preuve de la protection d'Allah |
-| **Soutien psychologique** | Elle lui offrit la sécurité émotionnelle |
-| **Sagesse** | Elle ne se moqua pas de lui ni ne le traita de menteur |
-| **Première croyante** | Elle le crut immédiatement sans hésitation |
+| Ouvrage | Auteur |
+|---------|--------|
+| **Sahih Al-Bukhari** — n° 2, 3, 4, 5, 3851, 4953 et 4954 | Imam Al-Bukhari |
+
+> 💡 **D'où viennent ces paroles ?** Chaque récit de cette leçon vient du Coran ou du *Ṣaḥīḥ* d'al-Bukhārī, avec son numéro. Les livres de Sîra ajoutent à cette nuit des dates, des lieux et des dialogues que les recueils authentiques ne rapportent pas : nous ne les avons pas repris. Pour aller plus loin, étudiez la Sîra auprès d'un maître : rapprochez-vous des savants et des enseignants de confiance de votre ville, et posez-leur vos questions. ﴿ Demandez donc aux gens du rappel si vous ne savez pas ﴾ [An-Nahl : 43]
 
 ---
 
-## 📖 Waraqah ibn Nawfal — La Confirmation
-
-### 👤 Qui était Waraqah ?
-
-| Information | Détail |
-|-------------|--------|
-| **Nom** | Waraqah ibn Nawfal ibn Asad |
-| **Lien** | Cousin de Khadîja |
-| **Religion** | Il s'était converti au christianisme avant l'Islam |
-| **Savoir** | Il lisait les Écritures en hébreu |
-| **Âge** | Un vieil homme aveugle |
-
----
-
-### 📜 La Rencontre avec Waraqah
-
-> **Khadîja l'emmena** chez son cousin Waraqah...
->
-> Le Prophète ﷺ lui raconta ce qu'il avait vu...
->
-> Waraqah dit :
-
-> **« C'est le Nâmûs qui a été révélé à Moïse ! »**
->
-> (Nâmûs = Jibrîl — le porteur de la Révélation)
->
-> **« Si seulement j'étais jeune et fort ! »**
->
-> **« Si seulement j'étais vivant quand ton peuple te chassera ! »**
-
----
-
-### 💬 Un Dialogue Important
-
-> **Muhammad ﷺ** (étonné) : « Vont-ils vraiment me chasser ?! »
->
-> **Waraqah** : « Oui ! Aucun homme n'a jamais apporté ce que tu apportes sans être combattu »
->
-> **« Et si je vis jusqu'à ce jour, je te soutiendrai d'un soutien total »**
-
-> 💡 **La Leçon** : Waraqah savait par les Écritures antérieures que les prophètes sont combattus par leurs peuples !
-
----
-
-### 🕯️ La Mort de Waraqah
-
-| Événement | Détail |
-|-----------|--------|
-| **Quand ?** | Peu après cette rencontre |
-| **Impact** | Il ne vécut pas le début de la prédication |
-| **Son sort** | Le Prophète ﷺ dit : « Je l'ai vu au Paradis vêtu de blanc » |
-
----
-
-## ⏸️ La Période d'Interruption — La Pause Douloureuse
-
-### 📅 La Durée
-
-| Information | Détail |
-|-------------|--------|
-| **Nom** | Fatrat al-Wahy (Interruption de la Révélation) |
-| **Durée** | Différents avis : jours, mois, ou jusqu'à 3 ans |
-| **Le plus probable** | Plusieurs mois |
-
----
-
-### 😔 La Souffrance du Prophète ﷺ
-
-> 📜 **La Scène** :
->
-> La Révélation s'interrompit...
->
-> Et le Prophète ﷺ attendait avec anxiété...
->
-> « Mon Seigneur m'a-t-il abandonné ? »
->
-> « Ai-je fait quelque chose de mal ? »
->
-> Au point qu'il allait au sommet des montagnes...
-
----
-
-### 💡 La Sagesse de l'Interruption
-
-| Sagesse | Explication |
-|---------|-------------|
-| **Le désir** | Pour augmenter son désir de la Révélation |
-| **La préparation** | Pour se préparer psychologiquement à la grande mission |
-| **La distinction** | Pour qu'il comprenne la différence entre la présence et l'absence de la Révélation |
-| **L'épreuve** | Pour tester sa patience et sa constance |
-
----
-
-## 🌟 Le Retour de la Révélation — Ô toi qui es couvert !
-
-### 📜 La Scène du Retour
-
-> **Le Hadith** : Le Prophète ﷺ dit :
->
-> « Alors que je marchais, j'entendis une voix du ciel »
->
-> « Je levai les yeux et voilà l'ange qui m'était venu à Hirâ' »
->
-> « Assis sur un trône entre le ciel et la terre »
->
-> « J'en fus terrifié et rentrai »
->
-> « Je dis : Couvrez-moi ! Couvrez-moi ! »
->
-> **Alors Allah révéla :**
-
----
-
-### 📜 Sourate Al-Muddaththir — Le Début de l'Appel
-
-> **« Ô toi qui es couvert ! ۞ Lève-toi et avertis ! ۞ Et ton Seigneur, glorifie-Le ! ۞ Et tes vêtements, purifie-les ! ۞ Et l'abomination, fuis-la ! »**
->
-> — **[Al-Muddaththir : 1-5]**
-
----
-
-### 💡 Analyse des Commandements
-
-| Commandement | Signification | Indication |
-|--------------|---------------|------------|
-| **Lève-toi et avertis** | Lève-toi et avertis les gens | Début de l'appel public |
-| **Et ton Seigneur, glorifie-Le** | Exalte Allah seul | Le Tawhîd en premier |
-| **Et tes vêtements, purifie-les** | Pureté extérieure et intérieure | La pureté est condition de l'appel |
-| **Et l'abomination, fuis-la** | Abandonne les idoles | Rupture avec la Jâhiliyya |
-
-> 💡 **Après ces versets** : La Révélation continua sans interruption jusqu'à la mort du Prophète ﷺ !
-
----
-
-## 📊 Résumé : Les Étapes de la Première Révélation
-
-| Étape | Événement | Résultat |
-|-------|-----------|----------|
-| 1️⃣ | Le Tahannuth dans la grotte de Hirâ' | Préparation spirituelle |
-| 2️⃣ | Descente de Jibrîl avec « Lis » | Début de la Révélation |
-| 3️⃣ | Retour vers Khadîja | Soutien et apaisement |
-| 4️⃣ | Rencontre avec Waraqah ibn Nawfal | Confirmation |
-| 5️⃣ | Interruption de la Révélation | Attente et préparation |
-| 6️⃣ | Révélation de « Al-Muddaththir » | Début de l'appel |
-
----
-
-## 📝 Résumé des Points Clés
-
-| Point | À Retenir |
-|-------|-----------|
-| 1️⃣ | Premiers versets révélés : **Sourate Al-'Alaq** (Lis) — Ramadan 610 |
-| 2️⃣ | Le lieu : **Grotte de Hirâ'** — Mont de la Lumière |
-| 3️⃣ | **Khadîja** fut la première à le rassurer et la première à croire |
-| 4️⃣ | **Waraqah ibn Nawfal** confirma que c'était le Nâmûs (Jibrîl) |
-| 5️⃣ | **L'interruption de la Révélation** — pause pour une sagesse divine |
-| 6️⃣ | **Al-Muddaththir** — début de l'ordre d'avertir et d'appeler |
-
----
-
-## ❓ Questions de Réflexion
-
-1. **Pourquoi** le premier mot du Coran fut-il « Lis » ?
-
-2. **Comment** Khadîja utilisa-t-elle le caractère du Prophète ﷺ pour prouver qu'Allah ne le déshonorera pas ?
-
-3. **Quelle** est la sagesse de l'interruption de la Révélation ?
-
-4. **Pourquoi** Waraqah dit-il « Ton peuple te chassera » ?
-
-5. **Comment** nous inspirer du soutien de Khadîja dans notre vie conjugale ?
-
----
-
-## 📚 Sources
-
-| Livre | Auteur |
-|-------|--------|
-| *Sahîh al-Bukhârî* | Livre du Début de la Révélation |
-| *Sahîh Muslim* | Livre de la Foi |
-| *As-Sîra an-Nabawiyya* | Ibn Hishâm |
-| *Ar-Rahîq al-Makhtûm* | Al-Mubârakfûrî |
-
----
-
-**Dans la prochaine leçon :** 👥 Les Premiers Musulmans — Qui crut en premier ?
-
----
-
-**Et Allah sait mieux**
-
-**رَبِّ زِدْنِي عِلْمًا**
+**والله أعلم**
 `

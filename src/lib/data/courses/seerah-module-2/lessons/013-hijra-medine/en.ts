@@ -1,519 +1,213 @@
-export const content = `
-# 🕌 The Hijra to Medina — The Beginning of a New Era
+/**
+ * Lesson 013 — The Hijra to Medina
+ * Module 2: The Revelation in Mecca
+ * English version: authentic opening scene, numbered reports from the authentic collections
+ */
 
-> **﴿ If you do not help him, Allah has already helped him when those who disbelieved expelled him, the second of two. When they were in the cave, he said to his companion: "Do not grieve, for Allah is with us." Then Allah sent down His tranquility upon him and supported him with soldiers you did not see ﴾**
-> — **Surah At-Tawba, verse 40**
+export const content = `# 🕌 The Hijra: "Two of Whom Allah Is the Third"
 
----
+> Noon, at the height of the heat. 'Ā'isha and her family are sitting in Abū Bakr's house. Someone announces: *"Here is the Messenger of Allah ﷺ, his face covered."* He never comes at that hour. Abū Bakr understands at once: *"May my father and mother be his ransom! By Allah, only a serious matter brings him at this hour."* (al-Bukhārī 3905)
 
-## 📍 Prelude — Preparing for the Hijra
-
-After thirteen years of preaching in Mecca, after Al-Isra wal-Mi'raj, a new phase was beginning. Medina (Yathrib) awaited the light coming from Mecca.
-
----
-
-## 🤝 The First Pledge of Aqaba (621)
-
-### The First Meeting
-
-During the pilgrimage season, the Prophet ﷺ met six men from the Khazraj tribe of Yathrib:
-
-> 📜 **The Scene**:
+> **« فَجَاءَ رَسُولُ اللَّهِ ﷺ فَاسْتَأْذَنَ، فَأُذِنَ لَهُ فَدَخَلَ، فَقَالَ النَّبِيُّ ﷺ لأَبِي بَكْرٍ أَخْرِجْ مَنْ عِنْدَكَ . فَقَالَ أَبُو بَكْرٍ إِنَّمَا هُمْ أَهْلُكَ بِأَبِي أَنْتَ يَا رَسُولَ اللَّهِ. قَالَ فَإِنِّي قَدْ أُذِنَ لِي فِي الْخُرُوجِ . فَقَالَ أَبُو بَكْرٍ الصَّحَابَةُ بِأَبِي أَنْتَ يَا رَسُولَ اللَّهِ. قَالَ رَسُولُ اللَّهِ ﷺ نَعَمْ . قَالَ أَبُو بَكْرٍ فَخُذْ بِأَبِي أَنْتَ يَا رَسُولَ اللَّهِ إِحْدَى رَاحِلَتَىَّ هَاتَيْنِ. قَالَ رَسُولُ اللَّهِ ﷺ بِالثَّمَنِ »**
 >
-> The Prophet ﷺ sat with these men at Al-Aqaba. They listened to his words, and he recited Quran to them. They looked at each other and said:
+> *"The Messenger of Allah ﷺ came, asked permission to enter, and entered. The Prophet ﷺ said to Abū Bakr: 'Send out those who are with you.' Abū Bakr said: 'They are only your family, may my father be your ransom, O Messenger of Allah.' He said: 'I have been given permission to leave.' Abū Bakr said: 'Your company, may my father be your ransom, O Messenger of Allah?' The Messenger of Allah ﷺ said: 'Yes.' Abū Bakr said: 'Then take, may my father be your ransom, O Messenger of Allah, one of these two she-camels of mine.' The Messenger of Allah ﷺ said: 'For its price.'"*
 >
-> *"By Allah, this is the prophet the Jews have been threatening us with! Let us not let them get to him before us!"*
->
-> They believed in him and returned to Yathrib as preachers of Islam.
+> — **[Al-Bukhari (3905)]**
+
+Thirteen years after the first revelation (al-Bukhārī 3851), the hour of departure has come. This lesson tells how Mecca was left behind, and how Medina opened its gates.
 
 ---
 
-### The First Pledge of Aqaba (12 men)
+## 🌴 A Land of Palm Trees
 
-The following year, twelve men from Yathrib came and pledged allegiance to the Prophet ﷺ on:
+Even before the departure, the Prophet ﷺ had said to the Muslims:
 
-| Article | Meaning |
-|---------|---------|
-| **Not to associate anything with Allah** | Pure monotheism |
-| **Not to steal** | Protection of property |
-| **Not to commit adultery** | Protection of honor |
-| **Not to kill our children** | Prohibition of infanticide |
-| **Not to slander** | Prohibition of lying |
-| **Not to disobey in what is good** | Obedience in virtue |
+> **« إِنِّي أُرِيتُ دَارَ هِجْرَتِكُمْ ذَاتَ نَخْلٍ بَيْنَ لاَبَتَيْنِ . وَهُمَا الْحَرَّتَانِ »**
+>
+> *"I have been shown the land of your emigration: a land of palm trees between two tracts of black stones (that is, the two ḥarra)."*
+>
+> — **[Al-Bukhari (3905)]**
 
-> 💬 This is called **"the Pledge of Women"** because it did not include fighting.
+Why Medina? The Prophet ﷺ had been seeking, wherever people gathered, someone to take him to his people: *"Is there no man who will take me to his people? For Quraysh have prevented me from conveying the word of my Lord"* (Abu Dawud 4734). It was men from Medina who answered. And 'Ā'isha saw the hand of Allah even in their past misfortunes:
 
-The Prophet ﷺ sent with them **Mus'ab ibn 'Umayr** to teach them Islam — the first ambassador of Islam!
-
----
-
-## 🤝 The Second Pledge of Aqaba (622)
-
-### The Great Delegation
-
-The following year, a huge delegation came from Yathrib:
-
-| Number | Details |
-|--------|---------|
-| **73 men** | From the Aws and Khazraj |
-| **2 women** | Nusayba bint Ka'b and Asma bint 'Amr |
-| **Location** | Al-Aqaba, at night, in secret |
-| **Time** | The days of Tashriq |
+> **« كَانَ يَوْمُ بُعَاثَ يَوْمًا قَدَّمَهُ اللَّهُ لِرَسُولِهِ ﷺ فَقَدِمَ رَسُولُ اللَّهِ ﷺ وَقَدِ افْتَرَقَ مَلَؤُهُمْ، وَقُتِلَتْ سَرَوَاتُهُمْ، وَجُرِّحُوا، فَقَدَّمَهُ اللَّهُ لِرَسُولِهِ ﷺ فِي دُخُولِهِمْ فِي الإِسْلاَمِ »**
+>
+> *"The day of Bu'āth was a day Allah had prepared in advance for His Messenger ﷺ. When the Messenger of Allah ﷺ arrived, their assemblies were divided, their leaders killed, and they themselves wounded. Allah had prepared it for His Messenger ﷺ, so that they would enter Islam."*
+>
+> — **[Al-Bukhari (3777)]**
 
 ---
 
-### The Content of the Pledge
+## 🤝 The Night of al-'Aqaba
 
-> 📜 **The Scene**:
+Men from Medina then came to pledge allegiance to the Prophet ﷺ, by night, at al-'Aqaba. 'Ubāda ibn aṣ-Ṣāmit was one of them:
+
+> **« إِنِّي مِنَ النُّقَبَاءِ الَّذِينَ بَايَعُوا رَسُولَ اللَّهِ ﷺ. وَقَالَ بَايَعْنَاهُ عَلَى أَنْ لاَ نُشْرِكَ بِاللَّهِ شَيْئًا، وَلاَ نَسْرِقَ، وَلاَ نَزْنِيَ، وَلاَ نَقْتُلَ النَّفْسَ الَّتِي حَرَّمَ اللَّهُ، وَلاَ نَنْتَهِبَ، وَلاَ نَعْصِيَ بِالْجَنَّةِ إِنْ فَعَلْنَا ذَلِكَ، فَإِنْ غَشِينَا مِنْ ذَلِكَ شَيْئًا كَانَ قَضَاءُ ذَلِكَ إِلَى اللَّهِ »**
 >
-> In the darkness of night, the Ansar crept to Al-Aqaba. The Prophet ﷺ came accompanied by his uncle Al-Abbas (who was not yet Muslim but wanted to protect his nephew).
+> *"I am one of the representatives who pledged allegiance to the Messenger of Allah ﷺ. We pledged to him not to associate anything with Allah, not to steal, not to commit fornication, not to kill the soul Allah has made sacred, not to plunder, not to disobey, in exchange for Paradise if we did so. And if we committed any of these faults, its judgement would rest with Allah."*
 >
-> Al-Abbas said: *"O assembly of Khazraj! Muhammad is from us as you know, and we have protected him from his people. He enjoys honor among his people and protection in his land. Yet he has insisted on joining you. If you think you can fulfill your promises to him and protect him from his adversaries, then assume what you have taken upon yourselves. But if you think you will surrender him and abandon him after he comes to you, then leave him now!"*
+> — **[Al-Bukhari (3893)]**
 
-**Al-Bara ibn Ma'rur** — the eldest among them — stood and said:
-
-> *"Accept our pledge, O Messenger of Allah! By Allah, we are people of war and people of arms, we inherited this from generation to generation!"*
-
----
-
-### The Conditions of the Pledge
-
-They pledged allegiance to the Prophet ﷺ on:
-
-| Condition | Meaning |
-|-----------|---------|
-| **Listening and obeying** | In energy and fatigue |
-| **Spending** | In hardship and ease |
-| **Enjoining good and forbidding evil** | Constant preaching |
-| **Standing for Allah** | Without fearing anyone's blame |
-| **Supporting the Prophet ﷺ** | As they defend their women and children |
-
-> 💬 The Prophet ﷺ said: *"I give you my pledge that you will protect me as you protect your women and children"*
->
-> Al-Bara took his hand and said: *"Yes! By the One who sent you with truth as a prophet, we will protect you as we protect our families! Accept our pledge, O Messenger of Allah, we are sons of war!"*
+Jābir ibn 'Abd Allāh would say: *"I, my father and my maternal uncle are among the people of al-'Aqaba"* (al-Bukhārī 3891). And Ka'b ibn Mālik, years later, would not have exchanged it for Badr: *"I was present with the Messenger of Allah ﷺ on the night of al-'Aqaba, when we made our covenant upon Islam, and I would not wish to have the battle of Badr in its place"* (al-Bukhārī 4418).
 
 ---
 
-### The Twelve Representatives
+## 🚶 The First Ones Leave
 
-The Prophet ﷺ chose twelve representatives — guarantors for their people:
+The Muslims began to emigrate, and most of those who had emigrated to Abyssinia came back towards Medina (al-Bukhārī 3905). Al-Barā' ibn 'Āzib, who lived in Medina, saw them arrive:
 
-| From Khazraj (9) | From Aws (3) |
-|------------------|--------------|
-| As'ad ibn Zurara | Usayd ibn Hudayr |
-| Sa'd ibn ar-Rabi' | Sa'd ibn Khaythama |
-| Abdullah ibn Rawaha | Rifa'a ibn 'Abd al-Mundhir |
-| Al-Bara ibn Ma'rur | |
-| Abdullah ibn 'Amr | |
-| 'Ubada ibn as-Samit | |
-| Sa'd ibn 'Ubada | |
-| Al-Mundhir ibn 'Amr | |
-| Rafi' ibn Malik | |
+> **« أَوَّلُ مَنْ قَدِمَ عَلَيْنَا مُصْعَبُ بْنُ عُمَيْرٍ وَابْنُ أُمِّ مَكْتُومٍ، وَكَانَا يُقْرِئَانِ النَّاسَ، فَقَدِمَ بِلاَلٌ وَسَعْدٌ وَعَمَّارُ بْنُ يَاسِرٍ، ثُمَّ قَدِمَ عُمَرُ بْنُ الْخَطَّابِ فِي عِشْرِينَ مِنْ أَصْحَابِ النَّبِيِّ ﷺ »**
+>
+> *"The first to come to us were Muṣ'ab ibn 'Umayr and Ibn Umm Maktūm, and they taught people the Quran. Then came Bilāl, Sa'd and 'Ammār ibn Yāsir, then 'Umar ibn al-Khaṭṭāb with twenty of the Companions of the Prophet ﷺ."*
+>
+> — **[Al-Bukhari (3925)]**
 
-> 💬 The Prophet ﷺ told them: *"You are the guarantors for your people as the disciples were for 'Isa son of Maryam, and I am the guarantor for my people"*
+Abū Bakr also got ready to leave. The Prophet ﷺ held him back: *"Gently, I hope to be given permission."* Abū Bakr stayed in order to accompany him, and for four months fed two she-camels for the journey (al-Bukhārī 3905).
 
 ---
 
-## 🚶 The Beginning of the Hijra
+## 🗡️ The Plot
 
-### Permission to Migrate
+In Mecca, the Prophet's ﷺ enemies were not idle. The Quran recalls it:
 
-After the pledge, the Prophet ﷺ permitted the Muslims to migrate to Medina:
-
-> 💬 He ﷺ said: *"I have been shown your land of emigration: a land of palm trees between two volcanic tracts"* — the two Harras (black basaltic lands)
-
-The Muslims began leaving secretly, individually and in groups, leaving behind their homes and wealth.
-
----
-
-### The First Emigrants
-
-| Companion | His Story |
-|-----------|-----------|
-| **Abu Salama** | The first to emigrate, separated from his wife and son |
-| **Suhayb ar-Rumi** | Left all his wealth to Quraysh to be allowed to leave |
-| **'Umar ibn al-Khattab** | Emigrated openly, defying Quraysh |
-| **'Ayyash ibn Abi Rabi'a** | Was deceived and brought back to Mecca in chains |
-
-> 📜 **Suhayb's Story**:
+> **﴿ وَإِذْ يَمْكُرُ بِكَ الَّذِينَ كَفَرُوا لِيُثْبِتُوكَ أَوْ يَقْتُلُوكَ أَوْ يُخْرِجُوكَ ۚ وَيَمْكُرُونَ وَيَمْكُرُ اللَّهُ ۖ وَاللَّهُ خَيْرُ الْمَاكِرِينَ ﴾**
 >
-> When Suhayb wanted to emigrate, Quraysh said to him: *"You came to us poor and insignificant, your wealth grew among us, you reached what you reached, and now you want to leave with your wealth and your life?! By Allah, that will not happen!"*
+> *"And [remember, O Muhammad], when those who disbelieved plotted against you to restrain you or kill you or evict you [from Makkah]. But they plan, and Allah plans. And Allah is the best of planners."*
 >
-> Suhayb said: *"What if I gave you my wealth, would you let me go?"*
->
-> They said: *"Yes!"*
->
-> He told them where all his wealth was hidden and left.
->
-> When the news reached the Prophet ﷺ, he said: *"Suhayb has profited! Suhayb has profited!"*
+> — **[Al-Anfal : 30]**
 
 ---
 
-## 🗡️ Quraysh's Plot to Kill the Prophet ﷺ
+## 🎒 "She of the Two Belts"
 
-### The Meeting at Dar an-Nadwa
+Then came that noon when the Prophet ﷺ knocked at Abū Bakr's door. Everything had to be prepared as quickly as possible (al-Bukhārī 3905). Asmā', Abū Bakr's daughter, relates:
 
-When Quraysh saw that the Muslims were emigrating, they feared that Muhammad ﷺ would join them and become stronger. They gathered at **Dar an-Nadwa** to deliberate:
-
-> 📜 **The Scene**:
+> **« صَنَعْتُ سُفْرَةَ رَسُولِ اللَّهِ ﷺ فِي بَيْتِ أَبِي بَكْرٍ حِينَ أَرَادَ أَنْ يُهَاجِرَ إِلَى الْمَدِينَةِ، قَالَتْ فَلَمْ نَجِدْ لِسُفْرَتِهِ وَلاَ لِسِقَائِهِ مَا نَرْبِطُهُمَا بِهِ، فَقُلْتُ لأَبِي بَكْرٍ وَاللَّهِ مَا أَجِدُ شَيْئًا أَرْبِطُ بِهِ إِلاَّ نِطَاقِي. قَالَ فَشُقِّيهِ بِاثْنَيْنِ، فَارْبِطِيهِ بِوَاحِدٍ السِّقَاءَ وَبِالآخَرِ السُّفْرَةَ. فَفَعَلْتُ، فَلِذَلِكَ سُمِّيَتْ ذَاتَ النِّطَاقَيْنِ »**
 >
-> The chiefs of Quraysh sat to discuss:
+> *"I prepared the provisions of the Messenger of Allah ﷺ in Abū Bakr's house, when he wanted to emigrate to Medina. We could find nothing to tie his bag of provisions or his waterskin with. I said to Abū Bakr: 'By Allah, I can find nothing to tie them with but my belt.' He said: 'Cut it in two: tie the waterskin with one, and the bag with the other.' I did so, and that is why she was called 'she of the two belts'."*
 >
-> — **One of them**: Let us imprison him in a house and seal the exits until he dies!
-> — **Iblis** (in the form of an elderly man from Najd): No! His companions will come and free him!
->
-> — **Another**: Let us expel him from our land and banish him!
-> — **Iblis**: No! Haven't you seen the sweetness of his speech? He will go to others and rally them against you!
->
-> — **Abu Jahl**: I propose that we take from each tribe a strong young man, give each one a sharp sword, then they go to him and strike him as one man, killing him! Thus his blood will be dispersed among the tribes, and Banu 'Abd Manaf will not be able to fight all of Quraysh, so they will accept blood money!
->
-> — **Iblis**: This is the plan! There is no other!
+> — **[Al-Bukhari (2979)]**
 
 ---
 
-### The Revelation Descends
+## 🕳️ The Cave of Thawr
 
-Allah revealed to His Prophet ﷺ their plot:
+> **« ثُمَّ لَحِقَ رَسُولُ اللَّهِ ﷺ وَأَبُو بَكْرٍ بِغَارٍ فِي جَبَلِ ثَوْرٍ فَكَمَنَا فِيهِ ثَلاَثَ لَيَالٍ، يَبِيتُ عِنْدَهُمَا عَبْدُ اللَّهِ بْنُ أَبِي بَكْرٍ وَهْوَ غُلاَمٌ شَابٌّ ثَقِفٌ لَقِنٌ، فَيُدْلِجُ مِنْ عِنْدِهِمَا بِسَحَرٍ، فَيُصْبِحُ مَعَ قُرَيْشٍ بِمَكَّةَ كَبَائِتٍ، فَلاَ يَسْمَعُ أَمْرًا يُكْتَادَانِ بِهِ إِلاَّ وَعَاهُ، حَتَّى يَأْتِيَهُمَا بِخَبَرِ ذَلِكَ حِينَ يَخْتَلِطُ الظَّلاَمُ، وَيَرْعَى عَلَيْهِمَا عَامِرُ بْنُ فُهَيْرَةَ مَوْلَى أَبِي بَكْرٍ مِنْحَةً مِنْ غَنَمٍ، فَيُرِيحُهَا عَلَيْهِمَا حِينَ يَذْهَبُ سَاعَةٌ مِنَ الْعِشَاءِ، فَيَبِيتَانِ فِي رِسْلٍ وَهْوَ لَبَنُ مِنْحَتِهِمَا وَرَضِيفِهِمَا، حَتَّى يَنْعِقَ بِهَا عَامِرُ بْنُ فُهَيْرَةَ بِغَلَسٍ »**
+>
+> *"Then the Messenger of Allah ﷺ and Abū Bakr reached a cave in the mountain of Thawr and hid there for three nights. 'Abd Allāh ibn Abī Bakr spent the night with them; he was a sharp and intelligent young man. He would leave them before dawn and be with Quraysh in Mecca in the morning, as if he had slept there. He heard no plot hatched against them without retaining it, and he would come and report it to them when darkness fell. 'Āmir ibn Fuhayra, Abū Bakr's freedman, grazed a flock of milch ewes near them and brought them to them an hour after nightfall; they would spend the night drinking their fresh milk, until 'Āmir called the flock away, still in the darkness of dawn."*
+>
+> — **[Al-Bukhari (3905)]**
 
-> **﴿ And when those who disbelieved plotted against you to imprison you, or kill you, or expel you. They plot and Allah plots, and Allah is the best of planners ﴾**
-> — Surah Al-Anfal, verse 30
+A whole household at the service of the journey: Asmā' prepares the provisions, 'Abd Allāh brings the news, 'Āmir feeds the two men. For the road, they hired an experienced guide from the Banū ad-Dīl, *"who was still of the religion of the disbelievers of Quraysh"*; they trusted him and handed him their mounts (al-Bukhārī 3905).
 
-And he was permitted to emigrate.
+The pursuers came right up to them: Abū Bakr could see *"the feet of the polytheists above our heads, while we were in the cave"* (Muslim 2381). He relates:
+
+> **« لَوْ أَنَّ أَحَدَهُمْ نَظَرَ تَحْتَ قَدَمَيْهِ لأَبْصَرَنَا. فَقَالَ مَا ظَنُّكَ يَا أَبَا بَكْرٍ بِاثْنَيْنِ اللَّهُ ثَالِثُهُمَا »**
+>
+> *"I said to the Prophet ﷺ while I was in the cave: 'If one of them looked beneath his feet, he would see us.' He said: 'What do you think, Abū Bakr, of two of whom Allah is the third?'"*
+>
+> — **[Al-Bukhari (3653)]**
+
+> **﴿ إِلَّا تَنْصُرُوهُ فَقَدْ نَصَرَهُ اللَّهُ إِذْ أَخْرَجَهُ الَّذِينَ كَفَرُوا ثَانِيَ اثْنَيْنِ إِذْ هُمَا فِي الْغَارِ إِذْ يَقُولُ لِصَاحِبِهِ لَا تَحْزَنْ إِنَّ اللَّهَ مَعَنَا ﴾**
+>
+> *"If you do not aid the Prophet - Allah has already aided him when those who disbelieved had driven him out [of Makkah] as one of two, when they were in the cave and he said to his companion, “Do not grieve; indeed Allah is with us.”"*
+>
+> — **[At-Tawbah : 40]**
 
 ---
 
-## 🌙 The Night of the Hijra
+## 🐎 Surāqa: the Pursuer Who Became a Protector
 
-### 'Ali in the Prophet's ﷺ Bed
+Quraysh had promised the blood-money for each to whoever brought back the Prophet ﷺ and Abū Bakr, dead or alive. Surāqa ibn Ju'shum, of the tribe of Mudlij, learned that travellers had been seen on the coastal road. He pretended not to believe it, then set off in secret on his horse, spear in hand (al-Bukhārī 3906). He tells what followed:
 
-> 📜 **The Scene**:
+> **« حَتَّى إِذَا سَمِعْتُ قِرَاءَةَ رَسُولِ اللَّهِ ﷺ وَهْوَ لاَ يَلْتَفِتُ، وَأَبُو بَكْرٍ يُكْثِرُ الاِلْتِفَاتَ سَاخَتْ يَدَا فَرَسِي فِي الأَرْضِ حَتَّى بَلَغَتَا الرُّكْبَتَيْنِ، فَخَرَرْتُ عَنْهَا ثُمَّ زَجَرْتُهَا فَنَهَضَتْ، فَلَمْ تَكَدْ تُخْرِجُ يَدَيْهَا، فَلَمَّا اسْتَوَتْ قَائِمَةً، إِذَا لأَثَرِ يَدَيْهَا عُثَانٌ سَاطِعٌ فِي السَّمَاءِ مِثْلُ الدُّخَانِ، فَاسْتَقْسَمْتُ بِالأَزْلاَمِ، فَخَرَجَ الَّذِي أَكْرَهُ، فَنَادَيْتُهُمْ بِالأَمَانِ فَوَقَفُوا، فَرَكِبْتُ فَرَسِي حَتَّى جِئْتُهُمْ، وَوَقَعَ فِي نَفْسِي حِينَ لَقِيتُ مَا لَقِيتُ مِنَ الْحَبْسِ عَنْهُمْ أَنْ سَيَظْهَرُ أَمْرُ رَسُولِ اللَّهِ ﷺ فَقُلْتُ لَهُ إِنَّ قَوْمَكَ قَدْ جَعَلُوا فِيكَ الدِّيَةَ. وَأَخْبَرْتُهُمْ أَخْبَارَ مَا يُرِيدُ النَّاسُ بِهِمْ، وَعَرَضْتُ عَلَيْهِمِ الزَّادَ وَالْمَتَاعَ، فَلَمْ يَرْزَآنِي وَلَمْ يَسْأَلاَنِي إِلاَّ أَنْ قَالَ أَخْفِ عَنَّا »**
 >
-> That blessed night, the Prophet ﷺ came to Abu Bakr's house at an unusual hour — at noon.
+> *"When I heard the recitation of the Messenger of Allah ﷺ, who did not look round, while Abū Bakr kept looking round, my horse's forelegs sank into the ground up to the knees, and I fell. I scolded it, it got up, and it could barely free its legs. When it stood upright, dust rose from the traces of its legs up to the sky, like smoke. I drew lots with the arrows, and out came the one I hated. So I called out to them, promising them safety, and they stopped. I rode up to them. Given what had kept me from reaching them, I understood that the cause of the Messenger of Allah ﷺ would prevail. I said to him: 'Your people have put a price on your head.' I told them what people intended to do to them, and I offered them provisions and goods. They took nothing from me and asked nothing of me, except this: 'Keep our secret.'"*
 >
-> Abu Bakr said: *"The Messenger of Allah ﷺ does not come at this hour except for an important matter!"*
->
-> The Prophet ﷺ entered and said: *"Send out those who are with you"*
->
-> Abu Bakr said: *"They are only my two daughters, O Messenger of Allah!"* ('Aisha and Asma)
->
-> He ﷺ said: *"Do you know that I have been given permission to leave?"*
->
-> Abu Bakr said: *"Companionship, O Messenger of Allah!"*
->
-> He ﷺ said: *"Companionship"*
->
-> Abu Bakr wept from joy! 'Aisha said: *"By Allah, I never knew before that day that anyone could weep from joy until I saw Abu Bakr weeping that day!"*
+> — **[Al-Bukhari (3906)]**
+
+Anas relates, of a horseman who caught up with them on the way and whose mount threw him to the ground: *"At the start of the day he was striving against the Prophet of Allah ﷺ; at the end of the day he was his guard"* (al-Bukhārī 3911).
 
 ---
 
-### The Young Men Surround the House
+## 🌅 "The Messenger of Allah Has Arrived!"
 
-> 📜 **The Scene**:
+The Prophet ﷺ arrived in Medina with Abū Bakr riding behind him. Anas relates:
+
+> **« وَأَبُو بَكْرٍ شَيْخٌ يُعْرَفُ، وَنَبِيُّ اللَّهِ ﷺ شَابٌّ لاَ يُعْرَفُ، قَالَ فَيَلْقَى الرَّجُلُ أَبَا بَكْرٍ فَيَقُولُ يَا أَبَا بَكْرٍ، مَنْ هَذَا الرَّجُلُ الَّذِي بَيْنَ يَدَيْكَ فَيَقُولُ هَذَا الرَّجُلُ يَهْدِينِي السَّبِيلَ. قَالَ فَيَحْسِبُ الْحَاسِبُ أَنَّهُ إِنَّمَا يَعْنِي الطَّرِيقَ، وَإِنَّمَا يَعْنِي سَبِيلَ الْخَيْرِ »**
 >
-> Young men from every tribe gathered around the Prophet's ﷺ house, swords drawn, waiting for him to come out so they could strike him as one.
+> *"Abū Bakr was an older man whom people knew, and the Prophet of Allah ﷺ a younger man whom people did not know. A man would meet Abū Bakr and ask him: 'Abū Bakr, who is this man in front of you?' He would answer: 'This man guides me on the way.' The listener thought he meant the road; he meant the way of goodness."*
 >
-> The Prophet ﷺ ordered 'Ali رضي الله عنه to sleep in his bed and cover himself with his green cloak.
+> — **[Al-Bukhari (3911)]**
+
+The Anṣār came to meet him: *"Ride on, safe and obeyed!"* And people began to cry out in Medina: *"The Prophet of Allah has arrived!"* (al-Bukhārī 3911). Al-Barā' relates:
+
+> **« فَمَا رَأَيْتُ أَهْلَ الْمَدِينَةِ فَرِحُوا بِشَىْءٍ فَرَحَهُمْ بِرَسُولِ اللَّهِ ﷺ، حَتَّى جَعَلَ الإِمَاءُ يَقُلْنَ قَدِمَ رَسُولُ اللَّهِ ﷺ »**
 >
-> He told him: *"Sleep in my bed and cover yourself with my green Hadrami cloak. Sleep in it, for nothing you dislike will reach you from them"*
+> *"I never saw the people of Medina rejoice at anything as they rejoiced at the Messenger of Allah ﷺ, so much so that the little servant girls were saying: 'The Messenger of Allah ﷺ has arrived!'"*
+>
+> — **[Al-Bukhari (3925)]**
 
 ---
 
-### The Miraculous Exit
+## 🧱 The Mosque, by Their Own Hands
 
-> 📜 **The Scene**:
+Anas tells what came next:
+
+> **« لَمَّا قَدِمَ رَسُولُ اللَّهِ ﷺ الْمَدِينَةَ، نَزَلَ فِي عُلْوِ الْمَدِينَةِ فِي حَىٍّ يُقَالُ لَهُمْ بَنُو عَمْرِو بْنِ عَوْفٍ ـ قَالَ ـ فَأَقَامَ فِيهِمْ أَرْبَعَ عَشْرَةَ لَيْلَةً، ثُمَّ أَرْسَلَ إِلَى مَلإِ بَنِي النَّجَّارِ ـ قَالَ ـ فَجَاءُوا مُتَقَلِّدِي سُيُوفِهِمْ، قَالَ وَكَأَنِّي أَنْظُرُ إِلَى رَسُولِ اللَّهِ ﷺ عَلَى رَاحِلَتِهِ، وَأَبُو بَكْرٍ رِدْفَهُ، وَمَلأُ بَنِي النَّجَّارِ حَوْلَهُ حَتَّى أَلْقَى بِفِنَاءِ أَبِي أَيُّوبَ، قَالَ فَكَانَ يُصَلِّي حَيْثُ أَدْرَكَتْهُ الصَّلاَةُ، وَيُصَلِّي فِي مَرَابِضِ الْغَنَمِ، قَالَ ثُمَّ إِنَّهُ أَمَرَ بِبِنَاءِ الْمَسْجِدِ، فَأَرْسَلَ إِلَى مَلإِ بَنِي النَّجَّارِ، فَجَاءُوا فَقَالَ يَا بَنِي النَّجَّارِ، ثَامِنُونِي حَائِطَكُمْ هَذَا . فَقَالُوا لاَ، وَاللَّهِ لاَ نَطْلُبُ ثَمَنَهُ إِلاَّ إِلَى اللَّهِ »**
 >
-> The Prophet ﷺ came out of his house while the men waited at his door. He took a handful of dust and threw it on their heads while reciting:
+> *"When the Messenger of Allah ﷺ arrived in Medina, he stayed in the upper part of Medina, among a clan called the Banū 'Amr ibn 'Awf, and remained with them fourteen nights. Then he sent for the leading men of the Banū an-Najjār: they came with their swords at their sides. It is as if I can still see the Messenger of Allah ﷺ on his mount, Abū Bakr behind him, and the leading men of the Banū an-Najjār around him, until he stopped in the courtyard of Abū Ayyūb. He prayed wherever the prayer found him, and even prayed in the sheep pens. Then he ordered the mosque to be built. He sent for the leading men of the Banū an-Najjār and said: 'Banū an-Najjār, sell me this walled garden of yours.' They said: 'No, by Allah! We seek its price from none but Allah.'"*
 >
-> **﴿ And We have put a barrier before them and a barrier behind them, and We have covered them so they cannot see ﴾**
->
-> He passed among them and they did not see him! Allah took away their sight!
->
-> They kept waiting until morning. When the sun rose, 'Ali got up from the bed!
->
-> They shouted: *"Where is Muhammad?!"*
->
-> 'Ali said: *"Was I his keeper?! You told him to leave, so he left!"*
+> — **[Al-Bukhari (3932)]**
+
+They carried the stones while chanting, and the Messenger of Allah ﷺ was with them: *"O Allah, there is no good but the good of the Hereafter: so help the Anṣār and the Emigrants!"* (al-Bukhārī 3932).
 
 ---
 
-## 🕳️ The Cave of Thawr — Three Days of Miracles
+## 📅 The Start of the Calendar
 
-### The Path to the Cave
+When the Muslims counted the years, they started neither from the first revelation, nor from the death of the Prophet ﷺ. Sahl ibn Sa'd relates:
 
-> 📜 **The Scene**:
+> **« مَا عَدُّوا مِنْ مَبْعَثِ النَّبِيِّ ﷺ وَلاَ مِنْ وَفَاتِهِ، مَا عَدُّوا إِلاَّ مِنْ مَقْدَمِهِ الْمَدِينَةَ »**
 >
-> The Prophet ﷺ and Abu Bakr walked southward — in the opposite direction of Medina — toward Mount Thawr. Abu Bakr walked sometimes in front of him, sometimes behind him.
+> *"They did not count from the sending of the Prophet ﷺ, nor from his death: they counted only from his arrival in Medina."*
 >
-> The Prophet ﷺ asked him: *"What is the matter with you, O Abu Bakr?"*
->
-> He said: *"I think of the pursuers and walk behind you, then I think of ambushers and walk in front of you!"*
->
-> When they reached the cave, Abu Bakr said: *"Stay here, O Messenger of Allah, until I check the cave for you"*
->
-> He entered first and examined every crack and hole, plugging some with pieces of his garment, then he permitted the Prophet ﷺ to enter.
+> — **[Al-Bukhari (3934)]**
+
+The Muslim calendar does not begin with a victory, but with a departure.
 
 ---
 
-### The Pursuit
+## 📚 What the Hijra Teaches Us
 
-Quraysh announced a huge reward:
-
-| Reward | Details |
-|--------|---------|
-| **100 camels** | For whoever brings Muhammad dead or alive |
-| **100 camels** | For whoever brings Abu Bakr dead or alive |
-
-Quraysh's horsemen set out in every direction searching for them...
-
----
-
-### At the Cave Entrance
-
-> 📜 **The Scene**:
->
-> The polytheists reached the entrance of the cave! Abu Bakr was trembling. He looked and saw their feet!
->
-> He whispered: *"O Messenger of Allah! If one of them looked under his feet, he would see us!"*
->
-> The Prophet ﷺ said with complete serenity: *"O Abu Bakr, what do you think of two whose third is Allah?"*
+| Lesson | The text |
+|-------|----------|
+| 🧭 **Prepare, then rely on Allah** | The she-camels fed for four months, the guide hired, the provisions… and *"two of whom Allah is the third"* (al-Bukhārī 3905, 3653) |
+| 🤝 **Each in their place** | Asmā', 'Abd Allāh and 'Āmir serve the journey (al-Bukhārī 2979, 3905) |
+| ⚖️ **Paying what is due** | *"For its price"* (al-Bukhārī 3905) |
+| 🛡️ **Hearts change** | The pursuer becomes the Prophet's ﷺ guard (al-Bukhārī 3911) |
+| 🧱 **Giving for Allah** | *"We seek its price from none but Allah"* (al-Bukhārī 3932) |
+| 📅 **A departure as a beginning** | The calendar begins with his arrival in Medina (al-Bukhārī 3934) |
 
 ---
 
-### The Three Miracles
+## 💭 Reflection
 
-Allah sent soldiers to protect His Prophet:
-
-| Miracle | Details |
-|---------|---------|
-| **🕷️ The Spider** | Wove its web at the cave entrance |
-| **🕊️ The Dove** | Laid its eggs in a nest at the entrance |
-| **🌳 The Tree** | A tree grew to conceal the entrance |
-
-> 📜 **The Scene**:
->
-> One of them looked at the cave and said: *"There is nothing in this cave! Look at the spider web at its entrance! By Allah, it was woven before Muhammad was even born!"*
->
-> And they left!
+Abū Bakr asked for only one thing: *"Your company?"* For it, he left his house and his city. And the Muslims' calendar begins with that departure. And you, in this new year, which habit are you ready to leave for Allah, and what good do you want to reach?
 
 ---
 
-### The Secret Support Team
+## 📚 Sources and References
 
-Throughout the three days, a team served the Prophet ﷺ and Abu Bakr:
+| Work | Author |
+|------|--------|
+| **Sahih Al-Bukhari** — no. 2979, 3653, 3777, 3851, 3891, 3893, 3905, 3906, 3911, 3925, 3932, 3934 and 4418 | Imam Al-Bukhari |
+| **Sahih Muslim** — no. 2381 | Imam Muslim |
+| **Sunan Abi Dawud** — no. 4734 | Abu Dawud |
 
-| Member | Mission |
-|--------|---------|
-| **'Abdullah ibn Abi Bakr** | Brought news from Quraysh at night |
-| **Asma bint Abi Bakr** | Brought food and water |
-| **'Amir ibn Fuhayra** | Shepherd, erased footprints with the flock |
-| **'Abdullah ibn Urayqit** | The guide (a polytheist but trustworthy) |
-
----
-
-## 🐪 The Journey to Medina
-
-### The Beginning of the Journey
-
-After three days, the pursuit had calmed. 'Abdullah ibn Urayqit came with two riding camels, and they set out at night via the coastal route.
+> 💡 **Where do these words come from?** Every account in this lesson comes from the Quran or the collections of hadith, with its number. The books of Sīra also tell of the meeting at Dār an-Nadwa, 'Alī in the Prophet's ﷺ bed, the spider and the doves at the cave, the tent of Umm Ma'bad or the bracelets promised to Surāqa: these accounts are not in the authentic collections this course follows, and we have not included them. To go further, study the Sīra with a teacher: draw close to the scholars and trusted teachers of your town, and put your questions to them. ﴿ So ask the people of the message if you do not know ﴾ [An-Nahl : 43]
 
 ---
 
-### Suraqa ibn Malik
-
-> 📜 **The Scene**:
->
-> When Suraqa ibn Malik heard about the reward, he mounted his horse and followed their tracks. When he got close to them, Abu Bakr said: *"The pursuers have caught up with us, O Messenger of Allah!"*
->
-> The Prophet ﷺ said: *"Do not grieve, Allah is with us"*
->
-> The Prophet ﷺ supplicated against him, and his horse's legs sank into the ground up to its belly!
->
-> Suraqa cried out: *"O Muhammad! I know this is your doing! Invoke Allah to deliver me from what has befallen me, and I promise you I will turn back those who pursue you!"*
->
-> The Prophet ﷺ invoked for him and his horse was freed.
-
----
-
-### The Bracelets of Chosroes
-
-> 📜 **The Scene**:
->
-> When Suraqa was saved, he asked the Prophet ﷺ for a written guarantee of safety. Abu Bakr wrote it for him on a piece of leather.
->
-> Then the Prophet ﷺ said to Suraqa: *"How will you be, O Suraqa, when you wear the bracelets of Chosroes?!"*
->
-> Suraqa was amazed: Chosroes son of Hormuz, the king of Persia?!
->
-> Years later, during the caliphate of 'Umar ibn al-Khattab رضي الله عنه, Persia was conquered and the treasures of Chosroes were brought. 'Umar summoned Suraqa and made him wear the bracelets and crown of Chosroes! The Prophet's ﷺ promise had come true!
-
----
-
-### Umm Ma'bad al-Khuza'iyya
-
-> 📜 **The Scene**:
->
-> On the way, they passed by the tent of Umm Ma'bad al-Khuza'iyya. She was a courageous woman who offered food and drink to travelers. But the drought had decimated her flock.
->
-> They asked her for food or drink, and she apologized: *"If we had anything, you would not need to ask for hospitality!"*
->
-> The Prophet ﷺ saw a thin sheep in a corner of the tent and said: *"What is this sheep, O Umm Ma'bad?"*
->
-> She said: *"A sheep that fatigue has left behind from the flock"*
->
-> He said: *"Does it have any milk?"*
->
-> She said: *"It is too weak for that!"*
->
-> He said: *"Will you allow me to milk it?"*
->
-> She said: *"By my father and mother! If you see it has milk, then milk it!"*
->
-> He stroked its udder with his noble hand, pronounced the name of Allah, and milk flowed! He milked and filled a large container, gave her to drink until she was satisfied, then gave his companions to drink, then drank last, then milked again and left the container for her!
-
----
-
-### Umm Ma'bad's Description of the Prophet ﷺ
-
-When her husband Abu Ma'bad returned, he saw the milk and was amazed! He asked her and she told him. He said: *Describe him to me!*
-
-She said — in the most beautiful description of the Prophet ﷺ:
-
-> *"I saw a man of radiant purity, luminous face, fine form, not marred by corpulence nor diminished by thinness. Handsome and well-proportioned, with intensely black eyes, long eyelashes, a slightly husky voice, an elongated neck, a thick beard. Arched and joined eyebrows, when silent he inspires reverence, when speaking he radiates majesty. The most beautiful of people and most radiant from afar, the sweetest and finest from close up. Sweet of speech, neither brief nor verbose, like threaded pearls flowing down. Of medium height, neither too tall for the eye nor too short to be overlooked. A branch between two branches, he is the most splendid of the three and the noblest in worth. He has companions who surround him: when he speaks they listen, when he commands they hasten. Served and attended, neither frowning nor faultfinding."*
-
-Abu Ma'bad said: *"This, by Allah, is the man of Quraysh they are searching for!"*
-
----
-
-## 🌟 The Arrival at Quba
-
-### The First Point of Arrival
-
-On Monday 12th of Rabi' al-Awwal, Year 1 H (September 24, 622), the Prophet ﷺ reached **Quba** — a village south of Medina.
-
-> 📜 **The Scene**:
->
-> The Ansar went out every day to the Harra to wait. When the heat became intense, they would return. That day, they had returned disappointed.
->
-> A Jewish man climbed onto a fort to watch his affairs, and he saw the Prophet ﷺ approaching in white clothes!
->
-> He shouted at the top of his voice: *"O Banu Qayla! Here is your ancestor whom you have been waiting for!"*
->
-> The people came out proclaiming "Allahu Akbar" and jubilating!
-
----
-
-### The Mosque of Quba
-
-The Prophet ﷺ stayed at Quba for fourteen days and founded the first mosque in Islam — **the Mosque of Quba**:
-
-> **﴿ A mosque founded on piety from the first day is more worthy that you stand in it. In it are men who love to purify themselves, and Allah loves those who purify themselves ﴾**
-> — Surah At-Tawba, verse 108
-
----
-
-## 🎉 The Entry into Medina
-
-### The Historic Friday
-
-On Friday 12th of Rabi' al-Awwal, the Prophet ﷺ set out from Quba toward the heart of Medina.
-
-> 📜 **The Scene**:
->
-> On the way, the time for Friday prayer arrived at **Banu Salim ibn 'Awf**. He dismounted and prayed with them — the first Jumu'a in Islam!
-
----
-
-### The Legendary Welcome
-
-> 📜 **The Scene**:
->
-> The people of Medina came out, men, women, and children. Boys and servants climbed onto the rooftops, all singing:
->
-> 🎵 **Tala'a al-badru 'alayna** 🎵
-> (The full moon has risen upon us)
-> **Min thaniyyatil wada'**
-> (From the farewell passes)
-> **Wajaba ash-shukru 'alayna**
-> (Gratitude is incumbent upon us)
-> **Ma da'a lillahi da'**
-> (As long as one calls upon Allah)
->
-> 🎵 **Ayyuha al-mab'uthu fina** 🎵
-> (O you who have been sent among us)
-> **Ji'ta bil-amri al-muta'**
-> (You came with the obeyed command)
-> **Ji'ta sharrafta al-Madina**
-> (You came and honored Medina)
-> **Marhaban ya khayra da'**
-> (Welcome, O best of callers)
-
----
-
-### Where to Stay?
-
-> 📜 **The Scene**:
->
-> Every clan of the Ansar wanted the Prophet ﷺ to stay with them. Each time he passed by a group, they would seize the bridle of his camel:
->
-> *"Come to us! We have numbers, equipment, and protection!"*
->
-> He ﷺ would say: *"Let her go, she is guided"*
-
-The camel walked until it knelt on a date-drying ground belonging to two orphans from Banu Najjar.
-
----
-
-### The Blessed Place
-
-The camel knelt, then stood up, then returned and knelt at the same spot and turned around! The Prophet ﷺ dismounted.
-
-Abu Ayyub al-Ansari رضي الله عنه came and carried the Prophet's ﷺ luggage to his house. The Prophet ﷺ stayed on the lower floor first.
-
-> 💬 The Prophet ﷺ said: *"A man is with his luggage"*
-
----
-
-## 📊 Summary of the Journey
-
-| Stage | Details |
-|-------|---------|
-| **The night of departure** | 'Ali in the bed, exit among the swords |
-| **The Cave of Thawr** | 3 days, the spider and the dove |
-| **Suraqa** | The pursuit, the bracelets of Chosroes |
-| **Umm Ma'bad** | The miracle of the milk, the beautiful description |
-| **Quba** | First mosque, 14 days |
-| **Medina** | The welcome, the first Jumu'a |
-
----
-
-## 🎯 Lessons and Teachings
-
-### 1. 🤝 Planning and Trust in Allah
-The Hijra was a combination of meticulous planning (the guide, the food, erasing the tracks) and trust in Allah.
-
-### 2. 💪 Sacrifice for Allah
-The Muhajirin left their homes, their wealth, and their families for their religion.
-
-### 3. 💚 The Brotherhood of Faith
-The Ansar welcomed their Muhajirin brothers, housed them, and shared their wealth with them.
-
-### 4. 🌟 Allah's Support for the Believers
-The spider and the dove, Suraqa's horse sinking — Allah supports those who support Him.
-
-### 5. 📅 The Beginning of the Islamic Calendar
-The Hijra is the beginning of the Hijri calendar — the greatest event in the history of Islam.
-
----
-
-## 🌅 Conclusion
-
-> **﴿ Do not grieve, for Allah is with us ﴾**
-
-With these immortal words, a new era began. Islam moved from the stage of weakness to the stage of empowerment. From oppressive Mecca to Medina the Illuminated — the abode of emigration and support.
-
-Here, in this pure city, the first complete Islamic society would be built, and the greatest pages of human history would be written.
-
----
-
-**In the next lesson**: Building the Mosque and the Brotherhood between the Muhajirin and Ansar... 🕌
-`;
+**والله أعلم**
+`

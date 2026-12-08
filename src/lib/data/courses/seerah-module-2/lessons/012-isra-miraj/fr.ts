@@ -1,376 +1,180 @@
-export const content = `
-# 🌌 Al-Isra wal-Mi'raj — Le Voyage au-delà de l'Univers
+/**
+ * Leçon 012 — Al-Isra wal-Mi'raj
+ * Module 2 : La Révélation à La Mecque
+ * Version française : scène authentique, récits des recueils authentiques numérotés
+ */
 
-> **﴿ Gloire à Celui qui a fait voyager Son serviteur de nuit, de la Mosquée Sacrée à la Mosquée la plus éloignée dont Nous avons béni les alentours, afin de lui montrer de Nos signes. C'est Lui, vraiment, qui est l'Audient, le Clairvoyant ﴾**
-> — **Sourate Al-Isra, verset 1**
+export const content = `# 🌌 Al-Isrā' wal-Mi'rāj : le Voyage d'une Nuit
+
+> Une nuit, à La Mecque, le Prophète ﷺ est près de la Ka'ba, entre le sommeil et l'éveil. On lui apporte un bassin d'or rempli de sagesse et de foi. Sa poitrine est ouverte, de la gorge jusqu'au bas du ventre, lavée avec l'eau de Zamzam, puis remplie de sagesse et de foi. Puis on lui amène une monture blanche, plus petite qu'un mulet et plus grande qu'un âne : al-Burāq. (al-Bukhārī 3207)
+
+C'est lui-même qui raconte, d'après Mālik ibn Ṣa'ṣa'a :
+
+> **« بَيْنَا أَنَا عِنْدَ الْبَيْتِ بَيْنَ النَّائِمِ وَالْيَقْظَانِ ـ وَذَكَرَ بَيْنَ الرَّجُلَيْنِ ـ فَأُتِيتُ بِطَسْتٍ مِنْ ذَهَبٍ مُلِئَ حِكْمَةً وَإِيمَانًا، فَشُقَّ مِنَ النَّحْرِ إِلَى مَرَاقِّ الْبَطْنِ، ثُمَّ غُسِلَ الْبَطْنُ بِمَاءِ زَمْزَمَ، ثُمَّ مُلِئَ حِكْمَةً وَإِيمَانًا، وَأُتِيتُ بِدَابَّةٍ أَبْيَضَ دُونَ الْبَغْلِ وَفَوْقَ الْحِمَارِ الْبُرَاقُ »**
+>
+> *« J'étais près de la Maison, entre le sommeil et l'éveil (et il mentionna : entre les deux hommes). On m'apporta un bassin d'or rempli de sagesse et de foi. On m'ouvrit de la gorge jusqu'au bas du ventre, puis on lava le ventre avec l'eau de Zamzam, puis on le remplit de sagesse et de foi. On m'amena une monture blanche, plus petite qu'un mulet et plus grande qu'un âne : al-Burāq. »*
+>
+> — **[Al-Bukhari (3207)]**
+
+Le Coran a consacré à cette nuit le premier verset d'une sourate entière :
+
+> **﴿ سُبْحَانَ الَّذِي أَسْرَىٰ بِعَبْدِهِ لَيْلًا مِنَ الْمَسْجِدِ الْحَرَامِ إِلَى الْمَسْجِدِ الْأَقْصَى الَّذِي بَارَكْنَا حَوْلَهُ لِنُرِيَهُ مِنْ آيَاتِنَا ۚ إِنَّهُ هُوَ السَّمِيعُ الْبَصِيرُ ﴾**
+>
+> *« Gloire et Pureté à Celui qui de nuit, fit voyager Son serviteur [Muhammad], de la Mosquée Al-Harâm à la Mosquée Al-Aqsâ dont Nous avons béni l'alentour, afin de lui faire voir certaines de Nos merveilles. C'est Lui, vraiment, qui est l'Audient, le Clairvoyant. »*
+>
+> — **[Al-Isra' : 1]**
+
+Cette leçon suit ce voyage pas à pas, tel que le Prophète ﷺ l'a raconté à ses Compagnons.
 
 ---
 
-## 📍 Le Contexte — Après l'Année de la Tristesse
+## 🐎 Jusqu'à Bayt al-Maqdis
 
-Après la mort de Khadija رضي الله عنها et d'Abu Talib, après le voyage douloureux à Ta'if, le Prophète ﷺ traversait l'une des périodes les plus difficiles de sa vie. Il avait perdu son épouse bien-aimée, son oncle protecteur, et avait été rejeté par la tribu de Ta'if.
+Anas ibn Mālik rapporte la première étape :
 
-> 📜 **La Scène** :
+> **« أُتِيتُ بِالْبُرَاقِ - وَهُوَ دَابَّةٌ أَبْيَضُ طَوِيلٌ فَوْقَ الْحِمَارِ وَدُونَ الْبَغْلِ يَضَعُ حَافِرَهُ عِنْدَ مُنْتَهَى طَرْفِهِ - قَالَ فَرَكِبْتُهُ حَتَّى أَتَيْتُ بَيْتَ الْمَقْدِسِ - قَالَ - فَرَبَطْتُهُ بِالْحَلْقَةِ الَّتِي يَرْبِطُ بِهِ الأَنْبِيَاءُ - قَالَ - ثُمَّ دَخَلْتُ الْمَسْجِدَ فَصَلَّيْتُ فِيهِ رَكْعَتَيْنِ ثُمَّ خَرَجْتُ فَجَاءَنِي جِبْرِيلُ - عَلَيْهِ السَّلاَمُ - بِإِنَاءٍ مِنْ خَمْرٍ وَإِنَاءٍ مِنْ لَبَنٍ فَاخْتَرْتُ اللَّبَنَ فَقَالَ جِبْرِيلُ ﷺ اخْتَرْتَ الْفِطْرَةَ »**
 >
-> Par une nuit mecquoise, le Prophète ﷺ dormait chez Umm Hani bint Abi Talib, près de la Ka'ba. Le ciel était parsemé d'étoiles, et la ville était plongée dans le silence nocturne. Personne ne savait que cette nuit allait devenir la plus extraordinaire de l'histoire de l'humanité.
+> *« On m'amena al-Burāq, une monture blanche et allongée, plus grande qu'un âne et plus petite qu'un mulet, qui pose son sabot au bout de son regard. Je la montai jusqu'à Bayt al-Maqdis, et je l'attachai à l'anneau où les prophètes attachent leurs montures. Puis j'entrai dans la mosquée et y priai deux unités de prière. Puis je sortis, et Gabriel, sur lui la paix, m'apporta un récipient de vin et un récipient de lait. Je choisis le lait. Gabriel dit : "Tu as choisi la fiṭra, la nature originelle." »*
+>
+> — **[Muslim (162)]**
+
+Dans une autre version, Gabriel ajoute : *« Si tu avais pris le vin, ta communauté se serait égarée »* (al-Bukhārī 4709).
 
 ---
 
-## 🌙 Al-Isra — De La Mecque à Jérusalem
+## 🚪 « Qui est avec Toi ? »
 
-### ⭐ L'Arrivée de Jibril عليه السلام
+Puis commence l'ascension. À chaque ciel, la même scène :
 
-> 📜 **La Scène** :
+> **« فَانْطَلَقْتُ مَعَ جِبْرِيلَ حَتَّى أَتَيْنَا السَّمَاءَ الدُّنْيَا قِيلَ مَنْ هَذَا قَالَ جِبْرِيلُ. قِيلَ مَنْ مَعَكَ قِيلَ مُحَمَّدٌ. قِيلَ وَقَدْ أُرْسِلَ إِلَيْهِ قَالَ نَعَمْ. قِيلَ مَرْحَبًا بِهِ، وَلَنِعْمَ الْمَجِيءُ جَاءَ. فَأَتَيْتُ عَلَى آدَمَ، فَسَلَّمْتُ عَلَيْهِ، فَقَالَ مَرْحَبًا بِكَ مِنِ ابْنٍ وَنَبِيٍّ »**
 >
-> Jibril عليه السلام vint auprès du Prophète ﷺ accompagné de Mikael. Ils ouvrirent sa poitrine bénie, sortirent son cœur, le lavèrent avec l'eau de Zamzam dans un bassin d'or rempli de foi et de sagesse, puis le remirent en place.
+> *« Je partis avec Gabriel jusqu'à ce que nous arrivions au ciel le plus proche. On demanda : "Qui est-ce ?" Il dit : "Gabriel." On demanda : "Qui est avec toi ?" On répondit : "Muhammad." On demanda : "A-t-il donc été envoyé chercher ?" Il dit : "Oui." On dit : "Qu'il soit le bienvenu ! Quelle belle venue que la sienne !" Je vins à Adam, je le saluai, et il dit : "Bienvenue à toi, fils et prophète !" »*
 >
-> Cette deuxième purification du cœur — la première avait eu lieu dans son enfance chez Halima as-Sa'diya — était une préparation pour un voyage qu'aucun humain n'avait jamais accompli.
+> — **[Al-Bukhari (3207)]**
+
+La porte s'ouvre ainsi sept fois. Voici qui il rencontra, d'après le même récit (al-Bukhārī 3207) et celui d'Anas (Muslim 162) :
+
+| Ciel | Prophète | L'accueil |
+|------|----------|-----------|
+| 1ᵉʳ | Adam | *« Bienvenue à toi, fils et prophète ! »* |
+| 2ᵉ | 'Īsā (Jésus) et Yaḥyā (Jean), les deux cousins | *« Bienvenue à toi, frère et prophète ! »* |
+| 3ᵉ | Yūsuf (Joseph), *« à qui avait été donnée la moitié de la beauté »* (Muslim 162) | *« Bienvenue à toi, frère et prophète ! »* |
+| 4ᵉ | Idrīs | *« Bienvenue, frère et prophète ! »* |
+| 5ᵉ | Hārūn (Aaron) | *« Bienvenue à toi, frère et prophète ! »* |
+| 6ᵉ | Mūsā (Moïse) | *« Bienvenue à toi, frère et prophète ! »* |
+| 7ᵉ | Ibrāhīm (Abraham), adossé à la Maison peuplée (Muslim 162) | *« Bienvenue à toi, fils et prophète ! »* |
+
+Adam et Abraham l'appellent « fils » : ils sont ses ancêtres. Les autres l'appellent « frère ». Et quand il dépassa Moïse, celui-ci se mit à pleurer :
+
+> **« فَلَمَّا جَاوَزْتُ بَكَى. فَقِيلَ مَا أَبْكَاكَ قَالَ يَا رَبِّ، هَذَا الْغُلاَمُ الَّذِي بُعِثَ بَعْدِي يَدْخُلُ الْجَنَّةَ مِنْ أُمَّتِهِ أَفْضَلُ مِمَّا يَدْخُلُ مِنْ أُمَّتِي »**
+>
+> *« Quand je l'eus dépassé, il pleura. On lui demanda : "Qu'est-ce qui te fait pleurer ?" Il dit : "Seigneur, ce jeune homme envoyé après moi : il entrera au Paradis, de sa communauté, plus de gens qu'il n'en entrera de la mienne." »*
+>
+> — **[Al-Bukhari (3207)]**
+
+Au septième ciel, on lui montra la Maison peuplée, *al-Bayt al-Ma'mūr* : *« Chaque jour y prient soixante-dix mille anges ; quand ils en sortent, ils n'y reviennent plus jamais »* (al-Bukhārī 3207).
 
 ---
 
-### 🐴 Al-Buraq — La Monture Céleste
+## 🌳 Sidrat al-Muntahā, le Lotus de la Limite
 
-On amena au Prophète ﷺ une monture jamais vue auparavant :
-
-| Caractéristique | Description |
-|-----------------|-------------|
-| **Nom** | Al-Buraq (de "barq" : éclair, pour sa rapidité) |
-| **Taille** | Plus grand qu'un âne, plus petit qu'un mulet |
-| **Couleur** | Blanc éclatant |
-| **Foulée** | Pose son sabot là où porte son regard |
-| **Historique** | Monté par les prophètes avant lui |
-
-> 💬 **Du Hadith** :
+> **« وَرُفِعَتْ لِي سِدْرَةُ الْمُنْتَهَى فَإِذَا نَبِقُهَا كَأَنَّهُ قِلاَلُ هَجَرٍ، وَوَرَقُهَا كَأَنَّهُ آذَانُ الْفُيُولِ، فِي أَصْلِهَا أَرْبَعَةُ أَنْهَارٍ نَهْرَانِ بَاطِنَانِ وَنَهْرَانِ ظَاهِرَانِ، فَسَأَلْتُ جِبْرِيلَ فَقَالَ أَمَّا الْبَاطِنَانِ فَفِي الْجَنَّةِ، وَأَمَّا الظَّاهِرَانِ النِّيلُ وَالْفُرَاتُ »**
 >
-> Le Messager d'Allah ﷺ a dit : *« On m'amena al-Buraq, une monture blanche, plus grande qu'un âne et plus petite qu'un mulet. Il pose son sabot à l'endroit où porte son regard. »*
-> — Rapporté par Muslim
+> *« Puis le lotus de la limite me fut montré. Ses fruits étaient comme les jarres de Hajar, et ses feuilles comme des oreilles d'éléphants. À sa racine coulaient quatre fleuves : deux cachés et deux apparents. J'interrogeai Gabriel. Il dit : "Les deux cachés sont au Paradis ; les deux apparents sont le Nil et l'Euphrate." »*
+>
+> — **[Al-Bukhari (3207)]**
+
+Le Coran évoque ce lieu ﴿ près de la Sidrat-ul-Muntahâ ﴾ [An-Najm : 14], et ce qu'il y vit :
+
+> **﴿ إِذْ يَغْشَى السِّدْرَةَ مَا يَغْشَىٰ مَا زَاغَ الْبَصَرُ وَمَا طَغَىٰ لَقَدْ رَأَىٰ مِنْ آيَاتِ رَبِّهِ الْكُبْرَىٰ ﴾**
+>
+> *« au moment où le lotus était couvert de ce qui le couvrait. la vue n'a nullement dévié ni outrepassé la mesure. Il a bien vu certaines des grandes merveilles de son Seigneur. »*
+>
+> — **[An-Najm : 16-18]**
+
+Arrivé là, rapporte Ibn Mas'ūd, il reçut trois dons :
+
+> **« فَأُعْطِيَ رَسُولُ اللَّهِ ﷺ ثَلاَثًا أُعْطِيَ الصَّلَوَاتِ الْخَمْسَ وَأُعْطِيَ خَوَاتِيمَ سُورَةِ الْبَقَرَةِ وَغُفِرَ لِمَنْ لَمْ يُشْرِكْ بِاللَّهِ مِنْ أُمَّتِهِ شَيْئًا الْمُقْحِمَاتُ »**
+>
+> *« Le Messager d'Allah ﷺ reçut trois choses : il reçut les cinq prières, il reçut les derniers versets de la sourate al-Baqara, et le pardon des péchés qui mènent à la perte fut accordé à celui de sa communauté qui ne donne aucun associé à Allah. »*
+>
+> — **[Muslim (173)]**
 
 ---
 
-### 🕌 La Prière avec les Prophètes à Al-Aqsa
+## 🎁 Cinquante, puis Cinq
 
-Le Prophète ﷺ atteignit Jérusalem en quelques instants. Là, à la Mosquée Al-Aqsa bénie, se déroula une scène que la Terre n'avait jamais vue :
+C'est là que la prière fut prescrite. Le Prophète ﷺ poursuit :
 
-> 📜 **La Scène** :
+> **« ثُمَّ فُرِضَتْ عَلَىَّ خَمْسُونَ صَلاَةً، فَأَقْبَلْتُ حَتَّى جِئْتُ مُوسَى، فَقَالَ مَا صَنَعْتَ قُلْتُ فُرِضَتْ عَلَىَّ خَمْسُونَ صَلاَةً. قَالَ أَنَا أَعْلَمُ بِالنَّاسِ مِنْكَ، عَالَجْتُ بَنِي إِسْرَائِيلَ أَشَدَّ الْمُعَالَجَةِ، وَإِنَّ أُمَّتَكَ لاَ تُطِيقُ، فَارْجِعْ إِلَى رَبِّكَ فَسَلْهُ. فَرَجَعْتُ فَسَأَلْتُهُ، فَجَعَلَهَا أَرْبَعِينَ، ثُمَّ مِثْلَهُ ثُمَّ ثَلاَثِينَ، ثُمَّ مِثْلَهُ فَجَعَلَ عِشْرِينَ، ثُمَّ مِثْلَهُ فَجَعَلَ عَشْرًا، فَأَتَيْتُ مُوسَى فَقَالَ مِثْلَهُ، فَجَعَلَهَا خَمْسًا، فَأَتَيْتُ مُوسَى فَقَالَ مَا صَنَعْتَ قُلْتُ جَعَلَهَا خَمْسًا، فَقَالَ مِثْلَهُ، قُلْتُ سَلَّمْتُ بِخَيْرٍ، فَنُودِيَ إِنِّي قَدْ أَمْضَيْتُ فَرِيضَتِي وَخَفَّفْتُ عَنْ عِبَادِي، وَأَجْزِي الْحَسَنَةَ عَشْرًا »**
 >
-> Tous les prophètes et messagers — d'Adam à 'Isa عليهم السلام — s'étaient rassemblés pour accueillir un hôte noble. Quand Muhammad ﷺ entra, il s'avança pour les diriger en prière comme imam.
+> *« Puis cinquante prières me furent prescrites. Je revins jusqu'à Moïse. Il dit : "Qu'as-tu fait ?" Je dis : "Cinquante prières m'ont été prescrites." Il dit : "Je connais les gens mieux que toi : j'ai eu affaire aux fils d'Israël, et ce fut très dur. Ta communauté n'en sera pas capable. Retourne à ton Seigneur et demande-Lui." Je revins Lui demander, et Il en fit quarante. Puis la même chose, et ce fut trente ; puis la même chose, et Il en fit vingt ; puis la même chose, et Il en fit dix. Je vins à Moïse, il dit la même chose, et Il en fit cinq. Je vins à Moïse, il dit : "Qu'as-tu fait ?" Je dis : "Il en a fait cinq." Il dit la même chose. Je dis : "Je m'en remets, et c'est un bien." Alors une voix proclama : "J'ai confirmé Mon obligation, et J'ai allégé la charge de Mes serviteurs ; et Je rétribue la bonne action par dix." »*
 >
-> **Adam**, le père de l'humanité... **Nuh**, le doyen des messagers... **Ibrahim**, l'ami intime du Miséricordieux... **Musa**, l'interlocuteur d'Allah... **'Isa**, l'esprit d'Allah... tous derrière lui dans une seule prière !
->
-> C'était le témoignage divin que Muhammad ﷺ est le Sceau des prophètes et leur imam.
+> — **[Al-Bukhari (3207)]**
+
+Dans le récit d'Anas, Allah précise : *« Ce sont cinq prières chaque jour et chaque nuit, ô Muhammad, chacune comptée pour dix : cela fait cinquante prières »* (Muslim 162). Cinq à accomplir, cinquante en récompense. Et 'Ā'isha raconte qu'au début, chaque prière était de deux unités ; elles furent gardées ainsi en voyage, et augmentées pour celui qui est chez lui (al-Bukhārī 350).
 
 ---
 
-### 🥛 Le Choix — Le Lait ou le Vin ?
+## 🕋 Devant Quraysh : « Allah me l'a Montrée »
 
-Après la prière, on présenta au Prophète ﷺ deux récipients :
+Quand il raconta son voyage, Quraysh ne le crut pas, et le mit à l'épreuve :
 
-| Récipient | Signification |
-|-----------|---------------|
-| **🥛 Le Lait** | La nature pure (fitra) |
-| **🍷 Le Vin** | La déviation et l'égarement |
-
-> 💬 **Le Choix** :
+> **« لَقَدْ رَأَيْتُنِي فِي الْحِجْرِ وَقُرَيْشٌ تَسْأَلُنِي عَنْ مَسْرَاىَ فَسَأَلَتْنِي عَنْ أَشْيَاءَ مِنْ بَيْتِ الْمَقْدِسِ لَمْ أُثْبِتْهَا . فَكُرِبْتُ كُرْبَةً مَا كُرِبْتُ مِثْلَهُ قَطُّ قَالَ فَرَفَعَهُ اللَّهُ لِي أَنْظُرُ إِلَيْهِ مَا يَسْأَلُونِي عَنْ شَىْءٍ إِلاَّ أَنْبَأْتُهُمْ بِهِ »**
 >
-> Le Prophète ﷺ choisit le lait et le but.
+> *« Je me suis vu dans le Ḥijr, tandis que Quraysh m'interrogeait sur mon voyage nocturne. Ils me demandèrent des détails de Bayt al-Maqdis que je n'avais pas retenus. J'éprouvai une angoisse telle que je n'en avais jamais connu. Alors Allah l'éleva devant moi, et je la regardais : ils ne me demandaient rien sans que je le leur dise. »*
 >
-> Jibril lui dit : *« Tu as choisi la fitra. Si tu avais pris le vin, ta communauté se serait égarée. »*
-> — Rapporté par al-Bukhari
+> — **[Muslim (172)]**
+
+Jābir rapporte la même scène : *« Quand Quraysh me traita de menteur, je me levai dans le Ḥijr, et Allah me dévoila Bayt al-Maqdis : je me mis à leur décrire ses signes tout en la regardant »* (al-Bukhārī 3886). Dans le même récit d'Abū Hurayra, il raconte aussi avoir vu Moïse, Jésus et Abraham debout en prière, et les avoir dirigés quand vint l'heure de prier (Muslim 172).
+
+Ibn 'Abbās explique ce verset :
+
+> **﴿ وَمَا جَعَلْنَا الرُّؤْيَا الَّتِي أَرَيْنَاكَ إِلَّا فِتْنَةً لِلنَّاسِ ﴾**
+>
+> *« Quant à la vision que Nous t'avons montrée, Nous ne l'avons faite que pour éprouver les gens »*
+>
+> — **[Al-Isra' : 60]**
+
+> **« هِيَ رُؤْيَا عَيْنٍ، أُرِيَهَا رَسُولُ اللَّهِ ﷺ لَيْلَةَ أُسْرِيَ بِهِ إِلَى بَيْتِ الْمَقْدِسِ »**
+>
+> *« C'est une vision des yeux, que le Messager d'Allah ﷺ vit la nuit où il fut transporté jusqu'à Bayt al-Maqdis. »*
+>
+> — **[Al-Bukhari (3888)]**
+
+Le verset le dit : cette vision fut une épreuve pour les gens.
 
 ---
 
-## 🚀 Al-Mi'raj — L'Ascension à travers les Sept Cieux
+## 📚 Ce que cette Nuit Nous Apprend
 
-### 🌟 Le Premier Ciel — Adam عليه السلام
-
-Jibril fit monter le Prophète ﷺ vers le premier ciel. À leur arrivée, Jibril frappa à la porte du ciel :
-
-> 💬 **Le Dialogue** :
->
-> — **Le Gardien** : Qui est-ce ?
-> — **Jibril** : Jibril.
-> — **Le Gardien** : Et qui est avec toi ?
-> — **Jibril** : Muhammad.
-> — **Le Gardien** : A-t-il été envoyé ?
-> — **Jibril** : Oui.
-> — **Le Gardien** : Bienvenue à lui ! Quelle excellente venue !
-
-Les portes du ciel s'ouvrirent, et le Prophète ﷺ vit un homme assis, avec des silhouettes (des âmes) à sa droite et à sa gauche. Quand il regardait à sa droite, il riait ; quand il regardait à sa gauche, il pleurait.
-
-> 💬 Jibril dit : *« C'est ton père Adam. Les silhouettes à sa droite sont les âmes des bienheureux, et celles à sa gauche sont les âmes des damnés. »*
-
-Adam عليه السلام dit : **« Bienvenue au fils pieux et au prophète pieux »** 💚
+| Leçon | Le texte |
+|-------|----------|
+| 🙏 **La prière vient du ciel** | Prescrite au cours de l'ascension, après le septième ciel (al-Bukhārī 3207) |
+| ⚖️ **Cinq à accomplir, cinquante en récompense** | *« Chacune comptée pour dix »* (Muslim 162) |
+| 🥛 **Choisir la nature originelle** | *« Tu as choisi la fiṭra »* (Muslim 162) |
+| 🤝 **Les prophètes sont frères** | *« Bienvenue à toi, frère et prophète ! »* (al-Bukhārī 3207) |
+| 💬 **Le conseil d'un aîné** | Moïse renvoie le Prophète ﷺ demander l'allègement (al-Bukhārī 3207) |
+| 🕊️ **Allah répond à l'angoisse** | *« Allah l'éleva devant moi »* (Muslim 172) |
 
 ---
 
-### 🌟 Le Deuxième Ciel — Yahya et 'Isa عليهما السلام
+## 💭 Réflexion
 
-| Prophète | Titre | Lien |
-|----------|-------|------|
-| **Yahya** عليه السلام | Prophète d'Allah | Cousin de 'Isa |
-| **'Isa** عليه السلام | Esprit d'Allah et Sa Parole | Le Messie, fils de Maryam |
-
-> 📜 **La Scène** :
->
-> Le Prophète ﷺ les vit, ces deux cousins. 'Isa عليه السلام était de teint rougeâtre, avec de nombreux grains de beauté, comme s'il sortait d'un bain. La personne lui ressemblant le plus était 'Urwa ibn Mas'ud ath-Thaqafi.
->
-> Ils dirent : **« Bienvenue au frère pieux et au prophète pieux »** 💚
+La prière a été prescrite au cours de ce voyage, au-delà des cieux ; et Allah a fait de ces cinq prières l'équivalent de cinquante. Et vous, la prochaine fois que vous vous lèverez pour prier, vous souviendrez-vous d'où elle vient ?
 
 ---
 
-### 🌟 Le Troisième Ciel — Yusuf عليه السلام
+## 📚 Sources et Références
 
-Au troisième ciel, le Prophète ﷺ rencontra Yusuf عليه السلام — celui qui avait reçu la moitié de la beauté.
+| Ouvrage | Auteur |
+|---------|--------|
+| **Sahih Al-Bukhari** — n° 350, 3207, 3886, 3888 et 4709 | Imam Al-Bukhari |
+| **Sahih Muslim** — n° 162, 172 et 173 | Imam Muslim |
 
-> 💬 Le Prophète ﷺ dit : *« J'y trouvai Yusuf, et il avait reçu la moitié de la beauté. »*
-
-Yusuf dit : **« Bienvenue au frère pieux et au prophète pieux »** 💚
-
----
-
-### 🌟 Le Quatrième Ciel — Idris عليه السلام
-
-> **﴿ Et Nous l'élevâmes à un haut rang ﴾**
-> — Sourate Maryam, verset 57
-
-Au quatrième ciel, le Prophète ﷺ rencontra Idris عليه السلام, qu'Allah avait élevé à un rang éminent.
-
-Idris dit : **« Bienvenue au frère pieux et au prophète pieux »** 💚
+> 💡 **D'où viennent ces paroles ?** Chaque récit de cette leçon vient du Coran ou des *Ṣaḥīḥ* d'al-Bukhārī et de Muslim, avec son numéro. La date du voyage est discutée, et les livres de Sîra ajoutent des détails, comme la caravane qui confirma le récit ou la réaction d'Abū Bakr ce matin-là, que les recueils authentiques ne rapportent pas : nous ne les avons pas repris. Pour aller plus loin, étudiez la Sîra auprès d'un maître : rapprochez-vous des savants et des enseignants de confiance de votre ville, et posez-leur vos questions. ﴿ Demandez donc aux gens du rappel si vous ne savez pas ﴾ [An-Nahl : 43]
 
 ---
 
-### 🌟 Le Cinquième Ciel — Harun عليه السلام
-
-Au cinquième ciel, le Prophète ﷺ rencontra Harun ibn 'Imran — le frère de Musa عليهما السلام.
-
-| Caractéristique | Description |
-|-----------------|-------------|
-| **Fonction** | Prophète et ministre de Musa |
-| **Qualité** | Très aimé des enfants d'Israël |
-| **Frère** | Musa, l'interlocuteur d'Allah |
-
-Harun dit : **« Bienvenue au frère pieux et au prophète pieux »** 💚
-
----
-
-### 🌟 Le Sixième Ciel — Musa عليه السلام
-
-Au sixième ciel, le Prophète ﷺ rencontra Musa, l'interlocuteur d'Allah :
-
-> 📜 **La Scène** :
->
-> Un homme au teint basané, grand, aux cheveux bouclés, comme s'il était des hommes de Shanu'a. Quand le Prophète ﷺ le dépassa en montant, Musa pleura !
->
-> On lui demanda : Qu'est-ce qui te fait pleurer ?
->
-> Musa dit : *« Je pleure parce qu'un jeune homme envoyé après moi verra entrer au Paradis plus de gens de sa communauté que de la mienne. »*
-
-Musa dit : **« Bienvenue au frère pieux et au prophète pieux »** 💚
-
----
-
-### 🌟 Le Septième Ciel — Ibrahim عليه السلام
-
-Au plus haut des cieux, le septième ciel, vint le moment le plus émouvant :
-
-> 📜 **La Scène** :
->
-> Le Prophète ﷺ vit Ibrahim al-Khalil — son ancêtre — adossé à **al-Bayt al-Ma'mur** (la Maison Peuplée). Il était la personne qui ressemblait le plus au Prophète ﷺ.
->
-> Al-Bayt al-Ma'mur est la Ka'ba du ciel. Chaque jour, **soixante-dix mille anges** y entrent pour prier, puis n'y reviennent plus jamais !
-
-> 💬 Ibrahim عليه السلام dit :
->
-> **« Bienvenue au fils pieux et au prophète pieux »** 💚
->
-> Puis il ajouta : *« Ô Muhammad, transmets le salam de ma part à ta communauté, et informe-les que le Paradis a une terre pure et une eau douce, qu'il est composé de plaines, et que ses plantations sont : Subhan Allah, Al-Hamdulillah, La ilaha illa Allah, et Allahu Akbar. »*
-
----
-
-## 🌳 Sidrat al-Muntaha — Là où s'arrête la connaissance des créatures
-
-Au-delà du septième ciel, le Prophète ﷺ s'éleva vers un lieu qu'aucune créature n'avait atteint avant lui :
-
-> **﴿ Près de Sidrat al-Muntaha ﴾**
-> **﴿ Près d'elle se trouve le Jardin du Refuge ﴾**
-> **﴿ Alors qu'enveloppait le Lotus ce qui l'enveloppait ﴾**
-> — Sourate An-Najm, versets 14-16
-
-### Description de Sidrat al-Muntaha
-
-| Élément | Description |
-|---------|-------------|
-| **Feuilles** | Grandes comme des oreilles d'éléphant |
-| **Fruits** | Gros comme les jarres de Hajar |
-| **Couleurs** | Recouvert d'une beauté indescriptible |
-| **Fleuves** | Quatre fleuves jaillissent de son pied |
-
-> 💬 Le Prophète ﷺ dit : *« Puis on m'éleva vers Sidrat al-Muntaha. Ses fruits étaient comme les jarres de Hajar, et ses feuilles comme les oreilles des éléphants... Quand elle fut enveloppée par l'ordre d'Allah, elle se transforma, et aucune créature d'Allah ne peut décrire sa beauté. »*
-> — Rapporté par al-Bukhari
-
----
-
-### 🌊 Les Quatre Fleuves
-
-Du pied de Sidrat al-Muntaha jaillissent quatre fleuves :
-
-| Fleuve | Type | Destination |
-|--------|------|-------------|
-| **Deux fleuves apparents** | Au Paradis | Al-Kawthar et un autre |
-| **Deux fleuves cachés** | Sur Terre | Le Nil et l'Euphrate |
-
----
-
-## 🎁 Les Cinq Prières — Le Cadeau d'Allah aux Croyants
-
-### L'Obligation des Cinquante Prières
-
-En ce lieu sublime, près de Sidrat al-Muntaha, Allah prescrivit à la communauté de Muhammad ﷺ :
-
-> ⚡ **Cinquante prières par jour et nuit**
-
----
-
-### 🔄 L'Allègement — Le Rôle de Musa عليه السلام
-
-> 📜 **La Scène** :
->
-> Quand le Prophète ﷺ redescendit et passa devant Musa عليه السلام, celui-ci lui demanda :
->
-> — **Musa** : Qu'as-tu reçu comme ordre ?
-> — **Le Prophète ﷺ** : Cinquante prières.
-> — **Musa** : Ta communauté ne pourra pas supporter cela ! J'ai expérimenté les enfants d'Israël et je les connais bien. Retourne auprès de ton Seigneur et demande-Lui un allègement pour ta communauté.
-
-### Les Étapes de l'Allègement
-
-| Étape | Nombre | Réduction |
-|-------|--------|-----------|
-| Première | 50 | — |
-| Deuxième | 45 | -5 |
-| Troisième | 40 | -5 |
-| ... | ... | ... |
-| Finale | **5** | définitif |
-
-> 📜 **La Scène Finale** :
->
-> Quand le nombre atteignit cinq prières, Musa dit : Retourne et demande un allègement.
->
-> Le Prophète ﷺ répondit : *« J'ai déjà tant sollicité mon Seigneur que j'en ai honte. Mais je suis satisfait et je me soumets. »*
->
-> Alors qu'il s'éloignait, un Appeleur proclama :
->
-> **« J'ai confirmé Mon obligation et allégé la charge de Mes serviteurs. Ce sont cinq prières en pratique, mais cinquante en récompense. Celui qui projette une bonne action sans la faire, on lui inscrit une bonne action. S'il la fait, on lui en inscrit dix. Et celui qui projette une mauvaise action sans la faire, elle n'est pas inscrite. S'il la fait, une seule mauvaise action est inscrite. »**
-
----
-
-## ☀️ Le Lendemain Matin — La Grande Épreuve
-
-### 🗣️ L'Annonce à Quraysh
-
-Le Prophète ﷺ revint la même nuit. Le matin, il informa Quraysh de ce qu'il avait vu :
-
-> 📜 **La Scène** :
->
-> Le Prophète ﷺ s'assit près de la Mosquée Sacrée. Abu Jahl vint vers lui, moqueur :
->
-> — **Abu Jahl** : Y a-t-il du nouveau ?
-> — **Le Prophète ﷺ** : Oui, j'ai voyagé cette nuit jusqu'à Bayt al-Maqdis.
-> — **Abu Jahl** (sarcastique) : Jusqu'à Bayt al-Maqdis ?! Et tu es de retour parmi nous ce matin ?!
-> — **Le Prophète ﷺ** : Oui.
->
-> Abu Jahl s'écria : Ô clan de Ka'b ! Venez ! Écoutez ce qu'il dit !
->
-> Les gens accoururent pour écouter et se moquer...
-
----
-
-### 🕌 La Description de Bayt al-Maqdis
-
-Les polythéistes lui demandèrent de décrire Bayt al-Maqdis pour le mettre à l'épreuve :
-
-> 💬 Le Prophète ﷺ dit :
->
-> *« Alors Bayt al-Maqdis me fut présenté (devant mes yeux), et je me mis à leur décrire ses signes tout en le regardant. »*
-> — Rapporté par al-Bukhari
-
-Il leur décrivit ses portes, ses fenêtres et ses détails avec précision — bien qu'il ne l'ait jamais visité auparavant !
-
----
-
-### 🐫 La Caravane Témoin
-
-Il leur donna une autre preuve :
-
-> 💬 Le Prophète ﷺ dit :
->
-> *« Je suis passé par une caravane de Quraysh à tel endroit. Ils avaient perdu un chameau et je les ai guidés vers lui, alors que je me dirigeais vers le Sham. Puis en revenant, quand j'étais à Dajnan, je suis passé près de la caravane de telle tribu. Les gens dormaient, et ils avaient un récipient d'eau couvert. J'ai soulevé le couvercle, bu ce qu'il contenait, puis l'ai recouvert. La preuve de cela est que leur caravane arrivera par le col... précédée d'un chameau gris portant deux sacs, l'un noir et l'autre bicolore. »*
-
-Les gens sortirent guetter la caravane... Elle arriva exactement comme il l'avait décrite ! 🐫
-
----
-
-## 💎 Abu Bakr as-Siddiq — La Croyance Sans Hésitation
-
-> 📜 **La Scène** :
->
-> Des polythéistes vinrent trouver Abu Bakr pour se moquer :
->
-> — **Les polythéistes** : Ô Abu Bakr ! As-tu entendu ce que dit ton compagnon ? Il prétend avoir voyagé cette nuit jusqu'à Bayt al-Maqdis !
-> — **Abu Bakr** : A-t-il vraiment dit cela ?
-> — **Les polythéistes** : Oui !
-> — **Abu Bakr** : **S'il l'a dit, alors il dit vrai !**
->
-> — **Les polythéistes** (étonnés) : Tu le crois quand il dit qu'il est allé à Bayt al-Maqdis cette nuit et qu'il est revenu avant le matin ?!
-> — **Abu Bakr** : **Oui ! Je le crois pour des choses bien plus extraordinaires ! Je le crois quand il rapporte les nouvelles du ciel, matin et soir !**
-
-> 🏆 **Depuis ce jour, il fut appelé "as-Siddiq"** — parce qu'il crut sans la moindre hésitation
-
----
-
-## 📊 Résumé des Cieux et des Prophètes
-
-| Ciel | Prophète | Titre |
-|------|----------|-------|
-| **1er** 🌙 | Adam عليه السلام | Père de l'humanité |
-| **2ème** 🌙 | Yahya et 'Isa عليهما السلام | Les deux cousins |
-| **3ème** 🌙 | Yusuf عليه السلام | Celui qui reçut la moitié de la beauté |
-| **4ème** 🌙 | Idris عليه السلام | Élevé à un haut rang |
-| **5ème** 🌙 | Harun عليه السلام | Frère de Musa |
-| **6ème** 🌙 | Musa عليه السلام | L'interlocuteur d'Allah |
-| **7ème** 🌙 | Ibrahim عليه السلام | L'ami intime du Miséricordieux |
-
----
-
-## 🎯 Leçons et Enseignements
-
-### 1. 🌟 Le Soulagement après l'Épreuve
-Al-Isra wal-Mi'raj survint après la période la plus difficile de la vie du Prophète ﷺ. Plus l'obscurité s'intensifie, plus l'aube approche.
-
-### 2. 🙏 L'Importance de la Prière
-La prière est la seule adoration prescrite directement au ciel — sans intermédiaire — ce qui montre son immense importance.
-
-### 3. 💪 La Fermeté sur la Vérité
-Malgré les moqueries de Quraysh, le Prophète ﷺ rapporta ce qu'il avait vu. Le véridique ne craint pas la vérité.
-
-### 4. 🤝 L'Unité des Prophètes
-La prière du Prophète ﷺ comme imam des prophètes confirme que leur message est un : le monothéisme.
-
-### 5. 💚 L'Amour d'Allah pour Son Prophète
-Ce voyage fut un honneur divin et une consolation pour le Prophète ﷺ après ses chagrins.
-
----
-
-## 🌅 Conclusion
-
-> **﴿ Le regard n'a pas dévié ni outrepassé ﴾**
-> **﴿ Il a certes vu certains des plus grands signes de son Seigneur ﴾**
-> — Sourate An-Najm, versets 17-18
-
-En une seule nuit, le Prophète ﷺ vit ce qu'aucun humain n'avait vu. Il s'éleva là où aucune créature n'était montée. Et il revint avec le plus grand des cadeaux : **la prière** — le lien direct entre le serviteur et son Seigneur.
-
-Le voyage d'Al-Isra wal-Mi'raj était un message divin : **peu importe l'intensité des épreuves, Allah est avec les patients.**
-
----
-
-**Dans la prochaine leçon** : La Hijra vers Médine — le début de l'État islamique... 🕌
-`;
+**والله أعلم**
+`

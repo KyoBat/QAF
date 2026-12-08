@@ -1,514 +1,150 @@
 /**
- * Seerah - Leçon 010: Les Années Difficiles
- * Contenu en français
+ * Leçon 010 — Les Années Difficiles
+ * Module 2 : La Révélation à La Mecque
+ * Version française : scène authentique, récits des recueils authentiques numérotés
  */
 
-export const content = `# 💔 Les Années Difficiles — L'Année de la Tristesse
+export const content = `# 💔 Les Années Difficiles : le Boycott, Abū Ṭālib et Khadīja
 
-> **﴿ Certes, Nous vous éprouverons par un peu de peur, de faim et de diminution de biens, de personnes et de fruits. Et fais la bonne annonce aux endurants. ﴾**
+> Bien des années ont passé. Le Prophète ﷺ est à Minā, au milieu des pèlerins, le lendemain du jour du sacrifice. Il annonce où il passera la nuit suivante : pas n'importe où, mais à l'endroit précis où, autrefois, on avait juré de l'abandonner. (al-Bukhārī 1590)
+
+> **« نَحْنُ نَازِلُونَ غَدًا بِخَيْفِ بَنِي كِنَانَةَ حَيْثُ تَقَاسَمُوا عَلَى الْكُفْرِ . يَعْنِي ذَلِكَ الْمُحَصَّبَ، وَذَلِكَ أَنَّ قُرَيْشًا وَكِنَانَةَ تَحَالَفَتْ عَلَى بَنِي هَاشِمٍ وَبَنِي عَبْدِ الْمُطَّلِبِ، أَوْ بَنِي الْمُطَّلِبِ أَنْ لاَ يُنَاكِحُوهُمْ، وَلاَ يُبَايِعُوهُمْ حَتَّى يُسْلِمُوا إِلَيْهِمُ النَّبِيَّ ﷺ »**
 >
-> — **[Al-Baqara : 155]**
+> *« "Demain, nous camperons à Khayf Banī Kināna, là où ils se sont juré mutuellement la mécréance", c'est-à-dire al-Muḥaṣṣab. En effet, Quraysh et Kināna s'étaient alliés contre les Banū Hāshim et les Banū 'Abd al-Muṭṭalib (ou les Banū al-Muṭṭalib) : ils ne se marieraient pas avec eux et ne commerceraient pas avec eux, tant qu'ils ne leur auraient pas livré le Prophète ﷺ. »*
+>
+> — **[Al-Bukhari (1590)]**
+
+Plus de mariages, plus de commerce : tout un clan mis au ban de La Mecque, pour qu'on lui livre un seul homme. Il l'avait annoncé dès avant la conquête de La Mecque : *« Notre campement, si Allah le veut, quand Allah nous aura donné la victoire, sera al-Khayf, là où ils se sont juré la mécréance »* (al-Bukhārī 4284). Il revient en vainqueur à l'endroit même où l'on avait juré contre lui. Cette leçon raconte ces années, et les deux soutiens qu'il y perdit.
 
 ---
 
-## 📖 Introduction
+## ⛔ Un Clan Mis au Ban
 
-### Trois Ans de Siège... Puis l'Année des Chagrins
+Le récit authentique tient en une phrase : Quraysh et Kināna jurèrent de ne plus se marier avec les Banū Hāshim et les Banū al-Muṭṭalib, de ne plus leur vendre ni leur acheter, jusqu'à ce qu'ils livrent le Prophète ﷺ (al-Bukhārī 1590). Al-Bukhārī lui-même, après avoir cité les deux versions, précise que *« Banū al-Muṭṭalib est plus probable »* (al-Bukhārī 1590).
 
-Après l'échec de toutes les tentatives de Quraysh pour arrêter la prédication...
-
-Ils eurent recours à **une nouvelle arme** : le blocus économique et social total !
-
-Puis vint **l'Année de la Tristesse** (619 EC)...
-
-L'année où le Prophète ﷺ perdit **ses deux piliers fondamentaux** :
-- **Abu Talib** : Le protecteur et le soutien
-- **Khadija** : L'épouse et le réconfort
+Le pacte visait tout le clan, croyants ou non. Et le clan ne l'a pas livré.
 
 ---
 
-## ⛔ Le Boycott Total — Le Siège du Défilé d'Abu Talib
+## 🛡️ Abū Ṭālib, l'Oncle qui le Protégeait
 
-### 📅 Chronologie
+Parmi eux, il y avait son oncle Abū Ṭālib. Ibn Mas'ūd le disait : *« Le Messager d'Allah ﷺ, Allah le protégea par son oncle Abū Ṭālib »* (Ibn Majah 150). Al-'Abbās, un autre de ses oncles, demanda un jour au Prophète ﷺ :
 
-| Information | Détails |
-|-------------|---------|
-| **Début** | Muharram, 7ème année de la prophétie (617 EC) |
-| **Fin** | Muharram, 10ème année de la prophétie (619 EC) |
-| **Durée** | Trois années complètes |
-| **Lieu** | Shi'b Abi Talib (défilé étroit dans les montagnes de La Mecque) |
+> **« مَا أَغْنَيْتَ عَنْ عَمِّكَ فَإِنَّهُ كَانَ يَحُوطُكَ وَيَغْضَبُ لَكَ »**
+>
+> *« En quoi as-tu été utile à ton oncle ? Il te protégeait, et il se mettait en colère pour toi. »*
+>
+> — **[Al-Bukhari (3883)]**
+
+Il le protégeait et se fâchait pour lui. Mais il n'avait pas embrassé sa religion.
 
 ---
 
-### 📜 Le Texte du Pacte — Document du Boycott
+## ⚰️ « Ô mon Oncle, Dis : Lā ilāha illā Allāh »
 
-Quraysh se réunit et écrivit un pacte qu'ils suspendirent à l'intérieur de la Kaaba :
+Vint le jour où Abū Ṭālib fut à l'agonie :
 
-> **Clauses du Pacte Injuste :**
+> **« لَمَّا حَضَرَتْهُ الْوَفَاةُ دَخَلَ عَلَيْهِ النَّبِيُّ ﷺ وَعِنْدَهُ أَبُو جَهْلٍ فَقَالَ أَىْ عَمِّ، قُلْ لاَ إِلَهَ إِلاَّ اللَّهُ. كَلِمَةً أُحَاجُّ لَكَ بِهَا عِنْدَ اللَّهِ . فَقَالَ أَبُو جَهْلٍ وَعَبْدُ اللَّهِ بْنُ أَبِي أُمَيَّةَ يَا أَبَا طَالِبٍ، تَرْغَبُ عَنْ مِلَّةِ عَبْدِ الْمُطَّلِبِ فَلَمْ يَزَالاَ يُكَلِّمَانِهِ حَتَّى قَالَ آخِرَ شَىْءٍ كَلَّمَهُمْ بِهِ عَلَى مِلَّةِ عَبْدِ الْمُطَّلِبِ. فَقَالَ النَّبِيُّ ﷺ لأَسْتَغْفِرَنَّ لَكَ مَا لَمْ أُنْهَ عَنْهُ . فَنَزَلَتْ مَا كَانَ لِلنَّبِيِّ وَالَّذِينَ آمَنُوا أَنْ يَسْتَغْفِرُوا لِلْمُشْرِكِينَ وَلَوْ كَانُوا أُولِي قُرْبَى مِنْ بَعْدِ مَا تَبَيَّنَ لَهُمْ أَنَّهُمْ أَصْحَابُ الْجَحِيمِ وَنَزَلَتْ إِنَّكَ لاَ تَهْدِي مَنْ أَحْبَبْتَ »**
 >
-> 1. **Pas de mariage** : Ni prendre ni donner en mariage avec eux
-> 2. **Pas de vente** : Ne rien leur vendre
-> 3. **Pas d'achat** : Ne rien leur acheter
-> 4. **Pas de fréquentation** : Ne pas s'asseoir ni se mêler avec eux
-> 5. **Pas de pitié** : N'accepter d'eux aucune réconciliation
-> 6. **Pas de répit** : Jusqu'à ce qu'ils livrent Muhammad ﷺ pour être tué !
-
-| Signataires | Tribu |
-|-------------|-------|
-| Abu Jahl | Banu Makhzum |
-| Abu Lahab | Banu Hashim (traître !) |
-| Abu Sufyan | Banu Umayya |
-| Et d'autres | Reste de Quraysh |
-
----
-
-### 👥 Les Assiégés
-
-| Catégorie | Détails |
-|-----------|---------|
-| **Banu Hashim** | Tout le clan du Prophète ﷺ (musulmans et non-musulmans) |
-| **Banu al-Muttalib** | Ses cousins |
-| **Le Chef** | Abu Talib (non converti mais protégea son neveu !) |
-| **L'Exception** | Abu Lahab se rangea avec Quraysh contre son propre clan ! |
-
----
-
-## 🥀 Les Souffrances — Trois Ans de Faim et de Froid
-
-### 📜 Scènes du Siège
-
-> **Première Scène — La Faim Mortelle**
+> *« Quand la mort se présenta à Abū Ṭālib, le Prophète ﷺ entra chez lui. Abū Jahl était auprès de lui. Il dit : "Ô mon oncle, dis : Lā ilāha illā Allāh, une parole par laquelle je plaiderai pour toi auprès d'Allah." Abū Jahl et 'Abd Allāh ibn Abī Umayya dirent : "Abū Ṭālib, vas-tu délaisser la religion de 'Abd al-Muṭṭalib ?" Ils ne cessèrent de lui parler, jusqu'à ce que la dernière chose qu'il leur dit fût : "Sur la religion de 'Abd al-Muṭṭalib." Le Prophète ﷺ dit : "Je demanderai certes pardon pour toi, tant que cela ne me sera pas interdit." Alors descendit : ﴿ Il n'appartient pas au Prophète et aux croyants d'implorer le pardon en faveur des associateurs, fussent-ils des parents alors qu'il leur est apparu clairement que ce sont les gens de l'Enfer ﴾, et descendit : ﴿ Tu [Muhammad] ne diriges pas celui que tu aimes ﴾. »*
 >
-> Le défilé est assiégé... pas de nourriture n'entre...
->
-> Les enfants pleurent de faim...
->
-> On entendait leurs cris depuis l'extérieur du défilé !
->
-> **Sa'd ibn Abi Waqqas** raconte :
->
-> *« Je me suis vu marcher sur des excréments secs et de la peau de chameau, les prendre, les griller sur le feu et les manger ! »*
+> — **[Al-Bukhari (3884)]**
 
----
+Le premier verset est dans la sourate at-Tawba [At-Tawbah : 113], le second dans la sourate al-Qaṣaṣ. Abū Hurayra rapporte ce qui retint Abū Ṭālib :
 
-> **Deuxième Scène — La Contrebande Nocturne**
+> **« لَوْلاَ أَنْ تُعَيِّرَنِي قُرَيْشٌ يَقُولُونَ إِنَّمَا حَمَلَهُ عَلَى ذَلِكَ الْجَزَعُ لأَقْرَرْتُ بِهَا عَيْنَكَ »**
 >
-> Certains hommes de Quraysh eurent pitié...
+> *« N'était que Quraysh me ferait honte, en disant que c'est la peur de la mort qui m'y a poussé, je t'aurais réjoui les yeux en la prononçant. »*
 >
-> Ils faisaient passer de la nourriture la nuit !
+> — **[Muslim (25)]**
+
+> **﴿ إِنَّكَ لَا تَهْدِي مَنْ أَحْبَبْتَ وَلَٰكِنَّ اللَّهَ يَهْدِي مَنْ يَشَاءُ ۚ وَهُوَ أَعْلَمُ بِالْمُهْتَدِينَ ﴾**
 >
-> **Hakim ibn Hizam** (neveu de Khadija) :
->
-> Il portait du blé en secret à sa tante Khadija !
->
-> Une nuit, **Abu Jahl** l'attrapa :
->
-> **Abu Jahl** : Tu portes de la nourriture aux Banu Hashim ? Par Allah, je ne te laisserai pas avant de te déshonorer à La Mecque !
->
-> **Abu al-Bakhtari** arriva :
->
-> **Abu al-Bakhtari** : Qu'est-ce que tu lui veux ? Il porte de la nourriture à sa tante ! Laisse-le passer !
->
-> Ils se battirent... et Abu al-Bakhtari gagna !
-
----
-
-> **Troisième Scène — Les Feuilles des Arbres**
->
-> La nourriture s'épuisa complètement...
->
-> Ils mangèrent **les feuilles des arbres** !
->
-> Ils mangèrent **les peaux** tannées !
->
-> Trois ans... et le Prophète ﷺ patient !
-
----
-
-### 📊 Résumé des Souffrances
-
-| Type de Souffrance | Détails |
-|--------------------|---------|
-| **La Faim** | Pas de nourriture sauf ce qui était passé en contrebande |
-| **La Soif** | Eau limitée |
-| **Le Froid** | Hiver rude sans couverture suffisante |
-| **La Chaleur** | Été brûlant sans ombre suffisante |
-| **La Maladie** | Système immunitaire affaibli, maladies de la faim |
-| **L'Isolement** | Aucun contact avec l'extérieur |
-| **L'Humiliation** | Entendre les moqueries des ennemis |
-
----
-
-## 🕊️ L'Annulation du Pacte — Les Termites Mangent l'Injustice
-
-### 📜 La Scène — Le Miracle
-
-> Après trois ans...
->
-> Allah révéla à Son Prophète ﷺ :
->
-> **« Les termites ont mangé tout ce qu'il y avait d'injuste dans le pacte ! »**
->
-> Il ne resta que **« Bismika Allahumma »** (En Ton Nom, Ô Allah) !
-
-> Le Prophète ﷺ informa son oncle Abu Talib...
->
-> Abu Talib alla vers Quraysh :
->
-> **Abu Talib** : Mon neveu m'a informé qu'Allah a envoyé les termites sur votre pacte. Elles n'ont laissé aucun nom d'Allah sans le préserver, et ont effacé l'injustice et la rupture des liens !
->
-> S'il dit vrai... revenez sur votre boycott !
->
-> S'il ment... je vous le livrerai !
->
-> **Quraysh** : Tu es équitable !
-
----
-
-### 📜 L'Ouverture du Pacte
-
-> Ils allèrent à la Kaaba...
->
-> Ils descendirent le pacte...
->
-> Ils l'ouvrirent...
->
-> **Et il était rongé sauf « Bismika Allahumma » !**
-
-> Quraysh fut choqué !
->
-> Mais ils ne crurent pas !
->
-> Ils dirent : C'est la magie de Muhammad !
-
----
-
-### 👥 Ceux Qui Annulèrent le Pacte
-
-Des hommes de Quraysh refusèrent l'injustice et demandèrent l'annulation du pacte :
-
-| Nom | Tribu | Note |
-|-----|-------|------|
-| **Hisham ibn 'Amr** | Banu 'Amir | L'initiateur |
-| **Zuhayr ibn Abi Umayya** | Banu Makhzum | Fils de 'Atika bint 'Abd al-Muttalib |
-| **Al-Mut'im ibn 'Adi** | Banu Nawfal | Donnera plus tard sa protection au Prophète ﷺ |
-| **Abu al-Bakhtari** | Banu Asad | Défendit Hakim |
-| **Zam'a ibn al-Aswad** | Banu Asad | Refusa l'injustice |
-
-> Hisham ibn 'Amr se leva et dit :
->
-> **« Ô gens de Quraysh ! Nous mangeons et nous nous habillons, tandis que les Banu Hashim périssent, ne pouvant ni acheter ni vendre ? »**
->
-> **« Par Allah, je ne m'assiérai pas avant que ce pacte injuste ne soit déchiré ! »**
-
----
-
-## 💔 L'Année de la Tristesse — 619 EC
-
-### 📅 Chronologie
-
-| Événement | Date |
-|-----------|------|
-| **Mort d'Abu Talib** | Rajab, 10ème année de la prophétie |
-| **Mort de Khadija** | Ramadan, 10ème année de la prophétie |
-| **L'Écart** | Deux mois seulement ! |
-
----
-
-## ⚰️ La Mort d'Abu Talib — Perte du Protecteur
-
-### 📋 Fiche d'Identité
-
-| Information | Détails |
-|-------------|---------|
-| **Nom** | 'Abd Manaf ibn 'Abd al-Muttalib |
-| **Surnom** | Abu Talib |
-| **Parenté** | Oncle paternel du Prophète ﷺ |
-| **Épouse** | Fatima bint Asad |
-| **Enfants** | Talib, 'Aqil, Ja'far, 'Ali |
-| **Âge au décès** | Plus de 80 ans |
-
----
-
-### 🛡️ La Protection d'Abu Talib — 42 Ans de Soin
-
-| Période | Protection |
-|---------|------------|
-| **L'Enfance** | Le prit en charge après la mort de 'Abd al-Muttalib (8 ans) |
-| **La Jeunesse** | L'emmena dans ses voyages commerciaux |
-| **Le Mariage** | L'aida à épouser Khadija |
-| **La Prophétie** | Le protégea de Quraysh pendant 10 années entières |
-| **Le Siège** | Entra dans le défilé avec lui malgré son incroyance |
-
----
-
-### 📜 La Scène — Les Derniers Moments
-
-> Abu Talib sur son lit de mort...
->
-> Quraysh l'entoure : Abu Jahl, 'Abdullah ibn Abi Umayya...
->
-> Et le Prophète ﷺ assis près de sa tête !
-
-> **Le Prophète ﷺ** (avec ardeur) : Ô mon oncle ! Dis : La ilaha illa Allah... une parole avec laquelle je plaiderai pour toi auprès d'Allah !
->
-> **Abu Jahl** : Ô Abu Talib ! Vas-tu abandonner la religion de 'Abd al-Muttalib ?
->
-> **Le Prophète ﷺ** : Ô mon oncle ! La ilaha illa Allah !
->
-> **Abu Jahl** : Vas-tu abandonner la religion de 'Abd al-Muttalib ?
-
-> Le dialogue se répéta...
->
-> Et Abu Talib hésitait...
->
-> Jusqu'à ce que sa dernière parole soit :
->
-> **« Il est sur la religion de 'Abd al-Muttalib ! »**
->
-> Et il mourut !
-
-> Le Prophète ﷺ pleura et dit :
->
-> **« Je demanderai certainement pardon pour toi tant que cela ne me sera pas interdit ! »**
-
----
-
-### 📜 La Révélation des Versets
-
-> Alors Allah révéla :
->
-> **﴿ Tu ne guides pas celui que tu aimes, mais c'est Allah qui guide qui Il veut. Et Il connaît mieux les bien-guidés. ﴾**
+> *« Tu [Muhammad] ne diriges pas celui que tu aimes: mais c'est Allah qui guide qui Il veut. Il connaît mieux cependant les bien-guidés. »*
 >
 > — **[Al-Qasas : 56]**
 
-> Et Il révéla :
+Le verset le dit : le Prophète ﷺ aimait son oncle, et il l'a appelé jusqu'à son dernier souffle. Mais la guidée ne se transmet ni par l'amour ni par le sang : elle appartient à Allah. Et le regard des gens, *« Quraysh me ferait honte »*, a pesé plus lourd que tout le reste.
+
+Et sa protection n'a pas été oubliée. À la question d'al-'Abbās, le Prophète ﷺ répondit :
+
+> **« هُوَ فِي ضَحْضَاحٍ مِنْ نَارٍ، وَلَوْلاَ أَنَا لَكَانَ فِي الدَّرَكِ الأَسْفَلِ مِنَ النَّارِ »**
 >
-> **﴿ Il n'appartient pas au Prophète et aux croyants d'implorer le pardon pour les associateurs, fussent-ils des proches, après qu'il leur est apparu clairement que ce sont des gens de l'Enfer. ﴾**
+> *« Il est dans une partie peu profonde du Feu ; et n'eût été moi, il aurait été au plus bas du Feu. »*
 >
-> — **[At-Tawba : 113]**
+> — **[Al-Bukhari (3883)]**
 
 ---
 
-### 💔 L'Impact de la Mort
+## 🌹 Khadīja : « Elle Fut, et Elle Fut… »
 
-> Après la mort d'Abu Talib...
->
-> **Quraysh osa** s'en prendre au Prophète ﷺ !
->
-> Ce qu'ils n'osaient pas faire du vivant de son oncle !
+L'autre soutien, c'était Khadīja. 'Urwa ibn az-Zubayr rapporte :
 
-> Le Prophète ﷺ dit :
+> **« تُوُفِّيَتْ خَدِيجَةُ قَبْلَ مَخْرَجِ النَّبِيِّ ﷺ إِلَى الْمَدِينَةِ بِثَلاَثِ سِنِينَ »**
 >
-> **« Quraysh ne m'a rien fait de ce que je détestais jusqu'à la mort d'Abu Talib ! »**
+> *« Khadīja mourut trois ans avant que le Prophète ﷺ ne parte pour Médine. »*
+>
+> — **[Al-Bukhari (3896)]**
 
-| Avant la mort d'Abu Talib | Après la mort d'Abu Talib |
-|---------------------------|---------------------------|
-| Protection tribale | Pas de protection |
-| Respect relatif | Humiliation directe |
-| Menaces verbales | Agressions physiques |
-| Boycott | Atteinte personnelle au Prophète ﷺ |
+Elle avait été là dès le premier soir, quand il était rentré de Ḥirā' en tremblant (al-Bukhārī 3). Et Allah lui-même la salua. Abū Hurayra raconte :
+
+> **« أَتَى جِبْرِيلُ النَّبِيَّ ﷺ فَقَالَ يَا رَسُولَ اللَّهِ هَذِهِ خَدِيجَةُ قَدْ أَتَتْ مَعَهَا إِنَاءٌ فِيهِ إِدَامٌ أَوْ طَعَامٌ أَوْ شَرَابٌ، فَإِذَا هِيَ أَتَتْكَ فَاقْرَأْ عَلَيْهَا السَّلاَمَ مِنْ رَبِّهَا وَمِنِّي، وَبَشِّرْهَا بِبَيْتٍ فِي الْجَنَّةِ مِنْ قَصَبٍ، لاَ صَخَبَ فِيهِ وَلاَ نَصَبَ »**
+>
+> *« Gabriel vint au Prophète ﷺ et dit : "Ô Messager d'Allah, voici Khadīja qui arrive, avec un récipient contenant un plat, de la nourriture ou une boisson. Quand elle sera auprès de toi, transmets-lui le salut de son Seigneur et le mien, et annonce-lui une maison au Paradis, faite de *qaṣab*, où il n'y a ni vacarme ni fatigue." »*
+>
+> — **[Al-Bukhari (3820)]**
+
+Que sont ces *qaṣab* ? Dans le recueil d'at-Tirmidhī, une précision suit le même hadith : *« il ne s'agit que de perles creuses »* (at-Tirmidhī 3876). Et 'Alī a entendu le Prophète ﷺ dire :
+
+> **« خَيْرُ نِسَائِهَا مَرْيَمُ ابْنَةُ عِمْرَانَ، وَخَيْرُ نِسَائِهَا خَدِيجَةُ »**
+>
+> *« La meilleure de ses femmes est Marie, fille de 'Imrān ; et la meilleure de ses femmes est Khadīja. »*
+>
+> — **[Al-Bukhari (3432)]**
+
+Des années après sa mort, il parlait encore d'elle. 'Ā'isha l'avoue :
+
+> **« مَا غِرْتُ عَلَى أَحَدٍ مِنْ نِسَاءِ النَّبِيِّ ﷺ مَا غِرْتُ عَلَى خَدِيجَةَ، وَمَا رَأَيْتُهَا، وَلَكِنْ كَانَ النَّبِيُّ ﷺ يُكْثِرُ ذِكْرَهَا، وَرُبَّمَا ذَبَحَ الشَّاةَ، ثُمَّ يُقَطِّعُهَا أَعْضَاءً، ثُمَّ يَبْعَثُهَا فِي صَدَائِقِ خَدِيجَةَ، فَرُبَّمَا قُلْتُ لَهُ كَأَنَّهُ لَمْ يَكُنْ فِي الدُّنْيَا امْرَأَةٌ إِلاَّ خَدِيجَةُ. فَيَقُولُ إِنَّهَا كَانَتْ وَكَانَتْ، وَكَانَ لِي مِنْهَا وَلَدٌ »**
+>
+> *« Je n'ai été jalouse d'aucune des épouses du Prophète ﷺ autant que de Khadīja, alors que je ne l'ai jamais vue. Mais le Prophète ﷺ la mentionnait souvent. Parfois il égorgeait un mouton, le découpait, puis en envoyait des morceaux aux amies de Khadīja. Il m'arrivait de lui dire : "On dirait qu'il n'y a jamais eu au monde d'autre femme que Khadīja !" Il répondait : "Elle fut, et elle fut… et c'est d'elle que j'ai eu des enfants." »*
+>
+> — **[Al-Bukhari (3818)]**
+
+Un jour, Hāla, la sœur de Khadīja, demanda la permission d'entrer. À sa façon de demander, il reconnut celle de Khadīja ; il en fut tout saisi et dit : *« Ô Allah, c'est Hāla ! »* (al-Bukhārī 3821)
 
 ---
 
-## ⚰️ La Mort de Khadija — Perte du Réconfort
+## 📚 Ce que ces Années Nous Apprennent
 
-### 📋 Fiche d'Identité
-
-| Information | Détails |
-|-------------|---------|
-| **Nom** | Khadija bint Khuwaylid ibn Asad |
-| **Titre** | Mère des Croyants, la Pure |
-| **Lignée** | Qurayshite des Banu Asad |
-| **Mariage** | 15 ans avant la prophétie |
-| **Durée du Mariage** | 25 ans |
-| **Enfants** | Al-Qasim, 'Abdullah, Zaynab, Ruqayya, Umm Kulthum, Fatima |
-| **Âge au décès** | 65 ans |
+| Leçon | Le texte |
+|-------|----------|
+| 🤝 **La solidarité des siens** | Un clan entier exclu plutôt que de livrer le Prophète ﷺ (al-Bukhārī 1590) |
+| 🏕️ **Allah retourne la situation** | Il campe, vainqueur, là où l'on avait juré contre lui (al-Bukhārī 1590, 4284) |
+| 🧭 **La guidée vient d'Allah** | ﴿ Tu [Muhammad] ne diriges pas celui que tu aimes ﴾ [Al-Qasas : 56] |
+| 👀 **Le regard des gens ne sauve pas** | *« N'était que Quraysh me ferait honte… »* (Muslim 25) |
+| 🌹 **La fidélité après la mort** | Il honore les amies de Khadīja des années plus tard (al-Bukhārī 3818) |
+| 🏡 **Le soutien d'une épouse** | Allah lui-même envoie son salut à Khadīja (al-Bukhārī 3820) |
 
 ---
 
-### 💎 Le Rang de Khadija — Pionnière de Tout Bien
+## 💭 Réflexion
 
-| Primauté | Détails |
-|----------|---------|
-| **Première à croire** | Première croyante absolue |
-| **Première à prier** | Pria derrière le Prophète ﷺ |
-| **Première à soutenir** | Se tint à ses côtés dès le premier instant |
-| **Première à dépenser** | Donna toute sa fortune pour la cause |
-| **Première à consoler** | « Non, par Allah ! Allah ne te déshonorera jamais ! » |
+Abū Ṭālib avait protégé son neveu, s'était mis en colère pour lui, et l'avait entendu l'appeler à son chevet. Une seule chose l'a retenu, de son propre aveu : ce que dirait Quraysh. Et vous, y a-t-il un bien que vous remettez à plus tard par peur du regard des autres ? Et à qui, comme le Prophète ﷺ avec les amies de Khadīja, pourriez-vous aujourd'hui témoigner votre fidélité ?
 
 ---
 
-### 📜 La Scène — Le Dernier Adieu
+## 📚 Sources et Références
 
-> Khadija sur son lit de maladie...
->
-> 25 ans d'amour et de soutien...
->
-> Le Prophète ﷺ assis à côté d'elle...
+| Ouvrage | Auteur |
+|---------|--------|
+| **Sahih Al-Bukhari** — n° 3, 1590, 3432, 3818, 3820, 3821, 3883, 3884, 3896 et 4284 | Imam Al-Bukhari |
+| **Sahih Muslim** — n° 25 | Imam Muslim |
+| **Jami' at-Tirmidhi** — n° 3876 | At-Tirmidhi |
+| **Sunan Ibn Majah** — n° 150 | Ibn Majah |
 
-> **Khadija** (d'une voix faible) : Ô Messager d'Allah... prends soin de toi...
->
-> **Le Prophète ﷺ** : Ô Khadija... tu es la maîtresse des femmes du Paradis !
-
----
-
-### 💬 La Bonne Nouvelle d'Allah
-
-> Le Prophète ﷺ dit :
->
-> **« Jibril est venu à moi et a dit : Ô Muhammad ! Voici Khadija qui vient à toi avec un récipient contenant de la nourriture ou de la boisson. Quand elle arrivera, transmets-lui le salut de son Seigneur et de moi, et annonce-lui une maison au Paradis faite de roseau creux, où il n'y aura ni bruit ni fatigue ! »**
->
-> — **[Sahih al-Bukhari]**
-
-| Bonne Nouvelle | Signification |
-|----------------|---------------|
-| **Salut d'Allah** | Honneur qu'aucune autre n'a reçu ! |
-| **Salut de Jibril** | Grand privilège |
-| **Maison de roseau** | Perle creuse au Paradis |
-| **Pas de bruit** | Pas de vacarme (repos après l'épreuve) |
-| **Pas de fatigue** | Récompense de sa patience |
+> 💡 **D'où viennent ces paroles ?** Chaque récit de cette leçon vient du Coran ou des recueils de hadiths, avec son numéro. Les livres de Sîra racontent aussi les trois années de siège dans le défilé d'Abū Ṭālib, la faim, le document rongé par les termites, les hommes qui firent annuler le pacte, et appellent cette période « l'année de la tristesse » : ces récits ne figurent pas dans les recueils authentiques que suit ce cours, et nous ne les avons pas repris. Pour aller plus loin, étudiez la Sîra auprès d'un maître : rapprochez-vous des savants et des enseignants de confiance de votre ville, et posez-leur vos questions. ﴿ Demandez donc aux gens du rappel si vous ne savez pas ﴾ [An-Nahl : 43]
 
 ---
 
-### 😢 Un Amour Sans Fin
-
-> Des années après la mort de Khadija...
->
-> Le Prophète ﷺ la mentionnait toujours !
-
-> **Aisha** dit :
->
-> *« Je n'ai jamais été jalouse d'une femme comme je l'ai été de Khadija ! Et je ne l'ai jamais vue ! »*
->
-> *« Mais le Prophète ﷺ la mentionnait souvent, et parfois il égorgeait un mouton puis le découpait en morceaux et les envoyait aux amies de Khadija ! »*
->
-> *« Parfois je lui disais : C'est comme s'il n'y avait pas d'autre femme au monde que Khadija ! »*
->
-> *« Il disait ﷺ : Elle était ceci et cela... et j'ai eu d'elle des enfants ! »*
-
----
-
-### 💔 Khadija et le Siège
-
-> Khadija souffrit du siège alors qu'elle était âgée...
->
-> De **dame de Quraysh** riche...
->
-> À **assiégée affamée** dans le défilé !
->
-> Trois ans de faim et de froid...
->
-> Affaiblirent son corps... jusqu'à sa mort quelques mois après le siège !
-
----
-
-## 🌑 Les Moments les Plus Sombres — Le Prophète ﷺ Seul
-
-### 😢 Après la Double Perte
-
-> En seulement deux mois...
->
-> Le Prophète ﷺ perdit :
->
-> - **Le Protecteur Externe** : Abu Talib
-> - **Le Soutien Interne** : Khadija
->
-> Il devint **seul** comme jamais auparavant !
-
----
-
-### 📜 L'Audace de Quraysh
-
-> Après la mort d'Abu Talib...
->
-> Le Prophète ﷺ marchait dans La Mecque...
->
-> Un homme de Quraysh vint...
->
-> **Et jeta de la terre sur sa noble tête !**
-
-> Le Prophète ﷺ rentra chez lui la terre sur sa tête...
->
-> L'une de ses filles se leva pour laver la terre en pleurant...
->
-> **Le Prophète ﷺ** : Ne pleure pas, ma fille ! Allah protégera ton père !
-
----
-
-### 📊 Les Crimes de Quraysh après la Mort d'Abu Talib
-
-| Crime | Auteur |
-|-------|--------|
-| Jeter de la terre sur sa tête | Un voyou de Quraysh |
-| Jeter des ordures devant sa maison | Ses voisins mécréants |
-| Les entrailles de chameau sur son dos en prière | Abu Jahl et ses compagnons |
-| Moquerie publique | Le commun de Quraysh |
-| Menaces de mort | Les chefs de Quraysh |
-
----
-
-## 💡 Leçons des Années Difficiles
-
-### 🎯 Pour le Musulman Contemporain
-
-| Leçon | Application |
-|-------|-------------|
-| **L'Épreuve est une règle** | Tout croyant sera éprouvé |
-| **La Patience est la clé du soulagement** | Trois ans puis le soulagement vint |
-| **Allah aide Ses alliés** | Les termites mangèrent le pacte |
-| **Ne désespère pas** | Après la tristesse vint Al-Isra wal-Mi'raj ! |
-| **Les causes ne remplacent pas le Destin** | La protection d'Abu Talib prit fin à sa mort |
-
----
-
-### 📊 Comparaison : Avant et Après l'Année de la Tristesse
-
-| Avant l'Année de la Tristesse | Après l'Année de la Tristesse |
-|-------------------------------|-------------------------------|
-| Abu Talib protège | Pas de protecteur humain |
-| Khadija console | Pas de réconfort |
-| Une certaine sécurité | Danger permanent |
-| Espoir en Quraysh | Désespoir de Quraysh |
-| La Mecque est une patrie | La Mecque est une prison |
-
----
-
-## ❓ Questions de Réflexion et de Révision
-
-1. Combien d'années dura le siège du défilé ? Qui étaient les assiégés ?
-2. Quelles étaient les clauses du pacte de boycott ?
-3. Comment le pacte fut-il annulé ? Quelle preuve de la véracité du Prophète ﷺ ?
-4. Pourquoi cette année fut-elle appelée « l'Année de la Tristesse » ?
-5. Quelle fut la dernière parole d'Abu Talib ? Pourquoi n'a-t-il pas embrassé l'Islam ?
-6. Quelle bonne nouvelle Khadija رضي الله عنها reçut-elle ?
-7. Comment la situation du Prophète ﷺ changea-t-elle après la mort de son oncle et de sa femme ?
-
----
-
-## 📝 Résumé de la Leçon
-
-| Événement | Impact |
-|-----------|--------|
-| **Siège du Défilé (3 ans)** | Faim, isolement et patience |
-| **Annulation du Pacte** | Miracle des termites |
-| **Mort d'Abu Talib** | Perte de la protection tribale |
-| **Mort de Khadija** | Perte du soutien émotionnel |
-| **Audace de Quraysh** | Début d'une nouvelle phase de persécution |
-| **Sagesse Divine** | Préparation pour la Hijra et l'Isra |
-
----
-
-### ✨ Et du Sein de l'Épreuve... Naît l'Espoir
-
-> Après l'Année de la Tristesse...
->
-> Vint **Al-Isra wal-Mi'raj** !
->
-> Consolation d'Allah pour Son Prophète ﷺ
->
-> **﴿ Certes, avec la difficulté, il y a une facilité. Certes, avec la difficulté, il y a une facilité. ﴾**
->
-> — **[Ash-Sharh : 5-6]**
-
-`;
+**والله أعلم**
+`

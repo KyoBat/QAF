@@ -13,7 +13,7 @@ export const lesson010: Lesson = {
   order: 10,
   duration: '30 min',
   title: {
-    ar: 'السنوات الصعبة — عام الحزن',
+    ar: 'السنوات الصعبة',
     fr: 'Les Années Difficiles',
     en: 'The Difficult Years',
   },

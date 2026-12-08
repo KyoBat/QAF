@@ -1,399 +1,146 @@
 /**
- * Seerah - Lesson 007: The First Muslims
- * English Content
+ * Lesson 007 — The First Muslims
+ * Module 2: The Revelation in Mecca
+ * English version: authentic opening scene, numbered reports from the authentic collections
  */
 
-export const content = `# 👥 The Pioneers — The First Muslims
+export const content = `# 👥 The First Believers: "A Free Man and a Slave"
 
-> **"And the first forerunners [in faith] among the Emigrants and the Helpers and those who followed them in righteousness — Allah is pleased with them, and they are pleased with Him"**
+> Long before Islam, 'Amr ibn 'Abasa, of the tribe of Sulaym, already thinks that people have gone astray: they worship idols, and it rests on nothing. One day he hears of a man in Mecca who is announcing news. He mounts his riding animal and sets off. In Mecca, he finds the Messenger of Allah ﷺ in hiding, his people bold against him. 'Amr acts discreetly and finally reaches him. (Muslim 832)
+
+> **« فَقُلْتُ لَهُ مَا أَنْتَ قَالَ أَنَا نَبِيٌّ . فَقُلْتُ وَمَا نَبِيٌّ قَالَ أَرْسَلَنِي اللَّهُ . فَقُلْتُ وَبِأَىِّ شَىْءٍ أَرْسَلَكَ قَالَ أَرْسَلَنِي بِصِلَةِ الأَرْحَامِ وَكَسْرِ الأَوْثَانِ وَأَنْ يُوَحَّدَ اللَّهُ لاَ يُشْرَكُ بِهِ شَىْءٌ . قُلْتُ لَهُ فَمَنْ مَعَكَ عَلَى هَذَا قَالَ حُرٌّ وَعَبْدٌ . قَالَ وَمَعَهُ يَوْمَئِذٍ أَبُو بَكْرٍ وَبِلاَلٌ مِمَّنْ آمَنَ بِهِ . فَقُلْتُ إِنِّي مُتَّبِعُكَ . قَالَ إِنَّكَ لاَ تَسْتَطِيعُ ذَلِكَ يَوْمَكَ هَذَا أَلاَ تَرَى حَالِي وَحَالَ النَّاسِ وَلَكِنِ ارْجِعْ إِلَى أَهْلِكَ فَإِذَا سَمِعْتَ بِي قَدْ ظَهَرْتُ فَأْتِنِي »**
 >
-> — **[At-Tawbah: 100]**
+> *"I said to him: 'Who are you?' He said: 'I am a prophet.' I said: 'And what is a prophet?' He said: 'Allah has sent me.' I said: 'And with what has He sent you?' He said: 'He has sent me so that the ties of kinship be kept, idols be broken, and Allah be worshipped alone, with nothing associated with Him.' I said to him: 'And who is with you on this?' He said: 'A free man and a slave.' With him at that time were Abū Bakr and Bilāl, among those who believed in him. I said: 'I will follow you.' He said: 'You cannot do so, on this day of yours. Do you not see my situation and that of the people? Go back rather to your people, and when you hear that I have prevailed, come to me.'"*
+>
+> — **[Muslim (832)]**
+
+'Amr went home. When the Prophet ﷺ had arrived in Medina, he began asking everyone he met for news, until people from Yathrib answered him: *"People are hastening to him. His own people wanted to kill him, and they could not."* So 'Amr set out for Medina and went in to him (Muslim 832). A free man and a slave: that is how the community began. This lesson goes to meet those first believers, as the authentic collections preserved them.
 
 ---
 
-## 📖 Introduction
+## 🤫 So Few
 
-### Three Years in Secrecy
+How many were they? 'Ammār ibn Yāsir, one of them, remembered:
 
-After the revelation of Surah **Al-Muddaththir**...
+> **« رَأَيْتُ رَسُولَ اللَّهِ ﷺ وَمَا مَعَهُ إِلاَّ خَمْسَةُ أَعْبُدٍ وَامْرَأَتَانِ وَأَبُو بَكْرٍ »**
+>
+> *"I saw the Messenger of Allah ﷺ, and he had with him only five slaves, two women and Abū Bakr."*
+>
+> — **[Al-Bukhari (3660)]**
 
-The Prophet ﷺ began calling people to Islam...
+They were so few that Sa'd ibn Abī Waqqāṣ could say:
 
-But **secretly**... in the shadows... in whispers...
+> **« مَا أَسْلَمَ أَحَدٌ إِلاَّ فِي الْيَوْمِ الَّذِي أَسْلَمْتُ فِيهِ، وَلَقَدْ مَكَثْتُ سَبْعَةَ أَيَّامٍ وَإِنِّي لَثُلُثُ الإِسْلاَمِ »**
+>
+> *"No one embraced Islam except on the day I embraced it. I remained seven days, and I was one third of Islam."*
+>
+> — **[Al-Bukhari (3727)]**
 
-**Why?** Because Quraysh would never accept a religion that threatened its power and status!
-
-Thus began **three years** of secret preaching...
+One third of Islam: three believers Sa'd knew of, himself included. That, and nothing more, is where it all started.
 
 ---
 
-## 🌟 The Phase of Secret Preaching (610-613 CE)
+## 🤝 Abū Bakr: "He Spoke the Truth"
 
-### 📅 Duration and Method
+Much later, in Medina, a dispute broke out between Abū Bakr and 'Umar. Abū Bakr came to the Prophet ﷺ: he had flared up, then regretted it, and 'Umar had refused to forgive him. Then 'Umar regretted it in turn and came too. On seeing him, the face of the Prophet ﷺ changed colour, so that Abū Bakr, worried for 'Umar, went down on his knees: *"O Messenger of Allah, by Allah, I was the more unjust"*, he repeated twice. Then the Prophet ﷺ reminded everyone what the first days had been:
 
-| Information | Detail |
-|-------------|--------|
-| **Duration** | About 3 years |
-| **Method** | Individual and secret invitation |
-| **Location** | Houses and isolated places |
-| **Goal** | Build a solid core of believers |
+> **« إِنَّ اللَّهَ بَعَثَنِي إِلَيْكُمْ فَقُلْتُمْ كَذَبْتَ. وَقَالَ أَبُو بَكْرٍ صَدَقَ. وَوَاسَانِي بِنَفْسِهِ وَمَالِهِ، فَهَلْ أَنْتُمْ تَارِكُو لِي صَاحِبِي »**
+>
+> *"Allah sent me to you, and you said: 'You are lying.' And Abū Bakr said: 'He has spoken the truth.' He supported me with his person and his wealth. Will you then leave me my companion?"*
+>
+> — **[Al-Bukhari (3661)]**
+
+He said it twice, reports Abū ad-Dardā', and no one ever harmed Abū Bakr again (al-Bukhārī 3661).
+
+And of what Abū Bakr did with his wealth, 'Umar remembered this:
+
+> **« أَبُو بَكْرٍ سَيِّدُنَا، وَأَعْتَقَ سَيِّدَنَا. يَعْنِي بِلاَلاً »**
+>
+> *"Abū Bakr is our master, and he freed our master (meaning Bilāl)."*
+>
+> — **[Al-Bukhari (3754)]**
 
 ---
 
-### 💡 The Wisdom of Secrecy
+## 🙏 The Weak Came First
 
-| Reason | Explanation |
-|--------|-------------|
-| **Protect the first Muslims** | They were few and weak |
-| **Build the spiritual foundation** | Focus on educating the first generation |
-| **Avoid premature confrontation** | Quraysh was too powerful to confront early |
-| **Spread the call gently** | The news spreads without violent resistance |
+The chiefs of Quraysh looked down on these believers. Sa'd ibn Abī Waqqāṣ relates:
+
+> **« كُنَّا مَعَ النَّبِيِّ ﷺ سِتَّةَ نَفَرٍ فَقَالَ الْمُشْرِكُونَ لِلنَّبِيِّ ﷺ اطْرُدْ هَؤُلاَءِ لاَ يَجْتَرِئُونَ عَلَيْنَا . قَالَ وَكُنْتُ أَنَا وَابْنُ مَسْعُودٍ وَرَجُلٌ مِنْ هُذَيْلٍ وَبِلاَلٌ وَرَجُلاَنِ لَسْتُ أُسَمِّيهِمَا فَوَقَعَ فِي نَفْسِ رَسُولِ اللَّهِ ﷺ مَا شَاءَ اللَّهُ أَنْ يَقَعَ فَحَدَّثَ نَفْسَهُ فَأَنْزَلَ اللَّهُ عَزَّ وَجَلَّ وَلاَ تَطْرُدِ الَّذِينَ يَدْعُونَ رَبَّهُمْ بِالْغَدَاةِ وَالْعَشِيِّ يُرِيدُونَ وَجْهَهُ »**
+>
+> *"We were six with the Prophet ﷺ. The polytheists said to the Prophet ﷺ: 'Drive these away, so that they do not grow bold against us.' There was myself, Ibn Mas'ūd, a man from Hudhayl, Bilāl, and two men I will not name. There came into the mind of the Messenger of Allah ﷺ what Allah willed, and he thought it over within himself. Then Allah, exalted is He, revealed: ﴿ And do not send away those who call upon their Lord morning and afternoon, seeking His countenance ﴾."*
+>
+> — **[Muslim (2413)]**
+
+> **﴿ وَلَا تَطْرُدِ الَّذِينَ يَدْعُونَ رَبَّهُمْ بِالْغَدَاةِ وَالْعَشِيِّ يُرِيدُونَ وَجْهَهُ ﴾**
+>
+> *"And do not send away those who call upon their Lord morning and afternoon, seeking His countenance."*
+>
+> — **[Al-An'am : 52]**
+
+The nobles wanted a religion without slaves at their side. The Quran answered: those who call upon their Lord morning and evening will not be sent away.
 
 ---
 
-## 👑 The First Four — The Very First Believers
+## 🏃 Abū Dharr: "I Will Shout It Among Them"
 
-### 📜 The Opening Scene
+Far from Mecca, among the Banū Ghifār, Abū Dharr hears that a man claims to be a prophet. He sends his brother to find out. The brother returns: *"I saw him command noble manners, and say words that are not poetry."* — *"You have not given me what I wanted"*, Abū Dharr replies. He takes provisions and a skin of water, and sets off himself (al-Bukhārī 3861).
 
-> In the early days of the prophetic mission...
+In Mecca, he looks for the Prophet ﷺ in the mosque without knowing him, and dares not ask anyone. In the evening, 'Alī notices this stranger and takes him in. Neither asks the other anything. A second night, a third. At last 'Alī asks him what brings him. Abū Dharr makes him promise to guide him, then confides his secret. *"It is the truth, and he is the Messenger of Allah ﷺ"*, says 'Alī. *"Tomorrow, follow me. If I see something that makes me fear for you, I will stop as if to pour out water; if I go on, follow me until you enter where I enter."* Abū Dharr follows him, goes in to the Prophet ﷺ, listens to him, and embraces Islam on the spot (al-Bukhārī 3861).
+
+> **« ارْجِعْ إِلَى قَوْمِكَ، فَأَخْبِرْهُمْ حَتَّى يَأْتِيَكَ أَمْرِي . قَالَ وَالَّذِي نَفْسِي بِيَدِهِ لأَصْرُخَنَّ بِهَا بَيْنَ ظَهْرَانَيْهِمْ، فَخَرَجَ حَتَّى أَتَى الْمَسْجِدَ فَنَادَى بِأَعْلَى صَوْتِهِ أَشْهَدُ أَنْ لاَ إِلَهَ إِلاَّ اللَّهُ، وَأَنَّ مُحَمَّدًا رَسُولُ اللَّهِ. ثُمَّ قَامَ الْقَوْمُ فَضَرَبُوهُ حَتَّى أَضْجَعُوهُ، وَأَتَى الْعَبَّاسُ فَأَكَبَّ عَلَيْهِ قَالَ وَيْلَكُمْ أَلَسْتُمْ تَعْلَمُونَ أَنَّهُ مِنْ غِفَارٍ وَأَنَّ طَرِيقَ تِجَارِكُمْ إِلَى الشَّأْمِ فَأَنْقَذَهُ مِنْهُمْ »**
 >
-> Believing was not easy...
+> *"The Prophet ﷺ said to him: 'Go back to your people and inform them, until my order reaches you.' He said: 'By the One in whose hand my soul is, I will shout it among them!' He went out, came to the mosque and proclaimed at the top of his voice: 'I bear witness that there is no deity but Allah and that Muhammad is the Messenger of Allah!' The people rose and beat him until they threw him to the ground. Al-'Abbās came, threw himself over him to cover him and said: 'Woe to you! Do you not know that he is from Ghifār, and that the route of your caravans to Syria passes through them?' And he saved him from their hands."*
 >
-> Who would believe this man is **a messenger from God**?
->
-> Who would risk everything — wealth, status, life?
->
-> **Four** were the first to believe...
+> — **[Al-Bukhari (3861)]**
+
+The next day, Abū Dharr did it again. They beat him again, and al-'Abbās once more threw himself over him to protect him (al-Bukhārī 3861).
 
 ---
 
-### 1️⃣ Khadijah bint Khuwaylid رضي الله عنها — The First Believer
+## 🌟 The Forerunners
 
-| Information | Detail |
-|-------------|--------|
-| **Rank** | First person to believe ever |
-| **Category** | First woman |
-| **Attitude** | She believed upon his return from Hira cave |
+These few men and women, Allah distinguished forever:
 
-> 📜 **The Scene**:
+> **﴿ وَالسَّابِقُونَ الْأَوَّلُونَ مِنَ الْمُهَاجِرِينَ وَالْأَنْصَارِ وَالَّذِينَ اتَّبَعُوهُمْ بِإِحْسَانٍ رَضِيَ اللَّهُ عَنْهُمْ وَرَضُوا عَنْهُ وَأَعَدَّ لَهُمْ جَنَّاتٍ تَجْرِي تَحْتَهَا الْأَنْهَارُ خَالِدِينَ فِيهَا أَبَدًا ۚ ذَٰلِكَ الْفَوْزُ الْعَظِيمُ ﴾**
 >
-> The Prophet ﷺ returned from the cave trembling...
+> *"And the first forerunners [in the faith] among the Muhajireen and the Ansar and those who followed them with good conduct - Allah is pleased with them and they are pleased with Him, and He has prepared for them gardens beneath which rivers flow, wherein they will abide forever. That is the great attainment."*
 >
-> He said: "Cover me! Cover me!"
->
-> **Khadijah** did not doubt for a single moment!
->
-> She did not say: "Are you sure?"
->
-> She said: **"Never! By Allah, Allah will never disgrace you!"**
+> — **[At-Tawbah : 100]**
 
-> 💎 **The Lesson**: The righteous woman is the first to believe in her husband and support him!
+And the door remains open: *"and those who followed them with good conduct".*
 
 ---
 
-### 2️⃣ Abu Bakr as-Siddiq رضي الله عنه — The First Free Man
+## 📚 What the First Believers Teach Us
 
-| Information | Detail |
-|-------------|--------|
-| **Name** | Abdullah ibn Abi Quhafa |
-| **Rank** | First free man to embrace Islam |
-| **Title** | As-Siddiq (The Truthful) — because he believed the Prophet ﷺ instantly |
-| **Age** | 38 years (2 years younger than the Prophet ﷺ) |
-
----
-
-#### 📜 The Scene of Abu Bakr's Conversion
-
-> **The Prophet ﷺ**: O Abu Bakr, Allah has sent me as a messenger to the people...
->
-> **Abu Bakr** (without hesitation): **You speak the truth!**
->
-> He did not ask for proof...
->
-> He did not ask for a miracle...
->
-> He did not say: "Let me think about it"...
->
-> **He believed immediately!**
-
-> 💬 The Prophet ﷺ said: **"I never invited anyone to Islam except that he hesitated, except Abu Bakr — he did not hesitate at all"**
-
----
-
-#### 📊 What Did Abu Bakr Contribute to Islam?
-
-| Contribution | Detail |
-|--------------|--------|
-| **Converting pioneers** | He converted 5 of the 10 promised Paradise |
-| **Wealth** | He spent all his fortune for Islam |
-| **Freeing slaves** | He bought Bilal and freed him (and 7 others) |
-| **Companionship** | He accompanied the Prophet ﷺ during the Hijra |
-
----
-
-### 3️⃣ Ali ibn Abi Talib رضي الله عنه — The First Child
-
-| Information | Detail |
-|-------------|--------|
-| **Relation** | Cousin of the Prophet ﷺ |
-| **Rank** | First child to embrace Islam |
-| **Age** | About 10 years old |
-| **Situation** | He lived in the Prophet's ﷺ house |
-
----
-
-#### 📜 The Scene of Ali's Conversion
-
-> Ali saw the Prophet ﷺ and Khadijah praying...
->
-> **Ali**: What is this, O cousin?
->
-> **The Prophet ﷺ**: This is the religion of Allah with which He sent me...
->
-> **Ali**: Let me ask my father (Abu Talib)...
->
-> **The Prophet ﷺ**: O Ali, if you don't accept Islam, keep it secret!
->
-> **The next day**...
->
-> **Ali**: O Messenger of Allah, I bear witness that there is no god but Allah and I bear witness that you are the Messenger of Allah!
-
-> 💡 **Note**: Ali never prostrated to an idol in his life — he embraced Islam before reaching the age of religious responsibility!
-
----
-
-### 4️⃣ Zayd ibn Haritha رضي الله عنه — The First Freed Slave
-
-| Information | Detail |
-|-------------|--------|
-| **Origin** | A slave the Prophet ﷺ bought then freed |
-| **Rank** | First freed slave to embrace Islam |
-| **Title** | The Beloved of the Messenger of Allah ﷺ |
-| **Distinction** | The only companion whose name is mentioned in the Quran |
-
----
-
-#### 📜 Zayd's Moving Story
-
-> Zayd's **father** came looking for his kidnapped son...
->
-> He found him with Muhammad ﷺ...
->
-> **The father**: Take whatever money you want and give me my son!
->
-> **The Prophet ﷺ**: I will give him the choice... O Zayd, do you want to go with your father?
->
-> **Zayd** (without hesitation): **No! I would never prefer anyone over you!**
->
-> **I have seen from you what makes me never leave you!**
-
-> 💎 **The Lesson**: The Prophet's ﷺ character made a slave prefer him over his freedom and family!
-
----
-
-## 📊 Table: The First Four
-
-| Order | Name | Category | Distinction |
-|-------|------|----------|-------------|
-| 1️⃣ | **Khadijah** | First woman | First to believe absolutely |
-| 2️⃣ | **Abu Bakr** | First free man | Did not hesitate for a moment |
-| 3️⃣ | **Ali** | First child | Never prostrated to an idol |
-| 4️⃣ | **Zayd** | First freed slave | Preferred the Prophet ﷺ over his family |
-
----
-
-## 🌟 The Ten Promised Paradise
-
-### 👥 Who Are They?
-
-> The Prophet ﷺ said: **"Abu Bakr is in Paradise, 'Umar is in Paradise, 'Uthman is in Paradise, 'Ali is in Paradise, Talha is in Paradise, az-Zubayr is in Paradise, 'Abd ar-Rahman ibn 'Awf is in Paradise, Sa'd ibn Abi Waqqas is in Paradise, Sa'id ibn Zayd is in Paradise, and Abu 'Ubayda ibn al-Jarrah is in Paradise"**
->
-> [Sahih at-Tirmidhi]
-
----
-
-### 📊 Table of the Ten Promised Paradise
-
-| # | Name | Conversion | Distinction |
-|---|------|------------|-------------|
-| 1 | **Abu Bakr as-Siddiq** | First free man | The Truthful — 1st Caliph |
-| 2 | **'Umar ibn al-Khattab** | Year 6 of mission | Al-Faruq — 2nd Caliph |
-| 3 | **'Uthman ibn 'Affan** | Among the first | Dhun-Nurayn — 3rd Caliph |
-| 4 | **'Ali ibn Abi Talib** | First child | The Lion of Allah — 4th Caliph |
-| 5 | **Talha ibn 'Ubaydullah** | Through Abu Bakr | Protected the Prophet ﷺ at Uhud |
-| 6 | **az-Zubayr ibn al-'Awwam** | Among the first | The Disciple of the Messenger ﷺ |
-| 7 | **'Abd ar-Rahman ibn 'Awf** | Through Abu Bakr | The Honest Merchant of Islam |
-| 8 | **Sa'd ibn Abi Waqqas** | Among the first | First to shoot an arrow in Islam |
-| 9 | **Sa'id ibn Zayd** | Among the first | Husband of 'Umar's sister |
-| 10 | **Abu 'Ubayda ibn al-Jarrah** | Through Abu Bakr | The Trustee of this Ummah |
-
----
-
-## 🏠 Dar al-Arqam — The Secret School
-
-### 📍 Location and Importance
-
-| Information | Detail |
-|-------------|--------|
-| **Name** | The House of al-Arqam ibn Abi al-Arqam |
-| **Location** | On Mount Safa — near the Ka'bah |
-| **Importance** | First secret Islamic school |
-| **Owner** | Al-Arqam ibn Abi al-Arqam al-Makhzumi |
-
----
-
-### 📜 The Scene at Dar al-Arqam
-
-> In a small house on Mount Safa...
->
-> The Muslims would gather **secretly**...
->
-> They would learn the Quran...
->
-> They would pray together...
->
-> They would study their religion...
->
-> **And guards** would watch the road in fear of the Quraysh polytheists!
-
----
-
-### 💡 What Happened at Dar al-Arqam?
-
-| Activity | Detail |
-|----------|--------|
-| **Quran teaching** | Memorizing revealed verses |
-| **Prayer** | Performing prayers in congregation |
-| **Spiritual education** | Building faith and character |
-| **Planning** | Discussing da'wah matters |
-| **Welcoming new Muslims** | Secret declaration of Islam |
-
----
-
-## 👥 Categories of the First Believers
-
-### 📊 Social Classes
-
-| Category | Examples | Note |
-|----------|----------|------|
-| **Quraysh Nobles** | Abu Bakr, 'Uthman, Talha | Rich and influential |
-| **Youth** | 'Ali, az-Zubayr, Sa'd | Energy and enthusiasm |
-| **Slaves and Freed** | Bilal, 'Ammar, Suhayb | The oppressed |
-| **Women** | Khadijah, Fatima bint al-Khattab | The supporters |
-| **Poor** | Khabbab ibn al-Aratt | The patient ones |
-
----
-
-### 📊 The First Forty Muslims (approximately)
-
-| # | Name | Category |
-|---|------|----------|
-| 1 | Khadijah bint Khuwaylid | First woman |
-| 2 | Abu Bakr as-Siddiq | First free man |
-| 3 | 'Ali ibn Abi Talib | First child |
-| 4 | Zayd ibn Haritha | First freed slave |
-| 5 | 'Uthman ibn 'Affan | Through Abu Bakr |
-| 6 | az-Zubayr ibn al-'Awwam | Through Abu Bakr |
-| 7 | 'Abd ar-Rahman ibn 'Awf | Through Abu Bakr |
-| 8 | Sa'd ibn Abi Waqqas | Through Abu Bakr |
-| 9 | Talha ibn 'Ubaydullah | Through Abu Bakr |
-| 10 | Abu 'Ubayda ibn al-Jarrah | Through Abu Bakr |
-| 11-15 | Bilal, 'Ammar, Suhayb, Khabbab, Umm 'Ammar | Slaves and freed |
-| 16-20 | Asma', Fatima bint al-Khattab, Umm al-Fadl | Women |
-| ... | ... | ... |
-
-> 💡 **Note**: More than half of the first believers embraced Islam through Abu Bakr as-Siddiq!
-
----
-
-## 🌟 Stories of the First Believers
-
-### 📖 The Story of Bilal — Ahad! Ahad!
-
-| Information | Detail |
-|-------------|--------|
-| **Name** | Bilal ibn Rabah the Abyssinian |
-| **Profession** | Slave of Umayya ibn Khalaf |
-| **Conversion** | Among the very first Muslims |
-| **Fate** | Tortured then freed |
-
-> 📜 **The Scene**:
->
-> Bilal was thrown on the burning sands of Mecca...
->
-> A huge boulder was placed on his chest...
->
-> **Umayya**: Disbelieve in Muhammad! Disbelieve!
->
-> **Bilal** (under torture): **Ahad... Ahad!** (One... One!)
->
-> He did not disbelieve... did not retreat... did not give up!
->
-> Until **Abu Bakr** came, bought him, and freed him!
-
----
-
-### 📖 The Story of Suhayb ar-Rumi — Take My Wealth!
-
-> Suhayb emigrated from Mecca...
->
-> The Quraysh polytheists pursued him...
->
-> **Suhayb**: What if I left you my wealth, would you let me go?
->
-> **The polytheists**: Yes!
->
-> He told them where all his wealth was...
->
-> And arrived in Medina **poor**...
->
-> **The Prophet ﷺ**: **"The trade is profitable, O Abu Yahya! The trade is profitable!"**
-
----
-
-## 📝 Summary of Key Points
-
-| Point | Remember |
+| Lesson | The text |
 |-------|----------|
-| 1️⃣ | **Secret preaching** lasted 3 years — to build a solid foundation |
-| 2️⃣ | **The first four**: Khadijah, Abu Bakr, 'Ali, Zayd |
-| 3️⃣ | **Abu Bakr** converted most of the ten promised Paradise |
-| 4️⃣ | **Dar al-Arqam** — first secret Islamic school |
-| 5️⃣ | **The first believers** came from all classes: nobles, slaves, youth, women |
-| 6️⃣ | **The ten promised Paradise** — all among the first believers |
+| 🧭 **Seeking the truth** | 'Amr ibn 'Abasa and Abū Dharr travel to check for themselves (Muslim 832 ; al-Bukhārī 3861) |
+| 🕊️ **The message in one sentence** | *"Keeping the ties of kinship, breaking idols, Allah worshipped alone"* (Muslim 832) |
+| 🤝 **Supporting with one's person and wealth** | *"Abū Bakr said: He has spoken the truth. He supported me with his person and his wealth"* (al-Bukhārī 3661) |
+| ⚖️ **No one is too small** | ﴿ And do not send away those who call upon their Lord morning and afternoon ﴾ [Al-An'am : 52] |
+| 🧠 **Courage and caution** | 'Alī guides Abū Dharr carefully; the Prophet ﷺ tells 'Amr: *"You cannot do so, on this day of yours"* (al-Bukhārī 3861 ; Muslim 832) |
+| 🌟 **Following the first** | ﴿ and those who followed them with good conduct ﴾ [At-Tawbah : 100] |
 
 ---
 
-## ❓ Questions for Reflection
+## 💭 Reflection
 
-1. **Why** was the preaching secret in the beginning?
-
-2. **How** did Abu Bakr's conversion influence the spread of Islam?
-
-3. **What** made Zayd prefer the Prophet ﷺ over his father and freedom?
-
-4. **Why** did slaves and the poor embrace Islam while most of the rich refused?
-
-5. **How** can we be inspired by Dar al-Arqam in building our communities today?
+Abū Dharr sent his brother, but the answer was not enough for him: he went to see and hear for himself. For three nights he waited without a word, then he found. And you, what question about your faith are you still putting off asking, and whom will you ask?
 
 ---
 
-## 📚 Sources
+## 📚 Sources and References
 
-| Book | Author |
+| Work | Author |
 |------|--------|
-| *As-Sira an-Nabawiyyah* | Ibn Hisham |
-| *At-Tabaqat al-Kubra* | Ibn Sa'd |
-| *Ar-Rahiq al-Makhtum* | Al-Mubarakfuri |
-| *Sunan at-Tirmidhi* | Hadith of the ten promised Paradise |
+| **Sahih Al-Bukhari** — no. 3660, 3661, 3727, 3754 and 3861 | Imam Al-Bukhari |
+| **Sahih Muslim** — no. 832 and 2413 | Imam Muslim |
+
+> 💡 **Where do these words come from?** Every account in this lesson comes from the Quran or from the *Ṣaḥīḥ* of al-Bukhārī and Muslim, with its number. The books of Sīra give lists, dates and conversion stories that the authentic collections do not report: we have not included them. To go further, study the Sīra with a teacher: draw close to the scholars and trusted teachers of your town, and put your questions to them. ﴿ So ask the people of the message if you do not know ﴾ [An-Nahl : 43]
 
 ---
 
-**In the next lesson:** 📢 The Public Call — Climbing Mount Safa
-
----
-
-**And Allah knows best**
-
-**رَبِّ زِدْنِي عِلْمًا**
+**والله أعلم**
 `

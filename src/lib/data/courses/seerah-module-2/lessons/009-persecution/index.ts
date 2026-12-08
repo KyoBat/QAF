@@ -13,9 +13,9 @@ export const lesson009: Lesson = {
   order: 9,
   duration: '30 min',
   title: {
-    ar: 'اضطهاد المسلمين',
-    fr: 'La Persécution des Musulmans',
-    en: 'The Persecution of the Muslims',
+    ar: 'الاضطهاد والهجرة إلى الحبشة',
+    fr: "La Persécution et l'Émigration en Abyssinie",
+    en: 'Persecution and the Emigration to Abyssinia',
   },
   content: {
     ar: contentAr,
