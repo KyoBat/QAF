@@ -18,9 +18,9 @@ export const lesson009 = {
     en: 'The Young Companions — Ibn \'Abbās and Ibn \'Umar'
   },
   description: {
-    fr: 'Deux enfants devenus des océans de savoir : Ibn \'Abbās le père du Tafsīr, Ibn \'Umar le modèle de piété.',
-    ar: 'طفلان صارا بحرين من العلم: ابن عباس أبو التفسير، ابن عمر نموذج الورع.',
-    en: 'Two children who became oceans of knowledge: Ibn \'Abbās the father of Tafsīr, Ibn \'Umar the model of piety.'
+    fr: 'Deux jeunes Compagnons devenus des références : Ibn \'Abbās, pour qui le Prophète ﷺ demanda la science du Livre, et Ibn \'Umar, qui suivait ses traces jusque dans les détails.',
+    ar: 'صحابيان شابان صارا مرجعا: ابن عباس الذي دعا له النبي ﷺ بعلم الكتاب، وابن عمر الذي اتبع آثاره حتى في الدقائق.',
+    en: 'Two young Companions who became references: Ibn \'Abbās, for whom the Prophet ﷺ asked for knowledge of the Book, and Ibn \'Umar, who followed his footsteps down to the details.'
   },
   content: {
     fr: contentFr,

@@ -1,330 +1,136 @@
 /**
- * Islamic History - Lesson 9: The Young Companions — Ibn 'Abbās and Ibn 'Umar
- * Les Jeunes Compagnons — Ibn 'Abbās et Ibn 'Umar
+ * The Illustrious Companions — Lesson 009: The Young Companions, Ibn 'Abbās and Ibn 'Umar
+ * English version: an authentic scene, accounts from the authentic collections with their numbers
  */
 
-export const content = `# 📚 THE YOUNG COMPANIONS — Ibn 'Abbās and Ibn 'Umar
+export const content = `# 🌱 The Young Companions: "I Know Nothing of It But What You Say"
 
-> **"O Allah, give him understanding of the religion and teach him interpretation."**
+> Medina, under the caliphate of 'Umar. Around him, the veterans of Badr, older men. And among them, a young man: 'Abd Allāh ibn 'Abbās. Some do not understand why he is there; one of them says: "Why do you bring him in with us, when we have sons his age?" Ibn 'Abbās tells what followed. (al-Bukhārī 4970)
+
+> **« قَالَ مَا تَقُولُونَ فِي قَوْلِ اللَّهِ تَعَالَى إِذَا جَاءَ نَصْرُ اللَّهِ وَالْفَتْحُ فَقَالَ بَعْضُهُمْ أُمِرْنَا نَحْمَدُ اللَّهَ وَنَسْتَغْفِرُهُ، إِذَا نُصِرْنَا وَفُتِحَ عَلَيْنَا. وَسَكَتَ بَعْضُهُمْ فَلَمْ يَقُلْ شَيْئًا فَقَالَ لِي أَكَذَاكَ تَقُولُ يَا ابْنَ عَبَّاسٍ فَقُلْتُ لاَ. قَالَ فَمَا تَقُولُ قُلْتُ هُوَ أَجَلُ رَسُولِ اللَّهِ ﷺ أَعْلَمَهُ لَهُ، قَالَ إِذَا جَاءَ نَصْرُ اللَّهِ وَالْفَتْحُ وَذَلِكَ عَلاَمَةُ أَجَلِكَ فَسَبِّحْ بِحَمْدِ رَبِّكَ وَاسْتَغْفِرْهُ إِنَّهُ كَانَ تَوَّابًا. فَقَالَ عُمَرُ مَا أَعْلَمُ مِنْهَا إِلاَّ مَا تَقُولُ »**
 >
-> — **The Prophet ﷺ for Ibn 'Abbās** [al-Bukhārī 143 for "O Allah, give him understanding of the religion"; the addition "and teach him interpretation" is in Aḥmad]
-
----
-
-## 📖 Introduction
-
-Among the Companions, some were merely **children** during the Prophet's ﷺ time.
-
-Too young to fight at Badr. Too young for major decisions.
-
-But they **observed**, **learned**, and **transmitted**.
-
-Two of them became **beacons** for subsequent generations:
-
-- **Ibn 'Abbās** — "The Ocean of Knowledge"
-- **Ibn 'Umar** — "The Most Scrupulous of Men"
-
----
-
-# Part I: 'Abd Allāh ibn 'Abbās 🎓
-
-## 📋 Identity Card
-
-| Information | Details |
-|-------------|---------|
-| **Name** | 'Abd Allāh ibn 'Abbās ibn 'Abd al-Muṭṭalib |
-| **Birth** | ~3 years before the Hijra |
-| **Father** | al-'Abbās, uncle of the Prophet ﷺ |
-| **Relation** | First cousin of the Prophet ﷺ |
-| **Titles** | حَبْر الأمة (Scholar of the Ummah), البحر (The Ocean) |
-| **Death** | 68 AH, Ṭā'if |
-
----
-
-## 👶 Privileged Childhood
-
-Ibn 'Abbās had **direct access** to the Prophet ﷺ—he was family.
-
-At 10 years old, he would bring water for the Prophet's ﷺ ablution.
-
-One day, the Prophet ﷺ made this supplication for him:
-
-> **"O Allah, give him understanding of the religion and teach him interpretation."**
-
-This du'ā' shaped **his entire life**.
-
----
-
-## 📖 The Quest for Knowledge
-
-The Prophet ﷺ died when Ibn 'Abbās was about **13 years old**.
-
-Problem: He hadn't been able to learn everything directly.
-
-### Ibn 'Abbās's Method
-
-<div class="scene-box">
-
-**📚 Strategy for Collecting Knowledge**
-
-**1️⃣ IDENTIFY** Companions who knew a hadith
-
-**2️⃣ GO TO THEM** — even under the scorching sun
-- He sometimes slept at their doorstep
-- He waited until they woke up
-
-**3️⃣ QUESTION** in depth
-- Who was present?
-- What was the context?
-- What were the exact words?
-
-**4️⃣ MEMORIZE** and VERIFY with other sources
-
-</div>
-
-When asked why he humbled himself this way, he replied:
-
-> "Today I am small and learning. Tomorrow I will be great and they will come to me."
-
----
-
-## 🌊 The Ocean of Knowledge
-
-### Expertise in Tafsīr
-
-Ibn 'Abbās became **the greatest exegete** of the Quran among the Companions.
-
-His method of interpretation:
-
-| Level | Method |
-|-------|--------|
-| 1 | The Quran explains the Quran |
-| 2 | The Sunnah explains the Quran |
-| 3 | Sayings of the Companions |
-| 4 | The Arabic language |
-| 5 | Ijtihād (personal reasoning) |
-
-### The Teacher of Teachers
-
-His students became founders of tafsīr schools:
-
-- **Mujāhid** — read the entire Quran with him, verse by verse
-- **Sa'īd ibn Jubayr** — his most brilliant student
-- **'Ikrima** — his servant who became a great scholar
-
----
-
-## 💡 His Wisdom
-
-### Advice to Ibn al-Zubayr
-
-When Ibn al-Zubayr, young and impetuous, sought his counsel, Ibn 'Abbās said:
-
-> "Knowledge is vast like an ocean. Take what you need and leave the rest."
-
-### On Humility
-
-> "I have learned from those smaller than me, and I have taught those greater than me."
-
----
-
-# Part II: 'Abd Allāh ibn 'Umar 🕌
-
-## 📋 Identity Card
-
-| Information | Details |
-|-------------|---------|
-| **Name** | 'Abd Allāh ibn 'Umar ibn al-Khaṭṭāb |
-| **Birth** | ~3 years after the prophetic mission |
-| **Father** | 'Umar ibn al-Khaṭṭāb (2nd Caliph) |
-| **Distinction** | Most scrupulous Companion in following the Sunnah |
-| **Title** | The "Meticulous Follower" |
-| **Death** | 73 AH, Mecca |
-
----
-
-## 👦 The Caliph's Son
-
-### Too Young for Badr
-
-Too young for Badr, Ibn 'Umar presented himself at Uḥud, at **14**: the Prophet ﷺ did not allow him to fight.
-
-It was at **Khandaq**, at **15**, that he was finally accepted [al-Bukhārī 2664, 4097].
-
-### In His Father's Shadow
-
-Being 'Umar's son was not easy:
-
-- 'Umar was **strict** with him
-- He gave him **no privileges**
-- He treated him like any other Muslim
-
-When 'Umar distributed stipends, Ibn 'Umar received **less** than other Companions.
-
----
-
-## 📿 The Meticulous Follower
-
-Ibn 'Umar is famous for one thing: he **imitated the Prophet ﷺ in the smallest details**.
-
-### Examples of His Scrupulousness
-
-<div class="scene-box">
-
-**📿 Ibn 'Umar's Level of Precision**
-
-**🛤️ PATHS**
-He took the SAME paths the Prophet ﷺ took, even if another path was shorter.
-
-**🌳 TREES**
-If the Prophet ﷺ had stopped under a tree, Ibn 'Umar would stop there and water it.
-
-**🐪 POSTURE**
-He made his camel kneel EXACTLY where the Prophet ﷺ had made his kneel.
-
-**👞 SHOES**
-He wore sandals of the SAME style.
-
-</div>
-
-When asked why, he replied:
-
-> "Who am I to choose differently from him ﷺ?"
-
----
-
-## ⚖️ Refusal of Power
-
-### Three Caliphates Refused
-
-Ibn 'Umar was proposed for the caliphate **three times**:
-
-1. After 'Uthmān — he refused
-2. During the fitna — he remained neutral
-3. After Mu'āwiya — he refused again
-
-He would say:
-
-> "I do not want a burden I will be questioned about on the Day of Judgment."
-
-### Neutrality During the Fitna
-
-During the civil war between 'Alī and Mu'āwiya, Ibn 'Umar:
-
-- Did not fight for **either side**
-- Did not criticize **either one**
-- Prayed behind **whoever governed** his territory
-
-His position: "I do not shed a Muslim's blood."
-
----
-
-## 📚 His Juridical Legacy
-
-Ibn 'Umar transmitted **~2,600 hadiths**.
-
-### His Methodology
-
-| Principle | Application |
-|-----------|-------------|
-| **Caution** | Preferred saying "I don't know" |
-| **Literalism** | Followed the text without excessive interpretation |
-| **Precaution** | Avoided the doubtful |
-
-### His Influence
-
-The scholars of Medina after him followed his methodology—notably Imam Mālik.
-
----
-
-# Part III: Two Complementary Models 🤝
-
-## 📊 Comparison
-
-| Aspect | Ibn 'Abbās | Ibn 'Umar |
-|--------|------------|-----------|
-| **Specialty** | Tafsīr, fiqh | Practical Sunnah |
-| **Approach** | Reasoning, ijtihād | Strict imitation |
-| **Politics** | Involved (governor) | Abstentionist |
-| **Number of hadiths** | ~1,660 | ~2,630 |
-| **School influenced** | Meccan Tafsīr | Medinan Fiqh |
-
----
-
-## 💎 Key Lessons
-
-### 1. Knowledge Must Be Actively Sought
-
-Ibn 'Abbās **didn't wait** for knowledge to come to him. He slept on the doorsteps of the Companions' homes.
-
-"I humbled myself as a student, and I was elevated as a scholar."
-
-**Do we seek knowledge with this passion?**
-
-### 2. The Sunnah Even in Details
-
-Ibn 'Umar would stop where the Prophet ﷺ stopped. Walk where he walked. Rest where he rested.
-
-Following the Prophet ﷺ is not just about major matters — **it's in the details too**.
-
-### 3. Youth Is No Excuse
-
-Both were **children** during the Prophet's ﷺ time. They became **oceans** of knowledge.
-
-Don't say: "I'm still young." **Start now.**
-
-### 4. Different Paths, Same Destination
-
-Ibn 'Abbās: interpretation and ijtihād.
-Ibn 'Umar: literal imitation.
-
-Two different methods, but both seeking **the same truth**.
-
----
-
-## 🌟 Their Final Days
-
-### Ibn 'Abbās
-
-He lost his sight toward the end of his life. He said:
-
-> "If Allah took the light of my eyes, He left the light in my heart."
-
-He died in Ṭā'if in 68 AH. His janāza was extraordinary.
-
-### Ibn 'Umar
-
-He performed Hajj **more than 60 times**. He died in Mecca in 73 AH.
-
-Some report, with a contested chain, that his last words were:
-
-> "I regret nothing except that I did not fight the rebellious group with 'Alī."
+> *"He said: 'What do you say about the words of Allah the Most High: When the victory of Allah has come and the conquest?' Some said: 'We are commanded to praise Allah and ask His forgiveness when we are helped and granted victory.' Others were silent and said nothing. He said to me: 'Is that what you say, Ibn 'Abbās?' I said: 'No.' He said: 'Then what do you say?' I said: 'It is the term of the life of the Messenger of Allah ﷺ, which Allah made known to him. He said: When the victory of Allah has come and the conquest, and that is the sign of your term: Then exalt [Him] with praise of your Lord and ask forgiveness of Him. Indeed, He is ever Accepting of repentance.' 'Umar said: 'I know nothing of it but what you say.'"*
 >
-> *(Note: This attribution is weak (ḍa'īf) according to some muhaddithīn)*
+> — **[Al-Bukhari (4970)]**
+
+The verses quoted are [An-Nasr : 1-3]. Ibn 'Abbās adds that he understood 'Umar had called him that day only to show him to them (al-Bukhārī 4970). This lesson introduces two young Companions who became references for the whole community: Ibn 'Abbās and Ibn 'Umar.
 
 ---
 
-## 📊 Summary
+# Part 1: 'Abd Allāh ibn 'Abbās 🎓
 
-| Companion | Gift | Legacy |
-|-----------|------|--------|
-| **Ibn 'Abbās** | Interpretation | Father of Tafsīr |
-| **Ibn 'Umar** | Imitation | Model of piety |
+## 🤲 1. Two Supplications for a Boy
+
+Ibn 'Abbās was the cousin of the Prophet ﷺ. One day, he held him close:
+
+> **« ضَمَّنِي رَسُولُ اللَّهِ ﷺ وَقَالَ اللَّهُمَّ عَلِّمْهُ الْكِتَابَ »**
+>
+> *"The Messenger of Allah ﷺ held me close and said: 'O Allah, teach him the Book.'"*
+>
+> — **[Al-Bukhari (75)]**
+
+Another time, the boy put out water for his ablutions without being asked:
+
+> **« دَخَلَ الْخَلاَءَ، فَوَضَعْتُ لَهُ وَضُوءًا قَالَ مَنْ وَضَعَ هَذَا . فَأُخْبِرَ فَقَالَ اللَّهُمَّ فَقِّهْهُ فِي الدِّينِ »**
+>
+> *"The Prophet ﷺ went into the toilet, and I put out water for his ablution. He said: 'Who put this here?' He was told, and he said: 'O Allah, give him understanding of the religion.'"*
+>
+> — **[Al-Bukhari (143)]**
 
 ---
 
-## 📚 Sources
+## ⏳ 2. A Year to Ask a Question
 
-| Book | Author |
+After the death of the Prophet ﷺ, Ibn 'Abbās went on learning from the Companions. He recounts:
+
+> **« مَكَثْتُ سَنَةً أُرِيدُ أَنْ أَسْأَلَ عُمَرَ بْنَ الْخَطَّابِ عَنْ آيَةٍ، فَمَا أَسْتَطِيعُ أَنْ أَسْأَلَهُ هَيْبَةً لَهُ، حَتَّى خَرَجَ حَاجًّا فَخَرَجْتُ مَعَهُ فَلَمَّا رَجَعْتُ وَكُنَّا بِبَعْضِ الطَّرِيقِ عَدَلَ إِلَى الأَرَاكِ لِحَاجَةٍ لَهُ ـ قَالَ ـ فَوَقَفْتُ لَهُ حَتَّى فَرَغَ سِرْتُ مَعَهُ فَقُلْتُ يَا أَمِيرَ الْمُؤْمِنِينَ مَنِ اللَّتَانِ تَظَاهَرَتَ�� عَلَى النَّبِيِّ ﷺ مِنْ أَزْوَاجِهِ فَقَالَ تِلْكَ حَفْصَةُ وَعَائِشَةُ. قَالَ فَقُلْتُ وَاللَّهِ إِنْ كُنْتُ لأُرِيدُ أَنْ أَسْأَلَكَ عَنْ هَذَا مُنْذُ سَنَةٍ، فَمَا أَسْتَطِيعُ هَيْبَةً لَكَ. قَالَ فَلاَ تَفْعَلْ مَا ظَنَنْتَ أَنَّ عِنْدِي مِنْ عِلْمٍ فَاسْأَلْنِي، فَإِنْ كَانَ لِي عِلْمٌ خَبَّرْتُكَ بِهِ »**
+>
+> *"I spent a year wanting to ask 'Umar ibn al-Khaṭṭāb about a verse, without being able to, out of awe for him, until he went on pilgrimage and I went with him. On the way back, he turned aside towards some arāk bushes to relieve himself. I waited for him until he had finished, then I walked with him and said: 'O Commander of the Believers, who are the two wives of the Prophet ﷺ who backed each other against him?' He said: 'They are Ḥafṣa and 'Ā'isha.' I said: 'By Allah, I have wanted to ask you this for a year, and I could not, out of awe for you.' He said: 'Do not do that: if you think I have some knowledge, ask me; if I know it, I will tell you.'"*
+>
+> — **[Al-Bukhari (4913)]**
+
+A year of patience, a long journey, a question waited for at the side of the road: that is how the young Ibn 'Abbās became the one 'Umar seated among the elders of Badr.
+
+---
+
+# Part 2: 'Abd Allāh ibn 'Umar 🕌
+
+## 🛡️ 3. Too Young for Uḥud
+
+The son of 'Umar wanted to fight too:
+
+> **« عَرَضَهُ يَوْمَ أُحُدٍ وَهْوَ ابْنُ أَرْبَعَ عَشْرَةَ سَنَةً، فَلَمْ يُجِزْنِي، ثُمَّ عَرَضَنِي يَوْمَ الْخَنْدَقِ وَأَنَا ابْنُ خَمْسَ عَشْرَةَ فَأَجَازَنِي »**
+>
+> *"The Messenger of Allah ﷺ reviewed him on the day of Uḥud, when he was fourteen, and did not permit him. Then he reviewed me on the day of the Trench, when I was fifteen, and he permitted me."*
+>
+> — **[Al-Bukhari (2664)]**
+
+---
+
+## 🌙 4. A Dream That Changed His Nights
+
+Ibn 'Umar recounts:
+
+> **« كَانَ الرَّجُلُ فِي حَيَاةِ النَّبِيِّ ﷺ إِذَا رَأَى رُؤْيَا قَصَّهَا عَلَى النَّبِيِّ ﷺ، فَتَمَنَّيْتُ أَنْ أَرَى رُؤْيَا أَقُصُّهَا عَلَى النَّبِيِّ ﷺ، وَكُنْتُ غُلاَمًا أَعْزَبَ، وَكُنْتُ أَنَامُ فِي الْمَسْجِدِ عَلَى عَهْدِ النَّبِيِّ ﷺ فَرَأَيْتُ فِي الْمَنَامِ كَأَنَّ مَلَكَيْنِ أَخَذَانِي فَذَهَبَا بِي إِلَى النَّارِ، فَإِذَا هِيَ مَطْوِيَّةٌ كَطَىِّ الْبِئْرِ، فَإِذَا لَهَا قَرْنَانِ كَقَرْنَىِ الْبِئْرِ، وَإِذَا فِيهَا نَاسٌ قَدْ عَرَفْتُهُمْ، فَجَعَلْتُ أَقُولُ أَعُوذُ بِاللَّهِ مِنَ النَّارِ، أَعُوذُ بِاللَّهِ مِنَ النَّارِ. فَلَقِيَهُمَا مَلَكٌ آخَرُ فَقَالَ لِي لَنْ تُرَاعَ. فَقَصَصْتُهَا عَلَى حَفْصَةَ. فَقَصَّتْهَا حَفْصَةُ عَلَى النَّبِيِّ ﷺ فَقَالَ نِعْمَ الرَّجُلُ عَبْدُ اللَّهِ، لَوْ كَانَ يُصَلِّي بِاللَّيْلِ . قَالَ سَالِمٌ فَكَانَ عَبْدُ اللَّهِ لاَ يَنَامُ مِنَ اللَّيْلِ إِلاَّ قَلِيلاً »**
+>
+> *"In the lifetime of the Prophet ﷺ, when a man had a dream, he would tell it to the Prophet ﷺ. I wished to have a dream to tell the Prophet ﷺ. I was an unmarried young man, and I used to sleep in the mosque in the time of the Prophet ﷺ. I saw in a dream that two angels took me and led me to the Fire; it was built like a well, with two posts like those of a well, and in it were people I recognised. I began saying: 'I seek refuge in Allah from the Fire, I seek refuge in Allah from the Fire.' Another angel met them and said to me: 'Do not be afraid.' I told the dream to Ḥafṣa, and Ḥafṣa told it to the Prophet ﷺ. He said: 'What an excellent man 'Abd Allāh is, if only he prayed at night!' Sālim said: After that, 'Abd Allāh slept only a little of the night."*
+>
+> — **[Al-Bukhari (3739)]**
+
+---
+
+## 👣 5. In the Footsteps of the Prophet ﷺ
+
+Ibn 'Umar did things that others did not. 'Ubayd ibn Jurayj asked him why:
+
+> **« يَا أَبَا عَبْدِ الرَّحْمَنِ، رَأَيْتُكَ تَصْنَعُ أَرْبَعًا لَمْ أَرَ أَحَدًا مِنْ أَصْحَابِكَ يَصْنَعُهَا. قَالَ وَمَا هِيَ يَا ابْنَ جُرَيْجٍ قَالَ رَأَيْتُكَ لاَ تَمَسُّ مِنَ الأَرْكَانِ إِلاَّ الْيَمَانِيَيْنِ، وَرَأَيْتُكَ تَلْبَسُ النِّعَالَ السِّبْتِيَّةَ، وَرَأَيْتُكَ تَصْبُغُ بِالصُّفْرَةِ، وَرَأَيْتُكَ إِذَا كُنْتَ بِمَكَّةَ أَهَلَّ النَّاسُ إِذَا رَأَوُا الْهِلاَلَ وَلَمْ تُهِلَّ أَنْتَ حَتَّى كَانَ يَوْمُ التَّرْوِيَةِ. قَالَ عَبْدُ اللَّهِ أَمَّا الأَرْكَانُ فَإِنِّي لَمْ أَرَ رَسُولَ اللَّهِ ﷺ يَمَسُّ إِلاَّ الْيَمَانِيَيْنِ، وَأَمَّا النِّعَالُ السِّبْتِيَّةُ فَإِنِّي رَأَيْتُ رَسُولَ اللَّهِ ﷺ يَلْبَسُ النَّعْلَ الَّتِي لَيْسَ فِيهَا شَعَرٌ وَيَتَوَضَّأُ فِيهَا، فَأَنَا أُحِبُّ أَنْ أَلْبَسَهَا، وَأَمَّا الصُّفْرَةُ فَإِنِّي رَأَيْتُ رَسُولَ اللَّهِ ﷺ يَصْبُغُ بِهَا، فَأَنَا أُحِبُّ أَنْ أَصْبُغَ بِهَا، وَأَمَّا الإِهْلاَلُ فَإِنِّي لَمْ أَرَ رَسُولَ اللَّهِ ﷺ يُهِلُّ حَتَّى تَنْبَعِثَ بِهِ رَاحِلَتُهُ »**
+>
+> *"'O Abū 'Abd ar-Raḥmān, I have seen you do four things I have not seen any of your companions do.' He said: 'What are they, Ibn Jurayj?' He said: 'I have seen you touch, of the corners of the Ka'ba, only the two Yemeni corners; I have seen you wear sandals of tanned leather without hair; I have seen you dye with yellow; and I have seen you, in Mecca, when people entered the state of consecration as soon as they saw the new moon, not do so until the day of Tarwiya.' 'Abd Allāh said: 'The corners: I did not see the Messenger of Allah ﷺ touch any but the two Yemeni corners. The sandals: I saw the Messenger of Allah ﷺ wear sandals without hair and make his ablution in them, so I love to wear them. The yellow: I saw the Messenger of Allah ﷺ dye with it, so I love to dye with it. As for entering consecration, I did not see the Messenger of Allah ﷺ begin it until his mount set off with him.'"*
+>
+> — **[Al-Bukhari (166)]**
+
+---
+
+## ⚖️ 6. "Allah Has Forbidden Me the Blood of My Brother"
+
+The Prophet ﷺ had taken him by the shoulder and said: *"Be in this world as though you were a stranger, or a traveller"*; and Ibn 'Umar would repeat: *"When evening comes, do not wait for the morning; when morning comes, do not wait for the evening"* (al-Bukhārī 6416). This detachment kept him out of the wars between Muslims. During the fitna of Ibn az-Zubayr, two men came to him:
+
+> **« أَتَاهُ رَجُلاَنِ فِي فِتْنَةِ ابْنِ الزُّبَيْرِ فَقَالاَ إِنَّ النَّاسَ قَدْ ضُيِّعُوا، وَأَنْتَ ابْنُ عُمَرَ وَصَاحِبُ النَّبِيِّ ﷺ فَمَا يَمْنَعُكَ أَنْ تَخْرُجَ فَقَالَ يَمْنَعُنِي أَنَّ اللَّهَ حَرَّمَ دَمَ أَخِي »**
+>
+> *"Two men came to him during the fitna of Ibn az-Zubayr and said: 'The people are lost, and you are the son of 'Umar and the companion of the Prophet ﷺ: what prevents you from coming out?' He said: 'What prevents me is that Allah has forbidden me the blood of my brother.'"*
+>
+> — **[Al-Bukhari (4513)]**
+
+---
+
+## 📚 What This Lesson Teaches Us
+
+| Lesson | The text |
+|--------|----------|
+| 🎓 **Age does not prevent knowledge** | *"I know nothing of it but what you say"* (al-Bukhārī 4970) |
+| 🤲 **Service opens doors** | *"O Allah, give him understanding of the religion"* (al-Bukhārī 143) |
+| ⏳ **Patience and respect in learning** | A year before daring to ask (al-Bukhārī 4913) |
+| 🌙 **Taking advice and changing** | *"If only he prayed at night!"* (al-Bukhārī 3739) |
+| 👣 **Following the Prophet ﷺ in the details** | Ibn 'Umar's four things (al-Bukhārī 166) |
+| ⚖️ **The blood of Muslims is sacred** | *"Allah has forbidden me the blood of my brother"* (al-Bukhārī 4513) |
+
+---
+
+## 💭 Reflection
+
+Ibn 'Abbās waited a year to ask a question; Ibn 'Umar changed his nights for a single remark. And you, what question about your religion have you been carrying for a long time without asking it, and whom could you ask this week?
+
+---
+
+## 📚 Sources and References
+
+| Work | Author |
 |------|--------|
-| *Ṣaḥīḥ al-Bukhārī* | al-Bukhārī |
-| *Ṣaḥīḥ Muslim* | Muslim |
-| *Siyar A'lām al-Nubalā'* | al-Dhahabī |
-| *al-Iṣāba fī Tamyīz al-Ṣaḥāba* | Ibn Ḥajar |
+| **Sahih Al-Bukhari** — no. 75, 143, 166, 2664, 3739, 4513, 4913, 4970 and 6416 | Imam Al-Bukhari |
+
+> 💡 **Where do these words come from?** Every account in this lesson comes from the Quran or the collections of hadith, with its number. We have removed what comes only from the books of biography and history, without a verified chain: Ibn 'Abbās sleeping at the doors of the Anṣār to learn, his advice to Ibn az-Zubayr, his death in Ṭā'if and his funeral, his last words (whose chain is disputed), the three caliphates Ibn 'Umar is said to have refused, the numbers of hadiths attributed to them and the dates. The addition "and teach him interpretation" to the supplication for Ibn 'Abbās comes from Imam Aḥmad, not al-Bukhārī: we have not included it. To go further, study the lives of the Companions with a teacher: draw close to the scholars and trusted teachers of your town, and put your questions to them. ﴿ So ask the people of the message if you do not know ﴾ [An-Nahl : 43]
 
 ---
 
-**And Allah knows best**
-
-**Rabbi Zidnī 'Ilmā — My Lord, increase me in knowledge**
-`;
+**والله أعلم**
+`
