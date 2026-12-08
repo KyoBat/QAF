@@ -1,325 +1,160 @@
 /**
- * Heroic Women of Islam - Lesson 006: The Learned Women — Transmitters of Knowledge
- * النساء العالمات — ناقلات العلم
+ * Heroic Women of Islam - Lesson 006: The women scholars
+ * English version: an authentic scene, numbered hadiths, scholars' words with work, volume and page
  */
 
-export const content = `
-# 📜 The Learned Women — Transmitters of Knowledge رضي الله عنهن
+export const content = `# 📖 The Women Scholars: Those Who Passed On Knowledge
 
-> **« مَا أَشْكَلَ عَلَيْنَا أَصْحَابَ رَسُولِ اللَّهِ ﷺ حَدِيثٌ قَطُّ فَسَأَلْنَا عَائِشَةَ إِلَّا وَجَدْنَا عِنْدَهَا مِنْهُ عِلْمًا »**
+> Medina. Around the Prophet ﷺ, the men are always there: in the mosque, on journeys, on campaigns. One day some women come to tell him what is on their hearts. Abū Sa'īd al-Khudrī relates. (al-Bukhārī 101)
+
+> **« قَالَتِ النِّسَاءُ لِلنَّبِيِّ ﷺ غَلَبَنَا عَلَيْكَ الرِّجَالُ، فَاجْعَلْ لَنَا يَوْمًا مِنْ نَفْسِكَ »**
 >
-> "Never was a hadith unclear to us, the Companions of the Messenger of Allah ﷺ, and we asked 'Āisha, without finding that she had knowledge of it."
-> — **Abū Mūsā al-Ash'arī** رضي الله عنه [at-Tirmidhī 3883, ṣaḥīḥ]
-
----
-
-## 📖 Context
-
-Islam has always honored learned women. From the time of the Prophet ﷺ, women transmitted knowledge, taught both men and women, and were recognized authorities in hadith, fiqh, and tafsīr.
-
-### 1️⃣ The Place of Women in Islamic Sciences
-
-| Field | Contribution |
-|-------|--------------|
-| **Hadith** | Thousands of female narrators (rāwiyāt) |
-| **Fiqh** | Muftiyyas and jurists |
-| **Tafsīr** | Commentators of the Quran |
-| **Recitation** | Teachers of tajwīd |
-| **Medicine** | Practitioners and midwives |
-| **Poetry** | Famous poetesses |
-
----
-
-## 📚 'Āisha bint Abī Bakr — The Greatest Scholar
-
-### 1️⃣ Her Scholarly Rank
-
-| Information | Detail |
-|-------------|--------|
-| **Hadiths transmitted** | 2,210 hadiths |
-| **Rank** | 4th most prolific narrator |
-| **Students** | More than 200 |
-| **Fields** | Hadith, fiqh, tafsīr, medicine, poetry |
-
-### 2️⃣ Scholars Who Learned from Her
-
-| Category | Examples |
-|----------|----------|
-| **Companions** | Abū Hurayra, Ibn 'Abbās, 'Abdullāh ibn 'Umar |
-| **Tābi'īn** | 'Urwa ibn al-Zubayr (nephew), Al-Qāsim ibn Muḥammad |
-| **Men and women** | She taught men from behind a veil |
-
-### 3️⃣ Her Corrections of the Companions
-
-'Āisha corrected the Companions on **several points of fiqh and hadith**:
-
-> When she was told that Ibn 'Umar said that the deceased is punished for the weeping of their family, she replied:
-> "*May Allah forgive Abū 'Abd al-Raḥmān! He did not lie, but he forgot. The Prophet ﷺ passed by a Jewish woman being mourned and said: 'They weep for her, and she is being punished in her grave.' He was speaking about the disbelievers, not the Muslims.*"
-> — **[Al-Bukhārī, Muslim]**
-
-> Imam Al-Zarkashī compiled an entire book: **"Al-Ijāba li-Īrād mā Istadrakathu 'Āisha 'alā al-Ṣaḥāba"** (The Corrections 'Āisha Made Upon the Companions)
-
-### 4️⃣ Testimonies About Her
-
-> Abū Mūsā al-Ash'arī said: "*Never did we, Companions of the Prophet ﷺ, have difficulty regarding a hadith except that we asked 'Āisha and found knowledge about it with her.*"
-> — **[Al-Tirmidhī]**
-
-> Masrūq said: "*I saw the senior Companions of the Prophet ﷺ asking 'Āisha about the obligations (farā'iḍ).*"
-
-> 'Urwa ibn al-Zubayr said: "*I have not seen anyone more knowledgeable in fiqh, medicine, or poetry than 'Āisha.*"
-
-### 5️⃣ Her Methodology
-
-| Principle | Example |
-|-----------|---------|
-| **Verification** | Corrected transmission errors |
-| **Contextualization** | Provided context for hadiths |
-| **Reasoning** | Used qiyās (analogy) |
-| **Teaching** | Taught men from behind a curtain |
-
----
-
-## 🌍 Umm Salama — The Consulted Jurist
-
-### 1️⃣ Her Rank
-
-| Information | Detail |
-|-------------|--------|
-| **Name** | Hind bint Abī Umayya |
-| **Kunya** | Umm Salama |
-| **Hadiths transmitted** | 378 hadiths |
-| **Wife of the Prophet ﷺ** | After Uhud |
-| **Death** | 62 AH (last of the Mothers of the Believers to pass away) |
-
-### 2️⃣ Her Sought-After Opinions
-
-Umm Salama was consulted on:
-- Rulings concerning women
-- Fiqh of purification
-- The Prophet's ﷺ behavior at home
-
-### 3️⃣ Important Hadiths
-
-Umm Salama narrated:
-
-> **« بَيْنَا أَنَا مَعَ النَّبِيِّ ﷺ مُضْطَجِعَةً فِي خَمِيصَةٍ إِذْ حِضْتُ، فَانْسَلَلْتُ فَأَخَذْتُ ثِيَابَ حِيضَتِي، قَالَ: أَنُفِسْتِ؟ قُلْتُ: نَعَمْ. فَدَعَانِي فَاضْطَجَعْتُ مَعَهُ فِي الْخَمِيلَةِ »**
+> *"The women said to the Prophet ﷺ: 'The men have got ahead of us with you: set aside a day of yours for us.'"*
 >
-> "*I was lying with the Prophet ﷺ under a blanket when my period started. I slipped out and took my menstruation clothes. He said: 'Has your period come?' I said: 'Yes.' He called me and I lay down with him under the blanket.*" [al-Bukhārī 298]
+> — **[Al-Bukhari (101)]**
+
+He promised them a day, came to them, exhorted them and instructed them (al-Bukhārī 101). These women wanted to learn. This lesson follows, generation after generation, women who learned and then passed it on.
 
 ---
 
-## 💎 Ḥafṣa bint 'Umar — The Guardian of the Muṣḥaf
+## 🏠 1. Two Mothers of the Believers Settle the Question
 
-### 1️⃣ Her Rank
+Abū Hurayra used to say in his sermons: *"Whoever is overtaken by dawn in a state of major impurity should not fast"* (Muslim 1109). 'Ā'isha and Umm Salama were asked. Both said: *"Dawn would sometimes overtake the Messenger of Allah ﷺ in a state of major impurity, from relations with his wife; then he would bathe and fast"* (al-Bukhārī 1926). The governor of Medina insisted under oath that Abū Hurayra be told. When it was reported to him, he answered:
 
-| Information | Detail |
-|-------------|--------|
-| **Father** | 'Umar ibn al-Khaṭṭāb |
-| **Wife of the Prophet ﷺ** | Yes |
-| **Unique role** | Guardian of the first compiled Muṣḥaf |
-| **Hadiths transmitted** | 60 hadiths |
-
-### 2️⃣ The Deposit of the Quran
-
-After the death of the Prophet ﷺ, then Abū Bakr:
-- **'Umar** kept the compiled sheets (ṣuḥuf) of the Quran
-- Upon his death, he entrusted them to **Ḥafṣa**
-- **'Uthmān** borrowed them to establish the standard Muṣḥaf
-- The originals remained with Ḥafṣa until her death
-
-> She was literally the **guardian of the Quran** for decades.
-
----
-
-## 🎓 The Learned Tābi'iyyāt
-
-### 1️⃣ Ḥafṣa bint Sīrīn
-
-| Information | Detail |
-|-------------|--------|
-| **Famous brother** | Muḥammad ibn Sīrīn (great dream interpreter) |
-| **Specialty** | Quran, hadith |
-| **Memorization** | Had memorized the Quran by age 12 |
-| **Testimony** | Her brother consulted her on tafsīr |
-
-> Iyās ibn Mu'āwiya said: "*I have not met anyone whom I would prefer over Ḥafṣa bint Sīrīn.*"
-
-### 2️⃣ 'Amra bint 'Abd al-Raḥmān
-
-| Information | Detail |
-|-------------|--------|
-| **Upbringing** | Raised in 'Āisha's household |
-| **Rank** | Among the greatest jurists of Madina |
-| **Famous student** | Imam Mālik (cited her opinions) |
-| **Specialty** | Fiqh, hadiths of 'Āisha |
-
-> Imam Mālik narrated from her and considered her an authority.
-
-> Caliph 'Umar ibn 'Abd al-'Azīz ordered: "*Record the hadiths of 'Amra!*"
-
-### 3️⃣ Fāṭima bint al-Mundhir
-
-| Information | Detail |
-|-------------|--------|
-| **Grandmother** | Asmā' bint Abī Bakr |
-| **Husband** | Hishām ibn 'Urwa (grandson of 'Āisha) |
-| **Specialty** | Hadith |
-| **Testimony** | Hishām said he learned more from her than from anyone else |
-
----
-
-## ⏳ The Muḥaddithāt of Later Centuries
-
-### 1️⃣ The Golden Age of Muḥaddithāt
-
-| Century | Development |
-|---------|-------------|
-| **2nd-3rd AH** | Numerous Tābi'iyyāt |
-| **4th-6th AH** | Rise of female ijāzāt |
-| **7th-8th AH** | Peak (Damascus, Cairo) |
-| **9th-10th AH** | Continuity |
-| **Modern** | Renaissance |
-
-### 2️⃣ Fāṭima al-Samarqandiyya (6th century AH)
-
-| Information | Detail |
-|-------------|--------|
-| **Father** | Muḥammad ibn Aḥmad al-Samarqandī (author of Tuḥfat al-Fuqahā') |
-| **Husband** | 'Alā' al-Dīn al-Kāsānī (author of Badā'i' al-Ṣanā'i') |
-| **Role** | Corrected her husband's fatwas |
-| **Signature** | Fatwas bore both their signatures |
-
-> Al-Kāsānī said: "*My wife knows her father's book better than I do.*"
-
-### 3️⃣ Fāṭima bint 'Abbās (8th century AH)
-
-| Information | Detail |
-|-------------|--------|
-| **Location** | Damascus |
-| **Specialty** | Ḥanbalī fiqh |
-| **Position** | Muftiyya of Damascus |
-| **Students** | Scholars came from afar to learn from her |
-
-### 4️⃣ 'Āisha bint 'Abd al-Hādī (8th century AH)
-
-| Information | Detail |
-|-------------|--------|
-| **Location** | Damascus |
-| **Specialty** | Hadith, ijāzāt |
-| **Rank** | Final link in precious chains |
-| **Students** | Ibn Ḥajar al-‘Asqalānī received from her |
-
----
-
-## 📖 The System of Female Ijāzāt
-
-### 1️⃣ What is an Ijāza?
-
-| Concept | Definition |
-|---------|------------|
-| **Ijāza** | Authorization to transmit a text or knowledge |
-| **Chain (isnād)** | List of transmitters back to the author |
-| **Importance** | Guarantee of authenticity |
-
-### 2️⃣ Women in the Chains
-
-| Statistic | Information |
-|-----------|-------------|
-| **No fabricator** | Not a single woman accused of forging a hadith |
-| **Reliability** | Women were considered more reliable |
-| **Sought-after ijāzāt** | Scholars traveled to obtain their ijāzāt |
-
-> Imam Al-Dhahabī: "*I know of no woman accused of lying in hadith.*"
-
-### 3️⃣ Examples of Scholarly Travels
-
-| Scholar | Journey |
-|---------|---------|
-| **Ibn Ḥajar al-'Asqalānī** | Traveled to learn from muḥaddithāt |
-| **Al-Sakhāwī** | Documented hundreds of female scholars |
-| **Ibn al-Ṣalāḥ** | Had ijāzāt from women |
-
----
-
-## ⚔️ Fields of Contribution
-
-### 1️⃣ Hadith
-
-| Contribution | Description |
-|--------------|-------------|
-| **Transmission** | Thousands of women in isnāds |
-| **Teaching** | Majālis (assemblies) of instruction |
-| **Verification** | Corrections and clarifications |
-
-### 2️⃣ Fiqh
-
-| Contribution | Description |
-|--------------|-------------|
-| **Fatwas** | Some issued legal opinions |
-| **Counsel** | Consulted by caliphs |
-| **Teaching** | Trained jurists |
-
-### 3️⃣ Quran and Tajwīd
-
-| Contribution | Description |
-|--------------|-------------|
-| **Recitation** | Chains of recitation passing through women |
-| **Teaching** | Female Quranic schools |
-| **Memorization** | Numerous ḥāfiẓāt |
-
----
-
-## 📖 Lessons
-
-### 1️⃣ Knowledge Has No Gender
-
-| Principle | Application |
-|-----------|-------------|
-| The Prophet ﷺ encouraged | 'Āisha to teach men |
-| The Companions consulted | Women on fiqh |
-| Scholars traveled | To learn from muḥaddithāt |
-
-### 2️⃣ Women's Education
-
-| Duty | Historical Reality |
-|------|-------------------|
-| **Religious instruction** | Obligatory for women |
-| **Transmission** | Mothers educate the Umma |
-| **Authority** | Recognized when earned |
-
-### 3️⃣ Complementarity
-
-| Aspect | Balance |
-|--------|---------|
-| **Family life** | These scholars were mothers and wives |
-| **Intellectual life** | Contributed to knowledge |
-| **Respect for boundaries** | Taught with modesty (veil, curtain) |
-
----
-
-## 🎯 Conclusion
-
-The learned women of Islam — from 'Āisha to the muḥaddithāt of Damascus — prove that Islamic knowledge has always been transmitted by both genders. Their contribution is **indispensable** to our religion.
-
-> **« مَا أَشْكَلَ عَلَيْنَا أَصْحَابَ رَسُولِ اللَّهِ ﷺ حَدِيثٌ قَطُّ فَسَأَلْنَا عَائِشَةَ إِلَّا وَجَدْنَا عِنْدَهَا مِنْهُ عِلْمًا »**
+> **« كَذَلِكَ حَدَّثَنِي الْفَضْلُ بْنُ عَبَّاسٍ، وَهُنَّ أَعْلَمُ »**
 >
-> "Never was a hadith unclear to us, the Companions of the Messenger of Allah ﷺ, and we asked 'Āisha, without finding that she had knowledge of it."
-> — **Abū Mūsā al-Ash'arī** رضي الله عنه [at-Tirmidhī 3883, ṣaḥīḥ]
+> *"That is what al-Faḍl ibn 'Abbās told me; and they know better."*
+>
+> — **[Al-Bukhari (1925, 1926), Muslim (1109)]**
+
+The great narrator of hadith deferred to the women who had lived in the Prophet's ﷺ house.
 
 ---
 
-## 📊 Key Points
+## ⚖️ 2. Umm Salama's Answer
 
-| # | Point |
-|---|-------|
-| 1 | **'Āisha** = 2,210 hadiths, 4th most prolific narrator, corrected the Companions |
-| 2 | **Ḥafṣa bint 'Umar** = Guardian of the original Muṣḥaf |
-| 3 | **No woman** = Has ever been accused of forging a hadith |
-| 4 | **'Amra bint 'Abd al-Raḥmān** = Imam Mālik cited her opinions |
-| 5 | **The muḥaddithāt** = Peaked in the 7th-8th centuries in Damascus and Cairo |
+A man came to consult Ibn 'Abbās, while Abū Hurayra was sitting with him: what is the waiting period of a widow who gives birth forty nights after her husband's death? Ibn 'Abbās answered: the longer of the two terms. Abū Salama recited the verse on pregnant women; Abū Hurayra sided with him. So Ibn 'Abbās sent his servant Kurayb to put the question to Umm Salama:
+
+> **« قُتِلَ زَوْجُ سُبَيْعَةَ الأَسْلَمِيَّةِ وَهْىَ حُبْلَى، فَوَضَعَتْ بَعْدَ مَوْتِهِ بِأَرْبَعِينَ لَيْلَةً فَخُطِبَتْ فَأَنْكَحَهَا رَسُولُ اللَّهِ ﷺ وَكَانَ أَبُو السَّنَابِلِ فِيمَنْ خَطَبَهَا »**
+>
+> *"The husband of Subay'a al-Aslamiyya was killed while she was pregnant. She gave birth forty nights after his death; she was asked for in marriage, and the Messenger of Allah ﷺ married her off. Abū as-Sanābil was among those who had asked for her."*
+>
+> — **[Al-Bukhari (4909)]**
+
+Two great Companions had their opinions; a woman who knew the case brought the text.
+
+---
+
+## 📜 3. Keeper of the Sheets: Ḥafṣa
+
+The sheets of the Quran, gathered under Abū Bakr, remained *"with Abū Bakr until his death, then with 'Umar throughout his life, then with Ḥafṣa, daughter of 'Umar"* (al-Bukhārī 4986). When 'Uthmān wanted to copy out the copies of the Quran, it was from her that he asked for them:
+
+> **« فَأَرْسَلَ عُثْمَانُ إِلَى حَفْصَةَ أَنْ أَرْسِلِي إِلَيْنَا بِالصُّحُفِ نَنْسَخُهَا فِي الْمَصَاحِفِ ثُمَّ نَرُدُّهَا إِلَيْكِ فَأَرْسَلَتْ بِهَا حَفْصَةُ إِلَى عُثْمَانَ »**
+>
+> *"'Uthmān sent word to Ḥafṣa: 'Send us the sheets, we will copy them into the copies, then return them to you.' Ḥafṣa sent them to 'Uthmān."*
+>
+> — **[Al-Bukhari (4987)]**
+
+---
+
+## 🔎 4. The Investigation of Ḥafṣa bint Sīrīn
+
+The next generation took up the trust. In the household of Ḥafṣa bint Sīrīn, sister of the famous Muḥammad ibn Sīrīn, young girls were kept from going out to the two Eids. A woman arrived and reported, from her sister, a saying of the Prophet ﷺ on the matter. Ḥafṣa was not content with a second-hand account:
+
+> **« فَلَمَّا قَدِمَتْ أُمُّ عَطِيَّةَ سَأَلْتُهَا أَسَمِعْتِ النَّبِيَّ ﷺ قَالَتْ بِأَبِي نَعَمْ ـ وَكَانَتْ لاَ تَذْكُرُهُ إِلاَّ قَالَتْ بِأَبِي ـ سَمِعْتُهُ يَقُولُ يَخْرُجُ الْعَوَاتِقُ وَذَوَاتُ الْخُدُورِ، أَوِ الْعَوَاتِقُ ذَوَاتُ الْخُدُورِ وَالْحُيَّضُ، وَلْيَشْهَدْنَ الْخَيْرَ وَدَعْوَةَ الْمُؤْمِنِينَ، وَيَعْتَزِلُ الْحُيَّضُ الْمُصَلَّى . قَالَتْ حَفْصَةُ فَقُلْتُ الْحُيَّضُ فَقَالَتْ أَلَيْسَ تَشْهَدُ عَرَفَةَ وَكَذَا وَكَذَا »**
+>
+> *"When Umm 'Aṭiyya came, I asked her: 'Did you hear it from the Prophet ﷺ?' She said: 'By my father, yes!' She never mentioned him without saying 'by my father'. 'I heard him say: "Let the young girls and those who stay behind curtains go out, and the menstruating women; let them witness the good and the supplication of the believers, and let the menstruating women keep away from the place of prayer."' I said: 'The menstruating women?' She said: 'Do they not attend 'Arafa, and this and that?'"*
+>
+> — **[Al-Bukhari (324)]**
+
+Adh-Dhahabī names her *"Ḥafṣa bint Sīrīn, Umm al-Hudhayl, the jurist"*; she narrated from Umm 'Aṭiyya and Anas ibn Mālik, and her brother Muḥammad, Qatāda and Ayyūb narrated from her. Mahdī ibn Maymūn said: *"Ḥafṣa bint Sīrīn stayed thirty years without leaving her place of prayer, except for the midday rest or a need"* (*Siyar A'lām an-Nubalā'*, vol. 4 p. 507).
+
+---
+
+## 🕌 5. Umm ad-Dardā', the Little Girl of the Quran Circles
+
+In Damascus, an orphan girl grew up in the house of the Companion Abū ad-Dardā'. Ibn Jābir and 'Uthmān ibn Abī al-'Ātika relate:
+
+> *"Umm ad-Dardā' was an orphan in the care of Abū ad-Dardā'. She went about with him, wrapped in a hooded cloak; she prayed in the rows of the men and sat in the circles of the Quran reciters, to learn the Quran, until the day Abū ad-Dardā' said to her: 'Join the rows of the women.'"*
+>
+> — ***Siyar A'lām an-Nubalā'*, vol. 4 p. 278**
+
+Adh-Dhahabī presents her as *"the lady, the scholar, the jurist"*: she recited the Quran to Abū ad-Dardā' when she was little, narrated abundant knowledge from him, lived long and became famous for her knowledge, her deeds and her renunciation (*Siyar*, vol. 4 p. 277). Makḥūl said: *"Umm ad-Dardā' was a jurist"*, and 'Awn ibn 'Abd Allāh: *"We used to come to Umm ad-Dardā' to remember Allah in her company"* (*Siyar*, vol. 4 p. 278). Al-Bukhārī himself cites her in a chapter title of his Ṣaḥīḥ: *"Umm ad-Dardā' would sit in her prayer as a man sits, and she was a jurist"* (*Ṣaḥīḥ al-Bukhārī*, as-Sulṭāniyya edition, vol. 1 p. 165, chapter on sitting in the tashahhud).
+
+---
+
+## 📚 6. The Student of 'Ā'isha: 'Amra
+
+In Medina, 'Amra bint 'Abd ar-Raḥmān grew up with 'Ā'isha and became her student. Adh-Dhahabī says of her: *"She was a scholar, a jurist, an authority, of abundant knowledge"*, and: *"Her hadiths are many in the collections of Islam"*; great scholars of Medina, such as az-Zuhrī and Yaḥyā ibn Sa'īd al-Anṣārī, narrated from her (*Siyar A'lām an-Nubalā'*, vol. 4 p. 507-508). Her name appears some thirty times in the Muwaṭṭa' of Imam Mālik, who passes on her knowledge through her students.
+
+---
+
+## 🖋️ 7. Karīma, Who Insisted on Checking With Her
+
+In the fifth century of the Hijra, in Mecca, lived Karīma al-Marwaziyya. Adh-Dhahabī names her *"the shaykha, the scholar, the virtuous, the transmitter"*: she had heard the Ṣaḥīḥ of al-Bukhārī from Abū al-Haytham al-Kushmīhanī; *"when she narrated, she collated with her original; she had understanding and knowledge, together with goodness and devotion"*; she transmitted the Ṣaḥīḥ many times, once with al-Khaṭīb al-Baghdādī reading it to her during the pilgrimage season (*Siyar*, vol. 18 p. 233). One of her students, Abū al-Ghanā'im an-Narsī, relates:
+
+> *"Karīma brought out for me the copy of the Ṣaḥīḥ. I sat facing her, copied seven leaves and read them. I wanted to collate them on my own; she said: 'No, you will collate with me.' And I collated with her."*
+>
+> — ***Siyar A'lām an-Nubalā'*, vol. 18 p. 234**
+
+Adh-Dhahabī holds that she died in 463 AH (*Siyar*, vol. 18 p. 234).
+
+---
+
+## ⚖️ 8. Fāṭima as-Samarqandiyya: Three Signatures
+
+Fāṭima, daughter of the Ḥanafī jurist Muḥammad ibn Aḥmad as-Samarqandī, the author of the *Tuḥfa*, learned fiqh from her father and memorised his book; she married al-Kāsānī, the author of the *Badā'i'* (*al-Jawāhir al-Muḍiyya*, vol. 4 p. 122). The historian Ibn al-'Adīm relates from his father:
+
+> *"She transmitted the school accurately. Her husband al-Kāsānī would sometimes err in a fatwa: she would bring him back to what was right, show him the error, and he would return to her view. She gave fatwas, and her husband respected and honoured her. The fatwas first went out in her handwriting and her father as-Samarqandī's; when she married al-Kāsānī, the author of the Badā'i', the fatwas went out in the handwriting of all three."*
+>
+> — ***al-Jawāhir al-Muḍiyya fī Ṭabaqāt al-Ḥanafiyya*, vol. 4 p. 123**
+
+A jurist of Aleppo, Dāwūd ibn 'Alī, adds that it was she who established the fast-breaking meal for the jurists of the Ḥalāwiyya madrasa: she sold her two bracelets to pay for it (same page).
+
+---
+
+## 🛡️ 9. Not One Accused
+
+The hadith specialists sifted through thousands of narrators. In his great book on criticised narrators, adh-Dhahabī opens the section on the unknown women with this sentence:
+
+> *"I know of no woman among them who was accused [of lying], nor any whom they abandoned."*
+>
+> — ***Mīzān al-I'tidāl*, vol. 4 p. 604**
+
+---
+
+## 📚 What This Lesson Teaches Us
+
+| Lesson | The source |
+|--------|------------|
+| 🙋‍♀️ **Asking to learn** | *"Set aside a day of yours for us"* (al-Bukhārī 101) |
+| 🤝 **Deferring to those who know** | *"And they know better"* (al-Bukhārī 1926) |
+| 🔎 **Going back to the source** | Ḥafṣa bint Sīrīn asks Umm 'Aṭiyya (al-Bukhārī 324) |
+| 🖋️ **Always checking** | *"You will collate with me"* (*Siyar*, vol. 18 p. 234) |
+| 🛡️ **Trust is earned** | *"No woman who was accused"* (*Mīzān*, vol. 4 p. 604) |
+
+---
+
+## 💭 Reflection
+
+Ḥafṣa bint Sīrīn was not content with "they say": she waited until she could ask the one who had heard. The next time a religious saying reaches you through a message or a video, whom will you ask where it comes from?
+
+---
+
+## 📚 Sources and References
+
+| Work | Author |
+|------|--------|
+| **Sahih Al-Bukhari** — no. 101, 324, 1925, 1926, 4909, 4986 and 4987; chapter title cited from the as-Sulṭāniyya edition (vol. 1 p. 165) | Imam Al-Bukhari |
+| **Sahih Muslim** — no. 1109 | Imam Muslim |
+| **Siyar A'lām an-Nubalā'** — ar-Risāla edition, vol. 4 p. 277-278 and 507-508, vol. 18 p. 233-234 | Adh-Dhahabī |
+| **Mīzān al-I'tidāl** — vol. 4 p. 604 (Shamela text no. 1692) | Adh-Dhahabī |
+| **al-Jawāhir al-Muḍiyya fī Ṭabaqāt al-Ḥanafiyya** — al-Ḥulw edition, vol. 4 p. 122-123 | 'Abd al-Qādir al-Qurashī |
+| **Taqrīb at-Tahdhīb** — no. 615, vol. 1 p. 118 | Ibn Ḥajar |
+
+> 💡 **Where do these words come from?** The accounts of the women Companions come from the collections of hadith, with their numbers; the words about the following generations were read in adh-Dhahabī's Siyar and Mīzān and in al-Jawāhir al-Muḍiyya, at the volume and page given. We have removed the unsourced figures ("2,210 hadiths" and "more than 200 students" for 'Ā'isha, "378" for Umm Salama, "60" for Ḥafṣa), the words of Masrūq and 'Urwa quoted without a reference, the words of Iyās ibn Mu'āwiya on Ḥafṣa bint Sīrīn and her learning the Quran at twelve (adh-Dhahabī introduces them with "it is reported"), the phrase "a sea that is never drained" about 'Amra (its chain passes through Ayyūb ibn Suwayd, "truthful, makes mistakes" according to Ibn Ḥajar, Taqrīb no. 615), the claim that Mālik was her student and the order of 'Umar ibn 'Abd al-'Azīz, the sentence attributed to al-Kāsānī about his wife (absent from her entry), the entries on Fāṭima bint al-Mundhir, Fāṭima bint 'Abbās and 'Ā'isha bint 'Abd al-Hādī, which we could not verify in their sources, and the tables and statistics on ijāzas. Umm Salama's hadith on menstruation (al-Bukhārī 298) belongs to the fiqh of purification. The history of women scholars is vast: study it with the scholars, and put your questions to them. ﴿ So ask the people of the message if you do not know ﴾ [An-Nahl : 43]
 
 ---
 
 **رضي الله عنهن أجمعين**
-*May Allah be pleased with them all*
 `;
