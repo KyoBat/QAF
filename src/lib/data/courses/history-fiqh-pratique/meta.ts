@@ -9,9 +9,9 @@ export const historyFiqhPratiqueMeta: CourseMeta = {
   id: 'course-014',
   slug: 'fiqh-pratique',
   title: {
-    fr: 'Fiqh Pratique : Vivre sa Foi au Quotidien',
-    ar: 'الفقه العملي: عيش الإيمان يوميًا',
-    en: 'Practical Fiqh: Living Your Faith Daily',
+    fr: 'Fiqh Pratique : Les Écoles de Fiqh au Quotidien',
+    ar: 'الفقه العملي: المذاهب الفقهية في الحياة اليومية',
+    en: 'Practical Fiqh: The Schools of Fiqh in Daily Life',
   },
   description: {
     fr: "Choisir une école de fiqh et la vivre au 21ᵉ siècle, rester frères malgré les divergences, les écoles disparues, et Ja'far aṣ-Ṣādiq vu par Ahl as-Sunna : d'après le Coran, la Sunna authentique et les ouvrages des savants.",

@@ -38,7 +38,7 @@ Sālim ibn Abī Ḥafṣa interrogea Muḥammad al-Bāqir et son fils Ja'far au 
 
 Puis Ja'far ajouta : **« يا سالم، أيسب الرجل جده؟ أبو بكر جدي، لا نالتني شفاعة محمد ﷺ يوم القيامة إن لم أكن أتولاهما، وأبرأ من عدوهما »** — *« Ô Sālim, un homme insulte-t-il son propre aïeul ? Abū Bakr est mon aïeul. Que l'intercession de Muḥammad ﷺ ne m'atteigne pas au Jour de la Résurrection si je ne les aime pas et ne désavoue pas leurs ennemis ! »*
 
-Adh-Dhahabī juge cette chaîne authentique, et note que deux de ses rapporteurs, Sālim et Ibn Fuḍayl, étaient eux-mêmes chiites (*Tārīkh al-Islām*).
+Adh-Dhahabī juge cette chaîne authentique, et note que deux de ses rapporteurs, Sālim et Ibn Fuḍayl, étaient eux-mêmes chiites (*Tārīkh al-Islām*, t. 9 p. 91).
 
 ---
 
@@ -201,7 +201,9 @@ Jābir, Compagnon aveugle, pose la main sur la poitrine du jeune Muḥammad al-B
 |---------|--------|
 | **Sahih Al-Bukhari** — n° 60, 3370, 3673, 3712 et 4216 | Imam Al-Bukhari |
 | **Sahih Muslim** — n° 276, 1218, 1406, 1407 et 2408 | Imam Muslim |
-| **Siyar A'lām an-Nubalā'** — t. 6 p. 255-269 et t. 8 p. 92 | adh-Dhahabī |
-| **Tārīkh al-Islām** | adh-Dhahabī |
-| **Sharḥ Ṣaḥīḥ Muslim** — t. 3 p. 129 et 164, t. 9 p. 181 | an-Nawawī |
+| **Siyar A'lām an-Nubalā'** (éd. ar-Risāla) — t. 6 p. 255-269 ; t. 8 p. 92 | adh-Dhahabī |
+| **Tārīkh al-Islām** (éd. Tadmurī) — t. 9 p. 91 | adh-Dhahabī |
+| **Sharḥ Ṣaḥīḥ Muslim** — t. 3 p. 129 et 164 ; t. 9 p. 181 | an-Nawawī |
+
+> 💡 **D'où viennent ces paroles ?** Les paroles de savants de cette leçon ont été lues dans les ouvrages ci-dessus, aux tomes et pages indiqués. Pour aller plus loin, étudie ces sources auprès d'un maître : rapproche-toi des savants et des enseignants de confiance de ta ville, et pose-leur tes questions. ﴿ Demandez donc aux gens du rappel si vous ne savez pas ﴾ [An-Nahl : 43]
 `;

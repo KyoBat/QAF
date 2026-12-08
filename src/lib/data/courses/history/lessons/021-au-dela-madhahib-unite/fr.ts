@@ -37,7 +37,7 @@ Le débat était fini ; la fraternité, elle, continuait. Ce geste résume cette
 >
 > — **[Al-Bukhari (1084)]**
 
-Ibn Ḥajar explique (*Fatḥ al-Bārī*) : Ibn Mas'ūd tenait la prière complète pour valide, sinon il n'aurait espéré *« aucune part »* de ces quatre rak'as ; il regrettait seulement qu'on quitte ce qui était meilleur. Il a désapprouvé, et il est resté dans le rang.
+Ibn Ḥajar explique (*Fatḥ al-Bārī*, t. 2 p. 564) : Ibn Mas'ūd tenait la prière complète pour valide, sinon il n'aurait espéré *« aucune part »* de ces quatre rak'as ; il regrettait seulement qu'on quitte ce qui était meilleur. Il a désapprouvé, et il est resté dans le rang.
 
 ---
 
@@ -141,6 +141,8 @@ Ash-Shāfi'ī aurait pu laisser Yūnus repartir vexé : il avait ses arguments, 
 |---------|--------|
 | **Sahih Al-Bukhari** — n° 694, 1084 et 6064 | Imam Al-Bukhari |
 | **Sahih Muslim** — n° 2564 | Imam Muslim |
-| **Fatḥ al-Bārī** | Ibn Ḥajar al-'Asqalānī |
-| **Siyar A'lām an-Nubalā'** — t. 6, 8, 10 et 11 | adh-Dhahabī |
+| **Fatḥ al-Bārī** (éd. as-Salafiyya) — t. 2 p. 564 | Ibn Ḥajar al-'Asqalānī |
+| **Siyar A'lām an-Nubalā'** (éd. ar-Risāla) — t. 6 p. 403 ; t. 8 p. 57 ; t. 10 p. 16 et 45 ; t. 11 p. 195 | adh-Dhahabī |
+
+> 💡 **D'où viennent ces paroles ?** Les paroles de savants de cette leçon ont été lues dans les ouvrages ci-dessus, aux tomes et pages indiqués. Pour aller plus loin, étudie ces sources auprès d'un maître : rapproche-toi des savants et des enseignants de confiance de ta ville, et pose-leur tes questions. ﴿ Demandez donc aux gens du rappel si vous ne savez pas ﴾ [An-Nahl : 43]
 `;

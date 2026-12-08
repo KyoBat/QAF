@@ -37,7 +37,7 @@ A school (madhab) is the answers of an imam and his disciples, and the method th
 
 ## 🗺️ How Muslims Chose
 
-In the eighth century of the Hijra, the historian Ibn Khaldūn described the map of the schools of his time (*al-Muqaddima*):
+In the eighth century of the Hijra, the historian Ibn Khaldūn described the map of the schools of his time (*al-Muqaddima*, vol. 1 p. 566-568):
 
 | School | Where it was followed, according to Ibn Khaldūn |
 |--------|--------------------------------------------------|
@@ -52,7 +52,7 @@ Why is the Maghreb Mālikī? Ibn Khaldūn answers:
 >
 > *"Because their journeys mostly went to the Hijaz, the end of their road; and Medina was then the house of knowledge."*
 >
-> — Ibn Khaldūn, *al-Muqaddima*
+> — Ibn Khaldūn, *al-Muqaddima*, vol. 1 p. 568
 
 Shortly before him, adh-Dhahabī made the same observation, not without regret: after the generation of Ibn Jarīr aṭ-Ṭabarī, jurists followed a school *"without looking for who was most learned, but according to chance, desire, veneration, habit and country"*. He adds:
 
@@ -86,9 +86,9 @@ The imams themselves asked that their word not be placed before the Sunna:
 
 | Imam | Saying | Source |
 |------|--------|--------|
-| **Mālik** | **« إنما أنا بشر أخطئ وأصيب، فانظروا في رأيي، فكلما وافق الكتاب والسنة فخذوا به، وكلما لم يوافق الكتاب والسنة فاتركوه »** — *"I am only a man: I err and I am right. Examine my opinion: whatever agrees with the Book and the Sunna, take it; whatever does not agree with them, leave it."* | Ibn 'Abd al-Barr, *Jāmi' Bayān al-'Ilm*, from Ma'n ibn 'Īsā |
-| **Ash-Shāfi'ī** | **« إذا وجدتم في كتابي خلاف سنة رسول الله ﷺ فقولوا بسنة رسول الله ﷺ ودعوا ما قلت »** — *"If you find in my book anything contrary to the Sunna of the Messenger of Allah ﷺ, say what the Sunna says, and leave what I said."* | al-Bayhaqī, *Ma'rifat as-Sunan wa-l-Āthār*, from ar-Rabī' ibn Sulaymān |
-| **Aḥmad** | Abū Dāwūd asked him whether al-Awzā'ī followed the Sunna more closely than Mālik. He replied: **« لا تقلد دينك أحدا من هؤلاء، ما جاء عن النبي ﷺ وأصحابه فخذ به »** — *"Do not blindly follow any of them in your religion. What comes from the Prophet ﷺ and his Companions, take it."* | Abū Dāwūd, *Masā'il al-Imām Aḥmad* |
+| **Mālik** | **« إنما أنا بشر أخطئ وأصيب، فانظروا في رأيي، فكلما وافق الكتاب والسنة فخذوا به، وكلما لم يوافق الكتاب والسنة فاتركوه »** — *"I am only a man: I err and I am right. Examine my opinion: whatever agrees with the Book and the Sunna, take it; whatever does not agree with them, leave it."* | Ibn 'Abd al-Barr, *Jāmi' Bayān al-'Ilm*, vol. 1 p. 775, from Ma'n ibn 'Īsā |
+| **Ash-Shāfi'ī** | **« إذا وجدتم في كتابي خلاف سنة رسول الله ﷺ فقولوا بسنة رسول الله ﷺ ودعوا ما قلت »** — *"If you find in my book anything contrary to the Sunna of the Messenger of Allah ﷺ, say what the Sunna says, and leave what I said."* | al-Bayhaqī, *Ma'rifat as-Sunan wa-l-Āthār*, vol. 1 p. 217, from ar-Rabī' ibn Sulaymān |
+| **Aḥmad** | Abū Dāwūd asked him whether al-Awzā'ī followed the Sunna more closely than Mālik. He replied: **« لا تقلد دينك أحدا من هؤلاء، ما جاء عن النبي ﷺ وأصحابه فخذ به »** — *"Do not blindly follow any of them in your religion. What comes from the Prophet ﷺ and his Companions, take it."* | Abū Dāwūd, *Masā'il al-Imām Aḥmad*, no. 1793 |
 
 > 💡 These words do not exempt the one who does not know from asking scholars. They remind us that no imam is infallible, and that his school leads to the Book and the Sunna.
 
@@ -96,7 +96,7 @@ The imams themselves asked that their word not be placed before the Sunna:
 
 ## 🚫 Taking Every Scholar's Easiest Opinion?
 
-Looking, on every question, for the school that says yes: the temptation is old. Ibn 'Abd al-Barr reports (*Jāmi' Bayān al-'Ilm*, no. 1767) what Sulaymān at-Taymī once told Khālid ibn al-Ḥārith:
+Looking, on every question, for the school that says yes: the temptation is old. Ibn 'Abd al-Barr reports (*Jāmi' Bayān al-'Ilm*, no. 1767, vol. 2 p. 927) what Sulaymān at-Taymī once told Khālid ibn al-Ḥārith:
 
 > **« إن أخذت برخصة كل عالم اجتمع فيك الشر كله »**
 >
@@ -180,9 +180,11 @@ Mālik held the most respected book of Medina, and a caliph ready to impose it o
 |------|--------|
 | **Sahih Al-Bukhari** — no. 52, 71, 946 and 7352 | Imam Al-Bukhari |
 | **Sahih Muslim** — no. 1716 | Imam Muslim |
-| **Siyar A'lām an-Nubalā'** — vol. 8 p. 91-92 and 98 | adh-Dhahabī |
-| **Al-Muqaddima** | Ibn Khaldūn |
-| **Jāmi' Bayān al-'Ilm wa Faḍlih** | Ibn 'Abd al-Barr |
-| **Ma'rifat as-Sunan wa-l-Āthār** | al-Bayhaqī |
-| **Masā'il al-Imām Aḥmad** | Abū Dāwūd |
+| **Siyar A'lām an-Nubalā'** (ar-Risāla ed.) — vol. 8 p. 91-92 and 98 | adh-Dhahabī |
+| **Al-Muqaddima** (Tārīkh Ibn Khaldūn, vol. 1) — p. 566-568 | Ibn Khaldūn |
+| **Jāmi' Bayān al-'Ilm wa Faḍlih** — vol. 1 p. 775; vol. 2 p. 927 | Ibn 'Abd al-Barr |
+| **Ma'rifat as-Sunan wa-l-Āthār** — vol. 1 p. 217 | al-Bayhaqī |
+| **Masā'il al-Imām Aḥmad** — no. 1793 (narrated by Abū Dāwūd) | Abū Dāwūd |
+
+> 💡 **Where do these words come from?** The scholars' words in this lesson were read in the books above, at the volumes and pages given. To go further, study these sources with a teacher: draw close to the scholars and trusted teachers of your town, and put your questions to them. ﴿ So ask the people of the message if you do not know ﴾ [An-Nahl : 43]
 `;

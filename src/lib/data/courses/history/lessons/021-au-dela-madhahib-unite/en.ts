@@ -37,7 +37,7 @@ At Minā, during the pilgrimage, the caliph 'Uthmān led the prayer and prayed f
 >
 > — **[Al-Bukhari (1084)]**
 
-Ibn Ḥajar explains (*Fatḥ al-Bārī*): Ibn Mas'ūd considered the full prayer valid, otherwise he would have hoped for *"no share"* of these four rak'as; he only regretted that the better option was abandoned. He disapproved, and he stayed in the row.
+Ibn Ḥajar explains (*Fatḥ al-Bārī*, vol. 2 p. 564): Ibn Mas'ūd considered the full prayer valid, otherwise he would have hoped for *"no share"* of these four rak'as; he only regretted that the better option was abandoned. He disapproved, and he stayed in the row.
 
 ---
 
@@ -141,6 +141,8 @@ Ash-Shāfi'ī could have let Yūnus leave offended: he had his arguments, the ot
 |------|--------|
 | **Sahih Al-Bukhari** — no. 694, 1084 and 6064 | Imam Al-Bukhari |
 | **Sahih Muslim** — no. 2564 | Imam Muslim |
-| **Fatḥ al-Bārī** | Ibn Ḥajar al-'Asqalānī |
-| **Siyar A'lām an-Nubalā'** — vol. 6, 8, 10 and 11 | adh-Dhahabī |
+| **Fatḥ al-Bārī** (as-Salafiyya ed.) — vol. 2 p. 564 | Ibn Ḥajar al-'Asqalānī |
+| **Siyar A'lām an-Nubalā'** (ar-Risāla ed.) — vol. 6 p. 403; vol. 8 p. 57; vol. 10 p. 16 and 45; vol. 11 p. 195 | adh-Dhahabī |
+
+> 💡 **Where do these words come from?** The scholars' words in this lesson were read in the books above, at the volumes and pages given. To go further, study these sources with a teacher: draw close to the scholars and trusted teachers of your town, and put your questions to them. ﴿ So ask the people of the message if you do not know ﴾ [An-Nahl : 43]
 `;

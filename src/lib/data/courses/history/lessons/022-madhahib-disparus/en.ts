@@ -45,7 +45,7 @@ Adh-Dhahabī continues:
 | **Dāwūd** | Only a small number remained |
 | **Ibn Jarīr aṭ-Ṭabarī** | It lasted until after the year 400 |
 
-Ibn Khaldūn says the same (*al-Muqaddima*): **« ووقف التقليد في الأمصار عند هؤلاء الأربعة ودرس المقلدون لمن سواهم »** — *"In the great cities, following stopped at these four, and the followers of the others disappeared."*
+Ibn Khaldūn says the same (*al-Muqaddima*, vol. 1 p. 566): **« ووقف التقليد في الأمصار عند هؤلاء الأربعة ودرس المقلدون لمن سواهم »** — *"In the great cities, following stopped at these four, and the followers of the others disappeared."*
 
 ---
 
@@ -148,6 +148,8 @@ Al-Layth was, according to ash-Shāfi'ī, more learned in fiqh than Mālik. Yet 
 | Work | Author |
 |------|--------|
 | **Sahih Al-Bukhari** — no. 100 and 3461 | Imam Al-Bukhari |
-| **Siyar A'lām an-Nubalā'** — vol. 7, 8, 13, 14 and 18 | adh-Dhahabī |
-| **Al-Muqaddima** | Ibn Khaldūn |
+| **Siyar A'lām an-Nubalā'** (ar-Risāla ed.) — vol. 7 p. 107 and 238; vol. 8 p. 91-92 and 156; vol. 13 p. 97; vol. 14 p. 282; vol. 18 p. 193 and 200 | adh-Dhahabī |
+| **Al-Muqaddima** (Tārīkh Ibn Khaldūn, vol. 1) — p. 566-568 | Ibn Khaldūn |
+
+> 💡 **Where do these words come from?** The scholars' words in this lesson were read in the books above, at the volumes and pages given. To go further, study these sources with a teacher: draw close to the scholars and trusted teachers of your town, and put your questions to them. ﴿ So ask the people of the message if you do not know ﴾ [An-Nahl : 43]
 `;

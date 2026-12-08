@@ -45,7 +45,7 @@ Adh-Dhahabī poursuit :
 | **Dāwūd** | Il n'en resta qu'un petit nombre |
 | **Ibn Jarīr aṭ-Ṭabarī** | Elle dura jusqu'après l'an 400 |
 
-Ibn Khaldūn dit la même chose (*al-Muqaddima*) : **« ووقف التقليد في الأمصار عند هؤلاء الأربعة ودرس المقلدون لمن سواهم »** — *« Dans les grandes villes, on s'arrêta à ces quatre, et ceux qui suivaient les autres disparurent. »*
+Ibn Khaldūn dit la même chose (*al-Muqaddima*, t. 1 p. 566) : **« ووقف التقليد في الأمصار عند هؤلاء الأربعة ودرس المقلدون لمن سواهم »** — *« Dans les grandes villes, on s'arrêta à ces quatre, et ceux qui suivaient les autres disparurent. »*
 
 ---
 
@@ -148,6 +148,8 @@ Al-Layth était, selon ash-Shāfi'ī, plus savant en fiqh que Mālik. Pourtant s
 | Ouvrage | Auteur |
 |---------|--------|
 | **Sahih Al-Bukhari** — n° 100 et 3461 | Imam Al-Bukhari |
-| **Siyar A'lām an-Nubalā'** — t. 7, 8, 13, 14 et 18 | adh-Dhahabī |
-| **Al-Muqaddima** | Ibn Khaldūn |
+| **Siyar A'lām an-Nubalā'** (éd. ar-Risāla) — t. 7 p. 107 et 238 ; t. 8 p. 91-92 et 156 ; t. 13 p. 97 ; t. 14 p. 282 ; t. 18 p. 193 et 200 | adh-Dhahabī |
+| **Al-Muqaddima** (Tārīkh Ibn Khaldūn, t. 1) — p. 566-568 | Ibn Khaldūn |
+
+> 💡 **D'où viennent ces paroles ?** Les paroles de savants de cette leçon ont été lues dans les ouvrages ci-dessus, aux tomes et pages indiqués. Pour aller plus loin, étudie ces sources auprès d'un maître : rapproche-toi des savants et des enseignants de confiance de ta ville, et pose-leur tes questions. ﴿ Demandez donc aux gens du rappel si vous ne savez pas ﴾ [An-Nahl : 43]
 `;

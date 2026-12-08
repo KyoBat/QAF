@@ -38,7 +38,7 @@ Sālim ibn Abī Ḥafṣa asked Muḥammad al-Bāqir and his son Ja'far about Ab
 
 Then Ja'far added: **« يا سالم، أيسب الرجل جده؟ أبو بكر جدي، لا نالتني شفاعة محمد ﷺ يوم القيامة إن لم أكن أتولاهما، وأبرأ من عدوهما »** — *"O Sālim, does a man insult his own forefather? Abū Bakr is my forefather. May the intercession of Muḥammad ﷺ not reach me on the Day of Resurrection if I do not love them and disown their enemies!"*
 
-Adh-Dhahabī grades this chain authentic, and notes that two of its narrators, Sālim and Ibn Fuḍayl, were themselves Shi'is (*Tārīkh al-Islām*).
+Adh-Dhahabī grades this chain authentic, and notes that two of its narrators, Sālim and Ibn Fuḍayl, were themselves Shi'is (*Tārīkh al-Islām*, vol. 9 p. 91).
 
 ---
 
@@ -201,7 +201,9 @@ Jābir, the blind Companion, places his hand on the chest of young Muḥammad al
 |------|--------|
 | **Sahih Al-Bukhari** — no. 60, 3370, 3673, 3712 and 4216 | Imam Al-Bukhari |
 | **Sahih Muslim** — no. 276, 1218, 1406, 1407 and 2408 | Imam Muslim |
-| **Siyar A'lām an-Nubalā'** — vol. 6 p. 255-269 and vol. 8 p. 92 | adh-Dhahabī |
-| **Tārīkh al-Islām** | adh-Dhahabī |
-| **Sharḥ Ṣaḥīḥ Muslim** — vol. 3 p. 129 and 164, vol. 9 p. 181 | an-Nawawī |
+| **Siyar A'lām an-Nubalā'** (ar-Risāla ed.) — vol. 6 p. 255-269; vol. 8 p. 92 | adh-Dhahabī |
+| **Tārīkh al-Islām** (Tadmurī ed.) — vol. 9 p. 91 | adh-Dhahabī |
+| **Sharḥ Ṣaḥīḥ Muslim** — vol. 3 p. 129 and 164; vol. 9 p. 181 | an-Nawawī |
+
+> 💡 **Where do these words come from?** The scholars' words in this lesson were read in the books above, at the volumes and pages given. To go further, study these sources with a teacher: draw close to the scholars and trusted teachers of your town, and put your questions to them. ﴿ So ask the people of the message if you do not know ﴾ [An-Nahl : 43]
 `;

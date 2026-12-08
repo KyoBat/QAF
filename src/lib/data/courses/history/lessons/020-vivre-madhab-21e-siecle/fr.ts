@@ -72,7 +72,7 @@ Internet met mille réponses à portée de main. Le critère, lui, a été posé
 >
 > *« Cette science est religion : regardez donc de qui vous prenez votre religion. »*
 >
-> — Muslim, introduction de son *Sahih*
+> — Muslim, introduction de son *Sahih*, chapitre 5
 
 Et le Prophète ﷺ a annoncé le danger :
 
@@ -153,7 +153,9 @@ Les Compagnons ont posé une question sur un jour qu'ils ne verraient peut-être
 | Ouvrage | Auteur |
 |---------|--------|
 | **Sahih Al-Bukhari** — n° 100, 400 et 1117 | Imam Al-Bukhari |
-| **Sahih Muslim** — n° 2673 et 2937, et son introduction | Imam Muslim |
-| **Résolution n° 26 (4/1)** — 4ᵉ session, Djeddah, 1988 | Académie internationale du fiqh islamique |
-| **Résolution n° 237 (24/8)** — 24ᵉ session, Dubaï, 2019 | Académie internationale du fiqh islamique |
+| **Sahih Muslim** — n° 2673 et 2937, et son introduction (chapitre 5) | Imam Muslim |
+| **Résolution n° 26 (4/1)** — 4ᵉ session, Djeddah, 1988 (iifa-aifi.org) | Académie internationale du fiqh islamique |
+| **Résolution n° 237 (24/8)** — 24ᵉ session, Dubaï, 2019 (iifa-aifi.org) | Académie internationale du fiqh islamique |
+
+> 💡 **D'où viennent ces paroles ?** La parole d'Ibn Sīrīn a été lue dans l'introduction du Ṣaḥīḥ de Muslim, et les résolutions sur le site de l'Académie (iifa-aifi.org). Pour aller plus loin, étudie ces sources auprès d'un maître : rapproche-toi des savants et des enseignants de confiance de ta ville, et pose-leur tes questions. ﴿ Demandez donc aux gens du rappel si vous ne savez pas ﴾ [An-Nahl : 43]
 `;

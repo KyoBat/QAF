@@ -72,7 +72,7 @@ The internet puts a thousand answers at your fingertips. The criterion was set m
 >
 > *"This knowledge is religion: so look at whom you take your religion from."*
 >
-> — Muslim, introduction to his *Sahih*
+> — Muslim, introduction to his *Sahih*, chapter 5
 
 And the Prophet ﷺ warned of the danger:
 
@@ -153,7 +153,9 @@ The Companions asked about a day they might never see. Our century asks its own 
 | Work | Author |
 |------|--------|
 | **Sahih Al-Bukhari** — no. 100, 400 and 1117 | Imam Al-Bukhari |
-| **Sahih Muslim** — no. 2673 and 2937, and its introduction | Imam Muslim |
-| **Resolution no. 26 (4/1)** — 4th session, Jeddah, 1988 | International Islamic Fiqh Academy |
-| **Resolution no. 237 (24/8)** — 24th session, Dubai, 2019 | International Islamic Fiqh Academy |
+| **Sahih Muslim** — no. 2673 and 2937, and its introduction (chapter 5) | Imam Muslim |
+| **Resolution no. 26 (4/1)** — 4th session, Jeddah, 1988 (iifa-aifi.org) | International Islamic Fiqh Academy |
+| **Resolution no. 237 (24/8)** — 24th session, Dubai, 2019 (iifa-aifi.org) | International Islamic Fiqh Academy |
+
+> 💡 **Where do these words come from?** Ibn Sīrīn's words were read in the introduction to Ṣaḥīḥ Muslim, and the resolutions on the Academy's website (iifa-aifi.org). To go further, study these sources with a teacher: draw close to the scholars and trusted teachers of your town, and put your questions to them. ﴿ So ask the people of the message if you do not know ﴾ [An-Nahl : 43]
 `;

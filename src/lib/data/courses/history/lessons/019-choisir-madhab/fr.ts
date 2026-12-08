@@ -37,7 +37,7 @@ Une école (madhab), ce sont les réponses d'un imam et de ses disciples, et la 
 
 ## 🗺️ Comment les Musulmans ont Choisi
 
-Au VIIIᵉ siècle de l'hégire, l'historien Ibn Khaldūn décrit la carte des écoles de son temps (*al-Muqaddima*) :
+Au VIIIᵉ siècle de l'hégire, l'historien Ibn Khaldūn décrit la carte des écoles de son temps (*al-Muqaddima*, t. 1 p. 566-568) :
 
 | École | Où elle était suivie, selon Ibn Khaldūn |
 |-------|------------------------------------------|
@@ -52,7 +52,7 @@ Pourquoi le Maghreb est-il mālikite ? Ibn Khaldūn répond :
 >
 > *« Parce que leurs voyages allaient le plus souvent au Ḥijāz, terme de leur route ; et Médine était alors la maison du savoir. »*
 >
-> — Ibn Khaldūn, *al-Muqaddima*
+> — Ibn Khaldūn, *al-Muqaddima*, t. 1 p. 568
 
 Peu avant lui, adh-Dhahabī faisait le même constat, non sans regret : après la génération d'Ibn Jarīr aṭ-Ṭabarī, les juristes ont suivi une école *« sans chercher qui était le plus savant, mais selon le hasard, l'envie, la vénération, l'habitude et le pays »*. Il ajoute :
 
@@ -86,9 +86,9 @@ Les imams eux-mêmes ont demandé qu'on ne fasse pas passer leur parole avant la
 
 | Imam | Parole | Source |
 |------|--------|--------|
-| **Mālik** | **« إنما أنا بشر أخطئ وأصيب، فانظروا في رأيي، فكلما وافق الكتاب والسنة فخذوا به، وكلما لم يوافق الكتاب والسنة فاتركوه »** — *« Je ne suis qu'un homme : je me trompe et j'ai raison. Examinez mon avis : tout ce qui s'accorde avec le Livre et la Sunna, prenez-le ; tout ce qui ne s'y accorde pas, laissez-le. »* | Ibn 'Abd al-Barr, *Jāmi' Bayān al-'Ilm*, d'après Ma'n ibn 'Īsā |
-| **Ash-Shāfi'ī** | **« إذا وجدتم في كتابي خلاف سنة رسول الله ﷺ فقولوا بسنة رسول الله ﷺ ودعوا ما قلت »** — *« Si vous trouvez dans mon livre quelque chose de contraire à la Sunna du Messager d'Allah ﷺ, dites ce que dit la Sunna, et laissez ce que j'ai dit. »* | al-Bayhaqī, *Ma'rifat as-Sunan wa-l-Āthār*, d'après ar-Rabī' ibn Sulaymān |
-| **Aḥmad** | Abū Dāwūd lui demanda si al-Awzā'ī suivait mieux la Sunna que Mālik. Il répondit : **« لا تقلد دينك أحدا من هؤلاء، ما جاء عن النبي ﷺ وأصحابه فخذ به »** — *« Ne suis aveuglément aucun d'eux dans ta religion. Ce qui vient du Prophète ﷺ et de ses Compagnons, prends-le. »* | Abū Dāwūd, *Masā'il al-Imām Aḥmad* |
+| **Mālik** | **« إنما أنا بشر أخطئ وأصيب، فانظروا في رأيي، فكلما وافق الكتاب والسنة فخذوا به، وكلما لم يوافق الكتاب والسنة فاتركوه »** — *« Je ne suis qu'un homme : je me trompe et j'ai raison. Examinez mon avis : tout ce qui s'accorde avec le Livre et la Sunna, prenez-le ; tout ce qui ne s'y accorde pas, laissez-le. »* | Ibn 'Abd al-Barr, *Jāmi' Bayān al-'Ilm*, t. 1 p. 775, d'après Ma'n ibn 'Īsā |
+| **Ash-Shāfi'ī** | **« إذا وجدتم في كتابي خلاف سنة رسول الله ﷺ فقولوا بسنة رسول الله ﷺ ودعوا ما قلت »** — *« Si vous trouvez dans mon livre quelque chose de contraire à la Sunna du Messager d'Allah ﷺ, dites ce que dit la Sunna, et laissez ce que j'ai dit. »* | al-Bayhaqī, *Ma'rifat as-Sunan wa-l-Āthār*, t. 1 p. 217, d'après ar-Rabī' ibn Sulaymān |
+| **Aḥmad** | Abū Dāwūd lui demanda si al-Awzā'ī suivait mieux la Sunna que Mālik. Il répondit : **« لا تقلد دينك أحدا من هؤلاء، ما جاء عن النبي ﷺ وأصحابه فخذ به »** — *« Ne suis aveuglément aucun d'eux dans ta religion. Ce qui vient du Prophète ﷺ et de ses Compagnons, prends-le. »* | Abū Dāwūd, *Masā'il al-Imām Aḥmad*, n° 1793 |
 
 > 💡 Ces paroles ne dispensent pas celui qui ne sait pas de demander aux savants. Elles rappellent qu'aucun imam n'est infaillible, et que son école mène vers le Livre et la Sunna.
 
@@ -96,7 +96,7 @@ Les imams eux-mêmes ont demandé qu'on ne fasse pas passer leur parole avant la
 
 ## 🚫 Prendre la Facilité de Chaque Savant ?
 
-Chercher, sur chaque question, l'école qui dit oui : la tentation est ancienne. Ibn 'Abd al-Barr rapporte (*Jāmi' Bayān al-'Ilm*, n° 1767) ce que Sulaymān at-Taymī dit un jour à Khālid ibn al-Ḥārith :
+Chercher, sur chaque question, l'école qui dit oui : la tentation est ancienne. Ibn 'Abd al-Barr rapporte (*Jāmi' Bayān al-'Ilm*, n° 1767, t. 2 p. 927) ce que Sulaymān at-Taymī dit un jour à Khālid ibn al-Ḥārith :
 
 > **« إن أخذت برخصة كل عالم اجتمع فيك الشر كله »**
 >
@@ -180,9 +180,11 @@ Mālik avait entre les mains le livre le plus respecté de Médine, et un calife
 |---------|--------|
 | **Sahih Al-Bukhari** — n° 52, 71, 946 et 7352 | Imam Al-Bukhari |
 | **Sahih Muslim** — n° 1716 | Imam Muslim |
-| **Siyar A'lām an-Nubalā'** — t. 8 p. 91-92 et 98 | adh-Dhahabī |
-| **Al-Muqaddima** | Ibn Khaldūn |
-| **Jāmi' Bayān al-'Ilm wa Faḍlih** | Ibn 'Abd al-Barr |
-| **Ma'rifat as-Sunan wa-l-Āthār** | al-Bayhaqī |
-| **Masā'il al-Imām Aḥmad** | Abū Dāwūd |
+| **Siyar A'lām an-Nubalā'** (éd. ar-Risāla) — t. 8 p. 91-92 et 98 | adh-Dhahabī |
+| **Al-Muqaddima** (Tārīkh Ibn Khaldūn, t. 1) — p. 566-568 | Ibn Khaldūn |
+| **Jāmi' Bayān al-'Ilm wa Faḍlih** — t. 1 p. 775 ; t. 2 p. 927 | Ibn 'Abd al-Barr |
+| **Ma'rifat as-Sunan wa-l-Āthār** — t. 1 p. 217 | al-Bayhaqī |
+| **Masā'il al-Imām Aḥmad** — n° 1793 (riwāyat Abī Dāwūd) | Abū Dāwūd |
+
+> 💡 **D'où viennent ces paroles ?** Les paroles de savants de cette leçon ont été lues dans les ouvrages ci-dessus, aux tomes et pages indiqués. Pour aller plus loin, étudie ces sources auprès d'un maître : rapproche-toi des savants et des enseignants de confiance de ta ville, et pose-leur tes questions. ﴿ Demandez donc aux gens du rappel si vous ne savez pas ﴾ [An-Nahl : 43]
 `;
