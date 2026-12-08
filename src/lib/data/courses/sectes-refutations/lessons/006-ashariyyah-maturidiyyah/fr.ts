@@ -1,395 +1,157 @@
-export const contentFr = `# 🏛️ Les Asha'irah et Maturidiyyah — Entre Kalam et Sunnah
+/**
+ * Courants et réfutations - Leçon 006 : Ash'ariyya et Māturīdiyya
+ * Contenu en Français — version vérifiée (Coran ; al-Bukhārī, Muslim ; al-Ash'arī, al-Ibāna ; adh-Dhahabī, Siyar A'lām an-Nubalā' ; ash-Shahrastānī, al-Milal wa-n-Niḥal ; Ibn Quṭlūbughā, Tāj at-Tarājim)
+ */
 
-> **« Affirme pour Allah ce qu'Il a affirmé pour Lui-même, et nie ce qu'Il a nié de Lui-même, sans déformation, ni négation, ni demander "comment", ni ressemblance. »**
-> — **La règle des Salaf** dans les Attributs
+export const contentFr = `# 🎓 Les Asha'irah et Maturidiyyah — Étude et Critique
 
----
-
-## 📖 Introduction
-
-Les **Asha'irah** et les **Maturidiyyah** sont aujourd'hui les deux plus grandes écoles théologiques du monde musulman. Des millions de musulmans suivent leur croyance, souvent sans le savoir.
-
-Historiquement, ces écoles sont nées pour **défendre l'Islam contre les Mu'tazilah**, mais elles ont fini par adopter une partie de leur méthodologie. Elles représentent une **voie médiane** entre les Salaf et les Mu'tazilah — plus proche de la Sunnah que ces derniers, mais pas sur la voie complète des Salaf.
-
-<!-- TIMELINE:ashariyyah-maturidiyyah -->
+> Basra. Pendant des années, un homme d'une intelligence rare a été l'un des meilleurs défenseurs des Mu'tazila, l'élève du maître de leur école. Un jour, il monte devant les gens : il vient annoncer qu'il s'en repent. Il s'appelle Abū al-Ḥasan al-Ash'arī, descendant du Compagnon Abū Mūsā.
 
 ---
 
-## 📜 Partie 1 : Les Asha'irah — Histoire et Évolution
-
-### Le Fondateur : Abu al-Hasan al-Ash'ari
-
-| Période | Dates | Croyance |
-|---------|-------|----------|
-| **Phase 1** | 260-300 H | Mu'tazilite (40 ans) |
-| **Phase 2** | 300-320 H | École d'Ibn Kullab (transitoire) |
-| **Phase 3** | 320-324 H | Retour à la voie des Salaf |
-
-### Le Repentir d'Al-Ash'ari
+## 🕌 Le Retour d'al-Ash'arī
 
 <div class="scene-box">
 
-**📜 SCÈNE : La Conversion — Basra, ~300 H**
+**🕌 DEVANT LES GENS**
 
-*Abu al-Hasan al-Ash'ari, mu'tazilite depuis 40 ans, s'isole chez lui pendant le Ramadan. Puis il sort à la mosquée principale.*
+*Adh-Dhahabī raconte : né en 260, ou en 270, al-Ash'arī étudia notamment auprès d'Abū 'Alī al-Jubbā'ī, maître des Mu'tazila. « Il était d'une intelligence et d'une compréhension étonnantes. Quand il eut excellé dans la connaissance de la doctrine mu'tazilite, il la prit en aversion et la désavoua ; il monta devant les gens et s'en repentit à Allah ; puis il se mit à réfuter les Mu'tazila et à dévoiler leurs failles. »*
 
-*Il monte sur le minbar le vendredi...*
+*Le juriste Abū Bakr aṣ-Ṣayrafī disait : « Les Mu'tazila avaient relevé la tête, jusqu'à ce que paraisse al-Ash'arī, qui les fit rentrer dans leurs trous. »*
 
-**Al-Ash'ari** : « Ô gens ! Je me suis absenté de vous cette période parce que j'ai examiné les preuves, et elles se sont équivalues à mes yeux. J'ai demandé guidance à Allah et Il m'a guidé. »
-
-*Il retire un vêtement qu'il portait et le jette.*
-
-**Al-Ash'ari** : « Je me dépouille de tout ce que je croyais, **comme je me dépouille de ce vêtement** ! J'ai consigné ma nouvelle croyance dans mes livres. »
-
-*Il distribue ses nouveaux ouvrages, dont « Al-Ibanah 'an Usul ad-Diyanah ».*
+*— Adh-Dhahabī, Siyar A'lām an-Nubalā', t. 15 p. 85-86*
 
 </div>
 
-### Les Ouvrages d'Al-Ash'ari
-
-| Phase | Livre | Contenu |
-|-------|-------|---------|
-| **Transitoire** | Al-Luma' | Encore du Kalam |
-| **Finale** | **Al-Ibanah** | Retour à la voie d'Ahmad ibn Hanbal |
-| **Finale** | Maqalat al-Islamiyyin | Présentation des sectes |
-
-<div class="quote-box">
-
-**Al-Ash'ari dans Al-Ibanah :**
-
-**« Notre croyance et notre religion : s'accrocher au Livre de notre Seigneur عز وجل, à la Sunnah de notre Prophète ﷺ, et à ce qui a été rapporté des Compagnons, des Tabi'in, et des Imams du Hadith. Nous nous y accrochons, et nous disons ce que disait **Abu 'Abdullah Ahmad ibn Muhammad ibn Hanbal**. »**
-
-</div>
-
-### L'Évolution de l'École Après Lui
-
-Le problème : les disciples n'ont **pas suivi** la phase finale d'al-Ash'ari, mais ont développé l'école sur sa phase transitoire.
-
-| Période | Savant | Évolution |
-|---------|--------|-----------|
-| **1** | Al-Ash'ari (m. 324 H) | Retour à la voie des Salaf (Al-Ibanah) |
-| **2** | Al-Baqillani (m. 403 H) | Expansion de la théologie spéculative |
-| **3** | Al-Juwayni (m. 478 H) | Imam al-Haramayn — plus de philosophie |
-| **4** | Al-Ghazali (m. 505 H) | Introduction massive du soufisme |
-| **5** | Ar-Razi (m. 606 H) | Domination de la philosophie grecque |
+Il mourut à Bagdad en 324. Adh-Dhahabī ajoute : *« Des Ḥanbalites et des savants l'ont critiqué. Et de chacun on prend et on laisse, sauf de celui qu'Allah a préservé. »* (t. 15 p. 86)
 
 ---
 
-## ⚡ Partie 2 : Les Croyances Ash'arites
+## 📜 Ce Qu'il Écrit dans al-Ibāna
 
-### 1. Les Sept Attributs Seulement
+Dans *al-Ibāna*, al-Ash'arī expose sa croyance :
 
-Les Asha'irah n'affirment que **7 attributs** qu'ils appellent « attributs des sens » :
+> *« Notre parole et notre religion consistent à nous attacher au Livre de notre Seigneur, à la Sunna de notre Prophète ﷺ, et à ce qui est rapporté des Compagnons, des Successeurs et des imams du hadith. Nous nous y tenons fermement. Et nous disons ce que disait Abū 'Abd Allāh Aḥmad ibn Ḥanbal, et nous nous opposons à ce qui contredit sa parole. »*
+> — Al-Ash'arī, *al-Ibāna 'an Uṣūl ad-Diyāna*, p. 201
 
-| Les 7 Affirmés | Les Attributs Niés ou Interprétés |
-|----------------|-----------------------------------|
-| 1. La Vie (الحياة) | La Main (اليد) → « puissance » |
-| 2. La Science (العلم) | Le Visage (الوجه) → « essence » |
-| 3. La Puissance (القدرة) | L'Œil (العين) → « vision » |
-| 4. La Volonté (الإرادة) | L'Établissement (الاستواء) → « domination » |
-| 5. L'Ouïe (السمع) | La Descente (النزول) → « ordre qui descend » |
-| 6. La Vue (البصر) | Le Rire, la Joie → « métaphores » |
-| 7. La Parole (الكلام) | La Colère → « volonté de punir » |
+Il affirme les attributs tels que le Coran les mentionne :
 
-### L'Incohérence Logique
+> *« Et qu'Il a deux mains, sans comment, comme Il a dit : « ce que J'ai créé de Mes mains », et comme Il a dit : « Ses deux mains sont largement ouvertes ». »*
+> — Al-Ash'arī, *al-Ibāna*, p. 214
+
+Et il réfute ceux qui expliquent l'établissement sur le Trône (*istiwā'*) par la domination (*istīlā'*) : si l'istiwā' signifiait la domination, Allah domine toutes choses ; il n'y aurait alors aucune différence entre le Trône et la terre, et l'on pourrait dire qu'Il est « établi » sur tout ce qui existe, ce qu'aucun musulman ne dit. **L'istiwā' est donc propre au Trône** (*al-Ibāna*, p. 410-413).
+
+---
+
+## 🌙 Al-Māturīdī
+
+Abū Manṣūr al-Māturīdī, savant hanafite surnommé « l'imam de la guidance », écrivit le *Kitāb at-Tawḥīd*, une réfutation des Mu'tazila (*Bayān Wahm al-Mu'tazila*) et les *Ta'wīlāt al-Qur'ān* (Ibn Quṭlūbughā, *Tāj at-Tarājim*, p. 249). Comme al-Ash'arī, il a combattu les Mu'tazila avec les armes du raisonnement théologique, le *kalām*.
+
+---
+
+## 🔀 Ce Qui a Changé Ensuite
+
+Ash-Shahrastānī, lui-même ash'arite, décrit la doctrine d'al-Ash'arī : il affirmait les deux mains et le visage comme des attributs rapportés par la révélation, *« qu'il faut reconnaître tels qu'ils sont venus »*, penchant vers la voie des Salaf qui ne les interprétaient pas, **« et il a aussi un avis autorisant l'interprétation »** (*al-Milal wa-n-Niḥal*, t. 1 p. 101). Sur la foi, il la définissait comme *« l'adhésion du cœur, la parole de la langue et les actes des membres en étant les branches »* (même page), ce qui diffère de la définition des Salaf vue dans la leçon 3.
+
+Après lui, beaucoup de théologiens de l'école ont choisi l'interprétation. Abū al-Ma'ālī al-Juwaynī, l'un des maîtres de l'école, le résume : *« Les voies des savants ont divergé au sujet des textes apparents du Livre et de la Sunna : certains ont choisi de les interpréter, et l'ont appliqué au Coran et aux hadiths authentiques ; les imams des Salaf, eux, se sont abstenus de les interpréter. »* (cité par adh-Dhahabī, *Siyar*, t. 18 p. 473)
+
+---
+
+## 💭 Deux Regrets
 
 <div class="scene-box">
 
-**📜 SCÈNE : Le Débat sur les Attributs**
+**💭 AL-JUWAYNĪ (m. 478)**
 
-**Sunni** : « Pourquoi affirmes-tu que Allah entend mais tu nies qu'Il ait une Main ? »
+*Le juriste Ghānim al-Mūshīlī l'entendit dire : « Si j'avais su au début de ma vie ce que je sais à sa fin, je ne me serais pas occupé de kalām. » Et dans son épître* an-Niẓāmiyya *il écrit : « Ce que nous choisissons comme opinion et tenons pour religion devant Allah, c'est de suivre les Salaf de la communauté. »*
 
-**Ash'ari** : « Parce que la Main implique la corporéité et la ressemblance ! »
-
-**Sunni** : « Et l'ouïe n'implique-t-elle pas la ressemblance ? Les humains aussi entendent ! »
-
-**Ash'ari** : « Non, car Allah entend d'une manière qui convient à Sa majesté. »
-
-**Sunni** : « Exactement ! Et c'est ce que nous disons pour TOUS les attributs : Allah a une Main qui convient à Sa majesté, sans ressemblance avec les créatures. Pourquoi cette règle vaut pour certains et pas pour d'autres ? »
-
-**Ash'ari** *(silencieux)* : « ... »
-
-</div>
-
-### 2. Le Coran : Parole Intérieure
-
-| Leur position | Réponse d'Ahl as-Sunnah |
-|---------------|-------------------------|
-| « Le Coran lu est créé » | Le Coran est la Parole d'Allah, lettres et sens |
-| « Seul le sens intérieur est éternel » | Allah parle vraiment avec des lettres et des mots |
-| « Les lettres/sons sont créés » | C'est proche de la position mu'tazilite |
-
-### 3. La Foi = Croyance du Cœur Seule
-
-| Ash'arisme | Ahl as-Sunnah |
-|------------|---------------|
-| Foi = tasdiq (croyance) | Foi = croyance + parole + actes |
-| Les actes ne font pas partie de la foi | Les actes sont des branches de la foi |
-| ⚠️ C'est du Murji'isme | ✅ La foi augmente et diminue |
-
----
-
-## 🌙 Partie 3 : Les Maturidiyyah
-
-### Le Fondateur : Abu Mansur al-Maturidi
-
-| Élément | Détail |
-|---------|--------|
-| **Nom** | Abu Mansur Muhammad ibn Muhammad al-Maturidi |
-| **Mort** | 333 H |
-| **Lieu** | Maturid, village près de Samarkand |
-| **Propagation** | Asie centrale, Inde, Turquie (Hanafites) |
-
-### Différences avec les Asha'irah
-
-| Question | Asha'irah | Maturidiyyah |
-|----------|-----------|--------------|
-| **Nombre d'attributs** | 7 | 8 (ajoutent at-Takwin/la création) |
-| **Les actes d'Allah** | Sans cause rationnelle | Motivés par la sagesse |
-| **Le bien et le mal** | Connus par la Révélation seule | Connaissables par la raison |
-| **La foi** | Croyance seule | Croyance + déclaration (mais pas les actes) |
-| **Premier devoir** | Réflexion (nazr) | Connaissance (ma'rifa) |
-
-### Leurs Erreurs Communes avec les Asha'irah
-
-Les deux écoles partagent :
-- ❌ L'interprétation allégorique (ta'wil) des Attributs
-- ❌ L'exclusion des actes de la définition de la foi
-- ❌ L'utilisation du Kalam comme méthode principale
-- ❌ La croyance que le Coran lu est « créé »
-
----
-
-## 📖 Partie 4 : Les Grands Savants de Ces Écoles
-
-### Savants Ash'arites Célèbres
-
-| Savant | Mort | Contribution |
-|--------|------|--------------|
-| **Al-Baqillani** | 403 H | Théologien, auteur d'al-Tamhid |
-| **Al-Juwayni** | 478 H | Imam al-Haramayn, maître d'al-Ghazali |
-| **Al-Ghazali** | 505 H | Ihya' 'Ulum ad-Din, critique des philosophes |
-| **Fakhr ad-Din ar-Razi** | 606 H | Grand exégète, théologien-philosophe |
-| **Ibn Hajar al-'Asqalani** | 852 H | Fath al-Bari (commentaire de Bukhari) |
-| **An-Nawawi** | 676 H | Sharh Sahih Muslim, Riyad as-Salihin |
-| **As-Suyuti** | 911 H | Encyclopédiste, des centaines d'ouvrages |
-
-### Le Regret des Grands
-
-<div class="scene-box">
-
-**📜 SCÈNE : Le Regret de Fakhr ad-Din ar-Razi — 606 H**
-
-*Ar-Razi, sur son lit de mort, dicte ses dernières paroles.*
-
-**Ar-Razi** *(agonisant)* : « J'ai parcouru les méthodes des philosophes et des mutakallimin, et je ne les ai pas vus guérir un malade ni étancher un assoiffé. Et j'ai trouvé que la voie la plus proche est celle du Coran... »
-
-*Il dit aussi :*
-
-**« نهاية إقدام العقول عقال »**
-
-**« L'aboutissement des esprits rationnels est l'entrave. »**
+*— Adh-Dhahabī, Siyar A'lām an-Nubalā', t. 18 p. 473*
 
 </div>
 
 <div class="scene-box">
 
-**📜 SCÈNE : Le Regret d'al-Juwayni — 478 H**
+**💭 FAKHR AD-DĪN AR-RĀZĪ (m. 606)**
 
-*Imam al-Haramayn al-Juwayni, peu avant sa mort.*
+*Adh-Dhahabī rapporte ce qu'il reconnut à la fin de sa vie : « J'ai examiné les méthodes du kalām et les voies de la philosophie : je ne les ai vues ni guérir un malade ni désaltérer un assoiffé. J'ai vu que la voie la plus proche est celle du Coran. Je lis, pour affirmer : « Le Tout Miséricordieux S'est établi sur le Trône », « vers Lui monte la bonne parole » ; et je lis, pour nier : « Il n'y a rien qui Lui ressemble ». Celui qui a fait la même expérience que moi saura ce que j'ai su. »*
 
-**Al-Juwayni** : « J'ai plongé dans l'océan du Kalam, délaissant ce que les gens de la Sunnah m'interdisaient. Maintenant, si mon Seigneur ne me couvre pas de Sa miséricorde, malheur à al-Juwayni ! Me voilà mourant sur la croyance de ma mère ! »
-
-*Ou selon une autre version :*
-
-**« Sur la croyance des vieilles femmes de Nishapur ! »**
-
-*(C'est-à-dire : la foi simple et pure, sans philosophie)*
+*— Adh-Dhahabī, Siyar A'lām an-Nubalā', t. 21 p. 501*
 
 </div>
 
----
-
-## ⚖️ Partie 5 : La Position Équilibrée
-
-### Ce Qu'on Leur Reconnaît
-
-| Mérite | Détail |
-|--------|--------|
-| **Réfutation des Mu'tazilah** | Ils ont combattu les pires hérésies |
-| **Défense de l'Islam** | Face aux philosophes et aux athées |
-| **Contributions immenses** | Hadith, Fiqh, Tafsir, Usul |
-| **Sincérité (pour beaucoup)** | Ils cherchaient la vérité |
-
-### Ce Qu'on Leur Reproche
-
-| Erreur | Détail |
-|--------|--------|
-| **Ta'wil des Attributs** | Contredit la méthode des Salaf |
-| **Incohérence** | Affirment certains, nient d'autres |
-| **Murji'isme** | La foi = croyance seule |
-| **Le Kalam** | Méthode étrangère à l'Islam |
-
-### La Règle d'Or
-
-<div class="quote-box">
-
-**Ibn Taymiyyah a dit :**
-
-**« Les Asha'irah sont parmi les meilleurs des gens du Kalam et les plus proches d'Ahl as-Sunnah. Ils ont réfuté les Mu'tazilah et les Jahmiyyah en beaucoup de choses, mais ils ont gardé des restes de leur méthode. »**
-
-</div>
-
-### Jugement Nuancé
-
-| École | Position | Jugement |
-|-------|----------|----------|
-| ❌ **Jahmiyyah** | Négation totale des Attributs | très loin |
-| ❌ **Mu'tazilah** | Négation + raison > texte | loin |
-| ⚠️ **Asha'irah / Maturidiyyah** | Affirmation partielle + ta'wil | proches mais erreur |
-| ✅ **Ahl as-Sunnah (Salaf)** | Affirmation complète sans ta'wil | la vérité |
+> 🎯 **Leçon :** ces deux grands esprits ont parcouru tout le kalām pour revenir, à la fin, à la méthode du Coran : affirmer ce qu'Allah affirme, nier ce qu'Il nie.
 
 ---
 
-## 🎯 Partie 6 : Cas Pratiques Contemporains
+## 📖 La Voie des Salaf dans les Attributs
 
-### Cas 1 : « Les Asha'irah sont des kouffar ! »
+Adh-Dhahabī dit avoir vu quatre ouvrages d'al-Ash'arī sur les fondements où il expose la doctrine des Salaf sur les attributs : *« On les fait passer tels qu'ils sont venus »*, puis : *« C'est ce que je dis, c'est ma religion, et on ne les interprète pas. »* (*Siyar*, t. 15 p. 86)
 
-**Situation** : Quelqu'un dit : « Les Asha'irah sont mécréants parce qu'ils interprètent les attributs ! »
+> **﴿ الرَّحْمَٰنُ عَلَى الْعَرْشِ اسْتَوَىٰ ﴾**
+> *« Le Tout Miséricordieux S'est établi “Istawâ” sur le Trône. »* [Ta-Ha : 5]
 
-| Réponse |
-|---------|
-| ❌ **Faux**. Les Asha'irah sont des **innovateurs** (mubtadi'a), pas des mécréants |
-| ✅ Beaucoup de leurs savants ont servi l'Islam de façon immense |
-| ✅ Ibn Hajar, an-Nawawi, al-Ghazali ont des œuvres indispensables |
-| ⚠️ On prend leur vérité et on rejette leur erreur |
-
----
-
-### Cas 2 : Les Livres de Hadith
-
-**Situation** : « Dois-je lire Fath al-Bari d'Ibn Hajar sachant qu'il est ash'ari ? »
-
-<div class="quote-box">
-
-**Réponse :**
-
-✅ **Oui, absolument.** Fath al-Bari est le meilleur commentaire de Sahih al-Bukhari.
-
-On fait attention aux passages sur les Attributs, mais on profite de l'immense science du hadith.
-
-**La règle** : « خذ ما صفا ودع ما كدر » — Prends ce qui est pur et laisse ce qui est trouble.
-
-</div>
-
----
-
-### Cas 3 : L'Istawa sur le Trône
-
-**Situation** : Un imam dit : « Istawa signifie "istawla" (a dominé). L'établissement réel implique l'anthropomorphisme ! »
-
-| Leur argument | Réponse |
-|---------------|---------|
-| « Istawa = istawla » | Aucun Salaf n'a dit cela |
-| « L'établissement réel = anthropomorphisme » | L'Imam Malik : « L'Istawa est connu, le comment est inconnu » |
-| « On doit interpréter » | L'interprétation est une innovation |
-
----
-
-### Cas 4 : La 'Aqidah Tahawiyyah
-
-**Situation** : « La 'Aqidah Tahawiyyah est-elle ash'arite ou salafie ? »
-
-| Réponse |
-|---------|
-| ✅ Elle est sur la voie d'Ahl as-Sunnah |
-| ⚠️ L'Imam at-Tahawi était hanafite, mais sa 'aqidah est celle des Salaf |
-| ✅ Elle affirme les Attributs sans ta'wil |
-| ✅ Elle est recommandée comme texte de base |
-
----
-
-### Cas 5 : L'Équité Envers les Savants
-
-**Situation** : Un étudiant dit : « Je ne lirai aucun livre d'un ash'ari ! »
+> **﴿ قَالَ يَا إِبْلِيسُ مَا مَنَعَكَ أَنْ تَسْجُدَ لِمَا خَلَقْتُ بِيَدَيَّ ﴾**
+> *« O Iblîs, qui t'a empêché de te prosterner devant ce que J'ai créé de Mes mains? »* [Sad : 75]
 
 <div class="scene-box">
 
-**📜 SCÈNE : Conseil du Cheikh**
+**👰 « ALLAH M'A MARIÉE DU HAUT DES SEPT CIEUX »**
 
-**Cheikh** : « Rejettes-tu Fath al-Bari ? »
+*Zaynab bint Jaḥsh, épouse du Prophète ﷺ, avait une fierté que les autres n'avaient pas :*
 
-**Étudiant** : « Ibn Hajar est ash'ari. »
-
-**Cheikh** : « Et Sharh Sahih Muslim ? »
-
-**Étudiant** : « An-Nawawi aussi est ash'ari. »
-
-**Cheikh** : « Tu vas rejeter les meilleurs commentaires de Bukhari et Muslim à cause de quelques passages sur les Attributs ? Sois équitable ! Prends leur science du hadith et sois vigilant sur la 'aqidah. C'est la voie des savants. »
+> **« فَكَانَتْ زَيْنَبُ تَفْخَرُ عَلَى أَزْوَاجِ النَّبِيِّ صلى الله عليه وسلم تَقُولُ زَوَّجَكُنَّ أَهَالِيكُنَّ، وَزَوَّجَنِي اللَّهُ تَعَالَى مِنْ فَوْقِ سَبْعِ سَمَوَاتٍ »**
+> *« Zaynab se montrait fière devant les épouses du Prophète ﷺ ; elle disait : « Ce sont vos familles qui vous ont mariées, et moi, c'est Allah qui m'a mariée du haut des sept cieux. » »*
+> — Al-Bukhari (7420)
 
 </div>
 
----
-
-## 💡 Pause et Réflexion
-
-### La Vraie Méthodologie des Salaf
-
-| Règle | Signification |
-|-------|---------------|
-| 1️⃣ **Affirmer** | Ce qu'Allah a affirmé pour Lui-même |
-| 2️⃣ **Nier** | Ce qu'Allah a nié de Lui-même |
-| 3️⃣ **Sans tahrif** | Ne pas changer le sens |
-| 4️⃣ **Sans ta'til** | Ne pas vider de sens |
-| 5️⃣ **Sans takyif** | Le "comment" est inconnu |
-| 6️⃣ **Sans tamthil** | ﴿لَيْسَ كَمِثْلِهِ شَيْءٌ﴾ |
-
-### Questions Personnelles
-
-- Connais-tu la différence entre la voie des Salaf et celle des Asha'irah ?
-- Es-tu équitable envers les savants qui ont erré sur certains points ?
-- Sais-tu distinguer l'erreur de la personne qui erre ?
+> **« يَنْزِلُ رَبُّنَا تَبَارَكَ وَتَعَالَى كُلَّ لَيْلَةٍ إِلَى السَّمَاءِ الدُّنْيَا حِينَ يَبْقَى ثُلُثُ اللَّيْلِ الآخِرُ يَقُولُ مَنْ يَدْعُونِي فَأَسْتَجِيبَ لَهُ »**
+> *« Notre Seigneur, béni et exalté soit-Il, descend chaque nuit vers le ciel le plus proche quand il reste le dernier tiers de la nuit, et dit : « Qui M'invoque, que Je l'exauce ? » »*
+> — Al-Bukhari (1145)
 
 ---
 
-## 📊 Résumé de la Leçon
+## ⚖️ La Justice Envers Eux
 
-| Concept | Définition |
-|---------|------------|
-| **Asha'irah** | École d'Abu al-Hasan al-Ash'ari (mais pas sa phase finale) |
-| **Maturidiyyah** | École d'Abu Mansur al-Maturidi (Hanafites) |
-| **Leur erreur principale** | Ta'wil des Attributs + Murji'isme |
-| **Leur mérite** | Réfutation des Mu'tazilah et des philosophes |
-| **Position juste** | Proches de la Sunnah mais pas sur la voie complète |
+<div class="scene-box">
 
----
+**⚖️ LES DERNIERS MOTS D'AL-ASH'ARĪ**
 
-## 🎯 Conclusion
+*Zāhir ibn Aḥmad as-Sarakhsī raconte : quand la mort d'al-Ash'arī approcha, dans ma maison à Bagdad, il m'appela et dit : « Sois témoin que je ne déclare mécréant personne parmi les gens de la qibla, car tous se tournent vers un seul Adoré ; tout cela n'est que divergence d'expressions. »*
 
-<div class="quote-box">
+*Adh-Dhahabī commente : « C'est ce que je tiens pour religion. Et notre maître Ibn Taymiyya, à la fin de sa vie, disait : je ne déclare mécréant personne de la communauté. »*
 
-**L'Imam al-Ash'ari dans Al-Ibanah :**
-
-**« Nous disons ce que disait Abu 'Abdullah Ahmad ibn Muhammad ibn Hanbal — qu'Allah illumine son visage, élève son rang, et augmente sa récompense. »**
-
-*C'est la dernière position d'al-Ash'ari lui-même !*
+*— Adh-Dhahabī, Siyar A'lām an-Nubalā', t. 15 p. 88*
 
 </div>
 
-### Les Leçons Éternelles
-
-- ✅ **Les Asha'irah/Maturidiyyah ne sont pas des kouffar** — ce sont des musulmans innovateurs
-- ✅ **Leur science est bénéfique** — dans le hadith, le fiqh, le tafsir
-- ✅ **Leur erreur est dans les Attributs** — et le ta'wil est une innovation
-- ✅ **Al-Ash'ari lui-même** est revenu à la voie des Salaf
-- ✅ **L'équité** est obligatoire envers tous
+| On reconnaît | On signale |
+|:--|:--|
+| Al-Ash'arī a quitté les Mu'tazila et les a réfutés (*Siyar* t. 15 p. 86) | L'interprétation des attributs choisie par beaucoup après lui (*Siyar* t. 18 p. 473) |
+| Dans al-Ibāna il affirme l'istiwā' et les mains « sans comment » (p. 214, 410-413) | La foi définie comme l'adhésion du cœur, les actes n'en étant que les branches (*al-Milal* t. 1 p. 101) |
+| Leurs grands maîtres ont reconnu la supériorité de la voie du Coran (*Siyar* t. 18 p. 473, t. 21 p. 501) | De chacun on prend et on laisse (*Siyar* t. 15 p. 86) |
 
 ---
 
-**Prochaine leçon : Le Chiisme — Origines, Branches et Croyances.**
+## 🤲 Invocation
 
-Et Allah est le Garant du succès et le Guide vers le droit chemin.
+> **« اللَّهُمَّ إِنِّي أَسْأَلُكَ الْهُدَى وَالتُّقَى وَالْعَفَافَ وَالْغِنَى »**
+> *« Ô Allah, je Te demande la guidance, la piété, la chasteté et la suffisance. »*
+> — Muslim (2721)
 
 ---
 
-*Ô Seigneur, augmente ma science*`;
+## 🗺️ Carte Mentale : Résumé de la Leçon
+
+| 🎯 Point | 📋 Ce qu'il faut retenir | 📝 Preuve |
+|:---|:---|:---|
+| **🕌 LE RETOUR** | Al-Ash'arī quitte les Mu'tazila et les réfute | Siyar t. 15 p. 85-86 |
+| **📜 AL-IBĀNA** | Le Livre, la Sunna, et la voie d'Aḥmad | al-Ibāna p. 201, 214, 410-413 |
+| **🌙 AL-MĀTURĪDĪ** | Hanafite, auteur du Kitāb at-Tawḥīd | Tāj at-Tarājim p. 249 |
+| **🔀 L'ÉVOLUTION** | L'interprétation choisie par beaucoup après lui | al-Milal t. 1 p. 101, Siyar t. 18 p. 473 |
+| **💭 LES REGRETS** | Al-Juwaynī et ar-Rāzī reviennent à la voie du Coran | Siyar t. 18 p. 473, t. 21 p. 501 |
+| **📖 LES SALAF** | Affirmer sans comment ni interprétation | Ta-Ha 5, Sad 75, Al-Bukhari 7420, 1145 |
+| **⚖️ LA JUSTICE** | Ne déclarer mécréant aucun des gens de la qibla | Siyar t. 15 p. 88 |
+
+> 💡 **D'où viennent ces paroles ?** Les biographies et les paroles d'al-Ash'arī, d'al-Juwaynī, d'ar-Rāzī, d'adh-Dhahabī et d'Ibn Taymiyya ont été lues dans *Siyar A'lām an-Nubalā'* d'adh-Dhahabī (éd. ar-Risāla, Beyrouth), t. 15 p. 85-88, t. 18 p. 473, t. 21 p. 501 ; le texte d'al-Ash'arī dans *al-Ibāna 'an Uṣūl ad-Diyāna* (éd. al-'Uṣaymī), p. 201, 214 et 410-413 ; la description d'ash-Shahrastānī dans *al-Milal wa-n-Niḥal* (texte de la bibliothèque Shamela, n° 11812), t. 1 p. 101 ; la notice d'al-Māturīdī dans *Tāj at-Tarājim* d'Ibn Quṭlūbughā (éd. Muḥammad Khayr Ramaḍān Yūsuf), p. 249. Pour aller plus loin, étudie ces sources auprès d'un maître : rapproche-toi des savants et des enseignants de confiance de ta ville, et pose-leur tes questions. ﴿ Demandez donc aux gens du rappel si vous ne savez pas ﴾ [An-Nahl : 43]
+`;
