@@ -262,7 +262,7 @@ Il priait la nuit jusqu'à ce que ses pieds se fendillent. 'Ā'isha lui demanda 
 
 ## 💭 Réflexion
 
-Gabriel est venu sous les traits d'un homme pour poser les questions que les Compagnons n'osaient pas poser, et le Prophète ﷺ y a répondu calmement, une à une. Ses enseignements sont cette pluie dont il parlait : la même pour tous, mais chaque terre en garde ce qu'elle peut. Quelle terre voulez-vous être ?
+Gabriel est venu sous les traits d'un homme pour poser les questions que les Compagnons, intimidés, n'osaient pas poser (Muslim 10), et le Prophète ﷺ y a répondu calmement, une à une. Ses enseignements sont cette pluie dont il parlait : la même pour tous, mais chaque terre en garde ce qu'elle peut. Quelle terre voulez-vous être ?
 
 ---
 
@@ -271,7 +271,7 @@ Gabriel est venu sous les traits d'un homme pour poser les questions que les Com
 | Ouvrage | Auteur |
 |---------|--------|
 | **Sahih Al-Bukhari** — n° 1, 24, 33, 38, 79, 631, 645, 1417, 1429, 1894, 1904, 2587, 2989, 3293, 4837, 5063, 5090, 5971, 6011, 6014, 6016, 6021, 6094, 6114, 6115, 6116, 6117, 6406 et 6407 | Imam Al-Bukhari |
-| **Sahih Muslim** — n° 8, 82, 223, 1151, 1163, 1401, 1631, 1907, 2282, 2564, 2586, 2588, 2589, 2607, 2609, 2624, 2692 et 2999 | Imam Muslim |
+| **Sahih Muslim** — n° 8, 10, 82, 223, 1151, 1163, 1401, 1631, 1907, 2282, 2564, 2586, 2588, 2589, 2607, 2609, 2624, 2692 et 2999 | Imam Muslim |
 | **Sunan Abi Dawud** — n° 4985 ; **Sunan an-Nasa'i** — n° 2220 ; **Jami' at-Tirmidhi** — n° 1987, 2344, 2969 et 3895 | Abu Dawud ; An-Nasa'i ; At-Tirmidhi |
 
 ---

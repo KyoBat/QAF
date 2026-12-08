@@ -1,494 +1,226 @@
 /**
  * Lesson 027 — The Character of the Prophet ﷺ
  * Module 4: The Final Years
+ * English version: authentic opening scene, numbered reports from the authentic collections
  */
 
 export const content = `# 🌟 The Character of the Prophet ﷺ: Portrait of an Exceptional Man
 
----
+> Sa'd ibn Hishām arrives in Medina with a plan: sell his land, buy weapons and horses, and fight on the frontiers until death. People of Medina dissuade him: in the Prophet's ﷺ lifetime, six men had wanted to do the same, and he had forbidden them: *"Do you not have in me an example?"* So Sa'd wants to know who this man was. He goes to 'Ā'isha: *"Mother of the Believers, tell me about the character of the Messenger of Allah ﷺ."* — *"Do you not read the Qur'an?"* — *"Yes."* — *"Well, the character of the Prophet of Allah ﷺ was the Qur'an."* *"I felt like getting up and never asking anyone anything again until I died"*, Sa'd relates. (Muslim 746)
 
-## 📜 Introduction: Why This Lesson?
+Everything is said in one sentence: what the Qur'an commands, he lived. Yet the Companions preserved a thousand details: his face, his gait, his smile, the way he treated a child or a servant. Because loving him begins with knowing him. Allah says of him:
 
-After following the life of the Prophet ﷺ from birth to death, it's time to explore **who he truly was** — not just what he did, but how he appeared, his character, and his relationships.
-
-> **﴾ And indeed, you are of a great moral character ﴿**
-> — **[Al-Qalam: 4]**
-
-The Companions preserved every detail about him with extraordinary precision — because loving him begins with knowing him.
-
----
-
-## 👤 Physical Description of the Prophet ﷺ
-
-### The Testimony of Ali ibn Abi Talib
-
-> 📜 **Scene**:
-> 
-> Ali was asked to describe the Prophet ﷺ. He said:
-> 
-> **"He was neither very tall nor short, but of medium height.**
-> 
-> **His hair was neither very curly nor completely straight, but wavy.**
-> 
-> **His face was not too fleshy nor too thin, but slightly round.**
-> 
-> **He was white with a reddish tinge, deep black eyes with long eyelashes.**
-> 
-> **He was broad-shouldered with strong joints, hairless except for a fine line of hair.**
-> 
-> **Between his shoulders was the Seal of Prophethood.**
-> 
-> **He walked with a firm gait, as if descending from a height.**
-> 
-> **I have never seen anyone like him before or after."**
-> 
-> — **Source: Sunan al-Tirmidhi (Al-Shama'il)**
-
-### The Testimony of Jabir ibn Samura
-
-> 📜 **Scene**:
-> 
-> Jabir said:
-> 
-> **"I saw the Messenger of Allah ﷺ on a bright moonlit night.**
-> 
-> **I kept looking at the moon and looking at the Messenger of Allah ﷺ.**
-> 
-> **To me, he was more beautiful than the moon!"**
-> 
-> — **Source: Sunan al-Tirmidhi**
-
-### Table: Complete Physical Description
-
-| Feature | Description |
-|---------|-------------|
-| **Height** | Medium, neither tall nor short |
-| **Complexion** | White with a reddish tinge, radiant |
-| **Face** | Like the full moon |
-| **Eyes** | Wide, deep black, with long eyelashes |
-| **Eyebrows** | Arched, with a slight gap between them |
-| **Nose** | Straight, slightly raised |
-| **Mouth** | Wide, beautiful teeth, with a slight gap between front teeth |
-| **Beard** | Thick, black with a few white hairs |
-| **Hair** | Between curly and straight, reaching his earlobes |
-| **Chest** | Broad, well-proportioned |
-| **Hands** | Soft as silk, with a beautiful fragrance |
-| **Walk** | Walked firmly, as if descending from a slope |
-| **Seal of Prophethood** | Between his shoulders |
-
-### The Beautiful Fragrance of the Prophet ﷺ
-
-> 📜 **Scene**:
-> 
-> Anas ibn Malik said:
-> 
-> **"I never touched any silk or brocade softer than the palm of the Messenger of Allah ﷺ.**
-> 
-> **And I never smelled any musk or perfume more fragrant than the scent of the Messenger of Allah ﷺ."**
-> 
-> — **Source: Sahih al-Bukhari**
+> **﴿ وَإِنَّكَ لَعَلَىٰ خُلُقٍ عَظِيمٍ ﴾**
+>
+> *"And indeed, you are of a great moral character."*
+>
+> — **[Al-Qalam : 4]**
 
 ---
 
-## 💎 Moral Qualities of the Prophet ﷺ
+## 👤 His Appearance
 
-### Truthfulness (Al-Sidq)
+Those who saw him describe him thus:
 
-Before prophethood, he was nicknamed **"The Truthful One" (Al-Sadiq)**.
+| Trait | What the Companions say | Source |
+|-------|-------------------------|--------|
+| **Height** | *"Neither very tall, nor short"* | Anas (al-Bukhārī 3548); al-Barā' (al-Bukhārī 3549) |
+| **Complexion** | *"Neither pale white, nor dark brown"* | Anas (al-Bukhārī 3548) |
+| **Hair** | *"Neither tightly curled, nor lank"*; it came down to his earlobes, or to his shoulders | Anas (al-Bukhārī 3548); al-Barā' (al-Bukhārī 3551) |
+| **Shoulders** | Broad, *"the distance between his shoulders was wide"* | al-Barā' (al-Bukhārī 3551) |
+| **Face** | *"The most handsome of people in face"*; *"like the moon"* | al-Barā' (al-Bukhārī 3549 and 3552) |
+| **White hairs** | *"Not twenty white hairs"* on his head and beard at his death | Anas (al-Bukhārī 3548) |
+| **Seal of prophethood** | Between his shoulders, *"like the button of a canopy"* | as-Sā'ib ibn Yazīd (al-Bukhārī 190) |
 
-> 📜 **Scene**:
-> 
-> When the Prophet ﷺ climbed Mount Safa and called the Quraysh, he asked them:
-> 
-> **"If I told you that an army was emerging from behind this mountain, would you believe me?"**
-> 
-> They said: **"Yes! We have never known you to lie!"**
-> 
-> — **Source: Sahih al-Bukhari**
+Al-Barā' once saw him dressed in a red garment: *"I have never seen anything more beautiful than him."* (al-Bukhārī 3551) And Anas, who served him:
 
-### Generosity (Al-Karam)
-
-> 📜 **Scene**:
-> 
-> Ibn Abbas said:
-> 
-> **"The Messenger of Allah ﷺ was the most generous of people.**
-> 
-> **He was most generous in Ramadan when he met Jibril.**
-> 
-> **He was more generous than the blowing wind!"**
-> 
-> — **Source: Sahih al-Bukhari**
-
-> 📜 **Scene**:
-> 
-> A man came asking the Prophet ﷺ. He gave him sheep filling a valley between two mountains!
-> 
-> The man returned to his people and said:
-> 
-> **"O my people, accept Islam! By Allah, Muhammad gives like one who has no fear of poverty!"**
-> 
-> — **Source: Sahih Muslim**
-
-### Courage (Al-Shaja'a)
-
-> 📜 **Scene**:
-> 
-> Ali — the lion of battles — said:
-> 
-> **"When battle grew fierce and eyes turned red, we would take refuge behind the Messenger of Allah ﷺ.**
-> 
-> **No one was ever closer to the enemy than him."**
-> 
-> — **Source: Musnad Ahmad**
-
-> 📜 **Scene**:
-> 
-> At Hunayn, when the army fled, the Prophet ﷺ stood alone, riding his mule toward the enemy, saying:
-> 
-> **"I am the Prophet, no lie, I am the son of Abd al-Muttalib"**
-> 
-> — **Source: Sahih al-Bukhari**
-
-### Humility (Al-Tawadu')
-
-> 📜 **Scene**:
-> 
-> Anas said:
-> 
-> **"The Messenger of Allah ﷺ would visit the sick, attend funerals, accept the invitation of slaves, and ride donkeys.**
-> 
-> **On the day of Khaybar and the conquest of Mecca, he was riding a donkey with a rope halter."**
-> 
-> — **Source: Sunan al-Tirmidhi**
-
-> 📜 **Scene**:
-> 
-> A man came to the Prophet ﷺ and began trembling with awe.
-> 
-> The Prophet ﷺ said:
-> 
-> **"Take it easy! I am not a king. I am just the son of a woman from Quraysh who used to eat dried meat."**
-> 
-> — **Source: Sunan Ibn Majah**
-
-### Mercy (Al-Rahma)
-
-> 📜 **Scene**:
-> 
-> The Prophet ﷺ said:
-> 
-> **"I am but a mercy bestowed [upon mankind]"**
-> 
-> — **Source: Al-Hakim**
-
-> **﴾ And We have not sent you except as a mercy to the worlds ﴿**
-> — **[Al-Anbiya: 107]**
-
-> 📜 **Scene**:
-> 
-> A bedouin urinated in the mosque!
-> 
-> The Companions wanted to beat him.
-> 
-> The Prophet ﷺ stopped them and said:
-> 
-> **"Leave him, and pour a bucket of water over his urine. You were sent to make things easy, not difficult."**
-> 
-> — **Source: Sahih al-Bukhari**
-
-### Modesty (Al-Haya')
-
-> 📜 **Scene**:
-> 
-> Abu Sa'id al-Khudri said:
-> 
-> **"The Messenger of Allah ﷺ was more modest than a virgin in her chamber.**
-> 
-> **When he saw something he disliked, we would know it from his face."**
-> 
-> — **Source: Sahih al-Bukhari**
+> **« مَا مَسِسْتُ حَرِيرًا وَلاَ دِيبَاجًا أَلْيَنَ مِنْ كَفِّ النَّبِيِّ ﷺ، وَلاَ شَمِمْتُ رِيحًا قَطُّ أَوْ عَرْفًا قَطُّ أَطْيَبَ مِنْ رِيحِ أَوْ عَرْفِ النَّبِيِّ ﷺ »**
+>
+> *"I never touched silk or brocade softer than the palm of the Prophet ﷺ, and I never smelled a scent more pleasant than the fragrance of the Prophet ﷺ."*
+>
+> — **[Al-Bukhari (3561) and Muslim (2330)]**
 
 ---
 
-## 👨‍👩‍👧‍👦 The Prophet ﷺ at Home
+## 💎 His Qualities
 
-### With His Wives
+### Truthfulness
 
-> 📜 **Scene**:
-> 
-> Aisha said:
-> 
-> **"The Messenger of Allah ﷺ would be in the service of his family, and when the time for prayer came, he would go out to pray."**
-> 
-> — **Source: Sahih al-Bukhari**
+On Mount aṣ-Ṣafā, he calls the clans of Quraysh: *"If I told you that horsemen in the valley wanted to attack you, would you believe me?"* They answer:
 
-> 📜 **Scene**:
-> 
-> Aisha was asked: "What did the Prophet ﷺ do at home?"
-> 
-> She said:
-> 
-> **"He would mend his clothes, repair his sandals, and do what men do in their homes."**
-> 
-> — **Source: Musnad Ahmad**
+> **« نَعَمْ، مَا جَرَّبْنَا عَلَيْكَ إِلاَّ صِدْقًا »**
+>
+> *"Yes: we have never found anything in you but truthfulness."*
+>
+> — **[Al-Bukhari (4770)]**
 
-> 📜 **Scene**:
-> 
-> The Prophet ﷺ said:
-> 
-> **"The best of you is the best to his family, and I am the best of you to my family."**
-> 
-> — **Source: Sunan al-Tirmidhi**
+### Generosity
 
-### With His Children and Grandchildren
+> **« كَانَ رَسُولُ اللَّهِ ﷺ أَجْوَدَ النَّاسِ، وَكَانَ أَجْوَدُ مَا يَكُونُ فِي رَمَضَانَ حِينَ يَلْقَاهُ جِبْرِيلُ، وَكَانَ يَلْقَاهُ فِي كُلِّ لَيْلَةٍ مِنْ رَمَضَانَ فَيُدَارِسُهُ الْقُرْآنَ، فَلَرَسُولُ اللَّهِ ﷺ أَجْوَدُ بِالْخَيْرِ مِنَ الرِّيحِ الْمُرْسَلَةِ »**
+>
+> *"The Messenger of Allah ﷺ was the most generous of people, and he was even more so in Ramadan, when Gabriel came to meet him; he met him every night of Ramadan to go over the Qur'an with him. The Messenger of Allah ﷺ was then more generous with good than the wind that is sent forth."*
+>
+> — **[Al-Bukhari (6)]**
 
-> 📜 **Scene**:
-> 
-> The Prophet ﷺ kissed al-Hasan and al-Husayn.
-> 
-> Al-Aqra' ibn Habis said: "I have ten children and I've never kissed any of them!"
-> 
-> The Prophet ﷺ looked at him and said:
-> 
-> **"Whoever does not show mercy will not be shown mercy."**
-> 
-> — **Source: Sahih al-Bukhari**
+A man asked him for something; he gave him a flock of sheep that filled the space between two mountains. The man went back to his people: *"My people, embrace Islam! Muhammad gives like someone who does not fear poverty."* (Muslim 2312)
 
-> 📜 **Scene**:
-> 
-> The Prophet ﷺ was praying. When he prostrated, al-Hasan or al-Husayn climbed on his back.
-> 
-> He prolonged the prostration so long that people thought something had happened.
-> 
-> After the prayer, they asked him. He said ﷺ:
-> 
-> **"My grandson mounted me, and I didn't want to hurry him until he had finished what he wanted."**
-> 
-> — **Source: Sunan al-Nasa'i**
+### Courage
 
-### With Fatima
+One night, an alarming noise wakes Medina. People rush towards the noise; they meet the Prophet ﷺ already on his way back, having got there before them all, on a horse of Abū Ṭalḥa ridden bareback, his sword hung at his neck: *"Do not be afraid, do not be afraid!"* (al-Bukhārī 6033)
 
-> 📜 **Scene**:
-> 
-> Aisha said:
-> 
-> **"I have never seen anyone more similar to the Messenger of Allah ﷺ in speech, manner, and sitting than Fatima.**
-> 
-> **When she entered upon him, he would stand up, take her hand, kiss her, and seat her in his place.**
-> 
-> **When he entered upon her, she would stand up, take his hand, kiss him, and seat him in her place."**
-> 
-> — **Source: Sunan Abu Dawud**
+At Ḥunayn, when part of the Muslims fall back under the arrows, he dismounts from his mule and calls upon Allah:
+
+> **« أَنَا النَّبِيُّ لاَ كَذِبْ أَنَا ابْنُ عَبْدِ الْمُطَّلِبْ »**
+>
+> *"I am the Prophet, that is no lie! I am the son of 'Abd al-Muṭṭalib!"*
+>
+> — **[Al-Bukhari (2864) and Muslim (1776)]**
+
+Al-Barā' testifies: *"By Allah, when the fighting raged, it was behind him that we took shelter, and the bravest of us was the one who stood level with him."* (Muslim 1776)
+
+### Humility
+
+'Ā'isha, asked what he did at home: *"He was at the service of his family; and when the time of prayer came, he went out to pray."* (al-Bukhārī 676) He used to say: *"If I were invited to a sheep's trotter, I would accept; and if I were given a sheep's trotter, I would receive it."* (al-Bukhārī 2568) Anas relates that a servant girl of Medina could take him by the hand and lead him wherever she wished (al-Bukhārī 6072). And he warned:
+
+> **« لاَ تُطْرُونِي كَمَا أَطْرَتِ النَّصَارَى ابْنَ مَرْيَمَ، فَإِنَّمَا أَنَا عَبْدُهُ، فَقُولُوا عَبْدُ اللَّهِ وَرَسُولُهُ »**
+>
+> *"Do not extol me as the Christians extolled the son of Mary. I am only His servant: say 'the servant of Allah and His Messenger'."*
+>
+> — **[Al-Bukhari (3445)]**
+
+### Mercy
+
+> **﴿ وَمَا أَرْسَلْنَاكَ إِلَّا رَحْمَةً لِلْعَالَمِينَ ﴾**
+>
+> *"And We have not sent you, [O Muhammad], except as a mercy to the worlds."*
+>
+> — **[Al-Anbiya' : 107]**
+
+He was asked to invoke against the polytheists. He replied:
+
+> **« إِنِّي لَمْ أُبْعَثْ لَعَّانًا وَإِنَّمَا بُعِثْتُ رَحْمَةً »**
+>
+> *"I was not sent to curse; I was sent as a mercy."*
+>
+> — **[Muslim (2599)]**
+
+A Bedouin starts urinating in the mosque. People rush at him. The Prophet ﷺ stops them:
+
+> **« دَعُوهُ وَهَرِيقُوا عَلَى بَوْلِهِ سَجْلاً مِنْ مَاءٍ، أَوْ ذَنُوبًا مِنْ مَاءٍ، فَإِنَّمَا بُعِثْتُمْ مُيَسِّرِينَ، وَلَمْ تُبْعَثُوا مُعَسِّرِينَ »**
+>
+> *"Leave him, and pour a bucket of water over his urine. You have been sent to make things easy, not to make them difficult."*
+>
+> — **[Al-Bukhari (220)]**
+
+### Modesty and Self-Control
+
+*"He was more modest than a maiden in her chamber"*, says Abū Sa'īd al-Khudrī (al-Bukhārī 3562). And 'Ā'isha: *"Whenever he was given the choice between two things, he took the easier, as long as it was not a sin. He never took revenge for himself, except when a sacred limit of Allah was violated: then he took action for Allah."* (al-Bukhārī 3560) She adds: *"He never struck anyone with his hand, neither a woman nor a servant, except when fighting in the path of Allah."* (Muslim 2328)
 
 ---
 
-## 🤝 The Prophet ﷺ with People
+## 👨‍👩‍👧 With His Family
 
-### With His Companions
+> **« خَيْرُكُمْ خَيْرُكُمْ لأَهْلِهِ وَأَنَا خَيْرُكُمْ لأَهْلِي »**
+>
+> *"The best of you is the best to his family, and I am the best of you to my family."*
+>
+> — **[At-Tirmidhi (3895), graded authentic by al-Albānī]**
 
-> 📜 **Scene**:
-> 
-> Anas — who served him for 10 years — said:
-> 
-> **"By the One who sent him with the truth, he never said to me for anything I did: 'Why did you do this?'**
-> 
-> **And for anything I didn't do: 'Why didn't you do this?'"**
-> 
-> — **Source: Sahih al-Bukhari**
+He kisses al-Ḥasan in front of al-Aqra' ibn Ḥābis. *"I have ten children, and I have never kissed a single one of them"*, the latter exclaims. The Prophet ﷺ looks at him: *"Whoever shows no mercy is shown no mercy."* (al-Bukhārī 5997)
 
-> 📜 **Scene**:
-> 
-> Amr ibn al-As said:
-> 
-> **"The Messenger of Allah ﷺ would turn his face and conversation to me until I thought I was the best of the people.**
-> 
-> **So I asked: 'O Messenger of Allah, am I better, or Abu Bakr?'**
-> 
-> **He said: 'Abu Bakr.'**
-> 
-> **'Am I better, or Umar?'**
-> 
-> **He said: 'Umar.'**
-> 
-> **'Am I better, or Uthman?'**
-> 
-> **He said: 'Uthman.'**
-> 
-> **I regretted asking him."**
-> 
-> — **Source: Sunan al-Tirmidhi**
+One evening, he arrives for the prayer carrying al-Ḥasan or al-Ḥusayn, puts him down, and begins. One prostration lasts so long that a Companion raises his head: the child is on his back. After the prayer, he is asked whether something had happened, or whether he was receiving revelation:
+
+> **« كُلُّ ذَلِكَ لَمْ يَكُنْ وَلَكِنَّ ابْنِي ارْتَحَلَنِي فَكَرِهْتُ أَنْ أُعَجِّلَهُ حَتَّى يَقْضِيَ حَاجَتَهُ »**
+>
+> *"None of that happened. But my son made me his mount, and I did not want to hurry him before he had finished."*
+>
+> — **[An-Nasa'i (1141), graded authentic by al-Albānī]**
+
+With Fāṭima, 'Ā'isha relates: *"When she came in to him, he would stand up to her, take her by the hand, kiss her and seat her in his place; and when he came in to her, she would do the same."* (Abu Dawud 5217) And when he saw her coming: *"Welcome to my daughter!"* (al-Bukhārī 3623)
+
+---
+
+## 🤝 With People
+
+### With Those Who Served Him
+
+> **« خَدَمْتُ النَّبِيَّ ﷺ عَشْرَ سِنِينَ، فَمَا قَالَ لِي أُفٍّ. وَلاَ لِمَ صَنَعْتَ وَلاَ أَلاَّ صَنَعْتَ »**
+>
+> *"I served the Prophet ﷺ for ten years: he never said 'uff' to me, nor 'why did you do that?', nor 'why did you not do it?'."*
+>
+> — **[Al-Bukhari (6038) and Muslim (2309)]**
+
+### With Everyone
+
+'Amr ibn al-'Āṣ, whom the Prophet ﷺ had just put in command of an army, asked him: *"Who is dearest to you?"* — *"'Ā'isha."* — *"And among men?"* — *"Her father."* — *"And then?"* — *"'Umar ibn al-Khaṭṭāb."* And he named other men (al-Bukhārī 3662). He answered frankly, without flattering the one asking.
 
 ### With Children
 
-> 📜 **Scene**:
-> 
-> Anas said:
-> 
-> **"The Messenger of Allah ﷺ would pass by children and greet them."**
-> 
-> — **Source: Sahih al-Bukhari**
+Anas would greet the children he passed, and say: *"The Prophet ﷺ used to do it."* (al-Bukhārī 6247) Anas's little brother, barely weaned, had a small bird he played with; whenever he saw him, the Prophet ﷺ would tease him: *"Abū 'Umayr, what has the little sparrow done?"* (al-Bukhārī 6129 and 6203)
 
-> 📜 **Scene**:
-> 
-> The Prophet ﷺ visited a Jewish boy who was ill.
-> 
-> He sat by his head and said: **"Accept Islam."**
-> 
-> The boy looked at his father. His father said: "Obey Abu al-Qasim."
-> 
-> So he accepted Islam.
-> 
-> The Prophet ﷺ left saying: **"Praise be to Allah who saved him from the Fire!"**
-> 
-> — **Source: Sahih al-Bukhari**
+A young Jewish boy who served him fell ill. He went to see him and sat at his bedside: *"Embrace Islam."* The boy looked at his father, who said to him: *"Obey Abū al-Qāsim."* The boy embraced Islam, and the Prophet ﷺ went out saying: *"Praise be to Allah, who saved him from the Fire."* (al-Bukhārī 1356)
 
-### With the Poor and Weak
+### With the Overlooked
 
-> 📜 **Scene**:
-> 
-> There was a black woman who used to clean the mosque. She died.
-> 
-> The Prophet ﷺ asked about her. They said she had died and was buried without informing him.
-> 
-> He said: **"Why didn't you tell me?"**
-> 
-> They made light of her.
-> 
-> He said: **"Show me her grave."**
-> 
-> They showed him. **And he prayed over her.**
-> 
-> — **Source: Sahih al-Bukhari**
+A black man, or a black woman, used to sweep the mosque. He died. The Prophet ﷺ asked after him; he was told he had died. *"Why did you not tell me? Show me his grave."* He went to the grave and prayed for him (al-Bukhārī 458).
 
 ---
 
-## 😊 The Prophet's Smile ﷺ and His Humor
+## 😊 His Smile and His Humour
 
-### His Constant Smile
+Jarīr ibn 'Abd Allāh: *"Since I embraced Islam, the Prophet ﷺ never kept me from his door, and he never saw me without smiling at me."* (al-Bukhārī 3035)
 
-> 📜 **Scene**:
-> 
-> Jarir ibn Abdullah said:
-> 
-> **"The Messenger of Allah ﷺ never saw me except that he smiled at me."**
-> 
-> — **Source: Sahih al-Bukhari**
+A man asks him for a mount. *"We will give you the young of a she-camel."* — *"What will I do with the young of a she-camel?"* — *"And camels, who gives birth to them, if not she-camels?"* (Abu Dawud 4998)
 
-> 📜 **Scene**:
-> 
-> Abdullah ibn al-Harith said:
-> 
-> **"I have never seen anyone who smiled more than the Messenger of Allah ﷺ."**
-> 
-> — **Source: Sunan al-Tirmidhi**
+He was told: *"O Messenger of Allah, you joke with us!"* He replied:
 
-### His Humor
+> **« إِنِّي لاَ أَقُولُ إِلاَّ حَقًّا »**
+>
+> *"I say nothing but the truth."*
+>
+> — **[At-Tirmidhi (1990), graded authentic by al-Albānī]**
 
-> 📜 **Scene**:
-> 
-> An old woman said to the Prophet ﷺ: "O Messenger of Allah, pray to Allah that He admits me to Paradise!"
-> 
-> He said: **"Paradise is not entered by old women."**
-> 
-> She wept.
-> 
-> He smiled and said: **"They will enter it young and virgin!"**
-> 
-> Then he recited: **﴾ Indeed, We will have created them a [new] creation. And made them virgins ﴿** — **[Al-Waqi'ah: 35-36]**
-> 
-> — **Source: Al-Shama'il al-Muhammadiyya**
+And he taught:
 
-> 📜 **Scene**:
-> 
-> Zahir was a bedouin man who used to sell in the market.
-> 
-> The Prophet ﷺ came from behind and embraced him.
-> 
-> Zahir said: "Who is this? Let me go!"
-> 
-> When he realized it was the Prophet ﷺ, he pressed his back against the Prophet's chest.
-> 
-> The Prophet ﷺ jokingly said: **"Who will buy this slave?"**
-> 
-> Zahir said: "O Messenger of Allah, then you'll find me worthless!"
-> 
-> The Prophet ﷺ said: **"But with Allah, you are not worthless!"**
-> 
-> — **Source: Musnad Ahmad**
+> **« لاَ تَحْقِرَنَّ مِنَ الْمَعْرُوفِ شَيْئًا وَلَوْ أَنْ تَلْقَى أَخَاكَ بِوَجْهٍ طَلْقٍ »**
+>
+> *"Do not belittle any good deed, even meeting your brother with a cheerful face."*
+>
+> — **[Muslim (2626)]**
 
 ---
 
-## 📊 Summary Table of Qualities
+## 📚 What His Character Teaches Us
 
-| Quality | Practical Example |
-|---------|-------------------|
-| **Truthfulness** | Known as "The Truthful" before prophethood |
-| **Generosity** | Gave everything, kept nothing for himself |
-| **Courage** | Rushed alone toward the enemy at Hunayn |
-| **Humility** | "I am just the son of a woman who ate dried meat" |
-| **Mercy** | Forgave those who tortured him |
-| **Modesty** | More modest than a virgin in her chamber |
-| **Love for Family** | Extended his prostration for his grandson |
-| **Accessibility** | Greeted children, visited the poor |
-| **Humor** | Joked but only spoke truth |
-| **Smile** | Never saw anyone without smiling at them |
+| Quality | What he shows of it | Source |
+|---------|---------------------|--------|
+| 🗣️ **Truthfulness** | *"We have never found anything in you but truthfulness"* | al-Bukhārī 4770 |
+| 🤲 **Generosity** | *"more generous with good than the wind that is sent forth"* | al-Bukhārī 6 |
+| 🛡️ **Courage** | The first to go towards danger, at night | al-Bukhārī 6033 |
+| 🙇 **Humility** | *"I am only His servant"* | al-Bukhārī 3445 |
+| 💧 **Mercy** | *"You have been sent to make things easy"* | al-Bukhārī 220 |
+| 🏠 **Kindness at home** | *"the best to his family"* | At-Tirmidhi 3895 |
+| 😊 **Gentleness and smiles** | *"a cheerful face"* | Muslim 2626 |
 
 ---
 
-## 💎 Lessons for Us Today
+## 💭 Reflection
 
-### Lesson One: Complete Balance
-
-The Prophet ﷺ was brave yet humble, generous yet balanced, serious yet smiling.
-
-### Lesson Two: Importance of Family
-
-> **"The best of you is the best to his family."**
-
-How do we treat our families?
-
-### Lesson Three: Humility with Everyone
-
-He would accept the invitation of slaves, visit the sick, greet children.
-
-### Lesson Four: Smiling is Charity
-
-> **"Your smile in your brother's face is charity."**
-> — **Source: Sunan al-Tirmidhi**
-
-### Lesson Five: Mercy First
-
-He never took revenge for himself. His anger was only for Allah's sake.
+Sa'd ibn Hishām wanted to leave everything to die in battle. 'Ā'isha answered him with a single sentence: the character of the Prophet ﷺ was the Qur'an. Following the Prophet ﷺ is not only following him in great moments; it is also greeting a child, helping at home, never saying "uff" to someone who serves you, smiling at your brother. Which of these gestures will you begin today?
 
 ---
 
-## 💡 Lesson Summary
+## 📚 Sources and References
 
-| Aspect | What We Learn |
-|--------|---------------|
-| **Appearance** | Beautiful, radiant, fragrant — yet simple and humble |
-| **Character** | Truthful, generous, brave, humble, merciful |
-| **Family** | Loving husband, gentle father, playful grandfather |
-| **Social** | Accessible, smiling, humorous |
-| **Spirit** | Modest, balanced, exemplary |
+| Work | Author |
+|------|--------|
+| **Sahih Al-Bukhari** — no. 6, 190, 220, 458, 676, 1356, 2568, 2864, 3035, 3445, 3548, 3549, 3551, 3552, 3560, 3561, 3562, 3623, 3662, 4770, 5997, 6033, 6038, 6072, 6129, 6203 and 6247 | Imam Al-Bukhari |
+| **Sahih Muslim** — no. 746, 1776, 2309, 2312, 2328, 2330, 2599 and 2626 | Imam Muslim |
+| **Sunan Abi Dawud** — no. 4998 and 5217; **Sunan an-Nasa'i** — no. 1141; **Jami' at-Tirmidhi** — no. 1990 and 3895 | Abu Dawud; An-Nasa'i; At-Tirmidhi |
 
 ---
 
-## 📖 Sources for This Lesson
+**صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ**
 
-- Sahih al-Bukhari
-- Sahih Muslim
-- Sunan al-Tirmidhi (Al-Shama'il al-Muhammadiyya)
-- Sunan Abu Dawud
-- Sunan Ibn Majah
-- Sunan al-Nasa'i
-- Musnad Ahmad
-- Al-Hakim
-
----
-
-> **May Allah's peace and blessings be upon him, his family, and companions**
-> 
-> **And Allah is the One who grants success and guides to the right path**
+**والله أعلم**
 `

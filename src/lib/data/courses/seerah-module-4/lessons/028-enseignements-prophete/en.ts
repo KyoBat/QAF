@@ -1,533 +1,282 @@
 /**
  * Lesson 028 — The Teachings of the Prophet ﷺ
  * Module 4: The Final Years
+ * English version: authentic opening scene, numbered hadiths from the authentic collections
  */
 
-export const content = `# 📿 The Teachings of the Prophet ﷺ: A Complete Guide to Life
+export const content = `# 📿 The Teachings of the Prophet ﷺ: A Complete Guide for Life
+
+> One day, the Companions are sitting with the Messenger of Allah ﷺ. A man appears, his clothes dazzling white, his hair intensely black. No trace of travel on him, and yet no one knows him. He sits facing the Prophet ﷺ, knees against knees, places his hands on his thighs: *"O Muhammad, tell me about Islam."* He then questions him about faith, then about excellence, then about the Hour. After the first answers, he says: *"You have spoken truly."* *"We were amazed that he should question him and then confirm him"*, relates 'Umar. Then the man leaves. A long while later, the Prophet ﷺ asks: *"'Umar, do you know who the questioner was?"* — *"Allah and His Messenger know best."* — *"It was Gabriel, who came to teach you your religion."* (Muslim 8)
+
+The whole religion lies in this dialogue: Islam (deeds), faith (the heart), and excellence, *"worshipping Allah as if you see Him; and if you do not see Him, He sees you"*. This lesson gathers teachings of the Prophet ﷺ on these levels: worship, character, relationships, and the heart. Every saying quoted comes from an authentic collection, with its number.
+
+The Prophet ﷺ himself described what he brought:
+
+> **« مَثَلُ مَا بَعَثَنِي اللَّهُ بِهِ مِنَ الْهُدَى وَالْعِلْمِ كَمَثَلِ الْغَيْثِ الْكَثِيرِ أَصَابَ أَرْضًا »**
+>
+> *"The guidance and knowledge with which Allah has sent me are like abundant rain falling on land."*
+>
+> — **[Al-Bukhari (79) and Muslim (2282)]**
+
+Part of the land drinks it and brings forth grass; another part holds it, and people drink from it; another part holds nothing and grows nothing. *"Such is the example of the one who understood the religion of Allah, benefited from it, learned and taught, and of the one who paid it no attention"* (al-Bukhārī 79). And the Qur'an commands:
+
+> **﴿ وَمَا آتَاكُمُ الرَّسُولُ فَخُذُوهُ وَمَا نَهَاكُمْ عَنْهُ فَانْتَهُوا ﴾**
+>
+> *"And whatever the Messenger has given you - take; and what he has forbidden you - refrain from"*
+>
+> — **[Al-Hashr : 7]**
 
 ---
 
-## 📜 Introduction: Prophetic Wisdom
+## 🕌 1. Worship
 
-The Prophet ﷺ is not only a model through his actions — he left us a **treasure of teachings** covering every aspect of human existence.
+### Prayer
 
-> **﴾ And whatever the Messenger has given you - take; and what he has forbidden you - refrain from ﴿**
-> — **[Al-Hashr: 7]**
+A man once said: *"I wish I had prayed, so that I could finally rest."* People reproached him for it; he replied that he had heard the Messenger of Allah ﷺ say:
 
-His sayings (hadiths) are the second source of legislation in Islam, after the Quran.
+> **« يَا بِلاَلُ أَقِمِ الصَّلاَةَ أَرِحْنَا بِهَا »**
+>
+> *"Bilāl, call the iqāma for the prayer: give us rest through it!"*
+>
+> — **[Abu Dawud (4985), graded authentic by al-Albānī]**
 
-> **The Prophet ﷺ said:**
-> 
-> **"I was sent to perfect noble character."**
-> 
-> — **Source: Al-Muwatta by Imam Malik**
+| What he said | Source |
+|--------------|--------|
+| *"Prayer is light, charity is proof, and patience is radiance"* | Muslim 223 |
+| *"Between a man and associating partners and disbelief lies the abandonment of prayer"* | Muslim 82 |
+| *"Pray as you have seen me pray"* | al-Bukhārī 631 |
+| *"Prayer in congregation surpasses prayer alone by twenty-seven degrees"* | al-Bukhārī 645 |
+| *"The best prayer, after the prescribed prayer, is the prayer of the night"* | Muslim 1163 |
 
----
+### Fasting
 
-## 🕌 PART 1: WORSHIP ('IBADA)
+Abū Umāma asked him: *"Command me something I can take from you."* He replied:
 
-### 1.1 — Prayer (As-Salat)
+> **« عَلَيْكَ بِالصَّوْمِ فَإِنَّهُ لاَ مِثْلَ لَهُ »**
+>
+> *"Hold to fasting: there is nothing like it."*
+>
+> — **[An-Nasa'i (2220), graded authentic by al-Albānī]**
 
-Prayer is the **pillar of the religion** and the first act judged on the Day of Judgment.
+| What he said | Source |
+|--------------|--------|
+| *"Fasting is a shield"* | al-Bukhārī 1894 |
+| *"Whoever fasts Ramadan out of faith and hoping for reward, his past sins are forgiven"* | al-Bukhārī 38 |
+| Allah says: *"Fasting is for Me, and I give the reward for it"* | al-Bukhārī 1904 |
+| *"The fasting person has two joys: when he breaks his fast, and when he meets his Lord"* | al-Bukhārī 1904; Muslim 1151 |
+| *"The best fast after Ramadan is that of Allah's month, al-Muḥarram"* | Muslim 1163 |
 
-> 📜 **Scene**:
-> 
-> Bilal enters upon the Prophet ﷺ at dawn.
-> 
-> The Prophet ﷺ says to him:
-> 
-> **"O Bilal, call the prayer! Give us rest through it!"**
-> 
-> — **Source: Sunan Abu Dawud**
+### Charity
 
-#### Teachings on Prayer
+From the pulpit, speaking of charity, restraint and begging, he said:
 
-| Hadith | Source |
-|--------|--------|
-| **"Prayer is light."** | Sahih Muslim |
-| **"Pray as you have seen me pray."** | Sahih al-Bukhari |
-| **"The first thing the servant will be judged for is prayer."** | Sunan al-Tirmidhi |
-| **"Between a man and disbelief is the abandonment of prayer."** | Sahih Muslim |
-| **"Prayer in congregation is 27 times superior to praying alone."** | Sahih al-Bukhari |
+> **« الْيَدُ الْعُلْيَا خَيْرٌ مِنَ الْيَدِ السُّفْلَى، فَالْيَدُ الْعُلْيَا هِيَ الْمُنْفِقَةُ، وَالسُّفْلَى هِيَ السَّائِلَةُ »**
+>
+> *"The upper hand is better than the lower hand: the upper hand is the one that gives, and the lower is the one that asks."*
+>
+> — **[Al-Bukhari (1429)]**
 
-#### Concentration in Prayer (Al-Khushu')
+| What he said | Source |
+|--------------|--------|
+| *"Charity has never decreased wealth"* | Muslim 2588 |
+| *"Protect yourselves from the Fire, even with half a date"* | al-Bukhārī 1417 |
+| *"Every good deed is a charity"* | al-Bukhārī 6021 |
+| Every day, every joint owes a charity: *"reconciling two people is a charity, helping a man onto his mount or loading his goods on it is a charity, a good word is a charity, every step towards prayer is a charity, and removing harm from the road is a charity"* | al-Bukhārī 2989 |
 
-> **The Prophet ﷺ said:**
-> 
-> **"Pray the prayer of one bidding farewell, as if you see Him. For if you do not see Him, He sees you."**
-> 
-> — **Source: Sunan Ibn Majah**
+### Supplication and Remembrance of Allah
 
-### 1.2 — Fasting (As-Siyam)
+> **« الدُّعَاءُ هُوَ الْعِبَادَةُ »**
+>
+> *"Supplication is worship."*
+>
+> — **[At-Tirmidhi (2969), graded authentic by al-Albānī]**
 
-> 📜 **Scene**:
-> 
-> A man comes asking the Prophet ﷺ for advice.
-> 
-> The Prophet ﷺ responds:
-> 
-> **"I advise you to fast, for there is nothing like it."**
-> 
-> — **Source: Sunan al-Nasa'i**
-
-#### Teachings on Fasting
-
-| Hadith | Source |
-|--------|--------|
-| **"Fasting is a shield [from the Fire]."** | Sahih al-Bukhari |
-| **"Whoever fasts Ramadan with faith and expectation will have their past sins forgiven."** | Sahih al-Bukhari |
-| **"Every deed of the son of Adam belongs to him, except fasting: it is for Me and I shall reward it."** | Hadith Qudsi, Sahih al-Bukhari |
-| **"The fasting person has two joys: when breaking the fast, and when meeting his Lord."** | Sahih Muslim |
-
-#### Voluntary Fasting
-
-> **The Prophet ﷺ said:**
-> 
-> **"The best fasting after Ramadan is the month of Allah, Muharram. And the best prayer after the obligatory is the night prayer."**
-> 
-> — **Source: Sahih Muslim**
-
-### 1.3 — Charity (Az-Zakat / Sadaqa)
-
-> 📜 **Scene**:
-> 
-> The Prophet ﷺ climbs the pulpit and says:
-> 
-> **"The upper hand is better than the lower hand. The upper hand is the giving one, and the lower hand is the receiving one."**
-> 
-> — **Source: Sahih al-Bukhari**
-
-#### Teachings on Charity
-
-| Hadith | Source |
-|--------|--------|
-| **"Charity has never decreased wealth."** | Sahih Muslim |
-| **"Protect yourself from the Fire, even with half a date."** | Sahih al-Bukhari |
-| **"Your smile to your brother is charity."** | Sunan al-Tirmidhi |
-| **"Every joint has a charity due each day."** | Sahih al-Bukhari |
-| **"The left hand should not know what the right hand gives."** | Sahih al-Bukhari |
-
-#### Forms of Charity
-
-> **The Prophet ﷺ said:**
-> 
-> **"Every good deed is charity: smiling, a good word, removing harm from the road, guiding the lost, helping the weak."**
-> 
-> — **Source: Sahih al-Bukhari**
-
-### 1.4 — Supplication (Ad-Du'a) and Remembrance (Adh-Dhikr)
-
-> 📜 **Scene**:
-> 
-> The Prophet ﷺ says:
-> 
-> **"Supplication (du'a) is worship itself."**
-> 
-> — **Source: Sunan al-Tirmidhi**
-
-#### Teachings on Dhikr
-
-| Hadith | Source |
-|--------|--------|
-| **"Two words light on the tongue, heavy on the scale, beloved to the Most Merciful: 'SubhanAllahi wa bihamdihi, SubhanAllahi-l-'Adhim'"** | Sahih al-Bukhari |
-| **"Whoever says 'La ilaha illa-Allah' 100 times a day will have the equivalent of freeing 10 slaves."** | Sahih al-Bukhari |
-| **"The difference between one who remembers Allah and one who doesn't is like the difference between the living and the dead."** | Sahih al-Bukhari |
-
-#### Daily Invocations
-
-> **The Prophet ﷺ said:**
-> 
-> **"Whoever says morning and evening: 'SubhanAllah wa bihamdihi' 100 times, no one will come on the Day of Judgment with better than him, except one who said the same or more."**
-> 
-> — **Source: Sahih Muslim**
+| What he said | Source |
+|--------------|--------|
+| *"Two words light on the tongue, heavy on the scale, beloved to the Most Merciful: Subḥān Allāh wa bi-ḥamdih, Subḥān Allāh al-'Aẓīm"* | al-Bukhārī 6406 |
+| Saying a hundred times a day *"There is no deity but Allah, alone, without partner; His is the sovereignty, His is the praise, and He is capable of all things"* equals freeing ten slaves | al-Bukhārī 3293 |
+| *"The one who remembers his Lord and the one who does not are like the living and the dead"* | al-Bukhārī 6407 |
+| Saying *"Subḥān Allāh wa bi-ḥamdih"* a hundred times morning and evening: no one will come on the Day of Resurrection with better, except one who said as much or more | Muslim 2692 |
 
 ---
 
-## 💎 PART 2: MORALITY (AL-AKHLAQ)
+## 💎 2. Character
 
-### 2.1 — Honesty (As-Sidq)
+### Truthfulness
 
-> 📜 **Scene**:
-> 
-> The Prophet ﷺ teaches:
-> 
-> **"Truthfulness leads to righteousness, and righteousness leads to Paradise. A man continues to speak truth until he is recorded with Allah as a truthful one (Siddiq).**
-> 
-> **And lying leads to wickedness, and wickedness leads to the Fire. A man continues to lie until he is recorded with Allah as a liar."**
-> 
-> — **Source: Sahih al-Bukhari and Muslim**
+> **« إِنَّ الصِّدْقَ يَهْدِي إِلَى الْبِرِّ، وَإِنَّ الْبِرَّ يَهْدِي إِلَى الْجَنَّةِ، وَإِنَّ الرَّجُلَ لَيَصْدُقُ حَتَّى يَكُونَ صِدِّيقًا، وَإِنَّ الْكَذِبَ يَهْدِي إِلَى الْفُجُورِ، وَإِنَّ الْفُجُورَ يَهْدِي إِلَى النَّارِ، وَإِنَّ الرَّجُلَ لَيَكْذِبُ، حَتَّى يُكْتَبَ عِنْدَ اللَّهِ كَذَّابًا »**
+>
+> *"Truthfulness leads to righteousness, and righteousness leads to Paradise; a man keeps telling the truth until he becomes truthful. Lying leads to wickedness, and wickedness leads to the Fire; a man keeps lying until he is recorded with Allah as a liar."*
+>
+> — **[Al-Bukhari (6094) and Muslim (2607)]**
 
-#### Signs of the Hypocrite
+And he gave the signs of the hypocrite: *"when he speaks, he lies; when he promises, he breaks his promise; when he is entrusted, he betrays"* (al-Bukhārī 33).
 
-> **The Prophet ﷺ said:**
-> 
-> **"The signs of the hypocrite are three: when he speaks, he lies; when he promises, he breaks it; when he is trusted, he betrays."**
-> 
-> — **Source: Sahih al-Bukhari**
+### Your Mother, Then Your Mother, Then Your Mother
 
-### 2.2 — Respect and Kindness
+A man comes to ask: *"O Messenger of Allah, who has the most right to my good companionship?"* — *"Your mother."* — *"Then who?"* — *"Your mother."* — *"Then who?"* — *"Your mother."* — *"Then who?"* — *"Then your father."* (al-Bukhārī 5971)
 
-#### Towards Parents
+### Anger
 
-> **The Prophet ﷺ said:**
-> 
-> **"The pleasure of Allah is in the pleasure of the parents, and the anger of Allah is in the anger of the parents."**
-> 
-> — **Source: Sunan al-Tirmidhi**
+A man asks him: *"Give me some advice."* — *"Do not become angry."* The man repeats his request several times; the answer does not change: *"Do not become angry."* (al-Bukhārī 6116)
 
-> 📜 **Scene**:
-> 
-> A man comes to the Prophet ﷺ:
-> 
-> — "O Messenger of Allah, who is most deserving of my good companionship?"
-> 
-> — **"Your mother."**
-> 
-> — "Then who?"
-> 
-> — **"Your mother."**
-> 
-> — "Then who?"
-> 
-> — **"Your mother."**
-> 
-> — "Then who?"
-> 
-> — **"Your father."**
-> 
-> — **Source: Sahih al-Bukhari**
+> **« لَيْسَ الشَّدِيدُ بِالصُّرَعَةِ، إِنَّمَا الشَّدِيدُ الَّذِي يَمْلِكُ نَفْسَهُ عِنْدَ الْغَضَبِ »**
+>
+> *"The strong man is not the one who wrestles others down; the strong man is the one who controls himself when anger takes hold of him."*
+>
+> — **[Al-Bukhari (6114) and Muslim (2609)]**
 
-#### Towards Elders and Youth
+Seeing two men quarrelling, one red with anger, he said: *"I know a word which, if he said it, would remove what he feels: 'I seek refuge in Allah from the accursed devil'."* (al-Bukhārī 6115)
 
-> **The Prophet ﷺ said:**
-> 
-> **"He is not one of us who does not have mercy on our young and does not recognize the right of our elders."**
-> 
-> — **Source: Sunan al-Tirmidhi**
+### Forgiveness and Humility
 
-### 2.3 — Forgiveness (Al-'Afw)
+> **« مَا نَقَصَتْ صَدَقَةٌ مِنْ مَالٍ وَمَا زَادَ اللَّهُ عَبْدًا بِعَفْوٍ إِلاَّ عِزًّا وَمَا تَوَاضَعَ أَحَدٌ لِلَّهِ إِلاَّ رَفَعَهُ اللَّهُ »**
+>
+> *"Charity has never decreased wealth; Allah has never given a servant who forgives anything but more honour; and no one humbles himself for Allah without Allah raising him."*
+>
+> — **[Muslim (2588)]**
 
-> 📜 **Scene**:
-> 
-> On the day of the conquest of Mecca, the Prophet ﷺ says to Quraysh — who had persecuted him for 20 years:
-> 
-> **"Go, you are free!"**
-> 
-> — **Source: Sirat Ibn Hisham**
+### Modesty
 
-> **The Prophet ﷺ said:**
-> 
-> **"Forgiveness only increases a servant in honor. Be humble, and Allah will raise you."**
-> 
-> — **Source: Sahih Muslim**
-
-### 2.4 — Anger Control
-
-> 📜 **Scene**:
-> 
-> A man asks the Prophet ﷺ: "Give me advice."
-> 
-> The Prophet ﷺ says: **"Do not get angry."**
-> 
-> The man repeats his request several times. Each time, the Prophet ﷺ answers:
-> 
-> **"Do not get angry."**
-> 
-> — **Source: Sahih al-Bukhari**
-
-> **The Prophet ﷺ said:**
-> 
-> **"The strong one is not the one who wrestles people down, but the strong one is the one who controls himself in anger."**
-> 
-> — **Source: Sahih al-Bukhari**
-
-### 2.5 — Modesty (Al-Haya')
-
-> **The Prophet ﷺ said:**
-> 
-> **"Modesty is part of faith."**
-> 
-> — **Source: Sahih al-Bukhari**
-
-> **The Prophet ﷺ said:**
-> 
-> **"Modesty only brings good."**
-> 
-> — **Source: Sahih Muslim**
+He passed by a man of the Anṣār who was reproaching his brother for being too modest: *"Leave him: modesty is part of faith."* (al-Bukhārī 24) And he would say: *"Modesty brings nothing but good."* (al-Bukhārī 6117)
 
 ---
 
-## 👨‍👩‍👧‍👦 PART 3: RELATIONSHIPS
+## 👨‍👩‍👧 3. Relationships
 
-### 3.1 — Family
+### Marriage, Without Excess
 
-#### Marriage
+Three men come to the houses of the Prophet's ﷺ wives to ask about his acts of worship. They find them little: *"Where are we compared with the Prophet ﷺ? Allah has forgiven him his past and future sins."* One says: *"As for me, I will pray all night, always."* Another: *"I will fast without ever breaking my fast."* The third: *"I will keep away from women, I will never marry."* The Prophet ﷺ comes to them:
 
-> **The Prophet ﷺ said:**
-> 
-> **"Marriage is part of my Sunnah. Whoever turns away from my Sunnah is not one of me."**
-> 
-> — **Source: Sunan Ibn Majah**
+> **« أَمَا وَاللَّهِ إِنِّي لأَخْشَاكُمْ لِلَّهِ وَأَتْقَاكُمْ لَهُ، لَكِنِّي أَصُومُ وَأُفْطِرُ، وَأُصَلِّي وَأَرْقُدُ وَأَتَزَوَّجُ النِّسَاءَ، فَمَنْ رَغِبَ عَنْ سُنَّتِي فَلَيْسَ مِنِّي »**
+>
+> *"By Allah, I am the one among you who fears Allah most and is most mindful of Him. Yet I fast and I break my fast, I pray and I sleep, and I marry women. Whoever turns away from my Sunna is not of me."*
+>
+> — **[Al-Bukhari (5063) and Muslim (1401)]**
 
-> **The Prophet ﷺ said:**
-> 
-> **"A woman is married for four things: for her wealth, her lineage, her beauty, and her religion. Choose the one with religion, may your hands be dusty!"**
-> 
-> — **Source: Sahih al-Bukhari**
+| What he said | Source |
+|--------------|--------|
+| *"A woman is married for four things: her wealth, her lineage, her beauty and her religion. Choose the one with religion"* | al-Bukhārī 5090 |
+| *"The best of you is the best to his family, and I am the best of you to my family"* | At-Tirmidhi 3895 |
+| *"When a person dies, his deeds come to an end except for three: an ongoing charity, knowledge that benefits, or a righteous child who prays for him"* | Muslim 1631 |
 
-#### Marital Rights
+### Fairness Between Children
 
-> **The Prophet ﷺ said:**
-> 
-> **"The best of you is the best to his family, and I am the best to my family."**
-> 
-> — **Source: Sunan al-Tirmidhi**
+An-Nu'mān ibn Bashīr relates, from the pulpit: his father had made him a gift, and his mother insisted that the Prophet ﷺ witness it. The father went to him. *"Have you given the same to all your other children?"* — *"No."* — *"Fear Allah, and be fair between your children."* The father went back and took back his gift (al-Bukhārī 2587).
 
-> **The Prophet ﷺ said:**
-> 
-> **"Let no believing man hate a believing woman: if he dislikes one of her traits, he will like another."**
-> 
-> — **Source: Sahih Muslim**
+### The Neighbour
 
-#### Children
+> **« مَا زَالَ يُوصِينِي جِبْرِيلُ بِالْجَارِ حَتَّى ظَنَنْتُ أَنَّهُ سَيُوَرِّثُهُ »**
+>
+> *"Gabriel kept urging me to treat the neighbour well, until I thought he would make him an heir."*
+>
+> — **[Al-Bukhari (6014) and Muslim (2624)]**
 
-> **The Prophet ﷺ said:**
-> 
-> **"Be just among your children. Be just among your children. Be just among your children."**
-> 
-> — **Source: Sunan Abu Dawud**
+And he swore three times: *"By Allah, he does not believe!"* — *"Who, O Messenger of Allah?"* — *"The one whose neighbour is not safe from his harm."* (al-Bukhārī 6016)
 
-> **The Prophet ﷺ said:**
-> 
-> **"When the son of Adam dies, his deeds cease except for three: continuous charity, beneficial knowledge, or a righteous child who prays for him."**
-> 
-> — **Source: Sahih Muslim**
+### One Body
 
-### 3.2 — Neighbors
+> **« تَرَى الْمُؤْمِنِينَ فِي تَرَاحُمِهِمْ وَتَوَادِّهِمْ وَتَعَاطُفِهِمْ كَمَثَلِ الْجَسَدِ إِذَا اشْتَكَى عُضْوًا تَدَاعَى لَهُ سَائِرُ جَسَدِهِ بِالسَّهَرِ وَالْحُمَّى »**
+>
+> *"You see the believers, in their mercy, affection and kindness towards one another, like a single body: when one limb suffers, the rest of the body shares its sleeplessness and fever."*
+>
+> — **[Al-Bukhari (6011) and Muslim (2586)]**
 
-> 📜 **Scene**:
-> 
-> The Prophet ﷺ says:
-> 
-> **"Jibril kept advising me about the neighbor until I thought he would give him a share of inheritance!"**
-> 
-> — **Source: Sahih al-Bukhari**
-
-> **The Prophet ﷺ said:**
-> 
-> **"By Allah, he does not believe! By Allah, he does not believe! By Allah, he does not believe!"**
-> 
-> It was asked: "Who, O Messenger of Allah?"
-> 
-> He said: **"The one whose neighbor is not safe from his harm."**
-> 
-> — **Source: Sahih al-Bukhari**
-
-### 3.3 — Society
-
-#### Muslim Brotherhood
-
-> **The Prophet ﷺ said:**
-> 
-> **"The example of the believers in their love, mercy, and compassion for each other is like one body: if one member suffers, the whole body reacts with sleeplessness and fever."**
-> 
-> — **Source: Sahih al-Bukhari and Muslim**
-
-> **The Prophet ﷺ said:**
-> 
-> **"The Muslim is the brother of the Muslim: he does not wrong him, does not abandon him, and does not despise him. Taqwa is here."**
-> 
-> And he pointed three times to his chest.
-> 
-> — **Source: Sahih Muslim**
-
-#### Prohibition of Backbiting
-
-> **The Prophet ﷺ said:**
-> 
-> **"Do you know what backbiting (ghiba) is?"**
-> 
-> They said: "Allah and His Messenger know best."
-> 
-> He said: **"It is mentioning your brother with what he dislikes."**
-> 
-> It was asked: "What if what I say is true?"
-> 
-> He said: **"If it is true, you have backbitten him. And if it is false, you have slandered him (buhtan)."**
-> 
-> — **Source: Sahih Muslim**
+| What he said | Source |
+|--------------|--------|
+| *"The Muslim is the brother of the Muslim: he does not wrong him, does not forsake him and does not despise him. Piety is here"*, pointing to his chest three times | Muslim 2564 |
+| *"Backbiting is mentioning your brother with what he dislikes. — And if what I say is true? — If it is true, you have backbitten him; if it is false, you have slandered him"* | Muslim 2589 |
 
 ---
 
-## 🌟 PART 4: SPIRITUALITY
+## 🌟 4. The Heart
 
-### 4.1 — Sincerity (Al-Ikhlas)
+### Intention
 
-> **The Prophet ﷺ said:**
-> 
-> **"Actions are only by intentions, and each person will have only what they intended."**
-> 
-> — **Source: Sahih al-Bukhari (first hadith of the collection)**
+> **« إِنَّمَا الْأَعْمَالُ بِالنِّيَّاتِ، وَإِنَّمَا لِكُلِّ امْرِئٍ مَا نَوَى »**
+>
+> *"Actions are only by intentions, and each person will have only what he intended."*
+>
+> — **[Al-Bukhari (1) and Muslim (1907)]**
 
-> **The Prophet ﷺ said:**
-> 
-> **"Allah does not look at your bodies or your appearances, but He looks at your hearts and your deeds."**
-> 
-> — **Source: Sahih Muslim**
+And: *"Allah does not look at your bodies or your forms, but He looks at your hearts"*, pointing to his chest with his fingers (Muslim 2564).
 
-### 4.2 — Trust in Allah (At-Tawakkul)
+### Trust in Allah
 
-> 📜 **Scene**:
-> 
-> A bedouin asks: "O Messenger of Allah, should I tie my camel and trust in Allah, or leave it and trust in Allah?"
-> 
-> The Prophet ﷺ says:
-> 
-> **"Tie it, then trust in Allah."**
-> 
-> — **Source: Sunan al-Tirmidhi**
+> **« لَوْ أَنَّكُمْ كُنْتُمْ تَوَكَّلُونَ عَلَى اللَّهِ حَقَّ تَوَكُّلِهِ لَرُزِقْتُمْ كَمَا تُرْزَقُ الطَّيْرُ تَغْدُو خِمَاصًا وَتَرُوحُ بِطَانًا »**
+>
+> *"If you relied on Allah with the reliance due to Him, He would provide for you as He provides for the birds: they go out in the morning hungry and return in the evening full."*
+>
+> — **[At-Tirmidhi (2344), graded authentic by al-Albānī]**
 
-> **The Prophet ﷺ said:**
-> 
-> **"If you truly trusted in Allah as He should be trusted, He would provide for you as He provides for the birds: they go out in the morning hungry and return in the evening full."**
-> 
-> — **Source: Sunan al-Tirmidhi**
+Birds do not stay in the nest: they go out and search. Trust is not inaction.
 
-### 4.3 — Patience (As-Sabr)
+### Patience and Gratitude
 
-> **The Prophet ﷺ said:**
-> 
-> **"Patience is light."**
-> 
-> — **Source: Sahih Muslim**
+> **« عَجَبًا لأَمْرِ الْمُؤْمِنِ إِنَّ أَمْرَهُ كُلَّهُ خَيْرٌ وَلَيْسَ ذَاكَ لأَحَدٍ إِلاَّ لِلْمُؤْمِنِ إِنْ أَصَابَتْهُ سَرَّاءُ شَكَرَ فَكَانَ خَيْرًا لَهُ »**
+>
+> *"How wonderful is the affair of the believer: all of it is good for him, and that belongs to no one but the believer. If something good happens to him, he gives thanks, and that is good for him. If something bad happens to him, he is patient, and that is good for him."*
+>
+> — **[Muslim (2999)]**
 
-> **The Prophet ﷺ said:**
-> 
-> **"Amazing is the affair of the believer: everything is good for him, and this is only for the believer. If something good happens to him, he is grateful, and it is good for him. And if something bad happens to him, he is patient, and it is good for him."**
-> 
-> — **Source: Sahih Muslim**
+He would pray at night until his feet cracked. 'Ā'isha asked him: *"Why do you do this, when Allah has forgiven you your past and future sins?"* — *"Should I not love to be a grateful servant?"* (al-Bukhārī 4837)
 
-### 4.4 — Gratitude (Ash-Shukr)
+### Piety in All Things
 
-> 📜 **Scene**:
-> 
-> Aisha saw the Prophet ﷺ praying at night until his feet swelled.
-> 
-> She asked: "Why do you do this when Allah has forgiven all your sins?"
-> 
-> He replied:
-> 
-> **"Should I not be a grateful servant?"**
-> 
-> — **Source: Sahih al-Bukhari**
-
-### 4.5 — God-Consciousness (At-Taqwa)
-
-> **The Prophet ﷺ said:**
-> 
-> **"Taqwa is here."**
-> 
-> And he pointed to his chest three times.
-> 
-> — **Source: Sahih Muslim**
-
-> **The Prophet ﷺ said:**
-> 
-> **"Fear Allah wherever you are. Follow a bad deed with a good one, it will erase it. And deal with people with good character."**
-> 
-> — **Source: Sunan al-Tirmidhi**
+> **« اتَّقِ اللَّهَ حَيْثُمَا كُنْتَ وَأَتْبِعِ السَّيِّئَةَ الْحَسَنَةَ تَمْحُهَا وَخَالِقِ النَّاسَ بِخُلُقٍ حَسَنٍ »**
+>
+> *"Fear Allah wherever you are, follow a bad deed with a good one that will erase it, and treat people with good character."*
+>
+> — **[At-Tirmidhi (1987), graded good by al-Albānī]**
 
 ---
 
-## 📊 SUMMARY TABLE: The Great Teachings
+## 💡 Ten Sayings to Remember
 
-### On Worship
-
-| Theme | Key Teaching | Source |
-|-------|--------------|--------|
-| **Prayer** | "Pray as you have seen me pray" | Bukhari |
-| **Fasting** | "Fasting is a shield" | Bukhari |
-| **Charity** | "Charity has never decreased wealth" | Muslim |
-| **Dhikr** | "SubhanAllah wa bihamdihi" 100 times/day | Bukhari |
-| **Du'a** | "Supplication is worship itself" | Tirmidhi |
-
-### On Morality
-
-| Theme | Key Teaching | Source |
-|-------|--------------|--------|
-| **Truthfulness** | "Truthfulness leads to righteousness" | Bukhari/Muslim |
-| **Parents** | "Your mother, your mother, your mother, then your father" | Bukhari |
-| **Anger** | "The strong is one who controls himself" | Bukhari |
-| **Forgiveness** | "Forgiveness only increases honor" | Muslim |
-| **Modesty** | "Modesty is part of faith" | Bukhari |
-
-### On Relationships
-
-| Theme | Key Teaching | Source |
-|-------|--------------|--------|
-| **Family** | "The best is the best to his family" | Tirmidhi |
-| **Neighbors** | "Jibril kept advising me about the neighbor" | Bukhari |
-| **Brotherhood** | "Like one body" | Bukhari/Muslim |
-| **Backbiting** | "Mentioning your brother with what he dislikes" | Muslim |
-
-### On Spirituality
-
-| Theme | Key Teaching | Source |
-|-------|--------------|--------|
-| **Sincerity** | "Actions are only by intentions" | Bukhari |
-| **Tawakkul** | "Tie it, then trust in Allah" | Tirmidhi |
-| **Patience** | "Everything is good for the believer" | Muslim |
-| **Gratitude** | "Should I not be a grateful servant?" | Bukhari |
-| **Taqwa** | "Fear Allah wherever you are" | Tirmidhi |
+| # | Saying | Source |
+|---|--------|--------|
+| 1 | *"Actions are only by intentions"* | al-Bukhārī 1 |
+| 2 | *"Worshipping Allah as if you see Him"* | Muslim 8 |
+| 3 | *"Pray as you have seen me pray"* | al-Bukhārī 631 |
+| 4 | *"Truthfulness leads to righteousness"* | al-Bukhārī 6094 |
+| 5 | *"The strong man is the one who controls himself when anger takes hold of him"* | al-Bukhārī 6114 |
+| 6 | *"Your mother, then your mother, then your mother, then your father"* | al-Bukhārī 5971 |
+| 7 | *"The best of you is the best to his family"* | At-Tirmidhi 3895 |
+| 8 | *"Modesty is part of faith"* | al-Bukhārī 24 |
+| 9 | *"The believers are like a single body"* | al-Bukhārī 6011 |
+| 10 | *"Fear Allah wherever you are"* | At-Tirmidhi 1987 |
 
 ---
 
-## 💡 10 Hadiths to Memorize
+## 🎯 For This Week
 
-| # | Hadith | Theme |
-|---|--------|-------|
-| 1 | **"Actions are only by intentions."** | Sincerity |
-| 2 | **"I was sent to perfect noble character."** | Morality |
-| 3 | **"Truthfulness leads to righteousness, and righteousness leads to Paradise."** | Truth |
-| 4 | **"The strong is one who controls himself in anger."** | Self-Control |
-| 5 | **"The best of you is the best to his family."** | Family |
-| 6 | **"Your smile to your brother is charity."** | Generosity |
-| 7 | **"Modesty is part of faith."** | Modesty |
-| 8 | **"The believers are like one body."** | Brotherhood |
-| 9 | **"Tie it, then trust in Allah."** | Balance |
-| 10 | **"Fear Allah wherever you are."** | Taqwa |
+1. **Intention**: before each deed, ask yourself whom you are doing it for (al-Bukhārī 1).
+2. **Prayer**: pray as he prayed, without rushing (al-Bukhārī 631).
+3. **Remembrance**: say *Subḥān Allāh wa bi-ḥamdih* a hundred times, morning and evening (Muslim 2692).
+4. **Charity**: a good word, an obstacle removed from the road (al-Bukhārī 2989).
+5. **Anger**: say *"I seek refuge in Allah from the accursed devil"* as soon as it rises (al-Bukhārī 6115).
+6. **Mother**: give her some time, every day (al-Bukhārī 5971).
+7. **Neighbour**: do him good (al-Bukhārī 6014).
 
 ---
 
-## 🎯 Practical Applications
+## 💭 Reflection
 
-### This week, I commit to:
-
-1. **Prayer**: Improve my concentration (khushu')
-2. **Fasting**: Fast on Mondays and Thursdays
-3. **Charity**: Smile at every person I meet
-4. **Dhikr**: Say "SubhanAllahi wa bihamdihi" 100 times/day
-5. **Parents**: Call my parents every day
-6. **Anger**: Say "A'udhu billah" before getting upset
-7. **Neighbors**: Give a gift to my neighbor
-8. **Sincerity**: Check my intention before every action
+Gabriel came in the form of a man to ask the questions that the Companions, overawed, did not dare to ask (Muslim 10), and the Prophet ﷺ answered them calmly, one by one. His teachings are the rain he spoke of: the same for all, but each land keeps what it can. Which land do you want to be?
 
 ---
 
-## 📖 Sources for This Lesson
+## 📚 Sources and References
 
-- Sahih al-Bukhari
-- Sahih Muslim
-- Sunan al-Tirmidhi
-- Sunan Abu Dawud
-- Sunan al-Nasa'i
-- Sunan Ibn Majah
-- Al-Muwatta by Imam Malik
-- Musnad Ahmad
+| Work | Author |
+|------|--------|
+| **Sahih Al-Bukhari** — no. 1, 24, 33, 38, 79, 631, 645, 1417, 1429, 1894, 1904, 2587, 2989, 3293, 4837, 5063, 5090, 5971, 6011, 6014, 6016, 6021, 6094, 6114, 6115, 6116, 6117, 6406 and 6407 | Imam Al-Bukhari |
+| **Sahih Muslim** — no. 8, 10, 82, 223, 1151, 1163, 1401, 1631, 1907, 2282, 2564, 2586, 2588, 2589, 2607, 2609, 2624, 2692 and 2999 | Imam Muslim |
+| **Sunan Abi Dawud** — no. 4985; **Sunan an-Nasa'i** — no. 2220; **Jami' at-Tirmidhi** — no. 1987, 2344, 2969 and 3895 | Abu Dawud; An-Nasa'i; At-Tirmidhi |
 
 ---
 
-> **May Allah's peace and blessings be upon him, his family, and companions**
-> 
-> **And Allah is the One who grants success and guides to the right path**
+**صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ**
+
+**والله أعلم**
 `
