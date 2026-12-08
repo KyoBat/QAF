@@ -68,7 +68,7 @@ export const contentFr = `# ⏳ La Période d'Attente ('Idda) — Le Temps Sacr�
 | 🤰 **Divorcée enceinte** | Jusqu'à l'accouchement | At-Talâq : 4 |
 | 👵 **Divorcée sans règles** (ménopause, ou pas encore réglée) | 3 mois | At-Talâq : 4 |
 | ⚰️ **Veuve non enceinte** | 4 mois et 10 jours | Al-Baqarah : 234 |
-| ⚰️ **Veuve enceinte** | Jusqu'à l'accouchement | Al-Bukhârî 3991, Muslim 1484 |
+| ⚰️ **Veuve enceinte** | Jusqu'à l'accouchement | Al-Bukhârî 5320, Muslim 1484 |
 
 ---
 
@@ -104,7 +104,7 @@ export const contentFr = `# ⏳ La Période d'Attente ('Idda) — Le Temps Sacr�
 
 Le mari de Subay'a mourut alors qu'elle était enceinte, et elle accoucha peu après sa mort. Elle raconte : *« J'allai voir le Messager d'Allah ﷺ et l'interrogeai. **Il me répondit que j'étais libre dès que j'avais accouché, et me dit de me marier si je le souhaitais.** »*
 
-> — **[Al-Bukhârî 3991, Muslim 1484]**
+> — **[Muslim 1484]**
 
 ### ⚫ Le deuil (Al-Ihdâd)
 
@@ -203,7 +203,7 @@ Et son ex-mari pourvoit à ses besoins jusque-là [At-Talâq : 6].
 <details>
 <summary>📜 Voir la réponse</summary>
 
-**Sa 'idda se termine à l'accouchement.** C'est ce que le Prophète ﷺ répondit à Subay'a al-Aslamiyya, qui avait accouché peu après la mort de son mari : elle était libre dès son accouchement [Al-Bukhârî 3991, Muslim 1484].
+**Sa 'idda se termine à l'accouchement.** C'est ce que le Prophète ﷺ répondit à Subay'a al-Aslamiyya, qui avait accouché peu après la mort de son mari : elle était libre dès son accouchement [Al-Bukhârî 5320, Muslim 1484].
 
 </details>
 
@@ -266,7 +266,7 @@ Sortir pour un besoin est autre chose : le Prophète ﷺ permit à la tante de J
 | 🤰 Divorcée enceinte | Jusqu'à l'accouchement (At-Talâq : 4) |
 | 👵 Divorcée sans règles | 3 mois (At-Talâq : 4) |
 | ⚰️ Veuve | 4 mois et 10 jours (Al-Baqarah : 234), avec le deuil (Al-Bukhârî 5334) |
-| 🤰 Veuve enceinte | Jusqu'à l'accouchement (Al-Bukhârî 3991) |
+| 🤰 Veuve enceinte | Jusqu'à l'accouchement (Al-Bukhârî 5320, Muslim 1484) |
 
 ---
 

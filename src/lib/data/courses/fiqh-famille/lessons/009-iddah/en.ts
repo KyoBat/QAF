@@ -68,7 +68,7 @@ export const contentEn = `# ⏳ The Waiting Period ('Iddah) — The Sacred Time 
 | 🤰 **Pregnant divorced woman** | Until giving birth | At-Talaq: 4 |
 | 👵 **Divorced woman without periods** (menopause, or not yet menstruating) | 3 months | At-Talaq: 4 |
 | ⚰️ **Widow, not pregnant** | 4 months and 10 days | Al-Baqarah: 234 |
-| ⚰️ **Pregnant widow** | Until giving birth | Al-Bukhari 3991, Muslim 1484 |
+| ⚰️ **Pregnant widow** | Until giving birth | Al-Bukhari 5320, Muslim 1484 |
 
 ---
 
@@ -104,7 +104,7 @@ export const contentEn = `# ⏳ The Waiting Period ('Iddah) — The Sacred Time 
 
 Subay'ah's husband died while she was pregnant, and she gave birth shortly after his death. She relates: *"I went to the Messenger of Allah ﷺ and asked him. **He told me that I was free from the moment I gave birth, and told me to marry if I wished.**"*
 
-> — **[Al-Bukhari 3991, Muslim 1484]**
+> — **[Muslim 1484]**
 
 ### ⚫ Mourning (Al-Ihdad)
 
@@ -203,7 +203,7 @@ And her former husband provides for her until then [At-Talaq: 6].
 <details>
 <summary>📜 See the answer</summary>
 
-**Her 'iddah ends with the birth.** This is what the Prophet ﷺ answered Subay'ah al-Aslamiyyah, who gave birth shortly after her husband's death: she was free from the moment she gave birth [Al-Bukhari 3991, Muslim 1484].
+**Her 'iddah ends with the birth.** This is what the Prophet ﷺ answered Subay'ah al-Aslamiyyah, who gave birth shortly after her husband's death: she was free from the moment she gave birth [Al-Bukhari 5320, Muslim 1484].
 
 </details>
 
@@ -266,7 +266,7 @@ Going out for a need is another matter: the Prophet ﷺ allowed Jabir's divorced
 | 🤰 Pregnant divorced woman | Until giving birth (At-Talaq: 4) |
 | 👵 Divorced woman without periods | 3 months (At-Talaq: 4) |
 | ⚰️ Widow | 4 months and 10 days (Al-Baqarah: 234), with mourning (Al-Bukhari 5334) |
-| 🤰 Pregnant widow | Until giving birth (Al-Bukhari 3991) |
+| 🤰 Pregnant widow | Until giving birth (Al-Bukhari 5320, Muslim 1484) |
 
 ---
 
