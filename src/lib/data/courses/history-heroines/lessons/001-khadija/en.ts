@@ -1,209 +1,143 @@
 /**
  * Heroic Women of Islam - Lesson 001: Khadīja bint Khuwaylid
- * خديجة بنت خويلد رضي الله عنها
- * 
- * The First Believer — أم المؤمنين الأولى
+ * English version: an authentic scene, the Quran and authentic hadiths with their numbers
  */
 
-export const content = `# 📜 خَدِيجَةُ بِنْتُ خُوَيْلِد — Khadīja bint Khuwaylid, The First Believer
+export const content = `# 🌹 Khadīja bint Khuwaylid: "Allah Will Never Disgrace You"
 
-> **« رُزِقْتُ حُبَّهَا »**
-> 
-> "Allah granted me love for Khadīja."
-> — **[Muslim 2435]**
+> The cave of Ḥirā', above Mecca. For nights Muḥammad ﷺ has been withdrawing there to worship his Lord; he comes down to Khadīja to take provisions, then goes back up. One night the angel comes to him. He returns with his heart trembling, and it is to her that he goes. 'Ā'isha relates. (al-Bukhārī 3)
 
----
+> **« فَرَجَعَ بِهَا رَسُولُ اللَّهِ ﷺ يَرْجُفُ فُؤَادُهُ، فَدَخَلَ عَلَى خَدِيجَةَ بِنْتِ خُوَيْلِدٍ رضى الله عنها فَقَالَ زَمِّلُونِي زَمِّلُونِي . فَزَمَّلُوهُ حَتَّى ذَهَبَ عَنْهُ الرَّوْعُ، فَقَالَ لِخَدِيجَةَ وَأَخْبَرَهَا الْخَبَرَ لَقَدْ خَشِيتُ عَلَى نَفْسِي . فَقَالَتْ خَدِيجَةُ كَلاَّ وَاللَّهِ مَا يُخْزِيكَ اللَّهُ أَبَدًا، إِنَّكَ لَتَصِلُ الرَّحِمَ، وَتَحْمِلُ الْكَلَّ، وَتَكْسِبُ الْمَعْدُومَ، وَتَقْرِي الضَّيْفَ، وَتُعِينُ عَلَى نَوَائِبِ الْحَقِّ »**
+>
+> *"The Messenger of Allah ﷺ returned with these verses, his heart trembling. He came in to Khadīja bint Khuwaylid and said: 'Cover me! Cover me!' They covered him until the fear left him. He told Khadīja what had happened and said: 'I feared for myself.' Khadīja said: 'Never, by Allah! Allah will never disgrace you. You keep the ties of kinship, you carry the burden of the weak, you provide the destitute with what they lack, you honour the guest, and you help those struck by the trials of fate.'"*
+>
+> — **[Al-Bukhari (3)]**
 
-## 📖 Introduction
-
-Khadīja bint Khuwaylid رضي الله عنها is more than just a wife of the Prophet ﷺ — she is the **cornerstone** of nascent Islam. First to believe, last to doubt, she embodies perfect faith, unwavering support, and remarkable intelligence.
-
-### 📋 Titles of Honor
-
-| Title | Meaning |
-|-------|---------|
-| **أم المؤمنين** (Umm al-Mu'minīn) | Mother of the Believers |
-| **الطاهرة** (Al-Ṭāhira) | The Pure One |
-| **سيدة نساء قريش** | Lady of the Women of Quraysh |
-| **خير نساء العالمين** | Best Woman of Her Time |
+She did not ask him for proof. She looked at the life he had lived before her eyes, and she concluded that Allah does not abandon such a man. This lesson tells the story of the woman who was the first home of the revelation.
 
 ---
 
-## I. Biography Before Islam
+## 🕯️ 1. She Took Him to Waraqa
 
-### A. Noble Origins
+Before the revelation, it was to Khadīja that the Prophet ﷺ returned between two retreats: *"then he would return to Khadīja and take provisions for as many nights"* (al-Bukhārī 3). On the night of the first revelation she did not merely reassure him. 'Ā'isha continues:
 
-Khadīja was from **Meccan nobility**:
+> **« فَانْطَلَقَتْ بِهِ خَدِيجَةُ حَتَّى أَتَتْ بِهِ وَرَقَةَ بْنَ نَوْفَلِ بْنِ أَسَدِ بْنِ عَبْدِ الْعُزَّى ابْنَ عَمِّ خَدِيجَةَ ـ وَكَانَ امْرَأً تَنَصَّرَ فِي الْجَاهِلِيَّةِ، وَكَانَ يَكْتُبُ الْكِتَابَ الْعِبْرَانِيَّ، فَيَكْتُبُ مِنَ الإِنْجِيلِ بِالْعِبْرَانِيَّةِ مَا شَاءَ اللَّهُ أَنْ يَكْتُبَ، وَكَانَ شَيْخًا كَبِيرًا قَدْ عَمِيَ ـ فَقَالَتْ لَهُ خَدِيجَةُ يَا ابْنَ عَمِّ اسْمَعْ مِنَ ابْنِ أَخِيكَ. فَقَالَ لَهُ وَرَقَةُ يَا ابْنَ أَخِي مَاذَا تَرَى فَأَخْبَرَهُ رَسُولُ اللَّهِ ﷺ خَبَرَ مَا رَأَى. فَقَالَ لَهُ وَرَقَةُ هَذَا النَّامُوسُ الَّذِي نَزَّلَ اللَّهُ عَلَى مُوسَى ﷺ يَا لَيْتَنِي فِيهَا جَذَعًا، لَيْتَنِي أَكُونُ حَيًّا إِذْ يُخْرِجُكَ قَوْمُكَ »**
+>
+> *"Khadīja took him to Waraqa ibn Nawfal ibn Asad ibn 'Abd al-'Uzzā, Khadīja's cousin. He was a man who had become a Christian before Islam; he wrote the Hebrew script and copied from the Gospel in Hebrew whatever Allah willed him to copy. He was an old man who had gone blind. Khadīja said to him: 'My cousin, listen to what the son of your brother says.' Waraqa said to him: 'Son of my brother, what have you seen?' The Messenger of Allah ﷺ told him what he had seen. Waraqa said to him: 'This is the Nāmūs (the angel) whom Allah sent down to Moses. If only I were young in those days! If only I were still alive when your people drive you out!'"*
+>
+> — **[Al-Bukhari (3)]**
 
-- **Father**: Khuwaylid ibn Asad ibn 'Abd al-'Uzzā
-- **Mother**: Fāṭima bint Zā'ida
-- **Clan**: Banū Asad of Quraysh
-- **Lineage**: Descendant of Quṣayy, like the Prophet ﷺ
-
-> **Hadith**: The Prophet ﷺ said: "*The best of the women of her time was Maryam daughter of 'Imrān, and the best of the women of her time is Khadīja.*"
-> — *Reported by Al-Bukhārī (3432)*
-
-### B. A Remarkable Businesswoman
-
-Before her marriage to the Prophet ﷺ, Khadīja was a **prosperous businesswoman**:
-
-| Aspect | Description |
-|--------|-------------|
-| **Trade** | Caravans to Syria and Yemen |
-| **Reputation** | Honest, noble, respected |
-| **Fortune** | One of the wealthiest in Mecca |
-| **Nickname** | "Amīrat Quraysh" (Princess of Quraysh) |
-| **Social status** | Tribal chiefs sought her hand |
+The Prophet ﷺ was astonished: *"Will they drive me out?"* Waraqa answered: *"Yes: no man has ever brought what you bring without being treated as an enemy"* (al-Bukhārī 3). It was Khadīja who had opened that door.
 
 ---
 
-## II. The Meeting with Muḥammad ﷺ
+## 👥 2. In the First Days
 
-### A. The Journey to Syria
+The call began small. 'Ammār ibn Yāsir remembered those days:
 
-Khadīja sought a **trustworthy** man to lead her caravans. Muhammad was recommended, known as "**Al-Ṣādiq Al-Amīn**" (The Truthful, The Trustworthy).
+> **« رَأَيْتُ رَسُولَ اللَّهِ ﷺ وَمَا مَعَهُ إِلاَّ خَمْسَةُ أَعْبُدٍ وَامْرَأَتَانِ وَأَبُو بَكْرٍ »**
+>
+> *"I saw the Messenger of Allah ﷺ, and there was no one with him but five slaves, two women and Abū Bakr."*
+>
+> — **[Al-Bukhari (3660)]**
 
-### B. The Marriage Proposal
-
-**Exceptionally** for that era: **Khadīja** proposed marriage, through her friend Nafīsa bint Munya.
-
-| Detail | Information |
-|--------|-------------|
-| **Muḥammad's age** | 25 years |
-| **Khadīja's age** | 40 years (most common view) |
-| **Dowry (Mahr)** | 20 young camels |
-| **Witnesses** | Banū Hāshim and Banū Asad |
-
-### C. A Blessed Union
-
-Their marriage lasted **25 years** — a period of happiness, loyalty, and mutual support.
-
-**Children of Khadīja with the Prophet ﷺ**:
-
-| Child | Notes |
-|-------|-------|
-| **Al-Qāsim** | Died in infancy, gave the kunya "Abū al-Qāsim" |
-| **'Abd Allāh** | Died in infancy |
-| **Zaynab** | Married Abū al-'Āṣ, mother of Umāma |
-| **Ruqayya** | Married 'Uthmān, emigrated to Abyssinia |
-| **Umm Kulthūm** | Married 'Uthmān after Ruqayya |
-| **Fāṭima** | Most famous, wife of 'Alī, mother of Ḥasan and Ḥusayn |
+Through those hard years in Mecca, Khadīja was at his side. The Prophet ﷺ took no other wife as long as she lived: *"The Prophet ﷺ did not marry any other woman in Khadīja's lifetime, until she died"* (Muslim 2436).
 
 ---
 
-## III. The First Revelation
+## 🕊️ 3. The Greeting of Her Lord
 
-### A. Comfort After Ḥirā'
+One day she was coming towards him, carrying a vessel. The angel Jibrīl saw her coming:
 
-When the Prophet ﷺ descended from the cave of Ḥirā', **terrified** by his first encounter with Jibrīl, he ran to Khadīja.
+> **« أَتَى جِبْرِيلُ النَّبِيَّ ﷺ فَقَالَ يَا رَسُولَ اللَّهِ هَذِهِ خَدِيجَةُ قَدْ أَتَتْ مَعَهَا إِنَاءٌ فِيهِ إِدَامٌ أَوْ طَعَامٌ أَوْ شَرَابٌ، فَإِذَا هِيَ أَتَتْكَ فَاقْرَأْ عَلَيْهَا السَّلاَمَ مِنْ رَبِّهَا وَمِنِّي، وَبَشِّرْهَا بِبَيْتٍ فِي الْجَنَّةِ مِنْ قَصَبٍ، لاَ صَخَبَ فِيهِ وَلاَ نَصَبَ »**
+>
+> *"Jibrīl came to the Prophet ﷺ and said: 'Messenger of Allah, here is Khadīja coming with a vessel containing a relish, or food, or drink. When she reaches you, convey to her the greeting of her Lord and my own, and give her the glad tidings of a house in Paradise made of hollow pearl, where there is neither noise nor fatigue.'"*
+>
+> — **[Al-Bukhari (3820), Muslim (2432)]**
 
-> **Khadīja said**: "*Never! By Allah, Allah will never disgrace you! You maintain family ties, you bear the burdens of the weak, you give to the destitute, you host guests, you help in the trials of life.*"
-
-### B. The First to Believe
-
-> Ibn Isḥāq reports in his *Sīra*: "*Khadīja was the first person to believe in Allah and His Messenger.*"
-
-She **never hesitated**, **never doubted**.
+The Lord of the worlds was sending her His greeting while she carried a meal to her husband. Later, a man of the next generation, Ismā'īl, asked the Companion 'Abd Allāh ibn Abī Awfā whether the Prophet ﷺ had given Khadīja this glad tidings. He replied: *"Yes: a house of hollow pearl, where there is neither noise nor fatigue"* (al-Bukhārī 3819).
 
 ---
 
-## IV. Unconditional Support
+## 👑 4. Among the Best of Women
 
-### A. Financial Support
+'Alī ibn Abī Ṭālib heard the Prophet ﷺ say:
 
-Khadīja put **all her fortune** at the service of Islam:
+> **« خَيْرُ نِسَائِهَا مَرْيَمُ ابْنَةُ عِمْرَانَ، وَخَيْرُ نِسَائِهَا خَدِيجَةُ »**
+>
+> *"The best of the women of her time is Mary, daughter of 'Imrān, and the best of the women of her time is Khadīja."*
+>
+> — **[Al-Bukhari (3432), Muslim (2430)]**
 
-- Financing poor Muslims
-- Freeing persecuted slaves (like Bilāl)
-- Supporting during the Banū Hāshim boycott
+Ibn 'Abbās relates that one day the Prophet ﷺ drew four lines on the ground and asked: *"Do you know what this is?"* They said: *"Allah and His Messenger know best."* He said:
 
-### B. The Salām from Allah
+> **« أَفْضَلُ نِسَاءِ أَهْلِ الْجَنَّةِ: خَدِيجَةُ بِنْتُ خُوَيْلِدٍ، وَفَاطِمَةُ بِنْتُ مُحَمَّدٍ، وَآسِيَةُ بِنْتُ مُزَاحِمٍ امْرَأَةُ فِرْعَوْنَ، وَمَرْيَمُ ابْنَةُ عِمْرَانَ »**
+>
+> *"The best women of the people of Paradise are Khadīja daughter of Khuwaylid, Fāṭima daughter of Muḥammad, Āsiya daughter of Muzāḥim, the wife of Pharaoh, and Mary daughter of 'Imrān."*
+>
+> — **[Musnad Ahmad (2668)]**
 
-A **unique** honor in all of human history:
-
-> **Hadith**: Jibrīl said to the Prophet ﷺ: "*Here is Khadīja coming with a vessel. When she arrives, convey to her greetings from her Lord and from me, and give her glad tidings of a house in Paradise made of pearls (qaṣab), wherein there will be no noise nor fatigue.*"
-> — *Reported by Al-Bukhārī (3820) and Muslim (2432)*
-
-**Remarkable points**:
-1. Allah **Himself** sends greetings — unprecedented honor
-2. Jibrīl adds **his own** greetings
-3. Promised a dwelling in Paradise **during her lifetime**
+Al-Arna'ūṭ judges its chain authentic (*Musnad Aḥmad*, ar-Risāla edition, vol. 4 p. 409).
 
 ---
 
-## V. The Boycott and Final Years
+## ⏳ 5. Her Departure
 
-### A. Three Years of Suffering (617-619 CE)
-
-When Quraysh boycotted the Banū Hāshim, Khadīja — then about 63 years old — **refused to leave** her husband and shared their exile in the valley of Abū Ṭālib.
-
-### B. The Death of Khadīja (619 CE)
-
-Khadīja died **three years before the Hijra**, a few days after Abū Ṭālib's death. That year was named "**'Ām al-Ḥuzn**" (Year of Sorrow).
-
-> **Hadith**: The Prophet ﷺ said: "*She believed in me when people denied me. She supported me with her wealth when people deprived me. And Allah granted me children from her when He denied me children from other women.*"
-> — *Reported by Aḥmad (24864)*
+Khadīja died in Mecca, before the emigration. 'Urwa ibn az-Zubayr said: *"Khadīja died three years before the Prophet ﷺ left for Medina"* (al-Bukhārī 3896). She did not see Medina, nor the victories that followed. She had given in the hardest years.
 
 ---
 
-## VI. The Prophet's ﷺ Eternal Love
+## 💞 6. A Love That Does Not Fade
 
-### A. Loyalty After Death
+'Ā'isha, who never knew her, was jealous of her all her life:
 
-Even after marrying other wives, the Prophet ﷺ **never forgot** Khadīja:
+> **« مَا غِرْتُ عَلَى أَحَدٍ مِنْ نِسَاءِ النَّبِيِّ ﷺ مَا غِرْتُ عَلَى خَدِيجَةَ، وَمَا رَأَيْتُهَا، وَلَكِنْ كَانَ النَّبِيُّ ﷺ يُكْثِرُ ذِكْرَهَا، وَرُبَّمَا ذَبَحَ الشَّاةَ، ثُمَّ يُقَطِّعُهَا أَعْضَاءً، ثُمَّ يَبْعَثُهَا فِي صَدَائِقِ خَدِيجَةَ، فَرُبَّمَا قُلْتُ لَهُ كَأَنَّهُ لَمْ يَكُنْ فِي الدُّنْيَا امْرَأَةٌ إِلاَّ خَدِيجَةُ. فَيَقُولُ إِنَّهَا كَانَتْ وَكَانَتْ، وَكَانَ لِي مِنْهَا وَلَدٌ »**
+>
+> *"I was not jealous of any of the wives of the Prophet ﷺ as I was of Khadīja, though I never saw her. But the Prophet ﷺ mentioned her often. Sometimes he would slaughter a sheep, cut it into pieces and send them to Khadīja's friends. I would sometimes say to him: 'It is as if there had never been any woman in the world but Khadīja!' He would answer: 'She was this and she was that, and it was from her that I had children.'"*
+>
+> — **[Al-Bukhari (3818)]**
 
-> **Hadith**: 'Āisha said: "*I was never as jealous of any woman as I was of Khadīja, though I never saw her, because of how often the Prophet ﷺ mentioned her.*"
-> — *Reported by Al-Bukhārī (3818)*
+One day, when she had angered him by speaking of Khadīja, he simply answered: *"I have been granted her love"* (Muslim 2435). And when Hāla, Khadīja's sister, once asked to come in, her voice reminded him of his wife:
 
-### B. Honoring Her Loved Ones
+> **« اسْتَأْذَنَتْ هَالَةُ بِنْتُ خُوَيْلِدٍ أُخْتُ خَدِيجَةَ عَلَى رَسُولِ اللَّهِ ﷺ فَعَرَفَ اسْتِئْذَانَ خَدِيجَةَ فَارْتَاحَ لِذَلِكَ فَقَالَ اللَّهُمَّ هَالَةُ بِنْتُ خُوَيْلِدٍ . فَغِرْتُ فَقُلْتُ وَمَا تَذْكُرُ مِنْ عَجُوزٍ مِنْ عَجَائِزِ قُرَيْشٍ حَمْرَاءِ الشِّدْقَيْنِ هَلَكَتْ فِي الدَّهْرِ فَأَبْدَلَكَ اللَّهُ خَيْرًا مِنْهَا »**
+>
+> *"Hāla bint Khuwaylid, Khadīja's sister, asked permission to come in to the Messenger of Allah ﷺ. He recognised Khadīja's way of asking, and it gladdened him. He said: 'O Allah! It is Hāla bint Khuwaylid!' I was jealous and said: 'What do you keep recalling of an old woman of Quraysh, with reddened corners of the mouth, who perished long ago, when Allah has given you better than her?'"*
+>
+> — **[Muslim (2437)]**
 
-| Gesture | Description |
-|---------|-------------|
-| **Her friends** | The Prophet ﷺ would send meat to their homes |
-| **Her sister Hāla** | Welcomed warmly because her voice resembled Khadīja's |
-| **Her memory** | Regularly mentioned with praise |
-
----
-
-## VII. Merits and Unique Rank
-
-### A. Among the Best Women
-
-> **Hadith**: The Prophet ﷺ said: "*The best women of Paradise are: Khadīja bint Khuwaylid, Fāṭima bint Muḥammad, Maryam bint 'Imrān, and Āsiya bint Muzāḥim (wife of Pharaoh).*"
-> — *Reported by Aḥmad (2903)*
-
-### B. Comparison with Others
-
-| Aspect | Khadīja رضي الله عنها |
-|--------|------------------------|
-| **First believer** | Yes — before any man |
-| **Salām from Allah** | Unique in history |
-| **Mother of surviving lineage** | Only wife whose descendants survived |
-| **25 years of exclusivity** | The Prophet married no one else during her lifetime |
+The hadith ends there. But you have already read, above, the answer he gave each time: *"She was this and she was that"* (al-Bukhārī 3818).
 
 ---
 
-## Conclusion: The Queen of the Believers
+## 📚 What This Lesson Teaches Us
 
-Khadīja bint Khuwaylid رضي الله عنها remains for eternity the **first lady of Islam**. Without her, the early days of revelation would have been infinitely more difficult. Her love, faith, intelligence, and sacrifice laid the foundations of the world's greatest religion.
-
-> **"By Allah, He never gave me better than her."**
-> — *Prophet Muḥammad ﷺ*
-
----
-
-## Key Takeaways
-
-| # | Point |
-|---|-------|
-| 1 | **First believer** in Islam — before any man |
-| 2 | **Prosperous** and independent businesswoman |
-| 3 | Received the **salām from Allah** through Jibrīl — unique honor |
-| 4 | Mother of **all surviving children** of the Prophet ﷺ |
-| 5 | The Prophet ﷺ **honored her throughout his life** after her death |
+| Lesson | The text |
+|--------|----------|
+| 🤝 **Steadying someone in fear** | *"Never, by Allah! Allah will never disgrace you"* (al-Bukhārī 3) |
+| 🔎 **Judging by deeds** | Kinship, the weak, the destitute, the guest (al-Bukhārī 3) |
+| 🧭 **Asking someone who knows** | She took him to Waraqa (al-Bukhārī 3) |
+| 🕊️ **Service seen from above** | The greeting of her Lord while she carried a meal (al-Bukhārī 3820) |
+| 🌹 **Faithfulness** | The pieces of mutton sent to her friends (al-Bukhārī 3818) |
 
 ---
 
-**May Allah be pleased with her**
-*رضي الله عنها وأرضاها*
+## 💭 Reflection
+
+On the night the Prophet ﷺ was afraid, Khadīja did not lecture him: she reminded him of the good he did. Who around you is going through a fear right now? What real good, seen with your own eyes, could you remind them of today?
+
+---
+
+## 📚 Sources and References
+
+| Work | Author |
+|------|--------|
+| **Sahih Al-Bukhari** — no. 3, 3432, 3660, 3818, 3819, 3820 and 3896 | Imam Al-Bukhari |
+| **Sahih Muslim** — no. 2430, 2432, 2435, 2436 and 2437 | Imam Muslim |
+| **Musnad Ahmad** — no. 2668, ar-Risāla edition, with al-Arna'ūṭ's verdicts | Imam Ahmad |
+
+> 💡 **Where do these words come from?** Every account in this lesson comes from the Quran or the collections of hadith, with its number; the chain from the Musnad is judged by al-Arna'ūṭ (vol. 4 p. 409). We have removed what comes only from the books of Sīra: the journey to Syria with Maysara, the monk and the angels giving him shade, the ages at marriage (25 and 40), the dowry of twenty camels, Nafīsa as go-between, the guardian, the nickname "princess of Quraysh", her previous marriages, the table of children, the sale of her wealth during the boycott and the name "year of sorrow". We have also removed the sentence of Ibn Isḥāq, the one attributed to adh-Dhahabī without a reference, and the hadith "she believed in me when people disbelieved in me" (Musnad Aḥmad 24864): its chain passes through Mujālid ibn Sa'īd, a weak narrator, and al-Arna'ūṭ only accepts it as supporting evidence (vol. 41 p. 356). The hadith of the four women was cited as "Aḥmad 2903": its number is 2668. To go further, study the Sīra with a teacher: draw close to the scholars and trusted teachers of your town, and put your questions to them. ﴿ So ask the people of the message if you do not know ﴾ [An-Nahl : 43]
+
+---
+
+**رضي الله عنها وأرضاها**
 `;
