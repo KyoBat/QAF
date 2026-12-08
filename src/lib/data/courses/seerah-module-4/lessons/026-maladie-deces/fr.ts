@@ -123,6 +123,7 @@ Un récipient d'eau est devant lui. Il y plonge les mains et s'essuie le visage 
 | Ce que disent les textes | Source |
 |---------------------------|--------|
 | Un **lundi** | 'Ā'isha à Abū Bakr (al-Bukhārī 1387) |
+| En **rabī' al-awwal** de l'an 11, *« sans divergence, presque un consensus »* ; le 12 du mois selon Ibn Isḥāq et la majorité | Ibn Ḥajar, *Fatḥ al-Bārī*, éd. as-Salafiyya, t. 8, p. 129-130 |
 | Chez 'Ā'isha, *« dans ma maison, le jour qui m'était réservé, entre ma poitrine et ma gorge »* | al-Bukhārī 4449 |
 | À **soixante-trois ans** | 'Ā'isha (al-Bukhārī 3536) |
 

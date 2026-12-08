@@ -25,6 +25,8 @@ D'habitude, le Prophète ﷺ ne dévoilait pas sa destination. Cette fois, Ka'b 
 
 Combien étaient-ils ? Dans une autre transmission du même récit, Ka'b dit : *« plus de dix mille »* (Muslim 2769). Et le moment était le pire pour partir : l'expédition eut lieu *« quand les fruits étaient mûrs et l'ombre agréable, et j'y étais plus enclin »*, avoue-t-il (Muslim 2769).
 
+Les savants de la Sîra précisent : l'expédition eut lieu en rajab de l'an 9, l'armée comptait trente mille hommes et dix mille chevaux, et le Prophète ﷺ resta à Tabuk une vingtaine de nuits, en raccourcissant la prière (Ibn al-Qayyim, *Zād al-Ma'ād*, éd. ar-Risāla, t. 3, p. 460 et 463).
+
 Contre qui ? Az-Zuhrī, qui transmet ce récit, l'introduit chez Muslim par ces mots : *« Puis le Messager d'Allah ﷺ fit l'expédition de Tabuk ; il voulait les Byzantins et les Arabes chrétiens du Shām. »* (Muslim 2769)
 
 Le Coran a donné un nom à ces jours :
@@ -340,6 +342,7 @@ Plus de quatre-vingts hommes sont venus s'excuser en jurant. Ka'b n'avait aucune
 | **Sahih Al-Bukhari** — n° 1415, 1481, 2778, 2843, 3161, 3176, 3378, 3379, 4415, 4416, 4418, 4419 et 4423 | Imam Al-Bukhari |
 | **Sahih Muslim** — n° 27, 706, 1392, 1649, 1895, 2404 et 2769 | Imam Muslim |
 | **Fatḥ al-Bārī** | Ibn Ḥajar al-'Asqalānī |
+| **Zād al-Ma'ād** (éd. ar-Risāla) — t. 3, p. 460 et 463 | Ibn al-Qayyim |
 
 ---
 

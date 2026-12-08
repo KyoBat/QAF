@@ -25,6 +25,8 @@ Usually, the Prophet ﷺ did not reveal his destination. This time, Ka'b remembe
 
 How many were they? In another transmission of the same account, Ka'b says: *"more than ten thousand"* (Muslim 2769). And it was the worst time to leave: the expedition took place *"when the fruits were ripe and the shade pleasant, and I was more inclined to them"*, he admits (Muslim 2769).
 
+The scholars of the Sīra specify: the expedition took place in Rajab of year 9, the army numbered thirty thousand men and ten thousand horses, and the Prophet ﷺ stayed at Tabuk some twenty nights, shortening the prayer (Ibn al-Qayyim, *Zād al-Ma'ād*, ar-Risāla ed., vol. 3, p. 460 and 463).
+
 Against whom? Az-Zuhrī, who transmits this account, introduces it in Muslim with these words: *"Then the Messenger of Allah ﷺ undertook the expedition of Tabuk; he intended the Byzantines and the Christian Arabs of Syria."* (Muslim 2769)
 
 The Qur'an gave these days a name:
@@ -340,6 +342,7 @@ More than eighty men came to excuse themselves under oath. Ka'b had no excuse, a
 | **Sahih Al-Bukhari** — no. 1415, 1481, 2778, 2843, 3161, 3176, 3378, 3379, 4415, 4416, 4418, 4419 and 4423 | Imam Al-Bukhari |
 | **Sahih Muslim** — no. 27, 706, 1392, 1649, 1895, 2404 and 2769 | Imam Muslim |
 | **Fatḥ al-Bārī** | Ibn Ḥajar al-'Asqalānī |
+| **Zād al-Ma'ād** (ar-Risāla ed.) — vol. 3, p. 460 and 463 | Ibn al-Qayyim |
 
 ---
 

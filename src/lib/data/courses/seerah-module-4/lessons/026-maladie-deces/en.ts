@@ -123,6 +123,7 @@ A vessel of water is in front of him. He dips his hands in it and wipes his face
 | What the texts say | Source |
 |--------------------|--------|
 | A **Monday** | 'Ā'isha to Abū Bakr (al-Bukhārī 1387) |
+| In **Rabī' al-Awwal** of year 11, *"without disagreement, almost a consensus"*; the 12th of the month according to Ibn Isḥāq and the majority | Ibn Ḥajar, *Fatḥ al-Bārī*, as-Salafiyya ed., vol. 8, p. 129-130 |
 | At 'Ā'isha's, *"in my house, on my day, between my chest and my throat"* | al-Bukhārī 4449 |
 | At **sixty-three years** | 'Ā'isha (al-Bukhārī 3536) |
 
