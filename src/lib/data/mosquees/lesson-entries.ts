@@ -625,9 +625,9 @@ export const lessonEntries: BankEntry[] = [
     lessonId: 'seerah-030-suivre-prophete',
     kind: 'lesson',
     question: {
-      fr: "Suivre le Prophète ﷺ, est-ce imiter chacun de ses gestes ? Les savants distinguent ce qui relève du culte de ce qui relève de l'habitude — où passe la ligne ?",
-      ar: 'أَاتّباعُ النبيِّ ﷺ أن تُحاكيَ كلَّ فعلٍ فعله؟ فرَّق العلماءُ بين ما فعله تعبُّدًا وما فعله عادةً — فأين يمرُّ هذا الحدّ؟',
-      en: 'Does following the Prophet ﷺ mean imitating every single thing he did? The scholars distinguish acts of worship from acts of habit — where does the line fall?',
+      fr: "Trois hommes voulaient prier toute la nuit, jeûner sans jamais rompre et ne jamais se marier. Le Prophète ﷺ leur a répondu par une phrase qui change tout : laquelle ?",
+      ar: 'ثلاثة رجال أرادوا أن يقوموا الليل أبدًا، ويصوموا الدهر، ولا يتزوّجوا. فأجابهم النبيّ ﷺ بجملةٍ تغيّر كلَّ شيء: فما هي؟',
+      en: 'Three men wanted to pray all night, fast without ever breaking it and never marry. The Prophet ﷺ answered them with a sentence that changes everything: which one?',
     },
   },
   {
