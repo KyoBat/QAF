@@ -30,7 +30,7 @@ A saying attributed to the Prophet ﷺ reaches you. Before acting on it or passi
 
 ### 🔷 The Great Division
 
-Ibn Hajar writes in Nukhbat al-Fikar, about reports transmitted through a limited number of routes (ahad): **"Among them are the accepted and the rejected."**
+Ibn Hajar writes in Nukhbat al-Fikar (p. 721), about reports transmitted through a limited number of routes (ahad): **"Among them are the accepted and the rejected."**
 
 | Category | Types | Status |
 |----------|-------|--------|
@@ -46,7 +46,7 @@ Ibn Hajar writes in Nukhbat al-Fikar, about reports transmitted through a limite
 
 > **"The sahih hadith is the musnad hadith whose isnad is connected, through the transmission of an upright and precise person from an upright and precise person, up to its end, and which is neither anomalous (shadhdh) nor defective (mu'allal)."**
 >
-> — **Ibn as-Salah, Ma'rifat anwa' 'ulum al-hadith**
+> — **Ibn as-Salah, Ma'rifat anwa' 'ulum al-hadith**, p. 11-12
 
 Then he adds: **"This is the hadith judged authentic without disagreement among the people of hadith."**
 
@@ -54,19 +54,19 @@ Then he adds: **"This is the hadith judged authentic without disagreement among 
 
 > **"The ahad report transmitted by an upright person of complete precision, with a connected chain, without hidden defect or anomaly: that is the sahih in itself."**
 >
-> — **Ibn Hajar, Nukhbat al-Fikar**
+> — **Ibn Hajar, Nukhbat al-Fikar**, p. 722
 
 ### 📊 The Five Conditions of the Sahih
 
 | # | Condition | Meaning |
 |---|-----------|---------|
 | 1️⃣ | **A connected chain** | Each transmitter received it from the one before him |
-| 2️⃣ | **The transmitter's uprightness** ('adala) | Ibn as-Salah: **"That he be Muslim, adult, of sound mind, free of the causes of sinfulness and of what ruins dignity"** |
-| 3️⃣ | **The transmitter's precision** (dabt) | Ibn as-Salah: **"Alert and not heedless; memorising well if he narrates from memory; keeping his book accurately if he narrates from his book"** |
+| 2️⃣ | **The transmitter's uprightness** ('adala) | Ibn as-Salah (*Ma'rifat anwa' 'ulum al-hadith*, p. 104): **"That he be Muslim, adult, of sound mind, free of the causes of sinfulness and of what ruins dignity"** |
+| 3️⃣ | **The transmitter's precision** (dabt) | Ibn as-Salah (*Ma'rifat anwa' 'ulum al-hadith*, p. 104): **"Alert and not heedless; memorising well if he narrates from memory; keeping his book accurately if he narrates from his book"** |
 | 4️⃣ | **Absence of anomaly** (shudhudh) | That the reliable transmitter does not contradict someone more solid than him |
 | 5️⃣ | **Absence of hidden defect** ('illa) | That there is no hidden defect that ruins the hadith |
 
-### 🔷 The Ranks of the Sahih According to Ibn as-Salah
+### 🔷 The Ranks of the Sahih According to Ibn as-Salah (*Ma'rifat anwa' 'ulum al-hadith*, p. 27)
 
 | Rank | Description |
 |------|-------------|
@@ -78,7 +78,7 @@ Then he adds: **"This is the hadith judged authentic without disagreement among 
 | **6** | Sahih according to Muslim's condition, which he did not report |
 | **7** | Sahih according to others, without meeting the condition of either of them |
 
-> 💡 Ibn Hajar writes in the Nukhba: **"Its ranks vary according to the degree of these qualities; this is why the Sahih of al-Bukhari was put first, then Muslim's, then what meets their conditions."**
+> 💡 Ibn Hajar writes in the Nukhba (p. 722): **"Its ranks vary according to the degree of these qualities; this is why the Sahih of al-Bukhari was put first, then Muslim's, then what meets their conditions."**
 
 ---
 
@@ -88,7 +88,7 @@ Then he adds: **"This is the hadith judged authentic without disagreement among 
 
 > **"If the precision is lighter: it is the hasan in itself; and, through the multiplicity of its routes, it becomes sahih."**
 >
-> — **Ibn Hajar, Nukhbat al-Fikar**
+> — **Ibn Hajar, Nukhbat al-Fikar**, p. 722
 
 ### 📊 What Distinguishes It from the Sahih
 
@@ -105,14 +105,14 @@ Then he adds: **"This is the hadith judged authentic without disagreement among 
 | Kind | Meaning |
 |------|---------|
 | **Hasan in itself** (li-dhatihi) | Its transmitter is upright, of lighter precision, with the other conditions |
-| **Hasan through others** (li-ghayrihi) | Ibn Hajar, in the Nukhba: **"When the one with poor memory is corroborated by a route that counts, and likewise the one of unknown condition (mastur), the mursal and the mudallas, their hadith becomes hasan, not in itself, but through the whole."** |
+| **Hasan through others** (li-ghayrihi) | Ibn Hajar, in the Nukhba (p. 724): **"When the one with poor memory is corroborated by a route that counts, and likewise the one of unknown condition (mastur), the mursal and the mudallas, their hadith becomes hasan, not in itself, but through the whole."** |
 
 ### 📌 The Standing of the Hasan
 
 | Scholar | Saying | Source |
 |---------|--------|--------|
-| **Al-Khattabi** | *"The hasan is the one whose origin is known and whose transmitters are well known. Most hadiths revolve around it; it is the one most scholars accept and the jurists generally use."* | Reported by Ibn as-Salah |
-| **Ibn as-Salah** | *"The book of Abu 'Isa at-Tirmidhi is a reference for knowing the hasan hadith: he is the one who made its name known and mentioned it often in his Jami'."* | Ma'rifat anwa' 'ulum al-hadith |
+| **Al-Khattabi** | *"The hasan is the one whose origin is known and whose transmitters are well known. Most hadiths revolve around it; it is the one most scholars accept and the jurists generally use."* | Reported by Ibn as-Salah (*Ma'rifat anwa' 'ulum al-hadith*, p. 29-30) |
+| **Ibn as-Salah** | *"The book of Abu 'Isa at-Tirmidhi is a reference for knowing the hasan hadith: he is the one who made its name known and mentioned it often in his Jami'."* | Ma'rifat anwa' 'ulum al-hadith, p. 35 |
 
 <div class="scene-box">
 
@@ -120,7 +120,7 @@ Then he adds: **"This is the hadith judged authentic without disagreement among 
 
 The hadith of Muhammad ibn 'Amr, from Abu Salama, from Abu Hurayra: the Messenger of Allah ﷺ said: "Were it not that I would burden my ummah, I would have ordered them to use the siwak at every prayer" [At-Tirmidhi 22].
 
-Ibn as-Salah explains: **"Muhammad ibn 'Amr ibn 'Alqama is well known for truthfulness and integrity, but he was not among the people of mastery… So his hadith is hasan from this angle. Then, since it was also reported through other routes, what we feared from his poor memory disappeared, that small deficiency was made good, and this isnad became sound and joined the rank of the sahih."**
+Ibn as-Salah (*Ma'rifat anwa' 'ulum al-hadith*, p. 34-35) explains: **"Muhammad ibn 'Amr ibn 'Alqama is well known for truthfulness and integrity, but he was not among the people of mastery… So his hadith is hasan from this angle. Then, since it was also reported through other routes, what we feared from his poor memory disappeared, that small deficiency was made good, and this isnad became sound and joined the rank of the sahih."**
 
 </div>
 
@@ -132,20 +132,20 @@ Ibn as-Salah explains: **"Muhammad ibn 'Amr ibn 'Alqama is well known for truthf
 
 > **"Every hadith that combines neither the qualities of the sahih hadith nor those of the hasan hadith mentioned above is a da'if (weak) hadith."**
 >
-> — **Ibn as-Salah, Ma'rifat anwa' 'ulum al-hadith**
+> — **Ibn as-Salah, Ma'rifat anwa' 'ulum al-hadith**, p. 40-41
 
 ### 📊 The Causes of Rejection According to Ibn Hajar
 
-He writes in the Nukhba: **"The rejected is rejected either because of a drop (in the isnad) or because of a criticism."**
+He writes in the Nukhba (p. 722): **"The rejected is rejected either because of a drop (in the isnad) or because of a criticism."**
 
-| Cause | Detail in the Nukhba |
+| Cause | Detail in the Nukhba, p. 722-723 |
 |-------|----------------------|
 | **A drop in the isnad** | The mu'allaq, the mursal, the mu'dal, the munqati', and the mudallas |
 | **A criticism of the transmitter** | **"His lying, or being suspected of it, or the enormity of his errors, or his heedlessness, or his sinfulness, or his mistakes, or his contradiction, or his being unknown, or his innovation, or his poor memory"** |
 
 ### 🔷 A Weakness That Can Be Repaired, and One That Cannot
 
-Ibn as-Salah writes: **"Not every weakness in a hadith disappears because it comes through several routes: that varies."**
+Ibn as-Salah (*Ma'rifat anwa' 'ulum al-hadith*, p. 33-34) writes: **"Not every weakness in a hadith disappears because it comes through several routes: that varies."**
 
 | Kind of weakness | Ibn as-Salah's verdict |
 |------------------|------------------------|
@@ -155,13 +155,13 @@ Ibn as-Salah writes: **"Not every weakness in a hadith disappears because it com
 
 ### 📌 Can One Act on a Da'if Hadith?
 
-Ibn as-Salah writes: **"It is permitted, among the people of hadith and others, to be lenient regarding chains and to narrate the kinds of weak hadiths other than the fabricated… outside the attributes of Allah and the rulings of the Shari'ah, the lawful and the unlawful, and so on. This concerns exhortations, stories and the merits of deeds."**
+Ibn as-Salah (*Ma'rifat anwa' 'ulum al-hadith*, p. 103) writes: **"It is permitted, among the people of hadith and others, to be lenient regarding chains and to narrate the kinds of weak hadiths other than the fabricated… outside the attributes of Allah and the rulings of the Shari'ah, the lawful and the unlawful, and so on. This concerns exhortations, stories and the merits of deeds."**
 
 | Field | Verdict |
 |-------|---------|
 | **Belief** | ❌ The da'if is not evidence |
 | **Rulings: lawful and unlawful** | ❌ The da'if is not evidence |
-| **Exhortations and merits of deeds** | ⚠️ Some scholars were lenient in narrating it, as Ibn as-Salah reports |
+| **Exhortations and merits of deeds** | ⚠️ Some scholars were lenient in narrating it, as Ibn as-Salah (*Ma'rifat anwa' 'ulum al-hadith*, p. 103) reports |
 
 > 💡 **Our method on this site**: we keep to the sahih and the hasan, following the words of Imam Muslim quoted at the start of this lesson.
 
@@ -173,7 +173,7 @@ Ibn as-Salah writes: **"It is permitted, among the people of hadith and others, 
 
 > **"Know that the fabricated hadith is the worst of the weak hadiths. It is not permitted for anyone who knows its status to narrate it, in any sense whatsoever, without stating at the same time that it is fabricated."**
 >
-> — **Ibn as-Salah, Ma'rifat anwa' 'ulum al-hadith**
+> — **Ibn as-Salah, Ma'rifat anwa' 'ulum al-hadith**, p. 98
 
 ### ⚠️ The Gravity
 
@@ -183,7 +183,7 @@ Ibn as-Salah writes: **"It is permitted, among the people of hadith and others, 
 
 ### 📊 How Is Fabrication Recognised?
 
-Ibn as-Salah writes: **"A hadith is known to be fabricated by the admission of its fabricator, or by what amounts to his admission. The scholars also understand fabrication from an indication in the state of the transmitter or of what is narrated: long hadiths have been fabricated whose poor wording and meaning bear witness to their fabrication."**
+Ibn as-Salah (*Ma'rifat anwa' 'ulum al-hadith*, p. 98-99) writes: **"A hadith is known to be fabricated by the admission of its fabricator, or by what amounts to his admission. The scholars also understand fabrication from an indication in the state of the transmitter or of what is narrated: long hadiths have been fabricated whose poor wording and meaning bear witness to their fabrication."**
 
 | Sign | Meaning |
 |------|---------|
@@ -197,7 +197,7 @@ Ibn as-Salah writes: **"A hadith is known to be fabricated by the admission of i
 
 ## 🕌 The Vocabulary of Jarh wa Ta'dil
 
-### 📊 The Twelve Ranks According to Ibn Hajar (Taqrib at-Tahdhib)
+### 📊 The Twelve Ranks According to Ibn Hajar (Taqrib at-Tahdhib, author's introduction)
 
 | Rank | Description | Terms |
 |------|-------------|-------|
@@ -252,15 +252,15 @@ Ibn as-Salah writes: **"A hadith is known to be fabricated by the admission of i
 
 ### Q1: Can one act on a da'if hadith?
 
-> **Answer**: It is evidence neither in belief nor for the lawful and the unlawful. Some people of hadith were lenient in narrating it in exhortations and the merits of deeds, as Ibn as-Salah reports. We keep to what is established.
+> **Answer**: It is evidence neither in belief nor for the lawful and the unlawful. Some people of hadith were lenient in narrating it in exhortations and the merits of deeds, as Ibn as-Salah (*Ma'rifat anwa' 'ulum al-hadith*, p. 103) reports. We keep to what is established.
 
 ### Q2: What is the difference between the da'if and the mawdu'?
 
-> **Answer**: The da'if falls short of the conditions of acceptance, but may have a basis. The mawdu' is an **invented lie**: it is the worst of the weak hadiths, as Ibn as-Salah says.
+> **Answer**: The da'if falls short of the conditions of acceptance, but may have a basis. The mawdu' is an **invented lie**: it is the worst of the weak hadiths, as Ibn as-Salah (*Ma'rifat anwa' 'ulum al-hadith*, p. 98) says.
 
 ### Q3: Who judges the hadiths?
 
-> **Answer**: The hadith scholars. Ibn as-Salah says that the way to know the sahih and the hasan now lies in **referring to the two Sahihs and the other reference books**. Ordinary people rely on the verdicts of the scholars.
+> **Answer**: The hadith scholars. Ibn as-Salah (*Ma'rifat anwa' 'ulum al-hadith*, p. 29) says that the way to know the sahih and the hasan now lies in **referring to the two Sahihs and the other reference books**. Ordinary people rely on the verdicts of the scholars.
 
 ---
 
@@ -291,11 +291,13 @@ Ibn as-Salah writes: **"A hadith is known to be fabricated by the admission of i
 
 | Book | Author | Use |
 |------|--------|-----|
-| *Ma'rifat anwa' 'ulum al-hadith* | Ibn as-Salah | The founding definitions |
-| *Nukhbat al-Fikar* | Ibn Hajar | A complete summary |
-| *Taqrib at-Tahdhib* | Ibn Hajar | The twelve ranks of transmitters |
+| *Ma'rifat anwa' 'ulum al-hadith* (Nur ad-Din 'Itr ed., Dar al-Fikr) — p. 11-12, 27, 29-30, 33-35, 40-41, 98-99 and 103-104 | Ibn as-Salah | The founding definitions |
+| *Nukhbat al-Fikar* (Dar al-Hadith ed., printed after Subul as-Salam, vol. 4) — p. 721-724 | Ibn Hajar | A complete summary |
+| *Taqrib at-Tahdhib* (Muhammad 'Awwama ed., Dar ar-Rashid) — author's introduction | Ibn Hajar | The twelve ranks of transmitters |
 | *Taysir Mustalah al-Hadith* | Mahmud at-Tahhan | A modern textbook |
 | *Ad-Durar as-Saniyya* (dorar.net) | Online encyclopaedia | Searching a hadith and its verdict |
+
+> 💡 **Where do these words come from?** The scholars' words in this lesson were read in the books above, at the volumes and pages given. To go further, study these sources with a teacher: draw close to the scholars and trusted teachers of your town, and put your questions to them. ﴿ So ask the people of the message if you do not know ﴾ [An-Nahl : 43]
 
 ---
 

@@ -31,7 +31,7 @@ A whole science was born from this question. Generation after generation, the sc
 
 ### 🔷 In the Scholars' Terminology
 
-> **Ibn Hajar writes in Nukhbat al-Fikar: "Then the isnad ends either at the Prophet ﷺ, explicitly or implicitly: at his saying, his action or his approval."**
+> **Ibn Hajar writes in Nukhbat al-Fikar (p. 724): "Then the isnad ends either at the Prophet ﷺ, explicitly or implicitly: at his saying, his action or his approval."**
 
 The **marfu'** hadith (raised to the Prophet) is therefore **what is attributed to the Prophet ﷺ: a saying, an action or an approval**. The hadith collections also report his **description** ﷺ, physical and moral.
 
@@ -85,8 +85,8 @@ And whoever conveys must convey what is authentic, and the authentic can only be
 | Term | Meaning | Example |
 |------|---------|---------|
 | **Hadith** | What is attributed to the Prophet ﷺ | "Pray as you have seen me praying" [Al-Bukhari 631] |
-| **Khabar** | Ibn Hajar writes in Nuzhat an-Nazar: **"The khabar, according to the scholars of this discipline, is a synonym of hadith. It has also been said: the hadith is what comes from the Prophet ﷺ, and the khabar what comes from someone else."** | — |
-| **Athar** | Ibn Hajar writes in the Nukhba, about what stops at a Companion (mawquf) or a Successor (maqtu'): **"The last two are called: al-athar."** | The saying of the Successor Ibn Sirin: **"This knowledge is religion"** [Introduction to Sahih Muslim] |
+| **Khabar** | Ibn Hajar writes in Nuzhat an-Nazar (p. 40-41): **"The khabar, according to the scholars of this discipline, is a synonym of hadith. It has also been said: the hadith is what comes from the Prophet ﷺ, and the khabar what comes from someone else."** | — |
+| **Athar** | Ibn Hajar writes in the Nukhba (p. 724), about what stops at a Companion (mawquf) or a Successor (maqtu'): **"The last two are called: al-athar."** | The saying of the Successor Ibn Sirin: **"This knowledge is religion"** [Introduction to Sahih Muslim] |
 | **Sunnah** | The way, the manner of doing | "Whoever turns away from my Sunnah is not of me" [Al-Bukhari 5063] |
 
 > 💡 **Note**: these words overlap in usage. Imam Muslim himself calls a hadith of the Prophet **"the well-known athar"** in the introduction to his Sahih: the hadith "Whoever narrates from me a hadith knowing that it is a lie is one of the liars."
@@ -112,7 +112,7 @@ Muslim says: Muhammad ibn 'Ubayd al-Ghubari narrated to us, Abu 'Awana narrated 
 
 ### 🔷 The Isnad
 
-> **Ibn Hajar writes in Nuzhat an-Nazar: "The isnad is the path that leads to the text (matn)."**
+> **Ibn Hajar writes in Nuzhat an-Nazar (p. 105-106): "The isnad is the path that leads to the text (matn)."**
 
 **The links of this chain:**
 
@@ -127,7 +127,7 @@ Muslim says: Muhammad ibn 'Ubayd al-Ghubari narrated to us, Abu 'Awana narrated 
 
 ### 🔷 The Matn
 
-> **Ibn Hajar writes in Nuzhat an-Nazar: "The matn is the words at which the isnad ends."**
+> **Ibn Hajar writes in Nuzhat an-Nazar (p. 105-106): "The matn is the words at which the isnad ends."**
 
 ---
 
@@ -264,9 +264,11 @@ Muhammad ibn Sirin said: **"They used not to ask about the isnad. Then, when the
 |------|--------|-----|
 | *The introduction to Sahih Muslim* | Imam Muslim | The muhaddithun's method of transmission |
 | *Ma'rifat anwa' 'ulum al-hadith* (Ibn as-Salah's Muqaddima) | Ibn as-Salah | The founding work |
-| *Nukhbat al-Fikar* and its commentary *Nuzhat an-Nazar* | Ibn Hajar | A short, complete text and its explanation |
+| *Nukhbat al-Fikar* and its commentary *Nuzhat an-Nazar* — Nukhba: Dar al-Hadith ed., printed after Subul as-Salam, vol. 4, p. 724; Nuzha: Nur ad-Din 'Itr ed., p. 40-41 and 105-106 | Ibn Hajar | A short, complete text and its explanation |
 | *Tadrib ar-Rawi* | As-Suyuti | An extensive commentary |
 | *Taysir Mustalah al-Hadith* | Mahmud at-Tahhan | A modern textbook |
+
+> 💡 **Where do these words come from?** The scholars' words in this lesson were read in the books above, at the volumes and pages given. To go further, study these sources with a teacher: draw close to the scholars and trusted teachers of your town, and put your questions to them. ﴿ So ask the people of the message if you do not know ﴾ [An-Nahl : 43]
 
 ---
 

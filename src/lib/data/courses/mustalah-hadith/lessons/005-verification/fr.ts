@@ -46,7 +46,7 @@ L'imam Muslim cite ce même verset dans l'introduction de son Sahih pour montrer
 >
 > — **[Al-Bukhari 110]**
 
-Ibn as-Salah dit de ce hadith : **« Nous le considérons comme un exemple de cela »** (du mutawatir), **« car il a été transmis par un très grand nombre de Compagnons, et il est rapporté dans les deux Sahih d'un groupe d'entre eux. »**
+Ibn as-Salah (*Ma'rifat anwa' 'ulum al-hadith*, p. 268-269) dit de ce hadith : **« Nous le considérons comme un exemple de cela »** (du mutawatir), **« car il a été transmis par un très grand nombre de Compagnons, et il est rapporté dans les deux Sahih d'un groupe d'entre eux. »**
 
 > **« Il suffit comme mensonge à quelqu'un de rapporter tout ce qu'il entend. »**
 >
@@ -94,7 +94,7 @@ Ibn as-Salah dit de ce hadith : **« Nous le considérons comme un exemple de ce
 
 ### 🔷 Étape 4 : attention à la façon de citer
 
-Ibn as-Salah écrit : **« Si tu veux rapporter un hadith faible sans son isnad, ne dis pas : "Le Messager d'Allah ﷺ a dit ceci"… Dis plutôt : "Il est rapporté du Messager d'Allah ﷺ ceci"… Tu ne dis "Le Messager d'Allah ﷺ a dit" que pour ce dont l'authenticité t'est apparue. »**
+Ibn as-Salah (*Ma'rifat anwa' 'ulum al-hadith*, p. 103) écrit : **« Si tu veux rapporter un hadith faible sans son isnad, ne dis pas : "Le Messager d'Allah ﷺ a dit ceci"… Dis plutôt : "Il est rapporté du Messager d'Allah ﷺ ceci"… Tu ne dis "Le Messager d'Allah ﷺ a dit" que pour ce dont l'authenticité t'est apparue. »**
 
 ---
 
@@ -162,7 +162,7 @@ Ibn as-Salah écrit : **« Si tu veux rapporter un hadith faible sans son isnad,
 |-------|------|
 | Da'if | Il ne réunit pas les conditions de l'acceptation |
 | Da'if jiddan | Très faible |
-| Munkar | Ibn Hajar, dans la Nukhba : **« Si la contradiction s'accompagne de faiblesse, le préféré est le ma'ruf, et son opposé est le munkar »** |
+| Munkar | Ibn Hajar, dans Nuzhat an-Nazar (p. 72) : **« Si la contradiction s'accompagne de faiblesse, le préféré est appelé le ma'ruf, et son opposé est appelé le munkar »** |
 | Mawdu' | Mensonger |
 | La asla lahu | On ne lui connaît pas de chaîne |
 | Batil | Faux |
@@ -171,7 +171,7 @@ Ibn as-Salah écrit : **« Si tu veux rapporter un hadith faible sans son isnad,
 
 | Terme | Sens |
 |-------|------|
-| **Isnaduhu da'if** | Ibn as-Salah : **« Si tu vois un hadith avec une chaîne faible, tu peux dire : il est faible, en entendant qu'il est faible par cette chaîne ; mais tu ne peux pas dire : il est faible, en entendant que le texte même du hadith est faible du seul fait de la faiblesse de cette chaîne, car il peut être rapporté par une autre chaîne, authentique »** |
+| **Isnaduhu da'if** | Ibn as-Salah (*Ma'rifat anwa' 'ulum al-hadith*, p. 102) : **« Si tu vois un hadith avec une chaîne faible, tu peux dire : il est faible, en entendant qu'il est faible par cette chaîne ; mais tu ne peux pas dire : il est faible, en entendant que le texte même du hadith est faible du seul fait de la faiblesse de cette chaîne, car il peut être rapporté par une autre chaîne, authentique »** |
 | **Mukhtalaf fihi** | Les savants ont divergé sur son jugement |
 | **Fihi maqal** | Il a été critiqué, sans être forcément rejeté |
 
@@ -201,9 +201,9 @@ Les jugements viennent d'*al-Maqasid al-Hasana fi bayan kathir min al-ahadith al
 
 | La phrase | Ce qu'en dit as-Sakhawi |
 |-----------|-------------------------|
-| "Cherchez la science, même en Chine" | **« Il est faible par les deux voies ; Ibn Hibban a même dit : il est faux, sans fondement ; et Ibn al-Jawzi l'a mis parmi les hadiths fabriqués »** |
+| "Cherchez la science, même en Chine" | **« Il est faible par les deux voies ; Ibn Hibban a même dit : il est faux, sans fondement ; et Ibn al-Jawzi l'a mis parmi les hadiths fabriqués »** (*al-Maqasid al-Hasana*, t. 1 p. 390-391) |
 | "L'amour de la patrie fait partie de la foi" | **« Je ne l'ai pas trouvé »** |
-| "La meilleure des choses est celle du milieu" | Rapportée **avec une chaîne inconnue** d'après 'Ali, attribuée au Prophète |
+| "La meilleure des choses est celle du milieu" | Rapportée **avec une chaîne inconnue** d'après 'Ali, attribuée au Prophète (*al-Maqasid al-Hasana*, t. 2 p. 540) |
 
 ### ✅ Des phrases répandues, et le texte établi dans la Sunna
 
@@ -273,7 +273,7 @@ Les jugements viennent d'*al-Maqasid al-Hasana fi bayan kathir min al-ahadith al
 
 ### Q1 : Puis-je utiliser un hadith faible pour encourager au bien ?
 
-> **Réponse** : Certains gens du hadith ont été indulgents pour le rapporter dans les exhortations et les mérites des œuvres, comme le rapporte Ibn as-Salah, à condition de ne pas l'attribuer avec certitude. Le plus sûr est de s'en tenir au sahih et au hasan : ils suffisent largement.
+> **Réponse** : Certains gens du hadith ont été indulgents pour le rapporter dans les exhortations et les mérites des œuvres, comme le rapporte Ibn as-Salah (*Ma'rifat anwa' 'ulum al-hadith*, p. 103), à condition de ne pas l'attribuer avec certitude. Le plus sûr est de s'en tenir au sahih et au hasan : ils suffisent largement.
 
 ### Q2 : Et si je ne trouve pas le hadith ?
 
@@ -313,4 +313,6 @@ Les jugements viennent d'*al-Maqasid al-Hasana fi bayan kathir min al-ahadith al
 > **Muhammad ibn Sirin a dit : « Cette science est religion : regardez donc de qui vous prenez votre religion. »**
 >
 > — **Introduction du Sahih de Muslim**
+
+> 💡 **D'où viennent ces paroles ?** Les paroles de savants de cette leçon ont été lues dans *Ma'rifat anwa' 'ulum al-hadith* d'Ibn as-Salah (éd. Nur ad-Din 'Itr, Dar al-Fikr, p. 102-103 et 268-269), *Nuzhat an-Nazar* d'Ibn Hajar (éd. Nur ad-Din 'Itr, p. 72) et *al-Maqasid al-Hasana* d'as-Sakhawi (éd. Dar al-Maymana, t. 1 p. 390-391 ; t. 2 p. 540). Pour aller plus loin, étudie ces sources auprès d'un maître : rapproche-toi des savants et des enseignants de confiance de ta ville, et pose-leur tes questions. ﴿ Demandez donc aux gens du rappel si vous ne savez pas ﴾ [An-Nahl : 43]
 `;

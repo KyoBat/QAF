@@ -46,7 +46,7 @@ Imam Muslim cites this same verse in the introduction to his Sahih to show that 
 >
 > — **[Al-Bukhari 110]**
 
-Ibn as-Salah says of this hadith: **"We consider it an example of that"** (of the mutawatir), **"for it was transmitted by a great number of Companions, and it is reported in the two Sahihs from a group of them."**
+Ibn as-Salah (*Ma'rifat anwa' 'ulum al-hadith*, p. 268-269) says of this hadith: **"We consider it an example of that"** (of the mutawatir), **"for it was transmitted by a great number of Companions, and it is reported in the two Sahihs from a group of them."**
 
 > **"It is enough of a lie for a person to narrate everything he hears."**
 >
@@ -94,7 +94,7 @@ Ibn as-Salah says of this hadith: **"We consider it an example of that"** (of th
 
 ### 🔷 Step 4: Mind How You Quote
 
-Ibn as-Salah writes: **"If you want to narrate a weak hadith without its isnad, do not say: "The Messenger of Allah ﷺ said such-and-such"… Rather say: "It is narrated from the Messenger of Allah ﷺ such-and-such"… You only say "The Messenger of Allah ﷺ said" for what has become clear to you to be authentic."**
+Ibn as-Salah (*Ma'rifat anwa' 'ulum al-hadith*, p. 103) writes: **"If you want to narrate a weak hadith without its isnad, do not say: "The Messenger of Allah ﷺ said such-and-such"… Rather say: "It is narrated from the Messenger of Allah ﷺ such-and-such"… You only say "The Messenger of Allah ﷺ said" for what has become clear to you to be authentic."**
 
 ---
 
@@ -162,7 +162,7 @@ Ibn as-Salah writes: **"If you want to narrate a weak hadith without its isnad, 
 |------|---------|
 | Da'if | It does not meet the conditions of acceptance |
 | Da'if jiddan | Very weak |
-| Munkar | Ibn Hajar, in the Nukhba: **"If the contradiction comes with weakness, the preferred one is the ma'ruf, and its opposite is the munkar"** |
+| Munkar | Ibn Hajar, in Nuzhat an-Nazar (p. 72): **"If the contradiction comes with weakness, the preferred one is called the ma'ruf, and its opposite is called the munkar"** |
 | Mawdu' | A lie |
 | La asla lahu | No chain is known for it |
 | Batil | False |
@@ -171,7 +171,7 @@ Ibn as-Salah writes: **"If you want to narrate a weak hadith without its isnad, 
 
 | Term | Meaning |
 |------|---------|
-| **Isnaduhu da'if** | Ibn as-Salah: **"If you see a hadith with a weak chain, you may say: it is weak, meaning that it is weak through that chain; but you may not say: it is weak, meaning that the text of the hadith itself is weak merely because that chain is weak, for it may be narrated through another, authentic chain"** |
+| **Isnaduhu da'if** | Ibn as-Salah (*Ma'rifat anwa' 'ulum al-hadith*, p. 102): **"If you see a hadith with a weak chain, you may say: it is weak, meaning that it is weak through that chain; but you may not say: it is weak, meaning that the text of the hadith itself is weak merely because that chain is weak, for it may be narrated through another, authentic chain"** |
 | **Mukhtalaf fihi** | The scholars differed in their verdict on it |
 | **Fihi maqal** | It has been criticised, without necessarily being rejected |
 
@@ -201,9 +201,9 @@ The verdicts come from *al-Maqasid al-Hasana fi bayan kathir min al-ahadith al-m
 
 | The phrase | What as-Sakhawi says |
 |------------|----------------------|
-| "Seek knowledge even in China" | **"It is weak through both routes; Ibn Hibban even said: it is false, without basis; and Ibn al-Jawzi included it among the fabricated hadiths"** |
+| "Seek knowledge even in China" | **"It is weak through both routes; Ibn Hibban even said: it is false, without basis; and Ibn al-Jawzi included it among the fabricated hadiths"** (*al-Maqasid al-Hasana*, vol. 1 p. 390-391) |
 | "Love of the homeland is part of faith" | **"I have not found it"** |
-| "The best of matters is the middle one" | Reported **with an unknown chain** from 'Ali, attributed to the Prophet |
+| "The best of matters is the middle one" | Reported **with an unknown chain** from 'Ali, attributed to the Prophet (*al-Maqasid al-Hasana*, vol. 2 p. 540) |
 
 ### ✅ Common Phrases, and the Text Established in the Sunnah
 
@@ -273,7 +273,7 @@ The verdicts come from *al-Maqasid al-Hasana fi bayan kathir min al-ahadith al-m
 
 ### Q1: Can I use a weak hadith to encourage good?
 
-> **Answer**: Some people of hadith were lenient in narrating it in exhortations and the merits of deeds, as Ibn as-Salah reports, provided it is not attributed with certainty. The safest is to keep to the sahih and the hasan: they are more than enough.
+> **Answer**: Some people of hadith were lenient in narrating it in exhortations and the merits of deeds, as Ibn as-Salah (*Ma'rifat anwa' 'ulum al-hadith*, p. 103) reports, provided it is not attributed with certainty. The safest is to keep to the sahih and the hasan: they are more than enough.
 
 ### Q2: And if I cannot find the hadith?
 
@@ -313,4 +313,6 @@ The verdicts come from *al-Maqasid al-Hasana fi bayan kathir min al-ahadith al-m
 > **Muhammad ibn Sirin said: "This knowledge is religion, so look carefully at whom you take your religion from."**
 >
 > — **Introduction to Sahih Muslim**
+
+> 💡 **Where do these words come from?** The scholars' words in this lesson were read in Ibn as-Salah's *Ma'rifat anwa' 'ulum al-hadith* (Nur ad-Din 'Itr ed., Dar al-Fikr, p. 102-103 and 268-269), Ibn Hajar's *Nuzhat an-Nazar* (Nur ad-Din 'Itr ed., p. 72) and as-Sakhawi's *al-Maqasid al-Hasana* (Dar al-Maymana ed., vol. 1 p. 390-391; vol. 2 p. 540). To go further, study these sources with a teacher: draw close to the scholars and trusted teachers of your town, and put your questions to them. ﴿ So ask the people of the message if you do not know ﴾ [An-Nahl : 43]
 `;

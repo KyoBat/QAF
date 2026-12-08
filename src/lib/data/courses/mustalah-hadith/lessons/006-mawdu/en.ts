@@ -8,7 +8,7 @@ export const content = `# 🚨 الأحاديث الموضوعة — Lies Attrib
 
 > **"Whoever lies about me deliberately, let him take his seat in the Fire."**
 >
-> — **[Al-Bukhari 110]** — a mutawatir hadith, the example Ibn as-Salah gives of the mutawatir
+> — **[Al-Bukhari 110]** — a mutawatir hadith, the example Ibn as-Salah (*Ma'rifat anwa' 'ulum al-hadith*, p. 268-269) gives of the mutawatir
 
 ---
 
@@ -24,18 +24,18 @@ The **mawdu' hadith** is a saying made up by a man, who then dressed it in an is
 
 > **"Know that the fabricated hadith is the worst of the weak hadiths. It is not permitted for anyone who knows its status to narrate it, in any sense whatsoever, without stating at the same time that it is fabricated."**
 >
-> — **Ibn as-Salah, Ma'rifat anwa' 'ulum al-hadith**
+> — **Ibn as-Salah, Ma'rifat anwa' 'ulum al-hadith**, p. 98
 
 | Term | Meaning |
 |------|---------|
 | **Al-mawdu'** | The lying hadith attributed to the Prophet ﷺ |
-| **Al-mukhtalaq, al-masnu'** | Its other names; Ibn as-Salah titles this chapter: **"It is the invented, the manufactured"** |
+| **Al-mukhtalaq, al-masnu'** | Its other names; Ibn as-Salah (*Ma'rifat anwa' 'ulum al-hadith*, p. 98) titles this chapter: **"It is the invented, the manufactured"** |
 | **Al-batil** | What is not authentic |
 | **La asla lahu** | No chain is known for it |
 
 ### 📌 Its Place Among the Rejected Hadiths
 
-Ibn Hajar writes in the Nukhba: **"The criticism concerns either the transmitter's lying, or his being suspected of it, or the enormity of his errors… The first is the mawdu', the second the matruk, the third the munkar according to one view."**
+Ibn Hajar writes in the Nukhba (p. 723): **"The criticism concerns either the transmitter's lying, or his being suspected of it, or the enormity of his errors… The first is the mawdu', the second the matruk, the third the munkar according to one view."**
 
 | Grade | Its cause | Status |
 |-------|-----------|--------|
@@ -53,14 +53,14 @@ Ibn Hajar writes in the Nukhba: **"The criticism concerns either the transmitter
 
 > **"A hadith is known to be fabricated by the admission of its fabricator, or by what amounts to his admission. The scholars also understand fabrication from an indication in the state of the transmitter or of what is narrated: long hadiths have been fabricated whose poor wording and meaning bear witness to their fabrication."**
 >
-> — **Ibn as-Salah, Ma'rifat anwa' 'ulum al-hadith**
+> — **Ibn as-Salah, Ma'rifat anwa' 'ulum al-hadith**, p. 98-99
 
 ### 🔷 Signs in the Isnad
 
 | Sign | Meaning |
 |------|---------|
 | **The fabricator's admission** | He admits he invented it |
-| **A lying transmitter** | Ibn Hajar: the hadith of the one criticised for **his lying** is called the mawdu' |
+| **A lying transmitter** | Ibn Hajar (*Nukhbat al-Fikar*, p. 723): the hadith of the one criticised for **his lying** is called the mawdu' |
 | **No chain** | A phrase that circulates with no known chain |
 
 ### 🔷 Signs in the Text
@@ -81,13 +81,13 @@ Ibn Hajar writes in the Nukhba: **"The criticism concerns either the transmitter
 
 ## 📊 The Categories of Fabricators
 
-Ibn as-Salah writes: **"The fabricators of hadith are of several kinds. The most harmful of them are people affiliated with asceticism, who fabricated hadiths hoping, as they claimed, for reward: people accepted their inventions out of trust in them and reliance on them. Then the great critics of hadith rose to expose their flaws and wipe out their disgrace, praise be to Allah."**
+Ibn as-Salah (*Ma'rifat anwa' 'ulum al-hadith*, p. 99) writes: **"The fabricators of hadith are of several kinds. The most harmful of them are people affiliated with asceticism, who fabricated hadiths hoping, as they claimed, for reward: people accepted their inventions out of trust in them and reliance on them. Then the great critics of hadith rose to expose their flaws and wipe out their disgrace, praise be to Allah."**
 
 <div class="scene-box">
 
 **🎭 A Fabricator's Confession**
 
-Ibn as-Salah reports that Abu 'Isma, **Nuh ibn Abi Maryam**, was asked: where do you get, from 'Ikrima, from Ibn 'Abbas, these hadiths on the merits of the Qur'an, surah by surah? He replied:
+Ibn as-Salah (*Ma'rifat anwa' 'ulum al-hadith*, p. 100) reports that Abu 'Isma, **Nuh ibn Abi Maryam**, was asked: where do you get, from 'Ikrima, from Ibn 'Abbas, these hadiths on the merits of the Qur'an, surah by surah? He replied:
 
 **"I saw that people had turned away from the Qur'an and were busy with the fiqh of Abu Hanifa and the campaign narratives of Muhammad ibn Ishaq; so I fabricated these hadiths for the reward."**
 
@@ -107,7 +107,7 @@ Ibn as-Salah reports that Abu 'Isma, **Nuh ibn Abi Maryam**, was asked: where do
 
 **⚠️ A Mistake Without Intent**
 
-For the one who errs, Ibn as-Salah gives the example of **Thabit ibn Musa the ascetic** in the hadith: "Whoever prays much at night, his face becomes beautiful by day." A pious man who did not intend to lie, and yet a saying that is not the Prophet's ﷺ began to circulate in his name.
+For the one who errs, Ibn as-Salah (*Ma'rifat anwa' 'ulum al-hadith*, p. 99-100) gives the example of **Thabit ibn Musa the ascetic** in the hadith: "Whoever prays much at night, his face becomes beautiful by day." A pious man who did not intend to lie, and yet a saying that is not the Prophet's ﷺ began to circulate in his name.
 
 </div>
 
@@ -119,10 +119,10 @@ For the one who errs, Ibn as-Salah gives the example of **Thabit ibn Musa the as
 
 | The phrase | Its verdict |
 |------------|-------------|
-| "Seek knowledge even in China" | As-Sakhawi, in al-Maqasid al-Hasana: **"It is weak through both routes; Ibn Hibban even said: it is false, without basis; and Ibn al-Jawzi included it among the fabricated hadiths"** |
-| "Love of the homeland is part of faith" | As-Sakhawi: **"I have not found it"** |
-| "Whoever prays much at night, his face becomes beautiful by day" | Ibn as-Salah's example of an unintentional mistake |
-| The long hadith of Ubayy ibn Ka'b on the merits of the Qur'an, surah by surah | Cited by Ibn as-Salah as an example of a fabricated hadith |
+| "Seek knowledge even in China" | As-Sakhawi, in al-Maqasid al-Hasana (vol. 1 p. 390-391): **"It is weak through both routes; Ibn Hibban even said: it is false, without basis; and Ibn al-Jawzi included it among the fabricated hadiths"** |
+| "Love of the homeland is part of faith" | As-Sakhawi (*al-Maqasid al-Hasana*, vol. 2 p. 404): **"I have not found it"** |
+| "Whoever prays much at night, his face becomes beautiful by day" | Ibn as-Salah's example of an unintentional mistake (*Ma'rifat anwa' 'ulum al-hadith*, p. 99-100) |
+| The long hadith of Ubayy ibn Ka'b on the merits of the Qur'an, surah by surah | Cited by Ibn as-Salah (*Ma'rifat anwa' 'ulum al-hadith*, p. 99) as an example of a fabricated hadith |
 
 ### ⚠️ Common Phrases, and What Is Established
 
@@ -130,7 +130,7 @@ For the one who errs, Ibn as-Salah gives the example of **Thabit ibn Musa the as
 |--------------------|---------------------|
 | "Paradise lies under the feet of mothers" | "Stay with her, for Paradise is beneath her feet" [An-Nasa'i 3104] |
 | "Cleanliness is part of faith" | "Purification is half of faith" [Muslim 223] |
-| "The best of matters is the middle one" | As-Sakhawi: reported **with an unknown chain** from 'Ali, attributed to the Prophet |
+| "The best of matters is the middle one" | As-Sakhawi (*al-Maqasid al-Hasana*, vol. 2 p. 540): reported **with an unknown chain** from 'Ali, attributed to the Prophet |
 
 ---
 
@@ -138,7 +138,7 @@ For the one who errs, Ibn as-Salah gives the example of **Thabit ibn Musa the as
 
 | Book | Author | Feature |
 |------|--------|---------|
-| **Al-Mawdu'at** | Ibn al-Jawzi (d. 597 AH) | Among the largest; Ibn as-Salah says of it: **"He put in it many hadiths with no proof that they are fabricated, whose place was among the weak hadiths in general"** |
+| **Al-Mawdu'at** | Ibn al-Jawzi (d. 597 AH) | Among the largest; Ibn as-Salah (*Ma'rifat anwa' 'ulum al-hadith*, p. 99) says of it: **"He put in it many hadiths with no proof that they are fabricated, whose place was among the weak hadiths in general"** |
 | **Al-La'ali' al-Masnu'a** | As-Suyuti (d. 911 AH) | A review of Ibn al-Jawzi's book |
 | **Tanzih ash-Shari'a al-Marfu'a** | Ibn 'Arraq (d. 963 AH) | A collection arranged by chapters |
 | **Al-Fawa'id al-Majmu'a** | Ash-Shawkani (d. 1250 AH) | On fabricated hadiths |
@@ -228,7 +228,7 @@ For the one who errs, Ibn as-Salah gives the example of **Thabit ibn Musa the as
 
 ### Q1: May one quote a fabricated hadith to warn against it?
 
-> **Answer**: Yes, provided one says so. Ibn as-Salah writes: **"It is not permitted for anyone who knows its status to narrate it, in any sense whatsoever, without stating at the same time that it is fabricated."**
+> **Answer**: Yes, provided one says so. Ibn as-Salah (*Ma'rifat anwa' 'ulum al-hadith*, p. 98) writes: **"It is not permitted for anyone who knows its status to narrate it, in any sense whatsoever, without stating at the same time that it is fabricated."**
 
 ### Q2: And the one who passes on a fabricated hadith without knowing?
 
@@ -257,7 +257,7 @@ For the one who errs, Ibn as-Salah gives the example of **Thabit ibn Musa the as
 |---|-------|--------|
 | 1 | **The mawdu'** | The worst of the weak hadiths |
 | 2 | **How to recognise it** | The fabricator's admission, an indication in the transmitter or the text |
-| 3 | **The most dangerous fabricators** | Those affiliated with asceticism, says Ibn as-Salah |
+| 3 | **The most dangerous fabricators** | Those affiliated with asceticism, says Ibn as-Salah (*Ma'rifat anwa' 'ulum al-hadith*, p. 99) |
 | 4 | **Narrating it** | Forbidden, except when stating it is fabricated |
 | 5 | **Protection** | Always verify before sharing |
 
@@ -267,10 +267,13 @@ For the one who errs, Ibn as-Salah gives the example of **Thabit ibn Musa the as
 
 | Book | Author | Use |
 |------|--------|-----|
-| *Ma'rifat anwa' 'ulum al-hadith* | Ibn as-Salah | The twenty-first type: the mawdu' |
+| *Ma'rifat anwa' 'ulum al-hadith* (Nur ad-Din 'Itr ed., Dar al-Fikr) — p. 98-100 and 268-269 | Ibn as-Salah | The twenty-first type: the mawdu' |
 | *Al-Mawdu'at* | Ibn al-Jawzi | An early, extensive reference |
-| *Al-Maqasid al-Hasana* | As-Sakhawi | Hadiths that circulate on people's tongues |
+| *Al-Maqasid al-Hasana* (Dar al-Maymana ed.) — vol. 1 p. 390-391; vol. 2 p. 404 and 540 | As-Sakhawi | Hadiths that circulate on people's tongues |
 | *Silsilat al-Ahadith ad-Da'ifa* | Al-Albani | A modern reference |
+| *Nukhbat al-Fikar* (Dar al-Hadith ed., printed after Subul as-Salam, vol. 4) — p. 723 | Ibn Hajar | Quoted in this lesson |
+
+> 💡 **Where do these words come from?** The scholars' words in this lesson were read in the books above, at the volumes and pages given. To go further, study these sources with a teacher: draw close to the scholars and trusted teachers of your town, and put your questions to them. ﴿ So ask the people of the message if you do not know ﴾ [An-Nahl : 43]
 
 ---
 

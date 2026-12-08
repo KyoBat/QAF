@@ -40,9 +40,9 @@ Then under this title he reported the story of Moses, peace be upon him, asking 
 
 | Term | Definition |
 |------|------------|
-| **The isnad** | Ibn Hajar, in Nuzhat an-Nazar: **"The isnad is the path that leads to the text."** |
+| **The isnad** | Ibn Hajar, in Nuzhat an-Nazar (p. 105-106): **"The isnad is the path that leads to the text."** |
 | **The sanad** | Used in the sense of isnad: the chain of transmitters |
-| **The matn** | Ibn Hajar: **"It is the words at which the isnad ends."** |
+| **The matn** | Ibn Hajar (*Nuzhat an-Nazar*, p. 105-106): **"It is the words at which the isnad ends."** |
 
 ### 🔷 A Real Chain: The First Hadith of Sahih al-Bukhari
 
@@ -75,7 +75,7 @@ Al-Humaydi 'Abdullah ibn az-Zubayr narrated to us: Sufyan narrated to us: Yahya 
 
 ### 🔷 By Connection and Gaps
 
-Ibn Hajar writes in the Nukhba: **"The gap is either at the beginning of the chain, on the author's side, or at its end, after the Successor, or elsewhere. The first is the mu'allaq. The second is the mursal. The third, if two or more transmitters are missing in a row, is the mu'dal; otherwise it is the munqati'."**
+Ibn Hajar writes in the Nukhba (p. 722): **"The gap is either at the beginning of the chain, on the author's side, or at its end, after the Successor, or elsewhere. The first is the mu'allaq. The second is the mursal. The third, if two or more transmitters are missing in a row, is the mu'dal; otherwise it is the munqati'."**
 
 | Type | Definition | Status |
 |------|------------|--------|
@@ -87,7 +87,7 @@ Ibn Hajar writes in the Nukhba: **"The gap is either at the beginning of the cha
 
 ### 🔷 By Number of Routes
 
-Ibn Hajar writes in the Nukhba: **"A report has either routes without a fixed number, or a number limited to more than two, or two, or one. The first is the mutawatir, which gives certain knowledge under its conditions. The second is the mashhur. The third is the 'aziz, which is not a condition of the sahih, contrary to what someone claimed. The fourth is the gharib. All of them, except the first, are ahad."**
+Ibn Hajar writes in the Nukhba (p. 721): **"A report has either routes without a fixed number, or a number limited to more than two, or two, or one. The first is the mutawatir, which gives certain knowledge under its conditions. The second is the mashhur. The third is the 'aziz, which is not a condition of the sahih, contrary to what someone claimed. The fourth is the gharib. All of them, except the first, are ahad."**
 
 | Type | Number of routes | Status |
 |------|------------------|--------|
@@ -104,7 +104,7 @@ Ibn Hajar writes in the Nukhba: **"A report has either routes without a fixed nu
 
 ### 🔷 Their Order According to Ibn Hajar
 
-He writes in the Nukhba: **"The transmission formulas: sami'tu (I heard) and haddathani (he narrated to me); then akhbarani (he informed me) and qara'tu 'alayhi (I read to him); then "it was read to him while I listened"; then anba'ani; then nawalani (he handed me); then shafahani (he told me orally); then kataba ilayya (he wrote to me); then 'an (from) and the like."**
+He writes in the Nukhba (p. 725): **"The transmission formulas: sami'tu (I heard) and haddathani (he narrated to me); then akhbarani (he informed me) and qara'tu 'alayhi (I read to him); then "it was read to him while I listened"; then anba'ani; then nawalani (he handed me); then shafahani (he told me orally); then kataba ilayya (he wrote to me); then 'an (from) and the like."**
 
 | # | Formula | Mode of receiving |
 |---|---------|-------------------|
@@ -119,7 +119,7 @@ He writes in the Nukhba: **"The transmission formulas: sami'tu (I heard) and had
 
 ### 📌 What Is "'An" Worth?
 
-Ibn Hajar writes in the Nukhba: **"The "'an" of a contemporary is understood as hearing, unless it comes from a mudallis. It has also been said: it must be established that they met, even once; and this is the preferred view."**
+Ibn Hajar writes in the Nukhba (p. 725): **"The "'an" of a contemporary is understood as hearing, unless it comes from a mudallis. It has also been said: it must be established that they met, even once; and this is the preferred view."**
 
 > 💡 This is the very question Imam Muslim discussed in the introduction to his Sahih: he was content with being contemporaries, with the possibility of meeting. We will come back to it in the lesson on the six collections.
 
@@ -129,39 +129,39 @@ Ibn Hajar writes in the Nukhba: **"The "'an" of a contemporary is understood as 
 
 ### 🔷 Tadlis (Concealment)
 
-Ibn as-Salah writes: **"Tadlis is of two kinds"**:
+Ibn as-Salah (*Ma'rifat anwa' 'ulum al-hadith*, p. 72-74) writes: **"Tadlis is of two kinds"**:
 
 | Kind | Ibn as-Salah's definition |
 |------|---------------------------|
 | **Tadlis of the isnad** | **"To narrate from someone he met what he did not hear from him, giving the impression that he heard it from him; or from someone he was contemporary with but did not meet, giving the impression that he met him and heard from him"** |
 | **Tadlis of the teachers** | **"To narrate from a teacher a hadith he heard from him, but naming him, giving him a kunya, a lineage or a description by which he is not known, so that he is not recognised"** |
 
-> Ibn Hajar writes in the Nukhba about the mudallis: **"He narrates with a formula that could mean meeting, such as 'an and qala."**
+> Ibn Hajar writes in the Nukhba (p. 723) about the mudallis: **"He narrates with a formula that could mean meeting, such as 'an and qala."**
 
 ### 🔷 Ikhtilat (Confusion)
 
-Ibn Hajar writes in the Nukhba about poor memory: **"If it is permanent, it is the shadhdh according to one view; if it occurs later, it is the mukhtalit."** That is, a transmitter whose memory deteriorated after having been precise.
+Ibn Hajar writes in the Nukhba (p. 724) about poor memory: **"If it is permanent, it is the shadhdh according to one view; if it occurs later, it is the mukhtalit."** That is, a transmitter whose memory deteriorated after having been precise.
 
-| Case | Verdict in Nuzhat an-Nazar |
+| Case | Verdict in Nuzhat an-Nazar, p. 104-105 |
 |------|----------------------------|
 | **What he narrated before the confusion, if it can be distinguished** | ✅ **Accepted** |
 | **What cannot be distinguished** | ⏸️ **Judgement is suspended** |
 
 ### 🔷 Jahala (The Unknown Transmitter)
 
-Ibn Hajar writes in the Nukhba: **"If he is named and only one person narrates from him, he is unknown in person (majhul al-'ayn); if two or more narrate from him without his being declared reliable, he is unknown in condition (majhul al-hal), and that is the mastur."**
+Ibn Hajar writes in the Nukhba (p. 723): **"If he is named and only one person narrates from him, he is unknown in person (majhul al-'ayn); if two or more narrate from him without his being declared reliable, he is unknown in condition (majhul al-hal), and that is the mastur."**
 
 | Kind | Description |
 |------|-------------|
 | **Majhul al-'ayn** | A named transmitter from whom only one narrated |
 | **Majhul al-hal (the mastur)** | Two or more narrated from him, without his being declared reliable |
-| **The mubham** | He is not named at all: "from a man"; Ibn Hajar: **"The mubham is not accepted, even if he is presented with a term of praise, according to the soundest view"** |
+| **The mubham** | He is not named at all: "from a man"; Ibn Hajar (*Nukhbat al-Fikar*, p. 723): **"The mubham is not accepted, even if he is presented with a term of praise, according to the soundest view"** |
 
 ---
 
 ## 📚 The Generations of Transmitters
 
-### 📊 The Twelve Generations According to Ibn Hajar (Taqrib at-Tahdhib)
+### 📊 The Twelve Generations According to Ibn Hajar (Taqrib at-Tahdhib, author's introduction)
 
 | # | Generation | Ibn Hajar's Example |
 |---|------------|---------------------|
@@ -234,11 +234,11 @@ Ibn Hajar writes in the Nukhba: **"If he is named and only one person narrates f
 
 ### Q2: Can a hadith have several chains?
 
-> **Answer**: Yes, these are the **routes** (turuq). Their number strengthens the hadith: Ibn Hajar says of the hasan in itself: **"Through the multiplicity of its routes, it becomes sahih."** But authenticity does not require several routes, as with the hadith "Actions are only by intentions".
+> **Answer**: Yes, these are the **routes** (turuq). Their number strengthens the hadith: Ibn Hajar (*Nukhbat al-Fikar*, p. 722) says of the hasan in itself: **"Through the multiplicity of its routes, it becomes sahih."** But authenticity does not require several routes, as with the hadith "Actions are only by intentions".
 
 ### Q3: What does "muttafaq 'alayhi" mean?
 
-> **Answer**: A hadith reported by both **al-Bukhari and Muslim**: it is the first rank of the sahih according to Ibn as-Salah.
+> **Answer**: A hadith reported by both **al-Bukhari and Muslim**: it is the first rank of the sahih according to Ibn as-Salah (*Ma'rifat anwa' 'ulum al-hadith*, p. 27).
 
 ---
 
@@ -268,12 +268,14 @@ Ibn Hajar writes in the Nukhba: **"If he is named and only one person narrates f
 
 | Book | Author | Use |
 |------|--------|-----|
-| *Ma'rifat anwa' 'ulum al-hadith* | Ibn as-Salah | Defining the types of chains |
-| *Nukhbat al-Fikar* and *Nuzhat an-Nazar* | Ibn Hajar | The summarised classification and its commentary |
-| *Taqrib at-Tahdhib* | Ibn Hajar | Short entries on the transmitters of the six collections |
+| *Ma'rifat anwa' 'ulum al-hadith* (Nur ad-Din 'Itr ed., Dar al-Fikr) — p. 27 and 72-74 | Ibn as-Salah | Defining the types of chains |
+| *Nukhbat al-Fikar* and *Nuzhat an-Nazar* — Nukhba: Dar al-Hadith ed., printed after Subul as-Salam, vol. 4, p. 721-725; Nuzha: Nur ad-Din 'Itr ed., p. 104-106 | Ibn Hajar | The summarised classification and its commentary |
+| *Taqrib at-Tahdhib* (Muhammad 'Awwama ed., Dar ar-Rashid) — author's introduction | Ibn Hajar | Short entries on the transmitters of the six collections |
 | *Tahdhib al-Kamal* | Al-Mizzi | Encyclopaedia of the transmitters of the six collections |
 | *Mizan al-I'tidal* | Adh-Dhahabi | The criticised transmitters |
 | *Siyar A'lam an-Nubala'* | Adh-Dhahabi | Detailed biographies |
+
+> 💡 **Where do these words come from?** The scholars' words in this lesson were read in the books above, at the volumes and pages given. To go further, study these sources with a teacher: draw close to the scholars and trusted teachers of your town, and put your questions to them. ﴿ So ask the people of the message if you do not know ﴾ [An-Nahl : 43]
 
 ---
 

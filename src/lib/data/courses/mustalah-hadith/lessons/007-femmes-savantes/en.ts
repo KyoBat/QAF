@@ -28,21 +28,21 @@ Its foundation is in the Book of Allah, in what He says to the Mothers of the Be
 
 | Mother of the Believers | What distinguishes her | Source |
 |-------------------------|------------------------|--------|
-| **'Aisha bint Abi Bakr** رضي الله عنها | Adh-Dhahabi: **"The musnad of 'Aisha reaches two thousand two hundred and ten hadiths"** | Siyar A'lam an-Nubala' |
-| **Umm Salama** رضي الله عنها | Adh-Dhahabi: **"Her musnad reaches three hundred and seventy-eight hadiths"**; and: **"She was the last of the Mothers of the Believers to die"** | Siyar A'lam an-Nubala' |
+| **'Aisha bint Abi Bakr** رضي الله عنها | Adh-Dhahabi: **"The musnad of 'Aisha reaches two thousand two hundred and ten hadiths"** | Siyar A'lam an-Nubala', vol. 2 p. 139 |
+| **Umm Salama** رضي الله عنها | Adh-Dhahabi: **"Her musnad reaches three hundred and seventy-eight hadiths"**; and: **"She was the last of the Mothers of the Believers to die"** | Siyar A'lam an-Nubala', vol. 2 p. 202 and 210 |
 | **Hafsa bint 'Umar** رضي الله عنها | The sheets of the Qur'an were kept with her after 'Umar: "The sheets remained with Abu Bakr until Allah took him, then with 'Umar during his lifetime, then with Hafsa bint 'Umar" | Al-Bukhari 4986 |
 
 ---
 
 ## 👑 The Most Learned of Women: 'Aisha رضي الله عنها
 
-### 🔷 From Her Biography in Siyar A'lam an-Nubala'
+### 🔷 From Her Biography in Siyar A'lam an-Nubala', vol. 2 p. 139-140
 
 | Item | Detail |
 |------|--------|
 | **Name** | 'Aisha bint Abi Bakr as-Siddiq |
 | **Title** | Mother of the Believers |
-| **Another nickname** | Adh-Dhahabi: **"She was a fair, beautiful woman; that is why she was called al-Humayra'"** |
+| **Another nickname** | Adh-Dhahabi (*Siyar A'lam an-Nubala'*, vol. 2 p. 140): **"She was a fair, beautiful woman; that is why she was called al-Humayra'"** |
 | **Her musnad** | 2210 hadiths |
 
 ### 📌 What Was Said About Her Knowledge
@@ -50,7 +50,7 @@ Its foundation is in the Book of Allah, in what He says to the Mothers of the Be
 | Speaker | Saying | Source |
 |---------|--------|--------|
 | **Abu Musa al-Ash'ari** رضي الله عنه | "Never did a hadith cause us, the Companions of the Messenger of Allah ﷺ, any difficulty, but when we asked 'Aisha we found that she had knowledge about it." | At-Tirmidhi 3883 |
-| **Adh-Dhahabi** رحمه الله | *"I do not know, in the ummah of Muhammad ﷺ, nor even among women in general, any woman more learned than her."* | Siyar A'lam an-Nubala' |
+| **Adh-Dhahabi** رحمه الله | *"I do not know, in the ummah of Muhammad ﷺ, nor even among women in general, any woman more learned than her."* | Siyar A'lam an-Nubala', vol. 2 p. 140 |
 
 ### 🔷 The Corrections 'Aisha Made to the Companions
 
@@ -80,7 +80,7 @@ Its foundation is in the Book of Allah, in what He says to the Mothers of the Be
 
 ## 📚 Muhaddithat Through the Centuries
 
-### 🔷 The Female Successors (from Ibn Hajar's Taqrib at-Tahdhib)
+### 🔷 The Female Successors (from Ibn Hajar's Taqrib at-Tahdhib, p. 745 and 750-752)
 
 | Scholar | What Ibn Hajar says |
 |---------|---------------------|
@@ -94,8 +94,8 @@ Its foundation is in the Book of Allah, in what He says to the Mothers of the Be
 
 | Scholar | What is reported about her |
 |---------|----------------------------|
-| **Shuhda bint Ahmad ad-Dinawari** | One of the transmitters of Baghdad in the 6th century, nicknamed **Fakhr an-Nisa'** (the pride of women); she appears in the chains of Siyar A'lam an-Nubala': "Fakhr an-Nisa' Shuhda informed us" |
-| **Zaynab bint al-Kamal** | Adh-Dhahabi mentions in the Siyar that she **was the only one to hold the ijaza** of certain teachers, and that she narrated from them |
+| **Shuhda bint Ahmad ad-Dinawari** | One of the transmitters of Baghdad in the 6th century, nicknamed **Fakhr an-Nisa'** (the pride of women); she appears in the chains of Siyar A'lam an-Nubala' (vol. 9 p. 467): "Fakhr an-Nisa' Shuhda informed us" |
+| **Zaynab bint al-Kamal** | Adh-Dhahabi (*Siyar A'lam an-Nubala'*, vol. 23 p. 236) mentions in the Siyar that she **was the only one to hold the ijaza** of certain teachers, and that she narrated from them |
 
 ---
 
@@ -103,7 +103,7 @@ Its foundation is in the Book of Allah, in what He says to the Mothers of the Be
 
 > **Adh-Dhahabi said: "I know of no woman, among the female transmitters, who was suspected of lying, nor whose hadith was abandoned."**
 >
-> — **Adh-Dhahabi, Mizan al-I'tidal** (chapter on unknown women)
+> — **Adh-Dhahabi, Mizan al-I'tidal** (vol. 4 p. 604) (chapter on unknown women)
 
 | The fact | What it means |
 |----------|---------------|
@@ -117,9 +117,9 @@ Its foundation is in the Book of Allah, in what He says to the Mothers of the Be
 | Mode | Description |
 |------|-------------|
 | **Hearing** (sama') | Reading to her, or hearing from her |
-| **Authorisation** (ijaza) | Permission to narrate; Ibn Hajar writes in the Nukhba that **shafahani was used for the ijaza given orally, and kataba ilayya for the ijaza given in writing** |
+| **Authorisation** (ijaza) | Permission to narrate; Ibn Hajar writes in the Nukhba (p. 725) that **shafahani was used for the ijaza given orally, and kataba ilayya for the ijaza given in writing** |
 | **Correspondence** (mukataba) | Exchange in writing |
-| **The find** (wijada) | It too requires permission, as Ibn Hajar says |
+| **The find** (wijada) | It too requires permission, as Ibn Hajar (*Nukhbat al-Fikar*, p. 725) says |
 
 ---
 
@@ -138,7 +138,7 @@ Its foundation is in the Book of Allah, in what He says to the Mothers of the Be
 
 ### Q1: Why was no woman suspected of lying?
 
-> **Answer**: Adh-Dhahabi states it as a fact: **"I know of no woman who was suspected of lying, nor whose hadith was abandoned."** And Allah knows the reasons best.
+> **Answer**: Adh-Dhahabi (*Mizan al-I'tidal*, vol. 4 p. 604) states it as a fact: **"I know of no woman who was suspected of lying, nor whose hadith was abandoned."** And Allah knows the reasons best.
 
 ### Q2: Did men learn knowledge from women?
 
@@ -178,9 +178,13 @@ Its foundation is in the Book of Allah, in what He says to the Mothers of the Be
 | Book | Author | Use |
 |------|--------|-----|
 | *Al-Ijaba li-irad ma istadrakathu 'Aisha 'ala as-Sahaba* | Az-Zarkashi | 'Aisha's corrections |
-| *Siyar A'lam an-Nubala'* | Adh-Dhahabi | Biographies of female Companions and scholars |
+| *Siyar A'lam an-Nubala'* (ar-Risala ed.) — vol. 2 p. 139-140, 202 and 210; vol. 9 p. 467; vol. 23 p. 236 | Adh-Dhahabi | Biographies of female Companions and scholars |
 | *At-Tabaqat al-Kubra* | Ibn Sa'd | Biographies of female Companions and Successors |
-| *Taqrib at-Tahdhib* | Ibn Hajar | Entries on the female transmitters of the six collections |
+| *Taqrib at-Tahdhib* (Muhammad 'Awwama ed., Dar ar-Rashid) — p. 745 and 750-752 | Ibn Hajar | Entries on the female transmitters of the six collections |
+| *Mizan al-I'tidal* (al-Bijawi ed., Dar al-Ma'rifa) — vol. 4 p. 604 | Adh-Dhahabi | Quoted in this lesson |
+| *Nukhbat al-Fikar* (Dar al-Hadith ed., printed after Subul as-Salam, vol. 4) — p. 725 | Ibn Hajar | Quoted in this lesson |
+
+> 💡 **Where do these words come from?** The scholars' words in this lesson were read in the books above, at the volumes and pages given. To go further, study these sources with a teacher: draw close to the scholars and trusted teachers of your town, and put your questions to them. ﴿ So ask the people of the message if you do not know ﴾ [An-Nahl : 43]
 
 ---
 

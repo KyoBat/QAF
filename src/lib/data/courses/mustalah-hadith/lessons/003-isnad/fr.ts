@@ -40,9 +40,9 @@ Puis il a rapporté sous ce titre l'histoire de Moïse, sur lui la paix, demanda
 
 | Terme | Définition |
 |-------|------------|
-| **L'isnad** | Ibn Hajar, dans Nuzhat an-Nazar : **« L'isnad, c'est le chemin qui mène au texte. »** |
+| **L'isnad** | Ibn Hajar, dans Nuzhat an-Nazar (p. 105-106) : **« L'isnad, c'est le chemin qui mène au texte. »** |
 | **Le sanad** | Employé au sens d'isnad : la chaîne des transmetteurs |
-| **Le matn** | Ibn Hajar : **« Ce sont les paroles auxquelles aboutit l'isnad. »** |
+| **Le matn** | Ibn Hajar (*Nuzhat an-Nazar*, p. 105-106) : **« Ce sont les paroles auxquelles aboutit l'isnad. »** |
 
 ### 🔷 Une vraie chaîne : le premier hadith du Sahih d'al-Bukhari
 
@@ -75,7 +75,7 @@ Al-Humaydi 'Abdullah ibn az-Zubayr nous a rapporté : Sufyan nous a rapporté : 
 
 ### 🔷 Selon la continuité et les chutes
 
-Ibn Hajar écrit dans la Nukhba : **« La chute est soit au début de la chaîne, du côté de l'auteur, soit à sa fin, après le Successeur, soit ailleurs. La première est le mu'allaq. La deuxième est le mursal. La troisième, si deux transmetteurs ou plus manquent à la suite, c'est le mu'dal ; sinon, c'est le munqati'. »**
+Ibn Hajar écrit dans la Nukhba (p. 722) : **« La chute est soit au début de la chaîne, du côté de l'auteur, soit à sa fin, après le Successeur, soit ailleurs. La première est le mu'allaq. La deuxième est le mursal. La troisième, si deux transmetteurs ou plus manquent à la suite, c'est le mu'dal ; sinon, c'est le munqati'. »**
 
 | Type | Définition | Statut |
 |------|------------|--------|
@@ -87,7 +87,7 @@ Ibn Hajar écrit dans la Nukhba : **« La chute est soit au début de la chaîne
 
 ### 🔷 Selon le nombre de voies
 
-Ibn Hajar écrit dans la Nukhba : **« Le récit a soit des voies sans nombre déterminé, soit un nombre limité au-delà de deux, soit deux, soit une seule. Le premier est le mutawatir, qui donne une connaissance certaine à ses conditions. Le deuxième est le mashhur. Le troisième est le 'aziz, qui n'est pas une condition du sahih, contrairement à ce qu'a prétendu quelqu'un. Le quatrième est le gharib. Tous, sauf le premier, sont des ahad. »**
+Ibn Hajar écrit dans la Nukhba (p. 721) : **« Le récit a soit des voies sans nombre déterminé, soit un nombre limité au-delà de deux, soit deux, soit une seule. Le premier est le mutawatir, qui donne une connaissance certaine à ses conditions. Le deuxième est le mashhur. Le troisième est le 'aziz, qui n'est pas une condition du sahih, contrairement à ce qu'a prétendu quelqu'un. Le quatrième est le gharib. Tous, sauf le premier, sont des ahad. »**
 
 | Type | Nombre de voies | Statut |
 |------|-----------------|--------|
@@ -104,7 +104,7 @@ Ibn Hajar écrit dans la Nukhba : **« Le récit a soit des voies sans nombre d�
 
 ### 🔷 Leur ordre selon Ibn Hajar
 
-Il écrit dans la Nukhba : **« Les formules de transmission : sami'tu (j'ai entendu) et haddathani (il m'a rapporté) ; puis akhbarani (il m'a informé) et qara'tu 'alayhi (j'ai lu devant lui) ; puis "on a lu devant lui et j'écoutais" ; puis anba'ani ; puis nawalani (il m'a remis) ; puis shafahani (il m'a dit de vive voix) ; puis kataba ilayya (il m'a écrit) ; puis 'an (d'après) et semblables. »**
+Il écrit dans la Nukhba (p. 725) : **« Les formules de transmission : sami'tu (j'ai entendu) et haddathani (il m'a rapporté) ; puis akhbarani (il m'a informé) et qara'tu 'alayhi (j'ai lu devant lui) ; puis "on a lu devant lui et j'écoutais" ; puis anba'ani ; puis nawalani (il m'a remis) ; puis shafahani (il m'a dit de vive voix) ; puis kataba ilayya (il m'a écrit) ; puis 'an (d'après) et semblables. »**
 
 | # | Formule | Mode de réception |
 |---|---------|-------------------|
@@ -119,7 +119,7 @@ Il écrit dans la Nukhba : **« Les formules de transmission : sami'tu (j'ai ent
 
 ### 📌 Que vaut "'an" (d'après) ?
 
-Ibn Hajar écrit dans la Nukhba : **« Le "'an" d'un contemporain est compris comme une audition, sauf s'il vient d'un mudallis. On a dit aussi : il faut qu'il soit établi qu'ils se sont rencontrés, ne serait-ce qu'une fois ; et c'est l'avis retenu. »**
+Ibn Hajar écrit dans la Nukhba (p. 725) : **« Le "'an" d'un contemporain est compris comme une audition, sauf s'il vient d'un mudallis. On a dit aussi : il faut qu'il soit établi qu'ils se sont rencontrés, ne serait-ce qu'une fois ; et c'est l'avis retenu. »**
 
 > 💡 C'est cette même question que l'imam Muslim a discutée dans l'introduction de son Sahih : il s'est contenté de la contemporanéité, avec possibilité de rencontre. Nous y reviendrons dans la leçon sur les six recueils.
 
@@ -129,39 +129,39 @@ Ibn Hajar écrit dans la Nukhba : **« Le "'an" d'un contemporain est compris co
 
 ### 🔷 Le tadlis (la dissimulation)
 
-Ibn as-Salah écrit : **« Le tadlis est de deux sortes »** :
+Ibn as-Salah (*Ma'rifat anwa' 'ulum al-hadith*, p. 72-74) écrit : **« Le tadlis est de deux sortes »** :
 
 | Sorte | Définition d'Ibn as-Salah |
 |-------|---------------------------|
 | **Le tadlis de l'isnad** | **« Rapporter de quelqu'un qu'il a rencontré ce qu'il n'a pas entendu de lui, en laissant croire qu'il l'a entendu ; ou de quelqu'un dont il était contemporain sans l'avoir rencontré, en laissant croire qu'il l'a rencontré et entendu »** |
 | **Le tadlis des maîtres** | **« Rapporter d'un maître un hadith qu'il a entendu de lui, mais en le nommant, en lui donnant une kunya, une filiation ou une description par lesquelles il n'est pas connu, pour qu'on ne le reconnaisse pas »** |
 
-> Ibn Hajar écrit dans la Nukhba, à propos du mudallis : **« Il rapporte avec une formule qui peut signifier la rencontre, comme 'an et qala. »**
+> Ibn Hajar écrit dans la Nukhba, à propos du mudallis : , p. 723**« Il rapporte avec une formule qui peut signifier la rencontre, comme 'an et qala. »**
 
 ### 🔷 L'ikhtilat (la confusion)
 
-Ibn Hajar écrit dans la Nukhba, à propos de la mauvaise mémoire : **« Si elle est permanente, c'est le shadhdh selon un avis ; si elle survient, c'est le mukhtalit. »** C'est-à-dire un transmetteur dont la mémoire s'est dégradée après avoir été précise.
+Ibn Hajar écrit dans la Nukhba (p. 724), à propos de la mauvaise mémoire : **« Si elle est permanente, c'est le shadhdh selon un avis ; si elle survient, c'est le mukhtalit. »** C'est-à-dire un transmetteur dont la mémoire s'est dégradée après avoir été précise.
 
-| Cas | Jugement dans Nuzhat an-Nazar |
+| Cas | Jugement dans Nuzhat an-Nazar, p. 104-105 |
 |-----|-------------------------------|
 | **Ce qu'il a rapporté avant la confusion, si on le distingue** | ✅ **Accepté** |
 | **Ce qu'on ne distingue pas** | ⏸️ **On suspend le jugement** |
 
 ### 🔷 La jahala (le transmetteur inconnu)
 
-Ibn Hajar écrit dans la Nukhba : **« S'il est nommé et qu'un seul rapporte de lui, il est inconnu de personne (majhul al-'ayn) ; si deux ou plus rapportent de lui sans qu'il soit déclaré fiable, il est inconnu de condition (majhul al-hal), et c'est le mastur. »**
+Ibn Hajar écrit dans la Nukhba (p. 723) : **« S'il est nommé et qu'un seul rapporte de lui, il est inconnu de personne (majhul al-'ayn) ; si deux ou plus rapportent de lui sans qu'il soit déclaré fiable, il est inconnu de condition (majhul al-hal), et c'est le mastur. »**
 
 | Sorte | Description |
 |-------|-------------|
 | **Majhul al-'ayn** | Un transmetteur nommé dont un seul a rapporté |
 | **Majhul al-hal (le mastur)** | Deux ou plus ont rapporté de lui, sans qu'il soit déclaré fiable |
-| **Le mubham** | Il n'est pas nommé du tout : "d'après un homme" ; Ibn Hajar : **« Le mubham n'est pas accepté, même s'il est présenté par un terme d'éloge, selon l'avis le plus juste »** |
+| **Le mubham** | Il n'est pas nommé du tout : "d'après un homme" ; Ibn Hajar (*Nukhbat al-Fikar*, p. 723) : **« Le mubham n'est pas accepté, même s'il est présenté par un terme d'éloge, selon l'avis le plus juste »** |
 
 ---
 
 ## 📚 Les générations de transmetteurs
 
-### 📊 Les douze générations selon Ibn Hajar (Taqrib at-Tahdhib)
+### 📊 Les douze générations selon Ibn Hajar (Taqrib at-Tahdhib, introduction de l'auteur)
 
 | # | Génération | Exemple d'Ibn Hajar |
 |---|------------|---------------------|
@@ -234,11 +234,11 @@ Ibn Hajar écrit dans la Nukhba : **« S'il est nommé et qu'un seul rapporte de
 
 ### Q2 : Un hadith peut-il avoir plusieurs chaînes ?
 
-> **Réponse** : Oui, ce sont les **voies** (turuq). Leur nombre renforce le hadith : Ibn Hajar dit du hasan par lui-même : **« Par la multiplicité de ses voies, il devient sahih. »** Mais l'authenticité n'exige pas plusieurs voies, comme pour le hadith « Les actes ne valent que par les intentions ».
+> **Réponse** : Oui, ce sont les **voies** (turuq). Leur nombre renforce le hadith : Ibn Hajar (*Nukhbat al-Fikar*, p. 722) dit du hasan par lui-même : **« Par la multiplicité de ses voies, il devient sahih. »** Mais l'authenticité n'exige pas plusieurs voies, comme pour le hadith « Les actes ne valent que par les intentions ».
 
 ### Q3 : Que signifie "muttafaq 'alayhi" ?
 
-> **Réponse** : Un hadith rapporté à la fois par **al-Bukhari et Muslim** : c'est le premier rang du sahih selon Ibn as-Salah.
+> **Réponse** : Un hadith rapporté à la fois par **al-Bukhari et Muslim** : c'est le premier rang du sahih selon Ibn as-Salah (*Ma'rifat anwa' 'ulum al-hadith*, p. 27).
 
 ---
 
@@ -268,12 +268,14 @@ Ibn Hajar écrit dans la Nukhba : **« S'il est nommé et qu'un seul rapporte de
 
 | Ouvrage | Auteur | Intérêt |
 |---------|--------|---------|
-| *Ma'rifat anwa' 'ulum al-hadith* | Ibn as-Salah | La définition des types de chaînes |
-| *Nukhbat al-Fikar* et *Nuzhat an-Nazar* | Ibn Hajar | Le classement résumé et son commentaire |
-| *Taqrib at-Tahdhib* | Ibn Hajar | Notices brèves des transmetteurs des six recueils |
+| *Ma'rifat anwa' 'ulum al-hadith* (éd. Nur ad-Din 'Itr, Dar al-Fikr) — p. 27 et 72-74 | Ibn as-Salah | La définition des types de chaînes |
+| *Nukhbat al-Fikar* et *Nuzhat an-Nazar* — Nukhba : éd. Dar al-Hadith, imprimée à la suite de Subul as-Salam, t. 4, p. 721-725 ; Nuzha : éd. Nur ad-Din 'Itr, p. 104-106 | Ibn Hajar | Le classement résumé et son commentaire |
+| *Taqrib at-Tahdhib* (éd. Muhammad 'Awwama, Dar ar-Rashid) — introduction de l'auteur | Ibn Hajar | Notices brèves des transmetteurs des six recueils |
 | *Tahdhib al-Kamal* | Al-Mizzi | Encyclopédie des transmetteurs des six recueils |
 | *Mizan al-I'tidal* | Adh-Dhahabi | Les transmetteurs critiqués |
 | *Siyar A'lam an-Nubala'* | Adh-Dhahabi | Biographies détaillées |
+
+> 💡 **D'où viennent ces paroles ?** Les paroles de savants de cette leçon ont été lues dans les ouvrages ci-dessus, aux tomes et pages indiqués. Pour aller plus loin, étudie ces sources auprès d'un maître : rapproche-toi des savants et des enseignants de confiance de ta ville, et pose-leur tes questions. ﴿ Demandez donc aux gens du rappel si vous ne savez pas ﴾ [An-Nahl : 43]
 
 ---
 

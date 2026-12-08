@@ -28,21 +28,21 @@ Le fondement en est dans le Livre d'Allah, dans ce qu'Il dit aux Mères des croy
 
 | Mère des croyants | Ce qui la distingue | Source |
 |-------------------|---------------------|--------|
-| **'Aisha bint Abi Bakr** رضي الله عنها | Adh-Dhahabi : **« Le musnad de 'Aisha atteint deux mille deux cent dix hadiths »** | Siyar A'lam an-Nubala' |
-| **Umm Salama** رضي الله عنها | Adh-Dhahabi : **« Son musnad atteint trois cent soixante-dix-huit hadiths »** ; et : **« Elle fut la dernière des Mères des croyants à mourir »** | Siyar A'lam an-Nubala' |
+| **'Aisha bint Abi Bakr** رضي الله عنها | Adh-Dhahabi : **« Le musnad de 'Aisha atteint deux mille deux cent dix hadiths »** | Siyar A'lam an-Nubala', t. 2 p. 139 |
+| **Umm Salama** رضي الله عنها | Adh-Dhahabi : **« Son musnad atteint trois cent soixante-dix-huit hadiths »** ; et : **« Elle fut la dernière des Mères des croyants à mourir »** | Siyar A'lam an-Nubala', t. 2 p. 202 et 210 |
 | **Hafsa bint 'Umar** رضي الله عنها | Les feuillets du Coran furent gardés chez elle après 'Umar : « Les feuillets restèrent chez Abu Bakr jusqu'à ce qu'Allah le rappelle, puis chez 'Umar de son vivant, puis chez Hafsa bint 'Umar » | Al-Bukhari 4986 |
 
 ---
 
 ## 👑 La plus savante des femmes : 'Aisha رضي الله عنها
 
-### 🔷 D'après sa biographie dans Siyar A'lam an-Nubala'
+### 🔷 D'après sa biographie dans Siyar A'lam an-Nubala', t. 2 p. 139-140
 
 | Élément | Détail |
 |---------|--------|
 | **Nom** | 'Aisha bint Abi Bakr as-Siddiq |
 | **Titre** | Mère des croyants |
-| **Autre surnom** | Adh-Dhahabi : **« C'était une femme blanche et belle ; c'est pourquoi on l'appelait al-Humayra' »** |
+| **Autre surnom** | Adh-Dhahabi (*Siyar A'lam an-Nubala'*, t. 2 p. 140) : **« C'était une femme blanche et belle ; c'est pourquoi on l'appelait al-Humayra' »** |
 | **Son musnad** | 2210 hadiths |
 
 ### 📌 Ce qu'on a dit de sa science
@@ -50,7 +50,7 @@ Le fondement en est dans le Livre d'Allah, dans ce qu'Il dit aux Mères des croy
 | Auteur | Parole | Source |
 |--------|--------|--------|
 | **Abu Musa al-Ash'ari** رضي الله عنه | « Jamais un hadith ne nous a posé de difficulté, à nous les Compagnons du Messager d'Allah ﷺ, sans que nous trouvions auprès de 'Aisha, en l'interrogeant, une science à son sujet. » | At-Tirmidhi 3883 |
-| **Adh-Dhahabi** رحمه الله | *« Je ne connais dans la communauté de Muhammad ﷺ, ni même parmi les femmes en général, aucune femme plus savante qu'elle. »* | Siyar A'lam an-Nubala' |
+| **Adh-Dhahabi** رحمه الله | *« Je ne connais dans la communauté de Muhammad ﷺ, ni même parmi les femmes en général, aucune femme plus savante qu'elle. »* | Siyar A'lam an-Nubala', t. 2 p. 140 |
 
 ### 🔷 Les corrections de 'Aisha sur les Compagnons
 
@@ -80,7 +80,7 @@ Le fondement en est dans le Livre d'Allah, dans ce qu'Il dit aux Mères des croy
 
 ## 📚 Les muhaddithat à travers les siècles
 
-### 🔷 Les Successeures (d'après le Taqrib at-Tahdhib d'Ibn Hajar)
+### 🔷 Les Successeures (d'après le Taqrib at-Tahdhib (p. 745 et 750-752) d'Ibn Hajar)
 
 | Savante | Ce qu'en dit Ibn Hajar |
 |---------|------------------------|
@@ -94,8 +94,8 @@ Le fondement en est dans le Livre d'Allah, dans ce qu'Il dit aux Mères des croy
 
 | Savante | Ce qu'on rapporte d'elle |
 |---------|--------------------------|
-| **Shuhda bint Ahmad ad-Dinawari** | L'une des transmettrices de Bagdad au 6ᵉ siècle, surnommée **Fakhr an-Nisa'** (la fierté des femmes) ; on la trouve dans les chaînes de Siyar A'lam an-Nubala' : "Fakhr an-Nisa' Shuhda nous a informés" |
-| **Zaynab bint al-Kamal** | Adh-Dhahabi mentionne dans les Siyar qu'elle **fut la seule à détenir l'autorisation (ijaza)** de certains maîtres, et qu'elle rapporta d'eux |
+| **Shuhda bint Ahmad ad-Dinawari** | L'une des transmettrices de Bagdad au 6ᵉ siècle, surnommée **Fakhr an-Nisa'** (la fierté des femmes) ; on la trouve dans les chaînes de Siyar A'lam an-Nubala' (t. 9 p. 467) : "Fakhr an-Nisa' Shuhda nous a informés" |
+| **Zaynab bint al-Kamal** | Adh-Dhahabi (*Siyar A'lam an-Nubala'*, t. 23 p. 236) mentionne dans les Siyar qu'elle **fut la seule à détenir l'autorisation (ijaza)** de certains maîtres, et qu'elle rapporta d'eux |
 
 ---
 
@@ -103,7 +103,7 @@ Le fondement en est dans le Livre d'Allah, dans ce qu'Il dit aux Mères des croy
 
 > **Adh-Dhahabi a dit : « Je ne connais aucune femme, parmi les transmettrices, qui ait été soupçonnée de mensonge, ni dont on ait abandonné les hadiths. »**
 >
-> — **Adh-Dhahabi, Mizan al-I'tidal** (chapitre sur les femmes inconnues)
+> — **Adh-Dhahabi, Mizan al-I'tidal** (t. 4 p. 604) (chapitre sur les femmes inconnues)
 
 | Le fait | Ce qu'il signifie |
 |---------|-------------------|
@@ -117,9 +117,9 @@ Le fondement en est dans le Livre d'Allah, dans ce qu'Il dit aux Mères des croy
 | Mode | Description |
 |------|-------------|
 | **L'audition** (sama') | Lire devant elle, ou l'entendre |
-| **L'autorisation** (ijaza) | La permission de rapporter ; Ibn Hajar écrit dans la Nukhba qu'on a **appelé shafahani l'ijaza donnée oralement, et kataba ilayya l'ijaza donnée par écrit** |
+| **L'autorisation** (ijaza) | La permission de rapporter ; Ibn Hajar écrit dans la Nukhba (p. 725) qu'on a **appelé shafahani l'ijaza donnée oralement, et kataba ilayya l'ijaza donnée par écrit** |
 | **La correspondance** (mukataba) | L'échange par écrit |
-| **La trouvaille** (wijada) | Elle exige aussi la permission, comme le dit Ibn Hajar |
+| **La trouvaille** (wijada) | Elle exige aussi la permission, comme le dit Ibn Hajar (*Nukhbat al-Fikar*, p. 725) |
 
 ---
 
@@ -138,7 +138,7 @@ Le fondement en est dans le Livre d'Allah, dans ce qu'Il dit aux Mères des croy
 
 ### Q1 : Pourquoi aucune femme n'a-t-elle été soupçonnée de mensonge ?
 
-> **Réponse** : Adh-Dhahabi le constate : **« Je ne connais aucune femme qui ait été soupçonnée de mensonge, ni dont on ait abandonné les hadiths. »** Et Allah connaît mieux les raisons.
+> **Réponse** : Adh-Dhahabi (*Mizan al-I'tidal*, t. 4 p. 604) le constate : **« Je ne connais aucune femme qui ait été soupçonnée de mensonge, ni dont on ait abandonné les hadiths. »** Et Allah connaît mieux les raisons.
 
 ### Q2 : Les hommes ont-ils appris la science auprès des femmes ?
 
@@ -178,9 +178,13 @@ Le fondement en est dans le Livre d'Allah, dans ce qu'Il dit aux Mères des croy
 | Ouvrage | Auteur | Intérêt |
 |---------|--------|---------|
 | *Al-Ijaba li-irad ma istadrakathu 'Aisha 'ala as-Sahaba* | Az-Zarkashi | Les corrections de 'Aisha |
-| *Siyar A'lam an-Nubala'* | Adh-Dhahabi | Biographies des Compagnonnes et des savantes |
+| *Siyar A'lam an-Nubala'* (éd. ar-Risala) — t. 2 p. 139-140, 202 et 210 ; t. 9 p. 467 ; t. 23 p. 236 | Adh-Dhahabi | Biographies des Compagnonnes et des savantes |
 | *At-Tabaqat al-Kubra* | Ibn Sa'd | Biographies des Compagnonnes et des Successeures |
-| *Taqrib at-Tahdhib* | Ibn Hajar | Notices des transmettrices des six recueils |
+| *Taqrib at-Tahdhib* (éd. Muhammad 'Awwama, Dar ar-Rashid) — p. 745 et 750-752 | Ibn Hajar | Notices des transmettrices des six recueils |
+| *Mizan al-I'tidal* (éd. al-Bijawi, Dar al-Ma'rifa) — t. 4 p. 604 | Adh-Dhahabi | Cité dans cette leçon |
+| *Nukhbat al-Fikar* (éd. Dar al-Hadith, imprimée à la suite de Subul as-Salam, t. 4) — p. 725 | Ibn Hajar | Cité dans cette leçon |
+
+> 💡 **D'où viennent ces paroles ?** Les paroles de savants de cette leçon ont été lues dans les ouvrages ci-dessus, aux tomes et pages indiqués. Pour aller plus loin, étudie ces sources auprès d'un maître : rapproche-toi des savants et des enseignants de confiance de ta ville, et pose-leur tes questions. ﴿ Demandez donc aux gens du rappel si vous ne savez pas ﴾ [An-Nahl : 43]
 
 ---
 

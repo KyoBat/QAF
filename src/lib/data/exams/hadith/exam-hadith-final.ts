@@ -792,9 +792,9 @@ const typesFaiblessesQuestions: ExamQuestion[] = [
     ],
     correctAnswer: 0,
     explanation: {
-      fr: 'Ibn Hajar (Nukhba) : « Si la contradiction s\'accompagne de faiblesse, le préféré est le ma\'ruf, et son opposé est le munkar. »',
-      ar: 'قال ابن حجر في النخبة: وإن وقعت المخالفة مع الضعف فالراجح المعروف، ومقابله المنكر.',
-      en: 'Ibn Hajar (Nukhba): "If the contradiction comes with weakness, the preferred one is the ma\'ruf, and its opposite is the munkar."',
+      fr: 'Ibn Hajar (Nuzhat an-Nazar, éd. \'Itr, p. 72) : « Si la contradiction s\'accompagne de faiblesse, le préféré est appelé le ma\'ruf, et son opposé est appelé le munkar. »',
+      ar: 'قال ابن حجر في نزهة النظر (ت عتر، ص 72): وإن وقعت المخالفة مع الضعف فالراجح يقال له المعروف، ومقابله يقال له المنكر.',
+      en: 'Ibn Hajar (Nuzhat an-Nazar, \'Itr ed., p. 72): "If the contradiction comes with weakness, the preferred one is called the ma\'ruf, and its opposite is called the munkar."',
     },
     points: 3,
     difficulty: 'hard',

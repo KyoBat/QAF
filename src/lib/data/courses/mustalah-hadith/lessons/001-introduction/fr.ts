@@ -31,7 +31,7 @@ Toute une science est née de cette question. Génération après génération, 
 
 ### 🔷 Dans le vocabulaire des savants
 
-> **Ibn Hajar écrit dans Nukhbat al-Fikar : « Puis l'isnad aboutit soit au Prophète ﷺ, explicitement ou implicitement : à sa parole, à son acte ou à son approbation. »**
+> **Ibn Hajar écrit dans Nukhbat al-Fikar (p. 724) : « Puis l'isnad aboutit soit au Prophète ﷺ, explicitement ou implicitement : à sa parole, à son acte ou à son approbation. »**
 
 Le hadith **marfu'** (élevé jusqu'au Prophète) est donc **ce qui est attribué au Prophète ﷺ : parole, acte ou approbation**. Les recueils de hadith rapportent aussi sa **description** ﷺ, physique et morale.
 
@@ -85,8 +85,8 @@ Et celui qui transmet doit transmettre ce qui est authentique : or on ne peut co
 | Terme | Sens | Exemple |
 |-------|------|---------|
 | **Hadith** | Ce qui est attribué au Prophète ﷺ | « Priez comme vous m'avez vu prier » [Al-Bukhari 631] |
-| **Khabar** | Ibn Hajar écrit dans Nuzhat an-Nazar : **« Le khabar, chez les savants de cette discipline, est synonyme de hadith. On a dit aussi : le hadith est ce qui vient du Prophète ﷺ, et le khabar ce qui vient d'un autre. »** | — |
-| **Athar** | Ibn Hajar écrit dans la Nukhba, à propos de ce qui s'arrête à un Compagnon (mawquf) ou à un Successeur (maqtu') : **« On appelle les deux derniers : al-athar. »** | La parole du Successeur Ibn Sirin : **« Cette science est religion »** [Introduction du Sahih de Muslim] |
+| **Khabar** | Ibn Hajar écrit dans Nuzhat an-Nazar (p. 40-41) : **« Le khabar, chez les savants de cette discipline, est synonyme de hadith. On a dit aussi : le hadith est ce qui vient du Prophète ﷺ, et le khabar ce qui vient d'un autre. »** | — |
+| **Athar** | Ibn Hajar écrit dans la Nukhba (p. 724), à propos de ce qui s'arrête à un Compagnon (mawquf) ou à un Successeur (maqtu') : **« On appelle les deux derniers : al-athar. »** | La parole du Successeur Ibn Sirin : **« Cette science est religion »** [Introduction du Sahih de Muslim] |
 | **Sunna** | La voie, la manière de faire | « Celui qui se détourne de ma Sunna n'est pas des miens » [Al-Bukhari 5063] |
 
 > 💡 **Attention** : ces mots se recouvrent dans l'usage. L'imam Muslim lui-même appelle un hadith du Prophète **"l'athar connu"** dans l'introduction de son Sahih : le hadith « Celui qui rapporte de moi un hadith en sachant que c'est un mensonge est l'un des menteurs. »
@@ -112,7 +112,7 @@ Muslim dit : Muhammad ibn 'Ubayd al-Ghubari nous a rapporté, Abu 'Awana nous a 
 
 ### 🔷 L'isnad
 
-> **Ibn Hajar écrit dans Nuzhat an-Nazar : « L'isnad, c'est le chemin qui mène au texte (matn). »**
+> **Ibn Hajar écrit dans Nuzhat an-Nazar (p. 105-106) : « L'isnad, c'est le chemin qui mène au texte (matn). »**
 
 **Les maillons de cette chaîne :**
 
@@ -127,7 +127,7 @@ Muslim dit : Muhammad ibn 'Ubayd al-Ghubari nous a rapporté, Abu 'Awana nous a 
 
 ### 🔷 Le matn
 
-> **Ibn Hajar écrit dans Nuzhat an-Nazar : « Le matn, ce sont les paroles auxquelles aboutit l'isnad. »**
+> **Ibn Hajar écrit dans Nuzhat an-Nazar (p. 105-106) : « Le matn, ce sont les paroles auxquelles aboutit l'isnad. »**
 
 ---
 
@@ -264,9 +264,11 @@ Muhammad ibn Sirin a dit : **« Ils ne demandaient pas l'isnad. Puis, quand la d
 |---------|--------|---------|
 | *L'introduction du Sahih de Muslim* | L'imam Muslim | La méthode des muhaddithun dans la transmission |
 | *Ma'rifat anwa' 'ulum al-hadith* (la Muqaddima d'Ibn as-Salah) | Ibn as-Salah | L'ouvrage fondateur |
-| *Nukhbat al-Fikar* et son commentaire *Nuzhat an-Nazar* | Ibn Hajar | Un texte bref et complet, et son explication |
+| *Nukhbat al-Fikar* et son commentaire *Nuzhat an-Nazar* — Nukhba : éd. Dar al-Hadith, imprimée à la suite de Subul as-Salam, t. 4, p. 724 ; Nuzha : éd. Nur ad-Din 'Itr, p. 40-41 et 105-106 | Ibn Hajar | Un texte bref et complet, et son explication |
 | *Tadrib ar-Rawi* | As-Suyuti | Un commentaire étendu |
 | *Taysir Mustalah al-Hadith* | Mahmud at-Tahhan | Un manuel moderne |
+
+> 💡 **D'où viennent ces paroles ?** Les paroles de savants de cette leçon ont été lues dans les ouvrages ci-dessus, aux tomes et pages indiqués. Pour aller plus loin, étudie ces sources auprès d'un maître : rapproche-toi des savants et des enseignants de confiance de ta ville, et pose-leur tes questions. ﴿ Demandez donc aux gens du rappel si vous ne savez pas ﴾ [An-Nahl : 43]
 
 ---
 
