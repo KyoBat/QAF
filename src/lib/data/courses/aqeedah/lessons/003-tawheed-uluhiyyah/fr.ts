@@ -1,604 +1,260 @@
 /**
  * Aqeedah - Leçon 003: Tawheed Al-Uluhiyyah
- * Contenu en Français
+ * Contenu en Français — version vérifiée (Coran, al-Bukhārī, Muslim, Abū Dāwūd, at-Tirmidhī ; Ibn Taymiyya, al-'Ubūdiyya)
  */
 
-export const content = `# 📜 Tawheed Al-Uluhiyyah (توحيد الألوهية)
-## L'Unicité d'Allah dans l'Adoration
+export const content = `# 📜 Tawheed Al-Uluhiyyah — L'Unicité d'Allah dans l'Adoration (توحيد الألوهية)
 
-<div class="scene-box">
-
-**⚔️ PROLOGUE : Le jour où Ibrahim brisa les idoles**
-
-*Babylone, il y a plus de 4000 ans. La ville est déserte - tout le monde est parti pour la fête annuelle des idoles.*
-
-*Un jeune homme reste seul. Il entre dans le temple. Des dizaines de statues le fixent de leurs yeux de pierre.*
-
-*Il prend une hache...*
-
-*Quand les gens reviennent, ils trouvent leurs idoles réduites en morceaux - sauf la plus grande, avec la hache sur l'épaule.*
-
-**🗣️ Ils crient :** « Qui a fait cela à nos dieux ?! »
-
-**🔵 Ibrahim :** *« Demandez à celle-ci, la grande ! Elle peut répondre, n'est-ce pas ? »*
-
-**🗣️ Ils confessent :** « Tu sais bien qu'elles ne parlent pas ! »
-
-**🔵 Ibrahim :** **« Adorez-vous donc, en dehors d'Allah, ce qui ne peut ni vous être utile ni vous nuire ? Fi de vous et de ce que vous adorez en dehors d'Allah ! Ne raisonnez-vous donc pas ? »** (Al-Anbiya 21:66-67)
-
-*Ce jour-là, Ibrahim عليه السلام leur a enseigné la leçon de Tawheed Al-Uluhiyyah.*
-
-</div>
+> Le peuple d'Abraham est sorti de la ville. Le jeune homme, resté seul, entre là où se dressent les statues : *« Il les mit en pièces, hormis [la statue] la plus grande »* [Al-Anbiya' : 58]. À leur retour, la colère : *« Est-ce toi qui as fait cela à nos divinités, Abraham ? »* Il répond : *« C'est la plus grande d'entre elles que voici, qui l'a fait. Demandez-leur donc, si elles peuvent parler »*. Ils baissent la tête : *« Tu sais bien que celles-ci ne parlent pas »* [Al-Anbiya' : 62-65].
 
 ---
 
-## 🌟 Introduction contemplative
+## 🔥 La Question d'Abraham
 
-Pourquoi as-tu été créé ? Quel est le but de ton existence dans cette vie ?
+> **﴿ قَالَ أَفَتَعْبُدُونَ مِنْ دُونِ اللَّهِ مَا لَا يَنْفَعُكُمْ شَيْئًا وَلَا يَضُرُّكُمْ ۝ أُفٍّ لَكُمْ وَلِمَا تَعْبُدُونَ مِنْ دُونِ اللَّهِ ۖ أَفَلَا تَعْقِلُونَ ﴾**
+> *« Il dit: «Adorez-vous donc, en dehors d'Allah, ce qui ne saurait en rien vous être utile ni vous nuire non plus. Fi de vous et de ce que vous adorez en dehors d'Allah! Ne raisonnez-vous pas? »* [Al-Anbiya' : 66-67]
 
-Cette question qui a intrigué les philosophes pendant des siècles... Allah y a répondu en un seul verset :
-
-> ﴿وَمَا خَلَقْتُ الْجِنَّ وَالْإِنسَ إِلَّا لِيَعْبُدُونِ﴾
-> *"Je n'ai créé les djinns et les hommes que pour qu'ils M'adorent."* (Adh-Dhariyat 51:56)
-
-**Tu existes pour adorer Allah !** C'est cela Tawheed Al-Uluhiyyah.
+Son peuple savait que les statues ne parlent pas : il manquait de voir ce que cela implique. **Seul Celui qui peut répondre mérite d'être adoré.**
 
 ---
 
-## 📖 Définition
+## 🔍 Qu'est-ce que le Tawḥīd al-Ulūhiyya ?
 
-### Sens linguistique
+C'est vouer à Allah seul **toute** l'adoration. Tu le dis dans chaque rak'a :
 
-**Al-Ilah (الإله)** : Le Dieu adoré. **Al-Uluhiyyah (الألوهية)** : La servitude et l'adoration.
+> **﴿ إِيَّاكَ نَعْبُدُ وَإِيَّاكَ نَسْتَعِينُ ﴾**
+> *« C'est Toi [Seul] que nous adorons, et c'est Toi [Seul] dont nous implorons secours. »* [Al-Fatihah : 5]
 
-D'où la parole d'Allah ﷻ : ﴿وَهُوَ اللَّهُ﴾ c'est-à-dire : le Dieu véritablement adoré.
+C'est le but de la création :
 
-### Sens religieux
+> **﴿ وَمَا خَلَقْتُ الْجِنَّ وَالْإِنْسَ إِلَّا لِيَعْبُدُونِ ﴾**
+> *« Je n'ai créé les djinns et les hommes que pour qu'ils M'adorent. »* [Adh-Dhariyat : 56]
 
-**Tawheed Al-Uluhiyyah** : C'est **vouer à Allah seul toutes les formes d'adoration, apparentes et cachées, en parole et en acte.**
+### 📌 Qu'est-ce que l'adoration ?
 
-Sheikh Ibn Uthaymin رحمه الله a dit :
-> *"C'est vouer l'adoration à Allah seul, en ne prenant avec Allah aucun associé dans Son adoration, tout comme Il n'a pas d'associé dans Sa royauté."*
-
----
-
-## 🎯 L'importance de Tawheed Al-Uluhiyyah
-
-### 1️⃣ C'est l'objectif suprême de l'envoi des Messagers
-
-> ﴿وَلَقَدْ بَعَثْنَا فِي كُلِّ أُمَّةٍ رَّسُولًا أَنِ اعْبُدُوا اللَّهَ وَاجْتَنِبُوا الطَّاغُوتَ﴾
-> *"Nous avons envoyé dans chaque communauté un Messager [pour leur dire] : 'Adorez Allah et écartez-vous du Taghut'."* (An-Nahl 16:36)
-
-Chaque Messager a dit à son peuple : **Adorez Allah !**
-
-### 2️⃣ C'est le Tawheed dans lequel le défaut s'est produit
-
-Les polythéistes reconnaissaient Tawheed Ar-Rububiyyah, mais ils ont associé dans **l'adoration**.
-
-> ﴿وَمَا يُؤْمِنُ أَكْثَرُهُم بِاللَّهِ إِلَّا وَهُم مُّشْرِكُونَ﴾
-> *"Et la plupart d'entre eux ne croient en Allah qu'en Lui donnant des associés."* (Yusuf 12:106)
-
-### 3️⃣ C'est par lui que les œuvres sont acceptées ou rejetées
-
-> ﴿فَمَن كَانَ يَرْجُو لِقَاءَ رَبِّهِ فَلْيَعْمَلْ عَمَلًا صَالِحًا وَلَا يُشْرِكْ بِعِبَادَةِ رَبِّهِ أَحَدًا﴾
-> *"Quiconque espère la rencontre de son Seigneur, qu'il fasse de bonnes œuvres et qu'il n'associe personne dans l'adoration de son Seigneur."* (Al-Kahf 18:110)
+Ibn Taymiyya la définit ainsi : *« L'adoration est un nom qui rassemble tout ce qu'Allah aime et agrée, en paroles et en actes, intérieurs et apparents. »* Il cite ensuite la prière, la zakāt, le jeûne, le pèlerinage, la parole véridique, la bonté envers les parents, l'invocation et le rappel d'Allah, puis l'amour d'Allah et de Son Messager, la crainte d'Allah, la confiance en Lui, l'espoir en Sa miséricorde et la peur de Son châtiment (Ibn Taymiyya, *al-'Ubūdiyya*).
 
 ---
 
-## 📿 Le sens de l'adoration
+## ⚖️ Seigneurie et Divinité
 
-### Définition de Sheikh Al-Islam Ibn Taymiyyah
+| | Tawḥīd ar-Rubūbiyya | Tawḥīd al-Ulūhiyya |
+|:--|:--|:--|
+| **Porte sur** | Les actes d'Allah : créer, pourvoir, gérer | Nos actes envers Lui : prier, invoquer, craindre, espérer |
+| **Les polythéistes** | La reconnaissaient [Luqman : 25] | La refusaient [Sad : 5] |
+| **Le lien** | Celui qui seul crée… | …est seul à mériter l'adoration [Al-Baqarah : 21] |
 
-> **"L'adoration : terme englobant tout ce qu'Allah aime et agrée comme paroles et actes, apparents et cachés."**
-
-### L'universalité de l'adoration
-
-L'adoration ne se limite pas à la prière et au jeûne ! Elle comprend :
-- **Les adorations du cœur** : l'amour, la crainte, l'espoir, la confiance, le repentir
-- **Les adorations de la langue** : le dhikr, l'invocation, l'istighfar, la récitation du Coran
-- **Les adorations des membres** : la prière, le jeûne, le hajj, le jihad, l'aumône
+> **﴿ أَجَعَلَ الْآلِهَةَ إِلَٰهًا وَاحِدًا ۖ إِنَّ هَٰذَا لَشَيْءٌ عُجَابٌ ﴾**
+> *« Réduira-t-il les divinités à un seul Dieu? Voilà une chose vraiment étonnante. »* [Sad : 5]
 
 ---
 
-## 🕌 Types d'adoration réservés exclusivement à Allah
+## 🕌 Ce qui ne se Voue qu'à Allah
 
-### 1️⃣ L'invocation (Du'a)
+### 1️⃣ L'invocation (الدعاء)
 
-> ﴿وَأَنَّ الْمَسَاجِدَ لِلَّهِ فَلَا تَدْعُوا مَعَ اللَّهِ أَحَدًا﴾
-> *"Les mosquées sont pour Allah. N'invoquez donc personne avec Allah."* (Al-Jinn 72:18)
+> **﴿ وَقَالَ رَبُّكُمُ ادْعُونِي أَسْتَجِبْ لَكُمْ ﴾**
+> *« Et votre Seigneur dit: «Appelez-Moi, Je vous répondrai. »* [Ghafir : 60]
 
-Le Prophète ﷺ a dit :
 > **« الدُّعَاءُ هُوَ الْعِبَادَةُ »**
-> *"L'invocation est l'adoration."* (Sunan At-Tirmidhi 3372 - Sahih)
+> *« L'invocation, c'est l'adoration. »*
+> — Abu Dawud (1479), At-Tirmidhi (3372)
 
-**Quiconque invoque autre qu'Allah a commis le shirk !**
+### 2️⃣ La crainte et l'espoir (الخوف والرجاء)
 
-### 2️⃣ La crainte (Al-Khawf) - la crainte secrète
+> **﴿ فَلَا تَخَافُوهُمْ وَخَافُونِ إِنْ كُنْتُمْ مُؤْمِنِينَ ﴾**
+> *« N'ayez donc pas peur d'eux. Mais ayez peur de Moi, si vous êtes croyants. »* [Al 'Imran : 175]
 
-> ﴿فَلَا تَخَافُوهُمْ وَخَافُونِ إِن كُنتُم مُّؤْمِنِينَ﴾
-> *"Ne les craignez pas, mais craignez-Moi si vous êtes croyants."* (Al-Imran 3:175)
+> **﴿ فَمَنْ كَانَ يَرْجُو لِقَاءَ رَبِّهِ فَلْيَعْمَلْ عَمَلًا صَالِحًا وَلَا يُشْرِكْ بِعِبَادَةِ رَبِّهِ أَحَدًا ﴾**
+> *« Quiconque, donc, espère rencontrer son Seigneur, qu'il fasse de bonnes actions et qu'il n'associe dans son adoration aucun autre à son Seigneur. »* [Al-Kahf : 110]
 
-**La crainte secrète** : c'est craindre quelqu'un d'autre qu'Allah en pensant qu'il peut te nuire par un pouvoir surnaturel.
+### 3️⃣ La confiance (التوكل)
 
-### 3️⃣ L'espoir (Ar-Raja)
+> **﴿ وَعَلَى اللَّهِ فَتَوَكَّلُوا إِنْ كُنْتُمْ مُؤْمِنِينَ ﴾**
+> *« Et c'est en Allah qu'il faut avoir confiance, si vous êtes croyants. »* [Al-Ma'idah : 23]
 
-> ﴿فَمَن كَانَ يَرْجُو لِقَاءَ رَبِّهِ فَلْيَعْمَلْ عَمَلًا صَالِحًا﴾
-> *"Quiconque espère la rencontre de son Seigneur, qu'il fasse de bonnes œuvres."* (Al-Kahf 18:110)
+### 4️⃣ Le sacrifice (الذبح)
 
-### 4️⃣ La confiance (At-Tawakkul)
+> **﴿ فَصَلِّ لِرَبِّكَ وَانْحَرْ ﴾**
+> *« Accomplis la Salât pour ton Seigneur et sacrifie. »* [Al-Kawthar : 2]
 
-> ﴿وَعَلَى اللَّهِ فَتَوَكَّلُوا إِن كُنتُم مُّؤْمِنِينَ﴾
-> *"Placez votre confiance en Allah si vous êtes croyants."* (Al-Ma'idah 5:23)
+> **« لَعَنَ اللَّهُ مَنْ ذَبَحَ لِغَيْرِ اللَّهِ »**
+> *« Allah a maudit celui qui sacrifie pour un autre qu'Allah. »*
+> — Muslim (1978)
 
-> ﴿وَمَن يَتَوَكَّلْ عَلَى اللَّهِ فَهُوَ حَسْبُهُ﴾
-> *"Quiconque place sa confiance en Allah, Il lui suffit."* (At-Talaq 65:3)
+### 5️⃣ La demande de refuge et de secours (الاستعاذة والاستغاثة)
 
-### 5️⃣ Le sacrifice et le vœu
+> **﴿ إِذْ تَسْتَغِيثُونَ رَبَّكُمْ فَاسْتَجَابَ لَكُمْ ﴾**
+> *« le moment où vous imploriez le secours de votre Seigneur et qu'Il vous exauça aussitôt »* [Al-Anfal : 9]
 
-> ﴿قُلْ إِنَّ صَلَاتِي وَنُسُكِي وَمَحْيَايَ وَمَمَاتِي لِلَّهِ رَبِّ الْعَالَمِينَ ۝ لَا شَرِيكَ لَهُ﴾
-> *"Dis : 'Ma prière, mes actes de dévotion, ma vie et ma mort appartiennent à Allah, Seigneur des mondes, à Lui nul associé !'"* (Al-An'am 6:162-163)
+Les Arabes de l'ignorance, en voyage, demandaient protection aux djinns de la vallée :
 
-Le Prophète ﷺ a dit :
-> **« لَعَنَ اللَّهُ مَن ذَبَحَ لِغَيرِ اللهِ »**
-> *"Allah a maudit celui qui sacrifie pour autre qu'Allah."* (Sahih Muslim 1978)
+> **﴿ وَأَنَّهُ كَانَ رِجَالٌ مِنَ الْإِنْسِ يَعُوذُونَ بِرِجَالٍ مِنَ الْجِنِّ فَزَادُوهُمْ رَهَقًا ﴾**
+> *« Or, il y avait parmi les humains, des mâles qui cherchaient protection auprès des mâles parmi les djinns mais cela ne fit qu'accroître leur détresse. »* [Al-Jinn : 6]
 
-### 6️⃣ La demande de refuge et de secours
+Le Prophète ﷺ a donné à la place une protection qui ne s'adresse qu'à Allah :
 
-> ﴿قُلْ أَعُوذُ بِرَبِّ الْفَلَقِ﴾
-> *"Dis : 'Je cherche refuge auprès du Seigneur de l'aube'."* (Al-Falaq 1)
+> **« مَنْ نَزَلَ مَنْزِلاً ثُمَّ قَالَ أَعُوذُ بِكَلِمَاتِ اللَّهِ التَّامَّاتِ مِنْ شَرِّ مَا خَلَقَ لَمْ يَضُرُّهُ شَىْءٌ حَتَّى يَرْتَحِلَ مِنْ مَنْزِلِهِ ذَلِكَ »**
+> *« Quiconque s'arrête en un lieu et dit : « Je cherche refuge auprès des paroles parfaites d'Allah contre le mal de ce qu'Il a créé », rien ne lui nuira jusqu'à ce qu'il quitte ce lieu. »*
+> — Muslim (2708)
 
-> ﴿إِذْ تَسْتَغِيثُونَ رَبَّكُمْ فَاسْتَجَابَ لَكُمْ﴾
-> *"Quand vous imploriez le secours de votre Seigneur et qu'Il vous a répondu."* (Al-Anfal 8:9)
+### 6️⃣ La prosternation (السجود)
 
-### 7️⃣ L'inclinaison et la prosternation
-
-> ﴿يَا مَرْيَمُ اقْنُتِي لِرَبِّكِ وَاسْجُدِي وَارْكَعِي مَعَ الرَّاكِعِينَ﴾
-> *"Ô Marie ! Sois pieuse envers ton Seigneur, prosterne-toi et incline-toi avec ceux qui s'inclinent."* (Al-Imran 3:43)
-
----
-
-## ⚖️ Différence entre Tawheed Ar-Rububiyyah et Tawheed Al-Uluhiyyah
-
-| Tawheed Ar-Rububiyyah | Tawheed Al-Uluhiyyah |
-|----------------------|---------------------|
-| Unicité d'Allah dans **Ses actes** | Unicité d'Allah dans **nos actes** |
-| Reconnaître qu'Allah est **le Créateur, le Pourvoyeur** | Vouer **l'adoration** à Allah seul |
-| Les polythéistes l'**ont reconnu** | Les polythéistes l'**ont nié** |
-| **Ne suffit pas** à lui seul pour l'Islam | C'est la **réalité de l'Islam** |
+> **﴿ لَا تَسْجُدُوا لِلشَّمْسِ وَلَا لِلْقَمَرِ وَاسْجُدُوا لِلَّهِ الَّذِي خَلَقَهُنَّ إِنْ كُنْتُمْ إِيَّاهُ تَعْبُدُونَ ﴾**
+> *« ne vous prosternez ni devant le soleil, ni devant la lune, mais prosternez-vous devant Allah qui les a créés, si c'est Lui que vous adorez. »* [Fussilat : 37]
 
 ---
 
-## ✅ Conditions d'acceptation de l'adoration
-
-### Première condition : La sincérité (Al-Ikhlas)
-
-> ﴿وَمَا أُمِرُوا إِلَّا لِيَعْبُدُوا اللَّهَ مُخْلِصِينَ لَهُ الدِّينَ﴾
-> *"Il ne leur a été commandé que d'adorer Allah en Lui vouant un culte exclusif."* (Al-Bayyinah 98:5)
-
-Le Prophète ﷺ a dit dans le hadith Qudsi :
-> **« أَنَا أَغْنَى الشُّرَكَاءِ عَنِ الشِّرْكِ، مَنْ عَمِلَ عَمَلًا أَشْرَكَ فِيهِ مَعِي غَيْرِي تَرَكْتُهُ وَشِرْكَهُ »**
-> *"Je suis le plus en mesure de Me passer d'associé. Quiconque accomplit une œuvre en y associant autre que Moi, Je l'abandonne lui et son association."* (Sahih Muslim 2985)
-
-### Deuxième condition : Le suivi du Prophète ﷺ
-
-> ﴿وَمَا آتَاكُمُ الرَّسُولُ فَخُذُوهُ وَمَا نَهَاكُمْ عَنْهُ فَانتَهُوا﴾
-> *"Prenez ce que le Messager vous donne ; et ce qu'il vous interdit, abstenez-vous en."* (Al-Hashr 59:7)
-
-Le Prophète ﷺ a dit :
-> **« مَنْ عَمِلَ عَمَلًا لَيْسَ عَلَيْهِ أَمْرُنَا فَهُوَ رَدٌّ »**
-> *"Quiconque accomplit une œuvre qui n'est pas conforme à notre affaire, elle est rejetée."* (Sahih Muslim 1718)
-
----
-
-## ⚠️ Le Shirk Majeur : l'opposé de Tawheed Al-Uluhiyyah
-
-### Sa définition
-
-Vouer une forme d'adoration à autre qu'Allah.
-
-### Ses types
-
-1. **Le shirk de l'invocation** : invoquer autre qu'Allah
-2. **Le shirk de l'intention et du but** : agir pour autre qu'Allah
-3. **Le shirk de l'obéissance** : obéir à autre qu'Allah dans le fait de rendre licite l'illicite ou d'interdire le licite
-4. **Le shirk de l'amour** : aimer autre qu'Allah comme on aime Allah ou plus
-
-### Sa gravité
-
-> ﴿إِنَّ اللَّهَ لَا يَغْفِرُ أَن يُشْرَكَ بِهِ وَيَغْفِرُ مَا دُونَ ذَٰلِكَ لِمَن يَشَاءُ﴾
-> *"Certes, Allah ne pardonne pas qu'on Lui donne des associés, mais Il pardonne ce qui est moindre à qui Il veut."* (An-Nisa 4:48)
-
-Le Prophète ﷺ a dit :
-> **« مَنْ مَاتَ وَهُوَ يَدْعُو مِنْ دُونِ اللَّهِ نِدًّا دَخَلَ النَّارَ »**
-> *"Quiconque meurt en invoquant un égal à Allah entrera au Feu."* (Sahih Al-Bukhari 4497)
-
----
-
-## 🛡️ Réfutation des Doutes (الشُّبُهات والرد عليها)
-
-### Premier doute : "Nous n'adorons pas les saints, nous intercédons par eux !"
-
-**❌ Le doute :** Certains disent : "Nous n'adorons pas les saints et les pieux, nous intercédons seulement par eux auprès d'Allah car ils sont plus proches de Lui que nous !"
-
-**✅ La réfutation :**
-
-1. **C'est exactement ce que disaient les premiers polythéistes !**
-   > ﴿وَالَّذِينَ اتَّخَذُوا مِن دُونِهِ أَوْلِيَاءَ مَا نَعْبُدُهُمْ إِلَّا لِيُقَرِّبُونَا إِلَى اللَّهِ زُلْفَىٰ﴾
-   > *"Ceux qui prennent des protecteurs en dehors de Lui [disent] : 'Nous ne les adorons que pour qu'ils nous rapprochent davantage d'Allah'."* (Az-Zumar 39:3)
-   
-   Ils ont dit la même chose ! "Pour qu'ils nous rapprochent d'Allah" !
-
-2. **Invoquer le mort est une adoration de lui :**
-   L'invocation est une adoration, donc quiconque invoque autre qu'Allah l'a adoré.
-   > ﴿وَأَنَّ الْمَسَاجِدَ لِلَّهِ فَلَا تَدْعُوا مَعَ اللَّهِ أَحَدًا﴾
-   > *"Les mosquées sont pour Allah. N'invoquez donc personne avec Allah."* (Al-Jinn 72:18)
-
-3. **Allah est plus proche de toi que quiconque !**
-   > ﴿وَإِذَا سَأَلَكَ عِبَادِي عَنِّي فَإِنِّي قَرِيبٌ ۖ أُجِيبُ دَعْوَةَ الدَّاعِ إِذَا دَعَانِ﴾
-   > *"Et quand Mes serviteurs t'interrogent sur Moi, Je suis proche. Je réponds à l'appel de celui qui M'invoque."* (Al-Baqarah 2:186)
-   
-   Il n'a pas dit : "Dis : Je suis proche", mais Il a dit : **"Je suis proche"** directement !
-
-4. **Sheikh Ibn Baz رحمه الله a dit :**
-   > *"Quiconque invoque les morts ou les absents en leur demandant secours a commis le shirk majeur avec Allah, même s'il appelle cela intercession."*
-
----
-
-### Deuxième doute : "L'istighatha (demande de secours) aux pieux n'est pas du shirk !"
-
-**❌ Le doute :** "L'istighatha aux saints est permise car ils sont vivants auprès de leur Seigneur !"
-
-**✅ La réfutation :**
-
-1. **L'istighatha dans ce que seul Allah peut accomplir = shirk :**
-   > ﴿أَمَّن يُجِيبُ الْمُضْطَرَّ إِذَا دَعَاهُ وَيَكْشِفُ السُّوءَ﴾
-   > *"N'est-ce pas Lui qui répond à l'angoissé quand il L'invoque et qui dissipe le mal ?"* (An-Naml 27:62)
-   
-   Allah seul répond à l'angoissé !
-
-2. **Les morts n'entendent pas :**
-   > ﴿إِنَّكَ لَا تُسْمِعُ الْمَوْتَىٰ﴾
-   > *"Tu ne fais pas entendre les morts."* (An-Naml 27:80)
-   > ﴿وَمَا أَنتَ بِمُسْمِعٍ مَّن فِي الْقُبُورِ﴾
-   > *"Tu n'es pas celui qui fait entendre ceux qui sont dans les tombes."* (Fatir 35:22)
-
-3. **Les morts ne possèdent rien :**
-   > ﴿وَالَّذِينَ تَدْعُونَ مِن دُونِهِ مَا يَمْلِكُونَ مِن قِطْمِيرٍ﴾
-   > *"Ceux que vous invoquez en dehors de Lui ne possèdent pas même la pellicule d'un noyau de datte."* (Fatir 35:13)
-   
-   (Le Qitmir : la fine pellicule sur le noyau de datte !)
-
-4. **Même les Prophètes ne peuvent recevoir l'istighatha :**
-   Le Prophète ﷺ a dit de lui-même :
-   > **« لَا أَمْلِكُ لَكُمْ مِنَ اللَّهِ شَيْئًا »**
-   > *"Je ne possède rien pour vous auprès d'Allah."*
-   
-   Alors qu'en est-il de ceux qui sont en dessous de lui ?!
-
----
-
-### Troisième doute : "Sacrifier pour le saint est un honneur, pas une adoration !"
-
-**❌ Le doute :** "Nous sacrifions près de la tombe pour honorer le saint, pas pour l'adorer !"
-
-**✅ La réfutation :**
-
-1. **Le sacrifice est une adoration immense qui n'est vouée qu'à Allah :**
-   > ﴿فَصَلِّ لِرَبِّكَ وَانْحَرْ﴾
-   > *"Prie donc ton Seigneur et sacrifie."* (Al-Kawthar 108:2)
-   
-   Il a associé la prière au sacrifice car les deux sont des adorations.
-
-2. **Sacrifier pour autre qu'Allah est un shirk dont l'auteur est maudit :**
-   > **« لَعَنَ اللَّهُ مَن ذَبَحَ لِغَيرِ اللهِ »**
-   > *"Allah a maudit celui qui sacrifie pour autre qu'Allah."* (Sahih Muslim 1978)
-
-3. **Ce qui compte, c'est l'intention :**
-   S'il sacrifie pour se rapprocher du saint ou en espérant de lui = shirk.
-   S'il sacrifie pour Allah près de la tombe = innovation et moyen vers le shirk.
-
-4. **Sheikh Muhammad ibn Abdul-Wahhab رحمه الله a dit :**
-   > *"Quiconque sacrifie pour se rapprocher d'autre qu'Allah, comme celui qui sacrifie pour les djinns ou pour la tombe, est un mushrik."*
-
----
-
-### Quatrième doute : "Le vœu pour le saint est permis !"
-
-**❌ Le doute :** "Je fais un vœu pour le saint Untel si mon fils guérit !"
-
-**✅ La réfutation :**
-
-1. **Le vœu est une adoration :**
-   > ﴿يُوفُونَ بِالنَّذْرِ﴾
-   > *"Ils accomplissent leurs vœux."* (Al-Insan 76:7)
-   
-   Allah a loué les croyants pour l'accomplissement du vœu, ce qui prouve que c'est une adoration.
-
-2. **Vouer l'adoration à autre qu'Allah est du shirk :**
-   Celui qui fait un vœu pour autre qu'Allah est comme celui qui prie pour autre qu'Allah !
-
-3. **Le saint ne possède ni bien ni mal :**
-   > ﴿قُل لَّا أَمْلِكُ لِنَفْسِي نَفْعًا وَلَا ضَرًّا إِلَّا مَا شَاءَ اللَّهُ﴾
-   > *"Dis : 'Je ne détiens pour moi-même ni profit ni dommage, sauf ce qu'Allah veut'."* (Al-A'raf 7:188)
-
-4. **Les savants ont dit :**
-   Le vœu pour autre qu'Allah est nul, même si celui pour qui on a fait le vœu est un pieux.
-
----
-
-### Cinquième doute : "Se bénir (tabarruk) des traces des pieux est permis !"
-
-**❌ Le doute :** "Les Compagnons se sont bénis des traces du Prophète ﷺ, pourquoi ne nous bénirions-nous pas des traces des saints ?"
-
-**✅ La réfutation :**
-
-1. **Le tabarruk des traces du Prophète ﷺ lui est spécifique :**
-   Il n'est pas rapporté que les Compagnons se sont bénis d'Abu Bakr ou de 'Umar رضي الله عنهما !
-
-2. **Personne ne s'est béni de la tombe du Prophète ﷺ !**
-   Les Compagnons n'ont pas touché sa tombe ni ne se sont tournés vers elle pour invoquer.
-
-3. **Fermer les portes (du mal) :**
-   Le tabarruk des pieux est un moyen vers le shirk, c'est pourquoi les savants l'ont interdit.
-
-4. **Sheikh Al-Islam Ibn Taymiyyah رحمه الله a dit :**
-   > *"Le tabarruk des traces du Prophète ﷺ était de son vivant. Après sa mort, cela n'est pas rapporté, et pour les autres pieux, les Compagnons ne l'ont pas fait avec Abu Bakr et 'Umar."*
-
----
-
-### Sixième doute : "Vous faites le takfir des musulmans !"
-
-**❌ Le doute :** "Quiconque met en garde contre ces actes fait le takfir des musulmans et les exclut de l'Islam !"
-
-**✅ La réfutation :**
-
-1. **Différence entre l'acte et l'acteur :**
-   L'acte peut être du shirk, mais l'acteur peut être ignorant ou avoir une interprétation erronée.
-
-2. **Le takfir a des conditions :**
-   On ne déclare pas mécréante une personne spécifique tant que la preuve n'est pas établie contre elle, que les conditions ne sont pas réunies et que les empêchements ne sont pas levés.
-
-3. **Le but est la clarification, pas le takfir :**
-   > ﴿لِتُبَيِّنَ لِلنَّاسِ مَا نُزِّلَ إِلَيْهِمْ﴾
-   > *"Afin que tu exposes clairement aux gens ce qu'on a fait descendre pour eux."* (An-Nahl 16:44)
-   
-   Nous clarifions la vérité pour que les gens la suivent.
-
-4. **Sheikh Ibn Uthaymin رحمه الله a dit :**
-   > *"Juger les actes comme étant du shirk n'implique pas nécessairement de faire le takfir de l'acteur, car il peut être ignorant ou dans l'erreur."*
-
----
-
-## 📜 Récits et Traditions sur Tawheed Al-Uluhiyyah
-
-### L'histoire d'Ibrahim عليه السلام avec son peuple
+## 👦 « Ô Jeune Garçon, Je Vais T'apprendre des Paroles »
 
 <div class="scene-box">
 
-**📜 IBRAHIM BRISE LES IDOLES**
+**👦 IBN 'ABBĀS EN CROUPE**
 
-*Ibrahim dit à son père et à son peuple :*
+*Ibn 'Abbās, encore enfant, est derrière le Prophète ﷺ. Celui-ci lui dit :*
 
-**Ibrahim :** « **Quelles sont ces statues auxquelles vous vous attachez ?** » *(Al-Anbiya 21:52)*
+> **« يَا غُلاَمُ إِنِّي أُعَلِّمُكَ كَلِمَاتٍ احْفَظِ اللَّهَ يَحْفَظْكَ احْفَظِ اللَّهَ تَجِدْهُ تُجَاهَكَ إِذَا سَأَلْتَ فَاسْأَلِ اللَّهَ وَإِذَا اسْتَعَنْتَ فَاسْتَعِنْ بِاللَّهِ »**
+> *« Ô jeune garçon, je vais t'apprendre des paroles : préserve Allah, Il te préservera ; préserve Allah, tu Le trouveras devant toi. Si tu demandes, demande à Allah ; si tu cherches de l'aide, cherche-la auprès d'Allah. »*
+> — At-Tirmidhi (2516)
 
-*Puis il brisa leurs idoles et laissa la plus grande. Quand ils l'interrogèrent, il dit :*
-
-**Ibrahim :** « **C'est la plus grande d'entre elles qui a fait cela. Demandez-leur donc, si elles peuvent parler.** » *(Al-Anbiya 21:63)*
-
-*Ils reconnurent la vérité :*
-
-**Le peuple :** « Tu sais bien que celles-ci ne parlent pas. » *(Al-Anbiya 21:65)*
-
-*Il les confondit avec l'argument :*
-
-**Ibrahim :** « **Adorez-vous donc, en dehors d'Allah, ce qui ne vous est d'aucune utilité et ne vous nuit point ?** » *(Al-Anbiya 21:66)*
+*Et il ajoute : « Sache que si la communauté entière s'unissait pour te faire un bien, elle ne te ferait que le bien qu'Allah a écrit pour toi… Les calames ont été levés et les feuillets ont séché. »*
 
 </div>
 
 ---
 
-### L'histoire de 'Adi ibn Hatim رضي الله عنه
+## ✅ Ce qui Rend l'Adoration Acceptable
+
+Qu'elle soit **pour Allah seul** :
+
+> **« أَنَا أَغْنَى الشُّرَكَاءِ عَنِ الشِّرْكِ مَنْ عَمِلَ عَمَلاً أَشْرَكَ فِيهِ مَعِي غَيْرِي تَرَكْتُهُ وَشِرْكَهُ »**
+> *« Je suis, de tous les associés, Celui qui se passe le mieux d'association. Quiconque accomplit une œuvre en M'y associant un autre, Je le laisse, lui et son association. »*
+> — Muslim (2985)
+
+Et **selon la voie du Prophète ﷺ** :
+
+> **« مَنْ أَحْدَثَ فِي أَمْرِنَا هَذَا مَا لَيْسَ فِيهِ فَهُوَ رَدٌّ »**
+> *« Quiconque introduit dans notre affaire que voici ce qui n'en fait pas partie, cela est rejeté. »*
+> — Al-Bukhari (2697), Muslim (1718)
+
+---
+
+## ⚠️ L'Association (الشرك), le Plus Grave des Péchés
 
 <div class="scene-box">
 
-**📜 'ADI IBN HATIM ET L'OBÉISSANCE AUX SAVANTS**
+**⚠️ « LEQUEL DES PÉCHÉS EST LE PLUS GRAVE ? »**
 
-*'Adi ibn Hatim vint alors qu'il était chrétien, et il entendit le Prophète ﷺ réciter :*
+*'Abd Allāh ibn Mas'ūd raconte : « J'ai demandé au Prophète ﷺ : « Quel péché est le plus grave auprès d'Allah ? » Il répondit : »*
 
-> **« Ils ont pris leurs rabbins et leurs moines comme seigneurs en dehors d'Allah. »** *(At-Tawbah 9:31)*
+> **« أَنْ تَجْعَلَ لِلَّهِ نِدًّا وَهْوَ خَلَقَكَ »**
+> *« Que tu donnes à Allah un égal, alors que c'est Lui qui t'a créé. »*
+> — Al-Bukhari (4477), Muslim (86)
 
-**'Adi :** « Nous ne les adorions pas ! »
-
-**Le Prophète ﷺ :** « **Ne rendaient-ils pas illicite ce qu'Allah a rendu licite et vous le rendiez illicite, et ne rendaient-ils pas licite ce qu'Allah a interdit et vous le rendiez licite ?** »
-
-**'Adi :** « Si. »
-
-**Le Prophète ﷺ :** « **C'est cela leur adoration.** »
+*« J'ai dit : « C'est en effet très grave.  »*
 
 </div>
 
-> 📚 *(Hadith déclaré bon par Al-Albani)*
+> **﴿ إِنَّهُ مَنْ يُشْرِكْ بِاللَّهِ فَقَدْ حَرَّمَ اللَّهُ عَلَيْهِ الْجَنَّةَ وَمَأْوَاهُ النَّارُ ﴾**
+> *« Quiconque associe à Allah (d'autres divinités,) Allah lui interdit le Paradis; et son refuge sera le Feu. »* [Al-Ma'idah : 72]
+
+> **﴿ لَئِنْ أَشْرَكْتَ لَيَحْبَطَنَّ عَمَلُكَ وَلَتَكُونَنَّ مِنَ الْخَاسِرِينَ ﴾**
+> *« Si tu donnes des associés à Allah, ton œuvre sera certes vaine; et tu seras très certainement du nombre des perdants. »* [Az-Zumar : 65]
 
 ---
 
-### L'histoire des Compagnons avec Dhat Anwat
+## 🛡️ Réponses aux Doutes
+
+### ❓ « Nous ne les adorons pas, ils intercèdent pour nous »
+
+C'est exactement ce que disaient les polythéistes :
+
+> **﴿ مَا نَعْبُدُهُمْ إِلَّا لِيُقَرِّبُونَا إِلَى اللَّهِ زُلْفَىٰ ﴾**
+> *« Nous ne les adorons que pour qu'ils nous rapprochent davantage d'Allah. »* [Az-Zumar : 3]
+
+> **﴿ وَيَقُولُونَ هَٰؤُلَاءِ شُفَعَاؤُنَا عِنْدَ اللَّهِ ﴾**
+> *« et disent: «Ceux-ci sont nos intercesseurs auprès d'Allah. »* [Yunus : 18]
+
+Et Allah n'a pas mis d'intermédiaire entre Lui et celui qui L'invoque : *« alors Je suis tout proche: Je réponds à l'appel de celui qui Me prie quand il Me prie »* [Al-Baqarah : 186].
+
+### ❓ « Demander secours aux saints morts n'est pas de l'association »
+
+> **﴿ إِنْ تَدْعُوهُمْ لَا يَسْمَعُوا دُعَاءَكُمْ وَلَوْ سَمِعُوا مَا اسْتَجَابُوا لَكُمْ ﴾**
+> *« Si vous les invoquez, ils n'entendent pas votre invocation; et même s'ils entendaient, ils ne sauraient vous répondre. »* [Fatir : 14]
+
+Le Prophète ﷺ lui-même reçut l'ordre de dire :
+
+> **﴿ قُلْ لَا أَمْلِكُ لِنَفْسِي نَفْعًا وَلَا ضَرًّا إِلَّا مَا شَاءَ اللَّهُ ﴾**
+> *« Dis: «Je ne détiens pour moi-même ni profit ni dommage, sauf ce qu'Allah veut. »* [Al-A'raf : 188]
+
+### ❓ « Un vœu pour un saint est une marque d'honneur »
+
+Le vœu est un engagement envers Allah :
+
+> **« مَنْ نَذَرَ أَنْ يُطِيعَ اللَّهَ فَلْيُطِعْهُ، وَمَنْ نَذَرَ أَنْ يَعْصِيَهُ فَلاَ يَعْصِهِ »**
+> *« Quiconque fait le vœu d'obéir à Allah, qu'il Lui obéisse ; et quiconque fait le vœu de Lui désobéir, qu'il ne Lui désobéisse pas. »*
+> — Al-Bukhari (6696)
+
+### ❓ « Chercher la bénédiction d'un arbre ou d'une pierre »
 
 <div class="scene-box">
 
-**📜 DHAT ANWAT : UN AVERTISSEMENT PROPHÉTIQUE**
+**🌳 DHĀT ANWĀṬ**
 
-*Lors de la bataille de Hunayn, les Compagnons passèrent près d'un arbre sur lequel les polythéistes accrochaient leurs armes pour se bénir de lui, appelé "Dhat Anwat".*
+*En route vers Khaybar, le Prophète ﷺ passe près d'un arbre des polythéistes, Dhāt Anwāṭ, où ils suspendaient leurs armes. Des nouveaux musulmans demandent : « Ô Messager d'Allah, fais-nous une Dhāt Anwāṭ comme ils ont une Dhāt Anwāṭ ! » Il s'exclame :*
 
-**Certains Compagnons (récemment convertis) :** « Ô Messager d'Allah, fais-nous un Dhat Anwat comme ils ont un Dhat Anwat ! »
-
-**Le Prophète ﷺ :** « **Allahu Akbar ! Ce sont les mêmes voies ! Vous avez dit, par Celui qui tient mon âme en Sa Main, comme les Enfants d'Israël ont dit à Moïse : 'Fais-nous une divinité comme ils ont des divinités'.** »
-
-</div>
-
-> 📚 *(Déclaré authentique par Al-Albani)*
-
----
-
-## 📌 Récits des Salaf : Sa'id ibn Jubayr et la sincérité dans l'adoration
-
-<div class="story-box">
-
-**📜 SA'ID IBN JUBAYR FACE À AL-HAJJAJ**
-
-**À l'époque d'Al-Hajjaj ibn Yusuf Ath-Thaqafi**, le grand Tabi'i Sa'id ibn Jubayr رحمه الله était l'un des plus grands savants.
-
-*Quand il fut amené devant Al-Hajjaj pour être exécuté, Al-Hajjaj lui dit avec moquerie :*
-
-**Al-Hajjaj :** « Tu es Sa'id ibn Jubayr (l'heureux) ? Non, tu es Shaqi ibn Kusayr (le malheureux) ! »
-
-**Sa'id :** « Ma mère m'a nommé Sa'id, et elle savait mieux ! »
-
-**Al-Hajjaj :** « Choisis toi-même de quelle manière tu veux mourir ! »
-
-**Sa'id :** « Choisis plutôt pour toi-même, car par Allah, tu ne me tueras d'aucune manière sans qu'Allah ne te tue de la même manière au Jour de la Résurrection ! »
-
-*Puis il se tourna vers la Qiblah et dit :*
-
-> ﴿وَجَّهْتُ وَجْهِيَ لِلَّذِي فَطَرَ السَّمَاوَاتِ وَالْأَرْضَ حَنِيفًا وَمَا أَنَا مِنَ الْمُشْرِكِينَ﴾
-> *« Je tourne mon visage vers Celui qui a créé les cieux et la terre, en monothéiste, et je ne suis pas du nombre des associateurs. »*
-
-*Il fut exécuté رحمه الله, et peu de temps après, Al-Hajjaj mourut dans une grande détresse.*
+> **« سُبْحَانَ اللَّهِ هَذَا كَمَا قَالَ قَوْمُ مُوسَى اجْعَلْ لَنَا إِلَهًا كَمَا لَهُمْ آلِهَةٌ »**
+> *« Gloire à Allah ! C'est comme ce qu'a dit le peuple de Moïse : « Désigne-nous une divinité semblable à leurs dieux . »*
+> — At-Tirmidhi (2180)
 
 </div>
 
-**📌 La leçon :** Sa'id ibn Jubayr a voué son adoration à Allah seul même au moment de la mort, et il n'a pas craint la créature car il savait que Celui qui détient le bien et le mal est Allah.
+### ❓ « Parler du shirk, c'est traiter les musulmans de mécréants »
+
+Enseigner le Tawḥīd n'autorise personne à déclarer un musulman mécréant. Le Prophète ﷺ a mis en garde :
+
+> **« أَيُّمَا رَجُلٍ قَالَ لأَخِيهِ يَا كَافِرُ فَقَدْ بَاءَ بِهَا أَحَدُهُمَا »**
+> *« Quiconque dit à son frère « Ô mécréant ! », cette parole retombe sur l'un des deux. »*
+> — Al-Bukhari (6104)
+
+Et quand Usāma tua au combat un homme qui venait de dire « lā ilāha illā Allāh », pensant qu'il le disait par peur de l'épée, le Prophète ﷺ lui répondit : **« N'as-tu pas fendu son cœur pour savoir s'il l'avait dit ou non ? »** (Muslim 96).
 
 ---
 
-## 🎯 Cas pratiques contemporains : Tawheed Al-Uluhiyyah dans notre vie
+## 📜 « Allah Est Notre Maître »
 
-### Cas 1 : Les amulettes et les perles bleues
-**Situation :** Une mère accroche une perle bleue sur la poitrine de son bébé « pour le protéger du mauvais œil ».
+<div class="scene-box">
 
-**Question :** Quel est le jugement de cet acte ?
+**⛰️ AU SOIR DE UḤUD**
 
-**Réponse :** ❌ Ceci fait partie du shirk mineur (les amulettes interdites), et peut atteindre le shirk majeur si elle croit que cela profite par soi-même.
+*La bataille est finie. Abū Sufyān, chef des polythéistes, crie du haut de la montagne : « Muhammad est-il parmi vous ? Ibn Abī Quḥāfa ? Ibn al-Khaṭṭāb ? » Puis il entonne : « Uʿlu Hubal ! Uʿlu Hubal ! — Sois élevé, Hubal ! » Le Prophète ﷺ dit : « Ne lui répondez-vous pas ? » — « Que dirons-nous ? » — « Dites : Allah est plus Haut et plus Majestueux. » Abū Sufyān lance : « Nous avons al-'Uzzā, et vous n'avez pas d'al-'Uzzā ! » Le Prophète ﷺ dit :*
 
-✅ **Correct :** La Ruqyah légitime avec le Coran et les invocations, et la confiance en Allah seul.
+> **« قُولُوا اللَّهُ مَوْلاَنَا وَلاَ مَوْلَى لَكُمْ »**
+> *« Dites : Allah est notre Maître, et vous n'avez pas de maître ! »*
+> — Al-Bukhari (3039)
 
-Le Prophète ﷺ a dit : **« Les Ruqya (incantations autres que celles du Coran et de la Sunnah), les amulettes et les Tiwala (charmes d'amour) sont du shirk. »** (Ahmad, Sahih)
+</div>
 
----
-
-### Cas 2 : Jurer par autre qu'Allah
-**Situation :** Un jeune homme dit : « Par le Prophète, je n'ai pas fait cela ! » ou « Sur ta vie, je n'ai pas menti ! »
-
-**Question :** Est-il permis de jurer par autre qu'Allah ?
-
-**Réponse :** ❌ Il n'est pas permis de jurer par autre qu'Allah, c'est du shirk mineur.
-
-Le Prophète ﷺ a dit : **« Quiconque jure par autre qu'Allah a commis le shirk. »** (Ahmad, Sahih)
-
-✅ **Correct :** Jurer par Allah seul : « WaLlahi », « BiLlahi », « TaLlahi ».
-
----
-
-### Cas 3 : Invoquer les morts
-**Situation :** Un homme se rend à la tombe d'un saint et dit : « Ô mon maître ! Guéris mon fils malade ! »
-
-**Question :** Quel est le jugement de cet acte ?
-
-**Réponse :** ❌ C'est du **shirk majeur** qui fait sortir de la religion ! L'invocation est une adoration qui n'est vouée qu'à Allah.
-
-✅ **Correct :** Invoquer Allah seul : « Ô Allah, guéris mon fils ! »
-
-﴿وَأَنَّ الْمَسَاجِدَ لِلَّهِ فَلَا تَدْعُوا مَعَ اللَّهِ أَحَدًا﴾ *« Les mosquées sont pour Allah. N'invoquez donc personne avec Allah. »* (Al-Jinn 72:18)
-
----
-
-### Cas 4 : Sacrifier au seuil de la maison
-**Situation :** Un homme sacrifie un animal au seuil de sa nouvelle maison « pour la protéger des djinns et du mal ».
-
-**Question :** Quel en est le jugement ?
-
-**Réponse :** ❌ Si c'est sacrifié pour se rapprocher des djinns = **shirk majeur**.
-
-✅ **Correct :** Sacrifier pour Allah en guise de remerciement pour la nouvelle maison, et distribuer aux pauvres.
-
-Le Prophète ﷺ a dit : **« Allah a maudit celui qui sacrifie pour autre qu'Allah. »** (Muslim)
-
----
-
-### Cas 5 : L'ostentation dans l'adoration
-**Situation :** Un jeune homme prolonge sa prière devant les gens pour qu'on dise de lui « pieux et dévot », mais il la raccourcit quand il prie seul.
-
-**Question :** Quelle est la gravité de cela ?
-
-**Réponse :** ❌ C'est de l'**ostentation (riya')**, un shirk caché qui annule l'œuvre !
-
-Le Prophète ﷺ a dit dans le hadith Qudsi : **« Je suis le plus en mesure de Me passer d'associé. Quiconque accomplit une œuvre en y associant autre que Moi, Je l'abandonne lui et son association. »** (Muslim)
-
-✅ **Correct :** La sincérité envers Allah en secret et en public.
-
----
-
-## 💡 Pause réflexion
-
-**Question de réflexion :**
-> Si tu étais seul dans une pièce sombre, où personne ne te voit... ton adoration changerait-elle ? Ta prière en secret est-elle comme ta prière devant les gens ?
->
-> Si la réponse est : oui, elle change... c'est un signe inquiétant de manque de sincérité !
-
-**Rappelle-toi :**
-- Allah te voit quand tu te lèves et quand tu te prosternes
-- ﴿يَعْلَمُ خَائِنَةَ الْأَعْيُنِ وَمَا تُخْفِي الصُّدُورُ﴾ *« Il connaît la trahison des yeux et ce que les poitrines cachent. »* (Ghafir 40:19)
-- La sincérité, c'est que ton secret et ton apparence soient égaux
-- Al-Fudayl ibn 'Iyad a dit : **« Délaisser l'action à cause des gens est de l'ostentation, et agir à cause des gens est du shirk. La sincérité, c'est qu'Allah te préserve des deux. »**
-
----
-
-## 💎 Paroles des Savants sur Tawheed Al-Uluhiyyah
-
-### Sheikh Al-Islam Ibn Taymiyyah رحمه الله
-
-> *"Tawheed Al-Uluhiyyah est ce qui distingue les monothéistes des polythéistes. C'est le Tawheed contenu dans la parole La ilaha illa Allah."*
-
----
-
-### L'Imam Ibn Al-Qayyim رحمه الله
-
-> *"L'adoration réunit l'amour parfait avec la soumission et l'humilité parfaites. Elle ne convient qu'à Allah seul."*
-
----
-
-### Sheikh Muhammad ibn Abdul-Wahhab رحمه الله
-
-> *"Le Tawheed avec lequel les Messagers sont venus est de vouer l'adoration à Allah seul. Quiconque invoque autre qu'Allah, sacrifie pour autre que Lui ou fait un vœu pour autre que Lui est un mushrik, même s'il prie et jeûne."*
-
----
-
-### Sheikh Ibn Baz رحمه الله
-
-> *"Tawheed Al-'Ibadah (l'adoration) est le plus important des types de Tawheed et le plus sublime. C'est celui dans lequel le conflit entre les Messagers et leurs peuples a eu lieu."*
-
----
-
-## 🌟 Les fruits de Tawheed Al-Uluhiyyah
-
-1. **L'entrée au Paradis et la délivrance du Feu**
-2. **L'obtention de la sécurité et de la guidance dans ce monde**
-   > ﴿الَّذِينَ آمَنُوا وَلَمْ يَلْبِسُوا إِيمَانَهُم بِظُلْمٍ أُولَٰئِكَ لَهُمُ الْأَمْنُ وَهُم مُّهْتَدُونَ﴾
-   > *"Ceux qui ont cru et n'ont pas entaché leur foi de zulm (polythéisme), ceux-là ont la sécurité et sont bien guidés."* (Al-An'am 6:82)
-3. **L'acceptation des œuvres auprès d'Allah**
-4. **La libération de l'asservissement aux créatures**
-5. **La tranquillité et la sérénité dans le cœur**
+> 🎯 **Leçon :** même au moment de la défaite, la réponse des croyants fut le Tawḥīd.
 
 ---
 
 ## 🤲 Invocation
 
-> اللهم إنا نعوذ بك من أن نُشرك بك شيئاً نعلمه، ونستغفرك لما لا نعلمه.
-> Ô Allah, nous cherchons refuge auprès de Toi contre le fait de T'associer quelque chose en le sachant, et nous Te demandons pardon pour ce que nous ne savons pas.
->
-> اللهم اجعلنا من الموحدين الذين لا يدعون مع الله أحداً.
-> Ô Allah, fais de nous des monothéistes qui n'invoquent personne avec Allah.
->
-> اللهم أحينا على التوحيد وأمتنا عليه واحشرنا مع أهله.
-> Ô Allah, fais-nous vivre sur le Tawheed, mourir sur lui et ressuscite-nous avec ses gens.
+L'invocation de Joseph au terme de sa vie :
 
-Rabbi Zidni 'Ilma. 📖`
+> **﴿ أَنْتَ وَلِيِّي فِي الدُّنْيَا وَالْآخِرَةِ ۖ تَوَفَّنِي مُسْلِمًا وَأَلْحِقْنِي بِالصَّالِحِينَ ﴾**
+> *« Tu es mon patron, ici-bas et dans l'au-delà. Fais-moi mourir en parfaite soumission et fais moi rejoindre les vertueux. »* [Yusuf : 101]
+
+---
+
+## 🗺️ Carte Mentale : Résumé de la Leçon
+
+| 🎯 Point | 📋 Ce qu'il faut retenir | 📝 Preuve |
+|:---|:---|:---|
+| **🕌 L'ULŪHIYYA** | Toute l'adoration pour Allah seul | Al-Fatihah 5, Adh-Dhariyat 56 |
+| **📌 L'ADORATION** | Tout ce qu'Allah aime et agrée | Ibn Taymiyya, al-'Ubūdiyya |
+| **🤲 SES FORMES** | Invocation, crainte, espoir, confiance, sacrifice, refuge, prosternation | Abu Dawud 1479, Muslim 1978, Muslim 2708 |
+| **✅ L'ACCEPTATION** | Sincérité et suivi du Prophète ﷺ | Muslim 2985, Al-Bukhari 2697 |
+| **⚠️ LE SHIRK** | Le plus grave des péchés | Al-Bukhari 4477, Al-Ma'idah 72 |
+| **🛡️ LES DOUTES** | Intercesseurs, saints, vœux, arbres, takfir | Az-Zumar 3, Fatir 14, At-Tirmidhi 2180, Al-Bukhari 6104 |`
