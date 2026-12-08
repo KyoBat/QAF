@@ -1,319 +1,207 @@
 /**
- * Lesson 23: The Ja'fari Madhab (Shia)
+ * Lesson 23: Ja'far as-Sadiq and the Ja'fari Madhab
+ * English content: authentic scene, sourced Sunni presentation (Siyar, Sharh Muslim)
  */
 
-export const content = `# ☪️ The Ja'fari Madhab (Shia)
+export const content = `# ☪️ Ja'far aṣ-Ṣādiq and the Ja'fari Madhab
 
-> **Knowing the other is the path to understanding**
+> Visitors come in to Jābir ibn 'Abd Allāh, Companion of the Prophet ﷺ. He is blind, and asks each of them who he is. The youngest introduces himself: *"I am Muḥammad, son of 'Alī, son of Ḥusayn."* Jābir reaches for his head, undoes the top button of his garment, then the bottom one, and places his palm on his chest: *"Welcome to you, son of my brother! Ask whatever you wish."* The young man asks him to describe the pilgrimage of the Messenger of Allah ﷺ. Jābir counts nine on his fingers, and begins: *"The Messenger of Allah ﷺ stayed nine years without performing the pilgrimage…"* (Muslim 1218)
 
----
-
-## 📖 Introduction
-
-This lesson presents the Ja'fari madhab from an objective scientific perspective, to introduce our Shia brothers and understand their juridical differences, in a spirit of dialogue and rapprochement.
-
-⚠️ **Note:** This lesson is for information only, not a call to Shiism. We present information objectively while respecting differences.
+This young man is Muḥammad al-Bāqir, great-grandson of 'Alī. And the one who reports the scene, from his father, is his son: **Ja'far ibn Muḥammad, aṣ-Ṣādiq**. It is through him that the long account of the Prophet's ﷺ pilgrimage reached the *Ṣaḥīḥ* of Muslim.
 
 ---
 
-## 👤 Part 1: Imam Ja'far al-Sadiq
+## 👤 Who Was Ja'far aṣ-Ṣādiq?
 
-### 1. Who was he?
+| Information | What adh-Dhahabī reports (*Siyar*, vol. 6) |
+|-------------|---------------------------------------------|
+| **Name** | Ja'far ibn Muḥammad ibn 'Alī ibn al-Ḥusayn ibn 'Alī ibn Abī Ṭālib |
+| **Titles** | *"The imam, the truthful (aṣ-ṣādiq), the shaykh of Banū Hāshim"* |
+| **Mother** | Umm Farwa, daughter of al-Qāsim ibn Muḥammad ibn Abī Bakr; Umm Farwa's mother was Asmā', daughter of 'Abd ar-Raḥmān ibn Abī Bakr |
+| **Birth and death** | Born in 80, died in 148 |
+| **His students** | Mālik, Abū Ḥanīfa, Sufyān ath-Thawrī, Shu'ba, Ibn Jurayj, Sufyān ibn 'Uyayna, Yaḥyā al-Qaṭṭān… |
+| **His reliability** | *"Trustworthy, reliable"* (Yaḥyā ibn Ma'īn); *"trustworthy"* (ash-Shāfi'ī) |
 
-| Information | Details |
-|-------------|---------|
-| **Name** | Ja'far ibn Muhammad ibn Ali ibn al-Husayn ibn Ali ibn Abi Talib |
-| **Birth** | 80 H (699) - Medina |
-| **Death** | 148 H (765) - Medina |
-| **Title** | Al-Sadiq (The Truthful, for his honesty) |
-| **Lineage** | From the Prophet's family (Ahl al-Bayt) |
-
-### 2. His Noble Lineage
-
-<div class="quote-box">
-
-**Golden chain:**
-
-Ja'far al-Sadiq ← Muhammad al-Baqir ← Ali Zayn al-'Abidin ← Al-Husayn ← Ali ibn Abi Talib and Fatima, daughter of the Messenger of Allah ﷺ
-
-**From his mother's side:** His mother Umm Farwa was daughter of al-Qasim ibn Muhammad ibn Abi Bakr al-Siddiq
-
-**Result:** He combined the lineage of Ali and Abu Bakr (may Allah be pleased with them)!
-
-</div>
-
-### 3. His Stature Among Sunnis
-
-| Imam | What he said about him |
-|------|------------------------|
-| **Abu Hanifa** | Learned from and narrated from him, said: "I have not seen anyone more knowledgeable in fiqh than him" |
-| **Malik** | Narrated from him, said: "No eye has seen nor ear heard of anyone better than Ja'far al-Sadiq" |
-| **Ahmad ibn Hanbal** | Narrated from him in the Musnad |
-| **Muslim** | Narrated from him in his Sahih (al-Bukhārī, in al-Adab al-Mufrad) |
+Through his mother, he descended twice from Abū Bakr. Hence his saying: **« ولدني أبو بكر الصديق مرتين »** — *"Abū Bakr aṣ-Ṣiddīq gave birth to me twice."* (*Siyar*, vol. 6 p. 255)
 
 ---
 
-## 📚 Part 2: Foundations of the Ja'fari Madhab
+## 🤍 Ja'far, Abū Bakr and 'Umar
 
-### 1. Sources of Legislation
+Sālim ibn Abī Ḥafṣa asked Muḥammad al-Bāqir and his son Ja'far about Abū Bakr and 'Umar. They answered him:
 
-| Source | Among Ja'faris | Among Sunnis |
-|--------|----------------|--------------|
-| **Quran** | The same | The same |
-| **Sunna** | Sunna of the Prophet ﷺ + sayings of the Imams | Sunna of the Prophet ﷺ only |
-| **Consensus** | Consensus of the infallible Imams | Consensus of scholars |
-| **Reason** | Independent proof | Subordinate to text |
+> **« يا سالم، تولهما، وابرأ من عدوهما، فإنهما كانا إمامي هدى »**
+>
+> *"O Sālim, love them and take them as allies, and disown their enemies: they were two imams of guidance."*
+>
+> — adh-Dhahabī, *Siyar A'lām an-Nubalā'*, vol. 6 p. 258
 
-### 2. The Twelve Imams
+Then Ja'far added: **« يا سالم، أيسب الرجل جده؟ أبو بكر جدي، لا نالتني شفاعة محمد ﷺ يوم القيامة إن لم أكن أتولاهما، وأبرأ من عدوهما »** — *"O Sālim, does a man insult his own forefather? Abū Bakr is my forefather. May the intercession of Muḥammad ﷺ not reach me on the Day of Resurrection if I do not love them and disown their enemies!"*
 
-<div class="quote-box">
-
-**Among Twelver Shia:**
-
-1. Ali ibn Abi Talib
-2. Al-Hasan ibn Ali
-3. Al-Husayn ibn Ali
-4. Ali Zayn al-'Abidin
-5. Muhammad al-Baqir
-6. **Ja'far al-Sadiq** ← Founder of the madhab
-7. Musa al-Kazim
-8. Ali al-Rida
-9. Muhammad al-Jawad
-10. Ali al-Hadi
-11. Al-Hasan al-'Askari
-12. Muhammad al-Mahdi (The Awaited)
-
-</div>
-
-### 3. The Concept of Infallibility
-
-| Concept | Among Shia | Among Sunnis |
-|---------|-----------|--------------|
-| **Prophets' infallibility** | Yes | Yes |
-| **Imams' infallibility** | Yes (12 imams) | No (Companions are just but not infallible) |
-| **Companions' infallibility** | No | Justice, not infallibility |
+Adh-Dhahabī grades this chain authentic, and notes that two of its narrators, Sālim and Ibn Fuḍayl, were themselves Shi'is (*Tārīkh al-Islām*).
 
 ---
 
-## ⚖️ Part 3: Juridical Differences
+## 💚 Ahl al-Bayt Among Ahl as-Sunna
 
-### 1. In Prayer
+At Khumm, between Mecca and Medina, the Prophet ﷺ said:
 
-| Issue | Ja'fari Madhab | The Four Madhabs |
-|-------|---------------|------------------|
-| **Adhan** | Adds "Hayya 'ala khayr al-'amal" | Does not add it |
-| **Hand position** | Arms at sides | Hands folded (majority) |
-| **Prostration** | On turba (piece of clay) | On anything pure |
-| **Combining** | Always combines dhuhr and 'asr | Only in travel and rain |
-| **Friday prayer** | Not obligatory in Imam's absence | Obligatory |
+> **« وَأَنَا تَارِكٌ فِيكُمْ ثَقَلَيْنِ أَوَّلُهُمَا كِتَابُ اللَّهِ فِيهِ الْهُدَى وَالنُّورُ فَخُذُوا بِكِتَابِ اللَّهِ وَاسْتَمْسِكُوا بِهِ … وَأَهْلُ بَيْتِي أُذَكِّرُكُمُ اللَّهَ فِي أَهْلِ بَيْتِي »**
+>
+> *"I am leaving among you two weighty things: the first is the Book of Allah, in which there is guidance and light; so take hold of the Book of Allah and cling to it… And the people of my household: I remind you of Allah regarding the people of my household."*
+>
+> — **[Muslim (2408)]**
 
-### 2. In Purification
+Zayd ibn Arqam, who reports this speech, explains that the Prophet's ﷺ wives are among the people of his household, and that the people of his household are also those to whom charity is forbidden after him: *"the family of 'Alī, the family of 'Aqīl, the family of Ja'far and the family of al-'Abbās"*.
 
-| Issue | Ja'fari Madhab | The Four Madhabs |
-|-------|---------------|------------------|
-| **Wiping over socks** | Not permitted | Permitted |
-| **Wiping feet** | Wipes instead of washing | Washes |
-
-### 3. In Zakat and Fasting
-
-| Issue | Ja'fari Madhab | The Four Madhabs |
-|-------|---------------|------------------|
-| **Khums** | Obligatory on all profit | Only on war booty |
-| **Breaking fast** | After redness disappears | At sunset |
-
-### 4. In Marriage
-
-| Issue | Ja'fari Madhab | The Four Madhabs |
-|-------|---------------|------------------|
-| **Temporary marriage (Mut'a)** | Lawful | Forbidden (abrogated) |
-| **Divorce** | With two witnesses | Without witnesses |
+| How Ahl as-Sunna honour Ahl al-Bayt | Source |
+|-------------------------------------|--------|
+| 🤲 In every prayer: *"O Allah, send prayers upon Muḥammad and upon the family of Muḥammad"* | Al-Bukhārī 3370 |
+| 🤝 Abū Bakr: *"By the One in whose hand my soul is, I would rather keep ties with the kin of the Messenger of Allah ﷺ than with my own kin."* | Al-Bukhārī 3712 |
 
 ---
 
-## 🌍 Part 4: Geographic Distribution
+## ⚖️ The Ja'fari Madhab: Three Questions of Fiqh
 
-### 1. Countries with Shia Majority
+The fiqh of the Imāmīs (Twelver Shi'is) bears Ja'far's name. Adh-Dhahabī, after listing the schools of the imams, writes that the fiqh school of the Zaydīs *"is counted among the opinions of the people of innovation, like that of the Imāmīs"* (*Siyar*, vol. 8 p. 92). Here are three questions on which this fiqh departs from the authentic texts, as the scholars of Ahl as-Sunna set them out. In two of the three, it is 'Alī himself who reports the Sunna.
 
-| Country | Shia Percentage |
-|---------|----------------|
-| **Iran** | 90-95% |
-| **Iraq** | 60-65% |
-| **Bahrain** | 65-75% |
-| **Azerbaijan** | 65-75% |
+### 1. The Feet in Ablution
 
-### 2. Significant Shia Minorities
+> **﴿ فَاغْسِلُوا وُجُوهَكُمْ وَأَيْدِيَكُمْ إِلَى الْمَرَافِقِ وَامْسَحُوا بِرُءُوسِكُمْ وَأَرْجُلَكُمْ إِلَى الْكَعْبَيْنِ ﴾**
+>
+> *"wash your faces and your forearms to the elbows and wipe over your heads and wash your feet to the ankles"*
+>
+> — **[Al-Ma'idah : 6]**
 
-| Country | Shia Percentage |
-|---------|----------------|
-| **Lebanon** | 27-35% |
-| **Kuwait** | 20-25% |
-| **Saudi Arabia** | 10-15% |
-| **Pakistan** | 10-15% |
+'Abd Allāh ibn 'Amr relates: during a journey, the Prophet ﷺ caught up with them while the time of prayer was pressing; they were making ablution and began wiping their feet. He called out at the top of his voice, two or three times:
 
-### 3. Religious Centers
+> **« وَيْلٌ لِلأَعْقَابِ مِنَ النَّارِ »**
+>
+> *"Woe to the heels, because of the Fire!"*
+>
+> — **[Al-Bukhari (60)]**
 
-| Center | Importance |
-|--------|------------|
-| **Qom (Iran)** | The great Hawza (seminary) |
-| **Najaf (Iraq)** | Shrine of Imam Ali |
-| **Karbala (Iraq)** | Shrine of Imam Husayn |
-| **Mashhad (Iran)** | Shrine of Imam Rida |
+An-Nawawī concludes: washing the feet is obligatory, wiping them does not suffice, and no disagreement is established from anyone whose opinion counts; *"the Shi'a said: they must be wiped"* (*Sharḥ Ṣaḥīḥ Muslim*, vol. 3 p. 129).
 
----
+### 2. Wiping Over the Khuffs
 
-## 🤝 Part 5: Points of Convergence
+Shurayḥ ibn Hāni' went to ask 'Ā'isha about wiping over leather socks (khuffs). She answered: *"Go to the son of Abū Ṭālib and ask him: he used to travel with the Messenger of Allah ﷺ."* 'Alī answered:
 
-### 1. Shared Beliefs
+> **« جَعَلَ رَسُولُ اللَّهِ صلى الله عليه وسلم ثَلاَثَةَ أَيَّامٍ وَلَيَالِيَهُنَّ لِلْمُسَافِرِ وَيَوْمًا وَلَيْلَةً لِلْمُقِيمِ »**
+>
+> *"The Messenger of Allah ﷺ set three days and their nights for the traveller, and a day and a night for the resident."*
+>
+> — **[Muslim (276)]**
 
-<div class="quote-box">
+An-Nawawī: all those whose opinion counts agree that this wiping is permitted, when travelling as at home; *"only the Shi'a and the Khawārij rejected it, and their disagreement does not count"* (*Sharḥ Ṣaḥīḥ Muslim*, vol. 3 p. 164).
 
-**Sunnis and Shia agree on:**
+### 3. Temporary Marriage (Mut'a)
 
-✅ Tawhid: There is no god but Allah
-✅ Prophethood: Muhammad ﷺ is the seal of prophets
-✅ The Quran: Allah's preserved Book
-✅ The five pillars of Islam
-✅ Belief in angels, books, messengers, and the Last Day
+Once again it is 'Alī who reports:
 
-</div>
+> **« أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم نَهَى عَنْ مُتْعَةِ النِّسَاءِ يَوْمَ خَيْبَرَ، وَعَنْ أَكْلِ الْحُمُرِ الإِنْسِيَّةِ »**
+>
+> *"The Messenger of Allah ﷺ forbade temporary marriage on the day of Khaybar, as well as the meat of domestic donkeys."*
+>
+> — **[Al-Bukhari (4216) and Muslim (1407)]**
 
-### 2. Shared Fiqh
-
-| Domain | Agreement Rate |
-|--------|---------------|
-| **Worship** | 80-90% |
-| **Transactions** | 85-95% |
-| **Personal status** | 70-80% |
-| **Criminal law** | 85-90% |
-
-### 3. Respect for Ahl al-Bayt
-
-<div class="quote-box">
-
-**Sunnis love Ahl al-Bayt:**
-
-"I leave among you two weighty things: the first is the Book of Allah, in which there is guidance and light, so take hold of the Book of Allah and adhere to it… And the people of my household: I remind you of Allah concerning the people of my household." (three times)
-*[Muslim 2408]*
-
-Sunnis:
-- Love Ahl al-Bayt
-- Pray for them in tashahhud
-- Study their biography
-- Say "May Allah be pleased with them"
-
-</div>
+And Sabra al-Juhanī heard the Prophet ﷺ say: *"I had permitted you temporary marriage, and Allah has forbidden it until the Day of Resurrection"* (Muslim 1406). Al-Qāḍī 'Iyāḍ, quoted by an-Nawawī, then reports the consensus of *"all the scholars"* on this prohibition, *"except the Rāfiḍa"*, the name Sunni scholars give to the Imāmīs (*Sharḥ Ṣaḥīḥ Muslim*, vol. 9 p. 181).
 
 ---
 
-## ⚠️ Part 6: Points of Divergence
+## 🌿 The Companions
 
-### 1. Doctrinal Differences
+Ja'far loved Abū Bakr and 'Umar. That is the way the Quran describes:
 
-| Issue | Sunni Position | Shia Position |
-|-------|---------------|---------------|
-| **The Imamate** | Consultation / Choice | Divine designation |
-| **Infallibility** | For prophets only | For prophets and imams |
-| **The Companions** | All just | Nuanced |
-| **The Mahdi** | Will be born | Muhammad ibn al-Hassan (born and occluded) |
+> **﴿ وَالسَّابِقُونَ الْأَوَّلُونَ مِنَ الْمُهَاجِرِينَ وَالْأَنْصَارِ وَالَّذِينَ اتَّبَعُوهُمْ بِإِحْسَانٍ رَضِيَ اللَّهُ عَنْهُمْ وَرَضُوا عَنْهُ ﴾**
+>
+> *"And the first forerunners [in the faith] among the Muhajireen and the Ansar and those who followed them with good conduct - Allah is pleased with them and they are pleased with Him"*
+>
+> — **[At-Tawbah : 100]**
 
-### 2. Sunni Position
+> **﴿ رَبَّنَا اغْفِرْ لَنَا وَلِإِخْوَانِنَا الَّذِينَ سَبَقُونَا بِالْإِيمَانِ وَلَا تَجْعَلْ فِي قُلُوبِنَا غِلًّا لِلَّذِينَ آمَنُوا ﴾**
+>
+> *"Our Lord, forgive us and our brothers who preceded us in faith and put not in our hearts [any] resentment toward those who have believed"*
+>
+> — **[Al-Hashr : 10]**
 
-<div class="quote-box">
+And the Prophet ﷺ said:
 
-**Balanced position:**
+> **« لاَ تَسُبُّوا أَصْحَابِي، فَلَوْ أَنَّ أَحَدَكُمْ أَنْفَقَ مِثْلَ أُحُدٍ ذَهَبًا مَا بَلَغَ مُدَّ أَحَدِهِمْ وَلاَ نَصِيفَهُ »**
+>
+> *"Do not insult my Companions: if one of you spent the equivalent of Mount Uḥud in gold, he would not reach a handful of one of them, nor even half of it."*
+>
+> — **[Al-Bukhari (3673)]**
 
-1. **Shia are Muslims** - They testify the shahada
-2. **We differ with them** - On doctrinal and juridical issues
-3. **We respect them** - As brothers in humanity and Islam
-4. **We dialogue with them** - We don't excommunicate or fight them
-5. **We cooperate with them** - In common interests
-
-</div>
-
-### 3. Warning Against Excess
-
-| From the Sunni Side | From the Shia Side |
-|--------------------|--------------------|
-| Don't excommunicate Shia wholesale | Don't curse the Companions |
-| Don't shed their blood | Don't attack Aisha |
-| Respect their scholars | Respect Abu Bakr and Umar |
+> 💡 For the creed of the Imāmīs and the response of Ahl as-Sunna, see the course "Deviant Groups and Refutations", lesson 7.
 
 ---
 
-## 💬 Part 7: Rapprochement Efforts
+## 🎯 Exercise: What Should You Do?
 
-### 1. Rapprochement Institutions
+### Case 1: Someone tells you: "Ja'far aṣ-Ṣādiq is the imam of the Shi'a, not ours"
 
-| Institution | Headquarters |
-|-------------|--------------|
-| **Dar al-Taqrib between madhabs** | Cairo (1947) |
-| **World Forum for Rapprochement** | Tehran |
-| **Amman Message** | Jordan (2004) |
+<details>
+<summary>📜 Click for the answer</summary>
 
-### 2. Important Fatawas
+**The imams of Ahl as-Sunna learned from him.** Mālik, Abū Ḥanīfa, Sufyān ath-Thawrī and Shu'ba narrated from him; Yaḥyā ibn Ma'īn and ash-Shāfi'ī judged him trustworthy; and Muslim placed in his *Ṣaḥīḥ* the account of the pilgrimage that he transmits from his father (Muslim 1218).
 
-<div class="quote-box">
+</details>
 
-**Fatwa of Sheikh of Al-Azhar Mahmud Shaltut (1959):**
+### Case 2: You are told that Ja'far disowned Abū Bakr and 'Umar
 
-"The Ja'fari madhab, known as the Twelver Imami madhab, is a madhab according to which it is legally valid to worship, like the other Sunni madhabs."
+<details>
+<summary>📜 Click for the answer</summary>
 
-**Importance:** Official recognition of the Ja'fari madhab as a recognized Islamic madhab.
+**The opposite is reported, with an authentic chain.** *"Love them and disown their enemies: they were two imams of guidance"*, then: *"Abū Bakr is my forefather"* (*Siyar*, vol. 6 p. 258; graded authentic by adh-Dhahabī).
 
-</div>
+</details>
 
-### 3. Practical Steps
+### Case 3: Temporary marriage is presented to you as a practice of Ahl al-Bayt
 
-| Step | Objective |
-|------|-----------|
-| **Knowledge** | Know the other as they are |
-| **Dialogue** | Understand points of difference |
-| **Cooperation** | On common causes |
-| **Respect** | Reject excommunication and violence |
+<details>
+<summary>📜 Click for the answer</summary>
 
----
+**It is 'Alī himself who reports its prohibition**: *"The Messenger of Allah ﷺ forbade temporary marriage on the day of Khaybar"* (al-Bukhārī 4216). The Prophet ﷺ said that Allah forbade it *"until the Day of Resurrection"* (Muslim 1406).
 
-## 📋 Summary for the Sunni Muslim
+</details>
 
-### What you should know
+### Case 4: You want to express your love for Ahl al-Bayt
 
-1. Shia are Muslims who testify the shahada
-2. We differ with them on issues but agree on more
-3. Imam Ja'far al-Sadiq is a scholar respected by Sunnis and Shia
-4. Excommunication and violence are rejected
+<details>
+<summary>📜 Click for the answer</summary>
 
-### What you should do
+**You already do so in every prayer**: *"O Allah, send prayers upon Muḥammad and upon the family of Muḥammad"* (al-Bukhārī 3370). And remember the Prophet's ﷺ recommendation: *"I remind you of Allah regarding the people of my household"* (Muslim 2408).
 
-1. Learn about the other from reliable sources
-2. Dialogue with politeness and respect
-3. Focus on common points
-4. Reject fanaticism from both sides
-
-### What you should avoid
-
-1. General excommunication of Shia
-2. Spreading hatred and hostility
-3. Ignorance of your own madhab first
-4. Blind fanaticism
+</details>
 
 ---
 
-## 🎯 Conclusion
+## 💭 Reflection
 
-| Point | Position |
-|-------|----------|
-| **Shia** | Muslims, we differ and respect |
-| **Ja'far al-Sadiq** | Imam respected by all |
-| **Juridical differences** | Exist but agreement is greater |
-| **Rapprochement** | Necessary for unity |
-
-<div class="quote-box">
-
-**"Our divergence in the branches does not corrupt our affection in the foundations. We are one community, our Prophet is one, and our Quran is one."**
-
-</div>
+Jābir, the blind Companion, places his hand on the chest of young Muḥammad al-Bāqir. This boy passes the account of the pilgrimage on to his son Ja'far; Ja'far teaches it, and the imams of Ahl as-Sunna learn it from him. The Companions and the people of the Prophet's ﷺ household are not two camps: they form one chain, through which the Sunna has reached us. Loving Ahl al-Bayt means loving them as Ja'far loved Abū Bakr.
 
 ---
 
-والله الموفق والهادي إلى سواء السبيل
+## 📚 Summary
+
+| Point | Key takeaway |
+|-------|--------------|
+| 👤 Ja'far aṣ-Ṣādiq | Imam of Medina (80-148), teacher of Mālik and Abū Ḥanīfa, trustworthy |
+| 🤍 Abū Bakr and 'Umar | *"Two imams of guidance"* (Ja'far, authentic chain) |
+| 💚 Ahl al-Bayt | Honoured in every prayer (al-Bukhārī 3370; Muslim 2408) |
+| ⚖️ Ja'fari fiqh | Departs from the texts: feet (al-Bukhārī 60), khuffs (Muslim 276), mut'a (al-Bukhārī 4216) |
+| 🌿 The Companions | ﴿ Allah is pleased with them and they are pleased with Him ﴾ [At-Tawbah : 100] |
+
+---
+
+## 📚 Sources and References
+
+| Work | Author |
+|------|--------|
+| **Sahih Al-Bukhari** — no. 60, 3370, 3673, 3712 and 4216 | Imam Al-Bukhari |
+| **Sahih Muslim** — no. 276, 1218, 1406, 1407 and 2408 | Imam Muslim |
+| **Siyar A'lām an-Nubalā'** — vol. 6 p. 255-269 and vol. 8 p. 92 | adh-Dhahabī |
+| **Tārīkh al-Islām** | adh-Dhahabī |
+| **Sharḥ Ṣaḥīḥ Muslim** — vol. 3 p. 129 and 164, vol. 9 p. 181 | an-Nawawī |
 `;

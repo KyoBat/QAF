@@ -1,282 +1,146 @@
 /**
- * Lesson 21: Beyond the Madhabs: Unity of the Ummah
+ * Lesson 21: Beyond the Madhahib: The Unity of the Ummah
+ * English content: authentic scene, the imams' words read in the Siyar
  */
 
 export const content = `# 🤝 Beyond the Madhabs: Unity of the Ummah
 
+> Yūnus aṣ-Ṣadafī relates that he once debated a question with ash-Shāfi'ī, and that they then parted. Later, ash-Shāfi'ī finds him again, takes his hand and says: *"O Abū Mūsā, can we not remain brothers, even if we do not agree on a question?"* Yūnus would say of him: *"I have never seen a man more sensible than ash-Shāfi'ī."* (adh-Dhahabī, *Siyar A'lām an-Nubalā'*, vol. 10 p. 16)
+
+The debate was over; the brotherhood went on. That gesture sums up this lesson.
+
+---
+
+## 📖 The Command: Do Not Become Divided
+
 > **﴿ وَاعْتَصِمُوا بِحَبْلِ اللَّهِ جَمِيعًا وَلَا تَفَرَّقُوا ﴾**
-> "And hold firmly to the rope of Allah all together and do not become divided." — [Āl 'Imrān: 103]
+>
+> *"And hold firmly to the rope of Allah all together and do not become divided"*
+>
+> — **[Al 'Imran : 103]**
+
+> **﴿ إِنَّمَا الْمُؤْمِنُونَ إِخْوَةٌ فَأَصْلِحُوا بَيْنَ أَخَوَيْكُمْ ﴾**
+>
+> *"The believers are but brothers, so make settlement between your brothers"*
+>
+> — **[Al-Hujurat : 10]**
 
 ---
 
-## 📖 Introduction
+## 🕌 Ibn Mas'ūd Behind 'Uthmān
 
-The four madhabs are not warring sects, but complementary interpretations of one Sharia. This lesson addresses the ethics of disagreement and the unity of the Ummah.
+At Minā, during the pilgrimage, the caliph 'Uthmān led the prayer and prayed four rak'as where the Prophet ﷺ, Abū Bakr and 'Umar used to pray two. This was reported to 'Abd Allāh ibn Mas'ūd:
 
----
+> **« فَاسْتَرْجَعَ ثُمَّ قَالَ صَلَّيْتُ مَعَ رَسُولِ اللَّهِ صلى الله عليه وسلم بِمِنًى رَكْعَتَيْنِ، وَصَلَّيْتُ مَعَ أَبِي بَكْرٍ رضى الله عنه بِمِنًى رَكْعَتَيْنِ، وَصَلَّيْتُ مَعَ عُمَرَ بْنِ الْخَطَّابِ رضى الله عنه بِمِنًى رَكْعَتَيْنِ، فَلَيْتَ حَظِّي مِنْ أَرْبَعِ رَكَعَاتٍ رَكْعَتَانِ مُتَقَبَّلَتَانِ »**
+>
+> *"He said: 'To Allah we belong and to Him we return', then: 'I prayed two rak'as at Minā with the Messenger of Allah ﷺ, two with Abū Bakr, two with 'Umar ibn al-Khaṭṭāb. If only, of these four rak'as, two accepted rak'as were my share!'"*
+>
+> — **[Al-Bukhari (1084)]**
 
-## 📜 Part 1: The Ethics of Disagreement
-
-### 1. Disagreement is a Cosmic Law
-
-<div class="quote-box">
-
-**Allah says:**
-
-"And if your Lord had willed, He would have made mankind one community. But they will not cease to differ"
-
-*[Hud: 118]*
-
-</div>
-
-### 2. Blameworthy vs Praiseworthy Disagreement
-
-| Type | Description | Ruling |
-|------|-------------|--------|
-| **Diversity disagreement** | Difference in branches with agreement on foundations | Praiseworthy |
-| **Contradiction disagreement** | Difference leading to division and hostility | Blameworthy |
-
-### 3. Rules of the Ethics of Disagreement
-
-| Rule | Application |
-|------|-------------|
-| **Correct without defaming** | Criticize the opinion, not the person |
-| **Disagree without dividing** | Disagreement doesn't break affection |
-| **Dialogue without fighting** | Dialogue by argument, not by sword |
-| **Respect without mocking** | Each madhab has its evidence |
+Ibn Ḥajar explains (*Fatḥ al-Bārī*): Ibn Mas'ūd considered the full prayer valid, otherwise he would have hoped for *"no share"* of these four rak'as; he only regretted that the better option was abandoned. He disapproved, and he stayed in the row.
 
 ---
 
-## 🕊️ Part 2: Relations Between the Imams
+## 🙏 Behind the Imam: "If They Err…"
 
-### 1. Abu Hanifa and Malik
+The Prophet ﷺ said, about those who lead the prayer:
 
-<div class="scene-box">
-
-**📜 Meeting of the two scholars:**
-
-When Abu Hanifa met Malik in Medina, Malik asked him about fiqh issues.
-
-**Malik:** What do you say about such and such?
-
-**Abu Hanifa:** (answers)
-
-**Malik:** Where does that come from?
-
-**Abu Hanifa:** From hadith such...
-
-Then Malik told his students: **"I have never seen anyone more knowledgeable in fiqh than this man."**
-
-</div>
-
-### 2. Al-Shafi'i and Ahmad
-
-<div class="scene-box">
-
-**📜 The friendship of two imams:**
-
-**Ahmad** said about al-Shafi'i:
-"I have seen no one more knowledgeable of Allah's Book and His Messenger's Sunna than al-Shafi'i."
-
-**Al-Shafi'i** said about Ahmad:
-"I left Baghdad without leaving behind anyone more pious or more knowledgeable in fiqh than Ahmad ibn Hanbal."
-
-</div>
-
-### 3. Mutual Respect
-
-| Imam | What he said about others |
-|------|---------------------------|
-| **Abu Hanifa** | "Malik is a master among the imams of Muslims" |
-| **Malik** | "Al-Shafi'i is a miracle of knowledge" |
-| **Al-Shafi'i** | "Abu Hanifa is the father of fiqh" |
-| **Ahmad** | "No one has done me a favor like al-Shafi'i" |
+> **« يُصَلُّونَ لَكُمْ، فَإِنْ أَصَابُوا فَلَكُمْ، وَإِنْ أَخْطَئُوا فَلَكُمْ وَعَلَيْهِمْ »**
+>
+> *"They pray for you: if they get it right, it is for you; if they err, it is for you, and against them."*
+>
+> — **[Al-Bukhari (694)]**
 
 ---
 
-## 🕌 Part 3: Praying Behind an Imam of Another Madhab
+## 🌟 What the Imams Said About One Another
 
-### The Question: Can I pray behind an imam of another madhab?
+These imams debated, sometimes at length. Yet listen to what they said about one another:
 
-<div class="quote-box">
+| Who speaks | About whom | Saying | Source |
+|------------|------------|--------|--------|
+| **Ash-Shāfi'ī** | Abū Ḥanīfa | **« الناس في الفقه عيال على أبي حنيفة »** — *"In fiqh, people all depend on Abū Ḥanīfa."* | *Siyar*, vol. 6 p. 403 |
+| **Ash-Shāfi'ī** | Mālik | **« إذا ذكر العلماء فمالك النجم »** — *"When the scholars are mentioned, Mālik is the star."* | *Siyar*, vol. 8 p. 57 |
+| **Ash-Shāfi'ī** | Aḥmad | **« خرجت من بغداد، فما خلفت بها رجلا أفضل، ولا أعلم، ولا أفقه، ولا أتقى من أحمد بن حنبل »** — *"I left Baghdad without leaving behind a man more virtuous, more learned, more versed in fiqh or more pious than Aḥmad ibn Ḥanbal."* (from Ḥarmala) | *Siyar*, vol. 11 p. 195 |
+| **Aḥmad** | Ash-Shāfi'ī | **« ستة أدعو لهم سحرا، أحدهم: الشافعي »** — *"There are six people I pray for before dawn; one of them is ash-Shāfi'ī."* (from al-Maymūnī) | *Siyar*, vol. 10 p. 45 |
 
-**The answer by consensus: Yes!**
+Abū Dāwūd adds: *"I never saw Aḥmad incline towards anyone as much as towards ash-Shāfi'ī"* (*Siyar*, vol. 10 p. 45). And adh-Dhahabī, after ash-Shāfi'ī's words about Abū Ḥanīfa: *"Leadership in fiqh and its subtleties belongs to this imam: there is no doubt about it."*
 
-- The Companions prayed behind each other despite their differences
-- The four imams prayed behind imams of different madhabs
-- Mosques hosted followers of all madhabs
+---
 
-</div>
+## 🛡️ The Rules of the Heart
 
-### Historical Examples
+Disagreeing on a question does not permit suspicion or contempt. The Prophet ﷺ said:
 
-| Situation | Significance |
-|-----------|--------------|
-| **Abu Hanifa prayed in the Prophet's Mosque ﷺ** | Behind Medinan (Maliki) imams |
-| **Al-Shafi'i left the qunut in fajr** | Prayed behind a Hanafi in Baghdad |
+> **« إِيَّاكُمْ وَالظَّنَّ، فَإِنَّ الظَّنَّ أَكْذَبُ الْحَدِيثِ، وَلاَ تَحَسَّسُوا، وَلاَ تَجَسَّسُوا، وَلاَ تَحَاسَدُوا، وَلاَ تَدَابَرُوا، وَلاَ تَبَاغَضُوا، وَكُونُوا عِبَادَ اللَّهِ إِخْوَانًا »**
+>
+> *"Beware of suspicion, for suspicion is the most false of speech. Do not pry into what others hide, do not spy, do not envy one another, do not turn your backs on one another, do not hate one another, and be, O servants of Allah, brothers."*
+>
+> — **[Al-Bukhari (6064)]**
 
-### The Practical Rule
+> **« بِحَسْبِ امْرِئٍ مِنَ الشَّرِّ أَنْ يَحْقِرَ أَخَاهُ الْمُسْلِمَ »**
+>
+> *"It is enough evil for a man to look down on his Muslim brother."*
+>
+> — **[Muslim (2564)]**
 
-| Case | Ruling |
+---
+
+## 🎯 Exercise: What Should You Do?
+
+### Case 1: The imam of the mosque you enter prays according to a school other than yours
+
+<details>
+<summary>📜 Click for the answer</summary>
+
+**Pray behind him.** *"They pray for you: if they get it right, it is for you; if they err, it is for you, and against them"* (al-Bukhārī 694). Ibn Mas'ūd, who disapproved of 'Uthmān's four rak'as, prayed them behind him (al-Bukhārī 1084).
+
+</details>
+
+### Case 2: A debate on a question of fiqh turns into insults in a chat group
+
+<details>
+<summary>📜 Click for the answer</summary>
+
+**Do as ash-Shāfi'ī did: go back to your brother.** *"Can we not remain brothers, even if we do not agree on a question?"* And the Prophet ﷺ: *"do not hate one another, and be, O servants of Allah, brothers"* (al-Bukhārī 6064).
+
+</details>
+
+### Case 3: Someone belittles the imam of another school to defend his own
+
+<details>
+<summary>📜 Click for the answer</summary>
+
+**Remind him of what the imams said about one another.** Ash-Shāfi'ī, who was not a Ḥanafī, said: *"In fiqh, people all depend on Abū Ḥanīfa"*; and Aḥmad prayed for ash-Shāfi'ī before dawn. *"It is enough evil for a man to look down on his Muslim brother"* (Muslim 2564).
+
+</details>
+
+---
+
+## 💭 Reflection
+
+Ash-Shāfi'ī could have let Yūnus leave offended: he had his arguments, the other his own. He went and took his hand. The schools were born of such debates; unity was born of such gestures. The two go together: you can defend an opinion firmly and love the one who contests it.
+
+---
+
+## 📚 Summary
+
+| Point | Key takeaway |
+|-------|--------------|
+| 📖 The command | ﴿ And hold firmly to the rope of Allah all together and do not become divided ﴾ [Al 'Imran : 103] |
+| 🕌 Ibn Mas'ūd | He disapproved, and prayed behind 'Uthmān (al-Bukhārī 1084) |
+| 🙏 Behind the imam | If he errs, it is against him (al-Bukhārī 694) |
+| 🌟 The imams | They respected one another and prayed for one another (*Siyar*) |
+| 🛡️ The heart | No suspicion, no hatred, no contempt (al-Bukhārī 6064, Muslim 2564) |
+
+---
+
+## 📚 Sources and References
+
+| Work | Author |
 |------|--------|
-| **Disagreement in branches** | Pray without concern |
-| **Disagreement in creed** | Pray for necessity or unity of ranks |
-| **Excommunicating innovation** | Prohibition according to majority |
-
----
-
-## 🌍 Part 4: Unity of the Ummah First
-
-### 1. Commonalities are Greater than Disagreements
-
-<div class="quote-box">
-
-**What all Muslims agree on:**
-
-- Tawhid: There is no god but Allah, Muhammad is the Messenger of Allah
-- The Noble Quran: Allah's preserved Book
-- The five pillars of Islam
-- The six pillars of faith
-- 90% of fiqh rulings
-
-**Fiqh disagreements: Only 10% and in the details!**
-
-</div>
-
-### 2. The Common Enemy
-
-| Challenge | Danger |
-|-----------|--------|
-| **Atheism** | Denial of all religion |
-| **Islamophobia** | Distortion of Islam's image |
-| **Division** | Tearing apart the Ummah's unity |
-| **Ignorance** | Loss of Islamic identity |
-
-### 3. Cooperation in Good
-
-| Domain | Examples of Cooperation |
-|--------|------------------------|
-| **Education** | Joint Islamic institutes |
-| **Relief** | Global charitable organizations |
-| **Da'wa** | Joint da'wa projects |
-| **Research** | Fiqh academies |
-
----
-
-## 💬 Part 5: Stories from Heritage
-
-### 1. Tarawih Prayer at the Haram
-
-<div class="scene-box">
-
-**🕌 Mecca in the Golden Age:**
-
-There were **four mihrabs** in the Sacred Mosque, one for each madhab.
-
-After Isha prayer, an imam from each madhab would pray with their followers.
-
-But during Hajj, they all prayed **together behind one imam**.
-
-**Lesson:** Diversity in branches, unity in foundations.
-
-</div>
-
-### 2. Al-Azhar al-Sharif
-
-<div class="quote-box">
-
-**Model of unity:**
-
-Since its founding in 970, Al-Azhar has taught **all four madhabs** side by side.
-
-Each student chooses their madhab, but everyone studies together in one place.
-
-</div>
-
-### 3. The Caliphs and the Madhabs
-
-| Caliph | Personal Madhab | Madhabs in His State |
-|--------|----------------|---------------------|
-| **Harun al-Rashid** | Hanafi | All madhabs |
-| **Al-Ma'mun** | Mu'tazilite | All madhabs |
-| **Saladin** | Shafi'i | All madhabs |
-| **Ottomans** | Hanafi | All madhabs |
-
----
-
-## ⚠️ Part 6: Warnings
-
-### 1. No to Fanaticism
-
-| Wrong Behavior | Correct Behavior |
-|----------------|-----------------|
-| "My madhab is absolute truth" | "My madhab is a valid human ijtihad" |
-| "Other madhabs are misguided" | "Other madhabs are rewarded ijtihads" |
-| "I won't pray behind those who differ" | "Prayer behind a Muslim is valid" |
-
-### 2. No to Excessive Laxity
-
-| Wrong Behavior | Correct Behavior |
-|----------------|-----------------|
-| "All madhabs are the same" | "All are valid but I follow one" |
-| "No need to learn" | "Knowledge is obligatory for every Muslim" |
-| "Religion is very easy" | "Religion is easy but requires learning" |
-
-### 3. No to Division
-
-<div class="quote-box">
-
-**The Messenger of Allah ﷺ said:**
-
-"Beware of suspicion, for suspicion is the most lying of speech. Do not spy, do not eavesdrop, do not hate each other, do not turn away from each other, and be brothers, servants of Allah."
-
-*[Muttafaq 'alayh]*
-
-</div>
-
----
-
-## 📋 Practical Steps
-
-### For the Individual
-
-1. Learn your madhab well
-2. Know the basics of other madhabs
-3. Respect every Muslim
-4. Pray in any mosque
-
-### For the Community
-
-1. Don't ask about the worshipper's madhab
-2. Invite scholars from all madhabs
-3. Teach the ethics of disagreement
-4. Focus on commonalities
-
-### For the Da'i
-
-1. Present all opinions with respect
-2. Don't defame the opponent
-3. Call to unity, not division
-4. Remind of the fundamentals of religion
-
----
-
-## 🎯 Conclusion
-
-| Truth | Lesson |
-|-------|--------|
-| **The imams respected each other** | Let us respect each other |
-| **Disagreement is in the branches** | It doesn't break brotherhood |
-| **Unity is obligatory** | Division is forbidden |
-| **Commonalities are 90%** | Focus on them |
-
-<div class="quote-box">
-
-**"We are brothers. Our religion is one, our Quran is one, our Prophet is one. Disagreement in branches does not divide us."**
-
-</div>
-
----
-
-والله الموفق والهادي إلى سواء السبيل
+| **Sahih Al-Bukhari** — no. 694, 1084 and 6064 | Imam Al-Bukhari |
+| **Sahih Muslim** — no. 2564 | Imam Muslim |
+| **Fatḥ al-Bārī** | Ibn Ḥajar al-'Asqalānī |
+| **Siyar A'lām an-Nubalā'** — vol. 6, 8, 10 and 11 | adh-Dhahabī |
 `;
