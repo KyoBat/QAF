@@ -1,311 +1,139 @@
 /**
- * Usul al-Fiqh - Lesson 007: Istihsan
- * English content - Immersive version
+ * Usul al-Fiqh - Lesson 007: Istiḥsān (Juristic Preference)
+ * English content: authentic opening scene, definitions quoted from their source
  */
 
-export const contentEn = `# ⚖️ Al-Istihsan — Juristic Preference
+export const contentEn = `# ⚖️ Istiḥsān — When the General Rule Admits an Exception
 
-> **﴿ Who listen to speech and follow the best of it ﴾**
->
-> — **[Az-Zumar: 18]**
+> Medina. The Messenger of Allah ﷺ forbade exchanging dates still on the palm for picked, dried dates. Then he makes an exception: the *'ariyya*, whose crop may be sold for dried dates, by estimation, *"so that its people may eat it fresh"*. Zayd ibn Thābit specifies: he allowed it *"and did not allow it for anything else"* (al-Bukhārī 2184, 2191; Muslim 1540).
 
----
-
-## 📖 Introduction
-
-### 📜 Scene: Abu Hanifa and the Thief
-
-> **Kufa, 2nd century AH...**
->
-> A man came to **Imam Abu Hanifa** — may Allah have mercy on him — and said:
->
-> *"O Imam, a poor man stole a loaf of bread. Should his hand be cut off?"*
->
-> According to the general rule: *Whoever steals the nisab amount, his hand is cut off.*
->
-> But Abu Hanifa said:
->
-> **"I use istihsan here! His hand is not cut off due to his dire need and the smallness of the matter."**
->
-> A student asked: *"How can you leave the rule?"*
->
-> Abu Hanifa replied:
->
-> **"I don't leave the rule! I apply a stronger evidence — the Prophet ﷺ said: 'Ward off hudud punishments with doubts.'"**
-
-> 🎯 **This is istihsan — leaving the apparent rule for a stronger evidence!**
+A general rule, a narrow exception, a reason of mercy. Ash-Shāṭibī cites the *'ariyya* precisely among the proofs of what jurists call *istiḥsān* (*al-Muwāfaqāt*).
 
 ---
 
-### 📜 Scene: Ash-Shafi'i's Criticism
+## 📖 Definition of Istiḥsān
 
-> **Imam Ash-Shafi'i** — may Allah have mercy on him — criticized istihsan:
+### According to the Malikis
+
+> **« الاستحسان في مذهب مالك : الأخذ بمصلحة جزئية في مقابلة دليل كلي »**
 >
-> **"Whoever uses istihsan legislates."**
+> *"Istiḥsān, in the school of Mālik, is adopting a particular interest against a general proof."*
 >
-> But the Hanafis explained:
+> — ash-Shāṭibī, *al-Muwāfaqāt*
+
+Ash-Shāṭibī immediately adds: *"The one who practises istiḥsān does not go back to his mere taste or desire; he goes back to what he knows of the Lawgiver's intention, as a whole, in similar cases."*
+
+### According to Ibn al-'Arabī
+
+Ash-Shāṭibī reports that Judge Abū Bakr Ibn al-'Arabī defined it as *"preferring to leave what a proof requires, by way of exception and concession, because something else opposes it in part of what it requires"* (*al-Muwāfaqāt*).
+
+---
+
+## ⚖️ Who Accepts It?
+
+Ash-Shāṭibī writes in *al-I'tiṣām*:
+
+| Imam | Position reported by ash-Shāṭibī |
+|------|----------------------------------|
+| 🟢 **Mālik** | He takes it into account in rulings |
+| 🟢 **Abū Ḥanīfa** | He takes it into account in rulings |
+| 🔴 **Ash-Shāfi'ī** | *"He rejects it strongly"* |
+
+He then reports from Ibn al-'Arabī that, for Mālik and Abū Ḥanīfa, istiḥsān comes down to **"acting on the stronger of two proofs"**: *"Mālik deems it good to restrict a general rule by interest, and Abū Ḥanīfa by the word of a single Companion that goes against analogy."*
+
+---
+
+## 🔴 Ash-Shāfi'ī's Critique
+
+In *ar-Risāla*, ash-Shāfi'ī explains that one does not ask a jurist who does not know prices to value a slave: without a model to compare with, he would speak at random. He concludes:
+
+> **« كان حلال الله وحرامه أولى أن لا يقال فيهما بالتعسف والاستحسان، وإنما الاستحسان تلذذ »**
 >
-> **"We don't legislate! We leave one evidence for a stronger one. It's not based on desire."**
-
-> 💡 **The disagreement is about terminology, not reality!**
-
----
-
-## 📖 Definition of Istihsan
-
-### The Technical Definition
-
-> **Istihsan**: Leaving the ruling required by qiyas for another evidence because of a preponderant factor.
-
-### In Simpler Terms
-
-| Apparent Qiyas | Istihsan |
-|----------------|----------|
-| General rule | Exception based on stronger evidence |
-| Literal application | Consideration of wisdom |
-
----
-
-## 📊 Types of Istihsan
-
-### By Evidence Used
-
-| Type | Definition | Example |
-|------|------------|---------|
-| 📜 By text | Exception based on text | Validity of salam (advance payment) |
-| 🤝 By consensus | Exception based on ijma | Validity of istisna' (manufacturing contract) |
-| 🔒 By necessity | Exception based on need | Looking at a woman for medical treatment |
-| 🌍 By custom | Exception based on custom | Validity of istijrar (running account) |
-| 🔗 By hidden qiyas | Exception based on subtle analogy | Purity of wells |
-
----
-
-## 📜 Examples of Istihsan
-
-### 1️⃣ Istihsan by Text
-
-| The Issue | The Qiyas | The Istihsan |
-|-----------|-----------|--------------|
-| Salam contract | Selling what one doesn't possess = invalid | The Prophet ﷺ permitted it by text |
-
-### 2️⃣ Istihsan by Consensus
-
-| The Issue | The Qiyas | The Istihsan |
-|-----------|-----------|--------------|
-| Istisna' (manufacturing) | Selling what doesn't exist = invalid | Scholars agreed on its validity |
-
-### 3️⃣ Istihsan by Necessity
-
-| The Issue | The Qiyas | The Istihsan |
-|-----------|-----------|--------------|
-| Doctor examining a patient | Looking at private areas = haram | Permitted for treatment need |
-
-### 4️⃣ Istihsan by Custom
-
-| The Issue | The Qiyas | The Istihsan |
-|-----------|-----------|--------------|
-| Entering public baths | Unknown duration and water amount = gharar | Permitted by custom |
-
----
-
-## ⚖️ Authority of Istihsan
-
-### Those Who Accept It
-
-| School | Position |
-|--------|----------|
-| 🔵 Hanafis | Accept it extensively |
-| 🟢 Malikis | Accept it |
-| 🟠 Hanbalis | Accept it |
-
-### Those Who Reject It
-
-| School | Position |
-|--------|----------|
-| 🔴 Shafi'is | Reject the term, not the concept |
-| ⚫ Zahiris | Reject it completely |
-
-### Reality of the Disagreement
-
-> **Ibn Qudama** — may Allah have mercy on him — said:
+> *"The lawful and the unlawful of Allah deserve all the more not to be spoken of at random and by istiḥsān. Istiḥsān is nothing but indulging oneself."*
 >
-> **"Most of what Ash-Shafi'i criticized is not what Abu Hanifa meant by istihsan."**
+> — ash-Shāfi'ī, *ar-Risāla* (§ 1463-1464)
 
-> 💡 **The reality: they agree on the concept, but disagree on the term!**
-
----
-
-## 🔗 Difference Between Istihsan and Qiyas
-
-| Qiyas | Istihsan |
-|-------|----------|
-| Following the apparent rule | Leaving the apparent for stronger |
-| Based on clear analogy | Based on subtle evidence |
-| The default | The exception |
+And he adds: *"The scholar must speak only by way of knowledge, and the way of knowledge is the binding report, and analogy based on indications."* (§ 1466)
 
 ---
 
-## 📜 Story: The Well and Purity
+## 🔍 What Istiḥsān Is Not
 
-### The Issue
+Ash-Shāṭibī asks the question in *al-I'tiṣām*: when something is said to be "deemed good", who deems it good?
 
-> A mouse fell into a well. The Hanafis said:
->
-> **By qiyas**: The entire water is impure because an impurity fell in it.
->
-> **By istihsan**: The water is not impure because it's difficult to avoid such occurrences in wells.
+| If it is… | Then, according to ash-Shāṭibī |
+|-----------|--------------------------------|
+| 📜 **The Law** | There is no need for a new name: these are the proofs themselves |
+| 🧠 **Reason, with a proof** | The name adds nothing: one goes back to the proofs |
+| ⚠️ **Reason, without a proof** | *"That is the innovation that is deemed good"* |
 
-### The Reasoning
-
-| Qiyas | Istihsan |
-|-------|----------|
-| Mixing with impurity | General affliction principle |
-| Requires draining | Draining some suffices |
-
-> 💡 **Istihsan considers reality and hardship!**
+> 💡 The istiḥsān defended by the Malikis and the Hanafis is therefore not personal taste: it is an exception resting on a stronger proof.
 
 ---
 
-## 🎯 Contemporary Cases
+## 📊 The Kinds of Istiḥsān According to Ibn al-'Arabī
 
-### 🏦 Case 1: ATM Transactions
+Ash-Shāṭibī reports that Ibn al-'Arabī distinguished several (*al-Muwāfaqāt*):
 
-> **Situation**: Withdrawing cash from an ATM without seeing the bills before.
+| Kind | Example given |
+|------|---------------|
+| 🏘️ **Leaving the proof because of custom** | Understanding oaths according to usage |
+| 🏛️ **Leaving the proof because of interest** | Making the craftsman who works for everyone (*al-ajīr al-mushtarak*) liable |
+| 🤝 **Leaving the proof because of consensus** | — |
+| 🪶 **Leaving the proof for something trivial** | Tolerating a small difference in a large exchange of gold for gold by weight, *"to remove hardship and to widen things for people"* |
 
-**❓ What is the ruling?**
+---
+
+## 📜 Exceptions the Law Makes Itself
+
+Ash-Shāṭibī shows that the Law contains such exceptions, and that it is on them that Mālik and his companions built the rule (*al-Muwāfaqāt*):
+
+| Exception | What ash-Shāṭibī says |
+|-----------|-----------------------|
+| 💰 **The loan (*qarḍ*)** | *"It is riba in principle, since it is a dirham for a dirham deferred; but it was permitted for the ease and relief it brings to those in need"* |
+| 🌴 **The *'ariyya*** | *"It is selling fresh for dry, but it was permitted for the gentleness and the removal of hardship"* |
+| 🌧️ **Combining Maghrib and 'Ishā' in rain, the concessions of travel, the prayer of fear** | All these dispensations come *"where the general proof would require prohibition"* |
+
+---
+
+## 🎯 Exercise: Valid Istiḥsān or Mere Taste?
+
+### Case 1: The *'ariyya*
 
 <details>
-<summary>📜 Click for answer</summary>
+<summary>📜 Click for the answer</summary>
 
-**By Istihsan:**
-
-| Qiyas | Istihsan |
-|-------|----------|
-| Must see what you receive | Permitted by custom and necessity |
-| Gharar (uncertainty) | Minimal and tolerable |
-
-> 💡 **Permitted by istihsan due to custom!**
+**An exception based on a text**: the Prophet ﷺ allowed it himself (al-Bukhārī 2191). Ash-Shāṭibī cites it among the proofs on which the rule of istiḥsān rests.
 
 </details>
 
----
+### Case 2: The loan
 
-### 📱 Case 2: Selling Mobile Credit
-
-> **Situation**: I sell phone credit to someone.
-
-**❓ What is the ruling?**
+Someone lends a hundred dirhams, to be repaid to him in a month.
 
 <details>
-<summary>📜 Click for answer</summary>
+<summary>📜 Click for the answer</summary>
 
-**Analysis:**
-
-| Qiyas | Istihsan |
-|-------|----------|
-| Selling rights requires specific conditions | Permitted due to public need |
-| May contain gharar | Minimal and accepted |
-
-> 💡 **Many scholars permit it by istihsan!**
+**An exception the Law makes itself.** Ash-Shāṭibī: *"It is riba in principle, since it is a dirham for a dirham deferred; but it was permitted for the ease and relief it brings to those in need"* (*al-Muwāfaqāt*).
 
 </details>
 
----
+### Case 3: "I find it more beautiful"
 
-### 🏥 Case 3: Male Doctor Treating Female Patient
-
-> **Situation**: No female doctor available for a female patient.
-
-**❓ What is the ruling?**
+Someone adds an act of worship because he finds it beautiful, without any proof.
 
 <details>
-<summary>📜 Click for answer</summary>
+<summary>📜 Click for the answer</summary>
 
-**By Istihsan of Necessity:**
-
-| Qiyas | Istihsan |
-|-------|----------|
-| Looking at a non-mahram is haram | Permitted for treatment need |
-| Touching is prohibited | Permitted as much as needed |
-
-> 💡 **Necessity has its rulings!**
+**This is not the jurists' istiḥsān.** Ash-Shāṭibī: when reason deems something good without proof, *"that is the innovation that is deemed good"* (*al-I'tiṣām*). And ash-Shāfi'ī: *"Istiḥsān is nothing but indulging oneself"* (*ar-Risāla*).
 
 </details>
-
----
-
-### 💳 Case 4: Credit Card Use
-
-> **Situation**: Using a credit card that may involve interest.
-
-**❓ What is the ruling?**
-
-<details>
-<summary>📜 Click for answer</summary>
-
-**Analysis:**
-
-| Element | Ruling |
-|---------|--------|
-| 💰 If paid on time | No interest = permissible |
-| 📈 If delayed | Interest occurs = prohibited |
-| ⚖️ Verdict | Conditional permissibility |
-
-> 💡 **Istihsan permits the card if conditions are met!**
-
-</details>
-
----
-
-### 📦 Case 5: Buying Online Without Seeing
-
-> **Situation**: Buying a product from a website without physical inspection.
-
-**❓ What is the ruling?**
-
-<details>
-<summary>📜 Click for answer</summary>
-
-**By Istihsan:**
-
-| Qiyas | Istihsan |
-|-------|----------|
-| Must see before buying | Images and description suffice |
-| May be gharar | Reduced by return policy |
-
-> 💡 **Permitted by istihsan with conditions!**
-
-</details>
-
----
-
-## ⚠️ Limits of Istihsan
-
-### What Istihsan Is Not
-
-| Misconception | Reality |
-|---------------|---------|
-| 🚫 Personal preference | Must be based on evidence |
-| 🚫 Overriding texts | Cannot contradict clear text |
-| 🚫 Following desires | Based on Sharia principles |
-
-### Conditions for Valid Istihsan
-
-| Condition | Explanation |
-|-----------|-------------|
-| 📜 Based on evidence | Text, consensus, or necessity |
-| ⚖️ Stronger than qiyas | Clear preponderance |
-| 🔒 No conflict with text | Doesn't contradict Sharia |
 
 ---
 
 ## 💭 Reflection
 
-> **Imam Abu Hanifa** — may Allah have mercy on him — said:
->
-> **"I judge by the Book of Allah. If I don't find, then by the Sunnah. If I don't find, then by the sayings of the Companions. If I don't find, I use my own reasoning."**
-
-> 🎯 **Istihsan is not legislation — it's choosing between evidences!**
+The real question is what a jurist may do on his own, when no text speaks. Ash-Shāfi'ī wants to close the door to personal taste; ash-Shāṭibī replies that the Malikis' istiḥsān follows *"the Lawgiver's intention"*, and that deeming good without proof is innovation. Both fear the same thing: speaking about the religion without proof.
 
 ---
 
@@ -313,9 +141,25 @@ export const contentEn = `# ⚖️ Al-Istihsan — Juristic Preference
 
 | Concept | Explanation |
 |---------|-------------|
-| 🎯 Definition | Leaving apparent qiyas for a stronger evidence |
-| 📊 Types | By text, consensus, necessity, custom, hidden qiyas |
-| ⚖️ Position | Accepted by majority of scholars |
-| 🔗 Difference from qiyas | Exception vs. rule |
-| ⚠️ Limits | Must be based on evidence, not desire |
+| 🎯 Maliki definition | Adopting a particular interest against a general proof (ash-Shāṭibī) |
+| ⚖️ Positions | Accepted by Mālik and Abū Ḥanīfa, rejected by ash-Shāfi'ī |
+| 🔴 Critique | *"Istiḥsān is nothing but indulging oneself"* (ash-Shāfi'ī) |
+| 🔍 Limit | Without proof, it is innovation deemed good (ash-Shāṭibī) |
+| 📜 Basis | The exceptions the Law makes itself: loan, *'ariyya*, dispensations |
+
+---
+
+## 📚 Sources and References
+
+| Work | Author |
+|------|--------|
+| **Sahih Al-Bukhari** — no. 2184 and 2191 | Imam Al-Bukhari |
+| **Sahih Muslim** — no. 1540 | Imam Muslim |
+| **Ar-Risāla** | ash-Shāfi'ī |
+| **Al-Muwāfaqāt** | ash-Shāṭibī |
+| **Al-I'tiṣām** | ash-Shāṭibī |
+
+---
+
+**والله أعلم**
 `;

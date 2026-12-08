@@ -1,334 +1,154 @@
 /**
- * Usul al-Fiqh - Lesson 005: Qiyas (Analogy)
- * English content - Immersive version
+ * Usul al-Fiqh - Lesson 005: Analogy (Qiyās)
+ * English content: authentic opening scene, definitions quoted from their source
  */
 
-export const contentEn = `# 🔗 Qiyas — Analogical Reasoning
+export const contentEn = `# 🔗 Qiyās (Analogy) — Linking the Unknown to the Known
 
-> **﴿ So take warning, O people of insight ﴾**
->
-> — **[Al-Hashr: 2]**
+> A man of the Banū Fazāra comes, troubled, to the Messenger of Allah ﷺ: *"My wife has given birth to a black boy, and I do not acknowledge him as mine."* The Prophet ﷺ does not lecture him. He asks him: *"Do you have camels? — Yes. — What colour are they? — Red. — Are there any grey ones among them? — Yes, there are. — Where do you think that comes from? — O Messenger of Allah, a strain of ancestry that came out. — And this one too may be a strain of ancestry that came out."* And he did not allow him to disown the child (al-Bukhārī 5305, 7314; Muslim 1500).
 
----
-
-## 📖 Introduction
-
-### 📜 Scene: Omar and the Date Wine
-
-> **Medina, during the caliphate of Omar...**
->
-> A man came to **Omar ibn al-Khattab** — may Allah be pleased with him — and asked:
->
-> *"O Commander of the Faithful, we have a drink made from dates called nabidh. Is it permissible?"*
->
-> Omar gathered the Companions and said:
->
-> **"Wine was forbidden because it intoxicates and prevents from prayer. Does this nabidh intoxicate?"**
->
-> They answered: *"Yes, if one drinks a lot of it."*
->
-> Omar ruled:
->
-> **"Whatever intoxicates in large amounts is forbidden even in small amounts. It has the same cause as wine!"**
-
-> 🎯 **This is qiyas — extending a ruling from an original case to a new case because they share the same cause!**
+The man knew his camels. The Prophet ﷺ led him from what he knew to what he did not know. Al-Bukhārī places this hadith under the chapter: *"Whoever compares a known case to a clear case whose ruling Allah has set out, in order to make the questioner understand"*.
 
 ---
 
-### 📜 Scene: Ali and Reasoning
+## 📖 Definition of Qiyās
 
-> **Ali ibn Abi Talib** — may Allah be pleased with him — was asked:
->
-> *"Did the Messenger of Allah ﷺ specify you with something special?"*
->
-> Ali replied:
->
-> *"No, except what is in this sheet... and a man's understanding of his religion."*
+### According to al-Juwaynī
 
-> 💡 **Qiyas is part of understanding the religion!**
+> **« القياس رد الفرع إلى الأصل بعلة تجمعهما في الحكم »**
+>
+> *"Analogy is bringing the branch back to the foundation, by a cause that unites them in the ruling."*
+>
+> — al-Juwaynī, *al-Waraqāt*
+
+### According to ash-Shāfi'ī
+
+Ash-Shāfi'ī was asked whether analogy and interpretive effort (*ijtihād*) were two different things. He replied:
+
+> **« هما اسمان لمعنى واحد »**
+>
+> *"They are two names for one and the same thing."*
+>
+> — ash-Shāfi'ī, *ar-Risāla* (§ 1324)
+
+And he explains: *"For everything that befalls a Muslim, there is a binding ruling, or an indication of the way to the truth. If there is a ruling, he must follow it; if there is no specific one, the indication is sought through interpretive effort, and interpretive effort is analogy."* (§ 1326)
 
 ---
 
-## 📖 Definition of Qiyas
+## 📊 The Four Pillars
 
-### The Technical Definition
+Al-Juwaynī's definition contains four elements, and he gives a condition for each (*al-Waraqāt*):
 
-> **Qiyas**: Extending the ruling of an original case to a new case because they share the legal cause.
+| Pillar | Role | Condition according to al-Juwaynī |
+|--------|------|-----------------------------------|
+| 🏛️ **Al-Aṣl** (the foundation) | The case whose ruling is established by a text | *"That it be established by a proof on which both parties agree"* |
+| 🌿 **Al-Far'** (the branch) | The new case | *"That it be suited to the foundation"* |
+| 🔑 **Al-'Illa** (the cause) | What justifies the ruling | *"That it apply to all its cases, without being contradicted either in wording or in meaning"* |
+| ⚖️ **Al-Ḥukm** (the ruling) | What is transferred | *"That it follow the cause: where the cause exists, the ruling exists"* |
 
-### Elements of the Definition
+### Example: a mother's vow
 
-| Element | Explanation |
-|---------|-------------|
-| 🔗 Extending | Taking the ruling from one place to another |
-| 📜 Original case | The matter with an established ruling |
-| 🆕 New case | The matter whose ruling is sought |
-| ⚖️ The cause | The reason that caused the ruling |
+A woman came to the Prophet ﷺ: *"My mother vowed to perform the pilgrimage, and she died before performing it. Shall I perform it on her behalf?"* He replied:
+
+> **« نَعَمْ حُجِّي عَنْهَا، أَرَأَيْتِ لَوْ كَانَ عَلَى أُمِّكِ دَيْنٌ أَكُنْتِ قَاضِيَتَهُ ؟ »** قَالَتْ : نَعَمْ. فَقَالَ : **« فَاقْضُوا الَّذِي لَهُ، فَإِنَّ اللَّهَ أَحَقُّ بِالْوَفَاءِ »**
+>
+> *"Yes, perform it on her behalf. Tell me: had your mother owed a debt, would you have paid it?" She said: "Yes." He said: "Then pay what is due to Allah, for Allah has more right to be paid."*
+>
+> — **[Al-Bukhari (7315)]**
+
+| Pillar | In the hadith |
+|--------|---------------|
+| 🏛️ Foundation | A debt owed to a person |
+| 🌿 Branch | The pilgrimage vowed to Allah |
+| 🔑 Cause | A debt that remains due after death |
+| ⚖️ Ruling | It is paid on behalf of the deceased |
+
+> 💡 *"Allah has more right"*: the cause is even stronger in the branch than in the foundation.
 
 ---
 
-## 🧱 Pillars of Qiyas
+## 🔑 The Cause ('Illa) — the Heart of Analogy
 
-### The Four Pillars
+### What it is
 
-| Pillar | Definition | Example |
-|--------|------------|---------|
-| 📜 Original case (Asl) | What has an established ruling | Wine |
-| ⚖️ Ruling of the original | The existing ruling | Prohibition |
-| 🆕 New case (Far') | What is being compared | Nabidh |
-| 🔗 Cause ('Illa) | The shared reason | Intoxication |
+Al-Juwaynī: **« والعلة هي الجالبة للحكم »** — *"The cause is what brings about the ruling."* (*al-Waraqāt*)
 
-### Complete Example
+### How to recognise it?
 
-| Pillar | In the wine example |
-|--------|---------------------|
-| 📜 Original | Wine (khamr) |
-| ⚖️ Ruling | Haram |
-| 🆕 New case | Nabidh (date drink) |
-| 🔗 Cause | Intoxication |
+Sometimes the text states it; sometimes it is understood because the ruling is attached to a quality. Ibn Qudāma gives this example (*Rawḍat an-Nāẓir*):
 
-> 🎯 **Nabidh is prohibited by qiyas on wine because of intoxication!**
+> **﴿ وَالسَّارِقُ وَالسَّارِقَةُ فَاقْطَعُوا أَيْدِيَهُمَا ﴾**
+>
+> *"[As for] the thief, the male and the female, amputate their hands"*
+>
+> — **[Al-Ma'idah : 38]**
+
+He explains: *"It is understood from it that theft is the cause, without this being stated explicitly; it is grasped first from the general sense of the words."*
 
 ---
 
-## ⚖️ Authority of Qiyas
+## 📊 The Kinds of Analogy
 
-### Position
+### According to al-Juwaynī
 
-| Order | Evidence |
-|-------|----------|
-| 1️⃣ | The Quran |
-| 2️⃣ | The Sunnah |
-| 3️⃣ | Ijma |
-| 4️⃣ | **Qiyas** |
+| Kind | Al-Juwaynī's definition (*al-Waraqāt*) |
+|------|----------------------------------------|
+| 1️⃣ **Qiyās al-'illa** | *"That in which the cause necessitates the ruling"* |
+| 2️⃣ **Qiyās ad-dalāla** | *"Arguing from one of two counterparts to the other: the cause indicates the ruling without necessitating it"* |
+| 3️⃣ **Qiyās ash-shabah** | *"The branch hesitates between two foundations"*; one resorts to it *"only if the previous ones cannot be used"* |
 
-### Proofs
+### The "all the more so" case
 
-#### From the Quran
+Ibn Qudāma describes *"understanding the ruling of what is not stated from what is stated, when the reason is present in it all the more so"*, and gives this example: understanding the prohibition of insulting and striking one's parents from the verse (*Rawḍat an-Nāẓir*):
 
-> **﴿ So take warning, O people of insight ﴾**
+> **﴿ فَلَا تَقُلْ لَهُمَا أُفٍّ ﴾**
 >
-> — **[Al-Hashr: 2]**
-
-> 💡 **"Take warning" (i'tibar) means analogizing one situation to another!**
-
-#### From the Sunnah
-
-> The Prophet ﷺ said to a man who questioned paternity:
+> *"say not to them [so much as], "uff," and do not repel them but speak to them a noble word."*
 >
-> **"Do you have camels? What is their color? Is there a grey one among them? From where did it get its greyness?"**
->
-> The man said: *"Perhaps it's atavism."*
->
-> The Prophet ﷺ said: **"And perhaps this child is also atavism."**
->
-> — **[Al-Bukhari and Muslim]**
-
-> 🎯 **The Prophet ﷺ used qiyas to explain the ruling!**
+> — **[Al-Isra' : 23]**
 
 ---
 
-## 🔍 Types of Qiyas
+## ⚠️ No Analogy Against a Text
 
-### By Clarity of the Cause
-
-| Type | Definition | Example |
-|------|------------|---------|
-| 🔊 Clear (Jali) | Cause is obvious | Prohibition of hitting parents (by qiyas on saying "uff") |
-| 🔇 Hidden (Khafi) | Cause is subtle | Rice is subject to riba (by qiyas on wheat) |
-
-### By Strength
-
-| Type | Definition | Example |
-|------|------------|---------|
-| 💪 Stronger (Awla) | New case is stronger in the cause | Prohibition of hitting (by qiyas on saying "uff") |
-| ⚖️ Equal (Musawi) | Same level | Burning orphan's property (by qiyas on eating it) |
-| 📉 Weaker (Adna) | Weaker in the cause | Apples subject to riba (by qiyas on wheat) |
+| Rule | Source |
+|------|--------|
+| 📜 Analogy comes in when no specific ruling exists | Ash-Shāfi'ī: *"If there is a ruling, he must follow it; if there is no specific one, the indication is sought through interpretive effort"* (*ar-Risāla*, § 1326) |
+| 🔢 The text comes before analogy | Al-Juwaynī: one gives precedence to *"the text over analogy, and clear analogy over hidden analogy"* (*al-Waraqāt*, order of proofs) |
 
 ---
 
-## 🔗 The Legal Cause ('Illa)
+## 🎯 Exercise: Find the Four Pillars
 
-### Definition
+### Case 1: The grey camels
 
-> **The Cause**: The attribute that caused the ruling, that follows it in existence and absence.
-
-### Methods of Finding the Cause
-
-| Method | Explanation | Example |
-|--------|-------------|---------|
-| 📜 Explicit text | Text states the cause | "Intoxicating" |
-| 🔍 Indication | Text points to it | "Contaminated" |
-| 🧪 Testing | Deduced through analysis | Measurability and edibility in riba |
-
-### Conditions of the Cause
-
-| Condition | Explanation |
-|-----------|-------------|
-| 🔒 Clear | Not obscure |
-| ⚖️ Suitable | Appropriate to the ruling |
-| 🔗 Consistent | Present when ruling is present |
-| 📊 Transitive | Can be applied elsewhere |
-
----
-
-## 📜 Story: Abu Bakr and Analogizing Zakat
-
-### The Cause
-
-> After the Prophet ﷺ passed away, some tribes refused to pay zakat.
->
-> Some Companions said: *"They are still Muslims, how can we fight them?"*
-
-### Abu Bakr's Qiyas
-
-> Abu Bakr said:
->
-> **"By Allah, if they withhold from me even a rope they used to give to the Messenger of Allah ﷺ, I will fight them for it! Zakat is the right of wealth, just as prayer is the right of the body!"**
-
-> 🎯 **He analogized the obligation of zakat to the obligation of prayer!**
-
----
-
-## 📜 Examples of Qiyas
-
-### In Worship
-
-| New Case | Original Case | Cause |
-|----------|---------------|-------|
-| Fasting while intentionally vomiting | Fasting while eating | Deliberately introducing something |
-| Wudu for touching the Quran | Wudu for prayer | Requiring purity |
-
-### In Transactions
-
-| New Case | Original Case | Cause |
-|----------|---------------|-------|
-| Drugs | Wine | Intoxication |
-| Online contracts | Presence contracts | Meeting of minds |
-
-### In Family Law
-
-| New Case | Original Case | Cause |
-|----------|---------------|-------|
-| Paternal aunt marriage prohibition | Maternal aunt marriage prohibition | Close kinship |
-| Custody right | Breastfeeding right | Child's welfare |
-
----
-
-## 🎯 Contemporary Cases
-
-### 💊 Case 1: Drugs
-
-> **Situation**: Are drugs like hashish and heroin prohibited?
-
-**❓ By qiyas on what?**
+Go back to the opening scene (al-Bukhārī 7314).
 
 <details>
-<summary>📜 Click for answer</summary>
+<summary>📜 Click for the answer</summary>
 
-**Qiyas on wine:**
-
-| Element | Application |
-|---------|-------------|
-| 📜 Original case | Wine (khamr) |
-| ⚖️ Original ruling | Haram |
-| 🆕 New case | Drugs |
-| 🔗 Cause | Intoxication and altering the mind |
-
-> 💡 **Drugs are prohibited by qiyas on wine — same cause!**
+| Pillar | In the hadith |
+|--------|---------------|
+| 🏛️ Foundation | The grey camel born of red camels |
+| 🌿 Branch | The black child born of parents who are not |
+| 🔑 Cause | *"A strain of ancestry that came out"* |
+| ⚖️ Ruling | The difference in colour proves nothing: the child remains attributed to his father |
 
 </details>
 
----
+### Case 2: Banknotes
 
-### 📱 Case 2: Contracts by Email
-
-> **Situation**: Can contracts be concluded by email?
-
-**❓ What is the ruling?**
+The International Islamic Fiqh Academy decided that paper currencies *"are conventional money that fully possess the quality of currency (thamaniyya), and that they have the legal rulings established for gold and silver with regard to riba, zakah, salam and their other rules"* (resolution no. 21 (3/9), 3rd session, Amman, 1986).
 
 <details>
-<summary>📜 Click for answer</summary>
+<summary>📜 Click for the answer</summary>
 
-**Qiyas on verbal contracts:**
-
-| Element | Application |
-|---------|-------------|
-| 📜 Original case | Verbal contract |
-| ⚖️ Original ruling | Valid |
-| 🆕 New case | Email |
-| 🔗 Cause | Exchange of offer and acceptance |
-
-> 💡 **Email contracts are valid — same cause!**
-
-</details>
-
----
-
-### 🏦 Case 3: Delayed Currency Exchange
-
-> **Situation**: I exchanged dollars for euros with delivery next week.
-
-**❓ Is this permissible?**
-
-<details>
-<summary>📜 Click for answer</summary>
-
-**Qiyas on gold and silver exchange:**
-
-| Element | Application |
-|---------|-------------|
-| 📜 Original case | Gold for gold exchange |
-| ⚖️ Original ruling | Hand to hand (immediate) |
-| 🆕 New case | Currency exchange |
-| 🔗 Cause | Both are mediums of exchange |
-
-> 💡 **Currency exchange must be immediate — delay causes riba!**
-
-</details>
-
----
-
-### 🚗 Case 4: Car Leasing to Own
-
-> **Situation**: "Lease to own" — is this valid?
-
-**❓ What is the ruling?**
-
-<details>
-<summary>📜 Click for answer</summary>
-
-**Analysis:**
-
-| Issue | Ruling |
-|-------|--------|
-| 🔴 Two contracts in one | Prohibited by qiyas |
-| 🟢 If separated | Permissible |
-| ⚖️ Majority verdict | Permissible with conditions |
-
-> 💡 **The ruling differs based on contract structure!**
-
-</details>
-
----
-
-### 🧬 Case 5: Cloning
-
-> **Situation**: Is human cloning permissible?
-
-**❓ Is there qiyas here?**
-
-<details>
-<summary>📜 Click for answer</summary>
-
-**Analysis:**
-
-| Principle | Application |
-|-----------|-------------|
-| 🔴 Altering creation | By qiyas on prohibited alteration |
-| 🔴 Confusion of lineage | By qiyas on forbidden mixing |
-| ⚖️ Verdict | Prohibited by multiple evidences |
-
-> 💡 **Not by a single qiyas, but by multiple harmful causes!**
+| Pillar | In the resolution |
+|--------|-------------------|
+| 🏛️ Foundation | Gold and silver, whose rules of exchange the Sunna has fixed: *"Gold for gold, silver for silver…"* (Muslim 1587) |
+| 🌿 Branch | Banknotes |
+| 🔑 Cause | The quality of currency (*thamaniyya*), which the resolution recognises in them "fully" |
+| ⚖️ Ruling | The rules of gold and silver: riba, zakah, salam |
 
 </details>
 
@@ -336,11 +156,7 @@ export const contentEn = `# 🔗 Qiyas — Analogical Reasoning
 
 ## 💭 Reflection
 
-> **Imam Ash-Shafi'i** — may Allah have mercy on him — said:
->
-> **"Qiyas is ijtihad, and ijtihad is qiyas — they are one in meaning."**
-
-> 🎯 **Qiyas is the mujtahid's tool to address what has no explicit text!**
+The Prophet ﷺ could have answered the Bedouin with an order. He preferred to let him find the answer himself, from his own camels. Analogy is not an invention of jurists: it is a way of teaching that the Prophet ﷺ practised.
 
 ---
 
@@ -348,10 +164,27 @@ export const contentEn = `# 🔗 Qiyas — Analogical Reasoning
 
 | Concept | Explanation |
 |---------|-------------|
-| 🎯 Definition | Extending the ruling of an original case to a new case |
-| 🧱 Pillars | Original case, original ruling, new case, cause |
-| 📊 Position | Fourth source |
-| 🔗 The cause | The shared attribute |
-| 📜 Types | Clear/hidden, stronger/equal/weaker |
-| 🔧 Usage | In new matters that have no text |
+| 🎯 Definition | Bringing the branch back to the foundation by a cause that unites them in the ruling (al-Juwaynī) |
+| 🔗 Ijtihād | Two names for one and the same thing (ash-Shāfi'ī) |
+| 📊 Pillars | Foundation, branch, cause, ruling |
+| 🔑 Cause | What brings about the ruling (al-Juwaynī) |
+| 📋 Kinds | Cause, indication, resemblance (al-Juwaynī); "all the more so" (Ibn Qudāma) |
+| ⚠️ Limit | The text comes before analogy |
+
+---
+
+## 📚 Sources and References
+
+| Work | Author |
+|------|--------|
+| **Sahih Al-Bukhari** — no. 5305, 7314 and 7315, and their chapter | Imam Al-Bukhari |
+| **Sahih Muslim** — no. 1500 and 1587 | Imam Muslim |
+| **Ar-Risāla** | ash-Shāfi'ī |
+| **Al-Waraqāt** | Imām al-Ḥaramayn al-Juwaynī |
+| **Rawḍat an-Nāẓir** | Ibn Qudāma |
+| **Resolution no. 21 (3/9)** | International Islamic Fiqh Academy |
+
+---
+
+**والله أعلم**
 `;

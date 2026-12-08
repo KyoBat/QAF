@@ -1,328 +1,187 @@
 /**
- * Usul al-Fiqh - Lesson 008: 'Urf and Sadd Al-Dhara'i
- * English content - Immersive version
+ * Usul al-Fiqh - Lesson 008: Custom and Blocking the Means
+ * English content: authentic opening scene, definitions quoted from their source
  */
 
-export const contentEn = `# 🌍 Al-'Urf and Sadd Al-Dhara'i — Custom and Blocking the Means
+export const contentEn = `# 🔄 Custom ('Urf) and Blocking the Means (Sadd adh-Dharā'i')
 
-> **﴿ Take what is given freely, enjoin what is good, and turn away from the ignorant ﴾**
->
-> — **[Al-A'raf: 199]**
+> Hind bint 'Utba, the mother of Mu'āwiya, comes to the Messenger of Allah ﷺ. She has a delicate question: *"O Messenger of Allah, Abū Sufyān is a stingy man. He does not give me enough for myself and my child, except what I take from him without his knowing. Is there any wrong in my taking from his wealth in secret?"* The Prophet ﷺ does not set an amount for her. He answers: *"Take what suffices you and your child, according to what is customary (bi-l-ma'rūf)."* (al-Bukhārī 2211, 5364; Muslim 1714)
 
----
-
-## 📖 Introduction
-
-### 📜 Scene: Abdullah ibn Mas'ud and Women's Adornment
-
-> **Kufa, during the era of the Companions...**
->
-> A woman came to **Abdullah ibn Mas'ud** — may Allah be pleased with him — and said:
->
-> *"Is it permissible to connect my hair with other hair?"*
->
-> Ibn Mas'ud replied:
->
-> **"The Messenger of Allah ﷺ cursed the woman who connects hair."**
->
-> The woman said: *"But it's our custom!"*
->
-> Ibn Mas'ud replied:
->
-> **"If it contradicts Sharia, it is not a valid custom!"**
-
-> 🎯 **Custom is considered — as long as it doesn't contradict Sharia!**
+How much is "what suffices"? The hadith does not say: it refers to what people recognise as fair. Al-Bukhārī placed this hadith under a chapter with an eloquent title: *"Whoever applies to the affairs of the towns what is known among them in sales, hire, measure and weight…"*
 
 ---
 
-### 📜 Scene: Omar and Blocking Pretexts
+# Part One: Custom ('Urf)
 
-> **Omar ibn al-Khattab** — may Allah be pleased with him — prohibited Muslims from marrying women of the People of the Book during conquests.
+---
+
+## 📖 "Custom Is Authoritative"
+
+As-Suyūṭī makes it the sixth of the major maxims of fiqh (*al-Ashbāh wa-n-Naẓā'ir*):
+
+> **« الْعَادَةُ مُحَكَّمَةٌ »**
 >
-> Some Companions said: *"But Allah permitted it!"*
+> *"Custom is authoritative."*
+
+And he writes:
+
+> **« اعْلَمْ أَنَّ اعْتِبَارَ الْعَادَةِ وَالْعُرْفِ رُجِعَ إلَيْهِ فِي الْفِقْهِ، فِي مَسَائِلَ لَا تُعَدُّ كَثْرَةً »**
 >
-> Omar replied:
+> *"Know that custom and usage have been referred to, in fiqh, in questions too many to be counted."*
 >
-> **"I fear that if you take their women, you'll leave Muslim women without husbands! And you may be tempted in your religion!"**
+> — as-Suyūṭī, *al-Ashbāh wa-n-Naẓā'ir*
 
-> 💡 **This is Sadd Al-Dhara'i — blocking what leads to harm!**
+### The Qur'an refers to what is customary
 
----
-
-## 📖 Definition of 'Urf (Custom)
-
-### Linguistic Meaning
-
-> **'Urf**: What is known and practiced.
-
-### Technical Definition
-
-> **'Urf**: What people have become accustomed to and agreed upon through repeated practice until it became familiar.
-
-### Types of 'Urf
-
-| Type | Definition | Example |
-|------|------------|---------|
-| 🗣️ Verbal | Customary meaning of words | "Meat" refers to beef, not fish |
-| 🚶 Practical | Customary practices | Paying for transport after arrival |
-| 🌍 General | Common to all lands | Business customs |
-| 📍 Particular | Specific to some areas | Local trade practices |
-
----
-
-## ⚖️ Authority of 'Urf
-
-### The Legal Maxim
-
-> **"Custom is legally authoritative"** (Al-'Adatu Muhakkamah)
-
-### Conditions for Valid 'Urf
-
-| Condition | Explanation |
-|-----------|-------------|
-| 📜 Doesn't contradict text | Not against Quran or Sunnah |
-| 🔄 Predominant | Practiced by majority |
-| ⏰ Pre-existing | Before the matter arises |
-| 🚫 No explicit contrary agreement | No specific terms set |
-
----
-
-## 📜 Examples of 'Urf in Fiqh
-
-### In Transactions
-
-| Case | The Custom |
-|------|------------|
-| 💰 Currency | What people use as money |
-| 📦 Delivery | Where goods are delivered |
-| ⚖️ Weights | Local measurement standards |
-
-### In Marriage
-
-| Case | The Custom |
-|------|------------|
-| 💍 Mahr amount | What is customary in the area |
-| 🏠 Housing | Standard of living |
-| 👶 Custody | Customary arrangements |
-
-### In Language
-
-| Word | Customary Meaning | Literal Meaning |
-|------|-------------------|-----------------|
-| 🍖 Meat | Beef or lamb | Any meat |
-| 🏠 House | Home with walls | Any shelter |
-| 🚗 Vehicle | Car | Any means of transport |
-
----
-
-## 🔒 Sadd Al-Dhara'i (Blocking the Means)
-
-### Definition
-
-> **Sadd Al-Dhara'i**: Blocking the means that may lead to harm.
-
-### The Principle
-
-> If something permissible leads to something prohibited, it may become prohibited.
-
-### Types of Means
-
-| Type | Ruling |
-|------|--------|
-| ⚫ Definitely leads to harm | Prohibited |
-| 🔴 Usually leads to harm | Prohibited |
-| 🟡 Sometimes leads to harm | Depends on context |
-| 🟢 Rarely leads to harm | Permissible |
-
----
-
-## 📊 Difference Between 'Urf and Sadd Al-Dhara'i
-
-| 'Urf | Sadd Al-Dhara'i |
-|------|-----------------|
-| 🌍 What people practice | 🚫 Blocking what leads to harm |
-| ✅ Building rulings on custom | ❌ Preventing harm before it occurs |
-| Positive consideration | Negative consideration |
-
----
-
-## 📜 Story: The Muftahis and Custom
-
-### The Case
-
-> A man married a woman and the contract said: "one hundred dinars as mahr."
+> **﴿ وَعَلَى الْمَوْلُودِ لَهُ رِزْقُهُنَّ وَكِسْوَتُهُنَّ بِالْمَعْرُوفِ ﴾**
 >
-> After the marriage, he said: *"I meant gold dinars!"*
+> *"Upon the father is the mothers' provision and their clothing according to what is acceptable"*
 >
-> She said: *"You meant silver dinars!"*
+> — **[Al-Baqarah : 233]**
 
-### The Ruling
+### ⚠️ A saying often wrongly attributed
 
-> The scholars ruled:
->
-> **"The reference is to the custom of the area. If the custom is silver, it's silver. If gold, it's gold."**
+To ground this maxim, people often quote the sentence *"What the Muslims deem good is good with Allah"* as a saying of the Prophet ﷺ. As-Suyūṭī reports al-'Alā'ī's clarification: *"I did not find it attributed to the Prophet in any book of hadith, not even with a weak chain, after long searching; it is a saying of 'Abd Allāh ibn Mas'ūd, reported by Aḥmad in his Musnad."*
 
-> 💡 **Custom determines ambiguous terms!**
+> 💡 So it is not attributed to the Prophet ﷺ.
 
 ---
 
-## 🎯 Contemporary Cases
+## 📊 Where Custom Decides
 
-### 🏢 Case 1: Employment Contracts
+As-Suyūṭī lists areas in which fiqh defers to custom (*al-Ashbāh wa-n-Naẓā'ir*). Here are some of them:
 
-> **Situation**: An employment contract doesn't specify vacation days.
+| Area | What custom determines |
+|------|------------------------|
+| 🕌 Prayer | How much of the actions foreign to prayer invalidates it |
+| 🤝 Contracts | The acceptable interval between offer and acceptance |
+| 🍽️ Hospitality | Eating the meal offered to a guest without being told so in words |
+| 🔐 Theft | What counts as a place where property is kept safe |
+| 📜 Oaths, bequests, endowments | The meaning of the words used by the one who swears, bequeaths or endows |
 
-**❓ What is the reference?**
+---
+
+# Part Two: Blocking the Means (Sadd adh-Dharā'i')
+
+---
+
+## 📖 Definition
+
+Al-Qarāfī, the Maliki jurist, explains the term in *al-Furūq*:
+
+> **« سد الذرائع، ومعناه حسم مادة وسائل الفساد دفعا لها »**
+>
+> *"Blocking the means is cutting off at the root the means that lead to corruption, in order to ward it off."*
+>
+> — al-Qarāfī, *al-Furūq*
+
+He specifies: *"When an act, in itself free of corruption, is a means to corruption, Mālik forbade it in many cases."*
+
+---
+
+## 📜 In the Qur'an and the Sunna
+
+### Not insulting the idols
+
+> **﴿ وَلَا تَسُبُّوا الَّذِينَ يَدْعُونَ مِنْ دُونِ اللَّهِ فَيَسُبُّوا اللَّهَ عَدْوًا بِغَيْرِ عِلْمٍ ﴾**
+>
+> *"And do not insult those they invoke other than Allah, lest they insult Allah in enmity without knowledge"*
+>
+> — **[Al-An'am : 108]**
+
+### Insulting one's parents… without naming them
+
+> **« إِنَّ مِنْ أَكْبَرِ الْكَبَائِرِ أَنْ يَلْعَنَ الرَّجُلُ وَالِدَيْهِ »** قِيلَ : يَا رَسُولَ اللَّهِ، وَكَيْفَ يَلْعَنُ الرَّجُلُ وَالِدَيْهِ؟ قَالَ : **« يَسُبُّ الرَّجُلُ أَبَا الرَّجُلِ، فَيَسُبُّ أَبَاهُ، وَيَسُبُّ أُمَّهُ »**
+>
+> *"Among the greatest of the major sins is that a man curse his parents." It was asked: "O Messenger of Allah, how could a man curse his parents?" He said: "He insults another man's father, and the other insults his father and his mother."*
+>
+> — **[Al-Bukhari (5973) and Muslim (90)]**
+
+### Letting a hypocrite live
+
+During an expedition, 'Abd Allāh ibn Ubayy makes hostile remarks. 'Umar stands up: *"O Messenger of Allah, let me strike the neck of this hypocrite!"* The Prophet ﷺ replies:
+
+> **« دَعْهُ، لاَ يَتَحَدَّثُ النَّاسُ أَنَّ مُحَمَّدًا يَقْتُلُ أَصْحَابَهُ »**
+>
+> *"Leave him: let people not say that Muhammad kills his companions."*
+>
+> — **[Al-Bukhari (4905)]**
+
+### Not rebuilding the Ka'ba
+
+The Prophet ﷺ said to 'Ā'isha: *"Were your people not so recently out of disbelief, I would have pulled down the Ka'ba and given it two doors: one through which people enter, and one through which they leave"* (al-Bukhārī 126). Al-Bukhārī entitles the chapter: *"Whoever leaves some of what he prefers, for fear that some people will not understand it and fall into something worse"*.
+
+---
+
+## 📊 The Three Kinds of Means According to al-Qarāfī
+
+Al-Qarāfī writes: *"Blocking the means is not peculiar to the school of Mālik, as many Malikis imagine. The means are of three kinds"* (*al-Furūq*):
+
+| Kind | Al-Qarāfī's examples |
+|------|----------------------|
+| 🔴 **Those the community unanimously blocks** | Digging wells on the Muslims' roads; putting poison in their food; insulting the idols in front of someone who is known to insult Allah in return |
+| 🟢 **Those the community unanimously leaves open** | Forbidding the growing of grapes for fear of wine: *"no one has said it"*; forbidding living side by side for fear of fornication |
+| 🟡 **Those on which the scholars differ** | Selling an item for ten dirhams payable in a month, then buying it back for five dirhams cash before the term: for Mālik, it is a means of lending five to receive ten; ash-Shāfi'ī holds to the form of the sale and permits it |
+
+He concludes: *"Mālik applies it more than others, but the principle of blocking the means is agreed upon."*
+
+---
+
+## 🔓 Opening the Means
+
+> **« اعلم أن الذريعة كما يجب سدها يجب فتحها، وتكره وتندب وتباح »**
+>
+> *"Know that, just as a means must sometimes be blocked, it must sometimes be opened; it may also be disliked, recommended or permissible."*
+>
+> — al-Qarāfī, *al-Furūq*
+
+He explains: *"The means to the forbidden is forbidden, and the means to the obligatory is obligatory, such as going to the Friday prayer and to the pilgrimage."*
+
+---
+
+## 🎯 Exercise: Block, Open, or Disputed?
+
+### Case 1: Digging a well in the middle of a road
 
 <details>
-<summary>📜 Click for answer</summary>
+<summary>📜 Click for the answer</summary>
 
-**By Custom ('Urf):**
-
-| Element | Application |
-|---------|-------------|
-| 🌍 Local practice | What is customary in that industry |
-| 📜 Labor law | May reflect codified custom |
-| ⚖️ Result | Custom determines unspecified terms |
-
-> 💡 **The custom of the profession applies!**
+**Blocked unanimously.** It is al-Qarāfī's first example: *"it is a means of destroying them"*.
 
 </details>
 
----
-
-### 💳 Case 2: Giving Gifts to Officials
-
-> **Situation**: An employee gives a gift to a government official.
-
-**❓ What is the ruling?**
+### Case 2: Forbidding the growing of grapes
 
 <details>
-<summary>📜 Click for answer</summary>
+<summary>📜 Click for the answer</summary>
 
-**By Sadd Al-Dhara'i:**
-
-| Analysis | Application |
-|----------|-------------|
-| 🚫 May lead to bribery | Means to corruption |
-| ⚖️ Ruling | Prohibited as blocking pretexts |
-| 📜 Evidence | The Prophet ﷺ prohibited gifts to officials |
-
-> 💡 **Blocked because it leads to corruption!**
+**Left open unanimously.** Al-Qarāfī: *"no one has said it"*. Not every remote means to a sin is forbidden.
 
 </details>
 
----
-
-### 📱 Case 3: Selling Grapes to a Winemaker
-
-> **Situation**: I sell grapes knowing the buyer will make wine.
-
-**❓ What is the ruling?**
+### Case 3: Selling on credit, then buying back for less in cash
 
 <details>
-<summary>📜 Click for answer</summary>
+<summary>📜 Click for the answer</summary>
 
-**By Sadd Al-Dhara'i:**
-
-| Analysis | Application |
-|----------|-------------|
-| 🚫 Definitely leads to harm | Wine production |
-| ⚖️ Majority ruling | Prohibited |
-| 📜 Principle | Blocking means to haram |
-
-> 💡 **Prohibited because it leads to production of haram!**
+**Disputed.** Mālik sees it as a disguised interest-bearing loan and blocks it; ash-Shāfi'ī judges the sale by its form (al-Qarāfī, *al-Furūq*).
 
 </details>
 
----
-
-### 🏠 Case 4: Renting to a Bank
-
-> **Situation**: I rent my property to a conventional bank.
-
-**❓ What is the ruling?**
+### Case 4: Setting out for the Friday prayer
 
 <details>
-<summary>📜 Click for answer</summary>
+<summary>📜 Click for the answer</summary>
 
-**By Sadd Al-Dhara'i:**
-
-| Analysis | Application |
-|----------|-------------|
-| 🏦 Riba operations | Helping in sin |
-| ⚖️ Many scholars' view | Prohibited |
-| 🔄 Some permitted | If the space is neutral |
-
-> 💡 **Most scholars prohibit because it assists in riba!**
+**An open means, and even an obligatory one**: *"the means to the obligatory is obligatory, such as going to the Friday prayer"* (al-Qarāfī).
 
 </details>
-
----
-
-### 💍 Case 5: Engagement Customs
-
-> **Situation**: In our country, the fiancé's family bears engagement costs.
-
-**❓ Is this binding?**
-
-<details>
-<summary>📜 Click for answer</summary>
-
-**By 'Urf:**
-
-| Element | Ruling |
-|---------|--------|
-| 🌍 If it's the local custom | It becomes the expectation |
-| 📜 No explicit agreement otherwise | Custom applies |
-| ⚖️ Result | Custom governs engagement expenses |
-
-> 💡 **Custom determines responsibilities!**
-
-</details>
-
----
-
-## ⚖️ Relationship Between 'Urf and Other Evidences
-
-### Hierarchy
-
-| Evidence | Position |
-|----------|----------|
-| 📖 Quran and Sunnah | Override custom |
-| 🤝 Ijma | Overrides custom |
-| 🔗 Qiyas | May be left for custom |
-| 🌍 'Urf | Considered if doesn't contradict |
-
-### The Rule
-
-> **"Custom is considered where there is no text."**
-
----
-
-## ⚠️ Limits of 'Urf
-
-### Invalid Customs
-
-| Type | Example |
-|------|---------|
-| 🚫 Contradicts text | Customs involving riba |
-| 🚫 Harmful | Harmful marriage practices |
-| 🚫 Against justice | Unjust inheritance customs |
-
-### The Principle
-
-> Not every practice becomes a valid custom.
 
 ---
 
 ## 💭 Reflection
 
-> **Imam Al-Qarafi** — may Allah have mercy on him — said:
->
-> **"Holding onto transmitted rulings while customs have changed is contrary to consensus and ignorance in religion."**
-
-> 🎯 **Understanding custom and context is essential for proper fatwa!**
+The Prophet ﷺ gave up rebuilding the Ka'ba as he wished, and let a hypocrite live, so as not to open a graver door. Looking at where an act leads, and not only at what it is, is part of the wisdom of the Law.
 
 ---
 
@@ -330,9 +189,24 @@ export const contentEn = `# 🌍 Al-'Urf and Sadd Al-Dhara'i — Custom and Bloc
 
 | Concept | Explanation |
 |---------|-------------|
-| 🎯 'Urf | What people practice habitually |
-| 📊 Types | Verbal/practical, general/particular |
-| ⚖️ Conditions | Predominant, pre-existing, no text against |
-| 🔒 Sadd Al-Dhara'i | Blocking means to harm |
-| ⚠️ Limit | Custom cannot override Sharia |
+| 🏘️ Custom | *"Custom is authoritative"* (as-Suyūṭī); the Qur'an refers to the *ma'rūf* [Al-Baqarah : 233] |
+| ⚠️ Attribution | *"What the Muslims deem good…"* is a saying of Ibn Mas'ūd, not of the Prophet ﷺ |
+| 🚪 Blocking the means | Cutting off the means that lead to corruption (al-Qarāfī) |
+| 📊 Three kinds | Blocked unanimously, left open unanimously, disputed |
+| 🔓 Opening | The means to the obligatory is obligatory |
+
+---
+
+## 📚 Sources and References
+
+| Work | Author |
+|------|--------|
+| **Sahih Al-Bukhari** — no. 126, 2211, 4905, 5364 and 5973, and their chapters | Imam Al-Bukhari |
+| **Sahih Muslim** — no. 90 and 1714 | Imam Muslim |
+| **Al-Ashbāh wa-n-Naẓā'ir** | as-Suyūṭī |
+| **Al-Furūq** | al-Qarāfī |
+
+---
+
+**والله أعلم**
 `;

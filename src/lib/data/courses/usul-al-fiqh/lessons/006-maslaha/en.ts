@@ -1,330 +1,151 @@
 /**
- * Usul al-Fiqh - Lesson 006: Maslaha Mursala
- * English content - Immersive version
+ * Usul al-Fiqh - Lesson 006: Unrestricted Public Interest (Al-Maṣlaḥa al-Mursala)
+ * English content: authentic opening scene, definitions quoted from their source
  */
 
-export const contentEn = `# 🌟 Al-Maslaha Al-Mursala — The Unspecified Public Interest
+export const contentEn = `# 🏛️ Al-Maṣlaḥa al-Mursala — Public Interest
 
-> **﴿ And We have not sent you, [O Muhammad], except as a mercy to the worlds ﴾**
->
-> — **[Al-Anbiya: 107]**
+> Medina, after the battle of al-Yamāma. Abū Bakr sends for the young Zayd ibn Thābit; 'Umar is already there. Abū Bakr explains: *"'Umar came to me and said: 'Death has struck the reciters of the Qur'an hard on the day of al-Yamāma. I fear that it will strike them again on other battlefields, and that much of the Qur'an will be lost. I think you should order the Qur'an to be collected.' I said to him: 'How can you do something the Messenger of Allah ﷺ did not do?' He replied: 'By Allah, it is good.'"* Then he turns to Zayd: *"You are a young, sensible man, we have nothing against you, and you used to write down the revelation for the Messenger of Allah ﷺ. Search out the Qur'an and collect it."* Zayd would say: *"By Allah, had they charged me with moving a mountain, it would not have been heavier for me."* (al-Bukhārī 4986)
 
----
-
-## 📖 Introduction
-
-### 📜 Scene: The Compilation of the Quran
-
-> **Medina, 12 AH, during the caliphate of Abu Bakr...**
->
-> **Omar** — may Allah be pleased with him — came to Abu Bakr with concern:
->
-> *"O Abu Bakr, many Quran reciters were martyred at Yamama. I fear if deaths continue, much of the Quran will be lost!"*
->
-> Abu Bakr was surprised:
->
-> *"How can I do something the Messenger of Allah ﷺ did not do?"*
->
-> Omar persisted until Allah opened his heart.
->
-> Abu Bakr said:
->
-> **"By Allah, this is a good thing."**
->
-> He summoned **Zayd ibn Thabit** and ordered him to compile the Quran...
-
-> 🎯 **This is Maslaha Mursala — acting for the general benefit even without a specific text!**
+No text commanded that the Qur'an be collected into a book. No text forbade it. The Companions saw in it an evident good for the religion. This is what the scholars of Usul call an interest "unrestricted" by a specific text: *al-maṣlaḥa al-mursala*.
 
 ---
 
-### 📜 Scene: Omar and the Registers
+## 📖 Definition
 
-> **Omar ibn al-Khattab** — may Allah be pleased with him — established the Diwan (registry) for distributing wealth.
->
-> One of the Companions said:
->
-> *"The Messenger of Allah ﷺ didn't do this!"*
->
-> Omar replied:
->
-> **"It is a good thing! The Prophet ﷺ didn't do it because there wasn't much wealth. Today, the wealth of Persia and Rome is in our hands!"**
+### According to ash-Shāṭibī
 
-> 💡 **Maslaha changes with time and circumstances!**
+In *al-I'tiṣām*, ash-Shāṭibī divides the reasons (*ma'nā munāsib*) to which a ruling is attached into three:
+
+| Category | What ash-Shāṭibī says | His example |
+|----------|-----------------------|-------------|
+| ✅ **What the Law has recognised** | *"There is no problem in holding it valid nor any disagreement about applying it"* | Retaliation, instituted to protect lives |
+| ❌ **What the Law has rejected** | *"There is no way to accept it"* | See the example of the king below |
+| 🔄 **What no specific text recognises or rejects** | Accepted if it accords with the way the Law acts, that is, if the Law has taken reasons of this kind into account in general | *"This is what is called unrestricted interests (al-maṣāliḥ al-mursala)"* |
+
+Ash-Shāṭibī sums up: unrestricted interests come down to *"taking into account an appropriate reason that no specific foundation attests"*.
+
+### Retaliation: a recognised interest
+
+> **﴿ وَلَكُمْ فِي الْقِصَاصِ حَيَاةٌ يَا أُولِي الْأَلْبَابِ ﴾**
+>
+> *"And there is for you in legal retribution [saving of] life, O you [people] of understanding"*
+>
+> — **[Al-Baqarah : 179]**
 
 ---
 
-## 📖 Definition of Maslaha
+## ❌ A Rejected Interest: the King and the Kaffāra
 
-### Linguistic Meaning
+Ash-Shāṭibī relates, from al-Ghazālī, the story of a great scholar who entered upon a king, who asked him about marital relations during a day of Ramadan. The scholar said to him: *"You must fast two consecutive months."* Some jurists then asked him why he had not begun with freeing a slave, since the king owned countless slaves. He replied: *"Had I told him to free a slave, he would have made light of it and freed slaves again and again; it would not have restrained him."*
 
-> **Maslaha**: That which brings benefit or repels harm.
+The reasoning seems clever: the kaffāra aims to deter, and fasting deters a king better. But ash-Shāṭibī rules:
 
-### Technical Definition
+> **« وهذه الفتيا باطلة، لأن العلماء بين قائلين : قائل بالتخيير، وقائل بالترتيب فيقدم العتق على الصيام، فتقديم الصيام بالنسبة إلى الغني لا قائل به »**
+>
+> *"This fatwa is void: the scholars say either that there is a choice, or that there is an order in which freeing a slave comes before fasting. Putting fasting first for a rich man is something no one has said."*
+>
+> — ash-Shāṭibī, *al-I'tiṣām*
 
-> **Al-Maslaha Al-Mursala**: A benefit that Sharia has neither specifically validated nor invalidated, but it aligns with the objectives of Sharia.
-
-### Elements of the Definition
-
-| Element | Explanation |
-|---------|-------------|
-| 🎯 Benefit | Contains real benefit |
-| 📜 Not specifically mentioned | No specific text for or against |
-| 🔗 Aligns with Sharia's objectives | Fits the general principles |
+> ⚠️ An interest that goes against what the Law has fixed is not a legal interest, however clever it may seem.
 
 ---
 
-## 📊 Types of Maslaha
+## ⚖️ The Scholars and Unrestricted Interest
 
-### By Sharia's Consideration
+Ash-Shāṭibī recalls that the question *"is not agreed upon: the people of Usul differed on it with four views"* (*al-I'tiṣām*). The first three are those reported by Imām al-Juwaynī; ash-Shāṭibī adds al-Ghazālī's:
 
-| Type | Definition | Ruling |
-|------|------------|--------|
-| ✅ Validated (Mu'tabara) | Sharia validates it | Binding to follow |
-| ❌ Nullified (Mulgha) | Sharia rejects it | Prohibited to follow |
-| 🔄 Unspecified (Mursala) | Sharia is silent about it | Subject to ijtihad |
+| Position | What ash-Shāṭibī says |
+|----------|-----------------------|
+| 🔴 **Rejecting it** | Al-Qāḍī and a group of usulis: a reason does not count as long as it does not rest on a foundation |
+| 🟢 **Accepting it fully** | Mālik takes it into account and builds rulings on it without restriction |
+| 🟡 **Accepting it if close to the foundations** | Ash-Shāfi'ī and most Hanafis hold to a reason that does not rest on a valid foundation, *"on condition that it be close to the meanings of the established foundations"* |
+| 🔵 **According to the level** | Al-Ghazālī: rejected at the level of refinement without a specific foundation, inclined to accept it at the level of necessity with a condition; two views of his on the level of need |
 
-### Example of Nullified Maslaha
+### The conditions ash-Shāṭibī draws from it
 
-> A king wanted to fast two continuous months as expiation instead of freeing a slave.
->
-> **The scholars rejected this**: Because he can afford to free a slave, so fasting is not his option!
+After his ten examples, ash-Shāṭibī draws out what they have in common (*al-I'tiṣām*):
 
-> ⚠️ **Not every benefit is considered — it must align with Sharia's objectives!**
-
----
-
-## 🔒 The Five Necessities (Dharuriyyat)
-
-### What Sharia Came to Protect
-
-| Necessity | Explanation | Example |
-|-----------|-------------|---------|
-| 🕋 Religion | Protecting the faith | Punishment for apostasy |
-| ❤️ Life | Protecting human life | Prohibition of killing |
-| 🧠 Intellect | Protecting the mind | Prohibition of intoxicants |
-| 👨‍👩‍👧 Lineage | Protecting offspring | Prohibition of zina |
-| 💰 Property | Protecting wealth | Prohibition of theft |
-
-> 🎯 **Any maslaha must align with protecting these five!**
+| Condition | Ash-Shāṭibī's text |
+|-----------|--------------------|
+| 1️⃣ **Accord with the aims of the Law** | *"That it accord with the aims of the Law, so that it contradicts none of its foundations and none of its proofs"* |
+| 2️⃣ **Stay out of acts of worship** | *"It has no place in acts of worship"*, because their meaning is not grasped in detail, *"such as ablution, prayer, fasting at one specific time and not another, and pilgrimage"* |
 
 ---
 
-## ⚖️ Conditions for Using Maslaha Mursala
+## 🏛️ The Three Levels of Interests
 
-### According to Imam Malik
+In *al-Muwāfaqāt*, ash-Shāṭibī explains that the obligations of the Law aim to preserve its purposes in creation, and that these purposes are of three levels:
 
-| Condition | Explanation |
-|-----------|-------------|
-| 🔗 Aligns with Sharia | Doesn't contradict a text |
-| 🔒 Is real | Not imaginary or speculative |
-| 🌍 Is general | Benefits the public, not private |
-| 📜 No specific text | No specific ruling exists |
+| Level | Ash-Shāṭibī's definition (*al-Muwāfaqāt*) | Examples he gives |
+|-------|-------------------------------------------|-------------------|
+| 🔴 **Necessities** (*ḍarūriyyāt*) | *"Indispensable for the interests of religion and of this world to be upheld: if they are lost, this world does not run straight, but towards corruption, turmoil and loss of life"* | Faith, prayer, zakah, fasting, pilgrimage; eating and drinking |
+| 🟡 **Needs** (*ḥājiyyāt*) | *"They are needed to widen and to remove the narrowness that mostly leads to hardship and difficulty"* | Concessions for the sick and the traveller; salam |
+| 🟢 **Refinements** (*taḥsīniyyāt*) | *"Adopting what is fitting among good customs and avoiding what defiles"*; this belongs to *"noble character"* | Purification, covering one's nakedness, good manners at the table |
 
-### According to Al-Ghazali
+### The five necessities
 
-| Condition | Explanation |
-|-----------|-------------|
-| 🔒 At level of necessity | Or urgent need |
-| 🌍 Definitive | Certain benefit |
-| 🤝 General | For the Muslim community |
+> **« ومجموع الضروريات خمسة، وهي : حفظ الدين، والنفس، والنسل، والمال، والعقل »**
+>
+> *"The necessities are five in all: the preservation of religion, life, lineage, wealth and reason."*
+>
+> — ash-Shāṭibī, *al-Muwāfaqāt*
+
+| Necessity | What preserves it, according to ash-Shāṭibī |
+|-----------|---------------------------------------------|
+| 🕌 Religion | Acts of worship |
+| ❤️ Life | Eating, drinking, clothing, housing; retaliation and blood money |
+| 👨‍👩‍👧 Lineage | The rules of transactions, marriage included |
+| 💰 Wealth | The rules of transactions |
+| 🧠 Reason | Eating and drinking what sustains it; the penalty for what destroys it |
 
 ---
 
-## 📜 Story: The Mu'allafa and the Changed Situation
+## 📜 Two Examples Given by ash-Shāṭibī
 
-> **During the Prophet's ﷺ time...**
->
-> A portion of zakat was given to the **Mu'allafat Qulubuhum** — those whose hearts were to be reconciled to Islam.
->
-> **After the Prophet's ﷺ death, during Abu Bakr's caliphate...**
->
-> Some of them came asking for their share.
->
-> **Omar** suggested to Abu Bakr:
->
-> *"Islam has become strong, we no longer need to win their hearts with money!"*
->
-> They agreed not to give them from this category.
+Ash-Shāṭibī illustrates unrestricted interests with ten examples (*al-I'tiṣām*). The first two:
 
-> ⚠️ **Important Note**: This story is famous in the books of Usul scholars, but its chain is not definitively authenticated. However, its meaning indicates that rulers consider maslaha based on circumstances.
-
-> 💡 **Maslaha changes based on the situation!**
+| Example | What he says about it |
+|---------|-----------------------|
+| 📖 **Abū Bakr collects the Qur'an** (al-Bukhārī 4986) | *"The Companions of the Messenger of Allah ﷺ agreed on collecting the Muṣḥaf, although there is no text about collecting it or writing it down"*; *"this is an act on which no disagreement is reported from any Companion"* |
+| 📚 **'Uthmān unifies the copies** (al-Bukhārī 4987) | Ḥudhayfa, alarmed by the differences in recitation between the fighters of Syria and Iraq, urges 'Uthmān to act; 'Uthmān has the sheets copied into Muṣḥafs and sends one to every region. Ash-Shāṭibī: *"This too is another consensus"* |
 
 ---
 
-## 📜 Examples of Maslaha Mursala
+## 🎯 Exercise: What Kind of Interest?
 
-### In Governance
-
-| Action | Maslaha |
-|--------|---------|
-| 📝 Registries | Organizing distribution |
-| 🏛️ Prisons | Protecting society |
-| 💰 Customs taxes | When needed |
-| 📜 Documentation | Preserving rights |
-
-### In Society
-
-| Action | Maslaha |
-|--------|---------|
-| 🏥 Hospitals | Protecting health |
-| 🏫 Schools | Spreading knowledge |
-| 🛣️ Roads | Facilitating life |
-| 📡 Media | Spreading da'wah |
-
-### In Economy
-
-| Action | Maslaha |
-|--------|---------|
-| 💵 Currency minting | Facilitating exchange |
-| 📊 Market regulation | Preventing exploitation |
-| 🏦 Central banking | Monetary stability |
-
----
-
-## 🎯 Contemporary Cases
-
-### 📱 Case 1: Traffic Regulations
-
-> **Situation**: Driving license, speed limits, traffic lights.
-
-**❓ What is the basis for their obligation?**
+### Case 1: Retaliation
 
 <details>
-<summary>📜 Click for answer</summary>
+<summary>📜 Click for the answer</summary>
 
-**By Maslaha Mursala:**
-
-| Analysis | Application |
-|----------|-------------|
-| 🔒 Protecting life | From accidents |
-| 🌍 General benefit | For all society |
-| 📜 No specific text | No verse about driving |
-
-> 💡 **Traffic laws are obligatory based on maslaha!**
+**An interest recognised by the Law**: the Qur'an says so itself: ﴿ And there is for you in legal retribution [saving of] life ﴾ [Al-Baqarah : 179]. It is the example ash-Shāṭibī gives of the first category.
 
 </details>
 
----
-
-### 🏥 Case 2: Mandatory Vaccination
-
-> **Situation**: Can the state mandate vaccination for children?
-
-**❓ What is the ruling?**
+### Case 2: The fast imposed on the king
 
 <details>
-<summary>📜 Click for answer</summary>
+<summary>📜 Click for the answer</summary>
 
-**Analysis:**
-
-| Element | Consideration |
-|---------|---------------|
-| 🔒 Protecting life | Primary objective |
-| 🌍 Preventing epidemics | General benefit |
-| ⚖️ Scholar's verdict | Permissible to mandate when needed |
-
-> 💡 **Mandatory vaccination may be obligatory based on maslaha!**
+**A rejected interest**: it contradicts what the scholars established for the kaffāra. Ash-Shāṭibī judges the fatwa *"void"*.
 
 </details>
 
----
-
-### 💻 Case 3: Regulating the Internet
-
-> **Situation**: Blocking harmful websites.
-
-**❓ Is this permissible?**
+### Case 3: Collecting the Qur'an into one book
 
 <details>
-<summary>📜 Click for answer</summary>
+<summary>📜 Click for the answer</summary>
 
-**Analysis:**
-
-| Element | Consideration |
-|---------|---------------|
-| 🧠 Protecting intellect | From corruption |
-| 👨‍👩‍👧 Protecting lineage | From immorality |
-| ⚖️ Verdict | Permissible for protection |
-
-> 💡 **Blocking pornography is based on maslaha!**
+**An unrestricted interest**: no text commanded or forbade it, and it preserves the religion. It is the first of ash-Shāṭibī's ten examples.
 
 </details>
-
----
-
-### 📜 Case 4: Documenting Marriage
-
-> **Situation**: Requiring civil marriage documentation.
-
-**❓ Is this obligatory?**
-
-<details>
-<summary>📜 Click for answer</summary>
-
-**Analysis:**
-
-| Element | Consideration |
-|---------|---------------|
-| 👨‍👩‍👧 Protecting lineage | Preserving rights |
-| 💰 Protecting property | Inheritance |
-| ⚖️ Verdict | Obligatory based on maslaha |
-
-> 💡 **Documentation protects rights and is obligatory!**
-
-</details>
-
----
-
-### 🏦 Case 5: Islamic Banking Regulation
-
-> **Situation**: Establishing Sharia supervisory boards.
-
-**❓ What is the basis?**
-
-<details>
-<summary>📜 Click for answer</summary>
-
-**By Maslaha Mursala:**
-
-| Element | Consideration |
-|---------|---------------|
-| 💰 Protecting property | From prohibited transactions |
-| 🕋 Protecting religion | Ensuring compliance |
-| ⚖️ Verdict | Required based on maslaha |
-
-> 💡 **Sharia supervision is an application of maslaha!**
-
-</details>
-
----
-
-## ⚠️ Cautions in Using Maslaha
-
-### What Must Be Avoided
-
-| Caution | Explanation |
-|---------|-------------|
-| 🚫 Following desires | Not every desired thing is maslaha |
-| 🚫 Contradicting texts | Maslaha doesn't override clear text |
-| 🚫 Private interests | Must be general benefit |
-| 🚫 Speculation | Must be real, not imaginary |
-
-### The Balance
-
-> **Imam Ash-Shatibi** — may Allah have mercy on him — said:
->
-> **"Maslaha must be within the framework of Sharia's objectives, not outside them."**
 
 ---
 
 ## 💭 Reflection
 
-> **Imam Ibn al-Qayyim** — may Allah have mercy on him — said:
->
-> **"Sharia is entirely justice, mercy, benefit, and wisdom. Every issue that deviates from justice to injustice, from mercy to cruelty, from benefit to harm, from wisdom to frivolity, is not from Sharia even if interpreted into it."**
-
-> 🎯 **Maslaha is the spirit of Sharia — but within its framework and conditions!**
+Zayd first asked the question that protects the religion: *"How can you do something the Messenger of Allah ﷺ did not do?"* He only accepted once he was convinced that it was good. Ash-Shāṭibī devotes this very chapter to distinguishing unrestricted interests from innovations (*al-I'tiṣām*): the unrestricted interest serves a purpose the Law already pursues, and it has no place in acts of worship.
 
 ---
 
@@ -332,9 +153,24 @@ export const contentEn = `# 🌟 Al-Maslaha Al-Mursala — The Unspecified Publi
 
 | Concept | Explanation |
 |---------|-------------|
-| 🎯 Definition | Benefit not specifically mentioned or rejected by Sharia |
-| 📊 Types | Validated, nullified, unspecified |
-| 🔒 Conditions | Aligns with Sharia, real, general |
-| 🕋 Five necessities | Religion, life, intellect, lineage, property |
-| ⚠️ Cautions | Not following desires, not contradicting texts |
+| 🎯 Definition | An appropriate reason that no specific foundation attests, but of the kind the Law takes into account (ash-Shāṭibī) |
+| 📊 Three categories | Recognised, rejected, unrestricted |
+| ⚖️ Disagreement | Rejection, acceptance by Mālik, conditional acceptance by ash-Shāfi'ī, al-Ghazālī's distinction |
+| 🏛️ Levels | Necessity, need, refinement (*al-Muwāfaqāt*) |
+| 🔐 Five necessities | Religion, life, lineage, wealth, reason |
+| 📖 Example | The collection of the Qur'an by Abū Bakr |
+
+---
+
+## 📚 Sources and References
+
+| Work | Author |
+|------|--------|
+| **Sahih Al-Bukhari** — no. 4986 and 4987 | Imam Al-Bukhari |
+| **Al-I'tiṣām** | ash-Shāṭibī |
+| **Al-Muwāfaqāt** | ash-Shāṭibī |
+
+---
+
+**والله أعلم**
 `;
