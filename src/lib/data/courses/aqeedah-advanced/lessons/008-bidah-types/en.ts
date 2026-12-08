@@ -22,7 +22,7 @@ const content = `
 | Definition | Explanation |
 |------------|-------------|
 | **According to Ash-Shatibi (Al-I'tisam)** | An invented path in the religion, imitating the Law, by which one aims at excess in the worship of Allah |
-| **According to Ibn Rajab (Jami' al-'Ulum wal-Hikam)** | What is invented without a basis in the Law indicating it; what has a basis in the Law is not an innovation in the legal sense, even if it is one in the linguistic sense |
+| **According to Ibn Rajab (Jami' al-'Ulum wal-Hikam, vol. 2 p. 127)** | What is invented without a basis in the Law indicating it; what has a basis in the Law is not an innovation in the legal sense, even if it is one in the linguistic sense |
 
 ---
 
@@ -38,7 +38,7 @@ const content = `
 
 | Matter | Evidence |
 |--------|----------|
-| **Innovation in the linguistic sense** | 'Umar, gathering the people behind a single reciter in Ramadan: "What a good innovation this is" (Al-Bukhari 2010); Ibn Rajab: an innovation in the linguistic sense, not the legal one |
+| **Innovation in the linguistic sense** | 'Umar, gathering the people behind a single reciter in Ramadan: "What a good innovation this is" (Al-Bukhari 2010); Ibn Rajab: an innovation in the linguistic sense, not the legal one (vol. 2 p. 128) |
 | **Compiling the Qur'an** | Abu Bakr hesitated: "How can you do something the Messenger of Allah ﷺ did not do?", then became convinced it was good (Al-Bukhari 4986) |
 
 ---
@@ -152,7 +152,9 @@ The Prophet ﷺ came and said: **"Are you the ones who said such and such? By Al
 | Sahih al-Bukhari, Sahih Muslim | — |
 | Sunan Abi Dawud, Sunan an-Nasa'i | — |
 | Al-I'tisam | Ash-Shatibi |
-| Jami' al-'Ulum wal-Hikam | Ibn Rajab |
+| Jami' al-'Ulum wal-Hikam (ar-Risala ed.) — vol. 2 p. 127-128 | Ibn Rajab |
+
+> 💡 **Where do these words come from?** The scholars' words in this lesson were read in the books above, at the volumes and pages given. To go further, study these sources with a teacher: draw close to the scholars and trusted teachers of your town, and put your questions to them. ﴿ So ask the people of the message if you do not know ﴾ [An-Nahl : 43]
 
 ---
 

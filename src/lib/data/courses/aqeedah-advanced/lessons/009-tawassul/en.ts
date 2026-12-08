@@ -58,7 +58,7 @@ const content = `
 
 | Form | Ruling |
 |------|--------|
-| "O Allah, I ask You by the status of Your Prophet" | Ibn Taymiyya: not reported from the Companions (Qa'ida Jalila fi at-Tawassul wal-Wasila) |
+| "O Allah, I ask You by the status of Your Prophet" | Ibn Taymiyya: not reported from the Companions (Qa'ida Jalila fi at-Tawassul wal-Wasila, p. 274) |
 
 ### 2. Invoking the dead
 
@@ -85,14 +85,14 @@ const content = `
 | Doubt | Answer |
 |-------|--------|
 | "O Allah, I ask You and turn to You through Your Prophet… O Allah, accept his intercession for me" (At-Tirmidhi 3578) | The blind man had come to say: "Invoke Allah to heal me", and the Prophet ﷺ answered: "If you wish, I will invoke" (At-Tirmidhi 3578) |
-| It is used for Tawassul by status | Ibn Taymiyya: it is a tawassul through the supplication and intercession of the Prophet ﷺ during his life (Qa'ida Jalila) |
+| It is used for Tawassul by status | Ibn Taymiyya: it is a tawassul through the supplication and intercession of the Prophet ﷺ during his life (Qa'ida Jalila, p. 122) |
 
 ### Doubt: 'Umar's Tawassul through Al-'Abbas
 
 | Doubt | Answer |
 |-------|--------|
 | The text | "O Allah, we used to seek means to You through our Prophet and You gave us rain; we now seek means to You through the uncle of our Prophet: give us rain" (Al-Bukhari 1010) |
-| Why al-'Abbas? | Ibn Taymiyya: they turned to the supplication of the living al-'Abbas; had tawassul through the person of the Prophet ﷺ after his death been their practice, they would not have abandoned it (Qa'ida Jalila) |
+| Why al-'Abbas? | Ibn Taymiyya: they turned to the supplication of the living al-'Abbas; had tawassul through the person of the Prophet ﷺ after his death been their practice, they would not have abandoned it (Qa'ida Jalila, p. 87 and 274) |
 
 ---
 ## 🎯 Contemporary Cases
@@ -133,7 +133,7 @@ const content = `
 
 | Criterion | Application |
 |-----------|-------------|
-| Basis | Ibn Taymiyya: not reported from the Companions (Qa'ida Jalila) |
+| Basis | Ibn Taymiyya: not reported from the Companions (Qa'ida Jalila, p. 274) |
 | Alternative | Tawassul through the Names of Allah (Al-A'raf: 180) and good deeds (Al-Bukhari 2272) |
 
 > 💡 **Rule:** Allah is invoked by His Names and Attributes (Al-A'raf: 180) and by one's good deeds (Al-Bukhari 2272).
@@ -213,7 +213,7 @@ const content = `
 
 ### Q1: What is the ruling on Tawassul through the status of the Prophet ﷺ?
 
-**Answer**: Ibn Taymiyya: it is not reported from the Companions (Qa'ida Jalila). Lawful tawassul is through the Names of Allah, faith and good deeds.
+**Answer**: Ibn Taymiyya: it is not reported from the Companions (Qa'ida Jalila, p. 274). Lawful tawassul is through the Names of Allah, faith and good deeds.
 
 ### Q2: May one ask the dead to supplicate?
 
@@ -235,7 +235,7 @@ When people were struck by drought, 'Umar ibn al-Khattab رضي الله عنه 
 
 And they were given rain. (Al-Bukhari 1010)
 
-**The lesson, according to Ibn Taymiyya (Qa'ida Jalila):**
+**The lesson, according to Ibn Taymiyya (Qa'ida Jalila, p. 87):**
 - They sought means **through the supplication of al-'Abbas**, who was alive, and not through the person of the Prophet ﷺ after his death.
 
 ---
@@ -265,7 +265,7 @@ With each invocation, the rock moved aside a little, until they came out. (Al-Bu
 **Question**: What is the ruling?
 
 **Answer**:
-- ⚠️ Ibn Taymiyya: not reported from the Companions (Qa'ida Jalila)
+- ⚠️ Ibn Taymiyya: not reported from the Companions (Qa'ida Jalila, p. 274)
 - ✅ **Better**: "O Allah, I ask You by Your Beautiful Names…" (Al-A'raf: 180), or by the testimony of Your oneness (At-Tirmidhi 3475)
 
 ---
@@ -277,7 +277,7 @@ With each invocation, the rock moved aside a little, until they came out. (Al-Bu
 **Question**: What is the ruling?
 
 **Answer**:
-- 🔴 **Placing intermediaries whom one invokes and asks for intercession**: second nullifier of the epistle Nawaqid al-Islam (lesson 1)
+- 🔴 **Placing intermediaries whom one invokes and asks for intercession**: second nullifier of the epistle Nawaqid al-Islam (p. 385; lesson 1)
 - ✅ Invoke Allah directly: ﴿ ادْعُونِي أَسْتَجِبْ لَكُمْ ﴾ (Ghafir: 60)
 
 ---
@@ -289,8 +289,10 @@ With each invocation, the rock moved aside a little, until they came out. (Al-Bu
 | The Qur'an | — |
 | Sahih al-Bukhari, Sahih Muslim | — |
 | Sunan Abi Dawud, Jami' at-Tirmidhi | — |
-| Qa'ida Jalila fi at-Tawassul wal-Wasila | Ibn Taymiyya |
-| Nawaqid al-Islam | Muhammad ibn 'Abd al-Wahhab |
+| Qa'ida Jalila fi at-Tawassul wal-Wasila (ed. Rabi' al-Madkhali, Maktabat al-Furqan) — p. 87, 122 and 274 | Ibn Taymiyya |
+| Nawaqid al-Islam, in *Majmu'at Rasa'il fi at-Tawhid wal-Iman* (Mu'allafat ash-Shaykh, vol. 1, Imam Muhammad ibn Sa'ud University ed.) — p. 385 | Muhammad ibn 'Abd al-Wahhab |
+
+> 💡 **Where do these words come from?** The scholars' words in this lesson were read in the books above, at the volumes and pages given. To go further, study these sources with a teacher: draw close to the scholars and trusted teachers of your town, and put your questions to them. ﴿ So ask the people of the message if you do not know ﴾ [An-Nahl : 43]
 
 ---
 

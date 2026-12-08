@@ -32,7 +32,7 @@ C'est le but de la création :
 
 ### 📌 Qu'est-ce que l'adoration ?
 
-Ibn Taymiyya la définit ainsi : *« L'adoration est un nom qui rassemble tout ce qu'Allah aime et agrée, en paroles et en actes, intérieurs et apparents. »* Il cite ensuite la prière, la zakāt, le jeûne, le pèlerinage, la parole véridique, la bonté envers les parents, l'invocation et le rappel d'Allah, puis l'amour d'Allah et de Son Messager, la crainte d'Allah, la confiance en Lui, l'espoir en Sa miséricorde et la peur de Son châtiment (Ibn Taymiyya, *al-'Ubūdiyya*).
+Ibn Taymiyya la définit ainsi : *« L'adoration est un nom qui rassemble tout ce qu'Allah aime et agrée, en paroles et en actes, intérieurs et apparents. »* Il cite ensuite la prière, la zakāt, le jeûne, le pèlerinage, la parole véridique, la bonté envers les parents, l'invocation et le rappel d'Allah, puis l'amour d'Allah et de Son Messager, la crainte d'Allah, la confiance en Lui, l'espoir en Sa miséricorde et la peur de Son châtiment (Ibn Taymiyya, *al-'Ubūdiyya*, p. 44).
 
 ---
 
@@ -253,8 +253,11 @@ L'invocation de Joseph au terme de sa vie :
 | 🎯 Point | 📋 Ce qu'il faut retenir | 📝 Preuve |
 |:---|:---|:---|
 | **🕌 L'ULŪHIYYA** | Toute l'adoration pour Allah seul | Al-Fatihah 5, Adh-Dhariyat 56 |
-| **📌 L'ADORATION** | Tout ce qu'Allah aime et agrée | Ibn Taymiyya, al-'Ubūdiyya |
+| **📌 L'ADORATION** | Tout ce qu'Allah aime et agrée | Ibn Taymiyya, al-'Ubūdiyya p. 44 |
 | **🤲 SES FORMES** | Invocation, crainte, espoir, confiance, sacrifice, refuge, prosternation | Abu Dawud 1479, Muslim 1978, Muslim 2708 |
 | **✅ L'ACCEPTATION** | Sincérité et suivi du Prophète ﷺ | Muslim 2985, Al-Bukhari 2697 |
 | **⚠️ LE SHIRK** | Le plus grave des péchés | Al-Bukhari 4477, Al-Ma'idah 72 |
-| **🛡️ LES DOUTES** | Intercesseurs, saints, vœux, arbres, takfir | Az-Zumar 3, Fatir 14, At-Tirmidhi 2180, Al-Bukhari 6104 |`
+| **🛡️ LES DOUTES** | Intercesseurs, saints, vœux, arbres, takfir | Az-Zumar 3, Fatir 14, At-Tirmidhi 2180, Al-Bukhari 6104 |
+
+> 💡 **D'où viennent ces paroles ?** La définition d'Ibn Taymiyya a été lue dans son épître *al-'Ubūdiyya* (éd. al-Maktab al-Islāmī, Beyrouth, p. 44). Pour aller plus loin, étudie ces sources auprès d'un maître : rapproche-toi des savants et des enseignants de confiance de ta ville, et pose-leur tes questions. ﴿ Demandez donc aux gens du rappel si vous ne savez pas ﴾ [An-Nahl : 43]
+`

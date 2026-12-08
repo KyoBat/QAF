@@ -58,7 +58,7 @@ const content = `
 
 | Forme | Jugement |
 |-------|----------|
-| « Ô Allah, je Te demande par le rang de Ton Prophète » | Ibn Taymiyya : non rapporté des Compagnons (Qâ'ida Jalîla fî at-Tawassul wal-Wasîla) |
+| « Ô Allah, je Te demande par le rang de Ton Prophète » | Ibn Taymiyya : non rapporté des Compagnons (Qâ'ida Jalîla fî at-Tawassul wal-Wasîla, p. 274) |
 
 ### 2. Invoquer les morts
 
@@ -85,14 +85,14 @@ const content = `
 | Ambiguïté | Réponse |
 |-----------|---------|
 | « Ô Allah, je Te demande et me tourne vers Toi par Ton Prophète… Ô Allah, accepte son intercession pour moi » (At-Tirmidhi 3578) | L'aveugle était venu dire : « Invoque Allah pour qu'Il me guérisse », et le Prophète ﷺ lui répondit : « Si tu veux, j'invoque » (At-Tirmidhi 3578) |
-| On l'utilise pour le Tawassul par le rang | Ibn Taymiyya : c'est un tawassul par l'invocation et l'intercession du Prophète ﷺ de son vivant (Qâ'ida Jalîla) |
+| On l'utilise pour le Tawassul par le rang | Ibn Taymiyya : c'est un tawassul par l'invocation et l'intercession du Prophète ﷺ de son vivant (Qâ'ida Jalîla, p. 122) |
 
 ### Ambiguïté : Le Tawassul de 'Umar par Al-'Abbâs
 
 | Ambiguïté | Réponse |
 |-----------|---------|
 | Le texte | « Ô Allah, nous faisions le tawassul vers Toi par notre Prophète et Tu nous donnais la pluie ; nous faisons le tawassul vers Toi par l'oncle de notre Prophète : donne-nous la pluie » (Al-Bukhari 1010) |
-| Pourquoi al-'Abbâs ? | Ibn Taymiyya : ils se sont tournés vers l'invocation d'al-'Abbâs vivant ; si le tawassul par la personne du Prophète ﷺ après sa mort avait été leur pratique, ils ne l'auraient pas délaissé (Qâ'ida Jalîla) |
+| Pourquoi al-'Abbâs ? | Ibn Taymiyya : ils se sont tournés vers l'invocation d'al-'Abbâs vivant ; si le tawassul par la personne du Prophète ﷺ après sa mort avait été leur pratique, ils ne l'auraient pas délaissé (Qâ'ida Jalîla, p. 87 et 274) |
 
 ---
 ## 🎯 Cas Contemporains
@@ -133,7 +133,7 @@ const content = `
 
 | Critère | Application |
 |---------|-------------|
-| Fondement | Ibn Taymiyya : non rapporté des Compagnons (Qâ'ida Jalîla) |
+| Fondement | Ibn Taymiyya : non rapporté des Compagnons (Qâ'ida Jalîla, p. 274) |
 | Alternative | Tawassul par les Noms d'Allah (Al-A'râf : 180) et les bonnes œuvres (Al-Bukhari 2272) |
 
 > 💡 **Règle:** On invoque Allah par Ses Noms et Attributs (Al-A'râf : 180) et par ses bonnes œuvres (Al-Bukhari 2272).
@@ -213,7 +213,7 @@ const content = `
 
 ### Q1 : Quel est le jugement du Tawassul par le rang du Prophète ﷺ ?
 
-**Réponse** : Ibn Taymiyya : il n'est pas rapporté des Compagnons (Qâ'ida Jalîla). Le tawassul légitime se fait par les Noms d'Allah, la foi et les bonnes œuvres.
+**Réponse** : Ibn Taymiyya : il n'est pas rapporté des Compagnons (Qâ'ida Jalîla, p. 274). Le tawassul légitime se fait par les Noms d'Allah, la foi et les bonnes œuvres.
 
 ### Q2 : Peut-on demander l'invocation au mort ?
 
@@ -235,7 +235,7 @@ Lorsque les gens étaient frappés par la sécheresse, 'Umar ibn al-Khattâb ر�
 
 Et ils recevaient la pluie. (Al-Bukhari 1010)
 
-**La leçon, selon Ibn Taymiyya (Qâ'ida Jalîla) :**
+**La leçon, selon Ibn Taymiyya (Qâ'ida Jalîla, p. 87) :**
 - Ils ont fait le tawassul **par l'invocation d'al-'Abbâs**, vivant, et non par la personne du Prophète ﷺ après sa mort.
 
 ---
@@ -265,7 +265,7 @@ Ils se dirent : **« Seul le fait d'invoquer Allah par vos bonnes œuvres peut v
 **Question** : Quel est le jugement ?
 
 **Réponse** :
-- ⚠️ Ibn Taymiyya : non rapporté des Compagnons (Qâ'ida Jalîla)
+- ⚠️ Ibn Taymiyya : non rapporté des Compagnons (Qâ'ida Jalîla, p. 274)
 - ✅ **Le mieux** : « Ô Allah, je Te demande par Tes Beaux Noms… » (Al-A'râf : 180), ou par l'attestation de Ton unicité (At-Tirmidhi 3475)
 
 ---
@@ -277,7 +277,7 @@ Ils se dirent : **« Seul le fait d'invoquer Allah par vos bonnes œuvres peut v
 **Question** : Quel est le jugement ?
 
 **Réponse** :
-- 🔴 **Placer des intermédiaires qu'on invoque et à qui l'on demande l'intercession** : deuxième annulateur de l'épître Nawâqid al-Islâm (leçon 1)
+- 🔴 **Placer des intermédiaires qu'on invoque et à qui l'on demande l'intercession** : deuxième annulateur de l'épître Nawâqid al-Islâm (p. 385 ; leçon 1)
 - ✅ Invoque Allah directement : ﴿ ادْعُونِي أَسْتَجِبْ لَكُمْ ﴾ (Ghâfir : 60)
 
 ---
@@ -289,8 +289,10 @@ Ils se dirent : **« Seul le fait d'invoquer Allah par vos bonnes œuvres peut v
 | Le Coran | — |
 | Sahîh al-Bukhârî, Sahîh Muslim | — |
 | Sunan Abî Dâwûd, Jâmi' at-Tirmidhî | — |
-| Qâ'ida Jalîla fî at-Tawassul wal-Wasîla | Ibn Taymiyyah |
-| Nawâqid al-Islâm | Muhammad ibn 'Abd al-Wahhâb |
+| Qâ'ida Jalîla fî at-Tawassul wal-Wasîla (éd. Rabî' al-Madkhalî, Maktabat al-Furqân) — p. 87, 122 et 274 | Ibn Taymiyyah |
+| Nawâqid al-Islâm, dans *Majmû'at Rasâ'il fî at-Tawhîd wal-Îmân* (Mu'allafât ash-Shaykh, t. 1, éd. Université Imâm Muhammad ibn Sa'ûd) — p. 385 | Muhammad ibn 'Abd al-Wahhâb |
+
+> 💡 **D'où viennent ces paroles ?** Les paroles de savants de cette leçon ont été lues dans les ouvrages ci-dessus, aux tomes et pages indiqués. Pour aller plus loin, étudie ces sources auprès d'un maître : rapproche-toi des savants et des enseignants de confiance de ta ville, et pose-leur tes questions. ﴿ Demandez donc aux gens du rappel si vous ne savez pas ﴾ [An-Nahl : 43]
 
 ---
 

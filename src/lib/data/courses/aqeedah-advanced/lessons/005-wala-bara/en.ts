@@ -47,7 +47,7 @@ const content = `
 
 | Form | Evidence |
 |------|----------|
-| **Supporting the polytheists and helping them against the Muslims** | ﴿ وَمَن يَتَوَلَّهُم مِّنكُمْ فَإِنَّهُ مِنْهُمْ ﴾ (Al-Ma'ida: 51); eighth nullifier of the epistle Nawaqid al-Islam (lesson 1) |
+| **Supporting the polytheists and helping them against the Muslims** | ﴿ وَمَن يَتَوَلَّهُم مِّنكُمْ فَإِنَّهُ مِنْهُمْ ﴾ (Al-Ma'ida: 51); eighth nullifier of the epistle Nawaqid al-Islam (p. 386; lesson 1) |
 | **Imitating others** | "Whoever imitates a people is one of them" (Abu Dawud 4031) |
 
 ---
@@ -180,7 +180,7 @@ At the time of the truce with Quraysh, the mother of **Asma' bint Abi Bakr**, st
 **Question**: What is his position?
 
 **Answer**:
-- **Helping the polytheists against the Muslims**: eighth nullifier of the epistle Nawaqid al-Islam; ﴿ وَمَن يَتَوَلَّهُم مِّنكُمْ فَإِنَّهُ مِنْهُمْ ﴾ (Al-Ma'ida: 51)
+- **Helping the polytheists against the Muslims**: eighth nullifier of the epistle Nawaqid al-Islam (p. 386); ﴿ وَمَن يَتَوَلَّهُم مِّنكُمْ فَإِنَّهُ مِنْهُمْ ﴾ (Al-Ma'ida: 51)
 - **Obedience**: "Listening and obeying is a duty, as long as one is not commanded to sin; if commanded to sin, there is no listening and no obeying" (Al-Bukhari 7144)
 
 ---
@@ -207,7 +207,9 @@ Remember: ﴿ وَإِنَّكَ لَعَلَىٰ خُلُقٍ عَظِيمٍ �
 | The Qur'an | — |
 | Sahih al-Bukhari, Sahih Muslim | — |
 | Sunan Abi Dawud, Sunan an-Nasa'i | — |
-| Nawaqid al-Islam | Muhammad ibn 'Abd al-Wahhab |
+| Nawaqid al-Islam, in *Majmu'at Rasa'il fi at-Tawhid wal-Iman* (Mu'allafat ash-Shaykh, vol. 1, Imam Muhammad ibn Sa'ud University ed.) — p. 386 | Muhammad ibn 'Abd al-Wahhab |
+
+> 💡 **Where do these words come from?** The scholars' words in this lesson were read in the books above, at the volumes and pages given. To go further, study these sources with a teacher: draw close to the scholars and trusted teachers of your town, and put your questions to them. ﴿ So ask the people of the message if you do not know ﴾ [An-Nahl : 43]
 
 ---
 

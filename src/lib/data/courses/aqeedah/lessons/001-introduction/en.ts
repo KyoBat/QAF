@@ -259,7 +259,7 @@ And another time: **"The prisoner is the one whose heart is held back from his L
 > **﴿ فَضُرِبَ بَيْنَهُمْ بِسُورٍ لَهُ بَابٌ بَاطِنُهُ فِيهِ الرَّحْمَةُ وَظَاهِرُهُ مِنْ قِبَلِهِ الْعَذَابُ ﴾**
 > *"And a wall will be placed between them with a door, its interior containing mercy, but on the outside of it is torment."* [Al-Hadid : 13]
 
-Ibn al-Qayyim adds: *"Allah knows that I never saw anyone whose life was happier than his."* (Ibn al-Qayyim, *al-Wābil aṣ-Ṣayyib*)
+Ibn al-Qayyim adds: *"Allah knows that I never saw anyone whose life was happier than his."* (Ibn al-Qayyim, *al-Wābil aṣ-Ṣayyib*, p. 109)
 
 > 🎯 **Lesson:** a faith firmly tied in the heart gives a strength that nothing breaks.
 
@@ -302,4 +302,7 @@ Ibn al-Qayyim adds: *"Allah knows that I never saw anyone whose life was happier
 | **📜 HADITH OF JIBRĪL** | Islam, Īmān, Iḥsān, the Hour and its signs | Muslim 8 |
 | **💡 FAITH** | Word, deed and heart | Muslim 35 |
 | | Increases and decreases | Al-Anfal 2 |
-| | Knowing is not enough | An-Naml 14, Al-Bukhari 3884 |`
+| | Knowing is not enough | An-Naml 14, Al-Bukhari 3884 |
+
+> 💡 **Where do these words come from?** The words of Ibn Taymiyyah and Ibn al-Qayyim were read in Ibn al-Qayyim's *al-Wābil aṣ-Ṣayyib* ('Aṭā'āt al-'Ilm ed., Riyadh, p. 109). To go further, study these sources with a teacher: draw close to the scholars and trusted teachers of your town, and put your questions to them. ﴿ So ask the people of the message if you do not know ﴾ [An-Nahl : 43]
+`

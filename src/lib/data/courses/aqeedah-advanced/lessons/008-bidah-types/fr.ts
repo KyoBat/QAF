@@ -22,7 +22,7 @@ const content = `
 | Définition | Explication |
 |------------|-------------|
 | **Selon Ash-Shâtibî (Al-I'tisâm)** | Une voie inventée dans la religion, qui imite la Loi, et par laquelle on vise l'excès dans l'adoration d'Allah |
-| **Selon Ibn Rajab (Jâmi' al-'Ulûm wal-Hikam)** | Ce qui est inventé sans fondement dans la Loi qui l'indique ; ce qui a un fondement dans la Loi n'est pas une innovation au sens légal, même si c'en est une au sens linguistique |
+| **Selon Ibn Rajab (Jâmi' al-'Ulûm wal-Hikam, t. 2 p. 127)** | Ce qui est inventé sans fondement dans la Loi qui l'indique ; ce qui a un fondement dans la Loi n'est pas une innovation au sens légal, même si c'en est une au sens linguistique |
 
 ---
 
@@ -38,7 +38,7 @@ const content = `
 
 | Chose | Preuve |
 |-------|--------|
-| **L'innovation au sens linguistique** | 'Umar, rassemblant les gens derrière un seul récitant en Ramadan : « Quelle bonne innovation que celle-ci » (Al-Bukhari 2010) ; Ibn Rajab : innovation au sens linguistique, non légal |
+| **L'innovation au sens linguistique** | 'Umar, rassemblant les gens derrière un seul récitant en Ramadan : « Quelle bonne innovation que celle-ci » (Al-Bukhari 2010) ; Ibn Rajab : innovation au sens linguistique, non légal (t. 2 p. 128) |
 | **La compilation du Coran** | Abu Bakr hésita : « Comment faire une chose que le Messager d'Allah ﷺ n'a pas faite ? », puis fut convaincu que c'était un bien (Al-Bukhari 4986) |
 
 ---
@@ -152,7 +152,9 @@ Le Prophète ﷺ vint et dit : **« C'est vous qui avez dit ceci et cela ? Par A
 | Sahîh al-Bukhârî, Sahîh Muslim | — |
 | Sunan Abî Dâwûd, Sunan an-Nasâ'î | — |
 | Al-I'tisâm | Ash-Shâtibî |
-| Jâmi' al-'Ulûm wal-Hikam | Ibn Rajab |
+| Jâmi' al-'Ulûm wal-Hikam (éd. ar-Risâla) — t. 2 p. 127-128 | Ibn Rajab |
+
+> 💡 **D'où viennent ces paroles ?** Les paroles de savants de cette leçon ont été lues dans les ouvrages ci-dessus, aux tomes et pages indiqués. Pour aller plus loin, étudie ces sources auprès d'un maître : rapproche-toi des savants et des enseignants de confiance de ta ville, et pose-leur tes questions. ﴿ Demandez donc aux gens du rappel si vous ne savez pas ﴾ [An-Nahl : 43]
 
 ---
 

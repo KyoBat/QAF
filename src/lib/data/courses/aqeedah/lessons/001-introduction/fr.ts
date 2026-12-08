@@ -259,7 +259,7 @@ Et une autre fois : **« Le prisonnier est celui dont le cœur est retenu loin d
 > **﴿ فَضُرِبَ بَيْنَهُمْ بِسُورٍ لَهُ بَابٌ بَاطِنُهُ فِيهِ الرَّحْمَةُ وَظَاهِرُهُ مِنْ قِبَلِهِ الْعَذَابُ ﴾**
 > *« C'est alors qu'on éleva entre eux une muraille ayant une porte dont l'intérieur contient la miséricorde, et dont la face apparente a devant elle le châtiment [l'Enfer]. »* [Al-Hadid : 13]
 
-Ibn al-Qayyim ajoute : *« Allah sait que je n'ai jamais vu personne vivre plus heureux que lui. »* (Ibn al-Qayyim, *al-Wābil aṣ-Ṣayyib*)
+Ibn al-Qayyim ajoute : *« Allah sait que je n'ai jamais vu personne vivre plus heureux que lui. »* (Ibn al-Qayyim, *al-Wābil aṣ-Ṣayyib*, p. 109)
 
 > 🎯 **Leçon :** une foi nouée solidement dans le cœur donne une force que rien ne brise.
 
@@ -302,4 +302,7 @@ Ibn al-Qayyim ajoute : *« Allah sait que je n'ai jamais vu personne vivre plus 
 | **📜 HADITH DE JIBRĪL** | Islam, Īmān, Iḥsān, l'Heure et ses signes | Muslim 8 |
 | **💡 LA FOI** | Parole, acte et cœur | Muslim 35 |
 | | Augmente et diminue | Al-Anfal 2 |
-| | Savoir ne suffit pas | An-Naml 14, Al-Bukhari 3884 |`
+| | Savoir ne suffit pas | An-Naml 14, Al-Bukhari 3884 |
+
+> 💡 **D'où viennent ces paroles ?** La parole d'Ibn Taymiyya et celle d'Ibn al-Qayyim ont été lues dans *al-Wābil aṣ-Ṣayyib* d'Ibn al-Qayyim (éd. Dār 'Aṭā'āt al-'Ilm, Riyad, p. 109). Pour aller plus loin, étudie ces sources auprès d'un maître : rapproche-toi des savants et des enseignants de confiance de ta ville, et pose-leur tes questions. ﴿ Demandez donc aux gens du rappel si vous ne savez pas ﴾ [An-Nahl : 43]
+`

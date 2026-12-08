@@ -23,8 +23,8 @@ const content = `
 | Term | Definition |
 |------|------------|
 | **Nullifiers of Islam** | Beliefs, words or acts that take their author out of Islam |
-| **Kufr Akbar (major)** | Ibn al-Qayyim: it entails eternity in Hell (Madarij as-Salikin) |
-| **Kufr Asghar (minor)** | Ibn al-Qayyim: it exposes to the threat, without eternity in Hell (Madarij as-Salikin) |
+| **Kufr Akbar (major)** | Ibn al-Qayyim: it entails eternity in Hell (Madarij as-Salikin, vol. 1 p. 517) |
+| **Kufr Asghar (minor)** | Ibn al-Qayyim: it exposes to the threat, without eternity in Hell (Madarij as-Salikin, vol. 1 p. 517) |
 
 ---
 
@@ -40,7 +40,7 @@ const content = `
 
 ### Major disbelief (which takes one out of Islam)
 
-Ibn al-Qayyim counts five kinds (Madarij as-Salikin):
+Ibn al-Qayyim counts five kinds (Madarij as-Salikin, vol. 1 p. 520):
 
 | Type | Definition |
 |------|------------|
@@ -63,7 +63,7 @@ Ibn al-Qayyim counts five kinds (Madarij as-Salikin):
 
 ## 🔟 The Ten Nullifiers
 
-### According to the epistle Nawaqid al-Islam of Muhammad ibn 'Abd al-Wahhab
+### According to the epistle Nawaqid al-Islam of Muhammad ibn 'Abd al-Wahhab (p. 385-387)
 
 | # | Nullifier | Verse |
 |---|-----------|-------|
@@ -78,7 +78,7 @@ Ibn al-Qayyim counts five kinds (Madarij as-Salikin):
 | 9 | **Believing that some people may leave the Law of Muhammad ﷺ**, as al-Khadir could leave the Law of Musa | — |
 | 10 | **Turning away from the religion of Allah**, neither learning it nor practising it | As-Sajda: 22 |
 
-The epistle concludes: there is no difference, in all these nullifiers, between the one who jests, the one who is serious and the one who is afraid, except the one who is coerced.
+The epistle concludes (p. 387): there is no difference, in all these nullifiers, between the one who jests, the one who is serious and the one who is afraid, except the one who is coerced.
 
 ---
 
@@ -153,8 +153,10 @@ The epistle concludes: there is no difference, in all these nullifiers, between 
 | The Qur'an | — |
 | Sahih al-Bukhari, Sahih Muslim | — |
 | Jami' at-Tirmidhi, Sunan Abi Dawud | — |
-| Nawaqid al-Islam | Muhammad ibn 'Abd al-Wahhab |
-| Madarij as-Salikin | Ibn al-Qayyim |
+| Nawaqid al-Islam, in *Majmu'at Rasa'il fi at-Tawhid wal-Iman* (Mu'allafat ash-Shaykh, vol. 1, Imam Muhammad ibn Sa'ud University ed.) — p. 385-387 | Muhammad ibn 'Abd al-Wahhab |
+| Madarij as-Salikin ('Ata'at al-'Ilm ed.) — vol. 1 p. 517 and 520 | Ibn al-Qayyim |
+
+> 💡 **Where do these words come from?** The scholars' words in this lesson were read in the books above, at the volumes and pages given. To go further, study these sources with a teacher: draw close to the scholars and trusted teachers of your town, and put your questions to them. ﴿ So ask the people of the message if you do not know ﴾ [An-Nahl : 43]
 
 ---
 

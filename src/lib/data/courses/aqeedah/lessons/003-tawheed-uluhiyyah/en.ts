@@ -32,7 +32,7 @@ It is the purpose of creation:
 
 ### 📌 What is worship?
 
-Ibn Taymiyyah defines it thus: *"Worship is a comprehensive term for everything Allah loves and is pleased with, of sayings and deeds, inward and outward."* He then lists the prayer, the zakāh, fasting, pilgrimage, truthful speech, kindness to parents, supplication and remembrance, then love of Allah and His Messenger, fear of Allah, reliance on Him, hope in His mercy and fear of His punishment (Ibn Taymiyyah, *al-'Ubūdiyyah*).
+Ibn Taymiyyah defines it thus: *"Worship is a comprehensive term for everything Allah loves and is pleased with, of sayings and deeds, inward and outward."* He then lists the prayer, the zakāh, fasting, pilgrimage, truthful speech, kindness to parents, supplication and remembrance, then love of Allah and His Messenger, fear of Allah, reliance on Him, hope in His mercy and fear of His punishment (Ibn Taymiyyah, *al-'Ubūdiyyah*, p. 44).
 
 ---
 
@@ -253,8 +253,11 @@ The supplication of Joseph at the end of his life:
 | 🎯 Point | 📋 What to remember | 📝 Proof |
 |:---|:---|:---|
 | **🕌 ULŪHIYYAH** | All worship for Allah alone | Al-Fatihah 5, Adh-Dhariyat 56 |
-| **📌 WORSHIP** | Everything Allah loves and is pleased with | Ibn Taymiyyah, al-'Ubūdiyyah |
+| **📌 WORSHIP** | Everything Allah loves and is pleased with | Ibn Taymiyyah, al-'Ubūdiyyah p. 44 |
 | **🤲 ITS FORMS** | Supplication, fear, hope, reliance, sacrifice, refuge, prostration | Abu Dawud 1479, Muslim 1978, Muslim 2708 |
 | **✅ ACCEPTANCE** | Sincerity and following the Prophet ﷺ | Muslim 2985, Al-Bukhari 2697 |
 | **⚠️ SHIRK** | The gravest of sins | Al-Bukhari 4477, Al-Ma'idah 72 |
-| **🛡️ THE DOUBTS** | Intercessors, saints, vows, trees, takfir | Az-Zumar 3, Fatir 14, At-Tirmidhi 2180, Al-Bukhari 6104 |`
+| **🛡️ THE DOUBTS** | Intercessors, saints, vows, trees, takfir | Az-Zumar 3, Fatir 14, At-Tirmidhi 2180, Al-Bukhari 6104 |
+
+> 💡 **Where do these words come from?** Ibn Taymiyyah's definition was read in his epistle *al-'Ubūdiyyah* (al-Maktab al-Islāmī ed., Beirut, p. 44). To go further, study these sources with a teacher: draw close to the scholars and trusted teachers of your town, and put your questions to them. ﴿ So ask the people of the message if you do not know ﴾ [An-Nahl : 43]
+`

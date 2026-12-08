@@ -40,7 +40,7 @@ Et le hadith qu'apporta 'Abd ar-Raḥmān ibn 'Awf :
 
 ## 🏛️ Les Quatre Degrés du Destin
 
-Ibn al-Qayyim a consacré un chapitre de son livre *Shifā' al-'Alīl* aux degrés du destin, « auxquels quiconque n'y croit pas ne croit pas au destin » : la science d'Allah, Son écriture, Sa volonté et Sa création (Ibn al-Qayyim, *Shifā' al-'Alīl*, chapitre 10).
+Ibn al-Qayyim a consacré un chapitre de son livre *Shifā' al-'Alīl* aux degrés du destin, « auxquels quiconque n'y croit pas ne croit pas au destin » : la science d'Allah, Son écriture, Sa volonté et Sa création (Ibn al-Qayyim, *Shifā' al-'Alīl*, chapitre 10, t. 1 p. 100).
 
 ### 1️⃣ La science (العلم)
 
@@ -162,7 +162,10 @@ Au moment de l'épreuve, dis ce que le Prophète ﷺ a enseigné :
 | 🎯 Point | 📋 Ce qu'il faut retenir | 📝 Preuve |
 |:---|:---|:---|
 | **🐪 'UMAR À SARGH** | On fuit le destin vers le destin : les moyens en font partie | Al-Bukhari 5729 |
-| **🏛️ LES QUATRE DEGRÉS** | Science, écriture, volonté, création | Shifā' al-'Alīl ; Al-An'am 59, Muslim 2653, At-Takwir 29, As-Saffat 96 |
+| **🏛️ LES QUATRE DEGRÉS** | Science, écriture, volonté, création | Shifā' al-'Alīl t. 1 p. 100 ; Al-An'am 59, Muslim 2653, At-Takwir 29, As-Saffat 96 |
 | **⚖️ LE CHOIX** | Un vrai choix, dans la volonté d'Allah | Al-Kahf 29, At-Takwir 28-29 |
 | **🪦 « ŒUVREZ ! »** | Chacun est facilité vers ce pour quoi il a été créé | Al-Bukhari 4949 |
-| **🗣️ L'ÉPREUVE** | Ne pas dire « si », dire « qadar Allāh » | Muslim 2664, Al-Hadid 22-23 |`
+| **🗣️ L'ÉPREUVE** | Ne pas dire « si », dire « qadar Allāh » | Muslim 2664, Al-Hadid 22-23 |
+
+> 💡 **D'où viennent ces paroles ?** Le chapitre d'Ibn al-Qayyim a été lu dans *Shifā' al-'Alīl* (éd. Dār 'Aṭā'āt al-'Ilm, Riyad, t. 1 p. 100). Pour aller plus loin, étudie ces sources auprès d'un maître : rapproche-toi des savants et des enseignants de confiance de ta ville, et pose-leur tes questions. ﴿ Demandez donc aux gens du rappel si vous ne savez pas ﴾ [An-Nahl : 43]
+`

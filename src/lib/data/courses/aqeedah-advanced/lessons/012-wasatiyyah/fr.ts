@@ -22,13 +22,13 @@ const content = `
 | Terme | Définition |
 |-------|------------|
 | **La modération (Wasatiyyah)** | L'équilibre entre l'excès et le laxisme |
-| **Méthode d'Ahl as-Sunnah** | Ibn Taymiyya : Ahl as-Sunna sont le milieu parmi les groupes de la communauté, comme la communauté est le milieu parmi les nations (Al-'Aqîda al-Wâsitiyya) |
+| **Méthode d'Ahl as-Sunnah** | Ibn Taymiyya : Ahl as-Sunna sont le milieu parmi les groupes de la communauté, comme la communauté est le milieu parmi les nations (Al-'Aqîda al-Wâsitiyya, p. 82) |
 
 ---
 
 ## ⚡ Ahl as-Sunnah : Milieu entre les Groupes
 
-D'après Ibn Taymiyya (Al-'Aqîda al-Wâsitiyya) :
+D'après Ibn Taymiyya (Al-'Aqîda al-Wâsitiyya, p. 82) :
 
 ### Dans la foi
 
@@ -54,7 +54,7 @@ D'après Ibn Taymiyya (Al-'Aqîda al-Wâsitiyya) :
 
 | D'un côté | Ahl as-Sunnah | De l'autre |
 |-----------|---------------|------------|
-| **Râfidah** | « N'insultez pas mes Compagnons » (Al-Bukhari 3673) ; Ibn Taymiyya : le meilleur après le Prophète ﷺ est Abû Bakr, puis 'Umar, puis 'Uthmân, puis 'Alî | **Khawârij** |
+| **Râfidah** | « N'insultez pas mes Compagnons » (Al-Bukhari 3673) ; Ibn Taymiyya : le meilleur après le Prophète ﷺ est Abû Bakr, puis 'Umar, puis 'Uthmân, puis 'Alî (Al-'Aqîda al-Wâsitiyya, p. 117) | **Khawârij** |
 
 ---
 
@@ -235,7 +235,7 @@ Le Prophète ﷺ dit : **« Laissez-le, et versez sur son urine un seau d'eau : 
 
 **Réponse** :
 - Allah dit : ﴿ وَمَن يَبْتَغِ غَيْرَ الْإِسْلَامِ دِينًا فَلَن يُقْبَلَ مِنْهُ ﴾ (Âl 'Imrân : 85)
-- Ne pas tenir les polythéistes pour mécréants ou approuver leur doctrine est le troisième annulateur de l'épître Nawâqid al-Islâm (leçon 1)
+- Ne pas tenir les polythéistes pour mécréants ou approuver leur doctrine est le troisième annulateur de l'épître Nawâqid al-Islâm (p. 385 ; leçon 1)
 
 ---
 
@@ -260,7 +260,10 @@ La balance : ﴿ فَرُدُّوهُ إِلَى اللَّهِ وَالرَّس
 | Le Coran | — |
 | Sahîh al-Bukhârî, Sahîh Muslim | — |
 | Sunan an-Nasâ'î | — |
-| Al-'Aqîda al-Wâsitiyya | Ibn Taymiyyah |
+| Al-'Aqîda al-Wâsitiyya (éd. Adwâ' as-Salaf) — p. 82 et 117 | Ibn Taymiyyah |
+| Nawâqid al-Islâm, dans *Majmû'at Rasâ'il fî at-Tawhîd wal-Îmân* (Mu'allafât ash-Shaykh, t. 1, éd. Université Imâm Muhammad ibn Sa'ûd) — p. 385 | Muhammad ibn 'Abd al-Wahhâb |
+
+> 💡 **D'où viennent ces paroles ?** Les paroles de savants de cette leçon ont été lues dans les ouvrages ci-dessus, aux tomes et pages indiqués. Pour aller plus loin, étudie ces sources auprès d'un maître : rapproche-toi des savants et des enseignants de confiance de ta ville, et pose-leur tes questions. ﴿ Demandez donc aux gens du rappel si vous ne savez pas ﴾ [An-Nahl : 43]
 
 ---
 

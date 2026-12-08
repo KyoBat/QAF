@@ -22,13 +22,13 @@ const content = `
 | Term | Definition |
 |------|------------|
 | **Moderation (Wasatiyya)** | Balance between excess and laxity |
-| **The method of Ahl as-Sunnah** | Ibn Taymiyya: Ahl as-Sunna are the middle among the groups of the community, as the community is the middle among the nations (Al-'Aqida al-Wasitiyya) |
+| **The method of Ahl as-Sunnah** | Ibn Taymiyya: Ahl as-Sunna are the middle among the groups of the community, as the community is the middle among the nations (Al-'Aqida al-Wasitiyya, p. 82) |
 
 ---
 
 ## ⚡ Ahl as-Sunnah: The Middle Between the Groups
 
-According to Ibn Taymiyya (Al-'Aqida al-Wasitiyya):
+According to Ibn Taymiyya (Al-'Aqida al-Wasitiyya, p. 82):
 
 ### In faith
 
@@ -54,7 +54,7 @@ According to Ibn Taymiyya (Al-'Aqida al-Wasitiyya):
 
 | On one side | Ahl as-Sunnah | On the other |
 |-------------|---------------|--------------|
-| **Rafida** | "Do not insult my Companions" (Al-Bukhari 3673); Ibn Taymiyya: the best after the Prophet ﷺ is Abu Bakr, then 'Umar, then 'Uthman, then 'Ali | **Khawarij** |
+| **Rafida** | "Do not insult my Companions" (Al-Bukhari 3673); Ibn Taymiyya: the best after the Prophet ﷺ is Abu Bakr, then 'Umar, then 'Uthman, then 'Ali (Al-'Aqida al-Wasitiyya, p. 117) | **Khawarij** |
 
 ---
 
@@ -235,7 +235,7 @@ The Prophet ﷺ said: **"Leave him, and pour a bucket of water over his urine: y
 
 **Answer**:
 - Allah says: ﴿ وَمَن يَبْتَغِ غَيْرَ الْإِسْلَامِ دِينًا فَلَن يُقْبَلَ مِنْهُ ﴾ (Al 'Imran: 85)
-- Not considering the polytheists disbelievers or approving their doctrine is the third nullifier of the epistle Nawaqid al-Islam (lesson 1)
+- Not considering the polytheists disbelievers or approving their doctrine is the third nullifier of the epistle Nawaqid al-Islam (p. 385; lesson 1)
 
 ---
 
@@ -260,7 +260,10 @@ The scale: ﴿ فَرُدُّوهُ إِلَى اللَّهِ وَالرَّسُ
 | The Qur'an | — |
 | Sahih al-Bukhari, Sahih Muslim | — |
 | Sunan an-Nasa'i | — |
-| Al-'Aqida al-Wasitiyya | Ibn Taymiyya |
+| Al-'Aqida al-Wasitiyya (Adwa' as-Salaf ed.) — p. 82 and 117 | Ibn Taymiyya |
+| Nawaqid al-Islam, in *Majmu'at Rasa'il fi at-Tawhid wal-Iman* (Mu'allafat ash-Shaykh, vol. 1, Imam Muhammad ibn Sa'ud University ed.) — p. 385 | Muhammad ibn 'Abd al-Wahhab |
+
+> 💡 **Where do these words come from?** The scholars' words in this lesson were read in the books above, at the volumes and pages given. To go further, study these sources with a teacher: draw close to the scholars and trusted teachers of your town, and put your questions to them. ﴿ So ask the people of the message if you do not know ﴾ [An-Nahl : 43]
 
 ---
 

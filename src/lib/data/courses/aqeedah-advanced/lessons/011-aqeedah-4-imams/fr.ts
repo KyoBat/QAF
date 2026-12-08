@@ -17,7 +17,7 @@ const content = `
 
 ### Dans les fondements de la croyance
 
-At-Tahâwî a rédigé sa profession de foi « selon la doctrine des juristes Abû Hanîfa, Abû Yûsuf et Muhammad ibn al-Hasan » (Al-'Aqîda at-Tahâwiyya) :
+At-Tahâwî a rédigé sa profession de foi « selon la doctrine des juristes Abû Hanîfa, Abû Yûsuf et Muhammad ibn al-Hasan » (Al-'Aqîda at-Tahâwiyya, p. 31 ; le Coran p. 40, la vision p. 43, la foi p. 62) :
 
 | Question | Ce qu'elle dit |
 |----------|----------------|
@@ -48,7 +48,7 @@ At-Tahâwî a rédigé sa profession de foi « selon la doctrine des juristes Ab
 
 ### Dans les fondements de la croyance
 
-| Question | Sa parole (Usûl as-Sunna) |
+| Question | Sa parole (Usûl as-Sunna, p. 22, 34 et 35) |
 |----------|---------------------------|
 | **Le Coran** | « Le Coran est la parole d'Allah, et il n'est pas créé » |
 | **La foi** | « La foi est parole et action, elle augmente et diminue » |
@@ -56,7 +56,7 @@ At-Tahâwî a rédigé sa profession de foi « selon la doctrine des juristes Ab
 
 ### L'Épreuve (Al-Mihnah)
 
-- Il fut emprisonné et frappé pour avoir refusé de dire que le Coran est créé (Adh-Dhahabî, Siyar A'lâm an-Nubalâ')
+- Il fut emprisonné et frappé pour avoir refusé de dire que le Coran est créé (Adh-Dhahabî, Siyar A'lâm an-Nubalâ', t. 11 p. 251-252)
 
 ---
 
@@ -143,9 +143,11 @@ At-Tahâwî a rédigé sa profession de foi « selon la doctrine des juristes Ab
 |---------|--------|
 | Le Coran | — |
 | Sahîh al-Bukhârî, Sahîh Muslim | — |
-| Al-'Aqîda at-Tahâwiyya | At-Tahâwî |
-| Usûl as-Sunna | Ahmad ibn Hanbal |
-| Siyar A'lâm an-Nubalâ' | Adh-Dhahabî |
+| Al-'Aqîda at-Tahâwiyya (avec les notes d'al-Albânî, éd. al-Maktab al-Islâmî) — p. 31, 40, 43 et 62 | At-Tahâwî |
+| Usûl as-Sunna (éd. Dâr al-Manâr) — p. 22, 34 et 35 | Ahmad ibn Hanbal |
+| Siyar A'lâm an-Nubalâ' (éd. ar-Risâla) — t. 11 p. 251-252 | Adh-Dhahabî |
+
+> 💡 **D'où viennent ces paroles ?** Les paroles de savants de cette leçon ont été lues dans les ouvrages ci-dessus, aux tomes et pages indiqués. Pour aller plus loin, étudie ces sources auprès d'un maître : rapproche-toi des savants et des enseignants de confiance de ta ville, et pose-leur tes questions. ﴿ Demandez donc aux gens du rappel si vous ne savez pas ﴾ [An-Nahl : 43]
 
 ---
 

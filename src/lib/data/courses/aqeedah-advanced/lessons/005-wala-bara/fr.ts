@@ -47,7 +47,7 @@ const content = `
 
 | Forme | Preuve |
 |-------|--------|
-| **Soutenir les polythéistes et les aider contre les musulmans** | ﴿ وَمَن يَتَوَلَّهُم مِّنكُمْ فَإِنَّهُ مِنْهُمْ ﴾ (Al-Mâ'idah : 51) ; huitième annulateur de l'épître Nawâqid al-Islâm (leçon 1) |
+| **Soutenir les polythéistes et les aider contre les musulmans** | ﴿ وَمَن يَتَوَلَّهُم مِّنكُمْ فَإِنَّهُ مِنْهُمْ ﴾ (Al-Mâ'idah : 51) ; huitième annulateur de l'épître Nawâqid al-Islâm (p. 386 ; leçon 1) |
 | **Imiter les autres** | « Quiconque imite un peuple fait partie d'eux » (Abu Dawud 4031) |
 
 ---
@@ -180,7 +180,7 @@ Au temps du pacte avec Quraysh, la mère d'**Asmâ' bint Abî Bakr**, encore pol
 **Question** : Quelle est sa position ?
 
 **Réponse** :
-- **Aider les polythéistes contre les musulmans** : huitième annulateur de l'épître Nawâqid al-Islâm ; ﴿ وَمَن يَتَوَلَّهُم مِّنكُمْ فَإِنَّهُ مِنْهُمْ ﴾ (Al-Mâ'idah : 51)
+- **Aider les polythéistes contre les musulmans** : huitième annulateur de l'épître Nawâqid al-Islâm (p. 386) ; ﴿ وَمَن يَتَوَلَّهُم مِّنكُمْ فَإِنَّهُ مِنْهُمْ ﴾ (Al-Mâ'idah : 51)
 - **L'obéissance** : « Écouter et obéir est un devoir, tant qu'on n'ordonne pas un péché ; si l'on ordonne un péché, pas d'écoute ni d'obéissance » (Al-Bukhari 7144)
 
 ---
@@ -207,7 +207,9 @@ Rappelle-toi : ﴿ وَإِنَّكَ لَعَلَىٰ خُلُقٍ عَظِيم
 | Le Coran | — |
 | Sahîh al-Bukhârî, Sahîh Muslim | — |
 | Sunan Abî Dâwûd, Sunan an-Nasâ'î | — |
-| Nawâqid al-Islâm | Muhammad ibn 'Abd al-Wahhâb |
+| Nawâqid al-Islâm, dans *Majmû'at Rasâ'il fî at-Tawhîd wal-Îmân* (Mu'allafât ash-Shaykh, t. 1, éd. Université Imâm Muhammad ibn Sa'ûd) — p. 386 | Muhammad ibn 'Abd al-Wahhâb |
+
+> 💡 **D'où viennent ces paroles ?** Les paroles de savants de cette leçon ont été lues dans les ouvrages ci-dessus, aux tomes et pages indiqués. Pour aller plus loin, étudie ces sources auprès d'un maître : rapproche-toi des savants et des enseignants de confiance de ta ville, et pose-leur tes questions. ﴿ Demandez donc aux gens du rappel si vous ne savez pas ﴾ [An-Nahl : 43]
 
 ---
 

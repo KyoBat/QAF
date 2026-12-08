@@ -40,7 +40,7 @@ And the hadith that 'Abd ar-Raḥmān ibn 'Awf brought:
 
 ## 🏛️ The Four Levels of the Decree
 
-Ibn al-Qayyim devoted a chapter of his book *Shifā' al-'Alīl* to the levels of the decree, "in which whoever does not believe does not believe in the decree": Allah's knowledge, His writing, His will and His creation (Ibn al-Qayyim, *Shifā' al-'Alīl*, chapter 10).
+Ibn al-Qayyim devoted a chapter of his book *Shifā' al-'Alīl* to the levels of the decree, "in which whoever does not believe does not believe in the decree": Allah's knowledge, His writing, His will and His creation (Ibn al-Qayyim, *Shifā' al-'Alīl*, chapter 10, vol. 1 p. 100).
 
 ### 1️⃣ Knowledge (العلم)
 
@@ -162,7 +162,10 @@ In the moment of hardship, say what the Prophet ﷺ taught:
 | 🎯 Point | 📋 Key takeaway | 📝 Proof |
 |:---|:---|:---|
 | **🐪 'UMAR AT SARGH** | We flee from the decree to the decree: the means are part of it | Al-Bukhari 5729 |
-| **🏛️ THE FOUR LEVELS** | Knowledge, writing, will, creation | Shifā' al-'Alīl; Al-An'am 59, Muslim 2653, At-Takwir 29, As-Saffat 96 |
+| **🏛️ THE FOUR LEVELS** | Knowledge, writing, will, creation | Shifā' al-'Alīl vol. 1 p. 100; Al-An'am 59, Muslim 2653, At-Takwir 29, As-Saffat 96 |
 | **⚖️ THE CHOICE** | A real choice, within the will of Allah | Al-Kahf 29, At-Takwir 28-29 |
 | **🪦 "STRIVE!"** | Each one is eased towards what he was created for | Al-Bukhari 4949 |
-| **🗣️ HARDSHIP** | Do not say "if", say "qadar Allāh" | Muslim 2664, Al-Hadid 22-23 |`
+| **🗣️ HARDSHIP** | Do not say "if", say "qadar Allāh" | Muslim 2664, Al-Hadid 22-23 |
+
+> 💡 **Where do these words come from?** Ibn al-Qayyim's chapter was read in *Shifā' al-'Alīl* ('Aṭā'āt al-'Ilm ed., Riyadh, vol. 1 p. 100). To go further, study these sources with a teacher: draw close to the scholars and trusted teachers of your town, and put your questions to them. ﴿ So ask the people of the message if you do not know ﴾ [An-Nahl : 43]
+`

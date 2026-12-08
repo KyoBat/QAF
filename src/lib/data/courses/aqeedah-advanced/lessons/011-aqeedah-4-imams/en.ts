@@ -17,7 +17,7 @@ const content = `
 
 ### On the foundations of creed
 
-At-Tahawi wrote his creed "according to the doctrine of the jurists Abu Hanifa, Abu Yusuf and Muhammad ibn al-Hasan" (Al-'Aqida at-Tahawiyya):
+At-Tahawi wrote his creed "according to the doctrine of the jurists Abu Hanifa, Abu Yusuf and Muhammad ibn al-Hasan" (Al-'Aqida at-Tahawiyya, p. 31; the Qur'an p. 40, the vision p. 43, faith p. 62):
 
 | Matter | What it states |
 |--------|----------------|
@@ -48,7 +48,7 @@ At-Tahawi wrote his creed "according to the doctrine of the jurists Abu Hanifa, 
 
 ### On the foundations of creed
 
-| Matter | His statement (Usul as-Sunna) |
+| Matter | His statement (Usul as-Sunna, p. 22, 34 and 35) |
 |--------|-------------------------------|
 | **The Qur'an** | "The Qur'an is the speech of Allah, and it is not created" |
 | **Faith** | "Faith is word and deed, it increases and decreases" |
@@ -56,7 +56,7 @@ At-Tahawi wrote his creed "according to the doctrine of the jurists Abu Hanifa, 
 
 ### The Trial (Al-Mihna)
 
-- He was imprisoned and beaten for refusing to say that the Qur'an is created (Adh-Dhahabi, Siyar A'lam an-Nubala')
+- He was imprisoned and beaten for refusing to say that the Qur'an is created (Adh-Dhahabi, Siyar A'lam an-Nubala', vol. 11 p. 251-252)
 
 ---
 
@@ -143,9 +143,11 @@ At-Tahawi wrote his creed "according to the doctrine of the jurists Abu Hanifa, 
 |------|--------|
 | The Qur'an | — |
 | Sahih al-Bukhari, Sahih Muslim | — |
-| Al-'Aqida at-Tahawiyya | At-Tahawi |
-| Usul as-Sunna | Ahmad ibn Hanbal |
-| Siyar A'lam an-Nubala' | Adh-Dhahabi |
+| Al-'Aqida at-Tahawiyya (with al-Albani's notes, al-Maktab al-Islami ed.) — p. 31, 40, 43 and 62 | At-Tahawi |
+| Usul as-Sunna (Dar al-Manar ed.) — p. 22, 34 and 35 | Ahmad ibn Hanbal |
+| Siyar A'lam an-Nubala' (ar-Risala ed.) — vol. 11 p. 251-252 | Adh-Dhahabi |
+
+> 💡 **Where do these words come from?** The scholars' words in this lesson were read in the books above, at the volumes and pages given. To go further, study these sources with a teacher: draw close to the scholars and trusted teachers of your town, and put your questions to them. ﴿ So ask the people of the message if you do not know ﴾ [An-Nahl : 43]
 
 ---
 

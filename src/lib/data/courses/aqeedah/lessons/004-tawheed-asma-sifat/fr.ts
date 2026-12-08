@@ -11,7 +11,7 @@ export const content = `# 📜 Tawheed Al-Asma wa Sifat — Ses Noms et Ses Attr
 
 ## 🔍 Qu'est-ce que le Tawḥīd des Noms et Attributs ?
 
-C'est croire en Allah tel qu'Il S'est décrit Lui-même et tel que Son Messager ﷺ L'a décrit. Ibn Taymiyya l'a formulé ainsi : *« Fait partie de la foi en Allah : croire en ce par quoi Il S'est décrit dans Son Livre et en ce par quoi Son Messager Muhammad ﷺ L'a décrit, sans déformation ni négation, et sans en chercher le comment ni Le comparer »* (Ibn Taymiyya, *al-'Aqīda al-Wāsiṭiyya*).
+C'est croire en Allah tel qu'Il S'est décrit Lui-même et tel que Son Messager ﷺ L'a décrit. Ibn Taymiyya l'a formulé ainsi : *« Fait partie de la foi en Allah : croire en ce par quoi Il S'est décrit dans Son Livre et en ce par quoi Son Messager Muhammad ﷺ L'a décrit, sans déformation ni négation, et sans en chercher le comment ni Le comparer »* (Ibn Taymiyya, *al-'Aqīda al-Wāsiṭiyya*, p. 57).
 
 | Ce qu'on évite | Sens |
 |:--|:--|
@@ -182,8 +182,11 @@ Une nuit, 'Ā'isha chercha le Prophète ﷺ dans l'obscurité ; sa main tomba su
 
 | 🎯 Point | 📋 Ce qu'il faut retenir | 📝 Preuve |
 |:---|:---|:---|
-| **🔍 LA RÈGLE** | Affirmer sans comparer, nier la ressemblance | Ash-Shura 11, al-Wāsiṭiyya |
+| **🔍 LA RÈGLE** | Affirmer sans comparer, nier la ressemblance | Ash-Shura 11, al-Wāsiṭiyya p. 57 |
 | **✨ LES NOMS** | 99 noms, tous beaux, invoquer par eux | Al-Bukhari 2736, Al-A'raf 180 |
 | **💎 LES ATTRIBUTS** | Ouïe, vue, parole, mains, Visage, élévation, descente | Al-Mujadilah 1, An-Nisa' 164, Sad 75, Ta-Ha 5, Al-Bukhari 1145 |
 | **📜 LE RABBIN** | Allah n'a pas été estimé à Sa juste valeur | Al-Bukhari 4811, Az-Zumar 67 |
-| **🛡️ LES DOUTES** | Ni comparaison, ni négation, ni « comment » | Al-Ikhlas 4, Abu Dawud 4728 |`
+| **🛡️ LES DOUTES** | Ni comparaison, ni négation, ni « comment » | Al-Ikhlas 4, Abu Dawud 4728 |
+
+> 💡 **D'où viennent ces paroles ?** La parole d'Ibn Taymiyya a été lue dans *al-'Aqīda al-Wāsiṭiyya* (éd. Aḍwā' as-Salaf, Riyad, p. 57). Pour aller plus loin, étudie ces sources auprès d'un maître : rapproche-toi des savants et des enseignants de confiance de ta ville, et pose-leur tes questions. ﴿ Demandez donc aux gens du rappel si vous ne savez pas ﴾ [An-Nahl : 43]
+`

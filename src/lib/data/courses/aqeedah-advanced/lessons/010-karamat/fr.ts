@@ -21,7 +21,7 @@ const content = `
 ### Sens terminologique
 | Terme | Définition |
 |-------|------------|
-| **La Karâmah** | Ibn Taymiyya : ce qu'Allah fait advenir d'extraordinaire par la main de Ses alliés (Al-'Aqîda al-Wâsitiyya) |
+| **La Karâmah** | Ibn Taymiyya : ce qu'Allah fait advenir d'extraordinaire par la main de Ses alliés (Al-'Aqîda al-Wâsitiyya, p. 123) |
 | **Le Walî (allié d'Allah)** | ﴿ الَّذِينَ آمَنُوا وَكَانُوا يَتَّقُونَ ﴾ (Yûnus : 63) |
 
 ---
@@ -30,7 +30,7 @@ const content = `
 
 ### L'affirmation
 
-Ibn Taymiyya compte parmi les fondements d'Ahl as-Sunnah le fait de croire aux karâmât des alliés d'Allah (Al-'Aqîda al-Wâsitiyya).
+Ibn Taymiyya compte parmi les fondements d'Ahl as-Sunnah le fait de croire aux karâmât des alliés d'Allah (Al-'Aqîda al-Wâsitiyya, p. 123).
 
 | Preuve | Signification |
 |--------|---------------|
@@ -203,7 +203,9 @@ Ibn Taymiyya compte parmi les fondements d'Ahl as-Sunnah le fait de croire aux k
 | Le Coran | — |
 | Sahîh al-Bukhârî, Sahîh Muslim | — |
 | Sunan Abî Dâwûd, Jâmi' at-Tirmidhî | — |
-| Al-'Aqîda al-Wâsitiyya | Ibn Taymiyyah |
+| Al-'Aqîda al-Wâsitiyya (éd. Adwâ' as-Salaf) — p. 123 | Ibn Taymiyyah |
+
+> 💡 **D'où viennent ces paroles ?** Les paroles de savants de cette leçon ont été lues dans les ouvrages ci-dessus, aux tomes et pages indiqués. Pour aller plus loin, étudie ces sources auprès d'un maître : rapproche-toi des savants et des enseignants de confiance de ta ville, et pose-leur tes questions. ﴿ Demandez donc aux gens du rappel si vous ne savez pas ﴾ [An-Nahl : 43]
 
 ---
 

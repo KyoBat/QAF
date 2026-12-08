@@ -23,8 +23,8 @@ const content = `
 | Terme | Définition |
 |-------|------------|
 | **Annulateurs de l'Islam** | Croyances, paroles ou actes qui font sortir leur auteur de l'Islam |
-| **Kufr Akbar (majeur)** | Ibn al-Qayyim : il entraîne l'éternité en Enfer (Madârij as-Sâlikîn) |
-| **Kufr Asghar (mineur)** | Ibn al-Qayyim : il expose à la menace, sans l'éternité en Enfer (Madârij as-Sâlikîn) |
+| **Kufr Akbar (majeur)** | Ibn al-Qayyim : il entraîne l'éternité en Enfer (Madârij as-Sâlikîn, t. 1 p. 517) |
+| **Kufr Asghar (mineur)** | Ibn al-Qayyim : il expose à la menace, sans l'éternité en Enfer (Madârij as-Sâlikîn, t. 1 p. 517) |
 
 ---
 
@@ -40,7 +40,7 @@ const content = `
 
 ### La mécréance majeure (qui fait sortir de l'Islam)
 
-Ibn al-Qayyim en compte cinq sortes (Madârij as-Sâlikîn) :
+Ibn al-Qayyim en compte cinq sortes (Madârij as-Sâlikîn, t. 1 p. 520) :
 
 | Type | Définition |
 |------|------------|
@@ -63,7 +63,7 @@ Ibn al-Qayyim en compte cinq sortes (Madârij as-Sâlikîn) :
 
 ## 🔟 Les Dix Annulateurs
 
-### D'après l'épître Nawâqid al-Islâm de Muhammad ibn 'Abd al-Wahhâb
+### D'après l'épître Nawâqid al-Islâm de Muhammad ibn 'Abd al-Wahhâb (p. 385-387)
 
 | # | Annulateur | Verset |
 |---|------------|--------|
@@ -78,7 +78,7 @@ Ibn al-Qayyim en compte cinq sortes (Madârij as-Sâlikîn) :
 | 9 | **Croire que certains peuvent sortir de la Loi de Muhammad ﷺ**, comme al-Khadir a pu sortir de la Loi de Moussa | — |
 | 10 | **Se détourner de la religion d'Allah**, sans l'apprendre ni la pratiquer | As-Sajdah : 22 |
 
-L'épître conclut : il n'y a pas de différence, pour tous ces annulateurs, entre celui qui plaisante, celui qui est sérieux et celui qui a peur, sauf celui qui est contraint.
+L'épître conclut (p. 387) : il n'y a pas de différence, pour tous ces annulateurs, entre celui qui plaisante, celui qui est sérieux et celui qui a peur, sauf celui qui est contraint.
 
 ---
 
@@ -153,8 +153,10 @@ L'épître conclut : il n'y a pas de différence, pour tous ces annulateurs, ent
 | Le Coran | — |
 | Sahîh al-Bukhârî, Sahîh Muslim | — |
 | Jâmi' at-Tirmidhî, Sunan Abî Dâwûd | — |
-| Nawâqid al-Islâm | Muhammad ibn 'Abd al-Wahhâb |
-| Madârij as-Sâlikîn | Ibn al-Qayyim |
+| Nawâqid al-Islâm, dans *Majmû'at Rasâ'il fî at-Tawhîd wal-Îmân* (Mu'allafât ash-Shaykh, t. 1, éd. Université Imâm Muhammad ibn Sa'ûd) — p. 385-387 | Muhammad ibn 'Abd al-Wahhâb |
+| Madârij as-Sâlikîn (éd. Dâr 'Atâ'ât al-'Ilm) — t. 1 p. 517 et 520 | Ibn al-Qayyim |
+
+> 💡 **D'où viennent ces paroles ?** Les paroles de savants de cette leçon ont été lues dans les ouvrages ci-dessus, aux tomes et pages indiqués. Pour aller plus loin, étudie ces sources auprès d'un maître : rapproche-toi des savants et des enseignants de confiance de ta ville, et pose-leur tes questions. ﴿ Demandez donc aux gens du rappel si vous ne savez pas ﴾ [An-Nahl : 43]
 
 ---
 
