@@ -1,561 +1,130 @@
 /**
- * Seerah - Lesson 005: The Marriage to Khadija
- * English Content
+ * Lesson 005 — The Marriage with Khadijah
+ * Module 1: Before the Revelation
+ * English version: authentic opening scene, numbered reports from the authentic collections
  */
 
-export const content = `# 💍 The Marriage to Khadîja — Tranquility, Love, and Mercy
+export const content = `# 💍 The Marriage with Khadīja: "I Was Granted Her Love"
 
-> **"And of His signs is that He created for you from yourselves mates that you may find tranquility in them, and He placed between you affection and mercy"**
+> Years after Khadīja's death, the Prophet ﷺ slaughters a sheep and asks that pieces be taken to her old friends. 'Ā'isha, who never knew her, does not hide her jealousy. One day, she says her name to annoy him. He answers her with a sentence she will never forget. (Muslim 2435)
+
+> **« مَا غِرْتُ عَلَى نِسَاءِ النَّبِيِّ ﷺ إِلاَّ عَلَى خَدِيجَةَ وَإِنِّي لَمْ أُدْرِكْهَا . قَالَتْ وَكَانَ رَسُولُ اللَّهِ ﷺ إِذَا ذَبَحَ الشَّاةَ فَيَقُولُ أَرْسِلُوا بِهَا إِلَى أَصْدِقَاءِ خَدِيجَةَ . قَالَتْ فَأَغْضَبْتُهُ يَوْمًا فَقُلْتُ خَدِيجَةَ فَقَالَ رَسُولُ اللَّهِ ﷺ إِنِّي قَدْ رُزِقْتُ حُبَّهَا »**
 >
-> — **[Ar-Rûm: 21]**
+> *"I was not jealous of any of the Prophet's wives ﷺ except Khadīja, though I never knew her. When the Messenger of Allah ﷺ slaughtered a sheep, he would say: 'Send some to Khadīja's friends.' One day I annoyed him by saying: 'Khadīja!' The Messenger of Allah ﷺ said: 'Her love was granted to me as a provision.'"*
+>
+> — **[Muslim (2435)]**
 
----
-
-## 📖 Introduction
-
-### A Marriage Written by Allah
-
-In the year **595 CE**...
-
-A poor orphan of twenty-five years married...
-
-A wealthy noble lady of forty years...
-
-A marriage that was not ordinary... but a **divine preparation** for the great mission to come!
-
-But how did the story begin?
+He presents his love for her not as a choice, but as a gift from Allah. This lesson tells of this marriage as the authentic collections have kept it: not its preparations, which only the books of Sīra describe, but what it was.
 
 ---
 
-## 💼 The Business Partnership — The Beginning of the Story
+## 💍 One Wife, as Long as She Lived
 
-### 🔊 A Reputation That Precedes Its Bearer
+'Ā'isha says it simply:
 
-In Mecca... news spread of a poor young man who was **truthful and trustworthy**...
+> **« لَمْ يَتَزَوَّجِ النَّبِيُّ ﷺ عَلَى خَدِيجَةَ حَتَّى مَاتَتْ »**
+>
+> *"The Prophet ﷺ did not marry any other woman alongside Khadīja until she died."*
+>
+> — **[Muslim (2436)]**
 
-He worked in trade through mudharaba...
-
-He did not cheat, did not betray, did not lie...
-
-**Khadija bint Khuwaylid heard about him** — the foremost businesswoman of Mecca.
-
----
-
-### 💎 Who Was Khadija in the Business World?
-
-| Quality | Detail |
-|---------|--------|
-| **Her Wealth** | Among the richest in Mecca |
-| **Her Trade** | Caravans traveling to Syria and Yemen |
-| **Her Method** | She hired trustworthy men to trade with her money |
-| **Her Reputation** | "At-Tahira" — noble and irreproachable |
+And she adds: *"He married me three years after her"* (al-Bukhārī 3817). As long as Khadīja lived, there was only one household.
 
 ---
 
-### 🐪 The Journey to Syria — The Turning Point
+## 🏠 The First Refuge
 
-#### 📅 The Context
+It was to her that he came back, trembling, on the evening of the first revelation. She covered him, listened to him, reassured him by reminding him of the good he did, then took him to her cousin Waraqa (al-Bukhārī 3). The first to hear the account of the revelation was she.
 
-| Information | Detail |
-|-------------|--------|
-| **Year** | Around 594-595 CE |
-| **Destination** | Syria (Sham) |
-| **Goods** | Khadija's merchandise |
-| **Traveler** | Muhammad ﷺ (25 years old) |
-| **Witness** | Maysara — Khadija's servant |
+Allah did not forget her. One day Gabriel came to announce that she was on her way with a dish, and asked the Prophet ﷺ to convey to her the greeting of her Lord (al-Bukhārī 3820). 'Ā'isha relates that Allah, or Gabriel, commanded him to give her the good news of a house in Paradise:
 
----
+> **« وَأَمَرَهُ رَبُّهُ عَزَّ وَجَلَّ أَوْ جِبْرِيلُ ـ عَلَيْهِ السَّلاَمُ ـ أَنْ يُبَشِّرَهَا بِبَيْتٍ فِي الْجَنَّةِ مِنْ قَصَبٍ »**
+>
+> *"His Lord, Mighty and Majestic, or Gabriel, commanded him to give her the good news of a house in Paradise, made of qaṣab."*
+>
+> — **[Al-Bukhari (3817)]**
 
-#### 📜 How Did the Partnership Begin?
-
-> **The Scene**: In Mecca...
->
-> Khadija heard about the trustworthy young man, Muhammad ibn 'Abdillah...
->
-> She was told: **"You have never hired anyone as honest as him!"**
->
-> She sent him a proposal to travel with her trade to Syria...
->
-> **And offered him double what she paid others!**
->
-> Muhammad ﷺ accepted...
+These *qaṣab*, a note following the same hadith in the collection of at-Tirmidhī specifies, are hollow pearls (at-Tirmidhī 3876).
 
 ---
 
-#### ✨ What Maysara Saw on the Journey
+## 👨‍👩‍👧 Khadīja's Children
 
-Maysara, Khadija's servant, traveled with Muhammad ﷺ...
+When 'Ā'isha wondered that he spoke of her so much, he would answer: *"She was, and she was… and it was from her that I had children"* (al-Bukhārī 3818). Of the Prophet's ﷺ daughters, the authentic collections name several.
 
-**And observed him throughout the journey**...
+Fāṭima, of whom he said:
 
-| What He Saw | Detail |
-|-------------|--------|
-| **Absolute Truthfulness** | He did not lie in a single transaction |
-| **Complete Loyalty** | He returned every dirham to its owner |
-| **Blessing** | Khadija's trade made unprecedented profit! |
-| **Divine Protection** | A cloud shaded him from the heat! |
-| **The Monk's Testimony** | A monk in Syria said amazing things about him! |
-
----
-
-#### 📜 The Monk's Scene
-
-> When Muhammad ﷺ took shade under a tree near a monk's hermitage...
+> **« فَاطِمَةُ بَضْعَةٌ مِنِّي، فَمَنْ أَغْضَبَهَا أَغْضَبَنِي »**
 >
-> The monk came down and asked Maysara:
+> *"Fāṭima is a part of me: whoever angers her angers me."*
 >
-> **"Who is this man who has taken shade under this tree?"**
+> — **[Al-Bukhari (3714)]**
+
+Zaynab, whose little daughter he carried during prayer:
+
+> **« كَانَ يُصَلِّي وَهْوَ حَامِلٌ أُمَامَةَ بِنْتَ زَيْنَبَ بِنْتِ رَسُولِ اللَّهِ ﷺ وَلأَبِي الْعَاصِ بْنِ رَبِيعَةَ بْنِ عَبْدِ شَمْسٍ، فَإِذَا سَجَدَ وَضَعَهَا، وَإِذَا قَامَ حَمَلَهَا »**
 >
-> Maysara said: "A man from Quraysh, from the people of the Sanctuary"
+> *"He used to pray carrying Umāma, the daughter of Zaynab, daughter of the Messenger of Allah ﷺ, and of Abū al-'Āṣ ibn Rabī'a ibn 'Abd Shams. When he prostrated, he would put her down; and when he stood up, he would pick her up again."*
 >
-> The monk said: **"No one has ever taken shade under this tree except a prophet!"**
+> — **[Al-Bukhari (516)]**
+
+And another of his daughters, the wife of 'Uthmān ibn 'Affān, fell ill at the time of Badr: 'Uthmān stayed at her bedside, and the Prophet ﷺ granted him the reward and the share of those who had fought (al-Bukhārī 3130).
 
 ---
 
-#### 📢 Maysara's Report to Khadija
+## 👦 Zayd, Called "Son of Muhammad"
 
-> **Upon returning to Mecca**:
+There was also Zayd ibn Ḥāritha, the Prophet's ﷺ freedman, who was called as if he were his son. 'Abd Allāh ibn 'Umar relates:
+
+> **« أَنَّ زَيْدَ بْنَ حَارِثَةَ، مَوْلَى رَسُولِ اللَّهِ ﷺ مَا كُنَّا نَدْعُوهُ إِلاَّ زَيْدَ ابْنَ مُحَمَّدٍ حَتَّى نَزَلَ الْقُرْآنُ ادْعُوهُمْ لآبَائِهِمْ هُوَ أَقْسَطُ عِنْدَ اللَّهِ »**
 >
-> Maysara sat before his mistress Khadija...
+> *"Zayd ibn Ḥāritha, the freedman of the Messenger of Allah ﷺ: we used to call him only 'Zayd son of Muhammad', until this came down in the Quran: ﴿ Call them by [the names of] their fathers; it is more just in the sight of Allah ﴾."*
 >
-> And told her everything he had seen:
+> — **[Al-Bukhari (4782)]**
+
+> **﴿ ادْعُوهُمْ لِآبَائِهِمْ هُوَ أَقْسَطُ عِنْدَ اللَّهِ ﴾**
 >
-> **"O my lady! I have never seen a man like him!"**
+> *"Call them by [the names of] their fathers; it is more just in the sight of Allah."*
 >
-> **"Truthful, trustworthy..."**
->
-> **"And we earned several times more than usual on this journey!"**
->
-> **"I saw a cloud shading him from the heat!"**
->
-> **"And the monk said only a prophet has ever shaded under that tree!"**
->
-> **His words fell upon Khadija's heart** with great impact...
+> — **[Al-Ahzab : 5]**
 
 ---
 
-## 👩 Khadîja bint Khuwaylid — The First Mother of the Believers
+## 🌹 The Best Woman of Her Time
 
-### 🌟 Identity Card
-
-| Information | Detail |
-|-------------|--------|
-| **Full Name** | Khadîja bint Khuwaylid ibn Asad ibn 'Abd al-'Uzzâ |
-| **Tribe** | Quraysh — Banû Asad |
-| **Title before Islam** | At-Tâhira (the Pure One) |
-| **Title after Islam** | Umm al-Mu'minîn (Mother of the Believers) |
-| **Birth** | Around 555 CE |
-| **Death** | 619 CE (Year of Sorrow) |
+'Alī heard the Prophet ﷺ say: *"The best of its women is Mary, daughter of 'Imrān; and the best of its women is Khadīja"* (al-Bukhārī 3432). The marriage that began before the revelation became the first home of Islam.
 
 ---
 
-### 💎 Her Position in Quraysh
+## 📚 What this Lesson Teaches Us
 
-| Quality | Detail |
-|---------|--------|
-| **Lineage** | Among the noblest houses of Quraysh |
-| **Wealth** | One of the wealthiest women of Mecca |
-| **Reputation** | At-Tâhira — no reproach was ever known of her |
-| **Intelligence** | Successful businesswoman |
-| **Beauty** | Sought in marriage by Quraysh nobles |
-
----
-
-### 💔 Her Previous Marriages
-
-| Husband | Children |
-|---------|----------|
-| **Abû Hâla at-Tamîmî** | Hind ibn Abî Hâla (stepson of the Prophet ﷺ) |
-| **'Atîq ibn 'Â'idh al-Makhzûmî** | Hind bint 'Atîq |
-
-> 💡 **After the death of her two husbands**: She refused marriage proposals from Quraysh nobles, until **Muhammad ﷺ** came!
-
----
-
-## 💒 Details of the Blessed Marriage
-
-### 📅 Essential Information
-
-| Information | Detail |
-|-------------|--------|
-| **Year** | 595 CE |
-| **Muhammad's ﷺ Age** | 25 years |
-| **Khadîja's Age** | 40 years (most common view), some say 28 years |
-| **Dowry** | 20 young she-camels |
-| **Khadîja's Guardian** | 'Amr ibn Asad (her uncle) |
-| **Proposers** | Abû Tâlib and Hamza on behalf of Muhammad ﷺ |
-
----
-
-### 📜 Scene of the Proposal
-
-> **In Khadîja's House**:
->
-> Abû Tâlib and Hamza gathered with 'Amr ibn Asad...
->
-> Abû Tâlib stood and said:
->
-> **"Praise be to Allah who made us from the offspring of Ibrâhîm and the seed of Ismâ'îl..."**
->
-> **"Muhammad — my nephew — cannot be compared to any man of Quraysh without surpassing him!"**
->
-> **"If he has little wealth, wealth is a passing shadow"**
->
-> **"He has desire for Khadîja, and she has the same for him"**
-
----
-
-### ✅ The Acceptance
-
-> **'Amr ibn Asad** (Khadîja's uncle):
->
-> **"This is a stallion whose nose cannot be refused!"**
->
-> (Meaning: this noble man cannot be rejected!)
->
-> **The marriage was celebrated** with everyone's joy.
-
----
-
-## 🏠 Married Life — A Model of Happiness
-
-### 💝 A Relationship of Affection and Mercy
-
-| Aspect | Manifestation |
-|--------|---------------|
-| **Mutual Respect** | He ﷺ respected her and she respected him |
-| **Dialogue** | He consulted her in his affairs |
-| **Trust** | He entrusted her with his worries and secrets |
-| **Loyalty** | He continued to mention her in good terms even after her death |
-
----
-
-### 📜 Scenes from Their Life Together
-
-> **Scene 1 — Material Support**:
->
-> Khadîja placed all her wealth in her husband's hands...
->
-> She never told him: "This is my money!"
->
-> But rather: **"My money is yours"**
-
----
-
-> **Scene 2 — Moral Support**:
->
-> Muhammad ﷺ was contemplating the universe...
->
-> Searching for the truth...
->
-> **And Khadîja encouraged** and reassured him.
-
----
-
-> **Scene 3 — Tranquility and Peace**:
->
-> He ﷺ said after her death:
->
-> **"She believed in me when people called me a liar, she sheltered me when people drove me away, and Allah granted me children through her"**
->
-> [Reported by Ahmad]
-
----
-
-## 👨‍👩‍👧‍👦 The Children — Fruits of Pure Love
-
-### 📊 Table of Children
-
-| Name | Gender | Note |
-|------|--------|------|
-| **Al-Qâsim** | Boy | First-born, died young — hence the kunya "Abû l-Qâsim" |
-| **Zaynab** | Girl | Eldest daughter, married Abû l-'Âs ibn ar-Rabî' |
-| **Ruqayya** | Girl | Married 'Uthmân ibn 'Affân, emigrated with him to Abyssinia |
-| **Umm Kulthûm** | Girl | Married 'Uthmân after Ruqayya's death (Dhû n-Nûrayn) |
-| **Fâtima** | Girl | Master of the women of Paradise, married 'Alî |
-| **'Abdullâh** | Boy | Nicknamed at-Tayyib and at-Tâhir, died young |
-
----
-
-### 💔 Loss of the Sons
-
-> 📜 **The Trial**:
->
-> **Al-Qâsim** died in infancy...
->
-> Then **'Abdullâh** died in infancy...
->
-> The polytheists mocked and said: **"Muhammad is abtar!"** (without progeny)
->
-> **Allah revealed**:
->
-> **﴿ Indeed, your enemy is the one who is abtar ﴾** [Al-Kawthar: 3]
-
-> 💡 **The Lesson**: Who said he was without progeny? His sons died, but his descendants through **Fâtima** have filled the earth!
-
----
-
-### 👧 The Four Daughters — Jewels of Prophethood
-
-| Daughter | Husband | Offspring |
-|----------|---------|-----------|
-| **Zaynab** | Abû l-'Âs ibn ar-Rabî' | 'Alî, Umâma |
-| **Ruqayya** | 'Uthmân ibn 'Affân | 'Abdullâh (died young) |
-| **Umm Kulthûm** | 'Uthmân ibn 'Affân | — |
-| **Fâtima** | 'Alî ibn Abî Tâlib | Al-Hasan, Al-Husayn, Zaynab, Umm Kulthûm |
-
-> 💡 **Dhû n-Nûrayn**: 'Uthmân ibn 'Affân was so called because he married two daughters of the Prophet ﷺ!
-
----
-
-## 🕋 Reconstruction of the Kaaba — Muhammad's ﷺ Wisdom
-
-### 📅 The Context
-
-| Information | Detail |
-|-------------|--------|
-| **Year** | 605 CE |
-| **Muhammad's ﷺ Age** | 35 years |
-| **Cause** | A violent flood had weakened the Kaaba's walls |
-| **Decision** | Complete reconstruction |
-
----
-
-### ⚔️ The Crisis of the Black Stone
-
-> 📜 **The Problem**:
->
-> When they rebuilt and reached the placement of **the Black Stone**...
->
-> The tribes disputed: **who would place it?**
->
-> Every tribe wanted this honor!
->
-> The conflict lasted **four days**!
->
-> They brought a vessel of blood and dipped their hands in it — **they nearly killed each other!**
-
----
-
-### 📜 The Brilliant Solution
-
-> **Abû Umayya ibn al-Mughîra** (the eldest):
->
-> **"Take as arbiter the first one to enter through the mosque's gate!"**
->
-> They accepted...
->
-> **And the first to enter was: Muhammad ibn 'Abdillâh ﷺ!**
->
-> They exclaimed: **"It's Al-Amîn! We accept!"**
-
----
-
-> **The Solution**:
->
-> He ﷺ asked for a cloth...
->
-> Placed the Stone in the middle...
->
-> Said: **"Let each tribe take a side of the cloth!"**
->
-> They all lifted it together...
->
-> **Then he ﷺ took it with his hand and placed it in its spot!**
-
----
-
-### 📊 Meanings of the Incident
-
-| Meaning | Significance |
-|---------|--------------|
-| **Trust** | Quraysh was unanimous on his trustworthiness before Revelation |
-| **Wisdom** | He resolved a crisis that could have sparked a war |
-| **Justice** | He favored no tribe |
-| **Leadership** | His leadership talents appeared early |
-
----
-
-## 🏔️ Retreat in the Cave of Hirâ — Preparation for Revelation
-
-### 📍 The Cave of Hirâ
-
-| Information | Detail |
-|-------------|--------|
-| **Location** | Mount an-Nûr (Light), northeast of Mecca |
-| **Distance** | About 4 km from the Sacred Mosque |
-| **Altitude** | 634 meters |
-| **Cave Size** | Small, fits one or two people |
-
----
-
-### 🧘 The Tahannuth
-
-| Concept | Explanation |
-|---------|-------------|
-| **Tahannuth** | Worship and meditation away from people |
-| **Duration** | Successive nights (days and nights) |
-| **Provisions** | He would stock up from Khadîja then return |
-| **Goal** | Search for truth, meditation on the universe |
-
----
-
-### 📜 What Did He Do in the Cave?
-
-> **Meditation**:
->
-> He ﷺ contemplated the sky and stars...
->
-> Meditated on the mountains and desert...
->
-> Asked himself: **Who created this universe?**
->
-> Rejected the worship of idols that neither harm nor benefit...
->
-> Searched for **the true God**...
-
----
-
-> **Khadîja Supported Him**:
->
-> She prepared food and water for him...
->
-> She did not object to his absences...
->
-> Rather, she **encouraged him** to seek the truth!
-
----
-
-### 📊 Comparison: Before and After Marriage
-
-| Aspect | Before Marriage | After Marriage to Khadîja |
-|--------|-----------------|---------------------------|
-| **Material** | Poor, worked through mudhâraba | Comfortable, Khadîja provided |
-| **Social** | Orphan, no immediate family | Family man, home and children |
-| **Spiritual** | Seeking truth | Time to meditate and worship |
-| **Emotional** | Alone | Had support and a beloved |
-
----
-
-## 🌟 Virtues of Khadîja — What No Other Woman Received
-
-### 💎 Allah's Greeting to Her
-
-> **Jibrîl said to the Prophet ﷺ**:
->
-> **"Here is Khadîja coming to you with a vessel containing food or drink. When she arrives, convey to her greetings from her Lord and from me, and give her glad tidings of a house in Paradise made of qasab (hollow pearls), where there will be no noise nor fatigue"**
->
-> [Sahîh al-Bukhârî]
-
----
-
-### 📊 What Only Khadîja Received
-
-| Merit | Detail |
-|-------|--------|
-| **Greeting from Allah** | The only one to whom Allah sent a special greeting |
-| **Greeting from Jibrîl** | Jibrîl sent her his salutations |
-| **House in Paradise** | Made of qasab (hollow pearl) |
-| **First Believer** | First human being to believe in the Prophet ﷺ |
-| **He did not marry over her** | She remained his only wife for 25 years |
-
----
-
-### 💬 The Prophet's ﷺ Praise of Her
-
-> **He ﷺ said**:
->
-> **"The best of the women of her time was Maryam bint 'Imrân, and the best of the women of her time was Khadîja bint Khuwaylid"**
->
-> [Sahîh al-Bukhârî]
-
----
-
-> **And he ﷺ said**:
->
-> **"Many men have achieved perfection, but among women only these have achieved it: Âsiya wife of Pharaoh, and Maryam bint 'Imrân. And the virtue of 'Â'isha over women is like the virtue of tharîd over other foods"**
->
-> [Sahîh al-Bukhârî]
-
----
-
-### 💔 'Â'isha's Jealousy of Khadîja
-
-> **'Â'isha رضي الله عنها said**:
->
-> **"I was not jealous of any of the Prophet's ﷺ wives as much as I was of Khadîja, even though I never saw her!"**
->
-> **"But the Prophet ﷺ used to mention her very often"**
->
-> **"Sometimes he would slaughter a sheep, cut it into pieces, and send them to Khadîja's friends"**
->
-> **"I would sometimes say to him: It's as if there was no other woman in the world but Khadîja!"**
->
-> **"He would say: She was such and such, and I had children from her"**
->
-> [Sahîh al-Bukhârî]
-
----
-
-## 📊 Timeline (Ages 25-40)
-
-| Age | Event |
-|-----|-------|
-| **25** | Marriage to Khadîja |
-| **~26** | Birth of al-Qâsim |
-| **~27** | Birth of Zaynab |
-| **~28** | Birth of Ruqayya |
-| **~29** | Death of al-Qâsim |
-| **~30** | Birth of Umm Kulthûm |
-| **~32** | Birth of Fâtima |
-| **~34** | Birth of 'Abdullâh |
-| **35** | Black Stone incident |
-| **~36** | Death of 'Abdullâh |
-| **~37-40** | Retreat in the Cave of Hirâ |
-| **40** | Descent of Revelation (next lesson) |
-
----
-
-## 📝 Summary of Key Points
-
-| Point | Remember |
+| Lesson | The text |
 |-------|----------|
-| 1️⃣ | Married Khadîja in **595 CE** at age 25 |
-| 2️⃣ | Had **6 children** (2 boys and 4 girls) |
-| 3️⃣ | Both sons died in infancy (al-Qâsim and 'Abdullâh) |
-| 4️⃣ | Resolved the **Black Stone** crisis with wisdom (age 35) |
-| 5️⃣ | Began **spiritual retreat** in the Cave of Hirâ before Revelation |
-| 6️⃣ | Khadîja was **the first to believe** in him |
+| ❤️ **Love is a gift from Allah** | *"Her love was granted to me as a provision"* (Muslim 2435) |
+| 💍 **Faithfulness** | *"He did not marry any other woman alongside Khadīja until she died"* (Muslim 2436) |
+| 🏠 **Support in hardship** | She covered him, reassured him and took him to Waraqa (al-Bukhārī 3) |
+| 👧 **A father's tenderness** | *"Fāṭima is a part of me"* (al-Bukhārī 3714); Umāma carried during prayer (al-Bukhārī 516) |
+| 🌹 **Faithfulness after death** | *"Send some to Khadīja's friends"* (Muslim 2435) |
 
 ---
 
-## ❓ Questions for Reflection
+## 💭 Reflection
 
-1. **Why** did Khadîja remain his only wife for 25 years?
-
-2. **What** was Khadîja's role in preparing the Prophet ﷺ for Revelation?
-
-3. **How** can we apply the prophetic marriage model in our lives?
+Years after her death, he still sent meat to Khadīja's friends, and answered jealousy with a single sentence: her love was granted to me. And you, to whom could you show, this week, the gratitude you owe them?
 
 ---
 
-## 📚 Sources
+## 📚 Sources and References
 
-| Book | Author |
+| Work | Author |
 |------|--------|
-| *Sahîh al-Bukhârî* | Hadiths about Khadîja |
-| *As-Sîra an-Nabawiyya* | Ibn Hishâm |
-| *Ar-Rahîq al-Makhtûm* | Al-Mubârakfûrî |
-| *Sayyidât Bayt an-Nubuwwa* | 'Â'isha 'Abd ar-Rahmân |
-| *Al-Bidâya wa an-Nihâya* | Ibn Kathîr |
+| **Sahih Al-Bukhari** — no. 3, 516, 3130, 3432, 3714, 3817, 3818, 3820 and 4782 | Imam Al-Bukhari |
+| **Sahih Muslim** — no. 2435 and 2436 | Imam Muslim |
+| **Jami' at-Tirmidhi** — no. 3876 | At-Tirmidhi |
+
+> 💡 **Where do these words come from?** Every account in this lesson comes from the Quran or from the *Ṣaḥīḥ* of al-Bukhārī and Muslim, with its number. The books of Sīra also tell how Khadīja employed him for her trade, the journey with Maysara, the marriage proposal through Nafīsa, their ages, the dowry and Abū Ṭālib's speech: the authentic collections do not report them, and we have not included them. To go further, study the Sīra with a teacher: draw close to the scholars and trusted teachers of your town, and put your questions to them. ﴿ So ask the people of the message if you do not know ﴾ [An-Nahl : 43]
 
 ---
 
-**In the next lesson:** ⚡ The First Revelation — The Night that Changed History
-
----
-
-**And Allah knows best**
-
-**رَبِّ زِدْنِي عِلْمًا**
+**والله أعلم**
 `

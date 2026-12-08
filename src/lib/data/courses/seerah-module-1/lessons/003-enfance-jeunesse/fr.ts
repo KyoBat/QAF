@@ -1,459 +1,108 @@
 /**
- * Seerah - Leçon 003: L'Enfance et la Jeunesse
- * Contenu en Français
+ * Leçon 003 — L'Enfance et la Jeunesse
+ * Module 1 : Avant la Révélation
+ * Version française : scène authentique, récits des recueils authentiques numérotés
  */
 
-export const content = `# 🌅 L'Enfance et la Jeunesse — De l'Orphelin à Al-Amîn
+export const content = `# 🐑 L'Enfance et la Jeunesse : un Berger de La Mecque
 
-> **« Et tu es certes d'un caractère immense »**
+> Des années après, sur la route, à Marr aẓ-Ẓahrān, des Compagnons cueillent les petits fruits de l'arak. Le Prophète ﷺ leur donne un conseil de connaisseur : prenez les noirs, ce sont les meilleurs. Quelqu'un s'étonne : d'où sait-il cela ? (al-Bukhārī 5453)
+
+> **« كُنَّا مَعَ رَسُولِ اللَّهِ ﷺ بِمَرِّ الظَّهْرَانِ نَجْنِي الْكَبَاثَ فَقَالَ عَلَيْكُمْ بِالأَسْوَدِ مِنْهُ، فَإِنَّهُ أَيْطَبُ . فَقَالَ أَكُنْتَ تَرْعَى الْغَنَمَ قَالَ نَعَمْ، وَهَلْ مِنْ نَبِيٍّ إِلاَّ رَعَاهَا »**
 >
-> — **[Al-Qalam : 4]**
+> *« Nous étions avec le Messager d'Allah ﷺ à Marr aẓ-Ẓahrān, à cueillir les fruits de l'arak. Il dit : "Prenez les noirs, ils sont les meilleurs." On lui demanda : "Faisais-tu donc paître les moutons ?" Il dit : "Oui. Et y a-t-il un prophète qui ne les ait pas fait paître ?" »*
+>
+> — **[Al-Bukhari (5453)]**
+
+Le futur Prophète a connu les collines de La Mecque en berger. Les recueils authentiques ne disent presque rien de son enfance ; ce qu'ils en gardent tient en quelques scènes, et chacune dit quelque chose de l'homme qu'il devenait. Cette leçon les suit.
 
 ---
 
-## 📖 Introduction
+## 🐑 Berger, comme les Prophètes
 
-### Un orphelin élevé par Allah
-
-Un enfant qui perdit son père avant même de le voir...
-
-Puis perdit sa mère à l'âge de 6 ans...
-
-Puis perdit son grand-père à l'âge de 8 ans...
-
-**Trois pertes** en huit ans !
-
-Mais cet orphelin était **sous le regard d'Allah**... qui le préparait pour la plus grande mission de l'histoire humaine.
-
-> **« Ne t'a-t-Il pas trouvé orphelin, et Il t'a recueilli ? »**
+> **« مَا بَعَثَ اللَّهُ نَبِيًّا إِلاَّ رَعَى الْغَنَمَ . فَقَالَ أَصْحَابُهُ وَأَنْتَ فَقَالَ نَعَمْ كُنْتُ أَرْعَاهَا عَلَى قَرَارِيطَ لأَهْلِ مَكَّةَ »**
 >
-> — **[Ad-Duhâ : 6]**
+> *« "Allah n'a envoyé aucun prophète qui n'ait fait paître les moutons." Ses Compagnons dirent : "Et toi ?" Il dit : "Oui, je les faisais paître pour quelques qīrāṭ, pour les gens de La Mecque." »*
+>
+> — **[Al-Bukhari (2262)]**
+
+Quelques qīrāṭ, de petites pièces : il gardait les bêtes des autres contre un modeste salaire, et il le dit de tous les prophètes. Des journées entières à veiller sur des bêtes qui s'égarent : un métier de patience.
 
 ---
 
-## 👨 Abû Tâlib — Le Nouveau Protecteur
+## 🛡️ Sous la Protection d'Abū Ṭālib
 
-### 🛡️ Qui était Abû Tâlib ?
-
-| Information | Détail |
-|-------------|--------|
-| **Nom** | 'Abd Manâf ibn 'Abdul-Muttalib |
-| **Surnom** | Abû Tâlib (père de Tâlib, 'Aqîl, Ja'far et 'Alî) |
-| **Lien avec le Prophète ﷺ** | Son oncle paternel (frère d''Abdullâh des mêmes parents) |
-| **Statut** | Chef des Banû Hâshim après son père |
-| **Fortune** | Pauvre, avec beaucoup d'enfants |
+Son oncle Abū Ṭālib le prit sous sa protection. 'Abd Allāh ibn Mas'ūd le dira : *« Le Messager d'Allah ﷺ, Allah le protégea par son oncle Abū Ṭālib »* (Ibn Majah 150). Et al-'Abbās le rappellera au Prophète ﷺ : *« Il te protégeait, et il se mettait en colère pour toi »* (al-Bukhārī 3883).
 
 ---
 
-### 💝 L'amour d'Abû Tâlib pour son neveu
+## 🤝 Le Pacte des Muṭayyabīn
 
-> 📜 **Récit** : Abû Tâlib aimait Muhammad d'un amour intense, **plus qu'aucun de ses propres enfants** !
+Encore enfant, il assista, aux côtés de ses oncles, à un pacte d'honneur entre clans de Quraysh. Devenu Prophète, il en parlait encore :
+
+> **« شَهِدْتُ حِلْفَ الْمُطَيَّبِينَ مَعَ عُمُومَتِي وَأَنَا غُلامٌ، فَمَا أُحِبُّ أَنَّ لِي حُمْرَ النَّعَمِ، وَأَنِّي أَنْكُثُهُ »**
 >
-> - Il ne dormait que lorsqu'il était à côté de lui
-> - Il ne mangeait que lorsque Muhammad était avec lui
-> - Il le préférait à ses propres enfants en toute chose
+> *« J'ai assisté, encore enfant, avec mes oncles, au pacte des Muṭayyabīn. Je n'aimerais pas le rompre, même contre les plus précieux des chameaux. »*
+>
+> — **[Musnad Ahmad (1655), chaîne jugée authentique par al-Arna'ūṭ]**
+
+Quel était ce pacte ? As-Sindī, cité en note par les éditeurs du *Musnad*, explique que des clans de Quraysh (les fils de 'Abd Manāf, Asad, Zuhra et Taym) s'étaient engagés près de la Ka'ba à ne pas s'abandonner les uns les autres, à secourir celui qui subit une injustice et à maintenir les liens de parenté (*Musnad Aḥmad*, éd. ar-Risāla, t. 3, p. 193). Un engagement pris avant l'islam pour défendre l'opprimé : le Prophète ﷺ ne l'a jamais renié, et l'islam, dit-il, n'a fait que renforcer ces alliances (Muslim 2530).
 
 ---
 
-### 📊 Les fils d'Abû Tâlib
+## 🧱 Les Pierres de la Ka'ba
 
-| Fils | Âge par rapport au Prophète ﷺ | Note |
-|------|------------------------------|------|
-| **Tâlib** | Plus âgé | Mourut mécréant |
-| **'Aqîl** | 10 ans de plus | Se convertit après Hudaybiya |
-| **Ja'far** | 10 ans de plus | L'Homme aux Deux Ailes, martyr de Mu'ta |
-| **'Alî** | 30 ans de moins | Élevé par le Prophète ﷺ, 4ème Calife |
+Quand Quraysh rebâtit la Ka'ba, il y travailla de ses mains. Jābir ibn 'Abd Allāh raconte :
 
-> 💡 **'Alî ibn Abî Tâlib** sera le premier enfant à embrasser l'Islam, et dormira dans le lit du Prophète ﷺ la nuit de l'Hégire !
+> **« أَنَّ رَسُولَ اللَّهِ ﷺ كَانَ يَنْقُلُ مَعَهُمُ الْحِجَارَةَ لِلْكَعْبَةِ وَعَلَيْهِ إِزَارُهُ. فَقَالَ لَهُ الْعَبَّاسُ عَمُّهُ يَا ابْنَ أَخِي، لَوْ حَلَلْتَ إِزَارَكَ فَجَعَلْتَ عَلَى مَنْكِبَيْكَ دُونَ الْحِجَارَةِ. قَالَ فَحَلَّهُ فَجَعَلَهُ عَلَى مَنْكِبَيْهِ، فَسَقَطَ مَغْشِيًّا عَلَيْهِ، فَمَا رُئِيَ بَعْدَ ذَلِكَ عُرْيَانًا »**
+>
+> *« Le Messager d'Allah ﷺ transportait avec eux les pierres pour la Ka'ba, vêtu de son pagne. Son oncle al-'Abbās lui dit : "Fils de mon frère, si tu défaisais ton pagne pour le mettre sur tes épaules, sous les pierres ?" Il le défit et le mit sur ses épaules, et il tomba évanoui. On ne le vit plus jamais découvert après cela. »*
+>
+> — **[Al-Bukhari (364)]**
+
+Dans une autre version, il tombe à terre, les yeux levés vers le ciel, puis se relève en disant : *« Mon pagne ! Mon pagne ! »*, et on le lui rattache (al-Bukhārī 3829). Il fut ainsi préservé de se découvrir, avant même la révélation.
+
+Et cette Ka'ba rebâtie n'était pas tout à fait celle d'Abraham. Des années plus tard, 'Ā'isha l'interrogea sur le muret qui la borde (al-jadr) :
+
+> **« أَمِنَ الْبَيْتِ هُوَ قَالَ نَعَمْ . قُلْتُ فَمَا لَهُمْ لَمْ يُدْخِلُوهُ فِي الْبَيْتِ قَالَ إِنَّ قَوْمَكِ قَصَّرَتْ بِهِمُ النَّفَقَةُ . قُلْتُ فَمَا شَأْنُ بَابِهِ مُرْتَفِعًا قَالَ فَعَلَ ذَلِكِ قَوْمُكِ لِيُدْخِلُوا مَنْ شَاءُوا وَيَمْنَعُوا مَنْ شَاءُوا، وَلَوْلاَ أَنَّ قَوْمَكِ حَدِيثٌ عَهْدُهُمْ بِالْجَاهِلِيَّةِ فَأَخَافُ أَنْ تُنْكِرَ قُلُوبُهُمْ أَنْ أُدْخِلَ الْجَدْرَ فِي الْبَيْتِ وَأَنْ أُلْصِقَ بَابَهُ بِالأَرْضِ »**
+>
+> *« "Fait-il partie de la Maison ?" Il dit : "Oui." Je dis : "Pourquoi ne l'ont-ils pas fait entrer dans la Maison ?" Il dit : "Les moyens ont manqué à ton peuple." Je dis : "Et pourquoi sa porte est-elle si haute ?" Il dit : "Ton peuple a fait cela pour laisser entrer qui il voulait et empêcher qui il voulait. Si ton peuple ne sortait pas tout juste de la Jāhiliyya, et si je ne craignais que leurs cœurs ne le rejettent, j'aurais fait entrer le muret dans la Maison et j'aurais mis sa porte au niveau du sol." »*
+>
+> — **[Al-Bukhari (1584)]**
 
 ---
 
-## 🐪 Le Voyage en Syrie — La Rencontre avec Bahîrâ
+## 📚 Ce que cette Leçon Nous Apprend
 
-### 📅 Le Contexte
-
-| Information | Détail |
-|-------------|--------|
-| **Année** | Vers 582 après J.-C. (le Prophète ﷺ avait 12 ans) |
-| **Raison** | Voyage commercial d'Abû Tâlib en Syrie |
-| **Distance** | De La Mecque à Busrâ (sud de la Syrie) |
-
----
-
-### 📜 L'Histoire Complète
-
-> **Scène 1 : La Séparation Difficile**
->
-> Abû Tâlib prépara sa caravane pour partir en Syrie...
->
-> Mais le jeune Muhammad s'accrocha à son oncle et dit : **« Ô mon oncle ! À qui me laisses-tu ? Je n'ai ni père ni mère ! »**
->
-> Le cœur d'Abû Tâlib s'attendrit, et il dit : **« Par Allah, je l'emmènerai avec moi, et nous ne nous séparerons jamais ! »**
-
----
-
-> **Scène 2 : Le Moine Sort**
->
-> La caravane arriva à **Busrâ** en Syrie...
->
-> Là se trouvait l'ermitage d'un moine nommé **Bahîrâ** (dont le vrai nom était Jirjîs/Georges)...
->
-> Ce moine était savant dans les anciennes écritures, connaissant les signes du Prophète final...
->
-> Il ne sortait jamais accueillir les caravanes... mais cette fois, **il sortit lui-même** !
-
----
-
-> **Scène 3 : Le Nuage**
->
-> Bahîrâ vit quelque chose d'étrange :
->
-> **Un nuage ombrait la caravane** où qu'elle aille !
->
-> Quand ils s'arrêtèrent sous un arbre, **l'arbre s'inclina** pour ombrager le jeune garçon !
-
----
-
-> **Scène 4 : L'Invitation au Repas**
->
-> Bahîrâ prépara un repas et invita toute la caravane...
->
-> Ils vinrent tous **sauf le garçon** qui était resté garder les bagages...
->
-> Bahîrâ dit : **« Je voudrais que personne ne manque »**
->
-> Ils dirent : **« Il ne manque qu'un jeune garçon »**
->
-> Il dit : **« Appelez-le ! »**
-
----
-
-### ❓ Les Questions de Bahîrâ
-
-Quand le garçon arriva, Bahîrâ l'observa attentivement et lui posa des questions :
-
-| Question | Réponse |
-|----------|---------|
-| **Quel est ton nom ?** | Muhammad |
-| **Qui est ton père ?** | Il est mort alors que j'étais dans le ventre de ma mère |
-| **Qui t'a élevé ?** | Mon grand-père 'Abdul-Muttalib, puis mon oncle Abû Tâlib |
-
-Puis il dit : **« Je te demande par al-Lât et al-'Uzzâ... »**
-
-Muhammad l'interrompit : **« Ne me demande pas par elles ! Par Allah, je n'ai jamais rien détesté autant que je les déteste ! »**
-
-> 💡 **Il ne s'est jamais prosterné devant les idoles**, n'a jamais juré par elles, n'a jamais mangé de ce qui leur était sacrifié !
-
----
-
-### 👁️ Le Signe de la Prophétie
-
-Bahîrâ demanda à voir le dos du garçon...
-
-Il vit **le Sceau de la Prophétie** entre ses épaules !
-
-| Description | Détail |
-|-------------|--------|
-| **Emplacement** | Entre les épaules |
-| **Forme** | Comme un œuf de pigeon, avec des poils |
-| **Couleur** | Couleur de la peau ou rougeâtre |
-
----
-
-### ⚠️ L'Avertissement de Bahîrâ
-
-Bahîrâ se tourna vers Abû Tâlib et dit :
-
-> **« Ramène ton neveu dans son pays, et protège-le des Juifs ! »**
->
-> **« Par Allah, s'ils le voient et reconnaissent en lui ce que j'ai reconnu, ils lui feront du mal ! »**
->
-> **« Car ton neveu aura un grand destin ! »**
-
-**Abû Tâlib se hâta de retourner à La Mecque.**
-
----
-
-## 📊 Les Étapes de l'Enfance et de la Jeunesse
-
-| Âge | Événement | Tuteur |
-|-----|-----------|--------|
-| **0** | Naissance, mort du père | — |
-| **0-4** | Chez Halîma dans le désert | Halîma as-Sa'diyya |
-| **4** | Ouverture de la poitrine, retour chez sa mère | Âmina |
-| **6** | Mort de la mère | — |
-| **6-8** | Chez son grand-père | 'Abdul-Muttalib |
-| **8** | Mort du grand-père | — |
-| **8-25** | Chez son oncle | Abû Tâlib |
-| **12** | Voyage en Syrie, rencontre avec Bahîrâ | Abû Tâlib |
-| **15** | Témoin de la Guerre du Fijâr | — |
-| **20** | Participant au Hilf al-Fudûl | — |
-| **25** | Mariage avec Khadîja | — |
-
----
-
-## ⚔️ La Guerre du Fijâr — Témoin, pas Combattant
-
-### 📅 L'Événement
-
-| Information | Détail |
-|-------------|--------|
-| **Année** | Vers 585 après J.-C. (le Prophète ﷺ avait 15 ans) |
-| **Cause** | Violation des mois sacrés |
-| **Parties** | Quraysh et Kinâna vs Hawâzin et Qays |
-| **Lieu** | Foire de 'Ukâz |
-
----
-
-### 🛡️ La Position du Prophète ﷺ
-
-> **« Je ramassais les flèches pour mes oncles »**
->
-> [Rapporté par Ibn Hishâm]
-
-| Ce qu'il fit | Ce qu'il ne fit pas |
-|--------------|---------------------|
-| Il accompagna son peuple | Il ne combattit pas |
-| Il ramassa les flèches | Il ne tira sur personne |
-| Il fut témoin des événements | Il ne versa pas de sang |
-
-> 💡 **La Sagesse** : Il fut témoin de la guerre pour en connaître les horreurs, mais ne participa pas au combat. Un témoin, pas un guerrier !
-
----
-
-## 🤝 Hilf al-Fudûl — Le Pacte des Vertueux
-
-### 📅 Le Contexte
-
-| Information | Détail |
-|-------------|--------|
-| **Année** | Juste après la Guerre du Fijâr (585-590 après J.-C.) |
-| **Le Prophète ﷺ** | Environ 20 ans |
-| **Lieu** | Maison de 'Abdullâh ibn Jud'ân |
-| **Cause** | L'injustice faite à un marchand yéménite |
-
----
-
-### 📜 L'Histoire
-
-> **L'Injustice :**
->
-> Un marchand du **Yémen** vint à La Mecque avec ses marchandises...
->
-> **Al-'Âs ibn Wâ'il** (un noble de Quraysh) les lui acheta...
->
-> Puis **refusa de le payer** !
->
-> Le marchand monta sur le **mont Abû Qubays** et cria à l'aide :
->
-> **« Ô fils de Fihr ! Un opprimé dont les biens sont au cœur de La Mecque, loin de sa maison et de sa famille ! »**
-
----
-
-> **La Réponse :**
->
-> Les nobles de Quraysh furent indignés par cette injustice...
->
-> Ils se réunirent dans la maison de **'Abdullâh ibn Jud'ân**...
->
-> Et firent le pacte de :
->
-> **« Être une seule main avec l'opprimé contre l'oppresseur, jusqu'à ce qu'on lui rende son droit »**
-
----
-
-### 📜 Le Texte du Pacte
-
-Ils s'engagèrent à :
-
-| Article | Signification |
-|---------|---------------|
-| **Soutenir l'opprimé** | Se tenir à ses côtés jusqu'à ce qu'il obtienne son droit |
-| **Réparer l'injustice** | Obliger l'oppresseur à rendre ce qu'il doit |
-| **Protéger** | Empêcher l'oppression des étrangers à La Mecque |
-
----
-
-### 💎 L'Avis du Prophète ﷺ sur le Pacte
-
-Le Messager d'Allah ﷺ dit **après la Révélation** :
-
-> **« J'ai assisté dans la maison de 'Abdullâh ibn Jud'ân à un pacte tel que, si j'y étais invité en Islam, j'y répondrais »**
->
-> **« Ils firent le pacte de rendre les surplus à leurs propriétaires et qu'aucun oppresseur ne triomphe d'un opprimé »**
->
-> [Sîra d'Ibn Hishâm]
-
-> 💡 **La Leçon** : L'Islam approuve tout acte de bien, même de la Jâhiliyya. La justice est une valeur universelle !
-
----
-
-## 🐑 Le Pâturage — L'École de la Prophétie
-
-### 🌿 Le Prophète ﷺ Berger
-
-Le Messager d'Allah ﷺ dit :
-
-> **« Allah n'a envoyé aucun prophète sans qu'il n'ait gardé les moutons »**
->
-> Ils demandèrent : Et toi ?
->
-> Il dit : **« Oui, je les gardais pour les gens de La Mecque contre quelques qirâts »**
->
-> [Rapporté par al-Bukhârî]
-
----
-
-### 📚 Les Leçons du Pâturage
-
-| Leçon | Bénéfice |
+| Leçon | Le texte |
 |-------|----------|
-| **Patience** | Rester des heures à attendre |
-| **Responsabilité** | Protéger le troupeau des loups |
-| **Méditation** | Solitude dans la nature, réflexion sur la création |
-| **Douceur** | Traiter avec les faibles et les petits |
-| **Leadership** | Gérer et guider le troupeau |
-
-> 💡 **La Sagesse** : Celui qui garde les moutons avec excellence, guidera la communauté avec excellence !
+| 🐑 **Un métier humble** | *« Je les faisais paître pour quelques qīrāṭ, pour les gens de La Mecque »* (al-Bukhārī 2262) |
+| 🛡️ **La protection d'Allah passe par les siens** | *« Allah le protégea par son oncle Abū Ṭālib »* (Ibn Majah 150) |
+| 🤝 **Tenir ses engagements pour le bien** | *« Je n'aimerais pas le rompre »* (Musnad Ahmad 1655) |
+| 🧱 **Travailler de ses mains** | Il portait les pierres de la Ka'ba avec les autres (al-Bukhārī 364) |
+| 🙈 **La pudeur, avant même la révélation** | *« On ne le vit plus jamais découvert après cela »* (al-Bukhārī 364) |
+| ⚖️ **La sagesse de ne pas tout bousculer** | *« Si ton peuple ne sortait pas tout juste de la Jāhiliyya… »* (al-Bukhārī 1584) |
 
 ---
 
-## ✨ Les Qualités du Jeune Muhammad ﷺ
+## 💭 Réflexion
 
-### 🌟 Ce qu'il était avant la Révélation
+Avant de guider les hommes, le Prophète ﷺ a gardé des moutons pour un petit salaire, porté des pierres avec les autres, et tenu parole à un pacte de son enfance. Et vous, quel travail simple, quelle promesse ancienne pourriez-vous honorer cette semaine ?
 
-| Qualité | Preuve |
+---
+
+## 📚 Sources et Références
+
+| Ouvrage | Auteur |
 |---------|--------|
-| **Véracité** | Surnommé « As-Sâdiq » (le Véridique) |
-| **Loyauté** | Surnommé « Al-Amîn » (le Digne de Confiance) — ils lui confiaient leurs dépôts |
-| **Chasteté** | Il ne s'approcha jamais des turpitudes |
-| **Pudeur** | Plus pudique qu'une vierge dans sa chambre |
-| **Refus des idoles** | Il ne se prosterna jamais devant elles, ne jura jamais par elles |
-| **Générosité** | Il aidait le pauvre, maintenait les liens de parenté |
+| **Sahih Al-Bukhari** — n° 364, 1584, 2262, 3829, 3883 et 5453 | Imam Al-Bukhari |
+| **Sahih Muslim** — n° 2530 | Imam Muslim |
+| **Sunan Ibn Majah** — n° 150 | Ibn Majah |
+| **Musnad Aḥmad** (éd. ar-Risāla, avec le jugement d'al-Arna'ūṭ) — n° 1655, t. 3, p. 193 | Aḥmad ibn Ḥanbal |
+
+> 💡 **D'où viennent ces paroles ?** Les récits de cette leçon viennent du Coran et des recueils de hadiths, avec leur numéro ; le hadith du Musnad et l'explication d'as-Sindī ont été lus dans l'édition indiquée, au tome et à la page donnés. Les livres de Sîra racontent aussi la rencontre avec le moine Baḥīrā (rapportée par at-Tirmidhī 3620, jugée munkar par Shākir et al-Albānī), la guerre de Fijār, l'histoire du Ḥilf al-Fuḍūl et du marchand de Zubayd, ou les deux nuits où il aurait voulu se joindre aux veillées de La Mecque : nous ne les avons pas repris. Pour aller plus loin, étudiez la Sîra auprès d'un maître : rapprochez-vous des savants et des enseignants de confiance de votre ville, et posez-leur vos questions. ﴿ Demandez donc aux gens du rappel si vous ne savez pas ﴾ [An-Nahl : 43]
 
 ---
 
-### 🚫 Ce dont Allah le protégea
-
-| Pratique de la Jâhiliyya | Position du Prophète ﷺ |
-|--------------------------|------------------------|
-| **Prosternation devant les idoles** | Jamais |
-| **Consommation d'alcool** | Jamais |
-| **Fornication** | Allah le préserva |
-| **Mensonge** | Aucun mensonge n'est connu de lui |
-| **Manger ce qui était sacrifié aux idoles** | Refus total |
-
----
-
-### 📜 Témoignage de la Jâhiliyya
-
-Un polythéiste dit **après la Révélation** :
-
-> **« Nous connaissions Muhammad avant la prophétie. Par Allah, il ne mentait pas. Nous lui confiions nos dépôts et nos secrets »**
-
----
-
-## 🔒 La Protection Divine avant la Prophétie
-
-### 💫 L'Histoire des Deux Nuits
-
-Il est rapporté que le Prophète ﷺ dit :
-
-> **« Je n'ai jamais été tenté par ce qui tentait les gens de la Jâhiliyya, sauf deux fois, et Allah m'en a préservé à chaque fois »**
-
----
-
-> **La Première Fois :**
->
-> Il dit : « Je dis à un garçon de Quraysh : "Garde mes moutons pour moi pendant que j'entre à La Mecque pour veiller comme veillent les jeunes" »
->
-> Il entra à La Mecque et entendit de la musique venant d'un mariage...
->
-> **Allah le frappa de sommeil** jusqu'à ce que le soleil le réveille !
-
----
-
-> **La Deuxième Fois :**
->
-> Il essaya une autre fois... **et la même chose se produisit !**
-
-Il ﷺ dit : **« Je n'ai plus jamais été tenté par le mal après cela »**
-
-> 💡 **Allah protège Ses prophètes** même avant la prophétie, pour qu'ils soient un exemple parfait !
-
----
-
-## 🏠 La Vie dans la Maison d'Abû Tâlib
-
-### 👨‍👩‍👧‍👦 La Famille
-
-| Membre | Lien | Attitude envers le Prophète ﷺ |
-|--------|------|------------------------------|
-| **Abû Tâlib** | L'oncle | Amour intense, protection totale |
-| **Fâtima bint Asad** | Épouse de l'oncle | Une seconde mère, excellente éducation |
-| **Tâlib, 'Aqîl, Ja'far** | Cousins | Frères dans la maison |
-| **'Alî** | Cousin (le plus jeune) | Le Prophète ﷺ l'élèvera plus tard |
-
----
-
-### 💝 Fâtima bint Asad — La Seconde Mère
-
-Elle le traitait comme son fils, voire mieux :
-
-> 📜 **Son Témoignage** : 
->
-> **« Muhammad était le plus dévoué de mes enfants envers moi, et le plus tendre avec moi »**
-
-> 📜 **Sa Fidélité envers elle** :
->
-> Quand elle mourut (après l'Hégire), le Prophète ﷺ l'enveloppa **dans sa propre chemise** !
->
-> Il s'allongea dans sa tombe avant qu'elle ne soit enterrée !
->
-> On lui dit : Ô Messager d'Allah, nous ne t'avons jamais vu faire cela pour quelqu'un !
->
-> Il dit : **« Après Abû Tâlib, personne n'a été plus dévoué envers moi qu'elle »**
-
----
-
-## 📝 Résumé des Points Clés
-
-| Point | À Retenir |
-|-------|-----------|
-| 1️⃣ | **Abû Tâlib** le prit en charge après la mort de son grand-père (8 ans) |
-| 2️⃣ | Voyage en Syrie avec son oncle, rencontre du **moine Bahîrâ** (12 ans) |
-| 3️⃣ | Témoin de la **Guerre du Fijâr** mais ne combattit pas (15 ans) |
-| 4️⃣ | Participa au **Hilf al-Fudûl** pour soutenir les opprimés (20 ans) |
-| 5️⃣ | Surnommé **As-Sâdiq Al-Amîn** avant la Révélation |
-
----
-
-## ❓ Questions de Réflexion
-
-1. **Pourquoi** Allah a-t-Il voulu que Son Prophète soit berger ?
-
-2. **Qu'est-ce** qui rend le Hilf al-Fudûl valide même après l'Islam ?
-
-3. **Comment** Allah a-t-Il protégé Son Prophète des tentations de la Jâhiliyya ?
-
----
-
-## 📚 Sources
-
-| Livre | Auteur |
-|-------|--------|
-| *As-Sîra an-Nabawiyya* | Ibn Hishâm |
-| *Ar-Rahîq al-Makhtûm* | Al-Mubârakfûrî |
-| *Sahîh al-Bukhârî* | Hadith du pâturage |
-| *Al-Bidâya wa an-Nihâya* | Ibn Kathîr |
-
----
-
-**Dans la prochaine leçon :** 💼 Le Jeune Homme Digne de Confiance — Commerce et Mariage avec Khadîja
-
----
-
-**Et Allah sait mieux**
-
-**رَبِّ زِدْنِي عِلْمًا**
+**والله أعلم**
 `

@@ -1,406 +1,138 @@
 /**
- * Seerah - Leçon 002: La Naissance du Prophète ﷺ
- * Contenu en Français
+ * Leçon 002 — La Naissance du Prophète ﷺ
+ * Module 1 : Avant la Révélation
+ * Version française : scène authentique, récits des recueils authentiques numérotés
  */
 
-export const content = `# 🌟 La Naissance du Prophète ﷺ — La Lumière illumine le monde
+export const content = `# 🌙 La Naissance du Prophète ﷺ : un Lundi à La Mecque
 
-> **« Certes, un Messager issu de vous-mêmes vous est venu. Ce qui vous accable lui est pénible ; il est avide de votre bien, et envers les croyants, il est bienveillant et miséricordieux »**
+> Des années plus tard, un homme demande au Prophète ﷺ comment il jeûne. La conversation glisse vers les jours de jeûne volontaire. Quelqu'un l'interroge sur le lundi. Sa réponse tient en une phrase, et c'est lui-même qui y parle de sa naissance. (Muslim 1162)
+
+> **« ذَاكَ يَوْمٌ وُلِدْتُ فِيهِ وَيَوْمٌ بُعِثْتُ أَوْ أُنْزِلَ عَلَىَّ فِيهِ »**
 >
-> — **[At-Tawba : 128]**
-
----
-
-## 📖 Introduction
-
-### Une nuit qui changea l'histoire
-
-Par une nuit du mois de Rabî' al-Awwal, en l'An de l'Éléphant...
-
-**La Mecque** dort, et les idoles sont silencieuses autour de la Kaaba...
-
-Dans une modeste maison du **quartier des Banû Hâshim**, **Âmina bint Wahb** met au monde son premier enfant.
-
-Mais cet enfant n'est pas comme les autres...
-
-C'est le **Sceau des Prophètes**, la **Miséricorde d'Allah pour les mondes**, le **plus grand homme ayant foulé cette terre**.
-
-> **« Et Nous ne t'avons envoyé qu'en miséricorde pour les mondes »**
+> *« C'est un jour où je suis né, et un jour où j'ai été envoyé, ou bien où la révélation est descendue sur moi. »*
 >
-> — **[Al-Anbiyâ' : 107]**
+> — **[Muslim (1162)]**
+
+Un lundi pour naître, un lundi pour recevoir la révélation. Le jour exact, le mois et l'année, les recueils authentiques ne les donnent pas ; ils ont gardé autre chose : sa lignée, ses noms, celles qui l'ont allaité, et un événement de son enfance. Cette leçon les suit.
 
 ---
 
-## 🌳 La Noble Lignée — D'Abraham à Muhammad
+## 🌳 Une Lignée Choisie
 
-### La Chaîne d'Or
+Le Prophète ﷺ a lui-même décrit d'où il venait :
 
-| Génération | Nom | Note |
-|------------|-----|------|
-| **Le Prophète** | Ibrâhîm عليه السلام | Père des Prophètes |
-| ↓ | Ismâ'îl عليه السلام | L'Immolé, ancêtre des Arabes |
-| ↓ | ... (nombreuses générations) | ... |
-| ↓ | 'Adnân | Ancêtre des Arabes arabisés |
-| ↓ | ... | ... |
-| ↓ | Fihr (Quraysh) | Ancêtre de la tribu Quraysh |
-| ↓ | ... | ... |
-| ↓ | **Qusayy ibn Kilâb** | Rassembla Quraysh, bâtit Dâr an-Nadwa |
-| ↓ | 'Abd Manâf | |
-| ↓ | **Hâshim** | Ancêtre des Banû Hâshim, fondateur de l'Îlâf |
-| ↓ | **'Abdul-Muttalib** | Grand-père du Prophète ﷺ, celui qui creusa Zamzam |
-| ↓ | **'Abdullâh** | Père du Prophète ﷺ |
-| ↓ | **Muhammad ﷺ** | Sceau des Prophètes et Messagers |
-
----
-
-### 👤 'Abdullâh — Le père du Prophète ﷺ
-
-| Information | Détail |
-|-------------|--------|
-| **Nom** | 'Abdullâh ibn 'Abdul-Muttalib |
-| **Mère** | Fâtima bint 'Amr al-Makhzûmiyya |
-| **Description** | Le plus beau jeune homme de Quraysh |
-| **Mariage** | Âmina bint Wahb |
-| **Décès** | Avant la naissance du Prophète ﷺ (à Yathrib ou en Syrie) |
-
-> 📜 **L'histoire** : 'Abdullâh partit pour un voyage commercial en Syrie. Sur le chemin du retour, il tomba malade à **Yathrib** chez ses oncles maternels, les Banû Najjâr. Il y mourut et fut enterré... sans jamais voir son fils.
-
----
-
-### 👩 Âmina bint Wahb — La mère du Prophète ﷺ
-
-| Information | Détail |
-|-------------|--------|
-| **Nom** | Âmina bint Wahb ibn 'Abd Manâf |
-| **Tribu** | Banû Zuhra (de Quraysh) |
-| **Description** | Parmi les plus nobles femmes de Quraysh |
-| **Mariage** | 'Abdullâh ibn 'Abdul-Muttalib |
-| **Décès** | Quand le Prophète ﷺ avait 6 ans |
-
----
-
-## 📅 L'Année de l'Éléphant — L'Année Bénie
-
-### 🐘 Le Timing Divin
-
-Le Prophète ﷺ naquit en **l'An de l'Éléphant** (570 après J.-C. / 53 avant l'Hégire).
-
-| Événement | Date |
-|-----------|------|
-| **Attaque d'Abraha** | Début de l'An de l'Éléphant (vers Muharram) |
-| **Naissance du Prophète ﷺ** | Lundi, 12 Rabî' al-Awwal, An de l'Éléphant |
-
-> 💡 **Sagesse divine** : La protection de la Kaaba contre Abraha était une **annonce** de l'imminente naissance de celui qui la purifierait des idoles !
-
----
-
-### 🗓️ Date de Naissance
-
-| Avis | Détail |
-|------|--------|
-| **Jour** | Lundi (unanime) |
-| **Mois** | Rabî' al-Awwal (le plus probable) |
-| **Jour du mois** | 12 Rabî' al-Awwal (le plus répandu) / 8 ou 9 (autres avis) |
-| **Année** | An de l'Éléphant (570 après J.-C.) |
-
-> **Preuve du lundi** : On demanda au Prophète ﷺ pourquoi il jeûnait le lundi. Il dit : **« C'est le jour où je suis né, et le jour où j'ai été envoyé ou la Révélation m'a été descendue »** [Rapporté par Muslim]
-
----
-
-## ✨ Les Signes de la Naissance — Les Présages de la Prophétie
-
-### 🔮 Ce que vit Âmina
-
-Âmina bint Wahb rapporta des signes extraordinaires :
-
-| Signe | Description |
-|-------|-------------|
-| **La lumière** | Elle vit une lumière sortir d'elle qui illumina les palais de Syrie |
-| **Grossesse légère** | Elle ne ressentit pas le poids de la grossesse comme les autres femmes |
-| **La vision** | Elle rêva qu'elle donnait naissance à une lumière |
-| **La voix** | Elle entendit quelqu'un dire : "Nomme-le Muhammad" |
-
-> 📜 **Récit d'Âmina** : **« Quand je le mis au monde, une lumière sortit de moi qui illumina les palais de Syrie, au point que je vis les châteaux de Busrâ »**
-
----
-
-### 🌍 Signes dans le monde
-
-Les historiens rapportent des signes cosmiques la nuit de la naissance :
-
-| Signe | Lieu |
-|-------|------|
-| **Tremblement du palais de Chosroès** | Perse — 14 balcons s'écroulèrent |
-| **Extinction du feu des Mages** | N'avait pas été éteint depuis 1000 ans |
-| **Assèchement du lac de Sâwa** | Irak |
-| **Chute des idoles** | Autour de la Kaaba, on les trouva renversées |
-
-> ⚠️ **Note** : Ces récits ont des chaînes de transmission discutées, mais sont célèbres dans les livres de Sîra.
-
----
-
-## 👶 La Naissance Bénie
-
-### 🏠 Lieu de Naissance
-
-Le Prophète ﷺ naquit dans le **quartier des Banû Hâshim** à La Mecque.
-
-| Lieu | Détail |
-|------|--------|
-| **Quartier** | Shi'b Banî Hâshim |
-| **Maison** | Demeure de 'Abdullâh ibn 'Abdul-Muttalib |
-| **Aujourd'hui** | Devenue la bibliothèque de La Mecque |
-
----
-
-### 👴 La Joie de 'Abdul-Muttalib
-
-Quand le Prophète ﷺ naquit, son grand-père **'Abdul-Muttalib** le porta et l'emmena à la Kaaba :
-
-> 📜 **La Scène** :
+> **« إِنَّ اللَّهَ اصْطَفَى كِنَانَةَ مِنْ وَلَدِ إِسْمَاعِيلَ وَاصْطَفَى قُرَيْشًا مِنْ كِنَانَةَ وَاصْطَفَى مِنْ قُرَيْشٍ بَنِي هَاشِمٍ وَاصْطَفَانِي مِنْ بَنِي هَاشِمٍ »**
 >
-> 'Abdul-Muttalib porte le nouveau-né, entre dans la Kaaba...
+> *« Allah a choisi Kināna parmi les descendants d'Ismaël, Il a choisi Quraysh parmi Kināna, Il a choisi parmi Quraysh les Banū Hāshim, et Il m'a choisi parmi les Banū Hāshim. »*
 >
-> Il le lève vers le ciel, remerciant Allah...
+> — **[Muslim (2276)]**
+
+De Hāshim descend 'Abd al-Muṭṭalib, son grand-père. Au plus fort de la bataille de Ḥunayn, sur sa mule blanche, le Prophète ﷺ le proclamera : *« Je suis le Prophète, ce n'est pas un mensonge ; je suis le fils de 'Abd al-Muṭṭalib »* (al-Bukhārī 2864).
+
+Et cette lignée remonte à une prière. En bâtissant la Maison, Abraham et Ismaël avaient demandé :
+
+> **﴿ رَبَّنَا وَابْعَثْ فِيهِمْ رَسُولًا مِنْهُمْ يَتْلُو عَلَيْهِمْ آيَاتِكَ وَيُعَلِّمُهُمُ الْكِتَابَ وَالْحِكْمَةَ وَيُزَكِّيهِمْ ۚ إِنَّكَ أَنْتَ الْعَزِيزُ الْحَكِيمُ ﴾**
 >
-> Puis il sort devant Quraysh et dit : **« Voici mon fils, je l'ai nommé Muhammad »**
+> *« Notre Seigneur! Envoie l'un des leurs comme messager parmi eux, pour leur réciter Tes versets, leur enseigner le Livre et la Sagesse, et les purifier. Car c'est Toi certes le Puissant, le Sage! »*
+>
+> — **[Al-Baqarah : 129]**
 
 ---
 
-### 📛 Pourquoi "Muhammad" ?
+## 📛 Ses Noms
 
-| Aspect | Détail |
-|--------|--------|
-| **Sens** | Le Loué, celui qui est beaucoup loué |
-| **Rareté** | Nom très rare chez les Arabes |
-| **Raison** | 'Abdul-Muttalib dit : **« Je voulais qu'il soit loué au ciel et sur terre »** |
-| **Inspiration** | Certains disent qu'il fut inspiré divinement |
+> **« لِي خَمْسَةُ أَسْمَاءٍ أَنَا مُحَمَّدٌ، وَأَحْمَدُ، وَأَنَا الْمَاحِي الَّذِي يَمْحُو اللَّهُ بِي الْكُفْرَ، وَأَنَا الْحَاشِرُ الَّذِي يُحْشَرُ النَّاسُ عَلَى قَدَمِي، وَأَنَا الْعَاقِبُ »**
+>
+> *« J'ai cinq noms : je suis Muhammad, et Aḥmad ; je suis al-Māḥī, celui par qui Allah efface la mécréance ; je suis al-Ḥāshir, celui sur les pas de qui les gens seront rassemblés ; et je suis al-'Āqib, le dernier. »*
+>
+> — **[Al-Bukhari (3532)]**
 
-> 💡 Il n'y avait que quelques rares personnes nommées "Muhammad" chez les Arabes, et leurs pères avaient entendu parler du prophète de la fin des temps et les avaient ainsi nommés !
+Le nom d'Aḥmad avait été annoncé bien avant sa naissance, par Jésus :
+
+> **﴿ وَإِذْ قَالَ عِيسَى ابْنُ مَرْيَمَ يَا بَنِي إِسْرَائِيلَ إِنِّي رَسُولُ اللَّهِ إِلَيْكُمْ مُصَدِّقًا لِمَا بَيْنَ يَدَيَّ مِنَ التَّوْرَاةِ وَمُبَشِّرًا بِرَسُولٍ يَأْتِي مِنْ بَعْدِي اسْمُهُ أَحْمَدُ ﴾**
+>
+> *« Et quand Jésus fils de Marie dit: “O Enfants d'Israël, je suis vraiment le Messager d'Allah [envoyé] à vous, confirmateur de ce qui, dans la Thora, est antérieur à moi, et annonciateur d'un Messager à venir après moi, dont le nom sera Ahmad”. »*
+>
+> — **[As-Saff : 6]**
 
 ---
 
-## 🍼 L'Allaitement — Halîma as-Sa'diyya
+## 🍼 Une Nourrice nommée Thuwayba
 
-### 🏜️ La Coutume des Arabes
+Il fut allaité par une autre femme que sa mère. Il le dit lui-même, un jour où l'on parlait de mariages interdits par l'allaitement :
 
-Les nobles de Quraysh envoyaient leurs enfants dans le désert :
+> **« أَرْضَعَتْنِي وَأَبَا سَلَمَةَ ثُوَيْبَةُ »**
+>
+> *« Thuwayba nous a allaités, moi et Abū Salama. »*
+>
+> — **[Al-Bukhari (5101)]**
 
-| Raison | Bénéfice |
-|--------|----------|
-| **La langue** | Apprendre l'arabe pur |
-| **La santé** | L'air pur du désert |
-| **Le courage** | La vie bédouine fortifie |
-| **Éviter les maladies** | La Mecque était surpeuplée |
+Abū Salama était donc son frère de lait. Les liens créés par l'allaitement, il les respectait comme des liens de parenté.
 
 ---
 
-### 👩‍🍼 Halîma cherche un nourrisson
+## ❤️ Le Cœur Lavé
 
-> 📜 **La Scène Célèbre** :
+Un jour, alors qu'il n'était qu'un enfant, il se passa une chose que ses camarades de jeu n'oublièrent pas. Anas ibn Mālik raconte :
+
+> **« أَتَاهُ جِبْرِيلُ ﷺ وَهُوَ يَلْعَبُ مَعَ الْغِلْمَانِ فَأَخَذَهُ فَصَرَعَهُ فَشَقَّ عَنْ قَلْبِهِ فَاسْتَخْرَجَ الْقَلْبَ فَاسْتَخْرَجَ مِنْهُ عَلَقَةً فَقَالَ هَذَا حَظُّ الشَّيْطَانِ مِنْكَ . ثُمَّ غَسَلَهُ فِي طَسْتٍ مِنْ ذَهَبٍ بِمَاءِ زَمْزَمَ ثُمَّ لأَمَهُ ثُمَّ أَعَادَهُ فِي مَكَانِهِ وَجَاءَ الْغِلْمَانُ يَسْعَوْنَ إِلَى أُمِّهِ - يَعْنِي ظِئْرَهُ - فَقَالُوا إِنَّ مُحَمَّدًا قَدْ قُتِلَ . فَاسْتَقْبَلُوهُ وَهُوَ مُنْتَقَعُ اللَّوْنِ . قَالَ أَنَسٌ وَقَدْ كُنْتُ أَرَى أَثَرَ ذَلِكَ الْمِخْيَطِ فِي صَدْرِهِ »**
 >
-> Les femmes des **Banû Sa'd** vinrent à La Mecque chercher des nourrissons...
+> *« Gabriel vint à lui alors qu'il jouait avec les garçons. Il le prit, l'étendit à terre, lui ouvrit la poitrine et en sortit le cœur. Il en retira un caillot et dit : "Voici la part de Satan en toi." Puis il le lava dans un bassin d'or avec l'eau de Zamzam, le referma et le remit à sa place. Les garçons coururent vers sa mère, c'est-à-dire sa nourrice, en criant : "Muhammad a été tué !" On alla à sa rencontre : il était tout pâle. Anas dit : "Je voyais encore la trace de cette couture sur sa poitrine." »*
 >
-> C'était une année de sécheresse et de famine...
->
-> **Halîma** vint sur une ânesse maigre, avec son mari **Al-Hârith** et son bébé...
->
-> Toutes les femmes prirent des enfants **sauf l'orphelin**... car l'orphelin n'avait pas d'argent, et la rétribution venait du père !
+> — **[Muslim (162)]**
 
 ---
 
-### 💝 Halîma prend Muhammad ﷺ
+## 💔 Orphelin, et Accueilli
 
-| Événement | Détail |
-|-----------|--------|
-| **L'hésitation** | Elle détestait revenir les mains vides |
-| **La décision** | Elle dit à son mari : « Je vais retourner prendre cet orphelin » |
-| **La réponse** | Al-Hârith dit : « Peut-être qu'Allah mettra en lui une bénédiction pour nous » |
+Le Coran le rappelle au Prophète ﷺ lui-même :
+
+> **﴿ أَلَمْ يَجِدْكَ يَتِيمًا فَآوَىٰ وَوَجَدَكَ ضَالًّا فَهَدَىٰ وَوَجَدَكَ عَائِلًا فَأَغْنَىٰ ﴾**
+>
+> *« Ne t'a-t-Il pas trouvé orphelin? Alors Il t'a accueilli! Ne t'a-t-Il pas trouvé égaré? Alors Il t'a guidé. Ne t'a-t-Il pas trouvé pauvre? Alors Il t'a enrichi. »*
+>
+> — **[Ad-Duha : 6-8]**
+
+Devenu Prophète, il n'oublia pas sa mère. Abū Hurayra raconte :
+
+> **« زَارَ النَّبِيُّ ﷺ قَبْرَ أُمِّهِ فَبَكَى وَأَبْكَى مَنْ حَوْلَهُ فَقَالَ اسْتَأْذَنْتُ رَبِّي فِي أَنْ أَسْتَغْفِرَ لَهَا فَلَمْ يُؤْذَنْ لِي وَاسْتَأْذَنْتُهُ فِي أَنْ أَزُورَ قَبْرَهَا فَأُذِنَ لِي فَزُورُوا الْقُبُورَ فَإِنَّهَا تُذَكِّرُ الْمَوْتَ »**
+>
+> *« Le Prophète ﷺ visita la tombe de sa mère ; il pleura, et fit pleurer ceux qui étaient autour de lui. Il dit : "J'ai demandé à mon Seigneur la permission d'implorer le pardon pour elle, et cela ne m'a pas été permis. Je Lui ai demandé la permission de visiter sa tombe, et cela m'a été permis. Visitez donc les tombes : elles rappellent la mort." »*
+>
+> — **[Muslim (976)]**
 
 ---
 
-### ✨ La Bénédiction Immédiate
+## 📚 Ce que cette Leçon Nous Apprend
 
-Dès qu'Halîma le prit, tout changea :
-
-| Avant | Après |
-|-------|-------|
-| **La chamelle** n'avait pas de lait | Elle donna tellement de lait qu'ils burent et furent rassasiés |
-| **L'ânesse** était maigre et lente | Elle devança la caravane au point qu'on demanda : « Qu'est-ce que cette ânesse, fille d'Abî Dhu'ayb ?! » |
-| **La terre des Banû Sa'd** était aride | Leurs moutons revenaient repus, leur terre devint fertile |
-
-> 📜 **Paroles d'Halîma** : **« Nous arrivâmes sur la terre des Banû Sa'd, et je ne connaissais pas de terre plus aride. Mais nos moutons revenaient le soir repus et pleins de lait, nous trayions et buvions, alors que personne d'autre ne pouvait traire une goutte »**
-
----
-
-## 📊 Les Premières Années — Chronologie
-
-| Âge | Événement | Lieu |
-|-----|-----------|------|
-| **0** | Naissance | La Mecque |
-| **0** | Premier allaitement par **Thuwaybah** (esclave d'Abû Lahab) | La Mecque |
-| **Quelques jours** | Confié à **Halîma as-Sa'diyya** | Désert des Banû Sa'd |
-| **2 ans** | Sevrage, retour chez sa mère | La Mecque |
-| **2 ans** | Âmina le renvoie chez Halîma | Désert des Banû Sa'd |
-| **4 ans** | Incident de l'ouverture de la poitrine | Désert des Banû Sa'd |
-| **4-5 ans** | Halîma le ramène à sa mère par peur | La Mecque |
-| **6 ans** | Visite de la tombe de son père avec sa mère | Yathrib |
-| **6 ans** | Décès de sa mère à Al-Abwâ' | Sur le chemin du retour |
+| Leçon | Le texte |
+|-------|----------|
+| 📅 **Un jour pour remercier** | Il jeûnait le lundi : *« C'est un jour où je suis né »* (Muslim 1162) |
+| 🌳 **Une réponse à une prière** | ﴿ Notre Seigneur! Envoie l'un des leurs comme messager parmi eux ﴾ [Al-Baqarah : 129] |
+| 📛 **Des noms qui sont une mission** | *« al-Māḥī, celui par qui Allah efface la mécréance »* (al-Bukhārī 3532) |
+| 🍼 **Respecter les liens de lait** | *« Thuwayba nous a allaités, moi et Abū Salama »* (al-Bukhārī 5101) |
+| ❤️ **Un cœur préparé** | *« Voici la part de Satan en toi »*, puis le cœur lavé (Muslim 162) |
+| 🤲 **La tendresse d'un fils** | Il pleura sur la tombe de sa mère (Muslim 976) |
 
 ---
 
-## ❤️ L'Ouverture de la Poitrine — La Purification du Cœur
+## 💭 Réflexion
 
-### 🔪 L'Événement Extraordinaire
-
-Alors qu'il jouait avec son frère de lait derrière les maisons...
-
-> 📜 **Récit du Prophète ﷺ** :
->
-> **« Deux [anges] vinrent à moi alors que j'étais enfant. Ils me prirent et m'allongèrent, ouvrirent ma poitrine et sortirent mon cœur. Ils en retirèrent un caillot noir et dirent : "Voici la part du diable en toi." Puis ils lavèrent mon cœur avec l'eau de Zamzam dans un bassin d'or, et le remirent en place »**
->
-> [Rapporté par Muslim]
+Interrogé sur le jeûne du lundi, le Prophète ﷺ a répondu : c'est le jour où je suis né, et celui où la révélation est descendue. Et vous, quel jour de la semaine pourriez-vous consacrer à une adoration de plus, en remerciement ?
 
 ---
 
-### 📋 Détail de l'Événement
+## 📚 Sources et Références
 
-| Étape | Ce qui s'est passé |
-|-------|-------------------|
-| **Les Anges** | Deux anges vinrent (Jibrîl et Mîkâ'îl) |
-| **L'ouverture** | Ils ouvrirent sa noble poitrine |
-| **L'extraction** | Ils retirèrent la part du diable (un caillot noir) |
-| **Le lavage** | Ils lavèrent son cœur avec l'eau de Zamzam dans un bassin d'or |
-| **Le remplissage** | Ils le remplirent de sagesse et de foi |
-| **La fermeture** | Ils le remirent en place et recousurent la poitrine |
-
----
-
-### 😨 La Réaction d'Halîma
-
-> 📜 **La Scène** :
->
-> Son frère de lait courut vers Halîma en criant : **« Viens vite ! Mon frère ! Deux hommes sont venus et lui ont ouvert le ventre ! »**
->
-> Halîma et son mari accoururent...
->
-> Ils le trouvèrent debout, le visage pâle...
->
-> Mais sain et sauf, avec une marque de couture sur sa poitrine...
-
-**Résultat** : Halîma eut peur pour lui et le ramena à sa mère.
-
----
-
-## 💔 L'Orphelinat — Une Sagesse Divine
-
-### 👨 Orphelin de père avant la naissance
-
-| Réalité | Impact |
+| Ouvrage | Auteur |
 |---------|--------|
-| Son père mourut alors qu'il était dans le ventre de sa mère | Il ne connut jamais l'affection paternelle |
-| Il ne lui laissa que : une chamelle + 5 chameaux + une servante (Umm Ayman) | Pauvreté matérielle |
+| **Sahih Al-Bukhari** — n° 2864, 3532 et 5101 | Imam Al-Bukhari |
+| **Sahih Muslim** — n° 162, 976, 1162 et 2276 | Imam Muslim |
 
-> 💡 **Sagesse** : Pour être un exemple pour les orphelins, et pour que les gens sachent qu'il ne fut pas honoré par sa lignée ou sa richesse !
-
----
-
-### 👩 Orphelin de mère à 6 ans
-
-| Événement | Détail |
-|-----------|--------|
-| **La raison** | Âmina alla visiter la tombe de son époux à Yathrib |
-| **Avec elle** | Son fils Muhammad (6 ans) + Umm Ayman (la servante) |
-| **La maladie** | Elle tomba malade sur le chemin du retour |
-| **Le décès** | Elle mourut à **Al-Abwâ'** (entre La Mecque et Médine) |
-
-> 📜 **Scène émouvante** : Un enfant de 6 ans, debout sur la tombe de sa mère dans le désert, sans père ni mère... Seul Allah !
+> 💡 **D'où viennent ces paroles ?** Chaque récit de cette leçon vient du Coran ou des *Ṣaḥīḥ* d'al-Bukhārī et de Muslim, avec son numéro. Les livres de Sîra donnent la date de la naissance, les signes qui l'auraient accompagnée, l'histoire d'Ḥalīma et de sa chamelle, la mort de son père et celle de sa mère à al-Abwā', ou le nom donné par 'Abd al-Muṭṭalib : les recueils authentiques ne les rapportent pas, et nous ne les avons pas repris. Le seul hadith du corpus qui place sa naissance l'année de l'Éléphant (at-Tirmidhī 3619) a une chaîne jugée faible par Shākir et al-Albānī. Pour aller plus loin, étudiez la Sîra auprès d'un maître : rapprochez-vous des savants et des enseignants de confiance de votre ville, et posez-leur vos questions. ﴿ Demandez donc aux gens du rappel si vous ne savez pas ﴾ [An-Nahl : 43]
 
 ---
 
-### 💎 Le Verset de Sûrat ad-Duhâ
-
-Des décennies plus tard, Allah lui rappelle cette faveur :
-
-> **« Ne t'a-t-Il pas trouvé orphelin, et Il t'a recueilli ? Et Il t'a trouvé égaré, alors Il t'a guidé ? Et Il t'a trouvé démuni, alors Il t'a enrichi ? Quant à l'orphelin, ne le maltraite pas »**
->
-> — **[Ad-Duhâ : 6-9]**
-
----
-
-## 👴 Sous la Garde de 'Abdul-Muttalib
-
-### 🛡️ Le Grand-Père Aimant
-
-Après le décès d'Âmina, **'Abdul-Muttalib** prit en charge son petit-fils :
-
-| Aspect | Détail |
-|--------|--------|
-| **Son statut** | Chef de Quraysh, celui qui creusa Zamzam |
-| **Son amour** | Il l'asseyait sur son tapis à l'ombre de la Kaaba |
-| **Sa protection** | Il ne mangeait pas avant l'arrivée de Muhammad |
-| **Sa distinction** | Il disait : « Laissez mon fils, par Allah il aura un grand destin » |
-
-> 📜 **Scène** : 'Abdul-Muttalib avait un tapis à l'ombre de la Kaaba sur lequel personne ne s'asseyait... sauf le petit Muhammad !
->
-> Ses oncles venaient pour l'écarter, mais 'Abdul-Muttalib disait : **« Laissez mon fils, par Allah il aura un grand destin »**
-
----
-
-### 🕯️ Décès de 'Abdul-Muttalib
-
-| Information | Détail |
-|-------------|--------|
-| **L'âge** | Quand le Prophète ﷺ avait 8 ans |
-| **Le testament** | Il le confia à son fils **Abû Tâlib** |
-| **La raison** | Abû Tâlib était le frère d''Abdullâh (père du Prophète ﷺ) des mêmes parents |
-
-> 📜 **L'Adieu** : Dans ses derniers instants, 'Abdul-Muttalib regarde son petit-fils avec des yeux pleins de larmes...
->
-> Il l'appelle : « Mon fils, tu m'es plus cher que mes propres enfants... Je t'ai confié à ton oncle Abû Tâlib »
->
-> Puis il ferme les yeux... et l'enfant pleure sur la poitrine de son grand-père.
-
----
-
-## 📝 Résumé des Points Clés
-
-| Point | À Retenir |
-|-------|-----------|
-| 1️⃣ | Il ﷺ naquit un **lundi** en **Rabî' al-Awwal** de l'**An de l'Éléphant** (570) |
-| 2️⃣ | **Orphelin de père** avant sa naissance, **orphelin de mère** à 6 ans |
-| 3️⃣ | Allaité par **Halîma as-Sa'diyya** dans le désert des Banû Sa'd |
-| 4️⃣ | L'**ouverture de la poitrine** — purification de son cœur de la part du diable |
-| 5️⃣ | Élevé par **'Abdul-Muttalib** (mort quand il avait 8 ans), puis **Abû Tâlib** |
-
----
-
-## ❓ Questions de Réflexion
-
-1. **Pourquoi** Allah a-t-Il voulu que Son Prophète ﷺ soit orphelin dès l'enfance ?
-
-2. **Quelle** est la sagesse de l'envoyer dans le désert pour y grandir ?
-
-3. **Comment** la bénédiction apparaît-elle dans la vie de ceux qui s'approchent des pieux ?
-
----
-
-## 📚 Sources
-
-| Livre | Auteur |
-|-------|--------|
-| *As-Sîra an-Nabawiyya* | Ibn Hishâm |
-| *Ar-Rahîq al-Makhtûm* | Al-Mubârakfûrî |
-| *Sahîh Muslim* | Hadith de l'ouverture de la poitrine |
-| *Al-Bidâya wa an-Nihâya* | Ibn Kathîr |
-
----
-
-**Dans la prochaine leçon :** 🌅 L'Enfance et la Jeunesse — De l'orphelin à Al-Amîn
-
----
-
-**Et Allah sait mieux**
-
-**رَبِّ زِدْنِي عِلْمًا**
+**والله أعلم**
 `

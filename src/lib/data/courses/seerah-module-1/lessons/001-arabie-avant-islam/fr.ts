@@ -1,345 +1,186 @@
 /**
- * Seerah - Leçon 001: L'Arabie avant l'Islam
- * Contenu en Français
+ * Leçon 001 — L'Arabie avant l'Islam
+ * Module 1 : Avant la Révélation
+ * Version française : scène authentique, récits des recueils authentiques numérotés
  */
 
-export const content = `# 🏜️ L'Arabie avant l'Islam — La Terre de la Prophétie
+export const content = `# 🏜️ L'Arabie avant l'Islam : un Monde qui Cherchait
 
-> **« Allah a certes fait une faveur aux croyants lorsqu'Il a envoyé chez eux un messager de parmi eux-mêmes »**
+> Un homme de Quraysh, Zayd ibn 'Amr ibn Nufayl, part vers la Syrie à la recherche d'une religion qu'il pourrait suivre. Il interroge un savant juif, puis un savant chrétien. Aucune réponse ne le satisfait. Les deux lui parlent pourtant d'une même voie : celle d'Abraham. (al-Bukhārī 3827)
+
+> **« قَالَ زَيْدٌ وَمَا الْحَنِيفُ قَالَ دِينُ إِبْرَاهِيمَ لَمْ يَكُنْ يَهُودِيًّا وَلاَ نَصْرَانِيًّا وَلاَ يَعْبُدُ إِلاَّ اللَّهَ. فَخَرَجَ زَيْدٌ فَلَقِيَ عَالِمًا مِنَ النَّصَارَى، فَذَكَرَ مِثْلَهُ، فَقَالَ لَنْ تَكُونَ عَلَى دِينِنَا حَتَّى تَأْخُذَ بِنَصِيبِكَ مِنْ لَعْنَةِ اللَّهِ. قَالَ مَا أَفِرُّ إِلاَّ مِنْ لَعْنَةِ اللَّهِ، وَلاَ أَحْمِلُ مِنْ لَعْنَةِ اللَّهِ وَلاَ مِنْ غَضَبِهِ شَيْئًا أَبَدًا، وَأَنَّى أَسْتَطِيعُ فَهَلْ تَدُلُّنِي عَلَى غَيْرِهِ قَالَ مَا أَعْلَمُهُ إِلاَّ أَنْ يَكُونَ حَنِيفًا. قَالَ وَمَا الْحَنِيفُ قَالَ دِينُ إِبْرَاهِيمَ لَمْ يَكُنْ يَهُودِيًّا وَلاَ نَصْرَانِيًّا وَلاَ يَعْبُدُ إِلاَّ اللَّهَ. فَلَمَّا رَأَى زَيْدٌ قَوْلَهُمْ فِي إِبْرَاهِيمَ ـ عَلَيْهِ السَّلاَمُ ـ خَرَجَ، فَلَمَّا بَرَزَ رَفَعَ يَدَيْهِ فَقَالَ اللَّهُمَّ إِنِّي أَشْهَدُ أَنِّي عَلَى دِينِ إِبْرَاهِيمَ »**
 >
-> — **[Âl 'Imrân : 164]**
-
----
-
-## 📖 Introduction
-
-### Un monde en attente de lumière
-
-Imaginez un monde où :
-- **Deux empires colossaux** s'affrontent depuis des siècles : les Perses et les Romains
-- **Une péninsule** désertique entre les deux, que tous considèrent **sans valeur**
-- **Des tribus dispersées** sans État ni roi pour les unifier
-- **Une petite ville** au cœur du désert appelée **La Mecque**
-
-Dans ce lieu oublié, Allah préparait **la plus grande transformation** de l'histoire humaine.
-
-Mais pour comprendre la grandeur de ce qu'apporta le Prophète ﷺ, il faut d'abord savoir **comment était le monde avant lui**.
-
----
-
-## 🗺️ La Géographie — Terre de sable et de commerce
-
-### 📍 Position de la Péninsule Arabique
-
-| Direction | Frontières | Empire |
-|-----------|------------|--------|
-| **Nord** | Syrie et Irak | ⚔️ Romains et Perses |
-| **Sud** | Yémen et Oman | 🌊 Mer d'Arabie |
-| **Est** | Golfe Persique | 🔥 Perses |
-| **Ouest** | Mer Rouge | 🏛️ Abyssins |
-
-> 💡 **Position stratégique** : Un pont entre l'Orient et l'Occident, mais **imprenable** grâce à son désert hostile.
-
----
-
-### 🏙️ Les Grandes Cités
-
-| Ville | Importance | Habitants |
-|-------|------------|----------|
-| **La Mecque** 🕋 | La Kaaba, centre du pèlerinage, commerce | Quraysh |
-| **Yathrib** 🌴 | Agriculture, oasis fertile | Aws et Khazraj + Juifs |
-| **Taïf** 🍇 | Fruits, climat tempéré | Thaqîf |
-| **Sanaa** 🏰 | Ancienne civilisation yéménite | Himyar |
-
----
-
-### 🐪 La Route des Caravanes — L'artère vitale
-
-Le **commerce** était le nerf de l'économie arabe :
-
-| Route | De | Vers | Marchandises |
-|-------|-----|------|-------------|
-| **Voyage d'hiver** ❄️ | La Mecque | Yémen | Encens, épices, soie |
-| **Voyage d'été** ☀️ | La Mecque | Syrie | Blé, huile, tissus |
-
-> **« À cause du pacte des Quraysh, leur pacte pour le voyage d'hiver et d'été »**
+> *« Zayd demanda : "Et qu'est-ce que le ḥanīf ?" Il répondit : "La religion d'Abraham : il n'était ni juif ni chrétien, et il n'adorait qu'Allah." Zayd sortit et rencontra un savant chrétien, et lui dit la même chose. Celui-ci répondit : "Tu ne seras pas de notre religion tant que tu n'auras pas pris ta part de la malédiction d'Allah." Zayd dit : "Je ne fuis que la malédiction d'Allah, et je ne porterai jamais rien de la malédiction d'Allah ni de Sa colère, si je le peux. Peux-tu m'indiquer autre chose ?" Il dit : "Je ne connais que le ḥanīf." Il demanda : "Et qu'est-ce que le ḥanīf ?" Il dit : "La religion d'Abraham : il n'était ni juif ni chrétien, et il n'adorait qu'Allah." Quand Zayd entendit ce qu'ils disaient d'Abraham, il sortit. Une fois dehors, il leva les mains et dit : "Ô Allah, je Te prends à témoin que je suis sur la religion d'Abraham." »*
 >
-> — **[Sourate Quraysh : 1-2]**
+> — **[Al-Bukhari (3827)]**
 
-**Quraysh** dominait ce commerce grâce à :
-1. **La Kaaba** — Le sanctuaire où tous sont en sécurité
-2. **Les mois sacrés** — Quatre mois où les guerres cessaient
-3. **Les alliances** — Traités avec les tribus sur les routes
+Un homme seul, au milieu d'un peuple qui adore des pierres, cherche la religion de son ancêtre Abraham. C'est dans ce monde-là que naîtra le Prophète ﷺ. Cette leçon le décrit, tel que le Coran et les recueils authentiques l'ont gardé.
 
 ---
 
-## ⚔️ Le Conflit Mondial — Perses et Romains
+## 🕋 Une Vallée sans Eau, une Maison pour Allah
 
-### 🌍 Carte des Superpuissances
+Tout commence par une femme et son enfant, laissés dans une vallée déserte. Ibn 'Abbās raconte qu'Abraham y conduisit Hājar et son fils Ismaël, qu'elle allaitait encore, près de l'endroit de la Maison. Il n'y avait alors à La Mecque ni habitant ni eau. Il leur laissa un sac de dattes et une outre d'eau, puis s'éloigna :
 
-| Empire | Religion | Capitale | Influence |
-|--------|----------|----------|----------|
-| **Romains Byzantins** 🦅 | Christianisme | Constantinople | Syrie, Égypte, Afrique du Nord |
-| **Perses Sassanides** 🔥 | Zoroastrisme | Ctésiphon | Irak, Perse, Yémen (temporaire) |
+> **« فَتَبِعَتْهُ أُمُّ إِسْمَاعِيلَ فَقَالَتْ يَا إِبْرَاهِيمُ أَيْنَ تَذْهَبُ وَتَتْرُكُنَا بِهَذَا الْوَادِي الَّذِي لَيْسَ فِيهِ إِنْسٌ وَلاَ شَىْءٌ فَقَالَتْ لَهُ ذَلِكَ مِرَارًا، وَجَعَلَ لاَ يَلْتَفِتُ إِلَيْهَا فَقَالَتْ لَهُ آللَّهُ الَّذِي أَمَرَكَ بِهَذَا قَالَ نَعَمْ. قَالَتْ إِذًا لاَ يُضَيِّعُنَا »**
+>
+> *« La mère d'Ismaël le suivit et dit : "Abraham, où vas-tu, en nous laissant dans cette vallée où il n'y a ni âme qui vive ni rien ?" Elle le lui dit plusieurs fois, et il ne se retournait pas vers elle. Alors elle lui dit : "Est-ce Allah qui t'a ordonné cela ?" Il dit : "Oui." Elle dit : "Alors Il ne nous abandonnera pas." »*
+>
+> — **[Al-Bukhari (3364)]**
 
-### 📅 Événements majeurs avant la Révélation
+Arrivé là où ils ne pouvaient plus le voir, Abraham se tourna vers la Maison, leva les mains et fit cette invocation (al-Bukhārī 3364) :
 
-| Année | Événement |
+> **﴿ رَبَّنَا إِنِّي أَسْكَنْتُ مِنْ ذُرِّيَّتِي بِوَادٍ غَيْرِ ذِي زَرْعٍ عِنْدَ بَيْتِكَ الْمُحَرَّمِ رَبَّنَا لِيُقِيمُوا الصَّلَاةَ فَاجْعَلْ أَفْئِدَةً مِنَ النَّاسِ تَهْوِي إِلَيْهِمْ وَارْزُقْهُمْ مِنَ الثَّمَرَاتِ لَعَلَّهُمْ يَشْكُرُونَ ﴾**
+>
+> *« O notre Seigneur, j'ai établi une partie de ma descendance dans une vallée sans agriculture, près de Ta Maison sacrée [la Ka'ba], - ô notre Seigneur - afin qu'ils accomplissent la Salât. Fais donc que se penchent vers eux les cœurs d'une partie des gens. Et nourris-les de fruits. Peut-être seront-ils reconnaissants? »*
+>
+> — **[Ibrahim : 37]**
+
+Plus tard, le père et le fils bâtirent ensemble la Maison :
+
+> **﴿ وَإِذْ يَرْفَعُ إِبْرَاهِيمُ الْقَوَاعِدَ مِنَ الْبَيْتِ وَإِسْمَاعِيلُ رَبَّنَا تَقَبَّلْ مِنَّا ۖ إِنَّكَ أَنْتَ السَّمِيعُ الْعَلِيمُ ﴾**
+>
+> *« Et quand Abraham et Ismaël élevaient les assises de la Maison: “O notre Seigneur, accepte ceci de notre part! Car c'est Toi l'Audient, l'Omniscient. »*
+>
+> — **[Al-Baqarah : 127]**
+
+---
+
+## 🗿 Comment les Idoles Arrivèrent
+
+La Maison bâtie pour Allah seul finit entourée d'idoles. Comment ? Ibn 'Abbās explique d'où venaient certaines d'entre elles :
+
+> **« صَارَتِ الأَوْثَانُ الَّتِي كَانَتْ فِي قَوْمِ نُوحٍ فِي الْعَرَبِ بَعْدُ، أَمَّا وُدٌّ كَانَتْ لِكَلْبٍ بِدَوْمَةِ الْجَنْدَلِ، وَأَمَّا سُوَاعٌ كَانَتْ لِهُذَيْلٍ، وَأَمَّا يَغُوثُ فَكَانَتْ لِمُرَادٍ ثُمَّ لِبَنِي غُطَيْفٍ بِالْجُرُفِ عِنْدَ سَبَا، وَأَمَّا يَعُوقُ فَكَانَتْ لِهَمْدَانَ، وَأَمَّا نَسْرٌ فَكَانَتْ لِحِمْيَرَ، لآلِ ذِي الْكَلاَعِ. أَسْمَاءُ رِجَالٍ صَالِحِينَ مِنْ قَوْمِ نُوحٍ، فَلَمَّا هَلَكُوا أَوْحَى الشَّيْطَانُ إِلَى قَوْمِهِمْ أَنِ انْصِبُوا إِلَى مَجَالِسِهِمُ الَّتِي كَانُوا يَجْلِسُونَ أَنْصَابًا، وَسَمُّوهَا بِأَسْمَائِهِمْ فَفَعَلُوا فَلَمْ تُعْبَدْ حَتَّى إِذَا هَلَكَ أُولَئِكَ وَتَنَسَّخَ الْعِلْمُ عُبِدَتْ »**
+>
+> *« Les idoles du peuple de Noé passèrent ensuite chez les Arabes. Wadd appartint à la tribu de Kalb, à Dūmat al-Jandal ; Suwā' à Hudhayl ; Yaghūth à Murād, puis aux Banū Ghuṭayf, à al-Juruf près de Saba' ; Ya'ūq à Hamdān ; et Nasr à Ḥimyar, à la famille de Dhū al-Kalā'. C'étaient les noms d'hommes vertueux du peuple de Noé. Quand ils moururent, Satan inspira à leur peuple de dresser, aux endroits où ils s'asseyaient, des stèles qui porteraient leurs noms. Ils le firent, et elles ne furent pas adorées. Puis, quand ceux-là moururent à leur tour et que le savoir se perdit, elles furent adorées. »*
+>
+> — **[Al-Bukhari (4920)]**
+
+Le Prophète ﷺ a vu en enfer l'homme qui avait introduit ces coutumes chez les Arabes :
+
+> **« رَأَيْتُ عَمْرَو بْنَ عَامِرِ بْنِ لُحَىٍّ الْخُزَاعِيَّ يَجُرُّ قُصْبَهُ فِي النَّارِ، وَكَانَ أَوَّلَ مَنْ سَيَّبَ السَّوَائِبَ »**
+>
+> *« J'ai vu 'Amr ibn 'Āmir ibn Luḥayy al-Khuzā'ī traîner ses entrailles dans le Feu. C'est lui qui, le premier, consacra des bêtes aux idoles. »*
+>
+> — **[Al-Bukhari (3521)]**
+
+Le jour de la conquête de La Mecque, des années après la révélation, il y avait encore autour de la Maison trois cent soixante idoles. Le Prophète ﷺ les frappait d'un bâton en répétant : *« La vérité est venue et le faux s'est dissipé »* (al-Bukhārī 4287).
+
+---
+
+## 🌑 Les Coutumes de la Jāhiliyya
+
+Même le pèlerinage avait été déformé. 'Ā'isha raconte :
+
+> **« كَانَتْ قُرَيْشٌ وَمَنْ دَانَ دِينَهَا يَقِفُونَ بِالْمُزْدَلِفَةِ، وَكَانُوا يُسَمَّوْنَ الْحُمْسَ، وَكَانَ سَائِرُ الْعَرَبِ يَقِفُونَ بِعَرَفَاتٍ، فَلَمَّا جَاءَ الإِسْلاَمُ أَمَرَ اللَّهُ نَبِيَّهُ ﷺ أَنْ يَأْتِيَ عَرَفَاتٍ، ثُمَّ يَقِفَ بِهَا ثُمَّ يُفِيضَ مِنْهَا »**
+>
+> *« Quraysh, et ceux qui suivaient sa religion, se tenaient à Muzdalifa ; on les appelait les Ḥums. Tous les autres Arabes se tenaient à 'Arafāt. Quand l'islam vint, Allah ordonna à Son Prophète ﷺ de se rendre à 'Arafāt, de s'y tenir, puis d'en repartir. »*
+>
+> — **[Al-Bukhari (4520)]**
+
+C'est le sens du verset : ﴿ Ensuite déferlez par où les gens déferlèrent ﴾ [Al-Baqarah : 199]. Et Ibn 'Abbās raconte que des femmes tournaient nues autour de la Maison, jusqu'à ce que descende : ﴿ O enfants d'Adam, dans chaque lieu de Salât portez votre parure (vos habits) ﴾ [Al-A'raf : 31] (Muslim 3028).
+
+Le plus terrible, le Coran le décrit sans détour :
+
+> **﴿ وَإِذَا بُشِّرَ أَحَدُهُمْ بِالْأُنْثَىٰ ظَلَّ وَجْهُهُ مُسْوَدًّا وَهُوَ كَظِيمٌ يَتَوَارَىٰ مِنَ الْقَوْمِ مِنْ سُوءِ مَا بُشِّرَ بِهِ ۚ أَيُمْسِكُهُ عَلَىٰ هُونٍ أَمْ يَدُسُّهُ فِي التُّرَابِ ۗ أَلَا سَاءَ مَا يَحْكُمُونَ ﴾**
+>
+> *« Et lorsqu'on annonce à l'un d'eux une fille, son visage s'assombrit et une rage profonde [l'envahit]. Il se cache des gens, à cause du malheur qu'on lui a annoncé. Doit-il la garder malgré la honte ou l'enfouira-t-il dans la terre? Combien est mauvais leur jugement! »*
+>
+> — **[An-Nahl : 58-59]**
+
+Et il annonce le jour où ﴿ qu'on demandera à la fillette enterrée vivante pour quel péché elle a été tuée ﴾ [At-Takwir : 8-9].
+
+---
+
+## 🌿 Ceux qui Cherchaient Abraham
+
+Au milieu de tout cela, Zayd ibn 'Amr, dont le voyage ouvre cette leçon, cherchait autre chose : la religion d'Abraham. Et le Coran dit d'Abraham ce que lui avaient dit les deux savants :
+
+> **﴿ مَا كَانَ إِبْرَاهِيمُ يَهُودِيًّا وَلَا نَصْرَانِيًّا وَلَٰكِنْ كَانَ حَنِيفًا مُسْلِمًا وَمَا كَانَ مِنَ الْمُشْرِكِينَ ﴾**
+>
+> *« Abraham n'était ni Juif ni Chrétien. Il était entièrement soumis à Allah (Musulman). Et il n'était point du nombre des Associateurs. »*
+>
+> — **[Al 'Imran : 67]**
+
+---
+
+## 🤝 Ce qui Était Bon
+
+La Jāhiliyya n'était pas faite que de ténèbres. On demanda un jour au Prophète ﷺ quels étaient les plus nobles des gens. Il finit par répondre, au sujet des Arabes :
+
+> **« فَعَنْ مَعَادِنِ الْعَرَبِ تَسْأَلُونِي . قَالُوا نَعَمْ. قَالَ فَخِيَارُكُمْ فِي الْجَاهِلِيَّةِ خِيَارُكُمْ فِي الإِسْلاَمِ إِذَا فَقِهُوا »**
+>
+> *« "Est-ce sur les lignées des Arabes que vous m'interrogez ?" Ils dirent : "Oui." Il dit : "Les meilleurs d'entre vous dans la Jāhiliyya sont les meilleurs d'entre vous dans l'islam, s'ils acquièrent la compréhension de la religion." »*
+>
+> — **[Al-Bukhari (3374)]**
+
+Les engagements d'honneur pris avant l'islam n'ont pas été balayés non plus :
+
+> **« لاَ حِلْفَ فِي الإِسْلاَمِ وَأَيُّمَا حِلْفٍ كَانَ فِي الْجَاهِلِيَّةِ لَمْ يَزِدْهُ الإِسْلاَمُ إِلاَّ شِدَّةً »**
+>
+> *« Pas d'alliance dans l'islam ; et toute alliance conclue dans la Jāhiliyya, l'islam n'a fait que la renforcer. »*
+>
+> — **[Muslim (2530)]**
+
+---
+
+## 🐘 L'Armée de l'Éléphant
+
+La Mecque, pourtant, était protégée. Le Coran rappelle le sort d'une armée venue avec un éléphant :
+
+> **﴿ أَلَمْ تَرَ كَيْفَ فَعَلَ رَبُّكَ بِأَصْحَابِ الْفِيلِ أَلَمْ يَجْعَلْ كَيْدَهُمْ فِي تَضْلِيلٍ وَأَرْسَلَ عَلَيْهِمْ طَيْرًا أَبَابِيلَ تَرْمِيهِمْ بِحِجَارَةٍ مِنْ سِجِّيلٍ فَجَعَلَهُمْ كَعَصْفٍ مَأْكُولٍ ﴾**
+>
+> *« N'as-tu pas vu comment ton Seigneur a agi envers les gens de l'Eléphant? N'a-t-Il pas rendu leur ruse complètement vaine? et envoyé sur eux des oiseaux par volées qui leur lançaient des pierres d'argile? Et Il les a rendus semblables à une paille mâchée. »*
+>
+> — **[Al-Fil : 1-5]**
+
+Le jour de la conquête, le Prophète ﷺ le rappela lui-même :
+
+> **« إِنَّ اللَّهَ حَبَسَ عَنْ مَكَّةَ الْفِيلَ وَسَلَّطَ عَلَيْهَا رَسُولَهُ وَالْمُؤْمِنِينَ »**
+>
+> *« Allah a retenu l'Éléphant loin de La Mecque, et Il a donné pouvoir sur elle à Son Messager et aux croyants. »*
+>
+> — **[Muslim (1355)]**
+
+Et la sourate suivante dit ce que Quraysh devait à cette protection :
+
+> **﴿ لِإِيلَافِ قُرَيْشٍ إِيلَافِهِمْ رِحْلَةَ الشِّتَاءِ وَالصَّيْفِ فَلْيَعْبُدُوا رَبَّ هَٰذَا الْبَيْتِ الَّذِي أَطْعَمَهُمْ مِنْ جُوعٍ وَآمَنَهُمْ مِنْ خَوْفٍ ﴾**
+>
+> *« A cause du pacte des Coraïch, De leur pacte [concernant] les voyages d'hiver et d'été. Qu'ils adorent donc le Seigneur de cette Maison [la Ka'ba], qui les a nourris contre la faim et rassurés de la crainte! »*
+>
+> — **[Quraysh : 1-4]**
+
+---
+
+## 📚 Ce que cette Leçon Nous Apprend
+
+| Leçon | Le texte |
 |-------|----------|
-| **570** | 🐘 L'Année de l'Éléphant — Attaque d'Abraha sur La Mecque |
-| **572** | Les Perses chassent les Abyssins du Yémen |
-| **602** | Les Perses battent les Romains, occupent la Syrie |
-| **610** | 📖 Début de la Révélation |
-
-> 💡 **Contexte mondial** : Pendant que les deux empires s'épuisaient dans leurs guerres, la lumière naissait à La Mecque !
-
----
-
-## 🕌 La Situation Religieuse — Une Jâhiliyya obscure
-
-### 🗿 Le Polythéisme dominant
-
-**360 idoles** autour de la Kaaba ! Chaque tribu avait sa divinité :
-
-| Idole | Tribu | Emplacement |
-|-------|-------|-------------|
-| **Hubal** | Quraysh | À l'intérieur de la Kaaba |
-| **Al-Lât** | Thaqîf | Taïf |
-| **Al-'Uzza** | Quraysh et Kinâna | Vallée de Nakhla |
-| **Manât** | Aws et Khazraj | Qudayd |
-
-> **« Et ils ont dit : N'abandonnez pas vos divinités, n'abandonnez pas Wadd, ni Suwâ', ni Yaghûth, Ya'ûq et Nasr »**
->
-> — **[Noé : 23]**
+| 🤲 **La confiance d'une mère** | *« Alors Il ne nous abandonnera pas »* (al-Bukhārī 3364) |
+| 🗿 **Comment naît l'idolâtrie** | Des stèles en souvenir d'hommes vertueux, adorées quand le savoir se perdit (al-Bukhārī 4920) |
+| 🧭 **Chercher la vérité** | Zayd : *« Je Te prends à témoin que je suis sur la religion d'Abraham »* (al-Bukhārī 3827) |
+| 👧 **La dignité de la fille** | ﴿ Doit-il la garder malgré la honte ou l'enfouira-t-il dans la terre? Combien est mauvais leur jugement! ﴾ [An-Nahl : 59] |
+| 🤝 **Le bien d'avant reste un bien** | *« Les meilleurs d'entre vous dans la Jāhiliyya sont les meilleurs d'entre vous dans l'islam »* (al-Bukhārī 3374) |
+| 🛡️ **Allah protège Sa Maison** | *« Allah a retenu l'Éléphant loin de La Mecque »* (Muslim 1355) |
 
 ---
 
-### ✨ Les Vestiges de la Religion d'Abraham — Les Hunafâ'
+## 💭 Réflexion
 
-La péninsule n'était pas vide de monothéistes :
-
-| Hanîf | Description |
-|-------|------------|
-| **Zayd ibn 'Amr ibn Nufayl** | Refusa les idoles, chercha la religion d'Abraham |
-| **Waraqa ibn Nawfal** | Étudia les Écritures, attendait le Prophète final |
-| **Quss ibn Sâ'ida** | Orateur d'Iyâd, parla de la résurrection |
-| **Umayya ibn Abî as-Salt** | Poète, connut le monothéisme mais ne se convertit pas |
-
-> 📜 **Récit** : Zayd interrogea les Juifs et les Chrétiens sur leur religion. Ils lui dirent : **« Tu trouveras ce que tu cherches dans la religion d'Abraham »**. Il chercha jusqu'à sa mort, avant la Révélation.
+Zayd ibn 'Amr a quitté son pays et interrogé des savants pour trouver la religion d'Abraham. Le savoir qui se perd, dit Ibn 'Abbās, est ce qui a ouvert la porte aux idoles. Et vous, quel savoir voulez-vous chercher cette année, pour que votre foi ne repose pas sur l'habitude ?
 
 ---
 
-### ✝️ Juifs et Chrétiens
+## 📚 Sources et Références
 
-| Groupe | Lieu | Situation |
-|--------|------|----------|
-| **Juifs** | Yathrib, Khaybar, Taymâ' | Tribus dispersées, attendaient un prophète |
-| **Chrétiens** | Najrân, certaines tribus | Influence éthiopienne et romaine |
+| Ouvrage | Auteur |
+|---------|--------|
+| **Sahih Al-Bukhari** — n° 3364, 3374, 3521, 3827, 4287, 4520 et 4920 | Imam Al-Bukhari |
+| **Sahih Muslim** — n° 1355, 2530 et 3028 | Imam Muslim |
 
-> 💡 Les Juifs menaçaient les Arabes : **« Le temps d'un prophète approche, nous le suivrons et vous exterminerons comme 'Âd et Iram »** !
-
----
-
-## 👥 La Structure Sociale — Le Monde Tribal
-
-### 🏛️ Le Système Tribal
-
-La **tribu** était tout : identité, protection, loi.
-
-| Niveau | Exemple |
-|--------|--------|
-| **Le Peuple** | 'Adnân (Arabes arabisés) |
-| **La Tribu** | Quraysh |
-| **Le Clan** | Banû Hâshim |
-| **La Famille** | Famille d'Abdul-Muttalib |
+> 💡 **D'où viennent ces paroles ?** Chaque récit de cette leçon vient du Coran ou des *Ṣaḥīḥ* d'al-Bukhārī et de Muslim, avec son numéro. Les livres de Sîra et d'histoire ajoutent des dates, des cartes, des tableaux des empires, des poètes et des clans que les recueils authentiques ne rapportent pas : nous ne les avons pas repris. Ils placent aussi la naissance du Prophète ﷺ l'année de l'Éléphant ; le seul hadith du corpus qui le dit (at-Tirmidhī 3619) a une chaîne jugée faible par Shākir et al-Albānī. Pour aller plus loin, étudiez la Sîra auprès d'un maître : rapprochez-vous des savants et des enseignants de confiance de votre ville, et posez-leur vos questions. ﴿ Demandez donc aux gens du rappel si vous ne savez pas ﴾ [An-Nahl : 43]
 
 ---
 
-### ⚖️ Valeurs et Coutumes
-
-| Valeur | Signification | Application |
-|--------|---------------|-------------|
-| **Générosité** 🍖 | Nourrir l'invité | Ils égorgeaient des chameaux pour les étrangers |
-| **Courage** ⚔️ | Défendre la tribu | La mort plutôt que le déshonneur |
-| **'Asabiyya** 👊 | Solidarité tribale | « Soutiens ton frère, oppresseur ou opprimé » |
-| **Vengeance** 🩸 | Sang pour sang | Guerres durant des générations |
-| **Fidélité** 🤝 | Respecter les pactes | Mourir plutôt que trahir |
-
-> 📜 **La Guerre de Basûs** : Elle dura **40 ans** à cause d'une chamelle ! Voilà le niveau de l'esprit tribal.
-
----
-
-### 👩 La Condition de la Femme
-
-| Aspect | Réalité |
-|--------|--------|
-| **Héritage** | Elle n'héritait pas |
-| **Mariage** | Elle était héritée comme un bien |
-| **Les filles** | Certains les enterraient vivantes (le wa'd) |
-| **Polygamie** | Sans limite |
-
-> **« Et lorsqu'on demandera à la fillette enterrée vivante, pour quel péché elle a été tuée »**
->
-> — **[At-Takwîr : 8-9]**
-
----
-
-### 👤 L'Esclavage
-
-L'esclavage était répandu :
-- Les prisonniers de guerre devenaient esclaves
-- L'esclave n'avait aucun droit
-- Il était vendu et acheté comme une marchandise
-
-> 💡 **Parmi les opprimés** : Bilâl ibn Rabâh, 'Ammâr ibn Yâsir, Suhayb ar-Rûmî... Ceux-là seront parmi les **premiers musulmans** !
-
----
-
-## 📜 La Vie Culturelle — Éloquence et Poésie
-
-### 📜 La Langue Arabe à son apogée
-
-Les Arabes étaient fiers de trois choses :
-1. **La Langue** — L'éloquence et le discours
-2. **La Poésie** — Le dîwân des Arabes
-3. **Les Généalogies** — La préservation des origines
-
----
-
-### 🎤 Les Foires Littéraires
-
-| Foire | Lieu | Activité |
-|-------|------|----------|
-| **Sûq 'Ukâz** | Près de Taïf | Concours poétiques, discours, commerce |
-| **Sûq Dhû al-Majâz** | Près de 'Arafat | Commerce pendant le pèlerinage |
-| **Sûq Majanna** | Près de La Mecque | Littérature et commerce |
-
-> 📜 **La Scène** : À 'Ukâz, le poète se levait et déclamait son poème. S'il plaisait, il était **suspendu à la Kaaba** : les Mu'allaqât (les Sept Suspendues) !
-
----
-
-### 🏆 Les Grands Poètes de la Jâhiliyya
-
-| Poète | Surnom | Mu'allaqa |
-|-------|--------|----------|
-| **Imru' al-Qays** | Le Roi Égaré | « Arrêtons-nous et pleurons le souvenir d'une bien-aimée... » |
-| **'Antara ibn Shaddâd** | Le Chevalier des Arabes | « Les poètes ont-ils laissé quelque chose à dire... » |
-| **Zuhayr ibn Abî Sulmâ** | Le Sage des Poètes | « D'Umm Awfâ, est-ce une trace qui ne parle plus... » |
-| **Labîd ibn Rabî'a** | Le Sage | « Les demeures sont effacées... » — Il se convertit ! |
-
-> 💡 **Labîd** se convertit et cessa la poésie. Il dit : **« Allah m'a donné la sourate al-Baqara à la place de la poésie »** !
-
----
-
-## 📊 Tableau Comparatif : Arabes vs Empires
-
-| Aspect | 🏛️ Romains | 🔥 Perses | 🏜️ Arabes |
-|--------|-----------|----------|----------|
-| **Système** | Empire centralisé | Monarchie absolue | Tribus dispersées |
-| **Religion** | Christianisme (divisé) | Zoroastrisme | Polythéisme varié |
-| **Culture** | Gréco-romaine | Perse antique | Orale bédouine |
-| **Économie** | Agriculture et commerce | Agriculture et pouvoir | Élevage et commerce |
-| **Armée** | Armée régulière | Armée régulière | Raids tribaux |
-
-> 💡 **Le Paradoxe** : De ces tribus « dispersées » sortira une génération qui vaincra **les deux empires** en moins de 30 ans !
-
----
-
-## 🕋 La Mecque — Le Cœur de la Péninsule
-
-### 🏛️ Le Statut de Quraysh
-
-| Raison | Explication |
-|--------|-------------|
-| **Gardiens de la Kaaba** | Ils servent la Maison Sacrée |
-| **La Siqâya et la Rifâda** | Ils abreuvent et nourrissent les pèlerins |
-| **Le Haram** | Sécurité pour tous à La Mecque |
-| **L'Îlâf** | Accords commerciaux avec tous |
-
----
-
-### 👨‍👩‍👦‍👦 Les Clans de Quraysh
-
-| Clan | Chef | Rôle |
-|------|------|------|
-| **Banû Hâshim** | Abdul-Muttalib | La Siqâya et la Rifâda |
-| **Banû Umayya** | Abû Sufyân | Commerce et influence |
-| **Banû Makhzûm** | Al-Walîd ibn al-Mughîra | Cavalerie et guerre |
-| **Banû 'Abd ad-Dâr** | 'Uthmân ibn Talha | La Hijâba (clé de la Kaaba) |
-
-> 💡 Des **Banû Hâshim** naîtra le meilleur des hommes ﷺ !
-
----
-
-## 🐘 L'Année de l'Éléphant — Un Signe d'Allah
-
-### 📅 L'Événement (570)
-
-| Étape | Ce qui s'est passé |
-|-------|-------------------|
-| **La Cause** | Abraha al-Ashram construit l'église al-Qullays à Sanaa |
-| **La Jalousie** | Les Arabes vont à La Mecque, pas à son église |
-| **La Décision** | Il mène une armée avec un éléphant pour détruire la Kaaba |
-| **L'Arrivée** | Il atteint les environs de La Mecque, prend les chameaux d'Abdul-Muttalib |
-| **La Négociation** | Abdul-Muttalib demande seulement ses chameaux : « La Maison a un Seigneur qui la protégera » |
-| **Le Miracle** | Des oiseaux Abâbîl les bombardent de pierres d'argile |
-
-> **« N'as-tu pas vu comment ton Seigneur a agi envers les gens de l'Éléphant ? N'a-t-Il pas rendu leur ruse complètement vaine ? Et envoyé sur eux des oiseaux par volées, qui leur lançaient des pierres d'argile ? Il les a rendus semblables à de la paille mâchée »**
->
-> — **[Sourate al-Fîl]**
-
----
-
-### ⭐ La Sagesse Divine
-
-| Signification | Sens |
-|---------------|------|
-| **Protection de la Maison** | Allah préserve la Kaaba pour ce qui vient |
-| **Préparation des cœurs** | Les Arabes témoignent de la puissance d'Allah |
-| **Le Timing** | La même année naîtra le Prophète ﷺ ! |
-
-> 💡 **Préparation divine** : Allah protège la Kaaba d'une armée immense, pour que naisse celui qui la purifiera des idoles !
-
----
-
-## ❓ Questions de Réflexion
-
-1. **Pourquoi** Allah a-t-Il choisi d'envoyer le Sceau des Prophètes en ce lieu et en ce temps ?
-
-2. **Comment** le message de l'Islam transformera-t-il tout ce que nous avons vu de la Jâhiliyya ?
-
-3. **Quelles** similitudes voyez-vous entre le monde d'aujourd'hui et le monde avant la Révélation ?
-
----
-
-## 📝 Résumé des Points Clés
-
-| Point | À retenir |
-|-------|----------|
-| 1️⃣ | La Péninsule Arabique était **entre deux empires** en guerre |
-| 2️⃣ | **La Mecque** était un centre commercial et religieux (la Kaaba) |
-| 3️⃣ | Le **polythéisme** dominait, mais des vestiges du **monothéisme d'Abraham** existaient |
-| 4️⃣ | La **tribu** était la base de la société, et l'esprit tribal sa loi |
-| 5️⃣ | **L'Année de l'Éléphant** (570) — Un signe divin avant la naissance du Prophète ﷺ |
-
----
-
-## 📚 Sources
-
-| Livre | Auteur |
-|-------|--------|
-| *As-Sîra an-Nabawiyya* | Ibn Hishâm |
-| *Ar-Rahîq al-Makhtûm* | Al-Mubârakfûrî |
-| *Fiqh as-Sîra* | Muhammad Sa'îd Ramadân al-Bûtî |
-| *Al-Bidâya wa an-Nihâya* | Ibn Kathîr |
-
----
-
-**Dans la prochaine leçon :** 🌟 La Naissance du Prophète ﷺ — La Lumière illumine le monde
-
----
-
-**Et Allah sait mieux**
-
-**رَبِّ زِدْنِي عِلْمًا**
+**والله أعلم**
 `

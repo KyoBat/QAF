@@ -1,362 +1,105 @@
 /**
- * Seerah - Lesson 004: The Truthful Young Man
- * English Content — Revised version (without overlap with lesson 005)
+ * Lesson 004 — The Truthful Young Man
+ * Module 1: Before the Revelation
+ * English version: authentic opening scene, numbered reports from the authentic collections
  */
 
-export const content = `# 💎 The Truthful Young Man — A Reputation Before Prophethood
+export const content = `# 🤝 The Truthful Young Man: "We Did Not Accuse Him of Lying"
 
-> **"There has certainly come to you a Messenger from among yourselves. Grievous to him is what you suffer; he is concerned over you and to the believers is kind and merciful"**
+> Abū Sufyān, leader of Quraysh and avowed enemy of the Prophet ﷺ, is trading in Syria with a caravan. The emperor Heraclius summons him to Īliyā', Jerusalem. Surrounded by the great men of Rome, he wants to know who this man of Arabia is who claims to be a prophet. He places Abū Sufyān's companions behind him: if he lies, let them contradict him. Abū Sufyān would later admit: *"By Allah, were it not for the shame of having a lie reported of me, I would have lied about him."* (al-Bukhārī 7)
+
+> **« فَهَلْ كُنْتُمْ تَتَّهِمُونَهُ بِالْكَذِبِ قَبْلَ أَنْ يَقُولَ مَا قَالَ قُلْتُ لاَ. قَالَ فَهَلْ يَغْدِرُ قُلْتُ لاَ، وَنَحْنُ مِنْهُ فِي مُدَّةٍ لاَ نَدْرِي مَا هُوَ فَاعِلٌ فِيهَا. قَالَ وَلَمْ تُمْكِنِّي كَلِمَةٌ أُدْخِلُ فِيهَا شَيْئًا غَيْرُ هَذِهِ الْكَلِمَةِ »**
 >
-> — **[At-Tawba: 128]**
+> *"He asked: 'Did you accuse him of lying before he said what he said?' I said: 'No.' He asked: 'Does he betray his commitments?' I said: 'No. We are in a truce with him, and we do not know what he will do in it.' Abū Sufyān said: 'I found no other word into which I could slip something against him, except that one.'"*
+>
+> — **[Al-Bukhari (7)]**
+
+Even his enemy, looking for a flaw, could not accuse him of lying. This lesson speaks of the forty years before the revelation, through what was said of him by those who knew him.
 
 ---
 
-## 📖 Introduction
+## 🗣️ "He Would Not Lie about Allah"
 
-### A Different Young Man in Jahiliyya Society
+Having heard everything, Heraclius drew his conclusions, one by one. On this point, he said:
 
-In a society built on trade and deception...
+> **« وَسَأَلْتُكَ هَلْ كُنْتُمْ تَتَّهِمُونَهُ بِالْكَذِبِ قَبْلَ أَنْ يَقُولَ مَا قَالَ فَذَكَرْتَ أَنْ لاَ، فَقَدْ أَعْرِفُ أَنَّهُ لَمْ يَكُنْ لِيَذَرَ الْكَذِبَ عَلَى النَّاسِ وَيَكْذِبَ عَلَى اللَّهِ »**
+>
+> *"I asked you whether you accused him of lying before he said what he said, and you answered no. So I understood that he would not refrain from lying to people and then lie about Allah."*
+>
+> — **[Al-Bukhari (7)]**
 
-Where lying is a tool for success...
-
-**A different young man appeared** — he does not lie, does not cheat, does not betray...
-
-Until the people nicknamed him: **As-Sadiq Al-Amin** ﷺ
+And what did he command them? Abū Sufyān himself summed it up before the emperor: *"He commands us to pray, to be truthful, to be chaste and to keep the ties of kinship"* (al-Bukhārī 7).
 
 ---
 
-## 🏷️ The Nicknames Before Revelation
+## ⛰️ "We Have Never Known Anything from You but the Truth"
 
-### 📊 Two Grand Titles
+On the day he called Quraysh from the top of aṣ-Ṣafā, he began by asking whether they would believe him if he told them of an army in the valley. Their answer was unanimous: *"We have never known anything from you but the truth"* (al-Bukhārī 4770). A whole life spent among them had given them the proof. And the Quran has him say:
 
-| Title | Meaning | Reason |
-|-------|---------|--------|
-| **As-Sadiq** | The Truthful One | No lie was ever known from him |
-| **Al-Amin** | The Trustworthy One | People entrusted him with all their deposits |
+> **﴿ قُلْ لَوْ شَاءَ اللَّهُ مَا تَلَوْتُهُ عَلَيْكُمْ وَلَا أَدْرَاكُمْ بِهِ ۖ فَقَدْ لَبِثْتُ فِيكُمْ عُمُرًا مِنْ قَبْلِهِ ۚ أَفَلَا تَعْقِلُونَ ﴾**
+>
+> *"Say, “If Allah had willed, I would not have recited it to you, nor would He have made it known to you, for I had remained among you a lifetime before it. Then will you not reason?”"*
+>
+> — **[Yunus : 16]**
+
+A lifetime: forty years (al-Bukhārī 3851) during which no one had caught him out.
 
 ---
 
-### 💬 Testimony of the Meccans
+## 🏠 What Khadīja Knew
 
-> 📜 **The Scene**: A man from Quraysh asked:
->
-> **"Who is the most truthful of people?"**
->
-> They answered with one voice: **"Muhammad ibn Abdillah!"**
->
-> He said: **"And who is the most trustworthy?"**
->
-> They said: **"Muhammad ibn Abdillah!"**
+The one who knew him best, his wife, described him on the evening of the first revelation:
 
-> 💡 **The Amazing Part**: Even his enemies after the Revelation entrusted him with their deposits! When he migrated to Medina, he left Ali to return the deposits to their owners!
+> **« كَلاَّ وَاللَّهِ مَا يُخْزِيكَ اللَّهُ أَبَدًا، إِنَّكَ لَتَصِلُ الرَّحِمَ، وَتَحْمِلُ الْكَلَّ، وَتَكْسِبُ الْمَعْدُومَ، وَتَقْرِي الضَّيْفَ، وَتُعِينُ عَلَى نَوَائِبِ الْحَقِّ »**
+>
+> *"No, by Allah! Allah will never disgrace you. You keep the ties of kinship, you carry the burden of the one who cannot manage, you give to the one who has nothing, you honour your guest, and you support those struck by hardship."*
+>
+> — **[Al-Bukhari (3)]**
+
+These are the habits of a man she watched live: she lists them as proofs.
 
 ---
 
-## 💼 Commerce — The School of Virtue
+## 🌟 A Great Character
 
-### 🐪 Beginning of Commercial Career
+Allah Himself bore witness to his character:
 
-| Information | Detail |
-|-------------|--------|
-| **Age** | Started trading young |
-| **Capital** | He had no money, worked through mudharaba |
-| **Mudharaba** | Trading with others' money for a share of profit |
-| **Reputation** | So honest that businesswomen sought him out |
+> **﴿ وَإِنَّكَ لَعَلَىٰ خُلُقٍ عَظِيمٍ ﴾**
+>
+> *"And indeed, you are of a great moral character."*
+>
+> — **[Al-Qalam : 4]**
 
 ---
 
-### 📊 Qualities of Muhammad ﷺ as a Trader
+## 📚 What this Lesson Teaches Us
 
-| Quality | Manifestation |
-|---------|---------------|
-| **Truthfulness in description** | Describes goods as they are, hides no defect |
-| **Honesty with money** | Returns every dirham to its owner |
-| **Keeping promises** | If he promises, he fulfills |
-| **Good manners** | Kind to seller and buyer |
-| **Leniency** | Accepts returns, cancels sales for those who regret |
-
----
-
-### 📜 Story of Leniency
-
-> **The Situation**: A man sold goods to Muhammad ﷺ...
->
-> Then came regretting, wanting them back...
->
-> **Muhammad ﷺ returned them** without argument!
->
-> And he said after the Revelation: **"May Allah have mercy on a servant who is lenient when selling, lenient when buying, lenient when demanding, lenient when paying"**
->
-> [Reported by al-Bukhari]
-
----
-
-## ✨ Qualities of Muhammad ﷺ Before Revelation
-
-### 🌟 Moral Qualities
-
-| Quality | Proof |
-|---------|-------|
-| **Truthfulness** | No lie known from him |
-| **Trustworthiness** | People entrusted him with their deposits |
-| **Chastity** | He never approached indecencies |
-| **Modesty** | More modest than a virgin in her chamber |
-| **Generosity** | He gave without counting |
-| **Courage** | He did not fear for the truth |
-| **Forbearance** | He did not get angry for himself |
-| **Justice** | He oppressed no one |
-
----
-
-### 🚫 What He Was Protected From
-
-| Jahiliyya Practices | Muhammad's ﷺ Position |
-|---------------------|----------------------|
-| **Idol worship** | He never prostrated to them |
-| **Drinking alcohol** | He never drank |
-| **Fornication** | Allah preserved him |
-| **Lying** | He never lied |
-| **Betrayal** | He never betrayed |
-| **Gambling** | He never gambled |
-| **Eating what was sacrificed to idols** | Complete refusal |
-
----
-
-### 💫 Story of Divine Protection
-
-> **The Hadith**: The Prophet ﷺ said:
->
-> **"I was never tempted by what the people of Jahiliyya were tempted by, except twice, and Allah protected me from it both times"**
->
-> **The First Time**: He wanted to stay up at night like the young men, but Allah struck him with sleep until the sun woke him!
->
-> **The Second Time**: He tried again, and the same thing happened!
->
-> He ﷺ said: **"I was never tempted by evil after that"**
-
----
-
-## 💬 Contemporary Testimonies
-
-### 📜 Testimony of Abu Talib
-
-> **Abu Talib said**:
->
-> **"By Allah, I have never seen a companion or friend better than Muhammad"**
-
----
-
-### 📜 Testimony of Khadija (on the Day of Revelation)
-
-> **Khadija said**:
->
-> **"Never! By Allah, Allah will never disgrace you!"**
->
-> **"You maintain family ties, you bear the burden of others, you give to the destitute, you receive guests, you help in the calamities of life"**
->
-> [Sahih al-Bukhari]
-
-> 💡 **Note**: She relied on his character **before Prophethood** to affirm that Allah would never disgrace him!
-
----
-
-### 📜 Testimony of Heraclius (Emperor of Byzantium)
-
-After questioning Abu Sufyan about Muhammad ﷺ:
-
-> **Heraclius**: "Did you accuse him of lying before he said what he said?"
->
-> **Abu Sufyan**: "No"
->
-> **Heraclius**: "I knew then that he would not abandon lying to people only to lie about Allah!"
->
-> [Sahih al-Bukhari]
-
----
-
-## ⚔️ The War of Fijar — Witness, Not Warrior
-
-### 📅 Historical Context
-
-| Information | Detail |
-|-------------|--------|
-| **Date** | Around 580-590 CE (he was 14-20 years old) |
-| **Name** | Called "Fijar" (the Sacrilegious) because it occurred during the sacred months |
-| **Parties** | Quraysh and Kinana against Qays 'Aylan (Hawazin) |
-| **Cause** | A man from Kinana killed a man from Hawazin |
-| **Duration** | Several years of intermittent conflict |
-
----
-
-### 📜 Muhammad's ﷺ Position
-
-> **The Hadith**: The Prophet ﷺ said about the War of Fijar:
->
-> **"I used to collect arrows for my uncles"**
->
-> — Meaning: he gathered fallen arrows and handed them to them
-
-> 💡 **The Meaning**: He did not fight himself! He was only a **witness** and **helper**, collecting arrows for his uncles without directly participating in combat.
-
----
-
-### 📊 Significance of His Position
-
-| Significance | Explanation |
-|--------------|-------------|
-| **Present without fighting** | Though of fighting age, he did not take up arms |
-| **Family assistance** | He fulfilled his family duty without shedding blood |
-| **Aversion to injustice** | He hated violence and tribal wars |
-| **Early wisdom** | He understood these wars were pointless |
-
----
-
-## 🤝 Hilf al-Fudul — The First Human Rights Charter
-
-### 📅 Context
-
-| Information | Detail |
-|-------------|--------|
-| **Date** | Right after the War of Fijar (around 590 CE) |
-| **Location** | House of 'Abdullah ibn Jud'an |
-| **Cause** | A Yemeni was robbed by al-'As ibn Wa'il |
-| **Founders** | Banu Hashim, Banu al-Muttalib, Banu Asad, Banu Zuhra, Banu Taym |
-
----
-
-### 📜 The Story of Injustice
-
-> **The Scene**: A man from Yemen came to Mecca with merchandise...
->
-> **Al-'As ibn Wa'il** as-Sahmi bought it from him...
->
-> Then **refused to pay him**!
->
-> The man stood near the Ka'ba and cried out:
->
-> **"O clan of Fihr! An oppressed man whose goods are in Mecca, far from home and kin"**
->
-> **"And Muhammad between the curtain and the Stone! Have the honor not to let him be oppressed!"**
->
-> The nobles of Quraysh were outraged!
-
----
-
-### 📜 Text of the Pact
-
-They gathered at Ibn Jud'an's house and swore:
-
-> **"By Allah, we shall be one hand against the oppressor"**
->
-> **"Until we restore the right to the oppressed"**
->
-> **"As long as the sea wets wool!"**
->
-> — Meaning: forever
-
----
-
-### ✨ Muhammad's ﷺ Position
-
-> **The Hadith**: The Prophet ﷺ said **after the Revelation**:
->
-> **"I witnessed in the house of 'Abdullah ibn Jud'an a pact that I would not exchange for red camels"**
->
-> **"And if I were called to it in Islam, I would respond"**
->
-> [Reported by al-Bayhaqi, authenticated by al-Albani]
-
-> 💡 **The Remarkable**: The Prophet ﷺ endorsed this pact **after** Islam! This proves that justice is a permanent Islamic value.
-
----
-
-### 📊 Principles of Hilf al-Fudul
-
-| Principle | Meaning |
-|-----------|---------|
-| **Helping the oppressed** | Regardless of religion or tribe |
-| **Resisting oppression** | Standing against oppressors even if powerful |
-| **Protecting the stranger** | Defending the rights of non-Meccans |
-| **Permanent commitment** | An eternal oath that does not change |
-| **Cooperation for good** | Union of tribes for righteousness |
-
----
-
-### 🎓 Why Is It Called "Hilf al-Fudul"?
-
-| Opinion | Explanation |
-|---------|-------------|
-| **First opinion** | Named after men called "al-Fadl" who participated |
-| **Second opinion** | Because it is a pact of "virtues" (fada'il) |
-| **Third opinion** | For its "surplus" (fadl) of good compared to other pacts |
-
----
-
-### 💎 Lessons from Hilf al-Fudul
-
-| Lesson | Application Today |
-|--------|-------------------|
-| **Justice for all** | Human rights are indivisible |
-| **Alliance for good** | Civil and social cooperation |
-| **Confronting injustice** | Not staying silent against wrong |
-| **Values before religion** | Some principles are universal and innate |
-| **Continuity** | Moral commitments do not expire |
-
----
-
-## 📊 Summary: Why Are These Qualities Important?
-
-| Reason | Wisdom |
-|--------|--------|
-| **Argument against Quraysh** | They cannot accuse him of lying when they know his truthfulness |
-| **Preparation for Prophethood** | Prophets must be exemplary even before their mission |
-| **Model for humanity** | Even before Revelation, he was the best in character |
-| **Proof of divine protection** | Allah protects His prophets even before their mission |
-
----
-
-## 📝 Summary of Key Points
-
-| Point | Remember |
+| Lesson | The text |
 |-------|----------|
-| 1️⃣ | Nicknamed **As-Sadiq Al-Amin** before Revelation — by Quraysh consensus |
-| 2️⃣ | Worked in **trade through mudharaba** and was known for trustworthiness |
-| 3️⃣ | **Never prostrated to an idol**, never drank alcohol |
-| 4️⃣ | **War of Fijar**: witness only, collected arrows for his uncles |
-| 5️⃣ | **Hilf al-Fudul**: endorsed by the Prophet ﷺ after Islam |
-| 6️⃣ | His character was an **argument** used by Khadija and Heraclius |
+| 🗣️ **Truthfulness, recognised even by the enemy** | *"Did you accuse him of lying? — No."* (al-Bukhārī 7) |
+| ⚖️ **Whoever does not lie to people does not lie about Allah** | Heraclius's conclusion (al-Bukhārī 7) |
+| 🤝 **Keeping one's commitments** | *"Does he betray his commitments? — No."* (al-Bukhārī 7) |
+| 🏠 **Character shows at home** | Khadīja lists his habits as proofs (al-Bukhārī 3) |
+| 📖 **A whole life as an argument** | ﴿ for I had remained among you a lifetime before it ﴾ [Yunus : 16] |
+| 🌟 **Allah's testimony** | ﴿ And indeed, you are of a great moral character ﴾ [Al-Qalam : 4] |
 
 ---
 
-## ❓ Questions for Reflection
+## 💭 Reflection
 
-1. **Why** did people trust Muhammad ﷺ despite his poverty?
-
-2. **How** did his reputation contribute to the success of his later mission?
-
-3. **What** can we learn from his business ethics today?
-
-4. **Why** did the Prophet ﷺ endorse Hilf al-Fudul after Islam?
-
-5. **How** can we apply the principles of Hilf al-Fudul in our societies today?
+When Heraclius looked for a flaw, Abū Sufyān, who wanted nothing more than to disparage him, found none. A reputation is not built on the day it is needed. And you, what would those who are around you every day say of you, if they were asked?
 
 ---
 
-## 📚 Sources
+## 📚 Sources and References
 
-| Book | Author |
+| Work | Author |
 |------|--------|
-| *Sahih al-Bukhari* | Hadiths of Khadija and Heraclius |
-| *As-Sira an-Nabawiyya* | Ibn Hisham |
-| *Ar-Rahiq al-Makhtum* | Al-Mubarakfuri |
+| **Sahih Al-Bukhari** — no. 3, 7, 3851 and 4770 | Imam Al-Bukhari |
+
+> 💡 **Where do these words come from?** Every account in this lesson comes from the Quran or from the *Ṣaḥīḥ* of al-Bukhārī, with its number. The nickname "al-Amīn" and the arbitration over the Black Stone are found only in books of Sīra and history (al-Azraqī, aṭ-Ṭabarī); the hadith of the partner who "neither evaded nor disputed" (Abū Dāwūd 4836) is graded weak by al-Arna'ūṭ and Zubayr 'Alī Zay; the trading journey for Khadīja with Maysara, the war of Fijār and the Ḥilf al-Fuḍūl come from the books of Sīra. We have not included them. To go further, study the Sīra with a teacher: draw close to the scholars and trusted teachers of your town, and put your questions to them. ﴿ So ask the people of the message if you do not know ﴾ [An-Nahl : 43]
 
 ---
 
-**In the next lesson:** 💍 The Marriage to Khadija — How They Met and Married
-
----
-
-**And Allah knows best**
-
-**رَبِّ زِدْنِي عِلْمًا**
+**والله أعلم**
 `
