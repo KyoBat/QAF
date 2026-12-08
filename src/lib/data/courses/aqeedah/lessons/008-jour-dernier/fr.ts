@@ -1,120 +1,41 @@
 /**
  * Aqeedah - Leçon 008: La foi au Jour Dernier
- * Contenu en Français - Approche Savante et Qualitative
+ * Contenu en Français — version vérifiée (Coran, al-Bukhārī, Muslim, Abū Dāwūd, at-Tirmidhī)
  */
 
 export const content = `# 📜 الإيمان باليوم الآخر — La Foi au Jour Dernier
 
-<div class="scene-box">
-
-**🌅 PROLOGUE : Le jour où le soleil sera à un mille des têtes**
-
-*Ce jour-là, le soleil ne se lèvera pas à l'est. Il sera suspendu au-dessus des têtes, si proche que les créatures baigneront dans leur propre sueur...*
-
-**Le Prophète ﷺ :** « **تُدْنَى الشَّمْسُ يَوْمَ الْقِيَامَةِ مِنَ الْخَلْقِ حَتَّى تَكُونَ مِنْهُمْ كَمِقْدَارِ مِيلٍ** — Le soleil sera rapproché des créatures au point d'être à un **mille** d'elles. »
-
-**Le Prophète ﷺ :** « Les gens seront dans leur sueur selon leurs œuvres : pour certains **jusqu'aux chevilles**, pour d'autres **jusqu'aux genoux**, pour d'autres **jusqu'à la taille**, et pour d'autres la sueur leur servira de **bride**. »
-
-*(Sahih Muslim 2864)*
-
-*Ce jour-là, les morts sortiront de leurs tombes. Les cieux se fendront. Les montagnes deviendront poussière. Chaque âme se tiendra **seule** devant Allah...*
-
-*Personne ne connaît la date. Pas les anges. Pas les prophètes. Pas même Muhammad ﷺ.*
-
-> ﴿يَسْأَلُونَكَ عَنِ السَّاعَةِ أَيَّانَ مُرْسَاهَا ۖ قُلْ إِنَّمَا عِلْمُهَا عِندَ رَبِّي﴾
->
-> *« Ils t'interrogent sur l'Heure : 'Quand arrivera-t-elle ?' Dis : 'Sa connaissance est auprès de mon Seigneur seul.' »* [Al-A'raf : 187]
-
-</div>
-
-> La foi au Jour Dernier est le **cinquième pilier de la foi**. C'est le jour de la justice absolue, où chaque atome de bien et de mal sera pesé.
+> Un Bédouin s'approche du Prophète ﷺ et lui pose la question que tout le monde se pose : *« Quand viendra l'Heure ? »* Le Prophète ﷺ lui répond par une autre question : *« Et qu'as-tu préparé pour elle ? »* L'homme dit : *« Rien de grand… sinon que j'aime Allah et Son Messager. »* Le Prophète ﷺ dit : *« Tu seras avec ceux que tu aimes. »* Anas raconte : *« Rien ne nous a autant réjouis que cette parole »* (al-Bukhārī 3688, Muslim 2639).
 
 ---
 
-## 📖 Le Hadith Fondateur
+## 📖 Le Cinquième Pilier de la Foi
 
-<div class="quote-box">
+> **« أَنْ تُؤْمِنَ بِاللَّهِ وَمَلاَئِكَتِهِ وَكُتُبِهِ وَرُسُلِهِ وَالْيَوْمِ الآخِرِ وَتُؤْمِنَ بِالْقَدَرِ خَيْرِهِ وَشَرِّهِ »**
+> *« Que tu croies en Allah, en Ses anges, en Ses Livres, en Ses messagers et au Jour dernier, et que tu croies au destin, en son bien et en son mal. »*
+> — Muslim (8)
 
-**📜 Du Hadith de Jibril عليه السلام**
+Nul ne sait quand il viendra :
 
-Le Prophète ﷺ a dit, décrivant les piliers de la foi :
-
-> **« أَنْ تُؤْمِنَ بِاللَّهِ وَمَلَائِكَتِهِ وَكُتُبِهِ وَرُسُلِهِ وَالْيَوْمِ الْآخِرِ... »**
->
-> *« Que tu croies en Allah, en Ses anges, en Ses Livres, en Ses Messagers, et au **Jour Dernier**... »*
-
-*(Sahih Muslim 8)*
-
-</div>
+> **﴿ يَسْأَلُونَكَ عَنِ السَّاعَةِ أَيَّانَ مُرْسَاهَا ۖ قُلْ إِنَّمَا عِلْمُهَا عِنْدَ رَبِّي ﴾**
+> *« Ils t'interrogent sur l'Heure: «Quand arrivera-t-elle?» Dis: «Seul mon Seigneur en a connaissance. »* [Al-A'raf : 187]
 
 ---
 
-## 📚 Les Noms du Jour Dernier dans le Coran
+## 1️⃣ La Mort et la Tombe
 
-| Nom Arabe | Translittération | Signification |
-|-----------|------------------|---------------|
-| يوم القيامة | Yawm Al-Qiyama | Le Jour de la Résurrection |
-| يوم البعث | Yawm Al-Ba'th | Le Jour du Réveil |
-| يوم الدين | Yawm Ad-Din | Le Jour de la Rétribution |
-| يوم الحساب | Yawm Al-Hisab | Le Jour du Compte |
-| يوم الفصل | Yawm Al-Fasl | Le Jour de la Séparation |
-| الساعة | As-Sa'a | L'Heure |
-| الحاقة | Al-Haqqa | L'Inévitable |
-| القارعة | Al-Qari'a | Le Fracas |
-| الطامة الكبرى | At-Tamma Al-Kubra | Le Grand Cataclysme |
-| يوم الحسرة | Yawm Al-Hasra | Le Jour du Regret |
-
----
-
-## 🌳 Les Étapes du Jour Dernier
-
-<!-- DIAGRAM:aqeedah-jour-dernier-stages -->
-
----
-
-## 1️⃣ La Mort et l'Épreuve de la Tombe
-
-### La Réalité Incontournable
-
-> ﴿كُلُّ نَفْسٍ ذَائِقَةُ الْمَوْتِ ۗ ثُمَّ إِلَيْنَا تُرْجَعُونَ﴾
->
-> *« Toute âme **goûtera** la mort. Ensuite, c'est vers Nous que vous serez ramenés. »* [Al-'Ankabut : 57]
-
-### L'Interrogatoire dans la Tombe
+> **﴿ كُلُّ نَفْسٍ ذَائِقَةُ الْمَوْتِ ﴾**
+> *« Toute âme goûtera la mort. »* [Al 'Imran : 185]
 
 <div class="scene-box">
 
-**📜 LES QUESTIONS DE MUNKAR ET NAKIR**
+**🕯️ LES TROIS QUESTIONS**
 
-*La tombe se referme. L'obscurité envahit tout. Deux anges terrifiants apparaissent...*
+*Al-Barā' ibn 'Āzib rapporte la description qu'en fit le Prophète ﷺ : deux anges viennent au défunt, le font asseoir et lui demandent : « Qui est ton Seigneur ? » Il répond : « Mon Seigneur est Allah. » — « Quelle est ta religion ? » — « Ma religion est l'Islam. » — « Qui est cet homme qui a été envoyé parmi vous ? » — « C'est le Messager d'Allah. » Alors :*
 
-**Munkar et Nakir :** « **مَنْ رَبُّكَ؟** — Qui est ton Seigneur ? »
-
-*Le croyant répond avec assurance :*
-
-**Le croyant :** « رَبِّيَ اللَّهُ — Mon Seigneur est Allah. »
-
-**Les anges :** « **مَا دِينُكَ؟** — Quelle est ta religion ? »
-
-**Le croyant :** « دِينِيَ الْإِسْلَامُ — Ma religion est l'Islam. »
-
-**Les anges :** « **مَا هَذَا الرَّجُلُ الَّذِي بُعِثَ فِيكُمْ؟** — Qui est cet homme qui a été envoyé parmi vous ? »
-
-**Le croyant :** « هُوَ رَسُولُ اللَّهِ ﷺ — C'est le Messager d'Allah ﷺ. »
-
-*Une voix du ciel :*
-
-> **« صَدَقَ عَبْدِي، فَأَفْرِشُوهُ مِنَ الْجَنَّةِ، وَافْتَحُوا لَهُ بَابًا إِلَى الْجَنَّةِ »**
->
-> *« Mon serviteur a dit vrai ! Étendez-lui un lit du Paradis et ouvrez-lui une porte vers le Paradis. »*
-
-*Quant à l'hypocrite ou au mécréant...*
-
-**L'hypocrite :** *(balbutiant)* « هَاهْ هَاهْ، لَا أَدْرِي... Je ne sais pas... Je disais ce que les gens disaient... »
-
-*Sa tombe se resserre sur lui jusqu'à ce que ses côtes s'entrecroisent...*
-
-*(Sahih Muslim 2870, Abu Dawud 4753)*
+> **« فَيُنَادِي مُنَادٍ مِنَ السَّمَاءِ أَنْ قَدْ صَدَقَ عَبْدِي فَأَفْرِشُوهُ مِنَ الْجَنَّةِ، وَافْتَحُوا لَهُ بَابًا إِلَى الْجَنَّةِ »**
+> *« Un crieur appelle du ciel : « Mon serviteur a dit vrai : étendez-lui une couche du Paradis, et ouvrez-lui une porte vers le Paradis. » »*
+> — Abu Dawud (4753)
 
 </div>
 
@@ -122,34 +43,21 @@ Le Prophète ﷺ a dit, décrivant les piliers de la foi :
 
 ## 2️⃣ Les Signes de l'Heure
 
-### 🔷 Les Signes Mineurs (déjà survenus ou en cours)
+### 🔷 Des signes annoncés par le Prophète ﷺ
 
-| Signe | Statut |
-|-------|--------|
-| Mission du Prophète ﷺ | ✅ Passé |
-| Mort du Prophète ﷺ | ✅ Passé |
-| Conquête de Jérusalem | ✅ Passé |
-| Apparition des Khawarij | ✅ Passé |
-| Propagation de l'ignorance | 🔄 En cours |
-| Augmentation des tremblements de terre | 🔄 En cours |
-| Construction de hauts bâtiments | 🔄 En cours |
-| Le temps passera vite | 🔄 En cours |
+| Signe | Preuve |
+|:--|:--|
+| Sa propre mort, puis la conquête de Jérusalem | al-Bukhārī 3176 |
+| La science retirée, les tremblements de terre nombreux, le temps qui se resserre, les meurtres nombreux | al-Bukhārī 1036 |
+| Les bergers qui rivalisent dans la hauteur des constructions | Muslim 8 |
 
-### 🔷 Les Signes Majeurs (à venir)
+### 🔷 Les dix grands signes
 
-<div class="quote-box">
+> **« إِنَّهَا لَنْ تَقُومَ حَتَّى تَرَوْنَ قَبْلَهَا عَشْرَ آيَاتٍ »**
+> *« Elle ne viendra pas avant que vous ne voyiez dix signes. »*
+> — Muslim (2901)
 
-**📜 Les Dix Signes Majeurs**
-
-Le Prophète ﷺ a dit :
-
-> **« لَا تَقُومُ السَّاعَةُ حَتَّى تَرَوْا عَشْرَ آيَاتٍ: الدُّخَانَ، وَالدَّجَّالَ، وَالدَّابَّةَ، وَطُلُوعَ الشَّمْسِ مِنْ مَغْرِبِهَا، وَنُزُولَ عِيسَى ابْنِ مَرْيَمَ، وَيَأْجُوجَ وَمَأْجُوجَ، وَثَلَاثَةَ خُسُوفٍ... وَنَارٌ تَخْرُجُ مِنَ الْيَمَنِ »**
->
-> *« L'Heure n'arrivera pas avant que vous ne voyiez **dix signes** : la fumée, le Dajjal, la Bête, le lever du soleil à l'Ouest, la descente de 'Issa fils de Maryam, Gog et Magog, trois effondrements de terre, et un feu qui sortira du Yémen. »*
-
-*(Sahih Muslim 2901)*
-
-</div>
+Ḥudhayfa ibn Asīd raconte que le Prophète ﷺ les nomma : la fumée, le Dajjāl, la Bête, le lever du soleil à l'Occident, la descente de Jésus fils de Marie, Gog et Magog, trois effondrements de terre (à l'Orient, à l'Occident et dans la péninsule Arabique), et enfin un feu sortant du Yémen qui poussera les gens vers leur lieu de rassemblement.
 
 ---
 
@@ -157,299 +65,158 @@ Le Prophète ﷺ a dit :
 
 <div class="scene-box">
 
-**📜 LE RÉVEIL DES MORTS**
+**🦴 L'HOMME À L'OS RÉDUIT EN POUSSIÈRE**
 
-*Israfil souffle dans la Trompe. Le premier souffle : tout meurt. Le deuxième souffle :*
+*Un mécréant tend un vieil os effrité et demande qui pourrait lui redonner vie. Allah répond :*
 
-> ﴿ثُمَّ نُفِخَ فِيهِ أُخْرَىٰ فَإِذَا هُمْ قِيَامٌ يَنظُرُونَ﴾
->
-> *« Puis on y soufflera une autre fois, et voilà qu'ils se dresseront, regardant. »* [Az-Zumar : 68]
-
-*Les tombes s'ouvrent. Les corps se reforment à partir de l'os coccyx...*
-
-**Le Prophète ﷺ :** « **يُبْعَثُ النَّاسُ يَوْمَ الْقِيَامَةِ حُفَاةً عُرَاةً غُرْلًا** — Les gens seront ressuscités **pieds nus, nus et incirconcis**. »
-
-**'Aisha رضي الله عنها :** « Les hommes et les femmes se regarderont ?! »
-
-**Le Prophète ﷺ :** « يَا عَائِشَةُ، **الْأَمْرُ أَشَدُّ مِنْ أَنْ يَنْظُرَ بَعْضُهُمْ إِلَى بَعْضٍ** — Ô 'Aisha, l'affaire est bien trop grave pour qu'ils se regardent ! »
-
-*(Al-Bukhari 6527)*
+> **﴿ وَضَرَبَ لَنَا مَثَلًا وَنَسِيَ خَلْقَهُ ۖ قَالَ مَنْ يُحْيِي الْعِظَامَ وَهِيَ رَمِيمٌ ۝ قُلْ يُحْيِيهَا الَّذِي أَنْشَأَهَا أَوَّلَ مَرَّةٍ ۖ وَهُوَ بِكُلِّ خَلْقٍ عَلِيمٌ ﴾**
+> *« Il cite pour Nous un exemple, tandis qu'il oublie sa propre création; il dit: «Qui va redonner la vie à des ossements une fois réduits en poussière?» Dis: «Celui qui les a créés une première fois, leur redonnera la vie. Il Se connaît parfaitement à toute création. »* [Ya-Sin : 78-79]
 
 </div>
+
+> **﴿ ثُمَّ نُفِخَ فِيهِ أُخْرَىٰ فَإِذَا هُمْ قِيَامٌ يَنْظُرُونَ ﴾**
+> *« Puis on y soufflera de nouveau, et les voilà debout à regarder. »* [Az-Zumar : 68]
+
+> **« تُحْشَرُونَ حُفَاةً عُرَاةً غُرْلاً »**
+> *« Vous serez rassemblés pieds nus, nus et incirconcis. »*
+> — Al-Bukhari (6527)
+
+'Ā'isha s'étonna : « Ô Messager d'Allah, les hommes et les femmes se regarderont les uns les autres ? » Il répondit : **« L'affaire sera trop grave pour que cela les préoccupe. »** (al-Bukhārī 6527)
 
 ---
 
 ## 4️⃣ Le Rassemblement (الحشر)
 
-> ﴿يَوْمَ تُبَدَّلُ الْأَرْضُ غَيْرَ الْأَرْضِ وَالسَّمَاوَاتُ ۖ وَبَرَزُوا لِلَّهِ الْوَاحِدِ الْقَهَّارِ﴾
->
-> *« Le jour où la terre sera remplacée par une autre, de même que les cieux, et où tous comparaîtront devant Allah, **l'Unique, le Dominateur Suprême**. »* [Ibrahim : 48]
+> **﴿ يَوْمَ تُبَدَّلُ الْأَرْضُ غَيْرَ الْأَرْضِ وَالسَّمَاوَاتُ ۖ وَبَرَزُوا لِلَّهِ الْوَاحِدِ الْقَهَّارِ ﴾**
+> *« au jour où la terre sera remplacée par une autre, de même que les cieux et où (les hommes) comparaîtront devant Allah, l'Unique, le Dominateur Suprême. »* [Ibrahim : 48]
 
-<div class="quote-box">
+> **« يُحْشَرُ النَّاسُ يَوْمَ الْقِيَامَةِ عَلَى أَرْضٍ بَيْضَاءَ عَفْرَاءَ كَقُرْصَةِ نَقِيٍّ »**
+> *« Les gens seront rassemblés le Jour de la Résurrection sur une terre blanche, d'un blanc teinté, comme une galette de farine pure. »*
+> — Al-Bukhari (6521)
 
-**📜 La Terre du Rassemblement**
+### ☀️ Le soleil rapproché
 
-Le Prophète ﷺ a dit :
+> **« تُدْنَى الشَّمْسُ يَوْمَ الْقِيَامَةِ مِنَ الْخَلْقِ حَتَّى تَكُونَ مِنْهُمْ كَمِقْدَارِ مِيلٍ »**
+> *« Le Jour de la Résurrection, le soleil sera rapproché des créatures jusqu'à n'être plus qu'à la distance d'un mīl. »*
+> — Muslim (2864)
 
-> **« يُحْشَرُ النَّاسُ يَوْمَ الْقِيَامَةِ عَلَى أَرْضٍ بَيْضَاءَ عَفْرَاءَ كَقُرْصَةِ النَّقِيِّ، لَيْسَ فِيهَا مَعْلَمٌ لِأَحَدٍ »**
->
-> *« Les gens seront rassemblés sur une terre **blanche**, semblable à une galette de pain, **sans aucune marque** pour quiconque. »*
-
-*(Al-Bukhari 6521)*
-
-</div>
+Les gens seront dans la sueur selon leurs œuvres : les uns jusqu'aux chevilles, d'autres jusqu'aux genoux, d'autres jusqu'à la taille, et d'autres en seront bridés jusqu'à la bouche (Muslim 2864).
 
 ---
 
-## 5️⃣ Le Jugement (الحساب)
+## 5️⃣ Le Jugement et les Livres
 
-### La Remise des Livres
+> **﴿ فَأَمَّا مَنْ أُوتِيَ كِتَابَهُ بِيَمِينِهِ فَيَقُولُ هَاؤُمُ اقْرَءُوا كِتَابِيَهْ ﴾**
+> *« Quant à celui à qui on aura remis le Livre en sa main droite, il dira: «Tenez! lisez mon livre. »* [Al-Haqqah : 19]
 
-<div class="scene-box">
-
-**📜 DEUX DESTINS**
-
-*Celui qui reçoit son livre en main droite :*
-
-> ﴿فَأَمَّا مَنْ أُوتِيَ كِتَابَهُ بِيَمِينِهِ فَيَقُولُ هَاؤُمُ اقْرَءُوا كِتَابِيَهْ﴾
->
-> *« Quant à celui à qui on remettra le livre en sa main **droite**, il dira : 'Tenez ! Lisez mon livre !' »* [Al-Haqqa : 19]
-
-*Il rayonne de joie, montrant son livre à tous...*
-
-*Celui qui reçoit son livre en main gauche, par derrière le dos :*
-
-> ﴿وَأَمَّا مَنْ أُوتِيَ كِتَابَهُ بِشِمَالِهِ فَيَقُولُ يَا لَيْتَنِي لَمْ أُوتَ كِتَابِيَهْ ۝ وَلَمْ أَدْرِ مَا حِسَابِيَهْ ۝ يَا لَيْتَهَا كَانَتِ الْقَاضِيَةَ﴾
->
-> *« Quant à celui qui recevra son livre en sa main **gauche**, il dira : 'Hélas ! J'aurais souhaité qu'on ne me remette pas mon livre ! Et que je n'aie jamais su mon compte ! Hélas ! Que ce soit la fin !' »* [Al-Haqqa : 25-27]
-
-</div>
+> **﴿ وَأَمَّا مَنْ أُوتِيَ كِتَابَهُ بِشِمَالِهِ فَيَقُولُ يَا لَيْتَنِي لَمْ أُوتَ كِتَابِيَهْ ﴾**
+> *« Quant à celui à qui on aura remis le Livre en sa main gauche, il dira: «Hélas pour moi! J'aurai souhaité qu'on ne m'ait pas remis mon livre, »* [Al-Haqqah : 25]
 
 ---
 
 ## 6️⃣ La Balance (الميزان)
 
-> ﴿وَنَضَعُ الْمَوَازِينَ الْقِسْطَ لِيَوْمِ الْقِيَامَةِ فَلَا تُظْلَمُ نَفْسٌ شَيْئًا﴾
->
-> *« Nous déposerons les balances **exactes** pour le Jour de la Résurrection. Nulle âme ne sera lésée en rien. »* [Al-Anbiya : 47]
+> **﴿ وَنَضَعُ الْمَوَازِينَ الْقِسْطَ لِيَوْمِ الْقِيَامَةِ فَلَا تُظْلَمُ نَفْسٌ شَيْئًا ﴾**
+> *« Au Jour de la Résurrection, Nous placerons les balances exactes. Nulle âme ne sera lésée en rien »* [Al-Anbiya' : 47]
 
 <div class="scene-box">
 
-**📜 L'HOMME AUX 99 REGISTRES**
+**📜 LA CARTE ET LES REGISTRES**
 
-*Le Prophète ﷺ a raconté :*
+*Le Prophète ﷺ décrit un homme amené devant toute la création, avec quatre-vingt-dix-neuf registres de fautes. Puis on sort pour lui une carte où est écrit : « J'atteste qu'il n'y a de divinité qu'Allah et que Muhammad est Son serviteur et Son messager. » L'homme dit : « Seigneur, que pèse cette carte face à ces registres ? » On lui répond : « Tu ne seras pas lésé. »*
 
-*Un homme sera amené avec **99 registres** de péchés, chacun s'étendant à perte de vue...*
-
-**Allah ﷻ :** « As-tu quelque chose à opposer ? »
-
-**L'homme :** *(désespéré)* « Non, ô Seigneur... »
-
-*Puis on sort une petite **carte** avec écrit : **لَا إِلَهَ إِلَّا اللَّهُ***
-
-**L'homme :** « Ô Seigneur, que peut cette carte face à ces registres ?! »
-
-*Les registres sont mis d'un côté de la Balance, la carte de l'autre...*
-
-*Les registres s'envolent. La carte **l'emporte** !*
-
-**Le Prophète ﷺ :** « **لَا يَثْقُلُ مَعَ اسْمِ اللَّهِ شَيْءٌ** — Rien ne pèse face au nom d'Allah. »
-
-*(At-Tirmidhi 2639)*
+> **« فَتُوضَعُ السِّجِلاَّتُ فِي كِفَّةٍ وَالْبِطَاقَةُ فِي كِفَّةٍ فَطَاشَتِ السِّجِلاَّتُ وَثَقُلَتِ الْبِطَاقَةُ فَلاَ يَثْقُلُ مَعَ اسْمِ اللَّهِ شَيْءٌ »**
+> *« Les registres sont placés dans un plateau et la carte dans l'autre : les registres s'envolent et la carte l'emporte. Rien ne pèse face au nom d'Allah. »*
+> — At-Tirmidhi (2639)
 
 </div>
+
+> **﴿ فَمَنْ يَعْمَلْ مِثْقَالَ ذَرَّةٍ خَيْرًا يَرَهُ ۝ وَمَنْ يَعْمَلْ مِثْقَالَ ذَرَّةٍ شَرًّا يَرَهُ ﴾**
+> *« Quiconque fait un bien fût-ce du poids d'un atome, le verra, et quiconque fait un mal fût-ce du poids d'un atome, le verra. »* [Az-Zalzalah : 7-8]
 
 ---
 
 ## 7️⃣ Le Bassin (الحوض)
 
-<div class="quote-box">
-
-**📜 Le Bassin du Prophète ﷺ**
-
-> **« حَوْضِي مَسِيرَةُ شَهْرٍ، مَاؤُهُ أَبْيَضُ مِنَ اللَّبَنِ، وَرِيحُهُ أَطْيَبُ مِنَ الْمِسْكِ، وَكِيزَانُهُ كَنُجُومِ السَّمَاءِ، مَنْ شَرِبَ مِنْهَا فَلَا يَظْمَأُ أَبَدًا »**
->
-> *« Mon bassin est aussi large qu'un **mois de marche**. Son eau est plus **blanche** que le lait, plus **parfumée** que le musc. Ses coupes sont aussi **nombreuses** que les étoiles du ciel. Celui qui en boit **n'aura plus jamais soif**. »*
-
-*(Al-Bukhari 6579)*
-
-</div>
+> **« حَوْضِي مَسِيرَةُ شَهْرٍ، مَاؤُهُ أَبْيَضُ مِنَ اللَّبَنِ، وَرِيحُهُ أَطْيَبُ مِنَ الْمِسْكِ، وَكِيزَانُهُ كَنُجُومِ السَّمَاءِ، مَنْ شَرِبَ مِنْهَا فَلاَ يَظْمَأُ أَبَدًا »**
+> *« Mon Bassin s'étend sur un mois de marche ; son eau est plus blanche que le lait, son parfum meilleur que le musc, ses coupes aussi nombreuses que les étoiles du ciel. Qui y boit n'aura plus jamais soif. »*
+> — Al-Bukhari (6579)
 
 ---
 
 ## 8️⃣ Le Pont (الصراط)
 
-> ﴿وَإِن مِّنكُمْ إِلَّا وَارِدُهَا ۚ كَانَ عَلَىٰ رَبِّكَ حَتْمًا مَّقْضِيًّا﴾
->
-> *« Il n'y a **personne** parmi vous qui n'y passera pas. C'est pour ton Seigneur un **décret inévitable**. »* [Maryam : 71]
+> **﴿ وَإِنْ مِنْكُمْ إِلَّا وَارِدُهَا ۚ كَانَ عَلَىٰ رَبِّكَ حَتْمًا مَقْضِيًّا ﴾**
+> *« Il n'y a personne parmi vous qui ne passera pas par [L'Enfer]: Car [il s'agit là] pour ton Seigneur d'une sentence irrévocable. »* [Maryam : 71]
 
-<div class="quote-box">
-
-**📜 La Description du Sirat**
-
-Le Prophète ﷺ a dit :
-
-> **« يُضْرَبُ الصِّرَاطُ بَيْنَ ظَهْرَانَيْ جَهَنَّمَ، فَأَكُونُ أَوَّلَ مَنْ يُجِيزُ مِنَ الرُّسُلِ بِأُمَّتِهِ »**
->
-> *« Le Sirat sera dressé au-dessus de l'Enfer. Je serai le **premier** des messagers à le traverser avec ma communauté. »*
-
-*(Sahih Muslim 195)*
-
-**Plus fin qu'un cheveu, plus tranchant qu'une épée.** Certains le traverseront comme l'éclair, d'autres comme le vent, d'autres comme un cheval au galop, d'autres en rampant...
-
-</div>
+> **« وَيُضْرَبُ الصِّرَاطُ بَيْنَ ظَهْرَىْ جَهَنَّمَ، فَأَكُونُ أَنَا وَأُمَّتِي أَوَّلَ مَنْ يُجِيزُهَا »**
+> *« Le Pont sera dressé au-dessus de l'Enfer, et nous serons, moi et ma communauté, les premiers à le franchir. »*
+> — Al-Bukhari (7437)
 
 ---
 
 ## 9️⃣ Le Paradis et l'Enfer
 
-### 🌴 Le Paradis (الجنة)
+### 🌴 Le Paradis
 
-<div class="scene-box">
+> **« قَالَ اللَّهُ أَعْدَدْتُ لِعِبَادِي الصَّالِحِينَ مَا لاَ عَيْنَ رَأَتْ، وَلاَ أُذُنَ سَمِعَتْ، وَلاَ خَطَرَ عَلَى قَلْبِ بَشَرٍ »**
+> *« Allah a dit : J'ai préparé pour Mes serviteurs vertueux ce qu'aucun œil n'a vu, ce qu'aucune oreille n'a entendu et ce qui n'est jamais venu à l'esprit d'un être humain. »*
+> — Al-Bukhari (3244)
 
-**📜 CE QU'AUCUN ŒIL N'A VU**
+Et le plus grand bonheur sera de voir Allah :
 
-**Allah ﷻ dit :** « **أَعْدَدْتُ لِعِبَادِيَ الصَّالِحِينَ مَا لَا عَيْنٌ رَأَتْ، وَلَا أُذُنٌ سَمِعَتْ، وَلَا خَطَرَ عَلَى قَلْبِ بَشَرٍ** »
+> **﴿ وُجُوهٌ يَوْمَئِذٍ نَاضِرَةٌ ۝ إِلَىٰ رَبِّهَا نَاظِرَةٌ ﴾**
+> *« Ce jour-là, il y aura des visages resplendissants qui regarderont leur Seigneur; »* [Al-Qiyamah : 22-23]
 
-*« J'ai préparé pour Mes serviteurs pieux ce qu'**aucun œil n'a vu**, qu'**aucune oreille n'a entendu** et que le **cœur d'aucun homme n'a imaginé**. »*
+### 🔥 L'Enfer
 
-*(Al-Bukhari 3244)*
-
-</div>
-
-**Le plus grand bonheur : La Vision d'Allah**
-
-> ﴿وُجُوهٌ يَوْمَئِذٍ نَّاضِرَةٌ ۝ إِلَىٰ رَبِّهَا نَاظِرَةٌ﴾
->
-> *« Des visages, ce Jour-là, seront **épanouis**, **regardant** leur Seigneur. »* [Al-Qiyamah : 22-23]
-
-### 🔥 L'Enfer (النار)
-
-> ﴿كُلَّمَا نَضِجَتْ جُلُودُهُم بَدَّلْنَاهُمْ جُلُودًا غَيْرَهَا لِيَذُوقُوا الْعَذَابَ﴾
->
-> *« Toutes les fois que leur peau sera brûlée, Nous leur donnerons une autre peau, afin qu'ils goûtent au châtiment. »* [An-Nisa : 56]
+> **﴿ كُلَّمَا نَضِجَتْ جُلُودُهُمْ بَدَّلْنَاهُمْ جُلُودًا غَيْرَهَا لِيَذُوقُوا الْعَذَابَ ﴾**
+> *« Chaque fois que leurs peaux auront été consumées, Nous leur donnerons d'autres peaux en échange afin qu'ils goûtent au châtiment. »* [An-Nisa' : 56]
 
 ---
 
-## 🛡️ Réfutation des Doutes (الشُّبُهات والرد عليها)
+## 🛡️ Réponses aux Doutes
 
-### Premier doute : « La résurrection des corps est impossible »
+### ❓ « Les corps décomposés ne peuvent pas revivre »
 
-**❌ Le doute :** « Comment des corps décomposés peuvent-ils revivre ? »
+Celui qui les a créés la première fois les recréera (Ya-Sin : 79).
 
-**✅ La réfutation :**
+### ❓ « Un châtiment éternel serait injuste »
 
-> ﴿أَوَلَيْسَ الَّذِي خَلَقَ السَّمَاوَاتِ وَالْأَرْضَ بِقَادِرٍ عَلَىٰ أَن يَخْلُقَ مِثْلَهُم﴾
-> *« Celui qui a créé les cieux et la terre n'est-Il pas capable de créer leurs pareils ? »* [Ya-Sin : 81]
-
-| Argument | Preuve |
-|----------|--------|
-| La première création est plus difficile | ﴿وَهُوَ أَهْوَنُ عَلَيْهِ﴾ — Et cela Lui est plus facile |
-| La terre morte revit | La pluie fait revivre le sol |
-| Allah crée à partir de rien | Recréer est plus simple |
+> **﴿ مَا يُبَدَّلُ الْقَوْلُ لَدَيَّ وَمَا أَنَا بِظَلَّامٍ لِلْعَبِيدِ ﴾**
+> *« Chez Moi, la parole ne change pas; et Je n'opprime nullement les serviteurs». »* [Qaf : 29]
 
 ---
 
-### Deuxième doute : « L'Enfer éternel est injuste »
+## 🌟 Dans Ta Vie
 
-**❌ Le doute :** « Comment un péché fini mérite-t-il un châtiment infini ? »
+> **﴿ بَلْ تُؤْثِرُونَ الْحَيَاةَ الدُّنْيَا ۝ وَالْآخِرَةُ خَيْرٌ وَأَبْقَىٰ ﴾**
+> *« Mais, vous préférez plutôt la vie présente, alors que l'au-delà est meilleur et plus durable. »* [Al-A'la : 16-17]
 
-**✅ La réfutation :**
+> **« أَكْثِرُوا ذِكْرَ هَاذِمِ اللَّذَّاتِ »**
+> *« Rappelez-vous souvent celle qui coupe court aux plaisirs », c'est-à-dire la mort.*
+> — At-Tirmidhi (2307)
 
-1. **L'intention était éternelle :** Le mécréant aurait persisté éternellement s'il avait vécu éternellement
-2. **Le rejet d'Allah est infini en gravité :** Nier le Créateur n'est pas un péché ordinaire
-3. **Allah a averti clairement :** L'avertissement est venu par les prophètes
-4. **Allah est le Plus Juste :** ﴿وَمَا رَبُّكَ بِظَلَّامٍ لِّلْعَبِيدِ﴾
-
----
-
-## 🎯 Cas Pratiques Contemporains
-
-### Cas 1 : « Profite de la vie, on n'a qu'une vie ! »
-
-**Situation :** Un ami dit : « Pourquoi se priver ? On n'a qu'une vie, il faut en profiter ! »
-
-**Réponse :** ❌ C'est oublier l'au-delà !
-
-> ﴿بَلْ تُؤْثِرُونَ الْحَيَاةَ الدُّنْيَا ۝ وَالْآخِرَةُ خَيْرٌ وَأَبْقَىٰ﴾
-> *« Vous préférez la vie d'ici-bas, alors que l'au-delà est **meilleur et plus durable**. »* [Al-A'la : 16-17]
-
----
-
-### Cas 2 : La peur de la mort
-
-**Situation :** Quelqu'un est terrifié par la mort et évite d'y penser.
-
-**Réponse :** ✅ Le croyant se **prépare** pour la mort, il ne la fuit pas.
-
-**Le Prophète ﷺ :** « **أَكْثِرُوا ذِكْرَ هَاذِمِ اللَّذَّاتِ** — Rappelez-vous fréquemment le **destructeur des plaisirs** (la mort). »
-*(At-Tirmidhi 2307)*
-
----
-
-### Cas 3 : « Allah est Miséricordieux, Il pardonnera »
-
-**Situation :** Quelqu'un continue de pécher en disant : « Allah est Ghafour ! »
-
-**Réponse :** ⚠️ C'est de la présomption (الغرور) !
-
-> ﴿نَبِّئْ عِبَادِي أَنِّي أَنَا الْغَفُورُ الرَّحِيمُ ۝ وَأَنَّ عَذَابِي هُوَ الْعَذَابُ الْأَلِيمُ﴾
-> *« Informe Mes serviteurs que Je suis le Pardonneur, le Miséricordieux, **mais que Mon châtiment est le châtiment douloureux**. »* [Al-Hijr : 49-50]
-
----
-
-## 💎 Paroles des Savants
-
-### L'Imam Al-Hasan Al-Basri رحمه الله
-
-> *« Ô fils d'Adam ! Tu n'es que des jours. Quand un jour passe, **une partie de toi s'en va**. »*
-
-### L'Imam Ibn Al-Qayyim رحمه الله
-
-> *« Si tu veux savoir ta valeur auprès d'Allah, regarde **dans quoi Il t'occupe**. S'Il t'occupe dans Son obéissance, tu as une grande valeur auprès de Lui. »*
-
-### Sheikh al-Islam Ibn Taymiyyah رحمه الله
-
-> *« Le cœur ne trouve son repos que dans le **souvenir d'Allah** et la **préparation pour Sa rencontre**. »*
-
----
-
-## 🌟 Les Effets de la Foi au Jour Dernier
-
-| Effet | Description |
-|-------|-------------|
-| 😨 **Crainte d'Allah** | Se rappeler le Jugement pousse à la piété |
-| 🤲 **Espoir en Sa miséricorde** | Espérer le Paradis motive aux bonnes œuvres |
-| 📦 **Préparation** | Accumuler des provisions pour l'au-delà |
-| 🌍 **Détachement** | Ce monde est éphémère |
-| 💪 **Patience** | L'épreuve sera récompensée |
-| ⚖️ **Justice** | Tout sera jugé équitablement |
+Et rappelle-toi la réponse au Bédouin : **« Tu seras avec ceux que tu aimes »** (al-Bukhārī 3688).
 
 ---
 
 ## 🤲 Invocation
 
-<div class="quote-box">
-
-> **اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ عَذَابِ الْقَبْرِ، وَمِنْ عَذَابِ جَهَنَّمَ، وَمِنْ فِتْنَةِ الْمَحْيَا وَالْمَمَاتِ، وَمِنْ شَرِّ فِتْنَةِ الْمَسِيحِ الدَّجَّالِ**
->
-> *« Ô Allah, je cherche refuge auprès de Toi contre le châtiment de la tombe, contre le châtiment de l'Enfer, contre les épreuves de la vie et de la mort, et contre le mal de l'épreuve du Dajjal. »*
->
-> *(Al-Bukhari 1377)*
-
-</div>
+> **« اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ عَذَابِ الْقَبْرِ، وَمِنْ عَذَابِ النَّارِ، وَمِنْ فِتْنَةِ الْمَحْيَا وَالْمَمَاتِ، وَمِنْ فِتْنَةِ الْمَسِيحِ الدَّجَّالِ »**
+> *« Ô Allah, je cherche refuge auprès de Toi contre le châtiment de la tombe, contre le châtiment du Feu, contre l'épreuve de la vie et de la mort, et contre l'épreuve du Faux Messie. »*
+> — Al-Bukhari (1377)
 
 ---
 
-## ✅ Résumé
+## 🗺️ Carte Mentale : Résumé de la Leçon
 
-| Point | Détail |
-|-------|--------|
-| **Pilier de foi** | 5ème pilier |
-| **Étapes** | Mort → Barzakh → Résurrection → Jugement → Paradis/Enfer |
-| **Signes** | Mineurs (certains passés) + Majeurs (à venir) |
-| **La Balance** | Pèse les actes, la carte du Tawhid pèse lourd |
-| **Le Sirat** | Pont au-dessus de l'Enfer |
-| **Notre devoir** | Se préparer par les bonnes œuvres |
-
-**Rabbi Zidni 'Ilma.** 📖`
+| 🎯 Étape | 📋 Ce qu'il faut retenir | 📝 Preuve |
+|:---|:---|:---|
+| **🕯️ LA TOMBE** | Trois questions : Seigneur, religion, Prophète | Abu Dawud 4753 |
+| **⏳ LES SIGNES** | Signes annoncés, puis dix grands signes | Al-Bukhari 3176, 1036, Muslim 2901 |
+| **🦴 LA RÉSURRECTION** | Celui qui a créé une fois recrée | Ya-Sin 78-79, Al-Bukhari 6527 |
+| **☀️ LE RASSEMBLEMENT** | Terre nouvelle, soleil rapproché | Ibrahim 48, Muslim 2864 |
+| **⚖️ LE JUGEMENT** | Livres, balance, la carte du Tawḥīd | Al-Haqqah 19-25, At-Tirmidhi 2639 |
+| **💧 LE BASSIN ET LE PONT** | Le Bassin du Prophète ﷺ, le Pont sur l'Enfer | Al-Bukhari 6579, 7437 |
+| **🌴 LA DEMEURE** | Paradis, vision d'Allah, Enfer | Al-Bukhari 3244, Al-Qiyamah 22-23 |`
