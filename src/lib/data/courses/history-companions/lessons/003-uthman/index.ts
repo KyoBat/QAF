@@ -13,14 +13,14 @@ export const lesson003 = {
   duration: '35min',
   order: 3,
   title: {
-    fr: '\'Uthmān ibn \'Affān — Le Possesseur des Deux Lumières',
-    ar: 'عثمان بن عفان — ذو النورين',
-    en: '\'Uthmān ibn \'Affān — The Possessor of Two Lights'
+    fr: '\'Uthmān ibn \'Affān — Celui Devant Qui les Anges Ont de la Pudeur',
+    ar: 'عثمان بن عفان — الذي تستحي منه الملائكة',
+    en: '\'Uthmān ibn \'Affān — The One Before Whom the Angels Are Modest'
   },
   description: {
-    fr: 'La pudeur incarnée, le généreux qui compila le Coran pour l\'éternité.',
-    ar: 'الحياء المجسد، الكريم الذي جمع القرآن للأبد.',
-    en: 'Modesty incarnate, the generous one who compiled the Quran for eternity.'
+    fr: 'Il équipa l\'armée de la détresse, réunit la communauté sur un même texte du Coran, et mourut assiégé, en martyr.',
+    ar: 'جهّز جيش العسرة، وجمع الأمة على مصحف واحد، وقُتل محصورا شهيدا.',
+    en: 'He equipped the army of hardship, united the community on a single copy of the Quran, and died besieged, a martyr.'
   },
   content: {
     fr: frContent,
