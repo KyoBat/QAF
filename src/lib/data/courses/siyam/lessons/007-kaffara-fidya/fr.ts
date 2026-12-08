@@ -91,7 +91,7 @@ La **fidya** est une compensation en nourriture : un mudd par jour, pour celui q
 
 | Catégorie | Obligation |
 |-----------|------------|
-| Vieillard trop âgé pour jeûner | Fidya : Anas ibn Mālik la donnait ; Mālik ne la juge pas obligatoire (Al-Muwaṭṭa' 18, 52) |
+| Vieillard trop âgé pour jeûner | Fidya : nourrir un pauvre pour chaque jour (Ibn 'Abbās, al-Bukhārī 4505) ; Mālik ne la juge pas obligatoire (Al-Muwaṭṭa' 18, 52) |
 | Retard de Qada sans excuse | Fidya + Qada (Al-Muwaṭṭa' 18, 54) |
 
 #### Montant de la Fidya
@@ -145,7 +145,7 @@ La **fidya** est une compensation en nourriture : un mudd par jour, pour celui q
 <details>
 <summary>📜 Voir la réponse</summary>
 
-> 💡 **Règle :** Anas ibn Mālik, devenu trop âgé pour jeûner, donnait la fidya. Mālik ne la juge pas obligatoire ; celui qui la donne nourrit, pour chaque jour, un mudd au mudd du Prophète ﷺ (Al-Muwaṭṭa' 18, 52). Pour 30 jours : 30 mudds de nourriture.
+> 💡 **Règle :** Ibn 'Abbās : le vieil homme et la vieille femme qui ne peuvent pas jeûner nourrissent un pauvre pour chaque jour (al-Bukhārī 4505). Mālik ne juge pas cette fidya obligatoire ; celui qui la donne nourrit, pour chaque jour, un mudd au mudd du Prophète ﷺ (Al-Muwaṭṭa' 18, 52). Pour 30 jours : 30 mudds de nourriture.
 
 </details>
 

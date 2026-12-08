@@ -65,7 +65,7 @@ export const content = `# 📜 المُفَطِّرَاتُ — Les Actes qui An
 
 | Situation | Statut du jeûne |
 |-----------|-----------------|
-| Manger/boire par oubli | Continuer le jeûne (al-Bukhārī 1933) ; Mālik demande de rattraper un jeûne obligatoire (Al-Muwaṭṭa' 18, 49), pas un jeûne surérogatoire (18, 52) |
+| Manger/boire par oubli | Continuer le jeûne (al-Bukhārī 1933) ; Mālik demande de rattraper un jeûne obligatoire (Al-Muwaṭṭa' 18, 49), pas un jeûne surérogatoire (Al-Muwaṭṭa', livre du jeûne) |
 | Manger/boire volontairement | ❌ Annulé ; en Ramadan, expiation d'après le hadith rapporté par Mālik (Al-Muwaṭṭa' 18, 30) |
 
 ### 2. Les Rapports Intimes (الجماع)
@@ -123,7 +123,7 @@ La femme qui voit le sang des menstrues rompt son jeûne et rattrape ; quand le 
 | Question | Réponse |
 |----------|--------|
 | J'ai mangé par oubli, dois-je continuer ? | Oui : « C'est Allah qui l'a nourri et abreuvé » (al-Bukhārī 1933, Muslim 1155). Mālik demande de rattraper ce jour s'il s'agit d'un jeûne obligatoire (Al-Muwaṭṭa' 18, 49) |
-| Embrasser mon épouse annule-t-il mon jeûne ? | Non : le Prophète ﷺ embrassait en jeûnant (al-Bukhārī 1927). ʿĀʾisha ajoutait : « Qui d'entre vous se maîtrise autant que lui ? » (Al-Muwaṭṭa' 18, 19) |
+| Embrasser mon épouse annule-t-il mon jeûne ? | Non : ʿĀʾisha : « Le Prophète ﷺ embrassait et caressait en jeûnant, et il était, de vous tous, le plus maître de son désir » (al-Bukhārī 1927) |
 
 ---
 

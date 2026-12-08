@@ -124,7 +124,7 @@ export const content = `# 📜 صِيَامُ التَّطَوُّعِ — Le Je
 
 | Question | Réponse |
 |----------|--------|
-| Si je commence un jeûne surérogatoire et suis invité, puis-je rompre ? | On répond à l'invitation sans rompre : « s'il jeûne, qu'il invoque » (Muslim 1431). Mālik : qui commence un jeûne volontaire le termine, sauf empêchement (Al-Muwaṭṭa' 18, 52) |
+| Si je commence un jeûne surérogatoire et suis invité, puis-je rompre ? | On répond à l'invitation sans rompre : « s'il jeûne, qu'il invoque » (Muslim 1431). Mālik : qui commence un jeûne volontaire le termine, sauf empêchement (Al-Muwaṭṭa', livre du jeûne) |
 | Combien de jours pour avoir la récompense de l'année ? | 3 jours par mois (al-Bukhārī 1976) ou Ramadan + 6 de Shawwal (Muslim 1164) |
 
 ---
@@ -140,7 +140,7 @@ export const content = `# 📜 صِيَامُ التَّطَوُّعِ — Le Je
 <details>
 <summary>📜 Voir la réponse</summary>
 
-> 💡 **Règle :** « Si l'un de vous est invité, qu'il réponde ; s'il jeûne, qu'il invoque (pour ses hôtes), et s'il ne jeûne pas, qu'il mange » (Muslim 1431). Mālik : celui qui commence un jeûne volontaire ne le rompt pas avant la fin du jour, sauf empêchement comme la maladie (Al-Muwaṭṭa' 18, 52). Youssef accepte l'invitation, garde son jeûne et invoque pour son hôte.
+> 💡 **Règle :** « Si l'un de vous est invité, qu'il réponde ; s'il jeûne, qu'il invoque (pour ses hôtes), et s'il ne jeûne pas, qu'il mange » (Muslim 1431). Mālik : celui qui commence un jeûne volontaire ne le rompt pas avant la fin du jour, sauf empêchement comme la maladie (Al-Muwaṭṭa', livre du jeûne). Youssef accepte l'invitation, garde son jeûne et invoque pour son hôte.
 
 </details>
 

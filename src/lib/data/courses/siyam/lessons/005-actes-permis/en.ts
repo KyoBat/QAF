@@ -88,7 +88,7 @@ export const content = `# 📜 مَا يُبَاحُ لِلصَّائِمِ — 
 | Mistake | Correction |
 |---------|------------|
 | Believing the siwak is forbidden after noon | Mālik never heard any scholar disapprove of it, at any hour (Al-Muwaṭṭa', Book of Fasting) |
-| Refusing all contact with one's wife | Allowed for whoever is in control of himself (al-Bukhārī 1927; Al-Muwaṭṭa' 18, 19) |
+| Refusing all contact with one's wife | Allowed for whoever is in control of himself (al-Bukhārī 1927) |
 | Avoiding cooling off out of fear | The Prophet ﷺ poured water over his head while fasting (Al-Muwaṭṭa' 18, 24) |
 
 ---

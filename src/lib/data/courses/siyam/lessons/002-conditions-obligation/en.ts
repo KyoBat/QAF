@@ -210,7 +210,7 @@ The traveller has the choice between fasting and breaking the fast: "If you want
 <details>
 <summary>📜 See the answer</summary>
 
-> 💡 **Rule:** Anas ibn Mālik, when he became too old to fast, used to pay the fidya. Mālik said: "I do not consider it obligatory"; whoever pays it gives, for each day, one mudd using the mudd of the Prophet ﷺ (Al-Muwaṭṭa' 18, 52).
+> 💡 **Rule:** Ibn 'Abbās said of the fidya verse: "It is not abrogated: it is the old man and the old woman who cannot fast; let them feed one poor person for each day" (al-Bukhārī 4505). Mālik said: "I do not consider it obligatory"; whoever pays it gives, for each day, one mudd using the mudd of the Prophet ﷺ (Al-Muwaṭṭa' 18, 52).
 
 </details>
 

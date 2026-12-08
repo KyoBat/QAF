@@ -69,14 +69,14 @@ export const content = `# 📜 الرُّخَصُ وَالقَضَاءُ — Les
 | Le voyageur | En voyage | Coran 2:185 |
 | Le malade temporaire | Espoir de guérison | Coran 2:185 |
 | La femme en menstrues | Période des règles | Hadith 'Aisha |
-| La femme enceinte | Si elle craint pour son enfant et que le jeûne lui devient pénible | At-Tirmidhī 715 ; Ibn 'Umar et les savants cités par Mālik (Al-Muwaṭṭa' 18, 53) |
+| La femme enceinte | Si elle craint pour son enfant | At-Tirmidhī 715 ; les savants cités par Mālik (Al-Muwaṭṭa' 18, 53) |
 | La femme allaitante | Dispensée du jeûne | At-Tirmidhī 715 |
 
 #### Dispense avec Fidya uniquement (sans Qada)
 
 | Catégorie | Statut |
 |-----------|--------|
-| Le vieillard trop âgé pour jeûner | Anas ibn Mālik, devenu vieux, donnait la fidya (Al-Muwaṭṭa' 18, 52) |
+| Le vieillard trop âgé pour jeûner | Ibn 'Abbās : le vieil homme et la vieille femme qui ne peuvent pas jeûner nourrissent un pauvre pour chaque jour (al-Bukhārī 4505) |
 
 > 🟡 Mālik : « Je ne la considère pas obligatoire », et il préfère qu'on la donne ; celui qui la donne nourrit un mudd par jour, au mudd du Prophète ﷺ (Al-Muwaṭṭa' 18, 52).
 
@@ -121,8 +121,8 @@ export const content = `# 📜 الرُّخَصُ وَالقَضَاءُ — Les
 | Question | Réponse |
 |----------|--------|
 | Je voyage pendant 3 jours, puis-je rompre tous les jours ? | Oui, le voyageur a le choix (Al-Muwaṭṭa' 18, 26) ; s'il est encore chez lui à l'aube du départ, il jeûne ce jour (18, 29) |
-| Je suis enceinte de 7 mois, dois-je jeûner ? | Si vous craignez pour votre enfant et que le jeûne vous est pénible, vous rompez (Ibn 'Umar, Al-Muwaṭṭa' 18, 53) et rattrapez ensuite |
-| J'ai 80 ans et ne peux plus jeûner, que faire ? | Comme Anas ibn Mālik, donner un mudd par jour ; Mālik ne le juge pas obligatoire (Al-Muwaṭṭa' 18, 52) |
+| Je suis enceinte de 7 mois, dois-je jeûner ? | Vous êtes dispensée (at-Tirmidhī 715) ; si vous rompez par crainte pour votre enfant, vous rattrapez ensuite : les savants cités par Mālik traitent ce cas comme une maladie (Al-Muwaṭṭa' 18, 53) |
+| J'ai 80 ans et ne peux plus jeûner, que faire ? | Nourrir un pauvre pour chaque jour (Ibn 'Abbās, al-Bukhārī 4505) ; Mālik : un mudd par jour, qu'il ne juge pas obligatoire (Al-Muwaṭṭa' 18, 52) |
 | J'ai laissé passer le Ramadan suivant sans rattraper, que faire ? | Rattraper, et nourrir un pauvre d'un mudd par jour si vous pouviez jeûner (Al-Muwaṭṭa' 18, 54) |
 
 ---
@@ -138,7 +138,7 @@ export const content = `# 📜 الرُّخَصُ وَالقَضَاءُ — Les
 <details>
 <summary>📜 Voir la réponse</summary>
 
-> 💡 **Règle :** Ibn 'Umar fut interrogé sur la femme enceinte qui craint pour son enfant et à qui le jeûne devient pénible : elle rompt le jeûne (Al-Muwaṭṭa' 18, 53). La dispense suppose donc la crainte et la difficulté ; les savants cités par Mālik lui demandent ensuite le rattrapage.
+> 💡 **Règle :** La femme enceinte est dispensée du jeûne (at-Tirmidhī 715). Les savants cités par Mālik traitent la grossesse accompagnée de crainte pour l'enfant comme une maladie, et lui demandent ensuite le rattrapage (Al-Muwaṭṭa' 18, 53). La dispense est donc liée à la crainte pour l'enfant ; pour juger son cas, Khadija interroge un savant de confiance.
 
 </details>
 

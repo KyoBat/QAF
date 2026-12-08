@@ -88,7 +88,7 @@ export const content = `# 📜 مَا يُبَاحُ لِلصَّائِمِ — 
 | Erreur | Correction |
 |--------|------------|
 | Croire que le siwak est interdit après midi | Mālik n'a entendu aucun savant le déconseiller, à aucune heure (Al-Muwaṭṭa', livre du jeûne) |
-| Refuser tout contact avec l'épouse | Permis à qui se maîtrise (al-Bukhārī 1927 ; Al-Muwaṭṭa' 18, 19) |
+| Refuser tout contact avec l'épouse | Permis à qui se maîtrise (al-Bukhārī 1927) |
 | Éviter de se rafraîchir par crainte | Le Prophète ﷺ se versait de l'eau sur la tête en jeûnant (Al-Muwaṭṭa' 18, 24) |
 
 ---

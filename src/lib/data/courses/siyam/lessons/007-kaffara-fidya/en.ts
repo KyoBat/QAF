@@ -91,7 +91,7 @@ The **fidya** is a compensation in food: one mudd per day, for whoever can no lo
 
 | Category | Obligation |
 |----------|------------|
-| Person too old to fast | Fidya: Anas ibn Mālik used to pay it; Mālik did not consider it obligatory (Al-Muwaṭṭa' 18, 52) |
+| Person too old to fast | Fidya: feed one poor person for each day (Ibn 'Abbās, al-Bukhārī 4505); Mālik did not consider it obligatory (Al-Muwaṭṭa' 18, 52) |
 | Delaying the Qada without excuse | Fidya + Qada (Al-Muwaṭṭa' 18, 54) |
 
 #### Amount of the Fidya
@@ -145,7 +145,7 @@ The **fidya** is a compensation in food: one mudd per day, for whoever can no lo
 <details>
 <summary>📜 See the answer</summary>
 
-> 💡 **Rule:** Anas ibn Mālik, when he became too old to fast, used to pay the fidya. Mālik did not consider it obligatory; whoever pays it gives, for each day, one mudd using the mudd of the Prophet ﷺ (Al-Muwaṭṭa' 18, 52). For 30 days: 30 mudds of food.
+> 💡 **Rule:** Ibn 'Abbās: the old man and the old woman who cannot fast feed one poor person for each day (al-Bukhārī 4505). Mālik did not consider this fidya obligatory; whoever pays it gives, for each day, one mudd using the mudd of the Prophet ﷺ (Al-Muwaṭṭa' 18, 52). For 30 days: 30 mudds of food.
 
 </details>
 

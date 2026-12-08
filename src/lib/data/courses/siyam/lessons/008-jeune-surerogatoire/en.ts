@@ -124,7 +124,7 @@ export const content = `# 📜 صِيَامُ التَّطَوُّعِ — Volun
 
 | Question | Answer |
 |----------|--------|
-| If I start a voluntary fast and am invited, can I break it? | One answers the invitation without breaking the fast: "if he is fasting, let him supplicate" (Muslim 1431). Mālik: whoever starts a voluntary fast completes it, unless prevented (Al-Muwaṭṭa' 18, 52) |
+| If I start a voluntary fast and am invited, can I break it? | One answers the invitation without breaking the fast: "if he is fasting, let him supplicate" (Muslim 1431). Mālik: whoever starts a voluntary fast completes it, unless prevented (Al-Muwaṭṭa', Book of Fasting) |
 | How many days to get the reward of the year? | 3 days a month (al-Bukhārī 1976) or Ramadan + 6 of Shawwal (Muslim 1164) |
 
 ---
@@ -140,7 +140,7 @@ export const content = `# 📜 صِيَامُ التَّطَوُّعِ — Volun
 <details>
 <summary>📜 See the answer</summary>
 
-> 💡 **Rule:** "If one of you is invited, let him answer; if he is fasting, let him supplicate (for his hosts), and if he is not fasting, let him eat" (Muslim 1431). Mālik: whoever begins a voluntary fast does not break it before the end of the day, unless prevented, as by illness (Al-Muwaṭṭa' 18, 52). Youssef accepts the invitation, keeps his fast and supplicates for his host.
+> 💡 **Rule:** "If one of you is invited, let him answer; if he is fasting, let him supplicate (for his hosts), and if he is not fasting, let him eat" (Muslim 1431). Mālik: whoever begins a voluntary fast does not break it before the end of the day, unless prevented, as by illness (Al-Muwaṭṭa', Book of Fasting). Youssef accepts the invitation, keeps his fast and supplicates for his host.
 
 </details>
 

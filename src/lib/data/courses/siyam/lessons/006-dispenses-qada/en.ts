@@ -69,14 +69,14 @@ export const content = `# 📜 الرُّخَصُ وَالقَضَاءُ — Dis
 | The traveller | On a journey | Qur'an 2:185 |
 | The temporarily ill | Hope of recovery | Qur'an 2:185 |
 | The menstruating woman | Period of menstruation | Hadith of 'Aisha |
-| The pregnant woman | If she fears for her child and fasting becomes hard for her | At-Tirmidhī 715; Ibn 'Umar and the scholars cited by Mālik (Al-Muwaṭṭa' 18, 53) |
+| The pregnant woman | If she fears for her child | At-Tirmidhī 715; the scholars cited by Mālik (Al-Muwaṭṭa' 18, 53) |
 | The nursing woman | Exempted from fasting | At-Tirmidhī 715 |
 
 #### Dispensation with Fidya only (without Qada)
 
 | Category | Status |
 |----------|--------|
-| The person too old to fast | Anas ibn Mālik, when he grew old, used to pay the fidya (Al-Muwaṭṭa' 18, 52) |
+| The person too old to fast | Ibn 'Abbās: the old man and the old woman who cannot fast feed one poor person for each day (al-Bukhārī 4505) |
 
 > 🟡 Mālik: "I do not consider it obligatory", and he preferred that it be given; whoever gives it feeds one mudd per day, using the mudd of the Prophet ﷺ (Al-Muwaṭṭa' 18, 52).
 
@@ -121,8 +121,8 @@ export const content = `# 📜 الرُّخَصُ وَالقَضَاءُ — Dis
 | Question | Answer |
 |----------|--------|
 | I am travelling for 3 days, can I break the fast every day? | Yes, the traveller has the choice (Al-Muwaṭṭa' 18, 26); if he is still at home at dawn on the day he leaves, he fasts that day (18, 29) |
-| I am 7 months pregnant, must I fast? | If you fear for your child and fasting is hard for you, you break the fast (Ibn 'Umar, Al-Muwaṭṭa' 18, 53) and make it up later |
-| I am 80 and can no longer fast, what should I do? | Like Anas ibn Mālik, give one mudd per day; Mālik did not consider it obligatory (Al-Muwaṭṭa' 18, 52) |
+| I am 7 months pregnant, must I fast? | You are dispensed (at-Tirmidhī 715); if you break the fast out of fear for your child, you make it up later: the scholars cited by Mālik treat this case as an illness (Al-Muwaṭṭa' 18, 53) |
+| I am 80 and can no longer fast, what should I do? | Feed one poor person for each day (Ibn 'Abbās, al-Bukhārī 4505); Mālik: one mudd per day, which he did not consider obligatory (Al-Muwaṭṭa' 18, 52) |
 | I let the following Ramadan come without making up, what should I do? | Make up, and feed a poor person one mudd per day if you were able to fast (Al-Muwaṭṭa' 18, 54) |
 
 ---
@@ -138,7 +138,7 @@ export const content = `# 📜 الرُّخَصُ وَالقَضَاءُ — Dis
 <details>
 <summary>📜 See the answer</summary>
 
-> 💡 **Rule:** Ibn 'Umar was asked about a pregnant woman who fears for her child and for whom fasting becomes hard: she breaks the fast (Al-Muwaṭṭa' 18, 53). The dispensation therefore assumes fear and hardship; the scholars cited by Mālik then require her to make up the days.
+> 💡 **Rule:** The pregnant woman is dispensed from fasting (at-Tirmidhī 715). The scholars cited by Mālik treat pregnancy accompanied by fear for the child as an illness, and then require her to make up the days (Al-Muwaṭṭa' 18, 53). The dispensation is therefore tied to fear for the child; to judge her own case, Khadija asks a trusted scholar.
 
 </details>
 

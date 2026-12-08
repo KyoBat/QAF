@@ -65,7 +65,7 @@ export const content = `# 📜 المُفَطِّرَاتُ — What Invalidates
 
 | Situation | Status of the fast |
 |-----------|--------------------|
-| Eating/drinking out of forgetfulness | Continue the fast (al-Bukhārī 1933); Mālik requires making up an obligatory fast (Al-Muwaṭṭa' 18, 49), not a voluntary one (18, 52) |
+| Eating/drinking out of forgetfulness | Continue the fast (al-Bukhārī 1933); Mālik requires making up an obligatory fast (Al-Muwaṭṭa' 18, 49), not a voluntary one (Al-Muwaṭṭa', Book of Fasting) |
 | Eating/drinking deliberately | ❌ Invalidated; in Ramadan, expiation according to the hadith reported by Mālik (Al-Muwaṭṭa' 18, 30) |
 
 ### 2. Intimate Relations (الجماع)
@@ -123,7 +123,7 @@ A woman who sees menstrual blood breaks her fast and makes it up; when the blood
 | Question | Answer |
 |----------|--------|
 | I ate out of forgetfulness, should I continue? | Yes: "It is Allah who fed him and gave him drink" (al-Bukhārī 1933, Muslim 1155). Mālik requires making up that day if it is an obligatory fast (Al-Muwaṭṭa' 18, 49) |
-| Does kissing my wife invalidate my fast? | No: the Prophet ﷺ used to kiss while fasting (al-Bukhārī 1927). ʿĀʾisha added: "Who among you is more able to control himself than him?" (Al-Muwaṭṭa' 18, 19) |
+| Does kissing my wife invalidate my fast? | No: ʿĀʾisha: "The Prophet ﷺ used to kiss and embrace while fasting, and he was the one among you most in control of his desire" (al-Bukhārī 1927) |
 
 ---
 

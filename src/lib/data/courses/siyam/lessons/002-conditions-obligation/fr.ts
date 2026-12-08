@@ -210,7 +210,7 @@ Le voyageur a le choix entre jeûner ou rompre : « Si tu veux, jeûne, et si tu
 <details>
 <summary>📜 Voir la réponse</summary>
 
-> 💡 **Règle :** Anas ibn Mālik, devenu trop âgé pour jeûner, donnait la fidya. Mālik dit : « Je ne la considère pas obligatoire » ; celui qui la donne nourrit, pour chaque jour, un mudd au mudd du Prophète ﷺ (Al-Muwaṭṭa' 18, 52).
+> 💡 **Règle :** Ibn 'Abbās dit du verset de la fidya : « Il n'est pas abrogé : ce sont le vieil homme et la vieille femme qui ne peuvent pas jeûner ; qu'ils nourrissent un pauvre pour chaque jour » (al-Bukhārī 4505). Mālik dit : « Je ne la considère pas obligatoire » ; celui qui la donne nourrit, pour chaque jour, un mudd au mudd du Prophète ﷺ (Al-Muwaṭṭa' 18, 52).
 
 </details>
 
