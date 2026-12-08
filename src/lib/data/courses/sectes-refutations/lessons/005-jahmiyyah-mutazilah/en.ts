@@ -1,441 +1,155 @@
-export const contentEn = `# 🧠 The Jahmiyyah and Mu'tazilah — Reason Against Revelation
+/**
+ * Sects and Refutations - Lesson 005: Jahmiyyah and Mu'tazilah
+ * English content — verified version (Qur'an; al-Bukhārī, Muslim, an-Nasā'ī; adh-Dhahabī, Siyar A'lām an-Nubalā'; ash-Shahrastānī, al-Milal wa-n-Niḥal)
+ */
 
-> **"The Quran is the Speech of Allah, uncreated. From Him it originated and to Him it shall return."**
-> — **Imam Ahmad ibn Hanbal** رحمه الله
+export const contentEn = `# 🔥 The Jahmiyyah and Mu'tazilah — The Theological Sects
 
----
-
-## 📖 Introduction
-
-These two sects represent one of the greatest trials the Ummah has faced in its creed. The **Jahmiyyah** denied Allah's Attributes, and the **Mu'tazilah** made **human reason** the supreme judge over Revelation.
-
-The trial of the **"Creation of the Quran"** remains etched in history: the Abbasid caliphs tortured and imprisoned scholars to force them to accept this heresy. Only Imam Ahmad's steadfastness saved the creed of the Ummah.
-
-<!-- TIMELINE:jahmiyyah-mutazilah -->
+> Baghdad, under the caliphate of al-Mu'taṣim. A man hangs suspended, his arms bound. Around him are the caliph, his judges, and the floggers taking turns. Only one sentence is asked of him: "the Qur'an is created". His name is Aḥmad ibn Ḥanbal.
 
 ---
 
-## 📜 Part 1: The Jahmiyyah — Negators of the Attributes
-
-### The Founder: Jahm ibn Safwan
+## ⛓️ "Give Me Something From the Book of Allah"
 
 <div class="scene-box">
 
-**📜 SCENE: The Origin of Negation — Transoxiana, ~120 H**
+**⛓️ THE WHIPS**
 
-*Jahm ibn Safwan debates with Indian philosophers (the Sumaniyyah).*
+*Ṣāliḥ, Aḥmad's son, reports his father's account: "When the whips were brought, al-Mu'taṣim looked at them and said: 'Bring others.' Then he said to the floggers: 'Step forward.' One of them would step forward and strike me twice, and someone would cry out to him: 'Harder, may Allah cut off your hand!' Then he would step aside and another would come forward. When I had received seventeen lashes, al-Mu'taṣim rose and came to me: 'Aḥmad, why are you killing yourself? By Allah, I pity you.' Someone prodded me with the hilt of his sword: 'Do you want to overcome all of these?' He kept saying to me: 'Woe to you, Aḥmad, what do you say?' And I would answer:"*
 
-**Indian philosopher**: "Describe your God to me. Have you seen Him? Touched Him? Smelled Him?"
-
-**Jahm**: "No..."
-
-**Philosopher**: "Then you cannot prove His existence!"
-
-*Jahm was left speechless. He secluded himself for forty days, then returned with a new doctrine...*
-
-**Jahm** *(after reflection)*: "For Allah not to resemble anything, I must **negate** everything that describes Him! No Attributes, no resemblance!"
-
-*Thus was born the negation of Allah's Attributes.*
+> *"Give me something from the Book of Allah or the Sunnah of His Messenger, and I will say it."*
+> — Adh-Dhahabī, *Siyar A'lām an-Nubalā'*, vol. 11 p. 251
 
 </div>
 
-### The Four Deviations of the Jahmiyyah
+Adh-Dhahabī explains the origin of this trial: the caliph al-Ma'mūn, fond of reasoning, had the books of the Ancients and the wisdom of the Greeks translated; *"the Jahmiyyah and the Mu'tazilah raised their heads"*, and he ended up **forcing the community to say that the Qur'an is created** and putting the scholars to the test. Yet *"the community had never ceased to hold that the Qur'an is the Speech of Allah, His revelation and what He sent down"* (*Siyar*, vol. 11 p. 236). In 234 the caliph al-Mutawakkil ended the trial, forbade saying the Qur'an is created, and brought the hadith scholars, who narrated the hadiths about seeing Allah and His attributes (vol. 12 p. 34).
 
-| Deviation | Detail | Consequence |
-|-----------|--------|-------------|
-| **1. Negation of Names and Attributes** | Allah has no Hand, no Face, no Speech | Allah becomes an abstract void |
-| **2. Creation of the Quran** | The Quran is not Allah's true Speech | Allah never spoke |
-| **3. Determinism (Jabr)** | Man has no choice whatsoever | Nullification of responsibility |
-| **4. Extreme Murji'ism** | Faith = knowledge alone | Pharaoh would be a "believer"! |
+> 🎯 **Lesson:** Aḥmad did not set one opinion against another; he asked for a text. That is the whole method of Ahl as-Sunnah.
 
-### Al-Ta'til: Stripping Allah of All Attributes
+---
+
+## 🧱 Jahm and the Denial of the Attributes
+
+Adh-Dhahabī places the appearance of the Jahmiyyah in Khurasan, in the time of the Tābi'ūn (*Siyar*, vol. 11 p. 236). Ash-Shahrastānī describes their founder, Jahm ibn Ṣafwān: he joined the Mu'tazilah in denying the eternal attributes and went further:
+
+> *"He said: it is not permissible to describe the Creator with an attribute by which His creatures are described, for that would liken Him to them. So he denied that He is living and knowing."*
+> — Ash-Shahrastānī, *al-Milal wa-n-Niḥal*, vol. 1 p. 86
+
+He also said that Paradise and Hell would come to an end after their inhabitants had entered them (vol. 1 p. 87).
+
+---
+
+## 🏛️ The Mu'tazilah
 
 <div class="scene-box">
 
-**📜 SCENE: The Absurdity of Ta'til**
+**🏛️ IN THE CIRCLE OF AL-ḤASAN AL-BAṢRĪ**
 
-**Sunni**: "According to you, Allah has no Hand, no Face, no Speech?"
+*Ash-Shahrastānī reports: a man came to al-Ḥasan al-Baṣrī and said: "O imam of the religion, there have appeared in our time people who declare those who commit major sins to be disbelievers, and others who say that a major sin does no harm alongside faith. What should we believe?" Al-Ḥasan reflected. Before he answered, Wāṣil ibn 'Aṭā' said: "I do not say that the one who commits a major sin is a believer, nor that he is a disbeliever: he is in a position between the two positions." Then he rose and withdrew to one of the pillars of the mosque, where he explained his answer to some of al-Ḥasan's students. Al-Ḥasan said: "Wāṣil has withdrawn from us" (i'tazala 'annā). He and his companions were called the Mu'tazilah.*
 
-**Jahmi**: "Correct. Otherwise, He would resemble the creatures."
-
-**Sunni**: "So Allah does not exist?"
-
-**Jahmi**: "Yes He does! But we cannot say anything about Him."
-
-**Sunni**: "Can you describe something that has no attributes? Even nothingness has attributes (non-existence)! You have described Allah in a way worse than nothingness!"
-
-**Jahmi** *(silent)*: "..."
+*— Ash-Shahrastānī, al-Milal wa-n-Niḥal, vol. 1 p. 48*
 
 </div>
 
-### The End of Jahm ibn Safwan
+Ash-Shahrastānī lists what all the Mu'tazilah agree on (*al-Milal wa-n-Niḥal*, vol. 1 p. 44-45):
 
-<div class="quote-box">
+| Their thesis | What they say |
+|:--|:--|
+| **No eternal attributes** | Allah is knowing by His essence, not by knowledge |
+| **The Speech of Allah** | Originated, created in a substrate |
+| **Seeing Allah** | Denied, even in Paradise |
+| **The servants' acts** | Created by the servants: they call this "justice" |
+| **The major sinner** | Eternally in Hell if he dies without repentance |
+| **Reason** | It makes good and evil known before revelation |
 
-**Jahm ibn Safwan was killed in 128 H** by Salm ibn Ahwaz, the Umayyad governor of Khurasan.
-
-The scholars of the Salaf considered the **extreme Jahmiyyah as disbelievers**:
-
-**Imam Ahmad**: "Whoever says the Quran is created is a **kafir** (disbeliever)."
-
-**Imam al-Bukhari**: "I look at the Jahmiyyah the way I look at the Jews and Christians."
-
-</div>
+They called the denial of the attributes "oneness" (*tawḥīd*) and man's creating his own acts "justice" (*'adl*) (vol. 1 p. 45).
 
 ---
 
-## ⚔️ Part 2: The Mu'tazilah — Reason Above Revelation
+## 📖 The Answer of the Qur'an
 
-### The Origin of the Name
+**1. Allah affirms His attributes while denying any likeness:**
+
+> **﴿ لَيْسَ كَمِثْلِهِ شَيْءٌ ۖ وَهُوَ السَّمِيعُ الْبَصِيرُ ﴾**
+> *"There is nothing like unto Him, and He is the Hearing, the Seeing."* [Ash-Shura : 11]
+
+The same verse denies likeness **and** affirms hearing and sight: denying the attributes to avoid likening is taking half of the verse.
+
+**2. Allah speaks:**
+
+> **﴿ وَكَلَّمَ اللَّهُ مُوسَىٰ تَكْلِيمًا ﴾**
+> *"And Allah spoke to Moses with [direct] speech."* [An-Nisa : 164]
+
+> **﴿ وَإِنْ أَحَدٌ مِنَ الْمُشْرِكِينَ اسْتَجَارَكَ فَأَجِرْهُ حَتَّىٰ يَسْمَعَ كَلَامَ اللَّهِ ﴾**
+> *"And if any one of the polytheists seeks your protection, then grant him protection so that he may hear the words of Allah."* [At-Tawbah : 6]
+
+> **« مَا مِنْكُمْ أَحَدٌ إِلاَّ سَيُكَلِّمُهُ رَبُّهُ، لَيْسَ بَيْنَهُ وَبَيْنَهُ تَرْجُمَانٌ »**
+> *"There is none of you but his Lord will speak to him, with no interpreter between them."*
+> — Al-Bukhari (7512)
+
+**3. Creation and command:**
+
+> **﴿ أَلَا لَهُ الْخَلْقُ وَالْأَمْرُ ۗ تَبَارَكَ اللَّهُ رَبُّ الْعَالَمِينَ ﴾**
+> *"Unquestionably, His is the creation and the command; blessed is Allah, Lord of the worlds."* [Al-A'raf : 54]
+
+Al-Bukhārī quotes under this verse the words of Sufyān ibn 'Uyaynah: *"Allah has distinguished the creation from the command"* (*Ṣaḥīḥ*, Book of Tawḥīd, as-Sulṭāniyyah ed., vol. 9 p. 160). Allah's command, His Speech, is not one of His creatures.
+
+---
+
+## 🌕 "As You See This Moon"
+
+> **﴿ وُجُوهٌ يَوْمَئِذٍ نَاضِرَةٌ ۝ إِلَىٰ رَبِّهَا نَاظِرَةٌ ﴾**
+> *"[Some] faces, that Day, will be radiant, Looking at their Lord."* [Al-Qiyamah : 22-23]
 
 <div class="scene-box">
 
-**📜 SCENE: The Separation — Circle of al-Hasan al-Basri, Basra, ~110 H**
+**🌕 A NIGHT OF FULL MOON**
 
-*Al-Hasan al-Basri رحمه الله is teaching. A man poses a question.*
+*Jarīr ibn 'Abdullāh relates: we were with the Prophet ﷺ. He looked at the moon, on a night of full moon, and said:*
 
-**The man**: "O Imam, what do you say about one who commits a major sin? Is he a believer or a disbeliever?"
+> **« إِنَّكُمْ سَتَرَوْنَ رَبَّكُمْ كَمَا تَرَوْنَ هَذَا الْقَمَرَ لاَ تُضَامُّونَ فِي رُؤْيَتِهِ »**
+> *"You will see your Lord as you see this moon, without crowding one another to see it."*
+> — Al-Bukhari (554), Muslim (633)
 
-*Before al-Hasan could answer, Wasil ibn 'Ata' steps forward.*
-
-**Wasil ibn 'Ata'**: "He is neither a believer nor a disbeliever! He is in an **intermediate position** between the two!"
-
-*Wasil withdraws from the circle and forms his own group.*
-
-**Al-Hasan al-Basri**: "قد اعتزلنا واصل" — "Wasil has separated (i'tazala) from us."
-
-*Hence the name: **Mu'tazilah** (those who separated).*
+*Then he urged them not to let themselves be kept from the prayer before sunrise and before sunset.*
 
 </div>
 
-### The Five Founding Principles of the Mu'tazilah
-
-| Principle | Content | Consequence |
-|-----------|---------|-------------|
-| **1️⃣ Tawhid** | Negation of essential Attributes, "Affirming Attributes = plurality of eternals" | Allah hears, but has no Hearing! |
-| **2️⃣ Justice** | Man creates his own actions, Allah cannot create evil | Negation of Divine Decree (like the Qadariyyah) |
-| **3️⃣ Intermediate Position** | Major sinner ≠ believer ≠ disbeliever | He is "between the two" |
-| **4️⃣ Execution of the Threat** | Whoever enters Hell never leaves, no intercession | Despair for sinful Muslims |
-| **5️⃣ Commanding Good** | By force and sword if possible, rebellion obligatory | Chaos and civil wars |
-
-### The Great Mu'tazilite Leaders
-
-| Name | Death | Contribution |
-|------|-------|--------------|
-| **Wasil ibn 'Ata'** | 131 H | Founder, "intermediate position" |
-| **'Amr ibn 'Ubayd** | 144 H | Co-founder |
-| **Abu al-Hudhayl al-'Allaf** | 235 H | Philosopher of the group |
-| **An-Nazzam** | 231 H | Radical theoretician |
-| **Al-Jahiz** | 255 H | Famous litterateur |
-| **Al-Qadi 'Abd al-Jabbar** | 415 H | Systematizer of Mu'tazilism |
-| **Az-Zamakhshari** | 538 H | Author of al-Kashshaf |
+> 🎯 **Lesson:** the Mu'tazilah denied the vision in the name of reason. The Prophet ﷺ pointed to it in the sky.
 
 ---
 
-## 🔥 Part 3: The Trial of the Creation of the Quran (al-Mihna)
+## ⚖️ What to Remember
 
-### The Context
-
-In 218 H, the Abbasid caliph **al-Ma'mun** adopted the Mu'tazilite dogma that **the Quran is created**. He ordered the scholars to be put to trial (mihna) and forced to profess this doctrine.
-
-### The Trial of Imam Ahmad
-
-<div class="scene-box">
-
-**📜 SCENE: The Interrogation — The Caliph's Palace, 218 H**
-
-*Imam Ahmad ibn Hanbal رحمه الله is brought in chains before the caliph.*
-
-**The caliph (by letter)**: "Is the Quran created or not?"
-
-**Imam Ahmad**: "The Quran is the Speech of Allah. It is not created."
-
-**The Mu'tazilite judge**: "Say: 'The Quran is created!' and you will be released!"
-
-**Imam Ahmad**: "Give me a verse or a hadith that says this, and I will say it."
-
-**The judge**: "We judge by reason! The Quran consists of letters and sounds, and everything that is letters and sounds is created!"
-
-**Imam Ahmad**: "I only say what Allah and His Prophet ﷺ have said."
-
-*They whipped him until he fainted. He did not yield.*
-
-</div>
-
-### The Legendary Steadfastness
-
-<div class="scene-box">
-
-**📜 SCENE: The Prison — Baghdad, 218-220 H**
-
-*Imam Ahmad has been in prison for months. A man visits him.*
-
-**The man**: "O Abu 'Abdullah, give yourself rest! Say it with your tongue while your heart remains at peace!"
-
-**Imam Ahmad**: "If the scholar answers through dissimulation and the ignorant through ignorance, **when then will the truth be made manifest**?"
-
-*Another person tells him:*
-
-**Another visitor**: "The caliphs and judges have all said the Quran is created. Can we not follow the consensus?"
-
-**Imam Ahmad**: "**How would the heavens and earth remain standing** if the scholars say what the rulers want to hear?"
-
-</div>
-
-### The Timeline of the Trial
-
-| Date | Event |
-|------|-------|
-| **218 H** | Al-Ma'mun imposes the dogma, writes to the governors |
-| **218 H** | Death of al-Ma'mun, al-Mu'tasim continues the trial |
-| **220 H** | Imam Ahmad is released but kept under surveillance |
-| **227 H** | Al-Wathiq continues the persecution |
-| **232 H** | **Al-Mutawakkil** ends the trial and restores the Sunnah |
-
-<div class="quote-box">
-
-**Imam Ahmad said:**
-
-**« سبحانك هذا بهتان عظيم! كيف أقول ما لم يقله الله ولا رسوله ﷺ! »**
-
-**"Glory be to You! This is a tremendous slander! How could I say what Allah and His Messenger ﷺ did not say!"**
-
-</div>
+| Question | Jahmiyyah and Mu'tazilah | Qur'an and Sunnah |
+|:--|:--|:--|
+| **The attributes** | Denied to avoid likening | Affirmed, without likeness [Ash-Shura 11] |
+| **The Speech of Allah** | Created | Allah speaks; His command is not created [An-Nisa 164, Al-A'raf 54] |
+| **The vision** | Impossible | The believers will see their Lord [Al-Qiyamah 22-23, Al-Bukhari 554] |
+| **The major sinner** | Neither believer nor disbeliever, eternally in Hell | A sinful believer, according to Allah's will (lessons 2 and 3) |
 
 ---
 
-## ⚖️ Part 4: Comparison and Refutation
+## 🤲 Supplication
 
-### Comparative Table
+'Ammār ibn Yāsir relates that the Prophet ﷺ used to say in his supplication:
 
-| Issue | Jahmiyyah | Mu'tazilah | Ahl as-Sunnah |
-|-------|-----------|------------|---------------|
-| **Allah's Attributes** | ❌ Total negation | ❌ Partial negation | ✅ Affirmation without resemblance |
-| **The Quran** | ❌ Created | ❌ Created | ✅ Allah's Speech, uncreated |
-| **Divine Decree** | ⚠️ Determinism (Jabr) | ❌ Negation (Qadar) | ✅ Affirmation with human choice |
-| **Faith** | ⚠️ Knowledge alone | ⚠️ Belief + actions (no distinction) | ✅ Belief + speech + actions |
-| **Major sinner** | ⚠️ Perfect believer | ❌ Neither believer nor kafir, eternal in Hell | ✅ Imperfect believer, under Allah's will |
-| **Seeing Allah** | ❌ Impossible | ❌ Impossible | ✅ Believers will see Allah |
-
-### Refutation of the Negation of Attributes
-
-| Their argument | Response |
-|----------------|----------|
-| "Affirming Attributes = resemblance" | ﴿لَيْسَ كَمِثْلِهِ شَيْءٌ وَهُوَ السَّمِيعُ الْبَصِيرُ﴾ — He affirmed Hearing and Sight **after** negating resemblance |
-| "Affirming = plurality of eternals" | The Attributes are not separate entities |
-| "Reason negates the Attributes" | Sound reason does not contradict Revelation |
-
-### Refutation of "The Creation of the Quran"
-
-<div class="quote-box">
-
-**The proof:**
-
-﴿ أَلَا لَهُ الْخَلْقُ وَالْأَمْرُ ﴾
-
-**"Indeed, to Him belongs the creation AND the command."** [Al-A'raf: 54]
-
-Allah **distinguished** between creation (al-khalq) and command (al-amr). The Quran is a command, not a creation.
-
-</div>
+> **« وَأَسْأَلُكَ لَذَّةَ النَّظَرِ إِلَى وَجْهِكَ وَالشَّوْقَ إِلَى لِقَائِكَ فِي غَيْرِ ضَرَّاءَ مُضِرَّةٍ وَلاَ فِتْنَةٍ مُضِلَّةٍ »**
+> *"And I ask You for the delight of looking at Your Face and the longing to meet You, without harmful distress or misleading trial."*
+> — An-Nasa'i (1305)
 
 ---
 
-## 📖 Part 5: The Regret of the Mutakallimun
-
-### Ahmad's Steadfastness and the Salvation of the Ummah
-
-<div class="scene-box">
-
-**📜 SCENE: After the Trial — Baghdad, After 232 H**
-
-*Imam Ahmad, aged and marked by the whips, is teaching.*
-
-**A student**: "O Imam, why did you endure all of that? You could have practiced dissimulation (taqiyyah)!"
-
-**Imam Ahmad**: "If I had yielded, people would have said: 'Imam Ahmad said the Quran is created!' And this statement would have become the creed for future generations. I preferred to suffer myself rather than make the creed of the Ummah suffer."
-
-**Another student**: "Were you not afraid of death?"
-
-**Imam Ahmad**: "I was afraid of **meeting Allah** having said what He did not say."
-
-</div>
-
-<div class="quote-box">
-
-**'Ali ibn al-Madini said:**
-
-**« إن الله أعز هذا الدين برجلين: أبي بكر يوم الردة، وأحمد يوم المحنة »**
-
-**"Allah honored this religion through two men: Abu Bakr on the day of apostasy, and Ahmad on the day of the trial."**
-
-</div>
-
-### The Regret of Imam ar-Razi
-
-<div class="scene-box">
-
-**📜 SCENE: The Deathbed — Ray, 606 H**
-
-*Fakhr ad-Din ar-Razi, the great theologian and philosopher, lies on his deathbed. His students surround him.*
-
-**Ar-Razi** *(weakly)*: "I have explored all the methods of speculative theology and all the paths of philosophy..."
-
-**Student**: "And what did you find, O Imam?"
-
-**Ar-Razi**: "I found nothing that quenches the thirst or heals the ailment. I found the closest path to be the path of the Quran."
-
-**Student**: "What do you mean?"
-
-**Ar-Razi**: "I mean: read in affirmation ﴿الرَّحْمَٰنُ عَلَى الْعَرْشِ اسْتَوَىٰ﴾ (The Most Merciful established Himself over the Throne), and read in negation ﴿لَيْسَ كَمِثْلِهِ شَيْءٌ﴾ (There is nothing like unto Him). Whoever has tried what I have tried knows what I know."
-
-</div>
-
-### The Regret of Imam al-Juwayni
-
-<div class="scene-box">
-
-**📜 SCENE: The Last Gathering — Nishapur, 478 H**
-
-*Imam al-Haramayn al-Juwayni, the great Ash'ari scholar, gathers his students.*
-
-**Al-Juwayni**: "O my companions! Do not occupy yourselves with speculative theology. Had I known it would lead me to what it has, I would not have engaged in it."
-
-**Student**: "But you are the Imam of the two Holy Sanctuaries!"
-
-**Al-Juwayni** *(with tears)*: "I am dying upon the creed of my mother... the creed of the old women of Nishapur... I am dying upon the natural disposition (fitrah)."
-
-</div>
-
-<div class="quote-box">
-
-**Imam ash-Shahrastani (d. 548 H) said:**
-
-**« لقد تأملت الطرق الكلامية والمناهج الفلسفية فما رأيتها تشفي عليلا ولا تروي غليلا »**
-
-**"I have examined the theological methods and philosophical approaches, and I did not see them heal the sick or quench the thirsty."**
-
-</div>
-
----
-
-## 🎯 Part 6: Contemporary Case Studies
-
-### Case 1: Allegorical Interpretation of the Attributes
-
-<div class="scene-box">
-
-**📜 SCENE: The Theology Class — Today**
-
-**Professor**: "When Allah says 'يَدُ اللَّهِ' (the Hand of Allah), it means 'power.' And 'اسْتَوَىٰ عَلَى الْعَرْشِ' (He established Himself over the Throne) means 'He dominated.'"
-
-**Student**: "But the Salaf did not interpret it that way!"
-
-**Professor**: "The Salaf were simple. We understand better through philosophy."
-
-**Student**: "Imam Malik said: 'Al-Istiwa is known, the how is unknown, belief in it is obligatory, and asking about it is an innovation.' Why interpret it otherwise?"
-
-</div>
-
-**Rule**: ✅ The methodology of the Salaf: **affirm** the Attributes without interpreting, denying, detailing, or likening them.
-
----
-
-### Case 2: "Reason Judges the Text"
-
-**Situation**: A philosopher says: "If a text contradicts reason, we reject it or reinterpret it!"
-
-| Response |
-|----------|
-| 1. **Sound** reason never contradicts **authentic** Revelation |
-| 2. If there appears to be contradiction, it is either **faulty reasoning** or a **misunderstood text** |
-| 3. Ibn Taymiyyah refuted this in "Dar' Ta'arud al-'Aql wa an-Naql" (11 volumes) |
-| 4. Revelation is **certain**, reason can err |
-
----
-
-### Case 3: The Vision of Allah
-
-**Situation**: Someone says: "It is impossible to see Allah, because vision implies He is in a direction, therefore limited!"
-
-<div class="quote-box">
-
-**The proof from the Quran:**
-
-﴿ وُجُوهٌ يَوْمَئِذٍ نَّاضِرَةٌ ۞ إِلَىٰ رَبِّهَا نَاظِرَةٌ ﴾
-
-**"Faces that Day will be radiant, looking at their Lord."** [Al-Qiyamah: 22-23]
-
-**The proof from the Sunnah:**
-
-**« إنكم سترون ربكم كما ترون القمر ليلة البدر »**
-
-**"You will see your Lord as you see the moon on the night of the full moon."** [Al-Bukhari 554, Muslim 633]
-
-</div>
-
-**Rule**: ✅ Seeing Allah in Paradise is established by **mutawatir texts**. The Mu'tazilah denied it following their corrupt principles.
-
----
-
-## 💡 Pause and Reflect
-
-### The Lesson of the Trial
-
-| Lesson | Detail |
-|--------|--------|
-| 1️⃣ **The truth can be in the minority** | Ahmad stood alone against caliphs and judges |
-| 2️⃣ **The scholar must stand firm** | "If the scholar practices dissimulation..." |
-| 3️⃣ **The consequences extend beyond the individual** | What Ahmad says affects the entire Ummah |
-| 4️⃣ **Allah preserves His religion** | The trial ended, the Sunnah triumphed |
-
-### Personal Questions
-
-- Do you place your reason above the texts?
-- Do you know the creed of the Salaf regarding the Attributes?
-- Would you have stood firm like Imam Ahmad?
-
----
-
-## 📊 Lesson Summary
-
-| Concept | Definition |
-|---------|------------|
-| **Jahmiyyah** | Negators of Attributes — faith = knowledge |
-| **Mu'tazilah** | Reason > Revelation — five principles |
-| **The Trial (Mihna)** | 218-232 H — caliphs force the scholars |
-| **Ahmad's steadfastness** | Saved the creed of the Ummah |
-| **Sunni position** | Affirm the Attributes without resemblance or negation |
-
----
-
-## 🎯 Conclusion
-
-<div class="quote-box">
-
-**Imam ash-Shafi'i رحمه الله said:**
-
-**« لأن يلقى الله العبد بكل ذنب ما خلا الشرك خير له من أن يلقاه بشيء من الكلام »**
-
-**"It is better for a servant to meet Allah with every sin — except shirk — than to meet Him with anything of speculative theology."**
-
-</div>
-
-### Eternal Lessons
-
-- ✅ **Revelation takes precedence over reason** — when they appear to conflict
-- ✅ **Allah's Attributes are real** — without resemblance to creatures
-- ✅ **The Quran is Allah's Speech** — uncreated
-- ✅ **The steadfastness of scholars** preserves the religion
-- ✅ **Speculative theology** has led generations astray
-
----
-
-**Next lesson: The Asha'irah and Maturidiyyah — Kalam in Service of the Sunnah?**
-
-And Allah is the Guarantor of success and the Guide to the straight path.
-
----
-
-*O Lord, increase me in knowledge*
+## 🗺️ Mind Map: Lesson Summary
+
+| 🎯 Point | 📋 What to remember | 📝 Proof |
+|:---|:---|:---|
+| **⛓️ THE TRIAL** | Aḥmad asks for a text from the Qur'an or the Sunnah | Siyar vol. 11 p. 251 |
+| **📜 THE HISTORY** | Al-Ma'mūn imposes the createdness of the Qur'an; al-Mutawakkil ends it in 234 | Siyar vol. 11 p. 236, vol. 12 p. 34 |
+| **🧱 JAHM** | Denying the attributes out of fear of likening | al-Milal vol. 1 p. 86-87 |
+| **🏛️ THE MU'TAZILAH** | Wāṣil withdraws; their shared theses | al-Milal vol. 1 p. 44-45, 48 |
+| **📖 THE ANSWER** | Attributes without likeness; Allah speaks | Ash-Shura 11, An-Nisa 164, Al-A'raf 54 |
+| **🌕 THE VISION** | The believers will see their Lord | Al-Qiyamah 22-23, Al-Bukhari 554 |
+
+> 💡 **Where do these words come from?** The account of the trial and the history of al-Ma'mūn and al-Mutawakkil were read in adh-Dhahabī's *Siyar A'lām an-Nubalā'* (ar-Risālah ed., Beirut), vol. 11 p. 236 and 251, vol. 12 p. 34; the doctrines of Jahm and the Mu'tazilah in ash-Shahrastānī's *al-Milal wa-n-Niḥal* (text of the Shamela library, no. 11812), vol. 1 p. 44-48 and 86-87; Ibn 'Uyaynah's words in al-Bukhārī's *Ṣaḥīḥ* (as-Sulṭāniyyah ed.), vol. 9 p. 160. To go further, study these sources with a teacher: draw close to the scholars and trusted teachers of your town, and put your questions to them. ﴿ So ask the people of the message if you do not know ﴾ [An-Nahl : 43]
 `;

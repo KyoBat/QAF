@@ -1,392 +1,155 @@
-export const contentFr = `# 🧠 Les Jahmiyyah et Mu'tazilah — La Raison contre la Révélation
+/**
+ * Courants et réfutations - Leçon 005 : Jahmiyya et Mu'tazila
+ * Contenu en Français — version vérifiée (Coran ; al-Bukhārī, Muslim, an-Nasā'ī ; adh-Dhahabī, Siyar A'lām an-Nubalā' ; ash-Shahrastānī, al-Milal wa-n-Niḥal)
+ */
 
-> **« Le Coran est la Parole d'Allah, non créée. De Lui il provient et à Lui il retourne. »**
-> — **L'Imam Ahmad ibn Hanbal** رحمه الله
+export const contentFr = `# 🔥 Les Jahmiyyah et Mu'tazilah — Les Sectes Théologiques
 
----
-
-## 📖 Introduction
-
-Ces deux sectes représentent l'une des plus grandes épreuves qu'ait connues la Oumma dans sa croyance. Les **Jahmiyyah** ont nié les Attributs d'Allah, et les **Mu'tazilah** ont fait de la **raison humaine** le juge suprême au-dessus de la Révélation.
-
-L'épreuve de la **« création du Coran »** reste gravée dans l'histoire : les califes abbassides ont torturé et emprisonné les savants pour les forcer à accepter cette hérésie. Seule la fermeté de l'Imam Ahmad a sauvé la croyance de la Oumma.
-
-<!-- TIMELINE:jahmiyyah-mutazilah -->
+> Bagdad, sous le califat d'al-Mu'taṣim. Un homme est suspendu, les bras attachés. Autour de lui, le calife, ses juges, les bourreaux qui se relaient. On ne lui demande qu'une phrase : « le Coran est créé ». Il s'appelle Aḥmad ibn Ḥanbal.
 
 ---
 
-## 📜 Partie 1 : Les Jahmiyyah — Négateurs des Attributs
-
-### Le Fondateur : Jahm ibn Safwan
+## ⛓️ « Donnez-Moi Quelque Chose du Livre d'Allah »
 
 <div class="scene-box">
 
-**📜 SCÈNE : L'Origine de la Négation — Transoxiane, ~120 H**
+**⛓️ LES FOUETS**
 
-*Jahm ibn Safwan débat avec des philosophes indiens (les Sumaniyyah).*
+*Ṣāliḥ, le fils d'Aḥmad, rapporte le récit de son père : « Quand on apporta les fouets, al-Mu'taṣim les regarda et dit : « Apportez-en d'autres. » Puis il dit aux bourreaux : « Avancez. » L'un d'eux s'avançait, me donnait deux coups, et on lui criait : « Frappe plus fort, qu'Allah te coupe la main ! » Puis il s'écartait et un autre s'avançait. Quand j'eus reçu dix-sept coups, al-Mu'taṣim se leva vers moi : « Aḥmad, pourquoi te tues-tu ? Par Allah, j'ai pitié de toi. » On me piquait avec le pommeau d'un sabre : « Veux-tu donc l'emporter sur tous ceux-là ? » Il me disait : « Malheur à toi, Aḥmad, que dis-tu ? » Je répondais : »*
 
-**Philosophe indien** : « Décris-moi ton Dieu. L'as-tu vu ? L'as-tu touché ? L'as-tu senti ? »
-
-**Jahm** : « Non... »
-
-**Philosophe** : « Alors tu ne peux pas prouver Son existence ! »
-
-*Jahm resta sans réponse. Il s'isola quarante jours, puis revint avec une nouvelle doctrine...*
-
-**Jahm** *(après réflexion)* : « Pour qu'Allah ne ressemble à rien, je dois **nier** tout ce qui Le décrit ! Plus d'Attributs, plus de ressemblance ! »
-
-*Ainsi naquit la négation des Attributs d'Allah.*
+> *« Donnez-moi quelque chose du Livre d'Allah ou de la Sunna de Son Messager, et je le dirai. »*
+> — Adh-Dhahabī, *Siyar A'lām an-Nubalā'*, t. 11 p. 251
 
 </div>
 
-### Les Quatre Égarements des Jahmiyyah
+Adh-Dhahabī explique l'origine de cette épreuve : le calife al-Ma'mūn, féru de raisonnement, fit traduire les livres des Anciens et la sagesse des Grecs ; *« les Jahmiyya et les Mu'tazila relevèrent la tête »*, et il finit par **contraindre la communauté à dire que le Coran est créé** et par faire passer les savants à l'épreuve. Or *« la communauté n'avait jamais cessé de tenir le Coran pour la Parole d'Allah, Sa révélation et ce qu'Il a fait descendre »* (*Siyar*, t. 11 p. 236). En 234, le calife al-Mutawakkil mit fin à l'épreuve, interdit de dire que le Coran est créé et fit venir les traditionnistes, qui rapportèrent les hadiths sur la vision d'Allah et Ses attributs (t. 12 p. 34).
 
-| Égarement | Détail | Conséquence |
-|-----------|--------|-------------|
-| **1. Négation des Noms et Attributs** | Allah n'a ni Main, ni Face, ni Parole | Allah devient un néant abstrait |
-| **2. Création du Coran** | Le Coran n'est pas la vraie Parole d'Allah | Allah n'a jamais parlé |
-| **3. Déterminisme (Jabr)** | L'homme n'a aucun choix | Annulation de la responsabilité |
-| **4. Murji'isme extrême** | La foi = connaissance seule | Pharaon serait « croyant » ! |
+> 🎯 **Leçon :** Aḥmad n'opposa pas une opinion à une autre ; il demanda un texte. C'est toute la méthode d'Ahl as-Sunna.
 
-### Le Ta'til : Vider Allah de Tout Attribut
+---
+
+## 🧱 Jahm et la Négation des Attributs
+
+Adh-Dhahabī situe l'apparition des Jahmiyya au Khurāsān, à l'époque des Tābi'īn (*Siyar*, t. 11 p. 236). Ash-Shahrastānī décrit leur fondateur, Jahm ibn Ṣafwān : il rejoignit les Mu'tazila dans la négation des attributs éternels et alla plus loin :
+
+> *« Il disait : il n'est pas permis de décrire le Créateur par un attribut dont on décrit Ses créatures, car ce serait L'assimiler. Il nia donc qu'Il soit vivant et savant. »*
+> — Ash-Shahrastānī, *al-Milal wa-n-Niḥal*, t. 1 p. 86
+
+Il disait aussi que le Paradis et l'Enfer prendraient fin après que leurs habitants y seraient entrés (t. 1 p. 87).
+
+---
+
+## 🏛️ Les Mu'tazila
 
 <div class="scene-box">
 
-**📜 SCÈNE : L'Absurdité du Ta'til**
+**🏛️ DANS LE CERCLE D'AL-ḤASAN AL-BAṢRĪ**
 
-**Sunni** : « Selon toi, Allah n'a ni Main, ni Visage, ni Parole ? »
+*Ash-Shahrastānī rapporte : un homme entra chez al-Ḥasan al-Baṣrī et dit : « Ô imam de la religion, il est apparu en notre temps des gens qui déclarent mécréants les auteurs de grands péchés, et d'autres qui disent que le grand péché ne nuit pas avec la foi. Que devons-nous croire ? » Al-Ḥasan réfléchit. Avant qu'il ne réponde, Wāṣil ibn 'Aṭā' dit : « Moi, je ne dis pas que l'auteur d'un grand péché est croyant, ni qu'il est mécréant : il est dans une position entre les deux positions. » Puis il se leva et s'isola près d'une colonne de la mosquée, où il exposa sa réponse à des disciples d'al-Ḥasan. Al-Ḥasan dit : « Wāṣil s'est séparé de nous » (i'tazala 'annā). Lui et ses compagnons furent appelés Mu'tazila.*
 
-**Jahmi** : « Correct. Sinon, Il ressemblerait aux créatures. »
-
-**Sunni** : « Donc Allah n'existe pas ? »
-
-**Jahmi** : « Si ! Mais on ne peut rien dire de Lui. »
-
-**Sunni** : « Peut-on décrire quelque chose qui n'a aucun attribut ? Même le néant a des attributs (l'inexistence) ! Tu as décrit Allah de façon pire que le néant ! »
-
-**Jahmi** *(silencieux)* : « ... »
+*— Ash-Shahrastānī, al-Milal wa-n-Niḥal, t. 1 p. 48*
 
 </div>
 
-### La Fin de Jahm ibn Safwan
+Ash-Shahrastānī énumère ce sur quoi tous les Mu'tazila s'accordent (*al-Milal wa-n-Niḥal*, t. 1 p. 44-45) :
 
-<div class="quote-box">
+| Leur thèse | Ce qu'ils en disent |
+|:--|:--|
+| **Pas d'attributs éternels** | Allah est savant par Son essence, non par une science |
+| **La Parole d'Allah** | Produite, créée dans un support |
+| **La vision d'Allah** | Niée, même au Paradis |
+| **Les actes des serviteurs** | Créés par les serviteurs : ils appellent cela « la justice » |
+| **Le grand pécheur** | Éternellement en Enfer s'il meurt sans repentir |
+| **La raison** | Elle fait connaître le bien et le mal avant la révélation |
 
-**Jahm ibn Safwan fut tué en 128 H** par Salm ibn Ahwaz, gouverneur omeyyade de Khurasan.
-
-Les savants du Salaf considèrent les **Jahmiyyah extrémistes comme mécréants** :
-
-**L'Imam Ahmad** : « Celui qui dit que le Coran est créé est un **kafir** (mécréant). »
-
-**L'Imam al-Bukhari** : « Je regarde les Jahmiyyah comme je regarde les Juifs et les Chrétiens. »
-
-</div>
+Ils appelaient la négation des attributs « l'unicité » (*tawḥīd*) et la création des actes par l'homme « la justice » (*'adl*) (t. 1 p. 45).
 
 ---
 
-## ⚔️ Partie 2 : Les Mu'tazilah — La Raison au-dessus de la Révélation
+## 📖 La Réponse du Coran
 
-### L'Origine du Nom
+**1. Allah affirme Ses attributs tout en niant toute ressemblance :**
+
+> **﴿ لَيْسَ كَمِثْلِهِ شَيْءٌ ۖ وَهُوَ السَّمِيعُ الْبَصِيرُ ﴾**
+> *« Il n'y a rien qui Lui ressemble; et c'est Lui l'Audient, le Clairvoyant. »* [Ash-Shura : 11]
+
+Le même verset nie la ressemblance **et** affirme l'ouïe et la vue : nier les attributs pour éviter l'assimilation, c'est prendre la moitié du verset.
+
+**2. Allah parle :**
+
+> **﴿ وَكَلَّمَ اللَّهُ مُوسَىٰ تَكْلِيمًا ﴾**
+> *« et Allah a parlé à Moïse de vive voix »* [An-Nisa : 164]
+
+> **﴿ وَإِنْ أَحَدٌ مِنَ الْمُشْرِكِينَ اسْتَجَارَكَ فَأَجِرْهُ حَتَّىٰ يَسْمَعَ كَلَامَ اللَّهِ ﴾**
+> *« Et si l'un des associateurs te demande asile, accorde-le lui, afin qu'il entende la parole d'Allah »* [At-Tawbah : 6]
+
+> **« مَا مِنْكُمْ أَحَدٌ إِلاَّ سَيُكَلِّمُهُ رَبُّهُ، لَيْسَ بَيْنَهُ وَبَيْنَهُ تَرْجُمَانٌ »**
+> *« Il n'est aucun d'entre vous à qui son Seigneur ne parlera, sans interprète entre eux. »*
+> — Al-Bukhari (7512)
+
+**3. La création et le commandement :**
+
+> **﴿ أَلَا لَهُ الْخَلْقُ وَالْأَمْرُ ۗ تَبَارَكَ اللَّهُ رَبُّ الْعَالَمِينَ ﴾**
+> *« La création et le commandement n'appartiennent qu'à Lui. Toute gloire à Allah, Seigneur de l'Univers! »* [Al-A'raf : 54]
+
+Al-Bukhārī cite sous ce verset la parole de Sufyān ibn 'Uyayna : *« Allah a distingué la création du commandement »* (*Ṣaḥīḥ*, Livre de l'unicité, éd. as-Sulṭāniyya, t. 9 p. 160). Le commandement d'Allah, Sa Parole, n'est pas une de Ses créatures.
+
+---
+
+## 🌕 « Comme Vous Voyez Cette Lune »
+
+> **﴿ وُجُوهٌ يَوْمَئِذٍ نَاضِرَةٌ ۝ إِلَىٰ رَبِّهَا نَاظِرَةٌ ﴾**
+> *« Ce jour-là, il y aura des visages resplendissants qui regarderont leur Seigneur »* [Al-Qiyamah : 22-23]
 
 <div class="scene-box">
 
-**📜 SCÈNE : La Séparation — Cercle d'al-Hasan al-Basri, Basra, ~110 H**
+**🌕 UNE NUIT DE PLEINE LUNE**
 
-*Al-Hasan al-Basri رحمه الله enseigne. Un homme pose une question.*
+*Jarīr ibn 'Abd Allāh raconte : nous étions auprès du Prophète ﷺ. Il regarda la lune, une nuit de pleine lune, et dit :*
 
-**L'homme** : « Ô Imam, que dis-tu de celui qui commet un grand péché ? Est-il croyant ou mécréant ? »
+> **« إِنَّكُمْ سَتَرَوْنَ رَبَّكُمْ كَمَا تَرَوْنَ هَذَا الْقَمَرَ لاَ تُضَامُّونَ فِي رُؤْيَتِهِ »**
+> *« Vous verrez votre Seigneur comme vous voyez cette lune, sans vous bousculer pour la voir. »*
+> — Al-Bukhari (554), Muslim (633)
 
-*Avant qu'al-Hasan ne réponde, Wasil ibn 'Ata' s'avance.*
-
-**Wasil ibn 'Ata'** : « Il n'est ni croyant ni mécréant ! Il est dans une **position intermédiaire** entre les deux ! »
-
-*Wasil se retire du cercle et forme son propre groupe.*
-
-**Al-Hasan al-Basri** : « قد اعتزلنا واصل » — « Wasil s'est séparé de nous (i'tazala). »
-
-*De là vient le nom : **Mu'tazilah** (ceux qui se sont séparés).*
+*Puis il les exhorta à ne pas se laisser détourner de la prière avant le lever du soleil et avant son coucher.*
 
 </div>
 
-### Les Cinq Principes Fondateurs des Mu'tazilah
-
-| Principe | Contenu | Conséquence |
-|----------|---------|-------------|
-| **1️⃣ Le Tawhid** | Négation des Attributs essentiels, "Affirmer les Attributs = pluralité des éternels" | Allah entend, mais n'a pas d'Ouïe ! |
-| **2️⃣ La Justice** | L'homme crée ses propres actes, Allah ne peut pas créer le mal | Négation du Destin (comme les Qadariyyah) |
-| **3️⃣ La Position Intermédiaire** | Le grand pécheur ≠ croyant ≠ mécréant | Il est "entre les deux" |
-| **4️⃣ L'Exécution de la Menace** | Qui entre en Enfer n'en sort jamais, pas d'intercession | Désespoir pour les pécheurs musulmans |
-| **5️⃣ L'Ordre du Bien** | Par la force et l'épée si possible, rébellion obligatoire | Chaos et guerres civiles |
-
-### Les Grands Chefs Mu'tazilites
-
-| Nom | Mort | Contribution |
-|-----|------|--------------|
-| **Wasil ibn 'Ata'** | 131 H | Fondateur, « position intermédiaire » |
-| **'Amr ibn 'Ubayd** | 144 H | Co-fondateur |
-| **Abu al-Hudhayl al-'Allaf** | 235 H | Philosophe du groupe |
-| **An-Nazzam** | 231 H | Théoricien radical |
-| **Al-Jahiz** | 255 H | Littérateur célèbre |
-| **Al-Qadi 'Abd al-Jabbar** | 415 H | Systématiseur du Mu'tazilisme |
-| **Az-Zamakhshari** | 538 H | Auteur d'al-Kashshaf |
+> 🎯 **Leçon :** les Mu'tazila niaient la vision au nom de la raison. Le Prophète ﷺ, lui, l'a montrée du doigt dans le ciel.
 
 ---
 
-## 🔥 Partie 3 : L'Épreuve de la Création du Coran (المحنة)
+## ⚖️ Ce Qu'il Faut Retenir
 
-### Le Contexte
-
-En 218 H, le calife abbasside **al-Ma'mun** adopta le dogme mu'tazilite selon lequel **le Coran est créé**. Il ordonna de mettre les savants à l'épreuve (mihna) et de les forcer à professer cette doctrine.
-
-### L'Épreuve de l'Imam Ahmad
-
-<div class="scene-box">
-
-**📜 SCÈNE : L'Interrogatoire — Palais du Calife, 218 H**
-
-*L'Imam Ahmad ibn Hanbal رحمه الله est amené enchaîné devant le calife.*
-
-**Le calife (par lettre)** : « Le Coran est-il créé ou non ? »
-
-**L'Imam Ahmad** : « Le Coran est la Parole d'Allah. Il n'est pas créé. »
-
-**Le juge mu'tazilite** : « Dis : "Le Coran est créé !", et tu seras libéré ! »
-
-**L'Imam Ahmad** : « Donnez-moi un verset ou un hadith qui dit cela, et je le dirai. »
-
-**Le juge** : « Nous jugeons par la raison ! Le Coran est des lettres et des sons, et tout ce qui est lettre et son est créé ! »
-
-**L'Imam Ahmad** : « Je ne dis que ce qu'Allah et Son Prophète ﷺ ont dit. »
-
-*On le fouetta jusqu'à l'évanouissement. Il ne céda pas.*
-
-</div>
-
-### La Fermeté Légendaire
-
-<div class="scene-box">
-
-**📜 SCÈNE : La Prison — Bagdad, 218-220 H**
-
-*L'Imam Ahmad est en prison depuis des mois. Un homme lui rend visite.*
-
-**L'homme** : « Ô Abu 'Abdullah, repose-toi ! Dis-le de ta langue, et que ton cœur reste serein ! »
-
-**L'Imam Ahmad** : « Si le savant répond par dissimulation et l'ignorant par ignorance, **quand donc la vérité sera-t-elle manifeste** ? »
-
-*Un autre lui dit :*
-
-**Un autre visiteur** : « Les califes et les juges ont tous dit que le Coran est créé. Ne pouvons-nous pas suivre le consensus ? »
-
-**L'Imam Ahmad** : « **Et comment le ciel et la terre subsisteraient-ils** si les savants disent ce que les sultans veulent entendre ? »
-
-</div>
-
-### La Chronologie de l'Épreuve
-
-| Date | Événement |
-|------|-----------|
-| **218 H** | Al-Ma'mun impose le dogme, écrit aux gouverneurs |
-| **218 H** | Mort d'al-Ma'mun, al-Mu'tasim continue l'épreuve |
-| **220 H** | L'Imam Ahmad est libéré, mais surveillé |
-| **227 H** | Al-Wathiq continue la persécution |
-| **232 H** | **Al-Mutawakkil** met fin à l'épreuve et restaure la Sunnah |
-
-<div class="quote-box">
-
-**L'Imam Ahmad a dit :**
-
-**« سبحانك هذا بهتان عظيم! كيف أقول ما لم يقله الله ولا رسوله ﷺ! »**
-
-**« Gloire à Toi ! C'est une calomnie énorme ! Comment dirais-je ce qu'Allah et Son Messager ﷺ n'ont pas dit ! »**
-
-</div>
+| Question | Jahmiyya et Mu'tazila | Coran et Sunna |
+|:--|:--|:--|
+| **Les attributs** | Niés pour éviter l'assimilation | Affirmés, sans ressemblance [Ash-Shura 11] |
+| **La Parole d'Allah** | Créée | Allah parle ; Son commandement n'est pas créé [An-Nisa 164, Al-A'raf 54] |
+| **La vision** | Impossible | Les croyants verront leur Seigneur [Al-Qiyamah 22-23, Al-Bukhari 554] |
+| **Le grand pécheur** | Ni croyant ni mécréant, éternellement en Enfer | Croyant pécheur, selon la volonté d'Allah (leçons 2 et 3) |
 
 ---
 
-## ⚖️ Partie 4 : Comparaison et Réfutation
+## 🤲 Invocation
 
-### Tableau Comparatif
+'Ammār ibn Yāsir rapporte que le Prophète ﷺ disait dans son invocation :
 
-| Question | Jahmiyyah | Mu'tazilah | Ahl as-Sunnah |
-|----------|-----------|------------|---------------|
-| **Attributs d'Allah** | ❌ Négation totale | ❌ Négation partielle | ✅ Affirmation sans ressemblance |
-| **Le Coran** | ❌ Créé | ❌ Créé | ✅ Parole d'Allah non créée |
-| **Le Destin** | ⚠️ Déterminisme (Jabr) | ❌ Négation (Qadar) | ✅ Affirmation avec choix humain |
-| **La Foi** | ⚠️ Connaissance seule | ⚠️ Croyance + actes (pas de distinction) | ✅ Croyance + parole + actes |
-| **Grand pécheur** | ⚠️ Croyant parfait | ❌ Ni croyant ni kafir, éternel en Enfer | ✅ Croyant imparfait, sous la volonté d'Allah |
-| **Vision d'Allah** | ❌ Impossible | ❌ Impossible | ✅ Les croyants verront Allah |
-
-### Réfutation de la Négation des Attributs
-
-| Leur argument | Réponse |
-|---------------|---------|
-| « Affirmer les Attributs = ressemblance » | ﴿لَيْسَ كَمِثْلِهِ شَيْءٌ وَهُوَ السَّمِيعُ الْبَصِيرُ﴾ — Il a affirmé l'Ouïe et la Vue **après** avoir nié la ressemblance |
-| « Affirmer = pluralité des éternels » | Les Attributs ne sont pas des entités séparées |
-| « La raison nie les Attributs » | La raison saine ne contredit pas la Révélation |
-
-### Réfutation de la « Création du Coran »
-
-<div class="quote-box">
-
-**La preuve :**
-
-﴿ أَلَا لَهُ الْخَلْقُ وَالْأَمْرُ ﴾
-
-**« N'est-ce pas à Lui qu'appartiennent la création ET le commandement ? »** [Al-A'raf : 54]
-
-Allah a **distingué** entre la création (al-khalq) et le commandement (al-amr). Le Coran est un commandement, pas une création.
-
-</div>
+> **« وَأَسْأَلُكَ لَذَّةَ النَّظَرِ إِلَى وَجْهِكَ وَالشَّوْقَ إِلَى لِقَائِكَ فِي غَيْرِ ضَرَّاءَ مُضِرَّةٍ وَلاَ فِتْنَةٍ مُضِلَّةٍ »**
+> *« Et je Te demande la douceur de regarder Ton visage et le désir de Te rencontrer, sans détresse qui nuise ni épreuve qui égare. »*
+> — An-Nasa'i (1305)
 
 ---
 
-## 📖 Partie 5 : Récit — La Fermeté d'Ahmad et le Salut de la Oumma
+## 🗺️ Carte Mentale : Résumé de la Leçon
 
-<div class="scene-box">
+| 🎯 Point | 📋 Ce qu'il faut retenir | 📝 Preuve |
+|:---|:---|:---|
+| **⛓️ L'ÉPREUVE** | Aḥmad demande un texte du Coran ou de la Sunna | Siyar t. 11 p. 251 |
+| **📜 L'HISTOIRE** | Al-Ma'mūn impose la création du Coran ; al-Mutawakkil y met fin en 234 | Siyar t. 11 p. 236, t. 12 p. 34 |
+| **🧱 JAHM** | Nier les attributs par peur de l'assimilation | al-Milal t. 1 p. 86-87 |
+| **🏛️ LES MU'TAZILA** | Wāṣil s'isole ; leurs thèses communes | al-Milal t. 1 p. 44-45, 48 |
+| **📖 LA RÉPONSE** | Attributs sans ressemblance ; Allah parle | Ash-Shura 11, An-Nisa 164, Al-A'raf 54 |
+| **🌕 LA VISION** | Les croyants verront leur Seigneur | Al-Qiyamah 22-23, Al-Bukhari 554 |
 
-**📜 SCÈNE : Après l'Épreuve — Bagdad, Après 232 H**
-
-*L'Imam Ahmad, âgé et marqué par les fouets, enseigne.*
-
-**Un étudiant** : « Ô Imam, pourquoi as-tu enduré tout cela ? Tu aurais pu faire la dissimulation (taqiyyah) ! »
-
-**L'Imam Ahmad** : « Si j'avais cédé, les gens auraient dit : "L'Imam Ahmad a dit que le Coran est créé !" Et cette parole serait devenue croyance pour les générations futures. J'ai préféré souffrir moi-même que de faire souffrir la croyance de la Oumma. »
-
-**Un autre étudiant** : « N'avais-tu pas peur de la mort ? »
-
-**L'Imam Ahmad** : « J'avais peur de **rencontrer Allah** en ayant dit ce qu'Il n'a pas dit. »
-
-</div>
-
-<div class="quote-box">
-
-**Ali ibn al-Madini a dit :**
-
-**« إن الله أعز هذا الدين برجلين: أبي بكر يوم الردة، وأحمد يوم المحنة »**
-
-**« Allah a honoré cette religion par deux hommes : Abu Bakr le jour de l'apostasie, et Ahmad le jour de l'épreuve. »**
-
-</div>
-
----
-
-## 🎯 Partie 6 : Cas Pratiques Contemporains
-
-### Cas 1 : L'Interprétation Allégorique des Attributs
-
-<div class="scene-box">
-
-**📜 SCÈNE : Le Cours de Théologie — Aujourd'hui**
-
-**Professeur** : « Quand Allah dit "يَدُ اللَّهِ" (la Main d'Allah), cela signifie "la puissance". Et "اسْتَوَىٰ عَلَى الْعَرْشِ" (Il s'est établi sur le Trône) signifie "Il a dominé". »
-
-**Étudiant** : « Mais les Salaf ne l'ont pas interprété ainsi ! »
-
-**Professeur** : « Les Salaf étaient simples. Nous, nous comprenons mieux avec la philosophie. »
-
-**Étudiant** : « L'Imam Malik a dit : "L'Istawa est connu, le comment est inconnu, la foi en cela est obligatoire, et poser la question est une innovation." Pourquoi l'interpréter autrement ? »
-
-</div>
-
-**Règle** : ✅ La méthodologie des Salaf : **affirmer** les Attributs sans les interpréter, les nier, les détailler, ou les comparer.
-
----
-
-### Cas 2 : « La Raison Juge le Texte »
-
-**Situation** : Un philosophe dit : « Si un texte contredit la raison, on le rejette ou on l'interprète ! »
-
-| Réponse |
-|---------|
-| 1. La raison **saine** ne contredit jamais la Révélation **authentique** |
-| 2. Si apparente contradiction, c'est soit un **faux raisonnement**, soit un **texte mal compris** |
-| 3. Ibn Taymiyyah a réfuté cela dans « Dar' Ta'arud al-'Aql wa an-Naql » (11 volumes) |
-| 4. La Révélation est **certaine**, la raison peut se tromper |
-
----
-
-### Cas 3 : La Vision d'Allah
-
-**Situation** : Quelqu'un dit : « Il est impossible de voir Allah, car la vision implique qu'Il soit dans une direction, donc limité ! »
-
-<div class="quote-box">
-
-**La preuve du Coran :**
-
-﴿ وُجُوهٌ يَوْمَئِذٍ نَّاضِرَةٌ ۞ إِلَىٰ رَبِّهَا نَاظِرَةٌ ﴾
-
-**« Des visages, ce jour-là, seront rayonnants, contemplant leur Seigneur. »** [Al-Qiyamah : 22-23]
-
-**La preuve de la Sunnah :**
-
-**« إنكم سترون ربكم كما ترون القمر ليلة البدر »**
-
-**« Vous verrez votre Seigneur comme vous voyez la lune la nuit de la pleine lune. »** [Al-Bukhari 554, Muslim 633]
-
-</div>
-
-**Règle** : ✅ La vision d'Allah au Paradis est établie par des **textes mutawatir**. Les Mu'tazilah l'ont niée en suivant leurs principes corrompus.
-
----
-
-## 💡 Pause et Réflexion
-
-### La Leçon de l'Épreuve
-
-| Leçon | Détail |
-|-------|--------|
-| 1️⃣ **La vérité peut être minoritaire** | Ahmad était seul face aux califes et aux juges |
-| 2️⃣ **Le savant doit tenir ferme** | "Si le savant fait la dissimulation..." |
-| 3️⃣ **Les conséquences dépassent l'individu** | Ce qu'Ahmad dit affecte toute la Oumma |
-| 4️⃣ **Allah préserve Sa religion** | L'épreuve a pris fin, la Sunnah a triomphé |
-
-### Questions Personnelles
-
-- Fais-tu passer ta raison avant les textes ?
-- Connais-tu la croyance des Salaf sur les Attributs ?
-- Aurais-tu tenu ferme comme l'Imam Ahmad ?
-
----
-
-## 📊 Résumé de la Leçon
-
-| Concept | Définition |
-|---------|------------|
-| **Jahmiyyah** | Négateurs des Attributs — foi = connaissance |
-| **Mu'tazilah** | Raison > Révélation — cinq principes |
-| **L'Épreuve (Mihna)** | 218-232 H — les califes forcent les savants |
-| **La fermeté d'Ahmad** | A sauvé la croyance de la Oumma |
-| **Position Sunnie** | Affirmer les Attributs sans ressemblance ni négation |
-
----
-
-## 🎯 Conclusion
-
-<div class="quote-box">
-
-**L'Imam ash-Shafi'i رحمه الله a dit :**
-
-**« لأن يلقى الله العبد بكل ذنب ما خلا الشرك خير له من أن يلقاه بشيء من الكلام »**
-
-**« Il vaut mieux pour le serviteur de rencontrer Allah avec tous les péchés — sauf le shirk — que de Le rencontrer avec quoi que ce soit de la théologie spéculative. »**
-
-</div>
-
-### Les Leçons Éternelles
-
-- ✅ **La Révélation prime sur la raison** — quand elles semblent s'opposer
-- ✅ **Les Attributs d'Allah sont réels** — sans ressemblance avec les créatures
-- ✅ **Le Coran est la Parole d'Allah** — non créée
-- ✅ **La fermeté des savants** préserve la religion
-- ✅ **La théologie spéculative** a égaré des générations
-
----
-
-**Prochaine leçon : Les Asha'irah et Maturidiyyah — Le Kalam au Service de la Sunnah ?**
-
-Et Allah est le Garant du succès et le Guide vers le droit chemin.
-
----
-
-*Ô Seigneur, augmente ma science*`;
+> 💡 **D'où viennent ces paroles ?** Le récit de l'épreuve et l'histoire d'al-Ma'mūn et d'al-Mutawakkil ont été lus dans *Siyar A'lām an-Nubalā'* d'adh-Dhahabī (éd. ar-Risāla, Beyrouth), t. 11 p. 236 et 251, t. 12 p. 34 ; les doctrines de Jahm et des Mu'tazila dans *al-Milal wa-n-Niḥal* d'ash-Shahrastānī (texte de la bibliothèque Shamela, n° 11812), t. 1 p. 44-48 et 86-87 ; la parole d'Ibn 'Uyayna dans le *Ṣaḥīḥ* d'al-Bukhārī (éd. as-Sulṭāniyya), t. 9 p. 160. Pour aller plus loin, étudie ces sources auprès d'un maître : rapproche-toi des savants et des enseignants de confiance de ta ville, et pose-leur tes questions. ﴿ Demandez donc aux gens du rappel si vous ne savez pas ﴾ [An-Nahl : 43]
+`;
