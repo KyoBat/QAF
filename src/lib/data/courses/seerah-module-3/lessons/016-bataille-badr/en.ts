@@ -28,6 +28,8 @@ Ka'b ibn Mālik, who was not there, explains why no one was blamed for staying b
 >
 > — **[Al-Bukhari (3951)]**
 
+The scholars of the Sīra date the encounter: the night before the battle was the night of Friday 17 Ramaḍān, in the second year of the Hijra (Ibn al-Qayyim, *Zād al-Ma'ād*, ar-Risāla ed., vol. 3, p. 160).
+
 > **﴿ وَإِذْ يَعِدُكُمُ اللَّهُ إِحْدَى الطَّائِفَتَيْنِ أَنَّهَا لَكُمْ وَتَوَدُّونَ أَنَّ غَيْرَ ذَاتِ الشَّوْكَةِ تَكُونُ لَكُمْ وَيُرِيدُ اللَّهُ أَنْ يُحِقَّ الْحَقَّ بِكَلِمَاتِهِ وَيَقْطَعَ دَابِرَ الْكَافِرِينَ ﴾**
 >
 > *"[Remember, O believers], when Allah promised you one of the two groups - that it would be yours - and you wished that the unarmed one would be yours. But Allah intended to establish the truth by His words and to eliminate the disbelievers."*
@@ -110,6 +112,14 @@ There remained the prisoners. The Prophet ﷺ consulted Abū Bakr and 'Umar. Ab�
 >
 > — **[Al-Imran : 123]**
 
+And those who had nothing to pay? Ibn 'Abbās relates:
+
+> **« كَانَ نَاسٌ مِنَ الْأَسْرَى يَوْمَ بَدْرٍ لَمْ يَكُنْ لَهُمْ فِدَاءٌ، فَجَعَلَ رَسُولُ اللهِ ﷺ فِدَاءَهُمْ أَنْ يُعَلِّمُوا أَوْلَادَ الْأَنْصَارِ الْكِتَابَةَ »**
+>
+> *"Some of the prisoners of Badr had no ransom to pay: the Messenger of Allah ﷺ made their ransom teaching the children of the Anṣār to write."*
+>
+> — **[Musnad Ahmad (2216), chain graded good by al-Arna'ūṭ]**
+
 ---
 
 ## 📚 What Badr Teaches Us
@@ -136,8 +146,10 @@ The Prophet ﷺ had prepared everything, and yet he spent the night and the morn
 |------|--------|
 | **Sahih Al-Bukhari** — no. 3141, 3951, 3952, 3953, 3957, 3962, 3969, 3976 and 3995 | Imam Al-Bukhari |
 | **Sahih Muslim** — no. 1763 and 1779 | Imam Muslim |
+| **Musnad Aḥmad** (ar-Risāla ed., with al-Arna'ūṭ's grading) — no. 2216, vol. 4, p. 92 | Aḥmad ibn Ḥanbal |
+| **Zād al-Ma'ād** (ar-Risāla ed.) — vol. 3, p. 160 | Ibn al-Qayyim |
 
-> 💡 **Where do these words come from?** Every account in this lesson comes from the Quran or the collections of hadith, with its number. The books of Sīra add the date of 17 Ramaḍān, tables of men, horses and camels, al-Ḥubāb's advice about the wells, the speech of Sa'd ibn Mu'ādh, Abū Jahl's prayer, the number of martyrs, the amounts of the ransoms, the prisoners teaching children to write, or the bread they were given: these details are not in the authentic collections this course follows, and we have not included them. In Muslim (1779), the words "if you ordered us to plunge our mounts into the sea" are those of Sa'd ibn 'Ubāda. To go further, study the Sīra with a teacher: draw close to the scholars and trusted teachers of your town, and put your questions to them. ﴿ So ask the people of the message if you do not know ﴾ [An-Nahl : 43]
+> 💡 **Where do these words come from?** Every account in this lesson comes from the Quran or the hadith collections, with its number; the hadith of the *Musnad* was read in the edition indicated. The date of the battle comes from the scholars of the Sīra, after Ibn al-Qayyim. The books of Sīra also add tables of numbers, horses and camels, al-Ḥubāb's advice about the wells (weak despite its fame), the speech of Sa'd ibn Mu'ādh, Abū Jahl's prayer, the number of martyrs, the amount of the ransoms or the bread given to the prisoners: we have not included them. In Muslim (1779), the words "if you ordered us to plunge our mounts into the sea" are those of Sa'd ibn 'Ubāda. To go further, study the Sīra with a teacher: draw close to the scholars and trusted teachers of your town, and put your questions to them. ﴿ So ask the people of the message if you do not know ﴾ [An-Nahl : 43]
 
 ---
 

@@ -26,6 +26,8 @@ Allah révéla alors le début de la sourate al-Mumtaḥana : *« O vous qui ave
 >
 > — **[Al-Bukhari (4276)]**
 
+Les savants de la Sîra datent ce départ du 10 ramaḍān de l'an 8 (Ibn al-Qayyim, *Zād al-Ma'ād*, éd. ar-Risāla, t. 3, p. 347).
+
 ---
 
 ## 🏳️ 2. « Celui qui Entre dans la Maison d'Abū Sufyān Est en Sécurité »
@@ -131,8 +133,9 @@ Huit ans et demi plus tôt, il avait quitté La Mecque en se cachant dans une gr
 |---------|--------|
 | **Sahih Al-Bukhari** — n° 1834, 4274, 4276, 4281, 4287, 4302, 4970 et 7161 | Imam Al-Bukhari |
 | **Sahih Muslim** — n° 1780 | Imam Muslim |
+| **Zād al-Ma'ād** (éd. ar-Risāla) — t. 3, p. 347 | Ibn al-Qayyim |
 
-> 💡 **D'où viennent ces paroles ?** Chaque récit de cette leçon vient du Coran ou des recueils de hadiths, avec son numéro. Les livres de Sîra ajoutent le poème de Khuzā'a appelant au secours, les dates du 10 et du 20 ramaḍān, le dialogue d'Abū Sufyān et d'al-'Abbās devant l'armée, la conversion d'Abū Sufyān racontée mot à mot, les phrases « Allez, vous êtes libres » et « Pas de reproche contre vous aujourd'hui » attribuées au Prophète ﷺ ce jour-là, ou le tableau des ennemis pardonnés : ces récits ne figurent pas avec une chaîne authentique dans les recueils que suit ce cours, et nous ne les avons pas repris. Pour aller plus loin, étudiez la Sîra auprès d'un maître : rapprochez-vous des savants et des enseignants de confiance de votre ville, et posez-leur vos questions. ﴿ Demandez donc aux gens du rappel si vous ne savez pas ﴾ [An-Nahl : 43]
+> 💡 **D'où viennent ces paroles ?** Chaque récit de cette leçon vient du Coran ou des recueils de hadiths, avec son numéro ; la date du départ vient des savants de la Sîra, d'après Ibn al-Qayyim, lu dans l'édition indiquée. Les phrases « Allez, vous êtes libres » et « Pas de reproche contre vous aujourd'hui », attribuées au Prophète ﷺ ce jour-là, n'ont pas de chaîne établie. Les livres de Sîra ajoutent aussi le poème de Khuzā'a appelant au secours, la date du 20 ramaḍān, le dialogue d'Abū Sufyān et d'al-'Abbās devant l'armée, la conversion d'Abū Sufyān racontée mot à mot ou le tableau des ennemis pardonnés : nous ne les avons pas repris. Pour aller plus loin, étudiez la Sîra auprès d'un maître : rapprochez-vous des savants et des enseignants de confiance de votre ville, et posez-leur vos questions. ﴿ Demandez donc aux gens du rappel si vous ne savez pas ﴾ [An-Nahl : 43]
 
 ---
 

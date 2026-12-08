@@ -28,6 +28,8 @@ Ka'b ibn Mālik, qui n'y était pas, explique pourquoi personne ne fut blâmé d
 >
 > — **[Al-Bukhari (3951)]**
 
+Les savants de la Sîra datent la rencontre : la veille de la bataille fut la nuit du vendredi 17 ramaḍān, la deuxième année de l'Hégire (Ibn al-Qayyim, *Zād al-Ma'ād*, éd. ar-Risāla, t. 3, p. 160).
+
 > **﴿ وَإِذْ يَعِدُكُمُ اللَّهُ إِحْدَى الطَّائِفَتَيْنِ أَنَّهَا لَكُمْ وَتَوَدُّونَ أَنَّ غَيْرَ ذَاتِ الشَّوْكَةِ تَكُونُ لَكُمْ وَيُرِيدُ اللَّهُ أَنْ يُحِقَّ الْحَقَّ بِكَلِمَاتِهِ وَيَقْطَعَ دَابِرَ الْكَافِرِينَ ﴾**
 >
 > *« (Rappelez-vous), quand Allah vous promettait qu'une des deux bandes sera à vous. Vous désiriez vous emparer de celle qui était sans armes, alors qu'Allah voulait par Ses paroles faire triompher la vérité et anéantir les mécréants jusqu'au dernier. »*
@@ -110,6 +112,14 @@ Restaient les prisonniers. Le Prophète ﷺ consulta Abū Bakr et 'Umar. Abū Ba
 >
 > — **[Al-Imran : 123]**
 
+Et ceux qui n'avaient pas de quoi payer ? Ibn 'Abbās raconte :
+
+> **« كَانَ نَاسٌ مِنَ الْأَسْرَى يَوْمَ بَدْرٍ لَمْ يَكُنْ لَهُمْ فِدَاءٌ، فَجَعَلَ رَسُولُ اللهِ ﷺ فِدَاءَهُمْ أَنْ يُعَلِّمُوا أَوْلَادَ الْأَنْصَارِ الْكِتَابَةَ »**
+>
+> *« Certains prisonniers de Badr n'avaient pas de quoi payer leur rançon : le Messager d'Allah ﷺ fixa leur rançon à apprendre l'écriture aux enfants des Anṣār. »*
+>
+> — **[Musnad Ahmad (2216), chaîne jugée bonne par al-Arna'ūṭ]**
+
 ---
 
 ## 📚 Ce que Badr Nous Apprend
@@ -136,8 +146,10 @@ Le Prophète ﷺ avait tout préparé, et pourtant il passa la nuit et le matin 
 |---------|--------|
 | **Sahih Al-Bukhari** — n° 3141, 3951, 3952, 3953, 3957, 3962, 3969, 3976 et 3995 | Imam Al-Bukhari |
 | **Sahih Muslim** — n° 1763 et 1779 | Imam Muslim |
+| **Musnad Aḥmad** (éd. ar-Risāla, avec le jugement d'al-Arna'ūṭ) — n° 2216, t. 4, p. 92 | Aḥmad ibn Ḥanbal |
+| **Zād al-Ma'ād** (éd. ar-Risāla) — t. 3, p. 160 | Ibn al-Qayyim |
 
-> 💡 **D'où viennent ces paroles ?** Chaque récit de cette leçon vient du Coran ou des recueils de hadiths, avec son numéro. Les livres de Sîra ajoutent la date du 17 ramaḍān, les tableaux des effectifs, des chevaux et des chameaux, le conseil d'al-Ḥubāb sur les puits, le discours de Sa'd ibn Mu'ādh, la prière d'Abū Jahl, le nombre des martyrs, le montant des rançons, les prisonniers qui apprenaient à écrire aux enfants ou le pain qu'on leur donnait : ces détails ne figurent pas dans les recueils authentiques que suit ce cours, et nous ne les avons pas repris. Dans Muslim (1779), la parole « si tu nous ordonnais de lancer nos montures dans la mer » est de Sa'd ibn 'Ubāda. Pour aller plus loin, étudiez la Sîra auprès d'un maître : rapprochez-vous des savants et des enseignants de confiance de votre ville, et posez-leur vos questions. ﴿ Demandez donc aux gens du rappel si vous ne savez pas ﴾ [An-Nahl : 43]
+> 💡 **D'où viennent ces paroles ?** Chaque récit de cette leçon vient du Coran ou des recueils de hadiths, avec son numéro ; le hadith du *Musnad* a été lu dans l'édition indiquée. La date de la bataille vient des savants de la Sîra, d'après Ibn al-Qayyim. Les livres de Sîra ajoutent aussi les tableaux des effectifs, des chevaux et des chameaux, le conseil d'al-Ḥubāb sur les puits (faible malgré sa célébrité), le discours de Sa'd ibn Mu'ādh, la prière d'Abū Jahl, le nombre des martyrs, le montant des rançons ou le pain qu'on donnait aux prisonniers : nous ne les avons pas repris. Dans Muslim (1779), la parole « si tu nous ordonnais de lancer nos montures dans la mer » est de Sa'd ibn 'Ubāda. Pour aller plus loin, étudiez la Sîra auprès d'un maître : rapprochez-vous des savants et des enseignants de confiance de votre ville, et posez-leur vos questions. ﴿ Demandez donc aux gens du rappel si vous ne savez pas ﴾ [An-Nahl : 43]
 
 ---
 

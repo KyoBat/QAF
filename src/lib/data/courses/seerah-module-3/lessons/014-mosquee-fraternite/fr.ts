@@ -28,6 +28,8 @@ La leçon précédente a laissé le Prophète ﷺ dans la cour d'Abū Ayyūb, et
 >
 > — **[Al-Bukhari (446)]**
 
+L'enclos, précise un autre récit d'al-Bukhārī, servait à faire sécher les dattes de deux orphelins, Sahl et Suhayl, pupilles d'As'ad ibn Zurāra. Ils voulurent le lui offrir ; il refusa de l'accepter en don et le leur acheta, puis y bâtit la mosquée (al-Bukhārī 3906).
+
 Le Prophète ﷺ portait les pierres avec ses Compagnons (al-Bukhārī 3932). Abū Sa'īd al-Khudrī se souvenait d'un homme en particulier :
 
 > **« كُنَّا نَحْمِلُ لَبِنَةً لَبِنَةً، وَعَمَّارٌ لَبِنَتَيْنِ لَبِنَتَيْنِ، فَرَآهُ النَّبِيُّ ﷺ فَيَنْفُضُ التُّرَابَ عَنْهُ »**
@@ -163,7 +165,7 @@ Sa'd a offert la moitié de tout ce qu'il possédait ; 'Abd ar-Raḥmān a deman
 | **Sahih Muslim** — n° 1398 | Imam Muslim |
 | **Sunan Abi Dawud** — n° 499 | Abu Dawud |
 
-> 💡 **D'où viennent ces paroles ?** Chaque récit de cette leçon vient du Coran ou des recueils de hadiths, avec son numéro. Les livres de Sîra ajoutent les sept mois passés chez Abū Ayyūb, les deux orphelins Sahl et Suhayl et les dix dinars, les dimensions de la mosquée, les quatre-vingt-dix hommes de la fraternité, Abū Bakr et Khārija ibn Zayd, ou la prière des Banū Salama et la « mosquée des deux qiblas » : ces détails ne figurent pas dans les recueils authentiques que suit ce cours, et nous ne les avons pas repris. La parole « tu es pour moi ce qu'Aaron était pour Moïse » est authentique, mais elle a été dite à 'Alī lors de l'expédition de Tabūk (al-Bukhārī 4416), non lors de la fraternité. Pour aller plus loin, étudiez la Sîra auprès d'un maître : rapprochez-vous des savants et des enseignants de confiance de votre ville, et posez-leur vos questions. ﴿ Demandez donc aux gens du rappel si vous ne savez pas ﴾ [An-Nahl : 43]
+> 💡 **D'où viennent ces paroles ?** Chaque récit de cette leçon vient du Coran ou des recueils de hadiths, avec son numéro. Les livres de Sîra ajoutent les sept mois passés chez Abū Ayyūb, les dix dinars payés aux deux orphelins, les dimensions de la mosquée, les quatre-vingt-dix hommes de la fraternité, Abū Bakr et Khārija ibn Zayd, ou la prière des Banū Salama et la « mosquée des deux qiblas » : ces détails ne figurent pas dans les recueils authentiques que suit ce cours, et nous ne les avons pas repris. La parole « tu es pour moi ce qu'Aaron était pour Moïse » est authentique, mais elle a été dite à 'Alī lors de l'expédition de Tabūk (al-Bukhārī 4416), non lors de la fraternité. Pour aller plus loin, étudiez la Sîra auprès d'un maître : rapprochez-vous des savants et des enseignants de confiance de votre ville, et posez-leur vos questions. ﴿ Demandez donc aux gens du rappel si vous ne savez pas ﴾ [An-Nahl : 43]
 
 ---
 

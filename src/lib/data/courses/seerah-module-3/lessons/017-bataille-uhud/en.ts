@@ -32,6 +32,8 @@ When the Prophet ﷺ went out to Uḥud, some of those who had set out with him 
 
 Before the fighting, the Prophet ﷺ took a sword and asked: *"Who will take this from me?"* Every hand stretched out. He asked: *"Who will take it with its due?"* The people held back; Abū Dujāna said: *"I will take it with its due"*, and with it he split the heads of the polytheists (Muslim 2470).
 
+The scholars of the Sīra give the numbers. Quraysh came with three thousand men, two hundred of them horsemen, with Khālid ibn al-Walīd on its right wing and 'Ikrima ibn Abī Jahl on its left. Those who turned back were 'Abd Allāh ibn Ubayy and nearly a third of the army; the Prophet ﷺ drew up for battle with seven hundred men, and put fifty archers under the command of 'Abd Allāh ibn Jubayr (Ibn al-Qayyim, *Zād al-Ma'ād*, ar-Risāla ed., vol. 3, p. 173-175). Uḥud took place in Shawwāl of year 3, without disagreement (Ibn al-Qayyim, *Zād al-Ma'ād*, ar-Risāla ed., vol. 3, p. 240).
+
 ---
 
 ## 🏹 2. "Do Not Leave Your Places"
@@ -135,8 +137,9 @@ Fifty archers had received a clear order; seeing the spoils was enough to make t
 |------|--------|
 | **Sahih Al-Bukhari** — no. 1276, 2805, 3039, 3724, 3811, 4043, 4050, 4059, 4065, 4072, 4075, 4077 and 4078 | Imam Al-Bukhari |
 | **Sahih Muslim** — no. 1791 and 2470 | Imam Muslim |
+| **Zād al-Ma'ād** (ar-Risāla ed.) — vol. 3, p. 173-175 and 240 | Ibn al-Qayyim |
 
-> 💡 **Where do these words come from?** Every account in this lesson comes from the Quran or the collections of hadith, with its number. The books of Sīra add the size of Quraysh's army (three thousand men, two hundred horses, fifteen women), the thousand Muslims reduced to seven hundred, Ibn Ubayy's words as he withdrew, the debate between elders and young men about going out, the name of the archers' hill, the thirty enemies killed by Ḥamza, Umm 'Umāra, the twenty-two dead of Quraysh or Ḥanẓala washed by the angels: these details are not in the authentic collections this course follows, and we have not included them. To go further, study the Sīra with a teacher: draw close to the scholars and trusted teachers of your town, and put your questions to them. ﴿ So ask the people of the message if you do not know ﴾ [An-Nahl : 43]
+> 💡 **Where do these words come from?** Every account in this lesson comes from the Quran or the hadith collections, with its number. The numbers of the two armies, Ibn Ubayy's withdrawal and the date come from the scholars of the Sīra, after Ibn al-Qayyim, read in the edition indicated. The books of Sīra also add the fifteen women of Quraysh, Ibn Ubayy's words as he withdrew, the debate between elders and young men about going out, the name of the archers' hill, the thirty enemies killed by Ḥamza, Umm 'Umāra (broken chain), the twenty-two dead of Quraysh or Ḥanẓala washed by the angels: we have not included them. To go further, study the Sīra with a teacher: draw close to the scholars and trusted teachers of your town, and put your questions to them. ﴿ So ask the people of the message if you do not know ﴾ [An-Nahl : 43]
 
 ---
 

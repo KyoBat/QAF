@@ -90,6 +90,8 @@ There were two Negus in this story. Anas explains that the Negus to whom the Pro
 >
 > — **[Al-Bukhari (3877)]**
 
+Al-Muqawqis, ruler of Egypt and Alexandria, also received a letter, the scholars of the Sīra report. He did not become Muslim, but answered courteously and sent the Prophet ﷺ two young women, Māriya and Sīrīn, clothing and a mule, Duldul (Ibn al-Qayyim, *Zād al-Ma'ād*, ar-Risāla ed., vol. 3, p. 603-604). Māriya became the mother of Ibrāhīm, the Prophet's ﷺ son (Ibn al-Qayyim, *Zād al-Ma'ād*, ar-Risāla ed., vol. 1, p. 101).
+
 ---
 
 ## 📚 What These Letters Teach Us
@@ -117,8 +119,9 @@ Heraclius had understood everything; he even said he would have washed the Proph
 |------|--------|
 | **Sahih Al-Bukhari** — no. 7, 64, 65, 335, 3120 and 3877 | Imam Al-Bukhari |
 | **Sahih Muslim** — no. 1774 | Imam Muslim |
+| **Zād al-Ma'ād** (ar-Risāla ed.) — vol. 1, p. 101; vol. 3, p. 603-604 | Ibn al-Qayyim |
 
-> 💡 **Where do these words come from?** Every account in this lesson comes from the Quran or the collections of hadith, with its number. The books of Sīra add the letter to the Muqawqis and his gifts, the Negus's words about 'Īsā, the killing of Chosroes by his son and its dates, or the table of other letters (Baḥrayn, Yamāma, Ghassān, Oman): these details are not in the authentic collections this course follows, and we have not included them. The sentence "May Allah tear his kingdom apart" is not reported as a saying of the Prophet ﷺ: in al-Bukhārī (64), az-Zuhrī only says "I think Ibn al-Musayyib said" that he supplicated against them; we have not included it. To go further, study the Sīra with a teacher: draw close to the scholars and trusted teachers of your town, and put your questions to them. ﴿ So ask the people of the message if you do not know ﴾ [An-Nahl : 43]
+> 💡 **Where do these words come from?** Every account in this lesson comes from the Quran or the hadith collections, with its number. The letter to al-Muqawqis and his gifts come from the scholars of the Sīra, after Ibn al-Qayyim, read in the edition indicated. The books of Sīra also add the Negus's words about 'Īsā, the death of Chosroes killed by his son and its dates, or the table of the other letters (Baḥrayn, Yamāma, Ghassān, Oman): we have not included them. The phrase "May Allah tear apart his kingdom" is not reported as a saying of the Prophet ﷺ: in al-Bukhārī (64), az-Zuhrī only says "I think Ibn al-Musayyib said" that he invoked against them; we have not included it. To go further, study the Sīra with a teacher: draw close to the scholars and trusted teachers of your town, and put your questions to them. ﴿ So ask the people of the message if you do not know ﴾ [An-Nahl : 43]
 
 ---
 

@@ -28,6 +28,8 @@ The previous lesson left the Prophet ﷺ in the courtyard of Abū Ayyūb, with t
 >
 > — **[Al-Bukhari (446)]**
 
+The enclosure, another account of al-Bukhārī specifies, was used to dry the dates of two orphans, Sahl and Suhayl, wards of As'ad ibn Zurāra. They wanted to give it to him; he refused to accept it as a gift and bought it from them, then built the mosque on it (al-Bukhārī 3906).
+
 The Prophet ﷺ carried the stones with his Companions (al-Bukhārī 3932). Abū Sa'īd al-Khudrī remembered one man in particular:
 
 > **« كُنَّا نَحْمِلُ لَبِنَةً لَبِنَةً، وَعَمَّارٌ لَبِنَتَيْنِ لَبِنَتَيْنِ، فَرَآهُ النَّبِيُّ ﷺ فَيَنْفُضُ التُّرَابَ عَنْهُ »**
@@ -163,7 +165,7 @@ Sa'd offered half of everything he owned; 'Abd ar-Raḥmān asked the way to the
 | **Sahih Muslim** — no. 1398 | Imam Muslim |
 | **Sunan Abi Dawud** — no. 499 | Abu Dawud |
 
-> 💡 **Where do these words come from?** Every account in this lesson comes from the Quran or the collections of hadith, with its number. The books of Sīra add the seven months spent with Abū Ayyūb, the two orphans Sahl and Suhayl and the ten dinars, the size of the mosque, the ninety men of the brotherhood, Abū Bakr and Khārija ibn Zayd, or the prayer of the Banū Salama and the "mosque of the two qiblas": these details are not in the authentic collections this course follows, and we have not included them. The words "you are to me as Aaron was to Moses" are authentic, but they were said to 'Alī during the expedition of Tabūk (al-Bukhārī 4416), not at the brotherhood. To go further, study the Sīra with a teacher: draw close to the scholars and trusted teachers of your town, and put your questions to them. ﴿ So ask the people of the message if you do not know ﴾ [An-Nahl : 43]
+> 💡 **Where do these words come from?** Every account in this lesson comes from the Quran or the collections of hadith, with its number. The books of Sīra add the seven months spent with Abū Ayyūb, the ten dinars paid to the two orphans, the size of the mosque, the ninety men of the brotherhood, Abū Bakr and Khārija ibn Zayd, or the prayer of the Banū Salama and the "mosque of the two qiblas": these details are not in the authentic collections this course follows, and we have not included them. The words "you are to me as Aaron was to Moses" are authentic, but they were said to 'Alī during the expedition of Tabūk (al-Bukhārī 4416), not at the brotherhood. To go further, study the Sīra with a teacher: draw close to the scholars and trusted teachers of your town, and put your questions to them. ﴿ So ask the people of the message if you do not know ﴾ [An-Nahl : 43]
 
 ---
 

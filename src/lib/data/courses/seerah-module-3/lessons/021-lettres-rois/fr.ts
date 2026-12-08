@@ -90,6 +90,8 @@ Il y eut deux Négus dans cette histoire. Anas précise que le Négus à qui le 
 >
 > — **[Al-Bukhari (3877)]**
 
+Al-Muqawqis, maître de l'Égypte et d'Alexandrie, reçut lui aussi une lettre, rapportent les savants de la Sîra. Il ne se fit pas musulman, mais répondit avec égards et envoya au Prophète ﷺ deux jeunes femmes, Māriya et Sīrīn, des vêtements et une mule, Duldul (Ibn al-Qayyim, *Zād al-Ma'ād*, éd. ar-Risāla, t. 3, p. 603-604). Māriya devint la mère d'Ibrāhīm, le fils du Prophète ﷺ (Ibn al-Qayyim, *Zād al-Ma'ād*, éd. ar-Risāla, t. 1, p. 101).
+
 ---
 
 ## 📚 Ce que Ces Lettres Nous Apprennent
@@ -117,8 +119,9 @@ Héraclius avait tout compris ; il savait même qu'il aurait voulu laver les pie
 |---------|--------|
 | **Sahih Al-Bukhari** — n° 7, 64, 65, 335, 3120 et 3877 | Imam Al-Bukhari |
 | **Sahih Muslim** — n° 1774 | Imam Muslim |
+| **Zād al-Ma'ād** (éd. ar-Risāla) — t. 1, p. 101 ; t. 3, p. 603-604 | Ibn al-Qayyim |
 
-> 💡 **D'où viennent ces paroles ?** Chaque récit de cette leçon vient du Coran ou des recueils de hadiths, avec son numéro. Les livres de Sîra ajoutent la lettre au Muqawqis et ses cadeaux, les paroles du Négus sur 'Īsā, la mort de Chosroès tué par son fils et ses dates, ou le tableau des autres lettres (Baḥrayn, Yamāma, Ghassān, Oman) : ces détails ne figurent pas dans les recueils authentiques que suit ce cours, et nous ne les avons pas repris. La phrase « Qu'Allah déchire son royaume » n'est pas rapportée comme une parole du Prophète ﷺ : dans al-Bukhārī (64), az-Zuhrī dit seulement « je pense qu'Ibn al-Musayyib a dit » qu'il invoqua contre eux ; nous ne l'avons pas reprise. Pour aller plus loin, étudiez la Sîra auprès d'un maître : rapprochez-vous des savants et des enseignants de confiance de votre ville, et posez-leur vos questions. ﴿ Demandez donc aux gens du rappel si vous ne savez pas ﴾ [An-Nahl : 43]
+> 💡 **D'où viennent ces paroles ?** Chaque récit de cette leçon vient du Coran ou des recueils de hadiths, avec son numéro. La lettre à al-Muqawqis et ses cadeaux viennent des savants de la Sîra, d'après Ibn al-Qayyim, lu dans l'édition indiquée. Les livres de Sîra ajoutent aussi les paroles du Négus sur 'Īsā, la mort de Chosroès tué par son fils et ses dates, ou le tableau des autres lettres (Baḥrayn, Yamāma, Ghassān, Oman) : nous ne les avons pas repris. La phrase « Qu'Allah déchire son royaume » n'est pas rapportée comme une parole du Prophète ﷺ : dans al-Bukhārī (64), az-Zuhrī dit seulement « je pense qu'Ibn al-Musayyib a dit » qu'il invoqua contre eux ; nous ne l'avons pas reprise. Pour aller plus loin, étudiez la Sîra auprès d'un maître : rapprochez-vous des savants et des enseignants de confiance de votre ville, et posez-leur vos questions. ﴿ Demandez donc aux gens du rappel si vous ne savez pas ﴾ [An-Nahl : 43]
 
 ---
 

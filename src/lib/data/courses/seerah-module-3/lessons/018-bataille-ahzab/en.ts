@@ -42,6 +42,8 @@ The Prophet ﷺ carried earth with them, until the dust covered the skin of his 
 
 Seeing that stone on the Prophet's ﷺ belly, Jābir understood how hungry he was. He had a little barley and a young goat prepared at home, and the Prophet ﷺ invited all the people of the trench: they all ate their fill (al-Bukhārī 4101, 4102).
 
+The scholars of the Sīra place this battle in Shawwāl of year 5, according to the sounder view, and give its numbers. Quraysh came with four thousand men led by Abū Sufyān; Ghaṭafān, led by 'Uyayna ibn Ḥiṣn, and other tribes joined them: those who reached the trench were ten thousand. The Prophet ﷺ went out with three thousand Muslims, Mount Sal' behind them and the trench in front (Ibn al-Qayyim, *Zād al-Ma'ād*, ar-Risāla ed., vol. 3, p. 240-242).
+
 ---
 
 ## 😰 2. When Hearts Reached the Throats
@@ -145,8 +147,9 @@ Three times the Prophet ﷺ asked for a volunteer, and three times cold and fear
 |------|--------|
 | **Sahih Al-Bukhari** — no. 3803, 4099, 4101, 4102, 4106, 4109, 4112, 4115, 4117, 4119 and 4122 | Imam Al-Bukhari |
 | **Sahih Muslim** — no. 1788 | Imam Muslim |
+| **Zād al-Ma'ād** (ar-Risāla ed.) — vol. 3, p. 240-242 | Ibn al-Qayyim |
 
-> 💡 **Where do these words come from?** Every account in this lesson comes from the Quran or the collections of hadith, with its number. The books of Sīra add the number of the Confederates (ten thousand), the efforts of Ḥuyayy ibn Akhṭab, Salmān's advice, the size of the trench and its six days of work, the promises of Persia and Rome made while striking the rock, the duel between 'Alī and 'Amr ibn Wudd, the ruse of Nu'aym ibn Mas'ūd or the number of dead: these details are not in the authentic collections this course follows, and we have not included them. The account of Banū Qurayẓa needs its whole context to be understood: study it with a teacher. To go further, study the Sīra with a teacher: draw close to the scholars and trusted teachers of your town, and put your questions to them. ﴿ So ask the people of the message if you do not know ﴾ [An-Nahl : 43]
+> 💡 **Where do these words come from?** Every account in this lesson comes from the Quran or the hadith collections, with its number. The date and the numbers come from the scholars of the Sīra, after Ibn al-Qayyim, read in the edition indicated. That Salmān advised the trench is not established, any more than Nu'aym ibn Mas'ūd's ruse; the books of Sīra also add Ḥuyayy ibn Akhṭab's dealings, the size of the trench and its six days of work, the promises of Persia and Rome made while striking the rock, the duel of 'Alī and 'Amr ibn Wudd or the number of dead: we have not included them. The account of Banū Qurayẓa requires knowing its whole context: study it with a teacher. To go further, study the Sīra with a teacher: draw close to the scholars and trusted teachers of your town, and put your questions to them. ﴿ So ask the people of the message if you do not know ﴾ [An-Nahl : 43]
 
 ---
 

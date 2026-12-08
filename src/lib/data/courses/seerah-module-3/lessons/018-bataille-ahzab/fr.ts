@@ -42,6 +42,8 @@ Le Prophète ﷺ portait la terre avec eux, au point que la poussière lui couvr
 
 Jābir comprit, en voyant cette pierre sur le ventre du Prophète ﷺ, à quel point il avait faim. Il fit préparer chez lui un peu d'orge et une chèvre, et le Prophète ﷺ y invita tous les gens de la tranchée : ils mangèrent tous à leur faim (al-Bukhārī 4101, 4102).
 
+Les savants de la Sîra situent cette bataille en shawwāl de l'an 5, selon l'avis le plus juste, et en donnent les effectifs. Quraysh vint avec quatre mille hommes conduits par Abū Sufyān ; Ghaṭafān, menée par 'Uyayna ibn Ḥiṣn, et d'autres tribus la rejoignirent : ceux qui arrivèrent devant la tranchée étaient dix mille. Le Prophète ﷺ sortit avec trois mille musulmans, le mont Sal' dans leur dos et la tranchée devant eux (Ibn al-Qayyim, *Zād al-Ma'ād*, éd. ar-Risāla, t. 3, p. 240-242).
+
 ---
 
 ## 😰 2. Quand les Cœurs Remontèrent aux Gorges
@@ -145,8 +147,9 @@ Trois fois le Prophète ﷺ demanda un volontaire, et trois fois le froid et la 
 |---------|--------|
 | **Sahih Al-Bukhari** — n° 3803, 4099, 4101, 4102, 4106, 4109, 4112, 4115, 4117, 4119 et 4122 | Imam Al-Bukhari |
 | **Sahih Muslim** — n° 1788 | Imam Muslim |
+| **Zād al-Ma'ād** (éd. ar-Risāla) — t. 3, p. 240-242 | Ibn al-Qayyim |
 
-> 💡 **D'où viennent ces paroles ?** Chaque récit de cette leçon vient du Coran ou des recueils de hadiths, avec son numéro. Les livres de Sîra ajoutent le nombre des Coalisés (dix mille), les démarches de Ḥuyayy ibn Akhṭab, le conseil de Salmān, les dimensions de la tranchée et ses six jours de travail, les promesses de la Perse et de Rome lancées en frappant le rocher, le duel de 'Alī et de 'Amr ibn Wudd, la ruse de Nu'aym ibn Mas'ūd ou le nombre des morts : ces détails ne figurent pas dans les recueils authentiques que suit ce cours, et nous ne les avons pas repris. Le récit de Banū Qurayẓa demande d'en connaître tout le contexte : étudiez-le avec un enseignant. Pour aller plus loin, étudiez la Sîra auprès d'un maître : rapprochez-vous des savants et des enseignants de confiance de votre ville, et posez-leur vos questions. ﴿ Demandez donc aux gens du rappel si vous ne savez pas ﴾ [An-Nahl : 43]
+> 💡 **D'où viennent ces paroles ?** Chaque récit de cette leçon vient du Coran ou des recueils de hadiths, avec son numéro. La date et les effectifs viennent des savants de la Sîra, d'après Ibn al-Qayyim, lu dans l'édition indiquée. Que Salmān ait conseillé la tranchée n'est pas établi, pas plus que la ruse de Nu'aym ibn Mas'ūd ; les livres de Sîra ajoutent aussi les démarches de Ḥuyayy ibn Akhṭab, les dimensions de la tranchée et ses six jours de travail, les promesses de la Perse et de Rome lancées en frappant le rocher, le duel de 'Alī et de 'Amr ibn Wudd ou le nombre des morts : nous ne les avons pas repris. Le récit de Banū Qurayẓa demande d'en connaître tout le contexte : étudiez-le avec un enseignant. Pour aller plus loin, étudiez la Sîra auprès d'un maître : rapprochez-vous des savants et des enseignants de confiance de votre ville, et posez-leur vos questions. ﴿ Demandez donc aux gens du rappel si vous ne savez pas ﴾ [An-Nahl : 43]
 
 ---
 

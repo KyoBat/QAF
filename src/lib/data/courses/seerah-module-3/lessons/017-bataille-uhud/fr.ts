@@ -32,6 +32,8 @@ Quand le Prophète ﷺ sortit vers Uḥud, des gens qui étaient partis avec lui
 
 Avant le combat, le Prophète ﷺ prit un sabre et demanda : *« Qui le prendra de moi ? »* Toutes les mains se tendirent. Il demanda : *« Qui le prendra avec son droit ? »* Les gens hésitèrent ; Abū Dujāna dit : *« Moi, je le prends avec son droit »*, et il fendit avec lui les têtes des associateurs (Muslim 2470).
 
+Les savants de la Sîra donnent les effectifs. Quraysh vint avec trois mille hommes, dont deux cents cavaliers, avec Khālid ibn al-Walīd à son aile droite et 'Ikrima ibn Abī Jahl à son aile gauche. Ceux qui firent demi-tour, c'était 'Abd Allāh ibn Ubayy, avec près d'un tiers de l'armée ; le Prophète ﷺ se rangea pour le combat avec sept cents hommes, et mit cinquante archers sous le commandement de 'Abd Allāh ibn Jubayr (Ibn al-Qayyim, *Zād al-Ma'ād*, éd. ar-Risāla, t. 3, p. 173-175). Uḥud eut lieu en shawwāl de l'an 3, sans divergence (Ibn al-Qayyim, *Zād al-Ma'ād*, éd. ar-Risāla, t. 3, p. 240).
+
 ---
 
 ## 🏹 2. « Ne Quittez pas vos Places »
@@ -135,8 +137,9 @@ Cinquante archers avaient reçu un ordre clair ; il a suffi qu'ils voient le but
 |---------|--------|
 | **Sahih Al-Bukhari** — n° 1276, 2805, 3039, 3724, 3811, 4043, 4050, 4059, 4065, 4072, 4075, 4077 et 4078 | Imam Al-Bukhari |
 | **Sahih Muslim** — n° 1791 et 2470 | Imam Muslim |
+| **Zād al-Ma'ād** (éd. ar-Risāla) — t. 3, p. 173-175 et 240 | Ibn al-Qayyim |
 
-> 💡 **D'où viennent ces paroles ?** Chaque récit de cette leçon vient du Coran ou des recueils de hadiths, avec son numéro. Les livres de Sîra ajoutent les effectifs de Quraysh (trois mille hommes, deux cents chevaux, quinze femmes), les mille musulmans réduits à sept cents, les paroles d'Ibn Ubayy en se retirant, le débat entre anciens et jeunes sur la sortie, le nom du mont des archers, les trente ennemis tués par Ḥamza, Umm 'Umāra, les vingt-deux morts de Quraysh ou Ḥanẓala lavé par les anges : ces détails ne figurent pas dans les recueils authentiques que suit ce cours, et nous ne les avons pas repris. Pour aller plus loin, étudiez la Sîra auprès d'un maître : rapprochez-vous des savants et des enseignants de confiance de votre ville, et posez-leur vos questions. ﴿ Demandez donc aux gens du rappel si vous ne savez pas ﴾ [An-Nahl : 43]
+> 💡 **D'où viennent ces paroles ?** Chaque récit de cette leçon vient du Coran ou des recueils de hadiths, avec son numéro. Les effectifs des deux armées, le retrait d'Ibn Ubayy et la date viennent des savants de la Sîra, d'après Ibn al-Qayyim, lu dans l'édition indiquée. Les livres de Sîra ajoutent aussi les quinze femmes de Quraysh, les paroles d'Ibn Ubayy en se retirant, le débat entre anciens et jeunes sur la sortie, le nom du mont des archers, les trente ennemis tués par Ḥamza, Umm 'Umāra (chaîne interrompue), les vingt-deux morts de Quraysh ou Ḥanẓala lavé par les anges : nous ne les avons pas repris. Pour aller plus loin, étudiez la Sîra auprès d'un maître : rapprochez-vous des savants et des enseignants de confiance de votre ville, et posez-leur vos questions. ﴿ Demandez donc aux gens du rappel si vous ne savez pas ﴾ [An-Nahl : 43]
 
 ---
 

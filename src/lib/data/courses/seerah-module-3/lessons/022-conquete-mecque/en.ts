@@ -26,6 +26,8 @@ Allah then revealed the opening of Sūrat al-Mumtaḥana: *"O you who have belie
 >
 > — **[Al-Bukhari (4276)]**
 
+The scholars of the Sīra date this departure to 10 Ramaḍān of year 8 (Ibn al-Qayyim, *Zād al-Ma'ād*, ar-Risāla ed., vol. 3, p. 347).
+
 ---
 
 ## 🏳️ 2. "Whoever Enters the House of Abū Sufyān Is Safe"
@@ -131,8 +133,9 @@ Eight and a half years earlier, he had left Mecca hiding in a cave; he returned 
 |------|--------|
 | **Sahih Al-Bukhari** — no. 1834, 4274, 4276, 4281, 4287, 4302, 4970 and 7161 | Imam Al-Bukhari |
 | **Sahih Muslim** — no. 1780 | Imam Muslim |
+| **Zād al-Ma'ād** (ar-Risāla ed.) — vol. 3, p. 347 | Ibn al-Qayyim |
 
-> 💡 **Where do these words come from?** Every account in this lesson comes from the Quran or the collections of hadith, with its number. The books of Sīra add the poem of Khuzā'a calling for help, the dates of 10 and 20 Ramaḍān, the dialogue between Abū Sufyān and al-'Abbās before the army, Abū Sufyān's conversion told word for word, the sentences "Go, you are free" and "No blame upon you today" attributed to the Prophet ﷺ on that day, or the table of pardoned enemies: these accounts do not come with an authentic chain in the collections this course follows, and we have not included them. To go further, study the Sīra with a teacher: draw close to the scholars and trusted teachers of your town, and put your questions to them. ﴿ So ask the people of the message if you do not know ﴾ [An-Nahl : 43]
+> 💡 **Where do these words come from?** Every account in this lesson comes from the Quran or the hadith collections, with its number; the date of departure comes from the scholars of the Sīra, after Ibn al-Qayyim, read in the edition indicated. The phrases "Go, you are free" and "No blame upon you today", attributed to the Prophet ﷺ that day, have no established chain. The books of Sīra also add the poem of Khuzā'a calling for help, the date of 20 Ramaḍān, the dialogue between Abū Sufyān and al-'Abbās before the army, Abū Sufyān's conversion told word for word or the table of pardoned enemies: we have not included them. To go further, study the Sīra with a teacher: draw close to the scholars and trusted teachers of your town, and put your questions to them. ﴿ So ask the people of the message if you do not know ﴾ [An-Nahl : 43]
 
 ---
 
