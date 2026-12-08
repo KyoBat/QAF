@@ -45,7 +45,7 @@ D'après **Abu Hurayrah** — qu'Allah l'agrée — le Prophète ﷺ a dit :
 |--------|-----------------|------------|
 | **Imam Mālik** رحمه الله | *« Sache qu'aucun homme qui rapporte tout ce qu'il entend n'est à l'abri, et il ne sera jamais un imam tant qu'il rapporte tout ce qu'il entend. »* | Muslim, introduction de son Sahih |
 | **'Abd ar-Raḥmān ibn Mahdī** رحمه الله | *« Un homme ne devient pas un imam que l'on suit tant qu'il ne retient pas une partie de ce qu'il a entendu. »* | Muslim, introduction de son Sahih |
-| **Imam An-Nawawi** رحمه الله | *« L'homme entend d'habitude le vrai et le faux ; s'il rapporte tout ce qu'il entend, il ment, puisqu'il rapporte ce qui n'a pas eu lieu. »* | *Sharḥ Ṣaḥīḥ Muslim* |
+| **Imam An-Nawawi** رحمه الله | *« L'homme entend d'habitude le vrai et le faux ; s'il rapporte tout ce qu'il entend, il ment, puisqu'il rapporte ce qui n'a pas eu lieu. »* | *Sharḥ Ṣaḥīḥ Muslim*, t. 1 p. 75 |
 
 ### 📌 Pourquoi ce Hadith est-il Fondamental ?
 
@@ -90,7 +90,7 @@ Le Prophète ﷺ nous enseigne une vérité profonde :
 
 ### 🔷 Mensonge et péché : la précision d'an-Nawawī
 
-An-Nawawī rappelle la position des gens de la vérité : **mentir, c'est rapporter une chose autrement qu'elle n'est**, que ce soit volontaire ou non. Mais **l'intention est une condition pour que ce soit un péché** (*Sharḥ Ṣaḥīḥ Muslim*).
+An-Nawawī rappelle la position des gens de la vérité : **mentir, c'est rapporter une chose autrement qu'elle n'est**, que ce soit volontaire ou non. Mais **l'intention est une condition pour que ce soit un péché** (*Sharḥ Ṣaḥīḥ Muslim*, t. 1 p. 75).
 
 | Situation | Est-ce un mensonge ? | Est-ce un péché ? |
 |-----------|---------------------|-------------------|
@@ -292,7 +292,9 @@ C'est exactement la formule que décrit Ibn Mas'ūd : *« J'ai entendu un homme 
 |---------|--------|
 | **Sahih Muslim — Introduction** | Imam Muslim |
 | **Sahih Al-Bukhari** — hadith de l'Ifk (n° 4750) | Imam Al-Bukhari |
-| **Sharh Sahih Muslim** | Imam An-Nawawi |
+| **Sharh Sahih Muslim** (éd. Dār Iḥyā' at-Turāth al-'Arabī) — t. 1 p. 75 | Imam An-Nawawi |
+
+> 💡 **D'où viennent ces paroles ?** Les paroles de savants de cette leçon ont été lues dans les ouvrages ci-dessus, aux tomes et pages indiqués. Pour aller plus loin, étudie ces sources auprès d'un maître : rapproche-toi des savants et des enseignants de confiance de ta ville, et pose-leur tes questions. ﴿ Demandez donc aux gens du rappel si vous ne savez pas ﴾ [An-Nahl : 43]
 
 ---
 

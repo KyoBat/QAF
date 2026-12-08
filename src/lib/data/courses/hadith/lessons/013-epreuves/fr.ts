@@ -33,7 +33,7 @@ D'après **Abū Sa'īd al-Khudrī** et **Abū Hurayra** رضي الله عنهم
 
 ## 🎓 Statut de ce Hadith
 
-### 📌 Ce qu'en dit Ibn Ḥajar (*Fatḥ al-Bārī*)
+### 📌 Ce qu'en dit Ibn Ḥajar (*Fatḥ al-Bārī*, t. 10 p. 105)
 
 | Question | Réponse d'Ibn Ḥajar |
 |----------|---------------------|
@@ -103,8 +103,8 @@ D'après **Abū Sa'īd al-Khudrī** et **Abū Hurayra** رضي الله عنهم
 
 | | Ce qui la produit | Source |
 |---|-------------------|--------|
-| **L'expiation** | L'épreuve elle-même | Ibn Ḥajar, *Fatḥ al-Bārī* |
-| **La récompense de la patience** | La patience et l'agrément, en plus | Ibn Ḥajar, *Fatḥ al-Bārī* |
+| **L'expiation** | L'épreuve elle-même | Ibn Ḥajar, *Fatḥ al-Bārī*, t. 10 p. 105 |
+| **La récompense de la patience** | La patience et l'agrément, en plus | Ibn Ḥajar, *Fatḥ al-Bārī*, t. 10 p. 105 |
 | **Le Paradis** | Promis à la femme qui a choisi de patienter | Al-Bukhārī (5652) |
 
 ---
@@ -179,7 +179,7 @@ Voir la leçon 5 : *« Comme l'affaire du croyant est étonnante !… »* — **
 
 ### « Faut-il patienter pour que l'épreuve efface les fautes ? »
 
-Selon Ibn Ḥajar, **l'épreuve efface par elle-même** des fautes qui lui sont équivalentes. La patience et l'agrément apportent **une récompense en plus**. Celui qui n'a pas de faute à effacer reçoit une récompense à la place.
+Selon Ibn Ḥajar (*Fatḥ al-Bārī*, t. 10 p. 105), **l'épreuve efface par elle-même** des fautes qui lui sont équivalentes. La patience et l'agrément apportent **une récompense en plus**. Celui qui n'a pas de faute à effacer reçoit une récompense à la place.
 
 ### « Pourquoi Allah éprouve-t-Il les croyants ? »
 
@@ -229,7 +229,9 @@ Selon Ibn Ḥajar, **l'épreuve efface par elle-même** des fautes qui lui sont 
 |---------|--------|
 | **Ṣaḥīḥ al-Bukhārī** — n° 5641, 5648, 5652 | Imam al-Bukhārī |
 | **Ṣaḥīḥ Muslim** — n° 2573 | Imam Muslim |
-| **Fatḥ al-Bārī** | Ibn Ḥajar al-'Asqalānī |
+| **Fatḥ al-Bārī** (éd. as-Salafiyya) — t. 10 p. 105 | Ibn Ḥajar al-'Asqalānī |
+
+> 💡 **D'où viennent ces paroles ?** Les paroles de savants de cette leçon ont été lues dans les ouvrages ci-dessus, aux tomes et pages indiqués. Pour aller plus loin, étudie ces sources auprès d'un maître : rapproche-toi des savants et des enseignants de confiance de ta ville, et pose-leur tes questions. ﴿ Demandez donc aux gens du rappel si vous ne savez pas ﴾ [An-Nahl : 43]
 
 ---
 

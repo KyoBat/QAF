@@ -50,7 +50,7 @@ And Ibn 'Umar used to say:
 
 | Scholar | What he said | Where to read it |
 |---------|--------------|------------------|
-| **Ibn Rajab Al-Hanbali** رحمه الله | *"This hadith is a foundation of short hope in this world: the believer should not take this world as his homeland and dwelling, settling into it at ease. He should be in it as though on the wing of a journey, preparing his baggage for departure."* | *Jāmi' al-'Ulūm wa-l-Ḥikam* |
+| **Ibn Rajab Al-Hanbali** رحمه الله | *"This hadith is a foundation of short hope in this world: the believer should not take this world as his homeland and dwelling, settling into it at ease. He should be in it as though on the wing of a journey, preparing his baggage for departure."* | *Jāmi' al-'Ulūm wa-l-Ḥikam*, vol. 2 p. 377 |
 | **'Alī ibn Abī Ṭālib** رضي الله عنه | *"This world has departed, turning its back, and the Hereafter has departed, coming forward, and each of them has its children. Be children of the Hereafter, and do not be children of this world. Today there is action without reckoning; tomorrow, reckoning without action."* | Quoted by al-Bukhārī in his Ṣaḥīḥ (Book of Softening of Hearts) |
 
 ### 📌 Why is this Hadith Fundamental?
@@ -87,7 +87,7 @@ And Ibn 'Umar used to say:
 
 ### 🔎 Linguistic Subtlety: "or" rather than "and"
 
-Ibn Ḥajar reports in *Fatḥ al-Bārī* the analysis of aṭ-Ṭībī: the **أَوْ** here does not express doubt; it is best understood as **"or rather"**. The Prophet ﷺ first compares the believer to **the stranger**, then **rises one degree** to **the traveller passing through**:
+Ibn Ḥajar reports in *Fatḥ al-Bārī* (vol. 11 p. 234) the analysis of aṭ-Ṭībī: the **أَوْ** here does not express doubt; it is best understood as **"or rather"**. The Prophet ﷺ first compares the believer to **the stranger**, then **rises one degree** to **the traveller passing through**:
 
 | Image | Difference |
 |-------|------------|
@@ -108,7 +108,7 @@ The Prophet ﷺ took Ibn 'Umar by the shoulder (أَخَذَ بِمَنْكِب�
 | **Affection** | Closeness and kindness |
 | **Attention** | "Listen carefully to what I am going to tell you" |
 
-### 🔷 The Two States of the Believer according to Ibn Rajab
+### 🔷 The Two States of the Believer according to Ibn Rajab (*Jāmi' al-'Ulūm wa-l-Ḥikam*, vol. 2 p. 378)
 
 | State | Description |
 |-------|-------------|
@@ -321,8 +321,10 @@ While digging the trench of Medina, the Prophet ﷺ repeated with his Companions
 | Work | Author |
 |------|--------|
 | **Sahih Al-Bukhari** — no. 6416 | Imam Al-Bukhari |
-| **Jami' Al-'Ulum wal-Hikam** | Ibn Rajab Al-Hanbali |
-| **Fath Al-Bari** | Ibn Hajar Al-Asqalani |
+| **Jami' Al-'Ulum wal-Hikam** (ar-Risāla ed.) — vol. 2 p. 377-378 | Ibn Rajab Al-Hanbali |
+| **Fath Al-Bari** (as-Salafiyya ed.) — vol. 11 p. 234 | Ibn Hajar Al-Asqalani |
+
+> 💡 **Where do these words come from?** The scholars' words in this lesson were read in the books above, at the volumes and pages given. To go further, study these sources with a teacher: draw close to the scholars and trusted teachers of your town, and put your questions to them. ﴿ So ask the people of the message if you do not know ﴾ [An-Nahl : 43]
 
 ---
 

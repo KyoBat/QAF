@@ -29,7 +29,7 @@ On the authority of **'Umar ibn al-Khaṭṭāb** رضي الله عنه, the Me
 | **Sunan at-Tirmidhī** | 2344 | ✅ Ḥasan Ṣaḥīḥ |
 | **Sunan Ibn Mājah** | 4164 | ✅ Ṣaḥīḥ |
 
-> 💡 **A single chain.** Ibn Rajab explains that all who reported it have it from 'Abd Allāh ibn Hubayra, who heard it from **Abū Tamīm al-Jayshānī**, who heard it from 'Umar. Abū Tamīm was born in the Prophet's ﷺ lifetime and emigrated to Medina during 'Umar's caliphate; Muslim reports from him and from his student (*Jāmi' al-'Ulūm wa-l-Ḥikam*).
+> 💡 **A single chain.** Ibn Rajab (*Jāmi' al-'Ulūm wa-l-Ḥikam*, vol. 2 p. 496) explains that all who reported it have it from 'Abd Allāh ibn Hubayra, who heard it from **Abū Tamīm al-Jayshānī**, who heard it from 'Umar. Abū Tamīm was born in the Prophet's ﷺ lifetime and emigrated to Medina during 'Umar's caliphate; Muslim reports from him and from his student (*Jāmi' al-'Ulūm wa-l-Ḥikam*).
 
 ---
 
@@ -39,9 +39,9 @@ On the authority of **'Umar ibn al-Khaṭṭāb** رضي الله عنه, the Me
 
 | Scholar | What he said | Where to read it |
 |---------|--------------|------------------|
-| **Ibn Rajab al-Ḥanbalī** رحمه الله | *"This hadith is a foundation of tawakkul, and tawakkul is one of the greatest means by which provision is drawn."* | *Jāmi' al-'Ulūm wa-l-Ḥikam* |
-| **Ibn Rajab al-Ḥanbalī** رحمه الله | *"Realising tawakkul does not contradict striving in the means: striving in the means with one's limbs is obedience to Allah, and relying on Him with one's heart is faith in Him."* | *Jāmi' al-'Ulūm wa-l-Ḥikam* |
-| **Sahl at-Tustarī** رحمه الله | *"Whoever criticises striving attacks the Sunna, and whoever criticises tawakkul attacks faith."* Ibn Rajab comments: tawakkul was the state of the Prophet ﷺ, and earning was his Sunna. | Quoted by Ibn Rajab |
+| **Ibn Rajab al-Ḥanbalī** رحمه الله | *"This hadith is a foundation of tawakkul, and tawakkul is one of the greatest means by which provision is drawn."* | *Jāmi' al-'Ulūm wa-l-Ḥikam*, vol. 2 p. 496 |
+| **Ibn Rajab al-Ḥanbalī** رحمه الله | *"Realising tawakkul does not contradict striving in the means: striving in the means with one's limbs is obedience to Allah, and relying on Him with one's heart is faith in Him."* | *Jāmi' al-'Ulūm wa-l-Ḥikam*, vol. 2 p. 498 |
+| **Sahl at-Tustarī** رحمه الله | *"Whoever criticises striving attacks the Sunna, and whoever criticises tawakkul attacks faith."* Ibn Rajab (*Jāmi' al-'Ulūm wa-l-Ḥikam*, vol. 2 p. 498) comments: tawakkul was the state of the Prophet ﷺ, and earning was his Sunna. | Quoted by Ibn Rajab |
 
 ### 📌 Why is this Hadith Fundamental?
 
@@ -79,9 +79,9 @@ On the authority of **'Umar ibn al-Khaṭṭāb** رضي الله عنه, the Me
 
 ### 🔎 What is tawakkul?
 
-Ibn Rajab defines it thus: *"The reality of tawakkul is the heart's sincere reliance on Allah in obtaining what is good and repelling what harms, in the affairs of this world and the Hereafter, entrusting all one's affairs to Him, and being convinced that no one but He gives, withholds, harms or benefits."*
+Ibn Rajab (*Jāmi' al-'Ulūm wa-l-Ḥikam*, vol. 2 p. 497) defines it thus: *"The reality of tawakkul is the heart's sincere reliance on Allah in obtaining what is good and repelling what harms, in the affairs of this world and the Hereafter, entrusting all one's affairs to Him, and being convinced that no one but He gives, withholds, harms or benefits."*
 
-> Sa'īd ibn Jubayr used to say: *"Tawakkul gathers all of faith."* (quoted by Ibn Rajab)
+> Sa'īd ibn Jubayr used to say: *"Tawakkul gathers all of faith."* (quoted by Ibn Rajab, *Jāmi' al-'Ulūm wa-l-Ḥikam*, vol. 2 p. 497)
 
 ---
 
@@ -95,7 +95,7 @@ Ibn Rajab defines it thus: *"The reality of tawakkul is the heart's sincere reli
 | **They own nothing** | They go out "hungry" |
 | **They return provided for** | "بِطَانًا": it is Allah who fed them |
 
-### 🔷 The Three Kinds of Acts according to Ibn Rajab
+### 🔷 The Three Kinds of Acts according to Ibn Rajab (*Jāmi' al-'Ulūm wa-l-Ḥikam*, vol. 2 p. 499-500)
 
 | # | Kind | What must be done |
 |---|------|-------------------|
@@ -185,7 +185,7 @@ Ibn 'Abbās said: *"'Allah is sufficient for us, and [He is] the best Disposer o
 | "I rely on Allah, no need to work" | The birds themselves go out in the morning |
 | "Taking precautions is fleeing destiny" | "We flee from the decree of Allah to the decree of Allah" ('Umar) |
 | Depending only on the means | The heart relies on Allah, not on the cause |
-| Neglecting the means of life until harming oneself | Ibn Rajab: it is a fault |
+| Neglecting the means of life until harming oneself | Ibn Rajab (*Jāmi' al-'Ulūm wa-l-Ḥikam*, vol. 2 p. 499-500): it is a fault |
 
 ---
 
@@ -195,8 +195,8 @@ Ibn 'Abbās said: *"'Allah is sufficient for us, and [He is] the best Disposer o
 
 | Principle | Application |
 |-----------|-------------|
-| **Effort belongs to the limbs** | It is obedience to Allah (Ibn Rajab) |
-| **Trust belongs to the heart** | It is faith in Allah (Ibn Rajab) |
+| **Effort belongs to the limbs** | It is obedience to Allah (Ibn Rajab, *Jāmi' al-'Ulūm wa-l-Ḥikam*, vol. 2 p. 498) |
+| **Trust belongs to the heart** | It is faith in Allah (Ibn Rajab, *Jāmi' al-'Ulūm wa-l-Ḥikam*, vol. 2 p. 498) |
 | **Both together** | Tawakkul was the state of the Prophet ﷺ, and earning his Sunna |
 
 ### "Is worry contrary to tawakkul?"
@@ -235,7 +235,7 @@ The heart that relies on Allah knows that *"no one but He gives or withholds"*. 
 | 1️⃣ | True tawakkul combines the effort of the limbs AND the heart's reliance on Allah |
 | 2️⃣ | The birds go out in the morning: passivity is NOT tawakkul |
 | 3️⃣ | Taking precautions does not contradict destiny ('Umar at Sargh) |
-| 4️⃣ | Tawakkul is one of the greatest means of provision (Ibn Rajab) |
+| 4️⃣ | Tawakkul is one of the greatest means of provision (Ibn Rajab, *Jāmi' al-'Ulūm wa-l-Ḥikam*, vol. 2 p. 496) |
 | 5️⃣ | The result belongs to Allah alone |
 
 ---
@@ -246,7 +246,9 @@ The heart that relies on Allah knows that *"no one but He gives or withholds"*. 
 |------|--------|
 | **Sunan at-Tirmidhī** — no. 2344 | Imam at-Tirmidhī |
 | **Ṣaḥīḥ al-Bukhārī** — no. 5729, 5705, 4563 | Imam al-Bukhārī |
-| **Jāmi' al-'Ulūm wal-Ḥikam** | Ibn Rajab al-Ḥanbalī |
+| **Jāmi' al-'Ulūm wal-Ḥikam** (ar-Risāla ed.) — vol. 2 p. 496-500 | Ibn Rajab al-Ḥanbalī |
+
+> 💡 **Where do these words come from?** The scholars' words in this lesson were read in the books above, at the volumes and pages given. To go further, study these sources with a teacher: draw close to the scholars and trusted teachers of your town, and put your questions to them. ﴿ So ask the people of the message if you do not know ﴾ [An-Nahl : 43]
 
 ---
 

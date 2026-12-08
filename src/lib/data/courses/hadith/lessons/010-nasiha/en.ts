@@ -51,7 +51,7 @@ export const content = `# 📜 The Religion is Sincere Counsel — الدِّي�
 | **Sunan Abū Dāwūd** | 4944 | ✅ Authentic |
 | **Sunan an-Nasā'ī** | 4198 | ✅ Authentic |
 
-> 💡 An-Nawawī specifies that this hadith is not in al-Bukhārī: **Tamīm ad-Dārī has no hadith from the Prophet ﷺ in al-Bukhārī's Ṣaḥīḥ, and only one in Muslim's: this one.**
+> 💡 An-Nawawī (*Sharḥ Ṣaḥīḥ Muslim*, vol. 2 p. 37) specifies that this hadith is not in al-Bukhārī: **Tamīm ad-Dārī has no hadith from the Prophet ﷺ in al-Bukhārī's Ṣaḥīḥ, and only one in Muslim's: this one.**
 
 ---
 
@@ -61,10 +61,10 @@ export const content = `# 📜 The Religion is Sincere Counsel — الدِّي�
 
 | Scholar | What he said | Where to read it |
 |---------|--------------|------------------|
-| **Imam an-Nawawī** رحمه الله | *"It is a hadith of immense importance, and Islam revolves around it. As for what groups of scholars said, that it is one of the four hadiths that gather Islam, it is not so: Islam revolves around this one alone."* | *Sharḥ Ṣaḥīḥ Muslim* |
-| **Al-Khaṭṭābī** رحمه الله | *"Naṣīḥa is a comprehensive word: it means securing the share of good for the one counselled. There is no single word in the Arabic language that fully expresses this meaning."* | Quoted by an-Nawawī |
-| **Al-Khaṭṭābī** رحمه الله | *"The meaning of the hadith is: the pillar of the religion and what keeps it standing is naṣīḥa, as one says: 'Hajj is 'Arafa'."* | Quoted by an-Nawawī |
-| **Ibn Baṭṭāl** رحمه الله | Naṣīḥa is a **collective obligation** (farḍ kifāya): if some fulfil it, the others are exempt. | Quoted by an-Nawawī |
+| **Imam an-Nawawī** رحمه الله | *"It is a hadith of immense importance, and Islam revolves around it. As for what groups of scholars said, that it is one of the four hadiths that gather Islam, it is not so: Islam revolves around this one alone."* | *Sharḥ Ṣaḥīḥ Muslim*, vol. 2 p. 37 |
+| **Al-Khaṭṭābī** رحمه الله | *"Naṣīḥa is a comprehensive word: it means securing the share of good for the one counselled. There is no single word in the Arabic language that fully expresses this meaning."* | Quoted by an-Nawawī (*Sharḥ Ṣaḥīḥ Muslim*, vol. 2 p. 37) |
+| **Al-Khaṭṭābī** رحمه الله | *"The meaning of the hadith is: the pillar of the religion and what keeps it standing is naṣīḥa, as one says: 'Hajj is 'Arafa'."* | Quoted by an-Nawawī (*Sharḥ Ṣaḥīḥ Muslim*, vol. 2 p. 37) |
+| **Ibn Baṭṭāl** رحمه الله | Naṣīḥa is a **collective obligation** (farḍ kifāya): if some fulfil it, the others are exempt. | Quoted by an-Nawawī (*Sharḥ Ṣaḥīḥ Muslim*, vol. 2 p. 39) |
 
 ### 📌 Why is this Hadith Fundamental?
 
@@ -112,7 +112,7 @@ export const content = `# 📜 The Religion is Sincere Counsel — الدِّي�
 
 ### 🔷 The Five Recipients of Naṣīḥa
 
-An-Nawawī gathers what al-Khaṭṭābī and other scholars said about it:
+An-Nawawī (*Sharḥ Ṣaḥīḥ Muslim*, vol. 2 p. 37-39) gathers what al-Khaṭṭābī and other scholars said about it:
 
 #### 1. Naṣīḥa to Allah (للهِ)
 
@@ -176,7 +176,7 @@ An-Nawawī gathers what al-Khaṭṭābī and other scholars said about it:
 
 ### 🔷 How far does the duty of counsel go?
 
-Ibn Baṭṭāl, quoted by an-Nawawī, specifies: naṣīḥa is obligatory **according to one's capacity**, when the one counselling knows he will be listened to and that he runs no risk of harm to himself. **If he fears for himself, he has latitude.**
+Ibn Baṭṭāl, quoted by an-Nawawī (*Sharḥ Ṣaḥīḥ Muslim*, vol. 2 p. 39), specifies: naṣīḥa is obligatory **according to one's capacity**, when the one counselling knows he will be listened to and that he runs no risk of harm to himself. **If he fears for himself, he has latitude.**
 
 ### 🔷 How to Give Good Counsel
 
@@ -186,7 +186,7 @@ Ibn Baṭṭāl, quoted by an-Nawawī, specifies: naṣīḥa is obligatory **ac
 | With arrogance | With humility |
 | Without knowledge | With knowledge |
 | To belittle | To sincerely help |
-| Harshly | Gently ("with gentleness and sincerity", an-Nawawī) |
+| Harshly | Gently ("with gentleness and sincerity", an-Nawawī, *Sharḥ Ṣaḥīḥ Muslim*, vol. 2 p. 39) |
 
 ---
 
@@ -274,7 +274,7 @@ Ibn Baṭṭāl, quoted by an-Nawawī, specifies: naṣīḥa is obligatory **ac
 
 | Mistake | Correction |
 |---------|------------|
-| "I tell the truth, however I say it" | Counsel is given "with gentleness and sincerity" (an-Nawawī) |
+| "I tell the truth, however I say it" | Counsel is given "with gentleness and sincerity" (an-Nawawī, *Sharḥ Ṣaḥīḥ Muslim*, vol. 2 p. 39) |
 | "It's for his own good", but in public | The mirror shows the stain only to the one looking into it |
 | Counselling with superiority | Humility is essential |
 | Flattering instead of counselling | "Not deceiving them with false praise" (al-Khaṭṭābī) |
@@ -341,7 +341,7 @@ Every evening, ask yourself:
 
 | # | Point |
 |---|-------|
-| 1️⃣ | The religion is naṣīḥa: Islam revolves around this hadith (an-Nawawī) |
+| 1️⃣ | The religion is naṣīḥa: Islam revolves around this hadith (an-Nawawī, *Sharḥ Ṣaḥīḥ Muslim*, vol. 2 p. 37) |
 | 2️⃣ | 5 recipients: Allah, His Book, His Messenger, the leaders, the Muslims in general |
 | 3️⃣ | Naṣīḥa = sewing and purifying: wanting good, without deceit |
 | 4️⃣ | Counsel is given gently, in private, with knowledge |
@@ -355,7 +355,9 @@ Every evening, ask yourself:
 |------|--------|
 | **Ṣaḥīḥ Muslim** — no. 55 | Imam Muslim |
 | **Ṣaḥīḥ al-Bukhārī** — no. 57, 58 | Imam al-Bukhārī |
-| **Sharḥ Ṣaḥīḥ Muslim** | Imam an-Nawawī |
+| **Sharḥ Ṣaḥīḥ Muslim** (Dār Iḥyā' at-Turāth al-'Arabī ed.) — vol. 2 p. 37-39 | Imam an-Nawawī |
+
+> 💡 **Where do these words come from?** The scholars' words in this lesson were read in the books above, at the volumes and pages given. To go further, study these sources with a teacher: draw close to the scholars and trusted teachers of your town, and put your questions to them. ﴿ So ask the people of the message if you do not know ﴾ [An-Nahl : 43]
 
 ---
 

@@ -28,7 +28,7 @@ On the authority of **an-Nawwās ibn Sam'ān al-Anṣārī** رضي الله ع�
 |--------|--------|--------|
 | **Ṣaḥīḥ Muslim** | 2553 | ✅ Authentic |
 
-> 💡 **Why not "Fear Allah wherever you are"?** This famous hadith (at-Tirmidhī 1987) has a **disputed** chain. Ibn Rajab explains in *Jāmi' al-'Ulūm wa-l-Ḥikam* that ad-Dāraquṭnī preferred the version without a Companion, and that its narrator, Maymūn ibn Abī Shabīb, did not hear from any Companion. Its three ideas (taqwa, the good deed that erases the bad one, good character) are found in authentic texts: these are what this lesson studies.
+> 💡 **Why not "Fear Allah wherever you are"?** This famous hadith (at-Tirmidhī 1987) has a **disputed** chain. Ibn Rajab explains in *Jāmi' al-'Ulūm wa-l-Ḥikam* (vol. 1 p. 395-396) that ad-Dāraquṭnī preferred the version without a Companion, and that its narrator, Maymūn ibn Abī Shabīb, did not hear from any Companion. Its three ideas (taqwa, the good deed that erases the bad one, good character) are found in authentic texts: these are what this lesson studies.
 
 ---
 
@@ -38,8 +38,8 @@ On the authority of **an-Nawwās ibn Sam'ān al-Anṣārī** رضي الله ع�
 
 | Scholar | What he said | Where to read it |
 |---------|--------------|------------------|
-| **Imam An-Nawawī** رحمه الله | The scholars say that **al-birr** refers to keeping ties with relatives, gentleness, kindness, good companionship and obedience: *"these are the foundations of good character."* | *Sharḥ Ṣaḥīḥ Muslim* |
-| **Imam An-Nawawī** رحمه الله | *"'What stirs in your chest': what moves and hesitates in it, which the chest is not at ease with, and which leaves in the heart a doubt and the fear that it is a sin."* | *Sharḥ Ṣaḥīḥ Muslim* |
+| **Imam An-Nawawī** رحمه الله | The scholars say that **al-birr** refers to keeping ties with relatives, gentleness, kindness, good companionship and obedience: *"these are the foundations of good character."* | *Sharḥ Ṣaḥīḥ Muslim*, vol. 16 p. 111 |
+| **Imam An-Nawawī** رحمه الله | *"'What stirs in your chest': what moves and hesitates in it, which the chest is not at ease with, and which leaves in the heart a doubt and the fear that it is a sin."* | *Sharḥ Ṣaḥīḥ Muslim*, vol. 16 p. 111 |
 
 ### 📌 Taqwa and good character: the door of Paradise
 
@@ -78,20 +78,20 @@ The word **تقوى** comes from the root **و-ق-ي** (to protect, to guard one
 
 | Sign | Explanation |
 |------|-------------|
-| **It stirs in the chest** | The heart hesitates and fears it is a sin (an-Nawawī) |
+| **It stirs in the chest** | The heart hesitates and fears it is a sin (an-Nawawī, *Sharḥ Ṣaḥīḥ Muslim*, vol. 16 p. 111) |
 | **One would want to hide it** | "… and that you would hate for people to find out about" |
 
 > The hadith gives an inner compass. But it does not replace knowledge: it helps the one who hesitates over a matter he cannot settle.
 
-### 🔷 Definitions of Taqwa reported by Ibn Rajab
+### 🔷 Definitions of Taqwa reported by Ibn Rajab (*Jāmi' al-'Ulūm wa-l-Ḥikam*, vol. 1 p. 400-401)
 
 | Who | Definition |
 |-----|------------|
 | **Ṭalq ibn Ḥabīb** | *"Taqwa is to obey Allah upon a light from Allah, hoping for His reward, and to leave disobedience to Allah upon a light from Allah, fearing His punishment."* |
 | **'Umar ibn 'Abd al-'Azīz** | *"Taqwa is not fasting by day and praying by night while mixing up the rest; it is leaving what Allah has forbidden and doing what He has made obligatory. Whatever good one receives after that is good upon good."* |
-| **Ibn Mas'ūd**, on "fear Allah as He should be feared" [Al 'Imran : 102] | *"That He be obeyed and not disobeyed, remembered and not forgotten, thanked and not denied."* (Ibn Rajab specifies that these words are Ibn Mas'ūd's and not the Prophet's ﷺ) |
+| **Ibn Mas'ūd**, on "fear Allah as He should be feared" [Al 'Imran : 102] | *"That He be obeyed and not disobeyed, remembered and not forgotten, thanked and not denied."* (Ibn Rajab (*Jāmi' al-'Ulūm wa-l-Ḥikam*, vol. 1 p. 401) specifies that these words are Ibn Mas'ūd's and not the Prophet's ﷺ) |
 
-### 🔷 The Degrees of Taqwa according to Ibn Rajab
+### 🔷 The Degrees of Taqwa according to Ibn Rajab (*Jāmi' al-'Ulūm wa-l-Ḥikam*, vol. 1 p. 399)
 
 | Degree | Content |
 |--------|---------|
@@ -238,8 +238,10 @@ The prayers, Friday and Ramadan wipe out what is between them **"as long as majo
 |------|--------|
 | **Ṣaḥīḥ Muslim** — no. 2553 | Imam Muslim |
 | **Jāmi' at-Tirmidhī** — no. 2004 | Imam at-Tirmidhī |
-| **Jāmi' al-'Ulūm wal-Ḥikam** | Ibn Rajab al-Ḥanbalī |
-| **Sharḥ Ṣaḥīḥ Muslim** | Imam An-Nawawī |
+| **Jāmi' al-'Ulūm wal-Ḥikam** (ar-Risāla ed.) — vol. 1 p. 395-401 | Ibn Rajab al-Ḥanbalī |
+| **Sharḥ Ṣaḥīḥ Muslim** (Dār Iḥyā' at-Turāth al-'Arabī ed.) — vol. 16 p. 111 | Imam An-Nawawī |
+
+> 💡 **Where do these words come from?** The scholars' words in this lesson were read in the books above, at the volumes and pages given. To go further, study these sources with a teacher: draw close to the scholars and trusted teachers of your town, and put your questions to them. ﴿ So ask the people of the message if you do not know ﴾ [An-Nahl : 43]
 
 ---
 

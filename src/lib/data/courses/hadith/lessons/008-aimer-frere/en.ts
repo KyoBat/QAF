@@ -45,9 +45,9 @@ On the authority of **Anas ibn Mālik** — may Allah be pleased with him —: T
 
 | Scholar | What he said | Where to read it |
 |---------|--------------|------------------|
-| **Ibn Rajab Al-Hanbali** رحمه الله | *"Among the obligatory qualities of faith is that a person loves for his believing brother what he loves for himself, and dislikes for him what he dislikes for himself; if that disappears, his faith decreases accordingly."* | *Jāmi' al-'Ulūm wa-l-Ḥikam* |
-| **Ibn Rajab Al-Hanbali** رحمه الله | *"All of this comes only from a heart completely free of rancour, deceit and envy."* | *Jāmi' al-'Ulūm wa-l-Ḥikam* |
-| **Ibn Hajar Al-'Asqalani** رحمه الله | *"What is negated is the perfection of faith. Negating the name of a thing to negate its perfection is very common in the language, as when one says: 'So-and-so is not a man.'"* | *Fatḥ al-Bārī* |
+| **Ibn Rajab Al-Hanbali** رحمه الله | *"Among the obligatory qualities of faith is that a person loves for his believing brother what he loves for himself, and dislikes for him what he dislikes for himself; if that disappears, his faith decreases accordingly."* | *Jāmi' al-'Ulūm wa-l-Ḥikam*, vol. 1 p. 303 |
+| **Ibn Rajab Al-Hanbali** رحمه الله | *"All of this comes only from a heart completely free of rancour, deceit and envy."* | *Jāmi' al-'Ulūm wa-l-Ḥikam*, vol. 1 p. 306 |
+| **Ibn Hajar Al-'Asqalani** رحمه الله | *"What is negated is the perfection of faith. Negating the name of a thing to negate its perfection is very common in the language, as when one says: 'So-and-so is not a man.'"* | *Fatḥ al-Bārī*, vol. 1 p. 57 |
 
 ### 📌 Why is this Hadith Fundamental?
 
@@ -83,7 +83,7 @@ On the authority of **Anas ibn Mālik** — may Allah be pleased with him —: T
 
 ### 🔎 Subtlety: faith negated?
 
-The negation of faith (**لَا يُؤْمِنُ**) does not mean disbelief, but **imperfection of faith**, explains Ibn Ḥajar:
+The negation of faith (**لَا يُؤْمِنُ**) does not mean disbelief, but **imperfection of faith**, explains Ibn Ḥajar (*Fatḥ al-Bārī*, vol. 1 p. 57):
 
 > - **نفي أصل الإيمان**: negation of faith itself (not the case here)
 > - **نفي كمال الإيمان**: negation of the perfection of faith (this hadith)
@@ -104,7 +104,7 @@ It is like saying "he is not a man" to mean "he is not a real man".
 
 ### 🔷 What is "Loving for One's Brother"?
 
-Ibn Rajab explains it with two hadiths that answer each other: the believer **suffers from what makes** his brother suffer (the hadith of the body), and he **rejoices in what makes** his brother rejoice (the hadith of this lesson).
+Ibn Rajab (*Jāmi' al-'Ulūm wa-l-Ḥikam*, vol. 1 p. 306) explains it with two hadiths that answer each other: the believer **suffers from what makes** his brother suffer (the hadith of the body), and he **rejoices in what makes** his brother rejoice (the hadith of this lesson).
 
 | Area | What you love for yourself | What you wish for him |
 |------|----------------------------|-----------------------|
@@ -134,7 +134,7 @@ He said to Abū Dharr: *"Abū Dharr, I see that you are weak, and I love for you
 | # | Lesson | Explanation |
 |---|--------|-------------|
 | 1️⃣ | **Faith is linked to behaviour** | Not only beliefs |
-| 2️⃣ | **Selfishness decreases faith** | According to Ibn Rajab, it is an obligatory quality of faith |
+| 2️⃣ | **Selfishness decreases faith** | According to Ibn Rajab (*Jāmi' al-'Ulūm wa-l-Ḥikam*, vol. 1 p. 303), it is an obligatory quality of faith |
 | 3️⃣ | **A pure heart** | This hadith presupposes a heart free of rancour and envy |
 | 4️⃣ | **Only good** | "… of good": not the sin one loves |
 
@@ -240,7 +240,7 @@ He said to Abū Dharr: *"Abū Dharr, I see that you are weak, and I love for you
 
 | Disease | Definition | What cures it |
 |---------|------------|---------------|
-| **Envy (حسد)** | Not bearing that another has a good, or surpasses you | Wanting the believers to share the good Allah has given you (Ibn Rajab) |
+| **Envy (حسد)** | Not bearing that another has a good, or surpasses you | Wanting the believers to share the good Allah has given you (Ibn Rajab, *Jāmi' al-'Ulūm wa-l-Ḥikam*, vol. 1 p. 306) |
 | **Rancour (غِلّ)** | Keeping hostility in the heart | The supplication of Al-Hashr : 10 |
 | **Rejoicing in others' misfortune** | The opposite of the "single body" | Sharing the brother's suffering (al-Bukhārī 6011) |
 
@@ -313,7 +313,7 @@ Ask yourself these questions honestly:
 |---|-----------|
 | 1️⃣ | Complete faith includes loving for one's brother the good one loves for oneself |
 | 2️⃣ | The negation of faith means imperfection, not disbelief |
-| 3️⃣ | According to Ibn Rajab, it is an obligatory quality of faith |
+| 3️⃣ | According to Ibn Rajab (*Jāmi' al-'Ulūm wa-l-Ḥikam*, vol. 1 p. 303), it is an obligatory quality of faith |
 | 4️⃣ | Preferring the other to oneself (īthār) is a higher degree |
 | 5️⃣ | Envy and rancour are the opposite of this hadith |
 
@@ -325,8 +325,10 @@ Ask yourself these questions honestly:
 |------|--------|
 | **Sahih Al-Bukhari** — no. 13 | Imam Al-Bukhari |
 | **Sahih Muslim** — no. 45 | Imam Muslim |
-| **Jami' Al-'Ulum wal-Hikam** | Ibn Rajab Al-Hanbali |
-| **Fath Al-Bari** | Ibn Hajar Al-'Asqalani |
+| **Jami' Al-'Ulum wal-Hikam** (ar-Risāla ed.) — vol. 1 p. 303-306 | Ibn Rajab Al-Hanbali |
+| **Fath Al-Bari** (as-Salafiyya ed.) — vol. 1 p. 57 | Ibn Hajar Al-'Asqalani |
+
+> 💡 **Where do these words come from?** The scholars' words in this lesson were read in the books above, at the volumes and pages given. To go further, study these sources with a teacher: draw close to the scholars and trusted teachers of your town, and put your questions to them. ﴿ So ask the people of the message if you do not know ﴾ [An-Nahl : 43]
 
 ---
 

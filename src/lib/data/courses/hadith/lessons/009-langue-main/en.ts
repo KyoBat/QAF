@@ -37,7 +37,7 @@ On the authority of **'Abd Allāh ibn 'Amr** رضي الله عنهما, the Pro
 
 ## 🎓 Status of this Hadith
 
-### 📌 What Ibn Ḥajar says (*Fatḥ al-Bārī*)
+### 📌 What Ibn Ḥajar says (*Fatḥ al-Bārī*, vol. 1 p. 54)
 
 | Point | Ibn Ḥajar's explanation |
 |-------|-------------------------|
@@ -83,7 +83,7 @@ On the authority of **'Abd Allāh ibn 'Amr** رضي الله عنهما, the Pro
 
 ### 🔎 A play on the root س-ل-م
 
-Ibn Ḥajar notes a figure of speech in this hadith: the **play on derivation** (تجنيس الاشتقاق). The **muslim** (مُسْلِم) is the one from whom others are **sālimūn** (سالمون), safe. The very word that names him recalls what is expected of him.
+Ibn Ḥajar (*Fatḥ al-Bārī*, vol. 1 p. 54) notes a figure of speech in this hadith: the **play on derivation** (تجنيس الاشتقاق). The **muslim** (مُسْلِم) is the one from whom others are **sālimūn** (سالمون), safe. The very word that names him recalls what is expected of him.
 
 ---
 
@@ -116,12 +116,12 @@ Ibn Ḥajar notes a figure of speech in this hadith: the **play on derivation** 
 |--------|---------|
 | **Hitting** | Physical violence |
 | **Stealing** | Taking what does not belong to you |
-| **Writing** | Written defamation: the writing hand joins the tongue (Ibn Ḥajar) |
-| **Seizing a right** | The "figurative hand" Ibn Ḥajar speaks of |
+| **Writing** | Written defamation: the writing hand joins the tongue (Ibn Ḥajar, *Fatḥ al-Bārī*, vol. 1 p. 54) |
+| **Seizing a right** | The "figurative hand" Ibn Ḥajar (*Fatḥ al-Bārī*, vol. 1 p. 54) speaks of |
 
 ### 🔷 Inner Emigration (Hijra)
 
-The hadith adds: *"The emigrant is the one who abandons what Allah has forbidden."* Ibn Ḥajar specifies that hijra is of two kinds: **outward** (leaving a place) and **inward** (leaving what Allah has forbidden).
+The hadith adds: *"The emigrant is the one who abandons what Allah has forbidden."* Ibn Ḥajar (*Fatḥ al-Bārī*, vol. 1 p. 54) specifies that hijra is of two kinds: **outward** (leaving a place) and **inward** (leaving what Allah has forbidden).
 
 | Outward hijra | Inward hijra |
 |---------------|--------------|
@@ -189,7 +189,7 @@ The hadith adds: *"The emigrant is the one who abandons what Allah has forbidden
 
 ### 📱 The Tongue on Social Media
 
-> Ibn Ḥajar said it in the 15th century: through writing, the hand joins the tongue, and **its effect is immense**. A written message stays and circulates.
+> Ibn Ḥajar (*Fatḥ al-Bārī*, vol. 1 p. 54) said it in the 15th century: through writing, the hand joins the tongue, and **its effect is immense**. A written message stays and circulates.
 
 | Harmful behaviour ❌ | Islamic behaviour ✅ |
 |---------------------|---------------------|
@@ -232,7 +232,7 @@ The hadith adds: *"The emigrant is the one who abandons what Allah has forbidden
 
 ### 🔴 The Six Cases Where Speaking of an Absent Person is Permitted
 
-An-Nawawī lists them in *al-Adhkār*. He specifies that there must be a **legitimate aim that cannot be reached otherwise**:
+An-Nawawī lists them in *al-Adhkār* (p. 340). He specifies that there must be a **legitimate aim that cannot be reached otherwise**:
 
 | # | Case | Example |
 |---|------|---------|
@@ -243,7 +243,7 @@ An-Nawawī lists them in *al-Adhkār*. He specifies that there must be a **legit
 | 5️⃣ | **The one who openly displays his sin** | Only regarding what he displays |
 | 6️⃣ | **Identifying someone** | By a known nickname, if he cannot be designated otherwise |
 
-> ⚠️ An-Nawawī warns about warning others: *"This is where people often go wrong"*; envy can disguise itself as advice.
+> ⚠️ An-Nawawī (*al-Adhkār*, p. 341) warns about warning others: *"This is where people often go wrong"*; envy can disguise itself as advice.
 
 ---
 
@@ -257,7 +257,7 @@ This very question was put to the Prophet ﷺ:
 |-----------|---------------------|
 | **What you say is true** and he would dislike it | ✅ It is backbiting (ghība) |
 | **What you say is false** | ⛔ It is slander (buhtān) |
-| **It is for one of the six cases** | ✅ Permitted (an-Nawawī, *al-Adhkār*) |
+| **It is for one of the six cases** | ✅ Permitted (an-Nawawī, *al-Adhkār*, p. 340) |
 
 ### "How do I protect my tongue?"
 
@@ -333,8 +333,10 @@ Every evening, ask yourself:
 |------|--------|
 | **Ṣaḥīḥ al-Bukhārī** — no. 10 | Imam al-Bukhārī |
 | **Ṣaḥīḥ Muslim** — no. 40, 2581, 2589 | Imam Muslim |
-| **Fatḥ al-Bārī** | Ibn Ḥajar al-'Asqalānī |
-| **Al-Adhkār** | Imam an-Nawawī |
+| **Fatḥ al-Bārī** (as-Salafiyya ed.) — vol. 1 p. 54 | Ibn Ḥajar al-'Asqalānī |
+| **Al-Adhkār** (Dār al-Fikr ed., al-Arna'ūṭ) — p. 340-341 | Imam an-Nawawī |
+
+> 💡 **Where do these words come from?** The scholars' words in this lesson were read in the books above, at the volumes and pages given. To go further, study these sources with a teacher: draw close to the scholars and trusted teachers of your town, and put your questions to them. ﴿ So ask the people of the message if you do not know ﴾ [An-Nahl : 43]
 
 ---
 

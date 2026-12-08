@@ -44,8 +44,8 @@ export const content = `# 📜 La Constance dans les Œuvres — La Régularité
 
 | Savant | Ce qu'il en dit | Où le lire |
 |--------|-----------------|------------|
-| **Imam An-Nawawi** رحمه الله | *« Le peu qui dure vaut mieux que le beaucoup qui s'interrompt, car par la durée du peu durent l'obéissance, le rappel d'Allah, la vigilance, l'intention, la sincérité et l'orientation vers le Créateur ; et le peu qui dure porte des fruits au point de dépasser de nombreuses fois le beaucoup qui s'interrompt. »* | *Sharḥ Ṣaḥīḥ Muslim* |
-| **Imam An-Nawawi** رحمه الله | Il rappelle que **'Abd Allāh ibn 'Amr a regretté** de ne pas avoir accepté l'allègement du Prophète ﷺ. | *Sharḥ Ṣaḥīḥ Muslim* |
+| **Imam An-Nawawi** رحمه الله | *« Le peu qui dure vaut mieux que le beaucoup qui s'interrompt, car par la durée du peu durent l'obéissance, le rappel d'Allah, la vigilance, l'intention, la sincérité et l'orientation vers le Créateur ; et le peu qui dure porte des fruits au point de dépasser de nombreuses fois le beaucoup qui s'interrompt. »* | *Sharḥ Ṣaḥīḥ Muslim*, t. 6 p. 71 |
+| **Imam An-Nawawi** رحمه الله | Il rappelle que **'Abd Allāh ibn 'Amr a regretté** de ne pas avoir accepté l'allègement du Prophète ﷺ. | *Sharḥ Ṣaḥīḥ Muslim*, t. 6 p. 71 |
 
 ### 📌 Pourquoi ce Hadith est Fondamental ?
 
@@ -93,7 +93,7 @@ export const content = `# 📜 La Constance dans les Œuvres — La Régularité
 - **دَائِم** (dā'im) : permanent, constant
 - **مُدَاوَمَة** (mudāwama) : persévérance
 
-Dans une autre version de Muslim, le Prophète ﷺ dit : **« مَا دُووِمَ عَلَيْهِ »**, *« ce que l'on accomplit avec persévérance »*. An-Nawawī précise que c'est la bonne lecture (Muslim 782).
+Dans une autre version de Muslim, le Prophète ﷺ dit : **« مَا دُووِمَ عَلَيْهِ »**, *« ce que l'on accomplit avec persévérance »*. An-Nawawī (*Sharḥ Ṣaḥīḥ Muslim*, t. 6 p. 71) précise que c'est la bonne lecture (Muslim 782).
 
 ---
 
@@ -106,7 +106,7 @@ Dans une autre version de Muslim, le Prophète ﷺ dit : **« مَا دُووِ�
 | **Beaucoup + Interrompu** | ❌ Moins aimé |
 | **Peu + Constant** | ✅ Plus aimé |
 
-### 🔷 Pourquoi la Constance est Supérieure ? (an-Nawawī)
+### 🔷 Pourquoi la Constance est Supérieure ? (an-Nawawī, *Sharḥ Ṣaḥīḥ Muslim*, t. 6 p. 71)
 
 | Ce qui dure avec l'œuvre constante | Explication |
 |------------------------------------|-------------|
@@ -193,7 +193,7 @@ Une femme était chez 'Ā'isha quand le Prophète ﷺ entra. *« Qui est-ce ? »
 |----|-------|
 | 1️⃣ | **Les œuvres les plus aimées** sont les plus constantes |
 | 2️⃣ | **Peu + Régulier** > Beaucoup + Interrompu |
-| 3️⃣ | **Le peu qui dure** finit par dépasser le grand effort abandonné (an-Nawawī) |
+| 3️⃣ | **Le peu qui dure** finit par dépasser le grand effort abandonné (an-Nawawī, *Sharḥ Ṣaḥīḥ Muslim*, t. 6 p. 71) |
 | 4️⃣ | **Ne pas se surcharger** : 'Abd Allāh ibn 'Amr l'a regretté |
 | 5️⃣ | **Le Prophète ﷺ** maintenait ce qu'il commençait |
 
@@ -212,6 +212,8 @@ Une femme était chez 'Ā'isha quand le Prophète ﷺ entra. *« Qui est-ce ? »
 | **Dhikr** | Les invocations du matin et du soir |
 | **Aumône** | Un montant fixe régulier |
 | **Famille** | Contact régulier |
+
+> 💡 **D'où viennent ces paroles ?** Les paroles d'an-Nawawī de cette leçon ont été lues dans son commentaire *Sharḥ Ṣaḥīḥ Muslim* (éd. Dār Iḥyā' at-Turāth al-'Arabī, Beyrouth, t. 6 p. 71). Pour aller plus loin, étudie ces sources auprès d'un maître : rapproche-toi des savants et des enseignants de confiance de ta ville, et pose-leur tes questions. ﴿ Demandez donc aux gens du rappel si vous ne savez pas ﴾ [An-Nahl : 43]
 
 ---
 

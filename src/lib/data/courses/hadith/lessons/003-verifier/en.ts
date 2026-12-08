@@ -45,7 +45,7 @@ On the authority of **Abu Hurayrah** — may Allah be pleased with him — the P
 |---------|--------------|------------------|
 | **Imam Mālik** رحمه الله | *"Know that no man who relates everything he hears is safe, and he will never be an imam as long as he relates everything he hears."* | Muslim, introduction of his Sahih |
 | **'Abd ar-Raḥmān ibn Mahdī** رحمه الله | *"A man does not become an imam to be followed until he holds back part of what he has heard."* | Muslim, introduction of his Sahih |
-| **Imam An-Nawawi** رحمه الله | *"A man usually hears both truth and falsehood; if he relates everything he hears, he lies, since he reports what did not happen."* | *Sharḥ Ṣaḥīḥ Muslim* |
+| **Imam An-Nawawi** رحمه الله | *"A man usually hears both truth and falsehood; if he relates everything he hears, he lies, since he reports what did not happen."* | *Sharḥ Ṣaḥīḥ Muslim*, vol. 1 p. 75 |
 
 ### 📌 Why is this Hadith Fundamental?
 
@@ -90,7 +90,7 @@ The Prophet ﷺ teaches us a profound truth:
 
 ### 🔷 Lie and sin: an-Nawawī's precision
 
-An-Nawawī recalls the position of the people of truth: **lying is reporting something other than as it is**, whether deliberately or not. But **intention is a condition for it to be a sin** (*Sharḥ Ṣaḥīḥ Muslim*).
+An-Nawawī recalls the position of the people of truth: **lying is reporting something other than as it is**, whether deliberately or not. But **intention is a condition for it to be a sin** (*Sharḥ Ṣaḥīḥ Muslim*, vol. 1 p. 75).
 
 | Situation | Is it a lie? | Is it a sin? |
 |-----------|--------------|--------------|
@@ -292,7 +292,9 @@ That is exactly the formula Ibn Mas'ūd describes: *"I heard a man whose face I 
 |------|--------|
 | **Sahih Muslim — Introduction** | Imam Muslim |
 | **Sahih Al-Bukhari** — hadith of the Ifk (no. 4750) | Imam Al-Bukhari |
-| **Sharh Sahih Muslim** | Imam An-Nawawi |
+| **Sharh Sahih Muslim** (Dār Iḥyā' at-Turāth al-'Arabī ed.) — vol. 1 p. 75 | Imam An-Nawawi |
+
+> 💡 **Where do these words come from?** The scholars' words in this lesson were read in the books above, at the volumes and pages given. To go further, study these sources with a teacher: draw close to the scholars and trusted teachers of your town, and put your questions to them. ﴿ So ask the people of the message if you do not know ﴾ [An-Nahl : 43]
 
 ---
 

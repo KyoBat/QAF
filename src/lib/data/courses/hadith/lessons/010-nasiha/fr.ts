@@ -51,7 +51,7 @@ export const content = `# 📜 La Religion c'est le Conseil Sincère — الد�
 | **Sunan Abū Dāwūd** | 4944 | ✅ Authentique |
 | **Sunan an-Nasā'ī** | 4198 | ✅ Authentique |
 
-> 💡 An-Nawawī précise que ce hadith n'est pas dans al-Bukhārī : **Tamīm ad-Dārī n'a aucun hadith du Prophète ﷺ dans le Ṣaḥīḥ d'al-Bukhārī, et un seul dans celui de Muslim : celui-ci.**
+> 💡 An-Nawawī (*Sharḥ Ṣaḥīḥ Muslim*, t. 2 p. 37) précise que ce hadith n'est pas dans al-Bukhārī : **Tamīm ad-Dārī n'a aucun hadith du Prophète ﷺ dans le Ṣaḥīḥ d'al-Bukhārī, et un seul dans celui de Muslim : celui-ci.**
 
 ---
 
@@ -61,10 +61,10 @@ export const content = `# 📜 La Religion c'est le Conseil Sincère — الد�
 
 | Savant | Ce qu'il en dit | Où le lire |
 |--------|-----------------|------------|
-| **Imam an-Nawawī** رحمه الله | *« C'est un hadith d'une immense importance, et c'est sur lui que tourne l'Islam. Quant à ce qu'ont dit des groupes de savants, qu'il serait l'un des quatre hadiths qui rassemblent l'Islam, il n'en est rien : l'Islam tourne sur lui seul. »* | *Sharḥ Ṣaḥīḥ Muslim* |
-| **Al-Khaṭṭābī** رحمه الله | *« La naṣīḥa est un mot qui rassemble tout : il signifie obtenir la part de bien pour celui que l'on conseille. Il n'y a pas, dans la langue arabe, un mot unique qui exprime pleinement ce sens. »* | Cité par an-Nawawī |
-| **Al-Khaṭṭābī** رحمه الله | *« Le sens du hadith est : le pilier de la religion et ce qui la tient debout, c'est la naṣīḥa, comme on dit : "le Hajj, c'est 'Arafa". »* | Cité par an-Nawawī |
-| **Ibn Baṭṭāl** رحمه الله | La naṣīḥa est une **obligation collective** (fard kifāya) : si certains l'accomplissent, les autres en sont dispensés. | Cité par an-Nawawī |
+| **Imam an-Nawawī** رحمه الله | *« C'est un hadith d'une immense importance, et c'est sur lui que tourne l'Islam. Quant à ce qu'ont dit des groupes de savants, qu'il serait l'un des quatre hadiths qui rassemblent l'Islam, il n'en est rien : l'Islam tourne sur lui seul. »* | *Sharḥ Ṣaḥīḥ Muslim*, t. 2 p. 37 |
+| **Al-Khaṭṭābī** رحمه الله | *« La naṣīḥa est un mot qui rassemble tout : il signifie obtenir la part de bien pour celui que l'on conseille. Il n'y a pas, dans la langue arabe, un mot unique qui exprime pleinement ce sens. »* | Cité par an-Nawawī (*Sharḥ Ṣaḥīḥ Muslim*, t. 2 p. 37) |
+| **Al-Khaṭṭābī** رحمه الله | *« Le sens du hadith est : le pilier de la religion et ce qui la tient debout, c'est la naṣīḥa, comme on dit : "le Hajj, c'est 'Arafa". »* | Cité par an-Nawawī (*Sharḥ Ṣaḥīḥ Muslim*, t. 2 p. 37) |
+| **Ibn Baṭṭāl** رحمه الله | La naṣīḥa est une **obligation collective** (fard kifāya) : si certains l'accomplissent, les autres en sont dispensés. | Cité par an-Nawawī (*Sharḥ Ṣaḥīḥ Muslim*, t. 2 p. 39) |
 
 ### 📌 Pourquoi ce Hadith est-il Fondamental ?
 
@@ -112,7 +112,7 @@ export const content = `# 📜 La Religion c'est le Conseil Sincère — الد�
 
 ### 🔷 Les Cinq Destinataires de la Naṣīḥa
 
-An-Nawawī rassemble ce qu'en ont dit al-Khaṭṭābī et d'autres savants :
+An-Nawawī (*Sharḥ Ṣaḥīḥ Muslim*, t. 2 p. 37-39) rassemble ce qu'en ont dit al-Khaṭṭābī et d'autres savants :
 
 #### 1. Naṣīḥa pour Allah (للهِ)
 
@@ -176,7 +176,7 @@ An-Nawawī rassemble ce qu'en ont dit al-Khaṭṭābī et d'autres savants :
 
 ### 🔷 Jusqu'où va le devoir de conseiller ?
 
-Ibn Baṭṭāl, cité par an-Nawawī, le précise : la naṣīḥa est obligatoire **selon la capacité**, quand celui qui conseille sait qu'il sera écouté et qu'il ne risque pas de mal pour lui-même. **S'il craint pour lui-même, il a de la latitude.**
+Ibn Baṭṭāl, cité par an-Nawawī (*Sharḥ Ṣaḥīḥ Muslim*, t. 2 p. 39), le précise : la naṣīḥa est obligatoire **selon la capacité**, quand celui qui conseille sait qu'il sera écouté et qu'il ne risque pas de mal pour lui-même. **S'il craint pour lui-même, il a de la latitude.**
 
 ### 🔷 Comment Donner un Bon Conseil
 
@@ -186,7 +186,7 @@ Ibn Baṭṭāl, cité par an-Nawawī, le précise : la naṣīḥa est obligato
 | Avec arrogance | Avec humilité |
 | Sans savoir | Avec connaissance |
 | Pour rabaisser | Pour sincèrement aider |
-| Avec dureté | Avec douceur (« avec douceur et sincérité », an-Nawawī) |
+| Avec dureté | Avec douceur (« avec douceur et sincérité », an-Nawawī, *Sharḥ Ṣaḥīḥ Muslim*, t. 2 p. 39) |
 
 ---
 
@@ -274,7 +274,7 @@ Ibn Baṭṭāl, cité par an-Nawawī, le précise : la naṣīḥa est obligato
 
 | Erreur | Correction |
 |--------|------------|
-| « Je dis la vérité, peu importe comment » | Le conseil se donne « avec douceur et sincérité » (an-Nawawī) |
+| « Je dis la vérité, peu importe comment » | Le conseil se donne « avec douceur et sincérité » (an-Nawawī, *Sharḥ Ṣaḥīḥ Muslim*, t. 2 p. 39) |
 | « C'est pour son bien », mais en public | Le miroir ne montre la tache qu'à celui qui s'y regarde |
 | Conseiller avec supériorité | L'humilité est essentielle |
 | Flatter au lieu de conseiller | « Ne pas les tromper par de faux éloges » (al-Khaṭṭābī) |
@@ -341,7 +341,7 @@ Chaque soir, demande-toi :
 
 | # | Point |
 |---|-------|
-| 1️⃣ | La religion, c'est la naṣīḥa : l'Islam tourne sur ce hadith (an-Nawawī) |
+| 1️⃣ | La religion, c'est la naṣīḥa : l'Islam tourne sur ce hadith (an-Nawawī, *Sharḥ Ṣaḥīḥ Muslim*, t. 2 p. 37) |
 | 2️⃣ | 5 destinataires : Allah, Son Livre, Son Messager, les dirigeants, l'ensemble des musulmans |
 | 3️⃣ | Naṣīḥa = recoudre et purifier : vouloir le bien, sans tromperie |
 | 4️⃣ | Le conseil se donne avec douceur, en privé, avec connaissance |
@@ -355,7 +355,9 @@ Chaque soir, demande-toi :
 |---------|--------|
 | **Ṣaḥīḥ Muslim** — n° 55 | Imam Muslim |
 | **Ṣaḥīḥ al-Bukhārī** — n° 57, 58 | Imam al-Bukhārī |
-| **Sharḥ Ṣaḥīḥ Muslim** | Imam an-Nawawī |
+| **Sharḥ Ṣaḥīḥ Muslim** (éd. Dār Iḥyā' at-Turāth al-'Arabī) — t. 2 p. 37-39 | Imam an-Nawawī |
+
+> 💡 **D'où viennent ces paroles ?** Les paroles de savants de cette leçon ont été lues dans les ouvrages ci-dessus, aux tomes et pages indiqués. Pour aller plus loin, étudie ces sources auprès d'un maître : rapproche-toi des savants et des enseignants de confiance de ta ville, et pose-leur tes questions. ﴿ Demandez donc aux gens du rappel si vous ne savez pas ﴾ [An-Nahl : 43]
 
 ---
 

@@ -41,7 +41,7 @@ Mu'āwiya wrote to **al-Mughīra ibn Shu'ba**: "Write to me something you heard 
 
 ### 📌 What the commentators say
 
-| Word of the hadith | An-Nawawī's explanation (*Sharḥ Ṣaḥīḥ Muslim*) |
+| Word of the hadith | An-Nawawī's explanation (*Sharḥ Ṣaḥīḥ Muslim*, vol. 12 p. 11) |
 |--------------------|-----------------------------------------------|
 | **قِيلَ وَقَالَ** | *"It is plunging into people's news and recounting what does not concern us of their situations and their doings."* |
 | **كَثْرَةَ السُّؤَالِ** | Three meanings: multiplying hair-splitting questions about rulings, asking people for their possessions, or **questioning someone about his situation and the details of his affairs** |
@@ -71,7 +71,7 @@ Mu'āwiya wrote to **al-Mughīra ibn Shu'ba**: "Write to me something you heard 
 
 ### 🔎 Linguistic Subtlety
 
-An-Nawawī reports two readings of **قِيلَ وَقَالَ**:
+An-Nawawī (*Sharḥ Ṣaḥīḥ Muslim*, vol. 12 p. 11) reports two readings of **قِيلَ وَقَالَ**:
 
 | Reading | Analysis |
 |---------|----------|
@@ -90,7 +90,7 @@ It is the fuel of empty conversations: *"Do you know what they say about so-and-
 
 ### 🔷 Asking too many questions
 
-An-Nawawī describes very finely the trap of the indiscreet question: the one being asked about his affairs **may not want to answer**.
+An-Nawawī (*Sharḥ Ṣaḥīḥ Muslim*, vol. 12 p. 11) describes very finely the trap of the indiscreet question: the one being asked about his affairs **may not want to answer**.
 
 | If he answers… | If he lies or dodges… | If he does not answer… |
 |----------------|-----------------------|------------------------|
@@ -100,7 +100,7 @@ An-Nawawī describes very finely the trap of the indiscreet question: the one be
 
 ### 🔷 Wasting wealth
 
-An-Nawawī gives two reasons: it is a form of **corruption**, and Allah does not love the corrupters; and whoever wastes his wealth ends up **depending on what others possess**.
+An-Nawawī (*Sharḥ Ṣaḥīḥ Muslim*, vol. 12 p. 11) gives two reasons: it is a form of **corruption**, and Allah does not love the corrupters; and whoever wastes his wealth ends up **depending on what others possess**.
 
 ### 🔷 What Concerns You vs What Does Not
 
@@ -293,7 +293,9 @@ If the answer is **NO** → **SILENCE** 🤫
 |------|--------|
 | **Sahih Al-Bukhari** — no. 1477 | Imam Al-Bukhari |
 | **Sahih Muslim** — no. 593 and 1715 | Imam Muslim |
-| **Sharh Sahih Muslim** | Imam An-Nawawi |
+| **Sharh Sahih Muslim** (Dār Iḥyā' at-Turāth al-'Arabī ed.) — vol. 12 p. 10-11 | Imam An-Nawawi |
+
+> 💡 **Where do these words come from?** The scholars' words in this lesson were read in the books above, at the volumes and pages given. To go further, study these sources with a teacher: draw close to the scholars and trusted teachers of your town, and put your questions to them. ﴿ So ask the people of the message if you do not know ﴾ [An-Nahl : 43]
 
 ---
 

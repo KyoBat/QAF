@@ -34,7 +34,7 @@ Dans la version qui ouvre le Ṣaḥīḥ d'al-Bukhārī (n° 1), 'Umar précise
 | **Sunan An-Nasai** | 75 | ✅ Sahih |
 | **Sunan Ibn Majah** | 4227 | ✅ Sahih |
 
-> 💡 **Un seul fil, puis une foule.** Selon 'Alī ibn al-Madīnī, rapporte Ibn Rajab (*Jāmi' al-'Ulūm wa-l-Ḥikam*), ce hadith n'a qu'**une seule chaîne authentique** : 'Umar, puis 'Alqama ibn Waqqāṣ, puis Muḥammad ibn Ibrāhīm at-Taymī, puis Yaḥyā ibn Sa'īd al-Anṣārī. Après Yaḥyā, des centaines de transmetteurs le reprennent. On a parlé de sept cents. Ibn Ḥajar, qui l'a traqué dans les livres et les recueils depuis le début de ses études, écrit dans *Fatḥ al-Bārī* qu'il n'est **pas parvenu à en réunir cent**.
+> 💡 **Un seul fil, puis une foule.** Selon 'Alī ibn al-Madīnī, rapporte Ibn Rajab (*Jāmi' al-'Ulūm wa-l-Ḥikam*, t. 1 p. 60), ce hadith n'a qu'**une seule chaîne authentique** : 'Umar, puis 'Alqama ibn Waqqāṣ, puis Muḥammad ibn Ibrāhīm at-Taymī, puis Yaḥyā ibn Sa'īd al-Anṣārī. Après Yaḥyā, des centaines de transmetteurs le reprennent. On a parlé de sept cents. Ibn Ḥajar, qui l'a traqué dans les livres et les recueils depuis le début de ses études, écrit dans *Fatḥ al-Bārī* (t. 1 p. 11) qu'il n'est **pas parvenu à en réunir cent**.
 
 ---
 
@@ -45,10 +45,10 @@ Dans la version qui ouvre le Ṣaḥīḥ d'al-Bukhārī (n° 1), 'Umar précise
 | Savant | Ce qu'il en dit | Où le lire |
 |--------|-----------------|------------|
 | **Imam Al-Bukhari** رحمه الله | Il l'a placé **en tête** de son Ṣaḥīḥ, à la place d'un discours d'ouverture. | Ṣaḥīḥ al-Bukhārī, n° 1 |
-| **'Abd ar-Raḥmān ibn Mahdī** رحمه الله | *« Si j'avais composé un livre classé par chapitres, j'aurais mis le hadith de 'Umar sur les actes et l'intention dans chaque chapitre. »* | Ibn Rajab, *Jāmi' al-'Ulūm wa-l-Ḥikam* |
-| **Imam Ahmad** رحمه الله | *« Les fondements de l'Islam reposent sur trois hadiths : celui de 'Umar, "Les actes ne valent que par les intentions", celui de 'Ā'isha, "Quiconque introduit dans notre affaire ce qui n'en fait pas partie, cela est rejeté", et celui d'an-Nu'mān ibn Bashīr, "Le licite est clair et l'illicite est clair". »* | Ibn Rajab, *Jāmi' al-'Ulūm wa-l-Ḥikam* |
-| **Imam An-Nawawi** رحمه الله | *« Les musulmans sont unanimes sur la grandeur de ce hadith, l'abondance de ses bénéfices et son authenticité. »* | *Sharḥ Ṣaḥīḥ Muslim*, hadith 1907 |
-| **Ibn Rajab Al-Hanbali** رحمه الله | Le hadith de 'Ā'isha est **la balance des actes dans leur apparence**, comme le hadith « Les actes ne valent que par les intentions » est **leur balance dans leur intérieur**. | *Jāmi' al-'Ulūm wa-l-Ḥikam* |
+| **'Abd ar-Raḥmān ibn Mahdī** رحمه الله | *« Si j'avais composé un livre classé par chapitres, j'aurais mis le hadith de 'Umar sur les actes et l'intention dans chaque chapitre. »* | Ibn Rajab, *Jāmi' al-'Ulūm wa-l-Ḥikam*, t. 1 p. 61 |
+| **Imam Ahmad** رحمه الله | *« Les fondements de l'Islam reposent sur trois hadiths : celui de 'Umar, "Les actes ne valent que par les intentions", celui de 'Ā'isha, "Quiconque introduit dans notre affaire ce qui n'en fait pas partie, cela est rejeté", et celui d'an-Nu'mān ibn Bashīr, "Le licite est clair et l'illicite est clair". »* | Ibn Rajab, *Jāmi' al-'Ulūm wa-l-Ḥikam*, t. 1 p. 61 |
+| **Imam An-Nawawi** رحمه الله | *« Les musulmans sont unanimes sur la grandeur de ce hadith, l'abondance de ses bénéfices et son authenticité. »* | *Sharḥ Ṣaḥīḥ Muslim*, hadith 1907, t. 13 p. 53 |
+| **Ibn Rajab Al-Hanbali** رحمه الله | Le hadith de 'Ā'isha est **la balance des actes dans leur apparence**, comme le hadith « Les actes ne valent que par les intentions » est **leur balance dans leur intérieur**. | *Jāmi' al-'Ulūm wa-l-Ḥikam*, t. 1 p. 176 |
 
 ### 📌 Pourquoi ce Hadith est-il si Important ?
 
@@ -111,7 +111,7 @@ L'emploi de **إنَّما** (particule de restriction) indique que :
 
 #### Les deux rôles de l'intention (النية)
 
-Ibn Rajab explique dans *Jāmi' al-'Ulūm wa-l-Ḥikam* que, chez les savants, le mot « intention » désigne deux choses :
+Ibn Rajab explique dans *Jāmi' al-'Ulūm wa-l-Ḥikam* (t. 1 p. 65) que, chez les savants, le mot « intention » désigne deux choses :
 
 | Rôle | Exemple |
 |------|---------|
@@ -120,7 +120,7 @@ Ibn Rajab explique dans *Jāmi' al-'Ulūm wa-l-Ḥikam* que, chez les savants, l
 
 #### ⚠️ L'intention se prononce-t-elle ?
 
-Ibn Rajab le résume en une phrase : *« L'intention, c'est la visée du cœur, et il n'est obligatoire dans aucune adoration de prononcer ce qui est dans le cœur. »* (*Jāmi' al-'Ulūm wa-l-Ḥikam*)
+Ibn Rajab le résume en une phrase : *« L'intention, c'est la visée du cœur, et il n'est obligatoire dans aucune adoration de prononcer ce qui est dans le cœur. »* (*Jāmi' al-'Ulūm wa-l-Ḥikam*, t. 1 p. 92)
 
 ### 2️⃣ « وَإِنَّمَا لِكُلِّ امْرِئٍ مَا نَوَى »
 
@@ -147,7 +147,7 @@ Le Prophète ﷺ donne un exemple concret :
 
 'Abd Allāh ibn Mas'ūd raconte : *« Il y avait parmi nous un homme qui demanda en mariage une femme appelée Umm Qays. Elle refusa de l'épouser tant qu'il n'aurait pas émigré. Il émigra et l'épousa. Nous l'appelions le muhājir d'Umm Qays. »*
 
-> Ibn Ḥajar, dans *Fatḥ al-Bārī*, cite ce récit d'aṭ-Ṭabarānī et juge sa chaîne **authentique selon les conditions d'al-Bukhārī et de Muslim**. Mais il précise que rien n'y indique que le hadith des intentions a été prononcé à son sujet. Le mariage n'avait rien d'interdit : l'homme a simplement reçu ce qu'il visait, et rien de plus.
+> Ibn Ḥajar, dans *Fatḥ al-Bārī* (t. 1 p. 10), cite ce récit d'aṭ-Ṭabarānī et juge sa chaîne **authentique selon les conditions d'al-Bukhārī et de Muslim**. Mais il précise que rien n'y indique que le hadith des intentions a été prononcé à son sujet. Le mariage n'avait rien d'interdit : l'homme a simplement reçu ce qu'il visait, et rien de plus.
 
 ---
 
@@ -254,7 +254,7 @@ Le Prophète ﷺ rapporte qu'Allah a dit :
 
 ### « Que faire si plusieurs intentions se mélangent ? »
 
-Ibn Rajab répond dans *Jāmi' al-'Ulūm wa-l-Ḥikam* :
+Ibn Rajab répond dans *Jāmi' al-'Ulūm wa-l-Ḥikam* (t. 1 p. 79-81) :
 
 | Cas | Jugement |
 |-----|----------|
@@ -265,7 +265,7 @@ Il s'appuie sur ce hadith : *« Il n'est pas de troupe qui combat dans le sentie
 
 ### « Faut-il prononcer l'intention ? »
 
-**Non**, ce n'est obligatoire dans aucune adoration : l'intention est la visée du cœur (Ibn Rajab, *Jāmi' al-'Ulūm wa-l-Ḥikam*).
+**Non**, ce n'est obligatoire dans aucune adoration : l'intention est la visée du cœur (Ibn Rajab, *Jāmi' al-'Ulūm wa-l-Ḥikam*, t. 1 p. 92).
 
 ---
 
@@ -303,9 +303,11 @@ Il s'appuie sur ce hadith : *« Il n'est pas de troupe qui combat dans le sentie
 |---------|--------|
 | **Sahih Al-Bukhari** — Hadith n°1 | Imam Al-Bukhari |
 | **Sahih Muslim** — Hadith n°1907 | Imam Muslim |
-| **Jami Al-Ulum wal-Hikam** | Ibn Rajab Al-Hanbali |
-| **Fath Al-Bari** | Ibn Hajar Al-Asqalani |
-| **Sharh Sahih Muslim** | An-Nawawi |
+| **Jami Al-Ulum wal-Hikam** (éd. ar-Risāla) — t. 1 p. 60-92 et 176 | Ibn Rajab Al-Hanbali |
+| **Fath Al-Bari** (éd. as-Salafiyya) — t. 1 p. 10-11 | Ibn Hajar Al-Asqalani |
+| **Sharh Sahih Muslim** (éd. Dār Iḥyā' at-Turāth al-'Arabī) — t. 13 p. 53 | An-Nawawi |
+
+> 💡 **D'où viennent ces paroles ?** Les paroles de savants de cette leçon ont été lues dans les ouvrages ci-dessus, aux tomes et pages indiqués. Pour aller plus loin, étudie ces sources auprès d'un maître : rapproche-toi des savants et des enseignants de confiance de ta ville, et pose-leur tes questions. ﴿ Demandez donc aux gens du rappel si vous ne savez pas ﴾ [An-Nahl : 43]
 
 ---
 

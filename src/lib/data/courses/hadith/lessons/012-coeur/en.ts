@@ -35,7 +35,7 @@ On the authority of **Abū Hurayra** رضي الله عنه, the Messenger of Al
 
 ## 🎓 Status of this Hadith
 
-### 📌 What an-Nawawī says (*Sharḥ Ṣaḥīḥ Muslim*)
+### 📌 What an-Nawawī says (*Sharḥ Ṣaḥīḥ Muslim*, vol. 16 p. 121)
 
 | Point | Explanation |
 |-------|-------------|
@@ -78,7 +78,7 @@ On the authority of **Abū Hurayra** رضي الله عنه, the Messenger of Al
 
 ### 🔎 Subtlety: "looking"
 
-The verb **يَنْظُر** does not mean mere sight here, explains an-Nawawī: Allah sees everything. It is the look that **recompenses and judges**.
+The verb **يَنْظُر** does not mean mere sight here, explains an-Nawawī (*Sharḥ Ṣaḥīḥ Muslim*, vol. 16 p. 121): Allah sees everything. It is the look that **recompenses and judges**.
 
 > Nor does the hadith say that deeds do not count: it names **hearts and deeds** together.
 
@@ -239,7 +239,9 @@ Abū Hurayra himself explains why he reports so many hadiths: *"You say that Ab�
 |------|--------|
 | **Ṣaḥīḥ Muslim** — no. 2564 | Imam Muslim |
 | **Ṣaḥīḥ al-Bukhārī** — no. 52, 6447 | Imam al-Bukhārī |
-| **Sharḥ Ṣaḥīḥ Muslim** | Imam an-Nawawī |
+| **Sharḥ Ṣaḥīḥ Muslim** (Dār Iḥyā' at-Turāth al-'Arabī ed.) — vol. 16 p. 121 | Imam an-Nawawī |
+
+> 💡 **Where do these words come from?** The scholars' words in this lesson were read in the books above, at the volumes and pages given. To go further, study these sources with a teacher: draw close to the scholars and trusted teachers of your town, and put your questions to them. ﴿ So ask the people of the message if you do not know ﴾ [An-Nahl : 43]
 
 ---
 

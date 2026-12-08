@@ -29,7 +29,7 @@ D'après **'Umar ibn al-Khattāb** رضي الله عنه, le Messager d'Allah �
 | **Sunan at-Tirmidhī** | 2344 | ✅ Ḥasan Ṣaḥīḥ |
 | **Sunan Ibn Mājah** | 4164 | ✅ Ṣaḥīḥ |
 
-> 💡 **Une seule chaîne.** Ibn Rajab explique que tous ceux qui l'ont rapporté le tiennent de 'Abd Allāh ibn Hubayra, qui l'a entendu d'**Abū Tamīm al-Jayshānī**, qui l'a entendu de 'Umar. Abū Tamīm était né du vivant du Prophète ﷺ et avait émigré à Médine sous le califat de 'Umar ; Muslim rapporte de lui et de son élève (*Jāmi' al-'Ulūm wa-l-Ḥikam*).
+> 💡 **Une seule chaîne.** Ibn Rajab (*Jāmi' al-'Ulūm wa-l-Ḥikam*, t. 2 p. 496) explique que tous ceux qui l'ont rapporté le tiennent de 'Abd Allāh ibn Hubayra, qui l'a entendu d'**Abū Tamīm al-Jayshānī**, qui l'a entendu de 'Umar. Abū Tamīm était né du vivant du Prophète ﷺ et avait émigré à Médine sous le califat de 'Umar ; Muslim rapporte de lui et de son élève (*Jāmi' al-'Ulūm wa-l-Ḥikam*).
 
 ---
 
@@ -39,9 +39,9 @@ D'après **'Umar ibn al-Khattāb** رضي الله عنه, le Messager d'Allah �
 
 | Savant | Ce qu'il en dit | Où le lire |
 |--------|-----------------|------------|
-| **Ibn Rajab al-Ḥanbalī** رحمه الله | *« Ce hadith est un fondement du tawakkul, et le tawakkul est l'une des plus grandes causes par lesquelles on attire la subsistance. »* | *Jāmi' al-'Ulūm wa-l-Ḥikam* |
-| **Ibn Rajab al-Ḥanbalī** رحمه الله | *« Réaliser le tawakkul n'est pas contraire à l'effort dans les causes : s'efforcer dans les causes avec ses membres est une obéissance à Allah, et s'en remettre à Lui avec son cœur est une foi en Lui. »* | *Jāmi' al-'Ulūm wa-l-Ḥikam* |
-| **Sahl at-Tustarī** رحمه الله | *« Celui qui critique l'effort s'en prend à la Sunna, et celui qui critique le tawakkul s'en prend à la foi. »* Ibn Rajab commente : le tawakkul était l'état du Prophète ﷺ, et le gain sa Sunna. | Cité par Ibn Rajab |
+| **Ibn Rajab al-Ḥanbalī** رحمه الله | *« Ce hadith est un fondement du tawakkul, et le tawakkul est l'une des plus grandes causes par lesquelles on attire la subsistance. »* | *Jāmi' al-'Ulūm wa-l-Ḥikam*, t. 2 p. 496 |
+| **Ibn Rajab al-Ḥanbalī** رحمه الله | *« Réaliser le tawakkul n'est pas contraire à l'effort dans les causes : s'efforcer dans les causes avec ses membres est une obéissance à Allah, et s'en remettre à Lui avec son cœur est une foi en Lui. »* | *Jāmi' al-'Ulūm wa-l-Ḥikam*, t. 2 p. 498 |
+| **Sahl at-Tustarī** رحمه الله | *« Celui qui critique l'effort s'en prend à la Sunna, et celui qui critique le tawakkul s'en prend à la foi. »* Ibn Rajab (*Jāmi' al-'Ulūm wa-l-Ḥikam*, t. 2 p. 498) commente : le tawakkul était l'état du Prophète ﷺ, et le gain sa Sunna. | Cité par Ibn Rajab |
 
 ### 📌 Pourquoi ce Hadith est-il Fondamental ?
 
@@ -79,9 +79,9 @@ D'après **'Umar ibn al-Khattāb** رضي الله عنه, le Messager d'Allah �
 
 ### 🔎 Qu'est-ce que le tawakkul ?
 
-Ibn Rajab le définit ainsi : *« La réalité du tawakkul, c'est que le cœur s'appuie sincèrement sur Allah pour obtenir ce qui est bon et repousser ce qui nuit, dans les affaires de ce monde et de l'au-delà, qu'on Lui confie toutes ses affaires, et qu'on soit convaincu que nul autre que Lui ne donne, ne refuse, ne nuit ni ne profite. »*
+Ibn Rajab (*Jāmi' al-'Ulūm wa-l-Ḥikam*, t. 2 p. 497) le définit ainsi : *« La réalité du tawakkul, c'est que le cœur s'appuie sincèrement sur Allah pour obtenir ce qui est bon et repousser ce qui nuit, dans les affaires de ce monde et de l'au-delà, qu'on Lui confie toutes ses affaires, et qu'on soit convaincu que nul autre que Lui ne donne, ne refuse, ne nuit ni ne profite. »*
 
-> Sa'īd ibn Jubayr disait : *« Le tawakkul rassemble toute la foi. »* (cité par Ibn Rajab)
+> Sa'īd ibn Jubayr disait : *« Le tawakkul rassemble toute la foi. »* (cité par Ibn Rajab, *Jāmi' al-'Ulūm wa-l-Ḥikam*, t. 2 p. 497)
 
 ---
 
@@ -95,7 +95,7 @@ Ibn Rajab le définit ainsi : *« La réalité du tawakkul, c'est que le cœur s
 | **Ils ne possèdent rien** | Ils partent « le ventre vide » |
 | **Ils reviennent pourvus** | « بِطَانًا » : c'est Allah qui les a nourris |
 
-### 🔷 Les Trois Sortes d'Actes selon Ibn Rajab
+### 🔷 Les Trois Sortes d'Actes selon Ibn Rajab (*Jāmi' al-'Ulūm wa-l-Ḥikam*, t. 2 p. 499-500)
 
 | # | Sorte | Ce qu'il faut faire |
 |---|-------|---------------------|
@@ -185,7 +185,7 @@ Ibn 'Abbās dit : *« "Allah nous suffit, et quel excellent Garant !" : Ibrāhī
 | « Je fais tawakkul, pas besoin de travailler » | Les oiseaux eux-mêmes partent le matin |
 | « Prendre des précautions, c'est fuir le destin » | « Nous fuyons le décret d'Allah vers le décret d'Allah » ('Umar) |
 | Dépendre uniquement des causes | Le cœur s'appuie sur Allah, pas sur la cause |
-| Négliger les causes de la vie jusqu'à se nuire | Ibn Rajab : c'est une faute |
+| Négliger les causes de la vie jusqu'à se nuire | Ibn Rajab (*Jāmi' al-'Ulūm wa-l-Ḥikam*, t. 2 p. 499-500) : c'est une faute |
 
 ---
 
@@ -195,8 +195,8 @@ Ibn 'Abbās dit : *« "Allah nous suffit, et quel excellent Garant !" : Ibrāhī
 
 | Principe | Application |
 |----------|-------------|
-| **L'effort est des membres** | C'est une obéissance à Allah (Ibn Rajab) |
-| **La confiance est du cœur** | C'est une foi en Allah (Ibn Rajab) |
+| **L'effort est des membres** | C'est une obéissance à Allah (Ibn Rajab, *Jāmi' al-'Ulūm wa-l-Ḥikam*, t. 2 p. 498) |
+| **La confiance est du cœur** | C'est une foi en Allah (Ibn Rajab, *Jāmi' al-'Ulūm wa-l-Ḥikam*, t. 2 p. 498) |
 | **Les deux ensemble** | Le tawakkul était l'état du Prophète ﷺ, et le gain sa Sunna |
 
 ### « L'inquiétude est-elle contraire au tawakkul ? »
@@ -235,7 +235,7 @@ Le cœur qui s'en remet à Allah sait que *« nul autre que Lui ne donne ni ne r
 | 1️⃣ | Le vrai tawakkul combine l'effort des membres ET l'appui du cœur sur Allah |
 | 2️⃣ | Les oiseaux partent le matin : la passivité n'est PAS du tawakkul |
 | 3️⃣ | Prendre des précautions ne contredit pas le destin ('Umar à Sargh) |
-| 4️⃣ | Le tawakkul est l'une des plus grandes causes de la subsistance (Ibn Rajab) |
+| 4️⃣ | Le tawakkul est l'une des plus grandes causes de la subsistance (Ibn Rajab, *Jāmi' al-'Ulūm wa-l-Ḥikam*, t. 2 p. 496) |
 | 5️⃣ | Le résultat appartient à Allah seul |
 
 ---
@@ -246,7 +246,9 @@ Le cœur qui s'en remet à Allah sait que *« nul autre que Lui ne donne ni ne r
 |---------|--------|
 | **Sunan at-Tirmidhī** — n° 2344 | Imam at-Tirmidhī |
 | **Ṣaḥīḥ al-Bukhārī** — n° 5729, 5705, 4563 | Imam al-Bukhārī |
-| **Jāmi' al-'Ulūm wal-Ḥikam** | Ibn Rajab al-Ḥanbalī |
+| **Jāmi' al-'Ulūm wal-Ḥikam** (éd. ar-Risāla) — t. 2 p. 496-500 | Ibn Rajab al-Ḥanbalī |
+
+> 💡 **D'où viennent ces paroles ?** Les paroles de savants de cette leçon ont été lues dans les ouvrages ci-dessus, aux tomes et pages indiqués. Pour aller plus loin, étudie ces sources auprès d'un maître : rapproche-toi des savants et des enseignants de confiance de ta ville, et pose-leur tes questions. ﴿ Demandez donc aux gens du rappel si vous ne savez pas ﴾ [An-Nahl : 43]
 
 ---
 

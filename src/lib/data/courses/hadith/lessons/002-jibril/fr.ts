@@ -128,10 +128,10 @@ Il dit : **"C'était Jibrîl, venu vous enseigner votre religion."** »
 
 | Savant | Ce qu'il en dit | Où le lire |
 |--------|-----------------|------------|
-| **Al-Qurṭubī** رحمه الله | *« Ce hadith mérite d'être appelé la mère de la Sunna (أم السنة), car il contient l'ensemble de la science de la Sunna. »* | Cité par Ibn Ḥajar, *Fatḥ al-Bārī* |
-| **Aṭ-Ṭībī** رحمه الله | C'est pour cela qu'al-Baghawī a ouvert ses deux livres par ce hadith, **comme le Coran s'ouvre par al-Fātiḥa**. | Cité par Ibn Ḥajar, *Fatḥ al-Bārī* |
-| **Al-Qāḍī 'Iyāḍ** رحمه الله | *« Ce hadith contient l'explication de toutes les obligations d'adoration, extérieures et intérieures… au point que toutes les sciences de la Charia y reviennent et en découlent. »* | Cité par an-Nawawī, *Sharḥ Ṣaḥīḥ Muslim* |
-| **Imam An-Nawawi** رحمه الله | *« Ce hadith réunit toutes sortes de sciences, de connaissances et de bonnes manières ; il est même le fondement de l'Islam. »* | *Sharḥ Ṣaḥīḥ Muslim* |
+| **Al-Qurṭubī** رحمه الله | *« Ce hadith mérite d'être appelé la mère de la Sunna (أم السنة), car il contient l'ensemble de la science de la Sunna. »* | Cité par Ibn Ḥajar, *Fatḥ al-Bārī*, t. 1 p. 125 |
+| **Aṭ-Ṭībī** رحمه الله | C'est pour cela qu'al-Baghawī a ouvert ses deux livres par ce hadith, **comme le Coran s'ouvre par al-Fātiḥa**. | Cité par Ibn Ḥajar, *Fatḥ al-Bārī*, t. 1 p. 125 |
+| **Al-Qāḍī 'Iyāḍ** رحمه الله | *« Ce hadith contient l'explication de toutes les obligations d'adoration, extérieures et intérieures… au point que toutes les sciences de la Charia y reviennent et en découlent. »* | Cité par an-Nawawī, *Sharḥ Ṣaḥīḥ Muslim*, t. 1 p. 158 |
+| **Imam An-Nawawi** رحمه الله | *« Ce hadith réunit toutes sortes de sciences, de connaissances et de bonnes manières ; il est même le fondement de l'Islam. »* | *Sharḥ Ṣaḥīḥ Muslim*, t. 1 p. 160 |
 
 ### 📌 Pourquoi ce Hadith est-il Fondamental ?
 
@@ -218,14 +218,14 @@ Il dit : **"C'était Jibrîl, venu vous enseigner votre religion."** »
 
 #### Les Deux Degrés de l'Ihsan
 
-Ibn Rajab les décrit dans *Jāmi' al-'Ulūm wa-l-Ḥikam* :
+Ibn Rajab les décrit dans *Jāmi' al-'Ulūm wa-l-Ḥikam* (t. 1 p. 129) :
 
 | Degré | Description | Rang |
 |-------|-------------|------|
 | **مقام الإخلاص** | Agir en ayant présent à l'esprit qu'Allah te voit et te connaît | 🥈 Le premier pas |
 | **مقام المشاهدة** | Agir comme si tu Le voyais, au point que l'invisible devient pour le cœur comme le visible | 🥇 Le plus élevé |
 
-> An-Nawawī résume le but de cette phrase : *« inciter à la sincérité dans l'adoration et à la vigilance du serviteur envers son Seigneur »* (*Sharḥ Ṣaḥīḥ Muslim*).
+> An-Nawawī résume le but de cette phrase : *« inciter à la sincérité dans l'adoration et à la vigilance du serviteur envers son Seigneur »* (*Sharḥ Ṣaḥīḥ Muslim*, t. 1 p. 158).
 
 ---
 
@@ -257,7 +257,7 @@ Ibn Rajab les décrit dans *Jāmi' al-'Ulūm wa-l-Ḥikam* :
 
 ### 📌 Signe 1 : « Que la servante enfante sa maîtresse »
 
-#### Interprétations rapportées par an-Nawawī (*Sharḥ Ṣaḥīḥ Muslim*)
+#### Interprétations rapportées par an-Nawawī (*Sharḥ Ṣaḥīḥ Muslim*, t. 1 p. 158-159)
 
 | Interprétation | Explication |
 |----------------|-------------|
@@ -265,11 +265,11 @@ Ibn Rajab les décrit dans *Jāmi' al-'Ulūm wa-l-Ḥikam* :
 | **L'avis d'Ibrāhīm al-Ḥarbī** | Des servantes donnent naissance à des rois, et la mère devient l'une des sujettes de son fils |
 | **Un troisième avis** | Les situations se dégradent au point qu'une mère est vendue de main en main jusqu'à être achetée par son propre fils, sans qu'il le sache |
 
-> An-Nawawī ajoute une remarque importante : un signe de l'Heure n'est **pas forcément un péché**. Le hadith annonce, il ne juge pas.
+> An-Nawawī (*Sharḥ Ṣaḥīḥ Muslim*, t. 1 p. 159) ajoute une remarque importante : un signe de l'Heure n'est **pas forcément un péché**. Le hadith annonce, il ne juge pas.
 
 ### 📌 Signe 2 : « Les gardiens de moutons rivaliseront dans la construction »
 
-An-Nawawī explique : *« Les gens du désert et ceux qui leur ressemblent, les gens du besoin et de la pauvreté, verront le monde s'ouvrir à eux au point de rivaliser dans la construction. »*
+An-Nawawī (*Sharḥ Ṣaḥīḥ Muslim*, t. 1 p. 159) explique : *« Les gens du désert et ceux qui leur ressemblent, les gens du besoin et de la pauvreté, verront le monde s'ouvrir à eux au point de rivaliser dans la construction. »*
 
 | Mot du hadith | Sens |
 |---------------|------|
@@ -340,7 +340,7 @@ Pose-toi cette question dans chaque situation :
 
 ### « Pourquoi Jibril a-t-il posé des questions dont il connaissait les réponses ? »
 
-**Pour enseigner** : le Prophète ﷺ le dit lui-même, *« il est venu vous enseigner votre religion »*. Ibn al-Munīr en tire une leçon, citée par Ibn Ḥajar dans *Fatḥ al-Bārī* : Jibrīl n'a fait que poser des questions, et pourtant il est appelé « celui qui enseigne ». **Bien questionner, c'est déjà enseigner.** An-Nawawī ajoute que celui qui assiste à un cours doit poser la question dont l'assemblée a besoin, même si personne n'ose la poser.
+**Pour enseigner** : le Prophète ﷺ le dit lui-même, *« il est venu vous enseigner votre religion »*. Ibn al-Munīr en tire une leçon, citée par Ibn Ḥajar dans *Fatḥ al-Bārī* (t. 1 p. 125) : Jibrīl n'a fait que poser des questions, et pourtant il est appelé « celui qui enseigne ». **Bien questionner, c'est déjà enseigner.** An-Nawawī (*Sharḥ Ṣaḥīḥ Muslim*, t. 1 p. 160) ajoute que celui qui assiste à un cours doit poser la question dont l'assemblée a besoin, même si personne n'ose la poser.
 
 ### « Peut-on être Muslim sans être Mu'min ? »
 
@@ -350,7 +350,7 @@ Pose-toi cette question dans chaque situation :
 >
 > *« Les Bédouins ont dit : "Nous avons la foi." Dis : "Vous n'avez pas encore la foi. Dites plutôt : Nous nous sommes simplement soumis, car la foi n'a pas encore pénétré dans vos cœurs." »* [Al-Hujurat : 14]
 
-Ibn Rajab explique (*Jāmi' al-'Ulūm wa-l-Ḥikam*) que **tout musulman n'est pas un croyant de foi complète** : sa foi peut être encore faible, alors qu'il accomplit les actes de l'Islam. Ces Bédouins, précise-t-il, **n'étaient pas des hypocrites** selon la plus juste des deux interprétations, celle d'Ibn 'Abbās : leur foi n'avait simplement pas encore atteint sa plénitude.
+Ibn Rajab explique (*Jāmi' al-'Ulūm wa-l-Ḥikam*, t. 1 p. 109) que **tout musulman n'est pas un croyant de foi complète** : sa foi peut être encore faible, alors qu'il accomplit les actes de l'Islam. Ces Bédouins, précise-t-il, **n'étaient pas des hypocrites** selon la plus juste des deux interprétations, celle d'Ibn 'Abbās : leur foi n'avait simplement pas encore atteint sa plénitude.
 
 Le Prophète ﷺ l'a appris à Sa'd ibn Abī Waqqāṣ. Sa'd insistait pour un homme qu'il voyait écarté d'un don : *« Par Allah, je le vois croyant (مؤمن) ! »* Le Prophète ﷺ répondit : *« Ou musulman. »* Sa'd répéta trois fois, et trois fois la même réponse vint. — al-Bukhārī (27), Muslim (150)
 
@@ -358,7 +358,7 @@ Le Prophète ﷺ l'a appris à Sa'd ibn Abī Waqqāṣ. Sa'd insistait pour un h
 
 ### « Comment progresser vers l'Ihsan ? »
 
-Ibn Rajab montre que le premier degré prépare le second : celui qui prend l'habitude de se rappeler qu'**Allah le voit** passe plus facilement à l'adoration **comme s'il Le voyait**.
+Ibn Rajab (*Jāmi' al-'Ulūm wa-l-Ḥikam*, t. 1 p. 129) montre que le premier degré prépare le second : celui qui prend l'habitude de se rappeler qu'**Allah le voit** passe plus facilement à l'adoration **comme s'il Le voyait**.
 
 ---
 
@@ -399,9 +399,11 @@ Le Prophète ﷺ prit la main de Mu'ādh et lui dit : *« Ô Mu'ādh, par Allah,
 | Ouvrage | Auteur |
 |---------|--------|
 | **Sahih Muslim** — Hadith n°8 | Imam Muslim |
-| **Sharh Sahih Muslim** | Imam An-Nawawi |
-| **Fath Al-Bari** | Ibn Hajar Al-Asqalani |
-| **Jami' Al-'Ulum wal-Hikam** | Ibn Rajab Al-Hanbali |
+| **Sharh Sahih Muslim** (éd. Dār Iḥyā' at-Turāth al-'Arabī) — t. 1 p. 158-160 | Imam An-Nawawi |
+| **Fath Al-Bari** (éd. as-Salafiyya) — t. 1 p. 125 | Ibn Hajar Al-Asqalani |
+| **Jami' Al-'Ulum wal-Hikam** (éd. ar-Risāla) — t. 1 p. 109 et 129 | Ibn Rajab Al-Hanbali |
+
+> 💡 **D'où viennent ces paroles ?** Les paroles de savants de cette leçon ont été lues dans les ouvrages ci-dessus, aux tomes et pages indiqués. Pour aller plus loin, étudie ces sources auprès d'un maître : rapproche-toi des savants et des enseignants de confiance de ta ville, et pose-leur tes questions. ﴿ Demandez donc aux gens du rappel si vous ne savez pas ﴾ [An-Nahl : 43]
 
 ---
 

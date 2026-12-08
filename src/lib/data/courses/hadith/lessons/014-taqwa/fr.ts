@@ -28,7 +28,7 @@ D'après **an-Nawwās ibn Sam'ān al-Anṣārī** رضي الله عنه : J'ai 
 |--------|--------|--------|
 | **Ṣaḥīḥ Muslim** | 2553 | ✅ Authentique |
 
-> 💡 **Pourquoi pas « Crains Allah où que tu sois » ?** Ce hadith célèbre (at-Tirmidhī 1987) a une chaîne **discutée**. Ibn Rajab explique dans *Jāmi' al-'Ulūm wa-l-Ḥikam* qu'ad-Dāraquṭnī préférait la version sans Compagnon, et que son rapporteur, Maymūn ibn Abī Shabīb, n'a entendu aucun Compagnon. Ses trois idées (la taqwa, la bonne action qui efface la mauvaise, le bon caractère) se trouvent dans des textes authentiques : ce sont eux que cette leçon étudie.
+> 💡 **Pourquoi pas « Crains Allah où que tu sois » ?** Ce hadith célèbre (at-Tirmidhī 1987) a une chaîne **discutée**. Ibn Rajab explique dans *Jāmi' al-'Ulūm wa-l-Ḥikam* (t. 1 p. 395-396) qu'ad-Dāraquṭnī préférait la version sans Compagnon, et que son rapporteur, Maymūn ibn Abī Shabīb, n'a entendu aucun Compagnon. Ses trois idées (la taqwa, la bonne action qui efface la mauvaise, le bon caractère) se trouvent dans des textes authentiques : ce sont eux que cette leçon étudie.
 
 ---
 
@@ -38,8 +38,8 @@ D'après **an-Nawwās ibn Sam'ān al-Anṣārī** رضي الله عنه : J'ai 
 
 | Savant | Ce qu'il en dit | Où le lire |
 |--------|-----------------|------------|
-| **Imam An-Nawawī** رحمه الله | Les savants disent que **al-birr** désigne le lien avec les proches, la douceur, la bienfaisance, la bonne compagnie et l'obéissance : *« ce sont là les fondements du bon caractère. »* | *Sharḥ Ṣaḥīḥ Muslim* |
-| **Imam An-Nawawī** رحمه الله | *« "Ce qui te travaille dans la poitrine" : ce qui s'y agite et y hésite, dont la poitrine ne se réjouit pas, et qui laisse dans le cœur un doute et la crainte que ce soit un péché. »* | *Sharḥ Ṣaḥīḥ Muslim* |
+| **Imam An-Nawawī** رحمه الله | Les savants disent que **al-birr** désigne le lien avec les proches, la douceur, la bienfaisance, la bonne compagnie et l'obéissance : *« ce sont là les fondements du bon caractère. »* | *Sharḥ Ṣaḥīḥ Muslim*, t. 16 p. 111 |
+| **Imam An-Nawawī** رحمه الله | *« "Ce qui te travaille dans la poitrine" : ce qui s'y agite et y hésite, dont la poitrine ne se réjouit pas, et qui laisse dans le cœur un doute et la crainte que ce soit un péché. »* | *Sharḥ Ṣaḥīḥ Muslim*, t. 16 p. 111 |
 
 ### 📌 Taqwa et bon caractère : la porte du Paradis
 
@@ -78,20 +78,20 @@ Le mot **تقوى** vient de la racine **و-ق-ي** (protéger, se prémunir) : 
 
 | Signe | Explication |
 |-------|-------------|
-| **Il travaille la poitrine** | Le cœur hésite et craint que ce soit un péché (an-Nawawī) |
+| **Il travaille la poitrine** | Le cœur hésite et craint que ce soit un péché (an-Nawawī, *Sharḥ Ṣaḥīḥ Muslim*, t. 16 p. 111) |
 | **On voudrait le cacher** | « … et que tu détesterais que les gens découvrent » |
 
 > Le hadith donne une boussole intérieure. Mais elle ne remplace pas la science : elle aide celui qui hésite sur une chose qu'il ne sait pas trancher.
 
-### 🔷 Définitions de la Taqwa rapportées par Ibn Rajab
+### 🔷 Définitions de la Taqwa rapportées par Ibn Rajab (*Jāmi' al-'Ulūm wa-l-Ḥikam*, t. 1 p. 400-401)
 
 | Qui | Définition |
 |-----|------------|
 | **Ṭalq ibn Ḥabīb** | *« La taqwa, c'est d'obéir à Allah sur une lumière venant d'Allah, en espérant Sa récompense, et de délaisser la désobéissance à Allah sur une lumière venant d'Allah, en craignant Son châtiment. »* |
 | **'Umar ibn 'Abd al-'Azīz** | *« La taqwa, ce n'est pas jeûner le jour et prier la nuit en mélangeant le reste ; c'est délaisser ce qu'Allah a interdit et accomplir ce qu'Il a imposé. Ce qu'on reçoit de bien ensuite est un bien qui s'ajoute au bien. »* |
-| **Ibn Mas'ūd**, sur « Craignez Allah comme Il doit être craint » [Al 'Imran : 102] | *« Qu'Il soit obéi et non désobéi, mentionné et non oublié, remercié et non renié. »* (Ibn Rajab précise que cette parole est d'Ibn Mas'ūd et non du Prophète ﷺ) |
+| **Ibn Mas'ūd**, sur « Craignez Allah comme Il doit être craint » [Al 'Imran : 102] | *« Qu'Il soit obéi et non désobéi, mentionné et non oublié, remercié et non renié. »* (Ibn Rajab (*Jāmi' al-'Ulūm wa-l-Ḥikam*, t. 1 p. 401) précise que cette parole est d'Ibn Mas'ūd et non du Prophète ﷺ) |
 
-### 🔷 Les Degrés de la Taqwa selon Ibn Rajab
+### 🔷 Les Degrés de la Taqwa selon Ibn Rajab (*Jāmi' al-'Ulūm wa-l-Ḥikam*, t. 1 p. 399)
 
 | Degré | Contenu |
 |-------|---------|
@@ -238,8 +238,10 @@ Les prières, le vendredi et Ramadan effacent ce qui est entre eux **« tant qu'
 |---------|--------|
 | **Ṣaḥīḥ Muslim** — n° 2553 | Imam Muslim |
 | **Jāmi' at-Tirmidhī** — n° 2004 | Imam at-Tirmidhī |
-| **Jāmi' al-'Ulūm wal-Ḥikam** | Ibn Rajab al-Ḥanbalī |
-| **Sharḥ Ṣaḥīḥ Muslim** | Imam An-Nawawī |
+| **Jāmi' al-'Ulūm wal-Ḥikam** (éd. ar-Risāla) — t. 1 p. 395-401 | Ibn Rajab al-Ḥanbalī |
+| **Sharḥ Ṣaḥīḥ Muslim** (éd. Dār Iḥyā' at-Turāth al-'Arabī) — t. 16 p. 111 | Imam An-Nawawī |
+
+> 💡 **D'où viennent ces paroles ?** Les paroles de savants de cette leçon ont été lues dans les ouvrages ci-dessus, aux tomes et pages indiqués. Pour aller plus loin, étudie ces sources auprès d'un maître : rapproche-toi des savants et des enseignants de confiance de ta ville, et pose-leur tes questions. ﴿ Demandez donc aux gens du rappel si vous ne savez pas ﴾ [An-Nahl : 43]
 
 ---
 

@@ -65,7 +65,7 @@ export const content = `# 📜 لا تغضب — Ne te Mets pas en Colère
 
 ### 📌 Paroles des Savants
 
-Ibn Rajab rapporte dans *Jāmi' al-'Ulūm wa-l-Ḥikam* :
+Ibn Rajab rapporte dans *Jāmi' al-'Ulūm wa-l-Ḥikam* (t. 1 p. 363) :
 
 | Qui | Ce qu'il a dit |
 |-----|----------------|
@@ -102,14 +102,14 @@ Ibn Rajab rapporte dans *Jāmi' al-'Ulūm wa-l-Ḥikam* :
 | **تَغْضَبْ** | فعل مضارع مجزوم | Verbe au présent apocopé par لا |
 | **أَوْصِنِي** | فعل أمر + ياء المتكلم | Impératif + pronom 1ère personne |
 
-### 🔎 Les deux sens de « لا تغضب » selon Ibn Rajab
+### 🔎 Les deux sens de « لا تغضب » selon Ibn Rajab (*Jāmi' al-'Ulūm wa-l-Ḥikam*, t. 1 p. 364)
 
 | Sens | Explication |
 |------|-------------|
 | **Prévenir** | Acquérir les qualités qui empêchent la colère de naître : générosité, douceur, pudeur, humilité, pardon. Quand elles deviennent une habitude, elles repoussent la colère lorsque ses causes surviennent |
 | **Ne pas obéir à la colère** | Quand elle survient, ne pas faire ce qu'elle ordonne. Car la colère, quand elle domine quelqu'un, devient comme un chef qui lui commande et lui interdit |
 
-> Ibn Rajab cite ce verset : **﴿ وَلَمَّا سَكَتَ عَن مُّوسَى الْغَضَبُ ﴾** — *« Et quand la colère de Moïse se fut calmée »* [Al-A'raf : 154]. Le Coran parle de la colère comme d'une voix qui commande, puis qui « se tait ».
+> Ibn Rajab (*Jāmi' al-'Ulūm wa-l-Ḥikam*, t. 1 p. 364) cite ce verset : **﴿ وَلَمَّا سَكَتَ عَن مُّوسَى الْغَضَبُ ﴾** — *« Et quand la colère de Moïse se fut calmée »* [Al-A'raf : 154]. Le Coran parle de la colère comme d'une voix qui commande, puis qui « se tait ».
 
 ---
 
@@ -242,7 +242,7 @@ Ibn Rajab rapporte dans *Jāmi' al-'Ulūm wa-l-Ḥikam* :
 | # | Remède | Source |
 |---|--------|--------|
 | 1️⃣ | **Dire أَعُوذُ بِاللهِ مِنَ الشَّيْطَانِ الرَّجِيمِ** | Al-Bukhari (6115), Muslim (2610) |
-| 2️⃣ | **Ne pas faire ce que la colère ordonne** | Le sens de « لا تغضب » selon Ibn Rajab |
+| 2️⃣ | **Ne pas faire ce que la colère ordonne** | Le sens de « لا تغضب » selon Ibn Rajab (*Jāmi' al-'Ulūm wa-l-Ḥikam*, t. 1 p. 364) |
 | 3️⃣ | **Pardonner** | Ash-Shura : 37 ; Al 'Imran : 134 |
 
 ### 🧠 Pour réfléchir à froid
@@ -263,7 +263,7 @@ Ibn Rajab rapporte dans *Jāmi' al-'Ulūm wa-l-Ḥikam* :
 | Erreur | Correction |
 |--------|------------|
 | « Ne jamais rien ressentir » | Le hadith vise ce que l'on fait de la colère ; la colère pour Allah est louable |
-| « Je suis colérique par nature » | Le premier sens du hadith, selon Ibn Rajab, est justement d'acquérir un caractère qui repousse la colère |
+| « Je suis colérique par nature » | Le premier sens du hadith, selon Ibn Rajab (*Jāmi' al-'Ulūm wa-l-Ḥikam*, t. 1 p. 364), est justement d'acquérir un caractère qui repousse la colère |
 
 ### 🔴 Erreurs Courantes
 
@@ -351,8 +351,10 @@ Non. Le Prophète ﷺ ne s'est jamais vengé pour lui-même, mais il punissait p
 | Ouvrage | Auteur |
 |---------|--------|
 | **Sahih Al-Bukhari** — n° 6114, 6115, 6116, 6126 | Imam Al-Bukhari |
-| **Jami' Al-'Ulum wal-Hikam** | Ibn Rajab Al-Hanbali |
+| **Jami' Al-'Ulum wal-Hikam** (éd. ar-Risāla) — t. 1 p. 363-364 | Ibn Rajab Al-Hanbali |
 | **Sunan At-Tirmidhi** — n° 2020 | Imam At-Tirmidhi |
+
+> 💡 **D'où viennent ces paroles ?** Les paroles de savants de cette leçon ont été lues dans les ouvrages ci-dessus, aux tomes et pages indiqués. Pour aller plus loin, étudie ces sources auprès d'un maître : rapproche-toi des savants et des enseignants de confiance de ta ville, et pose-leur tes questions. ﴿ Demandez donc aux gens du rappel si vous ne savez pas ﴾ [An-Nahl : 43]
 
 ---
 

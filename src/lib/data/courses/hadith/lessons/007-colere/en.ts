@@ -65,7 +65,7 @@ export const content = `# 📜 لا تغضب — Do Not Get Angry
 
 ### 📌 Statements of the Scholars
 
-Ibn Rajab reports in *Jāmi' al-'Ulūm wa-l-Ḥikam*:
+Ibn Rajab reports in *Jāmi' al-'Ulūm wa-l-Ḥikam* (vol. 1 p. 363):
 
 | Who | What he said |
 |-----|--------------|
@@ -102,14 +102,14 @@ Ibn Rajab reports in *Jāmi' al-'Ulūm wa-l-Ḥikam*:
 | **تَغْضَبْ** | فعل مضارع مجزوم | Present verb, jussive after لا |
 | **أَوْصِنِي** | فعل أمر + ياء المتكلم | Imperative + 1st person pronoun |
 
-### 🔎 The two meanings of "لا تغضب" according to Ibn Rajab
+### 🔎 The two meanings of "لا تغضب" according to Ibn Rajab (*Jāmi' al-'Ulūm wa-l-Ḥikam*, vol. 1 p. 364)
 
 | Meaning | Explanation |
 |---------|-------------|
 | **Prevention** | Acquiring the qualities that stop anger from arising: generosity, gentleness, modesty, humility, pardon. When they become a habit, they repel anger when its causes occur |
 | **Not obeying anger** | When it comes, not doing what it orders. For anger, when it masters someone, becomes like a chief who commands and forbids him |
 
-> Ibn Rajab quotes this verse: **﴿ وَلَمَّا سَكَتَ عَن مُّوسَى الْغَضَبُ ﴾** — *"And when the anger subsided in Moses"* [Al-A'raf : 154]. The Quran speaks of anger as a voice that commands, then "falls silent".
+> Ibn Rajab (*Jāmi' al-'Ulūm wa-l-Ḥikam*, vol. 1 p. 364) quotes this verse: **﴿ وَلَمَّا سَكَتَ عَن مُّوسَى الْغَضَبُ ﴾** — *"And when the anger subsided in Moses"* [Al-A'raf : 154]. The Quran speaks of anger as a voice that commands, then "falls silent".
 
 ---
 
@@ -242,7 +242,7 @@ Ibn Rajab reports in *Jāmi' al-'Ulūm wa-l-Ḥikam*:
 | # | Remedy | Source |
 |---|--------|--------|
 | 1️⃣ | **Saying أَعُوذُ بِاللهِ مِنَ الشَّيْطَانِ الرَّجِيمِ** | Al-Bukhari (6115), Muslim (2610) |
-| 2️⃣ | **Not doing what anger commands** | The meaning of "لا تغضب" according to Ibn Rajab |
+| 2️⃣ | **Not doing what anger commands** | The meaning of "لا تغضب" according to Ibn Rajab (*Jāmi' al-'Ulūm wa-l-Ḥikam*, vol. 1 p. 364) |
 | 3️⃣ | **Pardoning** | Ash-Shura 37; Al 'Imran 134 |
 
 ### 🧠 To reflect on calmly
@@ -263,7 +263,7 @@ Ibn Rajab reports in *Jāmi' al-'Ulūm wa-l-Ḥikam*:
 | Mistake | Correction |
 |---------|------------|
 | "Never feel anything" | The hadith targets what one does with anger; anger for Allah is praiseworthy |
-| "I am hot-tempered by nature" | The first meaning of the hadith, according to Ibn Rajab, is precisely to acquire a character that repels anger |
+| "I am hot-tempered by nature" | The first meaning of the hadith, according to Ibn Rajab (*Jāmi' al-'Ulūm wa-l-Ḥikam*, vol. 1 p. 364), is precisely to acquire a character that repels anger |
 
 ### 🔴 Common Mistakes
 
@@ -351,8 +351,10 @@ No. The Prophet ﷺ never took revenge for himself, but he punished for Allah wh
 | Work | Author |
 |------|--------|
 | **Sahih Al-Bukhari** — no. 6114, 6115, 6116, 6126 | Imam Al-Bukhari |
-| **Jami' Al-'Ulum wal-Hikam** | Ibn Rajab Al-Hanbali |
+| **Jami' Al-'Ulum wal-Hikam** (ar-Risāla ed.) — vol. 1 p. 363-364 | Ibn Rajab Al-Hanbali |
 | **Sunan At-Tirmidhi** — no. 2020 | Imam At-Tirmidhi |
+
+> 💡 **Where do these words come from?** The scholars' words in this lesson were read in the books above, at the volumes and pages given. To go further, study these sources with a teacher: draw close to the scholars and trusted teachers of your town, and put your questions to them. ﴿ So ask the people of the message if you do not know ﴾ [An-Nahl : 43]
 
 ---
 

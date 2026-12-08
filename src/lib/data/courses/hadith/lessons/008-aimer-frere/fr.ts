@@ -45,9 +45,9 @@ D'après **Anas ibn Mālik** — qu'Allah l'agrée — : Le Prophète ﷺ a dit 
 
 | Savant | Ce qu'il en dit | Où le lire |
 |--------|-----------------|------------|
-| **Ibn Rajab Al-Hanbali** رحمه الله | *« Parmi les qualités obligatoires de la foi, il y a qu'on aime pour son frère croyant ce qu'on aime pour soi, et qu'on déteste pour lui ce qu'on déteste pour soi ; si cela disparaît, sa foi diminue d'autant. »* | *Jāmi' al-'Ulūm wa-l-Ḥikam* |
-| **Ibn Rajab Al-Hanbali** رحمه الله | *« Tout cela ne vient que d'un cœur parfaitement pur de rancune, de tromperie et d'envie. »* | *Jāmi' al-'Ulūm wa-l-Ḥikam* |
-| **Ibn Hajar Al-'Asqalani** رحمه الله | *« Ce qui est nié, c'est la perfection de la foi. Nier le nom d'une chose pour en nier la perfection est très courant dans la langue, comme quand on dit : "Untel n'est pas un homme." »* | *Fatḥ al-Bārī* |
+| **Ibn Rajab Al-Hanbali** رحمه الله | *« Parmi les qualités obligatoires de la foi, il y a qu'on aime pour son frère croyant ce qu'on aime pour soi, et qu'on déteste pour lui ce qu'on déteste pour soi ; si cela disparaît, sa foi diminue d'autant. »* | *Jāmi' al-'Ulūm wa-l-Ḥikam*, t. 1 p. 303 |
+| **Ibn Rajab Al-Hanbali** رحمه الله | *« Tout cela ne vient que d'un cœur parfaitement pur de rancune, de tromperie et d'envie. »* | *Jāmi' al-'Ulūm wa-l-Ḥikam*, t. 1 p. 306 |
+| **Ibn Hajar Al-'Asqalani** رحمه الله | *« Ce qui est nié, c'est la perfection de la foi. Nier le nom d'une chose pour en nier la perfection est très courant dans la langue, comme quand on dit : "Untel n'est pas un homme." »* | *Fatḥ al-Bārī*, t. 1 p. 57 |
 
 ### 📌 Pourquoi ce Hadith est-il Fondamental ?
 
@@ -83,7 +83,7 @@ D'après **Anas ibn Mālik** — qu'Allah l'agrée — : Le Prophète ﷺ a dit 
 
 ### 🔎 Subtilité : une foi niée ?
 
-La négation de la foi (**لَا يُؤْمِنُ**) ne signifie pas la mécréance, mais **l'imperfection de la foi**, explique Ibn Ḥajar :
+La négation de la foi (**لَا يُؤْمِنُ**) ne signifie pas la mécréance, mais **l'imperfection de la foi**, explique Ibn Ḥajar (*Fatḥ al-Bārī*, t. 1 p. 57) :
 
 > - **نفي أصل الإيمان** : négation de la foi elle-même (ce n'est pas le cas ici)
 > - **نفي كمال الإيمان** : négation de la perfection de la foi (ce hadith)
@@ -104,7 +104,7 @@ C'est comme dire « il n'est pas un homme » pour signifier « il n'est pas un v
 
 ### 🔷 Qu'est-ce qu'« Aimer pour son Frère » ?
 
-Ibn Rajab l'explique avec deux hadiths qui se répondent : le croyant **souffre de ce qui fait souffrir** son frère (le hadith du corps), et il **se réjouit de ce qui réjouit** son frère (le hadith de cette leçon).
+Ibn Rajab (*Jāmi' al-'Ulūm wa-l-Ḥikam*, t. 1 p. 306) l'explique avec deux hadiths qui se répondent : le croyant **souffre de ce qui fait souffrir** son frère (le hadith du corps), et il **se réjouit de ce qui réjouit** son frère (le hadith de cette leçon).
 
 | Domaine | Ce que tu aimes pour toi | Ce que tu souhaites pour lui |
 |---------|-------------------------|------------------------------|
@@ -134,7 +134,7 @@ Il dit à Abū Dharr : *« Abū Dharr, je te vois faible, et j'aime pour toi ce 
 | # | Leçon | Explication |
 |---|-------|-------------|
 | 1️⃣ | **La foi est liée au comportement** | Pas seulement des croyances |
-| 2️⃣ | **L'égoïsme diminue la foi** | Selon Ibn Rajab, c'est une qualité obligatoire de la foi |
+| 2️⃣ | **L'égoïsme diminue la foi** | Selon Ibn Rajab (*Jāmi' al-'Ulūm wa-l-Ḥikam*, t. 1 p. 303), c'est une qualité obligatoire de la foi |
 | 3️⃣ | **Un cœur pur** | Ce hadith suppose un cœur libre de rancune et d'envie |
 | 4️⃣ | **Le bien seulement** | « … comme bien » : pas le péché que l'on aime |
 
@@ -240,7 +240,7 @@ Il dit à Abū Dharr : *« Abū Dharr, je te vois faible, et j'aime pour toi ce 
 
 | Maladie | Définition | Ce qui la soigne |
 |---------|------------|------------------|
-| **L'envie (حسد)** | Ne pas supporter qu'un autre ait un bien, ou te dépasse | Vouloir que les croyants partagent le bien qu'Allah t'a donné (Ibn Rajab) |
+| **L'envie (حسد)** | Ne pas supporter qu'un autre ait un bien, ou te dépasse | Vouloir que les croyants partagent le bien qu'Allah t'a donné (Ibn Rajab, *Jāmi' al-'Ulūm wa-l-Ḥikam*, t. 1 p. 306) |
 | **La rancune (غِلّ)** | Garder de l'hostilité dans le cœur | L'invocation de Al-Hashr : 10 |
 | **Se réjouir du malheur d'autrui** | Le contraire du « corps unique » | Partager la souffrance du frère (al-Bukhārī 6011) |
 
@@ -313,7 +313,7 @@ Pose-toi ces questions honnêtement :
 |---|-----------|
 | 1️⃣ | La foi complète inclut d'aimer pour son frère le bien qu'on aime pour soi |
 | 2️⃣ | La négation de la foi signifie l'imperfection, pas la mécréance |
-| 3️⃣ | Selon Ibn Rajab, c'est une qualité obligatoire de la foi |
+| 3️⃣ | Selon Ibn Rajab (*Jāmi' al-'Ulūm wa-l-Ḥikam*, t. 1 p. 303), c'est une qualité obligatoire de la foi |
 | 4️⃣ | Préférer l'autre à soi (īthār) est un degré supérieur |
 | 5️⃣ | L'envie et la rancune sont le contraire de ce hadith |
 
@@ -325,8 +325,10 @@ Pose-toi ces questions honnêtement :
 |---------|--------|
 | **Sahih Al-Bukhari** — n° 13 | Imam Al-Bukhari |
 | **Sahih Muslim** — n° 45 | Imam Muslim |
-| **Jami' Al-'Ulum wal-Hikam** | Ibn Rajab Al-Hanbali |
-| **Fath Al-Bari** | Ibn Hajar Al-'Asqalani |
+| **Jami' Al-'Ulum wal-Hikam** (éd. ar-Risāla) — t. 1 p. 303-306 | Ibn Rajab Al-Hanbali |
+| **Fath Al-Bari** (éd. as-Salafiyya) — t. 1 p. 57 | Ibn Hajar Al-'Asqalani |
+
+> 💡 **D'où viennent ces paroles ?** Les paroles de savants de cette leçon ont été lues dans les ouvrages ci-dessus, aux tomes et pages indiqués. Pour aller plus loin, étudie ces sources auprès d'un maître : rapproche-toi des savants et des enseignants de confiance de ta ville, et pose-leur tes questions. ﴿ Demandez donc aux gens du rappel si vous ne savez pas ﴾ [An-Nahl : 43]
 
 ---
 

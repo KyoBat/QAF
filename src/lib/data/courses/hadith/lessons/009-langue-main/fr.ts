@@ -37,7 +37,7 @@ D'après **'Abd Allāh ibn 'Amr** رضي الله عنهما, le Prophète ﷺ a
 
 ## 🎓 Statut de ce Hadith
 
-### 📌 Ce qu'en dit Ibn Ḥajar (*Fatḥ al-Bārī*)
+### 📌 Ce qu'en dit Ibn Ḥajar (*Fatḥ al-Bārī*, t. 1 p. 54)
 
 | Point | Explication d'Ibn Ḥajar |
 |-------|-------------------------|
@@ -83,7 +83,7 @@ D'après **'Abd Allāh ibn 'Amr** رضي الله عنهما, le Prophète ﷺ a
 
 ### 🔎 Un jeu sur la racine س-ل-م
 
-Ibn Ḥajar relève dans ce hadith une figure de style : le **jeu sur la dérivation** (تجنيس الاشتقاق). Le **muslim** (مُسْلِم) est celui dont les autres sont **sālimūn** (سالمون), à l'abri. Le mot même qui le désigne rappelle ce qu'on attend de lui.
+Ibn Ḥajar (*Fatḥ al-Bārī*, t. 1 p. 54) relève dans ce hadith une figure de style : le **jeu sur la dérivation** (تجنيس الاشتقاق). Le **muslim** (مُسْلِم) est celui dont les autres sont **sālimūn** (سالمون), à l'abri. Le mot même qui le désigne rappelle ce qu'on attend de lui.
 
 ---
 
@@ -116,12 +116,12 @@ Ibn Ḥajar relève dans ce hadith une figure de style : le **jeu sur la dériva
 |--------|---------|
 | **Frapper** | Violence physique |
 | **Voler** | Prendre ce qui ne t'appartient pas |
-| **Écrire** | Diffamation écrite : la main qui écrit rejoint la langue (Ibn Ḥajar) |
-| **S'emparer d'un droit** | La « main figurée » dont parle Ibn Ḥajar |
+| **Écrire** | Diffamation écrite : la main qui écrit rejoint la langue (Ibn Ḥajar, *Fatḥ al-Bārī*, t. 1 p. 54) |
+| **S'emparer d'un droit** | La « main figurée » dont parle Ibn Ḥajar (*Fatḥ al-Bārī*, t. 1 p. 54) |
 
 ### 🔷 L'Émigration Intérieure (Hijra)
 
-Le hadith ajoute : *« L'émigrant est celui qui abandonne ce qu'Allah a interdit. »* Ibn Ḥajar précise que la hijra est de deux sortes : **extérieure** (quitter un lieu) et **intérieure** (quitter ce qu'Allah a interdit).
+Le hadith ajoute : *« L'émigrant est celui qui abandonne ce qu'Allah a interdit. »* Ibn Ḥajar (*Fatḥ al-Bārī*, t. 1 p. 54) précise que la hijra est de deux sortes : **extérieure** (quitter un lieu) et **intérieure** (quitter ce qu'Allah a interdit).
 
 | Hijra extérieure | Hijra intérieure |
 |------------------|------------------|
@@ -189,7 +189,7 @@ Le hadith ajoute : *« L'émigrant est celui qui abandonne ce qu'Allah a interdi
 
 ### 📱 La Langue sur les Réseaux Sociaux
 
-> Ibn Ḥajar le disait au XVᵉ siècle : par l'écriture, la main rejoint la langue, et **son effet est immense**. Un message écrit reste et circule.
+> Ibn Ḥajar (*Fatḥ al-Bārī*, t. 1 p. 54) le disait au XVᵉ siècle : par l'écriture, la main rejoint la langue, et **son effet est immense**. Un message écrit reste et circule.
 
 | Comportement nuisible ❌ | Comportement islamique ✅ |
 |--------------------------|--------------------------|
@@ -232,7 +232,7 @@ Le hadith ajoute : *« L'émigrant est celui qui abandonne ce qu'Allah a interdi
 
 ### 🔴 Les Six Cas où Parler d'un Absent est Permis
 
-An-Nawawī les énumère dans *al-Adhkār*. Il précise qu'il faut un **but légitime qu'on ne peut atteindre autrement** :
+An-Nawawī les énumère dans *al-Adhkār* (p. 340). Il précise qu'il faut un **but légitime qu'on ne peut atteindre autrement** :
 
 | # | Cas | Exemple |
 |---|-----|---------|
@@ -243,7 +243,7 @@ An-Nawawī les énumère dans *al-Adhkār*. Il précise qu'il faut un **but lég
 | 5️⃣ | **Celui qui affiche publiquement son péché** | Seulement pour ce qu'il affiche |
 | 6️⃣ | **Identifier quelqu'un** | Par un surnom connu, si on ne peut le désigner autrement |
 
-> ⚠️ An-Nawawī avertit à propos de la mise en garde : *« C'est là qu'on se trompe souvent »* ; l'envie peut se déguiser en conseil.
+> ⚠️ An-Nawawī (*al-Adhkār*, p. 341) avertit à propos de la mise en garde : *« C'est là qu'on se trompe souvent »* ; l'envie peut se déguiser en conseil.
 
 ---
 
@@ -257,7 +257,7 @@ On a posé exactement cette question au Prophète ﷺ :
 |---------|----------------------|
 | **Ce que tu dis est vrai** et il le détesterait | ✅ C'est de la médisance (ghība) |
 | **Ce que tu dis est faux** | ⛔ C'est de la calomnie (buhtān) |
-| **C'est pour un des six cas** | ✅ Permis (an-Nawawī, *al-Adhkār*) |
+| **C'est pour un des six cas** | ✅ Permis (an-Nawawī, *al-Adhkār*, p. 340) |
 
 ### « Comment protéger ma langue ? »
 
@@ -333,8 +333,10 @@ Chaque soir, demande-toi :
 |---------|--------|
 | **Ṣaḥīḥ al-Bukhārī** — n° 10 | Imam al-Bukhārī |
 | **Ṣaḥīḥ Muslim** — n° 40, 2581, 2589 | Imam Muslim |
-| **Fatḥ al-Bārī** | Ibn Ḥajar al-'Asqalānī |
-| **Al-Adhkār** | Imam an-Nawawī |
+| **Fatḥ al-Bārī** (éd. as-Salafiyya) — t. 1 p. 54 | Ibn Ḥajar al-'Asqalānī |
+| **Al-Adhkār** (éd. Dār al-Fikr, taḥqīq al-Arna'ūṭ) — p. 340-341 | Imam an-Nawawī |
+
+> 💡 **D'où viennent ces paroles ?** Les paroles de savants de cette leçon ont été lues dans les ouvrages ci-dessus, aux tomes et pages indiqués. Pour aller plus loin, étudie ces sources auprès d'un maître : rapproche-toi des savants et des enseignants de confiance de ta ville, et pose-leur tes questions. ﴿ Demandez donc aux gens du rappel si vous ne savez pas ﴾ [An-Nahl : 43]
 
 ---
 

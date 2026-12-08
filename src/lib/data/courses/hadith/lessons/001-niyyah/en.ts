@@ -33,7 +33,7 @@ In the version that opens al-Bukhārī's Ṣaḥīḥ (no. 1), 'Umar specifies t
 | **Sunan An-Nasai** | 75 | ✅ Sahih |
 | **Sunan Ibn Majah** | 4227 | ✅ Sahih |
 
-> 💡 **A single thread, then a crowd.** According to 'Alī ibn al-Madīnī, as reported by Ibn Rajab (*Jāmi' al-'Ulūm wa-l-Ḥikam*), this hadith has only **one authentic chain**: 'Umar, then 'Alqama ibn Waqqāṣ, then Muḥammad ibn Ibrāhīm at-Taymī, then Yaḥyā ibn Sa'īd al-Anṣārī. After Yaḥyā, hundreds of transmitters took it up. Some spoke of seven hundred. Ibn Ḥajar, who hunted for it in books and collections from the start of his studies, writes in *Fatḥ al-Bārī* that he **could not gather even one hundred**.
+> 💡 **A single thread, then a crowd.** According to 'Alī ibn al-Madīnī, as reported by Ibn Rajab (*Jāmi' al-'Ulūm wa-l-Ḥikam*, vol. 1 p. 60), this hadith has only **one authentic chain**: 'Umar, then 'Alqama ibn Waqqāṣ, then Muḥammad ibn Ibrāhīm at-Taymī, then Yaḥyā ibn Sa'īd al-Anṣārī. After Yaḥyā, hundreds of transmitters took it up. Some spoke of seven hundred. Ibn Ḥajar, who hunted for it in books and collections from the start of his studies, writes in *Fatḥ al-Bārī* (vol. 1 p. 11) that he **could not gather even one hundred**.
 
 ---
 
@@ -44,10 +44,10 @@ In the version that opens al-Bukhārī's Ṣaḥīḥ (no. 1), 'Umar specifies t
 | Scholar | What he said | Where to read it |
 |---------|--------------|------------------|
 | **Imam Al-Bukhari** رحمه الله | He placed it **at the head** of his Ṣaḥīḥ, in place of an opening address. | Ṣaḥīḥ al-Bukhārī, no. 1 |
-| **'Abd ar-Raḥmān ibn Mahdī** رحمه الله | *"Had I composed a book arranged by chapters, I would have put the hadith of 'Umar on deeds and intention in every chapter."* | Ibn Rajab, *Jāmi' al-'Ulūm wa-l-Ḥikam* |
-| **Imam Ahmad** رحمه الله | *"The foundations of Islam rest on three hadiths: that of 'Umar, 'Actions are only by intentions', that of 'Ā'isha, 'Whoever introduces into this affair of ours what is not part of it, it is rejected', and that of an-Nu'mān ibn Bashīr, 'The lawful is clear and the unlawful is clear'."* | Ibn Rajab, *Jāmi' al-'Ulūm wa-l-Ḥikam* |
-| **Imam An-Nawawi** رحمه الله | *"The Muslims are unanimous on the greatness of this hadith, the abundance of its benefits and its authenticity."* | *Sharḥ Ṣaḥīḥ Muslim*, hadith 1907 |
-| **Ibn Rajab Al-Hanbali** رحمه الله | The hadith of 'Ā'isha is **the scale of deeds in their outward form**, just as the hadith "Actions are only by intentions" is **their scale in their inward reality**. | *Jāmi' al-'Ulūm wa-l-Ḥikam* |
+| **'Abd ar-Raḥmān ibn Mahdī** رحمه الله | *"Had I composed a book arranged by chapters, I would have put the hadith of 'Umar on deeds and intention in every chapter."* | Ibn Rajab, *Jāmi' al-'Ulūm wa-l-Ḥikam*, vol. 1 p. 61 |
+| **Imam Ahmad** رحمه الله | *"The foundations of Islam rest on three hadiths: that of 'Umar, 'Actions are only by intentions', that of 'Ā'isha, 'Whoever introduces into this affair of ours what is not part of it, it is rejected', and that of an-Nu'mān ibn Bashīr, 'The lawful is clear and the unlawful is clear'."* | Ibn Rajab, *Jāmi' al-'Ulūm wa-l-Ḥikam*, vol. 1 p. 61 |
+| **Imam An-Nawawi** رحمه الله | *"The Muslims are unanimous on the greatness of this hadith, the abundance of its benefits and its authenticity."* | *Sharḥ Ṣaḥīḥ Muslim*, hadith 1907, vol. 13 p. 53 |
+| **Ibn Rajab Al-Hanbali** رحمه الله | The hadith of 'Ā'isha is **the scale of deeds in their outward form**, just as the hadith "Actions are only by intentions" is **their scale in their inward reality**. | *Jāmi' al-'Ulūm wa-l-Ḥikam*, vol. 1 p. 176 |
 
 ### 📌 Why is this Hadith so Important?
 
@@ -110,7 +110,7 @@ The use of **إنَّما** (particle of restriction) indicates that:
 
 #### The two roles of intention (النية)
 
-Ibn Rajab explains in *Jāmi' al-'Ulūm wa-l-Ḥikam* that, among the scholars, the word "intention" refers to two things:
+Ibn Rajab explains in *Jāmi' al-'Ulūm wa-l-Ḥikam* (vol. 1 p. 65) that, among the scholars, the word "intention" refers to two things:
 
 | Role | Example |
 |------|---------|
@@ -119,7 +119,7 @@ Ibn Rajab explains in *Jāmi' al-'Ulūm wa-l-Ḥikam* that, among the scholars, 
 
 #### ⚠️ Is the intention pronounced?
 
-Ibn Rajab sums it up in one sentence: *"The intention is the aim of the heart, and it is not obligatory in any act of worship to pronounce what is in the heart."* (*Jāmi' al-'Ulūm wa-l-Ḥikam*)
+Ibn Rajab sums it up in one sentence: *"The intention is the aim of the heart, and it is not obligatory in any act of worship to pronounce what is in the heart."* (*Jāmi' al-'Ulūm wa-l-Ḥikam*, vol. 1 p. 92)
 
 ### 2️⃣ « وَإِنَّمَا لِكُلِّ امْرِئٍ مَا نَوَى »
 
@@ -146,7 +146,7 @@ The Prophet ﷺ gives a concrete example:
 
 'Abd Allāh ibn Mas'ūd relates: *"There was among us a man who asked for the hand of a woman called Umm Qays. She refused to marry him unless he emigrated. He emigrated and married her. We used to call him the muhājir of Umm Qays."*
 
-> Ibn Ḥajar, in *Fatḥ al-Bārī*, quotes this account from aṭ-Ṭabarānī and judges its chain **authentic according to the conditions of al-Bukhārī and Muslim**. But he specifies that nothing in it shows that the hadith on intentions was spoken about him. The marriage was in no way forbidden: the man simply received what he aimed at, and nothing more.
+> Ibn Ḥajar, in *Fatḥ al-Bārī* (vol. 1 p. 10), quotes this account from aṭ-Ṭabarānī and judges its chain **authentic according to the conditions of al-Bukhārī and Muslim**. But he specifies that nothing in it shows that the hadith on intentions was spoken about him. The marriage was in no way forbidden: the man simply received what he aimed at, and nothing more.
 
 ---
 
@@ -253,7 +253,7 @@ The Prophet ﷺ reported that Allah said:
 
 ### "What if several intentions are mixed?"
 
-Ibn Rajab answers in *Jāmi' al-'Ulūm wa-l-Ḥikam*:
+Ibn Rajab answers in *Jāmi' al-'Ulūm wa-l-Ḥikam* (vol. 1 p. 79-81):
 
 | Case | Ruling |
 |------|--------|
@@ -264,7 +264,7 @@ He relies on this hadith: *"There is no troop that fights in the path of Allah a
 
 ### "Must the intention be pronounced?"
 
-**No**, it is not obligatory in any act of worship: the intention is the aim of the heart (Ibn Rajab, *Jāmi' al-'Ulūm wa-l-Ḥikam*).
+**No**, it is not obligatory in any act of worship: the intention is the aim of the heart (Ibn Rajab, *Jāmi' al-'Ulūm wa-l-Ḥikam*, vol. 1 p. 92).
 
 ---
 
@@ -302,9 +302,11 @@ He relies on this hadith: *"There is no troop that fights in the path of Allah a
 |------|--------|
 | **Sahih Al-Bukhari** — Hadith no. 1 | Imam Al-Bukhari |
 | **Sahih Muslim** — Hadith no. 1907 | Imam Muslim |
-| **Jami Al-Ulum wal-Hikam** | Ibn Rajab Al-Hanbali |
-| **Fath Al-Bari** | Ibn Hajar Al-Asqalani |
-| **Sharh Sahih Muslim** | An-Nawawi |
+| **Jami Al-Ulum wal-Hikam** (ar-Risāla ed.) — vol. 1 p. 60-92 and 176 | Ibn Rajab Al-Hanbali |
+| **Fath Al-Bari** (as-Salafiyya ed.) — vol. 1 p. 10-11 | Ibn Hajar Al-Asqalani |
+| **Sharh Sahih Muslim** (Dār Iḥyā' at-Turāth al-'Arabī ed.) — vol. 13 p. 53 | An-Nawawi |
+
+> 💡 **Where do these words come from?** The scholars' words in this lesson were read in the books above, at the volumes and pages given. To go further, study these sources with a teacher: draw close to the scholars and trusted teachers of your town, and put your questions to them. ﴿ So ask the people of the message if you do not know ﴾ [An-Nahl : 43]
 
 ---
 

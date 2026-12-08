@@ -50,7 +50,7 @@ Et Ibn 'Umar disait :
 
 | Savant | Ce qu'il en dit | Où le lire |
 |--------|-----------------|------------|
-| **Ibn Rajab Al-Hanbali** رحمه الله | *« Ce hadith est un fondement du court espoir en ce monde : le croyant ne doit pas faire de ce monde sa patrie et sa demeure pour s'y installer tranquille. Il doit y être comme sur l'aile d'un voyage, préparant ses bagages pour le départ. »* | *Jāmi' al-'Ulūm wa-l-Ḥikam* |
+| **Ibn Rajab Al-Hanbali** رحمه الله | *« Ce hadith est un fondement du court espoir en ce monde : le croyant ne doit pas faire de ce monde sa patrie et sa demeure pour s'y installer tranquille. Il doit y être comme sur l'aile d'un voyage, préparant ses bagages pour le départ. »* | *Jāmi' al-'Ulūm wa-l-Ḥikam*, t. 2 p. 377 |
 | **'Alī ibn Abī Ṭālib** رضي الله عنه | *« Ce monde est parti en tournant le dos, et l'au-delà est parti en s'avançant, et chacun d'eux a ses enfants. Soyez des enfants de l'au-delà, et ne soyez pas des enfants de ce monde. Aujourd'hui, il y a l'action sans le compte ; demain, le compte sans l'action. »* | Cité par al-Bukhārī dans son Ṣaḥīḥ (Livre des cœurs attendris) |
 
 ### 📌 Pourquoi ce Hadith est-il Fondamental ?
@@ -87,7 +87,7 @@ Et Ibn 'Umar disait :
 
 ### 🔎 Subtilité Linguistique : « ou » plutôt que « et »
 
-Ibn Ḥajar rapporte dans *Fatḥ al-Bārī* l'analyse d'aṭ-Ṭībī : le **أَوْ** n'exprime pas ici le doute ; le mieux est de le comprendre comme **« ou plutôt »**. Le Prophète ﷺ compare d'abord le croyant à **l'étranger**, puis **monte d'un degré** vers le **voyageur de passage** :
+Ibn Ḥajar rapporte dans *Fatḥ al-Bārī* (t. 11 p. 234) l'analyse d'aṭ-Ṭībī : le **أَوْ** n'exprime pas ici le doute ; le mieux est de le comprendre comme **« ou plutôt »**. Le Prophète ﷺ compare d'abord le croyant à **l'étranger**, puis **monte d'un degré** vers le **voyageur de passage** :
 
 | Image | Différence |
 |-------|------------|
@@ -108,7 +108,7 @@ Le Prophète ﷺ a pris Ibn 'Umar par l'épaule (أَخَذَ بِمَنْكِب
 | **Affection** | Proximité et bienveillance |
 | **Attention** | « Écoute bien ce que je vais te dire » |
 
-### 🔷 Les Deux États du Croyant selon Ibn Rajab
+### 🔷 Les Deux États du Croyant selon Ibn Rajab (*Jāmi' al-'Ulūm wa-l-Ḥikam*, t. 2 p. 378)
 
 | État | Description |
 |------|-------------|
@@ -321,8 +321,10 @@ Pendant le creusement du fossé de Médine, le Prophète ﷺ répétait avec ses
 | Ouvrage | Auteur |
 |---------|--------|
 | **Sahih Al-Bukhari** — n° 6416 | Imam Al-Bukhari |
-| **Jami' Al-'Ulum wal-Hikam** | Ibn Rajab Al-Hanbali |
-| **Fath Al-Bari** | Ibn Hajar Al-Asqalani |
+| **Jami' Al-'Ulum wal-Hikam** (éd. ar-Risāla) — t. 2 p. 377-378 | Ibn Rajab Al-Hanbali |
+| **Fath Al-Bari** (éd. as-Salafiyya) — t. 11 p. 234 | Ibn Hajar Al-Asqalani |
+
+> 💡 **D'où viennent ces paroles ?** Les paroles de savants de cette leçon ont été lues dans les ouvrages ci-dessus, aux tomes et pages indiqués. Pour aller plus loin, étudie ces sources auprès d'un maître : rapproche-toi des savants et des enseignants de confiance de ta ville, et pose-leur tes questions. ﴿ Demandez donc aux gens du rappel si vous ne savez pas ﴾ [An-Nahl : 43]
 
 ---
 

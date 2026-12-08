@@ -128,10 +128,10 @@ He said: **'That was Jibrīl, who came to teach you your religion.'**"
 
 | Scholar | What he said | Where to read it |
 |---------|--------------|------------------|
-| **Al-Qurṭubī** رحمه الله | *"This hadith deserves to be called the mother of the Sunna (أم السنة), because it contains the whole of the science of the Sunna."* | Quoted by Ibn Ḥajar, *Fatḥ al-Bārī* |
-| **Aṭ-Ṭībī** رحمه الله | That is why al-Baghawī opened his two books with this hadith, **as the Quran opens with al-Fātiḥa**. | Quoted by Ibn Ḥajar, *Fatḥ al-Bārī* |
-| **Al-Qāḍī 'Iyāḍ** رحمه الله | *"This hadith contains the explanation of all the duties of worship, outward and inward… to the point that all the sciences of the Sharia go back to it and branch out from it."* | Quoted by an-Nawawī, *Sharḥ Ṣaḥīḥ Muslim* |
-| **Imam An-Nawawi** رحمه الله | *"This hadith gathers all kinds of sciences, knowledge and good manners; it is even the foundation of Islam."* | *Sharḥ Ṣaḥīḥ Muslim* |
+| **Al-Qurṭubī** رحمه الله | *"This hadith deserves to be called the mother of the Sunna (أم السنة), because it contains the whole of the science of the Sunna."* | Quoted by Ibn Ḥajar, *Fatḥ al-Bārī*, vol. 1 p. 125 |
+| **Aṭ-Ṭībī** رحمه الله | That is why al-Baghawī opened his two books with this hadith, **as the Quran opens with al-Fātiḥa**. | Quoted by Ibn Ḥajar, *Fatḥ al-Bārī*, vol. 1 p. 125 |
+| **Al-Qāḍī 'Iyāḍ** رحمه الله | *"This hadith contains the explanation of all the duties of worship, outward and inward… to the point that all the sciences of the Sharia go back to it and branch out from it."* | Quoted by an-Nawawī, *Sharḥ Ṣaḥīḥ Muslim*, vol. 1 p. 158 |
+| **Imam An-Nawawi** رحمه الله | *"This hadith gathers all kinds of sciences, knowledge and good manners; it is even the foundation of Islam."* | *Sharḥ Ṣaḥīḥ Muslim*, vol. 1 p. 160 |
 
 ### 📌 Why is this Hadith Fundamental?
 
@@ -218,14 +218,14 @@ He said: **'That was Jibrīl, who came to teach you your religion.'**"
 
 #### The Two Degrees of Ihsan
 
-Ibn Rajab describes them in *Jāmi' al-'Ulūm wa-l-Ḥikam*:
+Ibn Rajab describes them in *Jāmi' al-'Ulūm wa-l-Ḥikam* (vol. 1 p. 129):
 
 | Degree | Description | Rank |
 |--------|-------------|------|
 | **مقام الإخلاص** | Acting while keeping in mind that Allah sees you and knows you | 🥈 The first step |
 | **مقام المشاهدة** | Acting as though you see Him, until the unseen becomes for the heart like the seen | 🥇 The highest |
 
-> An-Nawawī sums up the aim of this sentence: *"urging sincerity in worship and the servant's watchfulness over his Lord"* (*Sharḥ Ṣaḥīḥ Muslim*).
+> An-Nawawī sums up the aim of this sentence: *"urging sincerity in worship and the servant's watchfulness over his Lord"* (*Sharḥ Ṣaḥīḥ Muslim*, vol. 1 p. 158).
 
 ---
 
@@ -257,7 +257,7 @@ Ibn Rajab describes them in *Jāmi' al-'Ulūm wa-l-Ḥikam*:
 
 ### 📌 Sign 1: "That the slave-woman gives birth to her mistress"
 
-#### Interpretations reported by an-Nawawī (*Sharḥ Ṣaḥīḥ Muslim*)
+#### Interpretations reported by an-Nawawī (*Sharḥ Ṣaḥīḥ Muslim*, vol. 1 p. 158-159)
 
 | Interpretation | Explanation |
 |----------------|-------------|
@@ -265,11 +265,11 @@ Ibn Rajab describes them in *Jāmi' al-'Ulūm wa-l-Ḥikam*:
 | **The view of Ibrāhīm al-Ḥarbī** | Slave-women give birth to kings, and the mother becomes one of her son's subjects |
 | **A third view** | Conditions decline until a mother is sold from hand to hand and bought by her own son, without his knowing |
 
-> An-Nawawī adds an important remark: a sign of the Hour is **not necessarily a sin**. The hadith announces, it does not judge.
+> An-Nawawī (*Sharḥ Ṣaḥīḥ Muslim*, vol. 1 p. 159) adds an important remark: a sign of the Hour is **not necessarily a sin**. The hadith announces, it does not judge.
 
 ### 📌 Sign 2: "The shepherds will compete in building"
 
-An-Nawawī explains: *"The people of the desert and those like them, the people of need and poverty, will have the world opened to them until they compete in building."*
+An-Nawawī (*Sharḥ Ṣaḥīḥ Muslim*, vol. 1 p. 159) explains: *"The people of the desert and those like them, the people of need and poverty, will have the world opened to them until they compete in building."*
 
 | Word of the hadith | Meaning |
 |--------------------|---------|
@@ -340,7 +340,7 @@ Ask yourself this question in every situation:
 
 ### "Why did Jibril ask questions to which he knew the answers?"
 
-**To teach**: the Prophet ﷺ says it himself, *"he came to teach you your religion"*. Ibn al-Munīr draws a lesson from it, quoted by Ibn Ḥajar in *Fatḥ al-Bārī*: Jibrīl did nothing but ask questions, and yet he is called "the one who teaches". **Asking well is already teaching.** An-Nawawī adds that whoever attends a lesson should ask the question the gathering needs, even if no one dares to ask it.
+**To teach**: the Prophet ﷺ says it himself, *"he came to teach you your religion"*. Ibn al-Munīr draws a lesson from it, quoted by Ibn Ḥajar in *Fatḥ al-Bārī* (vol. 1 p. 125): Jibrīl did nothing but ask questions, and yet he is called "the one who teaches". **Asking well is already teaching.** An-Nawawī (*Sharḥ Ṣaḥīḥ Muslim*, vol. 1 p. 160) adds that whoever attends a lesson should ask the question the gathering needs, even if no one dares to ask it.
 
 ### "Can one be a Muslim without being a Mu'min?"
 
@@ -350,7 +350,7 @@ Ask yourself this question in every situation:
 >
 > *"The bedouins say, "We have believed." Say, "You have not [yet] believed; but say [instead], 'We have submitted,' for faith has not yet entered your hearts."* [Al-Hujurat : 14]
 
-Ibn Rajab explains (*Jāmi' al-'Ulūm wa-l-Ḥikam*) that **not every Muslim is a believer of complete faith**: his faith may still be weak, while he performs the acts of Islam. These bedouins, he specifies, **were not hypocrites** according to the sounder of the two interpretations, that of Ibn 'Abbās: their faith had simply not yet reached its fullness.
+Ibn Rajab explains (*Jāmi' al-'Ulūm wa-l-Ḥikam*, vol. 1 p. 109) that **not every Muslim is a believer of complete faith**: his faith may still be weak, while he performs the acts of Islam. These bedouins, he specifies, **were not hypocrites** according to the sounder of the two interpretations, that of Ibn 'Abbās: their faith had simply not yet reached its fullness.
 
 The Prophet ﷺ taught this to Sa'd ibn Abī Waqqāṣ. Sa'd insisted on behalf of a man he saw left out of a gift: *"By Allah, I see him as a believer (مؤمن)!"* The Prophet ﷺ replied: *"Or a Muslim."* Sa'd repeated it three times, and three times the same answer came. — al-Bukhārī (27), Muslim (150)
 
@@ -358,7 +358,7 @@ The Prophet ﷺ taught this to Sa'd ibn Abī Waqqāṣ. Sa'd insisted on behalf 
 
 ### "How does one progress towards Ihsan?"
 
-Ibn Rajab shows that the first degree prepares the second: whoever gets used to remembering that **Allah sees him** passes more easily to worshipping **as though he saw Him**.
+Ibn Rajab (*Jāmi' al-'Ulūm wa-l-Ḥikam*, vol. 1 p. 129) shows that the first degree prepares the second: whoever gets used to remembering that **Allah sees him** passes more easily to worshipping **as though he saw Him**.
 
 ---
 
@@ -399,9 +399,11 @@ The Prophet ﷺ took Mu'ādh by the hand and said to him: *"O Mu'ādh, by Allah,
 | Work | Author |
 |------|--------|
 | **Sahih Muslim** — Hadith no. 8 | Imam Muslim |
-| **Sharh Sahih Muslim** | Imam An-Nawawi |
-| **Fath Al-Bari** | Ibn Hajar Al-Asqalani |
-| **Jami' Al-'Ulum wal-Hikam** | Ibn Rajab Al-Hanbali |
+| **Sharh Sahih Muslim** (Dār Iḥyā' at-Turāth al-'Arabī ed.) — vol. 1 p. 158-160 | Imam An-Nawawi |
+| **Fath Al-Bari** (as-Salafiyya ed.) — vol. 1 p. 125 | Ibn Hajar Al-Asqalani |
+| **Jami' Al-'Ulum wal-Hikam** (ar-Risāla ed.) — vol. 1 p. 109 and 129 | Ibn Rajab Al-Hanbali |
+
+> 💡 **Where do these words come from?** The scholars' words in this lesson were read in the books above, at the volumes and pages given. To go further, study these sources with a teacher: draw close to the scholars and trusted teachers of your town, and put your questions to them. ﴿ So ask the people of the message if you do not know ﴾ [An-Nahl : 43]
 
 ---
 

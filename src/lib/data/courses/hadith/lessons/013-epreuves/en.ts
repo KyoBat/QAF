@@ -33,7 +33,7 @@ On the authority of **Abū Sa'īd al-Khudrī** and **Abū Hurayra** رضي ال�
 
 ## 🎓 Status of this Hadith
 
-### 📌 What Ibn Ḥajar says (*Fatḥ al-Bārī*)
+### 📌 What Ibn Ḥajar says (*Fatḥ al-Bārī*, vol. 10 p. 105)
 
 | Question | Ibn Ḥajar's answer |
 |----------|--------------------|
@@ -103,8 +103,8 @@ On the authority of **Abū Sa'īd al-Khudrī** and **Abū Hurayra** رضي ال�
 
 | | What produces it | Source |
 |---|------------------|--------|
-| **Expiation** | The trial itself | Ibn Ḥajar, *Fatḥ al-Bārī* |
-| **The reward of patience** | Patience and contentment, in addition | Ibn Ḥajar, *Fatḥ al-Bārī* |
+| **Expiation** | The trial itself | Ibn Ḥajar, *Fatḥ al-Bārī*, vol. 10 p. 105 |
+| **The reward of patience** | Patience and contentment, in addition | Ibn Ḥajar, *Fatḥ al-Bārī*, vol. 10 p. 105 |
 | **Paradise** | Promised to the woman who chose patience | Al-Bukhārī (5652) |
 
 ---
@@ -179,7 +179,7 @@ See lesson 5: *"How amazing is the affair of the believer!…"* — **[Muslim (2
 
 ### "Must one be patient for the trial to wipe away faults?"
 
-According to Ibn Ḥajar, **the trial wipes away by itself** faults equivalent to it. Patience and contentment bring **an additional reward**. The one who has no fault to wipe away receives a reward instead.
+According to Ibn Ḥajar (*Fatḥ al-Bārī*, vol. 10 p. 105), **the trial wipes away by itself** faults equivalent to it. Patience and contentment bring **an additional reward**. The one who has no fault to wipe away receives a reward instead.
 
 ### "Why does Allah test the believers?"
 
@@ -229,7 +229,9 @@ According to Ibn Ḥajar, **the trial wipes away by itself** faults equivalent t
 |------|--------|
 | **Ṣaḥīḥ al-Bukhārī** — no. 5641, 5648, 5652 | Imam al-Bukhārī |
 | **Ṣaḥīḥ Muslim** — no. 2573 | Imam Muslim |
-| **Fatḥ al-Bārī** | Ibn Ḥajar al-'Asqalānī |
+| **Fatḥ al-Bārī** (as-Salafiyya ed.) — vol. 10 p. 105 | Ibn Ḥajar al-'Asqalānī |
+
+> 💡 **Where do these words come from?** The scholars' words in this lesson were read in the books above, at the volumes and pages given. To go further, study these sources with a teacher: draw close to the scholars and trusted teachers of your town, and put your questions to them. ﴿ So ask the people of the message if you do not know ﴾ [An-Nahl : 43]
 
 ---
 

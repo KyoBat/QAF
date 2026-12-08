@@ -41,7 +41,7 @@ Mu'āwiya écrivit à **al-Mughīra ibn Shu'ba** : « Écris-moi quelque chose q
 
 ### 📌 Ce qu'en disent les commentateurs
 
-| Mot du hadith | Explication d'an-Nawawī (*Sharḥ Ṣaḥīḥ Muslim*) |
+| Mot du hadith | Explication d'an-Nawawī (*Sharḥ Ṣaḥīḥ Muslim*, t. 12 p. 11) |
 |---------------|-----------------------------------------------|
 | **قِيلَ وَقَالَ** | *« C'est se plonger dans les nouvelles des gens et raconter ce qui ne nous concerne pas de leurs situations et de leurs faits et gestes. »* |
 | **كَثْرَةَ السُّؤَالِ** | Trois sens : multiplier les questions pointilleuses sur les règles, réclamer aux gens leurs biens, ou **interroger quelqu'un sur sa situation et le détail de ses affaires** |
@@ -71,7 +71,7 @@ Mu'āwiya écrivit à **al-Mughīra ibn Shu'ba** : « Écris-moi quelque chose q
 
 ### 🔎 Subtilité Linguistique
 
-An-Nawawī rapporte deux lectures de **قِيلَ وَقَالَ** :
+An-Nawawī (*Sharḥ Ṣaḥīḥ Muslim*, t. 12 p. 11) rapporte deux lectures de **قِيلَ وَقَالَ** :
 
 | Lecture | Analyse |
 |---------|---------|
@@ -90,7 +90,7 @@ C'est le carburant des conversations creuses : *« Tu sais ce qu'on dit sur unte
 
 ### 🔷 L'excès de questions
 
-An-Nawawī décrit très finement le piège de la question indiscrète : celui qu'on interroge sur ses affaires **n'a peut-être pas envie de répondre**.
+An-Nawawī (*Sharḥ Ṣaḥīḥ Muslim*, t. 12 p. 11) décrit très finement le piège de la question indiscrète : celui qu'on interroge sur ses affaires **n'a peut-être pas envie de répondre**.
 
 | S'il répond… | S'il ment ou esquive… | S'il ne répond pas… |
 |--------------|-----------------------|---------------------|
@@ -100,7 +100,7 @@ An-Nawawī décrit très finement le piège de la question indiscrète : celui q
 
 ### 🔷 Le gaspillage de l'argent
 
-An-Nawawī en donne deux raisons : c'est une forme de **corruption**, et Allah n'aime pas les corrupteurs ; et celui qui gaspille son bien finit par **dépendre de ce que les autres possèdent**.
+An-Nawawī (*Sharḥ Ṣaḥīḥ Muslim*, t. 12 p. 11) en donne deux raisons : c'est une forme de **corruption**, et Allah n'aime pas les corrupteurs ; et celui qui gaspille son bien finit par **dépendre de ce que les autres possèdent**.
 
 ### 🔷 Ce qui te Concerne vs Ce qui ne te Concerne Pas
 
@@ -293,7 +293,9 @@ Si la réponse est **NON** → **SILENCE** 🤫
 |---------|--------|
 | **Sahih Al-Bukhari** — n° 1477 | Imam Al-Bukhari |
 | **Sahih Muslim** — n° 593 et 1715 | Imam Muslim |
-| **Sharh Sahih Muslim** | Imam An-Nawawi |
+| **Sharh Sahih Muslim** (éd. Dār Iḥyā' at-Turāth al-'Arabī) — t. 12 p. 10-11 | Imam An-Nawawi |
+
+> 💡 **D'où viennent ces paroles ?** Les paroles de savants de cette leçon ont été lues dans les ouvrages ci-dessus, aux tomes et pages indiqués. Pour aller plus loin, étudie ces sources auprès d'un maître : rapproche-toi des savants et des enseignants de confiance de ta ville, et pose-leur tes questions. ﴿ Demandez donc aux gens du rappel si vous ne savez pas ﴾ [An-Nahl : 43]
 
 ---
 

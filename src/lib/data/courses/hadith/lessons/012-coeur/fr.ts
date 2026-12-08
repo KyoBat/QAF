@@ -35,7 +35,7 @@ D'après **Abū Hurayra** رضي الله عنه, le Messager d'Allah ﷺ a dit 
 
 ## 🎓 Statut de ce Hadith
 
-### 📌 Ce qu'en dit an-Nawawī (*Sharḥ Ṣaḥīḥ Muslim*)
+### 📌 Ce qu'en dit an-Nawawī (*Sharḥ Ṣaḥīḥ Muslim*, t. 16 p. 121)
 
 | Point | Explication |
 |-------|-------------|
@@ -78,7 +78,7 @@ D'après **Abū Hurayra** رضي الله عنه, le Messager d'Allah ﷺ a dit 
 
 ### 🔎 Subtilité : « regarder »
 
-Le verbe **يَنْظُر** ne désigne pas ici la simple vision, explique an-Nawawī : Allah voit tout. Il s'agit du regard qui **rétribue et juge**.
+Le verbe **يَنْظُر** ne désigne pas ici la simple vision, explique an-Nawawī (*Sharḥ Ṣaḥīḥ Muslim*, t. 16 p. 121) : Allah voit tout. Il s'agit du regard qui **rétribue et juge**.
 
 > Le hadith ne dit pas non plus que les actes ne comptent pas : il nomme **les cœurs et les actes** ensemble.
 
@@ -239,7 +239,9 @@ Abū Hurayra explique lui-même pourquoi il rapporte tant de hadiths : *« Vous 
 |---------|--------|
 | **Ṣaḥīḥ Muslim** — n° 2564 | Imam Muslim |
 | **Ṣaḥīḥ al-Bukhārī** — n° 52, 6447 | Imam al-Bukhārī |
-| **Sharḥ Ṣaḥīḥ Muslim** | Imam An-Nawawī |
+| **Sharḥ Ṣaḥīḥ Muslim** (éd. Dār Iḥyā' at-Turāth al-'Arabī) — t. 16 p. 121 | Imam An-Nawawī |
+
+> 💡 **D'où viennent ces paroles ?** Les paroles de savants de cette leçon ont été lues dans les ouvrages ci-dessus, aux tomes et pages indiqués. Pour aller plus loin, étudie ces sources auprès d'un maître : rapproche-toi des savants et des enseignants de confiance de ta ville, et pose-leur tes questions. ﴿ Demandez donc aux gens du rappel si vous ne savez pas ﴾ [An-Nahl : 43]
 
 ---
 

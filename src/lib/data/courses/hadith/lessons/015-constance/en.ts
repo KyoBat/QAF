@@ -44,8 +44,8 @@ export const content = `# 📜 Consistency in Good Deeds — Regularity rather t
 
 | Scholar | What he said | Where to read it |
 |---------|--------------|------------------|
-| **Imam An-Nawawi** رحمه الله | *"A little that lasts is better than a lot that stops, because through the continuation of the little, obedience, remembrance of Allah, watchfulness, intention, sincerity and turning towards the Creator continue; and the little that lasts bears fruit until it exceeds many times over the much that stops."* | *Sharḥ Ṣaḥīḥ Muslim* |
-| **Imam An-Nawawi** رحمه الله | He recalls that **'Abd Allāh ibn 'Amr regretted** not having accepted the concession of the Prophet ﷺ. | *Sharḥ Ṣaḥīḥ Muslim* |
+| **Imam An-Nawawi** رحمه الله | *"A little that lasts is better than a lot that stops, because through the continuation of the little, obedience, remembrance of Allah, watchfulness, intention, sincerity and turning towards the Creator continue; and the little that lasts bears fruit until it exceeds many times over the much that stops."* | *Sharḥ Ṣaḥīḥ Muslim*, vol. 6 p. 71 |
+| **Imam An-Nawawi** رحمه الله | He recalls that **'Abd Allāh ibn 'Amr regretted** not having accepted the concession of the Prophet ﷺ. | *Sharḥ Ṣaḥīḥ Muslim*, vol. 6 p. 71 |
 
 ### 📌 Why is this Hadith Fundamental?
 
@@ -93,7 +93,7 @@ export const content = `# 📜 Consistency in Good Deeds — Regularity rather t
 - **دَائِم** (dā'im): permanent, constant
 - **مُدَاوَمَة** (mudāwama): perseverance
 
-In another version in Muslim, the Prophet ﷺ says: **« مَا دُووِمَ عَلَيْهِ »**, *"what is done with perseverance"*. An-Nawawī specifies that this is the correct reading (Muslim 782).
+In another version in Muslim, the Prophet ﷺ says: **« مَا دُووِمَ عَلَيْهِ »**, *"what is done with perseverance"*. An-Nawawī (*Sharḥ Ṣaḥīḥ Muslim*, vol. 6 p. 71) specifies that this is the correct reading (Muslim 782).
 
 ---
 
@@ -106,7 +106,7 @@ In another version in Muslim, the Prophet ﷺ says: **« مَا دُووِمَ �
 | **A lot + Interrupted** | ❌ Less beloved |
 | **A little + Constant** | ✅ More beloved |
 
-### 🔷 Why is Constancy Superior? (an-Nawawī)
+### 🔷 Why is Constancy Superior? (an-Nawawī, *Sharḥ Ṣaḥīḥ Muslim*, vol. 6 p. 71)
 
 | What continues with the constant deed | Explanation |
 |---------------------------------------|-------------|
@@ -193,7 +193,7 @@ A woman was with 'Ā'isha when the Prophet ﷺ came in. *"Who is this?"* — *"S
 |-----|-------|
 | 1️⃣ | **The most beloved deeds** are the most constant |
 | 2️⃣ | **A little + Regular** > A lot + Interrupted |
-| 3️⃣ | **The little that lasts** ends up exceeding the great effort abandoned (an-Nawawī) |
+| 3️⃣ | **The little that lasts** ends up exceeding the great effort abandoned (an-Nawawī, *Sharḥ Ṣaḥīḥ Muslim*, vol. 6 p. 71) |
 | 4️⃣ | **Do not overburden yourself**: 'Abd Allāh ibn 'Amr regretted it |
 | 5️⃣ | **The Prophet ﷺ** kept up what he began |
 
@@ -212,6 +212,8 @@ A woman was with 'Ā'isha when the Prophet ﷺ came in. *"Who is this?"* — *"S
 | **Dhikr** | The morning and evening remembrances |
 | **Charity** | A fixed regular amount |
 | **Family** | Regular contact |
+
+> 💡 **Where do these words come from?** An-Nawawī's words in this lesson were read in his commentary *Sharḥ Ṣaḥīḥ Muslim* (Dār Iḥyā' at-Turāth al-'Arabī ed., Beirut, vol. 6 p. 71). To go further, study these sources with a teacher: draw close to the scholars and trusted teachers of your town, and put your questions to them. ﴿ So ask the people of the message if you do not know ﴾ [An-Nahl : 43]
 
 ---
 
