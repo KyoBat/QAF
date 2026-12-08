@@ -54,6 +54,10 @@ import quizHistory4Imams from './history/quiz-4-imams';
 export { quizHistory4Imams };
 import quizCompagnons from './history/quiz-compagnons';
 export { quizCompagnons };
+import quizFiqhPratique from './history/quiz-fiqh-pratique';
+export { quizFiqhPratique };
+import quizViesDesSavants from './history/quiz-vies-des-savants';
+export { quizViesDesSavants };
 
 // Quizzes - Seerah
 import quizSeerahModule1 from './seerah/quiz-seerah-module-1';
@@ -117,6 +121,8 @@ const allQuizzes: Quiz[] = [
   // Histoire
   quizHistory4Imams,
   quizCompagnons,
+  quizFiqhPratique,
+  quizViesDesSavants,
   // Seerah
   quizSeerahModule1,
   quizSeerahModule2,
