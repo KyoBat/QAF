@@ -1,382 +1,157 @@
-export const contentFr = `# 🔬 L'Athéisme Contemporain — Le Comprendre et y Répondre
+/**
+ * Courants et réfutations - Leçon 011 : L'athéisme contemporain
+ * Contenu en Français — version vérifiée (Coran ; al-Bukhārī, Muslim)
+ */
 
-## Introduction
+export const contentFr = `# 🌌 L'Athéisme Contemporain — Le Comprendre et y Répondre
 
-À l'ère moderne, l'athéisme est devenu un phénomène mondial qui s'infiltre dans les sociétés musulmanes via Internet et les universités. Cette leçon vise à comprendre ce phénomène et à fournir des réponses scientifiques et rationnelles.
-
----
-
-# Partie 1 : Définition et Types d'Athéisme
-
-## 📜 Fiche d'Identité
-
-| Caractéristique | Détail |
-|-----------------|--------|
-| **Définition** | Négation de l'existence de Dieu et du Créateur |
-| **Origine linguistique** | Du grec "atheos" = sans dieu |
-| **Propagation** | Europe occidentale, Amérique du Nord, puis le monde |
-| **Vague moderne** | 18ème-21ème siècle |
-| **Figures contemporaines** | Dawkins, Harris, Hitchens, Dennett |
+> Des Compagnons viennent trouver le Prophète ﷺ, gênés. Des pensées leur traversent l'esprit, si graves qu'ils n'osent pas les dire à voix haute. Ils s'attendent à un reproche.
 
 ---
 
-## 📊 Types d'Athéisme
-
-| Type | Définition | Position |
-|------|------------|----------|
-| **Athéisme fort** | Affirmation catégorique de l'inexistence de Dieu | Le plus dangereux |
-| **Athéisme faible** | Non-croyance en Dieu sans affirmation de son inexistence | Courant |
-| **Agnosticisme** | Prétention que la connaissance est impossible | Fuite |
-| **Athéisme pratique** | Vivre comme si Dieu n'existait pas | Répandu |
-
----
-
-# Partie 2 : Causes et Motivations
-
-## 📜 Scène 1 : L'Histoire d'un Jeune Musulman
+## 💭 « C'Est la Foi Pure »
 
 <div class="scene-box">
 
-**Université occidentale, 21ème siècle**
+**💭 UNE INQUIÉTUDE AVOUÉE**
 
-*Ahmed, étudiant musulman en première année, assiste à un cours de philosophie.*
+*Abū Hurayra raconte : des gens parmi les Compagnons du Prophète ﷺ vinrent l'interroger : « Nous trouvons en nous-mêmes des choses que chacun de nous trouve trop graves pour les dire. » Il demanda : « Vous l'avez vraiment ressenti ? » — « Oui. » Il dit :*
 
-**Professeur** : Si Dieu existe et qu'Il est tout-puissant et tout-bon, pourquoi le mal existe-t-il dans le monde ?
-
-*Ahmed hésite... on ne lui a jamais appris à répondre.*
-
-**Professeur** : C'est ce qu'on appelle "le problème du mal". Soit Dieu n'existe pas, soit Il n'est pas capable, soit Il n'est pas bon.
-
-*Après quelques mois, Ahmed perd progressivement sa foi...*
-
-**Ami d'Ahmed** : Que t'est-il arrivé ?
-
-**Ahmed** : Je ne peux pas croire en un Dieu qui permet toute cette souffrance...
+> **« ذَاكَ صَرِيحُ الإِيمَانِ »**
+> *« C'est cela, la foi pure. »*
+> — Muslim (132)
 
 </div>
 
----
-
-## ⚠️ Causes Principales de l'Athéisme
-
-### Premièrement : Causes Intellectuelles
-
-| Objection | Description |
-|-----------|-------------|
-| **Le problème du mal** | Comment le mal coexiste-t-il avec un Dieu miséricordieux et tout-puissant ? |
-| **Le scientisme** | Croire que la science explique tout sans besoin d'un Créateur |
-| **La théorie de l'évolution** | Croire qu'elle rend le Créateur superflu |
-| **La pluralité des religions** | Si les religions sont multiples, elles sont toutes fausses ! |
-
-### Deuxièmement : Causes Psychologiques
-
-| Cause | Description |
-|-------|-------------|
-| **Mauvaise expérience avec la religion** | Parents sévères, hypocrisie des religieux |
-| **Désir de liberté** | Se débarrasser des "contraintes" morales |
-| **L'orgueil** | Refus de se soumettre à une autorité |
-| **Pression sociale** | Dans un environnement athée |
-
-### Troisièmement : Causes Morales
-
-| Cause | Description |
-|-------|-------------|
-| **Rejet des lois religieuses** | Surtout celles liées à la sexualité et aux femmes |
-| **Colère contre Dieu** | Suite à une épreuve personnelle |
+> 🎯 **Leçon :** le doute qui fait peur au croyant, et qu'il rejette, est le signe d'une foi vivante. Le Prophète ﷺ n'a pas humilié ceux qui le lui avouaient : il les a rassurés.
 
 ---
 
-# Partie 3 : Réponse aux Objections
+## 🐍 « Qui a Créé Ton Seigneur ? »
 
-## 🛡️ Réponse au Problème du Mal
+Le Prophète ﷺ a annoncé la question même que posent aujourd'hui beaucoup de sceptiques, et il a donné le remède :
+
+> **« يَأْتِي الشَّيْطَانُ أَحَدَكُمْ فَيَقُولُ مَنْ خَلَقَ كَذَا مَنْ خَلَقَ كَذَا حَتَّى يَقُولَ مَنْ خَلَقَ رَبَّكَ فَإِذَا بَلَغَهُ فَلْيَسْتَعِذْ بِاللَّهِ، وَلْيَنْتَهِ »**
+> *« Le diable vient à l'un de vous et dit : Qui a créé ceci ? Qui a créé cela ? jusqu'à dire : Qui a créé ton Seigneur ? Quand il en arrive là, qu'il demande la protection d'Allah et qu'il s'arrête. »*
+> — Al-Bukhari (3276), Muslim (134)
+
+La chaîne des « qui a créé ? » doit s'arrêter quelque part : à un Créateur qui n'a pas été créé. Le poursuivre à l'infini, c'est suivre le murmure, non la raison.
+
+---
+
+## 🌱 La Nature Originelle (Fiṭra)
+
+> **﴿ فَأَقِمْ وَجْهَكَ لِلدِّينِ حَنِيفًا ۚ فِطْرَتَ اللَّهِ الَّتِي فَطَرَ النَّاسَ عَلَيْهَا ۚ لَا تَبْدِيلَ لِخَلْقِ اللَّهِ ﴾**
+> *« Dirige tout ton être vers la religion exclusivement [pour Allah], telle est la nature qu'Allah a originellement donnée aux hommes - pas de changement à la création d'Allah - »* [Ar-Rum : 30]
+
+> **« مَا مِنْ مَوْلُودٍ إِلاَّ يُولَدُ عَلَى الْفِطْرَةِ، فَأَبَوَاهُ يُهَوِّدَانِهِ أَوْ يُنَصِّرَانِهِ أَوْ يُمَجِّسَانِهِ »**
+> *« Tout enfant naît selon la nature originelle ; ce sont ses parents qui en font un juif, un chrétien ou un adorateur du feu. »*
+> — Al-Bukhari (1358), Muslim (2658)
+
+La croyance en un Créateur n'est pas une invention tardive : c'est le point de départ. C'est l'éloignement qui s'acquiert.
+
+---
+
+## 🌌 « Mon Cœur Faillit S'envoler »
 
 <div class="scene-box">
 
-**📜 Scène 2 : La Sagesse de l'Épreuve**
+**🌌 UNE PRIÈRE DU SOIR À MÉDINE**
 
-**Athée** : Si Dieu existait et était miséricordieux, il n'y aurait ni douleur, ni maladie, ni injustice !
+*Jubayr ibn Muṭ'im était venu à Médine au sujet des captifs de Badr. Il raconte : « J'ai entendu le Prophète ﷺ réciter la sourate aṭ-Ṭūr à la prière du coucher du soleil. Quand il arriva à ces versets : »*
 
-**Musulman** : Bonne question. Laisse-moi te demander : le chirurgien qui pratique une opération douloureuse est-il cruel ou miséricordieux ?
+> **﴿ أَمْ خُلِقُوا مِنْ غَيْرِ شَيْءٍ أَمْ هُمُ الْخَالِقُونَ ۝ أَمْ خَلَقُوا السَّمَاوَاتِ وَالْأَرْضَ ۚ بَلْ لَا يُوقِنُونَ ﴾**
+> *« Ont-ils été créé à partir de rien ou sont-ils eux les créateurs? Ou ont-ils créé les cieux et la terre? Mais ils n'ont plutôt aucune conviction. »* [At-Tur : 35-36]
 
-**Athée** : Miséricordieux, car il veut guérir.
-
-**Musulman** : Exactement ! Allah a créé ce monde comme demeure d'épreuve, non de félicité pure. La douleur a des sagesses :
-
-| Sagesse | Explication |
-|---------|-------------|
-| **L'épreuve** | Pour tester la patience des serviteurs |
-| **L'expiation** | Pour effacer les péchés |
-| **L'élévation** | Pour élever les degrés |
-| **Le rappel** | Pour revenir à Allah |
-| **L'éducation** | Pour développer des vertus comme la patience et la compassion |
-
-**Musulman** : L'injustice commise par les humains est le résultat de leur liberté qu'Allah leur a donnée. Sans liberté, l'être humain n'aurait aucune valeur.
+*« … mon cœur faillit s'envoler. » Et il dit : « Ce fut la première fois que la foi s'installa dans mon cœur. »*
+*— Al-Bukhari (4854, 3050, 4023)*
 
 </div>
 
----
-
-## 🛡️ Réponse au Scientisme
-
-<div class="quote-box">
-
-**L'erreur fondamentale :**
-
-La science répond au **"comment"** les choses fonctionnent, pas au **"pourquoi"** elles existent.
-
-| Question | Science | Religion |
-|----------|---------|----------|
-| Comment la planète bouge-t-elle ? | ✅ La gravité | — |
-| Pourquoi l'univers existe-t-il ? | ❌ Ne répond pas | ✅ Allah l'a créé par sagesse |
-| Quel est le sens de la vie ? | ❌ Ne répond pas | ✅ L'adoration d'Allah |
-| Qu'est-ce que le bien et le mal ? | ❌ Ne définit pas | ✅ La Loi divine |
-
-**La science et la religion ne s'opposent pas, elles se complètent.**
-
-</div>
+Trois possibilités seulement : être venu de rien, s'être créé soi-même, ou avoir un Créateur. Les deux premières, la raison les rejette ; reste la troisième.
 
 ---
 
-## 🛡️ Réponse à l'Objection de l'Évolution
+## 🔭 Les Signes dans l'Univers et en Soi
 
-<div class="scene-box">
+> **﴿ سَنُرِيهِمْ آيَاتِنَا فِي الْآفَاقِ وَفِي أَنْفُسِهِمْ حَتَّىٰ يَتَبَيَّنَ لَهُمْ أَنَّهُ الْحَقُّ ﴾**
+> *« Nous leur montrerons Nos signes dans l'univers et en eux-mêmes, jusqu'à ce qu'il leur devienne évident que c'est cela (le Coran), la vérité. »* [Fussilat : 53]
 
-**📜 Scène 3 : Dialogue sur l'Évolution**
+> **﴿ إِنَّ فِي خَلْقِ السَّمَاوَاتِ وَالْأَرْضِ وَاخْتِلَافِ اللَّيْلِ وَالنَّهَارِ لَآيَاتٍ لِأُولِي الْأَلْبَابِ ﴾**
+> *« En vérité, dans la création des cieux et de la terre, et dans l'alternance de la nuit et du jour, il y a certes des signes pour les doués d'intelligence »* [Al 'Imran : 190]
 
-**Athée** : La théorie de l'évolution a prouvé que l'homme a évolué du singe sans besoin de Créateur !
+Et l'ordre de l'univers témoigne d'un seul Maître :
 
-**Musulman** : Distinguons plusieurs choses :
-
-| Concept | Position |
-|---------|----------|
-| **Micro-évolution** (petits changements au sein d'une espèce) | ✅ Observée scientifiquement |
-| **Macro-évolution** (une espèce se transforme en une autre) | ⚠️ Théorie sans preuve définitive |
-| **L'origine de l'homme depuis Adam** | ✅ Croyance islamique établie |
-
-**Musulman** : Et même si on suppose la validité de l'évolution complète, qui a établi les lois de l'évolution ? Qui a créé la première cellule ? Le hasard aveugle ne produit pas d'ordre !
-
-**Athée** : La nature...
-
-**Musulman** : La nature n'est pas un agent conscient. Tu as juste remplacé le mot "Allah" par le mot "nature" !
-
-</div>
+> **﴿ لَوْ كَانَ فِيهِمَا آلِهَةٌ إِلَّا اللَّهُ لَفَسَدَتَا ﴾**
+> *« S'il y avait dans le ciel et la terre des divinités autres qu'Allah, tous deux seraient certes dans le désordre. »* [Al-Anbiya : 22]
 
 ---
 
-# Partie 4 : Les Preuves de l'Existence d'Allah
+## ⏳ « Seul le Temps Nous Fait Périr »
 
-## 📜 Preuves Rationnelles
+Le matérialisme n'est pas nouveau. Le Coran rapporte la parole de ceux qui le professaient déjà :
 
-### 1. La Preuve de la Création
+> **﴿ وَقَالُوا مَا هِيَ إِلَّا حَيَاتُنَا الدُّنْيَا نَمُوتُ وَنَحْيَا وَمَا يُهْلِكُنَا إِلَّا الدَّهْرُ ۚ وَمَا لَهُمْ بِذَٰلِكَ مِنْ عِلْمٍ ۖ إِنْ هُمْ إِلَّا يَظُنُّونَ ﴾**
+> *« Et ils dirent: “Il n'y a pour nous que la vie d'ici-bas: nous mourons et nous vivons et seul le temps nous fait périr”. Ils n'ont de cela aucune connaissance: ils ne font qu'émettre des conjectures. »* [Al-Jathiyah : 24]
 
-> Allah dit : ﴾Ont-ils été créés à partir de rien ou sont-ils eux-mêmes les créateurs ? Ont-ils créé les cieux et la terre ? Non, ils n'ont aucune certitude.﴿ [At-Tur : 35-36]
+Le Coran ne leur oppose pas une injure, mais une exigence : **« Ils n'ont de cela aucune connaissance »**. Et Allah dit, dans un hadith qudsī :
 
-<div class="quote-box">
-
-**Jubayr ibn Mut'im a dit :**
-
-J'ai entendu le Prophète ﷺ réciter ce verset, et mon cœur a failli s'envoler ! Et j'étais alors polythéiste.
-
-**Analyse logique :**
-
-| Possibilité | Jugement |
-|-------------|----------|
-| Ils sont venus du néant | ❌ Impossible rationnellement |
-| Ils se sont créés eux-mêmes | ❌ Impossible (comment l'inexistant se crée-t-il ?) |
-| Un Créateur les a créés | ✅ La seule possibilité |
-
-</div>
-
-### 2. La Preuve de la Précision et du Design
-
-> Allah dit : ﴾C'est l'œuvre d'Allah qui a tout façonné à la perfection.﴿ [An-Naml : 88]
-
-<div class="quote-box">
-
-**Exemples de l'univers :**
-
-| Phénomène | Précision |
-|-----------|-----------|
-| **Une seule cellule** | Contient des informations remplissant 1000 encyclopédies |
-| **L'œil humain** | 130 millions de cellules sensibles à la lumière |
-| **Les constantes cosmiques** | Si elles changeaient de 1%, la vie n'existerait pas |
-| **Le cycle de l'eau** | Un système complet et intégré |
-
-**Il est inconcevable que le hasard aveugle produise toute cette précision !**
-
-</div>
-
-### 3. La Preuve de la Fitra (Nature Innée)
-
-> Le Prophète ﷺ a dit : "Tout nouveau-né naît sur la fitra, ce sont ses parents qui en font un juif, un chrétien ou un mage." [Al-Bukhari]
-
-<div class="quote-box">
-
-**La fitra = La disposition innée à croire**
-
-| Observation | Signification |
-|-------------|---------------|
-| L'homme se tourne vers une "puissance supérieure" dans l'adversité | La foi est ancrée en lui |
-| Toutes les civilisations ont cru en un dieu | Ce n'est pas un hasard |
-| Les enfants demandent "Qui a fait ça ?" | La fitra saine |
-| L'athéisme nécessite un enseignement, la foi est innée | Preuve de l'authenticité de la foi |
-
-</div>
+> **« يُؤْذِينِي ابْنُ آدَمَ، يَسُبُّ الدَّهْرَ وَأَنَا الدَّهْرُ، بِيَدِي الأَمْرُ، أُقَلِّبُ اللَّيْلَ وَالنَّهَارَ »**
+> *« Le fils d'Adam M'offense : il insulte le temps, alors que Je suis [le Maître] du temps ; l'ordre est dans Ma main, Je fais alterner la nuit et le jour. »*
+> — Al-Bukhari (4826)
 
 ---
 
-# Partie 5 : Comment Traiter avec les Athées ?
+## 😢 Et la Souffrance ?
 
-## 📋 La Bonne Méthodologie
+La question la plus fréquente : pourquoi le mal, si Dieu existe ? Le Coran répond que la vie est une épreuve, non un lieu de récompense finale :
 
-| Principe | Application |
-|----------|-------------|
-| **Sagesse et bonne exhortation** | Ne pas insulter ni mépriser |
-| **Comprendre la vraie cause** | Est-ce une objection intellectuelle ou un problème psychologique ? |
-| **Progressivité** | Commencer par le plus important |
-| **Sincérité** | Vouloir le guider, non le vaincre |
-| **Invocation** | La guidance est entre les mains d'Allah |
+> **﴿ الَّذِي خَلَقَ الْمَوْتَ وَالْحَيَاةَ لِيَبْلُوَكُمْ أَيُّكُمْ أَحْسَنُ عَمَلًا ﴾**
+> *« Celui qui a créé la mort et la vie afin de vous éprouver (et de savoir) qui de vous est le meilleur en œuvre »* [Al-Mulk : 2]
 
----
+> **« عَجَبًا لأَمْرِ الْمُؤْمِنِ إِنَّ أَمْرَهُ كُلَّهُ خَيْرٌ وَلَيْسَ ذَاكَ لأَحَدٍ إِلاَّ لِلْمُؤْمِنِ إِنْ أَصَابَتْهُ سَرَّاءُ شَكَرَ فَكَانَ خَيْرًا لَهُ وَإِنْ أَصَابَتْهُ ضَرَّاءُ صَبَرَ فَكَانَ خَيْرًا لَهُ »**
+> *« Comme l'affaire du croyant est étonnante ! Tout est bien pour lui, et cela n'appartient qu'au croyant : s'il lui arrive un bonheur, il remercie, et c'est un bien pour lui ; s'il lui arrive un malheur, il patiente, et c'est un bien pour lui. »*
+> — Muslim (2999)
 
-## 📜 Scène 4 : Un Dialogue Réussi
-
-<div class="scene-box">
-
-**Un musulman rencontre un ancien athée revenu à la foi**
-
-**Musulman** : Qu'est-ce qui t'a ramené à l'Islam ?
-
-**Le repenti** : Trois choses :
-
-1. **Un musulman sincère** qui m'a traité avec respect sans me taxer de mécréance
-2. **Des questions vraies** qu'il m'a posées : D'où vient l'univers ? Quel est le sens de ta vie ?
-3. **Le vide intérieur** — L'athéisme ne m'a pas apporté la paix
-
-**Le repenti** : J'ai réalisé que l'athéisme n'offre pas de réponses, il les enlève. Pas de sens, pas de but, pas de morale stable.
-
-**Musulman** : Louange à Allah pour ta guidance.
-
-</div>
+> **« مَنْ يُرِدِ اللَّهُ بِهِ خَيْرًا يُصِبْ مِنْهُ »**
+> *« Celui à qui Allah veut du bien, Il l'éprouve. »*
+> — Al-Bukhari (5645)
 
 ---
 
-## ⚠️ Erreurs à Éviter
+## 🗺️ Répondre avec Sagesse
 
-| Erreur | Pourquoi est-ce une erreur ? |
-|--------|------------------------------|
-| **Déclarer mécréant directement** | Il peut être ignorant ou avoir une interprétation |
-| **La moquerie et l'insulte** | L'éloigne davantage |
-| **Le débat stérile** | Sans connaissance, cela nuit |
-| **Désespérer de lui** | La guidance est toujours entre les mains d'Allah |
+| Le doute | La réponse | Preuve |
+|:--|:--|:--|
+| **« J'ai des pensées qui me font peur »** | Les rejeter est un signe de foi | Muslim 132 |
+| **« Qui a créé Dieu ? »** | La chaîne s'arrête au Créateur non créé ; demander refuge à Allah | Al-Bukhari 3276 |
+| **« Tout est venu de rien »** | Rien, ou soi-même, ou un Créateur | At-Tur 35-36 |
+| **« Seule la matière et le temps existent »** | Une conjecture sans connaissance | Al-Jathiyah 24 |
+| **« Pourquoi la souffrance ? »** | La vie est une épreuve ; tout est bien pour le croyant | Al-Mulk 2, Muslim 2999 |
 
----
-
-# Partie 6 : Protéger la Jeunesse
-
-## 📋 Comment Protéger nos Enfants ?
-
-| Moyen | Application |
-|-------|-------------|
-| **Enseigner la croyance tôt** | Avec une méthode adaptée à l'âge |
-| **Répondre aux questions** | Ne pas ignorer leurs interrogations |
-| **Construire la confiance** | Pour qu'ils nous parlent de leurs doutes |
-| **Les familiariser aux objections à l'avance** | Avec leurs réponses, avant qu'ils ne les entendent d'autres |
-| **L'exemple vertueux** | Un musulman équilibré intellectuellement et moralement |
+Et la méthode de la leçon 10 s'applique : écouter, répondre avec douceur et avec le meilleur argument.
 
 ---
 
-# Partie 7 : L'Athéisme et la Morale
+## 🤲 Invocation
 
-## 📜 Scène 5 : D'où Vient la Morale ?
+La prière des doués d'intelligence qui méditent sur la création :
 
-<div class="scene-box">
-
-**Dialogue sur la morale**
-
-**Musulman** : S'il n'y a pas de Dieu, d'où vient la morale ?
-
-**Athée** : De l'évolution et de la société !
-
-**Musulman** : Donc la morale est relative et change avec la société ?
-
-**Athée** : Oui...
-
-**Musulman** : Alors pourquoi critiques-tu "l'injustice" ? Peut-être que dans une autre société, l'injustice est "bien" !
-
-**Athée** *(silencieux)*...
-
-**Musulman** : Sans référence stable (Dieu), il n'y a pas de vrai bien et mal. Juste des opinions !
-
-</div>
+> **﴿ رَبَّنَا مَا خَلَقْتَ هَٰذَا بَاطِلًا سُبْحَانَكَ فَقِنَا عَذَابَ النَّارِ ﴾**
+> *« Notre Seigneur! Tu n'as pas créé cela en vain. Gloire à Toi! Garde-nous du châtiment du Feu. »* [Al 'Imran : 191]
 
 ---
 
-## 📊 Comparaison : Islam vs Athéisme
+## 🗺️ Carte Mentale : Résumé de la Leçon
 
-| Question | Islam | Athéisme |
-|----------|-------|----------|
-| **D'où viens-tu ?** | Allah t'a créé | Hasard aveugle |
-| **Pourquoi es-tu là ?** | Pour adorer Allah | Pas de sens |
-| **Où vas-tu ?** | Paradis ou Enfer | Le néant |
-| **Qu'est-ce que le bien et le mal ?** | Ce qu'Allah ordonne et interdit | Relatif et changeant |
-| **Quelle est la valeur de l'homme ?** | Vicaire d'Allah sur terre | Animal évolué |
+| 🎯 Point | 📋 Ce qu'il faut retenir | 📝 Preuve |
+|:---|:---|:---|
+| **💭 LE DOUTE** | Le rejeter est la foi pure | Muslim 132 |
+| **🐍 LE MURMURE** | « Qui a créé ton Seigneur ? » : demander refuge et s'arrêter | Al-Bukhari 3276 |
+| **🌱 LA FIṬRA** | Tout enfant naît sur la nature originelle | Ar-Rum 30, Al-Bukhari 1358 |
+| **🌌 LA CAUSE** | Ni de rien, ni par soi-même | At-Tur 35-36, Al-Bukhari 4854, 4023 |
+| **🔭 LES SIGNES** | Dans l'univers et en soi ; un seul Maître | Fussilat 53, Al-Anbiya 22 |
+| **😢 L'ÉPREUVE** | La vie est un test ; le croyant patiente et remercie | Al-Mulk 2, Muslim 2999 |
 
----
-
-## 💡 Réflexion
-
-### Questions pour l'Athée
-
-- Si l'univers n'a pas de sens, pourquoi cherches-tu un sens ?
-- Si tes pensées sont le résultat de réactions chimiques aléatoires, pourquoi leur fais-tu confiance ?
-- S'il n'y a pas de vie après la mort, pourquoi te soucies-tu de quoi que ce soit ?
-- Ne te dérange-t-il pas que l'oppresseur et l'opprimé finiront au même sort : le néant ?
-
----
-
-## 📊 Résumé de la Leçon
-
-| Concept | Explication |
-|---------|-------------|
-| **L'athéisme** | Négation de l'existence d'Allah — position sans preuve |
-| **Ses causes** | Intellectuelles (objections) + psychologiques + morales |
-| **Le problème du mal** | Ce monde est une demeure d'épreuve, non de félicité |
-| **Preuves de l'existence d'Allah** | Création, design, fitra |
-| **Traiter avec l'athée** | Avec sagesse et bonne exhortation |
-
----
-
-## 🎯 Conclusion
-
-<div class="quote-box">
-
-> Allah dit : ﴾Y a-t-il un doute au sujet d'Allah, Créateur des cieux et de la terre ?﴿ [Ibrahim : 10]
-
-**L'athéisme n'est pas une position rationnelle, mais une fuite de la vérité.**
-
-Le musulman conscient :
-- Comprend les objections de son époque
-- Possède des réponses rationnelles et textuelles
-- Traite l'athée avec miséricorde et sagesse
-- Se protège et protège ses enfants
-
-**Allah guide qui Il veut vers le droit chemin.**
-
-</div>
-
----
-
-## 📚 Sources pour Approfondir
-
-| Livre | Auteur |
-|-------|--------|
-| **Mon voyage du doute à la foi** | Mustapha Mahmoud |
-| **L'athéisme, certitude de l'ignorance** | Amr Sherif |
-| **Les preuves de l'existence de Dieu** | Sami Amiri |
-| **Le mythe de l'athéisme** | Amr Sherif |
-
----
-
-Et Allah est plus savant. Que la paix et les bénédictions soient sur notre Prophète Muhammad, sa famille et ses compagnons.
+> 💡 **D'où viennent ces paroles ?** Cette leçon ne cite que le Coran et des hadiths authentiques d'al-Bukhārī et de Muslim. Pour aller plus loin, étudie ces sources auprès d'un maître : rapproche-toi des savants et des enseignants de confiance de ta ville, et pose-leur tes questions. ﴿ Demandez donc aux gens du rappel si vous ne savez pas ﴾ [An-Nahl : 43]
 `;

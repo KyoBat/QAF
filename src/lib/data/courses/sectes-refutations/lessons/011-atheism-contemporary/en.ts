@@ -1,382 +1,157 @@
-export const contentEn = `# 🔬 Contemporary Atheism — Understanding and Responding to It
+/**
+ * Sects and Refutations - Lesson 011: Contemporary atheism
+ * English content — verified version (Qur'an; al-Bukhārī, Muslim)
+ */
 
-## Introduction
+export const contentEn = `# 🌌 Contemporary Atheism — Understanding and Responding to It
 
-In the modern era, atheism has become a global phenomenon infiltrating Muslim societies through the internet and universities. This lesson aims to understand this phenomenon and provide scientific and rational responses.
-
----
-
-# Part 1: Definition and Types of Atheism
-
-## 📜 Identity Card
-
-| Characteristic | Detail |
-|----------------|--------|
-| **Definition** | Denial of the existence of God and the Creator |
-| **Linguistic Origin** | From Greek "atheos" = without god |
-| **Spread** | Western Europe, North America, then the world |
-| **Modern Wave** | 18th-21st century |
-| **Contemporary Figures** | Dawkins, Harris, Hitchens, Dennett |
+> Some Companions come to the Prophet ﷺ, embarrassed. Thoughts cross their minds so grave that they dare not say them aloud. They expect a reproach.
 
 ---
 
-## 📊 Types of Atheism
-
-| Type | Definition | Position |
-|------|------------|----------|
-| **Strong Atheism** | Categorical assertion that God does not exist | Most dangerous |
-| **Weak Atheism** | Non-belief in God without asserting His non-existence | Common |
-| **Agnosticism** | Claiming that knowledge is impossible | Evasion |
-| **Practical Atheism** | Living as if God does not exist | Widespread |
-
----
-
-# Part 2: Causes and Motivations
-
-## 📜 Scene 1: The Story of a Young Muslim
+## 💭 "That Is Pure Faith"
 
 <div class="scene-box">
 
-**Western University, 21st Century**
+**💭 A WORRY CONFESSED**
 
-*Ahmed, a first-year Muslim student, sits in a philosophy lecture.*
+*Abū Hurayrah relates: some of the Companions of the Prophet ﷺ came and asked him: "We find within ourselves things that each of us considers too grave to speak of." He asked: "Have you really felt that?" — "Yes." He said:*
 
-**Professor**: If God exists and is all-powerful and all-good, why does evil exist in the world?
-
-*Ahmed hesitates... he was never taught how to answer.*
-
-**Professor**: This is called "the problem of evil." Either God doesn't exist, or He's not capable, or He's not good.
-
-*After months, Ahmed gradually loses his faith...*
-
-**Ahmed's Friend**: What happened to you?
-
-**Ahmed**: I can't believe in a God who allows all this suffering...
+> **« ذَاكَ صَرِيحُ الإِيمَانِ »**
+> *"That is pure faith."*
+> — Muslim (132)
 
 </div>
 
----
-
-## ⚠️ Main Causes of Atheism
-
-### First: Intellectual Causes
-
-| Objection | Description |
-|-----------|-------------|
-| **The problem of evil** | How does evil coexist with a merciful and all-powerful God? |
-| **Scientism** | Believing that science explains everything without need for a Creator |
-| **Theory of evolution** | Believing it makes the Creator unnecessary |
-| **Plurality of religions** | If religions are multiple, they're all false! |
-
-### Second: Psychological Causes
-
-| Cause | Description |
-|-------|-------------|
-| **Bad experience with religion** | Harsh parents, hypocrisy of religious people |
-| **Desire for freedom** | Getting rid of moral "constraints" |
-| **Pride** | Refusal to submit to any authority |
-| **Social pressure** | In an atheist environment |
-
-### Third: Moral Causes
-
-| Cause | Description |
-|-------|-------------|
-| **Rejection of religious laws** | Especially those related to sexuality and women |
-| **Anger at God** | Due to personal tragedy |
+> 🎯 **Lesson:** the doubt that frightens the believer, and which he rejects, is the sign of a living faith. The Prophet ﷺ did not humiliate those who confessed it to him: he reassured them.
 
 ---
 
-# Part 3: Response to Objections
+## 🐍 "Who Created Your Lord?"
 
-## 🛡️ Response to the Problem of Evil
+The Prophet ﷺ foretold the very question many sceptics ask today, and gave the remedy:
+
+> **« يَأْتِي الشَّيْطَانُ أَحَدَكُمْ فَيَقُولُ مَنْ خَلَقَ كَذَا مَنْ خَلَقَ كَذَا حَتَّى يَقُولَ مَنْ خَلَقَ رَبَّكَ فَإِذَا بَلَغَهُ فَلْيَسْتَعِذْ بِاللَّهِ، وَلْيَنْتَهِ »**
+> *"Satan comes to one of you and says: Who created this? Who created that? until he says: Who created your Lord? When he reaches that, let him seek refuge in Allah and stop."*
+> — Al-Bukhari (3276), Muslim (134)
+
+The chain of "who created?" must stop somewhere: at a Creator who was not created. Pursuing it endlessly is following the whisper, not reason.
+
+---
+
+## 🌱 The Original Nature (Fiṭrah)
+
+> **﴿ فَأَقِمْ وَجْهَكَ لِلدِّينِ حَنِيفًا ۚ فِطْرَتَ اللَّهِ الَّتِي فَطَرَ النَّاسَ عَلَيْهَا ۚ لَا تَبْدِيلَ لِخَلْقِ اللَّهِ ﴾**
+> *"So direct your face toward the religion, inclining to truth. [Adhere to] the fitrah of Allah upon which He has created [all] people. No change should there be in the creation of Allah."* [Ar-Rum : 30]
+
+> **« مَا مِنْ مَوْلُودٍ إِلاَّ يُولَدُ عَلَى الْفِطْرَةِ، فَأَبَوَاهُ يُهَوِّدَانِهِ أَوْ يُنَصِّرَانِهِ أَوْ يُمَجِّسَانِهِ »**
+> *"Every child is born upon the original nature; it is his parents who make him a Jew, a Christian or a Magian."*
+> — Al-Bukhari (1358), Muslim (2658)
+
+Belief in a Creator is not a late invention: it is the starting point. It is the distance from it that is acquired.
+
+---
+
+## 🌌 "My Heart Almost Flew Away"
 
 <div class="scene-box">
 
-**📜 Scene 2: The Wisdom Behind Trials**
+**🌌 A SUNSET PRAYER IN MEDINA**
 
-**Atheist**: If God existed and was merciful, there would be no pain, disease, or injustice!
+*Jubayr ibn Muṭ'im had come to Medina regarding the captives of Badr. He relates: "I heard the Prophet ﷺ recite Sūrat aṭ-Ṭūr in the sunset prayer. When he reached these verses:"*
 
-**Muslim**: Good question. Let me ask you: Is the surgeon who performs a painful operation cruel or merciful?
+> **﴿ أَمْ خُلِقُوا مِنْ غَيْرِ شَيْءٍ أَمْ هُمُ الْخَالِقُونَ ۝ أَمْ خَلَقُوا السَّمَاوَاتِ وَالْأَرْضَ ۚ بَلْ لَا يُوقِنُونَ ﴾**
+> *"Or were they created by nothing, or were they the creators [of themselves]? Or did they create the heavens and the earth? Rather, they are not certain."* [At-Tur : 35-36]
 
-**Atheist**: Merciful, because he wants to heal.
-
-**Muslim**: Exactly! Allah created this world as an abode of trial, not pure bliss. Pain has wisdoms:
-
-| Wisdom | Explanation |
-|--------|-------------|
-| **Trial** | To test the patience of servants |
-| **Expiation** | To erase sins |
-| **Elevation** | To raise ranks |
-| **Reminder** | To return to Allah |
-| **Education** | To develop virtues like patience and compassion |
-
-**Muslim**: The injustice done by humans is the result of their freedom that Allah gave them. Without freedom, humans would have no value.
+*"… my heart almost flew away." And he said: "That was the first time faith settled in my heart."*
+*— Al-Bukhari (4854, 3050, 4023)*
 
 </div>
 
----
-
-## 🛡️ Response to Scientism
-
-<div class="quote-box">
-
-**The Fundamental Error:**
-
-Science answers **"how"** things work, not **"why"** they exist.
-
-| Question | Science | Religion |
-|----------|---------|----------|
-| How does a planet move? | ✅ Gravity | — |
-| Why does the universe exist? | ❌ Doesn't answer | ✅ Allah created it with wisdom |
-| What is the meaning of life? | ❌ Doesn't answer | ✅ Worshipping Allah |
-| What is good and evil? | ❌ Doesn't define | ✅ Divine Law |
-
-**Science and religion don't oppose each other; they complement each other.**
-
-</div>
+Only three possibilities: to have come from nothing, to have created oneself, or to have a Creator. Reason rejects the first two; the third remains.
 
 ---
 
-## 🛡️ Response to the Evolution Objection
+## 🔭 The Signs in the Universe and in Oneself
 
-<div class="scene-box">
+> **﴿ سَنُرِيهِمْ آيَاتِنَا فِي الْآفَاقِ وَفِي أَنْفُسِهِمْ حَتَّىٰ يَتَبَيَّنَ لَهُمْ أَنَّهُ الْحَقُّ ﴾**
+> *"We will show them Our signs in the horizons and within themselves until it becomes clear to them that it is the truth."* [Fussilat : 53]
 
-**📜 Scene 3: Dialogue on Evolution**
+> **﴿ إِنَّ فِي خَلْقِ السَّمَاوَاتِ وَالْأَرْضِ وَاخْتِلَافِ اللَّيْلِ وَالنَّهَارِ لَآيَاتٍ لِأُولِي الْأَلْبَابِ ﴾**
+> *"Indeed, in the creation of the heavens and the earth and the alternation of the night and the day are signs for those of understanding."* [Al 'Imran : 190]
 
-**Atheist**: The theory of evolution proved that man evolved from apes without needing a Creator!
+And the order of the universe bears witness to one single Master:
 
-**Muslim**: Let's distinguish several things:
-
-| Concept | Position |
-|---------|----------|
-| **Micro-evolution** (small changes within a species) | ✅ Scientifically observed |
-| **Macro-evolution** (one species transforms into another) | ⚠️ Theory without definitive proof |
-| **The origin of man from Adam** | ✅ Established Islamic belief |
-
-**Muslim**: And even if we assume the validity of full evolution, who established the laws of evolution? Who created the first cell? Blind chance doesn't produce order!
-
-**Atheist**: Nature...
-
-**Muslim**: Nature is not a conscious agent. You just replaced the word "Allah" with the word "nature"!
-
-</div>
+> **﴿ لَوْ كَانَ فِيهِمَا آلِهَةٌ إِلَّا اللَّهُ لَفَسَدَتَا ﴾**
+> *"Had there been within the heavens and earth gods besides Allah, they both would have been ruined."* [Al-Anbiya : 22]
 
 ---
 
-# Part 4: Proofs of Allah's Existence
+## ⏳ "Nothing Destroys Us Except Time"
 
-## 📜 Rational Proofs
+Materialism is not new. The Qur'an reports the words of those who already professed it:
 
-### 1. The Proof of Creation
+> **﴿ وَقَالُوا مَا هِيَ إِلَّا حَيَاتُنَا الدُّنْيَا نَمُوتُ وَنَحْيَا وَمَا يُهْلِكُنَا إِلَّا الدَّهْرُ ۚ وَمَا لَهُمْ بِذَٰلِكَ مِنْ عِلْمٍ ۖ إِنْ هُمْ إِلَّا يَظُنُّونَ ﴾**
+> *"And they say, 'There is not but our worldly life; we die and live, and nothing destroys us except time.' And they have of that no knowledge; they are only assuming."* [Al-Jathiyah : 24]
 
-> Allah says: ﴾Were they created from nothing, or are they the creators? Did they create the heavens and the earth? No, they are not certain.﴿ [At-Tur: 35-36]
+The Qur'an does not answer them with an insult, but with a demand: **"they have of that no knowledge"**. And Allah says, in a hadith qudsī:
 
-<div class="quote-box">
-
-**Jubayr ibn Mut'im said:**
-
-I heard the Prophet ﷺ recite this verse, and my heart nearly flew away! And I was then a polytheist.
-
-**Logical Analysis:**
-
-| Possibility | Judgment |
-|-------------|----------|
-| They came from nothing | ❌ Rationally impossible |
-| They created themselves | ❌ Impossible (how can the non-existent create itself?) |
-| A Creator created them | ✅ The only possibility |
-
-</div>
-
-### 2. The Proof of Precision and Design
-
-> Allah says: ﴾This is the work of Allah, who has perfected everything.﴿ [An-Naml: 88]
-
-<div class="quote-box">
-
-**Examples from the Universe:**
-
-| Phenomenon | Precision |
-|------------|-----------|
-| **A single cell** | Contains information filling 1000 encyclopedias |
-| **The human eye** | 130 million light-sensitive cells |
-| **Cosmic constants** | If they changed by 1%, life wouldn't exist |
-| **The water cycle** | A complete integrated system |
-
-**It's inconceivable that blind chance produced all this precision!**
-
-</div>
-
-### 3. The Proof of Fitra (Innate Nature)
-
-> The Prophet ﷺ said: "Every newborn is born on the fitra; it is their parents who make them Jewish, Christian, or Magian." [Al-Bukhari]
-
-<div class="quote-box">
-
-**Fitra = The innate disposition to believe**
-
-| Observation | Meaning |
-|-------------|---------|
-| Humans turn to a "higher power" in adversity | Faith is ingrained in them |
-| All civilizations believed in a god | It's not coincidence |
-| Children ask "Who made this?" | The sound fitra |
-| Atheism requires teaching, faith is innate | Proof of faith's authenticity |
-
-</div>
+> **« يُؤْذِينِي ابْنُ آدَمَ، يَسُبُّ الدَّهْرَ وَأَنَا الدَّهْرُ، بِيَدِي الأَمْرُ، أُقَلِّبُ اللَّيْلَ وَالنَّهَارَ »**
+> *"The son of Adam offends Me: he curses time, while I am [the Master of] time; the command is in My hand, I alternate the night and the day."*
+> — Al-Bukhari (4826)
 
 ---
 
-# Part 5: How to Deal with Atheists?
+## 😢 And Suffering?
 
-## 📋 The Correct Methodology
+The most frequent question: why evil, if God exists? The Qur'an answers that life is a test, not a place of final reward:
 
-| Principle | Application |
-|-----------|-------------|
-| **Wisdom and good exhortation** | Don't insult or belittle |
-| **Understand the real cause** | Is it an intellectual objection or psychological problem? |
-| **Gradual approach** | Start with what's most important |
-| **Sincerity** | Want to guide them, not defeat them |
-| **Supplication** | Guidance is in Allah's hands |
+> **﴿ الَّذِي خَلَقَ الْمَوْتَ وَالْحَيَاةَ لِيَبْلُوَكُمْ أَيُّكُمْ أَحْسَنُ عَمَلًا ﴾**
+> *"[He] who created death and life to test you [as to] which of you is best in deed"* [Al-Mulk : 2]
 
----
+> **« عَجَبًا لأَمْرِ الْمُؤْمِنِ إِنَّ أَمْرَهُ كُلَّهُ خَيْرٌ وَلَيْسَ ذَاكَ لأَحَدٍ إِلاَّ لِلْمُؤْمِنِ إِنْ أَصَابَتْهُ سَرَّاءُ شَكَرَ فَكَانَ خَيْرًا لَهُ وَإِنْ أَصَابَتْهُ ضَرَّاءُ صَبَرَ فَكَانَ خَيْرًا لَهُ »**
+> *"How wonderful is the affair of the believer! All of it is good for him, and that is for no one but the believer: if good fortune comes to him, he is grateful, and that is good for him; if hardship befalls him, he is patient, and that is good for him."*
+> — Muslim (2999)
 
-## 📜 Scene 4: A Successful Dialogue
-
-<div class="scene-box">
-
-**A Muslim meets a former atheist who returned to faith**
-
-**Muslim**: What brought you back to Islam?
-
-**The Repentant**: Three things:
-
-1. **A sincere Muslim** who treated me with respect without declaring me a disbeliever
-2. **Real questions** he asked me: Where did the universe come from? What is the meaning of your life?
-3. **The inner void** — Atheism didn't give me peace
-
-**The Repentant**: I realized that atheism doesn't offer answers; it takes them away. No meaning, no purpose, no stable morality.
-
-**Muslim**: Praise be to Allah for your guidance.
-
-</div>
+> **« مَنْ يُرِدِ اللَّهُ بِهِ خَيْرًا يُصِبْ مِنْهُ »**
+> *"Whomever Allah wishes good for, He afflicts him with trials."*
+> — Al-Bukhari (5645)
 
 ---
 
-## ⚠️ Mistakes to Avoid
+## 🗺️ Answering With Wisdom
 
-| Mistake | Why is it a mistake? |
-|---------|----------------------|
-| **Declaring them disbeliever directly** | They might be ignorant or have a misinterpretation |
-| **Mockery and insults** | Pushes them further away |
-| **Sterile debate** | Without knowledge, it harms |
-| **Despairing of them** | Guidance is always in Allah's hands |
+| The doubt | The answer | Proof |
+|:--|:--|:--|
+| **"I have thoughts that frighten me"** | Rejecting them is a sign of faith | Muslim 132 |
+| **"Who created God?"** | The chain stops at the uncreated Creator; seek refuge in Allah | Al-Bukhari 3276 |
+| **"Everything came from nothing"** | From nothing, or from oneself, or from a Creator | At-Tur 35-36 |
+| **"Only matter and time exist"** | An assumption without knowledge | Al-Jathiyah 24 |
+| **"Why suffering?"** | Life is a test; everything is good for the believer | Al-Mulk 2, Muslim 2999 |
 
----
-
-# Part 6: Protecting the Youth
-
-## 📋 How to Protect Our Children?
-
-| Method | Application |
-|--------|-------------|
-| **Teach creed early** | With age-appropriate methods |
-| **Answer their questions** | Don't ignore their inquiries |
-| **Build trust** | So they talk to us about their doubts |
-| **Familiarize them with objections in advance** | With their answers, before they hear them from others |
-| **Virtuous example** | A Muslim balanced intellectually and behaviorally |
+And the method of lesson 10 applies: listen, answer with gentleness and with the best argument.
 
 ---
 
-# Part 7: Atheism and Morality
+## 🤲 Supplication
 
-## 📜 Scene 5: Where Does Morality Come From?
+The prayer of those of understanding who reflect on creation:
 
-<div class="scene-box">
-
-**Dialogue on Morality**
-
-**Muslim**: If there is no God, where does morality come from?
-
-**Atheist**: From evolution and society!
-
-**Muslim**: So morality is relative and changes with society?
-
-**Atheist**: Yes...
-
-**Muslim**: Then why do you criticize "injustice"? Maybe in another society, injustice is "good"!
-
-**Atheist** *(silent)*...
-
-**Muslim**: Without a stable reference (God), there is no real good and evil. Just opinions!
-
-</div>
+> **﴿ رَبَّنَا مَا خَلَقْتَ هَٰذَا بَاطِلًا سُبْحَانَكَ فَقِنَا عَذَابَ النَّارِ ﴾**
+> *"Our Lord, You did not create this aimlessly; exalted are You [above such a thing]; then protect us from the punishment of the Fire."* [Al 'Imran : 191]
 
 ---
 
-## 📊 Comparison: Islam vs Atheism
+## 🗺️ Mind Map: Lesson Summary
 
-| Question | Islam | Atheism |
-|----------|-------|---------|
-| **Where do you come from?** | Allah created you | Blind chance |
-| **Why are you here?** | To worship Allah | No meaning |
-| **Where are you going?** | Paradise or Hell | Nothingness |
-| **What is good and evil?** | What Allah commands and forbids | Relative and changing |
-| **What is man's value?** | Allah's vicegerent on earth | Evolved animal |
+| 🎯 Point | 📋 What to remember | 📝 Proof |
+|:---|:---|:---|
+| **💭 THE DOUBT** | Rejecting it is pure faith | Muslim 132 |
+| **🐍 THE WHISPER** | "Who created your Lord?": seek refuge and stop | Al-Bukhari 3276 |
+| **🌱 THE FIṬRAH** | Every child is born upon the original nature | Ar-Rum 30, Al-Bukhari 1358 |
+| **🌌 THE CAUSE** | Neither from nothing, nor by oneself | At-Tur 35-36, Al-Bukhari 4854, 4023 |
+| **🔭 THE SIGNS** | In the universe and in oneself; one single Master | Fussilat 53, Al-Anbiya 22 |
+| **😢 THE TEST** | Life is a test; the believer is patient and grateful | Al-Mulk 2, Muslim 2999 |
 
----
-
-## 💡 Reflection
-
-### Questions for the Atheist
-
-- If the universe has no meaning, why do you search for meaning?
-- If your thoughts are the result of random chemical reactions, why do you trust them?
-- If there is no life after death, why do you care about anything?
-- Doesn't it bother you that the oppressor and the oppressed will end up with the same fate: nothingness?
-
----
-
-## 📊 Lesson Summary
-
-| Concept | Explanation |
-|---------|-------------|
-| **Atheism** | Denial of Allah's existence — position without proof |
-| **Its causes** | Intellectual (objections) + psychological + moral |
-| **The problem of evil** | This world is an abode of trial, not bliss |
-| **Proofs of Allah's existence** | Creation, design, fitra |
-| **Dealing with atheists** | With wisdom and good exhortation |
-
----
-
-## 🎯 Conclusion
-
-<div class="quote-box">
-
-> Allah says: ﴾Is there doubt about Allah, Creator of the heavens and the earth?﴿ [Ibrahim: 10]
-
-**Atheism is not a rational position, but an escape from truth.**
-
-The aware Muslim:
-- Understands the objections of their era
-- Possesses rational and textual answers
-- Treats the atheist with mercy and wisdom
-- Protects themselves and their children
-
-**Allah guides whom He wills to the straight path.**
-
-</div>
-
----
-
-## 📚 Sources for Further Reading
-
-| Book | Author |
-|------|--------|
-| **My Journey from Doubt to Faith** | Mustapha Mahmoud |
-| **Atheism, the Arrogance of Ignorance** | Amr Sherif |
-| **Proofs of God's Existence** | Sami Amiri |
-| **The Myth of Atheism** | Amr Sherif |
-
----
-
-And Allah knows best. May peace and blessings be upon our Prophet Muhammad, his family, and his companions.
+> 💡 **Where do these words come from?** This lesson cites only the Qur'an and authentic hadiths from al-Bukhārī and Muslim. To go further, study these sources with a teacher: draw close to the scholars and trusted teachers of your town, and put your questions to them. ﴿ So ask the people of the message if you do not know ﴾ [An-Nahl : 43]
 `;
