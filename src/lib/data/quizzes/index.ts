@@ -24,6 +24,8 @@ import quizFondementsFoi from './aqeedah/quiz-fondements-foi';
 export { quizFondementsFoi };
 import quizAqeedahAvancee from './aqeedah/quiz-aqeedah-avancee';
 export { quizAqeedahAvancee };
+import quizAqeedahNiveau2 from './aqeedah/quiz-aqeedah-niveau-2';
+export { quizAqeedahNiveau2 };
 
 // Quizzes - Siyam (Jeûne)
 import quizRamadan from './siyam/quiz-ramadan';
@@ -85,6 +87,7 @@ const allQuizzes: Quiz[] = [
   quizMuamalat,
   // Aqeedah
   quizFondementsFoi,
+  quizAqeedahNiveau2,
   quizAqeedahAvancee,
   // Siyam
   quizRamadan,
