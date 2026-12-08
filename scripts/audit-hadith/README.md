@@ -37,7 +37,11 @@ python3 turath.py livres                             # alias : muslim (avec la M
                                                      # bukhari (titres de chapitres), ibnsalah,
                                                      # nukhba, nuzha, siyar, mizan, maqasid, mawduat
                                                      # jami (Ibn Rajab), fath, nawawi (Sharh Muslim),
-                                                     # adhkar, ahmad (avec al-Arna'ut), tabarani
+                                                     # adhkar, ahmad (avec al-Arna'ut), tabarani ;
+                                                     # usul : waraqat, risala, rawda, mustasfa,
+                                                     # itisam, muwafaqat, ashbah, furuq, khaldun,
+                                                     # manaqib, tarikhbaghdad, jamibayan, masail,
+                                                     # marifa, ikhtilaf
 ```
 
 `prune.py` : suppressions identiques dans les trois langues, par position (section, ligne

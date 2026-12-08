@@ -1,350 +1,154 @@
 /**
- * Usul al-Fiqh - Leçon 005 : Le Qiyas (L'Analogie)
- * Contenu en français - Version immersive
+ * Usul al-Fiqh - Leçon 005 : L'Analogie (Qiyās)
+ * Contenu en français : scène authentique, définitions citées de leur ouvrage
  */
 
-export const contentFr = `# 🔗 Le Qiyas — La Quatrième Source de la Législation
+export const contentFr = `# 🔗 Le Qiyās (L'Analogie) — Relier l'Inconnu au Connu
 
-> **﴿ Tirez-en une leçon, ô vous qui êtes doués de clairvoyance ﴾**
->
-> — **[Al-Hashr : 2]**
+> Un homme des Banū Fazāra arrive, troublé, auprès du Messager d'Allah ﷺ : *« Ma femme a mis au monde un garçon noir, et je ne le reconnais pas comme mien. »* Le Prophète ﷺ ne lui fait pas de sermon. Il lui demande : *« As-tu des chameaux ? — Oui. — De quelle couleur sont-ils ? — Roux. — Y en a-t-il de couleur cendrée parmi eux ? — Oui, il y en a. — D'où cela leur vient-il, selon toi ? — Ô Messager d'Allah, une ascendance qui ressort. — Et celui-ci, c'est peut-être aussi une ascendance qui ressort. »* Et il ne lui permit pas de renier l'enfant (al-Bukhārī 5305, 7314 ; Muslim 1500).
 
----
-
-## 📖 Introduction
-
-### 📜 Scène : Omar et le Nabidh
-
-> **Médine, à l'époque de Omar ibn al-Khattab...**
->
-> Un homme vint demander le statut du **nabidh de dattes** — est-il interdit comme le vin ?
->
-> **Omar** — qu'Allah l'agrée — réfléchit puis dit :
->
-> **« Le vin est interdit parce qu'il enivre... et le nabidh, s'il enivre, est comme lui ! »**
->
-> L'homme dit : *« Mais il n'est pas fait de raisin ! »*
->
-> Omar répondit :
->
-> **« La cause est l'ivresse — pas la matière première ! »**
-
-> 🎯 **Voici le Qiyas — rattacher un cas à un autre en raison d'une cause commune !**
+L'homme connaissait ses chameaux. Le Prophète ﷺ l'a fait passer de ce qu'il savait à ce qu'il ignorait. Al-Bukhārī range ce hadith sous le chapitre : *« Celui qui compare un cas connu à un cas clair dont Allah a exposé le statut, pour faire comprendre celui qui interroge »*.
 
 ---
 
-### 📜 Scène : Mu'adh Fait l'Ijtihad
+## 📖 Définition du Qiyās
 
-> Lorsque le Prophète ﷺ envoya **Mu'adh** au Yémen, il lui demanda :
->
-> **« Sur quelle base jugeras-tu ? »**
->
-> Il dit : *« Selon le Livre d'Allah. »*
->
-> **« Et si tu ne trouves pas ? »**
->
-> Il dit : *« Selon la Sunna du Messager d'Allah. »*
->
-> **« Et si tu ne trouves pas ? »**
->
-> Il dit : *« Je ferai l'effort de réflexion de mon mieux. »*
->
-> Et le Prophète ﷺ approuva.
+### Chez al-Juwaynī
 
-> 💡 **L'ijtihad par la raison inclut le Qiyas.**
+> **« القياس رد الفرع إلى الأصل بعلة تجمعهما في الحكم »**
+>
+> *« L'analogie consiste à ramener la branche au fondement, par une cause qui les réunit dans le statut. »*
+>
+> — al-Juwaynī, *al-Waraqāt*
+
+### Chez ash-Shāfi'ī
+
+On demanda à ash-Shāfi'ī si l'analogie et l'effort d'interprétation (*ijtihād*) étaient deux choses différentes. Il répondit :
+
+> **« هما اسمان لمعنى واحد »**
+>
+> *« Ce sont deux noms pour une même réalité. »*
+>
+> — ash-Shāfi'ī, *ar-Risāla* (§ 1324)
+
+Et il explique : *« Pour tout ce qui arrive à un musulman, il existe un statut qui s'impose, ou une indication sur le chemin de la vérité. S'il y a un statut, il doit le suivre ; s'il n'y en a pas de précis, on cherche l'indication par l'effort d'interprétation, et l'effort d'interprétation, c'est l'analogie. »* (§ 1326)
 
 ---
 
-## 📖 Définition du Qiyas
+## 📊 Les Quatre Piliers
 
-### Linguistiquement
+La définition d'al-Juwaynī contient quatre éléments, et il donne une condition pour chacun (*al-Waraqāt*) :
 
-| Terme | Signification |
-|-------|---------------|
-| **Qiyas** | Mesurer, comparer |
-| Exemple | J'ai mesuré le tissu avec le bras |
+| Pilier | Rôle | Condition selon al-Juwaynī |
+|--------|------|----------------------------|
+| 🏛️ **Al-Aṣl** (le fondement) | Le cas dont le statut est établi par un texte | *« Qu'il soit établi par une preuve sur laquelle les deux parties s'accordent »* |
+| 🌿 **Al-Far'** (la branche) | Le cas nouveau | *« Qu'il soit approprié au fondement »* |
+| 🔑 **Al-'Illa** (la cause) | Ce qui justifie le statut | *« Qu'elle s'applique à tous ses cas, sans être contredite ni dans les mots ni dans le sens »* |
+| ⚖️ **Al-Ḥukm** (le statut) | Ce que l'on transfère | *« Qu'il suive la cause : là où la cause existe, le statut existe »* |
 
-### Techniquement
+### Exemple : le vœu d'une mère
 
-> **Le Qiyas** : Rattacher un **cas nouveau (far')** à un **cas original (asl)** dans son statut, en raison d'une **cause ('illa)** commune entre eux.
+Une femme vint trouver le Prophète ﷺ : *« Ma mère avait fait le vœu d'accomplir le pèlerinage, et elle est morte avant de l'accomplir. Dois-je le faire à sa place ? »* Il répondit :
 
-### En Résumé
+> **« نَعَمْ حُجِّي عَنْهَا، أَرَأَيْتِ لَوْ كَانَ عَلَى أُمِّكِ دَيْنٌ أَكُنْتِ قَاضِيَتَهُ ؟ »** قَالَتْ : نَعَمْ. فَقَالَ : **« فَاقْضُوا الَّذِي لَهُ، فَإِنَّ اللَّهَ أَحَقُّ بِالْوَفَاءِ »**
+>
+> *« Oui, fais-le à sa place. Dis-moi : si ta mère avait eu une dette, l'aurais-tu payée ? » Elle dit : « Oui. » Il dit : « Alors acquittez ce qui revient à Allah, car Allah a plus de droit à ce qu'on s'acquitte envers Lui. »*
+>
+> — **[Al-Bukhari (7315)]**
 
-| Terme | Explication |
-|-------|-------------|
-| 🌳 L'original (Asl) | Le cas mentionné dans le texte |
-| 🌱 Le nouveau cas (Far') | Le nouveau cas à statuer |
-| ⚖️ Le statut (Hukm) | Ce qui est établi pour l'original |
-| 🔑 La cause ('Illa) | La raison commune |
+| Pilier | Dans le hadith |
+|--------|----------------|
+| 🏛️ Fondement | La dette envers une personne |
+| 🌿 Branche | Le pèlerinage voué à Allah |
+| 🔑 Cause | Une dette qui reste due après la mort |
+| ⚖️ Statut | On s'en acquitte pour le défunt |
+
+> 💡 *« Allah a plus de droit »* : la cause est encore plus forte dans la branche que dans le fondement.
 
 ---
 
-## ⚖️ L'Autorité du Qiyas
+## 🔑 La Cause ('Illa) — le Cœur de l'Analogie
 
-### La Preuve du Coran
+### Ce qu'elle est
 
-| Verset | Indication |
-|--------|------------|
-| ﴿ Tirez-en une leçon (i'tabirou) ﴾ | L'i'tibar = le Qiyas |
-| ﴿ Ne méditez-vous pas le Coran ? ﴾ | La méditation implique l'examen des causes |
+Al-Juwaynī : **« والعلة هي الجالبة للحكم »** — *« La cause est ce qui amène le statut. »* (*al-Waraqāt*)
 
-### La Preuve de la Sunna
+### Comment la reconnaître ?
 
-> Le Prophète ﷺ fut interrogé sur le baiser du jeûneur.
+Parfois le texte la donne ; parfois on la comprend parce que le statut est attaché à une qualité. Ibn Qudāma donne cet exemple (*Rawḍat an-Nāẓir*) :
+
+> **﴿ وَالسَّارِقُ وَالسَّارِقَةُ فَاقْطَعُوا أَيْدِيَهُمَا ﴾**
 >
-> Il dit :
+> *« Le voleur et la voleuse, à tous deux coupez la main »*
 >
-> **« Que penserais-tu si tu te rinçais la bouche avec de l'eau puis la recrachais, cela te nuirait-il ? »**
->
-> L'homme dit : Non.
->
-> Le Prophète ﷺ dit : **« Alors pourquoi t'inquiètes-tu ? »**
+> — **[Al-Ma'idah : 38]**
 
-> 💡 **Le Prophète ﷺ a fait l'analogie entre le baiser et le rinçage — tous deux sont des préliminaires qui n'entraînent pas la rupture.**
-
-### La Pratique des Compagnons
-
-> Les Compagnons ont utilisé le Qiyas dans de nombreuses questions :
->
-> - L'analogie du nabidh sur le vin
-> - L'analogie du meurtrier pour l'héritage sur le meurtrier pour le testament
+Il explique : *« On en comprend que le vol est la cause, sans que cela soit dit expressément ; on le saisit d'abord par le sens général des paroles. »*
 
 ---
 
-## 📊 Les Piliers du Qiyas
+## 📊 Les Sortes d'Analogie
 
-### Les Quatre Piliers
+### Chez al-Juwaynī
 
-| Pilier | Définition | Exemple |
-|--------|------------|---------|
-| 1️⃣ L'original (Asl) | Le cas comparé | Le vin |
-| 2️⃣ Le nouveau cas (Far') | Le cas à comparer | Le nabidh |
-| 3️⃣ Le statut (Hukm) | Le statut de l'original | L'interdiction |
-| 4️⃣ La cause ('Illa) | La raison commune | L'ivresse |
+| Sorte | Définition d'al-Juwaynī (*al-Waraqāt*) |
+|-------|----------------------------------------|
+| 1️⃣ **Qiyās al-'illa** | *« Celle où la cause impose le statut »* |
+| 2️⃣ **Qiyās ad-dalāla** | *« Tirer argument de l'un des deux semblables pour l'autre : la cause indique le statut sans l'imposer »* |
+| 3️⃣ **Qiyās ash-shabah** | *« La branche hésite entre deux fondements »* ; on ne s'y résout *« que si l'on ne peut pas recourir aux précédentes »* |
 
-### Exemple Appliqué
+### Le cas « à plus forte raison »
 
-| Pilier | Dans l'exemple de l'usure |
-|--------|---------------------------|
-| 🌳 L'original | Le blé (mentionné dans le hadith) |
-| 🌱 Le nouveau cas | Le riz |
-| ⚖️ Le statut | L'interdiction de l'usure |
-| 🔑 La cause | Le fait d'être mesuré et comestible (selon certains) |
+Ibn Qudāma décrit le fait de *« comprendre le statut de ce qui n'est pas dit à partir de ce qui est dit, quand la raison s'y trouve à plus forte raison »*, et il donne cet exemple : comprendre l'interdiction d'insulter et de frapper ses parents à partir du verset (*Rawḍat an-Nāẓir*) :
 
----
-
-## 🔑 La Cause ('Illa) — Le Cœur du Qiyas
-
-### Définition de la Cause
-
-> **La 'Illa** : Le critère précis et apparent sur lequel le statut est fondé.
-
-### Conditions de la Cause
-
-| Condition | Explication |
-|-----------|-------------|
-| 1️⃣ Précise | Ne varie pas selon les personnes |
-| 2️⃣ Apparente | Peut être vérifiée |
-| 3️⃣ Appropriée | Convient pour fonder le statut |
-| 4️⃣ Transitive | Présente dans le nouveau cas |
-
-### Comment Identifier la Cause ?
-
-| Méthode | Exemple |
-|---------|---------|
-| 📜 Texte explicite | « Le vin est interdit car il enivre » |
-| 🔍 Indication | Le contexte indique la cause |
-| 🧠 Déduction | Le savant la déduit par analyse |
-
----
-
-## 📊 Types de Qiyas
-
-### 1️⃣ Qiyas Al-Awla (A Fortiori)
-
-| Définition | Exemple |
-|------------|---------|
-| Le nouveau cas est plus fort que l'original | Frapper les parents est interdit par analogie avec « Ne leur dis pas "ouf" » |
-| Si le moindre est interdit, le plus grand l'est davantage | |
-
-### 2️⃣ Qiyas Al-Musawi (Par Égalité)
-
-| Définition | Exemple |
-|------------|---------|
-| Les deux cas sont égaux dans la cause | L'analogie du nabidh sur le vin |
-| La cause est identique dans les deux | |
-
-### 3️⃣ Qiyas Al-Adna (Par Infériorité)
-
-| Définition | Exemple |
-|------------|---------|
-| Le nouveau cas est plus faible que l'original | Ce type est plus discuté |
-| La cause est moins forte dans le nouveau cas | |
-
----
-
-## ⚠️ Conditions du Qiyas
-
-### Conditions de l'Original
-
-| Condition | Explication |
-|-----------|-------------|
-| 1️⃣ | Le statut doit être établi par le Coran, la Sunna ou le Consensus |
-| 2️⃣ | Le statut ne doit pas être spécifique à l'original |
-| 3️⃣ | La cause doit être identifiable |
-
-### Conditions du Nouveau Cas
-
-| Condition | Explication |
-|-----------|-------------|
-| 1️⃣ | Pas de texte direct le concernant |
-| 2️⃣ | La cause existe en lui |
-| 3️⃣ | Ne pas contredire un texte |
-
-### Conditions de la Cause
-
-| Condition | Explication |
-|-----------|-------------|
-| 1️⃣ | Précise et stable |
-| 2️⃣ | Appropriée au statut |
-| 3️⃣ | Transitive au nouveau cas |
-
----
-
-## 📜 Histoire : L'Imam Ash-Shafi'i et le Qiyas
-
-### Son Importance
-
-> **L'Imam Ash-Shafi'i** a consacré une grande partie de sa Risala au Qiyas.
+> **﴿ فَلَا تَقُلْ لَهُمَا أُفٍّ ﴾**
 >
-> Il dit :
+> *« alors ne leur dis point: «Fi!» et ne les brusque pas, mais adresse-leur des paroles respectueuses. »*
 >
-> **« Tout événement qui touche un musulman a un statut obligatoire ou une indication vers la vérité. S'il y a un texte, on le suit. Sinon, on le cherche par l'ijtihad, et l'ijtihad c'est le Qiyas. »**
+> — **[Al-Isra' : 23]**
 
 ---
 
-## 🎯 Cas Contemporains
+## ⚠️ Pas d'Analogie Face à un Texte
 
-### 💊 Cas 1 : Les Drogues
+| Règle | Source |
+|-------|--------|
+| 📜 L'analogie intervient quand aucun statut précis n'existe | Ash-Shāfi'ī : *« S'il y a un statut, il doit le suivre ; s'il n'y en a pas de précis, on cherche l'indication par l'effort d'interprétation »* (*ar-Risāla*, § 1326) |
+| 🔢 Le texte passe avant l'analogie | Al-Juwaynī : on fait passer *« le texte avant l'analogie, et l'analogie claire avant l'analogie cachée »* (*al-Waraqāt*, ordre des preuves) |
 
-> **Situation** : Les drogues (héroïne, cocaïne, etc.) ne sont pas mentionnées dans le Coran.
+---
 
-**❓ Quel est leur statut ?**
+## 🎯 Exercice : Trouve les Quatre Piliers
+
+### Cas 1 : Les chameaux cendrés
+
+Reprends la scène du début (al-Bukhārī 7314).
 
 <details>
 <summary>📜 Cliquez pour la réponse</summary>
 
-**Application du Qiyas :**
-
-| Pilier | Application |
-|--------|-------------|
-| 🌳 Original | Le vin |
-| 🌱 Nouveau cas | Les drogues |
-| ⚖️ Statut | L'interdiction |
-| 🔑 Cause | L'altération de la raison (ivresse) |
-
-> 💡 **Les drogues sont interdites par analogie — même cause !**
+| Pilier | Dans le hadith |
+|--------|----------------|
+| 🏛️ Fondement | Le chamelon cendré né de chameaux roux |
+| 🌿 Branche | L'enfant noir né de parents qui ne le sont pas |
+| 🔑 Cause | *« Une ascendance qui ressort »* |
+| ⚖️ Statut | La différence de couleur ne prouve rien : l'enfant reste rattaché à son père |
 
 </details>
 
----
+### Cas 2 : Les billets de banque
 
-### 💰 Cas 2 : L'Usure sur les Monnaies Modernes
-
-> **Situation** : Le hadith mentionne l'or et l'argent. Les billets de banque sont-ils concernés ?
-
-**❓ L'usure s'applique-t-elle ?**
+L'Académie internationale du fiqh islamique a décidé que les monnaies de papier *« sont des monnaies conventionnelles qui ont pleinement la qualité de monnaie (thamaniyya), et qu'elles ont les statuts légaux établis pour l'or et l'argent quant au riba, à la zakat, au salam et à leurs autres règles »* (résolution n° 21 (3/9), 3ᵉ session, Amman, 1986).
 
 <details>
 <summary>📜 Cliquez pour la réponse</summary>
 
-**Application du Qiyas :**
-
-| Pilier | Application |
-|--------|-------------|
-| 🌳 Original | L'or et l'argent |
-| 🌱 Nouveau cas | Les billets de banque |
-| ⚖️ Statut | L'interdiction de l'usure |
-| 🔑 Cause | La fonction monétaire (thamaniyya) |
-
-> 💡 **La majorité des savants contemporains : les billets ont le même statut !**
-
-</details>
-
----
-
-### 🚬 Cas 3 : La Cigarette
-
-> **Situation** : Le tabac n'existait pas à l'époque du Prophète ﷺ.
-
-**❓ Quel est son statut ?**
-
-<details>
-<summary>📜 Cliquez pour la réponse</summary>
-
-**Plusieurs approches :**
-
-| Approche | Résultat |
-|----------|----------|
-| 🔗 Qiyas sur les substances nocives | Interdit car nuisible |
-| 📜 Règle « Pas de nuisance » | Interdit |
-| ⚖️ Avis majoritaire contemporain | Interdit ou fortement détestable |
-
-> 💡 **Le Qiyas et les règles générales convergent !**
-
-</details>
-
----
-
-### 🧬 Cas 4 : Le Clonage Humain
-
-> **Situation** : Le clonage humain est une technologie nouvelle.
-
-**❓ Quel est son statut ?**
-
-<details>
-<summary>📜 Cliquez pour la réponse</summary>
-
-**Analyse par plusieurs principes :**
-
-| Principe | Application |
-|----------|-------------|
-| 🚫 Changement de la création d'Allah | Indiqué comme interdit |
-| ⚠️ Corruption des lignages | Contre la préservation de la filiation |
-| 🔬 Dommages potentiels | Principe de précaution |
-
-| Verdict | Les académies de fiqh |
-|---------|----------------------|
-| 🔴 Interdit | Consensus des académies contemporaines |
-
-> 💡 **L'interdiction vient de plusieurs causes convergentes !**
-
-</details>
-
----
-
-### 📱 Cas 5 : La Vente de Logiciels Piratés
-
-> **Situation** : Quelqu'un vend des copies piratées de logiciels.
-
-**❓ Quel est le statut ?**
-
-<details>
-<summary>📜 Cliquez pour la réponse</summary>
-
-**Analyse :**
-
-| Élément | Application |
-|---------|-------------|
-| 📜 Droits d'auteur | Propriété intellectuelle reconnue |
-| 🔗 Qiyas | Comme voler un bien physique |
-| ⚖️ Règle | « Pas de nuisance ni de dommage » |
-
-| Verdict | Explication |
-|---------|-------------|
-| 🔴 Interdit | C'est une forme de vol |
-
-> 💡 **Le Qiyas élargit les règles aux nouvelles réalités !**
+| Pilier | Dans la résolution |
+|--------|--------------------|
+| 🏛️ Fondement | L'or et l'argent, dont la Sunna a fixé les règles de l'échange : *« L'or contre l'or, l'argent contre l'argent… »* (Muslim 1587) |
+| 🌿 Branche | Les billets de banque |
+| 🔑 Cause | La qualité de monnaie (*thamaniyya*), que la résolution leur reconnaît « pleinement » |
+| ⚖️ Statut | Les règles de l'or et de l'argent : riba, zakat, salam |
 
 </details>
 
@@ -352,11 +156,7 @@ export const contentFr = `# 🔗 Le Qiyas — La Quatrième Source de la Législ
 
 ## 💭 Réflexion
 
-> **L'Imam Ash-Shafi'i** dit :
->
-> **« Le Qiyas est l'effort de recherche de la vérité selon les indications des textes. »**
-
-> 🎯 **Le Qiyas n'est pas une opinion arbitraire — c'est une méthodologie rigoureuse basée sur les textes !**
+Le Prophète ﷺ aurait pu répondre au Bédouin par un ordre. Il a préféré lui faire trouver la réponse lui-même, à partir de ses propres chameaux. L'analogie n'est pas une invention de juristes : c'est une manière d'enseigner que le Prophète ﷺ a pratiquée.
 
 ---
 
@@ -364,9 +164,27 @@ export const contentFr = `# 🔗 Le Qiyas — La Quatrième Source de la Législ
 
 | Concept | Explication |
 |---------|-------------|
-| 🎯 Définition | Rattacher un nouveau cas à un original pour une cause commune |
-| ⚖️ Place | Quatrième source de législation |
-| 📊 Piliers | Original, nouveau cas, statut, cause |
-| 🔑 Clé | L'identification de la cause |
-| 📋 Types | A fortiori, par égalité, par infériorité |
+| 🎯 Définition | Ramener la branche au fondement par une cause qui les réunit dans le statut (al-Juwaynī) |
+| 🔗 Ijtihād | Deux noms pour une même réalité (ash-Shāfi'ī) |
+| 📊 Piliers | Fondement, branche, cause, statut |
+| 🔑 Cause | Ce qui amène le statut (al-Juwaynī) |
+| 📋 Sortes | Cause, indication, ressemblance (al-Juwaynī) ; « à plus forte raison » (Ibn Qudāma) |
+| ⚠️ Limite | Le texte passe avant l'analogie |
+
+---
+
+## 📚 Sources et Références
+
+| Ouvrage | Auteur |
+|---------|--------|
+| **Sahih Al-Bukhari** — n° 5305, 7314 et 7315, et leur chapitre | Imam Al-Bukhari |
+| **Sahih Muslim** — n° 1500 et 1587 | Imam Muslim |
+| **Ar-Risāla** | ash-Shāfi'ī |
+| **Al-Waraqāt** | Imām al-Ḥaramayn al-Juwaynī |
+| **Rawḍat an-Nāẓir** | Ibn Qudāma |
+| **Résolution n° 21 (3/9)** | Académie internationale du fiqh islamique |
+
+---
+
+**والله أعلم**
 `;

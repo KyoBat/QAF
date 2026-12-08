@@ -1,396 +1,180 @@
 /**
- * Usul al-Fiqh - Leçon 012 : Les Maximes Juridiques (Al-Qawa'id Al-Fiqhiyya)
- * Contenu en français - Version immersive
+ * Usul al-Fiqh - Leçon 012 : Les Grandes Maximes du Fiqh (Al-Qawā'id al-Fiqhiyya)
+ * Contenu en français : scène authentique, définitions citées de leur ouvrage
  */
 
-export const contentFr = `# 📜 Les Maximes Juridiques — Les Cinq Grandes Règles
+export const contentFr = `# 🏛️ Les Grandes Maximes du Fiqh — Des Règles qui Couvrent des Milliers de Cas
 
-> **﴿ Et Nous avons fait descendre sur toi le Livre comme un exposé de toute chose ﴾**
->
-> — **[An-Nahl : 89]**
+> 'Abd Allāh ibn Zayd soumet au Messager d'Allah ﷺ le cas d'un homme qui, en pleine prière, croit sentir quelque chose et se demande s'il a perdu ses ablutions. Doit-il interrompre sa prière ? Le Prophète ﷺ répond : *« Qu'il ne s'en aille pas tant qu'il n'a pas entendu un son ou senti une odeur. »* (al-Bukhārī 137 ; Muslim 361)
 
----
-
-## 📖 Introduction
-
-### 📜 Scène : Le Juge et les Mille Questions
-
-> **Un jour, dans un tribunal islamique...**
->
-> Un jeune juge se plaignit à son maître :
->
-> *« Les questions sont infinies ! Comment mémoriser des milliers de statuts ? »*
->
-> Le maître sourit et dit :
->
-> **« Tu n'as pas besoin de mémoriser des milliers de statuts. Mémorise les règles générales, et des centaines de questions se résoudront. »**
->
-> Il lui donna un livre et dit :
->
-> **« Voici les Cinq Grandes Maximes. Avec elles, tu comprendras la moitié du fiqh. »**
-
-> 🎯 **Les maximes juridiques : des règles générales qui englobent des dizaines de sous-questions !**
+Une réponse à une question précise. Mais les savants y ont vu une règle qui dépasse la prière : ce dont on est sûr ne disparaît pas parce qu'un doute survient. Des centaines de questions se règlent avec elle. C'est cela, une maxime du fiqh.
 
 ---
 
-### 📜 Scène : L'Imam 'Izz ad-Din As-Sulami
+## 📖 Usul et Maximes : Quelle Différence ?
 
-> On demanda à **l'Imam 'Izz ad-Din ibn 'Abdis-Salam** :
->
-> *« Résumez-nous le fiqh ! »*
->
-> Il répondit :
->
-> **« Tout le fiqh revient à deux choses : procurer les intérêts et repousser les méfaits. »**
+Al-Qarāfī ouvre son livre *al-Furūq* par cette distinction. La Loi, dit-il, contient des fondements et des branches, et ses fondements sont de deux sortes :
 
-> 💡 **Les maximes résument des océans de fiqh !**
+| Sorte | Ce qu'en dit al-Qarāfī |
+|-------|------------------------|
+| 📐 **Les Usul al-Fiqh** | Pour l'essentiel, *« les règles des statuts qui naissent des mots arabes »*, comme *« l'ordre indique l'obligation, l'interdiction indique l'illicite »*, auxquelles s'ajoutent l'analogie, le récit d'un seul transmetteur et les qualités du mujtahid |
+| 🏛️ **Les maximes du fiqh** | *« Des règles générales du fiqh, nobles, nombreuses, d'une grande portée, qui contiennent les secrets de la Loi et ses sagesses »* |
 
----
-
-## 📖 Définition des Maximes Juridiques
-
-### Linguistiquement
-
-| Terme | Signification |
-|-------|---------------|
-| **Qa'ida** | Base, fondement, règle |
-| **Fiqhiyya** | Relative au fiqh |
-
-### Techniquement
-
-> **La Maxime Juridique** : Une règle générale qui s'applique à la plupart de ses cas particuliers.
-
-### Différence avec les Usul
-
-| Usul al-Fiqh | Qawa'id Fiqhiyya |
-|--------------|------------------|
-| Comment déduire les statuts | Des statuts résumés |
-| Avant l'extraction | Après l'extraction |
-| Méthodologie | Résultats synthétisés |
+> 💡 Les leçons 1 à 11 ont porté sur la première sorte. Cette dernière leçon ouvre la seconde.
 
 ---
 
 ## 🏛️ Les Cinq Grandes Maximes
 
-| # | Maxime | Sens |
-|---|--------|------|
-| 1️⃣ | Les actes ne valent que par les intentions | L'intention détermine le statut |
-| 2️⃣ | La certitude n'est pas annulée par le doute | On reste sur ce qu'on sait |
-| 3️⃣ | La difficulté appelle la facilité | La Charia allège les difficultés |
-| 4️⃣ | Le préjudice doit être éliminé | Pas de dommage injustifié |
-| 5️⃣ | La coutume fait loi | Les usages ont une valeur juridique |
+As-Suyūṭī consacre le premier livre de *al-Ashbāh wa-n-Naẓā'ir* aux cinq maximes *« auxquelles, selon nos compagnons, reviennent toutes les questions du fiqh »*. Il rapporte, d'après le juge Abū Sa'īd al-Harawī, que le juge Ḥusayn ramenait toute l'école d'ash-Shāfi'ī à quatre maximes, et que d'autres y ont ajouté une cinquième : *« les choses valent par leurs intentions »*.
+
+| # | Maxime | En arabe |
+|---|--------|----------|
+| 1️⃣ | Les choses valent par leurs intentions | **الأمور بمقاصدها** |
+| 2️⃣ | La certitude ne disparaît pas par le doute | **اليقين لا يزول بالشك** |
+| 3️⃣ | La difficulté amène la facilité | **المشقة تجلب التيسير** |
+| 4️⃣ | Le préjudice doit être écarté | **الضرر يزال** |
+| 5️⃣ | La coutume fait autorité | **العادة محكمة** |
 
 ---
 
-## 1️⃣ Les Actes ne Valent que par les Intentions
+## 1️⃣ Les Choses Valent par leurs Intentions
 
-### L'Énoncé
+As-Suyūṭī : *« Le fondement de cette maxime est sa parole ﷺ : »*
 
-> **« الأمور بمقاصدها »**
+> **« إِنَّمَا الأَعْمَالُ بِالنِّيَّاتِ »**
 >
-> **« Les actes sont jugés selon leurs intentions »**
-
-### La Preuve
-
-> Le Prophète ﷺ dit :
+> *« Les actes ne valent que par les intentions. »*
 >
-> **« Les actes ne valent que par les intentions, et chacun n'aura que ce qu'il a eu l'intention de faire. »**
+> — **[Al-Bukhari (1) et Muslim (1907)]**
+
+Et il cite, parmi ses appuis, ce que le Prophète ﷺ dit à Sa'd ibn Abī Waqqāṣ :
+
+> **« إِنَّكَ لَنْ تُنْفِقَ نَفَقَةً تَبْتَغِي بِهَا وَجْهَ اللَّهِ إِلَّا أُجِرْتَ عَلَيْهَا، حَتَّى مَا تَجْعَلُ فِي فَمِ امْرَأَتِكَ »**
 >
-> — **[Al-Bukhari et Muslim]**
-
-### Applications
-
-| Situation | Statut |
-|-----------|--------|
-| 🕌 Prier le surérogatoire en croyant prier l'obligatoire | Non valide |
-| 💍 Dire « Je t'épouse » en plaisantant | Divergence (la majorité : valide malgré tout) |
-| 💰 Prendre un bien en croyant que c'est le sien | Pas de garantie s'il le rend |
-| 🍽️ Manger en Ramadan par oubli | Ne rompt pas le jeûne |
-
-### Règles Dérivées
-
-| Règle | Signification |
-|-------|---------------|
-| L'intention est une condition dans les adorations | Pas d'adoration sans intention |
-| Pas de récompense sans intention | L'acte sans intention n'a pas de mérite |
-| Le critère, ce sont les buts, non les mots | Dans les contrats |
+> *« Tu ne feras aucune dépense, en recherchant par elle le visage d'Allah, sans en être récompensé, même la bouchée que tu mets dans la bouche de ta femme. »*
+>
+> — **[Al-Bukhari (56)]**
 
 ---
 
-## 2️⃣ La Certitude n'est pas Annulée par le Doute
+## 2️⃣ La Certitude ne Disparaît pas par le Doute
 
-### L'Énoncé
+As-Suyūṭī en donne pour fondement le hadith de la scène (*al-Ashbāh*). Un autre hadith l'applique au nombre des unités de prière :
 
-> **« اليقين لا يزول بالشك »**
+> **« إِذَا شَكَّ أَحَدُكُمْ فِي صَلاَتِهِ فَلَمْ يَدْرِ كَمْ صَلَّى ثَلاَثًا أَمْ أَرْبَعًا فَلْيَطْرَحِ الشَّكَّ وَلْيَبْنِ عَلَى مَا اسْتَيْقَنَ »**
 >
-> **« La certitude n'est pas annulée par le doute »**
-
-### La Preuve
-
-> Le Prophète ﷺ dit :
+> *« Quand l'un de vous doute dans sa prière et ne sait plus s'il a prié trois ou quatre unités, qu'il rejette le doute et s'appuie sur ce dont il est certain. »*
 >
-> **« Si l'un de vous doute dans sa prière et ne sait plus s'il a prié trois ou quatre rak'as, qu'il rejette le doute et construise sur ce qu'il est sûr. »**
->
-> — **[Muslim]**
+> — **[Muslim (571)]**
 
-### Applications
+### Une maxime qui en découle
 
-| Situation | Statut |
-|-----------|--------|
-| 🚿 Certain d'être pur, doute d'avoir eu un hadath | Pur |
-| 🚿 Certain d'avoir eu un hadath, doute de s'être purifié | Impur |
-| 💍 Doute sur le nombre de divorces | On construit sur le minimum |
-| 💰 Doute sur le remboursement | La dette reste |
-
-### Règles Dérivées
-
-| Règle | Signification |
-|-------|---------------|
-| L'origine des choses est leur continuité | Ce qui était reste |
-| L'origine est la non-obligation | Jusqu'à preuve du contraire |
-| L'origine des choses est la permission | Sauf texte contraire |
+As-Suyūṭī : *« De cette maxime relèvent plusieurs autres, dont : "la règle est que demeure ce qui était". Par exemple : celui qui est certain d'avoir ses ablutions et doute de les avoir perdues les a toujours ; celui qui est certain de les avoir perdues et doute de les avoir refaites ne les a pas. »*
 
 ---
 
-## 3️⃣ La Difficulté Appelle la Facilité
+## 3️⃣ La Difficulté Amène la Facilité
 
-### L'Énoncé
-
-> **« المشقة تجلب التيسير »**
+> **﴿ وَمَا جَعَلَ عَلَيْكُمْ فِي الدِّينِ مِنْ حَرَجٍ ﴾**
 >
-> **« La difficulté appelle la facilité »**
-
-### La Preuve
-
-> Allah dit :
+> *« et Il ne vous a imposé aucune gêne dans la religion »*
 >
-> **﴿ Allah veut pour vous la facilité et ne veut pas pour vous la difficulté ﴾**
+> — **[Al-Hajj : 78]**
+
+> **﴿ يُرِيدُ اللَّهُ بِكُمُ الْيُسْرَ وَلَا يُرِيدُ بِكُمُ الْعُسْرَ ﴾**
 >
-> **﴿ Il ne vous a imposé aucune gêne dans la religion ﴾**
+> *« Allah veut pour vous la facilité, Il ne veut pas la difficulté pour vous »*
+>
+> — **[Al-Baqarah : 185]**
 
-### Applications
+> **« إِنَّ الدِّينَ يُسْرٌ، وَلَنْ يُشَادَّ الدِّينَ أَحَدٌ إِلاَّ غَلَبَهُ »**
+>
+> *« La religion est facilité, et personne ne se montrera trop rigoureux dans la religion sans qu'elle le domine. »*
+>
+> — **[Al-Bukhari (39)]**
 
-| Situation | Allègement |
-|-----------|------------|
-| 🤒 Le malade | Peut rompre le jeûne |
-| ✈️ Le voyageur | Peut raccourcir et regrouper les prières |
-| 💧 Celui qui ne trouve pas d'eau | Peut faire le tayammum |
-| 🦵 Celui qui ne peut pas se tenir debout | Peut prier assis |
-
-### Règles Dérivées
-
-| Règle | Signification |
-|-------|---------------|
-| Les nécessités rendent licite l'interdit | En cas de danger vital |
-| Ce qui est permis pour une excuse cesse avec elle | Quand l'excuse disparaît |
-| Quand l'affaire se resserre, elle s'élargit | La difficulté allège |
+As-Suyūṭī écrit que *« toutes les dispenses de la Loi et ses allègements »* découlent de cette maxime. Parmi les causes d'allègement qu'il énumère : **le voyage, la maladie, la contrainte, l'oubli, l'ignorance, la difficulté et l'épreuve générale** (*al-Ashbāh*).
 
 ---
 
-## 4️⃣ Le Préjudice Doit Être Éliminé
+## 4️⃣ Le Préjudice Doit Être Écarté
 
-### L'Énoncé
+Le Coran interdit de nuire, jusque dans la famille :
 
-> **« الضرر يزال »**
+> **﴿ وَلَا تُمْسِكُوهُنَّ ضِرَارًا لِتَعْتَدُوا ﴾**
 >
-> **« Le préjudice doit être éliminé »**
-
-### La Preuve
-
-> Le Prophète ﷺ dit :
+> *« Mais ne les retenez pas pour leur faire du tort: vous transgresseriez alors »*
 >
-> **« Pas de préjudice ni de nuisance réciproque (La darar wa la dirar). »**
+> — **[Al-Baqarah : 231]**
+
+> **﴿ لَا تُضَارَّ وَالِدَةٌ بِوَلَدِهَا وَلَا مَوْلُودٌ لَهُ بِوَلَدِهِ ﴾**
 >
-> — **[Ibn Majah, Al-Hakim]**
+> *« La mère n'a pas à subir de dommage à cause de son enfant, ni le père, à cause de son enfant. »*
+>
+> — **[Al-Baqarah : 233]**
 
-### Applications
+As-Suyūṭī montre que de nombreux chapitres du fiqh reposent sur cette maxime, comme le droit de rendre une marchandise défectueuse, ou la préemption (*shuf'a*), *« instituée pour écarter le préjudice du partage »* (*al-Ashbāh*).
 
-| Situation | Règle |
-|-----------|-------|
-| 🏠 Un voisin construit en bloquant l'air | Peut être empêché |
-| 🚗 Un conducteur ivre | Peut être arrêté |
-| 🦠 Un malade contagieux | Peut être isolé |
-| 💰 Un monopoleur | Peut être forcé à vendre |
+### Une maxime qui en découle : la nécessité
 
-### Règles Dérivées
+> **« الضروريات تبيح المحظورات بشرط عدم نقصانها عنها »**
+>
+> *« Les nécessités rendent permis les interdits, à condition qu'elles ne leur soient pas inférieures. »*
+>
+> — as-Suyūṭī, *al-Ashbāh wa-n-Naẓā'ir*
 
-| Règle | Signification |
-|-------|---------------|
-| Le préjudice ne peut être éliminé par un préjudice égal | Pas de mal pour un mal |
-| On supporte le préjudice particulier pour éviter le général | L'intérêt collectif prime |
-| On choisit le moindre des deux maux | En cas de nécessité |
-| Repousser le mal prime sur attirer le bien | La priorité |
+Ses exemples : manger de la bête morte en cas de famine, prononcer une parole de mécréance sous la contrainte. Le Coran dit :
+
+> **﴿ فَمَنِ اضْطُرَّ غَيْرَ بَاغٍ وَلَا عَادٍ فَلَا إِثْمَ عَلَيْهِ ﴾**
+>
+> *« Il n'y a pas de péché sur celui qui est contraint sans toutefois abuser ni transgresser, car Allah est Pardonneur et Miséricordieux. »*
+>
+> — **[Al-Baqarah : 173]**
 
 ---
 
-## 5️⃣ La Coutume Fait Loi
+## 5️⃣ La Coutume Fait Autorité
 
-### L'Énoncé
-
-> **« العادة محكَّمة »**
->
-> **« La coutume fait loi »**
-
-### La Preuve
-
-> Abdullah ibn Mas'ud dit :
->
-> **« Ce que les musulmans considèrent comme bien est bien auprès d'Allah. »**
-
-### Applications
-
-| Situation | Règle |
-|-----------|-------|
-| 🏠 L'achat d'une maison | Les équipements fixes sont inclus (selon l'usage) |
-| 💵 Le prix du marché | Référence pour les transactions |
-| 📜 Les termes des contrats | Interprétés selon la coutume |
-| 👗 La dot convenable | Selon la coutume locale |
-
-### Règles Dérivées
-
-| Règle | Signification |
-|-------|---------------|
-| Ce qui est établi par la coutume équivaut au stipulé | Force de l'usage |
-| Ce qui est connu par la coutume équivaut à la condition | Implicite |
-| La coutume particulière prime sur la générale | Le local sur l'universel |
+La leçon 8 l'a étudiée : *« Prends ce qui te suffit, à toi et à ton enfant, selon le convenable »*, dit le Prophète ﷺ à Hind (al-Bukhārī 5364). As-Suyūṭī rappelle que la phrase souvent citée pour cette maxime, *« Ce que les musulmans jugent bon est bon auprès d'Allah »*, est une parole d'Ibn Mas'ūd et non du Prophète ﷺ, d'après al-'Alā'ī.
 
 ---
 
-## 🎯 Cas Contemporains
+## 🎯 Exercice : Quelle Maxime ?
 
-### 💳 Cas 1 : Frais de Retard sur Carte de Crédit
-
-> **Situation** : La banque impose des frais en cas de retard de paiement.
-
-**❓ Est-ce de l'usure ?**
+### Cas 1 : Tu as fait tes ablutions, puis tu doutes de les avoir perdues
 
 <details>
 <summary>📜 Cliquez pour la réponse</summary>
 
-**Application de « Le préjudice doit être éliminé » :**
-
-| Analyse | Résultat |
-|---------|----------|
-| 🔍 La nature | C'est une pénalité, pas un profit |
-| ⚖️ La règle | Le préjudice se répare par la compensation |
-| 🚫 Mais | Si la pénalité dépasse le préjudice réel = usure |
-
-| Verdict | Explication |
-|---------|-------------|
-| 🟡 Nuancé | Des frais administratifs réels : permis |
-| 🔴 | Des intérêts de retard proportionnels à la dette : interdit |
-
-> 💡 **La maxime aide à distinguer la réparation légitime de l'usure !**
+**2️⃣ La certitude ne disparaît pas par le doute** : tu as toujours tes ablutions. C'est l'exemple même d'as-Suyūṭī, fondé sur le hadith de la scène (al-Bukhārī 137).
 
 </details>
 
----
-
-### 🏥 Cas 2 : L'Euthanasie
-
-> **Situation** : Un patient en phase terminale demande à abréger ses souffrances.
-
-**❓ Le préjudice de la souffrance justifie-t-il cela ?**
+### Cas 2 : Le voyageur raccourcit sa prière
 
 <details>
 <summary>📜 Cliquez pour la réponse</summary>
 
-**Application des maximes :**
-
-| Maxime | Application |
-|--------|-------------|
-| « Le préjudice doit être éliminé » | Oui, mais... |
-| « On ne repousse pas un mal par un mal égal ou pire » | Tuer est pire que la souffrance |
-| « La nécessité a ses limites » | Elle ne permet pas de tuer |
-
-| Verdict | Explication |
-|---------|-------------|
-| 🔴 Interdit | L'euthanasie active est interdite |
-| 🟢 Permis | Arrêter un traitement futile (laisser mourir naturellement) |
-
-> 💡 **Les maximes s'éclairent mutuellement !**
+**3️⃣ La difficulté amène la facilité** : le voyage est la première des causes d'allègement qu'énumère as-Suyūṭī.
 
 </details>
 
----
-
-### 🛒 Cas 3 : Les Retours de Produits en Ligne
-
-> **Situation** : Un site permet le retour sans raison dans les 14 jours.
-
-**❓ Quel fondement juridique ?**
+### Cas 3 : Un homme mourant de faim, sans autre nourriture, mange de la bête morte
 
 <details>
 <summary>📜 Cliquez pour la réponse</summary>
 
-**Application de « La coutume fait loi » :**
-
-| Élément | Analyse |
-|---------|---------|
-| 🌍 Coutume établie | Pratique universelle du e-commerce |
-| 📜 Équivaut à une condition | Incluse implicitement |
-| ⚖️ Protection de l'acheteur | Qui n'a pas vu le produit |
-
-| Verdict | |
-|---------|--|
-| 🟢 Permis et obligatoire | Car c'est une condition coutumière |
-
-> 💡 **La coutume commerciale moderne a force de loi !**
+**4️⃣ Le préjudice doit être écarté**, par sa maxime dérivée : *« les nécessités rendent permis les interdits »*. C'est l'exemple d'as-Suyūṭī, et le Coran le dit : ﴿ Il n'y a pas de péché sur celui qui est contraint sans toutefois abuser ni transgresser ﴾ [Al-Baqarah : 173].
 
 </details>
 
----
-
-### 🤔 Cas 4 : Doute sur l'Heure de Prière
-
-> **Situation** : Je ne suis pas sûr d'avoir prié le Dhuhr aujourd'hui.
-
-**❓ Dois-je la refaire ?**
+### Cas 4 : Nourrir sa famille en recherchant le visage d'Allah
 
 <details>
 <summary>📜 Cliquez pour la réponse</summary>
 
-**Application de « La certitude n'est pas annulée par le doute » :**
-
-| Situation | Règle |
-|-----------|-------|
-| 🔍 L'origine | L'obligation de prier reste |
-| ⚖️ Le doute | Ne l'annule pas |
-| ✅ Donc | Prie le Dhuhr pour être sûr |
-
-| Mais si... | |
-|------------|--|
-| Tu es presque certain d'avoir prié | Tu peux te fier à cela |
-| C'est un doute récurrent (waswas) | Ignore-le |
-
-> 💡 **L'obligation certaine n'est levée que par l'accomplissement certain !**
-
-</details>
-
----
-
-### 🍽️ Cas 5 : Le Buffet à Volonté
-
-> **Situation** : On paie un prix fixe pour manger autant qu'on veut.
-
-**❓ Y a-t-il du gharar (incertitude interdite) ?**
-
-<details>
-<summary>📜 Cliquez pour la réponse</summary>
-
-**Application de « La coutume fait loi » :**
-
-| Élément | Analyse |
-|---------|---------|
-| 🌍 Coutume établie | Pratique universelle de restauration |
-| ⚖️ Gharar minime | Les variations sont connues et acceptées |
-| 🎯 L'intérêt | Facilité pour les deux parties |
-
-| Verdict | |
-|---------|--|
-| 🟢 Permis | C'est une transaction coutumière acceptée |
-
-> 💡 **La coutume valide neutralise le gharar mineur !**
+**1️⃣ Les choses valent par leurs intentions** : *« même la bouchée que tu mets dans la bouche de ta femme »* (al-Bukhārī 56).
 
 </details>
 
@@ -398,21 +182,32 @@ export const contentFr = `# 📜 Les Maximes Juridiques — Les Cinq Grandes Rè
 
 ## 💭 Réflexion
 
-> **L'Imam Al-Qarafi** dit :
->
-> **« Ces règles sont d'une grande utilité dans le fiqh. Leur maîtrise élève le rang du juriste et lui ouvre des portes immenses. »**
-
-> 🎯 **Les maximes sont les clés du fiqh — avec cinq règles, tu comprends des milliers de questions !**
+Un homme inquiet pendant sa prière, une femme qui ne sait pas combien prendre pour nourrir son enfant, un voyageur fatigué : chaque maxime est née de situations très concrètes. Les savants les ont rassemblées pour que tu puisses, à ton tour, reconnaître la même lumière dans des cas que les textes n'ont pas nommés.
 
 ---
 
 ## 📚 Résumé des Cinq Maximes
 
-| # | Maxime | Exemple Rapide |
+| # | Maxime | Fondement cité |
 |---|--------|----------------|
-| 1️⃣ | Les actes sont par les intentions | Manger par oubli en Ramadan = pas de rupture |
-| 2️⃣ | La certitude prime sur le doute | Doute d'avoir perdu les ablutions = toujours pur |
-| 3️⃣ | La difficulté allège | Le voyageur peut raccourcir la prière |
-| 4️⃣ | Le préjudice est éliminé | On empêche le voisin de nuire |
-| 5️⃣ | La coutume fait loi | Les équipements sont inclus dans la vente de maison |
+| 1️⃣ | Les choses valent par leurs intentions | *« Les actes ne valent que par les intentions »* (al-Bukhārī 1) |
+| 2️⃣ | La certitude ne disparaît pas par le doute | *« Qu'il ne s'en aille pas tant qu'il n'a pas entendu un son… »* (al-Bukhārī 137) |
+| 3️⃣ | La difficulté amène la facilité | ﴿ Il ne vous a imposé aucune gêne dans la religion ﴾ [Al-Hajj : 78] |
+| 4️⃣ | Le préjudice doit être écarté | ﴿ ne les retenez pas pour leur faire du tort ﴾ [Al-Baqarah : 231] |
+| 5️⃣ | La coutume fait autorité | *« selon le convenable »* (al-Bukhārī 5364) |
+
+---
+
+## 📚 Sources et Références
+
+| Ouvrage | Auteur |
+|---------|--------|
+| **Sahih Al-Bukhari** — n° 1, 39, 56, 137 et 5364 | Imam Al-Bukhari |
+| **Sahih Muslim** — n° 361, 571 et 1907 | Imam Muslim |
+| **Al-Ashbāh wa-n-Naẓā'ir** | as-Suyūṭī |
+| **Al-Furūq** | al-Qarāfī |
+
+---
+
+**والله أعلم**
 `;

@@ -1,326 +1,128 @@
 /**
- * Usul al-Fiqh - Leçon 010 : L'Ijtihad (L'Effort Jurisprudentiel)
- * Contenu en français - Version immersive
+ * Usul al-Fiqh - Leçon 010 : L'Effort d'Interprétation (Ijtihād)
+ * Contenu en français : scène authentique, définitions citées de leur ouvrage
  */
 
-export const contentFr = `# 🔍 L'Ijtihad — L'Effort Jurisprudentiel
+export const contentFr = `# 🔍 L'Ijtihād — L'Effort d'Interprétation
 
-> **﴿ Et ceux qui luttent pour Notre cause, Nous les guiderons certes sur Nos sentiers ﴾**
->
-> — **[Al-'Ankabut : 69]**
+> Médine, au retour de la bataille des Coalisés. Le Prophète ﷺ donne un ordre à ses Compagnons : *« Que personne ne prie le 'Aṣr ailleurs que chez les Banū Qurayẓa. »* En chemin, l'heure du 'Aṣr arrive. Les Compagnons se divisent. Les uns disent : *« Nous ne prierons pas avant d'y être arrivés. »* Les autres : *« Si, nous prions ; ce n'est pas cela qu'il nous a demandé. »* Plus tard, on raconte l'affaire au Prophète ﷺ. Il ne blâme aucun des deux groupes. (al-Bukhārī 946 ; chez Muslim 1770, il s'agit du Ẓuhr)
 
----
-
-## 📖 Introduction
-
-### 📜 Scène : Les Deux Juges et la Femme Enceinte
-
-> **À l'époque de Omar ibn al-Khattab...**
->
-> Une femme fut accusée de fornication car elle était enceinte sans mari connu.
->
-> **Ali ibn Abi Talib** intervint :
->
-> *« Ô Commandeur des croyants ! Peut-être a-t-elle été forcée, ou peut-être dormait-elle quand un homme l'a surprise ? »*
->
-> **Omar** réfléchit puis dit :
->
-> **« Tu as raison. Il y a un doute, et les peines sont repoussées par les doutes. »**
->
-> La femme fut libérée.
-
-> 🎯 **L'Ijtihad : l'effort de rechercher la vérité dans les cas incertains !**
+Les uns ont suivi la lettre de l'ordre, les autres ce qu'ils ont compris de son intention. Deux lectures sincères d'un même texte, et aucune n'est blâmée. C'est le terrain de l'ijtihād.
 
 ---
 
-### 📜 Scène : Le Prophète ﷺ Encourage l'Ijtihad
+## 📖 Définition de l'Ijtihād
 
-> Le Prophète ﷺ dit :
+> **« الاجتهاد : بذل الوسع في بلوغ الغرض »**
 >
-> **« Si le juge fait l'effort (ijtihad) et atteint la vérité, il a deux récompenses. Et s'il fait l'effort et se trompe, il a une récompense. »**
+> *« L'ijtihād, c'est déployer tout son effort pour atteindre le but recherché. »*
 >
-> — **[Al-Bukhari et Muslim]**
+> — al-Juwaynī, *al-Waraqāt*
 
-> 💡 **Le mujtahid est récompensé dans tous les cas — s'il est sincère !**
-
----
-
-## 📖 Définition de l'Ijtihad
-
-### Linguistiquement
-
-| Terme | Signification |
-|-------|---------------|
-| **Ijtihad** | Déployer tout son effort |
-| De la racine | « Jahd » = l'effort intense |
-
-### Techniquement
-
-> **L'Ijtihad** : L'effort déployé par le juriste pour parvenir à une opinion sur un statut légal à partir des preuves détaillées.
-
-### Ce que l'Ijtihad N'est PAS
-
-| Ce qu'il n'est pas | Explication |
-|-------------------|-------------|
-| 🚫 L'opinion personnelle | Doit être basé sur des preuves |
-| 🚫 Contredire les textes clairs | L'Ijtihad n'existe pas face au texte explicite |
-| 🚫 Pour tout le monde | Réservé aux qualifiés |
+Rappelle-toi la leçon 5 : pour ash-Shāfi'ī, *« l'ijtihād et l'analogie sont deux noms pour une même réalité »* (*ar-Risāla*, § 1324).
 
 ---
 
-## 📋 Conditions du Mujtahid
+## ⚖️ Deux Récompenses, ou Une
 
-### Les Conditions Requises
-
-| Condition | Explication |
-|-----------|-------------|
-| 1️⃣ 📖 Connaissance du Coran | Les versets de statuts et leurs indications |
-| 2️⃣ 📜 Connaissance de la Sunna | Les hadiths de statuts et leur authenticité |
-| 3️⃣ 🤝 Connaissance du Consensus | Ce qui est unanime |
-| 4️⃣ 🔗 Maîtrise du Qiyas | Savoir faire l'analogie |
-| 5️⃣ 🗣️ Maîtrise de l'arabe | Pour comprendre les textes |
-| 6️⃣ 📊 Connaissance des Usul | Les règles de déduction |
-| 7️⃣ 🎯 Connaissance des objectifs | Maqasid de la Charia |
-| 8️⃣ ⚖️ Justice et piété | Pour ne pas suivre ses passions |
-
-### Conditions Complémentaires
-
-| Condition | Explication |
-|-----------|-------------|
-| 🔍 Connaître l'abrogation | Ce qui est abrogé et ce qui abroge |
-| 📚 Connaître les divergences | Les avis des savants |
-| 🌍 Connaître le contexte | Circonstances des textes |
-
----
-
-## 📊 Niveaux des Mujtahids
-
-### Les Catégories
-
-| Niveau | Définition | Exemple |
-|--------|------------|---------|
-| 🏆 Mujtahid Absolu | Capable d'ijtihad dans tous les domaines | Les Quatre Imams |
-| 🥈 Mujtahid dans l'École | Ijtihad selon la méthode de son imam | Al-Muzani (Chaféite) |
-| 🥉 Mujtahid dans les Questions | Ijtihad sur des questions précises | Beaucoup de savants tardifs |
-| 📚 Le Savant Vérificateur | Choisit entre les avis existants | An-Nawawi, Ibn Qudama |
-
-### Les Quatre Imams
-
-| Imam | École | Décès |
-|------|-------|-------|
-| 🔵 Abu Hanifa | Hanafite | 150 H |
-| 🟢 Malik ibn Anas | Malikite | 179 H |
-| 🟡 Muhammad ibn Idris Ash-Shafi'i | Chaféite | 204 H |
-| 🟣 Ahmad ibn Hanbal | Hanbalite | 241 H |
-
----
-
-## ⚖️ Domaines de l'Ijtihad
-
-### Où l'Ijtihad est Permis
-
-| Domaine | Exemple |
-|---------|---------|
-| 🔓 Textes à signification probable | Le sens de « quru' » |
-| 🆕 Questions nouvelles | Les nouvelles technologies |
-| 📊 Conflits apparents entre preuves | Conciliation nécessaire |
-| 🔍 Absence de texte | Questions non traitées |
-
-### Où l'Ijtihad est INTERDIT
-
-| Domaine | Exemple |
-|---------|---------|
-| 🔒 Textes clairs et explicites | Les 5 prières obligatoires |
-| 🤝 Questions de consensus | L'interdiction du vin |
-| 🕋 Fondements de la foi | L'unicité d'Allah |
-
----
-
-## 🔄 L'Ijtihad Change-t-il ?
-
-### Le Changement de l'Ijtihad
-
-| Règle | Explication |
-|-------|-------------|
-| ✅ Le mujtahid peut changer d'avis | S'il trouve une preuve plus forte |
-| 🚫 Pas de taqlid pour le mujtahid | Il doit suivre sa propre recherche |
-| ⚖️ Son nouvel avis remplace l'ancien | Pour lui-même |
-
-### Exemple : L'Imam Ash-Shafi'i
-
-> L'Imam Ash-Shafi'i avait des avis en Irak (« l'ancien madhab »).
+> **« إِذَا حَكَمَ الْحَاكِمُ فَاجْتَهَدَ ثُمَّ أَصَابَ فَلَهُ أَجْرَانِ، وَإِذَا حَكَمَ فَاجْتَهَدَ ثُمَّ أَخْطَأَ فَلَهُ أَجْرٌ »**
 >
-> Puis il changea plusieurs avis en Égypte (« le nouveau madhab »).
+> *« Quand le juge rend un jugement après avoir fait l'effort d'interprétation et qu'il a raison, il a deux récompenses ; quand il juge après avoir fait l'effort et qu'il se trompe, il a une récompense. »*
 >
-> Il dit : **« Si le hadith est authentique, c'est mon madhab. »**
+> — **[Al-Bukhari (7352) et Muslim (1716)]**
+
+### Chaque mujtahid a-t-il raison ?
+
+Al-Juwaynī rapporte deux avis (*al-Waraqāt*) :
+
+| Avis | Ce qu'en dit al-Juwaynī |
+|------|-------------------------|
+| 🟢 **« Chaque mujtahid a raison dans les questions secondaires »** | C'est l'avis de certains |
+| 🔴 **Il n'y a qu'une vérité, que l'un atteint et l'autre manque** | Preuve : le hadith des deux récompenses, car *« le Prophète ﷺ a déclaré le mujtahid tantôt dans l'erreur, tantôt dans le vrai »* |
+
+Il précise : on ne peut pas dire que chaque mujtahid a raison dans les fondements de la croyance, *« car cela conduirait à donner raison aux gens de l'égarement »*.
 
 ---
 
-## 📜 Règles de l'Ijtihad
+## 📜 Deux Prophètes, Deux Jugements
 
-### Maximes Importantes
+Le Coran raconte que Dāwūd et Sulaymān eurent à juger l'affaire d'un champ ravagé de nuit par des moutons :
 
-| Maxime | Signification |
-|--------|---------------|
-| « L'ijtihad n'est pas annulé par l'ijtihad » | Un juge ne peut revenir sur sa décision |
-| « Le mujtahid peut se tromper » | Il n'est pas infaillible |
-| « Pas d'ijtihad face au texte » | Le texte clair prime |
-| « L'effort sincère est récompensé » | Même en cas d'erreur |
+> **﴿ فَفَهَّمْنَاهَا سُلَيْمَانَ ۚ وَكُلًّا آتَيْنَا حُكْمًا وَعِلْمًا ﴾**
+>
+> *« Nous la fîmes comprendre à Salomon. Et à chacun Nous donnâmes la faculté de juger et le savoir. »*
+>
+> — **[Al-Anbiya' : 79]**
+
+Le Prophète ﷺ raconte une autre affaire. Deux femmes avaient chacune un fils ; un loup emporta l'un des deux. Chacune disait : *« C'est ton fils qu'il a emporté. »* Elles allèrent devant Dāwūd, qui donna l'enfant à l'aînée. Elles passèrent ensuite devant Sulaymān, qui dit :
+
+> **« ائْتُونِي بِالسِّكِّينِ أَشُقُّهُ بَيْنَهُمَا »** فَقَالَتِ الصُّغْرَى : لاَ تَفْعَلْ يَرْحَمُكَ اللَّهُ، هُوَ ابْنُهَا. فَقَضَى بِهِ لِلصُّغْرَى
+>
+> *« Apportez-moi un couteau, que je le partage entre elles. » La plus jeune dit : « Ne fais pas cela, qu'Allah te fasse miséricorde ! C'est son fils. » Et il donna l'enfant à la plus jeune.*
+>
+> — **[Al-Bukhari (3427) et Muslim (1720)]**
+
+> 💡 Le verset dit des deux : *« à chacun Nous donnâmes la faculté de juger et le savoir »*. Se tromper dans un effort sincère n'ôte pas la valeur de celui qui l'a fourni.
 
 ---
 
-## 📜 Histoire : L'Humilité des Grands Imams
+## 📋 Qui Peut Faire l'Ijtihād ?
 
-### L'Imam Malik
+### Selon ash-Shāfi'ī
 
-> On lui posa 48 questions.
->
-> À 32 d'entre elles, il répondit : **« Je ne sais pas. »**
->
-> On lui dit : *« Tu es l'imam de Médine et tu dis "je ne sais pas" ? »*
->
-> Il répondit : **« Dites aux gens : Malik ne sait pas. »**
+Ash-Shāfi'ī énumère, dans *ar-Risāla* (§ 1469-1473), ce que doit réunir celui qui pratique l'analogie :
 
-### L'Imam Abu Hanifa
+| Condition | Texte d'ash-Shāfi'ī |
+|-----------|---------------------|
+| 📖 **Le Livre** | *« La connaissance des statuts du Livre d'Allah : ses obligations, ses règles de conduite, son abrogeant et son abrogé, son général et son particulier, ses indications »* |
+| 📜 **La méthode** | Il interprète ce qui est ambigu dans le Livre *« par les sunnas du Messager d'Allah ; s'il ne trouve pas de sunna, par le consensus des musulmans ; s'il n'y a pas de consensus, par l'analogie »* |
+| 📚 **Ce qui l'a précédé** | *« Connaître les sunnas passées, les paroles des Anciens, le consensus des gens et leurs divergences, et la langue des Arabes »* |
+| 🧠 **Le jugement** | *« Avoir une raison saine, savoir distinguer ce qui se ressemble, ne pas se précipiter à dire avant d'avoir vérifié »* |
+| 👂 **L'écoute** | *« Ne pas refuser d'écouter celui qui le contredit, car l'écoute peut le tirer de l'inattention et le conforter dans ce qu'il croit juste »* |
 
-> Il dit : **« Notre avis est ce que nous pensons de mieux. Celui qui vient avec mieux, on l'accepte. »**
+### Selon al-Juwaynī
 
-### L'Imam Ash-Shafi'i
-
-> Il dit : **« Mon avis est juste avec possibilité d'erreur. L'avis d'autrui est faux avec possibilité de justesse. »**
-
-### L'Imam Ahmad
-
-> Il dit : **« Ne me suivez pas aveuglément, ni Malik, ni Ash-Shafi'i. Prenez d'où ils ont pris. »**
+Pour le mufti, al-Juwaynī exige *« qu'il connaisse le fiqh, ses fondements et ses branches, ses divergences et ses écoles ; qu'il possède pleinement les outils de l'ijtihād ; qu'il sache ce dont on a besoin pour tirer les statuts, l'interprétation des versets et des hadiths qui portent sur les statuts »* (*al-Waraqāt*).
 
 ---
 
-## 🎯 Cas Contemporains
+## 🔍 Où l'Ijtihād a-t-il sa Place ?
 
-### 🏦 Cas 1 : Les Transactions Bancaires Modernes
+Ash-Shāfi'ī : *« Pour tout ce qui arrive à un musulman, il existe un statut qui s'impose, ou une indication sur le chemin de la vérité. S'il y a un statut, il doit le suivre ; s'il n'y en a pas de précis, on cherche l'indication par l'effort d'interprétation »* (*ar-Risāla*, § 1326).
 
-> **Situation** : Les sukuk, les assurances islamiques, les cartes de crédit — qui peut statuer ?
+| Situation | Ce qu'on fait |
+|-----------|---------------|
+| 📖 Un statut précis existe dans le texte | On le suit |
+| 🔍 Aucun statut précis | On cherche l'indication par l'ijtihād |
 
-**❓ Qui peut faire l'ijtihad sur ces questions ?**
+---
+
+## 🎯 Exercice : Comprendre l'Ijtihād
+
+### Cas 1 : Les deux groupes en route vers les Banū Qurayẓa
 
 <details>
 <summary>📜 Cliquez pour la réponse</summary>
 
-**Réponse :**
-
-| Qui | Capacité |
-|----|----------|
-| 🏛️ Les académies de fiqh | Ijtihad collectif qualifié |
-| 👨‍🏫 Les savants spécialisés | Avec connaissance économique |
-| 🚫 Le musulman lambda | Ne doit pas improviser |
-
-> 💡 **Les questions complexes nécessitent un ijtihad collectif !**
+**Deux ijtihād sur un même texte.** Les uns ont pris l'ordre à la lettre, les autres en ont compris l'intention. Le Prophète ﷺ *« ne blâma aucun d'eux »* (al-Bukhārī 946).
 
 </details>
 
----
-
-### 🧬 Cas 2 : Les Questions de Bioéthique
-
-> **Situation** : Clonage, mères porteuses, modification génétique — comment statuer ?
-
-**❓ Quel type d'ijtihad est nécessaire ?**
+### Cas 2 : Le juge qui s'est trompé après un vrai effort
 
 <details>
 <summary>📜 Cliquez pour la réponse</summary>
 
-**L'Ijtihad Collectif Pluridisciplinaire :**
-
-| Participant | Rôle |
-|-------------|------|
-| 👨‍⚖️ Les juristes (fuqaha) | Appliquer les règles de la Charia |
-| 👨‍⚕️ Les médecins | Expliquer les réalités scientifiques |
-| 🧪 Les scientifiques | Clarifier les implications |
-| ⚖️ Les éthiciens | Peser les conséquences |
-
-> 💡 **L'Ijtihad moderne nécessite la collaboration des spécialistes !**
+**Il a une récompense**, et non un péché : *« s'il juge après avoir fait l'effort et qu'il se trompe, il a une récompense »* (al-Bukhārī 7352). Celui qui a raison en a deux.
 
 </details>
 
----
-
-### 📱 Cas 3 : Le Fiqh du Numérique
-
-> **Situation** : Contrats électroniques, cryptomonnaies, NFTs — comment les qualifier ?
-
-**❓ Peut-on faire l'ijtihad ?**
+### Cas 3 : Quelqu'un qui ne connaît ni la langue arabe ni les divergences des savants veut tirer seul un statut
 
 <details>
 <summary>📜 Cliquez pour la réponse</summary>
 
-**Analyse :**
-
-| Étape | Application |
-|-------|-------------|
-| 1️⃣ Comprendre la réalité | Qu'est-ce techniquement ? |
-| 2️⃣ Trouver l'analogue | À quoi cela ressemble-t-il ? |
-| 3️⃣ Appliquer les règles | Qiyas ou autres principes |
-| 4️⃣ Vérifier les objectifs | Conforme aux maqasid ? |
-
-| Exemple | Qualification possible |
-|---------|----------------------|
-| 💳 Contrat électronique | Valide (comme l'écrit) |
-| 🪙 Cryptomonnaie | Divergence (bien ou monnaie ?) |
-
-> 💡 **L'Ijtihad s'adapte aux réalités nouvelles !**
-
-</details>
-
----
-
-### 🌙 Cas 4 : L'Observation de la Lune
-
-> **Situation** : Utiliser le calcul astronomique ou l'observation visuelle pour le Ramadan ?
-
-**❓ Quel est l'ijtihad valide ?**
-
-<details>
-<summary>📜 Cliquez pour la réponse</summary>
-
-**Deux positions d'ijtihad :**
-
-| Opinion | Argument |
-|---------|----------|
-| 👁️ Observation visuelle | Le hadith ordonne de « voir » |
-| 🔭 Calcul astronomique | Le calcul est plus précis aujourd'hui |
-
-| Avis majoritaire | Explication |
-|-----------------|-------------|
-| 👁️ L'observation | Avec possibilité de confirmation par le calcul |
-
-> 💡 **Les deux sont des ijtihads valides de savants qualifiés !**
-
-</details>
-
----
-
-### ⚖️ Cas 5 : La Porte de l'Ijtihad Est-elle Fermée ?
-
-> **Situation** : Certains disent que l'ijtihad est terminé depuis le 4ème siècle.
-
-**❓ Est-ce vrai ?**
-
-<details>
-<summary>📜 Cliquez pour la réponse</summary>
-
-**La réponse :**
-
-| Position | Réalité |
-|----------|---------|
-| 🔴 « La porte est fermée » | Opinion de certains tardifs |
-| 🟢 « La porte reste ouverte » | Position correcte |
-
-**Arguments pour l'ouverture :**
-- Les conditions sont réunies chez certains savants
-- Les nouvelles questions nécessitent l'ijtihad
-- Le hadith encourage l'ijtihad sans limite de temps
-
-> 💡 **L'Ijtihad est un devoir collectif permanent (fard kifaya) !**
+**Il n'a pas les outils.** Ash-Shāfi'ī exige de connaître *« les sunnas passées, les paroles des Anciens, le consensus des gens et leurs divergences, et la langue des Arabes »* (*ar-Risāla*, § 1471). La leçon 11 dit ce qu'il doit faire : demander aux savants.
 
 </details>
 
@@ -328,11 +130,7 @@ export const contentFr = `# 🔍 L'Ijtihad — L'Effort Jurisprudentiel
 
 ## 💭 Réflexion
 
-> **L'Imam Ibn Taymiyya** dit :
->
-> **« Chaque époque a ses mujtahids, et Allah ne laisse pas cette communauté sans quelqu'un qui établit la preuve. »**
-
-> 🎯 **L'Ijtihad est la vie du fiqh — sans lui, la Charia ne répondrait plus aux réalités !**
+Ash-Shāfi'ī demande au mujtahid de *« ne pas refuser d'écouter celui qui le contredit »*. L'ijtihād n'est pas l'assurance d'avoir raison : c'est un effort sincère, récompensé même dans l'erreur, et qui reste ouvert à la correction.
 
 ---
 
@@ -340,9 +138,24 @@ export const contentFr = `# 🔍 L'Ijtihad — L'Effort Jurisprudentiel
 
 | Concept | Explication |
 |---------|-------------|
-| 🎯 Définition | Effort du juriste pour déduire les statuts |
-| 📋 Conditions | Connaissance du Coran, Sunna, Usul, arabe... |
-| 📊 Niveaux | Absolu, dans l'école, dans les questions |
-| ⚖️ Domaine | Là où il n'y a pas de texte explicite |
-| 🔄 Changement | Le mujtahid peut réviser son avis |
+| 🎯 Définition | Déployer tout son effort pour atteindre le but (al-Juwaynī) |
+| ⚖️ Récompense | Deux s'il a raison, une s'il se trompe (al-Bukhārī 7352) |
+| 🔍 Domaine | Là où aucun statut précis n'existe (ash-Shāfi'ī) |
+| 📋 Conditions | Le Livre, la Sunna, le consensus et les divergences, la langue arabe, une raison saine, l'écoute (ash-Shāfi'ī) |
+| 📜 Exemple | Les Banū Qurayẓa ; Dāwūd et Sulaymān |
+
+---
+
+## 📚 Sources et Références
+
+| Ouvrage | Auteur |
+|---------|--------|
+| **Sahih Al-Bukhari** — n° 946, 3427 et 7352 | Imam Al-Bukhari |
+| **Sahih Muslim** — n° 1716, 1720 et 1770 | Imam Muslim |
+| **Ar-Risāla** | ash-Shāfi'ī |
+| **Al-Waraqāt** | Imām al-Ḥaramayn al-Juwaynī |
+
+---
+
+**والله أعلم**
 `;

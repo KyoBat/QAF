@@ -1,375 +1,160 @@
 /**
- * Usul al-Fiqh - Leçon 009 : Les Statuts Légaux (Al-Ahkam At-Taklifiyya)
- * Contenu en français - Version immersive
+ * Usul al-Fiqh - Leçon 009 : Les Statuts Légaux (Al-Aḥkām)
+ * Contenu en français : scène authentique, définitions citées de leur ouvrage
  */
 
-export const contentFr = `# ⚖️ Les Statuts Légaux — Les Cinq Qualifications
+export const contentFr = `# ⚖️ Les Statuts Légaux (Al-Aḥkām) — Obligatoire, Recommandé, Permis…
 
-> **﴿ Aujourd'hui, J'ai parachevé pour vous votre religion ﴾**
->
-> — **[Al-Ma'ida : 3]**
+> Un homme du Najd arrive à Médine, les cheveux en bataille. On entend sa voix bourdonner de loin sans comprendre ce qu'il dit, jusqu'à ce qu'il s'approche : il interroge le Messager d'Allah ﷺ sur l'Islam. *« Cinq prières dans le jour et la nuit. — Dois-je autre chose ? — Non, sauf si tu le fais volontairement. — Et le jeûne de Ramadan. — Dois-je autre chose ? — Non, sauf si tu le fais volontairement. »* Puis la zakat, avec la même question et la même réponse. L'homme s'en va en disant : *« Par Allah, je n'ajouterai rien à cela et je n'en retrancherai rien. »* Le Prophète ﷺ dit : *« Il a réussi, s'il dit vrai. »* (al-Bukhārī 46 ; Muslim 11)
 
----
-
-## 📖 Introduction
-
-### 📜 Scène : Le Compagnon et le Miel
-
-> **Médine, à l'époque du Prophète ﷺ...**
->
-> Un homme demanda au Prophète ﷺ :
->
-> *« Ô Messager d'Allah, le miel est-il permis ? »*
->
-> Le Prophète ﷺ répondit : **« Oui. »**
->
-> L'homme demanda encore : *« Et les sauterelles ? »*
->
-> **« Oui. »**
->
-> Un autre Compagnon observait et dit plus tard :
->
-> **« Tout ce sur quoi Allah a gardé le silence est pardonné. »**
-
-> 🎯 **La Charia classe tout acte humain en cinq catégories !**
+« Dois-je ? » : c'est la question de l'obligatoire. « Sauf si tu le fais volontairement » : c'est la porte du recommandé. Ce dialogue contient déjà la distinction que les savants des Usul ont mise en mots.
 
 ---
 
-### 📜 Scène : La Question de l'Obligation
+## 📖 Les Deux Sortes de Statuts
 
-> Un étudiant demanda à son professeur :
+Ibn Qudāma distingue deux sortes de statuts (*Rawḍat an-Nāẓir*) :
+
+| Sorte | Ce qu'elle dit | Exemple d'Ibn Qudāma |
+|-------|----------------|----------------------|
+| 📋 **Le statut d'obligation (*taklīfī*)** | Ce qui est demandé, défendu ou laissé au choix | La peine est obligatoire contre le fornicateur |
+| 🔗 **Le statut déclaratif (*waḍ'ī*)** | Ce que la Loi a établi comme cause d'un statut | La fornication est rendue cause de la peine |
+
+Ibn Qudāma explique : *« Comme il était difficile aux gens de connaître le discours du Législateur en toute situation, Il le leur a rendu visible par des choses perceptibles, qu'Il a établies comme entraînant leurs statuts. »* Et il ajoute : *« Allah a, pour le fornicateur, deux statuts : rendre la peine obligatoire contre lui, et faire de la fornication ce qui l'entraîne. »*
+
+---
+
+## 📊 Les Statuts d'Obligation
+
+Al-Juwaynī en donne les définitions (*al-Waraqāt*) :
+
+| Statut | Définition d'al-Juwaynī |
+|--------|-------------------------|
+| ✅ **Wājib** (obligatoire) | *« Ce dont l'accomplissement est récompensé et l'abandon puni »* |
+| 💚 **Mandūb** (recommandé) | *« Ce dont l'accomplissement est récompensé et l'abandon non puni »* |
+| ⚪ **Mubāḥ** (permis) | *« Ce dont ni l'accomplissement n'est récompensé ni l'abandon puni »* |
+| 🟡 **Makrūh** (déconseillé) | *« Ce dont l'abandon est récompensé et l'accomplissement non puni »* |
+| ❌ **Maḥẓūr** (interdit) | *« Ce dont l'abandon est récompensé et l'accomplissement puni »* |
+
+---
+
+## ✅ L'Obligatoire (Al-Wājib)
+
+### Définitions d'Ibn Qudāma
+
+Ibn Qudāma rapporte trois définitions (*Rawḍat an-Nāẓir*) : *« ce dont l'abandon est menacé de châtiment »* ; *« ce dont celui qui le délaisse est puni »* ; *« ce dont celui qui le délaisse est blâmé par la Loi »*.
+
+### Fard et wājib : la même chose ?
+
+| Avis | Ce qu'en dit Ibn Qudāma |
+|------|--------------------------|
+| 🟰 **Synonymes** | *« Le fard est le wājib, selon l'une des deux versions [rapportées d'Aḥmad], car leurs définitions sont identiques ; c'est l'avis d'ash-Shāfi'ī »* |
+| 🔺 **Le fard est plus fort** | Selon l'autre version : *« le fard est plus appuyé »* ; on a dit que c'est *« ce dont l'obligation est certaine, comme dans l'école d'Abū Ḥanīfa »*, ou *« ce qu'on ne tolère pas de laisser, ni volontairement ni par oubli, comme les piliers de la prière »* |
+
+---
+
+## 💚 Le Recommandé (Al-Mandūb)
+
+### Définition d'Ibn Qudāma
+
+> *« Ce qui est ordonné, sans que son abandon entraîne de blâme »* ; *« et l'on a dit : ce dont l'accomplissement est récompensé, sans châtiment pour l'abandon »*.
 >
-> *« Comment savoir si quelque chose est obligatoire ou juste recommandé ? »*
+> — Ibn Qudāma, *Rawḍat an-Nāẓir*
+
+### Le siwāk : un ordre retenu par miséricorde
+
+> **« لَوْلاَ أَنْ أَشُقَّ عَلَى أُمَّتِي ـ أَوْ عَلَى النَّاسِ ـ لأَمَرْتُهُمْ بِالسِّوَاكِ مَعَ كُلِّ صَلاَةٍ »**
 >
-> Le professeur répondit :
+> *« Si je ne craignais de rendre les choses pénibles à ma communauté (ou : aux gens), je leur aurais ordonné le siwāk à chaque prière. »*
 >
-> **« Regarde les conséquences : celui qui délaisse l'obligatoire est-il puni ? Celui qui délaisse le recommandé l'est-il ? »**
+> — **[Al-Bukhari (887) et Muslim (252)]**
+
+Ibn Qudāma cite ce hadith dans sa discussion du recommandé : le Prophète ﷺ encourage le siwāk, mais ne l'a pas imposé. Le recommandé est demandé, sans être exigé.
+
+---
+
+## ⚪ Le Permis (Al-Mubāḥ)
+
+Le permis n'apporte, en lui-même, ni récompense ni péché. Mais l'intention peut en faire une source de récompense. Des Compagnons dirent au Prophète ﷺ que les gens aisés emportaient les récompenses, car ils donnaient en aumône le surplus de leurs biens. Le Prophète ﷺ leur énuméra ce qui est aumône, et dit :
+
+> **« وَفِي بُضْعِ أَحَدِكُمْ صَدَقَةٌ »** قَالُوا : يَا رَسُولَ اللَّهِ، أَيَأْتِي أَحَدُنَا شَهْوَتَهُ وَيَكُونُ لَهُ فِيهَا أَجْرٌ؟ قَالَ : **« أَرَأَيْتُمْ لَوْ وَضَعَهَا فِي حَرَامٍ أَكَانَ عَلَيْهِ فِيهَا وِزْرٌ؟ فَكَذَلِكَ إِذَا وَضَعَهَا فِي الْحَلاَلِ كَانَ لَهُ أَجْرٌ »**
 >
-> L'étudiant comprit : **« Donc c'est par le statut de celui qui le délaisse ! »**
-
-> 💡 **Chaque statut a des conséquences précises !**
-
----
-
-## 📖 Définition du Statut Légal (Hukm)
-
-### Linguistiquement
-
-| Terme | Signification |
-|-------|---------------|
-| **Hukm** | Le jugement, la décision |
-
-### Techniquement
-
-> **Le Statut Légal** : Le discours du Législateur relatif aux actes des responsables légaux (mukallafin), en termes d'exigence, de choix ou de condition.
-
-### Les Deux Types de Statuts
-
-| Type | Définition |
-|------|------------|
-| ⚖️ Statuts d'assignation (Taklifi) | Ce que l'on doit faire ou éviter |
-| 📋 Statuts de qualification (Wad'i) | Les conditions, causes, empêchements |
+> *« Et dans l'union de l'un de vous avec son épouse, il y a une aumône. » Ils dirent : « Ô Messager d'Allah, l'un de nous satisfait son désir et en aurait une récompense ? » Il dit : « Dites-moi : s'il le faisait dans l'illicite, n'en porterait-il pas un péché ? De même, quand il le fait dans le licite, il en a une récompense. »*
+>
+> — **[Muslim (1006)]**
 
 ---
 
-## 📊 Les Cinq Statuts d'Assignation
+## 🟡 Le Déconseillé (Al-Makrūh)
 
-### Vue d'Ensemble
+### Définition d'Ibn Qudāma
 
-| Statut | Définition | Conséquence |
-|--------|------------|-------------|
-| ✅ Obligatoire (Wajib) | Exigé de manière ferme | Récompensé si fait, puni si délaissé |
-| 💚 Recommandé (Mandub) | Exigé de manière non ferme | Récompensé si fait, non puni si délaissé |
-| ⚪ Permis (Mubah) | Choix laissé | Ni récompense ni punition |
-| 🟡 Détestable (Makruh) | Déconseillé de manière non ferme | Récompensé si délaissé, non puni si fait |
-| ❌ Interdit (Haram) | Interdit de manière ferme | Récompensé si délaissé, puni si fait |
+Ibn Qudāma : *« C'est ce dont l'abandon vaut mieux que l'accomplissement. »* Il précise que le mot est parfois employé pour l'interdit, et parfois pour *« ce qui a fait l'objet d'une interdiction de délicatesse (tanzīh), dont l'accomplissement n'entraîne pas de châtiment »* (*Rawḍat an-Nāẓir*).
 
----
+### Exemple : marcher avec une seule sandale
 
-## ✅ L'Obligatoire (Al-Wajib)
+> **« لاَ يَمْشِ أَحَدُكُمْ فِي نَعْلٍ وَاحِدَةٍ، لِيُنْعِلْهُمَا جَمِيعًا أَوْ لِيَخْلَعْهُمَا جَمِيعًا »**
+>
+> *« Que l'un de vous ne marche pas avec une seule sandale : qu'il les mette toutes les deux, ou qu'il les ôte toutes les deux. »*
+>
+> — **[Al-Bukhari (5856) et Muslim (2097)]**
 
-### Définition
-
-> **L'Obligatoire** : Ce que le Législateur a exigé de manière ferme.
-
-### Signes de l'Obligation
-
-| Signe | Exemple |
-|-------|---------|
-| 📜 L'ordre (impératif) | ﴿ Accomplissez la prière ﴾ |
-| ⚖️ La menace pour celui qui délaisse | ﴿ Malheur aux priants qui sont négligents ﴾ |
-| 📝 Le mot « obligation » | ﴿ Le pèlerinage est un devoir envers Allah ﴾ |
-
-### Types d'Obligations
-
-| Type | Définition | Exemple |
-|------|------------|---------|
-| 👤 Individuelle ('Ayni) | Incombe à chaque personne | Les 5 prières |
-| 👥 Collective (Kifa'i) | Si certains le font, les autres sont déchargés | La prière funéraire |
-| ⏰ Délimitée (Mu'ayyan) | Temps précis | Le jeûne de Ramadan |
-| 🔄 Non délimitée (Muwassa') | Temps flexible | Les 5 prières dans leurs plages |
+An-Nawawī en tire : *« Il est déconseillé de marcher avec une seule sandale, un seul chausson ou une seule chaussure, sans excuse ; sa preuve, ce sont ces hadiths »* (*Sharḥ Ṣaḥīḥ Muslim*).
 
 ---
 
-## 💚 Le Recommandé (Al-Mandub)
+## ❌ L'Interdit (Al-Maḥẓūr)
 
-### Définition
-
-> **Le Recommandé** : Ce que le Législateur a demandé sans l'imposer fermement.
-
-### Autres Appellations
-
-| Terme | Signification |
-|-------|---------------|
-| 📿 Sunna | Pratique du Prophète ﷺ |
-| 💚 Mustahabb | Aimé, préféré |
-| ⭐ Nafl | Surérogatoire |
-| 🎁 Tatawwu' | Volontaire |
-
-### Types de Recommandé
-
-| Type | Définition | Exemple |
-|------|------------|---------|
-| ⭐ Sunna Mu'akkada | Fortement recommandé | Les rawatib (prières régulières) |
-| 🌟 Sunna Ghayr Mu'akkada | Légèrement recommandé | 2 rak'as avant le Maghrib |
-| 🎁 Nawafil | Actes surérogatoires | Les prières nocturnes |
+Al-Juwaynī : *« Ce dont l'abandon est récompensé et l'accomplissement puni. »* Il précise, au chapitre de l'interdiction, que celle-ci *« indique la corruption de ce qui est interdit »* (*al-Waraqāt*).
 
 ---
 
-## ⚪ Le Permis (Al-Mubah)
+## ✔️ Valide et Nul
 
-### Définition
+Al-Juwaynī ajoute deux statuts aux cinq précédents (*al-Waraqāt*) :
 
-> **Le Permis** : Ce que le Législateur a laissé au choix du responsable.
-
-### Caractéristiques
-
-| Aspect | Explication |
-|--------|-------------|
-| ⚖️ Ni récompense ni punition | En soi |
-| 🎯 Peut devenir autre chose | Selon l'intention |
-| 🌍 L'origine des choses | Tout est permis sauf preuve contraire |
-
-### Exemples
-
-| Acte | Statut de base |
-|------|----------------|
-| 🍽️ Manger et boire | Permis |
-| 😴 Dormir | Permis |
-| 🚶 Marcher | Permis |
-| 👔 Choix des vêtements | Permis |
-
-### Transformation du Permis
-
-| Si... | Devient |
-|-------|---------|
-| 🕌 Manger pour avoir la force de prier | Recommandé |
-| 🚫 Manger jusqu'à se nuire | Détestable ou interdit |
-| ⏰ Dormir au lieu de prier Fajr | Interdit |
+| Statut | Définition |
+|--------|------------|
+| ✔️ **Ṣaḥīḥ** (valide) | *« Ce qui produit son effet et compte »* |
+| ✖️ **Bāṭil** (nul) | *« Ce qui ne produit pas son effet et ne compte pas »* |
 
 ---
 
-## 🟡 Le Détestable (Al-Makruh)
+## 🎯 Exercice : Quel Statut ?
 
-### Définition
-
-> **Le Détestable** : Ce que le Législateur a déconseillé sans l'interdire fermement.
-
-### Caractéristiques
-
-| Aspect | Explication |
-|--------|-------------|
-| 🎁 Récompense à l'éviter | Pas de punition si on le fait |
-| ⚖️ Moins grave que l'interdit | Mais à éviter |
-| 📜 Indication non ferme | Pas de menace claire |
-
-### Types de Détestable
-
-| Type | Définition | Exemple |
-|------|------------|---------|
-| 🟠 Makruh Tahrimi | Proche de l'interdit (Hanafites) | Vente sur vente d'autrui |
-| 🟡 Makruh Tanzihi | Détestable léger | Prier en retenant un besoin |
-
-### Exemples
-
-| Acte | Statut |
-|------|--------|
-| 🚿 Gaspiller l'eau aux ablutions | Détestable |
-| 🕌 Prier face à quelqu'un | Détestable |
-| 🧅 Manger de l'ail avant la mosquée | Détestable |
-| 😴 Prier en état de somnolence | Détestable |
-
----
-
-## ❌ L'Interdit (Al-Haram)
-
-### Définition
-
-> **L'Interdit** : Ce que le Législateur a prohibé de manière ferme.
-
-### Signes de l'Interdiction
-
-| Signe | Exemple |
-|-------|---------|
-| 🚫 La forme prohibitive | ﴿ N'approchez pas de la fornication ﴾ |
-| ⚠️ La menace de punition | ﴿ Ceux qui dévorent l'usure... ﴾ |
-| 📝 Le mot « interdit » | ﴿ Vous est interdit la bête morte ﴾ |
-| 😡 La malédiction | « Allah a maudit le buveur de vin » |
-
-### Types d'Interdits
-
-| Type | Définition | Exemple |
-|------|------------|---------|
-| 🔴 Haram li-dhatihi | Interdit en soi | Le porc, le vin |
-| 🟠 Haram li-ghayrihi | Interdit pour autre raison | Jeûner les jours de l'Aïd |
-
-### Exemples d'Interdits Majeurs
-
-| Catégorie | Exemples |
-|-----------|----------|
-| 🕋 Contre la religion | L'associationnisme, l'apostasie |
-| 💚 Contre la vie | Le meurtre, le suicide |
-| 🧠 Contre la raison | L'alcool, les drogues |
-| 👶 Contre la filiation | La fornication, la calomnie |
-| 💰 Contre les biens | Le vol, l'usure, la fraude |
-
----
-
-## 📊 Tableau Récapitulatif
-
-| Statut | Faire | Ne pas faire |
-|--------|-------|---------------|
-| ✅ Obligatoire | ✅ Récompense | ❌ Punition |
-| 💚 Recommandé | ✅ Récompense | ⚪ Rien |
-| ⚪ Permis | ⚪ Rien | ⚪ Rien |
-| 🟡 Détestable | ⚪ Rien | ✅ Récompense |
-| ❌ Interdit | ❌ Punition | ✅ Récompense |
-
----
-
-## 🎯 Cas Contemporains
-
-### 🚗 Cas 1 : Le Permis de Conduire
-
-> **Situation** : Doit-on passer le permis de conduire pour conduire ?
-
-**❓ Quel statut ?**
+### Cas 1 : Les cinq prières, dans le hadith du Najdi
 
 <details>
 <summary>📜 Cliquez pour la réponse</summary>
 
-**Analyse :**
-
-| Élément | Évaluation |
-|---------|------------|
-| 📜 La loi l'exige | Obligation civile |
-| ⚖️ L'Islam ordonne d'obéir aux autorités | Dans le licite |
-| 🚗 Conduire sans permis = danger | Préservation de la vie |
-
-| Verdict | Explication |
-|---------|-------------|
-| ✅ Obligatoire | Car requis pour éviter le mal |
-
-> 💡 **Le permis lui-même n'est pas une adoration, mais son respect est obligatoire !**
+**Obligatoires** : à *« Dois-je autre chose ? »*, le Prophète ﷺ répond *« Non »* ; elles font partie de ce que l'homme *doit* (al-Bukhārī 46).
 
 </details>
 
----
-
-### 📱 Cas 2 : Les Réseaux Sociaux
-
-> **Situation** : Quel est le statut de l'utilisation des réseaux sociaux ?
-
-**❓ Permis, recommandé ou détestable ?**
+### Cas 2 : Une prière de plus, faite volontairement
 
 <details>
 <summary>📜 Cliquez pour la réponse</summary>
 
-**Selon l'usage :**
-
-| Usage | Statut |
-|-------|--------|
-| 📚 Apprendre la science | 💚 Recommandé |
-| 👨‍👩‍👧 Garder le lien familial | 💚 Recommandé |
-| 😐 Divertissement neutre | ⚪ Permis |
-| ⏰ Perte de temps excessive | 🟡 Détestable |
-| 🚫 Contenu illicite | ❌ Interdit |
-
-> 💡 **L'outil est neutre — c'est l'usage qui détermine le statut !**
+**Recommandée** : *« sauf si tu le fais volontairement »*. L'homme qui s'en tient à l'obligatoire *« a réussi, s'il dit vrai »* ; celui qui ajoute le volontaire en reçoit la récompense.
 
 </details>
 
----
-
-### 💊 Cas 3 : Le Vaccin
-
-> **Situation** : La vaccination est-elle obligatoire, recommandée ou permise ?
-
-**❓ Quel statut ?**
+### Cas 3 : Le siwāk avant la prière
 
 <details>
 <summary>📜 Cliquez pour la réponse</summary>
 
-**Analyse selon le contexte :**
-
-| Situation | Statut |
-|-----------|--------|
-| 🦠 Épidémie mortelle | ✅ Peut devenir obligatoire |
-| 🏥 Prévention normale | 💚 Recommandé |
-| 🤔 Sans besoin particulier | ⚪ Permis |
-| ⚠️ Si prouve des effets nocifs graves | 🟡 ou ❌ selon le cas |
-
-> 💡 **Le statut peut changer selon les circonstances !**
+**Recommandé** : le Prophète ﷺ dit qu'il l'aurait ordonné s'il ne craignait la peine pour sa communauté (al-Bukhārī 887). Il ne l'a donc pas imposé.
 
 </details>
 
----
-
-### 🏋️ Cas 4 : Le Sport
-
-> **Situation** : Quel est le statut de faire du sport ?
-
-**❓ Obligatoire ? Recommandé ?**
+### Cas 4 : Marcher avec une seule sandale, sans excuse
 
 <details>
 <summary>📜 Cliquez pour la réponse</summary>
 
-**Analyse :**
-
-| Situation | Statut |
-|-----------|--------|
-| 💪 Pour préserver sa santé | 💚 Recommandé |
-| 🏃 Si la santé l'exige (sur avis médical) | ✅ Peut devenir obligatoire |
-| ⚽ Divertissement sain | ⚪ Permis |
-| 🚫 Si mène à délaisser les obligations | 🟡 Détestable |
-| 👙 Si mixité interdite ou tenues indécentes | ❌ Interdit |
-
-> 💡 **« Le croyant fort est meilleur et plus aimé d'Allah ! »**
-
-</details>
-
----
-
-### 🎮 Cas 5 : Les Jeux Vidéo
-
-> **Situation** : Quel est le statut des jeux vidéo ?
-
-**❓ Permis ou interdit ?**
-
-<details>
-<summary>📜 Cliquez pour la réponse</summary>
-
-**Selon le contenu et l'usage :**
-
-| Aspect | Statut |
-|--------|--------|
-| 🎯 Jeu éducatif modéré | ⚪ Permis |
-| ⏰ Jeu qui fait perdre la prière | ❌ Interdit (pour cette raison) |
-| 🎰 Jeu avec paris d'argent | ❌ Interdit |
-| 🔞 Contenu immoral | ❌ Interdit |
-| 💢 Jeu violent excessif | 🟡 Détestable au minimum |
-
-> 💡 **Le contenu, le temps passé et l'impact déterminent le statut !**
+**Déconseillé**, selon an-Nawawī, d'après les hadiths qui l'interdisent (al-Bukhārī 5856 ; Muslim 2097).
 
 </details>
 
@@ -377,21 +162,34 @@ export const contentFr = `# ⚖️ Les Statuts Légaux — Les Cinq Qualificatio
 
 ## 💭 Réflexion
 
-> **L'Imam Ash-Shatibi** dit :
->
-> **« La Charia est venue pour sortir le responsable de ses passions afin qu'il soit un serviteur d'Allah par choix. »**
-
-> 🎯 **Les cinq statuts encadrent toute la vie du musulman — de l'obligatoire à l'interdit !**
+Le Najdi a juré de ne rien ajouter ni retrancher, et le Prophète ﷺ a dit : *« Il a réussi, s'il dit vrai. »* Celui qui accomplit l'obligatoire a réussi ; le recommandé est une porte ouverte à qui veut davantage. Connaître les statuts, c'est savoir où est la limite, et où commence la générosité.
 
 ---
 
 ## 📚 Résumé
 
-| Statut | Définition | Exemple |
-|--------|------------|---------|
-| ✅ Obligatoire | Exigé fermement | Les 5 prières |
-| 💚 Recommandé | Exigé sans fermeté | Les rawatib |
-| ⚪ Permis | Laissé au choix | Manger, boire |
-| 🟡 Détestable | Déconseillé sans fermeté | Gaspiller l'eau |
-| ❌ Interdit | Prohibé fermement | L'usure, l'alcool |
+| Statut | Définition (al-Juwaynī) |
+|--------|-------------------------|
+| ✅ Wājib | Récompensé si accompli, puni si délaissé |
+| 💚 Mandūb | Récompensé si accompli, non puni si délaissé |
+| ⚪ Mubāḥ | Ni récompense ni punition |
+| 🟡 Makrūh | Récompensé si délaissé, non puni si accompli |
+| ❌ Maḥẓūr | Récompensé si délaissé, puni si accompli |
+| ✔️ Ṣaḥīḥ / ✖️ Bāṭil | Produit son effet / ne le produit pas |
+
+---
+
+## 📚 Sources et Références
+
+| Ouvrage | Auteur |
+|---------|--------|
+| **Sahih Al-Bukhari** — n° 46, 887 et 5856 | Imam Al-Bukhari |
+| **Sahih Muslim** — n° 11, 252, 1006 et 2097 | Imam Muslim |
+| **Al-Waraqāt** | Imām al-Ḥaramayn al-Juwaynī |
+| **Rawḍat an-Nāẓir** | Ibn Qudāma |
+| **Sharḥ Ṣaḥīḥ Muslim** | an-Nawawī |
+
+---
+
+**والله أعلم**
 `;

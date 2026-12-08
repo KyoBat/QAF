@@ -1,351 +1,208 @@
 /**
- * Usul al-Fiqh - Leçon 003 : La Sunna Prophétique
- * Contenu en français - Version immersive
+ * Usul al-Fiqh - Leçon 003 : La Sunna
+ * Contenu en français : scène authentique, définitions citées de leur ouvrage
  */
 
-export const contentFr = `# 📜 La Sunna Prophétique — La Deuxième Source de la Législation
+export const contentFr = `# 📜 La Sunna — La Deuxième Source de la Législation
 
-> **﴿ Et ce que le Messager vous donne, prenez-le ; et ce qu'il vous interdit, abstenez-vous-en ﴾**
->
-> — **[Al-Hashr : 7]**
+> 'Abd Allāh ibn Mas'ūd a déclaré maudites, entre autres, celles qui tatouent et celles qui se font tatouer. La nouvelle parvient à une femme des Banū Asad, Umm Ya'qūb. Elle vient le trouver : *« J'ai lu tout ce qu'il y a entre les deux couvertures du Coran, et je n'y ai pas trouvé ce que tu dis. »* Ibn Mas'ūd lui répond : *« Si tu l'avais vraiment lu, tu l'y aurais trouvé. N'as-tu pas lu : "Prenez ce que le Messager vous donne ; et ce qu'il vous interdit, abstenez-vous-en" ? — Si. — Eh bien, il l'a interdit. »* (al-Bukhārī 4886 ; Muslim 2125)
 
----
-
-## 📖 Introduction
-
-### 📜 Scène : Mu'adh ibn Jabal Part au Yémen
-
-> **Médine, an 10 de l'Hégire...**
->
-> Le Prophète ﷺ envoya **Mu'adh ibn Jabal** — qu'Allah l'agrée — comme juge au Yémen.
->
-> Avant qu'il ne monte sur sa monture, le Prophète ﷺ lui demanda :
->
-> **« Sur quelle base jugeras-tu, ô Mu'adh ? »**
->
-> Mu'adh répondit : *« Selon le Livre d'Allah. »*
->
-> **« Et si tu ne trouves pas ? »**
->
-> Il dit : *« Selon la Sunna du Messager d'Allah. »*
->
-> **« Et si tu ne trouves pas ? »**
->
-> Il dit : *« Je ferai l'effort de réflexion de mon mieux. »*
->
-> Le Prophète ﷺ frappa sur sa poitrine et dit :
->
-> **« Louange à Allah qui a guidé l'envoyé du Messager d'Allah vers ce qui agrée le Messager d'Allah ! »**
->
-> — **[Rapporté par Abu Dawud et At-Tirmidhi — sa chaîne est discutée mais il est célèbre dans les livres d'Usul]**
-
-> 🎯 **La Sunna est la deuxième source — directement après le Coran !**
-
----
-
-### 📜 Scène : « J'ai reçu le Coran et son équivalent avec lui »
-
-> Le Prophète ﷺ dit :
->
-> **« Certes, j'ai reçu le Livre et son équivalent avec lui. Bientôt viendra un homme repu, allongé sur son divan, qui dira : "Tenez-vous-en à ce Coran ! Ce que vous y trouvez de licite, déclarez-le licite, et ce que vous y trouvez d'illicite, déclarez-le illicite..." »**
->
-> — **[Rapporté par Abu Dawud]**
-
-> ⚠️ **Celui qui rejette la Sunna a rejeté la moitié de la religion !**
+Umm Ya'qūb cherchait la règle dans le Coran seul. Ibn Mas'ūd lui montre que le Coran lui-même renvoie à la Sunna.
 
 ---
 
 ## 📖 Définition de la Sunna
 
-### Linguistiquement
+### Ce qui en fait partie
 
-| Terme | Signification |
-|-------|---------------|
-| **Sunna** | La voie, la conduite |
+Al-Juwaynī explique, au chapitre des actes du Prophète ﷺ (*al-Waraqāt*), que ses paroles, ses actes et ce qu'il a approuvé sont tous des preuves :
 
-### Techniquement
+> **« وإقرار صاحب الشريعة على القول الصادر من أحد هو قول صاحب الشريعة، وإقراره على الفعل كفعله »**
+>
+> *« L'approbation, par l'auteur de la Loi, d'une parole prononcée par quelqu'un équivaut à sa propre parole, et son approbation d'un acte équivaut à son propre acte. »*
+>
+> — al-Juwaynī, *al-Waraqāt*
 
-> **La Sunna selon les Usuliyyun** : Ce qui émane du Prophète ﷺ en termes de **parole**, **acte** ou **approbation tacite**.
+| Catégorie | Définition | Exemple |
+|-----------|------------|---------|
+| 🗣️ **Qawliyya** (parole) | Ce que le Prophète ﷺ a dit | « Ne peut être réunie une femme avec sa tante paternelle, ni une femme avec sa tante maternelle » (al-Bukhārī 5109) |
+| 🤲 **Fi'liyya** (acte) | Ce qu'il a fait | Sa prière, qu'il a demandé d'imiter : « Priez comme vous m'avez vu prier » (al-Bukhārī 631) |
+| 👁️ **Taqrīriyya** (approbation) | Ce qu'il a vu ou entendu sans le désapprouver | Khālid ibn al-Walīd a mangé du lézard pendant que le Prophète ﷺ le regardait (al-Bukhārī 5391) |
 
----
+### Ses actes : obligatoires, recommandés ou permis ?
 
-## 📊 Catégories de la Sunna
+Al-Juwaynī rapporte trois avis chez ses compagnons shafiites sur l'acte fait par dévotion : il serait obligatoire, recommandé, ou l'on s'abstient de trancher. L'acte qui n'est pas fait par dévotion indique la simple permission (*al-Waraqāt*). Le verset qu'il cite pour montrer que ses actes concernent aussi sa communauté, sauf preuve qu'ils lui sont propres :
 
-### 1️⃣ La Sunna Verbale (Qawliyya)
-
-| Définition | Exemple |
-|------------|---------|
-| Ce que le Prophète ﷺ a dit | « Les actes ne valent que par les intentions » |
-| | « Priez comme vous m'avez vu prier » |
-
-### 2️⃣ La Sunna Actuelle (Fi'liyya)
-
-| Définition | Exemple |
-|------------|---------|
-| Ce que le Prophète ﷺ a fait | Sa manière de prier |
-| | Sa manière de faire le pèlerinage |
-
-### 3️⃣ La Sunna d'Approbation (Taqririyya)
-
-| Définition | Exemple |
-|------------|---------|
-| Ce que le Prophète ﷺ a vu sans le désapprouver | Des Compagnons ont mangé un lézard devant lui, il ne l'a pas interdit |
-| | Il a vu des gens faire quelque chose sans les réprimander |
+> **﴿ لَقَدْ كَانَ لَكُمْ فِي رَسُولِ اللَّهِ أُسْوَةٌ حَسَنَةٌ ﴾**
+>
+> *« En effet, vous avez dans le Messager d'Allah un excellent modèle [à suivre] »*
+>
+> — **[Al-Ahzab : 21]**
 
 ---
 
 ## ⚖️ L'Autorité de la Sunna
 
-### Les Preuves du Coran
+### Dans le Coran
 
-| Verset | Signification |
-|--------|---------------|
-| ﴿ Obéissez à Allah et obéissez au Messager ﴾ | L'obéissance au Prophète est ordonnée |
-| ﴿ Ce que le Messager vous donne, prenez-le ﴾ | Obligation de suivre ses ordres |
-| ﴿ En effet, vous avez dans le Messager d'Allah un excellent modèle ﴾ | Le Prophète est un exemple |
+| Verset | Ce qu'il établit |
+|--------|------------------|
+| ﴿ Quiconque obéit au Messager obéit certainement à Allah ﴾ [An-Nisa' : 80] | Obéir au Prophète ﷺ, c'est obéir à Allah |
+| ﴿ Prenez ce que le Messager vous donne; et ce qu'il vous interdit, abstenez-vous en ﴾ [Al-Hashr : 7] | Ses ordres et ses interdictions s'imposent |
+| ﴿ Obéissez à Allah, et obéissez au Messager ﴾ [An-Nisa' : 59] | Les deux obéissances vont ensemble |
 
-### Les Preuves de la Sunna
+### Dans la Sunna
 
-| Hadith | Signification |
-|--------|---------------|
-| « J'ai reçu le Livre et son équivalent » | La Sunna a une autorité égale |
-| « Que celui qui est présent transmette à celui qui est absent » | Obligation de transmettre |
+Le Prophète ﷺ a annoncé que certains voudraient s'en tenir au Coran seul :
 
-### Le Consensus
+> **« أَلاَ إِنِّي أُوتِيتُ الْكِتَابَ وَمِثْلَهُ مَعَهُ، أَلاَ يُوشِكُ رَجُلٌ شَبْعَانُ عَلَى أَرِيكَتِهِ يَقُولُ عَلَيْكُمْ بِهَذَا الْقُرْآنِ فَمَا وَجَدْتُمْ فِيهِ مِنْ حَلاَلٍ فَأَحِلُّوهُ وَمَا وَجَدْتُمْ فِيهِ مِنْ حَرَامٍ فَحَرِّمُوهُ »**
+>
+> *« J'ai reçu le Livre, et son équivalent avec lui. Bientôt, un homme repu, sur son divan, dira : "Tenez-vous-en à ce Coran : ce que vous y trouvez de licite, tenez-le pour licite, et ce que vous y trouvez d'illicite, tenez-le pour illicite." »*
+>
+> — **[Abu Dawud (4604)]** — jugé authentique par al-Albānī, al-Arna'ūṭ et Zubayr 'Alī Zay
 
-> Les savants sont unanimes : la Sunna est une source de législation contraignante.
+Et il a dit :
+
+> **« كُلُّ أُمَّتِي يَدْخُلُونَ الْجَنَّةَ إِلاَّ مَنْ أَبَى »** قَالُوا : يَا رَسُولَ اللَّهِ، وَمَنْ يَأْبَى؟ قَالَ : **« مَنْ أَطَاعَنِي دَخَلَ الْجَنَّةَ، وَمَنْ عَصَانِي فَقَدْ أَبَى »**
+>
+> *« Toute ma communauté entrera au Paradis, sauf celui qui refuse. » On demanda : « Ô Messager d'Allah, qui refuse ? » Il dit : « Celui qui m'obéit entre au Paradis, et celui qui me désobéit, celui-là refuse. »*
+>
+> — **[Al-Bukhari (7280)]**
 
 ---
 
 ## 📊 Rapport entre la Sunna et le Coran
 
-### 1️⃣ La Sunna Confirme le Coran
+Ash-Shāfi'ī écrit dans *ar-Risāla* : *« Je ne connais aucun savant qui conteste que les sunnas du Prophète sont de trois sortes ; ils sont unanimes sur deux d'entre elles. »* (§ 299)
 
-| Exemple | Explication |
-|---------|-------------|
-| Le Coran ordonne la prière | La Sunna ordonne la prière également |
-| Le Coran interdit l'usure | La Sunna l'interdit aussi |
+| Sorte | Ce qu'en dit ash-Shāfi'ī (*ar-Risāla*, § 300-303) |
+|-------|-----------------------------------------------------|
+| 1️⃣ **Elle dit la même chose que le Coran** | *« Ce pour quoi Allah a révélé un texte du Livre, et le Messager d'Allah a exposé la même chose que ce texte »* |
+| 2️⃣ **Elle explique le Coran** | *« Ce pour quoi Allah a révélé un texte global, et le Messager a exposé, de la part d'Allah, ce qu'Il voulait dire »* ; par exemple *« sa Sunna qui expose le nombre des prières et leur accomplissement, sur la base de l'obligation globale de la prière »* |
+| 3️⃣ **Elle établit une règle hors du texte** | *« Ce que le Messager d'Allah a institué sur ce qui n'a pas de texte du Livre »* |
 
-### 2️⃣ La Sunna Explique le Coran
+> 💡 Sur la troisième sorte, ash-Shāfi'ī rapporte que les savants ont expliqué de façons différentes *comment* le Prophète ﷺ légifère hors du texte (§ 302-304).
 
-| Exemple | Explication |
-|---------|-------------|
-| ﴿ Accomplissez la prière ﴾ | La Sunna montre comment prier |
-| ﴿ Et acquittez la zakat ﴾ | La Sunna détaille les taux et conditions |
+### Un exemple commenté par ash-Shāfi'ī
 
-### 3️⃣ La Sunna Légifère Indépendamment
+Après la liste des femmes qu'il est interdit d'épouser, Allah dit :
 
-| Exemple | Explication |
-|---------|-------------|
-| Interdiction de cumuler la femme et sa tante | Non mentionné dans le Coran |
-| L'héritage de la grand-mère | Fixé par la Sunna uniquement |
+> **﴿ وَأُحِلَّ لَكُمْ مَا وَرَاءَ ذَٰلِكُمْ ﴾**
+>
+> *« A part cela, il vous est permis de les rechercher, en vous servant de vos biens et en concluant mariage »*
+>
+> — **[An-Nisa' : 24]**
+
+Et le Messager d'Allah ﷺ a dit :
+
+> **« لاَ يُجْمَعُ بَيْنَ الْمَرْأَةِ وَعَمَّتِهَا، وَلاَ بَيْنَ الْمَرْأَةِ وَخَالَتِهَا »**
+>
+> *« Ne peut être réunie une femme avec sa tante paternelle, ni une femme avec sa tante maternelle. »*
+>
+> — **[Al-Bukhari (5109)]**
+
+Ash-Shāfi'ī cite les deux textes ensemble et conclut : *« Je ne connais personne qui conteste qu'on doive le suivre. »* (*ar-Risāla*, § 628)
 
 ---
 
-## 🔐 Authenticité de la Sunna
+## 🔐 Comment On Sait qu'une Sunna Est Authentique
 
-### Les Catégories selon la Transmission
+### Selon le nombre de transmetteurs
 
-| Type | Définition | Statut |
-|------|------------|--------|
-| 🔒 Mutawatir | Rapporté par un grand nombre rendant le mensonge impossible | Certitude absolue |
-| 🔓 Ahad | Rapporté par un nombre limité | Probabilité forte |
+| Type | Définition d'al-Juwaynī (*al-Waraqāt*) | Ce qu'il produit selon lui |
+|------|----------------------------------------|----------------------------|
+| 🔒 **Mutawātir** | Rapporté par un groupe qui ne peut s'entendre sur un mensonge, à chaque étape, à partir de ce qui a été vu ou entendu | La certitude |
+| 🔓 **Āḥād** | Ce qui n'atteint pas ce degré | L'obligation d'agir, sans la certitude |
 
-### Les Catégories selon la Fiabilité
+### Selon la qualité de la chaîne
 
-| Type | Définition |
-|------|------------|
-| ✅ Sahih (Authentique) | Chaîne continue, rapporteurs fiables et précis |
-| 💚 Hasan (Bon) | Légèrement inférieur au sahih |
-| ❌ Da'if (Faible) | Défaut dans la chaîne ou les rapporteurs |
+Ibn aṣ-Ṣalāḥ définit le hadith authentique (*Muqaddima*) :
+
+> **« أَمَّا الْحَدِيثُ الصَّحِيحُ : فَهُوَ الْحَدِيثُ الْمُسْنَدُ الَّذِي يَتَّصِلُ إِسْنَادُهُ بِنَقْلِ الْعَدْلِ الضَّابِطِ عَنِ الْعَدْلِ الضَّابِطِ إِلَى مُنْتَهَاهُ، وَلَا يَكُونُ شَاذًّا، وَلَا مُعَلَّلًا »**
+>
+> *« Le hadith authentique est le hadith dont la chaîne est continue, chaque transmetteur intègre et précis le tenant d'un transmetteur intègre et précis jusqu'au bout, et qui n'est ni isolé contre plus fiable (*shādhdh*), ni atteint d'un défaut caché (*mu'allal*). »*
+
+> 📚 Le cours de **Mustalah al-Hadith** détaille ces degrés.
 
 ---
 
-## 📜 Histoire : L'Interdiction de l'Or pour les Hommes
+## 📜 Récit : la Bague d'Or
 
-### Le Récit
+Ibn 'Abbās raconte que le Messager d'Allah ﷺ vit une bague en or au doigt d'un homme. Il la lui retira, la jeta et dit :
 
-> Le Prophète ﷺ vit un homme portant une bague en or.
+> **« يَعْمِدُ أَحَدُكُمْ إِلَى جَمْرَةٍ مِنْ نَارٍ فَيَجْعَلُهَا فِي يَدِهِ »**
 >
-> Il la retira de sa main et la jeta en disant :
->
-> **« L'un de vous prend une braise de feu et la met dans sa main ! »**
->
-> Après le départ du Prophète ﷺ, on dit à l'homme : « Prends ta bague et profites-en ! »
->
-> Il répondit : **« Non, par Allah ! Je ne la prendrai pas alors que le Messager d'Allah ﷺ l'a jetée ! »**
->
-> — **[Rapporté par Muslim]**
+> *« L'un de vous va prendre une braise de feu et la met à sa main ! »*
 
-> 🎯 **Les Compagnons appliquaient la Sunna immédiatement !**
+Quand le Prophète ﷺ fut parti, on dit à l'homme : *« Reprends ta bague, tires-en profit. »* Il répondit : *« Non, par Allah, je ne la reprendrai jamais, alors que le Messager d'Allah ﷺ l'a jetée. »*
+
+> — **[Muslim (2090)]**
+
+> 🎯 Une parole et un geste du Prophète ﷺ ont suffi : l'homme n'a demandé ni verset ni explication.
 
 ---
 
-## 📊 Tableau Récapitulatif
+## 🎯 Exercice : Parole, Acte ou Approbation ?
 
-| Aspect | Détail |
-|--------|--------|
-| 📜 Définition | Parole, acte ou approbation du Prophète ﷺ |
-| ⚖️ Place | Deuxième source après le Coran |
-| 🔗 Relation au Coran | Confirme, explique ou légifère indépendamment |
-| 🔒 Authentification | Mutawatir ou Ahad |
-| ✅ Critères | Sahih, Hasan, Da'if |
+### Situation 1 : Khālid et le lézard
 
----
-
-## 🎯 Cas Contemporains
-
-### 🧔 Cas 1 : La Barbe est-elle Obligatoire ?
-
-> **Situation** : Le Prophète ﷺ a dit : « Laissez pousser la barbe ». Un jeune veut savoir si c'est obligatoire.
-
-**❓ Quel est le statut ?**
+Chez Maymūna, on présente au Prophète ﷺ un lézard rôti. Il retire sa main. Khālid demande : *« Est-ce interdit ? »* — *« Non, mais il n'y en a pas sur la terre de mon peuple, et je m'en sens dégoûté. »* Khālid le mange pendant que le Prophète ﷺ le regarde (al-Bukhārī 5391).
 
 <details>
 <summary>📜 Cliquez pour la réponse</summary>
 
-**Analyse Usuli :**
-
-| Élément | Analyse |
-|---------|---------|
-| 📜 L'ordre | « Laissez pousser » = forme impérative |
-| ⚖️ L'ordre implique l'obligation | Selon la règle de base |
-| 🔍 Y a-t-il un élément qui atténue ? | Divergence des savants |
-
-| Opinion | École |
-|---------|-------|
-| 🔴 Obligatoire | Majorité (Hanafite, Malikite, Hanbalite) |
-| 🟡 Fortement recommandé | Certains Chaféites |
-
-> 💡 **La divergence vient de l'interprétation de l'ordre !**
+**Parole et approbation** : il dit que ce n'est pas interdit, puis il voit Khālid en manger sans le désapprouver. Selon al-Juwaynī, son approbation d'un acte équivaut à son propre acte : manger du lézard est **permis**. Ne pas en manger lui-même relevait d'un goût personnel, comme il l'explique.
 
 </details>
 
----
+### Situation 2 : « Priez comme vous m'avez vu prier »
 
-### 🍖 Cas 2 : Manger avec la Main Droite
-
-> **Situation** : Le Prophète ﷺ a ordonné de manger avec la main droite. Est-ce obligatoire ?
-
-**❓ Quel est le statut ?**
+Mālik ibn al-Ḥuwayrith et des jeunes de son âge restent vingt jours auprès du Prophète ﷺ. Au départ, il leur dit : *« Retournez auprès des vôtres […] et priez comme vous m'avez vu prier »* (al-Bukhārī 631).
 
 <details>
 <summary>📜 Cliquez pour la réponse</summary>
 
-**Les savants distinguent :**
-
-| Type d'acte | Statut |
-|-------------|--------|
-| 🕌 Actes d'adoration | L'ordre implique l'obligation |
-| 🍽️ Actes de coutume | L'ordre implique la recommandation (selon certains) |
-
-| Opinion | Explication |
-|---------|-------------|
-| 🔴 Obligatoire | La forme est impérative |
-| 🟢 Fortement recommandé | Car c'est un acte de coutume |
-
-> 💡 **La méthode Usuli aide à distinguer les contextes !**
+**Une parole qui renvoie à des actes** : la parole ordonne d'imiter sa prière ; ce sont ses actes qui montrent comment prier. C'est la deuxième sorte d'ash-Shāfi'ī : la Sunna explique ﴿ Et accomplissez la Salât ﴾ [Al-Baqarah : 43].
 
 </details>
 
----
+### Situation 3 : La femme et sa tante
 
-### 👔 Cas 3 : Les Vêtements du Prophète ﷺ
-
-> **Situation** : Doit-on porter les mêmes vêtements que le Prophète ﷺ portait ?
-
-**❓ Est-ce une Sunna à suivre ?**
+*« Ne peut être réunie une femme avec sa tante paternelle, ni une femme avec sa tante maternelle »* (al-Bukhārī 5109).
 
 <details>
 <summary>📜 Cliquez pour la réponse</summary>
 
-**Classification des actes du Prophète ﷺ :**
-
-| Type | Exemple | Statut |
-|------|---------|--------|
-| 🕌 Acte d'adoration | Manière de prier | À suivre |
-| 🌍 Acte de coutume | Vêtements de son époque | Non obligatoire |
-| 👤 Acte personnel | Ce qu'il aimait manger | Permis de l'imiter |
-
-> 💡 **L'Usuli distingue entre les différents types d'actes !**
+**Une parole qui précise un texte général du Coran** : après la liste des femmes interdites, Allah dit ﴿ A part cela, il vous est permis de les rechercher ﴾ [An-Nisa' : 24], et la Sunna en excepte la femme et sa tante. Ash-Shāfi'ī : *« Je ne connais personne qui conteste qu'on doive le suivre »* (*ar-Risāla*, § 628).
 
 </details>
-
----
-
-### 📿 Cas 4 : Le Hadith Faible
-
-> **Situation** : Quelqu'un cite un hadith faible pour encourager une bonne action.
-
-**❓ Peut-on utiliser un hadith faible ?**
-
-<details>
-<summary>📜 Cliquez pour la réponse</summary>
-
-**Conditions selon ceux qui le permettent :**
-
-| Condition | Explication |
-|-----------|-------------|
-| 1️⃣ | Faiblesse légère (pas inventé) |
-| 2️⃣ | S'inscrit dans un principe général établi |
-| 3️⃣ | Uniquement pour les vertus (fadail) |
-| 4️⃣ | Ne pas croire fermement qu'il est du Prophète ﷺ |
-
-| Opinion | Détail |
-|---------|--------|
-| 🟢 Permis avec conditions | Majorité des savants |
-| 🔴 Interdit absolument | Certains comme Ibn Hazm |
-
-> 💡 **Les Usul nous enseignent la prudence dans l'utilisation des preuves !**
-
-</details>
-
----
-
-### 🕌 Cas 5 : Hadith Ahad en Matière de Croyance
-
-> **Situation** : Peut-on baser des points de croyance sur un hadith Ahad ?
-
-**❓ Quel est l'avis ?**
-
-<details>
-<summary>📜 Cliquez pour la réponse</summary>
-
-**Deux positions principales :**
-
-| Opinion | Argument |
-|---------|----------|
-| 🔴 Non, seulement Mutawatir | La croyance exige la certitude absolue |
-| 🟢 Oui, si authentique | Le Prophète ﷺ envoyait des individus enseigner la religion |
-
-**La position majoritaire des Salaf :**
-> Si le hadith est authentique, il est accepté en croyance et en pratique.
-
-> 💡 **L'Usuli doit connaître cette divergence méthodologique !**
-
-</details>
-
----
-
-## 💭 Réflexion
-
-> **L'Imam Malik** — qu'Allah lui fasse miséricorde — dit :
->
-> **« Chacun peut voir son avis accepté ou rejeté, sauf l'occupant de cette tombe ﷺ. »**
->
-> Et il pointait vers la tombe du Prophète ﷺ.
-
-> 🎯 **La Sunna est la lumière qui guide — celui qui s'en éloigne s'égare !**
 
 ---
 
 ## 📚 Résumé
 
-| Concept | Explication |
-|---------|-------------|
-| 🎯 Définition | Parole, acte ou approbation du Prophète ﷺ |
-| ⚖️ Place | Deuxième source de législation |
-| 📊 Types | Verbale, actuelle, d'approbation |
-| 🔗 Rapport au Coran | Confirme, explique, légifère |
-| 🔒 Authentification | Science du hadith |
+| Aspect | Détail |
+|--------|--------|
+| 📜 Contenu | Paroles, actes et approbations du Prophète ﷺ (al-Juwaynī) |
+| ⚖️ Autorité | Ordonnée par le Coran [Al-Hashr : 7 ; An-Nisa' : 80] et par la Sunna (Abū Dāwūd 4604 ; al-Bukhārī 7280) |
+| 🔗 Avec le Coran | Elle dit la même chose, l'explique, ou établit une règle hors du texte (ash-Shāfi'ī) |
+| 🔒 Transmission | Mutawātir ou āḥād |
+| ✅ Authenticité | Chaîne continue de transmetteurs intègres et précis, sans anomalie ni défaut (Ibn aṣ-Ṣalāḥ) |
+
+---
+
+## 📚 Sources et Références
+
+| Ouvrage | Auteur |
+|---------|--------|
+| **Sahih Al-Bukhari** — n° 631, 4886, 5109, 5391 et 7280 | Imam Al-Bukhari |
+| **Sahih Muslim** — n° 2090 et 2125 | Imam Muslim |
+| **Sunan Abi Dawud** — n° 4604 | Imam Abu Dawud |
+| **Ar-Risāla** | ash-Shāfi'ī |
+| **Al-Waraqāt** | Imām al-Ḥaramayn al-Juwaynī |
+| **Muqaddima** | Ibn aṣ-Ṣalāḥ |
+
+---
+
+**والله أعلم**
 `;

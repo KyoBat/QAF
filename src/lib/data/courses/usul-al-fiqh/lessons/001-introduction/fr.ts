@@ -1,319 +1,182 @@
 /**
  * Usul al-Fiqh - Leçon 001 : Introduction aux Fondements du Fiqh
- * Contenu en français - Version immersive
+ * Contenu en français : scène authentique, définitions citées de leur ouvrage
  */
 
-export const contentFr = `# ⚖️ Introduction aux Usul al-Fiqh — La Clé de l'Ijtihad
+export const contentFr = `# ⚖️ Introduction aux Usul al-Fiqh — La Science des Preuves
 
-> **﴿ Interrogez les gens du Rappel si vous ne savez pas ﴾**
->
-> — **[An-Nahl : 43]**
+> Bassora, au IIᵉ siècle de l'Hégire. 'Abd ar-Raḥmān ibn Mahdī, qu'adh-Dhahabī appelle *« le maître des mémorisateurs du hadith »*, écrit à un jeune savant installé à Bagdad, Muḥammad ibn Idrīs ash-Shāfi'ī. Il ne lui demande pas une fatwa, mais un livre : le sens du Coran, les conditions pour accepter les récits transmis, la preuve que constitue le consensus, ce qui est abrogé dans le Coran et la Sunna. Ash-Shāfi'ī lui compose *ar-Risāla*. Ibn Mahdī dira ensuite : *« Je ne fais pas une prière sans y invoquer Allah pour ash-Shāfi'ī. »* (al-Bayhaqī, *Manāqib ash-Shāfi'ī*, chapitre sur la raison de la composition d'ar-Risāla ; al-Khaṭīb, *Tārīkh Baghdād*)
 
----
-
-## 📖 Introduction
-
-### 📜 Scène : L'Imam Ash-Shafi'i et la Naissance d'une Nouvelle Science
-
-> **Égypte, 199 H...**
->
-> L'**Imam Ash-Shafi'i** — qu'Allah lui fasse miséricorde — était assis dans son cercle d'enseignement, entouré de ses étudiants venus d'Irak et d'Égypte.
->
-> L'un d'eux demanda : *« Ô Imam, pourquoi Abu Hanifa et Malik ont-ils divergé ? Ils sont tous deux des imams ! »*
->
-> Ash-Shafi'i sourit et dit :
->
-> **« Leur divergence est une miséricorde. Mais celui qui ne connaît pas les fondements de l'argumentation ne peut comprendre pourquoi ils ont divergé. »**
->
-> L'étudiant dit : *« Alors enseignez-nous, ô Imam ! »*
->
-> Ash-Shafi'i sortit des feuillets qu'il avait écrits et dit :
->
-> **« Voici "Ar-Risala"... le premier livre sur la science des Usul al-Fiqh. »**
-
-> 🎯 **Ainsi naquit la science des Usul al-Fiqh — pour organiser l'ijtihad et encadrer la déduction des règles !**
+Ce que demandait Ibn Mahdī, c'est exactement l'objet de ce cours : non pas *quelle* est la règle, mais *comment* on la tire de ses preuves.
 
 ---
 
-### 📜 Scène : Le Bois et le Serpent
+## 📖 Qu'est-ce que les Usul al-Fiqh ?
 
-> Un étudiant demanda à Ash-Shafi'i : *« Laissez les règles, donnez-nous directement les avis juridiques ! »*
+### Les mots
+
+L'imam al-Juwaynī ouvre son précis, *al-Waraqāt*, en expliquant les deux mots qui forment le nom de la science :
+
+| Terme | Définition d'al-Juwaynī (*al-Waraqāt*) |
+|-------|----------------------------------------|
+| **Aṣl** (pluriel *uṣūl*) | **« الأصل ما بني عليه غيره »** — *« Le fondement est ce sur quoi autre chose est bâti. »* |
+| **Far'** (branche) | **« والفرع ما يبنى على غيره »** — *« La branche est ce qui est bâti sur autre chose. »* |
+| **Fiqh** | **« الفقه معرفة الأحكام الشرعية التي طريقها الاجتهاد »** — *« Le fiqh est la connaissance des statuts légaux auxquels on parvient par l'effort d'interprétation. »* |
+
+### La science
+
+> **« وعلم أصول الفقه طرقه على سبيل الإجمال وكيفية الاستدلال بها »**
 >
-> L'Imam Ash-Shafi'i répondit :
+> *« La science des Usul al-Fiqh, ce sont les voies du fiqh considérées dans leur ensemble, et la manière d'en tirer des preuves. »*
 >
-> **« Celui qui cherche le fiqh sans usul est comme celui qui porte du bois la nuit avec un serpent caché dedans ! »**
+> — al-Juwaynī, *al-Waraqāt*
 
-> ⚠️ **Le fiqh sans usul = danger !**
+Les « voies » du fiqh, ce sont ses preuves : le Coran, la Sunna, le consensus, l'analogie. Le faqih les applique à un cas précis ; l'usuli étudie ce qui fait de chacune une preuve, et comment s'en servir.
 
----
-
-## 📖 Qu'est-ce que la Science des Usul al-Fiqh ?
-
-### Définition Linguistique
-
-| Terme | Signification |
-|-------|---------------|
-| **Usul** | Pluriel de asl — ce sur quoi on construit |
-| **Fiqh** | Compréhension profonde |
-
-### Définition Technique
-
-> **Usul al-Fiqh** : La science des règles par lesquelles on parvient à déduire les statuts juridiques à partir de leurs preuves détaillées.
-
-### En Résumé
+### En résumé
 
 | Le Fiqh | Les Usul al-Fiqh |
 |---------|------------------|
-| 📚 Les règles elles-mêmes | 🔧 Les outils pour déduire les règles |
-| Que faire ? | Comment l'a-t-on su ? |
-| Le fruit | L'arbre |
+| 🌿 Les branches | 🌳 Les fondements sur lesquels elles sont bâties |
+| Quelle est la règle ? | Comment l'a-t-on établie ? |
+| La prière est obligatoire | L'impératif, sans indice contraire, indique l'obligation |
 
 ---
 
-## 🌟 Pourquoi Étudier les Usul al-Fiqh ?
+## 🔧 Un Même Verset, Deux Regards
 
-### Pour le Mujtahid
+Allah dit :
 
-| Bénéfice | Explication |
-|----------|-------------|
-| 🔍 Déduire les règles | Les extraire des textes |
-| ⚖️ Trancher | Entre les différents avis |
-| 🆕 Les cas nouveaux | Répondre aux situations contemporaines |
-
-### Pour l'Étudiant en Sciences Islamiques
-
-| Bénéfice | Explication |
-|----------|-------------|
-| 🤝 Comprendre les divergences | Pourquoi les savants ont-ils divergé ? |
-| 📊 Évaluer les preuves | Laquelle est la plus forte ? |
-| 🛡️ Protection | Contre le suivisme aveugle |
-
----
-
-## 📜 Naissance de la Science des Usul al-Fiqh
-
-### Première Étape : Application sans Codification
-
-| Époque | Situation |
-|--------|-----------|
-| 🌙 Le Prophète ﷺ | La révélation descendait, les règles étaient claires |
-| ⭐ Les Compagnons | Déduisaient par leur intuition et leur maîtrise de la langue |
-| 📖 Les Tabi'in | Apprenaient des Compagnons |
-
-> Ils n'avaient pas besoin de codifier les règles — ils les vivaient.
-
-### Deuxième Étape : La Codification
-
-| Événement | Détails |
-|-----------|---------|
-| 📚 Ar-Risala | Premier livre sur les Usul al-Fiqh |
-| ✍️ Auteur | Imam Ash-Shafi'i (m. 204 H) |
-| 🎯 Raison | Encadrer l'ijtihad et méthodiser l'argumentation |
-
----
-
-## 📜 Histoire : L'Imam Ash-Shafi'i Écrit Ar-Risala
-
-### La Raison
-
-> **Abdur-Rahman ibn Mahdi** — l'imam des gens du hadith — lui demanda d'écrire un livre sur les significations du Coran et les niveaux de preuves.
+> **﴿ وَأَقِيمُوا الصَّلَاةَ وَآتُوا الزَّكَاةَ ﴾**
 >
-> Ash-Shafi'i écrivit "Ar-Risala" et la lui envoya.
-
-### Que Contenait-elle ?
-
-| Sujet | Contenu |
-|-------|---------|
-| 📖 Le Coran | Sa valeur probante et ses indications |
-| 📜 La Sunna | Sa place et ses catégories |
-| ⚖️ L'Ijma | Ses conditions et sa valeur probante |
-| 🔗 Le Qiyas | Ses piliers et ses conditions |
-| 📝 Le Bayan | Ses types et ses niveaux |
-| 🚫 L'Abrogation | Ses règles |
-
-### L'Impact
-
-> L'Imam Ahmad dit :
+> *« Et accomplissez la Salât, et acquittez la Zakât »*
 >
-> **« Nous maudissions les gens du Ra'y jusqu'à ce que Ash-Shafi'i vienne et nous éclaire. »**
+> — **[Al-Baqarah : 43]**
 
----
-
-## 📊 Sujets de la Science des Usul al-Fiqh
-
-### Premièrement : Les Preuves Légales
-
-| Preuve | Définition | Exemple |
-|--------|------------|---------|
-| 📖 Le Coran | Parole d'Allah révélée | ﴿ Accomplissez la prière ﴾ |
-| 📜 La Sunna | Parole ou acte du Prophète ﷺ | « Priez comme vous m'avez vu prier » |
-| 🤝 L'Ijma | Consensus des mujtahids | L'obligation des 5 prières |
-| 🔗 Le Qiyas | Rattachement d'un cas à un autre | Interdiction du nabidh comme le vin |
-
-### Deuxièmement : Les Indications des Termes
-
-| Chapitre | Contenu |
-|----------|---------|
-| 📝 Le général et le particulier | Ce qui englobe tous et ce qui en spécifie certains |
-| ⛓️ L'absolu et le restreint | Le terme sans condition et celui qui est conditionné |
-| ❓ L'ambigu et l'explicite | Ce qui nécessite clarification |
-| 📜 Le sens propre et figuré | Le sens original et le sens dérivé |
-
-### Troisièmement : Les Statuts Légaux
-
-| Statut | Définition | Exemple |
-|--------|------------|---------|
-| ✅ Obligatoire (Wajib) | Récompensé si accompli, puni si délaissé | Les 5 prières |
-| 💚 Recommandé (Mandub) | Récompensé si accompli, non puni si délaissé | Les prières surérogatoires |
-| ⚪ Permis (Mubah) | Ni récompense ni punition | Manger et boire |
-| 🟡 Détestable (Makruh) | Récompensé si délaissé, non puni si accompli | Prier en état de somnolence |
-| ❌ Interdit (Haram) | Récompensé si délaissé, puni si accompli | L'usure et la fornication |
-
----
-
-## ⚖️ Différence entre Fiqh et Usul al-Fiqh
-
-| Le Fiqh | Les Usul al-Fiqh |
-|---------|------------------|
-| Les règles pratiques | Les règles méthodologiques |
-| Le statut de la prière du vendredi | L'ordre implique l'obligation |
-| Le fruit de l'ijtihad | L'outil de l'ijtihad |
-| Le bâtiment | Les fondations |
-
-> 🎯 **Exemple** : 
-> - Le faqih dit : *« La prière du vendredi est obligatoire »*
-> - L'usuli dit : *« L'ordre indique l'obligation »*
-
----
-
-## 🎯 Cas Contemporains
-
-### 📱 Cas 1 : Divergence des Savants sur la Photographie
-
-> **Situation** : Certains savants interdisent la photographie, d'autres la permettent.
-
-**❓ Comment comprendre cette divergence ?**
-
-<details>
-<summary>📜 Cliquez pour la réponse</summary>
-
-**La divergence porte sur l'application (tahqiq al-manat) :**
-
-| Opinion | Raisonnement |
-|---------|--------------|
-| 🔴 Interdit | C'est une image, donc incluse dans l'interdiction |
-| 🟢 Permis | Ce n'est pas une fabrication mais une capture de la réalité |
-
-> 💡 **Les Usul nous aident à comprendre : chacun a des preuves !**
-
-</details>
-
----
-
-### 💊 Cas 2 : Médicaments Contenant de l'Alcool
-
-> **Situation** : Un médicament contient un faible pourcentage d'alcool.
-
-**❓ Peut-on l'utiliser ?**
-
-<details>
-<summary>📜 Cliquez pour la réponse</summary>
-
-**Application de la règle de l'Istihlak (dissolution) :**
-
-| Condition | Explication |
-|-----------|-------------|
-| 🔬 Transformation complète | L'alcool a changé de nature |
-| 💧 Quantité infime | Ne provoque pas d'ivresse |
-| 🏥 Nécessité | Pas d'alternative disponible |
-
-> 💡 **L'usuli comprend : la règle "Ce qui se transforme change de statut" s'applique !**
-
-</details>
-
----
-
-### 🏦 Cas 3 : Les Intérêts Bancaires
-
-> **Situation** : Une banque offre des « profits » sur les dépôts.
-
-**❓ Est-ce du Riba ?**
-
-<details>
-<summary>📜 Cliquez pour la réponse</summary>
-
-**Analyse selon les Usul :**
-
-| Élément | Analyse |
-|---------|---------|
-| 🔍 La cause ('illa) | Augmentation garantie sans risque |
-| ⚖️ Qiyas | Même cause que le riba classique |
-| 📜 Verdict | La majorité des savants l'interdit |
-
-> 💡 **Comprendre le qiyas aide à comprendre pourquoi c'est interdit !**
-
-</details>
-
----
-
-### 📱 Cas 4 : La Prière avec le Coran sur Téléphone
-
-> **Situation** : Peut-on lire le Coran depuis son téléphone pendant la prière ?
-
-**❓ Quel est l'avis ?**
-
-<details>
-<summary>📜 Cliquez pour la réponse</summary>
-
-**Les savants ont divergé :**
-
-| Opinion | Argument |
+| L'usuli | Le faqih |
 |---------|----------|
-| 🟢 Permis | C'est comme lire dans le mushaf (permis chez certains) |
-| 🟡 Détestable | Mouvements excessifs pendant la prière |
-| ⚪ Permis pour le besoin | Pour celui qui n'a pas mémorisé |
+| Il étudie la forme « faites » : al-Juwaynī enseigne que **« sa forme est *if'al* (fais) ; employée seule, sans indice qui la détourne, elle s'entend comme une obligation, sauf si une preuve montre qu'elle vise la recommandation ou la permission »** (*al-Waraqāt*, chapitre de l'ordre) | Il applique cette règle au verset : la prière et la zakat sont **obligatoires** |
 
-> 💡 **La méthode des Usul nous aide à peser les preuves !**
-
-</details>
+> 💡 Le faqih s'appuie sur une règle que l'usuli a établie. Sans elle, il ne pourrait pas dire pourquoi « faites » oblige ici, alors qu'ailleurs un impératif ne fait que permettre.
 
 ---
 
-### 🧬 Cas 5 : Le Don d'Organes
+## 📜 Comment Cette Science Est Née
 
-> **Situation** : Une personne veut faire don de ses organes après sa mort.
+Ibn Khaldūn raconte cette naissance dans sa *Muqaddima*, au chapitre des Usul al-Fiqh :
 
-**❓ Quel est le statut ?**
+| Étape | Ce qu'en dit Ibn Khaldūn |
+|-------|--------------------------|
+| 🌙 Les premières générations | *« Les Anciens n'en avaient pas besoin : pour tirer le sens des mots, il ne leur fallait rien de plus que la maîtrise de la langue qu'ils possédaient. »* |
+| 📚 Après eux | *« Quand les Anciens eurent disparu […], les juristes et les mujtahids eurent besoin d'acquérir ces lois et ces règles pour tirer les statuts de leurs preuves ; ils les mirent par écrit comme un art à part entière, qu'ils appelèrent Usul al-Fiqh. »* |
+| ✍️ Le premier auteur | **« Le premier à y avoir écrit est ash-Shāfi'ī. Il y dicta sa célèbre Risāla, où il traita des ordres, des interdictions, de l'exposé (*bayān*), du récit transmis (*khabar*), de l'abrogation et du statut de la cause explicite dans l'analogie. »** |
+| 🏛️ Ensuite | *« Puis les juristes hanafites écrivirent sur ce sujet », de même que les théologiens.* Parmi les meilleurs livres des théologiens, Ibn Khaldūn cite *al-Burhān* de l'imam al-Juwaynī et *al-Mustaṣfā* d'al-Ghazālī. |
+
+> 🎯 Les Compagnons pratiquaient déjà ces règles sans les nommer. Les savants les ont ensuite mises par écrit, quand la langue n'était plus une seconde nature.
+
+---
+
+## 📊 Les Chapitres de la Science
+
+Al-Juwaynī énumère les chapitres des Usul al-Fiqh (*al-Waraqāt*) : les catégories du discours, l'ordre et l'interdiction, le général et le particulier, le global et l'explicité, l'apparent et l'interprété, les actes du Prophète ﷺ, l'abrogeant et l'abrogé, le consensus, les récits transmis, l'analogie, l'interdit et le permis par défaut, l'ordre des preuves, le mufti et celui qui le consulte, et les règles des mujtahids.
+
+Ce cours en suit les grandes lignes :
+
+| Leçon | Sujet |
+|-------|-------|
+| 2 | Le Coran |
+| 3 | La Sunna |
+| 4 | Le consensus (Ijmā') |
+| 5 | L'analogie (Qiyās) |
+| 6 à 8 | Les preuves discutées : intérêt général, istiḥsān, coutume, fermeture des moyens |
+| 9 | Les statuts légaux (Aḥkām) |
+| 10 | L'effort d'interprétation (Ijtihād) |
+| 11 | Le suivi d'un savant (Taqlīd) |
+| 12 | Les grandes maximes juridiques |
+
+---
+
+## ⚖️ Les Statuts Légaux en Un Coup d'Œil
+
+Al-Juwaynī compte sept statuts (*al-Waraqāt*) ; la leçon 9 les détaille.
+
+| Statut | Définition d'al-Juwaynī |
+|--------|-------------------------|
+| ✅ **Wājib** (obligatoire) | *« Ce dont l'accomplissement est récompensé et l'abandon puni »* |
+| 💚 **Mandūb** (recommandé) | *« Ce dont l'accomplissement est récompensé et l'abandon non puni »* |
+| ⚪ **Mubāḥ** (permis) | *« Ce dont ni l'accomplissement n'est récompensé ni l'abandon puni »* |
+| ❌ **Maḥẓūr** (interdit) | *« Ce dont l'abandon est récompensé et l'accomplissement puni »* |
+| 🟡 **Makrūh** (déconseillé) | *« Ce dont l'abandon est récompensé et l'accomplissement non puni »* |
+| ✔️ **Ṣaḥīḥ** (valide) | *« Ce qui produit son effet et compte »* |
+| ✖️ **Bāṭil** (nul) | *« Ce qui ne produit pas son effet et ne compte pas »* |
+
+---
+
+## 💡 Pourquoi Étudier les Usul ?
+
+### Parce que le savoir se prend avec sa preuve
+
+Ar-Rabī' ibn Sulaymān a entendu ash-Shāfi'ī dire :
+
+> **« مثل الذي يطلب العلم بلا حجة كمثل حاطب ليل يحمل حزمة حطب وفيه أفعى تلدغه وهو لا يدري »**
+>
+> *« Celui qui cherche la science sans preuve est comme un ramasseur de bois dans la nuit : il porte un fagot où se cache une vipère qui le mord sans qu'il le sache. »*
+>
+> — al-Bayhaqī, *Manāqib ash-Shāfi'ī*
+
+Les Usul apprennent justement à reconnaître une preuve, à la peser, et à voir d'où vient une règle.
+
+### Parce que comprendre la religion est un bien
+
+Mu'āwiya, dans un sermon, rapporte avoir entendu le Prophète ﷺ dire :
+
+> **« مَنْ يُرِدِ اللَّهُ بِهِ خَيْرًا يُفَقِّهْهُ فِي الدِّينِ »**
+>
+> *« Celui à qui Allah veut du bien, Il lui donne la compréhension de la religion. »*
+>
+> — **[Al-Bukhari (71)]**
+
+---
+
+## 🎯 Exercice : Fiqh ou Usul ?
+
+Pour chaque phrase, demande-toi : est-ce une règle sur un acte (fiqh), ou une règle sur la manière de tirer les règles (usul) ?
+
+### Phrase 1 : « Les ablutions sont exigées pour la prière »
 
 <details>
 <summary>📜 Cliquez pour la réponse</summary>
 
-**Analyse Usuli :**
-
-| Règle | Application |
-|-------|-------------|
-| 🔴 Principe | Le corps est inviolable |
-| 🟢 Exception | L'intérêt supérieur (maslaha) |
-| ⚖️ Verdict majoritaire | Permis avec conditions |
-
-**Conditions :**
-- ✅ Consentement du donneur ou de ses héritiers
-- ✅ Nécessité vitale pour le receveur
-- ✅ Pas de commerce d'organes
-
-> 💡 **Les Usul nous enseignent à équilibrer les principes !**
+**Fiqh** : c'est une règle sur un acte précis. Sa preuve : *« La prière de celui qui a perdu la pureté n'est pas acceptée tant qu'il n'a pas fait ses ablutions »* (al-Bukhārī 135).
 
 </details>
 
----
+### Phrase 2 : « L'impératif, employé seul, indique l'obligation »
 
-## 💭 Réflexion
+<details>
+<summary>📜 Cliquez pour la réponse</summary>
 
-> **L'Imam Ash-Shafi'i** a dit :
->
-> **« Celui qui étudie les usul maîtrise les fondements de la déduction. »**
+**Usul** : la règle ne parle d'aucun acte en particulier, elle dit comment lire tous les ordres du Coran et de la Sunna (al-Juwaynī, *al-Waraqāt*).
 
-> 🎯 **Les Usul al-Fiqh ne sont pas une science abstraite — c'est la boussole du savant et la protection de l'étudiant !**
+</details>
+
+### Phrase 3 : « Le consensus des savants d'une époque est une preuve »
+
+<details>
+<summary>📜 Cliquez pour la réponse</summary>
+
+**Usul** : c'est une règle sur une source des statuts. La leçon 4 l'étudie.
+
+</details>
+
+### Phrase 4 : « Il faut accourir à la prière du vendredi quand on y appelle »
+
+<details>
+<summary>📜 Cliquez pour la réponse</summary>
+
+**Fiqh** : c'est le statut d'un acte, tiré du verset *« Quand on appelle à la Salât du jour du Vendredi, accourez à l'invocation d'Allah et laissez tout négoce »* [Al-Jumu'ah : 9], lu avec la règle de l'impératif.
+
+</details>
 
 ---
 
@@ -321,9 +184,26 @@ export const contentFr = `# ⚖️ Introduction aux Usul al-Fiqh — La Clé de 
 
 | Concept | Explication |
 |---------|-------------|
-| 🎯 Définition | Science des règles de déduction des statuts |
-| 📖 Premier livre | Ar-Risala de l'Imam Ash-Shafi'i |
-| 🔧 Utilité | Comprendre les divergences, déduire les règles |
-| 📊 Sujets | Preuves, indications des termes, statuts légaux |
-| ⚖️ vs Fiqh | Usul = outils, Fiqh = résultats |
+| 🎯 Définition | Les voies du fiqh dans leur ensemble et la manière d'en tirer des preuves (al-Juwaynī) |
+| 🌳 Image | Les fondements sur lesquels les branches du fiqh sont bâties |
+| ✍️ Premier auteur | Ash-Shāfi'ī, avec *ar-Risāla* (Ibn Khaldūn) |
+| 📜 Origine du livre | Une demande de 'Abd ar-Raḥmān ibn Mahdī |
+| ⚖️ Statuts | Sept chez al-Juwaynī : obligatoire, recommandé, permis, interdit, déconseillé, valide, nul |
+
+---
+
+## 📚 Sources et Références
+
+| Ouvrage | Auteur |
+|---------|--------|
+| **Al-Waraqāt** | Imām al-Ḥaramayn al-Juwaynī |
+| **Manāqib ash-Shāfi'ī** | al-Bayhaqī |
+| **Tārīkh Baghdād** | al-Khaṭīb al-Baghdādī |
+| **Siyar A'lām an-Nubalā'** | adh-Dhahabī |
+| **Al-Muqaddima** | Ibn Khaldūn |
+| **Sahih Al-Bukhari** — n° 71 et 135 | Imam Al-Bukhari |
+
+---
+
+**والله أعلم**
 `;

@@ -1,298 +1,143 @@
 /**
- * Usul al-Fiqh - Leçon 006 : La Maslaha Mursala (L'Intérêt Général)
- * Contenu en français - Version immersive
+ * Usul al-Fiqh - Leçon 006 : L'Intérêt Général (Al-Maṣlaḥa al-Mursala)
+ * Contenu en français : scène authentique, définitions citées de leur ouvrage
  */
 
-export const contentFr = `# 🌿 La Maslaha Mursala — Le Raisonnement par l'Intérêt
+export const contentFr = `# 🏛️ Al-Maṣlaḥa al-Mursala — L'Intérêt Général
 
-> **﴿ Et Nous ne t'avons envoyé qu'en miséricorde pour l'univers ﴾**
->
-> — **[Al-Anbiya : 107]**
+> Médine, après la bataille de la Yamāma. Abū Bakr fait venir le jeune Zayd ibn Thābit ; 'Umar est déjà là. Abū Bakr explique : *« 'Umar est venu me dire : "La mort a frappé durement les récitateurs du Coran le jour de la Yamāma. Je crains qu'elle ne les frappe encore sur d'autres champs de bataille, et qu'une grande partie du Coran ne disparaisse. Je suis d'avis que tu ordonnes de rassembler le Coran." Je lui ai dit : "Comment ferais-tu une chose que le Messager d'Allah ﷺ n'a pas faite ?" Il m'a répondu : "Par Allah, c'est un bien." »* Puis il se tourne vers Zayd : *« Tu es un homme jeune, sensé, nous n'avons rien à te reprocher, et tu écrivais la révélation pour le Messager d'Allah ﷺ. Recherche le Coran et rassemble-le. »* Zayd dira : *« Par Allah, s'ils m'avaient chargé de déplacer une montagne, cela ne m'aurait pas été plus lourd. »* (al-Bukhārī 4986)
 
----
-
-## 📖 Introduction
-
-### 📜 Scène : Omar Suspend la Part des Mu'allafa Qulubuhum
-
-> **Médine, califat de Omar ibn al-Khattab...**
->
-> Deux hommes des « Mu'allafa Qulubuhum » (ceux dont les cœurs sont à gagner) vinrent réclamer leur part de zakat, comme ils la recevaient à l'époque du Prophète ﷺ.
->
-> **Omar** — qu'Allah l'agrée — les regarda et dit :
->
-> **« Le Messager d'Allah ﷺ vous donnait pour vous attirer vers l'Islam. Aujourd'hui, Allah a renforcé l'Islam et vous a rendus dispensables ! »**
->
-> Et il ne leur donna rien.
->
-> — **[Célèbre dans les livres de fiqh et d'usul]**
-
-> 🎯 **Omar a considéré l'intérêt — le changement de circonstances a changé l'application !**
+Aucun texte n'ordonnait de rassembler le Coran en un livre. Aucun texte ne l'interdisait. Les Compagnons ont vu là un bien évident pour la religion. C'est ce que les savants des Usul appellent l'intérêt « non lié » à un texte précis : *al-maṣlaḥa al-mursala*.
 
 ---
 
-### 📜 Scène : La Compilation du Coran
+## 📖 Définition
 
-> Après la bataille de Yamama, **Omar** dit à **Abu Bakr** :
+### Chez ash-Shāṭibī
+
+Dans *al-I'tiṣām*, ash-Shāṭibī classe en trois les raisons (*ma'nā munāsib*) auxquelles on rattache un statut :
+
+| Catégorie | Ce qu'en dit ash-Shāṭibī | Exemple qu'il donne |
+|-----------|---------------------------|---------------------|
+| ✅ **Ce que la Loi a reconnu** | *« Il n'y a pas de problème à le tenir pour valide ni de divergence à l'appliquer »* | Le talion, institué pour protéger les vies |
+| ❌ **Ce que la Loi a rejeté** | *« Il n'y a aucun moyen de l'accepter »* | Voir l'exemple du roi plus bas |
+| 🔄 **Ce qu'aucun texte précis ne reconnaît ni ne rejette** | Accepté s'il s'accorde avec la manière dont la Loi agit, c'est-à-dire si la Loi a pris en compte, globalement, des raisons de ce genre | *« C'est ce qu'on appelle les intérêts non liés (al-maṣāliḥ al-mursala) »* |
+
+Ash-Shāṭibī résume : les intérêts non liés reviennent à *« prendre en compte une raison appropriée qu'aucun fondement précis ne vient attester »*.
+
+### Le talion : un intérêt reconnu
+
+> **﴿ وَلَكُمْ فِي الْقِصَاصِ حَيَاةٌ يَا أُولِي الْأَلْبَابِ ﴾**
 >
-> *« Je pense qu'il faudrait compiler le Coran ! »*
+> *« C'est dans le talion que vous aurez la préservation de la vie, ô vous doués d'intelligence »*
 >
-> Abu Bakr répondit : *« Comment faire ce que le Messager d'Allah ﷺ n'a pas fait ? »*
+> — **[Al-Baqarah : 179]**
+
+---
+
+## ❌ Un Intérêt Rejeté : le Roi et la Kaffāra
+
+Ash-Shāṭibī rapporte, d'après al-Ghazālī, l'histoire d'un grand savant entré chez un roi, qui l'interrogea sur le rapport conjugal en plein jour de Ramadan. Le savant lui dit : *« Tu dois jeûner deux mois consécutifs. »* Des juristes lui demandèrent ensuite pourquoi il n'avait pas commencé par l'affranchissement d'un esclave, puisque le roi en possédait d'innombrables. Il répondit : *« Si je lui avais dit d'affranchir un esclave, il l'aurait pris à la légère et en aurait affranchi encore et encore ; cela ne l'aurait pas retenu. »*
+
+Le raisonnement semble habile : la kaffāra vise à dissuader, et le jeûne dissuade mieux un roi. Mais ash-Shāṭibī tranche :
+
+> **« وهذه الفتيا باطلة، لأن العلماء بين قائلين : قائل بالتخيير، وقائل بالترتيب فيقدم العتق على الصيام، فتقديم الصيام بالنسبة إلى الغني لا قائل به »**
 >
-> Omar insista : **« Par Allah, c'est un bien ! »**
+> *« Cette fatwa est nulle : les savants disent soit qu'on a le choix, soit qu'il faut un ordre où l'affranchissement passe avant le jeûne. Faire passer le jeûne en premier pour un riche, personne ne l'a dit. »*
 >
-> Allah ouvrit le cœur d'Abu Bakr, et ils compilèrent le Coran.
+> — ash-Shāṭibī, *al-I'tiṣām*
 
-> 💡 **L'intérêt général a justifié la compilation du Coran — même sans texte explicite !**
-
----
-
-## 📖 Définition de la Maslaha Mursala
-
-### Linguistiquement
-
-| Terme | Signification |
-|-------|---------------|
-| **Maslaha** | Ce qui contient un bénéfice et repousse un mal |
-| **Mursala** | Libre, non rattachée — non mentionnée par un texte |
-
-### Techniquement
-
-> **La Maslaha Mursala** : Un intérêt que la législation n'a ni confirmé ni annulé explicitement.
-
-### La Distinction avec les Autres Types
-
-| Type | Définition | Exemple |
-|------|------------|---------|
-| 🟢 Maslaha Mu'tabara | Confirmée par la législation | La préservation de la vie — le talion |
-| 🔴 Maslaha Mulgha | Annulée par la législation | L'intérêt de boire du vin pour se réchauffer |
-| 🟡 Maslaha Mursala | La législation est silencieuse | La compilation du Coran |
+> ⚠️ Un intérêt qui va contre ce que la Loi a fixé n'est pas un intérêt légal, même s'il paraît intelligent.
 
 ---
 
-## ⚖️ L'Autorité de la Maslaha Mursala
+## ⚖️ Les Savants et l'Intérêt Non Lié
 
-### Positions des Savants
+Ash-Shāṭibī rappelle que la question *« n'est pas l'objet d'un accord : les gens des Usul ont divergé sur quatre avis »* (*al-I'tiṣām*). Les trois premiers sont ceux que rapporte l'imam al-Juwaynī ; ash-Shāṭibī y ajoute celui d'al-Ghazālī :
 
-| École | Position |
-|-------|----------|
-| 🔵 Malikite | Les plus grands utilisateurs |
-| 🟢 Hanbalite | L'utilisent également |
-| 🟡 Chaféite | L'acceptent avec des conditions strictes |
-| 🔴 Zahirite | La rejettent |
+| Position | Ce qu'en dit ash-Shāṭibī |
+|----------|---------------------------|
+| 🔴 **Le rejeter** | Al-Qāḍī et un groupe d'usulis : une raison ne compte pas tant qu'elle ne s'appuie pas sur un fondement |
+| 🟢 **L'accepter pleinement** | Mālik le prend en compte et y bâtit les statuts sans restriction |
+| 🟡 **L'accepter s'il est proche des fondements** | Ash-Shāfi'ī et la plupart des hanafites retiennent une raison qui ne s'appuie pas sur un fondement valide, *« à condition qu'elle soit proche du sens des fondements établis »* |
+| 🔵 **Selon le niveau** | Al-Ghazālī : refusé au niveau du raffinement sans fondement précis, plutôt accepté au niveau du nécessaire avec une condition ; deux avis de lui sur le niveau du besoin |
 
-### Arguments de Ceux qui l'Acceptent
+### Les conditions qu'en tire ash-Shāṭibī
 
-| Argument | Explication |
-|----------|-------------|
-| 📜 La pratique des Compagnons | Compilation du Coran, registres administratifs |
-| 🌍 Les intérêts des gens évoluent | La Charia est valable pour tous les temps |
-| 🎯 Les objectifs de la Charia | Procurer les intérêts et repousser les méfaits |
+Après ses dix exemples, ash-Shāṭibī dégage ce qu'ils ont en commun (*al-I'tiṣām*) :
 
----
-
-## 📋 Conditions d'Application de la Maslaha Mursala
-
-### Conditions Fondamentales
-
-| Condition | Explication |
-|-----------|-------------|
-| 1️⃣ Intérêt réel | Non imaginaire |
-| 2️⃣ Général | Non spécifique à un individu |
-| 3️⃣ Ne contredit pas un texte | Ni un consensus |
-| 4️⃣ Conforme aux objectifs de la Charia | Non étranger à elle |
-| 5️⃣ Nécessaire ou complémentaire | Non simplement esthétique |
-
-### La Hiérarchie des Intérêts
-
-| Niveau | Définition | Exemple |
-|--------|------------|---------|
-| 1️⃣ Nécessités (Daruriyyat) | Sans elles, la vie s'effondre | La préservation de la religion et de la vie |
-| 2️⃣ Besoins (Hajiyyat) | Facilitent la vie | La vente et la location |
-| 3️⃣ Améliorations (Tahsiniyyat) | Embellissent la vie | Les bonnes manières et l'éthique |
+| Condition | Texte d'ash-Shāṭibī |
+|-----------|---------------------|
+| 1️⃣ **S'accorder avec les finalités de la Loi** | *« Qu'il s'accorde avec les finalités de la Loi, de sorte qu'il ne contredise aucun de ses fondements ni aucune de ses preuves »* |
+| 2️⃣ **Rester hors des actes d'adoration** | *« Il n'a aucune place dans les actes d'adoration »*, car on n'y saisit pas le sens dans le détail, *« comme les ablutions, la prière, le jeûne à un moment précis et pas à un autre, le pèlerinage »* |
 
 ---
 
-## 🏛️ Les Cinq Nécessités Universelles (Al-Kulliyyat Al-Khams)
+## 🏛️ Les Trois Niveaux des Intérêts
 
-### Ce que la Charia Préserve
+Dans *al-Muwāfaqāt*, ash-Shāṭibī explique que les obligations de la Loi visent à préserver ses finalités dans la création, et que ces finalités sont de trois niveaux :
 
-| Nécessité | Ce qui la préserve | Ce qui punit sa violation |
-|-----------|-------------------|--------------------------|
-| 🕋 La religion | La prière, la zakat | La peine de l'apostasie |
-| 💚 La vie | Manger, se soigner | Le talion |
-| 🧠 La raison | La science | La peine pour l'ivresse |
-| 👶 La descendance | Le mariage | La peine pour la fornication |
-| 💰 Les biens | Le commerce, le travail | La peine pour le vol |
+| Niveau | Définition d'ash-Shāṭibī (*al-Muwāfaqāt*) | Exemples qu'il donne |
+|--------|-------------------------------------------|----------------------|
+| 🔴 **Nécessaires** (*ḍarūriyyāt*) | *« Indispensables à la bonne marche des intérêts de la religion et de ce monde : s'ils disparaissent, ce monde ne va plus droit, mais vers la corruption, les troubles et la perte de la vie »* | La foi, la prière, la zakat, le jeûne, le pèlerinage ; manger et boire |
+| 🟡 **De besoin** (*ḥājiyyāt*) | *« On en a besoin pour élargir et lever l'étroitesse qui mène le plus souvent à la gêne et à la peine »* | Les allègements pour le malade et le voyageur ; le salam |
+| 🟢 **De raffinement** (*taḥsīniyyāt*) | *« Adopter ce qui sied parmi les belles coutumes et éviter ce qui souille »* ; cela relève du *« noble caractère »* | La purification, couvrir sa nudité, les bonnes manières à table |
 
----
+### Les cinq nécessités
 
-## 📜 Exemples de Maslaha Mursala
-
-### Dans la Pratique des Compagnons
-
-| Exemple | L'intérêt |
-|---------|-----------|
-| 📖 La compilation du Coran | Préservation de la religion |
-| 📚 L'établissement des registres | Organisation des finances |
-| 🏛️ La construction de prisons | Préservation de la sécurité |
-| 💰 La frappe de monnaie | Facilitation du commerce |
-| ✉️ L'établissement de la poste | Communication |
-
-### Les Décisions de Omar — qu'Allah l'agrée
-
-| Décision | L'intérêt |
-|----------|-----------|
-| Le waqf des terres d'Irak | L'intérêt des générations futures |
-| Rassembler les gens derrière un seul imam pour le tarawih | L'unité de la communauté |
-| L'établissement du calendrier hégirien | Organisation des transactions |
-
----
-
-## ⚠️ Limites Importantes
-
-### Ce qui N'est PAS une Maslaha Valide
-
-| Cas | Explication |
-|-----|-------------|
-| 🚫 Contredit un texte | L'égalité dans l'héritage pour les hommes et les femmes |
-| 🚫 Intérêt imaginaire | Pas de bénéfice réel |
-| 🚫 Intérêt particulier | Bénéfice pour une personne uniquement |
-| 🚫 Cause plus de mal | Le mal dépasse le bien |
-
-### La Règle d'Or
-
-> **L'Imam Ash-Shatibi** dit :
+> **« ومجموع الضروريات خمسة، وهي : حفظ الدين، والنفس، والنسل، والمال، والعقل »**
 >
-> **« La Maslaha doit s'inscrire dans les objectifs de la Charia, non les contredire. »**
+> *« Les nécessités sont au nombre de cinq : la préservation de la religion, de la vie, de la descendance, des biens et de la raison. »*
+>
+> — ash-Shāṭibī, *al-Muwāfaqāt*
+
+| Nécessité | Ce qui la préserve, selon ash-Shāṭibī |
+|-----------|----------------------------------------|
+| 🕌 La religion | Les actes d'adoration |
+| ❤️ La vie | Manger, boire, se vêtir, se loger ; le talion et le prix du sang |
+| 👨‍👩‍👧 La descendance | Les règles des transactions et du mariage |
+| 💰 Les biens | Les règles des transactions |
+| 🧠 La raison | Manger et boire ce qui la maintient ; la peine pour ce qui la détruit |
 
 ---
 
-## 🎯 Cas Contemporains
+## 📜 Deux Exemples Donnés par ash-Shāṭibī
 
-### 🚗 Cas 1 : Le Code de la Route
+Ash-Shāṭibī illustre les intérêts non liés par dix exemples (*al-I'tiṣām*). Les deux premiers :
 
-> **Situation** : Les feux rouges et les limitations de vitesse n'existaient pas à l'époque du Prophète ﷺ.
+| Exemple | Ce qu'il en dit |
+|---------|-----------------|
+| 📖 **Abū Bakr rassemble le Coran** (al-Bukhārī 4986) | *« Les Compagnons du Messager d'Allah ﷺ se sont accordés à rassembler le Muṣḥaf, alors qu'aucun texte n'existe sur son rassemblement ni sur sa mise par écrit »* ; *« c'est un acte sur lequel aucune divergence n'est rapportée d'aucun Compagnon »* |
+| 📚 **'Uthmān unifie les copies** (al-Bukhārī 4987) | Ḥudhayfa, effrayé par les divergences de lecture entre les combattants de Syrie et d'Irak, presse 'Uthmān d'agir ; 'Uthmān fait copier les feuillets dans des Muṣḥaf et en envoie un dans chaque région. Ash-Shāṭibī : *« C'est encore un autre consensus »* |
 
-**❓ Leur respect est-il obligatoire ?**
+---
+
+## 🎯 Exercice : Quelle Sorte d'Intérêt ?
+
+### Cas 1 : Le talion
 
 <details>
 <summary>📜 Cliquez pour la réponse</summary>
 
-**Application de la Maslaha :**
-
-| Élément | Analyse |
-|---------|---------|
-| 🎯 L'intérêt | Préservation de la vie |
-| 📜 Fondement | Parmi les cinq nécessités |
-| ⚖️ Verdict | Obligatoire de les respecter |
-
-> 💡 **La Maslaha justifie l'obligation de respecter les lois qui protègent la vie !**
+**Un intérêt reconnu par la Loi** : le Coran le dit lui-même : ﴿ C'est dans le talion que vous aurez la préservation de la vie ﴾ [Al-Baqarah : 179]. C'est l'exemple qu'ash-Shāṭibī donne de la première catégorie.
 
 </details>
 
----
-
-### 🏥 Cas 2 : La Vaccination Obligatoire
-
-> **Situation** : L'État impose la vaccination pour prévenir les épidémies.
-
-**❓ Est-ce permis en Islam ?**
+### Cas 2 : Le jeûne imposé au roi
 
 <details>
 <summary>📜 Cliquez pour la réponse</summary>
 
-**Analyse par la Maslaha :**
-
-| Condition | Vérification |
-|-----------|--------------|
-| ✅ Intérêt réel | Prévention des maladies |
-| ✅ Général | Concerne toute la société |
-| ✅ Préserve la vie | Parmi les nécessités |
-| ⚠️ Condition | Le vaccin doit être sûr |
-
-> 💡 **La Maslaha peut justifier l'obligation avec des conditions !**
+**Un intérêt rejeté** : il contredit ce que les savants ont établi pour la kaffāra. Ash-Shāṭibī juge la fatwa *« nulle »*.
 
 </details>
 
----
-
-### 🆔 Cas 3 : La Carte d'Identité Nationale
-
-> **Situation** : L'État oblige les citoyens à avoir une carte d'identité.
-
-**❓ Est-ce une obligation légitime ?**
+### Cas 3 : Rassembler le Coran en un livre
 
 <details>
 <summary>📜 Cliquez pour la réponse</summary>
 
-**Analyse :**
-
-| Intérêt | Explication |
-|---------|-------------|
-| 🔒 Sécurité | Identification des personnes |
-| 📊 Organisation | Gestion administrative |
-| ⚖️ Droits | Protection des droits des citoyens |
-
-| Verdict | Explication |
-|---------|-------------|
-| 🟢 Permis | C'est une Maslaha générale |
-
-> 💡 **L'organisation de la société est un intérêt reconnu !**
-
-</details>
-
----
-
-### 🏦 Cas 4 : La Banque Centrale et la Monnaie
-
-> **Situation** : L'État contrôle la monnaie via une banque centrale.
-
-**❓ Est-ce conforme à la Charia ?**
-
-<details>
-<summary>📜 Cliquez pour la réponse</summary>
-
-**Analyse par la Maslaha :**
-
-| Fonction | Intérêt |
-|----------|---------|
-| 💵 Stabilité monétaire | Protection des biens |
-| 📊 Régulation économique | Intérêt général |
-| 🏛️ Souveraineté | Organisation de l'État |
-
-| Verdict | Condition |
-|---------|-----------|
-| 🟢 Permis en principe | Ne pas pratiquer l'usure |
-
-> 💡 **La fonction de régulation est un intérêt — les pratiques doivent être conformes !**
-
-</details>
-
----
-
-### ⚖️ Cas 5 : Les Lois sur l'Environnement
-
-> **Situation** : L'État impose des restrictions pour protéger l'environnement.
-
-**❓ Quel fondement en Usul ?**
-
-<details>
-<summary>📜 Cliquez pour la réponse</summary>
-
-**Fondements multiples :**
-
-| Principe | Application |
-|----------|-------------|
-| 🌍 La Maslaha | Protection de la vie et des biens |
-| 📜 « Pas de nuisance » | Règle islamique |
-| 🕋 L'homme est vicaire | Responsable de la terre |
-
-| Verdict | Explication |
-|---------|-------------|
-| 🟢 Obligatoire | Protéger l'environnement est un devoir |
-
-> 💡 **La Maslaha s'étend à la protection de l'environnement pour les générations futures !**
+**Un intérêt non lié** : aucun texte ne l'ordonnait ni ne l'interdisait, et il préserve la religion. C'est le premier des dix exemples d'ash-Shāṭibī.
 
 </details>
 
@@ -300,11 +145,7 @@ export const contentFr = `# 🌿 La Maslaha Mursala — Le Raisonnement par l'In
 
 ## 💭 Réflexion
 
-> **L'Imam Al-Ghazali** dit :
->
-> **« La Maslaha est de préserver l'objectif de la Charia, et l'objectif de la Charia envers les créatures est de préserver leur religion, leur vie, leur raison, leur descendance et leurs biens. »**
-
-> 🎯 **La Maslaha n'est pas l'opinion personnelle — c'est servir les objectifs de la Charia !**
+Zayd a d'abord posé la question qui protège la religion : *« Comment faites-vous une chose que le Messager d'Allah ﷺ n'a pas faite ? »* Il n'a accepté qu'une fois convaincu que c'était un bien. Ash-Shāṭibī consacre justement ce chapitre à distinguer les intérêts non liés des innovations (*al-I'tiṣām*) : l'intérêt non lié sert une finalité que la Loi poursuit déjà, et il n'a aucune place dans les actes d'adoration.
 
 ---
 
@@ -312,9 +153,24 @@ export const contentFr = `# 🌿 La Maslaha Mursala — Le Raisonnement par l'In
 
 | Concept | Explication |
 |---------|-------------|
-| 🎯 Définition | Intérêt non mentionné explicitement par les textes |
-| ⚖️ Place | Source auxiliaire de législation |
-| 📊 Types | Confirmée, annulée, libre |
-| 🏛️ Nécessités | Religion, vie, raison, descendance, biens |
-| ⚠️ Conditions | Réel, général, conforme aux objectifs |
+| 🎯 Définition | Une raison appropriée qu'aucun fondement précis n'atteste, mais du genre de celles que la Loi prend en compte (ash-Shāṭibī) |
+| 📊 Trois catégories | Reconnue, rejetée, non liée |
+| ⚖️ Divergence | Rejet, acceptation par Mālik, acceptation conditionnelle par ash-Shāfi'ī, distinction d'al-Ghazālī |
+| 🏛️ Niveaux | Nécessaire, de besoin, de raffinement (*al-Muwāfaqāt*) |
+| 🔐 Cinq nécessités | Religion, vie, descendance, biens, raison |
+| 📖 Exemple | Le rassemblement du Coran par Abū Bakr |
+
+---
+
+## 📚 Sources et Références
+
+| Ouvrage | Auteur |
+|---------|--------|
+| **Sahih Al-Bukhari** — n° 4986 et 4987 | Imam Al-Bukhari |
+| **Al-I'tiṣām** | ash-Shāṭibī |
+| **Al-Muwāfaqāt** | ash-Shāṭibī |
+
+---
+
+**والله أعلم**
 `;

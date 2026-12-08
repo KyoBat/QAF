@@ -1,349 +1,179 @@
 /**
- * Usul al-Fiqh - Leçon 008 : La Coutume ('Urf) et Sadd Al-Dhara'i
- * Contenu en français - Version immersive
+ * Usul al-Fiqh - Leçon 008 : La Coutume et la Fermeture des Moyens
+ * Contenu en français : scène authentique, définitions citées de leur ouvrage
  */
 
-export const contentFr = `# 🌍 La Coutume et Sadd Al-Dhara'i — Sources Auxiliaires
+export const contentFr = `# 🔄 La Coutume ('Urf) et la Fermeture des Moyens (Sadd adh-Dharā'i')
 
-> **﴿ Accepte ce qu'on t'offre de raisonnable ﴾**
+> Hind bint 'Utba, la mère de Mu'āwiya, vient trouver le Messager d'Allah ﷺ. Elle a une question délicate : *« Ô Messager d'Allah, Abū Sufyān est un homme avare. Il ne me donne pas de quoi me suffire, moi et mon enfant, sauf ce que je lui prends sans qu'il le sache. Ai-je un tort à prendre de son argent en cachette ? »* Le Prophète ﷺ ne lui fixe pas de somme. Il lui répond : *« Prends ce qui te suffit, à toi et à ton enfant, selon le convenable (bi-l-ma'rūf). »* (al-Bukhārī 2211, 5364 ; Muslim 1714)
+
+Combien est « ce qui suffit » ? Le hadith ne le dit pas : il renvoie à ce que les gens reconnaissent comme juste. Al-Bukhārī a placé ce hadith sous un chapitre au titre éloquent : *« Celui qui applique aux affaires des villes ce qui est connu entre eux dans les ventes, la location, la mesure et le poids… »*
+
+---
+
+# Première Partie : La Coutume ('Urf)
+
+---
+
+## 📖 « La Coutume Fait Loi »
+
+As-Suyūṭī en fait la sixième des grandes maximes du fiqh (*al-Ashbāh wa-n-Naẓā'ir*) :
+
+> **« الْعَادَةُ مُحَكَّمَةٌ »**
 >
-> — **[Al-A'raf : 199]**
+> *« La coutume fait autorité. »*
 
----
+Et il écrit :
 
-## 📖 Introduction
-
-### 📜 Scène : La Coutume Fait Loi
-
-> **Médine, à l'époque des Compagnons...**
+> **« اعْلَمْ أَنَّ اعْتِبَارَ الْعَادَةِ وَالْعُرْفِ رُجِعَ إلَيْهِ فِي الْفِقْهِ، فِي مَسَائِلَ لَا تُعَدُّ كَثْرَةً »**
 >
-> Un homme vint se plaindre : *« J'ai acheté une maison, mais le vendeur a emporté les portes et les fenêtres ! »*
+> *« Sache qu'on s'est référé à la coutume et à l'usage, en fiqh, dans des questions trop nombreuses pour être comptées. »*
 >
-> Le juge demanda : *« Était-ce mentionné dans le contrat ? »*
+> — as-Suyūṭī, *al-Ashbāh wa-n-Naẓā'ir*
+
+### Le Coran renvoie au convenable
+
+> **﴿ وَعَلَى الْمَوْلُودِ لَهُ رِزْقُهُنَّ وَكِسْوَتُهُنَّ بِالْمَعْرُوفِ ﴾**
 >
-> L'homme dit : *« Non, mais c'est évident que les portes font partie de la maison ! »*
+> *« Au père de l'enfant de les nourrir et vêtir de manière convenable. »*
 >
-> Le juge trancha :
+> — **[Al-Baqarah : 233]**
+
+### ⚠️ Une parole souvent mal attribuée
+
+On cite souvent, pour fonder cette maxime, la phrase *« Ce que les musulmans jugent bon est bon auprès d'Allah »* comme une parole du Prophète ﷺ. As-Suyūṭī rapporte la mise au point d'al-'Alā'ī : *« Je ne l'ai trouvée attribuée au Prophète dans aucun livre de hadith, pas même avec une chaîne faible, après de longues recherches ; c'est une parole de 'Abd Allāh ibn Mas'ūd, rapportée par Aḥmad dans son Musnad. »*
+
+> 💡 On ne l'attribue donc pas au Prophète ﷺ.
+
+---
+
+## 📊 Où la Coutume Tranche
+
+As-Suyūṭī énumère des domaines où le fiqh s'en remet à la coutume (*al-Ashbāh wa-n-Naẓā'ir*). En voici quelques-uns :
+
+| Domaine | Ce que la coutume détermine |
+|---------|-----------------------------|
+| 🕌 La prière | Ce qui, en quantité, rompt la prière parmi les gestes qui lui sont étrangers |
+| 🤝 Les contrats | Le délai acceptable entre l'offre et l'acceptation |
+| 🍽️ L'hospitalité | Manger le repas offert à l'invité sans qu'on le lui dise en mots |
+| 🔐 Le vol | Ce qui compte comme lieu où un bien est gardé |
+| 📜 Les serments, les legs, les waqfs | Le sens des mots employés par celui qui jure, lègue ou constitue un waqf |
+
+---
+
+# Deuxième Partie : La Fermeture des Moyens (Sadd adh-Dharā'i')
+
+---
+
+## 📖 Définition
+
+Al-Qarāfī, juriste malikite, explique le terme dans *al-Furūq* :
+
+> **« سد الذرائع، ومعناه حسم مادة وسائل الفساد دفعا لها »**
 >
-> **« La coutume fait loi — les portes et fenêtres font partie de la maison selon l'usage. »**
-
-> 🎯 **« Al-'Adatu Muhakkama » — La coutume est un critère de jugement !**
-
----
-
-### 📜 Scène : Omar Ferme la Porte au Mal
-
-> **Médine, califat de Omar...**
+> *« La fermeture des moyens, c'est couper à la racine les moyens qui mènent à la corruption, pour l'écarter. »*
 >
-> Un homme vint voir Omar et dit :
+> — al-Qarāfī, *al-Furūq*
+
+Il précise : *« Quand un acte, en lui-même exempt de corruption, est un moyen vers la corruption, Mālik l'interdit dans de nombreux cas. »*
+
+---
+
+## 📜 Dans le Coran et la Sunna
+
+### Ne pas insulter les idoles
+
+> **﴿ وَلَا تَسُبُّوا الَّذِينَ يَدْعُونَ مِنْ دُونِ اللَّهِ فَيَسُبُّوا اللَّهَ عَدْوًا بِغَيْرِ عِلْمٍ ﴾**
 >
-> *« Je veux voyager avec ma belle-sœur pour le pèlerinage. Mon frère est décédé. »*
+> *« N'injuriez pas ceux qu'ils invoquent, en dehors d'Allah, car par agressivité, ils injurieraient Allah, dans leur ignorance. »*
 >
-> **Omar** réfléchit puis dit :
+> — **[Al-An'am : 108]**
+
+### Insulter ses parents… sans les nommer
+
+> **« إِنَّ مِنْ أَكْبَرِ الْكَبَائِرِ أَنْ يَلْعَنَ الرَّجُلُ وَالِدَيْهِ »** قِيلَ : يَا رَسُولَ اللَّهِ، وَكَيْفَ يَلْعَنُ الرَّجُلُ وَالِدَيْهِ؟ قَالَ : **« يَسُبُّ الرَّجُلُ أَبَا الرَّجُلِ، فَيَسُبُّ أَبَاهُ، وَيَسُبُّ أُمَّهُ »**
 >
-> **« Non. Même si ton intention est pure, cela ouvre la porte à la suspicion et au mal pour d'autres. »**
+> *« Parmi les plus grands des grands péchés, qu'un homme maudisse ses parents. » On demanda : « Ô Messager d'Allah, comment un homme maudirait-il ses parents ? » Il dit : « Il insulte le père d'un autre, et l'autre insulte son père et sa mère. »*
+>
+> — **[Al-Bukhari (5973) et Muslim (90)]**
 
-> 💡 **Sadd Al-Dhara'i — Bloquer les moyens qui mènent au mal !**
+### Laisser vivre un hypocrite
 
----
+Lors d'une expédition, 'Abd Allāh ibn Ubayy tient des propos hostiles. 'Umar se lève : *« Ô Messager d'Allah, laisse-moi frapper le cou de cet hypocrite ! »* Le Prophète ﷺ répond :
 
-# Première Partie : La Coutume (Al-'Urf)
+> **« دَعْهُ، لاَ يَتَحَدَّثُ النَّاسُ أَنَّ مُحَمَّدًا يَقْتُلُ أَصْحَابَهُ »**
+>
+> *« Laisse-le : que les gens ne disent pas que Muhammad tue ses compagnons. »*
+>
+> — **[Al-Bukhari (4905)]**
 
----
+### Ne pas rebâtir la Ka'ba
 
-## 📖 Définition de la Coutume
-
-### Linguistiquement
-
-| Terme | Signification |
-|-------|---------------|
-| **'Urf** | Ce qui est connu et accepté |
-
-### Techniquement
-
-> **La Coutume ('Urf)** : Ce à quoi les gens se sont habitués et qu'ils pratiquent régulièrement en paroles ou en actes.
-
-### La Différence avec l'Habitude ('Ada)
-
-| 'Urf | 'Ada |
-|------|------|
-| Collectif — d'un groupe | Peut être individuel |
-| Reconnu socialement | Peut être personnel |
-
-> 💡 En pratique, les deux termes sont souvent utilisés de façon interchangeable.
+Le Prophète ﷺ dit à 'Ā'isha : *« Si ton peuple n'était pas si proche de la mécréance, j'aurais démoli la Ka'ba et je lui aurais fait deux portes : une par où les gens entrent, une par où ils sortent »* (al-Bukhārī 126). Al-Bukhārī intitule le chapitre : *« Celui qui renonce à une partie de ce qu'il préfère, de peur que certains ne le comprennent pas et ne tombent dans pire »*.
 
 ---
 
-## 📊 Types de Coutume
+## 📊 Les Trois Sortes de Moyens selon al-Qarāfī
 
-### 1️⃣ Selon l'Étendue
+Al-Qarāfī écrit : *« La fermeture des moyens n'est pas propre à l'école de Mālik, comme beaucoup de malikites se l'imaginent. Les moyens sont de trois sortes »* (*al-Furūq*) :
 
-| Type | Définition | Exemple |
-|------|------------|---------|
-| 🌍 Générale | Commune à tous les pays | Le contrat par la parole |
-| 🏘️ Particulière | Propre à une région | Les unités de mesure locales |
+| Sorte | Exemples d'al-Qarāfī |
+|-------|----------------------|
+| 🔴 **Ceux que la communauté unanime ferme** | Creuser des puits sur les routes des musulmans ; mettre du poison dans leur nourriture ; insulter les idoles devant quelqu'un dont on sait qu'il insultera alors Allah |
+| 🟢 **Ceux que la communauté unanime laisse ouverts** | Interdire de cultiver la vigne de peur du vin : *« personne ne l'a dit »* ; interdire d'habiter côte à côte de peur de la fornication |
+| 🟡 **Ceux sur lesquels les savants divergent** | Vendre un bien dix dirhams payables dans un mois, puis le racheter cinq dirhams comptant avant le terme : pour Mālik, c'est un moyen de prêter cinq pour en recevoir dix ; ash-Shāfi'ī s'en tient à la forme de la vente et le permet |
 
-### 2️⃣ Selon la Nature
-
-| Type | Définition | Exemple |
-|------|------------|---------|
-| 🗣️ Verbale | Sens donné à un mot | « Viande » = sans poisson dans certaines régions |
-| 🔧 Pratique | Une façon de faire | Payer le taxi à l'arrivée |
-
-### 3️⃣ Selon la Validité
-
-| Type | Définition | Exemple |
-|------|------------|---------|
-| ✅ Valide (Sahih) | Ne contredit pas la Charia | Les arrhes dans la vente |
-| ❌ Invalide (Fasid) | Contredit la Charia | Servir de l'alcool aux invités |
+Il conclut : *« Mālik l'applique plus que d'autres, mais le principe de la fermeture des moyens fait l'unanimité. »*
 
 ---
 
-## ⚖️ Conditions de Validité de la Coutume
+## 🔓 Ouvrir les Moyens
 
-### Les Conditions
+> **« اعلم أن الذريعة كما يجب سدها يجب فتحها، وتكره وتندب وتباح »**
+>
+> *« Sache que, de même qu'un moyen doit parfois être fermé, il doit parfois être ouvert ; il peut aussi être déconseillé, recommandé ou permis. »*
+>
+> — al-Qarāfī, *al-Furūq*
 
-| Condition | Explication |
-|-----------|-------------|
-| 1️⃣ Répandue | Pratiquée par la majorité |
-| 2️⃣ Constante | Stable dans le temps |
-| 3️⃣ Ne contredit pas un texte | Ni le Coran ni la Sunna |
-| 4️⃣ Ne contredit pas une condition explicite | Si les parties ont stipulé autre chose |
-| 5️⃣ Existait au moment du contrat | Pas une coutume postérieure |
+Il explique : *« Le moyen de l'interdit est interdit, et le moyen de l'obligatoire est obligatoire, comme se rendre à la prière du vendredi et au pèlerinage. »*
 
 ---
 
-## 📜 Règles Dérivées de la Coutume
+## 🎯 Exercice : Fermer, Ouvrir, ou Discuter ?
 
-### Maximes Juridiques
-
-| Maxime | Signification |
-|--------|---------------|
-| **« La coutume fait loi »** | Elle est un critère de jugement |
-| **« Ce qui est établi par la coutume équivaut au stipulé »** | Comme si c'était écrit |
-| **« L'usage est une référence »** | Pour interpréter les contrats |
-| **« Ce qui est connu par la coutume équivaut à la condition »** | Force de la coutume |
-
----
-
-# Deuxième Partie : Sadd Al-Dhara'i
-
----
-
-## 📖 Définition de Sadd Al-Dhara'i
-
-### Linguistiquement
-
-| Terme | Signification |
-|-------|---------------|
-| **Sadd** | Bloquer, fermer |
-| **Dhara'i** | Les moyens, les prétextes |
-
-### Techniquement
-
-> **Sadd Al-Dhara'i** : Interdire ce qui est en soi permis parce qu'il mène à l'interdit.
-
-### L'Idée
-
-| Le Moyen | La Fin |
-|----------|--------|
-| 🟢 Permis en soi | 🔴 Mène à l'interdit |
-| ➡️ Devient interdit | Pour prévenir le mal |
-
----
-
-## ⚖️ L'Autorité de Sadd Al-Dhara'i
-
-### Qui l'Utilise ?
-
-| École | Position |
-|-------|----------|
-| 🔵 Malikite | Les plus grands utilisateurs |
-| 🟢 Hanbalite | L'utilisent beaucoup |
-| 🟡 Hanafite | L'utilisent dans certains cas |
-| ⚪ Chaféite | L'utilisent moins |
-
-### Les Preuves
-
-| Preuve | Explication |
-|--------|-------------|
-| 📖 ﴿ N'insultez pas ceux qu'ils invoquent en dehors d'Allah ﴾ | De peur qu'ils n'insultent Allah |
-| 📜 Interdiction de la vente pendant l'appel à la prière | Pour ne pas manquer la prière |
-| ⚖️ Interdiction des cadeaux au juge | Pour éviter la corruption |
-
----
-
-## 📊 Niveaux des Moyens
-
-### Classification
-
-| Niveau | Définition | Verdict |
-|--------|------------|---------|
-| 1️⃣ Mène certainement au mal | Résultat inévitable | Interdit par consensus |
-| 2️⃣ Mène probablement au mal | Le plus souvent | Interdit |
-| 3️⃣ Mène rarement au mal | Exceptionnellement | Généralement permis |
-| 4️⃣ Mène également au bien ou au mal | 50/50 | Divergence |
-
----
-
-## 📜 Exemples Classiques
-
-### Exemples de Sadd Al-Dhara'i
-
-| Moyen | Mal Évité |
-|-------|-----------|
-| 🚫 Vendre des armes en temps de fitna | Le meurtre |
-| 🚫 Vendre du raisin au fabricant de vin | La fabrication d'alcool |
-| 🚫 Le tête-à-tête homme-femme | La tentation |
-| 🚫 Les cadeaux au juge | La corruption |
-
-### La Règle Inverse : Fath Al-Dhara'i
-
-> Parfois, on **ouvre** les moyens vers le bien :
-
-| Moyen | Bien Recherché |
-|-------|----------------|
-| 🟢 Construire des mosquées | Faciliter la prière |
-| 🟢 Établir des écoles | Répandre la science |
-
----
-
-## 🎯 Cas Contemporains
-
-### 🍷 Cas 1 : Travailler dans un Restaurant qui Sert de l'Alcool
-
-> **Situation** : Un musulman travaille comme serveur dans un restaurant qui sert de l'alcool.
-
-**❓ Est-ce permis ?**
+### Cas 1 : Creuser un puits au milieu d'une route
 
 <details>
 <summary>📜 Cliquez pour la réponse</summary>
 
-**Application de Sadd Al-Dhara'i :**
-
-| Élément | Analyse |
-|---------|---------|
-| 🔍 L'acte direct | Servir de l'alcool |
-| ⚖️ Le hadith | « Maudit celui qui sert l'alcool » |
-| 🚫 Verdict | Interdit |
-
-| Alternative | |
-|-------------|--|
-| 🟢 Travailler en cuisine (nourriture halal) | Permis |
-| 🟢 Chercher un autre emploi | Recommandé |
-
-> 💡 **Sadd Al-Dhara'i interdit de participer à la chaîne du haram !**
+**Fermé par l'unanimité.** C'est le premier exemple d'al-Qarāfī : *« c'est un moyen de les faire périr »*.
 
 </details>
 
----
-
-### 💻 Cas 2 : Créer un Site Web pour une Banque Usurière
-
-> **Situation** : Un développeur reçoit une offre pour créer le site d'une banque pratiquant l'usure.
-
-**❓ Est-ce permis ?**
+### Cas 2 : Interdire la culture de la vigne
 
 <details>
 <summary>📜 Cliquez pour la réponse</summary>
 
-**Analyse :**
-
-| Élément | Évaluation |
-|---------|------------|
-| 🔍 L'acte direct | Créer un site (en soi neutre) |
-| ⚠️ La finalité | Faciliter les transactions usurières |
-| 📜 Le hadith | « Allah a maudit... celui qui l'écrit » |
-
-| Verdict | Explication |
-|---------|-------------|
-| 🔴 Interdit | Par Sadd Al-Dhara'i |
-
-> 💡 **L'aide au haram est interdite !**
+**Laissé ouvert par l'unanimité.** Al-Qarāfī : *« personne ne l'a dit »*. Tout moyen lointain vers un péché n'est pas interdit.
 
 </details>
 
----
-
-### 📱 Cas 3 : Les Réseaux Sociaux Mixtes
-
-> **Situation** : Un réseau social permet les discussions privées entre hommes et femmes.
-
-**❓ Quel est le statut de son utilisation ?**
+### Cas 3 : Vendre à terme puis racheter moins cher comptant
 
 <details>
 <summary>📜 Cliquez pour la réponse</summary>
 
-**Application de Sadd Al-Dhara'i :**
-
-| Usage | Verdict |
-|-------|---------|
-| 💼 Discussions professionnelles nécessaires | 🟢 Permis avec précautions |
-| 💬 Discussions personnelles sans besoin | 🔴 Dangereux → à éviter |
-| ❌ Flirt ou relations inappropriées | 🔴 Interdit clairement |
-
-**Précautions :**
-- Éviter le tête-à-tête virtuel prolongé
-- Garder les échanges formels
-- Préférer les groupes aux discussions privées
-
-> 💡 **Le moyen n'est pas interdit en soi, mais son mauvais usage l'est !**
+**Discuté.** Mālik y voit un prêt à intérêt déguisé et le ferme ; ash-Shāfi'ī juge la vente sur sa forme (al-Qarāfī, *al-Furūq*).
 
 </details>
 
----
-
-### 🎁 Cas 4 : Les Cadeaux de Fin d'Année aux Fournisseurs
-
-> **Situation** : Une entreprise offre des cadeaux aux acheteurs des grandes sociétés.
-
-**❓ Est-ce de la corruption ?**
+### Cas 4 : Prendre la route pour la prière du vendredi
 
 <details>
 <summary>📜 Cliquez pour la réponse</summary>
 
-**Analyse par Sadd Al-Dhara'i :**
-
-| Situation | Verdict |
-|-----------|---------|
-| 🎁 Cadeau après la transaction | Zone grise |
-| 🎁 Cadeau pour influencer une décision | 🔴 Corruption |
-| 🎁 Cadeau modeste de remerciement | 🟢 Toléré si transparent |
-
-**Critères :**
-- Le cadeau influence-t-il les décisions futures ?
-- Y a-t-il transparence avec l'employeur ?
-- La valeur est-elle excessive ?
-
-> 💡 **La frontière avec la corruption doit être claire !**
-
-</details>
-
----
-
-### 🏠 Cas 5 : Louer un Appartement à un Célibataire
-
-> **Situation** : Un propriétaire hésite à louer à un jeune célibataire par crainte de nuisances.
-
-**❓ Peut-il refuser sur cette base ?**
-
-<details>
-<summary>📜 Cliquez pour la réponse</summary>
-
-**La coutume intervient :**
-
-| Élément | Analyse |
-|---------|---------|
-| 📜 Le droit de choisir | Le propriétaire peut choisir son locataire |
-| 🌍 La coutume locale | Si les célibataires posent généralement problème |
-| ⚖️ La justice | Ne pas généraliser injustement |
-
-| Verdict | Explication |
-|---------|-------------|
-| 🟢 Permis de choisir | C'est son droit |
-| ⚠️ Mais | Évaluer chaque cas individuellement |
-
-> 💡 **La coutume informe, mais la justice prime !**
+**Un moyen ouvert, et même obligatoire** : *« le moyen de l'obligatoire est obligatoire, comme se rendre à la prière du vendredi »* (al-Qarāfī).
 
 </details>
 
@@ -351,20 +181,32 @@ export const contentFr = `# 🌍 La Coutume et Sadd Al-Dhara'i — Sources Auxil
 
 ## 💭 Réflexion
 
-> **L'Imam Al-Qarafi** (Malikite) dit :
->
-> **« Les jugements basés sur la coutume changent avec le changement de cette coutume. »**
-
-> 🎯 **La coutume et Sadd Al-Dhara'i sont des outils de sagesse — ils protègent la communauté tout en respectant les textes !**
+Le Prophète ﷺ a renoncé à rebâtir la Ka'ba comme il le souhaitait, et a laissé vivre un hypocrite, pour ne pas ouvrir une porte plus grave. Regarder où mène un acte, et pas seulement ce qu'il est, fait partie de la sagesse de la Loi.
 
 ---
 
 ## 📚 Résumé
 
-| Concept | La Coutume ('Urf) | Sadd Al-Dhara'i |
-|---------|-------------------|-----------------|
-| 🎯 Définition | Ce que les gens pratiquent | Bloquer les moyens vers le mal |
-| ⚖️ Condition | Ne pas contredire la Charia | Le mal probable |
-| 📊 Types | Générale/particulière, verbale/pratique | Selon le degré de probabilité |
-| 🔧 Utilité | Interpréter les contrats | Prévenir le haram |
+| Concept | Explication |
+|---------|-------------|
+| 🏘️ La coutume | *« La coutume fait autorité »* (as-Suyūṭī) ; le Coran renvoie au *ma'rūf* [Al-Baqarah : 233] |
+| ⚠️ Attribution | *« Ce que les musulmans jugent bon… »* est une parole d'Ibn Mas'ūd, pas du Prophète ﷺ |
+| 🚪 Fermeture des moyens | Couper les moyens qui mènent à la corruption (al-Qarāfī) |
+| 📊 Trois sortes | Fermés par l'unanimité, laissés ouverts par l'unanimité, discutés |
+| 🔓 Ouverture | Le moyen de l'obligatoire est obligatoire |
+
+---
+
+## 📚 Sources et Références
+
+| Ouvrage | Auteur |
+|---------|--------|
+| **Sahih Al-Bukhari** — n° 126, 2211, 4905, 5364 et 5973, et leurs chapitres | Imam Al-Bukhari |
+| **Sahih Muslim** — n° 90 et 1714 | Imam Muslim |
+| **Al-Ashbāh wa-n-Naẓā'ir** | as-Suyūṭī |
+| **Al-Furūq** | al-Qarāfī |
+
+---
+
+**والله أعلم**
 `;

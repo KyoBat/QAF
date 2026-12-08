@@ -1,359 +1,117 @@
 /**
- * Usul al-Fiqh - Leçon 011 : Le Taqlid (Le Suivi d'une École)
- * Contenu en français - Version immersive
+ * Usul al-Fiqh - Leçon 011 : Le Suivi d'un Savant (Taqlīd)
+ * Contenu en français : scène authentique, définitions citées de leur ouvrage
  */
 
-export const contentFr = `# 📚 Le Taqlid — Le Suivi d'une École Juridique
+export const contentFr = `# 📚 Le Taqlīd — Suivre un Savant
 
-> **﴿ Interrogez les gens du Rappel si vous ne savez pas ﴾**
+> Un Bédouin se présente devant le Messager d'Allah ﷺ avec son adversaire : *« Juge entre nous selon le Livre d'Allah. »* Son fils, employé chez cet homme, a commis une faute grave avec la femme de son employeur. *« On m'a dit que mon fils méritait la lapidation. Alors je l'ai racheté avec cent moutons et une servante. Puis j'ai interrogé les gens de science, et ils m'ont dit que mon fils ne méritait que cent coups de fouet et un an d'exil. »* Le Prophète ﷺ répond : *« Je vais juger entre vous selon le Livre d'Allah : la servante et les moutons te sont rendus. »* Et il confirme, pour le fils, ce qu'avaient dit les gens de science. (al-Bukhārī 2695-2696 ; Muslim 1697-1698)
+
+Ce père n'était pas savant. Il a d'abord écouté « on m'a dit », et cela lui a coûté cher. Puis il a fait ce qu'il fallait : demander aux gens de science.
+
+---
+
+## 📖 Définition du Taqlīd
+
+### Chez al-Juwaynī
+
+> **« التقليد قبول قول القائل بلا حجة »**
+>
+> *« Le taqlīd, c'est accepter la parole de quelqu'un sans preuve. »*
+>
+> — al-Juwaynī, *al-Waraqāt*
+
+Il rapporte une autre définition : *« accepter la parole de quelqu'un sans savoir d'où il la tient »*.
+
+### Taqlīd et ittibā'
+
+Ibn 'Abd al-Barr rapporte la distinction d'Ibn Khuwayz Mindād, juriste malikite de Bassora (*Jāmi' Bayān al-'Ilm wa Faḍlih*) :
+
+> **« التقليد معناه في الشرع الرجوع إلى قول لا حجة لقائله عليه… والاتباع ما ثبت عليه حجة »**
+>
+> *« Le taqlīd, dans la Loi, c'est revenir à une parole dont l'auteur n'a pas de preuve […] ; l'ittibā' (le suivi), c'est ce qui repose sur une preuve. »*
+
+| Taqlīd | Ittibā' |
+|--------|---------|
+| ❓ On prend la parole sans connaître sa preuve | ✅ On suit une parole dont la preuve est établie |
+
+---
+
+## ⚖️ Qui Doit Suivre un Savant ?
+
+Al-Juwaynī répond nettement (*al-Waraqāt*) :
+
+> *« Parmi les conditions de celui qui demande une fatwa : qu'il soit de ceux qui suivent un savant (ahl at-taqlīd). Le savant, lui, n'a pas à suivre un autre savant. »*
+
+Le Coran ordonne à celui qui ne sait pas de demander :
+
+> **﴿ فَاسْأَلُوا أَهْلَ الذِّكْرِ إِنْ كُنْتُمْ لَا تَعْلَمُونَ ﴾**
+>
+> *« Demandez donc aux gens du rappel si vous ne savez pas. »*
 >
 > — **[An-Nahl : 43]**
 
----
-
-## 📖 Introduction
-
-### 📜 Scène : Le Nouveau Musulman et les Quatre Imams
-
-> **Un jour, dans une mosquée...**
->
-> Un nouveau musulman demanda à l'imam :
->
-> *« J'entends parler de Hanafi, Maliki, Shafi'i, Hanbali... Pourquoi l'Islam est-il divisé ? »*
->
-> L'imam sourit et répondit :
->
-> **« Ce ne sont pas des divisions. Ce sont des écoles qui interprètent les textes. Comme quatre médecins qui examinent un patient — ils peuvent diverger sur le traitement, mais le but est le même : la guérison. »**
->
-> Le nouveau musulman dit : *« Mais laquelle suivre ? »*
->
-> L'imam répondit :
->
-> **« Choisis celle dont tu as accès aux savants et aux livres. Puis apprends et pratique. »**
-
-> 🎯 **Le Taqlid : suivre un savant quand on n'a pas la capacité de faire l'ijtihad !**
+| Qui ? | Selon al-Juwaynī |
+|-------|------------------|
+| 🎓 Le savant qui possède les outils de l'ijtihād (leçon 10) | Il ne suit pas un autre savant |
+| 👤 Celui qui n'a pas ces outils | Il demande à un savant et suit sa réponse |
 
 ---
 
-### 📜 Scène : L'Imam Ahmad et le Questionnaire
+## ⚠️ À Qui Demander ?
 
-> Un homme vint voir l'**Imam Ahmad** et lui dit :
+Le Prophète ﷺ a averti :
+
+> **« إِنَّ اللَّهَ لاَ يَقْبِضُ الْعِلْمَ انْتِزَاعًا يَنْتَزِعُهُ مِنَ الْعِبَادِ، وَلَكِنْ يَقْبِضُ الْعِلْمَ بِقَبْضِ الْعُلَمَاءِ، حَتَّى إِذَا لَمْ يُبْقِ عَالِمًا اتَّخَذَ النَّاسُ رُءُوسًا جُهَّالاً، فَسُئِلُوا فَأَفْتَوْا بِغَيْرِ عِلْمٍ، فَضَلُّوا وَأَضَلُّوا »**
 >
-> *« Donne-moi une fatwa ! »*
+> *« Allah n'enlève pas la science en l'arrachant aux serviteurs ; Il l'enlève en reprenant les savants. Quand il ne reste plus de savant, les gens prennent pour chefs des ignorants ; on les interroge, ils répondent sans savoir, ils s'égarent et égarent les autres. »*
 >
-> Ahmad lui posa des questions sur sa situation, puis répondit.
->
-> L'homme dit : *« Mais un autre savant m'a dit le contraire ! »*
->
-> Ahmad répondit :
->
-> **« Chaque savant parle selon ses preuves. Si tu ne peux pas comparer, suis celui en qui tu as le plus confiance dans sa religion et sa science. »**
+> — **[Al-Bukhari (100) et Muslim (2673)]**
 
-> 💡 **Le non-savant doit suivre ceux qui savent !**
+> 💡 Le père de la scène l'a appris à ses dépens : la première réponse qu'il avait reçue lui a coûté cent moutons et une servante.
 
 ---
 
-## 📖 Définition du Taqlid
+## 📜 Ce que Disaient les Imams
 
-### Linguistiquement
+Les imams eux-mêmes ont demandé qu'on ne fasse pas passer leur parole avant la Sunna :
 
-| Terme | Signification |
-|-------|---------------|
-| **Taqlid** | Mettre un collier (qilada) |
-| Sens figuré | Suivre quelqu'un comme on est lié par un collier |
+| Imam | Parole | Source |
+|------|--------|--------|
+| **Mālik** | **« إنما أنا بشر أخطئ وأصيب، فانظروا في رأيي، فكلما وافق الكتاب والسنة فخذوا به، وكلما لم يوافق الكتاب والسنة فاتركوه »** — *« Je ne suis qu'un homme : je me trompe et j'ai raison. Examinez mon avis : tout ce qui s'accorde avec le Livre et la Sunna, prenez-le ; tout ce qui ne s'y accorde pas, laissez-le. »* | Ibn 'Abd al-Barr, *Jāmi' Bayān al-'Ilm*, d'après Ma'n ibn 'Īsā |
+| **Ash-Shāfi'ī** | **« إذا وجدتم في كتابي خلاف سنة رسول الله ﷺ فقولوا بسنة رسول الله ﷺ ودعوا ما قلت »** — *« Si vous trouvez dans mon livre quelque chose de contraire à la Sunna du Messager d'Allah ﷺ, dites ce que dit la Sunna, et laissez ce que j'ai dit. »* | al-Bayhaqī, *Ma'rifat as-Sunan wa-l-Āthār*, d'après ar-Rabī' ibn Sulaymān |
+| **Aḥmad** | Abū Dāwūd lui demanda si al-Awzā'ī suivait mieux la Sunna que Mālik. Il répondit : **« لا تقلد دينك أحدا من هؤلاء، ما جاء عن النبي ﷺ وأصحابه فخذ به »** — *« Ne suis aveuglément aucun d'eux dans ta religion. Ce qui vient du Prophète ﷺ et de ses Compagnons, prends-le. »* | Abū Dāwūd, *Masā'il al-Imām Aḥmad* |
 
-### Techniquement
-
-> **Le Taqlid** : Accepter l'avis d'un autre sans en connaître la preuve.
-
-### Taqlid vs Ittiba'
-
-| Taqlid | Ittiba' |
-|--------|---------|
-| Suivre sans preuve | Suivre avec connaissance de la preuve |
-| Pour le non-savant | Pour celui qui peut évaluer |
-| Acceptable par nécessité | Préférable quand possible |
+> 💡 Ces paroles ne dispensent pas celui qui ne sait pas de demander aux savants (al-Juwaynī) ; elles rappellent qu'aucun savant n'est infaillible.
 
 ---
 
-## ⚖️ Statut du Taqlid
+## 🎯 Exercice : Que Faire ?
 
-### Pour le Savant (Mujtahid)
-
-| Statut | Explication |
-|--------|-------------|
-| 🚫 Interdit | Le mujtahid doit suivre son propre ijtihad |
-| 📜 Raison | Il a la capacité de chercher lui-même |
-
-### Pour le Non-Savant ('Ammi)
-
-| Statut | Explication |
-|--------|-------------|
-| ✅ Obligatoire | Il n'a pas d'autre choix |
-| 📜 Preuve | ﴿ Interrogez les gens du Rappel ﴾ |
-
-### Pour l'Étudiant en Science
-
-| Situation | Statut |
-|-----------|--------|
-| 🔍 S'il peut rechercher | Ittiba' préférable |
-| 📚 S'il ne peut pas encore | Taqlid permis |
-| 🎯 Progresser vers l'ijtihad | Objectif à viser |
-
----
-
-## 📊 Types de Taqlid
-
-### 1️⃣ Taqlid d'une École (Madhhab)
-
-| Définition | Exemple |
-|------------|---------|
-| Suivre une école dans son ensemble | Être Hanafi, Maliki, etc. |
-| Cohérence méthodologique | Suivre les règles de l'école |
-
-### 2️⃣ Taqlid d'un Savant Spécifique
-
-| Définition | Exemple |
-|------------|---------|
-| Suivre un savant contemporain | Suivre les fatwas de cheikh X |
-| Dans les questions nouvelles | Où l'école n'a pas statué |
-
-### 3️⃣ Taqlid Partiel
-
-| Définition | Exemple |
-|------------|---------|
-| Suivre différentes écoles selon les questions | Prier selon une école, jeûner selon une autre |
-| Appelé « Talfiq » | Sujet de divergence |
-
----
-
-## 🏛️ Les Quatre Écoles Juridiques
-
-### Présentation
-
-| École | Fondateur | Région d'origine | Régions actuelles |
-|-------|-----------|------------------|-------------------|
-| 🔵 Hanafite | Abu Hanifa (m. 150H) | Kufa (Irak) | Turquie, Asie centrale, Sous-continent indien |
-| 🟢 Malikite | Malik ibn Anas (m. 179H) | Médine | Afrique du Nord, Afrique de l'Ouest |
-| 🟡 Chaféite | Ash-Shafi'i (m. 204H) | Gaza → Égypte | Égypte, Asie du Sud-Est, Yémen |
-| 🟣 Hanbalite | Ahmad ibn Hanbal (m. 241H) | Bagdad | Arabie Saoudite, Qatar |
-
-### Caractéristiques Générales
-
-| École | Caractéristique Notable |
-|-------|------------------------|
-| 🔵 Hanafite | Large utilisation du ra'y (raison) |
-| 🟢 Malikite | Importance de la pratique médinoise |
-| 🟡 Chaféite | Équilibre entre texte et raison |
-| 🟣 Hanbalite | Attachement fort aux textes |
-
----
-
-## ⚠️ Règles du Taqlid
-
-### Ce qui est Permis
-
-| Règle | Explication |
-|-------|-------------|
-| ✅ Suivre une école | Par choix ou héritage |
-| ✅ Changer d'école | Pour une raison valable |
-| ✅ Demander la preuve | Pour apprendre |
-| ✅ Suivre le plus savant | Selon sa connaissance |
-
-### Ce qui est Interdit
-
-| Règle | Explication |
-|-------|-------------|
-| 🚫 Suivre ses passions | Choisir l'avis le plus facile par désir |
-| 🚫 Le Talfiq invalide | Combiner de façon incohérente |
-| 🚫 Rejeter toutes les écoles | L'anarchie juridique |
-| 🚫 Fanatisme aveugle | Considérer son école comme la seule vérité |
-
----
-
-## 🔄 Le Talfiq (Combinaison des Écoles)
-
-### Définition
-
-> **Le Talfiq** : Prendre d'une école pour une partie d'un acte et d'une autre pour le reste.
-
-### Exemple
-
-> Un homme fait ses ablutions :
-> - Touche sa femme (annule selon Ash-Shafi'i)
-> - Saigne (annule selon Abu Hanifa)
->
-> Selon les deux écoles séparément, ses ablutions sont annulées !
-
-### Avis des Savants
-
-| Avis | Position |
-|------|----------|
-| 🔴 Interdit | Le résultat n'est valide dans aucune école |
-| 🟢 Permis | Chaque partie est valide selon une école |
-| 🟡 Avec conditions | Ne pas mener à l'invalide |
-
----
-
-## 📜 Paroles des Imams sur le Taqlid
-
-### L'Imam Abu Hanifa
-
-> **« Il n'est permis à personne de prendre notre avis sans connaître notre preuve. »**
-
-### L'Imam Malik
-
-> **« Chacun peut voir son avis accepté ou rejeté, sauf l'occupant de cette tombe »** — pointant vers la tombe du Prophète ﷺ.
-
-### L'Imam Ash-Shafi'i
-
-> **« Si vous trouvez un hadith authentique contraire à mon avis, suivez le hadith et jetez mon avis au mur. »**
-
-### L'Imam Ahmad
-
-> **« Ne me suivez pas aveuglément, ni Malik, ni Ash-Shafi'i, ni Al-Awza'i, ni Ath-Thawri. Prenez d'où ils ont pris. »**
-
----
-
-## 🎯 Cas Contemporains
-
-### 🕌 Cas 1 : Quelle École Choisir ?
-
-> **Situation** : Un nouveau musulman ne sait pas quelle école suivre.
-
-**❓ Comment choisir ?**
+### Cas 1 : Tu ne connais pas le statut d'une question de prière
 
 <details>
 <summary>📜 Cliquez pour la réponse</summary>
 
-**Critères de choix :**
-
-| Critère | Explication |
-|---------|-------------|
-| 🏫 Disponibilité de l'enseignement | Où peut-on apprendre ? |
-| 👨‍🏫 Accès aux savants | Qui peut répondre aux questions ? |
-| 📚 Livres disponibles | Dans sa langue |
-| 🌍 Environnement | L'école répandue dans son pays |
-
-> 💡 **Toutes les écoles mènent au salut — l'essentiel est d'apprendre correctement !**
+**Demander à un savant** : *« Demandez donc aux gens du rappel si vous ne savez pas »* [An-Nahl : 43]. Al-Juwaynī compte celui qui demande une fatwa parmi ceux qui suivent un savant.
 
 </details>
 
----
-
-### 🔄 Cas 2 : Changer d'École
-
-> **Situation** : Quelqu'un a grandi Hanafi et veut devenir Maliki.
-
-**❓ Est-ce permis ?**
+### Cas 2 : Quelqu'un répond avec assurance, sans rien connaître de la science
 
 <details>
 <summary>📜 Cliquez pour la réponse</summary>
 
-**Permis avec conditions :**
-
-| Condition | Explication |
-|-----------|-------------|
-| 1️⃣ Pas pour suivre ses passions | Raison valable |
-| 2️⃣ Engagement sérieux | Apprendre la nouvelle école |
-| 3️⃣ Pas de confusion | Pratiquer correctement |
-
-| Exemples de raisons valables | |
-|------------------------------|--|
-| 📚 Meilleur accès aux savants de l'autre école | ✅ |
-| 🔍 Conviction que les preuves sont plus fortes | ✅ |
-| 😎 Pour chercher la facilité | ❌ |
-
-> 💡 **Le changement doit être pour Allah, pas pour le confort !**
+**Ce n'est pas à lui qu'il faut demander.** Le Prophète ﷺ décrit ceux qui *« répondent sans savoir, s'égarent et égarent les autres »* (al-Bukhārī 100). Le Bédouin de la scène est allé ensuite vers *« les gens de science »*.
 
 </details>
 
----
-
-### ⚡ Cas 3 : Divergence dans la Même Mosquée
-
-> **Situation** : Dans une mosquée, certains lèvent les mains (raf' al-yadayn), d'autres non.
-
-**❓ Comment gérer ?**
+### Cas 3 : Un savant découvre qu'un hadith authentique contredit l'avis de son imam
 
 <details>
 <summary>📜 Cliquez pour la réponse</summary>
 
-**La sagesse :**
-
-| Principe | Application |
-|----------|-------------|
-| ⚖️ Les deux sont valides | Les deux ont des preuves |
-| 🤝 La tolérance | Ne pas critiquer l'autre |
-| 🕌 L'unité | Prier ensemble sans problème |
-
-| Ce qu'il faut éviter | |
-|---------------------|--|
-| 🚫 Se disputer | ❌ |
-| 🚫 Quitter la mosquée | ❌ |
-| 🚫 Imposer son avis | ❌ |
-
-> 💡 **La divergence dans les branches est une miséricorde !**
-
-</details>
-
----
-
-### 📱 Cas 4 : Les Fatwas sur Internet
-
-> **Situation** : Quelqu'un cherche des fatwas sur Internet au lieu de suivre une école.
-
-**❓ Est-ce correct ?**
-
-<details>
-<summary>📜 Cliquez pour la réponse</summary>
-
-**Précautions nécessaires :**
-
-| Risque | Précaution |
-|--------|------------|
-| 🎯 Sources non fiables | Vérifier la qualification du mufti |
-| 🔀 Fatwa non applicable | Certaines fatwas sont contextuelles |
-| 🛒 « Shopping » de fatwas | Chercher ce qui plaît |
-
-| Bonne pratique | |
-|----------------|--|
-| ✅ Suivre des sites reconnus | |
-| ✅ Vérifier les sources | |
-| ✅ Consulter un savant local | |
-| ✅ Rester cohérent dans une école | |
-
-> 💡 **Internet est un outil, pas un remplacement du savant !**
-
-</details>
-
----
-
-### 🆕 Cas 5 : Le « Salafisme » vs les Écoles
-
-> **Situation** : Certains rejettent toutes les écoles et disent « Coran et Sunna seulement ».
-
-**❓ Est-ce correct ?**
-
-<details>
-<summary>📜 Cliquez pour la réponse</summary>
-
-**Analyse équilibrée :**
-
-| Affirmation | Réponse |
-|-------------|---------|
-| « Les écoles sont des innovations » | ❌ Faux — les écoles organisent le fiqh |
-| « Suivre le Coran et la Sunna directement » | Nécessite les outils de compréhension |
-| « Rejeter tout ijtihad des imams » | Qui va interpréter alors ? |
-
-| Position correcte | |
-|------------------|--|
-| ✅ Les écoles sont un héritage précieux | |
-| ✅ Le texte prime quand il est clair | |
-| ✅ L'ijtihad reste ouvert aux qualifiés | |
-| ⚠️ Le non-savant ne peut pas « sauter » les écoles | |
-
-> 💡 **Suivre le Coran et la Sunna = les comprendre à travers ceux qui les ont compris !**
+**Son imam lui-même lui demande de suivre la Sunna.** Ash-Shāfi'ī : *« Dites ce que dit la Sunna, et laissez ce que j'ai dit »* ; Mālik : *« tout ce qui ne s'accorde pas avec le Livre et la Sunna, laissez-le »*.
 
 </details>
 
@@ -361,11 +119,7 @@ export const contentFr = `# 📚 Le Taqlid — Le Suivi d'une École Juridique
 
 ## 💭 Réflexion
 
-> **L'Imam Ibn Taymiyya** dit :
->
-> **« Personne n'est obligé de suivre un homme précis dans tout ce qu'il dit. Mais celui qui n'a pas la capacité doit interroger les savants. »**
-
-> 🎯 **Le Taqlid est un pont vers la science — pas une fin en soi !**
+Le Bédouin n'avait pas les moyens de juger seul : il a eu raison de demander. Son erreur était d'avoir d'abord demandé à n'importe qui. Suivre un savant n'est pas une faiblesse ; c'est le chemin que le Coran trace à celui qui ne sait pas. Encore faut-il frapper à la bonne porte.
 
 ---
 
@@ -373,9 +127,27 @@ export const contentFr = `# 📚 Le Taqlid — Le Suivi d'une École Juridique
 
 | Concept | Explication |
 |---------|-------------|
-| 🎯 Définition | Suivre un avis sans connaître sa preuve |
-| ⚖️ Statut | Obligatoire pour le non-savant |
-| 🏛️ Écoles | Hanafite, Malikite, Chaféite, Hanbalite |
-| ⚠️ Interdit | Le fanatisme et le suivi des passions |
-| 🎓 Objectif | Progresser vers la compréhension |
+| 🎯 Taqlīd | Accepter la parole de quelqu'un sans preuve (al-Juwaynī) |
+| ✅ Ittibā' | Suivre ce qui repose sur une preuve (Ibn Khuwayz Mindād) |
+| 👤 Qui suit | Celui qui n'a pas les outils de l'ijtihād ; le savant ne suit pas (al-Juwaynī) |
+| 📖 Preuve | ﴿ Demandez donc aux gens du rappel si vous ne savez pas ﴾ [An-Nahl : 43] |
+| ⚠️ Mise en garde | Les ignorants qui répondent sans savoir (al-Bukhārī 100) |
+| 📜 Les imams | Mālik, ash-Shāfi'ī et Aḥmad font passer la Sunna avant leur avis |
+
+---
+
+## 📚 Sources et Références
+
+| Ouvrage | Auteur |
+|---------|--------|
+| **Sahih Al-Bukhari** — n° 100 et 2695-2696 | Imam Al-Bukhari |
+| **Sahih Muslim** — n° 1697-1698 et 2673 | Imam Muslim |
+| **Al-Waraqāt** | Imām al-Ḥaramayn al-Juwaynī |
+| **Jāmi' Bayān al-'Ilm wa Faḍlih** | Ibn 'Abd al-Barr |
+| **Ma'rifat as-Sunan wa-l-Āthār** | al-Bayhaqī |
+| **Masā'il al-Imām Aḥmad** | Abū Dāwūd |
+
+---
+
+**والله أعلم**
 `;
