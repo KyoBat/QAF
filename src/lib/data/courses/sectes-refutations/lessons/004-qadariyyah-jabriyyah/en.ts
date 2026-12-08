@@ -1,368 +1,167 @@
-export const contentEn = `# 🎯 The Qadariyyah and Jabriyyah — Predestination Between Denial and Exaggeration
+/**
+ * Sects and Refutations - Lesson 004: Qadariyyah and Jabriyyah
+ * English content — verified version (Qur'an; al-Bukhārī, Muslim; an-Nawawī, Sharḥ Ṣaḥīḥ Muslim; ash-Shahrastānī, al-Milal wa-n-Niḥal; Ibn al-Qayyim, Shifā' al-'Alīl)
+ */
 
-> **"Allah wrote the destinies of creation fifty thousand years before creating the heavens and the earth."**
-> — **The Prophet ﷺ** [Muslim 2653]
+export const contentEn = `# ⚖️ The Qadariyyah and Jabriyyah — Denying and Exaggerating Predestination
 
----
-
-## 📖 Introduction
-
-The question of **predestination** (al-qadar) is one of the deepest in Islamic theology. It touches upon Allah's nature, His knowledge, His will, and human responsibility.
-
-Two groups went astray on this matter:
-- **The Qadariyyah**: denied that human actions are created by Allah
-- **The Jabriyyah**: denied that humans have real choice
-
-Between them, **Ahl as-Sunnah** maintained the perfect balance.
-
-<!-- TIMELINE:qadar-sects -->
+> Basra. People recite the Qur'an and seek knowledge, but a strange idea circulates among them: nothing was preordained, everything begins anew. Two young men, Yaḥyā ibn Ya'mar and Ḥumayd, set out for Mecca with a single thought: to find a Companion and put the question to him.
 
 ---
 
-## 📜 Part 1: The Importance of Believing in Predestination
-
-### The Sixth Pillar of Faith
-
-<div class="quote-box">
-
-**The Hadith of Jibril:**
-
-When Jibril عليه السلام asked the Prophet ﷺ: "What is faith?"
-
-He replied: **"That you believe in Allah, His angels, His books, His messengers, the Last Day, and that you believe in predestination, its good and its evil."**
-
-[Muslim 8]
-
-</div>
-
-### The Four Levels of Predestination
-
-| Level | Meaning | Proof |
-|-------|---------|-------|
-| **1. Knowledge (العلم)** | Allah knows everything eternally | ﴿Indeed, Allah is Knowing of all things﴾ |
-| **2. Writing (الكتابة)** | Everything is written in the Preserved Tablet | ﴿And all things We have enumerated in a clear register﴾ |
-| **3. Will (المشيئة)** | What Allah wills is, what He doesn't will isn't | ﴿And you do not will except that Allah wills﴾ |
-| **4. Creation (الخلق)** | Allah is Creator of all things | ﴿Allah is the Creator of all things﴾ |
-
----
-
-## ⚔️ Part 2: The Qadariyyah — Deniers of Predestination
-
-### Definition
-
-The Qadariyyah are those who **denied** that the servants' actions are predestined by Allah. They claim that man creates his own actions independently of Allah.
-
-### The Founder: Ma'bad al-Juhani
+## 🕋 "I Am Innocent of Them"
 
 <div class="scene-box">
 
-**📜 SCENE: The Emergence of Destiny Denial — Basra, ~80 H**
+**🕋 IN THE MOSQUE**
 
-*A circle of students listens to Ma'bad al-Juhani.*
+*Yaḥyā ibn Ya'mar relates: "The first to speak about destiny in Basra was Ma'bad al-Juhanī. Ḥumayd and I set out for Hajj or 'Umrah, saying: if only we could meet a Companion of the Messenger of Allah ﷺ and ask him. We were fortunate to come across 'Abdullāh ibn 'Umar entering the mosque. We flanked him, one on his right and the other on his left, and I said: Abū 'Abd ar-Raḥmān, people have appeared among us who recite the Qur'an and seek knowledge; they claim there is no destiny and that everything is new." He replied:*
 
-**Ma'bad al-Juhani**: "Things occur without Allah having predestined them! Man is the creator of his own actions!"
+> **« فَإِذَا لَقِيتَ أُولَئِكَ فَأَخْبِرْهُمْ أَنِّي بَرِيءٌ مِنْهُمْ وَأَنَّهُمْ بُرَآءُ مِنِّي وَالَّذِي يَحْلِفُ بِهِ عَبْدُ اللَّهِ بْنُ عُمَرَ لَوْ أَنَّ لأَحَدِهِمْ مِثْلَ أُحُدٍ ذَهَبًا فَأَنْفَقَهُ مَا قَبِلَ اللَّهُ مِنْهُ حَتَّى يُؤْمِنَ بِالْقَدَرِ »**
+> *"If you meet those people, tell them that I am innocent of them and they are innocent of me. By the One by whom 'Abdullāh ibn 'Umar swears, if one of them had the like of Mount Uḥud in gold and spent it, Allah would not accept it from him until he believes in destiny."*
+> — Muslim (8)
 
-**A student**: "But the Prophet ﷺ spoke of predestination in the hadith of Jibril!"
-
-**Ma'bad**: "Allah does not know things before they occur. He discovers them when they happen!"
-
-*This statement reaches the living Companions. They disavow him.*
+*Then Ibn 'Umar told them, from his father 'Umar, of Gabriel's visit and his question about faith: "That you believe in Allah, His angels, His Books, His messengers, the Last Day, and that you believe in destiny, its good and its evil."*
 
 </div>
 
-### The Reaction of Ibn 'Umar
+> 🎯 **Lesson:** these men "sought knowledge". Knowledge does not protect if one rejects what the Companions received.
+
+---
+
+## 📖 What the First Qadariyyah Denied
+
+An-Nawawī explains their phrase "everything is new": *"that is, nothing was preceded by a decree or by knowledge from Allah, and He only knows it after it happens"*; he specifies that this was **the doctrine of their extremists, not of all the Qadariyyah**. He quotes al-Qāḍī 'Iyāḍ: whoever denies Allah's prior knowledge is a disbeliever, without disagreement (*Sharḥ Ṣaḥīḥ Muslim*, vol. 1 p. 156).
+
+Later, the Mu'tazilah affirmed Allah's knowledge but, according to ash-Shahrastānī, *"they agreed that the servant is able and is the creator of his acts, good and evil"* (*al-Milal wa-n-Niḥal*, vol. 1 p. 45). They too are called Qadariyyah.
+
+---
+
+## 📜 Destiny in the Qur'an and the Sunnah
+
+> **﴿ إِنَّا كُلَّ شَيْءٍ خَلَقْنَاهُ بِقَدَرٍ ﴾**
+> *"Indeed, all things We created with predestination."* [Al-Qamar : 49]
+
+> **﴿ مَا أَصَابَ مِنْ مُصِيبَةٍ فِي الْأَرْضِ وَلَا فِي أَنْفُسِكُمْ إِلَّا فِي كِتَابٍ مِنْ قَبْلِ أَنْ نَبْرَأَهَا ۚ إِنَّ ذَٰلِكَ عَلَى اللَّهِ يَسِيرٌ ﴾**
+> *"No disaster strikes upon the earth or among yourselves except that it is in a register before We bring it into being - indeed that, for Allah, is easy"* [Al-Hadid : 22]
+
+> **« كَتَبَ اللَّهُ مَقَادِيرَ الْخَلاَئِقِ قَبْلَ أَنْ يَخْلُقَ السَّمَوَاتِ وَالأَرْضَ بِخَمْسِينَ أَلْفَ سَنَةٍ »**
+> *"Allah wrote the destinies of the creatures fifty thousand years before He created the heavens and the earth."*
+> — Muslim (2653)
+
+Ibn al-Qayyim gathered these texts into **four levels** of destiny, "in which whoever does not believe does not believe in destiny" (*Shifā' al-'Alīl*, chapter 10, vol. 1 p. 100):
+
+| Level | Proof |
+|:--|:--|
+| **1. Allah's knowledge** | It encompasses everything: Al-An'am 59 |
+| **2. The writing** | Fifty thousand years before creation: Muslim 2653, Al-Hadid 22 |
+| **3. The will** | "you do not will except that Allah wills": At-Takwir 29 |
+| **4. The creation** | "Allah created you and that which you do": As-Saffat 96 |
+
+---
+
+## 🌀 The Opposite Excess: the Jabriyyah
+
+Ash-Shahrastānī defines: *"Jabr is to deny that the act truly belongs to the servant, and to attribute it to the Lord."* (*al-Milal wa-n-Niḥal*, vol. 1 p. 85). He counts among them Jahm ibn Ṣafwān, whose innovation appeared in Tirmidh and who was killed in Marw at the end of Umayyad rule (vol. 1 p. 86). Jahm said:
+
+> *"Man has power over nothing and cannot be described as capable; he is compelled in his acts, with no power, no will, no choice. Allah creates the acts in him as He creates them in inanimate things, and they are attributed to him figuratively, as one says: the tree bore fruit, the water flowed."*
+> — Ash-Shahrastānī, *al-Milal wa-n-Niḥal*, vol. 1 p. 87
+
+He concluded that reward and punishment are also compulsion.
+
+---
+
+## 🛡️ Two Wills, Without Contradiction
+
+The Qur'an affirms man's will **and** Allah's will, in two consecutive verses:
+
+> **﴿ لِمَنْ شَاءَ مِنْكُمْ أَنْ يَسْتَقِيمَ ۝ وَمَا تَشَاءُونَ إِلَّا أَنْ يَشَاءَ اللَّهُ رَبُّ الْعَالَمِينَ ﴾**
+> *"For whoever wills among you to take a right course. And you do not will except that Allah wills - Lord of the worlds."* [At-Takwir : 28-29]
+
+The first verse answers the Jabriyyah: man truly wills. The second answers the Qadariyyah: his will does not go outside Allah's will.
+
+And the argument from destiny to excuse sin is that of the polytheists, rejected by the Qur'an:
+
+> **﴿ سَيَقُولُ الَّذِينَ أَشْرَكُوا لَوْ شَاءَ اللَّهُ مَا أَشْرَكْنَا وَلَا آبَاؤُنَا وَلَا حَرَّمْنَا مِنْ شَيْءٍ ۚ كَذَٰلِكَ كَذَّبَ الَّذِينَ مِنْ قَبْلِهِمْ حَتَّىٰ ذَاقُوا بَأْسَنَا ﴾**
+> *"Those who associated with Allah will say, 'If Allah had willed, we would not have associated [anything] and neither would our fathers, nor would we have prohibited anything.' Likewise did those before deny until they tasted Our punishment."* [Al-An'am : 148]
+
+---
+
+## 🌿 "Act: Each Is Eased"
 
 <div class="scene-box">
 
-**📜 SCENE: Ibn 'Umar's Disavowal — Medina, ~80 H**
+**🌿 AT THE GRAVEYARD**
 
-*A man comes to Ibn 'Umar رضي الله عنهما.*
+*'Alī relates: the Prophet ﷺ was at a funeral. He took a stick and began scratching the ground with it, then said: "There is none of you whose place in the Fire and place in Paradise have not been written." They said: "O Messenger of Allah, shall we not rely on what is written and leave off deeds?" He said:*
 
-**The man**: "Some people among us recite the Quran and seek knowledge, then they claim there is no predestination, and that matters occur spontaneously!"
+> **« اعْمَلُوا فَكُلٌّ مُيَسَّرٌ لِمَا خُلِقَ لَهُ، أَمَّا مَنْ كَانَ مِنْ أَهْلِ السَّعَادَةِ فَيُيَسَّرُ لِعَمَلِ أَهْلِ السَّعَادَةِ، وَأَمَّا مَنْ كَانَ مِنْ أَهْلِ الشَّقَاءِ فَيُيَسَّرُ لِعَمَلِ أَهْلِ الشَّقَاوَةِ »**
+> *"Act, for each is eased towards what he was created for: whoever is of the people of happiness is eased towards the deeds of the people of happiness, and whoever is of the people of misery is eased towards the deeds of the people of misery."*
+> — Al-Bukhari (4949), Muslim (2647)
 
-**Ibn 'Umar** *(firmly)*: "When you meet these people, tell them that I disassociate from them and they disassociate from me!"
-
-**The man**: "O Abu 'Abd ar-Rahman..."
-
-**Ibn 'Umar**: "By Him by Whom 'Abdullah ibn 'Umar swears! If one of them possessed gold equal to Uhud and spent it, Allah would not accept it from him **until he believes in predestination**!"
-
-*[Muslim 8]*
+*Then he recited: "As for he who gives and fears Allah and believes in the best [reward]…"*
 
 </div>
 
-### Their False Beliefs
-
-| Qadarite Belief | Refutation |
-|-----------------|------------|
-| "Allah doesn't know things before they happen" | ﴿And with Him are the keys of the unseen; none knows them except Him﴾ [Al-An'am: 59] |
-| "Nothing is written in the Preserved Tablet" | ﴿No disaster strikes... except that it is in a register﴾ [Al-Hadid: 22] |
-| "Man creates his own actions" | ﴿Allah is the Creator of all things﴾ [Az-Zumar: 62] |
-| "Man's will is independent" | ﴿And you do not will except that Allah wills﴾ [Al-Insan: 30] |
-
-### Their Severity
-
-<div class="quote-box">
-
-**The Prophet ﷺ said:**
-
-**"القدرية مجوس هذه الأمة"**
-
-**"The Qadariyyah are the Magians of this Ummah."**
-
-[Abu Dawud 4691, Hasan]
-
-**Why "Magians"?** The Zoroastrian Magians believe in two creators (of good and evil). The Qadariyyah do the same: they make man a creator alongside Allah!
-
-</div>
+> 🎯 **Lesson:** the Companions' question is the question of the Jabriyyah: "why act?". The Prophet's ﷺ answer fits in one word: **act**.
 
 ---
 
-## 🌀 Part 3: The Jabriyyah — Exaggeration in Predestination
-
-### Definition
-
-The Jabriyyah are those who **exaggerated** in affirming predestination to the point of denying that man has a will or real choice. For them, man is like **a feather in the wind** or **a dead leaf carried by the current**.
-
-### The Leader: Jahm ibn Safwan
+## 🐪 "We Flee From the Decree of Allah to the Decree of Allah"
 
 <div class="scene-box">
 
-**📜 SCENE: The Doctrine of Compulsion — Transoxiana, ~120 H**
+**🐪 AT SARGH, AT THE GATES OF SYRIA**
 
-**Disciple**: "O Jahm, does man have a choice?"
+*'Umar sets out for Syria. At Sargh, the army commanders tell him that plague has broken out there. After consulting the Companions, he decides to turn back. Abū 'Ubaydah says to him: "Are you fleeing from the decree of Allah?" 'Umar replies:*
 
-**Jahm ibn Safwan**: "Man has no choice! He is compelled in all his actions. His movements are like trees moving in the wind!"
+> **« نَعَمْ، نَفِرُّ مِنْ قَدَرِ اللَّهِ إِلَى قَدَرِ اللَّهِ »**
+> *"Yes, we flee from the decree of Allah to the decree of Allah."*
+> — Al-Bukhari (5729)
 
-**Disciple**: "But then, why does Allah punish him?"
-
-**Jahm**: "It is Allah's decree. Man is compelled, even in punishment."
-
-**Disciple** *(perplexed)*: "If man has no choice, how can he be responsible?"
-
-**Jahm**: "..."
+*"If you had camels that came down into a valley with two slopes, one fertile and the other barren, would you not graze them on the fertile slope by the decree of Allah, and on the barren one by the decree of Allah?" Then 'Abd ar-Raḥmān ibn 'Awf arrived and reported the Prophet's ﷺ command: do not enter a land where the epidemic is raging, and do not leave it to flee from it.*
 
 </div>
 
-### Their False Beliefs
+Taking the means is part of destiny. The Prophet ﷺ said:
 
-| Jabrite Belief | Absurd Consequence |
-|----------------|-------------------|
-| "Man has no real action" | Then why does Allah say: ﴿A recompense for what they used to do﴾? |
-| "Man has no choice" | Then why does Allah say: ﴿Whoever wills, let him believe﴾? |
-| "Man is compelled" | Then punishing the compelled = **injustice** (and Allah is free from that) |
-| "No difference between good and evil" | Annulment of morality and responsibility |
-
-### The Absurdity of Their Position
-
-<div class="scene-box">
-
-**📜 SCENE: The Logical Test**
-
-*A Sunni asks a Jabrite.*
-
-**Sunni**: "According to you, man has no choice?"
-
-**Jabrite**: "Exactly! Everything is compelled."
-
-**Sunni**: "What difference do you make between raising your hand voluntarily and shivering from cold?"
-
-**Jabrite**: "Uh... both are decreed by Allah."
-
-**Sunni**: "But you yourself feel the difference! You know when you act by choice and when you're compelled. This awareness proves you have a choice!"
-
-**Jabrite** *(silent)*: "..."
-
-**Sunni**: "And if man truly had no choice, why would Allah send prophets? Why give commands to someone who cannot obey?"
-
-</div>
-
-### Refutation from the Quran
-
-| Verse | Refutation |
-|-------|------------|
-| ﴿A recompense for what they used to do﴾ [As-Sajdah: 17] | Allah **attributed** the action to them |
-| ﴿Whoever wills may take a path to his Lord﴾ [Al-Muzzammil: 19] | Allah affirmed their **will** |
-| ﴿It will have what it earned, and it will bear what it deserved﴾ [Al-Baqarah: 286] | Allah attributed **acquisition** and **responsibility** to them |
+> **« مَا أَنْزَلَ اللَّهُ دَاءً إِلاَّ أَنْزَلَ لَهُ شِفَاءً »**
+> *"Allah has not sent down any disease without sending down a cure for it."*
+> — Al-Bukhari (5678)
 
 ---
 
-## ⚖️ Part 4: The Position of Ahl as-Sunnah
+## ⚖️ Three Positions
 
-### The Perfect Balance
-
-<div class="quote-box">
-
-**The Golden Rule:**
-
-**"The servant truly acts, and Allah is the Creator of his action."**
-
-Both are true:
-- ✅ Allah has predestined everything and creates everything
-- ✅ Man acts by his choice and will
-
-</div>
-
-### How to Reconcile?
-
-| Question | Answer of Ahl as-Sunnah |
-|----------|-------------------------|
-| "If everything is predestined, why act?" | Predestination includes causes. Work is a cause of success. |
-| "If Allah knew I would sin, can I avoid it?" | You don't know what Allah wrote. Act according to His command. |
-| "Am I free or compelled?" | You're free in your choice, but your freedom itself is created by Allah. |
-
-### The Final Comparative Table
-
-| Aspect | Qadariyyah | Jabriyyah | Ahl as-Sunnah |
-|--------|------------|-----------|---------------|
-| **Allah's Knowledge** | ❌ Denied | ✅ Affirmed | ✅ Affirmed |
-| **Writing of Destiny** | ❌ Denied | ✅ Affirmed | ✅ Affirmed |
-| **Allah's Will** | ⚠️ Limited | ✅ Absolute | ✅ Absolute |
-| **Creation of Actions** | ❌ By man | ✅ By Allah alone | ✅ By Allah |
-| **Man's Choice** | ✅ Affirmed | ❌ Denied | ✅ Affirmed |
-| **Responsibility** | ✅ Affirmed | ❌ Absurd | ✅ Affirmed |
+| | The Qadariyyah | The Jabriyyah | Ahl as-Sunnah |
+|:--|:--|:--|:--|
+| **Allah's knowledge** | Denied by their extremists | Affirmed | Affirmed, it precedes everything |
+| **Man's acts** | Created by man | Compelled, like those of an object | Created by Allah, acquired and willed by man |
+| **Man's will** | Independent | Non-existent | Real, under Allah's will |
+| **Proof** | — | — | At-Takwir 28-29, As-Saffat 96, Al-Bukhari 4949 |
 
 ---
 
-## 📖 Part 5: Dialogue with 'Umar ibn al-Khattab
+## 🤲 Supplication
 
-<div class="scene-box">
+Abū Hurayrah relates that the Messenger of Allah ﷺ used to seek Allah's protection from:
 
-**📜 SCENE: The Thief and Destiny — Medina, Era of 'Umar**
-
-*A thief is brought before 'Umar رضي الله عنه.*
-
-**'Umar**: "Why did you steal?"
-
-**The thief** *(cunning)*: "It was Allah's destiny! It was written that I would steal!"
-
-**'Umar** *(wisely)*: "Cut off his hand!"
-
-**The thief**: "But it's destiny!"
-
-**'Umar**: "Exactly! And my cutting your hand is **also** Allah's destiny! You cannot justify yourself with destiny, because punishment is also part of destiny!"
-
-</div>
-
-**Lesson**: One cannot use destiny as an excuse to disobey, because punishment is part of the same destiny.
+> **« جَهْدِ الْبَلاَءِ، وَدَرَكِ الشَّقَاءِ، وَسُوءِ الْقَضَاءِ، وَشَمَاتَةِ الأَعْدَاءِ »**
+> *"overwhelming trial, being overtaken by misery, an evil decree, and the gloating of enemies."*
+> — Al-Bukhari (6347)
 
 ---
 
-## 🎯 Part 6: Contemporary Case Studies
+## 🗺️ Mind Map: Lesson Summary
 
-### Case 1: "It's fate!"
+| 🎯 Point | 📋 What to remember | 📝 Proof |
+|:---|:---|:---|
+| **🕋 IBN 'UMAR** | Innocent of those who deny destiny | Muslim 8 |
+| **📖 THE QADARIYYAH** | Denying prior knowledge; man the creator of his acts | Sharḥ Muslim vol. 1 p. 156, al-Milal vol. 1 p. 45 |
+| **📜 THE FOUR LEVELS** | Knowledge, writing, will, creation | Shifā' al-'Alīl vol. 1 p. 100, Muslim 2653 |
+| **🌀 THE JABRIYYAH** | Man compelled like an object | al-Milal vol. 1 p. 85-87 |
+| **🛡️ THE ANSWER** | Two wills; destiny does not excuse sin | At-Takwir 28-29, Al-An'am 148 |
+| **🌿 ACTING** | "Act, each is eased"; taking the means | Al-Bukhari 4949, 5729, 5678 |
 
-<div class="scene-box">
-
-**📜 SCENE: The Lazy Student — Today**
-
-**Student** *(after failing)*: "It's fate! It was written that I would fail!"
-
-**Teacher**: "Did you study?"
-
-**Student**: "No, but if I was destined to succeed, I would have succeeded!"
-
-**Teacher**: "Destiny includes **causes**. Studying is a cause of success. You didn't implement the cause, so you didn't get the result. That's the real destiny!"
-
-</div>
-
-**Rule**: ✅ Destiny does not exempt from taking causes. Trust in Allah accompanies effort.
-
----
-
-### Case 2: "If Allah knew I would sin..."
-
-**Situation**: Someone says: "If Allah knew I would sin, why punish me? It's not my fault!"
-
-| Response |
-|----------|
-| 1. You **don't know** what Allah wrote for you |
-| 2. You **chose** to sin — no one forced you |
-| 3. Allah's knowledge doesn't **cause** your action |
-| 4. Destiny doesn't **remove** responsibility |
-
----
-
-### Case 3: Destructive Fatalism
-
-**Situation**: A sick person refuses treatment saying: "If Allah wants to heal me, He will heal me!"
-
-<div class="quote-box">
-
-**The Prophet ﷺ said:**
-
-**"تداووا عباد الله، فإن الله لم يضع داء إلا وضع له شفاء"**
-
-**"Seek treatment, O servants of Allah! For Allah has not created a disease without creating a cure for it."**
-
-[Abu Dawud 3855, Sahih]
-
-</div>
-
-**Rule**: ✅ Seeking treatment is a **cause** that destiny includes. Refusing causes is not trust, it's negligence.
-
----
-
-### Case 4: "I was born this way!"
-
-**Situation**: Someone justifies their sins saying: "It's my nature, Allah created me this way!"
-
-| Response |
-|----------|
-| 1. Allah also created you with the **ability to choose** |
-| 2. He sent you **prophets** and **guides** |
-| 3. Inclinations are not **excuses** |
-| 4. Fighting desires is **rewarded** |
-
----
-
-## 💡 Pause and Reflection
-
-### The Wisdom of the Middle Way
-
-<!-- DIAGRAM:qadar-two-extremes -->
-
-### Personal Questions
-
-- Do you use "fate" as an excuse not to act?
-- Do you trust in Allah **while taking causes**?
-- Do you take responsibility for your choices?
-- Do you avoid destructive fatalism?
-
----
-
-## 📊 Lesson Summary
-
-| Concept | Definition |
-|---------|------------|
-| **Qadariyyah** | Deniers of destiny — say man creates his actions |
-| **Jabriyyah** | Exaggerators — say man has no choice |
-| **The 4 Levels** | Knowledge, Writing, Will, Creation |
-| **Sunni Position** | Allah creates everything + man has real choice |
-| **Practical Rule** | Take causes + trust in Allah |
-
----
-
-## 🎯 Conclusion
-
-<div class="quote-box">
-
-**The Prophet ﷺ said:**
-
-**"اعملوا فكل ميسر لما خُلق له"**
-
-**"Act! For everyone is facilitated toward that for which he was created."**
-
-[Al-Bukhari 4949, Muslim 2647]
-
-</div>
-
-### Eternal Lessons
-
-- ✅ **Believing in destiny** is a pillar of faith
-- ✅ **Taking causes** doesn't contradict trust in Allah
-- ✅ **Denying human choice** leads to absurdity
-- ✅ **Denying destiny** contradicts Allah's lordship
-
----
-
-*My Lord, increase me in knowledge*`;
+> 💡 **Where do these words come from?** An-Nawawī's explanation was read in *Sharḥ Ṣaḥīḥ Muslim* (Dār Iḥyā' at-Turāth al-'Arabī ed., Beirut), vol. 1 p. 156; the doctrines of the Mu'tazilah and of Jahm in ash-Shahrastānī's *al-Milal wa-n-Niḥal* (text of the Shamela library, no. 11812), vol. 1 p. 45 and 85-87; Ibn al-Qayyim's chapter in *Shifā' al-'Alīl* ('Aṭā'āt al-'Ilm ed., Riyadh), vol. 1 p. 100. To go further, study these sources with a teacher: draw close to the scholars and trusted teachers of your town, and put your questions to them. ﴿ So ask the people of the message if you do not know ﴾ [An-Nahl : 43]
+`;

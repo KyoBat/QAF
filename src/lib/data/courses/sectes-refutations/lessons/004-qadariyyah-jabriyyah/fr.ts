@@ -1,375 +1,167 @@
-export const contentFr = `# 🎯 Les Qadariyyah et Jabriyyah — Le Destin entre Négation et Exagération
+/**
+ * Courants et réfutations - Leçon 004 : Qadariyya et Jabriyya
+ * Contenu en Français — version vérifiée (Coran ; al-Bukhārī, Muslim ; an-Nawawī, Sharḥ Ṣaḥīḥ Muslim ; ash-Shahrastānī, al-Milal wa-n-Niḥal ; Ibn al-Qayyim, Shifā' al-'Alīl)
+ */
 
-> **« Allah a écrit les destinées des créatures cinquante mille ans avant de créer les cieux et la terre. »**
-> — **Le Prophète ﷺ** [Muslim 2653]
+export const contentFr = `# ⚖️ Les Qadariyyah et Jabriyyah — Négation du Destin et Excès
 
----
-
-## 📖 Introduction
-
-La question du **destin** (al-qadar) est l'une des plus profondes de la théologie islamique. Elle touche à la nature d'Allah, à Sa science, à Sa volonté, et à la responsabilité humaine.
-
-Deux groupes se sont égarés sur cette question :
-- **Les Qadariyyah** : ont nié que les actes humains soient créés par Allah
-- **Les Jabriyyah** : ont nié que l'homme ait un choix réel
-
-Entre les deux, **Ahl as-Sunnah** ont maintenu l'équilibre parfait.
-
-<!-- TIMELINE:qadar-sects -->
+> Basra. Des gens lisent le Coran et recherchent la science, mais une idée étrange circule parmi eux : rien n'a été prédestiné, tout commence à l'instant. Deux jeunes hommes, Yaḥyā ibn Ya'mar et Ḥumayd, partent pour La Mecque avec une seule pensée : trouver un Compagnon et lui poser la question.
 
 ---
 
-## 📜 Partie 1 : L'Importance de Croire au Destin
-
-### Le Sixième Pilier de la Foi
-
-<div class="quote-box">
-
-**Hadith de Jibril :**
-
-Quand Jibril عليه السلام demanda au Prophète ﷺ : « Qu'est-ce que la foi ? »
-
-Il répondit : **« Que tu croies en Allah, Ses anges, Ses livres, Ses messagers, au Jour Dernier, et que tu croies au destin, son bien et son mal. »**
-
-[Muslim 8]
-
-</div>
-
-### Les Quatre Niveaux du Destin
-
-| Niveau | Signification | Preuve |
-|--------|---------------|--------|
-| **1. La Science (العلم)** | Allah sait tout de toute éternité | ﴿إِنَّ اللَّهَ بِكُلِّ شَيْءٍ عَلِيمٌ﴾ |
-| **2. L'Écriture (الكتابة)** | Tout est écrit dans la Table Préservée | ﴿وَكُلَّ شَيْءٍ أَحْصَيْنَاهُ فِي إِمَامٍ مُّبِينٍ﴾ |
-| **3. La Volonté (المشيئة)** | Ce qu'Allah veut est, ce qu'Il ne veut pas n'est pas | ﴿وَمَا تَشَاءُونَ إِلَّا أَن يَشَاءَ اللَّهُ﴾ |
-| **4. La Création (الخلق)** | Allah est Créateur de toute chose | ﴿اللَّهُ خَالِقُ كُلِّ شَيْءٍ﴾ |
-
----
-
-## ⚔️ Partie 2 : Les Qadariyyah — Négateurs du Destin
-
-### Définition
-
-Les Qadariyyah sont ceux qui ont **nié** que les actes des serviteurs soient prédestinés par Allah. Ils prétendent que l'homme crée ses propres actes indépendamment d'Allah.
-
-### Le Fondateur : Ma'bad al-Juhani
+## 🕋 « Je Suis Innocent d'Eux »
 
 <div class="scene-box">
 
-**📜 SCÈNE : L'Émergence de la Négation du Destin — Basra, ~80 H**
+**🕋 DANS LA MOSQUÉE**
 
-*Un cercle d'étudiants écoute Ma'bad al-Juhani.*
+*Yaḥyā ibn Ya'mar raconte : « Le premier à parler du destin à Basra fut Ma'bad al-Juhanī. Nous partîmes, Ḥumayd et moi, pour le pèlerinage ou la 'umra, en nous disant : si seulement nous rencontrions un Compagnon du Messager d'Allah ﷺ pour l'interroger. Nous eûmes la chance de croiser 'Abd Allāh ibn 'Umar entrant dans la mosquée. Nous l'entourâmes, l'un à sa droite, l'autre à sa gauche, et je lui dis : Abū 'Abd ar-Raḥmān, des gens sont apparus chez nous qui récitent le Coran et recherchent la science ; ils prétendent qu'il n'y a pas de destin et que tout est nouveau. » Il répondit :*
 
-**Ma'bad al-Juhani** : « Les choses se produisent sans qu'Allah les ait prédestinées. L'homme est le créateur de ses propres actes ! »
+> **« فَإِذَا لَقِيتَ أُولَئِكَ فَأَخْبِرْهُمْ أَنِّي بَرِيءٌ مِنْهُمْ وَأَنَّهُمْ بُرَآءُ مِنِّي وَالَّذِي يَحْلِفُ بِهِ عَبْدُ اللَّهِ بْنُ عُمَرَ لَوْ أَنَّ لأَحَدِهِمْ مِثْلَ أُحُدٍ ذَهَبًا فَأَنْفَقَهُ مَا قَبِلَ اللَّهُ مِنْهُ حَتَّى يُؤْمِنَ بِالْقَدَرِ »**
+> *« Si tu rencontres ces gens, dis-leur que je suis innocent d'eux et qu'ils sont innocents de moi. Par Celui au nom duquel jure 'Abd Allāh ibn 'Umar, si l'un d'eux possédait l'équivalent du mont Uḥud en or et le dépensait, Allah ne l'accepterait pas de lui tant qu'il ne croit pas au destin. »*
+> — Muslim (8)
 
-**Un étudiant** : « Mais le Prophète ﷺ a parlé du destin dans le hadith de Jibril ! »
-
-**Ma'bad** : « Allah ne sait pas les choses avant qu'elles ne se produisent. Il les découvre quand elles arrivent ! »
-
-*Cette parole atteint les Compagnons encore vivants. Ils s'en désavouent.*
+*Puis Ibn 'Umar leur rapporta, de son père 'Umar, la visite de Gabriel et sa question sur la foi : « Que tu croies en Allah, en Ses anges, en Ses Livres, en Ses messagers, au Jour dernier, et que tu croies au destin, son bien et son mal. »*
 
 </div>
 
-### La Réaction d'Ibn 'Umar
+> 🎯 **Leçon :** ces hommes « recherchaient la science ». Le savoir ne protège pas si l'on rejette ce que les Compagnons ont reçu.
+
+---
+
+## 📖 Ce Que Niaient les Premiers Qadariyya
+
+An-Nawawī explique leur mot « tout est nouveau » : *« c'est-à-dire que rien n'a été précédé par un décret ni par une science d'Allah, et qu'Il ne le connaît qu'après qu'il s'est produit »* ; il précise que c'était **la doctrine de leurs extrémistes, non de tous les Qadariyya**. Il cite al-Qāḍī 'Iyāḍ : celui qui nie la science préalable d'Allah est mécréant, sans divergence (*Sharḥ Ṣaḥīḥ Muslim*, t. 1 p. 156).
+
+Plus tard, les Mu'tazila reconnurent la science d'Allah mais, selon ash-Shahrastānī, *« ils s'accordèrent pour dire que le serviteur est capable et créateur de ses actes, bons et mauvais »* (*al-Milal wa-n-Niḥal*, t. 1 p. 45). On les appelle eux aussi Qadariyya.
+
+---
+
+## 📜 Le Destin dans le Coran et la Sunna
+
+> **﴿ إِنَّا كُلَّ شَيْءٍ خَلَقْنَاهُ بِقَدَرٍ ﴾**
+> *« Nous avons créé toute chose avec mesure »* [Al-Qamar : 49]
+
+> **﴿ مَا أَصَابَ مِنْ مُصِيبَةٍ فِي الْأَرْضِ وَلَا فِي أَنْفُسِكُمْ إِلَّا فِي كِتَابٍ مِنْ قَبْلِ أَنْ نَبْرَأَهَا ۚ إِنَّ ذَٰلِكَ عَلَى اللَّهِ يَسِيرٌ ﴾**
+> *« Nul malheur n'atteint la terre ni vos personnes, qui ne soit enregistré dans un Livre avant que Nous ne l'ayons créé; et cela est certes facile à Allah »* [Al-Hadid : 22]
+
+> **« كَتَبَ اللَّهُ مَقَادِيرَ الْخَلاَئِقِ قَبْلَ أَنْ يَخْلُقَ السَّمَوَاتِ وَالأَرْضَ بِخَمْسِينَ أَلْفَ سَنَةٍ »**
+> *« Allah a écrit les destinées des créatures cinquante mille ans avant de créer les cieux et la terre. »*
+> — Muslim (2653)
+
+Ibn al-Qayyim a réuni ces textes en **quatre degrés** du destin, « auxquels quiconque n'y croit pas ne croit pas au destin » (*Shifā' al-'Alīl*, chapitre 10, t. 1 p. 100) :
+
+| Degré | Preuve |
+|:--|:--|
+| **1. La science d'Allah** | Elle embrasse toute chose : Al-An'am 59 |
+| **2. L'écriture** | Cinquante mille ans avant la création : Muslim 2653, Al-Hadid 22 |
+| **3. La volonté** | « vous ne pouvez vouloir, que si Allah veut » : At-Takwir 29 |
+| **4. La création** | « c'est Allah qui vous a créés, vous et ce que vous fabriquez » : As-Saffat 96 |
+
+---
+
+## 🌀 L'Excès Inverse : les Jabriyya
+
+Ash-Shahrastānī définit : *« Le jabr consiste à nier que l'acte appartienne réellement au serviteur, et à l'attribuer au Seigneur. »* (*al-Milal wa-n-Niḥal*, t. 1 p. 85). Il range parmi eux Jahm ibn Ṣafwān, dont l'innovation apparut à Tirmidh et qui fut tué à Marw à la fin du règne omeyyade (t. 1 p. 86). Jahm disait :
+
+> *« L'homme n'a pouvoir sur rien et ne peut être qualifié de capable ; il est contraint dans ses actes, sans pouvoir, sans volonté, sans choix. Allah crée les actes en lui comme Il les crée dans les objets inanimés, et on les lui attribue de façon figurée, comme on dit : l'arbre a donné des fruits, l'eau a coulé. »*
+> — Ash-Shahrastānī, *al-Milal wa-n-Niḥal*, t. 1 p. 87
+
+Il en concluait que la récompense et le châtiment sont eux aussi une contrainte.
+
+---
+
+## 🛡️ Deux Volontés, Sans Contradiction
+
+Le Coran affirme la volonté de l'homme **et** celle d'Allah, dans deux versets qui se suivent :
+
+> **﴿ لِمَنْ شَاءَ مِنْكُمْ أَنْ يَسْتَقِيمَ ۝ وَمَا تَشَاءُونَ إِلَّا أَنْ يَشَاءَ اللَّهُ رَبُّ الْعَالَمِينَ ﴾**
+> *« pour celui d'entre vous qui veut suivre le chemin droit. Mais vous ne pouvez vouloir, que si Allah veut, [Lui], le Seigneur de l'Univers »* [At-Takwir : 28-29]
+
+Le premier verset répond aux Jabriyya : l'homme veut réellement. Le second répond aux Qadariyya : sa volonté ne sort pas de celle d'Allah.
+
+Et l'argument du destin pour excuser le péché est celui des polythéistes, rejeté par le Coran :
+
+> **﴿ سَيَقُولُ الَّذِينَ أَشْرَكُوا لَوْ شَاءَ اللَّهُ مَا أَشْرَكْنَا وَلَا آبَاؤُنَا وَلَا حَرَّمْنَا مِنْ شَيْءٍ ۚ كَذَٰلِكَ كَذَّبَ الَّذِينَ مِنْ قَبْلِهِمْ حَتَّىٰ ذَاقُوا بَأْسَنَا ﴾**
+> *« Ceux qui ont associé diront: “Si Allah avait voulu, nous ne Lui aurions pas donné des associés, nos ancêtres non plus et nous n'aurions rien déclaré interdit.” Ainsi leurs prédécesseurs traitaient de menteurs (les messagers) jusqu'à ce qu'ils eurent goûté Notre rigueur. »* [Al-An'am : 148]
+
+---
+
+## 🌿 « Agissez : Chacun est Facilité »
 
 <div class="scene-box">
 
-**📜 SCÈNE : Le Désaveu d'Ibn 'Umar — Médine, ~80 H**
+**🌿 AU CIMETIÈRE**
 
-*Un homme vient à Ibn 'Umar رضي الله عنهما.*
+*'Alī raconte : le Prophète ﷺ était à un enterrement. Il prit un bâton et se mit à gratter le sol, puis il dit : « Il n'est aucun d'entre vous dont la place en Enfer et la place au Paradis n'aient été écrites. » Ils dirent : « Ô Messager d'Allah, ne nous en remettrons-nous pas à ce qui est écrit, en laissant les œuvres ? » Il dit :*
 
-**L'homme** : « Des gens chez nous lisent le Coran et étudient la science, puis ils prétendent qu'il n'y a pas de destin, et que les choses se produisent spontanément ! »
+> **« اعْمَلُوا فَكُلٌّ مُيَسَّرٌ لِمَا خُلِقَ لَهُ، أَمَّا مَنْ كَانَ مِنْ أَهْلِ السَّعَادَةِ فَيُيَسَّرُ لِعَمَلِ أَهْلِ السَّعَادَةِ، وَأَمَّا مَنْ كَانَ مِنْ أَهْلِ الشَّقَاءِ فَيُيَسَّرُ لِعَمَلِ أَهْلِ الشَّقَاوَةِ »**
+> *« Agissez, car chacun est facilité pour ce pour quoi il a été créé : celui qui est des gens du bonheur est facilité pour les œuvres des gens du bonheur, et celui qui est des gens du malheur est facilité pour les œuvres des gens du malheur. »*
+> — Al-Bukhari (4949), Muslim (2647)
 
-**Ibn 'Umar** *(avec fermeté)* : « Quand tu rencontreras ces gens, informe-les que je me désavoue d'eux et qu'ils se désavouent de moi ! »
-
-**L'homme** : « Ô père de 'Abd ar-Rahman... »
-
-**Ibn 'Umar** : « Par Celui par lequel 'Abdullah ibn 'Umar jure ! Si l'un d'eux possédait l'équivalent d'Uhud en or et le dépensait en aumône, Allah ne l'accepterait pas de lui **tant qu'il ne croit pas au destin** ! »
-
-*[Muslim 8]*
+*Puis il récita : « Celui qui donne et craint [Allah] et déclare véridique la plus belle récompense… »*
 
 </div>
 
-### Leurs Croyances Erronées
-
-| Croyance Qadarite | Réfutation |
-|-------------------|------------|
-| « Allah ne sait pas les choses avant qu'elles arrivent » | ﴿وَعِندَهُ مَفَاتِحُ الْغَيْبِ لَا يَعْلَمُهَا إِلَّا هُوَ﴾ [Al-An'am : 59] |
-| « Rien n'est écrit dans la Table Préservée » | ﴿مَا أَصَابَ مِن مُّصِيبَةٍ... إِلَّا فِي كِتَابٍ﴾ [Al-Hadid : 22] |
-| « L'homme crée ses propres actes » | ﴿اللَّهُ خَالِقُ كُلِّ شَيْءٍ﴾ [Az-Zumar : 62] |
-| « La volonté de l'homme est indépendante » | ﴿وَمَا تَشَاءُونَ إِلَّا أَن يَشَاءَ اللَّهُ﴾ [Al-Insan : 30] |
-
-### Leur Gravité
-
-<div class="quote-box">
-
-**Le Prophète ﷺ a dit :**
-
-**« القدرية مجوس هذه الأمة »**
-
-**« Les Qadariyyah sont les Majous (mages) de cette communauté. »**
-
-[Abu Dawud 4691, Hassan]
-
-**Pourquoi « Majous » ?** Les Mages zoroastriens croient en deux créateurs (le bien et le mal). Les Qadariyyah font pareil : ils font de l'homme un créateur à côté d'Allah !
-
-</div>
+> 🎯 **Leçon :** la question des Compagnons est celle des Jabriyya : « pourquoi agir ? ». La réponse du Prophète ﷺ tient en un mot : **agissez**.
 
 ---
 
-## 🌀 Partie 3 : Les Jabriyyah — L'Exagération dans le Destin
-
-### Définition
-
-Les Jabriyyah sont ceux qui ont **exagéré** dans l'affirmation du destin au point de nier que l'homme ait une volonté ou un choix réel. Pour eux, l'homme est comme **une plume au vent** ou **une feuille morte portée par le courant**.
-
-### Le Chef : Jahm ibn Safwan
+## 🐪 « Nous Fuyons le Destin d'Allah vers le Destin d'Allah »
 
 <div class="scene-box">
 
-**📜 SCÈNE : La Doctrine du Jabr — Transoxiane, ~120 H**
+**🐪 À SARGH, AUX PORTES DE LA SYRIE**
 
-**Disciple** : « Ô Jahm, l'homme a-t-il un choix ? »
+*'Umar part pour la Syrie. À Sargh, les chefs de l'armée lui apprennent que la peste s'y est déclarée. Après avoir consulté les Compagnons, il décide de rentrer. Abū 'Ubayda lui dit : « Fuis-tu le destin d'Allah ? » 'Umar répond :*
 
-**Jahm ibn Safwan** : « L'homme n'a aucun choix ! Il est contraint dans tous ses actes. Ses mouvements sont comme le mouvement des arbres dans le vent ! »
+> **« نَعَمْ، نَفِرُّ مِنْ قَدَرِ اللَّهِ إِلَى قَدَرِ اللَّهِ »**
+> *« Oui, nous fuyons le destin d'Allah vers le destin d'Allah. »*
+> — Al-Bukhari (5729)
 
-**Disciple** : « Mais alors, pourquoi Allah le punit-il ? »
-
-**Jahm** : « C'est le décret d'Allah. L'homme est contraint, même dans le châtiment. »
-
-**Disciple** *(perplexe)* : « Si l'homme n'a aucun choix, comment peut-il être responsable ? »
-
-**Jahm** : « ... »
+*« Si tu avais des chameaux descendus dans une vallée à deux versants, l'un fertile et l'autre aride, ne les ferais-tu pas paître sur le versant fertile par le destin d'Allah, et sur l'aride par le destin d'Allah ? » Puis 'Abd ar-Raḥmān ibn 'Awf arriva et rapporta l'ordre du Prophète ﷺ : ne pas entrer dans une terre où sévit l'épidémie, et ne pas en sortir pour la fuir.*
 
 </div>
 
-### Leurs Croyances Erronées
+Prendre les moyens fait partie du destin. Le Prophète ﷺ a dit :
 
-| Croyance Jabrite | Conséquence Absurde |
-|------------------|---------------------|
-| « L'homme n'a pas de vraie action » | Alors pourquoi Allah dit-il : ﴿جَزَاءً بِمَا كَانُوا يَعْمَلُونَ﴾ ? |
-| « L'homme n'a pas de choix » | Alors pourquoi Allah dit-il : ﴿فَمَن شَاءَ فَلْيُؤْمِن﴾ ? |
-| « L'homme est contraint » | Alors punir un contraint = **injustice** (et Allah en est exempt) |
-| « Pas de différence entre bien et mal » | Annulation de la morale et de la responsabilité |
-
-### L'Absurdité de Leur Position
-
-<div class="scene-box">
-
-**📜 SCÈNE : Le Test Logique**
-
-*Un Sunni pose une question à un Jabrite.*
-
-**Sunni** : « Selon toi, l'homme n'a aucun choix ? »
-
-**Jabrite** : « Exactement ! Tout est contraint. »
-
-**Sunni** : « Quelle différence fais-tu entre lever la main volontairement et trembler de froid ? »
-
-**Jabrite** : « Euh... les deux sont décidés par Allah. »
-
-**Sunni** : « Mais toi-même, tu sens la différence ! Tu sais quand tu agis par choix et quand tu es contraint. Cette conscience que tu as prouve que tu as un choix ! »
-
-**Jabrite** *(silencieux)* : « ... »
-
-**Sunni** : « Et si vraiment l'homme n'avait aucun choix, pourquoi Allah enverrait-Il des prophètes ? Pourquoi donner des ordres à quelqu'un qui ne peut pas obéir ? »
-
-</div>
-
-### Réfutation par le Coran
-
-| Verset | Réfutation |
-|--------|------------|
-| ﴿جَزَاءً بِمَا كَانُوا يَعْمَلُونَ﴾ [As-Sajdah : 17] | Allah leur a **attribué** l'action |
-| ﴿فَمَن شَاءَ اتَّخَذَ إِلَىٰ رَبِّهِ سَبِيلًا﴾ [Al-Muzzammil : 19] | Allah leur a affirmé la **volonté** |
-| ﴿لَهَا مَا كَسَبَتْ وَعَلَيْهَا مَا اكْتَسَبَتْ﴾ [Al-Baqarah : 286] | Allah leur a attribué **acquisition** et **responsabilité** |
+> **« مَا أَنْزَلَ اللَّهُ دَاءً إِلاَّ أَنْزَلَ لَهُ شِفَاءً »**
+> *« Allah n'a fait descendre aucune maladie sans faire descendre pour elle un remède. »*
+> — Al-Bukhari (5678)
 
 ---
 
-## ⚖️ Partie 4 : La Position d'Ahl as-Sunnah
+## ⚖️ Trois Positions
 
-### L'Équilibre Parfait
-
-<div class="quote-box">
-
-**La règle d'or :**
-
-**« Le serviteur agit véritablement, et Allah est le Créateur de son acte. »**
-
-Les deux sont vrais :
-- ✅ Allah a tout prédestiné et crée tout
-- ✅ L'homme agit par son choix et sa volonté
-
-</div>
-
-### Comment Concilier ?
-
-| Question | Réponse d'Ahl as-Sunnah |
-|----------|-------------------------|
-| « Si tout est prédestiné, pourquoi agir ? » | Le destin inclut les causes. Le travail est une cause du succès. |
-| « Si Allah sait que je vais pécher, puis-je l'éviter ? » | Tu ne sais pas ce qu'Allah a écrit. Agis selon Son ordre. |
-| « Suis-je libre ou contraint ? » | Tu es libre dans ton choix, mais ta liberté est elle-même créée par Allah. |
-
-### Le Tableau Comparatif Final
-
-| Aspect | Qadariyyah | Jabriyyah | Ahl as-Sunnah |
-|--------|------------|-----------|---------------|
-| **Science d'Allah** | ❌ Niée | ✅ Affirmée | ✅ Affirmée |
-| **Écriture du destin** | ❌ Niée | ✅ Affirmée | ✅ Affirmée |
-| **Volonté d'Allah** | ⚠️ Limitée | ✅ Absolue | ✅ Absolue |
-| **Création des actes** | ❌ Par l'homme | ✅ Par Allah seul | ✅ Par Allah |
-| **Choix de l'homme** | ✅ Affirmé | ❌ Nié | ✅ Affirmé |
-| **Responsabilité** | ✅ Affirmée | ❌ Absurde | ✅ Affirmée |
+| | Les Qadariyya | Les Jabriyya | Ahl as-Sunna |
+|:--|:--|:--|:--|
+| **La science d'Allah** | Niée par leurs extrémistes | Affirmée | Affirmée, elle précède tout |
+| **Les actes de l'homme** | Créés par l'homme | Contraints, comme ceux d'un objet | Créés par Allah, acquis et voulus par l'homme |
+| **La volonté de l'homme** | Indépendante | Inexistante | Réelle, sous la volonté d'Allah |
+| **Preuve** | — | — | At-Takwir 28-29, As-Saffat 96, Al-Bukhari 4949 |
 
 ---
 
-## 📖 Partie 5 : Dialogue avec 'Umar ibn al-Khattab
+## 🤲 Invocation
 
-<div class="scene-box">
+Abū Hurayra rapporte que le Messager d'Allah ﷺ demandait la protection d'Allah contre :
 
-**📜 SCÈNE : Le Voleur et le Destin — Médine, Époque de 'Umar**
-
-*Un voleur est amené devant 'Umar رضي الله عنه.*
-
-**'Umar** : « Pourquoi as-tu volé ? »
-
-**Le voleur** *(rusé)* : « C'était le destin d'Allah ! C'était écrit que je volerais ! »
-
-**'Umar** *(avec sagesse)* : « Coupez-lui la main ! »
-
-**Le voleur** : « Mais c'est le destin ! »
-
-**'Umar** : « Exactement ! Et le fait que je te coupe la main est **aussi** le destin d'Allah ! Tu ne peux pas te justifier par le destin, car le châtiment fait aussi partie du destin ! »
-
-</div>
-
-**Leçon** : On ne peut pas utiliser le destin comme excuse pour désobéir, car la punition fait partie du même destin.
+> **« جَهْدِ الْبَلاَءِ، وَدَرَكِ الشَّقَاءِ، وَسُوءِ الْقَضَاءِ، وَشَمَاتَةِ الأَعْدَاءِ »**
+> *« l'épreuve accablante, l'atteinte du malheur, le mauvais décret et la joie maligne des ennemis. »*
+> — Al-Bukhari (6347)
 
 ---
 
-## 🎯 Partie 6 : Cas Pratiques Contemporains
+## 🗺️ Carte Mentale : Résumé de la Leçon
 
-### Cas 1 : « C'est le mektoub ! »
+| 🎯 Point | 📋 Ce qu'il faut retenir | 📝 Preuve |
+|:---|:---|:---|
+| **🕋 IBN 'UMAR** | Innocent de ceux qui nient le destin | Muslim 8 |
+| **📖 LES QADARIYYA** | Nier la science préalable ; l'homme créateur de ses actes | Sharḥ Muslim t. 1 p. 156, al-Milal t. 1 p. 45 |
+| **📜 LES QUATRE DEGRÉS** | Science, écriture, volonté, création | Shifā' al-'Alīl t. 1 p. 100, Muslim 2653 |
+| **🌀 LES JABRIYYA** | L'homme contraint comme un objet | al-Milal t. 1 p. 85-87 |
+| **🛡️ LA RÉPONSE** | Deux volontés ; le destin n'excuse pas le péché | At-Takwir 28-29, Al-An'am 148 |
+| **🌿 AGIR** | « Agissez, chacun est facilité » ; prendre les moyens | Al-Bukhari 4949, 5729, 5678 |
 
-<div class="scene-box">
-
-**📜 SCÈNE : L'Étudiant Paresseux — Aujourd'hui**
-
-**Étudiant** *(après avoir échoué)* : « C'est le mektoub ! C'était écrit que j'échoue ! »
-
-**Professeur** : « As-tu étudié ? »
-
-**Étudiant** : « Non, mais si j'étais destiné à réussir, j'aurais réussi ! »
-
-**Professeur** : « Le destin inclut les **causes**. Étudier est une cause de réussite. Tu n'as pas fait la cause, donc tu n'as pas eu le résultat. C'est ça le vrai destin ! »
-
-</div>
-
-**Règle** : ✅ Le destin ne dispense pas de prendre les causes. La confiance en Allah s'accompagne de l'effort.
-
----
-
-### Cas 2 : « Si Allah savait que je pécherais... »
-
-**Situation** : Quelqu'un dit : « Si Allah savait que je pécherais, pourquoi me punir ? Ce n'est pas ma faute ! »
-
-| Réponse |
-|---------|
-| 1. Tu ne sais **pas** ce qu'Allah a écrit pour toi |
-| 2. Tu as **choisi** de pécher — personne ne t'a forcé |
-| 3. La science d'Allah ne **cause** pas ton acte |
-| 4. Le destin ne **supprime** pas la responsabilité |
-
----
-
-### Cas 3 : Le Fatalisme Destructeur
-
-**Situation** : Un malade refuse de se soigner en disant : « Si Allah veut me guérir, Il me guérira ! »
-
-<div class="quote-box">
-
-**Le Prophète ﷺ a dit :**
-
-**« تداووا عباد الله، فإن الله لم يضع داء إلا وضع له شفاء »**
-
-**« Soignez-vous, ô serviteurs d'Allah ! Car Allah n'a pas créé de maladie sans lui créer de remède. »**
-
-[Abu Dawud 3855, Sahih]
-
-</div>
-
-**Règle** : ✅ Se soigner est une **cause** que le destin inclut. Refuser les causes n'est pas de la confiance, c'est de la négligence.
-
----
-
-### Cas 4 : « Je suis né comme ça ! »
-
-**Situation** : Quelqu'un justifie ses péchés en disant : « C'est ma nature, Allah m'a créé ainsi ! »
-
-| Réponse |
-|---------|
-| 1. Allah t'a aussi créé avec la **capacité de choisir** |
-| 2. Il t'a envoyé des **prophètes** et des **guides** |
-| 3. Les penchants ne sont pas des **excuses** |
-| 4. Le combat contre les désirs est **récompensé** |
-
----
-
-## 💡 Pause et Réflexion
-
-### La Sagesse du Milieu
-
-<!-- DIAGRAM:qadar-two-extremes -->
-
-### Questions Personnelles
-
-- Utilises-tu le « mektoub » comme excuse pour ne pas agir ?
-- Fais-tu confiance à Allah **tout en prenant les causes** ?
-- Assumes-tu la responsabilité de tes choix ?
-- Évites-tu le fatalisme destructeur ?
-
----
-
-## 📊 Résumé de la Leçon
-
-| Concept | Définition |
-|---------|------------|
-| **Qadariyyah** | Négateurs du destin — disent que l'homme crée ses actes |
-| **Jabriyyah** | Exagérateurs — disent que l'homme n'a aucun choix |
-| **Les 4 niveaux** | Science, Écriture, Volonté, Création |
-| **Position Sunnie** | Allah crée tout + l'homme a un vrai choix |
-| **Règle pratique** | Prendre les causes + faire confiance à Allah |
-
----
-
-## 🎯 Conclusion
-
-<div class="quote-box">
-
-**Le Prophète ﷺ a dit :**
-
-**« اعملوا فكل ميسر لما خُلق له »**
-
-**« Œuvrez ! Car chacun sera facilité vers ce pour quoi il a été créé. »**
-
-[Al-Bukhari 4949, Muslim 2647]
-
-</div>
-
-### Les Leçons Éternelles
-
-- ✅ **Croire au destin** est un pilier de la foi
-- ✅ **Prendre les causes** ne contredit pas la confiance en Allah
-- ✅ **Nier le choix humain** mène à l'absurdité
-- ✅ **Nier le destin** contredit la seigneurie d'Allah
-- ✅ **L'équilibre** est dans la voie d'Ahl as-Sunnah
-
----
-
-**Prochaine leçon : Les Jahmiyyah et Mu'tazilah — La Raison contre la Révélation.**
-
-Et Allah est le Garant du succès et le Guide vers le droit chemin.
-
----
-
-*Ô Seigneur, augmente ma science*`;
+> 💡 **D'où viennent ces paroles ?** L'explication d'an-Nawawī a été lue dans *Sharḥ Ṣaḥīḥ Muslim* (éd. Dār Iḥyā' at-Turāth al-'Arabī, Beyrouth), t. 1 p. 156 ; les doctrines des Mu'tazila et de Jahm dans *al-Milal wa-n-Niḥal* d'ash-Shahrastānī (texte de la bibliothèque Shamela, n° 11812), t. 1 p. 45 et 85-87 ; le chapitre d'Ibn al-Qayyim dans *Shifā' al-'Alīl* (éd. Dār 'Aṭā'āt al-'Ilm, Riyad), t. 1 p. 100. Pour aller plus loin, étudie ces sources auprès d'un maître : rapproche-toi des savants et des enseignants de confiance de ta ville, et pose-leur tes questions. ﴿ Demandez donc aux gens du rappel si vous ne savez pas ﴾ [An-Nahl : 43]
+`;

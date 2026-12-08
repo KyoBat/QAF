@@ -1,465 +1,165 @@
-export const contentFr = `# ⚖️ Les Murji'ah — L'Autre Extrême dans la Définition de la Foi
+/**
+ * Courants et réfutations - Leçon 003 : Les Murji'a
+ * Contenu en Français — version vérifiée (Coran ; al-Bukhārī, Muslim ; Ibn Ḥajar, Fatḥ al-Bārī)
+ */
 
-> **« La foi comporte soixante-dix et quelques branches, la plus élevée est la parole "La ilaha illa Allah", et la plus basse est d'écarter un obstacle du chemin. »**
-> — **Le Prophète ﷺ** [Al-Bukhari 9, Muslim 35]
+export const contentFr = `# 🌫️ Les Murji'ah — Croyance et Réfutation
 
----
-
-## 📖 Introduction
-
-Si les Khawarij ont excommunié les musulmans pour leurs péchés, les **Murji'ah** sont tombés dans l'extrême opposé : ils ont dit que **les actes ne font pas partie de la foi**, et que le pécheur a une foi parfaite comme celle des anges !
-
-Cette déviation, plus subtile que celle des Khawarij, a eu un **impact dévastateur** sur la pratique religieuse des musulmans à travers les siècles.
-
-<!-- TIMELINE:murjiah-history -->
+> Kūfa, à la fin du premier siècle. Une idée nouvelle se répand : les actes ne font pas partie de la foi, et le péché ne la touche pas. Zubayd ibn al-Ḥārith, inquiet, va trouver un vieux disciple d'Ibn Mas'ūd : Abū Wā'il.
 
 ---
 
-## 📜 Partie 1 : Définition et Origine
-
-### Étymologie du Mot
-
-| Terme | Racine | Signification |
-|-------|--------|---------------|
-| **Murji'ah** | أَرْجَأَ (irja') | Reporter, retarder, différer |
-| **Verset source** | ﴿قَالُوا أَرْجِهْ وَأَخَاهُ﴾ | « Ils dirent : Reporte-le (Musa) ainsi que son frère » [Ash-Shu'ara : 36] |
-| **Sens appliqué** | Ils ont « reporté » les actes | Les actes ne font pas partie de la foi |
-
-### Le Contexte d'Émergence
+## 🕯️ « Insulter le Musulman est une Perversité »
 
 <div class="scene-box">
 
-**📜 SCÈNE : La Réaction aux Khawarij — Kufa, Fin du 1er Siècle H**
+**🕯️ LA QUESTION DE ZUBAYD**
 
-*Des savants discutent du chaos causé par les Khawarij.*
+*Zubayd raconte : « J'ai interrogé Abū Wā'il sur les Murji'a. » Abū Wā'il ne discuta pas ; il rapporta une parole : « 'Abd Allāh ibn Mas'ūd m'a rapporté que le Prophète ﷺ a dit : »*
 
-**Premier savant** : « Les Khawarij ont rendu licite le sang des musulmans à cause de leurs péchés. C'est une catastrophe ! »
-
-**Deuxième savant** : « Peut-être que la solution est de dire que les péchés n'affectent pas la foi ? Ainsi, personne ne pourra excommunier quiconque. »
-
-**Troisième savant** *(avec sagesse)* : « Attention ! En voulant fuir un extrême, ne tombez pas dans l'autre. Les actes font partie de la foi, mais le pécheur n'est pas kafir. »
-
-*Mais certains choisirent la facilité et fondèrent le Murji'isme.*
+> **« سِبَابُ الْمُسْلِمِ فُسُوقٌ، وَقِتَالُهُ كُفْرٌ »**
+> *« Insulter le musulman est une perversité, et le combattre est de la mécréance. »*
+> — Al-Bukhari (48), Muslim (64)
 
 </div>
 
-### Chronologie
+Ibn Ḥajar explique : dans une autre version, Zubayd dit *« Quand les Murji'a apparurent, je suis allé voir Abū Wā'il »* ; or Abū Wā'il est mort en 99, ou en 82 selon un autre avis : **l'innovation de l'irjā' est donc ancienne**. La réponse d'Abū Wā'il revient à dire : comment leur doctrine serait-elle vraie, alors que le Prophète ﷺ qualifie de perversité une simple insulte ? (*Fatḥ al-Bārī*, t. 1 p. 112)
 
-| Période | Événement |
-|---------|-----------|
-| ~35-40 H | Excès des Khawarij (takfir des pécheurs) |
-| ~70-100 H | Réaction opposée → Naissance du Murji'isme |
-| ~128 H | Jahm ibn Safwan (Murji'isme extrême) |
-| Siècles suivants | Influence sur l'Ash'arisme |
+Il ajoute que « le combattre est de la mécréance » ne donne pas raison aux Khawārij : ce n'est pas la mécréance qui fait sortir de la religion, mais un mot fort pour mettre en garde, puisque les textes établissent qu'un tel péché ne fait pas sortir de l'Islam (même page).
+
+> 🎯 **Leçon :** les Murji'a sont l'excès inverse des Khawārij. Les uns font du pécheur un mécréant, les autres font comme si le péché ne touchait pas la foi.
 
 ---
 
-## 📚 Partie 2 : Les Types de Murji'isme
+## 📖 Qu'est-ce que l'Irjā' ?
 
-### Classification par Gravité
+Ibn Ḥajar explique : les Murji'a tirent leur nom de l'*irjā'*, c'est-à-dire le fait de **mettre après** : *« ils ont mis les actes en dehors de la foi et ont dit : la foi, c'est seulement la conviction du cœur »* ; la plupart d'entre eux n'exigeaient même pas la parole ; ils donnaient aux pécheurs le nom de foi complète et disaient : *« aucun péché ne nuit à celui qui a la foi »* (*Fatḥ al-Bārī*, t. 1 p. 110). Il résume ainsi les positions (t. 1 p. 46 et 110) :
 
-| Type | Définition de la Foi | Gravité | Représentants |
-|------|---------------------|---------|---------------|
-| **Jahmiyyah** | La connaissance seule (ma'rifa) | 🔴🔴🔴🔴🔴 | Jahm ibn Safwan |
-| **Karramiyyah** | La parole de la langue seule | 🔴🔴🔴🔴 | Muhammad ibn Karram |
-| **Asha'irah/Maturidiyyah** | La croyance du cœur seule | 🔴🔴🔴 | Al-Ash'ari (phase 2), al-Maturidi |
-| **Murji'at al-Fuqaha'** | Parole + croyance, actes = perfection | 🟡🟡 | Hammad, Abu Hanifa |
+| Groupe | La foi, c'est… |
+|:--|:--|
+| **Les Salaf** | La conviction du cœur, la parole de la langue et les actes des membres |
+| **Les Murji'a** | La conviction du cœur, sans les actes |
+| **Les Karrāmiyya** | La parole seulement |
 
-### Le Murji'isme Extrême : Les Jahmiyyah
+Al-Bukhārī a dit, d'après une chaîne authentique rapportée par al-Lālikā'ī :
+
+> *« J'ai rencontré plus de mille savants dans les différentes contrées, et je n'en ai vu aucun diverger sur le fait que la foi est parole et acte, qu'elle augmente et qu'elle diminue. »*
+> — Ibn Ḥajar, *Fatḥ al-Bārī*, t. 1 p. 47
+
+---
+
+## 🌱 La Foi Augmente et Diminue
+
+> **﴿ هُوَ الَّذِي أَنْزَلَ السَّكِينَةَ فِي قُلُوبِ الْمُؤْمِنِينَ لِيَزْدَادُوا إِيمَانًا مَعَ إِيمَانِهِمْ ﴾**
+> *« C'est Lui qui a fait descendre la quiétude dans les cœurs des croyants afin qu'ils ajoutent une foi à leur foi. »* [Al-Fath : 4]
+
+> **﴿ إِنَّمَا الْمُؤْمِنُونَ الَّذِينَ إِذَا ذُكِرَ اللَّهُ وَجِلَتْ قُلُوبُهُمْ وَإِذَا تُلِيَتْ عَلَيْهِمْ آيَاتُهُ زَادَتْهُمْ إِيمَانًا وَعَلَىٰ رَبِّهِمْ يَتَوَكَّلُونَ ﴾**
+> *« Les vrais croyants sont ceux dont les cœurs frémissent quand on mentionne Allah. Et quand Ses versets leur sont récités, cela fait augmenter leur foi. Et ils placent leur confiance en leur Seigneur. »* [Al-Anfal : 2]
+
+> **﴿ فَأَمَّا الَّذِينَ آمَنُوا فَزَادَتْهُمْ إِيمَانًا وَهُمْ يَسْتَبْشِرُونَ ﴾**
+> *« Quant aux croyants, elle fait certes croître leur foi, et ils s'en réjouissent. »* [At-Tawbah : 124]
+
+Ce qui augmente peut diminuer. Le Prophète ﷺ a décrit une foi qui pèse à peine un grain :
+
+> **« أَخْرِجُوا مَنْ كَانَ فِي قَلْبِهِ مِثْقَالُ حَبَّةٍ مِنْ خَرْدَلٍ مِنْ إِيمَانٍ »**
+> *« Faites sortir [du Feu] quiconque a dans le cœur le poids d'un grain de moutarde de foi. »*
+> — Al-Bukhari (22)
+
+Et une foi qui n'a plus que la force du cœur :
+
+> **« مَنْ رَأَى مِنْكُمْ مُنْكَرًا فَلْيُغَيِّرْهُ بِيَدِهِ فَإِنْ لَمْ يَسْتَطِعْ فَبِلِسَانِهِ فَإِنْ لَمْ يَسْتَطِعْ فَبِقَلْبِهِ وَذَلِكَ أَضْعَفُ الإِيمَانِ »**
+> *« Que celui d'entre vous qui voit un mal le change de sa main ; s'il ne le peut, par sa langue ; s'il ne le peut, par son cœur, et c'est la plus faible des fois. »*
+> — Muslim (49)
+
+---
+
+## 🕌 Les Actes Font Partie de la Foi
 
 <div class="scene-box">
 
-**📜 SCÈNE : La Doctrine de Jahm — Transoxiane, ~128 H**
+**🕌 LE CHANGEMENT DE QIBLA**
 
-**Disciple** : « Ô Jahm, qu'est-ce que la foi ? »
+*Al-Barā' raconte : à son arrivée à Médine, le Prophète ﷺ pria seize ou dix-sept mois en direction de Jérusalem. Puis la qibla fut tournée vers la Ka'ba. Des hommes étaient morts avant ce changement ; les Compagnons ne savaient que dire à leur sujet. Allah révéla alors :*
 
-**Jahm ibn Safwan** : « La foi est la connaissance (ma'rifa) d'Allah dans le cœur. Celui qui connaît Allah est croyant, même s'il ne prononce pas la shahada ni ne prie. »
+> **﴿ وَمَا كَانَ اللَّهُ لِيُضِيعَ إِيمَانَكُمْ ﴾**
+> *« Et ce n'est pas Allah qui vous fera perdre [la récompense de] votre foi »* [Al-Baqarah : 143]
 
-**Disciple** : « Mais Iblis connaît Allah ! Est-il croyant ? »
-
-**Jahm** *(embarrassé)* : « ... »
-
-</div>
-
-**Problème fatal** : Selon cette définition, **Iblis et Pharaon** seraient croyants car ils connaissaient Allah !
-
-### Le Murji'isme des Karramiyyah
-
-| Croyance | Conséquence |
-|----------|-------------|
-| La foi = la shahada sur la langue | Un hypocrite qui ment est « croyant » ! |
-| Pas besoin de croyance du cœur | Contraire au consensus |
-| Inventée par Muhammad ibn Karram (m. 255H) | Secte éteinte |
-
-### Le Murji'isme des Fuqaha' (Le Plus Léger)
-
-<div class="quote-box">
-
-**Leur position :**
-
-« La foi est la parole de la langue **et** la croyance du cœur. Les actes sont une **condition de perfection**, non de validité. »
-
-**Parmi eux** : Hammad ibn Abi Sulayman (maître d'Abu Hanifa), et selon certains, Abu Hanifa lui-même.
+*— Al-Bukhari (40)*
 
 </div>
 
-**Nuance importante** : Ce type est le **moins grave** car ils :
-- Affirment l'obligation des actes
-- Disent que celui qui les abandonne est pécheur
-- Diffèrent d'Ahl as-Sunnah sur : les actes font-ils **partie** de la foi ou sont-ils sa **conséquence** ?
+Leurs **prières** tournées vers Jérusalem, Allah les appelle leur **foi**. Al-Bukhārī a placé ce hadith dans le chapitre « La prière fait partie de la foi ».
 
----
+Le Prophète ﷺ a fait des actes les branches de la foi :
 
-## ⚡ Partie 3 : Les Fondements du Murji'isme
-
-### 1. Exclure les Actes de la Foi
-
-<!-- DIAGRAM:murjiah-iman-definition -->
-
-### 2. La Foi N'Augmente Ni Ne Diminue
-
-| Croyance Murji'ite | Position d'Ahl as-Sunnah |
-|--------------------|--------------------------|
-| Tous égaux dans la foi | La foi diffère d'une personne à l'autre |
-| Foi du pécheur = foi de Jibril | Abu Bakr > autres croyants |
-| Pas de variation | Augmente par l'obéissance, diminue par le péché |
+> **« الإِيمَانُ بِضْعٌ وَسَبْعُونَ أَوْ بِضْعٌ وَسِتُّونَ شُعْبَةً فَأَفْضَلُهَا قَوْلُ لاَ إِلَهَ إِلاَّ اللَّهُ وَأَدْنَاهَا إِمَاطَةُ الأَذَى عَنِ الطَّرِيقِ وَالْحَيَاءُ شُعْبَةٌ مِنَ الإِيمَانِ »**
+> *« La foi a soixante-dix et quelques branches, ou soixante et quelques : la meilleure est de dire « lā ilāha illā Allāh », et la plus modeste d'écarter du chemin ce qui gêne ; et la pudeur est une branche de la foi. »*
+> — Al-Bukhari (9), Muslim (35)
 
 <div class="scene-box">
 
-**📜 SCÈNE : L'Absurdité de Leur Position**
+**🌸 « LAISSE-LE »**
 
-**Murji'i** : « Ma foi est comme celle de Jibril ! »
+*Le Messager d'Allah ﷺ passa près d'un homme des Anṣār qui faisait des reproches à son frère sur sa pudeur. Il lui dit :*
 
-**Sunni** : « Ta foi est comme celle d'Abu Bakr as-Siddiq ? »
-
-**Murji'i** : « Oui ! Nous sommes tous croyants ! »
-
-**Sunni** : « Le Prophète ﷺ a dit : "Si l'on mettait la foi d'Abu Bakr dans un plateau et la foi de la Oumma dans l'autre, la foi d'Abu Bakr l'emporterait." Tu prétends avoir la foi d'Abu Bakr ? »
-
-**Murji'i** *(silencieux)* : « ... »
+> **« دَعْهُ فَإِنَّ الْحَيَاءَ مِنَ الإِيمَانِ »**
+> *« Laisse-le, car la pudeur fait partie de la foi. »*
+> — Al-Bukhari (24)
 
 </div>
 
-### 3. Les Péchés Ne Nuisent Pas à la Foi
+---
 
-| Leur Prétention | Réalité |
-|-----------------|---------|
-| « Le péché n'affecte pas la foi » | Le Prophète ﷺ : « Le fornicateur ne fornique pas tout en étant croyant... » |
-| « L'essentiel c'est le cœur » | Allah : « Dis : Si vous aimez Allah, suivez-moi » |
-| « Pas de différence entre croyants » | Allah : « ...ceux dont la foi augmente quand on leur récite Ses versets » |
+## ⚠️ Le Péché Atteint la Foi
+
+> **« لاَ يَزْنِي الزَّانِي حِينَ يَزْنِي وَهْوَ مُؤْمِنٌ، وَلاَ يَشْرَبُ الْخَمْرَ حِينَ يَشْرَبُ وَهْوَ مُؤْمِنٌ، وَلاَ يَسْرِقُ حِينَ يَسْرِقُ وَهْوَ مُؤْمِنٌ »**
+> *« Le fornicateur ne fornique pas, au moment où il fornique, en étant croyant ; on ne boit pas le vin, au moment où on le boit, en étant croyant ; on ne vole pas, au moment où l'on vole, en étant croyant. »*
+> — Al-Bukhari (2475), Muslim (57)
+
+Ce hadith ne fait pas du pécheur un mécréant (la leçon 2 l'a montré) ; il dit que **la foi s'en va de lui au moment du péché**, dans sa plénitude. C'est exactement ce que niaient les Murji'a.
 
 ---
 
-## 📖 Partie 4 : Réfutation Détaillée
+## 😟 La Crainte des Compagnons
 
-### Preuves du Coran
+Al-Bukhārī a intitulé un chapitre : *« La crainte du croyant de voir ses œuvres anéanties sans qu'il s'en rende compte »*. Selon Ibn Ḥajar, ce chapitre vise spécialement à réfuter les Murji'a (*Fatḥ al-Bārī*, t. 1 p. 110). Al-Bukhārī y cite deux paroles :
 
-| Verset | Réfutation |
-|--------|------------|
-| ﴿إِنَّمَا الْمُؤْمِنُونَ الَّذِينَ آمَنُوا بِاللَّهِ وَرَسُولِهِ ثُمَّ لَمْ يَرْتَابُوا وَجَاهَدُوا﴾ | La foi inclut les actes (jihad) |
-| ﴿الَّذِينَ إِذَا ذُكِرَ اللَّهُ وَجِلَتْ قُلُوبُهُمْ وَإِذَا تُلِيَتْ عَلَيْهِمْ آيَاتُهُ زَادَتْهُمْ إِيمَانًا﴾ | La foi **augmente** |
-| ﴿قُلْ إِن كُنتُمْ تُحِبُّونَ اللَّهَ فَاتَّبِعُونِي﴾ | L'amour exige l'obéissance |
+> *« Je n'ai jamais confronté ma parole à mes actes sans craindre d'être un menteur. »* — Ibrāhīm at-Taymī
+> *« J'ai connu trente Compagnons du Prophète ﷺ : tous craignaient l'hypocrisie pour eux-mêmes ; aucun d'eux ne disait avoir la foi de Gabriel et de Michel. »* — Ibn Abī Mulayka
+> — Al-Bukhārī, *Ṣaḥīḥ*, Livre de la foi (éd. as-Sulṭāniyya, t. 1 p. 18)
 
-### Preuves de la Sunnah
-
-<div class="quote-box">
-
-**Hadith 1 — Les branches de la foi :**
-
-**« الْإِيمَانُ بِضْعٌ وَسَبْعُونَ شُعْبَةً، فَأَفْضَلُهَا قَوْلُ لَا إِلَهَ إِلَّا اللَّهُ، وَأَدْنَاهَا إِمَاطَةُ الْأَذَى عَنِ الطَّرِيقِ »**
-
-**« La foi comporte soixante-dix et quelques branches. La plus élevée est "La ilaha illa Allah", et la plus basse est d'écarter un obstacle du chemin. »** [Al-Bukhari 9, Muslim 35]
-
-**Preuve** : Écarter un obstacle = **acte** = branche de la foi
-
-</div>
-
-<div class="quote-box">
-
-**Hadith 2 — La foi du fornicateur :**
-
-**« لَا يَزْنِي الزَّانِي حِينَ يَزْنِي وَهُوَ مُؤْمِنٌ »**
-
-**« Le fornicateur ne fornique pas tout en étant croyant au moment où il fornique. »** [Al-Bukhari 2475, Muslim 57]
-
-**Preuve** : Le péché **diminue** la foi
-
-</div>
-
-### Preuves Rationnelles
-
-**Argument de la Corrélation :**
-
-| Étape | Contenu |
-|-------|---------|
-| **Prémisse 1** | La foi sincère produit nécessairement des actes |
-| **Prémisse 2** | Celui qui prétend croire mais n'agit pas contredit sa prétention |
-| **Conclusion** | Les actes sont la preuve de la foi, donc en font partie |
-
-**Exemple :**
-- Un homme dit aimer sa femme
-- Mais ne lui parle pas, ne la protège pas, ne l'aide pas
-- Son amour est-il réel ? → **NON**
+> 🎯 **Leçon :** celui qui dit « ma foi est comme celle des anges » n'a pas compris la foi. Ceux qui l'avaient reçue directement du Prophète ﷺ étaient ceux qui la surveillaient le plus.
 
 ---
 
-## ⚖️ Partie 5 : La Croyance d'Ahl as-Sunnah
+## ⚖️ Entre les Deux Excès
 
-### Définition Complète de la Foi
-
-<div class="quote-box">
-
-**L'Imam al-Shafi'i a dit :**
-
-**« Le consensus des Compagnons, des Tabi'in, de ceux qui les ont suivis et de ceux que nous avons rencontrés est que la foi est : parole, acte et intention. L'un ne suffit pas sans l'autre. »**
-
-</div>
-
-### Les Composantes de la Foi
-
-| Composante | Éléments |
-|------------|----------|
-| **📜 Parole de la Langue** | La shahada, le dhikr, la récitation du Coran, ordonner le bien |
-| **❤️ Croyance du Cœur** | Certitude ferme, acceptation et soumission, rejet du doute |
-| **💖 Actes du Cœur** | L'amour, la crainte (khawf), l'espoir (raja'), le tawakkul, le repentir |
-| **🤲 Actes des Membres** | La prière, le jeûne, la zakat, le hajj, aider les gens |
-
-### L'Augmentation et la Diminution
-
-| La Foi Augmente Par | La Foi Diminue Par |
-|---------------------|-------------------|
-| La prière nocturne | L'abandon de la prière |
-| La lecture du Coran | Les péchés majeurs |
-| Le dhikr et l'invocation | La négligence du dhikr |
-| La charité | L'avarice |
-| La patience dans l'épreuve | La plainte et le désespoir |
+| | Les Khawārij | Les Murji'a | Ahl as-Sunna |
+|:--|:--|:--|:--|
+| **Les actes** | Condition de la foi : le pécheur sort de l'Islam | Hors de la foi | Partie de la foi |
+| **Le pécheur** | Mécréant, éternellement en Enfer | Sa foi est complète | Croyant à la foi diminuée |
+| **Son sort** | L'Enfer pour toujours | Rien à craindre | Selon la volonté d'Allah [An-Nisa 48] |
+| **Preuve** | — | — | Al-Bukhari 18, 22, 48, 2475 |
 
 ---
 
-## 📖 Partie 6 : Récits des Salaf
+## 🤲 Invocation
 
-### Al-Hasan al-Basri et la Foi
-
-<div class="scene-box">
-
-**📜 SCÈNE : La Sagesse d'al-Hasan — Basra, ~100 H**
-
-*Un homme entre dans le cercle d'al-Hasan al-Basri رحمه الله.*
-
-**L'homme** : « Ô Abu Sa'id, es-tu croyant ? »
-
-**Al-Hasan** *(réfléchissant)* : « La foi est de deux sortes. Si tu m'interroges sur la foi en Allah, Ses anges, Ses livres, Ses messagers, le Jour Dernier, le Paradis et l'Enfer — alors oui, je suis croyant. »
-
-**L'homme** : « Et l'autre sorte ? »
-
-**Al-Hasan** : « Mais si tu m'interroges sur le verset : ﴿Les vrais croyants sont ceux dont les cœurs frémissent quand on mentionne Allah﴾ — alors par Allah, **je ne sais pas si j'en fais partie**. »
-
-*L'homme resta silencieux, touché par cette humilité.*
-
-</div>
-
-### Sa Parole Célèbre
-
-<div class="quote-box">
-
-**Al-Hasan al-Basri a dit :**
-
-**« لَيْسَ الْإِيمَانُ بِالتَّمَنِّي وَلَا بِالتَّحَلِّي، وَلَكِنَّهُ مَا وَقَرَ فِي الْقَلْبِ وَصَدَّقَتْهُ الْأَعْمَالُ »**
-
-**« La foi n'est pas dans les souhaits ni dans les apparences. Elle est ce qui s'ancre dans le cœur ET QUE LES ACTES CONFIRMENT. »**
-
-</div>
-
-### L'Imam al-Bukhari et le Chapitre de la Foi
-
-L'Imam al-Bukhari رحمه الله a intitulé un chapitre de son Sahih :
-
-> **« باب : قول النبي ﷺ : بُنِيَ الْإِسْلَامُ عَلَى خَمْسٍ. وَهُوَ قَوْلٌ وَفِعْلٌ، وَيَزِيدُ وَيَنْقُصُ »**
-
-> **« Chapitre : La parole du Prophète ﷺ : "L'Islam est bâti sur cinq." Et c'est parole et acte, qui augmente et diminue. »**
-
-Puis il cite les versets et hadiths prouvant l'augmentation et la diminution de la foi.
+> **﴿ رَبَّنَا إِنَّنَا سَمِعْنَا مُنَادِيًا يُنَادِي لِلْإِيمَانِ أَنْ آمِنُوا بِرَبِّكُمْ فَآمَنَّا ۚ رَبَّنَا فَاغْفِرْ لَنَا ذُنُوبَنَا وَكَفِّرْ عَنَّا سَيِّئَاتِنَا وَتَوَفَّنَا مَعَ الْأَبْرَارِ ﴾**
+> *« Seigneur! Nous avons entendu l'appel de celui qui a appelé ainsi à la foi: “Croyez en votre Seigneur” et dès lors nous avons cru. Seigneur, pardonne-nous nos péchés, efface de nous nos méfaits, et place nous, à notre mort, avec les gens de bien. »* [Al 'Imran : 193]
 
 ---
 
-## ⚠️ Partie 7 : Le Danger du Murji'isme
-
-### Conséquences Pratiques
-
-| Effet | Exemples |
-|-------|----------|
-| 😴 **Paresse dans l'adoration** | "Pourquoi prier ? Ma foi est dans le cœur", "L'essentiel c'est l'intention", Abandon progressif des obligations |
-| 📜 **Séparation religion/vie** | "La religion à la mosquée", "Le commerce a ses propres règles", Double personnalité |
-| 📉 **Minimisation des péchés** | "Allah est Pardonneur", "Mes péchés n'affectent pas ma foi", Impunité psychologique |
-| ⏰ **Procrastination du repentir** | "Je me repentirai quand je serai vieux", "Profitons de la jeunesse d'abord", Mort avant le repentir |
-
-### Le Murji'isme Aujourd'hui
-
-| Manifestation Moderne | Origine Murji'ite |
-|----------------------|-------------------|
-| « L'important c'est ce qu'il y a dans le cœur » | Les actes hors de la foi |
-| « Ne me juge pas, Allah seul sait » | Refus de la correction |
-| « Je suis musulman à ma façon » | Individualisme religieux |
-| « La religion est personnelle » | Séparation religion/vie |
-
----
-
-## 🎯 Partie 8 : Cas Pratiques Contemporains
-
-### Cas 1 : « L'Important c'est le Cœur »
-
-<div class="scene-box">
-
-**📜 SCÈNE : Le Musulman « Spirituel » — Café, Aujourd'hui**
-
-**Ahmad** : « Tu viens à la prière du Jumu'a ? »
-
-**Bilal** *(en fumant)* : « Non, mais notre Seigneur sait ce qu'il y a dans mon cœur. Je suis croyant de l'intérieur ! »
-
-**Ahmad** : « Mais la prière est obligatoire... »
-
-**Bilal** : « L'essentiel c'est l'intention. Dieu regarde les cœurs, pas les apparences. »
-
-</div>
-
-**Verdict** : ❌ C'est l'essence du Murji'isme. La vraie foi se manifeste en actes. Le Prophète ﷺ n'a jamais dit que le cœur suffit sans les actes.
-
----
-
-### Cas 2 : L'Égalité dans la Foi
-
-**Situation** : « Ma foi est comme celle d'Abu Bakr ! Nous sommes tous musulmans ! »
-
-<div class="quote-box">
-
-**Le Prophète ﷺ a dit :**
-
-**« لَوْ وُزِنَ إِيمَانُ أَبِي بَكْرٍ بِإِيمَانِ أَهْلِ الْأَرْضِ لَرَجَحَ »**
-
-**« Si l'on pesait la foi d'Abu Bakr contre la foi des gens de la terre, la foi d'Abu Bakr l'emporterait. »** [Rapporté par al-Bayhaqi, hasan]
-
-</div>
-
-**Verdict** : ❌ Les gens diffèrent dans leur foi. Prétendre l'égalité est arrogance et ignorance.
-
----
-
-### Cas 3 : La Séparation Religion/Commerce
-
-<div class="scene-box">
-
-**📜 SCÈNE : Le Commerçant « Pratiquant » — Marché**
-
-*Un homme triche dans la pesée. Un client le reprend.*
-
-**Client** : « Tu es injuste dans la balance ! »
-
-**Commerçant** : « La religion c'est à la mosquée. Le commerce a ses propres règles. Ne mélange pas les choses ! »
-
-**Client** : « Mais Allah dit : ﴿Malheur aux fraudeurs﴾ ! »
-
-**Commerçant** : « C'est de l'extrémisme ! »
-
-</div>
-
-**Verdict** : ❌ L'Islam régit tous les aspects de la vie. Séparer religion et comportement est Murji'isme contemporain.
-
----
-
-### Cas 4 : Minimiser les Péchés
-
-**Situation** : « Allah est Ghafur Rahim ! Mes péchés n'affectent pas ma foi ! »
-
-| Vérité | Explication |
-|--------|-------------|
-| Allah pardonne | Mais après le repentir sincère |
-| Sa miséricorde est immense | Mais Il punit aussi les pécheurs |
-| Le péché affecte la foi | Même s'il n'en fait pas sortir |
-
-**Verdict** : ⚠️ Équilibre requis entre espoir et crainte. Les péchés affaiblissent la foi.
-
----
-
-### Cas 5 : Reporter le Repentir
-
-<div class="scene-box">
-
-**📜 SCÈNE : Le Plan du Jeune — Université**
-
-**Jeune homme** : « Je profite de ma jeunesse maintenant. Je me repentirai quand je serai marié et établi. »
-
-**Ami sage** : « Et si tu meurs avant ? »
-
-**Jeune homme** : « Je suis jeune, j'ai le temps ! »
-
-**Ami sage** : « Le cimetière est plein de jeunes qui avaient "le temps"... »
-
-</div>
-
-**Verdict** : ❌ Le repentir est obligatoire **immédiatement**. Nul ne connaît son terme.
-
----
-
-## 💡 Pause Réflexion
-
-### Auto-Examen
-
-| Question | Oui | Non |
-|----------|-----|-----|
-| Te reposes-tu sur « ce qui est dans le cœur » ? | | |
-| Sépares-tu ta religion de ta vie quotidienne ? | | |
-| Minimises-tu tes péchés en comptant sur la miséricorde ? | | |
-| Reportes-tu le repentir et l'amélioration ? | | |
-| Penses-tu que ta foi égale celle des grands Compagnons ? | | |
-
-**Si tu as répondu « Oui » à une question, tu as peut-être été influencé par le Murji'isme sans le savoir.**
-
-### L'Équilibre d'Ahl as-Sunnah
-
-| Position | Doctrine |
-|----------|----------|
-| ❌ **Khawarij** | Le péché = kufr |
-| ✅ **Ahl as-Sunnah** | Le péché affaiblit la foi sans en faire sortir |
-| ❌ **Murji'ah** | Le péché n'affecte pas la foi |
-
----
-
-## 📊 Résumé Comparatif
-
-| Aspect | Khawarij | Ahl as-Sunnah | Murji'ah |
-|--------|----------|---------------|----------|
-| **Définition foi** | Croyance + Actes (rigide) | Croyance + Parole + Actes | Croyance seule |
-| **Péché grave** | = Kufr | Affaiblit la foi | N'affecte pas |
-| **Augmentation** | — | Oui, par les actes | Non |
-| **Pécheur** | Kafir | Musulman pécheur | Croyant parfait |
-| **Danger** | Excommunication | — | Laxisme |
-
----
-
-## 🎯 Conclusion
-
-<div class="quote-box">
-
-**L'Imam Ahmad a dit :**
-
-**« Nous ne sortons personne des gens de la Qiblah de l'Islam pour un péché, et nous ne disons pas que les péchés ne nuisent pas à leur auteur. »**
-
-</div>
-
-### Les Leçons à Retenir
-
-- ✅ **La foi est parole, croyance ET actes**
-- ✅ **Elle augmente et diminue** — Travaille à l'augmenter
-- ✅ **Les péchés affaiblissent la foi** — Ne les minimise pas
-- ✅ **L'équilibre entre crainte et espoir** — Ni désespoir ni sécurité
-- ✅ **Les actes confirment la foi** — Le cœur seul ne suffit pas
-
----
-
-**La prochaine leçon : Qadariyyah et Jabriyyah — Le destin entre libre arbitre et déterminisme absolu.**
-
-والله الموفق والهادي إلى سواء السبيل
-
----
-
-*Ô Seigneur, augmente ma science*`;
+## 🗺️ Carte Mentale : Résumé de la Leçon
+
+| 🎯 Point | 📋 Ce qu'il faut retenir | 📝 Preuve |
+|:---|:---|:---|
+| **🕯️ L'APPARITION** | Une innovation ancienne, réfutée par un hadith | Al-Bukhari 48, Fatḥ al-Bārī t. 1 p. 112 |
+| **📖 LA DOCTRINE** | La foi sans les actes | Fatḥ al-Bārī t. 1 p. 46 et 110 |
+| **🌱 L'AUGMENTATION** | La foi augmente et diminue | Al-Fath 4, Al-Anfal 2, Al-Bukhari 22, Muslim 49 |
+| **🕌 LES ACTES** | La prière est appelée « foi » | Al-Baqarah 143, Al-Bukhari 40, 9, 24 |
+| **⚠️ LE PÉCHÉ** | Il retire la plénitude de la foi | Al-Bukhari 2475, Muslim 57 |
+| **😟 LA CRAINTE** | Les Compagnons craignaient l'hypocrisie | Al-Bukhārī, Livre de la foi |
+
+> 💡 **D'où viennent ces paroles ?** Les explications d'Ibn Ḥajar et la parole d'al-Bukhārī ont été lues dans *Fatḥ al-Bārī* (éd. as-Salafiyya, Le Caire), t. 1 p. 46-47 et 110-112 ; les paroles d'Ibrāhīm at-Taymī et d'Ibn Abī Mulayka dans le *Ṣaḥīḥ* d'al-Bukhārī (éd. as-Sulṭāniyya), t. 1 p. 18. Pour aller plus loin, étudie ces sources auprès d'un maître : rapproche-toi des savants et des enseignants de confiance de ta ville, et pose-leur tes questions. ﴿ Demandez donc aux gens du rappel si vous ne savez pas ﴾ [An-Nahl : 43]
+`;
