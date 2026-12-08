@@ -1,60 +1,61 @@
 /**
- * Sciences du Hadith - Lesson 009: The Muslim is the one from whose tongue and hand others are safe
- * The True Muslim — Tongue and Hand
- * English content - Academic methodology with verified references
+ * Hadith Sciences - Lesson 009: المسلم من سلم المسلمون من لسانه ويده
+ * The True Muslim: Tongue and Hand
+ * English Content - Academic methodology with verified references
  */
 
-export const content = `# 📜 The True Muslim — Tongue and Hand Preserved
+export const content = `# 📜 The True Muslim — Tongue and Hand Kept Safe
 
-> This hadith **redefines Muslim identity**. Being Muslim is not just about ritual acts, but about **how you are with others**.
+> *"Do you know who the bankrupt is?"* the Prophet ﷺ asks one day. The Companions answer: *"Among us, the bankrupt is the one who has neither money nor goods."* He says: *"The bankrupt of my community is the one who will come on the Day of Resurrection with prayers, fasts and zakat… but he will have insulted this one, slandered that one, consumed the wealth of one, shed the blood of another, struck another. Each will be given part of his good deeds. And if his good deeds run out before everything is settled, some of their sins will be taken and thrown upon him, then he will be thrown into the Fire."* (Muslim 2581). Acts of worship, yes; but a tongue and a hand that wounded. Here is the hadith that says how not to end up bankrupt.
 
 ---
 
 ## 📖 Text of the Hadith
 
-### 🔷 Arabic Text with Tashkīl
+### 🔷 Vocalised Arabic Text
 
-On the authority of **'Abd Allāh ibn 'Amr** (may Allah be pleased with them both), the Prophet ﷺ said:
+On the authority of **'Abd Allāh ibn 'Amr** رضي الله عنهما, the Prophet ﷺ said:
 
-**« الْمُسْلِمُ مَنْ سَلِمَ الْمُسْلِمُونَ مِنْ لِسَانِهِ وَيَدِهِ، وَالْمُهَاجِرُ مَنْ هَجَرَ مَا نَهَى اللهُ عَنْهُ »**
+**« الْمُسْلِمُ مَنْ سَلِمَ الْمُسْلِمُونَ مِنْ لِسَانِهِ وَيَدِهِ، وَالْمُهَاجِرُ مَنْ هَجَرَ مَا نَهَى اللَّهُ عَنْهُ »**
 
-**"The Muslim is the one from whose tongue and hand the Muslims are safe. And the emigrant (muhājir) is the one who abandons what Allah has forbidden."**
+*"The Muslim is the one from whose tongue and hand the Muslims are safe. And the emigrant (muhājir) is the one who abandons what Allah has forbidden."*
 
 ---
 
-### 📚 Ḥadīth Classification (Takhrīj)
+### 📚 Classification of the Hadith (Takhrīj)
 
-| Source | Number | Ruling |
+| Source | Number | Status |
 |--------|--------|--------|
 | **Ṣaḥīḥ al-Bukhārī** | 10 | ✅ Authentic |
 | **Ṣaḥīḥ Muslim** | 40 | ✅ Authentic |
 | **Sunan an-Nasā'ī** | 4996 | ✅ Authentic |
 | **Sunan Abū Dāwūd** | 2481 | ✅ Authentic |
 
-> 💡 This hadith is placed by **al-Bukhārī at the very beginning** of his Ṣaḥīḥ (10th hadith), emphasizing that Islam is inseparable from good conduct toward others.
+> 💡 Al-Bukhārī placed it **at the very beginning** of his Ṣaḥīḥ, in the Book of Faith (no. 10). Right after (no. 11), Abū Mūsā reports that it was asked: *"Messenger of Allah, which Islam is best?"* He replied: *"The one from whose tongue and hand the Muslims are safe."*
 
 ---
 
-## 🎓 Status of this Ḥadīth
+## 🎓 Status of this Hadith
 
-### 📌 Scholars' Statements
+### 📌 What Ibn Ḥajar says (*Fatḥ al-Bārī*)
 
-| Scholar | Quote |
-|---------|-------|
-| **Ibn Rajab al-Ḥanbalī** (may Allah have mercy on him) | *"This hadith is a foundation of Islam. It defines the Muslim by their impact on others, not merely by their rituals."* — *Jāmi' al-'Ulūm wal-Ḥikam* |
-| **Imam an-Nawawī** (may Allah have mercy on him) | *"The Prophet ﷺ linked Islam to preserving others from all verbal or physical harm."* — *Sharḥ Ṣaḥīḥ Muslim* |
-| **Ibn Ḥajar al-'Asqalānī** (may Allah have mercy on him) | *"The mention of the tongue before the hand indicates that damage by speech is more frequent and sometimes more severe."* — *Fatḥ al-Bārī* |
-| **Al-Qurṭubī** (may Allah have mercy on him) | *"This hadith establishes that the perfection of Islam requires ceasing all harm toward Muslims."* — *Al-Mufhim* |
+| Point | Ibn Ḥajar's explanation |
+|-------|-------------------------|
+| **Why the tongue** | Because it expresses what is in the soul |
+| **Why the hand** | Because most acts are done with it |
+| **The tongue reaches further** | It can reach the people of the past, those of today and those to come, which the hand cannot… except **through writing, whose effect is immense** |
+| **"Tongue" and not "speech"** | The word includes the one who sticks out his tongue to mock |
+| **"Hand" in a broad sense** | It includes the figurative hand: seizing another's right without right |
 
-### 📌 Why is this Ḥadīth Fundamental?
+### 📌 Why is this Hadith Fundamental?
 
 | # | Reason | Explanation |
 |---|--------|-------------|
-| 1️⃣ | **Redefinition of Muslim identity** | Islam = peace for others |
-| 2️⃣ | **Link between faith and behavior** | Faith manifests in relationships |
-| 3️⃣ | **Contemporary relevance** | Era of cyberbullying and verbal violence |
-| 4️⃣ | **Measurable criterion** | You can self-evaluate concretely |
-| 5️⃣ | **Dual dimension** | Speech (tongue) + Action (hand) |
+| 1️⃣ | **Redefining Muslim identity** | Being a Muslim also means being harmless to others |
+| 2️⃣ | **Link between faith and behaviour** | Faith is expressed in relationships |
+| 3️⃣ | **Contemporary relevance** | The era of cyberbullying and verbal violence |
+| 4️⃣ | **Measurable criterion** | One can assess oneself concretely |
+| 5️⃣ | **Double dimension** | Speech (tongue) + Action (hand) |
 
 ---
 
@@ -65,10 +66,10 @@ On the authority of **'Abd Allāh ibn 'Amr** (may Allah be pleased with them bot
 | Term | Transliteration | Meaning |
 |------|-----------------|---------|
 | **الْمُسْلِمُ** | al-muslim | The Muslim [in his complete reality] |
-| **سَلِمَ** | salima | To be safe, protected |
-| **لِسَانِهِ** | lisānihi | His tongue (speech) |
-| **يَدِهِ** | yadihi | His hand (physical actions) |
-| **الْمُهَاجِرُ** | al-muhājir | The emigrant [spiritual] |
+| **سَلِمَ** | salima | To be safe, unharmed, preserved |
+| **لِسَانِهِ** | lisānihi | His tongue (words) |
+| **يَدِهِ** | yadihi | His hand (physical acts) |
+| **الْمُهَاجِرُ** | al-muhājir | The emigrant |
 | **هَجَرَ** | hajara | Abandoned, left |
 | **نَهَى** | nahā | Forbade |
 
@@ -76,210 +77,173 @@ On the authority of **'Abd Allāh ibn 'Amr** (may Allah be pleased with them bot
 
 | Element | Analysis |
 |---------|----------|
-| **الْمُسْلِمُ** | Subject, nominative case (mubtada') |
-| **مَنْ سَلِمَ** | Relative pronoun + past tense verb (khabar) |
+| **الْمُسْلِمُ** | Subject, nominative (مبتدأ) |
+| **مَنْ سَلِمَ** | Relative pronoun + past verb (خبر) |
 | **مِنْ لِسَانِهِ** | Preposition + complement |
 
-### 🔎 Linguistic Subtlety
+### 🔎 A play on the root س-ل-م
 
-The root **س-ل-م** (S-L-M) gives:
-- **مُسْلِم** (muslim): one who submits to Allah
-- **سَلَام** (salām): peace
-- **سَلِمَ** (salima): to be safe
-
-> The Muslim is therefore **one who brings peace** to others, through their submission to Allah.
-
-**Why is "tongue" mentioned before "hand"?**
-
-Ibn Ḥajar explains:
-> *"Because sins of the tongue are more frequent and more subtle. You can hurt someone without realizing it."*
+Ibn Ḥajar notes a figure of speech in this hadith: the **play on derivation** (تجنيس الاشتقاق). The **muslim** (مُسْلِم) is the one from whom others are **sālimūn** (سالمون), safe. The very word that names him recalls what is expected of him.
 
 ---
 
 ## 📚 Detailed Explanation
 
-### 🔷 The Prophetic Definition of a Muslim
+### 🔷 The Prophetic Definition of the Muslim
 
-The Prophet ﷺ redefined the Muslim:
-
-| Classical definition | Hadith's definition |
-|----------------------|---------------------|
+| What is often remembered | What the hadith adds |
+|--------------------------|----------------------|
 | "I pray, I fast" | "People are safe with me" |
-| Self-focused | Impact-focused |
+| Focused on oneself | Focused on the impact on others |
 | Vertical (with Allah) | Horizontal (with people) |
 
-> **Complete Islam** = Worship of Allah + Preservation of others
+> The "bankrupt" of Muslim's hadith had the first without the second.
 
 ### 🔷 The Dangers of the Tongue
 
-The Prophet ﷺ said to Mu'ādh ibn Jabal:
-
-> **« وَهَلْ يَكُبُّ النَّاسَ فِي النَّارِ عَلَى وُجُوهِهِمْ إِلاَّ حَصَائِدُ أَلْسِنَتِهِمْ »**
->
-> *"Is it anything other than the harvest of their tongues that throws people into the Hellfire on their faces?"*
-> — **[Tirmidhī (2616)]**
-
 #### Sins of the Tongue
 
-| Sin | Arabic | Description | Severity |
-|-----|--------|-------------|----------|
-| **Backbiting** | غِيبَة | Speaking of an absent person what they would dislike | Major sin |
-| **Slander** | نَمِيمَة | Reporting speech to create discord | Very serious |
-| **Defamation** | بُهْتَان | Lying about someone | Worse than backbiting |
-| **Lying** | كَذِب | Saying the opposite of truth | Forbidden |
-| **Insulting** | سَبّ | Verbal abuse | Forbidden |
-| **Mockery** | سُخْرِيَّة | Making fun of others | Forbidden |
-| **Vain talk** | لَغْو | Useless speech | Disliked |
+| Sin | Arabic | What the texts say |
+|-----|--------|--------------------|
+| **Backbiting** | غِيبَة | *"Mentioning your brother with what he dislikes"* (Muslim 2589); compared to eating one's dead brother's flesh (Al-Hujurat : 12) |
+| **Slander** | بُهْتَان | *"And if what you say is not in him, you have slandered him"* (Muslim 2589) |
+| **Talebearing** | نَمِيمَة | *"The talebearer will not enter Paradise"* (al-Bukhārī 6056) |
+| **Mockery** | سُخْرِيَّة | *"let not a people ridicule [another] people"* (Al-Hujurat : 11) |
 
 ### 🔷 The Dangers of the Hand
 
 | Action | Example |
 |--------|---------|
 | **Hitting** | Physical violence |
-| **Stealing** | Taking what doesn't belong to you |
-| **Writing** | Written defamation, false testimony |
-| **Destroying** | Vandalism, damage |
-| **Obscene gestures** | Insults by gestures |
+| **Stealing** | Taking what does not belong to you |
+| **Writing** | Written defamation: the writing hand joins the tongue (Ibn Ḥajar) |
+| **Seizing a right** | The "figurative hand" Ibn Ḥajar speaks of |
 
-### 🔷 Spiritual Emigration (Hijra)
+### 🔷 Inner Emigration (Hijra)
 
-The hadith adds: *"The emigrant is the one who abandons what Allah has forbidden."*
+The hadith adds: *"The emigrant is the one who abandons what Allah has forbidden."* Ibn Ḥajar specifies that hijra is of two kinds: **outward** (leaving a place) and **inward** (leaving what Allah has forbidden).
 
-| Physical Hijra | Spiritual Hijra |
-|----------------|-----------------|
+| Outward hijra | Inward hijra |
+|---------------|--------------|
 | Leaving a place | Leaving sins |
-| Geographic journey | Journey of the heart |
-| Once in a lifetime | Every day |
-
-**The stages of spiritual Hijra:**
-
-| Stage | Action |
-|-------|--------|
-| 1️⃣ **Identify** | What are my recurring sins? |
-| 2️⃣ **Regret** | Feel sincere remorse |
-| 3️⃣ **Stop** | Cease immediately |
-| 4️⃣ **Resolve** | Never return |
-| 5️⃣ **Repair** | If possible, repair the harm |
-
----
-
-## 🕌 Positions of the Madhāhib
-
-| Madhhab | Position | Reference |
-|---------|----------|-----------|
-| 🟢 **Ḥanafī** | Harming others nullifies the reward of good deeds | *Rad al-Muḥtār* |
-| 🟡 **Mālikī** | Backbiting is a major sin requiring repentance | *Al-Mudawwanah* |
-| 🔵 **Shāfi'ī** | The tongue can destroy what deeds build | *Al-Majmū'* |
-| 🟣 **Ḥanbalī** | Preserving others is an obligation | *Al-Mughnī* |
-
-### Consensus on Sins of the Tongue
-
-| Sin | Ruling |
-|-----|--------|
-| **Backbiting (ghība)** | ⛔ Ḥarām by consensus |
-| **Slander (namīma)** | ⛔ Ḥarām by consensus |
-| **Lying** | ⛔ Ḥarām by consensus |
-| **Insulting** | ⛔ Ḥarām by consensus |
+| A geographical journey | A journey of the heart |
+| Tied to circumstances | Open every day |
 
 ---
 
 ## 📖 Supporting Evidence
 
-### From the Qurʾān
+### From the Quran
 
 #### 1. Prohibition of Backbiting
 
-> **﴾ And do not backbite one another. Would one of you like to eat the flesh of his dead brother? You would hate it! ﴿**
+> **﴿ وَلَا يَغْتَب بَّعْضُكُم بَعْضًا ۚ أَيُحِبُّ أَحَدُكُمْ أَن يَأْكُلَ لَحْمَ أَخِيهِ مَيْتًا فَكَرِهْتُمُوهُ ﴾**
 >
-> — **[Al-Ḥujurāt: 12]**
+> *"or backbite each other. Would one of you like to eat the flesh of his brother when dead? You would detest it."*
+>
+> — **[Al-Hujurat : 12]**
 
 #### 2. Good Words
 
-> **﴾ And speak to people good words ﴿**
+> **﴿ وَقُولُوا لِلنَّاسِ حُسْنًا ﴾**
 >
-> — **[Al-Baqarah: 83]**
+> *"And speak to people good [words]"*
+>
+> — **[Al-Baqarah : 83]**
 
 #### 3. Prohibition of Mockery
 
-> **﴾ O you who have believed, let not a people ridicule another people ﴿**
+> **﴿ يَا أَيُّهَا الَّذِينَ آمَنُوا لَا يَسْخَرْ قَوْمٌ مِّن قَوْمٍ ﴾**
 >
-> — **[Al-Ḥujurāt: 11]**
+> *"O you who have believed, let not a people ridicule [another] people"*
+>
+> — **[Al-Hujurat : 11]**
 
 ### From the Sunnah
 
 #### The Golden Rule
 
-> **"Whoever believes in Allah and the Last Day, let him speak good or remain silent."**
+> **« مَنْ كَانَ يُؤْمِنُ بِاللَّهِ وَالْيَوْمِ الآخِرِ فَلْيَقُلْ خَيْرًا أَوْ لِيَصْمُتْ »**
+>
+> *"Whoever believes in Allah and the Last Day, let him speak good or keep silent."*
 >
 > — **[Al-Bukhārī (6018), Muslim (47)]**
 
 #### The Weight of Words
 
-> **"A man may speak a word without thinking about it, and he falls by it into the Hellfire farther than the distance between the East and West."**
+> *"The servant utters a word without weighing its consequences, and it makes him slip into the Fire farther than the distance between the East and the West."*
 >
 > — **[Al-Bukhārī (6477), Muslim (2988)]**
 
 #### The Guarantee of Paradise
 
-> **"Whoever guarantees me what is between his jaws [the tongue] and what is between his legs [private parts], I guarantee him Paradise."**
+> **« مَنْ يَضْمَنْ لِي مَا بَيْنَ لَحْيَيْهِ وَمَا بَيْنَ رِجْلَيْهِ أَضْمَنْ لَهُ الْجَنَّةَ »**
+>
+> *"Whoever guarantees me what is between his two jaws [the tongue] and what is between his two legs [the private parts], I guarantee him Paradise."*
 >
 > — **[Al-Bukhārī (6474)]**
 
 ---
 
-## 📌 Contemporary Applications
+## 🌍 Contemporary Applications
 
 ### 📱 The Tongue on Social Media
 
-| Harmful behavior ❌ | Islamic behavior ✅ |
+> Ibn Ḥajar said it in the 15th century: through writing, the hand joins the tongue, and **its effect is immense**. A written message stays and circulates.
+
+| Harmful behaviour ❌ | Islamic behaviour ✅ |
 |---------------------|---------------------|
-| Negative comments | Silence or be constructive |
+| Negative comments | Keep silent or be constructive |
 | Backbiting in WhatsApp groups | Change the subject or leave |
-| Sharing rumors | Verify before sharing |
-| Public mockery | Abstain |
-| Participating in "drama" | Ignore |
+| Sharing rumours | Check before sharing |
+| Mocking someone publicly | Refrain |
+| Clashes and "drama" | Ignore, do not take part |
 | Cyberbullying | Block, report, ignore |
 
 ### 💼 In the Workplace
 
 | Situation | ❌ Harm | ✅ Islam |
-|-----------|--------|----------|
-| Conflict with a colleague | Backbiting about them | Address face to face |
-| Colleague's mistake | Exposing them | Covering and helping them |
-| Getting a promotion | Boasting | Thanking Allah privately |
-| Boss criticism | Participating | Abstaining or defending |
+|-----------|--------|---------|
+| Conflict with a colleague | Backbiting about him | Dealing with it face to face |
+| A co-worker's mistake | Exposing it | Helping him correct it |
+| Promotion obtained | Boasting | Thanking Allah |
+| Criticism of the boss | Joining in | Refraining |
 
 ### 🏠 In the Family
 
 | Situation | ❌ Harm | ✅ Islam |
-|-----------|--------|----------|
+|-----------|--------|---------|
 | Marital dispute | Hurtful words, violence | Patience, calm discussion |
-| Criticizing in-laws | Backbiting | Silence or private advice |
+| Criticism of in-laws | Backbiting | Silence or private advice |
 | Raising children | Insults, humiliation | Constructive words |
-| Conflict with neighbors | Yelling, insulting | Calm dialogue |
+| Conflict with neighbours | Shouting, insulting | Calm dialogue |
 
 ---
 
 ## ⚠️ Pitfalls to Avoid
 
-### 🚨 Common Errors
+### 🚨 Common Mistakes
 
-| Error | Correction |
-|-------|------------|
-| "I'm telling the truth, it's not backbiting" | If they wouldn't like it → it's backbiting |
-| "It's for the good of the community" | Only legitimate cases are allowed (advice, testimony) |
-| "I'm criticizing the act, not the person" | If they can be identified → it's backbiting |
-| "They deserve it" | No one deserves to be spoken about in their absence |
+| Mistake | Correction |
+|---------|------------|
+| "I'm telling the truth, it's not backbiting" | That is precisely the definition of backbiting (Muslim 2589) |
+| "I'm criticising his act, not him" | If he is recognisable and would dislike it, it is backbiting |
+| "He deserves it" | Only the six cases below are exceptions |
 
-### 🔴 Cases Where Speaking is Permitted
+### 🔴 The Six Cases Where Speaking of an Absent Person is Permitted
 
-| Situation | Condition |
-|-----------|-----------|
-| **Advice (naṣīḥa)** | Requested, private, well-intentioned |
-| **Testimony** | Before a judge or authority |
-| **Warning** | To protect someone from real danger |
-| **Legitimate complaint** | To someone who can solve the problem |
-| **Self-identification** | Saying "I am deaf" to inform |
+An-Nawawī lists them in *al-Adhkār*. He specifies that there must be a **legitimate aim that cannot be reached otherwise**:
+
+| # | Case | Example |
+|---|------|---------|
+| 1️⃣ | **Complaining of an injustice** | To a judge or an authority who can give justice |
+| 2️⃣ | **Seeking help to stop an evil** | From someone who can stop it, with that sole intention |
+| 3️⃣ | **Asking for a religious ruling** | "So-and-so did this to me, does he have the right?" (without naming is more prudent) |
+| 4️⃣ | **Warning** | Someone consults you about a marriage or a partnership: say what he needs to know, no more |
+| 5️⃣ | **The one who openly displays his sin** | Only regarding what he displays |
+| 6️⃣ | **Identifying someone** | By a known nickname, if he cannot be designated otherwise |
+
+> ⚠️ An-Nawawī warns about warning others: *"This is where people often go wrong"*; envy can disguise itself as advice.
 
 ---
 
@@ -287,56 +251,56 @@ The hadith adds: *"The emigrant is the one who abandons what Allah has forbidden
 
 ### "If I tell the truth, is it backbiting?"
 
-| Criterion | Answer |
-|-----------|--------|
-| **What you say is true** AND **they wouldn't like it** | ✅ It is backbiting (ghība) |
-| **What you say is false** | ⛔ It is defamation (buhtān) — worse |
-| **For a legitimate need** | ✅ Permitted (advice, testimony, protection) |
+This very question was put to the Prophet ﷺ:
+
+| Criterion | Answer (Muslim 2589) |
+|-----------|---------------------|
+| **What you say is true** and he would dislike it | ✅ It is backbiting (ghība) |
+| **What you say is false** | ⛔ It is slander (buhtān) |
+| **It is for one of the six cases** | ✅ Permitted (an-Nawawī, *al-Adhkār*) |
 
 ### "How do I protect my tongue?"
 
 | Method | Application |
 |--------|-------------|
-| **Test before speaking** | True? Useful? Right time? Kind? |
-| **Occupy the tongue with dhikr** | Tasbīḥ, istighfār, Qurʾān |
-| **Avoid backbiting environments** | Leave or change the subject |
-| **Remember the severity** | Reread hadiths about the tongue |
+| **Test before speaking** | Is it good? If not, keep silent (al-Bukhārī 6018) |
+| **Occupying the tongue with dhikr** | Tasbīḥ, istighfār, Quran |
+| **Avoiding gatherings of backbiting** | Leave or change the subject |
+| **Remembering the "bankrupt"** | Muslim 2581 |
 
-### "What about social media?"
+### "And on social media?"
 
 | Principle | Application |
 |-----------|-------------|
-| **Same rule** | The keyboard is an extension of the tongue |
-| **More severe** | Because it's written, shared, permanent |
+| **Same rule** | The keyboard is the writing hand |
+| **More serious** | Because it is written, shared, permanent |
 | **Anonymity ≠ permission** | Allah sees everything |
 
 ---
 
-## 🎯 Practical Action Plan
+## 🎯 Concrete Action Plan
 
-### 📌 Weekly Challenge
+### 📌 Challenge of the Week
 
-**24 hours without negative speech:**
-
-| Day | Objective |
-|-----|-----------|
+| Day | Goal |
+|-----|------|
 | **Day 1** | No backbiting |
 | **Day 2** | No criticism |
 | **Day 3** | No complaining |
 | **Day 4** | No insults or mockery |
 | **Day 5** | Silence on social media |
-| **Day 6** | Only positivity |
-| **Day 7** | Evaluation: Are people safe with me? |
+| **Day 6** | Only positive words |
+| **Day 7** | Assessment: are people safe with me? |
 
-### 📝 Daily Self-Evaluation
+### 📝 Daily Self-Assessment
 
-Each evening, ask yourself:
+Every evening, ask yourself:
 
 | Question | ✅ / ❌ |
 |----------|--------|
 | Did I speak ill of someone today? | |
 | Did I hurt someone with my words? | |
-| Did I participate in a harmful conversation? | |
+| Did I take part in a harmful conversation? | |
 | Did I make an aggressive or disrespectful gesture? | |
 | Were people safe with me? | |
 
@@ -344,7 +308,7 @@ Each evening, ask yourself:
 
 > **« اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ شَرِّ سَمْعِي، وَمِنْ شَرِّ بَصَرِي، وَمِنْ شَرِّ لِسَانِي، وَمِنْ شَرِّ قَلْبِي »**
 >
-> *"O Allah, I seek refuge with You from the evil of my hearing, from the evil of my sight, from the evil of my tongue, and from the evil of my heart."*
+> *"O Allah, I seek refuge in You from the evil of my hearing, of my sight, of my tongue and of my heart."*
 >
 > — **[Abū Dāwūd (1551)]**
 
@@ -354,31 +318,29 @@ Each evening, ask yourself:
 
 | # | Point |
 |---|-------|
-| 1️⃣ | The true Muslim: others are safe from them |
-| 2️⃣ | The tongue and hand are the main tools of harm |
-| 3️⃣ | Sins of the tongue are more frequent and more subtle |
-| 4️⃣ | The true hijra is abandoning sins |
-| 5️⃣ | Golden rule: speak good or remain silent |
-| 6️⃣ | Social media is an extension of the tongue and hand |
+| 1️⃣ | The true Muslim: others are safe from him |
+| 2️⃣ | The tongue and the hand are the main tools of harm |
+| 3️⃣ | The tongue reaches past, present and future; the hand joins it through writing |
+| 4️⃣ | The true inner hijra is abandoning sins |
+| 5️⃣ | Golden rule: speak good or keep silent |
+| 6️⃣ | Speaking of an absent person is permitted only in six specific cases |
 
 ---
 
 ## 📚 Sources and References
 
-| Book | Author |
+| Work | Author |
 |------|--------|
-| **Ṣaḥīḥ al-Bukhārī** | Imam al-Bukhārī |
-| **Ṣaḥīḥ Muslim** | Imam Muslim |
-| **Jāmi' al-'Ulūm wal-Ḥikam** | Ibn Rajab al-Ḥanbalī |
+| **Ṣaḥīḥ al-Bukhārī** — no. 10 | Imam al-Bukhārī |
+| **Ṣaḥīḥ Muslim** — no. 40, 2581, 2589 | Imam Muslim |
 | **Fatḥ al-Bārī** | Ibn Ḥajar al-'Asqalānī |
-| **Sharḥ Ṣaḥīḥ Muslim** | Imam an-Nawawī |
 | **Al-Adhkār** | Imam an-Nawawī |
 
 ---
 
-**And Allah knows best**
+**والله أعلم**
 
-*"O Allah, make us among those from whose tongue and hand the Muslims are safe."*
+*"O Allah, make us people from whose tongue and hand others are safe."*
 
-**اللَّهُمَّ احْفَظْ أَلْسِنَتَنَا وَأَيْدِيَنَا مِنْ كُلِّ سُوءٍ**
+**اللَّهُمَّ اجْعَلْنَا مِمَّنْ يَسْلَمُ الْمُسْلِمُونَ مِنْ لِسَانِهِ وَيَدِهِ**
 `;
