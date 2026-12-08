@@ -61,7 +61,7 @@ export const content = `# 📜 La Constance dans les Œuvres — La Régularité
 
 ## 👤 Biographie de la Narratrice
 
-### 🔷 'Ā'isha bint Abī Bakr رضي الله عنها
+### 🔷 Umm al-Mu'minīn 'Ā'isha bint Abī Bakr رضي الله عنها
 
 | Information | Détail |
 |-------------|--------|

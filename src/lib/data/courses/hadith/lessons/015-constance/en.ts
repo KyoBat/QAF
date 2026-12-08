@@ -1,24 +1,28 @@
 /**
- * Hadith Sciences - Lesson 015: The Most Beloved Deeds Are the Most Constant
+ * Hadith Sciences - Lesson 015: Consistency in Good Deeds
  * أحب الأعمال إلى الله أدومها وإن قلّ
- * 
+ *
  * Hadith of 'Ā'isha رضي الله عنها
  * Source: Al-Bukhari 6464, Muslim 783
  */
 
-export const content = `# 📜 Constancy in Deeds — Regularity Over Intensity
+export const content = `# 📜 Consistency in Good Deeds — Regularity rather than Intensity
 
-> This hadith **revolutionizes our vision of worship**. It's not the quantity that matters, but **regularity and perseverance**.
+> 'Abd Allāh ibn 'Amr is young and full of zeal: he wants to fast every day and pray all night. The Prophet ﷺ hears of it and stops him: *"Do not do that. Fast and break your fast, pray and sleep: your body has a right over you, your eyes have a right over you, your wife has a right over you."* 'Abd Allāh insists, bargains, obtains a little more. Years later, old and weakened, he sighs: *"If only I had accepted the concession of the Prophet ﷺ!"* (al-Bukhārī 1975, 5052). He kept his commitments to the end, but at the cost of great hardship. The hadith of this lesson contains the wisdom he would have liked to heed.
 
 ---
 
 ## 📖 Text of the Hadith
 
-### 🔷 In Arabic with Full Tashkil
+### 🔷 In Arabic
 
-عَنْ **عَائِشَةَ** رَضِيَ اللَّهُ عَنْهَا أَنَّ رَسُولَ اللَّهِ ﷺ قَالَ :
+عَنْ **عَائِشَةَ** رَضِيَ اللَّهُ عَنْهَا قَالَتْ: قَالَ رَسُولُ اللَّهِ ﷺ:
 
-**« أَحَبُّ الأَعْمَالِ إِلَى اللَّهِ أَدْوَمُهَا وَإِنْ قَلَّ »**
+**« أَحَبُّ الأَعْمَالِ إِلَى اللَّهِ تَعَالَى أَدْوَمُهَا وَإِنْ قَلَّ »**
+
+*"The deeds most beloved to Allah are the most constant, even if they are small."*
+
+> 💬 The narrator adds: **"And 'Ā'isha, when she did a deed, kept to it."** (Muslim 783)
 
 ---
 
@@ -26,59 +30,47 @@ export const content = `# 📜 Constancy in Deeds — Regularity Over Intensity
 
 | Source | Number | Grade |
 |--------|--------|-------|
-| **Sahih al-Bukhari** | 6464 | ✅ Sahih |
 | **Sahih Muslim** | 783 | ✅ Sahih |
+| **Sahih al-Bukhari** | 6464, 6465 | ✅ Sahih |
 | **Sunan an-Nasa'i** | 1642 | ✅ Sahih |
 
-> 💡 This hadith **changes the perspective**: a little always is better than a lot then nothing.
+> 💡 Better a little, but always, than a lot, then nothing.
 
 ---
 
 ## 🎓 Rank of the Hadith
 
-### 📌 Sayings of the Scholars
+### 📌 Statements of the Scholars
 
-| Scholar | Statement |
-|---------|-----------|
-| **Ibn Rajab al-Hanbali** رحمه الله | *"This hadith is a foundation of Islamic spirituality. Constancy is preferred to temporary intensity"* — *Jāmi' al-'Ulūm wal-Ḥikam* |
-| **Imam An-Nawawi** رحمه الله | *"The Prophet ﷺ himself practiced constancy. When he did a deed, he maintained it"* — *Sharḥ Ṣaḥīḥ Muslim* |
-| **Ibn Hajar al-'Asqalani** رحمه الله | *"The wisdom is that constant deeds accumulate continuous rewards"* — *Fatḥ al-Bārī* |
-| **Ibn al-Qayyim** رحمه الله | *"Regular deeds, even small, grow the tree of faith, while irregularity dries it up"* — *Madārij as-Sālikīn* |
+| Scholar | What he said | Where to read it |
+|---------|--------------|------------------|
+| **Imam An-Nawawi** رحمه الله | *"A little that lasts is better than a lot that stops, because through the continuation of the little, obedience, remembrance of Allah, watchfulness, intention, sincerity and turning towards the Creator continue; and the little that lasts bears fruit until it exceeds many times over the much that stops."* | *Sharḥ Ṣaḥīḥ Muslim* |
+| **Imam An-Nawawi** رحمه الله | He recalls that **'Abd Allāh ibn 'Amr regretted** not having accepted the concession of the Prophet ﷺ. | *Sharḥ Ṣaḥīḥ Muslim* |
 
-### 📌 Why This Hadith is Fundamental?
+### 📌 Why is this Hadith Fundamental?
 
-| N° | Reason | Explanation |
-|----|--------|-------------|
-| 1️⃣ | **Quality > Quantity** | Regularity is better than intensity |
-| 2️⃣ | **Accessible to all** | Even the weak can be constant |
-| 3️⃣ | **Durability** | Constant deeds last a lifetime |
-| 4️⃣ | **Allah's Love** | "أحب" = most beloved to Allah |
-| 5️⃣ | **Burnout protection** | Avoids spiritual exhaustion |
+| No. | Reason | Explanation |
+|-----|--------|-------------|
+| 1️⃣ | **Duration before quantity** | Regularity is better than passing intensity |
+| 2️⃣ | **Accessible to all** | "… even if they are small" |
+| 3️⃣ | **Durability** | The constant deed lasts a whole life |
+| 4️⃣ | **Allah's love** | "أحب" = the most beloved to Allah |
+| 5️⃣ | **Protection against exhaustion** | "Allah does not tire until you tire" |
 
 ---
 
 ## 👤 Biography of the Narrator
 
-### 🔷 'Ā'isha bint Abī Bakr رضي الله عنها
+### 🔷 Umm al-Mu'minīn 'Ā'isha bint Abī Bakr رضي الله عنها
 
 | Information | Detail |
 |-------------|--------|
 | **Full name** | 'Ā'isha bint Abī Bakr aṣ-Ṣiddīq |
 | **Title** | Umm al-Mu'minīn (Mother of the Believers) |
-| **Birth** | 614 CE in Mecca |
-| **Particularity** | The most learned woman in Islam |
-| **Hadiths** | 2210 hadiths narrated |
-| **Death** | 58 AH (678 CE) in Medina |
+| **What she witnessed** | The Prophet's ﷺ worship from inside his home |
+| **What she did** | She applied the hadith: when she did a deed, she kept to it (Muslim 783) |
 
-### 📌 Her Distinctive Qualities
-
-| Quality | Description |
-|---------|-------------|
-| **Knowledge** | Reference for Companions in fiqh |
-| **Eloquence** | Perfect mastery of Arabic |
-| **Memory** | Prolific hadith narrator |
-| **Piety** | Known for her night worship |
-| **Teaching** | Trained generations of scholars |
+> She was asked whether the Prophet ﷺ reserved certain days for particular acts of worship. She replied: *"No. His deeds were continuous. And which of you could do what the Messenger of Allah ﷺ could?"* (al-Bukhārī 6466)
 
 ---
 
@@ -88,101 +80,75 @@ export const content = `# 📜 Constancy in Deeds — Regularity Over Intensity
 
 | Term | Meaning |
 |------|---------|
-| **أَحَبُّ** | The most beloved (superlative) |
-| **الأَعْمَال** | Deeds, actions |
+| **أَحَبُّ** | Most beloved (superlative) |
+| **الأَعْمَال** | Deeds, acts |
 | **إِلَى اللَّهِ** | To Allah |
-| **أَدْوَمُهَا** | The most constant, most regular |
-| **وَإِنْ قَلَّ** | Even if it is little |
+| **أَدْوَمُهَا** | The most constant, the most lasting |
+| **وَإِنْ قَلَّ** | Even if it is small |
 
 ### 🔎 Linguistic Subtlety
 
-**أَدْوَم** comes from the root **د-و-م** which means:
+**أَدْوَم** comes from the root **د-و-م**:
 - **دَوَامٌ** (dawām): permanence, continuity
 - **دَائِم** (dā'im): permanent, constant
 - **مُدَاوَمَة** (mudāwama): perseverance
 
-> Constancy (**المُداوَمة**) is thus the key to Allah's love.
-
-**Why "وَإِنْ قَلَّ" (even if it is little)?**
-
-Ibn Hajar explains:
-> *"To encourage those who cannot do much. The essential is not the quantity but the regularity."*
+In another version in Muslim, the Prophet ﷺ says: **« مَا دُووِمَ عَلَيْهِ »**, *"what is done with perseverance"*. An-Nawawī specifies that this is the correct reading (Muslim 782).
 
 ---
 
-## 📚 Detailed Explanation
+## 📌 Detailed Explanation
 
 ### 🔷 The Fundamental Principle
 
 | Deed | Result |
 |------|--------|
-| **Much + Irregular** | ❌ Less beloved |
-| **Little + Constant** | ✅ Most beloved |
+| **A lot + Interrupted** | ❌ Less beloved |
+| **A little + Constant** | ✅ More beloved |
 
-### 🔷 Why is Constancy Superior?
+### 🔷 Why is Constancy Superior? (an-Nawawī)
 
-| Reason | Explanation |
-|--------|-------------|
-| 1️⃣ **Accumulation** | Small deeds add up |
-| 2️⃣ **Habit** | Becomes natural and easy |
-| 3️⃣ **Continuous connection** | Permanent bond with Allah |
-| 4️⃣ **Avoids regret** | No "I should have done more" |
-| 5️⃣ **Sincerity** | Less risk of showing off |
+| What continues with the constant deed | Explanation |
+|---------------------------------------|-------------|
+| **Obedience** | It never stops |
+| **Remembrance of Allah** | It returns every day |
+| **Watchfulness and intention** | They are renewed every time |
+| **Sincerity** | It settles in over time |
+| **The fruit** | The little that lasts ends up far exceeding the great effort abandoned |
 
 ### 🔷 The Example of the Prophet ﷺ
 
-The Prophet ﷺ himself applied this principle:
-
 > **« كَانَ عَمَلُهُ دِيمَةً »**
-> "His deed was constant."
-> — **[Al-Bukhari]**
+> *"His deeds were continuous."*
+> — **[Al-Bukhārī (6466), Muslim (783)]**
 
-And 'Ā'isha رضي الله عنها reports:
-
-> **« كَانَ إِذَا عَمِلَ عَمَلاً أَثْبَتَهُ »**
-> "When he did a deed, he maintained it."
-> — **[Muslim]**
+> **« كَانَ رَسُولُ اللَّهِ ﷺ إِذَا عَمِلَ عَمَلاً أَثْبَتَهُ »**
+> *"When the Messenger of Allah ﷺ did a deed, he kept it up."* 'Ā'isha adds that if he missed his night prayer because of sleep or illness, he prayed twelve rak'as during the day.
+> — **[Muslim (746)]**
 
 ---
 
-## 🌟 Benefits and Wisdoms
+## 📖 Proofs from the Quran and Sunna
 
-### 📌 Spiritual Benefits
+### 🔷 Quranic Verse
 
-| Benefit | Explanation |
-|---------|-------------|
-| 1️⃣ | Constant deeds are most beloved to Allah |
-| 2️⃣ | Regularity is accessible to all |
-| 3️⃣ | Habit makes worship easy |
-| 4️⃣ | Protection against spiritual burnout |
+> **﴿ وَاعْبُدْ رَبَّكَ حَتَّىٰ يَأْتِيَكَ الْيَقِينُ ﴾**
+>
+> *"And worship your Lord until there comes to you the certainty (death)."*
+>
+> — **[Al-Hijr : 99]**
 
-### 📌 Practical Benefits
+### 🔷 "Who is this?"
 
-| Benefit | Application |
-|---------|-------------|
-| 1️⃣ | **Do little but always** | 2 rak'a daily > 20 rak'a once |
-| 2️⃣ | **Create habits** | Fixed time, fixed place |
-| 3️⃣ | **Don't overload yourself** | Avoid spiritual burnout |
-| 4️⃣ | **Start small** | Increase gradually |
-
----
-
-## 📖 Evidence from Quran and Sunnah
-
-### 🔷 Quranic Verses
-
-| Verse | Reference |
-|-------|-----------|
-| **{ وَاعْبُدْ رَبَّكَ حَتَّىٰ يَأْتِيَكَ الْيَقِينُ }** | Al-Hijr: 99 |
-| **{ وَلَا تَكُونُوا كَالَّتِي نَقَضَتْ غَزْلَهَا }** | An-Nahl: 92 |
+A woman was with 'Ā'isha when the Prophet ﷺ came in. *"Who is this?"* — *"So-and-so"*, and 'Ā'isha told how much she prayed (*"she does not sleep"*, one version specifies). He said: *"Enough! Do what you can bear. By Allah, Allah does not tire until you tire."* And the religion he loved most was the one its practitioner kept to. — **[Al-Bukhārī (43), an-Nasā'ī (1642)]**
 
 ### 🔷 Complementary Hadiths
 
 | Hadith | Source |
 |--------|--------|
-| **"سَدِّدُوا وَقَارِبُوا"** (Aim right and be moderate) | Al-Bukhari |
-| **"إِنَّ الدِّينَ يُسْرٌ، وَلَنْ يُشَادَّ الدِّينَ أَحَدٌ إِلاَّ غَلَبَهُ"** | Al-Bukhari |
-| **"عَلَيْكُمْ مِنَ الأَعْمَالِ مَا تُطِيقُونَ"** | Al-Bukhari and Muslim |
+| **« إِنَّ الدِّينَ يُسْرٌ، وَلَنْ يُشَادَّ الدِّينَ أَحَدٌ إِلاَّ غَلَبَهُ، فَسَدِّدُوا وَقَارِبُوا »** — *"The religion is ease: no one makes it hard upon himself without it overcoming him. So aim right and come close"* | Al-Bukhārī (39) |
+| **« يَا عَبْدَ اللَّهِ، لاَ تَكُنْ مِثْلَ فُلاَنٍ، كَانَ يَقُومُ اللَّيْلَ فَتَرَكَ قِيَامَ اللَّيْلِ »** — *"'Abd Allāh, do not be like so-and-so: he used to pray at night, then he abandoned the night prayer"* | Al-Bukhārī (1152) |
+| **« عَلَيْكُمْ مِنَ الأَعْمَالِ مَا تُطِيقُونَ »** — *"Take on of deeds what you can bear"* | Muslim (782) |
 
 ---
 
@@ -190,33 +156,32 @@ And 'Ā'isha رضي الله عنها reports:
 
 ### 📌 In Prayer
 
-| Error | Good Practice |
-|-------|---------------|
-| ❌ 20 rak'a one night then nothing | ✅ 2 rak'a every night |
-| ❌ Long Quran once a month | ✅ 1 page every day |
-| ❌ Intense tahajjud then abandonment | ✅ 2 regular rak'a before Fajr |
+| Mistake | Good Practice |
+|---------|---------------|
+| ❌ Praying all night once, then nothing | ✅ 2 rak'as every night |
+| ❌ Intense night prayer, then giving up | ✅ A little, but kept up; and made up if missed |
 
-### 📌 In Quran Reading
+### 📌 In Reading the Quran
 
-| Error | Good Practice |
-|-------|---------------|
-| ❌ Finish Quran in Ramadan then nothing | ✅ 1 page daily all year |
-| ❌ 5 juz' one day, 0 the others | ✅ 1/2 juz' each day |
+| Mistake | Good Practice |
+|---------|---------------|
+| ❌ Finishing the Quran in Ramadan, then nothing | ✅ 1 page a day all year |
+| ❌ 5 juz' one day, 0 the others | ✅ A fixed portion every day |
 
 ### 📌 In Dhikr
 
-| Error | Good Practice |
-|-------|---------------|
-| ❌ 1000 tasbīḥ one day, 0 after | ✅ 33 after each prayer |
-| ❌ Long wird once | ✅ Short daily wird |
+| Mistake | Good Practice |
+|---------|---------------|
+| ❌ 1000 tasbīḥ one day, 0 afterwards | ✅ A fixed dhikr after every prayer |
+| ❌ A long wird once | ✅ A short daily wird |
 
 ### 📌 In Good Deeds
 
-| Error | Good Practice |
-|-------|---------------|
-| ❌ Large charity once a year | ✅ Small charity every week |
-| ❌ Intensive fasting then nothing | ✅ Monday and Thursday regularly |
-| ❌ Family visit once a year | ✅ Regular contact |
+| Mistake | Good Practice |
+|---------|---------------|
+| ❌ A large donation once a year | ✅ Small regular charity |
+| ❌ Intensive fasting, then nothing | ✅ Three days a month, as the Prophet ﷺ advised (al-Bukhārī 1975) |
+| ❌ A family visit once a year | ✅ Regular contact |
 
 ---
 
@@ -224,28 +189,28 @@ And 'Ā'isha رضي الله عنها reports:
 
 ### 🔷 Essential Points
 
-| N° | Point |
-|----|-------|
+| No. | Point |
+|-----|-------|
 | 1️⃣ | **The most beloved deeds** are the most constant |
-| 2️⃣ | **Little + Regular** > Much + Irregular |
-| 3️⃣ | **Constancy** creates habit |
-| 4️⃣ | **Habit** makes worship easy |
-| 5️⃣ | **The Prophet ﷺ** practiced constancy |
+| 2️⃣ | **A little + Regular** > A lot + Interrupted |
+| 3️⃣ | **The little that lasts** ends up exceeding the great effort abandoned (an-Nawawī) |
+| 4️⃣ | **Do not overburden yourself**: 'Abd Allāh ibn 'Amr regretted it |
+| 5️⃣ | **The Prophet ﷺ** kept up what he began |
 
 ### 🔷 Golden Rule
 
-> **« أَحَبُّ الأَعْمَالِ إِلَى اللَّهِ أَدْوَمُهَا وَإِنْ قَلَّ »**
+> **« أَحَبُّ الأَعْمَالِ إِلَى اللَّهِ تَعَالَى أَدْوَمُهَا وَإِنْ قَلَّ »**
 >
-> "The most beloved deeds to Allah are the most constant, even if they are few."
+> "The deeds most beloved to Allah are the most constant, even if they are small."
 
 ### 🔷 Immediate Application
 
-| Domain | Action |
-|--------|--------|
-| **Quran** | 1 page/day minimum |
-| **Prayer** | 2 regular sunna rak'a |
-| **Dhikr** | Morning/evening adhkār |
-| **Charity** | Fixed weekly amount |
+| Area | Action |
+|------|--------|
+| **Quran** | At least one page a day |
+| **Prayer** | 2 regular rak'as at night |
+| **Dhikr** | The morning and evening remembrances |
+| **Charity** | A fixed regular amount |
 | **Family** | Regular contact |
 
 ---
