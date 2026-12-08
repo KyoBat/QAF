@@ -1,242 +1,159 @@
 /**
  * Leçon 20 : Vivre selon un Madhab au 21e Siècle
+ * Contenu en français : scène authentique, résolutions de l'Académie lues dans leur texte
  */
 
 export const content = `# 🌍 Vivre selon un Madhab au 21e Siècle
 
-> **Le fiqh évolue avec le temps et l'espace**
+> Un matin, le Prophète ﷺ parle du Dajjāl. Il en parle si longuement, baissant puis élevant la voix, que les Compagnons croient l'imposteur déjà caché parmi les palmiers voisins. Il annonce qu'il restera sur terre quarante jours : *« un jour comme une année, un jour comme un mois, un jour comme une semaine, et le reste de ses jours comme vos jours »*. Les Compagnons demandent alors : *« Ô Messager d'Allah, ce jour qui sera comme une année, la prière d'un seul jour nous y suffira-t-elle ? »* Il répond : *« Non. Estimez-en la mesure. »* (Muslim 2937, d'après an-Nawwās ibn Sam'ān)
+
+Devant l'annonce la plus effrayante, leur question fut une question de fiqh : comment prier ce jour-là ? Ils n'ont pas attendu d'y être pour demander.
 
 ---
 
-## 📖 Introduction
+## 🆕 Les Questions Nouvelles
 
-Comment appliquer un fiqh établi il y a plus de mille ans dans un monde d'Internet et de mondialisation ? Cette leçon répond aux défis pratiques.
+Chaque époque apporte des situations que les livres anciens n'ont pas décrites : la greffe d'organes, les monnaies numériques, la prière à bord d'un avion. La méthode, elle, ne change pas : celui qui ne sait pas demande aux gens de science [An-Nahl : 43], et chacun fait ce qu'il peut :
 
----
+> **﴿ فَاتَّقُوا اللَّهَ مَا اسْتَطَعْتُمْ ﴾**
+>
+> *« Craignez Allah, donc autant que vous pouvez »*
+>
+> — **[At-Taghabun : 16]**
 
-## 🔄 Partie 1 : Le Fiqh Moderne
+### En voyage : ce que montrent les textes
 
-### 1. Les Questions Contemporaines (Nawazil)
+'Imrān ibn Ḥuṣayn, souffrant, interroge le Prophète ﷺ sur sa prière :
 
-| Domaine | Exemples de Questions |
-|---------|----------------------|
-| **Finance** | Cryptomonnaies, cartes de crédit, assurance |
-| **Médecine** | Transplantation d'organes, FIV, retrait des appareils de réanimation |
-| **Social** | Mariage électronique, divorce par message |
-| **Adorations** | Horaires de prière aux pôles, direction de la qibla dans l'espace |
+> **« صَلِّ قَائِمًا، فَإِنْ لَمْ تَسْتَطِعْ فَقَاعِدًا، فَإِنْ لَمْ تَسْتَطِعْ فَعَلَى جَنْبٍ »**
+>
+> *« Prie debout ; si tu ne peux pas, assis ; si tu ne peux pas, sur le côté. »*
+>
+> — **[Al-Bukhari (1117)]**
 
-### 2. Les Académies de Fiqh
+Et Jābir rapporte :
 
-<div class="quote-box">
+> **« كَانَ رَسُولُ اللَّهِ صلى الله عليه وسلم يُصَلِّي عَلَى رَاحِلَتِهِ حَيْثُ تَوَجَّهَتْ، فَإِذَا أَرَادَ الْفَرِيضَةَ نَزَلَ فَاسْتَقْبَلَ الْقِبْلَةَ »**
+>
+> *« Le Messager d'Allah ﷺ priait sur sa monture dans la direction où elle allait ; quand il voulait accomplir la prière obligatoire, il descendait et se tournait vers la qibla. »*
+>
+> — **[Al-Bukhari (400)]**
 
-**Les plus importantes académies contemporaines :**
-
-1. **Académie Internationale de Fiqh Islamique** (Jeddah) - OCI
-2. **Académie de Fiqh Islamique** (La Mecque) - Ligue Musulmane Mondiale
-3. **Assemblée des Juristes de la Charia** (Amérique)
-4. **Conseil Européen de la Fatwa et de la Recherche**
-
-</div>
-
-### 3. Comment les Fatawas Collectives sont-elles Émises ?
-
-| Étape | Description |
-|-------|-------------|
-| **1. Présentation** | Des chercheurs présentent plusieurs études |
-| **2. Discussion** | Les savants discutent de toutes les écoles |
-| **3. Vote** | La majorité détermine la décision |
-| **4. Décision** | Une décision collective motivée est émise |
+> 💡 Comment appliquer ces textes dans un avion ou un train ? C'est exactement le genre de question nouvelle qu'il faut poser à un savant : les textes sont là, leur application demande de la science.
 
 ---
 
-## 📱 Partie 2 : Rechercher une Fatwa
+## 🏛️ L'Effort Collectif : l'Académie Internationale du Fiqh Islamique
 
-### 1. Sources Fiables
+Pour les questions nouvelles qui touchent toute la Oumma, des savants de nombreux pays se réunissent au sein de l'**Académie internationale du fiqh islamique**, issue de l'Organisation de la coopération islamique. Chaque résolution rappelle les recherches étudiées et les discussions tenues, puis énonce la décision.
 
-| Source | Caractéristiques |
-|--------|-----------------|
-| **IslamWeb** | Complet, multilingue, recherche avancée |
-| **Islam Q&A** | Documenté, référencé aux preuves |
-| **Dar al-Ifta Égypte** | Officiel, tient compte de la réalité |
-| **Site de l'Islam** | Spécialisé dans le madhab malikite |
+### Exemple 1 : le don d'organes — résolution n° 26, 4ᵉ session (Djeddah, 1988)
 
-### 2. Critères d'un Site Fiable
+| Cas | Ce que dit la résolution |
+|-----|--------------------------|
+| 🩸 Un organe qui se renouvelle (sang, peau), donné par un vivant | Permis, si le donneur est pleinement capable et que les conditions légales sont remplies |
+| ❤️ Un organe dont dépend la vie (le cœur), prélevé sur un vivant | Interdit |
+| 🕊️ Un organe prélevé sur un défunt, pour sauver la vie ou une fonction essentielle d'un vivant | Permis, si le défunt l'a autorisé avant sa mort, ou ses héritiers après |
+| 💰 La vente d'organes | Interdite : *« il n'est permis en aucun cas de soumettre les organes humains à la vente »* |
 
-<div class="quote-box">
+### Exemple 2 : les monnaies numériques — résolution n° 237, 24ᵉ session (Dubaï, 2019)
 
-**Signes de fiabilité :**
+L'Académie y décrit le bitcoin et les autres monnaies cryptées, puis constate que des questions décisives pour le jugement *« sont encore à l'étude »* : ces monnaies sont-elles une marchandise, une utilité (manfa'a), un actif financier d'investissement ou un actif numérique ? Ont-elles une valeur reconnue par la Loi ? Le Conseil *« recommande davantage de recherche et d'étude »*.
 
-✅ Mentionne le nom du mufti et ses qualifications
-✅ Cite le Coran et la Sunna comme preuves
-✅ Mentionne les avis des différentes écoles
-✅ Distingue entre consensus et divergence
-✅ Supervisé par une autorité scientifique reconnue
-
-</div>
-
-### 3. Mise en Garde contre les Sites Non Fiables
-
-| Signes Dangereux | Pourquoi ? |
-|------------------|-----------|
-| **Ne cite pas les sources** | Peut être une opinion personnelle |
-| **Interdit tout** | Rigidité injustifiée |
-| **Permet tout** | Laxisme dangereux |
-| **Attaque les madhabs** | Sème la division |
+> 💡 Une assemblée de savants venus de tout le monde musulman a su dire : « ce n'est pas encore tranché ». Savoir attendre fait partie de la science.
 
 ---
 
-## 🕌 Partie 3 : L'Imam Local
+## 🔎 À Qui Poser ta Question ?
 
-### 1. Importance de l'Imam Local
+Internet met mille réponses à portée de main. Le critère, lui, a été posé il y a plus de treize siècles par le Successeur Muḥammad ibn Sīrīn :
 
-| Aspect | Importance |
-|--------|------------|
-| **Connaissance du contexte** | Connaît vos circonstances et défis |
-| **Accessibilité** | Vous pouvez lui poser des questions directement |
-| **Suivi** | Suit votre situation |
-| **Contexte local** | Tient compte des lois du pays |
+> **« إن هذا العلم دين، فانظروا عمن تأخذون دينكم »**
+>
+> *« Cette science est religion : regardez donc de qui vous prenez votre religion. »*
+>
+> — Muslim, introduction de son *Sahih*
 
-### 2. Que Faire si l'Imam Suit un Madhab Différent ?
+Et le Prophète ﷺ a annoncé le danger :
 
-<div class="scene-box">
+> **« إِنَّ اللَّهَ لاَ يَقْبِضُ الْعِلْمَ انْتِزَاعًا يَنْتَزِعُهُ مِنَ الْعِبَادِ، وَلَكِنْ يَقْبِضُ الْعِلْمَ بِقَبْضِ الْعُلَمَاءِ، حَتَّى إِذَا لَمْ يُبْقِ عَالِمًا اتَّخَذَ النَّاسُ رُءُوسًا جُهَّالاً، فَسُئِلُوا فَأَفْتَوْا بِغَيْرِ عِلْمٍ، فَضَلُّوا وَأَضَلُّوا »**
+>
+> *« Allah n'enlève pas la science en l'arrachant aux serviteurs ; Il l'enlève en reprenant les savants. Quand il ne reste plus de savant, les gens prennent pour chefs des ignorants ; on les interroge, ils répondent sans savoir, ils s'égarent et égarent les autres. »*
+>
+> — **[Al-Bukhari (100) et Muslim (2673)]**
 
-**📜 Situation pratique :**
-
-**L'élève :** Sheikh, je suis de madhab shafiite, mais vous êtes hanafite. Que dois-je faire ?
-
-**L'Imam :** Suivez votre madhab dans vos adorations personnelles. Pour la prière en groupe, suivez ce que fait l'imam.
-
-**L'élève :** Et si j'ai besoin d'une fatwa sur une question particulière ?
-
-**L'Imam :** Je peux vous conseiller selon votre madhab, ou vous orienter vers un savant shafiite.
-
-</div>
-
-### 3. En l'Absence d'un Imam
-
-| Alternative | Comment ? |
-|-------------|-----------|
-| **Cours en ligne** | Suivre un sheikh fiable |
-| **Sites reconnus** | Rechercher les fatawas des académies |
-| **Livres reconnus** | Se référer aux textes et commentaires |
-| **Question à distance** | Envoyer une question à un Dar al-Ifta |
+| Avant de suivre une réponse | Pourquoi |
+|-----------------------------|----------|
+| 👤 Qui répond ? Est-il connu pour sa science ? | Ibn Sīrīn : *« regardez de qui vous prenez votre religion »* |
+| 📖 Sur quoi s'appuie-t-il ? | Les imams font passer la Sunna avant leur avis (leçon 1) |
+| 🏛️ La question est-elle nouvelle ? | Chercher si des savants l'ont étudiée ensemble, comme à l'Académie |
 
 ---
 
-## 📚 Partie 4 : Ressources par Madhab
+## 🎯 Exercice : Que Faire ?
 
-### 1. Madhab Hanafite
+### Cas 1 : Un proche attend une greffe de rein, et une famille propose l'organe d'un défunt
 
-| Type | Ressources |
-|------|------------|
-| **Livres pour débutants** | Nur al-Idah, Mukhtasar al-Quduri |
-| **Livres intermédiaires** | Al-Hidaya, Al-Lubab |
-| **Références** | Badai' al-Sanai', Fath al-Qadir |
-| **Sites** | SunniPath, SeekersGuidance |
+<details>
+<summary>📜 Cliquez pour la réponse</summary>
 
-### 2. Madhab Malikite
+**La résolution n° 26 de l'Académie le permet**, pour sauver la vie ou une fonction essentielle, si le défunt l'a autorisé avant sa mort ou ses héritiers après. Jamais par une vente : *« il n'est permis en aucun cas de soumettre les organes humains à la vente »*.
 
-| Type | Ressources |
-|------|------------|
-| **Livres pour débutants** | Al-Akhdari, Ibn 'Ashir |
-| **Livres intermédiaires** | Al-Risala (Ibn Abi Zayd), Mukhtasar Khalil |
-| **Références** | Al-Mudawwana, Al-Muwatta |
-| **Sites** | Lamppost Education, Tayba Foundation |
+</details>
 
-### 3. Madhab Shafiite
+### Cas 2 : Un ami t'assure que le bitcoin est « halal, validé par les savants »
 
-| Type | Ressources |
-|------|------------|
-| **Livres pour débutants** | Matn Abi Shuja', Safinat al-Najah |
-| **Livres intermédiaires** | 'Umdat al-Salik, Al-Minhaj |
-| **Références** | Al-Umm, Al-Majmu' |
-| **Sites** | Shafiifiqh.com, Seekers |
+<details>
+<summary>📜 Cliquez pour la réponse</summary>
 
-### 4. Madhab Hanbalite
+**L'Académie n'a pas tranché.** Sa résolution n° 237 (2019) constate que des questions décisives *« sont encore à l'étude »* et *« recommande davantage de recherche »*. Avant d'investir, interroge un savant.
 
-| Type | Ressources |
-|------|------------|
-| **Livres pour débutants** | 'Umdat al-Fiqh, Akhsar al-Mukhtasarat |
-| **Livres intermédiaires** | Zad al-Mustaqni', Dalil al-Talib |
-| **Références** | Al-Mughni, Kashshaf al-Qina' |
-| **Sites** | Islamqa.info, Islamweb |
+</details>
 
----
+### Cas 3 : Une vidéo partagée partout donne une fatwa, et tu ne sais pas qui parle
 
-## 🤔 Partie 5 : Questions Contemporaines
+<details>
+<summary>📜 Cliquez pour la réponse</summary>
 
-### 1. La Prière dans l'Avion
+**Commence par savoir qui parle.** Ibn Sīrīn : *« regardez de qui vous prenez votre religion »*. Le Prophète ﷺ a averti contre ceux qui *« répondent sans savoir, s'égarent et égarent les autres »* (al-Bukhārī 100).
 
-<div class="quote-box">
+</details>
 
-**Avis général des académies :**
+### Cas 4 : Tu prends un long vol, et l'heure d'une prière tombe pendant le trajet
 
-- Si vous pouvez vous tenir debout et vous prosterner : **priez debout**
-- Si ce n'est pas possible : **priez assis** sur votre siège
-- **Orientez-vous vers la qibla** autant que possible au takbir
-- **Ne retardez pas la prière** jusqu'à l'atterrissage si le temps expire
+<details>
+<summary>📜 Cliquez pour la réponse</summary>
 
-</div>
+**Les textes posent le principe** : *« Prie debout ; si tu ne peux pas, assis »* (al-Bukhārī 1117), et le Prophète ﷺ descendait de sa monture pour la prière obligatoire (al-Bukhārī 400). Pour savoir comment les appliquer à bord, pose la question à un savant avant le départ, comme les Compagnons ont posé la leur bien avant le jour du Dajjāl.
 
-### 2. Les Cryptomonnaies
-
-| Avis | Détail |
-|------|--------|
-| **Permis** | Si elles sont stables et ont une valeur réelle |
-| **Interdit** | Si c'est pure spéculation (jeu de hasard) |
-| **En attente** | Certaines académies n'ont pas encore tranché |
-
-### 3. Le Don d'Organes
-
-| Question | Avis Dominant |
-|----------|--------------|
-| **De son vivant** | Permis si cela ne nuit pas au donneur |
-| **Après la mort** | Permis chez la majorité avec testament |
-| **La vente** | Interdite à l'unanimité |
+</details>
 
 ---
 
-## 📋 Conseils Pratiques
+## 💭 Réflexion
 
-### Pour le Nouveau Musulman
-
-1. Commencez par le madhab de l'imam de votre mosquée
-2. Apprenez les bases : purification et prière
-3. Ne vous inquiétez pas des détails pour l'instant
-4. Posez des questions sans honte
-
-### Pour le Musulman en Occident
-
-1. Cherchez une communauté musulmane proche
-2. Suivez des conseils de fiqh fiables
-3. Apprenez le fiqh des minorités
-4. Équilibrez les principes et la réalité
-
-### Pour l'Étudiant Avancé
-
-1. Étudiez les usul al-fiqh
-2. Apprenez la comparaison entre madhabs
-3. Lisez les décisions des académies de fiqh
-4. Suivez les nouvelles questions de fiqh
+Les Compagnons ont posé une question sur un jour qu'ils ne verraient peut-être jamais. Notre siècle pose les siennes, et la méthode prophétique tient toujours : demander à ceux qui savent, faire ce que l'on peut, et savoir attendre quand les savants eux-mêmes n'ont pas encore tranché.
 
 ---
 
-## 🎯 Conclusion
+## 📚 Résumé
 
-| Défi | Solution |
-|------|----------|
-| **Questions contemporaines** | Académies de fiqh |
-| **Recherche de fatwa** | Sites fiables |
-| **Guidance directe** | Imam local |
-| **Apprentissage continu** | Ressources par madhab |
-
-<div class="quote-box">
-
-**« Le fiqh est vivant et renouvelé. Si les quatre imams vivaient aujourd'hui, ils émettraient des fatawas sur les questions contemporaines. »**
-
-</div>
+| Point | À retenir |
+|-------|-----------|
+| 🆕 Questions nouvelles | Les Compagnons ont demandé avant même d'y être (Muslim 2937) |
+| 🤲 Ce qu'on peut | ﴿ Craignez Allah, donc autant que vous pouvez ﴾ [At-Taghabun : 16] |
+| 🏛️ L'Académie | Des savants de nombreux pays étudient ensemble les questions nouvelles |
+| ⏳ Savoir attendre | Monnaies numériques : pas encore tranché (résolution n° 237) |
+| 🔎 À qui demander | *« Regardez de qui vous prenez votre religion »* (Ibn Sīrīn) |
 
 ---
 
-والله الموفق والهادي إلى سواء السبيل
+## 📚 Sources et Références
+
+| Ouvrage | Auteur |
+|---------|--------|
+| **Sahih Al-Bukhari** — n° 100, 400 et 1117 | Imam Al-Bukhari |
+| **Sahih Muslim** — n° 2673 et 2937, et son introduction | Imam Muslim |
+| **Résolution n° 26 (4/1)** — 4ᵉ session, Djeddah, 1988 | Académie internationale du fiqh islamique |
+| **Résolution n° 237 (24/8)** — 24ᵉ session, Dubaï, 2019 | Académie internationale du fiqh islamique |
 `;

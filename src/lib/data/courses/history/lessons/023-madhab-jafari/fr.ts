@@ -1,319 +1,207 @@
 /**
- * Leçon 23 : Le Madhab Ja'fari (Chiite)
+ * Leçon 23 : Ja'far aṣ-Ṣādiq et le Madhab Ja'farite
+ * Contenu en français : scène authentique, présentation sunnite sourcée (Siyar, Sharḥ Muslim)
  */
 
-export const content = `# ☪️ Le Madhab Ja'fari (Chiite)
+export const content = `# ☪️ Ja'far aṣ-Ṣādiq et le Madhab Ja'farite
 
-> **Connaître l'autre est le chemin de la compréhension**
+> Des visiteurs entrent chez Jābir ibn 'Abd Allāh, Compagnon du Prophète ﷺ. Il est aveugle, et demande à chacun qui il est. Le plus jeune se présente : *« Je suis Muḥammad, fils de 'Alī, fils de Ḥusayn. »* Jābir tend la main vers sa tête, défait le bouton du haut de son vêtement, puis celui du bas, et pose sa paume sur sa poitrine : *« Bienvenue à toi, fils de mon frère ! Demande ce que tu veux. »* Le jeune homme lui demande de décrire le pèlerinage du Messager d'Allah ﷺ. Jābir compte neuf sur ses doigts, et commence : *« Le Messager d'Allah ﷺ resta neuf ans sans faire le pèlerinage… »* (Muslim 1218)
 
----
-
-## 📖 Introduction
-
-Cette leçon présente le madhab ja'fari d'un point de vue scientifique objectif, pour faire connaître nos frères chiites et comprendre leurs différences juridiques, dans un esprit de dialogue et de rapprochement.
-
-⚠️ **Note :** Cette leçon est uniquement informative, et non un appel au chiisme. Nous présentons les informations objectivement tout en respectant les différences.
+Ce jeune homme, c'est Muḥammad al-Bāqir, arrière-petit-fils de 'Alī. Et celui qui rapporte la scène, d'après son père, c'est son fils : **Ja'far ibn Muḥammad, aṣ-Ṣādiq**. C'est par lui que le long récit du pèlerinage du Prophète ﷺ est arrivé jusqu'au *Ṣaḥīḥ* de Muslim.
 
 ---
 
-## 👤 Partie 1 : L'Imam Ja'far al-Sadiq
+## 👤 Qui Était Ja'far aṣ-Ṣādiq ?
 
-### 1. Qui était-il ?
+| Information | Ce qu'en rapporte adh-Dhahabī (*Siyar*, t. 6) |
+|-------------|------------------------------------------------|
+| **Nom** | Ja'far ibn Muḥammad ibn 'Alī ibn al-Ḥusayn ibn 'Alī ibn Abī Ṭālib |
+| **Titres** | *« L'imam, le véridique (aṣ-ṣādiq), le shaykh des Banū Hāshim »* |
+| **Mère** | Umm Farwa, fille d'al-Qāsim ibn Muḥammad ibn Abī Bakr ; la mère d'Umm Farwa était Asmā', fille de 'Abd ar-Raḥmān ibn Abī Bakr |
+| **Naissance et mort** | Né en 80, mort en 148 |
+| **Ses élèves** | Mālik, Abū Ḥanīfa, Sufyān ath-Thawrī, Shu'ba, Ibn Jurayj, Sufyān ibn 'Uyayna, Yaḥyā al-Qaṭṭān… |
+| **Sa fiabilité** | *« Digne de confiance, sûr »* (Yaḥyā ibn Ma'īn) ; *« digne de confiance »* (ash-Shāfi'ī) |
 
-| Information | Détails |
-|-------------|---------|
-| **Nom** | Ja'far ibn Muhammad ibn Ali ibn al-Husayn ibn Ali ibn Abi Talib |
-| **Naissance** | 80 H (699) - Médine |
-| **Décès** | 148 H (765) - Médine |
-| **Surnom** | Al-Sadiq (Le Véridique, pour sa sincérité) |
-| **Lignée** | De la famille du Prophète (Ahl al-Bayt) |
-
-### 2. Sa Noble Lignée
-
-<div class="quote-box">
-
-**Chaîne d'or :**
-
-Ja'far al-Sadiq ← Muhammad al-Baqir ← Ali Zayn al-'Abidin ← Al-Husayn ← Ali ibn Abi Talib et Fatima, fille du Messager d'Allah ﷺ
-
-**Du côté maternel :** Sa mère Umm Farwa était fille d'al-Qasim ibn Muhammad ibn Abi Bakr al-Siddiq
-
-**Résultat :** Il réunit la lignée d'Ali et d'Abu Bakr (que Dieu les agrée) !
-
-</div>
-
-### 3. Sa Stature chez les Sunnites
-
-| Imam | Ce qu'il dit de lui |
-|------|---------------------|
-| **Abu Hanifa** | L'a fréquenté et rapporté de lui, dit : « Je n'ai vu personne de plus savant en fiqh que lui » |
-| **Malik** | A rapporté de lui, dit : « Aucun œil n'a vu ni aucune oreille n'a entendu quelqu'un de meilleur que Ja'far al-Sadiq » |
-| **Ahmad ibn Hanbal** | A rapporté de lui dans le Musnad |
-| **Muslim** | A rapporté de lui dans son Sahih (al-Bukhārī, dans al-Adab al-Mufrad) |
+Par sa mère, il descendait deux fois d'Abū Bakr. D'où sa parole : **« ولدني أبو بكر الصديق مرتين »** — *« Abū Bakr aṣ-Ṣiddīq m'a donné naissance deux fois. »* (*Siyar*, t. 6 p. 255)
 
 ---
 
-## 📚 Partie 2 : Les Fondements du Madhab Ja'fari
+## 🤍 Ja'far, Abū Bakr et 'Umar
 
-### 1. Sources de la Législation
+Sālim ibn Abī Ḥafṣa interrogea Muḥammad al-Bāqir et son fils Ja'far au sujet d'Abū Bakr et de 'Umar. Ils lui répondirent :
 
-| Source | Chez les Ja'farites | Chez les Sunnites |
-|--------|--------------------|--------------------|
-| **Coran** | Le même | Le même |
-| **Sunna** | Sunna du Prophète ﷺ + paroles des Imams | Sunna du Prophète ﷺ uniquement |
-| **Consensus** | Consensus des Imams infaillibles | Consensus des savants |
-| **Raison** | Preuve indépendante | Subordonnée au texte |
+> **« يا سالم، تولهما، وابرأ من عدوهما، فإنهما كانا إمامي هدى »**
+>
+> *« Ô Sālim, aime-les et prends-les pour alliés, et désavoue leurs ennemis : ils furent deux imams de la guidée. »*
+>
+> — adh-Dhahabī, *Siyar A'lām an-Nubalā'*, t. 6 p. 258
 
-### 2. Les Douze Imams
+Puis Ja'far ajouta : **« يا سالم، أيسب الرجل جده؟ أبو بكر جدي، لا نالتني شفاعة محمد ﷺ يوم القيامة إن لم أكن أتولاهما، وأبرأ من عدوهما »** — *« Ô Sālim, un homme insulte-t-il son propre aïeul ? Abū Bakr est mon aïeul. Que l'intercession de Muḥammad ﷺ ne m'atteigne pas au Jour de la Résurrection si je ne les aime pas et ne désavoue pas leurs ennemis ! »*
 
-<div class="quote-box">
-
-**Chez les Chiites Duodécimains :**
-
-1. Ali ibn Abi Talib
-2. Al-Hasan ibn Ali
-3. Al-Husayn ibn Ali
-4. Ali Zayn al-'Abidin
-5. Muhammad al-Baqir
-6. **Ja'far al-Sadiq** ← Fondateur du madhab
-7. Musa al-Kazim
-8. Ali al-Rida
-9. Muhammad al-Jawad
-10. Ali al-Hadi
-11. Al-Hasan al-'Askari
-12. Muhammad al-Mahdi (L'Attendu)
-
-</div>
-
-### 3. Le Concept d'Infaillibilité
-
-| Concept | Chez les Chiites | Chez les Sunnites |
-|---------|-----------------|-------------------|
-| **Infaillibilité des Prophètes** | Oui | Oui |
-| **Infaillibilité des Imams** | Oui (12 imams) | Non (les Compagnons sont justes mais pas infaillibles) |
-| **Infaillibilité des Compagnons** | Non | Justice, pas infaillibilité |
+Adh-Dhahabī juge cette chaîne authentique, et note que deux de ses rapporteurs, Sālim et Ibn Fuḍayl, étaient eux-mêmes chiites (*Tārīkh al-Islām*).
 
 ---
 
-## ⚖️ Partie 3 : Les Différences Juridiques
+## 💚 Ahl al-Bayt chez Ahl as-Sunna
 
-### 1. Dans la Prière
+À Khumm, entre La Mecque et Médine, le Prophète ﷺ a dit :
 
-| Question | Madhab Ja'fari | Les Quatre Madhabs |
-|----------|---------------|-------------------|
-| **Adhan** | Ajoute "Hayya 'ala khayr al-'amal" | Ne l'ajoute pas |
-| **Position des mains** | Bras le long du corps | Mains croisées (chez la majorité) |
-| **Prosternation** | Sur la turba (morceau d'argile) | Sur tout ce qui est pur |
-| **Combinaison** | Combine toujours dhuhr et 'asr | Uniquement en voyage et pluie |
-| **Prière du vendredi** | Non obligatoire en l'absence de l'Imam | Obligatoire |
+> **« وَأَنَا تَارِكٌ فِيكُمْ ثَقَلَيْنِ أَوَّلُهُمَا كِتَابُ اللَّهِ فِيهِ الْهُدَى وَالنُّورُ فَخُذُوا بِكِتَابِ اللَّهِ وَاسْتَمْسِكُوا بِهِ … وَأَهْلُ بَيْتِي أُذَكِّرُكُمُ اللَّهَ فِي أَهْلِ بَيْتِي »**
+>
+> *« Je laisse parmi vous deux choses de poids : la première est le Livre d'Allah, où se trouvent la guidée et la lumière ; prenez donc le Livre d'Allah et attachez-vous-y… Et les gens de ma maison : je vous rappelle Allah au sujet des gens de ma maison. »*
+>
+> — **[Muslim (2408)]**
 
-### 2. Dans la Purification
+Zayd ibn Arqam, qui rapporte ce discours, précise que les épouses du Prophète ﷺ sont des gens de sa maison, et que les gens de sa maison sont aussi ceux à qui l'aumône est interdite après lui : *« la famille de 'Alī, la famille de 'Aqīl, la famille de Ja'far et la famille d'al-'Abbās »*.
 
-| Question | Madhab Ja'fari | Les Quatre Madhabs |
-|----------|---------------|-------------------|
-| **Essuyage sur les chaussettes** | Non permis | Permis |
-| **Essuyage des pieds** | Essuie au lieu de laver | Lave |
-
-### 3. Dans la Zakat et le Jeûne
-
-| Question | Madhab Ja'fari | Les Quatre Madhabs |
-|----------|---------------|-------------------|
-| **Le Khums** | Obligatoire sur tout profit | Uniquement sur le butin |
-| **Rupture du jeûne** | Après disparition de la rougeur | Au coucher du soleil |
-
-### 4. Dans le Mariage
-
-| Question | Madhab Ja'fari | Les Quatre Madhabs |
-|----------|---------------|-------------------|
-| **Mariage temporaire (Mut'a)** | Licite | Interdit (abrogé) |
-| **Divorce** | En présence de deux témoins | Sans témoins |
+| Comment Ahl as-Sunna honorent Ahl al-Bayt | Source |
+|-------------------------------------------|--------|
+| 🤲 À chaque prière : *« Ô Allah, prie sur Muḥammad et sur la famille de Muḥammad »* | Al-Bukhārī 3370 |
+| 🤝 Abū Bakr : *« Par Celui qui tient mon âme dans Sa main, je préfère entretenir les liens avec la parenté du Messager d'Allah ﷺ plutôt qu'avec ma propre parenté. »* | Al-Bukhārī 3712 |
 
 ---
 
-## 🌍 Partie 4 : Répartition Géographique
+## ⚖️ Le Madhab Ja'farite : Trois Questions de Fiqh
 
-### 1. Pays à Majorité Chiite
+Le fiqh des Imamites (chiites duodécimains) porte le nom de Ja'far. Adh-Dhahabī, après avoir cité les écoles des imams, écrit que l'école de fiqh des Zaydites *« est comptée parmi les avis des gens d'innovation, comme celle des Imamites »* (*Siyar*, t. 8 p. 92). Voici trois questions où ce fiqh s'écarte des textes authentiques, telles que les exposent les savants d'Ahl as-Sunna. Deux fois sur trois, c'est 'Alī lui-même qui rapporte la Sunna.
 
-| Pays | Pourcentage Chiite |
-|------|-------------------|
-| **Iran** | 90-95% |
-| **Irak** | 60-65% |
-| **Bahreïn** | 65-75% |
-| **Azerbaïdjan** | 65-75% |
+### 1. Les pieds dans les ablutions
 
-### 2. Minorités Chiites Importantes
+> **﴿ فَاغْسِلُوا وُجُوهَكُمْ وَأَيْدِيَكُمْ إِلَى الْمَرَافِقِ وَامْسَحُوا بِرُءُوسِكُمْ وَأَرْجُلَكُمْ إِلَى الْكَعْبَيْنِ ﴾**
+>
+> *« lavez vos visages et vos mains jusqu'aux coudes; passez les mains mouillées sur vos têtes; et lavez-vous les pieds jusqu'aux chevilles »*
+>
+> — **[Al-Ma'idah : 6]**
 
-| Pays | Pourcentage Chiite |
-|------|-------------------|
-| **Liban** | 27-35% |
-| **Koweït** | 20-25% |
-| **Arabie Saoudite** | 10-15% |
-| **Pakistan** | 10-15% |
+'Abd Allāh ibn 'Amr raconte : pendant un voyage, le Prophète ﷺ les rejoignit alors que l'heure de la prière les pressait ; ils faisaient leurs ablutions et se mirent à essuyer leurs pieds. Il cria de sa voix la plus forte, deux ou trois fois :
 
-### 3. Centres Religieux
+> **« وَيْلٌ لِلأَعْقَابِ مِنَ النَّارِ »**
+>
+> *« Malheur aux talons, à cause du Feu ! »*
+>
+> — **[Al-Bukhari (60)]**
 
-| Centre | Importance |
-|--------|------------|
-| **Qom (Iran)** | La grande Hawza (séminaire) |
-| **Najaf (Irak)** | Tombeau de l'Imam Ali |
-| **Karbala (Irak)** | Tombeau de l'Imam Husayn |
-| **Mashhad (Iran)** | Tombeau de l'Imam Rida |
+An-Nawawī en conclut : laver les pieds est obligatoire, les essuyer ne suffit pas, et aucune divergence n'est établie de la part de quelqu'un dont l'avis compte ; *« les chiites ont dit : il faut les essuyer »* (*Sharḥ Ṣaḥīḥ Muslim*, t. 3 p. 129).
 
----
+### 2. L'essuyage sur les khuffs
 
-## 🤝 Partie 5 : Points de Convergence
+Shurayḥ ibn Hāni' alla interroger 'Ā'isha sur l'essuyage des chaussons de cuir (khuffs). Elle répondit : *« Va voir le fils d'Abū Ṭālib et demande-lui : il voyageait avec le Messager d'Allah ﷺ. »* 'Alī répondit :
 
-### 1. Croyances Communes
+> **« جَعَلَ رَسُولُ اللَّهِ صلى الله عليه وسلم ثَلاَثَةَ أَيَّامٍ وَلَيَالِيَهُنَّ لِلْمُسَافِرِ وَيَوْمًا وَلَيْلَةً لِلْمُقِيمِ »**
+>
+> *« Le Messager d'Allah ﷺ a fixé trois jours et leurs nuits pour le voyageur, et un jour et une nuit pour le résident. »*
+>
+> — **[Muslim (276)]**
 
-<div class="quote-box">
+An-Nawawī : tous ceux dont l'avis compte s'accordent à permettre cet essuyage, en voyage comme chez soi ; *« seuls les chiites et les khārijites l'ont rejeté, et leur désaccord ne compte pas »* (*Sharḥ Ṣaḥīḥ Muslim*, t. 3 p. 164).
 
-**Sunnites et Chiites s'accordent sur :**
+### 3. Le mariage temporaire (mut'a)
 
-✅ Le Tawhid : Il n'y a de dieu qu'Allah
-✅ La Prophétie : Muhammad ﷺ est le sceau des prophètes
-✅ Le Coran : Le Livre préservé d'Allah
-✅ Les cinq piliers de l'Islam
-✅ La foi aux anges, livres, messagers et au Jour Dernier
+C'est encore 'Alī qui rapporte :
 
-</div>
+> **« أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم نَهَى عَنْ مُتْعَةِ النِّسَاءِ يَوْمَ خَيْبَرَ، وَعَنْ أَكْلِ الْحُمُرِ الإِنْسِيَّةِ »**
+>
+> *« Le Messager d'Allah ﷺ a interdit le mariage temporaire le jour de Khaybar, ainsi que la viande des ânes domestiques. »*
+>
+> — **[Al-Bukhari (4216) et Muslim (1407)]**
 
-### 2. Fiqh Commun
-
-| Domaine | Taux d'Accord |
-|---------|--------------|
-| **Adorations** | 80-90% |
-| **Transactions** | 85-95% |
-| **Statut personnel** | 70-80% |
-| **Droit pénal** | 85-90% |
-
-### 3. Respect d'Ahl al-Bayt
-
-<div class="quote-box">
-
-**Les Sunnites aiment Ahl al-Bayt :**
-
-« Je laisse parmi vous deux choses de poids : la première est le Livre d'Allah, où se trouvent la guidée et la lumière ; prenez le Livre d'Allah et attachez-vous-y… Et les gens de ma maison : je vous rappelle Allah au sujet des gens de ma maison. » (trois fois)
-*[Muslim 2408]*
-
-Les Sunnites :
-- Aiment Ahl al-Bayt
-- Prient pour eux dans le tashahhud
-- Étudient leur biographie
-- Disent "Que Dieu les agrée"
-
-</div>
+Et Sabra al-Juhanī a entendu le Prophète ﷺ dire : *« Je vous avais permis le mariage temporaire, et Allah l'a interdit jusqu'au Jour de la Résurrection »* (Muslim 1406). Le Qāḍī 'Iyāḍ, cité par an-Nawawī, rapporte ensuite le consensus de *« tous les savants »* sur cette interdiction, *« sauf les Rāfiḍa »*, nom que les savants sunnites donnent aux Imamites (*Sharḥ Ṣaḥīḥ Muslim*, t. 9 p. 181).
 
 ---
 
-## ⚠️ Partie 6 : Points de Divergence
+## 🌿 Les Compagnons
 
-### 1. Différences Doctrinales
+Ja'far aimait Abū Bakr et 'Umar. C'est la voie que le Coran décrit :
 
-| Question | Position Sunnite | Position Chiite |
-|----------|-----------------|-----------------|
-| **L'Imamat** | Consultation / Choix | Désignation divine |
-| **L'Infaillibilité** | Pour les prophètes seulement | Pour les prophètes et les imams |
-| **Les Compagnons** | Tous justes | Nuancé |
-| **Le Mahdi** | Naîtra | Muhammad ibn al-Hassan (né et occulté) |
+> **﴿ وَالسَّابِقُونَ الْأَوَّلُونَ مِنَ الْمُهَاجِرِينَ وَالْأَنْصَارِ وَالَّذِينَ اتَّبَعُوهُمْ بِإِحْسَانٍ رَضِيَ اللَّهُ عَنْهُمْ وَرَضُوا عَنْهُ ﴾**
+>
+> *« Les tout premiers [croyants] parmi les Emigrés et les Auxiliaires et ceux qui les ont suivis dans un beau comportement, Allah les agrée, et ils L'agréent »*
+>
+> — **[At-Tawbah : 100]**
 
-### 2. Position des Sunnites
+> **﴿ رَبَّنَا اغْفِرْ لَنَا وَلِإِخْوَانِنَا الَّذِينَ سَبَقُونَا بِالْإِيمَانِ وَلَا تَجْعَلْ فِي قُلُوبِنَا غِلًّا لِلَّذِينَ آمَنُوا ﴾**
+>
+> *« Seigneur, pardonne-nous, ainsi qu'à nos frères qui nous ont précédés dans la foi; et ne mets dans nos cœurs aucune rancœur pour ceux qui ont cru »*
+>
+> — **[Al-Hashr : 10]**
 
-<div class="quote-box">
+Et le Prophète ﷺ a dit :
 
-**Position équilibrée :**
+> **« لاَ تَسُبُّوا أَصْحَابِي، فَلَوْ أَنَّ أَحَدَكُمْ أَنْفَقَ مِثْلَ أُحُدٍ ذَهَبًا مَا بَلَغَ مُدَّ أَحَدِهِمْ وَلاَ نَصِيفَهُ »**
+>
+> *« N'insultez pas mes Compagnons : si l'un de vous dépensait l'équivalent du mont Uḥud en or, il n'atteindrait pas la poignée de l'un d'eux, ni même la moitié. »*
+>
+> — **[Al-Bukhari (3673)]**
 
-1. **Les Chiites sont musulmans** - Ils témoignent de la shahada
-2. **Nous divergeons avec eux** - Sur des questions doctrinales et juridiques
-3. **Nous les respectons** - Comme frères en humanité et en Islam
-4. **Nous dialoguons avec eux** - Nous ne les excommunions ni ne les combattons
-5. **Nous coopérons avec eux** - Dans les intérêts communs
-
-</div>
-
-### 3. Mise en Garde contre l'Excès
-
-| Du côté Sunnite | Du côté Chiite |
-|-----------------|----------------|
-| Ne pas excommunier les Chiites en bloc | Ne pas insulter les Compagnons |
-| Ne pas verser leur sang | Ne pas attaquer Aïcha |
-| Respecter leurs savants | Respecter Abu Bakr et Umar |
+> 💡 Pour la croyance des Imamites et la réponse d'Ahl as-Sunna, voir le cours « Les Courants Dissidents et Réfutations », leçon 7.
 
 ---
 
-## 💬 Partie 7 : Efforts de Rapprochement
+## 🎯 Exercice : Que Faire ?
 
-### 1. Institutions de Rapprochement
+### Cas 1 : Quelqu'un te dit : « Ja'far aṣ-Ṣādiq est l'imam des chiites, pas le nôtre »
 
-| Institution | Siège |
-|-------------|-------|
-| **Dar al-Taqrib entre les madhabs** | Le Caire (1947) |
-| **Forum Mondial du Rapprochement** | Téhéran |
-| **Message d'Amman** | Jordanie (2004) |
+<details>
+<summary>📜 Cliquez pour la réponse</summary>
 
-### 2. Fatawas Importantes
+**Les imams d'Ahl as-Sunna ont appris auprès de lui.** Mālik, Abū Ḥanīfa, Sufyān ath-Thawrī et Shu'ba ont rapporté de lui ; Yaḥyā ibn Ma'īn et ash-Shāfi'ī le jugent digne de confiance ; et Muslim a placé dans son *Ṣaḥīḥ* le récit du pèlerinage qu'il transmet de son père (Muslim 1218).
 
-<div class="quote-box">
+</details>
 
-**Fatwa du Sheikh d'Al-Azhar Mahmud Shaltut (1959) :**
+### Cas 2 : On t'affirme que Ja'far reniait Abū Bakr et 'Umar
 
-« Le madhab ja'fari, connu sous le nom de madhab imamite duodécimain, est un madhab selon lequel il est licite d'adorer légalement, comme les autres madhabs sunnites. »
+<details>
+<summary>📜 Cliquez pour la réponse</summary>
 
-**Importance :** Reconnaissance officielle du madhab ja'fari comme madhab islamique reconnu.
+**C'est l'inverse qui est rapporté, par une chaîne authentique.** *« Aime-les et désavoue leurs ennemis : ils furent deux imams de la guidée »*, puis : *« Abū Bakr est mon aïeul »* (*Siyar*, t. 6 p. 258 ; jugée authentique par adh-Dhahabī).
 
-</div>
+</details>
 
-### 3. Étapes Pratiques
+### Cas 3 : On te présente le mariage temporaire comme une pratique d'Ahl al-Bayt
 
-| Étape | Objectif |
-|-------|----------|
-| **Connaissance** | Connaître l'autre tel qu'il est |
-| **Dialogue** | Comprendre les points de divergence |
-| **Coopération** | Sur les causes communes |
-| **Respect** | Rejeter l'excommunication et la violence |
+<details>
+<summary>📜 Cliquez pour la réponse</summary>
 
----
+**C'est 'Alī lui-même qui en rapporte l'interdiction** : *« Le Messager d'Allah ﷺ a interdit le mariage temporaire le jour de Khaybar »* (al-Bukhārī 4216). Le Prophète ﷺ a dit qu'Allah l'a interdit *« jusqu'au Jour de la Résurrection »* (Muslim 1406).
 
-## 📋 Résumé pour le Musulman Sunnite
+</details>
 
-### Ce que vous devez savoir
+### Cas 4 : Tu veux exprimer ton amour pour Ahl al-Bayt
 
-1. Les Chiites sont musulmans, ils témoignent de la shahada
-2. Nous divergeons avec eux sur des questions mais nous nous accordons sur plus
-3. L'Imam Ja'far al-Sadiq est un savant respecté par les Sunnites et les Chiites
-4. L'excommunication et la violence sont rejetées
+<details>
+<summary>📜 Cliquez pour la réponse</summary>
 
-### Ce que vous devez faire
+**Tu le fais déjà à chaque prière** : *« Ô Allah, prie sur Muḥammad et sur la famille de Muḥammad »* (al-Bukhārī 3370). Et souviens-toi de la recommandation du Prophète ﷺ : *« je vous rappelle Allah au sujet des gens de ma maison »* (Muslim 2408).
 
-1. Apprendre sur l'autre de sources fiables
-2. Dialoguer avec politesse et respect
-3. Se concentrer sur les points communs
-4. Rejeter le fanatisme des deux côtés
-
-### Ce que vous devez éviter
-
-1. L'excommunication générale des Chiites
-2. Propager la haine et l'hostilité
-3. L'ignorance de votre propre madhab d'abord
-4. Le fanatisme aveugle
+</details>
 
 ---
 
-## 🎯 Conclusion
+## 💭 Réflexion
 
-| Point | Position |
-|-------|----------|
-| **Les Chiites** | Musulmans, nous divergeons et respectons |
-| **Ja'far al-Sadiq** | Imam respecté par tous |
-| **Différences juridiques** | Existent mais l'accord est plus grand |
-| **Rapprochement** | Nécessaire pour l'unité |
-
-<div class="quote-box">
-
-**« Notre divergence dans les branches ne corrompt pas notre affection dans les fondements. Nous sommes une seule communauté, notre Prophète est un, et notre Coran est un. »**
-
-</div>
+Jābir, Compagnon aveugle, pose la main sur la poitrine du jeune Muḥammad al-Bāqir. Ce garçon transmet à son fils Ja'far le récit du pèlerinage ; Ja'far l'enseigne, et les imams d'Ahl as-Sunna l'apprennent de lui. Compagnons et gens de la maison du Prophète ﷺ ne forment pas deux camps : ils forment une même chaîne, par laquelle la Sunna nous est parvenue. Aimer Ahl al-Bayt, c'est les aimer comme Ja'far aimait Abū Bakr.
 
 ---
 
-والله الموفق والهادي إلى سواء السبيل
+## 📚 Résumé
+
+| Point | À retenir |
+|-------|-----------|
+| 👤 Ja'far aṣ-Ṣādiq | Imam de Médine (80-148), maître de Mālik et d'Abū Ḥanīfa, jugé digne de confiance |
+| 🤍 Abū Bakr et 'Umar | *« Deux imams de la guidée »* (Ja'far, chaîne authentique) |
+| 💚 Ahl al-Bayt | Honorés à chaque prière (al-Bukhārī 3370 ; Muslim 2408) |
+| ⚖️ Le fiqh ja'farite | S'écarte des textes : pieds (al-Bukhārī 60), khuffs (Muslim 276), mut'a (al-Bukhārī 4216) |
+| 🌿 Les Compagnons | ﴿ Allah les agrée, et ils L'agréent ﴾ [At-Tawbah : 100] |
+
+---
+
+## 📚 Sources et Références
+
+| Ouvrage | Auteur |
+|---------|--------|
+| **Sahih Al-Bukhari** — n° 60, 3370, 3673, 3712 et 4216 | Imam Al-Bukhari |
+| **Sahih Muslim** — n° 276, 1218, 1406, 1407 et 2408 | Imam Muslim |
+| **Siyar A'lām an-Nubalā'** — t. 6 p. 255-269 et t. 8 p. 92 | adh-Dhahabī |
+| **Tārīkh al-Islām** | adh-Dhahabī |
+| **Sharḥ Ṣaḥīḥ Muslim** — t. 3 p. 129 et 164, t. 9 p. 181 | an-Nawawī |
 `;

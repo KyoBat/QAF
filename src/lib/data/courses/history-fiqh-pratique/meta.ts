@@ -14,9 +14,9 @@ export const historyFiqhPratiqueMeta: CourseMeta = {
     en: 'Practical Fiqh: Living Your Faith Daily',
   },
   description: {
-    fr: 'Comment choisir et vivre selon un madhab au 21ᵉ siècle ? Découvrez aussi les écoles disparues et le dialogue inter-madhab.',
-    ar: 'كيف تختار وتعيش وفق مذهب في القرن الحادي والعشرين؟ اكتشف أيضًا المذاهب المندثرة والحوار بين المذاهب.',
-    en: 'How to choose and live according to a madhab in the 21st century? Also discover extinct schools and inter-madhab dialogue.',
+    fr: "Choisir une école de fiqh et la vivre au 21ᵉ siècle, rester frères malgré les divergences, les écoles disparues, et Ja'far aṣ-Ṣādiq vu par Ahl as-Sunna : d'après le Coran, la Sunna authentique et les ouvrages des savants.",
+    ar: 'اختيار المذهب الفقهي والعيش وفقه في القرن الحادي والعشرين، والأخوّة مع الخلاف، والمذاهب المندثرة، وجعفر الصادق عند أهل السنة: من القرآن والسنة الصحيحة وكتب العلماء.',
+    en: "Choosing a school of fiqh and living by it in the 21st century, brotherhood despite disagreement, the extinct schools, and Ja'far aṣ-Ṣādiq as seen by Ahl as-Sunna: from the Qur'an, the authentic Sunna and the books of the scholars.",
   },
   category: 'fiqh',
   level: 'intermediate',

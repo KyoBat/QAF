@@ -1,299 +1,153 @@
 /**
  * Leçon 22 : Les Madhahib Disparus
+ * Contenu en français : scène authentique, faits lus dans le Siyar d'adh-Dhahabī et la Muqaddima
  */
 
 export const content = `# 📚 Les Madhahib Disparus
 
-> **Il y avait plus de quatre madhabs**
+> De Médine, l'imam Mālik écrit à al-Layth ibn Sa'd, l'imam de l'Égypte. Dans sa lettre, il lui dit : *« Et toi, avec ton rang d'imam, ton mérite, ta place auprès des gens de ton pays, le besoin qu'ont de toi ceux qui t'entourent, et la confiance qu'ils ont en ce qui leur vient de toi… »* Plus tard, ash-Shāfi'ī dira : *« Al-Layth était plus savant en fiqh que Mālik, sauf que ses disciples ne l'ont pas porté. »* (adh-Dhahabī, *Siyar A'lām an-Nubalā'*, t. 8 p. 156)
+
+Mālik lui-même saluait l'imam de l'Égypte. Pourtant, qui se dit aujourd'hui « laythite » ? Cette leçon raconte les écoles qui se sont éteintes, et pourquoi.
 
 ---
 
-## 📖 Introduction
+## 🏛️ Plus de Quatre Imams
 
-Les quatre madhabs ne sont pas les seuls dans l'histoire de l'Islam. Il y avait des dizaines d'écoles juridiques qui ont disparu pour diverses raisons. Cette leçon passe en revue les plus importantes.
+Adh-Dhahabī dresse la liste de ceux que l'on suivait dans le fiqh (*Siyar*, t. 8 p. 91). Il commence par les Compagnons, *« à condition que la chaîne jusqu'à eux soit établie »*, puis génération après génération :
 
----
+| Génération | Quelques imams cités par adh-Dhahabī |
+|------------|--------------------------------------|
+| 🌱 Les Successeurs | 'Alqama, Masrūq, Sa'īd ibn al-Musayyib, al-Ḥasan, Ibn Sīrīn, Ibrāhīm an-Nakha'ī |
+| 🌳 Le IIᵉ siècle | Abū Ḥanīfa, Mālik, al-Awzā'ī, Ibn Jurayj, Sufyān ath-Thawrī, Shu'ba, al-Layth |
+| 📖 La génération suivante | Ash-Shāfi'ī, Abū 'Ubayd, Aḥmad, Isḥāq, Abū Thawr |
+| ✍️ Puis | Al-Muzanī, al-Bukhārī, Dāwūd ibn 'Alī, Ismā'īl al-Qāḍī |
+| 📜 Puis | Ibn Jarīr aṭ-Ṭabarī, Ibn Khuzayma, Ibn al-Mundhir, aṭ-Ṭaḥāwī |
 
-## 📖 Partie 1 : Pourquoi ces Madhabs ont-ils Disparu ?
-
-### 1. Facteurs de Survie
-
-| Facteur | Comment a-t-il aidé ? |
-|---------|----------------------|
-| **Codification précoce** | Les livres du madhab ont été préservés et publiés |
-| **Étudiants brillants** | Ils ont transmis le madhab aux générations |
-| **Soutien de l'État** | Les États ont adopté certains madhabs |
-| **Diffusion géographique** | Le madhab s'est répandu dans de vastes régions |
-
-### 2. Causes de Disparition
-
-| Cause | Comment a-t-elle affecté ? |
-|-------|---------------------------|
-| **Manque de codification** | Les livres du madhab ont été perdus |
-| **Mort des disciples** | Ils n'ont pas transmis le madhab |
-| **Absence de soutien** | Aucun État ne l'a adopté |
-| **Limitation géographique** | Il est resté dans une région limitée |
+Après eux, écrit-il, *« l'effort d'interprétation diminua, on rédigea des abrégés, et les juristes s'en tinrent au suivi »*.
 
 ---
 
-## 🏛️ Partie 2 : Le Madhab d'Al-Awza'i
+## 📉 Qui a Disparu, et Quand
 
-### 1. Qui était Al-Awza'i ?
+Adh-Dhahabī poursuit :
 
-| Information | Détails |
-|-------------|---------|
-| **Nom** | Abd al-Rahman ibn Amr al-Awza'i |
-| **Naissance** | 88 H (707) - Baalbek |
-| **Décès** | 157 H (774) - Beyrouth |
-| **Région** | Sham (Syrie, Liban) |
-| **Titre** | Imam du peuple du Sham |
+> **« وكذلك اشتهر مذهب الأوزاعي مدة، وتلاشى أصحابه، وتفانوا. وكذلك مذهب سفيان وغيره ممن سمينا، ولم يبق اليوم إلا هذه المذاهب الأربعة »**
+>
+> *« De même, l'école d'al-Awzā'ī fut célèbre un temps, puis ses disciples s'effacèrent et s'éteignirent. De même l'école de Sufyān et d'autres que nous avons nommés : il ne reste aujourd'hui que ces quatre écoles. »*
+>
+> — adh-Dhahabī, *Siyar A'lām an-Nubalā'*, t. 8 p. 92
 
-### 2. Sa Stature Scientifique
+| École | Ce qu'en dit adh-Dhahabī |
+|-------|--------------------------|
+| **Al-Awzā'ī** | Célèbre un temps, puis ses disciples s'éteignirent |
+| **Sufyān ath-Thawrī** | Le même sort |
+| **Abū Thawr** | Ses disciples disparurent après l'an 300 |
+| **Dāwūd** | Il n'en resta qu'un petit nombre |
+| **Ibn Jarīr aṭ-Ṭabarī** | Elle dura jusqu'après l'an 400 |
 
-<div class="quote-box">
-
-**On a dit de lui :**
-
-**Malik :** « Al-Awza'i est un imam à suivre. »
-
-**Al-Shafi'i :** « Je n'ai vu personne dont le fiqh ressemble plus à son hadith qu'al-Awza'i. »
-
-**Sufyan al-Thawri :** « Al-Awza'i était l'imam de son époque. »
-
-</div>
-
-### 3. Sa Méthodologie Juridique
-
-| Source | Description |
-|--------|-------------|
-| **Coran et Sunna** | Attachement strict aux deux |
-| **Consensus du Sham** | Le considère comme preuve (comme Malik avec Médine) |
-| **Raison** | L'utilise par nécessité |
-| **Blocage des prétextes** | Interdit ce qui mène au haram |
-
-### 4. Pourquoi a-t-il Disparu ?
-
-<div class="scene-box">
-
-**📜 Histoire de la disparition :**
-
-Le madhab d'al-Awza'i était **le madhab officiel du Sham et de l'Andalousie** pendant des siècles.
-
-Mais :
-1. Le madhab shafiite est entré au Sham (4ᵉ siècle H)
-2. Le madhab malikite est entré en Andalousie avec Ziyad ibn Abd al-Rahman
-3. Al-Awza'i n'avait pas d'étudiants du calibre des Quatre
-
-**Résultat :** Le madhab a disparu progressivement vers le 5ᵉ siècle H.
-
-</div>
+Ibn Khaldūn dit la même chose (*al-Muqaddima*) : **« ووقف التقليد في الأمصار عند هؤلاء الأربعة ودرس المقلدون لمن سواهم »** — *« Dans les grandes villes, on s'arrêta à ces quatre, et ceux qui suivaient les autres disparurent. »*
 
 ---
 
-## ⚖️ Partie 3 : Le Madhab Zahirite
+## 👤 Portraits d'Imams
 
-### 1. Qui était Ibn Hazm ?
+### 🌊 Al-Awzā'ī (88-157)
 
-| Information | Détails |
-|-------------|---------|
-| **Nom** | Ali ibn Ahmad ibn Sa'id ibn Hazm |
-| **Naissance** | 384 H (994) - Cordoue |
-| **Décès** | 456 H (1064) - Andalousie |
-| **Titre** | Ibn Hazm al-Zahiri |
-| **Fondateur** | Dawud ibn Ali al-Zahiri (270 H) |
+Adh-Dhahabī l'appelle *« shaykh al-islām, le savant des gens du Shām »*. Il vécut à Damas, puis s'installa à Beyrouth pour garder la frontière, jusqu'à sa mort (*Siyar*, t. 7 p. 107). Son école fut, selon adh-Dhahabī, *« célèbre un temps »*.
 
-### 2. La Méthodologie Zahirite
+### 🌿 Al-Layth ibn Sa'd (m. 175)
 
-| Principe | Application |
-|----------|-------------|
-| **Prise du sens apparent du texte** | Pas d'interprétation sans preuve |
-| **Rejet du qiyas** | L'analogie n'est pas une preuve |
-| **Rejet de l'istihsan** | Pas de place pour l'opinion |
-| **Arrêt aux textes** | Ce qui n'a pas de texte est permis par défaut |
+L'imam de l'Égypte, salué par Mālik dans sa lettre. Ash-Shāfi'ī disait aussi, d'après Ḥarmala : *« Al-Layth suivait les récits plus fidèlement que Mālik »* ; et Yaḥyā ibn Bukayr : *« Al-Layth était plus savant en fiqh que Mālik, mais c'est à Mālik qu'est allée la faveur. »* (*Siyar*, t. 8 p. 156)
 
-### 3. Le Livre Al-Muhalla
+### 🕯️ Sufyān ath-Thawrī (m. 161)
 
-<div class="quote-box">
+Shu'ba l'appelait *« le commandeur des croyants dans le hadith »*, et Sufyān ibn 'Uyayna disait : *« Je n'ai pas vu d'homme plus savant du licite et de l'illicite que Sufyān ath-Thawrī. »* (*Siyar*, t. 7 p. 238)
 
-**Le plus grand livre du madhab zahirite :**
+### 📏 Dāwūd ibn 'Alī (m. 270) et Ibn Ḥazm (384-456)
 
-Le livre **« Al-Muhalla bi'l-Athar »** d'Ibn Hazm :
-- 11 volumes
-- Couvre toutes les questions de fiqh
-- Réfute les autres madhabs
-- S'appuie uniquement sur le Coran, la Sunna et le consensus
+Dāwūd, surnommé aẓ-Ẓāhirī (*Siyar*, t. 13 p. 97), a donné son nom à l'école qui s'en tient au sens apparent des textes. Adh-Dhahabī la juge ainsi :
 
-**Il reste une référence importante pour le fiqh comparé.**
+> **« ولا بأس بمذهب داود، وفيه أقوال حسنة، ومتابعة للنصوص، مع أن جماعة من العلماء لا يعتدون بخلافه، وله شذوذ في مسائل شانت مذهبه »**
+>
+> *« Il n'y a pas de mal dans l'école de Dāwūd : elle a de bons avis et suit les textes. Mais un groupe de savants ne tient pas compte de son désaccord, et il a sur certaines questions des avis isolés qui ont terni son école. »*
+>
+> — adh-Dhahabī, *Siyar A'lām an-Nubalā'*, t. 8 p. 92
 
-</div>
+Deux siècles plus tard, à Cordoue, Ibn Ḥazm penche d'abord vers l'école d'ash-Shāfi'ī, puis adopte l'avis des gens du Ẓāhir : il *« le mit en ordre, le défendit, et y resta jusqu'à sa mort »* (Ibn Ḥayyān, cité dans le *Siyar*, t. 18 p. 200). Adh-Dhahabī rapporte ce que disait 'Izz ad-Dīn ibn 'Abd as-Salām : *« Je n'ai pas vu, parmi les livres de l'islam, d'ouvrage de science comme al-Muḥallā d'Ibn Ḥazm et al-Mughnī du shaykh Muwaffaq ad-Dīn. »* (*Siyar*, t. 18 p. 193)
 
-### 4. Pourquoi a-t-il Disparu ?
+### 📜 Ibn Jarīr aṭ-Ṭabarī (m. 310)
 
-| Cause | Détail |
-|-------|--------|
-| **Rigueur de la méthode** | Le rejet du qiyas a rendu l'application difficile |
-| **Sévérité d'Ibn Hazm** | Beaucoup l'ont rejeté à cause de son style |
-| **Absence de soutien** | Aucun État ne l'a adopté |
-| **Peu de disciples** | Ne s'est pas répandu après l'Andalousie |
+Adh-Dhahabī le compte parmi les imams que l'on suivait, et son école dura jusqu'après l'an 400. Il mourut à Bagdad en 310 et fut enterré dans sa maison (*Siyar*, t. 14 p. 282).
 
 ---
 
-## 📿 Partie 4 : Le Madhab de Sufyan al-Thawri
+## 💡 Pourquoi Quatre ont Survécu
 
-### 1. Qui était Sufyan al-Thawri ?
+| Raison | Ce qu'en disent les savants |
+|--------|-----------------------------|
+| 👥 Les disciples | Al-Layth était plus savant en fiqh que Mālik, *« sauf que ses disciples ne l'ont pas porté »* (ash-Shāfi'ī) |
+| 🐪 Les voyages | Les Maghrébins voyageaient vers Médine, *« la maison du savoir »* : ils suivirent Mālik (Ibn Khaldūn) |
+| 📚 Les livres et les cours | Les disciples d'Abū Ḥanīfa côtoyaient les califes abbassides, *« et leurs ouvrages et leurs débats se multiplièrent »* (Ibn Khaldūn) |
+| 🏰 Le pouvoir | Sous les Fatimides, le fiqh d'Ahl as-Sunna s'effaça d'Égypte ; il revint avec Ṣalāḥ ad-Dīn (Ibn Khaldūn) |
 
-| Information | Détails |
-|-------------|---------|
-| **Nom** | Sufyan ibn Sa'id al-Thawri |
-| **Naissance** | 97 H (716) - Kufa |
-| **Décès** | 161 H (778) - Bassora |
-| **Titre** | Commandeur des Croyants dans le Hadith |
-| **Région** | Irak |
-
-### 2. Sa Stature
-
-<div class="quote-box">
-
-**On a dit de lui :**
-
-**Shu'ba :** « Sufyan est le Commandeur des Croyants dans le Hadith. »
-
-**Ibn al-Mubarak :** « J'ai écrit de mille cheikhs et je n'ai pas écrit de meilleur que Sufyan. »
-
-**Ahmad ibn Hanbal :** « Personne ne le précède dans mon cœur. »
-
-</div>
-
-### 3. Sa Méthodologie
-
-| Source | Description |
-|--------|-------------|
-| **Hadith** | Strict dans son acceptation |
-| **Piété scrupuleuse** | Prend toujours le plus prudent |
-| **Ascétisme** | Préfère l'abstention à l'action |
-| **Opposition au pouvoir** | A refusé la judicature plusieurs fois |
-
-### 4. Pourquoi a-t-il Disparu ?
-
-- **Sufyan a fui la judicature** et ne s'est pas établi
-- **Son fiqh n'a pas été codifié** comme les Quatre Imams
-- **Ses disciples ont rejoint d'autres madhabs** (comme Ahmad qui a étudié avec lui)
+> 💡 Une école ne survit pas seulement par la valeur de son imam : elle vit par ceux qui l'apprennent, l'enseignent et l'écrivent.
 
 ---
 
-## 📖 Partie 5 : Le Madhab d'Al-Tabari
+## 🎯 Exercice : Que Faire ?
 
-### 1. Qui était Al-Tabari ?
+### Cas 1 : Quelqu'un te dit : « Si leurs écoles ont disparu, c'est qu'ils avaient tort »
 
-| Information | Détails |
-|-------------|---------|
-| **Nom** | Muhammad ibn Jarir al-Tabari |
-| **Naissance** | 224 H (839) - Tabaristan |
-| **Décès** | 310 H (923) - Bagdad |
-| **Renommée** | Le plus grand exégète et historien musulman |
+<details>
+<summary>📜 Cliquez pour la réponse</summary>
 
-### 2. Ses Réalisations
+**Ce n'est pas ce que disent les savants.** Adh-Dhahabī compte al-Awzā'ī, Sufyān, al-Layth et aṭ-Ṭabarī parmi les imams que l'on suivait, et ash-Shāfi'ī jugeait al-Layth plus savant en fiqh que Mālik. Son école s'est éteinte parce que *« ses disciples ne l'ont pas porté »*.
 
-| Livre | Description |
-|-------|-------------|
-| **Tafsir al-Tabari** | Le plus grand tafsir par la tradition |
-| **Tarikh al-Tabari** | L'histoire islamique la plus complète |
-| **Ikhtilaf al-Fuqaha** | Encyclopédie de fiqh comparé |
+</details>
 
-### 3. Son Madhab Juridique
+### Cas 2 : Tu te demandes ce que tu peux faire, toi, pour que la science ne disparaisse pas
 
-<div class="quote-box">
+<details>
+<summary>📜 Cliquez pour la réponse</summary>
 
-**Le madhab d'al-Tabari :**
+**Apprendre, puis transmettre.** Le Prophète ﷺ a dit : *« Transmettez de ma part, ne serait-ce qu'un verset »* (al-Bukhārī 3461). Et il a prévenu qu'Allah enlève la science *« en reprenant les savants »* (al-Bukhārī 100). Les écoles qui ont survécu sont celles que des élèves ont portées.
 
-- Il était au début **shafiite**
-- Puis il a fondé **son propre madhab** (le madhab Jariri)
-- Combine **hadith et raison**
-- A des ijtihads qui contredisent les Quatre
+</details>
 
-</div>
+### Cas 3 : Tu lis dans un livre un avis d'Ibn Ḥazm différent de celui de ton école
 
-### 4. Pourquoi a-t-il Disparu ?
+<details>
+<summary>📜 Cliquez pour la réponse</summary>
 
-| Cause | Détail |
-|-------|--------|
-| **Sa renommée en tafsir et histoire** | A éclipsé son fiqh |
-| **Hostilité des Hanbalites** | Désaccords violents avec eux |
-| **Peu de disciples** | Ne s'est pas répandu hors de Bagdad |
+**C'est l'avis d'un grand savant, à connaître et à respecter**, et adh-Dhahabī reconnaît à l'école ẓāhirite *« de bons avis »*. Pour ta pratique, demande à un savant qui peut peser les preuves (leçon 1).
+
+</details>
 
 ---
 
-## 📊 Partie 6 : Autres Madhabs
+## 💭 Réflexion
 
-### 1. Madhabs des Tabi'in
-
-| Savant | Région | Cause de Disparition |
-|--------|--------|---------------------|
-| **Al-Hasan al-Basri** | Bassora | Ses disciples ont rejoint les Quatre |
-| **Ibrahim al-Nakha'i** | Kufa | Abu Hanifa a pris de lui et développé |
-| **'Ata ibn Abi Rabah** | La Mecque | N'a pas été codifié |
-| **Sa'id ibn al-Musayyab** | Médine | Malik a pris de lui et développé |
-
-### 2. Madhabs Considérables
-
-| Madhab | Fondateur | Vestiges |
-|--------|-----------|----------|
-| **Awza'i** | Al-Awza'i | Complètement disparu |
-| **Thawri** | Sufyan al-Thawri | Complètement disparu |
-| **Zahiri** | Dawud al-Zahiri | Quelques traces |
-| **Jariri** | Al-Tabari | Complètement disparu |
+Al-Layth était, selon ash-Shāfi'ī, plus savant en fiqh que Mālik. Pourtant son école s'est éteinte, faute de disciples pour la porter. La science ne vit pas seulement dans les livres : elle vit dans ceux qui l'apprennent et la transmettent. Chaque élève qui retient une leçon et l'enseigne à son tour en devient un maillon.
 
 ---
 
-## 💡 Partie 7 : Leçons à Retenir
+## 📚 Résumé
 
-### 1. Facteurs de Survie d'un Madhab
+| Point | À retenir |
+|-------|-----------|
+| 🏛️ Plus de quatre | Al-Awzā'ī, Sufyān, al-Layth, Dāwūd, aṭ-Ṭabarī… étaient aussi des imams suivis (adh-Dhahabī) |
+| 📉 Disparus | Leurs disciples se sont éteints ; il ne reste que quatre écoles (adh-Dhahabī, Ibn Khaldūn) |
+| 👥 La raison principale | *« Ses disciples ne l'ont pas porté »* (ash-Shāfi'ī, sur al-Layth) |
+| 📚 Ce qui fait vivre une école | Les disciples, les voyages d'étude, les livres, et parfois le pouvoir (Ibn Khaldūn) |
+| 🤲 Pour nous | Apprendre et transmettre (al-Bukhārī 3461) |
 
-| Facteur | Impact |
+---
+
+## 📚 Sources et Références
+
+| Ouvrage | Auteur |
 |---------|--------|
-| **Codification** | Préserve le savoir pour les générations |
-| **Disciples** | Ont répandu le madhab |
-| **Flexibilité** | S'est adapté au temps et au lieu |
-| **Soutien institutionnel** | Écoles et judicature |
-
-### 2. Valeur des Madhabs Disparus
-
-<div class="quote-box">
-
-**Malgré leur disparition :**
-
-- Leurs avis sont **préservés dans les livres de fiqh comparé**
-- Les savants les citent dans **les questions controversées**
-- Ils enrichissent **le fiqh islamique** par la pluralité des avis
-- Ils nous rappellent que **la vérité n'est pas le monopole** des Quatre
-
-</div>
-
-### 3. Les Imams étaient des Humains
-
-- Tous ont fait de l'ijtihad
-- Tous ont eu raison et se sont trompés
-- La survie n'est pas preuve de supériorité
-- La disparition n'est pas preuve de faiblesse
-
----
-
-## 🎯 Conclusion
-
-| Madhab | Fondateur | Raison de la Renommée | Cause de Disparition |
-|--------|-----------|----------------------|---------------------|
-| **Awza'i** | Al-Awza'i | Imam du Sham | Arrivée du Shafiite |
-| **Zahiri** | Dawud / Ibn Hazm | Rejet du qiyas | Rigueur |
-| **Thawri** | Sufyan | Piété | Manque de codification |
-| **Jariri** | Al-Tabari | Tafsir et histoire | Autre renommée |
-
-<div class="quote-box">
-
-**« Les madhabs disparus n'étaient pas erronés. C'étaient des ijtihads valides qui n'ont pas trouvé de porteurs pour les générations. »**
-
-</div>
-
----
-
-والله الموفق والهادي إلى سواء السبيل
+| **Sahih Al-Bukhari** — n° 100 et 3461 | Imam Al-Bukhari |
+| **Siyar A'lām an-Nubalā'** — t. 7, 8, 13, 14 et 18 | adh-Dhahabī |
+| **Al-Muqaddima** | Ibn Khaldūn |
 `;

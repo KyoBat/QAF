@@ -1,6 +1,6 @@
 /**
- * Leçon 023 : Le Madhab Ja'fari (Chiite)
- * الدرس الثالث والعشرون: المذهب الجعفري (الشيعي)
+ * Leçon 023 : Ja'far aṣ-Ṣādiq et le Madhab Ja'farite
+ * الدرس الثالث والعشرون: جعفر الصادق والمذهب الجعفري
  */
 
 import { content as contentFr } from './fr';
@@ -10,9 +10,9 @@ import { content as contentEn } from './en';
 export const lesson023 = {
   id: '023-madhab-jafari',
   title: {
-    fr: 'Le Madhab Ja\'fari (Chiite)',
-    ar: 'المذهب الجعفري (الشيعي)',
-    en: 'The Ja\'fari Madhab (Shia)'
+    fr: 'Ja\'far aṣ-Ṣādiq et le Madhab Ja\'farite',
+    ar: 'جعفر الصادق والمذهب الجعفري',
+    en: 'Ja\'far aṣ-Ṣādiq and the Ja\'fari Madhab'
   },
   duration: '30 min',
   order: 23,

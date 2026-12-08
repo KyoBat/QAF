@@ -15,9 +15,9 @@ export const lesson019 = {
     en: 'How to Choose a Madhab?'
   },
   description: {
-    fr: "Comment choisir entre les 4 écoles de jurisprudence islamique (madhab) : Malékite, Hanafite, Chafiéite, Hanbalite. Différences pratiques, répartition géographique et conseils concrets pour le musulman d'aujourd'hui.",
-    ar: "كيف تختار مذهبك الفقهي: المالكي، الحنفي، الشافعي، الحنبلي. الفروق العملية، التوزيع الجغرافي ونصائح للمسلم المعاصر.",
-    en: "How to choose between the 4 Islamic schools of jurisprudence: Maliki, Hanafi, Shafi'i, Hanbali. Practical differences, geographic distribution and guidance for the modern Muslim.",
+    fr: "Pourquoi suivre une école de fiqh (madhab) et comment la choisir : le refus de Mālik d'imposer le Muwaṭṭa', la carte des écoles selon Ibn Khaldūn, la parole des imams, et la facilité cherchée partout, condamnée par consensus.",
+    ar: "لماذا يُتَّبع المذهب الفقهي وكيف يُختار: إباء مالك أن يُحمل الناس على الموطأ، وخريطة المذاهب عند ابن خلدون، وأقوال الأئمة، وذمّ تتبع الرخص بالإجماع.",
+    en: "Why follow a school of fiqh (madhab) and how to choose it: Mālik's refusal to impose the Muwaṭṭa', the map of the schools according to Ibn Khaldūn, the words of the imams, and seeking the easiest opinion everywhere, condemned by consensus.",
   },
   duration: '30 min',
   order: 19,
