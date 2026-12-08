@@ -14,7 +14,7 @@ import rehypeRaw from 'rehype-raw'
 import { useLocale } from '@/components/providers'
 import { cn } from '@/lib/utils'
 import type { Lesson } from '@/lib/schemas'
-import { getMindMapForLesson, generationalChainData, getMethodData, allMethodsData, hanafiExpansionData, malikiExpansionData, shafiiExpansionData, hanbaliExpansionData, getInfoBoxData } from '@/lib/data/mindmaps'
+import { getMindMapForLesson, generationalChainData } from '@/lib/data/mindmaps'
 import { 
   getDiagramData, 
   getLocalizedTreeBranches, 
@@ -52,58 +52,6 @@ const GenerationalChain = dynamic(
     loading: () => (
       <div className="w-full h-[400px] bg-slate-100 dark:bg-slate-800 rounded-xl flex items-center justify-center my-6">
         <div className="animate-pulse text-slate-500">جاري تحميل التسلسل...</div>
-      </div>
-    ),
-  }
-)
-
-// Import dynamique du MethodFlowchart pour éviter les erreurs SSR
-const MethodFlowchart = dynamic(
-  () => import('@/components/mindmap/MethodFlowchart').then(mod => mod.MethodFlowchart),
-  { 
-    ssr: false,
-    loading: () => (
-      <div className="w-full h-[400px] bg-slate-100 dark:bg-slate-800 rounded-xl flex items-center justify-center my-6">
-        <div className="animate-pulse text-slate-500">جاري تحميل المنهج...</div>
-      </div>
-    ),
-  }
-)
-
-// Import dynamique du MethodComparison pour éviter les erreurs SSR  
-const MethodComparison = dynamic(
-  () => import('@/components/mindmap/MethodFlowchart').then(mod => mod.MethodComparison),
-  { 
-    ssr: false,
-    loading: () => (
-      <div className="w-full h-[600px] bg-slate-100 dark:bg-slate-800 rounded-xl flex items-center justify-center my-6">
-        <div className="animate-pulse text-slate-500">جاري تحميل المقارنة...</div>
-      </div>
-    ),
-  }
-)
-
-// Import dynamique du ExpansionTimeline pour éviter les erreurs SSR  
-const ExpansionTimeline = dynamic(
-  () => import('@/components/mindmap/ExpansionTimeline'),
-  { 
-    ssr: false,
-    loading: () => (
-      <div className="w-full h-[400px] bg-slate-100 dark:bg-slate-800 rounded-xl flex items-center justify-center my-6">
-        <div className="animate-pulse text-slate-500">جاري تحميل التوسع...</div>
-      </div>
-    ),
-  }
-)
-
-// Import dynamique du InfoBox pour éviter les erreurs SSR  
-const InfoBox = dynamic(
-  () => import('@/components/mindmap/InfoBox'),
-  { 
-    ssr: false,
-    loading: () => (
-      <div className="w-full h-[200px] bg-slate-100 dark:bg-slate-800 rounded-xl flex items-center justify-center my-6">
-        <div className="animate-pulse text-slate-500">جاري تحميل...</div>
       </div>
     ),
   }
@@ -171,28 +119,8 @@ export function LessonContent({ lesson, courseSlug, className }: LessonContentPr
   // Check if content has inline chain marker
   const hasInlineChain = content.includes('<!-- CHAIN -->')
   
-  // Check for method markers (without 'g' flag for .test() to work correctly)
-  const hasMethodMarker = /<!-- METHOD:(hanafi|maliki|shafii|hanbali|all) -->/.test(content)
-  
-  // Check for expansion markers
-  const hasExpansionMarker = /<!-- EXPANSION:(hanafi|maliki|shafii|hanbali) -->/.test(content)
-  
-  // Check for infobox markers
-  const hasInfoBoxMarker = /<!-- INFOBOX:([\w-]+) -->/.test(content)
-  
   // Check for diagram markers
   const hasDiagramMarker = /<!-- DIAGRAM:([\w-]+) -->/.test(content)
-  
-  // Get expansion data by school
-  const getExpansionData = (school: string) => {
-    switch (school) {
-      case 'hanafi': return hanafiExpansionData
-      case 'maliki': return malikiExpansionData
-      case 'shafii': return shafiiExpansionData
-      case 'hanbali': return hanbaliExpansionData
-      default: return hanafiExpansionData
-    }
-  }
   
   // Split content at mindmap marker if present
   const contentParts = hasInlineMindMap 
@@ -207,63 +135,13 @@ export function LessonContent({ lesson, courseSlug, className }: LessonContentPr
     return [text]
   }
   
-  // Split and render with method markers
-  const renderWithMethodMarkers = (text: string): React.ReactNode => {
-    const methodRegex = /<!-- METHOD:(hanafi|maliki|shafii|hanbali|all) -->/
-    const match = text.match(methodRegex)
-    
-    if (!match) {
-      return renderWithExpansionMarkers(text)
-    }
-    
-    const [before, after] = text.split(match[0])
-    const school = match[1] as 'hanafi' | 'maliki' | 'shafii' | 'hanbali' | 'all'
-    
-    return (
-      <>
-        {before && renderWithExpansionMarkers(before)}
-        <div className="my-8">
-          {school === 'all' ? (
-            <MethodComparison methods={allMethodsData} locale={locale} />
-          ) : (
-            <MethodFlowchart data={getMethodData(school)} locale={locale} />
-          )}
-        </div>
-        {after && renderWithMethodMarkers(after)}
-      </>
-    )
-  }
-  
-  // Split and render with expansion markers
-  const renderWithExpansionMarkers = (text: string): React.ReactNode => {
-    const expansionRegex = /<!-- EXPANSION:(hanafi|maliki|shafii|hanbali) -->/
-    const match = text.match(expansionRegex)
-    
-    if (!match) {
-      return renderWithDiagramMarkers(text)
-    }
-    
-    const [before, after] = text.split(match[0])
-    const school = match[1] as 'hanafi' | 'maliki' | 'shafii' | 'hanbali'
-    
-    return (
-      <>
-        {before && renderWithDiagramMarkers(before)}
-        <div className="my-8">
-          <ExpansionTimeline data={getExpansionData(school)} locale={locale} />
-        </div>
-        {after && renderWithExpansionMarkers(after)}
-      </>
-    )
-  }
-  
   // Split and render with diagram markers (NEW)
   const renderWithDiagramMarkers = (text: string): React.ReactNode => {
     const diagramRegex = /<!-- DIAGRAM:([\w-]+) -->/
     const match = text.match(diagramRegex)
     
     if (!match) {
-      return renderWithInfoBoxMarkers(text)
+      return renderMarkdown(text)
     }
     
     const [before, after] = text.split(match[0])
@@ -336,7 +214,7 @@ export function LessonContent({ lesson, courseSlug, className }: LessonContentPr
     
     return (
       <>
-        {before && renderWithInfoBoxMarkers(before)}
+        {before && renderMarkdown(before)}
         <div className="my-6">
           {renderDiagram()}
         </div>
@@ -345,32 +223,6 @@ export function LessonContent({ lesson, courseSlug, className }: LessonContentPr
     )
   }
   
-  // Split and render with infobox markers
-  const renderWithInfoBoxMarkers = (text: string): React.ReactNode => {
-    const infoboxRegex = /<!-- INFOBOX:([\w-]+) -->/
-    const match = text.match(infoboxRegex)
-    
-    if (!match) {
-      return renderMarkdown(text)
-    }
-    
-    const [before, after] = text.split(match[0])
-    const boxKey = match[1]
-    const boxData = getInfoBoxData(boxKey)
-    
-    return (
-      <>
-        {before && renderMarkdown(before)}
-        {boxData && (
-          <div className="my-6">
-            <InfoBox data={boxData} locale={locale} />
-          </div>
-        )}
-        {after && renderWithInfoBoxMarkers(after)}
-      </>
-    )
-  }
-
   // Render markdown content
   const renderMarkdown = (markdownContent: string) => (
     <ReactMarkdown
@@ -510,31 +362,26 @@ export function LessonContent({ lesson, courseSlug, className }: LessonContentPr
       </ReactMarkdown>
   )
 
-  // Render content section with potential chain marker and method markers
+  // Render content section with potential chain marker and diagram markers
   const renderContentSection = (sectionContent: string): React.ReactNode => {
-    // First check for method markers
-    if (/<!-- METHOD:(hanafi|maliki|shafii|hanbali|all) -->/.test(sectionContent)) {
-      return renderWithMethodMarkers(sectionContent)
-    }
-    
-    // Then check for chain markers
+    // Check for chain markers
     const chainParts = splitForChain(sectionContent)
     
     if (chainParts.length > 1) {
       return (
         <>
-          {renderWithMethodMarkers(chainParts[0])}
+          {renderWithDiagramMarkers(chainParts[0])}
           <div className="my-8">
             <GenerationalChain 
               data={generationalChainData}
               locale={locale}
             />
           </div>
-          {chainParts[1] && renderWithMethodMarkers(chainParts[1])}
+          {chainParts[1] && renderWithDiagramMarkers(chainParts[1])}
         </>
       )
     }
-    return renderWithMethodMarkers(sectionContent)
+    return renderWithDiagramMarkers(sectionContent)
   }
 
   return (
@@ -557,9 +404,9 @@ export function LessonContent({ lesson, courseSlug, className }: LessonContentPr
           {/* Content after mindmap marker */}
           {contentParts[1] && renderContentSection(contentParts[1])}
         </>
-      ) : hasInlineChain || hasMethodMarker || hasExpansionMarker || hasInfoBoxMarker || hasDiagramMarker ? (
+      ) : hasInlineChain || hasDiagramMarker ? (
         <>
-          {/* Content with chain marker or method markers or infobox or diagrams */}
+          {/* Content with chain marker or diagrams */}
           {renderContentSection(content)}
         </>
       ) : (
