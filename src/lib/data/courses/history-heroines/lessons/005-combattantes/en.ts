@@ -1,301 +1,163 @@
 /**
- * Les Femmes Héroïques de l'Islam - Leçon 005 : Les Femmes Guerrières — Nusayba et les Combattantes
- * النساء المحاربات — نُسَيْبة والمجاهدات
+ * Heroic Women of Islam - Lesson 005: At the heart of the battles
+ * English version: an authentic scene, the Quran and authentic hadiths with their numbers
  */
 
-export const content = `
-# 📜 النساء المحاربات — The Women Warriors رضي الله عنهن, The Lionesses of Battle
+export const content = `# 🛡️ At the Heart of the Battles: Umm Sulaym, Umm Ḥarām and the Believing Women
 
-> **مَا الْتَفَتُّ يَوْمَ أُحُدٍ يَمِينًا وَلَا شِمَالًا إِلَّا وَأَنَا أَرَاهَا تُقَاتِلُ دُونِي**
+> Mount Uhud. The battle has turned; some fighters have fled and left the Prophet ﷺ. The young Anas ibn Mālik sees two women who do not flee: his own mother, Umm Sulaym, and 'Ā'isha. He relates. (al-Bukhārī 2880)
+
+> **« لَمَّا كَانَ يَوْمُ أُحُدٍ انْهَزَمَ النَّاسُ عَنِ النَّبِيِّ ﷺ قَالَ وَلَقَدْ رَأَيْتُ عَائِشَةَ بِنْتَ أَبِي بَكْرٍ وَأُمَّ سُلَيْمٍ وَإِنَّهُمَا لَمُشَمِّرَتَانِ أَرَى خَدَمَ سُوقِهِمَا، تَنْقُزَانِ الْقِرَبَ ـ وَقَالَ غَيْرُهُ تَنْقُلاَنِ الْقِرَبَ ـ عَلَى مُتُونِهِمَا، ثُمَّ تُفْرِغَانِهِ فِي أَفْوَاهِ الْقَوْمِ »**
 >
-> *"Wherever I turned at Uhud, to the right or to the left, I saw her fighting before me."*
+> *"On the day of Uhud, the people fled away from the Prophet ﷺ. I saw 'Ā'isha bint Abī Bakr and Umm Sulaym: they had tucked up their dresses, and I could see the anklets on their legs. They carried the waterskins on their backs, emptied them into the mouths of the fighters, then went back to fill them, came back and emptied them into the mouths of the fighters."*
 >
-> — **[Ibn Sa'd, on Nusayba]**
+> — **[Al-Bukhari (2880)]**
+
+They carried no sword: they carried water, in the middle of the battle. This lesson tells of the courage of these believing women, as the authentic texts have preserved it.
 
 ---
 
-## 📖 Historical Context
+## 🕋 1. The Jihad of Women
 
-Islam never confined women to the rear. When the defense of faith required it, **heroines** took up arms and fought alongside the Prophet ﷺ. These lionesses teach us that courage has no gender.
+'Ā'isha once asked: *"Messenger of Allah, we see that jihad is the best of deeds: shall we not wage jihad?"* He answered: *"No; but the best of jihad is an accepted pilgrimage"* (al-Bukhārī 1520). Another time she asked his permission to go out to fight:
 
-### 1️⃣ The Role of Women in Battles
-
-| Role | Examples |
-|------|----------|
-| **Caring for the wounded** | Majority of women |
-| **Supplying water** | During combat |
-| **Transporting martyrs** | After battle |
-| **Direct combat** | Nusayba, Khawla, Umm Sulaym |
-| **Command** | Rare but existing |
-
----
-
-## ⚔️ Nusayba bint Ka'b (Umm 'Umāra) — The Lioness of Uhud
-
-### 1️⃣ Identity
-
-| Information | Detail |
-|-------------|--------|
-| **Name** | Nusayba bint Ka'b ibn 'Amr al-Anṣāriyya |
-| **Kunya** | Umm 'Umāra (أم عمارة) |
-| **Tribe** | Al-Khazraj (Anṣār) |
-| **Conversion** | Second Pledge of Aqaba |
-| **Husband** | Zayd ibn 'Āṣim (then Ghaziyya ibn 'Amr) |
-| **Children** | 'Abdullāh and Ḥabīb (martyrs) |
-
-### 2️⃣ The Second Pledge of Aqaba
-
-Nusayba was one of the **only two women** present at this historic pledge:
-- **Nusayba bint Ka'b** (Umm 'Umāra)
-- **Asmā' bint 'Amr** (Umm Manī')
-
-> 73 men and 2 women pledged allegiance to the Prophet ﷺ that night, promising to defend him as they would their own families.
-
-### 3️⃣ The Battle of Uhud — Her Hour of Glory
-
-#### The Context
-
-| Battle | Detail |
-|--------|--------|
-| **Date** | 3rd year of Hijra (625 CE) |
-| **Location** | Mount Uhud, near Medina |
-| **Cause** | Quraysh's revenge after Badr |
-| **Critical moment** | Muslim rout |
-
-#### The Heroism of Nusayba
-
-Nusayba came to **tend to the wounded** and give water. But when the Muslim line collapsed...
-
-> The Prophet ﷺ said: "*Wherever I turned at Uhud, to the right or to the left, I saw her fighting before me.*"
-> — **[Ibn Sa'd]**
-
-> Nusayba's son reported: "*That day, my mother was carrying a water-skin. When the Muslims fled, she stood before the Prophet ﷺ, fighting with the sword and shooting with the bow.*"
-
-#### The Wounds
-
-| Wound | Location |
-|-------|----------|
-| **Sword blow 1** | Shoulder (deep) |
-| **Sword blow 2** | Neck |
-| **Other wounds** | 12 wounds in total |
-
-> "*She received such a deep wound to her shoulder that it took a year to heal.*"
-
-#### Protection of the Prophet ﷺ
-
-When Ibn Qami'a (enemy) approached to strike the Prophet ﷺ:
-
-> Nusayba intervened and received the blow in his place.
-> Ibn Qami'a said: "*Let me reach Muḥammad!*"
-> She parried his attacks until the Prophet ﷺ was safe.
-
-### 4️⃣ Other Battles
-
-| Battle | Participation |
-|--------|---------------|
-| **Uhud** (625) | Heroic combat |
-| **Al-Ḥudaybiya** (628) | Present at the treaty |
-| **Khaybar** (628) | Participated in the siege |
-| **Ḥunayn** (630) | Fought |
-| **Al-Yamāma** (632) | Against Musaylima |
-
-### 5️⃣ The Battle of Yamāma — Vengeance for Her Son
-
-The false prophet **Musaylima** had captured and killed Nusayba's son, **Ḥabīb**. At the Battle of Yamāma:
-
-| Detail | Information |
-|--------|-------------|
-| **Nusayba's age** | Over 60 years |
-| **Losses** | One hand severed |
-| **Wounds** | 11 wounds |
-| **Result** | Musaylima killed (she contributed to his death) |
-
-> "*She swore to kill Musaylima or die trying. She fought until she lost her hand.*"
-
-### 6️⃣ The Prophet's ﷺ Words About Her
-
-> The Prophet ﷺ said: "*The position of Nusayba bint Ka'b today is better than the position of so-and-so.*"
-> — **[Comparing her courage to that of men]**
-
-> Nusayba asked the Prophet ﷺ: "*Invoke Allah that I may be your companion in Paradise.*"
-> He said: "*O Allah, make them my companions in Paradise.*"
-> She replied: "*That is enough for me; I care not what happens to me after that.*"
-> — **[Al-Wāqidī]**
-
----
-
-## 🌍 Umm Sulaym bint Milḥān — The Woman with the Dagger
-
-### 1️⃣ Identity
-
-| Information | Detail |
-|-------------|--------|
-| **Name** | Rumayṣā' (or Sahl) bint Milḥān |
-| **Kunya** | Umm Sulaym |
-| **Husband 1** | Mālik ibn Naḍr (Anas's father) |
-| **Husband 2** | Abū Ṭalḥa al-Anṣārī |
-| **Famous son** | Anas ibn Mālik (servant of the Prophet ﷺ) |
-
-### 2️⃣ The Battle of Ḥunayn
-
-At the Battle of Ḥunayn (630 CE), Umm Sulaym was pregnant and carrying a **dagger** (khanjar).
-
-> Abū Ṭalḥa told the Prophet ﷺ: "*O Messenger of Allah, here is Umm Sulaym with a dagger!*"
-> The Prophet ﷺ asked: "*What is this, Umm Sulaym?*"
-> She replied: "*A dagger I took. If a polytheist comes near me, I will rip open his belly!*"
-> The Prophet ﷺ laughed.
-> — **[Muslim 1809]**
-
-### 3️⃣ Her Merits
-
-> The Prophet ﷺ said: "*I entered Paradise and heard footsteps before me. I said: 'Who is this?' I was told: 'This is Rumayṣā' bint Milḥān, mother of Anas ibn Mālik.'*"
-> — **[Muslim 2456]**
-
----
-
-## 💎 Khawla bint al-Azwar — The Legendary Horsewoman
-
-### 1️⃣ Identity
-
-| Information | Detail |
-|-------------|--------|
-| **Name** | Khawla bint al-Azwar (or Dhirār) |
-| **Brother** | Ḍirār ibn al-Azwar (great warrior) |
-| **Era** | Conquests under Abū Bakr and 'Umar |
-| **Specialty** | Cavalry, sword |
-
-### 2️⃣ Rescue of Her Brother
-
-When her brother Ḍirār was captured by the Romans:
-
-> **📜 HEROIC ACCOUNT**
+> **« اسْتَأْذَنْتُ النَّبِيَّ ﷺ فِي الْجِهَادِ. فَقَالَ جِهَادُكُنَّ الْحَجُّ »**
 >
-> Khawla disguised herself as a black knight, attacked the enemy lines, and fought so fiercely that the Muslims thought she was Khālid ibn al-Walīd.
+> *"I asked the Prophet ﷺ for permission to wage jihad. He said: 'Your jihad, you women, is the pilgrimage.'"*
 >
-> When asked her identity, she removed her veil: a woman!
+> — **[Al-Bukhari (2875)]**
+
+Fighting was not asked of women. Yet they were present, each in her place.
+
+---
+
+## 🩹 2. Giving Water, Tending, Bringing Back
+
+Ar-Rubayyi' bint Mu'awwidh relates: *"We were with the Prophet ﷺ: we gave water, we tended the wounded, and we brought the dead back to Medina"* (al-Bukhārī 2882). And Umm 'Aṭiyya al-Anṣāriyya:
+
+> **« غَزَوْتُ مَعَ رَسُولِ اللَّهِ ﷺ سَبْعَ غَزَوَاتٍ أَخْلُفُهُمْ فِي رِحَالِهِمْ فَأَصْنَعُ لَهُمُ الطَّعَامَ وَأُدَاوِي الْجَرْحَى وَأَقُومُ عَلَى الْمَرْضَى »**
 >
-> She freed her brother and slaughtered the enemies.
-
-### 3️⃣ Battle of Ajnādayn
-
-At the Battle of Ajnādayn (634 CE), Khawla was captured with other Muslim women. She organized a **revolt**:
-
-> She armed the captives with tent poles and led them in an attack. They killed 30 Roman guards before being freed by the Muslim army.
-
-### 4️⃣ Testimonies About Her Courage
-
-> Khālid ibn al-Walīd said: "*If the Muslims had ten like Khawla, we would have conquered Constantinople that same day.*"
-
----
-
-## 📚 Asmā' bint Abī Bakr — Dhāt al-Niṭāqayn
-
-### 1️⃣ Her Role in the Hijra
-
-| Title | Meaning |
-|-------|---------|
-| **Dhāt al-Niṭāqayn** | "The One with Two Belts" |
-| **Origin** | She tore her belt to tie the provisions |
-
-### 2️⃣ The Heroism of the Hijra
-
-When the Prophet ﷺ and Abū Bakr departed for Medina:
-- **Asmā'** secretly prepared the provisions
-- She tore her **belt** in two to tie the food
-- She lied to Abū Jahl about her father's destination
-
-> Abū Jahl, furious, **slapped** her violently. She did not speak.
-
-### 3️⃣ Courage Until the End
-
-At over **90 years old**, during the siege of Mecca by Al-Ḥajjāj:
-- Her son **'Abdullāh ibn al-Zubayr** was besieged
-- She told him: "*Die free rather than surrender!*"
-- He died fighting
-
----
-
-## 🎓 Other Notable Fighters
-
-### 1️⃣ Ṣafiyya bint 'Abd al-Muṭṭalib
-
-| Information | Detail |
-|-------------|--------|
-| **Relation** | Aunt of the Prophet ﷺ |
-| **Feat** | Killed a Jewish spy at the Battle of the Trench |
-| **Method** | Struck him with a tent pole |
-| **Age** | Elderly |
-
-> She said to Ḥassān ibn Thābit: "*Kill him!*" He hesitated. So she did it herself.
-
-### 2️⃣ Umm Ḥarām bint Milḥān
-
-| Information | Detail |
-|-------------|--------|
-| **Relation** | Maternal aunt of Anas ibn Mālik |
-| **Prophecy** | The Prophet ﷺ announced she would participate in a naval expedition |
-| **Fulfillment** | Participated in the conquest of Cyprus (649 CE) |
-| **Martyrdom** | Died in Cyprus (fall from mount) |
-
-> The Prophet ﷺ said: "*The first army of my Ummah to ride the sea, Paradise is guaranteed for them.*"
-> — **[Al-Bukhārī 2924]**
-
----
-
-## 📖 Lessons
-
-### 1️⃣ Courage Has No Gender
-
-| Example | Lesson |
-|---------|--------|
-| Nusayba at Uhud | Women can excel in combat |
-| Khawla disguised | Talent is not limited by sex |
-| Umm Sulaym armed | Preparation is permitted |
-
-### 2️⃣ Defense of Islam
-
-| Principle | Application |
-|-----------|-------------|
-| Obligation of defense | When the community is attacked |
-| Active participation | Care, logistics, or combat |
-| According to abilities | Each according to her means |
-
-### 3️⃣ Balance
-
-| Aspect | Reality |
-|--------|---------|
-| These women were also | Mothers, wives, educators |
-| Combat was | The exception, not the rule |
-| Courage is expressed | In multiple ways |
-
----
-
-## 🎯 Conclusion
-
-These extraordinary women — Nusayba, Umm Sulaym, Khawla, Asmā', Ṣafiyya — prove that Islam honored courageous women who defended their faith with arms in hand.
-
-The Prophet ﷺ praised them, prayed for them, and promoted them as examples.
-
-> **مَا الْتَفَتُّ يَوْمَ أُحُدٍ يَمِينًا وَلَا شِمَالًا إِلَّا وَأَنَا أَرَاهَا تُقَاتِلُ دُونِي**
+> *"I took part in seven expeditions with the Messenger of Allah ﷺ. I stayed behind them, with their baggage: I prepared food for them, tended the wounded and looked after the sick."*
 >
-> *"Wherever I turned, I saw her fighting before me."*
->
-> — **[Ibn Sa'd, on Nusayba]**
+> — **[Muslim (1812)]**
+
+Ibn 'Abbās, asked about this later on, answered that the Prophet ﷺ took women on expeditions, that they tended the wounded and received a gift from the spoils, without a fixed share (Muslim 1812).
 
 ---
 
-## 📊 Key Points
+## 🧵 3. The One Who Stitched the Waterskins
 
-| # | Point |
-|---|-------|
-| 1 | **Nusayba bint Ka'b** = Defended the Prophet ﷺ at Uhud, 12 wounds |
-| 2 | **Umm Sulaym** = Carried a dagger at Ḥunayn, the Prophet ﷺ laughed |
-| 3 | **Khawla bint al-Azwar** = Legendary horsewoman of the conquests |
-| 4 | **Asmā' Dhāt al-Niṭāqayn** = Heroine of the Hijra |
-| 5 | **Combat** = Exception permitted to defend Islam |
+Years later, the caliph 'Umar was dividing garments among the women of Medina. One fine piece was left over:
+
+> **« فَقَالَ لَهُ بَعْضُ مَنْ عِنْدَهُ يَا أَمِيرَ الْمُؤْمِنِينَ أَعْطِ هَذَا ابْنَةَ رَسُولِ اللَّهِ ﷺ الَّتِي عِنْدَكَ. يُرِيدُونَ أُمَّ كُلْثُومٍ بِنْتَ عَلِيٍّ. فَقَالَ عُمَرُ أُمُّ سَلِيطٍ أَحَقُّ. وَأُمُّ سَلِيطٍ مِنْ نِسَاءِ الأَنْصَارِ، مِمَّنْ بَايَعَ رَسُولَ اللَّهِ ﷺ. قَالَ عُمَرُ فَإِنَّهَا كَانَتْ تَزْفِرُ لَنَا الْقِرَبَ يَوْمَ أُحُدٍ »**
+>
+> *"Someone with him said: 'Commander of the believers, give this one to the daughter of the Messenger of Allah ﷺ who is with you', meaning Umm Kulthūm, daughter of 'Alī. 'Umar said: 'Umm Salīṭ has more right to it.' Umm Salīṭ was a woman of the Anṣār, of those who had pledged allegiance to the Messenger of Allah ﷺ. 'Umar said: 'She is the one who stitched the waterskins for us on the day of Uhud.'"*
+>
+> — **[Al-Bukhari (2881)]**
+
+A woman's quiet service on a day of battle: 'Umar had not forgotten it years later.
+
+---
+
+## 🗡️ 4. Umm Sulaym's Dagger
+
+On the day of Ḥunayn, Anas again saw his mother in the heart of danger:
+
+> **« أُمَّ سُلَيْمٍ، اتَّخَذَتْ يَوْمَ حُنَيْنٍ خِنْجَرًا فَكَانَ مَعَهَا فَرَآهَا أَبُو طَلْحَةَ فَقَالَ يَا رَسُولَ اللَّهِ هَذِهِ أُمُّ سُلَيْمٍ مَعَهَا خَنْجَرٌ فَقَالَ لَهَا رَسُولُ اللَّهِ ﷺ مَا هَذَا الْخَنْجَرُ . قَالَتِ اتَّخَذْتُهُ إِنْ دَنَا مِنِّي أَحَدٌ مِنَ الْمُشْرِكِينَ بَقَرْتُ بِهِ بَطْنَهُ . فَجَعَلَ رَسُولُ اللَّهِ ﷺ يَضْحَكُ قَالَتْ يَا رَسُولَ اللَّهِ اقْتُلْ مَنْ بَعْدَنَا مِنَ الطُّلَقَاءِ انْهَزَمُوا بِكَ . فَقَالَ رَسُولُ اللَّهِ ﷺ يَا أُمَّ سُلَيْمٍ إِنَّ اللَّهَ قَدْ كَفَى وَأَحْسَنَ »**
+>
+> *"Umm Sulaym had taken a dagger on the day of Ḥunayn, and kept it with her. Abū Ṭalḥa saw her and said: 'Messenger of Allah, here is Umm Sulaym with a dagger!' The Messenger of Allah ﷺ said to her: 'What is this dagger?' She said: 'I have taken it: if any of the polytheists comes near me, I will rip his belly open with it.' The Messenger of Allah ﷺ began to laugh. She said: 'Messenger of Allah, kill those after us who were pardoned at Mecca: they fled from you.' The Messenger of Allah ﷺ said: 'Umm Sulaym, Allah has sufficed, and He has done well.'"*
+>
+> — **[Muslim (1809)]**
+
+The Prophet ﷺ later saw her in another place: *"I saw myself entering Paradise, and there I saw ar-Rumayṣā', the wife of Abū Ṭalḥa"* (al-Bukhārī 3679).
+
+---
+
+## 🌊 5. Umm Ḥarām and the Sea
+
+Umm Ḥarām bint Milḥān, Anas's maternal aunt, relates:
+
+> **« نَامَ النَّبِيُّ ﷺ يَوْمًا قَرِيبًا مِنِّي، ثُمَّ اسْتَيْقَظَ يَتَبَسَّمُ. فَقُلْتُ مَا أَضْحَكَكَ قَالَ أُنَاسٌ مِنْ أُمَّتِي عُرِضُوا عَلَىَّ يَرْكَبُونَ هَذَا الْبَحْرَ الأَخْضَرَ، كَالْمُلُوكِ عَلَى الأَسِرَّةِ . قَالَتْ فَادْعُ اللَّهَ أَنْ يَجْعَلَنِي مِنْهُمْ. فَدَعَا لَهَا، ثُمَّ نَامَ الثَّانِيَةَ، فَفَعَلَ مِثْلَهَا، فَقَالَتْ مِثْلَ قَوْلِهَا، فَأَجَابَهَا مِثْلَهَا. فَقَالَتِ ادْعُ اللَّهَ أَنْ يَجْعَلَنِي مِنْهُمْ. فَقَالَ أَنْتِ مِنَ الأَوَّلِينَ . فَخَرَجَتْ مَعَ زَوْجِهَا عُبَادَةَ بْنِ الصَّامِتِ غَازِيًا أَوَّلَ مَا رَكِبَ الْمُسْلِمُونَ الْبَحْرَ مَعَ مُعَاوِيَةَ، فَلَمَّا انْصَرَفُوا مِنْ غَزْوِهِمْ قَافِلِينَ فَنَزَلُوا الشَّأْمَ، فَقُرِّبَتْ إِلَيْهَا دَابَّةٌ لِتَرْكَبَهَا فَصَرَعَتْهَا فَمَاتَتْ »**
+>
+> *"The Prophet ﷺ slept one day near me, then woke up smiling. I said: 'What makes you smile?' He said: 'People of my community were shown to me, sailing this green sea like kings on their thrones.' She said: 'Ask Allah to make me one of them.' He supplicated for her. Then he slept a second time, did the same, she said the same and he answered the same. She said: 'Ask Allah to make me one of them.' He said: 'You are among the first.' She set out on campaign with her husband 'Ubāda ibn aṣ-Ṣāmit, the first time the Muslims took to the sea, with Mu'āwiya. When they returned from their campaign and landed in Syria, a mount was brought near for her to ride: it threw her to the ground, and she died."*
+>
+> — **[Al-Bukhari (2799)]**
+
+She had also heard the Prophet ﷺ say: *"The first army of my community to campaign by sea has made [Paradise] binding for itself."* She had asked: *"Messenger of Allah, will I be among them?"* He had said: *"You are among them"* (al-Bukhārī 2924).
+
+---
+
+## 🙋‍♀️ 6. Umm 'Umāra: "And the Women?"
+
+Umm 'Umāra al-Anṣāriyya asked another question:
+
+> **« أَنَّهَا أَتَتِ النَّبِيَّ ﷺ فَقَالَتْ مَا أَرَى كُلَّ شَيْءٍ إِلاَّ لِلرِّجَالِ وَمَا أَرَى النِّسَاءَ يُذْكَرْنَ بِشَيْءٍ فَنَزَلَتْ هَذِهِ الآيَةُ : (إن الْمُسْلِمِينَ وَالْمُسْلِمَاتِ وَالْمُؤْمِنِينَ وَالْمُؤْمِنَاتِ »**
+>
+> *"She came to the Prophet ﷺ and said: 'I see everything as being for men, and I do not see women mentioned in anything.' Then this verse came down: 'Indeed, the Muslim men and Muslim women, the believing men and believing women'."*
+>
+> — **[At-Tirmidhi (3211)]**
+
+The answer came from the heavens:
+
+> **﴿ إِنَّ الْمُسْلِمِينَ وَالْمُسْلِمَاتِ وَالْمُؤْمِنِينَ وَالْمُؤْمِنَاتِ وَالْقَانِتِينَ وَالْقَانِتَاتِ وَالصَّادِقِينَ وَالصَّادِقَاتِ وَالصَّابِرِينَ وَالصَّابِرَاتِ وَالْخَاشِعِينَ وَالْخَاشِعَاتِ وَالْمُتَصَدِّقِينَ وَالْمُتَصَدِّقَاتِ وَالصَّائِمِينَ وَالصَّائِمَاتِ وَالْحَافِظِينَ فُرُوجَهُمْ وَالْحَافِظَاتِ وَالذَّاكِرِينَ اللَّهَ كَثِيرًا وَالذَّاكِرَاتِ أَعَدَّ اللَّهُ لَهُمْ مَغْفِرَةً وَأَجْرًا عَظِيمًا ﴾**
+>
+> *"Indeed, the Muslim men and Muslim women, the believing men and believing women, the obedient men and obedient women, the truthful men and truthful women, the patient men and patient women, the humble men and humble women, the charitable men and charitable women, the fasting men and fasting women, the men who guard their private parts and the women who do so, and the men who remember Allah often and the women who do so - for them Allah has prepared forgiveness and a great reward."*
+>
+> — **[Al-Ahzab : 35]**
+
+---
+
+## 🎀 7. Asmā': The Two Belts
+
+On the evening the Prophet ﷺ and Abū Bakr left Mecca, Asmā' bint Abī Bakr prepared their provisions. She relates:
+
+> **« صَنَعْتُ سُفْرَةَ رَسُولِ اللَّهِ ﷺ فِي بَيْتِ أَبِي بَكْرٍ حِينَ أَرَادَ أَنْ يُهَاجِرَ إِلَى الْمَدِينَةِ، قَالَتْ فَلَمْ نَجِدْ لِسُفْرَتِهِ وَلاَ لِسِقَائِهِ مَا نَرْبِطُهُمَا بِهِ، فَقُلْتُ لأَبِي بَكْرٍ وَاللَّهِ مَا أَجِدُ شَيْئًا أَرْبِطُ بِهِ إِلاَّ نِطَاقِي. قَالَ فَشُقِّيهِ بِاثْنَيْنِ، فَارْبِطِيهِ بِوَاحِدٍ السِّقَاءَ وَبِالآخَرِ السُّفْرَةَ. فَفَعَلْتُ، فَلِذَلِكَ سُمِّيَتْ ذَاتَ النِّطَاقَيْنِ »**
+>
+> *"I prepared the provisions of the Messenger of Allah ﷺ in Abū Bakr's house, when he wanted to emigrate to Medina. We found nothing to tie the food bag and the waterskin with. I said to Abū Bakr: 'By Allah, I find nothing to tie them with except my belt.' He said: 'Cut it in two: tie the waterskin with one and the bag with the other.' I did so, and that is why I was called "the one with the two belts".'"*
+>
+> — **[Al-Bukhari (2979)]**
+
+Much later, her son 'Abd Allāh ibn az-Zubayr was killed, and his body displayed, by al-Ḥajjāj. Al-Ḥajjāj sent for her; she refused to come, even when he threatened to have her dragged by her hair. He came himself and asked her what she thought of what he had done. She answered him to his face:
+
+> **« رَأَيْتُكَ أَفْسَدْتَ عَلَيْهِ دُنْيَاهُ وَأَفْسَدَ عَلَيْكَ آخِرَتَكَ بَلَغَنِي أَنَّكَ تَقُولُ لَهُ يَا ابْنَ ذَاتِ النِّطَاقَيْنِ أَنَا وَاللَّهِ ذَاتُ النِّطَاقَيْنِ أَمَّا أَحَدُهُمَا فَكُنْتُ أَرْفَعُ بِهِ طَعَامَ رَسُولِ اللَّهِ ﷺ وَطَعَامَ أَبِي بَكْرٍ مِنَ الدَّوَابِّ وَأَمَّا الآخَرُ فَنِطَاقُ الْمَرْأَةِ الَّتِي لاَ تَسْتَغْنِي عَنْهُ أَمَا إِنَّ رَسُولَ اللَّهِ ﷺ حَدَّثَنَا أَنَّ فِي ثَقِيفٍ كَذَّابًا وَمُبِيرًا . فَأَمَّا الْكَذَّابُ فَرَأَيْنَاهُ وَأَمَّا الْمُبِيرُ فَلاَ إِخَالُكَ إِلاَّ إِيَّاهُ »**
+>
+> *"I saw you ruin his worldly life, and him ruin your Hereafter. I have heard that you call him, to insult him, 'son of the one with the two belts'. Yes, by Allah, I am the one with the two belts: with one I used to lift the food of the Messenger of Allah ﷺ and of Abū Bakr onto the mounts; the other is the belt no woman can do without. As for you, the Messenger of Allah ﷺ told us that in Thaqīf there would be a liar and a destroyer. The liar we have seen; and the destroyer, I do not think it is anyone but you."*
+>
+> — **[Muslim (2545)]**
+
+The witness of the story concludes: al-Ḥajjāj got up and gave her no answer (Muslim 2545).
+
+---
+
+## 📚 What This Lesson Teaches Us
+
+| Lesson | The text |
+|--------|----------|
+| 💧 **Serving in the midst of battle** | The waterskins carried on the day of Uhud (al-Bukhārī 2880) |
+| 🕋 **To each their jihad** | *"Your jihad, you women, is the pilgrimage"* (al-Bukhārī 2875) |
+| 🧵 **Quiet service is not forgotten** | *"Umm Salīṭ has more right to it"* (al-Bukhārī 2881) |
+| 🙋‍♀️ **Daring to ask** | *"I do not see women mentioned"* (At-Tirmidhi 3211) |
+| 🗣️ **Telling the truth to the powerful** | Asmā' facing al-Ḥajjāj (Muslim 2545) |
+
+---
+
+## 💭 Reflection
+
+Umm Salīṭ stitched waterskins; 'Umar still remembered it years later. What quiet service, one perhaps nobody will notice, can you render this week, for Allah alone?
+
+---
+
+## 📚 Sources and References
+
+| Work | Author |
+|------|--------|
+| **Sahih Al-Bukhari** — no. 1520, 2799, 2875, 2880, 2881, 2882, 2924, 2979 and 3679 | Imam Al-Bukhari |
+| **Sahih Muslim** — no. 1809, 1812 and 2545 | Imam Muslim |
+| **Jami' At-Tirmidhi** — no. 3211 | At-Tirmidhi |
+
+> 💡 **Where do these words come from?** Every account in this lesson comes from the Quran or the collections of hadith, with its number. The exploits of Nusayba bint Ka'b (Umm 'Umāra) at Uhud, her twelve wounds, Ibn Qami'a, the words "wherever I turned, I saw her fighting", the hand she lost at al-Yamāma and the killing of her son Ḥabīb were attributed to Ibn Sa'd and al-Wāqidī, not to the collections this course follows: we have removed them, as well as the number of those present at al-'Aqaba and the list of her battles. We have removed Khawla bint al-Azwar entirely: her exploits (the black knight, the revolt of the captives, the words attributed to Khālid) are not found in any of the collections this course follows. We have also removed the story of Ṣafiyya bint 'Abd al-Muṭṭalib and the spy at the Trench, Abū Jahl's slap to Asmā', the sentence "Die free rather than surrender", her age, the island of Cyprus and the date 649, and the tables about "courage that has no gender". To go further, study the Sīra and the fiqh of jihad with a teacher: draw close to the scholars and trusted teachers of your town, and put your questions to them. ﴿ So ask the people of the message if you do not know ﴾ [An-Nahl : 43]
 
 ---
 
 **رضي الله عنهن أجمعين**
-*May Allah be pleased with them all*
 `;
