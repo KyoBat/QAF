@@ -14,15 +14,15 @@ export const content = `# 📜 عَرَفَةُ وَمُزْدَلِفَةُ و�
 ### Le Coran
 
 > **﴿ فَإِذَا أَفَضْتُم مِّنْ عَرَفَاتٍ فَاذْكُرُوا اللَّهَ عِندَ الْمَشْعَرِ الْحَرَامِ ۖ وَاذْكُرُوهُ كَمَا هَدَاكُمْ وَإِن كُنتُم مِّن قَبْلِهِ لَمِنَ الضَّالِّينَ ﴾**
-> *« Puis, quand vous déferlerez d'Arafat, invoquez Allah près du Monument Sacré (Muzdalifa). Et invoquez-Le comme Il vous a guidés, bien qu'avant cela vous étiez du nombre des égarés. »*
+> *« Puis, quand vous déferlez depuis 'Arafât, invoquez Allah, à Al-Mach'ar-al-haram (Al-Muzdalifa). Et invoquez-Le comme Il vous a montré la bonne voie, quoiqu'auparavant vous étiez du nombre des égarés. »*
 > — [Al-Baqara : 198]
 
 > **﴿ ثُمَّ أَفِيضُوا مِنْ حَيْثُ أَفَاضَ النَّاسُ وَاسْتَغْفِرُوا اللَّهَ ۚ إِنَّ اللَّهَ غَفُورٌ رَّحِيمٌ ﴾**
-> *« Ensuite, déferlez par où les gens déferlent, et implorez le pardon d'Allah. Car Allah est Pardonneur et Miséricordieux. »*
+> *« Ensuite déferlez par où les gens déferlèrent, et demandez pardon à Allah. Car Allah est Pardonneur et Miséricordieux. »*
 > — [Al-Baqara : 199]
 
 > **﴿ وَاذْكُرُوا اللَّهَ فِي أَيَّامٍ مَّعْدُودَاتٍ ۚ فَمَن تَعَجَّلَ فِي يَوْمَيْنِ فَلَا إِثْمَ عَلَيْهِ وَمَن تَأَخَّرَ فَلَا إِثْمَ عَلَيْهِ ۚ لِمَنِ اتَّقَىٰ ﴾**
-> *« Et invoquez Allah pendant des jours comptés. Quiconque se hâte en deux jours ne commet pas de péché. Et quiconque retarde ne commet pas de péché non plus, pour celui qui craint Allah. »*
+> *« Et invoquez Allah pendant un nombre de jours déterminés. Ensuite, il n'y a pas de péché, pour qui se comporte en piété, à partir au bout de deux jours, à s'attarder non plus. »*
 > — [Al-Baqara : 203]
 
 ### La Sunna
@@ -100,7 +100,7 @@ export const content = `# 📜 عَرَفَةُ وَمُزْدَلِفَةُ و�
 | **Après le zénith** | Ibn 'Umar : on ne lapide pas pendant les trois jours avant que le soleil ait passé le zénith (Al-Muwaṭṭa' 20, 216 ; Al-Bukhari 1746) |
 | **Les trois Jamarat dans l'ordre, 7 pierres chacune** | Al-Bukhari 1751 |
 | **Invoquer après les deux premières** | Ibn 'Umar s'arrêtait longuement aux deux premières pour invoquer, pas à celle d'Al-'Aqaba (Al-Muwaṭṭa' 20, 211) |
-| **Départ le 12** | « Quiconque se hâte en deux jours, nul péché sur lui » (Al-Baqara : 203) ; Ibn 'Umar : celui qui est encore à Mina au coucher du soleil du jour du milieu ne part pas avant d'avoir lapidé le lendemain (Al-Muwaṭṭa' 20, 213) |
+| **Départ le 12** | « il n'y a pas de péché, pour qui se comporte en piété, à partir au bout de deux jours » (Al-Baqara : 203) ; Ibn 'Umar : celui qui est encore à Mina au coucher du soleil du jour du milieu ne part pas avant d'avoir lapidé le lendemain (Al-Muwaṭṭa' 20, 213) |
 | **Les nuits** | « Que personne ne passe la nuit ailleurs qu'à Mina » ('Urwa, Al-Muwaṭṭa' 20, 209) |
 | **Délégation** | 🟡 Mālik : on lance pour l'enfant et le malade ; le malade offre un sacrifice (Al-Muwaṭṭa' 20, 215) |
 

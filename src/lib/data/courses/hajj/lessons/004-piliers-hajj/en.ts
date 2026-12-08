@@ -22,7 +22,7 @@ export const content = `# 📜 أَرْكَانُ الحَجّ — The Pillars o
 
 > **﴿ ثُمَّ لْيَقْضُوا تَفَثَهُمْ وَلْيُوفُوا نُذُورَهُمْ وَلْيَطَّوَّفُوا بِالْبَيْتِ الْعَتِيقِ ﴾**
 >
-> *"Then let them end their untidiness and fulfil their vows and perform Tawaf around the Ancient House."* [Al-Hajj: 29]
+> *"Then let them end their untidiness and fulfill their vows and perform Tawaf around the ancient House."* [Al-Hajj: 29]
 
 ---
 

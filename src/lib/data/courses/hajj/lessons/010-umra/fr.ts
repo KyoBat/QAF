@@ -14,11 +14,11 @@ export const content = `# 📜 العُمْرَةُ — Al-'Umra : Le Petit Pèl
 ### Le Coran
 
 > **﴿ وَأَتِمُّوا الْحَجَّ وَالْعُمْرَةَ لِلَّهِ ۚ فَإِنْ أُحْصِرْتُمْ فَمَا اسْتَيْسَرَ مِنَ الْهَدْيِ ﴾**
-> *« Et accomplissez pour Allah le Hajj et la 'Umra. Si vous en êtes empêchés, offrez alors ce qui vous sera facile comme sacrifice. »*
+> *« Et accomplissez pour Allah le pèlerinage et l'Umra. Si vous en êtes empêchés, alors faites un sacrifice qui vous soit facile. »*
 > — [Al-Baqara : 196]
 
 > **﴿ إِنَّ الصَّفَا وَالْمَرْوَةَ مِن شَعَائِرِ اللَّهِ ۖ فَمَنْ حَجَّ الْبَيْتَ أَوِ اعْتَمَرَ فَلَا جُنَاحَ عَلَيْهِ أَن يَطَّوَّفَ بِهِمَا ﴾**
-> *« As-Safa et Al-Marwa font partie des rites d'Allah. Quiconque fait le Hajj ou la 'Umra à la Maison, nul grief à lui d'en faire le parcours. »*
+> *« As-Safâ et Al-Marwah sont vraiment parmi les lieux sacrés d'Allah. Donc, quiconque fait pèlerinage à la Maison ou fait l'Umra ne commet pas de péché en faisant le va-et-vient entre ces deux monts. »*
 > — [Al-Baqara : 158]
 
 ### La Sunna

@@ -14,7 +14,7 @@ export const content = `# 📜 الهَدْيُ وَالرَّمْيُ — The S
 ### The Qur'an
 
 > **﴿ فَمَن تَمَتَّعَ بِالْعُمْرَةِ إِلَى الْحَجِّ فَمَا اسْتَيْسَرَ مِنَ الْهَدْيِ ۚ فَمَن لَّمْ يَجِدْ فَصِيَامُ ثَلَاثَةِ أَيَّامٍ فِي الْحَجِّ وَسَبْعَةٍ إِذَا رَجَعْتُمْ ۗ تِلْكَ عَشَرَةٌ كَامِلَةٌ ﴾**
-> *"Whoever performs 'Umra [during the Hajj months] followed by Hajj [offers] what can be obtained with ease of sacrificial animals. And whoever cannot find [or afford such an animal] - then a fast of three days during Hajj and of seven when you have returned. Those are ten complete [days]."*
+> *"Whoever performs 'umrah [during the Hajj months] followed by Hajj [offers] what can be obtained with ease of sacrificial animals. And whoever cannot find [or afford such an animal] - then a fast of three days during Hajj and of seven when you have returned [home]. Those are ten complete [days]."*
 > — [Al-Baqara: 196]
 
 > **﴿ لِيَشْهَدُوا مَنَافِعَ لَهُمْ وَيَذْكُرُوا اسْمَ اللَّهِ فِي أَيَّامٍ مَّعْلُومَاتٍ عَلَىٰ مَا رَزَقَهُم مِّن بَهِيمَةِ الْأَنْعَامِ ﴾**
@@ -159,7 +159,7 @@ export const content = `# 📜 الهَدْيُ وَالرَّمْيُ — The S
 <details>
 <summary>📜 See the answer</summary>
 
-> 💡 **Rule:** The Hady is "an offering reaching the Ka'ba" (Al-Ma'ida: 95); its place is "the Ancient House" (Al-Hajj: 33). It is sacrificed at Mina or in Makka (Muslim 1218; Abu Dawud 1937). A sacrifice made at home does not replace the Hady.
+> 💡 **Rule:** The Hady is "an offering [to Allah] delivered to the Ka'bah" (Al-Ma'ida: 95); its place is "the Ancient House" (Al-Hajj: 33). It is sacrificed at Mina or in Makka (Muslim 1218; Abu Dawud 1937). A sacrifice made at home does not replace the Hady.
 
 </details>
 

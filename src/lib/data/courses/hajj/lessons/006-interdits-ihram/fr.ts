@@ -14,11 +14,11 @@ export const content = `# 📜 مَحْظُورَاتُ الإِحْرَام —
 ### 🔷 Les Versets des Interdits
 
 > **﴿ فَمَن فَرَضَ فِيهِنَّ الْحَجَّ فَلَا رَفَثَ وَلَا فُسُوقَ وَلَا جِدَالَ فِي الْحَجِّ ﴾**
-> *« Quiconque s'y impose le Hajj : point de rapport charnel (rafath), ni de perversité (fusûq), ni de dispute (jidâl) durant le Hajj »*
-> — [Al-Baqara : 197]
+> *« Si l'on se décide de l'accomplir, alors point de rapport sexuel, point de perversité, point de dispute pendant le pèlerinage »*
+> — [Al-Baqara : 197] (rafath, fusûq, jidâl)
 
 > **﴿ وَلَا تَحْلِقُوا رُءُوسَكُمْ حَتَّىٰ يَبْلُغَ الْهَدْيُ مَحِلَّهُ ﴾**
-> *« Ne rasez pas vos têtes avant que l'offrande n'ait atteint son lieu d'immolation »*
+> *« Et ne rasez pas vos têtes avant que l'offrande [l'animal à sacrifier] n'ait atteint son lieu d'immolation »*
 > — [Al-Baqara : 196]
 
 ---
@@ -84,7 +84,7 @@ export const content = `# 📜 مَحْظُورَاتُ الإِحْرَام —
 ### 4. Le Rasage et la Fidya
 
 > **﴿ فَمَن كَانَ مِنكُم مَّرِيضًا أَوْ بِهِ أَذًى مِّن رَّأْسِهِ فَفِدْيَةٌ مِّن صِيَامٍ أَوْ صَدَقَةٍ أَوْ نُسُكٍ ﴾**
-> *« Si l'un d'entre vous est malade ou souffre d'un mal à la tête, une compensation : jeûne, aumône ou sacrifice »*
+> *« Si l'un d'entre vous est malade ou souffre d'une affection de la tête (et doit se raser), qu'il se rachète alors par un Siyâm ou par une aumône ou par un sacrifice »*
 > — [Al-Baqara : 196]
 
 | Élément | Source |
@@ -110,7 +110,7 @@ export const content = `# 📜 مَحْظُورَاتُ الإِحْرَام —
 ### 6. La Chasse
 
 > **﴿ وَحُرِّمَ عَلَيْكُمْ صَيْدُ الْبَرِّ مَا دُمْتُمْ حُرُمًا ﴾**
-> *« La chasse terrestre vous est interdite tant que vous êtes en état d'Ihram »*
+> *« Et vous est illicite la chasse à terre tant que vous êtes en état d'Ihram »*
 > — [Al-Mâ'ida : 96]
 
 | Règle | Source |
@@ -142,7 +142,7 @@ export const content = `# 📜 مَحْظُورَاتُ الإِحْرَام —
 > Sa'îd ibn al-Musayyab : « Coupe-le » (Al-Muwaṭṭa' 20, 92).
 
 **Q3 : Mon épouse et moi voyageons ensemble pour le Hajj. Quelles précautions ?**
-> « Point de rapport charnel » (Al-Baqara : 197) jusqu'au Tawaf al-Ifada : avant lui, les femmes restent interdites ('Umar, Al-Muwaṭṭa' 20, 221).
+> « Point de rapport sexuel » (Al-Baqara : 197) jusqu'au Tawaf al-Ifada : avant lui, les femmes restent interdites ('Umar, Al-Muwaṭṭa' 20, 221).
 
 ---
 

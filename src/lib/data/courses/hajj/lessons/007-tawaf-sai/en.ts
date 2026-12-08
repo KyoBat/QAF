@@ -12,11 +12,11 @@ export const content = `# 📜 الطَّوَافُ وَالسَّعْيُ — T
 ## 📖 Foundational Qur'anic Texts
 
 > **﴿ وَلْيَطَّوَّفُوا بِالْبَيْتِ الْعَتِيقِ ﴾**
-> *"And let them perform Tawaf around the Ancient House"*
+> *"…and perform Tawaf around the ancient House"*
 > — [Al-Hajj: 29]
 
 > **﴿ إِنَّ الصَّفَا وَالْمَرْوَةَ مِن شَعَائِرِ اللَّهِ ۖ فَمَنْ حَجَّ الْبَيْتَ أَوِ اعْتَمَرَ فَلَا جُنَاحَ عَلَيْهِ أَن يَطَّوَّفَ بِهِمَا ﴾**
-> *"Indeed, as-Safa and al-Marwah are among the symbols of Allah. So whoever makes Hajj to the House or performs 'Umra - there is no blame upon him for walking between them"*
+> *"Indeed, as-Safa and al-Marwah are among the symbols of Allah. So whoever makes Hajj to the House or performs 'umrah - there is no blame upon him for walking between them"*
 > — [Al-Baqara: 158]
 
 > 'Aisha explained this "no blame": the Ansar hesitated to walk between Safa and Marwa because of what they used to do before Islam; the verse removed their unease. "Allah has not completed the Hajj or 'Umra of one who does not do Sa'i between Safa and Marwa." [Muslim (1277)]
@@ -86,7 +86,7 @@ export const content = `# 📜 الطَّوَافُ وَالسَّعْيُ — T
 ### 4. The Two Rak'as After Tawaf
 
 > **﴿ وَاتَّخِذُوا مِن مَّقَامِ إِبْرَاهِيمَ مُصَلًّى ﴾**
-> *"And take the Maqam of Ibrahim as a place of prayer"*
+> *"And take, [O believers], from the standing place of Abraham a place of prayer"*
 > — [Al-Baqara: 125]
 
 | Detail | Source |

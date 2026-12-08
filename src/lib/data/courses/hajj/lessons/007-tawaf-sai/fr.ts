@@ -12,11 +12,11 @@ export const content = `# 📜 الطَّوَافُ وَالسَّعْيُ — L
 ## 📖 Textes Coraniques Fondateurs
 
 > **﴿ وَلْيَطَّوَّفُوا بِالْبَيْتِ الْعَتِيقِ ﴾**
-> *« Et qu'ils accomplissent le Tawaf autour de l'Antique Maison »*
+> *« Et qu'ils fassent les circuits autour de l'Antique Maison »*
 > — [Al-Hajj : 29]
 
 > **﴿ إِنَّ الصَّفَا وَالْمَرْوَةَ مِن شَعَائِرِ اللَّهِ ۖ فَمَنْ حَجَّ الْبَيْتَ أَوِ اعْتَمَرَ فَلَا جُنَاحَ عَلَيْهِ أَن يَطَّوَّفَ بِهِمَا ﴾**
-> *« Certes, Safa et Marwa sont parmi les rites d'Allah. Quiconque fait le Hajj ou la 'Umra, nulle faute à lui de les parcourir »*
+> *« As-Safâ et Al-Marwah sont vraiment parmi les lieux sacrés d'Allah. Donc, quiconque fait pèlerinage à la Maison ou fait l'Umra ne commet pas de péché en faisant le va-et-vient entre ces deux monts »*
 > — [Al-Baqara : 158]
 
 > 'Aïsha expliqua ce « nulle faute » : les Ansar hésitaient à parcourir Safa et Marwa à cause de ce qu'ils faisaient avant l'Islam ; le verset leva leur gêne. « Allah n'a pas complété le Hajj ni la 'Umra de celui qui ne fait pas le Sa'i entre Safa et Marwa. » [Muslim (1277)]
@@ -86,7 +86,7 @@ export const content = `# 📜 الطَّوَافُ وَالسَّعْيُ — L
 ### 4. Les Deux Rak'at après le Tawaf
 
 > **﴿ وَاتَّخِذُوا مِن مَّقَامِ إِبْرَاهِيمَ مُصَلًّى ﴾**
-> *« Et prenez le Maqâm d'Ibrahim comme lieu de prière »*
+> *« Adoptez donc pour lieu de prière, ce lieu où Abraham se tint debout »*
 > — [Al-Baqara : 125]
 
 | Détail | Source |

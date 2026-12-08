@@ -106,19 +106,19 @@ export const content = `# 📜 الحَجّ — Introduction to the Pilgrimage
 
 > **﴿ وَأَتِمُّوا الْحَجَّ وَالْعُمْرَةَ لِلَّهِ ﴾**
 >
-> *"And complete the Hajj and 'Umra for Allah."* [Al-Baqara: 196]
+> *"And complete the Hajj and 'umrah for Allah."* [Al-Baqara: 196]
 
 **2. The call of Ibrahim عليه السلام:**
 
 > **﴿ وَأَذِّن فِي النَّاسِ بِالْحَجِّ يَأْتُوكَ رِجَالًا وَعَلَىٰ كُلِّ ضَامِرٍ يَأْتِينَ مِن كُلِّ فَجٍّ عَمِيقٍ ﴾**
 >
-> *"And proclaim to the people the Hajj; they will come to you on foot and on every lean camel; they will come from every distant pass."* [Al-Hajj: 27]
+> *"And proclaim to the people the Hajj [pilgrimage]; they will come to you on foot and on every lean camel; they will come from every distant pass…"* [Al-Hajj: 27]
 
 **3. The building of the Ka'ba:**
 
 > **﴿ وَإِذْ يَرْفَعُ إِبْرَاهِيمُ الْقَوَاعِدَ مِنَ الْبَيْتِ وَإِسْمَاعِيلُ رَبَّنَا تَقَبَّلْ مِنَّا ۖ إِنَّكَ أَنتَ السَّمِيعُ الْعَلِيمُ ﴾**
 >
-> *"And when Ibrahim was raising the foundations of the House and Isma'il: 'Our Lord, accept [this] from us. Indeed You are the Hearing, the Knowing.'"* [Al-Baqara: 127]
+> *"And [mention] when Abraham was raising the foundations of the House and [with him] Ishmael, [saying], 'Our Lord, accept [this] from us. Indeed You are the Hearing, the Knowing.'"* [Al-Baqara: 127]
 
 ### From the Sunna (من السنة)
 

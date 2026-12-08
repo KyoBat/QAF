@@ -22,7 +22,7 @@ export const content = `# 📜 أَرْكَانُ الحَجّ — Les Piliers d
 
 > **﴿ ثُمَّ لْيَقْضُوا تَفَثَهُمْ وَلْيُوفُوا نُذُورَهُمْ وَلْيَطَّوَّفُوا بِالْبَيْتِ الْعَتِيقِ ﴾**
 >
-> *« Puis, qu'ils mettent fin à leurs interdits, qu'ils accomplissent leurs vœux, et qu'ils fassent le Tawaf autour de l'Antique Maison. »* [Al-Hajj : 29]
+> *« Puis qu'ils mettent fin à leurs interdits (qu'ils nettoient leurs corps), qu'ils remplissent leurs vœux, et qu'ils fassent les circuits autour de l'Antique Maison. »* [Al-Hajj : 29]
 
 ---
 
@@ -53,7 +53,7 @@ export const content = `# 📜 أَرْكَانُ الحَجّ — Les Piliers d
 
 ### 1️⃣ Premier Pilier : L'Ihram (الإحرام)
 
-L'entrée dans le Hajj par l'intention : « Quiconque s'y engage (فَمَن فَرَضَ فِيهِنَّ الْحَجَّ)… » (Al-Baqara : 197) ; « Les actes ne valent que par les intentions » (Al-Bukhari 1). Le Prophète ﷺ commençait la Talbiya une fois sa chamelle debout à Dhul-Hulaifa (Al-Muwaṭṭa' 20, 30).
+L'entrée dans le Hajj par l'intention : « Si l'on se décide de l'accomplir (فَمَن فَرَضَ فِيهِنَّ الْحَجَّ)… » (Al-Baqara : 197) ; « Les actes ne valent que par les intentions » (Al-Bukhari 1). Le Prophète ﷺ commençait la Talbiya une fois sa chamelle debout à Dhul-Hulaifa (Al-Muwaṭṭa' 20, 30).
 
 ---
 
@@ -77,7 +77,7 @@ L'entrée dans le Hajj par l'intention : « Quiconque s'y engage (فَمَن ف�
 
 | Élément | Source |
 |---------|--------|
-| **Ordonné par le Coran** | « Et qu'ils fassent le Tawaf autour de l'Antique Maison » (Al-Hajj : 29) |
+| **Ordonné par le Coran** | « Et qu'ils fassent les circuits autour de l'Antique Maison » (Al-Hajj : 29) |
 | **7 tours, depuis la Pierre Noire** | Le Prophète ﷺ toucha le coin, accéléra trois tours et marcha quatre (Muslim 1218) |
 | **Le Hijr fait partie de la Maison** | « Le mur [du Hijr] fait-il partie de la Maison ? » — « Oui » (Al-Bukhari 1584) |
 | **La pureté** | « Fais ce que fait le pèlerin, sauf le Tawaf de la Maison, jusqu'à ce que tu sois pure » (Al-Bukhari 305) |

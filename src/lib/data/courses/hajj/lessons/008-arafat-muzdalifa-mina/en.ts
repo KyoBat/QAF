@@ -22,7 +22,7 @@ export const content = `# 📜 عَرَفَةُ وَمُزْدَلِفَةُ و�
 > — [Al-Baqara: 199]
 
 > **﴿ وَاذْكُرُوا اللَّهَ فِي أَيَّامٍ مَّعْدُودَاتٍ ۚ فَمَن تَعَجَّلَ فِي يَوْمَيْنِ فَلَا إِثْمَ عَلَيْهِ وَمَن تَأَخَّرَ فَلَا إِثْمَ عَلَيْهِ ۚ لِمَنِ اتَّقَىٰ ﴾**
-> *"And remember Allah during [specific] numbered days. Then whoever hastens [his departure] in two days - there is no sin upon him; and whoever delays - there is no sin upon him - for him who fears Allah."*
+> *"And remember Allah during [specific] numbered days. Then whoever hastens [his departure] in two days - there is no sin upon him; and whoever delays [until the third] - there is no sin upon him - for him who fears Allah."*
 > — [Al-Baqara: 203]
 
 ### The Sunna
@@ -100,7 +100,7 @@ export const content = `# 📜 عَرَفَةُ وَمُزْدَلِفَةُ و�
 | **After the meridian** | Ibn 'Umar: no stoning during the three days before the sun has passed the meridian (Al-Muwatta' 20, 216; Al-Bukhari 1746) |
 | **The three Jamarat in order, 7 pebbles each** | Al-Bukhari 1751 |
 | **Supplicating after the first two** | Ibn 'Umar stood long at the first two to supplicate, not at Al-'Aqaba (Al-Muwatta' 20, 211) |
-| **Leaving on the 12th** | "Whoever hastens in two days, there is no sin upon him" (Al-Baqara: 203); Ibn 'Umar: one who is still at Mina at sunset of the middle day does not leave before stoning the next day (Al-Muwatta' 20, 213) |
+| **Leaving on the 12th** | "Whoever hastens [his departure] in two days - there is no sin upon him" (Al-Baqara: 203); Ibn 'Umar: one who is still at Mina at sunset of the middle day does not leave before stoning the next day (Al-Muwatta' 20, 213) |
 | **The nights** | "Let no one spend the night anywhere but Mina" ('Urwa, Al-Muwatta' 20, 209) |
 | **Delegation** | 🟡 Malik: others throw for the child and the sick; the sick person offers a sacrifice (Al-Muwatta' 20, 215) |
 

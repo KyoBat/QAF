@@ -14,8 +14,8 @@ export const content = `# 📜 مَحْظُورَاتُ الإِحْرَام —
 ### 🔷 The Verses of the Prohibitions
 
 > **﴿ فَمَن فَرَضَ فِيهِنَّ الْحَجَّ فَلَا رَفَثَ وَلَا فُسُوقَ وَلَا جِدَالَ فِي الْحَجِّ ﴾**
-> *"So whoever has made Hajj obligatory upon himself therein, there is to be no sexual relations (rafath), no disobedience (fusuq) and no disputing (jidal) during Hajj"*
-> — [Al-Baqara: 197]
+> *"So whoever has made Hajj obligatory upon himself therein [by entering the state of ihram], there is [to be for him] no sexual relations and no disobedience and no disputing during Hajj"*
+> — [Al-Baqara: 197] (rafath, fusuq, jidal)
 
 > **﴿ وَلَا تَحْلِقُوا رُءُوسَكُمْ حَتَّىٰ يَبْلُغَ الْهَدْيُ مَحِلَّهُ ﴾**
 > *"And do not shave your heads until the sacrificial animal has reached its place of slaughter"*
@@ -84,7 +84,7 @@ export const content = `# 📜 مَحْظُورَاتُ الإِحْرَام —
 ### 4. Shaving and the Fidya
 
 > **﴿ فَمَن كَانَ مِنكُم مَّرِيضًا أَوْ بِهِ أَذًى مِّن رَّأْسِهِ فَفِدْيَةٌ مِّن صِيَامٍ أَوْ صَدَقَةٍ أَوْ نُسُكٍ ﴾**
-> *"And whoever among you is ill or has an ailment of the head, then a ransom of fasting or charity or sacrifice"*
+> *"And whoever among you is ill or has an ailment of the head [making shaving necessary must offer] a ransom of fasting [three days] or charity or sacrifice"*
 > — [Al-Baqara: 196]
 
 | Element | Source |
@@ -110,7 +110,7 @@ export const content = `# 📜 مَحْظُورَاتُ الإِحْرَام —
 ### 6. Hunting
 
 > **﴿ وَحُرِّمَ عَلَيْكُمْ صَيْدُ الْبَرِّ مَا دُمْتُمْ حُرُمًا ﴾**
-> *"But forbidden to you is the game of the land as long as you are in the state of Ihram"*
+> *"But forbidden to you is game from the land as long as you are in the state of ihram"*
 > — [Al-Ma'ida: 96]
 
 | Rule | Source |

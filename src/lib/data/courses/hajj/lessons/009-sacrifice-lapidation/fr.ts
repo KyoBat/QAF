@@ -14,7 +14,7 @@ export const content = `# 📜 الهَدْيُ وَالرَّمْيُ — Le Sa
 ### Le Coran
 
 > **﴿ فَمَن تَمَتَّعَ بِالْعُمْرَةِ إِلَى الْحَجِّ فَمَا اسْتَيْسَرَ مِنَ الْهَدْيِ ۚ فَمَن لَّمْ يَجِدْ فَصِيَامُ ثَلَاثَةِ أَيَّامٍ فِي الْحَجِّ وَسَبْعَةٍ إِذَا رَجَعْتُمْ ۗ تِلْكَ عَشَرَةٌ كَامِلَةٌ ﴾**
-> *« Quiconque a joui d'une vie normale après avoir fait la 'Umra en attendant le Hajj, doit faire un sacrifice qui lui soit facile. S'il n'a pas les moyens, qu'il jeûne trois jours pendant le Hajj et sept jours une fois rentré : soit en tout dix jours. »*
+> *« Quiconque a joui d'une vie normale après avoir fait l'Umra en attendant le pèlerinage, doit faire un sacrifice qui lui soit facile. S'il n'a pas les moyens qu'il jeûne trois jours pendant le pèlerinage et sept jours une fois rentré chez lui, soit en tout dix jours. »*
 > — [Al-Baqara : 196]
 
 > **﴿ لِيَشْهَدُوا مَنَافِعَ لَهُمْ وَيَذْكُرُوا اسْمَ اللَّهِ فِي أَيَّامٍ مَّعْلُومَاتٍ عَلَىٰ مَا رَزَقَهُم مِّن بَهِيمَةِ الْأَنْعَامِ ﴾**
@@ -128,7 +128,7 @@ export const content = `# 📜 الهَدْيُ وَالرَّمْيُ — Le Sa
 | Lapider avant le zénith les jours de Tashriq | Après le zénith (Al-Muwaṭṭa' 20, 216) |
 | Sacrifier avant l'aube du jour du Sacrifice | 🟡 Mālik : pas avant l'aube (Al-Muwaṭṭa' 20, 184) |
 | Ne pas vérifier les défauts de l'animal | Les quatre défauts évidents (An-Nasa'i 4369) |
-| Croire que la viande et le sang atteignent Allah | « Ce qui L'atteint, c'est la piété » (Al-Hajj : 37) |
+| Croire que la viande et le sang atteignent Allah | « ce qui L'atteint de votre part c'est la piété » (Al-Hajj : 37) |
 
 ---
 
@@ -159,7 +159,7 @@ export const content = `# 📜 الهَدْيُ وَالرَّمْيُ — Le Sa
 <details>
 <summary>📜 Voir la réponse</summary>
 
-> 💡 **Règle:** Le Hady est « une offrande qui atteindra la Ka'ba » (Al-Mâ'ida : 95) ; son lieu est « l'Antique Maison » (Al-Hajj : 33). Il se sacrifie à Mina ou à La Mecque (Muslim 1218 ; Abu Dawud 1937). Le sacrifice fait au pays ne remplace pas le Hady.
+> 💡 **Règle:** Le Hady est une « offrande qu'il fera parvenir à (destination des pauvres de) la Ka'aba » (Al-Mâ'ida : 95) ; son lieu est « l'Antique Maison » (Al-Hajj : 33). Il se sacrifie à Mina ou à La Mecque (Muslim 1218 ; Abu Dawud 1937). Le sacrifice fait au pays ne remplace pas le Hady.
 
 </details>
 
@@ -242,7 +242,7 @@ export const content = `# 📜 الهَدْيُ وَالرَّمْيُ — Le Sa
 
 > **﴿ رَبَّنَا وَاجْعَلْنَا مُسْلِمَيْنِ لَكَ وَمِن ذُرِّيَّتِنَا أُمَّةً مُّسْلِمَةً لَّكَ وَأَرِنَا مَنَاسِكَنَا وَتُبْ عَلَيْنَا ۖ إِنَّكَ أَنتَ التَّوَّابُ الرَّحِيمُ ﴾**
 >
-> *« Notre Seigneur ! Fais de nous Tes Soumis, et de notre descendance une communauté soumise à Toi. Montre-nous nos rites et accepte de nous le repentir. Car c'est Toi certes l'Accueillant au repentir, le Miséricordieux. »* [Al-Baqara : 128] — l'invocation d'Ibrahim et d'Isma'il
+> *« Notre Seigneur ! Fais de nous Tes Soumis, et de notre descendance une communauté soumise à Toi. Et montre-nous nos rites et accepte de nous le repentir. Car c'est Toi certes l'Accueillant au repentir, le Miséricordieux. »* [Al-Baqara : 128] — l'invocation d'Ibrahim et d'Isma'il
 
 ---
 

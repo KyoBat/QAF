@@ -15,7 +15,7 @@ export const content = `# 📜 شُرُوطُ وُجُوبِ الحَجّ — Le
 
 > **﴿ وَلِلَّهِ عَلَى النَّاسِ حِجُّ الْبَيْتِ مَنِ اسْتَطَاعَ إِلَيْهِ سَبِيلًا ﴾**
 >
-> *« Et c'est un devoir envers Allah pour les gens qui ont la capacité (Istita'a), d'aller faire le pèlerinage de la Maison. »* [Âl-Imrân : 97]
+> *« Et c'est un devoir envers Allah pour les gens qui ont les moyens, d'aller faire le pèlerinage de la Maison. »* [Âl-Imrân : 97]
 
 ---
 
@@ -65,7 +65,7 @@ L'enfant n'est pas tenu au Hajj, mais son Hajj est valide.
 
 #### 📌 La Capacité (الاستطاعة)
 
-C'est la condition posée par le verset : « pour qui en a les moyens » (Âl-Imrân : 97). Allah n'impose à personne au-delà de sa capacité (Al-Baqarah : 286).
+C'est la condition posée par le verset : « pour les gens qui ont les moyens » (Âl-Imrân : 97). Allah n'impose à personne au-delà de sa capacité (Al-Baqarah : 286).
 
 ---
 
@@ -202,7 +202,7 @@ C'est la condition posée par le verset : « pour qui en a les moyens » (Âl-Im
 
 > **﴿ رَبَّنَا وَلَا تُحَمِّلْنَا مَا لَا طَاقَةَ لَنَا بِهِ ۖ وَاعْفُ عَنَّا وَاغْفِرْ لَنَا وَارْحَمْنَا ﴾**
 >
-> *« Seigneur ! Ne nous charge pas de ce que nous ne pouvons supporter, efface nos fautes, pardonne-nous et fais-nous miséricorde. »* [Al-Baqarah : 286]
+> *« Seigneur ! Ne nous impose pas ce que nous ne pouvons supporter, efface nos fautes, pardonne-nous et fais-nous miséricorde. »* [Al-Baqarah : 286]
 
 ---
 
@@ -213,7 +213,7 @@ C'est la condition posée par le verset : « pour qui en a les moyens » (Âl-Im
 | 1️⃣ | **Puberté** | Le Hajj de l'enfant est valide (Muslim 1336) |
 | 2️⃣ | **Raison** | La plume est levée pour le déficient mental (At-Tirmidhi 1423) |
 | 3️⃣ | **Liberté** | 🟡 Mālik, Al-Muwaṭṭa' 20, 172 |
-| 4️⃣ | **Capacité** | « Pour qui en a les moyens » (Âl-Imrân : 97) |
+| 4️⃣ | **Capacité** | « Pour les gens qui ont les moyens » (Âl-Imrân : 97) |
 | 5️⃣ | **Mahram (femme)** | 🟡 Mālik : en groupe de femmes si pas de Mahram (Al-Muwaṭṭa') |
 | 6️⃣ | **Hajj pour autrui** | Permis pour un parent (Al-Bukhari 1513, 1852), après son propre Hajj (Abu Dawud 1811) |
 

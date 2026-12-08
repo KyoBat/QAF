@@ -14,7 +14,7 @@ export const content = `# 📜 وَاجِبَاتُ الحَجّ — The Obligat
 ### 🔷 The Verse of Completion
 
 > **﴿ وَأَتِمُّوا الْحَجَّ وَالْعُمْرَةَ لِلَّهِ ﴾**
-> *"And complete the Hajj and 'Umra for Allah"*
+> *"And complete the Hajj and 'umrah for Allah"*
 > — [Al-Baqara: 196]
 
 ### 🔷 The Principle of Compensation
@@ -119,7 +119,7 @@ export const content = `# 📜 وَاجِبَاتُ الحَجّ — The Obligat
 | Mistake | Correction |
 |---------|------------|
 | Thinking that forgetting a rite invalidates Hajj | It is made up for with a sacrifice (Al-Muwatta' 20, 189) |
-| Thinking one must stay at Mina on the 13th | "Whoever hastens in two days, there is no sin upon him" (Al-Baqara: 203) |
+| Thinking one must stay at Mina on the 13th | "Whoever hastens [his departure] in two days - there is no sin upon him" (Al-Baqara: 203) |
 | Thinking a woman must shave | She only shortens (Abu Dawud 1985) |
 | Thinking a menstruating woman must wait for the farewell | She is exempted (Al-Bukhari 1755) |
 

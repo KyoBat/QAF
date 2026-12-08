@@ -22,7 +22,7 @@ export const content = `# 📜 الإِحْرَامُ وَالمَوَاقِيت
 
 > **﴿ الْحَجُّ أَشْهُرٌ مَعْلُومَاتٌ فَمَن فَرَضَ فِيهِنَّ الْحَجَّ فَلَا رَفَثَ وَلَا فُسُوقَ وَلَا جِدَالَ فِي الْحَجِّ ﴾**
 >
-> *« Le Hajj a lieu dans des mois connus. Quiconque s'y engage, point de rapport [conjugal], point de perversité, point de dispute durant le Hajj. »* [Al-Baqara : 197]
+> *« Le pèlerinage a lieu dans des mois connus. Si l'on se décide de l'accomplir, alors point de rapport sexuel, point de perversité, point de dispute pendant le pèlerinage. »* [Al-Baqara : 197]
 
 ---
 

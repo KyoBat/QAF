@@ -14,7 +14,7 @@ export const content = `# 📜 وَاجِبَاتُ الحَجّ — Les Obligat
 ### 🔷 Le Verset de l'Accomplissement
 
 > **﴿ وَأَتِمُّوا الْحَجَّ وَالْعُمْرَةَ لِلَّهِ ﴾**
-> *« Accomplissez pour Allah le Hajj et la 'Umra dans leur intégralité »*
+> *« Et accomplissez pour Allah le pèlerinage et l'Umra »*
 > — [Al-Baqara : 196]
 
 ### 🔷 Le Principe de la Compensation
@@ -60,7 +60,7 @@ export const content = `# 📜 وَاجِبَاتُ الحَجّ — Les Obligat
 #### 🟡 La Nuit à Muzdalifa
 
 > **﴿ فَإِذَا أَفَضْتُم مِّنْ عَرَفَاتٍ فَاذْكُرُوا اللَّهَ عِندَ الْمَشْعَرِ الْحَرَامِ ﴾**
-> *« Puis, quand vous déferlez depuis 'Arafat, invoquez Allah près du Mash'ar al-Harâm (Muzdalifa) »*
+> *« Puis, quand vous déferlez depuis 'Arafât, invoquez Allah, à Al-Mach'ar-al-haram (Al-Muzdalifa) »*
 > — [Al-Baqara : 198]
 
 | Élément | Source |
@@ -119,7 +119,7 @@ export const content = `# 📜 وَاجِبَاتُ الحَجّ — Les Obligat
 | Erreur | Correction |
 |--------|------------|
 | Croire qu'oublier un rite annule le Hajj | Il se compense par un sacrifice (Al-Muwaṭṭa' 20, 189) |
-| Se croire obligé de rester à Mina le 13 | « Quiconque se hâte en deux jours, nul péché sur lui » (Al-Baqara : 203) |
+| Se croire obligé de rester à Mina le 13 | « il n'y a pas de péché, pour qui se comporte en piété, à partir au bout de deux jours » (Al-Baqara : 203) |
 | Penser que la femme doit se raser | Elle raccourcit seulement (Abu Dawud 1985) |
 | Croire que la femme en règles doit attendre pour l'adieu | Elle en est dispensée (Al-Bukhârî 1755) |
 
@@ -203,7 +203,7 @@ export const content = `# 📜 وَاجِبَاتُ الحَجّ — Les Obligat
 
 > **﴿ وَاذْكُرُوا اللَّهَ فِي أَيَّامٍ مَّعْدُودَاتٍ ﴾**
 >
-> *« Et invoquez Allah pendant des jours comptés. »* [Al-Baqara : 203] — les jours de Mina
+> *« Et invoquez Allah pendant un nombre de jours déterminés. »* [Al-Baqara : 203] — les jours de Mina
 
 ---
 

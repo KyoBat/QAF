@@ -14,11 +14,11 @@ export const content = `# 📜 العُمْرَةُ — Al-'Umra: The Lesser Pil
 ### The Qur'an
 
 > **﴿ وَأَتِمُّوا الْحَجَّ وَالْعُمْرَةَ لِلَّهِ ۚ فَإِنْ أُحْصِرْتُمْ فَمَا اسْتَيْسَرَ مِنَ الْهَدْيِ ﴾**
-> *"And complete the Hajj and 'Umra for Allah. But if you are prevented, then [offer] what can be obtained with ease of sacrificial animals."*
+> *"And complete the Hajj and 'umrah for Allah. But if you are prevented, then [offer] what can be obtained with ease of sacrificial animals."*
 > — [Al-Baqara: 196]
 
 > **﴿ إِنَّ الصَّفَا وَالْمَرْوَةَ مِن شَعَائِرِ اللَّهِ ۖ فَمَنْ حَجَّ الْبَيْتَ أَوِ اعْتَمَرَ فَلَا جُنَاحَ عَلَيْهِ أَن يَطَّوَّفَ بِهِمَا ﴾**
-> *"Indeed, as-Safa and al-Marwah are among the symbols of Allah. So whoever makes Hajj to the House or performs 'Umra - there is no blame upon him for walking between them."*
+> *"Indeed, as-Safa and al-Marwah are among the symbols of Allah. So whoever makes Hajj to the House or performs 'umrah - there is no blame upon him for walking between them."*
 > — [Al-Baqara: 158]
 
 ### The Sunna

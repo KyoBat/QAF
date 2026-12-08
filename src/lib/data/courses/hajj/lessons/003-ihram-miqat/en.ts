@@ -22,7 +22,7 @@ export const content = `# 📜 الإِحْرَامُ وَالمَوَاقِيت
 
 > **﴿ الْحَجُّ أَشْهُرٌ مَعْلُومَاتٌ فَمَن فَرَضَ فِيهِنَّ الْحَجَّ فَلَا رَفَثَ وَلَا فُسُوقَ وَلَا جِدَالَ فِي الْحَجِّ ﴾**
 >
-> *"Hajj is [during] well-known months, so whoever has made Hajj obligatory upon himself therein, there is to be no sexual relations, no disobedience and no disputing during Hajj."* [Al-Baqara: 197]
+> *"Hajj is [during] well-known months, so whoever has made Hajj obligatory upon himself therein [by entering the state of ihram], there is [to be for him] no sexual relations and no disobedience and no disputing during Hajj."* [Al-Baqara: 197]
 
 ---
 

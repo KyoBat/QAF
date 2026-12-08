@@ -15,7 +15,7 @@ export const content = `# 📜 الحَجّ — Introduction au Pèlerinage
 
 > **﴿ وَلِلَّهِ عَلَى النَّاسِ حِجُّ الْبَيْتِ مَنِ اسْتَطَاعَ إِلَيْهِ سَبِيلًا ۚ وَمَن كَفَرَ فَإِنَّ اللَّهَ غَنِيٌّ عَنِ الْعَالَمِينَ ﴾**
 >
-> *« Et c'est un devoir envers Allah pour les gens qui en ont les moyens, d'aller faire le pèlerinage de la Maison. Et quiconque mécroit... Allah Se passe largement des mondes. »* [Âl-Imrân : 97]
+> *« Et c'est un devoir envers Allah pour les gens qui ont les moyens, d'aller faire le pèlerinage de la Maison. Et quiconque ne croit pas… Allah Se passe largement des mondes. »* [Âl-Imrân : 97]
 
 ### 🔷 Le Hadith des Piliers
 
@@ -106,19 +106,19 @@ export const content = `# 📜 الحَجّ — Introduction au Pèlerinage
 
 > **﴿ وَأَتِمُّوا الْحَجَّ وَالْعُمْرَةَ لِلَّهِ ﴾**
 >
-> *« Accomplissez le Hajj et la Omra pour Allah. »* [Al-Baqarah : 196]
+> *« Et accomplissez pour Allah le pèlerinage et l'Umra. »* [Al-Baqarah : 196]
 
 **2. L'appel d'Ibrahim عليه السلام :**
 
 > **﴿ وَأَذِّن فِي النَّاسِ بِالْحَجِّ يَأْتُوكَ رِجَالًا وَعَلَىٰ كُلِّ ضَامِرٍ يَأْتِينَ مِن كُلِّ فَجٍّ عَمِيقٍ ﴾**
 >
-> *« Et fais aux gens une annonce pour le Hajj. Ils viendront vers toi, à pied, et aussi sur toute monture amaigrie, venant de tout chemin éloigné. »* [Al-Hajj : 27]
+> *« Et fais aux gens une annonce pour le Hajj. Ils viendront vers toi, à pied, et aussi sur toute monture, venant de tout chemin éloigné… »* [Al-Hajj : 27]
 
 **3. La construction de la Ka'ba :**
 
 > **﴿ وَإِذْ يَرْفَعُ إِبْرَاهِيمُ الْقَوَاعِدَ مِنَ الْبَيْتِ وَإِسْمَاعِيلُ رَبَّنَا تَقَبَّلْ مِنَّا ۖ إِنَّكَ أَنتَ السَّمِيعُ الْعَلِيمُ ﴾**
 >
-> *« Et quand Ibrahim et Isma'il élevaient les assises de la Maison : "Ô notre Seigneur, accepte ceci de notre part ! Car c'est Toi l'Audient, l'Omniscient." »* [Al-Baqarah : 127]
+> *« Et quand Abraham et Ismaël élevaient les assises de la Maison : "Ô notre Seigneur, accepte ceci de notre part ! Car c'est Toi l'Audient, l'Omniscient." »* [Al-Baqarah : 127]
 
 ### De la Sunna (من السنة)
 
@@ -174,7 +174,7 @@ export const content = `# 📜 الحَجّ — Introduction au Pèlerinage
 <details>
 <summary>📜 Voir la réponse</summary>
 
-> 💡 **Règle:** Le Hajj est dû par « ceux qui en ont les moyens » (Âl-Imrân : 97). Tant qu'Ahmed n'en a pas les moyens, il n'est pas obligatoire pour lui.
+> 💡 **Règle:** Le Hajj est dû par « les gens qui ont les moyens » (Âl-Imrân : 97). Tant qu'Ahmed n'en a pas les moyens, il n'est pas obligatoire pour lui.
 
 </details>
 
