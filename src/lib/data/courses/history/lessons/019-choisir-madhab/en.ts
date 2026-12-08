@@ -88,7 +88,7 @@ The imams themselves asked that their word not be placed before the Sunna:
 |------|--------|--------|
 | **Mālik** | **« إنما أنا بشر أخطئ وأصيب، فانظروا في رأيي، فكلما وافق الكتاب والسنة فخذوا به، وكلما لم يوافق الكتاب والسنة فاتركوه »** — *"I am only a man: I err and I am right. Examine my opinion: whatever agrees with the Book and the Sunna, take it; whatever does not agree with them, leave it."* | Ibn 'Abd al-Barr, *Jāmi' Bayān al-'Ilm*, vol. 1 p. 775, from Ma'n ibn 'Īsā |
 | **Ash-Shāfi'ī** | **« إذا وجدتم في كتابي خلاف سنة رسول الله ﷺ فقولوا بسنة رسول الله ﷺ ودعوا ما قلت »** — *"If you find in my book anything contrary to the Sunna of the Messenger of Allah ﷺ, say what the Sunna says, and leave what I said."* | al-Bayhaqī, *Ma'rifat as-Sunan wa-l-Āthār*, vol. 1 p. 217, from ar-Rabī' ibn Sulaymān |
-| **Aḥmad** | Abū Dāwūd asked him whether al-Awzā'ī followed the Sunna more closely than Mālik. He replied: **« لا تقلد دينك أحدا من هؤلاء، ما جاء عن النبي ﷺ وأصحابه فخذ به »** — *"Do not blindly follow any of them in your religion. What comes from the Prophet ﷺ and his Companions, take it."* | Abū Dāwūd, *Masā'il al-Imām Aḥmad*, no. 1793 |
+| **Aḥmad** | Abū Dāwūd asked him whether al-Awzā'ī followed the Sunna more closely than Mālik. He replied: **« لا تقلد دينك أحدا من هؤلاء، ما جاء عن النبي ﷺ وأصحابه فخذ به »** — *"Do not blindly follow any of them in your religion. What comes from the Prophet ﷺ and his Companions, take it."* | Abū Dāwūd, *Masā'il al-Imām Aḥmad*, no. 1793, p. 369 |
 
 > 💡 These words do not exempt the one who does not know from asking scholars. They remind us that no imam is infallible, and that his school leads to the Book and the Sunna.
 
@@ -184,7 +184,7 @@ Mālik held the most respected book of Medina, and a caliph ready to impose it o
 | **Al-Muqaddima** (Tārīkh Ibn Khaldūn, vol. 1) — p. 566-568 | Ibn Khaldūn |
 | **Jāmi' Bayān al-'Ilm wa Faḍlih** — vol. 1 p. 775; vol. 2 p. 927 | Ibn 'Abd al-Barr |
 | **Ma'rifat as-Sunan wa-l-Āthār** — vol. 1 p. 217 | al-Bayhaqī |
-| **Masā'il al-Imām Aḥmad** — no. 1793 (narrated by Abū Dāwūd) | Abū Dāwūd |
+| **Masā'il al-Imām Aḥmad** — no. 1793, p. 369 (narrated by Abū Dāwūd) | Abū Dāwūd |
 
 > 💡 **Where do these words come from?** The scholars' words in this lesson were read in the books above, at the volumes and pages given. To go further, study these sources with a teacher: draw close to the scholars and trusted teachers of your town, and put your questions to them. ﴿ So ask the people of the message if you do not know ﴾ [An-Nahl : 43]
 `;

@@ -88,7 +88,7 @@ Les imams eux-mêmes ont demandé qu'on ne fasse pas passer leur parole avant la
 |------|--------|--------|
 | **Mālik** | **« إنما أنا بشر أخطئ وأصيب، فانظروا في رأيي، فكلما وافق الكتاب والسنة فخذوا به، وكلما لم يوافق الكتاب والسنة فاتركوه »** — *« Je ne suis qu'un homme : je me trompe et j'ai raison. Examinez mon avis : tout ce qui s'accorde avec le Livre et la Sunna, prenez-le ; tout ce qui ne s'y accorde pas, laissez-le. »* | Ibn 'Abd al-Barr, *Jāmi' Bayān al-'Ilm*, t. 1 p. 775, d'après Ma'n ibn 'Īsā |
 | **Ash-Shāfi'ī** | **« إذا وجدتم في كتابي خلاف سنة رسول الله ﷺ فقولوا بسنة رسول الله ﷺ ودعوا ما قلت »** — *« Si vous trouvez dans mon livre quelque chose de contraire à la Sunna du Messager d'Allah ﷺ, dites ce que dit la Sunna, et laissez ce que j'ai dit. »* | al-Bayhaqī, *Ma'rifat as-Sunan wa-l-Āthār*, t. 1 p. 217, d'après ar-Rabī' ibn Sulaymān |
-| **Aḥmad** | Abū Dāwūd lui demanda si al-Awzā'ī suivait mieux la Sunna que Mālik. Il répondit : **« لا تقلد دينك أحدا من هؤلاء، ما جاء عن النبي ﷺ وأصحابه فخذ به »** — *« Ne suis aveuglément aucun d'eux dans ta religion. Ce qui vient du Prophète ﷺ et de ses Compagnons, prends-le. »* | Abū Dāwūd, *Masā'il al-Imām Aḥmad*, n° 1793 |
+| **Aḥmad** | Abū Dāwūd lui demanda si al-Awzā'ī suivait mieux la Sunna que Mālik. Il répondit : **« لا تقلد دينك أحدا من هؤلاء، ما جاء عن النبي ﷺ وأصحابه فخذ به »** — *« Ne suis aveuglément aucun d'eux dans ta religion. Ce qui vient du Prophète ﷺ et de ses Compagnons, prends-le. »* | Abū Dāwūd, *Masā'il al-Imām Aḥmad*, n° 1793, p. 369 |
 
 > 💡 Ces paroles ne dispensent pas celui qui ne sait pas de demander aux savants. Elles rappellent qu'aucun imam n'est infaillible, et que son école mène vers le Livre et la Sunna.
 
@@ -184,7 +184,7 @@ Mālik avait entre les mains le livre le plus respecté de Médine, et un calife
 | **Al-Muqaddima** (Tārīkh Ibn Khaldūn, t. 1) — p. 566-568 | Ibn Khaldūn |
 | **Jāmi' Bayān al-'Ilm wa Faḍlih** — t. 1 p. 775 ; t. 2 p. 927 | Ibn 'Abd al-Barr |
 | **Ma'rifat as-Sunan wa-l-Āthār** — t. 1 p. 217 | al-Bayhaqī |
-| **Masā'il al-Imām Aḥmad** — n° 1793 (riwāyat Abī Dāwūd) | Abū Dāwūd |
+| **Masā'il al-Imām Aḥmad** — n° 1793, p. 369 (riwāyat Abī Dāwūd) | Abū Dāwūd |
 
 > 💡 **D'où viennent ces paroles ?** Les paroles de savants de cette leçon ont été lues dans les ouvrages ci-dessus, aux tomes et pages indiqués. Pour aller plus loin, étudie ces sources auprès d'un maître : rapproche-toi des savants et des enseignants de confiance de ta ville, et pose-leur tes questions. ﴿ Demandez donc aux gens du rappel si vous ne savez pas ﴾ [An-Nahl : 43]
 `;
