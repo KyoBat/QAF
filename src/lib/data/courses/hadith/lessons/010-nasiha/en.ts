@@ -1,18 +1,22 @@
 /**
- * Sciences du Hadith - Lesson 010: Religion is Sincere Advice
- * The Religion is Naṣīḥa — Sincere Counsel
- * English content - Academic methodology with verified references
+ * Hadith Sciences - Lesson 010: الدين النصيحة
+ * The Religion is Sincere Counsel
+ * English Content - Academic methodology with verified references
  */
 
-export const content = `# 📜 The Religion is Sincere Advice — الدِّينُ النَّصِيحَةُ
+export const content = `# 📜 The Religion is Sincere Counsel — الدِّينُ النَّصِيحَةُ
 
-> This hadith is one of the **pillars of Islam**. An-Nawawī included it in his Forty Hadiths because it defines religion through **absolute sincerity toward all**.
+> Kufa, on the day its governor, al-Mughīra ibn Shu'ba, dies. The city holds its breath. The Companion **Jarīr ibn 'Abd Allāh** stands up in the mosque, praises Allah, calls for calm until the new governor arrives, and asks people to pray for the forgiveness of the old one. Then he says: *"I went to the Prophet ﷺ and said to him: 'I pledge allegiance to you on Islam.' He added a condition: 'and sincere counsel to every Muslim'. It was on this that I pledged allegiance to him. By the Lord of this mosque, I am a sincere counsellor to you."* Then he asked Allah's forgiveness and came down (al-Bukhārī 58). A single word was part of his oath: naṣīḥa.
 
 ---
 
 ## 📖 Text of the Hadith
 
-### 🔷 Arabic Text with Tashkīl
+### 🔷 Vocalised Arabic Text
+
+عَنْ **تَمِيمٍ الدَّارِيِّ** رَضِيَ اللهُ عَنْهُ أَنَّ النَّبِيَّ ﷺ قَالَ:
+
+**« الدِّينُ النَّصِيحَةُ »** قُلْنَا: لِمَنْ؟ قَالَ: **« لِلَّهِ وَلِكِتَابِهِ وَلِرَسُولِهِ وَلأَئِمَّةِ الْمُسْلِمِينَ وَعَامَّتِهِمْ »**
 
 <div class="scene-box">
 
@@ -20,58 +24,56 @@ export const content = `# 📜 The Religion is Sincere Advice — الدِّين
 
 ---
 
-**🟢 The Prophet ﷺ:** "الدِّينُ النَّصِيحَةُ" — *The religion is sincere advice.*
+**🟢 The Prophet ﷺ:** « الدِّينُ النَّصِيحَةُ » — *The religion is sincere counsel.*
 
 ---
 
-**🔵 The Companions:** To whom, O Messenger of Allah?
+**🔵 The Companions:** To whom?
 
 ---
 
-**🟢 The Prophet ﷺ:** 
-"**للهِ** — To Allah
+**🟢 The Prophet ﷺ:**
+« **للهِ** — To Allah
 **وَلِكِتَابِهِ** — To His Book
 **وَلِرَسُولِهِ** — To His Messenger
 **وَلأَئِمَّةِ الْمُسْلِمِينَ** — To the leaders of the Muslims
-**وَعَامَّتِهِمْ** — And to the common Muslims."
+**وَعَامَّتِهِمْ** — And to the Muslims in general. »
 
 </div>
 
 ---
 
-### 📚 Ḥadīth Classification (Takhrīj)
+### 📚 Classification of the Hadith (Takhrīj)
 
-| Source | Number | Ruling |
+| Source | Number | Status |
 |--------|--------|--------|
 | **Ṣaḥīḥ Muslim** | 55 | ✅ Authentic |
 | **Sunan Abū Dāwūd** | 4944 | ✅ Authentic |
 | **Sunan an-Nasā'ī** | 4198 | ✅ Authentic |
-| **Musnad Aḥmad** | 16935 | ✅ Authentic |
 
-> 💡 This hadith is part of **An-Nawawī's Forty** (Hadith 7). Imam Muslim placed it in the Book of Faith, indicating that naṣīḥa is an essential component of Iman.
+> 💡 An-Nawawī specifies that this hadith is not in al-Bukhārī: **Tamīm ad-Dārī has no hadith from the Prophet ﷺ in al-Bukhārī's Ṣaḥīḥ, and only one in Muslim's: this one.**
 
 ---
 
-## 🎓 Status of this Ḥadīth
+## 🎓 Status of this Hadith
 
-### 📌 Scholars' Statements
+### 📌 Statements of the Scholars
 
-| Scholar | Quote |
-|---------|-------|
-| **Imam an-Nawawī** (may Allah have mercy on him) | *"This hadith is tremendous; upon it revolves Islam. Some scholars said: Islam revolves around four hadiths, and this is one of them."* — *Sharḥ Ṣaḥīḥ Muslim* |
-| **Ibn Rajab al-Ḥanbalī** (may Allah have mercy on him) | *"The Prophet ﷺ summarized the entire religion in a single word: naṣīḥa. This shows its paramount importance."* — *Jāmi' al-'Ulūm wal-Ḥikam* |
-| **Abū Dāwūd** (may Allah have mercy on him) | *"This hadith is one of the hadiths around which the fiqh of Islam revolves."* — cited by Ibn Rajab |
-| **Al-Khaṭṭābī** (may Allah have mercy on him) | *"Naṣīḥa is a comprehensive word encompassing all good for the one being advised. It is the religion itself."* — *Ma'ālim as-Sunan* |
+| Scholar | What he said | Where to read it |
+|---------|--------------|------------------|
+| **Imam an-Nawawī** رحمه الله | *"It is a hadith of immense importance, and Islam revolves around it. As for what groups of scholars said, that it is one of the four hadiths that gather Islam, it is not so: Islam revolves around this one alone."* | *Sharḥ Ṣaḥīḥ Muslim* |
+| **Al-Khaṭṭābī** رحمه الله | *"Naṣīḥa is a comprehensive word: it means securing the share of good for the one counselled. There is no single word in the Arabic language that fully expresses this meaning."* | Quoted by an-Nawawī |
+| **Al-Khaṭṭābī** رحمه الله | *"The meaning of the hadith is: the pillar of the religion and what keeps it standing is naṣīḥa, as one says: 'Hajj is 'Arafa'."* | Quoted by an-Nawawī |
+| **Ibn Baṭṭāl** رحمه الله | Naṣīḥa is a **collective obligation** (farḍ kifāya): if some fulfil it, the others are exempt. | Quoted by an-Nawawī |
 
-### 📌 Why is this Ḥadīth Fundamental?
+### 📌 Why is this Hadith Fundamental?
 
 | # | Reason | Explanation |
 |---|--------|-------------|
-| 1️⃣ | **The religion in one word** | Naṣīḥa = the essence of Islam |
-| 2️⃣ | **Social structure of the Ummah** | Relationships at all levels |
-| 3️⃣ | **Vertical and horizontal sincerity** | Toward Allah and toward creation |
-| 4️⃣ | **Ethical pillar** | Foundation of Muslim integrity |
-| 5️⃣ | **Five recipients** | Complete coverage of relationships |
+| 1️⃣ | **The religion summed up in one word** | Naṣīḥa is its pillar |
+| 2️⃣ | **Social structure of the Ummah** | Relationship between all levels |
+| 3️⃣ | **Vertical and horizontal sincerity** | Towards Allah and towards creatures |
+| 4️⃣ | **Five recipients** | Complete coverage of relationships |
 
 ---
 
@@ -82,170 +84,157 @@ export const content = `# 📜 The Religion is Sincere Advice — الدِّين
 | Term | Transliteration | Meaning |
 |------|-----------------|---------|
 | **الدِّينُ** | ad-dīn | The religion |
-| **النَّصِيحَةُ** | an-naṣīḥa | Sincere advice, loyalty |
+| **النَّصِيحَةُ** | an-naṣīḥa | Sincere counsel, loyalty |
 | **للهِ** | lillāh | To Allah |
 | **لِكِتَابِهِ** | li-kitābihi | To His Book |
 | **لِرَسُولِهِ** | li-rasūlihi | To His Messenger |
 | **لأَئِمَّةِ** | li-a'immati | To the leaders |
-| **عَامَّتِهِمْ** | 'āmmatihim | Their common people, the masses |
+| **عَامَّتِهِمْ** | 'āmmatihim | Their generality |
 
 ### 📐 Grammatical Analysis
 
 | Element | Analysis |
 |---------|----------|
-| **الدِّينُ** | Mubtada' (subject), nominative |
-| **النَّصِيحَةُ** | Khabar (predicate), nominative |
+| **الدِّينُ** | Mubtada' (subject), marfū' |
+| **النَّصِيحَةُ** | Khabar (predicate), marfū' |
 | **للهِ** | Jārr wa-majrūr (preposition + complement) |
 
-### 🔎 Linguistic Subtlety
+### 🔎 Two images for one word (al-Khaṭṭābī)
 
-The word **نَصِيحَة** comes from the root **ن-ص-ح** which means:
-
-1. **To purify**: نَصَحَ العَسَلَ = to purify honey from impurities
-2. **To be sincere**: Wanting pure good without mixture
-3. **To sew firmly**: نَصَحَ الثَّوبَ = to sew a garment tightly
-
-> Naṣīḥa is therefore: **pure sincerity without impurity**, which **consolidates** bonds like strong stitching.
-
-**The structure "الدِّينُ النَّصِيحَةُ":**
-
-This is an **exclusive nominal sentence** (جملة اسمية حصرية). It means:
-> *"The religion IS NOTHING BUT sincere advice"* — it is its very essence.
+| Proposed origin | Image |
+|-----------------|-------|
+| **نَصَحَ الرَّجُلُ ثَوْبَهُ**: sewing one's garment | The counsellor **closes the tears** of the one he counsels, as one sews up a garment |
+| **نَصَحْتُ الْعَسَلَ**: purifying honey of its wax | The counsellor **purifies his words of all deceit**, as one purifies honey |
 
 ---
 
-## 📌 Detailed Explanation
+## 📚 Detailed Explanation
 
 ### 🔷 The Five Recipients of Naṣīḥa
+
+An-Nawawī gathers what al-Khaṭṭābī and other scholars said about it:
 
 #### 1. Naṣīḥa to Allah (للهِ)
 
 | Aspect | Application |
 |--------|-------------|
-| **Believing in His oneness** | Tawḥīd in worship |
-| **Worshiping Him sincerely** | Without ostentation (riyā') |
-| **Loving Him** | More than anything else |
-| **Fearing Him** | With hope in His mercy |
-| **Obeying His commands** | Following His legislation |
-| **Avoiding His prohibitions** | Staying away from ḥarām |
-| **Repenting to Him** | Returning constantly |
+| **Believing in Him** | Without associating anything with Him |
+| **Describing Him with His attributes of perfection** | And declaring Him free of every imperfection |
+| **Obeying Him** | And avoiding disobedience to Him |
+| **Loving and hating for His sake** | |
+| **Acknowledging His blessings** | And thanking Him for them |
+| **Sincerity in all things** | |
+
+> Al-Khaṭṭābī adds: in reality, this counsel comes back to the servant himself, **for Allah has no need of anyone's counsel**.
 
 #### 2. Naṣīḥa to His Book (لِكِتَابِهِ)
 
 | Aspect | Application |
 |--------|-------------|
-| **Believing in it** | Uncreated Word of Allah |
-| **Reading it** | Regular recitation |
-| **Pondering it** | Understanding its meanings |
-| **Memorizing it** | What one can |
-| **Acting upon it** | Implementing its rulings |
-| **Teaching it** | Transmitting it |
-| **Defending it** | Against deviant interpretations |
+| **Believing it is the speech of Allah** | That no human speech resembles it |
+| **Reciting it as it should be** | With humility, pronouncing its letters properly |
+| **Defending it** | Against those who distort its meaning |
+| **Understanding its sciences** | Its parables, its exhortations |
+| **Putting it into practice** | Holding to its rulings |
+| **Making it known** | And calling to it |
 
 #### 3. Naṣīḥa to His Messenger ﷺ (لِرَسُولِهِ)
 
 | Aspect | Application |
 |--------|-------------|
-| **Believing in his prophethood** | The last of the Prophets |
-| **Loving him** | More than oneself |
-| **Following him** | Applying his Sunnah |
-| **Defending him** | Against attacks |
-| **Sending ṣalāt upon him** | Frequently |
-| **Studying his Sīra** | Knowing his life |
-| **Emulating his character** | His exemplary akhlāq |
+| **Believing in his mission** | And in everything he brought |
+| **Obeying him** | In his commands and prohibitions |
+| **Bringing his Sunna to life** | Spreading it, studying it |
+| **Not speaking about it without knowledge** | |
+| **Adopting his manners** | And following his example |
+| **Loving his family and his Companions** | |
 
 #### 4. Naṣīḥa to the Leaders (لأَئِمَّةِ الْمُسْلِمِينَ)
 
 | Aspect | Application |
 |--------|-------------|
-| **Obeying them in good** | In what is not sinful |
-| **Advising them** | In an appropriate manner |
-| **Supplicating for them** | Du'ā' for their guidance |
-| **Not backbiting them** | Avoiding destructive criticism |
-| **Telling them the truth** | With wisdom and respect |
-| **Not rebelling against them** | Even if unjust |
+| **Helping them in the truth** | And obeying them in it |
+| **Reminding them gently** | And informing them of what they do not know of the Muslims' rights |
+| **Not rising up against them** | Even if they commit injustice (al-Khaṭṭābī) |
+| **Not deceiving them with false praise** | |
+| **Supplicating for them** | That Allah make them righteous |
 
-#### 5. Naṣīḥa to the Common Muslims (عَامَّتِهِمْ)
+> Al-Khaṭṭābī points out another meaning: the "imams" may also be the **scholars**. Counselling them then means accepting what they report and thinking well of them.
+
+#### 5. Naṣīḥa to the Muslims in general (عَامَّتِهِمْ)
 
 | Aspect | Application |
 |--------|-------------|
-| **Wanting good for them** | Sincerely |
-| **Advising them** | When they stray |
-| **Helping them** | In their needs |
-| **Teaching them** | What they don't know |
-| **Covering their faults** | Not exposing them |
-| **Defending them** | Against injustice |
-| **Loving for them what you love for yourself** | Active brotherhood |
+| **Guiding them to their interest** | In this world and in the Hereafter |
+| **Not harming them** | |
+| **Teaching them** | What they do not know of their religion |
+| **Covering their faults** | And filling their needs |
+| **Enjoining good and forbidding evil** | With gentleness and sincerity |
+| **Respecting their elders, being tender with their young** | |
+| **Not deceiving or envying them** | |
+| **Loving for them what one loves for oneself** | See lesson 8 |
 
-### 🔷 Etiquettes of Giving Advice
+### 🔷 How far does the duty of counsel go?
 
-| ❌ Wrong way | ✅ Right way |
-|--------------|-------------|
+Ibn Baṭṭāl, quoted by an-Nawawī, specifies: naṣīḥa is obligatory **according to one's capacity**, when the one counselling knows he will be listened to and that he runs no risk of harm to himself. **If he fears for himself, he has latitude.**
+
+### 🔷 How to Give Good Counsel
+
+| ❌ Bad way | ✅ Good way |
+|-----------|------------|
 | In public (humiliation) | In private |
 | With arrogance | With humility |
 | Without knowledge | With knowledge |
 | To belittle | To sincerely help |
-| With anger | With gentleness |
-| Immediately | At the right time |
-
----
-
-## 🕌 Positions of the Madhāhib
-
-| Madhhab | Position on Naṣīḥa | Reference |
-|---------|-------------------|-----------|
-| 🟢 **Ḥanafī** | Naṣīḥa is a collective obligation (farḍ kifāya) upon Muslims | *Rad al-Muḥtār* |
-| 🟡 **Mālikī** | Obligation to advise the one who strays if able | *Al-Mudawwanah* |
-| 🔵 **Shāfi'ī** | Naṣīḥa is part of the mutual rights of Muslims | *Al-Majmū'* |
-| 🟣 **Ḥanbalī** | Advising privately is obligatory, publicly is forbidden except out of necessity | *Al-Mughnī* |
-
-### Conditions of Advice
-
-| Condition | Explanation |
-|-----------|-------------|
-| **Privacy** | Not humiliating publicly |
-| **Gentleness** | Without harshness or mockery |
-| **Knowledge** | Not advising on what one doesn't know |
-| **Sincerity** | For Allah, not to show superiority |
-| **Right timing** | Choosing the appropriate moment |
+| Harshly | Gently ("with gentleness and sincerity", an-Nawawī) |
 
 ---
 
 ## 📖 Supporting Evidence
 
-### From the Qurʾān
+### From the Quran
 
-#### 1. Advice of the Prophets
+#### 1. The counsel of the Prophets
 
-> **﴾ I convey to you the messages of my Lord and advise you sincerely ﴿**
+> **﴿ أُبَلِّغُكُمْ رِسَالَاتِ رَبِّي وَأَنصَحُ لَكُمْ ﴾**
 >
-> — **[Al-A'rāf: 62]**
+> *"I convey to you the messages of my Lord and advise you"*
+>
+> — **[Al-A'raf : 62]**
 
 #### 2. Enjoining Good
 
-> **﴾ And let there be from you a nation inviting to good, enjoining what is right and forbidding what is wrong ﴿**
+> **﴿ وَلْتَكُن مِّنكُمْ أُمَّةٌ يَدْعُونَ إِلَى الْخَيْرِ وَيَأْمُرُونَ بِالْمَعْرُوفِ وَيَنْهَوْنَ عَنِ الْمُنكَرِ ﴾**
 >
-> — **[Āl 'Imrān: 104]**
+> *"And let there be [arising] from you a nation inviting to [all that is] good, enjoining what is right and forbidding what is wrong"*
+>
+> — **[Al 'Imran : 104]**
 
 ### From the Sunnah
 
-#### The Best Jihad
+#### Jarīr's oath
 
-> **"The best jihad is a word of truth before an unjust ruler."**
+> *"I pledged allegiance to the Messenger of Allah ﷺ on establishing the prayer, paying the zakat and sincere counsel to every Muslim."*
 >
-> — **[Abū Dāwūd (4344), Tirmidhī (2174)]**
+> — **[Al-Bukhārī (57), Muslim (56)]**
 
-#### Advice is in Private
+#### A just word
 
-> **"Whoever wishes to advise a ruler should not do so publicly, but let him take his hand and isolate himself with him."**
+> **« أَفْضَلُ الْجِهَادِ كَلِمَةُ عَدْلٍ عِنْدَ سُلْطَانٍ جَائِرٍ »**
 >
-> — **[Aḥmad (15333), Ibn Abī 'Āṣim]**
+> *"The best jihad is a word of justice before a tyrannical ruler."*
+>
+> — **[Abū Dāwūd (4344), at-Tirmidhī (2174)]**
 
-#### The Believer is a Mirror
+#### The mirror
 
-> **"The believer is the mirror of his brother."**
+> **« الْمُؤْمِنُ مِرْآةُ الْمُؤْمِنِ »**
+>
+> *"The believer is the mirror of the believer."*
 >
 > — **[Abū Dāwūd (4918)]**
+
+> A mirror shows the stain without shouting it in the street, and only to the one looking into it.
 
 ---
 
@@ -255,113 +244,96 @@ This is an **exclusive nominal sentence** (جملة اسمية حصرية). It m
 
 | Situation | ❌ Bad naṣīḥa | ✅ Good naṣīḥa |
 |-----------|--------------|----------------|
-| Someone posts an error | Commenting publicly | Private message |
-| Influencer makes a mistake | Attacking publicly | Contacting privately |
-| Theological debate | Insults and mockery | Respectful discussion |
-| Fake news | Sharing without verifying | Verifying then correcting privately |
+| Someone posts a mistake | Commenting publicly | Private message |
+| An influencer is wrong | Attacking him publicly | Contacting him privately |
+| Religious debate | Insults and mockery | Respectful discussion |
+| False news | Sharing without checking | Checking, then correcting |
 
 ### 💼 In the Workplace
 
 | Situation | ❌ Bad naṣīḥa | ✅ Good naṣīḥa |
 |-----------|--------------|----------------|
-| Colleague makes an error | Reporting to the boss | Helping them correct it privately |
-| Boss makes a bad decision | Staying silent out of fear | Expressing your opinion respectfully |
-| Dubious practice | Turning a blind eye | Reporting appropriately |
-| Rumor about a colleague | Participating | Abstaining and defending |
+| A colleague makes a mistake | Reporting him to humiliate him | Helping him correct it privately |
+| The boss makes a bad decision | Flattering him | Expressing one's opinion respectfully |
+| Dubious practice | Turning a blind eye | Reporting it appropriately |
+| Rumour about a colleague | Joining in | Refraining and defending |
 
 ### 🏠 In the Family
 
 | Situation | ❌ Bad naṣīḥa | ✅ Good naṣīḥa |
 |-----------|--------------|----------------|
-| Child makes a mistake | Yelling in front of everyone | Speaking privately, gently |
-| Spouse has a flaw | Criticizing in front of others | Discussing one-on-one |
-| Elderly parent errs | Being condescending | Advising with respect and tenderness |
-| In-laws | Backbiting about them | Silence or speaking directly |
+| A child makes a mistake | Shouting in front of everyone | Speaking privately, gently |
+| A spouse has a fault | Criticising in front of others | Discussing one to one |
+| An elderly parent is wrong | Being condescending | Advising with respect and tenderness |
 
 ---
 
 ## ⚠️ Pitfalls to Avoid
 
-### 🚨 Common Errors
+### 🚨 Common Mistakes
 
-| Error | Correction |
-|-------|------------|
-| "I'm telling the truth, no matter how" | The manner matters as much as the content |
-| "It's for their good" but in public | Good requires privacy |
-| Advising what you don't practice | Be exemplary first |
-| Advising with superiority | Humility is essential |
-| Insisting when advice is refused | Accept the refusal, make du'ā' |
+| Mistake | Correction |
+|---------|------------|
+| "I tell the truth, however I say it" | Counsel is given "with gentleness and sincerity" (an-Nawawī) |
+| "It's for his own good", but in public | The mirror shows the stain only to the one looking into it |
+| Counselling with superiority | Humility is essential |
+| Flattering instead of counselling | "Not deceiving them with false praise" (al-Khaṭṭābī) |
 
-### 🔴 When NOT to Advise
+### 🔴 When Counsel is not Obligatory
 
 | Situation | Reason |
 |-----------|--------|
-| You don't know the subject | Speaking without knowledge is forbidden |
-| The person is angry | Wait for the right moment |
-| In public | Unless the error is public and harm is spreading |
-| To show superiority | The intention is corrupt |
+| One does not know the subject | One does not speak about the religion without knowledge |
+| One fears for oneself | "He has latitude" (Ibn Baṭṭāl) |
+| Others have already done it | It is a collective obligation (Ibn Baṭṭāl) |
 
 ---
 
 ## ❓ Frequently Asked Questions
 
-### "Should I advise even if it displeases them?"
+### "Must I counsel even if it is unwelcome?"
 
 | Principle | Application |
 |-----------|-------------|
-| **Yes, if it's a clear wrong** | With gentleness and in private |
-| **No, if it's a personal preference** | Everyone has their own permissible choices |
-| **Assess the situation** | Weighing interests (maṣlaḥa) |
+| **Yes, if it is a clear wrong** | Gently and in private |
+| **No, if it is a personal preference** | Everyone has their lawful choices |
+| **According to your capacity** | Ibn Baṭṭāl ties the obligation to capacity |
 
-### "How should I react if my advice is refused?"
+### "How should I react if my counsel is refused?"
 
 | Step | Action |
 |------|--------|
-| **Accept** | You did your duty, the result belongs to Allah |
-| **Make du'ā'** | Invoke for their guidance |
+| **Accept** | You have done your duty, the result belongs to Allah |
+| **Supplicate** | For his guidance |
 | **Don't insist** | Avoid harassment |
-| **Maintain the relationship** | Don't cut ties |
-
-### "Can I publicly criticize a scholar or leader?"
-
-| Situation | Answer |
-|-----------|--------|
-| **Private error** | ⛔ No, advise privately |
-| **Public error that has spread** | ⚠️ Academic refutation, without insults |
-| **Manifest injustice** | ⚠️ With wisdom and knowledge |
+| **Keep the bond** | Do not cut the relationship |
 
 ---
 
-## 🎯 Practical Action Plan
+## 🎯 Concrete Action Plan
 
-### 📌 Weekly Challenge
+### 📌 Challenge of the Week
 
-**Give ONE sincere piece of advice this week:**
+**Give ONE sincere piece of counsel this week:**
 
 | Criterion | Action |
 |-----------|--------|
 | **To whom?** | Someone you love |
-| **About what?** | Something beneficial to them |
-| **How?** | Privately, gently, without superiority |
+| **About what?** | Something that will benefit him |
+| **How?** | In private, gently, without superiority |
 | **When?** | At the right moment |
 
-### 📝 Self-Evaluation of the 5 Naṣīḥas
+### 📝 Self-Assessment of the 5 Naṣīḥas
 
-Each evening, ask yourself:
+Every evening, ask yourself:
 
 | Recipient | Question | ✅ / ❌ |
 |-----------|----------|--------|
 | **Allah** | Was I sincere in my worship? | |
-| **His Book** | Did I read/ponder the Qurʾān? | |
-| **His Messenger** | Did I follow a Sunnah? | |
-| **The leaders** | Did I supplicate for them or backbite them? | |
+| **His Book** | Did I read or reflect on the Quran? | |
+| **His Messenger** | Did I follow a Sunna? | |
+| **The leaders** | Did I supplicate for them, or flatter or defame them? | |
 | **The Muslims** | Did I sincerely want good for them? | |
-
-### 📝 Du'ā'
-
-> **« اللَّهُمَّ اجْعَلْنَا مِنَ النَّاصِحِينَ للهِ وَلِكِتَابِهِ وَلِرَسُولِهِ وَلأَئِمَّةِ الْمُسْلِمِينَ وَعَامَّتِهِمْ »**
->
-> *"O Allah, make us among those who are sincere to You, to Your Book, to Your Messenger, to the leaders of the Muslims, and to their masses."*
 
 ---
 
@@ -369,30 +341,27 @@ Each evening, ask yourself:
 
 | # | Point |
 |---|-------|
-| 1️⃣ | The religion is naṣīḥa (sincere advice) |
-| 2️⃣ | 5 recipients: Allah, Qurʾān, Messenger, leaders, Muslims |
-| 3️⃣ | Naṣīḥa = pure sincerity + wanting good + appropriate advice |
-| 4️⃣ | Advice must be private, gentle, humble, knowledge-based |
-| 5️⃣ | Online as in person, the same rules apply |
-| 6️⃣ | Advise AND accept advice with gratitude |
+| 1️⃣ | The religion is naṣīḥa: Islam revolves around this hadith (an-Nawawī) |
+| 2️⃣ | 5 recipients: Allah, His Book, His Messenger, the leaders, the Muslims in general |
+| 3️⃣ | Naṣīḥa = sewing and purifying: wanting good, without deceit |
+| 4️⃣ | Counsel is given gently, in private, with knowledge |
+| 5️⃣ | It is a collective obligation, according to capacity |
 
 ---
 
 ## 📚 Sources and References
 
-| Book | Author |
+| Work | Author |
 |------|--------|
-| **Ṣaḥīḥ Muslim** | Imam Muslim |
-| **Jāmi' al-'Ulūm wal-Ḥikam** | Ibn Rajab al-Ḥanbalī |
+| **Ṣaḥīḥ Muslim** — no. 55 | Imam Muslim |
+| **Ṣaḥīḥ al-Bukhārī** — no. 57, 58 | Imam al-Bukhārī |
 | **Sharḥ Ṣaḥīḥ Muslim** | Imam an-Nawawī |
-| **Ma'ālim as-Sunan** | Al-Khaṭṭābī |
-| **Fatḥ al-Bārī** | Ibn Ḥajar al-'Asqalānī |
 
 ---
 
-**And Allah knows best**
+**والله أعلم**
 
-*"O Allah, make us sincere advisors to You, to Your Book, to Your Messenger, and to the Muslims."*
+*"O Allah, make us sincere towards You, towards Your Book, towards Your Messenger, and towards the Muslims."*
 
 **اللَّهُمَّ اجْعَلْنَا مِنَ النَّاصِحِينَ الصَّادِقِينَ**
 `;
