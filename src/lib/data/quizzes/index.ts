@@ -31,6 +31,16 @@ export { quizAqeedahAvancee };
 import quizAqeedahNiveau2 from './aqeedah/quiz-aqeedah-niveau-2';
 export { quizAqeedahNiveau2 };
 
+// Quizzes - Invocations (ADIA)
+import quizAdiaQuotidiennes from './adia/quiz-invocations-quotidiennes';
+export { quizAdiaQuotidiennes };
+import quizAdiaSalat from './adia/quiz-invocations-salat';
+export { quizAdiaSalat };
+import quizAdiaSituationsVie from './adia/quiz-invocations-situations-vie';
+export { quizAdiaSituationsVie };
+import quizAdiaSpirituelles from './adia/quiz-invocations-spirituelles';
+export { quizAdiaSpirituelles };
+
 // Quizzes - Siyam (Jeûne)
 import quizRamadan from './siyam/quiz-ramadan';
 export { quizRamadan };
@@ -95,6 +105,11 @@ const allQuizzes: Quiz[] = [
   quizFondementsFoi,
   quizAqeedahNiveau2,
   quizAqeedahAvancee,
+  // Invocations (ADIA)
+  quizAdiaQuotidiennes,
+  quizAdiaSalat,
+  quizAdiaSituationsVie,
+  quizAdiaSpirituelles,
   // Siyam
   quizRamadan,
   // Hajj
