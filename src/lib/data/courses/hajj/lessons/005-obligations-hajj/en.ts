@@ -20,7 +20,7 @@ export const content = `# 📜 وَاجِبَاتُ الحَجّ — The Obligat
 ### 🔷 The Principle of Compensation
 
 > Ibn 'Abbas: **"Whoever forgets one of his rites must sacrifice an animal."** Malik relies on it.
-> — [Al-Muwatta' 20, 189]
+> — [Al-Muwatta', Book of Hajj]
 
 ---
 
@@ -48,7 +48,7 @@ export const content = `# 📜 وَاجِبَاتُ الحَجّ — The Obligat
 |--------|-------------------|-------------|
 | **Missing Arafat** | Hajj missed (Al-Muwatta' 20, 171) | — |
 | **Forgetting Tawaf or Sa'i** | Go back and perform it (Al-Muwatta' 20, 161 and 20, 127) | — |
-| **Forgetting a rite** | — | Sacrifice (Ibn 'Abbas, Al-Muwatta' 20, 189) |
+| **Forgetting a rite** | — | Sacrifice (Ibn 'Abbas, Al-Muwatta', Book of Hajj) |
 | **No animal available** | — | Three days of fasting during Hajj and seven on return (Al-Baqara: 196; 🟡 Malik, Al-Muwatta' 20, 100) |
 
 ### 2. The Rites
@@ -117,7 +117,7 @@ export const content = `# 📜 وَاجِبَاتُ الحَجّ — The Obligat
 
 | Mistake | Correction |
 |---------|------------|
-| Thinking that forgetting a rite invalidates Hajj | It is made up for with a sacrifice (Al-Muwatta' 20, 189) |
+| Thinking that forgetting a rite invalidates Hajj | It is made up for with a sacrifice (Al-Muwatta', Book of Hajj) |
 | Thinking one must stay at Mina on the 13th | "Whoever hastens [his departure] in two days - there is no sin upon him" (Al-Baqara: 203) |
 | Thinking a woman must shave | She only shortens (Abu Dawud 1985) |
 | Thinking a menstruating woman must wait for the farewell | She is exempted (Al-Bukhari 1755) |
@@ -165,7 +165,7 @@ export const content = `# 📜 وَاجِبَاتُ الحَجّ — The Obligat
 ## ❓ Frequently Asked Questions (FAQ)
 
 **Q1: What if I forgot a rite?**
-> Ibn 'Abbas: a sacrifice (Al-Muwatta' 20, 189).
+> Ibn 'Abbas: a sacrifice (Al-Muwatta', Book of Hajj).
 
 **Q2: What if I cannot find an animal to sacrifice?**
 > Fast three days during Hajj and seven on return (Al-Baqara: 196; 🟡 Malik, Al-Muwatta' 20, 100).
@@ -179,7 +179,7 @@ export const content = `# 📜 وَاجِبَاتُ الحَجّ — The Obligat
 
 **Before your Hajj:**
 1. **Note** the order of the rites: Muzdalifa, stoning of Al-'Aqaba, sacrifice, shaving, Tawaf al-Ifada, nights of Mina, Farewell Tawaf
-2. **Remember** Ibn 'Abbas's rule on a forgotten rite (Al-Muwatta' 20, 189)
+2. **Remember** Ibn 'Abbas's rule on a forgotten rite (Al-Muwatta', Book of Hajj)
 
 ---
 

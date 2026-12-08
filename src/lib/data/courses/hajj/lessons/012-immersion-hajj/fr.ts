@@ -206,7 +206,7 @@ C'est la journée la plus chargée de ton Hajj. Le Prophète ﷺ lapida, sacrifi
 | # | Ce que tu fais | Source |
 |---|----------------|--------|
 | 1 | **Lapider Al-'Aqaba** : sept cailloux de la taille de ceux de la fronde, un takbir à chacun, depuis le creux de la vallée, en matinée | Muslim 1218 ; Muslim 1299 |
-| 2 | **Sacrifier ta bête** : au moins un mouton, d'âge adulte, sans défaut évident, à Mina ou à La Mecque ; tu peux le confier à quelqu'un de confiance | Al-Baqara : 196 ; Al-Muwaṭṭa' 20, 163 ; Muslim 1963 ; An-Nasa'i 4369 ; Muslim 1218 |
+| 2 | **Sacrifier ta bête** : un mouton suffit, d'âge adulte, sans défaut évident, à Mina ou à La Mecque ; tu peux le confier à quelqu'un de confiance | Al-Baqara : 196 ; Al-Bukhari 1688 ; Al-Muwaṭṭa' 20, 163 ; Muslim 1963 ; An-Nasa'i 4369 ; Muslim 1218 |
 | 3 | **Homme :** te raser la tête, ou raccourcir ; **femme :** raccourcir seulement | Al-Bukhari 1728 ; Abu Dawud 1985 |
 | 4 | **Le Tawaf al-Ifada**, puis **le Sa'i de ton Hajj** | Al-Hajj : 29 ; Muslim 1218 ; Muslim 1211 |
 
@@ -283,7 +283,7 @@ Tu rentres chez toi. Si tu n'as pas trouvé de bête, il te reste sept jours de 
 | **Un doute sur le nombre de tours** | Compléter jusqu'à être certain | 🟡 Mālik (Al-Muwaṭṭa' 20, 113) |
 | **L'iqama pendant ton Tawaf** | Prier avec l'imam, puis compléter tes tours | 🟡 Mālik (Al-Muwaṭṭa' 20, 116) |
 | **Trop malade pour marcher autour de la Ka'ba** | Faire le Tawaf porté, derrière les gens | Al-Bukhari 464 |
-| **Un rite oublié** | Un sacrifice | Ibn 'Abbas (Al-Muwaṭṭa' 20, 189) |
+| **Un rite oublié** | Un sacrifice | Ibn 'Abbas (Al-Muwaṭṭa', livre du Hajj) |
 | **Arafat manqué** | Le Hajj est manqué : Tawaf et Sa'i, sortie de l'Ihram, puis refaire le Hajj une autre année avec un sacrifice, ou jeûner si tu n'en trouves pas | An-Nasa'i 3016 ; Ibn 'Umar (Al-Bukhari 1810) |
 
 ---

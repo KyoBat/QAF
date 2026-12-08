@@ -20,7 +20,7 @@ export const content = `# 📜 وَاجِبَاتُ الحَجّ — Les Obligat
 ### 🔷 Le Principe de la Compensation
 
 > Ibn 'Abbas : **« Celui qui oublie l'un de ses rites doit sacrifier un animal. »** Mālik s'y appuie.
-> — [Al-Muwaṭṭa' 20, 189]
+> — [Al-Muwaṭṭa', livre du Hajj]
 
 ---
 
@@ -48,7 +48,7 @@ export const content = `# 📜 وَاجِبَاتُ الحَجّ — Les Obligat
 |--------|------------------|--------------|
 | **Arafat manqué** | Hajj manqué (Al-Muwaṭṭa' 20, 171) | — |
 | **Tawaf ou Sa'i oublié** | Revenir l'accomplir (Al-Muwaṭṭa' 20, 161 et 20, 127) | — |
-| **Rite oublié** | — | Sacrifice (Ibn 'Abbas, Al-Muwaṭṭa' 20, 189) |
+| **Rite oublié** | — | Sacrifice (Ibn 'Abbas, Al-Muwaṭṭa', livre du Hajj) |
 | **Sans animal** | — | Trois jours de jeûne pendant le Hajj et sept au retour (Al-Baqara : 196 ; 🟡 Mālik, Al-Muwaṭṭa' 20, 100) |
 
 ### 2. Les Rites
@@ -117,7 +117,7 @@ export const content = `# 📜 وَاجِبَاتُ الحَجّ — Les Obligat
 
 | Erreur | Correction |
 |--------|------------|
-| Croire qu'oublier un rite annule le Hajj | Il se compense par un sacrifice (Al-Muwaṭṭa' 20, 189) |
+| Croire qu'oublier un rite annule le Hajj | Il se compense par un sacrifice (Al-Muwaṭṭa', livre du Hajj) |
 | Se croire obligé de rester à Mina le 13 | « il n'y a pas de péché, pour qui se comporte en piété, à partir au bout de deux jours » (Al-Baqara : 203) |
 | Penser que la femme doit se raser | Elle raccourcit seulement (Abu Dawud 1985) |
 | Croire que la femme en règles doit attendre pour l'adieu | Elle en est dispensée (Al-Bukhârî 1755) |
@@ -165,7 +165,7 @@ export const content = `# 📜 وَاجِبَاتُ الحَجّ — Les Obligat
 ## ❓ Questions Fréquentes (FAQ)
 
 **Q1 : Que faire si j'ai oublié un rite ?**
-> Ibn 'Abbas : un sacrifice (Al-Muwaṭṭa' 20, 189).
+> Ibn 'Abbas : un sacrifice (Al-Muwaṭṭa', livre du Hajj).
 
 **Q2 : Que faire si je ne trouve pas d'animal à sacrifier ?**
 > Jeûner trois jours pendant le Hajj et sept au retour (Al-Baqara : 196 ; 🟡 Mālik, Al-Muwaṭṭa' 20, 100).
@@ -179,7 +179,7 @@ export const content = `# 📜 وَاجِبَاتُ الحَجّ — Les Obligat
 
 **Avant votre Hajj :**
 1. **Notez** l'ordre des rites : Muzdalifa, jet d'Al-'Aqaba, sacrifice, rasage, Tawaf al-Ifada, nuits de Mina, Tawaf d'adieu
-2. **Retenez** la règle d'Ibn 'Abbas sur le rite oublié (Al-Muwaṭṭa' 20, 189)
+2. **Retenez** la règle d'Ibn 'Abbas sur le rite oublié (Al-Muwaṭṭa', livre du Hajj)
 
 ---
 

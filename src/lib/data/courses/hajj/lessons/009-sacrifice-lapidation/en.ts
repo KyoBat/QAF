@@ -61,13 +61,13 @@ export const content = `# 📜 الهَدْيُ وَالرَّمْيُ — The S
 |------|--------|
 | **Tamattu'** ('Umra in the months of Hajj, then Hajj the same year) | Al-Baqara: 196; Ibn 'Umar (Al-Muwatta' 20, 61) |
 | **Qiran** (Hajj and 'Umra together) | 🟡 Malik: one who combines them and misses the Hajj performs both again and offers two sacrifices, one for the Qiran and one for the missed Hajj (Al-Muwatta' 20, 158) |
-| **Compensation for a forgotten rite** | Ibn 'Abbas (Al-Muwatta' 20, 189) |
+| **Compensation for a forgotten rite** | Ibn 'Abbas (Al-Muwatta', Book of Hajj) |
 
 #### The animals
 
 | Rule | Source |
 |------|--------|
-| **The minimum: a sheep** | Ibn 'Abbas: "The easiest of sacrifices is a sheep"; Malik: that is what I prefer (Al-Muwatta' 20, 163) |
+| **A sheep suffices** | Ibn 'Abbas, asked about the sacrifice of Tamattu': "a camel, a cow, a sheep, or a share in a sacrifice" (Al-Bukhari 1688); Malik: Allah named the sheep an offering (hady), and there is no disagreement about it among us (Al-Muwatta' 20, 163) |
 | **Age** | "Sacrifice only a mature animal (musinna), unless that is difficult for you: then a young sheep (jadha'a)" (Muslim 1963) |
 | **Camel or cow for seven** | "We sacrificed with the Messenger of Allah ﷺ in the year of Al-Hudaybiya a camel for seven and a cow for seven" (Muslim 1318; Al-Muwatta' 23, 9) |
 | **Sharing** | 🟡 Malik: it is disliked for a group to buy an animal sharing its price and meat; the people of one household may share (Al-Muwatta', Book of Sacrifices) |
@@ -84,7 +84,7 @@ export const content = `# 📜 الهَدْيُ وَالرَّمْيُ — The S
 | Element | Source |
 |---------|--------|
 | **Not before dawn on the day of Sacrifice** | 🟡 Malik (Al-Muwatta' 20, 184) |
-| **Up to two days after** | 🟡 Ibn 'Umar; Malik also heard it from 'Ali (Al-Muwatta' 23, 12) |
+| **Up to two days after** | 🟡 Ibn 'Umar (Al-Muwatta' 23, 12) |
 | **Mina and Makka** | "I sacrificed here, and all of Mina is a place of sacrifice" (Muslim 1218); "All the paths of Makka are a road and a place of sacrifice" (Abu Dawud 1937) |
 | **The compensation Hady** | 🟡 Malik: it is sacrificed only in Makka, for Allah says: "an offering reaching the Ka'ba" (Al-Muwatta' 20, 167) |
 

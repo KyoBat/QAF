@@ -206,7 +206,7 @@ This is the busiest day of your Hajj. The Prophet ﷺ stoned, sacrificed, had hi
 | # | What you do | Source |
 |---|-------------|--------|
 | 1 | **Stoning Al-'Aqaba**: seven pebbles the size of sling stones, a takbir with each, from the bed of the valley, in the forenoon | Muslim 1218; Muslim 1299 |
-| 2 | **Sacrificing your animal**: at least a sheep, of adult age, without obvious defect, at Mina or in Makka; you may entrust it to someone reliable | Al-Baqara: 196; Al-Muwatta' 20, 163; Muslim 1963; An-Nasa'i 4369; Muslim 1218 |
+| 2 | **Sacrificing your animal**: a sheep suffices, of adult age, without obvious defect, at Mina or in Makka; you may entrust it to someone reliable | Al-Baqara: 196; Al-Bukhari 1688; Al-Muwatta' 20, 163; Muslim 1963; An-Nasa'i 4369; Muslim 1218 |
 | 3 | **A man:** shaving the head, or shortening; **a woman:** shortening only | Al-Bukhari 1728; Abu Dawud 1985 |
 | 4 | **Tawaf al-Ifada**, then **the Sa'i of your Hajj** | Al-Hajj: 29; Muslim 1218; Muslim 1211 |
 
@@ -283,7 +283,7 @@ You return home. If you found no animal, seven days of fasting remain (Al-Baqara
 | **Doubt about the number of circuits** | Complete until you are certain | 🟡 Malik (Al-Muwatta' 20, 113) |
 | **The iqama during your Tawaf** | Pray with the imam, then complete your circuits | 🟡 Malik (Al-Muwatta' 20, 116) |
 | **Too ill to walk around the Ka'ba** | Perform the Tawaf carried, behind the people | Al-Bukhari 464 |
-| **A forgotten rite** | A sacrifice | Ibn 'Abbas (Al-Muwatta' 20, 189) |
+| **A forgotten rite** | A sacrifice | Ibn 'Abbas (Al-Muwatta', Book of Hajj) |
 | **Arafat missed** | The Hajj is missed: Tawaf and Sa'i, leave Ihram, then perform Hajj again another year with a sacrifice, or fast if you find none | An-Nasa'i 3016; Ibn 'Umar (Al-Bukhari 1810) |
 
 ---

@@ -61,13 +61,13 @@ export const content = `# 📜 الهَدْيُ وَالرَّمْيُ — Le Sa
 |-----|--------|
 | **Tamattu'** ('Umra dans les mois du Hajj, puis Hajj la même année) | Al-Baqara : 196 ; Ibn 'Umar (Al-Muwaṭṭa' 20, 61) |
 | **Qiran** (Hajj et 'Umra ensemble) | 🟡 Mālik : celui qui les combine et manque le Hajj refait les deux et offre deux sacrifices, un pour le Qiran et un pour le Hajj manqué (Al-Muwaṭṭa' 20, 158) |
-| **Compensation d'un rite oublié** | Ibn 'Abbas (Al-Muwaṭṭa' 20, 189) |
+| **Compensation d'un rite oublié** | Ibn 'Abbas (Al-Muwaṭṭa', livre du Hajj) |
 
 #### Les animaux
 
 | Règle | Source |
 |-------|--------|
-| **Le minimum : un mouton** | Ibn 'Abbas : « Le plus facile des sacrifices est un mouton » ; Mālik : c'est ce que je préfère (Al-Muwaṭṭa' 20, 163) |
+| **Un mouton suffit** | Ibn 'Abbas, interrogé sur le sacrifice du Tamattu' : « un chameau, une vache, un mouton, ou une part dans un sacrifice » (Al-Bukhari 1688) ; Mālik : Allah a appelé le mouton une offrande (hady), et cela ne fait aucune divergence chez nous (Al-Muwaṭṭa' 20, 163) |
 | **L'âge** | « N'égorgez qu'une bête d'âge adulte (musinna), sauf si cela vous est difficile : alors un jeune ovin (jadha'a) » (Muslim 1963) |
 | **Chameau ou vache pour sept** | « Nous avons sacrifié avec le Messager d'Allah ﷺ l'année d'Al-Hudaybiya un chameau pour sept et une vache pour sept » (Muslim 1318 ; Al-Muwaṭṭa' 23, 9) |
 | **Partage** | 🟡 Mālik : il est déconseillé qu'un groupe achète une bête en partageant prix et viande ; les gens d'une même famille peuvent partager (Al-Muwaṭṭa', livre des sacrifices) |
@@ -84,7 +84,7 @@ export const content = `# 📜 الهَدْيُ وَالرَّمْيُ — Le Sa
 | Élément | Source |
 |---------|--------|
 | **Pas avant l'aube du jour du Sacrifice** | 🟡 Mālik (Al-Muwaṭṭa' 20, 184) |
-| **Jusqu'à deux jours après** | 🟡 Ibn 'Umar ; Mālik l'a aussi entendu de 'Ali (Al-Muwaṭṭa' 23, 12) |
+| **Jusqu'à deux jours après** | 🟡 Ibn 'Umar (Al-Muwaṭṭa' 23, 12) |
 | **Mina et La Mecque** | « J'ai sacrifié ici, et tout Mina est lieu de sacrifice » (Muslim 1218) ; « Tous les chemins de La Mecque sont route et lieu de sacrifice » (Abu Dawud 1937) |
 | **Le Hady de compensation** | 🟡 Mālik : il n'est sacrifié qu'à La Mecque, car Allah dit : « une offrande qui atteindra la Ka'ba » (Al-Muwaṭṭa' 20, 167) |
 
