@@ -1,389 +1,152 @@
-export const contentEn = `# 🕌 Sufism — Between Praiseworthy Asceticism and Blameworthy Deviations
+/**
+ * Sects and Refutations - Lesson 008: Sufism
+ * English content — verified version (Qur'an; al-Bukhārī, Muslim; Ibn Khaldūn, al-Muqaddimah; adh-Dhahabī, Siyar A'lām an-Nubalā')
+ */
 
-## Introduction
+export const contentEn = `# 🌙 Sufism — Historical and Doctrinal Study
 
-Sufism is a complex phenomenon oscillating between the legitimate asceticism practiced by the Salaf and the grave excesses that contradict the Quran and the Sunnah. This lesson distinguishes the good from the blameworthy.
-
----
-
-# Part 1: Origins and Definitions
-
-## 📜 What is Sufism?
-
-### The Disputed Etymology
-
-| Proposed Origin | Meaning | Relevance |
-|-----------------|---------|-----------|
-| **As-Suf** (الصُّوف) | Their wearing of wool garments out of austerity | ✅ The most probable opinion |
-| **As-Safa** (الصَّفاء) | The purity of their hearts | Linguistically weak |
-| **Ahl as-Suffah** | The people of the Suffah among the Companions | ⚠️ Unlikely — the Companions were not "Sufis" |
-| **Sophia** (Greek) | Wisdom | ❌ Improbable |
-
-### Technical Definition
-
-<div class="quote-box">
-
-**Neutral definition**:
-> A spiritual path based on educating the soul (tarbiyat an-nafs), purifying it through intensive worship and dhikr, to reach high "ranks" of closeness to Allah.
-
-**The problem**: This definition hides great diversity — from the legitimate to the disbelieving.
-
-</div>
+> Three men knock at the doors of the wives of the Prophet ﷺ. They want to know how he worships his Lord. The answer disappoints them: it seems too little, they think. So each of them makes a vow.
 
 ---
 
-## ⏳ The Four Phases of Sufism
-
-### Phase 1: The Asceticism of the Salaf (1st-2nd century H)
+## 🕯️ "Whoever Turns Away From My Sunnah"
 
 <div class="scene-box">
 
-**📜 Scene 1: Al-Hasan al-Basri — True Asceticism**
+**🕯️ THE THREE VOWS**
 
-**Basra — Early 2nd century H**
+*Anas ibn Mālik relates: three men came to the houses of the wives of the Prophet ﷺ asking how he worshipped. When they were told, they found it little and said: "Where are we compared to the Prophet ﷺ? Allah has forgiven him his past and future sins." One said: "As for me, I will pray all night, always." Another: "I will fast all my life without break." Another: "I will keep away from women and never marry." The Messenger of Allah ﷺ came and said:*
 
-*Al-Hasan al-Basri walks through the streets of Basra, his head lowered, absorbed in reflection.*
-
-**A disciple**: O Abu Sa'id, why are you always so sad?
-
-**Al-Hasan** *(eyes moist)*: How can I not be sad when I don't know if Allah has accepted a single one of my deeds? How can I not weep when I don't know what He has decreed for me?
-
-**The disciple**: But you are the Imam of Basra!
-
-**Al-Hasan**: The Imam of Basra will die like everyone else. What matters is what comes after.
-
-*He returns home, a modest house. His food: bread and salt. His nights: spent in prayer and weeping.*
+> **« أَنْتُمُ الَّذِينَ قُلْتُمْ كَذَا وَكَذَا أَمَا وَاللَّهِ إِنِّي لأَخْشَاكُمْ لِلَّهِ وَأَتْقَاكُمْ لَهُ، لَكِنِّي أَصُومُ وَأُفْطِرُ، وَأُصَلِّي وَأَرْقُدُ، وَأَتَزَوَّجُ النِّسَاءَ، فَمَنْ رَغِبَ عَنْ سُنَّتِي فَلَيْسَ مِنِّي »**
+> *"Are you the ones who said such and such? By Allah, I am the one among you who fears Allah most and is most mindful of Him; yet I fast and break my fast, I pray and I sleep, and I marry women. Whoever turns away from my Sunnah is not of me."*
+> — Al-Bukhari (5063), Muslim (1401)
 
 </div>
 
-**What characterized these early ascetics**:
-- ✅ Asceticism conforming to the Quran and Sunnah
-- ✅ No special terminology or separate paths
-- ✅ No distinction from "ordinary Muslims"
-- ✅ No "Sufism" as a distinct movement
+> 🎯 **Lesson:** the desire to worship more is noble. But the measure of worship is the Sunnah, not fervour.
 
 ---
 
-### Phase 2: Appearance of the Term (2nd-3rd century H)
+## 📜 Where Does the Word "Sufism" Come From?
 
-The word "Sufi" (صُوفي) appeared for the first time in the 2nd century:
-- Beginning of distinction from the "common people"
-- Emergence of specific terminology
-- First signs of separatism
+Ibn Khaldūn explains: the way of these people was, among the Companions, the Successors and those after them, the way of truth and guidance: *"devoting oneself to worship, cutting oneself off for Allah, turning away from the ornaments of this world"*. This was common to all the Companions and the Salaf. **"When, in the second century and after, people turned towards this world, those who devoted themselves to worship came to be called Sufis."** He reports that al-Qushayrī found no certain Arabic etymology for the name, and he himself considers it most likely that it comes from the wool (*ṣūf*) they wore (*al-Muqaddimah*, vol. 1 p. 611).
 
----
+One of their masters, al-Junayd, laid down the rule himself:
 
-### Phase 3: Codification and Organization (3rd-4th century H)
-
-- 📚 Appearance of foundational books: *Al-Luma'*, *Ar-Risalah al-Qushayriyyah*
-- 🏛️ Birth of Sufi orders (turuq)
-- ⚠️ Beginning of mixing with Greek philosophy and foreign influences
+> *"Our knowledge is bound by the Book and the Sunnah. Whoever has not memorised the Qur'an, written hadith and studied fiqh is not to be taken as a model."*
+> — Al-Junayd, quoted by adh-Dhahabī, *Siyar A'lām an-Nubalā'*, vol. 14 p. 67
 
 ---
 
-### Phase 4: Excess and Deviation (from the 5th century H)
-
-The appearance of the most dangerous doctrines:
-- 🔴 **Wahdat al-Wujud** — Unity of Existence
-- 🔴 **Al-Hulul** — Incarnation
-- 🔴 **Al-Ittihad** — Union with God
-- 🔴 Excessive sanctification of saints
-
----
-
-# Part 2: Concepts and Terminology
-
-## 📚 Sufi Vocabulary
-
-### Stations and States
-
-| Type | Nature | Examples |
-|------|--------|----------|
-| 🏔️ **Stations (Maqamat)** | Acquired through effort | At-Tawbah, Az-Zuhd, As-Sabr, Ar-Rida, At-Tawakkul |
-| 💨 **States (Ahwal)** | Divine gifts not acquired | Al-Qabd, Al-Bast, Al-Fana', Al-Baqa' |
-
-### The Sheikh and the Disciple
-
-| Term | Definition | Critique |
-|------|------------|----------|
-| **Sheikh** (Murshid) | The spiritual guide | ⚠️ Sometimes excessive obedience |
-| **Murid** (Disciple) | The spiritual traveler | ⚠️ Sometimes blind submission |
-| **Bay'ah** (Allegiance) | Covenant with the sheikh | ⚠️ Has no legal basis |
-| **Tariqa** (Path) | The Sufi order | ⚠️ Divides the Ummah |
-
-<div class="quote-box">
-
-**Their problematic rule**:
-> "The disciple in the hands of his sheikh is like the deceased in the hands of the washer."
-
-**The response**: There is no obedience to a creature in disobedience to the Creator!
-
-</div>
-
----
-
-# Part 3: Notable Figures
-
-## 🌟 The Authentic Ascetics
-
-### Al-Fudayl ibn 'Iyad (d. 187 H)
+## ⚖️ Asceticism as the Sunnah Teaches It
 
 <div class="scene-box">
 
-**📜 Scene 2: From Bandit to Saint — The Conversion of al-Fudayl**
+**⚖️ SALMĀN VISITS ABŪ AD-DARDĀ'**
 
-**Somewhere between Khorasan and Mecca — 2nd century H**
+*Abū Juḥayfah relates: the Prophet ﷺ had made Salmān and Abū ad-Dardā' brothers. Salmān visited Abū ad-Dardā' and found Umm ad-Dardā' neglected. "What is the matter with you?" — "Your brother Abū ad-Dardā' has no need for this world." Abū ad-Dardā' arrived and served him food: "Eat, I am fasting." — "I will not eat until you eat." He ate. When night came, Abū ad-Dardā' wanted to get up to pray: "Sleep." He slept, then wanted to get up again: "Sleep." At the end of the night, Salmān said: "Get up now." They prayed, and Salmān said to him:*
 
-*Al-Fudayl was a highway robber, plundering caravans with his gang.*
+> **« إِنَّ لِرَبِّكَ عَلَيْكَ حَقًّا، وَلِنَفْسِكَ عَلَيْكَ حَقًّا، وَلأَهْلِكَ عَلَيْكَ حَقًّا، فَأَعْطِ كُلَّ ذِي حَقٍّ حَقَّهُ »**
+> *"Your Lord has a right over you, your soul has a right over you, your family has a right over you: give each one its right."*
+> — Al-Bukhari (1968)
 
-*One night, while climbing a wall to reach a woman, he heard a voice reciting:*
-
-**The voice** *(reciting Quran)*: ﴾Is it not time for those who have believed that their hearts should become humbly submissive at the remembrance of Allah?﴿ [Al-Hadid: 16]
-
-**Al-Fudayl** *(stopping abruptly, trembling)*: Yes, Lord! It is time! It is time!
-
-*He descended from the wall and spent the night in an abandoned ruin, weeping and imploring Allah's forgiveness.*
-
-*The next day, he overheard a conversation:*
-
-**Traveler 1**: We must wait, al-Fudayl the brigand is on this road.
-
-**Traveler 2**: Yes, he lets no one pass.
-
-**Al-Fudayl** *(emerging from his hiding place, eyes full of tears)*: Al-Fudayl has repented! Pass in peace!
-
-*He went to Mecca and became one of the greatest ascetics of Islam.*
+*Abū ad-Dardā' went and told the Prophet ﷺ, who said: "Salmān has spoken the truth."*
 
 </div>
 
-**His famous sayings**:
-> "If I knew that Allah had accepted a single prostration from me, it would be dearer to me than the world and all it contains."
+---
 
-> "Whoever seeks a brother without faults will remain without a brother."
+## 💎 Who Are the Saints (Awliyā')?
+
+> **﴿ أَلَا إِنَّ أَوْلِيَاءَ اللَّهِ لَا خَوْفٌ عَلَيْهِمْ وَلَا هُمْ يَحْزَنُونَ ۝ الَّذِينَ آمَنُوا وَكَانُوا يَتَّقُونَ ﴾**
+> *"Unquestionably, [for] the allies of Allah there will be no fear concerning them, nor will they grieve - Those who believed and were fearing Allah"* [Yunus : 62-63]
+
+The path to this nearness is described by Allah Himself:
+
+> **« وَمَا تَقَرَّبَ إِلَىَّ عَبْدِي بِشَىْءٍ أَحَبَّ إِلَىَّ مِمَّا افْتَرَضْتُ عَلَيْهِ، وَمَا يَزَالُ عَبْدِي يَتَقَرَّبُ إِلَىَّ بِالنَّوَافِلِ حَتَّى أُحِبَّهُ »**
+> *"My servant does not draw near to Me with anything more beloved to Me than what I have made obligatory upon him; and My servant keeps drawing near to Me with voluntary deeds until I love him."*
+> — Al-Bukhari (6502)
+
+The saint, then, is not a man with extraordinary powers: he is **a pious believer who fulfils the obligations and then the voluntary deeds**. And even he does not know the unseen:
+
+> **﴿ قُلْ لَا يَعْلَمُ مَنْ فِي السَّمَاوَاتِ وَالْأَرْضِ الْغَيْبَ إِلَّا اللَّهُ ﴾**
+> *"Say, 'None in the heavens and earth knows the unseen except Allah'"* [An-Naml : 65]
 
 ---
 
-## ⚫ Controversial Figures
+## 🔴 The Deviations
 
-### Al-Hallaj (d. 309 H)
+### 1. Union and incarnation
+
+Ibn Khaldūn reports that the later Sufis who spoke of "unveiling" went deep into it: *"many of them went as far as incarnation (ḥulūl) and the oneness [of existence] (waḥdah)"*; he names among them Ibn 'Arabī, Ibn Sab'īn and Ibn al-Fāriḍ (*al-Muqaddimah*, vol. 1 p. 619).
+
+Adh-Dhahabī says of Ibn 'Arabī that he was intelligent and very learned, then judges his book:
+
+> *"Among his worst writings is the book al-Fuṣūṣ: if there is no disbelief in it, then there is no disbelief in the world. We ask Allah for pardon and salvation."*
+> — Adh-Dhahabī, *Siyar A'lām an-Nubalā'*, vol. 23 p. 48
+
+He adds that a group venerated him and strained to give his words far-fetched interpretations (same page). The judgement concerns the book; Allah judges the person.
+
+### 2. Praying to the dead and building over graves
 
 <div class="scene-box">
 
-**📜 Scene 3: "I am the Truth!" — The Fatal Words of al-Hallaj**
+**🕌 FIVE DAYS BEFORE HIS DEATH**
 
-**Baghdad — 309 H**
+*Jundub relates that he heard the Prophet ﷺ, five days before his death, say:*
 
-*Husayn ibn Mansur al-Hallaj is brought before the judge. Around him, a crowd of onlookers.*
-
-**The judge**: You said: "Ana al-Haqq" — "I am the Truth." Al-Haqq is one of the Names of Allah. Did you claim to be God?
-
-**Al-Hallaj** *(in a state of ecstasy)*: I am the Truth... In my robe there is only God...
-
-**The judge**: Answer clearly!
-
-**The scholars present**: This is explicit disbelief!
-
-*Al-Hallaj was condemned to death and executed.*
+> **« أَلاَ وَإِنَّ مَنْ كَانَ قَبْلَكُمْ كَانُوا يَتَّخِذُونَ قُبُورَ أَنْبِيَائِهِمْ وَصَالِحِيهِمْ مَسَاجِدَ أَلاَ فَلاَ تَتَّخِذُوا الْقُبُورَ مَسَاجِدَ إِنِّي أَنْهَاكُمْ عَنْ ذَلِكَ »**
+> *"Those who came before you used to take the graves of their prophets and righteous men as places of prayer. Do not take graves as places of prayer: I forbid you from that."*
+> — Muslim (532)
 
 </div>
 
-<div class="quote-box">
+'Alī sent Abū al-Hayyāj with the mission the Prophet ﷺ had given him:
 
-**The analysis of Ahl as-Sunnah**:
+> **« أَنْ لاَ تَدَعَ تِمْثَالاً إِلاَّ طَمَسْتَهُ وَلاَ قَبْرًا مُشْرِفًا إِلاَّ سَوَّيْتَهُ »**
+> *"Leave no statue without effacing it, and no raised grave without levelling it."*
+> — Muslim (969)
 
-| Interpretation | Judgment |
-|----------------|----------|
-| If he meant that he IS Allah | **Explicit disbelief** |
-| If he meant the extinction of his ego in contemplation | **Blameworthy excess** — heretical expression |
+And supplication is addressed to Allah alone:
 
-**The rule**: "Ecstatic utterances" (shatahat) are not excused if they clearly contradict Tawhid.
+> **﴿ وَأَنَّ الْمَسَاجِدَ لِلَّهِ فَلَا تَدْعُوا مَعَ اللَّهِ أَحَدًا ﴾**
+> *"And [He revealed] that the masjids are for Allah, so do not invoke with Allah anyone."* [Al-Jinn : 18]
 
-</div>
-
----
-
-### Ibn 'Arabi (d. 638 H) — The Theoretician of Wahdat al-Wujud
-
-<div class="quote-box">
-
-**What he wrote in his books**:
-
-> "The servant is Lord and the Lord is servant — oh, if only I knew who was the obligated one!"
-
-> "He who worships the sun sees only the sun, and he who worships fire sees only fire... But all in reality worship the same thing."
-
-**The judgment of the scholars**:
-- **Ibn Taymiyyah**: "His words are more disbelieving than those of the Jews and Christians."
-- **Adh-Dhahabi**: "If his words are not disbelief, then there is no disbelief in the world."
-
-</div>
+> **﴿ وَمَنْ أَضَلُّ مِمَّنْ يَدْعُو مِنْ دُونِ اللَّهِ مَنْ لَا يَسْتَجِيبُ لَهُ إِلَىٰ يَوْمِ الْقِيَامَةِ وَهُمْ عَنْ دُعَائِهِمْ غَافِلُونَ ﴾**
+> *"And who is more astray than he who invokes besides Allah those who will not respond to him until the Day of Resurrection, and they, of their invocation, are unaware."* [Al-Ahqaf : 5]
 
 ---
 
-# Part 4: The Major Deviations
+## ⚖️ The Balance
 
-## 🔴 1. Wahdat al-Wujud — Unity of Existence
-
-**Meaning**: There exists only one reality. The Creator and creation are ONE. Everything that exists is God.
-
-**Logical consequences of this belief**:
-- ❌ Pharaoh worshiped Allah (since everything is Allah)
-- ❌ Idols are Allah
-- ❌ Good and evil are identical
-- ❌ No difference between Paradise and Hellfire
-
-**Ruling**: **Explicit disbelief** (kufr sarih)
+| What the Sunnah approves | What it rejects |
+|:--|:--|
+| Devotion to worship and turning away from the ornaments of the world (*al-Muqaddimah*) | Going beyond the Sunnah with vows it does not teach (Al-Bukhari 5063) |
+| Knowledge bound by the Book and the Sunnah (al-Junayd) | Incarnation and the oneness of existence (*al-Muqaddimah*, *Siyar*) |
+| The saint: a pious believer who fulfils obligations and voluntary deeds (Al-Bukhari 6502) | Attributing knowledge of the unseen to a man (An-Naml 65) |
+| Giving each its right (Al-Bukhari 1968) | Invoking the dead and praying at graves (Muslim 532, Al-Jinn 18) |
 
 ---
 
-## 🔴 2. Al-Hulul and Al-Ittihad
+## 🤲 Supplication
 
-| Doctrine | Meaning | Example |
-|----------|---------|---------|
-| **Al-Hulul** (الحلول) | Allah incarnates in certain creatures | "God entered into me" |
-| **Al-Ittihad** (الاتحاد) | Total union between the servant and God | "I have become Him" |
+The supplication that unites both worlds, without giving up one for the other:
 
-**Ruling**: **Disbelief** — because it negates the fundamental distinction between the Creator and creation.
+> **﴿ رَبَّنَا آتِنَا فِي الدُّنْيَا حَسَنَةً وَفِي الْآخِرَةِ حَسَنَةً وَقِنَا عَذَابَ النَّارِ ﴾**
+> *"Our Lord, give us in this world [that which is] good and in the Hereafter [that which is] good and protect us from the punishment of the Fire."* [Al-Baqarah : 201]
 
 ---
 
-## 🔴 3. Excess Concerning Saints
+## 🗺️ Mind Map: Lesson Summary
 
-<div class="scene-box">
+| 🎯 Point | 📋 What to remember | 📝 Proof |
+|:---|:---|:---|
+| **🕯️ THE MEASURE** | The Sunnah, not fervour | Al-Bukhari 5063, Muslim 1401 |
+| **📜 THE ORIGIN** | A name that appeared in the second century for the people of asceticism | al-Muqaddimah vol. 1 p. 611 |
+| **📏 THE RULE** | Knowledge bound by the Book and the Sunnah | Siyar vol. 14 p. 67 |
+| **⚖️ BALANCE** | Give each its right | Al-Bukhari 1968 |
+| **💎 THE SAINT** | A pious believer; no one knows the unseen | Yunus 62-63, Al-Bukhari 6502, An-Naml 65 |
+| **🔴 THE DEVIATIONS** | Oneness of existence; graves and invoking the dead | al-Muqaddimah vol. 1 p. 619, Siyar vol. 23 p. 48, Muslim 532, 969 |
 
-**📜 Scene 4: A Common Scene in Some Muslim Countries**
-
-**Near the tomb of a "wali" — In our times**
-
-*A crowd gathers around a decorated mausoleum.*
-
-**Woman 1** *(touching the grille of the tomb)*: O Sidi [Master], I need a child, give me a child!
-
-**Man** *(lighting candles)*: O Mawlana [Our Master], heal my sick son!
-
-**Guardian of the mausoleum**: Go around seven times, like around the Ka'bah...
-
-</div>
-
-**What is practiced**:
-- 🔴 Invoking dead saints
-- 🔴 Asking them for what only Allah can provide
-- 🔴 Circumambulating graves
-- 🔴 Believing that saints "control the universe"
-
-**Ruling**: **Major shirk** when asking them for what only Allah can do.
-
----
-
-## 🔴 4. Practical Innovations
-
-| Innovation | Description | Ruling |
-|------------|-------------|--------|
-| **Collective dhikr with dancing** | Rhythmic movements, sometimes in circles | Bid'ah |
-| **Mawlid** | Celebration of the Prophet's ﷺ birthday | Bid'ah |
-| **Hadra** | Sessions of trance and ecstasy | Grave bid'ah |
-| **Invented awrad** | Unreported formulas, fixed numbers | Bid'ah |
-| **Sama'** | "Spiritual" music and songs | Bid'ah |
-
----
-
-# Part 5: The Balanced Position
-
-## ⚖️ The Balance of Ahl as-Sunnah
-
-<div class="quote-box">
-
-**Ibn Taymiyyah said**:
-> "The Sufis who are people of uprightness upon the Quran and Sunnah are among the best servants of Allah. As for those who deviated from them, they are misguided and deviant."
-
-</div>
-
-### Judgment Table
-
-| Type | Examples | Ruling |
-|------|----------|--------|
-| **Legal asceticism** | Al-Hasan al-Basri, al-Fudayl | ✅ Praiseworthy |
-| **Sunni Sufism** | Adherence to the Law with tarbiyah | ⚠️ Acceptable if conforming |
-| **Minor innovations** | Some specific adhkar | ❌ Minor bid'ah |
-| **Grave innovations** | Hadra, dancing, excess toward saints | ❌ Grave bid'ah |
-| **Wahdat al-Wujud / Hulul** | Ibn 'Arabi, al-Hallaj | 🔴 Disbelief |
-
----
-
-## 🎯 Contemporary Case Studies
-
-### Case 1: Collective Dhikr with Drums
-
-**Question**: In some countries, people gather for dhikr with rhythms and dancing movements. What is the ruling?
-
-**Answer**:
-- ❌ **Reprehensible innovation** — The Prophet ﷺ and the Companions never did this
-- ❌ Dhikr is a prescribed act of worship (tawqifiyyah)
-- ✅ **Legitimate dhikr**: With the heart and tongue, in humility and tranquility
-
----
-
-### Case 2: "O Sidi, Help Me!"
-
-**Question**: A man goes to the grave of a saint and says: "O my master, help me!" What is the ruling?
-
-**Answer**:
-- 🔴 **Major shirk** — Seeking help from other than Allah in what only Allah can do
-- Allah تعالى says: ﴾And those you invoke besides Him do not possess even a qitmir (date-seed's membrane)﴿ [Fatir: 13]
-
----
-
-### Case 3: The Sheikh's Litanies
-
-**Question**: The sheikh of the order requires: "Say this dhikr 1000 times after Fajr." What is the ruling?
-
-**Answer**:
-- ⚠️ Specifying a number or time not reported = **innovation**
-- ✅ What is legitimate: The adhkar reported in the Sunnah
-- 💡 No obedience to the sheikh in what contradicts the Law
-
----
-
-### Case 4: "The Sheikh Knows the Unseen!"
-
-**Question**: A disciple says: "Our sheikh knows what is in our hearts!"
-
-**Answer**:
-- 🔴 **A belief of disbelief** — Knowledge of the unseen belongs to Allah alone
-- Allah تعالى says: ﴾Say: None in the heavens and earth knows the unseen except Allah﴿ [An-Naml: 65]
-
----
-
-## 💡 How to Distinguish the True Saint?
-
-<div class="quote-box">
-
-**Ibn Taymiyyah's golden criterion**:
-> "Whoever claims sainthood for himself or for another while contradicting the Sharia of Islam is a liar."
-
-**Signs of the true wali**:
-1. ✅ Uprightness upon the Quran and Sunnah
-2. ✅ Does not call to himself
-3. ✅ Does not claim to know the unseen
-4. ✅ Does not claim to control the universe
-5. ✅ Does not consume people's wealth unjustly
-
-</div>
-
----
-
-## ✅ Conclusion
-
-Sufism is a **varied** phenomenon that cannot be judged as a whole:
-
-| Category | Verdict |
-|----------|---------|
-| Asceticism conforming to the Law | ✅ Praiseworthy |
-| Orders and innovations | ❌ Bid'ah |
-| Wahdat al-Wujud and Hulul | 🔴 Disbelief |
-
-**Our position**: We take the good and reject the bad, with knowledge and justice.
-
----
-
-*My Lord, increase me in knowledge*`;
+> 💡 **Where do these words come from?** Ibn Khaldūn's history of Sufism was read in *al-Muqaddimah* (Tārīkh Ibn Khaldūn, vol. 1, Dār al-Fikr ed.), p. 611 and 619; al-Junayd's words and adh-Dhahabī's judgement in *Siyar A'lām an-Nubalā'* (ar-Risālah ed., Beirut), vol. 14 p. 67 and vol. 23 p. 48. To go further, study these sources with a teacher: draw close to the scholars and trusted teachers of your town, and put your questions to them. ﴿ So ask the people of the message if you do not know ﴾ [An-Nahl : 43]
+`;

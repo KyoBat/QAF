@@ -1,389 +1,152 @@
-export const contentFr = `# 🕌 Le Soufisme — Entre Ascétisme Louable et Dérives Condamnables
+/**
+ * Courants et réfutations - Leçon 008 : Le soufisme
+ * Contenu en Français — version vérifiée (Coran ; al-Bukhārī, Muslim ; Ibn Khaldūn, al-Muqaddima ; adh-Dhahabī, Siyar A'lām an-Nubalā')
+ */
 
-## Introduction
+export const contentFr = `# 🌙 Le Soufisme — Étude Historique et Doctrinale
 
-Le soufisme est un phénomène complexe qui oscille entre l'ascétisme légitime pratiqué par les Salaf et les excès graves qui contredisent le Coran et la Sunnah. Cette leçon distingue le bon du blâmable.
-
----
-
-# Partie 1 : Origines et définitions
-
-## 📜 Qu'est-ce que le Soufisme ?
-
-### L'étymologie disputée
-
-| Origine proposée | Signification | Pertinence |
-|-----------------|---------------|------------|
-| **As-Suf** (الصُّوف) | Leur port de vêtements en laine par austérité | ✅ L'avis le plus probable |
-| **As-Safa** (الصَّفاء) | La pureté de leurs cœurs | Faible linguistiquement |
-| **Ahl as-Suffah** | Les gens de la Suffah parmi les Compagnons | ⚠️ Improbable, les Compagnons n'étaient pas "soufis" |
-| **Sophia** (grec) | La sagesse | ❌ Peu probable |
-
-### Définition terminologique
-
-<div class="quote-box">
-
-**Définition neutre** :
-> Une voie spirituelle basée sur l'éducation de l'âme (tarbiyat an-nafs), sa purification par l'adoration intensive et le dhikr, pour atteindre des "rangs" élevés de proximité avec Allah.
-
-**Le problème** : Cette définition cache une grande diversité — du légitime au mécréant.
-
-</div>
+> Trois hommes frappent aux portes des épouses du Prophète ﷺ. Ils veulent savoir comment il adore son Seigneur. La réponse les déçoit : c'est trop peu, pensent-ils. Alors chacun fait un vœu.
 
 ---
 
-## ⏳ Les quatre phases du Soufisme
-
-### Phase 1 : L'ascétisme des Salaf (1er-2ème siècle H)
+## 🕯️ « Celui Qui Se Détourne de Ma Sunna »
 
 <div class="scene-box">
 
-**📜 Scène 1 : Al-Hasan al-Basri — L'ascétisme véritable**
+**🕯️ LES TROIS VŒUX**
 
-**Basra — Début du 2ème siècle H**
+*Anas ibn Mālik raconte : trois hommes vinrent aux maisons des épouses du Prophète ﷺ demander comment il adorait. Quand on le leur dit, ils trouvèrent cela peu et dirent : « Où sommes-nous par rapport au Prophète ﷺ ? Allah lui a pardonné ses péchés passés et futurs. » L'un dit : « Moi, je prierai toute la nuit, toujours. » Un autre : « Je jeûnerai toute ma vie sans interruption. » Un autre : « Je me tiendrai à l'écart des femmes et ne me marierai jamais. » Le Messager d'Allah ﷺ vint et dit :*
 
-*Al-Hasan al-Basri marche dans les rues de Basra, la tête baissée, absorbé par la réflexion.*
-
-**Un disciple** : Ô Abu Sa'id, pourquoi es-tu toujours si triste ?
-
-**Al-Hasan** *(les yeux humides)* : Comment ne pas être triste quand je ne sais pas si Allah a accepté une seule de mes actions ? Comment ne pas pleurer quand je ne sais pas ce qu'Il a décidé pour moi ?
-
-**Le disciple** : Mais tu es l'Imam de Basra !
-
-**Al-Hasan** : L'Imam de Basra mourra comme tout le monde. Ce qui compte, c'est ce qu'il y a après.
-
-*Il retourne chez lui, une maison modeste. Sa nourriture : du pain et du sel. Ses nuits : passées en prière et en pleurs.*
+> **« أَنْتُمُ الَّذِينَ قُلْتُمْ كَذَا وَكَذَا أَمَا وَاللَّهِ إِنِّي لأَخْشَاكُمْ لِلَّهِ وَأَتْقَاكُمْ لَهُ، لَكِنِّي أَصُومُ وَأُفْطِرُ، وَأُصَلِّي وَأَرْقُدُ، وَأَتَزَوَّجُ النِّسَاءَ، فَمَنْ رَغِبَ عَنْ سُنَّتِي فَلَيْسَ مِنِّي »**
+> *« C'est vous qui avez dit ceci et cela ? Par Allah, je suis celui d'entre vous qui craint le plus Allah et qui Le redoute le plus ; pourtant je jeûne et je romps le jeûne, je prie et je dors, et j'épouse les femmes. Celui qui se détourne de ma Sunna n'est pas des miens. »*
+> — Al-Bukhari (5063), Muslim (1401)
 
 </div>
 
-**Ce qui caractérisait ces premiers ascètes** :
-- ✅ Ascétisme conforme au Coran et à la Sunnah
-- ✅ Pas de terminologie spéciale ni de voies séparées
-- ✅ Pas de distinction d'avec les "musulmans ordinaires"
-- ✅ Pas de "soufisme" comme courant distinct
+> 🎯 **Leçon :** le désir d'adorer davantage est noble. Mais la mesure de l'adoration, c'est la Sunna, non la ferveur.
 
 ---
 
-### Phase 2 : Apparition du terme (2ème-3ème siècle H)
+## 📜 D'où Vient le Mot « Soufisme » ?
 
-Le mot "soufi" (صُوفي) apparaît pour la première fois au 2ème siècle :
-- Début de la distinction d'avec les "communs"
-- Émergence d'une terminologie spécifique
-- Premiers signes de séparatisme
+Ibn Khaldūn explique : la voie de ces gens était, chez les Compagnons, les Successeurs et ceux qui les suivirent, la voie de la vérité et de la guidance : *« s'attacher à l'adoration, se consacrer à Allah, se détourner des parures de ce monde »*. Cela était commun à tous les Compagnons et aux Salaf. **« Quand, au deuxième siècle et après, les gens se tournèrent vers ce monde, ceux qui se consacraient à l'adoration furent désignés du nom de soufis. »** Il rapporte qu'al-Qushayrī ne trouvait à ce nom aucune étymologie arabe certaine, et lui-même juge le plus probable qu'il vienne de la laine (*ṣūf*) qu'ils portaient (*al-Muqaddima*, t. 1 p. 611).
 
----
+L'un de leurs maîtres, al-Junayd, posait lui-même la règle :
 
-### Phase 3 : Codification et organisation (3ème-4ème siècle H)
-
-- 📚 Apparition des livres fondateurs : *Al-Luma'*, *Ar-Risalah al-Qushayriyyah*
-- 🏛️ Naissance des confréries (turuq)
-- ⚠️ Début du mélange avec la philosophie grecque et les influences étrangères
+> *« Notre science est encadrée par le Livre et la Sunna. Celui qui n'a pas appris le Coran par cœur, n'a pas écrit le hadith et n'a pas étudié le fiqh, on ne le prend pas pour modèle. »*
+> — Al-Junayd, cité par adh-Dhahabī, *Siyar A'lām an-Nubalā'*, t. 14 p. 67
 
 ---
 
-### Phase 4 : Excès et déviation (à partir du 5ème siècle H)
-
-L'apparition des doctrines les plus graves :
-- 🔴 **Wahdat al-Wujud** — L'unité de l'existence
-- 🔴 **Al-Hulul** — L'incarnation
-- 🔴 **Al-Ittihad** — L'union avec Dieu
-- 🔴 Sanctification excessive des saints
-
----
-
-# Partie 2 : Concepts et terminologie
-
-## 📚 Le vocabulaire soufi
-
-### Les Stations et les États
-
-| Type | Nature | Exemples |
-|------|--------|----------|
-| 🏔️ **Stations (Maqamat)** | Acquises par l'effort | At-Tawbah, Az-Zuhd, As-Sabr, Ar-Rida, At-Tawakkul |
-| 💨 **États (Ahwal)** | Dons divins non acquis | Al-Qabd, Al-Bast, Al-Fana', Al-Baqa' |
-
-### Le Cheikh et le Disciple
-
-| Terme | Définition | Critique |
-|-------|------------|----------|
-| **Cheikh** (Murshid) | Le guide spirituel | ⚠️ Obéissance parfois excessive |
-| **Murid** (Disciple) | Le voyageur spirituel | ⚠️ Soumission parfois aveugle |
-| **Bay'ah** (Allégeance) | Pacte avec le cheikh | ⚠️ N'a pas de fondement légal |
-| **Tariqa** (Voie) | La confrérie | ⚠️ Divise la Oumma |
-
-<div class="quote-box">
-
-**Leur règle problématique** :
-> "Le disciple entre les mains de son cheikh est comme le mort entre les mains du laveur."
-
-**La réponse** : Pas d'obéissance à une créature dans la désobéissance au Créateur !
-
-</div>
-
----
-
-# Partie 3 : Les grandes figures
-
-## 🌟 Les ascètes authentiques
-
-### Al-Fudayl ibn 'Iyad (m. 187 H)
+## ⚖️ L'Ascèse Telle Que la Sunna l'Enseigne
 
 <div class="scene-box">
 
-**📜 Scène 2 : Du bandit au saint — La conversion d'al-Fudayl**
+**⚖️ SALMĀN CHEZ ABŪ AD-DARDĀ'**
 
-**Quelque part entre le Khorasan et la Mecque — 2ème siècle H**
+*Abū Juḥayfa raconte : le Prophète ﷺ avait fait de Salmān et d'Abū ad-Dardā' des frères. Salmān rendit visite à Abū ad-Dardā' et trouva Umm ad-Dardā' négligée. « Qu'as-tu ? — Ton frère Abū ad-Dardā' n'a plus besoin de ce monde. » Abū ad-Dardā' arriva et lui servit à manger : « Mange, moi je jeûne. — Je ne mangerai pas tant que tu ne manges pas. » Il mangea. La nuit venue, Abū ad-Dardā' voulut se lever pour prier : « Dors. » Il dormit, puis voulut se lever à nouveau : « Dors. » À la fin de la nuit, Salmān dit : « Lève-toi maintenant. » Ils prièrent, et Salmān lui dit :*
 
-*Al-Fudayl était un brigand de grand chemin, pillant les caravanes avec sa bande.*
+> **« إِنَّ لِرَبِّكَ عَلَيْكَ حَقًّا، وَلِنَفْسِكَ عَلَيْكَ حَقًّا، وَلأَهْلِكَ عَلَيْكَ حَقًّا، فَأَعْطِ كُلَّ ذِي حَقٍّ حَقَّهُ »**
+> *« Ton Seigneur a un droit sur toi, ton âme a un droit sur toi, ta famille a un droit sur toi : donne à chacun son droit. »*
+> — Al-Bukhari (1968)
 
-*Une nuit, alors qu'il escaladait un mur pour rejoindre une femme, il entendit une voix réciter :*
-
-**La voix** *(récitant le Coran)* : ﴾N'est-il pas temps pour ceux qui croient que leurs cœurs s'humilient au rappel d'Allah ?﴿ [Al-Hadid : 16]
-
-**Al-Fudayl** *(s'arrêtant net, tremblant)* : Oui, Seigneur ! Il est temps ! Il est temps !
-
-*Il descendit du mur et passa la nuit dans une ruine abandonnée, pleurant et implorant le pardon d'Allah.*
-
-*Le lendemain, il entendit une conversation :*
-
-**Voyageur 1** : Nous devons attendre, al-Fudayl le brigand est sur cette route.
-
-**Voyageur 2** : Oui, il ne laisse passer personne.
-
-**Al-Fudayl** *(sortant de sa cachette, les yeux pleins de larmes)* : Al-Fudayl s'est repenti ! Passez en paix !
-
-*Il partit à La Mecque et devint l'un des plus grands ascètes de l'Islam.*
+*Abū ad-Dardā' alla le raconter au Prophète ﷺ, qui dit : « Salmān a dit vrai. »*
 
 </div>
 
-**Ses paroles célèbres** :
-> "Si je savais qu'Allah a accepté une seule prosternation de ma part, ce serait plus aimé pour moi que le monde et ce qu'il contient."
+---
 
-> "Celui qui cherche un frère sans défauts restera sans frère."
+## 💎 Qui Sont les Saints (Awliyā') ?
+
+> **﴿ أَلَا إِنَّ أَوْلِيَاءَ اللَّهِ لَا خَوْفٌ عَلَيْهِمْ وَلَا هُمْ يَحْزَنُونَ ۝ الَّذِينَ آمَنُوا وَكَانُوا يَتَّقُونَ ﴾**
+> *« En vérité, les bien-aimés d'Allah seront à l'abri de toute crainte, et ils ne seront point affligés, ceux qui croient et qui craignent [Allah]. »* [Yunus : 62-63]
+
+Le chemin vers cette proximité est décrit par Allah Lui-même :
+
+> **« وَمَا تَقَرَّبَ إِلَىَّ عَبْدِي بِشَىْءٍ أَحَبَّ إِلَىَّ مِمَّا افْتَرَضْتُ عَلَيْهِ، وَمَا يَزَالُ عَبْدِي يَتَقَرَّبُ إِلَىَّ بِالنَّوَافِلِ حَتَّى أُحِبَّهُ »**
+> *« Mon serviteur ne se rapproche de Moi par rien que J'aime plus que ce que Je lui ai prescrit ; et Mon serviteur ne cesse de se rapprocher de Moi par les œuvres surérogatoires jusqu'à ce que Je l'aime. »*
+> — Al-Bukhari (6502)
+
+Le saint n'est donc pas un homme aux pouvoirs extraordinaires : c'est **un croyant pieux qui accomplit les obligations puis les œuvres surérogatoires**. Et même lui ne connaît pas l'invisible :
+
+> **﴿ قُلْ لَا يَعْلَمُ مَنْ فِي السَّمَاوَاتِ وَالْأَرْضِ الْغَيْبَ إِلَّا اللَّهُ ﴾**
+> *« Dis: “Nul de ceux qui sont dans les cieux et sur la terre ne connaît l'Inconnaissable, à part Allah”. »* [An-Naml : 65]
 
 ---
 
-## ⚫ Les figures controversées
+## 🔴 Les Dérives
 
-### Al-Hallaj (m. 309 H)
+### 1. L'union et l'incarnation
+
+Ibn Khaldūn rapporte que les soufis tardifs qui parlaient du « dévoilement » s'y enfoncèrent : *« beaucoup d'entre eux allèrent jusqu'à l'incarnation (ḥulūl) et l'unicité [de l'existence] (waḥda) »* ; il cite parmi eux Ibn 'Arabī, Ibn Sab'īn et Ibn al-Fāriḍ (*al-Muqaddima*, t. 1 p. 619).
+
+Adh-Dhahabī dit d'Ibn 'Arabī qu'il était intelligent et très savant, puis juge son livre :
+
+> *« Parmi ses pires écrits, il y a le livre al-Fuṣūṣ : s'il ne contient pas de mécréance, alors il n'y a pas de mécréance en ce monde. Nous demandons à Allah le pardon et le salut. »*
+> — Adh-Dhahabī, *Siyar A'lām an-Nubalā'*, t. 23 p. 48
+
+Il ajoute qu'un groupe l'a vénéré et s'est efforcé de donner à ses paroles des interprétations lointaines (même page). Le jugement porte sur le livre ; Allah juge la personne.
+
+### 2. Prier les morts et bâtir sur les tombes
 
 <div class="scene-box">
 
-**📜 Scène 3 : "Je suis la Vérité !" — Les paroles fatales d'al-Hallaj**
+**🕌 CINQ JOURS AVANT SA MORT**
 
-**Bagdad — 309 H**
+*Jundub raconte qu'il entendit le Prophète ﷺ, cinq jours avant sa mort, dire :*
 
-*Husayn ibn Mansur al-Hallaj est amené devant le juge. Autour de lui, une foule de curieux.*
-
-**Le juge** : Tu as dit : "Ana al-Haqq" — "Je suis la Vérité". Al-Haqq est un des Noms d'Allah. T'es-tu prétendu Dieu ?
-
-**Al-Hallaj** *(dans un état d'extase)* : Je suis la Vérité... Dans ma robe il n'y a que Dieu...
-
-**Le juge** : Réponds clairement !
-
-**Les savants présents** : C'est de la mécréance explicite !
-
-*Al-Hallaj fut condamné à mort et exécuté.*
+> **« أَلاَ وَإِنَّ مَنْ كَانَ قَبْلَكُمْ كَانُوا يَتَّخِذُونَ قُبُورَ أَنْبِيَائِهِمْ وَصَالِحِيهِمْ مَسَاجِدَ أَلاَ فَلاَ تَتَّخِذُوا الْقُبُورَ مَسَاجِدَ إِنِّي أَنْهَاكُمْ عَنْ ذَلِكَ »**
+> *« Ceux qui étaient avant vous prenaient les tombes de leurs prophètes et de leurs saints comme lieux de prière. Ne prenez pas les tombes comme lieux de prière : je vous l'interdis. »*
+> — Muslim (532)
 
 </div>
 
-<div class="quote-box">
+'Alī envoya Abū al-Hayyāj avec la mission que le Prophète ﷺ lui avait confiée :
 
-**L'analyse d'Ahl as-Sunnah** :
+> **« أَنْ لاَ تَدَعَ تِمْثَالاً إِلاَّ طَمَسْتَهُ وَلاَ قَبْرًا مُشْرِفًا إِلاَّ سَوَّيْتَهُ »**
+> *« Ne laisse aucune statue sans l'effacer, ni aucune tombe surélevée sans l'aplanir. »*
+> — Muslim (969)
 
-| Interprétation | Jugement |
-|----------------|----------|
-| S'il voulait dire qu'il EST Allah | **Mécréance explicite** |
-| S'il voulait dire l'extinction de son ego dans la contemplation | **Excès blâmable** — expression hérétique |
+Et l'invocation ne s'adresse qu'à Allah :
 
-**La règle** : Les "paroles extatiques" (shatahat) ne sont pas excusées si elles contredisent clairement le Tawhid.
+> **﴿ وَأَنَّ الْمَسَاجِدَ لِلَّهِ فَلَا تَدْعُوا مَعَ اللَّهِ أَحَدًا ﴾**
+> *« Les mosquées sont consacrées à Allah: n'invoquez donc personne avec Allah. »* [Al-Jinn : 18]
 
-</div>
-
----
-
-### Ibn 'Arabi (m. 638 H) — Le théoricien de Wahdat al-Wujud
-
-<div class="quote-box">
-
-**Ce qu'il a écrit dans ses livres** :
-
-> "Le serviteur est Seigneur et le Seigneur est serviteur — ah, si seulement je savais qui était l'obligé !"
-
-> "Celui qui adore le soleil ne voit que le soleil, et celui qui adore le feu ne voit que le feu... Mais tous adorent en réalité la même chose."
-
-**Le jugement des savants** :
-- **Ibn Taymiyyah** : "Ses paroles sont plus mécréantes que celles des juifs et des chrétiens."
-- **Adh-Dhahabi** : "Si ses paroles ne sont pas de la mécréance, il n'y a pas de mécréance dans le monde."
-
-</div>
+> **﴿ وَمَنْ أَضَلُّ مِمَّنْ يَدْعُو مِنْ دُونِ اللَّهِ مَنْ لَا يَسْتَجِيبُ لَهُ إِلَىٰ يَوْمِ الْقِيَامَةِ وَهُمْ عَنْ دُعَائِهِمْ غَافِلُونَ ﴾**
+> *« Et qui est plus égaré que celui qui invoque en dehors d'Allah, et que la vie ne saura lui répondre jusqu'au Jour de la Résurrection? Et elles [leurs divinités] sont indifférentes à leur invocation. »* [Al-Ahqaf : 5]
 
 ---
 
-# Partie 4 : Les grandes déviations
+## ⚖️ La Balance
 
-## 🔴 1. Wahdat al-Wujud — L'Unité de l'Existence
-
-**Signification** : Il n'existe qu'une seule réalité. Le Créateur et la création sont UN. Tout ce qui existe est Dieu.
-
-**Conséquences logiques de cette croyance** :
-- ❌ Pharaon adorait Allah (puisque tout est Allah)
-- ❌ Les idoles sont Allah
-- ❌ Le bien et le mal sont identiques
-- ❌ Pas de différence entre le Paradis et l'Enfer
-
-**Jugement** : **Mécréance explicite** (kufr sarih)
+| Ce que la Sunna approuve | Ce qu'elle rejette |
+|:--|:--|
+| Se consacrer à l'adoration et se détourner des parures du monde (*al-Muqaddima*) | Dépasser la Sunna par des vœux qu'elle n'enseigne pas (Al-Bukhari 5063) |
+| Une science encadrée par le Livre et la Sunna (al-Junayd) | L'incarnation et l'unicité de l'existence (*al-Muqaddima*, *Siyar*) |
+| Le saint : croyant pieux qui accomplit obligations et œuvres surérogatoires (Al-Bukhari 6502) | Attribuer à un homme la connaissance de l'invisible (An-Naml 65) |
+| Donner à chacun son droit (Al-Bukhari 1968) | Invoquer les morts et prier sur les tombes (Muslim 532, Al-Jinn 18) |
 
 ---
 
-## 🔴 2. Al-Hulul et Al-Ittihad
+## 🤲 Invocation
 
-| Doctrine | Signification | Exemple |
-|----------|---------------|---------|
-| **Al-Hulul** (الحلول) | Allah S'incarne dans certaines créatures | "Dieu est entré en moi" |
-| **Al-Ittihad** (الاتحاد) | Union totale entre le serviteur et Dieu | "Je suis devenu Lui" |
+L'invocation qui réunit les deux mondes, sans renoncer à l'un pour l'autre :
 
-**Jugement** : **Mécréance** — car cela nie la distinction fondamentale entre le Créateur et la création.
+> **﴿ رَبَّنَا آتِنَا فِي الدُّنْيَا حَسَنَةً وَفِي الْآخِرَةِ حَسَنَةً وَقِنَا عَذَابَ النَّارِ ﴾**
+> *« Seigneur! Accorde nous belle part ici-bas, et belle part aussi dans l'au-delà; et protège-nous du châtiment du Feu! »* [Al-Baqarah : 201]
 
 ---
 
-## 🔴 3. L'excès concernant les saints
+## 🗺️ Carte Mentale : Résumé de la Leçon
 
-<div class="scene-box">
+| 🎯 Point | 📋 Ce qu'il faut retenir | 📝 Preuve |
+|:---|:---|:---|
+| **🕯️ LA MESURE** | La Sunna, non la ferveur | Al-Bukhari 5063, Muslim 1401 |
+| **📜 L'ORIGINE** | Un nom apparu au deuxième siècle pour les gens de l'ascèse | al-Muqaddima t. 1 p. 611 |
+| **📏 LA RÈGLE** | Une science encadrée par le Livre et la Sunna | Siyar t. 14 p. 67 |
+| **⚖️ L'ÉQUILIBRE** | Donner à chacun son droit | Al-Bukhari 1968 |
+| **💎 LE SAINT** | Croyant pieux ; personne ne connaît l'invisible | Yunus 62-63, Al-Bukhari 6502, An-Naml 65 |
+| **🔴 LES DÉRIVES** | Unicité de l'existence ; tombes et invocation des morts | al-Muqaddima t. 1 p. 619, Siyar t. 23 p. 48, Muslim 532, 969 |
 
-**📜 Scène 4 : Scène courante dans certains pays musulmans**
-
-**Près de la tombe d'un "wali" — De nos jours**
-
-*Une foule se presse autour d'un mausolée décoré.*
-
-**Femme 1** *(touchant la grille de la tombe)* : Ô Sidi [Maître], j'ai besoin d'un enfant, donne-moi un enfant !
-
-**Homme** *(allumant des bougies)* : Ô Mawlana [Notre Maître], guéris mon fils malade !
-
-**Gardien du mausolée** : Faites le tour sept fois, comme autour de la Ka'ba...
-
-</div>
-
-**Ce qui est pratiqué** :
-- 🔴 Invoquer les saints morts
-- 🔴 Leur demander ce que seul Allah peut donner
-- 🔴 Tourner autour des tombes
-- 🔴 Croire que les saints "contrôlent l'univers"
-
-**Jugement** : Du **Shirk majeur** quand on leur demande ce que seul Allah peut faire.
-
----
-
-## 🔴 4. Les innovations pratiques
-
-| Innovation | Description | Jugement |
-|------------|-------------|----------|
-| **Dhikr collectif avec danse** | Mouvements rythmiques, parfois en cercle | Bid'ah |
-| **Mawlid** | Célébration de la naissance du Prophète ﷺ | Bid'ah |
-| **Hadra** | Séances de transe et d'extase | Bid'ah grave |
-| **Awrad inventées** | Formules non rapportées, nombres fixés | Bid'ah |
-| **Sama'** | Musique et chants "spirituels" | Bid'ah |
-
----
-
-# Partie 5 : La position équilibrée
-
-## ⚖️ La balance d'Ahl as-Sunnah
-
-<div class="quote-box">
-
-**Ibn Taymiyyah a dit** :
-> "Les soufis qui sont gens de rectitude selon le Coran et la Sunnah sont parmi les meilleurs serviteurs d'Allah. Quant à ceux qui s'en sont écartés, ils sont égarés et déviants."
-
-</div>
-
-### Tableau de jugement
-
-| Type | Exemples | Jugement |
-|------|----------|----------|
-| **L'ascétisme légal** | Al-Hasan al-Basri, al-Fudayl | ✅ Louable |
-| **Le soufisme sunnite** | Attachement à la Loi avec tarbiyah | ⚠️ Acceptable si conforme |
-| **Les innovations légères** | Certains dhikr spécifiques | ❌ Bid'ah légère |
-| **Les innovations graves** | Hadra, danses, excès des saints | ❌ Bid'ah grave |
-| **Wahdat al-Wujud / Hulul** | Ibn 'Arabi, al-Hallaj | 🔴 Mécréance |
-
----
-
-## 🎯 Cas pratiques contemporains
-
-### Cas 1 : Le dhikr collectif avec tambour
-
-**Question** : Dans certains pays, les gens se rassemblent pour le dhikr avec des rythmes et des mouvements de danse. Quel est le jugement ?
-
-**Réponse** :
-- ❌ **Innovation blâmable** — Le Prophète ﷺ ni les Compagnons ne l'ont fait
-- ❌ Le dhikr est une adoration codifiée (tawqifiyyah)
-- ✅ **Le dhikr légitime** : Par le cœur et la langue, avec humilité et sérénité
-
----
-
-### Cas 2 : "Ô Sidi, secours-moi !"
-
-**Question** : Un homme se rend à la tombe d'un saint et dit : "Ô mon maître, secours-moi !" Quel est le jugement ?
-
-**Réponse** :
-- 🔴 **Shirk majeur** — Implorer autre qu'Allah dans ce que seul Allah peut faire
-- Allah تعالى dit : ﴾Et ceux que vous invoquez en dehors de Lui ne possèdent même pas la pellicule d'un noyau de datte﴿ [Fatir : 13]
-
----
-
-### Cas 3 : Les litanies du cheikh
-
-**Question** : Le cheikh de la confrérie impose : "Dis ce dhikr 1000 fois après le Fajr." Quel est le jugement ?
-
-**Réponse** :
-- ⚠️ Spécifier un nombre ou moment non rapporté = **innovation**
-- ✅ Ce qui est légitime : Les adhkar rapportés dans la Sunnah
-- 💡 Pas d'obéissance au cheikh dans ce qui contredit la Loi
-
----
-
-### Cas 4 : "Le cheikh connaît l'invisible !"
-
-**Question** : Un disciple dit : "Notre cheikh sait ce qui est dans nos cœurs !"
-
-**Réponse** :
-- 🔴 **Croyance de mécréance** — La connaissance de l'invisible appartient à Allah seul
-- Allah تعالى dit : ﴾Dis : Nul dans les cieux et la terre ne connaît l'invisible excepté Allah﴿ [An-Naml : 65]
-
----
-
-## 💡 Comment distinguer le vrai saint ?
-
-<div class="quote-box">
-
-**Le critère d'or d'Ibn Taymiyyah** :
-> "Quiconque prétend la sainteté pour lui-même ou pour autrui alors qu'il contredit la Loi de l'Islam est un menteur."
-
-**Les signes du vrai wali** :
-1. ✅ La rectitude selon le Coran et la Sunnah
-2. ✅ Il n'appelle pas à lui-même
-3. ✅ Il ne prétend pas connaître l'invisible
-4. ✅ Il ne prétend pas contrôler l'univers
-5. ✅ Il ne dévore pas les biens des gens injustement
-
-</div>
-
----
-
-## ✅ Conclusion
-
-Le soufisme est un phénomène **varié** qui ne peut être jugé en bloc :
-
-| Catégorie | Verdict |
-|-----------|---------|
-| L'ascétisme conforme à la Loi | ✅ Louable |
-| Les voies et innovations | ❌ Bid'ah |
-| Wahdat al-Wujud et Hulul | 🔴 Mécréance |
-
-**Notre position** : Nous prenons le bon et rejetons le mauvais, avec science et justice.
-
----
-
-*Ô Seigneur, augmente ma science*`;
+> 💡 **D'où viennent ces paroles ?** L'histoire du soufisme selon Ibn Khaldūn a été lue dans *al-Muqaddima* (Tārīkh Ibn Khaldūn, t. 1, éd. Dār al-Fikr), p. 611 et 619 ; la parole d'al-Junayd et le jugement d'adh-Dhahabī dans *Siyar A'lām an-Nubalā'* (éd. ar-Risāla, Beyrouth), t. 14 p. 67 et t. 23 p. 48. Pour aller plus loin, étudie ces sources auprès d'un maître : rapproche-toi des savants et des enseignants de confiance de ta ville, et pose-leur tes questions. ﴿ Demandez donc aux gens du rappel si vous ne savez pas ﴾ [An-Nahl : 43]
+`;
