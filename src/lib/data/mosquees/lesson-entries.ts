@@ -661,9 +661,9 @@ export const lessonEntries: BankEntry[] = [
     lessonId: 'lesson-001',
     kind: 'lesson',
     question: {
-      fr: "Six piliers de la foi, et l'un d'eux est celui qu'on récite le plus vite sans y penser. Sauriez-vous les nommer tous les six — et dire lequel change votre façon de traverser une épreuve ?",
-      ar: 'أركان الإيمان ستّة، وأحدُها أكثرُ ما يُذكر على عجلٍ دون تأمّل. أتستطيع عدَّها كلَّها؟ وأيُّها يُغيّر طريقةَ تحمّلك للبلاء؟',
-      en: 'Six pillars of faith, and one of them is the one most often recited quickly without thought. Can you name all six — and say which one changes how you get through a trial?',
+      fr: "Un inconnu aux vêtements très blancs s'assoit genoux contre genoux avec le Prophète ﷺ et lui pose cinq questions. Qui était-il, et que vous apprend sa question sur la foi ?",
+      ar: 'غريبٌ شديدُ بياضِ الثياب يجلس إلى النبيِّ ﷺ، فيُسند ركبتيه إلى ركبتيه، ويسأله خمسةَ أسئلة. فمن كان؟ وماذا يعلّمك سؤالُه عن الإيمان؟',
+      en: 'A stranger in intensely white clothes sits knee to knee with the Prophet ﷺ and asks him five questions. Who was he, and what does his question about faith teach you?',
     },
   },
   {
@@ -694,9 +694,9 @@ export const lessonEntries: BankEntry[] = [
     lessonId: 'lesson-012',
     kind: 'lesson',
     question: {
-      fr: "À quoi reconnaît-on une croyance saine d'une croyance altérée, quand les deux se réclament du même Livre ? Il existe des signes précis.",
-      ar: 'بمَ تُميَّز العقيدةُ الصحيحة من المنحرفة، وكلتاهما تحتجُّ بالكتاب نفسه؟ هناك علاماتٌ محدَّدة.',
-      en: 'How do you tell sound creed from altered creed, when both appeal to the same Book? There are precise signs.',
+      fr: "Un Bédouin traverse le désert, pose ses questions et repart en disant : « Je n'y ajouterai rien. » Le Prophète ﷺ dit : « Il a réussi, s'il dit vrai. » Qu'est-ce que cela dit de notre religion ?",
+      ar: 'أعرابيٌّ من أهل نجد يسأل، ثم ينصرف وهو يقول: «وَاللَّهِ لاَ أَزِيدُ عَلَى هَذَا وَلاَ أَنْقُصُ». فيقول النبيُّ ﷺ: «أَفْلَحَ إِنْ صَدَقَ». فماذا يقول ذلك عن ديننا؟',
+      en: 'A Bedouin crosses the desert, asks his questions and leaves saying: "I will add nothing to this." The Prophet ﷺ says: "He has succeeded, if he is truthful." What does that say about our religion?',
     },
   },
   {
@@ -705,9 +705,9 @@ export const lessonEntries: BankEntry[] = [
     lessonId: 'lesson-013',
     kind: 'lesson',
     question: {
-      fr: "Aucune communauté n'a dévié du jour au lendemain : la déviation a toujours commencé par une cause précise, souvent bien intentionnée. Lesquelles les savants ont-ils identifiées ?",
-      ar: 'ما انحرفت أمّةٌ بين ليلةٍ وضحاها: للانحراف أسبابٌ محدَّدة، وكثيرًا ما بدأت بحُسن نيّة. فما الأسباب التي حدّدها العلماء؟',
-      en: 'No community went astray overnight: deviation always began with a specific cause, often well intentioned. Which ones did the scholars identify?',
+      fr: "Les idoles du peuple de Noé portaient les noms d'hommes pieux. Comment des gens bien intentionnés en sont-ils arrivés là ?",
+      ar: 'كانت أصنامُ قومِ نوحٍ تحمل أسماءَ رجالٍ صالحين. فكيف انتهى قومٌ حسنو النيّة إلى عبادتها؟',
+      en: 'The idols of Noah\'s people bore the names of righteous men. How did well-intentioned people end up there?',
     },
   },
 
