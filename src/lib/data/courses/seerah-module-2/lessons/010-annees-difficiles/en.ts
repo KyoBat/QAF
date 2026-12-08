@@ -24,6 +24,8 @@ The authentic account fits into one sentence: Quraysh and Kināna swore not to i
 
 The pact targeted the whole clan, believers or not. And the clan did not hand him over.
 
+The scholars of the Sīra give its circumstances. The Prophet ﷺ and his people were shut in the ravine of Abū Ṭālib at the new moon of Muḥarram, in the seventh year of the mission; the pact was hung inside the Ka'ba. They stayed there nearly three years, cut off from supplies, to the point of exhaustion: their children could be heard crying behind the ravine. Those of Quraysh who disapproved of the pact finally had it annulled, led by Hishām ibn 'Amr (Ibn al-Qayyim, *Zād al-Ma'ād*, ar-Risāla ed., vol. 3, p. 27).
+
 ---
 
 ## 🛡️ Abū Ṭālib, the Uncle Who Protected Him
@@ -141,8 +143,9 @@ Abū Ṭālib had protected his nephew, got angry for him, and heard him calling
 | **Sahih Muslim** — no. 25 | Imam Muslim |
 | **Jami' at-Tirmidhi** — no. 3876 | At-Tirmidhi |
 | **Sunan Ibn Majah** — no. 150 | Ibn Majah |
+| **Zād al-Ma'ād** (ar-Risāla ed.) — vol. 3, p. 27 | Ibn al-Qayyim |
 
-> 💡 **Where do these words come from?** Every account in this lesson comes from the Quran or the collections of hadith, with its number. The books of Sīra also tell of three years of siege in the ravine of Abū Ṭālib, of hunger, of the document eaten by termites and the men who had the pact annulled, and call this period "the year of sorrow": these accounts are not in the authentic collections this course follows, and we have not included them. To go further, study the Sīra with a teacher: draw close to the scholars and trusted teachers of your town, and put your questions to them. ﴿ So ask the people of the message if you do not know ﴾ [An-Nahl : 43]
+> 💡 **Where do these words come from?** Every account in this lesson comes from the Quran or the hadith collections, with its number. The siege in the ravine of Abū Ṭālib, its length and the annulment of the pact come from the scholars of the Sīra, after Ibn al-Qayyim, read in the edition indicated. The document eaten by termites and the name "year of sorrow" given to this period are not established: we have not included them. To go further, study the Sīra with a teacher: draw close to the scholars and trusted teachers of your town, and put your questions to them. ﴿ So ask the people of the message if you do not know ﴾ [An-Nahl : 43]
 
 ---
 

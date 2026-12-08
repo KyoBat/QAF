@@ -116,6 +116,14 @@ D'autres partirent bel et bien pour l'Abyssinie, de l'autre côté de la mer, et
 >
 > — **[Al-Bukhari (3136)]**
 
+Les savants de la Sîra racontent ces départs. Une première fois, douze hommes et quatre femmes partirent, dont 'Uthmān ibn 'Affān et son épouse Ruqayya, fille du Messager d'Allah ﷺ. Une seconde fois, ils furent environ quatre-vingt-trois hommes et dix-huit femmes. Quraysh envoya alors 'Amr ibn al-'Āṣ et 'Abd Allāh ibn Abī Rabī'a auprès du Négus pour les faire livrer (Ibn al-Qayyim, *Zād al-Ma'ād*, éd. ar-Risāla, t. 1, p. 95). Umm Salama, qui était du voyage, rapporte ce que Ja'far ibn Abī Ṭālib répondit au roi :
+
+> **« أَيُّهَا الْمَلِكُ، كُنَّا قَوْمًا أَهْلَ جَاهِلِيَّةٍ نَعْبُدُ الْأَصْنَامَ، وَنَأْكُلُ الْمَيْتَةَ وَنَأْتِي الْفَوَاحِشَ، وَنَقْطَعُ الْأَرْحَامَ، وَنُسِيءُ الْجِوَارَ يَأْكُلُ الْقَوِيُّ مِنَّا الضَّعِيفَ، فَكُنَّا عَلَى ذَلِكَ حَتَّى بَعَثَ اللهُ إِلَيْنَا رَسُولًا مِنَّا نَعْرِفُ نَسَبَهُ، وَصِدْقَهُ، وَأَمَانَتَهُ، وَعَفَافَهُ، فَدَعَانَا إِلَى اللهِ لِنُوَحِّدَهُ، وَنَعْبُدَهُ، وَنَخْلَعَ مَا كُنَّا نَعْبُدُ نَحْنُ وَآبَاؤُنَا مِنْ دُونِهِ مِنَ الحِجَارَةِ وَالْأَوْثَانِ، وَأَمَرَنَا بِصِدْقِ الْحَدِيثِ، وَأَدَاءِ الْأَمَانَةِ، وَصِلَةِ الرَّحِمِ، وَحُسْنِ الْجِوَارِ »**
+>
+> *« Ô roi, nous étions un peuple de l'ignorance : nous adorions des idoles, mangions la bête morte, commettions les turpitudes, rompions les liens de parenté et maltraitions nos voisins ; le fort d'entre nous dévorait le faible. Nous étions ainsi jusqu'à ce qu'Allah nous envoie un Messager issu de nous, dont nous connaissions la lignée, la véracité, la loyauté et la chasteté. Il nous a appelés à Allah, pour que nous L'adorions seul et que nous abandonnions les pierres et les idoles que nous adorions, nous et nos pères, en dehors de Lui. Il nous a ordonné de dire vrai, de rendre les dépôts, de maintenir les liens de parenté et de bien traiter nos voisins. »*
+>
+> — **[Musnad Ahmad (1740), chaîne jugée bonne par al-Arna'ūṭ]**
+
 Ils ne revinrent qu'à l'époque de Khaybar. Un jour, à Médine, 'Umar croisa Asmā' bint 'Umays, l'une de ces émigrées, et lui dit : *« Nous vous avons devancés dans l'émigration : nous avons plus de droit que vous sur le Messager d'Allah ﷺ. »* Elle se fâcha :
 
 > **« كَلاَّ وَاللَّهِ، كُنْتُمْ مَعَ رَسُولِ اللَّهِ ﷺ يُطْعِمُ جَائِعَكُمْ، وَيَعِظُ جَاهِلَكُمْ، وَكُنَّا فِي دَارِ أَوْ فِي أَرْضِ الْبُعَدَاءِ الْبُغَضَاءِ بِالْحَبَشَةِ، وَذَلِكَ فِي اللَّهِ وَفِي رَسُولِهِ ﷺ وَايْمُ اللَّهِ، لاَ أَطْعَمُ طَعَامًا، وَلاَ أَشْرَبُ شَرَابًا حَتَّى أَذْكُرَ مَا قُلْتَ لِرَسُولِ اللَّهِ ﷺ وَنَحْنُ كُنَّا نُؤْذَى وَنُخَافُ »**
@@ -188,8 +196,10 @@ Khabbāb demandait une victoire immédiate ; le Prophète ﷺ lui a répondu par
 |---------|--------|
 | **Sahih Al-Bukhari** — n° 3, 240, 1199, 1245, 2091, 3136, 3612, 3678, 3684, 3862, 3867, 3877, 3905, 4230 et 4231 | Imam Al-Bukhari |
 | **Sunan Ibn Majah** — n° 150 | Ibn Majah |
+| **Musnad Aḥmad** (éd. ar-Risāla, avec le jugement d'al-Arna'ūṭ) — n° 1740, t. 3, p. 263-268 | Aḥmad ibn Ḥanbal |
+| **Zād al-Ma'ād** (éd. ar-Risāla) — t. 1, p. 95 | Ibn al-Qayyim |
 
-> 💡 **D'où viennent ces paroles ?** Chaque récit de cette leçon vient du Coran ou des recueils de hadiths, avec son numéro ; le seul hadith pris hors des deux *Ṣaḥīḥ* (Ibn Majah 150) est jugé bon par les vérificateurs nommés. Les livres de Sîra racontent bien d'autres scènes, comme les dates des deux émigrations, la délégation de Quraysh auprès du Négus ou le discours de Ja'far à sa cour : elles ne figurent pas dans les *Ṣaḥīḥ* d'al-Bukhārī et de Muslim, et nous ne les avons pas reprises. Pour aller plus loin, étudiez la Sîra auprès d'un maître : rapprochez-vous des savants et des enseignants de confiance de votre ville, et posez-leur vos questions. ﴿ Demandez donc aux gens du rappel si vous ne savez pas ﴾ [An-Nahl : 43]
+> 💡 **D'où viennent ces paroles ?** Chaque récit de cette leçon vient du Coran ou des recueils de hadiths, avec son numéro ; Ibn Majah 150 et le hadith du *Musnad* (lu dans l'édition indiquée) sont jugés bons par les vérificateurs nommés. Le nombre des émigrés et la délégation de Quraysh auprès du Négus viennent des savants de la Sîra, d'après Ibn al-Qayyim. Les dates des deux émigrations ne sont pas données avec le même accord : nous ne les avons pas reprises. Pour aller plus loin, étudiez la Sîra auprès d'un maître : rapprochez-vous des savants et des enseignants de confiance de votre ville, et posez-leur vos questions. ﴿ Demandez donc aux gens du rappel si vous ne savez pas ﴾ [An-Nahl : 43]
 
 ---
 

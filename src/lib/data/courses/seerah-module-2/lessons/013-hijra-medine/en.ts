@@ -100,6 +100,8 @@ Then came that noon when the Prophet ﷺ knocked at Abū Bakr's door. Everything
 
 A whole household at the service of the journey: Asmā' prepares the provisions, 'Abd Allāh brings the news, 'Āmir feeds the two men. For the road, they hired an experienced guide from the Banū ad-Dīl, *"who was still of the religion of the disbelievers of Quraysh"*; they trusted him and handed him their mounts (al-Bukhārī 3905).
 
+This guide, the scholars of the Sīra name: 'Abd Allāh ibn Urayqiṭ al-Laythī (Ibn al-Qayyim, *Zād al-Ma'ād*, ar-Risāla ed., vol. 3, p. 47). Al-Bukhārī placed this account under the heading: *"Hiring idolaters in case of need, or when no Muslims are found"* (al-Bukhārī 2263).
+
 The pursuers came right up to them: Abū Bakr could see *"the feet of the polytheists above our heads, while we were in the cave"* (Muslim 2381). He relates:
 
 > **« لَوْ أَنَّ أَحَدَهُمْ نَظَرَ تَحْتَ قَدَمَيْهِ لأَبْصَرَنَا. فَقَالَ مَا ظَنُّكَ يَا أَبَا بَكْرٍ بِاثْنَيْنِ اللَّهُ ثَالِثُهُمَا »**
@@ -204,8 +206,9 @@ Abū Bakr asked for only one thing: *"Your company?"* For it, he left his house 
 | **Sahih Al-Bukhari** — no. 2979, 3653, 3777, 3851, 3891, 3893, 3905, 3906, 3911, 3925, 3932, 3934 and 4418 | Imam Al-Bukhari |
 | **Sahih Muslim** — no. 2381 | Imam Muslim |
 | **Sunan Abi Dawud** — no. 4734 | Abu Dawud |
+| **Zād al-Ma'ād** (ar-Risāla ed.) — vol. 3, p. 47 | Ibn al-Qayyim |
 
-> 💡 **Where do these words come from?** Every account in this lesson comes from the Quran or the collections of hadith, with its number. The books of Sīra also tell of the meeting at Dār an-Nadwa, 'Alī in the Prophet's ﷺ bed, the spider and the doves at the cave, the tent of Umm Ma'bad or the bracelets promised to Surāqa: these accounts are not in the authentic collections this course follows, and we have not included them. To go further, study the Sīra with a teacher: draw close to the scholars and trusted teachers of your town, and put your questions to them. ﴿ So ask the people of the message if you do not know ﴾ [An-Nahl : 43]
+> 💡 **Where do these words come from?** Every account in this lesson comes from the Quran or the hadith collections, with its number; the guide's name comes from the scholars of the Sīra, after Ibn al-Qayyim, read in the edition indicated. The meeting at Dār an-Nadwa, 'Alī in the Prophet's ﷺ bed, the spider and the doves at the cave and the bracelets promised to Surāqa are not established, and the chain of the account of Umm Ma'bad's tent is disputed: we have not included them. To go further, study the Sīra with a teacher: draw close to the scholars and trusted teachers of your town, and put your questions to them. ﴿ So ask the people of the message if you do not know ﴾ [An-Nahl : 43]
 
 ---
 

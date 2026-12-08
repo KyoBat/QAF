@@ -30,6 +30,8 @@ Quraysh lui fermait La Mecque. Alors il allait vers les autres. Jābir ibn 'Abd 
 
 Un homme, une tribu : c'est tout ce qu'il demandait, pour transmettre. Et à Ṭā'if, la réponse fut non.
 
+Les savants de la Sîra racontent ce voyage. Après la mort d'Abū Ṭālib et de Khadīja, les insolents de Quraysh s'enhardirent contre lui. Il partit pour Ṭā'if avec Zayd ibn Ḥāritha, espérant que Thaqīf l'abriterait et le soutiendrait. Il y resta dix jours, allant trouver chacun de leurs notables. On lui dit : « Sors de notre ville », et l'on excita contre lui les gens de peu, qui se rangèrent des deux côtés de son chemin et lui lancèrent des pierres jusqu'à ce que ses pieds saignent ; Zayd le couvrait de son corps et fut blessé à la tête. Il repartit vers La Mecque, attristé (Ibn al-Qayyim, *Zād al-Ma'ād*, éd. ar-Risāla, t. 3, p. 28).
+
 ---
 
 ## ☁️ Le Nuage et l'Ange des Montagnes
@@ -114,8 +116,9 @@ Le jour le plus dur de sa vie, le Prophète ﷺ avait les moyens de la vengeance
 | **Sahih Al-Bukhari** — n° 773 et 3231 | Imam Al-Bukhari |
 | **Sunan Abi Dawud** — n° 4734 | Abu Dawud |
 | **Fatḥ al-Bārī** (éd. as-Salafiyya) — t. 6, p. 315-316 | Ibn Ḥajar al-'Asqalānī |
+| **Zād al-Ma'ād** (éd. ar-Risāla) — t. 3, p. 28 | Ibn al-Qayyim |
 
-> 💡 **D'où viennent ces paroles ?** Les récits de cette leçon viennent du Coran et des recueils de hadiths, avec leur numéro ; les explications d'Ibn Ḥajar ont été lues dans son *Fatḥ al-Bārī*, aux tomes et pages indiqués. Les livres de Sîra racontent aussi la date de ce voyage, les enfants lancés à sa poursuite, les pieds en sang, le jardin et 'Addās, ou une longue invocation qu'il aurait faite ce jour-là : ces récits ne figurent pas dans les recueils authentiques que suit ce cours, et nous ne les avons pas repris. Pour aller plus loin, étudiez la Sîra auprès d'un maître : rapprochez-vous des savants et des enseignants de confiance de votre ville, et posez-leur vos questions. ﴿ Demandez donc aux gens du rappel si vous ne savez pas ﴾ [An-Nahl : 43]
+> 💡 **D'où viennent ces paroles ?** Les récits de cette leçon viennent du Coran et des recueils de hadiths, avec leur numéro ; les explications d'Ibn Ḥajar ont été lues dans son *Fatḥ al-Bārī*, aux tomes et pages indiqués. Le séjour à Ṭā'if, Zayd ibn Ḥāritha et les pierres viennent des savants de la Sîra, d'après Ibn al-Qayyim, lu dans l'édition indiquée. La rencontre avec 'Addās et la longue invocation qu'il aurait faite ce jour-là sont rapportées par Ibn Isḥāq sans chaîne de transmission : nous ne les avons pas reprises. Pour aller plus loin, étudiez la Sîra auprès d'un maître : rapprochez-vous des savants et des enseignants de confiance de votre ville, et posez-leur vos questions. ﴿ Demandez donc aux gens du rappel si vous ne savez pas ﴾ [An-Nahl : 43]
 
 ---
 

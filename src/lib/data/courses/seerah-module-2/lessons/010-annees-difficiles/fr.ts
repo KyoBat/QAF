@@ -24,6 +24,8 @@ Le récit authentique tient en une phrase : Quraysh et Kināna jurèrent de ne p
 
 Le pacte visait tout le clan, croyants ou non. Et le clan ne l'a pas livré.
 
+Les savants de la Sîra en donnent les circonstances. Le Prophète ﷺ et les siens furent enfermés dans le défilé d'Abū Ṭālib à la nouvelle lune de Muḥarram, la septième année de la mission ; le pacte fut accroché à l'intérieur de la Ka'ba. Ils y restèrent près de trois ans, privés de vivres, jusqu'à l'épuisement : on entendait pleurer leurs enfants derrière le défilé. Ceux de Quraysh qui désapprouvaient ce pacte finirent par le faire annuler, Hishām ibn 'Amr en tête (Ibn al-Qayyim, *Zād al-Ma'ād*, éd. ar-Risāla, t. 3, p. 27).
+
 ---
 
 ## 🛡️ Abū Ṭālib, l'Oncle qui le Protégeait
@@ -141,8 +143,9 @@ Abū Ṭālib avait protégé son neveu, s'était mis en colère pour lui, et l'
 | **Sahih Muslim** — n° 25 | Imam Muslim |
 | **Jami' at-Tirmidhi** — n° 3876 | At-Tirmidhi |
 | **Sunan Ibn Majah** — n° 150 | Ibn Majah |
+| **Zād al-Ma'ād** (éd. ar-Risāla) — t. 3, p. 27 | Ibn al-Qayyim |
 
-> 💡 **D'où viennent ces paroles ?** Chaque récit de cette leçon vient du Coran ou des recueils de hadiths, avec son numéro. Les livres de Sîra racontent aussi les trois années de siège dans le défilé d'Abū Ṭālib, la faim, le document rongé par les termites, les hommes qui firent annuler le pacte, et appellent cette période « l'année de la tristesse » : ces récits ne figurent pas dans les recueils authentiques que suit ce cours, et nous ne les avons pas repris. Pour aller plus loin, étudiez la Sîra auprès d'un maître : rapprochez-vous des savants et des enseignants de confiance de votre ville, et posez-leur vos questions. ﴿ Demandez donc aux gens du rappel si vous ne savez pas ﴾ [An-Nahl : 43]
+> 💡 **D'où viennent ces paroles ?** Chaque récit de cette leçon vient du Coran ou des recueils de hadiths, avec son numéro. Le siège dans le défilé d'Abū Ṭālib, sa durée et l'annulation du pacte viennent des savants de la Sîra, d'après Ibn al-Qayyim, lu dans l'édition indiquée. Le document rongé par les termites et le nom d'« année de la tristesse » donné à cette période ne sont pas établis : nous ne les avons pas repris. Pour aller plus loin, étudiez la Sîra auprès d'un maître : rapprochez-vous des savants et des enseignants de confiance de votre ville, et posez-leur vos questions. ﴿ Demandez donc aux gens du rappel si vous ne savez pas ﴾ [An-Nahl : 43]
 
 ---
 

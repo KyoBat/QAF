@@ -144,6 +144,16 @@ Ibn 'Abbās explique ce verset :
 
 Le verset le dit : cette vision fut une épreuve pour les gens.
 
+Ce matin-là, des gens coururent chez Abū Bakr : *« Que dis-tu de ton compagnon ? Il prétend avoir été transporté cette nuit jusqu'à Bayt al-Maqdis ! »* — *« Il a dit cela ? »* — *« Oui. »* 'Ā'isha rapporte sa réponse :
+
+> **« لَئِنْ كَانَ قَالَ ذَلِكَ لَقَدْ صَدَقَ، قَالُوا: أَوَ تُصَدِّقُهُ أَنَّهُ ذَهَبَ اللَّيْلَةَ إِلَى بَيْتِ الْمَقْدِسِ وَجَاءَ قَبْلَ أَنْ يُصْبِحَ؟ قَالَ: نَعَمْ، إِنِّي لَأُصَدِّقُهُ فِيمَا هُوَ أَبْعَدُ مِنْ ذَلِكَ أُصَدِّقُهُ بِخَبَرِ السَّمَاءِ فِي غَدْوَةٍ أَوْ رَوْحَةٍ »**
+>
+> *« S'il l'a dit, il a dit vrai. » — « Tu le crois donc, qu'il soit allé cette nuit à Bayt al-Maqdis et revenu avant le matin ? » — « Oui. Je le crois pour bien plus lointain que cela : je le crois quand il m'apporte une nouvelle du ciel, matin ou soir. »*
+>
+> — **[al-Ḥākim, al-Mustadrak (4407), chaîne jugée authentique par al-Ḥākim et adh-Dhahabī]**
+
+C'est pour cela, conclut le récit, qu'Abū Bakr fut appelé aṣ-Ṣiddīq.
+
 ---
 
 ## 📚 Ce que cette Nuit Nous Apprend
@@ -171,8 +181,9 @@ La prière a été prescrite au cours de ce voyage, au-delà des cieux ; et Alla
 |---------|--------|
 | **Sahih Al-Bukhari** — n° 350, 3207, 3886, 3888 et 4709 | Imam Al-Bukhari |
 | **Sahih Muslim** — n° 162, 172 et 173 | Imam Muslim |
+| **al-Mustadrak** (éd. Dār al-Kutub al-'Ilmiyya, avec le jugement d'adh-Dhahabī) — n° 4407, t. 3, p. 65 | al-Ḥākim |
 
-> 💡 **D'où viennent ces paroles ?** Chaque récit de cette leçon vient du Coran ou des *Ṣaḥīḥ* d'al-Bukhārī et de Muslim, avec son numéro. La date du voyage est discutée, et les livres de Sîra ajoutent des détails, comme la caravane qui confirma le récit ou la réaction d'Abū Bakr ce matin-là, que les recueils authentiques ne rapportent pas : nous ne les avons pas repris. Pour aller plus loin, étudiez la Sîra auprès d'un maître : rapprochez-vous des savants et des enseignants de confiance de votre ville, et posez-leur vos questions. ﴿ Demandez donc aux gens du rappel si vous ne savez pas ﴾ [An-Nahl : 43]
+> 💡 **D'où viennent ces paroles ?** Chaque récit de cette leçon vient du Coran ou des recueils de hadiths, avec son numéro ; le récit d'al-Ḥākim, lu dans l'édition indiquée, est jugé authentique par al-Ḥākim et adh-Dhahabī. La date du voyage est discutée, et la caravane qui aurait confirmé le récit n'est pas établie : nous ne les avons pas reprises. Pour aller plus loin, étudiez la Sîra auprès d'un maître : rapprochez-vous des savants et des enseignants de confiance de votre ville, et posez-leur vos questions. ﴿ Demandez donc aux gens du rappel si vous ne savez pas ﴾ [An-Nahl : 43]
 
 ---
 

@@ -144,6 +144,16 @@ Ibn 'Abbās explains this verse:
 
 The verse says it: that sight was a trial for the people.
 
+That morning, people hurried to Abū Bakr: *"What do you say about your companion? He claims he was taken tonight to Bayt al-Maqdis!"* — *"Did he say that?"* — *"Yes."* 'Ā'isha reports his answer:
+
+> **« لَئِنْ كَانَ قَالَ ذَلِكَ لَقَدْ صَدَقَ، قَالُوا: أَوَ تُصَدِّقُهُ أَنَّهُ ذَهَبَ اللَّيْلَةَ إِلَى بَيْتِ الْمَقْدِسِ وَجَاءَ قَبْلَ أَنْ يُصْبِحَ؟ قَالَ: نَعَمْ، إِنِّي لَأُصَدِّقُهُ فِيمَا هُوَ أَبْعَدُ مِنْ ذَلِكَ أُصَدِّقُهُ بِخَبَرِ السَّمَاءِ فِي غَدْوَةٍ أَوْ رَوْحَةٍ »**
+>
+> *"If he said it, he has spoken the truth." — "So you believe he went to Bayt al-Maqdis tonight and came back before morning?" — "Yes. I believe him in what is far beyond that: I believe him when he brings me news from heaven, morning or evening."*
+>
+> — **[al-Ḥākim, al-Mustadrak (4407), chain graded authentic by al-Ḥākim and adh-Dhahabī]**
+
+That is why, the account concludes, Abū Bakr was called aṣ-Ṣiddīq.
+
 ---
 
 ## 📚 What This Night Teaches Us
@@ -171,8 +181,9 @@ The prayer was prescribed during this journey, beyond the heavens; and Allah mad
 |------|--------|
 | **Sahih Al-Bukhari** — no. 350, 3207, 3886, 3888 and 4709 | Imam Al-Bukhari |
 | **Sahih Muslim** — no. 162, 172 and 173 | Imam Muslim |
+| **al-Mustadrak** (Dār al-Kutub al-'Ilmiyya ed., with adh-Dhahabī's grading) — no. 4407, vol. 3, p. 65 | al-Ḥākim |
 
-> 💡 **Where do these words come from?** Every account in this lesson comes from the Quran or from the *Ṣaḥīḥ* of al-Bukhārī and Muslim, with its number. The date of the journey is disputed, and the books of Sīra add details, such as the caravan that confirmed the account or Abū Bakr's reaction that morning, that the authentic collections do not report: we have not included them. To go further, study the Sīra with a teacher: draw close to the scholars and trusted teachers of your town, and put your questions to them. ﴿ So ask the people of the message if you do not know ﴾ [An-Nahl : 43]
+> 💡 **Where do these words come from?** Every account in this lesson comes from the Quran or the hadith collections, with its number; al-Ḥākim's report, read in the edition indicated, is graded authentic by al-Ḥākim and adh-Dhahabī. The date of the journey is disputed, and the caravan said to have confirmed the account is not established: we have not included them. To go further, study the Sīra with a teacher: draw close to the scholars and trusted teachers of your town, and put your questions to them. ﴿ So ask the people of the message if you do not know ﴾ [An-Nahl : 43]
 
 ---
 

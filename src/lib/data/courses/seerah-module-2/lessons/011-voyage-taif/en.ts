@@ -30,6 +30,8 @@ Quraysh had closed Mecca to him. So he went to others. Jābir ibn 'Abd Allāh sa
 
 One man, one tribe: that is all he was asking, in order to convey. And in Ṭā'if, the answer was no.
 
+The scholars of the Sīra relate this journey. After the deaths of Abū Ṭālib and Khadīja, the insolent among Quraysh grew bolder against him. He set out for Ṭā'if with Zayd ibn Ḥāritha, hoping that Thaqīf would shelter and support him. He stayed there ten days, going to each of their notables. They told him: "Leave our town", and set the rabble on him, who lined both sides of his path and threw stones at him until his feet bled; Zayd shielded him with his body and was wounded in the head. He went back towards Mecca, grieved (Ibn al-Qayyim, *Zād al-Ma'ād*, ar-Risāla ed., vol. 3, p. 28).
+
 ---
 
 ## ☁️ The Cloud and the Angel of the Mountains
@@ -114,8 +116,9 @@ On the hardest day of his life, the Prophet ﷺ had the means of revenge, and he
 | **Sahih Al-Bukhari** — no. 773 and 3231 | Imam Al-Bukhari |
 | **Sunan Abi Dawud** — no. 4734 | Abu Dawud |
 | **Fatḥ al-Bārī** (as-Salafiyya ed.) — vol. 6, p. 315-316 | Ibn Ḥajar al-'Asqalānī |
+| **Zād al-Ma'ād** (ar-Risāla ed.) — vol. 3, p. 28 | Ibn al-Qayyim |
 
-> 💡 **Where do these words come from?** The accounts in this lesson come from the Quran and the collections of hadith, with their numbers; Ibn Ḥajar's explanations were read in his *Fatḥ al-Bārī*, at the volumes and pages given. The books of Sīra also tell of the date of this journey, the children set upon him, the bleeding feet, the garden and 'Addās, or a long supplication he is said to have made that day: these accounts are not in the authentic collections this course follows, and we have not included them. To go further, study the Sīra with a teacher: draw close to the scholars and trusted teachers of your town, and put your questions to them. ﴿ So ask the people of the message if you do not know ﴾ [An-Nahl : 43]
+> 💡 **Where do these words come from?** The accounts in this lesson come from the Quran and the hadith collections, with their number; Ibn Ḥajar's explanations were read in his *Fatḥ al-Bārī*, at the volumes and pages indicated. The stay at Ṭā'if, Zayd ibn Ḥāritha and the stones come from the scholars of the Sīra, after Ibn al-Qayyim, read in the edition indicated. The meeting with 'Addās and the long supplication he is said to have made that day are reported by Ibn Isḥāq without a chain of transmission: we have not included them. To go further, study the Sīra with a teacher: draw close to the scholars and trusted teachers of your town, and put your questions to them. ﴿ So ask the people of the message if you do not know ﴾ [An-Nahl : 43]
 
 ---
 

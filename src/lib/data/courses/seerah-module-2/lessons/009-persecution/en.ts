@@ -116,6 +116,14 @@ Others really did leave for Abyssinia, across the sea, and were still there year
 >
 > — **[Al-Bukhari (3136)]**
 
+The scholars of the Sīra relate these departures. The first time, twelve men and four women left, among them 'Uthmān ibn 'Affān and his wife Ruqayya, daughter of the Messenger of Allah ﷺ. The second time, there were about eighty-three men and eighteen women. Quraysh then sent 'Amr ibn al-'Āṣ and 'Abd Allāh ibn Abī Rabī'a to the Negus to have them handed over (Ibn al-Qayyim, *Zād al-Ma'ād*, ar-Risāla ed., vol. 1, p. 95). Umm Salama, who was among them, reports what Ja'far ibn Abī Ṭālib answered the king:
+
+> **« أَيُّهَا الْمَلِكُ، كُنَّا قَوْمًا أَهْلَ جَاهِلِيَّةٍ نَعْبُدُ الْأَصْنَامَ، وَنَأْكُلُ الْمَيْتَةَ وَنَأْتِي الْفَوَاحِشَ، وَنَقْطَعُ الْأَرْحَامَ، وَنُسِيءُ الْجِوَارَ يَأْكُلُ الْقَوِيُّ مِنَّا الضَّعِيفَ، فَكُنَّا عَلَى ذَلِكَ حَتَّى بَعَثَ اللهُ إِلَيْنَا رَسُولًا مِنَّا نَعْرِفُ نَسَبَهُ، وَصِدْقَهُ، وَأَمَانَتَهُ، وَعَفَافَهُ، فَدَعَانَا إِلَى اللهِ لِنُوَحِّدَهُ، وَنَعْبُدَهُ، وَنَخْلَعَ مَا كُنَّا نَعْبُدُ نَحْنُ وَآبَاؤُنَا مِنْ دُونِهِ مِنَ الحِجَارَةِ وَالْأَوْثَانِ، وَأَمَرَنَا بِصِدْقِ الْحَدِيثِ، وَأَدَاءِ الْأَمَانَةِ، وَصِلَةِ الرَّحِمِ، وَحُسْنِ الْجِوَارِ »**
+>
+> *"O king, we were a people of ignorance: we worshipped idols, ate carrion, committed indecencies, cut the ties of kinship and wronged our neighbours; the strong among us devoured the weak. We were like that until Allah sent us a Messenger from among us, whose lineage, truthfulness, trustworthiness and chastity we knew. He called us to Allah, to worship Him alone and to abandon the stones and idols that we and our fathers worshipped besides Him. He commanded us to speak the truth, to return what is entrusted, to keep the ties of kinship and to treat our neighbours well."*
+>
+> — **[Musnad Ahmad (1740), chain graded good by al-Arna'ūṭ]**
+
 They only came back at the time of Khaybar. One day in Medina, 'Umar met Asmā' bint 'Umays, one of these emigrants, and said to her: *"We preceded you in emigration: we have more right than you to the Messenger of Allah ﷺ."* She grew angry:
 
 > **« كَلاَّ وَاللَّهِ، كُنْتُمْ مَعَ رَسُولِ اللَّهِ ﷺ يُطْعِمُ جَائِعَكُمْ، وَيَعِظُ جَاهِلَكُمْ، وَكُنَّا فِي دَارِ أَوْ فِي أَرْضِ الْبُعَدَاءِ الْبُغَضَاءِ بِالْحَبَشَةِ، وَذَلِكَ فِي اللَّهِ وَفِي رَسُولِهِ ﷺ وَايْمُ اللَّهِ، لاَ أَطْعَمُ طَعَامًا، وَلاَ أَشْرَبُ شَرَابًا حَتَّى أَذْكُرَ مَا قُلْتَ لِرَسُولِ اللَّهِ ﷺ وَنَحْنُ كُنَّا نُؤْذَى وَنُخَافُ »**
@@ -188,8 +196,10 @@ Khabbāb was asking for an immediate victory; the Prophet ﷺ answered him with 
 |------|--------|
 | **Sahih Al-Bukhari** — no. 3, 240, 1199, 1245, 2091, 3136, 3612, 3678, 3684, 3862, 3867, 3877, 3905, 4230 and 4231 | Imam Al-Bukhari |
 | **Sunan Ibn Majah** — no. 150 | Ibn Majah |
+| **Musnad Aḥmad** (ar-Risāla ed., with al-Arna'ūṭ's grading) — no. 1740, vol. 3, p. 263-268 | Aḥmad ibn Ḥanbal |
+| **Zād al-Ma'ād** (ar-Risāla ed.) — vol. 1, p. 95 | Ibn al-Qayyim |
 
-> 💡 **Where do these words come from?** Every account in this lesson comes from the Quran or the collections of hadith, with its number; the only hadith taken from outside the two *Ṣaḥīḥ* (Ibn Majah 150) is graded sound by the verifiers named. The books of Sīra tell many other scenes, such as the dates of the two emigrations, the delegation of Quraysh to the Negus or Ja'far's speech at his court: they are not in the *Ṣaḥīḥ* of al-Bukhārī and Muslim, and we have not included them. To go further, study the Sīra with a teacher: draw close to the scholars and trusted teachers of your town, and put your questions to them. ﴿ So ask the people of the message if you do not know ﴾ [An-Nahl : 43]
+> 💡 **Where do these words come from?** Every account in this lesson comes from the Quran or the hadith collections, with its number; Ibn Majah 150 and the hadith of the *Musnad* (read in the edition indicated) are graded good by the verifiers named. The number of emigrants and the Quraysh delegation to the Negus come from the scholars of the Sīra, after Ibn al-Qayyim. The dates of the two emigrations are not given with the same agreement: we have not included them. To go further, study the Sīra with a teacher: draw close to the scholars and trusted teachers of your town, and put your questions to them. ﴿ So ask the people of the message if you do not know ﴾ [An-Nahl : 43]
 
 ---
 

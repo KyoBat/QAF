@@ -100,6 +100,8 @@ C'est alors que vint ce midi où le Prophète ﷺ frappa à la porte d'Abū Bakr
 
 Toute une maison au service du voyage : Asmā' prépare les provisions, 'Abd Allāh rapporte les nouvelles, 'Āmir nourrit les deux hommes. Pour le chemin, ils engagèrent un guide expérimenté des Banū ad-Dīl, *« qui était encore de la religion des mécréants de Quraysh »* ; ils lui firent confiance et lui remirent leurs montures (al-Bukhārī 3905).
 
+Ce guide, les savants de la Sîra le nomment : 'Abd Allāh ibn Urayqiṭ al-Laythī (Ibn al-Qayyim, *Zād al-Ma'ād*, éd. ar-Risāla, t. 3, p. 47). Al-Bukhārī a placé ce récit sous le titre : *« Engager des associateurs en cas de nécessité, ou quand on ne trouve pas de musulmans »* (al-Bukhārī 2263).
+
 Les poursuivants arrivèrent jusqu'à eux : Abū Bakr voyait *« les pieds des associateurs au-dessus de nos têtes, alors que nous étions dans la grotte »* (Muslim 2381). Il raconte :
 
 > **« لَوْ أَنَّ أَحَدَهُمْ نَظَرَ تَحْتَ قَدَمَيْهِ لأَبْصَرَنَا. فَقَالَ مَا ظَنُّكَ يَا أَبَا بَكْرٍ بِاثْنَيْنِ اللَّهُ ثَالِثُهُمَا »**
@@ -204,8 +206,9 @@ Abū Bakr n'a demandé qu'une chose : *« La compagnie ? »* Pour elle, il a qui
 | **Sahih Al-Bukhari** — n° 2979, 3653, 3777, 3851, 3891, 3893, 3905, 3906, 3911, 3925, 3932, 3934 et 4418 | Imam Al-Bukhari |
 | **Sahih Muslim** — n° 2381 | Imam Muslim |
 | **Sunan Abi Dawud** — n° 4734 | Abu Dawud |
+| **Zād al-Ma'ād** (éd. ar-Risāla) — t. 3, p. 47 | Ibn al-Qayyim |
 
-> 💡 **D'où viennent ces paroles ?** Chaque récit de cette leçon vient du Coran ou des recueils de hadiths, avec son numéro. Les livres de Sîra racontent aussi la réunion de Dār an-Nadwa, 'Alī dans le lit du Prophète ﷺ, l'araignée et les colombes de la grotte, la tente d'Umm Ma'bad ou les bracelets promis à Surāqa : ces récits ne figurent pas dans les recueils authentiques que suit ce cours, et nous ne les avons pas repris. Pour aller plus loin, étudiez la Sîra auprès d'un maître : rapprochez-vous des savants et des enseignants de confiance de votre ville, et posez-leur vos questions. ﴿ Demandez donc aux gens du rappel si vous ne savez pas ﴾ [An-Nahl : 43]
+> 💡 **D'où viennent ces paroles ?** Chaque récit de cette leçon vient du Coran ou des recueils de hadiths, avec son numéro ; le nom du guide vient des savants de la Sîra, d'après Ibn al-Qayyim, lu dans l'édition indiquée. La réunion de Dār an-Nadwa, 'Alī dans le lit du Prophète ﷺ, l'araignée et les colombes de la grotte et les bracelets promis à Surāqa ne sont pas établis, et la chaîne du récit de la tente d'Umm Ma'bad est discutée : nous ne les avons pas repris. Pour aller plus loin, étudiez la Sîra auprès d'un maître : rapprochez-vous des savants et des enseignants de confiance de votre ville, et posez-leur vos questions. ﴿ Demandez donc aux gens du rappel si vous ne savez pas ﴾ [An-Nahl : 43]
 
 ---
 
