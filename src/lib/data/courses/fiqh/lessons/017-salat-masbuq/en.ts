@@ -85,7 +85,7 @@ The Prophet ﷺ said: **"Prayer in congregation surpasses the prayer of one alon
 |---------|--------|
 | **Not getting ahead of the imam** | "I am your imam: do not get ahead of me in bowing, nor in prostration, nor in standing, nor in leaving" (Muslim 426) |
 | **Standing up after the imam's salam** | The Prophet ﷺ stood up to complete when 'Abd ar-Rahman made the salam (Muslim 274) |
-| **Recitation in a prayer said aloud** | When Ibn 'Umar missed part of a prayer in which the imam recites aloud, he stood up after the imam's salam and recited aloud what he was completing (Al-Muwatta' 3, 12) |
+| **Recitation in a prayer said aloud** | When Ibn 'Umar missed part of a prayer in which the imam recites aloud, he stood up after the imam's salam and recited aloud what he was completing (Al-Muwatta', Book of Prayer) |
 
 ---
 

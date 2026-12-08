@@ -85,7 +85,7 @@ Hamidullah traduit *qurū'* par « menstrues ». Mais 'Ā'isha l'entendait autre
 >
 > *« Vous avez dit vrai. Savez-vous ce que sont les qurū' ? Les qurū', ce sont les périodes de pureté. »*
 >
-> — **[Al-Muwaṭṭa' 29, 9]**
+> — **[Al-Muwaṭṭa', livre du divorce]**
 
 > 💡 Le texte du Coran est certain ; c'est la compréhension d'un mot qui a fait diverger les Compagnons. C'est l'un des domaines des Usul.
 
@@ -188,7 +188,7 @@ Un homme venu d'Irak demanda à 'Ā'isha de lui montrer son exemplaire du Coran 
 <details>
 <summary>📜 Cliquez pour la réponse</summary>
 
-**Un mot que les Compagnons ont compris différemment** : des gens contestèrent 'Ā'isha en citant ce verset, et elle répondit que les *qurū'* sont les périodes de pureté (Al-Muwaṭṭa' 29, 9). Le texte est certain ; sa compréhension a donné lieu à deux lectures.
+**Un mot que les Compagnons ont compris différemment** : des gens contestèrent 'Ā'isha en citant ce verset, et elle répondit que les *qurū'* sont les périodes de pureté (Al-Muwaṭṭa', livre du divorce). Le texte est certain ; sa compréhension a donné lieu à deux lectures.
 
 </details>
 
@@ -225,7 +225,7 @@ Un homme venu d'Irak demanda à 'Ā'isha de lui montrer son exemplaire du Coran 
 |---------|--------|
 | **Sahih Al-Bukhari** — n° 2464 et 4993 | Imam Al-Bukhari |
 | **Sahih Muslim** — n° 817 et 1980 | Imam Muslim |
-| **Al-Muwaṭṭa'** — 29, 9 | Imam Mālik |
+| **Al-Muwaṭṭa'** — livre du divorce | Imam Mālik |
 | **Ar-Risāla** (éd. Aḥmad Shākir, al-Ḥalabī) — p. 39 | ash-Shāfi'ī |
 | **Al-Waraqāt** (éd. 'Abd al-Laṭīf al-'Abd) — p. 13-25 | Imām al-Ḥaramayn al-Juwaynī |
 | **Rawḍat an-Nāẓir** (éd. Mu'assasat ar-Rayyān) — t. 1 p. 199 et 506 | Ibn Qudāma |

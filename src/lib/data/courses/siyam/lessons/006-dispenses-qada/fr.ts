@@ -103,7 +103,7 @@ export const content = `# 📜 الرُّخَصُ وَالقَضَاءُ — Les
 |--------|---------|
 | Délai | ʿĀʾisha rattrapait ses jours jusqu'en Sha'bān (Al-Muwaṭṭa', livre du jeûne ; al-Bukhārī 1950) |
 | Consécutivité | Mālik : rattraper de façon séparée suffit ; consécutivement est préférable (Al-Muwaṭṭa' 18, 49) |
-| Intention | Avant l'aube (Al-Muwaṭṭa' 18, 5) |
+| Intention | Avant l'aube (Al-Muwaṭṭa', livre du jeûne) |
 | Retard sans excuse jusqu'au Ramadan suivant | Nourrir un pauvre d'un mudd par jour, en plus du rattrapage (al-Qāsim ibn Muḥammad, Al-Muwaṭṭa' 18, 54) |
 
 ## ⚠️ Erreurs Courantes

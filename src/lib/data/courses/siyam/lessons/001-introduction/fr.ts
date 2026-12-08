@@ -132,7 +132,7 @@ Ici, le jeûne signifie l'abstention de **parler**.
 
 | Question | Réponse |
 |----------|---------|
-| Si je n'ai pas fait l'intention avant l'aube, mon jeûne est-il valide ? | Ibn 'Umar disait : « Ne jeûne que celui qui a résolu de jeûner avant l'aube » (Al-Muwaṭṭa' 18, 5) ; ʿĀʾisha et Ḥafṣa disaient de même (18, 6) |
+| Si je n'ai pas fait l'intention avant l'aube, mon jeûne est-il valide ? | Ibn 'Umar disait : « Ne jeûne que celui qui a résolu de jeûner avant l'aube » (Al-Muwaṭṭa', livre du jeûne) |
 | Le jeûne est-il valide si on se réveille en état de Janāba ? | Oui. L'aube surprenait parfois le Prophète ﷺ en état de Janāba ; il faisait le Ghusl et jeûnait (al-Bukhārī 1926, Muslim 1109) |
 | Les enfants doivent-ils jeûner ? | Non obligatoire avant la puberté, mais **recommandé** de les y habituer progressivement : les Compagnons faisaient jeûner leurs enfants le jour de 'Āshūrā' (al-Bukhārī 1960) |
 

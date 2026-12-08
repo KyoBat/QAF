@@ -109,7 +109,7 @@ The **I'tikaf** is the spiritual retreat in a mosque with the intention of devot
 
 | Condition | Source |
 |-----------|--------|
-| Fasting | "No i'tikaf without fasting"; Mālik: "That is what we go by here" (Al-Muwaṭṭa' 19, 4) |
+| Fasting | 🟡 Mālik: "That is what we go by here: no i'tikaf without fasting" (Al-Muwaṭṭa' 19, 4) |
 | Mosque | Any mosque; one where Jumu'a is held if the retreat includes a Friday (Mālik, Al-Muwaṭṭa' 19, 3) |
 | Entry | Before sunset of the night on which one begins (Mālik, Al-Muwaṭṭa' 19, 3) |
 | Night | One sleeps in the mosque (Mālik, Al-Muwaṭṭa' 19, 3) |

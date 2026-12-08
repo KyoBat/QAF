@@ -131,7 +131,7 @@ Here, fasting means abstaining from **speaking**.
 
 | Question | Answer |
 |----------|--------|
-| If I did not make the intention before dawn, is my fast valid? | Ibn 'Umar used to say: "Only someone who resolves to fast before dawn fasts" (Al-Muwaṭṭa' 18, 5); ʿĀʾisha and Ḥafṣa said the same (18, 6) |
+| If I did not make the intention before dawn, is my fast valid? | Ibn 'Umar used to say: "Only someone who resolves to fast before dawn fasts" (Al-Muwaṭṭa', Book of Fasting) |
 | Is the fast valid if one wakes up in a state of Janāba? | Yes. Dawn sometimes came upon the Prophet ﷺ while he was in a state of Janāba; he would perform Ghusl and fast (al-Bukhārī 1926, Muslim 1109) |
 | Must children fast? | Not obligatory before puberty, but **recommended** to accustom them gradually: the Companions made their children fast on the day of 'Āshūrā' (al-Bukhārī 1960) |
 

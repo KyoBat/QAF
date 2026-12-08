@@ -85,7 +85,7 @@ Saheeh International translates *qurū'* as "periods", without deciding. But 'Ā
 >
 > *"You have spoken the truth. Do you know what the qurū' are? The qurū' are the periods of purity."*
 >
-> — **[Al-Muwaṭṭa' 29, 9]**
+> — **[Al-Muwaṭṭa', Book of Divorce]**
 
 > 💡 The text of the Qur'an is certain; it is the understanding of one word that made the Companions differ. That is one of the fields of Usul.
 
@@ -188,7 +188,7 @@ A man from Iraq asked 'Ā'isha to show him her copy of the Qur'an so that he cou
 <details>
 <summary>📜 Click for the answer</summary>
 
-**A word the Companions understood differently**: some people disputed with 'Ā'isha by citing this verse, and she replied that the *qurū'* are the periods of purity (Al-Muwaṭṭa' 29, 9). The text is certain; its understanding gave rise to two readings.
+**A word the Companions understood differently**: some people disputed with 'Ā'isha by citing this verse, and she replied that the *qurū'* are the periods of purity (Al-Muwaṭṭa', Book of Divorce). The text is certain; its understanding gave rise to two readings.
 
 </details>
 
@@ -225,7 +225,7 @@ At 'Usfān, 'Umar met Nāfi' ibn 'Abd al-Ḥārith, his governor of Mecca: *"Who
 |------|--------|
 | **Sahih Al-Bukhari** — no. 2464 and 4993 | Imam Al-Bukhari |
 | **Sahih Muslim** — no. 817 and 1980 | Imam Muslim |
-| **Al-Muwaṭṭa'** — 29, 9 | Imam Mālik |
+| **Al-Muwaṭṭa'** — Book of Divorce | Imam Mālik |
 | **Ar-Risāla** (Aḥmad Shākir ed., al-Ḥalabī) — p. 39 | ash-Shāfi'ī |
 | **Al-Waraqāt** ('Abd al-Laṭīf al-'Abd ed.) — p. 13-25 | Imām al-Ḥaramayn al-Juwaynī |
 | **Rawḍat an-Nāẓir** (Mu'assasat ar-Rayyān ed.) — vol. 1 p. 199 and 506 | Ibn Qudāma |

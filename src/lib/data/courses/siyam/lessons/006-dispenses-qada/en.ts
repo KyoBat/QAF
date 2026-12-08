@@ -103,7 +103,7 @@ export const content = `# 📜 الرُّخَصُ وَالقَضَاءُ — Dis
 |--------|---------|
 | Deadline | ʿĀʾisha used to make up her days until Sha'bān (Al-Muwaṭṭa', Book of Fasting; al-Bukhārī 1950) |
 | Consecutiveness | Mālik: making up separately suffices; consecutively is preferable (Al-Muwaṭṭa' 18, 49) |
-| Intention | Before dawn (Al-Muwaṭṭa' 18, 5) |
+| Intention | Before dawn (Al-Muwaṭṭa', Book of Fasting) |
 | Delay without excuse until the following Ramadan | Feed a poor person one mudd per day, in addition to the make-up (al-Qāsim ibn Muḥammad, Al-Muwaṭṭa' 18, 54) |
 
 ## ⚠️ Common Mistakes

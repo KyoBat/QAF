@@ -70,7 +70,7 @@ The **intention** is the heart's resolve to perform the fast for Allah تعال�
 
 | Type of Fast | Time of the Intention |
 |--------------|-----------------------|
-| Ramadan | At night, before Fajr: "Only someone who resolves to fast before dawn fasts" (Ibn 'Umar, Al-Muwaṭṭa' 18, 5) |
+| Ramadan | At night, before Fajr: "Only someone who resolves to fast before dawn fasts" (Ibn 'Umar, Al-Muwaṭṭa', Book of Fasting) |
 | Obligatory fast (vow, expiation) | Obligatorily at night, before Fajr |
 
 **Important rules:**
@@ -128,7 +128,7 @@ Abstaining from **what breaks the fast** from dawn until sunset.
 <details>
 <summary>📜 See the answer</summary>
 
-> 💡 **Rule:** "Only someone who resolves to fast before dawn fasts" (Ibn 'Umar, Al-Muwaṭṭa' 18, 5; ʿĀʾisha and Ḥafṣa likewise, 18, 6). Without an intention before dawn, that day does not count: Amina makes it up after Ramadan (﴿ فَعِدَّةٌ مِّنْ أَيَّامٍ أُخَرَ ﴾, Al-Baqara: 185).
+> 💡 **Rule:** "Only someone who resolves to fast before dawn fasts" (Ibn 'Umar, Al-Muwaṭṭa', Book of Fasting). Without an intention before dawn, that day does not count: Amina makes it up after Ramadan (﴿ فَعِدَّةٌ مِّنْ أَيَّامٍ أُخَرَ ﴾, Al-Baqara: 185).
 
 </details>
 
@@ -159,7 +159,7 @@ Abstaining from **what breaks the fast** from dawn until sunset.
 
 | Phase | Actions |
 |-------|---------|
-| **Preparation** | Resolve to fast before dawn (Al-Muwaṭṭa' 18, 5) • Check the Fajr and Maghrib times |
+| **Preparation** | Resolve to fast before dawn (Al-Muwaṭṭa', Book of Fasting) • Check the Fajr and Maghrib times |
 | **Suhur** | Delay it: between suhur and the prayer, the time to recite fifty verses (al-Bukhārī 1921) |
 | **Iftar** | Hasten it as soon as the sun sets (al-Bukhārī 1957) |
 

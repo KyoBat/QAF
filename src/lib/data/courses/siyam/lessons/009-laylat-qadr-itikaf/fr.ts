@@ -109,7 +109,7 @@ L'**I'tikaf** est la retraite spirituelle dans une mosquée avec l'intention de 
 
 | Condition | Source |
 |-----------|--------|
-| Jeûne | « Pas d'i'tikaf sans jeûne » ; Mālik : « C'est ce que nous suivons ici » (Al-Muwaṭṭa' 19, 4) |
+| Jeûne | 🟡 Mālik : « C'est ce que nous suivons ici : pas d'i'tikaf sans jeûne » (Al-Muwaṭṭa' 19, 4) |
 | Mosquée | Toute mosquée ; celle où se tient la Jumu'a si la retraite inclut un vendredi (Mālik, Al-Muwaṭṭa' 19, 3) |
 | Entrée | Avant le coucher du soleil de la nuit où l'on commence (Mālik, Al-Muwaṭṭa' 19, 3) |
 | Nuit | On dort dans la mosquée (Mālik, Al-Muwaṭṭa' 19, 3) |

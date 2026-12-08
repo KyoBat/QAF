@@ -253,9 +253,9 @@ const interpretationQuestions: ExamQuestion[] = [
     ],
     correctAnswer: 1,
     explanation: {
-      fr: '\'Ā\'isha : « Vous avez dit vrai. Savez-vous ce que sont les qurū\' ? Les qurū\', ce sont les périodes de pureté » (Al-Muwaṭṭa\' 29, 9). Hamidullah traduit qurū\' par « menstrues » : le texte du Coran est certain, et c\'est la compréhension d\'un mot qui a donné deux lectures. Al-Juwaynī appelle ẓāhir le texte qui « admet deux sens, dont l\'un est plus apparent » (al-Waraqāt).',
-      ar: 'قالت عائشة: « صَدَقْتُمْ، تَدْرُونَ مَا الأَقْرَاءُ؟ إِنَّمَا الأَقْرَاءُ الأَطْهَارُ » (الموطأ 29، 9). فنص القرآن قطعي، وإنما اختلف الفهم في معنى كلمة منه. وقال الجويني: والظاهر ما احتمل أمرين أحدهما أظهر من الآخر (الورقات).',
-      en: '\'Ā\'isha: "You have spoken the truth. Do you know what the qurū\' are? The qurū\' are the periods of purity" (Al-Muwaṭṭa\' 29, 9). Saheeh International translates qurū\' as "periods": the text of the Qur\'an is certain, and it is the understanding of one word that gave two readings. Al-Juwaynī calls ẓāhir the text that "admits two meanings, one more apparent than the other" (al-Waraqāt).',
+      fr: '\'Ā\'isha : « Vous avez dit vrai. Savez-vous ce que sont les qurū\' ? Les qurū\', ce sont les périodes de pureté » (Al-Muwaṭṭa\', livre du divorce). Hamidullah traduit qurū\' par « menstrues » : le texte du Coran est certain, et c\'est la compréhension d\'un mot qui a donné deux lectures. Al-Juwaynī appelle ẓāhir le texte qui « admet deux sens, dont l\'un est plus apparent » (al-Waraqāt).',
+      ar: 'قالت عائشة: « صَدَقْتُمْ، تَدْرُونَ مَا الأَقْرَاءُ؟ إِنَّمَا الأَقْرَاءُ الأَطْهَارُ » (الموطأ، كتاب الطلاق). فنص القرآن قطعي، وإنما اختلف الفهم في معنى كلمة منه. وقال الجويني: والظاهر ما احتمل أمرين أحدهما أظهر من الآخر (الورقات).',
+      en: '\'Ā\'isha: "You have spoken the truth. Do you know what the qurū\' are? The qurū\' are the periods of purity" (Al-Muwaṭṭa\', Book of Divorce). Saheeh International translates qurū\' as "periods": the text of the Qur\'an is certain, and it is the understanding of one word that gave two readings. Al-Juwaynī calls ẓāhir the text that "admits two meanings, one more apparent than the other" (al-Waraqāt).',
     },
     points: 3,
     difficulty: 'hard',

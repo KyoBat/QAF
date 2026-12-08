@@ -108,7 +108,7 @@ Allah says: ﴿ وَلِتُكْمِلُوا الْعِدَّةَ وَلِتُك
 
 **Place:** the Prophet ﷺ went out to the musallā on the day of Fitr and of Adha (al-Bukhārī 956).
 
-**Time:** if the news of 'Eid arrives after the sun has begun to decline, the 'Eid prayer is not prayed (Mālik, Al-Muwaṭṭa' 18, 4).
+**Time:** if the news of 'Eid arrives after the sun has begun to decline, the 'Eid prayer is not prayed (Mālik, Al-Muwaṭṭa', Book of Fasting).
 
 **Description:**
 1. **First Rak'a**: 7 takbīr before the recitation

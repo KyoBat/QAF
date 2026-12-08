@@ -70,7 +70,7 @@ L'**intention** est la détermination du cœur à accomplir le jeûne pour Allah
 
 | Type de Jeûne | Moment de l'Intention |
 |---------------|----------------------|
-| Ramadan | La nuit, avant le Fajr : « Ne jeûne que celui qui a résolu de jeûner avant l'aube » (Ibn 'Umar, Al-Muwaṭṭa' 18, 5) |
+| Ramadan | La nuit, avant le Fajr : « Ne jeûne que celui qui a résolu de jeûner avant l'aube » (Ibn 'Umar, Al-Muwaṭṭa', livre du jeûne) |
 | Jeûne obligatoire (vœu, expiation) | Obligatoirement la nuit, avant le Fajr |
 
 **Règles importantes :**
@@ -128,7 +128,7 @@ L'**abstention** des choses qui rompent le jeûne depuis l'aube jusqu'au coucher
 <details>
 <summary>📜 Voir la réponse</summary>
 
-> 💡 **Règle :** « Ne jeûne que celui qui a résolu de jeûner avant l'aube » (Ibn 'Umar, Al-Muwaṭṭa' 18, 5 ; ʿĀʾisha et Ḥafṣa de même, 18, 6). Sans intention avant l'aube, ce jour ne compte pas : Amina le rattrape après Ramadan (﴿ فَعِدَّةٌ مِّنْ أَيَّامٍ أُخَرَ ﴾, Al-Baqara : 185).
+> 💡 **Règle :** « Ne jeûne que celui qui a résolu de jeûner avant l'aube » (Ibn 'Umar, Al-Muwaṭṭa', livre du jeûne). Sans intention avant l'aube, ce jour ne compte pas : Amina le rattrape après Ramadan (﴿ فَعِدَّةٌ مِّنْ أَيَّامٍ أُخَرَ ﴾, Al-Baqara : 185).
 
 </details>
 
@@ -159,7 +159,7 @@ L'**abstention** des choses qui rompent le jeûne depuis l'aube jusqu'au coucher
 
 | Phase | Actions |
 |-------|--------|
-| **Préparation** | Résolvez de jeûner avant l'aube (Al-Muwaṭṭa' 18, 5) • Vérifiez horaires Fajr et Maghrib |
+| **Préparation** | Résolvez de jeûner avant l'aube (Al-Muwaṭṭa', livre du jeûne) • Vérifiez horaires Fajr et Maghrib |
 | **Suhur** | Retardez-le : entre le suhur et la prière, le temps de réciter cinquante versets (al-Bukhārī 1921) |
 | **Iftar** | Hâtez-le dès le coucher du soleil (al-Bukhārī 1957) |
 

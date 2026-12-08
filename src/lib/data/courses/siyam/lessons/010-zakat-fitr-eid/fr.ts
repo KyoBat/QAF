@@ -108,7 +108,7 @@ Allah dit : ﴿ وَلِتُكْمِلُوا الْعِدَّةَ وَلِتُك
 
 **Lieu :** le Prophète ﷺ sortait au musallā le jour du Fitr et du Adha (al-Bukhārī 956).
 
-**Moment :** si la nouvelle de l'Aïd arrive après le déclin du soleil, on ne prie pas l'Aïd (Mālik, Al-Muwaṭṭa' 18, 4).
+**Moment :** si la nouvelle de l'Aïd arrive après le déclin du soleil, on ne prie pas l'Aïd (Mālik, Al-Muwaṭṭa', livre du jeûne).
 
 **Description :**
 1. **Première Rak'a** : 7 takbīr avant la récitation

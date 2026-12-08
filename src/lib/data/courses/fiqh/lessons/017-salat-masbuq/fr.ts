@@ -85,7 +85,7 @@ Le Prophète ﷺ a dit : **« La prière en groupe dépasse la prière individue
 |---------|--------|
 | **Ne pas devancer l'imam** | « Je suis votre imam : ne me devancez ni dans l'inclinaison, ni dans la prosternation, ni dans la station debout, ni dans la sortie » (Muslim 426) |
 | **Se lever après le salam de l'imam** | Le Prophète ﷺ se leva pour compléter quand 'Abd ar-Rahman fit le salam (Muslim 274) |
-| **La récitation dans une prière à voix haute** | Quand Ibn 'Umar manquait une partie d'une prière où l'imam récite à voix haute, il se levait après le salam de l'imam et récitait à voix haute ce qu'il complétait (Al-Muwaṭṭa' 3, 12) |
+| **La récitation dans une prière à voix haute** | Quand Ibn 'Umar manquait une partie d'une prière où l'imam récite à voix haute, il se levait après le salam de l'imam et récitait à voix haute ce qu'il complétait (Al-Muwaṭṭa', livre de la prière) |
 
 ---
 
