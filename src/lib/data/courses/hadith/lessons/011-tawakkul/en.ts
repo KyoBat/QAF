@@ -1,380 +1,259 @@
 /**
- * Lesson 011: True Tawakkul (Trust in Allah)
- * التوكل على الله حق توكله
- * 
- * Hadith of 'Umar ibn al-Khattab رضي الله عنه
- * Source: Tirmidhi 2344, Ibn Majah 4164, Ahmad
+ * Hadith Sciences - Lesson 011: التوكل على الله حق توكله
+ * True Tawakkul (Reliance on Allah)
+ * English Content - Academic methodology with verified references
  */
 
-export const content = `
-## 1. Introduction and Context
+export const content = `# 📜 True Tawakkul — لَوْ أَنَّكُمْ كُنْتُمْ تَوَكَّلُونَ عَلَى اللَّهِ حَقَّ تَوَكُّلِهِ
 
-### The Prophet ﷺ and the Teaching of Trust in Allah
-
-This fundamental hadith was reported by 'Umar ibn al-Khattāb رضي الله عنه, the second Rightly Guided Caliph, known for his strength, intelligence, and profound understanding of Islam. He transmits this essential prophetic teaching on the true nature of tawakkul (trust in Allah).
-
-The Prophet ﷺ loved to use concrete examples from nature to illustrate spiritual truths. The image of birds leaving with empty stomachs and returning satisfied is particularly eloquent and accessible to all levels of understanding.
-
-This hadith corrects a misconception about tawakkul that would consist of total passivity, by showing that even the birds, though their sustenance is guaranteed by Allah, must go out to seek it.
+> Sargh, at the gates of Syria. 'Umar ibn al-Khaṭṭāb arrives with the Companions: he is told that **the plague** has broken out in the land. He consults the Muhājirūn, then the Anṣār: they are divided. The elders of Quraysh, however, are unanimous: they must go back. 'Umar announces the departure. Abū 'Ubayda protests: *"Are you fleeing from the decree of Allah?"* 'Umar replies: *"Yes, we flee from the decree of Allah to the decree of Allah. If you had camels in a valley with two slopes, one fertile and the other barren, would it not be by the decree of Allah that you grazed them on one as on the other?"* (al-Bukhārī 5729). The same 'Umar reports the hadith of this lesson: taking the means, and relying on Allah.
 
 ---
 
-## 2. Complete Text of the Hadith
+## 📖 Text of the Hadith
 
-### In Arabic with Full Tashkil
+### 🔷 Vocalised Arabic Text
 
-<div dir="rtl" lang="ar" class="hadith-text">
+On the authority of **'Umar ibn al-Khaṭṭāb** رضي الله عنه, the Messenger of Allah ﷺ said:
 
-عَنْ عُمَرَ بْنِ الْخَطَّابِ رَضِيَ اللَّهُ عَنْهُ قَالَ : قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ :
+**« لَوْ أَنَّكُمْ كُنْتُمْ تَوَكَّلُونَ عَلَى اللَّهِ حَقَّ تَوَكُّلِهِ لَرُزِقْتُمْ كَمَا تُرْزَقُ الطَّيْرُ تَغْدُو خِمَاصًا وَتَرُوحُ بِطَانًا »**
 
-« لَوْ أَنَّكُمْ تَتَوَكَّلُونَ عَلَى اللَّهِ حَقَّ تَوَكُّلِهِ لَرَزَقَكُمْ كَمَا يَرْزُقُ الطَّيْرَ، تَغْدُو خِمَاصًا وَتَرُوحُ بِطَانًا »
-
-</div>
-
-### Precise English Translation
-
-On the authority of 'Umar ibn al-Khattāb رضي الله عنه who said: The Messenger of Allah ﷺ said:
-
-> "If you were to rely upon Allah with true reliance, He would provide for you as He provides for the birds: they go out early in the morning with empty stomachs and return in the evening with full bellies."
-
-### References and Authentication
-
-| Source | Number | Grade |
-|--------|--------|-------|
-| Sunan at-Tirmidhi | 2344 | Hasan Sahih |
-| Sunan Ibn Majah | 4164 | Hasan |
-| Musnad Ahmad | 205 | Sahih |
+*"If you relied on Allah as He should be relied upon, you would be provided for as the birds are provided for: they go out in the morning hungry and return in the evening full."*
 
 ---
 
-## 3. Biography of the Narrator
+### 📚 Classification of the Hadith (Takhrīj)
 
-### 'Umar ibn al-Khattāb رضي الله عنه
+| Source | Number | Status |
+|--------|--------|--------|
+| **Sunan at-Tirmidhī** | 2344 | ✅ Ḥasan Ṣaḥīḥ |
+| **Sunan Ibn Mājah** | 4164 | ✅ Ṣaḥīḥ |
 
-**Full name**: Abū Ḥafṣ 'Umar ibn al-Khaṭṭāb ibn Nufayl al-Qurashī al-'Adawī
-
-**Honorific titles**:
-- Al-Fārūq (the one who distinguishes truth from falsehood)
-- Amīr al-Mu'minīn (Commander of the Faithful)
-
-**Birth and conversion**:
-- Born around 584 CE in Mecca
-- Converted in the 6th year of prophethood (616 CE)
-- His conversion was a victory for Islam, as the Prophet ﷺ had prayed for
-
-**Distinctive qualities**:
-- Legendary physical strength and courage
-- Political intelligence and wisdom
-- Exemplary justice and fairness
-- Deep piety and fear of Allah
-- Frequent divine inspiration (muhaddath)
-
-**Caliphate (13-23 AH / 634-644 CE)**:
-- Great conquests (Persia, Egypt, Syria)
-- Establishment of the Hijri calendar
-- Organization of the Islamic state
-- Administration of justice
-
-**Death**: Martyred by Abū Lu'lu'a in 23 AH (644 CE) in Medina
-
-**Hadiths narrated**: 539 hadiths
+> 💡 **A single chain.** Ibn Rajab explains that all who reported it have it from 'Abd Allāh ibn Hubayra, who heard it from **Abū Tamīm al-Jayshānī**, who heard it from 'Umar. Abū Tamīm was born in the Prophet's ﷺ lifetime and emigrated to Medina during 'Umar's caliphate; Muslim reports from him and from his student (*Jāmi' al-'Ulūm wa-l-Ḥikam*).
 
 ---
 
-## 4. Linguistic Analysis and Vocabulary
+## 🎓 Status of this Hadith
 
-### Study of Key Terms
+### 📌 Statements of the Scholars
 
-| Arabic Term | Transliteration | Linguistic Meaning |
-|-------------|-----------------|-------------------|
-| تَتَوَكَّلُونَ | tatawakalūn | You rely upon, you trust |
-| حَقَّ تَوَكُّلِهِ | ḥaqqa tawakkulih | True reliance, as it should be |
-| لَرَزَقَكُمْ | larazaqakum | He would certainly have provided for you |
-| الطَّيْرَ | aṭ-ṭayr | The birds (collective) |
-| تَغْدُو | taghdū | They go out in the morning |
-| خِمَاصًا | khimāṣan | With empty stomachs, hungry |
-| تَرُوحُ | tarūḥ | They return in the evening |
-| بِطَانًا | biṭānan | Satisfied, with full bellies |
+| Scholar | What he said | Where to read it |
+|---------|--------------|------------------|
+| **Ibn Rajab al-Ḥanbalī** رحمه الله | *"This hadith is a foundation of tawakkul, and tawakkul is one of the greatest means by which provision is drawn."* | *Jāmi' al-'Ulūm wa-l-Ḥikam* |
+| **Ibn Rajab al-Ḥanbalī** رحمه الله | *"Realising tawakkul does not contradict striving in the means: striving in the means with one's limbs is obedience to Allah, and relying on Him with one's heart is faith in Him."* | *Jāmi' al-'Ulūm wa-l-Ḥikam* |
+| **Sahl at-Tustarī** رحمه الله | *"Whoever criticises striving attacks the Sunna, and whoever criticises tawakkul attacks faith."* Ibn Rajab comments: tawakkul was the state of the Prophet ﷺ, and earning was his Sunna. | Quoted by Ibn Rajab |
 
-### Morphological Notes
+### 📌 Why is this Hadith Fundamental?
 
-**تَوَكُّل (tawakkul)**: From the root و-ك-ل (w-k-l) meaning to rely upon someone. The pattern تَفَعُّل indicates effort and intention in the action.
-
-**خِمَاص (khimāṣ)**: Plural of خَمِيص (khamīṣ), designating the state of an empty and hollow stomach.
-
-**بِطَان (biṭān)**: Plural of بَطِين (baṭīn), designating the state of a full and satisfied stomach.
+| # | Reason | Explanation |
+|---|--------|-------------|
+| 1️⃣ | **Spiritual balance** | Combines trust and action |
+| 2️⃣ | **Concrete example** | The birds go out, and return full |
+| 3️⃣ | **Corrects the excesses** | Neither passivity nor trust in the means alone |
+| 4️⃣ | **Provision** | Ar-Razzāq provides for whoever relies on Him |
 
 ---
 
-## 5. In-Depth Explanation (Sharh)
+## 🔍 Linguistic Analysis
 
-### Imam Ibn Rajab al-Hanbali رحمه الله
+### 📜 Key Vocabulary
 
-In Jāmi' al-'Ulūm wal-Ḥikam, Ibn Rajab explains:
+| Term | Transliteration | Meaning |
+|------|-----------------|---------|
+| **تَوَكَّلُونَ** | tawakkalūn | You rely (for تَتَوَكَّلُونَ) |
+| **حَقَّ تَوَكُّلِهِ** | ḥaqqa tawakkulih | As He should be relied upon |
+| **لَرُزِقْتُمْ** | la-ruziqtum | You would be provided for |
+| **الطَّيْرُ** | aṭ-ṭayr | The birds |
+| **تَغْدُو** | taghdū | Go out in the morning |
+| **خِمَاصًا** | khimāṣan | Hungry |
+| **تَرُوحُ** | tarūḥ | Return in the evening |
+| **بِطَانًا** | biṭānan | Full |
 
-> "This hadith establishes a fundamental truth: authentic tawakkul necessarily involves taking the means while entrusting the result to Allah. The birds perfectly illustrate this principle because they do not stay in their nests waiting for food to fall from the sky, but they actively go out to seek it from dawn."
+### 📐 Grammatical Analysis
 
-> "The Prophet ﷺ said 'ḥaqqa tawakkulih' (true reliance) to indicate that many people claim to have tawakkul but do not truly realize it. True tawakkul combines trust of the heart with action of the limbs."
+| Element | Analysis |
+|---------|----------|
+| **لَوْ** | Conditional particle of unreality |
+| **حَقَّ** | Manṣūb, standing for the absolute object (نائب عن المفعول المطلق) |
+| **خِمَاصًا / بِطَانًا** | Ḥāl (state): "hungry", "full" |
 
-### Imam An-Nawawi رحمه الله
+### 🔎 What is tawakkul?
 
-An-Nawawi comments:
+Ibn Rajab defines it thus: *"The reality of tawakkul is the heart's sincere reliance on Allah in obtaining what is good and repelling what harms, in the affairs of this world and the Hereafter, entrusting all one's affairs to Him, and being convinced that no one but He gives, withholds, harms or benefits."*
 
-> "This hadith refutes the idea that tawakkul consists of abandoning means. On the contrary, it shows that even the weakest creatures (birds) are not exempt from effort. How then could man, endowed with intelligence and superior capabilities, be exempt from taking the means?"
-
-### Imam Al-Mubarakfuri رحمه الله
-
-In Tuḥfat al-Aḥwadhī, he clarifies:
-
-> "The participle 'taghdū' (they go out in the morning) proves that departure is indispensable. If waiting were sufficient, Allah could have said 'they stay and are fed.' But He wanted to show that sustenance is linked to effort while still being a gift from Allah."
-
-### Imam Ibn al-Qayyim رحمه الله
-
-In Madārij as-Sālikīn, Ibn al-Qayyim develops:
-
-> "Tawakkul rests on two essential pillars: trust in Allah (i'timād al-qalb) and taking the means (al-akhdh bil-asbāb). Whoever neglects one of the two pillars has deficient tawakkul. Some neglect effort and call it tawakkul—this is in reality laziness. Others take the means but forget to rely on Allah—this is hidden shirk."
-
----
-
-## 6. The Three Levels of Tawakkul
-
-### 1. Deficient Tawakkul
-
-- Relying solely on material causes
-- Forgetting that Allah is the true Provider
-- Excessive anxiety about sustenance
-- Trust only in one's own capabilities
-
-### 2. Excessive Tawakkul (Misunderstood)
-
-- Totally abandoning the means
-- Passively waiting for divine provision
-- Confusing tawakkul with laziness
-- Neglecting the obligations of effort
-
-### 3. True Tawakkul (Balanced)
-
-- Taking the means with the body
-- Relying on Allah with the heart
-- Knowing that the result belongs to Allah alone
-- Being content with the divine decree
+> Sa'īd ibn Jubayr used to say: *"Tawakkul gathers all of faith."* (quoted by Ibn Rajab)
 
 ---
 
-## 7. The Example of Birds: Profound Lessons
+## 📚 Detailed Explanation
 
-### Why Birds?
+### 🔷 Why Birds as an Example?
 
-The Prophet ﷺ chose the example of birds for several reasons:
+| Aspect | Teaching |
+|--------|----------|
+| **They go out** | "تَغْدُو": the bird does not stay in the nest waiting |
+| **They own nothing** | They go out "hungry" |
+| **They return provided for** | "بِطَانًا": it is Allah who fed them |
 
-1. **Apparent weakness**: Birds are fragile but always provided for
-2. **Constant effort**: They go out EVERY morning to seek their food
-3. **Natural trust**: They do not hoard excessively
-4. **Simplicity**: They are content with what Allah gives them
+### 🔷 The Three Kinds of Acts according to Ibn Rajab
 
-### Lessons Drawn
+| # | Kind | What must be done |
+|---|------|-------------------|
+| 1️⃣ | **Acts of obedience** that Allah has commanded | Performing them, relying on Allah and asking Him for help |
+| 2️⃣ | **The usual means** of life: eating when hungry, drinking when thirsty, protecting oneself from heat and cold | Obligatory: whoever neglects them until harming himself is at fault |
+| 3️⃣ | **Means that work most of the time**, but which Allah sometimes suspends, such as remedies | The scholars differed on what is best |
 
-| Bird's Behavior | Lesson for the Believer |
-|-----------------|------------------------|
-| Goes out in the morning | Start early, be active |
-| Leaves with empty stomach | Accept moments of lack |
-| Returns satisfied | Have confidence in the result |
-| Does not hoard | Avoid excessive attachment to wealth |
-| Repeats daily | Persevere in effort |
+### 🔷 The Three Attitudes
 
----
-
-## 8. The Pillars of True Tawakkul
-
-### First Pillar: Knowledge (المعرفة)
-
-Knowing Allah through His Names:
-- Ar-Razzāq (The Provider)
-- Al-Wakīl (The Trustee)
-- Al-Qadīr (The All-Powerful)
-- Al-'Alīm (The All-Knowing)
-
-### Second Pillar: Trust of the Heart (اعتماد القلب)
-
-- Certainty that sustenance comes from Allah alone
-- Tranquility in the face of difficulties
-- Absence of excessive anxiety
-
-### Third Pillar: Taking the Means (الأخذ بالأسباب)
-
-- Providing the necessary effort
-- Using lawful means
-- Working with excellence
-
-### Fourth Pillar: Acceptance of the Result (الرضا بالقضاء)
-
-- Accepting what Allah decrees
-- Patience in trials
-- Gratitude in ease
+| Attitude | Description | Error |
+|----------|-------------|-------|
+| **Counting only on the means** | Forgetting that Allah is the Provider | The heart relies on the cause |
+| **Abandoning the means** | Confusing tawakkul with laziness | Contrary to the Sunna (Sahl at-Tustarī) |
+| **Taking the means + relying on Allah** | The limbs act, the heart relies on Allah | ✅ True tawakkul |
 
 ---
 
-## 9. Tawakkul and Sustenance: The Relationship
+## 📖 Supporting Evidence
 
-### The Divine Guarantee
+### From the Quran
 
-Allah تعالى says:
+#### 1. The Command to Disperse
 
-<div dir="rtl" lang="ar">
-وَمَا مِن دَابَّةٍ فِي الْأَرْضِ إِلَّا عَلَى اللَّهِ رِزْقُهَا
-</div>
+> **﴿ فَإِذَا قُضِيَتِ الصَّلَاةُ فَانتَشِرُوا فِي الْأَرْضِ وَابْتَغُوا مِن فَضْلِ اللَّهِ ﴾**
+>
+> *"And when the prayer has been concluded, disperse within the land and seek from the bounty of Allah"*
+>
+> — **[Al-Jumu'ah : 10]**
 
-"And there is no creature on earth but that upon Allah is its provision." [Hūd: 6]
+#### 2. Allah suffices
 
-### Human Effort
+> **﴿ وَمَن يَتَوَكَّلْ عَلَى اللَّهِ فَهُوَ حَسْبُهُ ﴾**
+>
+> *"And whoever relies upon Allah - then He is sufficient for him."*
+>
+> — **[At-Talaq : 3]**
 
-Allah تعالى also says:
+#### 3. Guaranteed Provision
 
-<div dir="rtl" lang="ar">
-هُوَ الَّذِي جَعَلَ لَكُمُ الْأَرْضَ ذَلُولًا فَامْشُوا فِي مَنَاكِبِهَا وَكُلُوا مِن رِّزْقِهِ
-</div>
+> **﴿ وَمَا مِن دَابَّةٍ فِي الْأَرْضِ إِلَّا عَلَى اللَّهِ رِزْقُهَا ﴾**
+>
+> *"And there is no creature on earth but that upon Allah is its provision"*
+>
+> — **[Hud : 6]**
 
-"It is He who made the earth tame for you - so walk among its slopes and eat of His provision." [Al-Mulk: 15]
+### From the Sunnah
 
-### The Perfect Balance
+#### Those who will enter Paradise without reckoning
 
-The believer understands that:
-1. Sustenance is GUARANTEED by Allah
-2. Effort is REQUIRED by Allah
-3. The result is DECREED by Allah
+The Prophet ﷺ described seventy thousand of his community who will enter Paradise without reckoning: *"They are those who do not ask for ruqya, do not believe in evil omens, do not have themselves cauterised, and rely on their Lord."* 'Ukkāsha ibn Miḥṣan stood up: *"Am I one of them?"* — *"Yes."* Another stood up: *"Am I one of them?"* — *"'Ukkāsha has beaten you to it."*
+
+> — **[Al-Bukhārī (5705)]**
+
+#### The words of Ibrāhīm and of Muhammad ﷺ
+
+Ibn 'Abbās said: *"'Allah is sufficient for us, and [He is] the best Disposer of affairs': Ibrāhīm said it when he was thrown into the fire, and Muhammad ﷺ said it when he was told: 'The people have gathered against you, so fear them!'"*
+
+> — **[Al-Bukhārī (4563)]**
 
 ---
 
-## 10. Contemporary Practical Applications
+## 🌍 Contemporary Applications
 
-### In Professional Life
+### 📱 In Professional Life
 
 | Situation | Authentic Tawakkul |
 |-----------|-------------------|
-| Job search | Send CVs + invoke Allah |
-| Job interview | Prepare + entrust the result to Allah |
-| Professional project | Plan carefully + make dua |
-| Work difficulties | Provide effort + be patient |
+| Job hunting | Sending CVs + calling on Allah |
+| Interview | Preparing + relying on Allah |
+| Project | Careful planning + supplication |
+| Difficulties | Making the effort + being patient |
 
-### In Health
+### 💊 In Health
 
-| Situation | Authentic Tawakkul |
-|-----------|-------------------|
-| Illness | Seek treatment + ask Allah for healing |
-| Prevention | Take care of health + trust in Allah |
-| Health trial | Follow treatment + accept the decree |
-
-### In Studies
-
-| Situation | Authentic Tawakkul |
-|-----------|-------------------|
-| Exams | Study + ask for success |
-| Academic difficulties | Provide effort + ask Allah for help |
-| Career choice | Reflect + pray istikhara |
-
-### In Family Life
-
-| Situation | Authentic Tawakkul |
-|-----------|-------------------|
-| Marriage | Search actively + pray for a good spouse |
-| Children | Educate carefully + pray for their guidance |
-| Family problems | Make reconciliation efforts + be patient |
+| Situation | Application |
+|-----------|-------------|
+| Epidemic | Taking precautions, like 'Umar at Sargh (al-Bukhārī 5729) |
+| Illness | Seeking treatment + asking for healing |
+| Trial | Following the treatment + accepting the decree |
 
 ---
 
-## 11. Common Mistakes to Avoid
+## ⚠️ Mistakes to Avoid
 
-### Mistake 1: Confusing Tawakkul with Passivity
-
-**False conception**: "I have tawakkul, so I don't need to work."
-
-**Correction**: The Prophet ﷺ himself worked, traded, and fought.
-
-### Mistake 2: Anxiety Despite Efforts
-
-**Problem**: Working but being constantly worried about sustenance.
-
-**Solution**: Strengthen faith in Ar-Razzāq.
-
-### Mistake 3: Depending Only on Causes
-
-**Problem**: Believing that efforts alone guarantee the result.
-
-**Solution**: Remember that causes only work by Allah's permission.
-
-### Mistake 4: Testing Allah
-
-**Problem**: Abandoning causes to "test" if Allah will provide.
-
-**Solution**: Understand that this is forbidden and contrary to tawakkul.
+| Mistake | Correction |
+|---------|------------|
+| "I rely on Allah, no need to work" | The birds themselves go out in the morning |
+| "Taking precautions is fleeing destiny" | "We flee from the decree of Allah to the decree of Allah" ('Umar) |
+| Depending only on the means | The heart relies on Allah, not on the cause |
+| Neglecting the means of life until harming oneself | Ibn Rajab: it is a fault |
 
 ---
 
-## 12. Wisdom and Spiritual Benefits
+## ❓ Frequently Asked Questions
 
-### Inner Peace
+### "How do I reconcile effort and trust in Allah?"
 
-True tawakkul brings deep serenity:
-- Disappearance of excessive anxiety
-- Trust in Allah's plan
-- Acceptance of results
+| Principle | Application |
+|-----------|-------------|
+| **Effort belongs to the limbs** | It is obedience to Allah (Ibn Rajab) |
+| **Trust belongs to the heart** | It is faith in Allah (Ibn Rajab) |
+| **Both together** | Tawakkul was the state of the Prophet ﷺ, and earning his Sunna |
 
-### Strength in Trial
+### "Is worry contrary to tawakkul?"
 
-The mutawakkil (one who has tawakkul) is strong because:
-- They know that nothing happens without Allah's permission
-- They are certain that every trial has wisdom
-- They see difficulties as opportunities for reward
-
-### Spiritual Elevation
-
-Tawakkul elevates the servant because:
-- They acknowledge their complete dependence on Allah
-- They free their heart from attachment to creatures
-- They strengthen their bond with their Creator
+The heart that relies on Allah knows that *"no one but He gives or withholds"*. The more this conviction grows, the less hold worry has. To calm it, the Quran gives a formula: *"Allah is sufficient for us, and [He is] the best Disposer of affairs."*
 
 ---
 
-## 13. Summary and Essential Points
+## 🎯 Concrete Action Plan
 
-### Major Teachings
+### 📌 Daily Application
 
-1. **True tawakkul** combines effort and trust in Allah
-2. **Birds** perfectly illustrate this balance
-3. **Passivity** is NOT tawakkul—it is laziness
-4. **Sustenance** is guaranteed but effort is required
-5. **The result** belongs to Allah alone
-6. **Acceptance** of divine decree is essential
+| Moment | Action |
+|--------|--------|
+| **In the morning** | Going out to work like the bird leaving its nest |
+| **During work** | Making a serious effort |
+| **Facing difficulties** | Saying "Ḥasbunallāhu wa ni'ma l-wakīl" |
+| **In the evening** | Thanking Allah for the day's provision |
 
-### Supplications Related to Tawakkul
+### 📝 Du'ā'
 
-<div dir="rtl" lang="ar">
-حَسْبُنَا اللَّهُ وَنِعْمَ الْوَكِيلُ
-</div>
+> **« حَسْبُنَا اللَّهُ وَنِعْمَ الْوَكِيلُ »**
+>
+> *"Allah is sufficient for us, and [He is] the best Disposer of affairs."* — al-Bukhārī (4563)
 
-"Allah is sufficient for us, and He is the best Disposer of affairs."
+> **« اللَّهُمَّ لَكَ أَسْلَمْتُ، وَبِكَ آمَنْتُ، وَعَلَيْكَ تَوَكَّلْتُ، وَإِلَيْكَ أَنَبْتُ »**
+>
+> *"O Allah, to You I have submitted, in You I have believed, upon You I have relied, and to You I have turned."* — beginning of a supplication of the Prophet ﷺ in the night prayer, al-Bukhārī (1120)
 
-<div dir="rtl" lang="ar">
-اللَّهُمَّ إِنِّي أَسْأَلُكَ التَّوَكُّلَ عَلَيْكَ حَقَّ تَوَكُّلِكَ
-</div>
+---
 
-"O Allah, I ask You for true reliance upon You."
+## 📝 Summary of Key Points
 
-### Daily Application
+| # | Point |
+|---|-------|
+| 1️⃣ | True tawakkul combines the effort of the limbs AND the heart's reliance on Allah |
+| 2️⃣ | The birds go out in the morning: passivity is NOT tawakkul |
+| 3️⃣ | Taking precautions does not contradict destiny ('Umar at Sargh) |
+| 4️⃣ | Tawakkul is one of the greatest means of provision (Ibn Rajab) |
+| 5️⃣ | The result belongs to Allah alone |
 
-- Begin each day with supplication and intention
-- Provide the required effort with excellence
-- Entrust the result to Allah with confidence
-- Accept the divine decree with gratitude or patience
+---
+
+## 📚 Sources and References
+
+| Work | Author |
+|------|--------|
+| **Sunan at-Tirmidhī** — no. 2344 | Imam at-Tirmidhī |
+| **Ṣaḥīḥ al-Bukhārī** — no. 5729, 5705, 4563 | Imam al-Bukhārī |
+| **Jāmi' al-'Ulūm wal-Ḥikam** | Ibn Rajab al-Ḥanbalī |
 
 ---
 
 **وَعَلَى اللَّهِ فَلْيَتَوَكَّلِ الْمُؤْمِنُونَ**
 
-*"And upon Allah let the believers rely."*
-[Āl 'Imrān: 122]
+*"and upon Allah the believers should rely."*
+— **[Al 'Imran : 122]**
 
----
-
-And Allah knows best. May Allah's peace and blessings be upon our Prophet Muhammad and upon his family and all his companions.
+**والله أعلم**
 `;
