@@ -18,9 +18,9 @@ export const lesson006 = {
     en: 'Khadīja and \'Ā\'isha — The Mothers of the Believers'
   },
   description: {
-    fr: 'Les deux épouses les plus aimées du Prophète ﷺ : la première à croire et la plus savante.',
-    ar: 'أحب زوجتين إلى النبي ﷺ: أول من آمنت وأعلم النساء.',
-    en: 'The two most beloved wives of the Prophet ﷺ: the first to believe and the most learned.'
+    fr: 'Celle qui le rassura au premier jour de la Révélation, et celle chez qui les Compagnons venaient chercher la science.',
+    ar: 'التي ثبّتته في أول يوم من الوحي، والتي كان الصحابة يسألونها عن العلم.',
+    en: 'The one who reassured him on the first day of the Revelation, and the one to whom the Companions came for knowledge.'
   },
   content: {
     fr: frContent,
