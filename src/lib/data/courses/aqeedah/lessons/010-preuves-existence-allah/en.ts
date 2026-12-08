@@ -1,382 +1,250 @@
 /**
- * Aqeedah - Lesson 010: Proofs of Allah's Existence
- * English Content - Narrative and Immersive Style
+ * Aqeedah - Lesson 010: The Proofs of Allah's Existence
+ * English content — verified version (Qur'an, al-Bukhārī, Muslim, an-Nasā'ī)
  */
 
-export const content = `# 🌌 Proofs of Allah's Existence — البراهين على وجود الله
+export const content = `# 🌌 The Proofs of Allah's Existence — البراهين على وجود الله
 
-> *"In every atom of the universe, in every beat of your heart, in every sunrise... there is a sign crying out: Allah exists!"*
+> Madinah, after the battle of Badr. **Jubayr ibn Muṭ'im**, a nobleman of Quraysh who is still a polytheist, has come to negotiate the fate of his tribe's prisoners. At sunset he hears the Prophet ﷺ leading the Maghrib prayer: he is reciting Sūrat aṭ-Ṭūr. When he reaches these verses, *"Or were they created by nothing, or were they the creators [of themselves]? Or did they create the heavens and the earth?"*, Jubayr feels that **his heart is about to fly** (al-Bukhārī 3050, 4854). He would later say: *"That was the first time faith settled in my heart"* (al-Bukhārī 4023).
 
 ---
 
-## 📖 Prologue: The Existential Question
+## 📖 The Verse That Moved Jubayr
+
+> **﴿ أَمْ خُلِقُوا مِنْ غَيْرِ شَيْءٍ أَمْ هُمُ الْخَالِقُونَ ۝ أَمْ خَلَقُوا السَّمَاوَاتِ وَالْأَرْضَ ۚ بَلْ لَا يُوقِنُونَ ﴾**
+> *"Or were they created by nothing, or were they the creators [of themselves]? Or did they create the heavens and the earth? Rather, they are not certain."* [At-Tur : 35-36]
+
+The messengers already asked their peoples the same question:
+
+> **﴿ أَفِي اللَّهِ شَكٌّ فَاطِرِ السَّمَاوَاتِ وَالْأَرْضِ ﴾**
+> *"Can there be doubt about Allah, Creator of the heavens and earth?"* [Ibrahim : 10]
+
+---
+
+## 1️⃣ The Proof of the Fiṭrah (الفطرة) — What You Carry Within
+
+### 📜 The Qur'an
+
+> **﴿ فِطْرَتَ اللَّهِ الَّتِي فَطَرَ النَّاسَ عَلَيْهَا ۚ لَا تَبْدِيلَ لِخَلْقِ اللَّهِ ﴾**
+> *"[Adhere to] the fitrah of Allah upon which He has created [all] people. No change should there be in the creation of Allah."* [Ar-Rum : 30]
+
+### 📿 The Sunnah
+
+> **« كُلُّ مَوْلُودٍ يُولَدُ عَلَى الْفِطْرَةِ، فَأَبَوَاهُ يُهَوِّدَانِهِ أَوْ يُنَصِّرَانِهِ أَوْ يُمَجِّسَانِهِ »**
+> *"Every newborn is born upon the fiṭrah; then his parents make him a Jew, a Christian or a Magian."*
+> — Al-Bukhari (1358), Muslim (2658)
+
+And Allah says, in a hadith qudsī:
+
+> **« وَإِنِّي خَلَقْتُ عِبَادِي حُنَفَاءَ كُلَّهُمْ وَإِنَّهُمْ أَتَتْهُمُ الشَّيَاطِينُ فَاجْتَالَتْهُمْ عَنْ دِينِهِمْ »**
+> *"I created My servants all upright in faith, and the devils came to them and turned them away from their religion."*
+> — Muslim (2865)
+
+### ⏳ The covenant before time
+
+> **﴿ وَإِذْ أَخَذَ رَبُّكَ مِنْ بَنِي آدَمَ مِنْ ظُهُورِهِمْ ذُرِّيَّتَهُمْ وَأَشْهَدَهُمْ عَلَىٰ أَنْفُسِهِمْ أَلَسْتُ بِرَبِّكُمْ ۖ قَالُوا بَلَىٰ ۛ شَهِدْنَا ﴾**
+> *"And [mention] when your Lord took from the children of Adam - from their loins - their descendants and made them testify of themselves, [saying to them], "Am I not your Lord?" They said, "Yes, we have testified.""* [Al-A'raf : 172]
+
+### 🌊 In the middle of the storm: 'Ikrimah ibn Abī Jahl
 
 <div class="scene-box">
 
-**🌙 A NIGHT IN THE DESERT**
+**🌊 "HERE, YOUR GODS ARE OF NO USE TO YOU"**
 
-*A bedouin raises his eyes to the star-filled sky. Millions of stars sparkle in the vast darkness. A traveler approaches him and asks:*
+*On the day of the conquest of Makkah, 'Ikrimah, son of Abū Jahl, the sworn enemy of Islam, flees by sea. A storm strikes the ship. The sailors, polytheists like him, cry out:*
 
-**The traveler:** "O bedouin, how do you know that God exists? You have never seen Him!"
+> **« أَخْلِصُوا فَإِنَّ آلِهَتَكُمْ لاَ تُغْنِي عَنْكُمْ شَيْئًا هَا هُنَا »**
+> *"Call upon Allah alone, sincerely: here, your gods are of no use to you!"*
 
-*The bedouin smiled, pointing to the ground then to the sky:*
+*'Ikrimah then said to himself: "By Allah, if nothing but sincerity towards Him can save me at sea, nothing else will save me on land. O Allah, I make this pledge to You: if You rescue me from what I am in, I will go to Muhammad and put my hand in his; I will surely find him forgiving and generous." He came, and embraced Islam.*
 
-**The bedouin:** "**The camel droppings indicate the camel. The footprints indicate the walker. A sky with constellations, an earth with pathways, seas with waves... do these not indicate the Subtle, the All-Aware?!**"
-
-*The traveler fell silent, his heart touched by this self-evident truth.*
+— An-Nasa'i (4067)
 
 </div>
 
-Allah ﷻ says:
+Allah describes this very scene:
 
-> **﴿أَفِي اللَّهِ شَكٌّ فَاطِرِ السَّمَاوَاتِ وَالْأَرْضِ﴾**
-> *"Can there be doubt about Allah, Creator of the heavens and earth?"* [Ibrāhīm: 10]
+> **﴿ فَإِذَا رَكِبُوا فِي الْفُلْكِ دَعَوُا اللَّهَ مُخْلِصِينَ لَهُ الدِّينَ فَلَمَّا نَجَّاهُمْ إِلَى الْبَرِّ إِذَا هُمْ يُشْرِكُونَ ﴾**
+> *"And when they board a ship, they supplicate Allah, sincere to Him in religion. But when He delivers them to the land, at once they associate others with Him"* [Al-Ankabut : 65]
 
 ---
 
-## 1️⃣ The Innate Proof (Al-Fitra) — The Cry of the Heart
+## 2️⃣ The Signs in the Universe and in Yourself (الآيات الكونية)
 
-### 💡 What is Fitra?
+> **﴿ سَنُرِيهِمْ آيَاتِنَا فِي الْآفَاقِ وَفِي أَنْفُسِهِمْ حَتَّىٰ يَتَبَيَّنَ لَهُمْ أَنَّهُ الْحَقُّ ﴾**
+> *"We will show them Our signs in the horizons and within themselves until it becomes clear to them that it is the truth."* [Fussilat : 53]
 
-Imagine a child who was never raised upon any religion... Place him before the vastness of the universe, before a terrifying storm, before mortal danger... **To whom will he instinctively turn?**
-
-This deep feeling, this inner voice that recognizes an Almighty Creator, is the **Fitra** — the original pure nature upon which Allah created every human being.
+### 🌙 The Prophet ﷺ looks at the sky
 
 <div class="scene-box">
 
-**⛵ SCENE: IN THE HEART OF THE STORM**
+**🌙 A NIGHT AT MAYMŪNAH'S HOUSE**
 
-*A ship caught in a devastating storm. Waves rise like mountains. The sailors, many of whom were atheists, fall to their knees...*
+*Young Ibn 'Abbās spends the night at the house of his aunt Maymūnah, wife of the Prophet ﷺ. In the last third of the night, the Prophet ﷺ sits up, raises his eyes to the sky and recites:*
 
-**The sailors:** "O God! O God! Save us!"
+> **﴿ إِنَّ فِي خَلْقِ السَّمَاوَاتِ وَالْأَرْضِ وَاخْتِلَافِ اللَّيْلِ وَالنَّهَارِ لَآيَاتٍ لِأُولِي الْأَلْبَابِ ﴾**
+> *"Indeed, in the creation of the heavens and the earth and the alternation of the night and the day are signs for those of understanding."* [Al 'Imran : 190]
 
-*Allah describes this scene:*
-
-> **﴿وَإِذَا مَسَّكُمُ الضُّرُّ فِي الْبَحْرِ ضَلَّ مَن تَدْعُونَ إِلَّا إِيَّاهُ﴾**
-> *"And when adversity touches you at sea, lost are all those you invoke except for Him."* [Al-Isrā': 67]
+*Then he gets up, performs ablution, cleans his teeth and prays eleven rak'ahs.* — al-Bukhārī 4569
 
 </div>
 
-### 📜 Proof from the Quran
+### 🔭 Look again
 
-> **﴿فَأَقِمْ وَجْهَكَ لِلدِّينِ حَنِيفًا ۚ فِطْرَتَ اللَّهِ الَّتِي فَطَرَ النَّاسَ عَلَيْهَا ۚ لَا تَبْدِيلَ لِخَلْقِ اللَّهِ﴾**
-> *"So direct your face toward the religion, inclining to truth. Adhere to the Fitra of Allah upon which He has created all people. No change should there be in the creation of Allah."* [Ar-Rūm: 30]
+> **﴿ مَا تَرَىٰ فِي خَلْقِ الرَّحْمَٰنِ مِنْ تَفَاوُتٍ ۖ فَارْجِعِ الْبَصَرَ هَلْ تَرَىٰ مِنْ فُطُورٍ ﴾**
+> *"You do not see in the creation of the Most Merciful any inconsistency. So return [your] vision [to the sky]; do you see any breaks?"* [Al-Mulk : 3]
 
-### 📿 Proof from the Sunnah
+> **﴿ وَفِي الْأَرْضِ آيَاتٌ لِلْمُوقِنِينَ ۝ وَفِي أَنْفُسِكُمْ ۚ أَفَلَا تُبْصِرُونَ ﴾**
+> *"And on the earth are signs for the certain [in faith] And in yourselves. Then will you not see?"* [Adh-Dhariyat : 20-21]
 
-The Prophet ﷺ said:
+---
 
-> **"كُلُّ مَوْلُودٍ يُولَدُ عَلَى الْفِطْرَةِ، فَأَبَوَاهُ يُهَوِّدَانِهِ أَوْ يُنَصِّرَانِهِ أَوْ يُمَجِّسَانِهِ"**
-> *"Every child is born upon the Fitra (natural disposition). It is his parents who make him a Jew, a Christian, or a Zoroastrian."*
-> (Sahih Bukhari 1358, Sahih Muslim 2658)
+## 3️⃣ The Proof of Reason (الدليل العقلي)
 
-### 🔑 The Primordial Covenant — The Day You Testified
+### 🧠 The three possibilities of the verse
+
+The verse that moved Jubayr raises the question itself, and leaves only three answers:
+
+| Possibility | What the verse says |
+|-------------|------------------|
+| 🔴 **Created by nothing** | ﴿ أَمْ خُلِقُوا مِنْ غَيْرِ شَيْءٍ ﴾ — nothing comes from nothing |
+| 🔴 **Creators of themselves** | ﴿ أَمْ هُمُ الْخَالِقُونَ ﴾ — no one creates himself |
+| 🟢 **Created by a Creator** | Only this answer remains: **Allah** |
+
+### 🐪 The Bedouin who came to verify
 
 <div class="scene-box">
 
-**⏳ BEFORE TIME: THE COVENANT OF ALASTU**
+**🐪 "WHO CREATED THE SKY?"**
 
-*Before you came into this world, before your parents met, before Adam descended to earth... Allah gathered all the souls of humanity.*
+*Anas relates: "We liked it when an intelligent Bedouin came to question the Prophet ﷺ while we listened. A man from the desert came and said: 'O Muhammad, your envoy came to us and claimed that you say Allah has sent you.' 'He spoke the truth,' said the Prophet ﷺ."*
 
-*Imagine this grand scene: billions of souls, from Adam to the last human, all present before their Lord...*
+**The Bedouin:** "Who created the sky?"
+**The Prophet ﷺ:** "Allah."
+**The Bedouin:** "Who created the earth?"
+**The Prophet ﷺ:** "Allah."
+**The Bedouin:** "Who set up these mountains and placed in them what He placed?"
+**The Prophet ﷺ:** "Allah."
 
-**Allah ﷻ:** **"ألستُ بربكم؟ — Am I not your Lord?"**
+> **« فَبِالَّذِي خَلَقَ السَّمَاءَ وَخَلَقَ الأَرْضَ وَنَصَبَ هَذِهِ الْجِبَالَ آللَّهُ أَرْسَلَكَ »**
+> *"By the One who created the sky, created the earth and set up these mountains: is it Allah who has sent you?"*
 
-**All the souls, in unison:** **"قَالُوا بَلَىٰ — Yes, we testify!"**
+**The Prophet ﷺ:** "Yes."
 
-*You were there. You testified. You recognized your Lord.*
+*He then asked him about the prayer, the zakāh, the fast and the pilgrimage, and left saying: "By the One who sent you with the truth, I will add nothing to them and take nothing away from them." The Prophet ﷺ said: "If he is truthful, he will certainly enter Paradise."*
 
-> **﴿وَإِذْ أَخَذَ رَبُّكَ مِن بَنِي آدَمَ مِن ظُهُورِهِمْ ذُرِّيَّتَهُمْ وَأَشْهَدَهُمْ عَلَىٰ أَنفُسِهِمْ أَلَسْتُ بِرَبِّكُمْ ۖ قَالُوا بَلَىٰ﴾**
-> *"And when your Lord took from the children of Adam, from their loins, their descendants and made them testify of themselves, saying: 'Am I not your Lord?' They said: 'Yes!'"* [Al-A'rāf: 172]
+— Muslim (12)
 
 </div>
 
-### 🌊 Manifestations of Fitra
+### 👑 Abraham before the king
 
-| Situation | Natural Reaction |
-|-----------|------------------|
-| 😰 **Mortal danger** | Instinctively turning to Allah |
-| 🌌 **Contemplating the universe** | Feeling the presence of a Creator |
-| 💔 **Difficult trial** | Need to pray and supplicate |
-| 👶 **Innocent childhood** | Questions about God before any upbringing |
-| 🎯 **Quest for meaning** | Searching for a transcendent truth |
-
-### Why do some people deviate from Fitra?
-
-- Wrong upbringing
-- Corrupt environment
-- Doubts and desires
-- Following whims
+> **﴿ قَالَ إِبْرَاهِيمُ فَإِنَّ اللَّهَ يَأْتِي بِالشَّمْسِ مِنَ الْمَشْرِقِ فَأْتِ بِهَا مِنَ الْمَغْرِبِ فَبُهِتَ الَّذِي كَفَرَ ﴾**
+> *"Abraham said, "Indeed, Allah brings up the sun from the east, so bring it up from the west." So the disbeliever was overwhelmed [by astonishment]"* [Al-Baqarah : 258]
 
 ---
 
-## 2️⃣ Second: The Sensory Proof
+## 4️⃣ The Proof of the Messengers (دلالة الرسل)
 
-### Meaning of the sensory proof
+### 📜 One message
 
-It is what is perceived by the senses from Allah's signs in the universe and in the soul.
+> **﴿ وَمَا أَرْسَلْنَا مِنْ قَبْلِكَ مِنْ رَسُولٍ إِلَّا نُوحِي إِلَيْهِ أَنَّهُ لَا إِلَٰهَ إِلَّا أَنَا فَاعْبُدُونِ ﴾**
+> *"And We sent not before you any messenger except that We revealed to him that, "There is no deity except Me, so worship Me.""* [Al-Anbiya' : 25]
 
-### 1️⃣ Allah's signs in the universe
+### 📖 The challenge of the Qur'an
 
-> "We will show them Our signs in the horizons and within themselves until it becomes clear to them that it is the truth." (Fussilat 41:53)
+> **﴿ قُلْ لَئِنِ اجْتَمَعَتِ الْإِنْسُ وَالْجِنُّ عَلَىٰ أَنْ يَأْتُوا بِمِثْلِ هَٰذَا الْقُرْآنِ لَا يَأْتُونَ بِمِثْلِهِ ﴾**
+> *"Say, "If mankind and the jinn gathered in order to produce the like of this Qur'an, they could not produce the like of it"* [Al-Isra' : 88]
 
-**Examples:**
-- The heavens, earth, and mountains
-- The sun, moon, and stars
-- The seas, rivers, and rain
-- The night and day
+### 🌕 The split moon
 
-> "Indeed, in the creation of the heavens and the earth and the alternation of the night and the day are signs for those of understanding." (Al Imran 3:190)
+> **« انْشَقَّ الْقَمَرُ عَلَى عَهْدِ رَسُولِ اللَّهِ بِشِقَّتَيْنِ فَقَالَ رَسُولُ اللَّهِ اشْهَدُوا »**
+> *"The moon split into two in the time of the Messenger of Allah ﷺ, and the Messenger of Allah ﷺ said: 'Bear witness!'"*
+> — Al-Bukhari (3869), Muslim (2800)
 
-### 2️⃣ Allah's signs in the souls
+### 🌧️ The answered supplication
 
-> "And in yourselves. Then will you not see?" (Adh-Dhariyat 51:21)
+> **﴿ وَإِذَا سَأَلَكَ عِبَادِي عَنِّي فَإِنِّي قَرِيبٌ ۖ أُجِيبُ دَعْوَةَ الدَّاعِ إِذَا دَعَانِ ﴾**
+> *"And when My servants ask you, [O Muhammad], concerning Me - indeed I am near. I respond to the invocation of the supplicant when he calls upon Me."* [Al-Baqarah : 186]
 
-**Examples:**
-- The miraculous formation of the human being
-- The five senses
-- The intellect and the heart
-- The stages of fetal development
+<div class="scene-box">
 
-> "And certainly did We create man from an extract of clay. Then We placed him as a sperm-drop in a firm lodging. Then We made the sperm-drop into a clinging clot, and We made the clot into a lump of flesh, and We made from the lump bones, and We covered the bones with flesh; then We developed him into another creation. So blessed is Allah, the best of creators." (Al-Mu'minun 23:12-14)
+**🌧️ THE FRIDAY OF THE DROUGHT**
 
-### 3️⃣ The answering of supplications
+*One Friday, during the sermon, a man enters the mosque and says, standing facing the Prophet ﷺ: "O Messenger of Allah, the livestock are perishing and the roads are cut off: pray to Allah to send us rain!" The Prophet ﷺ raises his hands:*
 
-Among the sensory proofs: Allah's response to the supplications of His servants.
+> **« اللَّهُمَّ اسْقِنَا، اللَّهُمَّ اسْقِنَا، اللَّهُمَّ اسْقِنَا »**
+> *"O Allah, give us rain! O Allah, give us rain! O Allah, give us rain!"*
 
-> "And when My servants ask you concerning Me, indeed I am near. I respond to the invocation of the supplicant when he calls upon Me." (Al-Baqara 2:186)
+*Anas relates: there was not a cloud in the sky, not even a wisp. Then, from behind Mount Sal', a cloud the size of a shield appeared. When it reached the middle of the sky, it spread out and the rain fell. "By Allah, we did not see the sun for six days." The following Friday, a man asked that it stop; the Prophet ﷺ supplicated, the rain ceased, "and we went out walking in the sun".*
 
-### 4️⃣ The miracles of the Prophets
+— Al-Bukhari (1013)
 
-People witnessed them with their own eyes:
-- The splitting of the moon for the Prophet ﷺ
-- The staff of Moses
-- Jesus raising the dead by Allah's permission
+</div>
 
 ---
 
-## 3️⃣ Third: The Rational Proof
+## 🛡️ Answering the Doubts
 
-### 1️⃣ The proof of creation
+### ❓ "I only believe what I see"
 
-> "Were they created by nothing, or were they the creators of themselves? Or did they create the heavens and the earth? Rather, they are not certain." (At-Tur 52:35-36)
+> **﴿ لَا تُدْرِكُهُ الْأَبْصَارُ وَهُوَ يُدْرِكُ الْأَبْصَارَ ﴾**
+> *"Vision perceives Him not, but He perceives [all] vision"* [Al-An'am : 103]
 
-**Rational analysis:**
+Moses himself asked to see his Lord:
 
-Existing things have three possibilities:
-1. **They came from nothing** — Rationally impossible
-2. **They created themselves** — Rationally impossible
-3. **A Creator created them** — This is the truth ✓
+> **﴿ قَالَ لَنْ تَرَانِي وَلَٰكِنِ انْظُرْ إِلَى الْجَبَلِ فَإِنِ اسْتَقَرَّ مَكَانَهُ فَسَوْفَ تَرَانِي ﴾**
+> *"[Allah] said, "You will not see Me, but look at the mountain; if it should remain in place, then you will see Me.""* [Al-A'raf : 143]
 
-**The story of Jubayr ibn Mut'im:**
+But the believers will see Him in Paradise:
 
-When he heard the Prophet ﷺ reciting this verse, he said: **"My heart almost flew away!"** This was the cause of his acceptance of Islam.
+> **« إِنَّكُمْ سَتَرَوْنَ رَبَّكُمْ كَمَا تَرَوْنَ هَذَا الْقَمَرَ لاَ تُضَامُّونَ فِي رُؤْيَتِهِ »**
+> *"You will see your Lord as you see this moon, without any crowding to see it."*
+> — Al-Bukhari (554), Muslim (633)
 
-### 2️⃣ The proof of perfection and order
+### ❓ "Everything came about by chance"
 
-> "This is the work of Allah, who perfected all things." (An-Naml 27:88)
+Chance does not answer the verse's question: **who** created? ﴿ أَمْ خُلِقُوا مِنْ غَيْرِ شَيْءٍ ﴾. And creation shows neither inconsistency nor breaks (Al-Mulk : 3).
 
-**Examples of perfection:**
-- The rotation of planets with exact precision
-- The ecological balance
-- The complex human body
-- The water cycle in nature
+### ❓ "Then who created Allah?"
 
-> "He who created seven heavens in layers. You do not see in the creation of the Most Merciful any inconsistency. So return your vision; do you see any breaks?" (Al-Mulk 67:3)
+The Prophet ﷺ foretold this question and gave the remedy:
 
-### 3️⃣ The proof of providence and management
+> **« يَأْتِي الشَّيْطَانُ أَحَدَكُمْ فَيَقُولُ مَنْ خَلَقَ كَذَا مَنْ خَلَقَ كَذَا حَتَّى يَقُولَ مَنْ خَلَقَ رَبَّكَ فَإِذَا بَلَغَهُ فَلْيَسْتَعِذْ بِاللَّهِ، وَلْيَنْتَهِ »**
+> *"Satan comes to one of you and says: 'Who created this? Who created that?', until he says: 'Who created your Lord?' When he reaches that point, let him seek refuge in Allah and stop."*
+> — Al-Bukhari (3276), Muslim (134)
 
-> "It is Allah who erected the heavens without pillars that you can see; then He established Himself above the Throne and made subject the sun and the moon, each running for a specified term. He arranges each matter." (Ar-Ra'd 13:2)
+Allah is not a creature: He is **the First**.
 
-Who manages this immense universe with such perfect order?
+> **﴿ هُوَ الْأَوَّلُ وَالْآخِرُ وَالظَّاهِرُ وَالْبَاطِنُ ۖ وَهُوَ بِكُلِّ شَيْءٍ عَلِيمٌ ﴾**
+> *"He is the First and the Last, the Ascendant and the Intimate, and He is, of all things, Knowing."* [Al-Hadid : 3]
 
-### 4️⃣ The proof of purpose (wisdom)
+### ❓ "Science is enough"
 
-Everything in the universe has wisdom and purpose:
-- The eye for seeing
-- The ear for hearing
-- The heart for pumping blood
-- The sun for light and heat
+> **﴿ يَعْلَمُونَ ظَاهِرًا مِنَ الْحَيَاةِ الدُّنْيَا وَهُمْ عَنِ الْآخِرَةِ هُمْ غَافِلُونَ ﴾**
+> *"They know what is apparent of the worldly life, but they, of the Hereafter, are unaware."* [Ar-Rum : 7]
 
-> "Did you think that We created you uselessly and that to Us you would not be returned?" (Al-Mu'minun 23:115)
+Knowing the world is good; but one still needs to know **where it comes from and where it is going**, and only revelation tells us that.
 
 ---
 
-## 4️⃣ Fourth: The Scriptural Proof
+## 🤲 Supplication
 
-### 1️⃣ The consensus of the Prophets
+At bedtime, the Prophet ﷺ would say, among other words:
 
-All prophets from Adam to Muhammad ﷺ came with one message: **La ilaha illa Allah**.
-
-> "And We sent not before you any messenger except that We revealed to him that: 'There is no deity except Me, so worship Me.'" (Al-Anbiya 21:25)
-
-### 2️⃣ The Divine Books
-
-All revealed books testify to Allah's existence and His oneness.
-
-### 3️⃣ The miracle of the Quran
-
-The Quran is miraculous in its wording, meaning, legislation, and information about the unseen.
-
-> "Say: 'If mankind and the jinn gathered in order to produce the like of this Quran, they could not produce the like of it.'" (Al-Isra 17:88)
+> **« اللَّهُمَّ أَنْتَ الأَوَّلُ فَلَيْسَ قَبْلَكَ شَىْءٌ وَأَنْتَ الآخِرُ فَلَيْسَ بَعْدَكَ شَىْءٌ وَأَنْتَ الظَّاهِرُ فَلَيْسَ فَوْقَكَ شَىْءٌ وَأَنْتَ الْبَاطِنُ فَلَيْسَ دُونَكَ شَىْءٌ اقْضِ عَنَّا الدَّيْنَ وَأَغْنِنَا مِنَ الْفَقْرِ »**
+> *"O Allah, You are the First, there is nothing before You; You are the Last, there is nothing after You; You are the Ascendant, there is nothing above You; You are the Intimate, there is nothing beneath You. Settle our debt for us and free us from poverty."*
+> — Muslim (2713)
 
 ---
 
-## 🛡️ Refutation of Doubts
-
-### First doubt: "Where is Allah? I don't see Him!"
-
-**❌ The doubt:** "I only believe in what I see!"
-
-**✅ The response:**
-
-1. **Invisibility does not mean non-existence:**
-   Do you see the air? Do you see the intellect? Do you see the soul?
-
-2. **Our senses are limited:**
-   We don't see ultraviolet rays or all sound waves.
-
-3. **Allah informed us:**
-   > "Vision perceives Him not, but He perceives all vision." (Al-An'am 6:103)
-
-4. **Believers will see Him in Paradise:**
-   > "Some faces, that Day, will be radiant, looking at their Lord." (Al-Qiyama 75:22-23)
-
----
-
-### Second doubt: "The universe came by chance!"
-
-**❌ The doubt:** "Everything came randomly through evolution and chance!"
-
-**✅ The response:**
-
-1. **Chance does not produce order:**
-   Can a printing press explode and produce an organized dictionary?!
-
-2. **Perfection indicates a Perfect Creator:**
-   > "This is the work of Allah, who perfected all things." (An-Naml 27:88)
-
-3. **The law of causality:**
-   Every event must have a cause.
-
-4. **Scientists say:**
-   The probability of a single cell existing by chance = 1 ÷ 10^40000 (practically impossible!)
-
----
-
-### Third doubt: "Who created Allah?"
-
-**❌ The doubt:** "If everything has a creator, who created Allah?"
-
-**✅ The response:**
-
-1. **The question is fundamentally flawed:**
-   Allah is not a "thing" that was created to need a creator.
-
-2. **Allah is the First:**
-   > "He is the First and the Last." (Al-Hadid 57:3)
-   
-   The Prophet ﷺ said: **"O Allah, You are the First, there is nothing before You."** (Sahih Muslim 2713)
-
-3. **Infinite regress is impossible:**
-   If every creator had a creator, nothing would have ever existed!
-
-4. **There must be a Necessary Being:**
-   There must be a being who exists by himself and needs no one.
-
----
-
-### Fourth doubt: "Science is enough, no need for religion!"
-
-**❌ The doubt:** "Science explains everything, no need for Allah!"
-
-**✅ The response:**
-
-1. **Science proves Allah's existence:**
-   The more science advances, the more miracles appear!
-
-2. **Science answers "how," not "why":**
-   Science tells how the apple falls, not why it exists.
-
-3. **Great scientists were believers:**
-   Newton, Einstein, Pasteur... believed in a Creator.
-
-4. **Science is limited:**
-   Science cannot explain the soul, consciousness, and the unseen.
-
----
-
-## 📜 Stories and Narrations
-
-### The story of the Bedouin and the innate proof
-
-A Bedouin was asked: **"How did you know your Lord?"**
-
-He replied: **"The camel droppings indicate the camel, the footprints indicate the walker. A sky with constellations, an earth with pathways, seas with waves — do they not indicate the Subtle, the All-Aware?!"**
-
----
-
-### The story of Abu Hanifa and the atheists
-
-Some people came to Imam Abu Hanifa to debate about Allah's existence.
-
-He said: **"Leave me, for I am pondering something amazing! I was told that a ship at sea, loaded with goods, goes and comes by itself, unloads its cargo by itself, without a captain!"**
-
-They said: **"No sane person would say that!"**
-
-He said: **"Then how does this immense universe function without a Manager?!"**
-
----
-
-### The story of Imam Ahmad and the heretic
-
-A heretic asked Imam Ahmad: **"What is the proof of Allah's existence?"**
-
-The Imam took an egg and said: **"This is an egg. Its shell is perfect, inside it there is white and yolk. From it comes out an animal that hears and sees, with beautiful colors... Tell me: who made this?"**
-
-The heretic remained silent!
-
----
-
-## 💎 Sayings of the Scholars
-
-### Shaykh al-Islam Ibn Taymiyyah رحمه الله
-
-> **"Knowledge of Allah is innate and necessary in people's souls. Only what comes upon it corrupts it."**
-
----
-
-### Imam Ibn al-Qayyim رحمه الله
-
-> **"In everything there is a sign for Him *** Indicating that He is One."**
-
----
-
-### Shaykh Ibn Uthaymin رحمه الله
-
-> **"The proofs of Allah's existence are very numerous. Only an arrogant person denies them."**
-
----
-
-### Shaykh Ibn Baz رحمه الله
-
-> **"The sound nature testifies to Allah's existence, the correct mind leads to it, and the revelation explains it."**
-
----
-
-## 🌟 Fruits of belief in Allah's existence
-
-1. **Tranquility of the heart**: ﴿Verily, in the remembrance of Allah do hearts find rest.﴾
-2. **Strength and steadfastness**: The believer is strong because Allah is with him
-3. **Guidance in life**: Allah guides those who believe in Him
-4. **True happiness**: No happiness without faith
-5. **Salvation in the Hereafter**: Faith is the cause of entering Paradise
-
----
-
-## Supplication
-
-> O Allah, make faith a sweetness in our hearts, make us love faith and beautify it in our hearts.
-> O Allah, show us the truth as truth and grant us to follow it, and show us falsehood as falsehood and grant us to avoid it.
-
-وَقُل رَّبِّ زِدْنِي عِلْمًا. 📖`
+## 🗺️ Mind Map: Lesson Summary
+
+| 🎯 Proof | 📋 What it shows | 📝 Text |
+|:---|:---|:---|
+| **🌱 THE FIṬRAH** | Everyone is born acknowledging his Creator | Ar-Rum 30, Al-Bukhari 1358, Muslim 2865 |
+| | Danger brings it back to the surface | Al-Ankabut 65, An-Nasa'i 4067 |
+| **🌌 THE UNIVERSE** | Signs outside and within | Fussilat 53, Al 'Imran 190, Al-Mulk 3 |
+| **🧠 REASON** | Nothing from nothing; no one creates himself | At-Tur 35-36, Muslim 12 |
+| **📜 THE MESSENGERS** | One message, inimitable Qur'an, miracles, answered supplication | Al-Anbiya' 25, Al-Isra' 88, Muslim 2800, Al-Bukhari 1013 |
+| **🛡️ THE DOUBTS** | Seeing Him in this world, chance, "who created Allah?" | Al-An'am 103, Al-Bukhari 3276, Al-Hadid 3 |`

@@ -1,493 +1,305 @@
 /**
  * Aqeedah - Lesson 001: Introduction and the Pillars of Faith
- * English Content
+ * English content — verified version (Qur'an, al-Bukhārī, Muslim, Ibn Mājah; al-Wābil aṣ-Ṣayyib)
  */
 
-export const content = `# 📜 Introduction to Islamic 'Aqeedah and the Pillars of Faith
+export const content = `# 📜 العَقِيدَة — Introduction to 'Aqīdah and the Pillars of Faith
+
+> Basra, a few decades after the death of the Prophet ﷺ. A man named Ma'bad al-Juhanī has begun to claim that there is no divine decree. Two young scholars, **Yaḥyā ibn Ya'mar** and **Ḥumayd ibn 'Abd ar-Raḥmān**, set out for pilgrimage with a single thought in mind: to find a Companion and ask him. In Madinah they spot **'Abd Allāh ibn 'Umar** entering the mosque. They walk on either side of him, one on his right and one on his left, and lay out the matter. Ibn 'Umar replies: *"If you meet those people, tell them that I am free of them and they are free of me. By the One by whom 'Abd Allāh ibn 'Umar swears, if one of them had gold equal to Mount Uḥud and spent it, Allah would not accept it from him until he believes in the decree."* Then he adds: *"My father, 'Umar ibn al-Khaṭṭāb, told me…"* (Muslim 8).
+
+---
+
+## 🕌 The Hadith of Jibrīl (حديث جبريل)
+
+### 🔷 Arabic text
+
+قَالَ عُمَرُ بْنُ الْخَطَّابِ رَضِيَ اللَّهُ عَنْهُ: **« بَيْنَمَا نَحْنُ عِنْدَ رَسُولِ اللَّهِ ذَاتَ يَوْمٍ إِذْ طَلَعَ عَلَيْنَا رَجُلٌ شَدِيدُ بَيَاضِ الثِّيَابِ شَدِيدُ سَوَادِ الشَّعَرِ لاَ يُرَى عَلَيْهِ أَثَرُ السَّفَرِ وَلاَ يَعْرِفُهُ مِنَّا أَحَدٌ »**
+
+وَقَالَ ﷺ: **« أَنْ تُؤْمِنَ بِاللَّهِ وَمَلاَئِكَتِهِ وَكُتُبِهِ وَرُسُلِهِ وَالْيَوْمِ الآخِرِ وَتُؤْمِنَ بِالْقَدَرِ خَيْرِهِ وَشَرِّهِ »** — مسلم 8
 
 <div class="scene-box">
 
-**🌙 PROLOGUE: The Day That Changed Everything**
+**👤 THE STRANGER IN WHITE**
 
-*Year 10 of Hijrah, the Mosque of Madinah. The Companions are seated around the Prophet ﷺ.*
+*'Umar narrates: "One day, while we were sitting with the Messenger of Allah ﷺ, a man appeared before us with intensely white clothes and intensely black hair. No trace of travel could be seen on him, and none of us knew him. He sat down facing the Prophet ﷺ, rested his knees against his knees and placed his hands on his thighs."*
 
-*Suddenly, a man with extremely white clothes and extremely black hair appears. No trace of travel is visible on him, and none of the Companions recognize him.*
+**The man:** "O Muhammad, tell me about Islam."
 
-*He sat facing the Prophet ﷺ, placed his knees against his knees, put his hands on his thighs, and began to ask...*
+**The Prophet ﷺ:** "Islam is that you testify that there is no deity but Allah and that Muhammad is the Messenger of Allah, that you establish the prayer, pay the zakāh, fast Ramadan, and make pilgrimage to the House if you are able to find a way to it."
 
-*After he departed, the Prophet ﷺ said:* **"That was Jibril who came to teach you your religion."**
+**The man:** "You have spoken the truth."
+
+*'Umar: "We were amazed at him: he asks him, and then confirms what he says!"*
+
+**The man:** "Tell me about faith (al-īmān)."
+
+**The Prophet ﷺ:** "That you believe in Allah, His angels, His Books, His messengers and the Last Day, and that you believe in the decree, its good and its evil."
+
+**The man:** "You have spoken the truth. Tell me about excellence (al-iḥsān)."
+
+**The Prophet ﷺ:** "That you worship Allah as though you see Him; for though you do not see Him, He sees you."
+
+**The man:** "Tell me about the Hour."
+
+**The Prophet ﷺ:** "The one asked about it knows no more than the one asking."
+
+**The man:** "Then tell me about its signs."
+
+**The Prophet ﷺ:** "That the slave-girl gives birth to her mistress, and that you see the barefoot, the naked, the destitute, the shepherds of sheep competing in the height of their buildings."
+
+*'Umar: "Then he left, and I stayed a long while. Then he said to me:"*
+
+**The Prophet ﷺ:** "O 'Umar, do you know who the questioner was?"
+
+**'Umar:** "Allah and His Messenger know best."
+
+**The Prophet ﷺ:** "That was Jibrīl: he came to teach you your religion."
+
+*(Muslim 8)*
 
 </div>
 
-## Why 'Aqeedah?
-
-<div class="scene-box">
-
-**🏗️ THE BUILDER'S METAPHOR**
-
-*Imagine an architect building a 100-story skyscraper. He designs the windows, chooses the furniture, plans the elevators...*
-
-*"What about the foundation?" someone asks.*
-
-*"Oh, we'll deal with that later!"*
-
-**What's going to happen?** 💥
-
-This is exactly what happens to those who neglect 'Aqeedah to focus only on practices.
-
-</div>
-
-**'Aqeedah is the foundation upon which everything in your life is built.**
-
-**'Aqeedah is the foundation upon which everything in your life is built.**
-
-Without it, worship becomes soulless movements, morality becomes meaningless rules, and life becomes a journey without a destination.
-
-> ﴿أَفَمَنْ أَسَّسَ بُنْيَانَهُ عَلَىٰ تَقْوَىٰ مِنَ اللَّهِ وَرِضْوَانٍ خَيْرٌ أَم مَّنْ أَسَّسَ بُنْيَانَهُ عَلَىٰ شَفَا جُرُفٍ هَارٍ فَانْهَارَ بِهِ فِي نَارِ جَهَنَّمَ﴾
-> "Is one who founded his building on righteousness from Allah and His approval better, or one who founded his building on the edge of a crumbling cliff which collapsed with him into the fire of Hell?" (At-Tawbah 9:109)
+> 💡 This hadith gathers the whole religion in three levels: **Islam** (outward deeds), **Īmān** (faith of the heart) and **Iḥsān** (worshipping Allah as though you see Him). This course is about the second level: **faith and its six pillars**.
 
 ---
 
-## What is 'Aqeedah?
+## 🔍 What Is 'Aqīdah? (التعريف)
 
-### Linguistic Definition
+### 📜 The word
 
-**Al-'Aqeedah** comes from "al-'aqd" (العَقْد) which means to tie, to bind firmly. You say: I tied the rope, meaning I fastened it securely.
+**Al-'aqīdah** (العَقِيدَة) comes from the root **'a-q-d** (عقد), "to tie, to bind". The Qur'an uses this root for the firmest bond between two people, the marriage contract (عُقْدَةَ النِّكَاحِ, Al-Baqarah : 235), and for the commitments one must keep:
 
-### Religious Definition
+> **﴿ يَا أَيُّهَا الَّذِينَ آمَنُوا أَوْفُوا بِالْعُقُودِ ﴾**
+> *"O you who have believed, fulfill [all] contracts."* [Al-Ma'idah : 1]
 
-It is **firm faith** that admits no doubt, in Allah, His angels, His books, His messengers, the Last Day, and in divine decree, both good and bad.
+### 📌 Its content
 
-It's not just information to memorize, but a **certainty that dwells in your heart** and translates into your life.
-
----
-
-## Why 'Aqeedah First?
-
-### 1️⃣ The First Thing the Prophets Called To
-
-Think about it... What is the first word every prophet said to his people?
-
-> ﴿وَلَقَدْ بَعَثْنَا فِي كُلِّ أُمَّةٍ رَّسُولًا أَنِ اعْبُدُوا اللَّهَ وَاجْتَنِبُوا الطَّاغُوتَ﴾
-> "And We certainly sent into every nation a messenger, saying: 'Worship Allah and avoid Taghut (false deities).'" (An-Nahl 16:36)
-
-Before prayer, before zakat, before everything: **know your Lord.**
-
-### 2️⃣ Thirteen Years in Makkah
-
-What was the Prophet ﷺ doing in Makkah for 13 years?
-
-The five daily prayers weren't made obligatory until the last year. Zakat, fasting, and Hajj weren't prescribed until Madinah.
-
-**13 full years to build 'aqeedah in the hearts.**
-
-This generation raised on 'aqeedah is the one that opened the world.
-
-### 3️⃣ The Questions of the Grave
-
-When a person is placed in their grave, they won't be asked: How many rak'at did you pray? How much did you give in charity?
-
-They will be asked:
-- **Who is your Lord?**
-- **What is your religion?**
-- **Who is your prophet?**
-
-Questions of 'aqeedah. Those who lived upon it will answer, and those who didn't know it will stammer.
-
-### 4️⃣ Condition for Acceptance of Deeds
-
-Allah ﷻ says:
-
-> ﴿وَمَن يَعْمَلْ مِنَ الصَّالِحَاتِ مِن ذَكَرٍ أَوْ أُنثَىٰ وَهُوَ مُؤْمِنٌ فَأُولَٰئِكَ يَدْخُلُونَ الْجَنَّةَ﴾
-> "And whoever does righteous deeds, whether male or female, while being a believer - those will enter Paradise." (An-Nisa 4:124)
-
-Notice the condition: **"while being a believer"**
-
-Good deeds without correct faith = scattered dust.
+'Aqīdah is what the heart **ties** firmly and never unties: what the Prophet ﷺ called, in the hadith of Jibrīl, **al-īmān**. To believe in Allah, His angels, His Books, His messengers, the Last Day, and the decree, its good and its evil (Muslim 8).
 
 ---
 
-## The Importance of Correct 'Aqeedah
+## 📚 Why Start with 'Aqīdah?
 
-### It Gives You Answers to Life's Big Questions
+### 1️⃣ It is the first call of every prophet
 
-Every human asks:
-- Where did I come from? ← **Allah created you**
-- Why am I here? ← **To worship Allah**
-- Where am I going? ← **To Allah, then Paradise or Hell**
+> **﴿ وَلَقَدْ بَعَثْنَا فِي كُلِّ أُمَّةٍ رَسُولًا أَنِ اعْبُدُوا اللَّهَ وَاجْتَنِبُوا الطَّاغُوتَ ﴾**
+> *"And We certainly sent into every nation a messenger, [saying], "Worship Allah and avoid Taghut.""* [An-Nahl : 36]
 
-'Aqeedah answers all these questions with absolute clarity.
+Noah's first words to his people:
 
-### It Grants You Tranquility in Life
+> **﴿ يَا قَوْمِ اعْبُدُوا اللَّهَ مَا لَكُمْ مِنْ إِلَٰهٍ غَيْرُهُ ﴾**
+> *"O my people, worship Allah; you have no deity other than Him."* [Al-A'raf : 59]
 
-> ﴿الَّذِينَ آمَنُوا وَتَطْمَئِنُّ قُلُوبُهُم بِذِكْرِ اللَّهِ ۗ أَلَا بِذِكْرِ اللَّهِ تَطْمَئِنُّ الْقُلُوبُ﴾
-> "Those who believe and whose hearts find rest in the remembrance of Allah. Verily, in the remembrance of Allah do hearts find rest." (Ar-Ra'd 13:28)
+### 2️⃣ It is what the Prophet ﷺ told Mu'ādh
 
-One who knows Allah doesn't fear the future, doesn't worry about provision, doesn't dread death.
+When he sent Mu'ādh ibn Jabal to Yemen, the Prophet ﷺ set the order of his teaching:
 
-### It Protects You from Deviation
+> **« إِنَّكَ تَقْدَمُ عَلَى قَوْمٍ أَهْلِ كِتَابٍ، فَلْيَكُنْ أَوَّلَ مَا تَدْعُوهُمْ إِلَيْهِ عِبَادَةُ اللَّهِ، فَإِذَا عَرَفُوا اللَّهَ فَأَخْبِرْهُمْ أَنَّ اللَّهَ قَدْ فَرَضَ عَلَيْهِمْ خَمْسَ صَلَوَاتٍ فِي يَوْمِهِمْ وَلَيْلَتِهِمْ »**
+> *"You are coming to a people of the Book. Let the first thing you call them to be the worship of Allah. Once they know Allah, inform them that Allah has prescribed five prayers for them in their day and night."*
+> — Al-Bukhari (1458), Muslim (19)
 
-In times of trials and doubts, a firm 'aqeedah is your **anchor** that keeps you stable.
+First **knowing Allah**, then the prayer.
 
-> ﴿يُثَبِّتُ اللَّهُ الَّذِينَ آمَنُوا بِالْقَوْلِ الثَّابِتِ فِي الْحَيَاةِ الدُّنْيَا وَفِي الْآخِرَةِ﴾
-> "Allah keeps firm those who believe, with the firm word, in worldly life and in the Hereafter." (Ibrahim 14:27)
+### 3️⃣ It is what the Qur'an revealed first
 
----
+A man from Iraq asked 'Ā'ishah to show him her copy of the Qur'an, to know in what order to recite it. She replied:
 
-## The Hadith of Jibril: The Constitution of the Religion
+> **« إِنَّمَا نَزَلَ أَوَّلَ مَا نَزَلَ مِنْهُ سُورَةٌ مِنَ الْمُفَصَّلِ فِيهَا ذِكْرُ الْجَنَّةِ وَالنَّارِ، حَتَّى إِذَا ثَابَ النَّاسُ إِلَى الإِسْلاَمِ نَزَلَ الْحَلاَلُ وَالْحَرَامُ، وَلَوْ نَزَلَ أَوَّلَ شَىْءٍ لاَ تَشْرَبُوا الْخَمْرَ لَقَالُوا لاَ نَدَعُ الْخَمْرَ أَبَدًا »**
+> *"What was revealed of it first was a surah of the Mufaṣṣal mentioning Paradise and the Fire. Then, when people had turned to Islam, the lawful and the unlawful were revealed. Had the first thing revealed been 'Do not drink wine', they would have said: 'We will never give up wine!'"*
+> — Al-Bukhari (4993)
 
-<div class="scene-box">
+The Prophet ﷺ remained **thirteen years in Makkah**, receiving revelation, before emigrating (al-Bukhārī 3902).
 
-**👼 THE HADITH OF JIBRIL**
+### 4️⃣ It is the question of the grave
 
-*From 'Umar ibn al-Khattāb رضي الله عنه:*
+> **﴿ يُثَبِّتُ اللَّهُ الَّذِينَ آمَنُوا بِالْقَوْلِ الثَّابِتِ فِي الْحَيَاةِ الدُّنْيَا وَفِي الْآخِرَةِ ﴾**
+> *"Allah keeps firm those who believe, with the firm word, in worldly life and in the Hereafter."* [Ibrahim : 27]
 
-*While we were sitting with the Messenger of Allah ﷺ one day, a man with extremely white clothes and extremely black hair appeared. No trace of travel was visible on him, and none of us recognized him.*
+The Prophet ﷺ explained this verse:
 
-*He sat facing the Prophet ﷺ, placed his knees against his knees, and put his hands on his thighs.*
+> **« نَزَلَتْ فِي عَذَابِ الْقَبْرِ فَيُقَالُ لَهُ مَنْ رَبُّكَ فَيَقُولُ رَبِّيَ اللَّهُ وَنَبِيِّيَ مُحَمَّدٌ »**
+> *"It was revealed about the punishment of the grave. He is asked: 'Who is your Lord?' He says: 'My Lord is Allah, and my Prophet is Muhammad.'"*
+> — Muslim (2871)
 
----
+In the grave, you are asked about your **faith**.
 
-**🔵 Jibril:** "O Muhammad, tell me about Islam."
+### 5️⃣ Without faith, deeds weigh nothing
 
-**🟢 The Prophet ﷺ:** **"Islam is to testify that there is no god but Allah and that Muhammad is the Messenger of Allah, to establish the prayer, to give zakāt, to fast Ramadan, and to perform pilgrimage if you are able."**
+> **﴿ وَمَنْ يَعْمَلْ مِنَ الصَّالِحَاتِ مِنْ ذَكَرٍ أَوْ أُنْثَىٰ وَهُوَ مُؤْمِنٌ فَأُولَٰئِكَ يَدْخُلُونَ الْجَنَّةَ ﴾**
+> *"And whoever does righteous deeds, whether male or female, while being a believer - those will enter Paradise"* [An-Nisa : 124]
 
-**🔵 Jibril:** "You have spoken the truth. Tell me about faith (Iman)."
+And Allah says, in a hadith qudsī:
 
-**🟢 The Prophet ﷺ:** **"It is to believe in Allah, His angels, His books, His messengers, the Last Day, and to believe in divine decree, both the good and the bad."**
-
-**🔵 Jibril:** "You have spoken the truth. Tell me about excellence (Ihsan)."
-
-**🟢 The Prophet ﷺ:** **"It is to worship Allah as if you see Him, for if you do not see Him, He surely sees you."**
-
-**🔵 Jibril:** "Tell me about the Hour."
-
-**🟢 The Prophet ﷺ:** **"The one being asked knows no more than the one asking."**
-
-**🔵 Jibril:** "Tell me about its signs."
-
-**🟢 The Prophet ﷺ:** **"When the slave woman gives birth to her mistress, and when you see barefoot, naked, destitute shepherds competing in building tall structures."**
+> **« أَنَا أَغْنَى الشُّرَكَاءِ عَنِ الشِّرْكِ مَنْ عَمِلَ عَمَلاً أَشْرَكَ فِيهِ مَعِي غَيْرِي تَرَكْتُهُ وَشِرْكَهُ »**
+> *"I am the One who most dispenses with partnership. Whoever does a deed in which he associates another with Me, I leave him and his partnership."*
+> — Muslim (2985)
 
 ---
 
-*Then he departed. After a while, the Prophet ﷺ said to me:*
+## 🏗️ The Six Pillars of Faith (أركان الإيمان)
 
-**🟢 The Prophet ﷺ:** "O 'Umar, do you know who the questioner was?"
+1. 🔷 **Faith in Allah** — His existence, His lordship, His divinity, His names and attributes
+2. 👼 **Faith in the angels**
+3. 📖 **Faith in the Books**
+4. 🕌 **Faith in the messengers**
+5. ⚖️ **Faith in the Last Day**
+6. 📜 **Faith in the decree**, its good and its evil
 
-**🟡 'Umar:** "Allah and His Messenger know best."
+> 📌 The next five lessons lay the foundations: the sources of belief, the proofs of Allah's existence, Tawḥīd, the traits of authentic belief and the causes of deviation. Each pillar is then studied in detail in the course **"Deepening Faith — Level 2"**.
 
-**🟢 The Prophet ﷺ:** **"That was Jibril, who came to teach you your religion."**
+### 📖 The proofs from the Qur'an
 
-*(Sahih Muslim 8)*
+> **﴿ آمَنَ الرَّسُولُ بِمَا أُنْزِلَ إِلَيْهِ مِنْ رَبِّهِ وَالْمُؤْمِنُونَ ۚ كُلٌّ آمَنَ بِاللَّهِ وَمَلَائِكَتِهِ وَكُتُبِهِ وَرُسُلِهِ ﴾**
+> *"The Messenger has believed in what was revealed to him from his Lord, and [so have] the believers. All of them have believed in Allah and His angels and His books and His messengers"* [Al-Baqarah : 285]
 
-</div>
+> **﴿ وَمَنْ يَكْفُرْ بِاللَّهِ وَمَلَائِكَتِهِ وَكُتُبِهِ وَرُسُلِهِ وَالْيَوْمِ الْآخِرِ فَقَدْ ضَلَّ ضَلَالًا بَعِيدًا ﴾**
+> *"And whoever disbelieves in Allah, His angels, His books, His messengers, and the Last Day has certainly gone far astray."* [An-Nisa : 136]
 
----
-
-## The Six Pillars of Faith
-
-### Overview
-
-1. 🔷 **Belief in Allah** — Tawhid in its three forms → *Lessons 2-4*
-2. 👼 **Belief in Angels** — Honored creatures of light → *Lesson 5*
-3. 📖 **Belief in Books** — The Quran and previous scriptures → *Lesson 6*
-4. 🕌 **Belief in Messengers** — From Adam to Muhammad ﷺ → *Lesson 7*
-5. ⚖️ **Belief in the Last Day** — Resurrection, Judgment, Paradise and Hell → *Lesson 8*
-6. 📜 **Belief in Divine Decree** — Allah's knowledge, writing, will and creation → *Lesson 9*
-
-### Quranic Evidence
-
-> ﴿آمَنَ الرَّسُولُ بِمَا أُنزِلَ إِلَيْهِ مِن رَّبِّهِ وَالْمُؤْمِنُونَ ۚ كُلٌّ آمَنَ بِاللَّهِ وَمَلَائِكَتِهِ وَكُتُبِهِ وَرُسُلِهِ لَا نُفَرِّقُ بَيْنَ أَحَدٍ مِّن رُّسُلِهِ﴾
-> "The Messenger has believed in what was revealed to him from his Lord, and so have the believers. All of them have believed in Allah and His angels and His books and His messengers, saying: 'We make no distinction between any of His messengers.'" (Al-Baqara 2:285)
-
-> ﴿لَّيْسَ الْبِرَّ أَن تُوَلُّوا وُجُوهَكُمْ قِبَلَ الْمَشْرِقِ وَالْمَغْرِبِ وَلَٰكِنَّ الْبِرَّ مَنْ آمَنَ بِاللَّهِ وَالْيَوْمِ الْآخِرِ وَالْمَلَائِكَةِ وَالْكِتَابِ وَالنَّبِيِّينَ﴾
-> "Righteousness is not that you turn your faces toward the east or the west, but true righteousness is in one who believes in Allah, the Last Day, the Angels, the Book, and the Prophets." (Al-Baqara 2:177)
+> **﴿ إِنَّا كُلَّ شَيْءٍ خَلَقْنَاهُ بِقَدَرٍ ﴾**
+> *"Indeed, all things We created with predestination."* [Al-Qamar : 49]
 
 ---
 
-## What Does "Iman" (Faith) Mean?
+## 🔍 What Does "Believing" Mean? (معنى الإيمان)
 
-### It's Not Just Knowledge
+### 📌 Knowing is not enough
 
-Iblis (Satan) knows that Allah exists, but he is not a believer.
+Pharaoh's people saw the signs of Moses. Allah says of them:
 
-Pharaoh knew the truth:
-> ﴿قَالَ لَقَدْ عَلِمْتَ مَا أَنزَلَ هَٰؤُلَاءِ إِلَّا رَبُّ السَّمَاوَاتِ وَالْأَرْضِ بَصَائِرَ﴾
-> "He said: 'You already know that none has sent these down except the Lord of the heavens and the earth as clear proofs.'" (Al-Isra 17:102)
+> **﴿ وَجَحَدُوا بِهَا وَاسْتَيْقَنَتْهَا أَنْفُسُهُمْ ظُلْمًا وَعُلُوًّا ﴾**
+> *"And they rejected them, while their [inner] selves were convinced thereof, out of injustice and haughtiness."* [An-Naml : 14]
 
-But he didn't believe.
+Abū Ṭālib, the Prophet's uncle ﷺ, had protected him all his life. On his deathbed, the Prophet ﷺ pleaded with him:
 
-### True Faith
+> **« أَىْ عَمِّ، قُلْ لاَ إِلَهَ إِلاَّ اللَّهُ، كَلِمَةً أُحَاجُّ لَكَ بِهَا عِنْدَ اللَّهِ »**
+> *"O my uncle, say 'Lā ilāha illā Allāh', a word by which I will plead for you before Allah."*
+> — Al-Bukhari (3884)
 
-**Faith = belief of the heart + affirmation of the tongue + actions of the limbs**
+Abū Jahl and 'Abd Allāh ibn Abī Umayyah said to him: "Will you turn away from the religion of 'Abd al-Muṭṭalib?" They kept talking to him until his last words were: **"Upon the religion of 'Abd al-Muṭṭalib."**
 
-- **The heart**: believes, loves, fears, and hopes
-- **The tongue**: pronounces the two testimonies and remembers Allah
-- **The limbs**: act according to what pleases Allah
+### 📌 Word, deed and heart
 
----
+> **« الإِيمَانُ بِضْعٌ وَسَبْعُونَ أَوْ بِضْعٌ وَسِتُّونَ شُعْبَةً فَأَفْضَلُهَا قَوْلُ لاَ إِلَهَ إِلاَّ اللَّهُ وَأَدْنَاهَا إِمَاطَةُ الأَذَى عَنِ الطَّرِيقِ وَالْحَيَاءُ شُعْبَةٌ مِنَ الإِيمَانِ »**
+> *"Faith has seventy-some or sixty-some branches. The best of them is saying 'Lā ilāha illā Allāh', the least of them is removing something harmful from the road, and modesty is a branch of faith."*
+> — Muslim (35)
 
-## Our Journey in This Course
+In this one hadith, faith is **a word** (saying lā ilāha illā Allāh), **a deed** (removing what harms) and **a state of the heart** (modesty). Al-Bukhārī titled the first chapter of his Book of Faith: *"It is word and deed, and it increases and decreases"* (Ṣaḥīḥ al-Bukhārī, Book of Faith, chapter 1). Allah says:
 
-We will navigate together through the depths of these six pillars:
-
-1. **Tawhid** in its three forms (Rububiyyah, Uluhiyyah, Asma wa Sifat)
-2. The fascinating world of the **Angels**
-3. The **Heavenly Books** with the Quran as the seal
-4. The stories of the **Prophets** and their lessons
-5. The extraordinary events of the **Last Day**
-6. The wisdom of **Divine Decree** and its secrets
-
-Every lesson is built upon evidence from **the Quran and authentic Sunnah only**.
+> **﴿ إِنَّمَا الْمُؤْمِنُونَ الَّذِينَ إِذَا ذُكِرَ اللَّهُ وَجِلَتْ قُلُوبُهُمْ وَإِذَا تُلِيَتْ عَلَيْهِمْ آيَاتُهُ زَادَتْهُمْ إِيمَانًا ﴾**
+> *"The believers are only those who, when Allah is mentioned, their hearts become fearful, and when His verses are recited to them, it increases them in faith"* [Al-Anfal : 2]
 
 ---
 
-## 🛡️ Refutation of Doubts (الشُّبُهات والرد عليها)
+## 🛡️ Three Questions We Often Hear
 
-### First Doubt: "Aqeedah Divides Muslims"
+### ❓ "Being a good person is enough"
 
-**❌ The Doubt:** Some say: "Why study Aqeedah? It divides the Ummah and creates conflicts!"
+'Ā'ishah asked the Prophet ﷺ: "O Messenger of Allah, Ibn Jud'ān, in the time of ignorance, used to keep ties of kinship and feed the poor. Will that benefit him?" He replied:
 
-**✅ The Refutation:**
+> **« لاَ يَنْفَعُهُ إِنَّهُ لَمْ يَقُلْ يَوْمًا رَبِّ اغْفِرْ لِي خَطِيئَتِي يَوْمَ الدِّينِ »**
+> *"It will not benefit him: not for a single day did he say, 'My Lord, forgive me my sin on the Day of Recompense.'"*
+> — Muslim (214)
 
-1. **Correct Aqeedah unifies, it doesn't divide:**
-   > ﴿وَاعْتَصِمُوا بِحَبْلِ اللَّهِ جَمِيعًا وَلَا تَفَرَّقُوا﴾
-   > "And hold firmly to the rope of Allah all together and do not become divided." [Āl-'Imrān: 103]
-   
-   The rope of Allah is His religion and His correct Aqeedah.
+> **﴿ وَقَدِمْنَا إِلَىٰ مَا عَمِلُوا مِنْ عَمَلٍ فَجَعَلْنَاهُ هَبَاءً مَنْثُورًا ﴾**
+> *"And We will regard what they have done of deeds and make them as dust dispersed."* [Al-Furqan : 23]
 
-2. **Division comes from abandoning correct Aqeedah:**
-   Imam Malik رحمه الله said: *"Nothing will reform the end of this Ummah except what reformed its beginning."*
+### ❓ "Studying 'aqīdah divides Muslims"
 
-3. **The Companions united upon one Aqeedah** and were the greatest generation.
+It is the opposite: the Prophet ﷺ linked unity to worshipping Allah alone.
 
----
+> **« إِنَّ اللَّهَ يَرْضَى لَكُمْ ثَلاَثًا ... فَيَرْضَى لَكُمْ أَنْ تَعْبُدُوهُ وَلاَ تُشْرِكُوا بِهِ شَيْئًا وَأَنْ تَعْتَصِمُوا بِحَبْلِ اللَّهِ جَمِيعًا وَلاَ تَفَرَّقُوا »**
+> *"Allah is pleased with three things for you… He is pleased for you that you worship Him without associating anything with Him, and that you hold firmly to the rope of Allah all together and do not become divided."*
+> — Muslim (1715)
 
-### Second Doubt: "It's Enough to Be a Good Person"
+> **﴿ وَاعْتَصِمُوا بِحَبْلِ اللَّهِ جَمِيعًا وَلَا تَفَرَّقُوا ﴾**
+> *"And hold firmly to the rope of Allah all together and do not become divided."* [Al 'Imran : 103]
 
-**❌ The Doubt:** "The important thing is to have a good heart, no need to study Aqeedah!"
+### ❓ "How can I believe in what I do not see?"
 
-**✅ The Refutation:**
+Belief in the unseen is precisely the first quality of the God-fearing that the Qur'an mentions:
 
-1. **Deeds without correct Aqeedah are not accepted:**
-   > ﴿وَقَدِمْنَا إِلَىٰ مَا عَمِلُوا مِنْ عَمَلٍ فَجَعَلْنَاهُ هَبَاءً مَّنثُورًا﴾
-   > "And We will regard what they have done of deeds and make them as dust dispersed." [Al-Furqān: 23]
+> **﴿ الَّذِينَ يُؤْمِنُونَ بِالْغَيْبِ ﴾**
+> *"Who believe in the unseen"* [Al-Baqarah : 3]
 
-2. **Hadith of the Prophet ﷺ:**
-   > « مَنْ عَمِلَ عَمَلًا لَيْسَ عَلَيْهِ أَمْرُنَا فَهُوَ رَدٌّ »
-   > "Whoever does an action that is not in accordance with our matter, it will be rejected." (Sahih Muslim 1718)
+And the One who informs us of this unseen is Allah:
 
-3. **Example:** Abu Talib, the uncle of the Prophet ﷺ, defended and protected him, but he died upon polytheism and it did not benefit him.
-
----
-
-### Third Doubt: "Worldly Sciences Are More Important in Our Era"
-
-**❌ The Doubt:** "We are in the age of technology, worldly sciences are the priority!"
-
-**✅ The Refutation:**
-
-1. **Worldly knowledge is useful but not sufficient:**
-   > ﴿يَعْلَمُونَ ظَاهِرًا مِّنَ الْحَيَاةِ الدُّنْيَا وَهُمْ عَنِ الْآخِرَةِ هُمْ غَافِلُونَ﴾
-   > "They know what is apparent of the worldly life, but they are heedless of the Hereafter." [Ar-Rūm: 7]
-
-2. **Qarun** was the richest and most knowledgeable in chemistry:
-   > ﴿فَخَسَفْنَا بِهِ وَبِدَارِهِ الْأَرْضَ﴾
-   > "So We caused the earth to swallow him and his home." [Al-Qasas: 81]
-
-3. **Combining both sciences is possible** and Islam encourages it.
+> **﴿ وَمَنْ أَصْدَقُ مِنَ اللَّهِ حَدِيثًا ﴾**
+> *"And who is more truthful than Allah in statement."* [An-Nisa : 87]
 
 ---
 
-### Fourth Doubt: "I Cannot Understand the Unseen"
+## 📜 They Held Firm
 
-**❌ The Doubt:** "How can I believe in what I cannot see? The angels, Paradise, Hell..."
+### 🔥 Bilāl: "Aḥad, Aḥad"
 
-**✅ The Refutation:**
+'Abd Allāh ibn Mas'ūd relates that the first to make their Islam public were seven: the Messenger of Allah ﷺ, Abū Bakr, 'Ammār and his mother Sumayyah, Ṣuhayb, Bilāl and al-Miqdād. Allah protected the Prophet ﷺ through his uncle Abū Ṭālib, and Abū Bakr through his clan. As for the others, the polytheists seized them, dressed them in coats of iron mail and exposed them to the burning sun. All of them ended up conceding what they demanded, except one:
 
-1. **The unseen is the sign of true faith:**
-   > ﴿الَّذِينَ يُؤْمِنُونَ بِالْغَيْبِ﴾
-   > "Those who believe in the unseen." [Al-Baqarah: 3]
+> **« إِلاَّ بِلاَلاً فَإِنَّهُ قَدْ هَانَتْ عَلَيْهِ نَفْسُهُ فِي اللَّهِ وَهَانَ عَلَى قَوْمِهِ فَأَخَذُوهُ فَأَعْطَوْهُ الْوِلْدَانَ فَجَعَلُوا يَطُوفُونَ بِهِ فِي شِعَابِ مَكَّةَ وَهُوَ يَقُولُ أَحَدٌ أَحَدٌ »**
+> *"…except Bilāl: his own life no longer mattered to him, for the sake of Allah, and he no longer mattered to his clan. They handed him over to the children, who dragged him around the ravines of Makkah, while he kept saying: 'Aḥad, Aḥad' (One, One)."*
+> — Ibn Majah (150)
 
-2. **You believe in invisible things every day:**
-   - Have you seen your brain? Yet you believe in its existence.
-   - Have you seen electricity? Yet you believe in it.
-   - Have you seen your distant ancestors? Yet you believe in their existence.
+### ⏳ Khabbāb: "But you are in a hurry"
 
-3. **Allah informed us about the unseen** and He is the Truthful:
-   > ﴿وَمَنْ أَصْدَقُ مِنَ اللَّهِ حَدِيثًا﴾
-   > "And who is more truthful than Allah in statement?" [An-Nisā': 87]
+Khabbāb ibn al-Aratt and his companions came to complain to the Prophet ﷺ, who was resting on his cloak in the shade of the Ka'bah: "Will you not ask for victory for us? Will you not pray to Allah for us?" He replied:
 
----
+> **« كَانَ الرَّجُلُ فِيمَنْ قَبْلَكُمْ يُحْفَرُ لَهُ فِي الأَرْضِ فَيُجْعَلُ فِيهِ، فَيُجَاءُ بِالْمِنْشَارِ، فَيُوضَعُ عَلَى رَأْسِهِ فَيُشَقُّ بِاثْنَتَيْنِ، وَمَا يَصُدُّهُ ذَلِكَ عَنْ دِينِهِ »**
+> *"Among those before you, a pit would be dug in the earth for a man and he would be placed in it; then a saw would be brought, placed on his head, and he would be split in two; and that would not turn him away from his religion."*
+> — Al-Bukhari (3612)
 
-## 📜 Stories and Traditions from the Righteous Predecessors
+And he concluded: **"By Allah, He will complete this matter… but you are in a hurry."**
 
-### The Story of Bilal's Steadfastness رضي الله عنه
+### 🏰 Ibn Taymiyyah in the citadel of Damascus
 
-<div class="scene-box">
+Ibn al-Qayyim relates that his teacher Ibn Taymiyyah once said to him:
 
-Bilal ibn Rabah was an Abyssinian slave tortured under the scorching sun of Makkah...
+**"What can my enemies do to me? My paradise and my garden are in my chest: wherever I go, they are with me and never leave me. My imprisonment is a retreat, my execution would be martyrdom, and my exile from my land a journey."**
 
-**Umayyah ibn Khalaf** would take him out at midday, place a huge boulder on his chest and say: "You will remain like this until you die or deny Muhammad!"
+And another time: **"The prisoner is the one whose heart is held back from his Lord, and the captive is the one captured by his desires."** When he was taken into the citadel and found himself behind its walls, he looked at them and recited:
 
-And Bilal would only repeat: **"Ahad... Ahad"** (One... One)
+> **﴿ فَضُرِبَ بَيْنَهُمْ بِسُورٍ لَهُ بَابٌ بَاطِنُهُ فِيهِ الرَّحْمَةُ وَظَاهِرُهُ مِنْ قِبَلِهِ الْعَذَابُ ﴾**
+> *"And a wall will be placed between them with a door, its interior containing mercy, but on the outside of it is torment."* [Al-Hadid : 13]
 
-**🎯 Lesson:** Aqeedah firmly rooted in the heart gives its possessor a strength that surpasses all torture.
+Ibn al-Qayyim adds: *"Allah knows that I never saw anyone whose life was happier than his."* (Ibn al-Qayyim, *al-Wābil aṣ-Ṣayyib*)
 
-</div>
+> 🎯 **Lesson:** a faith firmly tied in the heart gives a strength that nothing breaks.
 
 ---
 
-### The Story of Rab'i ibn 'Amir رضي الله عنه
-
-<div class="scene-box">
-
-He entered upon Rustum, the commander of the Persians, who asked him: **"What has brought you?"**
-
-Rab'i replied:
-> **"Allah has sent us to bring whoever He wills from the worship of servants to the worship of the Lord of servants, from the narrowness of this world to its vastness, and from the injustice of religions to the justice of Islam."**
-
-**🎯 Lesson:** Correct understanding of Aqeedah gives its possessor clarity of vision and a mission in life.
-
-</div>
-
----
-
-### The Story of Imam Ahmad During the Trial
-
-<div class="scene-box">
-
-During the fitnah of the creation of the Quran, Imam Ahmad ibn Hanbal was whipped and imprisoned for years...
-
-He was whipped until he fainted, then he would regain consciousness and say: **"Bring me evidence from the Book of Allah or the Sunnah of His Messenger!"**
-
-Someone asked him: "How did you endure?"
-
-He said: **"When I was stripped for the whipping, a prisoner gave me his waist-wrap and said: O Abu 'Abdillah, I was whipped twice for fornication, so be patient for the Sunnah!"**
-
-Imam Ahmad said: **"That was the statement that gave me the most strength."**
-
-**🎯 Lesson:** Steadfastness upon correct Aqeedah is a trust that deserves sacrifice.
-
-</div>
-
----
-
-### The Story of Shaykh al-Islam Ibn Taymiyyah in Prison
-
-<div class="scene-box">
-
-When Shaykh al-Islam Ibn Taymiyyah was imprisoned in the citadel of Damascus, he said:
-
-> **"What can my enemies do to me? My paradise and my garden are in my heart, wherever I go they are with me, they never leave me. My imprisonment is seclusion, my death is martyrdom, and my expulsion from my land is a journey!"**
-
-He also said:
-
-> **"The prisoner is the one whose heart is imprisoned from his Lord, and the captive is the one whom his desires have captured."**
-
-**🎯 Lesson:** One whose heart is filled with the knowledge of Allah, nothing can harm him.
-
-</div>
-
----
-
-## 💎 Statements of Scholars on the Importance of Aqeedah
-
-### Imam Abu Hanifa رحمه الله (150H)
-
-> **"Understanding the Deen is better than understanding legal rulings, and for a man to understand how to worship his Lord is better for him than accumulating much knowledge."**
-
----
-
-### Imam Ash-Shafi'i رحمه الله (204H)
-
-> **"I believed in Allah and in what came from Allah according to what Allah intended, and I believed in the Messenger of Allah and in what came from the Messenger of Allah according to what the Messenger of Allah intended."**
-
----
-
-### Imam Ahmad ibn Hanbal رحمه الله (241H)
-
-He was asked: What is knowledge?
-
-He replied: **"Knowledge is: Lā ilāha illa Allah."**
-
----
-
-### Imam Ibn Al-Qayyim رحمه الله (751H)
-
-> **"In the heart there is a scattering that only turning to Allah can gather, a loneliness that only intimacy with Him can dispel, a sadness that only the joy of knowing Him and dealing sincerely with Him can remove, and an anxiety that only fleeing to Him can calm."**
-
----
-
-### Shaykh Muhammad ibn 'Abd al-Wahhab رحمه الله (1206H)
-
-> **"Know that Tawheed is to single out Allah alone for worship, and this is the religion of all the Messengers whom Allah sent to His servants."**
-
----
-
-### Shaykh Ibn Baz رحمه الله (1420H)
-
-> **"Correct Aqeedah is the foundation upon which the religion is built, and righteous deeds are not accepted except with it. Therefore, the Muslim must give it the utmost care."**
-
----
-
-## 📿 Hadiths on the Merit of Knowledge of Aqeedah
-
-### Hadith of Mu'awiyah رضي الله عنه
-
-The Messenger of Allah ﷺ said:
+## 📿 The Merit of This Knowledge
 
 > **« مَنْ يُرِدِ اللَّهُ بِهِ خَيْرًا يُفَقِّهْهُ فِي الدِّينِ »**
-> "Whoever Allah wants good for, He gives him understanding of the religion." (Sahih al-Bukhari 71, Sahih Muslim 1037)
+> *"When Allah wants good for someone, He gives him understanding of the religion."*
+> — Al-Bukhari (71), Muslim (1037)
 
-Understanding the religion begins with Aqeedah before anything else.
+> **« مَنْ مَاتَ وَهُوَ يَعْلَمُ أَنَّهُ لاَ إِلَهَ إِلاَّ اللَّهُ دَخَلَ الْجَنَّةَ »**
+> *"Whoever dies knowing that there is no deity but Allah enters Paradise."*
+> — Muslim (26)
 
----
-
-### Hadith of Abu Hurayrah رضي الله عنه
-
-The Messenger of Allah ﷺ said:
-
-> **« الإِيمَانُ بِضْعٌ وَسَبْعُونَ شُعْبَةً، أَعْلَاهَا قَوْلُ لاَ إِلَهَ إِلاَّ اللَّهُ، وَأَدْنَاهَا إِمَاطَةُ الأَذَى عَنِ الطَّرِيقِ »**
-> "Faith has sixty-odd or seventy-odd branches, the highest of which is the saying Lā ilāha illa Allah, and the lowest of which is removing something harmful from the road." (Sahih Muslim 35)
-
-The highest branch of faith: **the word of Tawheed** — which is the foundation of Aqeedah.
+> **« فَإِنَّ اللَّهَ قَدْ حَرَّمَ عَلَى النَّارِ مَنْ قَالَ لاَ إِلَهَ إِلاَّ اللَّهُ، يَبْتَغِي بِذَلِكَ وَجْهَ اللَّهِ »**
+> *"Allah has forbidden the Fire to whoever says 'Lā ilāha illā Allāh', seeking thereby the Face of Allah."*
+> — Al-Bukhari (425), Muslim (33)
 
 ---
 
-### Hadith of 'Itban ibn Malik رضي الله عنه
+## 🤲 Supplication
 
-The Messenger of Allah ﷺ said:
+> **﴿ رَبَّنَا لَا تُزِغْ قُلُوبَنَا بَعْدَ إِذْ هَدَيْتَنَا وَهَبْ لَنَا مِنْ لَدُنْكَ رَحْمَةً ۚ إِنَّكَ أَنْتَ الْوَهَّابُ ﴾**
+> *"Our Lord, let not our hearts deviate after You have guided us and grant us from Yourself mercy. Indeed, You are the Bestower."* [Al 'Imran : 8]
 
-> **« إِنَّ اللَّهَ حَرَّمَ عَلَى النَّارِ مَنْ قَالَ: لاَ إِلَهَ إِلاَّ اللَّهُ، يَبْتَغِي بِذَلِكَ وَجْهَ اللَّهِ »**
-> "Verily Allah has forbidden the Fire for whoever says Lā ilāha illa Allah, seeking thereby the Face of Allah." (Sahih al-Bukhari 415, Sahih Muslim 33)
-
----
-
-## Supplication
-
-> O Allah, show us the truth as truth and grant us to follow it, and show us falsehood as falsehood and grant us to avoid it.
-> O Allah, teach us what benefits us, let us benefit from what You have taught us, and increase us in knowledge.
-> My Lord, increase me in knowledge. 📖
+> **﴿ وَقُلْ رَبِّ زِدْنِي عِلْمًا ﴾**
+> *"and say, "My Lord, increase me in knowledge.""* [Ta-Ha : 114]
 
 ---
 
-## 🗺️ Mind Map: Summary of the Lesson
+## 🗺️ Mind Map: Lesson Summary
 
-| 🎯 Main Concept | 📋 Elements | 📝 Details |
+| 🎯 Concept | 📋 Element | 📝 Proof |
 |:---|:---|:---|
-| **🔷 AQEEDAH** | 📖 Meaning | Firm belief without doubt |
-| | ⚖️ Importance | Foundation of Islam |
-| | 🔑 Source | Quran & Authentic Sunnah |
-| **🏛️ THE 6 PILLARS OF FAITH** | 1️⃣ Allah | Existence, Lordship, Divinity, Names & Attributes |
-| | 2️⃣ Angels | Creatures of light, obey Allah |
-| | 3️⃣ Books | Torah, Gospel, Psalms, Quran |
-| | 4️⃣ Messengers | From Adam to Muhammad ﷺ |
-| | 5️⃣ Last Day | Resurrection, Judgment, Paradise, Hell |
-| | 6️⃣ Divine Decree | Knowledge, Writing, Will, Creation |
-| **📜 HADITH OF JIBRIL** | 📍 Place | Gathering of Companions with Prophet ﷺ |
-| | ❓ Questions | Islam, Iman, Ihsan, the Hour |
-| | 🎯 Purpose | "To teach you your religion" |
-| **💡 WHAT IS FAITH?** | ❌ Not just | Simple knowledge |
-| | ✅ But | Heart + Tongue + Limbs |
-| | 🔍 Example | Iblis knows but doesn't believe |`
+| **🔷 'AQĪDAH** | What the heart ties firmly | Root 'a-q-d (Al-Ma'idah 1) |
+| | The first call of the prophets | An-Nahl 36, Al-A'raf 59 |
+| | Before the prayer | Al-Bukhari 1458, Muslim 19 |
+| **🏛️ THE 6 PILLARS** | Allah, angels, Books, messengers, Last Day, decree | Muslim 8, Al-Baqarah 285 |
+| **📜 HADITH OF JIBRĪL** | Islam, Īmān, Iḥsān, the Hour and its signs | Muslim 8 |
+| **💡 FAITH** | Word, deed and heart | Muslim 35 |
+| | Increases and decreases | Al-Anfal 2 |
+| | Knowing is not enough | An-Naml 14, Al-Bukhari 3884 |`

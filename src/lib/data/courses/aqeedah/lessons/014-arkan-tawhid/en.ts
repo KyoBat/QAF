@@ -1,312 +1,224 @@
 /**
- * Aqeedah - Lesson 014: Pillars and Categories of Tawhid
- * English Content - Narrative and Immersive Style
+ * Aqeedah - Lesson 014: The Pillars and Categories of Tawhid
+ * English content — verified version (Qur'an, al-Bukhārī, Muslim; Ibn Baṭṭah, al-Ibānah al-Kubrā)
  */
 
 export const content = `# 🌟 The Pillars and Categories of Tawhid — أقسام التوحيد الثلاثة
 
-> *"Tawhid is the treasure for which the Prophets were sent, the Books were revealed, and the swords of Jihad were drawn. It is the right of Allah upon His servants."*
+> A road in Madinah. The Prophet ﷺ rides a donkey named **'Ufayr**; behind him, riding pillion, is the young **Mu'ādh ibn Jabal**. The Prophet ﷺ turns to him and asks him a question: *"O Mu'ādh, do you know what the right of Allah over His servants is, and what the right of the servants over Allah is?"* Mu'ādh answers: *"Allah and His Messenger know best."* (al-Bukhārī 2856).
 
 ---
 
-## 📖 Prologue: The Supreme Right of Allah
+## 💠 The Right of Allah over His Servants
 
-<div class="scene-box">
+> **« فَإِنَّ حَقَّ اللَّهِ عَلَى الْعِبَادِ أَنْ يَعْبُدُوهُ وَلاَ يُشْرِكُوا بِهِ شَيْئًا، وَحَقَّ الْعِبَادِ عَلَى اللَّهِ أَنْ لاَ يُعَذِّبَ مَنْ لاَ يُشْرِكُ بِهِ شَيْئًا »**
+> *"The right of Allah over the servants is that they worship Him without associating anything with Him; and the right of the servants over Allah is that He does not punish whoever associates nothing with Him."*
+> — Al-Bukhari (2856), Muslim (30)
 
-**💠 THE QUESTION OF MU'ĀDH**
+Mu'ādh asked: "O Messenger of Allah, shall I not give this good news to the people?" He replied: **"Do not tell them, lest they rely on it"** (and neglect good deeds).
 
-*The Prophet ﷺ was riding a mount, with Mu'ādh ibn Jabal رضي الله عنه behind him. The Prophet ﷺ turned and asked:*
-
-**The Prophet ﷺ:** "O Mu'ādh! Do you know what is the right of Allah upon His servants?"
-
-**Mu'ādh:** "Allah and His Messenger know best."
-
-**The Prophet ﷺ:** **"حَقُّ اللَّهِ عَلَى الْعِبَادِ أَنْ يَعْبُدُوهُ وَلَا يُشْرِكُوا بِهِ شَيْئًا"**
-*"The right of Allah upon His servants is that they worship Him and associate nothing with Him."*
-
-**The Prophet ﷺ:** "And do you know what is the right of the servants upon Allah if they do that?"
-
-**Mu'ādh:** "Allah and His Messenger know best."
-
-**The Prophet ﷺ:** **"أَنْ لَا يُعَذِّبَهُمْ"** — *"That He does not punish them."*
-> (Sahih Bukhari 2856, Sahih Muslim 30)
-
-</div>
-
-Allah ﷻ says:
-
-> **﴿قُلْ هُوَ اللَّهُ أَحَدٌ ۝ اللَّهُ الصَّمَدُ ۝ لَمْ يَلِدْ وَلَمْ يُولَدْ ۝ وَلَمْ يَكُن لَهُ كُفُوًا أَحَدٌ﴾**
-> *"Say: 'He is Allah, the One. Allah, the Eternal Refuge. He neither begets nor is born. Nor is there to Him any equivalent.'"* [Al-Ikhlās: 1-4]
+> **﴿ قُلْ هُوَ اللَّهُ أَحَدٌ ۝ اللَّهُ الصَّمَدُ ۝ لَمْ يَلِدْ وَلَمْ يُولَدْ ۝ وَلَمْ يَكُنْ لَهُ كُفُوًا أَحَدٌ ﴾**
+> *"Say, "He is Allah, [who is] One, Allah, the Eternal Refuge. He neither begets nor is born, Nor is there to Him any equivalent.""* [Al-Ikhlas : 1-4]
 
 ---
 
-## 🏗️ The Three Categories of Tawhid — Overview
+## 🏗️ The Three Categories of Tawḥīd
 
-<div class="scene-box">
+As early as the 4th century of the Hijrah, Ibn Baṭṭah (d. 387 AH) wrote that faith in Allah, which everyone must hold to be true, rests on **three things**: believing that He **exists**, against those who deny any Creator; believing that He is **One**, against those who acknowledge the Creator but associate others with Him in worship; and believing Him to be **described by His attributes**, those with which He described Himself in His Book (Ibn Baṭṭah, *al-Ibānah al-Kubrā*). A single verse brings the three together:
 
-**🔶 THE TRIANGLE OF TAWHID**
+> **﴿ رَبُّ السَّمَاوَاتِ وَالْأَرْضِ وَمَا بَيْنَهُمَا فَاعْبُدْهُ وَاصْطَبِرْ لِعِبَادَتِهِ ۚ هَلْ تَعْلَمُ لَهُ سَمِيًّا ﴾**
+> *"Lord of the heavens and the earth and whatever is between them - so worship Him and have patience for His worship. Do you know of any similarity to Him?"* [Maryam : 65]
 
-*Scholars, through induction from the texts of the Quran and Sunnah, have classified Tawhid into three interconnected categories, like a perfect triangle:*
-
-| 🔷 Category | 📌 Definition | 📝 Key Question |
+| 🔷 Category | 📌 What it affirms | 📝 In the verse |
 |:-----------|:------------|:--------------|
-| **ربوبية** Tawhid Ar-Rububīyyah | Allah's uniqueness in **His actions** | Who created? Who manages? |
-| **ألوهية** Tawhid Al-Uluhīyyah | Allah's uniqueness in **the servants' actions** | Whom should I worship? |
-| **أسماء وصفات** Tawhid Al-Asmā' was-Sifāt | Allah's uniqueness in **His Names and Attributes** | Who is Allah? |
+| **ربوبية** Tawḥīd ar-Rubūbiyyah | Allah alone creates, owns and governs | ﴿ رَبُّ السَّمَاوَاتِ وَالْأَرْضِ ﴾ |
+| **ألوهية** Tawḥīd al-Ulūhiyyah | Allah alone is worshipped | ﴿ فَاعْبُدْهُ وَاصْطَبِرْ لِعِبَادَتِهِ ﴾ |
+| **أسماء وصفات** Tawḥīd al-Asmā' wa-ṣ-Ṣifāt | No one shares His names and attributes | ﴿ هَلْ تَعْلَمُ لَهُ سَمِيًّا ﴾ |
+
+---
+
+## 1️⃣ Tawḥīd ar-Rubūbiyyah — He Is the Lord
+
+### 🌍 The unmasking question
+
+> **﴿ قُلْ مَنْ يَرْزُقُكُمْ مِنَ السَّمَاءِ وَالْأَرْضِ أَمَّنْ يَمْلِكُ السَّمْعَ وَالْأَبْصَارَ وَمَنْ يُخْرِجُ الْحَيَّ مِنَ الْمَيِّتِ وَيُخْرِجُ الْمَيِّتَ مِنَ الْحَيِّ وَمَنْ يُدَبِّرُ الْأَمْرَ ۚ فَسَيَقُولُونَ اللَّهُ ﴾**
+> *"Say, "Who provides for you from the heaven and the earth? Or who controls hearing and sight and who brings the living out of the dead and brings the dead out of the living and who arranges [every] matter?" They will say, "Allah,""* [Yunus : 31]
+
+### 🔑 What it contains
+
+| Element | Proof |
+|---------|--------|
+| 🌟 **Creation** | ﴿ اللَّهُ خَالِقُ كُلِّ شَيْءٍ ﴾ — *"Allah is the Creator of all things"* [Az-Zumar : 62] |
+| 🌾 **Provision** | ﴿ إِنَّ اللَّهَ هُوَ الرَّزَّاقُ ﴾ — *"Indeed, it is Allah who is the [continual] Provider"* [Adh-Dhariyat : 58] |
+| ⚙️ **Governing all things** | ﴿ وَمَنْ يُدَبِّرُ الْأَمْرَ ﴾ — *"and who arranges [every] matter?"* [Yunus : 31] |
+
+### ⚠️ It is not enough on its own
+
+The polytheists of Makkah acknowledged it:
+
+> **﴿ وَلَئِنْ سَأَلْتَهُمْ مَنْ خَلَقَ السَّمَاوَاتِ وَالْأَرْضَ لَيَقُولُنَّ اللَّهُ ﴾**
+> *"And if you asked them, "Who created the heavens and earth?" they would surely say, "Allah.""* [Luqman : 25]
+
+Yet they remained polytheists, because they worshipped others besides Him.
+
+---
+
+## 2️⃣ Tawḥīd al-Ulūhiyyah — He Alone Is Worshipped
+
+### 💠 The call of all the prophets
+
+> **﴿ وَمَا أَرْسَلْنَا مِنْ قَبْلِكَ مِنْ رَسُولٍ إِلَّا نُوحِي إِلَيْهِ أَنَّهُ لَا إِلَٰهَ إِلَّا أَنَا فَاعْبُدُونِ ﴾**
+> *"And We sent not before you any messenger except that We revealed to him that, "There is no deity except Me, so worship Me.""* [Al-Anbiya' : 25]
+
+| Prophet | His words | Reference |
+|:--|:--|:--|
+| **Noah** | *"O my people, worship Allah; you have no deity other than Him."* | [Al-A'raf : 59] |
+| **Hūd** | *"O my people, worship Allah; you have no deity other than Him."* | [Al-A'raf : 65] |
+| **Ṣāliḥ** | *"O my people, worship Allah; you have no deity other than Him."* | [Al-A'raf : 73] |
+| **Jesus** | *"worship Allah, my Lord and your Lord"* | [Al-Ma'idah : 117] |
+
+> **﴿ وَمَا خَلَقْتُ الْجِنَّ وَالْإِنْسَ إِلَّا لِيَعْبُدُونِ ﴾**
+> *"And I did not create the jinn and mankind except to worship Me."* [Adh-Dhariyat : 56]
+
+### 🕌 My whole life for Allah
+
+> **﴿ قُلْ إِنَّ صَلَاتِي وَنُسُكِي وَمَحْيَايَ وَمَمَاتِي لِلَّهِ رَبِّ الْعَالَمِينَ ۝ لَا شَرِيكَ لَهُ ﴾**
+> *"Say, "Indeed, my prayer, my rites of sacrifice, my living and my dying are for Allah, Lord of the worlds. No partner has He."* [Al-An'am : 162-163]
+
+### 🎯 An accepted act of worship
+
+It is **sincere**, for Allah alone:
+
+> **﴿ وَمَا أُمِرُوا إِلَّا لِيَعْبُدُوا اللَّهَ مُخْلِصِينَ لَهُ الدِّينَ ﴾**
+> *"And they were not commanded except to worship Allah, [being] sincere to Him in religion"* [Al-Bayyinah : 5]
+
+And it follows **the way of the Prophet ﷺ**: "Whoever introduces into this affair of ours something that is not part of it, it is rejected" (al-Bukhārī 2697, Muslim 1718).
+
+### ⚠️ The gravity of association
+
+> **﴿ إِنَّ اللَّهَ لَا يَغْفِرُ أَنْ يُشْرَكَ بِهِ وَيَغْفِرُ مَا دُونَ ذَٰلِكَ لِمَنْ يَشَاءُ ﴾**
+> *"Indeed, Allah does not forgive association with Him, but He forgives what is less than that for whom He wills."* [An-Nisa : 48]
+
+> **« مَنْ مَاتَ وَهْوَ يَدْعُو مِنْ دُونِ اللَّهِ نِدًّا دَخَلَ النَّارَ »**
+> *"Whoever dies while invoking a rival besides Allah enters the Fire."*
+> — Al-Bukhari (4497)
+
+---
+
+## 3️⃣ Tawḥīd al-Asmā' wa-ṣ-Ṣifāt — His Names and Attributes
+
+### 💛 The man who loved Sūrat al-Ikhlāṣ
+
+<div class="scene-box">
+
+**💛 "BECAUSE IT IS THE DESCRIPTION OF THE MOST MERCIFUL"**
+
+*The Prophet ﷺ sends a man at the head of an expedition. Every time he leads the prayer, he ends his recitation with "Qul huwa Allāhu aḥad". On their return, his companions mention it to the Prophet ﷺ, who says: "Ask him why he does that." The man replies:*
+
+> **« لأَنَّهَا صِفَةُ الرَّحْمَنِ، وَأَنَا أُحِبُّ أَنْ أَقْرَأَ بِهَا »**
+> *"Because it is the description of the Most Merciful, and I love to recite it."*
+
+*The Prophet ﷺ said:*
+
+> **« أَخْبِرُوهُ أَنَّ اللَّهَ يُحِبُّهُ »**
+> *"Tell him that Allah loves him."*
+> — Al-Bukhari (7375), Muslim (813)
 
 </div>
 
----
+### 📖 The proofs
 
-## First Category: Tawhid Ar-Rububiyyah (Oneness of Lordship)
+> **﴿ وَلِلَّهِ الْأَسْمَاءُ الْحُسْنَىٰ فَادْعُوهُ بِهَا ﴾**
+> *"And to Allah belong the best names, so invoke Him by them."* [Al-A'raf : 180]
 
-### Definition
+> **﴿ لَيْسَ كَمِثْلِهِ شَيْءٌ ۖ وَهُوَ السَّمِيعُ الْبَصِيرُ ﴾**
+> *"There is nothing like unto Him, and He is the Hearing, the Seeing."* [Ash-Shura : 11]
 
-Singling out Allah in His actions: such as creation, provision, giving life, causing death, and management.
+### 🔑 What the texts teach
 
-### Proofs
-
-> "Allah is the Creator of all things, and He is, over all things, Disposer of affairs." (Az-Zumar 39:62)
-
-> "Unquestionably, His is the creation and the command; blessed is Allah, Lord of the worlds." (Al-A'raf 7:54)
-
-> "Say: 'Who provides for you from the heaven and the earth? Or who controls hearing and sight? And who brings the living out of the dead and brings the dead out of the living? And who arranges every matter?' They will say: 'Allah.'" (Yunus 10:31)
-
-### Elements of Tawhid Ar-Rububiyyah
-
-1. **Creation**: Allah alone is the Creator
-2. **Sovereignty**: Allah alone is the true Owner
-3. **Management**: Allah alone manages the universe
-4. **Provision**: Allah alone is the Provider
-5. **Life and death**: In Allah's hands alone
-
-### Ruling on one who denies Tawhid Ar-Rububiyyah
-
-One who denies Tawhid Ar-Rububiyyah is a **disbeliever**, because he denies Allah's existence or associates others with Him in His actions.
-
-### Important note
-
-Tawhid Ar-Rububiyyah alone **is not sufficient** to enter Islam. The polytheists used to acknowledge it:
-
-> "And if you asked them: 'Who created the heavens and the earth?' they would surely say: 'Allah.'" (Luqman 31:25)
-
-Yet they were polytheists because they did not single out Allah in worship!
+| Principle | Proof |
+|:--|:--|
+| **Affirm without likening** | The same verse denies all likeness (﴿ لَيْسَ كَمِثْلِهِ شَيْءٌ ﴾) and affirms hearing and seeing (﴿ وَهُوَ السَّمِيعُ الْبَصِيرُ ﴾) [Ash-Shura : 11] |
+| **Do not seek the "how"** | *"but they do not encompass it in knowledge."* [Ta-Ha : 110] |
+| **Say nothing without knowledge** | *"And do not pursue that of which you have no knowledge."* [Al-Isra' : 36] |
 
 ---
 
-## Second Category: Tawhid Al-Uluhiyyah (Oneness of Worship)
+## 🔗 The Three Are Linked
 
-### Definition
+The Qur'an starts from what everyone acknowledges, the lordship of Allah, to call to His worship:
 
-Singling out Allah in all types of worship, both apparent and hidden.
+> **﴿ يَا أَيُّهَا النَّاسُ اعْبُدُوا رَبَّكُمُ الَّذِي خَلَقَكُمْ وَالَّذِينَ مِنْ قَبْلِكُمْ لَعَلَّكُمْ تَتَّقُونَ ﴾**
+> *"O mankind, worship your Lord, who created you and those before you, that you may become righteous"* [Al-Baqarah : 21]
 
-### Proofs
-
-> "And I did not create the jinn and mankind except to worship Me." (Adh-Dhariyat 51:56)
-
-> "Worship Allah and associate nothing with Him." (An-Nisa 4:36)
-
-> "It is You we worship and You we ask for help." (Al-Fatiha 1:5)
-
-### The Pillars of Worship
-
-Worship is not accepted except with three pillars:
-
-| Pillar | Meaning | Proof |
-|--------|---------|-------|
-| **Sincerity** | For Allah alone | ﴿They were not commanded except to worship Allah, sincere to Him in religion﴾ |
-| **Following** | According to the Sunnah | ﴿And whatever the Messenger has given you, take it﴾ |
-| **Love** | With love and veneration | ﴿Those who believe are stronger in love for Allah﴾ |
-
-### Types of worship
-
-**Worship of the heart:**
-- Fear of Allah
-- Hope in His mercy
-- Trust in Him
-- Love for Him
-
-**Verbal worship:**
-- Supplication
-- Dhikr
-- Seeking forgiveness
-- Talbiya
-
-**Physical worship:**
-- Prayer
-- Fasting
-- Hajj
-- Jihad
-
-**Financial worship:**
-- Zakat
-- Charity
-- Vow
-- Sacrifice for Allah
-
-### Severity of shirk in Tawhid Al-Uluhiyyah
-
-> "Indeed, Allah does not forgive association with Him, but He forgives what is less than that for whom He wills." (An-Nisa 4:48)
-
-The Prophet ﷺ said:
-
-> **"Whoever dies while calling upon a rival to Allah will enter the Fire."**
-> (Sahih Bukhari 4497)
+Then it concludes: *"So do not attribute to Allah equals while you know [that there is nothing similar to Him]."* [Al-Baqarah : 22]
 
 ---
 
-## Third Category: Tawhid Al-Asma was-Sifat (Oneness of Names and Attributes)
+## 🔑 The Word of Tawḥīd: لا إله إلا الله
 
-### Definition
+### 🚫✅ A negation, then an affirmation
 
-Singling out Allah in His most beautiful Names and lofty Attributes, by affirming what He has affirmed for Himself or what His Messenger ﷺ has affirmed for Him, and negating what He has negated from Himself.
+> **﴿ فَمَنْ يَكْفُرْ بِالطَّاغُوتِ وَيُؤْمِنْ بِاللَّهِ فَقَدِ اسْتَمْسَكَ بِالْعُرْوَةِ الْوُثْقَىٰ ﴾**
+> *"So whoever disbelieves in Taghut and believes in Allah has grasped the most trustworthy handhold"* [Al-Baqarah : 256]
 
-### Proofs
+Abraham said it to his father and his people:
 
-> "And to Allah belong the best Names, so invoke Him by them." (Al-A'raf 7:180)
+> **﴿ إِنَّنِي بَرَاءٌ مِمَّا تَعْبُدُونَ ۝ إِلَّا الَّذِي فَطَرَنِي فَإِنَّهُ سَيَهْدِينِ ۝ وَجَعَلَهَا كَلِمَةً بَاقِيَةً فِي عَقِبِهِ ﴾**
+> *"Indeed, I am disassociated from that which you worship Except for He who created me; and indeed, He will guide me." And he made it a word remaining among his descendants"* [Az-Zukhruf : 26-28]
 
-> "There is nothing like unto Him, and He is the Hearing, the Seeing." (Ash-Shura 42:11)
+| | Part | Meaning |
+|:-:|:-------|:-----|
+| 🚫 | **لا إله** — *lā ilāha* | Nothing has the right to be worshipped |
+| ✅ | **إلا الله** — *illā Allāh* | Except Allah |
 
-### Rules of Tawhid of Names and Attributes
+### 🗝️ A key, with its teeth
 
-#### First rule: Affirmation without resemblance
+Al-Bukhārī reports, at the head of the Book of Funerals of his Ṣaḥīḥ, that **Wahb ibn Munabbih** was asked: "Is not Lā ilāha illā Allāh the key to Paradise?" He replied: **"Yes. But there is no key without teeth: if you come with a key that has its teeth, it will be opened for you; otherwise, it will not be opened for you."**
 
-We affirm the Attributes as they came, without comparing them to the creation.
+The texts state what this word must be said with:
 
-> "There is nothing like unto Him." (Ash-Shura 42:11)
-
-#### Second rule: Transcendence without negation
-
-We transcend Allah above defects, but we do not deny His Attributes.
-
-> "And He is the Hearing, the Seeing." (Ash-Shura 42:11)
-
-#### Third rule: Not delving into the "how"
-
-We affirm the Attribute without asking about its modality.
-
-Imam Malik رحمه الله said:
-
-> **"The Istawa (Establishment) is known, the how is unknown, believing in it is obligatory, and asking about it is an innovation."**
-
-#### Fourth rule: Adhering to the text
-
-We affirm for Allah only what He has affirmed for Himself, and negate only what He has negated.
+| What the texts require | Proof |
+|:--|:--|
+| 📚 **Knowing it** | "Whoever dies **knowing** that there is no deity but Allah enters Paradise" (Muslim 26) |
+| 💠 **Without doubt** | "No servant meets Allah with these two testimonies, **without doubting** them, but he enters Paradise" (Muslim 27) |
+| 💯 **With truthfulness of heart** | "…**truthfully, from his heart**, but Allah forbids the Fire for him" (al-Bukhārī 128) |
+| 🎯 **For Allah alone** | "The happiest of people with my intercession will be whoever said lā ilāha illā Allāh **sincerely, from his heart**" (al-Bukhārī 99) |
+| ❤️ **With love** | *"But those who believe are stronger in love for Allah."* [Al-Baqarah : 165] |
 
 ---
 
-## The Relationship Between the Three Categories of Tawhid
+## 🌟 The Fruit of Tawḥīd: Security
 
-### The interdependence between them
+> **﴿ الَّذِينَ آمَنُوا وَلَمْ يَلْبِسُوا إِيمَانَهُمْ بِظُلْمٍ أُولَٰئِكَ لَهُمُ الْأَمْنُ وَهُمْ مُهْتَدُونَ ﴾**
+> *"They who believe and do not mix their belief with injustice - those will have security, and they are [rightly] guided."* [Al-An'am : 82]
 
-1. **Tawhid Ar-Rububiyyah necessitates Tawhid Al-Uluhiyyah:**
-   One who acknowledges that Allah is the Creator and Provider must worship Him alone.
+When this verse was revealed, the Companions were deeply distressed: "Which of us has never wronged himself?" The Prophet ﷺ said to them:
 
-2. **Tawhid Al-Uluhiyyah contains Tawhid Ar-Rububiyyah:**
-   One who worships Allah alone has acknowledged His Lordship.
+> **« لَيْسَ كَمَا تَظُنُّونَ إِنَّمَا هُوَ كَمَا قَالَ لُقْمَانُ لاِبْنِهِ »**
+> *"It is not as you think: it is as Luqmān said to his son:"*
+> — Al-Bukhari (6937), Muslim (124)
 
-3. **Tawhid of Names and Attributes is the basis for both:**
-   Knowing Allah's Names and Attributes necessitates loving Him, fearing Him, and worshipping Him.
-
-### Failing in one category means failing in Tawhid
-
-| Failure | Result |
-|---------|--------|
-| Denying Lordship | Explicit disbelief (atheism) |
-| Shirk in worship | Major shirk (worshipping other than Allah) |
-| Distorting Names and Attributes | Innovation that may lead to disbelief |
+> **﴿ يَا بُنَيَّ لَا تُشْرِكْ بِاللَّهِ ۖ إِنَّ الشِّرْكَ لَظُلْمٌ عَظِيمٌ ﴾**
+> *"O my son, do not associate [anything] with Allah. Indeed, association [with him] is great injustice."* [Luqman : 13]
 
 ---
 
-## The Word of Tawhid: La ilaha illa Allah
+## 🤲 Supplication
 
-### Its meaning
+The supplication of Abraham, the intimate friend of Allah, who broke the idols:
 
-- **La ilaha**: Negation of divinity for all other than Allah
-- **Illa Allah**: Affirmation of divinity for Allah alone
-
-### Its pillars
-
-1. **Negation**: La ilaha (negating worship to other than Allah)
-2. **Affirmation**: Illa Allah (affirming worship for Allah alone)
-
-### Its conditions
-
-| Condition | Meaning | Its opposite |
-|-----------|---------|--------------|
-| Knowledge | Knowing its meaning | Ignorance |
-| Certainty | Firm conviction | Doubt |
-| Acceptance | Accepting what it implies | Rejection |
-| Submission | Acting according to its implications | Abandonment |
-| Truthfulness | Concordance between heart and tongue | Lying |
-| Sincerity | Wanting Allah's Face | Showing off |
-| Love | Loving Allah and His Messenger | Hatred |
-
----
-
-## 💎 Sayings of the Scholars
-
-### Shaykh al-Islam Ibn Taymiyyah رحمه الله
-
-> **"The Tawhid for which Allah sent the Messengers is the Tawhid of worship, which contains the Tawhid of Lordship."**
-
----
-
-### Imam Ibn al-Qayyim رحمه الله
-
-> **"Tawhid is the first call of the Messengers, the first station of the path, and the first rank where the traveler to Allah stands."**
-
----
-
-### Shaykh Muhammad ibn Abdel-Wahhab رحمه الله
-
-> **"Know that Tawhid is singling out Allah in worship, and it is the religion of all the Messengers."**
-
----
-
-### Shaykh Ibn Baz رحمه الله
-
-> **"The categories of Tawhid are three, and they are derived from the induction of the texts of the Book and the Sunnah."**
-
----
-
-## 🌟 Fruits of Tawhid
-
-1. **Salvation from the Fire**: ﴿Whoever associates with Allah, Allah has forbidden him Paradise﴾
-2. **Entry into Paradise**: "Whoever dies without associating anything with Allah will enter Paradise" (Sahih Bukhari)
-3. **Security and guidance**: ﴿Those who believe and do not mix their belief with injustice, those will have security﴾
-4. **Tranquility of the heart**: He fears none but Allah
-5. **Liberation of the mind**: From servitude to other than Allah
-6. **Strength and dignity**: By relying on Allah alone
-
----
-
-## Supplication
-
-> O Allah, make us among the people of Tawhid, and let us die upon Tawhid.
-> O Allah, we seek refuge in You from associating anything with You that we know, and we seek Your forgiveness for what we do not know.
-
-وَقُل رَّبِّ زِدْنِي عِلْمًا. 📖
+> **﴿ وَاجْنُبْنِي وَبَنِيَّ أَنْ نَعْبُدَ الْأَصْنَامَ ﴾**
+> *"and keep me and my sons away from worshipping idols."* [Ibrahim : 35]
 
 ---
 
 ## 🗺️ Mind Map: The Categories of Tawhid
 
-| 🎯 Category | 📋 Definition | 📝 Examples | ⚠️ Its Opposite |
+| 🎯 Category | 📋 What it affirms | 📝 Proof | ⚠️ Its opposite |
 |:---|:---|:---|:---|
-| **🔷 TAWHID AR-RUBUBIYYAH** | Allah's uniqueness in His actions | Creation, Provision, Life/Death | Denying Allah's existence |
-| | | Sovereignty, Management | Associating partners in His actions |
-| **🔶 TAWHID AL-ULUHIYYAH** | Allah's uniqueness in servants' actions | Supplication, Sacrifice, Vow | Shirk in worship |
-| | | Fear, Hope, Love, Reliance | Directing worship to other than Allah |
-| **🔹 TAWHID AL-ASMA WAS-SIFAT** | Allah's uniqueness in Names & Attributes | The All-Knowing, The Merciful | Denial (Ta'til) |
-| | | The Hearing, The Seeing | Anthropomorphism (Tamthil) |
-| | | The Establishment upon the Throne | Distortion (Tahrif) |
-| **📜 LA ILAHA ILLA ALLAH** | 🚫 Negation | No deity worthy of worship | --- |
-| | ✅ Affirmation | Except Allah | --- |
-| **🔑 ITS CONDITIONS** | 1. Knowledge | Knowing its meaning | Ignorance |
-| | 2. Certainty | Firm conviction | Doubt |
-| | 3. Acceptance | Accepting its implications | Rejection |
-| | 4. Submission | Acting according to it | Abandonment |
-| | 5. Truthfulness | Heart matches tongue | Lying |
-| | 6. Sincerity | Wanting Allah's Face | Showing off |
-| | 7. Love | Loving Allah & His Messenger | Hatred |`
+| **🔷 RUBŪBIYYAH** | Allah alone creates, provides and governs | Yunus 31, Az-Zumar 62 | Denying the Creator, or giving Him a partner in His acts |
+| **🔶 ULŪHIYYAH** | Allah alone is worshipped | Al-Anbiya' 25, Al-An'am 162-163 | Worshipping other than Him |
+| **🔹 ASMĀ' WA-Ṣ-ṢIFĀT** | His names and attributes, without likeness | Al-A'raf 180, Ash-Shura 11 | Denying them, or likening Him to creation |
+| **📜 LĀ ILĀHA ILLĀ ALLĀH** | Negation, then affirmation | Al-Baqarah 256, Az-Zukhruf 26-28 | --- |
+| **🗝️ ITS TEETH** | Knowledge, certainty, truthfulness, sincerity, love | Muslim 26, 27; Al-Bukhari 128, 99; Al-Baqarah 165 | --- |`

@@ -1,325 +1,218 @@
 /**
- * Aqeedah - Lesson 013: Causes of Deviation from Authentic Creed
- * English Content - Narrative and Immersive Style
+ * Aqeedah - Lesson 013: The Causes of Deviation from Authentic Belief
+ * English content — verified version (Qur'an, al-Bukhārī, Muslim, Abū Dāwūd, at-Tirmidhī, Ibn Mājah)
  */
 
-export const content = `# ⚠️ Causes of Deviation from Authentic Creed — أسباب الانحراف
+export const content = `# ⚠️ The Causes of Deviation from Authentic Belief — أسباب الانحراف
 
-> *"Knowing evil protects you from it. The traveler who knows the traps on the path is the one who reaches his destination."*
+> Madinah. Around the Prophet ﷺ, the Companions ask him about good. **Ḥudhayfah ibn al-Yamān** does otherwise: *"People used to ask the Messenger of Allah ﷺ about good, and I used to ask him about evil, for fear that it would reach me."* He asks him: *"O Messenger of Allah, we were in ignorance and evil, and Allah brought us this good. Will there be, after this good, any evil?"* — *"Yes."* (al-Bukhārī 7084, Muslim 1847).
 
 ---
 
-## 📖 Prologue: The Traps on the Path
+## 🛤️ What Ḥudhayfah Learned
 
 <div class="scene-box">
 
-**🛤️ THE PATH AND ITS DETOURS**
+**🛤️ "CALLERS AT THE GATES OF HELL"**
 
-*The Prophet ﷺ once drew a straight line on the ground, then drew lines on either side of it.*
+**Ḥudhayfah:** "And after that evil, will there be good?"
+**The Prophet ﷺ:** "Yes, but there will be smoke in it."
+**Ḥudhayfah:** "What is its smoke?"
+**The Prophet ﷺ:** "People who guide by other than my guidance: you will approve some of what they do and disapprove of some."
+**Ḥudhayfah:** "And after that good, will there be evil?"
 
-*He said, pointing to the middle line:*
+> **« نَعَمْ، دُعَاةٌ عَلَى أَبْوَابِ جَهَنَّمَ، مَنْ أَجَابَهُمْ إِلَيْهَا قَذَفُوهُ فِيهَا »**
+> *"Yes: callers at the gates of Hell. Whoever answers them, they throw him into it."*
 
-> **"هَذَا سَبِيلُ اللَّهِ"** — *"This is the path of Allah."*
+**Ḥudhayfah:** "O Messenger of Allah, describe them to us."
+**The Prophet ﷺ:** "They are of our own skin and speak our languages."
+**Ḥudhayfah:** "What do you command me to do if that reaches me?"
 
-*Then, pointing to the side lines:*
-
-> **"وَهَذِهِ السُّبُلُ، عَلَى كُلِّ سَبِيلٍ مِنْهَا شَيْطَانٌ يَدْعُو إِلَيْهِ"**
-> *"And these are the paths. On each path, there is a devil calling to it."*
-> (Reported by Ahmad, authenticated by Al-Albani)
-
-*Allah ﷻ says:*
-
-> **﴿وَأَنَّ هَٰذَا صِرَاطِي مُسْتَقِيمًا فَاتَّبِعُوهُ ۖ وَلَا تَتَّبِعُوا السُّبُلَ فَتَفَرَّقَ بِكُمْ عَن سَبِيلِهِ﴾**
-> *"And this is My path, which is straight, so follow it; and do not follow other ways, for you will be separated from His way."* [Al-An'ām: 153]
+> **« تَلْزَمُ جَمَاعَةَ الْمُسْلِمِينَ وَإِمَامَهُمْ »**
+> *"Hold fast to the community of the Muslims and their imam."*
+> — Al-Bukhari (7084), Muslim (1847)
 
 </div>
 
-**Knowing the causes of deviation = Protecting your faith.**
+> **﴿ وَأَنَّ هَٰذَا صِرَاطِي مُسْتَقِيمًا فَاتَّبِعُوهُ ۖ وَلَا تَتَّبِعُوا السُّبُلَ فَتَفَرَّقَ بِكُمْ عَنْ سَبِيلِهِ ﴾**
+> *"And, [moreover], this is My path, which is straight, so follow it; and do not follow [other] ways, for you will be separated from His way."* [Al-An'am : 153]
+
+**Knowing what leads astray is protecting one's faith.**
 
 ---
 
-## 1️⃣ Ignorance (الجهل) — The Mother of All Deviations
+## 1️⃣ Ignorance (الجهل)
 
-### 🚨 Danger #1
+> **« إِنَّ اللَّهَ لاَ يَقْبِضُ الْعِلْمَ انْتِزَاعًا يَنْتَزِعُهُ مِنَ الْعِبَادِ، وَلَكِنْ يَقْبِضُ الْعِلْمَ بِقَبْضِ الْعُلَمَاءِ، حَتَّى إِذَا لَمْ يُبْقِ عَالِمًا اتَّخَذَ النَّاسُ رُءُوسًا جُهَّالاً فَسُئِلُوا، فَأَفْتَوْا بِغَيْرِ عِلْمٍ، فَضَلُّوا وَأَضَلُّوا »**
+> *"Allah does not take away knowledge by snatching it from the servants; He takes it away by taking the scholars. When no scholar remains, people will take ignorant men as leaders. They will be asked and will give rulings without knowledge: they will go astray and lead others astray."*
+> — Al-Bukhari (100), Muslim (2673)
+
+Allah has counted among the forbidden things:
+
+> **﴿ وَأَنْ تَقُولُوا عَلَى اللَّهِ مَا لَا تَعْلَمُونَ ﴾**
+> *"and that you say about Allah that which you do not know."* [Al-A'raf : 33]
+
+### 💊 The remedy
+
+> **﴿ قُلْ هَلْ يَسْتَوِي الَّذِينَ يَعْلَمُونَ وَالَّذِينَ لَا يَعْلَمُونَ ﴾**
+> *"Say, "Are those who know equal to those who do not know?""* [Az-Zumar : 9]
+
+---
+
+## 2️⃣ Following Desire (اتباع الهوى)
+
+> **﴿ أَفَرَأَيْتَ مَنِ اتَّخَذَ إِلَٰهَهُ هَوَاهُ وَأَضَلَّهُ اللَّهُ عَلَىٰ عِلْمٍ ﴾**
+> *"Have you seen he who has taken as his god his [own] desire, and Allah has sent him astray due to knowledge"* [Al-Jathiyah : 23]
+
+Allah says to David, king and prophet:
+
+> **﴿ وَلَا تَتَّبِعِ الْهَوَىٰ فَيُضِلَّكَ عَنْ سَبِيلِ اللَّهِ ﴾**
+> *"and do not follow [your own] desire, as it will lead you astray from the way of Allah."* [Sad : 26]
+
+---
+
+## 3️⃣ Blind Imitation (التقليد الأعمى)
+
+> **﴿ وَإِذَا قِيلَ لَهُمُ اتَّبِعُوا مَا أَنْزَلَ اللَّهُ قَالُوا بَلْ نَتَّبِعُ مَا أَلْفَيْنَا عَلَيْهِ آبَاءَنَا ۗ أَوَلَوْ كَانَ آبَاؤُهُمْ لَا يَعْقِلُونَ شَيْئًا وَلَا يَهْتَدُونَ ﴾**
+> *"And when it is said to them, "Follow what Allah has revealed," they say, "Rather, we will follow that which we found our fathers doing." Even though their fathers understood nothing, nor were they guided?"* [Al-Baqarah : 170]
+
+On the Day of Judgement, they will say:
+
+> **﴿ رَبَّنَا إِنَّا أَطَعْنَا سَادَتَنَا وَكُبَرَاءَنَا فَأَضَلُّونَا السَّبِيلَا ﴾**
+> *"Our Lord, indeed we obeyed our masters and our dignitaries, and they led us astray from the [right] way."* [Al-Ahzab : 67]
+
+> 🔗 It was this loyalty to the forefathers that held back Abū Ṭālib: his last words were "upon the religion of 'Abd al-Muṭṭalib" (al-Bukhārī 3884, see the introductory lesson).
+
+---
+
+## 4️⃣ Excess in Religion (الغلو)
 
 <div class="scene-box">
 
-**📕 THE PROPHECY OF THE PROPHET ﷺ**
+**🪨 "PEBBLES LIKE THESE"**
 
-*The Prophet ﷺ warned of a dark future:*
+*On the morning of stoning the pillar of 'Aqabah, the Prophet ﷺ is on his she-camel. He says to Ibn 'Abbās: "Pick up some pebbles for me." Ibn 'Abbās picks up seven small ones, the kind thrown between two fingers. The Prophet ﷺ shakes them in his palm and says: "It is with pebbles like these that you should throw." Then:*
 
-> **"إِنَّ اللَّهَ لَا يَقْبِضُ الْعِلْمَ انْتِزَاعًا يَنْتَزِعُهُ مِنَ الْعِبَادِ، وَلَكِنْ يَقْبِضُ الْعِلْمَ بِقَبْضِ الْعُلَمَاءِ، حَتَّى إِذَا لَمْ يُبْقِ عَالِمٌ، اتَّخَذَ النَّاسُ رُؤُوسًا جُهَّالًا، فَسُئِلُوا فَأَفْتَوْا بِغَيْرِ عِلْمٍ، فَضَلُّوا وَأَضَلُّوا"**
-
-*"Indeed, Allah does not take away knowledge by snatching it from the servants, but He takes away knowledge by taking away the scholars. Until, when no scholar remains, people take ignorant leaders. They are asked and give verdicts without knowledge, so **they go astray and lead others astray**."*
-> (Sahih Bukhari 100, Sahih Muslim 2673)
-
-*This is the catastrophic scenario: the blind leading the blind.*
+> **« يَا أَيُّهَا النَّاسُ إِيَّاكُمْ وَالْغُلُوَّ فِي الدِّينِ فَإِنَّمَا أَهْلَكَ مَنْ كَانَ قَبْلَكُمُ الْغُلُوُّ فِي الدِّينِ »**
+> *"O people, beware of excess in religion: it was excess in religion that destroyed those before you."*
+> — Ibn Majah (3029), An-Nasa'i (3057)
 
 </div>
 
-### 📊 Two Types of Ignorance
+> **« هَلَكَ الْمُتَنَطِّعُونَ »**
+> *"Ruined are those who go to extremes!"* — he said it three times.
+> — Muslim (2670)
 
-| Type | Definition | Danger |
-|------|------------|--------|
-| 🟡 **Simple ignorance** | Knowing that you don't know | ⚠️ Can be cured by learning |
-| 🔴 **Compound ignorance** | Believing you know when you don't | 💥 **The most dangerous!** You refuse to learn |
+### 🗿 How excess leads to idolatry
 
-### 💊 The Remedy
+Ibn 'Abbās explains the origin of the idols of Noah's people, Wadd, Suwā', Yaghūth, Ya'ūq and Nasr (Nuh : 23):
 
-- 📚 Seek authentic religious knowledge
-- 👨‍🏫 Return to righteous scholars
-- 🪷 Humility and acknowledging one's ignorance
+> **« أَسْمَاءُ رِجَالٍ صَالِحِينَ مِنْ قَوْمِ نُوحٍ، فَلَمَّا هَلَكُوا أَوْحَى الشَّيْطَانُ إِلَى قَوْمِهِمْ أَنِ انْصِبُوا إِلَى مَجَالِسِهِمُ الَّتِي كَانُوا يَجْلِسُونَ أَنْصَابًا، وَسَمُّوهَا بِأَسْمَائِهِمْ فَفَعَلُوا فَلَمْ تُعْبَدْ حَتَّى إِذَا هَلَكَ أُولَئِكَ وَتَنَسَّخَ الْعِلْمُ عُبِدَتْ »**
+> *"They are the names of righteous men from the people of Noah. When they died, Satan inspired their people: 'Set up statues in the places where they used to sit, and give them their names.' They did so. The statues were not worshipped; but when that generation passed away and knowledge was forgotten, they were worshipped."*
+> — Al-Bukhari (4920)
 
----
-
-## 2️⃣ Second: Following Desires
-
-### Meaning
-
-Giving precedence to the soul's desires over Allah's and His Messenger's commands.
-
-### Proofs
-
-> "Have you seen he who has taken as his god his own desire, and Allah has sent him astray due to knowledge and has set a seal upon his hearing and his heart and put over his vision a veil?" (Al-Jathiya 45:23)
-
-> "And do not follow desire, for it will lead you astray from the way of Allah." (Sad 38:26)
-
-### Manifestations of following desires
-
-1. Rejecting texts with reason or taste
-2. Interpreting texts to match desires
-3. Picking from religion what suits
-4. Abandoning the truth because it contradicts customs
-
-### The remedy
-
-Omar ibn al-Khattab رضي الله عنه said:
-
-> **"Hold yourselves accountable before you are held accountable."**
+> 🎯 **Lesson:** excess towards the righteous, **combined with the loss of knowledge**, produced the first idolatry of mankind.
 
 ---
 
-## 3️⃣ Third: Blind Imitation
+## 5️⃣ Doubts (الشبهات)
 
-### Meaning
+> **﴿ فَأَمَّا الَّذِينَ فِي قُلُوبِهِمْ زَيْغٌ فَيَتَّبِعُونَ مَا تَشَابَهَ مِنْهُ ابْتِغَاءَ الْفِتْنَةِ وَابْتِغَاءَ تَأْوِيلِهِ ﴾**
+> *"As for those in whose hearts is deviation [from truth], they will follow that of it which is unspecific, seeking discord and seeking an interpretation [suitable to them]."* [Al 'Imran : 7]
 
-Following ancestors and scholars without proof or insight.
+After reciting this verse, the Prophet ﷺ said:
 
-### Proofs
+> **« فَإِذَا رَأَيْتَ الَّذِينَ يَتَّبِعُونَ مَا تَشَابَهَ مِنْهُ، فَأُولَئِكَ الَّذِينَ سَمَّى اللَّهُ، فَاحْذَرُوهُمْ »**
+> *"When you see those who follow what is unspecific in it, they are the ones Allah has named: so beware of them."*
+> — Al-Bukhari (4547), Muslim (2665)
 
-> "And when it is said to them: 'Follow what Allah has revealed,' they say: 'Rather, we will follow that upon which we found our fathers.' Even though their fathers understood nothing, nor were they guided?" (Al-Baqara 2:170)
+### 💊 The remedy
 
-> "We found our fathers upon a religion, and we are following in their footsteps." (Az-Zukhruf 43:23)
-
-### Types of imitation
-
-| Type | Ruling |
-|------|--------|
-| Imitating a scholar in what one doesn't know | Permissible |
-| Imitating without proof while able to know | Blameworthy |
-| Imitating in contradiction to explicit text | Forbidden |
-
-### The remedy
-
-- Asking for proof
-- Not being fanatical toward individuals
-- The truth is more worthy of being followed
+Those firm in knowledge, says the same verse, answer: *"We believe in it. All [of it] is from our Lord."* [Al 'Imran : 7]
 
 ---
 
-## 4️⃣ Fourth: Extremism
+## 6️⃣ Desires (الشهوات)
 
-### Meaning
+> **﴿ فَخَلَفَ مِنْ بَعْدِهِمْ خَلْفٌ أَضَاعُوا الصَّلَاةَ وَاتَّبَعُوا الشَّهَوَاتِ ﴾**
+> *"But there came after them successors who neglected prayer and pursued desires"* [Maryam : 59]
 
-Exceeding the limits in religion, whether through excess of strictness or laxity.
-
-### Proofs
-
-> "O People of the Scripture, do not commit excess in your religion and do not say about Allah except the truth." (An-Nisa 4:171)
-
-The Prophet ﷺ said:
-
-> **"Beware of extremism in religion! For what destroyed those before you was extremism in religion."**
-> (Sahih Ibn Majah, authenticated by Al-Albani)
-
-### Examples of extremism
-
-1. Exaggeration toward the righteous until worshipping them
-2. Excommunicating (takfir) without right
-3. Forbidding without proof
-4. Excessive strictness in worship beyond one's capacity
-
-### The remedy
-
-- Moderation and balance
-- Knowledge before action
-- Gentleness and ease
+> **« حُفَّتِ الْجَنَّةُ بِالْمَكَارِهِ وَحُفَّتِ النَّارُ بِالشَّهَوَاتِ »**
+> *"Paradise is surrounded by what is disliked, and the Fire is surrounded by desires."*
+> — Muslim (2822)
 
 ---
 
-## 5️⃣ Fifth: Doubts (Shubuhât)
+## 7️⃣ Imitating Other Nations (التشبه بمن قبلنا)
 
-### Meaning
+> **« لَتَتَّبِعُنَّ سَنَنَ مَنْ قَبْلَكُمْ شِبْرًا بِشِبْرٍ، وَذِرَاعًا بِذِرَاعٍ، حَتَّى لَوْ سَلَكُوا جُحْرَ ضَبٍّ لَسَلَكْتُمُوهُ »**
+> *"You will surely follow the ways of those before you, span by span, cubit by cubit, so that if they entered a lizard's hole, you would enter it too."* "O Messenger of Allah, the Jews and the Christians?" — "Who else?"
+> — Al-Bukhari (3456), Muslim (2669)
 
-Deceptive ideas thrown at a person that make him doubt his religion.
+<div class="scene-box">
 
-### Proofs
+**🌳 THE TREE OF WEAPONS**
 
-> "As for those in whose hearts is deviation, they follow that which is ambiguous, seeking discord." (Al Imran 3:7)
+*On the way to Khaybar, the Prophet ﷺ and his Companions pass by a tree of the polytheists, Dhāt Anwāṭ, on which they used to hang their weapons. Some new Muslims say: "O Messenger of Allah, make for us a Dhāt Anwāṭ as they have a Dhāt Anwāṭ!" The Prophet ﷺ exclaims:*
 
-The Prophet ﷺ said:
+> **« سُبْحَانَ اللَّهِ هَذَا كَمَا قَالَ قَوْمُ مُوسَى اجْعَلْ لَنَا إِلَهًا كَمَا لَهُمْ آلِهَةٌ وَالَّذِي نَفْسِي بِيَدِهِ لَتَرْكَبُنَّ سُنَّةَ مَنْ كَانَ قَبْلَكُمْ »**
+> *"Glory be to Allah! This is like what the people of Moses said: 'Make for us a god just as they have gods.' By the One in whose hand is my soul, you will follow the way of those who came before you."*
+> — At-Tirmidhi (2180)
 
-> **"Indeed, the lawful is clear and the unlawful is clear. Between them are ambiguous matters."**
-> (Sahih Bukhari 52, Sahih Muslim 1599)
-
-### Sources of doubts
-
-1. Western philosophies
-2. Blameworthy theology (Ilm al-Kalam)
-3. Misleading media
-4. Internet without controls
-
-### The remedy
-
-- Returning to the scholars
-- Not delving into what one doesn't master
-- Submitting to the texts
+</div>
 
 ---
 
-## 6️⃣ Sixth: Carnal Desires (Shahawât)
+## 8️⃣ Bad Company (جليس السوء)
 
-### Meaning
+> **﴿ يَا وَيْلَتَىٰ لَيْتَنِي لَمْ أَتَّخِذْ فُلَانًا خَلِيلًا ۝ لَقَدْ أَضَلَّنِي عَنِ الذِّكْرِ بَعْدَ إِذْ جَاءَنِي ﴾**
+> *"Oh, woe to me! I wish I had not taken that one as a friend. He led me away from the remembrance after it had come to me."* [Al-Furqan : 28-29]
 
-Following forbidden pleasures and desires.
+> **« الرَّجُلُ عَلَى دِينِ خَلِيلِهِ فَلْيَنْظُرْ أَحَدُكُمْ مَنْ يُخَالِلُ »**
+> *"A man follows the religion of his close friend, so let each of you look at whom he befriends."*
+> — Abu Dawud (4833), At-Tirmidhi (2378)
 
-### Proof
+> **« إِنَّمَا مَثَلُ الْجَلِيسِ الصَّالِحِ وَالْجَلِيسِ السَّوْءِ كَحَامِلِ الْمِسْكِ وَنَافِخِ الْكِيرِ »**
+> *"The good companion and the bad companion are like the carrier of musk and the blower of the bellows."*
+> — Al-Bukhari (2101), Muslim (2628)
 
-> "Then there came after them successors who neglected prayer and pursued desires; so they are going to meet evil." (Maryam 19:59)
-
-### How do desires affect creed?
-
-1. Desire blinds discernment
-2. It weakens faith
-3. It makes a person justify himself
-4. It distances from knowledge and scholars
-
-### The remedy
-
-- Striving against the soul
-- Good companionship
-- Remembering the Hereafter
+The carrier of musk will either give you some, or you will buy some from him, or at least you will enjoy its scent; the blower of the bellows will either burn your clothes, or you will smell a foul odour from him.
 
 ---
 
-## Seventh: Influence of Foreign Philosophies
+## 9️⃣ Turning Away from the Remembrance (الإعراض عن الذكر)
 
-### Meaning
+> **﴿ وَمَنْ أَعْرَضَ عَنْ ذِكْرِي فَإِنَّ لَهُ مَعِيشَةً ضَنْكًا وَنَحْشُرُهُ يَوْمَ الْقِيَامَةِ أَعْمَىٰ ﴾**
+> *"And whoever turns away from My remembrance - indeed, he will have a depressed life, and We will gather him on the Day of Resurrection blind."* [Ta-Ha : 124]
 
-Importing ideas contrary to Islam from other cultures.
-
-### Historical examples
-
-1. **The Mu'tazilites**: Influenced by Greek philosophy
-2. **Philosophical Sufism**: Influenced by Neoplatonism
-3. **Contemporaries**: Influenced by secularism and liberalism
-
-### Proof
-
-The Prophet ﷺ said:
-
-> **"You will certainly follow the ways of those who came before you, handspan by handspan, cubit by cubit."**
-> (Sahih Bukhari 3456, Sahih Muslim 2669)
-
-### The remedy
-
-- Pride in Islamic identity
-- Studying Islam before anything else
-- Constructive criticism of imported ideas
+> **﴿ وَلَا تَكُونُوا كَالَّذِينَ نَسُوا اللَّهَ فَأَنْسَاهُمْ أَنْفُسَهُمْ ﴾**
+> *"And be not like those who forgot Allah, so He made them forget themselves."* [Al-Hashr : 19]
 
 ---
 
-## Eighth: Bad Company
+## 🤲 Supplication
 
-### Meaning
+Every day, in every rak'ah, you ask to be protected from deviation:
 
-Deviant companionship affects creed and behavior.
+> **﴿ اهْدِنَا الصِّرَاطَ الْمُسْتَقِيمَ ۝ صِرَاطَ الَّذِينَ أَنْعَمْتَ عَلَيْهِمْ غَيْرِ الْمَغْضُوبِ عَلَيْهِمْ وَلَا الضَّالِّينَ ﴾**
+> *"Guide us to the straight path - The path of those upon whom You have bestowed favor, not of those who have evoked [Your] anger or of those who are astray."* [Al-Fatihah : 6-7]
 
-### Proofs
-
-> "The Day the wrongdoer will bite on his hands saying: 'Oh, I wish I had taken with the Messenger a way. Oh, woe to me! I wish I had not taken that one as a friend. He led me away from the Reminder after it had come to me.'" (Al-Furqan 25:27-29)
-
-The Prophet ﷺ said:
-
-> **"A man is upon the religion of his close friend, so let each one of you look at whom he befriends."**
-> (Authenticated by Al-Albani)
-
-### The remedy
-
-- Choosing good companionship
-- Staying away from gatherings of falsehood
-- Inviting friends with wisdom
+> **« اللَّهُمَّ آتِ نَفْسِي تَقْوَاهَا وَزَكِّهَا أَنْتَ خَيْرُ مَنْ زَكَّاهَا أَنْتَ وَلِيُّهَا وَمَوْلاَهَا »**
+> *"O Allah, grant my soul its piety and purify it: You are the best to purify it, You are its Guardian and its Master."*
+> — Muslim (2722)
 
 ---
 
-## Ninth: Turning Away from Allah's Remembrance
+## 🗺️ Mind Map: Lesson Summary
 
-### Meaning
-
-Abandoning the Quran, dhikr, and worship.
-
-### Proofs
-
-> "And whoever turns away from My remembrance - indeed, he will have a depressed life, and We will gather him on the Day of Resurrection blind." (Ta-Ha 20:124)
-
-> "They forgot Allah, so He made them forget themselves." (Al-Hashr 59:19)
-
-### The remedy
-
-- Persevering in reading the Quran
-- Remembering Allah in all circumstances
-- Praying on time
-
----
-
-## 💎 Sayings of the Scholars
-
-### Shaykh al-Islam Ibn Taymiyyah رحمه الله
-
-> **"The origin of every tribulation is from giving priority to opinion over the Law, and to passion over reason."**
-
----
-
-### Imam Ibn al-Qayyim رحمه الله
-
-> **"Doubts and desires are the armies of Iblis, by which he misleads the servants."**
-
----
-
-### Shaykh Ibn Uthaymin رحمه الله
-
-> **"Among the causes of deviation: extremism and laxity, and both are blameworthy."**
-
----
-
-## Prevention against deviation
-
-1. **Authentic religious knowledge**
-2. **Good companionship**
-3. **Perseverance in acts of obedience**
-4. **Supplication for steadfastness**
-5. **Beware of doubts and desires**
-
-The Prophet ﷺ said:
-
-> **"O Turner of hearts, make my heart firm upon Your religion."**
-> (Sahih Tirmidhi, authenticated by Al-Albani)
-
----
-
-## Supplication
-
-> O Allah, Turner of hearts, make our hearts firm upon Your religion.
-> O Allah, show us the truth as truth and grant us to follow it, and show us falsehood as falsehood and grant us to avoid it.
-
-وَقُل رَّبِّ زِدْنِي عِلْمًا. 📖`
+| 🎯 Cause | 📋 What it produces | 📝 Proof |
+|:---|:---|:---|
+| **1️⃣ IGNORANCE** | Ignorant leaders who lead astray | Al-Bukhari 100, Al-A'raf 33 |
+| **2️⃣ DESIRE** | It becomes a god | Al-Jathiyah 23, Sad 26 |
+| **3️⃣ BLIND IMITATION** | "Our fathers did it this way" | Al-Baqarah 170, Al-Ahzab 67 |
+| **4️⃣ EXCESS** | It destroyed the nations before | Ibn Majah 3029, Muslim 2670, Al-Bukhari 4920 |
+| **5️⃣ DOUBTS** | Following the unspecific | Al 'Imran 7, Al-Bukhari 4547 |
+| **6️⃣ DESIRES** | The Fire is surrounded by desires | Maryam 59, Muslim 2822 |
+| **7️⃣ IMITATING OTHER NATIONS** | Span by span | Al-Bukhari 3456, At-Tirmidhi 2180 |
+| **8️⃣ BAD COMPANY** | A man follows the religion of his friend | Abu Dawud 4833, Al-Bukhari 2101 |
+| **9️⃣ TURNING AWAY FROM THE REMEMBRANCE** | A depressed life | Ta-Ha 124, Al-Hashr 19 |`
