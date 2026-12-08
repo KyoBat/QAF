@@ -1,321 +1,162 @@
 /**
- * Histoire Islamique - Leçon 004 : 'Alī ibn Abī Ṭālib
- * علي بن أبي طالب
- * 
- * Le Lion d'Allah, la Porte de la Cité du Savoir
+ * Les Compagnons Illustres — Leçon 004 : 'Alī ibn Abī Ṭālib
+ * Version française : scène authentique, récits des recueils authentiques numérotés
  */
 
-export const content = `# 🦁 عَلِيُّ بْنُ أَبِي طَالِبٍ — Le Lion d'Allah
+export const content = `# 🚩 'Alī ibn Abī Ṭālib : « Un Homme qui Aime Allah et Son Messager »
 
-> **« أَمَا تَرْضَى أَنْ تَكُونَ مِنِّي بِمَنْزِلَةِ هَارُونَ مِنْ مُوسَى »**
+> Khaybar. Le siège dure. Un soir, le Prophète ﷺ fait une annonce, et personne ne dort de la nuit. Sahl ibn Sa'd raconte. (al-Bukhārī 4210)
+
+> **« لأُعْطِيَنَّ هَذِهِ الرَّايَةَ غَدًا رَجُلاً، يَفْتَحُ اللَّهُ عَلَى يَدَيْهِ، يُحِبُّ اللَّهَ وَرَسُولَهُ، وَيُحِبُّهُ اللَّهُ وَرَسُولُهُ . قَالَ فَبَاتَ النَّاسُ يَدُوكُونَ لَيْلَتَهُمْ أَيُّهُمْ يُعْطَاهَا فَلَمَّا أَصْبَحَ النَّاسُ غَدَوْا عَلَى رَسُولِ اللَّهِ ﷺ، كُلُّهُمْ يَرْجُو أَنْ يُعْطَاهَا فَقَالَ أَيْنَ عَلِيُّ بْنُ أَبِي طَالِبٍ . فَقِيلَ هُوَ يَا رَسُولَ اللَّهِ يَشْتَكِي عَيْنَيْهِ. قَالَ فَأَرْسِلُوا إِلَيْهِ . فَأُتِيَ بِهِ فَبَصَقَ رَسُولُ اللَّهِ ﷺ فِي عَيْنَيْهِ، وَدَعَا لَهُ، فَبَرَأَ حَتَّى كَأَنْ لَمْ يَكُنْ بِهِ وَجَعٌ، فَأَعْطَاهُ الرَّايَةَ، فَقَالَ عَلِيٌّ يَا رَسُولَ اللَّهِ أُقَاتِلُهُمْ حَتَّى يَكُونُوا مِثْلَنَا، فَقَالَ انْفُذْ عَلَى رِسْلِكَ حَتَّى تَنْزِلَ بِسَاحَتِهِمْ، ثُمَّ ادْعُهُمْ إِلَى الإِسْلاَمِ، وَأَخْبِرْهُمْ بِمَا يَجِبُ عَلَيْهِمْ مِنْ حَقِّ اللَّهِ فِيهِ، فَوَاللَّهِ لأَنْ يَهْدِيَ اللَّهُ بِكَ رَجُلاً وَاحِدًا خَيْرٌ لَكَ مِنْ أَنْ يَكُونَ لَكَ حُمْرُ النَّعَمِ »**
 >
-> "N'es-tu pas satisfait d'être, par rapport à moi, comme Hārūn par rapport à Mūsā ?"
-> — **Le Prophète ﷺ à 'Alī** [al-Bukhārī 3706, Muslim 2404]
+> *« "Je donnerai demain cet étendard à un homme par les mains duquel Allah donnera la victoire ; il aime Allah et Son Messager, et Allah et Son Messager l'aiment." Les gens passèrent la nuit à se demander lequel d'entre eux le recevrait. Au matin, ils allèrent tous trouver le Messager d'Allah ﷺ, chacun espérant le recevoir. Il dit : "Où est 'Alī ibn Abī Ṭālib ?" On dit : "Il a mal aux yeux, ô Messager d'Allah." Il dit : "Envoyez-le chercher." On l'amena ; le Messager d'Allah ﷺ cracha dans ses yeux et invoqua pour lui, et il guérit comme s'il n'avait jamais eu mal. Il lui donna l'étendard. 'Alī dit : "Ô Messager d'Allah, je les combattrai jusqu'à ce qu'ils soient comme nous ?" Il dit : "Avance tranquillement jusqu'à arriver sur leur terrain, puis appelle-les à l'islam, et informe-les de ce qui leur incombe envers Allah. Par Allah, qu'Allah guide par toi un seul homme vaut mieux pour toi que les chameaux roux." »*
+>
+> — **[Al-Bukhari (4210)]**
+
+Toute une armée espérait cet honneur, et il revint à un homme absent, malade, qui ne l'avait pas demandé. Et la consigne qu'il reçut ne parlait pas de victoire, mais de guidance.
 
 ---
 
-## 📖 Introduction
+## 📋 Qui Était 'Alī ?
 
-Il fut le **premier enfant** à embrasser l'Islam.
-
-Il dormit dans le lit du Prophète ﷺ la nuit où **les assassins** l'attendaient.
-
-Il était le **gendre** du Prophète ﷺ, le père de sa descendance.
-
-Il était le **meilleur juge** des Compagnons : « أَقْضَانَا عَلِيٌّ », disait 'Umar [al-Bukhārī 4481].
-
-Son nom : **'Alī ibn Abī Ṭālib** — Asadullāh, le Lion d'Allah.
+| Information | Ce que disent les textes |
+|-------------|--------------------------|
+| **Nom** | 'Alī ibn Abī Ṭālib, de Quraysh et des Banū Hāshim, Abū al-Ḥasan (titre de chapitre d'al-Bukhārī, *Ṣaḥīḥ*, éd. as-Sulṭāniyya, t. 5 p. 18) |
+| **Cousin et gendre** | Le Prophète ﷺ l'appelait « ton cousin » devant Fāṭima, sa fille et l'épouse de 'Alī (al-Bukhārī 3703) |
+| **Son surnom** | Abū Turāb, « l'homme à la poussière », donné par le Prophète ﷺ (al-Bukhārī 3703) |
+| **Sa place** | *« Comme Aaron pour Moïse, sauf qu'il n'y a pas de prophète après moi »* (al-Bukhārī 4416) |
+| **Témoignage de 'Umar** | L'un de ceux dont le Prophète ﷺ était satisfait à sa mort (al-Bukhārī 3700) |
 
 ---
 
-## 📋 Fiche d'Identité
+## ✍️ 1. « Non, par Allah, Je ne T'Effacerai Jamais »
 
-| Information | Détail |
-|-------------|--------|
-| **Nom complet** | 'Alī ibn Abī Ṭālib ibn 'Abd al-Muṭṭalib al-Hāshimī |
-| **Surnom** | Abū al-Ḥasan, Abū Turāb |
-| **Titre** | Asadullāh (أسد الله) — Le Lion d'Allah |
-| **Naissance** | ~600 EC, La Mecque (30 ans après le Prophète ﷺ) |
-| **Conversion** | Premier enfant à embrasser l'Islam (~10 ans) |
-| **Décès** | 40 H (661 EC), Kufa — ~63 ans, assassiné |
-| **Califat** | 35-40 H (5 ans) |
-| **Épouse principale** | Fāṭima bint Muḥammad ﷺ |
-| **Enfants** | Al-Ḥasan, al-Ḥusayn, Zaynab, Umm Kulthūm, et autres |
+Les Mecquois avaient empêché le Prophète ﷺ d'accomplir sa 'umra, et l'on écrivait le traité. Al-Barā' ibn 'Āzib raconte :
+
+> **« فَلَمَّا كَتَبُوا الْكِتَابَ كَتَبُوا هَذَا مَا قَاضَى عَلَيْهِ مُحَمَّدٌ رَسُولُ اللَّهِ ﷺ. فَقَالُوا لاَ نُقِرُّ بِهَا، فَلَوْ نَعْلَمُ أَنَّكَ رَسُولُ اللَّهِ مَا مَنَعْنَاكَ، لَكِنْ أَنْتَ مُحَمَّدُ بْنُ عَبْدِ اللَّهِ. قَالَ أَنَا رَسُولُ اللَّهِ وَأَنَا مُحَمَّدُ بْنُ عَبْدِ اللَّهِ . ثُمَّ قَالَ لِعَلِيٍّ امْحُ رَسُولُ اللَّهِ . قَالَ لاَ، وَاللَّهِ لاَ أَمْحُوكَ أَبَدًا »**
+>
+> *« Quand ils écrivirent le document, ils écrivirent : "Voici ce sur quoi s'est engagé Muḥammad, le Messager d'Allah ﷺ." Ils dirent : "Nous ne le reconnaissons pas. Si nous savions que tu es le Messager d'Allah, nous ne t'aurions pas empêché ; mais tu es Muḥammad fils de 'Abd Allāh." Il dit : "Je suis le Messager d'Allah, et je suis Muḥammad fils de 'Abd Allāh." Puis il dit à 'Alī : "Efface : le Messager d'Allah." Il dit : "Non, par Allah, je ne t'effacerai jamais." »*
+>
+> — **[Al-Bukhari (2699)]**
+
+Le Prophète ﷺ prit alors le document et écrivit lui-même. L'année suivante, quand il quitta La Mecque, la petite fille de Ḥamza courut derrière lui en criant : « Mon oncle ! Mon oncle ! » 'Alī la prit par la main et la confia à Fāṭima. 'Alī, Ja'far et Zayd se disputèrent sa garde ; le Prophète ﷺ la confia à sa tante maternelle, et dit à 'Alī : *« Tu fais partie de moi, et je fais partie de toi »* (al-Bukhārī 2699).
 
 ---
 
-## 🌅 L'Enfance dans la Maison du Prophète ﷺ
+## 🌙 2. Comme Aaron pour Moïse
 
-### Élevé par le Prophète ﷺ
+Pour l'expédition de Tabūk, le Prophète ﷺ laissa 'Alī à Médine. 'Alī en eut de la peine. Sa'd ibn Abī Waqqāṣ rapporte :
 
-'Alī n'était pas seulement le cousin du Prophète ﷺ — il fut **élevé** dans sa maison.
+> **« خَرَجَ إِلَى تَبُوكَ، وَاسْتَخْلَفَ عَلِيًّا فَقَالَ أَتُخَلِّفُنِي فِي الصِّبْيَانِ وَالنِّسَاءِ قَالَ أَلاَ تَرْضَى أَنْ تَكُونَ مِنِّي بِمَنْزِلَةِ هَارُونَ مِنْ مُوسَى إِلاَّ أَنَّهُ لَيْسَ نَبِيٌّ بَعْدِي »**
+>
+> *« Il partit pour Tabūk et laissa 'Alī à sa place. Celui-ci dit : "Me laisses-tu avec les enfants et les femmes ?" Il dit : "N'es-tu pas satisfait d'être, par rapport à moi, comme Aaron par rapport à Moïse, sauf qu'il n'y a pas de prophète après moi ?" »*
+>
+> — **[Al-Bukhari (4416)]**
 
-Quand 'Alī avait environ **6 ans**, une famine frappa Quraysh. Le Prophète ﷺ, bien que n'ayant pas encore reçu la révélation, proposa à son oncle Abū Ṭālib (père de 'Alī) :
+Et 'Alī lui-même jurait :
 
-> « Laisse-moi prendre 'Alī chez moi pour t'alléger. »
-
-Ainsi, 'Alī grandit sous le **toit** et l'**éducation** directe du Prophète ﷺ.
-
-### Le Premier Enfant Musulman
-
-Quand la révélation vint, 'Alī avait environ **10 ans**.
-
-Un jour, il surprit le Prophète ﷺ et Khadīja en train de prier.
-
-<div class="scene-box">
-
-**📜 La Scène**
-
-**'Alī :** « Qu'est-ce que vous faites ? »
-
-**Le Prophète ﷺ :** « C'est la religion d'Allah qu'Il a choisie pour Lui-même et pour laquelle Il a envoyé Ses messagers. Je t'invite à Allah, l'Unique. »
-
-**'Alī :** « Laisse-moi demander à mon père. »
-
-**Le Prophète ﷺ :** « Si tu ne te convertis pas, garde le secret. »
-
-*[Le lendemain matin]*
-
-**'Alī :** « Allah m'a créé sans consulter Abū Ṭālib. Pourquoi le consulterais-je pour L'adorer ? »
-
-</div>
-
-Il embrassa l'Islam — le **premier enfant** de l'histoire islamique.
+> **« وَالَّذِي فَلَقَ الْحَبَّةَ وَبَرَأَ النَّسَمَةَ إِنَّهُ لَعَهْدُ النَّبِيِّ الأُمِّيِّ ﷺ إِلَىَّ أَنْ لاَ يُحِبَّنِي إِلاَّ مُؤْمِنٌ وَلاَ يُبْغِضَنِي إِلاَّ مُنَافِقٌ »**
+>
+> *« Par Celui qui a fendu la graine et créé les âmes, c'est un engagement que le Prophète illettré ﷺ m'a fait : seul un croyant m'aimera, et seul un hypocrite me détestera. »*
+>
+> — **[Muslim (78)]**
 
 ---
 
-## 🏆 Ses Accomplissements pour l'Islam
+## 🏠 3. Dans la Maison de 'Alī et Fāṭima
 
-### 1. La Nuit du Sacrifice
+Un jour, après une dispute, 'Alī sortit de chez Fāṭima et alla s'allonger dans la mosquée. Sahl ibn Sa'd raconte d'où vient son surnom :
 
-Quand les Quraysh décidèrent de tuer le Prophète ﷺ, Allah l'informa et lui ordonna d'émigrer.
+> **« فَقَالَ النَّبِيُّ ﷺ أَيْنَ ابْنُ عَمِّكِ . قَالَتْ فِي الْمَسْجِدِ. فَخَرَجَ إِلَيْهِ فَوَجَدَ رِدَاءَهُ قَدْ سَقَطَ عَنْ ظَهْرِهِ، وَخَلَصَ التُّرَابُ إِلَى ظَهْرِهِ، فَجَعَلَ يَمْسَحُ التُّرَابَ عَنْ ظَهْرِهِ فَيَقُولُ اجْلِسْ يَا أَبَا تُرَابٍ . مَرَّتَيْنِ »**
+>
+> *« Le Prophète ﷺ dit : "Où est ton cousin ?" Elle dit : "À la mosquée." Il sortit le trouver et vit que son manteau avait glissé de son dos et que la poussière lui collait au dos. Il se mit à lui essuyer la poussière du dos en disant : "Assieds-toi, Abū Turāb !", deux fois. »*
+>
+> — **[Al-Bukhari (3703)]**
 
-Mais les assassins encerclaient sa maison.
+Sahl ajoutait qu'aucun nom n'était plus cher à 'Alī que celui-là (al-Bukhārī 3703). La vie du jeune couple était rude. Fāṭima avait les mains abîmées par la meule ; elle vint demander un serviteur. 'Alī raconte :
 
-Le Prophète ﷺ demanda à 'Alī :
+> **« فَجَاءَ النَّبِيُّ ﷺ إِلَيْنَا، وَقَدْ أَخَذْنَا مَضَاجِعَنَا، فَذَهَبْتُ لأَقُومَ فَقَالَ عَلَى مَكَانِكُمَا . فَقَعَدَ بَيْنَنَا حَتَّى وَجَدْتُ بَرْدَ قَدَمَيْهِ عَلَى صَدْرِي وَقَالَ أَلاَ أُعَلِّمُكُمَا خَيْرًا مِمَّا سَأَلْتُمَانِي إِذَا أَخَذْتُمَا مَضَاجِعَكُمَا تُكَبِّرَا أَرْبَعًا وَثَلاَثِينَ، وَتُسَبِّحَا ثَلاَثًا وَثَلاَثِينَ، وَتَحْمَدَا ثَلاَثَةً وَثَلاَثِينَ، فَهْوَ خَيْرٌ لَكُمَا مِنْ خَادِمٍ »**
+>
+> *« Le Prophète ﷺ vint chez nous alors que nous étions déjà couchés. Je voulus me lever ; il dit : "Restez à votre place." Il s'assit entre nous, au point que je sentis la fraîcheur de ses pieds sur ma poitrine. Il dit : "Ne vous apprendrai-je pas quelque chose de meilleur que ce que vous m'avez demandé ? Quand vous vous couchez, dites Allāhu akbar trente-quatre fois, Subḥān Allāh trente-trois fois, et al-ḥamdu lillāh trente-trois fois : c'est meilleur pour vous qu'un serviteur." »*
+>
+> — **[Al-Bukhari (3705)]**
 
-> « Dors dans mon lit cette nuit. »
+Une autre nuit, le Prophète ﷺ frappa à leur porte :
 
-**'Alī accepta sans hésiter** — sachant que les assassins pouvaient le tuer.
+> **« أَلاَ تُصَلِّيَانِ . فَقُلْتُ يَا رَسُولَ اللَّهِ، أَنْفُسُنَا بِيَدِ اللَّهِ، فَإِذَا شَاءَ أَنْ يَبْعَثَنَا بَعَثَنَا. فَانْصَرَفَ حِينَ قُلْنَا ذَلِكَ وَلَمْ يَرْجِعْ إِلَىَّ شَيْئًا. ثُمَّ سَمِعْتُهُ وَهْوَ مُوَلٍّ يَضْرِبُ فَخِذَهُ وَهْوَ يَقُولُ وَكَانَ الإِنْسَانُ أَكْثَرَ شَىْءٍ جَدَلاً »**
+>
+> *« "Ne priez-vous pas ?" Je dis : "Ô Messager d'Allah, nos âmes sont dans la main d'Allah : s'Il veut nous réveiller, Il nous réveille." Il s'en alla quand nous dîmes cela, sans me répondre. Puis je l'entendis, alors qu'il s'éloignait, se frapper la cuisse en disant : L'homme cependant, est de tous les êtres le plus grand disputeur. »*
+>
+> — **[Al-Bukhari (1127)]**
 
-Il dormit, couvert du manteau vert du Prophète ﷺ.
-
-Les assassins attendirent toute la nuit. À l'aube, quand ils découvrirent que c'était 'Alī, le Prophète ﷺ était déjà loin.
-
-Allah révéla :
-
-> **﴿ وَمِنَ النَّاسِ مَن يَشْرِي نَفْسَهُ ابْتِغَاءَ مَرْضَاتِ اللَّهِ ﴾**
-> "Et parmi les gens, il en est qui se vendent pour la satisfaction d'Allah."
-> — **[Sourate Al-Baqara : 207]**
-
----
-
-### 2. Le Héros de Badr et Khaybar
-
-'Alī était un **guerrier légendaire**. À Badr, il tua plusieurs champions de Quraysh.
-
-Mais c'est à **Khaybar** que sa légende atteignit son apogée.
-
-Le Prophète ﷺ avait assiégé la forteresse pendant des jours. La nuit, il annonça :
-
-> **« لَأُعْطِيَنَّ الرَّايَةَ غَدًا رَجُلًا يُحِبُّ اللهَ وَرَسُولَهُ وَيُحِبُّهُ اللهُ وَرَسُولُهُ »**
-> "Demain, je donnerai l'étendard à un homme qui aime Allah et Son Messager, et qu'Allah et Son Messager aiment."
-
-Chaque Compagnon espérait être cet homme. Le matin, le Prophète ﷺ appela :
-
-— **« Où est 'Alī ? »**
-— *« Il souffre des yeux, ô Messager d'Allah. »*
-
-On amena 'Alī, les yeux douloureux. Le Prophète ﷺ **cracha** dans ses yeux — et ils furent guéris instantanément.
-
-Puis 'Alī marcha vers la forteresse. Il **arracha** la porte de ses gonds — une porte que plusieurs hommes ne pouvaient pas bouger — et l'utilisa comme bouclier.
-
-La forteresse tomba.
+Le verset récité est [Al-Kahf : 54]. Et c'est 'Alī lui-même qui raconte cette scène où il n'a pas le beau rôle : c'est cela aussi, l'honnêteté d'un Compagnon.
 
 ---
 
-### 3. Le Mariage avec Fāṭima
+## ⚖️ 4. Le Meilleur Juge
 
-Parmi tous les prétendants à la main de Fāṭima, c'est **'Alī** que le Prophète ﷺ choisit.
+'Umar ibn al-Khaṭṭāb disait :
 
-Leur mariage fut **simple** :
+> **« أَقْرَؤُنَا أُبَىٌّ، وَأَقْضَانَا عَلِيٌّ »**
+>
+> *« Le meilleur lecteur du Coran parmi nous est Ubayy, et le meilleur juge parmi nous est 'Alī. »*
+>
+> — **[Al-Bukhari (4481)]**
 
-| Élément | Détail |
-|---------|--------|
-| **Dot** | L'armure de 'Alī (400 dirhams) |
-| **Lit** | Une peau de mouton |
-| **Nourriture** | Dattes et eau |
+Devenu calife, 'Alī ne chercha pas à imposer ses propres avis contre ceux de ses prédécesseurs :
 
-Mais de cette union naquirent **al-Ḥasan** et **al-Ḥusayn** — les deux seigneurs de la jeunesse du Paradis, et la **descendance** du Prophète ﷺ.
+> **« اقْضُوا كَمَا كُنْتُمْ تَقْضُونَ، فَإِنِّي أَكْرَهُ الاِخْتِلاَفَ حَتَّى يَكُونَ لِلنَّاسِ جَمَاعَةٌ، أَوْ أَمُوتَ كَمَا مَاتَ أَصْحَابِي »**
+>
+> *« Jugez comme vous jugiez, car je déteste la division, jusqu'à ce que les gens soient unis, ou que je meure comme sont morts mes compagnons. »*
+>
+> — **[Al-Bukhari (3707)]**
 
-Le Prophète ﷺ dit :
-
-> **« فَاطِمَةُ بَضْعَةٌ مِنِّي، مَنْ أَغْضَبَهَا أَغْضَبَنِي »**
-> "Fāṭima est une partie de moi. Celui qui la met en colère me met en colère."
-
----
-
-### 4. Le Savant Par Excellence
-
-'Alī était connu pour son **savoir profond** :
-
-| Domaine | Sa Maîtrise |
-|---------|-------------|
-| **Coran** | Il connaissait le moment et le contexte de chaque révélation |
-| **Fiqh** | Les Compagnons le consultaient pour les questions complexes |
-| **Langue arabe** | Il établit les bases de la grammaire arabe |
-| **Éloquence** | Réputé pour ses sermons et sa sagesse |
-| **Justice** | 'Umar disait : « Sans 'Alī, 'Umar aurait péri » |
-
-'Umar dit :
-
-> **« أَقْضَانَا عَلِيٌّ »**
-> "Le meilleur d'entre nous en jugement est 'Alī." [al-Bukhārī 4481]
+Et quand on lui demandait qui était le meilleur après le Prophète ﷺ, il citait Abū Bakr puis 'Umar, et disait de lui-même : *« Je ne suis qu'un homme parmi les musulmans »* (al-Bukhārī 3671).
 
 ---
 
-## 😢 Son Califat et Son Martyre
+## 🛡️ 5. Plutôt Tomber du Ciel que Mentir
 
-### Un Califat Difficile
+'Alī savait le poids d'une parole attribuée au Prophète ﷺ. Suwayd ibn Ghafala l'entendit dire :
 
-'Alī devint calife après l'assassinat de 'Uthmān, dans une période de **fitna** (discorde).
+> **« إِذَا حَدَّثْتُكُمْ عَنْ رَسُولِ اللَّهِ ﷺ حَدِيثًا فَوَاللَّهِ، لأَنْ أَخِرَّ مِنَ السَّمَاءِ أَحَبُّ إِلَىَّ مِنْ أَنْ أَكْذِبَ عَلَيْهِ، وَإِذَا حَدَّثْتُكُمْ فِيمَا بَيْنِي وَبَيْنَكُمْ فَإِنَّ الْحَرْبَ خَدْعَةٌ، وَإِنِّي سَمِعْتُ رَسُولَ اللَّهِ ﷺ يَقُولُ سَيَخْرُجُ قَوْمٌ فِي آخِرِ الزَّمَانِ، حُدَّاثُ الأَسْنَانِ، سُفَهَاءُ الأَحْلاَمِ، يَقُولُونَ مِنْ خَيْرِ قَوْلِ الْبَرِيَّةِ، لاَ يُجَاوِزُ إِيمَانُهُمْ حَنَاجِرَهُمْ، يَمْرُقُونَ مِنَ الدِّينِ كَمَا يَمْرُقُ السَّهْمُ مِنَ الرَّمِيَّةِ »**
+>
+> *« Quand je vous rapporte un hadith du Messager d'Allah ﷺ, par Allah, tomber du ciel m'est plus cher que de mentir sur lui ; et quand je vous parle de ce qui est entre vous et moi, la guerre est ruse. J'ai entendu le Messager d'Allah ﷺ dire : "Il sortira à la fin des temps des gens jeunes d'âge, faibles d'esprit ; ils diront les meilleures paroles des créatures, mais leur foi ne dépassera pas leur gorge. Ils sortiront de la religion comme la flèche traverse le gibier." »*
+>
+> — **[Al-Bukhari (6930)]**
 
-Il dut faire face à :
-
-| Épreuve | Description |
-|---------|-------------|
-| **Bataille du Chameau** | Contre 'Ā'isha, Ṭalḥa et al-Zubayr (par malentendu) |
-| **Bataille de Ṣiffīn** | Contre Mu'āwiya |
-| **Les Khārijites** | Ceux qui se retournèrent contre lui |
-
-Malgré ces épreuves, 'Alī resta **juste** et **miséricordieux** envers ses adversaires.
-
-### L'Assassinat
-
-Le 17 Ramaḍān 40 H, alors qu'il se rendait à la prière du Fajr, un Khārijite nommé **'Abd al-Raḥmān ibn Muljam** le frappa à la tête avec une épée empoisonnée.
-
-'Alī dit :
-
-> **« فُزْتُ وَرَبِّ الْكَعْبَةِ »**
-> "J'ai réussi, par le Seigneur de la Ka'ba !" *(rapporté par les historiens)*
-
-Il mourut deux jours plus tard, à **63 ans** — le même âge que le Prophète ﷺ.
-
-Ses dernières recommandations :
-
-> « Traitez bien mon assassin. S'il survit, c'est mon droit (de pardonner ou non). S'il meurt avant moi, ne mutilez pas son corps. »
+Ces gens, les Khawārij, sortirent en effet sous son califat, et 'Alī marcha contre eux avec son armée (Muslim 1066). Sa propre prudence avec les paroles rapportées est une leçon pour nous : on a beaucoup inventé sur 'Alī, et l'un des grands savants de la génération suivante, Muḥammad ibn Sīrīn, estimait que la plupart de ce qu'on rapportait de lui était mensonger (al-Bukhārī 3707).
 
 ---
 
-## 💬 Ses Paroles Célèbres
+## 📚 Ce que Cette Leçon Nous Apprend
 
-| Parole | Signification |
-|--------|---------------|
-| *« النَّاسُ نِيَامٌ فَإِذَا مَاتُوا انْتَبَهُوا »* | "Les gens dorment ; quand ils meurent, ils se réveillent" |
-| *« قِيمَةُ كُلِّ امْرِئٍ مَا يُحْسِنُهُ »* | "La valeur de chaque homme est ce qu'il maîtrise" |
-| *« الْعِلْمُ خَيْرٌ مِنَ الْمَالِ، الْعِلْمُ يَحْرُسُكَ وَأَنْتَ تَحْرُسُ الْمَالَ »* | "Le savoir vaut mieux que l'argent : le savoir te protège, toi tu protèges l'argent" |
-| *« خَالِطُوا النَّاسَ مُخَالَطَةً إِنْ مِتُّمْ بَكَوْا عَلَيْكُمْ »* | "Fréquentez les gens de sorte que s'ils meurent, ils vous pleurent" |
-| *« أَعْجَزُ النَّاسِ مَنْ عَجَزَ عَنِ اكْتِسَابِ الْإِخْوَانِ »* | "Le plus incapable des gens est celui qui ne peut se faire des amis" |
-
----
-
-## 🔗 Sa Relation avec le Prophète ﷺ
-
-### Le Hadith de Manzila
-
-<div class="scene-box">
-
-**📜 Avant l'Expédition de Tabūk**
-
-*Lors de l'expédition de Tabūk, le Prophète ﷺ laissa 'Alī à Médine pour s'occuper des affaires.*
-
-**🟣 'Alī :** « Me laisses-tu avec les femmes et les enfants ? »
-
-**Le Prophète ﷺ :** « **أَمَا تَرْضَى أَنْ تَكُونَ مِنِّي بِمَنْزِلَةِ هَارُونَ مِنْ مُوسَى، إِلَّا أَنَّهُ لَا نَبِيَّ بَعْدِي** — N'es-tu pas satisfait d'être par rapport à moi comme Hārūn par rapport à Mūsā, sauf qu'il n'y a pas de prophète après moi ? »
-
-</div>
-
-### Abū Turāb — Le Père de la Poussière
-
-Un jour, le Prophète ﷺ trouva 'Alī endormi dans la mosquée, couvert de poussière. Il lui dit affectueusement :
-
-> **« قُمْ أَبَا تُرَابٍ »**
-> "Lève-toi, Abū Turāb (père de la poussière) !"
-
-Ce surnom devint un **titre d'honneur** que 'Alī aimait.
+| Leçon | Le texte |
+|-------|----------|
+| 🚩 **Guider vaut mieux que vaincre** | *« Qu'Allah guide par toi un seul homme… »* (al-Bukhārī 4210) |
+| ✍️ **Aimer le Prophète ﷺ avec fermeté** | *« Je ne t'effacerai jamais »* (al-Bukhārī 2699) |
+| 🏠 **La simplicité au foyer** | *« C'est meilleur pour vous qu'un serviteur »* (al-Bukhārī 3705) |
+| ⚖️ **Préférer l'union à son propre avis** | *« Je déteste la division »* (al-Bukhārī 3707) |
+| 🛡️ **Ne rien attribuer au Prophète ﷺ sans certitude** | *« Tomber du ciel m'est plus cher que de mentir sur lui »* (al-Bukhārī 6930) |
 
 ---
 
-## 💎 Leçons à Retenir
+## 💭 Réflexion
 
-### 1. Le Sacrifice Sans Hésitation
-
-La nuit de l'Hégire, il dormit dans le lit du Prophète ﷺ entouré de **40 assassins** qui voulaient sa tête.
-
-Il ne demanda pas : « Qu'est-ce que j'y gagne ? » mais : **« De quoi l'Islam a-t-il besoin ? »**
-
-Sacrifierions-nous à ce niveau ? Ou calculons-nous tout ?
-
-### 2. Force et Sagesse : un Équilibre Rare
-
-« Lion d'Allah » sur le champ de bataille. « Le meilleur juge d'entre nous » en jurisprudence.
-
-'Alī prouve que la **force sans savoir est dangereuse**, et le savoir sans courage est impuissant.
-
-Le musulman complet unit les deux.
-
-### 3. La Simplicité Malgré la Grandeur
-
-Gendre du Prophète ﷺ. Père de la lignée prophétique. Calife des musulmans.
-
-Et pourtant : son lit était une peau de mouton, sa nourriture du pain et du sel.
-
-**La vraie grandeur n'a pas besoin d'étalage.**
-
-### 4. La Justice Même Envers l'Assassin
-
-Quand Ibn Muljam le frappa, il dit :
-
-> « Si je vis, c'est moi qui décide de son sort. Si je meurs, ne le mutiler pas. »
-
-Justice même envers **son meurtrier**. Faisons-nous preuve de justice envers ceux qui nous nuisent ?
-
-### 5. La Parole qui Traverse les Siècles
-
-*Nahj al-Balāgha* — recueil compilé au IVᵉ siècle de l'hégire, sans chaînes de transmission : son attribution à 'Alī est discutée.
-
-**La parole vraie survit. La parole fausse meurt.**
+'Alī raconte lui-même une scène où il a répondu de travers au Prophète ﷺ. Et vous, êtes-vous capable de raconter vos propres erreurs, pour que d'autres en profitent ?
 
 ---
 
-## 📊 Résumé
-
-| Aspect | 'Alī ibn Abī Ṭālib |
-|--------|-------------------|
-| **Titre** | Asadullāh — Le Lion d'Allah |
-| **Rang** | 4ème Calife, 4ème meilleur Compagnon |
-| **Famille** | Cousin et gendre du Prophète ﷺ |
-| **Enfants** | Al-Ḥasan, al-Ḥusayn (lignée prophétique) |
-| **Caractère** | Bravoure, savoir, justice, simplicité |
-| **Fin** | Martyr, assassiné pendant le mois de Ramaḍān |
-| **Leçon** | Sacrifice + savoir + force + justice |
-
----
-
-## 📚 Sources
+## 📚 Sources et Références
 
 | Ouvrage | Auteur |
 |---------|--------|
-| *Ṣaḥīḥ al-Bukhārī* | Al-Bukhārī |
-| *Ṣaḥīḥ Muslim* | Muslim |
-| *Nahj al-Balāgha* | Compilé par al-Sharīf al-Raḍī (attribution discutée) |
-| *Siyar A'lām an-Nubalā'* | Adh-Dhahabī |
-| *Al-Bidāya wa-n-Nihāya* | Ibn Kathīr |
-| *Faḍā'il al-Ṣaḥāba* | Aḥmad ibn Ḥanbal |
+| **Sahih Al-Bukhari** — n° 1127, 2699, 3671, 3700, 3703, 3705, 3707, 4210, 4416, 4481 et 6930 ; titre de chapitre (éd. as-Sulṭāniyya, t. 5 p. 18) | Imam Al-Bukhari |
+| **Sahih Muslim** — n° 78 et 1066 | Imam Muslim |
+
+> 💡 **D'où viennent ces paroles ?** Chaque récit de cette leçon vient du Coran ou des recueils de hadiths, avec son numéro ; le nom de 'Alī vient d'un titre de chapitre d'al-Bukhārī. Le savant Muḥammad ibn Sīrīn avertissait déjà que la plupart de ce qu'on rapportait de 'Alī était mensonger (al-Bukhārī 3707) : nous avons donc été particulièrement prudents. Nous avons retiré ce qui ne vient que des livres de Sîra et d'histoire, sans chaîne authentique : la nuit de l'Hégire dans le lit du Prophète ﷺ, la porte de Khaybar arrachée, ses fondements de la grammaire arabe, les dates, les détails de son califat et de son assassinat (dont sa recommandation au sujet de son meurtrier), et les paroles célèbres qu'on lui prête sans référence. La phrase « Sans 'Alī, 'Umar aurait péri » n'a pas de chaîne authentique ; ce que 'Umar a dit, d'après al-Bukhārī, c'est : *« le meilleur juge parmi nous est 'Alī »*. Nous n'avons pas repris non plus l'idée que 'Alī fut le premier à embrasser l'islam : cette parole de Zayd ibn Arqam est rapportée par at-Tirmidhī (at-Tirmidhī 3735), qui rapporte aussi qu'Ibrāhīm an-Nakha'ī l'a contestée, et at-Tirmidhī 3734 est jugé faible par al-Albānī. Pour aller plus loin, étudiez la vie des Compagnons auprès d'un maître : rapprochez-vous des savants et des enseignants de confiance de votre ville, et posez-leur vos questions. ﴿ Demandez donc aux gens du rappel si vous ne savez pas ﴾ [An-Nahl : 43]
 
 ---
 
 **والله أعلم**
-
-**رَبِّ زِدْنِي عِلْمًا — « Ô mon Seigneur, augmente ma science »**
-`;
+`

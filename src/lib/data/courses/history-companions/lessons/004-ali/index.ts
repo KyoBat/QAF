@@ -13,14 +13,14 @@ export const lesson004 = {
   duration: '35min',
   order: 4,
   title: {
-    fr: '\'Alī ibn Abī Ṭālib — Le Lion d\'Allah',
-    ar: 'علي بن أبي طالب — أسد الله',
-    en: '\'Alī ibn Abī Ṭālib — The Lion of Allah'
+    fr: '\'Alī ibn Abī Ṭālib — Celui qu\'Aiment Allah et Son Messager',
+    ar: 'علي بن أبي طالب — يحبه الله ورسوله',
+    en: '\'Alī ibn Abī Ṭālib — Beloved of Allah and His Messenger'
   },
   description: {
-    fr: 'Le premier enfant musulman, le meilleur juge des Compagnons, le gendre du Prophète ﷺ.',
-    ar: 'أول طفل مسلم، أقضى الصحابة، صهر النبي ﷺ.',
-    en: 'The first Muslim child, the best judge among the Companions, the son-in-law of the Prophet ﷺ.'
+    fr: 'Le porteur de l\'étendard de Khaybar, « comme Aaron pour Moïse », Abū Turāb, le meilleur juge selon \'Umar.',
+    ar: 'حامل راية خيبر، بمنزلة هارون من موسى، أبو تراب، وأقضى الصحابة كما قال عمر.',
+    en: 'The bearer of the banner at Khaybar, "like Aaron to Moses", Abū Turāb, the best judge according to \'Umar.'
   },
   content: {
     fr: frContent,
