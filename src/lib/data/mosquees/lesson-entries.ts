@@ -764,9 +764,9 @@ export const lessonEntries: BankEntry[] = [
     lessonId: 'seerah-014',
     kind: 'lesson',
     question: {
-      fr: "À l'arrivée à Médine, le Prophète ﷺ a fait deux choses avant tout le reste. Lesquelles — et pourquoi la fraternité est-elle venue avant l'organisation politique ?",
-      ar: 'عند القدوم إلى المدينة بدأ النبيُّ ﷺ بأمرين قبل كلِّ شيء. فما هما؟ ولماذا سبقت المؤاخاةُ التنظيمَ السياسيَّ؟',
-      en: 'On arriving in Medina, the Prophet ﷺ did two things before anything else. Which two — and why did brotherhood come before political organisation?',
+      fr: "À Médine, un homme des Anṣār offrit à son frère émigré la moitié de tous ses biens. Le frère refusa, et ne posa qu'une seule question. Laquelle ?",
+      ar: 'في المدينة عرض رجلٌ من الأنصار على أخيه المهاجر نصفَ ماله كلِّه، فأبى، ولم يسأله إلا سؤالًا واحدًا. فما هو؟',
+      en: 'In Medina, a man of the Anṣār offered his emigrant brother half of everything he owned. The brother declined, and asked only one question. What was it?',
     },
   },
   {
@@ -775,9 +775,9 @@ export const lessonEntries: BankEntry[] = [
     lessonId: 'seerah-015',
     kind: 'lesson',
     question: {
-      fr: "Un texte écrit a réglé la vie commune entre musulmans, juifs et païens à Médine — quatorze siècles avant les constitutions modernes. Que garantissait-il exactement ?",
-      ar: 'وثيقةٌ مكتوبة نظَّمت العيشَ المشترك بين المسلمين واليهود والمشركين في المدينة — قبل الدساتير الحديثة بأربعة عشر قرنًا. فماذا كانت تضمن بالضبط؟',
-      en: 'A written document governed shared life between Muslims, Jews and pagans in Medina — fourteen centuries before modern constitutions. What exactly did it guarantee?',
+      fr: "Un juif de Médine vint se plaindre au Prophète ﷺ : un musulman l'avait giflé. Qu'a fait le Prophète ﷺ, et que nous apprend sa réponse ?",
+      ar: 'جاء يهوديٌّ من أهل المدينة يشكو إلى النبيِّ ﷺ أن مسلمًا لطمه. فماذا صنع النبيُّ ﷺ؟ وماذا يعلِّمنا جوابه؟',
+      en: 'A Jew of Medina came to complain to the Prophet ﷺ that a Muslim had slapped him. What did the Prophet ﷺ do, and what does his answer teach us?',
     },
   },
 
