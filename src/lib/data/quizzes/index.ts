@@ -30,6 +30,8 @@ import quizAqeedahAvancee from './aqeedah/quiz-aqeedah-avancee';
 export { quizAqeedahAvancee };
 import quizAqeedahNiveau2 from './aqeedah/quiz-aqeedah-niveau-2';
 export { quizAqeedahNiveau2 };
+import quizSectesRefutations from './aqeedah/quiz-sectes-refutations';
+export { quizSectesRefutations };
 
 // Quizzes - Invocations (ADIA)
 import quizAdiaQuotidiennes from './adia/quiz-invocations-quotidiennes';
@@ -109,6 +111,7 @@ const allQuizzes: Quiz[] = [
   quizFondementsFoi,
   quizAqeedahNiveau2,
   quizAqeedahAvancee,
+  quizSectesRefutations,
   // Invocations (ADIA)
   quizAdiaQuotidiennes,
   quizAdiaSalat,
