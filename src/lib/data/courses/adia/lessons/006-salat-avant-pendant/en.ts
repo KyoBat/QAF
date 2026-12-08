@@ -94,29 +94,24 @@ From Jābir ibn ‘Abdillāh — may Allah be pleased with them both — the Mes
 
 After the opening takbir and before al-Fātiḥa, it is recommended to say the opening invocation.
 
-### 📿 First formula (the best known)
+### 📿 First formula
 
-> **🟠 « سُبْحَانَكَ اللَّهُمَّ وَبِحَمْدِكَ، وَتَبَارَكَ اسْمُكَ، وَتَعَالَىٰ جَدُّكَ، وَلَا إِلَٰهَ غَيْرُكَ » 🟠**
+> **🟠 « اللَّهُمَّ بَاعِدْ بَيْنِي وَبَيْنَ خَطَايَايَ كَمَا بَاعَدْتَ بَيْنَ الْمَشْرِقِ وَالْمَغْرِبِ، اللَّهُمَّ نَقِّنِي مِنَ الْخَطَايَا كَمَا يُنَقَّى الثَّوْبُ الْأَبْيَضُ مِنَ الدَّنَسِ، اللَّهُمَّ اغْسِلْ خَطَايَايَ بِالْمَاءِ وَالثَّلْجِ وَالْبَرَدِ » 🟠**
 >
-> **🔢 Repetitions:** 🟢 **Once (×1)** — at the start of every prayer
+> **🔢 Repetitions:** 🟢 **Once (×1)** — between the takbir and the recitation
 
-**"Glory and praise be to You, O Allah; blessed is Your name, exalted is Your majesty, and there is no deity other than You."**
+**"O Allah, distance me from my sins as You have distanced the East from the West. O Allah, cleanse me of sins as a white garment is cleansed of dirt. O Allah, wash away my sins with water, snow and hail."**
 
 #### 📚 Source
 
 | Source | Reference | Status |
 |--------|-----------|--------|
-| **Sunan Abī Dāwūd** | 776 | ✅ Authentic |
-| **Sunan at-Tirmidhī** | 243 | ✅ Good and authentic |
-| **Authenticated by al-Albānī** | Ṣaḥīḥ Abī Dāwūd | ✅ Authentic |
+| **Sahih al-Bukhārī** | 744 | ✅ Authentic |
+| **Sahih Muslim** | 598 | ✅ Authentic |
 
-#### 💎 Explanation of the meanings
+#### 💎 What he said in his silence
 
-- **Subḥānaka**: I declare You free of every imperfection, O Allah
-- **Wa biḥamdika**: and I praise You for Your perfection
-- **Tabāraka-smuka**: Your goodness and blessing are immense and abundant
-- **Ta‘ālā jadduka**: Your greatness and majesty are exalted
-- **Wa lā ilāha ghayruka**: none is rightfully worshipped besides You
+Abū Hurayra — may Allah be pleased with him — noticed that the Prophet ﷺ remained silent for a short moment between the takbir and the recitation. He said: "May my father and mother be your ransom, O Messenger of Allah! What do you say in your silence between the takbir and the recitation?" He replied: "I say: Allāhumma bā‘id baynī wa bayna khaṭāyāya…" (al-Bukhārī 744).
 
 ---
 
@@ -349,7 +344,7 @@ Between the two prostrations, one says:
 ### ✅ Good practices
 
 - ✅ Repeat after the muezzin attentively
-- ✅ Memorize at least the short opening invocation
+- ✅ Memorize at least one opening invocation
 - ✅ Repeat the tasbih in rukū‘ and sujūd without hurrying
 - ✅ Ask for whatever you wish in prostration
 - ✅ Take your time in each position
@@ -383,7 +378,7 @@ Between the two prostrations, one says:
 
 - [ ] Learn the Adhan invocation
 - [ ] Practise repeating after the muezzin
-- [ ] Learn the short opening invocation
+- [ ] Learn the first opening invocation
 
 #### Week 2
 
@@ -405,7 +400,7 @@ Between the two prostrations, one says:
 |------------|------|--------|--------|
 | Repeating after the muezzin | At the Adhan | According to the Adhan | Bukhari & Muslim |
 | Adhan invocation | After the Adhan | ×1 | Bukhari: 614 |
-| Opening invocation | After the takbir | ×1 | Abu Dawud: 776 |
+| Opening invocation | After the takbir | ×1 | Bukhari: 744 |
 | Seeking refuge | Before recitation | ×1 | Qur'an |
 | Subḥāna rabbiya-l-‘aẓīm | Rukū‘ | Repeated | Muslim: 772 |
 | Sami‘a Allāhu liman ḥamidah | Rising from rukū‘ | ×1 | Bukhari: 799 |

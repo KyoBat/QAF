@@ -65,7 +65,6 @@ const content = `
 | Method | Evidence |
 |--------|----------|
 | **Al-Ikhlas, Al-Falaq and An-Nas** | Three times in the evening and morning: "they will suffice you against everything" (Abu Dawud 5082, At-Tirmidhi 3575) |
-| **Ayat al-Kursi at bedtime** | A guardian from Allah stays with him until morning (Al-Bukhari 2311) |
 | **"A'udhu bi-kalimati Llahi t-tammati min sharri ma khalaq"** | Nothing will harm him as long as he is at that halt (Muslim 2708) |
 | **Relying on Allah** | ﴿ وَمَن يَتَوَكَّلْ عَلَى اللَّهِ فَهُوَ حَسْبُهُ ﴾ (At-Talaq: 3) |
 

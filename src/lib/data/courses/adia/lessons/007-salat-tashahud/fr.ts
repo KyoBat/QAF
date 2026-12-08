@@ -40,7 +40,7 @@ D’après ‘Abdullāh ibn Mas‘ūd — qu’Allah l’agrée :
 
 > **« Le Messager d’Allah ﷺ m’a enseigné le Tashahhud, ma paume entre ses deux paumes, comme il m’enseignait une sourate du Coran. »**
 
-[Bukhari & Muslim]
+[Rapporté par al-Bukhārī : 6265, Muslim : 402]
 
 ---
 
@@ -102,7 +102,7 @@ D’après Ka‘b ibn ‘Ujra — qu’Allah l’agrée :
 
 > **On dit : « Ô Messager d’Allah, le salut sur toi, nous le connaissons ; mais comment prier sur toi ? » Il dit : « Dites : Allāhumma ṣalli ‘alā Muḥammad wa ‘alā āli Muḥammad… »**
 
-[Bukhari & Muslim]
+[Rapporté par al-Bukhārī : 4797, Muslim : 406]
 
 ---
 
@@ -183,7 +183,7 @@ D’après Abū Bakr aṣ-Ṣiddīq — qu’Allah l’agrée :
 
 > **Je dis : « Ô Messager d’Allah, enseigne-moi une invocation à dire dans ma prière. » Il dit : « Dis : Allāhumma innī ẓalamtu nafsī… »**
 
-[Bukhari & Muslim]
+[Rapporté par al-Bukhārī : 834, Muslim : 2705]
 
 ---
 
@@ -208,7 +208,7 @@ D’après Mu‘ādh ibn Jabal — qu’Allah l’agrée —, le Messager d’Al
 
 > **« Ô Mu‘ādh, par Allah, je t’aime… Je te recommande, ô Mu‘ādh : ne manque pas de dire à la fin de chaque prière : “Allāhumma a‘innī ‘alā dhikrika wa shukrika wa ḥusni ‘ibādatik.” »**
 
-[Rapporté par Abū Dāwūd et an-Nasā’ī, authentifié par al-Albānī]
+[Rapporté par Abū Dāwūd : 1522 et an-Nasā’ī : 1303, authentifié par al-Albānī]
 
 ---
 
@@ -231,13 +231,13 @@ Une fois toutes les invocations terminées, la prière se clôt par **le salut f
 | **Sahih Muslim** | 582 | ✅ Authentique |
 | **Sunan Abī Dāwūd** | 996 | ✅ Authentique |
 
-#### 💎 Le salut final clôt la prière
+#### 💎 À droite puis à gauche
 
-Le Prophète ﷺ a dit :
+D’après Sa‘d ibn Abī Waqqāṣ — qu’Allah l’agrée :
 
-> **« Son entrée en état de sacralisation est le takbir, et sa sortie est le taslīm. »**
+> **« Je voyais le Messager d’Allah ﷺ saluer à sa droite et à sa gauche, au point que je voyais la blancheur de sa joue. »**
 
-[Rapporté par Abū Dāwūd : 61 et at-Tirmidhī : 3, authentifié par al-Albānī]
+[Rapporté par Muslim : 582]
 
 ---
 

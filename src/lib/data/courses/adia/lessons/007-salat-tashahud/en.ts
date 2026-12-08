@@ -40,7 +40,7 @@ From ‘Abdullāh ibn Mas‘ūd — may Allah be pleased with him:
 
 > **"The Messenger of Allah ﷺ taught me the Tashahhud, my palm between his two palms, just as he would teach me a surah of the Qur'an."**
 
-[Bukhari & Muslim]
+[Reported by al-Bukhārī: 6265, Muslim: 402]
 
 ---
 
@@ -102,7 +102,7 @@ From Ka‘b ibn ‘Ujra — may Allah be pleased with him:
 
 > **It was said: "O Messenger of Allah, we know how to greet you with peace, but how should we send prayers upon you?" He said: "Say: Allāhumma ṣalli ‘alā Muḥammad wa ‘alā āli Muḥammad…"**
 
-[Bukhari & Muslim]
+[Reported by al-Bukhārī: 4797, Muslim: 406]
 
 ---
 
@@ -183,7 +183,7 @@ From Abū Bakr aṣ-Ṣiddīq — may Allah be pleased with him:
 
 > **I said: "O Messenger of Allah, teach me a supplication to say in my prayer." He said: "Say: Allāhumma innī ẓalamtu nafsī…"**
 
-[Bukhari & Muslim]
+[Reported by al-Bukhārī: 834, Muslim: 2705]
 
 ---
 
@@ -208,7 +208,7 @@ From Mu‘ādh ibn Jabal — may Allah be pleased with him — the Messenger of 
 
 > **"O Mu‘ādh, by Allah, I love you… I advise you, O Mu‘ādh: never fail to say at the end of every prayer: 'Allāhumma a‘innī ‘alā dhikrika wa shukrika wa ḥusni ‘ibādatik.'"**
 
-[Reported by Abū Dāwūd and an-Nasā’ī, authenticated by al-Albānī]
+[Reported by Abū Dāwūd: 1522 and an-Nasā’ī: 1303, authenticated by al-Albānī]
 
 ---
 
@@ -231,13 +231,13 @@ Once all the invocations are completed, the prayer ends with **the final salutat
 | **Sahih Muslim** | 582 | ✅ Authentic |
 | **Sunan Abī Dāwūd** | 996 | ✅ Authentic |
 
-#### 💎 The final salutation ends the prayer
+#### 💎 To the right, then to the left
 
-The Prophet ﷺ said:
+From Sa‘d ibn Abī Waqqāṣ — may Allah be pleased with him:
 
-> **"Its entry into sanctity is the takbir, and its exit is the taslīm."**
+> **"I used to see the Messenger of Allah ﷺ give the salutation to his right and to his left, until I could see the whiteness of his cheek."**
 
-[Reported by Abū Dāwūd: 61 and at-Tirmidhī: 3, authenticated by al-Albānī]
+[Reported by Muslim: 582]
 
 ---
 

@@ -94,29 +94,24 @@ D’après Jābir ibn ‘Abdillāh — qu’Allah les agrée — le Messager d�
 
 Après le takbir d’entrée et avant la Fātiḥa, il est recommandé de dire l’invocation d’ouverture.
 
-### 📿 Première formule (la plus connue)
+### 📿 Première formule
 
-> **🟠 « سُبْحَانَكَ اللَّهُمَّ وَبِحَمْدِكَ، وَتَبَارَكَ اسْمُكَ، وَتَعَالَىٰ جَدُّكَ، وَلَا إِلَٰهَ غَيْرُكَ » 🟠**
+> **🟠 « اللَّهُمَّ بَاعِدْ بَيْنِي وَبَيْنَ خَطَايَايَ كَمَا بَاعَدْتَ بَيْنَ الْمَشْرِقِ وَالْمَغْرِبِ، اللَّهُمَّ نَقِّنِي مِنَ الْخَطَايَا كَمَا يُنَقَّى الثَّوْبُ الْأَبْيَضُ مِنَ الدَّنَسِ، اللَّهُمَّ اغْسِلْ خَطَايَايَ بِالْمَاءِ وَالثَّلْجِ وَالْبَرَدِ » 🟠**
 >
-> **🔢 Répétitions :** 🟢 **Une fois (×1)** — au début de chaque prière
+> **🔢 Répétitions :** 🟢 **Une fois (×1)** — entre le takbir et la lecture
 
-**« Gloire et louange à Toi, ô Allah ; béni soit Ton nom, élevée soit Ta majesté, et il n’y a de divinité que Toi. »**
+**« Ô Allah, éloigne-moi de mes péchés comme Tu as éloigné l’Orient de l’Occident. Ô Allah, purifie-moi des péchés comme on purifie le vêtement blanc de la souillure. Ô Allah, lave mes péchés avec l’eau, la neige et la grêle. »**
 
 #### 📚 Source
 
 | Source | Référence | Statut |
 |--------|-----------|--------|
-| **Sunan Abī Dāwūd** | 776 | ✅ Authentique |
-| **Sunan at-Tirmidhī** | 243 | ✅ Bon et authentique |
-| **Authentifié par al-Albānī** | Ṣaḥīḥ Abī Dāwūd | ✅ Authentique |
+| **Sahih al-Bukhārī** | 744 | ✅ Authentique |
+| **Sahih Muslim** | 598 | ✅ Authentique |
 
-#### 💎 Explication des sens
+#### 💎 Ce qu’il disait dans son silence
 
-- **Subḥānaka** : je Te déclare exempt de toute imperfection, ô Allah
-- **Wa biḥamdika** : et je Te loue pour Ta perfection
-- **Tabāraka-smuka** : Ton bien et Ta bénédiction sont immenses et abondants
-- **Ta‘ālā jadduka** : Ta grandeur et Ta majesté sont élevées
-- **Wa lā ilāha ghayruka** : nul n’est adoré à juste titre en dehors de Toi
+Abū Hurayra — qu’Allah l’agrée — remarqua que le Prophète ﷺ se taisait un court instant entre le takbir et la lecture. Il lui dit : « Que mon père et ma mère te soient rançon, ô Messager d’Allah ! Que dis-tu pendant ce silence entre le takbir et la lecture ? » Il répondit : « Je dis : Allāhumma bā‘id baynī wa bayna khaṭāyāya… » (al-Bukhārī 744).
 
 ---
 
@@ -349,7 +344,7 @@ Entre les deux prosternations, on dit :
 ### ✅ Les bonnes pratiques
 
 - ✅ Répéter après le muezzin avec attention
-- ✅ Mémoriser au moins la courte invocation d’ouverture
+- ✅ Mémoriser au moins une invocation d’ouverture
 - ✅ Répéter le tasbih dans le rukū‘ et le sujūd sans se presser
 - ✅ Invoquer ce que tu veux en prosternation
 - ✅ Prendre son temps dans chaque position
@@ -383,7 +378,7 @@ Entre les deux prosternations, on dit :
 
 - [ ] Apprends l’invocation de l’Adhan
 - [ ] Entraîne-toi à répéter après le muezzin
-- [ ] Apprends la courte invocation d’ouverture
+- [ ] Apprends la première invocation d’ouverture
 
 #### Semaine 2
 
@@ -405,7 +400,7 @@ Entre les deux prosternations, on dit :
 |------------|--------|--------|--------|
 | Répéter après le muezzin | À l’Adhan | Selon l’Adhan | Bukhari & Muslim |
 | Invocation de l’Adhan | Après l’Adhan | ×1 | Bukhari : 614 |
-| Invocation d’ouverture | Après le takbir | ×1 | Abu Dawud : 776 |
+| Invocation d’ouverture | Après le takbir | ×1 | Bukhari : 744 |
 | Demande de protection | Avant la lecture | ×1 | Coran |
 | Subḥāna rabbiya-l-‘aẓīm | Rukū‘ | Répété | Muslim : 772 |
 | Sami‘a Allāhu liman ḥamidah | Relèvement du rukū‘ | ×1 | Bukhari : 799 |

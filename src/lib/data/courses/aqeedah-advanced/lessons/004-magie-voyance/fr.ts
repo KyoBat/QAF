@@ -65,7 +65,6 @@ const content = `
 | Méthode | Preuve |
 |---------|--------|
 | **Al-Ikhlâs, Al-Falaq et An-Nâs** | Trois fois le soir et le matin : « elles te suffiront contre toute chose » (Abu Dawud 5082, At-Tirmidhi 3575) |
-| **Ayat al-Kursi au coucher** | Un gardien d'Allah reste auprès de lui jusqu'au matin (Al-Bukhari 2311) |
 | **« A'ûdhu bi-kalimâti Llâhi t-tâmmâti min sharri mâ khalaq »** | Rien ne lui nuira tant qu'il est à cette halte (Muslim 2708) |
 | **S'en remettre à Allah** | ﴿ وَمَن يَتَوَكَّلْ عَلَى اللَّهِ فَهُوَ حَسْبُهُ ﴾ (At-Talâq : 3) |
 
