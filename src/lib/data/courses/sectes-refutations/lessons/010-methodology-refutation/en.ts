@@ -1,373 +1,139 @@
-export const contentEn = `# 🕌 The Methodology of Ahl as-Sunnah in Refuting Sects
+/**
+ * Sects and Refutations - Lesson 010: The method of refutation
+ * English content — verified version (Qur'an; al-Bukhārī, Muslim; Ibn Taymiyyah, Majmū' al-Fatāwā)
+ */
 
-## Introduction
+export const contentEn = `# 🎓 The Methodology of Ahl as-Sunnah in Refuting Sects
 
-After studying the main sects, their beliefs and deviations, this final lesson presents **the scientific and ethical methodology** with which the scholars of Ahl as-Sunnah refute opponents — combining justice, knowledge, and wisdom.
-
----
-
-# Part 1: Methodological Foundations
-
-## ⚖️ First Foundation: Justice and Equity
-
-<div class="quote-box">
-
-**Allah تعالى says**:
-> ﴾And let not the hatred of a people incite you to be unjust. Be just; that is nearer to piety﴿ [Al-Ma'idah: 8]
-
-**The principle**: Our disagreement with a sect does not authorize us to wrong them.
-
-</div>
-
-### Practical Applications of Justice
-
-| Rule | Application |
-|------|-------------|
-| **Acknowledge truth from the opponent** | If a Mu'tazilite says something true, we accept it |
-| **Don't deny his good deeds** | His errors don't erase his merits |
-| **Don't attribute to him what he didn't say** | Quote exactly, don't distort |
-| **Don't generalize** | Not all individuals of a sect share the same excesses |
+> A raid at dawn. The enemy is put to flight. A young Companion, Usāmah ibn Zayd, pursues a man together with one of the Anṣār. Just as they catch up with him, the man says: "Lā ilāha illā Allāh."
 
 ---
 
-## 🔍 Second Foundation: Distinguishing the Statement from the Speaker
+## ⚔️ "Did You Kill Him After He Said Lā Ilāha Illā Allāh?"
 
 <div class="scene-box">
 
-**📜 Scene 1: Imam Ahmad and the Capital Nuance**
+**⚔️ AT AL-ḤURAQAH**
 
-**Baghdad — After the Mihna**
+*Usāmah ibn Zayd relates: the Messenger of Allah ﷺ sent us to al-Ḥuraqah. We attacked the people in the morning and routed them. A man of the Anṣār and I caught up with one of them. When we were upon him, he said: "Lā ilāha illā Allāh." The Anṣārī held back; I struck him with my spear until I killed him. When we returned, the Prophet ﷺ learned of it and said:*
 
-*A student questions Imam Ahmad ibn Hanbal about the Jahmiyyah.*
+> **« يَا أُسَامَةُ أَقَتَلْتَهُ بَعْدَ مَا قَالَ لاَ إِلَهَ إِلاَّ اللَّهُ »**
+> *"O Usāmah, did you kill him after he said: lā ilāha illā Allāh?"*
+> — Al-Bukhari (4269), Muslim (96)
 
-**The student**: O Imam, you said that the statement "the Quran is created" is disbelief. Does this mean everyone who said it is a disbeliever?
-
-**Imam Ahmad** *(with wisdom)*: The statement is disbelief. But the one who utters it may be ignorant, or have an erroneous interpretation, or be coerced.
-
-**The student**: So how do we judge?
-
-**Imam Ahmad**: We establish the proof against him. If he persists after understanding, then yes. Otherwise, we consider him misguided, not a disbeliever.
+*I said: "He was only seeking protection." He kept repeating it, until I wished I had only become Muslim that very day.*
 
 </div>
 
-### Table of Distinction
+> **﴿ وَلَا تَقُولُوا لِمَنْ أَلْقَىٰ إِلَيْكُمُ السَّلَامَ لَسْتَ مُؤْمِنًا ﴾**
+> *"and do not say to one who gives you [a greeting of] peace 'You are not a believer'"* [An-Nisa : 94]
 
-| The Statement | The One Who Utters It |
-|---------------|----------------------|
-| Judged in itself | May be excused by ignorance or interpretation |
-| May be disbelief | Doesn't automatically imply the disbelief of its author |
-| Absolutely false | The ruling on the individual requires fulfillment of conditions |
-
-### Conditions for Excommunicating an Individual (Takfir al-Mu'ayyan)
-
-<!-- DIAGRAM:firaq-takfir-conditions -->
+> 🎯 **Lesson:** this whole course has described errors. Before speaking of them to anyone, remember this scene: the Prophet ﷺ judges by what is apparent, and he rebuked a young Companion who had judged a heart.
 
 ---
 
-## 📖 Third Foundation: Refute with Proof, Not Insults
+## 📚 1. Knowledge Before Speech
 
-<div class="quote-box">
+> **﴿ وَلَا تَقْفُ مَا لَيْسَ لَكَ بِهِ عِلْمٌ ۚ إِنَّ السَّمْعَ وَالْبَصَرَ وَالْفُؤَادَ كُلُّ أُولَٰئِكَ كَانَ عَنْهُ مَسْئُولًا ﴾**
+> *"And do not pursue that of which you have no knowledge. Indeed, the hearing, the sight and the heart - about all those [one] will be questioned."* [Al-Isra : 36]
 
-**The Prophet ﷺ said**:
-> "Whoever possesses these four traits is a pure hypocrite, and whoever possesses one of them has a trait of hypocrisy until he abandons it: when entrusted, he betrays; when he speaks, he lies; when he promises, he breaks it; and when he disputes, he transgresses."
-[Al-Bukhari & Muslim]
+> **﴿ يَا أَيُّهَا الَّذِينَ آمَنُوا إِنْ جَاءَكُمْ فَاسِقٌ بِنَبَإٍ فَتَبَيَّنُوا أَنْ تُصِيبُوا قَوْمًا بِجَهَالَةٍ فَتُصْبِحُوا عَلَىٰ مَا فَعَلْتُمْ نَادِمِينَ ﴾**
+> *"O you who have believed, if there comes to you a disobedient one with information, investigate, lest you harm a people out of ignorance and become, over what you have done, regretful."* [Al-Hujurat : 6]
 
-**The principle**: "When he disputes, he transgresses" — The believer doesn't transgress limits, even in disagreement.
+That is why this course has described each group from those who recorded the doctrines (al-Ash'arī, ash-Shahrastānī), from recognised commentators (Ibn Ḥajar, an-Nawawī) or from collective resolutions of scholars, with volume and page.
 
-</div>
+---
 
-### Types of Proofs in Refutation
+## ⚖️ 2. Justice, Even Towards the Opponent
 
-| Type | Example |
-|------|---------|
-| **Textual proofs** | Quran, authentic Sunnah, Consensus (Ijma') |
-| **Rational proofs** | Showing the logical contradictions of the opponent |
-| **Factual proofs** | Their practice contradicts their theory |
+> **﴿ وَلَا يَجْرِمَنَّكُمْ شَنَآنُ قَوْمٍ عَلَىٰ أَلَّا تَعْدِلُوا ۚ اعْدِلُوا هُوَ أَقْرَبُ لِلتَّقْوَىٰ ﴾**
+> *"and do not let the hatred of a people prevent you from being just. Be just; that is nearer to righteousness."* [Al-Ma'idah : 8]
 
-### The Method of Confrontation (Ilzam)
+Ibn Taymiyyah writes:
+
+> *"Whoever is not just towards his opponents and those who dispute with him, and does not excuse them for their error of independent judgement, but invents an innovation, makes an enemy of whoever contradicts him in it or declares him a disbeliever, has wronged himself. The people of the Sunnah, knowledge and faith know the truth and have mercy on the creatures; they follow the Messenger and do not innovate; and whoever strives and makes an error that the Messenger excuses, they excuse him."*
+> — Ibn Taymiyyah, *Majmū' al-Fatāwā*, vol. 16 p. 96
+
+He adds immediately that the people of innovation, like the Khawārij, invent a doctrine, declare those who contradict them disbelievers and make their blood lawful (same page): exactly what lesson 2 described.
+
+---
+
+## 🌿 3. Gentleness
 
 <div class="scene-box">
 
-**📜 Scene 2: Ilzam — Making the Opponent Fall into His Own Contradiction**
+**🌿 "GENTLY, O 'Ā'ISHAH"**
 
-**Dialogue between a Sunni and a Jahmite**
+*'Ā'ishah relates: a group of Jews asked permission to come in to the Prophet ﷺ and said: "As-sāmu 'alayk" (death be upon you). I replied: "Rather upon you be death and the curse!" He said:*
 
-**Jahmite**: Allah is not above the Throne. "Above" implies direction, and Allah is exempt from direction.
+> **« يَا عَائِشَةُ إِنَّ اللَّهَ رَفِيقٌ يُحِبُّ الرِّفْقَ فِي الأَمْرِ كُلِّهِ »**
+> *"O 'Ā'ishah, Allah is gentle and loves gentleness in all matters."*
+> — Al-Bukhari (6927)
 
-**Sunni**: Very well. Allah تعالى says: ﴾The Most Merciful established Himself above the Throne﴿ [Ta-Ha: 5]. Do you deny this verse?
-
-**Jahmite**: No, but I interpret it. "Established Himself" means "dominated."
-
-**Sunni**: And the verses where Allah says He "hears" and "sees" — do you interpret those too?
-
-**Jahmite**: Uh... no, those we take literally.
-
-**Sunni**: What's the difference? Why accept "hears" and "sees" literally, but not "established"? Your criterion is arbitrary.
-
-*The Jahmite finds no coherent answer.*
+*I said: "Did you not hear what they said?" He replied: "I said: and upon you."*
 
 </div>
 
----
+Allah sent Moses and Aaron to the greatest tyrant of their time with this command:
 
-## 📊 Fourth Foundation: Respect the Levels of Divergence
-
-| Level | Description | Attitude | Example |
-|-------|-------------|----------|---------|
-| 🟢 **Branches (Furu')** | Between juridical schools | No boycott or accusation of innovation | Number of rak'at in Witr |
-| 🟡 **Light innovation** | Doesn't touch the foundations | Clarification with discretion | Certain dhikr formulas |
-| 🟠 **Grave innovation** | Touches the foundations of creed | Warning and boycott if necessary | Denying the Attributes, excommunicating the Companions |
-| 🔴 **Explicit disbelief** | Contradiction of the foundations of Islam | Disavowal and complete cutting off | Wahdat al-Wujud, claiming prophethood |
+> **﴿ فَقُولَا لَهُ قَوْلًا لَيِّنًا لَعَلَّهُ يَتَذَكَّرُ أَوْ يَخْشَىٰ ﴾**
+> *"And speak to him with gentle speech that perhaps he may be reminded or fear [Allah]."* [Ta-Ha : 44]
 
 ---
 
-# Part 2: Manners in Refutation
+## 🗣️ 4. The Best Argument, Without Insult
 
-## 🎯 1. Sincerity to Allah
+> **﴿ ادْعُ إِلَىٰ سَبِيلِ رَبِّكَ بِالْحِكْمَةِ وَالْمَوْعِظَةِ الْحَسَنَةِ ۖ وَجَادِلْهُمْ بِالَّتِي هِيَ أَحْسَنُ ﴾**
+> *"Invite to the way of your Lord with wisdom and good instruction, and argue with them in a way that is best."* [An-Nahl : 125]
 
-<div class="quote-box">
+> **﴿ وَلَا تَسُبُّوا الَّذِينَ يَدْعُونَ مِنْ دُونِ اللَّهِ فَيَسُبُّوا اللَّهَ عَدْوًا بِغَيْرِ عِلْمٍ ﴾**
+> *"And do not insult those they invoke other than Allah, lest they insult Allah in enmity without knowledge."* [Al-An'am : 108]
 
-**The criterion**:
-> The goal is to support the **Truth**, not personal triumph.
-
-**Questions to ask yourself before refuting**:
-- Am I refuting for Allah or for my ego?
-- Would I be happy if the opponent repents?
-- Would I accept the truth if it came from him?
-
-</div>
+The best argument is a text, as Imam Aḥmad showed under the whip: "Give me something from the Book of Allah or the Sunnah of His Messenger" (lesson 5).
 
 ---
 
-## 🎯 2. Knowledge of What You're Refuting
+## 🧑‍⚖️ 5. The Statement and the Person
 
-<div class="scene-box">
+The first lesson established it with Ibn Taymiyyah: one may say "this statement is disbelief" without declaring the specific person who said it a disbeliever, as long as the proof has not been established against him (*Majmū' al-Fatāwā*, vol. 3 p. 229-231). And the warning remains:
 
-**📜 Scene 3: The Fatal Error — Refuting Without Understanding**
-
-**Dialogue between two students**
-
-**Student A**: I wrote a refutation of the Ash'ariyyah!
-
-**Student B**: Good. What exactly did you refute?
-
-**Student A**: Their belief that the Quran is created!
-
-**Student B**: But... the Ash'ariyyah don't say the Quran is created. They distinguish between the eternal Speech and the "revealed" Quran. You're confusing them with the Mu'tazilah.
-
-**Student A** *(embarrassed)*: Ah...
-
-**Student B**: You just attributed to them something they didn't say. That's injustice, and it weakens your refutation.
-
-</div>
-
-**Golden Rule**: Understand the opponent's position well before refuting it.
+> **« أَيُّمَا رَجُلٍ قَالَ لأَخِيهِ يَا كَافِرُ. فَقَدْ بَاءَ بِهَا أَحَدُهُمَا »**
+> *"Whoever says to his brother 'O disbeliever!', one of the two deserves it."*
+> — Al-Bukhari (6104)
 
 ---
 
-## 🎯 3. Wisdom and Gradual Approach
+## 🗺️ Before Answering Anyone
 
-<div class="quote-box">
-
-**Allah تعالى says**:
-> ﴾Invite to the way of your Lord with wisdom and good instruction, and argue with them in a way that is best﴿ [An-Nahl: 125]
-
-</div>
-
-### The Stages of Advice
-
-| Stage | Description |
-|-------|-------------|
-| 1. 🤫 **Private advice** | First in private, with gentleness |
-| ⬇️ | |
-| 2. 📢 **Public denunciation** | If private advice is not enough, when the error is publicly spread |
-| ⬇️ | |
-| 3. 🚫 **Warning and boycott** | If the opponent persists in misguidance, to protect the Muslims |
+| Step | Question to ask yourself | Proof |
+|:--|:--|:--|
+| **1. Verify** | Do you know exactly what he says, and where you got it from? | Al-Isra 36, Al-Hujurat 6 |
+| **2. Be just** | Do you acknowledge the truth he says and his possible excuse? | Al-Ma'idah 8, Majmū' vol. 16 p. 96 |
+| **3. Be gentle** | Does your manner help him come back? | Al-Bukhari 6927, Ta-Ha 44 |
+| **4. Argue** | Do you have a text, or only an opinion? | An-Nahl 125, Siyar vol. 11 p. 251 |
+| **5. Do not judge hearts** | Do you leave the judgement of individuals to the scholars? | Al-Bukhari 4269, 6104 |
 
 ---
 
-# Part 3: Examples from the Salaf
+## 🤲 Supplication
 
-## 📜 Ibn 'Abbas and the Khawarij
+The prayer of Moses before going to speak to Pharaoh:
 
-<div class="scene-box">
-
-**📜 Scene 4: The Legendary Debate at Harura**
-
-**Harura, near Kufa — 37 H**
-
-*The Khawarij have gathered, armed, threatening to revolt against 'Ali رضي الله عنه. The Caliph hesitates: fight them immediately or attempt dialogue?*
-
-**'Ali**: Ibn 'Abbas, go to them and debate with them.
-
-**Ibn 'Abbas** *(preparing)*: With pleasure, O Commander of the Believers.
-
-*Ibn 'Abbas puts on his finest Yemeni garments and goes to the Khawarij camp.*
-
-**A Kharijite**: What do you want, cousin of the Prophet ﷺ?
-
-**Ibn 'Abbas**: I come to question you. What do you hold against the cousin and son-in-law of the Prophet ﷺ?
-
-**The Khawarij**: Three things:
-1. He accepted the arbitration of men in Allah's judgment!
-2. He fought without taking booty or captives!
-3. He erased his title "Commander of the Believers" at Siffin!
-
-**Ibn 'Abbas**: If I answer you with the Quran and Sunnah, will you accept?
-
-**The Khawarij**: Yes!
-
-**Ibn 'Abbas**: 
-1. On arbitration: Allah ordered arbitration between spouses: ﴾Send an arbitrator from his family and an arbitrator from her family﴿. If arbitration is permitted between spouses, all the more so to spare Muslim blood!
-
-2. On the booty: Did you want him to take 'A'ishah, Mother of the Believers, as a captive? She is your mother by the Quran!
-
-3. On the title: The Prophet ﷺ himself erased "Messenger of Allah" from the Treaty of Hudaybiya when the Quraysh requested it.
-
-*Silence among the Khawarij. Two thousand of them repent and return to obedience to 'Ali.*
-
-</div>
-
-**The lesson**: Dialogue before combat. Proofs before weapons.
+> **﴿ قَالَ رَبِّ اشْرَحْ لِي صَدْرِي ۝ وَيَسِّرْ لِي أَمْرِي ۝ وَاحْلُلْ عُقْدَةً مِنْ لِسَانِي ۝ يَفْقَهُوا قَوْلِي ﴾**
+> *"My Lord, expand for me my breast [with assurance] And ease for me my task And untie the knot from my tongue That they may understand my speech."* [Ta-Ha : 25-28]
 
 ---
 
-## 📜 Imam Ahmad Facing the Jahmiyyah
+## 🗺️ Mind Map: Lesson Summary
 
-| Aspect | What he did |
-|--------|-------------|
-| **Endurance** | Endured the trial and torture without retreating |
-| **Knowledge** | Refuted with the Quran and Sunnah, not emotion |
-| **Justice** | Excommunicated their statements without excommunicating all their individuals |
-| **Firmness** | Never compromised on creed |
+| 🎯 Point | 📋 What to remember | 📝 Proof |
+|:---|:---|:---|
+| **⚔️ USĀMAH** | Judge by the apparent, not by hearts | Al-Bukhari 4269, An-Nisa 94 |
+| **📚 KNOWLEDGE** | Verify before speaking | Al-Isra 36, Al-Hujurat 6 |
+| **⚖️ JUSTICE** | Know the truth and have mercy on the creatures | Al-Ma'idah 8, Majmū' vol. 16 p. 96 |
+| **🌿 GENTLENESS** | Allah loves gentleness in all matters | Al-Bukhari 6927, Ta-Ha 44 |
+| **🗣️ THE ARGUMENT** | The best argument, without insult | An-Nahl 125, Al-An'am 108 |
+| **🧑‍⚖️ THE PERSON** | Judge the statement, leave the judgement of individuals to the scholars | Majmū' vol. 3 p. 229-231, Al-Bukhari 6104 |
 
----
-
-## 📜 Shaykh al-Islam Ibn Taymiyyah
-
-<div class="quote-box">
-
-**His encyclopedic approach**:
-- Refuted the Jahmiyyah, Ash'ariyyah, Mu'tazilah, Shi'ah, extreme Sufis, Philosophers, Christians...
-- Combined **depth** (detailed arguments) and **comprehensiveness** (all sects)
-- Was **just** with his adversaries despite their injustice toward him
-
-**What he said**:
-> "We do not hasten to excommunicate the ignorant, even if he says a word of disbelief, until we establish the proof against him."
-
-</div>
-
----
-
-# Part 4: Errors to Avoid
-
-## ❌ Common Errors in Refutation
-
-| Error | Correction |
-|-------|------------|
-| **Takfir without rules** | Distinguish between the statement and the one who utters it |
-| **Injustice** | Remain just even with the opponent |
-| **Ignorance** | Understand well before refuting |
-| **Excessive harshness** | Wisdom and good instruction |
-| **Insults** | Refute with proof, not curses |
-| **Haste** | Verify before judging |
-| **Generalization** | Don't put all followers at the same level |
-
----
-
-## ⚠️ Warning Against Laxity
-
-<div class="quote-box">
-
-**The necessary balance**:
-
-Justice doesn't mean **weakness**:
-- ✅ Clarity in exposing the truth
-- ✅ Firmness in judging false statements
-- ✅ Clear warning against misguidance
-- ❌ No complaisance at the expense of creed
-
-**Ibn al-Qayyim said**:
-> "The truth doesn't need violence, but it doesn't need weakness either."
-
-</div>
-
----
-
-# Part 5: Summary of the Methodology
-
-## 📋 The Global Rules
-
-| Rule | Meaning |
-|------|---------|
-| 1️⃣ **Knowledge Before Speech** | Don't speak about what you don't know |
-| 2️⃣ **Justice in Judgment** | Don't wrong anyone, even the opponent |
-| 3️⃣ **Proof in Refutation** | Only refute with textual or rational evidence |
-| 4️⃣ **Distinction in Treatment** | Between the statement and the one who utters it |
-| 5️⃣ **Wisdom in Style** | Between gentleness and firmness according to context |
-
----
-
-## 🎯 The Supreme Objective
-
-<div class="quote-box">
-
-**Why do we refute sects?**
-
-| Objective | Explanation |
-|-----------|-------------|
-| **Protect the creed** | Of Muslims from misguidance |
-| **Guide the opponent** | To the truth, if he accepts it |
-| **Clarify the truth** | For those who sincerely seek it |
-| **Dispel doubts** | That may trouble hearts |
-
-⚠️ **It is NOT**:
-- Personal triumph
-- Humiliation of the opponent
-- Revenge
-
-</div>
-
----
-
-## 🎯 Final Practical Case: How to React to an Innovator?
-
-**Situation**: You meet someone who denies Allah's Attributes.
-
-**The steps**:
-
-1. **Listen and understand** — What is his exact position?
-2. **Question** — Where does he get this from? Is he ignorant or obstinate?
-3. **Clarify with proofs** — Quran, Sunnah, sayings of the Salaf
-4. **Be patient** — Guidance is in Allah's Hand
-5. **Cut off if necessary** — If he persists and wants to spread his error
-
----
-
-## ✅ Conclusion of the Course
-
-<div class="quote-box">
-
-**We have learned in this series**:
-
-| Lesson | Content |
-|--------|---------|
-| 1 | The causes of the emergence of sects |
-| 2-3 | Khawarij and Murji'ah — The two extremes |
-| 4 | Qadariyyah and Jabriyyah — Destiny |
-| 5 | Jahmiyyah and Mu'tazilah — Attributes and reason |
-| 6 | Ash'ariyyah and Maturidiyyah — Schools of kalam |
-| 7 | The Shi'a — Branches and beliefs |
-| 8 | Sufism — Between asceticism and deviation |
-| 9 | Contemporary sects — Qadianiyyah and Baha'ism |
-| 10 | The methodology of refutation |
-
-</div>
-
-> **O Allah, show us the truth as truth and grant us to follow it, and show us falsehood as falsehood and grant us to avoid it.**
-
-> **O Allah, guide us and guide through us.**
-
----
-
-*My Lord, increase me in knowledge*`;
+> 💡 **Where do these words come from?** Ibn Taymiyyah's words were read in *Majmū' al-Fatāwā* (compiled by Ibn Qāsim, King Fahd Complex ed., Medina, 1425/2004), vol. 3 p. 229-231 and vol. 16 p. 96; Imam Aḥmad's words in *Siyar A'lām an-Nubalā'* (ar-Risālah ed.), vol. 11 p. 251. To go further, study these sources with a teacher: draw close to the scholars and trusted teachers of your town, and put your questions to them. ﴿ So ask the people of the message if you do not know ﴾ [An-Nahl : 43]
+`;
