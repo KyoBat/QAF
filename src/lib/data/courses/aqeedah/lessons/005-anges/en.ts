@@ -1,393 +1,229 @@
 /**
  * Aqeedah - Lesson 005: Belief in the Angels
- * English Content - Scholarly and immersive methodology
+ * English content — verified version (Qur'an, al-Bukhārī, Muslim, Abū Dāwūd, at-Tirmidhī)
  */
 
-export const content = `# 📜 Belief in the Angels — The Second Pillar of Faith
+export const content = `# 📜 الإيمان بالملائكة — Belief in the Angels
+
+> The cave of Ḥirā', above Mecca. Muhammad ﷺ withdraws there alone, for whole nights. One night, the angel comes to him: *"Read!"* — *"I cannot read."* The angel seizes him and presses him until he can bear no more, then releases him: *"Read!"* Three times. Then: *"Read in the name of your Lord who created"*. The Prophet ﷺ returns to Khadījah with his heart trembling: *"Cover me! Cover me!"* (al-Bukhārī 3). It was his first encounter with **Jibrīl**.
+
+---
+
+## 📖 The Second Pillar of Faith
+
+In the hadith of Jibrīl, faith in the angels comes right after faith in Allah:
+
+> **« أَنْ تُؤْمِنَ بِاللَّهِ وَمَلاَئِكَتِهِ وَكُتُبِهِ وَرُسُلِهِ وَالْيَوْمِ الآخِرِ وَتُؤْمِنَ بِالْقَدَرِ خَيْرِهِ وَشَرِّهِ »**
+> *"That you believe in Allah, His angels, His Books, His messengers and the Last Day, and that you believe in the decree, its good and its evil."*
+> — Muslim (8)
+
+---
+
+## 🔍 Who Are the Angels?
+
+### 📜 Created from light
+
+> **« خُلِقَتِ الْمَلاَئِكَةُ مِنْ نُورٍ وَخُلِقَ الْجَانُّ مِنْ مَارِجٍ مِنْ نَارٍ وَخُلِقَ آدَمُ مِمَّا وُصِفَ لَكُمْ »**
+> *"The angels were created from light, the jinn from a smokeless flame of fire, and Adam from what has been described to you."*
+> — Muslim (2996)
+
+### 🔷 What the texts say about them
+
+| Trait | Proof |
+|:--|:--|
+| **They obey without fail** | *"they do not disobey Allah in what He commands them but do what they are commanded."* [At-Tahrim : 6] |
+| **They never tire of worship** | *"They exalt [Him] night and day [and] do not slacken."* [Al-Anbiya' : 20] |
+| **They have wings** | *"[who] made the angels messengers having wings, two or three or four."* [Fatir : 1] |
+| **They can take human form** | The stranger in white clothes in the hadith of Jibrīl (Muslim 8) |
+
+### 🍖 Abraham's guests
 
 <div class="scene-box">
 
-**🌟 The Night of Al-Isra: When the Prophet ﷺ Saw Jibril**
+**🍖 THE ROASTED CALF THAT NO ONE TOUCHED**
 
-*The night journey to Jerusalem, then the ascension through the heavens...*
+> **﴿ وَلَقَدْ جَاءَتْ رُسُلُنَا إِبْرَاهِيمَ بِالْبُشْرَىٰ قَالُوا سَلَامًا ۖ قَالَ سَلَامٌ ۖ فَمَا لَبِثَ أَنْ جَاءَ بِعِجْلٍ حَنِيذٍ ﴾**
+> *"And certainly did Our messengers come to Abraham with good tidings; they said, "Peace." He said, "Peace," and did not delay in bringing [them] a roasted calf."* [Hud : 69]
 
-*The Prophet ﷺ raises his eyes... and there he is: **Jibril**, in his true form.*
-
-*Not a man in white clothes. Not a messenger in human form.*
-
-*But a being with **six hundred wings**—each wing covering the entire horizon...*
-
-**The Prophet ﷺ:** *(describing what he saw)*
-
-> « **I saw him descending from the heavens, his immense size filling the space between the sky and the earth.** »
-
-*(Sahih Muslim 177)*
-
-*At that moment, Muhammad ﷺ understood: the unseen world is filled with magnificent creatures, created from pure light, who never cease glorifying their Lord...*
-
-*And you—do you know who these beings are that surround you **at every moment**, recording your every word and deed?*
-
-</div>
-
-> Belief in the angels is the **second pillar** of the six pillars of faith.
-
----
-
-## 📖 The Foundational Hadith
-
-<div class="quote-box">
-
-**📜 From the Hadith of Jibril**
-
-The Prophet ﷺ said in defining faith:
-
-> **"That you believe in Allah, and His **angels**, and His Books, and His messengers, and the Last Day..."**
-
-*(Sahih Muslim 8)*
+> **﴿ فَلَمَّا رَأَىٰ أَيْدِيَهُمْ لَا تَصِلُ إِلَيْهِ نَكِرَهُمْ وَأَوْجَسَ مِنْهُمْ خِيفَةً ۚ قَالُوا لَا تَخَفْ إِنَّا أُرْسِلْنَا إِلَىٰ قَوْمِ لُوطٍ ﴾**
+> *"But when he saw their hands not reaching for it, he distrusted them and felt from them apprehension. They said, "Fear not. We have been sent to the people of Lot.""* [Hud : 70]
 
 </div>
 
 ---
 
-## 🌳 The Angelic Hierarchy
+## 👼 Angels Named in the Texts
 
-<!-- DIAGRAM:aqeedah-anges-hierarchy -->
+### 1️⃣ Jibrīl, the angel of revelation
 
----
-
-## 🔍 The Nature of Angels
-
-### Their creation
-
-<div class="quote-box">
-
-**📜 From Light**
-
-> **"The angels were created from light, the jinn from smokeless fire, and Adam from what has been described to you."**
-
-*(Sahih Muslim 2996)*
-
-</div>
-
-### Key characteristics
-
-| Trait | Description |
-|-------|-------------|
-| **Obedience** | They never disobey Allah |
-| **No food/drink** | They do not eat or drink |
-| **Wings** | Two, three, four, or more |
-| **Size** | Jibril covers the horizon with one wing |
-| **Number** | Only Allah knows their count |
-
----
-
-## 👼 Angels by Name and Function
-
-### 1️⃣ Jibril (Gabriel) — The Spirit
-
-> ﴿Say: Whoever is an enemy to Gabriel — it is **he** who brought the Quran down upon your heart﴾ [Al-Baqarah: 97]
-
-**Role:** Revelation to the prophets
-
-### 2️⃣ Mika'il (Michael)
-
-**Role:** Rain, vegetation, sustenance
-
-### 3️⃣ Israfil
-
-**Role:** Will blow the Trumpet on the Day of Resurrection
-
-<div class="quote-box">
-
-**📜 The Angel Ready to Blow**
-
-> **"How can I be at ease when the bearer of the Trumpet has put it to his mouth, bending his head forward, waiting to be commanded to blow?"**
-
-*(Tirmidhi 2431)*
-
-</div>
-
-### 4️⃣ Malik — Guardian of Hell
-
-> ﴿And they will call: "O Malik, let your Lord put an end to us!" He will say: "Indeed, **you will remain**."﴾ [Az-Zukhruf: 77]
-
-### 5️⃣ The Angel of Death
-
-> ﴿Say: The angel of death who has been entrusted with you **will take you**. Then to your Lord you will be returned.﴾ [As-Sajdah: 11]
-
----
-
-## 📊 Categories by Function
-
-<!-- DIAGRAM:aqeedah-anges-duties -->
-
-### The Noble Recording Angels
-
-> ﴿And indeed, appointed over you are **keepers**, noble and recording; they know **whatever you do**.﴾ [Al-Infitar: 10-12]
+> **﴿ قُلْ مَنْ كَانَ عَدُوًّا لِجِبْرِيلَ فَإِنَّهُ نَزَّلَهُ عَلَىٰ قَلْبِكَ بِإِذْنِ اللَّهِ ﴾**
+> *"Say, "Whoever is an enemy to Gabriel - it is [none but] he who has brought the Qur'an down upon your heart, [O Muhammad], by permission of Allah"* [Al-Baqarah : 97]
 
 <div class="scene-box">
 
-**📝 Every Word is Recorded**
+**🌌 JIBRĪL AS HE WAS CREATED**
 
-*You're sitting alone. You think no one is watching.*
+*Ibn Mas'ūd reports that the Prophet ﷺ:*
 
-*You type a message. You whisper a word. You think a thought that almost becomes speech...*
+> **« رَأَى جِبْرِيلَ لَهُ سِتُّمِائَةِ جَنَاحٍ »**
+> *"saw Jibrīl, who had six hundred wings."*
+> — Al-Bukhari (3232), Muslim (174)
 
-> ﴿He does not utter **any word** except that with him is an observer **prepared**.﴾ [Qaf: 18]
+*And he said, according to 'Ā'ishah:*
 
-*Two angels. Always present. One on your right recording good. One on your left recording evil.*
-
-*The one on the right is given precedence. The one on the left waits—perhaps you'll repent...*
-
-</div>
-
-### The Guardian Angels
-
-> ﴿For each person are successive angels **before and behind him** who protect him by the decree of Allah.﴾ [Ar-Ra'd: 11]
-
-### The Alternating Angels
-
-<div class="quote-box">
-
-**📜 They Meet at Fajr and Asr**
-
-> **"Angels take turns among you—night angels and day angels. They gather at **Fajr prayer** and **Asr prayer**."**
-
-> When Allah asks: "How did you leave My servants?"
-
-> They reply: "We left them praying, and we found them praying."
-
-*(Sahih Al-Bukhari 555)*
+> **« رَأَيْتُهُ مُنْهَبِطًا مِنَ السَّمَاءِ سَادًّا عِظَمُ خَلْقِهِ مَا بَيْنَ السَّمَاءِ إِلَى الأَرْضِ »**
+> *"I saw him descending from the heaven, the immensity of his form filling the space between the heaven and the earth."*
+> — Muslim (177)
 
 </div>
 
----
+### 2️⃣ Mīkā'īl and Isrāfīl
 
-## 📜 Stories of the Angels
+Mīkā'īl is named in the Qur'an:
 
-### Moses and the Angel of Death
+> **﴿ مَنْ كَانَ عَدُوًّا لِلَّهِ وَمَلَائِكَتِهِ وَرُسُلِهِ وَجِبْرِيلَ وَمِيكَالَ فَإِنَّ اللَّهَ عَدُوٌّ لِلْكَافِرِينَ ﴾**
+> *"Whoever is an enemy to Allah and His angels and His messengers and Gabriel and Michael - then indeed, Allah is an enemy to the disbelievers."* [Al-Baqarah : 98]
+
+And the Prophet ﷺ named Jibrīl, Mīkā'īl and Isrāfīl when he opened his night prayer: "O Allah, Lord of Jibrā'īl, Mīkā'īl and Isrāfīl…" (Muslim 770).
+
+### 3️⃣ Mālik, keeper of Hell
+
+> **﴿ وَنَادَوْا يَا مَالِكُ لِيَقْضِ عَلَيْنَا رَبُّكَ ۖ قَالَ إِنَّكُمْ مَاكِثُونَ ﴾**
+> *"And they will call, "O Malik, let your Lord put an end to us!" He will say, "Indeed, you will remain.""* [Az-Zukhruf : 77]
+
+### 4️⃣ The angel of death
+
+> **﴿ قُلْ يَتَوَفَّاكُمْ مَلَكُ الْمَوْتِ الَّذِي وُكِّلَ بِكُمْ ثُمَّ إِلَىٰ رَبِّكُمْ تُرْجَعُونَ ﴾**
+> *"Say, "The angel of death will take you who has been entrusted with you. Then to your Lord you will be returned.""* [As-Sajdah : 11]
 
 <div class="scene-box">
 
-**⚰️ The Striking of an Eye**
+**⏳ MOSES AND THE ANGEL OF DEATH**
 
-*The Angel of Death comes to Moses عليه السلام...*
+*The angel of death was sent to Moses, who struck him. The angel went back to his Lord: "You sent me to a servant who does not want death." Allah restored his eye and said: "Go back, and tell him to place his hand on the back of a bull: he will have a year for every hair his hand covers." Moses asked:*
 
-**Angel of Death:** "Respond to your Lord!"
+> **« أَىْ رَبِّ، ثُمَّ مَاذَا قَالَ ثُمَّ الْمَوْتُ. قَالَ فَالآنَ »**
+> *"My Lord, and then what? — Then death. — Then let it be now."*
+> — Al-Bukhari (1339), Muslim (2372)
 
-*Moses, not recognizing him as an angel, strikes his eye and puts it out!*
-
-*Allah restores his eye and sends him back...*
-
-**Allah:** "Place your hand on the back of an ox. For every hair your hand covers, you will be granted a year of life."
-
-**Moses:** "Then what?"
-
-**Allah:** "Then death."
-
-**Moses:** "Then let it be now."
-
-*(Sahih Al-Bukhari 1339)*
-
-*Even prophets must meet the angel of death. But Moses chose to meet his Lord sooner.*
+*And he asked Allah to bring him close to the Holy Land, within a stone's throw.*
 
 </div>
 
 ---
 
-## 🛡️ Refutations of Doubts
+## 📊 Angels and Their Missions
 
-### Doubt 1: "Angels are just symbols"
+### 🔷 The bearers of the Throne
 
-| Claim | Refutation |
-|-------|------------|
-| "They're not real" | The Quran describes them with wings, form, size |
-| "Just metaphors for good" | The Prophet ﷺ **saw** Jibril with 600 wings |
-| "No evidence" | Ijma' of the Ummah on their real existence |
+> **﴿ وَيَحْمِلُ عَرْشَ رَبِّكَ فَوْقَهُمْ يَوْمَئِذٍ ثَمَانِيَةٌ ﴾**
+> *"And there will bear the Throne of your Lord above them, that Day, eight [of them]."* [Al-Haqqah : 17]
 
-### Doubt 2: "How can they record everyone?"
+> **« أُذِنَ لِي أَنْ أُحَدِّثَ عَنْ مَلَكٍ مِنْ مَلاَئِكَةِ اللَّهِ مِنْ حَمَلَةِ الْعَرْشِ إِنَّ مَا بَيْنَ شَحْمَةِ أُذُنِهِ إِلَى عَاتِقِهِ مَسِيرَةُ سَبْعِمِائَةِ عَامٍ »**
+> *"I have been permitted to speak of one of the angels of Allah who bear the Throne: between his earlobe and his shoulder is a journey of seven hundred years."*
+> — Abu Dawud (4727)
 
-**Answer:** Allah created 70,000 angels entering Al-Bayt Al-Ma'mur *daily*—never returning! Their number is beyond count. Recording all humans is easy for them.
+And they pray for you:
+
+> **﴿ الَّذِينَ يَحْمِلُونَ الْعَرْشَ وَمَنْ حَوْلَهُ يُسَبِّحُونَ بِحَمْدِ رَبِّهِمْ وَيُؤْمِنُونَ بِهِ وَيَسْتَغْفِرُونَ لِلَّذِينَ آمَنُوا ﴾**
+> *"Those [angels] who carry the Throne and those around it exalt [Allah] with praise of their Lord and believe in Him and ask forgiveness for those who have believed"* [Ghafir : 7]
+
+### 🔷 The noble scribes
+
+> **﴿ وَإِنَّ عَلَيْكُمْ لَحَافِظِينَ ۝ كِرَامًا كَاتِبِينَ ۝ يَعْلَمُونَ مَا تَفْعَلُونَ ﴾**
+> *"And indeed, [appointed] over you are keepers, Noble and recording; They know whatever you do."* [Al-Infitar : 10-12]
+
+> **﴿ مَا يَلْفِظُ مِنْ قَوْلٍ إِلَّا لَدَيْهِ رَقِيبٌ عَتِيدٌ ﴾**
+> *"Man does not utter any word except that with him is an observer prepared [to record]."* [Qaf : 18]
+
+### 🔷 The angels who watch over you
+
+> **﴿ لَهُ مُعَقِّبَاتٌ مِنْ بَيْنِ يَدَيْهِ وَمِنْ خَلْفِهِ يَحْفَظُونَهُ مِنْ أَمْرِ اللَّهِ ﴾**
+> *"For each one are successive [angels] before and behind him who protect him by the decree of Allah."* [Ar-Ra'd : 11]
+
+### 🔷 The two angels of the grave
+
+> **« إِذَا قُبِرَ الْمَيِّتُ - أَوْ قَالَ أَحَدُكُمْ - أَتَاهُ مَلَكَانِ أَسْوَدَانِ أَزْرَقَانِ يُقَالُ لأَحَدِهِمَا الْمُنْكَرُ وَالآخَرُ النَّكِيرُ فَيَقُولاَنِ مَا كُنْتَ تَقُولُ فِي هَذَا الرَّجُلِ »**
+> *"When the deceased — or: one of you — is buried, two black angels with blue eyes come to him; one is called al-Munkar and the other an-Nakīr. They say to him: 'What did you used to say about this man?'"*
+> — At-Tirmidhi (1071)
+
+Al-Bukhārī reports that the deceased still hears the footsteps of those walking away when the two angels sit him up (al-Bukhārī 1374).
+
+### 🔷 The angels of the night and the day
+
+> **« يَتَعَاقَبُونَ فِيكُمْ مَلاَئِكَةٌ بِاللَّيْلِ وَمَلاَئِكَةٌ بِالنَّهَارِ، وَيَجْتَمِعُونَ فِي صَلاَةِ الْفَجْرِ وَصَلاَةِ الْعَصْرِ، ثُمَّ يَعْرُجُ الَّذِينَ بَاتُوا فِيكُمْ، فَيَسْأَلُهُمْ وَهْوَ أَعْلَمُ بِهِمْ كَيْفَ تَرَكْتُمْ عِبَادِي فَيَقُولُونَ تَرَكْنَاهُمْ وَهُمْ يُصَلُّونَ، وَأَتَيْنَاهُمْ وَهُمْ يُصَلُّونَ »**
+> *"Angels of the night and angels of the day take turns among you; they gather at the dawn prayer and the afternoon prayer. Then those who spent the night among you ascend, and He asks them, though He knows them best: 'How did you leave My servants?' They say: 'We left them while they were praying, and we came to them while they were praying.'"*
+> — Al-Bukhari (555), Muslim (632)
+
+### 🔷 The Frequented House (al-Bayt al-Ma'mūr)
+
+On the night of the Journey, Jibrīl showed the Prophet ﷺ the Frequented House:
+
+> **« هَذَا الْبَيْتُ الْمَعْمُورُ يَدْخُلُهُ كُلَّ يَوْمٍ سَبْعُونَ أَلْفَ مَلَكٍ إِذَا خَرَجُوا مِنْهُ لَمْ يَعُودُوا فِيهِ »**
+> *"This is the Frequented House: every day seventy thousand angels enter it; when they leave it, they never return to it."*
+> — Muslim (164)
 
 ---
 
-## 🌟 Effects of This Belief
+## 💞 When Allah Loves a Servant
 
-| Effect | How it changes you |
-|--------|-------------------|
-| **Awareness** | Every word recorded → more careful speech |
-| **Love** | Loving those who worship Allah constantly |
-| **Gratitude** | Allah assigned protectors to you |
-| **Reverence** | Nothing is hidden |
-| **Aspiration** | Imitating their tireless worship |
+> **« إِذَا أَحَبَّ اللَّهُ الْعَبْدَ نَادَى جِبْرِيلَ إِنَّ اللَّهَ يُحِبُّ فُلاَنًا فَأَحْبِبْهُ. فَيُحِبُّهُ جِبْرِيلُ، فَيُنَادِي جِبْرِيلُ فِي أَهْلِ السَّمَاءِ إِنَّ اللَّهَ يُحِبُّ فُلاَنًا فَأَحِبُّوهُ. فَيُحِبُّهُ أَهْلُ السَّمَاءِ، ثُمَّ يُوضَعُ لَهُ الْقَبُولُ فِي الأَرْضِ »**
+> *"When Allah loves a servant, He calls Jibrīl: 'Allah loves so-and-so, so love him.' Jibrīl loves him, then he calls out to the inhabitants of the heaven: 'Allah loves so-and-so, so love him.' The inhabitants of the heaven love him, then acceptance is granted to him on earth."*
+> — Al-Bukhari (3209)
 
 ---
 
-## 🎯 Contemporary Applications
+## 🛡️ Answering the Doubts
 
-### Case 1: "It's just between me and my screen"
+### ❓ "Angels are only symbols"
 
-**Situation:** Someone browses inappropriate content thinking: "No one sees me."
+The Qur'an describes them as real beings: they have wings (Fatir : 1), they come to Abraham and refuse his meal (Hud : 69-70), they speak to the people of Hell (Az-Zukhruf : 77). And the Prophet ﷺ saw Jibrīl with his six hundred wings (al-Bukhārī 3232).
 
-**Reality:** ❌ The recording angels are present.
+### ❓ "Angels and jinn are the same thing"
 
-> ﴿He does not utter any word except that with him is an observer **prepared**.﴾ [Qaf: 18]
+The angels are created from light, the jinn from fire (Muslim 2996). And Iblīs was not an angel:
+
+> **﴿ وَإِذْ قُلْنَا لِلْمَلَائِكَةِ اسْجُدُوا لِآدَمَ فَسَجَدُوا إِلَّا إِبْلِيسَ كَانَ مِنَ الْجِنِّ فَفَسَقَ عَنْ أَمْرِ رَبِّهِ ﴾**
+> *"And [mention] when We said to the angels, "Prostrate to Adam," and they prostrated, except for Iblees. He was of the jinn and departed from the command of his Lord."* [Al-Kahf : 50]
 
 ---
 
-## ✅ Summary
+## 🌟 In Your Life
 
-| Element | Detail |
-|---------|--------|
-| **Pillar** | Second of the six pillars of faith |
-| **Creation** | From light |
-| **Nature** | Perfect obedience, no sin |
-| **Named angels** | Jibril, Mika'il, Israfil, Malik, Angel of Death |
-| **Functions** | Revelation, recording, protection, carrying the Throne |
-| **Our duty** | Believe, love them, be conscious of their presence |
+| What you know about the angels | What it changes |
+|:--|:--|
+| Two noble scribes record every word you say (Qaf : 18) | You weigh your words |
+| The angels of the night and the day gather at dawn (al-Bukhārī 648) | *"Indeed, the recitation of dawn is ever witnessed."* [Al-Isra' : 78] |
+| The bearers of the Throne ask forgiveness for the believers (Ghafir : 7) | You are not alone in your repentance |
+
+---
+
+## ⛔ What the Texts Forbid
+
+> **﴿ وَلَا يَأْمُرَكُمْ أَنْ تَتَّخِذُوا الْمَلَائِكَةَ وَالنَّبِيِّينَ أَرْبَابًا ﴾**
+> *"Nor could he order you to take the angels and prophets as lords."* [Al 'Imran : 80]
+
+> **﴿ وَجَعَلُوا الْمَلَائِكَةَ الَّذِينَ هُمْ عِبَادُ الرَّحْمَٰنِ إِنَاثًا ﴾**
+> *"And they have made the angels, who are servants of the Most Merciful, females."* [Az-Zukhruf : 19]
 
 ---
 
 ## 🤲 Supplication
 
-<div class="quote-box">
+When he rose at night to pray, the Prophet ﷺ opened his prayer with these words:
 
-> **O Allah, send Your prayers and peace upon Jibril, Mika'il, Israfil, and all Your noble angels.**
-
-> **O Allah, make us among those for whom the angels make supplication.**
-
-</div>
+> **« اللَّهُمَّ رَبَّ جِبْرَائِيلَ وَمِيكَائِيلَ وَإِسْرَافِيلَ فَاطِرَ السَّمَوَاتِ وَالأَرْضِ عَالِمَ الْغَيْبِ وَالشَّهَادَةِ أَنْتَ تَحْكُمُ بَيْنَ عِبَادِكَ فِيمَا كَانُوا فِيهِ يَخْتَلِفُونَ اهْدِنِي لِمَا اخْتُلِفَ فِيهِ مِنَ الْحَقِّ بِإِذْنِكَ إِنَّكَ تَهْدِي مَنْ تَشَاءُ إِلَى صِرَاطٍ مُسْتَقِيمٍ »**
+> *"O Allah, Lord of Jibrā'īl, Mīkā'īl and Isrāfīl, Originator of the heavens and the earth, Knower of the unseen and the witnessed, You judge between Your servants concerning that in which they used to differ: guide me, by Your permission, to the truth in that over which there has been difference. You guide whom You will to a straight path."*
+> — Muslim (770)
 
 ---
 
-## 🛡️ Refutation of Doubts
+## 🗺️ Mind Map: Lesson Summary
 
-### First Doubt: "We cannot see angels, so they don't exist"
-
-**❌ The Doubt:** Materialists say: "Show me an angel and I'll believe!"
-
-**✅ The Refutation:**
-
-1. **We believe in many invisible things:**
-   Electricity, radio waves, viruses... We believe in their existence through their effects.
-
-2. **The information comes from a reliable source:**
-   Allah has informed us, and He is the Absolute Truth.
-
-3. **The Prophet ﷺ saw them:**
-   He saw Jibrîl on multiple occasions and transmitted the information to us.
-
----
-
-### Fourth Doubt: "Angels and jinn are the same thing"
-
-**❌ The Doubt:** "Angels and jinn are synonyms for the same creatures!"
-
-**✅ The Refutation:**
-
-1. **Their creation is different:**
-   - Angels are created from light
-   - Jinn are created from fire
-
-2. **Their nature is different:**
-   - Angels have no free will to disobey
-   - Jinn have the choice between good and evil
-
-3. **The Quran distinguishes them:**
-   > ﴿وَإِذْ قُلْنَا لِلْمَلَائِكَةِ اسْجُدُوا لِآدَمَ فَسَجَدُوا إِلَّا إِبْلِيسَ كَانَ مِنَ الْجِنِّ﴾
-   > "And when We said to the angels, 'Prostrate to Adam,' they prostrated, except Iblis. He was of the jinn." [Al-Kahf: 50]
-
----
-
-## 📜 Stories about the Angels
-
-### The Prophet's ﷺ Encounter with Jibrîl
-
-<div class="scene-box">
-
-The Prophet ﷺ narrated:
-
-> **«رَأَيْتُ جِبْرِيلَ عَلَى صُورَتِهِ الَّتِي خُلِقَ عَلَيْهَا مَرَّتَيْنِ، لَهُ سِتُّمِائَةِ جَنَاحٍ قَدْ سَدَّ الْأُفُقَ»**
-> "I saw Jibrîl in his original form twice; he had 600 wings that covered the horizon." (Al-Bukhari 3232, Muslim 177)
-
-What grandeur! Yet he obeys Allah with complete submission.
-
-</div>
-
----
-
-### Jibrîl in Human Form during the Hadith
-
-<div class="scene-box">
-
-Jibrîl عليه السلام came to the Prophet ﷺ in human form:
-
-> **«رَجُلٌ شَدِيدُ بَيَاضِ الثِّيَابِ، شَدِيدُ سَوَادِ الشَّعْرِ، لَا يُرَى عَلَيْهِ أَثَرُ السَّفَرِ وَلَا يَعْرِفُهُ مِنَّا أَحَدٌ»**
-> "A man with intensely white clothes, intensely black hair, no signs of travel on him, and none of us knew him."
-
-He asked questions about Islam, Iman, and Ihsan.
-
-</div>
-
----
-
-### The Angel of Death and Moses عليه السلام
-
-<div class="scene-box">
-
-The Prophet ﷺ said:
-
-> **«جَاءَ مَلَكُ الْمَوْتِ إِلَى مُوسَى فَقَالَ: أَجِبْ رَبَّكَ، فَلَطَمَ مُوسَى عَيْنَ مَلَكِ الْمَوْتِ فَفَقَأَهَا»**
-> "The Angel of Death came to Moses and said: 'Respond to your Lord!' Moses struck the eye of the Angel and put it out." (Al-Bukhari 1339, Muslim 2372)
-
-Moses didn't know he was an angel! Allah restored his eye and gave him a choice.
-
-</div>
-
----
-
-### The Angels Who Take Turns
-
-<div class="scene-box">
-
-The Prophet ﷺ said:
-
-> **«يَتَعَاقَبُونَ فِيكُمْ مَلَائِكَةٌ بِاللَّيْلِ وَمَلَائِكَةٌ بِالنَّهَارِ، وَيَجْتَمِعُونَ فِي صَلَاةِ الْفَجْرِ وَصَلَاةِ الْعَصْرِ»**
-> "Angels take turns among you, night angels and day angels. They gather at the Fajr prayer and the 'Asr prayer." (Al-Bukhari 555, Muslim 632)
-
-</div>
-
----
-
-## 💎 Statements of Scholars about the Angels
-
-### Imam Ibn Kathir رحمه الله
-
-> **"Angels are honored servants who never disobey Allah in what He commands them and do what they are ordered. They are occupied with His obedience night and day."**
-
----
-
-### Sheikh al-Islam Ibn Taymiyyah رحمه الله
-
-> **"Belief in angels is one of the pillars of faith. Whoever denies their existence or reduces them to symbols has disbelieved in the Quran and Sunnah."**
-
----
-
-### Imam As-Sa'di رحمه الله
-
-> **"Angels are the most honorable creatures after the prophets. They are occupied with worshiping Allah, executing His commands, and never disobeying Him."**
-
----
-
-### Imam Ibn Al-Qayyim رحمه الله
-
-> **"When the servant knows that there are two angels recording his words and deeds, he becomes more vigilant and more respectful toward Allah."**
-
----
-
-## Supplication
-
-> O Allah, send Your prayers and peace upon our Prophet Muhammad, and upon Jibrîl, Mikâ'îl, Isrâfîl, and all Your close angels.
-> O Allah, make us among those whom the angels love and for whom they supplicate.
-
-O Lord, increase me in knowledge! 📖`
+| 🎯 Point | 📋 Key takeaway | 📝 Proof |
+|:---|:---|:---|
+| **👼 WHO THEY ARE** | Created from light, obedient, tireless, winged | Muslim 2996, At-Tahrim 6, Al-Anbiya' 20, Fatir 1 |
+| **📛 SOME NAMES** | Jibrīl, Mīkā'īl, Isrāfīl, Mālik, the angel of death | Al-Baqarah 97-98, Muslim 770, Az-Zukhruf 77, As-Sajdah 11 |
+| **📊 SOME MISSIONS** | Throne, scribes, guardians, grave, night and day | Al-Haqqah 17, Al-Infitar 10-12, Ar-Ra'd 11, At-Tirmidhi 1071, Al-Bukhari 555 |
+| **💞 THEIR LOVE** | They love those whom Allah loves | Al-Bukhari 3209 |
+| **⛔ FORBIDDEN** | Worshipping them, making them daughters | Al 'Imran 80, Az-Zukhruf 19 |`

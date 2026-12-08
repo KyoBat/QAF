@@ -1,410 +1,180 @@
 /**
- * Aqeedah - Lesson 006: Belief in the Books
- * English Content - Scholarly and immersive methodology
+ * Aqeedah - Lesson 006: Belief in the Revealed Books
+ * English content — verified version (Qur'an, al-Bukhārī, Muslim)
  */
 
-export const content = `# 📜 Belief in the Divine Books — The Third Pillar of Faith
+export const content = `# 📜 الإيمان بالكتب — Belief in the Revealed Books
+
+> Medina, after the battle of Yamāmah, where many reciters of the Qur'an were killed. Abū Bakr sends for **Zayd ibn Thābit**; 'Umar is already there. Abū Bakr tells him: *"You are a young, intelligent man, we have nothing to reproach you with, and you used to write the revelation for the Messenger of Allah ﷺ: search out the Qur'an and collect it."* Zayd would later say: *"By Allah, had they asked me to move a mountain, it would not have been heavier for me than what he ordered me to do: collect the Qur'an."* (al-Bukhārī 4986).
+
+---
+
+## 📖 The Third Pillar of Faith
+
+> **﴿ قُولُوا آمَنَّا بِاللَّهِ وَمَا أُنْزِلَ إِلَيْنَا وَمَا أُنْزِلَ إِلَىٰ إِبْرَاهِيمَ وَإِسْمَاعِيلَ وَإِسْحَاقَ وَيَعْقُوبَ وَالْأَسْبَاطِ وَمَا أُوتِيَ مُوسَىٰ وَعِيسَىٰ ﴾**
+> *"Say, [O believers], "We have believed in Allah and what has been revealed to us and what has been revealed to Abraham and Ishmael and Isaac and Jacob and the Descendants and what was given to Moses and Jesus"* [Al-Baqarah : 136]
+
+To believe in the Books is to believe that Allah sent down Books upon His messengers, that they are His speech and a guidance, to believe in those He has named, and to follow the last of them, the Qur'an, which confirms them and stands as a criterion over them:
+
+> **﴿ وَأَنْزَلْنَا إِلَيْكَ الْكِتَابَ بِالْحَقِّ مُصَدِّقًا لِمَا بَيْنَ يَدَيْهِ مِنَ الْكِتَابِ وَمُهَيْمِنًا عَلَيْهِ ﴾**
+> *"And We have revealed to you, [O Muhammad], the Book in truth, confirming that which preceded it of the Scripture and as a criterion over it."* [Al-Ma'idah : 48]
+
+---
+
+## 📕 The Books Named in the Qur'an
+
+### 1️⃣ The Torah, given to Moses
+
+> **﴿ وَوَاعَدْنَا مُوسَىٰ ثَلَاثِينَ لَيْلَةً وَأَتْمَمْنَاهَا بِعَشْرٍ فَتَمَّ مِيقَاتُ رَبِّهِ أَرْبَعِينَ لَيْلَةً ﴾**
+> *"And We made an appointment with Moses for thirty nights and perfected them by [the addition of] ten; so the term of his Lord was completed as forty nights."* [Al-A'raf : 142]
+
+> **﴿ قَالَ يَا مُوسَىٰ إِنِّي اصْطَفَيْتُكَ عَلَى النَّاسِ بِرِسَالَاتِي وَبِكَلَامِي ﴾**
+> *"[Allah] said, "O Moses, I have chosen you over the people with My messages and My words [to you]."* [Al-A'raf : 144]
+
+> **﴿ إِنَّا أَنْزَلْنَا التَّوْرَاةَ فِيهَا هُدًى وَنُورٌ ﴾**
+> *"Indeed, We sent down the Torah, in which was guidance and light."* [Al-Ma'idah : 44]
+
+### 2️⃣ The Gospel, given to Jesus
+
+> **﴿ وَآتَيْنَاهُ الْإِنْجِيلَ فِيهِ هُدًى وَنُورٌ وَمُصَدِّقًا لِمَا بَيْنَ يَدَيْهِ مِنَ التَّوْرَاةِ ﴾**
+> *"and We gave him the Gospel, in which was guidance and light and confirming that which preceded it of the Torah"* [Al-Ma'idah : 46]
+
+Jesus announced a messenger to come:
+
+> **﴿ وَمُبَشِّرًا بِرَسُولٍ يَأْتِي مِنْ بَعْدِي اسْمُهُ أَحْمَدُ ﴾**
+> *"and bringing good tidings of a messenger to come after me, whose name is Ahmad."* [As-Saff : 6]
+
+### 3️⃣ The Psalms (Zabūr), given to David
+
+> **﴿ وَآتَيْنَا دَاوُودَ زَبُورًا ﴾**
+> *"and to David We gave the book [of Psalms]."* [An-Nisa' : 163]
+
+> **﴿ يَا جِبَالُ أَوِّبِي مَعَهُ وَالطَّيْرَ ﴾**
+> *"O mountains, repeat [Our] praises with him, and the birds [as well]."* [Saba' : 10]
+
+One day the Prophet ﷺ heard Abū Mūsā reciting the Qur'an and said to him:
+
+> **« يَا أَبَا مُوسَى لَقَدْ أُوتِيتَ مِزْمَارًا مِنْ مَزَامِيرِ آلِ دَاوُدَ »**
+> *"O Abū Mūsā, you have been given one of the beautiful voices of the family of David!"*
+> — Al-Bukhari (5048)
+
+### 4️⃣ The Scriptures of Abraham and Moses
+
+> **﴿ إِنَّ هَٰذَا لَفِي الصُّحُفِ الْأُولَىٰ ۝ صُحُفِ إِبْرَاهِيمَ وَمُوسَىٰ ﴾**
+> *"Indeed, this is in the former scriptures, The scriptures of Abraham and Moses."* [Al-A'la : 18-19]
+
+---
+
+## 📗 The Qur'an, the Last Book
+
+### 🌙 Its revelation
+
+> **﴿ إِنَّا أَنْزَلْنَاهُ فِي لَيْلَةِ الْقَدْرِ ﴾**
+> *"Indeed, We sent the Qur'an down during the Night of Decree."* [Al-Qadr : 1]
+
+> **﴿ شَهْرُ رَمَضَانَ الَّذِي أُنْزِلَ فِيهِ الْقُرْآنُ هُدًى لِلنَّاسِ ﴾**
+> *"The month of Ramadhan [is that] in which was revealed the Qur'an, a guidance for the people"* [Al-Baqarah : 185]
+
+### 🔒 Its preservation
+
+> **﴿ إِنَّا نَحْنُ نَزَّلْنَا الذِّكْرَ وَإِنَّا لَهُ لَحَافِظُونَ ﴾**
+> *"Indeed, it is We who sent down the Qur'an and indeed, We will be its guardian."* [Al-Hijr : 9]
+
+> **﴿ لَا يَأْتِيهِ الْبَاطِلُ مِنْ بَيْنِ يَدَيْهِ وَلَا مِنْ خَلْفِهِ ۖ تَنْزِيلٌ مِنْ حَكِيمٍ حَمِيدٍ ﴾**
+> *"Falsehood cannot approach it from before it or from behind it; [it is] a revelation from a [Lord who is] Wise and Praiseworthy."* [Fussilat : 42]
+
+### 📚 One Muṣḥaf for the whole community
 
 <div class="scene-box">
 
-**🌙 The Night of the First Revelation**
+**📚 "SAVE THIS COMMUNITY!"**
 
-*The cave of Hira. Complete darkness. Muhammad ﷺ in deep meditation...*
+*Ḥudhayfah ibn al-Yamān returns from the campaigns of Armenia and Azerbaijan, alarmed: the fighters from Syria and Iraq differ over the recitation. He says to 'Uthmān:*
 
-*Suddenly—a presence. Overwhelming. Powerful.*
+> **« يَا أَمِيرَ الْمُؤْمِنِينَ أَدْرِكْ هَذِهِ الأُمَّةَ قَبْلَ أَنْ يَخْتَلِفُوا فِي الْكِتَابِ اخْتِلاَفَ الْيَهُودِ وَالنَّصَارَى »**
+> *"O Commander of the Believers, save this community before they differ over the Book as the Jews and the Christians differed!"*
+> — Al-Bukhari (4987)
 
-*The angel Jibril appears:*
-
-**Jibril:** « **اقْرَأْ** — READ! »
-
-**Muhammad ﷺ:** *(trembling)* « I cannot read... »
-
-*Jibril embraces him tightly—so tight he can barely breathe—then releases him:*
-
-**Jibril:** « **READ!** »
-
-**Muhammad ﷺ:** « I cannot read... »
-
-*A third embrace, even tighter. Then:*
-
-**Jibril:** « **Read, in the name of your Lord who created. Created man from a clinging substance. Read! And your Lord is the Most Generous.** »
-
-*(Al-'Alaq: 1-3)*
-
-*That blessed night of Ramadan... the first words of the **Quran** descended upon earth.*
-
-*The final Book. The eternal guidance. Protected until the end of time.*
-
-</div>
-
-> Belief in the Books is the **third pillar** of the six pillars of faith.
-
----
-
-## 📖 The Foundational Hadith
-
-<div class="quote-box">
-
-**📜 From the Hadith of Jibril**
-
-> **"That you believe in Allah, and His angels, and His **Books**, and His messengers..."**
-
-*(Sahih Muslim 8)*
+*'Uthmān sent for the sheets collected under Abū Bakr, which Ḥafṣah kept. Zayd ibn Thābit, 'Abdullāh ibn az-Zubayr, Sa'īd ibn al-'Āṣ and 'Abd ar-Raḥmān ibn al-Ḥārith copied them into several copies. 'Uthmān said to the three men of Quraysh: "If you differ with Zayd over anything of the Qur'an, write it in the tongue of Quraysh, for it was revealed in their tongue." He sent a copy to every region.*
 
 </div>
 
 ---
 
-## 🌳 The Divine Books
+## ⚠️ The Corruption of the Earlier Books
 
-<!-- DIAGRAM:aqeedah-livres-tree -->
+> **﴿ فَوَيْلٌ لِلَّذِينَ يَكْتُبُونَ الْكِتَابَ بِأَيْدِيهِمْ ثُمَّ يَقُولُونَ هَٰذَا مِنْ عِنْدِ اللَّهِ لِيَشْتَرُوا بِهِ ثَمَنًا قَلِيلًا ﴾**
+> *"So woe to those who write the "scripture" with their own hands, then say, "This is from Allah," in order to exchange it for a small price."* [Al-Baqarah : 79]
 
----
+> **﴿ مِنَ الَّذِينَ هَادُوا يُحَرِّفُونَ الْكَلِمَ عَنْ مَوَاضِعِهِ ﴾**
+> *"Among the Jews are those who distort words from their [proper] usages"* [An-Nisa' : 46]
 
-## 📚 The Named Books
+### 📖 What to do with what the People of the Book report?
 
-| Book | Prophet | Description |
-|------|---------|-------------|
-| **Torah** (التوراة) | Musa عليه السلام | Guidance and light for Bani Isra'il |
-| **Zabur** (الزبور) | Dawud عليه السلام | Psalms of praise |
-| **Injil** (الإنجيل) | 'Issa عليه السلام | Confirming the Torah |
-| **Suhuf** (الصحف) | Ibrahim عليه السلام | The earliest scriptures |
-| **Quran** (القرآن) | Muhammad ﷺ | Final, preserved, abrogating |
+> **« لاَ تُصَدِّقُوا أَهْلَ الْكِتَابِ وَلاَ تُكَذِّبُوهُمْ، وَقُولُوا آمَنَّا بِاللَّهِ وَمَا أُنْزِلَ »**
+> *"Do not believe the People of the Book and do not deny them, and say: 'We believe in Allah and what has been revealed…'"*
+> — Al-Bukhari (4485)
 
----
-
-## 🔷 The Quran: The Final Book
-
-### Five Unique Characteristics
-
-| Characteristic | Proof |
-|----------------|-------|
-| **Final** | ﴿مَّا كَانَ مُحَمَّدٌ أَبَا أَحَدٍ مِّن رِّجَالِكُمْ وَلَٰكِن رَّسُولَ اللَّهِ وَ**خَاتَمَ النَّبِيِّينَ**﴾ |
-| **Preserved** | ﴿إِنَّا نَحْنُ نَزَّلْنَا الذِّكْرَ وَإِنَّا لَهُ **لَحَافِظُونَ**﴾ |
-| **Confirming** | ﴿مُصَدِّقًا لِّمَا بَيْنَ يَدَيْهِ مِنَ الْكِتَابِ﴾ |
-| **Abrogating** | ﴿وَ**مُهَيْمِنًا** عَلَيْهِ﴾ (criterion over previous books) |
-| **Inimitable** | ﴿فَأْتُوا بِسُورَةٍ مِّن مِّثْلِهِ﴾ — never achieved |
+Abū Hurayrah gives the context: the People of the Book used to read the Torah in Hebrew and explain it in Arabic to the Muslims.
 
 ---
 
-## 📜 The Compilation of the Quran
+## 🛡️ Answering the Doubts
 
-### Phase 1: Under Abu Bakr رضي الله عنه
+### ❓ "The Qur'an was altered like the other Books"
+
+Allah Himself has undertaken to guard it (Al-Hijr : 9). And the Companions collected it with a rigour that made them tremble: *"had they asked me to move a mountain…"* (al-Bukhārī 4986).
+
+### ❓ "Why is the Qur'an in Arabic?"
+
+> **﴿ وَمَا أَرْسَلْنَا مِنْ رَسُولٍ إِلَّا بِلِسَانِ قَوْمِهِ لِيُبَيِّنَ لَهُمْ ﴾**
+> *"And We did not send any messenger except [speaking] in the language of his people to state clearly for them"* [Ibrahim : 4]
+
+> **﴿ إِنَّا أَنْزَلْنَاهُ قُرْآنًا عَرَبِيًّا لَعَلَّكُمْ تَعْقِلُونَ ﴾**
+> *"Indeed, We have sent it down as an Arabic Qur'an that you might understand."* [Yusuf : 2]
+
+---
+
+## 💚 Living with the Qur'an
 
 <div class="scene-box">
 
-**📖 After the Battle of Yamama**
+**💧 "THAT IS ENOUGH NOW"**
 
-*Many memorizers (huffaz) had been martyred. 'Umar rushes to Abu Bakr:*
+*The Prophet ﷺ said to 'Abdullāh ibn Mas'ūd: "Recite the Qur'an to me." — "O Messenger of Allah, shall I recite it to you when it was revealed to you?" — "Yes." Ibn Mas'ūd recited Sūrat an-Nisā' until the verse: "So how [will it be] when We bring from every nation a witness and we bring you, [O Muhammad] against these [people] as a witness?" [An-Nisa' : 41]. The Prophet ﷺ said: "That is enough now."*
 
-**'Umar:** « I fear for the Quran! Many huffaz have been killed. We must compile it! »
-
-**Abu Bakr:** *(hesitant)* « How can I do something the Prophet ﷺ did not do? »
-
-**'Umar:** *(insisting)* « By Allah, it is good! »
-
-*Abu Bakr's heart opens. He summons Zayd ibn Thabit:*
-
-**Abu Bakr:** « You are young, intelligent, and you used to write the revelation. **Compile the Quran.** »
-
-**Zayd:** *(overwhelmed)* « By Allah! If they had asked me to move a mountain, it would have been easier than compiling the Quran! »
-
-*But he did it. He gathered every written piece—from palm leaves, parchments, flat stones—and verified each verse with the memorizers.*
-
-*(Sahih Al-Bukhari 4986)*
+> **« فَالْتَفَتُّ إِلَيْهِ فَإِذَا عَيْنَاهُ تَذْرِفَانِ »**
+> *"I turned to him: his eyes were shedding tears."*
+> — Al-Bukhari (5050)
 
 </div>
 
-### Phase 2: Under 'Uthman رضي الله عنه
+> **« خَيْرُكُمْ مَنْ تَعَلَّمَ الْقُرْآنَ وَعَلَّمَهُ »**
+> *"The best of you is the one who learns the Qur'an and teaches it."*
+> — Al-Bukhari (5027)
 
-<div class="scene-box">
-
-**📖 Unifying the Ummah**
-
-*Disputes arose. People from different regions reciting differently...*
-
-**Hudhayfa ibn al-Yaman:** *(returning from conquests)* « O Commander of the Believers! **Save this Ummah** before they differ about the Book like the Jews and Christians! »
-
-*'Uthman acts. He orders copies made from Abu Bakr's manuscript. He sends them to every region.*
-
-**'Uthman:** « **I have united the people on a single Mushaf.** »
-
-*All other copies burned. One Quran. One Ummah. Forever.*
-
-</div>
-
----
-
-## ⚠️ Falsification of Previous Books
-
-> ﴿فَوَيْلٌ لِّلَّذِينَ يَكْتُبُونَ الْكِتَابَ **بِأَيْدِيهِمْ** ثُمَّ يَقُولُونَ هَٰذَا مِنْ عِندِ اللَّهِ﴾ [Al-Baqarah: 79]
-
-### Types of Falsification
-
-| Type | Meaning |
-|------|---------|
-| **Tahrif al-Lafz** | Changing the words |
-| **Tahrif al-Ma'na** | Distorting the meaning |
-| **Kitman** | Concealing revelation |
-
----
-
-## 🛡️ Refutations of Doubts
-
-### Doubt 1: "The Quran has contradictions"
-
-**✅ Refutation:**
-
-> ﴿وَلَوْ كَانَ مِنْ عِندِ غَيْرِ اللَّهِ لَوَجَدُوا فِيهِ **اخْتِلَافًا كَثِيرًا**﴾ [An-Nisa: 82]
-
-| Claim | Reality |
-|-------|---------|
-| "Contradictions" | Abrogation (naskh) or apparent, resolved by scholars |
-| "Scientific errors" | No confirmed error in 1400 years |
-| "Historical issues" | All verified and documented |
-
-### Doubt 2: "The Quran was also altered"
-
-**✅ Refutation:**
-
-1. **Divine promise**: ﴿وَإِنَّا لَهُ **لَحَافِظُونَ**﴾
-2. **Memorization**: Millions memorize it in every generation
-3. **Manuscripts**: Oldest correspond exactly to today's Quran
-
----
-
-## 🌟 Effects of This Belief
-
-| Effect | Application |
-|--------|-------------|
-| **Gratitude** | Allah never left us without guidance |
-| **Attachment** | The Quran is our primary source |
-| **Understanding** | All Books were truth from Allah |
-| **Rejection** | Superstitions and innovations rejected |
-
----
-
-## 🎯 Contemporary Applications
-
-### Case 1: "All books are equal"
-
-**Situation:** Someone says: "Torah, Gospel, Quran—they're all the same guidance."
-
-**Answer:** ❌ Only the Quran is **preserved** and the **final criterion**.
-
-> ﴿وَمُهَيْمِنًا عَلَيْهِ﴾ — "A criterion **over** them."
-
----
-
-## ✅ Summary
-
-| Element | Detail |
-|---------|--------|
-| **Pillar** | Third of the six pillars of faith |
-| **Named Books** | Torah, Zabur, Injil, Suhuf, Quran |
-| **The Quran** | Final, preserved, inimitable, abrogating |
-| **Previous Books** | Originally divine, later falsified |
-| **Our duty** | Follow the Quran exclusively |
+> **« اقْرَءُوا الْقُرْآنَ فَإِنَّهُ يَأْتِي يَوْمَ الْقِيَامَةِ شَفِيعًا لأَصْحَابِهِ »**
+> *"Read the Qur'an, for it will come on the Day of Resurrection as an intercessor for its companions."*
+> — Muslim (804)
 
 ---
 
 ## 🤲 Supplication
 
-<div class="quote-box">
+The last two verses of al-Baqarah, of which the Prophet ﷺ said that whoever recites them at night, they will suffice him (al-Bukhārī 5009, Muslim 808), end with this supplication:
 
-> **O Allah, make the Quran the spring of our hearts, the light of our chests, the remover of our worries.**
-
-> **O Allah, teach us what we do not know, remind us what we have forgotten, and grant us to recite it day and night.**
-
-</div>
-
-<div class="quote-box">
-
-> "Whoever recites a letter from the Book of Allah will have a good deed, and the good deed is rewarded tenfold." *(Tirmidhi 2910)*
-
-</div>
+> **﴿ رَبَّنَا لَا تُؤَاخِذْنَا إِنْ نَسِينَا أَوْ أَخْطَأْنَا ۚ رَبَّنَا وَلَا تَحْمِلْ عَلَيْنَا إِصْرًا كَمَا حَمَلْتَهُ عَلَى الَّذِينَ مِنْ قَبْلِنَا ﴾**
+> *"Our Lord, do not impose blame upon us if we have forgotten or erred. Our Lord, and lay not upon us a burden like that which You laid upon those before us."* [Al-Baqarah : 286]
 
 ---
 
-## The Effects of Believing in the Books
-
-1. **Gratitude to Allah**: For guiding humanity through His revelations
-2. **Attachment to the Quran**: As the only preserved and valid Book today
-3. **Understanding Allah's mercy**: Who has never left humanity without guidance
-4. **Rejection of superstitions**: By relying only on authentic revelation
-5. **Unity of believers**: Based on one unique and preserved Book
-
----
-
-## 🛡️ Refutation of Doubts (الشُّبُهات والرد عليها)
-
-### First Doubt: "The Quran contains contradictions"
-
-**❌ The Doubt:** Some say: "There are contradictory verses in the Quran!"
-
-**✅ The Refutation:**
-
-1. **Allah has challenged those who claim this:**
-   > ﴿أَفَلَا يَتَدَبَّرُونَ الْقُرْآنَ ۚ وَلَوْ كَانَ مِنْ عِندِ غَيْرِ اللَّهِ لَوَجَدُوا فِيهِ اخْتِلَافًا كَثِيرًا﴾
-   > "Do they not reflect upon the Quran? If it had been from other than Allah, they would have found within it much contradiction." [An-Nisa: 82]
-
-2. **What they think is a contradiction is:**
-   - Either an abrogation (Naskh) intended by Allah
-   - Or an apparent contradiction resolved by scholars
-   - Or a lack of understanding of context
-
-3. **Thousands of scholars have studied the Quran:**
-   No real contradiction has been found in 1400 years.
-
----
-
-### Second Doubt: "The Quran has been altered like other Books"
-
-**❌ The Doubt:** "How do you know the Quran hasn't been altered too?"
-
-**✅ The Refutation:**
-
-1. **The divine promise:**
-   > ﴿إِنَّا نَحْنُ نَزَّلْنَا الذِّكْرَ وَإِنَّا لَهُ لَحَافِظُونَ﴾
-   > "Indeed, it is We who sent down the Reminder, and indeed, We will be its guardian." [Al-Hijr: 9]
-
-2. **Uninterrupted transmission (Tawatur):**
-   - Memorized by millions of people in every generation
-   - Written during the Prophet's ﷺ time
-   - Compiled under Abu Bakr then standardized under 'Uthman رضي الله عنهم
-
-3. **Ancient manuscripts:**
-   The oldest manuscripts correspond exactly to the current Quran.
-
----
-
-### Third Doubt: "The Bible is also preserved"
-
-**❌ The Doubt:** "We also say our Book is preserved!"
-
-**✅ The Refutation:**
-
-1. **No divine promise of preservation:**
-   Unlike the Quran, there is no divine promise to preserve the Torah or Gospel.
-
-2. **Historical evidence:**
-   - Multiple contradictory versions
-   - Documented additions and deletions
-   - No authentic chain of transmission
-
-3. **The Quran itself testifies:**
-   > ﴿فَوَيْلٌ لِّلَّذِينَ يَكْتُبُونَ الْكِتَابَ بِأَيْدِيهِمْ﴾
-   > "Woe to those who write the Book with their own hands." [Al-Baqarah: 79]
-
----
-
-### Fourth Doubt: "The Quran is not a scientific miracle"
-
-**❌ The Doubt:** "The scientific miracles of the Quran are exaggerated!"
-
-**✅ The Refutation:**
-
-1. **The Quran is not a book of science, but of guidance:**
-   Its main miracle is linguistic and legislative.
-
-2. **However, it does not contradict any scientific truth:**
-   What is scientifically confirmed never contradicts the Quran.
-
-3. **The challenge remains:**
-   > ﴿فَأْتُوا بِسُورَةٍ مِّن مِّثْلِهِ﴾
-   > "Then bring a surah the like thereof." [Al-Baqarah: 23]
-
----
-
-### Fifth Doubt: "Why is the Quran in Arabic only?"
-
-**❌ The Doubt:** "If the Quran is universal, why wasn't it revealed in multiple languages?"
-
-**✅ The Refutation:**
-
-1. **Every prophet was sent in the language of his people:**
-   > ﴿وَمَا أَرْسَلْنَا مِن رَّسُولٍ إِلَّا بِلِسَانِ قَوْمِهِ﴾
-   > "We have not sent any Messenger except in the language of his people." [Ibrahim: 4]
-
-2. **Arabic is the richest language:**
-   It preserves nuances and precise meanings.
-
-3. **Translation is possible:**
-   The meanings are translated into all languages.
-
----
-
-## 📜 Stories about the Revealed Books
-
-### The Compilation of the Quran under Abu Bakr رضي الله عنه
-
-<div class="scene-box">
-
-After the Battle of Yamama, many memorizers (Huffaz) were killed. 'Umar رضي الله عنه suggested to Abu Bakr to compile the Quran.
-
-Abu Bakr first said: **"How can I do something the Prophet ﷺ did not do?"**
-
-Then Allah opened his heart, and he tasked Zayd ibn Thabit رضي الله عنه with this blessed mission.
-
-</div>
-
----
-
-### 'Uthman and the Standardization of the Mushaf
-
-<div class="scene-box">
-
-When differences in recitation threatened unity, 'Uthman رضي الله عنه standardized the Mushaf and sent copies to all regions.
-
-He said: **"I have united the people on a single Mushaf."**
-
-This wise decision preserved the unity of the Ummah.
-
-</div>
-
----
-
-### Ibn Mas'ud and His Love of the Quran
-
-<div class="scene-box">
-
-Ibn Mas'ud رضي الله عنه said:
-
-> **"By the One besides whom there is no deity, there is not a surah of the Book of Allah except that I know where it was revealed, and there is not a verse except that I know about what it was revealed."**
-
-</div>
-
----
-
-## 💎 Statements of Scholars about the Books
-
-### Imam Ash-Shafi'i رحمه الله
-
-> **"Everything people need is in the Book of Allah, explicitly or by indication."**
-
----
-
-### Sheikh al-Islam Ibn Taymiyyah رحمه الله
-
-> **"The Quran contains the foundations of all sciences, the bases of all knowledge, and the answer to all questions."**
-
----
-
-### Imam Ibn Al-Qayyim رحمه الله
-
-> **"The Quran is the perfect cure for all diseases of the heart and body, and all diseases of this world and the Hereafter."**
-
----
-
-### Imam As-Sa'di رحمه الله
-
-> **"Whoever reflects upon the Quran will find treasures of knowledge and wisdom that the mind cannot fully contain."**
-
----
-
-## Supplication
-
-> O Allah, make the Quran the spring of our hearts, the light of our chests, the remover of our worries, and the relief of our sorrows.
-> O Allah, remind us of what we have forgotten of it, teach us what we are ignorant of, and grant us to recite it during the hours of the night and the ends of the day.
-
-O Lord, increase me in knowledge! 📖`
+## 🗺️ Mind Map: Lesson Summary
+
+| 🎯 Point | 📋 Key takeaway | 📝 Proof |
+|:---|:---|:---|
+| **📖 THE PILLAR** | Believe in all the revealed Books | Al-Baqarah 136 |
+| **📕 THE NAMED BOOKS** | Torah, Gospel, Psalms, Scriptures of Abraham and Moses | Al-Ma'idah 44-46, An-Nisa' 163, Al-A'la 18-19 |
+| **📗 THE QUR'AN** | The last Book, it confirms the others and is a criterion over them | Al-Ma'idah 48, Al-Hijr 9 |
+| **📚 ITS COMPILATION** | Under Abū Bakr, then the Muṣḥaf of 'Uthmān | Al-Bukhari 4986, 4987 |
+| **⚠️ THE CORRUPTION** | The earlier books were altered | Al-Baqarah 79, An-Nisa' 46, Al-Bukhari 4485 |
+| **💚 LIVING WITH IT** | Learn it, teach it, read it | Al-Bukhari 5027, Muslim 804 |`
