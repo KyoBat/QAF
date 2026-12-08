@@ -19,7 +19,7 @@ Deux grands Compagnons commencent en désaccord. Ils finissent d'accord, non par
 >
 > *« Le consensus est l'accord des savants d'une époque sur le statut d'un cas. »*
 >
-> — al-Juwaynī, *al-Waraqāt*
+> — al-Juwaynī, *al-Waraqāt*, p. 24
 
 Il précise aussitôt : *« Par "savants", nous entendons les juristes ; par "cas", un cas relevant de la Loi. »*
 
@@ -48,13 +48,13 @@ Le verset menace celui qui suit *« un sentier autre que celui des croyants »* 
 
 ### Le raisonnement d'ash-Shāfi'ī
 
-Dans *ar-Risāla*, ash-Shāfi'ī explique pourquoi l'ordre de « rester avec la communauté » ne peut viser que son accord sur le licite et l'illicite. Les corps des musulmans sont dispersés dans les pays, on ne peut pas « rester » avec eux tous ; il ne reste donc qu'un sens :
+Dans *ar-Risāla* (p. 475), ash-Shāfi'ī explique pourquoi l'ordre de « rester avec la communauté » ne peut viser que son accord sur le licite et l'illicite. Les corps des musulmans sont dispersés dans les pays, on ne peut pas « rester » avec eux tous ; il ne reste donc qu'un sens :
 
 > **« ومن قال بما تقول به جماعة المسلمين فقد لزم جماعتهم، ومن خالف ما تقول به جماعة المسلمين فقد خالف جماعتهم التي أمر بلزومها، وإنما تكون الغفلة في الفرقة، فأما الجماعة فلا يمكن فيها كافة غفلة عن معنى كتاب ولا سنة ولا قياس إن شاء الله »**
 >
 > *« Celui qui dit ce que dit la communauté des musulmans est resté avec elle ; celui qui s'oppose à ce qu'elle dit s'est opposé à la communauté qu'on lui a ordonné de suivre. L'inattention se trouve dans la division ; quant à la communauté tout entière, elle ne peut pas ignorer en bloc le sens d'un texte du Livre, d'une sunna ou d'une analogie, si Allah le veut. »*
 >
-> — ash-Shāfi'ī, *ar-Risāla* (§ 1319-1320)
+> — ash-Shāfi'ī, *ar-Risāla* (§ 1319-1320, p. 475)
 
 ### Le titre d'al-Bukhārī
 
@@ -70,7 +70,7 @@ Al-Bukhārī a placé dans son livre « S'attacher au Livre et à la Sunna » un
 
 ## 📊 Ce que Précise al-Juwaynī
 
-Al-Juwaynī résume les règles du consensus en quelques lignes (*al-Waraqāt*) :
+Al-Juwaynī résume les règles du consensus en quelques lignes (*al-Waraqāt*, p. 24) :
 
 | Règle | Texte d'al-Juwaynī |
 |-------|--------------------|
@@ -93,10 +93,10 @@ Un savant donne un avis, l'avis se répand, et les autres se taisent. Les savant
 
 | Position | Source |
 |----------|--------|
-| 🟢 **C'est un consensus** | Al-Juwaynī : il est valide *« quand cela se répand et que les autres se taisent »* (*al-Waraqāt*) |
-| 🔴 **On ne prête pas d'avis à celui qui se tait** | Ash-Shāfi'ī : **« لا ينسب إلى ساكت قول قائل ولا عمل عامل، إنما ينسب إلى كل قوله وعمله »** — *« On n'attribue pas à celui qui se tait la parole d'un autre ni son acte ; on n'attribue à chacun que sa propre parole et son propre acte. »* Et il ajoute : *« Cela montre que bien des consensus revendiqués sur des points particuliers ne sont pas ce que prétendent ceux qui les revendiquent. »* (*Ikhtilāf al-Ḥadīth*) |
+| 🟢 **C'est un consensus** | Al-Juwaynī : il est valide *« quand cela se répand et que les autres se taisent »* (*al-Waraqāt*, p. 24) |
+| 🔴 **On ne prête pas d'avis à celui qui se tait** | Ash-Shāfi'ī : **« ولا ينسب إلى ساكت قول قائل ولا عمل عامل، وإنما ينسب إلى قوله وعمله »** — *« On n'attribue pas à celui qui se tait la parole d'un autre ni son acte ; on n'attribue à chacun que sa propre parole et son propre acte. »* Et il ajoute : *« Cela montre que bien des consensus revendiqués sur des points particuliers ne sont pas ce que prétendent ceux qui les revendiquent. »* (*Ikhtilāf al-Ḥadīth*, p. 88) |
 
-> 💡 Ash-Shāfi'ī met en garde : on prétend souvent au consensus trop vite.
+> 💡 Ash-Shāfi'ī (*Ikhtilāf al-Ḥadīth*, p. 88) met en garde : on prétend souvent au consensus trop vite.
 
 ---
 
@@ -108,7 +108,7 @@ Ash-Shāfi'ī distingue deux sortes de savoir. La première est celle qu'*« auc
 >
 > *« Comme les cinq prières ; qu'Allah impose aux gens le jeûne du mois de Ramadan, le pèlerinage à la Maison s'ils en ont les moyens, une zakat sur leurs biens ; et qu'Il leur a interdit la fornication, le meurtre, le vol et le vin. »*
 >
-> — ash-Shāfi'ī, *ar-Risāla* (§ 963)
+> — ash-Shāfi'ī, *ar-Risāla* (§ 963, p. 357)
 
 Il explique que ce savoir est à la fois écrit dans le Livre d'Allah et connu de tous les musulmans, qui se le transmettent de génération en génération *« sans se disputer sur ce qu'ils en rapportent »* (§ 964).
 
@@ -129,7 +129,7 @@ Un Compagnon donne un avis sur une question ; on ne connaît pas la position des
 <details>
 <summary>📜 Cliquez pour la réponse</summary>
 
-**Pas de consensus.** Selon al-Juwaynī, *« la parole d'un seul Compagnon n'est pas une preuve contre les autres »* (nouvel avis d'ash-Shāfi'ī). Et ash-Shāfi'ī refuse d'attribuer aux autres un avis qu'ils n'ont pas exprimé (*Ikhtilāf al-Ḥadīth*).
+**Pas de consensus.** Selon al-Juwaynī (*al-Waraqāt*, p. 24), *« la parole d'un seul Compagnon n'est pas une preuve contre les autres »* (nouvel avis d'ash-Shāfi'ī). Et ash-Shāfi'ī (*Ikhtilāf al-Ḥadīth*, p. 88) refuse d'attribuer aux autres un avis qu'ils n'ont pas exprimé (*Ikhtilāf al-Ḥadīth*).
 
 </details>
 
@@ -140,7 +140,7 @@ Un savant tranche une question ; son avis se répand ; aucun autre savant ne s'y
 <details>
 <summary>📜 Cliquez pour la réponse</summary>
 
-**Les savants divergent.** Al-Juwaynī y voit un consensus valide (*al-Waraqāt*) ; ash-Shāfi'ī répond qu'on n'attribue pas de parole à celui qui se tait (*Ikhtilāf al-Ḥadīth*).
+**Les savants divergent.** Al-Juwaynī y voit un consensus valide (*al-Waraqāt*, p. 24) ; ash-Shāfi'ī répond qu'on n'attribue pas de parole à celui qui se tait (*Ikhtilāf al-Ḥadīth*, p. 88).
 
 </details>
 
@@ -151,7 +151,7 @@ Les savants d'une époque se sont accordés sur une question ; un savant de l'é
 <details>
 <summary>📜 Cliquez pour la réponse</summary>
 
-**Le consensus le lie.** Al-Juwaynī : *« Le consensus est une preuve pour l'époque suivante, et à quelque époque que ce soit »* (*al-Waraqāt*).
+**Le consensus le lie.** Al-Juwaynī : *« Le consensus est une preuve pour l'époque suivante, et à quelque époque que ce soit »* (*al-Waraqāt*, p. 24).
 
 </details>
 
@@ -162,7 +162,7 @@ Quelqu'un prétend que le nombre des prières obligatoires est discutable.
 <details>
 <summary>📜 Cliquez pour la réponse</summary>
 
-**C'est le savoir que nul n'ignore.** Ash-Shāfi'ī cite *« les cinq prières »* en premier parmi ce qu'aucun adulte sain d'esprit n'a le droit d'ignorer, écrit dans le Livre et transmis par tous les musulmans sans dispute (*ar-Risāla*, § 961-964).
+**C'est le savoir que nul n'ignore.** Ash-Shāfi'ī (*ar-Risāla*, p. 357) cite *« les cinq prières »* en premier parmi ce qu'aucun adulte sain d'esprit n'a le droit d'ignorer, écrit dans le Livre et transmis par tous les musulmans sans dispute (*ar-Risāla*, § 961-964).
 
 </details>
 
@@ -178,11 +178,11 @@ Le désaccord entre Abū Bakr et 'Umar n'a duré que le temps d'un échange de p
 
 | Concept | Explication |
 |---------|-------------|
-| 🎯 Définition | L'accord des savants d'une époque sur le statut d'un cas (al-Juwaynī) |
-| ⚖️ Autorité | ﴿ un sentier autre que celui des croyants ﴾ [An-Nisa' : 115] ; la communauté entière ne peut ignorer le sens d'un texte (ash-Shāfi'ī) |
-| 🕌 Portée | Il lie les époques suivantes (al-Juwaynī) |
+| 🎯 Définition | L'accord des savants d'une époque sur le statut d'un cas (al-Juwaynī, *al-Waraqāt*, p. 24) |
+| ⚖️ Autorité | ﴿ un sentier autre que celui des croyants ﴾ [An-Nisa' : 115] ; la communauté entière ne peut ignorer le sens d'un texte (ash-Shāfi'ī, *ar-Risāla*, p. 475) |
+| 🕌 Portée | Il lie les époques suivantes (al-Juwaynī, *al-Waraqāt*, p. 24) |
 | 🔇 Consensus silencieux | Admis par al-Juwaynī, refusé par ash-Shāfi'ī |
-| 📜 Savoir commun | Cinq prières, Ramadan, pèlerinage, zakat, interdits majeurs (ash-Shāfi'ī) |
+| 📜 Savoir commun | Cinq prières, Ramadan, pèlerinage, zakat, interdits majeurs (ash-Shāfi'ī, *ar-Risāla*, p. 357) |
 
 ---
 
@@ -192,9 +192,11 @@ Le désaccord entre Abū Bakr et 'Umar n'a duré que le temps d'un échange de p
 |---------|--------|
 | **Sahih Al-Bukhari** — n° 1399-1400, chapitre avant le n° 7311 | Imam Al-Bukhari |
 | **Sahih Muslim** — n° 20 | Imam Muslim |
-| **Ar-Risāla** | ash-Shāfi'ī |
-| **Ikhtilāf al-Ḥadīth** | ash-Shāfi'ī |
-| **Al-Waraqāt** | Imām al-Ḥaramayn al-Juwaynī |
+| **Ar-Risāla** (éd. Aḥmad Shākir, al-Ḥalabī) — p. 357 et 475 | ash-Shāfi'ī |
+| **Ikhtilāf al-Ḥadīth** (éd. Dār al-Kutub al-'Ilmiyya) — p. 88 | ash-Shāfi'ī |
+| **Al-Waraqāt** (éd. 'Abd al-Laṭīf al-'Abd) — p. 24 | Imām al-Ḥaramayn al-Juwaynī |
+
+> 💡 **D'où viennent ces paroles ?** Les paroles de savants de cette leçon ont été lues dans les ouvrages ci-dessus, aux tomes et pages indiqués. Pour aller plus loin, étudie ces sources auprès d'un maître : rapproche-toi des savants et des enseignants de confiance de ta ville, et pose-leur tes questions. ﴿ Demandez donc aux gens du rappel si vous ne savez pas ﴾ [An-Nahl : 43]
 
 ---
 

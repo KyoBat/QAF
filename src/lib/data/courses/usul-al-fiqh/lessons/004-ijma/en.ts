@@ -19,7 +19,7 @@ Two great Companions begin in disagreement. They end in agreement, not because o
 >
 > *"Consensus is the agreement of the scholars of an era on the ruling of a case."*
 >
-> — al-Juwaynī, *al-Waraqāt*
+> — al-Juwaynī, *al-Waraqāt*, p. 24
 
 He immediately specifies: *"By 'scholars' we mean the jurists; by 'case', a case pertaining to the Law."*
 
@@ -48,13 +48,13 @@ The verse threatens whoever follows *"other than the way of the believers"*: the
 
 ### Ash-Shāfi'ī's reasoning
 
-In *ar-Risāla*, ash-Shāfi'ī explains why the command to "stay with the community" can only mean its agreement on the lawful and the unlawful. The bodies of the Muslims are scattered across the lands; no one can "stay" with all of them; so only one meaning remains:
+In *ar-Risāla* (p. 475), ash-Shāfi'ī explains why the command to "stay with the community" can only mean its agreement on the lawful and the unlawful. The bodies of the Muslims are scattered across the lands; no one can "stay" with all of them; so only one meaning remains:
 
 > **« ومن قال بما تقول به جماعة المسلمين فقد لزم جماعتهم، ومن خالف ما تقول به جماعة المسلمين فقد خالف جماعتهم التي أمر بلزومها، وإنما تكون الغفلة في الفرقة، فأما الجماعة فلا يمكن فيها كافة غفلة عن معنى كتاب ولا سنة ولا قياس إن شاء الله »**
 >
 > *"Whoever says what the community of Muslims says has stayed with it; whoever opposes what it says has opposed the community he was commanded to stay with. Heedlessness lies in division; as for the community as a whole, it cannot be entirely heedless of the meaning of a text of the Book, a sunna or an analogy, if Allah wills."*
 >
-> — ash-Shāfi'ī, *ar-Risāla* (§ 1319-1320)
+> — ash-Shāfi'ī, *ar-Risāla* (§ 1319-1320, p. 475)
 
 ### Al-Bukhārī's chapter title
 
@@ -70,7 +70,7 @@ In his book "Holding Fast to the Book and the Sunna", al-Bukhārī placed a chap
 
 ## 📊 What al-Juwaynī Specifies
 
-Al-Juwaynī sums up the rules of consensus in a few lines (*al-Waraqāt*):
+Al-Juwaynī sums up the rules of consensus in a few lines (*al-Waraqāt*, p. 24):
 
 | Rule | Al-Juwaynī's text |
 |------|-------------------|
@@ -93,10 +93,10 @@ A scholar gives a view, the view spreads, and the others remain silent. The scho
 
 | Position | Source |
 |----------|--------|
-| 🟢 **It is a consensus** | Al-Juwaynī: it is valid *"when it spreads and the others remain silent"* (*al-Waraqāt*) |
-| 🔴 **No view is ascribed to the one who is silent** | Ash-Shāfi'ī: **« لا ينسب إلى ساكت قول قائل ولا عمل عامل، إنما ينسب إلى كل قوله وعمله »** — *"No one's word or act is ascribed to someone who is silent; to each is ascribed only his own word and his own act."* And he adds: *"This shows that many claimed consensuses on particular rulings are not what those who claim them say."* (*Ikhtilāf al-Ḥadīth*) |
+| 🟢 **It is a consensus** | Al-Juwaynī: it is valid *"when it spreads and the others remain silent"* (*al-Waraqāt*, p. 24) |
+| 🔴 **No view is ascribed to the one who is silent** | Ash-Shāfi'ī: **« ولا ينسب إلى ساكت قول قائل ولا عمل عامل، وإنما ينسب إلى قوله وعمله »** — *"No one's word or act is ascribed to someone who is silent; to each is ascribed only his own word and his own act."* And he adds: *"This shows that many claimed consensuses on particular rulings are not what those who claim them say."* (*Ikhtilāf al-Ḥadīth*, p. 88) |
 
-> 💡 Ash-Shāfi'ī warns: people often claim consensus too quickly.
+> 💡 Ash-Shāfi'ī (*Ikhtilāf al-Ḥadīth*, p. 88) warns: people often claim consensus too quickly.
 
 ---
 
@@ -108,7 +108,7 @@ Ash-Shāfi'ī distinguishes two kinds of knowledge. The first is that which *"no
 >
 > *"Such as the five prayers; that Allah has imposed on people the fast of the month of Ramadan, pilgrimage to the House if they are able, and a zakah on their wealth; and that He has forbidden them fornication, murder, theft and wine."*
 >
-> — ash-Shāfi'ī, *ar-Risāla* (§ 963)
+> — ash-Shāfi'ī, *ar-Risāla* (§ 963, p. 357)
 
 He explains that this knowledge is both written in the Book of Allah and known to all Muslims, who pass it on from generation to generation *"without disputing what they report of it"* (§ 964).
 
@@ -129,7 +129,7 @@ A Companion gives a view on a question; the position of the others is not known.
 <details>
 <summary>📜 Click for the answer</summary>
 
-**No consensus.** According to al-Juwaynī, *"the word of a single Companion is not a proof against the others"* (ash-Shāfi'ī's new view). And ash-Shāfi'ī refuses to ascribe to others a view they did not express (*Ikhtilāf al-Ḥadīth*).
+**No consensus.** According to al-Juwaynī (*al-Waraqāt*, p. 24), *"the word of a single Companion is not a proof against the others"* (ash-Shāfi'ī's new view). And ash-Shāfi'ī (*Ikhtilāf al-Ḥadīth*, p. 88) refuses to ascribe to others a view they did not express (*Ikhtilāf al-Ḥadīth*).
 
 </details>
 
@@ -140,7 +140,7 @@ A scholar decides a question; his view spreads; no other scholar opposes it.
 <details>
 <summary>📜 Click for the answer</summary>
 
-**The scholars differ.** Al-Juwaynī sees it as a valid consensus (*al-Waraqāt*); ash-Shāfi'ī replies that no word is ascribed to the one who is silent (*Ikhtilāf al-Ḥadīth*).
+**The scholars differ.** Al-Juwaynī sees it as a valid consensus (*al-Waraqāt*, p. 24); ash-Shāfi'ī replies that no word is ascribed to the one who is silent (*Ikhtilāf al-Ḥadīth*, p. 88).
 
 </details>
 
@@ -151,7 +151,7 @@ The scholars of an era agreed on a question; a scholar of the following era want
 <details>
 <summary>📜 Click for the answer</summary>
 
-**The consensus binds him.** Al-Juwaynī: *"Consensus is a proof for the following era, and for any era whatsoever"* (*al-Waraqāt*).
+**The consensus binds him.** Al-Juwaynī: *"Consensus is a proof for the following era, and for any era whatsoever"* (*al-Waraqāt*, p. 24).
 
 </details>
 
@@ -162,7 +162,7 @@ Someone claims that the number of obligatory prayers is debatable.
 <details>
 <summary>📜 Click for the answer</summary>
 
-**This is the knowledge no one may ignore.** Ash-Shāfi'ī names *"the five prayers"* first among what no sane adult may be ignorant of, written in the Book and transmitted by all Muslims without dispute (*ar-Risāla*, § 961-964).
+**This is the knowledge no one may ignore.** Ash-Shāfi'ī (*ar-Risāla*, p. 357) names *"the five prayers"* first among what no sane adult may be ignorant of, written in the Book and transmitted by all Muslims without dispute (*ar-Risāla*, § 961-964).
 
 </details>
 
@@ -178,11 +178,11 @@ The disagreement between Abū Bakr and 'Umar lasted only as long as an exchange 
 
 | Concept | Explanation |
 |---------|-------------|
-| 🎯 Definition | The agreement of the scholars of an era on the ruling of a case (al-Juwaynī) |
-| ⚖️ Authority | ﴿ other than the way of the believers ﴾ [An-Nisa : 115]; the community as a whole cannot be heedless of the meaning of a text (ash-Shāfi'ī) |
-| 🕌 Scope | It binds later eras (al-Juwaynī) |
+| 🎯 Definition | The agreement of the scholars of an era on the ruling of a case (al-Juwaynī, *al-Waraqāt*, p. 24) |
+| ⚖️ Authority | ﴿ other than the way of the believers ﴾ [An-Nisa : 115]; the community as a whole cannot be heedless of the meaning of a text (ash-Shāfi'ī, *ar-Risāla*, p. 475) |
+| 🕌 Scope | It binds later eras (al-Juwaynī, *al-Waraqāt*, p. 24) |
 | 🔇 Silent consensus | Accepted by al-Juwaynī, rejected by ash-Shāfi'ī |
-| 📜 Common knowledge | Five prayers, Ramadan, pilgrimage, zakah, major prohibitions (ash-Shāfi'ī) |
+| 📜 Common knowledge | Five prayers, Ramadan, pilgrimage, zakah, major prohibitions (ash-Shāfi'ī, *ar-Risāla*, p. 357) |
 
 ---
 
@@ -192,9 +192,11 @@ The disagreement between Abū Bakr and 'Umar lasted only as long as an exchange 
 |------|--------|
 | **Sahih Al-Bukhari** — no. 1399-1400, chapter before no. 7311 | Imam Al-Bukhari |
 | **Sahih Muslim** — no. 20 | Imam Muslim |
-| **Ar-Risāla** | ash-Shāfi'ī |
-| **Ikhtilāf al-Ḥadīth** | ash-Shāfi'ī |
-| **Al-Waraqāt** | Imām al-Ḥaramayn al-Juwaynī |
+| **Ar-Risāla** (Aḥmad Shākir ed., al-Ḥalabī) — p. 357 and 475 | ash-Shāfi'ī |
+| **Ikhtilāf al-Ḥadīth** (Dār al-Kutub al-'Ilmiyya ed.) — p. 88 | ash-Shāfi'ī |
+| **Al-Waraqāt** ('Abd al-Laṭīf al-'Abd ed.) — p. 24 | Imām al-Ḥaramayn al-Juwaynī |
+
+> 💡 **Where do these words come from?** The scholars' words in this lesson were read in the books above, at the volumes and pages given. To go further, study these sources with a teacher: draw close to the scholars and trusted teachers of your town, and put your questions to them. ﴿ So ask the people of the message if you do not know ﴾ [An-Nahl : 43]
 
 ---
 

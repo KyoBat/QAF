@@ -15,13 +15,13 @@ Umm Ya'qūb was looking for the ruling in the Qur'an alone. Ibn Mas'ūd shows he
 
 ### What it includes
 
-Al-Juwaynī explains, in the chapter on the acts of the Prophet ﷺ (*al-Waraqāt*), that his words, his acts and what he approved are all proofs:
+Al-Juwaynī explains, in the chapter on the acts of the Prophet ﷺ (*al-Waraqāt*, p. 20), that his words, his acts and what he approved are all proofs:
 
 > **« وإقرار صاحب الشريعة على القول الصادر من أحد هو قول صاحب الشريعة، وإقراره على الفعل كفعله »**
 >
 > *"The approval, by the Lawgiver, of a statement made by someone counts as his own statement, and his approval of an act counts as his own act."*
 >
-> — al-Juwaynī, *al-Waraqāt*
+> — al-Juwaynī, *al-Waraqāt*, p. 20
 
 | Category | Definition | Example |
 |----------|------------|---------|
@@ -31,7 +31,7 @@ Al-Juwaynī explains, in the chapter on the acts of the Prophet ﷺ (*al-Waraqā
 
 ### His acts: obligatory, recommended or permissible?
 
-Al-Juwaynī reports three views among his Shafi'i colleagues on an act done as devotion: it would be obligatory, recommended, or one refrains from deciding. An act not done as devotion indicates mere permissibility (*al-Waraqāt*). The verse he cites to show that his acts also concern his community, unless there is proof that they are specific to him:
+Al-Juwaynī (*al-Waraqāt*, p. 20) reports three views among his Shafi'i colleagues on an act done as devotion: it would be obligatory, recommended, or one refrains from deciding. An act not done as devotion indicates mere permissibility (*al-Waraqāt*). The verse he cites to show that his acts also concern his community, unless there is proof that they are specific to him:
 
 > **﴿ لَقَدْ كَانَ لَكُمْ فِي رَسُولِ اللَّهِ أُسْوَةٌ حَسَنَةٌ ﴾**
 >
@@ -73,15 +73,15 @@ And he said:
 
 ## 📊 The Relation Between the Sunna and the Qur'an
 
-Ash-Shāfi'ī writes in *ar-Risāla*: *"I know of no scholar who disputes that the sunnas of the Prophet are of three kinds; they are unanimous on two of them."* (§ 299)
+Ash-Shāfi'ī writes in *ar-Risāla*: *"I know of no scholar who disputes that the sunnas of the Prophet are of three kinds; they are unanimous on two of them."* (§ 299, p. 91)
 
-| Kind | What ash-Shāfi'ī says (*ar-Risāla*, § 300-303) |
+| Kind | What ash-Shāfi'ī says (*ar-Risāla*, § 300-303, p. 91-92) |
 |------|------------------------------------------------|
 | 1️⃣ **It says the same as the Qur'an** | *"That about which Allah revealed a text of the Book, and the Messenger of Allah set out the same as that text"* |
 | 2️⃣ **It explains the Qur'an** | *"That about which Allah revealed a general text, and the Messenger set out, on behalf of Allah, what He meant"*; for example *"his Sunna setting out the number of prayers and how they are performed, on the basis of the general obligation of prayer"* |
 | 3️⃣ **It establishes a rule outside the text** | *"What the Messenger of Allah instituted concerning that for which there is no text of the Book"* |
 
-> 💡 On the third kind, ash-Shāfi'ī reports that scholars explained in different ways *how* the Prophet ﷺ legislates outside the text (§ 302-304).
+> 💡 On the third kind, ash-Shāfi'ī reports that scholars explained in different ways *how* the Prophet ﷺ legislates outside the text (§ 302-304, p. 92-93).
 
 ### An example discussed by ash-Shāfi'ī
 
@@ -101,7 +101,7 @@ And the Messenger of Allah ﷺ said:
 >
 > — **[Al-Bukhari (5109)]**
 
-Ash-Shāfi'ī cites the two texts together and concludes: *"I know of no one who disputes that it must be followed."* (*ar-Risāla*, § 628)
+Ash-Shāfi'ī cites the two texts together and concludes: *"I know of no one who disputes that it must be followed."* (*ar-Risāla*, § 628, p. 227)
 
 ---
 
@@ -109,14 +109,14 @@ Ash-Shāfi'ī cites the two texts together and concludes: *"I know of no one who
 
 ### By the number of transmitters
 
-| Type | Al-Juwaynī's definition (*al-Waraqāt*) | What it yields, according to him |
+| Type | Al-Juwaynī's definition (*al-Waraqāt*, p. 25) | What it yields, according to him |
 |------|----------------------------------------|----------------------------------|
 | 🔒 **Mutawātir** | Reported by a group that cannot agree on a lie, at every stage, from what was seen or heard | Certainty |
 | 🔓 **Āḥād** | What does not reach that level | The obligation to act, without certainty |
 
 ### By the quality of the chain
 
-Ibn aṣ-Ṣalāḥ defines the authentic hadith (*Muqaddima*):
+Ibn aṣ-Ṣalāḥ defines the authentic hadith (*Muqaddima*, p. 11-12):
 
 > **« أَمَّا الْحَدِيثُ الصَّحِيحُ : فَهُوَ الْحَدِيثُ الْمُسْنَدُ الَّذِي يَتَّصِلُ إِسْنَادُهُ بِنَقْلِ الْعَدْلِ الضَّابِطِ عَنِ الْعَدْلِ الضَّابِطِ إِلَى مُنْتَهَاهُ، وَلَا يَكُونُ شَاذًّا، وَلَا مُعَلَّلًا »**
 >
@@ -151,7 +151,7 @@ At Maymūna's, a roasted lizard is offered to the Prophet ﷺ. He withdraws his 
 <details>
 <summary>📜 Click for the answer</summary>
 
-**Word and approval**: he says it is not forbidden, then he sees Khālid eat it without disapproving. According to al-Juwaynī, his approval of an act counts as his own act: eating lizard is **permissible**. Not eating it himself was a matter of personal taste, as he explains.
+**Word and approval**: he says it is not forbidden, then he sees Khālid eat it without disapproving. According to al-Juwaynī (*al-Waraqāt*, p. 20), his approval of an act counts as his own act: eating lizard is **permissible**. Not eating it himself was a matter of personal taste, as he explains.
 
 </details>
 
@@ -162,7 +162,7 @@ Mālik ibn al-Ḥuwayrith and young men of his age stay twenty days with the Pro
 <details>
 <summary>📜 Click for the answer</summary>
 
-**A word that refers to acts**: the word commands imitating his prayer; it is his acts that show how to pray. This is ash-Shāfi'ī's second kind: the Sunna explains ﴿ And establish prayer ﴾ [Al-Baqarah : 43].
+**A word that refers to acts**: the word commands imitating his prayer; it is his acts that show how to pray. This is ash-Shāfi'ī (*ar-Risāla*, p. 92)'s second kind: the Sunna explains ﴿ And establish prayer ﴾ [Al-Baqarah : 43].
 
 </details>
 
@@ -173,7 +173,7 @@ Mālik ibn al-Ḥuwayrith and young men of his age stay twenty days with the Pro
 <details>
 <summary>📜 Click for the answer</summary>
 
-**A word that specifies a general text of the Qur'an**: after the list of forbidden women, Allah says ﴿ And lawful to you are [all others] beyond these ﴾ [An-Nisa : 24], and the Sunna excepts from it the woman and her aunt. Ash-Shāfi'ī: *"I know of no one who disputes that it must be followed"* (*ar-Risāla*, § 628).
+**A word that specifies a general text of the Qur'an**: after the list of forbidden women, Allah says ﴿ And lawful to you are [all others] beyond these ﴾ [An-Nisa : 24], and the Sunna excepts from it the woman and her aunt. Ash-Shāfi'ī: *"I know of no one who disputes that it must be followed"* (*ar-Risāla*, § 628, p. 227).
 
 </details>
 
@@ -183,11 +183,11 @@ Mālik ibn al-Ḥuwayrith and young men of his age stay twenty days with the Pro
 
 | Aspect | Detail |
 |--------|--------|
-| 📜 Content | Words, acts and approvals of the Prophet ﷺ (al-Juwaynī) |
+| 📜 Content | Words, acts and approvals of the Prophet ﷺ (al-Juwaynī, *al-Waraqāt*, p. 20) |
 | ⚖️ Authority | Commanded by the Qur'an [Al-Hashr : 7; An-Nisa : 80] and by the Sunna (Abū Dāwūd 4604; al-Bukhārī 7280) |
-| 🔗 With the Qur'an | It says the same, explains it, or establishes a rule outside the text (ash-Shāfi'ī) |
+| 🔗 With the Qur'an | It says the same, explains it, or establishes a rule outside the text (ash-Shāfi'ī, *ar-Risāla*, p. 91-92) |
 | 🔒 Transmission | Mutawātir or āḥād |
-| ✅ Authenticity | A connected chain of upright and precise transmitters, without anomaly or defect (Ibn aṣ-Ṣalāḥ) |
+| ✅ Authenticity | A connected chain of upright and precise transmitters, without anomaly or defect (Ibn aṣ-Ṣalāḥ, *Muqaddima*, p. 11-12) |
 
 ---
 
@@ -198,9 +198,11 @@ Mālik ibn al-Ḥuwayrith and young men of his age stay twenty days with the Pro
 | **Sahih Al-Bukhari** — no. 631, 4886, 5109, 5391 and 7280 | Imam Al-Bukhari |
 | **Sahih Muslim** — no. 2090 and 2125 | Imam Muslim |
 | **Sunan Abi Dawud** — no. 4604 | Imam Abu Dawud |
-| **Ar-Risāla** | ash-Shāfi'ī |
-| **Al-Waraqāt** | Imām al-Ḥaramayn al-Juwaynī |
-| **Muqaddima** | Ibn aṣ-Ṣalāḥ |
+| **Ar-Risāla** (Aḥmad Shākir ed., al-Ḥalabī) — p. 91-93 and 227 | ash-Shāfi'ī |
+| **Al-Waraqāt** ('Abd al-Laṭīf al-'Abd ed.) — p. 20 and 25 | Imām al-Ḥaramayn al-Juwaynī |
+| **Muqaddima** (Nūr ad-Dīn 'Itr ed., Dār al-Fikr) — p. 11-12 | Ibn aṣ-Ṣalāḥ |
+
+> 💡 **Where do these words come from?** The scholars' words in this lesson were read in the books above, at the volumes and pages given. To go further, study these sources with a teacher: draw close to the scholars and trusted teachers of your town, and put your questions to them. ﴿ So ask the people of the message if you do not know ﴾ [An-Nahl : 43]
 
 ---
 

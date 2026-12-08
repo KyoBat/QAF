@@ -19,7 +19,7 @@ The man knew his camels. The Prophet ﷺ led him from what he knew to what he di
 >
 > *"Analogy is bringing the branch back to the foundation, by a cause that unites them in the ruling."*
 >
-> — al-Juwaynī, *al-Waraqāt*
+> — al-Juwaynī, *al-Waraqāt*, p. 26
 
 ### According to ash-Shāfi'ī
 
@@ -29,7 +29,7 @@ Ash-Shāfi'ī was asked whether analogy and interpretive effort (*ijtihād*) wer
 >
 > *"They are two names for one and the same thing."*
 >
-> — ash-Shāfi'ī, *ar-Risāla* (§ 1324)
+> — ash-Shāfi'ī, *ar-Risāla* (§ 1324, p. 477)
 
 And he explains: *"For everything that befalls a Muslim, there is a binding ruling, or an indication of the way to the truth. If there is a ruling, he must follow it; if there is no specific one, the indication is sought through interpretive effort, and interpretive effort is analogy."* (§ 1326)
 
@@ -37,7 +37,7 @@ And he explains: *"For everything that befalls a Muslim, there is a binding ruli
 
 ## 📊 The Four Pillars
 
-Al-Juwaynī's definition contains four elements, and he gives a condition for each (*al-Waraqāt*):
+Al-Juwaynī's definition contains four elements, and he gives a condition for each (*al-Waraqāt*, p. 26):
 
 | Pillar | Role | Condition according to al-Juwaynī |
 |--------|------|-----------------------------------|
@@ -71,11 +71,11 @@ A woman came to the Prophet ﷺ: *"My mother vowed to perform the pilgrimage, an
 
 ### What it is
 
-Al-Juwaynī: **« والعلة هي الجالبة للحكم »** — *"The cause is what brings about the ruling."* (*al-Waraqāt*)
+Al-Juwaynī: **« والعلة هي الجالبة للحكم »** — *"The cause is what brings about the ruling."* (*al-Waraqāt*, p. 26)
 
 ### How to recognise it?
 
-Sometimes the text states it; sometimes it is understood because the ruling is attached to a quality. Ibn Qudāma gives this example (*Rawḍat an-Nāẓir*):
+Sometimes the text states it; sometimes it is understood because the ruling is attached to a quality. Ibn Qudāma gives this example (*Rawḍat an-Nāẓir*, vol. 2 p. 111):
 
 > **﴿ وَالسَّارِقُ وَالسَّارِقَةُ فَاقْطَعُوا أَيْدِيَهُمَا ﴾**
 >
@@ -91,7 +91,7 @@ He explains: *"It is understood from it that theft is the cause, without this be
 
 ### According to al-Juwaynī
 
-| Kind | Al-Juwaynī's definition (*al-Waraqāt*) |
+| Kind | Al-Juwaynī's definition (*al-Waraqāt*, p. 26) |
 |------|----------------------------------------|
 | 1️⃣ **Qiyās al-'illa** | *"That in which the cause necessitates the ruling"* |
 | 2️⃣ **Qiyās ad-dalāla** | *"Arguing from one of two counterparts to the other: the cause indicates the ruling without necessitating it"* |
@@ -99,7 +99,7 @@ He explains: *"It is understood from it that theft is the cause, without this be
 
 ### The "all the more so" case
 
-Ibn Qudāma describes *"understanding the ruling of what is not stated from what is stated, when the reason is present in it all the more so"*, and gives this example: understanding the prohibition of insulting and striking one's parents from the verse (*Rawḍat an-Nāẓir*):
+Ibn Qudāma (*Rawḍat an-Nāẓir*, vol. 2 p. 111) describes *"understanding the ruling of what is not stated from what is stated, when the reason is present in it all the more so"*, and gives this example: understanding the prohibition of insulting and striking one's parents from the verse (*Rawḍat an-Nāẓir*):
 
 > **﴿ فَلَا تَقُلْ لَهُمَا أُفٍّ ﴾**
 >
@@ -113,8 +113,8 @@ Ibn Qudāma describes *"understanding the ruling of what is not stated from what
 
 | Rule | Source |
 |------|--------|
-| 📜 Analogy comes in when no specific ruling exists | Ash-Shāfi'ī: *"If there is a ruling, he must follow it; if there is no specific one, the indication is sought through interpretive effort"* (*ar-Risāla*, § 1326) |
-| 🔢 The text comes before analogy | Al-Juwaynī: one gives precedence to *"the text over analogy, and clear analogy over hidden analogy"* (*al-Waraqāt*, order of proofs) |
+| 📜 Analogy comes in when no specific ruling exists | Ash-Shāfi'ī (*ar-Risāla*, p. 477): *"If there is a ruling, he must follow it; if there is no specific one, the indication is sought through interpretive effort"* (*ar-Risāla*, § 1326) |
+| 🔢 The text comes before analogy | Al-Juwaynī: one gives precedence to *"the text over analogy, and clear analogy over hidden analogy"* (*al-Waraqāt*, order of proofs, p. 28) |
 
 ---
 
@@ -164,11 +164,11 @@ The Prophet ﷺ could have answered the Bedouin with an order. He preferred to l
 
 | Concept | Explanation |
 |---------|-------------|
-| 🎯 Definition | Bringing the branch back to the foundation by a cause that unites them in the ruling (al-Juwaynī) |
-| 🔗 Ijtihād | Two names for one and the same thing (ash-Shāfi'ī) |
+| 🎯 Definition | Bringing the branch back to the foundation by a cause that unites them in the ruling (al-Juwaynī, *al-Waraqāt*, p. 26) |
+| 🔗 Ijtihād | Two names for one and the same thing (ash-Shāfi'ī, *ar-Risāla*, p. 477) |
 | 📊 Pillars | Foundation, branch, cause, ruling |
-| 🔑 Cause | What brings about the ruling (al-Juwaynī) |
-| 📋 Kinds | Cause, indication, resemblance (al-Juwaynī); "all the more so" (Ibn Qudāma) |
+| 🔑 Cause | What brings about the ruling (al-Juwaynī, *al-Waraqāt*, p. 26) |
+| 📋 Kinds | Cause, indication, resemblance (al-Juwaynī, *al-Waraqāt*, p. 26); "all the more so" (Ibn Qudāma, *Rawḍat an-Nāẓir*, vol. 2 p. 111) |
 | ⚠️ Limit | The text comes before analogy |
 
 ---
@@ -179,10 +179,12 @@ The Prophet ﷺ could have answered the Bedouin with an order. He preferred to l
 |------|--------|
 | **Sahih Al-Bukhari** — no. 5305, 7314 and 7315, and their chapter | Imam Al-Bukhari |
 | **Sahih Muslim** — no. 1500 and 1587 | Imam Muslim |
-| **Ar-Risāla** | ash-Shāfi'ī |
-| **Al-Waraqāt** | Imām al-Ḥaramayn al-Juwaynī |
-| **Rawḍat an-Nāẓir** | Ibn Qudāma |
+| **Ar-Risāla** (Aḥmad Shākir ed., al-Ḥalabī) — p. 477 | ash-Shāfi'ī |
+| **Al-Waraqāt** ('Abd al-Laṭīf al-'Abd ed.) — p. 26-28 | Imām al-Ḥaramayn al-Juwaynī |
+| **Rawḍat an-Nāẓir** (Mu'assasat ar-Rayyān ed.) — vol. 2 p. 111 | Ibn Qudāma |
 | **Resolution no. 21 (3/9)** | International Islamic Fiqh Academy |
+
+> 💡 **Where do these words come from?** The scholars' words in this lesson were read in the books above, at the volumes and pages given. To go further, study these sources with a teacher: draw close to the scholars and trusted teachers of your town, and put your questions to them. ﴿ So ask the people of the message if you do not know ﴾ [An-Nahl : 43]
 
 ---
 

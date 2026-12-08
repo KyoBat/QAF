@@ -5,7 +5,7 @@
 
 export const contentFr = `# ⚖️ Introduction aux Usul al-Fiqh — La Science des Preuves
 
-> Bassora, au IIᵉ siècle de l'Hégire. 'Abd ar-Raḥmān ibn Mahdī, qu'adh-Dhahabī appelle *« le maître des mémorisateurs du hadith »*, écrit à un jeune savant installé à Bagdad, Muḥammad ibn Idrīs ash-Shāfi'ī. Il ne lui demande pas une fatwa, mais un livre : le sens du Coran, les conditions pour accepter les récits transmis, la preuve que constitue le consensus, ce qui est abrogé dans le Coran et la Sunna. Ash-Shāfi'ī lui compose *ar-Risāla*. Ibn Mahdī dira ensuite : *« Je ne fais pas une prière sans y invoquer Allah pour ash-Shāfi'ī. »* (al-Bayhaqī, *Manāqib ash-Shāfi'ī*, chapitre sur la raison de la composition d'ar-Risāla ; al-Khaṭīb, *Tārīkh Baghdād*)
+> Bassora, au IIᵉ siècle de l'Hégire. 'Abd ar-Raḥmān ibn Mahdī, qu'adh-Dhahabī (*Siyar A'lām an-Nubalā'*, t. 9 p. 192-193) appelle *« le maître des mémorisateurs du hadith »*, écrit à un jeune savant installé à Bagdad, Muḥammad ibn Idrīs ash-Shāfi'ī. Il ne lui demande pas une fatwa, mais un livre : le sens du Coran, les conditions pour accepter les récits transmis, la preuve que constitue le consensus, ce qui est abrogé dans le Coran et la Sunna. Ash-Shāfi'ī lui compose *ar-Risāla*. Ibn Mahdī dira ensuite : *« Je ne fais pas une prière sans y invoquer Allah pour ash-Shāfi'ī. »* (al-Bayhaqī, *Manāqib ash-Shāfi'ī*, t. 2 p. 244 ; al-Khaṭīb, *Tārīkh Baghdād*, t. 2 p. 404)
 
 Ce que demandait Ibn Mahdī, c'est exactement l'objet de ce cours : non pas *quelle* est la règle, mais *comment* on la tire de ses preuves.
 
@@ -15,9 +15,9 @@ Ce que demandait Ibn Mahdī, c'est exactement l'objet de ce cours : non pas *que
 
 ### Les mots
 
-L'imam al-Juwaynī ouvre son précis, *al-Waraqāt*, en expliquant les deux mots qui forment le nom de la science :
+L'imam al-Juwaynī ouvre son précis, *al-Waraqāt* (p. 7), en expliquant les deux mots qui forment le nom de la science :
 
-| Terme | Définition d'al-Juwaynī (*al-Waraqāt*) |
+| Terme | Définition d'al-Juwaynī (*al-Waraqāt*, p. 7) |
 |-------|----------------------------------------|
 | **Aṣl** (pluriel *uṣūl*) | **« الأصل ما بني عليه غيره »** — *« Le fondement est ce sur quoi autre chose est bâti. »* |
 | **Far'** (branche) | **« والفرع ما يبنى على غيره »** — *« La branche est ce qui est bâti sur autre chose. »* |
@@ -29,7 +29,7 @@ L'imam al-Juwaynī ouvre son précis, *al-Waraqāt*, en expliquant les deux mots
 >
 > *« La science des Usul al-Fiqh, ce sont les voies du fiqh considérées dans leur ensemble, et la manière d'en tirer des preuves. »*
 >
-> — al-Juwaynī, *al-Waraqāt*
+> — al-Juwaynī, *al-Waraqāt*, p. 9
 
 Les « voies » du fiqh, ce sont ses preuves : le Coran, la Sunna, le consensus, l'analogie. Le faqih les applique à un cas précis ; l'usuli étudie ce qui fait de chacune une preuve, et comment s'en servir.
 
@@ -55,7 +55,7 @@ Allah dit :
 
 | L'usuli | Le faqih |
 |---------|----------|
-| Il étudie la forme « faites » : al-Juwaynī enseigne que **« sa forme est *if'al* (fais) ; employée seule, sans indice qui la détourne, elle s'entend comme une obligation, sauf si une preuve montre qu'elle vise la recommandation ou la permission »** (*al-Waraqāt*, chapitre de l'ordre) | Il applique cette règle au verset : la prière et la zakat sont **obligatoires** |
+| Il étudie la forme « faites » : al-Juwaynī enseigne que **« sa forme est *if'al* (fais) ; employée seule, sans indice qui la détourne, elle s'entend comme une obligation, sauf si une preuve montre qu'elle vise la recommandation ou la permission »** (*al-Waraqāt*, chapitre de l'ordre, p. 13) | Il applique cette règle au verset : la prière et la zakat sont **obligatoires** |
 
 > 💡 Le faqih s'appuie sur une règle que l'usuli a établie. Sans elle, il ne pourrait pas dire pourquoi « faites » oblige ici, alors qu'ailleurs un impératif ne fait que permettre.
 
@@ -63,7 +63,7 @@ Allah dit :
 
 ## 📜 Comment Cette Science Est Née
 
-Ibn Khaldūn raconte cette naissance dans sa *Muqaddima*, au chapitre des Usul al-Fiqh :
+Ibn Khaldūn raconte cette naissance dans sa *Muqaddima* (t. 1 p. 575-576), au chapitre des Usul al-Fiqh :
 
 | Étape | Ce qu'en dit Ibn Khaldūn |
 |-------|--------------------------|
@@ -78,7 +78,7 @@ Ibn Khaldūn raconte cette naissance dans sa *Muqaddima*, au chapitre des Usul a
 
 ## 📊 Les Chapitres de la Science
 
-Al-Juwaynī énumère les chapitres des Usul al-Fiqh (*al-Waraqāt*) : les catégories du discours, l'ordre et l'interdiction, le général et le particulier, le global et l'explicité, l'apparent et l'interprété, les actes du Prophète ﷺ, l'abrogeant et l'abrogé, le consensus, les récits transmis, l'analogie, l'interdit et le permis par défaut, l'ordre des preuves, le mufti et celui qui le consulte, et les règles des mujtahids.
+Al-Juwaynī énumère les chapitres des Usul al-Fiqh (*al-Waraqāt*, p. 10) : les catégories du discours, l'ordre et l'interdiction, le général et le particulier, le global et l'explicité, l'apparent et l'interprété, les actes du Prophète ﷺ, l'abrogeant et l'abrogé, le consensus, les récits transmis, l'analogie, l'interdit et le permis par défaut, l'ordre des preuves, le mufti et celui qui le consulte, et les règles des mujtahids.
 
 Ce cours en suit les grandes lignes :
 
@@ -98,7 +98,7 @@ Ce cours en suit les grandes lignes :
 
 ## ⚖️ Les Statuts Légaux en Un Coup d'Œil
 
-Al-Juwaynī compte sept statuts (*al-Waraqāt*) ; la leçon 9 les détaille.
+Al-Juwaynī compte sept statuts (*al-Waraqāt*, p. 8) ; la leçon 9 les détaille.
 
 | Statut | Définition d'al-Juwaynī |
 |--------|-------------------------|
@@ -122,7 +122,7 @@ Ar-Rabī' ibn Sulaymān a entendu ash-Shāfi'ī dire :
 >
 > *« Celui qui cherche la science sans preuve est comme un ramasseur de bois dans la nuit : il porte un fagot où se cache une vipère qui le mord sans qu'il le sache. »*
 >
-> — al-Bayhaqī, *Manāqib ash-Shāfi'ī*
+> — al-Bayhaqī, *Manāqib ash-Shāfi'ī*, t. 2 p. 143
 
 Les Usul apprennent justement à reconnaître une preuve, à la peser, et à voir d'où vient une règle.
 
@@ -156,7 +156,7 @@ Pour chaque phrase, demande-toi : est-ce une règle sur un acte (fiqh), ou une r
 <details>
 <summary>📜 Cliquez pour la réponse</summary>
 
-**Usul** : la règle ne parle d'aucun acte en particulier, elle dit comment lire tous les ordres du Coran et de la Sunna (al-Juwaynī, *al-Waraqāt*).
+**Usul** : la règle ne parle d'aucun acte en particulier, elle dit comment lire tous les ordres du Coran et de la Sunna (al-Juwaynī, *al-Waraqāt*, p. 13).
 
 </details>
 
@@ -196,12 +196,14 @@ Pour chaque phrase, demande-toi : est-ce une règle sur un acte (fiqh), ou une r
 
 | Ouvrage | Auteur |
 |---------|--------|
-| **Al-Waraqāt** | Imām al-Ḥaramayn al-Juwaynī |
-| **Manāqib ash-Shāfi'ī** | al-Bayhaqī |
-| **Tārīkh Baghdād** | al-Khaṭīb al-Baghdādī |
-| **Siyar A'lām an-Nubalā'** | adh-Dhahabī |
-| **Al-Muqaddima** | Ibn Khaldūn |
+| **Al-Waraqāt** (éd. 'Abd al-Laṭīf al-'Abd) — p. 7-13 | Imām al-Ḥaramayn al-Juwaynī |
+| **Manāqib ash-Shāfi'ī** (éd. as-Sayyid Aḥmad Ṣaqr, Dār at-Turāth) — t. 2 p. 143 et 244 | al-Bayhaqī |
+| **Tārīkh Baghdād** (éd. Bashshār 'Awwād, Dār al-Gharb al-Islāmī) — t. 2 p. 404 | al-Khaṭīb al-Baghdādī |
+| **Siyar A'lām an-Nubalā'** (éd. ar-Risāla) — t. 9 p. 192-193 | adh-Dhahabī |
+| **Al-Muqaddima** (Tārīkh Ibn Khaldūn, t. 1, éd. Dār al-Fikr) — t. 1 p. 575-576 | Ibn Khaldūn |
 | **Sahih Al-Bukhari** — n° 71 et 135 | Imam Al-Bukhari |
+
+> 💡 **D'où viennent ces paroles ?** Les paroles de savants de cette leçon ont été lues dans les ouvrages ci-dessus, aux tomes et pages indiqués. Pour aller plus loin, étudie ces sources auprès d'un maître : rapproche-toi des savants et des enseignants de confiance de ta ville, et pose-leur tes questions. ﴿ Demandez donc aux gens du rappel si vous ne savez pas ﴾ [An-Nahl : 43]
 
 ---
 

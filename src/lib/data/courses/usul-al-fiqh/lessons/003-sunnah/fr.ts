@@ -15,13 +15,13 @@ Umm Ya'qūb cherchait la règle dans le Coran seul. Ibn Mas'ūd lui montre que l
 
 ### Ce qui en fait partie
 
-Al-Juwaynī explique, au chapitre des actes du Prophète ﷺ (*al-Waraqāt*), que ses paroles, ses actes et ce qu'il a approuvé sont tous des preuves :
+Al-Juwaynī explique, au chapitre des actes du Prophète ﷺ (*al-Waraqāt*, p. 20), que ses paroles, ses actes et ce qu'il a approuvé sont tous des preuves :
 
 > **« وإقرار صاحب الشريعة على القول الصادر من أحد هو قول صاحب الشريعة، وإقراره على الفعل كفعله »**
 >
 > *« L'approbation, par l'auteur de la Loi, d'une parole prononcée par quelqu'un équivaut à sa propre parole, et son approbation d'un acte équivaut à son propre acte. »*
 >
-> — al-Juwaynī, *al-Waraqāt*
+> — al-Juwaynī, *al-Waraqāt*, p. 20
 
 | Catégorie | Définition | Exemple |
 |-----------|------------|---------|
@@ -31,7 +31,7 @@ Al-Juwaynī explique, au chapitre des actes du Prophète ﷺ (*al-Waraqāt*), qu
 
 ### Ses actes : obligatoires, recommandés ou permis ?
 
-Al-Juwaynī rapporte trois avis chez ses compagnons shafiites sur l'acte fait par dévotion : il serait obligatoire, recommandé, ou l'on s'abstient de trancher. L'acte qui n'est pas fait par dévotion indique la simple permission (*al-Waraqāt*). Le verset qu'il cite pour montrer que ses actes concernent aussi sa communauté, sauf preuve qu'ils lui sont propres :
+Al-Juwaynī (*al-Waraqāt*, p. 20) rapporte trois avis chez ses compagnons shafiites sur l'acte fait par dévotion : il serait obligatoire, recommandé, ou l'on s'abstient de trancher. L'acte qui n'est pas fait par dévotion indique la simple permission (*al-Waraqāt*). Le verset qu'il cite pour montrer que ses actes concernent aussi sa communauté, sauf preuve qu'ils lui sont propres :
 
 > **﴿ لَقَدْ كَانَ لَكُمْ فِي رَسُولِ اللَّهِ أُسْوَةٌ حَسَنَةٌ ﴾**
 >
@@ -73,15 +73,15 @@ Et il a dit :
 
 ## 📊 Rapport entre la Sunna et le Coran
 
-Ash-Shāfi'ī écrit dans *ar-Risāla* : *« Je ne connais aucun savant qui conteste que les sunnas du Prophète sont de trois sortes ; ils sont unanimes sur deux d'entre elles. »* (§ 299)
+Ash-Shāfi'ī écrit dans *ar-Risāla* : *« Je ne connais aucun savant qui conteste que les sunnas du Prophète sont de trois sortes ; ils sont unanimes sur deux d'entre elles. »* (§ 299, p. 91)
 
-| Sorte | Ce qu'en dit ash-Shāfi'ī (*ar-Risāla*, § 300-303) |
+| Sorte | Ce qu'en dit ash-Shāfi'ī (*ar-Risāla*, § 300-303, p. 91-92) |
 |-------|-----------------------------------------------------|
 | 1️⃣ **Elle dit la même chose que le Coran** | *« Ce pour quoi Allah a révélé un texte du Livre, et le Messager d'Allah a exposé la même chose que ce texte »* |
 | 2️⃣ **Elle explique le Coran** | *« Ce pour quoi Allah a révélé un texte global, et le Messager a exposé, de la part d'Allah, ce qu'Il voulait dire »* ; par exemple *« sa Sunna qui expose le nombre des prières et leur accomplissement, sur la base de l'obligation globale de la prière »* |
 | 3️⃣ **Elle établit une règle hors du texte** | *« Ce que le Messager d'Allah a institué sur ce qui n'a pas de texte du Livre »* |
 
-> 💡 Sur la troisième sorte, ash-Shāfi'ī rapporte que les savants ont expliqué de façons différentes *comment* le Prophète ﷺ légifère hors du texte (§ 302-304).
+> 💡 Sur la troisième sorte, ash-Shāfi'ī rapporte que les savants ont expliqué de façons différentes *comment* le Prophète ﷺ légifère hors du texte (§ 302-304, p. 92-93).
 
 ### Un exemple commenté par ash-Shāfi'ī
 
@@ -101,7 +101,7 @@ Et le Messager d'Allah ﷺ a dit :
 >
 > — **[Al-Bukhari (5109)]**
 
-Ash-Shāfi'ī cite les deux textes ensemble et conclut : *« Je ne connais personne qui conteste qu'on doive le suivre. »* (*ar-Risāla*, § 628)
+Ash-Shāfi'ī cite les deux textes ensemble et conclut : *« Je ne connais personne qui conteste qu'on doive le suivre. »* (*ar-Risāla*, § 628, p. 227)
 
 ---
 
@@ -109,14 +109,14 @@ Ash-Shāfi'ī cite les deux textes ensemble et conclut : *« Je ne connais perso
 
 ### Selon le nombre de transmetteurs
 
-| Type | Définition d'al-Juwaynī (*al-Waraqāt*) | Ce qu'il produit selon lui |
+| Type | Définition d'al-Juwaynī (*al-Waraqāt*, p. 25) | Ce qu'il produit selon lui |
 |------|----------------------------------------|----------------------------|
 | 🔒 **Mutawātir** | Rapporté par un groupe qui ne peut s'entendre sur un mensonge, à chaque étape, à partir de ce qui a été vu ou entendu | La certitude |
 | 🔓 **Āḥād** | Ce qui n'atteint pas ce degré | L'obligation d'agir, sans la certitude |
 
 ### Selon la qualité de la chaîne
 
-Ibn aṣ-Ṣalāḥ définit le hadith authentique (*Muqaddima*) :
+Ibn aṣ-Ṣalāḥ définit le hadith authentique (*Muqaddima*, p. 11-12) :
 
 > **« أَمَّا الْحَدِيثُ الصَّحِيحُ : فَهُوَ الْحَدِيثُ الْمُسْنَدُ الَّذِي يَتَّصِلُ إِسْنَادُهُ بِنَقْلِ الْعَدْلِ الضَّابِطِ عَنِ الْعَدْلِ الضَّابِطِ إِلَى مُنْتَهَاهُ، وَلَا يَكُونُ شَاذًّا، وَلَا مُعَلَّلًا »**
 >
@@ -151,7 +151,7 @@ Chez Maymūna, on présente au Prophète ﷺ un lézard rôti. Il retire sa main
 <details>
 <summary>📜 Cliquez pour la réponse</summary>
 
-**Parole et approbation** : il dit que ce n'est pas interdit, puis il voit Khālid en manger sans le désapprouver. Selon al-Juwaynī, son approbation d'un acte équivaut à son propre acte : manger du lézard est **permis**. Ne pas en manger lui-même relevait d'un goût personnel, comme il l'explique.
+**Parole et approbation** : il dit que ce n'est pas interdit, puis il voit Khālid en manger sans le désapprouver. Selon al-Juwaynī (*al-Waraqāt*, p. 20), son approbation d'un acte équivaut à son propre acte : manger du lézard est **permis**. Ne pas en manger lui-même relevait d'un goût personnel, comme il l'explique.
 
 </details>
 
@@ -162,7 +162,7 @@ Mālik ibn al-Ḥuwayrith et des jeunes de son âge restent vingt jours auprès 
 <details>
 <summary>📜 Cliquez pour la réponse</summary>
 
-**Une parole qui renvoie à des actes** : la parole ordonne d'imiter sa prière ; ce sont ses actes qui montrent comment prier. C'est la deuxième sorte d'ash-Shāfi'ī : la Sunna explique ﴿ Et accomplissez la Salât ﴾ [Al-Baqarah : 43].
+**Une parole qui renvoie à des actes** : la parole ordonne d'imiter sa prière ; ce sont ses actes qui montrent comment prier. C'est la deuxième sorte d'ash-Shāfi'ī (*ar-Risāla*, p. 92) : la Sunna explique ﴿ Et accomplissez la Salât ﴾ [Al-Baqarah : 43].
 
 </details>
 
@@ -173,7 +173,7 @@ Mālik ibn al-Ḥuwayrith et des jeunes de son âge restent vingt jours auprès 
 <details>
 <summary>📜 Cliquez pour la réponse</summary>
 
-**Une parole qui précise un texte général du Coran** : après la liste des femmes interdites, Allah dit ﴿ A part cela, il vous est permis de les rechercher ﴾ [An-Nisa' : 24], et la Sunna en excepte la femme et sa tante. Ash-Shāfi'ī : *« Je ne connais personne qui conteste qu'on doive le suivre »* (*ar-Risāla*, § 628).
+**Une parole qui précise un texte général du Coran** : après la liste des femmes interdites, Allah dit ﴿ A part cela, il vous est permis de les rechercher ﴾ [An-Nisa' : 24], et la Sunna en excepte la femme et sa tante. Ash-Shāfi'ī : *« Je ne connais personne qui conteste qu'on doive le suivre »* (*ar-Risāla*, § 628, p. 227).
 
 </details>
 
@@ -183,11 +183,11 @@ Mālik ibn al-Ḥuwayrith et des jeunes de son âge restent vingt jours auprès 
 
 | Aspect | Détail |
 |--------|--------|
-| 📜 Contenu | Paroles, actes et approbations du Prophète ﷺ (al-Juwaynī) |
+| 📜 Contenu | Paroles, actes et approbations du Prophète ﷺ (al-Juwaynī, *al-Waraqāt*, p. 20) |
 | ⚖️ Autorité | Ordonnée par le Coran [Al-Hashr : 7 ; An-Nisa' : 80] et par la Sunna (Abū Dāwūd 4604 ; al-Bukhārī 7280) |
-| 🔗 Avec le Coran | Elle dit la même chose, l'explique, ou établit une règle hors du texte (ash-Shāfi'ī) |
+| 🔗 Avec le Coran | Elle dit la même chose, l'explique, ou établit une règle hors du texte (ash-Shāfi'ī, *ar-Risāla*, p. 91-92) |
 | 🔒 Transmission | Mutawātir ou āḥād |
-| ✅ Authenticité | Chaîne continue de transmetteurs intègres et précis, sans anomalie ni défaut (Ibn aṣ-Ṣalāḥ) |
+| ✅ Authenticité | Chaîne continue de transmetteurs intègres et précis, sans anomalie ni défaut (Ibn aṣ-Ṣalāḥ, *Muqaddima*, p. 11-12) |
 
 ---
 
@@ -198,9 +198,11 @@ Mālik ibn al-Ḥuwayrith et des jeunes de son âge restent vingt jours auprès 
 | **Sahih Al-Bukhari** — n° 631, 4886, 5109, 5391 et 7280 | Imam Al-Bukhari |
 | **Sahih Muslim** — n° 2090 et 2125 | Imam Muslim |
 | **Sunan Abi Dawud** — n° 4604 | Imam Abu Dawud |
-| **Ar-Risāla** | ash-Shāfi'ī |
-| **Al-Waraqāt** | Imām al-Ḥaramayn al-Juwaynī |
-| **Muqaddima** | Ibn aṣ-Ṣalāḥ |
+| **Ar-Risāla** (éd. Aḥmad Shākir, al-Ḥalabī) — p. 91-93 et 227 | ash-Shāfi'ī |
+| **Al-Waraqāt** (éd. 'Abd al-Laṭīf al-'Abd) — p. 20 et 25 | Imām al-Ḥaramayn al-Juwaynī |
+| **Muqaddima** (éd. Nūr ad-Dīn 'Itr, Dār al-Fikr) — p. 11-12 | Ibn aṣ-Ṣalāḥ |
+
+> 💡 **D'où viennent ces paroles ?** Les paroles de savants de cette leçon ont été lues dans les ouvrages ci-dessus, aux tomes et pages indiqués. Pour aller plus loin, étudie ces sources auprès d'un maître : rapproche-toi des savants et des enseignants de confiance de ta ville, et pose-leur tes questions. ﴿ Demandez donc aux gens du rappel si vous ne savez pas ﴾ [An-Nahl : 43]
 
 ---
 

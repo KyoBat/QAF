@@ -19,7 +19,7 @@ L'homme connaissait ses chameaux. Le Prophète ﷺ l'a fait passer de ce qu'il s
 >
 > *« L'analogie consiste à ramener la branche au fondement, par une cause qui les réunit dans le statut. »*
 >
-> — al-Juwaynī, *al-Waraqāt*
+> — al-Juwaynī, *al-Waraqāt*, p. 26
 
 ### Chez ash-Shāfi'ī
 
@@ -29,7 +29,7 @@ On demanda à ash-Shāfi'ī si l'analogie et l'effort d'interprétation (*ijtih�
 >
 > *« Ce sont deux noms pour une même réalité. »*
 >
-> — ash-Shāfi'ī, *ar-Risāla* (§ 1324)
+> — ash-Shāfi'ī, *ar-Risāla* (§ 1324, p. 477)
 
 Et il explique : *« Pour tout ce qui arrive à un musulman, il existe un statut qui s'impose, ou une indication sur le chemin de la vérité. S'il y a un statut, il doit le suivre ; s'il n'y en a pas de précis, on cherche l'indication par l'effort d'interprétation, et l'effort d'interprétation, c'est l'analogie. »* (§ 1326)
 
@@ -37,7 +37,7 @@ Et il explique : *« Pour tout ce qui arrive à un musulman, il existe un statut
 
 ## 📊 Les Quatre Piliers
 
-La définition d'al-Juwaynī contient quatre éléments, et il donne une condition pour chacun (*al-Waraqāt*) :
+La définition d'al-Juwaynī contient quatre éléments, et il donne une condition pour chacun (*al-Waraqāt*, p. 26) :
 
 | Pilier | Rôle | Condition selon al-Juwaynī |
 |--------|------|----------------------------|
@@ -71,11 +71,11 @@ Une femme vint trouver le Prophète ﷺ : *« Ma mère avait fait le vœu d'acco
 
 ### Ce qu'elle est
 
-Al-Juwaynī : **« والعلة هي الجالبة للحكم »** — *« La cause est ce qui amène le statut. »* (*al-Waraqāt*)
+Al-Juwaynī : **« والعلة هي الجالبة للحكم »** — *« La cause est ce qui amène le statut. »* (*al-Waraqāt*, p. 26)
 
 ### Comment la reconnaître ?
 
-Parfois le texte la donne ; parfois on la comprend parce que le statut est attaché à une qualité. Ibn Qudāma donne cet exemple (*Rawḍat an-Nāẓir*) :
+Parfois le texte la donne ; parfois on la comprend parce que le statut est attaché à une qualité. Ibn Qudāma donne cet exemple (*Rawḍat an-Nāẓir*, t. 2 p. 111) :
 
 > **﴿ وَالسَّارِقُ وَالسَّارِقَةُ فَاقْطَعُوا أَيْدِيَهُمَا ﴾**
 >
@@ -91,7 +91,7 @@ Il explique : *« On en comprend que le vol est la cause, sans que cela soit dit
 
 ### Chez al-Juwaynī
 
-| Sorte | Définition d'al-Juwaynī (*al-Waraqāt*) |
+| Sorte | Définition d'al-Juwaynī (*al-Waraqāt*, p. 26) |
 |-------|----------------------------------------|
 | 1️⃣ **Qiyās al-'illa** | *« Celle où la cause impose le statut »* |
 | 2️⃣ **Qiyās ad-dalāla** | *« Tirer argument de l'un des deux semblables pour l'autre : la cause indique le statut sans l'imposer »* |
@@ -99,7 +99,7 @@ Il explique : *« On en comprend que le vol est la cause, sans que cela soit dit
 
 ### Le cas « à plus forte raison »
 
-Ibn Qudāma décrit le fait de *« comprendre le statut de ce qui n'est pas dit à partir de ce qui est dit, quand la raison s'y trouve à plus forte raison »*, et il donne cet exemple : comprendre l'interdiction d'insulter et de frapper ses parents à partir du verset (*Rawḍat an-Nāẓir*) :
+Ibn Qudāma (*Rawḍat an-Nāẓir*, t. 2 p. 111) décrit le fait de *« comprendre le statut de ce qui n'est pas dit à partir de ce qui est dit, quand la raison s'y trouve à plus forte raison »*, et il donne cet exemple : comprendre l'interdiction d'insulter et de frapper ses parents à partir du verset (*Rawḍat an-Nāẓir*) :
 
 > **﴿ فَلَا تَقُلْ لَهُمَا أُفٍّ ﴾**
 >
@@ -113,8 +113,8 @@ Ibn Qudāma décrit le fait de *« comprendre le statut de ce qui n'est pas dit 
 
 | Règle | Source |
 |-------|--------|
-| 📜 L'analogie intervient quand aucun statut précis n'existe | Ash-Shāfi'ī : *« S'il y a un statut, il doit le suivre ; s'il n'y en a pas de précis, on cherche l'indication par l'effort d'interprétation »* (*ar-Risāla*, § 1326) |
-| 🔢 Le texte passe avant l'analogie | Al-Juwaynī : on fait passer *« le texte avant l'analogie, et l'analogie claire avant l'analogie cachée »* (*al-Waraqāt*, ordre des preuves) |
+| 📜 L'analogie intervient quand aucun statut précis n'existe | Ash-Shāfi'ī (*ar-Risāla*, p. 477) : *« S'il y a un statut, il doit le suivre ; s'il n'y en a pas de précis, on cherche l'indication par l'effort d'interprétation »* (*ar-Risāla*, § 1326) |
+| 🔢 Le texte passe avant l'analogie | Al-Juwaynī : on fait passer *« le texte avant l'analogie, et l'analogie claire avant l'analogie cachée »* (*al-Waraqāt*, ordre des preuves, p. 28) |
 
 ---
 
@@ -164,11 +164,11 @@ Le Prophète ﷺ aurait pu répondre au Bédouin par un ordre. Il a préféré l
 
 | Concept | Explication |
 |---------|-------------|
-| 🎯 Définition | Ramener la branche au fondement par une cause qui les réunit dans le statut (al-Juwaynī) |
-| 🔗 Ijtihād | Deux noms pour une même réalité (ash-Shāfi'ī) |
+| 🎯 Définition | Ramener la branche au fondement par une cause qui les réunit dans le statut (al-Juwaynī, *al-Waraqāt*, p. 26) |
+| 🔗 Ijtihād | Deux noms pour une même réalité (ash-Shāfi'ī, *ar-Risāla*, p. 477) |
 | 📊 Piliers | Fondement, branche, cause, statut |
-| 🔑 Cause | Ce qui amène le statut (al-Juwaynī) |
-| 📋 Sortes | Cause, indication, ressemblance (al-Juwaynī) ; « à plus forte raison » (Ibn Qudāma) |
+| 🔑 Cause | Ce qui amène le statut (al-Juwaynī, *al-Waraqāt*, p. 26) |
+| 📋 Sortes | Cause, indication, ressemblance (al-Juwaynī, *al-Waraqāt*, p. 26) ; « à plus forte raison » (Ibn Qudāma, *Rawḍat an-Nāẓir*, t. 2 p. 111) |
 | ⚠️ Limite | Le texte passe avant l'analogie |
 
 ---
@@ -179,10 +179,12 @@ Le Prophète ﷺ aurait pu répondre au Bédouin par un ordre. Il a préféré l
 |---------|--------|
 | **Sahih Al-Bukhari** — n° 5305, 7314 et 7315, et leur chapitre | Imam Al-Bukhari |
 | **Sahih Muslim** — n° 1500 et 1587 | Imam Muslim |
-| **Ar-Risāla** | ash-Shāfi'ī |
-| **Al-Waraqāt** | Imām al-Ḥaramayn al-Juwaynī |
-| **Rawḍat an-Nāẓir** | Ibn Qudāma |
+| **Ar-Risāla** (éd. Aḥmad Shākir, al-Ḥalabī) — p. 477 | ash-Shāfi'ī |
+| **Al-Waraqāt** (éd. 'Abd al-Laṭīf al-'Abd) — p. 26-28 | Imām al-Ḥaramayn al-Juwaynī |
+| **Rawḍat an-Nāẓir** (éd. Mu'assasat ar-Rayyān) — t. 2 p. 111 | Ibn Qudāma |
 | **Résolution n° 21 (3/9)** | Académie internationale du fiqh islamique |
+
+> 💡 **D'où viennent ces paroles ?** Les paroles de savants de cette leçon ont été lues dans les ouvrages ci-dessus, aux tomes et pages indiqués. Pour aller plus loin, étudie ces sources auprès d'un maître : rapproche-toi des savants et des enseignants de confiance de ta ville, et pose-leur tes questions. ﴿ Demandez donc aux gens du rappel si vous ne savez pas ﴾ [An-Nahl : 43]
 
 ---
 

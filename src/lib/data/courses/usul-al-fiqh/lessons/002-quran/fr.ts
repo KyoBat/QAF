@@ -19,17 +19,17 @@ Pas de délai, pas de « peut-être » : la révélation est descendue, elle s'a
 >
 > *« Ce qui nous a été transmis entre les deux couvertures du Muṣḥaf, par une transmission massive (*tawātur*). »*
 >
-> — Ibn Qudāma, *Rawḍat an-Nāẓir*
+> — Ibn Qudāma, *Rawḍat an-Nāẓir*, t. 1 p. 199
 
-Al-Ghazālī donne la même définition dans *al-Mustaṣfā*, en précisant : *« selon les sept lectures (aḥruf) connues »*.
+Al-Ghazālī donne la même définition dans *al-Mustaṣfā* (p. 81), en précisant : *« selon les sept lectures (aḥruf) connues »*.
 
 ### Ses éléments
 
 | Élément | Explication |
 |---------|-------------|
 | 📖 **Entre les deux couvertures du Muṣḥaf** | Le texte écrit, de la Fātiḥa à la dernière sourate |
-| 🔗 **Transmission massive (*tawātur*)** | Al-Juwaynī la définit ainsi : *« Qu'un groupe tel qu'il ne peut s'entendre sur un mensonge le rapporte, jusqu'à celui dont on rapporte, et que cela repose à l'origine sur ce qu'ils ont vu ou entendu, non sur un raisonnement »* (*al-Waraqāt*) |
-| 🔒 **Conséquence** | Selon al-Juwaynī, le récit massif *« produit la certitude »* |
+| 🔗 **Transmission massive (*tawātur*)** | Al-Juwaynī (*al-Waraqāt*, p. 25) la définit ainsi : *« Qu'un groupe tel qu'il ne peut s'entendre sur un mensonge le rapporte, jusqu'à celui dont on rapporte, et que cela repose à l'origine sur ce qu'ils ont vu ou entendu, non sur un raisonnement »* (*al-Waraqāt*) |
+| 🔒 **Conséquence** | Selon al-Juwaynī (*al-Waraqāt*, p. 25), le récit massif *« produit la certitude »* |
 
 ---
 
@@ -37,13 +37,13 @@ Al-Ghazālī donne la même définition dans *al-Mustaṣfā*, en précisant : *
 
 ### La première des quatre voies
 
-Ash-Shāfi'ī écrit dans *ar-Risāla* :
+Ash-Shāfi'ī écrit dans *ar-Risāla* (p. 39) :
 
 > **« ليس لأحد أبدا أن يقول في شيء حل ولا حرم إلا من جهة العلم، وجهة العلم الخبر في الكتاب أو السنة أو الإجماع أو القياس »**
 >
 > *« Nul n'a jamais le droit de dire d'une chose qu'elle est licite ou illicite, sinon par la voie du savoir ; et la voie du savoir, c'est l'information contenue dans le Livre, ou la Sunna, ou le consensus, ou l'analogie. »*
 >
-> — ash-Shāfi'ī, *ar-Risāla* (§ 120)
+> — ash-Shāfi'ī, *ar-Risāla* (§ 120, p. 39)
 
 | Ordre | Preuve | Leçon |
 |-------|--------|-------|
@@ -64,11 +64,11 @@ Ash-Shāfi'ī écrit dans *ar-Risāla* :
 
 ## 📊 Ce que Dit le Texte : Certain ou Probable
 
-Tous les versets n'ont pas le même degré de clarté. Al-Juwaynī distingue (*al-Waraqāt*) :
+Tous les versets n'ont pas le même degré de clarté. Al-Juwaynī distingue (*al-Waraqāt*, p. 18-19) :
 
 | Type | Définition d'al-Juwaynī | Exemple |
 |------|-------------------------|---------|
-| 🔒 **Naṣṣ** (texte explicite) | *« Ce qui n'admet qu'un seul sens »* | ﴿ Soit en tout dix jours ﴾ [Al-Baqarah : 196], l'exemple que donne Ibn Qudāma (*Rawḍat an-Nāẓir*) |
+| 🔒 **Naṣṣ** (texte explicite) | *« Ce qui n'admet qu'un seul sens »* | ﴿ Soit en tout dix jours ﴾ [Al-Baqarah : 196], l'exemple que donne Ibn Qudāma (*Rawḍat an-Nāẓir*, t. 1 p. 506) |
 | 🔓 **Ẓāhir** (sens apparent) | *« Ce qui admet deux sens, dont l'un est plus apparent que l'autre »* | Il se lit selon le sens le plus apparent, sauf si une preuve oblige à l'interpréter autrement |
 
 ### Un mot, deux lectures : les *qurū'*
@@ -115,7 +115,7 @@ Le Coran se décrit lui-même :
 
 ### 1️⃣ L'ordre
 
-Al-Juwaynī le définit : *« Demander un acte, par la parole, à celui qui est en dessous, à titre d'obligation »* (*al-Waraqāt*).
+Al-Juwaynī le définit : *« Demander un acte, par la parole, à celui qui est en dessous, à titre d'obligation »* (*al-Waraqāt*, p. 13).
 
 | Exemple | Ce qu'il indique |
 |---------|------------------|
@@ -123,7 +123,7 @@ Al-Juwaynī le définit : *« Demander un acte, par la parole, à celui qui est 
 
 ### 2️⃣ L'interdiction
 
-Al-Juwaynī : *« Demander l'abandon d'un acte, par la parole, à celui qui est en dessous, à titre d'obligation »* (*al-Waraqāt*).
+Al-Juwaynī : *« Demander l'abandon d'un acte, par la parole, à celui qui est en dessous, à titre d'obligation »* (*al-Waraqāt*, p. 15).
 
 | Exemple | Ce qu'il indique |
 |---------|------------------|
@@ -161,7 +161,7 @@ Un homme venu d'Irak demanda à 'Ā'isha de lui montrer son exemplaire du Coran 
 <details>
 <summary>📜 Cliquez pour la réponse</summary>
 
-**Forme** : une interdiction (« n'approchez point »). Selon la définition d'al-Juwaynī, elle demande l'abandon à titre d'obligation : l'acte est **interdit**. Le verset interdit même de s'en approcher.
+**Forme** : une interdiction (« n'approchez point »). Selon la définition d'al-Juwaynī (*al-Waraqāt*, p. 15), elle demande l'abandon à titre d'obligation : l'acte est **interdit**. Le verset interdit même de s'en approcher.
 
 </details>
 
@@ -179,7 +179,7 @@ Un homme venu d'Irak demanda à 'Ā'isha de lui montrer son exemplaire du Coran 
 <details>
 <summary>📜 Cliquez pour la réponse</summary>
 
-**Type** : un **naṣṣ**. Il n'admet qu'un seul sens : trois jours et sept jours font dix. C'est l'exemple qu'Ibn Qudāma donne du texte explicite (*Rawḍat an-Nāẓir*).
+**Type** : un **naṣṣ**. Il n'admet qu'un seul sens : trois jours et sept jours font dix. C'est l'exemple qu'Ibn Qudāma donne du texte explicite (*Rawḍat an-Nāẓir*, t. 1 p. 506).
 
 </details>
 
@@ -210,9 +210,9 @@ Un homme venu d'Irak demanda à 'Ā'isha de lui montrer son exemplaire du Coran 
 
 | Concept | Explication |
 |---------|-------------|
-| 🎯 Définition | Ce qui nous a été transmis entre les deux couvertures du Muṣḥaf, par transmission massive (Ibn Qudāma) |
-| 📊 Place | Première des quatre voies du savoir : Livre, Sunna, consensus, analogie (ash-Shāfi'ī) |
-| 🔒 Authenticité | Certaine : la transmission massive produit la certitude (al-Juwaynī) |
+| 🎯 Définition | Ce qui nous a été transmis entre les deux couvertures du Muṣḥaf, par transmission massive (Ibn Qudāma, *Rawḍat an-Nāẓir*, t. 1 p. 199) |
+| 📊 Place | Première des quatre voies du savoir : Livre, Sunna, consensus, analogie (ash-Shāfi'ī, *ar-Risāla*, p. 39) |
+| 🔒 Authenticité | Certaine : la transmission massive produit la certitude (al-Juwaynī, *al-Waraqāt*, p. 25) |
 | 🔓 Sens | Explicite (*naṣṣ*) ou apparent (*ẓāhir*) selon les versets |
 | 🔧 Formes | Ordre, interdiction, statut énoncé directement |
 | 📜 Pédagogie | La foi d'abord, les règles ensuite ('Ā'isha, al-Bukhārī 4993) |
@@ -226,10 +226,12 @@ Un homme venu d'Irak demanda à 'Ā'isha de lui montrer son exemplaire du Coran 
 | **Sahih Al-Bukhari** — n° 2464 et 4993 | Imam Al-Bukhari |
 | **Sahih Muslim** — n° 817 et 1980 | Imam Muslim |
 | **Al-Muwaṭṭa'** — 29, 9 | Imam Mālik |
-| **Ar-Risāla** | ash-Shāfi'ī |
-| **Al-Waraqāt** | Imām al-Ḥaramayn al-Juwaynī |
-| **Rawḍat an-Nāẓir** | Ibn Qudāma |
-| **Al-Mustaṣfā** | al-Ghazālī |
+| **Ar-Risāla** (éd. Aḥmad Shākir, al-Ḥalabī) — p. 39 | ash-Shāfi'ī |
+| **Al-Waraqāt** (éd. 'Abd al-Laṭīf al-'Abd) — p. 13-25 | Imām al-Ḥaramayn al-Juwaynī |
+| **Rawḍat an-Nāẓir** (éd. Mu'assasat ar-Rayyān) — t. 1 p. 199 et 506 | Ibn Qudāma |
+| **Al-Mustaṣfā** (éd. Dār al-Kutub al-'Ilmiyya) — p. 81 | al-Ghazālī |
+
+> 💡 **D'où viennent ces paroles ?** Les paroles de savants de cette leçon ont été lues dans les ouvrages ci-dessus, aux tomes et pages indiqués. Pour aller plus loin, étudie ces sources auprès d'un maître : rapproche-toi des savants et des enseignants de confiance de ta ville, et pose-leur tes questions. ﴿ Demandez donc aux gens du rappel si vous ne savez pas ﴾ [An-Nahl : 43]
 
 ---
 

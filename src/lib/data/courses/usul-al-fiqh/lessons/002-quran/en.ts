@@ -19,17 +19,17 @@ No delay, no "perhaps": the revelation came down, and it was applied. That is th
 >
 > *"What has been transmitted to us between the two covers of the Muṣḥaf, by mass transmission (*tawātur*)."*
 >
-> — Ibn Qudāma, *Rawḍat an-Nāẓir*
+> — Ibn Qudāma, *Rawḍat an-Nāẓir*, vol. 1 p. 199
 
-Al-Ghazālī gives the same definition in *al-Mustaṣfā*, adding: *"according to the seven well-known readings (aḥruf)"*.
+Al-Ghazālī gives the same definition in *al-Mustaṣfā* (p. 81), adding: *"according to the seven well-known readings (aḥruf)"*.
 
 ### Its elements
 
 | Element | Explanation |
 |---------|-------------|
 | 📖 **Between the two covers of the Muṣḥaf** | The written text, from al-Fātiḥa to the last surah |
-| 🔗 **Mass transmission (*tawātur*)** | Al-Juwaynī defines it thus: *"That a group such that it cannot agree on a lie reports it, up to the one being reported from, and that it rests originally on what they saw or heard, not on reasoning"* (*al-Waraqāt*) |
-| 🔒 **Consequence** | According to al-Juwaynī, the mass-transmitted report *"yields certainty"* |
+| 🔗 **Mass transmission (*tawātur*)** | Al-Juwaynī (*al-Waraqāt*, p. 25) defines it thus: *"That a group such that it cannot agree on a lie reports it, up to the one being reported from, and that it rests originally on what they saw or heard, not on reasoning"* (*al-Waraqāt*) |
+| 🔒 **Consequence** | According to al-Juwaynī (*al-Waraqāt*, p. 25), the mass-transmitted report *"yields certainty"* |
 
 ---
 
@@ -37,13 +37,13 @@ Al-Ghazālī gives the same definition in *al-Mustaṣfā*, adding: *"according 
 
 ### The first of the four paths
 
-Ash-Shāfi'ī writes in *ar-Risāla*:
+Ash-Shāfi'ī writes in *ar-Risāla* (p. 39):
 
 > **« ليس لأحد أبدا أن يقول في شيء حل ولا حرم إلا من جهة العلم، وجهة العلم الخبر في الكتاب أو السنة أو الإجماع أو القياس »**
 >
 > *"No one ever has the right to say that anything is lawful or unlawful except by way of knowledge; and the way of knowledge is the information contained in the Book, or the Sunna, or consensus, or analogy."*
 >
-> — ash-Shāfi'ī, *ar-Risāla* (§ 120)
+> — ash-Shāfi'ī, *ar-Risāla* (§ 120, p. 39)
 
 | Order | Proof | Lesson |
 |-------|-------|--------|
@@ -64,11 +64,11 @@ Ash-Shāfi'ī writes in *ar-Risāla*:
 
 ## 📊 What the Text Says: Certain or Probable
 
-Not all verses have the same degree of clarity. Al-Juwaynī distinguishes (*al-Waraqāt*):
+Not all verses have the same degree of clarity. Al-Juwaynī distinguishes (*al-Waraqāt*, p. 18-19):
 
 | Type | Al-Juwaynī's definition | Example |
 |------|-------------------------|---------|
-| 🔒 **Naṣṣ** (explicit text) | *"That which admits only one meaning"* | ﴿ Those are ten complete [days] ﴾ [Al-Baqarah : 196], the example given by Ibn Qudāma (*Rawḍat an-Nāẓir*) |
+| 🔒 **Naṣṣ** (explicit text) | *"That which admits only one meaning"* | ﴿ Those are ten complete [days] ﴾ [Al-Baqarah : 196], the example given by Ibn Qudāma (*Rawḍat an-Nāẓir*, vol. 1 p. 506) |
 | 🔓 **Ẓāhir** (apparent meaning) | *"That which admits two meanings, one more apparent than the other"* | It is read according to the more apparent meaning, unless a proof requires interpreting it otherwise |
 
 ### One word, two readings: the *qurū'*
@@ -115,7 +115,7 @@ The Qur'an describes itself:
 
 ### 1️⃣ The command
 
-Al-Juwaynī defines it: *"Requesting an act, by speech, from one who is below, by way of obligation"* (*al-Waraqāt*).
+Al-Juwaynī defines it: *"Requesting an act, by speech, from one who is below, by way of obligation"* (*al-Waraqāt*, p. 13).
 
 | Example | What it indicates |
 |---------|-------------------|
@@ -123,7 +123,7 @@ Al-Juwaynī defines it: *"Requesting an act, by speech, from one who is below, b
 
 ### 2️⃣ The prohibition
 
-Al-Juwaynī: *"Requesting the abandonment of an act, by speech, from one who is below, by way of obligation"* (*al-Waraqāt*).
+Al-Juwaynī: *"Requesting the abandonment of an act, by speech, from one who is below, by way of obligation"* (*al-Waraqāt*, p. 15).
 
 | Example | What it indicates |
 |---------|-------------------|
@@ -161,7 +161,7 @@ A man from Iraq asked 'Ā'isha to show him her copy of the Qur'an so that he cou
 <details>
 <summary>📜 Click for the answer</summary>
 
-**Form**: a prohibition ("do not approach"). According to al-Juwaynī's definition, it requests abandonment by way of obligation: the act is **forbidden**. The verse forbids even approaching it.
+**Form**: a prohibition ("do not approach"). According to al-Juwaynī (*al-Waraqāt*, p. 15)'s definition, it requests abandonment by way of obligation: the act is **forbidden**. The verse forbids even approaching it.
 
 </details>
 
@@ -179,7 +179,7 @@ A man from Iraq asked 'Ā'isha to show him her copy of the Qur'an so that he cou
 <details>
 <summary>📜 Click for the answer</summary>
 
-**Type**: a **naṣṣ**. It admits only one meaning: three days and seven days make ten. It is the example Ibn Qudāma gives of the explicit text (*Rawḍat an-Nāẓir*).
+**Type**: a **naṣṣ**. It admits only one meaning: three days and seven days make ten. It is the example Ibn Qudāma gives of the explicit text (*Rawḍat an-Nāẓir*, vol. 1 p. 506).
 
 </details>
 
@@ -210,9 +210,9 @@ At 'Usfān, 'Umar met Nāfi' ibn 'Abd al-Ḥārith, his governor of Mecca: *"Who
 
 | Concept | Explanation |
 |---------|-------------|
-| 🎯 Definition | What has been transmitted to us between the two covers of the Muṣḥaf, by mass transmission (Ibn Qudāma) |
-| 📊 Place | First of the four paths of knowledge: Book, Sunna, consensus, analogy (ash-Shāfi'ī) |
-| 🔒 Authenticity | Certain: mass transmission yields certainty (al-Juwaynī) |
+| 🎯 Definition | What has been transmitted to us between the two covers of the Muṣḥaf, by mass transmission (Ibn Qudāma, *Rawḍat an-Nāẓir*, vol. 1 p. 199) |
+| 📊 Place | First of the four paths of knowledge: Book, Sunna, consensus, analogy (ash-Shāfi'ī, *ar-Risāla*, p. 39) |
+| 🔒 Authenticity | Certain: mass transmission yields certainty (al-Juwaynī, *al-Waraqāt*, p. 25) |
 | 🔓 Meaning | Explicit (*naṣṣ*) or apparent (*ẓāhir*) depending on the verse |
 | 🔧 Forms | Command, prohibition, ruling stated directly |
 | 📜 Pedagogy | Faith first, rules afterwards ('Ā'isha, al-Bukhārī 4993) |
@@ -226,10 +226,12 @@ At 'Usfān, 'Umar met Nāfi' ibn 'Abd al-Ḥārith, his governor of Mecca: *"Who
 | **Sahih Al-Bukhari** — no. 2464 and 4993 | Imam Al-Bukhari |
 | **Sahih Muslim** — no. 817 and 1980 | Imam Muslim |
 | **Al-Muwaṭṭa'** — 29, 9 | Imam Mālik |
-| **Ar-Risāla** | ash-Shāfi'ī |
-| **Al-Waraqāt** | Imām al-Ḥaramayn al-Juwaynī |
-| **Rawḍat an-Nāẓir** | Ibn Qudāma |
-| **Al-Mustaṣfā** | al-Ghazālī |
+| **Ar-Risāla** (Aḥmad Shākir ed., al-Ḥalabī) — p. 39 | ash-Shāfi'ī |
+| **Al-Waraqāt** ('Abd al-Laṭīf al-'Abd ed.) — p. 13-25 | Imām al-Ḥaramayn al-Juwaynī |
+| **Rawḍat an-Nāẓir** (Mu'assasat ar-Rayyān ed.) — vol. 1 p. 199 and 506 | Ibn Qudāma |
+| **Al-Mustaṣfā** (Dār al-Kutub al-'Ilmiyya ed.) — p. 81 | al-Ghazālī |
+
+> 💡 **Where do these words come from?** The scholars' words in this lesson were read in the books above, at the volumes and pages given. To go further, study these sources with a teacher: draw close to the scholars and trusted teachers of your town, and put your questions to them. ﴿ So ask the people of the message if you do not know ﴾ [An-Nahl : 43]
 
 ---
 
