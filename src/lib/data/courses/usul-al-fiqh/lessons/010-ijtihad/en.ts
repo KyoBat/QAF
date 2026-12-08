@@ -1,352 +1,136 @@
 /**
- * Usul al-Fiqh - Lesson 010: Al-Ijtihad
- * English content - Immersive version
+ * Usul al-Fiqh - Lesson 010: Interpretive Effort (Ijtihād)
+ * English content: authentic opening scene, definitions quoted from their source
  */
 
-export const contentEn = `# 🔍 Al-Ijtihad — Juristic Effort
+export const contentEn = `# 🔍 Ijtihād — Interpretive Effort
 
-> **The Prophet ﷺ said:**
->
-> **"If a judge makes ijtihad and is correct, he has two rewards. If he makes ijtihad and errs, he has one reward."**
->
-> — **[Al-Bukhari and Muslim]**
+> Medina, on the return from the battle of the Confederates. The Prophet ﷺ gives his Companions an order: *"Let no one pray 'Aṣr except at the Banū Qurayẓa."* On the way, the time of 'Aṣr arrives. The Companions divide. Some say: *"We will not pray until we get there."* Others: *"No, we will pray; that is not what he wanted from us."* Later, the matter is told to the Prophet ﷺ. He blames neither group. (al-Bukhārī 946; in Muslim 1770, it is Ẓuhr)
+
+Some followed the letter of the order, others what they understood of its intention. Two sincere readings of one text, and neither is blamed. That is the field of ijtihād.
 
 ---
 
-## 📖 Introduction
+## 📖 Definition of Ijtihād
 
-### 📜 Scene: Ali and the Disputed Pregnancy
+> **« الاجتهاد : بذل الوسع في بلوغ الغرض »**
+>
+> *"Ijtihād is exerting one's full effort to reach the goal sought."*
+>
+> — al-Juwaynī, *al-Waraqāt*
 
-> **Kufa, during the caliphate of Ali...**
->
-> A woman was brought to **Ali ibn Abi Talib** — may Allah be pleased with him — who gave birth six months after marriage.
->
-> Her husband accused her of zina!
->
-> Ali ruled:
->
-> **"The minimum pregnancy is six months!"**
->
-> They asked: *"How did you know?"*
->
-> Ali answered, combining two verses:
->
-> **﴿ And his gestation and weaning is thirty months ﴾** + **﴿ And weaning is two years ﴾**
->
-> 30 months - 24 months = **6 months!**
-
-> 🎯 **This is ijtihad — exerting effort to derive a ruling from the texts!**
+Remember lesson 5: for ash-Shāfi'ī, *"ijtihād and analogy are two names for one and the same thing"* (*ar-Risāla*, § 1324).
 
 ---
 
-### 📜 Scene: Ibn Abbas and Inheritance
+## ⚖️ Two Rewards, or One
 
-> A complex inheritance case was brought to **Ibn Abbas** — may Allah be pleased with him.
+> **« إِذَا حَكَمَ الْحَاكِمُ فَاجْتَهَدَ ثُمَّ أَصَابَ فَلَهُ أَجْرَانِ، وَإِذَا حَكَمَ فَاجْتَهَدَ ثُمَّ أَخْطَأَ فَلَهُ أَجْرٌ »**
 >
-> He sat and calculated, then said:
+> *"When the judge gives a judgement after striving to reach the right ruling and is correct, he has two rewards; when he judges after striving and errs, he has one reward."*
 >
-> *"If I gave each their full share, nothing would remain. So I will distribute proportionally."*
+> — **[Al-Bukhari (7352) and Muslim (1716)]**
+
+### Is every mujtahid right?
+
+Al-Juwaynī reports two views (*al-Waraqāt*):
+
+| View | What al-Juwaynī says |
+|------|----------------------|
+| 🟢 **"Every mujtahid is right in secondary questions"** | This is the view of some |
+| 🔴 **There is only one truth, which one reaches and another misses** | Proof: the hadith of the two rewards, since *"the Prophet ﷺ declared the mujtahid sometimes wrong, sometimes right"* |
+
+He specifies: one cannot say that every mujtahid is right in the foundations of belief, *"for that would lead to declaring the people of misguidance right"*.
+
+---
+
+## 📜 Two Prophets, Two Judgements
+
+The Qur'an relates that David and Solomon had to judge the case of a field ravaged at night by sheep:
+
+> **﴿ فَفَهَّمْنَاهَا سُلَيْمَانَ ۚ وَكُلًّا آتَيْنَا حُكْمًا وَعِلْمًا ﴾**
 >
-> This is what became known as **'Awl** (proportional reduction in inheritance).
-
-> 💡 **Ijtihad = using evidence + intellect + knowledge!**
-
----
-
-## 📖 Definition of Ijtihad
-
-### Linguistic Meaning
-
-> **Ijtihad**: Exerting utmost effort in any matter.
-
-### Technical Definition
-
-> **Ijtihad**: The mujtahid's exertion of effort to arrive at a presumed legal ruling.
-
-### Elements of the Definition
-
-| Element | Explanation |
-|---------|-------------|
-| 🔍 Exerting effort | Utmost ability |
-| 👨‍🎓 The mujtahid | One who fulfills the conditions |
-| ⚖️ Legal ruling | Pertaining to actions of the legally responsible |
-| 📊 Presumed | May be right or wrong |
-
----
-
-## 👨‍🎓 Conditions of the Mujtahid
-
-### Scholarly Qualifications
-
-| Condition | Explanation |
-|-----------|-------------|
-| 📖 Knowledge of the Quran | What is abrogated, commands, prohibitions |
-| 📜 Knowledge of the Sunnah | Authentic, weak, abrogated |
-| 🤝 Knowledge of Ijma | What is agreed and what is differed |
-| 🔗 Knowledge of Qiyas | Its pillars and conditions |
-| 🗣️ Mastery of Arabic | Understanding the language of texts |
-| 📚 Knowledge of Usul al-Fiqh | The rules of deduction |
-| 🎯 Knowledge of Maqasid | The objectives of Sharia |
-
-### Personal Qualifications
-
-| Condition | Explanation |
-|-----------|-------------|
-| ⚖️ Justice | Righteousness and trustworthiness |
-| 🧠 Intelligence | Ability to reason |
-| 🔒 Caution | Carefulness in rulings |
-
----
-
-## 📊 Levels of Mujtahids
-
-### The Classification
-
-| Level | Definition | Example |
-|-------|------------|---------|
-| 🌟 Absolute (Mutlaq) | Derives independently | The Four Imams |
-| ⭐ Within the school (Madhhab) | Follows the school's principles | Abu Yusuf with Abu Hanifa |
-| 🔵 In issues (Masa'il) | In some matters only | Later scholars |
-| 🟢 Preference (Tarjih) | Between opinions | Scholars of each school |
-
----
-
-## 🔗 Areas of Ijtihad
-
-### Where Ijtihad Is Permitted
-
-| Area | Example |
-|------|---------|
-| 📖 Texts with multiple meanings | ﴿ Three quru' ﴾ |
-| 🔗 Analogy on texts | Applying wine ruling to drugs |
-| 🌟 Maslaha Mursala | What has no specific text |
-| ⚖️ Weighing between evidences | When texts appear to conflict |
-
-### Where Ijtihad Is Not Permitted
-
-| Area | Example |
-|------|---------|
-| 🔒 Definitive matters | Obligation of five prayers |
-| 🤝 Matters of consensus | Prohibition of riba |
-| 📖 Clear texts | Shares in inheritance |
-
----
-
-## ⚖️ Ruling on Ijtihad
-
-### For the Capable
-
-| Situation | Ruling |
-|-----------|--------|
-| 🔴 If specifically needed | Obligatory on him |
-| 🟡 If others can handle it | Collective obligation |
-| 🟢 If no need | Recommended |
-
-### Conditions for Valid Ijtihad
-
-| Condition | Explanation |
-|-----------|-------------|
-| 📜 On matters admitting ijtihad | Not definitive matters |
-| 👨‍🎓 From a qualified mujtahid | Not from the unqualified |
-| 🔍 After exhaustive research | Not from initial impressions |
-
----
-
-## 📜 Story: Ijtihad of the Four Imams
-
-### Their Humility
-
-> **Imam Malik** — may Allah have mercy on him — said:
+> *"And We gave understanding of the case to Solomon, and to each [of them] We gave judgement and knowledge."*
 >
-> *"I am only human: I err and I am correct. So examine my opinion: whatever agrees with the Book and Sunnah, accept it. And whatever contradicts the Book and Sunnah, leave it."*
+> — **[Al-Anbiya' : 79]**
 
-> **Imam Ash-Shafi'i** — may Allah have mercy on him — said:
+The Prophet ﷺ tells of another case. Two women each had a son; a wolf took one of the two. Each said: *"It is your son it took."* They went before David, who gave the child to the elder. They then came before Solomon, who said:
+
+> **« ائْتُونِي بِالسِّكِّينِ أَشُقُّهُ بَيْنَهُمَا »** فَقَالَتِ الصُّغْرَى : لاَ تَفْعَلْ يَرْحَمُكَ اللَّهُ، هُوَ ابْنُهَا. فَقَضَى بِهِ لِلصُّغْرَى
 >
-> *"If the hadith is authentic, it is my madhhab."*
-
-> **Imam Abu Hanifa** — may Allah have mercy on him — said:
+> *"Bring me a knife, so that I may divide him between them." The younger one said: "Do not do it, may Allah have mercy on you! He is her son." And he gave the child to the younger one.*
 >
-> *"This is my opinion, and it is the best I could reach. Whoever comes with better, we accept it."*
+> — **[Al-Bukhari (3427) and Muslim (1720)]**
 
-> **Imam Ahmad** — may Allah have mercy on him — said:
->
-> *"Do not follow me, nor Malik, nor Ash-Shafi'i. Take from where they took."*
-
-> 🎯 **The Imams didn't see their ijtihad as absolute truth!**
+> 💡 The verse says of both: *"to each [of them] We gave judgement and knowledge"*. Erring in a sincere effort does not take away the worth of the one who made it.
 
 ---
 
-## 📜 Rules of Ijtihad
+## 📋 Who May Perform Ijtihād?
 
-### Regarding the Mujtahid
+### According to ash-Shāfi'ī
 
-| Rule | Explanation |
-|------|-------------|
-| 🔄 Ijtihad is not reversed by another | One mujtahid's view doesn't nullify another's |
-| 📊 The mujtahid may change his view | If stronger evidence appears |
-| ❌ He cannot follow others | If he has the ability |
+Ash-Shāfi'ī lists, in *ar-Risāla* (§ 1469-1473), what the one who practises analogy must combine:
 
-### Regarding the Ruling
+| Condition | Ash-Shāfi'ī's text |
+|-----------|--------------------|
+| 📖 **The Book** | *"Knowledge of the rulings of the Book of Allah: its obligations, its rules of conduct, its abrogating and its abrogated, its general and its specific, its guidance"* |
+| 📜 **The method** | He interprets what is open to interpretation in the Book *"by the sunnas of the Messenger of Allah; if he finds no sunna, by the consensus of the Muslims; if there is no consensus, by analogy"* |
+| 📚 **What came before him** | *"Knowing the past sunnas, the sayings of the early generations, the consensus of people and their disagreements, and the language of the Arabs"* |
+| 🧠 **Judgement** | *"Having a sound mind, being able to distinguish between things that resemble each other, not rushing to speak before verifying"* |
+| 👂 **Listening** | *"Not refusing to listen to the one who disagrees with him, for listening may rouse him from heedlessness and strengthen him in what he believes to be right"* |
 
-| Rule | Explanation |
-|------|-------------|
-| ✅ Two rewards if correct | For effort and correctness |
-| 🔵 One reward if wrong | For effort |
-| 🔒 The correct is one | According to the majority |
+### According to al-Juwaynī
+
+For the mufti, al-Juwaynī requires *"that he know fiqh, its foundations and its branches, its disagreements and its schools; that he fully possess the tools of ijtihād; that he know what is needed to derive rulings, the interpretation of the verses and hadiths that bear on rulings"* (*al-Waraqāt*).
 
 ---
 
-## 🎯 Contemporary Cases
+## 🔍 Where Does Ijtihād Have Its Place?
 
-### 🏥 Case 1: Medical Ijtihad
+Ash-Shāfi'ī: *"For everything that befalls a Muslim, there is a binding ruling, or an indication of the way to the truth. If there is a ruling, he must follow it; if there is no specific one, the indication is sought through interpretive effort"* (*ar-Risāla*, § 1326).
 
-> **Situation**: A new medical issue arises with no previous fiqh discussion.
+| Situation | What is done |
+|-----------|--------------|
+| 📖 A specific ruling exists in the text | It is followed |
+| 🔍 No specific ruling | The indication is sought through ijtihād |
 
-**❓ How is it handled?**
+---
+
+## 🎯 Exercise: Understanding Ijtihād
+
+### Case 1: The two groups on the way to the Banū Qurayẓa
 
 <details>
-<summary>📜 Click for answer</summary>
+<summary>📜 Click for the answer</summary>
 
-**Method of Ijtihad:**
-
-| Step | Application |
-|------|-------------|
-| 🔍 Understand the medical reality | Consult specialists |
-| 📖 Seek similar texts | What relates to it |
-| 🔗 Apply Qiyas | If there's a similar issue |
-| 🌟 Consider Maslaha | If no specific text |
-| 🤝 Consult scholars | Through fiqh councils |
-
-> 💡 **Modern issues require specialized collective ijtihad!**
+**Two ijtihāds on the same text.** Some took the order literally, others understood its intention. The Prophet ﷺ *"blamed none of them"* (al-Bukhārī 946).
 
 </details>
 
----
-
-### 💰 Case 2: New Financial Products
-
-> **Situation**: A bank develops a new financial product.
-
-**❓ How is it evaluated?**
+### Case 2: The judge who erred after a genuine effort
 
 <details>
-<summary>📜 Click for answer</summary>
+<summary>📜 Click for the answer</summary>
 
-**Steps of Ijtihad:**
-
-| Step | Application |
-|------|-------------|
-| 🔍 Analyze the contract | Its nature and components |
-| 📜 Compare to classical contracts | Is it a known contract or new? |
-| ⚖️ Apply Sharia criteria | Is there riba, gharar? |
-| 🤝 Sharia board review | Specialized scholars |
-
-> 💡 **Financial ijtihad requires understanding both fiqh and finance!**
+**He has a reward**, not a sin: *"when he judges after striving and errs, he has one reward"* (al-Bukhārī 7352). The one who is right has two.
 
 </details>
 
----
-
-### 📱 Case 3: Technology Fatwas
-
-> **Situation**: New technologies raise unprecedented questions.
-
-**❓ How are they addressed?**
+### Case 3: Someone who knows neither Arabic nor the disagreements of the scholars wants to derive a ruling on his own
 
 <details>
-<summary>📜 Click for answer</summary>
+<summary>📜 Click for the answer</summary>
 
-**Method:**
-
-| Principle | Application |
-|-----------|-------------|
-| 🔍 Understand the technology | What it does exactly |
-| 📖 Apply general principles | Objectives of Sharia |
-| 🔗 Analogy on similar | What resembles it |
-| 🤝 Collective ijtihad | Scholar consultations |
-
-> 💡 **Technology ijtihad requires technical and Sharia knowledge!**
+**He lacks the tools.** Ash-Shāfi'ī requires knowing *"the past sunnas, the sayings of the early generations, the consensus of people and their disagreements, and the language of the Arabs"* (*ar-Risāla*, § 1471). Lesson 11 says what he should do: ask the scholars.
 
 </details>
-
----
-
-### 🌍 Case 4: Minority Fiqh
-
-> **Situation**: Muslims living in non-Muslim majority countries.
-
-**❓ How is ijtihad done for them?**
-
-<details>
-<summary>📜 Click for answer</summary>
-
-**Considerations:**
-
-| Factor | Application |
-|--------|-------------|
-| 🌍 Their specific context | What differs from Muslim lands |
-| 🔒 Preserving religion | While facilitating life |
-| ⚖️ Balancing interests | What is most beneficial |
-| 📜 Taking from different schools | When appropriate |
-
-> 💡 **Minority fiqh requires understanding context!**
-
-</details>
-
----
-
-### 🧬 Case 5: Bioethics
-
-> **Situation**: Cloning, genetic modification, organ transplants.
-
-**❓ How are rulings derived?**
-
-<details>
-<summary>📜 Click for answer</summary>
-
-**Requirements:**
-
-| Element | Necessity |
-|---------|-----------|
-| 🔬 Scientific understanding | From specialists |
-| 📖 Sharia knowledge | From scholars |
-| 🤝 Collaborative ijtihad | Between both groups |
-| ⚖️ Applying Maqasid | Protecting the five necessities |
-
-> 💡 **Bioethics requires interdisciplinary ijtihad!**
-
-</details>
-
----
-
-## ⚠️ Dangers of Unqualified Ijtihad
-
-### The Risks
-
-| Risk | Result |
-|------|--------|
-| 🚫 Ruling without knowledge | Leading people astray |
-| 📖 Misunderstanding texts | Wrong applications |
-| ⚖️ Conflicting fatwas | Confusion among Muslims |
-| 🔒 Playing with religion | Undermining Sharia |
-
-### The Warning
-
-> The Prophet ﷺ said:
->
-> **"Allah does not remove knowledge by snatching it from people, but by taking the scholars. Until when no scholar remains, people take ignorant leaders who give fatwas without knowledge, going astray and leading others astray."**
->
-> — **[Al-Bukhari and Muslim]**
 
 ---
 
 ## 💭 Reflection
 
-> **Imam Ash-Shafi'i** — may Allah have mercy on him — said:
->
-> **"If it weren't for scholars, people would be like animals."**
-
-> 🎯 **Ijtihad is a trust — carried only by the qualified!**
+Ash-Shāfi'ī asks the mujtahid *"not to refuse to listen to the one who disagrees with him"*. Ijtihād is not a guarantee of being right: it is a sincere effort, rewarded even in error, and it remains open to correction.
 
 ---
 
@@ -354,9 +138,24 @@ export const contentEn = `# 🔍 Al-Ijtihad — Juristic Effort
 
 | Concept | Explanation |
 |---------|-------------|
-| 🎯 Definition | Exerting effort to derive legal rulings |
-| 👨‍🎓 Mujtahid conditions | Knowledge of Quran, Sunnah, Arabic, Usul |
-| 📊 Levels | Absolute, within school, in issues, preference |
-| ⚖️ Areas | Probable texts, analogy, maslaha |
-| ⚠️ Caution | Only for the qualified |
+| 🎯 Definition | Exerting one's full effort to reach the goal (al-Juwaynī) |
+| ⚖️ Reward | Two if right, one if wrong (al-Bukhārī 7352) |
+| 🔍 Domain | Where no specific ruling exists (ash-Shāfi'ī) |
+| 📋 Conditions | The Book, the Sunna, consensus and disagreements, Arabic, a sound mind, listening (ash-Shāfi'ī) |
+| 📜 Examples | The Banū Qurayẓa; David and Solomon |
+
+---
+
+## 📚 Sources and References
+
+| Work | Author |
+|------|--------|
+| **Sahih Al-Bukhari** — no. 946, 3427 and 7352 | Imam Al-Bukhari |
+| **Sahih Muslim** — no. 1716, 1720 and 1770 | Imam Muslim |
+| **Ar-Risāla** | ash-Shāfi'ī |
+| **Al-Waraqāt** | Imām al-Ḥaramayn al-Juwaynī |
+
+---
+
+**والله أعلم**
 `;

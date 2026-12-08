@@ -41,6 +41,8 @@ Ibn 'Abd al-Barr rapporte la distinction d'Ibn Khuwayz Mindād, juriste malikite
 
 Al-Juwaynī répond nettement (*al-Waraqāt*) :
 
+> **« ومن شروط المستفتي أن يكون من أهل التقليد، وليس للعالم أن يقلد »**
+>
 > *« Parmi les conditions de celui qui demande une fatwa : qu'il soit de ceux qui suivent un savant (ahl at-taqlīd). Le savant, lui, n'a pas à suivre un autre savant. »*
 
 Le Coran ordonne à celui qui ne sait pas de demander :

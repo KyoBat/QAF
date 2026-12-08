@@ -57,7 +57,9 @@ Ibn Qudāma rapporte trois définitions (*Rawḍat an-Nāẓir*) : *« ce dont l
 
 ### Définition d'Ibn Qudāma
 
-> *« Ce qui est ordonné, sans que son abandon entraîne de blâme »* ; *« et l'on a dit : ce dont l'accomplissement est récompensé, sans châtiment pour l'abandon »*.
+> **« وحده في الشرع : مأمور لا يلحق بتركه ذم من حيث تركه من غير حاجة إلى بدل. وقيل : هو ما في فعله ثواب، ولا عقاب في تركه »**
+>
+> *« Sa définition dans la Loi : ce qui est ordonné, sans que son abandon, en tant que tel, entraîne de blâme, sans qu'il faille le remplacer par autre chose. Et l'on a dit : ce dont l'accomplissement est récompensé, sans châtiment pour l'abandon. »*
 >
 > — Ibn Qudāma, *Rawḍat an-Nāẓir*
 

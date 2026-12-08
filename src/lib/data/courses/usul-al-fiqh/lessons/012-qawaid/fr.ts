@@ -94,7 +94,7 @@ As-Suyūṭī : *« De cette maxime relèvent plusieurs autres, dont : "la règl
 >
 > — **[Al-Bukhari (39)]**
 
-As-Suyūṭī écrit que *« toutes les dispenses de la Loi et ses allègements »* découlent de cette maxime. Parmi les causes d'allègement qu'il énumère : **le voyage, la maladie, la contrainte, l'oubli, l'ignorance, la difficulté et l'épreuve générale** (*al-Ashbāh*).
+As-Suyūṭī rapporte que, selon les savants, *« toutes les dispenses de la Loi et ses allègements »* découlent de cette maxime. Parmi les causes d'allègement qu'il énumère : **le voyage, la maladie, la contrainte, l'oubli, l'ignorance, la difficulté et l'épreuve générale** (*al-Ashbāh*).
 
 ---
 

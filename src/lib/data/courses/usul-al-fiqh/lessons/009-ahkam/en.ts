@@ -1,356 +1,162 @@
 /**
- * Usul al-Fiqh - Lesson 009: Al-Ahkam (Legal Rulings)
- * English content - Immersive version
+ * Usul al-Fiqh - Lesson 009: Legal Rulings (Al-Aḥkām)
+ * English content: authentic opening scene, definitions quoted from their source
  */
 
-export const contentEn = `# ⚖️ Al-Ahkam — The Five Legal Rulings
+export const contentEn = `# ⚖️ Legal Rulings (Al-Aḥkām) — Obligatory, Recommended, Permissible…
 
-> **﴿ And whatever the Messenger gives you - take it; and whatever he forbids you - abstain from it ﴾**
->
-> — **[Al-Hashr: 7]**
+> A man from Najd arrives in Medina, his hair dishevelled. His voice can be heard droning from afar without anyone making out what he says, until he comes near: he is asking the Messenger of Allah ﷺ about Islam. *"Five prayers in the day and the night. — Must I do anything else? — No, unless you do it voluntarily. — And the fast of Ramadan. — Must I do anything else? — No, unless you do it voluntarily."* Then zakah, with the same question and the same answer. The man goes off saying: *"By Allah, I will add nothing to this and take nothing away from it."* The Prophet ﷺ says: *"He has succeeded, if he is truthful."* (al-Bukhārī 46; Muslim 11)
 
----
-
-## 📖 Introduction
-
-### 📜 Scene: The Companion and the Question
-
-> **Medina, during the Prophet's ﷺ era...**
->
-> A man came to the Prophet ﷺ and asked:
->
-> *"O Messenger of Allah, is there a sin in kissing while fasting?"*
->
-> The Prophet ﷺ answered the question according to the person's situation...
->
-> Another man came and asked the same question, and the answer differed!
->
-> The Companions were puzzled...
->
-> The Prophet ﷺ explained:
->
-> **"The first is an old man, and the second is a young man."**
-
-> 🎯 **Rulings differ based on situations and people — and the usuli must understand these categories!**
+"Must I?": that is the question of the obligatory. "Unless you do it voluntarily": that is the door of the recommended. This dialogue already contains the distinction that the scholars of Usul put into words.
 
 ---
 
-### 📜 Scene: Aisha and Fiqh
+## 📖 The Two Kinds of Rulings
 
-> **Aisha** — may Allah be pleased with her — said to Urwa:
+Ibn Qudāma distinguishes two kinds of rulings (*Rawḍat an-Nāẓir*):
+
+| Kind | What it says | Ibn Qudāma's example |
+|------|--------------|----------------------|
+| 📋 **The obligation-ruling (*taklīfī*)** | What is requested, forbidden or left to choice | The penalty is obligatory on the fornicator |
+| 🔗 **The declaratory ruling (*waḍ'ī*)** | What the Law has established as the cause of a ruling | Fornication is made the cause of the penalty |
+
+Ibn Qudāma explains: *"Since it was difficult for people to know the Lawgiver's address in every situation, He made it visible to them through perceptible things, which He established as entailing their rulings."* And he adds: *"Allah has, for the fornicator, two rulings: making the penalty obligatory on him, and making fornication what entails it."*
+
+---
+
+## 📊 The Obligation-Rulings
+
+Al-Juwaynī gives their definitions (*al-Waraqāt*):
+
+| Ruling | Al-Juwaynī's definition |
+|--------|-------------------------|
+| ✅ **Wājib** (obligatory) | *"That whose performance is rewarded and whose omission is punished"* |
+| 💚 **Mandūb** (recommended) | *"That whose performance is rewarded and whose omission is not punished"* |
+| ⚪ **Mubāḥ** (permissible) | *"That whose performance is not rewarded and whose omission is not punished"* |
+| 🟡 **Makrūh** (disliked) | *"That whose omission is rewarded and whose performance is not punished"* |
+| ❌ **Maḥẓūr** (forbidden) | *"That whose omission is rewarded and whose performance is punished"* |
+
+---
+
+## ✅ The Obligatory (Al-Wājib)
+
+### Ibn Qudāma's definitions
+
+Ibn Qudāma reports three definitions (*Rawḍat an-Nāẓir*): *"that whose omission is threatened with punishment"*; *"that whose neglecter is punished"*; *"that whose neglecter is blamed by the Law"*.
+
+### Farḍ and wājib: the same thing?
+
+| View | What Ibn Qudāma says |
+|------|----------------------|
+| 🟰 **Synonyms** | *"The farḍ is the wājib, according to one of the two reports [from Aḥmad], since their definitions are the same; this is the view of ash-Shāfi'ī"* |
+| 🔺 **The farḍ is stronger** | According to the other report: *"the farḍ is more emphatic"*; it has been said to be *"that whose obligation is certain, as in the school of Abū Ḥanīfa"*, or *"that whose omission is not tolerated, neither deliberately nor through forgetfulness, such as the pillars of prayer"* |
+
+---
+
+## 💚 The Recommended (Al-Mandūb)
+
+### Ibn Qudāma's definition
+
+> **« وحده في الشرع : مأمور لا يلحق بتركه ذم من حيث تركه من غير حاجة إلى بدل. وقيل : هو ما في فعله ثواب، ولا عقاب في تركه »**
 >
-> *"O my nephew, I heard that Abdullah ibn Amr is passing by us on his way to Hajj. Go to him and ask him, for he has acquired much knowledge from the Prophet ﷺ."*
+> *"Its definition in the Law: what is commanded, without its omission, as such, incurring blame, and without needing to be replaced by something else. And it has been said: that whose performance is rewarded, with no punishment for its omission."*
 >
-> Urwa went and asked him about some matters...
+> — Ibn Qudāma, *Rawḍat an-Nāẓir*
+
+### The siwāk: a command withheld out of mercy
+
+> **« لَوْلاَ أَنْ أَشُقَّ عَلَى أُمَّتِي ـ أَوْ عَلَى النَّاسِ ـ لأَمَرْتُهُمْ بِالسِّوَاكِ مَعَ كُلِّ صَلاَةٍ »**
 >
-> When he returned, Aisha said:
+> *"Were it not that I would make things hard for my community (or: for the people), I would have commanded them to use the siwāk at every prayer."*
 >
-> **"Did he differentiate between the obligatory and the recommended?"**
+> — **[Al-Bukhari (887) and Muslim (252)]**
 
-> 💡 **Understanding the categories of rulings is the key to fiqh!**
-
----
-
-## 📖 Definition of Hukm (Legal Ruling)
-
-### Technical Definition
-
-> **Al-Hukm Al-Shar'i**: Allah's address related to the acts of the legally responsible, as a requirement, option, or assignment.
-
-### Types of Legal Rulings
-
-| Type | Definition |
-|------|------------|
-| ⚖️ Taklifi | Imposes a requirement or option |
-| 📝 Wad'i | Establishes causes, conditions, impediments |
+Ibn Qudāma cites this hadith in his discussion of the recommended: the Prophet ﷺ encouraged the siwāk, but did not impose it. The recommended is requested, without being required.
 
 ---
 
-## ⚖️ The Five Taklifi Rulings
+## ⚪ The Permissible (Al-Mubāḥ)
 
-### The Categories
+The permissible brings, in itself, neither reward nor sin. But intention can make it a source of reward. Some Companions told the Prophet ﷺ that the well-off were carrying off the rewards, because they gave the surplus of their wealth in charity. The Prophet ﷺ listed for them what counts as charity, and said:
 
-| Ruling | Arabic | Definition |
-|--------|--------|------------|
-| ✅ Obligatory | Wajib | Rewarded if done, punished if left |
-| 💚 Recommended | Mandub | Rewarded if done, not punished if left |
-| ⚪ Permissible | Mubah | No reward or punishment |
-| 🟡 Disliked | Makruh | Rewarded if left, not punished if done |
-| ❌ Prohibited | Haram | Rewarded if left, punished if done |
+> **« وَفِي بُضْعِ أَحَدِكُمْ صَدَقَةٌ »** قَالُوا : يَا رَسُولَ اللَّهِ، أَيَأْتِي أَحَدُنَا شَهْوَتَهُ وَيَكُونُ لَهُ فِيهَا أَجْرٌ؟ قَالَ : **« أَرَأَيْتُمْ لَوْ وَضَعَهَا فِي حَرَامٍ أَكَانَ عَلَيْهِ فِيهَا وِزْرٌ؟ فَكَذَلِكَ إِذَا وَضَعَهَا فِي الْحَلاَلِ كَانَ لَهُ أَجْرٌ »**
+>
+> *"And in the intimacy of one of you with his wife there is charity." They said: "O Messenger of Allah, one of us satisfies his desire and is rewarded for it?" He said: "Tell me: if he did it in the unlawful, would he not bear a sin for it? Likewise, when he does it in the lawful, he has a reward."*
+>
+> — **[Muslim (1006)]**
 
 ---
 
-## ✅ First: The Obligatory (Wajib)
+## 🟡 The Disliked (Al-Makrūh)
 
-### Definition
+### Ibn Qudāma's definition
 
-> **Wajib**: What the Lawgiver demanded with a binding demand.
+Ibn Qudāma: *"It is that whose omission is better than its performance."* He specifies that the word is sometimes used for the forbidden, and sometimes for *"what has been the object of a prohibition of refinement (tanzīh), whose performance entails no punishment"* (*Rawḍat an-Nāẓir*).
 
-### Indicators of Obligation
+### Example: walking in a single sandal
 
-| Indicator | Example |
-|-----------|---------|
-| 🔵 Direct command | ﴿ Establish prayer ﴾ |
-| 🔴 Threat for leaving | ﴿ Hell as permanent residence ﴾ |
-| ⚫ The word "obligatory" | "Ghusl on Friday is obligatory" |
-| ⚪ The word "prescribed" | ﴿ Fasting has been prescribed for you ﴾ |
+> **« لاَ يَمْشِ أَحَدُكُمْ فِي نَعْلٍ وَاحِدَةٍ، لِيُنْعِلْهُمَا جَمِيعًا أَوْ لِيَخْلَعْهُمَا جَمِيعًا »**
+>
+> *"Let none of you walk in a single sandal: let him wear both, or take both off."*
+>
+> — **[Al-Bukhari (5856) and Muslim (2097)]**
 
-### Types of Wajib
-
-| Type | Definition | Example |
-|------|------------|---------|
-| 👤 Individual (Ayni) | Obligatory on every person | The five prayers |
-| 👥 Collective (Kifa'i) | Obligatory on some | Funeral prayer |
-| ⏰ Time-bound (Muaqqat) | Has a specific time | Prayer |
-| 🔄 Unspecified (Mutlaq) | No specific time | Making up missed fasts |
-| 📏 Specific (Muhaddad) | Determined amount | Zakat amounts |
-| 📊 Unspecified (Ghayr Muhaddad) | Amount not set | Spending on family |
+An-Nawawī concludes: *"It is disliked to walk in a single sandal, a single leather sock or a single shoe, without an excuse; its proof is these hadiths"* (*Sharḥ Ṣaḥīḥ Muslim*).
 
 ---
 
-## 💚 Second: The Recommended (Mandub)
+## ❌ The Forbidden (Al-Maḥẓūr)
 
-### Definition
-
-> **Mandub**: What the Lawgiver requested without binding demand.
-
-### Names for Mandub
-
-| Name | Usage |
-|------|-------|
-| 💚 Mandub | The recommended |
-| ⭐ Mustahabb | The liked |
-| 🌙 Sunnah | The prophetic practice |
-| ✨ Nafl | The voluntary |
-| 🎯 Fadila | The virtuous |
-
-### Types of Mandub
-
-| Type | Definition | Example |
-|------|------------|---------|
-| 🌟 Emphasized (Mu'akkad) | The Prophet ﷺ regularly did | Witr prayer |
-| ⭐ Non-emphasized | Done sometimes | Four before Asr |
-| 🌙 Prophetic custom | What he habitually did | His manner of eating |
+Al-Juwaynī: *"That whose omission is rewarded and whose performance is punished."* He specifies, in the chapter on prohibition, that it *"indicates the invalidity of what is forbidden"* (*al-Waraqāt*).
 
 ---
 
-## ⚪ Third: The Permissible (Mubah)
+## ✔️ Valid and Void
 
-### Definition
+Al-Juwaynī adds two rulings to the five above (*al-Waraqāt*):
 
-> **Mubah**: What the Lawgiver gave the choice to do or leave.
-
-### Characteristics
-
-| Characteristic | Explanation |
-|----------------|-------------|
-| ⚖️ No reward or sin | In its essence |
-| 🔄 May become rewarded | With good intention |
-| 🔄 May become prohibited | If leads to harm |
-
-### Examples
-
-| Action | Category |
-|--------|----------|
-| 🍎 Eating the lawful | Permissible |
-| 😴 Sleeping | Permissible |
-| 🚶 Walking | Permissible |
-| 🗣️ Speaking | Permissible (in origin) |
-
-### When Mubah Changes
-
-| Condition | New Ruling |
-|-----------|------------|
-| 🎯 With good intention | Becomes rewarded |
-| 🚫 Leads to harm | Becomes prohibited |
-| ⚠️ Leads to disliked | Becomes disliked |
+| Ruling | Definition |
+|--------|------------|
+| ✔️ **Ṣaḥīḥ** (valid) | *"That which takes effect and counts"* |
+| ✖️ **Bāṭil** (void) | *"That which does not take effect and does not count"* |
 
 ---
 
-## 🟡 Fourth: The Disliked (Makruh)
+## 🎯 Exercise: Which Ruling?
 
-### Definition
-
-> **Makruh**: What the Lawgiver requested to leave without binding prohibition.
-
-### Characteristics
-
-| Characteristic | Explanation |
-|----------------|-------------|
-| ⚠️ Better to avoid | But not sinful if done |
-| 🎯 Rewarded for leaving | As obedience to Sharia |
-| 🔄 May become haram | If persisted in |
-
-### Examples
-
-| Action | Category |
-|--------|----------|
-| 🚰 Wasting water in wudu | Disliked |
-| 🕌 Praying when needing toilet | Disliked |
-| 🌅 Praying after Asr | Disliked at those times |
-| 🍖 Eating raw onions before mosque | Disliked |
-
-### Types of Makruh
-
-| Type | Definition |
-|------|------------|
-| 🟠 Closer to haram (Tahrimi) | Strong discouragement |
-| 🟡 Closer to mubah (Tanzihi) | Light discouragement |
-
----
-
-## ❌ Fifth: The Prohibited (Haram)
-
-### Definition
-
-> **Haram**: What the Lawgiver demanded to leave with a binding demand.
-
-### Indicators of Prohibition
-
-| Indicator | Example |
-|-----------|---------|
-| 🔴 Direct prohibition | ﴿ Do not approach zina ﴾ |
-| ⚫ Threat of punishment | ﴿ Will face a painful punishment ﴾ |
-| 🔵 Word "haram" | ﴿ Forbidden to you is the dead animal ﴾ |
-| ⚪ Curse | "Allah cursed the one who..." |
-
-### Types of Haram
-
-| Type | Definition | Example |
-|------|------------|---------|
-| 🔴 In itself (Li-dhatihi) | Prohibited inherently | Zina |
-| 🟠 Due to external (Li-ghayrihi) | Prohibited due to another factor | Praying on usurped land |
-
----
-
-## 📊 Comparison Table
-
-| Ruling | If Done | If Left | Example |
-|--------|---------|---------|---------|
-| ✅ Wajib | Reward | Punishment | Five prayers |
-| 💚 Mandub | Reward | No punishment | Sunnah prayers |
-| ⚪ Mubah | Nothing | Nothing | Eating |
-| 🟡 Makruh | No punishment | Reward | Wasting water |
-| ❌ Haram | Punishment | Reward | Riba |
-
----
-
-## 🎯 Contemporary Cases
-
-### 📱 Case 1: Using Social Media
-
-> **Situation**: What is the ruling on using social media?
-
-**❓ Which of the five rulings?**
+### Case 1: The five prayers, in the hadith of the man from Najd
 
 <details>
-<summary>📜 Click for answer</summary>
+<summary>📜 Click for the answer</summary>
 
-**The ruling varies:**
-
-| Usage | Ruling |
-|-------|--------|
-| 📚 For da'wah and learning | Recommended |
-| 🎮 For entertainment | Permissible |
-| ⚠️ Wasting much time | Disliked |
-| 🚫 For haram content | Prohibited |
-
-> 💡 **The tool is permissible — the ruling depends on usage!**
+**Obligatory**: to *"Must I do anything else?"*, the Prophet ﷺ answers *"No"*; they are part of what the man *must* do (al-Bukhārī 46).
 
 </details>
 
----
-
-### 🎮 Case 2: Video Games
-
-> **Situation**: What is the ruling on playing video games?
-
-**❓ Which of the five rulings?**
+### Case 2: An extra prayer, done voluntarily
 
 <details>
-<summary>📜 Click for answer</summary>
+<summary>📜 Click for the answer</summary>
 
-**The ruling varies:**
-
-| Type | Ruling |
-|------|--------|
-| 🟢 Educational games | Permissible/recommended |
-| 🟡 Entertainment games | Permissible |
-| 🟠 Causing neglect | Disliked |
-| 🔴 Containing haram | Prohibited |
-
-> 💡 **The origin is permissibility — but depends on content and time!**
+**Recommended**: *"unless you do it voluntarily"*. The man who keeps to the obligatory *"has succeeded, if he is truthful"*; the one who adds the voluntary is rewarded for it.
 
 </details>
 
----
-
-### 🏋️ Case 3: Exercise
-
-> **Situation**: What is the ruling on going to the gym?
-
-**❓ Which of the five rulings?**
+### Case 3: The siwāk before prayer
 
 <details>
-<summary>📜 Click for answer</summary>
+<summary>📜 Click for the answer</summary>
 
-**Analysis:**
-
-| Condition | Ruling |
-|-----------|--------|
-| 🏋️ For health | Recommended |
-| 💪 If needed | May be obligatory |
-| ⚠️ Mixed environment | May be prohibited |
-| 🕌 During prayer time | May be disliked |
-
-> 💡 **The origin is permissibility — circumstances change the ruling!**
+**Recommended**: the Prophet ﷺ says he would have commanded it had he not feared hardship for his community (al-Bukhārī 887). So he did not impose it.
 
 </details>
 
----
-
-### 🍔 Case 4: Fast Food
-
-> **Situation**: What is the ruling on eating fast food?
-
-**❓ Which of the five rulings?**
+### Case 4: Walking in a single sandal, without an excuse
 
 <details>
-<summary>📜 Click for answer</summary>
+<summary>📜 Click for the answer</summary>
 
-**Analysis:**
-
-| Condition | Ruling |
-|-----------|--------|
-| 🍖 Halal meat | Permissible |
-| ⚠️ Harming health | May be disliked |
-| 🚫 Haram ingredients | Prohibited |
-| 🎯 With gratitude | Permissible |
-
-> 💡 **The origin is permissibility — but health and source matter!**
-
-</details>
-
----
-
-### 💼 Case 5: Working in Conventional Banks
-
-> **Situation**: What is the ruling on working in a conventional bank?
-
-**❓ Which of the five rulings?**
-
-<details>
-<summary>📜 Click for answer</summary>
-
-**Scholarly positions:**
-
-| Role | Ruling |
-|------|--------|
-| 📝 Directly in riba transactions | Prohibited |
-| 🏢 Support roles (cleaning, security) | Differed upon |
-| 💻 IT not related to transactions | Less severe |
-
-> 💡 **Depends on the nature of the work and its connection to riba!**
+**Disliked**, according to an-Nawawī, on the basis of the hadiths that forbid it (al-Bukhārī 5856; Muslim 2097).
 
 </details>
 
@@ -358,21 +164,34 @@ export const contentEn = `# ⚖️ Al-Ahkam — The Five Legal Rulings
 
 ## 💭 Reflection
 
-> **Imam Al-Shatibi** — may Allah have mercy on him — said:
->
-> **"The objectives of Sharia in legislation is to free the legally responsible from the grip of their desires, so they become servants of Allah by choice as they are by necessity."**
-
-> 🎯 **Understanding the five rulings is the key to correct action!**
+The man from Najd swore to add nothing and take nothing away, and the Prophet ﷺ said: *"He has succeeded, if he is truthful."* Whoever fulfils the obligatory has succeeded; the recommended is a door open to whoever wants more. Knowing the rulings is knowing where the limit lies, and where generosity begins.
 
 ---
 
 ## 📚 Summary
 
-| Ruling | Definition | Key Feature |
-|--------|------------|-------------|
-| ✅ Wajib | Binding demand to do | Punished if left |
-| 💚 Mandub | Non-binding request to do | Rewarded if done |
-| ⚪ Mubah | Choice between doing and leaving | No reward or punishment |
-| 🟡 Makruh | Non-binding request to leave | Rewarded if left |
-| ❌ Haram | Binding demand to leave | Punished if done |
+| Ruling | Definition (al-Juwaynī) |
+|--------|-------------------------|
+| ✅ Wājib | Rewarded if performed, punished if omitted |
+| 💚 Mandūb | Rewarded if performed, not punished if omitted |
+| ⚪ Mubāḥ | Neither reward nor punishment |
+| 🟡 Makrūh | Rewarded if omitted, not punished if performed |
+| ❌ Maḥẓūr | Rewarded if omitted, punished if performed |
+| ✔️ Ṣaḥīḥ / ✖️ Bāṭil | Takes effect / does not take effect |
+
+---
+
+## 📚 Sources and References
+
+| Work | Author |
+|------|--------|
+| **Sahih Al-Bukhari** — no. 46, 887 and 5856 | Imam Al-Bukhari |
+| **Sahih Muslim** — no. 11, 252, 1006 and 2097 | Imam Muslim |
+| **Al-Waraqāt** | Imām al-Ḥaramayn al-Juwaynī |
+| **Rawḍat an-Nāẓir** | Ibn Qudāma |
+| **Sharḥ Ṣaḥīḥ Muslim** | an-Nawawī |
+
+---
+
+**والله أعلم**
 `;
