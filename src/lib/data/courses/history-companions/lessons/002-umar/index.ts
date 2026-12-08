@@ -13,14 +13,14 @@ export const lesson002 = {
   duration: '35min',
   order: 2,
   title: {
-    fr: '\'Umar ibn al-Khaṭṭāb — Le Discernant',
-    ar: 'عمر بن الخطاب — الفاروق',
-    en: '\'Umar ibn al-Khaṭṭāb — The Distinguisher'
+    fr: '\'Umar ibn al-Khaṭṭāb — Celui qui S\'Arrêtait Devant le Livre d\'Allah',
+    ar: 'عمر بن الخطاب — الوقّاف عند كتاب الله',
+    en: '\'Umar ibn al-Khaṭṭāb — The One Who Stopped at the Book of Allah'
   },
   description: {
-    fr: 'D\'ennemi juré à pilier de l\'Islam, le conquérant juste qui fonda l\'État islamique.',
-    ar: 'من عدو لدود إلى ركيزة الإسلام، الفاتح العادل الذي أسس الدولة الإسلامية.',
-    en: 'From sworn enemy to pillar of Islam, the just conqueror who founded the Islamic State.'
+    fr: 'Celui qui ligotait les musulmans devint leur force : un calife dur envers lui-même, attentif aux faibles, martyr à l\'aube.',
+    ar: 'الذي كان يوثق المسلمين صار عزّهم: خليفة شديد على نفسه، رحيم بالضعفاء، استُشهد في صلاة الفجر.',
+    en: 'The man who tied up the Muslims became their strength: a caliph hard on himself, caring for the weak, martyred at dawn.'
   },
   content: {
     fr: frContent,

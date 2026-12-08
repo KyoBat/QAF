@@ -1,361 +1,185 @@
 /**
- * Histoire Islamique - Leçon 002 : 'Umar ibn al-Khaṭṭāb
- * عمر بن الخطاب
- * 
- * D'ennemi juré à pilier de l'Islam
+ * Les Compagnons Illustres — Leçon 002 : 'Umar ibn al-Khaṭṭāb
+ * Version française : scène authentique, récits des recueils authentiques numérotés
  */
 
-export const content = `# ⚔️ عُمَرُ بْنُ الْخَطَّابِ — Le Discernant
+export const content = `# 🦁 'Umar ibn al-Khaṭṭāb : « Le Diable Prend un Autre Chemin que le Tien »
 
-> **« لَوْ كَانَ بَعْدِي نَبِيٌّ لَكَانَ عُمَرَ »**
+> Des femmes de Quraysh sont chez le Prophète ﷺ. Elles lui parlent, lui demandent davantage, et leurs voix montent plus haut que la sienne. On frappe : c'est 'Umar. Sa'd ibn Abī Waqqāṣ raconte. (al-Bukhārī 3683)
+
+> **« اسْتَأْذَنَ عُمَرُ بْنُ الْخَطَّابِ عَلَى رَسُولِ اللَّهِ ﷺ، وَعِنْدَهُ نِسْوَةٌ مِنْ قُرَيْشٍ يُكَلِّمْنَهُ وَيَسْتَكْثِرْنَهُ، عَالِيَةً أَصْوَاتُهُنَّ عَلَى صَوْتِهِ فَلَمَّا اسْتَأْذَنَ عُمَرُ بْنُ الْخَطَّابِ قُمْنَ فَبَادَرْنَ الْحِجَابَ فَأَذِنَ لَهُ رَسُولُ اللَّهِ ﷺ فَدَخَلَ عُمَرُ وَرَسُولُ اللَّهِ ﷺ يَضْحَكُ، فَقَالَ عُمَرُ أَضْحَكَ اللَّهُ سِنَّكَ يَا رَسُولَ اللَّهِ. فَقَالَ النَّبِيُّ ﷺ عَجِبْتُ مِنْ هَؤُلاَءِ اللاَّتِي كُنَّ عِنْدِي فَلَمَّا سَمِعْنَ صَوْتَكَ ابْتَدَرْنَ الْحِجَابِ . فَقَالَ عُمَرُ فَأَنْتَ أَحَقُّ أَنْ يَهَبْنَ يَا رَسُولَ اللَّهِ. ثُمَّ قَالَ عُمَرُ يَا عَدُوَّاتِ أَنْفُسِهِنَّ، أَتَهَبْنَنِي وَلاَ تَهَبْنَ رَسُولَ اللَّهِ ﷺ فَقُلْنَ نَعَمْ، أَنْتَ أَفَظُّ وَأَغْلَظُ مِنْ رَسُولِ اللَّهِ ﷺ. فَقَالَ رَسُولُ اللَّهِ ﷺ إِيهًا يَا ابْنَ الْخَطَّابِ وَالَّذِي نَفْسِي بِيَدِهِ مَا لَقِيَكَ الشَّيْطَانُ سَالِكًا فَجًّا قَطُّ إِلاَّ سَلَكَ فَجًّا غَيْرَ فَجِّكَ »**
 >
-> "S'il y avait un prophète après moi, ce serait 'Umar."
-> — **Le Prophète ﷺ** [Tirmidhī 3686]
+> *« 'Umar ibn al-Khaṭṭāb demanda la permission d'entrer chez le Messager d'Allah ﷺ. Il y avait auprès de lui des femmes de Quraysh qui lui parlaient et lui demandaient davantage, la voix plus haute que la sienne. Quand 'Umar demanda la permission, elles se levèrent et se précipitèrent derrière le rideau. Le Messager d'Allah ﷺ lui permit d'entrer ; 'Umar entra, et le Messager d'Allah ﷺ riait. 'Umar dit : "Qu'Allah te fasse rire toute ta vie, ô Messager d'Allah !" Le Prophète ﷺ dit : "Je m'étonne de celles qui étaient chez moi : dès qu'elles ont entendu ta voix, elles se sont précipitées derrière le rideau." 'Umar dit : "C'est toi qu'elles devraient davantage craindre, ô Messager d'Allah." Puis 'Umar dit : "Ô ennemies de vous-mêmes ! Vous me craignez, et vous ne craignez pas le Messager d'Allah ﷺ ?" Elles dirent : "Oui, tu es plus rude et plus dur que le Messager d'Allah ﷺ." Le Messager d'Allah ﷺ dit : "Assez, fils d'al-Khaṭṭāb ! Par Celui qui tient mon âme dans Sa main, jamais le diable ne t'a rencontré sur un chemin sans prendre un autre chemin que le tien." »*
+>
+> — **[Al-Bukhari (3683)]**
+
+Le Prophète ﷺ rit, les femmes s'enfuient, 'Umar gronde… et reçoit l'un des plus beaux éloges qu'un homme puisse entendre. Cette dureté qui faisait fuir le diable, d'où venait-elle, et comment l'islam l'a-t-il transformée ?
 
 ---
 
-## 📖 Introduction
+## 📋 Qui Était 'Umar ?
 
-Il était l'homme le plus **craint** de La Mecque.
-
-Il était l'ennemi **juré** de l'Islam.
-
-Il partit un jour pour **tuer** le Prophète ﷺ...
-
-Et il revint comme l'un de ses plus grands **défenseurs**.
-
-Son nom : **'Umar ibn al-Khaṭṭāb** — al-Fārūq, celui qui distingue le vrai du faux.
-
----
-
-## 📋 Fiche d'Identité
-
-| Information | Détail |
-|-------------|--------|
-| **Nom complet** | 'Umar ibn al-Khaṭṭāb ibn Nufayl al-Qurashī al-'Adawī |
-| **Surnom** | Abū Ḥafṣ |
-| **Titre** | Al-Fārūq (الفاروق) — Le Discernant |
-| **Naissance** | ~584 EC, La Mecque (13 ans après le Prophète ﷺ) |
-| **Conversion** | 6ème année de la Prophétie (616 EC) |
-| **Décès** | 23 H (644 EC), Médine — ~60 ans, assassiné |
-| **Califat** | 13-23 H (10 ans et 6 mois) |
-| **Épouses** | Zaynab, Umm Kulthūm bint 'Alī, et autres |
-| **Enfants** | 'Abdullāh, Ḥafṣa (épouse du Prophète ﷺ), 'Āṣim, et autres |
+| Information | Ce que disent les textes |
+|-------------|--------------------------|
+| **Nom** | 'Umar ibn al-Khaṭṭāb, Abū Ḥafṣ (titre de chapitre d'al-Bukhārī, *Ṣaḥīḥ*, éd. as-Sulṭāniyya, t. 5 p. 10) |
+| **Avant l'islam** | Il ligotait Sa'īd ibn Zayd parce qu'il était musulman (al-Bukhārī 3862) |
+| **Son islam** | *« Nous n'avons cessé d'être forts depuis que 'Umar est devenu musulman »* (Ibn Mas'ūd, al-Bukhārī 3863) |
+| **Son rang** | Le plus aimé des hommes du Prophète ﷺ après Abū Bakr (al-Bukhārī 3662) |
+| **Son âge à sa mort** | Soixante-trois ans (Muslim 2348) |
+| **Sa mort** | Poignardé pendant la prière de l'aube ; enterré auprès de ses deux compagnons (al-Bukhārī 3700) |
 
 ---
 
-## 🌅 Avant l'Islam : Le Guerrier Redoutable
+## 🔒 1. Celui qui Ligotait les Musulmans
 
-### Un Homme Imposant
+Des années plus tard, à la mosquée de Kūfa, Sa'īd ibn Zayd se souvenait de ce 'Umar-là :
 
-'Umar était un homme **physiquement impressionnant** :
+> **« وَاللَّهِ لَقَدْ رَأَيْتُنِي وَإِنَّ عُمَرَ لَمُوثِقِي عَلَى الإِسْلاَمِ قَبْلَ أَنْ يُسْلِمَ عُمَرُ »**
+>
+> *« Par Allah, je me revois : 'Umar me tenait ligoté à cause de l'islam, avant que 'Umar ne devienne musulman. »*
+>
+> — **[Al-Bukhari (3862)]**
 
-- **Grand et robuste** — il dépassait les autres d'une tête
-- **Marchait d'un pas ferme** — on l'entendait venir de loin
-- **Excellent cavalier** et lutteur
-- **Commerçant habile** et orateur éloquent
+Puis 'Umar devint musulman, et ce fut à son tour d'avoir peur. Son fils 'Abd Allāh raconte qu'il était chez lui, inquiet, quand al-'Āṣ ibn Wā'il vint le voir :
 
-> « Quand 'Umar marchait, c'était comme s'il était à cheval. Quand il parlait, c'était comme s'il commandait. »
-> — **Description des Arabes**
+> **« فَقَالَ لَهُ مَا بَالُكَ قَالَ زَعَمَ قَوْمُكَ أَنَّهُمْ سَيَقْتُلُونِي إِنْ أَسْلَمْتُ. قَالَ لاَ سَبِيلَ إِلَيْكَ. بَعْدَ أَنْ قَالَهَا أَمِنْتُ، فَخَرَجَ الْعَاصِ، فَلَقِيَ النَّاسَ قَدْ سَالَ بِهِمُ الْوَادِي فَقَالَ أَيْنَ تُرِيدُونَ فَقَالُوا نُرِيدُ هَذَا ابْنَ الْخَطَّابِ الَّذِي صَبَا. قَالَ لاَ سَبِيلَ إِلَيْهِ. فَكَرَّ النَّاسُ »**
+>
+> *« Il lui dit : "Qu'as-tu ?" Il dit : "Ton peuple prétend qu'ils vont me tuer parce que je suis devenu musulman." Il dit : "Ils n'ont aucun moyen de t'atteindre." Après qu'il eut dit cela, je me sentis en sécurité. Al-'Āṣ sortit et trouva les gens : la vallée en était pleine. Il dit : "Où allez-vous ?" Ils dirent : "Nous voulons ce fils d'al-Khaṭṭāb qui a changé de religion." Il dit : "Vous n'avez aucun moyen de l'atteindre." Et les gens s'en retournèrent. »*
+>
+> — **[Al-Bukhari (3864)]**
 
-### L'Ennemi de l'Islam
-
-Dans les premières années de l'Islam, 'Umar était un **persécuteur acharné** des musulmans :
-
-- Il **battait** les esclaves musulmans
-- Il **terrorisait** les convertis
-- Il était **convaincu** que l'Islam divisait les Arabes
-
-Son hostilité était si grande que les musulmans **le craignaient** plus que quiconque.
+'Abd Allāh ibn Mas'ūd résumait ce que ce jour changea : *« Nous n'avons cessé d'être forts depuis que 'Umar est devenu musulman »* (al-Bukhārī 3863).
 
 ---
 
-## ⚡ La Conversion Miraculeuse
+## 📖 2. Quand le Coran Descendait dans le Sens de 'Umar
 
-<div class="scene-box">
+'Umar réfléchissait, proposait, et plusieurs fois la Révélation alla dans le sens de son avis. Anas rapporte qu'il disait :
 
-**📜 Le Jour où Il Voulut Tuer le Prophète ﷺ**
+> **« وَافَقْتُ رَبِّي فِي ثَلاَثٍ، فَقُلْتُ يَا رَسُولَ اللَّهِ لَوِ اتَّخَذْنَا مِنْ مَقَامِ إِبْرَاهِيمَ مُصَلًّى فَنَزَلَتْ وَاتَّخِذُوا مِنْ مَقَامِ إِبْرَاهِيمَ مُصَلًّى وَآيَةُ الْحِجَابِ قُلْتُ يَا رَسُولَ اللَّهِ، لَوْ أَمَرْتَ نِسَاءَكَ أَنْ يَحْتَجِبْنَ، فَإِنَّهُ يُكَلِّمُهُنَّ الْبَرُّ وَالْفَاجِرُ. فَنَزَلَتْ آيَةُ الْحِجَابِ، وَاجْتَمَعَ نِسَاءُ النَّبِيِّ ﷺ فِي الْغَيْرَةِ عَلَيْهِ فَقُلْتُ لَهُنَّ عَسَى رَبُّهُ إِنْ طَلَّقَكُنَّ أَنْ يُبَدِّلَهُ أَزْوَاجًا خَيْرًا مِنْكُنَّ. فَنَزَلَتْ هَذِهِ الآيَةُ »**
+>
+> *« Je me suis trouvé d'accord avec mon Seigneur en trois choses. J'ai dit : "Ô Messager d'Allah, si nous prenions le lieu où se tint Abraham comme lieu de prière ?" Alors descendit : Adoptez donc pour lieu de prière, ce lieu où Abraham se tint debout. Et le verset du voile : j'ai dit : "Ô Messager d'Allah, si tu ordonnais à tes épouses de se voiler, car l'homme pieux et le pervers leur parlent." Alors descendit le verset du voile. Et les épouses du Prophète ﷺ s'unirent contre lui par jalousie ; je leur dis : S'Il vous répudie, il se peut que son Seigneur lui donne en échange des épouses meilleures que vous. Et ce verset descendit. »*
+>
+> — **[Al-Bukhari (402)]**
 
-*Un jour, 'Umar prit son épée et se dirigea vers le Prophète ﷺ avec l'intention de **le tuer**.*
+Les versets cités sont [Al-Baqarah : 125] et [At-Tahrim : 5]. Le Prophète ﷺ disait de lui :
 
-*En chemin, un homme lui dit :*
+> **« إِنَّ اللَّهَ جَعَلَ الْحَقَّ عَلَى لِسَانِ عُمَرَ وَقَلْبِهِ »**
+>
+> *« Allah a placé la vérité sur la langue de 'Umar et dans son cœur. »*
+>
+> — **[At-Tirmidhi (3682)]**
 
-**Un homme :** « Commence par ta propre famille ! Ta sœur Fāṭima et son mari Sa'īd ont embrassé l'Islam. »
-
-*Furieux, 'Umar changea de direction et se dirigea vers la maison de sa sœur.*
-
----
-
-**Chez Fāṭima**
-
-*En approchant, il entendit une récitation du Coran. Il entra violemment.*
-
-**'Umar :** « Qu'est-ce que j'entendais ?! »
-
-*Fāṭima cacha le feuillet. 'Umar la frappa si fort que du sang coula de son visage.*
-
-*Voyant le sang, quelque chose changea en lui...*
-
-**'Umar :** « Donne-moi ce feuillet. »
-
-**Fāṭima :** « Tu es impur. Purifie-toi d'abord. »
-
-*'Umar se purifia, puis lut...*
-
-</div>
-
-Ce qu'il lut était le début de **Sourate Ṭā-Hā** :
-
-> **﴿ طه ۝ مَا أَنزَلْنَا عَلَيْكَ الْقُرْآنَ لِتَشْقَىٰ ۝ إِلَّا تَذْكِرَةً لِّمَن يَخْشَىٰ ﴾**
-> "Ṭā-Hā. Nous n'avons pas fait descendre sur toi le Coran pour que tu sois malheureux, mais comme un rappel pour celui qui craint."
-> — **[Sourate Ṭā-Hā : 1-3]**
-
-### La Transformation
-
-<div class="scene-box">
-
-**📜 À Dār al-Arqam — La Conversion de 'Umar**
-
-*'Umar, le cœur transformé par les versets, dit :*
-
-**🟢 'Umar :** « **كَلَامٌ حَسَنٌ وَكَرِيمٌ! دُلُّونِي عَلَى مُحَمَّدٍ** — Quelle belle et noble parole ! Menez-moi à Muḥammad. »
-
-*Il alla à Dār al-Arqam où le Prophète ﷺ enseignait en secret. Quand il frappa à la porte, les Compagnons eurent peur. Mais Ḥamza dit : « Laissez-le entrer. »*
-
-*Le Prophète ﷺ le saisit par le col :*
-
-**Le Prophète ﷺ :** « Qu'est-ce qui t'amène, fils d'al-Khaṭṭāb ? »
-
-**🟢 'Umar :** « **أَشْهَدُ أَنْ لَا إِلَهَ إِلَّا اللهُ وَأَنَّكَ رَسُولُ اللهِ** »
-
-*Les musulmans crièrent **« Allāhu Akbar »** si fort que La Mecque entendit.*
-
-</div>
+> **« لَقَدْ كَانَ فِيمَا قَبْلَكُمْ مِنَ الأُمَمِ مُحَدَّثُونَ، فَإِنْ يَكُ فِي أُمَّتِي أَحَدٌ فَإِنَّهُ عُمَرُ »**
+>
+> *« Il y a eu, dans les communautés d'avant vous, des hommes inspirés. S'il y en a un dans ma communauté, c'est 'Umar. »*
+>
+> — **[Al-Bukhari (3689)]**
 
 ---
 
-## 🏆 Ses Accomplissements pour l'Islam
+## 🥛 3. Deux Rêves du Prophète ﷺ
 
-### 1. Le Premier à Prier Publiquement
+Le Prophète ﷺ vit 'Umar dans deux rêves, et en donna le sens :
 
-Avant 'Umar, les musulmans priaient **en secret**.
+> **« بَيْنَا أَنَا نَائِمٌ شَرِبْتُ ـ يَعْنِي اللَّبَنَ ـ حَتَّى أَنْظُرُ إِلَى الرِّيِّ يَجْرِي فِي ظُفُرِي أَوْ فِي أَظْفَارِي، ثُمَّ نَاوَلْتُ عُمَرَ . فَقَالُوا فَمَا أَوَّلْتَهُ قَالَ الْعِلْمَ »**
+>
+> *« "Pendant que je dormais, j'ai bu, c'est-à-dire du lait, au point de voir la fraîcheur couler dans mes ongles ; puis j'ai donné le reste à 'Umar." On lui dit : "Comment l'as-tu interprété ?" Il dit : "La science." »*
+>
+> — **[Al-Bukhari (3681)]**
 
-Après sa conversion, il dit :
-
-> « Par Allah, nous adorerons Allah **publiquement** ! »
-
-Il rassembla les musulmans et marcha avec eux jusqu'à la Ka'ba, Ḥamza à ses côtés.
-
-Ce jour-là, les Quraysh virent que l'Islam avait gagné en **force**.
-
-C'est ce jour-là que le Prophète ﷺ lui donna le titre de **al-Fārūq** — car sa conversion marqua la **distinction** entre la faiblesse et la force de l'Islam.
-
----
-
-### 2. Le Conquérant Juste
-
-Sous son califat, l'Islam s'étendit de manière **extraordinaire** :
-
-| Conquête | Année |
-|----------|-------|
-| **Syrie** (Damas, Jérusalem) | 15-16 H |
-| **Irak** (Ctésiphon, empire Perse) | 14-17 H |
-| **Égypte** ('Amr ibn al-'Āṣ) | 20 H |
-| **Perse** (empire entier) | 17-23 H |
-
-Mais ce qui distinguait 'Umar, c'était sa **justice** :
-
-> « Quand 'Umar entra à Jérusalem, il refusa de prier dans l'église du Saint-Sépulcre de peur que les musulmans ne la transforment en mosquée. »
-
-Il entra dans la ville **à pied**, tenant la bride de son chameau sur lequel était monté son serviteur — car ils avaient alterné.
-
-Le patriarche de Jérusalem dit :
-
-> « Voilà pourquoi vous avez vaincu. Vos rois marchent à pied. »
+> **« بَيْنَا أَنَا نَائِمٌ رَأَيْتُ النَّاسَ عُرِضُوا عَلَىَّ وَعَلَيْهِمْ قُمُصٌ، فَمِنْهَا مَا يَبْلُغُ الثَّدْىَ، وَمِنْهَا مَا يَبْلُغُ دُونَ ذَلِكَ، وَعُرِضَ عَلَىَّ عُمَرُ وَعَلَيْهِ قَمِيصٌ اجْتَرَّهُ . قَالُوا فَمَا أَوَّلْتَهُ يَا رَسُولَ اللَّهِ قَالَ الدِّينَ »**
+>
+> *« "Pendant que je dormais, j'ai vu les gens qu'on me présentait, vêtus de chemises : certaines arrivaient à la poitrine, d'autres plus bas. Et on me présenta 'Umar, vêtu d'une chemise qu'il traînait derrière lui." Ils dirent : "Comment l'as-tu interprété, ô Messager d'Allah ?" Il dit : "La religion." »*
+>
+> — **[Al-Bukhari (3691)]**
 
 ---
 
-### 3. Le Fondateur de l'État
+## ⚖️ 4. Le Calife qui S'Arrêtait Devant le Livre d'Allah
 
-'Umar créa les institutions fondamentales du califat islamique :
+Devenu calife, 'Umar s'entourait des lecteurs du Coran, jeunes ou âgés. Un jour, 'Uyayna ibn Ḥiṣn obtint d'entrer chez lui. Ibn 'Abbās raconte :
 
-| Institution | Description |
-|-------------|-------------|
-| **Le Dīwān** | Registre des soldats et des pensions |
-| **Le calendrier Hijrī** | Début de l'ère islamique |
-| **Les provinces** | Division administrative avec gouverneurs |
-| **Bayt al-Māl** | Trésor public |
-| **La justice** | Séparation entre pouvoir exécutif et judiciaire |
-| **La police** | Maintien de l'ordre dans les villes |
+> **« فَلَمَّا دَخَلَ عَلَيْهِ قَالَ هِيْ يَا ابْنَ الْخَطَّابِ، فَوَاللَّهِ مَا تُعْطِينَا الْجَزْلَ، وَلاَ تَحْكُمُ بَيْنَنَا بِالْعَدْلِ. فَغَضِبَ عُمَرُ حَتَّى هَمَّ بِهِ، فَقَالَ لَهُ الْحُرُّ يَا أَمِيرَ الْمُؤْمِنِينَ إِنَّ اللَّهَ تَعَالَى قَالَ لِنَبِيِّهِ ﷺ خُذِ الْعَفْوَ وَأْمُرْ بِالْعُرْفِ وَأَعْرِضْ عَنِ الْجَاهِلِينَ وَإِنَّ هَذَا مِنَ الْجَاهِلِينَ. وَاللَّهِ مَا جَاوَزَهَا عُمَرُ حِينَ تَلاَهَا عَلَيْهِ، وَكَانَ وَقَّافًا عِنْدَ كِتَابِ اللَّهِ »**
+>
+> *« Quand il entra, il dit : "Holà, fils d'al-Khaṭṭāb ! Par Allah, tu ne nous donnes pas largement, et tu ne juges pas entre nous avec justice." 'Umar se mit en colère, au point de vouloir le frapper. Al-Ḥurr ibn Qays lui dit : "Ô Commandeur des croyants, Allah le Très-Haut a dit à Son Prophète ﷺ : Accepte ce qu'on t'offre de raisonnable, commande ce qui est convenable et éloigne-toi des ignorants. Et celui-ci est des ignorants." Par Allah, 'Umar n'alla pas au-delà quand il le lui récita : il s'arrêtait net devant le Livre d'Allah. »*
+>
+> — **[Al-Bukhari (4642)]**
 
----
+Le verset récité est [Al-A'raf : 199]. Cet homme dur obéissait au texte sans discuter, et il ne faisait rien sans modèle. Devant la Pierre noire, il dit :
 
-### 4. Le Serviteur du Peuple
+> **« إِنِّي أَعْلَمُ أَنَّكَ حَجَرٌ لاَ تَضُرُّ وَلاَ تَنْفَعُ، وَلَوْلاَ أَنِّي رَأَيْتُ النَّبِيَّ ﷺ يُقَبِّلُكَ مَا قَبَّلْتُكَ »**
+>
+> *« Je sais que tu n'es qu'une pierre, tu ne nuis ni ne profites. Si je n'avais pas vu le Prophète ﷺ t'embrasser, je ne t'aurais pas embrassée. »*
+>
+> — **[Al-Bukhari (1597)]**
 
-'Umar patrouillait **la nuit** dans les rues de Médine, vérifiant que personne n'avait faim.
-
-Une nuit, il trouva une femme avec des enfants qui pleuraient. Elle faisait bouillir de l'eau avec des pierres pour leur faire croire qu'elle préparait à manger.
-
-'Umar **courut** jusqu'au Bayt al-Māl, mit un sac de farine sur son dos.
-
-Son serviteur dit : *« Laisse-moi le porter, ô Commandeur des Croyants. »*
-
-'Umar répondit :
-
-> **« أَأَنْتَ تَحْمِلُ وِزْرِي يَوْمَ الْقِيَامَةِ؟ »**
-> "Est-ce toi qui porteras mes péchés le Jour du Jugement ?"
+Et il pensait aux plus faibles. Quelques jours avant d'être frappé, il dit à deux de ses gouverneurs : *« Si Allah me garde en vie, je laisserai les veuves des gens de l'Irak sans plus jamais avoir besoin d'un homme après moi »* (al-Bukhārī 3700).
 
 ---
 
-## 💬 Ses Paroles Célèbres
+## 🗡️ 5. L'Aube du Dernier Jour
 
-| Parole | Signification |
-|--------|---------------|
-| *« مَتَى اسْتَعْبَدْتُمُ النَّاسَ وَقَدْ وَلَدَتْهُمْ أُمَّهَاتُهُمْ أَحْرَارًا؟ »* | "Depuis quand avez-vous asservi les gens alors que leurs mères les ont enfantés libres ?" |
-| *« لَوْ عَثَرَتْ بَغْلَةٌ بِالْعِرَاقِ لَخَشِيتُ أَنْ يَسْأَلَنِي اللهُ عَنْهَا »* | "Si une mule trébuchait en Irak, je craindrais qu'Allah me demande des comptes" |
-| *« كُنَّا أَذَلَّ قَوْمٍ فَأَعَزَّنَا اللهُ بِالْإِسْلَامِ »* | "Nous étions le peuple le plus méprisé, puis Allah nous a honorés par l'Islam" |
-| *« حَاسِبُوا أَنْفُسَكُمْ قَبْلَ أَنْ تُحَاسَبُوا »* | "Jugez-vous vous-mêmes avant d'être jugés" |
+'Umar avait une invocation :
 
----
+> **« اللَّهُمَّ ارْزُقْنِي شَهَادَةً فِي سَبِيلِكَ، وَاجْعَلْ مَوْتِي فِي بَلَدِ رَسُولِكَ »**
+>
+> *« Ô Allah, accorde-moi le martyre dans Ton chemin, et fais que ma mort soit dans la ville de Ton Messager ﷺ. »*
+>
+> — **[Al-Bukhari (1890)]**
 
-## 🔗 Sa Relation avec le Prophète ﷺ
+Elle fut exaucée. 'Amr ibn Maymūn était dans les rangs ce matin-là :
 
-### Les Accords avec 'Umar
+> **« إِنِّي لَقَائِمٌ مَا بَيْنِي وَبَيْنَهُ إِلاَّ عَبْدُ اللَّهِ بْنُ عَبَّاسٍ غَدَاةَ أُصِيبَ، وَكَانَ إِذَا مَرَّ بَيْنَ الصَّفَّيْنِ قَالَ اسْتَوُوا. حَتَّى إِذَا لَمْ يَرَ فِيهِنَّ خَلَلاً تَقَدَّمَ فَكَبَّرَ، وَرُبَّمَا قَرَأَ سُورَةَ يُوسُفَ، أَوِ النَّحْلَ، أَوْ نَحْوَ ذَلِكَ، فِي الرَّكْعَةِ الأُولَى حَتَّى يَجْتَمِعَ النَّاسُ، فَمَا هُوَ إِلاَّ أَنْ كَبَّرَ فَسَمِعْتُهُ يَقُولُ قَتَلَنِي ـ أَوْ أَكَلَنِي ـ الْكَلْبُ. حِينَ طَعَنَهُ، فَطَارَ الْعِلْجُ بِسِكِّينٍ ذَاتِ طَرَفَيْنِ لاَ يَمُرُّ عَلَى أَحَدٍ يَمِينًا وَلاَ شِمَالاً إِلاَّ طَعَنَهُ حَتَّى طَعَنَ ثَلاَثَةَ عَشَرَ رَجُلاً، مَاتَ مِنْهُمْ سَبْعَةٌ »**
+>
+> *« J'étais debout, et il n'y avait entre lui et moi que 'Abd Allāh ibn 'Abbās, le matin où il fut frappé. Quand il passait entre les rangs, il disait : "Alignez-vous." Quand il n'y voyait plus aucun vide, il s'avançait et disait le takbīr ; parfois il récitait la sourate Yūsuf, ou an-Naḥl, ou une sourate semblable, dans la première unité, pour que les gens aient le temps d'arriver. À peine eut-il dit le takbīr que je l'entendis dire : "Le chien m'a tué", ou "m'a dévoré", au moment où il le poignarda. L'étranger s'enfuit avec un couteau à deux lames, frappant à droite et à gauche tous ceux qu'il croisait, jusqu'à en frapper treize, dont sept moururent. »*
+>
+> — **[Al-Bukhari (3700)]**
 
-À plusieurs reprises, Allah révéla des versets **en accord** avec l'avis de 'Umar :
+On le porta chez lui. Un jeune homme vint le consoler en rappelant sa compagnie du Prophète ﷺ, son ancienneté en islam, sa justice et son martyre. 'Umar répondit : *« J'aimerais que cela s'équilibre, ni contre moi ni pour moi. »* Et quand le jeune homme se retourna, son pagne traînait par terre. 'Umar le rappela : *« Mon neveu, relève ton vêtement : c'est plus propre pour ton vêtement, et plus pieux envers ton Seigneur »* (al-Bukhārī 3700). Même mourant, il ordonnait le bien.
 
-| Sujet | Ce que 'Umar dit | Ce qu'Allah révéla |
-|-------|------------------|-------------------|
-| Le voile | « Couvre tes épouses, ô Prophète » | Verset du Ḥijāb [Aḥzāb : 53] |
-| Maqām Ibrāhīm | « Et si on priait derrière le Maqām ? » | [Baqara : 125] |
-| Les captifs de Badr | « Il faut les exécuter » | Confirmation coranique |
+Il envoya son fils demander à 'Ā'isha la permission d'être enterré auprès de ses deux compagnons, en précisant : *« Ne dis pas Commandeur des croyants, car aujourd'hui je ne suis plus le chef des croyants »*. 'Ā'isha répondit : *« Je voulais cette place pour moi-même, mais aujourd'hui je la lui donne de préférence à moi »* (al-Bukhārī 3700). Ses dernières recommandations furent pour les autres :
 
-Le Prophète ﷺ dit :
+> **« وَأُوصِيهِ بِذِمَّةِ اللَّهِ وَذِمَّةِ رَسُولِهِ ﷺ أَنْ يُوفَى لَهُمْ بِعَهْدِهِمْ، وَأَنْ يُقَاتَلَ مِنْ وَرَائِهِمْ، وَلاَ يُكَلَّفُوا إِلاَّ طَاقَتَهُمْ »**
+>
+> *« Et je lui recommande ceux qui sont sous la protection d'Allah et de Son Messager ﷺ : que leur pacte soit respecté, qu'on combatte pour les défendre, et qu'on ne les charge pas au-delà de ce qu'ils peuvent. »*
+>
+> — **[Al-Bukhari (3700)]**
 
-> **« إِنَّ اللهَ جَعَلَ الْحَقَّ عَلَى لِسَانِ عُمَرَ وَقَلْبِهِ »**
-> "Allah a mis la vérité sur la langue et dans le cœur de 'Umar."
-> — **Tirmidhī**
-
-### Le Diable Fuit 'Umar
-
-> **« يَا ابْنَ الْخَطَّابِ، وَالَّذِي نَفْسِي بِيَدِهِ، مَا لَقِيَكَ الشَّيْطَانُ سَالِكًا فَجًّا قَطُّ إِلَّا سَلَكَ فَجًّا غَيْرَ فَجِّكَ »**
-> "Ô fils d'al-Khaṭṭāb ! Par Celui qui tient mon âme, jamais Satan ne t'a croisé dans un chemin sans emprunter un autre chemin."
-> — **Le Prophète ﷺ** [Bukhārī]
+Ibn 'Abbās, venu le réconforter, lui rappela qu'il avait accompagné le Prophète ﷺ et Abū Bakr, et qu'ils étaient morts satisfaits de lui. 'Umar répondit que c'était une faveur d'Allah, puis ajouta : *« Par Allah, si j'avais l'équivalent de la terre en or, je le donnerais pour me racheter du châtiment d'Allah avant de Le voir »* (al-Bukhārī 3692).
 
 ---
 
-## 😢 Son Martyre
+## 📚 Ce que Cette Leçon Nous Apprend
 
-### L'Assassinat
-
-<div class="scene-box">
-
-**🗡️ La Mosquée du Prophète — 26 Dhū al-Ḥijja 23 H, prière du Fajr**
-
-*'Umar se tenait debout, dirigeant les musulmans en prière. Dans les rangs, un esclave perse nommé **Abū Lu'lu'a** se glissa...*
-
-*Six coups de poignard. 'Umar tomba. On le porta chez lui.*
-
----
-
-*Avant de mourir, il ouvrit les yeux et demanda :*
-
-**🟢 'Umar :** « Qui m'a frappé ? »
-
-**Les présents :** « Abū Lu'lu'a. »
-
-*Le visage de 'Umar s'apaisa et il dit :*
-
-**🟢 'Umar :** « **الْحَمْدُ لِلَّهِ الَّذِي لَمْ يَجْعَلْ مِيتَتِي بِيَدِ رَجُلٍ يَدَّعِي الْإِسْلَامَ** — Louange à Allah qui n'a pas fait que ma mort soit de la main d'un homme se réclamant de l'Islam. »
-
-</div>
-
-### Ses Dernières Paroles
-
-<div class="scene-box">
-
-**💔 Dans la Maison de 'Umar — Ses Derniers Instants**
-
-*'Umar regarda son fils 'Abdullāh et dit :*
-
-**🟢 'Umar :** « Va chez 'Ā'isha et demande-lui si je peux être enterré à côté de mon Compagnon (le Prophète ﷺ) et Abū Bakr. »
-
-*'Abdullāh alla chez 'Ā'isha. Elle accepta en pleurant :*
-
-**'Ā'isha :** « Je voulais cette place pour moi, mais je la donne à 'Umar. »
-
-</div>
+| Leçon | Le texte |
+|-------|----------|
+| 🔄 **Personne n'est trop loin** | Celui qui ligotait les musulmans devint leur force (al-Bukhārī 3862, 3863) |
+| 📖 **S'arrêter devant le texte** | *« Il s'arrêtait net devant le Livre d'Allah »* (al-Bukhārī 4642) |
+| 🕋 **Suivre plutôt qu'inventer** | *« Si je n'avais pas vu le Prophète ﷺ t'embrasser… »* (al-Bukhārī 1597) |
+| 🤲 **Penser aux faibles** | Les veuves de l'Irak, et ceux qui sont sous protection (al-Bukhārī 3700) |
+| 🗣️ **Ordonner le bien jusqu'au bout** | *« Relève ton vêtement »* (al-Bukhārī 3700) |
+| 😟 **Craindre malgré ses œuvres** | *« Ni contre moi ni pour moi »* (al-Bukhārī 3700) |
 
 ---
 
-## 💎 Leçons à Retenir
+## 💭 Réflexion
 
-### 1. Personne N'est Trop Loin de la Guidance
-
-Imaginez : l'homme qui sortit pour **tuer** le Prophète ﷺ devint le **plus grand calife** de l'Islam.
-
-Quand vous voyez quelqu'un loin d'Allah, rappelez-vous 'Umar. **La guidance appartient à Allah seul.**
-
-### 2. La Force a Besoin de Direction
-
-'Umar ne perdit pas sa force en devenant musulman — il la **canalisa dans la bonne direction**.
-
-La force n'est pas un défaut. Le défaut, c'est de l'utiliser contre la vérité.
-
-### 3. Le Pouvoir N'est Pas le Confort
-
-Calife sur la moitié du monde connu — et pourtant :
-- Il portait des **vêtements rapiécés**
-- Il mangeait du **pain d'orge et des dattes**
-- Il patrouillait **la nuit** pour nourrir les pauvres lui-même
-
-**Le vrai pouvoir est une responsabilité, pas un privilège.**
-
-### 4. La Justice Ne Connaît Pas les Visages
-
-Il punit son propre fils pour avoir bu de l'alcool. Il destitua des gouverneurs qui opprimaient.
-
-Il suivait la parole du Prophète ﷺ : « Si Fāṭima fille de Muḥammad volait, je lui couperais la main. » [al-Bukhārī 3475, Muslim 1688]
-
-**La justice n'a pas d'exceptions.**
-
-### 5. Le Poids de la Charge
-
-« Si une mule trébuche en Irak, je crains qu'Allah me demande : Pourquoi n'as-tu pas réparé la route ? »
-
-Ressentons-nous ce poids face à nos responsabilités ?
+On rappela à 'Umar un verset, et sa colère tomba d'un coup. Et vous, quand on vous rappelle un verset ou un hadith au milieu d'une dispute, est-ce que vous vous arrêtez, ou est-ce que vous cherchez à avoir le dernier mot ?
 
 ---
 
-## 📊 Résumé
-
-| Aspect | 'Umar ibn al-Khaṭṭāb |
-|--------|---------------------|
-| **Titre** | Al-Fārūq — Le Discernant |
-| **Avant** | Ennemi juré de l'Islam |
-| **Après** | Pilier de la Umma, 2ème Calife |
-| **Califat** | 10 ans — conquêtes + justice + administration |
-| **Style** | Sévère mais juste, humble malgré le pouvoir |
-| **Fin** | Martyr, assassiné pendant la prière |
-| **Leçon** | Transformation + force + humilité + justice |
-
----
-
-## 📚 Sources
+## 📚 Sources et Références
 
 | Ouvrage | Auteur |
 |---------|--------|
-| *Ṣaḥīḥ al-Bukhārī* | Al-Bukhārī |
-| *Ṣaḥīḥ Muslim* | Muslim |
-| *Sīra Ibn Hishām* | Ibn Hishām |
-| *Siyar A'lām an-Nubalā'* | Adh-Dhahabī |
-| *Al-Bidāya wa-n-Nihāya* | Ibn Kathīr |
-| *Tārīkh al-Khulafā'* | As-Suyūṭī |
-| *Manāqib Amīr al-Mu'minīn* | Ibn al-Jawzī |
+| **Sahih Al-Bukhari** — n° 402, 1597, 1890, 3662, 3681, 3683, 3689, 3691, 3692, 3700, 3862, 3863, 3864 et 4642 ; titre de chapitre (éd. as-Sulṭāniyya, t. 5 p. 10) | Imam Al-Bukhari |
+| **Sahih Muslim** — n° 2348 | Imam Muslim |
+| **Jami' At-Tirmidhi** — n° 3682 | Imam At-Tirmidhi |
+
+> 💡 **D'où viennent ces paroles ?** Chaque récit de cette leçon vient du Coran ou des recueils de hadiths, avec son numéro ; le nom de 'Umar vient d'un titre de chapitre d'al-Bukhārī. Nous avons retiré ce qui ne vient que des livres de Sîra et d'histoire, sans chaîne authentique : le récit de sa conversion chez sa sœur, la feuille de Ṭā-Hā et la maison d'al-Arqam, la prière publique autour de la Ka'ba, le titre d'al-Fārūq donné ce jour-là, son entrée à Jérusalem, le sac de farine porté la nuit, les dates, et des paroles qu'on lui prête sans référence (« Depuis quand avez-vous asservi les gens… », « Si une mule trébuchait en Irak… », « Jugez-vous vous-mêmes… »). Les conquêtes et l'organisation de l'État sous son califat sont racontées par les livres d'histoire : nous ne les avons pas reprises ici. Pour aller plus loin, étudiez la vie des Compagnons auprès d'un maître : rapprochez-vous des savants et des enseignants de confiance de votre ville, et posez-leur vos questions. ﴿ Demandez donc aux gens du rappel si vous ne savez pas ﴾ [An-Nahl : 43]
 
 ---
 
 **والله أعلم**
-
-**رَبِّ زِدْنِي عِلْمًا — « Ô mon Seigneur, augmente ma science »**
-`;
+`
