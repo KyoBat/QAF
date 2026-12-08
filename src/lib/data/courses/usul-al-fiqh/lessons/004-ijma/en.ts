@@ -1,328 +1,168 @@
 /**
- * Usul al-Fiqh - Lesson 004: Ijma (Consensus)
- * English content - Immersive version
+ * Usul al-Fiqh - Lesson 004: Consensus (Ijmā')
+ * English content: authentic opening scene, definitions quoted from their source
  */
 
-export const contentEn = `# 🤝 Ijma — The Binding Consensus
+export const contentEn = `# 🤝 Consensus (Ijmā') — The Third Source
 
-> **The Prophet ﷺ said:**
->
-> **"My Ummah will not unite upon error."**
->
-> — **[At-Tirmidhi and Ibn Majah]**
+> Medina, after the death of the Prophet ﷺ. Abū Bakr is caliph, and part of the Arabs have renounced the faith. Abū Bakr wants to fight them. 'Umar objects: *"How can you fight the people, when the Messenger of Allah ﷺ said: 'I have been commanded to fight the people until they say: there is no god but Allah; whoever says it has protected his wealth and his life from me, except by its right'?"* Abū Bakr replies: *"By Allah, I will fight whoever separates prayer from zakah, for zakah is the right due on wealth. By Allah, if they withheld from me a young goat that they used to give to the Messenger of Allah ﷺ, I would fight them for withholding it."* 'Umar then said: *"By Allah, it was nothing but that Allah had opened Abū Bakr's chest to this fight, and I knew that it was the truth."* (al-Bukhārī 1399-1400; Muslim 20)
+
+Two great Companions begin in disagreement. They end in agreement, not because one gave in to the other, but because a proof convinced. That is how a consensus is built: on a proof, not on a vote.
 
 ---
 
-## 📖 Introduction
+## 📖 Definition of Consensus
 
-### 📜 Scene: Saqifa of Bani Sa'idah
+### According to al-Juwaynī
 
-> **Medina, 11 AH, the day the Prophet ﷺ passed away...**
+> **« الإجماع : اتفاق علماء العصر على حكم الحادثة »**
 >
-> The Companions gathered at **Saqifa Bani Sa'idah** to choose a successor.
+> *"Consensus is the agreement of the scholars of an era on the ruling of a case."*
 >
-> The Ansar said: *"A leader from us and a leader from you!"*
->
-> Then **Abu Bakr** — may Allah be pleased with him — said:
->
-> **"The Arabs will not accept except a leader from Quraysh. We are the leaders, and you are the ministers."**
->
-> **Omar** — may Allah be pleased with him — said:
->
-> *"Extend your hand, O Abu Bakr!"*
->
-> All the Companions agreed on the pledge to Abu Bakr...
+> — al-Juwaynī, *al-Waraqāt*
 
-> 🎯 **This is Ijma — the consensus of the Companions on a single matter!**
+He immediately specifies: *"By 'scholars' we mean the jurists; by 'case', a case pertaining to the Law."*
 
----
-
-### 📜 Scene: The Power of Consensus
-
-> **Ali ibn Abi Talib** — may Allah be pleased with him — said:
->
-> *"When Abu Bakr was given the pledge, and the people agreed upon it, I was the first to give him the pledge."*
-
-> 💡 **Consensus = the Ummah uniting on the truth!**
-
----
-
-## 📖 Definition of Ijma
-
-### The Technical Definition
-
-> **Ijma**: The agreement of the mujtahids from the Ummah of Muhammad ﷺ, after his death, on a legal ruling in a particular era.
-
-### Elements of the Definition
+### The elements of the definition
 
 | Element | Explanation |
 |---------|-------------|
-| 🤝 Agreement | All agree, not just a majority |
-| 👨‍🎓 The mujtahids | Scholars capable of ijtihad |
-| 🕌 From the Ummah | Not from other religions |
-| ⏰ After his death | During his life, the reference was revelation |
-| ⚖️ On a legal ruling | Doctrinal or practical |
-| 📅 In an era | May differ from one era to another |
+| 🎓 **The scholars** | The jurists, not people in general |
+| ⏰ **Of an era** | Those living at the same time |
+| 🤝 **The agreement** | All of them, not a majority |
+| ⚖️ **On the ruling of a case** | A question of the Law |
 
 ---
 
-## ⚖️ Authority of Ijma
+## ⚖️ The Authority of Consensus
 
-### Position
+### In the Qur'an
 
-| Order | Evidence |
-|-------|----------|
-| 1️⃣ | The Quran |
-| 2️⃣ | The Sunnah |
-| 3️⃣ | **Ijma** |
-| 4️⃣ | Qiyas |
-
-### Proofs
-
-#### From the Quran
-
-> **﴿ And whoever opposes the Messenger after guidance has become clear to him and follows other than the way of the believers - We will give him what he has taken and drive him into Hell ﴾**
+> **﴿ وَمَنْ يُشَاقِقِ الرَّسُولَ مِنْ بَعْدِ مَا تَبَيَّنَ لَهُ الْهُدَىٰ وَيَتَّبِعْ غَيْرَ سَبِيلِ الْمُؤْمِنِينَ نُوَلِّهِ مَا تَوَلَّىٰ وَنُصْلِهِ جَهَنَّمَ ﴾**
 >
-> — **[An-Nisa: 115]**
-
-> 💡 **"The way of the believers" = their consensus!**
-
-#### From the Sunnah
-
-> **"My Ummah will not unite upon error."**
+> *"And whoever opposes the Messenger after guidance has become clear to him and follows other than the way of the believers - We will give him what he has taken and drive him into Hell"*
 >
-> — **[At-Tirmidhi and Ibn Majah]**
+> — **[An-Nisa : 115]**
 
----
+The verse threatens whoever follows *"other than the way of the believers"*: the common way of the believers therefore has value.
 
-## 📊 Types of Ijma
+### Ash-Shāfi'ī's reasoning
 
-### By Manner of Expression
+In *ar-Risāla*, ash-Shāfi'ī explains why the command to "stay with the community" can only mean its agreement on the lawful and the unlawful. The bodies of the Muslims are scattered across the lands; no one can "stay" with all of them; so only one meaning remains:
 
-| Type | Definition | Status |
-|------|------------|--------|
-| 🗣️ Explicit (Sarih) | Scholars express their opinions | Strongest |
-| 🤫 Tacit (Sukuti) | Some speak, others remain silent | Differed upon |
-
-### Example of Tacit Ijma
-
-> **Abu Bakr** — may Allah be pleased with him — ruled on the grandmother's inheritance (one-sixth), and no one objected.
-
-### By Era
-
-| Type | Definition | Status |
-|------|------------|--------|
-| ⭐ Consensus of the Companions | In the Companions' era | Agreed upon as proof |
-| 📖 Consensus of later scholars | After the Companions | Also proof according to majority |
-
----
-
-## 🔗 Conditions of Ijma
-
-### For It to Be Valid
-
-| Condition | Explanation |
-|-----------|-------------|
-| 🤝 Agreement of all | One disagreement nullifies |
-| 👨‍🎓 From the mujtahids | The common person's opinion doesn't count |
-| ⏰ Passage of time | Until all have expressed their opinion |
-| 🔒 On a legal matter | Not on linguistic or worldly matters |
-
-### What Invalidates Ijma?
-
-| Invalidator | Explanation |
-|-------------|-------------|
-| ❌ One dissent | Even from one scholar |
-| ❌ Later discovery of disagreement | The ijma is nullified |
-| ❌ Before the era ends | No one has died yet |
-
----
-
-## 📜 Story: Consensus on Compiling the Quran
-
-### The Cause
-
-> After the Battle of Yamama, many huffadh (memorizers) were martyred.
+> **« ومن قال بما تقول به جماعة المسلمين فقد لزم جماعتهم، ومن خالف ما تقول به جماعة المسلمين فقد خالف جماعتهم التي أمر بلزومها، وإنما تكون الغفلة في الفرقة، فأما الجماعة فلا يمكن فيها كافة غفلة عن معنى كتاب ولا سنة ولا قياس إن شاء الله »**
 >
-> **Omar** — may Allah be pleased with him — suggested to Abu Bakr:
+> *"Whoever says what the community of Muslims says has stayed with it; whoever opposes what it says has opposed the community he was commanded to stay with. Heedlessness lies in division; as for the community as a whole, it cannot be entirely heedless of the meaning of a text of the Book, a sunna or an analogy, if Allah wills."*
 >
-> *"I fear that many Quran reciters will be martyred in battles. We should compile the Quran."*
+> — ash-Shāfi'ī, *ar-Risāla* (§ 1319-1320)
 
-### The Hesitation
+### Al-Bukhārī's chapter title
 
-> Abu Bakr hesitated: *"How can I do something the Prophet ﷺ did not do?"*
+In his book "Holding Fast to the Book and the Sunna", al-Bukhārī placed a chapter entitled:
 
-### The Consensus
-
-> Omar continued to discuss with him until Allah opened his heart.
+> **« بَابُ قَوْلِ النَّبِيِّ ﷺ : لَا تَزَالُ طَائِفَةٌ مِنْ أُمَّتِي ظَاهِرِينَ عَلَى الْحَقِّ… وَهُمْ أَهْلُ الْعِلْمِ »**
 >
-> All the Companions agreed on the compilation...
-
-> 🎯 **This is a famous consensus on a matter of general benefit!**
+> *"Chapter on the saying of the Prophet ﷺ: 'A group of my community will not cease to prevail upon the truth'… and they are the people of knowledge."*
+>
+> — **[Sahih al-Bukhari, book "al-I'tiṣām", before no. 7311]**
 
 ---
 
-## 📜 Examples of Ijma
+## 📊 What al-Juwaynī Specifies
 
-### In Worship
+Al-Juwaynī sums up the rules of consensus in a few lines (*al-Waraqāt*):
 
-| Ruling | Consensus |
-|--------|-----------|
-| 🕌 Five daily prayers | Agreed upon |
-| 🌙 Fasting Ramadan | Agreed upon |
-| 💰 Zakat on gold and silver | Agreed upon |
-| 🕋 Obligation of Hajj | Agreed upon |
-
-### In Transactions
-
-| Ruling | Consensus |
-|--------|-----------|
-| 💰 Riba is forbidden | Agreed upon |
-| 🍺 Wine is forbidden | Agreed upon |
-| 📜 Validity of sales | Agreed upon |
-| 👫 Validity of marriage | Agreed upon |
-
-### In Aqeedah
-
-| Ruling | Consensus |
-|--------|-----------|
-| 🕋 Tawhid | Agreed upon |
-| 📖 Obligation to follow the Prophet ﷺ | Agreed upon |
-| ⏳ Resurrection | Agreed upon |
+| Rule | Al-Juwaynī's text |
+|------|-------------------|
+| 🕌 **It binds later eras** | *"Consensus is a proof for the following era, and for any era whatsoever"* |
+| ⏳ **No need to wait for its authors to die** | *"It is not required that the era come to an end, according to the correct view"* |
+| 🗣️ **It forms through word or act** | *"Consensus is valid through their word, their act, the word of some or the act of some, when it spreads and the others remain silent"* |
+| 👤 **A single Companion is not enough** | *"The word of a single Companion is not a proof against the others, according to the new view"* (ash-Shāfi'ī's new view) |
 
 ---
 
-## ⚠️ Ijma Is Not
+## 📊 Two Forms of Consensus
 
-### What Is Not Ijma?
+### 1️⃣ Explicit consensus
 
-| Misconception | Clarification |
-|---------------|---------------|
-| ❌ Majority opinion | Majority is not consensus |
-| ❌ One school's opinion | Must include all mujtahids |
-| ❌ A scholar's saying "by ijma" | Must be verified |
-| ❌ Common practice | Custom is not ijma |
+Each one states his position, and all of them agree.
 
-### Verify Before Saying "Ijma"!
+### 2️⃣ "Silent" consensus (*sukūtī*)
 
-> **Imam Ahmad** — may Allah have mercy on him — said:
+A scholar gives a view, the view spreads, and the others remain silent. The scholars differ:
+
+| Position | Source |
+|----------|--------|
+| 🟢 **It is a consensus** | Al-Juwaynī: it is valid *"when it spreads and the others remain silent"* (*al-Waraqāt*) |
+| 🔴 **No view is ascribed to the one who is silent** | Ash-Shāfi'ī: **« لا ينسب إلى ساكت قول قائل ولا عمل عامل، إنما ينسب إلى كل قوله وعمله »** — *"No one's word or act is ascribed to someone who is silent; to each is ascribed only his own word and his own act."* And he adds: *"This shows that many claimed consensuses on particular rulings are not what those who claim them say."* (*Ikhtilāf al-Ḥadīth*) |
+
+> 💡 Ash-Shāfi'ī warns: people often claim consensus too quickly.
+
+---
+
+## 📜 The Knowledge No One May Ignore
+
+Ash-Shāfi'ī distinguishes two kinds of knowledge. The first is that which *"no sane adult may be ignorant of"*:
+
+> **« مثل الصلوات الخمس، وأن لله على الناس صوم شهر رمضان، وحج البيت إذا استطاعوه، وزكاة في أموالهم، وأنه حرم عليهم الزنا والقتل والسرقة والخمر »**
 >
-> **"Whoever claims ijma is lying. How does he know people didn't differ?"**
+> *"Such as the five prayers; that Allah has imposed on people the fast of the month of Ramadan, pilgrimage to the House if they are able, and a zakah on their wealth; and that He has forbidden them fornication, murder, theft and wine."*
+>
+> — ash-Shāfi'ī, *ar-Risāla* (§ 963)
 
-> 💡 **This is a warning against hastily claiming ijma!**
+He explains that this knowledge is both written in the Book of Allah and known to all Muslims, who pass it on from generation to generation *"without disputing what they report of it"* (§ 964).
+
+| Example | What it rests on |
+|---------|------------------|
+| 🕌 The five prayers | The Book, and transmission by all Muslims |
+| 🌙 The fast of Ramadan | The Book, and transmission by all Muslims |
+| 🍷 The prohibition of wine | The Book, and transmission by all Muslims |
 
 ---
 
-## 🎯 Contemporary Cases
+## 🎯 Exercise: Is There Consensus?
 
-### 📱 Case 1: Claiming Consensus on Digital Currency
+### Situation 1: The view of a single Companion
 
-> **Situation**: Someone claims there is "ijma" that Bitcoin is haram.
-
-**❓ Is this ijma?**
+A Companion gives a view on a question; the position of the others is not known.
 
 <details>
-<summary>📜 Click for answer</summary>
+<summary>📜 Click for the answer</summary>
 
-**Analysis:**
-
-| Element | Verification |
-|---------|--------------|
-| 🤝 Agreement of all? | No, there is disagreement |
-| 👨‍🎓 From the mujtahids? | Many haven't ruled |
-| ⏰ Passage of time? | It's a new matter |
-
-> 💡 **There is no consensus on Bitcoin yet! Scholars differ.**
+**No consensus.** According to al-Juwaynī, *"the word of a single Companion is not a proof against the others"* (ash-Shāfi'ī's new view). And ash-Shāfi'ī refuses to ascribe to others a view they did not express (*Ikhtilāf al-Ḥadīth*).
 
 </details>
 
----
+### Situation 2: A widespread view, and the silence of the others
 
-### 🏦 Case 2: Conventional Bank Interest
-
-> **Situation**: Someone claims there is consensus that bank interest is riba.
-
-**❓ Is this correct?**
+A scholar decides a question; his view spreads; no other scholar opposes it.
 
 <details>
-<summary>📜 Click for answer</summary>
+<summary>📜 Click for the answer</summary>
 
-**Scholarly positions:**
-
-| View | Position |
-|------|----------|
-| 🔴 Majority | It is riba, there is near-consensus |
-| 🟡 Some | Disagreed, but are few |
-| ⚖️ Result | There is near-consensus, but not absolute |
-
-> 💡 **The vast majority confirms prohibition, even if there is some disagreement!**
+**The scholars differ.** Al-Juwaynī sees it as a valid consensus (*al-Waraqāt*); ash-Shāfi'ī replies that no word is ascribed to the one who is silent (*Ikhtilāf al-Ḥadīth*).
 
 </details>
 
----
+### Situation 3: A scholar of a later era
 
-### 🕌 Case 3: Women Leading Prayer
-
-> **Situation**: A woman leads mixed-gender Friday prayer.
-
-**❓ What about consensus here?**
+The scholars of an era agreed on a question; a scholar of the following era wants to say the opposite.
 
 <details>
-<summary>📜 Click for answer</summary>
+<summary>📜 Click for the answer</summary>
 
-**Scholarly consensus:**
-
-| Ruling | Source |
-|--------|--------|
-| 🔴 Prohibited | By consensus of the classical scholars |
-| 📜 Unanimously agreed | A woman cannot lead men in obligatory prayer |
-
-> 💡 **This is a clear consensus that hasn't changed!**
+**The consensus binds him.** Al-Juwaynī: *"Consensus is a proof for the following era, and for any era whatsoever"* (*al-Waraqāt*).
 
 </details>
 
----
+### Situation 4: The five prayers
 
-### 📚 Case 4: Consensus in Fiqhi Schools
-
-> **Situation**: A scholar from one school claims consensus, but other schools disagree.
-
-**❓ Is this ijma?**
+Someone claims that the number of obligatory prayers is debatable.
 
 <details>
-<summary>📜 Click for answer</summary>
+<summary>📜 Click for the answer</summary>
 
-**Important distinction:**
-
-| Claim | Reality |
-|-------|---------|
-| 🔵 "Ijma of Hanafis" | Consensus within the school |
-| 🟢 "Absolute Ijma" | Requires agreement of all schools |
-
-> 💡 **One school's consensus is not absolute ijma!**
-
-</details>
-
----
-
-### 🆕 Case 5: New Issues
-
-> **Situation**: Can there be ijma on contemporary issues?
-
-**❓ What is the ruling?**
-
-<details>
-<summary>📜 Click for answer</summary>
-
-**In principle, yes:**
-
-| Condition | Necessity |
-|-----------|-----------|
-| 🤝 Agreement of the mujtahids | Of the era |
-| ⏰ Sufficient time | For study |
-| 📊 Clear expression | From all |
-
-> 💡 **But practically, it is rare due to the number of scholars and communication!**
+**This is the knowledge no one may ignore.** Ash-Shāfi'ī names *"the five prayers"* first among what no sane adult may be ignorant of, written in the Book and transmitted by all Muslims without dispute (*ar-Risāla*, § 961-964).
 
 </details>
 
@@ -330,11 +170,7 @@ export const contentEn = `# 🤝 Ijma — The Binding Consensus
 
 ## 💭 Reflection
 
-> **Imam Ash-Shafi'i** — may Allah have mercy on him — said:
->
-> **"If scholars agree on something, it becomes the argument against those who come after them."**
-
-> 🎯 **Ijma is protection for the Ummah from error and deviation!**
+The disagreement between Abū Bakr and 'Umar lasted only as long as an exchange of proofs. 'Umar does not say: "I gave in", but: *"I knew that it was the truth."* Consensus does not erase reflection: it is its fruit.
 
 ---
 
@@ -342,10 +178,25 @@ export const contentEn = `# 🤝 Ijma — The Binding Consensus
 
 | Concept | Explanation |
 |---------|-------------|
-| 🎯 Definition | Agreement of the mujtahids on a legal ruling |
-| 📊 Position | Third source after Quran and Sunnah |
-| 📜 Proof | "My Ummah will not unite upon error" |
-| 📖 Types | Explicit and tacit |
-| ⚖️ Conditions | Agreement of all, from mujtahids, on a legal matter |
-| ⚠️ Caution | Verify before claiming ijma |
+| 🎯 Definition | The agreement of the scholars of an era on the ruling of a case (al-Juwaynī) |
+| ⚖️ Authority | ﴿ other than the way of the believers ﴾ [An-Nisa : 115]; the community as a whole cannot be heedless of the meaning of a text (ash-Shāfi'ī) |
+| 🕌 Scope | It binds later eras (al-Juwaynī) |
+| 🔇 Silent consensus | Accepted by al-Juwaynī, rejected by ash-Shāfi'ī |
+| 📜 Common knowledge | Five prayers, Ramadan, pilgrimage, zakah, major prohibitions (ash-Shāfi'ī) |
+
+---
+
+## 📚 Sources and References
+
+| Work | Author |
+|------|--------|
+| **Sahih Al-Bukhari** — no. 1399-1400, chapter before no. 7311 | Imam Al-Bukhari |
+| **Sahih Muslim** — no. 20 | Imam Muslim |
+| **Ar-Risāla** | ash-Shāfi'ī |
+| **Ikhtilāf al-Ḥadīth** | ash-Shāfi'ī |
+| **Al-Waraqāt** | Imām al-Ḥaramayn al-Juwaynī |
+
+---
+
+**والله أعلم**
 `;

@@ -1,361 +1,208 @@
 /**
- * Usul al-Fiqh - Lesson 003: The Sunnah
- * English content - Immersive version
+ * Usul al-Fiqh - Lesson 003: The Sunna
+ * English content: authentic opening scene, definitions quoted from their source
  */
 
-export const contentEn = `# 📜 The Sunnah — The Second Source of Legislation
+export const contentEn = `# 📜 The Sunna — The Second Source of Legislation
 
-> **﴿ And whatever the Messenger gives you - take it; and whatever he forbids you - abstain from it ﴾**
->
-> — **[Al-Hashr: 7]**
+> 'Abd Allāh ibn Mas'ūd declared cursed, among others, women who tattoo and women who get tattooed. The news reaches a woman of the Banū Asad, Umm Ya'qūb. She comes to him: *"I have read everything between the two covers of the Qur'an, and I did not find in it what you say."* Ibn Mas'ūd replies: *"Had you really read it, you would have found it. Have you not read: 'And whatever the Messenger has given you - take; and what he has forbidden you - refrain from'? — Yes. — Well, he forbade it."* (al-Bukhārī 4886; Muslim 2125)
 
----
-
-## 📖 Introduction
-
-### 📜 Scene: Mu'adh on His Way to Yemen
-
-> **Medina, 9 AH...**
->
-> The Prophet ﷺ appointed **Mu'adh ibn Jabal** — may Allah be pleased with him — as judge in Yemen.
->
-> Before his departure, the Prophet ﷺ asked him:
->
-> **"How will you judge when a case comes to you?"**
->
-> Mu'adh replied: *"I will judge by the Book of Allah."*
->
-> The Prophet ﷺ asked: **"And if you don't find it there?"**
->
-> Mu'adh replied: *"By the Sunnah of the Messenger of Allah."*
->
-> The Prophet ﷺ asked: **"And if you don't find it there?"**
->
-> Mu'adh replied: *"I will strive with my opinion and spare no effort."*
->
-> The Prophet ﷺ said:
->
-> **"Praise be to Allah who guided the messenger of the Messenger of Allah to what pleases the Messenger of Allah."**
-
-> ⚠️ **Important Note**: This hadith is famous among scholars for establishing the ranking of sources, though some hadith scholars have discussed its chain of transmission. But its meaning is confirmed by the practice of the Companions.
-
-> 🎯 **Thus the Sunnah was established as the second source of legislation!**
+Umm Ya'qūb was looking for the ruling in the Qur'an alone. Ibn Mas'ūd shows her that the Qur'an itself refers to the Sunna.
 
 ---
 
-### 📜 Scene: The Importance of the Sunnah
+## 📖 Definition of the Sunna
 
-> A man came to **Imran ibn Husayn** — may Allah be pleased with him — and said:
->
-> *"Tell us only about the Quran!"*
->
-> Imran replied:
->
-> **"You and your companions pray, where do you find in the Quran that Dhuhr is four rak'ahs, with silent recitation? Where do you find the tawaf around the Ka'bah seven times? Where do you find stoning the jamarat?"**
->
-> The man was silent.
->
-> Imran said:
->
-> **"This is the Sunnah! You cannot dispense with it!"**
+### What it includes
 
-> 🎯 **The Sunnah explains, clarifies, and specifies what is in the Quran!**
+Al-Juwaynī explains, in the chapter on the acts of the Prophet ﷺ (*al-Waraqāt*), that his words, his acts and what he approved are all proofs:
+
+> **« وإقرار صاحب الشريعة على القول الصادر من أحد هو قول صاحب الشريعة، وإقراره على الفعل كفعله »**
+>
+> *"The approval, by the Lawgiver, of a statement made by someone counts as his own statement, and his approval of an act counts as his own act."*
+>
+> — al-Juwaynī, *al-Waraqāt*
+
+| Category | Definition | Example |
+|----------|------------|---------|
+| 🗣️ **Qawliyya** (word) | What the Prophet ﷺ said | "A woman may not be combined with her paternal aunt, nor a woman with her maternal aunt" (al-Bukhārī 5109) |
+| 🤲 **Fi'liyya** (act) | What he did | His prayer, which he asked to be imitated: "Pray as you have seen me pray" (al-Bukhārī 631) |
+| 👁️ **Taqrīriyya** (approval) | What he saw or heard without disapproving of it | Khālid ibn al-Walīd ate a lizard while the Prophet ﷺ watched him (al-Bukhārī 5391) |
+
+### His acts: obligatory, recommended or permissible?
+
+Al-Juwaynī reports three views among his Shafi'i colleagues on an act done as devotion: it would be obligatory, recommended, or one refrains from deciding. An act not done as devotion indicates mere permissibility (*al-Waraqāt*). The verse he cites to show that his acts also concern his community, unless there is proof that they are specific to him:
+
+> **﴿ لَقَدْ كَانَ لَكُمْ فِي رَسُولِ اللَّهِ أُسْوَةٌ حَسَنَةٌ ﴾**
+>
+> *"There has certainly been for you in the Messenger of Allah an excellent pattern"*
+>
+> — **[Al-Ahzab : 21]**
 
 ---
 
-## 📖 Definition of the Sunnah
+## ⚖️ The Authority of the Sunna
 
-### The Technical Definition
+### In the Qur'an
 
-> **The Sunnah**: What is transmitted from the Prophet ﷺ of:
-> - **Statements** (what he said)
-> - **Actions** (what he did)
-> - **Approvals** (what was done in his presence without objection)
-> - **Characteristics** (his physical and moral descriptions)
+| Verse | What it establishes |
+|-------|---------------------|
+| ﴿ He who obeys the Messenger has obeyed Allah ﴾ [An-Nisa : 80] | Obeying the Prophet ﷺ is obeying Allah |
+| ﴿ And whatever the Messenger has given you - take; and what he has forbidden you - refrain from ﴾ [Al-Hashr : 7] | His commands and prohibitions are binding |
+| ﴿ obey Allah and obey the Messenger ﴾ [An-Nisa : 59] | The two obediences go together |
 
-### Types of Sunnah
+### In the Sunna
 
-| Type | Definition | Example |
-|------|------------|---------|
-| 🗣️ Statement | What the Prophet ﷺ said | "Actions are by intentions" |
-| 🚶 Action | What he did | His manner of praying |
-| ✅ Approval | What he approved | He saw dates being bartered and did not object |
-| 🌟 Characteristic | His descriptions | "The Prophet ﷺ was of medium height" |
+The Prophet ﷺ foretold that some would want to keep to the Qur'an alone:
 
----
-
-## ⚖️ Position of the Sunnah in Legislation
-
-### The Ranking
-
-| Order | Evidence |
-|-------|----------|
-| 1️⃣ | The Quran |
-| 2️⃣ | **The Sunnah** |
-| 3️⃣ | Ijma |
-| 4️⃣ | Qiyas |
-
-### The Proof
-
-> Allah says:
+> **« أَلاَ إِنِّي أُوتِيتُ الْكِتَابَ وَمِثْلَهُ مَعَهُ، أَلاَ يُوشِكُ رَجُلٌ شَبْعَانُ عَلَى أَرِيكَتِهِ يَقُولُ عَلَيْكُمْ بِهَذَا الْقُرْآنِ فَمَا وَجَدْتُمْ فِيهِ مِنْ حَلاَلٍ فَأَحِلُّوهُ وَمَا وَجَدْتُمْ فِيهِ مِنْ حَرَامٍ فَحَرِّمُوهُ »**
 >
-> **﴿ And obey Allah and obey the Messenger ﴾**
+> *"I have been given the Book, and its like along with it. Soon a man with a full stomach, on his couch, will say: 'Keep to this Qur'an: what you find in it to be lawful, treat as lawful, and what you find in it to be unlawful, treat as unlawful.'"*
 >
-> — **[An-Nisa: 59]**
+> — **[Abu Dawud (4604)]** — graded authentic by al-Albānī, al-Arna'ūṭ and Zubayr 'Alī Zay
 
-> And He says:
+And he said:
+
+> **« كُلُّ أُمَّتِي يَدْخُلُونَ الْجَنَّةَ إِلاَّ مَنْ أَبَى »** قَالُوا : يَا رَسُولَ اللَّهِ، وَمَنْ يَأْبَى؟ قَالَ : **« مَنْ أَطَاعَنِي دَخَلَ الْجَنَّةَ، وَمَنْ عَصَانِي فَقَدْ أَبَى »**
 >
-> **﴿ Whoever obeys the Messenger has obeyed Allah ﴾**
+> *"All of my community will enter Paradise, except the one who refuses." They asked: "O Messenger of Allah, who refuses?" He said: "Whoever obeys me enters Paradise, and whoever disobeys me has refused."*
 >
-> — **[An-Nisa: 80]**
+> — **[Al-Bukhari (7280)]**
 
 ---
 
-## 🔗 Relationship of the Sunnah to the Quran
+## 📊 The Relation Between the Sunna and the Qur'an
 
-### Types of Relationships
+Ash-Shāfi'ī writes in *ar-Risāla*: *"I know of no scholar who disputes that the sunnas of the Prophet are of three kinds; they are unanimous on two of them."* (§ 299)
 
-| Relationship | Definition | Example |
-|--------------|------------|---------|
-| 🔍 Explaining | Clarifying the Quran | The Sunnah explains how to pray |
-| ⛓️ Specifying | Limiting the general | "No inheritance for the killer" (specifies inheritance verses) |
-| 📏 Restricting | Conditioning the absolute | "Right hand" for cutting thief's hand |
-| ➕ Adding | Adding a new ruling | Prohibition of combining a woman with her aunt |
-| ✅ Confirming | Repeating the Quran | "Do not associate anything with Allah" |
+| Kind | What ash-Shāfi'ī says (*ar-Risāla*, § 300-303) |
+|------|------------------------------------------------|
+| 1️⃣ **It says the same as the Qur'an** | *"That about which Allah revealed a text of the Book, and the Messenger of Allah set out the same as that text"* |
+| 2️⃣ **It explains the Qur'an** | *"That about which Allah revealed a general text, and the Messenger set out, on behalf of Allah, what He meant"*; for example *"his Sunna setting out the number of prayers and how they are performed, on the basis of the general obligation of prayer"* |
+| 3️⃣ **It establishes a rule outside the text** | *"What the Messenger of Allah instituted concerning that for which there is no text of the Book"* |
 
----
+> 💡 On the third kind, ash-Shāfi'ī reports that scholars explained in different ways *how* the Prophet ﷺ legislates outside the text (§ 302-304).
 
-## 📊 Classification of Hadith by Transmission
+### An example discussed by ash-Shāfi'ī
 
-### By Number of Narrators
+After listing the women whom it is forbidden to marry, Allah says:
 
-| Type | Definition | Status |
-|------|------------|--------|
-| 🔒 Mutawatir | Narrated by many at every level | Definitive in authenticity |
-| 🔓 Ahad | Narrated by fewer than mutawatir | Probable in authenticity |
-
-### Ahad Divisions
-
-| Type | Definition |
-|------|------------|
-| 👤 Gharib | One narrator at some level |
-| 👥 Aziz | Two at some level |
-| 👪 Mashhur | Three or more but not mutawatir |
-
-### Practical Example
-
-| Hadith | Type |
-|--------|------|
-| "Actions are by intentions" | Gharib (only Omar at the first level) |
-| The method of prayer | Mutawatir through practice |
-
----
-
-## 🔍 Classification by Ruling
-
-### According to Scholars
-
-| Type | Definition | Ruling |
-|------|------------|--------|
-| ✅ Sahih | Authentic | Binding proof |
-| 👍 Hasan | Good | Binding proof |
-| ❌ Da'if | Weak | Not proof in rulings |
-| 🚫 Mawdu' | Fabricated | Forbidden to use |
-
-### Conditions of Sahih
-
-| Condition | Meaning |
-|-----------|---------|
-| 🔗 Connected chain | No break in the chain |
-| ⚖️ Just narrators | Upright and trustworthy |
-| 📝 Precise narrators | Accurate preservation |
-| 🚫 No hidden defect | No hidden weakness |
-| 🚫 No anomaly | Does not contradict stronger evidence |
-
----
-
-## 📜 Story: Imam Al-Bukhari and His Methodology
-
-### His Rigor
-
-> **Imam Al-Bukhari** — may Allah have mercy on him — did not write a hadith in his Sahih except after:
+> **﴿ وَأُحِلَّ لَكُمْ مَا وَرَاءَ ذَٰلِكُمْ ﴾**
 >
-> - 🚿 Performing ghusl and praying two rak'ahs
-> - 🔍 Verifying every narrator in the chain
-> - 📜 Being certain of the authenticity
+> *"And lawful to you are [all others] beyond these, [provided] that you seek them [in marriage] with [gifts from] your property"*
+>
+> — **[An-Nisa : 24]**
 
-### The Result
+And the Messenger of Allah ﷺ said:
 
-> He selected **approximately 2,600 hadith** (without repetitions) from more than **600,000 hadith** he memorized!
+> **« لاَ يُجْمَعُ بَيْنَ الْمَرْأَةِ وَعَمَّتِهَا، وَلاَ بَيْنَ الْمَرْأَةِ وَخَالَتِهَا »**
+>
+> *"A woman may not be combined with her paternal aunt, nor a woman with her maternal aunt."*
+>
+> — **[Al-Bukhari (5109)]**
 
-> 💡 **This shows the rigor of hadith scholars!**
-
----
-
-## 📜 Types of Sunnah by Nature
-
-### 1️⃣ Legislative Sunnah
-
-| Type | Ruling | Example |
-|------|--------|---------|
-| ⚖️ As legislation | Binding | "Pray as you have seen me pray" |
-
-### 2️⃣ Human Sunnah
-
-| Type | Ruling | Example |
-|------|--------|---------|
-| 👤 As human | Not obligatory | His food and clothing preferences |
-
-### 3️⃣ Specific Sunnah
-
-| Type | Ruling | Example |
-|------|--------|---------|
-| 🎯 Specific to him | Not applicable to others | Continuous fasting (wisal) |
-
-### How to Distinguish?
-
-| Indicator | Conclusion |
-|-----------|------------|
-| Came with command | Legislative |
-| Came as pure practice | Human (recommended) |
-| Came with restriction | Specific |
+Ash-Shāfi'ī cites the two texts together and concludes: *"I know of no one who disputes that it must be followed."* (*ar-Risāla*, § 628)
 
 ---
 
-## 🎯 Contemporary Cases
+## 🔐 How We Know a Sunna Is Authentic
 
-### 📱 Case 1: Weak Hadith in Preaching
+### By the number of transmitters
 
-> **Situation**: A preacher uses a weak hadith to encourage good deeds.
+| Type | Al-Juwaynī's definition (*al-Waraqāt*) | What it yields, according to him |
+|------|----------------------------------------|----------------------------------|
+| 🔒 **Mutawātir** | Reported by a group that cannot agree on a lie, at every stage, from what was seen or heard | Certainty |
+| 🔓 **Āḥād** | What does not reach that level | The obligation to act, without certainty |
 
-**❓ Is this permissible?**
+### By the quality of the chain
+
+Ibn aṣ-Ṣalāḥ defines the authentic hadith (*Muqaddima*):
+
+> **« أَمَّا الْحَدِيثُ الصَّحِيحُ : فَهُوَ الْحَدِيثُ الْمُسْنَدُ الَّذِي يَتَّصِلُ إِسْنَادُهُ بِنَقْلِ الْعَدْلِ الضَّابِطِ عَنِ الْعَدْلِ الضَّابِطِ إِلَى مُنْتَهَاهُ، وَلَا يَكُونُ شَاذًّا، وَلَا مُعَلَّلًا »**
+>
+> *"The authentic hadith is the hadith whose chain is connected, each upright and precise transmitter taking it from an upright and precise transmitter to the end, and which is neither anomalous against a more reliable report (*shādhdh*) nor affected by a hidden defect (*mu'allal*)."*
+
+> 📚 The **Mustalah al-Hadith** course details these grades.
+
+---
+
+## 📜 Story: the Gold Ring
+
+Ibn 'Abbās relates that the Messenger of Allah ﷺ saw a gold ring on a man's finger. He took it off, threw it away and said:
+
+> **« يَعْمِدُ أَحَدُكُمْ إِلَى جَمْرَةٍ مِنْ نَارٍ فَيَجْعَلُهَا فِي يَدِهِ »**
+>
+> *"One of you goes to an ember of fire and puts it on his hand!"*
+
+When the Prophet ﷺ had left, the man was told: *"Take your ring back and make use of it."* He replied: *"No, by Allah, I will never take it back when the Messenger of Allah ﷺ has thrown it away."*
+
+> — **[Muslim (2090)]**
+
+> 🎯 A word and a gesture of the Prophet ﷺ were enough: the man asked for neither a verse nor an explanation.
+
+---
+
+## 🎯 Exercise: Word, Act or Approval?
+
+### Situation 1: Khālid and the lizard
+
+At Maymūna's, a roasted lizard is offered to the Prophet ﷺ. He withdraws his hand. Khālid asks: *"Is it forbidden?"* — *"No, but it is not found in the land of my people, and I find myself averse to it."* Khālid eats it while the Prophet ﷺ watches him (al-Bukhārī 5391).
 
 <details>
-<summary>📜 Click for answer</summary>
+<summary>📜 Click for the answer</summary>
 
-**Three scholarly opinions:**
-
-| Opinion | Ruling |
-|---------|--------|
-| 🟢 Permissible with conditions (Majority) | If weakness is slight, and mentioning it's weak |
-| 🔴 Not permissible (Some scholars) | Only sahih and hasan are used |
-| 🟡 In virtues only | Not in rulings |
-
-> 💡 **Always clarify the status of the hadith!**
+**Word and approval**: he says it is not forbidden, then he sees Khālid eat it without disapproving. According to al-Juwaynī, his approval of an act counts as his own act: eating lizard is **permissible**. Not eating it himself was a matter of personal taste, as he explains.
 
 </details>
 
----
+### Situation 2: "Pray as you have seen me pray"
 
-### 🔬 Case 2: Scientific Miracles in Hadith
-
-> **Situation**: Someone rejects a hadith because it contradicts modern science.
-
-**❓ What is the position?**
+Mālik ibn al-Ḥuwayrith and young men of his age stay twenty days with the Prophet ﷺ. As they leave, he tells them: *"Go back to your families […] and pray as you have seen me pray"* (al-Bukhārī 631).
 
 <details>
-<summary>📜 Click for answer</summary>
+<summary>📜 Click for the answer</summary>
 
-**Important principles:**
-
-| Principle | Application |
-|-----------|-------------|
-| 🔒 Authentic hadith | Cannot be rejected |
-| 🔬 Scientific theories | May change |
-| ⚖️ Method | Seek reconciliation, science may be incomplete |
-
-> 💡 **The one who authenticated hadith is more expert than a scientist in non-religious matters!**
+**A word that refers to acts**: the word commands imitating his prayer; it is his acts that show how to pray. This is ash-Shāfi'ī's second kind: the Sunna explains ﴿ And establish prayer ﴾ [Al-Baqarah : 43].
 
 </details>
 
----
+### Situation 3: The woman and her aunt
 
-### 📚 Case 3: Citing Hadith from Internet
-
-> **Situation**: I found a hadith on social media.
-
-**❓ Can I share it?**
+*"A woman may not be combined with her paternal aunt, nor a woman with her maternal aunt"* (al-Bukhārī 5109).
 
 <details>
-<summary>📜 Click for answer</summary>
+<summary>📜 Click for the answer</summary>
 
-**Necessary precautions:**
-
-| Step | Action |
-|------|--------|
-| 🔍 Verification | Check in authenticated books |
-| ⚖️ Grading | Know the status (sahih, hasan, da'if...) |
-| ⚠️ Caution | Do not share without verification |
-
-> 💡 **"Whoever narrates a hadith knowing it is fabricated, is one of the liars."**
+**A word that specifies a general text of the Qur'an**: after the list of forbidden women, Allah says ﴿ And lawful to you are [all others] beyond these ﴾ [An-Nisa : 24], and the Sunna excepts from it the woman and her aunt. Ash-Shāfi'ī: *"I know of no one who disputes that it must be followed"* (*ar-Risāla*, § 628).
 
 </details>
-
----
-
-### 🕌 Case 4: Sunnahs of Habit
-
-> **Situation**: Should I imitate the Prophet ﷺ in his way of eating and sleeping?
-
-**❓ What is the ruling?**
-
-<details>
-<summary>📜 Click for answer</summary>
-
-**Important distinction:**
-
-| Type | Ruling | Example |
-|------|--------|---------|
-| 🕌 Legislative | Obligatory or recommended | Eating with the right hand |
-| 👤 Habitual | Recommended out of love | Sleeping on the right side |
-| 🌍 Cultural | Permissible | Type of clothing |
-
-> 💡 **Imitating out of love is rewarded, even in habitual matters!**
-
-</details>
-
----
-
-### 📖 Case 5: Acting on Hadith Ahad
-
-> **Situation**: Someone refuses to act on a hadith because it is ahad (singular).
-
-**❓ Is this position correct?**
-
-<details>
-<summary>📜 Click for answer</summary>
-
-**Scholarly consensus:**
-
-| Principle | Explanation |
-|-----------|-------------|
-| ⚖️ Ahad is proof | By consensus of the Salaf |
-| 🔒 If authentic | It is binding |
-| 📜 Evidence | The Companions accepted and transmitted ahad hadith |
-
-> 💡 **If the chain is authentic, the hadith is proof, whether mutawatir or ahad!**
-
-</details>
-
----
-
-## 💭 Reflection
-
-> **Imam Ahmad** — may Allah have mercy on him — said:
->
-> **"Whoever rejects the hadith of the Messenger of Allah ﷺ is on the brink of destruction."**
-
-> 🎯 **The Sunnah is revelation from Allah — ﴿ Nor does he speak from [his own] inclination. It is not but a revelation revealed ﴾**
 
 ---
 
 ## 📚 Summary
 
-| Concept | Explanation |
-|---------|-------------|
-| 🎯 Definition | What is transmitted from the Prophet ﷺ in statements, actions, approvals |
-| 📊 Position | Second source after the Quran |
-| 🔗 Relationship to Quran | Explaining, specifying, restricting, adding, confirming |
-| 📜 Classification | Mutawatir/Ahad, Sahih/Hasan/Da'if/Mawdu' |
-| ⚖️ Authority | Authentic ahad is binding proof |
+| Aspect | Detail |
+|--------|--------|
+| 📜 Content | Words, acts and approvals of the Prophet ﷺ (al-Juwaynī) |
+| ⚖️ Authority | Commanded by the Qur'an [Al-Hashr : 7; An-Nisa : 80] and by the Sunna (Abū Dāwūd 4604; al-Bukhārī 7280) |
+| 🔗 With the Qur'an | It says the same, explains it, or establishes a rule outside the text (ash-Shāfi'ī) |
+| 🔒 Transmission | Mutawātir or āḥād |
+| ✅ Authenticity | A connected chain of upright and precise transmitters, without anomaly or defect (Ibn aṣ-Ṣalāḥ) |
+
+---
+
+## 📚 Sources and References
+
+| Work | Author |
+|------|--------|
+| **Sahih Al-Bukhari** — no. 631, 4886, 5109, 5391 and 7280 | Imam Al-Bukhari |
+| **Sahih Muslim** — no. 2090 and 2125 | Imam Muslim |
+| **Sunan Abi Dawud** — no. 4604 | Imam Abu Dawud |
+| **Ar-Risāla** | ash-Shāfi'ī |
+| **Al-Waraqāt** | Imām al-Ḥaramayn al-Juwaynī |
+| **Muqaddima** | Ibn aṣ-Ṣalāḥ |
+
+---
+
+**والله أعلم**
 `;

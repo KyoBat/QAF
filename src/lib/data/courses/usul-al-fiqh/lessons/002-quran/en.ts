@@ -1,326 +1,194 @@
 /**
- * Usul al-Fiqh - Lesson 002: The Quran
- * English content - Immersive version
+ * Usul al-Fiqh - Lesson 002: The Qur'an
+ * English content: authentic opening scene, definitions quoted from their source
  */
 
-export const contentEn = `# 📖 The Quran — The Primary Source of Legislation
+export const contentEn = `# 📖 The Qur'an — The First Source of Legislation
 
-> **﴿ And We have sent down to you the Book as clarification for all things and as guidance and mercy and good tidings for the Muslims ﴾**
->
-> — **[An-Nahl: 89]**
+> Medina, in the house of Abū Ṭalḥa. The youngest of the gathering, Anas ibn Mālik, is pouring drinks for Abū Ṭalḥa, Abū Ayyūb and other Companions; in the cups is *faḍīkh*, the date wine of the time. Suddenly a man walks in: *"Has the news reached you? Wine has been forbidden."* Abū Ṭalḥa does not argue: *"Anas, pour out these jars."* Anas goes out and empties them; the wine runs through the alleys of Medina. *"They did not go back to it, nor ask about it, after the news that man brought,"* Anas recounts (al-Bukhārī 2464; Muslim 1980).
 
----
-
-## 📖 Introduction
-
-### 📜 Scene: The Night of Decree
-
-> **The Cave of Hira, a night in Ramadan...**
->
-> **Muhammad** ﷺ was worshipping in the cave as was his habit...
->
-> Suddenly, **Jibril** (Gabriel) appeared to him and said:
->
-> **"Read!"**
->
-> Muhammad ﷺ replied: *"I cannot read."*
->
-> Jibril squeezed him tightly, then released him and said:
->
-> **"Read!"**
->
-> — Three times...
->
-> Then Jibril said:
->
-> **﴿ Read in the name of your Lord who created ۝ Created man from a clinging substance ﴾**
-
-> 🎯 **Thus began the revelation of the Quran — Allah's Word to humanity!**
+No delay, no "perhaps": the revelation came down, and it was applied. That is the place of the Qur'an: the first source of every ruling.
 
 ---
 
-### 📜 Scene: The Weight of Revelation
+## 📖 Definition of the Qur'an
 
-> **Aisha** — may Allah be pleased with her — reported:
->
-> *"I saw the Prophet ﷺ receiving revelation on a very cold day, and when it departed from him, his forehead would drip with sweat."*
->
-> — **[Al-Bukhari and Muslim]**
+### According to the scholars of Usul
 
-> ⚡ **The Quran is not ordinary speech — it is the Word of the Lord of the Worlds!**
+> **« ما نقل إلينا بين دفتي المصحف نقلا متواترا »**
+>
+> *"What has been transmitted to us between the two covers of the Muṣḥaf, by mass transmission (*tawātur*)."*
+>
+> — Ibn Qudāma, *Rawḍat an-Nāẓir*
+
+Al-Ghazālī gives the same definition in *al-Mustaṣfā*, adding: *"according to the seven well-known readings (aḥruf)"*.
+
+### Its elements
+
+| Element | Explanation |
+|---------|-------------|
+| 📖 **Between the two covers of the Muṣḥaf** | The written text, from al-Fātiḥa to the last surah |
+| 🔗 **Mass transmission (*tawātur*)** | Al-Juwaynī defines it thus: *"That a group such that it cannot agree on a lie reports it, up to the one being reported from, and that it rests originally on what they saw or heard, not on reasoning"* (*al-Waraqāt*) |
+| 🔒 **Consequence** | According to al-Juwaynī, the mass-transmitted report *"yields certainty"* |
 
 ---
 
-## 📖 Definition of the Quran
+## ⚖️ The Place of the Qur'an in Legislation
 
-### The Definition
+### The first of the four paths
 
-> **The Quran**: The Speech of Allah, revealed to His Prophet Muhammad ﷺ, in Arabic words, whose recitation is worship, transmitted by tawatur (mass transmission), written in the masahif from Al-Fatiha to An-Nas.
+Ash-Shāfi'ī writes in *ar-Risāla*:
 
-### Its Characteristics
+> **« ليس لأحد أبدا أن يقول في شيء حل ولا حرم إلا من جهة العلم، وجهة العلم الخبر في الكتاب أو السنة أو الإجماع أو القياس »**
+>
+> *"No one ever has the right to say that anything is lawful or unlawful except by way of knowledge; and the way of knowledge is the information contained in the Book, or the Sunna, or consensus, or analogy."*
+>
+> — ash-Shāfi'ī, *ar-Risāla* (§ 120)
 
-| Characteristic | Explanation |
-|----------------|-------------|
-| 🗣️ Speech of Allah | Not from humans or angels |
-| ⬇️ Revealed | Through Jibril |
-| 🕌 In Arabic | In clear Arabic language |
-| 📿 Recitation is worship | Reading it is an act of worship |
-| 🔗 Mutawatir | Transmitted through certain chains |
+| Order | Proof | Lesson |
+|-------|-------|--------|
+| 1️⃣ | The Qur'an | 2 |
+| 2️⃣ | The Sunna | 3 |
+| 3️⃣ | Consensus | 4 |
+| 4️⃣ | Analogy | 5 |
+
+### The Qur'an commands obedience to Allah, and to the Messenger
+
+> **﴿ يَا أَيُّهَا الَّذِينَ آمَنُوا أَطِيعُوا اللَّهَ وَأَطِيعُوا الرَّسُولَ وَأُولِي الْأَمْرِ مِنْكُمْ ﴾**
+>
+> *"O you who have believed, obey Allah and obey the Messenger and those in authority among you. And if you disagree over anything, refer it to Allah and the Messenger"*
+>
+> — **[An-Nisa : 59]**
 
 ---
 
-## ⚖️ Position of the Quran in Legislation
+## 📊 What the Text Says: Certain or Probable
 
-### The Primary Source
+Not all verses have the same degree of clarity. Al-Juwaynī distinguishes (*al-Waraqāt*):
 
-| Order | Evidence |
-|-------|----------|
-| 1️⃣ | The Quran |
-| 2️⃣ | The Sunnah |
-| 3️⃣ | Ijma (Consensus) |
-| 4️⃣ | Qiyas (Analogy) |
+| Type | Al-Juwaynī's definition | Example |
+|------|-------------------------|---------|
+| 🔒 **Naṣṣ** (explicit text) | *"That which admits only one meaning"* | ﴿ Those are ten complete [days] ﴾ [Al-Baqarah : 196], the example given by Ibn Qudāma (*Rawḍat an-Nāẓir*) |
+| 🔓 **Ẓāhir** (apparent meaning) | *"That which admits two meanings, one more apparent than the other"* | It is read according to the more apparent meaning, unless a proof requires interpreting it otherwise |
 
-### The Proof
+### One word, two readings: the *qurū'*
 
-> Allah says:
+> **﴿ وَالْمُطَلَّقَاتُ يَتَرَبَّصْنَ بِأَنْفُسِهِنَّ ثَلَاثَةَ قُرُوءٍ ﴾**
 >
-> **﴿ O you who have believed, obey Allah and obey the Messenger and those in authority among you ﴾**
+> *"Divorced women remain in waiting for three periods"*
 >
-> — **[An-Nisa: 59]**
+> — **[Al-Baqarah : 228]**
 
-### Authority of the Quran
+Saheeh International translates *qurū'* as "periods", without deciding. But 'Ā'isha had a definite understanding of it. While Ḥafṣa bint 'Abd ar-Raḥmān was in her waiting period, 'Ā'isha had her move out as soon as she entered the bleeding of her third menstruation: for her, the waiting period was over. Some people disputed with her, citing the verse "three *qurū'*". She replied:
 
-| Description | Ruling |
-|-------------|--------|
-| 🔒 Definitive in authenticity | Transmitted by tawatur |
-| ⚖️ Binding | Its following is obligatory |
-| 📜 Cannot be abrogated | Except by another verse |
+> **« صَدَقْتُمْ، تَدْرُونَ مَا الأَقْرَاءُ؟ إِنَّمَا الأَقْرَاءُ الأَطْهَارُ »**
+>
+> *"You have spoken the truth. Do you know what the qurū' are? The qurū' are the periods of purity."*
+>
+> — **[Al-Muwaṭṭa' 29, 9]**
+
+> 💡 The text of the Qur'an is certain; it is the understanding of one word that made the Companions differ. That is one of the fields of Usul.
 
 ---
 
-## 📊 Types of Quranic Indications
+## 📜 What the Qur'an Contains
 
-### Regarding Authenticity
-
-| Type | Ruling |
-|------|--------|
-| 🔒 All is definitive in authenticity | Because transmitted by tawatur |
-
-### Regarding Meaning
-
-| Type | Definition | Example |
-|------|------------|---------|
-| 🔒 Definitive in meaning | Admits only one meaning | Inheritance verses: ﴿ For the male, the share of two females ﴾ |
-| 🔓 Probable in meaning | Admits more than one meaning | ﴿ Divorced women shall wait for three quru' ﴾ |
-
-### Example of Probable Meaning
-
-> **﴿ Three quru' ﴾**
->
-> | Interpretation | School |
-> |----------------|--------|
-> | Menstrual periods | Hanafi and Hanbali |
-> | Periods of purity | Shafi'i and Maliki |
-
-> 💡 **One word — multiple possible meanings — this is the cause of disagreement!**
-
----
-
-## 📜 Categories of Quranic Rulings
-
-### 1️⃣ Doctrinal Rulings
-
-| Topic | Example |
+| Field | Example |
 |-------|---------|
-| 🕋 Monotheism | ﴿ There is no deity except Him ﴾ |
-| 👼 Angels | ﴿ Praise be to Allah, Creator of the heavens and earth, who made the angels messengers ﴾ |
-| 📖 Books | ﴿ And We have sent down to you the Book ﴾ |
-| 👨‍🏫 Messengers | ﴿ And messengers about whom We have related to you ﴾ |
-| ⏳ The Last Day | ﴿ And the Last Day ﴾ |
+| 🕌 Acts of worship | ﴿ And establish prayer and give zakah ﴾ [Al-Baqarah : 43] |
+| 🌙 Fasting | ﴿ decreed upon you is fasting as it was decreed upon those before you ﴾ [Al-Baqarah : 183] |
+| ⚖️ Transactions | ﴿ Allah has permitted trade and has forbidden interest. ﴾ [Al-Baqarah : 275] |
+| 👨‍👩‍👧 Inheritance | ﴿ for the male, what is equal to the share of two females ﴾ [An-Nisa : 11] |
+| 🍖 Food | ﴿ Prohibited to you are dead animals, blood, the flesh of swine ﴾ [Al-Ma'idah : 3] |
 
-### 2️⃣ Practical Rulings (Fiqh)
+The Qur'an describes itself:
 
-| Domain | Verse |
-|--------|-------|
-| 🕌 Prayer | ﴿ And establish prayer ﴾ |
-| 💰 Zakat | ﴿ And give zakat ﴾ |
-| 🌙 Fasting | ﴿ Fasting has been prescribed for you ﴾ |
-| 🕋 Hajj | ﴿ And pilgrimage to the House is a duty upon mankind to Allah ﴾ |
-| 💍 Marriage | ﴿ Then marry those that please you ﴾ |
-| 💔 Divorce | ﴿ Divorce is twice ﴾ |
-| ⚖️ Trade | ﴿ Allah has permitted trade ﴾ |
-| 🚫 Riba | ﴿ And has forbidden riba ﴾ |
-
-### 3️⃣ Ethical Rulings
-
-| Value | Verse |
-|-------|-------|
-| 💚 Truthfulness | ﴿ O you who believe, fear Allah and be with the truthful ﴾ |
-| 👨‍👩‍👧 Honoring parents | ﴿ And to parents, good treatment ﴾ |
-| 🤝 Trustworthiness | ﴿ Indeed, Allah commands you to render trusts to their owners ﴾ |
-
----
-
-## 🔧 Quranic Methods for Expressing Rulings
-
-### 1️⃣ Command
-
-| Form | Example | Indication |
-|------|---------|------------|
-| "Do" | ﴿ Establish prayer ﴾ | Obligation |
-
-### 2️⃣ Prohibition
-
-| Form | Example | Indication |
-|------|---------|------------|
-| "Do not" | ﴿ And do not approach zina ﴾ | Prohibition |
-
-### 3️⃣ Explicit Statement of Ruling
-
-| Style | Example |
-|-------|---------|
-| It is prescribed for you | ﴿ Fasting has been prescribed for you ﴾ |
-| It is imposed | ﴿ Allah has ordained for you the dissolution of your oaths ﴾ |
-| It is prohibited | ﴿ Prohibited to you is the dead animal ﴾ |
-| It is permitted | ﴿ Lawful to you is the game from the sea ﴾ |
-
----
-
-## 📜 Story: Omar and the Verse of Wine
-
-### The Context
-
-> Before the prohibition of wine, some Companions used to drink it.
+> **﴿ وَنَزَّلْنَا عَلَيْكَ الْكِتَابَ تِبْيَانًا لِكُلِّ شَيْءٍ ﴾**
 >
-> **Omar ibn al-Khattab** — may Allah be pleased with him — supplicated to his Lord:
+> *"And We have sent down to you the Book as clarification for all things and as guidance and mercy and good tidings for the Muslims."*
 >
-> *"O Allah, give us a clear explanation regarding wine!"*
-
-### The Gradual Prohibition
-
-| Stage | Verse | Meaning |
-|-------|-------|---------|
-| 1️⃣ | ﴿ They ask you about wine... In them is great sin ﴾ | Indication that it is bad |
-| 2️⃣ | ﴿ Do not approach prayer while intoxicated ﴾ | Partial prohibition |
-| 3️⃣ | ﴿ Wine, gambling... are but defilement ﴾ | Total prohibition |
-
-> Omar then said: **"We have stopped! We have stopped!"**
-
-> 💡 **The Usuli learns: Allah may legislate gradually!**
+> — **[An-Nahl : 89]**
 
 ---
 
-## 🎯 Contemporary Cases
+## 🔧 How the Qur'an States Rulings
 
-### 📱 Case 1: Quran on Phone
+### 1️⃣ The command
 
-> **Situation**: Can I touch my phone containing the Quran without wudu?
+Al-Juwaynī defines it: *"Requesting an act, by speech, from one who is below, by way of obligation"* (*al-Waraqāt*).
 
-**❓ What is the ruling?**
+| Example | What it indicates |
+|---------|-------------------|
+| ﴿ And establish prayer ﴾ [Al-Baqarah : 43] | Obligation |
+
+### 2️⃣ The prohibition
+
+Al-Juwaynī: *"Requesting the abandonment of an act, by speech, from one who is below, by way of obligation"* (*al-Waraqāt*).
+
+| Example | What it indicates |
+|---------|-------------------|
+| ﴿ And do not approach unlawful sexual intercourse ﴾ [Al-Isra' : 32] | Prohibition |
+
+### 3️⃣ The ruling stated directly
+
+| Formula | Example |
+|---------|---------|
+| "Decreed upon you" | ﴿ decreed upon you is fasting ﴾ [Al-Baqarah : 183] |
+| "Prohibited to you" | ﴿ Prohibited to you are dead animals ﴾ [Al-Ma'idah : 3] |
+| "Lawful to you" | ﴿ Lawful to you is game from the sea ﴾ [Al-Ma'idah : 96] |
+| "Has permitted… and has forbidden" | ﴿ Allah has permitted trade and has forbidden interest. ﴾ [Al-Baqarah : 275] |
+
+---
+
+## 📜 A Divine Pedagogy: Gradualness
+
+A man from Iraq asked 'Ā'isha to show him her copy of the Qur'an so that he could arrange its surahs. She explained to him the order of revelation:
+
+> **« إِنَّمَا نَزَلَ أَوَّلَ مَا نَزَلَ مِنْهُ سُورَةٌ مِنَ الْمُفَصَّلِ فِيهَا ذِكْرُ الْجَنَّةِ وَالنَّارِ، حَتَّى إِذَا ثَابَ النَّاسُ إِلَى الإِسْلاَمِ نَزَلَ الْحَلاَلُ وَالْحَرَامُ، وَلَوْ نَزَلَ أَوَّلَ شَىْءٍ لاَ تَشْرَبُوا الْخَمْرَ لَقَالُوا لاَ نَدَعُ الْخَمْرَ أَبَدًا »**
+>
+> *"The first thing revealed of it was a surah of the Mufaṣṣal in which Paradise and the Fire are mentioned. Then, when people had turned to Islam, the lawful and the unlawful were revealed. Had the first thing revealed been: 'Do not drink wine', they would have said: 'We will never give up wine.'"*
+>
+> — **[Al-Bukhari (4993)]**
+
+> 💡 Hearts were first filled with faith; the rules came afterwards. That is why, on the day of the prohibition, Abū Ṭalḥa did not hesitate.
+
+---
+
+## 🎯 Exercise: Reading a Verse as an Usuli
+
+### Verse 1: ﴿ And do not approach unlawful sexual intercourse ﴾ [Al-Isra' : 32]
 
 <details>
-<summary>📜 Click for answer</summary>
+<summary>📜 Click for the answer</summary>
 
-**Important distinction:**
-
-| The Mushaf (Book) | The Phone |
-|-------------------|-----------|
-| 📖 Quran only | 📱 Contains Quran among other things |
-| Prohibited to touch without wudu | Majority permits as it's not a mushaf |
-
-> 💡 **The verse "None touch it except the purified" refers to the physical mushaf!**
+**Form**: a prohibition ("do not approach"). According to al-Juwaynī's definition, it requests abandonment by way of obligation: the act is **forbidden**. The verse forbids even approaching it.
 
 </details>
 
----
-
-### 🔊 Case 2: Listening to Quran Without Concentration
-
-> **Situation**: I listen to Quran in the car or at work without full concentration.
-
-**❓ Is this permissible?**
+### Verse 2: ﴿ Lawful to you is game from the sea ﴾ [Al-Ma'idah : 96]
 
 <details>
-<summary>📜 Click for answer</summary>
+<summary>📜 Click for the answer</summary>
 
-**Scholars distinguish:**
-
-| Situation | Ruling |
-|-----------|--------|
-| 🎧 Intentional listening | Concentration required |
-| 🔊 As background | Permissible without sin |
-| ⚠️ Best practice | Listen with attention |
-
-> 💡 **The verse "Listen to it and be silent" refers to intentional listening!**
+**Form**: the ruling is stated directly ("lawful to you"): hunting at sea is **permissible**. No need to reason about an imperative.
 
 </details>
 
----
-
-### 📚 Case 3: Translation of the Quran
-
-> **Situation**: Can I recite the translation of the Quran in prayer?
-
-**❓ What is the ruling?**
+### Verse 3: ﴿ Those are ten complete [days] ﴾ [Al-Baqarah : 196]
 
 <details>
-<summary>📜 Click for answer</summary>
+<summary>📜 Click for the answer</summary>
 
-**Scholarly consensus:**
-
-| The translation | The Arabic original |
-|-----------------|---------------------|
-| 📝 Is not the Quran | 📖 Is the Quran |
-| Cannot substitute in prayer | Obligatory in prayer |
-| Useful for understanding | The original recitation |
-
-> 💡 **The translation is an interpretation, not the Quran itself!**
+**Type**: a **naṣṣ**. It admits only one meaning: three days and seven days make ten. It is the example Ibn Qudāma gives of the explicit text (*Rawḍat an-Nāẓir*).
 
 </details>
 
----
-
-### 📜 Case 4: Reciting Quran During Menstruation
-
-> **Situation**: Can a woman during her period recite the Quran?
-
-**❓ Scholars have differed:**
+### Verse 4: ﴿ three periods ﴾ (*thalāthata qurū'*) [Al-Baqarah : 228]
 
 <details>
-<summary>📜 Click for answer</summary>
+<summary>📜 Click for the answer</summary>
 
-**Two main opinions:**
-
-| Opinion | Evidence |
-|---------|----------|
-| 🔴 Prohibited (Majority) | Analogy with the junub (major impurity) |
-| 🟢 Permitted (Ibn Taymiyyah and others) | No explicit text prohibiting |
-
-> 💡 **The disagreement stems from the absence of a clear text on this issue!**
-
-</details>
-
----
-
-### 📖 Case 5: Disposing of Papers with Verses
-
-> **Situation**: I have study notes with verses. Can I throw them away?
-
-**❓ What is the ruling?**
-
-<details>
-<summary>📜 Click for answer</summary>
-
-**Respectful methods:**
-
-| Method | Ruling |
-|--------|--------|
-| 🔥 Burning | Permissible (as Uthman did) |
-| 💧 Shredding and dissolving | Permissible |
-| 🗑️ Regular trash | Prohibited out of respect |
-| ♻️ Recycling | If transformed, permissible |
-
-> 💡 **The essential thing is respect for Allah's Word!**
+**A word the Companions understood differently**: some people disputed with 'Ā'isha by citing this verse, and she replied that the *qurū'* are the periods of purity (Al-Muwaṭṭa' 29, 9). The text is certain; its understanding gave rise to two readings.
 
 </details>
 
@@ -328,11 +196,13 @@ export const contentEn = `# 📖 The Quran — The Primary Source of Legislation
 
 ## 💭 Reflection
 
-> **Ibn Mas'ud** — may Allah be pleased with him — said:
->
-> **"Whoever wants knowledge, let them contemplate the Quran, for in it is the knowledge of the first and the last."**
+At 'Usfān, 'Umar met Nāfi' ibn 'Abd al-Ḥārith, his governor of Mecca: *"Whom did you leave in charge of the people of the valley? — Ibn Abzā. — Who is Ibn Abzā? — One of our freed slaves. — You put a freed slave in charge of them? — He recites the Book of Allah and knows the *farā'iḍ* (the shares of inheritance)."* 'Umar then said: *"Your Prophet ﷺ did indeed say:"*
 
-> 🎯 **The Quran is the source of all guidance — but understanding it requires method and knowledge!**
+> **« إِنَّ اللَّهَ يَرْفَعُ بِهَذَا الْكِتَابِ أَقْوَامًا وَيَضَعُ بِهِ آخَرِينَ »**
+>
+> *"By this Book, Allah raises some people and lowers others."*
+>
+> — **[Muslim (817)]**
 
 ---
 
@@ -340,10 +210,28 @@ export const contentEn = `# 📖 The Quran — The Primary Source of Legislation
 
 | Concept | Explanation |
 |---------|-------------|
-| 🎯 Definition | Speech of Allah revealed to the Prophet ﷺ |
-| 📊 Position | Primary source of legislation |
-| 🔒 Authenticity | Definitive (mutawatir) |
-| 🔓 Meaning | Definitive or probable depending on verses |
-| 📖 Types of rulings | Doctrinal, practical, ethical |
-| 🔧 Methods | Command, prohibition, explicit statement |
+| 🎯 Definition | What has been transmitted to us between the two covers of the Muṣḥaf, by mass transmission (Ibn Qudāma) |
+| 📊 Place | First of the four paths of knowledge: Book, Sunna, consensus, analogy (ash-Shāfi'ī) |
+| 🔒 Authenticity | Certain: mass transmission yields certainty (al-Juwaynī) |
+| 🔓 Meaning | Explicit (*naṣṣ*) or apparent (*ẓāhir*) depending on the verse |
+| 🔧 Forms | Command, prohibition, ruling stated directly |
+| 📜 Pedagogy | Faith first, rules afterwards ('Ā'isha, al-Bukhārī 4993) |
+
+---
+
+## 📚 Sources and References
+
+| Work | Author |
+|------|--------|
+| **Sahih Al-Bukhari** — no. 2464 and 4993 | Imam Al-Bukhari |
+| **Sahih Muslim** — no. 817 and 1980 | Imam Muslim |
+| **Al-Muwaṭṭa'** — 29, 9 | Imam Mālik |
+| **Ar-Risāla** | ash-Shāfi'ī |
+| **Al-Waraqāt** | Imām al-Ḥaramayn al-Juwaynī |
+| **Rawḍat an-Nāẓir** | Ibn Qudāma |
+| **Al-Mustaṣfā** | al-Ghazālī |
+
+---
+
+**والله أعلم**
 `;
