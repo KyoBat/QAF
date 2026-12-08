@@ -1,40 +1,43 @@
 /**
  * Examen Final - Aqeedah (Croyance Islamique)
- * 
- * 40 questions QCM couvrant les fondements de la foi :
- * - Tawhid et ses catégories
- * - Arkan al-Iman (6 piliers de la foi)
- * - Noms et Attributs d'Allah
- * - Prophétie et Messagers
- * - Le Jour Dernier
- * - Le Destin (Qadar)
+ *
+ * Réécrit le 8 décembre 2026 sur les trois cours d'aqîda vérifiés (niveau 1,
+ * niveau 2 et Aqîda avancée, fr/ar/en alignés) : 65 questions, mêmes
+ * identifiants, niveaux et points ; chaque explication cite sa preuve (Coran,
+ * hadith numéroté du corpus, ou ouvrage nommé : al-Ibāna al-Kubrā d'Ibn Baṭṭa,
+ * al-'Aqīda al-Wāsiṭiyya et Qā'ida Jalīla d'Ibn Taymiyya, Shifā' al-'Alīl
+ * d'Ibn al-Qayyim, al-I'tiṣām d'ash-Shāṭibī). Les questions que les cours
+ * n'enseignent pas (théorie de l'évolution, laïcité, jihad, Mawlid, Mahdi,
+ * chiisme, écoles théologiques) sont remplacées par des questions du cours ;
+ * les catégories « defis-modernes » et « soufisme » deviennent « doutes » et
+ * « tawassul ».
  */
 
 import { ExamConfig, ExamQuestion } from '../types';
 
 // ============================================
-// Questions - Tawhid (Unicité d'Allah)
+// Tawḥīd (Aqîda 1, leçon 14 ; Aqîda 2, leçons 2 et 3 ; Aqîda avancée, leçon 2)
 // ============================================
 
 const tawhidQuestions: ExamQuestion[] = [
   {
     id: 'aqeedah-tawhid-001',
     question: {
-      fr: 'Qu\'est-ce que le Tawhid ?',
-      ar: 'ما هو التوحيد؟',
-      en: 'What is Tawhid?',
+      fr: 'Selon Ibn Baṭṭa (al-Ibāna al-Kubrā), sur quelles trois choses repose la foi en Allah ?',
+      ar: 'على أي ثلاثة أمور يقوم الإيمان بالله عند ابن بطة في الإبانة الكبرى؟',
+      en: 'According to Ibn Baṭṭa (al-Ibāna al-Kubrā), on which three things does faith in Allah rest?',
     },
     options: [
-      { id: 'a', text: { fr: 'L\'affirmation de l\'unicité d\'Allah dans Sa seigneurie, Son adoration et Ses noms/attributs', ar: 'إفراد الله بالربوبية والعبادة والأسماء والصفات', en: 'Affirming Allah\'s oneness in Lordship, worship, and names/attributes' } },
-      { id: 'b', text: { fr: 'La croyance en plusieurs dieux', ar: 'الإيمان بآلهة متعددة', en: 'Belief in multiple gods' } },
-      { id: 'c', text: { fr: 'Une prière spéciale', ar: 'صلاة خاصة', en: 'A special prayer' } },
-      { id: 'd', text: { fr: 'Un type de jeûne', ar: 'نوع من الصيام', en: 'A type of fasting' } },
+      { id: 'a', text: { fr: 'Croire qu\'Il existe, qu\'Il est Unique, et qu\'Il est décrit par Ses attributs', ar: 'الإيمان بوجوده، وبوحدانيته، وبأنه موصوف بصفاته', en: 'Believing that He exists, that He is One, and that He is described by His attributes' } },
+      { id: 'b', text: { fr: 'Croire seulement qu\'Il existe', ar: 'الإيمان بوجوده فقط', en: 'Believing only that He exists' } },
+      { id: 'c', text: { fr: 'Prier, jeûner et donner l\'aumône', ar: 'الصلاة والصيام والصدقة', en: 'Praying, fasting and giving charity' } },
+      { id: 'd', text: { fr: 'Connaître la langue arabe, la grammaire et la poésie', ar: 'معرفة اللغة العربية والنحو والشعر', en: 'Knowing the Arabic language, grammar and poetry' } },
     ],
     correctAnswer: 0,
     explanation: {
-      fr: 'Le Tawhid est le fondement de l\'Islam : affirmer l\'unicité absolue d\'Allah dans Sa seigneurie (Rububiyyah), Son adoration (Uluhiyyah) et Ses noms/attributs (Asma\' wa Sifat).',
-      ar: 'التوحيد هو أساس الإسلام: إفراد الله تعالى بالربوبية والألوهية والأسماء والصفات.',
-      en: 'Tawhid is the foundation of Islam: affirming Allah\'s absolute oneness in Lordship, worship, and names/attributes.',
+      fr: 'Ibn Baṭṭa (mort en 387 H) écrit que la foi en Allah repose sur trois choses : croire qu\'Il existe, contre ceux qui nient tout Créateur ; croire qu\'Il est Unique, contre ceux qui Lui associent d\'autres dans l\'adoration ; et Le croire décrit par les attributs par lesquels Il S\'est décrit dans Son Livre (al-Ibāna al-Kubrā). Ce sont les trois catégories du Tawḥīd.',
+      ar: 'ذكر ابن بطة (ت 387 هـ) في الإبانة الكبرى أن الإيمان بالله يقوم على ثلاثة أشياء: إثبات وجوده خلافًا لمن نفى الصانع، وإثبات وحدانيته خلافًا لمن أشرك معه غيره في العبادة، وإثبات أنه موصوف بالصفات التي وصف بها نفسه في كتابه. وهذه أقسام التوحيد الثلاثة.',
+      en: 'Ibn Baṭṭa (d. 387 AH) writes that faith in Allah rests on three things: believing that He exists, against those who deny any Creator; believing that He is One, against those who associate others with Him in worship; and believing Him to be described by the attributes with which He described Himself in His Book (al-Ibāna al-Kubrā). These are the three categories of Tawḥīd.',
     },
     points: 2,
     difficulty: 'easy',
@@ -43,21 +46,21 @@ const tawhidQuestions: ExamQuestion[] = [
   {
     id: 'aqeedah-tawhid-002',
     question: {
-      fr: 'Quelles sont les trois catégories du Tawhid ?',
-      ar: 'ما هي أقسام التوحيد الثلاثة؟',
-      en: 'What are the three categories of Tawhid?',
+      fr: 'Quel verset réunit, selon la leçon, les trois catégories du Tawḥīd ?',
+      ar: 'ما الآية التي تجمع أقسام التوحيد الثلاثة كما في الدرس؟',
+      en: 'Which verse, according to the lesson, brings together the three categories of Tawḥīd?',
     },
     options: [
-      { id: 'a', text: { fr: 'Salat, Zakat, Hajj', ar: 'الصلاة، الزكاة، الحج', en: 'Salat, Zakat, Hajj' } },
-      { id: 'b', text: { fr: 'Rububiyyah, Uluhiyyah, Asma\' wa Sifat', ar: 'الربوبية، الألوهية، الأسماء والصفات', en: 'Rububiyyah, Uluhiyyah, Asma\' wa Sifat' } },
-      { id: 'c', text: { fr: 'Iman, Islam, Ihsan', ar: 'الإيمان، الإسلام، الإحسان', en: 'Iman, Islam, Ihsan' } },
-      { id: 'd', text: { fr: 'Fard, Sunna, Nafl', ar: 'الفرض، السنة، النفل', en: 'Fard, Sunnah, Nafl' } },
+      { id: 'a', text: { fr: 'Le verset du Trône (Al-Baqara 255)', ar: 'آية الكرسي (البقرة: 255)', en: 'The Verse of the Throne (Al-Baqarah 255)' } },
+      { id: 'b', text: { fr: 'Le premier verset de la Fātiḥa', ar: 'الآية الأولى من الفاتحة', en: 'The first verse of al-Fātiḥah' } },
+      { id: 'c', text: { fr: 'Maryam 65 : le Seigneur des cieux et de la terre, « adore-Le donc », « Lui connais-tu un homonyme ? »', ar: 'مريم: 65: رب السماوات والأرض، فاعبده، هل تعلم له سميًّا', en: 'Maryam 65: the Lord of the heavens and the earth, "so worship Him", "Do you know of any similarity to Him?"' } },
+      { id: 'd', text: { fr: 'Le dernier verset de la sourate al-Baqara', ar: 'آخر آية من سورة البقرة', en: 'The last verse of Sūrat al-Baqarah' } },
     ],
-    correctAnswer: 1,
+    correctAnswer: 2,
     explanation: {
-      fr: '1) Tawhid ar-Rububiyyah : Allah est le seul Créateur/Souverain. 2) Tawhid al-Uluhiyyah : Allah seul mérite l\'adoration. 3) Tawhid al-Asma\' wa Sifat : Les noms et attributs d\'Allah.',
-      ar: '1) توحيد الربوبية: الله الخالق المدبر. 2) توحيد الألوهية: لا يُعبد إلا الله. 3) توحيد الأسماء والصفات: إثبات ما أثبته الله لنفسه.',
-      en: '1) Tawhid ar-Rububiyyah: Allah is sole Creator/Sovereign. 2) Tawhid al-Uluhiyyah: Allah alone deserves worship. 3) Tawhid al-Asma\' wa Sifat: Allah\'s names and attributes.',
+      fr: 'Maryam 65 nomme Allah « Seigneur des cieux et de la terre » (la seigneurie), ordonne « adore-Le donc, et sois constant dans Son adoration » (la divinité), puis demande « Lui connais-tu un homonyme ? » (les noms et attributs). La leçon 14 le cite juste après la division d\'Ibn Baṭṭa.',
+      ar: 'في قوله تعالى في سورة مريم (65): رب السماوات والأرض (الربوبية)، ثم: فاعبده واصطبر لعبادته (الألوهية)، ثم: هل تعلم له سميًّا (الأسماء والصفات). وذكرها الدرس الرابع عشر بعد تقسيم ابن بطة.',
+      en: 'Maryam 65 calls Allah "Lord of the heavens and the earth" (Lordship), commands "so worship Him and have patience for His worship" (divinity), then asks "Do you know of any similarity to Him?" (names and attributes). Lesson 14 cites it right after Ibn Baṭṭa\'s division.',
     },
     points: 3,
     difficulty: 'medium',
@@ -66,21 +69,21 @@ const tawhidQuestions: ExamQuestion[] = [
   {
     id: 'aqeedah-tawhid-003',
     question: {
-      fr: 'Qu\'est-ce que le Tawhid ar-Rububiyyah ?',
-      ar: 'ما هو توحيد الربوبية؟',
-      en: 'What is Tawhid ar-Rububiyyah?',
+      fr: 'Qu\'est-ce que le Tawḥīd ar-rubūbiyya ?',
+      ar: 'ما توحيد الربوبية؟',
+      en: 'What is Tawḥīd ar-Rubūbiyyah?',
     },
     options: [
       { id: 'a', text: { fr: 'Adorer Allah seul', ar: 'عبادة الله وحده', en: 'Worshipping Allah alone' } },
-      { id: 'b', text: { fr: 'Connaître les noms d\'Allah', ar: 'معرفة أسماء الله', en: 'Knowing Allah\'s names' } },
-      { id: 'c', text: { fr: 'Croire qu\'Allah est le seul Créateur, Pourvoyeur et Souverain de l\'univers', ar: 'الإيمان بأن الله وحده الخالق الرازق المدبر', en: 'Believing Allah is the only Creator, Provider and Sovereign of the universe' } },
-      { id: 'd', text: { fr: 'Prier cinq fois par jour', ar: 'الصلاة خمس مرات يوميًا', en: 'Praying five times daily' } },
+      { id: 'b', text: { fr: 'Croire qu\'Allah seul crée, possède et dirige toute chose', ar: 'الإيمان بأن الله وحده الخالق المالك المدبر لكل شيء', en: 'Believing that Allah alone creates, owns and directs all things' } },
+      { id: 'c', text: { fr: 'Connaître les quatre-vingt-dix-neuf noms par cœur', ar: 'حفظ الأسماء التسعة والتسعين', en: 'Knowing the ninety-nine names by heart' } },
+      { id: 'd', text: { fr: 'Croire en tous les prophètes', ar: 'الإيمان بجميع الأنبياء', en: 'Believing in all the prophets' } },
     ],
-    correctAnswer: 2,
+    correctAnswer: 1,
     explanation: {
-      fr: 'Tawhid ar-Rububiyyah signifie reconnaître qu\'Allah seul est le Créateur, le Pourvoyeur (Razzaq), le Donneur de vie et de mort, et le Souverain de toute chose.',
-      ar: 'توحيد الربوبية يعني الإقرار بأن الله وحده الخالق الرازق المحيي المميت المدبر لكل شيء.',
-      en: 'Tawhid ar-Rububiyyah means acknowledging that Allah alone is the Creator, Provider, Giver of life and death, and Sovereign of all things.',
+      fr: 'Devant Pharaon, Moïse le résuma en une phrase : « Notre Seigneur, dit Moïse, est Celui qui a donné à chaque chose sa propre nature puis l\'a dirigée » (Ṭā-Hā 50). Les polythéistes le reconnaissaient dans leur talbiya, tout en associant (Muslim 1185) : il ne suffit donc pas sans le Tawḥīd de l\'adoration.',
+      ar: 'لخّصه موسى عليه السلام أمام فرعون: ﴿ رَبُّنَا الَّذِي أَعْطَىٰ كُلَّ شَيْءٍ خَلْقَهُ ثُمَّ هَدَىٰ ﴾ (طه: 50). وكان المشركون يقرّون به في تلبيتهم مع شركهم (مسلم 1185)، فلا يكفي وحده دون توحيد العبادة.',
+      en: 'Before Pharaoh, Moses summed it up in one sentence: "Our Lord is He who gave each thing its form and then guided [it]" (Ta-Ha 50). The polytheists acknowledged it in their talbiyah while associating partners (Muslim 1185): so it is not enough without the Tawḥīd of worship.',
     },
     points: 2,
     difficulty: 'easy',
@@ -89,21 +92,21 @@ const tawhidQuestions: ExamQuestion[] = [
   {
     id: 'aqeedah-tawhid-004',
     question: {
-      fr: 'Qu\'est-ce que le Shirk ?',
-      ar: 'ما هو الشرك؟',
-      en: 'What is Shirk?',
+      fr: 'Quel est, selon le Prophète ﷺ, le plus grave des péchés ?',
+      ar: 'ما أعظم الذنب عند النبي ﷺ؟',
+      en: 'According to the Prophet ﷺ, what is the gravest sin?',
     },
     options: [
-      { id: 'a', text: { fr: 'Une bonne action', ar: 'عمل صالح', en: 'A good deed' } },
-      { id: 'b', text: { fr: 'Manquer une prière', ar: 'ترك صلاة', en: 'Missing a prayer' } },
-      { id: 'c', text: { fr: 'Mentir', ar: 'الكذب', en: 'Lying' } },
-      { id: 'd', text: { fr: 'Associer des partenaires à Allah dans ce qui Lui est exclusif', ar: 'الإشراك بالله فيما هو خاص به', en: 'Associating partners with Allah in what is exclusive to Him' } },
+      { id: 'a', text: { fr: 'Mentir', ar: 'الكذب', en: 'Lying' } },
+      { id: 'b', text: { fr: 'Voler', ar: 'السرقة', en: 'Stealing' } },
+      { id: 'c', text: { fr: 'Délaisser une prière surérogatoire', ar: 'ترك صلاة النافلة', en: 'Leaving a voluntary prayer' } },
+      { id: 'd', text: { fr: 'Donner à Allah un égal, alors que c\'est Lui qui t\'a créé', ar: 'أن تجعل لله ندًّا وهو خلقك', en: 'Setting up a rival to Allah, while He created you' } },
     ],
     correctAnswer: 3,
     explanation: {
-      fr: 'Le Shirk est le plus grand péché en Islam. C\'est associer quoi que ce soit ou quiconque à Allah dans Ses droits exclusifs (adoration, seigneurie, noms/attributs).',
-      ar: 'الشرك أعظم الذنوب في الإسلام. وهو الإشراك بالله في حقوقه الخاصة (العبادة، الربوبية، الأسماء والصفات).',
-      en: 'Shirk is the greatest sin in Islam. It is associating anything or anyone with Allah in His exclusive rights (worship, lordship, names/attributes).',
+      fr: 'Interrogé sur le péché le plus grave, le Prophète ﷺ répondit : « Que tu donnes à Allah un égal, alors que c\'est Lui qui t\'a créé » (al-Bukhārī 4477, Muslim 86). C\'est le shirk, que le Coran appelle « une injustice énorme » (Luqmān 13).',
+      ar: 'سُئل النبي ﷺ: أي الذنب أعظم؟ فقال: « أَنْ تَجْعَلَ لِلَّهِ نِدًّا وَهْوَ خَلَقَكَ » (البخاري 4477، مسلم 86). وهذا هو الشرك، وقد سماه القرآن ظلمًا عظيمًا (لقمان: 13).',
+      en: 'Asked about the gravest sin, the Prophet ﷺ answered: "That you set up a rival to Allah, while He created you" (al-Bukhārī 4477, Muslim 86). This is shirk, which the Qur\'an calls "great injustice" (Luqman 13).',
     },
     points: 2,
     difficulty: 'easy',
@@ -112,21 +115,21 @@ const tawhidQuestions: ExamQuestion[] = [
   {
     id: 'aqeedah-tawhid-005',
     question: {
-      fr: 'Quelle est la différence entre le Shirk majeur (Akbar) et le Shirk mineur (Asghar) ?',
-      ar: 'ما الفرق بين الشرك الأكبر والشرك الأصغر؟',
-      en: 'What is the difference between major Shirk (Akbar) and minor Shirk (Asghar)?',
+      fr: 'Quelle différence les textes font-ils entre le shirk majeur et le shirk mineur ?',
+      ar: 'ما الفرق بين الشرك الأكبر والشرك الأصغر في النصوص؟',
+      en: 'What difference do the texts make between major and minor shirk?',
     },
     options: [
-      { id: 'a', text: { fr: 'Le Shirk majeur exclut de l\'Islam ; le Shirk mineur est un grand péché mais n\'exclut pas', ar: 'الأكبر مُخرج من الملة؛ الأصغر ذنب كبير لكن لا يُخرج', en: 'Major Shirk takes one out of Islam; minor Shirk is a great sin but doesn\'t' } },
-      { id: 'b', text: { fr: 'Aucune différence', ar: 'لا فرق', en: 'No difference' } },
-      { id: 'c', text: { fr: 'Le Shirk mineur est pire', ar: 'الأصغر أسوأ', en: 'Minor Shirk is worse' } },
-      { id: 'd', text: { fr: 'Les deux sont mineurs', ar: 'كلاهما صغير', en: 'Both are minor' } },
+      { id: 'a', text: { fr: 'Le majeur n\'est pas pardonné et interdit le Paradis ; le mineur, comme l\'ostentation, fait rejeter l\'œuvre où il entre', ar: 'الأكبر لا يُغفر ويحرّم الجنة، والأصغر كالرياء يُردّ به العمل الذي دخله', en: 'Major shirk is not forgiven and Paradise is forbidden by it; minor shirk, like showing off, causes the deed it enters to be rejected' } },
+      { id: 'b', text: { fr: 'Il n\'y a aucune différence entre eux', ar: 'لا فرق بينهما', en: 'There is no difference between them' } },
+      { id: 'c', text: { fr: 'Le shirk mineur est permis s\'il est caché', ar: 'الشرك الأصغر جائز إذا كان خفيًّا', en: 'Minor shirk is permitted if it is hidden' } },
+      { id: 'd', text: { fr: 'Le shirk majeur ne concerne que les statues', ar: 'الشرك الأكبر خاص بالأصنام', en: 'Major shirk only concerns statues' } },
     ],
     correctAnswer: 0,
     explanation: {
-      fr: 'Le Shirk Akbar (adorer autre qu\'Allah) exclut de l\'Islam. Le Shirk Asghar (comme le Riya\' - ostentation) est un grand péché mais ne rend pas mécréant.',
-      ar: 'الشرك الأكبر (عبادة غير الله) مُخرج من الإسلام. الشرك الأصغر (كالرياء) ذنب عظيم لكن لا يُخرج من الملة.',
-      en: 'Shirk Akbar (worshipping other than Allah) takes one out of Islam. Shirk Asghar (like Riya\' - showing off) is a great sin but doesn\'t make one a disbeliever.',
+      fr: 'Le shirk majeur n\'est pas pardonné (An-Nisā\' 48) et Allah interdit le Paradis à celui qui le commet (Al-Mā\'ida 72). Le shirk mineur, comme l\'ostentation, le serment par autre qu\'Allah ou le présage, touche l\'œuvre : « quiconque fait une œuvre en M\'y associant un autre, Je le laisse, lui et son association » (Muslim 2985 ; Aqîda avancée, leçon 2).',
+      ar: 'الشرك الأكبر لا يغفره الله (النساء: 48) ويحرّم الجنة على صاحبه (المائدة: 72). والشرك الأصغر كالرياء والحلف بغير الله والطيرة يحبط العمل الذي دخله، وفي الحديث القدسي: من عمل عملًا أشرك فيه معي غيري تركته وشركه (مسلم 2985، العقيدة المتقدمة، الدرس 2).',
+      en: 'Major shirk is not forgiven (An-Nisa\' 48) and Allah forbids Paradise to the one who commits it (Al-Ma\'idah 72). Minor shirk, like showing off, swearing by other than Allah or taking omens, affects the deed: "whoever does a deed in which he associates another with Me, I leave him and his association" (Muslim 2985; Advanced Aqeedah, lesson 2).',
     },
     points: 3,
     difficulty: 'hard',
@@ -135,28 +138,28 @@ const tawhidQuestions: ExamQuestion[] = [
 ];
 
 // ============================================
-// Questions - Arkan al-Iman (Piliers de la Foi)
+// Piliers de la foi (Aqîda 1, leçon 1 ; Aqîda 2, leçons 5 à 7)
 // ============================================
 
 const imanQuestions: ExamQuestion[] = [
   {
     id: 'aqeedah-iman-001',
     question: {
-      fr: 'Combien y a-t-il de piliers de la foi (Arkan al-Iman) ?',
-      ar: 'كم عدد أركان الإيمان؟',
-      en: 'How many pillars of faith (Arkan al-Iman) are there?',
+      fr: 'Combien de piliers de la foi le hadith de Jibrīl énumère-t-il ?',
+      ar: 'كم ركنًا من أركان الإيمان عدّها حديث جبريل؟',
+      en: 'How many pillars of faith does the hadith of Jibrīl list?',
     },
     options: [
-      { id: 'a', text: { fr: '5 piliers', ar: '5 أركان', en: '5 pillars' } },
-      { id: 'b', text: { fr: '4 piliers', ar: '4 أركان', en: '4 pillars' } },
-      { id: 'c', text: { fr: '6 piliers', ar: '6 أركان', en: '6 pillars' } },
-      { id: 'd', text: { fr: '7 piliers', ar: '7 أركان', en: '7 pillars' } },
+      { id: 'a', text: { fr: 'Quatre', ar: 'أربعة', en: 'Four' } },
+      { id: 'b', text: { fr: 'Cinq', ar: 'خمسة', en: 'Five' } },
+      { id: 'c', text: { fr: 'Six', ar: 'ستة', en: 'Six' } },
+      { id: 'd', text: { fr: 'Sept', ar: 'سبعة', en: 'Seven' } },
     ],
     correctAnswer: 2,
     explanation: {
-      fr: 'Les 6 piliers sont : la foi en Allah, Ses anges, Ses livres, Ses messagers, le Jour Dernier, et le destin (bon et mauvais).',
-      ar: 'أركان الإيمان الستة: الإيمان بالله، وملائكته، وكتبه، ورسله، واليوم الآخر، والقدر خيره وشره.',
-      en: 'The 6 pillars are: belief in Allah, His angels, His books, His messengers, the Last Day, and destiny (good and bad).',
+      fr: '« Que tu croies en Allah, en Ses anges, en Ses Livres, en Ses messagers et au Jour dernier, et que tu croies au destin, en son bien et en son mal » (Muslim 8) : six piliers.',
+      ar: 'قال ﷺ: « أَنْ تُؤْمِنَ بِاللَّهِ وَمَلاَئِكَتِهِ وَكُتُبِهِ وَرُسُلِهِ وَالْيَوْمِ الآخِرِ وَتُؤْمِنَ بِالْقَدَرِ خَيْرِهِ وَشَرِّهِ » (مسلم 8): ستة أركان.',
+      en: '"That you believe in Allah, His angels, His Books, His messengers and the Last Day, and that you believe in the decree, its good and its evil" (Muslim 8): six pillars.',
     },
     points: 2,
     difficulty: 'easy',
@@ -165,21 +168,21 @@ const imanQuestions: ExamQuestion[] = [
   {
     id: 'aqeedah-iman-002',
     question: {
-      fr: 'Dans quel hadith célèbre les 6 piliers de la foi sont-ils mentionnés ?',
-      ar: 'في أي حديث شهير ذُكرت أركان الإيمان الستة؟',
-      en: 'In which famous hadith are the 6 pillars of faith mentioned?',
+      fr: 'Qui raconta le hadith de Jibrīl à Ibn \'Umar, quand Yaḥyā ibn Ya\'mar l\'interrogea sur ceux qui niaient le destin ?',
+      ar: 'ممن سمع ابن عمر حديث جبريل الذي حدّث به يحيى بن يعمر لما سأله عن نفاة القدر؟',
+      en: 'Who told Ibn \'Umar the hadith of Jibrīl, when Yaḥyā ibn Ya\'mar asked him about those who denied the decree?',
     },
     options: [
-      { id: 'a', text: { fr: 'Hadith des 40 Nawawi', ar: 'حديث الأربعين النووية', en: 'Hadith of 40 Nawawi' } },
-      { id: 'b', text: { fr: 'Hadith Qudsi', ar: 'الحديث القدسي', en: 'Hadith Qudsi' } },
-      { id: 'c', text: { fr: 'Hadith du voyage nocturne', ar: 'حديث الإسراء', en: 'Hadith of the night journey' } },
-      { id: 'd', text: { fr: 'Hadith Jibril', ar: 'حديث جبريل', en: 'Hadith Jibril' } },
+      { id: 'a', text: { fr: 'Abū Hurayra', ar: 'أبو هريرة', en: 'Abū Hurayrah' } },
+      { id: 'b', text: { fr: 'Son père, \'Umar ibn al-Khaṭṭāb', ar: 'أبوه عمر بن الخطاب', en: 'His father, \'Umar ibn al-Khaṭṭāb' } },
+      { id: 'c', text: { fr: '\'Ā\'isha, la Mère des croyants', ar: 'عائشة أم المؤمنين', en: '\'Ā\'ishah, the Mother of the Believers' } },
+      { id: 'd', text: { fr: 'Anas ibn Mālik', ar: 'أنس بن مالك', en: 'Anas ibn Mālik' } },
     ],
-    correctAnswer: 3,
+    correctAnswer: 1,
     explanation: {
-      fr: 'Le Hadith Jibril (rapporté par Muslim) est celui où l\'ange Jibril est venu interroger le Prophète ﷺ sur l\'Islam, l\'Iman et l\'Ihsan.',
-      ar: 'حديث جبريل (رواه مسلم) هو الذي جاء فيه جبريل يسأل النبي ﷺ عن الإسلام والإيمان والإحسان.',
-      en: 'Hadith Jibril (reported by Muslim) is where angel Jibril came to ask the Prophet ﷺ about Islam, Iman, and Ihsan.',
+      fr: 'À Bassora, Ma\'bad al-Juhanī niait le destin. Yaḥyā ibn Ya\'mar et Ḥumayd ibn \'Abd ar-Raḥmān interrogèrent Ibn \'Umar, qui se déclara innocent de ces gens puis dit : « Mon père, \'Umar ibn al-Khaṭṭāb, m\'a raconté… », et rapporta le hadith de Jibrīl (Muslim 8).',
+      ar: 'كان معبد الجهني بالبصرة ينفي القدر، فسأل يحيى بن يعمر وحميد بن عبد الرحمن ابنَ عمر، فتبرأ منهم ثم قال: حدثني أبي عمر بن الخطاب، وذكر حديث جبريل (مسلم 8).',
+      en: 'In Basra, Ma\'bad al-Juhanī denied the decree. Yaḥyā ibn Ya\'mar and Ḥumayd ibn \'Abd ar-Raḥmān asked Ibn \'Umar, who declared himself innocent of these people, then said: "My father, \'Umar ibn al-Khaṭṭāb, told me…", and related the hadith of Jibrīl (Muslim 8).',
     },
     points: 2,
     difficulty: 'medium',
@@ -188,21 +191,21 @@ const imanQuestions: ExamQuestion[] = [
   {
     id: 'aqeedah-iman-003',
     question: {
-      fr: 'Que signifie croire aux anges ?',
-      ar: 'ما معنى الإيمان بالملائكة؟',
-      en: 'What does belief in angels mean?',
+      fr: 'Que disent les textes des anges, auxquels le croyant doit croire ?',
+      ar: 'ماذا تقول النصوص عن الملائكة الذين يجب الإيمان بهم؟',
+      en: 'What do the texts say about the angels, in whom the believer must believe?',
     },
     options: [
-      { id: 'a', text: { fr: 'Croire qu\'ils sont des créatures de lumière qui obéissent parfaitement à Allah', ar: 'الإيمان بأنهم مخلوقون من نور يطيعون الله تمامًا', en: 'Believing they are creatures of light who perfectly obey Allah' } },
-      { id: 'b', text: { fr: 'Croire qu\'ils sont des dieux mineurs', ar: 'الاعتقاد بأنهم آلهة صغرى', en: 'Believing they are minor gods' } },
-      { id: 'c', text: { fr: 'Croire qu\'ils ont un libre arbitre complet', ar: 'الاعتقاد بأن لهم إرادة حرة كاملة', en: 'Believing they have complete free will' } },
-      { id: 'd', text: { fr: 'Croire qu\'ils sont des humains parfaits', ar: 'الاعتقاد بأنهم بشر كاملون', en: 'Believing they are perfect humans' } },
+      { id: 'a', text: { fr: 'Ce sont des êtres réels qui ne désobéissent pas à Allah et font ce qu\'on leur ordonne', ar: 'خلق حقيقيون لا يعصون الله ما أمرهم ويفعلون ما يؤمرون', en: 'They are real beings who do not disobey Allah and do what they are commanded' } },
+      { id: 'b', text: { fr: 'Ce sont des symboles du bien', ar: 'هم رموز للخير', en: 'They are symbols of goodness' } },
+      { id: 'c', text: { fr: 'Ce sont les âmes des hommes pieux', ar: 'هم أرواح الصالحين', en: 'They are the souls of pious people' } },
+      { id: 'd', text: { fr: 'Ce sont des filles d\'Allah', ar: 'هم بنات الله', en: 'They are daughters of Allah' } },
     ],
     correctAnswer: 0,
     explanation: {
-      fr: 'Les anges sont créés de lumière, ne désobéissent jamais à Allah, et ont des missions spécifiques (Jibril : révélation, Mikail : subsistance, etc.).',
-      ar: 'الملائكة مخلوقون من نور، لا يعصون الله ما أمرهم، ولهم مهام محددة (جبريل: الوحي، ميكائيل: الرزق، إلخ).',
-      en: 'Angels are created from light, never disobey Allah, and have specific missions (Jibril: revelation, Mikail: sustenance, etc.).',
+      fr: 'Le Coran décrit les anges « ne désobéissant jamais à Allah en ce qu\'Il leur commande, et faisant strictement ce qu\'on leur ordonne » (At-Taḥrīm 6) ; « Ils exaltent Sa Gloire nuit et jour et ne s\'interrompent point » (Al-Anbiyā\' 20). Ils ont des ailes (Fāṭir 1) et le Prophète ﷺ a vu Jibrīl avec ses six cents ailes (al-Bukhārī 3232). Le Coran condamne ceux qui en font des êtres féminins (Az-Zukhruf 19).',
+      ar: 'الملائكة ﴿ لَا يَعْصُونَ اللَّهَ مَا أَمَرَهُمْ وَيَفْعَلُونَ مَا يُؤْمَرُونَ ﴾ (التحريم: 6)، يسبحون الليل والنهار لا يفترون (الأنبياء: 20)، لهم أجنحة (فاطر: 1)، ورأى النبي ﷺ جبريل له ستمائة جناح (البخاري 3232). وأنكر القرآن على من جعلهم إناثًا (الزخرف: 19).',
+      en: 'The angels "do not disobey Allah in what He commands them but do what they are commanded" (At-Tahrim 6); "they exalt [Him] night and day [and] do not slacken" (Al-Anbiya\' 20). They have wings (Fatir 1), and the Prophet ﷺ saw Jibrīl with his six hundred wings (al-Bukhārī 3232). The Qur\'an condemns those who make them females (Az-Zukhruf 19).',
     },
     points: 2,
     difficulty: 'easy',
@@ -211,21 +214,21 @@ const imanQuestions: ExamQuestion[] = [
   {
     id: 'aqeedah-iman-004',
     question: {
-      fr: 'Quels sont les 4 livres révélés mentionnés dans le Coran ?',
-      ar: 'ما الكتب الأربعة المذكورة في القرآن؟',
-      en: 'What are the 4 revealed books mentioned in the Quran?',
+      fr: 'Quels Livres le Coran nomme-t-il, en plus du Coran lui-même ?',
+      ar: 'ما الكتب التي سمّاها القرآن سوى القرآن نفسه؟',
+      en: 'Which Books does the Qur\'an name, besides the Qur\'an itself?',
     },
     options: [
-      { id: 'a', text: { fr: 'Bible, Coran, Védas, Torah', ar: 'الإنجيل، القرآن، الفيدا، التوراة', en: 'Bible, Quran, Vedas, Torah' } },
-      { id: 'b', text: { fr: 'Coran uniquement', ar: 'القرآن فقط', en: 'Quran only' } },
-      { id: 'c', text: { fr: 'Torah, Zabur (Psaumes), Injil (Évangile), Coran', ar: 'التوراة، الزبور، الإنجيل، القرآن', en: 'Torah, Zabur (Psalms), Injil (Gospel), Quran' } },
-      { id: 'd', text: { fr: 'Torah et Coran uniquement', ar: 'التوراة والقرآن فقط', en: 'Torah and Quran only' } },
+      { id: 'a', text: { fr: 'Seulement la Torah', ar: 'التوراة فقط', en: 'Only the Torah' } },
+      { id: 'b', text: { fr: 'La Torah et le Talmud', ar: 'التوراة والتلمود', en: 'The Torah and the Talmud' } },
+      { id: 'c', text: { fr: 'L\'Évangile et les épîtres de Paul', ar: 'الإنجيل ورسائل بولس', en: 'The Gospel and the epistles of Paul' } },
+      { id: 'd', text: { fr: 'La Torah, l\'Évangile, les Psaumes (Zabūr) et les Feuilles d\'Abraham et de Moïse', ar: 'التوراة والإنجيل والزبور وصحف إبراهيم وموسى', en: 'The Torah, the Gospel, the Psalms (Zabūr) and the Scriptures of Abraham and Moses' } },
     ],
-    correctAnswer: 2,
+    correctAnswer: 3,
     explanation: {
-      fr: 'Torah (révélée à Musa), Zabur/Psaumes (à Dawud), Injil/Évangile (à \'Isa), Coran (à Muhammad ﷺ). Il y a aussi les Suhuf d\'Ibrahim et Musa.',
-      ar: 'التوراة (لموسى)، الزبور (لداود)، الإنجيل (لعيسى)، القرآن (لمحمد ﷺ). وهناك أيضًا صحف إبراهيم وموسى.',
-      en: 'Torah (to Musa), Zabur/Psalms (to Dawud), Injil/Gospel (to \'Isa), Quran (to Muhammad ﷺ). There are also Suhuf of Ibrahim and Musa.',
+      fr: 'La Torah, « guide et lumière » (Al-Mā\'ida 44) ; l\'Évangile donné à Jésus (Al-Mā\'ida 46) ; le Zabūr donné à David (An-Nisā\' 163) ; les Feuilles d\'Abraham et de Moïse (Al-A\'lā 18-19). Le Coran les confirme et prévaut sur eux (Al-Mā\'ida 48).',
+      ar: 'التوراة فيها هدى ونور (المائدة: 44)، والإنجيل أوتيه عيسى (المائدة: 46)، والزبور أوتيه داود (النساء: 163)، وصحف إبراهيم وموسى (الأعلى: 18-19). والقرآن مصدّق لها ومهيمن عليها (المائدة: 48).',
+      en: 'The Torah, "guidance and light" (Al-Ma\'idah 44); the Gospel given to Jesus (Al-Ma\'idah 46); the Zabūr given to David (An-Nisa\' 163); the Scriptures of Abraham and Moses (Al-A\'la 18-19). The Qur\'an confirms them and is a criterion over them (Al-Ma\'idah 48).',
     },
     points: 2,
     difficulty: 'medium',
@@ -234,21 +237,21 @@ const imanQuestions: ExamQuestion[] = [
   {
     id: 'aqeedah-iman-005',
     question: {
-      fr: 'Combien de prophètes sont nommés dans le Coran ?',
-      ar: 'كم نبيًا سُمّي في القرآن؟',
-      en: 'How many prophets are named in the Quran?',
+      fr: 'Le Coran raconte-t-il l\'histoire de tous les messagers ?',
+      ar: 'هل قصّ القرآن خبر جميع الرسل؟',
+      en: 'Does the Qur\'an relate the story of every messenger?',
     },
     options: [
-      { id: 'a', text: { fr: '10 prophètes', ar: '10 أنبياء', en: '10 prophets' } },
-      { id: 'b', text: { fr: '50 prophètes', ar: '50 نبيًا', en: '50 prophets' } },
-      { id: 'c', text: { fr: '100 prophètes', ar: '100 نبي', en: '100 prophets' } },
-      { id: 'd', text: { fr: '25 prophètes', ar: '25 نبيًا', en: '25 prophets' } },
+      { id: 'a', text: { fr: 'Oui, il les nomme tous', ar: 'نعم، سمّاهم جميعًا', en: 'Yes, it names them all' } },
+      { id: 'b', text: { fr: 'Oui, et ils sont exactement vingt-cinq', ar: 'نعم، وهم خمسة وعشرون بالضبط', en: 'Yes, and there are exactly twenty-five' } },
+      { id: 'c', text: { fr: 'Non : il y a des messagers dont Allah n\'a pas raconté l\'histoire à Son Prophète ﷺ', ar: 'لا، فمن الرسل من لم يقصصه الله على نبيه ﷺ', en: 'No: there are messengers whose stories Allah did not relate to His Prophet ﷺ' } },
+      { id: 'd', text: { fr: 'Il ne parle que de Muhammad ﷺ', ar: 'لا يذكر إلا محمدًا ﷺ', en: 'It only speaks of Muhammad ﷺ' } },
     ],
-    correctAnswer: 3,
+    correctAnswer: 2,
     explanation: {
-      fr: '25 prophètes sont nommés dans le Coran, mais leur nombre total est beaucoup plus grand (124 000 selon certains hadiths).',
-      ar: 'سُمّي في القرآن 25 نبيًا، لكن عددهم الإجمالي أكبر بكثير (124 ألفًا حسب بعض الأحاديث).',
-      en: '25 prophets are named in the Quran, but their total number is much greater (124,000 according to some hadiths).',
+      fr: '« Et il y a des messagers dont Nous t\'avons raconté l\'histoire précédemment, et des messagers dont Nous ne t\'avons point raconté l\'histoire » (An-Nisā\' 164). On croit en tous, et en ceux qu\'Allah a nommés par leur nom, comme les dix-huit des versets 83 à 86 d\'al-An\'ām.',
+      ar: 'قال تعالى: ﴿ وَرُسُلًا قَدْ قَصَصْنَاهُمْ عَلَيْكَ مِنْ قَبْلُ وَرُسُلًا لَمْ نَقْصُصْهُمْ عَلَيْكَ ﴾ (النساء: 164). فنؤمن بهم جميعًا، وبمن سمّاه الله منهم بعينه، كالثمانية عشر في آيات الأنعام (83-86).',
+      en: '"And [We sent] messengers about whom We have related [their stories] to you before and messengers about whom We have not related to you" (An-Nisa\' 164). We believe in all of them, and in those Allah has named, such as the eighteen in verses 83 to 86 of al-An\'am.',
     },
     points: 2,
     difficulty: 'medium',
@@ -257,28 +260,28 @@ const imanQuestions: ExamQuestion[] = [
 ];
 
 // ============================================
-// Questions - Asma' wa Sifat (Noms et Attributs)
+// Noms et attributs (Aqîda 2, leçon 4)
 // ============================================
 
 const asmaQuestions: ExamQuestion[] = [
   {
     id: 'aqeedah-asma-001',
     question: {
-      fr: 'Combien de noms d\'Allah sont mentionnés dans le hadith célèbre ?',
-      ar: 'كم اسمًا لله ذُكر في الحديث الشهير؟',
-      en: 'How many names of Allah are mentioned in the famous hadith?',
+      fr: 'Combien de noms d\'Allah le hadith d\'Abū Hurayra mentionne-t-il, avec la promesse du Paradis à qui les recense ?',
+      ar: 'كم اسمًا لله ذكر حديث أبي هريرة مع وعد من أحصاها بالجنة؟',
+      en: 'How many names of Allah does the hadith of Abū Hurayrah mention, with the promise of Paradise to whoever enumerates them?',
     },
     options: [
-      { id: 'a', text: { fr: '99 noms', ar: '99 اسمًا', en: '99 names' } },
-      { id: 'b', text: { fr: '50 noms', ar: '50 اسمًا', en: '50 names' } },
-      { id: 'c', text: { fr: '100 noms', ar: '100 اسم', en: '100 names' } },
-      { id: 'd', text: { fr: '1000 noms', ar: '1000 اسم', en: '1000 names' } },
+      { id: 'a', text: { fr: 'Cinquante', ar: 'خمسون', en: 'Fifty' } },
+      { id: 'b', text: { fr: 'Quatre-vingt-dix-neuf, cent moins un', ar: 'تسعة وتسعون، مائة إلا واحدًا', en: 'Ninety-nine, one hundred minus one' } },
+      { id: 'c', text: { fr: 'Cent', ar: 'مائة', en: 'One hundred' } },
+      { id: 'd', text: { fr: 'Mille et un', ar: 'ألف وواحد', en: 'One thousand and one' } },
     ],
-    correctAnswer: 0,
+    correctAnswer: 1,
     explanation: {
-      fr: 'Le Prophète ﷺ a dit : "Allah a 99 noms, cent moins un. Celui qui les apprend entrera au Paradis." Les noms d\'Allah sont en réalité illimités.',
-      ar: 'قال النبي ﷺ: "إن لله تسعة وتسعين اسمًا، مائة إلا واحدًا، من أحصاها دخل الجنة." وأسماء الله في الحقيقة غير محدودة.',
-      en: 'The Prophet ﷺ said: "Allah has 99 names, one hundred minus one. Whoever learns them will enter Paradise." Allah\'s names are actually unlimited.',
+      fr: '« Allah a quatre-vingt-dix-neuf noms, cent moins un : quiconque les recense entre au Paradis » (al-Bukhārī 2736, Muslim 2677). Et Allah dit : « C\'est à Allah qu\'appartiennent les noms les plus beaux. Invoquez-Le par ces noms » (Al-A\'rāf 180).',
+      ar: 'قال ﷺ: « إِنَّ لِلَّهِ تِسْعَةً وَتِسْعِينَ اسْمَا مِائَةً إِلاَّ وَاحِدًا مَنْ أَحْصَاهَا دَخَلَ الْجَنَّةَ » (البخاري 2736، مسلم 2677). وقال تعالى: ﴿ وَلِلَّهِ الْأَسْمَاءُ الْحُسْنَىٰ فَادْعُوهُ بِهَا ﴾ (الأعراف: 180).',
+      en: '"Allah has ninety-nine names, one hundred minus one: whoever enumerates them enters Paradise" (al-Bukhārī 2736, Muslim 2677). And Allah says: "And to Allah belong the best names, so invoke Him by them" (Al-A\'raf 180).',
     },
     points: 2,
     difficulty: 'easy',
@@ -287,21 +290,21 @@ const asmaQuestions: ExamQuestion[] = [
   {
     id: 'aqeedah-asma-002',
     question: {
-      fr: 'Quelle est la méthodologie correcte concernant les attributs d\'Allah ?',
-      ar: 'ما المنهج الصحيح في صفات الله؟',
-      en: 'What is the correct methodology regarding Allah\'s attributes?',
+      fr: 'Comment Ibn Taymiyya formule-t-il, dans al-\'Aqīda al-Wāsiṭiyya, la croyance aux attributs d\'Allah ?',
+      ar: 'كيف صاغ ابن تيمية في العقيدة الواسطية الإيمان بصفات الله؟',
+      en: 'How does Ibn Taymiyyah, in al-\'Aqīdah al-Wāsiṭiyyah, formulate belief in Allah\'s attributes?',
     },
     options: [
-      { id: 'a', text: { fr: 'Les nier complètement', ar: 'نفيها بالكامل', en: 'Deny them completely' } },
-      { id: 'b', text: { fr: 'Les interpréter métaphoriquement', ar: 'تأويلها مجازيًا', en: 'Interpret them metaphorically' } },
-      { id: 'c', text: { fr: 'Les affirmer sans les comparer aux créatures ni les déformer', ar: 'إثباتها بلا تشبيه ولا تحريف', en: 'Affirm them without comparing to creation or distorting' } },
-      { id: 'd', text: { fr: 'Les comparer aux attributs humains', ar: 'تشبيهها بصفات البشر', en: 'Compare them to human attributes' } },
+      { id: 'a', text: { fr: 'Interpréter chaque attribut au sens figuré', ar: 'تأويل كل صفة على المجاز', en: 'Interpreting every attribute figuratively' } },
+      { id: 'b', text: { fr: 'Se taire sur les attributs sans y croire', ar: 'السكوت عن الصفات دون الإيمان بها', en: 'Remaining silent about the attributes without believing in them' } },
+      { id: 'c', text: { fr: 'Croire en ce par quoi Allah S\'est décrit et Son Messager ﷺ L\'a décrit, sans déformation ni négation, sans en chercher le comment ni Le comparer', ar: 'الإيمان بما وصف الله به نفسه ووصفه به رسوله ﷺ من غير تحريف ولا تعطيل ومن غير تكييف ولا تمثيل', en: 'Believing in what Allah described Himself with and His Messenger ﷺ described Him with, without distortion or negation, without asking how or likening Him' } },
+      { id: 'd', text: { fr: 'Comparer les attributs d\'Allah à ceux de l\'homme', ar: 'تشبيه صفات الله بصفات الإنسان', en: 'Comparing Allah\'s attributes to man\'s' } },
     ],
     correctAnswer: 2,
     explanation: {
-      fr: 'On affirme les attributs comme Allah et Son Messager les ont décrits, sans Takyif (demander comment), Tamthil (comparer), Ta\'til (nier) ou Tahrif (déformer).',
-      ar: 'نُثبت الصفات كما وصفها الله ورسوله، بلا تكييف ولا تمثيل ولا تعطيل ولا تحريف.',
-      en: 'We affirm attributes as Allah and His Messenger described them, without Takyif (asking how), Tamthil (comparing), Ta\'til (denying) or Tahrif (distorting).',
+      fr: 'Ibn Taymiyya : « Fait partie de la foi en Allah : croire en ce par quoi Il S\'est décrit dans Son Livre et en ce par quoi Son Messager Muhammad ﷺ L\'a décrit, sans déformation ni négation, et sans en chercher le comment ni Le comparer » (al-\'Aqīda al-Wāsiṭiyya). D\'où les quatre choses évitées : taḥrīf, ta\'ṭīl, takyīf, tamthīl.',
+      ar: 'قال ابن تيمية في العقيدة الواسطية: ومن الإيمان بالله الإيمان بما وصف به نفسه في كتابه وبما وصفه به رسوله محمد ﷺ من غير تحريف ولا تعطيل ومن غير تكييف ولا تمثيل. فهي أربعة يُجتنب: التحريف والتعطيل والتكييف والتمثيل.',
+      en: 'Ibn Taymiyyah: "Part of faith in Allah is to believe in what He has described Himself with in His Book and in what His Messenger Muhammad ﷺ has described Him with, without distortion or negation, and without asking how or likening Him" (al-\'Aqīdah al-Wāsiṭiyyah). Hence the four things avoided: taḥrīf, ta\'ṭīl, takyīf, tamthīl.',
     },
     points: 3,
     difficulty: 'hard',
@@ -310,21 +313,21 @@ const asmaQuestions: ExamQuestion[] = [
   {
     id: 'aqeedah-asma-003',
     question: {
-      fr: 'Que signifie "Ar-Rahman" ?',
-      ar: 'ما معنى "الرحمن"؟',
-      en: 'What does "Ar-Rahman" mean?',
+      fr: 'Que demande le verset d\'al-A\'rāf (180) de faire des plus beaux noms d\'Allah ?',
+      ar: 'بمَ أمرت آية الأعراف (180) في أسماء الله الحسنى؟',
+      en: 'What does the verse of al-A\'raf (180) command concerning Allah\'s most beautiful names?',
     },
     options: [
-      { id: 'a', text: { fr: 'Le Tout-Puissant', ar: 'القدير', en: 'The Almighty' } },
-      { id: 'b', text: { fr: 'Le Créateur', ar: 'الخالق', en: 'The Creator' } },
-      { id: 'c', text: { fr: 'Le Pardonneur', ar: 'الغفور', en: 'The Forgiver' } },
-      { id: 'd', text: { fr: 'Le Tout Miséricordieux (miséricorde englobante)', ar: 'ذو الرحمة الواسعة', en: 'The Most Merciful (encompassing mercy)' } },
+      { id: 'a', text: { fr: 'L\'invoquer par eux', ar: 'أن يُدعى بها', en: 'To invoke Him by them' } },
+      { id: 'b', text: { fr: 'Les écrire sur les murs pour se protéger', ar: 'أن تُكتب على الجدران للحماية', en: 'To write them on walls for protection' } },
+      { id: 'c', text: { fr: 'Les répéter sans en connaître le sens', ar: 'أن تُردّد دون فهم معناها', en: 'To repeat them without knowing their meaning' } },
+      { id: 'd', text: { fr: 'En inventer de nouveaux', ar: 'أن يُخترع غيرها', en: 'To invent new ones' } },
     ],
-    correctAnswer: 3,
+    correctAnswer: 0,
     explanation: {
-      fr: 'Ar-Rahman indique une miséricorde vaste qui englobe toute la création. Ar-Rahim indique une miséricorde spéciale pour les croyants.',
-      ar: 'الرحمن يدل على رحمة واسعة تشمل جميع الخلق. والرحيم يدل على رحمة خاصة بالمؤمنين.',
-      en: 'Ar-Rahman indicates vast mercy encompassing all creation. Ar-Rahim indicates special mercy for believers.',
+      fr: '« C\'est à Allah qu\'appartiennent les noms les plus beaux. Invoquez-Le par ces noms » (Al-A\'rāf 180). L\'Aqîda avancée en fait la première forme de tawassul légitime : « Ô Miséricordieux, fais-moi miséricorde ». Et on ne Lui donne un nom que par un texte (Al-Isrā\' 36).',
+      ar: 'قال تعالى: ﴿ وَلِلَّهِ الْأَسْمَاءُ الْحُسْنَىٰ فَادْعُوهُ بِهَا ﴾ (الأعراف: 180). وجعلها درس العقيدة المتقدمة أول أنواع التوسل المشروع: يا رحيم ارحمني. ولا يُسمّى الله إلا بما ورد به النص (الإسراء: 36).',
+      en: '"And to Allah belong the best names, so invoke Him by them" (Al-A\'raf 180). The Advanced Aqeedah course makes it the first form of legitimate tawassul: "O Most Merciful, have mercy on me". And He is named only through a text (Al-Isra\' 36).',
     },
     points: 2,
     difficulty: 'easy',
@@ -333,21 +336,21 @@ const asmaQuestions: ExamQuestion[] = [
   {
     id: 'aqeedah-asma-004',
     question: {
-      fr: 'Quel verset résume parfaitement le Tawhid al-Asma\' wa Sifat ?',
-      ar: 'أي آية تلخص توحيد الأسماء والصفات؟',
-      en: 'Which verse perfectly summarizes Tawhid al-Asma\' wa Sifat?',
+      fr: 'Quel verset nie toute ressemblance tout en affirmant l\'ouïe et la vue d\'Allah ?',
+      ar: 'ما الآية التي تنفي المماثلة وتثبت السمع والبصر لله؟',
+      en: 'Which verse denies any likeness while affirming Allah\'s hearing and sight?',
     },
     options: [
-      { id: 'a', text: { fr: '"Il n\'y a rien qui Lui ressemble, et Il est l\'Audient, le Clairvoyant" (42:11)', ar: '"ليس كمثله شيء وهو السميع البصير" (42:11)', en: '"There is nothing like unto Him, and He is the Hearing, the Seeing" (42:11)' } },
-      { id: 'b', text: { fr: 'Al-Fatiha 1:1', ar: 'الفاتحة 1:1', en: 'Al-Fatiha 1:1' } },
-      { id: 'c', text: { fr: 'An-Nas 114:1', ar: 'الناس 114:1', en: 'An-Nas 114:1' } },
-      { id: 'd', text: { fr: 'Al-Baqara 2:1', ar: 'البقرة 2:1', en: 'Al-Baqara 2:1' } },
+      { id: 'a', text: { fr: 'Al-Ikhlāṣ 1', ar: 'الإخلاص: 1', en: 'Al-Ikhlas 1' } },
+      { id: 'b', text: { fr: 'Al-Fātiḥa 2', ar: 'الفاتحة: 2', en: 'Al-Fatihah 2' } },
+      { id: 'c', text: { fr: 'Al-Baqara 286', ar: 'البقرة: 286', en: 'Al-Baqarah 286' } },
+      { id: 'd', text: { fr: 'Ash-Shūrā 11', ar: 'الشورى: 11', en: 'Ash-Shura 11' } },
     ],
-    correctAnswer: 0,
+    correctAnswer: 3,
     explanation: {
-      fr: 'Ce verset (Ash-Shura 42:11) affirme les attributs d\'Allah (Audient, Clairvoyant) tout en niant toute ressemblance avec la création.',
-      ar: 'هذه الآية (الشورى 42:11) تُثبت صفات الله (السميع البصير) وتنفي أي مشابهة للخلق.',
-      en: 'This verse (Ash-Shura 42:11) affirms Allah\'s attributes (Hearing, Seeing) while denying any similarity to creation.',
+      fr: '« Il n\'y a rien qui Lui ressemble ; et c\'est Lui l\'Audient, le Clairvoyant » (Ash-Shūrā 11). La première moitié nie toute ressemblance, la seconde affirme l\'ouïe et la vue : c\'est la règle entre ceux qui assimilent et ceux qui nient.',
+      ar: 'قال تعالى: ﴿ لَيْسَ كَمِثْلِهِ شَيْءٌ ۖ وَهُوَ السَّمِيعُ الْبَصِيرُ ﴾ (الشورى: 11). فأوّلها ينفي المماثلة، وآخرها يثبت السمع والبصر، وهي القاعدة بين المشبّهة والمعطّلة.',
+      en: '"There is nothing like unto Him, and He is the Hearing, the Seeing" (Ash-Shura 11). The first half denies any likeness, the second affirms hearing and sight: it is the rule between those who liken and those who deny.',
     },
     points: 3,
     difficulty: 'hard',
@@ -356,28 +359,28 @@ const asmaQuestions: ExamQuestion[] = [
 ];
 
 // ============================================
-// Questions - Al-Yawm al-Akhir (Jour Dernier)
+// Jour dernier (Aqîda 2, leçon 8)
 // ============================================
 
 const akhiraQuestions: ExamQuestion[] = [
   {
     id: 'aqeedah-akhira-001',
     question: {
-      fr: 'Que se passe-t-il dans la tombe selon la croyance islamique ?',
-      ar: 'ماذا يحدث في القبر حسب العقيدة الإسلامية؟',
-      en: 'What happens in the grave according to Islamic belief?',
+      fr: 'Quelles questions les deux anges posent-ils au défunt dans la tombe, selon le hadith d\'al-Barā\' ?',
+      ar: 'ما الأسئلة التي يسألها الملكان الميت في قبره في حديث البراء؟',
+      en: 'What questions do the two angels ask the deceased in the grave, according to the hadith of al-Barā\'?',
     },
     options: [
-      { id: 'a', text: { fr: 'Rien, le corps dort', ar: 'لا شيء، الجسد نائم', en: 'Nothing, the body sleeps' } },
-      { id: 'b', text: { fr: 'Réincarnation immédiate', ar: 'تناسخ فوري', en: 'Immediate reincarnation' } },
-      { id: 'c', text: { fr: 'Deux anges (Munkar et Nakir) interrogent sur le Seigneur, la religion et le Prophète', ar: 'ملكان (منكر ونكير) يسألان عن الرب والدين والنبي', en: 'Two angels (Munkar and Nakir) question about Lord, religion and Prophet' } },
-      { id: 'd', text: { fr: 'Jugement final immédiat', ar: 'الحساب النهائي فورًا', en: 'Immediate final judgment' } },
+      { id: 'a', text: { fr: 'Combien as-tu gagné ? Où as-tu vécu ?', ar: 'كم كسبت؟ وأين عشت؟', en: 'How much did you earn? Where did you live?' } },
+      { id: 'b', text: { fr: 'Qui est ton Seigneur ? Quelle est ta religion ? Qui est cet homme qui a été envoyé parmi vous ?', ar: 'من ربك؟ ما دينك؟ من هذا الرجل الذي بُعث فيكم؟', en: 'Who is your Lord? What is your religion? Who is this man who was sent among you?' } },
+      { id: 'c', text: { fr: 'Combien de prières as-tu faites ?', ar: 'كم صليت؟', en: 'How many prayers did you pray?' } },
+      { id: 'd', text: { fr: 'Aucune : il n\'y a pas d\'interrogatoire', ar: 'لا شيء، فلا سؤال في القبر', en: 'None: there is no questioning' } },
     ],
-    correctAnswer: 2,
+    correctAnswer: 1,
     explanation: {
-      fr: 'La vie dans la tombe (Barzakh) inclut les questions des anges : Qui est ton Seigneur ? Quelle est ta religion ? Qui est ton prophète ? Le croyant répond correctement.',
-      ar: 'الحياة في القبر (البرزخ) تتضمن سؤال الملائكة: من ربك؟ ما دينك؟ من نبيك؟ والمؤمن يجيب صوابًا.',
-      en: 'Life in the grave (Barzakh) includes angels\' questions: Who is your Lord? What is your religion? Who is your prophet? The believer answers correctly.',
+      fr: 'Deux anges font asseoir le défunt et lui demandent : « Qui est ton Seigneur ? », « Quelle est ta religion ? », « Qui est cet homme qui a été envoyé parmi vous ? ». Quand le croyant répond, un crieur appelle du ciel : « Mon serviteur a dit vrai » (Abū Dāwūd 4753).',
+      ar: 'يأتيه ملكان فيُجلسانه فيقولان: من ربك؟ ما دينك؟ ما هذا الرجل الذي بُعث فيكم؟ فإذا أجاب المؤمن نادى منادٍ من السماء: « أَنْ قَدْ صَدَقَ عَبْدِي » (أبو داود 4753).',
+      en: 'Two angels sit the deceased up and ask him: "Who is your Lord?", "What is your religion?", "Who is this man who was sent among you?". When the believer answers, a caller calls out from the heaven: "My servant has spoken the truth" (Abū Dāwūd 4753).',
     },
     points: 2,
     difficulty: 'medium',
@@ -386,21 +389,21 @@ const akhiraQuestions: ExamQuestion[] = [
   {
     id: 'aqeedah-akhira-002',
     question: {
-      fr: 'Quels sont les signes majeurs du Jour du Jugement ?',
-      ar: 'ما علامات الساعة الكبرى؟',
-      en: 'What are the major signs of the Day of Judgment?',
+      fr: 'Combien de grands signes le Prophète ﷺ a-t-il annoncés avant l\'Heure, d\'après Ḥudhayfa ibn Asīd ?',
+      ar: 'كم آية كبرى ذكرها النبي ﷺ قبل الساعة في حديث حذيفة بن أسيد؟',
+      en: 'How many major signs did the Prophet ﷺ announce before the Hour, according to Ḥudhayfah ibn Asīd?',
     },
     options: [
-      { id: 'a', text: { fr: 'Seulement le lever du soleil de l\'ouest', ar: 'طلوع الشمس من مغربها فقط', en: 'Only the rising of the sun from the west' } },
-      { id: 'b', text: { fr: 'Aucun signe spécifique', ar: 'لا علامات محددة', en: 'No specific signs' } },
-      { id: 'c', text: { fr: 'Seulement des signes scientifiques', ar: 'علامات علمية فقط', en: 'Only scientific signs' } },
-      { id: 'd', text: { fr: 'Dajjal, descente de \'Isa, Gog et Magog, lever du soleil de l\'ouest, fumée, etc.', ar: 'الدجال، نزول عيسى، يأجوج ومأجوج، طلوع الشمس من مغربها، الدخان، إلخ', en: 'Dajjal, descent of \'Isa, Gog and Magog, sun rising from west, smoke, etc.' } },
+      { id: 'a', text: { fr: 'Dix : la fumée, le Dajjāl, la Bête, le lever du soleil à l\'Occident, la descente de Jésus, Gog et Magog, trois effondrements de terre et un feu sortant du Yémen', ar: 'عشر: الدخان، والدجال، والدابة، وطلوع الشمس من مغربها، ونزول عيسى، ويأجوج ومأجوج، وثلاثة خسوف، ونار تخرج من اليمن', en: 'Ten: the smoke, the Dajjāl, the Beast, the rising of the sun from the West, the descent of Jesus, Gog and Magog, three collapses of the earth and a fire coming out of Yemen' } },
+      { id: 'b', text: { fr: 'Trois : la guerre, la famine et l\'épidémie', ar: 'ثلاث: الحرب والمجاعة والوباء', en: 'Three: war, famine and epidemic' } },
+      { id: 'c', text: { fr: 'Sept, tous déjà apparus', ar: 'سبع، ظهرت كلها', en: 'Seven, all of which have already appeared' } },
+      { id: 'd', text: { fr: 'Aucun : l\'Heure vient sans signe', ar: 'لا شيء، فالساعة تأتي بلا علامة', en: 'None: the Hour comes without any sign' } },
     ],
-    correctAnswer: 3,
+    correctAnswer: 0,
     explanation: {
-      fr: 'Les 10 signes majeurs incluent : le Dajjal, la descente de \'Isa, Ya\'juj et Ma\'juj, le lever du soleil de l\'ouest, la Bête, trois éclipses, la fumée, le feu.',
-      ar: 'العلامات الكبرى العشر تشمل: الدجال، نزول عيسى، يأجوج ومأجوج، طلوع الشمس من مغربها، الدابة، 3 خسوفات، الدخان، النار.',
-      en: 'The 10 major signs include: Dajjal, descent of \'Isa, Ya\'juj and Ma\'juj, sun rising from west, the Beast, three eclipses, smoke, fire.',
+      fr: '« Elle ne viendra pas avant que vous ne voyiez dix signes » (Muslim 2901). Ḥudhayfa ibn Asīd rapporte que le Prophète ﷺ les nomma : la fumée, le Dajjāl, la Bête, le lever du soleil à l\'Occident, la descente de Jésus fils de Marie, Gog et Magog, trois effondrements de terre (à l\'Orient, à l\'Occident et dans la péninsule Arabique), et un feu sortant du Yémen.',
+      ar: 'قال ﷺ: « إِنَّهَا لَنْ تَقُومَ حَتَّى تَرَوْنَ قَبْلَهَا عَشْرَ آيَاتٍ » (مسلم 2901)، فذكر الدخان والدجال والدابة وطلوع الشمس من مغربها ونزول عيسى ابن مريم ويأجوج ومأجوج وثلاثة خسوف: خسف بالمشرق وخسف بالمغرب وخسف بجزيرة العرب، وآخر ذلك نار تخرج من اليمن.',
+      en: '"It will not come until you see ten signs before it" (Muslim 2901). Ḥudhayfah ibn Asīd relates that the Prophet ﷺ named them: the smoke, the Dajjāl, the Beast, the rising of the sun from the West, the descent of Jesus son of Mary, Gog and Magog, three collapses of the earth (in the East, in the West and in the Arabian Peninsula), and a fire coming out of Yemen.',
     },
     points: 3,
     difficulty: 'hard',
@@ -409,21 +412,21 @@ const akhiraQuestions: ExamQuestion[] = [
   {
     id: 'aqeedah-akhira-003',
     question: {
-      fr: 'Qu\'est-ce que le Sirat ?',
-      ar: 'ما هو الصراط؟',
-      en: 'What is the Sirat?',
+      fr: 'Qu\'est-ce que le Ṣirāṭ ?',
+      ar: 'ما الصراط؟',
+      en: 'What is the Ṣirāṭ?',
     },
     options: [
-      { id: 'a', text: { fr: 'Un pont au-dessus de l\'Enfer que tous devront traverser', ar: 'جسر فوق النار يمر عليه الجميع', en: 'A bridge over Hell that all must cross' } },
-      { id: 'b', text: { fr: 'Un livre de compte', ar: 'كتاب الحساب', en: 'A book of account' } },
-      { id: 'c', text: { fr: 'Une porte du Paradis', ar: 'باب من أبواب الجنة', en: 'A gate of Paradise' } },
-      { id: 'd', text: { fr: 'Un ange', ar: 'ملَك', en: 'An angel' } },
+      { id: 'a', text: { fr: 'Le livre des œuvres de chacun', ar: 'كتاب أعمال كل إنسان', en: 'Each person\'s record of deeds' } },
+      { id: 'b', text: { fr: 'Le Bassin du Prophète ﷺ', ar: 'حوض النبي ﷺ', en: 'The Prophet\'s ﷺ Basin' } },
+      { id: 'c', text: { fr: 'Un pont dressé au-dessus de l\'Enfer, que le Prophète ﷺ et sa communauté seront les premiers à franchir', ar: 'جسر يُضرب على متن جهنم، يكون النبي ﷺ وأمته أول من يجيزه', en: 'A bridge set up over Hell, which the Prophet ﷺ and his community will be the first to cross' } },
+      { id: 'd', text: { fr: 'Une montagne du Paradis', ar: 'جبل في الجنة', en: 'A mountain in Paradise' } },
     ],
-    correctAnswer: 0,
+    correctAnswer: 2,
     explanation: {
-      fr: 'Le Sirat est un pont plus fin qu\'un cheveu et plus tranchant qu\'une épée. Les croyants le traverseront à des vitesses différentes selon leurs œuvres.',
-      ar: 'الصراط جسر أدق من الشعرة وأحد من السيف. والمؤمنون يجتازونه بسرعات مختلفة حسب أعمالهم.',
-      en: 'The Sirat is a bridge thinner than a hair and sharper than a sword. Believers will cross it at different speeds based on their deeds.',
+      fr: '« Le Pont sera dressé au-dessus de l\'Enfer, et nous serons, moi et ma communauté, les premiers à le franchir » (al-Bukhārī 7437). Et : « Il n\'y a personne parmi vous qui ne passera pas par [L\'Enfer] » (Maryam 71).',
+      ar: 'قال ﷺ: « وَيُضْرَبُ الصِّرَاطُ بَيْنَ ظَهْرَىْ جَهَنَّمَ، فَأَكُونُ أَنَا وَأُمَّتِي أَوَّلَ مَنْ يُجِيزُهَا » (البخاري 7437). وقال تعالى: ﴿ وَإِنْ مِنْكُمْ إِلَّا وَارِدُهَا ﴾ (مريم: 71).',
+      en: '"The Bridge will be set up over Hell, and my community and I will be the first to cross it" (al-Bukhārī 7437). And: "And there is none of you except he will come to it" (Maryam 71).',
     },
     points: 2,
     difficulty: 'medium',
@@ -432,21 +435,21 @@ const akhiraQuestions: ExamQuestion[] = [
   {
     id: 'aqeedah-akhira-004',
     question: {
-      fr: 'Le Paradis et l\'Enfer sont-ils déjà créés ?',
-      ar: 'هل الجنة والنار مخلوقتان الآن؟',
-      en: 'Are Paradise and Hell already created?',
+      fr: 'Qu\'Allah a-t-Il préparé pour Ses serviteurs vertueux, selon le hadith qudsī ?',
+      ar: 'ماذا أعدّ الله لعباده الصالحين في الحديث القدسي؟',
+      en: 'What has Allah prepared for His righteous servants, according to the ḥadīth qudsī?',
     },
     options: [
-      { id: 'a', text: { fr: 'Non, ils seront créés le Jour du Jugement', ar: 'لا، سيُخلقان يوم القيامة', en: 'No, they will be created on Judgment Day' } },
-      { id: 'b', text: { fr: 'Seulement le Paradis existe', ar: 'الجنة فقط موجودة', en: 'Only Paradise exists' } },
-      { id: 'c', text: { fr: 'Oui, ils existent déjà et sont éternels', ar: 'نعم، موجودتان الآن وأبديتان', en: 'Yes, they exist now and are eternal' } },
-      { id: 'd', text: { fr: 'On ne sait pas', ar: 'لا نعلم', en: 'We don\'t know' } },
+      { id: 'a', text: { fr: 'Des palais semblables à ceux de ce monde', ar: 'قصورًا كقصور الدنيا', en: 'Palaces like those of this world' } },
+      { id: 'b', text: { fr: 'Rien qui dépasse l\'imagination humaine', ar: 'شيئًا لا يتجاوز خيال البشر', en: 'Nothing beyond human imagination' } },
+      { id: 'c', text: { fr: 'Une récompense réservée aux seuls prophètes', ar: 'جزاءً خاصًّا بالأنبياء', en: 'A reward reserved for the prophets alone' } },
+      { id: 'd', text: { fr: 'Ce qu\'aucun œil n\'a vu, ce qu\'aucune oreille n\'a entendu et ce qui n\'est jamais venu à l\'esprit d\'un être humain', ar: 'ما لا عين رأت ولا أذن سمعت ولا خطر على قلب بشر', en: 'What no eye has seen, no ear has heard, and what has never occurred to the heart of a human being' } },
     ],
-    correctAnswer: 2,
+    correctAnswer: 3,
     explanation: {
-      fr: 'Selon Ahl as-Sunnah, le Paradis et l\'Enfer sont déjà créés, comme le prouvent de nombreux hadiths (Mi\'raj, etc.). Ils sont éternels.',
-      ar: 'عند أهل السنة، الجنة والنار مخلوقتان الآن، كما دلت الأحاديث (المعراج، إلخ). وهما أبديتان.',
-      en: 'According to Ahl as-Sunnah, Paradise and Hell are already created, as proven by many hadiths (Mi\'raj, etc.). They are eternal.',
+      fr: '« Allah a dit : J\'ai préparé pour Mes serviteurs vertueux ce qu\'aucun œil n\'a vu, ce qu\'aucune oreille n\'a entendu et ce qui n\'est jamais venu à l\'esprit d\'un être humain » (al-Bukhārī 3244). Et le plus grand bonheur sera de voir Allah (Al-Qiyāma 22-23).',
+      ar: 'قال ﷺ: « قَالَ اللَّهُ أَعْدَدْتُ لِعِبَادِي الصَّالِحِينَ مَا لاَ عَيْنَ رَأَتْ، وَلاَ أُذُنَ سَمِعَتْ، وَلاَ خَطَرَ عَلَى قَلْبِ بَشَرٍ » (البخاري 3244). وأعظم النعيم رؤية الله (القيامة: 22-23).',
+      en: '"Allah said: I have prepared for My righteous servants what no eye has seen, no ear has heard, and what has never occurred to the heart of a human being" (al-Bukhārī 3244). And the greatest joy will be to see Allah (Al-Qiyamah 22-23).',
     },
     points: 2,
     difficulty: 'medium',
@@ -455,28 +458,28 @@ const akhiraQuestions: ExamQuestion[] = [
 ];
 
 // ============================================
-// Questions - Al-Qadar (Le Destin)
+// Destin (Aqîda 2, leçon 9)
 // ============================================
 
 const qadarQuestions: ExamQuestion[] = [
   {
     id: 'aqeedah-qadar-001',
     question: {
-      fr: 'Quels sont les 4 niveaux de la croyance au Qadar (destin) ?',
-      ar: 'ما مراتب الإيمان بالقدر الأربع؟',
-      en: 'What are the 4 levels of belief in Qadar (destiny)?',
+      fr: 'Quels sont les quatre degrés du destin selon Ibn al-Qayyim (Shifā\' al-\'Alīl, chapitre 10) ?',
+      ar: 'ما مراتب القدر الأربع عند ابن القيم في شفاء العليل (الباب العاشر)؟',
+      en: 'What are the four levels of the decree according to Ibn al-Qayyim (Shifā\' al-\'Alīl, chapter 10)?',
     },
     options: [
-      { id: 'a', text: { fr: 'Prière, jeûne, aumône, pèlerinage', ar: 'الصلاة، الصيام، الزكاة، الحج', en: 'Prayer, fasting, charity, pilgrimage' } },
-      { id: 'b', text: { fr: 'Voir, entendre, parler, agir', ar: 'الرؤية، السمع، الكلام، الفعل', en: 'Seeing, hearing, speaking, acting' } },
-      { id: 'c', text: { fr: 'Bon, mauvais, neutre, mixte', ar: 'خير، شر، محايد، مختلط', en: 'Good, bad, neutral, mixed' } },
-      { id: 'd', text: { fr: 'Science (\'Ilm), Écriture (Kitaba), Volonté (Mashia), Création (Khalq)', ar: 'العلم، الكتابة، المشيئة، الخلق', en: 'Knowledge (\'Ilm), Writing (Kitaba), Will (Mashia), Creation (Khalq)' } },
+      { id: 'a', text: { fr: 'Le passé, le présent, l\'avenir et l\'éternité', ar: 'الماضي والحاضر والمستقبل والأبد', en: 'The past, the present, the future and eternity' } },
+      { id: 'b', text: { fr: 'La science d\'Allah, Son écriture, Sa volonté et Sa création', ar: 'العلم، والكتابة، والمشيئة، والخلق', en: 'Allah\'s knowledge, His writing, His will and His creation' } },
+      { id: 'c', text: { fr: 'La prière, le jeûne, l\'aumône et le pèlerinage', ar: 'الصلاة والصيام والزكاة والحج', en: 'Prayer, fasting, charity and pilgrimage' } },
+      { id: 'd', text: { fr: 'La naissance, la vie, la mort et la résurrection', ar: 'الولادة والحياة والموت والبعث', en: 'Birth, life, death and resurrection' } },
     ],
-    correctAnswer: 3,
+    correctAnswer: 1,
     explanation: {
-      fr: '1) \'Ilm : Allah sait tout de l\'éternité. 2) Kitaba : Tout est écrit dans la Table Gardée. 3) Mashia : Rien ne se produit sans Sa volonté. 4) Khalq : Allah crée tout.',
-      ar: '1) العلم: الله يعلم كل شيء أزلاً. 2) الكتابة: كل شيء مكتوب في اللوح المحفوظ. 3) المشيئة: لا يحدث شيء بدون إرادته. 4) الخلق: الله خالق كل شيء.',
-      en: '1) \'Ilm: Allah knows everything eternally. 2) Kitaba: Everything is written in the Preserved Tablet. 3) Mashia: Nothing happens without His will. 4) Khalq: Allah creates everything.',
+      fr: 'Ibn al-Qayyim consacre le chapitre 10 de Shifā\' al-\'Alīl aux degrés du destin, « auxquels quiconque n\'y croit pas ne croit pas au destin » : la science d\'Allah des choses avant qu\'elles soient (Al-An\'ām 59), Son écriture (Al-Ḥajj 70, Muslim 2653), Sa volonté (At-Takwīr 28-29) et Sa création (Aṣ-Ṣāffāt 96).',
+      ar: 'قال ابن القيم في الباب العاشر من شفاء العليل: في مراتب القضاء والقدر التي من لم يؤمن بها لم يؤمن بالقضاء والقدر، وهي أربع: علم الرب بالأشياء قبل كونها (الأنعام: 59)، وكتابته لها (الحج: 70، مسلم 2653)، ومشيئته (التكوير: 28-29)، وخلقه لها (الصافات: 96).',
+      en: 'Ibn al-Qayyim devotes chapter 10 of Shifā\' al-\'Alīl to the levels of the decree, "in which whoever does not believe does not believe in the decree": Allah\'s knowledge of things before they exist (Al-An\'am 59), His writing (Al-Hajj 70, Muslim 2653), His will (At-Takwir 28-29) and His creation (As-Saffat 96).',
     },
     points: 3,
     difficulty: 'hard',
@@ -485,21 +488,21 @@ const qadarQuestions: ExamQuestion[] = [
   {
     id: 'aqeedah-qadar-002',
     question: {
-      fr: 'Qu\'est-ce que le Lawh al-Mahfuz ?',
-      ar: 'ما هو اللوح المحفوظ؟',
-      en: 'What is Lawh al-Mahfuz?',
+      fr: 'Quand Allah a-t-Il écrit les destinées des créatures ?',
+      ar: 'متى كتب الله مقادير الخلائق؟',
+      en: 'When did Allah write the decrees of the creatures?',
     },
     options: [
-      { id: 'a', text: { fr: 'La Table Gardée où tout est écrit depuis l\'éternité', ar: 'اللوح المحفوظ حيث كُتب كل شيء منذ الأزل', en: 'The Preserved Tablet where everything is written from eternity' } },
-      { id: 'b', text: { fr: 'Le Coran', ar: 'القرآن', en: 'The Quran' } },
-      { id: 'c', text: { fr: 'Un livre d\'histoire', ar: 'كتاب تاريخ', en: 'A history book' } },
-      { id: 'd', text: { fr: 'Les Tables de Moise', ar: 'ألواح موسى', en: 'The Tablets of Moses' } },
+      { id: 'a', text: { fr: 'Cinquante mille ans avant de créer les cieux et la terre', ar: 'قبل أن يخلق السماوات والأرض بخمسين ألف سنة', en: 'Fifty thousand years before creating the heavens and the earth' } },
+      { id: 'b', text: { fr: 'Au moment de la naissance de chacun seulement', ar: 'عند ولادة كل إنسان فقط', en: 'Only at the birth of each person' } },
+      { id: 'c', text: { fr: 'Chaque année, la nuit du destin, sans écrit antérieur', ar: 'كل سنة في ليلة القدر دون كتابة سابقة', en: 'Every year on the Night of Decree, with nothing written before' } },
+      { id: 'd', text: { fr: 'Il ne les a pas écrites', ar: 'لم يكتبها', en: 'He did not write them' } },
     ],
     correctAnswer: 0,
     explanation: {
-      fr: 'Le Lawh al-Mahfuz (Table Gardée) contient le décret de tout ce qui fut, est et sera, 50 000 ans avant la création des cieux et de la terre.',
-      ar: 'اللوح المحفوظ يحتوي على قدر كل ما كان ويكون وسيكون، قبل خلق السماوات والأرض بخمسين ألف سنة.',
-      en: 'The Lawh al-Mahfuz (Preserved Tablet) contains the decree of everything that was, is, and will be, 50,000 years before creation of heavens and earth.',
+      fr: '« Allah a écrit les destinées des créatures cinquante mille ans avant de créer les cieux et la terre » (Muslim 2653). C\'est le deuxième degré du destin, l\'écriture : « Tout cela est dans un Livre » (Al-Ḥajj 70).',
+      ar: 'قال ﷺ: « كَتَبَ اللَّهُ مَقَادِيرَ الْخَلاَئِقِ قَبْلَ أَنْ يَخْلُقَ السَّمَوَاتِ وَالأَرْضَ بِخَمْسِينَ أَلْفَ سَنَةٍ » (مسلم 2653). وهي المرتبة الثانية: الكتابة، ﴿ إِنَّ ذَٰلِكَ فِي كِتَابٍ ﴾ (الحج: 70).',
+      en: '"Allah wrote the decrees of the creatures fifty thousand years before He created the heavens and the earth" (Muslim 2653). This is the second level of the decree, writing: "Indeed, that is in a Record" (Al-Hajj 70).',
     },
     points: 2,
     difficulty: 'medium',
@@ -508,21 +511,21 @@ const qadarQuestions: ExamQuestion[] = [
   {
     id: 'aqeedah-qadar-003',
     question: {
-      fr: 'L\'humain a-t-il un libre arbitre selon l\'Islam ?',
-      ar: 'هل للإنسان إرادة حرة في الإسلام؟',
-      en: 'Does the human have free will according to Islam?',
+      fr: 'L\'homme a-t-il une volonté propre selon le Coran ?',
+      ar: 'هل للإنسان مشيئة حقيقية في القرآن؟',
+      en: 'Does man have a will of his own according to the Qur\'an?',
     },
     options: [
-      { id: 'a', text: { fr: 'Non, tout est prédéterminé sans choix', ar: 'لا، كل شيء محدد بلا اختيار', en: 'No, everything is predetermined without choice' } },
-      { id: 'b', text: { fr: 'L\'humain a un libre arbitre total', ar: 'للإنسان إرادة حرة مطلقة', en: 'Human has total free will' } },
-      { id: 'c', text: { fr: 'Oui, l\'humain a une volonté et un choix dans les limites de la volonté d\'Allah', ar: 'نعم، للإنسان إرادة واختيار في حدود مشيئة الله', en: 'Yes, human has will and choice within the limits of Allah\'s will' } },
-      { id: 'd', text: { fr: 'Cela dépend de la personne', ar: 'يعتمد على الشخص', en: 'It depends on the person' } },
+      { id: 'a', text: { fr: 'Non, il est contraint comme une plume dans le vent', ar: 'لا، هو مجبور كالريشة في مهب الريح', en: 'No, he is compelled like a feather in the wind' } },
+      { id: 'b', text: { fr: 'Oui, et sa volonté échappe entièrement à celle d\'Allah', ar: 'نعم، ومشيئته خارجة عن مشيئة الله', en: 'Yes, and his will lies entirely outside Allah\'s will' } },
+      { id: 'c', text: { fr: 'Seulement dans les petites choses', ar: 'في الأمور الصغيرة فقط', en: 'Only in small matters' } },
+      { id: 'd', text: { fr: 'Oui : il veut et choisit réellement, et sa volonté ne sort pas de la volonté d\'Allah', ar: 'نعم، يشاء ويختار حقًّا، ولا تخرج مشيئته عن مشيئة الله', en: 'Yes: he truly wills and chooses, and his will does not go beyond Allah\'s will' } },
     ],
-    correctAnswer: 2,
+    correctAnswer: 3,
     explanation: {
-      fr: 'L\'Islam affirme les deux : Allah sait et décrète tout, ET l\'humain fait des choix réels pour lesquels il est responsable. Ces deux vérités ne se contredisent pas.',
-      ar: 'الإسلام يُثبت كليهما: الله يعلم ويقدر كل شيء، والإنسان يختار اختيارات حقيقية يُحاسب عليها. ولا تعارض بينهما.',
-      en: 'Islam affirms both: Allah knows and decrees everything, AND humans make real choices for which they are accountable. These two truths don\'t contradict.',
+      fr: '« Quiconque le veut, qu\'il croie, quiconque le veut qu\'il mécroie » (Al-Kahf 29) ; et : « Mais vous ne pouvez vouloir, que si Allah veut » (At-Takwīr 29). La leçon sur la modération place Ahl as-Sunna entre les Jabriyya et les Qadariyya : le serviteur a une volonté, soumise à celle d\'Allah.',
+      ar: 'قال تعالى: ﴿ فَمَنْ شَاءَ فَلْيُؤْمِنْ وَمَنْ شَاءَ فَلْيَكْفُرْ ﴾ (الكهف: 29)، وقال: ﴿ وَمَا تَشَاءُونَ إِلَّا أَنْ يَشَاءَ اللَّهُ رَبُّ الْعَالَمِينَ ﴾ (التكوير: 29). وأهل السنة وسط بين الجبرية والقدرية: للعبد مشيئة تابعة لمشيئة الله.',
+      en: '"So whoever wills - let him believe; and whoever wills - let him disbelieve" (Al-Kahf 29); and: "And you do not will except that Allah wills" (At-Takwir 29). The lesson on moderation places Ahl as-Sunnah between the Jabriyyah and the Qadariyyah: the servant has a will, subject to Allah\'s.',
     },
     points: 3,
     difficulty: 'hard',
@@ -531,21 +534,21 @@ const qadarQuestions: ExamQuestion[] = [
   {
     id: 'aqeedah-qadar-004',
     question: {
-      fr: 'Doit-on être satisfait du Qadar (destin) ?',
-      ar: 'هل يجب الرضا بالقدر؟',
-      en: 'Should one be satisfied with Qadar (destiny)?',
+      fr: 'Que faut-il dire quand une épreuve nous atteint, selon le Prophète ﷺ ?',
+      ar: 'ماذا نقول إذا أصابتنا مصيبة كما علّم النبي ﷺ؟',
+      en: 'What should we say when a hardship befalls us, according to the Prophet ﷺ?',
     },
     options: [
-      { id: 'a', text: { fr: 'Non, on peut se plaindre à Allah', ar: 'لا، يجوز الشكوى لله', en: 'No, one can complain to Allah' } },
-      { id: 'b', text: { fr: 'Les deux sont obligatoires', ar: 'كلاهما واجب', en: 'Both are obligatory' } },
-      { id: 'c', text: { fr: 'Aucun des deux n\'est requis', ar: 'لا يُشترط أي منهما', en: 'Neither is required' } },
-      { id: 'd', text: { fr: 'La patience (Sabr) est obligatoire ; la satisfaction (Rida) est recommandée', ar: 'الصبر واجب؛ الرضا مستحب', en: 'Patience (Sabr) is obligatory; satisfaction (Rida) is recommended' } },
+      { id: 'a', text: { fr: '« Si j\'avais fait ceci, il en aurait été ainsi »', ar: 'لو أني فعلت كذا لكان كذا', en: '"If only I had done this, it would have been so"' } },
+      { id: 'b', text: { fr: 'Rien : se plaindre aux gens', ar: 'لا شيء، بل الشكوى إلى الناس', en: 'Nothing: complain to people' } },
+      { id: 'c', text: { fr: '« C\'est le destin d\'Allah, et Il fait ce qu\'Il veut »', ar: 'قدر الله وما شاء فعل', en: '"It is the decree of Allah, and He does what He wills"' } },
+      { id: 'd', text: { fr: '« C\'est la faute du hasard »', ar: 'هذا من الصدفة', en: '"It is the fault of chance"' } },
     ],
-    correctAnswer: 3,
+    correctAnswer: 2,
     explanation: {
-      fr: 'Le Sabr (patience) face aux épreuves est obligatoire - se plaindre aux créatures est interdit. Le Rida (satisfaction du cœur) est un degré supérieur recommandé.',
-      ar: 'الصبر على البلاء واجب - والتسخط والشكوى للمخلوقين حرام. والرضا (رضا القلب) درجة أعلى مستحبة.',
-      en: 'Sabr (patience) in trials is obligatory - complaining to creation is forbidden. Rida (heart\'s satisfaction) is a higher recommended level.',
+      fr: '« Si quelque chose t\'atteint, ne dis pas : « Si j\'avais fait ceci, il en aurait été ainsi », mais dis : « C\'est le destin d\'Allah, et Il fait ce qu\'Il veut », car « si » ouvre la porte à l\'œuvre du démon » (Muslim 2664). Ce qui nous a atteints était écrit, « afin que vous ne vous tourmentiez pas au sujet de ce qui vous a échappé » (Al-Ḥadīd 22-23).',
+      ar: 'قال ﷺ: « وَإِنْ أَصَابَكَ شَىْءٌ فَلاَ تَقُلْ لَوْ أَنِّي فَعَلْتُ كَانَ كَذَا وَكَذَا وَلَكِنْ قُلْ قَدَرُ اللَّهِ وَمَا شَاءَ فَعَلَ فَإِنَّ لَوْ تَفْتَحُ عَمَلَ الشَّيْطَانِ » (مسلم 2664). وما أصابنا كان مكتوبًا ﴿ لِكَيْلَا تَأْسَوْا عَلَىٰ مَا فَاتَكُمْ ﴾ (الحديد: 23).',
+      en: '"If something befalls you, do not say: \'If only I had done such-and-such, it would have been so-and-so\', but say: \'It is the decree of Allah, and He does what He wills\', for \'if\' opens the door to the work of Satan" (Muslim 2664). What befell us was written, "in order that you not despair over what has eluded you" (Al-Hadid 23).',
     },
     points: 2,
     difficulty: 'medium',
@@ -554,28 +557,28 @@ const qadarQuestions: ExamQuestion[] = [
 ];
 
 // ============================================
-// Questions - Nubuwwah (Prophétie)
+// Prophètes et messagers (Aqîda 2, leçon 7)
 // ============================================
 
 const nubuwwahQuestions: ExamQuestion[] = [
   {
     id: 'aqeedah-nubuwwah-001',
     question: {
-      fr: 'Quelle est la différence entre un Nabi (prophète) et un Rasul (messager) ?',
-      ar: 'ما الفرق بين النبي والرسول؟',
-      en: 'What is the difference between a Nabi (prophet) and a Rasul (messenger)?',
+      fr: 'Quel verset montre que le Coran distingue le messager (rasūl) du prophète (nabī) ?',
+      ar: 'ما الآية التي تدل على أن القرآن يفرّق بين الرسول والنبي؟',
+      en: 'Which verse shows that the Qur\'an distinguishes the messenger (rasūl) from the prophet (nabī)?',
     },
     options: [
-      { id: 'a', text: { fr: 'Le Rasul reçoit une nouvelle législation ; le Nabi suit la législation précédente', ar: 'الرسول يأتي بشريعة جديدة؛ النبي يتبع الشريعة السابقة', en: 'Rasul receives new legislation; Nabi follows previous legislation' } },
-      { id: 'b', text: { fr: 'Aucune différence', ar: 'لا فرق', en: 'No difference' } },
-      { id: 'c', text: { fr: 'Le Nabi est plus important', ar: 'النبي أهم', en: 'Nabi is more important' } },
-      { id: 'd', text: { fr: 'Seuls les Arabes ont des Rasul', ar: 'العرب فقط لديهم رسل', en: 'Only Arabs have Rasul' } },
+      { id: 'a', text: { fr: 'Al-Ḥajj 52 : « Nous n\'avons envoyé, avant toi, ni Messager ni prophète »', ar: 'الحج: 52: ﴿ وَمَا أَرْسَلْنَا مِنْ قَبْلِكَ مِنْ رَسُولٍ وَلَا نَبِيٍّ ﴾', en: 'Al-Hajj 52: "And We did not send before you any messenger or prophet"' } },
+      { id: 'b', text: { fr: 'Al-Fātiḥa 5', ar: 'الفاتحة: 5', en: 'Al-Fatihah 5' } },
+      { id: 'c', text: { fr: 'Al-Kawthar 1', ar: 'الكوثر: 1', en: 'Al-Kawthar 1' } },
+      { id: 'd', text: { fr: 'Aucun : les deux mots sont toujours synonymes', ar: 'لا شيء، فاللفظان مترادفان دائمًا', en: 'None: the two words are always synonyms' } },
     ],
     correctAnswer: 0,
     explanation: {
-      fr: 'Selon l\'avis le plus connu : le Rasul reçoit une révélation avec une nouvelle législation pour un peuple ; le Nabi reçoit une révélation mais suit une législation antérieure.',
-      ar: 'على القول المشهور: الرسول يُوحى إليه بشريعة جديدة لقوم؛ والنبي يُوحى إليه لكنه يتبع شريعة سابقة.',
-      en: 'According to the famous view: Rasul receives revelation with new legislation for a people; Nabi receives revelation but follows previous legislation.',
+      fr: 'Le verset nomme les deux séparément : « Nous n\'avons envoyé, avant toi, ni Messager ni prophète » (Al-Ḥajj 52). Et il donne à Moïse les deux qualités : « c\'était un Messager et un prophète » (Maryam 51).',
+      ar: 'ذكرهما القرآن متغايرين في قوله: ﴿ وَمَا أَرْسَلْنَا مِنْ قَبْلِكَ مِنْ رَسُولٍ وَلَا نَبِيٍّ ﴾ (الحج: 52)، ووصف موسى بالوصفين: ﴿ وَكَانَ رَسُولًا نَبِيًّا ﴾ (مريم: 51).',
+      en: 'The verse names the two separately: "And We did not send before you any messenger or prophet" (Al-Hajj 52). And it gives Moses both qualities: "he was a messenger and a prophet" (Maryam 51).',
     },
     points: 3,
     difficulty: 'hard',
@@ -589,16 +592,16 @@ const nubuwwahQuestions: ExamQuestion[] = [
       en: 'Who is the last of the prophets?',
     },
     options: [
-      { id: 'a', text: { fr: '\'Isa (Jésus)', ar: 'عيسى (يسوع)', en: '\'Isa (Jesus)' } },
-      { id: 'b', text: { fr: 'Ibrahim', ar: 'إبراهيم', en: 'Ibrahim' } },
+      { id: 'a', text: { fr: 'Jésus عليه السلام', ar: 'عيسى عليه السلام', en: 'Jesus (peace be upon him)' } },
+      { id: 'b', text: { fr: 'Moïse عليه السلام', ar: 'موسى عليه السلام', en: 'Moses (peace be upon him)' } },
       { id: 'c', text: { fr: 'Muhammad ﷺ', ar: 'محمد ﷺ', en: 'Muhammad ﷺ' } },
-      { id: 'd', text: { fr: 'Il n\'y a pas de dernier prophète', ar: 'لا يوجد خاتم للنبيين', en: 'There is no last prophet' } },
+      { id: 'd', text: { fr: 'Abraham عليه السلام', ar: 'إبراهيم عليه السلام', en: 'Abraham (peace be upon him)' } },
     ],
     correctAnswer: 2,
     explanation: {
-      fr: 'Muhammad ﷺ est le Sceau des Prophètes (Khatam an-Nabiyyin) comme mentionné dans le Coran (33:40). Il n\'y aura pas de prophète après lui.',
-      ar: 'محمد ﷺ هو خاتم النبيين كما ذُكر في القرآن (33:40). ولا نبي بعده.',
-      en: 'Muhammad ﷺ is the Seal of Prophets (Khatam an-Nabiyyin) as mentioned in Quran (33:40). There will be no prophet after him.',
+      fr: '« Muhammad n\'a jamais été le père de l\'un de vos hommes, mais le messager d\'Allah et le dernier des prophètes » (Al-Aḥzāb 40). Il se compara à la brique qui manquait à une maison : « Je suis cette brique, et je suis le dernier des prophètes » (al-Bukhārī 3535) ; et : « il n\'y a pas de prophète après moi » (al-Bukhārī 3455).',
+      ar: 'قال تعالى: ﴿ وَلَٰكِنْ رَسُولَ اللَّهِ وَخَاتَمَ النَّبِيِّينَ ﴾ (الأحزاب: 40). وضرب ﷺ مثل اللبنة: « فَأَنَا اللَّبِنَةُ، وَأَنَا خَاتِمُ النَّبِيِّينَ » (البخاري 3535)، وقال: « وَإِنَّهُ لاَ نَبِيَّ بَعْدِي » (البخاري 3455).',
+      en: '"Muhammad is not the father of [any] one of your men, but [he is] the Messenger of Allah and last of the prophets" (Al-Ahzab 40). He compared himself to the brick missing from a house: "I am that brick, and I am the last of the prophets" (al-Bukhārī 3535); and: "there is no prophet after me" (al-Bukhārī 3455).',
     },
     points: 2,
     difficulty: 'easy',
@@ -607,21 +610,21 @@ const nubuwwahQuestions: ExamQuestion[] = [
   {
     id: 'aqeedah-nubuwwah-003',
     question: {
-      fr: 'Qui sont les "Ulu al-\'Azm" parmi les messagers ?',
-      ar: 'من هم أولو العزم من الرسل؟',
-      en: 'Who are the "Ulu al-\'Azm" among the messengers?',
+      fr: 'Quels sont les cinq messagers qu\'un même verset nomme ensemble, ceux que le Coran appelle « doués de fermeté » ?',
+      ar: 'من الرسل الخمسة الذين جمعتهم آية واحدة، وهم أولو العزم؟',
+      en: 'Who are the five messengers named together in one verse, those the Qur\'an calls "of firm resolve"?',
     },
     options: [
-      { id: 'a', text: { fr: 'Tous les 25 prophètes mentionnés dans le Coran', ar: 'كل الأنبياء الـ25 المذكورين في القرآن', en: 'All 25 prophets mentioned in Quran' } },
-      { id: 'b', text: { fr: 'Adam, Idris, Nuh', ar: 'آدم، إدريس، نوح', en: 'Adam, Idris, Nuh' } },
-      { id: 'c', text: { fr: 'Seulement Muhammad ﷺ', ar: 'محمد ﷺ فقط', en: 'Only Muhammad ﷺ' } },
-      { id: 'd', text: { fr: 'Nuh, Ibrahim, Musa, \'Isa, Muhammad ﷺ', ar: 'نوح، إبراهيم، موسى، عيسى، محمد ﷺ', en: 'Nuh, Ibrahim, Musa, \'Isa, Muhammad ﷺ' } },
+      { id: 'a', text: { fr: 'Adam, Seth, Idrīs, Hūd et Ṣāliḥ', ar: 'آدم وشيث وإدريس وهود وصالح', en: 'Adam, Seth, Idrīs, Hūd and Ṣāliḥ' } },
+      { id: 'b', text: { fr: 'Noé, Abraham, Moïse, Jésus et Muhammad ﷺ', ar: 'نوح وإبراهيم وموسى وعيسى ومحمد ﷺ', en: 'Noah, Abraham, Moses, Jesus and Muhammad ﷺ' } },
+      { id: 'c', text: { fr: 'David, Salomon, Job, Jonas et Zacharie', ar: 'داود وسليمان وأيوب ويونس وزكريا', en: 'David, Solomon, Job, Jonah and Zechariah' } },
+      { id: 'd', text: { fr: 'Isaac, Jacob, Joseph, Aaron et Élie', ar: 'إسحاق ويعقوب ويوسف وهارون وإلياس', en: 'Isaac, Jacob, Joseph, Aaron and Elias' } },
     ],
-    correctAnswer: 3,
+    correctAnswer: 1,
     explanation: {
-      fr: 'Les 5 messagers doués de fermeté (Ulu al-\'Azm) sont mentionnés dans le Coran (46:35) : Nuh, Ibrahim, Musa, \'Isa et Muhammad ﷺ.',
-      ar: 'أولو العزم الخمسة مذكورون في القرآن (46:35): نوح، إبراهيم، موسى، عيسى، محمد ﷺ.',
-      en: 'The 5 messengers of firm resolve (Ulu al-\'Azm) are mentioned in Quran (46:35): Nuh, Ibrahim, Musa, \'Isa and Muhammad ﷺ.',
+      fr: '« Endure (Muhammad) donc, comme ont enduré les messagers doués de fermeté » (Al-Aḥqāf 35). Un verset nomme ensemble cinq d\'entre eux, avec qui Allah a pris un engagement solennel : « de toi, de Noé, d\'Abraham, de Moïse, et de Jésus fils de Marie » (Al-Aḥzāb 7).',
+      ar: 'قال تعالى: ﴿ فَاصْبِرْ كَمَا صَبَرَ أُولُو الْعَزْمِ مِنَ الرُّسُلِ ﴾ (الأحقاف: 35)، وجمع خمسة منهم في آية الميثاق: ﴿ وَمِنْكَ وَمِنْ نُوحٍ وَإِبْرَاهِيمَ وَمُوسَىٰ وَعِيسَى ابْنِ مَرْيَمَ ﴾ (الأحزاب: 7).',
+      en: '"So be patient, [O Muhammad], as were those of determination among the messengers" (Al-Ahqaf 35). One verse names five of them together, from whom Allah took a solemn covenant: "and from you and from Noah and Abraham and Moses and Jesus, the son of Mary" (Al-Ahzab 7).',
     },
     points: 2,
     difficulty: 'medium',
@@ -630,21 +633,21 @@ const nubuwwahQuestions: ExamQuestion[] = [
   {
     id: 'aqeedah-nubuwwah-004',
     question: {
-      fr: 'Les prophètes peuvent-ils commettre des péchés ?',
-      ar: 'هل يمكن للأنبياء أن يخطئوا؟',
-      en: 'Can prophets commit sins?',
+      fr: 'Que faisaient les prophètes quand ils commettaient une faute, d\'après le Coran ?',
+      ar: 'ماذا كان الأنبياء يفعلون إذا وقعوا في خطأ كما في القرآن؟',
+      en: 'What did the prophets do when they made a mistake, according to the Qur\'an?',
     },
     options: [
-      { id: 'a', text: { fr: 'Ils sont protégés des grands péchés et de persister dans les petits ; des erreurs mineures sont possibles', ar: 'معصومون من الكبائر والإصرار على الصغائر؛ الزلات الصغيرة ممكنة', en: 'Protected from major sins and persisting in minor; small slips are possible' } },
-      { id: 'b', text: { fr: 'Oui, ils sont comme tous les humains', ar: 'نعم، مثل بقية البشر', en: 'Yes, they are like all humans' } },
-      { id: 'c', text: { fr: 'Non, jamais aucune erreur', ar: 'لا، أبدًا', en: 'No, never any error' } },
-      { id: 'd', text: { fr: 'Seulement Adam a péché', ar: 'آدم فقط أخطأ', en: 'Only Adam sinned' } },
+      { id: 'a', text: { fr: 'Ils persistaient et la justifiaient', ar: 'يصرّون عليه ويبررونه', en: 'They persisted in it and justified it' } },
+      { id: 'b', text: { fr: 'Ils la cachaient avec une partie du message', ar: 'يكتمونه مع شيء من الرسالة', en: 'They hid it along with part of the message' } },
+      { id: 'c', text: { fr: 'Ils demandaient aux gens de leur pardonner à la place d\'Allah', ar: 'يطلبون المغفرة من الناس دون الله', en: 'They asked people to forgive them instead of Allah' } },
+      { id: 'd', text: { fr: 'Ils revenaient aussitôt vers Allah en demandant pardon, comme Adam et Ève, et Moïse', ar: 'يرجعون إلى الله فورًا مستغفرين، كآدم وحواء وموسى', en: 'They turned back to Allah at once seeking forgiveness, like Adam and Eve, and Moses' } },
     ],
-    correctAnswer: 0,
+    correctAnswer: 3,
     explanation: {
-      fr: 'Les prophètes sont protégés (Ma\'sum) des grands péchés et de la persistance dans les erreurs. Des erreurs mineures (Zallat) sont possibles mais ils se repentent immédiatement.',
-      ar: 'الأنبياء معصومون من الكبائر والإصرار على الخطأ. والزلات الصغيرة ممكنة لكنهم يتوبون فورًا.',
-      en: 'Prophets are protected (Ma\'sum) from major sins and persisting in errors. Minor slips (Zallat) are possible but they repent immediately.',
+      fr: 'Adam et Ève dirent : « O notre Seigneur, nous avons fait du tort à nous-mêmes » (Al-A\'rāf 23), et Moïse : « Seigneur, je me suis fait du tort à moi-même ; pardonne-moi » (Al-Qaṣaṣ 16). Et ils ont transmis le message sans en rien retenir : « O Messager, transmets ce qui t\'a été descendu » (Al-Mā\'ida 67).',
+      ar: 'قال آدم وحواء: ﴿ رَبَّنَا ظَلَمْنَا أَنْفُسَنَا ﴾ (الأعراف: 23)، وقال موسى: ﴿ رَبِّ إِنِّي ظَلَمْتُ نَفْسِي فَاغْفِرْ لِي ﴾ (القصص: 16). وبلّغوا الرسالة كاملة: ﴿ يَا أَيُّهَا الرَّسُولُ بَلِّغْ مَا أُنْزِلَ إِلَيْكَ مِنْ رَبِّكَ ﴾ (المائدة: 67).',
+      en: 'Adam and Eve said: "Our Lord, we have wronged ourselves" (Al-A\'raf 23), and Moses: "My Lord, indeed I have wronged myself, so forgive me" (Al-Qasas 16). And they conveyed the message without holding anything back: "O Messenger, announce that which has been revealed to you from your Lord" (Al-Ma\'idah 67).',
     },
     points: 3,
     difficulty: 'hard',
@@ -653,7 +656,7 @@ const nubuwwahQuestions: ExamQuestion[] = [
 ];
 
 // ============================================
-// Questions Supplémentaires - Anges (Mala'ika)
+// Anges (Aqîda 2, leçon 5)
 // ============================================
 
 const malaikaQuestions: ExamQuestion[] = [
@@ -661,20 +664,20 @@ const malaikaQuestions: ExamQuestion[] = [
     id: 'aqeedah-malaika-001',
     question: {
       fr: 'De quoi les anges ont-ils été créés ?',
-      ar: 'من ماذا خُلقت الملائكة؟',
-      en: 'From what were the angels created?',
+      ar: 'مِمَّ خُلقت الملائكة؟',
+      en: 'What were the angels created from?',
     },
     options: [
-      { id: 'a', text: { fr: 'De lumière (Nur)', ar: 'من نور', en: 'From light (Nur)' } },
+      { id: 'a', text: { fr: 'De lumière', ar: 'من نور', en: 'From light' } },
       { id: 'b', text: { fr: 'De feu', ar: 'من نار', en: 'From fire' } },
       { id: 'c', text: { fr: 'D\'argile', ar: 'من طين', en: 'From clay' } },
       { id: 'd', text: { fr: 'D\'eau', ar: 'من ماء', en: 'From water' } },
     ],
     correctAnswer: 0,
     explanation: {
-      fr: 'Le Prophète ﷺ a dit : "Les anges ont été créés de lumière, les djinns de feu sans fumée, et Adam de ce qui vous a été décrit" (Muslim).',
-      ar: 'قال النبي ﷺ: "خُلقت الملائكة من نور، وخُلق الجان من مارج من نار، وخُلق آدم مما وُصف لكم" (مسلم).',
-      en: 'The Prophet ﷺ said: "Angels were created from light, jinn from smokeless fire, and Adam from what was described to you" (Muslim).',
+      fr: '« Les anges ont été créés de lumière, les djinns d\'une flamme de feu, et Adam de ce qui vous a été décrit » (Muslim 2996). Iblīs n\'était donc pas un ange : il « était du nombre des djinns » (Al-Kahf 50).',
+      ar: 'قال ﷺ: « خُلِقَتِ الْمَلاَئِكَةُ مِنْ نُورٍ وَخُلِقَ الْجَانُّ مِنْ مَارِجٍ مِنْ نَارٍ وَخُلِقَ آدَمُ مِمَّا وُصِفَ لَكُمْ » (مسلم 2996). فإبليس ليس من الملائكة: ﴿ كَانَ مِنَ الْجِنِّ ﴾ (الكهف: 50).',
+      en: '"The angels were created from light, the jinn from a smokeless flame of fire, and Adam from what has been described to you" (Muslim 2996). So Iblīs was not an angel: "He was of the jinn" (Al-Kahf 50).',
     },
     points: 2,
     difficulty: 'easy',
@@ -683,21 +686,21 @@ const malaikaQuestions: ExamQuestion[] = [
   {
     id: 'aqeedah-malaika-002',
     question: {
-      fr: 'Quelle est la fonction principale de l\'ange Jibril عليه السلام ?',
-      ar: 'ما الوظيفة الرئيسية لجبريل عليه السلام؟',
-      en: 'What is the main function of Angel Jibril عليه السلام?',
+      fr: 'Quelle est la mission de Jibrīl عليه السلام mentionnée dans le Coran ?',
+      ar: 'ما مهمة جبريل عليه السلام المذكورة في القرآن؟',
+      en: 'What mission of Jibrīl (peace be upon him) does the Qur\'an mention?',
     },
     options: [
-      { id: 'a', text: { fr: 'Souffler dans la Trompe', ar: 'النفخ في الصور', en: 'Blowing the Trumpet' } },
-      { id: 'b', text: { fr: 'Transmettre la Révélation aux Prophètes', ar: 'إبلاغ الوحي للأنبياء', en: 'Conveying Revelation to Prophets' } },
-      { id: 'c', text: { fr: 'Faire descendre la pluie', ar: 'إنزال المطر', en: 'Bringing down rain' } },
-      { id: 'd', text: { fr: 'Prendre les âmes', ar: 'قبض الأرواح', en: 'Taking souls' } },
+      { id: 'a', text: { fr: 'Garder l\'Enfer', ar: 'خزانة النار', en: 'Guarding Hell' } },
+      { id: 'b', text: { fr: 'Porter le Trône', ar: 'حمل العرش', en: 'Bearing the Throne' } },
+      { id: 'c', text: { fr: 'Faire descendre la révélation sur le cœur du Prophète ﷺ', ar: 'إنزال الوحي على قلب النبي ﷺ', en: 'Bringing the revelation down upon the Prophet\'s ﷺ heart' } },
+      { id: 'd', text: { fr: 'Interroger les morts dans la tombe', ar: 'سؤال الموتى في القبور', en: 'Questioning the dead in the grave' } },
     ],
-    correctAnswer: 1,
+    correctAnswer: 2,
     explanation: {
-      fr: 'Jibril (Gabriel) est l\'ange chargé de transmettre la Révélation d\'Allah aux Prophètes. Il est appelé "Ruh al-Qudus" (l\'Esprit Saint) et "ar-Ruh al-Amin" (l\'Esprit Fidèle).',
-      ar: 'جبريل هو الملك المُكلّف بإبلاغ الوحي من الله للأنبياء. ويُسمى "روح القدس" و"الروح الأمين".',
-      en: 'Jibril (Gabriel) is the angel tasked with conveying Allah\'s Revelation to Prophets. He is called "Ruh al-Qudus" (Holy Spirit) and "ar-Ruh al-Amin" (Trustworthy Spirit).',
+      fr: '« Quiconque est ennemi de Gabriel doit connaître que c\'est lui qui, avec la permission d\'Allah, a fait descendre sur ton cœur cette révélation » (Al-Baqara 97). Sa première venue fut à la grotte de Ḥirā\' : « Lis ! » (al-Bukhārī 3).',
+      ar: 'قال تعالى: ﴿ قُلْ مَنْ كَانَ عَدُوًّا لِجِبْرِيلَ فَإِنَّهُ نَزَّلَهُ عَلَىٰ قَلْبِكَ بِإِذْنِ اللَّهِ ﴾ (البقرة: 97). وأول مجيئه كان في غار حراء (البخاري 3).',
+      en: '"Whoever is an enemy to Gabriel - it is [none but] he who has brought the Qur\'an down upon your heart, [O Muhammad], by permission of Allah" (Al-Baqarah 97). His first coming was at the cave of Ḥirā\': "Read!" (al-Bukhārī 3).',
     },
     points: 2,
     difficulty: 'easy',
@@ -706,21 +709,21 @@ const malaikaQuestions: ExamQuestion[] = [
   {
     id: 'aqeedah-malaika-003',
     question: {
-      fr: 'Qui sont Munkar et Nakir ?',
-      ar: 'من هما منكر ونكير؟',
-      en: 'Who are Munkar and Nakir?',
+      fr: 'Qui sont al-Munkar et an-Nakīr ?',
+      ar: 'من المنكر والنكير؟',
+      en: 'Who are al-Munkar and an-Nakīr?',
     },
     options: [
-      { id: 'a', text: { fr: 'Les anges gardiens (Hafaza)', ar: 'الملائكة الحفظة', en: 'Guardian angels' } },
-      { id: 'b', text: { fr: 'Les anges qui portent le Trône', ar: 'الملائكة الذين يحملون العرش', en: 'Angels who carry the Throne' } },
-      { id: 'c', text: { fr: 'Les deux anges qui interrogent dans la tombe', ar: 'الملكان اللذان يسألان في القبر', en: 'The two angels who question in the grave' } },
-      { id: 'd', text: { fr: 'Les gardiens du Paradis', ar: 'خزنة الجنة', en: 'Guardians of Paradise' } },
+      { id: 'a', text: { fr: 'Les gardiens du Paradis', ar: 'خزنة الجنة', en: 'The keepers of Paradise' } },
+      { id: 'b', text: { fr: 'Les deux anges qui viennent interroger le mort quand il est enterré', ar: 'الملكان اللذان يأتيان الميت إذا قُبر فيسألانه', en: 'The two angels who come to question the deceased when he is buried' } },
+      { id: 'c', text: { fr: 'Deux prophètes de Banū Isrā\'īl', ar: 'نبيان من بني إسرائيل', en: 'Two prophets of the Children of Israel' } },
+      { id: 'd', text: { fr: 'Les noms des deux scribes du bien et du mal', ar: 'اسما كاتبي الحسنات والسيئات', en: 'The names of the two scribes of good and evil' } },
     ],
-    correctAnswer: 2,
+    correctAnswer: 1,
     explanation: {
-      fr: 'Munkar et Nakir sont les deux anges qui interrogent le défunt dans sa tombe sur son Seigneur, sa religion et son Prophète. C\'est le début de l\'épreuve du Barzakh.',
-      ar: 'منكر ونكير هما الملكان اللذان يسألان الميت في قبره عن ربه ودينه ونبيه. وهذا بداية فتنة البرزخ.',
-      en: 'Munkar and Nakir are the two angels who question the deceased in the grave about their Lord, religion, and Prophet. This is the beginning of the trial of Barzakh.',
+      fr: '« Quand le mort est enterré, deux anges noirs aux yeux bleus viennent à lui ; l\'un s\'appelle al-Munkar et l\'autre an-Nakīr. Ils lui disent : « Que disais-tu de cet homme ? » » (at-Tirmidhī 1071). Le mort entend encore le bruit des sandales de ceux qui s\'éloignent (al-Bukhārī 1374).',
+      ar: 'قال ﷺ: « إِذَا قُبِرَ الْمَيِّتُ - أَوْ قَالَ أَحَدُكُمْ - أَتَاهُ مَلَكَانِ أَسْوَدَانِ أَزْرَقَانِ يُقَالُ لأَحَدِهِمَا الْمُنْكَرُ وَالآخَرُ النَّكِيرُ » (الترمذي 1071). وهو يسمع قرع نعال أصحابه إذا انصرفوا (البخاري 1374).',
+      en: '"When the deceased is buried, two black angels with blue eyes come to him; one is called al-Munkar and the other an-Nakīr. They say to him: \'What did you used to say about this man?\'" (at-Tirmidhī 1071). The deceased still hears the footsteps of those walking away (al-Bukhārī 1374).',
     },
     points: 2,
     difficulty: 'medium',
@@ -729,21 +732,21 @@ const malaikaQuestions: ExamQuestion[] = [
   {
     id: 'aqeedah-malaika-004',
     question: {
-      fr: 'Quel ange est chargé de souffler dans la Trompe (as-Sur) le Jour du Jugement ?',
-      ar: 'أي ملك مُكلّف بالنفخ في الصور يوم القيامة؟',
-      en: 'Which angel is tasked with blowing the Trumpet on the Day of Judgment?',
+      fr: 'Combien d\'ailes avait Jibrīl quand le Prophète ﷺ le vit ?',
+      ar: 'كم جناحًا كان لجبريل لما رآه النبي ﷺ؟',
+      en: 'How many wings did Jibrīl have when the Prophet ﷺ saw him?',
     },
     options: [
-      { id: 'a', text: { fr: 'Jibril', ar: 'جبريل', en: 'Jibril' } },
-      { id: 'b', text: { fr: 'Mika\'il', ar: 'ميكائيل', en: 'Mika\'il' } },
-      { id: 'c', text: { fr: 'Malik', ar: 'مالك', en: 'Malik' } },
-      { id: 'd', text: { fr: 'Israfil', ar: 'إسرافيل', en: 'Israfil' } },
+      { id: 'a', text: { fr: 'Deux', ar: 'جناحان', en: 'Two' } },
+      { id: 'b', text: { fr: 'Quatre', ar: 'أربعة', en: 'Four' } },
+      { id: 'c', text: { fr: 'Soixante-dix', ar: 'سبعون', en: 'Seventy' } },
+      { id: 'd', text: { fr: 'Six cents', ar: 'ستمائة', en: 'Six hundred' } },
     ],
     correctAnswer: 3,
     explanation: {
-      fr: 'Israfil est l\'ange chargé de souffler dans la Trompe. Le premier souffle causera la mort de toutes les créatures, le second les ressuscitera pour le Jugement.',
-      ar: 'إسرافيل هو الملك المُكلّف بالنفخ في الصور. النفخة الأولى تميت جميع الخلائق، والثانية تُحييهم للحساب.',
-      en: 'Israfil is the angel tasked with blowing the Trumpet. The first blow will cause death of all creatures, the second will resurrect them for Judgment.',
+      fr: 'Ibn Mas\'ūd rapporte que le Prophète ﷺ « vit Jibrīl, qui avait six cents ailes » (al-Bukhārī 3232, Muslim 174) ; et \'Ā\'isha rapporte qu\'il dit : « Je l\'ai vu descendre du ciel : l\'immensité de sa création remplissait l\'espace entre le ciel et la terre » (Muslim 177).',
+      ar: 'عن ابن مسعود: « رَأَى جِبْرِيلَ لَهُ سِتُّمِائَةِ جَنَاحٍ » (البخاري 3232، مسلم 174). وعن عائشة أنه قال: « رَأَيْتُهُ مُنْهَبِطًا مِنَ السَّمَاءِ سَادًّا عِظَمُ خَلْقِهِ مَا بَيْنَ السَّمَاءِ إِلَى الأَرْضِ » (مسلم 177).',
+      en: 'Ibn Mas\'ūd reports that the Prophet ﷺ "saw Jibrīl, who had six hundred wings" (al-Bukhārī 3232, Muslim 174); and \'Ā\'ishah reports that he said: "I saw him descending from the heaven, the immensity of his form filling the space between the heaven and the earth" (Muslim 177).',
     },
     points: 2,
     difficulty: 'medium',
@@ -752,28 +755,28 @@ const malaikaQuestions: ExamQuestion[] = [
 ];
 
 // ============================================
-// Questions Supplémentaires - Livres Révélés (Kutub)
+// Livres (Aqîda 2, leçon 6)
 // ============================================
 
 const kutubQuestions: ExamQuestion[] = [
   {
     id: 'aqeedah-kutub-001',
     question: {
-      fr: 'À quel Prophète la Torah (Tawrat) a-t-elle été révélée ?',
+      fr: 'À quel prophète la Torah a-t-elle été donnée ?',
       ar: 'على أي نبي أُنزلت التوراة؟',
-      en: 'To which Prophet was the Torah (Tawrat) revealed?',
+      en: 'To which prophet was the Torah given?',
     },
     options: [
-      { id: 'a', text: { fr: 'Ibrahim عليه السلام', ar: 'إبراهيم عليه السلام', en: 'Ibrahim عليه السلام' } },
-      { id: 'b', text: { fr: 'Dawud عليه السلام', ar: 'داود عليه السلام', en: 'Dawud عليه السلام' } },
-      { id: 'c', text: { fr: 'Musa عليه السلام', ar: 'موسى عليه السلام', en: 'Musa عليه السلام' } },
-      { id: 'd', text: { fr: '\'Isa عليه السلام', ar: 'عيسى عليه السلام', en: '\'Isa عليه السلام' } },
+      { id: 'a', text: { fr: 'Jésus', ar: 'عيسى', en: 'Jesus' } },
+      { id: 'b', text: { fr: 'Moïse', ar: 'موسى', en: 'Moses' } },
+      { id: 'c', text: { fr: 'David', ar: 'داود', en: 'David' } },
+      { id: 'd', text: { fr: 'Abraham', ar: 'إبراهيم', en: 'Abraham' } },
     ],
-    correctAnswer: 2,
+    correctAnswer: 1,
     explanation: {
-      fr: 'La Torah (Tawrat) fut révélée à Musa (Moïse) عليه السلام pour guider les Enfants d\'Israël. Allah dit : "Nous avons fait descendre la Torah contenant guidance et lumière" (5:44).',
-      ar: 'أُنزلت التوراة على موسى عليه السلام هداية لبني إسرائيل. قال الله: "إنا أنزلنا التوراة فيها هدى ونور" (المائدة: 44).',
-      en: 'The Torah was revealed to Musa (Moses) عليه السلام to guide the Children of Israel. Allah says: "We sent down the Torah containing guidance and light" (5:44).',
+      fr: 'Allah donna rendez-vous à Moïse quarante nuits (Al-A\'rāf 142) et lui dit : « Je t\'ai préféré à tous les hommes, par Mes messages et par Ma parole » (Al-A\'rāf 144) ; « Nous avons fait descendre la Thora dans laquelle il y a guide et lumière » (Al-Mā\'ida 44).',
+      ar: 'واعد الله موسى أربعين ليلة (الأعراف: 142)، وقال: ﴿ يَا مُوسَىٰ إِنِّي اصْطَفَيْتُكَ عَلَى النَّاسِ بِرِسَالَاتِي وَبِكَلَامِي ﴾ (الأعراف: 144)، وقال: ﴿ إِنَّا أَنْزَلْنَا التَّوْرَاةَ فِيهَا هُدًى وَنُورٌ ﴾ (المائدة: 44).',
+      en: 'Allah made an appointment with Moses for forty nights (Al-A\'raf 142) and said to him: "O Moses, I have chosen you over the people with My messages and My words" (Al-A\'raf 144); "Indeed, We sent down the Torah, in which was guidance and light" (Al-Ma\'idah 44).',
     },
     points: 2,
     difficulty: 'easy',
@@ -782,21 +785,21 @@ const kutubQuestions: ExamQuestion[] = [
   {
     id: 'aqeedah-kutub-002',
     question: {
-      fr: 'Quel livre a été révélé à Dawud عليه السلام ?',
-      ar: 'أي كتاب أُنزل على داود عليه السلام؟',
-      en: 'Which book was revealed to Dawud عليه السلام?',
+      fr: 'Quel Livre a été donné à David عليه السلام ?',
+      ar: 'ما الكتاب الذي أوتيه داود عليه السلام؟',
+      en: 'Which Book was given to David (peace be upon him)?',
     },
     options: [
-      { id: 'a', text: { fr: 'Le Zabur (Psaumes)', ar: 'الزبور', en: 'The Zabur (Psalms)' } },
-      { id: 'b', text: { fr: 'L\'Injil', ar: 'الإنجيل', en: 'The Injil' } },
-      { id: 'c', text: { fr: 'Les Suhuf', ar: 'الصحف', en: 'The Suhuf' } },
-      { id: 'd', text: { fr: 'La Torah', ar: 'التوراة', en: 'The Torah' } },
+      { id: 'a', text: { fr: 'Le Zabūr (les Psaumes)', ar: 'الزبور', en: 'The Zabūr (the Psalms)' } },
+      { id: 'b', text: { fr: 'La Torah', ar: 'التوراة', en: 'The Torah' } },
+      { id: 'c', text: { fr: 'L\'Évangile', ar: 'الإنجيل', en: 'The Gospel' } },
+      { id: 'd', text: { fr: 'Les Feuilles d\'Abraham', ar: 'صحف إبراهيم', en: 'The Scriptures of Abraham' } },
     ],
     correctAnswer: 0,
     explanation: {
-      fr: 'Le Zabur (Psaumes) fut révélé à Dawud عليه السلام. Allah dit : "Et Nous avons donné le Zabur à Dawud" (4:163, 17:55).',
-      ar: 'أُنزل الزبور على داود عليه السلام. قال الله: "وآتينا داود زبورًا" (النساء: 163، الإسراء: 55).',
-      en: 'The Zabur (Psalms) was revealed to Dawud عليه السلام. Allah says: "And We gave Dawud the Zabur" (4:163, 17:55).',
+      fr: '« Et Nous avons donné le Zabour à David » (An-Nisā\' 163). Les montagnes et les oiseaux répétaient avec lui les louanges d\'Allah (Saba\' 10), et le Prophète ﷺ dit à Abū Mūsā, qui récitait le Coran : « il t\'a été donné une des belles voix de la famille de David » (al-Bukhārī 5048).',
+      ar: 'قال تعالى: ﴿ وَآتَيْنَا دَاوُودَ زَبُورًا ﴾ (النساء: 163)، وكانت الجبال والطير تؤوّب معه (سبأ: 10)، وقال ﷺ لأبي موسى: « لَقَدْ أُوتِيتَ مِزْمَارًا مِنْ مَزَامِيرِ آلِ دَاوُدَ » (البخاري 5048).',
+      en: '"And to David We gave the book [of Psalms]" (An-Nisa\' 163). The mountains and the birds repeated Allah\'s praises with him (Saba\' 10), and the Prophet ﷺ said to Abū Mūsā, who was reciting the Qur\'an: "you have been given one of the beautiful voices of the family of David" (al-Bukhārī 5048).',
     },
     points: 2,
     difficulty: 'easy',
@@ -805,21 +808,21 @@ const kutubQuestions: ExamQuestion[] = [
   {
     id: 'aqeedah-kutub-003',
     question: {
-      fr: 'Quelle est la position d\'Ahl as-Sunnah concernant les livres révélés antérieurs (Torah, Injil) ?',
-      ar: 'ما موقف أهل السنة من الكتب السابقة (التوراة، الإنجيل)؟',
-      en: 'What is Ahl as-Sunnah\'s position regarding previous revealed books (Torah, Injil)?',
+      fr: 'Quelle attitude enseigne la Sunna face à ce que rapportent les gens du Livre de leurs Écritures ?',
+      ar: 'ما الموقف الذي علّمته السنة تجاه ما يحدّث به أهل الكتاب من كتبهم؟',
+      en: 'What attitude does the Sunnah teach towards what the People of the Book report from their Scriptures?',
     },
     options: [
-      { id: 'a', text: { fr: 'Ils sont entièrement authentiques aujourd\'hui', ar: 'هي أصلية بالكامل اليوم', en: 'They are entirely authentic today' } },
-      { id: 'b', text: { fr: 'Croire qu\'ils étaient des révélations d\'Allah, mais qu\'ils ont été altérés (Tahrif)', ar: 'الإيمان بأنها كانت وحيًا من الله لكنها حُرّفت', en: 'Believe they were Allah\'s revelations but have been altered (Tahrif)' } },
-      { id: 'c', text: { fr: 'Les rejeter complètement', ar: 'رفضها كلياً', en: 'Reject them completely' } },
-      { id: 'd', text: { fr: 'Ils sont équivalents au Coran', ar: 'هي مساوية للقرآن', en: 'They are equivalent to the Quran' } },
+      { id: 'a', text: { fr: 'Tout accepter, car ce sont des Livres révélés', ar: 'قبول كل شيء لأنها كتب منزلة', en: 'Accept everything, since they are revealed Books' } },
+      { id: 'b', text: { fr: 'Tout rejeter et brûler leurs livres', ar: 'رد كل شيء وإحراق كتبهم', en: 'Reject everything and burn their books' } },
+      { id: 'c', text: { fr: 'Ne pas les croire et ne pas les démentir, et dire : « Nous croyons en Allah et en ce qu\'on a fait descendre »', ar: 'لا نصدقهم ولا نكذبهم، ونقول: آمنا بالله وما أُنزل', en: 'Neither believe nor deny them, and say: "We believe in Allah and what has been revealed"' } },
+      { id: 'd', text: { fr: 'Les préférer au Coran, car ils sont plus anciens', ar: 'تقديمها على القرآن لأنها أقدم', en: 'Prefer them to the Qur\'an, since they are older' } },
     ],
-    correctAnswer: 1,
+    correctAnswer: 2,
     explanation: {
-      fr: 'Nous croyons que la Torah et l\'Injil originaux étaient des révélations d\'Allah, mais qu\'ils ont subi des altérations (Tahrif) au fil du temps. Le Coran est le seul livre préservé intact.',
-      ar: 'نؤمن بأن التوراة والإنجيل الأصليين كانا وحيًا من الله، لكنهما تعرضا للتحريف. والقرآن هو الكتاب الوحيد المحفوظ.',
-      en: 'We believe the original Torah and Injil were Allah\'s revelations, but they have undergone alterations (Tahrif) over time. The Quran is the only book preserved intact.',
+      fr: '« Ne croyez pas les gens du Livre et ne les démentez pas, et dites : « Nous croyons en Allah et en ce qu\'on a fait descendre… » » (al-Bukhārī 4485). On croit aux Livres tels qu\'Allah les a révélés, en sachant que certains en ont altéré le texte : « Malheur, donc, à ceux qui de leurs propres mains composent un livre puis le présentent comme venant d\'Allah » (Al-Baqara 79 ; An-Nisā\' 46).',
+      ar: 'قال ﷺ: « لاَ تُصَدِّقُوا أَهْلَ الْكِتَابِ وَلاَ تُكَذِّبُوهُمْ، وَقُولُوا آمَنَّا بِاللَّهِ وَمَا أُنْزِلَ » (البخاري 4485). فنؤمن بالكتب كما أنزلها الله، مع العلم بأن منهم من حرّفها: ﴿ فَوَيْلٌ لِلَّذِينَ يَكْتُبُونَ الْكِتَابَ بِأَيْدِيهِمْ ﴾ (البقرة: 79، النساء: 46).',
+      en: '"Do not believe the People of the Book and do not deny them, and say: \'We believe in Allah and what has been revealed…\'" (al-Bukhārī 4485). We believe in the Books as Allah revealed them, knowing that some altered their text: "So woe to those who write the \'scripture\' with their own hands, then say, \'This is from Allah\'" (Al-Baqarah 79; An-Nisa\' 46).',
     },
     points: 3,
     difficulty: 'medium',
@@ -828,21 +831,21 @@ const kutubQuestions: ExamQuestion[] = [
   {
     id: 'aqeedah-kutub-004',
     question: {
-      fr: 'Quelle caractéristique unique distingue le Coran des autres livres révélés ?',
-      ar: 'ما الخاصية الفريدة التي تميز القرآن عن الكتب السابقة؟',
-      en: 'What unique characteristic distinguishes the Quran from other revealed books?',
+      fr: 'Qu\'est-ce qui distingue le Coran des Livres révélés avant lui ?',
+      ar: 'ما الذي يميّز القرآن عن الكتب المنزلة قبله؟',
+      en: 'What distinguishes the Qur\'an from the Books revealed before it?',
     },
     options: [
-      { id: 'a', text: { fr: 'Il est le plus long', ar: 'إنه الأطول', en: 'It is the longest' } },
-      { id: 'b', text: { fr: 'Allah s\'est engagé à le préserver de toute altération', ar: 'تكفّل الله بحفظه من التحريف', en: 'Allah guaranteed to preserve it from any alteration' } },
-      { id: 'c', text: { fr: 'Il n\'a pas été écrit', ar: 'لم يُكتب', en: 'It was not written' } },
-      { id: 'd', text: { fr: 'Il a été révélé en une seule fois', ar: 'نزل دفعة واحدة', en: 'It was revealed all at once' } },
+      { id: 'a', text: { fr: 'Il a été révélé en une seule fois, d\'un bloc', ar: 'أنه نزل جملة واحدة', en: 'It was revealed all at once, in one block' } },
+      { id: 'b', text: { fr: 'Il ne s\'adresse qu\'aux Arabes', ar: 'أنه للعرب خاصة', en: 'It addresses only the Arabs' } },
+      { id: 'c', text: { fr: 'Il annule la foi aux prophètes précédents', ar: 'أنه يلغي الإيمان بالأنبياء السابقين', en: 'It cancels faith in the previous prophets' } },
+      { id: 'd', text: { fr: 'Allah S\'est chargé Lui-même de le préserver, et il confirme les Livres antérieurs et prévaut sur eux', ar: 'تكفّل الله بحفظه، وهو مصدّق لما قبله ومهيمن عليه', en: 'Allah Himself has undertaken to preserve it, and it confirms the earlier Books and is a criterion over them' } },
     ],
-    correctAnswer: 1,
+    correctAnswer: 3,
     explanation: {
-      fr: 'Allah dit : "C\'est Nous qui avons fait descendre le Rappel (Dhikr), et c\'est Nous qui en sommes les Gardiens" (15:9). Cette promesse divine n\'a été faite pour aucun autre livre.',
-      ar: 'قال الله: "إنا نحن نزّلنا الذكر وإنا له لحافظون" (الحجر: 9). هذا الوعد الإلهي لم يُعطَ لأي كتاب آخر.',
-      en: 'Allah says: "It is We who sent down the Reminder (Dhikr), and We will be its Guardian" (15:9). This divine promise was not made for any other book.',
+      fr: '« En vérité c\'est Nous qui avons fait descendre le Coran, et c\'est Nous qui en sommes gardien » (Al-Ḥijr 9) ; « Le faux ne l\'atteint [d\'aucune part] » (Fuṣṣilat 42) ; il a été descendu « pour confirmer le Livre qui était là avant lui et pour prévaloir sur lui » (Al-Mā\'ida 48).',
+      ar: 'قال تعالى: ﴿ إِنَّا نَحْنُ نَزَّلْنَا الذِّكْرَ وَإِنَّا لَهُ لَحَافِظُونَ ﴾ (الحجر: 9)، و﴿ لَا يَأْتِيهِ الْبَاطِلُ مِنْ بَيْنِ يَدَيْهِ وَلَا مِنْ خَلْفِهِ ﴾ (فصلت: 42)، وأُنزل ﴿ مُصَدِّقًا لِمَا بَيْنَ يَدَيْهِ مِنَ الْكِتَابِ وَمُهَيْمِنًا عَلَيْهِ ﴾ (المائدة: 48).',
+      en: '"Indeed, it is We who sent down the Qur\'an and indeed, We will be its guardian" (Al-Hijr 9); "Falsehood cannot approach it from before it or from behind it" (Fussilat 42); it was sent down "confirming that which preceded it of the Scripture and as a criterion over it" (Al-Ma\'idah 48).',
     },
     points: 2,
     difficulty: 'medium',
@@ -851,28 +854,28 @@ const kutubQuestions: ExamQuestion[] = [
 ];
 
 // ============================================
-// Questions Supplémentaires - Sahaba et Ahl al-Bayt
+// Compagnons (Aqîda 1, leçon 11 ; Aqîda avancée, leçon 12)
 // ============================================
 
 const sahabaQuestions: ExamQuestion[] = [
   {
     id: 'aqeedah-sahaba-001',
     question: {
-      fr: 'Quelle est la position d\'Ahl as-Sunnah envers les Compagnons ?',
-      ar: 'ما موقف أهل السنة من الصحابة؟',
-      en: 'What is Ahl as-Sunnah\'s position towards the Companions?',
+      fr: 'Quelle est la position d\'Ahl as-Sunna envers les Compagnons, selon al-\'Aqīda al-Wāsiṭiyya ?',
+      ar: 'ما موقف أهل السنة من الصحابة كما في العقيدة الواسطية؟',
+      en: 'What is the position of Ahl as-Sunnah towards the Companions, according to al-\'Aqīdah al-Wāsiṭiyyah?',
     },
     options: [
-      { id: 'a', text: { fr: 'Ils peuvent être critiqués librement', ar: 'يجوز انتقادهم بحرية', en: 'They can be freely criticized' } },
-      { id: 'b', text: { fr: 'Certains sont bons, d\'autres mauvais', ar: 'بعضهم صالح وبعضهم سيء', en: 'Some are good, some are bad' } },
-      { id: 'c', text: { fr: 'Tous sont honorables ; on se tait sur leurs conflits et on demande pardon pour eux', ar: 'كلهم عدول؛ نسكت عن خلافاتهم ونستغفر لهم', en: 'All are honorable; we remain silent about their conflicts and seek forgiveness for them' } },
-      { id: 'd', text: { fr: 'Ils n\'ont pas d\'importance particulière', ar: 'ليس لهم أهمية خاصة', en: 'They have no special importance' } },
+      { id: 'a', text: { fr: 'Ne pas les insulter et reconnaître leur rang, à égale distance des Rāfiḍa et des Khawārij ; le meilleur après le Prophète ﷺ est Abū Bakr, puis \'Umar, puis \'Uthmān, puis \'Alī', ar: 'لا يسبّونهم ويعرفون لهم قدرهم، وسط بين الرافضة والخوارج، وخير الأمة بعد نبيها أبو بكر ثم عمر ثم عثمان ثم علي', en: 'Not insulting them and recognising their rank, midway between the Rāfiḍah and the Khawārij; the best after the Prophet ﷺ is Abū Bakr, then \'Umar, then \'Uthmān, then \'Alī' } },
+      { id: 'b', text: { fr: 'N\'aimer que certains d\'entre eux et maudire les autres', ar: 'محبة بعضهم ولعن الآخرين', en: 'Loving only some of them and cursing the others' } },
+      { id: 'c', text: { fr: 'Les considérer comme des prophètes', ar: 'اعتبارهم أنبياء', en: 'Considering them prophets' } },
+      { id: 'd', text: { fr: 'Ne rien savoir d\'eux, car ils n\'ont pas d\'importance', ar: 'الجهل بهم إذ لا أهمية لهم', en: 'Knowing nothing about them, as they do not matter' } },
     ],
-    correctAnswer: 2,
+    correctAnswer: 0,
     explanation: {
-      fr: 'Ahl as-Sunnah aiment tous les Compagnons, reconnaissent leur mérite, ne parlent pas en mal d\'eux, et demandent pardon pour eux comme ordonné dans le Coran (59:10).',
-      ar: 'أهل السنة يحبون جميع الصحابة، ويُقرون بفضلهم، ولا يتكلمون فيهم بسوء، ويستغفرون لهم كما أمر القرآن (59:10).',
-      en: 'Ahl as-Sunnah love all Companions, acknowledge their merit, don\'t speak ill of them, and seek forgiveness for them as ordered in Quran (59:10).',
+      fr: 'La leçon sur la modération (Aqîda avancée, leçon 12) place Ahl as-Sunna entre les Rāfiḍa et les Khawārij envers les Compagnons, d\'après al-\'Aqīda al-Wāsiṭiyya : « N\'insultez pas mes Compagnons » (al-Bukhārī 3673), et le meilleur après le Prophète ﷺ est Abū Bakr, puis \'Umar, puis \'Uthmān, puis \'Alī.',
+      ar: 'في درس الوسطية (العقيدة المتقدمة، الدرس 12) عن العقيدة الواسطية: أهل السنة وسط في الصحابة بين الرافضة والخوارج، لقوله ﷺ: لا تسبوا أصحابي (البخاري 3673)، وخير هذه الأمة بعد نبيها أبو بكر ثم عمر ثم عثمان ثم علي.',
+      en: 'The lesson on moderation (Advanced Aqeedah, lesson 12) places Ahl as-Sunnah between the Rāfiḍah and the Khawārij regarding the Companions, after al-\'Aqīdah al-Wāsiṭiyyah: "Do not insult my Companions" (al-Bukhārī 3673), and the best after the Prophet ﷺ is Abū Bakr, then \'Umar, then \'Uthmān, then \'Alī.',
     },
     points: 2,
     difficulty: 'medium',
@@ -881,21 +884,21 @@ const sahabaQuestions: ExamQuestion[] = [
   {
     id: 'aqeedah-sahaba-002',
     question: {
-      fr: 'Qui sont les 4 califes bien guidés (Khulafa\' ar-Rashidun) ?',
-      ar: 'من هم الخلفاء الراشدون الأربعة؟',
-      en: 'Who are the 4 rightly guided caliphs (Khulafa\' ar-Rashidun)?',
+      fr: 'Dans l\'exhortation d\'adieu, à quoi le Prophète ﷺ ordonne-t-il de s\'attacher quand viendront les divergences ?',
+      ar: 'بمَ أمر النبي ﷺ في الموعظة المودِّعة عند ظهور الاختلاف؟',
+      en: 'In the farewell exhortation, what did the Prophet ﷺ command people to hold on to when disagreements come?',
     },
     options: [
-      { id: 'a', text: { fr: 'Ali, Fatima, Hasan, Husayn', ar: 'علي، فاطمة، الحسن، الحسين', en: 'Ali, Fatima, Hasan, Husayn' } },
-      { id: 'b', text: { fr: 'Hamza, Abbas, Abu Talib, Abu Lahab', ar: 'حمزة، العباس، أبو طالب، أبو لهب', en: 'Hamza, Abbas, Abu Talib, Abu Lahab' } },
-      { id: 'c', text: { fr: 'Mu\'awiya, Yazid, Marwan, Abd al-Malik', ar: 'معاوية، يزيد، مروان، عبد الملك', en: 'Mu\'awiya, Yazid, Marwan, Abd al-Malik' } },
-      { id: 'd', text: { fr: 'Abu Bakr, \'Umar, \'Uthman, \'Ali', ar: 'أبو بكر، عمر، عثمان، علي', en: 'Abu Bakr, \'Umar, \'Uthman, \'Ali' } },
+      { id: 'a', text: { fr: 'Aux coutumes de chaque pays', ar: 'بأعراف كل بلد', en: 'The customs of each country' } },
+      { id: 'b', text: { fr: 'À l\'avis de la majorité des gens', ar: 'برأي أكثر الناس', en: 'The opinion of most people' } },
+      { id: 'c', text: { fr: 'À sa Sunna et à la Sunna des califes bien guidés, en se gardant des choses inventées', ar: 'بسنته وسنة الخلفاء الراشدين المهديين، مع الحذر من محدثات الأمور', en: 'His Sunnah and the Sunnah of the rightly guided caliphs, while guarding against newly invented matters' } },
+      { id: 'd', text: { fr: 'Aux rêves des hommes pieux', ar: 'برؤى الصالحين', en: 'The dreams of pious people' } },
     ],
-    correctAnswer: 3,
+    correctAnswer: 2,
     explanation: {
-      fr: 'Les 4 Khulafa\' ar-Rashidun par ordre : Abu Bakr as-Siddiq, \'Umar ibn al-Khattab, \'Uthman ibn \'Affan, \'Ali ibn Abi Talib (رضي الله عنهم).',
-      ar: 'الخلفاء الراشدون الأربعة بالترتيب: أبو بكر الصديق، عمر بن الخطاب، عثمان بن عفان، علي بن أبي طالب (رضي الله عنهم).',
-      en: 'The 4 Khulafa\' ar-Rashidun in order: Abu Bakr as-Siddiq, \'Umar ibn al-Khattab, \'Uthman ibn \'Affan, \'Ali ibn Abi Talib (may Allah be pleased with them).',
+      fr: 'Al-\'Irbāḍ ibn Sāriya rapporte : « Tenez-vous donc à ma Sunna et à la Sunna des califes bien guidés, bien dirigés : attachez-vous-y et mordez-y avec vos molaires. Et gardez-vous des choses inventées, car toute chose inventée est une innovation, et toute innovation est un égarement » (Abū Dāwūd 4607).',
+      ar: 'عن العرباض بن سارية قال ﷺ: « فَعَلَيْكُمْ بِسُنَّتِي وَسُنَّةِ الْخُلَفَاءِ الْمَهْدِيِّينَ الرَّاشِدِينَ تَمَسَّكُوا بِهَا وَعَضُّوا عَلَيْهَا بِالنَّوَاجِذِ وَإِيَّاكُمْ وَمُحْدَثَاتِ الأُمُورِ » (أبو داود 4607).',
+      en: 'Al-\'Irbāḍ ibn Sāriyah reports: "Hold on to my Sunnah and the Sunnah of the rightly guided, well-directed caliphs: cling to it and bite onto it with your molar teeth. And beware of newly invented matters, for every invented matter is an innovation, and every innovation is misguidance" (Abū Dāwūd 4607).',
     },
     points: 2,
     difficulty: 'easy',
@@ -904,226 +907,219 @@ const sahabaQuestions: ExamQuestion[] = [
 ];
 
 // ============================================
-// Questions - Défis Modernes (Athéisme, Laïcité, Science)
+// Réponses aux doutes (Aqîda 1, leçon 10 ; Aqîda 2, leçons 6 à 9) ; identifiants hérités « moderne »
 // ============================================
 
-const defisModernesQuestions: ExamQuestion[] = [
+const doutesQuestions: ExamQuestion[] = [
   {
     id: 'aqeedah-moderne-001',
     question: {
-      fr: 'Comment l\'Islam répond-il à l\'argument athée "Si Dieu existe, pourquoi le mal existe-t-il ?"',
-      ar: 'كيف يرد الإسلام على حجة الإلحاد "إن كان الله موجوداً، لماذا يوجد الشر؟"',
-      en: 'How does Islam respond to atheist argument "If God exists, why does evil exist?"',
+      fr: 'Que répond le Coran à la question « Pourquoi Allah permet-Il le mal ? » ?',
+      ar: 'بمَ يجيب القرآن عن سؤال: لماذا يأذن الله بالشر؟',
+      en: 'How does the Qur\'an answer the question "Why does Allah permit evil?"?',
     },
     options: [
-      { id: 'a', text: { fr: 'Dieu n\'a pas créé le mal', ar: 'الله لم يخلق الشر', en: 'God did not create evil' } },
-      { id: 'b', text: { fr: 'Libre arbitre + épreuve terrestre + justice Akhira - vie test pas paradis, mal nécessaire pour choix moral', ar: 'حرية الإرادة + ابتلاء دنيوي + عدل الآخرة - الحياة اختبار لا جنة، الشر ضروري للاختيار الأخلاقي', en: 'Free will + earthly test + Akhira justice - life is test not paradise, evil necessary for moral choice' } },
-      { id: 'c', text: { fr: 'Le mal n\'existe pas réellement', ar: 'الشر غير موجود حقاً', en: 'Evil does not really exist' } },
-      { id: 'd', text: { fr: 'Dieu ne peut contrôler le mal', ar: 'الله لا يستطيع السيطرة على الشر', en: 'God cannot control evil' } },
+      { id: 'a', text: { fr: 'Le mal prouve qu\'Allah n\'existe pas', ar: 'الشر دليل على عدم وجود الله', en: 'Evil proves that Allah does not exist' } },
+      { id: 'b', text: { fr: 'Il se peut que nous détestions une chose alors qu\'elle est un bien pour nous ; Allah sait et nous ne savons pas', ar: 'عسى أن نكره شيئًا وهو خير لنا، والله يعلم ونحن لا نعلم', en: 'Perhaps we hate a thing and it is good for us; Allah knows and we do not know' } },
+      { id: 'c', text: { fr: 'Allah ne connaît pas le mal avant qu\'il arrive', ar: 'الله لا يعلم الشر قبل وقوعه', en: 'Allah does not know evil before it happens' } },
+      { id: 'd', text: { fr: 'Le mal vient d\'un second dieu', ar: 'الشر من إله آخر', en: 'Evil comes from a second god' } },
     ],
     correctAnswer: 1,
     explanation: {
-      fr: 'Réponse islamique : 1) Dunya = Dar al-Ibtila (demeure épreuve) pas Jannah - Coran 67:2 "Qui créa la mort et la vie pour vous tester qui de vous meilleur en oeuvre", 2) Libre arbitre nécessaire pour choix moral - sans possibilité mal, pas de mérite bien, 3) Mal apparent peut être bien caché - Coran 2:216 "Il se peut que vous détestiez chose qui est bien pour vous", 4) Justice absolue au Jour Jugement - opprimés vengés, oppresseurs punis. Souffrance terrestre temporaire vs éternité.',
-      ar: 'الرد الإسلامي: 1) الدنيا = دار الابتلاء لا الجنة - القرآن 67:2 "الَّذِي خَلَقَ الْمَوْتَ وَالْحَيَاةَ لِيَبْلُوَكُمْ أَيُّكُمْ أَحْسَنُ عَمَلًا"، 2) حرية الإرادة ضرورية للاختيار الأخلاقي - بدون إمكانية الشر، لا فضل للخير، 3) الشر الظاهر قد يكون خيراً خفياً - القرآن 2:216 "وَعَسَىٰ أَن تَكْرَهُوا شَيْئًا وَهُوَ خَيْرٌ لَّكُمْ"، 4) العدل المطلق يوم الحساب - المظلومون يُنتصف لهم، الظالمون يُعاقبون. المعاناة الدنيوية مؤقتة مقابل الأبدية.',
-      en: 'Islamic response: 1) Dunya = Dar al-Ibtila (abode of test) not Jannah - Quran 67:2 "Who created death and life to test you which of you best in deed", 2) Free will necessary for moral choice - without possibility of evil, no merit in good, 3) Apparent evil may be hidden good - Quran 2:216 "Perhaps you hate thing which is good for you", 4) Absolute justice on Judgment Day - oppressed avenged, oppressors punished. Earthly suffering temporary vs eternity.',
+      fr: '« Or, il se peut que vous ayez de l\'aversion pour une chose alors qu\'elle vous est un bien » (Al-Baqara 216), verset cité dans la leçon sur le destin. Et ce qui atteint l\'homme est écrit, « afin que vous ne vous tourmentiez pas au sujet de ce qui vous a échappé » (Al-Ḥadīd 22-23).',
+      ar: 'قال تعالى: ﴿ وَعَسَىٰ أَنْ تَكْرَهُوا شَيْئًا وَهُوَ خَيْرٌ لَكُمْ ﴾ (البقرة: 216)، وهي الآية المذكورة في درس القدر. وما يصيب الإنسان مكتوب ﴿ لِكَيْلَا تَأْسَوْا عَلَىٰ مَا فَاتَكُمْ ﴾ (الحديد: 23).',
+      en: '"But perhaps you hate a thing and it is good for you" (Al-Baqarah 216), the verse cited in the lesson on the decree. And what befalls man is written, "in order that you not despair over what has eluded you" (Al-Hadid 22-23).',
     },
     points: 3,
     difficulty: 'hard',
-    category: 'defis-modernes',
+    category: 'doutes',
   },
   {
     id: 'aqeedah-moderne-002',
     question: {
-      fr: 'La science a-t-elle prouvé que Dieu n\'existe pas ?',
-      ar: 'هل أثبت العلم أن الله غير موجود؟',
-      en: 'Has science proven that God does not exist?',
+      fr: 'Quels versets firent sentir à Jubayr ibn Muṭ\'im, encore polythéiste, que son cœur allait s\'envoler ?',
+      ar: 'ما الآيات التي كاد قلب جبير بن مطعم أن يطير عند سماعها وهو مشرك؟',
+      en: 'Which verses made Jubayr ibn Muṭ\'im, still a polytheist, feel that his heart was about to fly away?',
     },
     options: [
-      { id: 'a', text: { fr: 'Oui - la science explique tout sans Dieu', ar: 'نعم - العلم يفسر كل شيء بدون الله', en: 'Yes - science explains everything without God' } },
-      { id: 'b', text: { fr: 'Science ne peut prouver inexistence métaphysique - elle décrit "comment" pas "pourquoi ultime" ni "qui"', ar: 'العلم لا يستطيع إثبات عدم الوجود الميتافيزيقي - يصف "كيف" لا "لماذا النهائي" ولا "من"', en: 'Science cannot prove metaphysical nonexistence - it describes "how" not "ultimate why" nor "who"' } },
-      { id: 'c', text: { fr: 'La science et la religion sont incompatibles', ar: 'العلم والدين غير متوافقين', en: 'Science and religion are incompatible' } },
-      { id: 'd', text: { fr: 'Seuls les ignorants croient en Dieu', ar: 'فقط الجهلاء يؤمنون بالله', en: 'Only ignorant believe in God' } },
+      { id: 'a', text: { fr: '« Ont-ils été créé à partir de rien ou sont-ils eux les créateurs ? Ou ont-ils créé les cieux et la terre ? » (aṭ-Ṭūr 35-36)', ar: '﴿ أَمْ خُلِقُوا مِنْ غَيْرِ شَيْءٍ أَمْ هُمُ الْخَالِقُونَ ﴾ (الطور: 35-36)', en: '"Or were they created by nothing, or were they the creators [of themselves]? Or did they create the heavens and the earth?" (At-Tur 35-36)' } },
+      { id: 'b', text: { fr: 'Le verset de l\'héritage', ar: 'آية المواريث', en: 'The verse of inheritance' } },
+      { id: 'c', text: { fr: 'Le verset de la dette', ar: 'آية الدين', en: 'The verse of debt' } },
+      { id: 'd', text: { fr: 'Le verset du jeûne', ar: 'آية الصيام', en: 'The verse of fasting' } },
     ],
-    correctAnswer: 1,
+    correctAnswer: 0,
     explanation: {
-      fr: 'Science = méthode étudier phénomènes naturels observables. Limites : 1) Ne peut prouver existence/inexistence êtres métaphysiques (Dieu, anges, âme) hors champ observation, 2) Explique "comment univers fonctionne" (mécanismes) pas "pourquoi existe" (cause première) ni "qui l\'a créé", 3) Beaucoup savants croyants (Newton, Pasteur, Abdus Salam prix Nobel). Islam encourage science - Coran 20:114 "Dis : Mon Seigneur, accroît ma science". Science révèle magnificence création = preuve Créateur.',
-      ar: 'العلم = منهج لدراسة الظواهر الطبيعية القابلة للملاحظة. الحدود: 1) لا يستطيع إثبات وجود/عدم وجود كائنات ميتافيزيقية (الله، الملائكة، الروح) خارج نطاق الملاحظة، 2) يشرح "كيف يعمل الكون" (الآليات) لا "لماذا موجود" (السبب الأول) ولا "من خلقه"، 3) كثير من العلماء مؤمنون (نيوتن، باستور، عبد السلام جائزة نوبل). الإسلام يشجع العلم - القرآن 20:114 "رَّبِّ زِدْنِي عِلْمًا". العلم يكشف عظمة الخلق = دليل الخالق.',
-      en: 'Science = method studying observable natural phenomena. Limits: 1) Cannot prove existence/nonexistence of metaphysical beings (God, angels, soul) outside observation field, 2) Explains "how universe works" (mechanisms) not "why it exists" (first cause) nor "who created it", 3) Many believing scientists (Newton, Pasteur, Abdus Salam Nobel Prize). Islam encourages science - Quran 20:114 "Say: My Lord, increase me in knowledge". Science reveals creation magnificence = proof of Creator.',
+      fr: 'À Médine après Badr, Jubayr entendit le Prophète ﷺ réciter la sourate aṭ-Ṭūr au Maghrib ; arrivé à ces versets, il sentit que son cœur allait s\'envoler (al-Bukhārī 3050, 4854), et dit plus tard : « Ce fut la première fois que la foi s\'installa dans mon cœur » (al-Bukhārī 4023). Rien ne vient de rien, et nul ne se crée lui-même.',
+      ar: 'سمع جبير بن مطعم بالمدينة بعد بدر النبيَّ ﷺ يقرأ في المغرب بالطور، فلما بلغ هذه الآيات كاد قلبه أن يطير (البخاري 3050، 4854)، وقال: وذلك أول ما وقر الإيمان في قلبي (البخاري 4023). فلا شيء يأتي من لا شيء، ولا أحد يخلق نفسه.',
+      en: 'In Medina after Badr, Jubayr heard the Prophet ﷺ recite Sūrat aṭ-Ṭūr at Maghrib; on reaching these verses, he felt his heart was about to fly away (al-Bukhārī 3050, 4854), and later said: "That was the first time faith settled in my heart" (al-Bukhārī 4023). Nothing comes from nothing, and no one creates himself.',
     },
     points: 3,
     difficulty: 'hard',
-    category: 'defis-modernes',
+    category: 'doutes',
   },
   {
     id: 'aqeedah-moderne-003',
     question: {
-      fr: 'Le darwinisme (théorie évolution) est-il compatible avec l\'Islam ?',
-      ar: 'هل الداروينية (نظرية التطور) متوافقة مع الإسلام؟',
-      en: 'Is Darwinism (evolution theory) compatible with Islam?',
+      fr: 'Que faire quand le démon souffle : « Qui a créé ton Seigneur ? » ?',
+      ar: 'ماذا يفعل المسلم إذا وسوس له الشيطان: من خلق ربك؟',
+      en: 'What should one do when Satan whispers: "Who created your Lord?"?',
     },
     options: [
-      { id: 'a', text: { fr: 'Totalement incompatible - tout Kufr', ar: 'غير متوافق تماماً - كله كفر', en: 'Totally incompatible - all Kufr' } },
-      { id: 'b', text: { fr: 'Nuance : évolution espèces animales discutable ; Adam créé directement d\'argile (texte explicite Coran) - pas ancêtre simiesque', ar: 'دقيق: تطور الأنواع الحيوانية قابل للنقاش؛ آدم خُلق مباشرة من طين (نص قرآني صريح) - ليس من سلف قردي', en: 'Nuanced: animal species evolution debatable; Adam created directly from clay (explicit Quran text) - no simian ancestor' } },
-      { id: 'c', text: { fr: 'Totalement compatible sans exception', ar: 'متوافق تماماً بلا استثناء', en: 'Totally compatible without exception' } },
-      { id: 'd', text: { fr: 'L\'Islam rejette toute science', ar: 'الإسلام يرفض كل علم', en: 'Islam rejects all science' } },
+      { id: 'a', text: { fr: 'Chercher une réponse dans les livres de philosophie', ar: 'البحث عن جواب في كتب الفلسفة', en: 'Look for an answer in philosophy books' } },
+      { id: 'b', text: { fr: 'Douter jusqu\'à trouver une preuve', ar: 'الشك حتى يجد دليلًا', en: 'Doubt until finding a proof' } },
+      { id: 'c', text: { fr: 'Cacher cette pensée et cesser de prier', ar: 'كتمان ذلك وترك الصلاة', en: 'Hide this thought and stop praying' } },
+      { id: 'd', text: { fr: 'Chercher refuge auprès d\'Allah et s\'arrêter', ar: 'الاستعاذة بالله والانتهاء', en: 'Seek refuge with Allah and stop' } },
     ],
-    correctAnswer: 1,
+    correctAnswer: 3,
     explanation: {
-      fr: 'Position nuancée : 1) Évolution espèces animales : débat savants - certains acceptent micro-évolution (adaptation), d\'autres macro-évolution (origine espèces), 2) Adam : consensus : créé DIRECTEMENT d\'argile par Allah sans ancêtre - Coran 3:59 "Certes, Isa auprès d\'Allah comme Adam qu\'Il créa de terre" + 15:26 "Nous créâmes homme d\'argile sonnante", 3) Savants musulmans (Ghazali) parlaient "gradation êtres" avant Darwin. Compatible SI : évolution = mécanisme créé par Allah SAUF origine humaine directe.',
-      ar: 'الموقف الدقيق: 1) تطور الأنواع الحيوانية: خلاف العلماء - بعضهم يقبل التطور الصغير (التكيف)، آخرون التطور الكبير (أصل الأنواع)، 2) آدم: إجماع: خُلق مباشرة من طين بيد الله بلا سلف - القرآن 3:59 "إِنَّ مَثَلَ عِيسَىٰ عِندَ اللَّهِ كَمَثَلِ آدَمَ خَلَقَهُ مِن تُرَابٍ" + 15:26 "وَلَقَدْ خَلَقْنَا الْإِنسَانَ مِن صَلْصَالٍ"، 3) علماء مسلمون (الغزالي) تحدثوا عن "تدرج الكائنات" قبل داروين. متوافق إن: التطور = آلية خلقها الله ماعدا الأصل البشري المباشر.',
-      en: 'Nuanced position: 1) Animal species evolution: scholars debate - some accept micro-evolution (adaptation), others macro-evolution (species origin), 2) Adam: consensus: created DIRECTLY from clay by Allah without ancestor - Quran 3:59 "Indeed, example of Isa with Allah like Adam He created from dust" + 15:26 "We created man from sounding clay", 3) Muslim scholars (Ghazali) spoke of "gradation of beings" before Darwin. Compatible IF: evolution = mechanism created by Allah EXCEPT direct human origin.',
+      fr: '« Le démon vient à l\'un de vous et lui dit : « Qui a créé ceci ? Qui a créé cela ? », jusqu\'à lui dire : « Qui a créé ton Seigneur ? » Quand il en arrive là, qu\'il cherche refuge auprès d\'Allah et qu\'il s\'arrête » (al-Bukhārī 3276, Muslim 134). Et celui qui rejette ces pensées et en souffre : « C\'est là la foi pure » (Muslim 132).',
+      ar: 'قال ﷺ: « يَأْتِي الشَّيْطَانُ أَحَدَكُمْ فَيَقُولُ مَنْ خَلَقَ كَذَا مَنْ خَلَقَ كَذَا حَتَّى يَقُولَ مَنْ خَلَقَ رَبَّكَ فَإِذَا بَلَغَهُ فَلْيَسْتَعِذْ بِاللَّهِ، وَلْيَنْتَهِ » (البخاري 3276، مسلم 134). ومن وجد ذلك فكرهه: « ذَاكَ صَرِيحُ الإِيمَانِ » (مسلم 132).',
+      en: '"Satan comes to one of you and says: \'Who created this? Who created that?\', until he says: \'Who created your Lord?\' When he reaches that, let him seek refuge with Allah and stop" (al-Bukhārī 3276, Muslim 134). And of the one who rejects such thoughts and suffers from them: "That is pure faith" (Muslim 132).',
     },
     points: 3,
     difficulty: 'hard',
-    category: 'defis-modernes',
+    category: 'doutes',
   },
   {
     id: 'aqeedah-moderne-004',
     question: {
-      fr: 'La laïcité (séparation religion/État) est-elle compatible avec l\'Islam ?',
-      ar: 'هل العلمانية (فصل الدين عن الدولة) متوافقة مع الإسلام؟',
-      en: 'Is secularism (separation religion/state) compatible with Islam?',
+      fr: 'Toutes les religions mènent-elles à Dieu, selon le Coran ?',
+      ar: 'هل كل الأديان توصل إلى الله كما في القرآن؟',
+      en: 'Do all religions lead to God, according to the Qur\'an?',
     },
     options: [
-      { id: 'a', text: { fr: 'Totalement compatible - Islam = vie privée uniquement', ar: 'متوافقة تماماً - الإسلام = حياة خاصة فقط', en: 'Totally compatible - Islam = private life only' } },
-      { id: 'b', text: { fr: 'Non - Islam = système complet (vie personnelle + sociale + politique) - séparation impossible selon majorité', ar: 'لا - الإسلام = نظام كامل (حياة شخصية + اجتماعية + سياسية) - الفصل مستحيل عند الجمهور', en: 'No - Islam = complete system (personal + social + political life) - separation impossible according to majority' } },
-      { id: 'c', text: { fr: 'Oui - religion n\'a rien à voir avec politique', ar: 'نعم - الدين لا علاقة له بالسياسة', en: 'Yes - religion has nothing to do with politics' } },
-      { id: 'd', text: { fr: 'Islam accepte n\'importe quel système politique', ar: 'الإسلام يقبل أي نظام سياسي', en: 'Islam accepts any political system' } },
+      { id: 'a', text: { fr: 'Oui, toutes se valent', ar: 'نعم، كلها سواء', en: 'Yes, they are all equal' } },
+      { id: 'b', text: { fr: 'Oui, si l\'on est sincère, quelle que soit la croyance', ar: 'نعم إذا كان صادقًا مهما كان معتقده', en: 'Yes, if one is sincere, whatever the belief' } },
+      { id: 'c', text: { fr: 'Non : quiconque désire une religion autre que l\'Islam, elle ne sera point agréée de lui', ar: 'لا، فمن يبتغ غير الإسلام دينًا فلن يُقبل منه', en: 'No: whoever desires a religion other than Islam, it will never be accepted from him' } },
+      { id: 'd', text: { fr: 'Le Coran ne dit rien à ce sujet', ar: 'لم يذكر القرآن شيئًا في ذلك', en: 'The Qur\'an says nothing about it' } },
     ],
-    correctAnswer: 1,
+    correctAnswer: 2,
     explanation: {
-      fr: 'Majorité savants : Islam ≠ seulement spiritualité mais Din wa Dawla (religion et État). Arguments : 1) Prophète ﷺ était chef spirituel ET politique (Médine), 2) Shariah couvre lois criminelles, civiles, économiques pas seulement prière, 3) Coran donne directives gouvernance - 4:58 "Allah vous ordonne rendre dépôts à ayants-droit et juger avec justice", 42:38 "leurs affaires par consultation (Shura)". Minorité moderniste (Ali Abdel Raziq) : séparation possible. Débat : théocratie ≠ obligatoire mais lois doivent respecter Shariah.',
-      ar: 'جمهور العلماء: الإسلام ≠ روحانية فقط بل دين ودولة. الحجج: 1) النبي ﷺ كان قائداً روحياً وسياسياً (المدينة)، 2) الشريعة تشمل قوانين جنائية، مدنية، اقتصادية ليس فقط الصلاة، 3) القرآن يعطي توجيهات الحكم - 4:58 "إِنَّ اللَّهَ يَأْمُرُكُمْ أَن تُؤَدُّوا الْأَمَانَاتِ إِلَىٰ أَهْلِهَا وَإِذَا حَكَمْتُم بَيْنَ النَّاسِ أَن تَحْكُمُوا بِالْعَدْلِ"، 42:38 "وَأَمْرُهُمْ شُورَىٰ بَيْنَهُمْ". أقلية حداثية (علي عبد الرازق): الفصل ممكن. نقاش: الثيوقراطية ≠ واجبة لكن القوانين يجب أن تحترم الشريعة.',
-      en: 'Majority scholars: Islam ≠ only spirituality but Din wa Dawla (religion and state). Arguments: 1) Prophet ﷺ was spiritual AND political leader (Medina), 2) Shariah covers criminal, civil, economic laws not only prayer, 3) Quran gives governance directives - 4:58 "Allah commands you render trusts to rightful owners and judge with justice", 42:38 "their affairs by consultation (Shura)". Modernist minority (Ali Abdel Raziq): separation possible. Debate: theocracy ≠ mandatory but laws must respect Shariah.',
+      fr: '« Et quiconque désire une religion autre que l\'Islam, ne sera point agréé, et il sera, dans l\'au-delà, parmi les perdants » (Āl \'Imrān 85). Tous les messagers ont appelé à la même chose : « Adorez Allah et écartez-vous du Tâgût » (An-Naḥl 36).',
+      ar: 'قال تعالى: ﴿ وَمَنْ يَبْتَغِ غَيْرَ الْإِسْلَامِ دِينًا فَلَنْ يُقْبَلَ مِنْهُ وَهُوَ فِي الْآخِرَةِ مِنَ الْخَاسِرِينَ ﴾ (آل عمران: 85). ودعا الرسل كلهم إلى شيء واحد: عبادة الله واجتناب الطاغوت (النحل: 36).',
+      en: '"And whoever desires other than Islam as religion - never will it be accepted from him, and he, in the Hereafter, will be among the losers" (Al \'Imran 85). All the messengers called to the same thing: "Worship Allah and avoid Taghut" (An-Nahl 36).',
     },
     points: 3,
     difficulty: 'hard',
-    category: 'defis-modernes',
+    category: 'doutes',
   },
-];
-
-// ============================================
-// PHASE 3B - Questions Défis Modernes (Suite)
-// ============================================
-
-const defisModernesSuiteQuestions: ExamQuestion[] = [
   {
     id: 'aqeedah-moderne-005',
     question: {
-      fr: 'Quelles sont les preuves rationnelles de l\'existence d\'Allah selon la tradition islamique ?',
-      ar: 'ما هي البراهين العقلية على وجود الله في التقليد الإسلامي؟',
-      en: 'What are the rational proofs for Allah\'s existence according to Islamic tradition?',
+      fr: 'Que criaient les marins du navire de \'Ikrima, pris dans la tempête le jour de la conquête de La Mecque ?',
+      ar: 'بمَ صاح أصحاب السفينة التي ركبها عكرمة لما عصفت بهم الريح يوم الفتح؟',
+      en: 'What did the sailors on \'Ikrimah\'s ship cry out, caught in the storm on the day of the conquest of Mecca?',
     },
     options: [
-      { id: 'a', text: { fr: 'Aucune - foi aveugle uniquement', ar: 'لا شيء - الإيمان الأعمى فقط', en: 'None - blind faith only' } },
-      { id: 'b', text: { fr: 'Fitrah innée + Argument causalité/Cause Première + Ordre cosmique/Design intelligent + Nécessité morale absolue', ar: 'الفطرة الفطرية + حجة السببية/السبب الأول + النظام الكوني/التصميم الذكي + الضرورة الأخلاقية المطلقة', en: 'Innate Fitrah + Causality Argument/First Cause + Cosmic Order/Intelligent Design + Absolute Moral Necessity' } },
-      { id: 'c', text: { fr: 'Seulement l\'observation scientifique', ar: 'فقط المراقبة العلمية', en: 'Only scientific observation' } },
-      { id: 'd', text: { fr: 'Aucune preuve nécessaire', ar: 'لا حاجة لأي دليل', en: 'No proof needed' } },
+      { id: 'a', text: { fr: '« Invoquez vos idoles, elles vous sauveront ! »', ar: 'ادعوا أصنامكم تنجكم', en: '"Call upon your idols, they will save you!"' } },
+      { id: 'b', text: { fr: '« Vouez votre invocation à Allah seul : ici, vos divinités ne vous servent à rien ! »', ar: 'أخلصوا فإن آلهتكم لا تغني عنكم شيئًا ها هنا', en: '"Be sincere to Allah alone: here your gods are of no use to you!"' } },
+      { id: 'c', text: { fr: '« Jetez \'Ikrima à la mer ! »', ar: 'ألقوا عكرمة في البحر', en: '"Throw \'Ikrimah into the sea!"' } },
+      { id: 'd', text: { fr: 'Rien : ils restèrent silencieux', ar: 'لا شيء، سكتوا', en: 'Nothing: they remained silent' } },
     ],
     correctAnswer: 1,
     explanation: {
-      fr: '4 preuves classiques : 1) FITRAH : disposition innée reconnaître Créateur - Coran 30:30 "Fitrah Allah sur laquelle Il créa hommes" + Hadith "tout nouveau-né naît sur Fitrah" (Bukhari), 2) CAUSALITÉ : tout existant a cause → univers a cause → Cause Première incréée = Allah ; savants Kalam (Ghazali, Ibn Sina) argument cosmologique, 3) ORDRE/DESIGN : complexité précision univers (constantes physiques, ADN, écosystèmes) = preuve Concepteur intelligent - Coran 3:190 "Dans création cieux terre...signes doués intelligence", 4) MORALITÉ : valeurs morales objectives (bien/mal absolus) nécessitent Législateur moral transcendant. Raison + Révélation complémentaires.',
-      ar: '4 براهين كلاسيكية: 1) الفطرة: الاستعداد الفطري لمعرفة الخالق - القرآن 30:30 "فِطْرَتَ اللَّهِ الَّتِي فَطَرَ النَّاسَ عَلَيْهَا" + حديث "كل مولود يولد على الفطرة" (البخاري)، 2) السببية: كل موجود له سبب → الكون له سبب → السبب الأول غير المخلوق = الله؛ علماء الكلام (الغزالي، ابن سينا) الحجة الكونية، 3) النظام/التصميم: تعقيد ودقة الكون (الثوابت الفيزيائية، الحمض النووي، النظم البيئية) = دليل المصمم الذكي - القرآن 3:190 "إِنَّ فِي خَلْقِ السَّمَاوَاتِ وَالْأَرْضِ...لَآيَاتٍ لِّأُولِي الْأَلْبَابِ"، 4) الأخلاق: القيم الأخلاقية الموضوعية (الخير/الشر المطلق) تتطلب مشرّعاً أخلاقياً متعالياً. العقل + الوحي متكاملان.',
-      en: '4 classical proofs: 1) FITRAH: innate disposition recognizing Creator - Quran 30:30 "Allah\'s Fitrah upon which He created mankind" + Hadith "every child born on Fitrah" (Bukhari), 2) CAUSALITY: every existent has cause → universe has cause → First Uncreated Cause = Allah; Kalam scholars (Ghazali, Ibn Sina) cosmological argument, 3) ORDER/DESIGN: complexity precision of universe (physical constants, DNA, ecosystems) = proof of Intelligent Designer - Quran 3:190 "In creation heavens earth...signs for people of understanding", 4) MORALITY: objective moral values (absolute good/evil) require transcendent Moral Legislator. Reason + Revelation complementary.',
+      fr: 'Les marins, polythéistes, crièrent : « Vouez votre invocation à Allah seul : ici, vos divinités ne vous servent à rien ! » \'Ikrima se dit que si seule la sincérité envers Allah pouvait le sauver de la mer, rien d\'autre ne le sauverait sur la terre ferme ; il vint et embrassa l\'Islam (an-Nasā\'ī 4067). Le danger fait remonter la croyance en Allah seul (Al-\'Ankabūt 65).',
+      ar: 'صاح أصحاب السفينة: « أَخْلِصُوا فَإِنَّ آلِهَتَكُمْ لاَ تُغْنِي عَنْكُمْ شَيْئًا هَا هُنَا »، فقال عكرمة: لئن لم ينجني في البحر إلا الإخلاص لا ينجيني في البر غيره، فجاء فأسلم (النسائي 4067). فالشدة تردّ الفطرة إلى توحيد الله (العنكبوت: 65).',
+      en: 'The polytheist sailors cried: "Be sincere to Allah alone: here your gods are of no use to you!" \'Ikrimah said to himself that if only sincerity to Allah could save him at sea, nothing else would save him on land; he came and embraced Islam (an-Nasā\'ī 4067). Danger brings belief in Allah alone back to the surface (Al-\'Ankabut 65).',
     },
     points: 3,
     difficulty: 'hard',
-    category: 'defis-modernes',
+    category: 'doutes',
   },
   {
     id: 'aqeedah-moderne-006',
     question: {
-      fr: 'Quelle est la position islamique sur l\'agnosticisme (dire "on ne peut pas savoir si Dieu existe") ?',
-      ar: 'ما هو الموقف الإسلامي من اللاأدرية (القول "لا يمكننا معرفة ما إذا كان الله موجوداً")؟',
-      en: 'What is the Islamic position on agnosticism (saying "we cannot know if God exists")?',
+      fr: 'Que répond le Coran à celui qui demande qui redonnera vie aux ossements réduits en poussière ?',
+      ar: 'بمَ أجاب القرآن من سأل: من يحيي العظام وهي رميم؟',
+      en: 'How does the Qur\'an answer the one who asks who will give life to bones that have crumbled to dust?',
     },
     options: [
-      { id: 'a', text: { fr: 'Position acceptable et humble', ar: 'موقف مقبول ومتواضع', en: 'Acceptable and humble position' } },
-      { id: 'b', text: { fr: 'Rejetée - connaissance Allah possible ET OBLIGATOIRE via raison (Fitrah, causalité) ET révélation (Messagers)', ar: 'مرفوض - معرفة الله ممكنة وواجبة عبر العقل (الفطرة، السببية) والوحي (الرسل)', en: 'Rejected - knowledge of Allah possible AND OBLIGATORY via reason (Fitrah, causality) AND revelation (Messengers)' } },
-      { id: 'c', text: { fr: 'Encouragée par l\'Islam', ar: 'مشجعة في الإسلام', en: 'Encouraged by Islam' } },
-      { id: 'd', text: { fr: 'Équivalente à l\'athéisme', ar: 'معادلة للإلحاد', en: 'Equivalent to atheism' } },
+      { id: 'a', text: { fr: 'Celui qui les a créés une première fois', ar: 'يحييها الذي أنشأها أول مرة', en: 'He who produced them the first time' } },
+      { id: 'b', text: { fr: 'Personne : la mort est la fin de tout', ar: 'لا أحد، فالموت نهاية كل شيء', en: 'No one: death is the end of everything' } },
+      { id: 'c', text: { fr: 'Les savants, un jour, par la médecine', ar: 'العلماء يومًا ما بالطب', en: 'Scientists, one day, through medicine' } },
+      { id: 'd', text: { fr: 'Seules les âmes revivent, pas les corps', ar: 'تُبعث الأرواح دون الأجساد', en: 'Only souls live again, not bodies' } },
     ],
-    correctAnswer: 1,
+    correctAnswer: 0,
     explanation: {
-      fr: 'Islam rejette agnosticisme : 1) CONNAISSANCE POSSIBLE : Allah donna facultés raison (\'Aql) + Fitrah disposition innée + preuves création univers - Coran 51:20-21 "Dans terre signes pour convaincus. Et en vous-mêmes. N\'observez-vous pas?", 2) CONNAISSANCE OBLIGATOIRE : première obligation islamique = Ma\'rifatullah connaissance Allah - Shahada témoignage foi fondée connaissance "Je témoigne qu\'il n\'y a divinité qu\'Allah", 3) MESSAGERS envoyés : Allah n\'abandonna pas humanité ignorance - Coran 4:165 "Messagers annonciateurs et avertisseurs afin qu\'après Messagers hommes n\'aient argument contre Allah", 4) Suspension jugement = rejeter preuves évidentes → Coran 7:179 "Ils ont coeurs ne comprennent pas". Doute sincère temporaire ≠ agnosticisme permanent dogmatique.',
-      ar: 'الإسلام يرفض اللاأدرية: 1) المعرفة ممكنة: الله أعطى ملكة العقل + الفطرة الاستعداد الفطري + أدلة خلق الكون - القرآن 51:20-21 "وَفِي الْأَرْضِ آيَاتٌ لِّلْمُوقِنِينَ. وَفِي أَنفُسِكُمْ ۚ أَفَلَا تُبْصِرُونَ"، 2) المعرفة واجبة: أول واجب إسلامي = معرفة الله - الشهادة شهادة الإيمان مبنية على المعرفة "أشهد أن لا إله إلا الله"، 3) الرسل مُرسَلون: الله لم يترك البشرية في الجهل - القرآن 4:165 "رُّسُلًا مُّبَشِّرِينَ وَمُنذِرِينَ لِئَلَّا يَكُونَ لِلنَّاسِ عَلَى اللَّهِ حُجَّةٌ بَعْدَ الرُّسُلِ"، 4) تعليق الحكم = رفض الأدلة الواضحة → القرآن 7:179 "لَهُمْ قُلُوبٌ لَّا يَفْقَهُونَ بِهَا". الشك الصادق المؤقت ≠ اللاأدرية الدائمة العقائدية.',
-      en: 'Islam rejects agnosticism: 1) KNOWLEDGE POSSIBLE: Allah gave faculty of reason (\'Aql) + Fitrah innate disposition + proofs in creation - Quran 51:20-21 "In earth signs for those certain. And in yourselves. Do you not see?", 2) KNOWLEDGE OBLIGATORY: first Islamic obligation = Ma\'rifatullah knowledge of Allah - Shahada testimony based on knowledge "I testify no deity except Allah", 3) MESSENGERS sent: Allah did not abandon humanity to ignorance - Quran 4:165 "Messengers bringers of good news and warners so that after Messengers mankind have no argument against Allah", 4) Suspending judgment = rejecting evident proofs → Quran 7:179 "They have hearts understand not". Sincere temporary doubt ≠ permanent dogmatic agnosticism.',
+      fr: '« Il dit : « Qui va redonner la vie à des ossements une fois réduits en poussière ? » Dis : « Celui qui les a créés une première fois, leur redonnera la vie. Il Se connaît parfaitement à toute création » » (Yā-Sīn 78-79).',
+      ar: 'قال تعالى: ﴿ قَالَ مَنْ يُحْيِي الْعِظَامَ وَهِيَ رَمِيمٌ ۝ قُلْ يُحْيِيهَا الَّذِي أَنْشَأَهَا أَوَّلَ مَرَّةٍ ۖ وَهُوَ بِكُلِّ خَلْقٍ عَلِيمٌ ﴾ (يس: 78-79).',
+      en: '"He says, \'Who will give life to bones while they are disintegrated?\' Say, \'He will give them life who produced them the first time; and He is, of all creation, Knowing\'" (Ya-Sin 78-79).',
     },
     points: 3,
     difficulty: 'hard',
-    category: 'defis-modernes',
+    category: 'doutes',
   },
   {
     id: 'aqeedah-moderne-007',
     question: {
-      fr: 'Comment l\'Islam répond-il au "New Atheism" (Dawkins, Harris, Hitchens) ?',
-      ar: 'كيف يرد الإسلام على "الإلحاد الجديد" (دوكينز، هاريس، هيتشنز)؟',
-      en: 'How does Islam respond to "New Atheism" (Dawkins, Harris, Hitchens)?',
+      fr: 'Le Coran a-t-il été altéré comme les Livres antérieurs ?',
+      ar: 'هل حُرّف القرآن كما حُرّفت الكتب السابقة؟',
+      en: 'Was the Qur\'an altered like the earlier Books?',
     },
     options: [
-      { id: 'a', text: { fr: 'Islam ignore ces arguments', ar: 'الإسلام يتجاهل هذه الحجج', en: 'Islam ignores these arguments' } },
-      { id: 'b', text: { fr: 'Réfutations : 1) "Religion = mal" (confond textes vs comportements humains), 2) "Foi aveugle" (Islam exige raison + preuves), 3) "Science remplace Dieu" (catégories différentes), 4) Moralité objective impossible sans Créateur', ar: 'الردود: 1) "الدين = شر" (يخلط بين النصوص والسلوكيات البشرية)، 2) "الإيمان الأعمى" (الإسلام يتطلب العقل + الأدلة)، 3) "العلم يحل محل الله" (فئات مختلفة)، 4) الأخلاق الموضوعية مستحيلة بدون خالق', en: 'Refutations: 1) "Religion = evil" (confuses texts vs human behaviors), 2) "Blind faith" (Islam requires reason + evidence), 3) "Science replaces God" (different categories), 4) Objective morality impossible without Creator' } },
-      { id: 'c', text: { fr: 'Accepte leurs critiques entièrement', ar: 'يقبل انتقاداتهم بالكامل', en: 'Accepts their critiques entirely' } },
-      { id: 'd', text: { fr: 'Rejette toute discussion rationnelle', ar: 'يرفض أي نقاش عقلاني', en: 'Rejects all rational discussion' } },
+      { id: 'a', text: { fr: 'Oui, il en existe plusieurs versions contradictoires', ar: 'نعم، له نسخ متناقضة', en: 'Yes, there are several contradictory versions of it' } },
+      { id: 'b', text: { fr: 'Oui, il a été réécrit sous les Omeyyades', ar: 'نعم، أعيدت كتابته زمن الأمويين', en: 'Yes, it was rewritten under the Umayyads' } },
+      { id: 'c', text: { fr: 'On ne peut pas le savoir', ar: 'لا يمكن معرفة ذلك', en: 'It cannot be known' } },
+      { id: 'd', text: { fr: 'Non : Allah S\'est chargé de le garder, et les Compagnons l\'ont rassemblé avec une extrême rigueur', ar: 'لا، فقد تكفّل الله بحفظه، وجمعه الصحابة بتثبّت شديد', en: 'No: Allah has undertaken to guard it, and the Companions collected it with extreme rigour' } },
     ],
-    correctAnswer: 1,
+    correctAnswer: 3,
     explanation: {
-      fr: 'Réponses islamiques : 1) "RELIGION = MAL" (Dawkins "Dieu délire") : confond TEXTES révélés parfaits VS APPLICATIONS humaines imparfaites - violences historiques ≠ preuve fausseté doctrine ; athéisme aussi causa génocides (Staline, Mao) ; Islam condamne terrorisme viole Shariah, 2) "FOI AVEUGLE" : faux pour Islam - Coran ordonne réflexion 700+ versets science/raison "N\'observent-ils pas?", Prophète "Cherchez science jusqu\'en Chine", Islam encourage débat rationnel Munazara, 3) "SCIENCE REMPLACE DIEU" (Dawkins) : erreur catégorie - science explique COMMENT (mécanismes), religion répond POURQUOI (sens, finalité, moralité) ; beaucoup scientifiques croyants, 4) MORALITÉ sans Dieu : New Atheism ne peut fonder moralité objective absolue - relativisme moral logiquement incohérent.',
-      ar: 'الردود الإسلامية: 1) "الدين = شر" (دوكينز "وهم الإله"): يخلط بين النصوص الموحاة الكاملة والتطبيقات البشرية الناقصة - العنف التاريخي ≠ دليل زيف العقيدة؛ الإلحاد أيضاً سبب إبادات (ستالين، ماو)؛ الإسلام يدين الإرهاب الذي يخالف الشريعة، 2) "الإيمان الأعمى": خاطئ للإسلام - القرآن يأمر بالتفكير 700+ آية علم/عقل "أَفَلَا يَنظُرُونَ"، النبي ﷺ "اطلبوا العلم ولو في الصين"، الإسلام يشجع الجدال العقلاني المناظرة، 3) "العلم يحل محل الله" (دوكينز): خطأ في الفئة - العلم يشرح كيف (الآليات)، الدين يجيب لماذا (المعنى، الغاية، الأخلاق)؛ كثير من العلماء مؤمنون، 4) الأخلاق بدون الله: الإلحاد الجديد لا يستطيع تأسيس أخلاق موضوعية مطلقة - النسبية الأخلاقية غير متسقة منطقياً.',
-      en: 'Islamic responses: 1) "RELIGION = EVIL" (Dawkins "God Delusion"): confuses perfect revealed TEXTS vs imperfect human APPLICATIONS - historical violence ≠ proof doctrine false; atheism also caused genocides (Stalin, Mao); Islam condemns terrorism violating Shariah, 2) "BLIND FAITH": false for Islam - Quran commands reflection 700+ verses science/reason "Do they not observe?", Prophet "Seek knowledge even in China", Islam encourages rational debate Munazara, 3) "SCIENCE REPLACES GOD" (Dawkins): category error - science explains HOW (mechanisms), religion answers WHY (meaning, purpose, morality); many believing scientists, 4) MORALITY without God: New Atheism cannot ground objective absolute morality - moral relativism logically incoherent.',
+      fr: '« C\'est Nous qui avons fait descendre le Coran, et c\'est Nous qui en sommes gardien » (Al-Ḥijr 9). Chargé de le rassembler sous Abū Bakr, Zayd ibn Thābit dit : « Par Allah, s\'ils m\'avaient chargé de déplacer une montagne, cela ne m\'aurait pas été plus lourd » (al-Bukhārī 4986) ; puis \'Uthmān fit recopier ces feuillets en un seul Muṣḥaf (al-Bukhārī 4987).',
+      ar: 'قال تعالى: ﴿ إِنَّا نَحْنُ نَزَّلْنَا الذِّكْرَ وَإِنَّا لَهُ لَحَافِظُونَ ﴾ (الحجر: 9). ولما كُلّف زيد بن ثابت بجمعه زمن أبي بكر قال: فوالله لو كلفوني نقل جبل من الجبال ما كان أثقل عليّ مما أمرني به من جمع القرآن (البخاري 4986)، ثم نسخ عثمان الصحف في المصاحف (البخاري 4987).',
+      en: '"Indeed, it is We who sent down the Qur\'an and indeed, We will be its guardian" (Al-Hijr 9). Charged with collecting it under Abū Bakr, Zayd ibn Thābit said: "By Allah, had they asked me to move a mountain, it would not have been heavier for me" (al-Bukhārī 4986); then \'Uthmān had these sheets copied into one Muṣḥaf (al-Bukhārī 4987).',
     },
     points: 3,
     difficulty: 'hard',
-    category: 'defis-modernes',
+    category: 'doutes',
   },
   {
     id: 'aqeedah-moderne-008',
     question: {
-      fr: 'Quelle est la position islamique sur le relativisme moral (toute moralité est subjective/culturelle) ?',
-      ar: 'ما هو الموقف الإسلامي من النسبية الأخلاقية (كل الأخلاق ذاتية/ثقافية)؟',
-      en: 'What is the Islamic position on moral relativism (all morality is subjective/cultural)?',
+      fr: '« Si tout est écrit, pourquoi agir ? » Que répondit le Prophète ﷺ à cette question des Compagnons ?',
+      ar: 'إذا كان كل شيء مكتوبًا فلماذا العمل؟ بمَ أجاب النبي ﷺ الصحابة عن هذا السؤال؟',
+      en: '"If everything is written, why act?" How did the Prophet ﷺ answer this question from the Companions?',
     },
     options: [
-      { id: 'a', text: { fr: 'Islam accepte - chacun sa vérité', ar: 'الإسلام يقبل - لكل حقيقته', en: 'Islam accepts - each has their truth' } },
-      { id: 'b', text: { fr: 'Rejette totalement - valeurs morales ABSOLUES fondées Tawhid : Allah = source moralité objective transcendante', ar: 'يرفض تماماً - القيم الأخلاقية مطلقة مؤسسة على التوحيد: الله = مصدر الأخلاق الموضوعية المتعالية', en: 'Totally rejects - ABSOLUTE moral values founded on Tawhid: Allah = source of objective transcendent morality' } },
-      { id: 'c', text: { fr: 'Indifférent à la question morale', ar: 'غير مبالٍ بالمسألة الأخلاقية', en: 'Indifferent to moral question' } },
-      { id: 'd', text: { fr: 'Moralité changeable selon époque', ar: 'الأخلاق قابلة للتغيير حسب العصر', en: 'Morality changeable according to era' } },
+      { id: 'a', text: { fr: '« Laissez les œuvres et fiez-vous à ce qui est écrit »', ar: 'دعوا العمل واتكلوا على الكتاب', en: '"Leave deeds and rely on what is written"' } },
+      { id: 'b', text: { fr: '« Le destin n\'existe pas »', ar: 'لا قدر', en: '"There is no decree"' } },
+      { id: 'c', text: { fr: '« Œuvrez, car chacun est facilité vers ce pour quoi il a été créé »', ar: 'اعملوا فكل ميسّر لما خُلق له', en: '"Strive, for each one is eased towards what he was created for"' } },
+      { id: 'd', text: { fr: 'Il ne répondit pas', ar: 'لم يُجب', en: 'He did not answer' } },
     ],
-    correctAnswer: 1,
+    correctAnswer: 2,
     explanation: {
-      fr: 'Islam rejette relativisme moral absolument : 1) TAWHID = FONDEMENT : Allah = Créateur sagesse parfaite définit Halal/Haram bien/mal objectifs universels - Coran 16:90 "Allah ordonne justice, bienfaisance...interdit turpitude, blâmable, transgression" ; moralité ≠ invention humaine mais Révélation divine, 2) FITRAH : conscience morale innée universelle - tous reconnaissent certains actes absolument mauvais (meurtre innocent, torture enfant, trahison) indépendamment culture, 3) CONSÉQUENCES relativisme : rend impossible condamner injustice (esclavage, génocide = "acceptables leur culture"?!) - absurde ; Nuremberg jugea nazis crimes objectifs, 4) Islam ≠ rigidité aveugle : distingue a) Principes immuables (\'Aqidah, interdictions majeures Zina/Khamr/Riba), b) Applications flexibles (Ijtihad, Maslaha bien commun, \'Urf coutume) selon contexte. Shariah = moralité objective + sagesse contextuelle.',
-      ar: 'الإسلام يرفض النسبية الأخلاقية مطلقاً: 1) التوحيد = الأساس: الله = الخالق ذو الحكمة الكاملة يحدد الحلال/الحرام الخير/الشر الموضوعي العالمي - القرآن 16:90 "إِنَّ اللَّهَ يَأْمُرُ بِالْعَدْلِ وَالْإِحْسَانِ...وَيَنْهَىٰ عَنِ الْفَحْشَاءِ وَالْمُنكَرِ وَالْبَغْيِ"؛ الأخلاق ≠ اختراع بشري بل وحي إلهي، 2) الفطرة: الضمير الأخلاقي الفطري العالمي - الكل يعترف أن بعض الأفعال شريرة مطلقاً (قتل البريء، تعذيب الطفل، الخيانة) بغض النظر عن الثقافة، 3) عواقب النسبية: تجعل من المستحيل إدانة الظلم (العبودية، الإبادة = "مقبولة في ثقافتهم"?!) - عبث؛ نورمبرغ حاكمت النازيين بجرائم موضوعية، 4) الإسلام ≠ جمود أعمى: يميز بين أ) المبادئ الثابتة (العقيدة، المحرمات الكبرى الزنا/الخمر/الربا)، ب) التطبيقات المرنة (الاجتهاد، المصلحة، العُرف) حسب السياق. الشريعة = الأخلاق الموضوعية + الحكمة السياقية.',
-      en: 'Islam rejects moral relativism absolutely: 1) TAWHID = FOUNDATION: Allah = Creator perfect wisdom defines Halal/Haram objective universal good/evil - Quran 16:90 "Allah commands justice, goodness...forbids indecency, wrongdoing, transgression"; morality ≠ human invention but divine Revelation, 2) FITRAH: universal innate moral conscience - all recognize certain acts absolutely evil (innocent murder, child torture, betrayal) regardless culture, 3) CONSEQUENCES relativism: makes impossible condemn injustice (slavery, genocide = "acceptable their culture"?!) - absurd; Nuremberg judged Nazis objective crimes, 4) Islam ≠ blind rigidity: distinguishes a) Immutable principles (\'Aqidah, major prohibitions Zina/Khamr/Riba), b) Flexible applications (Ijtihad, Maslaha common good, \'Urf custom) according context. Shariah = objective morality + contextual wisdom.',
+      fr: 'Au cimetière d\'al-Baqī\', le Prophète ﷺ dit que la place de chacun au Paradis et en Enfer est écrite. Les Compagnons demandèrent s\'ils devaient s\'en remettre à ce qui est écrit et délaisser les œuvres ; il répondit : « Œuvrez, car chacun est facilité vers ce pour quoi il a été créé » (al-Bukhārī 4949, Muslim 2647).',
+      ar: 'في بقيع الغرقد أخبر النبي ﷺ أن مقعد كل أحد من الجنة والنار مكتوب، فقالوا: أفلا نتكل على كتابنا وندع العمل؟ فقال: « اعْمَلُوا فَكُلٌّ مُيَسَّرٌ لِمَا خُلِقَ لَهُ » (البخاري 4949، مسلم 2647).',
+      en: 'At the cemetery of al-Baqī\', the Prophet ﷺ said that everyone\'s place in Paradise and in Hell is written. The Companions asked whether they should rely on what is written and abandon deeds; he answered: "Strive, for each one is eased towards what he was created for" (al-Bukhārī 4949, Muslim 2647).',
     },
     points: 3,
     difficulty: 'hard',
-    category: 'defis-modernes',
+    category: 'doutes',
   },
 ];
 
 // ============================================
-// PHASE 3B - Questions Extrémisme et Takfir
+// Excès et takfir (Aqîda avancée, leçons 7, 8 et 12)
 // ============================================
 
-const extremismeTakfirQuestions: ExamQuestion[] = [
+const takfirQuestions: ExamQuestion[] = [
   {
     id: 'aqeedah-takfir-001',
     question: {
-      fr: 'Qu\'est-ce que le Takfir et quelles sont les conditions strictes avant d\'excommunier un musulman ?',
-      ar: 'ما هو التكفير وما هي الشروط الصارمة قبل تكفير المسلم؟',
-      en: 'What is Takfir and what are the strict conditions before excommunicating a Muslim?',
+      fr: 'Quels empêchements interdisent de déclarer mécréante une personne précise, même si elle a dit ou fait une chose de mécréance ?',
+      ar: 'ما موانع تكفير المعيَّن ولو قال أو فعل ما هو كفر؟',
+      en: 'Which impediments prevent declaring a specific person a disbeliever, even if they said or did something of disbelief?',
     },
     options: [
-      { id: 'a', text: { fr: 'Tout péché majeur justifie Takfir', ar: 'كل ذنب كبير يبرر التكفير', en: 'Every major sin justifies Takfir' } },
-      { id: 'b', text: { fr: 'Takfir = déclarer Kafir (mécréant). Conditions STRICTES : 1) Kufr Akbar majeur explicite (nier Allah/Prophète/Coran), 2) Preuve claire (pas ambiguïté), 3) Connaissance obligatoire prouvée, 4) Pas contrainte/ignorance, 5) Pas interprétation erronée sincère (Ta\'wil)', ar: 'التكفير = إعلان الكفر. الشروط الصارمة: 1) كفر أكبر صريح (إنكار الله/النبي/القرآن)، 2) دليل واضح (لا غموض)، 3) العلم الواجب مثبت، 4) لا إكراه/جهل، 5) لا تأويل خاطئ صادق', en: 'Takfir = declaring Kafir (disbeliever). STRICT conditions: 1) Major explicit Kufr Akbar (denying Allah/Prophet/Quran), 2) Clear proof (no ambiguity), 3) Obligatory knowledge proven, 4) No coercion/ignorance, 5) No sincere erroneous interpretation (Ta\'wil)' } },
-      { id: 'c', text: { fr: 'Tout le monde peut faire Takfir', ar: 'الجميع يمكنهم التكفير', en: 'Everyone can do Takfir' } },
-      { id: 'd', text: { fr: 'Takfir interdit dans tous les cas', ar: 'التكفير محرم في جميع الحالات', en: 'Takfir forbidden in all cases' } },
+      { id: 'a', text: { fr: 'Aucun : l\'acte suffit toujours', ar: 'لا مانع، فالفعل كافٍ دائمًا', en: 'None: the act is always enough' } },
+      { id: 'b', text: { fr: 'Seulement le fait d\'être riche ou puissant', ar: 'الغنى أو السلطان فقط', en: 'Only being rich or powerful' } },
+      { id: 'c', text: { fr: 'L\'ignorance, la contrainte, l\'erreur et l\'oubli, la folie et l\'enfance', ar: 'الجهل، والإكراه، والخطأ والنسيان، والجنون والصغر', en: 'Ignorance, coercion, error and forgetfulness, insanity and childhood' } },
+      { id: 'd', text: { fr: 'Le fait d\'appartenir à une autre école de fiqh', ar: 'الانتساب إلى مذهب فقهي آخر', en: 'Belonging to another school of fiqh' } },
     ],
-    correctAnswer: 1,
+    correctAnswer: 2,
     explanation: {
-      fr: 'Takfir extrêmement grave Islam - Hadith "Qui dit frère \'Tu es Kafir\', si faux retourne sur accusateur" (Bukhari). 5 CONDITIONS strictes Ahl Sunnah : 1) KUFR AKBAR EXPLICITE : acte/parole sortant Islam définitivement - nier Tawhid, insulter Allah/Prophète, rejeter obligation connue religion nécessairement (Salat, Zakat) ; péché majeur seul (Zina, vol) ≠ Kufr position Murji\'ah correcte vs Khawarij excommuniaient pécheurs, 2) PREUVE CLAIRE : texte Coran/Sunna sans ambiguïté + Ijma\' consensus savants, 3) CONNAISSANCE : personne SAVAIT obligation rejetée - ignorant excusé si nouvellement musulman/isolé, 4) PAS CONTRAINTE : Ikrah contraint physiquement excusé Coran 16:106 "sauf contraint coeur tranquille foi", 5) PAS TA\'WIL : interprétation erronée SINCÈRE excusée si raisonnement possible. Takfir = compétence savants qualifiés UNIQUEMENT pas individus.',
-      ar: 'التكفير خطير جداً في الإسلام - حديث "من قال لأخيه يا كافر فقد باء بها أحدهما" (البخاري). 5 شروط صارمة أهل السنة: 1) كفر أكبر صريح: فعل/قول يخرج من الإسلام نهائياً - إنكار التوحيد، إهانة الله/النبي، رفض فريضة معلومة بالضرورة (الصلاة، الزكاة)؛ الذنب الكبير وحده (الزنا، السرقة) ≠ كفر موقف المرجئة صحيح ضد الخوارج الذين كفروا العصاة، 2) دليل واضح: نص قرآن/سنة بلا غموض + إجماع العلماء، 3) العلم: الشخص كان يعلم بالفريضة المرفوضة - الجاهل معذور إن حديث الإسلام/معزول، 4) لا إكراه: المُكره بالقوة معذور القرآن 16:106 "إِلَّا مَنْ أُكْرِهَ وَقَلْبُهُ مُطْمَئِنٌّ بِالْإِيمَانِ"، 5) لا تأويل: التفسير الخاطئ الصادق معذور إن كان الاستدلال ممكناً. التكفير = اختصاص العلماء المؤهلين فقط ليس الأفراد.',
-      en: 'Takfir extremely serious Islam - Hadith "Whoever says to brother \'You are Kafir\', if false returns upon accuser" (Bukhari). 5 STRICT conditions Ahl Sunnah: 1) MAJOR EXPLICIT KUFR: act/speech exiting Islam definitively - denying Tawhid, insulting Allah/Prophet, rejecting known obligation necessarily (Salat, Zakat); major sin alone (Zina, theft) ≠ Kufr position Murji\'ah correct vs Khawarij excommunicated sinners, 2) CLEAR PROOF: Quran/Sunnah text without ambiguity + Ijma\' scholars consensus, 3) KNOWLEDGE: person KNEW rejected obligation - ignorant excused if newly Muslim/isolated, 4) NO COERCION: Ikrah physically coerced excused Quran 16:106 "except coerced heart tranquil faith", 5) NO TA\'WIL: SINCERE erroneous interpretation excused if reasoning possible. Takfir = competence qualified scholars ONLY not individuals.',
+      fr: 'La leçon sur les règles du takfir (Aqîda avancée, leçon 7) distingue le jugement sur l\'acte et le jugement sur la personne, et énumère les empêchements : l\'ignorance (« Et Nous n\'avons jamais puni [un peuple] avant de [lui] avoir envoyé un Messager », Al-Isrā\' 15), la contrainte (An-Naḥl 106), l\'erreur et l\'oubli (Ibn Mājah 2045 ; Muslim 126), la folie et l\'enfance (at-Tirmidhī 1423). L\'homme qui doutait qu\'Allah puisse le ressusciter a été pardonné (al-Bukhārī 3481).',
+      ar: 'فرّق درس ضوابط التكفير (العقيدة المتقدمة، الدرس 7) بين الحكم على الفعل والحكم على المعيّن، وذكر الموانع: الجهل ﴿ وَمَا كُنَّا مُعَذِّبِينَ حَتَّىٰ نَبْعَثَ رَسُولًا ﴾ (الإسراء: 15)، والإكراه (النحل: 106)، والخطأ والنسيان (ابن ماجه 2045، مسلم 126)، والجنون والصغر (الترمذي 1423). وقد غفر الله للرجل الذي شكّ في قدرته على بعثه (البخاري 3481).',
+      en: 'The lesson on the rules of takfir (Advanced Aqeedah, lesson 7) distinguishes the ruling on the act from the ruling on the person, and lists the impediments: ignorance ("And never would We punish until We sent a messenger", Al-Isra\' 15), coercion (An-Nahl 106), error and forgetfulness (Ibn Mājah 2045; Muslim 126), insanity and childhood (at-Tirmidhī 1423). The man who doubted that Allah could resurrect him was forgiven (al-Bukhārī 3481).',
     },
     points: 3,
     difficulty: 'hard',
@@ -1132,21 +1128,21 @@ const extremismeTakfirQuestions: ExamQuestion[] = [
   {
     id: 'aqeedah-takfir-002',
     question: {
-      fr: 'Qui étaient les Khawarij (Kharidjites) et pourquoi sont-ils rejetés par Ahl as-Sunnah ?',
-      ar: 'من كانت الخوارج ولماذا رفضهم أهل السنة؟',
-      en: 'Who were the Khawarij (Kharijites) and why are they rejected by Ahl as-Sunnah?',
+      fr: 'Que reprochait Ibn \'Umar aux Khawārij, selon le propos cité par al-Bukhārī ?',
+      ar: 'ماذا أنكر ابن عمر على الخوارج فيما ذكره البخاري؟',
+      en: 'What did Ibn \'Umar reproach the Khawārij for, according to the statement cited by al-Bukhārī?',
     },
     options: [
-      { id: 'a', text: { fr: 'Groupe pieux modèle à suivre', ar: 'جماعة تقية نموذج يُحتذى', en: 'Pious group model to follow' } },
-      { id: 'b', text: { fr: 'Secte extrémiste : Takfir facile pécheurs majeurs, tuèrent Ali RA, rejetèrent arbitrage Tahkim. Prophète ﷺ : "chiens Enfer", "sortent Islam comme flèche gibier"', ar: 'فرقة متطرفة: تكفير سهل للعصاة، قتلوا علياً رضي الله عنه، رفضوا التحكيم. النبي ﷺ: "كلاب النار"، "يمرقون من الإسلام كما يمرق السهم من الرمية"', en: 'Extremist sect: easy Takfir of sinners, killed Ali RA, rejected arbitration Tahkim. Prophet ﷺ: "dogs of Hell", "exit Islam like arrow from game"' } },
-      { id: 'c', text: { fr: 'Les compagnons du Prophète', ar: 'صحابة النبي', en: 'Companions of the Prophet' } },
-      { id: 'd', text: { fr: 'Savants respectés de Médine', ar: 'علماء محترمون من المدينة', en: 'Respected scholars of Medina' } },
+      { id: 'a', text: { fr: 'D\'avoir pris des versets révélés au sujet des mécréants et de les avoir appliqués aux croyants', ar: 'أنهم انطلقوا إلى آيات نزلت في الكفار فجعلوها على المؤمنين', en: 'Taking verses revealed about the disbelievers and applying them to the believers' } },
+      { id: 'b', text: { fr: 'D\'avoir trop prié la nuit', ar: 'كثرة قيام الليل', en: 'Praying too much at night' } },
+      { id: 'c', text: { fr: 'D\'avoir appris le Coran par cœur', ar: 'حفظ القرآن', en: 'Memorising the Qur\'an' } },
+      { id: 'd', text: { fr: 'D\'avoir combattu les Byzantins', ar: 'قتال الروم', en: 'Fighting the Byzantines' } },
     ],
-    correctAnswer: 1,
+    correctAnswer: 0,
     explanation: {
-      fr: 'Khawarij = première secte déviante Islam (37H après bataille Siffin). DOCTRINES : 1) TAKFIR FACILE : péché majeur = Kufr Akbar (Ali accepta arbitrage = Kafir selon eux) - contredit consensus Ahl Sunnah péché ≠ Kufr sauf Istihلال rendre licite, 2) EXTRÉMISME : assassinèrent Ali ibn Abi Talib RA (4ème Calife Rashidun), déclarèrent Kafir Othman, Mu\'awiya, Sahabas, 3) REJET TAHKIM : "La Hukm illa lillah jugement qu\'à Allah" interprétèrent mal → refusèrent arbitrage humain légitime ; Prophète ﷺ décrivit : "récitent Coran ne dépasse pas gorges" (apparence piété, coeur dévié), "âge jeune, foolish minds" (Muslim), "tuez-les car sang récompense Jour Jugement" (Bukhari). DANGER : littéralisme sans science, Takfir hâtif, violence contre musulmans. État Islamique/Al-Qaida héritage Khawarij moderne.',
-      ar: 'الخوارج = أول فرقة منحرفة في الإسلام (37هـ بعد معركة صفين). العقائد: 1) التكفير السهل: الذنب الكبير = كفر أكبر (علي قبل التحكيم = كافر عندهم) - يخالف إجماع أهل السنة الذنب ≠ كفر إلا الاستحلال، 2) التطرف: اغتالوا علي بن أبي طالب رضي الله عنه (الخليفة الراشد الرابع)، كفّروا عثمان ومعاوية والصحابة، 3) رفض التحكيم: "لا حكم إلا لله" فسروها خطأً → رفضوا التحكيم البشري المشروع؛ النبي ﷺ وصفهم: "يقرؤون القرآن لا يجاوز حناجرهم" (مظهر التقوى، قلب منحرف)، "سفهاء الأحلام" (مسلم)، "اقتلوهم فإن في قتلهم أجراً يوم القيامة" (البخاري). الخطر: الحرفية بلا علم، التكفير المتسرع، العنف ضد المسلمين. الدولة الإسلامية/القاعدة إرث الخوارج الحديث.',
-      en: 'Khawarij = first deviant sect Islam (37H after battle Siffin). DOCTRINES: 1) EASY TAKFIR: major sin = Kufr Akbar (Ali accepted arbitration = Kafir according them) - contradicts Ahl Sunnah consensus sin ≠ Kufr except Istihlal making lawful, 2) EXTREMISM: assassinated Ali ibn Abi Talib RA (4th Rightly-Guided Caliph), declared Kafir Othman, Mu\'awiya, Companions, 3) REJECTION TAHKIM: "La Hukm illa lillah judgment only to Allah" misinterpreted → refused legitimate human arbitration; Prophet ﷺ described: "recite Quran not pass throats" (appearance piety, heart deviated), "young age, foolish minds" (Muslim), "kill them for their blood reward Day Judgment" (Bukhari). DANGER: literalism without knowledge, hasty Takfir, violence against Muslims. Islamic State/Al-Qaeda modern Khawarij legacy.',
+      fr: 'Ibn \'Umar : « Ils sont allés vers des versets révélés au sujet des mécréants et les ont appliqués aux croyants » (cité par al-Bukhārī, livre de l\'appel au repentir des apostats). Pour Ahl as-Sunna, les grands péchés ne font pas sortir de l\'Islam : « même s\'il a forniqué et volé » (al-Bukhārī 1237).',
+      ar: 'قال ابن عمر في الخوارج: إنهم انطلقوا إلى آيات نزلت في الكفار فجعلوها على المؤمنين (ذكره البخاري في كتاب استتابة المرتدين). وعند أهل السنة لا يُخرج الكبيرة صاحبها من الإسلام: « وَإِنْ زَنَى وَإِنْ سَرَقَ » (البخاري 1237).',
+      en: 'Ibn \'Umar: "They went to verses revealed about the disbelievers and applied them to the believers" (cited by al-Bukhārī, book of calling apostates to repent). For Ahl as-Sunnah, major sins do not take one out of Islam: "even if he committed fornication and theft" (al-Bukhārī 1237).',
     },
     points: 3,
     difficulty: 'hard',
@@ -1155,21 +1151,21 @@ const extremismeTakfirQuestions: ExamQuestion[] = [
   {
     id: 'aqeedah-takfir-003',
     question: {
-      fr: 'Le terrorisme au nom de l\'Islam est-il conforme à la Shariah ?',
-      ar: 'هل الإرهاب باسم الإسلام متوافق مع الشريعة؟',
-      en: 'Is terrorism in the name of Islam conforming to Shariah?',
+      fr: 'Que dit le Prophète ﷺ à Usāma, qui avait tué un homme après qu\'il eut dit « Lā ilāha illā Allāh », pensant qu\'il le disait par peur des armes ?',
+      ar: 'ماذا قال النبي ﷺ لأسامة لما قتل رجلًا بعد أن قال: لا إله إلا الله، ظانًّا أنه قالها خوفًا من السلاح؟',
+      en: 'What did the Prophet ﷺ say to Usāmah, who had killed a man after he said "Lā ilāha illā Allāh", thinking he said it out of fear of weapons?',
     },
     options: [
-      { id: 'a', text: { fr: 'Oui - Jihad justifie tout', ar: 'نعم - الجهاد يبرر كل شيء', en: 'Yes - Jihad justifies everything' } },
-      { id: 'b', text: { fr: 'Non absolument - contraire Shariah : sanctité vie innocente, interdiction Fasad corruption terre, tuer femmes/enfants/non-combattants Haram', ar: 'لا مطلقاً - مخالف للشريعة: حرمة الدم البريء، تحريم الفساد في الأرض، قتل النساء/الأطفال/غير المحاربين حرام', en: 'No absolutely - contrary Shariah: sanctity innocent life, prohibition Fasad corruption earth, killing women/children/non-combatants Haram' } },
-      { id: 'c', text: { fr: 'Dépend du contexte', ar: 'يعتمد على السياق', en: 'Depends on context' } },
-      { id: 'd', text: { fr: 'Islam encourage violence aveugle', ar: 'الإسلام يشجع العنف الأعمى', en: 'Islam encourages blind violence' } },
+      { id: 'a', text: { fr: 'Il le félicita de sa vigilance', ar: 'أثنى على يقظته', en: 'He praised him for his vigilance' } },
+      { id: 'b', text: { fr: '« Lui as-tu ouvert le cœur pour savoir s\'il l\'avait dit ou non ? »', ar: 'أفلا شققت عن قلبه حتى تعلم أقالها أم لا', en: '"Did you cut open his heart to know whether he said it or not?"' } },
+      { id: 'c', text: { fr: 'Il ne lui dit rien', ar: 'لم يقل له شيئًا', en: 'He said nothing to him' } },
+      { id: 'd', text: { fr: '« Tu as bien fait, car il mentait »', ar: 'أحسنت، فقد كان كاذبًا', en: '"You did well, for he was lying"' } },
     ],
     correctAnswer: 1,
     explanation: {
-      fr: 'Terrorisme = HARAM catégoriquement. Preuves : 1) SANCTITÉ VIE : Coran 5:32 "quiconque tue âme...comme tué humanité entière" ; 6:151 "ne tuez pas âme qu\'Allah interdit sauf droit" → civils innocents protégés, 2) INTERDICTION FASAD : Coran 5:33 "ceux font guerre Allah et Messager, sèment corruption terre" méritent punition sévère → terrorisme = corruption pas Jihad, 3) RÈGLES JIHAD : Abu Bakr ordonna armée : "Ne tuez pas enfant, vieillard, femme. Ne brûlez pas palmiers. Ne coupez pas arbre fruitier" (Malik) ; Prophète interdit tuer moines/prêtres, détruire lieux culte, 4) TRAHISON SÉCURITÉ : terroristes souvent profitent confiance citoyenneté/résidence pays cible = Ghadr trahison Haram - Prophète "Qui trahit, portera étendard trahison Jour Jugement", 5) CONSENSUS : Conseil Fiqh Islamique, Al-Azhar, savants mondiaux condamnèrent unanimement terrorisme. Jihad défensif légitime ≠ violence aveugle civils.',
-      ar: 'الإرهاب = حرام قطعاً. الأدلة: 1) حرمة الدم: القرآن 5:32 "مَن قَتَلَ نَفْسًا...فَكَأَنَّمَا قَتَلَ النَّاسَ جَمِيعًا"؛ 6:151 "وَلَا تَقْتُلُوا النَّفْسَ الَّتِي حَرَّمَ اللَّهُ إِلَّا بِالْحَقِّ" → المدنيون الأبرياء محميون، 2) تحريم الفساد: القرآن 5:33 "إِنَّمَا جَزَاءُ الَّذِينَ يُحَارِبُونَ اللَّهَ وَرَسُولَهُ وَيَسْعَوْنَ فِي الْأَرْضِ فَسَادًا" يستحقون عقوبة شديدة → الإرهاب = فساد ليس جهاداً، 3) قواعد الجهاد: أبو بكر أمر الجيش: "لا تقتلوا طفلاً ولا شيخاً ولا امرأة. لا تحرقوا نخلاً. لا تقطعوا شجرة مثمرة" (مالك)؛ النبي حرم قتل الرهبان/القساوسة، تدمير دور العبادة، 4) خيانة الأمان: الإرهابيون غالباً يستغلون ثقة المواطنة/الإقامة في البلد المستهدف = غدر خيانة حرام - النبي "من غدر، يحمل لواء غدره يوم القيامة"، 5) الإجماع: مجلس الفقه الإسلامي، الأزهر، علماء العالم أدانوا بالإجماع الإرهاب. الجهاد الدفاعي المشروع ≠ العنف الأعمى ضد المدنيين.',
-      en: 'Terrorism = HARAM categorically. Proofs: 1) SANCTITY LIFE: Quran 5:32 "whoever kills soul...as if killed all humanity"; 6:151 "do not kill soul Allah forbade except by right" → innocent civilians protected, 2) PROHIBITION FASAD: Quran 5:33 "those wage war Allah and Messenger, spread corruption earth" deserve severe punishment → terrorism = corruption not Jihad, 3) JIHAD RULES: Abu Bakr ordered army: "Do not kill child, old man, woman. Do not burn palm trees. Do not cut fruit tree" (Malik); Prophet forbade killing monks/priests, destroying places worship, 4) BETRAYAL SECURITY: terrorists often exploit trust citizenship/residence target country = Ghadr betrayal Haram - Prophet "Whoever betrays, will carry banner betrayal Day Judgment", 5) CONSENSUS: Islamic Fiqh Council, Al-Azhar, worldwide scholars unanimously condemned terrorism. Legitimate defensive Jihad ≠ blind violence civilians.',
+      fr: '« Lui as-tu ouvert le cœur pour savoir s\'il l\'avait dit ou non ? » (Muslim 96). On ne fouille pas les cœurs : on juge sur l\'apparent, et l\'on vérifie les nouvelles avant de juger (Al-Ḥujurāt 6 ; Aqîda avancée, leçon 7).',
+      ar: 'قال ﷺ لأسامة: « أَفَلاَ شَقَقْتَ عَنْ قَلْبِهِ حَتَّى تَعْلَمَ أَقَالَهَا أَمْ لاَ » (مسلم 96). فلا يُفتَّش عن القلوب، ويُحكم بالظاهر، ويُتبيَّن قبل الحكم (الحجرات: 6؛ العقيدة المتقدمة، الدرس 7).',
+      en: '"Did you cut open his heart to know whether he said it or not?" (Muslim 96). Hearts are not searched: one judges by what is apparent, and verifies news before judging (Al-Hujurat 6; Advanced Aqeedah, lesson 7).',
     },
     points: 3,
     difficulty: 'hard',
@@ -1178,21 +1174,21 @@ const extremismeTakfirQuestions: ExamQuestion[] = [
   {
     id: 'aqeedah-takfir-004',
     question: {
-      fr: 'Quelle est la différence entre Jihad défensif et Jihad offensif selon les savants ?',
-      ar: 'ما الفرق بين الجهاد الدفاعي والجهاد الهجومي عند العلماء؟',
-      en: 'What is the difference between defensive Jihad and offensive Jihad according to scholars?',
+      fr: 'Comment le Prophète ﷺ traita-t-il Ḥāṭib, qui avait informé Quraysh et que \'Umar voulait tuer comme hypocrite ?',
+      ar: 'كيف عامل النبي ﷺ حاطبًا الذي أخبر قريشًا وأراد عمر قتله لنفاقه؟',
+      en: 'How did the Prophet ﷺ treat Ḥāṭib, who had informed Quraysh and whom \'Umar wanted to kill as a hypocrite?',
     },
     options: [
-      { id: 'a', text: { fr: 'Aucune différence - même statut', ar: 'لا فرق - نفس الحكم', en: 'No difference - same ruling' } },
-      { id: 'b', text: { fr: 'Défensif : Fard \'Ayn (obligatoire individuel) si terre musulmane attaquée. Offensif : débat - majorité Fard Kifaya (collectif) conditions strictes (Calife, capacité, sécurité musulmans)', ar: 'الدفاعي: فرض عين (واجب فردي) إن هوجمت أرض مسلمة. الهجومي: خلاف - الجمهور فرض كفاية (جماعي) بشروط صارمة (خليفة، قدرة، أمان مسلمين)', en: 'Defensive: Fard \'Ayn (individual obligation) if Muslim land attacked. Offensive: debate - majority Fard Kifaya (collective) strict conditions (Caliph, capacity, Muslim safety)' } },
-      { id: 'c', text: { fr: 'Jihad toujours interdit', ar: 'الجهاد محرم دائماً', en: 'Jihad always forbidden' } },
-      { id: 'd', text: { fr: 'Jihad offensif seul valable', ar: 'الجهاد الهجومي وحده صحيح', en: 'Offensive Jihad alone valid' } },
+      { id: 'a', text: { fr: 'Il ordonna de le tuer sur-le-champ', ar: 'أمر بقتله فورًا', en: 'He ordered him killed on the spot' } },
+      { id: 'b', text: { fr: 'Il le déclara mécréant sans l\'entendre', ar: 'كفّره دون أن يسمع منه', en: 'He declared him a disbeliever without hearing him' } },
+      { id: 'c', text: { fr: 'Il le bannit de Médine', ar: 'نفاه من المدينة', en: 'He banished him from Medina' } },
+      { id: 'd', text: { fr: 'Il écouta son excuse, dit « il a dit vrai », et rappela qu\'il avait assisté à Badr', ar: 'سمع عذره وقال: صدق، وذكّر بأنه شهد بدرًا', en: 'He listened to his excuse, said "he has told the truth", and recalled that he had been present at Badr' } },
     ],
-    correctAnswer: 1,
+    correctAnswer: 3,
     explanation: {
-      fr: 'Distinction cruciale Fiqh : 1) JIHAD DÉFENSIF : si terre musulmane/musulmans attaqués → FARD \'AYN obligation individuelle chaque musulman capable défendre - Coran 2:190 "Combattez sentier Allah ceux vous combattent" ; pas besoin permission parents/créanciers ; consensus obligatoire (Palestine, Tchétchénie ex.), 2) JIHAD OFFENSIF : expansion Islam/protéger Da\'wah prédication - débat : a) Majorité classique (4 écoles) : Fard Kifaya obligation collective communauté, CONDITIONS : autorité légitime (Calife/Imam), capacité militaire suffisante, sécurité musulmans garantie, b) Modernistes (Qaradawi, Ramadan) : offensif abrogé par 2:256 "Nulle contrainte religion" → Jihad défensif uniquement légitime aujourd\'hui. MODERNE : absence Califat consensus + traités internationaux signés États musulmans = Jihad offensif non-applicable ; défense légitime si agression.',
-      ar: 'التمييز الحاسم في الفقه: 1) الجهاد الدفاعي: إن هوجمت أرض مسلمة/مسلمون → فرض عين واجب فردي على كل مسلم قادر الدفاع - القرآن 2:190 "وَقَاتِلُوا فِي سَبِيلِ اللَّهِ الَّذِينَ يُقَاتِلُونَكُمْ"؛ لا حاجة لإذن الوالدين/الدائنين؛ إجماع على الوجوب (فلسطين، الشيشان مثلاً)، 2) الجهاد الهجومي: توسيع الإسلام/حماية الدعوة - خلاف: أ) الجمهور الكلاسيكي (المذاهب الأربعة): فرض كفاية واجب جماعي على الأمة، الشروط: سلطة شرعية (خليفة/إمام)، قدرة عسكرية كافية، أمان المسلمين مضمون، ب) الحداثيون (القرضاوي، رمضان): الهجومي منسوخ بـ 2:256 "لَا إِكْرَاهَ فِي الدِّينِ" → الجهاد الدفاعي فقط شرعي اليوم. الحديث: غياب الخلافة بالإجماع + المعاهدات الدولية الموقعة من الدول الإسلامية = الجهاد الهجومي غير قابل للتطبيق؛ الدفاع مشروع إن وقع اعتداء.',
-      en: 'Crucial Fiqh distinction: 1) DEFENSIVE JIHAD: if Muslim land/Muslims attacked → FARD \'AYN individual obligation every capable Muslim defend - Quran 2:190 "Fight in way Allah those who fight you"; no need permission parents/creditors; consensus obligatory (Palestine, Chechnya ex.), 2) OFFENSIVE JIHAD: expand Islam/protect Da\'wah preaching - debate: a) Classical majority (4 schools): Fard Kifaya collective obligation community, CONDITIONS: legitimate authority (Caliph/Imam), sufficient military capacity, Muslim safety guaranteed, b) Modernists (Qaradawi, Ramadan): offensive abrogated by 2:256 "No compulsion religion" → defensive Jihad only legitimate today. MODERN: absence consensus Caliphate + international treaties signed Muslim states = offensive Jihad non-applicable; legitimate defense if aggression.',
+      fr: '\'Umar voulut tuer Ḥāṭib en disant qu\'il était hypocrite ; le Prophète ﷺ écouta Ḥāṭib, dit « il a dit vrai », et rappela qu\'il avait assisté à Badr (al-Bukhārī 3007). C\'est la règle « écouter l\'excuse » de la méthodologie sunnite du takfir (Aqîda avancée, leçon 7).',
+      ar: 'أراد عمر قتل حاطب قائلًا إنه منافق، فسمع النبي ﷺ من حاطب وقال: صدق، وذكّر بأنه شهد بدرًا (البخاري 3007). وهذه قاعدة سماع العذر في منهج أهل السنة في التكفير (العقيدة المتقدمة، الدرس 7).',
+      en: '\'Umar wanted to kill Ḥāṭib, saying he was a hypocrite; the Prophet ﷺ listened to Ḥāṭib, said "he has told the truth", and recalled that he had been present at Badr (al-Bukhārī 3007). This is the rule of "hearing the excuse" in the Sunni method of takfir (Advanced Aqeedah, lesson 7).',
     },
     points: 3,
     difficulty: 'hard',
@@ -1201,21 +1197,21 @@ const extremismeTakfirQuestions: ExamQuestion[] = [
   {
     id: 'aqeedah-takfir-005',
     question: {
-      fr: 'Quelle est la position de l\'Ahl as-Sunnah sur la Bay\'ah (allégeance) au Calife ?',
-      ar: 'ما موقف أهل السنة من البيعة للخليفة؟',
-      en: 'What is the position of Ahl as-Sunnah on Bay\'ah (allegiance) to the Caliph?',
+      fr: 'Selon le hadith rapporté par an-Nasā\'ī, qu\'est-ce qui a fait périr ceux qui étaient avant nous ?',
+      ar: 'ما الذي أهلك من كان قبلنا في الحديث الذي رواه النسائي؟',
+      en: 'According to the hadith reported by an-Nasā\'ī, what destroyed those who came before us?',
     },
     options: [
-      { id: 'a', text: { fr: 'Bay\'ah interdite dans Islam', ar: 'البيعة محرمة في الإسلام', en: 'Bay\'ah forbidden in Islam' } },
-      { id: 'b', text: { fr: 'Obligatoire SI Califat légitime existe (conditions : Quraysh, compétence, justice, Shura). Absence moderne : pas Bay\'ah à individus autoproclamés = Fitna', ar: 'واجبة إن وُجدت خلافة شرعية (شروط: قريش، الكفاءة، العدل، الشورى). الغياب الحديث: لا بيعة لأفراد منصبين أنفسهم = فتنة', en: 'Obligatory IF legitimate Caliphate exists (conditions: Quraysh, competence, justice, Shura). Modern absence: no Bay\'ah to self-proclaimed individuals = Fitna' } },
-      { id: 'c', text: { fr: 'Tout le monde peut déclarer Califat', ar: 'الجميع يمكنهم إعلان الخلافة', en: 'Everyone can declare Caliphate' } },
-      { id: 'd', text: { fr: 'Bay\'ah uniquement pour groupes terroristes', ar: 'البيعة فقط للجماعات الإرهابية', en: 'Bay\'ah only for terrorist groups' } },
+      { id: 'a', text: { fr: 'La pauvreté', ar: 'الفقر', en: 'Poverty' } },
+      { id: 'b', text: { fr: 'Les guerres extérieures', ar: 'الحروب الخارجية', en: 'External wars' } },
+      { id: 'c', text: { fr: 'L\'excès en religion (al-ghuluw)', ar: 'الغلو في الدين', en: 'Excess in religion (al-ghuluw)' } },
+      { id: 'd', text: { fr: 'Le manque de savants', ar: 'قلة العلماء', en: 'The lack of scholars' } },
     ],
-    correctAnswer: 1,
+    correctAnswer: 2,
     explanation: {
-      fr: 'Ahl Sunnah : Bay\'ah = serment allégeance au dirigeant musulman légitime. 1) CALIFAT LÉGITIME : Conditions strictes : a) QURAYSH : majorité (sauf Khawarij) exigent Calife de tribu Quraysh - Hadith "Imams de Quraysh" (Bukhari), b) COMPÉTENCE : science Shariah, capacité gouverner protéger musulmans, c) JUSTICE : ne commet pas péché majeur ouvertement (Fisq Zahir) ni oppression flagrante, d) SHURA : consultation Ahl al-Hall wa al-\'Aqd décisionnaires communauté, 2) OBÉISSANCE : après Bay\'ah → Wajib obéir sauf ordre Haram explicite - Prophète "Pas obéissance créature désobéissance Créateur" (Ahmad) ; rébellion permise SI Kufr Bawah manifeste (apostasie claire) avec preuves, 3) MODERNE : Califat n\'existe pas depuis 1924 (Ottomans) → CONSENSUS savants contemporains : pas Bay\'ah à groupes autoproclamés (ISIS, Al-Qaida) = Fitna division + violence illégitime. Musulmans obéissent gouvernements actuels si n\'ordonnent pas Haram.',
-      ar: 'أهل السنة: البيعة = قسم الولاء للحاكم المسلم الشرعي. 1) الخلافة الشرعية: شروط صارمة: أ) قريش: الجمهور (إلا الخوارج) يشترطون الخليفة من قبيلة قريش - حديث "الأئمة من قريش" (البخاري)، ب) الكفاءة: علم بالشريعة، قدرة على الحكم وحماية المسلمين، ج) العدالة: لا يرتكب ذنباً كبيراً علناً (الفسق الظاهر) ولا ظلماً فاضحاً، د) الشورى: استشارة أهل الحل والعقد من صناع القرار في الأمة، 2) الطاعة: بعد البيعة → واجب الطاعة إلا في أمر حرام صريح - النبي "لا طاعة لمخلوق في معصية الخالق" (أحمد)؛ الخروج جائز إن كفر بواح (ردة واضحة) مع الأدلة، 3) الحديث: الخلافة غير موجودة منذ 1924 (العثمانيون) → إجماع العلماء المعاصرين: لا بيعة للجماعات المنصبة أنفسها (داعش، القاعدة) = فتنة انقسام + عنف غير شرعي. المسلمون يطيعون الحكومات الحالية إن لم تأمر بحرام.',
-      en: 'Ahl Sunnah: Bay\'ah = oath allegiance to legitimate Muslim ruler. 1) LEGITIMATE CALIPHATE: Strict conditions: a) QURAYSH: majority (except Khawarij) require Caliph from Quraysh tribe - Hadith "Imams from Quraysh" (Bukhari), b) COMPETENCE: Shariah knowledge, capability govern protect Muslims, c) JUSTICE: not commit major sin openly (Fisq Zahir) nor flagrant oppression, d) SHURA: consultation Ahl al-Hall wa al-\'Aqd decision-makers community, 2) OBEDIENCE: after Bay\'ah → Wajib obey except explicit Haram order - Prophet "No obedience creature in disobedience Creator" (Ahmad); rebellion permitted IF manifest Kufr Bawah (clear apostasy) with proofs, 3) MODERN: Caliphate not exist since 1924 (Ottomans) → CONSENSUS contemporary scholars: no Bay\'ah to self-proclaimed groups (ISIS, Al-Qaeda) = Fitna division + illegitimate violence. Muslims obey current governments if not order Haram.',
+      fr: '« Gardez-vous de l\'excès en religion, car c\'est l\'excès en religion qui a fait périr ceux qui étaient avant vous » (an-Nasā\'ī 3057). Et : « La religion est facilité, et nul ne s\'y montre excessif sans qu\'elle le vainque » (al-Bukhārī 39) ; « Accuser un croyant de mécréance équivaut à le tuer » (al-Bukhārī 6105).',
+      ar: 'قال ﷺ: « وَإِيَّاكُمْ وَالْغُلُوَّ فِي الدِّينِ فَإِنَّمَا أَهْلَكَ مَنْ كَانَ قَبْلَكُمُ الْغُلُوُّ فِي الدِّينِ » (النسائي 3057). وقال: إن الدين يسر ولن يشادّ الدين أحد إلا غلبه (البخاري 39)، ومن رمى مؤمنًا بكفر فهو كقتله (البخاري 6105).',
+      en: '"Beware of excess in religion, for it was excess in religion that destroyed those before you" (an-Nasā\'ī 3057). And: "Religion is ease, and no one makes it hard upon himself without it overcoming him" (al-Bukhārī 39); "Accusing a believer of disbelief is like killing him" (al-Bukhārī 6105).',
     },
     points: 3,
     difficulty: 'hard',
@@ -1224,21 +1220,21 @@ const extremismeTakfirQuestions: ExamQuestion[] = [
   {
     id: 'aqeedah-takfir-006',
     question: {
-      fr: 'Quelle est la position islamique sur la Bid\'ah (innovation religieuse) ?',
-      ar: 'ما الموقف الإسلامي من البدعة (الابتكار الديني)؟',
-      en: 'What is the Islamic position on Bid\'ah (religious innovation)?',
+      fr: 'Comment ash-Shāṭibī (al-I\'tiṣām) définit-il l\'innovation (bid\'a) ?',
+      ar: 'كيف عرّف الشاطبي البدعة في الاعتصام؟',
+      en: 'How does ash-Shāṭibī (al-I\'tiṣām) define innovation (bid\'ah)?',
     },
     options: [
-      { id: 'a', text: { fr: 'Toute Bid\'ah est Kufr', ar: 'كل بدعة كفر', en: 'Every Bid\'ah is Kufr' } },
-      { id: 'b', text: { fr: 'Débat : Majorité (Malik/Shafi\'i) : Bid\'ah = ajout religion non-existant Prophète/Sahaba. Divise : Bid\'ah Hasana (bonne si conforme Shariah) vs Dalalah (égarement). Salafi : toute Bid\'ah égarement', ar: 'خلاف: الجمهور (مالك/الشافعي): البدعة = إضافة دينية غير موجودة زمن النبي/الصحابة. تنقسم: بدعة حسنة (جيدة إن وافقت الشريعة) مقابل ضلالة. السلفي: كل بدعة ضلالة', en: 'Debate: Majority (Malik/Shafi\'i): Bid\'ah = religious addition non-existent Prophet/Sahaba time. Divides: Bid\'ah Hasana (good if conforms Shariah) vs Dalalah (misguidance). Salafi: every Bid\'ah misguidance' } },
-      { id: 'c', text: { fr: 'Bid\'ah toujours recommandée', ar: 'البدعة دائماً مستحبة', en: 'Bid\'ah always recommended' } },
-      { id: 'd', text: { fr: 'Aucune règle sur Bid\'ah', ar: 'لا قاعدة عن البدعة', en: 'No rule on Bid\'ah' } },
+      { id: 'a', text: { fr: 'Une voie inventée dans la religion, qui imite la Loi, et par laquelle on vise l\'excès dans l\'adoration d\'Allah', ar: 'طريقة في الدين مخترعة تضاهي الشرعية يُقصد بالسلوك عليها المبالغة في التعبد لله', en: 'An invented path in the religion, imitating the Law, by which one aims at excess in worshipping Allah' } },
+      { id: 'b', text: { fr: 'Toute chose nouvelle, même dans les affaires du monde', ar: 'كل جديد ولو في أمور الدنيا', en: 'Anything new, even in worldly affairs' } },
+      { id: 'c', text: { fr: 'Toute pratique qu\'un savant n\'aime pas', ar: 'كل عمل لا يحبه عالم', en: 'Any practice a scholar dislikes' } },
+      { id: 'd', text: { fr: 'Ce que fait la majorité des gens', ar: 'ما يفعله أكثر الناس', en: 'What most people do' } },
     ],
-    correctAnswer: 1,
+    correctAnswer: 0,
     explanation: {
-      fr: 'DÉFINITION : Bid\'ah = innovation religieuse non-existante temps Prophète ﷺ/Sahaba introduite après. Hadith "Toute Bid\'ah égarement" (Muslim). DÉBAT : 1) POSITION MALIKI/SHAFI\'I : Bid\'ah divisée : a) BID\'AH HASANA : innovation BONNE si conforme principes Shariah généraux (Maslaha bien commun) - exemples : compilation Coran livre unique (Abu Bakr), ajout 2ème Adhan Jumu\'ah (Othman), Tarawih 20 unités organisé (Omar) ; Omar dit "Ni\'mat al-Bid\'ah quelle belle innovation!" (Bukhari), célébration Mawlid (débat), b) BID\'AH DALALAH/SAYYI\'AH : égarement - contredit texte clair OU ajoute \'Ibadah obligatoire OU mène Shirk ; exemples : invoquer morts demander aide (Shirk), nier Qadar (Qadarites), Mut\'ah Chiite, 2) POSITION SALAFI/HANBALI stricte : TOUTE Bid\'ah égarement sans exception - argument : Hadith catégorique "toute Bid\'ah", pratiques Sahaba = exceptions pas Bid\'ah. CONSENSUS : Bid\'ah \'Aqidah (doctrine) TOUJOURS rejetée.',
-      ar: 'التعريف: البدعة = ابتكار ديني غير موجود زمن النبي ﷺ/الصحابة أُدخل بعدهم. حديث "كل بدعة ضلالة" (مسلم). الخلاف: 1) موقف المالكي/الشافعي: البدعة تنقسم: أ) البدعة الحسنة: ابتكار جيد إن وافق مبادئ الشريعة العامة (المصلحة) - أمثلة: جمع القرآن في مصحف واحد (أبو بكر)، إضافة الأذان الثاني للجمعة (عثمان)، تراويح 20 ركعة منظمة (عمر)؛ عمر قال "نعمت البدعة هذه!" (البخاري)، الاحتفال بالمولد النبوي (خلاف)، ب) البدعة الضلالة/السيئة: انحراف - يخالف نصاً صريحاً أو يضيف عبادة واجبة أو يؤدي للشرك؛ أمثلة: دعاء الأموات طلب المساعدة (شرك)، إنكار القدر (القدرية)، المتعة الشيعية، 2) الموقف السلفي/الحنبلي الصارم: كل بدعة ضلالة بلا استثناء - الحجة: الحديث قاطع "كل بدعة"، ممارسات الصحابة = استثناءات ليست بدعة. الإجماع: بدعة العقيدة (الاعتقاد) مرفوضة دائماً.',
-      en: 'DEFINITION: Bid\'ah = religious innovation non-existent Prophet ﷺ/Sahaba time introduced after. Hadith "Every Bid\'ah misguidance" (Muslim). DEBATE: 1) MALIKI/SHAFI\'I POSITION: Bid\'ah divided: a) BID\'AH HASANA: GOOD innovation if conforms general Shariah principles (Maslaha common good) - examples: Quran compilation single book (Abu Bakr), adding 2nd Jumu\'ah Adhan (Othman), Tarawih 20 units organized (Omar); Omar said "Ni\'mat al-Bid\'ah what beautiful innovation!" (Bukhari), Mawlid celebration (debate), b) BID\'AH DALALAH/SAYYI\'AH: misguidance - contradicts clear text OR adds obligatory \'Ibadah OR leads Shirk; examples: invoking dead asking help (Shirk), denying Qadar (Qadarites), Shia Mut\'ah, 2) STRICT SALAFI/HANBALI POSITION: EVERY Bid\'ah misguidance without exception - argument: categorical Hadith "every Bid\'ah", Sahaba practices = exceptions not Bid\'ah. CONSENSUS: \'Aqidah Bid\'ah (doctrine) ALWAYS rejected.',
+      fr: 'Ash-Shāṭibī : « une voie inventée dans la religion, qui imite la Loi, et par laquelle on vise l\'excès dans l\'adoration d\'Allah » (al-I\'tiṣām). « Toute innovation est égarement » (Muslim 867). Le mot de \'Umar sur la prière en groupe en Ramadan, « quelle bonne innovation » (al-Bukhārī 2010), est pris au sens linguistique selon Ibn Rajab (Aqîda avancée, leçon 8).',
+      ar: 'قال الشاطبي في الاعتصام: البدعة طريقة في الدين مخترعة تضاهي الشرعية يُقصد بالسلوك عليها المبالغة في التعبد لله سبحانه. وقال ﷺ: وكل بدعة ضلالة (مسلم 867). وقول عمر في جمع الناس في رمضان: نعم البدعة هذه (البخاري 2010) بدعة لغوية عند ابن رجب (العقيدة المتقدمة، الدرس 8).',
+      en: 'Ash-Shāṭibī: "an invented path in the religion, imitating the Law, by which one aims at excess in worshipping Allah" (al-I\'tiṣām). "Every innovation is misguidance" (Muslim 867). \'Umar\'s words on the congregational prayer in Ramadan, "what a good innovation" (al-Bukhārī 2010), are taken in the linguistic sense according to Ibn Rajab (Advanced Aqeedah, lesson 8).',
     },
     points: 3,
     difficulty: 'hard',
@@ -1247,150 +1243,150 @@ const extremismeTakfirQuestions: ExamQuestion[] = [
 ];
 
 // ============================================
-// PHASE 3B - Questions Soufisme
+// Tawassul, tombes et karāmāt (Aqîda avancée, leçons 2, 9 et 10) ; identifiants hérités « soufisme »
 // ============================================
 
-const soufismeQuestions: ExamQuestion[] = [
+const tawassulQuestions: ExamQuestion[] = [
   {
     id: 'aqeedah-soufisme-001',
     question: {
-      fr: 'Quelle est la position islamique sur le Tawassul (intercession via personnes pieuses) ?',
-      ar: 'ما الموقف الإسلامي من التوسل (الاستشفاع عبر الأتقياء)؟',
-      en: 'What is the Islamic position on Tawassul (intercession via pious people)?',
+      fr: 'Quelles formes de tawassul la leçon de l\'Aqîda avancée présente-t-elle comme légitimes ?',
+      ar: 'ما أنواع التوسل المشروع التي ذكرها درس العقيدة المتقدمة؟',
+      en: 'Which forms of tawassul does the Advanced Aqeedah lesson present as legitimate?',
     },
     options: [
-      { id: 'a', text: { fr: 'Permis sans restriction - invoquer morts directement', ar: 'جائز بلا قيد - دعاء الأموات مباشرة', en: 'Permitted without restriction - invoke dead directly' } },
-      { id: 'b', text: { fr: 'Débat : Tawassul par VIVANT présent permis. Tawassul mort/absent : Salafi = Shirk Akbar ; Traditionnel (Hanafi/Maliki) = permis si pas adoration directe mais demande Allah via honneur pieux', ar: 'خلاف: التوسل بالحي الحاضر جائز. التوسل بالميت/الغائب: السلفي = شرك أكبر؛ التقليدي (حنفي/مالكي) = جائز إن لم يكن عبادة مباشرة بل سؤال الله بجاه التقي', en: 'Debate: Tawassul via LIVING present permitted. Tawassul dead/absent: Salafi = Shirk Akbar; Traditional (Hanafi/Maliki) = permitted if not direct worship but asking Allah via honor of pious' } },
-      { id: 'c', text: { fr: 'Tout Tawassul est Halal', ar: 'كل التوسل حلال', en: 'All Tawassul is Halal' } },
-      { id: 'd', text: { fr: 'Tout Tawassul est Shirk', ar: 'كل التوسل شرك', en: 'All Tawassul is Shirk' } },
+      { id: 'a', text: { fr: 'Par le rang d\'un saint enterré', ar: 'بجاه الولي المقبور', en: 'By the rank of a buried saint' } },
+      { id: 'b', text: { fr: 'Par les noms et attributs d\'Allah, par ses bonnes œuvres, par sa foi, et par l\'invocation d\'un pieux vivant', ar: 'بأسماء الله وصفاته، وبالعمل الصالح، وبالإيمان، وبدعاء الصالح الحي', en: 'By Allah\'s names and attributes, by one\'s good deeds, by one\'s faith, and by the supplication of a living pious person' } },
+      { id: 'c', text: { fr: 'En demandant directement aux morts', ar: 'بسؤال الأموات مباشرة', en: 'By asking the dead directly' } },
+      { id: 'd', text: { fr: 'Aucune : tout tawassul est interdit', ar: 'لا شيء، فكل توسل ممنوع', en: 'None: all tawassul is forbidden' } },
     ],
     correctAnswer: 1,
     explanation: {
-      fr: 'DÉBAT COMPLEXE : 1) TAWASSUL PERMIS consensus : a) Par NOMS/ATTRIBUTS Allah - Du\'a "Ô Allah, par Ta miséricorde accorde-moi", b) Par ACTIONS PROPRES - "Ô Allah, par ma foi en Toi exauce-moi", c) Par DU\'A VIVANT PRÉSENT - demander personne pieuse vivante "fais Du\'a pour moi" ; Sahaba demandaient Prophète ﷺ intercéder, 2) TAWASSUL CONTROVERSÉ : invoquer MORTS/ABSENTS "Ô Prophète accorde-moi" : a) POSITION SALAFI : SHIRK AKBAR si appelle mort directement car Du\'a = \'Ibadah adoration Coran 40:60 "Invoquez-Moi J\'exauce" ; mort n\'entend pas 35:22 "Tu ne fais entendre qui dans tombes", b) POSITION TRADITIONNELLE (Hanafi/Maliki/Ash\'ari) : permis si INTENTION demander Allah par HONNEUR/STATUT pieux ("Ô Allah par rang Prophète exauce") pas adoration mort ; pratique Sahaba Omar demanda pluie via Al-\'Abbas oncle Prophète après sa mort. CLEF : éviter équivoque Shubha - invoquer Allah directement toujours sûr.',
-      ar: 'خلاف معقد: 1) التوسل الجائز بالإجماع: أ) بأسماء/صفات الله - الدعاء "اللهم برحمتك ارزقني"، ب) بأعمال النفس - "اللهم بإيماني بك استجب لي"، ج) بدعاء الحي الحاضر - طلب شخص تقي حي "ادعُ لي"؛ الصحابة طلبوا النبي ﷺ يشفع، 2) التوسل المختلف فيه: دعاء الأموات/الغائبين "يا نبي ارزقني": أ) الموقف السلفي: شرك أكبر إن دعا الميت مباشرة لأن الدعاء = عبادة القرآن 40:60 "ادْعُونِي أَسْتَجِبْ لَكُمْ"؛ الميت لا يسمع 35:22 "فَإِنَّكَ لَا تُسْمِعُ مَن فِي الْقُبُورِ"، ب) الموقف التقليدي (حنفي/مالكي/أشعري): جائز إن كانت النية سؤال الله بجاه/منزلة التقي ("اللهم بمنزلة النبي استجب") ليس عبادة الميت؛ ممارسة الصحابة عمر استسقى بالعباس عم النبي بعد وفاته. المفتاح: تجنب الشبهة - دعاء الله مباشرة دائماً آمن.',
-      en: 'COMPLEX DEBATE: 1) TAWASSUL PERMITTED consensus: a) Via NAMES/ATTRIBUTES Allah - Du\'a "O Allah, by Your mercy grant me", b) Via OWN ACTIONS - "O Allah, by my faith in You answer me", c) Via DU\'A LIVING PRESENT - asking living pious person "make Du\'a for me"; Sahaba asked Prophet ﷺ intercede, 2) TAWASSUL CONTROVERSIAL: invoking DEAD/ABSENT "O Prophet grant me": a) SALAFI POSITION: SHIRK AKBAR if calls dead directly because Du\'a = \'Ibadah worship Quran 40:60 "Call Me I answer"; dead do not hear 35:22 "You cannot make hear those in graves", b) TRADITIONAL POSITION (Hanafi/Maliki/Ash\'ari): permitted if INTENTION asking Allah via HONOR/STATUS pious ("O Allah by rank Prophet answer") not worshiping dead; Sahaba practice Omar asked rain via Al-\'Abbas Prophet uncle after his death. KEY: avoid ambiguity Shubha - invoking Allah directly always safe.',
+      fr: 'Par les noms d\'Allah (Al-A\'rāf 180) ; par les bonnes œuvres, comme les trois hommes de la grotte (al-Bukhārī 2272) ; par la foi (Āl \'Imrān 16, 53) ; par l\'invocation d\'un pieux vivant : l\'homme qui demanda au Prophète ﷺ d\'invoquer pour la pluie (al-Bukhārī 1013), \'Umar et al-\'Abbās (al-Bukhārī 1010), Uways (Muslim 2542). Le tawassul par le rang de la créature n\'est pas rapporté des Compagnons (Ibn Taymiyya, Qā\'ida Jalīla).',
+      ar: 'بأسماء الله (الأعراف: 180)، وبالعمل الصالح كأصحاب الغار (البخاري 2272)، وبالإيمان (آل عمران: 16، 53)، وبدعاء الصالح الحي: الرجل الذي سأل النبي ﷺ أن يستسقي (البخاري 1013)، وعمر والعباس (البخاري 1010)، وأويس (مسلم 2542). أما التوسل بجاه المخلوق فلم يُنقل عن الصحابة (ابن تيمية، قاعدة جليلة).',
+      en: 'By Allah\'s names (Al-A\'raf 180); by good deeds, like the three men of the cave (al-Bukhārī 2272); by faith (Al \'Imran 16, 53); by the supplication of a living pious person: the man who asked the Prophet ﷺ to pray for rain (al-Bukhārī 1013), \'Umar and al-\'Abbās (al-Bukhārī 1010), Uways (Muslim 2542). Tawassul by the rank of a creature is not reported from the Companions (Ibn Taymiyyah, Qā\'idah Jalīlah).',
     },
     points: 3,
     difficulty: 'hard',
-    category: 'soufisme',
+    category: 'tawassul',
   },
   {
     id: 'aqeedah-soufisme-002',
     question: {
-      fr: 'Quelle est la position islamique sur le Mawlid (célébration naissance du Prophète ﷺ) ?',
-      ar: 'ما الموقف الإسلامي من المولد النبوي (الاحتفال بميلاد النبي ﷺ)؟',
-      en: 'What is the Islamic position on Mawlid (celebrating Prophet\'s ﷺ birth)?',
+      fr: 'Après la mort du Prophète ﷺ, par quoi \'Umar demanda-t-il la pluie, et qu\'en conclut Ibn Taymiyya ?',
+      ar: 'بمَ استسقى عمر بعد وفاة النبي ﷺ، وماذا استنتج ابن تيمية من ذلك؟',
+      en: 'After the Prophet\'s ﷺ death, through what did \'Umar ask for rain, and what did Ibn Taymiyyah conclude from it?',
     },
     options: [
-      { id: 'a', text: { fr: 'Obligatoire Wajib dans Islam', ar: 'واجب في الإسلام', en: 'Obligatory Wajib in Islam' } },
-      { id: 'b', text: { fr: 'Débat : Bid\'ah (non-existant temps Sahaba). Permis si : rappel Seerah, Salawat, charité, sans mixité/musique Haram. Ibn Taymiyyah/Salafis : Bid\'ah rejetée. Shafi\'is/Malikis modernes : Bid\'ah Hasana acceptable', ar: 'خلاف: بدعة (غير موجود زمن الصحابة). جائز إن: ذكر السيرة، الصلاة على النبي، الصدقة، بلا اختلاط/موسيقى حرام. ابن تيمية/السلفيون: بدعة مرفوضة. الشافعية/المالكية المحدثون: بدعة حسنة مقبولة', en: 'Debate: Bid\'ah (non-existent Sahaba time). Permitted if: Seerah remembrance, Salawat, charity, without mixity/Haram music. Ibn Taymiyyah/Salafis: rejected Bid\'ah. Shafi\'is/Malikis modern: acceptable Bid\'ah Hasana' } },
-      { id: 'c', text: { fr: 'Shirk Akbar unanimement', ar: 'شرك أكبر بالإجماع', en: 'Shirk Akbar unanimously' } },
-      { id: 'd', text: { fr: 'Sahaba célébraient chaque année', ar: 'الصحابة احتفلوا كل سنة', en: 'Sahaba celebrated every year' } },
+      { id: 'a', text: { fr: 'Par la tombe du Prophète ﷺ, ce qui montre qu\'on peut invoquer près des tombes', ar: 'بقبر النبي ﷺ، فيجوز الدعاء عند القبور', en: 'By the Prophet\'s ﷺ grave, which shows one may supplicate at graves' } },
+      { id: 'b', text: { fr: 'Par un objet ayant appartenu au Prophète ﷺ', ar: 'بأثر من آثار النبي ﷺ', en: 'By an object that belonged to the Prophet ﷺ' } },
+      { id: 'c', text: { fr: 'Par le rang des anges', ar: 'بجاه الملائكة', en: 'By the rank of the angels' } },
+      { id: 'd', text: { fr: 'Par l\'invocation d\'al-\'Abbās, vivant ; s\'ils avaient pratiqué le tawassul par la personne du Prophète ﷺ après sa mort, ils ne l\'auraient pas délaissé', ar: 'بدعاء العباس الحي، ولو كان التوسل بذات النبي ﷺ بعد موته من عملهم لما تركوه', en: 'By the supplication of al-\'Abbās, who was alive; had tawassul through the Prophet\'s ﷺ person after his death been their practice, they would not have abandoned it' } },
     ],
-    correctAnswer: 1,
+    correctAnswer: 3,
     explanation: {
-      fr: 'DÉBAT HISTORIQUE : 1) ORIGINE : Mawlid commença 6ème siècle Hijri Fatimides Égypte puis popularisé Saladin ; non-célébré temps Prophète ﷺ, Sahaba, Salaf Salih = BID\'AH innovation, 2) POSITION IBN TAYMIYYAH/SALAFI : Bid\'ah rejetée - argument : a) "Meilleur générations n\'ont pas fait" (si bien, Sahaba auraient fait), b) Prophète interdit "n\'exagérez pas mon sujet comme Chrétiens exagérèrent Isa", c) Risque innovation mène excès (certains invoquent Prophète comme Chrétiens prient Jésus = Ghuluww exagération), 3) POSITION SHAFI\'I/MALIKI MODERNE (Suyuti, Qaradawi) : Bid\'ah Hasana PERMISE si : a) CONTENU licite : récit Seerah, lecture Coran, Salawat bénédictions sur Prophète, charité, b) PAS violations Shariah : mixité hommes/femmes, musique instruments Haram, danses, exagération statut Prophète au-delà humain, c) INTENTION : amour Prophète + réjouissance naissance miséricorde humanité Coran 21:107 "Nous t\'envoyâmes que miséricorde mondes". CONSENSUS : célébrer ≠ \'Ibadah obligatoire, modération requise.',
-      ar: 'خلاف تاريخي: 1) الأصل: المولد بدأ القرن السادس الهجري الفاطميون مصر ثم انتشر بصلاح الدين؛ لم يُحتفل به زمن النبي ﷺ، الصحابة، السلف الصالح = بدعة، 2) موقف ابن تيمية/السلفي: بدعة مرفوضة - الحجة: أ) "خير القرون لم يفعلوا" (لو كان خيراً لفعله الصحابة)، ب) النبي نهى "لا تطروني كما أطرت النصارى ابن مريم"، ج) خطر البدعة تؤدي للغلو (بعضهم يدعو النبي كما المسيحيون يصلون لعيسى = غلو)، 3) موقف الشافعي/المالكي الحديث (السيوطي، القرضاوي): بدعة حسنة جائزة إن: أ) المحتوى مباح: سرد السيرة، قراءة القرآن، الصلاة على النبي، الصدقة، ب) لا مخالفات للشريعة: الاختلاط، الموسيقى الآلات الحرام، الرقص، المبالغة في منزلة النبي فوق البشر، ج) النية: محبة النبي + الفرح بميلاد رحمة البشرية القرآن 21:107 "وَمَا أَرْسَلْنَاكَ إِلَّا رَحْمَةً لِّلْعَالَمِينَ". الإجماع: الاحتفال ≠ عبادة واجبة، الاعتدال مطلوب.',
-      en: 'HISTORICAL DEBATE: 1) ORIGIN: Mawlid began 6th Hijri century Fatimids Egypt then popularized Saladin; not celebrated Prophet ﷺ, Sahaba, Salaf Salih time = BID\'AH innovation, 2) IBN TAYMIYYAH/SALAFI POSITION: rejected Bid\'ah - argument: a) "Best generations did not do" (if good, Sahaba would have done), b) Prophet forbade "do not exaggerate my matter like Christians exaggerated Isa", c) Risk innovation leads excess (some invoke Prophet like Christians pray Jesus = Ghuluww exaggeration), 3) MODERN SHAFI\'I/MALIKI POSITION (Suyuti, Qaradawi): Bid\'ah Hasana PERMITTED if: a) LICIT CONTENT: Seerah recitation, Quran reading, Salawat blessings on Prophet, charity, b) NO Shariah violations: men/women mixity, Haram instrument music, dances, exaggerating Prophet status beyond human, c) INTENTION: Prophet love + rejoicing birth mercy humanity Quran 21:107 "We sent you only mercy worlds". CONSENSUS: celebrating ≠ obligatory \'Ibadah, moderation required.',
+      fr: '\'Umar dit : « Ô Allah, nous faisions le tawassul vers Toi par notre Prophète et Tu nous donnais la pluie ; nous faisons le tawassul vers Toi par l\'oncle de notre Prophète : donne-nous la pluie » (al-Bukhārī 1010). Ibn Taymiyya : ils se sont tournés vers l\'invocation d\'al-\'Abbās vivant ; si le tawassul par la personne du Prophète ﷺ après sa mort avait été leur pratique, ils ne l\'auraient pas délaissé (Qā\'ida Jalīla).',
+      ar: 'قال عمر: « اللَّهُمَّ إِنَّا كُنَّا نَتَوَسَّلُ إِلَيْكَ بِنَبِيِّنَا فَتَسْقِينَا وَإِنَّا نَتَوَسَّلُ إِلَيْكَ بِعَمِّ نَبِيِّنَا فَاسْقِنَا » (البخاري 1010). قال ابن تيمية: عدلوا إلى دعاء العباس وهو حي، ولو كان التوسل بذات النبي ﷺ بعد موته مشروعًا عندهم لما تركوه (قاعدة جليلة).',
+      en: '\'Umar said: "O Allah, we used to seek a means to You through our Prophet and You would give us rain; now we seek a means to You through our Prophet\'s uncle, so give us rain" (al-Bukhārī 1010). Ibn Taymiyyah: they turned to the supplication of al-\'Abbās while he was alive; had tawassul through the Prophet\'s ﷺ person after his death been their practice, they would not have abandoned it (Qā\'idah Jalīlah).',
     },
     points: 3,
     difficulty: 'hard',
-    category: 'soufisme',
+    category: 'tawassul',
   },
   {
     id: 'aqeedah-soufisme-003',
     question: {
-      fr: 'Quelle est la position islamique sur la visite des tombes et l\'invocation des morts ?',
-      ar: 'ما الموقف الإسلامي من زيارة القبور ودعاء الأموات؟',
-      en: 'What is the Islamic position on visiting graves and invoking the dead?',
+      fr: 'Que dit le Coran de ceux que l\'on invoque en dehors d\'Allah, parmi les morts ?',
+      ar: 'ماذا يقول القرآن عمن يُدعى من دون الله من الأموات؟',
+      en: 'What does the Qur\'an say about those who are invoked besides Allah among the dead?',
     },
     options: [
-      { id: 'a', text: { fr: 'Visite tombes et invocation morts toujours permises', ar: 'زيارة القبور ودعاء الأموات دائماً مباحة', en: 'Visiting graves and invoking dead always permitted' } },
-      { id: 'b', text: { fr: 'VISITE tombes : Sunnah rappel mort/Akhira, Du\'a POUR morts. INVOQUER morts (demander aide/intercession) : Shirk Akbar majorité - mort impuissant, Allah Seul exauce', ar: 'زيارة القبور: سنة للتذكير بالموت/الآخرة، الدعاء للأموات. دعاء الأموات (طلب المساعدة/الشفاعة): شرك أكبر عند الجمهور - الميت عاجز، الله وحده يستجيب', en: 'VISITING graves: Sunnah reminder death/Akhira, Du\'a FOR dead. INVOKING dead (asking help/intercession): Shirk Akbar majority - dead powerless, Allah Alone answers' } },
-      { id: 'c', text: { fr: 'Visite tombes totalement interdite', ar: 'زيارة القبور محرمة تماماً', en: 'Visiting graves totally forbidden' } },
-      { id: 'd', text: { fr: 'Morts peuvent exaucer prières', ar: 'الأموات يمكنهم إجابة الدعاء', en: 'Dead can answer prayers' } },
+      { id: 'a', text: { fr: 'Si on les invoque, ils n\'entendent pas l\'invocation ; or l\'invocation, c\'est l\'adoration', ar: 'إن تدعوهم لا يسمعوا دعاءكم، والدعاء هو العبادة', en: 'If you invoke them, they do not hear your supplication; and supplication is worship' } },
+      { id: 'b', text: { fr: 'Ils répondent mieux que les vivants', ar: 'يستجيبون أكثر من الأحياء', en: 'They answer better than the living' } },
+      { id: 'c', text: { fr: 'On peut les invoquer s\'ils étaient pieux', ar: 'يجوز دعاؤهم إن كانوا صالحين', en: 'One may invoke them if they were pious' } },
+      { id: 'd', text: { fr: 'Le Coran n\'en parle pas', ar: 'لم يذكر القرآن ذلك', en: 'The Qur\'an does not speak of it' } },
     ],
-    correctAnswer: 1,
+    correctAnswer: 0,
     explanation: {
-      fr: 'DISTINCTION CRITIQUE : 1) VISITE TOMBES = SUNNAH : Prophète ﷺ "J\'interdisais visite tombes, maintenant visitez-les car elles rappellent Akhira" (Muslim) ; ÉTIQUETTE : a) Du\'a POUR mort "As-Salamu \'alaykum habitants tombes croyants...qu\'Allah pardonne nous et vous", b) Rappel mort/humilité/préparation Akhira, c) PAS s\'asseoir/marcher sur tombes (Makruh), 2) INVOQUER MORTS = SHIRK : demander mort "Ô Prophète guéris-moi" ou "Ô Wali accorde-moi enfant" = SHIRK AKBAR majorité : a) Coran 35:13-14 "ceux invoquez en dehors Allah...ne vous entendent pas si entendaient ne répondraient pas Jour Jugement désavoueront votre association", b) Du\'a = \'Ibadah adoration exclusive Allah 40:60 "Invoquez-Moi J\'exauce", c) Mort = MAYYIT impuissant ne possède rien n\'entend pas invocations ; Prophète vivant entendait mais mort non, 3) EXCEPTION : Salat/Salam sur Prophète ﷺ spécial transmis par anges. RÈGLE : invoquer ALLAH pour mort permis, invoquer MORT directement Shirk.',
-      ar: 'التمييز الحاسم: 1) زيارة القبور = سنة: النبي ﷺ "كنت نهيتكم عن زيارة القبور، ألا فزوروها فإنها تذكركم الآخرة" (مسلم)؛ الآداب: أ) الدعاء للميت "السلام عليكم أهل الديار من المؤمنين...يرحم الله المستقدمين منا ومنكم"، ب) تذكر الموت/التواضع/الاستعداد للآخرة، ج) لا الجلوس/المشي على القبور (مكروه)، 2) دعاء الأموات = شرك: سؤال الميت "يا نبي اشفني" أو "يا ولي ارزقني ولداً" = شرك أكبر عند الجمهور: أ) القرآن 35:13-14 "وَالَّذِينَ تَدْعُونَ مِن دُونِ اللَّهِ...لَا يَسْمَعُونَ دُعَاءَكُمْ وَلَوْ سَمِعُوا مَا اسْتَجَابُوا لَكُمْ وَيَوْمَ الْقِيَامَةِ يَكْفُرُونَ بِشِرْكِكُمْ"، ب) الدعاء = عبادة خاصة بالله 40:60 "ادْعُونِي أَسْتَجِبْ لَكُمْ"، ج) الميت = عاجز لا يملك شيئاً لا يسمع الدعاء؛ النبي حياً كان يسمع لكن بعد الموت لا، 3) استثناء: الصلاة/السلام على النبي ﷺ خاصة تُبلّغ بالملائكة. القاعدة: دعاء الله للميت جائز، دعاء الميت مباشرة شرك.',
-      en: 'CRITICAL DISTINCTION: 1) VISITING GRAVES = SUNNAH: Prophet ﷺ "I forbade you visit graves, now visit them for they remind Akhira" (Muslim); ETIQUETTE: a) Du\'a FOR dead "Peace upon you inhabitants graves believers...may Allah forgive us and you", b) Reminder death/humility/preparation Akhira, c) NOT sit/walk on graves (Makruh), 2) INVOKING DEAD = SHIRK: asking dead "O Prophet heal me" or "O Wali grant me child" = SHIRK AKBAR majority: a) Quran 35:13-14 "those you invoke besides Allah...do not hear you if heard would not respond Day Judgment will disavow your association", b) Du\'a = \'Ibadah worship exclusive Allah 40:60 "Call Me I answer", c) Dead = MAYYIT powerless possesses nothing does not hear invocations; Prophet alive heard but dead no, 3) EXCEPTION: Salat/Salam upon Prophet ﷺ special transmitted by angels. RULE: invoking ALLAH for dead permitted, invoking DEAD directly Shirk.',
+      fr: '« Si vous les invoquez, ils n\'entendent pas votre invocation » (Fāṭir 14) ; « N\'invoquez donc personne avec Allah » (Al-Jinn 18). Et : « L\'invocation, c\'est l\'adoration » (Abū Dāwūd 1479, at-Tirmidhī 2969). Les idoles du peuple de Noé étaient au départ des hommes pieux, dont on dressa les stèles après leur mort (al-Bukhārī 4920).',
+      ar: 'قال تعالى: ﴿ إِنْ تَدْعُوهُمْ لَا يَسْمَعُوا دُعَاءَكُمْ ﴾ (فاطر: 14)، و﴿ فَلَا تَدْعُوا مَعَ اللَّهِ أَحَدًا ﴾ (الجن: 18). وقال ﷺ: الدعاء هو العبادة (أبو داود 1479، الترمذي 2969). وكانت أصنام قوم نوح رجالًا صالحين نُصبت أنصابهم بعد موتهم (البخاري 4920).',
+      en: '"If you invoke them, they do not hear your supplication" (Fatir 14); "so do not invoke with Allah anyone" (Al-Jinn 18). And: "Supplication is worship" (Abū Dāwūd 1479, at-Tirmidhī 2969). The idols of Noah\'s people were originally pious men whose memorial stones were set up after their death (al-Bukhārī 4920).',
     },
     points: 3,
     difficulty: 'hard',
-    category: 'soufisme',
+    category: 'tawassul',
   },
   {
     id: 'aqeedah-soufisme-004',
     question: {
-      fr: 'Quelle est la position sur le Dhikr collectif à voix haute pratiqué par certaines Tariqas soufies ?',
-      ar: 'ما الموقف من الذكر الجماعي بصوت عالٍ الذي تمارسه بعض الطرق الصوفية؟',
-      en: 'What is the position on collective Dhikr aloud practiced by some Sufi Tariqas?',
+      fr: 'Pour quelle raison le Prophète ﷺ a-t-il maudit les Juifs et les Chrétiens, dans le hadith rapporté par al-Bukhārī ?',
+      ar: 'لماذا لعن النبي ﷺ اليهود والنصارى في الحديث الذي رواه البخاري؟',
+      en: 'Why did the Prophet ﷺ curse the Jews and the Christians, in the hadith reported by al-Bukhārī?',
     },
     options: [
-      { id: 'a', text: { fr: 'Unanimement obligatoire Wajib', ar: 'واجب بالإجماع', en: 'Unanimously obligatory Wajib' } },
-      { id: 'b', text: { fr: 'Débat : Hanafi/Shafi\'i permettent si pas perturbation/innovations (danses excessives, cris) ; Salafi préfèrent individuel silencieux - argument : Sahaba faisaient Dhikr calmement', ar: 'خلاف: الحنفي/الشافعي يجيزون إن لم يكن إزعاج/بدع (رقصات مفرطة، صراخ)؛ السلفي يفضل الفردي الخفي - الحجة: الصحابة ذكروا بهدوء', en: 'Debate: Hanafi/Shafi\'i permit if no disturbance/innovations (excessive dances, screaming); Salafi prefer individual silent - argument: Sahaba did Dhikr calmly' } },
-      { id: 'c', text: { fr: 'Shirk Akbar consensus', ar: 'شرك أكبر بالإجماع', en: 'Shirk Akbar consensus' } },
-      { id: 'd', text: { fr: 'Seule forme Dhikr valide', ar: 'الشكل الوحيد الصحيح للذكر', en: 'Only valid Dhikr form' } },
+      { id: 'a', text: { fr: 'Parce qu\'ils commerçaient avec les Arabes', ar: 'لأنهم تاجروا مع العرب', en: 'Because they traded with the Arabs' } },
+      { id: 'b', text: { fr: 'Parce qu\'ils voyageaient beaucoup', ar: 'لكثرة أسفارهم', en: 'Because they travelled a lot' } },
+      { id: 'c', text: { fr: 'Parce qu\'ils ont pris les tombes de leurs prophètes pour lieux de prière', ar: 'لأنهم اتخذوا قبور أنبيائهم مساجد', en: 'Because they took the graves of their prophets as places of prayer' } },
+      { id: 'd', text: { fr: 'Parce qu\'ils parlaient une autre langue', ar: 'لأنهم يتكلمون لغة أخرى', en: 'Because they spoke another language' } },
     ],
-    correctAnswer: 1,
+    correctAnswer: 2,
     explanation: {
-      fr: 'DÉBAT MÉTHODOLOGIQUE : 1) DHIKR = FONDEMENT : rappel Allah Coran 33:41 "Ô croyants invoquez Allah invocation abondante" - SUNNAH fortement recommandée tous musulmans ; formules : Subhanallah, Alhamdulillah, Allahu Akbar, La ilaha illallah, Istighfar, 2) POSITION HANAFI/SHAFI\'I/MALIKI traditionnelle : Dhikr COLLECTIF À VOIX HAUTE permis si : a) CONTENU licite : noms Allah, formules prophétiques authentiques, pas inventions, b) PAS perturbation : pas crier excessivement déranger mosquée/voisins, c) PAS innovations extrêmes : danses tournoyantes violentes (Derviches tourneurs débat), automutilation (Rifai frappent corps = Haram), états extatiques perdre conscience, d) PREUVES : Prophète encouragea Dhikr voix audible certaines occasions ; Omar entendit Dhikr Abu Musa voix haute loua (Bukhari), 3) POSITION SALAFI : préfèrent Dhikr INDIVIDUEL SILENCIEUX : a) Coran 7:205 "Invoque Seigneur en toi-même humilité crainte, voix modérée", b) Sahaba faisaient Dhikr généralement calme pas cérémonies organisées, c) Dhikr collectif ritualisé = Bid\'ah innovation non-existante Salaf, 4) CONSENSUS : Dhikr licite quelle que forme si respecte Shariah, excès évités.',
-      ar: 'خلاف منهجي: 1) الذكر = أساس: ذكر الله القرآن 33:41 "يَا أَيُّهَا الَّذِينَ آمَنُوا اذْكُرُوا اللَّهَ ذِكْرًا كَثِيرًا" - سنة مستحبة لكل المسلمين؛ الصيغ: سبحان الله، الحمد لله، الله أكبر، لا إله إلا الله، الاستغفار، 2) الموقف الحنفي/الشافعي/المالكي التقليدي: الذكر الجماعي بصوت عالٍ جائز إن: أ) المحتوى مباح: أسماء الله، صيغ نبوية صحيحة، لا اختراعات، ب) لا إزعاج: لا الصراخ المفرط إزعاج المسجد/الجيران، ج) لا بدع متطرفة: الرقصات الدورانية العنيفة (الدراويش الدوارون خلاف)، إيذاء النفس (الرفاعيون يضربون الجسم = حرام)، الحالات النشوية فقدان الوعي، د) الأدلة: النبي شجع الذكر بصوت مسموع بعض المناسبات؛ عمر سمع ذكر أبي موسى بصوت عالٍ فأثنى عليه (البخاري)، 3) الموقف السلفي: يفضل الذكر الفردي الخفي: أ) القرآن 7:205 "وَاذْكُر رَّبَّكَ فِي نَفْسِكَ تَضَرُّعًا وَخِيفَةً وَدُونَ الْجَهْرِ"، ب) الصحابة ذكروا عموماً بهدوء ليس احتفالات منظمة، ج) الذكر الجماعي الطقسي = بدعة غير موجودة عند السلف، 4) الإجماع: الذكر مباح أي شكل إن احترم الشريعة، تُجنب المبالغات.',
-      en: 'METHODOLOGICAL DEBATE: 1) DHIKR = FOUNDATION: Allah remembrance Quran 33:41 "O believers remember Allah abundant remembrance" - SUNNAH highly recommended all Muslims; formulas: Subhanallah, Alhamdulillah, Allahu Akbar, La ilaha illallah, Istighfar, 2) HANAFI/SHAFI\'I/MALIKI traditional POSITION: COLLECTIVE DHIKR ALOUD permitted if: a) LICIT CONTENT: Allah names, authentic prophetic formulas, not inventions, b) NO disturbance: not scream excessively disturb mosque/neighbors, c) NO extreme innovations: violent whirling dances (Whirling Dervishes debate), self-mutilation (Rifai strike bodies = Haram), ecstatic states losing consciousness, d) PROOFS: Prophet encouraged Dhikr audible voice certain occasions; Omar heard Dhikr Abu Musa loud voice praised (Bukhari), 3) SALAFI POSITION: prefer INDIVIDUAL SILENT DHIKR: a) Quran 7:205 "Remember Lord in yourself humility fear, moderate voice", b) Sahaba did Dhikr generally calm not organized ceremonies, c) Ritualized collective Dhikr = Bid\'ah innovation non-existent Salaf, 4) CONSENSUS: Dhikr licit whatever form if respects Shariah, excesses avoided.',
+      fr: '« Malédiction d\'Allah sur les Juifs et les Chrétiens : ils ont pris les tombes de leurs prophètes pour lieux de prière » (al-Bukhārī 435). La leçon sur les karāmāt (Aqîda avancée, leçon 10) le cite parmi les formes d\'excès envers les pieux, avec le fait de leur demander secours (Al-Jinn 18).',
+      ar: 'قال ﷺ: « لَعْنَةُ اللَّهِ عَلَى الْيَهُودِ وَالنَّصَارَى اتَّخَذُوا قُبُورَ أَنْبِيَائِهِمْ مَسَاجِدَ » (البخاري 435). وذكره درس الكرامات (العقيدة المتقدمة، الدرس 10) من صور الغلو في الصالحين، مع الاستغاثة بهم (الجن: 18).',
+      en: '"Allah\'s curse be upon the Jews and the Christians: they took the graves of their prophets as places of prayer" (al-Bukhārī 435). The lesson on karāmāt (Advanced Aqeedah, lesson 10) cites it among the forms of excess towards the pious, along with asking them for help (Al-Jinn 18).',
     },
     points: 3,
     difficulty: 'hard',
-    category: 'soufisme',
+    category: 'tawassul',
   },
   {
     id: 'aqeedah-soufisme-005',
     question: {
-      fr: 'Quelle est la différence entre Tariqas soufies orthodoxes et déviations extrêmes ?',
-      ar: 'ما الفرق بين الطرق الصوفية الأرثوذكسية والانحرافات المتطرفة؟',
-      en: 'What is the difference between orthodox Sufi Tariqas and extreme deviations?',
+      fr: 'Que croient Ahl as-Sunna au sujet des karāmāt (prodiges des alliés d\'Allah) ?',
+      ar: 'ما معتقد أهل السنة في كرامات الأولياء؟',
+      en: 'What do Ahl as-Sunnah believe about karāmāt (wonders of Allah\'s allies)?',
     },
     options: [
-      { id: 'a', text: { fr: 'Toutes Tariqas sont orthodoxes', ar: 'كل الطرق أرثوذكسية', en: 'All Tariqas are orthodox' } },
-      { id: 'b', text: { fr: 'ORTHODOXES (Qadiriyya, Naqshbandiyya) : Tazkiyah purification âme, Dhikr, respect Shariah stricte. DÉVIATIONS : Hulul/Ittihad (union divine = Shirk), invoquer Shaykh comme Allah, négliger Salat/Siyam', ar: 'الأرثوذكسية (القادرية، النقشبندية): تزكية النفس، الذكر، احترام الشريعة صارم. الانحرافات: الحلول/الاتحاد (الاتحاد الإلهي = شرك)، دعاء الشيخ كالله، إهمال الصلاة/الصيام', en: 'ORTHODOX (Qadiriyya, Naqshbandiyya): Tazkiyah soul purification, Dhikr, strict Shariah respect. DEVIATIONS: Hulul/Ittihad (divine union = Shirk), invoking Shaykh like Allah, neglecting Salat/Siyam' } },
-      { id: 'c', text: { fr: 'Toutes Tariqas sont Shirk', ar: 'كل الطرق شرك', en: 'All Tariqas are Shirk' } },
-      { id: 'd', text: { fr: 'Shariah non-applicable aux Soufis', ar: 'الشريعة غير واجبة على الصوفية', en: 'Shariah not applicable to Sufis' } },
+      { id: 'a', text: { fr: 'Ils les nient toutes', ar: 'ينكرونها كلها', en: 'They deny all of them' } },
+      { id: 'b', text: { fr: 'Ils y croient : Allah fait advenir de l\'extraordinaire par la main de Ses alliés, comme la lumière qui précéda Usayd et \'Abbād, ou le raisin de Khubayb captif', ar: 'يؤمنون بها: ما يُجريه الله من خوارق على أيدي أوليائه، كالنور الذي أضاء لأسيد وعباد، وعنب خبيب وهو أسير', en: 'They believe in them: Allah brings about the extraordinary at the hands of His allies, like the light that went before Usayd and \'Abbād, or the grapes of the captive Khubayb' } },
+      { id: 'c', text: { fr: 'Ils en font une preuve que le saint peut être invoqué', ar: 'يجعلونها دليلًا على جواز دعاء الولي', en: 'They take them as proof that the saint may be invoked' } },
+      { id: 'd', text: { fr: 'Ils pensent que tout prodige prouve la sainteté', ar: 'يرون أن كل خارق دليل على الولاية', en: 'They think every wonder proves sainthood' } },
     ],
     correctAnswer: 1,
     explanation: {
-      fr: 'SOUFISME = SPECTRE large : 1) ORTHODOXE (Tasawwuf Sunni) : EXEMPLES - Qadiriyya (Abdul Qadir Jilani), Naqshbandiyya, Shadhiliyya ; PRATIQUES : a) TAZKIYAH purification âme combattre nafs désirs bas, b) DHIKR abondant noms Allah avec adab respect, c) ADAB prophétique : amour Prophète ﷺ sans exagération, d) RESPECT SHARIAH STRICTE : Salat, Siyam, Zakat obligatoires ; Shaykh guide spirituel enseigne Coran/Sunnah, e) \'ILMIYYAH : savants respectés (Ghazali "Ihya Ulum ad-Din", Nawawi, Ibn Ataillah) combinaient Fiqh + Tasawwuf ; consensus : soufisme authentique = Ihsan excellence adoration Hadith Jibril "adorer Allah comme Le voir", 2) DÉVIATIONS EXTRÊMES (rejetées Ahl Sunnah) : a) HULUL/ITTIHAD : croire union/incarnation divine ("Je suis Allah" Hallaj exécuté) = SHIRK AKBAR, b) WAHDAT AL-WUJUD mal compris : panthéisme "tout est Dieu" (Ibn Arabi controversé), c) INVOQUER SHAYKH : demander Shaykh mort "Ô Shaykh accorde-moi" = Shirk ; orthodoxes invoquent Allah uniquement, d) NÉGLIGER SHARIAH : "arrivé à Haqiqah vérité, Shariah plus nécessaire" = KUFR ; Coran 33:21 "Prophète modèle excellent", e) PRATIQUES interdites : danses/musique Haram, états extatiques perdre raison, automutilation. CLEF : soufisme = moyen purification spirituelle SI conforme Coran/Sunnah.',
-      ar: 'التصوف = طيف واسع: 1) الأرثوذكسي (التصوف السني): أمثلة - القادرية (عبد القادر الجيلاني)، النقشبندية، الشاذلية؛ الممارسات: أ) التزكية تطهير النفس مجاهدة النفس الأمارة، ب) الذكر الوفير لأسماء الله بأدب، ج) الأدب النبوي: محبة النبي ﷺ بلا غلو، د) احترام الشريعة صارم: الصلاة، الصيام، الزكاة واجبة؛ الشيخ المرشد الروحي يعلم القرآن/السنة، هـ) العلمية: علماء محترمون (الغزالي "إحياء علوم الدين"، النووي، ابن عطاء الله) جمعوا الفقه + التصوف؛ إجماع: التصوف الأصيل = الإحسان إتقان العبادة حديث جبريل "أن تعبد الله كأنك تراه"، 2) الانحرافات المتطرفة (مرفوضة أهل السنة): أ) الحلول/الاتحاد: الاعتقاد بالاتحاد/التجسد الإلهي ("أنا الله" الحلاج أُعدم) = شرك أكبر، ب) وحدة الوجود المفهومة خطأً: وحدة الأديان "كل شيء هو الله" (ابن عربي مثير جدل)، ج) دعاء الشيخ: سؤال الشيخ الميت "يا شيخ ارزقني" = شرك؛ الأرثوذكس يدعون الله فقط، د) إهمال الشريعة: "وصلت إلى الحقيقة، الشريعة لم تعد ضرورية" = كفر؛ القرآن 33:21 "لَّقَدْ كَانَ لَكُمْ فِي رَسُولِ اللَّهِ أُسْوَةٌ حَسَنَةٌ"، هـ) الممارسات المحرمة: الرقصات/الموسيقى الحرام، الحالات النشوية فقدان العقل، إيذاء النفس. المفتاح: التصوف = وسيلة التطهير الروحي إن وافق القرآن/السنة.',
-      en: 'SUFISM = broad SPECTRUM: 1) ORTHODOX (Tasawwuf Sunni): EXAMPLES - Qadiriyya (Abdul Qadir Jilani), Naqshbandiyya, Shadhiliyya; PRACTICES: a) TAZKIYAH soul purification combat nafs base desires, b) ABUNDANT DHIKR Allah names with adab respect, c) PROPHETIC ADAB: Prophet ﷺ love without exaggeration, d) STRICT SHARIAH RESPECT: Salat, Siyam, Zakat obligatory; Shaykh spiritual guide teaches Quran/Sunnah, e) \'ILMIYYAH: respected scholars (Ghazali "Ihya Ulum ad-Din", Nawawi, Ibn Ataillah) combined Fiqh + Tasawwuf; consensus: authentic Sufism = Ihsan excellence worship Hadith Jibril "worship Allah as if you see Him", 2) EXTREME DEVIATIONS (rejected Ahl Sunnah): a) HULUL/ITTIHAD: believing divine union/incarnation ("I am Allah" Hallaj executed) = SHIRK AKBAR, b) WAHDAT AL-WUJUD misunderstood: pantheism "all is God" (Ibn Arabi controversial), c) INVOKING SHAYKH: asking dead Shaykh "O Shaykh grant me" = Shirk; orthodox invoke Allah only, d) NEGLECTING SHARIAH: "reached Haqiqah truth, Shariah no longer necessary" = KUFR; Quran 33:21 "Prophet excellent model", e) FORBIDDEN practices: Haram dances/music, ecstatic states losing reason, self-mutilation. KEY: Sufism = means spiritual purification IF conforms Quran/Sunnah.',
+      fr: 'Ibn Taymiyya compte parmi les fondements d\'Ahl as-Sunna la foi aux karāmāt des alliés d\'Allah (al-\'Aqīda al-Wāsiṭiyya) : la subsistance de Maryam (Āl \'Imrān 37), les gens de la caverne (Al-Kahf 25), la lumière d\'Usayd ibn Ḥuḍayr et \'Abbād ibn Bishr (al-Bukhārī 3805), le raisin de Khubayb (al-Bukhārī 3045). Mais les nouvelles des devins ne sont pas des karāmāt (al-Bukhārī 5762), et l\'allié d\'Allah est celui qui croit et craint Allah (Yūnus 63).',
+      ar: 'عدّ ابن تيمية في العقيدة الواسطية من أصول أهل السنة التصديق بكرامات الأولياء: رزق مريم (آل عمران: 37)، وأهل الكهف (الكهف: 25)، والنور الذي أضاء لأسيد بن حضير وعباد بن بشر (البخاري 3805)، وعنب خبيب (البخاري 3045). وليست أخبار الكهان كرامة (البخاري 5762)، والولي هو المؤمن التقي (يونس: 63).',
+      en: 'Ibn Taymiyyah counts among the foundations of Ahl as-Sunnah belief in the karāmāt of Allah\'s allies (al-\'Aqīdah al-Wāsiṭiyyah): Maryam\'s provision (Al \'Imran 37), the people of the cave (Al-Kahf 25), the light of Usayd ibn Ḥuḍayr and \'Abbād ibn Bishr (al-Bukhārī 3805), Khubayb\'s grapes (al-Bukhārī 3045). But the reports of soothsayers are not karāmāt (al-Bukhārī 5762), and Allah\'s ally is the one who believes and fears Allah (Yunus 63).',
     },
     points: 3,
     difficulty: 'hard',
-    category: 'soufisme',
+    category: 'tawassul',
   },
 ];
 
 // ============================================
-// PHASE 3B - Questions Sectes Théologiques
+// Groupes théologiques (Aqîda 1, leçon 1 ; Aqîda 2, leçon 4 ; Aqîda avancée, leçon 12)
 // ============================================
 
-const sectesTheologiquesQuestions: ExamQuestion[] = [
+const sectesQuestions: ExamQuestion[] = [
   {
     id: 'aqeedah-sectes-001',
     question: {
-      fr: 'Qui étaient les Mu\'tazilites et pourquoi ont-ils été rejetés par Ahl as-Sunnah ?',
-      ar: 'من كانت المعتزلة ولماذا رفضهم أهل السنة؟',
-      en: 'Who were the Mu\'tazilites and why were they rejected by Ahl as-Sunnah?',
+      fr: 'Selon al-\'Aqīda al-Wāsiṭiyya, entre quels groupes Ahl as-Sunna se tiennent-ils dans la question des noms de la foi et de la religion ?',
+      ar: 'بين أي الفرق يقف أهل السنة في باب أسماء الإيمان والدين كما في العقيدة الواسطية؟',
+      en: 'According to al-\'Aqīdah al-Wāsiṭiyyah, between which groups do Ahl as-Sunnah stand on the names of faith and religion?',
     },
     options: [
-      { id: 'a', text: { fr: 'Groupe orthodoxe principal Islam', ar: 'جماعة أرثوذكسية رئيسية في الإسلام', en: 'Main orthodox group Islam' } },
-      { id: 'b', text: { fr: 'Rationalistes extrêmes : raison AVANT révélation, Coran créé (pas Kalam Allah), nient attributs divins (anthropomorphisme). Rejetés car priorité \'Aql sur Naql', ar: 'عقلانيون متطرفون: العقل قبل الوحي، القرآن مخلوق (ليس كلام الله)، ينكرون الصفات الإلهية (التشبيه). رُفضوا لأولوية العقل على النقل', en: 'Extreme rationalists: reason BEFORE revelation, Quran created (not Kalam Allah), deny divine attributes (anthropomorphism). Rejected for \'Aql priority over Naql' } },
-      { id: 'c', text: { fr: 'Fondateurs Ahl Sunnah', ar: 'مؤسسو أهل السنة', en: 'Founders Ahl Sunnah' } },
-      { id: 'd', text: { fr: 'Compagnons du Prophète', ar: 'صحابة النبي', en: 'Companions of Prophet' } },
+      { id: 'a', text: { fr: 'Entre les chrétiens et les juifs', ar: 'بين النصارى واليهود', en: 'Between the Christians and the Jews' } },
+      { id: 'b', text: { fr: 'Entre les Arabes et les non-Arabes', ar: 'بين العرب والعجم', en: 'Between Arabs and non-Arabs' } },
+      { id: 'c', text: { fr: 'Entre les Ḥarūriyya (Khawārij) et les Mu\'tazila d\'un côté, les Murji\'a et les Jahmiyya de l\'autre', ar: 'بين الحرورية والمعتزلة من جهة، والمرجئة والجهمية من جهة أخرى', en: 'Between the Ḥarūriyyah (Khawārij) and the Mu\'tazilah on one side, the Murji\'ah and the Jahmiyyah on the other' } },
+      { id: 'd', text: { fr: 'Entre les savants et les gens du commun', ar: 'بين العلماء والعامة', en: 'Between scholars and common people' } },
     ],
-    correctAnswer: 1,
+    correctAnswer: 2,
     explanation: {
-      fr: '5 PRINCIPES Mu\'tazilah (\'Ilm al-Kalam rationaliste) : 1) \'ADL JUSTICE : Allah OBLIGÉ faire justice selon raison humaine - Ahl Sunnah : Allah fait ce veut, définit Lui-même bien/mal pas obligé, 2) TAWHID extrême : NÉGATION attributs divins (Vue, Ouïe, Main) car "ressemblance créatures" - Ahl Sunnah : "Allah a attributs sans comment (Bila Kayf) ni ressemblance (Bila Tashbih)" Coran 42:11 "Rien semblable Lui et Il Audient Voyant", 3) CORAN CRÉÉ : Kalam Allah créé temporel pas éternel - Ahl Sunnah : Coran Kalam Allah INCRÉÉ éternel attribut divin ; Mihnah Inquisition \'Abbasside (218H) tortura savants (Imam Ahmad refusa dire Coran créé - emprisonné), 4) RAISON > RÉVÉLATION : \'Aql juge Wahiy si raison contredit texte, interprétation métaphorique - Ahl Sunnah : Révélation source première, raison comprend pas juge, 5) MANZILAH BAYNA MANZILATAYN : pécheur majeur ni Mu\'min ni Kafir = "position intermédiaire" - Ahl Sunnah : pécheur musulman désobéissant pas Kafir. REJET : priorité raison affaiblit autorité textes.',
-      ar: '5 أصول المعتزلة (علم الكلام العقلاني): 1) العدل: الله ملزم بالعدل حسب العقل البشري - أهل السنة: الله يفعل ما يشاء، يحدد هو الخير/الشر لا ملزم، 2) التوحيد المتطرف: إنكار الصفات الإلهية (البصر، السمع، اليد) لأنها "تشبيه بالمخلوقات" - أهل السنة: "لله صفات بلا كيف ولا تشبيه" القرآن 42:11 "لَيْسَ كَمِثْلِهِ شَيْءٌ ۖ وَهُوَ السَّمِيعُ الْبَصِيرُ"، 3) القرآن مخلوق: كلام الله مخلوق زماني ليس أزلياً - أهل السنة: القرآن كلام الله غير مخلوق أزلي صفة إلهية؛ المحنة التفتيش العباسي (218هـ) عذب العلماء (الإمام أحمد رفض القول بخلق القرآن - سُجن)، 4) العقل > الوحي: العقل يحكم على الوحي إن خالف العقل النص، التأويل المجازي - أهل السنة: الوحي المصدر الأول، العقل يفهم لا يحكم، 5) المنزلة بين المنزلتين: العاصي الكبير لا مؤمن ولا كافر = "منزلة وسطى" - أهل السنة: العاصي مسلم عاصٍ ليس كافراً. الرفض: أولوية العقل تضعف سلطة النصوص.',
-      en: '5 MU\'TAZILITE PRINCIPLES (rationalist \'Ilm al-Kalam): 1) \'ADL JUSTICE: Allah OBLIGATED to do justice according human reason - Ahl Sunnah: Allah does what He wills, defines Himself good/evil not obligated, 2) EXTREME TAWHID: DENIAL divine attributes (Sight, Hearing, Hand) because "resemblance creatures" - Ahl Sunnah: "Allah has attributes without how (Bila Kayf) nor resemblance (Bila Tashbih)" Quran 42:11 "Nothing like Him and He All-Hearing All-Seeing", 3) QURAN CREATED: Allah\'s Kalam created temporal not eternal - Ahl Sunnah: Quran Allah\'s Kalam UNCREATED eternal divine attribute; Mihnah Inquisition \'Abbasid (218H) tortured scholars (Imam Ahmad refused say Quran created - imprisoned), 4) REASON > REVELATION: \'Aql judges Wahiy if reason contradicts text, metaphorical interpretation - Ahl Sunnah: Revelation primary source, reason understands not judges, 5) MANZILAH BAYNA MANZILATAYN: major sinner neither Mu\'min nor Kafir = "intermediary position" - Ahl Sunnah: sinner Muslim disobedient not Kafir. REJECTION: reason priority weakens texts authority.',
+      fr: 'D\'après al-\'Aqīda al-Wāsiṭiyya, résumée dans la leçon sur la modération (Aqîda avancée, leçon 12) : les Ḥarūriyya et les Mu\'tazila font sortir de la foi pour les grands péchés ; les Murji\'a et les Jahmiyya séparent l\'action de la foi ; Ahl as-Sunna disent que la foi est parole et action, qu\'elle augmente et diminue (al-Bukhārī, livre de la foi), et que le grand pécheur reste croyant (al-Bukhārī 1237).',
+      ar: 'في العقيدة الواسطية كما لخّصها درس الوسطية (العقيدة المتقدمة، الدرس 12): الحرورية والمعتزلة يُخرجون صاحب الكبيرة من الإيمان، والمرجئة والجهمية يفصلون العمل عن الإيمان، وأهل السنة يقولون: الإيمان قول وعمل يزيد وينقص (البخاري، كتاب الإيمان)، وصاحب الكبيرة لا يخرج من الإيمان (البخاري 1237).',
+      en: 'According to al-\'Aqīdah al-Wāsiṭiyyah, summarised in the lesson on moderation (Advanced Aqeedah, lesson 12): the Ḥarūriyyah and the Mu\'tazilah expel people from faith for major sins; the Murji\'ah and the Jahmiyyah separate action from faith; Ahl as-Sunnah say that faith is word and action, that it increases and decreases (al-Bukhārī, book of faith), and that the major sinner remains a believer (al-Bukhārī 1237).',
     },
     points: 3,
     difficulty: 'hard',
@@ -1399,21 +1395,21 @@ const sectesTheologiquesQuestions: ExamQuestion[] = [
   {
     id: 'aqeedah-sectes-002',
     question: {
-      fr: 'Quelle est la différence entre école Ash\'arite et école Atharite sur les attributs d\'Allah ?',
-      ar: 'ما الفرق بين المدرسة الأشعرية والأثرية في صفات الله؟',
-      en: 'What is the difference between Ash\'arite and Atharite school on Allah\'s attributes?',
+      fr: 'Pour les attributs d\'Allah, entre quels groupes Ahl as-Sunna se tiennent-ils, selon al-\'Aqīda al-Wāsiṭiyya ?',
+      ar: 'بين أي الفرق يقف أهل السنة في باب الصفات كما في العقيدة الواسطية؟',
+      en: 'On Allah\'s attributes, between which groups do Ahl as-Sunnah stand, according to al-\'Aqīdah al-Wāsiṭiyyah?',
     },
     options: [
-      { id: 'a', text: { fr: 'Aucune différence - identiques', ar: 'لا فرق - متطابقتان', en: 'No difference - identical' } },
-      { id: 'b', text: { fr: 'ASH\'ARI : attributs "Main/Istiwa" interprétés métaphoriquement (Ta\'wil : Main = Puissance, Istiwa = Domination). ATHARI : Bila Kayf sans interprétation - affirmer attributs textuellement sans demander comment', ar: 'الأشعري: الصفات "اليد/الاستواء" تُفسّر مجازياً (التأويل: اليد = القدرة، الاستواء = الهيمنة). الأثري: بلا كيف بلا تأويل - إثبات الصفات نصياً بلا السؤال كيف', en: 'ASH\'ARI: attributes "Hand/Istiwa" interpreted metaphorically (Ta\'wil: Hand = Power, Istiwa = Domination). ATHARI: Bila Kayf without interpretation - affirm attributes textually without asking how' } },
-      { id: 'c', text: { fr: 'Ash\'ari nie tous attributs', ar: 'الأشعري ينكر كل الصفات', en: 'Ash\'ari denies all attributes' } },
-      { id: 'd', text: { fr: 'Athari anthropomorphiste total', ar: 'الأثري مشبّه كامل', en: 'Athari total anthropomorphist' } },
+      { id: 'a', text: { fr: 'Entre les Mushabbiha, qui assimilent Allah à Sa création, et les Jahmiyya, qui nient les attributs', ar: 'بين المشبّهة الذين يشبهون الله بخلقه، والجهمية الذين ينفون الصفات', en: 'Between the Mushabbihah, who liken Allah to His creation, and the Jahmiyyah, who deny the attributes' } },
+      { id: 'b', text: { fr: 'Entre les Qadariyya et les Jabriyya', ar: 'بين القدرية والجبرية', en: 'Between the Qadariyyah and the Jabriyyah' } },
+      { id: 'c', text: { fr: 'Entre les Rāfiḍa et les Khawārij', ar: 'بين الرافضة والخوارج', en: 'Between the Rāfiḍah and the Khawārij' } },
+      { id: 'd', text: { fr: 'Entre les philosophes grecs et les juifs', ar: 'بين فلاسفة اليونان واليهود', en: 'Between the Greek philosophers and the Jews' } },
     ],
-    correctAnswer: 1,
+    correctAnswer: 0,
     explanation: {
-      fr: '2 ÉCOLES orthodoxes Ahl Sunnah : 1) ASH\'ARISME (Abu al-Hasan al-Ash\'ari 324H) : MODÉRÉ entre Mu\'tazilah/Salaf : a) ATTRIBUTS ESSENTIELS (Sifat Dhatiyyah) : Vie, Science, Puissance, Volonté, Ouïe, Vue, Parole = RÉELS pas métaphores, b) ATTRIBUTS "PROBLÉMATIQUES" : "Yad Main", "Istiwa établissement Trône", "Wajh Visage" → interprétation métaphorique TA\'WIL : Main = Puissance/Bienfaisance, Istiwa = Domination/Contrôle (pas asseoir physique), Wajh = Essence, c) RAISON : éviter Tashbih anthropomorphisme corporel ; Coran 42:11 "Rien semblable Lui", d) MAJORITÉ : Shafi\'is, Malikis, Hanafis suivent Ash\'arisme/Maturidisme similaire, 2) ATHARISME (Salaf Salih - Ahmad ibn Hanbal, Ibn Taymiyyah) : LITTÉRALISME MODÉRÉ : a) BILA KAYF : affirmer attributs COMME VENUS textes SANS demander COMMENT ni INTERPRÉTER métaphoriquement - "Main" = Main Allah différente mains créatures sans savoir comment, b) BILA TASHBIH : refuser ressemblance créatures, c) TAFWID : déléguer connaissance modalité à Allah seul, d) ARGUMENT : Sahaba récitaient versets attributs sans Ta\'wil ; Ta\'wil ouvre porte négation. CONSENSUS : REJETER anthropomorphisme corporel ET négation attributs (Mu\'tazilah).',
-      ar: 'مدرستان أرثوذكسيتان أهل السنة: 1) الأشعرية (أبو الحسن الأشعري 324هـ): معتدل بين المعتزلة/السلف: أ) الصفات الذاتية: الحياة، العلم، القدرة، الإرادة، السمع، البصر، الكلام = حقيقية ليست مجازات، ب) الصفات "الإشكالية": "يد"، "استوى على العرش"، "وجه" → التأويل المجازي: اليد = القدرة/الإنعام، الاستواء = الهيمنة/السيطرة (ليس جلوساً مادياً)، الوجه = الذات، ج) السبب: تجنب التشبيه الجسماني؛ القرآن 42:11 "لَيْسَ كَمِثْلِهِ شَيْءٌ"، د) الأغلبية: الشافعية، المالكية، الحنفية يتبعون الأشعرية/الماتريدية المشابهة، 2) الأثرية (السلف الصالح - أحمد بن حنبل، ابن تيمية): الحرفية المعتدلة: أ) بلا كيف: إثبات الصفات كما جاءت في النصوص بلا السؤال كيف ولا التأويل المجازي - "يد" = يد الله مختلفة عن أيدي المخلوقات بلا معرفة كيف، ب) بلا تشبيه: رفض التشبيه بالمخلوقات، ج) التفويض: تفويض معرفة الكيفية لله وحده، د) الحجة: الصحابة تلوا آيات الصفات بلا تأويل؛ التأويل يفتح باب النفي. الإجماع: رفض التشبيه الجسماني ونفي الصفات (المعتزلة).',
-      en: '2 ORTHODOX schools Ahl Sunnah: 1) ASH\'ARISM (Abu al-Hasan al-Ash\'ari 324H): MODERATE between Mu\'tazilah/Salaf: a) ESSENTIAL ATTRIBUTES (Sifat Dhatiyyah): Life, Knowledge, Power, Will, Hearing, Sight, Speech = REAL not metaphors, b) "PROBLEMATIC" ATTRIBUTES: "Yad Hand", "Istiwa establishment Throne", "Wajh Face" → metaphorical interpretation TA\'WIL: Hand = Power/Beneficence, Istiwa = Domination/Control (not physical sitting), Wajh = Essence, c) REASON: avoid Tashbih corporeal anthropomorphism; Quran 42:11 "Nothing like Him", d) MAJORITY: Shafi\'is, Malikis, Hanafis follow Ash\'arism/similar Maturidism, 2) ATHARISM (Salaf Salih - Ahmad ibn Hanbal, Ibn Taymiyyah): MODERATE LITERALISM: a) BILA KAYF: affirm attributes AS CAME texts WITHOUT asking HOW nor INTERPRETING metaphorically - "Hand" = Allah\'s Hand different creatures\' hands without knowing how, b) BILA TASHBIH: refuse resemblance creatures, c) TAFWID: delegate knowledge modality to Allah alone, d) ARGUMENT: Sahaba recited attributes verses without Ta\'wil; Ta\'wil opens door negation. CONSENSUS: REJECT corporeal anthropomorphism AND attributes negation (Mu\'tazilah).',
+      fr: 'Ahl as-Sunna affirment sans assimiler : « Il n\'y a rien qui Lui ressemble ; et c\'est Lui l\'Audient, le Clairvoyant » (Ash-Shūrā 11). Les Mushabbiha assimilent Allah à Sa création ; les Jahmiyya nient les attributs (al-\'Aqīda al-Wāsiṭiyya ; Aqîda avancée, leçon 12).',
+      ar: 'أهل السنة يثبتون بلا تمثيل: ﴿ لَيْسَ كَمِثْلِهِ شَيْءٌ ۖ وَهُوَ السَّمِيعُ الْبَصِيرُ ﴾ (الشورى: 11). والمشبّهة يشبهون الله بخلقه، والجهمية ينفون الصفات (العقيدة الواسطية؛ العقيدة المتقدمة، الدرس 12).',
+      en: 'Ahl as-Sunnah affirm without likening: "There is nothing like unto Him, and He is the Hearing, the Seeing" (Ash-Shura 11). The Mushabbihah liken Allah to His creation; the Jahmiyyah deny the attributes (al-\'Aqīdah al-Wāsiṭiyyah; Advanced Aqeedah, lesson 12).',
     },
     points: 3,
     difficulty: 'hard',
@@ -1422,21 +1418,21 @@ const sectesTheologiquesQuestions: ExamQuestion[] = [
   {
     id: 'aqeedah-sectes-003',
     question: {
-      fr: 'Qui étaient les Qadarites et quelle était leur croyance rejetée ?',
-      ar: 'من كانت القدرية وما كان معتقدهم المرفوض؟',
-      en: 'Who were the Qadarites and what was their rejected belief?',
+      fr: 'Qui se mit le premier, à Bassora, à dire qu\'il n\'y a pas de destin, et que répondit Ibn \'Umar ?',
+      ar: 'من أول من قال في القدر بالبصرة، وبمَ أجاب ابن عمر؟',
+      en: 'Who was the first, in Basra, to say there is no decree, and what did Ibn \'Umar answer?',
     },
     options: [
-      { id: 'a', text: { fr: 'Croyaient Qadar prédestination stricte', ar: 'آمنوا بالقدر المطلق', en: 'Believed strict Qadar predestination' } },
-      { id: 'b', text: { fr: 'NIAIENT Qadar - libre arbitre ABSOLU humain, Allah ne créa pas actes serviteurs. Prophète ﷺ : "Majus de cette Ummah" (zoroastriens dualistes). Rejetés car négation Qadar = Kufr', ar: 'أنكروا القدر - حرية إرادة مطلقة للإنسان، الله لم يخلق أفعال العباد. النبي ﷺ: "مجوس هذه الأمة" (زرادشتيون ثنائيون). رُفضوا لأن إنكار القدر = كفر', en: 'DENIED Qadar - ABSOLUTE human free will, Allah did not create servants acts. Prophet ﷺ: "Majus of this Ummah" (dualist Zoroastrians). Rejected because Qadar denial = Kufr' } },
-      { id: 'c', text: { fr: 'Groupe orthodoxe principal', ar: 'جماعة أرثوذكسية رئيسية', en: 'Main orthodox group' } },
-      { id: 'd', text: { fr: 'Croyaient au Jabriyyah fatalisme', ar: 'آمنوا بالجبرية', en: 'Believed in Jabriyyah fatalism' } },
+      { id: 'a', text: { fr: 'Jahm ibn Ṣafwān ; Ibn \'Umar garda le silence', ar: 'جهم بن صفوان، وسكت ابن عمر', en: 'Jahm ibn Ṣafwān; Ibn \'Umar remained silent' } },
+      { id: 'b', text: { fr: 'Al-Ḥasan al-Baṣrī ; Ibn \'Umar l\'approuva', ar: 'الحسن البصري، ووافقه ابن عمر', en: 'Al-Ḥasan al-Baṣrī; Ibn \'Umar approved of him' } },
+      { id: 'c', text: { fr: 'Wāṣil ibn \'Aṭā\' ; Ibn \'Umar ne le connaissait pas', ar: 'واصل بن عطاء، ولم يعرفه ابن عمر', en: 'Wāṣil ibn \'Aṭā\'; Ibn \'Umar did not know him' } },
+      { id: 'd', text: { fr: 'Ma\'bad al-Juhanī ; Ibn \'Umar se déclara innocent de ces gens : Allah n\'accepterait d\'eux même une montagne d\'or dépensée tant qu\'ils ne croient pas au destin', ar: 'معبد الجهني، فتبرأ منهم ابن عمر وقال: لو أنفق أحدهم مثل أحد ذهبًا ما قبله الله منه حتى يؤمن بالقدر', en: 'Ma\'bad al-Juhanī; Ibn \'Umar declared himself innocent of these people: Allah would not accept from them even a mountain of gold spent, until they believe in the decree' } },
     ],
-    correctAnswer: 1,
+    correctAnswer: 3,
     explanation: {
-      fr: 'QADARIYYAH (1er siècle Hijri) = négateurs Qadar : 1) CROYANCE : HOMME CRÉE SES ACTES - libre arbitre absolu indépendant Allah ; Allah ne créa pas actes bien/mal humains, connaît pas futur (connaissance après événement) sinon pas libre arbitre ; argument : "comment Allah punit actes qu\'Il créa?" → injustice, 2) RÉFUTATION Ahl Sunnah : a) CORAN : 37:96 "Allah vous créa et ce que vous faites", 54:49 "Toute chose Nous créâmes selon mesure", 8:17 "Tu ne lanças pas quand lançais mais Allah lança", b) HADITH : "Deux groupes Ummah n\'auront part [Islam] : Qadariyyah et Murji\'ah" (Abu Dawud) ; "Qadariyyah sont Majus zoroastriens cette Ummah" (Ahmad) car dualisme - créateur bien (homme) + créateur mal (homme), c) IMAN : croire 6 piliers Qadar OBLIGATOIRE : \'Ilm connaissance éternelle Allah, Kitabah écriture Lawh Mahfuz, Mashi\'ah volonté Allah toute chose, Khalq création tous actes, 3) POSITION AHL SUNNAH : ÉQUILIBRE : Allah créa actes serviteurs (Khalq) ET homme a Kasb acquisition/choix responsabilité - pas contradiction ; destinée écrite mais homme ne connaît pas donc agit librement responsable. Qadarites nièrent Qadar = sortir Islam selon majorité.',
-      ar: 'القدرية (القرن الأول الهجري) = منكرو القدر: 1) المعتقد: الإنسان يخلق أفعاله - حرية إرادة مطلقة مستقلة عن الله؛ الله لم يخلق أفعال الخير/الشر البشرية، لا يعلم المستقبل (المعرفة بعد الحدث) وإلا لا حرية إرادة؛ الحجة: "كيف يعاقب الله على أفعال خلقها؟" → ظلم، 2) الرد أهل السنة: أ) القرآن: 37:96 "وَاللَّهُ خَلَقَكُمْ وَمَا تَعْمَلُونَ"، 54:49 "إِنَّا كُلَّ شَيْءٍ خَلَقْنَاهُ بِقَدَرٍ"، 8:17 "وَمَا رَمَيْتَ إِذْ رَمَيْتَ وَلَٰكِنَّ اللَّهَ رَمَىٰ"، ب) الحديث: "صنفان من أمتي ليس لهم نصيب: القدرية والمرجئة" (أبو داود)؛ "القدرية مجوس هذه الأمة" (أحمد) لأن الثنائية - خالق الخير (الإنسان) + خالق الشر (الإنسان)، ج) الإيمان: الإيمان بأركان القدر الستة واجب: العلم الأزلي لله، الكتابة في اللوح المحفوظ، المشيئة إرادة الله لكل شيء، الخلق خلق جميع الأفعال، 3) موقف أهل السنة: التوازن: الله خلق أفعال العباد (الخلق) والإنسان له الكسب الاختيار/المسؤولية - لا تناقض؛ القدر مكتوب لكن الإنسان لا يعلمه فيتصرف بحرية مسؤولاً. القدرية أنكروا القدر = الخروج من الإسلام عند الجمهور.',
-      en: 'QADARIYYAH (1st Hijri century) = Qadar deniers: 1) BELIEF: MAN CREATES HIS ACTS - absolute free will independent Allah; Allah did not create human good/evil acts, does not know future (knowledge after event) otherwise no free will; argument: "how Allah punish acts He created?" → injustice, 2) AHL SUNNAH REFUTATION: a) QURAN: 37:96 "Allah created you and what you do", 54:49 "Everything We created according measure", 8:17 "You did not throw when threw but Allah threw", b) HADITH: "Two groups Ummah have no share: Qadariyyah and Murji\'ah" (Abu Dawud); "Qadariyyah are Majus Zoroastrians this Ummah" (Ahmad) because dualism - creator good (man) + creator evil (man), c) IMAN: believing 6 Qadar pillars OBLIGATORY: \'Ilm Allah\'s eternal knowledge, Kitabah writing Lawh Mahfuz, Mashi\'ah Allah\'s will everything, Khalq creation all acts, 3) AHL SUNNAH POSITION: BALANCE: Allah created servants acts (Khalq) AND man has Kasb acquisition/choice responsibility - no contradiction; destiny written but man does not know so acts freely responsible. Qadarites denied Qadar = exiting Islam according majority.',
+      fr: 'Yaḥyā ibn Ya\'mar rapporte que le premier à parler du destin (pour le nier) à Bassora fut Ma\'bad al-Juhanī. Ibn \'Umar répondit : « Si tu rencontres ces gens, dis-leur que je suis innocent d\'eux et qu\'ils sont innocents de moi », puis jura qu\'Allah n\'accepterait pas d\'eux l\'équivalent du mont Uḥud en or dépensé tant qu\'ils ne croient pas au destin (Muslim 8). La leçon sur la modération nomme ce groupe les Qadariyya.',
+      ar: 'قال يحيى بن يعمر: كان أول من قال في القدر بالبصرة معبد الجهني. فقال ابن عمر: « فَإِذَا لَقِيتَ أُولَئِكَ فَأَخْبِرْهُمْ أَنِّي بَرِيءٌ مِنْهُمْ وَأَنَّهُمْ بُرَآءُ مِنِّي »، وحلف أن لو أنفق أحدهم مثل أحد ذهبًا ما قبله الله منه حتى يؤمن بالقدر (مسلم 8). وهؤلاء هم القدرية في درس الوسطية.',
+      en: 'Yaḥyā ibn Ya\'mar reports that the first to speak about the decree (to deny it) in Basra was Ma\'bad al-Juhanī. Ibn \'Umar answered: "If you meet these people, tell them that I am innocent of them and they are innocent of me", then swore that Allah would not accept from them the equivalent of Mount Uḥud in gold spent until they believe in the decree (Muslim 8). The lesson on moderation calls this group the Qadariyyah.',
     },
     points: 3,
     difficulty: 'hard',
@@ -1445,21 +1441,21 @@ const sectesTheologiquesQuestions: ExamQuestion[] = [
   {
     id: 'aqeedah-sectes-004',
     question: {
-      fr: 'Qui était Jahm ibn Safwan et quelle était sa doctrine déviante (Jahmiyyah) ?',
-      ar: 'من كان جهم بن صفوان وما كانت عقيدته المنحرفة (الجهمية)؟',
-      en: 'Who was Jahm ibn Safwan and what was his deviant doctrine (Jahmiyyah)?',
+      fr: 'Abū Hurayra récita « Allah est, en vérité, Celui qui entend et qui voit tout » en posant le pouce sur son oreille et le doigt suivant sur son œil. À qui Abū Dāwūd dit-il que c\'est une réponse ?',
+      ar: 'قرأ أبو هريرة آية السمع والبصر ووضع إبهامه على أذنه والتي تليها على عينه. على من قال أبو داود إن هذا ردّ؟',
+      en: 'Abū Hurayrah recited "Allah is ever Hearing and Seeing" placing his thumb on his ear and the next finger on his eye. To whom did Abū Dāwūd say this was a refutation?',
     },
     options: [
-      { id: 'a', text: { fr: 'Savant orthodoxe respecté', ar: 'عالم أرثوذكسي محترم', en: 'Respected orthodox scholar' } },
-      { id: 'b', text: { fr: 'Négation TOUS attributs Allah (Noms ≠ attributs réels) + Jabr fatalisme absolu (homme pas libre) + Panthéisme (Allah = partout matériellement). Unanimement rejeté = proche Kufr', ar: 'إنكار جميع صفات الله (الأسماء ≠ صفات حقيقية) + الجبر المطلق (الإنسان لا حرية) + وحدة الوجود (الله = في كل مكان مادياً). مرفوض بالإجماع = قريب من الكفر', en: 'Negation ALL Allah attributes (Names ≠ real attributes) + Jabr absolute fatalism (man not free) + Pantheism (Allah = everywhere materially). Unanimously rejected = close to Kufr' } },
-      { id: 'c', text: { fr: 'Fondateur Ahl Sunnah', ar: 'مؤسس أهل السنة', en: 'Founder Ahl Sunnah' } },
-      { id: 'd', text: { fr: 'Compagnon du Prophète', ar: 'صحابي', en: 'Companion of Prophet' } },
+      { id: 'a', text: { fr: 'Aux Khawārij, qui excommunient les pécheurs', ar: 'على الخوارج الذين يكفّرون بالذنوب', en: 'The Khawārij, who excommunicate sinners' } },
+      { id: 'b', text: { fr: 'Aux Jahmiyya, qui niaient l\'ouïe et la vue d\'Allah', ar: 'على الجهمية الذين ينفون السمع والبصر', en: 'The Jahmiyyah, who denied Allah\'s hearing and sight' } },
+      { id: 'c', text: { fr: 'Aux Qadariyya, qui niaient le destin', ar: 'على القدرية نفاة القدر', en: 'The Qadariyyah, who denied the decree' } },
+      { id: 'd', text: { fr: 'Aux Murji\'a, qui séparaient l\'action de la foi', ar: 'على المرجئة الذين فصلوا العمل عن الإيمان', en: 'The Murji\'ah, who separated action from faith' } },
     ],
     correctAnswer: 1,
     explanation: {
-      fr: 'JAHMIYYAH (Jahm ibn Safwan mort 128H exécuté hérésie) = EXTRÉMISME négation : 4 DOCTRINES déviantes : 1) TA\'TIL : NÉGATION TOTALE attributs Allah - Allah n\'a PAS Science, Puissance, Volonté, Vie, Ouïe, Vue réelles ; "Noms" sont étiquettes vides pas réalités ; conséquence : Allah = néant abstrait ≠ Être réel (proche athéisme) ; Ahl Sunnah : Coran 42:11 "Rien semblable Lui et Il Audient Voyant" prouve attributs réels, 2) JABR ABSOLU : homme = robot zéro libre arbitre ; actes forcés totalement par Allah comme pierre tombe ; conséquence : responsabilité impossible, récompense/punition injustes ; Ibn Taymiyyah réfuta : Coran ordonne/interdit implique capacité choisir, 3) PANTHÉISME (Hulul) : Allah présent PARTOUT matériellement - dans arbres, pierres, créatures ; contredit Coran 11:7 "Trône sur eau" (séparation Créateur/création), 4) IMAN = simple connaissance coeur : actes/paroles PAS partie foi (proche Murji\'ah) ; Ahl Sunnah : Iman = croyance coeur + parole langue + actes membres. CONSENSUS : Jahmiyyah = Kufr selon beaucoup savants (Ahmad ibn Hanbal) car négation Noms/Attributs contredit Coran entier ; secte éteinte mais doctrines influencèrent déviations ultérieures.',
-      ar: 'الجهمية (جهم بن صفوان توفي 128هـ أُعدم للزندقة) = التطرف في النفي: 4 عقائد منحرفة: 1) التعطيل: النفي الكامل لصفات الله - الله ليس له علم، قدرة، إرادة، حياة، سمع، بصر حقيقية؛ "الأسماء" مجرد ألقاب فارغة لا حقائق؛ النتيجة: الله = عدم مجرد ≠ كائن حقيقي (قريب من الإلحاد)؛ أهل السنة: القرآن 42:11 "لَيْسَ كَمِثْلِهِ شَيْءٌ ۖ وَهُوَ السَّمِيعُ الْبَصِيرُ" يثبت الصفات الحقيقية، 2) الجبر المطلق: الإنسان = آلة صفر حرية إرادة؛ الأفعال مُجبَرة كلياً من الله كحجر يسقط؛ النتيجة: المسؤولية مستحيلة، الثواب/العقاب ظلم؛ ابن تيمية رد: القرآن يأمر/ينهى يعني القدرة على الاختيار، 3) وحدة الوجود (الحلول): الله موجود في كل مكان مادياً - في الأشجار، الحجارة، المخلوقات؛ يخالف القرآن 11:7 "عَرْشُهُ عَلَى الْمَاءِ" (انفصال الخالق/الخلق)، 4) الإيمان = مجرد المعرفة بالقلب: الأعمال/الأقوال ليست جزءاً من الإيمان (قريب من المرجئة)؛ أهل السنة: الإيمان = اعتقاد القلب + قول اللسان + عمل الجوارح. الإجماع: الجهمية = كفر عند كثير من العلماء (أحمد بن حنبل) لأن نفي الأسماء/الصفات يخالف القرآن كله؛ فرقة منقرضة لكن العقائد أثرت على انحرافات لاحقة.',
-      en: 'JAHMIYYAH (Jahm ibn Safwan died 128H executed heresy) = EXTREMISM negation: 4 DEVIANT doctrines: 1) TA\'TIL: TOTAL NEGATION Allah attributes - Allah has NOT real Knowledge, Power, Will, Life, Hearing, Sight; "Names" are empty labels not realities; consequence: Allah = abstract nothingness ≠ real Being (close atheism); Ahl Sunnah: Quran 42:11 "Nothing like Him and He All-Hearing All-Seeing" proves real attributes, 2) ABSOLUTE JABR: man = robot zero free will; acts totally forced by Allah like stone falls; consequence: responsibility impossible, reward/punishment unjust; Ibn Taymiyyah refuted: Quran commands/forbids implies capacity choose, 3) PANTHEISM (Hulul): Allah present EVERYWHERE materially - in trees, stones, creatures; contradicts Quran 11:7 "Throne upon water" (separation Creator/creation), 4) IMAN = simple heart knowledge: acts/words NOT part faith (close Murji\'ah); Ahl Sunnah: Iman = heart belief + tongue speech + limbs acts. CONSENSUS: Jahmiyyah = Kufr according many scholars (Ahmad ibn Hanbal) because Names/Attributes negation contradicts entire Quran; extinct sect but doctrines influenced later deviations.',
+      fr: 'Abū Hurayra récita le verset (An-Nisā\' 58) et dit : « J\'ai vu le Messager d\'Allah ﷺ poser son pouce sur son oreille et le doigt suivant sur son œil » (Abū Dāwūd 4728). Le rapporteur explique que cela signifie qu\'Allah a une ouïe et une vue, et Abū Dāwūd ajoute que c\'est une réponse aux Jahmiyya (leçon 4 du niveau 2).',
+      ar: 'قرأ أبو هريرة الآية (النساء: 58) وقال: « رَأَيْتُ رَسُولَ اللَّهِ يَضَعُ إِبْهَامَهُ عَلَى أُذُنِهِ وَالَّتِي تَلِيهَا عَلَى عَيْنِهِ » (أبو داود 4728). قال الراوي: يعني أن لله سمعًا وبصرًا، وقال أبو داود: وهذا ردّ على الجهمية (الدرس الرابع من المستوى الثاني).',
+      en: 'Abū Hurayrah recited the verse (An-Nisa\' 58) and said: "I saw the Messenger of Allah ﷺ place his thumb on his ear and the next finger on his eye" (Abū Dāwūd 4728). The narrator explains that this means Allah has hearing and sight, and Abū Dāwūd adds that it is a refutation of the Jahmiyyah (level 2, lesson 4).',
     },
     points: 3,
     difficulty: 'hard',
@@ -1468,21 +1464,21 @@ const sectesTheologiquesQuestions: ExamQuestion[] = [
   {
     id: 'aqeedah-sectes-005',
     question: {
-      fr: 'Qui étaient les Murji\'ah et quelle était leur erreur concernant la foi (Iman) ?',
-      ar: 'من كانت المرجئة وما كان خطؤهم في مسألة الإيمان؟',
-      en: 'Who were the Murji\'ah and what was their error concerning faith (Iman)?',
+      fr: 'Quelle est l\'erreur des Murji\'a sur la foi, selon la leçon sur la modération ?',
+      ar: 'ما خطأ المرجئة في الإيمان كما في درس الوسطية؟',
+      en: 'What is the error of the Murji\'ah concerning faith, according to the lesson on moderation?',
     },
     options: [
-      { id: 'a', text: { fr: 'Disaient Iman = croyance coeur uniquement, actes PAS partie foi. Conséquence : pécheur majeur reste Mu\'min complet même abandonne Salat. Rejetés car actes essentiels Iman', ar: 'قالوا الإيمان = اعتقاد القلب فقط، الأعمال ليست جزءاً من الإيمان. النتيجة: العاصي الكبير يبقى مؤمناً كاملاً حتى لو ترك الصلاة. رُفضوا لأن الأعمال أساسية للإيمان', en: 'Said Iman = heart belief only, acts NOT part faith. Consequence: major sinner remains complete Mu\'min even abandons Salat. Rejected because acts essential to Iman' } },
-      { id: 'b', text: { fr: 'Disaient actes plus importants que croyance', ar: 'قالوا الأعمال أهم من العقيدة', en: 'Said acts more important than belief' } },
-      { id: 'c', text: { fr: 'Groupe orthodoxe principal', ar: 'جماعة أرثوذكسية رئيسية', en: 'Main orthodox group' } },
-      { id: 'd', text: { fr: 'Niaient existence Iman', ar: 'أنكروا وجود الإيمان', en: 'Denied existence of Iman' } },
+      { id: 'a', text: { fr: 'Ils font sortir de l\'Islam pour tout péché', ar: 'يكفّرون بكل ذنب', en: 'They expel people from Islam for every sin' } },
+      { id: 'b', text: { fr: 'Ils nient l\'existence d\'Allah', ar: 'ينكرون وجود الله', en: 'They deny Allah\'s existence' } },
+      { id: 'c', text: { fr: 'Ils séparent l\'action de la foi', ar: 'يفصلون العمل عن الإيمان', en: 'They separate action from faith' } },
+      { id: 'd', text: { fr: 'Ils imposent des prières supplémentaires', ar: 'يوجبون صلوات زائدة', en: 'They impose extra prayers' } },
     ],
-    correctAnswer: 0,
+    correctAnswer: 2,
     explanation: {
-      fr: 'MURJI\'AH (littéralement "reporteurs" - reportent jugement pécheurs à Allah) 2ème siècle Hijri : ERREUR IMAN : 1) DÉFINITION FAUSSE : Iman = Tasdiq croyance/conviction coeur UNIQUEMENT ; actes membres (Salat, Zakat, Siyam) + parole langue (Shahada) ≠ PARTIE Iman mais "preuves externes" ; conséquence DANGEREUSE : pécheur majeur (abandonne Salat, commet Zina) reste MU\'MIN COMPLET Iman parfait tant que coeur croit - aucune diminution foi, 2) RÉFUTATION AHL SUNNAH : a) CORAN : 49:14 "Bédouins dirent \'nous avons cru\'. Dis : \'vous n\'avez pas cru mais dites nous sommes soumis\'" - foi ≠ simple parole, 2:8 "Parmi gens qui disent \'nous croyons Allah\' mais ne sont pas croyants" ; 9:11 "s\'ils se repentent, accomplissent Salat, acquittent Zakat alors vos frères en religion" - actes condition fraternité foi, b) HADITH : "Iman 70+ branches : meilleure La ilaha illallah, plus basse ôter nuisance chemin" (Muslim) ; "Iman augmente et diminue" - actes affectent foi, c) CONSENSUS SAHABA : personne abandonnant Salat volontairement sans excuse ≠ Mu\'min complet (débat Kafir ou Fasiq grand pécheur), 3) POSITION AHL SUNNAH : Iman = TROIS piliers INSÉPARABLES : croyance coeur + parole langue + actes membres ; Iman AUGMENTE obéissance et DIMINUE désobéissance. Murji\'ah dangereux car encourage laxisme religieux.',
-      ar: 'المرجئة (حرفياً "المؤخرون" - يؤخرون حكم العصاة إلى الله) القرن الثاني الهجري: خطأ الإيمان: 1) التعريف الخاطئ: الإيمان = التصديق الاعتقاد/القناعة بالقلب فقط؛ أعمال الجوارح (الصلاة، الزكاة، الصيام) + قول اللسان (الشهادة) ≠ جزء من الإيمان بل "أدلة خارجية"؛ النتيجة الخطيرة: العاصي الكبير (يترك الصلاة، يزني) يبقى مؤمناً كاملاً بإيمان تام طالما القلب يؤمن - لا نقص في الإيمان، 2) الرد أهل السنة: أ) القرآن: 49:14 "قَالَتِ الْأَعْرَابُ آمَنَّا ۖ قُل لَّمْ تُؤْمِنُوا وَلَٰكِن قُولُوا أَسْلَمْنَا" - الإيمان ≠ مجرد القول، 2:8 "وَمِنَ النَّاسِ مَن يَقُولُ آمَنَّا بِاللَّهِ...وَمَا هُم بِمُؤْمِنِينَ"؛ 9:11 "فَإِن تَابُوا وَأَقَامُوا الصَّلَاةَ وَآتَوُا الزَّكَاةَ فَإِخْوَانُكُمْ فِي الدِّينِ" - الأعمال شرط الأخوة الإيمانية، ب) الحديث: "الإيمان بضع وسبعون شعبة: أعلاها لا إله إلا الله، وأدناها إماطة الأذى عن الطريق" (مسلم)؛ "الإيمان يزيد وينقص" - الأعمال تؤثر على الإيمان، ج) إجماع الصحابة: من ترك الصلاة عمداً بلا عذر ≠ مؤمن كامل (خلاف كافر أو فاسق)، 3) موقف أهل السنة: الإيمان = ثلاثة أركان متلازمة: اعتقاد القلب + قول اللسان + عمل الجوارح؛ الإيمان يزيد بالطاعة وينقص بالمعصية. المرجئة خطير لأنه يشجع التساهل الديني.',
-      en: 'MURJI\'AH (literally "postponers" - postpone judgment sinners to Allah) 2nd Hijri century: IMAN ERROR: 1) FALSE DEFINITION: Iman = Tasdiq belief/conviction heart ONLY; limbs acts (Salat, Zakat, Siyam) + tongue speech (Shahada) ≠ PART Iman but "external proofs"; DANGEROUS consequence: major sinner (abandons Salat, commits Zina) remains COMPLETE MU\'MIN perfect Iman as long as heart believes - no faith decrease, 2) AHL SUNNAH REFUTATION: a) QURAN: 49:14 "Bedouins said \'we believed\'. Say: \'you have not believed but say we submitted\'" - faith ≠ simple word, 2:8 "Among people who say \'we believe Allah\' but are not believers"; 9:11 "if they repent, establish Salat, give Zakat then your brothers in religion" - acts condition faith brotherhood, b) HADITH: "Iman 70+ branches: highest La ilaha illallah, lowest remove harm from path" (Muslim); "Iman increases and decreases" - acts affect faith, c) SAHABA CONSENSUS: person abandoning Salat voluntarily without excuse ≠ complete Mu\'min (debate Kafir or Fasiq major sinner), 3) AHL SUNNAH POSITION: Iman = THREE INSEPARABLE pillars: heart belief + tongue speech + limbs acts; Iman INCREASES obedience and DECREASES disobedience. Murji\'ah dangerous because encourages religious laxity.',
+      fr: 'Selon al-\'Aqīda al-Wāsiṭiyya (Aqîda avancée, leçon 12), les Murji\'a et les Jahmiyya séparent l\'action de la foi. Al-Bukhārī ouvre pourtant son livre de la foi en disant que la foi est parole et action, qu\'elle augmente et diminue ; la leçon 6 de l\'Aqîda avancée le cite à son texte.',
+      ar: 'في العقيدة الواسطية (العقيدة المتقدمة، الدرس 12): المرجئة والجهمية يفصلون العمل عن الإيمان. وقد افتتح البخاري كتاب الإيمان بأن الإيمان قول وفعل يزيد وينقص، وذكره الدرس السادس من العقيدة المتقدمة بنصه.',
+      en: 'According to al-\'Aqīdah al-Wāsiṭiyyah (Advanced Aqeedah, lesson 12), the Murji\'ah and the Jahmiyyah separate action from faith. Yet al-Bukhārī opens his book of faith by saying that faith is word and deed, that it increases and decreases; lesson 6 of the Advanced Aqeedah cites it in full.',
     },
     points: 3,
     difficulty: 'hard',
@@ -1491,21 +1487,21 @@ const sectesTheologiquesQuestions: ExamQuestion[] = [
   {
     id: 'aqeedah-sectes-006',
     question: {
-      fr: 'Quelles sont les principales différences entre Sunnisme et Chiisme Imamite (Twelvers) ?',
-      ar: 'ما الفروق الرئيسية بين السنة والشيعة الإمامية (الاثني عشرية)؟',
-      en: 'What are the main differences between Sunnism and Imami Shiism (Twelvers)?',
+      fr: 'Dans les actes d\'Allah (le destin), entre quels groupes Ahl as-Sunna se tiennent-ils, selon al-\'Aqīda al-Wāsiṭiyya ?',
+      ar: 'بين أي الفرق يقف أهل السنة في باب أفعال الله (القدر) كما في العقيدة الواسطية؟',
+      en: 'In Allah\'s acts (the decree), between which groups do Ahl as-Sunnah stand, according to al-\'Aqīdah al-Wāsiṭiyyah?',
     },
     options: [
-      { id: 'a', text: { fr: 'Aucune différence - identiques', ar: 'لا فرق - متطابقان', en: 'No difference - identical' } },
-      { id: 'b', text: { fr: 'CHIITES : 12 Imams infaillibles (Ali→Mahdi caché 874), Taqiyya dissimulation foi permise, rejettent majorité Sahaba (Abu Bakr/Omar/Aisha), sources Hadith différentes. DIFFÉRENCES MAJEURES \'Aqidah et Fiqh', ar: 'الشيعة: 12 إماماً معصوماً (علي→المهدي المختفي 874)، التقية إخفاء الإيمان جائزة، يرفضون أغلبية الصحابة (أبو بكر/عمر/عائشة)، مصادر الحديث مختلفة. فروقات كبرى في العقيدة والفقه', en: 'SHIITES: 12 infallible Imams (Ali→Mahdi hidden 874), Taqiyya faith dissimulation permitted, reject majority Sahaba (Abu Bakr/Omar/Aisha), different Hadith sources. MAJOR differences \'Aqidah and Fiqh' } },
-      { id: 'c', text: { fr: 'Différence uniquement politique', ar: 'فرق سياسي فقط', en: 'Political difference only' } },
-      { id: 'd', text: { fr: 'Chiites suivent exactement mêmes Hadiths', ar: 'الشيعة يتبعون نفس الأحاديث تماماً', en: 'Shiites follow exactly same Hadiths' } },
+      { id: 'a', text: { fr: 'Entre les Jabriyya et les Qadariyya : le serviteur a une volonté, soumise à celle d\'Allah', ar: 'بين الجبرية والقدرية: للعبد مشيئة تابعة لمشيئة الله', en: 'Between the Jabriyyah and the Qadariyyah: the servant has a will, subject to Allah\'s will' } },
+      { id: 'b', text: { fr: 'Entre les Mushabbiha et les Jahmiyya', ar: 'بين المشبّهة والجهمية', en: 'Between the Mushabbihah and the Jahmiyyah' } },
+      { id: 'c', text: { fr: 'Entre les Rāfiḍa et les Khawārij', ar: 'بين الرافضة والخوارج', en: 'Between the Rāfiḍah and the Khawārij' } },
+      { id: 'd', text: { fr: 'Entre les Mu\'tazila et les Murji\'a', ar: 'بين المعتزلة والمرجئة', en: 'Between the Mu\'tazilah and the Murji\'ah' } },
     ],
-    correctAnswer: 1,
+    correctAnswer: 0,
     explanation: {
-      fr: '7 DIFFÉRENCES MAJEURES Sunnisme vs Chiisme Imamite : 1) IMAMAH : CHIITES : 12 Imams INFAILLIBLES (Ma\'sum) désignés divinement succession Ali → Hassan → Hussayn... → 12ème Mahdi Muhammad al-Mahdi "caché" depuis 874 reviendra fin temps ; Imamat = pilier foi essentiel ; SUNNITES : Califes élus/désignés humainement, NON infaillibles, compétence + justice + Shura, 4 Califes Rashidun (Abu Bakr, Omar, Othman, Ali) tous légitimes, 2) SAHABA : CHIITES : majorité Sahabas apostasièrent après mort Prophète sauf Ali + famille (Ahl Bayt) + quelques fidèles ; rejettent Abu Bakr/Omar/Aisha ; SUNNITES : TOUS Sahaba \'Udul justes honorés Coran 9:100 "premiers Muhajiroun Ansar...Allah agrée eux", 3) SOURCES : CHIITES : Coran + Hadith rapportés par 12 Imams + Ahl Bayt uniquement (collections Kafi, Man La Yahduruhu al-Faqih) ; SUNNITES : Coran + Hadith Bukhari Muslim etc. via Sahaba fiables, 4) TAQIYYA : CHIITES : dissimulation foi PERMISE si danger (dire croire Sunnisme cacher Chiisme) ; SUNNITES : Taqiyya limitée contrainte mort/torture grave uniquement, 5) FIQH : différences prière (mains, Turbah argile Karbala), Mut\'ah mariage temporaire (Chiites Halal, Sunnites Haram), héritage, 6) \'ASHURA : CHIITES : deuil intense Hussayn martyr Karbala (autoflagellation débat) ; SUNNITES : jeûne recommandé pas deuil ritualisé, 7) MAHDI : CHIITES : déjà né 869 caché réapparaîtra ; SUNNITES : viendra futur pas encore né. DIVERGENCES théologiques ET juridiques profondes.',
-      ar: '7 فروق كبرى السنة مقابل الشيعة الإمامية: 1) الإمامة: الشيعة: 12 إماماً معصوماً (معصوم) معيّنون إلهياً خلافة علي → حسن → حسين... → 12 المهدي محمد المهدي "مختفٍ" منذ 874 سيعود نهاية الزمان؛ الإمامة = ركن إيمان أساسي؛ السنة: الخلفاء منتخبون/معيّنون بشرياً، غير معصومين، الكفاءة + العدل + الشورى، 4 خلفاء راشدون (أبو بكر، عمر، عثمان، علي) كلهم شرعيون، 2) الصحابة: الشيعة: أغلب الصحابة ارتدوا بعد موت النبي إلا علي + أهل البيت + قلة مخلصة؛ يرفضون أبا بكر/عمر/عائشة؛ السنة: كل الصحابة عدول محترمون القرآن 9:100 "وَالسَّابِقُونَ الْأَوَّلُونَ مِنَ الْمُهَاجِرِينَ وَالْأَنصَارِ...رَّضِيَ اللَّهُ عَنْهُمْ"، 3) المصادر: الشيعة: القرآن + الحديث المروي عن 12 إماماً + أهل البيت فقط (مجموعات الكافي، من لا يحضره الفقيه)؛ السنة: القرآن + الحديث البخاري مسلم إلخ عبر صحابة ثقات، 4) التقية: الشيعة: إخفاء الإيمان جائز إن خطر (قول الإيمان بالسنة إخفاء التشيع)؛ السنة: التقية محدودة للإكراه الموت/التعذيب الشديد فقط، 5) الفقه: اختلافات الصلاة (الأيدي، التربة الحسينية من كربلاء)، المتعة الزواج المؤقت (الشيعة حلال، السنة حرام)، الميراث، 6) عاشوراء: الشيعة: حداد مكثف الحسين شهيد كربلاء (الجلد الذاتي خلاف)؛ السنة: صيام مستحب لا حداد طقسي، 7) المهدي: الشيعة: وُلد بالفعل 869 مختفٍ سيظهر؛ السنة: سيأتي في المستقبل لم يولد بعد. اختلافات لاهوتية وقانونية عميقة.',
-      en: '7 MAJOR DIFFERENCES Sunnism vs Imami Shiism: 1) IMAMAH: SHIITES: 12 INFALLIBLE Imams (Ma\'sum) divinely appointed succession Ali → Hassan → Hussayn... → 12th Mahdi Muhammad al-Mahdi "hidden" since 874 will return end times; Imamate = essential faith pillar; SUNNITES: Caliphs elected/appointed humanly, NOT infallible, competence + justice + Shura, 4 Rightly-Guided Caliphs (Abu Bakr, Omar, Othman, Ali) all legitimate, 2) SAHABA: SHIITES: majority Companions apostatized after Prophet death except Ali + family (Ahl Bayt) + few faithful; reject Abu Bakr/Omar/Aisha; SUNNITES: ALL Sahaba \'Udul just honored Quran 9:100 "first Muhajiroun Ansar...Allah pleased with them", 3) SOURCES: SHIITES: Quran + Hadith reported by 12 Imams + Ahl Bayt only (collections Kafi, Man La Yahduruhu al-Faqih); SUNNITES: Quran + Hadith Bukhari Muslim etc. via reliable Sahaba, 4) TAQIYYA: SHIITES: faith dissimulation PERMITTED if danger (say believe Sunnism hide Shiism); SUNNITES: Taqiyya limited coercion death/severe torture only, 5) FIQH: prayer differences (hands, Turbah Karbala clay), Mut\'ah temporary marriage (Shiites Halal, Sunnites Haram), inheritance, 6) \'ASHURA: SHIITES: intense mourning Hussayn martyr Karbala (self-flagellation debate); SUNNITES: recommended fasting not ritualized mourning, 7) MAHDI: SHIITES: already born 869 hidden will reappear; SUNNITES: will come future not yet born. Profound theological AND juridical divergences.',
+      fr: 'Les Jabriyya disent l\'homme contraint, les Qadariyya nient le destin ; Ahl as-Sunna disent que le serviteur a une volonté, soumise à celle d\'Allah : « pour celui d\'entre vous qui veut suivre le chemin droit. Mais vous ne pouvez vouloir, que si Allah veut, [Lui], le Seigneur de l\'Univers » (At-Takwīr 28-29 ; Aqîda avancée, leçon 12).',
+      ar: 'الجبرية يقولون إن العبد مجبور، والقدرية ينفون القدر، وأهل السنة يقولون: للعبد مشيئة تابعة لمشيئة الله: ﴿ لِمَنْ شَاءَ مِنْكُمْ أَنْ يَسْتَقِيمَ ۝ وَمَا تَشَاءُونَ إِلَّا أَنْ يَشَاءَ اللَّهُ رَبُّ الْعَالَمِينَ ﴾ (التكوير: 28-29؛ العقيدة المتقدمة، الدرس 12).',
+      en: 'The Jabriyyah say man is compelled, the Qadariyyah deny the decree; Ahl as-Sunnah say the servant has a will, subject to Allah\'s: "For whoever wills among you to take a right course. And you do not will except that Allah wills - Lord of the worlds" (At-Takwir 28-29; Advanced Aqeedah, lesson 12).',
     },
     points: 3,
     difficulty: 'hard',
@@ -1514,28 +1510,28 @@ const sectesTheologiquesQuestions: ExamQuestion[] = [
 ];
 
 // ============================================
-// PHASE 3B - Questions Eschatologie Détaillée
+// Fin des temps (Aqîda 2, leçon 8)
 // ============================================
 
 const eschatologieQuestions: ExamQuestion[] = [
   {
     id: 'aqeedah-eschatologie-001',
     question: {
-      fr: 'Quelle est la différence entre Signes de l\'Heure Mineurs et Signes Majeurs ?',
-      ar: 'ما الفرق بين أشراط الساعة الصغرى والكبرى؟',
-      en: 'What is the difference between Minor and Major Signs of the Hour?',
+      fr: 'Lequel de ces signes le Prophète ﷺ a-t-il annoncé parmi les signes de l\'Heure, sans qu\'il fasse partie des dix grands signes ?',
+      ar: 'أي هذه العلامات ذكرها النبي ﷺ من أشراط الساعة وليست من الآيات العشر الكبرى؟',
+      en: 'Which of these signs did the Prophet ﷺ announce among the signs of the Hour, without it being one of the ten major signs?',
     },
     options: [
-      { id: 'a', text: { fr: 'Aucune différence - même catégorie', ar: 'لا فرق - نفس الفئة', en: 'No difference - same category' } },
-      { id: 'b', text: { fr: 'MINEURS : décadence morale/sociale graduelle (déjà apparus) - ignorance, Riba, nudité, désobéissance parents. MAJEURS : événements surnaturels cosmiques imminence Heure - Dajjal, Mahdi, Isa, Ya\'juj Ma\'juj, Soleil levant ouest', ar: 'الصغرى: الانحطاط الأخلاقي/الاجتماعي التدريجي (ظهر بالفعل) - الجهل، الربا، العري، عقوق الوالدين. الكبرى: أحداث خارقة كونية قرب الساعة - الدجال، المهدي، عيسى، يأجوج ومأجوج، الشمس من المغرب', en: 'MINOR: gradual moral/social decline (already appeared) - ignorance, Riba, nudity, parent disobedience. MAJOR: supernatural cosmic events Hour imminence - Dajjal, Mahdi, Isa, Ya\'juj Ma\'juj, Sun rising west' } },
-      { id: 'c', text: { fr: 'Majeurs = moins importants', ar: 'الكبرى = أقل أهمية', en: 'Major = less important' } },
-      { id: 'd', text: { fr: 'Tous signes déjà passés', ar: 'كل العلامات مضت', en: 'All signs already passed' } },
+      { id: 'a', text: { fr: 'La fumée', ar: 'الدخان', en: 'The smoke' } },
+      { id: 'b', text: { fr: 'Les bergers qui rivalisent dans la hauteur des constructions', ar: 'تطاول الرعاء في البنيان', en: 'Shepherds competing in the height of buildings' } },
+      { id: 'c', text: { fr: 'Le lever du soleil à l\'Occident', ar: 'طلوع الشمس من مغربها', en: 'The rising of the sun from the West' } },
+      { id: 'd', text: { fr: 'Gog et Magog', ar: 'يأجوج ومأجوج', en: 'Gog and Magog' } },
     ],
     correctAnswer: 1,
     explanation: {
-      fr: '2 CATÉGORIES Ashrat as-Sa\'ah Signes Heure : 1) SIGNES MINEURS (Sughra) : MULTIPLES graduels DÉJÀ APPARUS majorité : a) Mission Prophète ﷺ et mort, b) Décadence morale : ignorance religieuse répandue, consommation alcool normalisée, Zina fornication ouverte, Riba usure généralisée, c) Changements sociaux : femmes habillées mais nues (vêtements révélateurs), désobéissance parents \'Uquq, servante engendre maîtresse (enfants dominent parents), d) Construction excessive : Bédouins nus-pieds rivalisent hauteur bâtiments (tours Golfe!), e) Proximité temps : année comme mois, mois comme semaine, f) Faux prophètes : 30 menteurs prétendant prophétie (Musaylimah, Sajjah historiques + modernes) ; beaucoup RÉALISÉS indiquent proximité, 2) SIGNES MAJEURS (Kubra) : 10 ÉVÉNEMENTS SURNATURELS séquence rapide précèdent Heure IMMÉDIATEMENT : 1) MAHDI apparition, 2) DAJJAL Antéchrist, 3) Descente ISA Jésus, 4) YA\'JUJ MA\'JUJ Gog Magog, 5) 3 EFFONDREMENTS terre (Orient, Occident, Arabie), 6) FUMÉE épaisse couvre terre, 7) SOLEIL lève OUEST (porte repentir ferme), 8) BÊTE parle hommes, 9) FEU Yémen pousse gens Sham, 10) Destruction KA\'BAH. Prophète "Signes comme perles collier cassé tombent rapidement" (Tirmidhi).',
-      ar: 'فئتان أشراط الساعة: 1) العلامات الصغرى (الصغرى): متعددة تدريجية ظهرت أغلبها: أ) بعثة النبي ﷺ ووفاته، ب) الانحطاط الأخلاقي: الجهل الديني المنتشر، شرب الخمر طبيعي، الزنا علني، الربا معمم، ج) التغييرات الاجتماعية: النساء كاسيات عاريات (ملابس كاشفة)، عقوق الوالدين، الأمة تلد ربتها (الأبناء يسيطرون على الآباء)، د) البناء المفرط: البدو الحفاة يتطاولون في البنيان (أبراج الخليج!)، هـ) قرب الزمان: السنة كشهر، الشهر كأسبوع، و) الأنبياء الكذبة: 30 كذاباً يدعون النبوة (مسيلمة، سجاح تاريخياً + معاصرون)؛ كثير تحقق يدل على القرب، 2) العلامات الكبرى (الكبرى): 10 أحداث خارقة متسلسلة سريعة تسبق الساعة مباشرة: 1) ظهور المهدي، 2) الدجال المسيح الدجال، 3) نزول عيسى، 4) يأجوج ومأجوج، 5) 3 خسوفات الأرض (المشرق، المغرب، الجزيرة العربية)، 6) الدخان الكثيف يغطي الأرض، 7) الشمس تطلع من المغرب (باب التوبة يُغلق)، 8) الدابة تكلم الناس، 9) نار من اليمن تسوق الناس إلى الشام، 10) هدم الكعبة. النبي "العلامات كحبات العقد المنفرط تتساقط سريعاً" (الترمذي).',
-      en: '2 CATEGORIES Ashrat as-Sa\'ah Signs Hour: 1) MINOR SIGNS (Sughra): MULTIPLE gradual ALREADY APPEARED majority: a) Prophet ﷺ mission and death, b) Moral decay: widespread religious ignorance, alcohol consumption normalized, open Zina fornication, generalized Riba usury, c) Social changes: women dressed but naked (revealing clothes), parent disobedience \'Uquq, slave-girl births her master (children dominate parents), d) Excessive construction: barefoot Bedouins compete building heights (Gulf towers!), e) Time proximity: year like month, month like week, f) False prophets: 30 liars claiming prophecy (historical Musaylimah, Sajjah + modern); many REALIZED indicate proximity, 2) MAJOR SIGNS (Kubra): 10 SUPERNATURAL EVENTS rapid sequence precede Hour IMMEDIATELY: 1) MAHDI appearance, 2) DAJJAL Antichrist, 3) ISA Jesus descent, 4) YA\'JUJ MA\'JUJ Gog Magog, 5) 3 EARTH SINKHOLES (East, West, Arabia), 6) SMOKE thick covers earth, 7) SUN rises WEST (repentance door closes), 8) BEAST speaks to people, 9) FIRE Yemen drives people Sham, 10) KA\'BAH destruction. Prophet "Signs like necklace beads broken fall rapidly" (Tirmidhi).',
+      fr: 'Dans le hadith de Jibrīl, parmi les signes de l\'Heure : les bergers qui rivalisent dans la hauteur des constructions (Muslim 8). Le Prophète ﷺ annonça aussi sa propre mort puis la conquête de Jérusalem (al-Bukhārī 3176), et le retrait de la science, les tremblements de terre nombreux et les meurtres (al-Bukhārī 1036). La fumée, le soleil à l\'Occident et Gog et Magog font partie des dix grands signes (Muslim 2901).',
+      ar: 'في حديث جبريل من أشراط الساعة: أن ترى الحفاة العراة العالة رعاء الشاء يتطاولون في البنيان (مسلم 8). وذكر ﷺ موته ثم فتح بيت المقدس (البخاري 3176)، وقبض العلم وكثرة الزلازل والقتل (البخاري 1036). أما الدخان وطلوع الشمس من مغربها ويأجوج ومأجوج فمن الآيات العشر (مسلم 2901).',
+      en: 'In the hadith of Jibrīl, among the signs of the Hour: shepherds competing in the height of buildings (Muslim 8). The Prophet ﷺ also announced his own death, then the conquest of Jerusalem (al-Bukhārī 3176), and the taking away of knowledge, many earthquakes and much killing (al-Bukhārī 1036). The smoke, the sun rising from the West and Gog and Magog are among the ten major signs (Muslim 2901).',
     },
     points: 3,
     difficulty: 'hard',
@@ -1544,21 +1540,21 @@ const eschatologieQuestions: ExamQuestion[] = [
   {
     id: 'aqeedah-eschatologie-002',
     question: {
-      fr: 'Quelle est la différence entre croyance sunnite et chiite sur le Mahdi ?',
-      ar: 'ما الفرق بين عقيدة السنة والشيعة في المهدي؟',
-      en: 'What is the difference between Sunni and Shia belief about the Mahdi?',
+      fr: 'Que dit le Prophète ﷺ de son Bassin (al-Ḥawḍ) ?',
+      ar: 'ماذا قال النبي ﷺ في وصف حوضه؟',
+      en: 'What did the Prophet ﷺ say about his Basin (al-Ḥawḍ)?',
     },
     options: [
-      { id: 'a', text: { fr: 'Identiques - même croyance', ar: 'متطابقة - نفس المعتقد', en: 'Identical - same belief' } },
-      { id: 'b', text: { fr: 'SUNNITES : Mahdi viendra fin temps (pas encore né), homme ordinaire descendant Fatima, établira justice avant Dajjal. CHIITES : Mahdi = 12ème Imam Muhammad al-Mahdi né 869, caché depuis 874 en Occultation, reviendra', ar: 'السنة: المهدي سيأتي نهاية الزمان (لم يولد بعد)، رجل عادي من نسل فاطمة، يملأ الأرض عدلاً قبل الدجال. الشيعة: المهدي = الإمام الثاني عشر محمد المهدي وُلد 869، مختفٍ منذ 874 في الغيبة، سيعود', en: 'SUNNITES: Mahdi will come end times (not yet born), ordinary man Fatima descendant, will establish justice before Dajjal. SHIITES: Mahdi = 12th Imam Muhammad al-Mahdi born 869, hidden since 874 in Occultation, will return' } },
-      { id: 'c', text: { fr: 'Sunnites ne croient pas Mahdi', ar: 'السنة لا يؤمنون بالمهدي', en: 'Sunnites do not believe Mahdi' } },
-      { id: 'd', text: { fr: 'Chiites disent Mahdi déjà mort', ar: 'الشيعة يقولون المهدي مات', en: 'Shiites say Mahdi already dead' } },
+      { id: 'a', text: { fr: 'C\'est une rivière de ce monde, près de Médine', ar: 'نهر في الدنيا قرب المدينة', en: 'It is a river of this world, near Medina' } },
+      { id: 'b', text: { fr: 'Seuls les prophètes y boiront', ar: 'لا يشرب منه إلا الأنبياء', en: 'Only the prophets will drink from it' } },
+      { id: 'c', text: { fr: 'Son eau est salée', ar: 'ماؤه مالح', en: 'Its water is salty' } },
+      { id: 'd', text: { fr: 'Il s\'étend sur un mois de marche ; son eau est plus blanche que le lait, son parfum meilleur que le musc, et qui y boit n\'aura plus jamais soif', ar: 'مسيرة شهر، ماؤه أبيض من اللبن، وريحه أطيب من المسك، ومن شرب منه لا يظمأ أبدًا', en: 'It is a month\'s journey across; its water is whiter than milk, its scent finer than musk, and whoever drinks from it will never be thirsty again' } },
     ],
-    correctAnswer: 1,
+    correctAnswer: 3,
     explanation: {
-      fr: 'MAHDI - divergence MAJEURE : 1) CROYANCE SUNNITE : a) VIENDRA FIN TEMPS : homme pas encore né apparaîtra avant Dajjal/retour Isa, b) DESCENDANT PROPHÈTE : de lignée Fatima fille Prophète via Hassan ou Hussayn, c) NOM : Muhammad ibn Abdullah (même nom Prophète), d) MISSION : remplira terre justice après tyrannie ; gouvernera 7-9 ans selon Hadiths ; unifiera musulmans ; préparera venue Dajjal puis Isa descendra tuera Dajjal, e) STATUT : homme ORDINAIRE pieux pas Prophète ni infaillible ; peut se tromper, f) HADITHS : Sahih (Abu Dawud, Tirmidhi, Ibn Majah) "Mahdi de ma famille" ; débat authenticité certains Hadiths mais majorité acceptent concept, 2) CROYANCE CHIITE IMAMITE : a) IDENTITÉ : Muhammad ibn Hassan al-\'Askari = 12ème IMAM succession Ali, b) NAISSANCE : 869 CE Samarra Irak, c) OCCULTATION : DISPARU 874 âge 5 ans en "Ghaybah Kubra Grande Occultation" - VIVANT caché par Allah attend ordre réapparaître, d) RETOUR : reviendra fin temps établir gouvernement mondial justice Wilayat al-Faqih, e) STATUT : INFAILLIBLE Ma\'sum comme tous Imams ; connaît Ghayb invisible ; PILIER FOI essentiel croyance 12ème Imam obligatoire salut. DIFFÉRENCE : Sunnites attendent homme futur, Chiites croient personne spécifique née vivante cachée 1150+ ans.',
-      ar: 'المهدي - اختلاف كبير: 1) عقيدة السنة: أ) سيأتي نهاية الزمان: رجل لم يولد بعد يظهر قبل الدجال/عودة عيسى، ب) نسل النبي: من سلالة فاطمة بنت النبي عبر الحسن أو الحسين، ج) الاسم: محمد بن عبد الله (نفس اسم النبي)، د) المهمة: يملأ الأرض عدلاً بعد جور؛ يحكم 7-9 سنوات حسب الأحاديث؛ يوحد المسلمين؛ يمهد لقدوم الدجال ثم عيسى ينزل يقتل الدجال، هـ) المنزلة: رجل عادي تقي ليس نبياً ولا معصوماً؛ يمكن أن يخطئ، و) الأحاديث: صحيحة (أبو داود، الترمذي، ابن ماجه) "المهدي من أهل بيتي"؛ خلاف في صحة بعض الأحاديث لكن الأغلبية تقبل المفهوم، 2) عقيدة الشيعة الإمامية: أ) الهوية: محمد بن الحسن العسكري = الإمام الثاني عشر خلافة علي، ب) الميلاد: 869م سامراء العراق، ج) الغيبة: اختفى 874 عمر 5 سنوات في "الغيبة الكبرى" - حي مختفٍ بقدرة الله ينتظر الأمر بالظهور، د) العودة: سيعود نهاية الزمان يقيم حكومة عالمية عدل ولاية الفقيه، هـ) المنزلة: معصوم كل الأئمة؛ يعلم الغيب؛ ركن إيمان أساسي الإيمان بالإمام الثاني عشر واجب للخلاص. الفرق: السنة ينتظرون رجلاً مستقبلياً، الشيعة يؤمنون بشخص محدد وُلد حي مختفٍ 1150+ سنة.',
-      en: 'MAHDI - MAJOR divergence: 1) SUNNI BELIEF: a) WILL COME END TIMES: man not yet born will appear before Dajjal/Isa return, b) PROPHET DESCENDANT: from Fatima Prophet daughter lineage via Hassan or Hussayn, c) NAME: Muhammad ibn Abdullah (same name Prophet), d) MISSION: will fill earth justice after tyranny; will govern 7-9 years according Hadiths; will unify Muslims; will prepare Dajjal coming then Isa will descend kill Dajjal, e) STATUS: ORDINARY pious man not Prophet nor infallible; can err, f) HADITHS: Sahih (Abu Dawud, Tirmidhi, Ibn Majah) "Mahdi from my family"; debate authenticity some Hadiths but majority accept concept, 2) IMAMI SHIA BELIEF: a) IDENTITY: Muhammad ibn Hassan al-\'Askari = 12th IMAM succession Ali, b) BIRTH: 869 CE Samarra Iraq, c) OCCULTATION: DISAPPEARED 874 age 5 years in "Ghaybah Kubra Great Occultation" - ALIVE hidden by Allah awaits order reappear, d) RETURN: will return end times establish world government justice Wilayat al-Faqih, e) STATUS: INFALLIBLE Ma\'sum like all Imams; knows Ghayb unseen; ESSENTIAL FAITH PILLAR belief 12th Imam obligatory salvation. DIFFERENCE: Sunnites await future man, Shiites believe specific person born alive hidden 1150+ years.',
+      fr: '« Mon Bassin s\'étend sur un mois de marche ; son eau est plus blanche que le lait, son parfum meilleur que le musc, ses coupes aussi nombreuses que les étoiles du ciel. Qui y boit n\'aura plus jamais soif » (al-Bukhārī 6579).',
+      ar: 'قال ﷺ: « حَوْضِي مَسِيرَةُ شَهْرٍ، مَاؤُهُ أَبْيَضُ مِنَ اللَّبَنِ، وَرِيحُهُ أَطْيَبُ مِنَ الْمِسْكِ، وَكِيزَانُهُ كَنُجُومِ السَّمَاءِ، مَنْ شَرِبَ مِنْهَا فَلاَ يَظْمَأُ أَبَدًا » (البخاري 6579).',
+      en: '"My Basin is a month\'s journey across; its water is whiter than milk, its scent finer than musk, its cups as many as the stars of the sky. Whoever drinks from it will never be thirsty again" (al-Bukhārī 6579).',
     },
     points: 3,
     difficulty: 'hard',
@@ -1567,21 +1563,21 @@ const eschatologieQuestions: ExamQuestion[] = [
   {
     id: 'aqeedah-eschatologie-003',
     question: {
-      fr: 'Qui est le Dajjal (Antéchrist) et quelles sont ses caractéristiques selon les Hadiths ?',
-      ar: 'من هو الدجال (المسيح الدجال) وما صفاته حسب الأحاديث؟',
-      en: 'Who is the Dajjal (Antichrist) and what are his characteristics according to Hadiths?',
+      fr: 'Contre quelles épreuves le Prophète ﷺ cherchait-il refuge auprès d\'Allah, dans l\'invocation rapportée par al-Bukhārī (1377) ?',
+      ar: 'من أي الفتن كان النبي ﷺ يستعيذ بالله في الدعاء الذي رواه البخاري (1377)؟',
+      en: 'From which trials did the Prophet ﷺ seek refuge with Allah, in the supplication reported by al-Bukhārī (1377)?',
     },
     options: [
-      { id: 'a', text: { fr: 'Symbole métaphorique uniquement', ar: 'رمز مجازي فقط', en: 'Metaphorical symbol only' } },
-      { id: 'b', text: { fr: 'INDIVIDU RÉEL : borgne oeil droit, "Kafir" كافر écrit front (lu par croyants), pouvoirs surnaturels (pluie, résurrection apparente), séduira masses 40 jours. Tué par Isa عليه السلام lance Lydda Palestine', ar: 'فرد حقيقي: أعور العين اليمنى، "كافر" مكتوب على جبهته (يقرؤه المؤمنون)، قوى خارقة (مطر، إحياء ظاهري)، يفتن الجماهير 40 يوماً. يقتله عيسى عليه السلام بالرمح في اللد فلسطين', en: 'REAL INDIVIDUAL: blind right eye, "Kafir" كافر written forehead (read by believers), supernatural powers (rain, apparent resurrection), will seduce masses 40 days. Killed by Isa عليه السلام spear Lydda Palestine' } },
-      { id: 'c', text: { fr: 'Simple système politique futur', ar: 'مجرد نظام سياسي مستقبلي', en: 'Simple future political system' } },
-      { id: 'd', text: { fr: 'Déjà apparu et mort', ar: 'ظهر بالفعل ومات', en: 'Already appeared and died' } },
+      { id: 'a', text: { fr: 'Le châtiment de la tombe, le châtiment du Feu, l\'épreuve de la vie et de la mort, et l\'épreuve du Faux Messie (ad-Dajjāl)', ar: 'عذاب القبر، وعذاب النار، وفتنة المحيا والممات، وفتنة المسيح الدجال', en: 'The punishment of the grave, the punishment of the Fire, the trial of life and death, and the trial of the False Messiah (ad-Dajjāl)' } },
+      { id: 'b', text: { fr: 'La pauvreté, la maladie et la vieillesse seulement', ar: 'الفقر والمرض والهرم فقط', en: 'Poverty, illness and old age only' } },
+      { id: 'c', text: { fr: 'Les ennemis de Médine', ar: 'أعداء المدينة', en: 'The enemies of Medina' } },
+      { id: 'd', text: { fr: 'Les djinns du désert', ar: 'جن الصحراء', en: 'The jinn of the desert' } },
     ],
-    correctAnswer: 1,
+    correctAnswer: 0,
     explanation: {
-      fr: 'DAJJAL = PLUS GRANDE ÉPREUVE Fitnah humanité : 1) IDENTITÉ : INDIVIDU RÉEL pas symbole - Prophète ﷺ avertit constamment "Aucun Prophète sans avertir Ummah sur Dajjal borgne menteur" (Bukhari), 2) APPARENCE : a) BORGNE oeil DROIT - oeil gauche proéminent comme raisin flottant, b) FRONT : كـافـر "K-F-R Kafir" ÉCRIT visible croyants alphabétisés/illettrés pas mécréants, c) LARGE physique - cheveux bouclés, teint rougeâtre, d) Entre yeux large, 3) POUVOIRS SURNATURELS (épreuve) : a) Ordonne ciel pleuvoir → pluie tombe, terre produit végétation, b) Ordonne terre sécheresse → désert, c) Trésor terre le suit comme abeilles, d) "Ressuscite" morts apparemment (illusion/Djinn Shaytan aide?), e) PARADIS/ENFER : montre vision "Paradis" réellement Enfer vice versa, 4) DURÉE : 40 JOURS sur terre : 1er jour = 1 an, 2ème = 1 mois, 3ème = 1 semaine, reste 37 = jours normaux ; commence Orient (Ispahan Iran Hadith) conquiert monde sauf Mecque/Médine protégées anges, 5) SÉDUCTION : majorité humanité suivra - promet richesse, menace pauvreté ; faibles Iman trompés ; Prophète "Récitez 10 premiers versets Surah Kahf protection Dajjal" (Muslim), 6) MORT : ISA عليه السلام descend minaret blanc Damas, poursuit Dajjal, tue LANCE (pas épée) porte Ludd/Lydda Palestine ; Dajjal fond comme sel eau.',
-      ar: 'الدجال = أعظم فتنة للبشرية: 1) الهوية: فرد حقيقي ليس رمزاً - النبي ﷺ حذّر باستمرار "ما من نبي إلا وقد أنذر أمته الدجال الأعور الكذاب" (البخاري)، 2) المظهر: أ) أعور العين اليمنى - العين اليسرى بارزة كعنبة طافية، ب) الجبهة: كـافـر "ك-ف-ر كافر" مكتوب يراه المؤمنون متعلمون/أميون لا الكفار، ج) ضخم الجسم - شعر مجعد، بشرة محمرة، د) بين العينين واسع، 3) القوى الخارقة (الفتنة): أ) يأمر السماء تمطر → تمطر، الأرض تنبت، ب) يأمر الأرض بالجفاف → صحراء، ج) كنز الأرض يتبعه كالنحل، د) "يحيي" الموتى ظاهرياً (خيال/مساعدة جن شيطان؟)، هـ) الجنة/النار: يُري رؤية "جنة" حقيقة نار والعكس، 4) المدة: 40 يوماً على الأرض: اليوم الأول = سنة، الثاني = شهر، الثالث = أسبوع، الباقي 37 = أيام عادية؛ يبدأ من الشرق (أصفهان إيران الحديث) يفتح العالم إلا مكة/المدينة محميتان بالملائكة، 5) الفتنة: أغلبية البشرية ستتبعه - يَعِد بالغنى، يهدد بالفقر؛ ضعاف الإيمان يُخدعون؛ النبي "من حفظ عشر آيات من أول سورة الكهف عُصم من الدجال" (مسلم)، 6) الموت: عيسى عليه السلام ينزل المنارة البيضاء دمشق، يطارد الدجال، يقتله بالرمح (ليس السيف) باب لُدّ فلسطين؛ الدجال يذوب كالملح في الماء.',
-      en: 'DAJJAL = GREATEST TRIAL Fitnah humanity: 1) IDENTITY: REAL INDIVIDUAL not symbol - Prophet ﷺ constantly warned "No Prophet without warning Ummah about one-eyed lying Dajjal" (Bukhari), 2) APPEARANCE: a) BLIND RIGHT eye - left eye protruding like floating grape, b) FOREHEAD: كـافـر "K-F-R Kafir" WRITTEN visible to believers literate/illiterate not disbelievers, c) LARGE physique - curly hair, reddish complexion, d) Between eyes wide, 3) SUPERNATURAL POWERS (trial): a) Commands sky rain → rain falls, earth produces vegetation, b) Commands earth drought → desert, c) Earth treasure follows him like bees, d) "Resurrects" dead apparently (illusion/Jinn Shaytan help?), e) PARADISE/HELL: shows vision "Paradise" actually Hell vice versa, 4) DURATION: 40 DAYS on earth: 1st day = 1 year, 2nd = 1 month, 3rd = 1 week, remaining 37 = normal days; starts East (Isfahan Iran Hadith) conquers world except Mecca/Medina protected by angels, 5) SEDUCTION: majority humanity will follow - promises wealth, threatens poverty; weak Iman deceived; Prophet "Recite 10 first verses Surah Kahf protection Dajjal" (Muslim), 6) DEATH: ISA عليه السلام descends white minaret Damascus, pursues Dajjal, kills SPEAR (not sword) gate Ludd/Lydda Palestine; Dajjal melts like salt water.',
+      fr: '« Ô Allah, je cherche refuge auprès de Toi contre le châtiment de la tombe, contre le châtiment du Feu, contre l\'épreuve de la vie et de la mort, et contre l\'épreuve du Faux Messie » (al-Bukhārī 1377). Le Dajjāl est aussi l\'un des dix grands signes (Muslim 2901).',
+      ar: 'كان ﷺ يدعو: « اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ عَذَابِ الْقَبْرِ، وَمِنْ عَذَابِ النَّارِ، وَمِنْ فِتْنَةِ الْمَحْيَا وَالْمَمَاتِ، وَمِنْ فِتْنَةِ الْمَسِيحِ الدَّجَّالِ » (البخاري 1377). والدجال من الآيات العشر الكبرى (مسلم 2901).',
+      en: '"O Allah, I seek refuge in You from the punishment of the grave, from the punishment of the Fire, from the trials of life and death, and from the trial of the False Messiah" (al-Bukhārī 1377). The Dajjāl is also one of the ten major signs (Muslim 2901).',
     },
     points: 3,
     difficulty: 'hard',
@@ -1590,21 +1586,21 @@ const eschatologieQuestions: ExamQuestion[] = [
   {
     id: 'aqeedah-eschatologie-004',
     question: {
-      fr: 'Quelle sera la mission du Prophète Isa عليه السلام lors de son retour à la fin des temps ?',
-      ar: 'ما ستكون مهمة النبي عيسى عليه السلام عند عودته نهاية الزمان؟',
-      en: 'What will be the mission of Prophet Isa عليه السلام upon his return at end times?',
+      fr: 'Que pèse dans la Balance la carte où est écrite l\'attestation de foi, face à quatre-vingt-dix-neuf registres de fautes ?',
+      ar: 'ماذا تزن البطاقة المكتوب فيها الشهادة في الميزان أمام تسعة وتسعين سجلًّا من الذنوب؟',
+      en: 'What does the card bearing the testimony of faith weigh in the Balance, against ninety-nine scrolls of misdeeds?',
     },
     options: [
-      { id: 'a', text: { fr: 'Apporter nouvelle Shariah et Prophétie', ar: 'يأتي بشريعة جديدة ونبوة', en: 'Bring new Shariah and Prophecy' } },
-      { id: 'b', text: { fr: 'Descendra vivant (jamais mort), tuera Dajjal lance Lydda, brisera croix (abolir Christianisme), abolira Jizyah, règnera 40 ans selon Shariah Muhammad ﷺ, priera derrière Mahdi, mourra musulman enterré Médine', ar: 'ينزل حياً (لم يمت)، يقتل الدجال بالرمح في اللد، يكسر الصليب (إلغاء المسيحية)، يُلغي الجزية، يحكم 40 سنة بشريعة محمد ﷺ، يصلي خلف المهدي، يموت مسلماً يُدفن في المدينة', en: 'Will descend alive (never died), will kill Dajjal spear Lydda, will break cross (abolish Christianity), will abolish Jizyah, will rule 40 years according Shariah Muhammad ﷺ, will pray behind Mahdi, will die Muslim buried Medina' } },
-      { id: 'c', text: { fr: 'Convertir monde au Christianisme', ar: 'يحول العالم للمسيحية', en: 'Convert world to Christianity' } },
-      { id: 'd', text: { fr: 'Être témoin sans agir', ar: 'يكون شاهداً بلا فعل', en: 'Be witness without acting' } },
+      { id: 'a', text: { fr: 'Rien : les registres l\'emportent', ar: 'لا شيء، فالسجلات أثقل', en: 'Nothing: the scrolls outweigh it' } },
+      { id: 'b', text: { fr: 'Autant que les registres', ar: 'مثل السجلات', en: 'As much as the scrolls' } },
+      { id: 'c', text: { fr: 'Elle l\'emporte : rien ne pèse face au nom d\'Allah', ar: 'ثقلت البطاقة، فلا يثقل مع اسم الله شيء', en: 'It outweighs them: nothing is heavy against the name of Allah' } },
+      { id: 'd', text: { fr: 'La Balance n\'existe pas', ar: 'لا ميزان', en: 'There is no Balance' } },
     ],
-    correctAnswer: 1,
+    correctAnswer: 2,
     explanation: {
-      fr: '10 MISSIONS Isa عليه السلام retour : 1) DESCENTE VIVANTE : descendra VIVANT ciel (jamais mort Coran 4:157-158 "ils ne l\'ont ni tué ni crucifié...Allah l\'éleva vers Lui") sur minaret blanc EST Damas Syrie ; 2 anges soutiennent bras ; vêtements teints safran, mains sur ailes anges (Muslim), 2) APPARENCE : homme taille moyenne, teint rougeâtre blanc, cheveux lisses humides comme sortant bain, 3) TUER DAJJAL : poursuivra Antéchrist jusqu\'à porte Ludd/Lydda Palestine, tuera LANCE (souffle Isa fondra Dajjal comme plomb feu) ; Hadith "Dajjal fondra comme sel eau voyant Isa" (Muslim), 4) BRISER CROIX : abolira Christianisme prouvant FAUSSETÉ Trinité/divinité Jésus - Isa témoignera "jamais dit adorer moi mais adorer Allah" Coran 5:116-117, 5) ABOLIR JIZYAH : taxe non-musulmans abolie car 2 choix uniquement : Islam ou mort (Dhimmah période terminée), 6) RÉGNER 40 ANS : gouvernera selon SHARIAH MUHAMMAD ﷺ pas nouvelle loi - Muhammad ﷺ dernier Prophète ; Isa disciple/suiveur Shariah Islam, 7) PRIER DERRIÈRE MAHDI : arrivera Fajr, Mahdi reculera diriger prière, Isa dira "avance toi Imam désigné" - honorer Ummah Muhammad (Muslim), 8) MARIAGE ENFANTS : se mariera aura enfants vie normale juste, 9) YA\'JUJ MA\'JUJ : Allah détruira armées Gog Magog (vers nuque) temps Isa, 10) MORT : mourra musulman après 40 ans paix prospérité terre, enterré Médine tombe vide à côté Muhammad ﷺ et Abu Bakr Omar. CLEF : Isa ≠ Prophète nouveau mais SUIVEUR Shariah Muhammad.',
-      ar: '10 مهام عيسى عليه السلام العودة: 1) النزول حياً: ينزل حياً من السماء (لم يمت أبداً القرآن 4:157-158 "وَمَا قَتَلُوهُ وَمَا صَلَبُوهُ...بَل رَّفَعَهُ اللَّهُ إِلَيْهِ") على المنارة البيضاء شرق دمشق سوريا؛ ملكان يسندان ذراعيه؛ ثياب مصبوغة زعفران، يداه على أجنحة ملكين (مسلم)، 2) المظهر: رجل متوسط الطول، لونه أحمر أبيض، شعر أملس رطب كأنه خرج من الحمام، 3) قتل الدجال: يطارد المسيح الدجال حتى باب لُدّ فلسطين، يقتله بالرمح (نفَس عيسى يُذيب الدجال كالرصاص في النار)؛ حديث "الدجال يذوب كالملح في الماء رؤية عيسى" (مسلم)، 4) كسر الصليب: يُلغي المسيحية بإثبات بطلان الثالوث/ألوهية يسوع - عيسى يشهد "لم أقل أبداً اعبدوني بل اعبدوا الله" القرآن 5:116-117، 5) إلغاء الجزية: ضريبة غير المسلمين تُلغى لأن خياران فقط: الإسلام أو الموت (فترة الذمة انتهت)، 6) الحكم 40 سنة: يحكم بشريعة محمد ﷺ لا قانون جديد - محمد ﷺ آخر نبي؛ عيسى تابع/متبع لشريعة الإسلام، 7) الصلاة خلف المهدي: يصل صلاة الفجر، المهدي يتراجع ليقود، عيسى يقول "تقدم أنت الإمام المعين" - تكريم أمة محمد (مسلم)، 8) الزواج والأولاد: يتزوج وينجب أطفالاً حياة عادية عادلة، 9) يأجوج ومأجوج: الله يدمر جيوش جوج ماجوج (دود في الرقاب) زمن عيسى، 10) الموت: يموت مسلماً بعد 40 سنة سلام ورخاء الأرض، يُدفن في المدينة القبر الفارغ بجوار محمد ﷺ وأبي بكر وعمر. المفتاح: عيسى ≠ نبي جديد بل تابع لشريعة محمد.',
-      en: '10 MISSIONS Isa عليه السلام return: 1) LIVING DESCENT: will descend ALIVE from sky (never died Quran 4:157-158 "they neither killed nor crucified him...Allah raised him to Him") on white minaret EAST Damascus Syria; 2 angels supporting arms; saffron-dyed clothes, hands on angels wings (Muslim), 2) APPEARANCE: medium height man, reddish white complexion, straight wet hair as if exiting bath, 3) KILL DAJJAL: will pursue Antichrist to gate Ludd/Lydda Palestine, will kill SPEAR (Isa breath will melt Dajjal like lead in fire); Hadith "Dajjal will melt like salt water seeing Isa" (Muslim), 4) BREAK CROSS: will abolish Christianity proving FALSITY Trinity/Jesus divinity - Isa will testify "never said worship me but worship Allah" Quran 5:116-117, 5) ABOLISH JIZYAH: non-Muslim tax abolished because 2 choices only: Islam or death (Dhimmah period ended), 6) RULE 40 YEARS: will govern according SHARIAH MUHAMMAD ﷺ not new law - Muhammad ﷺ last Prophet; Isa disciple/follower Shariah Islam, 7) PRAY BEHIND MAHDI: will arrive Fajr, Mahdi will step back lead prayer, Isa will say "advance you designated Imam" - honor Ummah Muhammad (Muslim), 8) MARRIAGE CHILDREN: will marry have children normal just life, 9) YA\'JUJ MA\'JUJ: Allah will destroy Gog Magog armies (worms in necks) time Isa, 10) DEATH: will die Muslim after 40 years peace prosperity earth, buried Medina empty grave beside Muhammad ﷺ and Abu Bakr Omar. KEY: Isa ≠ new Prophet but FOLLOWER Shariah Muhammad.',
+      fr: '« Les registres sont placés dans un plateau et la carte dans l\'autre : les registres s\'envolent et la carte l\'emporte. Rien ne pèse face au nom d\'Allah » (at-Tirmidhī 2639). « Au Jour de la Résurrection, Nous placerons les balances exactes. Nulle âme ne sera lésée en rien » (Al-Anbiyā\' 47).',
+      ar: 'قال ﷺ: « فَتُوضَعُ السِّجِلاَّتُ فِي كِفَّةٍ وَالْبِطَاقَةُ فِي كِفَّةٍ فَطَاشَتِ السِّجِلاَّتُ وَثَقُلَتِ الْبِطَاقَةُ فَلاَ يَثْقُلُ مَعَ اسْمِ اللَّهِ شَيْءٌ » (الترمذي 2639). وقال تعالى: ﴿ وَنَضَعُ الْمَوَازِينَ الْقِسْطَ لِيَوْمِ الْقِيَامَةِ فَلَا تُظْلَمُ نَفْسٌ شَيْئًا ﴾ (الأنبياء: 47).',
+      en: '"The scrolls are placed in one pan and the card in the other: the scrolls fly up and the card outweighs them. Nothing is heavy against the name of Allah" (at-Tirmidhī 2639). "And We place the scales of justice for the Day of Resurrection, so no soul will be treated unjustly at all" (Al-Anbiya\' 47).',
     },
     points: 3,
     difficulty: 'hard',
@@ -1612,27 +1608,21 @@ const eschatologieQuestions: ExamQuestion[] = [
   },
 ];
 
-// ============================================
-// Assemblage de l'examen COMPLET
-// ============================================
-
 const allQuestions: ExamQuestion[] = [
-  ...tawhidQuestions,                // 5 questions
-  ...imanQuestions,                  // 5 questions
-  ...asmaQuestions,                  // 4 questions
-  ...akhiraQuestions,                // 4 questions
-  ...qadarQuestions,                 // 4 questions
-  ...nubuwwahQuestions,              // 4 questions
-  ...malaikaQuestions,               // 4 questions
-  ...kutubQuestions,                 // 4 questions
-  ...sahabaQuestions,                // 2 questions
-  ...defisModernesQuestions,         // 4 questions (Phase 3A)
-  ...defisModernesSuiteQuestions,    // 4 questions (Phase 3B)
-  ...extremismeTakfirQuestions,      // 6 questions (Phase 3B)
-  ...soufismeQuestions,              // 5 questions (Phase 3B)
-  ...sectesTheologiquesQuestions,    // 6 questions (Phase 3B)
-  ...eschatologieQuestions,          // 4 questions (Phase 3B)
-  // Total : 65 questions (36 initial + 29 Phase 3 complet)
+  ...tawhidQuestions,
+  ...imanQuestions,
+  ...asmaQuestions,
+  ...akhiraQuestions,
+  ...qadarQuestions,
+  ...nubuwwahQuestions,
+  ...malaikaQuestions,
+  ...kutubQuestions,
+  ...sahabaQuestions,
+  ...doutesQuestions,
+  ...takfirQuestions,
+  ...tawassulQuestions,
+  ...sectesQuestions,
+  ...eschatologieQuestions,
 ];
 
 export const examAqeedahFinal: ExamConfig = {
@@ -1645,9 +1635,9 @@ export const examAqeedahFinal: ExamConfig = {
     en: 'Complete Exam - Aqeedah (Creed)',
   },
   description: {
-    fr: 'Examen de 55 questions sélectionnées aléatoirement parmi une banque de 65 questions. Couvre les fondements de la foi islamique classique, défis contemporains, sectes théologiques, et eschatologie détaillée.',
-    ar: 'امتحان من 55 سؤالاً يتم اختيارها عشوائياً من بنك يضم 65 سؤالاً. يغطي أصول العقيدة الإسلامية الكلاسيكية، التحديات المعاصرة، الفرق الكلامية، والأخرويات التفصيلية.',
-    en: 'Exam with 55 questions randomly selected from a pool of 65. Covers classical Islamic creed foundations, contemporary challenges, theological sects, and detailed eschatology.',
+    fr: 'Examen de 55 questions tirées d\'une banque de 65 questions écrites sur les cours vérifiés de l\'Aqîda (niveaux 1 et 2, Aqîda avancée) : Tawḥīd, piliers de la foi, noms et attributs, réponses aux doutes, règles du takfir, tawassul, groupes théologiques et fin des temps.',
+    ar: 'امتحان من 55 سؤالاً تُختار من بنك يضم 65 سؤالاً كُتبت على دروس العقيدة (المستويان الأول والثاني، والعقيدة المتقدمة): التوحيد، وأركان الإيمان، والأسماء والصفات، والجواب عن الشبهات، وضوابط التكفير، والتوسل، والفرق، وأشراط الساعة.',
+    en: 'Exam with 55 questions drawn from a pool of 65 written on the verified Aqeedah courses (levels 1 and 2, Advanced Aqeedah): Tawḥīd, pillars of faith, names and attributes, answering doubts, rules of takfir, tawassul, theological groups and the end of times.',
   },
   instructions: {
     fr: 'Vous avez 80 minutes pour répondre à 55 questions. Chaque question a une seule bonne réponse. Un score de 70% est requis pour réussir.',
@@ -1667,9 +1657,9 @@ export const examAqeedahFinal: ExamConfig = {
     { category: 'malaika', count: 3 },
     { category: 'kutub', count: 3 },
     { category: 'sahaba', count: 2 },
-    { category: 'defis-modernes', count: 7 },
+    { category: 'doutes', count: 7 },
     { category: 'extremisme-takfir', count: 6 },
-    { category: 'soufisme', count: 5 },
+    { category: 'tawassul', count: 5 },
     { category: 'sectes-theologiques', count: 5 },
     { category: 'eschatologie', count: 4 },
   ],
