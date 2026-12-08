@@ -17,7 +17,6 @@ import { lesson007 } from './lessons/007-regles-takfir'
 import { lesson008 } from './lessons/008-bidah-types'
 import { lesson009 } from './lessons/009-tawassul'
 import { lesson010 } from './lessons/010-karamat'
-import { lesson011 } from './lessons/011-aqeedah-4-imams'
 import { lesson012 } from './lessons/012-wasatiyyah'
 
 export const aqeedahAdvancedLessons = [
@@ -31,7 +30,6 @@ export const aqeedahAdvancedLessons = [
   lesson008,
   lesson009,
   lesson010,
-  lesson011,
   lesson012,
 ]
 

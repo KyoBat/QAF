@@ -21,6 +21,6 @@ export const lesson012: Lesson = {
     en: lesson012En.content,
   },
   duration: '35 min',
-  order: 12,
+  order: 11,
   videoUrl: '',
 }

@@ -101,34 +101,6 @@ const questions: Question[] = [
     tags: ['aqeedah', 'iman', 'bukhari'],
   },
   {
-    id: 'aqeedah-adv-q004',
-    type: 'single',
-    difficulty: 'easy',
-    question: {
-      fr: 'Pour avoir refusé de dire quoi l\'imam Aḥmad fut-il emprisonné et frappé lors de l\'Épreuve (al-Miḥna) ?',
-      ar: 'لماذا سُجن الإمام أحمد وضُرب في المحنة؟',
-      en: 'For refusing to say what was Imam Aḥmad imprisoned and beaten during the Trial (al-Miḥnah)?',
-    },
-    options: [
-      { id: 'a', text: { fr: 'Que la prière du vendredi n\'est pas obligatoire', ar: 'أن الجمعة غير واجبة', en: 'That the Friday prayer is not obligatory' } },
-      { id: 'b', text: { fr: 'Que le Coran est créé', ar: 'أن القرآن مخلوق', en: 'That the Qur\'an is created' } },
-      { id: 'c', text: { fr: 'Que le calife est infaillible', ar: 'أن الخليفة معصوم', en: 'That the caliph is infallible' } },
-      { id: 'd', text: { fr: 'Que les hadiths ne sont pas une preuve', ar: 'أن الحديث ليس حجة', en: 'That hadiths are not a proof' } },
-    ],
-    correctAnswer: 1,
-    explanation: {
-      fr: 'Il fut emprisonné et frappé pour avoir refusé de dire que le Coran est créé (adh-Dhahabī, Siyar A\'lām an-Nubalā\'). Dans Uṣūl as-Sunna, il dit : « Le Coran est la parole d\'Allah, et il n\'est pas créé », comme at-Ṭaḥāwī selon la doctrine d\'Abū Ḥanīfa et de ses deux disciples (al-\'Aqīda aṭ-Ṭaḥāwiyya).',
-      ar: 'سُجن وضُرب لامتناعه عن القول بخلق القرآن (الذهبي، سير أعلام النبلاء). وقال في أصول السنة: والقرآن كلام الله وليس بمخلوق، كما قرره الطحاوي على مذهب أبي حنيفة وصاحبيه (العقيدة الطحاوية).',
-      en: 'He was imprisoned and beaten for refusing to say that the Qur\'an is created (adh-Dhahabī, Siyar A\'lām an-Nubalā\'). In Uṣūl as-Sunnah he says: "The Qur\'an is the speech of Allah, and it is not created", as aṭ-Ṭaḥāwī states according to the doctrine of Abū Ḥanīfah and his two disciples (al-\'Aqīdah aṭ-Ṭaḥāwiyyah).',
-    },
-    reference: {
-      courseSlug: 'aqeedah-avancee',
-      lessonId: 'aqeedah-adv-011',
-    },
-    points: 10,
-    tags: ['aqeedah', 'imams', 'mihna'],
-  },
-  {
     id: 'aqeedah-adv-q005',
     type: 'single',
     difficulty: 'easy',
@@ -448,9 +420,9 @@ export const quizAqeedahAvancee: Quiz = {
     en: 'Quiz: Advanced Aqeedah',
   },
   description: {
-    fr: 'Testez vos connaissances sur les annulateurs de l\'Islam, le shirk, la magie et la voyance, l\'alliance et le désaveu, la foi, les règles du takfir, l\'innovation, le tawassul, les karāmāt, la croyance des imams et la modération.',
-    ar: 'اختبر معلوماتك في نواقض الإسلام، والشرك، والسحر والكهانة، والولاء والبراء، والإيمان، وضوابط التكفير، والبدعة، والتوسل، والكرامات، وعقيدة الأئمة، والوسطية.',
-    en: 'Test your knowledge of the nullifiers of Islam, shirk, magic and soothsaying, allegiance and disavowal, faith, the rules of takfir, innovation, tawassul, karāmāt, the creed of the imams and moderation.',
+    fr: 'Testez vos connaissances sur les annulateurs de l\'Islam, le shirk, la magie et la voyance, l\'alliance et le désaveu, la foi, les règles du takfir, l\'innovation, le tawassul, les karāmāt et la modération.',
+    ar: 'اختبر معلوماتك في نواقض الإسلام، والشرك، والسحر والكهانة، والولاء والبراء، والإيمان، وضوابط التكفير، والبدعة، والتوسل، والكرامات، والوسطية.',
+    en: 'Test your knowledge of the nullifiers of Islam, shirk, magic and soothsaying, allegiance and disavowal, faith, the rules of takfir, innovation, tawassul, karāmāt and moderation.',
   },
   instructions: {
     fr: 'Répondez à chaque question en choisissant la meilleure réponse. Prenez le temps de lire les explications pour approfondir votre compréhension.',
