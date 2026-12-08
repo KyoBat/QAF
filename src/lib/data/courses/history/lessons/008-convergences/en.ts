@@ -1,343 +1,83 @@
 /**
  * Islamic History - Lesson 008: Points of Convergence
- * نقاط الاتفاق
- * 
- * What the 4 schools agree upon
+ * English content: authentic scene (Muslim 8), agreements read in Bidāyat al-Mujtahid and Raf' al-Malām
  */
 
-export const content = `# 🤝 Points of Convergence — نِقَاطُ الاتِّفَاقِ
+export const content = `# 🤝 Points of Convergence
 
-> **"My community will never agree upon error."**
-> — **The Prophet ﷺ** [at-Tirmidhī 2167] — each chain is weak on its own; some scholars consider them strengthened together
+> 'Umar ibn al-Khaṭṭāb relates: one day, while they were with the Messenger of Allah ﷺ, there appeared a man with garments of dazzling white and hair of intense black. No trace of travel could be seen on him, and none of them knew him. He sat facing the Prophet ﷺ, rested his knees against his, placed his hands on his thighs and said: *"O Muḥammad, tell me about Islam."* (Muslim 8)
 
----
-
-## 📖 Introduction
-
-We often talk about the **differences** between the four schools. But we forget the essential:
-
-**The four imams agree on 90% of fiqh questions.**
-
-This lesson explores these **points of agreement** — the common foundations that unite Muslims beyond their differences in perspective.
+The answer that follows is the foundation that the four imams, and all Muslims with them, received without disputing it. This lesson presents what they agree on.
 
 ---
 
-## 🕋 The Pillars of Islam
+## 🕋 The Pillars No One Disputes
 
-### Absolute Agreement
+The Prophet ﷺ answered:
 
-The four schools agree **unanimously** on the five pillars:
+> **« الإِسْلاَمُ أَنْ تَشْهَدَ أَنْ لاَ إِلَهَ إِلاَّ اللَّهُ وَأَنَّ مُحَمَّدًا رَسُولُ اللَّهِ وَتُقِيمَ الصَّلاَةَ وَتُؤْتِيَ الزَّكَاةَ وَتَصُومَ رَمَضَانَ وَتَحُجَّ الْبَيْتَ إِنِ اسْتَطَعْتَ إِلَيْهِ سَبِيلاً »**
+>
+> *"Islam is that you bear witness that there is no deity but Allah and that Muḥammad is the Messenger of Allah, that you establish the prayer, pay the zakāt, fast Ramaḍān, and make the pilgrimage to the House if you are able to."*
+>
+> — **[Muslim (8)]**
 
-| Pillar | Agreement |
-|--------|-----------|
-| 1️⃣ **Shahāda** | Obligatory, condition for entering Islam |
-| 2️⃣ **Ṣalāt** | 5 daily prayers obligatory |
-| 3️⃣ **Zakāt** | Obligatory on wealth reaching niṣāb |
-| 4️⃣ **Ṣawm** | Ramadan obligatory for every pubescent Muslim |
-| 5️⃣ **Ḥajj** | Obligatory once in a lifetime if able |
+Ibn Rushd, who devoted a whole book to comparing the jurists' views, *Bidāyat al-Mujtahid*, notes about these pillars:
 
-> "These pillars are the common foundation. No imam ever differed on their obligation."
-> — Scholarly consensus
-
----
-
-## 📿 Prayer (al-Ṣalāt)
-
-### Fundamental Agreements
-
-| Element | Agreement of 4 Schools |
-|---------|------------------------|
-| **Number** | 5 daily prayers |
-| **Direction** | Facing the Qibla (Kaaba) |
-| **Purity** | Wuḍū' or tayammum required |
-| **Times** | Delimited by the sun |
-| **Rukū' and Sujūd** | Obligatory in each rak'a |
-
-### The Arkān (Pillars of Prayer)
-
-All imams agree on the **essential pillars**:
-
-1. **Takbīrat al-Iḥrām** — The first "Allāhu Akbar"
-2. **Al-Qiyām** — Standing (if able)
-3. **Qirā'at al-Fātiḥa** — Reciting al-Fātiḥa
-4. **Al-Rukū'** — The bowing
-5. **Al-Sujūd** — The prostration
-6. **Al-Julūs al-Akhīr** — The final sitting
-7. **Al-Taslīm** — The final greeting
-
-> Differences in perspective are about **modalities** (how to do it), not the **pillars** themselves.
+| Pillar | What Ibn Rushd says | Source |
+|--------|---------------------|--------|
+| 🕌 **Prayer** | *"The Muslims agree that the five prayers have five times, which are a condition of their validity."* | vol. 1 p. 100 |
+| 🌙 **Fasting** | *"Fasting the month of Ramaḍān is obligatory by the Book, the Sunna and consensus."* | vol. 2 p. 45 |
+| 🕋 **Pilgrimage** | *"Its obligation is not a matter of any disagreement"*, because of the word of Allah: ﴿ And [due] to Allah from the people is a pilgrimage to the House - for whoever is able to find thereto a way ﴾ [Al-Imran : 97] | vol. 2 p. 83 |
 
 ---
 
-## 🌙 Fasting (al-Ṣawm)
+## 📖 One Same Rule: Following the Prophet ﷺ
 
-### Agreements on Ramadan
+Ibn Taymiyya writes, at the beginning of his epistle *Raf' al-Malām 'an al-A'imma al-A'lām* ("Lifting the Blame from the Great Imams"):
 
-| Aspect | Agreement |
-|--------|-----------|
-| **Obligation** | Farḍ 'ayn for every pubescent Muslim |
-| **Duration** | From fajr to maghrib |
-| **Intention** | Necessary before fajr |
-| **Breaking** | By eating, drinking, or intimacy |
+*"Let it be known: none of the imams whom the community has received with general acceptance deliberately opposes the Messenger of Allah ﷺ in anything of his Sunna, small or great. They agree, with certain agreement, on the obligation of following the Messenger ﷺ, and that every person's words may be taken or left, except the Messenger of Allah ﷺ."* (*Raf' al-Malām*, vol. 1 p. 8-9)
 
-### What Nullifies the Fast
-
-The four schools agree that these acts **nullify** the fast:
-
-- 🍽️ Eating or drinking **deliberately**
-- 💑 Intimate relations
-- 🤮 Vomiting **deliberately**
-- 🩸 Menstruation or postpartum bleeding
-
-### Valid Excuses
-
-Agreement on **excuses** allowing one not to fast:
-
-- 🤰 Pregnancy and nursing (if risk)
-- 🤒 Illness
-- 🚗 Travel
-- 👴 Extreme old age
+This is what each of them had said in his own way (see the lesson "The Methods of the Imams").
 
 ---
 
-## 💰 Zakāt
+## 🌳 Agreed on the Principle, Different in the Detail
 
-### Fundamental Agreements
+The same pages of Ibn Rushd show how agreement and disagreement meet:
 
-| Aspect | Agreement |
-|--------|-----------|
-| **Obligation** | On wealth reaching niṣāb |
-| **Basic rate** | 2.5% on gold, silver, merchandise |
-| **Beneficiaries** | The 8 categories mentioned in the Quran |
-| **Ḥawl** | One lunar year of possession |
+- **Prayer**: they agree on the five times and that there are times of merit and times of latitude; *"they disagreed on the limits"* of these times (*Bidāyat al-Mujtahid*, vol. 1 p. 100).
+- **Pilgrimage**: *"there is no disagreement"* that ability is a condition; they disagree on the detail of that ability (*Bidāyat al-Mujtahid*, vol. 2 p. 84).
 
-### The 8 Categories (Quran 9:60)
-
-All schools agree on the beneficiaries:
-
-1. **Al-Fuqarā'** — The poor
-2. **Al-Masākīn** — The needy
-3. **Al-'Āmilīn 'alayhā** — The zakāt collectors
-4. **Al-Mu'allafa qulūbuhum** — Those whose hearts are to be reconciled
-5. **Fī al-Riqāb** — To free slaves
-6. **Al-Ghārimīn** — The indebted
-7. **Fī sabīl Allāh** — In the path of Allah
-8. **Ibn al-Sabīl** — The stranded traveler
+Mālik had put it in one sentence, when he refused to have his *Muwaṭṭa'* imposed: *"The Companions disagreed on matters of detail."* (adh-Dhahabī, *Siyar A'lām an-Nubalā'*, vol. 8 p. 98). The trunk is common; it is the branches that differ.
 
 ---
 
-## 🕋 Pilgrimage (al-Ḥajj)
+## 💭 Reflection
 
-### Agreements on the Arkān
-
-The four schools agree on the **pillars of Hajj**:
-
-| Pillar | Description |
-|--------|-------------|
-| **Al-Iḥrām** | Entering the state of consecration |
-| **Al-Wuqūf bi-'Arafa** | Standing at 'Arafa on 9th Dhū al-Ḥijja |
-| **Al-Ṭawāf** | Circumambulation of the Kaaba |
-| **Al-Sa'y** | Walking between Ṣafā and Marwa |
-
-### Agreements on Prohibitions
-
-In the state of iḥrām, **all** agree it is forbidden to:
-
-- ✂️ Cut hair or nails
-- 🧴 Use perfume
-- 💑 Intimate relations
-- 🐝 Hunt land game
-- 💍 Get married or propose
+We often hear about the disagreements between schools; we hear less about all that they share: the same testimony of faith, the same five prayers, the same fast, the same pilgrimage, and the same rule of following the Prophet ﷺ. When you meet a Muslim of another school, what do you start with: what separates you, or what unites you?
 
 ---
 
-## 👨‍👩‍👧 Marriage (al-Nikāḥ)
+## 📚 Summary
 
-### Fundamental Agreements
-
-| Aspect | Agreement |
-|--------|-----------|
-| **Legitimacy** | Marriage is permissible and recommended |
-| **Pillars** | Consent, walī, witnesses, mahr |
-| **Forbidden women** | The maḥārim listed in the Quran |
-| **Polygamy** | Maximum 4 wives with justice |
-
-### Permanently Forbidden Women
-
-The four schools agree on the permanent **maḥārim**:
-
-- 👩 Mother and grandmothers
-- 👧 Daughter and granddaughters
-- 👩‍👧 Sister
-- 👩‍👧‍👦 Paternal and maternal aunt
-- 👩‍👦 Niece
-- 👶 Foster mother
-- 👧 Foster sister
-- 👩‍👦 Stepmother (father's wife)
-- 👧 Stepdaughter (wife's daughter)
+| Point | Key takeaway | Source |
+|-------|--------------|--------|
+| 🕋 The pillars | Testimony, prayer, zakāt, fasting, pilgrimage | Muslim 8 |
+| 📖 Consensus | Prayer, fasting, pilgrimage: obligations without disagreement | *Bidāyat al-Mujtahid*, vol. 1 p. 100; vol. 2 p. 45 and 83 |
+| 🧭 The rule | No imam deliberately opposes the Sunna | *Raf' al-Malām*, vol. 1 p. 8-9 |
+| 🌳 The detail | Agreed on the principle, differing on the limits | *Bidāyat al-Mujtahid*, vol. 1 p. 100; vol. 2 p. 84 |
 
 ---
 
-## 🍖 Food (al-Aṭ'ima)
-
-### Agreements on Ḥalāl and Ḥarām
-
-| Category | Agreement |
-|----------|-----------|
-| **Ḥalāl** | Animals slaughtered according to sharī'a |
-| **Ḥarām** | Pork, blood, carrion, dedicated to idols |
-| **Condition** | Mentioning Allah's name at slaughter |
-
-### Unanimously Ḥarām Animals
-
-- 🐷 Pork and its derivatives
-- 🩸 Flowing blood
-- ❌ Carrion (not slaughtered)
-- 🦁 Animals with fangs (predators)
-- 🦅 Birds with talons (raptors)
-
-### Unanimously Ḥalāl Animals
-
-- 🐄 Cattle, sheep, goats
-- 🐪 Camels
-- 🦌 Lawful game (if hunted correctly)
-- 🐔 Poultry (chicken, turkey, etc.)
-
----
-
-## 💼 Transactions (al-Mu'āmalāt)
-
-### Fundamental Agreements
-
-| Principle | Agreement |
-|-----------|-----------|
-| **Ribā** | Strictly forbidden |
-| **Gharar** | Excessively uncertain contracts forbidden |
-| **Consent** | Basis of every contract |
-| **Property** | Protected right |
-
-### Types of Forbidden Ribā
-
-All schools agree on the prohibition of:
-
-- 💰 **Ribā al-Faḍl**: Exchanging gold for gold (or same type) with surplus
-- ⏰ **Ribā al-Nasī'a**: Surplus linked to payment delay
-- 🏦 **Interest-bearing loans**: Any loan that generates surplus
-
-### Unanimously Valid Contracts
-
-- 📝 **Bay'**: Simple sale
-- 🏠 **Ijāra**: Lease/rental
-- 🤝 **Wakāla**: Agency
-- 🎁 **Hiba**: Gift
-- 📜 **Waṣiyya**: Testament (within the limit of one-third)
-
----
-
-## ⚖️ Belief (al-'Aqīda)
-
-### Common Foundations
-
-The four imams were upon the same **'aqīda**:
-
-| Aspect | Agreement |
-|--------|-----------|
-| **Tawḥīd** | Oneness of Allah |
-| **Prophets** | Belief in all prophets |
-| **Books** | Belief in all revealed Books |
-| **Angels** | Belief in angels |
-| **Last Day** | Resurrection, judgment, paradise and hell |
-| **Qadar** | Destiny, good and bad |
-
-### Ahl al-Sunna wa'l-Jamā'a
-
-The four imams are considered the pillars of **Ahl al-Sunna**:
-
-> "I never heard any of these imams say anything that contradicts the Quran and Sunnah."
-> — **Al-Dhahabī**
-
----
-
-## 📋 Summary Table
-
-| Domain | Examples of Agreements |
-|--------|------------------------|
-| **'Ibādāt** | 5 pillars, pillars of prayer, nullifiers of fasting |
-| **Mu'āmalāt** | Prohibition of ribā and gharar |
-| **Munākahāt** | Maḥārim, pillars of marriage |
-| **Aṭ'ima** | Prohibition of pork, blood, carrion |
-| **'Aqīda** | 6 pillars of faith |
-
----
-
-## 💡 Why These Agreements?
-
-### 1. Common Sources
-
-The four imams drew from the **same sources**: Quran and Sunnah. On clear questions, no divergence.
-
-### 2. Continuous Transmission
-
-These agreements are transmitted through **tawātur** (massive chains). No doubt possible.
-
-### 3. Practice of the Umma
-
-The Muslim community has **practiced** these agreements for 1400 years without interruption.
-
-### 4. Reason and Nature
-
-These agreements correspond to the **fiṭra** (sound nature) and human reason.
-
----
-
-## 🌍 Unity in Diversity
-
-### The Message
-
-The differences in perspective between schools concern **details**:
-- How to raise hands in prayer
-- Where to place hands afterward
-- The formulas of tashahhud
-
-But on the **essential** — obligations, major prohibitions, pillars — there is **consensus**.
-
-### A Famous Quote
-
-> "The agreement of the imams is mercy, their different perspectives are richness."
-> — Popular wisdom
-
----
-
-## 📝 Summary
-
-| What is Common | Proportion |
-|----------------|------------|
-| Pillars of Islam | 100% |
-| Pillars of Prayer | 100% |
-| Nullifiers of Fasting | ~95% |
-| Beneficiaries of Zakāt | 100% |
-| Pillars of Ḥajj | 100% |
-| Women forbidden in marriage | 100% |
-| Major ḥarām foods | 100% |
-| Prohibition of Ribā | 100% |
-| Foundations of 'Aqīda | 100% |
-
-**Differences in perspective concern only 5-10% of fiqh questions — details, not principles.**
-
----
-
-## 📚 Sources
+## 📚 Sources and References
 
 | Work | Author |
 |------|--------|
-| *Al-Ijmā'* | Ibn al-Mundhir |
-| *Marātib al-Ijmā'* | Ibn Ḥazm |
-| *Al-Mughnī* | Ibn Qudāma |
-| *Bidāyat al-Mujtahid* | Ibn Rushd |
+| **The Qur'an** — Al-Imran : 97 | — |
+| **Sahih Muslim** — no. 8 | Imam Muslim |
+| **Bidāyat al-Mujtahid wa Nihāyat al-Muqtaṣid** — vol. 1 p. 100; vol. 2 p. 45, 83 and 84 | Ibn Rushd (the grandson) |
+| **Raf' al-Malām 'an al-A'imma al-A'lām** — vol. 1 p. 8-9 | Ibn Taymiyya |
+| **Siyar A'lām an-Nubalā'** (ar-Risāla ed.) — vol. 8 p. 98 | adh-Dhahabī |
 
----
-
-**والله أعلم**
-
-**رَبِّ زِدْنِي عِلْمًا — "My Lord, increase me in knowledge"**
+> 💡 **Where do these words come from?** The scholars' words in this lesson were read in the books above, at the volumes and pages given. To go further, study these sources with a teacher: draw close to the scholars and trusted teachers of your town, and put your questions to them. ﴿ So ask the people of the message if you do not know ﴾ [An-Nahl : 43]
 `;

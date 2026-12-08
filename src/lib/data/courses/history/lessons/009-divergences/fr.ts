@@ -1,334 +1,120 @@
 /**
- * Histoire Islamique - Leçon 009 : Points de vue
- * نقاط الاختلاف
- * 
- * Où et pourquoi les 4 écoles diffèrent
+ * Histoire Islamique - Leçon 009 : Points de Divergence
+ * Contenu en français : scène authentique (al-Bukhārī 946), divergences et leurs causes lues dans Bidāyat al-Mujtahid et Raf' al-Malām
  */
 
-export const content = `# ⚖️ Points de vue — آراء المَذَاهِب
+export const content = `# 🔀 Points de Divergence
+
+> En revenant de la bataille du Fossé, le Prophète ﷺ dit à ses Compagnons : *« Que personne ne prie le 'aṣr ailleurs que chez les Banū Qurayẓa. »* En chemin, l'heure du 'aṣr arriva. Certains dirent : *« Nous ne prierons pas avant d'y être arrivés. »* D'autres dirent : *« Nous prions : ce n'est pas cela qu'il voulait de nous. »* On le rapporta au Prophète ﷺ, *« et il ne blâma aucun d'eux »*. (al-Bukhārī 946)
+
+Les mêmes paroles, entendues par les mêmes Compagnons, et deux compréhensions. Le Prophète ﷺ a accepté les deux. Les divergences des imams sont nées de la même manière. Cette leçon en montre les causes.
+
+---
+
+## ⚖️ Aucun Imam ne Contredit Volontairement la Sunna
+
+Ibn Taymiyya pose le principe : aucun des imams reconnus *« ne s'oppose volontairement au Messager d'Allah ﷺ dans quoi que ce soit de sa Sunna »*. Mais si l'un d'eux a un avis contraire à un hadith authentique, il a forcément une excuse, et ces excuses sont de trois sortes (*Raf' al-Malām*, t. 1 p. 8-9) :
+
+| Excuse | En clair |
+|--------|----------|
+| 1️⃣ | Il ne pensait pas que le Prophète ﷺ avait dit cela |
+| 2️⃣ | Il ne pensait pas que cette parole visait cette question |
+| 3️⃣ | Il pensait que cette règle avait été abrogée |
+
+La cause la plus fréquente, ajoute-t-il, est simple : *« le hadith ne lui était pas parvenu »*, car *« personne dans la communauté n'a embrassé tout le hadith du Messager d'Allah ﷺ »* (*Raf' al-Malām*, t. 1 p. 9).
+
+---
+
+## ✋ Exemple 1 : le Contact avec une Femme Annule-t-il les Ablutions ?
+
+Ibn Rushd expose trois avis (*Bidāyat al-Mujtahid*, t. 1 p. 43-44) :
+
+| Avis | Qui |
+|------|-----|
+| Le contact direct de la main annule les ablutions, avec ou sans désir | Ash-Shāfi'ī et ses disciples |
+| Il les annule s'il s'accompagne de désir | Mālik et la plupart de ses disciples |
+| Il ne les annule pas | Abū Ḥanīfa |
+
+*« Et chacun a des prédécesseurs parmi les Compagnons. »* La cause de la divergence, explique-t-il, est un mot du Coran :
+
+> **﴿ أَوْ لَامَسْتُمُ النِّسَاءَ ﴾**
+>
+> *« ou si vous avez touché à des femmes »*
+>
+> — **[An-Nisa : 43]**
+
+*« Les Arabes emploient ce mot tantôt pour le toucher de la main, tantôt pour désigner, par allusion, les rapports conjugaux. »* Les uns ont retenu le premier sens, les autres le second.
+
+---
+
+## 🐎 Exemple 2 : la Viande de Cheval
+
+*« Mālik, Abū Ḥanīfa et d'autres l'ont tenue pour interdite ; ash-Shāfi'ī, Abū Yūsuf, Muḥammad [ibn al-Ḥasan] et d'autres l'ont permise. »* (*Bidāyat al-Mujtahid*, t. 3 p. 21-22)
+
+Remarque au passage : les deux grands élèves d'Abū Ḥanīfa ne suivaient pas leur maître sur cette question.
+
+La cause : d'un côté, ce verset, où Allah cite les chevaux pour la monture et l'apparat, sans parler de les manger :
+
+> **﴿ وَالْخَيْلَ وَالْبِغَالَ وَالْحَمِيرَ لِتَرْكَبُوهَا وَزِينَةً ﴾**
+>
+> *« Et les chevaux, les mulets et les ânes, pour que vous les montiez, et pour l'apparat »*
+>
+> — **[An-Nahl : 8]**
+
+De l'autre, le hadith de Jābir :
+
+> **« نَهَى يَوْمَ خَيْبَرَ عَنْ لُحُومِ الْحُمُرِ الأَهْلِيَّةِ وَأَذِنَ فِي لُحُومِ الْخَيْلِ »**
+>
+> *« Le jour de Khaybar, il interdit la viande des ânes domestiques, et permit la viande de cheval. »*
+>
+> — **[Muslim (1941)]**
+
+Ibn Rushd donne son avis : *« La permission de la viande de cheval est un texte explicite dans le hadith de Jābir : on ne doit pas lui opposer une analogie ni une déduction tirée du verset. »*
+
+---
+
+## 🤲 L'Effort Récompensé
+
+Le Prophète ﷺ a dit :
 
 > **« إِذَا حَكَمَ الْحَاكِمُ فَاجْتَهَدَ ثُمَّ أَصَابَ فَلَهُ أَجْرَانِ، وَإِذَا حَكَمَ فَاجْتَهَدَ ثُمَّ أَخْطَأَ فَلَهُ أَجْرٌ »**
-> « Si le juge fait l'effort d'interprétation et tombe juste, il a deux récompenses ; s'il fait l'effort et se trompe, il a une récompense. »
-> — **Le Prophète ﷺ** [al-Bukhārī 7352, Muslim 1716]
+>
+> *« Quand le juge juge après avoir fait l'effort et qu'il a raison, il a deux récompenses ; quand il juge après avoir fait l'effort et qu'il se trompe, il a une récompense. »*
+>
+> — **[Al-Bukhari (7352), Muslim (1716)]**
+
+C'est pourquoi Mālik refusa d'imposer son *Muwaṭṭa'* à tous : *« Les Compagnons ont divergé dans les questions de détail, et chacun, à ses propres yeux, était dans le vrai. »* (adh-Dhahabī, *Siyar A'lām an-Nubalā'*, t. 8 p. 98)
 
 ---
 
-## 📖 Introduction
+## 💭 Réflexion
 
-Après avoir vu les **accords** (90% du fiqh), explorons maintenant les **différences de points de vue** — ces 10% qui font la richesse du patrimoine juridique islamique.
-
-Ces différences ne sont pas des **erreurs** ni des **divisions**. Ce sont des **interprétations légitimes** des mêmes textes, par des savants sincères.
+Ibn Rushd retient la permission de la viande de cheval, contre l'avis de Mālik, parce que le hadith est clair ; Abū Yūsuf et Muḥammad ne suivent pas Abū Ḥanīfa sur ce point. Personne ne les a accusés de trahir leur école : ils suivaient la preuve. Quand tu découvres qu'un autre avis que le tien a une preuve solide, comment réagis-tu ?
 
 ---
 
-## 📿 Points de vue sur la Prière
+## 📚 Résumé
 
-### 1. Lever les Mains (Raf' al-Yadayn)
-
-| École | Position |
-|-------|----------|
-| 🟢 **Hanafi** | Seulement à la takbīrat al-iḥrām |
-| 🟡 **Maliki** | Seulement à la takbīrat al-iḥrām |
-| 🔵 **Shafi'i** | Au takbīr, au rukū', en se relevant du rukū' |
-| 🟣 **Hanbali** | Au takbīr, au rukū', en se relevant du rukū' |
-
-**Source du débat** : Plusieurs hadiths authentiques mentionnent le lever des mains à différents moments. Les écoles priorisent différents hadiths.
+| Point | À retenir | Source |
+|-------|-----------|--------|
+| 🏃 Banū Qurayẓa | Deux compréhensions, aucune blâmée | al-Bukhārī 946 |
+| ⚖️ Les excuses | Aucun imam ne contredit volontairement la Sunna ; souvent, le hadith ne lui était pas parvenu | *Raf' al-Malām*, t. 1 p. 8-9 |
+| ✋ Le contact | Un mot du Coran à deux sens | *Bidāyat al-Mujtahid*, t. 1 p. 43-44 |
+| 🐎 Le cheval | Un verset et un hadith à concilier | *Bidāyat al-Mujtahid*, t. 3 p. 21-22 |
+| 🤲 L'effort | Deux récompenses, ou une | al-Bukhārī 7352, Muslim 1716 |
 
 ---
 
-### 2. Position des Mains
-
-| École | Position |
-|-------|----------|
-| 🟢 **Hanafi** | Sous le nombril |
-| 🟡 **Maliki** | Le long du corps (position de base) |
-| 🔵 **Shafi'i** | Sur la poitrine |
-| 🟣 **Hanbali** | Sur la poitrine ou sous le nombril |
-
-**Source du débat** : Hadiths différents décrivent différentes positions. Aucun n'est catégoriquement plus fort.
-
----
-
-### 3. Récitation de la Fātiḥa Derrière l'Imam
-
-| École | Avis |
-|-------|------|
-| 🟢 **Hanafi** | Non requise (l'imam récite pour tous) |
-| 🟡 **Maliki** | Recommandée dans les prières silencieuses |
-| 🔵 **Shafi'i** | **Obligatoire** dans toutes les prières |
-| 🟣 **Hanbali** | Recommandée |
-
-**Source du débat** : Le hadith «Pas de prière sans Fātiḥa» vs le verset «Quand le Coran est récité, écoutez».
-
----
-
-### 4. Le Qunut
-
-| École | Avis |
-|-------|------|
-| 🟢 **Hanafi** | Dans le Witr uniquement |
-| 🟡 **Maliki** | Dans le Fajr (avant le rukū') |
-| 🔵 **Shafi'i** | Dans le Fajr (après le rukū') |
-| 🟣 **Hanbali** | Dans le Witr uniquement |
-
----
-
-### 5. Nombre de Rak'āt du Witr
-
-| École | Avis |
-|-------|------|
-| 🟢 **Hanafi** | 3 rak'āt (continues, avec tashahhud au milieu) |
-| 🟡 **Maliki** | 1 ou 3 rak'āt |
-| 🔵 **Shafi'i** | 1, 3, 5, 7, 9 ou 11 rak'āt |
-| 🟣 **Hanbali** | 1 ou 3 rak'āt (préférence pour séparation) |
-
----
-
-## 🚿 Points de vue sur la Purification
-
-### 1. Le Toucher d'une Femme Annule-t-il le Wuḍū' ?
-
-| École | Avis | Preuve |
-|-------|------|--------|
-| 🟢 **Hanafi** | Non | «Toucher» dans le verset = métaphore |
-| 🟡 **Maliki** | Si avec désir | Intention distinguée |
-| 🔵 **Shafi'i** | **Oui** (tout contact peau à peau) | Sens apparent du verset |
-| 🟣 **Hanbali** | Si avec désir | Combinaison des preuves |
-
-**Le verset débattu** : «أَوْ لَامَسْتُمُ النِّسَاءَ» (Coran 4:43)
-
----
-
-### 2. Le Wuḍū' avec du Nabīdh (Boisson de Dattes)
-
-| École | Avis |
-|-------|------|
-| 🟢 **Hanafi** | Permis en cas de nécessité (ancien avis) |
-| 🟡 **Maliki** | Non permis |
-| 🔵 **Shafi'i** | Non permis |
-| 🟣 **Hanbali** | Non permis |
-
----
-
-### 3. Essuyer sur les Chaussettes
-
-| École | Conditions |
-|-------|------------|
-| 🟢 **Hanafi** | Chaussettes épaisses et opaques |
-| 🟡 **Maliki** | Cuir seulement (khuff) |
-| 🔵 **Shafi'i** | Cuir ou chaussettes épaisses |
-| 🟣 **Hanbali** | Toutes chaussettes, même fines |
-
----
-
-## 🌙 Points de vue sur le Jeûne
-
-### 1. Se Gargariser / Se Rincer le Nez
-
-| École | Avis |
-|-------|------|
-| 🟢 **Hanafi** | Permis, même profondément |
-| 🟡 **Maliki** | Permis, éviter l'exagération |
-| 🔵 **Shafi'i** | Permis mais makrūh d'exagérer |
-| 🟣 **Hanbali** | Exagérer est makrūh |
-
----
-
-### 2. L'Injection / Perfusion
-
-| École | Avis Contemporain |
-|-------|-------------------|
-| 🟢 **Hanafi** | N'annule pas (si pas nutritive) |
-| 🟡 **Maliki** | N'annule pas (si pas nutritive) |
-| 🔵 **Shafi'i** | Débat interne |
-| 🟣 **Hanbali** | Certains disent annule |
-
----
-
-### 3. Le Kohl (Khôl pour les Yeux)
-
-| École | Avis |
-|-------|------|
-| 🟢 **Hanafi** | N'annule pas |
-| 🟡 **Maliki** | N'annule pas (makrūh si descend) |
-| 🔵 **Shafi'i** | N'annule pas |
-| 🟣 **Hanbali** | Makrūh, certains disent annule |
-
----
-
-## 💰 Points de vue sur la Zakāt
-
-### 1. Zakāt sur les Bijoux Féminins
-
-| École | Avis |
-|-------|------|
-| 🟢 **Hanafi** | **Obligatoire** |
-| 🟡 **Maliki** | Non obligatoire (usage personnel) |
-| 🔵 **Shafi'i** | Non obligatoire (usage personnel) |
-| 🟣 **Hanbali** | Deux avis (tendance : obligatoire) |
-
----
-
-### 2. Donner la Zakāt en Valeur (Argent)
-
-| École | Avis |
-|-------|------|
-| 🟢 **Hanafi** | **Permis** et parfois préférable |
-| 🟡 **Maliki** | Non permis (sauf nécessité) |
-| 🔵 **Shafi'i** | Non permis |
-| 🟣 **Hanbali** | Non permis (sauf nécessité) |
-
----
-
-## 🐄 Points de vue sur les Animaux
-
-### 1. Consommation du Cheval
-
-| École | Avis |
-|-------|------|
-| 🟢 **Hanafi** | **Makrūh** (détestable) |
-| 🟡 **Maliki** | Makrūh |
-| 🔵 **Shafi'i** | **Ḥalāl** |
-| 🟣 **Hanbali** | Ḥalāl |
-
----
-
-### 2. Fruits de Mer (autres que poisson)
-
-| École | Avis |
-|-------|------|
-| 🟢 **Hanafi** | Seul le **poisson** est ḥalāl |
-| 🟡 **Maliki** | **Tous** les fruits de mer ḥalāl |
-| 🔵 **Shafi'i** | Tous les fruits de mer ḥalāl |
-| 🟣 **Hanbali** | Poisson + ce qui ressemble au poisson |
-
----
-
-## 👨‍👩‍👧 Points de vue sur le Mariage
-
-### 1. Mariage Sans Walī
-
-| École | Avis |
-|-------|------|
-| 🟢 **Hanafi** | Valide (si époux convenable) |
-| 🟡 **Maliki** | **Invalide** |
-| 🔵 **Shafi'i** | **Invalide** |
-| 🟣 **Hanbali** | Invalide |
-
----
-
-### 2. Nombre Minimum de Témoins
-
-| École | Avis |
-|-------|------|
-| 🟢 **Hanafi** | 2 hommes OU 1 homme + 2 femmes |
-| 🟡 **Maliki** | 2 hommes requis |
-| 🔵 **Shafi'i** | 2 hommes requis |
-| 🟣 **Hanbali** | 2 hommes requis |
-
----
-
-## 📊 Pourquoi Ces Différences de Points de vue ?
-
-### 1. Ambiguïté Textuelle
-
-Le même mot arabe peut avoir **plusieurs sens** :
-
-| Mot | Sens Possibles |
-|-----|----------------|
-| قُرُوء | Menstrues OU périodes de pureté |
-| لامستم | Toucher OU rapport intime |
-| الصعيد | Terre OU surface de la terre |
-
----
-
-### 2. Hadiths Différents
-
-Parfois, des hadiths **authentiques** semblent se contredire :
-
-| Sujet | Hadith A | Hadith B |
-|-------|----------|----------|
-| Lever les mains | Ibn 'Umar : oui | Ibn Mas'ūd : non |
-| Récitation derrière l'imam | «Pas de prière sans Fātiḥa» | «Quand le Coran est récité, écoutez» |
-
----
-
-### 3. Priorités Méthodologiques
-
-| Situation | Hanafi | Maliki | Shafi'i | Hanbali |
-|-----------|--------|--------|---------|---------|
-| Hadith āḥād vs Principe général | Principe | 'Amal | Hadith | Hadith |
-| Hadith faible vs Ra'y | Ra'y | Cas par cas | Ra'y | Hadith faible |
-
----
-
-## 💡 La Sagesse de la Pluralité
-
-### 1. Flexibilité pour la Umma
-
-Chaque contexte trouve une réponse adaptée. Ce qui est difficile dans un madhhab peut être facile dans un autre.
-
-### 2. Preuve d'Honnêteté
-
-Si les imams s'étaient copiés, nous douterions de leur sincérité. Leurs différences de points de vue **indépendantes** prouvent leur intégrité.
-
-### 3. Richesse Intellectuelle
-
-Les débats ont **approfondi** la compréhension des textes et développé les outils d'analyse.
-
----
-
-## ⚠️ Règles du Désaccord
-
-### Ce qui est Permis
-
-- ✅ Suivre **un** madhhab avec cohérence
-- ✅ Changer de madhhab pour une **raison valide**
-- ✅ Étudier les preuves et suivre le plus fort
-
-### Ce qui est Interdit
-
-- ❌ **Talfīq** blâmable : combiner les avis pour éviter toute obligation
-- ❌ Critiquer les autres écoles comme **égarées**
-- ❌ Imposer son madhhab comme **le seul vrai**
-
----
-
-## 📝 Résumé
-
-| Aspect | Différence Typique |
-|--------|-------------------|
-| **Prière** | Lever des mains, position des mains, Fātiḥa |
-| **Purification** | Toucher une femme, essuyer sur chaussettes |
-| **Jeûne** | Injections, kohl |
-| **Zakāt** | Bijoux, paiement en argent |
-| **Nourriture** | Cheval, fruits de mer |
-| **Mariage** | Walī, témoins |
-
----
-
-## 🌟 Citation Finale
-
-> «Celui qui connaît les différents points de vue des savants a le cœur élargi.»
-> — **Qatāda** (Tābi'ī)
-
-> «Notre avis est correct avec possibilité d'erreur. L'avis de l'autre est erroné avec possibilité d'être correct.»
-> — **Al-Shāfi'ī**
-
----
-
-## 📚 Sources
+## 📚 Sources et Références
 
 | Ouvrage | Auteur |
 |---------|--------|
-| *Bidāyat al-Mujtahid* | Ibn Rushd |
-| *Al-Mughnī* | Ibn Qudāma |
-| *Al-Majmū'* | Al-Nawawī |
-| *Raḥmat al-Umma fī Ikhtilāf al-A'imma* | Al-Dimashqī |
+| **Le Coran** — An-Nisa : 43 ; An-Nahl : 8 | — |
+| **Sahih Al-Bukhari** — n° 946 et 7352 | Imam Al-Bukhari |
+| **Sahih Muslim** — n° 1716 et 1941 | Imam Muslim |
+| **Bidāyat al-Mujtahid wa Nihāyat al-Muqtaṣid** — t. 1 p. 43-44 ; t. 3 p. 21-22 | Ibn Rushd (le petit-fils) |
+| **Raf' al-Malām 'an al-A'imma al-A'lām** — t. 1 p. 8-9 | Ibn Taymiyya |
+| **Siyar A'lām an-Nubalā'** (éd. ar-Risāla) — t. 8 p. 98 | adh-Dhahabī |
 
----
-
-**والله أعلم**
-
-**رَبِّ زِدْنِي عِلْمًا — "Mon Seigneur, augmente ma science"**
+> 💡 **D'où viennent ces paroles ?** Les paroles de savants de cette leçon ont été lues dans les ouvrages ci-dessus, aux tomes et pages indiqués. Pour aller plus loin, étudie ces sources auprès d'un maître : rapproche-toi des savants et des enseignants de confiance de ta ville, et pose-leur tes questions. ﴿ Demandez donc aux gens du rappel si vous ne savez pas ﴾ [An-Nahl : 43]
 `;

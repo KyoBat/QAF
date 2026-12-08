@@ -1930,10 +1930,10 @@ export const generationalChainData: GenerationalChainData = {
   ],
   links: [
     { from: 'abu-hanifa', to: 'shaybani', label: 'Taught', labelAr: 'علّم' },
-    { from: 'abu-hanifa', to: 'malik', label: 'Met in Medina', labelAr: 'التقى في المدينة' },
-    { from: 'malik', to: 'shafii', label: '9 years study', labelAr: '٩ سنوات دراسة' },
-    { from: 'shaybani', to: 'shafii', label: 'Studied Hanafi fiqh', labelAr: 'درس فقه الحنفية' },
-    { from: 'shafii', to: 'ahmad', label: '4 years study', labelAr: '٤ سنوات دراسة' },
+    { from: 'abu-hanifa', to: 'malik', label: 'Peers', labelAr: 'من أقرانه' },
+    { from: 'malik', to: 'shafii', label: "Received the Muwaṭṭa'", labelAr: 'حمل عنه الموطأ' },
+    { from: 'shaybani', to: 'shafii', label: 'A camel-load of knowledge', labelAr: 'حمل عنه وقر بعير' },
+    { from: 'shafii', to: 'ahmad', label: 'Narrated from him', labelAr: 'روى عنه' },
   ],
 };
 

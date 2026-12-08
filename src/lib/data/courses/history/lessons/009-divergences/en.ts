@@ -1,334 +1,120 @@
 /**
- * Islamic History - Lesson 009: Perspectives
- * نقاط الاختلاف
- * 
- * Where and why the 4 schools differ
+ * Islamic History - Lesson 009: Points of Divergence
+ * English content: authentic scene (al-Bukhārī 946), divergences and their causes read in Bidāyat al-Mujtahid and Raf' al-Malām
  */
 
-export const content = `# ⚖️ Scholarly Perspectives — آراء المَذَاهِب
+export const content = `# 🔀 Points of Divergence
 
-> **"إِذَا حَكَمَ الْحَاكِمُ فَاجْتَهَدَ ثُمَّ أَصَابَ فَلَهُ أَجْرَانِ، وَإِذَا حَكَمَ فَاجْتَهَدَ ثُمَّ أَخْطَأَ فَلَهُ أَجْرٌ"**
-> "When a judge strives to reach a ruling and is right, he has two rewards; when he strives and errs, he has one reward."
-> — **The Prophet ﷺ** [al-Bukhārī 7352, Muslim 1716]
+> Returning from the Battle of the Trench, the Prophet ﷺ said to his Companions: *"Let no one pray 'aṣr except at Banū Qurayẓa."* On the way, the time of 'aṣr came. Some said: *"We will not pray until we get there."* Others said: *"We will pray: that is not what he wanted from us."* This was mentioned to the Prophet ﷺ, *"and he did not blame any of them"*. (al-Bukhārī 946)
 
----
-
-## 📖 Introduction
-
-After seeing the **agreements** (90% of fiqh), let's now explore the **different perspectives** — these 10% that make the richness of the Islamic legal heritage.
-
-These differences are not **errors** or **divisions**. They are **legitimate interpretations** of the same texts, by sincere scholars.
+The same words, heard by the same Companions, and two understandings. The Prophet ﷺ accepted both. The imams' divergences were born in the same way. This lesson shows their causes.
 
 ---
 
-## 📿 Perspectives on Prayer
+## ⚖️ No Imam Deliberately Contradicts the Sunna
 
-### 1. Raising the Hands (Raf' al-Yadayn)
+Ibn Taymiyya lays down the principle: none of the recognised imams *"deliberately opposes the Messenger of Allah ﷺ in anything of his Sunna"*. But if one of them holds a view contrary to an authentic hadith, he necessarily has an excuse, and these excuses are of three kinds (*Raf' al-Malām*, vol. 1 p. 8-9):
 
-| School | Position |
-|--------|----------|
-| 🟢 **Hanafi** | Only at takbīrat al-iḥrām |
-| 🟡 **Maliki** | Only at takbīrat al-iḥrām |
-| 🔵 **Shafi'i** | At takbīr, at rukū', when rising from rukū' |
-| 🟣 **Hanbali** | At takbīr, at rukū', when rising from rukū' |
+| Excuse | In plain words |
+|--------|----------------|
+| 1️⃣ | He did not believe the Prophet ﷺ had said it |
+| 2️⃣ | He did not believe that this saying concerned this question |
+| 3️⃣ | He believed that this ruling had been abrogated |
 
-**Source of debate**: Several authentic hadiths mention raising hands at different moments. Schools prioritize different hadiths.
-
----
-
-### 2. Hand Position
-
-| School | Position |
-|--------|----------|
-| 🟢 **Hanafi** | Below the navel |
-| 🟡 **Maliki** | Arms at sides (basic position) |
-| 🔵 **Shafi'i** | On the chest |
-| 🟣 **Hanbali** | On the chest or below the navel |
-
-**Source of debate**: Different hadiths describe different positions. None is categorically stronger.
+The most frequent cause, he adds, is simple: *"the hadith had not reached him"*, for *"no one in the community has encompassed all the hadith of the Messenger of Allah ﷺ"* (*Raf' al-Malām*, vol. 1 p. 9).
 
 ---
 
-### 3. Reciting al-Fātiḥa Behind the Imam
+## ✋ Example 1: Does Touching a Woman Break Ablution?
 
-| School | Opinion |
-|--------|---------|
-| 🟢 **Hanafi** | Not required (imam recites for all) |
-| 🟡 **Maliki** | Recommended in silent prayers |
-| 🔵 **Shafi'i** | **Obligatory** in all prayers |
-| 🟣 **Hanbali** | Recommended |
+Ibn Rushd sets out three views (*Bidāyat al-Mujtahid*, vol. 1 p. 43-44):
 
-**Source of debate**: The hadith "No prayer without Fātiḥa" vs the verse "When the Quran is recited, listen."
+| View | Who |
+|------|-----|
+| Direct contact of the hand breaks ablution, with or without desire | Ash-Shāfi'ī and his disciples |
+| It breaks it if accompanied by desire | Mālik and most of his disciples |
+| It does not break it | Abū Ḥanīfa |
 
----
+*"And each has predecessors among the Companions."* The cause of the divergence, he explains, is a word of the Qur'an:
 
-### 4. The Qunūt
+> **﴿ أَوْ لَامَسْتُمُ النِّسَاءَ ﴾**
+>
+> *"or you have contacted women"*
+>
+> — **[An-Nisa : 43]**
 
-| School | Opinion |
-|--------|---------|
-| 🟢 **Hanafi** | In Witr only |
-| 🟡 **Maliki** | In Fajr (before rukū') |
-| 🔵 **Shafi'i** | In Fajr (after rukū') |
-| 🟣 **Hanbali** | In Witr only |
+*"The Arabs use this word sometimes for touching with the hand, sometimes as an allusion to marital relations."* Some retained the first meaning, others the second.
 
 ---
 
-### 5. Number of Rak'āt in Witr
+## 🐎 Example 2: Horse Meat
 
-| School | Opinion |
-|--------|---------|
-| 🟢 **Hanafi** | 3 rak'āt (continuous, with tashahhud in middle) |
-| 🟡 **Maliki** | 1 or 3 rak'āt |
-| 🔵 **Shafi'i** | 1, 3, 5, 7, 9 or 11 rak'āt |
-| 🟣 **Hanbali** | 1 or 3 rak'āt (preference for separation) |
+*"Mālik, Abū Ḥanīfa and others held it forbidden; ash-Shāfi'ī, Abū Yūsuf, Muḥammad [ibn al-Ḥasan] and others held it permissible."* (*Bidāyat al-Mujtahid*, vol. 3 p. 21-22)
 
----
+Note in passing: Abū Ḥanīfa's two great students did not follow their teacher on this question.
 
-## 🚿 Perspectives on Purification
+The cause: on one side, this verse, in which Allah mentions horses for riding and adornment, without speaking of eating them:
 
-### 1. Does Touching a Woman Invalidate Wuḍū'?
+> **﴿ وَالْخَيْلَ وَالْبِغَالَ وَالْحَمِيرَ لِتَرْكَبُوهَا وَزِينَةً ﴾**
+>
+> *"And [He created] the horses, mules and donkeys for you to ride and [as] adornment"*
+>
+> — **[An-Nahl : 8]**
 
-| School | Opinion | Proof |
-|--------|---------|-------|
-| 🟢 **Hanafi** | No | "Touching" in verse = metaphor |
-| 🟡 **Maliki** | If with desire | Intention distinguished |
-| 🔵 **Shafi'i** | **Yes** (all skin to skin contact) | Apparent meaning of verse |
-| 🟣 **Hanbali** | If with desire | Combination of proofs |
+On the other, the hadith of Jābir:
 
-**The debated verse**: "أَوْ لَامَسْتُمُ النِّسَاءَ" (Quran 4:43)
+> **« نَهَى يَوْمَ خَيْبَرَ عَنْ لُحُومِ الْحُمُرِ الأَهْلِيَّةِ وَأَذِنَ فِي لُحُومِ الْخَيْلِ »**
+>
+> *"On the day of Khaybar, he forbade the meat of domestic donkeys, and permitted the meat of horses."*
+>
+> — **[Muslim (1941)]**
 
----
-
-### 2. Wuḍū' with Nabīdh (Date Drink)
-
-| School | Opinion |
-|--------|---------|
-| 🟢 **Hanafi** | Permitted in necessity (old opinion) |
-| 🟡 **Maliki** | Not permitted |
-| 🔵 **Shafi'i** | Not permitted |
-| 🟣 **Hanbali** | Not permitted |
+Ibn Rushd gives his view: *"The permission of horse meat is explicit in the hadith of Jābir: it should not be opposed by an analogy or by an inference drawn from the verse."*
 
 ---
 
-### 3. Wiping Over Socks
+## 🤲 Effort Rewarded
 
-| School | Conditions |
-|--------|------------|
-| 🟢 **Hanafi** | Thick and opaque socks |
-| 🟡 **Maliki** | Leather only (khuff) |
-| 🔵 **Shafi'i** | Leather or thick socks |
-| 🟣 **Hanbali** | All socks, even thin ones |
+The Prophet ﷺ said:
 
----
+> **« إِذَا حَكَمَ الْحَاكِمُ فَاجْتَهَدَ ثُمَّ أَصَابَ فَلَهُ أَجْرَانِ، وَإِذَا حَكَمَ فَاجْتَهَدَ ثُمَّ أَخْطَأَ فَلَهُ أَجْرٌ »**
+>
+> *"When the judge judges after striving and is right, he has two rewards; when he judges after striving and errs, he has one reward."*
+>
+> — **[Al-Bukhari (7352), Muslim (1716)]**
 
-## 🌙 Perspectives on Fasting
-
-### 1. Gargling / Rinsing the Nose
-
-| School | Opinion |
-|--------|---------|
-| 🟢 **Hanafi** | Permitted, even deeply |
-| 🟡 **Maliki** | Permitted, avoid exaggeration |
-| 🔵 **Shafi'i** | Permitted but exaggerating is makrūh |
-| 🟣 **Hanbali** | Exaggerating is makrūh |
+This is why Mālik refused to impose his *Muwaṭṭa'* on everyone: *"The Companions disagreed on matters of detail, and each, in his own eyes, was right."* (adh-Dhahabī, *Siyar A'lām an-Nubalā'*, vol. 8 p. 98)
 
 ---
 
-### 2. Injection / IV Drip
+## 💭 Reflection
 
-| School | Contemporary Opinion |
-|--------|----------------------|
-| 🟢 **Hanafi** | Doesn't invalidate (if not nutritive) |
-| 🟡 **Maliki** | Doesn't invalidate (if not nutritive) |
-| 🔵 **Shafi'i** | Internal debate |
-| 🟣 **Hanbali** | Some say it invalidates |
+Ibn Rushd upholds the permission of horse meat, against Mālik's view, because the hadith is clear; Abū Yūsuf and Muḥammad do not follow Abū Ḥanīfa on this point. No one accused them of betraying their school: they were following the evidence. When you discover that a view other than yours has solid evidence, how do you react?
 
 ---
 
-### 3. Kohl (Eye Liner)
+## 📚 Summary
 
-| School | Opinion |
-|--------|---------|
-| 🟢 **Hanafi** | Doesn't invalidate |
-| 🟡 **Maliki** | Doesn't invalidate (makrūh if it descends) |
-| 🔵 **Shafi'i** | Doesn't invalidate |
-| 🟣 **Hanbali** | Makrūh, some say it invalidates |
-
----
-
-## 💰 Perspectives on Zakāt
-
-### 1. Zakāt on Women's Jewelry
-
-| School | Opinion |
-|--------|---------|
-| 🟢 **Hanafi** | **Obligatory** |
-| 🟡 **Maliki** | Not obligatory (personal use) |
-| 🔵 **Shafi'i** | Not obligatory (personal use) |
-| 🟣 **Hanbali** | Two opinions (tendency: obligatory) |
+| Point | Key takeaway | Source |
+|-------|--------------|--------|
+| 🏃 Banū Qurayẓa | Two understandings, neither blamed | al-Bukhārī 946 |
+| ⚖️ The excuses | No imam deliberately contradicts the Sunna; often, the hadith had not reached him | *Raf' al-Malām*, vol. 1 p. 8-9 |
+| ✋ Touching | A Qur'anic word with two meanings | *Bidāyat al-Mujtahid*, vol. 1 p. 43-44 |
+| 🐎 Horses | A verse and a hadith to reconcile | *Bidāyat al-Mujtahid*, vol. 3 p. 21-22 |
+| 🤲 Effort | Two rewards, or one | al-Bukhārī 7352, Muslim 1716 |
 
 ---
 
-### 2. Giving Zakāt in Cash
-
-| School | Opinion |
-|--------|---------|
-| 🟢 **Hanafi** | **Permitted** and sometimes preferable |
-| 🟡 **Maliki** | Not permitted (except necessity) |
-| 🔵 **Shafi'i** | Not permitted |
-| 🟣 **Hanbali** | Not permitted (except necessity) |
-
----
-
-## 🐄 Perspectives on Animals
-
-### 1. Eating Horse Meat
-
-| School | Opinion |
-|--------|---------|
-| 🟢 **Hanafi** | **Makrūh** (disliked) |
-| 🟡 **Maliki** | Makrūh |
-| 🔵 **Shafi'i** | **Ḥalāl** |
-| 🟣 **Hanbali** | Ḥalāl |
-
----
-
-### 2. Seafood (Other Than Fish)
-
-| School | Opinion |
-|--------|---------|
-| 🟢 **Hanafi** | Only **fish** is ḥalāl |
-| 🟡 **Maliki** | **All** seafood is ḥalāl |
-| 🔵 **Shafi'i** | All seafood is ḥalāl |
-| 🟣 **Hanbali** | Fish + what resembles fish |
-
----
-
-## 👨‍👩‍👧 Perspectives on Marriage
-
-### 1. Marriage Without Walī
-
-| School | Opinion |
-|--------|---------|
-| 🟢 **Hanafi** | Valid (if husband is suitable) |
-| 🟡 **Maliki** | **Invalid** |
-| 🔵 **Shafi'i** | **Invalid** |
-| 🟣 **Hanbali** | Invalid |
-
----
-
-### 2. Minimum Number of Witnesses
-
-| School | Opinion |
-|--------|---------|
-| 🟢 **Hanafi** | 2 men OR 1 man + 2 women |
-| 🟡 **Maliki** | 2 men required |
-| 🔵 **Shafi'i** | 2 men required |
-| 🟣 **Hanbali** | 2 men required |
-
----
-
-## 📊 Why These Different Perspectives?
-
-### 1. Textual Ambiguity
-
-The same Arabic word can have **multiple meanings**:
-
-| Word | Possible Meanings |
-|------|-------------------|
-| قُرُوء | Menstrual periods OR purity periods |
-| لامستم | Touch OR intimate relations |
-| الصعيد | Earth OR surface of the earth |
-
----
-
-### 2. Different Hadiths
-
-Sometimes, **authentic** hadiths seem to contradict:
-
-| Subject | Hadith A | Hadith B |
-|---------|----------|----------|
-| Raising hands | Ibn 'Umar: yes | Ibn Mas'ūd: no |
-| Reciting behind imam | "No prayer without Fātiḥa" | "When the Quran is recited, listen" |
-
----
-
-### 3. Methodological Priorities
-
-| Situation | Hanafi | Maliki | Shafi'i | Hanbali |
-|-----------|--------|--------|---------|---------|
-| Āḥād hadith vs General principle | Principle | 'Amal | Hadith | Hadith |
-| Weak hadith vs Ra'y | Ra'y | Case by case | Ra'y | Weak hadith |
-
----
-
-## 💡 The Wisdom of Plurality
-
-### 1. Flexibility for the Umma
-
-Every context finds an adapted answer. What is difficult in one madhhab may be easy in another.
-
-### 2. Proof of Honesty
-
-If the imams had copied each other, we would doubt their sincerity. Their **independent** perspectives prove their integrity.
-
-### 3. Intellectual Richness
-
-The debates **deepened** understanding of the texts and developed analytical tools.
-
----
-
-## ⚠️ Rules of Disagreement
-
-### What is Permitted
-
-- ✅ Following **one** madhhab consistently
-- ✅ Changing madhhab for a **valid reason**
-- ✅ Studying the proofs and following the strongest
-
-### What is Forbidden
-
-- ❌ Blameworthy **talfīq**: combining opinions to avoid any obligation
-- ❌ Criticizing other schools as **deviant**
-- ❌ Imposing your madhhab as **the only true one**
-
----
-
-## 📝 Summary
-
-| Aspect | Typical Difference |
-|--------|-------------------|
-| **Prayer** | Raising hands, hand position, Fātiḥa |
-| **Purification** | Touching a woman, wiping over socks |
-| **Fasting** | Injections, kohl |
-| **Zakāt** | Jewelry, cash payment |
-| **Food** | Horse, seafood |
-| **Marriage** | Walī, witnesses |
-
----
-
-## 🌟 Final Quote
-
-> "Whoever knows the different perspectives of the scholars has an expanded heart."
-> — **Qatāda** (Tābi'ī)
-
-> "Our opinion is correct with the possibility of error. The opinion of others is wrong with the possibility of being correct."
-> — **Al-Shāfi'ī**
-
----
-
-## 📚 Sources
+## 📚 Sources and References
 
 | Work | Author |
 |------|--------|
-| *Bidāyat al-Mujtahid* | Ibn Rushd |
-| *Al-Mughnī* | Ibn Qudāma |
-| *Al-Majmū'* | Al-Nawawī |
-| *Raḥmat al-Umma fī Ikhtilāf al-A'imma* | Al-Dimashqī |
+| **The Qur'an** — An-Nisa : 43; An-Nahl : 8 | — |
+| **Sahih Al-Bukhari** — no. 946 and 7352 | Imam Al-Bukhari |
+| **Sahih Muslim** — no. 1716 and 1941 | Imam Muslim |
+| **Bidāyat al-Mujtahid wa Nihāyat al-Muqtaṣid** — vol. 1 p. 43-44; vol. 3 p. 21-22 | Ibn Rushd (the grandson) |
+| **Raf' al-Malām 'an al-A'imma al-A'lām** — vol. 1 p. 8-9 | Ibn Taymiyya |
+| **Siyar A'lām an-Nubalā'** (ar-Risāla ed.) — vol. 8 p. 98 | adh-Dhahabī |
 
----
-
-**والله أعلم**
-
-**رَبِّ زِدْنِي عِلْمًا — "My Lord, increase me in knowledge"**
+> 💡 **Where do these words come from?** The scholars' words in this lesson were read in the books above, at the volumes and pages given. To go further, study these sources with a teacher: draw close to the scholars and trusted teachers of your town, and put your questions to them. ﴿ So ask the people of the message if you do not know ﴾ [An-Nahl : 43]
 `;

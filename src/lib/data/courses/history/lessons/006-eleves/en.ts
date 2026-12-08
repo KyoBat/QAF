@@ -1,403 +1,92 @@
 /**
  * Islamic History - Lesson 006: Their Students
- * تلاميذهم العظام
- * 
- * The disciples who carried the torch
+ * English content: authentic scene, biographies read in adh-Dhahabī's Siyar
  */
 
-export const content = `# 🎓 Their Students — تَلَامِيذُهُمُ العِظَامُ
+export const content = `# 🎓 Their Students
 
-> **"I am to you like a father to his children — I teach you."**
-> — **The Prophet ﷺ** (reported by Abū Dāwūd)
+> Abū Yūsuf relates: *"I was seeking knowledge, and I was poor. My father came and said to me: My son, do not linger with Abū Ḥanīfa: you need to earn a living. I chose to obey my father. Then Abū Ḥanīfa gave me a hundred dirhams and said: Stay in the circle; when these are spent, tell me. A few days later, he gave me another hundred."* (adh-Dhahabī, *Siyar A'lām an-Nubalā'*, vol. 8 p. 536)
 
----
-
-## 📖 Introduction
-
-The four imams have died. But their schools **still live**, 1200 years later.
-
-How is this possible?
-
-Thanks to their **students**: men who not only **preserved** their masters' teachings, but **enriched**, **codified**, and **transmitted** them to future generations.
-
-Without them, the four schools would not exist. They are the **invisible architects** of the fiqh we practice today.
+The teacher did not settle for teaching: he paid so that his student could stay. That student would become the judge of judges. This lesson presents those who carried the knowledge of the four imams.
 
 ---
 
-## 🟢 Students of Abū Ḥanīfa: The Companions of Kufa
+## 🟢 Abū Ḥanīfa's Students
 
-### The Context
+**Abū Yūsuf** (born 113): *"the imam, the mujtahid, the great scholar, the hadith scholar, the judge of judges"*. He attached himself to Abū Ḥanīfa and learned fiqh from him: *"he is the noblest of his students, and the most learned"*. He in turn trained imams, such as Muḥammad ibn al-Ḥasan (*Siyar*, vol. 8 p. 535-536).
 
-Abū Ḥanīfa **wrote almost nothing**. His teaching was oral, in discussion circles (*ḥalaqāt*) where questions were debated collectively.
+Yaḥyā ibn Ma'īn said: *"Among the people of opinion, I have seen no one firmer in hadith, with a better memory or a sounder transmission than Abū Yūsuf."* And Aḥmad ibn Ḥanbal: *"The first time I wrote hadith, I used to go to Abū Yūsuf."* (*Siyar*, vol. 8 p. 536-537)
 
-His students therefore played a crucial role: **codifying** what the master transmitted orally.
-
-### 🌟 Abū Yūsuf (113-182 AH / 731-798 CE)
-
-**Ya'qūb ibn Ibrāhīm al-Anṣārī**
-
-| Aspect | Detail |
-|--------|--------|
-| **Origin** | Kufa, poor family |
-| **Title** | Qāḍī al-Quḍāt (Chief Justice) |
-| **Time with master** | ~17 years |
-| **Position** | First Grand Qadi of the Abbasid empire |
-
-#### His Story
-
-<div class="scene-box">
-
-**💔 In Abū Ḥanīfa's Circle — Kufa, circa 140 AH**
-
-*Young Abū Yūsuf was so poor that he had to work to feed his family, often missing classes. Abū Ḥanīfa noticed his absence and inquired about him.*
-
-*When he learned the reason, the master summoned his student:*
-
-**🟢 Abū Ḥanīfa:** "Ya'qūb, I see great talent in you."
-
-**🟢 Abū Yūsuf:** "But I must work, O master. My family is hungry."
-
-**🟢 Abū Ḥanīfa:** "Devote yourself to study. I'll take care of your family."
-
-*From that day on, Abū Ḥanīfa supported Abū Yūsuf's family for 17 years. And his student became the first Grand Qadi of the empire.*
-
-</div>
-
-#### His Contributions
-
-- 📚 **Kitāb al-Kharāj**: Treatise on Islamic taxation, commissioned by the caliph
-- 📚 **Kitāb al-Āthār**: Compilation of legal opinions
-- 🏛️ **Institutionalization**: Made the Hanafi school the official law of the Abbasid State
-
-> "I studied with Abū Ḥanīfa for 17 years. I never saw him miss the night prayer."
-> — **Abū Yūsuf**
+**Muḥammad ibn al-Ḥasan ash-Shaybānī**: he took part of his fiqh from Abū Ḥanīfa, completed it with Abū Yūsuf, then became judge for Hārūn ar-Rashīd; he is the one ash-Shāfi'ī attended in Baghdad (*Siyar*, vol. 9 p. 134-135).
 
 ---
 
-### 🌟 Muḥammad ibn al-Ḥasan al-Shaybānī (132-189 AH / 749-805 CE)
+## 🟡 Mālik's Students
 
-**Muḥammad ibn al-Ḥasan al-Shaybānī**
+**'Abd ar-Raḥmān ibn al-Qāsim**: *"the scholar of Egypt and its mufti, companion of the imam Mālik"*. *"He had wealth, and he spent it on knowledge."* Al-Ḥārith ibn Miskīn heard him pray: *"O Allah, keep this world away from me, and keep me away from it."* (*Siyar*, vol. 9 p. 120-121)
 
-| Aspect | Detail |
-|--------|--------|
-| **Origin** | Wāsiṭ, then Kufa |
-| **Teachers** | Abū Ḥanīfa, Mālik ibn Anas |
-| **Distinction** | Also studied with Mālik for 3 years |
-| **Famous student** | Al-Shāfi'ī |
+**'Abd Allāh ibn Wahb** (born 125): *"the imam, shaykh al-islām, the ḥāfiẓ"*, who began seeking knowledge at seventeen (*Siyar*, vol. 9 p. 223). He relates: *"Ibn al-Qāsim and I went to Mālik for some ten-odd years: one year I would question Mālik; the following year, Ibn al-Qāsim would."* (from his nephew Aḥmad, *Siyar*, vol. 9 p. 121)
 
-#### His Exceptional Contribution
-
-Al-Shaybānī is the **true codifier** of the Hanafi school. He wrote what Abū Ḥanīfa taught orally.
-
-##### The "Books of Manifest Transmission" (الكتب ظاهرة الرواية)
-
-These six books form the **canonical foundation** of Hanafi fiqh:
-
-| Book | Content |
-|------|---------|
-| *Al-Mabsūṭ* (or *Al-Aṣl*) | The great comprehensive collection |
-| *Al-Jāmi' al-Ṣaghīr* | The small collection |
-| *Al-Jāmi' al-Kabīr* | The large collection of cases |
-| *Al-Siyar al-Ṣaghīr* | International law (small) |
-| *Al-Siyar al-Kabīr* | International law (large) |
-| *Al-Ziyādāt* | Supplement to the other books |
-
-> "I carried Abū Ḥanīfa's knowledge in jars (books)."
-> — **Al-Shaybānī**
-
-#### The Link with al-Shāfi'ī
-
-Al-Shaybānī was al-Shāfi'ī's **teacher** in Baghdad. The latter learned Iraqi fiqh from him:
-
-> "I loaded a camel with al-Shaybānī's books."
-> — **Al-Shāfi'ī**
+Two students sharing the questions, one year each: knowledge was also received in pairs.
 
 ---
 
-### 🌟 Zufar ibn al-Hudhayl (110-158 AH / 728-775 CE)
+## 🔵 Ash-Shāfi'ī's Students
 
-**Zufar ibn al-Hudhayl**
+**Al-Buwayṭī**: *"the imam, the great scholar, the master of jurists"*, companion of ash-Shāfi'ī, *"who stayed with him for a time, was trained by him and surpassed his peers"* (*Siyar*, vol. 12 p. 58-59). When ash-Shāfi'ī fell ill in Egypt, his students disputed his circle; he settled it: *"The circle belongs to al-Buwayṭī."* (from ar-Rabī', *Siyar*, vol. 12 p. 60)
 
-The most **logical** of Abū Ḥanīfa's students. Less famous but highly respected for his rigor in qiyās.
+Ar-Rabī' saw him again later, during the ordeal over the creation of the Qur'an: *"I saw him on a mule, a collar on his neck, shackles on his feet, and between the collar and the shackles a chain carrying a brick of forty raṭl. He was saying: Allah created the creatures by 'Be'; if that word were created, it would be as if a creature had been created by a creature… I will die in these irons of mine, so that people will come who know that men died for this cause in their irons."* (*Siyar*, vol. 12 p. 59)
 
-> "Zufar was the strongest among us in qiyās."
-> — **Abū Yūsuf**
+**Al-Muzanī** (born 175): *"the imam, the great scholar, the jurist of the community, the banner of the ascetics"*. Ash-Shāfi'ī said: *"Al-Muzanī is the defender of my school."* (*Siyar*, vol. 12 p. 492-493)
 
----
-
-## 🟡 Students of Mālik: The Transmitters of the Muwaṭṭa'
-
-### The Context
-
-Mālik taught in the **Prophet's Mosque ﷺ** in Medina. Students came from all over the world to listen and copy his *Muwaṭṭa'*.
-
-There are over **1000 different transmitters** of the Muwaṭṭa'!
-
-### 🌟 Ibn al-Qāsim (128-191 AH / 745-806 CE)
-
-**'Abd al-Raḥmān ibn al-Qāsim al-Miṣrī**
-
-| Aspect | Detail |
-|--------|--------|
-| **Origin** | Egypt |
-| **Time with master** | ~20 years |
-| **Major work** | *Al-Mudawwana* (transmitted by Saḥnūn) |
-| **Status** | Principal source of Maliki school |
-
-#### His Contribution
-
-Ibn al-Qāsim lived in Medina near Mālik for 20 years. He **memorized** Mālik's answers to thousands of questions.
-
-These answers were compiled by Saḥnūn into **Al-Mudawwana**, which became the **main reference** of Maliki fiqh:
-
-> "Whoever wants to know Mālik's school must study the Mudawwana."
-> — Maliki scholars
+**Ar-Rabī' ibn Sulaymān al-Murādī** (born around 174): *"companion of the imam ash-Shāfi'ī and transmitter of his knowledge"*, chief of the muezzins of the great mosque of Fusṭāṭ (*Siyar*, vol. 12 p. 587). Adh-Dhahabī takes the opportunity to correct a widespread story: *"What is reported, that ash-Shāfi'ī sent him to Baghdad with a letter for Aḥmad ibn Ḥanbal, is not authentic."* (*Siyar*, vol. 12 p. 587-588)
 
 ---
 
-### 🌟 Saḥnūn (160-240 AH / 776-854 CE)
+## 🟣 Aḥmad's Students
 
-**'Abd al-Salām ibn Sa'īd al-Tanūkhī — Saḥnūn**
+**Ṣāliḥ**, his elder son: *"the imam, the hadith scholar, the ḥāfiẓ, the jurist"*, judge of Isfahan, who *"heard from his father and learned fiqh from him"* (*Siyar*, vol. 12 p. 529).
 
-| Aspect | Detail |
-|--------|--------|
-| **Origin** | Ifrīqiya (modern Tunisia) |
-| **Main teacher** | Ibn al-Qāsim |
-| **Work** | *Al-Mudawwana al-Kubrā* |
-| **Position** | Chief Judge of Kairouan |
+**'Abd Allāh**, his younger son (born 213): *"the imam, the ḥāfiẓ, the critic, the hadith scholar of Baghdad"*. He narrated from his father *"a great deal, including the whole Musnad"* (*Siyar*, vol. 13 p. 516-517).
 
-#### His Contribution
-
-Saḥnūn never met Mālik directly. But he:
-- Traveled to Egypt to study with Ibn al-Qāsim
-- **Organized and edited** Ibn al-Qāsim's responses
-- Created **Al-Mudawwana**, an encyclopedia in 20+ volumes
-
-**Al-Mudawwana** covers all areas of fiqh and remains **the reference** for the Maliki school to this day.
+**Abū Dāwūd as-Sijistānī** collected his answers in the *Masā'il al-Imām Aḥmad*, quoted in the lesson "The Methods of the Imams".
 
 ---
 
-### 🌟 Ashhab ibn 'Abd al-'Azīz (145-204 AH / 762-820 CE)
+## 📊 At a Glance
 
-**Ashhab ibn 'Abd al-'Azīz**
-
-Egyptian, contemporary of Ibn al-Qāsim. His opinions are often cited as **alternatives** in the Maliki school.
-
----
-
-### 🌟 Ibn Wahb (125-197 AH / 743-813 CE)
-
-**'Abdullāh ibn Wahb**
-
-Egyptian, author of *Al-Jāmi'* and *Al-Muwaffaqiyyāt*. Known for combining Maliki fiqh and hadith.
+| Imam | Students presented here | Source |
+|------|-------------------------|--------|
+| 🟢 Abū Ḥanīfa | Abū Yūsuf, Muḥammad ibn al-Ḥasan | *Siyar*, vol. 8 p. 535-537; vol. 9 p. 134-135 |
+| 🟡 Mālik | Ibn al-Qāsim, Ibn Wahb | *Siyar*, vol. 9 p. 120-121 and 223 |
+| 🔵 Ash-Shāfi'ī | Al-Buwayṭī, al-Muzanī, ar-Rabī' | *Siyar*, vol. 12 p. 58-60, 492-493 and 587-588 |
+| 🟣 Aḥmad | Ṣāliḥ, 'Abd Allāh | *Siyar*, vol. 12 p. 529; vol. 13 p. 516-517 |
 
 ---
 
-## 🔵 Students of al-Shāfi'ī: The Old and New School
+## 💭 Reflection
 
-### The Particular Context
-
-Al-Shāfi'ī had **two schools**:
-- **The Baghdad school** (al-madhhab al-qadīm — the old)
-- **The Egyptian school** (al-madhhab al-jadīd — the new)
-
-His students are therefore distributed between these two periods.
-
-### 🌟 Al-Rabī' ibn Sulaymān al-Murādī (174-270 AH / 790-884 CE)
-
-**Al-Rabī' ibn Sulaymān al-Murādī**
-
-| Aspect | Detail |
-|--------|--------|
-| **Origin** | Egypt |
-| **Position** | Muezzin of Fusṭāṭ mosque |
-| **Role** | Principal transmitter of the "new school" |
-
-#### His Crucial Contribution
-
-Al-Rabī' is the **main transmitter** of al-Shāfi'ī's Egyptian works:
-
-| Transmitted Work | Content |
-|------------------|---------|
-| *Al-Umm* | "The Mother" — fiqh encyclopedia |
-| *Al-Risāla* | Treatise on uṣūl al-fiqh |
-| *Ikhtilāf al-Ḥadīth* | Resolution of contradictory hadiths |
-
-Without al-Rabī', we would not have al-Shāfi'ī's books.
+Abū Ḥanīfa paid for Abū Yūsuf's studies; ash-Shāfi'ī entrusted his circle to al-Buwayṭī; Aḥmad passed his entire *Musnad* on to his son. A scholar is measured not only by what he knows, but by those he trains. To whom are you passing on what you have learned?
 
 ---
 
-### 🌟 Al-Muzanī (175-264 AH / 791-878 CE)
+## 📚 Summary
 
-**Ismā'īl ibn Yaḥyā al-Muzanī**
-
-| Aspect | Detail |
-|--------|--------|
-| **Origin** | Egypt |
-| **Title** | "Nāṣir al-Madhhab" (Defender of the school) |
-| **Work** | *Al-Mukhtaṣar* (The Summary) |
-
-#### The Most Brilliant
-
-Al-Shāfi'ī himself said of him:
-
-> "Al-Muzanī is the defender of my school."
-
-His *Mukhtaṣar* is a **masterful summary** of Shafi'i fiqh, becoming the basis for many later commentaries.
+| Point | Key takeaway |
+|-------|--------------|
+| 🟢 Abū Yūsuf | Supported by Abū Ḥanīfa, became judge of judges; Aḥmad began hadith with him |
+| 🟡 Ibn al-Qāsim and Ibn Wahb | Some ten years with Mālik, sharing the questions |
+| 🔵 Al-Buwayṭī | Heir to ash-Shāfi'ī's circle, faithful unto death in his irons |
+| 🟣 'Abd Allāh ibn Aḥmad | Transmitted his father's *Musnad* |
+| 🔍 Checking | "Ash-Shāfi'ī's letter to Aḥmad" carried by ar-Rabī' is not authentic (adh-Dhahabī) |
 
 ---
 
-### 🌟 Al-Buwayṭī (?-231 AH / ?-846 CE)
-
-**Yūsuf ibn Yaḥyā al-Buwayṭī**
-
-The student **closest** to al-Shāfi'ī in Egypt. He succeeded him as head of the study circle.
-
-**His martyrdom**: During the *Miḥna*, he refused to say the Quran was created. He died **in chains** in a Baghdad prison, tried like his fellow student Aḥmad ibn Ḥanbal, who, unlike him, was released.
-
----
-
-### 🌟 The Iraqi Students (Old School)
-
-| Student | Distinction |
-|---------|-------------|
-| **Al-Za'farānī** | Principal transmitter of the qadīm |
-| **Al-Karābīsī** | Excellent in hadith |
-| **Aḥmad ibn Ḥanbal** | Studied fiqh with al-Shāfi'ī! |
-
----
-
-## 🟣 Students of Aḥmad: The Sons and Transmitters
-
-### The Context
-
-Aḥmad ibn Ḥanbal was **reluctant to have his opinions written down**:
-
-> "Don't write down my words. You might use them to stop searching."
-
-His students therefore compiled his opinions **despite his reservations**, creating a school with many internal variations.
-
-### 🌟 Ṣāliḥ ibn Aḥmad (203-266 AH / 818-880 CE)
-
-**Ṣāliḥ ibn Aḥmad ibn Ḥanbal**
-
-| Aspect | Detail |
-|--------|--------|
-| **Relationship** | Aḥmad's eldest son |
-| **Position** | Judge in several cities |
-| **Work** | *Al-Masā'il* (questions asked to his father) |
-
-Ṣāliḥ asked his father **hundreds of questions** and compiled the answers.
-
----
-
-### 🌟 'Abdullāh ibn Aḥmad (213-290 AH / 828-903 CE)
-
-**'Abdullāh ibn Aḥmad ibn Ḥanbal**
-
-| Aspect | Detail |
-|--------|--------|
-| **Relationship** | Aḥmad's second son |
-| **Major work** | Final edition of the *Musnad* |
-
-'Abdullāh **completed and edited** his father's *Musnad*, adding hadiths and organizing the collection.
-
----
-
-### 🌟 Abū Bakr al-Khallāl (234-311 AH / 848-923 CE)
-
-**Aḥmad ibn Muḥammad al-Khallāl**
-
-| Aspect | Detail |
-|--------|--------|
-| **Origin** | Baghdad |
-| **Mission** | Compile ALL of Aḥmad's opinions |
-| **Work** | *Al-Jāmi' li-'Ulūm al-Imām Aḥmad* |
-
-#### The Great Compiler
-
-Al-Khallāl spent **20 years** traveling and questioning everyone who had studied with Aḥmad. He compiled:
-- The *Masā'il* of Ṣāliḥ and 'Abdullāh
-- The *Masā'il* of other students
-- Oral traditions
-
-His *Jāmi'* is the **fundamental source** for knowing Aḥmad's opinions.
-
----
-
-### 🌟 Abū Dāwūd al-Sijistānī (202-275 AH / 817-889 CE)
-
-**Sulaymān ibn al-Ash'ath al-Sijistānī**
-
-Yes, the author of *Sunan* Abū Dāwūd! He was Aḥmad's student and also compiled *Masā'il*.
-
----
-
-## 📊 Summary Table
-
-| Imam | Principal Student | Foundational Work | Role |
-|------|-------------------|-------------------|------|
-| 🟢 Abū Ḥanīfa | Al-Shaybānī | The 6 Books of Manifest Transmission | Codifier |
-| 🟡 Mālik | Ibn al-Qāsim / Saḥnūn | Al-Mudawwana | Transmitter |
-| 🔵 Al-Shāfi'ī | Al-Rabī' / Al-Muzanī | Al-Umm / Al-Mukhtaṣar | Editor & Summarizer |
-| 🟣 Aḥmad | Al-Khallāl | Al-Jāmi' | Compiler |
-
----
-
-## 🔗 Links Between Schools
-
-### The Knowledge Network
-
-The students were not **confined** to their schools. They often studied with teachers from other madhhabs:
-
-<!-- CHAIN -->
-
-This network shows that the **schools are not islands** but branches of the same tree.
-
----
-
-## 💡 Lessons from this Transmission
-
-### 1. Fidelity
-
-The students **preserved** the teachings without distorting them, even when they had their own opinions.
-
-### 2. Enrichment
-
-They also **developed** the school, answering questions the master hadn't addressed.
-
-### 3. Humility
-
-Despite their own knowledge, they always attributed the science to their masters:
-
-> "All the good I say comes from Mālik. My errors are my own."
-> — **Ibn al-Qāsim**
-
----
-
-## 📝 Summary
-
-| School | The Problem | The Solution |
-|--------|-------------|--------------|
-| 🟢 Hanafi | Abū Ḥanīfa wrote nothing | Al-Shaybānī codified everything |
-| 🟡 Maliki | Mālik wrote little fiqh | Ibn al-Qāsim / Saḥnūn compiled |
-| 🔵 Shafi'i | Al-Shāfi'ī changed his views | Al-Rabī' preserved the new |
-| 🟣 Hanbali | Aḥmad refused writing | Al-Khallāl gathered everything |
-
----
-
-## 📚 Sources
+## 📚 Sources and References
 
 | Work | Author |
 |------|--------|
-| *Tārīkh Baghdād* | Al-Khaṭīb al-Baghdādī |
-| *Ṭabaqāt al-Fuqahā'* | Al-Shīrāzī |
-| *Tartīb al-Madārik* | Al-Qāḍī 'Iyāḍ (Maliki) |
-| *Al-Manāqib* | Ibn al-Jawzī (Hanbali) |
+| **Siyar A'lām an-Nubalā'** (ar-Risāla ed.) — vol. 8 p. 535-537; vol. 9 p. 120-121, 134-135 and 223; vol. 12 p. 58-60, 492-493, 529 and 587-588; vol. 13 p. 516-517 | adh-Dhahabī |
 
----
-
-**والله أعلم**
-
-**رَبِّ زِدْنِي عِلْمًا — "My Lord, increase me in knowledge"**
+> 💡 **Where do these words come from?** The scholars' words in this lesson were read in the book above, at the volumes and pages given. To go further, study these sources with a teacher: draw close to the scholars and trusted teachers of your town, and put your questions to them. ﴿ So ask the people of the message if you do not know ﴾ [An-Nahl : 43]
 `;

@@ -1,307 +1,111 @@
 /**
- * Histoire Islamique - Leçon 005 : Leurs Méthodes
- * مناهجهم في الاستنباط
- * 
- * Comment chaque imam dérivait les règles juridiques
+ * Histoire Islamique - Leçon 005 : Les Méthodes des Imams
+ * Contenu en français : scène authentique, paroles lues dans le Siyar, les Masā'il d'Aḥmad et la Muqaddima
  */
 
-export const content = `# 📐 مَنَاهِجُهُمْ فِي الاسْتِنْبَاطِ — Leurs Méthodes
+export const content = `# 🧭 Les Méthodes des Imams
 
-> **« إِذَا صَحَّ الْحَدِيثُ فَهُوَ مَذْهَبِي »**
-> 
-> "Si le hadith est authentique, c'est mon école."
-> — **Les Quatre Imams** (chacun l'a dit à sa manière)
+> Mālik raconte : *« Abū Ja'far al-Manṣūr vint chez nous en l'an 150 et me dit : Mālik, tes cheveux blancs se sont multipliés ! Je répondis : Oui, Commandeur des croyants ; celui sur qui passent les années voit ses cheveux blanchir. Il me dit : Pourquoi te vois-je t'appuyer, parmi tous les Compagnons, sur l'avis d'Ibn 'Umar ? Je répondis : Il fut le dernier des Compagnons à rester parmi nous ; les gens eurent besoin de lui, l'interrogèrent, et s'attachèrent à son avis. »* (adh-Dhahabī, *Siyar A'lām an-Nubalā'*, t. 8 p. 112)
 
----
-
-## 📖 Introduction
-
-Pourquoi avons-nous **quatre écoles** et non une seule ? Pourquoi un hanafite prie-t-il différemment d'un malikite sur certains points ?
-
-La réponse réside dans la **méthodologie** : chaque imam avait une approche différente pour extraire les règles (*istinbāṭ*) du Coran et de la Sunnah.
-
-Cette leçon vous dévoile les **secrets méthodologiques** des quatre écoles.
+Le calife pose une question de méthode : pourquoi tel Compagnon plutôt qu'un autre ? Et l'imam répond par l'histoire de sa ville. Chaque imam avait ainsi ses raisons, qu'il savait expliquer. Cette leçon les présente.
 
 ---
 
-## 📚 Les Sources Communes
+## 📖 Au Sommet : Allah et Son Messager
 
-Avant d'explorer les différences, rappelons ce sur quoi **tous les imams s'accordent** :
-
-### Les Sources Primaires
-
-| Source | Statut | Description |
-|--------|--------|-------------|
-| 🕋 **Le Coran** | Obligatoire | Parole d'Allah, source suprême |
-| 📜 **La Sunnah** | Obligatoire | Paroles, actes et approbations du Prophète ﷺ |
-| 👥 **L'Ijmā'** | Obligatoire | Consensus des savants sur une question |
-| 🔄 **Le Qiyās** | Accepté par tous | Raisonnement analogique |
-
-Les différences de points de vue ne portent **jamais** sur ces sources, mais sur :
-- Comment les **hiérarchiser** en cas de conflit apparent
-- Comment les **interpréter**
-- Quelles **sources secondaires** utiliser
-
----
-
-## 🟢 La Méthode Hanafite : L'École du Ra'y
-
-### Le Fondateur
-**Abū Ḥanīfa al-Nu'mān** (80-150 H) — Koufa, Irak
-
-### Le Contexte
-Koufa était loin de Médine. Abū Ḥanīfa avait moins accès aux hadiths que Mālik, mais il devait répondre à des **questions nouvelles** dans une société cosmopolite.
-
-### Les Principes Clés
-
-#### 1. L'Istihsān (الاستحسان) — La Préférence Juridique
-
-Quand le qiyās strict mène à un résultat **injuste ou impraticable**, le juriste peut préférer une autre règle plus équitable.
-
-> **Exemple** : Par qiyās, le contrat de fabrication (*istisnā'*) serait interdit car on vend ce qui n'existe pas encore. Mais par istihsān, il est permis car les gens en ont besoin.
-
-#### 2. L'Urf (العرف) — La Coutume Locale
-
-Les coutumes locales **non contraires à la Sharī'a** peuvent devenir source de droit.
-
-> **Exemple** : Si dans une région, le prix de la dot est habituellement payé en deux fois, c'est accepté même sans accord explicite.
-
-#### 3. La Priorité à la Raison Pratique
-
-Face à un hadith isolé (*āḥād*) qui contredit un **principe général du Coran** ou la **logique juridique**, les hanafites peuvent privilégier le principe.
-
-### Le Cercle de Koufa
-
-Abū Ḥanīfa ne travaillait pas seul. Il avait un **conseil de 40 savants** qui débattaient chaque question :
-
-> « Nous discutions la question parfois pendant un mois avant de la trancher. »
-> — **Abū Yūsuf**, élève d'Abū Ḥanīfa
-
-### Schéma de la Méthode Hanafite
-
-<!-- METHOD:hanafi -->
-
----
-
-## 🟡 La Méthode Malikite : L'École de l'Athar
-
-### Le Fondateur
-**Mālik ibn Anas** (93-179 H) — Médine
-
-### Le Contexte
-Médine était la ville du Prophète ﷺ. Les descendants des Compagnons y vivaient encore. Pour Mālik, la **pratique vivante de Médine** était une preuve en soi.
-
-### Les Principes Clés
-
-#### 1. 'Amal Ahl al-Madīna (عمل أهل المدينة) — La Pratique des Médinois
-
-Si les habitants de Médine pratiquent quelque chose **de génération en génération**, c'est une preuve aussi forte qu'un hadith.
-
-> **Exemple** : dans l'iqāma, Mālik ne dit « قد قامت الصلاة » qu'une seule fois, comme on le faisait à Médine, alors que les hanafites et d'autres la répètent deux fois en s'appuyant sur d'autres hadiths. Mālik suit la pratique médinoise.
-
-**Raisonnement** : Des milliers de personnes ont vu le Prophète ﷺ prier. Cette transmission collective est plus fiable qu'un hadith isolé.
-
-#### 2. Al-Maṣlaḥa al-Mursala (المصلحة المرسلة) — L'Intérêt Public
-
-Quand aucun texte ne tranche, le juriste peut légiférer selon l'**intérêt général** de la communauté.
-
-> **Exemple** : Mālik permit au calife d'imposer des taxes supplémentaires en cas de besoin de l'État, même sans texte explicite.
-
-#### 3. Sadd al-Dharā'i' (سد الذرائع) — Bloquer les Prétextes
-
-Interdire ce qui est **licite en soi** mais qui mène probablement à l'illicite.
-
-> **Exemple** : Interdire la vente de raisins à quelqu'un qui va probablement en faire du vin.
-
-#### 4. Le Hadith Mursal
-
-Mālik accepte les hadiths où un Tābi'ī rapporte directement du Prophète ﷺ sans mentionner le Compagnon intermédiaire, **si** la pratique de Médine le confirme.
-
-### Schéma de la Méthode Malikite
-
-<!-- METHOD:maliki -->
-
----
-
-## 🔵 La Méthode Shafi'ite : L'École de la Synthèse
-
-### Le Fondateur
-**Muḥammad ibn Idrīs al-Shāfi'ī** (150-204 H) — La Mecque → Médine → Bagdad → Égypte
-
-### Le Contexte
-Al-Shāfi'ī a étudié avec **Mālik** (Médine) et **al-Shaybānī** (Koufa). Il a **synthétisé** les deux approches et créé la science des **Uṣūl al-Fiqh** (fondements du droit).
-
-### Les Principes Clés
-
-#### 1. La Risāla : Le Premier Livre d'Uṣūl
-
-Al-Shāfi'ī est le premier à avoir écrit un traité systématique sur la **méthodologie juridique**. Sa *Risāla* pose des règles claires.
-
-#### 2. La Primauté du Texte
-
-> « Aucun homme ne peut dire 'ceci est ḥalāl et ceci est ḥarām' sauf sur la base d'un savoir. Et ce savoir, c'est le Coran et la Sunnah. »
-> — **Al-Shāfi'ī**
-
-Contrairement aux hanafites, al-Shāfi'ī donne au **hadith āḥād authentique** une autorité quasi-égale au Coran.
-
-#### 3. Rejet de l'Istihsān
-
-Al-Shāfi'ī a vivement critiqué l'istihsān hanafite :
-
-> « مَنِ اسْتَحْسَنَ فَقَدْ شَرَّعَ »
-> "Celui qui pratique l'istihsān a légiféré [de lui-même]."
-
-Pour lui, le qiyās doit être appliqué rigoureusement, sans exceptions subjectives.
-
-#### 4. Rejet du 'Amal Ahl al-Madīna
-
-Al-Shāfi'ī n'acceptait pas que la pratique de Médine prime sur un hadith authentique :
-
-> « Les Médinois sont des hommes, et nous sommes des hommes. »
-
-#### 5. Les Deux Écoles : Ancienne et Nouvelle
-
-Al-Shāfi'ī a révisé beaucoup de ses avis après son installation en Égypte :
-- **Al-Madhhab al-Qadīm** (l'ancienne école) — Bagdad
-- **Al-Madhhab al-Jadīd** (la nouvelle école) — Égypte
-
-Les shafi'ites suivent généralement la nouvelle école.
-
-### Schéma de la Méthode Shafi'ite
-
-<!-- METHOD:shafii -->
-
----
-
-## 🟣 La Méthode Hanbalite : L'École du Hadith
-
-### Le Fondateur
-**Aḥmad ibn Ḥanbal** (164-241 H) — Bagdad
-
-### Le Contexte
-Aḥmad était avant tout un **muḥaddith** (spécialiste du hadith). Il a compilé le *Musnad*, l'une des plus grandes collections de hadiths (plus de 27 000).
-
-### Les Principes Clés
-
-#### 1. La Primauté Absolue du Hadith
-
-> « لَا تُقَلِّدْنِي وَلَا تُقَلِّدْ مَالِكًا وَلَا الشَّافِعِيَّ، وَخُذِ الْعِلْمَ مِنْ حَيْثُ أَخَذُوا »
-> 
-> "Ne m'imite pas, n'imite pas Mālik ni al-Shāfi'ī. Prends la science d'où ils l'ont prise."
-> — **Imam Aḥmad**
-
-Pour Aḥmad, même un hadith **faible** (*ḍa'īf*) est préférable à l'opinion pure (*ra'y*).
-
-#### 2. L'Élargissement des Sources de Hadith
-
-Aḥmad acceptait :
-- Les hadiths **mursal** (où le Compagnon n'est pas mentionné)
-- Les hadiths **ḍa'īf** (faibles) — mais seulement en l'absence de tout autre texte
-- Les **avis des Compagnons**, traités presque comme des hadiths
-
-#### 3. La Méfiance envers le Qiyās
-
-Aḥmad utilisait le qiyās, mais avec **réticence** :
-
-> « Je n'ai jamais vu quelqu'un qui pratique le qiyās sans tomber dans l'erreur. »
-
-Il préférait s'abstenir de répondre plutôt que de recourir au raisonnement.
-
-#### 4. Les Multiples Avis
-
-Aḥmad avait souvent **plusieurs avis** sur une même question, car il suivait différents hadiths sans trancher définitivement.
-
-Ses élèves ont compilé ces avis, créant une école avec **beaucoup de flexibilité interne**.
-
-### Schéma de la Méthode Hanbalite
-
-<!-- METHOD:hanbali -->
-
----
-
-## 📊 Tableau Comparatif
-
-| Critère | 🟢 Hanafite | 🟡 Malikite | 🔵 Shafi'ite | 🟣 Hanbalite |
-|---------|-------------|-------------|--------------|--------------|
-| **Orientation** | Ra'y (raison) | Athar (tradition) | Synthèse | Hadith pur |
-| **Hadith āḥād** | Conditions strictes | Accepté si confirmé | Pleine autorité | Pleine autorité |
-| **Hadith ḍa'īf** | Rejeté | Selon le cas | Rejeté | Préféré au ra'y |
-| **'Amal Ahl al-Madīna** | Non | Oui (prioritaire) | Non | Non |
-| **Istihsān** | Oui | Oui (limité) | Non | Très limité |
-| **Maṣlaḥa Mursala** | Limité | Oui | Limité | Non |
-| **Qiyās** | Fréquent | Modéré | Strict | Réticent |
-
----
-
-## 🔍 Exemples Pratiques
-
-### Exemple 1 : Toucher une femme annule-t-il le wuḍū' ?
-
-**Le verset** : *« أَوْ لَامَسْتُمُ النِّسَاءَ »* (ou si vous avez touché les femmes — 4:43)
-
-| École | Avis | Raisonnement |
-|-------|------|--------------|
-| 🟢 Hanafite | Non | "Toucher" ici signifie rapports intimes (métaphore) |
-| 🟡 Malikite | Si avec désir | Distinction selon l'intention |
-| 🔵 Shafi'ite | Oui (tout contact) | Sens apparent du verset |
-| 🟣 Hanbalite | Si avec désir | Hadith de 'Ā'isha combiné au verset |
-
-### Exemple 2 : La récitation de la Fātiḥa derrière l'imam
-
-| École | Avis | Raisonnement |
-|-------|------|--------------|
-| 🟢 Hanafite | Non | L'imam récite pour tous |
-| 🟡 Malikite | Recommandé (prières silencieuses) | Pratique de Médine |
-| 🔵 Shafi'ite | Obligatoire | Hadith : "Pas de prière sans Fātiḥa" |
-| 🟣 Hanbalite | Recommandé | Combinaison des hadiths |
-
----
-
-## 💡 La Sagesse des Différences
-
-Ces différences de points de vue ne sont pas des **défauts** mais des **richesses** :
-
-### 1. Flexibilité pour la Umma
-Chaque contexte (temps, lieu, situation) peut trouver une réponse adaptée.
-
-### 2. Preuve d'Authenticité
-Si les imams avaient tous copié les uns les autres, on pourrait douter. Leurs différences de points de vue **indépendantes** prouvent leur honnêteté intellectuelle.
-
-### 3. Profondeur du Fiqh
-Les débats entre écoles ont **approfondi** la compréhension des textes.
-
-> « إِذَا حَكَمَ الْحَاكِمُ فَاجْتَهَدَ ثُمَّ أَصَابَ فَلَهُ أَجْرَانِ، وَإِذَا حَكَمَ فَاجْتَهَدَ ثُمَّ أَخْطَأَ فَلَهُ أَجْرٌ »
-> « Si le juge fait l'effort d'interprétation et tombe juste, il a deux récompenses ; s'il se trompe, il a une récompense. » — [al-Bukhārī 7352]
+> **﴿ فَإِنْ تَنَازَعْتُمْ فِي شَيْءٍ فَرُدُّوهُ إِلَى اللَّهِ وَالرَّسُولِ ﴾**
 >
-> *La parole « اخْتِلَافُ أُمَّتِي رَحْمَةٌ » n'a pas de chaîne connue : on ne l'attribue pas au Prophète ﷺ.*
+> *« Puis, si vous vous disputez en quoi que ce soit, renvoyez-le à Allah et au Messager »*
+>
+> — **[An-Nisa : 59]**
+
+Avant de voir ce qui les distingue, écoute ce qui les unit. Chacun a placé la parole du Prophète ﷺ au-dessus de la sienne :
+
+| Imam | Sa parole | Source |
+|------|-----------|--------|
+| 🟡 **Mālik** | *« Chacun peut être suivi ou délaissé dans ce qu'il dit, sauf celui qui repose dans cette tombe ﷺ. »* | *Siyar*, t. 8 p. 93 |
+| 🔵 **Ash-Shāfi'ī** | *« Quel ciel m'abriterait, quelle terre me porterait, si je rapportais du Messager d'Allah ﷺ un hadith sans m'y conformer ? »* (d'après ar-Rabī') | *Siyar*, t. 10 p. 35 |
+| 🔵 **Ash-Shāfi'ī** | *« Tout hadith du Prophète ﷺ est mon avis, même si vous ne l'avez pas entendu de moi. »* (d'après Abū Thawr) | *Siyar*, t. 10 p. 35 |
+| 🟣 **Aḥmad** | *« Le suivi, c'est que l'homme suive ce qui vient du Prophète ﷺ et de ses Compagnons ; après cela, pour les Successeurs, il a le choix. »* | Abū Dāwūd, *Masā'il al-Imām Aḥmad*, n° 1789, p. 368 |
 
 ---
 
-## 📝 Résumé
+## 🟢 Abū Ḥanīfa : la Finesse du Raisonnement
 
-| École | Mot-clé | Force | Risque |
-|-------|---------|-------|--------|
-| 🟢 Hanafite | Ra'y | Adaptabilité | Éloignement du texte |
-| 🟡 Malikite | Tradition vivante | Continuité | Localisme |
-| 🔵 Shafi'ite | Rigueur textuelle | Clarté | Rigidité |
-| 🟣 Hanbalite | Hadith | Fidélité | Littéralisme |
+Adh-Dhahabī le dit sans détour : *« Quant au fiqh et à la finesse dans l'opinion et ses subtilités, c'est à lui qu'on aboutit ; les gens dépendent de lui en cela. »* (*Siyar*, t. 6 p. 392)
 
-Chaque école a ses forces et ses garde-fous. **Aucune n'est supérieure** aux autres — elles sont complémentaires.
+Ses contemporains le confirment :
+
+- Ḥafṣ ibn Ghiyāth : *« La parole d'Abū Ḥanīfa en fiqh est plus fine qu'un cheveu ; seul l'ignorant la critique. »* (*Siyar*, t. 6 p. 403)
+- Yaḥyā al-Qaṭṭān : *« Nous ne mentirons pas à Allah : nous n'avons rien entendu de meilleur que l'avis d'Abū Ḥanīfa, et nous avons adopté la plupart de ses avis. »* (*Siyar*, t. 6 p. 402)
+
+Mais ce maître de l'analogie en connaissait les limites. Wakī' l'entendit dire : *« Uriner dans la mosquée vaut mieux que certaines analogies. »* (*Siyar*, t. 6 p. 401). Et pour le hadith, il était exigeant : *« L'homme ne doit rapporter que ce qu'il a retenu par cœur depuis le moment où il l'a entendu »* (d'après Abū Yūsuf, *Siyar*, t. 6 p. 401).
 
 ---
 
-## 📚 Sources
+## 🟡 Mālik : la Pratique de Médine
+
+Ibn Khaldūn explique que Mālik avait une source de plus que les autres : la pratique des gens de Médine. Ce que les Médinois faisaient ou laissaient ensemble, ils le tenaient de ceux qui les avaient précédés, et ainsi jusqu'à la génération qui avait vu le Prophète ﷺ agir (*al-Muqaddima*, t. 1 p. 565). D'où sa réponse au calife sur Ibn 'Umar, le dernier Compagnon de Médine.
+
+L'autre trait de sa méthode : oser ne pas savoir. Mālik transmettait cette parole de Muḥammad ibn 'Ajlān, d'après son père : *« Quand le savant néglige "je ne sais pas", il est atteint dans ses points vitaux. »* Adh-Dhahabī la rapporte par une chaîne où se suivent trois imams : Aḥmad, d'ash-Shāfi'ī, de Mālik (*Siyar*, t. 10 p. 68). Son élève Ibn Wahb disait : *« Si je voulais remplir mes tablettes des "je ne sais pas" de Mālik, je le pourrais. »* (*Siyar*, t. 8 p. 108)
+
+---
+
+## 🔵 Ash-Shāfi'ī : la Règle Écrite
+
+'Abd ar-Raḥmān ibn Mahdī, grand maître du hadith, écrivit au jeune ash-Shāfi'ī pour lui demander un livre sur les sens du Coran, l'acceptation des récits, la preuve du consensus, l'abrogeant et l'abrogé. Ash-Shāfi'ī composa pour lui *ar-Risāla* (*Siyar*, t. 10 p. 44). Ibn Khaldūn : *« Le premier à écrire sur les fondements du fiqh fut ash-Shāfi'ī : il y dicta son épître célèbre. »* (*al-Muqaddima*, t. 1 p. 576)
+
+Pour Aḥmad, le trait dominant d'ash-Shāfi'ī était ailleurs : *« Je n'ai vu personne suivre les traditions plus que ash-Shāfi'ī. »* (*Siyar*, t. 10 p. 87)
+
+---
+
+## 🟣 Aḥmad : le Hadith d'Abord
+
+Ibn Khaldūn dit des disciples d'Aḥmad qu'ils sont *« les plus attachés à la mémorisation de la Sunna et à la transmission du hadith »*, et qu'ils préfèrent tirer les règles du hadith plutôt que de l'analogie, autant que possible (*al-Muqaddima*, t. 1 p. 566).
+
+Aḥmad lui-même, interrogé sur la formule « la Sunna juge le Livre », répondit avec prudence : *« Je n'ose pas le dire ; mais la Sunna explique le Coran, et seul le Coran abroge le Coran. »* (Abū Dāwūd, *Masā'il al-Imām Aḥmad*, n° 1788, p. 368)
+
+---
+
+## 📊 Quatre Méthodes, une Même Source
+
+| Imam | Ce qui marque sa méthode | Source |
+|------|--------------------------|--------|
+| 🟢 **Abū Ḥanīfa** | Le raisonnement fin, l'analogie maîtrisée | *Siyar*, t. 6 p. 392 et 401-403 |
+| 🟡 **Mālik** | La pratique de Médine, et le « je ne sais pas » | *al-Muqaddima*, t. 1 p. 565 ; *Siyar*, t. 8 p. 108 |
+| 🔵 **Ash-Shāfi'ī** | Les fondements du fiqh mis par écrit | *Siyar*, t. 10 p. 44 ; *al-Muqaddima*, t. 1 p. 576 |
+| 🟣 **Aḥmad** | Le hadith et la parole des Compagnons avant tout | *Masā'il*, n° 1789 ; *al-Muqaddima*, t. 1 p. 566 |
+
+Pour approfondir ces méthodes, le cours d'Usul al-Fiqh les reprend une à une.
+
+---
+
+## 💭 Réflexion
+
+Mālik a dit « je ne sais pas » si souvent qu'un élève aurait pu en remplir ses tablettes ; Aḥmad a répondu « je n'ose pas le dire ». Les plus grands savants étaient les plus prudents. Et toi, quand on t'interroge sur ta religion, sais-tu dire « je ne sais pas » ?
+
+---
+
+## 📚 Résumé
+
+| Point | À retenir |
+|-------|-----------|
+| 📖 Au sommet | Le Coran et la Sunna ; chaque imam a placé le hadith au-dessus de son avis |
+| 🟢 Abū Ḥanīfa | Le raisonnement le plus fin de son temps (*Siyar*, t. 6) |
+| 🟡 Mālik | La pratique de Médine, et le courage du « je ne sais pas » (*Siyar*, t. 8) |
+| 🔵 Ash-Shāfi'ī | *Ar-Risāla*, premier livre des fondements du fiqh (*Siyar*, t. 10 ; Ibn Khaldūn) |
+| 🟣 Aḥmad | Le suivi du Prophète ﷺ et des Compagnons (*Masā'il*) |
+
+---
+
+## 📚 Sources et Références
 
 | Ouvrage | Auteur |
 |---------|--------|
-| *Al-Risāla* | Al-Shāfi'ī |
-| *Uṣūl al-Sarakhsī* | Al-Sarakhsī (hanafite) |
-| *Al-Muwāfaqāt* | Al-Shāṭibī (malikite) |
-| *I'lām al-Muwaqqi'īn* | Ibn al-Qayyim (hanbalite) |
+| **Le Coran** — An-Nisa : 59 | — |
+| **Siyar A'lām an-Nubalā'** (éd. ar-Risāla) — t. 6 p. 392 et 401-403 ; t. 8 p. 93, 108 et 112 ; t. 10 p. 35, 44, 68 et 87 | adh-Dhahabī |
+| **Masā'il al-Imām Aḥmad** — n° 1788 et 1789, p. 368 (riwāyat Abī Dāwūd) | Abū Dāwūd |
+| **al-Muqaddima** (Tārīkh Ibn Khaldūn, t. 1) — p. 565-566 et 576 | Ibn Khaldūn |
 
----
-
-**والله أعلم**
-
-**رَبِّ زِدْنِي عِلْمًا**
+> 💡 **D'où viennent ces paroles ?** Les paroles de savants de cette leçon ont été lues dans les ouvrages ci-dessus, aux tomes et pages indiqués. Pour aller plus loin, étudie ces sources auprès d'un maître : rapproche-toi des savants et des enseignants de confiance de ta ville, et pose-leur tes questions. ﴿ Demandez donc aux gens du rappel si vous ne savez pas ﴾ [An-Nahl : 43]
 `;

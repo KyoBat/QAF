@@ -1,329 +1,89 @@
 /**
  * Histoire Islamique - Leçon 007 : Leurs Livres
- * مؤلفاتهم العظيمة
- * 
- * Les œuvres qui ont façonné le fiqh islamique
+ * Contenu en français : scène authentique, faits lus dans le Siyar, la Muqaddima d'Ibn aṣ-Ṣalāḥ et celle d'Ibn Khaldūn
  */
 
-export const content = `# 📚 Leurs Livres — مُؤَلَّفَاتُهُمُ العَظِيمَةُ
+export const content = `# 📚 Leurs Livres
 
-> **﴿ يَرْفَعِ اللَّهُ الَّذِينَ آمَنُوا مِنْكُمْ وَالَّذِينَ أُوتُوا الْعِلْمَ دَرَجَاتٍ ﴾**
-> « Allah élèvera en degrés ceux d'entre vous qui ont cru et ceux qui ont reçu le savoir. »
-> — [Al-Mujādila : 11]
+> Ḥanbal raconte : *« Aḥmad ibn Ḥanbal nous réunit, moi, Ṣāliḥ et 'Abd Allāh, et nous lut le Musnad ; personne d'autre que nous ne l'entendit. Il nous dit : Ce livre, je l'ai rassemblé et choisi parmi plus de sept cent cinquante mille hadiths. Quand les musulmans divergeront sur un hadith du Messager d'Allah ﷺ, revenez-y : si vous l'y trouvez, [c'est bien] ; sinon, ce n'est pas une preuve. »* (adh-Dhahabī, *Siyar A'lām an-Nubalā'*, t. 11 p. 329)
 
----
-
-## 📖 Introduction
-
-Les quatre imams ont laissé un **héritage écrit** colossal. Certains ont beaucoup écrit, d'autres peu — mais leurs œuvres ou celles de leurs élèves ont **façonné** 1400 ans de pratique islamique.
-
-Ce cours explore les **livres fondateurs** de chaque école : leur contenu, leur histoire, et leur influence.
+Trois auditeurs, un livre, et une ambition immense. Chacun des quatre imams a laissé une trace écrite, d'une manière différente. Cette leçon ouvre leurs livres.
 
 ---
 
-## 🟢 Les Livres Hanafis : De l'Oral à l'Écrit
+## 🟢 Abū Ḥanīfa : un Fiqh Porté par ses Élèves
 
-### Le Paradoxe
+Au temps où Abū Ḥanīfa étudiait, rappelle adh-Dhahabī, *« les livres de fiqh n'avaient pas encore été rédigés du tout »* ; les savants n'avaient, après le Coran, que le hadith (*Siyar*, t. 6 p. 396).
 
-Abū Ḥanīfa lui-même n'a **quasiment rien écrit**. Son enseignement était oral, dans un cercle de discussion.
+Son fiqh fut donc mis par écrit par ses disciples. Ibn Khaldūn explique que, l'école étant celle de l'Irak, et ses disciples étant devenus les compagnons des califes abbassides, *« leurs ouvrages et leurs débats avec les shāfi'ites se multiplièrent »* (*al-Muqaddima*, t. 1 p. 567).
 
-Pourtant, l'école hanafie possède l'une des **plus riches littératures juridiques** du monde musulman.
-
-Comment ? Grâce à ses élèves.
-
-### 📖 Les Six Livres de l'Évidence (ظاهر الرواية)
-
-Ces livres, écrits par **Muḥammad ibn al-Ḥasan al-Shaybānī**, sont la **base canonique** du fiqh hanafi :
-
-| Livre | Contenu | Particularité |
-|-------|---------|---------------|
-| **Al-Mabsūṭ** (الأصل) | Encyclopédie complète | Le plus grand, couvre tout |
-| **Al-Jāmi' al-Ṣaghīr** | Collection courte | Questions pratiques |
-| **Al-Jāmi' al-Kabīr** | Grande collection | Cas complexes |
-| **Al-Siyar al-Ṣaghīr** | Droit international | Relations avec non-musulmans |
-| **Al-Siyar al-Kabīr** | Grand droit international | Détails du jihad et paix |
-| **Al-Ziyādāt** | Supplément | Ajouts aux autres livres |
-
-#### Pourquoi «de l'Évidence» ?
-
-Ces livres sont appelés ainsi parce qu'ils ont été transmis par des **chaînes fiables** et **nombreuses**, rendant leur attribution à al-Shaybānī certaine.
-
-### 📖 Commentaires Célèbres
-
-| Ouvrage | Auteur | Époque |
-|---------|--------|--------|
-| **Al-Mabsūṭ** | Al-Sarakhsī | 11e siècle |
-| **Badā'i' al-Ṣanā'i'** | Al-Kāsānī | 12e siècle |
-| **Al-Hidāya** | Al-Marghīnānī | 12e siècle |
-| **Radd al-Muḥtār** | Ibn 'Ābidīn | 19e siècle |
-
-*Al-Hidāya* est devenu le **manuel standard** pour l'enseignement hanafi. *Radd al-Muḥtār* (ou *Ḥāshiyat Ibn 'Ābidīn*) est la référence finale pour les fatwas hanafies.
+Ces livres ont nourri bien au-delà de leur école. Ibrāhīm al-Ḥarbī demanda à l'imam Aḥmad : *« D'où tiens-tu ces questions si subtiles ? »* Il répondit : *« Des livres de Muḥammad ibn al-Ḥasan. »* (*Siyar*, t. 9 p. 136)
 
 ---
 
-## 🟡 Les Livres Malikis : Le Muwaṭṭa' et Au-delà
+## 🟡 Mālik : le Muwaṭṭa'
 
-### 📖 Al-Muwaṭṭa' (الموطأ) — L'œuvre de Mālik
+Khālid ibn Nizār rapporte que le calife al-Manṣūr fit dire à Mālik : *« Les gens ont divergé en Irak : compose un livre sur lequel nous les rassemblerons. »* Mālik composa alors le *Muwaṭṭa'* (*Siyar*, t. 8 p. 111). Mais quand on voulut plus tard obliger tout le monde à le suivre, il refusa : *« Les Compagnons ont divergé dans les questions de détail, et chacun, à ses propres yeux, était dans le vrai. »* (*Siyar*, t. 8 p. 98)
 
-| Aspect | Détail |
-|--------|--------|
-| **Auteur** | Mālik ibn Anas |
-| **Signification** | «Le Chemin Aplani» |
-| **Durée de rédaction** | ~40 ans |
-| **Contenu** | Hadiths + avis juridiques + pratique médinoise |
-
-#### Un Livre Unique
-
-Le Muwaṭṭa' n'est pas un livre de fiqh **pur**. C'est un mélange de :
-- **Hadiths** du Prophète ﷺ
-- **Athars** (paroles des Compagnons)
-- **'Amal Ahl al-Madīna** (pratique des Médinois)
-- **Opinions** de Mālik lui-même
-
-> «Je l'ai présenté à 70 savants de Médine, et tous l'ont approuvé (*wāṭa'ū*). C'est pourquoi je l'ai appelé Al-Muwaṭṭa'.»
-> — **Imam Mālik**
-
-#### Les Versions du Muwaṭṭa'
-
-Il existe **plus de 30 versions** du Muwaṭṭa', selon qui l'a transmis :
-
-| Version | Transmetteur | Particularité |
-|---------|--------------|---------------|
-| **Riwāyat Yaḥyā** | Yaḥyā al-Laythī | La plus répandue en Occident |
-| **Riwāyat al-Shaybānī** | Al-Shaybānī (hanafi!) | Avec commentaires hanafis |
-| **Riwāyat Ibn al-Qāsim** | Ibn al-Qāsim | Source de la Mudawwana |
-
-### 📖 Al-Mudawwana al-Kubrā (المدونة الكبرى)
-
-| Aspect | Détail |
-|--------|--------|
-| **Contenu** | Questions d'Ibn al-Qāsim à Mālik |
-| **Compilateur** | Saḥnūn |
-| **Taille** | 20+ volumes |
-| **Statut** | Référence principale du madhhab |
-
-#### Structure
-
-La Mudawwana est organisée en **questions-réponses** :
-1. Ibn al-Qāsim pose une question à Mālik
-2. Mālik répond
-3. Parfois, Ibn al-Qāsim ajoute son propre commentaire
-
-> «La Mudawwana est pour les Malikis ce que le Mabsūṭ est pour les Hanafis.»
-> — Les savants
-
-### 📖 Commentaires Célèbres Malikis
-
-| Ouvrage | Auteur | Époque |
-|---------|--------|--------|
-| **Al-Bayān wa'l-Taḥṣīl** | Ibn Rushd al-Jadd | 12e siècle |
-| **Bidāyat al-Mujtahid** | Ibn Rushd al-Ḥafīd | 12e siècle |
-| **Mukhtaṣar Khalīl** | Khalīl ibn Isḥāq | 14e siècle |
-| **Al-Sharḥ al-Kabīr** | Al-Dardīr | 18e siècle |
-
-*Mukhtaṣar Khalīl* est le **texte de base** pour l'enseignement maliki depuis des siècles.
+Adh-Dhahabī a compté ce que Mālik y rapporte de maîtres qu'il nomme : *« six cent trente-six hadiths »* (*Siyar*, t. 8 p. 51). Et ash-Shāfi'ī disait : *« Il n'y a pas sur terre de livre de science plus juste que le Muwaṭṭa' de Mālik. »* Adh-Dhahabī précise : *« Il a dit cela avant que les deux Ṣaḥīḥ ne soient composés. »* (*Siyar*, t. 8 p. 111)
 
 ---
 
-## 🔵 Les Livres Shafi'is : L'Œuvre d'un Génie
+## 🔵 Ash-Shāfi'ī : ar-Risāla et Bien d'Autres
 
-### La Particularité Shafi'ie
+Adh-Dhahabī dit d'ash-Shāfi'ī : *« Il composa des ouvrages et mit la science par écrit… il écrivit sur les fondements du fiqh et sur ses branches. »* (*Siyar*, t. 10 p. 7)
 
-Al-Shāfi'ī est le **seul** des quatre imams à avoir lui-même écrit abondamment. Ses livres sont **directement** de sa main.
+Le plus célèbre, *ar-Risāla*, est né d'une lettre : 'Abd ar-Raḥmān ibn Mahdī lui demanda un livre sur les sens du Coran, l'acceptation des récits, la preuve du consensus, l'abrogeant et l'abrogé (*Siyar*, t. 10 p. 44). Ibn Khaldūn : *« Le premier à écrire sur les fondements du fiqh fut ash-Shāfi'ī : il y dicta son épître célèbre. »* (*al-Muqaddima*, t. 1 p. 576)
 
-### 📖 Al-Risāla (الرسالة)
-
-| Aspect | Détail |
-|--------|--------|
-| **Signification** | «L'Épître» |
-| **Sujet** | Méthodologie juridique (Uṣūl al-Fiqh) |
-| **Statut** | Premier livre d'Uṣūl de l'histoire |
-| **Commanditaire** | 'Abd al-Raḥmān ibn Mahdī |
-
-#### Contenu Révolutionnaire
-
-Dans la Risāla, al-Shāfi'ī établit :
-
-1. **La hiérarchie des sources** : Coran → Sunna → Ijmā' → Qiyās
-2. **Les règles d'interprétation** du Coran et de la Sunna
-3. **Les conditions du qiyās** valide
-4. **La critique** de l'istiḥsān hanafi
-
-> «Avant al-Shāfi'ī, les gens parlaient de fiqh. Après lui, ils ont su comment en faire.»
-> — **Al-Rāzī**
-
-### 📖 Al-Umm (الأم)
-
-| Aspect | Détail |
-|--------|--------|
-| **Signification** | «La Mère» |
-| **Taille** | ~8 volumes (éditions modernes) |
-| **Contenu** | Encyclopédie complète de fiqh |
-| **Transmetteur** | Al-Rabī' ibn Sulaymān |
-
-#### Structure
-
-Al-Umm contient :
-- Le fiqh d'al-Shāfi'ī sur **tous les sujets**
-- Des **débats** avec d'autres savants
-- Des **réfutations** des positions hanafies
-- Le livre **Ikhtilāf al-Ḥadīth** (comment réconcilier les hadiths contradictoires)
-
-### 📖 Autres Œuvres d'al-Shāfi'ī
-
-| Ouvrage | Sujet |
-|---------|-------|
-| **Ikhtilāf Mālik wa'l-Shāfi'ī** | Différences avec Mālik |
-| **Jimā' al-'Ilm** | Défense de la Sunna |
-| **Ibṭāl al-Istiḥsān** | Critique de l'istiḥsān |
-| **Al-Sunan al-Ma'thūra** | Hadiths collectés |
-
-### 📖 Commentaires Célèbres Shafi'is
-
-| Ouvrage | Auteur | Époque |
-|---------|--------|--------|
-| **Al-Ḥāwī al-Kabīr** | Al-Māwardī | 11e siècle |
-| **Al-Majmū'** | Al-Nawawī | 13e siècle |
-| **Rawḍat al-Ṭālibīn** | Al-Nawawī | 13e siècle |
-| **Minhāj al-Ṭālibīn** | Al-Nawawī | 13e siècle |
-| **Tuḥfat al-Muḥtāj** | Ibn Ḥajar al-Haytamī | 16e siècle |
-
-*Minhāj al-Ṭālibīn* d'al-Nawawī est le **texte de base** de l'enseignement shafi'i.
+Ses élèves continuèrent : al-Muzanī, par exemple, composa *« de nombreux livres »*, dont *al-Jāmi' al-Kabīr* et *al-Jāmi' aṣ-Ṣaghīr* (*Siyar*, t. 12 p. 493).
 
 ---
 
-## 🟣 Les Livres Hanbalis : Du Hadith au Fiqh
+## 🟣 Aḥmad : le Musnad
 
-### Le Paradoxe Hanbalite
+Ibn al-Jawzī, cité par adh-Dhahabī, remarque qu'Aḥmad *« n'aimait pas qu'on écrive des livres, et interdisait qu'on mette par écrit ses paroles et ses réponses »* ; il composa pourtant le *Musnad* (*Siyar*, t. 11 p. 327). Ibn aṣ-Ṣalāḥ explique ce qu'est un *musnad* : on y range, *« sous le nom de chaque Compagnon, ce qu'on a de ses hadiths, sans s'astreindre à ce que ce soit un hadith qui serve de preuve »* ; c'est pourquoi ces livres viennent après les cinq grands recueils, *« même si leur rang est élevé par la grandeur de leurs auteurs »* (*Muqaddimat Ibn aṣ-Ṣalāḥ*, t. 1 p. 38).
 
-Aḥmad ibn Ḥanbal se considérait comme **muḥaddith** (spécialiste du hadith), pas comme faqīh. Il **refusait** que ses opinions soient écrites.
+Adh-Dhahabī, avec son honnêteté habituelle, nuance l'ambition d'Aḥmad : *« Il y a dans les deux Ṣaḥīḥ quelques hadiths qui ne sont pas dans le Musnad… Et il ne s'ensuit pas que tout ce qui s'y trouve soit une preuve : il contient un certain nombre de hadiths faibles, que l'on peut rapporter sans qu'on doive s'en servir comme preuve, et quelques hadiths qui ressemblent à des inventions ; mais ce n'est qu'une goutte dans un océan. »* (*Siyar*, t. 11 p. 329)
 
-Pourtant, son école a produit une littérature juridique immense.
-
-### 📖 Al-Musnad (المسند)
-
-| Aspect | Détail |
-|--------|--------|
-| **Type** | Collection de hadiths |
-| **Taille** | ~27 000 hadiths (plus de 30 000 avec les répétitions) |
-| **Organisation** | Par Compagnon (pas par sujet) |
-| **Éditeur final** | Son fils 'Abdullāh |
-
-#### Pas un Livre de Fiqh
-
-Le Musnad est une **collection de hadiths**, pas un livre de fiqh. Mais il montre la méthode d'Aḥmad : fonder **tout** sur le hadith.
-
-> «J'ai rassemblé ce Musnad parmi 750,000 hadiths.»
-> — **Imam Aḥmad**
-
-### 📖 Masā'il al-Imām Aḥmad (مسائل الإمام أحمد)
-
-Puisqu'Aḥmad refusait d'écrire, ses **élèves** ont compilé ses réponses :
-
-| Compilateur | Relation |
-|-------------|----------|
-| **Ṣāliḥ** | Fils aîné |
-| **'Abdullāh** | Deuxième fils |
-| **Abū Dāwūd** | Élève (auteur des Sunan) |
-| **Al-Kawsaj** | Élève |
-| **Ibn Hāni'** | Élève |
-
-Ces *Masā'il* sont la **source primaire** pour connaître les avis d'Aḥmad.
-
-### 📖 Al-Jāmi' li-'Ulūm al-Imām Aḥmad
-
-Compilé par **al-Khallāl**, ce livre rassemble **toutes** les traditions sur Aḥmad en un seul ouvrage monumental.
-
-### 📖 Commentaires Célèbres Hanbalis
-
-| Ouvrage | Auteur | Époque |
-|---------|--------|--------|
-| **Al-Mughnī** | Ibn Qudāma | 13e siècle |
-| **Al-Kāfī** | Ibn Qudāma | 13e siècle |
-| **Zād al-Mustaqni'** | Al-Ḥajjāwī | 16e siècle |
-| **Al-Inṣāf** | Al-Mardāwī | 15e siècle |
-| **Kashāf al-Qinā'** | Al-Bahūtī | 17e siècle |
-
-*Al-Mughnī* d'Ibn Qudāma est un **chef-d'œuvre** : il présente l'avis hanbali tout en citant et discutant les autres écoles. C'est un livre de fiqh **comparé**.
+Son fils 'Abd Allāh le reçut de lui tout entier, et y ajouta de nombreux hadiths (*Siyar*, t. 13 p. 517 ; t. 11 p. 329).
 
 ---
 
-## 📊 Tableau Comparatif
+## 📊 Quatre Imams, Quatre Manières de Transmettre
 
-| Aspect | 🟢 Hanafi | 🟡 Maliki | 🔵 Shafi'i | 🟣 Hanbali |
-|--------|-----------|-----------|------------|------------|
-| **L'imam a écrit ?** | Presque rien | Le Muwaṭṭa' | Beaucoup | Presque rien |
-| **Source primaire** | Kutub Ẓāhir al-Riwāya | Mudawwana | Al-Umm | Masā'il |
-| **Manuel de base** | Al-Hidāya | Mukhtaṣar Khalīl | Minhāj al-Ṭālibīn | Zād al-Mustaqni' |
-| **Encyclopédie** | Mabsūṭ al-Sarakhsī | Bayān wa Taḥṣīl | Al-Majmū' | Al-Mughnī |
-
----
-
-## 📖 Les Livres Inter-Écoles
-
-Certains livres transcendent les frontières des madhhabs :
-
-### Fiqh Comparé
-
-| Ouvrage | Auteur | École | Contenu |
-|---------|--------|-------|---------|
-| **Bidāyat al-Mujtahid** | Ibn Rushd | Maliki | Compare les 4 écoles |
-| **Al-Mughnī** | Ibn Qudāma | Hanbali | Cite et discute toutes les écoles |
-| **Al-Majmū'** | Al-Nawawī | Shafi'i | Mentionne les autres écoles |
-
-### Uṣūl al-Fiqh
-
-| Ouvrage | Auteur | École |
-|---------|--------|-------|
-| **Al-Risāla** | Al-Shāfi'ī | Shafi'i (fondateur) |
-| **Al-Burhān** | Al-Juwaynī | Shafi'i |
-| **Al-Mustaṣfā** | Al-Ghazālī | Shafi'i |
-| **Al-Muwāfaqāt** | Al-Shāṭibī | Maliki |
+| Imam | Ce qu'il a laissé | Source |
+|------|-------------------|--------|
+| 🟢 **Abū Ḥanīfa** | Un fiqh enseigné oralement, mis par écrit par ses disciples | *Siyar*, t. 6 p. 396 ; t. 9 p. 136 ; *al-Muqaddima*, t. 1 p. 567 |
+| 🟡 **Mālik** | *Al-Muwaṭṭa'* | *Siyar*, t. 8 p. 51, 98 et 111 |
+| 🔵 **Ash-Shāfi'ī** | *Ar-Risāla* et de nombreux ouvrages | *Siyar*, t. 10 p. 7 et 44 |
+| 🟣 **Aḥmad** | *Al-Musnad* ; ses réponses recueillies par ses élèves | *Siyar*, t. 11 p. 327-329 |
 
 ---
 
-## 💡 La Sagesse de la Tradition Écrite
+## 💭 Réflexion
 
-### 1. Préservation
-
-Sans ces livres, les enseignements des imams auraient été **perdus** en quelques générations.
-
-### 2. Vérification
-
-Avoir des **textes écrits** permet de vérifier les attributions et d'éviter les erreurs de transmission orale.
-
-### 3. Accessibilité
-
-Aujourd'hui, grâce aux **éditions imprimées** et **numériques**, n'importe qui peut accéder à ce patrimoine.
-
-### 4. Discussion
-
-Les livres ont permis aux savants de différentes époques et régions de **dialoguer** à travers le temps.
+Ash-Shāfi'ī trouvait le *Muwaṭṭa'* le livre le plus juste de son temps ; adh-Dhahabī précise aussitôt « avant les deux Ṣaḥīḥ ». Aḥmad voulait faire du *Musnad* une référence ; adh-Dhahabī note aussitôt qu'il contient des hadiths faibles. Aimer un savant, ce n'est pas tout prendre de lui sans vérifier. Sais-tu distinguer, dans ce que tu lis, la valeur d'un livre et la valeur de chaque chose qu'il contient ?
 
 ---
 
-## 📝 Résumé
+## 📚 Résumé
 
-| École | Livre Fondateur | Auteur | Particularité |
-|-------|-----------------|--------|---------------|
-| 🟢 Hanafi | Kutub al-Ẓāhir | Al-Shaybānī | Codification du maître |
-| 🟡 Maliki | Al-Muwaṭṭa' | Mālik | Hadith + Fiqh + Pratique |
-| 🔵 Shafi'i | Al-Risāla + Al-Umm | Al-Shāfi'ī | Écrit par l'imam lui-même |
-| 🟣 Hanbali | Al-Musnad + Masā'il | Aḥmad + élèves | Hadith d'abord |
-
----
-
-## 📚 Pour Aller Plus Loin
-
-| Ouvrage Moderne | Auteur | Sujet |
-|-----------------|--------|-------|
-| *Introduction au droit musulman* | Joseph Schacht | Histoire du fiqh |
-| *Principles of Islamic Jurisprudence* | M. H. Kamali | Uṣūl al-Fiqh |
-| *The Evolution of Fiqh* | Bilal Philips | Développement des madhhabs |
+| Point | À retenir |
+|-------|-----------|
+| 🟢 Abū Ḥanīfa | À son époque, pas encore de livres de fiqh ; ses disciples ont écrit, et Aḥmad lui-même a lu Muḥammad ibn al-Ḥasan |
+| 🟡 Mālik | Le *Muwaṭṭa'*, « pas de livre plus juste » avant les deux Ṣaḥīḥ |
+| 🔵 Ash-Shāfi'ī | *Ar-Risāla*, premier livre des fondements du fiqh |
+| 🟣 Aḥmad | Le *Musnad*, transmis par son fils 'Abd Allāh ; quelques hadiths faibles, « une goutte dans un océan » |
 
 ---
 
-**والله أعلم**
+## 📚 Sources et Références
 
-**رَبِّ زِدْنِي عِلْمًا — "Mon Seigneur, augmente ma science"**
+| Ouvrage | Auteur |
+|---------|--------|
+| **Siyar A'lām an-Nubalā'** (éd. ar-Risāla) — t. 6 p. 396 ; t. 8 p. 51, 98 et 111 ; t. 9 p. 136 ; t. 10 p. 7 et 44 ; t. 11 p. 327-329 ; t. 12 p. 493 ; t. 13 p. 517 | adh-Dhahabī |
+| **Muqaddimat Ibn aṣ-Ṣalāḥ** — t. 1 p. 38 | Ibn aṣ-Ṣalāḥ |
+| **al-Muqaddima** (Tārīkh Ibn Khaldūn, t. 1) — p. 567 et 576 | Ibn Khaldūn |
+
+> 💡 **D'où viennent ces paroles ?** Les paroles de savants de cette leçon ont été lues dans les ouvrages ci-dessus, aux tomes et pages indiqués. Pour aller plus loin, étudie ces sources auprès d'un maître : rapproche-toi des savants et des enseignants de confiance de ta ville, et pose-leur tes questions. ﴿ Demandez donc aux gens du rappel si vous ne savez pas ﴾ [An-Nahl : 43]
 `;

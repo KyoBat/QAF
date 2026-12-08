@@ -1,347 +1,91 @@
 /**
  * Histoire Islamique - Leçon 011 : Critiques et Défenses
- * انتقادات ودفاعات
- * 
- * Les controverses autour des 4 écoles et leurs réponses
+ * Contenu en français : scène authentique, règles et réponses lues dans le Siyar, la Muqaddima et Raf' al-Malām
  */
 
-export const content = `# ⚔️ Critiques et Défenses — انْتِقَادَاتٌ وَدِفَاعَات
+export const content = `# 🛡️ Critiques et Défenses
 
-> **﴿ فَإِنْ تَنَازَعْتُمْ فِي شَيْءٍ فَرُدُّوهُ إِلَى اللَّهِ وَالرَّسُولِ ﴾**
-> « Puis, si vous vous disputez en quoi que ce soit, renvoyez-le à Allah et au Messager. »
-> — [An-Nisā' : 59]
+> Ash-Shāfi'ī raconte : Muḥammad ibn al-Ḥasan lui dit un jour : *« Notre maître est plus savant que le vôtre »* — il voulait dire Abū Ḥanīfa et Mālik — *« et le vôtre n'aurait pas dû parler, et le nôtre n'aurait pas dû se taire. »* Ash-Shāfi'ī se fâcha : *« Je t'en conjure par Allah : qui connaît le mieux la Sunna, Mālik ou votre maître ? »* *« Mālik, mais notre maître est plus fort en analogie. »* *« Oui ; et Mālik connaît mieux que lui le Livre d'Allah, ce qui y est abrogeant et abrogé, et la Sunna du Messager d'Allah ﷺ. Et celui qui connaît le mieux le Livre et la Sunna a le plus de droit à parler. »* (adh-Dhahabī, *Siyar A'lām an-Nubalā'*, t. 8 p. 76)
 
----
-
-## 📖 Introduction
-
-Aucun imam n'a échappé aux **critiques**. Certaines étaient **justifiées**, d'autres **injustes**. Ce qui est remarquable, c'est comment ces critiques ont été **réfutées** par les générations suivantes.
-
-Cette leçon explore :
-1. Les **accusations** portées contre chaque imam
-2. Les **défenses** apportées par leurs partisans
-3. Les **leçons** à tirer de ces controverses
+Les imams ont été critiqués de leur vivant, parfois vivement, par des savants qui les respectaient. Cette leçon montre quelques critiques, les réponses qu'on y a faites, et la règle que les savants ont tirée de tout cela.
 
 ---
 
-## 🟢 Critiques contre Abū Ḥanīfa
+## 📏 La Règle d'adh-Dhahabī
 
-### Critique 1 : « Il rejette les hadiths »
+Avant les exemples, le principe. Adh-Dhahabī l'énonce deux fois dans le *Siyar* :
 
-**L'accusation :**
+*« Le grand parmi les imams de la science, quand ses avis justes sont nombreux, que l'on connaît son souci de la vérité, l'étendue de sa science, son intelligence, sa piété, son scrupule et son attachement à suivre [la Sunna], on lui pardonne ses faux pas. Nous ne le déclarons pas égaré, nous ne le rejetons pas, nous n'oublions pas ses mérites. Mais nous ne le suivons pas dans son innovation et son erreur, et nous espérons pour lui le repentir. »* (*Siyar*, t. 5 p. 271)
 
-> « Abū Ḥanīfa préfère son ra'y (opinion) aux hadiths du Prophète ﷺ. »
-
-Cette accusation venait principalement des **Ahl al-Ḥadīth** du Hijaz.
-
-**La défense :**
-
-1. **Il connaissait les hadiths** mais avait des critères stricts :
-
-<!-- INFOBOX:hanafi-criteria -->
-
-2. **Citation d'Abū Ḥanīfa :**
-
-> « Nous prenons d'abord le Livre d'Allah, puis la Sunna, puis les décisions des Compagnons, puis nous faisons l'ijtihād. »
-
-3. **Ses élèves ont compilé des hadiths** : Le *Kitāb al-Āthār* d'Abū Yūsuf et de Muḥammad al-Shaybānī.
+*« Si chaque fois que quelqu'un s'est trompé dans son effort d'interprétation — avec une foi saine et le souci de suivre la vérité — nous l'avions rejeté et traité d'innovateur, bien peu d'imams resteraient saufs avec nous. »* (*Siyar*, t. 14 p. 376)
 
 ---
 
-### Critique 2 : « Il n'a pas assez de hadiths »
+## 🟢 Abū Ḥanīfa : « Trop d'Opinion, pas assez de Hadith » ?
 
-**L'accusation :**
+C'est le reproche qu'on lui fit le plus souvent. Les réponses viennent de ses contemporains :
 
-Certains prétendaient qu'il n'avait rapporté que **17 hadiths** avec une chaîne complète.
-
-**La défense :**
-
-1. Il était **juriste**, pas *muḥaddith*. Sa spécialité était le **fiqh**, pas la compilation de hadiths.
-
-2. Il a transmis des hadiths via ses **élèves**, qui les ont consignés.
-
-3. Le nombre de hadiths qu'il a **utilisés** est bien supérieur à 17.
+- **Yaḥyā ibn Ma'īn** : *« Abū Ḥanīfa était digne de confiance ; il ne rapportait un hadith que s'il le savait par cœur. »* (*Siyar*, t. 6 p. 395)
+- **Ḥafṣ ibn Ghiyāth** : *« La parole d'Abū Ḥanīfa en fiqh est plus fine qu'un cheveu ; seul l'ignorant la critique. »* (*Siyar*, t. 6 p. 403)
+- **Al-Khuraybī** : *« Seul un envieux ou un ignorant s'en prend à Abū Ḥanīfa. »* (*Siyar*, t. 6 p. 402)
 
 ---
 
-### Critique 3 : « Il a été emprisonné par le calife »
+## 🟡 Mālik : « La Pratique de Médine n'est pas le Consensus » ?
 
-**L'accusation :**
+Ibn Khaldūn rapporte la critique, puis la défense (*al-Muqaddima*, t. 1 p. 565) : *« Beaucoup ont cru que c'était une question de consensus, et l'ont rejeté, parce que la preuve du consensus ne réserve pas aux gens de Médine ce qui appartient à toute la communauté. »* Or, explique-t-il, Mālik ne le comptait pas comme un consensus : il le comptait comme la transmission d'une génération à l'autre, par ce qu'elle avait vu, jusqu'au Prophète ﷺ.
 
-Son emprisonnement prouve qu'il était **suspect**.
-
-**La défense :**
-
-1. Il a été emprisonné pour avoir **refusé** le poste de Qāḍī, pas pour hérésie.
-
-2. Ce refus montre sa **piété** et sa crainte de mal juger.
-
-> « Il a préféré la prison à la responsabilité de juger entre les hommes. »
-> — Ibn 'Abd al-Barr
+La critique visait une idée que Mālik n'avait pas. Bien comprendre l'autre avant de le contredire : c'est déjà la moitié de la réponse.
 
 ---
 
-## 🟡 Critiques contre Mālik
+## 🔵 Ash-Shāfi'ī : Débattre sans Vouloir Vaincre
 
-### Critique 1 : « Il limite la Sunna à Médine »
-
-**L'accusation :**
-
-> « Mālik rejette des hadiths authentiques s'ils contredisent la pratique de Médine. »
-
-**La défense :**
-
-1. **Son raisonnement était logique** :
-
-<!-- INFOBOX:malik-logic -->
-
-2. **Médine était unique** : Ville du Prophète ﷺ avec une tradition vivante.
-
-3. **Il n'a pas rejeté les hadiths** : Il les a hiérarchisés.
+Ash-Shāfi'ī débattit beaucoup, avec Muḥammad ibn al-Ḥasan et d'autres. Il dit pourtant, à la fin de sa vie : *« Je n'ai jamais débattu avec quelqu'un pour l'emporter. J'aimerais que toutes les créatures apprennent ce savoir, sans que rien n'en soit attribué à moi. »* (*Siyar*, t. 10 p. 76)
 
 ---
 
-### Critique 2 : « Il a été battu pour ses opinions »
+## 🟣 Aḥmad : un Livre Critiqué, un Homme Respecté
 
-**L'accusation :**
+Ibn aṣ-Ṣalāḥ, reprenant al-Khaṭīb al-Baghdādī, cite Aḥmad ibn Ḥanbal parmi ceux, comme Mālik, Shu'ba et les deux Sufyān, dont *« on ne demande pas »* s'ils sont dignes de confiance, tant leur renom et leur droiture sont connus (*Muqaddimat Ibn aṣ-Ṣalāḥ*, t. 1 p. 105).
 
-En 147 H, le gouverneur de Médine l'a fait **fouetter** 70 fois.
-
-**La défense :**
-
-1. Il a été battu pour avoir dit que le **serment forcé** n'est pas valide (dans une fatwa sur le divorce).
-
-2. Cela prouve son **courage** face au pouvoir.
-
-3. Après cet événement, les califes l'ont **honoré** (comme al-Mahdī).
+Cela n'empêche pas de critiquer son œuvre. Adh-Dhahabī, qui l'admire, écrit du *Musnad* qu'il contient *« un certain nombre de hadiths faibles… et quelques hadiths qui ressemblent à des inventions ; mais ce n'est qu'une goutte dans un océan »* (*Siyar*, t. 11 p. 329). On peut aimer un imam et dire où il s'est trompé : c'est même la marque de ceux qui l'aiment vraiment.
 
 ---
 
-### Critique 3 : « Al-Muwaṭṭa' ne contient pas assez de hadiths »
+## ⚠️ Lever le Blâme
 
-**L'accusation :**
-
-Avec seulement ~500 hadiths marfū', c'est insuffisant.
-
-**La défense :**
-
-1. Mālik a **sélectionné** les hadiths les plus authentiques.
-
-2. Il a inclus les **mawqūfāt** (dires des Compagnons) et **maqṭū'āt** (dires des Tābi'īn) qui montrent la **pratique vivante**.
-
-3. **Qualité sur quantité** : al-Shāfi'ī a dit :
-
-> « Après le Livre d'Allah, il n'y a pas de livre plus bénéfique que al-Muwaṭṭa'. »
+Ibn Taymiyya a écrit une épître entière pour défendre les imams contre ceux qui les accusent d'avoir laissé des hadiths : *Raf' al-Malām*, « Lever le blâme ». Il y rappelle que les musulmans doivent leur loyauté aux croyants, *« et en particulier aux savants, héritiers des prophètes »*, et qu'aucun imam reconnu ne s'oppose volontairement à la Sunna : s'il a laissé un hadith, il avait une excuse (*Raf' al-Malām*, t. 1 p. 8-9 ; voir la leçon « Points de Divergence »).
 
 ---
 
-## 🔵 Critiques contre al-Shāfi'ī
+## 💭 Réflexion
 
-### Critique 1 : « Il a changé d'avis trop souvent »
-
-**L'accusation :**
-
-> « Comment peut-on suivre quelqu'un qui a un ancien avis et un nouveau avis contradictoire ? »
-
-**La défense :**
-
-1. **Changer d'avis montre l'honnêteté intellectuelle** :
-
-> « Quand le hadith est authentique, c'est mon madhhab. »
-> — al-Shāfi'ī
-
-2. **Il a voyagé et appris** : En Égypte, il a découvert de nouveaux hadiths.
-
-3. **Les deux avis sont précieux** : Ils montrent le processus de réflexion.
+Muḥammad ibn al-Ḥasan a critiqué Mālik devant ash-Shāfi'ī, et ash-Shāfi'ī a critiqué Abū Ḥanīfa devant lui. Pourtant ash-Shāfi'ī avait emporté de Muḥammad « la charge d'un chameau » de science, et disait que les gens dépendent tous d'Abū Ḥanīfa en fiqh. Critiquer un avis n'empêche pas d'aimer et d'honorer celui qui le tient. Sais-tu faire cette différence dans tes propres débats ?
 
 ---
 
-### Critique 2 : « Il était trop dur avec Mālik »
+## 📚 Résumé
 
-**L'accusation :**
-
-Dans *Ikhtilāf Mālik*, il critique fortement son maître.
-
-**La défense :**
-
-1. La **critique scientifique** n'est pas de l'irrespect.
-
-2. Il a **également loué** Mālik abondamment :
-
-> « Mālik est mon professeur et ma preuve après Allah. »
-
-3. La critique était **méthodologique**, pas personnelle.
+| Point | À retenir | Source |
+|-------|-----------|--------|
+| 📏 La règle | On pardonne les faux pas du grand savant, sans le suivre dans son erreur | *Siyar*, t. 5 p. 271 ; t. 14 p. 376 |
+| 🟢 Abū Ḥanīfa | Digne de confiance (Ibn Ma'īn) ; « seul l'ignorant le critique » (Ḥafṣ) | *Siyar*, t. 6 p. 395 et 402-403 |
+| 🟡 Mālik | La pratique de Médine n'était pas, pour lui, un consensus | *al-Muqaddima*, t. 1 p. 565 |
+| 🔵 Ash-Shāfi'ī | « Je n'ai jamais débattu pour l'emporter » | *Siyar*, t. 10 p. 76 |
+| 🟣 Aḥmad | Au-dessus du soupçon ; son *Musnad* critiqué avec mesure | Ibn aṣ-Ṣalāḥ, t. 1 p. 105 ; *Siyar*, t. 11 p. 329 |
+| ⚠️ Lever le blâme | Un imam qui laisse un hadith a une excuse | *Raf' al-Malām*, t. 1 p. 8-9 |
 
 ---
 
-### Critique 3 : « Il a abandonné le ra'y irakien »
-
-**L'accusation :**
-
-Après avoir étudié avec al-Shaybānī, il a critiqué la méthode hanafite.
-
-**La défense :**
-
-1. Il a **synthétisé** les deux approches, pas rejeté le ra'y.
-
-2. Il a établi des **règles** pour le ra'y (qiyās structuré).
-
-3. Son *al-Risāla* est un **pont** entre les deux écoles.
-
----
-
-## 🟣 Critiques contre Aḥmad
-
-### Critique 1 : « Il n'était pas vraiment juriste »
-
-**L'accusation :**
-
-> « Aḥmad était un muḥaddith, pas un faqīh. Il n'a pas écrit de livre de fiqh. »
-
-**La défense :**
-
-1. **Ses fatwas montrent un fiqh profond** : Plus de 40 000 mas'āla (questions) selon les sources.
-
-2. **Il a refusé d'écrire** par humilité :
-
-> « Je déteste qu'on écrive ce qui vient de moi. »
-
-3. **Ses élèves ont compilé** : *Masā'il al-Imām Aḥmad* par ses fils Ṣāliḥ et 'Abd Allāh.
-
----
-
-### Critique 2 : « Il était trop littéraliste »
-
-**L'accusation :**
-
-> « Aḥmad refusait le qiyās et suivait les textes aveuglément. »
-
-**La défense :**
-
-1. **Il utilisait le qiyās** mais en dernier recours :
-
-<!-- INFOBOX:ahmad-ranking -->
-
-2. **Il préférait un hadith faible** à l'opinion pure — par prudence.
-
-3. **Ibn Taymiyya a défendu cette approche** comme étant la plus proche de la Sunna.
-
----
-
-### Critique 3 : « La Mihna prouve qu'il était extrémiste »
-
-**L'accusation :**
-
-S'il avait été plus **diplomate**, il aurait évité la torture.
-
-**La défense :**
-
-1. **La Mihna était une inquisition injuste** : On demandait aux savants d'accepter une position théologique **fausse** (le Coran créé).
-
-2. **Il a défendu la vérité** même sous la torture :
-
-> « Donnez-moi une seule preuve du Coran ou de la Sunna. »
-
-3. **Son courage a sauvé la doctrine sunnite** : Sans lui, le mu'tazilisme aurait peut-être dominé.
-
----
-
-## 📊 Tableau Récapitulatif des Critiques
-
-| Imam | Critique principale | Réponse clé |
-|------|---------------------|-------------|
-| 🟢 Abū Ḥanīfa | « Rejette les hadiths » | Il avait des critères stricts, pas un rejet |
-| 🟡 Mālik | « Limite la Sunna à Médine » | Médine était une source vivante de pratique |
-| 🔵 al-Shāfi'ī | « Change d'avis » | Signe d'honnêteté intellectuelle |
-| 🟣 Aḥmad | « Pas vraiment juriste » | 40 000+ fatwas compilées par ses élèves |
-
----
-
-## 🛡️ Défenses Communes
-
-Certains arguments défendent **tous les imams** :
-
-### 1. Ils étaient des mujtahidūn
-
-> « Le mujtahid a deux récompenses s'il a raison, et une récompense s'il se trompe. »
-> — Hadith (Bukhārī et Muslim)
-
-Même s'ils se sont **trompés**, ils sont **récompensés** pour leur effort.
-
-### 2. Ils ont tous reconnu leur faillibilité
-
-| Imam | Citation |
-|------|----------|
-| 🟢 Abū Ḥanīfa | « Ceci est notre opinion. Qui apporte mieux, nous l'acceptons. » |
-| 🟡 Mālik | « Je suis un humain. Je me trompe et j'ai raison. » |
-| 🔵 al-Shāfi'ī | « Si le hadith contredit mon avis, jetez mon avis au mur. » |
-| 🟣 Aḥmad | « Ne me suivez pas aveuglément. Ne suivez ni Mālik ni al-Shāfi'ī. Prenez d'où ils ont pris. » |
-
-### 3. Ils ont accepté les critiques constructives
-
-Aucun n'a prétendu à l'**infaillibilité**. Ils corrigeaient leurs erreurs quand on leur montrait la preuve.
-
----
-
-## ⚠️ Critiques Injustes à Éviter
-
-### Ce qu'il ne faut PAS faire :
-
-1. **Takfīr** (excommunication) d'un imam
-2. **Insultes** ou manque de respect
-3. **Caricaturer** leur position
-4. **Ignorer** le contexte de leurs décisions
-
-### Le bon comportement :
-
-> « Quand tu mentionnes les pieux prédécesseurs, retiens ta langue. »
-> — Imam al-Shāfi'ī
-
----
-
-## 💡 Leçons à Tirer
-
-### 1. La critique constructive est saine
-
-La tradition islamique **encourage** le débat scientifique respectueux.
-
-### 2. Le contexte est crucial
-
-Beaucoup de critiques viennent de l'**ignorance** du contexte des imams.
-
-### 3. L'unanimité sur leur grandeur
-
-**Tous les savants sunnites** reconnaissent la grandeur des 4 imams, même s'ils critiquent certains avis.
-
-### 4. La diversité est une richesse
-
-Les différentes approches permettent une **flexibilité** dans l'application de la Sharī'a.
-
----
-
-## 📝 Résumé
-
-| Point | Détail |
-|-------|--------|
-| **Critiques existaient** | Aucun imam n'a échappé aux controverses |
-| **Réponses solides** | Chaque critique a été réfutée par les savants ultérieurs |
-| **Faillibilité assumée** | Les 4 ont reconnu pouvoir se tromper |
-| **Respect obligatoire** | Critiquer un avis ≠ manquer de respect à l'imam |
-
----
-
-## 📚 Sources
+## 📚 Sources et Références
 
 | Ouvrage | Auteur |
 |---------|--------|
-| *Ṭabaqāt al-Fuqahā'* | al-Shīrāzī |
-| *Tārīkh Baghdād* | al-Khaṭīb al-Baghdādī |
-| *Siyar A'lām al-Nubalā'* | al-Dhahabī |
-| *Al-Intiṣār li-Aṣḥāb al-Ḥadīth* | al-Ṣabbāghī |
+| **Siyar A'lām an-Nubalā'** (éd. ar-Risāla) — t. 5 p. 271 ; t. 6 p. 395 et 402-403 ; t. 8 p. 76 ; t. 10 p. 76 ; t. 11 p. 329 ; t. 14 p. 376 | adh-Dhahabī |
+| **al-Muqaddima** (Tārīkh Ibn Khaldūn, t. 1) — p. 565 | Ibn Khaldūn |
+| **Muqaddimat Ibn aṣ-Ṣalāḥ** — t. 1 p. 105 | Ibn aṣ-Ṣalāḥ |
+| **Raf' al-Malām 'an al-A'imma al-A'lām** — t. 1 p. 8-9 | Ibn Taymiyya |
 
----
-
-**والله أعلم**
-
-**رَبِّ زِدْنِي عِلْمًا — « Ô mon Seigneur, augmente ma science »**
+> 💡 **D'où viennent ces paroles ?** Les paroles de savants de cette leçon ont été lues dans les ouvrages ci-dessus, aux tomes et pages indiqués. Pour aller plus loin, étudie ces sources auprès d'un maître : rapproche-toi des savants et des enseignants de confiance de ta ville, et pose-leur tes questions. ﴿ Demandez donc aux gens du rappel si vous ne savez pas ﴾ [An-Nahl : 43]
 `;

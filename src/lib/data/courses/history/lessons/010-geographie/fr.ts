@@ -1,231 +1,84 @@
 /**
  * Histoire Islamique - Leçon 010 : La Géographie des Écoles
- * جغرافية المذاهب
- * 
- * Où se sont répandues les 4 écoles et pourquoi
+ * Contenu en français : constats lus dans le Siyar d'adh-Dhahabī et la Muqaddima d'Ibn Khaldūn
  */
 
-export const content = `# 🗺️ La Géographie des Écoles — جُغْرَافِيَةُ المَذَاهِبِ
+export const content = `# 🌍 La Géographie des Écoles
 
-> **« مَنْ سَلَكَ طَرِيقًا يَلْتَمِسُ فِيهِ عِلْمًا سَهَّلَ اللَّهُ لَهُ بِهِ طَرِيقًا إِلَى الْجَنَّةِ »**
-> « Celui qui emprunte un chemin pour y chercher un savoir, Allah lui facilite par là un chemin vers le Paradis. »
-> — **Le Prophète ﷺ** [Muslim 2699]
->
-> *La parole souvent citée « Cherchez le savoir, même jusqu'en Chine » est sans fondement : on ne l'attribue pas au Prophète ﷺ.*
+> Au VIIIᵉ siècle de l'Hégire, adh-Dhahabī regarde la carte du monde musulman et constate : *« Si un étudiant voulait aujourd'hui suivre l'école d'Abū Ḥanīfa au Maghreb, ce lui serait difficile ; de même s'il voulait suivre celle d'Ibn Ḥanbal à Boukhara et à Samarcande. Il ne sort pas de là un ḥanbalite, ni du Maghrébin un ḥanafite, ni de l'Indien un mālikite. »* (*Siyar A'lām an-Nubalā'*, t. 8 p. 91-92)
+
+Chaque école a fini par avoir ses terres. Pourquoi celle-ci là, et celle-là ailleurs ? Les historiens ont donné leurs raisons : des voyages, des maîtres, des califes. Cette leçon les suit sur la carte.
 
 ---
 
-## 📖 Introduction
+## 🟡 Mālik : le Maghreb et l'Andalousie
 
-Comment se fait-il qu'aujourd'hui :
-- Le **Maroc** soit massivement **maliki** ?
-- L'**Indonésie** soit presque entièrement **shafi'i** ?
-- La **Turquie** soit historiquement **hanafi** ?
-- L'**Arabie Saoudite** soit **hanbali** ?
+Ibn Khaldūn explique (*al-Muqaddima*, t. 1 p. 568) :
 
-Ces répartitions ne sont pas le fruit du hasard. Elles racontent une **histoire de savants, de routes commerciales, de conquêtes et de volonté politique**.
+*« Les gens du Maghreb et de l'Andalousie s'attachèrent à l'école de Mālik… parce que leurs voyages allaient le plus souvent au Ḥijāz, terme de leur route ; et Médine était alors la maison du savoir. »* L'Irak n'était pas sur leur chemin : ils prirent donc des savants de Médine, dont l'imam était Mālik, avec ses maîtres avant lui et ses élèves après lui.
+
+Adh-Dhahabī élargit la carte : *« Son école a rempli le Maghreb et l'Andalousie, une grande partie de l'Égypte, une partie du Shām, le Yémen, le Soudan ; et on la trouve à Basra, à Bagdad, à Koufa et dans une partie du Khorassan. »* (*Siyar*, t. 8 p. 92)
 
 ---
 
-## 🟢 L'Expansion Hanafie : L'Empire
+## 🟢 Abū Ḥanīfa : l'Irak et l'Orient
 
-### La Carte Actuelle
+*« Abū Ḥanīfa est suivi aujourd'hui par les gens de l'Irak, les musulmans de l'Inde, de la Chine, de la Transoxiane et de tous les pays des Persans. »* (Ibn Khaldūn, *al-Muqaddima*, t. 1 p. 566-567)
 
-| Région | Pays |
-|--------|------|
-| **Asie du Sud** | Pakistan, Inde, Bangladesh, Afghanistan |
-| **Asie Centrale** | Ouzbékistan, Kazakhstan, Tadjikistan |
-| **Turquie** | Turquie, Balkans |
-| **Moyen-Orient** | Irak, Syrie, Palestine |
-| **Chine** | Minorité musulmane (Hui, Ouïghours) |
-
-### Comment C'est Arrivé ?
-
-#### 1. L'Adoption Officielle Abbasside (2e siècle H)
-
-Quand **Abū Yūsuf** devint Qāḍī al-Quḍāt (Grand Juge) sous Hārūn al-Rashīd :
-
-> «Il nomma des juges hanafis dans tout l'empire.»
-
-Le madhhab hanafi devint le **droit officiel** de l'État abbasside, qui s'étendait de l'Espagne à l'Inde.
-
-<!-- EXPANSION:hanafi -->
-
-Les juges, les écoles, les muftis officiels étaient **tous hanafis**.
+La raison qu'il donne : son école était celle de l'Irak et de Bagdad, et ses disciples furent les compagnons des califes abbassides. Leurs livres se multiplièrent, ainsi que leurs débats avec les shāfi'ites (*al-Muqaddima*, t. 1 p. 567).
 
 ---
 
-## 🟡 L'Expansion Malikite : Le Maghreb et l'Afrique
+## 🔵 Ash-Shāfi'ī : l'Égypte
 
-### La Carte Actuelle
+*« Ses disciples sont plus nombreux en Égypte qu'ailleurs. Son école s'était répandue en Irak, au Khorassan et en Transoxiane ; ils partagèrent avec les ḥanafites la fatwa et l'enseignement dans toutes les grandes villes. »* (Ibn Khaldūn, *al-Muqaddima*, t. 1 p. 567)
 
-| Région | Pays |
-|--------|------|
-| **Maghreb** | Maroc, Algérie, Tunisie, Libye |
-| **Afrique de l'Ouest** | Mauritanie, Mali, Niger, Sénégal, Nigeria |
-| **Espagne (historique)** | Al-Andalus |
-| **Égypte (partiel)** | Haute-Égypte |
-| **Soudan** | Soudan |
-
-### Comment C'est Arrivé ?
-
-#### 1. Les Étudiants Maghrébins
-
-Des étudiants d'Afrique du Nord vinrent à **Médine** étudier avec Mālik :
-
-- **Saḥnūn** de Kairouan
-- **Ibn al-Qāsim** d'Égypte (Égypte proche du Maghreb)
-- **Yaḥyā al-Laythī** d'Al-Andalus
-
-Ils retournèrent chez eux et **enseignèrent** ce qu'ils avaient appris.
-
-#### 2. La Décision des Aghlabides (3e siècle H)
-
-Les **Aghlabides** de Kairouan (Tunisie actuelle) adoptèrent le madhhab maliki comme droit officiel :
-
-> «Saḥnūn fut nommé Grand Juge de Kairouan en 234 H.»
-
-<!-- EXPANSION:maliki -->
+En Égypte, ash-Shāfi'ī s'était installé chez les Banū 'Abd al-Ḥakam, et des élèves comme al-Buwayṭī et al-Muzanī prirent de lui. L'histoire y fut mouvementée : sous l'État des 'Ubaydites (les Fatimides), le fiqh des gens de la Sunna disparut d'Égypte ; il y revint quand Ṣalāḥ ad-Dīn mit fin à cet État, et le fiqh d'ash-Shāfi'ī y retrouva sa place (*al-Muqaddima*, t. 1 p. 567).
 
 ---
 
-## 🔵 L'Expansion Shafi'ie : Les Océans
+## 🟣 Aḥmad : Bagdad et le Shām
 
-### La Carte Actuelle
-
-| Région | Pays |
-|--------|------|
-| **Asie du Sud-Est** | Indonésie, Malaisie, Brunei, Philippines (sud) |
-| **Afrique de l'Est** | Somalie, Djibouti, Comores, côte swahilie |
-| **Moyen-Orient** | Égypte (Basse-Égypte), Yémen, Kurdistant |
-| **Caucase** | Daghestan, Tchétchénie |
-
-### Comment C'est Arrivé ?
-
-#### 1. L'Égypte : La Base
-
-Al-Shāfi'ī mourut en **Égypte** (204 H). Ses élèves y établirent une forte présence :
-
-> «La tombe d'al-Shāfi'ī au Caire est encore un lieu de pèlerinage.»
-
-L'Égypte devint le **centre** de l'école shafi'ie.
-
-#### 2. Les Ayyoubides (12e siècle)
-
-**Saladin** (Ṣalāḥ al-Dīn al-Ayyūbī) était shafi'i. Il :
-- Construisit des madrasas shafi'ies
-- Nomma des juges shafi'is
-- Renforça le madhhab en Égypte et au Levant
-
-<!-- EXPANSION:shafii -->
-
-> L'Indonésie (250 millions d'habitants) est le **plus grand pays musulman** — et il est massivement shafi'i.
+*« Aḥmad ibn Ḥanbal : ses disciples sont peu nombreux »*, écrit Ibn Khaldūn, parce que son école se tient loin de l'effort d'opinion et s'attache à appuyer les récits les uns par les autres. *« La plupart sont au Shām et en Irak, à Bagdad et dans ses environs ; ce sont les gens qui mémorisent le plus la Sunna et rapportent le plus le hadith. »* Ils furent nombreux à Bagdad jusqu'à la prise de la ville par les Tatars ; leur plus grand nombre se trouva ensuite au Shām (*al-Muqaddima*, t. 1 p. 566).
 
 ---
 
-## 🟣 L'Expansion Hanbalite : Le Cœur de l'Arabie
+## 🧭 Ce que Montre la Carte
 
-### La Carte Actuelle
+| Facteur | Exemple | Source |
+|---------|---------|--------|
+| 🐪 **Les voyages** | Les Maghrébins allaient au Ḥijāz, pas en Irak : ils prirent de Médine | *al-Muqaddima*, t. 1 p. 568 |
+| 👨‍🏫 **Les maîtres et les élèves** | Ash-Shāfi'ī enseigne en Égypte, al-Buwayṭī et al-Muzanī transmettent | *al-Muqaddima*, t. 1 p. 567 |
+| 🏛️ **Le pouvoir** | Les disciples d'Abū Ḥanīfa auprès des Abbassides ; le retour du fiqh shāfi'ite avec Ṣalāḥ ad-Dīn | *al-Muqaddima*, t. 1 p. 567 |
+| ⚔️ **Les épreuves** | Bagdad tombe aux mains des Tatars, les ḥanbalites se retrouvent au Shām | *al-Muqaddima*, t. 1 p. 566 |
 
-| Région | Pays |
-|--------|------|
-| **Arabie** | Arabie Saoudite, Qatar, Émirats (parties) |
-| **Historique** | Bagdad, Syrie (minoritaire) |
-
-### Pourquoi si Limité ?
-
-Le madhhab hanbali resta longtemps **minoritaire** car :
-1. Aḥmad refusait les postes officiels
-2. Pas d'adoption par un grand empire (avant les Saoudiens)
-3. Forte résistance théologique
-
-### Comment C'est Arrivé ?
-
-#### 1. Bagdad : La Base
-
-Aḥmad mourut à **Bagdad** (241 H). Ses étudiants y maintinrent une présence, mais minoritaire face aux hanafis officiels.
-
-<!-- EXPANSION:hanbali -->
+Cette carte est celle de leur époque. Elle a bougé depuis, au gré des mêmes forces : des voyages, des maîtres, des pouvoirs.
 
 ---
 
-## 📊 Tableau Récapitulatif
+## 💭 Réflexion
 
-| École | Zone Principale | Vecteur d'Expansion | Époque Clé |
-|-------|-----------------|---------------------|------------|
-| 🟢 Hanafi | Asie Centrale, Sous-continent, Turquie | Empires (Abbassides, Ottomans, Moghols) | 2e-10e siècle H |
-| 🟡 Maliki | Maghreb, Afrique de l'Ouest | Étudiants + Commerce transsaharien | 3e-7e siècle H |
-| 🔵 Shafi'i | Asie du Sud-Est, Afrique de l'Est | Commerce maritime (Yémen) | 7e-10e siècle H |
-| 🟣 Hanbali | Péninsule Arabique | Alliance politique (Saoudiens) | 12e-14e siècle H |
+Un Andalou devenait mālikite parce que la route du pèlerinage passait par Médine. Souvent, nous suivons l'école de nos parents, de notre pays, de la mosquée de notre quartier. Ce n'est pas un défaut : c'est ainsi que la science a toujours voyagé. L'important est de la prendre auprès de gens de confiance.
 
 ---
 
-## 🔀 Les Frontières Fluides
+## 📚 Résumé
 
-### Zones Mixtes
-
-Certaines régions ont connu plusieurs madhhabs :
-
-| Région | Madhhabs Présents |
-|--------|-------------------|
-| **Égypte** | Shafi'i (dominant), Maliki, Hanafi (officiel ottoman) |
-| **Syrie** | Hanafi, Shafi'i, Hanbali |
-| **Yémen** | Shafi'i (dominant), Zaïdi (shi'ite) |
-| **Inde** | Hanafi (dominant), Shafi'i (côtes) |
-
-### Changements Historiques
-
-| Région | Avant | Après |
-|--------|-------|-------|
-| Égypte | Maliki (Fatimides) | Shafi'i (Ayyoubides) |
-| Iraq | Mixte | Hanafi (Ottomans) |
-| Andalus | Maliki | Disparu (Reconquista) |
+| École | Ses terres, d'après les historiens | Source |
+|-------|------------------------------------|--------|
+| 🟡 Mālikite | Maghreb, Andalousie, une partie de l'Égypte et du Shām, Yémen, Soudan | *Siyar*, t. 8 p. 92 ; *al-Muqaddima*, t. 1 p. 568 |
+| 🟢 Ḥanafite | Irak, Inde, Chine, Transoxiane, pays des Persans | *al-Muqaddima*, t. 1 p. 566-567 |
+| 🔵 Shāfi'ite | Égypte surtout ; Irak, Khorassan, Transoxiane | *al-Muqaddima*, t. 1 p. 567 |
+| 🟣 Ḥanbalite | Bagdad et l'Irak, puis le Shām | *al-Muqaddima*, t. 1 p. 566 |
 
 ---
 
-## 💡 Leçons de Cette Géographie
-
-### 1. Le Rôle du Pouvoir
-
-L'adoption **officielle** par un État a été le facteur **le plus puissant** d'expansion.
-
-### 2. Le Rôle du Commerce
-
-Les **marchands** ont été des vecteurs silencieux mais efficaces (shafi'i maritime, maliki transsaharien).
-
-### 3. Le Rôle des Étudiants
-
-Les étudiants qui **retournaient** chez eux diffusaient ce qu'ils avaient appris (maliki au Maghreb).
-
-### 4. La Permanence
-
-Une fois établi, un madhhab tend à **persister** pendant des siècles. Le Maroc est maliki depuis 1200 ans.
-
----
-
-## 📝 Résumé
-
-| École | Mot-Clé Géographique |
-|-------|----------------------|
-| 🟢 Hanafi | **Empire** — là où les empires ottomans et moghols ont régné |
-| 🟡 Maliki | **Occident** — l'ouest du monde musulman |
-| 🔵 Shafi'i | **Océans** — les côtes et îles de l'océan Indien |
-| 🟣 Hanbali | **Arabie** — le cœur de la péninsule |
-
----
-
-## 📚 Sources
+## 📚 Sources et Références
 
 | Ouvrage | Auteur |
 |---------|--------|
-| *The Spread of Islam* | Nehemia Levtzion |
-| *An Introduction to Islamic Law* | Wael Hallaq |
-| *A History of Islamic Legal Theories* | Wael Hallaq |
-| *The Formation of the Sunni Schools of Law* | Christopher Melchert |
+| **Siyar A'lām an-Nubalā'** (éd. ar-Risāla) — t. 8 p. 91-92 | adh-Dhahabī |
+| **al-Muqaddima** (Tārīkh Ibn Khaldūn, t. 1) — p. 566-568 | Ibn Khaldūn |
 
----
-
-**والله أعلم**
-
-**رَبِّ زِدْنِي عِلْمًا — "Mon Seigneur, augmente ma science"**
+> 💡 **D'où viennent ces paroles ?** Les paroles de savants de cette leçon ont été lues dans les ouvrages ci-dessus, aux tomes et pages indiqués. Pour aller plus loin, étudie ces sources auprès d'un maître : rapproche-toi des savants et des enseignants de confiance de ta ville, et pose-leur tes questions. ﴿ Demandez donc aux gens du rappel si vous ne savez pas ﴾ [An-Nahl : 43]
 `;

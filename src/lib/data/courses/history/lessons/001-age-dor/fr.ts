@@ -1,242 +1,108 @@
 /**
  * Histoire Islamique - Leçon 001 : L'Âge d'Or du Fiqh
- * العصر الذهبي للفقه
- * 
- * Contexte historique : Pourquoi cette époque a produit ces génies ?
+ * Contenu en français : scène authentique, faits lus dans le Siyar d'adh-Dhahabī et la Muqaddima d'Ibn Khaldūn
  */
 
-export const content = `# 📜 العَصْرُ الذَّهَبِيُّ لِلْفِقْهِ — L'Âge d'Or du Fiqh
+export const content = `# 📜 L'Âge d'Or du Fiqh
 
-> **« إِنَّ اللَّهَ لَا يَقْبِضُ الْعِلْمَ انْتِزَاعًا يَنْتَزِعُهُ مِنَ الْعِبَادِ، وَلَكِنْ يَقْبِضُ الْعِلْمَ بِقَبْضِ الْعُلَمَاءِ »**
-> 
-> "Allah ne retire pas la science en l'arrachant aux serviteurs, mais Il la retire en reprenant les savants."
-> — **[Al-Bukhari 100, Muslim 2673]**
+> À Koufa, un homme né en 80 a vu de ses yeux Anas ibn Mālik, le serviteur du Messager d'Allah ﷺ, venu dans leur ville. Il s'appelle an-Nu'mān ibn Thābit : Abū Ḥanīfa. En 93, Anas meurt ; cette année-là naît Mālik, le futur imam de Médine. En 150, Abū Ḥanīfa meurt à Bagdad ; cette année-là naît ash-Shāfi'ī, qui dira : *« Je suis né à Gaza en 150. »* En 179, Mālik meurt ; cette année-là, un garçon de quinze ans commence à chercher la science : Aḥmad ibn Ḥanbal. (adh-Dhahabī, *Siyar A'lām an-Nubalā'*, t. 6 p. 391 et 401 ; t. 8 p. 49 ; t. 10 p. 10 ; t. 11 p. 180)
 
----
-
-## 📖 Mise en Contexte
-
-### Une Époque Extraordinaire
-
-Imaginez une époque où :
-- Un **marchand de tissus** à Koufa devient le plus grand juriste de son temps
-- Un **enfant orphelin** à Médine mémorise des milliers de hadiths et ne quitte jamais sa ville
-- Un **adolescent qurayshite** traverse le désert pour étudier et codifie une science nouvelle
-- Un **jeune homme** résiste à la torture plutôt que de trahir sa foi
-
-Cette époque a existé. C'est le **2ème et 3ème siècle de l'Hégire** (8ème-9ème siècle EC).
-
-En l'espace de **161 ans** (80-241 H), quatre hommes ont posé les fondations du Fiqh islamique tel que nous le connaissons aujourd'hui.
+Quatre vies qui se passent le relais, comme si la science ne devait jamais rester sans gardien. Cette leçon raconte l'époque qui les a vus naître.
 
 ---
 
-## 🌍 Le Contexte Historique
+## 📖 « Les Meilleurs des Gens »
 
-### 📅 La Timeline
+> **« خَيْرُ النَّاسِ قَرْنِي، ثُمَّ الَّذِينَ يَلُونَهُمْ، ثُمَّ الَّذِينَ يَلُونَهُمْ »**
+>
+> *« Les meilleurs des gens sont ceux de ma génération, puis ceux qui les suivent, puis ceux qui les suivent. »*
+>
+> — **[Al-Bukhari (2652), Muslim (2533)]**
 
-| Année H | Événement Majeur |
-|---------|------------------|
-| **41 H** | Début du califat Omeyyade (Mu'āwiya) |
-| **80 H** | 🟢 Naissance d'Abū Ḥanīfa à Koufa |
-| **93 H** | 🟡 Naissance de Mālik à Médine |
-| **~100-110 H** | Mort du dernier Compagnon, Abū aṭ-Ṭufayl (Anas ibn Mālik meurt vers 93 H) |
-| **132 H** | Chute des Omeyyades, début des Abbassides |
-| **150 H** | 🟢 Mort d'Abū Ḥanīfa / 🔵 Naissance de Shāfi'ī |
-| **164 H** | 🟣 Naissance d'Aḥmad à Bagdad |
-| **179 H** | 🟡 Mort de Mālik à Médine |
-| **204 H** | 🔵 Mort de Shāfi'ī au Caire |
-| **241 H** | 🟣 Mort d'Aḥmad à Bagdad |
+Les quatre imams ont grandi tout près de ces générations bénies :
 
-### 🏛️ Deux Empires, Deux Époques
-
-| Aspect | Omeyyades (41-132 H) | Abbassides (132-656 H) |
-|--------|---------------------|------------------------|
-| **Capitale** | Damas | Bagdad |
-| **Orientation** | Expansion militaire | Savoir et sciences |
-| **Langue** | Arabisation de l'État | Traductions massives |
-| **Imams concernés** | 🟢 Abū Ḥanīfa, 🟡 Mālik | 🔵 Shāfi'ī, 🟣 Aḥmad |
+- **Abū Ḥanīfa** est né *« du vivant des derniers Compagnons »*. Adh-Dhahabī précise : *« Il a vu Anas ibn Mālik quand celui-ci vint chez eux à Koufa, mais aucune parole qu'il aurait rapportée de l'un d'eux n'est établie. »* (*Siyar*, t. 6 p. 391)
+- **Mālik** chercha la science *« tout jeune, peu après la mort d'al-Qāsim et de Sālim »*, deux grands Successeurs de Médine, et apprit de Nāfi', d'az-Zuhrī et de bien d'autres (*Siyar*, t. 8 p. 49).
+- **Ash-Shāfi'ī** fut l'élève de Mālik, et **Aḥmad** celui d'ash-Shāfi'ī (*Siyar*, t. 10 p. 6-7) : la chaîne ne s'est jamais rompue.
 
 ---
 
-## 🔥 Pourquoi Cette Époque ?
+## 🕯️ Quand les Savants S'en Vont
 
-### 1️⃣ La Proximité avec le Prophète ﷺ
+Le Prophète ﷺ a annoncé comment la science quitterait les gens :
 
-| Imam | Distance du Prophète ﷺ |
-|------|------------------------|
-| 🟢 **Abū Ḥanīfa** | A rencontré des **Compagnons** (Anas ibn Mālik) |
-| 🟡 **Mālik** | Élève des **Tābi'ūn** (Nāfi', Ibn Shihāb) |
-| 🔵 **Shāfi'ī** | Élève de **Mālik** (2 générations) |
-| 🟣 **Aḥmad** | Élève de **Shāfi'ī** (3 générations) |
+> **« إِنَّ اللَّهَ لاَ يَقْبِضُ الْعِلْمَ انْتِزَاعًا، يَنْتَزِعُهُ مِنَ الْعِبَادِ، وَلَكِنْ يَقْبِضُ الْعِلْمَ بِقَبْضِ الْعُلَمَاءِ، حَتَّى إِذَا لَمْ يُبْقِ عَالِمًا، اتَّخَذَ النَّاسُ رُءُوسًا جُهَّالاً فَسُئِلُوا، فَأَفْتَوْا بِغَيْرِ عِلْمٍ، فَضَلُّوا وَأَضَلُّوا »**
+>
+> *« Allah ne retire pas la science en l'arrachant aux serviteurs ; Il la retire en reprenant les savants. Quand Il n'aura plus laissé de savant, les gens prendront pour chefs des ignorants : on les interrogera, ils répondront sans science, s'égareront et égareront les autres. »*
+>
+> — **[Al-Bukhari (100), Muslim (2673)]**
 
-> 💡 Vers 100-110 H meurt le dernier Compagnon. Abū Ḥanīfa, né en 80 H, a connu la fin de la génération bénie !
-
-### 2️⃣ L'Expansion de l'Islam
-
-L'Empire s'étend de l'Espagne à la Chine. Chaque région apporte ses questions :
-
-| Région | Problématiques Nouvelles |
-|--------|-------------------------|
-| **Irak** | Commerce, contrats complexes, urbanisation |
-| **Médine** | Préserver la Sunna, pratiques prophétiques |
-| **Égypte** | Mélange culturel, questions de Nīl |
-| **Perse** | Conversions massives, coutumes locales |
-
-### 3️⃣ La Fin de la Transmission Orale
-
-> ⚠️ **Urgence** : Les Compagnons meurent. Il faut **codifier** avant que la science ne se perde.
-
-C'est dans ce contexte que :
-- 🟡 **Mālik** compile le **Muwaṭṭa'** (premier livre de Fiqh/Hadith)
-- 🔵 **Shāfi'ī** écrit **Ar-Risāla** (première codification des Uṣūl)
-- 🟣 **Aḥmad** compile le **Musnad** (environ 27 000 hadiths, plus de 30 000 avec les répétitions)
+Chaque fois qu'un imam s'éteignait, un autre avait déjà pris le relais. C'est la première grâce de cette époque : la science n'est pas restée orpheline.
 
 ---
 
-## 🕌 Les 4 Imams dans leur Époque
+## 🗺️ Deux Traditions, Quatre Imams
 
-### 🟢 Abū Ḥanīfa (80-150 H) — L'Irakien
+Des siècles plus tard, Ibn Khaldūn décrit ainsi la naissance des écoles (*al-Muqaddima*, t. 1 p. 565-566) :
 
-**Le contexte :** Koufa est un centre intellectuel bouillonnant. Les questions hypothétiques abondent. Les convertis persans apportent leurs problématiques.
+| Imam | Ce qu'en dit Ibn Khaldūn |
+|------|--------------------------|
+| 🟢 **Abū Ḥanīfa** | *« Les gens de l'Irak : leur imam, chez qui leurs avis se sont fixés, est Abū Ḥanīfa an-Nu'mān ibn Thābit. Son rang en fiqh est inégalé ; ses pairs en ont témoigné, en particulier Mālik et ash-Shāfi'ī. »* |
+| 🟡 **Mālik** | *« Les gens du Ḥijāz : leur imam était Mālik ibn Anas al-Aṣbaḥī, l'imam de la Demeure de l'Hégire. »* Il s'appuyait en plus sur la pratique des gens de Médine, transmise de génération en génération depuis ceux qui avaient vu le Prophète ﷺ agir. |
+| 🔵 **Ash-Shāfi'ī** | *« Il partit en Irak après Mālik, rencontra les disciples de l'imam Abū Ḥanīfa et prit d'eux ; il mêla la voie des gens du Ḥijāz à celle des gens de l'Irak. »* |
+| 🟣 **Aḥmad** | *« Il était parmi les plus grands des traditionnistes. »* Ses disciples étudièrent aussi auprès de ceux d'Abū Ḥanīfa, avec leur large provision de hadiths. |
 
-> **« كَانَ يُفَرِّعُ الْمَسَائِلَ وَيُوَلِّدُهَا »**
-> "Il multipliait les questions et les développait."
-> — Description de sa méthode
-
-**Sa réponse :** Développer le **Ra'y** (raisonnement) et le **Qiyās** (analogie) pour répondre à des situations nouvelles.
-
----
-
-### 🟡 Mālik ibn Anas (93-179 H) — Le Médinois
-
-**Le contexte :** Médine est la ville du Prophète ﷺ. Les pratiques des habitants remontent aux Compagnons. Mais les innovations menacent.
-
-> **« مَا تَرَكْتُ الْمَدِينَةَ إِلَّا لِلْحَجِّ »**
-> "Je n'ai jamais quitté Médine sauf pour le Hajj."
-> — Imam Mālik
-
-**Sa réponse :** Préserver le **'Amal Ahl al-Madīna** (la pratique des Médinois) comme source de Fiqh.
+Deux grandes manières de travailler se répondent : celle des gens de l'opinion raisonnée (*ahl ar-ra'y*) en Irak, et celle des gens du hadith (*ahl al-ḥadīth*) au Ḥijāz. Les quatre imams ont puisé dans l'une et l'autre.
 
 ---
 
-### 🔵 Ash-Shāfi'ī (150-204 H) — Le Voyageur
+## 📊 Les Quatre en un Coup d'Œil
 
-**Le contexte :** L'Empire est vaste. Les écoles de Koufa et Médine divergent. Il faut une **méthode** pour trancher.
+| Imam | Ville | Naissance | Mort | Source |
+|------|-------|-----------|------|--------|
+| 🟢 **Abū Ḥanīfa** | Koufa | 80 | 150, en prison à Bagdad, à soixante-dix ans | *Siyar*, t. 6 p. 390-391, 401 et 403 |
+| 🟡 **Mālik** | Médine | 93 | 179 | *Siyar*, t. 8 p. 48-49 et 130 |
+| 🔵 **Ash-Shāfi'ī** | Gaza, puis La Mecque dès deux ans | 150 | 204, à un peu plus de cinquante ans | *Siyar*, t. 10 p. 6, 10 et 76 |
+| 🟣 **Aḥmad** | Bagdad | 164 | 241, un vendredi | *Siyar*, t. 11 p. 178-179, 334 et 337 |
 
-> **« إِذَا صَحَّ الْحَدِيثُ فَهُوَ مَذْهَبِي »**
-> "Si le hadith est authentique, c'est mon madhhab."
-> — Imam Shāfi'ī
-
-**Sa réponse :** Codifier les **Uṣūl al-Fiqh** (fondements de la jurisprudence) dans *Ar-Risāla*.
-
----
-
-### 🟣 Aḥmad ibn Ḥanbal (164-241 H) — Le Gardien
-
-**Le contexte :** La Mu'tazila domine. Le calife impose que le Coran est "créé". Les savants cèdent sous la torture.
-
-> **« أَنَا لَسْتُ بِصَاحِبِ كَلَامٍ، وَلَا أَرَى الْكَلَامَ فِي شَيْءٍ مِنْ هَذَا »**
-> "Je ne suis pas un homme de Kalām. Je ne vois pas [l'utilité de] débattre sur cela."
-> — Imam Aḥmad
-
-**Sa réponse :** S'accrocher au **Naṣṣ** (texte) et refuser toute innovation, même sous la torture.
+Ash-Shāfi'ī finit sa vie en Égypte : il s'y installa chez les Banū 'Abd al-Ḥakam, et plusieurs d'entre eux prirent de lui (Ibn Khaldūn, *al-Muqaddima*, t. 1 p. 567).
 
 ---
 
-## 📊 Les 4 Imams en Parallèle
+## 🌳 Pourquoi Quatre ?
 
-| Aspect | 🟢 Abū Ḥanīfa | 🟡 Mālik | 🔵 Shāfi'ī | 🟣 Aḥmad |
-|--------|--------------|----------|------------|----------|
-| **Ville** | Koufa (Irak) | Médine | Gaza → Égypte | Bagdad |
-| **Origine** | Perse | Arabe (Yémen) | Quraysh | Arabe (Shaybān) |
-| **Profession** | Marchand | Savant/Mufti | Savant voyageur | Muhaddith |
-| **Époque** | Omeyyades | Omeyyades/Abbassides | Abbassides | Abbassides |
-| **Durée de vie** | 70 ans | 86 ans | 54 ans | 77 ans |
-| **Hadiths compilés** | — | 1 700 (Muwaṭṭa') | — | ~27 000 (Musnad) |
+Ces quatre-là n'étaient pas seuls. Adh-Dhahabī cite, à côté d'eux, al-Awzā'ī, Sufyān ath-Thawrī, al-Layth et bien d'autres, puis constate : *« L'école d'al-Awzā'ī fut célèbre un temps, puis ses disciples s'effacèrent… Il ne reste aujourd'hui que ces quatre écoles. »* (*Siyar*, t. 8 p. 91-92)
+
+Ibn Khaldūn dit la même chose : *« Le suivi des écoles s'arrêta, dans les grandes villes, à ces quatre-là. »* (*al-Muqaddima*, t. 1 p. 566). Le cours « Les Écoles de Fiqh au Quotidien » raconte ces écoles disparues.
 
 ---
 
-## 💡 Pourquoi 4 Écoles et pas Plus ?
+## 💭 Réflexion
 
-### Des Dizaines de Savants, 4 Survivants
-
-À cette époque, il y avait **beaucoup** d'autres écoles :
-- L'école d'**Al-Awzā'ī** (Syrie)
-- L'école de **Sufyān ath-Thawrī** (Koufa)
-- L'école de **Layth ibn Sa'd** (Égypte)
-- L'école de **Dāwūd aẓ-Ẓāhirī** (littéraliste)
-
-**Pourquoi seules 4 ont survécu ?**
-
-| Raison | Explication |
-|--------|-------------|
-| **Élèves dévoués** | Chaque imam a eu des élèves qui ont codifié et transmis |
-| **Ouvrages préservés** | Les livres ont survécu et ont été copiés |
-| **Soutien politique** | À certaines époques, des califes ont favorisé ces écoles |
-| **Géographie** | Chaque école s'est implantée dans une région |
+Abū Ḥanīfa n'a pas vu Mālik grandir pour devenir l'imam de Médine ; Mālik n'a pas vu Aḥmad tenir tête aux califes. Chacun a fait sa part, puis l'a confiée à d'autres. Et toi, de qui as-tu reçu ce que tu sais de ta religion ? À qui le transmettras-tu ?
 
 ---
 
-## 🌍 La Répartition Géographique
+## 📚 Résumé
 
-| Région | École Dominante | Raison Historique |
-|--------|----------------|-------------------|
-| 🇹🇷 Turquie, 🇵🇰 Pakistan, 🇮🇳 Inde | 🟢 **Hanafite** | Empire Ottoman, Sultanat de Delhi |
-| 🇲🇦 Maghreb, 🇲🇱 Afrique de l'Ouest | 🟡 **Malikite** | Marchands et savants de Kairouan |
-| 🇪🇬 Égypte, 🇮🇩 Indonésie, 🇲🇾 Malaisie | 🔵 **Shafiite** | Shāfi'ī est mort en Égypte, marchands yéménites |
-| 🇸🇦 Arabie Saoudite | 🟣 **Hanbalite** | Mouvement de réforme (18ème siècle) |
-
----
-
-## 🔗 La Chaîne qui les Unit
-
-| Niveau | Génération |
-|--------|------------|
-| **1** | LE PROPHÈTE ﷺ |
-| **2** | COMPAGNONS (الصحابة) : Ibn Mas'ūd, Ibn 'Umar, 'Ā'isha... |
-| **3** | TĀBI'ŪN (التابعون) : Nāfi', Ibrahim an-Nakha'ī, Sa'īd... |
-| **4** | 🟢 ABŪ ḤANĪFA (80-150 H) ← 🟡 MĀLIK (93-179 H) |
-| **5** | 🔵 ASH-SHĀFI'Ī (150-204 H) — élève de Mālik et influencé par Abū Ḥanīfa |
-| **6** | 🟣 AḤMAD IBN ḤANBAL (164-241 H) — élève de Shāfi'ī |
-
-> 💡 Ils sont **tous connectés** par des chaînes de transmission. Ce n'est pas un hasard !
-
----
-
-## ❓ Questions de Réflexion
-
-1. **Pourquoi** les grandes écoles sont-elles nées en Irak et à Médine, pas à La Mecque ou Damas ?
-
-2. **Comment** le contexte politique (Omeyyades vs Abbassides) a-t-il influencé la science du Fiqh ?
-
-3. **Pourquoi** certaines écoles ont disparu (Awzā'ī, Layth) alors que d'autres ont survécu ?
-
----
-
-## 📝 Résumé des Points Clés
-
-| Point | À Retenir |
+| Point | À retenir |
 |-------|-----------|
-| 1️⃣ | Les 4 imams ont vécu sur **161 ans** (80-241 H) |
-| 2️⃣ | Ils étaient **proches** du Prophète ﷺ (1-3 générations) |
-| 3️⃣ | Chacun a **répondu** aux défis de son contexte |
-| 4️⃣ | Ils sont **tous connectés** par des chaînes de transmission |
-| 5️⃣ | 4 écoles ont survécu grâce à leurs **élèves et leurs livres** |
+| 🕰️ Le relais | Mālik naît l'année où meurt Anas ; ash-Shāfi'ī, l'année où meurt Abū Ḥanīfa ; Aḥmad commence à étudier l'année où meurt Mālik (*Siyar*) |
+| 📖 Les générations | « Les meilleurs des gens sont ceux de ma génération, puis ceux qui les suivent » (al-Bukhārī 2652) |
+| 🕯️ La science | Elle s'en va avec les savants (al-Bukhārī 100) |
+| 🗺️ Deux traditions | Gens de l'opinion en Irak, gens du hadith au Ḥijāz (Ibn Khaldūn) |
+| 🌳 Quatre écoles | Les autres se sont éteintes (*Siyar*, t. 8 p. 92) |
 
 ---
 
-## 📚 Sources
+## 📚 Sources et Références
 
 | Ouvrage | Auteur |
 |---------|--------|
-| *Siyar A'lām an-Nubalā'* | Adh-Dhahabī |
-| *Tārīkh al-Islām* | Adh-Dhahabī |
-| *Al-Bidāya wa-n-Nihāya* | Ibn Kathīr |
-| *Al-Intiqā'* | Ibn 'Abd al-Barr |
+| **Sahih Al-Bukhari** — n° 100 et 2652 | Imam Al-Bukhari |
+| **Sahih Muslim** — n° 2533 et 2673 | Imam Muslim |
+| **Siyar A'lām an-Nubalā'** (éd. ar-Risāla) — t. 6 p. 390-391, 401 et 403 ; t. 8 p. 48-49, 91-92 et 130 ; t. 10 p. 6-7, 10 et 76 ; t. 11 p. 178-180, 334 et 337 | adh-Dhahabī |
+| **al-Muqaddima** (Tārīkh Ibn Khaldūn, t. 1) — p. 565-567 | Ibn Khaldūn |
 
----
-
-**والله أعلم**
-
-**رَبِّ زِدْنِي عِلْمًا**
+> 💡 **D'où viennent ces paroles ?** Les paroles de savants de cette leçon ont été lues dans les ouvrages ci-dessus, aux tomes et pages indiqués. Pour aller plus loin, étudie ces sources auprès d'un maître : rapproche-toi des savants et des enseignants de confiance de ta ville, et pose-leur tes questions. ﴿ Demandez donc aux gens du rappel si vous ne savez pas ﴾ [An-Nahl : 43]
 `;

@@ -1,343 +1,83 @@
 /**
  * Histoire Islamique - Leçon 008 : Points de Convergence
- * نقاط الاتفاق
- * 
- * Ce sur quoi les 4 écoles s'accordent
+ * Contenu en français : scène authentique (Muslim 8), accords lus dans Bidāyat al-Mujtahid et Raf' al-Malām
  */
 
-export const content = `# 🤝 Points de Convergence — نِقَاطُ الاتِّفَاقِ
+export const content = `# 🤝 Points de Convergence
 
-> **«Ma communauté ne s'accordera jamais sur l'erreur.»**
-> — **Le Prophète ﷺ** [at-Tirmidhī 2167] — chaînes faibles prises une à une, que des savants jugent renforcées par leur ensemble
+> 'Umar ibn al-Khaṭṭāb raconte : un jour, alors qu'ils étaient auprès du Messager d'Allah ﷺ, surgit un homme aux vêtements d'une blancheur éclatante et aux cheveux d'un noir intense. On ne voyait sur lui aucune trace de voyage, et aucun d'eux ne le connaissait. Il s'assit face au Prophète ﷺ, appuya ses genoux contre les siens, posa ses mains sur ses cuisses et dit : *« Ô Muḥammad, parle-moi de l'Islam. »* (Muslim 8)
 
----
-
-## 📖 Introduction
-
-On parle souvent des **différences** entre les quatre écoles. Mais on oublie l'essentiel :
-
-**Les quatre imams s'accordent sur 90% des questions de fiqh.**
-
-Ce cours explore ces **points d'accord** — les fondements communs qui unissent les musulmans par-delà les différences de points de vue.
+La réponse qui suit est la base que les quatre imams, et tous les musulmans avec eux, ont reçue sans la discuter. Cette leçon présente ce sur quoi ils s'accordent.
 
 ---
 
-## 🕋 Les Piliers de l'Islam
+## 🕋 Les Piliers que Personne ne Discute
 
-### Accord Absolu
+Le Prophète ﷺ répondit :
 
-Les quatre écoles s'accordent **unanimement** sur les cinq piliers :
+> **« الإِسْلاَمُ أَنْ تَشْهَدَ أَنْ لاَ إِلَهَ إِلاَّ اللَّهُ وَأَنَّ مُحَمَّدًا رَسُولُ اللَّهِ وَتُقِيمَ الصَّلاَةَ وَتُؤْتِيَ الزَّكَاةَ وَتَصُومَ رَمَضَانَ وَتَحُجَّ الْبَيْتَ إِنِ اسْتَطَعْتَ إِلَيْهِ سَبِيلاً »**
+>
+> *« L'Islam, c'est que tu attestes qu'il n'y a de divinité qu'Allah et que Muḥammad est le Messager d'Allah, que tu accomplisses la prière, que tu acquittes la zakât, que tu jeûnes le Ramadan, et que tu fasses le pèlerinage de la Maison si tu en as les moyens. »*
+>
+> — **[Muslim (8)]**
 
-| Pilier | Accord |
-|--------|--------|
-| 1️⃣ **Shahāda** | Obligatoire, condition d'entrée en Islam |
-| 2️⃣ **Ṣalāt** | 5 prières quotidiennes obligatoires |
-| 3️⃣ **Zakāt** | Obligatoire sur les biens atteignant le niṣāb |
-| 4️⃣ **Ṣawm** | Ramadan obligatoire pour tout musulman pubère |
-| 5️⃣ **Ḥajj** | Obligatoire une fois dans la vie si possible |
+Ibn Rushd, qui a consacré un livre entier à comparer les avis des juristes, *Bidāyat al-Mujtahid*, note à propos de ces piliers :
 
-> «Ces piliers sont le socle commun. Aucun imam n'a jamais divergé sur leur obligation.»
-> — Consensus des savants
-
----
-
-## 📿 La Prière (al-Ṣalāt)
-
-### Accords Fondamentaux
-
-| Élément | Accord des 4 écoles |
-|---------|---------------------|
-| **Nombre** | 5 prières quotidiennes |
-| **Direction** | Face à la Qibla (Kaaba) |
-| **Pureté** | Wuḍū' ou tayammum requis |
-| **Horaires** | Délimités par le soleil |
-| **Rukū' et Sujūd** | Obligatoires dans chaque rak'a |
-
-### Les Arkān (Piliers de la Prière)
-
-Tous les imams s'accordent sur les **piliers essentiels** :
-
-1. **Takbīrat al-Iḥrām** — Le premier «Allāhu Akbar»
-2. **Al-Qiyām** — Se tenir debout (si capable)
-3. **Qirā'at al-Fātiḥa** — Réciter la Fātiḥa
-4. **Al-Rukū'** — L'inclinaison
-5. **Al-Sujūd** — La prosternation
-6. **Al-Julūs al-Akhīr** — L'assise finale
-7. **Al-Taslīm** — Le salut final
-
-> Les différences de points de vue portent sur les **modalités** (comment faire), pas sur les **piliers** eux-mêmes.
+| Pilier | Ce qu'en dit Ibn Rushd | Source |
+|--------|------------------------|--------|
+| 🕌 **La prière** | *« Les musulmans sont d'accord que les cinq prières ont cinq temps, qui sont une condition de leur validité. »* | t. 1 p. 100 |
+| 🌙 **Le jeûne** | *« Le jeûne du mois de Ramadan est obligatoire par le Livre, la Sunna et le consensus. »* | t. 2 p. 45 |
+| 🕋 **Le pèlerinage** | *« Son obligation ne fait l'objet d'aucune divergence »*, à cause de la parole d'Allah : ﴿ Et c'est un devoir envers Allah pour les gens qui ont les moyens, d'aller faire le pèlerinage de la Maison ﴾ [Al-Imran : 97] | t. 2 p. 83 |
 
 ---
 
-## 🌙 Le Jeûne (al-Ṣawm)
+## 📖 Une Même Règle : Suivre le Prophète ﷺ
 
-### Accords sur le Ramadan
+Ibn Taymiyya écrit, au début de son épître *Raf' al-Malām 'an al-A'imma al-A'lām* (« Lever le blâme qui pèse sur les grands imams ») :
 
-| Aspect | Accord |
-|--------|--------|
-| **Obligation** | Fard 'ayn pour tout musulman pubère |
-| **Durée** | Du fajr au maghrib |
-| **Intention** | Nécessaire avant le fajr |
-| **Rupture** | Par manger, boire, ou relation intime |
+*« Qu'on le sache : aucun des imams que la communauté a reçus d'un accueil général ne s'oppose volontairement au Messager d'Allah ﷺ dans quoi que ce soit de sa Sunna, petit ou grand. Ils sont d'accord, d'un accord certain, sur l'obligation de suivre le Messager ﷺ, et sur le fait que tout homme peut être suivi ou délaissé dans ce qu'il dit, sauf le Messager d'Allah ﷺ. »* (*Raf' al-Malām*, t. 1 p. 8-9)
 
-### Ce qui Annule le Jeûne
-
-Les quatre écoles s'accordent que ces actes **annulent** le jeûne :
-
-- 🍽️ Manger ou boire **volontairement**
-- 💑 Relations intimes
-- 🤮 Vomir **volontairement**
-- 🩸 Menstruation ou lochies
-
-### Excuses Valides
-
-Accord sur les **excuses** permettant de ne pas jeûner :
-
-- 🤰 Grossesse et allaitement (si risque)
-- 🤒 Maladie
-- 🚗 Voyage
-- 👴 Vieillesse extrême
+C'est ce que chacun d'eux avait dit à sa manière (voir la leçon « Les Méthodes des Imams »).
 
 ---
 
-## 💰 La Zakāt
+## 🌳 D'Accord sur le Principe, Différents dans le Détail
 
-### Accords Fondamentaux
+Les mêmes pages d'Ibn Rushd montrent comment l'accord et la divergence se rencontrent :
 
-| Aspect | Accord |
-|--------|--------|
-| **Obligation** | Sur les biens atteignant le niṣāb |
-| **Taux de base** | 2,5% sur l'or, l'argent, les marchandises |
-| **Bénéficiaires** | Les 8 catégories mentionnées dans le Coran |
-| **Ḥawl** | Une année lunaire de possession |
+- **La prière** : ils sont d'accord sur les cinq temps et sur le fait qu'il y a des temps de mérite et des temps de latitude ; *« ils ont divergé sur les limites »* de ces temps (*Bidāyat al-Mujtahid*, t. 1 p. 100).
+- **Le pèlerinage** : *« il n'y a pas de divergence »* sur le fait que la capacité est une condition ; ils divergent sur le détail de cette capacité (*Bidāyat al-Mujtahid*, t. 2 p. 84).
 
-### Les 8 Catégories (Coran 9:60)
-
-Toutes les écoles s'accordent sur les bénéficiaires :
-
-1. **Al-Fuqarā'** — Les pauvres
-2. **Al-Masākīn** — Les nécessiteux
-3. **Al-'Āmilīn 'alayhā** — Les collecteurs de zakāt
-4. **Al-Mu'allafa qulūbuhum** — Ceux dont on veut gagner les cœurs
-5. **Fī al-Riqāb** — Pour libérer les esclaves
-6. **Al-Ghārimīn** — Les endettés
-7. **Fī sabīl Allāh** — Dans le chemin d'Allah
-8. **Ibn al-Sabīl** — Le voyageur démuni
+Mālik l'avait dit en une phrase, quand il refusa qu'on impose son *Muwaṭṭa'* : *« Les Compagnons ont divergé dans les questions de détail. »* (adh-Dhahabī, *Siyar A'lām an-Nubalā'*, t. 8 p. 98). Le tronc est commun ; ce sont les branches qui diffèrent.
 
 ---
 
-## 🕋 Le Pèlerinage (al-Ḥajj)
+## 💭 Réflexion
 
-### Accords sur les Arkān
-
-Les quatre écoles s'accordent sur les **piliers du Hajj** :
-
-| Pilier | Description |
-|--------|-------------|
-| **Al-Iḥrām** | Entrer en état de sacralisation |
-| **Al-Wuqūf bi-'Arafa** | Stationner à 'Arafa le 9 Dhū al-Ḥijja |
-| **Al-Ṭawāf** | Circumambulation de la Kaaba |
-| **Al-Sa'y** | Parcours entre Ṣafā et Marwa |
-
-### Accords sur les Interdits
-
-En état d'iḥrām, **tous** s'accordent qu'il est interdit de :
-
-- ✂️ Couper les cheveux ou les ongles
-- 🧴 Utiliser du parfum
-- 💑 Relations intimes
-- 🐝 Chasser le gibier terrestre
-- 💍 Se marier ou demander en mariage
+On entend souvent parler des désaccords entre écoles ; on entend moins parler de tout ce qu'elles partagent : la même attestation de foi, les mêmes cinq prières, le même jeûne, le même pèlerinage, et la même règle de suivre le Prophète ﷺ. Quand tu rencontres un musulman d'une autre école, par quoi commences-tu : ce qui vous sépare, ou ce qui vous unit ?
 
 ---
 
-## 👨‍👩‍👧 Le Mariage (al-Nikāḥ)
+## 📚 Résumé
 
-### Accords Fondamentaux
-
-| Aspect | Accord |
-|--------|--------|
-| **Légitimité** | Le mariage est licite et recommandé |
-| **Piliers** | Consentement, walī, témoins, mahr |
-| **Femmes interdites** | Les maḥārim listées dans le Coran |
-| **Polygamie** | Maximum 4 épouses avec justice |
-
-### Femmes Définitivement Interdites
-
-Les quatre écoles s'accordent sur les **maḥārim** absolues :
-
-- 👩 La mère et les grand-mères
-- 👧 La fille et les petites-filles
-- 👩‍👧 La sœur
-- 👩‍👧‍👦 La tante paternelle et maternelle
-- 👩‍👦 La nièce
-- 👶 La mère de lait
-- 👧 La sœur de lait
-- 👩‍👦 La belle-mère (épouse du père)
-- 👧 La belle-fille (fille de l'épouse)
+| Point | À retenir | Source |
+|-------|-----------|--------|
+| 🕋 Les piliers | L'attestation, la prière, la zakât, le jeûne, le pèlerinage | Muslim 8 |
+| 📖 Le consensus | Prière, jeûne, pèlerinage : obligations sans divergence | *Bidāyat al-Mujtahid*, t. 1 p. 100 ; t. 2 p. 45 et 83 |
+| 🧭 La règle | Aucun imam ne s'oppose volontairement à la Sunna | *Raf' al-Malām*, t. 1 p. 8-9 |
+| 🌳 Le détail | D'accord sur le principe, divergence sur les limites | *Bidāyat al-Mujtahid*, t. 1 p. 100 ; t. 2 p. 84 |
 
 ---
 
-## 🍖 L'Alimentation (al-Aṭ'ima)
-
-### Accords sur le Ḥalāl et le Ḥarām
-
-| Catégorie | Accord |
-|-----------|--------|
-| **Ḥalāl** | Animaux abattus selon la sharī'a |
-| **Ḥarām** | Porc, sang, bête morte, dédié aux idoles |
-| **Condition** | Mention du nom d'Allah à l'abattage |
-
-### Animaux Unanimement Ḥarām
-
-- 🐷 Le porc et ses dérivés
-- 🩸 Le sang répandu
-- ❌ La bête morte (non égorgée)
-- 🦁 Les animaux à canines (prédateurs)
-- 🦅 Les oiseaux à serres (rapaces)
-
-### Animaux Unanimement Ḥalāl
-
-- 🐄 Bovins, ovins, caprins
-- 🐪 Chameaux
-- 🦌 Gibier licite (si chassé correctement)
-- 🐔 Volaille (poulet, dinde, etc.)
-
----
-
-## 💼 Les Transactions (al-Mu'āmalāt)
-
-### Accords Fondamentaux
-
-| Principe | Accord |
-|----------|--------|
-| **Ribā** | Strictement interdit |
-| **Gharar** | Les contrats aléatoires excessifs interdits |
-| **Consentement** | Base de tout contrat |
-| **Propriété** | Droit protégé |
-
-### Types de Ribā Interdits
-
-Toutes les écoles s'accordent sur l'interdiction :
-
-- 💰 **Ribā al-Faḍl** : Échanger or contre or (ou même type) avec surplus
-- ⏰ **Ribā al-Nasī'a** : Surplus lié au délai de paiement
-- 🏦 **Prêt à intérêt** : Tout prêt qui génère un surplus
-
-### Contrats Unanimement Valides
-
-- 📝 **Bay'** : Vente simple
-- 🏠 **Ijāra** : Location
-- 🤝 **Wakāla** : Mandat
-- 🎁 **Hiba** : Donation
-- 📜 **Waṣiyya** : Testament (dans la limite du tiers)
-
----
-
-## ⚖️ La Croyance (al-'Aqīda)
-
-### Les Fondements Communs
-
-Les quatre imams étaient sur la même **'aqīda** :
-
-| Aspect | Accord |
-|--------|--------|
-| **Tawḥīd** | Unicité d'Allah |
-| **Prophètes** | Croyance en tous les prophètes |
-| **Livres** | Croyance en tous les Livres révélés |
-| **Anges** | Croyance aux anges |
-| **Jour Dernier** | Résurrection, jugement, paradis et enfer |
-| **Qadar** | Le destin, bon et mauvais |
-
-### Ahl al-Sunna wa'l-Jamā'a
-
-Les quatre imams sont considérés comme les piliers de **Ahl al-Sunna** :
-
-> «Je n'ai jamais entendu un de ces imams dire quoi que ce soit qui contredise le Coran et la Sunna.»
-> — **Al-Dhahabī**
-
----
-
-## 📋 Tableau Récapitulatif
-
-| Domaine | Exemples d'Accords |
-|---------|-------------------|
-| **'Ibādāt** | 5 piliers, piliers de la prière, annulants du jeûne |
-| **Mu'āmalāt** | Interdiction du ribā et du gharar |
-| **Munākahāt** | Maḥārim, piliers du mariage |
-| **Aṭ'ima** | Interdiction du porc, du sang, de la bête morte |
-| **'Aqīda** | 6 piliers de la foi |
-
----
-
-## 💡 Pourquoi Ces Accords ?
-
-### 1. Sources Communes
-
-Les quatre imams puisaient aux **mêmes sources** : Coran et Sunna. Sur les questions claires, pas de divergence.
-
-### 2. Transmission Continue
-
-Ces accords sont transmis par **tawātur** (chaînes massives). Aucun doute possible.
-
-### 3. Pratique de la Umma
-
-La communauté musulmane a **pratiqué** ces accords depuis 1400 ans sans interruption.
-
-### 4. Raison et Nature
-
-Ces accords correspondent à la **fiṭra** (nature saine) et à la raison humaine.
-
----
-
-## 🌍 L'Unité dans la Diversité
-
-### Le Message
-
-Les différences de points de vue entre écoles portent sur des **détails** :
-- Comment lever les mains dans la prière
-- Où placer les mains après
-- Les formules du tashahhud
-
-Mais sur l'**essentiel** — les obligations, les interdictions majeures, les piliers — il y a **consensus**.
-
-### Une Citation Célèbre
-
-> «L'accord des imams est miséricorde, leurs différences de points de vue sont richesse.»
-> — Sagesse populaire
-
----
-
-## 📝 Résumé
-
-| Ce qui est Commun | Proportion |
-|-------------------|------------|
-| Piliers de l'Islam | 100% |
-| Piliers de la Prière | 100% |
-| Annulants du Jeûne | ~95% |
-| Bénéficiaires de Zakāt | 100% |
-| Piliers du Ḥajj | 100% |
-| Femmes interdites au mariage | 100% |
-| Aliments ḥarām (majeurs) | 100% |
-| Interdiction du Ribā | 100% |
-| Fondements de l'Aqīda | 100% |
-
-**Les différences de points de vue ne concernent que 5-10% des questions de fiqh — les détails, pas les principes.**
-
----
-
-## 📚 Sources
+## 📚 Sources et Références
 
 | Ouvrage | Auteur |
 |---------|--------|
-| *Al-Ijmā'* | Ibn al-Mundhir |
-| *Marātib al-Ijmā'* | Ibn Ḥazm |
-| *Al-Mughnī* | Ibn Qudāma |
-| *Bidāyat al-Mujtahid* | Ibn Rushd |
+| **Le Coran** — Al-Imran : 97 | — |
+| **Sahih Muslim** — n° 8 | Imam Muslim |
+| **Bidāyat al-Mujtahid wa Nihāyat al-Muqtaṣid** — t. 1 p. 100 ; t. 2 p. 45, 83 et 84 | Ibn Rushd (le petit-fils) |
+| **Raf' al-Malām 'an al-A'imma al-A'lām** — t. 1 p. 8-9 | Ibn Taymiyya |
+| **Siyar A'lām an-Nubalā'** (éd. ar-Risāla) — t. 8 p. 98 | adh-Dhahabī |
 
----
-
-**والله أعلم**
-
-**رَبِّ زِدْنِي عِلْمًا — "Mon Seigneur, augmente ma science"**
+> 💡 **D'où viennent ces paroles ?** Les paroles de savants de cette leçon ont été lues dans les ouvrages ci-dessus, aux tomes et pages indiqués. Pour aller plus loin, étudie ces sources auprès d'un maître : rapproche-toi des savants et des enseignants de confiance de ta ville, et pose-leur tes questions. ﴿ Demandez donc aux gens du rappel si vous ne savez pas ﴾ [An-Nahl : 43]
 `;

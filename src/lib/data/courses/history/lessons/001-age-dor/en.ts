@@ -1,235 +1,108 @@
 /**
  * Islamic History - Lesson 001: The Golden Age of Fiqh
- * العصر الذهبي للفقه
- * 
- * Historical Context: Why did this era produce these geniuses?
+ * English content: authentic scene, facts read in adh-Dhahabī's Siyar and Ibn Khaldūn's Muqaddima
  */
 
-export const content = `# 📜 العَصْرُ الذَّهَبِيُّ لِلْفِقْهِ — The Golden Age of Fiqh
+export const content = `# 📜 The Golden Age of Fiqh
 
-> **"Allah does not take away knowledge by snatching it from people, but He takes it away by taking away the scholars."**
+> In Kufa, a man born in the year 80 saw with his own eyes Anas ibn Mālik, the servant of the Messenger of Allah ﷺ, who had come to their town. His name was an-Nu'mān ibn Thābit: Abū Ḥanīfa. In 93, Anas died; that same year Mālik was born, the future imam of Medina. In 150, Abū Ḥanīfa died in Baghdad; that same year ash-Shāfi'ī was born, who would say: *"I was born in Gaza in 150."* In 179, Mālik died; that same year a fifteen-year-old boy began to seek knowledge: Aḥmad ibn Ḥanbal. (adh-Dhahabī, *Siyar A'lām an-Nubalā'*, vol. 6 p. 391 and 401; vol. 8 p. 49; vol. 10 p. 10; vol. 11 p. 180)
+
+Four lives passing the torch to one another, as if knowledge was never to be left without a guardian. This lesson tells of the age that saw them born.
+
+---
+
+## 📖 "The Best of People"
+
+> **« خَيْرُ النَّاسِ قَرْنِي، ثُمَّ الَّذِينَ يَلُونَهُمْ، ثُمَّ الَّذِينَ يَلُونَهُمْ »**
 >
-> — **[Al-Bukhari 100, Muslim 2673]**
+> *"The best of people are those of my generation, then those who follow them, then those who follow them."*
+>
+> — **[Al-Bukhari (2652), Muslim (2533)]**
+
+The four imams grew up very close to these blessed generations:
+
+- **Abū Ḥanīfa** was born *"in the lifetime of the last Companions"*. Adh-Dhahabī specifies: *"He saw Anas ibn Mālik when he came to them in Kufa, but no word that he narrated from any of them is established."* (*Siyar*, vol. 6 p. 391)
+- **Mālik** sought knowledge *"while still very young, shortly after the death of al-Qāsim and Sālim"*, two great Successors of Medina, and learned from Nāfi', az-Zuhrī and many others (*Siyar*, vol. 8 p. 49).
+- **Ash-Shāfi'ī** was Mālik's student, and **Aḥmad** was among those who narrated from ash-Shāfi'ī (*Siyar*, vol. 10 p. 6-7): the chain was never broken.
 
 ---
 
-## 📖 Setting the Scene
+## 🕯️ When the Scholars Depart
 
-### An Extraordinary Era
+The Prophet ﷺ foretold how knowledge would leave the people:
 
-Imagine an era where:
-- A **fabric merchant** in Kufa becomes the greatest jurist of his time
-- An **orphan child** in Medina memorizes thousands of hadiths and never leaves his city
-- A **Qurayshi teenager** crosses the desert to study and codifies a new science
-- A **young man** endures torture rather than betray his faith
+> **« إِنَّ اللَّهَ لاَ يَقْبِضُ الْعِلْمَ انْتِزَاعًا، يَنْتَزِعُهُ مِنَ الْعِبَادِ، وَلَكِنْ يَقْبِضُ الْعِلْمَ بِقَبْضِ الْعُلَمَاءِ، حَتَّى إِذَا لَمْ يُبْقِ عَالِمًا، اتَّخَذَ النَّاسُ رُءُوسًا جُهَّالاً فَسُئِلُوا، فَأَفْتَوْا بِغَيْرِ عِلْمٍ، فَضَلُّوا وَأَضَلُّوا »**
+>
+> *"Allah does not take away knowledge by snatching it from the servants; He takes away knowledge by taking the scholars. When He has left no scholar, people will take ignorant leaders: they will be asked, they will give rulings without knowledge, and they will go astray and lead others astray."*
+>
+> — **[Al-Bukhari (100), Muslim (2673)]**
 
-This era existed. It was the **2nd and 3rd century of the Hijra** (8th-9th century CE).
-
-In just **161 years** (80-241 AH), four men laid the foundations of Islamic Fiqh as we know it today.
+Each time an imam passed away, another had already taken up the torch. That was the first blessing of this age: knowledge was never left an orphan.
 
 ---
 
-## 🌍 The Historical Context
+## 🗺️ Two Traditions, Four Imams
 
-### 📅 The Timeline
+Centuries later, Ibn Khaldūn described the birth of the schools (*al-Muqaddima*, vol. 1 p. 565-566):
 
-| Year AH | Major Event |
-|---------|-------------|
-| **41 AH** | Beginning of Umayyad Caliphate (Mu'āwiya) |
-| **80 AH** | 🟢 Birth of Abū Ḥanīfa in Kufa |
-| **93 AH** | 🟡 Birth of Mālik in Medina |
-| **~100-110 AH** | Death of the last Companion, Abū aṭ-Ṭufayl (Anas ibn Mālik died around 93 AH) |
-| **132 AH** | Fall of Umayyads, beginning of Abbasids |
-| **150 AH** | 🟢 Death of Abū Ḥanīfa / 🔵 Birth of Shāfi'ī |
-| **164 AH** | 🟣 Birth of Aḥmad in Baghdad |
-| **179 AH** | 🟡 Death of Mālik in Medina |
-| **204 AH** | 🔵 Death of Shāfi'ī in Cairo |
-| **241 AH** | 🟣 Death of Aḥmad in Baghdad |
+| Imam | What Ibn Khaldūn says |
+|------|-----------------------|
+| 🟢 **Abū Ḥanīfa** | *"As for the people of Iraq, their imam, with whom their views settled, is Abū Ḥanīfa an-Nu'mān ibn Thābit. His rank in fiqh is unmatched; his peers bore witness to it, especially Mālik and ash-Shāfi'ī."* |
+| 🟡 **Mālik** | *"As for the people of the Ḥijāz, their imam was Mālik ibn Anas al-Aṣbaḥī, the imam of the Abode of the Hijra."* He relied on an additional source: the practice of the people of Medina, handed down from generation to generation from those who had seen the Prophet ﷺ act. |
+| 🔵 **Ash-Shāfi'ī** | *"He travelled to Iraq after Mālik, met the companions of the imam Abū Ḥanīfa and took from them; he blended the way of the people of the Ḥijāz with the way of the people of Iraq."* |
+| 🟣 **Aḥmad** | *"He was among the greatest of the hadith scholars."* His disciples also studied with those of Abū Ḥanīfa, with their abundant store of hadith. |
 
-### 🏛️ Two Empires, Two Eras
-
-| Aspect | Umayyads (41-132 AH) | Abbasids (132-656 AH) |
-|--------|----------------------|----------------------|
-| **Capital** | Damascus | Baghdad |
-| **Focus** | Military expansion | Knowledge and sciences |
-| **Language** | Arabization of state | Massive translations |
-| **Imams concerned** | 📌 Abū Ḥanīfa, 🟡 Mālik | 🔵 Shāfi'ī, 🟣 Aḥmad |
+Two great ways of working answered one another: that of the people of reasoned opinion (*ahl ar-ra'y*) in Iraq, and that of the people of hadith (*ahl al-ḥadīth*) in the Ḥijāz. The four imams drew from both.
 
 ---
 
-## 🔥 Why This Era?
+## 📊 The Four at a Glance
 
-### 1️⃣ Proximity to the Prophet ﷺ
+| Imam | City | Birth | Death | Source |
+|------|------|-------|-------|--------|
+| 🟢 **Abū Ḥanīfa** | Kufa | 80 | 150, in prison in Baghdad, aged seventy | *Siyar*, vol. 6 p. 390-391, 401 and 403 |
+| 🟡 **Mālik** | Medina | 93 | 179 | *Siyar*, vol. 8 p. 48-49 and 130 |
+| 🔵 **Ash-Shāfi'ī** | Gaza, then Mecca from the age of two | 150 | 204, aged just over fifty | *Siyar*, vol. 10 p. 6, 10 and 76 |
+| 🟣 **Aḥmad** | Baghdad | 164 | 241, on a Friday | *Siyar*, vol. 11 p. 178-179, 334 and 337 |
 
-| Imam | Distance from the Prophet ﷺ |
-|------|----------------------------|
-| 🟢 **Abū Ḥanīfa** | Met some **Companions** (Anas ibn Mālik) |
-| 🟡 **Mālik** | Student of the **Tābi'ūn** (Nāfi', Ibn Shihāb) |
-| 🔵 **Shāfi'ī** | Student of **Mālik** (2 generations) |
-| 🟣 **Aḥmad** | Student of **Shāfi'ī** (3 generations) |
-
-> 💡 Around 100-110 AH the last Companion died. Abū Ḥanīfa, born in 80 AH, knew the end of the blessed generation!
-
-### 2️⃣ The Expansion of Islam
-
-The Empire stretched from Spain to China. Each region brought its questions:
-
-| Region | New Issues |
-|--------|------------|
-| **Iraq** | Trade, complex contracts, urbanization |
-| **Medina** | Preserving the Sunna, prophetic practices |
-| **Egypt** | Cultural mixing, Nile-related issues |
-| **Persia** | Mass conversions, local customs |
-
-### 3️⃣ The End of Oral Transmission
-
-> ⚠️ **Urgent need**: The Companions are dying. Knowledge must be **codified** before it is lost.
-
-In this context:
-- 🟡 **Mālik** compiled the **Muwaṭṭa'** (first book of Fiqh/Hadith)
-- 🔵 **Shāfi'ī** wrote **Ar-Risāla** (first codification of Uṣūl)
-- 🟣 **Aḥmad** compiled the **Musnad** (about 27,000 hadiths, over 30,000 with repetitions)
+Ash-Shāfi'ī ended his life in Egypt: he settled among the Banū 'Abd al-Ḥakam, and several of them took knowledge from him (Ibn Khaldūn, *al-Muqaddima*, vol. 1 p. 567).
 
 ---
 
-## 🕌 The 4 Imams in Their Era
+## 🌳 Why Four?
 
-### 🟢 Abū Ḥanīfa (80-150 AH) — The Iraqi
+These four were not alone. Adh-Dhahabī names, alongside them, al-Awzā'ī, Sufyān ath-Thawrī, al-Layth and many others, then observes: *"The school of al-Awzā'ī was famous for a time, then its followers faded away and died out… Today only these four schools remain."* (*Siyar*, vol. 8 p. 91-92)
 
-**The context:** Kufa is a bustling intellectual center. Hypothetical questions abound. Persian converts bring their issues.
-
-> **"He would branch out issues and develop them."**
-> — Description of his method
-
-**His response:** Develop **Ra'y** (reasoning) and **Qiyās** (analogy) to answer new situations.
+Ibn Khaldūn says the same: *"Following the schools came to a halt, in the great cities, at these four."* (*al-Muqaddima*, vol. 1 p. 566). The course "The Schools of Fiqh in Daily Life" tells the story of these vanished schools.
 
 ---
 
-### 🟡 Mālik ibn Anas (93-179 AH) — The Medinan
+## 💭 Reflection
 
-**The context:** Medina is the city of the Prophet ﷺ. The practices of its people go back to the Companions. But innovations threaten.
-
-> **"I never left Medina except for Hajj."**
-> — Imam Mālik
-
-**His response:** Preserve the **'Amal Ahl al-Madīna** (practice of the Medinans) as a source of Fiqh.
+Abū Ḥanīfa did not see Mālik grow into the imam of Medina; Mālik did not see Aḥmad stand firm before the caliphs. Each did his share, then entrusted it to others. And you: from whom did you receive what you know of your religion? To whom will you pass it on?
 
 ---
 
-### 🔵 Ash-Shāfi'ī (150-204 AH) — The Traveler
+## 📚 Summary
 
-**The context:** The Empire is vast. The schools of Kufa and Medina differ. A **method** is needed to arbitrate.
-
-> **"If the hadith is authentic, it is my madhhab."**
-> — Imam Shāfi'ī
-
-**His response:** Codify **Uṣūl al-Fiqh** (foundations of jurisprudence) in *Ar-Risāla*.
-
----
-
-### 🟣 Aḥmad ibn Ḥanbal (164-241 AH) — The Guardian
-
-**The context:** The Mu'tazila dominate. The caliph demands that the Quran is "created." Scholars yield under torture.
-
-> **"I am not a man of Kalām. I see no [benefit in] debating on this."**
-> — Imam Aḥmad
-
-**His response:** Hold firmly to the **Naṣṣ** (text) and refuse all innovation, even under torture.
+| Point | Key takeaway |
+|-------|--------------|
+| 🕰️ The relay | Mālik is born the year Anas dies; ash-Shāfi'ī, the year Abū Ḥanīfa dies; Aḥmad begins studying the year Mālik dies (*Siyar*) |
+| 📖 The generations | "The best of people are those of my generation, then those who follow them" (al-Bukhārī 2652) |
+| 🕯️ Knowledge | It departs with the scholars (al-Bukhārī 100) |
+| 🗺️ Two traditions | People of opinion in Iraq, people of hadith in the Ḥijāz (Ibn Khaldūn) |
+| 🌳 Four schools | The others died out (*Siyar*, vol. 8 p. 92) |
 
 ---
 
-## 📊 The 4 Imams Side by Side
+## 📚 Sources and References
 
-| Aspect | 📌 Abū Ḥanīfa | 🟡 Mālik | 🔵 Shāfi'ī | 🟣 Aḥmad |
-|--------|--------------|----------|------------|----------|
-| **City** | Kufa (Iraq) | Medina | Gaza → Egypt | Baghdad |
-| **Origin** | Persian | Arab (Yemeni) | Quraysh | Arab (Shaybān) |
-| **Profession** | Merchant | Scholar/Mufti | Traveling scholar | Muhaddith |
-| **Era** | Umayyad | Umayyad/Abbasid | Abbasid | Abbasid |
-| **Lifespan** | 70 years | 86 years | 54 years | 77 years |
-| **Hadiths compiled** | — | 1,700 (Muwaṭṭa') | — | ~27,000 (Musnad) |
-
----
-
-## 💡 Why 4 Schools and Not More?
-
-### Dozens of Scholars, 4 Survivors
-
-In that era, there were **many** other schools:
-- The school of **Al-Awzā'ī** (Syria)
-- The school of **Sufyān ath-Thawrī** (Kufa)
-- The school of **Layth ibn Sa'd** (Egypt)
-- The school of **Dāwūd aẓ-Ẓāhirī** (literalist)
-
-**Why did only 4 survive?**
-
-| Reason | Explanation |
-|--------|-------------|
-| **Devoted students** | Each imam had students who codified and transmitted |
-| **Preserved works** | The books survived and were copied |
-| **Political support** | At certain times, caliphs favored these schools |
-| **Geography** | Each school established itself in a region |
-
----
-
-## 🌍 Geographic Distribution
-
-| Region | Dominant School | Historical Reason |
-|--------|-----------------|-------------------|
-| 🇹🇷 Turkey, 🇵🇰 Pakistan, 🇮🇳 India | 🟢 **Hanafi** | Ottoman Empire, Delhi Sultanate |
-| 📌🇦 Maghreb, 🇲🇱 West Africa | 🟡 **Maliki** | Merchants and scholars from Kairouan |
-| 🇪🇬 Egypt, 🇮🇩 Indonesia, 🇲🇾 Malaysia | 🔵 **Shafi'i** | Shāfi'ī died in Egypt, Yemeni merchants |
-| 🇸🇦 Saudi Arabia | 🟣 **Hanbali** | Reform movement (18th century) |
-
----
-
-## 🔗 The Chain That Unites Them
-
-| Level | Names |
-|-------|-------|
-| **The Prophet ﷺ** | Source of knowledge |
-| **Companions** | Ibn Mas'ūd, Ibn 'Umar, 'Ā'isha... |
-| **Tābi'ūn** | Nāfi', Ibrahim an-Nakha'ī, Sa'īd... |
-| **The Imams** | 🟢 Abū Ḥanīfa ← 🟡 Mālik ← 🔵 Shāfi'ī ← 🟣 Aḥmad |
-
-> 💡 They are **all connected** through chains of transmission. This is no coincidence!
-
----
-
-## ❓ Questions for Reflection
-
-1. **Why** were the great schools born in Iraq and Medina, not in Mecca or Damascus?
-
-2. **How** did the political context (Umayyads vs Abbasids) influence the science of Fiqh?
-
-3. **Why** did some schools disappear (Awzā'ī, Layth) while others survived?
-
----
-
-## 📝 Summary of Key Points
-
-| Point | Remember |
-|-------|----------|
-| 1️⃣ | The 4 imams lived across **161 years** (80-241 AH) |
-| 2️⃣ | They were **close** to the Prophet ﷺ (1-3 generations) |
-| 3️⃣ | Each one **responded** to the challenges of his context |
-| 4️⃣ | They are **all connected** through chains of transmission |
-| 5️⃣ | 4 schools survived thanks to their **students and their books** |
-
----
-
-## 📚 Sources
-
-| Book | Author |
+| Work | Author |
 |------|--------|
-| *Siyar A'lām an-Nubalā'* | Adh-Dhahabī |
-| *Tārīkh al-Islām* | Adh-Dhahabī |
-| *Al-Bidāya wa-n-Nihāya* | Ibn Kathīr |
-| *Al-Intiqā'* | Ibn 'Abd al-Barr |
+| **Sahih Al-Bukhari** — no. 100 and 2652 | Imam Al-Bukhari |
+| **Sahih Muslim** — no. 2533 and 2673 | Imam Muslim |
+| **Siyar A'lām an-Nubalā'** (ar-Risāla ed.) — vol. 6 p. 390-391, 401 and 403; vol. 8 p. 48-49, 91-92 and 130; vol. 10 p. 6-7, 10 and 76; vol. 11 p. 178-180, 334 and 337 | adh-Dhahabī |
+| **al-Muqaddima** (Tārīkh Ibn Khaldūn, vol. 1) — p. 565-567 | Ibn Khaldūn |
 
----
-
-**والله أعلم**
-
-**رَبِّ زِدْنِي عِلْمًا**
+> 💡 **Where do these words come from?** The scholars' words in this lesson were read in the books above, at the volumes and pages given. To go further, study these sources with a teacher: draw close to the scholars and trusted teachers of your town, and put your questions to them. ﴿ So ask the people of the message if you do not know ﴾ [An-Nahl : 43]
 `;

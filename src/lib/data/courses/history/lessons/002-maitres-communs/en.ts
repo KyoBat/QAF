@@ -1,313 +1,104 @@
 /**
- * Islamic History - Lesson 002: Their Common Teachers
- * شيوخهم المشتركون
- * 
- * The chains of transmission that connect the four imams
+ * Islamic History - Lesson 002: Their Shared Teachers
+ * English content: authentic scene, teachers and students read in adh-Dhahabī's Siyar
  */
 
-export const content = `# 🔗 Their Common Teachers — شُيُوخُهُمُ الْمُشْتَرَكُونَ
+export const content = `# 🔗 Their Shared Teachers
 
-> **"This knowledge is religion, so look at whom you take your religion from."**
-> — **Muḥammad ibn Sīrīn** (introduction to Ṣaḥīḥ Muslim), words Imam Mālik also used
+> Manṣūr ibn Salama al-Khuzā'ī relates: he was with Mālik when a man said to him: *"O Abū 'Abd Allāh, I stayed seventy days at your door to write sixty hadiths."* Mālik exclaimed: *"Sixty hadiths!"* — and he considered it a great deal. (adh-Dhahabī, *Siyar A'lām an-Nubalā'*, vol. 8 p. 114)
 
----
-
-## 🎓 An Intellectual Brotherhood
-
-Imagine a vast intellectual family tree. At the top, the Prophet ﷺ and his Companions. Then, branch by branch, knowledge descends through generations of scholars, until it reaches our four imams.
-
-What is extraordinary is that **these four imams are not isolated islands**. They are deeply interconnected through common teachers, shared teachings, and sometimes even direct teacher-student relationships between them!
-
-In this lesson, we will discover these **invisible threads** that weave the tapestry of Islamic knowledge.
+Seventy days of waiting, and the teacher still finds that the student received a lot. This is how knowledge passed from hand to hand: slowly, from teacher to student, from mouth to ear. This lesson follows those hands.
 
 ---
 
-## 🌳 The Tree of Transmissions
+## 🧭 "Look to Whom You Take Your Religion From"
 
-### 📍 The Meeting Point: Medina the Radiant
+> **« إن هذا العلم دين، فانظروا عمن تأخذون دينكم »**
+>
+> *"This knowledge is religion: so look to whom you take your religion from."*
+>
+> — Muḥammad ibn Sīrīn, in the introduction to Muslim's *Sahih*, chapter 5
 
-Medina, the city of the Prophet ﷺ, was the beating heart of Islamic knowledge in the 8th century. This is where the greatest number of descendants of the Companions lived, the Tābi'īn (successors) and the Tābi' al-Tābi'īn.
-
-Three of our four imams studied in Medina, and the fourth spent significant time there:
-
-| Imam | Relationship with Medina |
-|------|-------------------------|
-| 🟢 **Abū Ḥanīfa** | Made pilgrimage several times and met Medinan scholars |
-| 🟡 **Mālik** | Born and died in Medina, he was its guardian of knowledge |
-| 🔵 **Al-Shāfi'ī** | Spent years in Medina as Mālik's student |
-| 🟣 **Aḥmad** | Traveled to Medina to collect hadiths |
+The four imams applied this rule to the letter: each knew his teachers by name, and named them to his students.
 
 ---
 
-## 👤 Key Figures: Teachers of Multiple Imams
+## 👥 Each Imam's Teachers
 
-### 1️⃣ Nāfi', the Learned Servant of Ibn 'Umar
+Adh-Dhahabī gives, for each imam, the list of those from whom he received knowledge. Here are a few:
 
-**Who was he?**
-
-Nāfi' (died 117 AH / 735 CE) was the freed servant of 'Abdullāh ibn 'Umar رضي الله عنه, one of the Companions most scrupulous in following the Sunnah. Nāfi' spent **30 years** in Ibn 'Umar's service, absorbing his knowledge like a sponge.
-
-**The Golden Chain:**
-
-Imam al-Bukhārī called the chain:
-
-> **Mālik — from Nāfi' — from Ibn 'Umar**
-
-The "**golden chain**" (*silsilat al-dhahab*), considered the most authentic of all chains of transmission.
-
-**His students among our imams:**
-
-| Imam | Connection to Nāfi' |
-|------|---------------------|
-| 🟢 **Abū Ḥanīfa** | Met him during his pilgrimages to Medina |
-| 🟡 **Mālik** | His most famous student for years |
-
-> "When I saw Nāfi' teaching, I knew I was seeing the knowledge of Ibn 'Umar in person."
-> — **Imam Mālik**
-
-*Impact*: Rulings on ḥajj, prayer, and many daily practices in the Hanafi and Maliki schools trace back to Nāfi'.
+| Imam | Some teachers | Source |
+|------|---------------|--------|
+| 🟢 **Abū Ḥanīfa** | 'Aṭā' ibn Abī Rabāḥ, *"his greatest teacher, and the best of them, as he himself said"*; Nāfi', the freed slave of Ibn 'Umar; az-Zuhrī; Hishām ibn 'Urwa; and Ḥammād ibn Abī Sulaymān, *"with whom he learned fiqh"* | *Siyar*, vol. 6 p. 391-392 |
+| 🟡 **Mālik** | Nāfi', Sa'īd al-Maqburī, Ibn al-Munkadir, az-Zuhrī, 'Abd Allāh ibn Dīnār, and many others; he narrates in the *Muwaṭṭa'* forty-two hadiths from Hishām ibn 'Urwa | *Siyar*, vol. 8 p. 49-51 |
+| 🔵 **Ash-Shāfi'ī** | In Mecca, Muslim ibn Khālid az-Zanjī, *"the mufti of Mecca"*, and Sufyān ibn 'Uyayna; in Medina, Mālik; in Baghdad, Muḥammad ibn al-Ḥasan, *"the jurist of Iraq"* | *Siyar*, vol. 10 p. 6-7 |
+| 🟣 **Aḥmad** | Hushaym, *"from whom he heard a great deal"*; Sufyān ibn 'Uyayna; the judge Abū Yūsuf; Wakī'; Yaḥyā al-Qaṭṭān; and ash-Shāfi'ī | *Siyar*, vol. 11 p. 180; vol. 10 p. 7 |
 
 ---
 
-### 2️⃣ 'Aṭā' ibn Abī Rabāḥ: The Scholar of Mecca
+## 🔗 The Shared Teachers
 
-**Who was he?**
+Put these lists side by side, and names come back:
 
-'Aṭā' ibn Abī Rabāḥ (died 114 AH / 732 CE) was a Tābi'ī of Ethiopian origin, born a slave then freed. He became **the greatest mufti of Mecca** in his time.
+| Teacher | In whose list we find him |
+|---------|---------------------------|
+| **Nāfi'**, the freed slave of Ibn 'Umar | 🟢 Abū Ḥanīfa and 🟡 Mālik |
+| **Az-Zuhrī** | 🟢 Abū Ḥanīfa and 🟡 Mālik |
+| **Hishām ibn 'Urwa** | 🟢 Abū Ḥanīfa and 🟡 Mālik |
+| **Sufyān ibn 'Uyayna** | 🔵 Ash-Shāfi'ī and 🟣 Aḥmad |
+| **Abū Yūsuf**, Abū Ḥanīfa's student | 🟣 Aḥmad, who heard from him |
 
-It is said that Caliph 'Umar ibn 'Abd al-'Azīz honored him so much that he would sit at his feet to listen.
+And one of these links is famous above all. Al-Bukhārī used to say:
 
-**A remarkable story:**
+> **« أصح الأسانيد: مالك، عن نافع، عن ابن عمر »**
+>
+> *"The most authentic of chains: Mālik, from Nāfi', from Ibn 'Umar."*
+>
+> — narrated by Abū al-'Abbās as-Sarrāj, in the *Siyar*, vol. 8 p. 114
 
-One day, the people of Mecca came to see 'Aṭā' to ask for a fatwa. The caliph was present. When 'Aṭā' entered — a black man, blind, with a flattened nose — everyone stood out of respect. The caliph told his sons:
-
-> "See this man? It is through knowledge that he acquired this nobility. Learn!"
-
-**His students among our imams:**
-
-| Imam | Connection to 'Aṭā' |
-|------|---------------------|
-| 🟢 **Abū Ḥanīfa** | Studied directly with him in Mecca |
-| 🔵 **Al-Shāfi'ī** | Studied his opinions through Meccan scholars |
-
-> "I never saw anyone more pious than 'Aṭā'."
-> — **Imam Abū Ḥanīfa**
-
-*Impact*: Rulings on pilgrimage in the Hanafi and Shafi'i schools bear strongly the imprint of 'Aṭā'.
-
----
-
-### 3️⃣ Ibn Shihāb al-Zuhrī: The Living Encyclopedia
-
-**Who was he?**
-
-Muhammad ibn Muslim ibn Shihāb al-Zuhrī (died 124 AH / 742 CE) was considered **the greatest hadith scholar** of his time. He was the first to systematically compile hadiths on the order of Caliph 'Umar ibn 'Abd al-'Azīz.
-
-> "Knowledge was concentrated in three: Ibn Shihāb [al-Zuhrī] in Medina, Makhūl in Syria, and al-Ḥasan in Basra."
-> — **Qatāda ibn Di'āma**
-
-**His students among our imams:**
-
-| Imam | Connection to al-Zuhrī |
-|------|------------------------|
-| 🟡 **Mālik** | One of his most dedicated students from age 17 |
-| 🔵 **Al-Shāfi'ī** | Studied his compilations through Mālik |
-| 🟣 **Aḥmad** | Extensively collected hadiths transmitted by al-Zuhrī |
-
-*Impact*: A large portion of Mālik's *Muwaṭṭa'* and Aḥmad's *Musnad* comes from chains passing through al-Zuhrī.
-
----
-
-### 4️⃣ Sufyān ibn 'Uyayna: The Link Between Generations
-
-**Who was he?**
-
-Sufyān ibn 'Uyayna (died 198 AH / 813 CE) was a traditionist from Mecca who lived long enough to teach **three of our four imams** or their direct students.
-
-**His students among our imams:**
-
-| Imam | Connection to Sufyān |
-|------|---------------------|
-| 🟡 **Mālik** | Contemporary, they transmitted to each other |
-| 🔵 **Al-Shāfi'ī** | Studied directly with him in Mecca |
-| 🟣 **Aḥmad** | One of his main teachers |
-
-> "Sufyān ibn 'Uyayna was the most knowledgeable of people about tafsīr and the hidden meanings of the Quran."
-> — **Imam al-Shāfi'ī**
-
----
-
-## 🔗 Direct Connections Between the Four Imams
-
-What makes our story even more fascinating is that **the imams themselves taught each other**:
-
-### Mālik ➡️ Al-Shāfi'ī
-
-🟡 **Mālik** was the main teacher of 🔵 **al-Shāfi'ī**.
-
-Al-Shāfi'ī arrived in Medina young (around 163 AH, the account followed in this course), having **already memorized the Muwaṭṭa'**! He studied with Mālik until the latter's death in **179 AH**.
-
-> "After the Prophet ﷺ, no man has more merit upon me than Mālik."
-> — **Imam al-Shāfi'ī**
-
-But al-Shāfi'ī did not simply copy his teacher. He **developed and sometimes corrected** Mālik's positions, creating his own methodology.
-
----
-
-### Abū Ḥanīfa ➡️ Al-Shāfi'ī (indirect)
-
-🟢 **Abū Ḥanīfa** taught Muḥammad ibn al-Ḥasan al-Shaybānī, who later became one of 🔵 **al-Shāfi'ī's** teachers.
-
-Al-Shāfi'ī spent **two years** in Baghdad with al-Shaybānī, studying in depth the Hanafi methodology. He even copied all of al-Shaybānī's books **by his own hand**!
-
-> "I carried from Muḥammad ibn al-Ḥasan the equivalent of a camel's load of books."
-> — **Imam al-Shāfi'ī**
-
----
-
-### Al-Shāfi'ī ➡️ Aḥmad
-
-🔵 **Al-Shāfi'ī** was one of the teachers of 🟣 **Aḥmad ibn Ḥanbal**.
-
-When al-Shāfi'ī arrived in Baghdad, Aḥmad (then about 31 years old) was dazzled by his methodology. He became his dedicated student.
-
-> "Al-Shāfi'ī was like the sun for the world and like health for the body."
-> — **Imam Aḥmad**
-
-Yet, Aḥmad chose to specialize in hadith rather than systematic fiqh. Al-Shāfi'ī respected his student so much that he said:
-
-> "I did not leave Baghdad leaving behind anyone more knowledgeable than Aḥmad."
-
----
+Explore these links in the tree:
 
 <!-- MINDMAP -->
 
 ---
 
-## 📖 Stories of Transmission
+## 🤝 When the Imams Learn from One Another
 
-### Young Mālik and Old Nāfi'
+Knowledge did not only flow down from elders to juniors. It circulated in every direction:
 
-<div class="scene-box">
+- **Abū Ḥanīfa**, thirteen years older than Mālik, narrated from him. Adh-Dhahabī notes: *"He even narrated from Shaybān an-Naḥwī, who was younger than him, and from Mālik ibn Anas, who was likewise younger."* (*Siyar*, vol. 6 p. 392)
+- Among those who narrated from **Mālik**, adh-Dhahabī counts some of his own teachers, such as az-Zuhrī and Yaḥyā ibn Sa'īd, and peers such as Abū Ḥanīfa, Sufyān ibn 'Uyayna and Ibn al-Mubārak (*Siyar*, vol. 8 p. 52).
+- **Ash-Shāfi'ī** learned from Mālik, then from Muḥammad ibn al-Ḥasan, *"whom he attended assiduously, and from whom he carried away a camel-load"* (*Siyar*, vol. 10 p. 7).
+- **Aḥmad** is among those who narrated from ash-Shāfi'ī (*Siyar*, vol. 10 p. 7).
 
-**📜 Outside Nāfi''s House — Medina, circa 105 AH**
-
-*Young Mālik, barely a teenager, was so passionate about knowledge that he waited for Nāfi' outside his house for hours, under the scorching Medina sun.*
-
-*When old Nāfi' finally came out, he found the boy standing there, patient.*
-
-**🟠 Nāfi':** "Why don't you go home, my boy?"
-
-**🟡 Young Mālik:** "I fear missing even one of your hadiths, O Abū 'Abdillāh."
-
-*Nāfi' was so impressed that he invited Mālik to his home and taught him personally for years.*
-
-</div>
+The teacher listens to the student, the elder to the younger: no one thought himself too great to learn.
 
 ---
 
-### Al-Shāfi'ī Recites the Muwaṭṭa' by Heart
+## 💭 Reflection
 
-<div class="scene-box">
-
-**📜 In Mālik's Circle — Medina, 163 AH**
-
-*A young man of twenty entered Mālik's study circle, carrying a letter from the governor of Mecca. He had already memorized the entire Muwaṭṭa'!*
-
-**🟡 Mālik:** "I'm told you know my book by heart. Recite."
-
-*Al-Shāfi'ī began... and didn't stop. Every page, every hadith, every commentary — everything was there.*
-
-*Mālik's eyes widened. This young man was extraordinary.*
-
-**🟡 Mālik:** "Fear Allah, for you will have a tremendous future."
-
-</div>
+Abū Ḥanīfa was already the jurist of Kufa when he narrated from a man younger than himself. Az-Zuhrī, the teacher, narrated from his student Mālik. What stops us today from learning from someone younger, or less known, than ourselves?
 
 ---
 
-### Aḥmad Defends His Teacher
+## 📚 Summary
 
-<div class="scene-box">
-
-**💔 In Aḥmad's Circle — Baghdad, after 204 AH**
-
-*Years after al-Shāfi'ī's death, someone dared to criticize him in front of Aḥmad. Aḥmad's face changed color.*
-
-**🟣 Aḥmad:** "How dare you criticize the one who taught me to distinguish the abrogating hadith from the abrogated?"
-
-*Then he praised his teacher for an entire hour, tears in his eyes.*
-
-**🟣 Aḥmad:** "Al-Shāfi'ī was like the sun for the world and like health for the body."
-
-</div>
+| Point | Key takeaway |
+|-------|--------------|
+| 🧭 The rule | "Look to whom you take your religion from" (Ibn Sīrīn, introduction to Muslim) |
+| 👥 The teachers | Adh-Dhahabī named each imam's teachers (*Siyar*) |
+| 🔗 The links | Nāfi', az-Zuhrī and Hishām ibn 'Urwa for Abū Ḥanīfa and Mālik; Sufyān ibn 'Uyayna for ash-Shāfi'ī and Aḥmad |
+| ⭐ The golden chain | Mālik, from Nāfi', from Ibn 'Umar (al-Bukhārī, as reported in the *Siyar*) |
+| 🤝 In every direction | Abū Ḥanīfa narrates from Mālik, az-Zuhrī from his student Mālik |
 
 ---
 
-## 💡 The Lesson of Unity
-
-These connections teach us something profound:
-
-### The four schools are not four different religions.
-
-They are **branches of the same tree**, nourished by the same roots: the Quran, the Sunnah, and the teachings of the Companions.
-
-When we understand that:
-
-- 🟢 Abū Ḥanīfa and 🟡 Mālik had common teachers (Nāfi', 'Aṭā')
-- 🟡 Mālik taught 🔵 al-Shāfi'ī
-- 🔵 Al-Shāfi'ī taught 🟣 Aḥmad
-- All drew from the same prophetic sources
-
-...we realize that following any of these schools is following the **same path** to the Prophet ﷺ.
-
----
-
-## 📝 Summary: The Shared Teachers
-
-| Teacher | Imams who studied with him | Specialty |
-|---------|---------------------------|-----------|
-| **Nāfi'** | 🟢 Abū Ḥanīfa, 🟡 Mālik | Hadith of Ibn 'Umar |
-| **'Aṭā'** | 🟢 Abū Ḥanīfa, 🔵 Al-Shāfi'ī | Fiqh of Ḥajj |
-| **Al-Zuhrī** | 🟡 Mālik, 🔵 Al-Shāfi'ī, 🟣 Aḥmad | Hadith compilation |
-| **Sufyān** | 🔵 Al-Shāfi'ī, 🟣 Aḥmad | Tafsīr and hadith |
-
----
-
-## 📚 Key Concepts
-
-| Term | Definition | بالعربية |
-|------|------------|----------|
-| **Isnad** | Chain of transmission linking a hadith to the Prophet ﷺ | الإسناد |
-| **Tābi'ī** | Member of the generation that met the Companions | التابعي |
-| **Tābi' al-Tābi'īn** | Those who met the Tābi'īn | تابع التابعين |
-| **Silsilat al-dhahab** | "Golden chain" - the most authentic chain | سلسلة الذهب |
-
----
-
-## ✨ Key Takeaway
-
-> "Knowledge is what they say: 'So-and-so narrated to us...' And anything that doesn't follow this path is mere whispers."
-> — **Imam al-Shāfi'ī**
-
-The four imams did not invent their schools from nothing. They **inherited, preserved, and developed** knowledge that traces back to the Prophet ﷺ through verifiable chains of teachers.
-
-It is this **rigor in transmission** that gives Islamic jurisprudence its strength and authenticity.
-
----
-
-## 📚 Sources
+## 📚 Sources and References
 
 | Work | Author |
 |------|--------|
-| *Siyar A'lām an-Nubalā'* | Al-Dhahabī |
-| *Tahdhīb al-Kamāl* | Al-Mizzī |
-| *Tawālī al-Ta'sīs* | Ibn Ḥajar |
-| *Al-Intiqā'* | Ibn 'Abd al-Barr |
+| **Sahih Muslim** — introduction, chapter 5 | Imam Muslim |
+| **Siyar A'lām an-Nubalā'** (ar-Risāla ed.) — vol. 6 p. 391-392; vol. 8 p. 49-52 and 114; vol. 10 p. 6-7; vol. 11 p. 180 | adh-Dhahabī |
 
----
-
-**والله أعلم**
-
-**رَبِّ زِدْنِي عِلْمًا — "My Lord, increase me in knowledge"**
+> 💡 **Where do these words come from?** The scholars' words in this lesson were read in the books above, at the volumes and pages given. To go further, study these sources with a teacher: draw close to the scholars and trusted teachers of your town, and put your questions to them. ﴿ So ask the people of the message if you do not know ﴾ [An-Nahl : 43]
 `;

@@ -1,231 +1,84 @@
 /**
  * Islamic History - Lesson 010: The Geography of the Schools
- * جغرافية المذاهب
- * 
- * Where the 4 schools spread and why
+ * English content: observations read in adh-Dhahabī's Siyar and Ibn Khaldūn's Muqaddima
  */
 
-export const content = `# 🗺️ The Geography of the Schools — جُغْرَافِيَةُ المَذَاهِبِ
+export const content = `# 🌍 The Geography of the Schools
 
-> **"مَنْ سَلَكَ طَرِيقًا يَلْتَمِسُ فِيهِ عِلْمًا سَهَّلَ اللَّهُ لَهُ بِهِ طَرِيقًا إِلَى الْجَنَّةِ"**
-> "Whoever takes a path in search of knowledge, Allah makes easy for him a path to Paradise."
-> — **The Prophet ﷺ** [Muslim 2699]
->
-> *The often-quoted saying "Seek knowledge even unto China" has no basis: it is not attributed to the Prophet ﷺ.*
+> In the eighth century of the Hijra, adh-Dhahabī looks at the map of the Muslim world and observes: *"If a student today wanted to follow the school of Abū Ḥanīfa in the Maghreb, it would be difficult for him; likewise if he wanted to follow that of Ibn Ḥanbal in Bukhara and Samarkand. No Ḥanbalī comes from there, nor a Ḥanafī from the Maghribī, nor a Mālikī from the Indian."* (*Siyar A'lām an-Nubalā'*, vol. 8 p. 91-92)
+
+Each school ended up with its lands. Why this one here, and that one elsewhere? The historians gave their reasons: journeys, teachers, caliphs. This lesson follows them on the map.
 
 ---
 
-## 📖 Introduction
+## 🟡 Mālik: the Maghreb and Andalusia
 
-How is it that today:
-- **Morocco** is massively **Maliki**?
-- **Indonesia** is almost entirely **Shafi'i**?
-- **Turkey** is historically **Hanafi**?
-- **Saudi Arabia** is **Hanbali**?
+Ibn Khaldūn explains (*al-Muqaddima*, vol. 1 p. 568):
 
-These distributions are not random. They tell a **story of scholars, trade routes, conquests, and political will**.
+*"The people of the Maghreb and Andalusia attached themselves to the school of Mālik… because their journeys mostly went to the Ḥijāz, the end of their route; and Medina was then the house of knowledge."* Iraq was not on their way: so they took from the scholars of Medina, whose imam was Mālik, with his teachers before him and his students after him.
+
+Adh-Dhahabī widens the map: *"His school has filled the Maghreb and Andalusia, a large part of Egypt, part of the Shām, Yemen, the Sudan; and it is found in Basra, Baghdad, Kufa and part of Khurasan."* (*Siyar*, vol. 8 p. 92)
 
 ---
 
-## 🟢 Hanafi Expansion: The Empire
+## 🟢 Abū Ḥanīfa: Iraq and the East
 
-### The Current Map
+*"Abū Ḥanīfa is followed today by the people of Iraq, the Muslims of India, China, Transoxiana and all the lands of the Persians."* (Ibn Khaldūn, *al-Muqaddima*, vol. 1 p. 566-567)
 
-| Region | Countries |
-|--------|-----------|
-| **South Asia** | Pakistan, India, Bangladesh, Afghanistan |
-| **Central Asia** | Uzbekistan, Kazakhstan, Tajikistan |
-| **Turkey** | Turkey, Balkans |
-| **Middle East** | Iraq, Syria, Palestine |
-| **China** | Muslim minority (Hui, Uyghurs) |
-
-### How It Happened?
-
-#### 1. Official Abbasid Adoption (2nd Century AH)
-
-When **Abū Yūsuf** became Qāḍī al-Quḍāt (Chief Justice) under Hārūn al-Rashīd:
-
-> "He appointed Hanafi judges throughout the empire."
-
-The Hanafi school became the **official law** of the Abbasid State, which stretched from Spain to India.
-
-<!-- EXPANSION:hanafi -->
-
-Judges, schools, and official muftis were **all Hanafi**.
+The reason he gives: his school was that of Iraq and Baghdad, and his disciples were the companions of the Abbasid caliphs. Their books multiplied, as did their debates with the Shāfi'īs (*al-Muqaddima*, vol. 1 p. 567).
 
 ---
 
-## 🟡 Maliki Expansion: The Maghreb and Africa
+## 🔵 Ash-Shāfi'ī: Egypt
 
-### The Current Map
+*"His followers are more numerous in Egypt than elsewhere. His school had spread in Iraq, Khurasan and Transoxiana; they shared fatwa and teaching with the Ḥanafīs in all the great cities."* (Ibn Khaldūn, *al-Muqaddima*, vol. 1 p. 567)
 
-| Region | Countries |
-|--------|-----------|
-| **Maghreb** | Morocco, Algeria, Tunisia, Libya |
-| **West Africa** | Mauritania, Mali, Niger, Senegal, Nigeria |
-| **Spain (historical)** | Al-Andalus |
-| **Egypt (partial)** | Upper Egypt |
-| **Sudan** | Sudan |
-
-### How It Happened?
-
-#### 1. Maghrebi Students
-
-Students from North Africa came to **Medina** to study with Mālik:
-
-- **Saḥnūn** from Kairouan
-- **Ibn al-Qāsim** from Egypt (Egypt close to Maghreb)
-- **Yaḥyā al-Laythī** from Al-Andalus
-
-They returned home and **taught** what they had learned.
-
-#### 2. The Aghlabid Decision (3rd Century AH)
-
-The **Aghlabids** of Kairouan (modern Tunisia) adopted the Maliki school as official law:
-
-> "Saḥnūn was appointed Chief Judge of Kairouan in 234 AH."
-
-<!-- EXPANSION:maliki -->
+In Egypt, ash-Shāfi'ī had settled among the Banū 'Abd al-Ḥakam, and students such as al-Buwayṭī and al-Muzanī took from him. Its history there was turbulent: under the state of the 'Ubaydids (the Fatimids), the fiqh of the people of the Sunna disappeared from Egypt; it returned when Ṣalāḥ ad-Dīn put an end to that state, and the fiqh of ash-Shāfi'ī regained its place (*al-Muqaddima*, vol. 1 p. 567).
 
 ---
 
-## 🔵 Shafi'i Expansion: The Oceans
+## 🟣 Aḥmad: Baghdad and the Shām
 
-### The Current Map
-
-| Region | Countries |
-|--------|-----------|
-| **Southeast Asia** | Indonesia, Malaysia, Brunei, Philippines (south) |
-| **East Africa** | Somalia, Djibouti, Comoros, Swahili coast |
-| **Middle East** | Egypt (Lower Egypt), Yemen, Kurdistan |
-| **Caucasus** | Dagestan, Chechnya |
-
-### How It Happened?
-
-#### 1. Egypt: The Base
-
-Al-Shāfi'ī died in **Egypt** (204 AH). His students established a strong presence there:
-
-> "Al-Shāfi'ī's tomb in Cairo is still a pilgrimage site."
-
-Egypt became the **center** of the Shafi'i school.
-
-#### 2. The Ayyubids (12th Century)
-
-**Saladin** (Ṣalāḥ al-Dīn al-Ayyūbī) was Shafi'i. He:
-- Built Shafi'i madrasas
-- Appointed Shafi'i judges
-- Strengthened the madhhab in Egypt and the Levant
-
-<!-- EXPANSION:shafii -->
-
-> Indonesia (250 million inhabitants) is the **largest Muslim country** — and it is massively Shafi'i.
+*"Aḥmad ibn Ḥanbal: his followers are few"*, writes Ibn Khaldūn, because his school keeps away from the effort of opinion and holds to supporting reports with one another. *"Most of them are in the Shām and Iraq, in Baghdad and its surroundings; they are the people who memorise the Sunna the most and narrate hadith the most."* They were numerous in Baghdad until the city was taken by the Tatars; their greatest number was then found in the Shām (*al-Muqaddima*, vol. 1 p. 566).
 
 ---
 
-## 🟣 Hanbali Expansion: The Heart of Arabia
+## 🧭 What the Map Shows
 
-### The Current Map
+| Factor | Example | Source |
+|--------|---------|--------|
+| 🐪 **Journeys** | The Maghribīs went to the Ḥijāz, not to Iraq: they took from Medina | *al-Muqaddima*, vol. 1 p. 568 |
+| 👨‍🏫 **Teachers and students** | Ash-Shāfi'ī teaches in Egypt, al-Buwayṭī and al-Muzanī transmit | *al-Muqaddima*, vol. 1 p. 567 |
+| 🏛️ **Power** | Abū Ḥanīfa's disciples with the Abbasids; the return of Shāfi'ī fiqh with Ṣalāḥ ad-Dīn | *al-Muqaddima*, vol. 1 p. 567 |
+| ⚔️ **Ordeals** | Baghdad falls to the Tatars, the Ḥanbalīs find themselves in the Shām | *al-Muqaddima*, vol. 1 p. 566 |
 
-| Region | Countries |
-|--------|-----------|
-| **Arabia** | Saudi Arabia, Qatar, Emirates (parts) |
-| **Historical** | Baghdad, Syria (minority) |
-
-### Why So Limited?
-
-The Hanbali school remained **minority** for a long time because:
-1. Aḥmad refused official positions
-2. No adoption by a great empire (before the Saudis)
-3. Strong theological resistance
-
-### How It Happened?
-
-#### 1. Baghdad: The Base
-
-Aḥmad died in **Baghdad** (241 AH). His students maintained a presence there, but as a minority against the official Hanafis.
-
-<!-- EXPANSION:hanbali -->
+This map is that of their time. It has shifted since, under the same forces: journeys, teachers, powers.
 
 ---
 
-## 📊 Summary Table
+## 💭 Reflection
 
-| School | Main Zone | Vector of Expansion | Key Era |
-|--------|-----------|---------------------|---------|
-| 🟢 Hanafi | Central Asia, Subcontinent, Turkey | Empires (Abbasids, Ottomans, Mughals) | 2nd-10th century AH |
-| 🟡 Maliki | Maghreb, West Africa | Students + Trans-Saharan trade | 3rd-7th century AH |
-| 🔵 Shafi'i | Southeast Asia, East Africa | Maritime trade (Yemen) | 7th-10th century AH |
-| 🟣 Hanbali | Arabian Peninsula | Political alliance (Saudis) | 12th-14th century AH |
+An Andalusian became Mālikī because the pilgrimage route passed through Medina. Often, we follow the school of our parents, of our country, of our neighbourhood mosque. That is not a flaw: it is how knowledge has always travelled. What matters is to take it from trustworthy people.
 
 ---
 
-## 🔀 Fluid Boundaries
+## 📚 Summary
 
-### Mixed Zones
-
-Some regions have known several madhhabs:
-
-| Region | Madhhabs Present |
-|--------|------------------|
-| **Egypt** | Shafi'i (dominant), Maliki, Hanafi (Ottoman official) |
-| **Syria** | Hanafi, Shafi'i, Hanbali |
-| **Yemen** | Shafi'i (dominant), Zaydi (Shi'ite) |
-| **India** | Hanafi (dominant), Shafi'i (coasts) |
-
-### Historical Changes
-
-| Region | Before | After |
-|--------|--------|-------|
-| Egypt | Maliki (Fatimids) | Shafi'i (Ayyubids) |
-| Iraq | Mixed | Hanafi (Ottomans) |
-| Andalus | Maliki | Disappeared (Reconquista) |
+| School | Its lands, according to the historians | Source |
+|--------|----------------------------------------|--------|
+| 🟡 Mālikī | Maghreb, Andalusia, part of Egypt and the Shām, Yemen, Sudan | *Siyar*, vol. 8 p. 92; *al-Muqaddima*, vol. 1 p. 568 |
+| 🟢 Ḥanafī | Iraq, India, China, Transoxiana, lands of the Persians | *al-Muqaddima*, vol. 1 p. 566-567 |
+| 🔵 Shāfi'ī | Egypt above all; Iraq, Khurasan, Transoxiana | *al-Muqaddima*, vol. 1 p. 567 |
+| 🟣 Ḥanbalī | Baghdad and Iraq, then the Shām | *al-Muqaddima*, vol. 1 p. 566 |
 
 ---
 
-## 💡 Lessons from This Geography
-
-### 1. The Role of Power
-
-**Official** adoption by a state was the **most powerful** factor of expansion.
-
-### 2. The Role of Trade
-
-**Merchants** were silent but effective vectors (Shafi'i maritime, Maliki trans-Saharan).
-
-### 3. The Role of Students
-
-Students who **returned** home spread what they had learned (Maliki in Maghreb).
-
-### 4. Permanence
-
-Once established, a madhhab tends to **persist** for centuries. Morocco has been Maliki for 1200 years.
-
----
-
-## 📝 Summary
-
-| School | Geographic Keyword |
-|--------|-------------------|
-| 🟢 Hanafi | **Empire** — where the Ottoman and Mughal empires ruled |
-| 🟡 Maliki | **West** — the west of the Muslim world |
-| 🔵 Shafi'i | **Oceans** — the coasts and islands of the Indian Ocean |
-| 🟣 Hanbali | **Arabia** — the heart of the peninsula |
-
----
-
-## 📚 Sources
+## 📚 Sources and References
 
 | Work | Author |
 |------|--------|
-| *The Spread of Islam* | Nehemia Levtzion |
-| *An Introduction to Islamic Law* | Wael Hallaq |
-| *A History of Islamic Legal Theories* | Wael Hallaq |
-| *The Formation of the Sunni Schools of Law* | Christopher Melchert |
+| **Siyar A'lām an-Nubalā'** (ar-Risāla ed.) — vol. 8 p. 91-92 | adh-Dhahabī |
+| **al-Muqaddima** (Tārīkh Ibn Khaldūn, vol. 1) — p. 566-568 | Ibn Khaldūn |
 
----
-
-**والله أعلم**
-
-**رَبِّ زِدْنِي عِلْمًا — "My Lord, increase me in knowledge"**
+> 💡 **Where do these words come from?** The scholars' words in this lesson were read in the books above, at the volumes and pages given. To go further, study these sources with a teacher: draw close to the scholars and trusted teachers of your town, and put your questions to them. ﴿ So ask the people of the message if you do not know ﴾ [An-Nahl : 43]
 `;
