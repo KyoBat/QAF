@@ -60,7 +60,7 @@ Allah l'appelle Sa **parole** :
 | 🚶 **Acte** | Ce qu'il a fait | Sa prière, que les Compagnons ont observée et décrite |
 | ✅ **Approbation** | Ce qui s'est fait devant lui sans qu'il l'interdise | Khālid ibn al-Walīd mangea du lézard (ḍabb) à sa table, *« et le Messager d'Allah ﷺ me regardait »* (al-Bukhārī 5391, Muslim 1945) |
 
-### 🕋 'Umar et la Pierre noire
+### 🕋 Le baiser de 'Umar à la Pierre noire
 
 <div class="scene-box">
 
