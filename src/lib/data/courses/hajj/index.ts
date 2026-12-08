@@ -16,6 +16,7 @@ import { lesson009 } from './lessons/009-sacrifice-lapidation'
 import { lesson010 } from './lessons/010-umra'
 import { lesson011 } from './lessons/011-choisir-hajj'
 import { lesson012 } from './lessons/012-immersion-hajj'
+import { lesson013 } from './lessons/013-fidya-hady-ihsar'
 
 export const hajjCourse = {
   ...hajjMeta,
@@ -31,7 +32,8 @@ export const hajjCourse = {
     lesson009,
     lesson010,
     lesson011,
-    lesson012
+    lesson012,
+    lesson013
   ]
 }
 
