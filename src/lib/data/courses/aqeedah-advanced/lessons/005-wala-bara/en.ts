@@ -134,21 +134,6 @@ const content = `
 
 ---
 
-### 💑 Case 4: Marrying a Christian woman
-
-> **Situation:** Ahmed wants to marry Marie, a Christian. She refuses to convert but agrees to raise the children Muslim.
-
-**❓ Is this marriage permitted?**
-
-<details>
-<summary>📜 See the answer</summary>
-
-> 💡 **Rule:** ﴿ وَالْمُحْصَنَاتُ مِنَ الَّذِينَ أُوتُوا الْكِتَابَ مِن قَبْلِكُمْ ﴾ (Al-Ma'ida: 5): chaste women from among the People of the Book are permitted in marriage.
-
-</details>
-
----
-
 ## 💭 Reflection
 
 > *"Whoever loves for Allah, hates for Allah, gives for Allah and withholds for Allah has perfected faith." (Abu Dawud 4681)*

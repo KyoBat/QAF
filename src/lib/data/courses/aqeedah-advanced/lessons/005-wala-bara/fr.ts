@@ -134,21 +134,6 @@ const content = `
 
 ---
 
-### 💑 Cas 4: Mariage avec une chrétienne
-
-> **Situation:** Ahmed veut épouser Marie, chrétienne. Elle refuse de se convertir mais accepte d'élever les enfants musulmans.
-
-**❓ Ce mariage est-il permis ?**
-
-<details>
-<summary>📜 Voir la réponse</summary>
-
-> 💡 **Règle:** ﴿ وَالْمُحْصَنَاتُ مِنَ الَّذِينَ أُوتُوا الْكِتَابَ مِن قَبْلِكُمْ ﴾ (Al-Mâ'idah : 5) : les femmes chastes parmi les gens du Livre sont permises en mariage.
-
-</details>
-
----
-
 ## 💭 Réflexion
 
 > *« Quiconque aime pour Allah, déteste pour Allah, donne pour Allah et refuse pour Allah a parachevé la foi. » (Abu Dawud 4681)*
