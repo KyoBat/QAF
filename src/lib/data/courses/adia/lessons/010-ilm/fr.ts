@@ -5,15 +5,15 @@
 
 export const content = `# 📖 Invocations pour la Guidance et la Science
 
-> **Allah dit** : ﴿ Et dis : “Seigneur, augmente-moi en science !” ﴾ [Taha : 114]
+> **Allah dit** : ﴿ Et dis : “Ô mon Seigneur, accroît mes connaissances !” ﴾ [Taha : 114]
 
 ---
 
 ## 📖 Les invocations de cette leçon
 
-## 🤲 ① « Seigneur, augmente-moi en science »
+## 🤲 ① « Ô mon Seigneur, accroît mes connaissances »
 
-> **🟠 « Seigneur, augmente-moi en science » 🟠**
+> **🟠 « Ô mon Seigneur, accroît mes connaissances ! » 🟠**
 >
 > **📖 Référence :** [Taha : 114]
 >

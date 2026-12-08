@@ -5,7 +5,7 @@
 
 export const content = `# 👨‍👩‍👧‍👦 Supplications for Family and Relationships
 
-> **Allah says:** ﴿ Our Lord, grant us from among our spouses and offspring comfort to our eyes and make us an example for the righteous ﴾ [Al-Furqan: 74]
+> **Allah says:** ﴿ Our Lord, grant us from among our wives and offspring comfort to our eyes and make us an example for the righteous ﴾ [Al-Furqan: 74]
 
 ---
 
@@ -95,7 +95,7 @@ This is the supplication of Prophet Zakariya (peace be upon him) when he asked A
 
 Allah says:
 
-> **﴿ Thereupon Zakariya called upon his Lord, saying: “My Lord, grant me from Yourself a good offspring. Indeed, You are the Hearer of supplication.” ﴾**
+> **﴿ At that, Zechariah called upon his Lord, saying, “My Lord, grant me from Yourself a good offspring. Indeed, You are the Hearer of supplication.” ﴾**
 
 [Al-Imran: 38]
 
@@ -111,9 +111,9 @@ Allah says:
 
 ---
 
-## 🤲 ④ Supplication: “Our Lord, grant us from our spouses…”
+## 🤲 ④ Supplication: “Our Lord, grant us from among our wives…”
 
-> **🟠 “Our Lord, grant us from among our spouses and offspring comfort to our eyes and make us an example for the righteous.” 🟠**
+> **🟠 “Our Lord, grant us from among our wives and offspring comfort to our eyes and make us an example for the righteous.” 🟠**
 >
 > **📖 Reference:** [Al-Furqan: 74]
 >
@@ -131,7 +131,7 @@ This is one of the qualities of the servants of the Most Merciful: they ask Alla
 
 Allah says:
 
-> **﴿ And those who say: “Our Lord, grant us from among our spouses and offspring comfort to our eyes and make us an example for the righteous.” ﴾**
+> **﴿ And those who say, “Our Lord, grant us from among our wives and offspring comfort to our eyes and make us an example for the righteous.” ﴾**
 
 [Al-Furqan: 74]
 
@@ -191,9 +191,9 @@ Allah says:
 
 ---
 
-## 🤲 ⑥ Supplication: “My Lord, forgive me and my parents…”
+## 🤲 ⑥ Supplication: “Our Lord, forgive me and my parents…”
 
-> **🟢 “My Lord, forgive me and my parents and the believers the Day the account is established.” 🟢**
+> **🟢 “Our Lord, forgive me and my parents and the believers the Day the account is established.” 🟢**
 >
 > **📖 Reference:** [Ibrahim: 41]
 >
@@ -211,7 +211,7 @@ This is the supplication of Prophet Ibrahim (peace be upon him).
 
 Allah says:
 
-> **﴿ My Lord, forgive me and my parents and the believers the Day the account is established. ﴾**
+> **﴿ Our Lord, forgive me and my parents and the believers the Day the account is established. ﴾**
 
 [Ibrahim: 41]
 
@@ -272,7 +272,7 @@ From Ibn ‘Abbas (may Allah be pleased with them):
 
 ## 🤲 ⑧ Supplication: “My Lord, make me an establisher of prayer…”
 
-> **🟢 “My Lord, make me an establisher of prayer, and [many] from my descendants. Our Lord, accept my supplication.” 🟢**
+> **🟢 “My Lord, make me an establisher of prayer, and [many] from my descendants. Our Lord, and accept my supplication.” 🟢**
 >
 > **📖 Reference:** [Ibrahim: 40]
 >

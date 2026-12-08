@@ -372,6 +372,6 @@ Ibrāhīm demande la sécurité pour La Mecque et que lui et ses enfants soient 
 
 ---
 
-> **✨ En conclusion :** Ibrāhīm, l’ami intime du Tout-Miséricordieux, nous apprend par ses invocations l’unicité d’Allah, la crainte du shirk et l’invocation pour sa descendance. ﴿ Abraham était un guide parfait. Il était soumis à Allah, voué exclusivement à Lui et il n’était point du nombre des associateurs. ﴾ [An-Naḥl : 120]
+> **✨ En conclusion :** Ibrāhīm, l’ami intime du Tout-Miséricordieux, nous apprend par ses invocations l’unicité d’Allah, la crainte du shirk et l’invocation pour sa descendance. ﴿ Abraham était un guide ('Umma) parfait. Il était soumis à Allah, voué exclusivement à Lui et il n’était point du nombre des associateurs. ﴾ [An-Naḥl : 120]
 
 `;

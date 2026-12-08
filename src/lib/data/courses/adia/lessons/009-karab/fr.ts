@@ -5,7 +5,7 @@
 
 export const content = `# 🤲 Invocations en cas de difficulté
 
-> **Allah dit** : ﴿ Et quand Mes serviteurs t'interrogent sur Moi... Je suis tout proche : Je réponds à l'appel de celui qui M'invoque quand il M'invoque ﴾ [Al-Baqara : 186]
+> **Allah dit** : ﴿ Et quand Mes serviteurs t'interrogent sur Moi… alors Je suis tout proche : Je réponds à l'appel de celui qui Me prie quand il Me prie ﴾ [Al-Baqara : 186]
 
 ---
 
@@ -13,7 +13,7 @@ export const content = `# 🤲 Invocations en cas de difficulté
 
 ## 🤲 ① L'invocation de Dhû al-Nûn (Younous)
 
-> **🟠 « Il n'y a de divinité que Toi, Gloire à Toi ! J'ai été vraiment du nombre des injustes. » 🟠**
+> **🟠 « Pas de divinité à part Toi ! Pureté à Toi ! J'ai été vraiment du nombre des injustes. » 🟠**
 >
 > **📖 Référence :** [Al-Anbiyâ' : 87]
 >
@@ -30,7 +30,7 @@ export const content = `# 🤲 Invocations en cas de difficulté
 
 D'après Sa'd ibn Abi Waqqas (رضي الله عنه), le Prophète ﷺ a dit :
 
-> **« L'invocation de Dhû al-Nûn lorsqu'il invoqua dans le ventre du poisson : “Il n'y a de divinité que Toi, Gloire à Toi ! J'ai été vraiment du nombre des injustes.” Aucun musulman n'invoque par ces paroles pour quoi que ce soit sans qu'Allah ne l'exauce. »**
+> **« L'invocation de Dhû al-Nûn lorsqu'il invoqua dans le ventre du poisson : “Pas de divinité à part Toi ! Pureté à Toi ! J'ai été vraiment du nombre des injustes.” Aucun musulman n'invoque par ces paroles pour quoi que ce soit sans qu'Allah ne l'exauce. »**
 
 [At-Tirmidhi 3505, authentifié par Al-Albani]
 
@@ -67,7 +67,7 @@ Non, on peut la répéter selon le besoin et le ressenti.
 
 ## 🤲 ② L'invocation : « Allah nous suffit et Il est le meilleur garant »
 
-> **🟢 « Allah nous suffit et Il est le meilleur garant. » 🟢**
+> **🟢 « Allah nous suffit ; Il est notre meilleur garant. » 🟢**
 >
 > **📖 Référence :** [Âl 'Imrân : 173]
 >
@@ -84,7 +84,7 @@ Non, on peut la répéter selon le besoin et le ressenti.
 
 Allah dit :
 
-> **﴿ Ceux auxquels on a dit : « Les gens se sont rassemblés contre vous, craignez-les » – cela augmenta leur foi et ils dirent : « Allah nous suffit et Il est le meilleur garant. » Ils revinrent donc avec un bienfait et une grâce d'Allah, aucun mal ne les toucha... ﴾**
+> **﴿ Certes ceux auxquels l'on disait : « Les gens se sont rassemblés contre vous ; craignez-les » – cela accrut leur foi – et ils dirent : « Allah nous suffit ; Il est notre meilleur garant ». Ils revinrent donc avec un bienfait de la part d'Allah et une grâce. Nul mal ne les toucha… ﴾**
 
 [Âl 'Imrân : 173-174]
 

@@ -5,7 +5,7 @@
 
 export const content = `# 📿 أَذْكَارُ الصَّبَاحِ — Invocations du Matin
 
-> **Allah Le Très-Haut a dit** : ﴿ Et invoque ton Seigneur en toi-même, avec humilité et crainte, à mi-voix, le matin et le soir, et ne sois pas du nombre des insouciants ﴾ [Al-A'raf: 205]
+> **Allah Le Très-Haut a dit** : ﴿ Et invoque ton Seigneur en toi-même, en humilité et crainte, à mi-voix, le matin et le soir, et ne sois pas du nombre des insouciants ﴾ [Al-A'raf: 205]
 
 ---
 
@@ -305,13 +305,13 @@ Ibn al-Qayyim rapporte dans *al-Wābil aṣ-Ṣayyib* avoir entendu son maître 
 
 ### Du Saint Coran
 
-**﴿ Ô vous qui avez cru ! Évoquez Allah d'une façon abondante, et glorifiez-Le à la pointe et au déclin du jour ﴾**
+**﴿ Ô vous qui croyez ! Évoquez Allah d'une façon abondante, et glorifiez-Le à la pointe et au déclin du jour ﴾**
 [Al-Aḥzāb: 41-42]
 
-**﴿ Endure donc ce qu'ils disent, et célèbre la gloire et la louange de ton Seigneur, avant le lever du soleil et avant son coucher ﴾**
+**﴿ Supporte patiemment ce qu'ils disent et célèbre Sa louange, avant le lever du soleil, avant son coucher ﴾**
 [Ṭā-Hā: 130]
 
-**﴿ Les invocateurs d'Allah souvent et les invocatrices, Allah a préparé pour eux un pardon et une énorme récompense ﴾**
+**﴿ … invocateurs souvent d'Allah et invocatrices : Allah a préparé pour eux un pardon et une énorme récompense ﴾**
 [Al-Aḥzāb: 35]
 
 ### De la Sunna Prophétique
@@ -452,7 +452,7 @@ D'après Abū Hurayrah — qu'Allah l'agrée — le Prophète ﷺ a dit :
 
 **﴿ وَقُل رَّبِّ زِدْنِي عِلْمًا ﴾** [Ṭā-Hā : 114]
 
-**« Et dis : "Seigneur, augmente-moi en science !" »**
+**« Et dis : "Ô mon Seigneur, accroît mes connaissances !" »**
 
 **رَبَّنَا تَقَبَّلْ مِنَّا إِنَّكَ أَنْتَ السَّمِيعُ الْعَلِيمُ**
 

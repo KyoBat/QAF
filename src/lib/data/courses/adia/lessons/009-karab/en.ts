@@ -5,7 +5,7 @@
 
 export const content = `# 🤲 Supplications in Times of Hardship
 
-> **Allah says:** ﴿ And when My servants ask you about Me, indeed I am near. I respond to the call of the supplicant when he calls upon Me ﴾ [Al-Baqarah: 186]
+> **Allah says:** ﴿ And when My servants ask you, [O Muhammad], concerning Me - indeed I am near. I respond to the invocation of the supplicant when he calls upon Me ﴾ [Al-Baqarah: 186]
 
 ---
 
@@ -67,7 +67,7 @@ No, it can be repeated as needed and according to one’s feeling.
 
 ## 🤲 ② The supplication: “Allah is sufficient for us and He is the best disposer of affairs”
 
-> **🟢 “Allah is sufficient for us and He is the best disposer of affairs.” 🟢**
+> **🟢 “Sufficient for us is Allah, and [He is] the best Disposer of affairs.” 🟢**
 >
 > **📖 Reference:** [Aal 'Imran: 173]
 >
@@ -84,7 +84,7 @@ No, it can be repeated as needed and according to one’s feeling.
 
 Allah says:
 
-> **﴿ Those to whom people said, “Indeed, the people have gathered against you, so fear them.” But it [merely] increased them in faith, and they said, “Allah is sufficient for us and He is the best disposer of affairs.” So they returned with favor from Allah and bounty, no harm having touched them... ﴾**
+> **﴿ Those to whom hypocrites said, “Indeed, the people have gathered against you, so fear them.” But it [merely] increased them in faith, and they said, “Sufficient for us is Allah, and [He is] the best Disposer of affairs.” So they returned with favor from Allah and bounty, no harm having touched them… ﴾**
 
 [Aal 'Imran: 173-174]
 

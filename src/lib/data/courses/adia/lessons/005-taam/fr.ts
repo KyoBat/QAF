@@ -262,7 +262,7 @@ D'après Anas ibn Mālik — qu'Allah l'agrée — le Messager d'Allah ﷺ a dit
 
 **﴿ وَكُلُوا وَاشْرَبُوا وَلَا تُسْرِفُوا ۚ إِنَّهُ لَا يُحِبُّ الْمُسْرِفِينَ ﴾**
 
-**« Et mangez et buvez ; et ne commettez pas d'excès, car Il n'aime pas ceux qui commettent des excès. »**
+**« Et mangez et buvez ; et ne commettez pas d'excès, car Il [Allah] n'aime pas ceux qui commettent des excès. »**
 
 [Al-A'rāf: 31]
 

@@ -5,7 +5,7 @@
 
 export const content = `# 📿 أَذْكَارُ الْمَسَاءِ — Evening Invocations
 
-> **Allah the Almighty said**: ﴿ So exalt Allah when you reach the evening and when you reach the morning. And to Him is [due all] praise throughout the heavens and the earth. And [exalt Him] in the late afternoon and when you are at noon ﴾ [Ar-Rūm: 17-18]
+> **Allah the Almighty said**: ﴿ So exalted is Allah when you reach the evening and when you reach the morning. And to Him is [due all] praise throughout the heavens and the earth. And [exalted is He] at night and when you are at noon ﴾ [Ar-Rūm: 17-18]
 
 ---
 
@@ -297,10 +297,10 @@ Abū Bakr asked the Prophet ﷺ for words to say in the morning and the evening;
 
 ### From the Noble Qur'an
 
-**﴿ And invoke the name of your Lord [in prayer] morning and evening ﴾**
+**﴿ And mention the name of your Lord [in prayer] morning and evening ﴾**
 [Al-Insān: 25]
 
-**﴿ So glorify the praises of your Lord before the rising of the sun and before its setting ﴾**
+**﴿ And exalt [Allah] with praise of your Lord before the rising of the sun and before its setting ﴾**
 [Qāf: 39]
 
 **﴿ O you who have believed, remember Allah with much remembrance, and exalt Him morning and afternoon ﴾**

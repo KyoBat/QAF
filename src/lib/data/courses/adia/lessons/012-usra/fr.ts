@@ -5,7 +5,7 @@
 
 export const content = `# 👨‍👩‍👧‍👦 Invocations pour la Famille et les Relations
 
-> **Allah dit :** ﴿ Seigneur, accorde-nous de nos épouses et de nos descendants la joie des yeux et fais de nous un guide pour les pieux ﴾ [Al-Furqan : 74]
+> **Allah dit :** ﴿ Seigneur, donne-nous, en nos épouses et nos descendants, la joie des yeux, et fais de nous un guide pour les pieux ﴾ [Al-Furqan : 74]
 
 ---
 
@@ -77,7 +77,7 @@ D’après Ibn ‘Abbas (qu’Allah les agrée), le Prophète ﷺ a dit :
 
 ## 🤲 ③ Invocation pour une descendance vertueuse
 
-> **🟠 « Seigneur, accorde-moi, venant de Toi, une descendance vertueuse. Tu es, en vérité, Celui qui entend la prière. » 🟠**
+> **🟠 « Ô mon Seigneur, donne-moi, venant de Toi, une excellente descendance. Car Tu es Celui qui entend bien la prière. » 🟠**
 >
 > **📖 Référence :** [Al-Imran : 38]
 >
@@ -95,7 +95,7 @@ C’est l’invocation du Prophète Zakariyya (paix sur lui) lorsqu’il demanda
 
 Allah dit :
 
-> **﴿ C’est là que Zacharie invoqua son Seigneur. Il dit : “Seigneur, accorde-moi, venant de Toi, une descendance vertueuse. Tu es, en vérité, Celui qui entend la prière.” ﴾**
+> **﴿ Alors, Zacharie pria son Seigneur, et dit : “Ô mon Seigneur, donne-moi, venant de Toi, une excellente descendance. Car Tu es Celui qui entend bien la prière.” ﴾**
 
 [Al-Imran : 38]
 
@@ -111,9 +111,9 @@ Allah dit :
 
 ---
 
-## 🤲 ④ Invocation : « Seigneur, accorde-nous de nos épouses… »
+## 🤲 ④ Invocation : « Seigneur, donne-nous, en nos épouses… »
 
-> **🟠 « Seigneur, accorde-nous de nos épouses et de nos descendants la joie des yeux et fais de nous un guide pour les pieux. » 🟠**
+> **🟠 « Seigneur, donne-nous, en nos épouses et nos descendants, la joie des yeux, et fais de nous un guide pour les pieux. » 🟠**
 >
 > **📖 Référence :** [Al-Furqan : 74]
 >
@@ -131,7 +131,7 @@ C’est une des qualités des serviteurs du Miséricordieux : ils invoquent Alla
 
 Allah dit :
 
-> **﴿ Et ceux qui disent : “Seigneur, accorde-nous de nos épouses et de nos descendants la joie des yeux et fais de nous un guide pour les pieux.” ﴾**
+> **﴿ Et qui disent : “Seigneur, donne-nous, en nos épouses et nos descendants, la joie des yeux, et fais de nous un guide pour les pieux.” ﴾**
 
 [Al-Furqan : 74]
 
@@ -158,7 +158,7 @@ Ce qui réjouit l’âme et le cœur quand on les voit dans l’obéissance et l
 
 ## 🤲 ⑤ Invocation pour les parents
 
-> **🟠 « Seigneur, fais-leur miséricorde comme ils m’ont élevé tout petit. » 🟠**
+> **🟠 « Ô mon Seigneur, fais-leur, à tous deux, miséricorde comme ils m’ont élevé tout petit. » 🟠**
 >
 > **📖 Référence :** [Al-Isra : 24]
 >
@@ -176,7 +176,7 @@ Allah ordonne la bienfaisance envers les parents et d’invoquer pour eux.
 
 Allah dit :
 
-> **﴿ Et abaisse pour eux l’aile de l’humilité par miséricorde et dis : “Seigneur, fais-leur miséricorde comme ils m’ont élevé tout petit.” ﴾**
+> **﴿ Et par miséricorde, abaisse pour eux l’aile de l’humilité, et dis : “Ô mon Seigneur, fais-leur, à tous deux, miséricorde comme ils m’ont élevé tout petit.” ﴾**
 
 [Al-Isra : 24]
 
@@ -191,9 +191,9 @@ Allah dit :
 
 ---
 
-## 🤲 ⑥ Invocation : « Seigneur, pardonne-moi ainsi qu’à mes parents… »
+## 🤲 ⑥ Invocation : « Ô notre Seigneur ! pardonne-moi, ainsi qu’à mes père et mère… »
 
-> **🟢 « Seigneur, pardonne-moi ainsi qu’à mes parents et aux croyants, le jour où le compte sera rendu. » 🟢**
+> **🟢 « Ô notre Seigneur ! pardonne-moi, ainsi qu’à mes père et mère et aux croyants, le jour de la reddition des comptes. » 🟢**
 >
 > **📖 Référence :** [Ibrahim : 41]
 >
@@ -211,7 +211,7 @@ C’est l’invocation du Prophète Ibrahim (paix sur lui).
 
 Allah dit :
 
-> **﴿ Seigneur, pardonne-moi ainsi qu’à mes parents et aux croyants, le jour où le compte sera rendu. ﴾**
+> **﴿ Ô notre Seigneur ! pardonne-moi, ainsi qu’à mes père et mère et aux croyants, le jour de la reddition des comptes. ﴾**
 
 [Ibrahim : 41]
 
@@ -231,7 +231,7 @@ Allah dit :
 
 Allah dit :
 
-> **﴿ Il n’appartient pas au Prophète ni à ceux qui ont cru d’implorer le pardon pour les associateurs, même s’il s’agissait de proches, après qu’il leur soit apparu qu’ils sont les gens de l’Enfer. ﴾**
+> **﴿ Il n’appartient pas au Prophète et aux croyants d’implorer le pardon en faveur des associateurs, fussent-ils des parents alors qu’il leur est apparu clairement que ce sont les gens de l’Enfer. ﴾**
 
 [At-Tawba : 113]
 
@@ -270,9 +270,9 @@ D’après Ibn ‘Abbas (qu’Allah les agrée) :
 
 ---
 
-## 🤲 ⑧ Invocation : « Seigneur, fais de moi quelqu’un qui accomplit la prière… »
+## 🤲 ⑧ Invocation : « Ô mon Seigneur ! Fais que j’accomplisse assidûment la Salât… »
 
-> **🟢 « Seigneur, fais de moi quelqu’un qui accomplit la prière, ainsi que ma descendance. Seigneur, agrée ma prière. » 🟢**
+> **🟢 « Ô mon Seigneur ! Fais que j’accomplisse assidûment la Salât ainsi qu’une partie de ma descendance ; exauce ma prière, ô notre Seigneur ! » 🟢**
 >
 > **📖 Référence :** [Ibrahim : 40]
 >

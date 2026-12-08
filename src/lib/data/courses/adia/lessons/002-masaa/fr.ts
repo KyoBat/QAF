@@ -5,7 +5,7 @@
 
 export const content = `# 📿 أَذْكَارُ الْمَسَاءِ — Invocations du Soir
 
-> **Allah Le Très-Haut a dit** : ﴿ Glorifiez Allah donc, soir et matin ! À Lui toute louange dans les cieux et la terre, dans l'après-midi et au milieu du jour ﴾ [Ar-Rūm: 17-18]
+> **Allah Le Très-Haut a dit** : ﴿ Glorifiez Allah donc, soir et matin ! À Lui toute louange dans les cieux et la terre, dans l'après-midi et au milieu de la journée ﴾ [Ar-Rūm: 17-18]
 
 ---
 
@@ -323,13 +323,13 @@ Abū Bakr demanda au Prophète ﷺ une formule à dire le matin et le soir ; il 
 
 ### Du Saint Coran
 
-**﴿ Et invoque le Nom de ton Seigneur matin et soir ﴾**
+**﴿ Et invoque le nom de ton Seigneur, matin et après-midi ﴾**
 [Al-Insān: 25]
 
-**﴿ Célèbre donc la gloire de ton Seigneur avant le lever du soleil et avant son coucher ﴾**
+**﴿ Et célèbre la louange de ton Seigneur avant le lever du soleil et avant [son] coucher ﴾**
 [Qāf: 39]
 
-**﴿ Ô vous qui avez cru ! Évoquez Allah d'une façon abondante, et glorifiez-Le à la pointe et au déclin du jour ﴾**
+**﴿ Ô vous qui croyez ! Évoquez Allah d'une façon abondante, et glorifiez-Le à la pointe et au déclin du jour ﴾**
 [Al-Aḥzāb: 41-42]
 
 ### De la Sunna Prophétique
@@ -482,7 +482,7 @@ On peut les dire à voix haute pour les enseigner, par exemple à ses enfants.
 
 **﴿ وَقُل رَّبِّ زِدْنِي عِلْمًا ﴾** [Ṭā-Hā : 114]
 
-**« Et dis : "Seigneur, augmente-moi en science !" »**
+**« Et dis : "Ô mon Seigneur, accroît mes connaissances !" »**
 
 **رَبَّنَا تَقَبَّلْ مِنَّا إِنَّكَ أَنْتَ السَّمِيعُ الْعَلِيمُ**
 

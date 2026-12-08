@@ -197,7 +197,7 @@ From ‘Ā’ishah — may Allah be pleased with her:
 
 > **"The Messenger of Allah ﷺ would often say in his bowing and prostration: 'Subḥānaka Allāhumma rabbanā wa biḥamdika, Allāhumma ighfir lī', acting upon the Qur'an."**
 
-[Bukhari & Muslim] — that is, the words of Allah: ﴿ Then exalt [Him] with praise of your Lord and ask forgiveness of Him ﴾
+[Bukhari & Muslim] — that is, the words of Allah: ﴿ Then exalt [Him] with praise of your Lord and ask forgiveness of Him ﴾ [An-Nasr: 3]
 
 ---
 

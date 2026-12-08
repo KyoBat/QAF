@@ -5,7 +5,7 @@
 
 export const content = `# 📿 Dhikr et Glorification
 
-> **Allah dit :** ﴿ Rappelez-vous de Moi, Je Me souviendrai de vous. Remerciez-Moi et ne soyez pas ingrats ﴾ [Al-Baqara : 152]
+> **Allah dit :** ﴿ Souvenez-vous de Moi donc. Je vous récompenserai. Remerciez-Moi et ne soyez pas ingrats envers Moi ! ﴾ [Al-Baqara : 152]
 
 ---
 
@@ -269,6 +269,6 @@ D’après Abou Hourayra (qu’Allah l’agrée), le Prophète ﷺ a dit :
 
 ---
 
-> **✨ En conclusion :** Le dhikr est la vie du cœur. Ne laisse pas ta langue délaisser le rappel d’Allah. Fais-en une habitude quotidienne, car Allah dit : ﴿ Rappelez-vous de Moi, Je Me souviendrai de vous ﴾.
+> **✨ En conclusion :** Le dhikr est la vie du cœur. Ne laisse pas ta langue délaisser le rappel d’Allah. Fais-en une habitude quotidienne, car Allah dit : ﴿ Souvenez-vous de Moi donc. Je vous récompenserai ﴾.
 
 `;

@@ -197,7 +197,7 @@ D’après ‘Ā’ishah — qu’Allah l’agrée :
 
 > **« Le Messager d’Allah ﷺ disait souvent dans son inclinaison et sa prosternation : “Subḥānaka Allāhumma rabbanā wa biḥamdika, Allāhumma ighfir lī”, mettant ainsi en pratique le Coran. »**
 
-[Bukhari & Muslim] — c’est-à-dire la parole d’Allah : ﴿ alors, par la louange, célèbre la gloire de ton Seigneur et implore Son pardon ﴾
+[Bukhari & Muslim] — c’est-à-dire la parole d’Allah : ﴿ alors, par la louange, célèbre la gloire de ton Seigneur et implore Son pardon ﴾ [An-Naṣr : 3]
 
 ---
 
