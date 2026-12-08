@@ -68,7 +68,7 @@ Pour les Banū Tamīm, il fallait désigner un chef. Abū Bakr proposa al-Qa'qā
 
 Après ce verset, 'Umar parlait au Prophète ﷺ si bas que celui-ci devait lui faire répéter (al-Bukhārī 4845).
 
-### 'Abd al-Qays : « Ni honte ni regret »
+### La délégation de 'Abd al-Qays : « Ni honte ni regret »
 
 Une autre délégation arrive. *« Qui sont ces gens ? »* demande le Prophète ﷺ. — *« Rabī'a. »* — *« Bienvenue à ces gens, sans honte ni regret ! »* Ils expliquent : entre eux et Médine vit une tribu de Muḍar encore mécréante ; ils ne peuvent venir que pendant les mois sacrés. *« Donne-nous un ordre décisif, que nous transmettrons à ceux que nous avons laissés et par lequel nous entrerons au Paradis. »* Il leur ordonna quatre choses et leur en interdit quatre :
 

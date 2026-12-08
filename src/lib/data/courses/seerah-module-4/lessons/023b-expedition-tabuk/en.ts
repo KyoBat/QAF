@@ -1,317 +1,348 @@
 /**
- * Lesson — The Expedition of Tabuk
- * English Version — In-depth Academic Content
+ * Lesson — The Expedition of Tabuk (غزوة تبوك)
+ * English version: authentic opening scene, numbered reports from the authentic collections
  */
 
 export const lessonTabukEn = {
   title: 'The Expedition of Tabuk: The Test of Sincerity',
   content: `# ⚔️ The Expedition of Tabuk — غَزْوَةُ تَبُوك
 
-## Introduction
+> The army has set off northwards, in the full heat. Ka'b ibn Mālik has stayed behind in Medina. He has never been so strong or so well-off: for the first time in his life, he owns two mounts. Every morning he goes out to prepare his departure, and comes home having done nothing. *"I would say to myself: I can do it."* The days pass, the army draws further ahead. Out there, at Tabuk, sitting among his people, the Prophet ﷺ asks: *"What has Ka'b done?"* (al-Bukhārī 4418; Muslim 2769)
 
-> "Allah has already forgiven the Prophet and the Emigrants and the Helpers who followed him in the hour of difficulty."
-> 
-> — **Surah At-Tawba (9:117)**
-
-The Expedition of Tabuk (Rajab 9 AH / October 630 CE) was the **last major military expedition** of the Prophet ﷺ. It was the supreme test of faith, revealing the sincerity of believers and the hypocrisy of the false. This is why Surah At-Tawba, revealed on this occasion, is called **"al-Fāḍiḥa"** (The Exposer) or **"al-Kāshifa"** (The Revealer).
-
-Imam Ibn al-Qayyim said in *Zād al-Ma'ād*: "Tabuk was the most difficult expedition: intense heat, ripe harvests, immense distance, powerful enemy. It was the crucible where pure gold was separated from base metal."
+Ka'b was no hypocrite. He had pledged allegiance to the Prophet ﷺ on the night of al-'Aqaba, and he had missed none of his expeditions, Badr excepted. He simply put things off. His son 'Abd Allāh, who guided him when he went blind, heard him tell the whole story: it is one of the longest and most sincere accounts in the authentic collections. This lesson follows it step by step, with those of other Companions who were on the journey.
 
 ---
 
-## 📍 Historical Context
+## 📍 An Expedition Unlike the Others
 
-### 1.1 The Geopolitical Situation
+Usually, the Prophet ﷺ did not reveal his destination. This time, Ka'b remembers that everything was different:
 
-In the 9th year of Hijra, Islam had spread throughout Arabia. But to the north, the Byzantine Empire (الرُّوم) represented an **existential threat**:
+> **« وَلَمْ يَكُنْ رَسُولُ اللَّهِ ﷺ يُرِيدُ غَزْوَةً إِلاَّ وَرَّى بِغَيْرِهَا، حَتَّى كَانَتْ تِلْكَ الْغَزْوَةُ، غَزَاهَا رَسُولُ اللَّهِ ﷺ فِي حَرٍّ شَدِيدٍ، وَاسْتَقْبَلَ سَفَرًا بَعِيدًا وَمَفَازًا وَعَدُوًّا كَثِيرًا، فَجَلَّى لِلْمُسْلِمِينَ أَمْرَهُمْ لِيَتَأَهَّبُوا أُهْبَةَ غَزْوِهِمْ، فَأَخْبَرَهُمْ بِوَجْهِهِ الَّذِي يُرِيدُ، وَالْمُسْلِمُونَ مَعَ رَسُولِ اللَّهِ ﷺ كَثِيرٌ، وَلاَ يَجْمَعُهُمْ كِتَابٌ حَافِظٌ »**
+>
+> *"Whenever the Messenger of Allah ﷺ intended an expedition, he would give the impression of another destination, until this expedition. He undertook it in intense heat; ahead of him lay a long journey, a desert and a numerous enemy. He made the situation clear to the Muslims so that they could prepare properly, and told them the direction he intended. The Muslims with the Messenger of Allah ﷺ were many, and no register recorded them."*
+>
+> — **[Al-Bukhari (4418)]**
 
-| Empire | Leader | Religion | Army | Attitude |
-|--------|--------|----------|------|----------|
-| **Byzantine** | Heraclius | Christian | 200,000+ | Growing hostility |
-| **Ghassanids** | Jabalah | Arab Christians | 40,000 | Vassals of Byzantium |
-| **Islamic State** | Muhammad ﷺ | Islam | ~30,000 | Preemptive defense |
+How many were they? In another transmission of the same account, Ka'b says: *"more than ten thousand"* (Muslim 2769). And it was the worst time to leave: the expedition took place *"when the fruits were ripe and the shade pleasant, and I was more inclined to them"*, he admits (Muslim 2769).
 
-### 1.2 Rumors of Invasion
+Against whom? Az-Zuhrī, who transmits this account, introduces it in Muslim with these words: *"Then the Messenger of Allah ﷺ undertook the expedition of Tabuk; he intended the Byzantines and the Christian Arabs of Syria."* (Muslim 2769)
 
-Nabataean merchants reported that:
-- Heraclius was massing troops at the border
-- Ghassanid tribes were preparing for war
-- The goal was to **crush Islam** before it grew further
+The Qur'an gave these days a name:
 
-The Prophet ﷺ decided to take the initiative rather than await invasion.
+> **﴿ لَقَدْ تَابَ اللَّهُ عَلَى النَّبِيِّ وَالْمُهَاجِرِينَ وَالْأَنْصَارِ الَّذِينَ اتَّبَعُوهُ فِي سَاعَةِ الْعُسْرَةِ ﴾**
+>
+> *"Allah has already forgiven the Prophet and the Muhajireen and the Ansar who followed him in the hour of difficulty"*
+>
+> — **[At-Tawbah : 117]**
 
----
-
-## 🌡️ The Exceptional Difficulties
-
-### 2.1 The Hour of Difficulty (سَاعَة العُسْرَة)
-
-Allah calls this expedition **"the hour of difficulty"** (Surah 9:117). Here's why:
-
-| Difficulty | Details |
-|------------|---------|
-| **Extreme heat** | Month of Rajab, Arabian summer (~45-50°C / 113-122°F) |
-| **Immense distance** | ~700 km from Medina to Tabuk (one way) |
-| **Ripe harvests** | Date season, people wanted to stay |
-| **Powerful enemy** | Confronting Rome, the world superpower |
-| **Lack of resources** | Few mounts, little provisions |
-
-### 2.2 The Army of Difficulty (جَيش العُسْرَة)
-
-This army was nicknamed **Jaysh al-'Usra** (The Army of Difficulty):
-
-**Hadith**:
-> "Whoever equips the Army of Difficulty, Paradise is guaranteed for him."
-> 
-> — **Sahih al-Bukhari (2778)**
-
-The Prophet ﷺ called for general mobilization. This time, unlike other expeditions, **he clearly announced the destination** so people could prepare.
+"The hour of difficulty" is *sā'at al-'usra*. The Companions, for their part, called this army *jaysh al-'usra*, "the army of difficulty" (al-Bukhārī 4415).
 
 ---
 
-## 💰 The Heroic Donations
+## 💰 Equipping the Army of Difficulty
 
-### 3.1 'Uthman ibn 'Affan (may Allah be pleased with him)
+### The Gift of 'Uthmān ibn 'Affān
 
-'Uthman gave an **unprecedented** contribution:
+Years later, 'Uthmān is besieged. He looks down on those surrounding him and calls the Companions of the Prophet ﷺ to witness:
 
-> "'Uthman equipped the Army of Difficulty with 300 fully-loaded camels and 1,000 dinars. The Prophet ﷺ kept turning the dinars in his hand saying: 'Nothing will harm 'Uthman after what he has done today.' He repeated this several times."
-> 
-> — **Jami' at-Tirmidhi (3701), Hasan**
+> **« أَلَسْتُمْ تَعْلَمُونَ أَنَّهُ قَالَ مَنْ جَهَّزَ جَيْشَ الْعُسْرَةِ فَلَهُ الْجَنَّةُ . فَجَهَّزْتُهُمْ »**
+>
+> *"Do you not know that he said: 'Whoever equips the army of difficulty will have Paradise'? And I equipped it."*
+>
+> — **[Al-Bukhari (2778)]**
 
-Some narrations mention he donated a total of **950 camels** and **50 horses**, plus the money.
+And they confirmed what he said.
 
-### 3.2 Abu Bakr as-Siddiq (may Allah be pleased with him)
+### Those Who Had Nothing
 
-Abu Bakr brought **all his wealth**:
+Abū Mūsā al-Ash'arī relates that his companions sent him to ask the Prophet ﷺ for mounts for the army of difficulty. He came at a bad moment: the Prophet ﷺ was angry, without his knowing it. The answer was:
 
-> "The Messenger of Allah ﷺ ordered us to give charity. At the time, I had some wealth. I said to myself: 'Today I will surpass Abu Bakr if ever I am to surpass him!' I brought half my wealth. The Prophet ﷺ asked me: 'What have you left for your family?' I said: 'The same amount.' Then Abu Bakr came with everything he owned. The Prophet ﷺ asked him: 'What have you left for your family?' He said: 'I left them Allah and His Messenger.' I then said: 'I will never surpass him in anything.'"
-> 
-> — **Sunan Abi Dawud (1678), Sahih**
+> **« وَاللَّهِ لاَ أَحْمِلُكُمْ عَلَى شَىْءٍ »**
+>
+> *"By Allah, I will not give you anything to ride."*
+>
+> — **[Al-Bukhari (4415) and Muslim (1649)]**
 
-### 3.3 'Umar ibn al-Khattab (may Allah be pleased with him)
+Abū Mūsā went back sad, fearing that the Prophet ﷺ held something against him. Shortly afterwards, Bilāl called him: the Prophet ﷺ had just bought six camels from Sa'd, and entrusted them to him for his companions.
 
-'Umar brought **half his wealth**, thinking he would finally surpass Abu Bakr — but he was outdone (see hadith above).
+The Qur'an also mentions those who came asking for a mount and had to go back with nothing:
 
-### 3.4 The Weeping Poor
+> **﴿ وَلَا عَلَى الَّذِينَ إِذَا مَا أَتَوْكَ لِتَحْمِلَهُمْ قُلْتَ لَا أَجِدُ مَا أَحْمِلُكُمْ عَلَيْهِ تَوَلَّوْا وَأَعْيُنُهُمْ تَفِيضُ مِنَ الدَّمْعِ حَزَنًا أَلَّا يَجِدُوا مَا يُنْفِقُونَ ﴾**
+>
+> *"Nor [is there blame] upon those who, when they came to you that you might give them mounts, you said, 'I can find nothing for you to ride upon.' They turned back while their eyes overflowed with tears out of grief that they could not find something to spend [for the cause of Allah]."*
+>
+> — **[At-Tawbah : 92]**
 
-Among the most moving scenes, poor companions came begging the Prophet ﷺ to take them. Having no mounts for them, he could not. They left **weeping**:
+### Someone to Stay Behind: 'Alī
 
-> "Nor [is there blame] upon those who, when they came to you that you might give them mounts, you said: 'I find no mounts for you.' They turned back while their eyes overflowed with tears from grief that they could not find anything to spend."
-> 
-> — **Surah At-Tawba (9:92)**
+Someone also had to remain behind. The Prophet ﷺ left 'Alī in Medina. *"Are you leaving me with the children and the women?"* 'Alī said to him. He replied:
 
-These companions are known as the **"البَكَّائين" (al-Bakkā'ūn)** — those who wept.
+> **« أَلاَ تَرْضَى أَنْ تَكُونَ مِنِّي بِمَنْزِلَةِ هَارُونَ مِنْ مُوسَى إِلاَّ أَنَّهُ لَيْسَ نَبِيٌّ بَعْدِي »**
+>
+> *"Are you not pleased to be, in relation to me, what Aaron was to Moses? Except that there is no prophet after me."*
+>
+> — **[Al-Bukhari (4416) and Muslim (2404)]**
 
----
+Staying behind to serve is no lesser share:
 
-## 📜 The Exposure of the Hypocrites
-
-### 4.1 The Fallacious Excuses
-
-Tabuk was the **supreme revealer** of hypocrisy. Many hypocrites invented excuses:
-
-**Typical excuses**:
-1. "It's too hot!" — Allah responded: "The fire of Hell is more intense." (9:81)
-2. "Our harvests will rot!"
-3. "Rome is too powerful!"
-4. "Don't go out in this heat!"
-
-### 4.2 Scathing Quranic Revelations
-
-Allah revealed devastating verses:
-
-> "Those who remained behind rejoiced at staying behind the Messenger of Allah and disliked to strive with their wealth and their lives in the cause of Allah and said: 'Do not go forth in the heat.' Say: 'The fire of Hell is more intense in heat' — if they would but understand."
-> 
-> — **Surah At-Tawba (9:81)**
-
-### 4.3 The Mosque of Harm (Masjid ad-Dirar)
-
-The pinnacle of hypocrisy was the construction of a **"mosque of harm"** (Masjid aḍ-Ḍirār) by the hypocrites to divide the community. Upon his return from Tabuk, the Prophet ﷺ received the divine order to **destroy it**:
-
-> "And [there are] those who built a mosque to cause harm and disbelief and division among the believers... Never stand therein."
-> 
-> — **Surah At-Tawba (9:107-108)**
+> **« مَنْ جَهَّزَ غَازِيًا فِي سَبِيلِ اللَّهِ فَقَدْ غَزَا، وَمَنْ خَلَفَ غَازِيًا فِي سَبِيلِ اللَّهِ بِخَيْرٍ فَقَدْ غَزَا »**
+>
+> *"Whoever equips a fighter in the path of Allah has fought, and whoever looks after the family of a fighter in the path of Allah in a good way has fought."*
+>
+> — **[Al-Bukhari (2843) and Muslim (1895)]**
 
 ---
 
-## 🗡️ The Course of the Expedition
+## 🎭 The Hypocrites Exposed
 
-### 5.1 The March to Tabuk
+### "Do Not Go Forth in the Heat!"
 
-| Stage | Detail |
-|-------|--------|
-| **Departure** | Rajab 9 AH (~October 630 CE) |
-| **Forces** | ~30,000 fighters (the largest army) |
-| **Duration** | ~20 days of marching |
-| **Distance** | ~700 km |
-| **Difficulties** | Thirst, hunger, heat, morale |
+The heat was their first pretext. The Qur'an reports their words, and answers them:
 
-### 5.2 Miracles Along the Way
+> **﴿ فَرِحَ الْمُخَلَّفُونَ بِمَقْعَدِهِمْ خِلَافَ رَسُولِ اللَّهِ وَكَرِهُوا أَنْ يُجَاهِدُوا بِأَمْوَالِهِمْ وَأَنْفُسِهِمْ فِي سَبِيلِ اللَّهِ وَقَالُوا لَا تَنْفِرُوا فِي الْحَرِّ ۗ قُلْ نَارُ جَهَنَّمَ أَشَدُّ حَرًّا ۚ لَوْ كَانُوا يَفْقَهُونَ ﴾**
+>
+> *"Those who remained behind rejoiced in their staying [at home] after [the departure of] the Messenger of Allah and disliked to strive with their wealth and their lives in the cause of Allah and said, 'Do not go forth in the heat.' Say, 'The fire of Hell is more intensive in heat' - if they would but understand."*
+>
+> — **[At-Tawbah : 81]**
 
-Despite the difficulties, **miracles** occurred:
+### Mocking Those Who Give
 
-**The lost camel**:
-A hypocrite mocked: "Muhammad claims to know the unseen, but he doesn't know where his camel is!" The Prophet ﷺ replied:
-> "By Allah, I know only what Allah teaches me. And He has informed me that the camel is in such valley, its halter caught on such tree."
-> 
-> They found it exactly as described.
-> 
-> — **Reported by Muslim (2772)**
+Abū Mas'ūd al-Anṣārī relates:
 
-### 5.3 Arrival at Tabuk — No Combat
+> **« لَمَّا نَزَلَتْ آيَةُ الصَّدَقَةِ كُنَّا نُحَامِلُ، فَجَاءَ رَجُلٌ فَتَصَدَّقَ بِشَىْءٍ كَثِيرٍ فَقَالُوا مُرَائِي. وَجَاءَ رَجُلٌ فَتَصَدَّقَ بِصَاعٍ فَقَالُوا إِنَّ اللَّهَ لَغَنِيٌّ عَنْ صَاعِ هَذَا »**
+>
+> *"When the verse of charity was revealed, we used to carry loads on our backs [to earn something to give]. A man came and gave a great deal; they said: 'He wants to be seen.' Another came and gave a ṣā'; they said: 'Allah has no need of this man's ṣā'.'"*
+>
+> — **[Al-Bukhari (1415)]**
 
-Upon arrival, the Muslims discovered that the Byzantines had **retreated**. Heraclius, informed of the size of the Muslim army, had ordered withdrawal.
+Then it was revealed:
 
-**Results**:
-- No pitched battle
-- Submission of several border tribes
-- Treaties with the Christians of Ayla, Jarba, Adhruh
-- Demonstration of the Islamic state's power
+> **﴿ الَّذِينَ يَلْمِزُونَ الْمُطَّوِّعِينَ مِنَ الْمُؤْمِنِينَ فِي الصَّدَقَاتِ وَالَّذِينَ لَا يَجِدُونَ إِلَّا جُهْدَهُمْ فَيَسْخَرُونَ مِنْهُمْ ۙ سَخِرَ اللَّهُ مِنْهُمْ وَلَهُمْ عَذَابٌ أَلِيمٌ ﴾**
+>
+> *"Those who criticize the contributors among the believers concerning [their] charities and [criticize] the ones who find nothing [to spend] except their effort, so they ridicule them - Allah will ridicule them, and they will have a painful punishment."*
+>
+> — **[At-Tawbah : 79]**
+
+In Ka'b's account, Muslim presents Abū Khaythama al-Anṣārī as *"the one who gave the ṣā' of dates when the hypocrites mocked him"* (Muslim 2769). You will meet him again at Tabuk.
 
 ---
 
-## 😢 The Three Boycotted Companions
+## 🐪 On the Road
 
-### 6.1 The Story of Ka'b ibn Malik
+### Al-Ḥijr, the Land of Thamūd
 
-The most famous story of Tabuk is that of the **three sincere companions** who stayed behind without valid excuse:
+The army halts at al-Ḥijr, *"the land of Thamūd"*, the people destroyed for rejecting their prophet. The men draw water from its well and knead their dough with it. The Prophet ﷺ orders them to pour the water away, to feed the dough to the camels, and to draw instead from the well the she-camel used to drink from (al-Bukhārī 3379). Ibn 'Umar specifies that this was during the expedition of Tabuk (al-Bukhārī 3378). Passing by, the Prophet ﷺ said:
 
-1. **Ka'b ibn Malik** (may Allah be pleased with him)
-2. **Murāra ibn ar-Rabī'** (may Allah be pleased with him)
-3. **Hilāl ibn Umayyah** (may Allah be pleased with him)
+> **« لاَ تَدْخُلُوا مَسَاكِنَ الَّذِينَ ظَلَمُوا أَنْفُسَهُمْ، أَنْ يُصِيبَكُمْ مَا أَصَابَهُمْ إِلاَّ أَنْ تَكُونُوا بَاكِينَ »**
+>
+> *"Do not enter the dwellings of those who wronged themselves, lest what befell them befall you, unless you enter weeping."*
+>
+> — **[Al-Bukhari (4419)]**
 
-Ka'b narrates his own story in an extraordinarily long and moving hadith (Bukhari & Muslim).
+Then he covered his head and hastened his pace until he had crossed the valley.
 
-### 6.2 Ka'b's Account
+### Hunger
 
-**Why he stayed**:
-> "I had never been more prosperous or better equipped than at that time. I had two mounts! I kept saying each day: 'I'll leave tomorrow.' Until the army left and I remained."
+Provisions run out. The men ask permission to slaughter the camels they use to draw water; the Prophet ﷺ agrees. 'Umar intervenes: *"If you do that, mounts will be lacking. Have them bring what remains of their provisions instead, then ask Allah to put His blessing in it."* A leather mat is spread out. One brings a handful of sorghum, another a handful of dates, another a piece of bread: very little. The Prophet ﷺ asks for blessing, then says: *"Take in your vessels."* Not a single vessel in the whole camp is left empty; they eat their fill, and there is some left over. Then he says:
 
-**His sincerity before the Prophet**:
-When hypocrites invented excuses, Ka'b refused to lie:
-> "O Messenger of Allah! By Allah, if I were sitting before anyone else in the world, I would try to escape his anger with an excuse. I am eloquent. But I know that if I lie to you today to please you, Allah will soon reveal the truth and you will be angry. And if I tell you the truth and you become angry, I hope for Allah's pardon. By Allah, I had no excuse. I was in perfect health when I stayed behind."
+> **« أَشْهَدُ أَنْ لاَ إِلَهَ إِلاَّ اللَّهُ وَأَنِّي رَسُولُ اللَّهِ لاَ يَلْقَى اللَّهَ بِهِمَا عَبْدٌ غَيْرَ شَاكٍّ فَيُحْجَبَ عَنِ الْجَنَّةِ »**
+>
+> *"I bear witness that there is no deity but Allah and that I am the Messenger of Allah. No servant will meet Allah with these two [testimonies], without doubt, and be kept away from Paradise."*
+>
+> — **[Muslim (27)]**
 
-The Prophet ﷺ said: "This one has spoken the truth. Stand aside until Allah decides your case."
+The account is from Abū Hurayra or Abū Sa'īd: one of the transmitters, al-A'mash, no longer knew which of the two.
 
-### 6.3 The 50-Day Boycott
+### The Spring of Tabuk
 
-Allah ordered the Muslims to **boycott** the three:
+Mu'ādh ibn Jabal relates that during this journey the Prophet ﷺ combined ẓuhr and 'aṣr, maghrib and 'ishā'. Abū aṭ-Ṭufayl asked him why. Mu'ādh answered: *"He wanted not to put his community in difficulty."* (Muslim 706)
 
-| Aspect | Details |
-|--------|---------|
-| **Duration** | 50 days |
-| **Prohibitions** | No one spoke to them or greeted them |
-| **Even spouses** | Ordered to separate from them (without divorce) |
-| **Maximum trial** | Ka'b received a letter from the Ghassanid king inviting him to join — he burned it |
+One day, after praying maghrib and 'ishā' together, he announced: *"Tomorrow, if Allah wills, you will reach the spring of Tabuk, and you will not reach it until the day is well advanced. Whoever of you reaches it, let him not touch its water until I come."* Two men got there first. The spring was only a trickle, thin as a sandal strap. They had touched its water; the Prophet ﷺ rebuked them. The water was gathered little by little, by hand, until it filled a vessel; he washed his hands and face in it, then poured it back into the spring. It began to flow abundantly, and everyone could drink. Then he said:
 
-### 6.4 The Repentance Accepted
-
-After 50 days of anguish, Allah revealed their pardon:
-
-> "And [He also forgave] the three who were left behind [and regretted their error] to the point that the earth became strait for them despite its vastness, and their souls became strait within them. And they perceived that there is no refuge from Allah except in Him. Then He turned to them that they might repent. Indeed, Allah is the Accepting of repentance, the Merciful."
-> 
-> — **Surah At-Tawba (9:118)**
-
-Ka'b describes that moment:
-> "When I heard the voice of the announcer from Mount Sal' calling: 'O Ka'b ibn Malik! Rejoice!' I fell into prostration. I knew relief had come. The Prophet ﷺ said with his face shining with joy: 'Rejoice with the best day that has passed over you since your mother gave birth to you!' I offered all my wealth as charity, but he advised me to keep some."
-> 
-> — **Sahih al-Bukhari (4418) and Muslim (2769)**
+> **« يُوشِكُ يَا مُعَاذُ إِنْ طَالَتْ بِكَ حَيَاةٌ أَنْ تَرَى مَا هَا هُنَا قَدْ مُلِئَ جِنَانًا »**
+>
+> *"If your life is prolonged, O Mu'ādh, you may well see this place filled with gardens."*
+>
+> — **[Muslim (706)]**
 
 ---
 
-## 📚 The Eternal Lessons of Tabuk
+## 🏕️ At Tabuk
 
-### 7.1 Sincerity (الإخلاص)
+### "Be Abū Khaythama!"
 
-| Category | Behavior | Consequence |
-|----------|----------|-------------|
-| **Hypocrites** | False excuses | Exposed and humiliated |
-| **Ka'b and companions** | Painful truth | Divine pardon and eternal honor |
-| **Abu Bakr** | Total giving | "I will never surpass him" ('Umar) |
+It was there, sitting among his people, that the Prophet ﷺ asked: *"What has Ka'b done?"* A man of the Banū Salima answered: *"His two cloaks held him back, and the pleasure of admiring himself."* Mu'ādh ibn Jabal protested: *"What an evil thing to say! By Allah, O Messenger of Allah, we know nothing of him but good."* The Prophet ﷺ remained silent (al-Bukhārī 4418).
 
-**Lesson**: Sincerity, even painful, is always rewarded. Lying, even comfortable, leads to ruin.
+At that moment he saw a man dressed in white, shimmering in the distance through the mirage. He said: **« كُنْ أَبَا خَيْثَمَةَ »** *"Be Abū Khaythama!"* And it was indeed Abū Khaythama al-Anṣārī, the one the hypocrites had mocked for his ṣā' of dates (Muslim 2769).
 
-### 7.2 Sacrifice for Allah
+### The Wind in the Night
 
-The companions sacrificed:
-- Their wealth (entire fortunes)
-- Their comfort (extreme heat)
-- Their safety (confronting Rome)
-- Their harvests (date season)
+The Prophet ﷺ warned:
 
-**Key hadith**:
-> "Whoever equips a fighter in the cause of Allah, it is as if he himself fought."
-> 
-> — **Sahih al-Bukhari (2843) and Muslim (1895)**
+> **« أَمَا إِنَّهَا سَتَهُبُّ اللَّيْلَةَ رِيحٌ شَدِيدَةٌ فَلاَ يَقُومَنَّ أَحَدٌ، وَمَنْ كَانَ مَعَهُ بَعِيرٌ فَلْيَعْقِلْهُ »**
+>
+> *"Tonight a violent wind will blow: let no one stand up, and whoever has a camel, let him hobble it."*
+>
+> — **[Al-Bukhari (1481) and Muslim (1392)]**
 
-### 7.3 The Importance of Truth
+They hobbled their animals. The wind rose, violent. One man stood up: the wind carried him off and threw him onto the mountains of Ṭayyi'.
 
-Ka'b said:
-> "By Allah, I do not know that Allah has bestowed upon anyone, for speaking the truth, a better reward than He bestowed upon me. Since the day I told the truth to the Messenger of Allah ﷺ, I have never intended to lie. And I hope Allah will protect me for the rest of my life."
+### The King of Ayla
 
-### 7.4 Repentance (التَّوْبَة)
+The king of Ayla gave the Prophet ﷺ a white mule. The Prophet ﷺ clothed him in a cloak and wrote him a deed for his land (al-Bukhārī 1481). Ibn Ḥajar explains that the word used, *baḥrihim*, here means *"their land"* (*Fatḥ al-Bārī*). Al-Bukhārī places this account under the heading: *"When the imam makes a truce with the king of a town, does it apply to the rest of its people?"* (al-Bukhārī 3161)
 
-Surah At-Tawba takes its name from this theme. Allah shows that:
-- Sincere repentance is always accepted
-- Trials purify
-- The time of trial is limited, forgiveness is eternal
+### Six Signs Before the Hour
 
----
+'Awf ibn Mālik came to the Prophet ﷺ in his leather tent, at Tabuk. He said to him:
 
-## 🏆 Remarkable Figures of Tabuk
+> **« اعْدُدْ سِتًّا بَيْنَ يَدَىِ السَّاعَةِ، مَوْتِي، ثُمَّ فَتْحُ بَيْتِ الْمَقْدِسِ »**
+>
+> *"Count six [signs] before the Hour: my death, then the conquest of Jerusalem…"*
+>
+> — **[Al-Bukhari (3176)]**
 
-### Abu Dharr al-Ghifari (may Allah be pleased with him)
-
-His camel was too weak. He fell behind. Rather than give up, he walked on foot through the desert. When he appeared on the horizon, the Prophet ﷺ said:
-
-> "Let it be Abu Dharr!" When he was recognized, he said: "May Allah have mercy on Abu Dharr! He walks alone, will die alone, and will be resurrected alone."
-> 
-> — **Reported by Ibn Hibban, Sahih**
-
-### Abu Khaythama (may Allah be pleased with him)
-
-He stayed behind a few days then, seized by remorse seeing his wives and shaded gardens, exclaimed: "The Messenger of Allah ﷺ is in the heat and wind, and I am in cool shade with beautiful women? This is not fair!" He set out alone to rejoin the army.
+The first sign he announced, that day, was his own death. This module will come to it.
 
 ---
 
-## 📊 Comparison Table: Before and After Tabuk
+## 🏠 The Return
 
-| Aspect | Before Tabuk | After Tabuk |
-|--------|--------------|-------------|
-| **Northern border** | Byzantine threat | Stabilized by treaties |
-| **Hypocrites** | Hidden | Exposed and marginalized |
-| **Ummah unity** | Tested | Reinforced |
-| **International prestige** | Regional | Rome retreats before Islam |
-| **Believers' sincerity** | Variable | Tested and confirmed |
+Ka'b speaks of no battle: he says only that one day he learned the Prophet ﷺ had set out on the way home (al-Bukhārī 4418).
 
----
+On the way out, at Wādī al-Qurā, the Prophet ﷺ had estimated the harvest of a woman's garden at ten *wasq*, and told her to keep count of its yield. On the way back, he asks her: *"How much did your garden produce?"* — *"Ten wasq"*, she replies: exactly the Prophet's ﷺ estimate (al-Bukhārī 1481).
 
-## 🤲 Du'a of Travel
+Then Medina comes into view. *"This is Ṭāba"*, he says. And on seeing Uḥud:
 
-During the march, the Prophet ﷺ would supplicate:
+> **« هَذَا جُبَيْلٌ يُحِبُّنَا وَنُحِبُّهُ »**
+>
+> *"This is a little mountain that loves us and that we love."*
+>
+> — **[Al-Bukhari (1481)]**
 
-> "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ وَعْثَاءِ السَّفَرِ وَكَآبَةِ الْمَنْظَرِ وَسُوءِ الْمُنْقَلَبِ فِي الْمَالِ وَالأَهْلِ وَالْوَلَدِ"
-> 
-> "O Allah! I seek refuge in You from the hardships of travel, the gloom of return, and misfortune in wealth, family, and children."
-> 
-> — **Sahih Muslim (1343)**
+Near the city, he said to those who had followed him:
 
----
-
-## 📖 Sources and References
-
-- **Sahih al-Bukhari** — Book of Expeditions (Maghāzī)
-- **Sahih Muslim** — Book of Repentance
-- **Ibn Hishām** — *as-Sīra an-Nabawiyya*
-- **Ibn Kathir** — *al-Bidāya wa-n-Nihāya*
-- **Ibn al-Qayyim** — *Zād al-Ma'ād*
-- **Al-Wāqidi** — *Kitāb al-Maghāzī*
+> **« إِنَّ بِالْمَدِينَةِ أَقْوَامًا مَا سِرْتُمْ مَسِيرًا وَلاَ قَطَعْتُمْ وَادِيًا إِلاَّ كَانُوا مَعَكُمْ . قَالُوا يَا رَسُولَ اللَّهِ وَهُمْ بِالْمَدِينَةِ قَالَ وَهُمْ بِالْمَدِينَةِ، حَبَسَهُمُ الْعُذْرُ »**
+>
+> *"There are people in Medina who, on every march you made and in every valley you crossed, were with you." They said: "O Messenger of Allah, while they are in Medina?" He said: "While they are in Medina: an excuse held them back."*
+>
+> — **[Al-Bukhari (4423)]**
 
 ---
 
-**سُبْحَانَ الَّذِي سَخَّرَ لَنَا هَٰذَا وَمَا كُنَّا لَهُ مُقْرِنِينَ**
+## 😢 The Three Whose Case Was Deferred
 
-*Glory be to Him who has subjected this to us, and we were not capable of it.*
+### "This One Has Told the Truth"
+
+The Prophet ﷺ arrives. As always on returning from a journey, he first enters the mosque, prays two units there, then sits to receive people. Those who stayed behind come to excuse themselves under oath: they are *"eighty-odd men"*. He accepts what they show, takes their pledge of allegiance, asks forgiveness for them, and leaves their secrets to Allah (al-Bukhārī 4418). The Qur'an had foretold these oaths:
+
+> **﴿ سَيَحْلِفُونَ بِاللَّهِ لَكُمْ إِذَا انْقَلَبْتُمْ إِلَيْهِمْ لِتُعْرِضُوا عَنْهُمْ ﴾**
+>
+> *"They will swear by Allah to you when you return to them that you would leave them alone."*
+>
+> — **[At-Tawbah : 95]**
+
+Ka'b, for his part, has spent days searching for a lie. Then, as the Prophet ﷺ approaches, *"falsehood left me"*: he knows no lie will save him. He goes in. The Prophet ﷺ smiles at him, *"the smile of an angry man"*, and says: *"Come. What held you back? Had you not bought your mount?"* Ka'b answers:
+
+> **« إِنِّي وَاللَّهِ لَوْ جَلَسْتُ عِنْدَ غَيْرِكَ مِنْ أَهْلِ الدُّنْيَا، لَرَأَيْتُ أَنْ سَأَخْرُجُ مِنْ سَخَطِهِ بِعُذْرٍ، وَلَقَدْ أُعْطِيتُ جَدَلاً، وَلَكِنِّي وَاللَّهِ لَقَدْ عَلِمْتُ لَئِنْ حَدَّثْتُكَ الْيَوْمَ حَدِيثَ كَذِبٍ تَرْضَى بِهِ عَنِّي لَيُوشِكَنَّ اللَّهُ أَنْ يُسْخِطَكَ عَلَىَّ، وَلَئِنْ حَدَّثْتُكَ حَدِيثَ صِدْقٍ تَجِدُ عَلَىَّ فِيهِ إِنِّي لأَرْجُو فِيهِ عَفْوَ اللَّهِ، لاَ وَاللَّهِ مَا كَانَ لِي مِنْ عُذْرٍ »**
+>
+> *"Yes, but by Allah, if I were sitting before anyone else among the people of this world, I would find a way out of his anger with an excuse: I have been given the gift of speech. But by Allah, I know that if I tell you today a lie that pleases you with me, Allah will soon make you angry with me. And if I tell you a truth that makes you displeased with me, I hope for Allah's pardon through it. No, by Allah, I had no excuse."*
+>
+> — **[Al-Bukhari (4418)]**
+
+The Prophet ﷺ said:
+
+> **« أَمَّا هَذَا فَقَدْ صَدَقَ، فَقُمْ حَتَّى يَقْضِيَ اللَّهُ فِيكَ »**
+>
+> *"This one has told the truth. Get up, until Allah decides concerning you."*
+>
+> — **[Al-Bukhari (4418) and Muslim (2769)]**
+
+The men of his clan press him: an excuse like the others' would have been enough, and the Prophet's ﷺ request for forgiveness would have wiped out his fault. Ka'b is on the point of going back on his words. He asks whether anyone else said the same thing. Two men: **Murāra ibn ar-Rabī' al-'Amrī** and **Hilāl ibn Umayya al-Wāqifī**, two righteous men who had fought at Badr. *"In them there was an example"*, says Ka'b. He held firm.
+
+### Fifty Nights
+
+The Prophet ﷺ forbade the Muslims to speak to these three. *"People avoided us and changed towards us, until the very earth became strange to me: it was no longer the one I knew."* His two companions stayed at home weeping. Ka'b, the youngest and toughest, went out to pray with the Muslims and walked through the markets; no one spoke to him. He would greet the Prophet ﷺ and wonder: *"Did he move his lips to return my greeting?"* He would pray near him and steal glances at him: when he turned to his prayer, the Prophet ﷺ looked at him; when he looked at him, he turned away.
+
+One day he climbs over the wall of the garden of Abū Qatāda, his cousin, the man he loves most. He greets him: no answer. *"Abū Qatāda, I adjure you by Allah: do you know that I love Allah and His Messenger?"* Silence. He repeats it. Silence. A third time: *"Allah and His Messenger know best."* Ka'b's eyes overflow with tears; he climbs back over the wall.
+
+In the market, a Nabataean from Syria who has come to sell food asks where to find Ka'b ibn Mālik. People point him out. He hands him a letter from the king of Ghassān: *"I have learned that your companion has treated you harshly. Allah has not placed you in an abode of humiliation or neglect: join us, and we will console you."* Ka'b says:
+
+> **« وَهَذَا أَيْضًا مِنَ الْبَلاَءِ »**
+>
+> *"This too is part of the trial."*
+>
+> — **[Al-Bukhari (4418)]**
+
+And he threw the letter into the oven.
+
+After forty nights, a messenger of the Prophet ﷺ comes: *"The Messenger of Allah ﷺ orders you to keep away from your wife."* — *"Should I divorce her?"* — *"No, keep away from her and do not approach her."* Ka'b sends his wife to her family. Hilāl's wife, for her part, comes to tell the Prophet ﷺ that her husband is an old man with no servant; he allows her to serve him. *"By Allah,* she adds, *he has not stopped weeping since it happened."*
+
+### The Fiftieth Morning
+
+On the fiftieth morning, Ka'b has prayed the dawn prayer on the roof of one of his houses. He sits *"in the state Allah described"*: his soul is constricted, and the earth, vast as it is, is constricted for him. Suddenly a voice cries out from the top of Mount Sal': *"Ka'b ibn Mālik, rejoice!"* He falls down in prostration. He has understood: relief has come.
+
+A horseman gallops towards him, but the voice is faster than the horse. Ka'b takes off his two garments, the only ones he owns that day, and clothes with them the man whose voice he heard; he borrows two others. People come to meet him, group after group, to congratulate him. In the mosque, Ṭalḥa ibn 'Ubayd Allāh stands up and hurries to shake his hand: *"I will never forget that of Ṭalḥa"*, says Ka'b. The face of the Prophet ﷺ shines with joy:
+
+> **« أَبْشِرْ بِخَيْرِ يَوْمٍ مَرَّ عَلَيْكَ مُنْذُ وَلَدَتْكَ أُمُّكَ . قَالَ قُلْتُ أَمِنْ عِنْدِكَ يَا رَسُولَ اللَّهِ أَمْ مِنْ عِنْدِ اللَّهِ قَالَ لاَ، بَلْ مِنْ عِنْدِ اللَّهِ »**
+>
+> *"Rejoice at the best day you have lived since your mother bore you!" — "Is it from you, O Messenger of Allah, or from Allah?" — "No, it is from Allah."*
+>
+> — **[Al-Bukhari (4418)]**
+
+*"When he was pleased, his face would light up as if it were a piece of the moon"*, Ka'b remembers. He wants to give all his wealth in charity. The Prophet ﷺ stops him: *"Keep some of your wealth, that is better for you."* Ka'b keeps his share at Khaybar, and adds:
+
+> **« إِنَّ اللَّهَ إِنَّمَا نَجَّانِي بِالصِّدْقِ، وَإِنَّ مِنْ تَوْبَتِي أَنْ لاَ أُحَدِّثَ إِلاَّ صِدْقًا مَا بَقِيتُ »**
+>
+> *"Allah saved me only through truthfulness; and part of my repentance is that I will speak nothing but the truth as long as I live."*
+>
+> — **[Al-Bukhari (4418)]**
+
+Allah revealed:
+
+> **﴿ وَعَلَى الثَّلَاثَةِ الَّذِينَ خُلِّفُوا حَتَّىٰ إِذَا ضَاقَتْ عَلَيْهِمُ الْأَرْضُ بِمَا رَحُبَتْ وَضَاقَتْ عَلَيْهِمْ أَنْفُسُهُمْ وَظَنُّوا أَنْ لَا مَلْجَأَ مِنَ اللَّهِ إِلَّا إِلَيْهِ ثُمَّ تَابَ عَلَيْهِمْ لِيَتُوبُوا ۚ إِنَّ اللَّهَ هُوَ التَّوَّابُ الرَّحِيمُ ﴾**
+>
+> *"And [He also forgave] the three who were left behind [and regretted their error] to the point that the earth closed in on them in spite of its vastness and their souls confined them and they were certain that there is no refuge from Allah except in Him. Then He turned to them so they could repent. Indeed, Allah is the Accepting of repentance, the Merciful."*
+>
+> — **[At-Tawbah : 118]**
+
+> **﴿ يَا أَيُّهَا الَّذِينَ آمَنُوا اتَّقُوا اللَّهَ وَكُونُوا مَعَ الصَّادِقِينَ ﴾**
+>
+> *"O you who have believed, fear Allah and be with those who are true."*
+>
+> — **[At-Tawbah : 119]**
+
+Ka'b explains the meaning of the word *khullifū* in this verse: it does not refer to their staying behind from the expedition, but to the Prophet ﷺ leaving their case in suspense, apart from those who had sworn and whose excuses he had accepted (al-Bukhārī 4418).
+
+---
+
+## 📚 What Tabuk Teaches Us
+
+| Lesson | The text |
+|--------|----------|
+| ⏳ **Putting things off is costly** | Ka'b had everything he needed to leave: *"I would say to myself: I can do it"* (al-Bukhārī 4418) |
+| 🤲 **Sincere intention counts** | Those whom an excuse kept in Medina *"were with you"* (al-Bukhārī 4423) |
+| 🛡️ **Serving behind the lines is also fighting** | *"Whoever looks after the family of a fighter in a good way has fought"* (al-Bukhārī 2843) |
+| 🗣️ **Truthfulness saves** | *"Allah saved me only through truthfulness"* (al-Bukhārī 4418) |
+| 💧 **Allah accepts repentance** | ﴿ Then He turned to them so they could repent ﴾ [At-Tawbah : 118] |
+
+---
+
+## 💭 Reflection
+
+More than eighty men came to excuse themselves under oath. Ka'b had no excuse, and he said so. Fifty nights of silence followed, then a verse that is still recited. He did not need clever speech, he who had *"been given the gift of speech"*: he only needed the courage to say *"I had no excuse"*. And you, what are you putting off until tomorrow, telling yourself: *"I can do it"*?
+
+---
+
+## 📚 Sources and References
+
+| Work | Author |
+|------|--------|
+| **Sahih Al-Bukhari** — no. 1415, 1481, 2778, 2843, 3161, 3176, 3378, 3379, 4415, 4416, 4418, 4419 and 4423 | Imam Al-Bukhari |
+| **Sahih Muslim** — no. 27, 706, 1392, 1649, 1895, 2404 and 2769 | Imam Muslim |
+| **Fatḥ al-Bārī** | Ibn Ḥajar al-'Asqalānī |
+
+---
+
+**والله أعلم**
 `
 }

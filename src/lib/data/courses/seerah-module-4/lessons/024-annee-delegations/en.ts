@@ -1,361 +1,223 @@
 /**
  * Lesson 024 — The Year of Delegations
  * Module 4: The Final Years
+ * English version: authentic opening scene, numbered reports from the authentic collections
  */
 
 export const content = `# 🏛️ The Year of Delegations: Islam Spreads Across Arabia
 
----
+> The Prophet ﷺ is sitting with his Companions in the mosque, reclining among them. A man rides in on his camel, makes it kneel in the mosque itself, hobbles it, then calls out: *"Which of you is Muhammad?"* — *"That fair-skinned man, reclining"*, they answer. The man warns him: *"I am going to question you, and I will be severe in my questions: do not hold it against me."* — *"Ask whatever you wish."* (al-Bukhārī 63)
 
-## 📅 Historical Context: Year 9 of the Hijra
+Then the questions come, one by one, each under oath: *"I ask you by your Lord and the Lord of those before you: is it Allah who sent you to all people?"* — *"By Allah, yes."* The five prayers, the fast of the month, the charity taken from the rich for the poor: each time, the same answer. Then the man says:
 
-After the conquest of Mecca and the victory at Hunayn, Islam reached a point of no return. The Ka'ba was purified, Quraysh was defeated, and the Arab tribes watched attentively.
+> **« آمَنْتُ بِمَا جِئْتَ بِهِ، وَأَنَا رَسُولُ مَنْ وَرَائِي مِنْ قَوْمِي، وَأَنَا ضِمَامُ بْنُ ثَعْلَبَةَ أَخُو بَنِي سَعْدِ بْنِ بَكْرٍ »**
+>
+> *"I believe in what you have brought. I am the envoy of those of my people I left behind, and I am Ḍimām ibn Tha'laba, of the Banū Sa'd ibn Bakr."*
+>
+> — **[Al-Bukhari (63)]**
 
-### The Decisive Turning Point
+In Muslim, he adds as he leaves: *"By the One who sent you with the truth, I will add nothing to them and take nothing away."* And the Prophet ﷺ said: *"If he is truthful, he will enter Paradise."* (Muslim 12)
 
-> 📜 **Scene** :
-> 
-> The Arabs were waiting to see the outcome of the conflict between Muhammad ﷺ and Quraysh.
-> 
-> They said: **"Leave him with his people. If he defeats them, he is a true prophet. If they defeat him, he is a pretender."**
-> 
-> When Mecca was conquered, they knew it was the truth!
-> 
-> — **Source: Sira of Ibn Hisham**
-
-### Why "Year of Delegations"?
-
-| Aspect | Detail |
-|--------|--------|
-| **Arabic name** | عام الوفود (*'Am al-Wufud*) |
-| **Period** | Year 9-10 AH (630-631 CE) |
-| **Characteristic** | More than 70 delegations came to Medina |
-| **Purpose** | To embrace Islam and pledge allegiance |
-
-> **﴿ When the victory of Allah has come and the conquest, and you see the people entering into the religion of Allah in multitudes, then exalt with praise of your Lord and ask forgiveness of Him ﴾**
-> — **[Surah An-Nasr: 1-3]**
+Ḍimām did not come for himself alone: he spoke for his tribe. Men like him, sent from all over Arabia, are the delegations (*wufūd*). This lesson follows them, as the authentic collections preserved them.
 
 ---
 
-## 👑 The Major Delegations
+## ⏳ "Leave Him to His People"
 
-### 📜 Delegation of Thaqif (Ta'if)
+Why do so many tribes arrive at this time? 'Amr ibn Salama, who was then only a child, explains. His tribe lived by a watering place where travellers passed; he memorised what they reported of the revelation, *"as if it were being fixed in my chest"*.
 
-The same tribe that had stoned the Prophet ﷺ ten years earlier now came humbly...
+> **« وَكَانَتِ الْعَرَبُ تَلَوَّمُ بِإِسْلاَمِهِمِ الْفَتْحَ، فَيَقُولُونَ اتْرُكُوهُ وَقَوْمَهُ، فَإِنَّهُ إِنْ ظَهَرَ عَلَيْهِمْ فَهْوَ نَبِيٌّ صَادِقٌ »**
+>
+> *"The Arabs were waiting for the conquest [of Mecca] before embracing Islam. They would say: 'Leave him to his people: if he prevails over them, he is a true prophet.'"*
+>
+> — **[Al-Bukhari (4302)]**
 
-> 📜 **Scene** :
-> 
-> The chiefs of Thaqif arrived in Medina.
-> 
-> Among them was 'Urwa ibn Mas'ud, who had been killed by his own people for calling them to Islam.
-> 
-> Now Thaqif came begging: **"O Messenger of Allah, we accept Islam!"**
-> 
-> But they tried to negotiate:
-> 
-> — "Let us keep al-Lat (our idol) for three years."
-> — The Prophet ﷺ refused.
-> — "Then one year?"
-> — He refused.
-> — "Then one month?"
-> — **He categorically refused.**
-> 
-> They asked: "Exempt us from prayer!"
-> 
-> He ﷺ said: **"There is no good in a religion without prayer."**
-> 
-> They accepted everything.
-> 
-> — **Source: Sunan Abu Dawud**
-
-| Delegation | Chief | Special requests | Response |
-|------------|-------|------------------|----------|
-| Thaqif | Multiple | Keep the idol, no prayer | Total refusal |
+*"When the conquest came, every people hastened to embrace Islam"*, 'Amr continues. His father went ahead with his tribe's Islam and came back saying: *"By Allah, I have come from the Prophet ﷺ, truly!"* He brought back his instructions: pray such a prayer at such a time, and *"let the one of you who knows the most Qur'an lead you"*. They looked: no one knew more than little 'Amr, from having learned it from the travellers. They put him in front. He was six or seven years old. His cloak was too short and rode up when he prostrated; a woman of the tribe exclaimed: *"Will you not cover your reciter's backside?"* They bought cloth and cut him a shirt. *"I was never so happy with anything as with that shirt"*, he said (al-Bukhārī 4302).
 
 ---
 
-### 📜 Delegation of Yemen (Najran)
+## 🌍 They Come From All Over Arabia
 
-A Christian delegation of 60 people came, dressed in silk, with golden crosses...
+### The Banū Tamīm and the People of Yemen
 
-> 📜 **Scene** :
-> 
-> They entered the Prophet's ﷺ mosque at the time of their prayer.
-> 
-> They turned toward the east and prayed.
-> 
-> Some Companions wanted to stop them.
-> 
-> The Prophet ﷺ said: **"Leave them."**
-> 
-> — **Source: Sira of Ibn Hisham**
+'Imrān ibn Ḥuṣayn relates that a group of the Banū Tamīm came to the Prophet ﷺ:
 
-### The Theological Debate
+> **« يَا بَنِي تَمِيمٍ، أَبْشِرُوا . قَالُوا بَشَّرْتَنَا فَأَعْطِنَا. فَتَغَيَّرَ وَجْهُهُ، فَجَاءَهُ أَهْلُ الْيَمَنِ، فَقَالَ يَا أَهْلَ الْيَمَنِ، اقْبَلُوا الْبُشْرَى إِذْ لَمْ يَقْبَلْهَا بَنُو تَمِيمٍ . قَالُوا قَبِلْنَا »**
+>
+> *"'Banū Tamīm, rejoice at the good news!' They said: 'You have given us good news, so give us [something].' His face changed. Then some people of Yemen arrived; he said to them: 'People of Yemen, accept the good news, since the Banū Tamīm did not accept it.' They said: 'We accept it.'"*
+>
+> — **[Al-Bukhari (3190)]**
 
-> 📜 **Scene** :
-> 
-> The Prophet ﷺ called them to Islam.
-> 
-> They said: "We worship 'Isa (Jesus) because he is the son of God!"
-> 
-> Then the revelation descended (Surah Al-'Imran):
-> 
-> **﴿ Indeed, the example of Jesus to Allah is like that of Adam. He created him from dust; then He said to him, "Be," and he was ﴾**
-> — **[Al-'Imran: 59]**
-> 
-> They refused to accept.
-> 
-> The Prophet ﷺ then invited them to **Mubahala** (mutual cursing):
-> 
-> **﴿ If anyone disputes with you concerning him after the knowledge that has come to you, say, "Come, let us call our sons and your sons, our women and your women, ourselves and yourselves, then let us invoke and lay the curse of Allah upon the liars" ﴾**
-> — **[Al-'Imran: 61]**
+And he began telling them about the beginning of creation and the Throne. Of these Yemenis, he would say:
 
-### The Moment of Truth
+> **« أَتَاكُمْ أَهْلُ الْيَمَنِ، هُمْ أَرَقُّ أَفْئِدَةً وَأَلْيَنُ قُلُوبًا، الإِيمَانُ يَمَانٍ وَالْحِكْمَةُ يَمَانِيَةٌ »**
+>
+> *"The people of Yemen have come to you: they have the tenderest and gentlest hearts. Faith is Yemeni, and wisdom is Yemeni."*
+>
+> — **[Al-Bukhari (4388) and Muslim (52)]**
 
-> 📜 **Scene** :
-> 
-> The next morning, the Prophet ﷺ came out holding al-Husayn's hand, carrying al-Hasan, followed by Fatima and 'Ali.
-> 
-> The bishop of Najran said to his people:
-> 
-> **"By Allah, I see faces... if these people were to ask Allah to move a mountain, He would move it! Do not engage in Mubahala with them or you will be destroyed!"**
-> 
-> They refused the Mubahala and chose to pay the Jizya.
-> 
-> — **Source: Sahih Muslim**
+### Two Voices Raised
 
-| Delegation | Religion | Outcome |
-|------------|----------|---------|
-| Najran | Christians | Jizya, no conversion |
+For the Banū Tamīm, a leader had to be appointed. Abū Bakr proposed al-Qa'qā' ibn Ma'bad, 'Umar proposed al-Aqra' ibn Ḥābis. *"You only wanted to contradict me"*, said Abū Bakr. *"I did not want to contradict you"*, replied 'Umar. They argued until their voices were raised (al-Bukhārī 4367). Ibn Abī Mulayka said: *"The two best men nearly came to ruin"* (al-Bukhārī 4845). Allah revealed:
 
----
+> **﴿ يَا أَيُّهَا الَّذِينَ آمَنُوا لَا تَرْفَعُوا أَصْوَاتَكُمْ فَوْقَ صَوْتِ النَّبِيِّ وَلَا تَجْهَرُوا لَهُ بِالْقَوْلِ كَجَهْرِ بَعْضِكُمْ لِبَعْضٍ أَنْ تَحْبَطَ أَعْمَالُكُمْ وَأَنْتُمْ لَا تَشْعُرُونَ ﴾**
+>
+> *"O you who have believed, do not raise your voices above the voice of the Prophet or be loud to him in speech like the loudness of some of you to others, lest your deeds become worthless while you perceive not."*
+>
+> — **[Al-Hujurat : 2]**
 
-### 📜 Delegation of 'Abd al-Qays (Bahrain)
+After this verse, 'Umar would speak to the Prophet ﷺ so quietly that he had to ask him to repeat (al-Bukhārī 4845).
 
-> 📜 **Scene** :
-> 
-> The delegation of 'Abd al-Qays arrived.
-> 
-> Their chief, al-Ashajj, took his time to arrange his clothes and appearance before meeting the Prophet ﷺ.
-> 
-> The Prophet ﷺ said to him: **"You have two qualities that Allah loves: forbearance (al-hilm) and deliberateness (al-anat)."**
-> 
-> Al-Ashajj asked: "Is this something I acquired or was I born with it?"
-> 
-> He ﷺ replied: **"It is something you were born with."**
-> 
-> He said: "Praise be to Allah who created me with two qualities that He loves!"
-> 
-> — **Source: Sahih Muslim**
+### The Delegation of 'Abd al-Qays: "Neither Disgraced Nor Regretful"
 
-### Their Questions
+Another delegation arrives. *"Who are these people?"* asks the Prophet ﷺ. — *"Rabī'a."* — *"Welcome to these people, neither disgraced nor regretful!"* They explain: between them and Medina lives a tribe of Muḍar still in disbelief; they can only come during the sacred months. *"Give us a decisive command, which we will pass on to those we left behind and by which we will enter Paradise."* He commanded them four things and forbade them four:
 
-They asked: "O Messenger of Allah, between us and you are the disbelievers of Mudar. We can only come during the sacred months. Give us a clear command that we can convey to those behind us."
+> **« أَتَدْرُونَ مَا الإِيمَانُ بِاللَّهِ وَحْدَهُ . قَالُوا اللَّهُ وَرَسُولُهُ أَعْلَمُ. قَالَ شَهَادَةُ أَنْ لاَ إِلَهَ إِلاَّ اللَّهُ وَأَنَّ مُحَمَّدًا رَسُولُ اللَّهِ، وَإِقَامُ الصَّلاَةِ، وَإِيتَاءُ الزَّكَاةِ، وَصِيَامُ رَمَضَانَ، وَأَنْ تُعْطُوا مِنَ الْمَغْنَمِ الْخُمُسَ . وَنَهَاهُمْ عَنْ أَرْبَعٍ عَنِ الْحَنْتَمِ وَالدُّبَّاءِ وَالنَّقِيرِ وَالْمُزَفَّتِ »**
+>
+> *"'Do you know what faith in Allah alone is?' They said: 'Allah and His Messenger know best.' He said: 'It is testifying that there is no deity but Allah and that Muhammad is the Messenger of Allah, establishing the prayer, giving zakat, fasting Ramadan, and giving a fifth of the spoils.' And he forbade them four things: the green jar, the gourd, the hollowed trunk and the pitch-coated vessel."*
+>
+> — **[Al-Bukhari (53) and Muslim (17)]**
 
-The Prophet ﷺ commanded them **four things** and forbade them **four things**:
+What is meant is the drink steeped in these vessels (Muslim 17). And he concluded: *"Memorise them, and tell them to those you left behind."*
 
-| The 4 Commands | The 4 Prohibitions |
-|----------------|-------------------|
-| Believe in Allah alone | The Dubba' (gourd container) |
-| Establish prayer | The Hantam (green jar) |
-| Give Zakat | The Naqir (hollowed palm trunk) |
-| Give the fifth of the spoils | The Muzaffat (tar-coated container) |
+To their leader, al-Ashajj, he said:
 
-> These containers were used to make intoxicating drinks!
-> 
-> — **Source: Sahih al-Bukhari**
+> **« إِنَّ فِيكَ خَصْلَتَيْنِ يُحِبُّهُمَا اللَّهُ الْحِلْمُ وَالأَنَاةُ »**
+>
+> *"You have two qualities that Allah loves: forbearance and deliberation."*
+>
+> — **[Muslim (17)]**
 
----
+### Thaqīf: A Condition Accepted
 
-### 📜 Delegation of Tamim
+The tribe of Ṭā'if set its conditions. Wahb ibn Munabbih asked Jābir about Thaqīf's pledge of allegiance:
 
-> 📜 **Scene** :
-> 
-> The Banu Tamim arrived and called out loudly in front of the Prophet's ﷺ chambers:
-> 
-> **"O Muhammad! Come out to us!"**
-> 
-> Then it was revealed:
-> 
-> **﴿ Indeed, those who call you from behind the chambers - most of them do not understand. And if they had been patient until you came out to them, it would have been better for them ﴾**
-> — **[Al-Hujurat: 4-5]**
-> 
-> They wanted to have a contest of poetry and eloquence.
-> 
-> The Prophet ﷺ appointed Thabit ibn Qays as orator and Hassan ibn Thabit as poet.
-> 
-> The Muslims won and Tamim embraced Islam!
-> 
-> — **Source: Sahih al-Bukhari**
+> **« اشْتَرَطَتْ عَلَى النَّبِيِّ ﷺ أَنْ لاَ صَدَقَةَ عَلَيْهَا وَلاَ جِهَادَ وَأَنَّهُ سَمِعَ النَّبِيَّ ﷺ بَعْدَ ذَلِكَ يَقُولُ سَيَتَصَدَّقُونَ وَيُجَاهِدُونَ إِذَا أَسْلَمُوا »**
+>
+> *"They stipulated to the Prophet ﷺ that they would pay no charity and not fight. And he heard him say afterwards: 'They will give charity and fight, once they have become Muslims.'"*
+>
+> — **[Abu Dawud (3025), graded authentic by al-Albānī and al-Arna'ūṭ]**
+
+He accepted their Islam as they presented it, confident that faith would do the rest.
+
+### The Christians of Najrān
+
+Two leaders of Najrān, al-'Āqib and as-Sayyid, came to the Prophet ﷺ intending to exchange a mutual imprecation with him: that Allah's curse fall on whoever lies. But one of the two held the other back:
+
+> **« لاَ تَفْعَلْ، فَوَاللَّهِ لَئِنْ كَانَ نَبِيًّا فَلاَعَنَّا، لاَ نُفْلِحُ نَحْنُ وَلاَ عَقِبُنَا مِنْ بَعْدِنَا »**
+>
+> *"Do not do it! By Allah, if he is a prophet and we exchange the imprecation, we will never prosper, neither we nor our descendants after us."*
+>
+> — **[Al-Bukhari (4380)]**
+
+They then said: *"We will give you what you ask of us. Send a trustworthy man with us, only a trustworthy man."* — *"I will send with you a trustworthy man, truly trustworthy."* The Companions craned their necks, each hoping it would be him. *"Stand up, Abū 'Ubayda ibn al-Jarrāḥ."* And when he stood: *"This is the trustworthy one of this community."* (al-Bukhārī 4380)
+
+The mutual imprecation is the one this verse describes:
+
+> **﴿ فَمَنْ حَاجَّكَ فِيهِ مِنْ بَعْدِ مَا جَاءَكَ مِنَ الْعِلْمِ فَقُلْ تَعَالَوْا نَدْعُ أَبْنَاءَنَا وَأَبْنَاءَكُمْ وَنِسَاءَنَا وَنِسَاءَكُمْ وَأَنْفُسَنَا وَأَنْفُسَكُمْ ثُمَّ نَبْتَهِلْ فَنَجْعَلْ لَعْنَتَ اللَّهِ عَلَى الْكَاذِبِينَ ﴾**
+>
+> *"Then whoever argues with you about it after [this] knowledge has come to you - say, 'Come, let us call our sons and your sons, our women and your women, ourselves and yourselves, then supplicate earnestly [together] and invoke the curse of Allah upon the liars [among us].'"*
+>
+> — **[Al 'Imran : 61]**
+
+Sa'd ibn Abī Waqqāṣ relates that when this verse was revealed, the Prophet ﷺ called 'Alī, Fāṭima, al-Ḥasan and al-Ḥusayn, and said: *"O Allah, these are my family."* (Muslim 2404)
+
+### Musaylima: Not All Came Sincerely
+
+Musaylima arrived in Medina with many of his people. He was saying: *"If Muhammad gives me authority after him, I will follow him."* The Prophet ﷺ went to him with Thābit ibn Qays, a piece of palm stalk in his hand, and stopped in front of him:
+
+> **« لَوْ سَأَلْتَنِي هَذِهِ الْقِطْعَةَ مَا أَعْطَيْتُكَهَا وَلَنْ تَعْدُوَ أَمْرَ اللَّهِ فِيكَ، وَلَئِنْ أَدْبَرْتَ لَيَعْقِرَنَّكَ اللَّهُ »**
+>
+> *"If you asked me for this piece, I would not give it to you. You will not escape what Allah has decreed for you, and if you turn away, Allah will destroy you."*
+>
+> — **[Al-Bukhari (4373) and Muslim (2273)]**
+
+Then he added: *"This is Thābit, he will answer you on my behalf"*, and left.
 
 ---
 
-### 📜 Delegation of Himyar (Yemen)
+## 🎓 Learning, Then Going Home to Teach
 
-The kings of Yemen sent their allegiance by letter.
+### Twenty Nights in Medina
 
-> 📜 **Scene** :
-> 
-> The Prophet ﷺ received the letter from the kings of Himyar announcing their Islam.
-> 
-> He prostrated in gratitude (Sujud ash-Shukr)!
-> 
-> He sent Mu'adh ibn Jabal to teach them Islam.
-> 
-> — **Source: Sira of Ibn Hisham**
+Mālik ibn al-Ḥuwayrith relates:
 
-### Instructions to Mu'adh
+> **« أَتَيْنَا إِلَى النَّبِيِّ ﷺ وَنَحْنُ شَبَبَةٌ مُتَقَارِبُونَ، فَأَقَمْنَا عِنْدَهُ عِشْرِينَ يَوْمًا وَلَيْلَةً، وَكَانَ رَسُولُ اللَّهِ ﷺ رَحِيمًا رَفِيقًا، فَلَمَّا ظَنَّ أَنَّا قَدِ اشْتَهَيْنَا أَهْلَنَا أَوْ قَدِ اشْتَقْنَا سَأَلَنَا عَمَّنْ تَرَكْنَا بَعْدَنَا فَأَخْبَرْنَاهُ قَالَ ارْجِعُوا إِلَى أَهْلِيكُمْ فَأَقِيمُوا فِيهِمْ وَعَلِّمُوهُمْ وَمُرُوهُمْ ـ وَذَكَرَ أَشْيَاءَ أَحْفَظُهَا أَوْ لاَ أَحْفَظُهَا ـ وَصَلُّوا كَمَا رَأَيْتُمُونِي أُصَلِّي، فَإِذَا حَضَرَتِ الصَّلاَةُ فَلْيُؤَذِّنْ لَكُمْ أَحَدُكُمْ وَلْيَؤُمَّكُمْ أَكْبَرُكُمْ »**
+>
+> *"We came to the Prophet ﷺ, young men of similar age, and stayed with him twenty days and nights. The Messenger of Allah ﷺ was full of mercy and gentleness. When he thought we were missing our families, he asked us whom we had left behind, and we told him. He said: 'Go back to your families, stay among them, teach them and instruct them', and he mentioned things I remember or do not remember, 'and pray as you have seen me pray. When the time of prayer comes, let one of you give the call, and let the eldest of you lead you.'"*
+>
+> — **[Al-Bukhari (631)]**
 
-> 📜 **Scene** :
-> 
-> When the Prophet ﷺ sent Mu'adh to Yemen, he said to him:
-> 
-> **"You are going to a people who are People of the Book. Let the first thing you call them to be the oneness of Allah (Tawhid).**
-> 
-> **If they accept, inform them that Allah has prescribed for them five prayers every day and night.**
-> 
-> **If they accept, inform them that Allah has prescribed for them a charity (Zakat) taken from their wealthy and distributed to their poor.**
-> 
-> **Beware of the best of their wealth (do not take it for Zakat)!**
-> 
-> **And fear the supplication of the oppressed, for there is no veil between it and Allah!"**
-> 
-> — **Source: Sahih al-Bukhari**
+### Those He Sent
 
-### The Question of Judgment
+The Prophet ﷺ did not only wait for delegations: he also sent men out.
 
-> 📜 **Scene** :
-> 
-> The Prophet ﷺ asked Mu'adh:
-> 
-> **"How will you judge?"**
-> 
-> — "By the Book of Allah."
-> 
-> **"And if you do not find it?"**
-> 
-> — "By the Sunnah of the Messenger of Allah."
-> 
-> **"And if you do not find it?"**
-> 
-> — "I will exercise my own judgment (Ijtihad) and spare no effort."
-> 
-> The Prophet ﷺ **struck Mu'adh's chest** and said:
-> 
-> **"Praise be to Allah who has guided the messenger of the Messenger of Allah to what pleases the Messenger of Allah!"**
-> 
-> — **Source: Sunan Abu Dawud**
+| Envoy | To | What the texts say |
+|-------|----|--------------------|
+| **Mu'ādh ibn Jabal** and **Abū Mūsā al-Ash'arī** | Yemen, each over a province | *"Make things easy, do not make them difficult; give good news, do not drive people away"* (al-Bukhārī 4341) |
+| **Al-'Alā' ibn al-Ḥaḍramī** | Bahrain | The Prophet ﷺ had made peace with its people and appointed him over them (al-Bukhārī 3158) |
+| **Abū 'Ubayda ibn al-Jarrāḥ** | Najrān; Bahrain | *"The trustworthy one of this community"* (al-Bukhārī 4380); he brought back the tribute of Bahrain (al-Bukhārī 3158) |
+
+### Mu'ādh's Instructions
+
+When sending him to Yemen, the Prophet ﷺ said to him:
+
+> **« إِنَّكَ سَتَأْتِي قَوْمًا أَهْلَ كِتَابٍ، فَإِذَا جِئْتَهُمْ فَادْعُهُمْ إِلَى أَنْ يَشْهَدُوا أَنْ لاَ إِلَهَ إِلاَّ اللَّهُ وَأَنَّ مُحَمَّدًا رَسُولُ اللَّهِ، فَإِنْ هُمْ أَطَاعُوا لَكَ بِذَلِكَ، فَأَخْبِرْهُمْ أَنَّ اللَّهَ قَدْ فَرَضَ عَلَيْهِمْ خَمْسَ صَلَوَاتٍ فِي كُلِّ يَوْمٍ وَلَيْلَةٍ، فَإِنْ هُمْ أَطَاعُوا لَكَ بِذَلِكَ فَأَخْبِرْهُمْ أَنَّ اللَّهَ قَدْ فَرَضَ عَلَيْهِمْ صَدَقَةً تُؤْخَذُ مِنْ أَغْنِيَائِهِمْ فَتُرَدُّ عَلَى فُقَرَائِهِمْ، فَإِنْ هُمْ أَطَاعُوا لَكَ بِذَلِكَ فَإِيَّاكَ وَكَرَائِمَ أَمْوَالِهِمْ، وَاتَّقِ دَعْوَةَ الْمَظْلُومِ، فَإِنَّهُ لَيْسَ بَيْنَهُ وَبَيْنَ اللَّهِ حِجَابٌ »**
+>
+> *"You are going to people of the Book. When you reach them, call them to testify that there is no deity but Allah and that Muhammad is the Messenger of Allah. If they obey you in that, tell them that Allah has prescribed for them five prayers every day and night. If they obey you in that, tell them that Allah has prescribed for them a charity, taken from their rich and returned to their poor. If they obey you in that, beware of taking the best of their wealth. And fear the supplication of the oppressed: there is no veil between it and Allah."*
+>
+> — **[Al-Bukhari (1496) and Muslim (19)]**
 
 ---
 
-## 🗺️ Map of Delegations
+## 🔮 The Surah of Victory
 
-| Region | Tribe/People | Year | Outcome |
-|--------|--------------|------|---------|
-| Ta'if | Thaqif | 9 AH | Complete Islam |
-| Najran | Christians | 9 AH | Jizya |
-| Bahrain | 'Abd al-Qays | 8-9 AH | Islam |
-| Najd | Tamim | 9 AH | Islam |
-| Yemen | Himyar, Hamdan | 9-10 AH | Islam |
-| Oman | Azd | 8 AH | Islam |
-| Hadramawt | Kinda | 10 AH | Islam |
+> **﴿ إِذَا جَاءَ نَصْرُ اللَّهِ وَالْفَتْحُ وَرَأَيْتَ النَّاسَ يَدْخُلُونَ فِي دِينِ اللَّهِ أَفْوَاجًا فَسَبِّحْ بِحَمْدِ رَبِّكَ وَاسْتَغْفِرْهُ ۚ إِنَّهُ كَانَ تَوَّابًا ﴾**
+>
+> *"When the victory of Allah has come and the conquest, and you see the people entering into the religion of Allah in multitudes, then exalt [Him] with praise of your Lord and ask forgiveness of Him. Indeed, He is ever Accepting of repentance."*
+>
+> — **[An-Nasr : 1-3]**
 
----
+People entering in multitudes: that is what the delegations displayed. But what did this surah really mean? 'Umar put the question to the elders of Badr, and brought in young Ibn 'Abbās with them. Some answered: *"We are commanded to praise Allah and ask His forgiveness when He grants us help and victory."* Others kept silent. Ibn 'Abbās said:
 
-## 📤 The Prophet's ﷺ Envoys
+> **« هُوَ أَجَلُ رَسُولِ اللَّهِ ﷺ أَعْلَمَهُ لَهُ »**
+>
+> *"It is the end of the life of the Messenger of Allah ﷺ, which Allah made known to him."*
+>
+> — **[Al-Bukhari (4970)]**
 
-The Prophet ﷺ did not only wait for delegations. He also sent teachers and governors:
-
-| Envoy | Destination | Mission |
-|-------|-------------|---------|
-| Mu'adh ibn Jabal | Yemen | Judge and teacher |
-| Abu Musa al-Ash'ari | Yemen | Governor |
-| 'Ali ibn Abi Talib | Yemen | Resolve conflicts |
-| 'Amr ibn al-'As | Oman | Call to Islam |
-| Al-'Ala ibn al-Hadrami | Bahrain | Governor |
+*"I know nothing of it other than what you say"*, 'Umar concluded. And 'Ā'isha relates that the Prophet ﷺ began to say often, in his bowing and prostration: *"Glory be to You, O Allah, our Lord, and with Your praise; O Allah, forgive me"*, thereby putting the Qur'an into practice (al-Bukhārī 4968).
 
 ---
 
-## 💎 Lessons from the Year of Delegations
+## 📚 What the Delegations Teach Us
 
-### First Lesson: Patience Bears Fruit
-
-After 21 years of mission, the tribes come on their own!
-
-> **13 years of persecution in Mecca + 8 years of struggle in Medina = All Arabia embraces Islam**
-
-### Second Lesson: No Compromise on Fundamentals
-
-Thaqif wanted to keep their idol... **Refused!**
-Thaqif wanted to be exempt from prayer... **Refused!**
-
-> **"There is no good in a religion without prayer."**
-
-### Third Lesson: Respect for Differences
-
-The Christians of Najran prayed in the mosque. The Prophet ﷺ let them.
-
-### Fourth Lesson: Teach with Wisdom
-
-The instructions to Mu'adh: step by step, Tawhid first, then prayer, then Zakat...
-
-### Fifth Lesson: Develop Leaders
-
-The Prophet ﷺ prepares the next generation: Mu'adh, Abu Musa, 'Ali, 'Amr...
+| Lesson | The text |
+|--------|----------|
+| 🧭 **Checking for oneself** | Ḍimām comes to ask his questions face to face, and leaves convinced (al-Bukhārī 63) |
+| 📖 **Qur'an before age** | A child of six or seven leads the prayer because he knows the most of it (al-Bukhārī 4302) |
+| 🤝 **Welcoming gently** | *"Welcome, neither disgraced nor regretful"* (al-Bukhārī 53); *"full of mercy and gentleness"* (al-Bukhārī 631) |
+| 🪜 **Teaching step by step** | The testimony, then prayer, then charity (al-Bukhārī 1496) |
+| 🌱 **Trusting faith** | *"They will give charity and fight, once they have become Muslims"* (Abu Dawud 3025) |
+| 🗣️ **Courtesy towards the Prophet ﷺ** | ﴿ do not raise your voices above the voice of the Prophet ﴾ [Al-Hujurat : 2] |
 
 ---
 
-## 📊 Summary of the Year of Delegations
+## 💭 Reflection
 
-| Statistic | Number |
-|-----------|--------|
-| Delegations received | More than 70 |
-| New conversions | Tens of thousands |
-| Teachers sent | More than 20 |
-| Area Islamized | The entire Arabian Peninsula |
+Ḍimām came from the desert to ask a few questions, without detours. Mālik ibn al-Ḥuwayrith and his friends stayed twenty nights, then went home to teach their people. Each left with a mission: to pass it on to *"those we left behind"*. And you, to whom will you pass on what you learn?
 
 ---
 
-## 🔮 What This Foreshadows
+## 📚 Sources and References
 
-The Year of Delegations marks the completion of the Prophet's ﷺ mission.
-
-> **﴿ When the victory of Allah has come and the conquest ﴾**
-
-Scholars say this surah was announcing to the Prophet ﷺ the end of his mission... and the approach of his death.
-
-> 📜 **Scene** :
-> 
-> When this surah was revealed, 'Umar understood and wept.
-> 
-> Ibn 'Abbas said: "It was an announcement of the death of the Prophet ﷺ."
-> 
-> — **Source: Sahih al-Bukhari**
+| Work | Author |
+|------|--------|
+| **Sahih Al-Bukhari** — no. 53, 63, 631, 1496, 3158, 3190, 4302, 4341, 4367, 4373, 4380, 4388, 4845, 4968 and 4970 | Imam Al-Bukhari |
+| **Sahih Muslim** — no. 12, 17, 19, 52, 2273 and 2404 | Imam Muslim |
+| **Sunan Abi Dawud** — no. 3025 | Abu Dawud |
 
 ---
 
-## 💡 Lesson Summary
-
-| Event | Significance |
-|-------|--------------|
-| The Year of Delegations | Islam becomes the religion of Arabia |
-| Conversion of Thaqif | Even former enemies submit |
-| Dialogue with Najran | Respect, debate, but no compromise |
-| Sending of Mu'adh | Training leaders for the future |
-| Surah An-Nasr | Announcement of the end of the prophetic mission |
-
----
-
-## 📖 Sources for this lesson
-
-- Sahih al-Bukhari
-- Sahih Muslim
-- Sunan Abu Dawud
-- Sunan al-Tirmidhi
-- Sira of Ibn Hisham
-- Al-Raheeq al-Makhtum
-
----
-
-> **والله الموفق والهادي إلى سواء السبيل**
+**والله أعلم**
 `

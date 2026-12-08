@@ -132,7 +132,7 @@ Un récipient d'eau est devant lui. Il y plonge les mains et s'essuie le visage 
 
 ## 😢 « Il n'est pas Mort ! »
 
-### 'Umar
+### Le refus de 'Umar
 
 La nouvelle se répand. 'Umar se lève :
 

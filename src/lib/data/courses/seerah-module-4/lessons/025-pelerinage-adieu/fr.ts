@@ -70,7 +70,7 @@ Au dernier passage sur al-Marwa, il annonce : ceux qui n'ont pas amené d'animal
 >
 > — **[Muslim (1218)]**
 
-### 'Alī et Fāṭima
+### Fāṭima et 'Alī
 
 'Alī arrive du Yémen avec des chameaux pour le sacrifice. Il trouve Fāṭima sortie de l'état de sacralisation, vêtue d'habits teints, les yeux maquillés de khôl. Il le lui reproche ; elle répond : *« C'est mon père qui me l'a ordonné. »* 'Alī va trouver le Prophète ﷺ pour se plaindre d'elle. *« Elle a dit vrai, elle a dit vrai »*, répond le Prophète ﷺ (Muslim 1218).
 
@@ -214,7 +214,7 @@ Ibn 'Umar fait cet aveu :
 >
 > — **[Al-Bukhari (4402)]**
 
-Les signes étaient là : *« peut-être ne ferai-je plus de pèlerinage après celui-ci »*, *« Ô Allah, sois témoin »*, le verset de l'achèvement. Ils ne les comprirent que plus tard.
+Les signes étaient là : *« peut-être ne ferai-je plus de pèlerinage après celui-ci »* (Muslim 1297), *« Ô Allah, sois témoin »*, le verset de l'achèvement. Ils ne les comprirent que plus tard.
 
 ---
 

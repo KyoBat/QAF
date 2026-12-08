@@ -41,7 +41,7 @@ Le « moment difficile », c'est *sā'at al-'usra*. Les Compagnons, eux, appelai
 
 ## 💰 Équiper l'Armée de la Difficulté
 
-### 'Uthmān ibn 'Affān
+### Le don de 'Uthmān ibn 'Affān
 
 Des années plus tard, 'Uthmān est assiégé. Il se montre d'en haut à ceux qui l'encerclent et prend à témoin les Compagnons du Prophète ﷺ :
 
@@ -73,7 +73,7 @@ Le Coran évoque aussi ceux qui vinrent demander une monture et durent repartir 
 >
 > — **[At-Tawbah : 92]**
 
-### 'Alī reste à Médine
+### Un homme pour l'arrière : 'Alī
 
 Il fallait aussi quelqu'un à l'arrière. Le Prophète ﷺ laissa 'Alī à Médine. *« Tu me laisses avec les enfants et les femmes ? »* lui dit 'Alī. Il répondit :
 
