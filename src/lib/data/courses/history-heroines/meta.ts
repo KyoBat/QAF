@@ -1,6 +1,6 @@
 /**
  * Cours: Les Femmes Héroïques de l'Islam (النساء البطلات)
- * Histoire Islamique - Histoires captivantes des femmes exemplaires
+ * Histoire Islamique - Récits authentiques et sourcés des femmes exemplaires
  */
 
 import { CourseMeta } from '../types'
@@ -14,13 +14,13 @@ export const historyHeroinesMeta: CourseMeta = {
     en: 'The Heroic Women of Islam',
   },
   description: {
-    fr: 'Découvrez les histoires extraordinaires des femmes qui ont marqué l\'Islam : les Mères des Croyants, les premières martyres, les savantes, les guerrières et les mécènes. Des modèles de foi, de courage et de sagesse pour toutes les époques.',
-    ar: 'اكتشف قصص النساء العظيمات اللواتي صنعن تاريخ الإسلام: أمهات المؤمنين، الشهيدات الأوائل، العالمات، المجاهدات والداعمات. قدوات في الإيمان والشجاعة والحكمة لكل زمان.',
-    en: 'Discover the extraordinary stories of the women who shaped Islam: the Mothers of the Believers, the first martyrs, the scholars, the warriors, and the patrons. Models of faith, courage, and wisdom for all times.',
+    fr: 'Découvrez les histoires des femmes qui ont marqué l\'Islam : Khadīja, \'Ā\'isha et Fāṭima, les premières croyantes de La Mecque, celles qui servaient au cœur des batailles, et les savantes qui ont transmis le savoir. Des récits tirés du Coran, des hadiths authentiques et des ouvrages des savants, avec leurs sources.',
+    ar: 'اكتشف قصص النساء اللواتي صنعن تاريخ الإسلام: خديجة وعائشة وفاطمة، والمؤمنات الأوائل بمكة، واللواتي خدمن في قلب المعارك، والعالمات اللواتي نقلن العلم. قصص من القرآن والأحاديث الصحيحة وكتب العلماء، مع مصادرها.',
+    en: 'Discover the stories of the women who shaped Islam: Khadīja, \'Ā\'isha and Fāṭima, the first believing women of Mecca, those who served at the heart of the battles, and the scholars who passed on knowledge. Accounts drawn from the Quran, authentic hadiths and the works of the scholars, with their sources.',
   },
   category: 'history',
   level: 'beginner',
-  duration: '8h',
+  duration: '4h',
   instructor: 'TahaLearn Academy',
   image: '/images/courses/history-heroines.svg',
   tags: ['history', 'women', 'heroines', 'sahaba', 'scholars', 'biography', 'faith', 'inspiration'],
@@ -28,5 +28,5 @@ export const historyHeroinesMeta: CourseMeta = {
   published: true,
   resources: [],
   createdAt: '2026-01-24T00:00:00.000Z',
-  updatedAt: '2026-01-24T00:00:00.000Z',
+  updatedAt: '2026-12-08T00:00:00.000Z',
 }

@@ -6,9 +6,9 @@ import { content as contentEn } from './en';
 export const lesson003: Lesson = {
   id: 'heroines-003-fatima',
   title: {
-    fr: "Fāṭima al-Zahrā' — La Dame du Paradis",
-    ar: 'فاطمة الزهراء — سيدة نساء أهل الجنة',
-    en: "Fāṭima al-Zahrā' — The Lady of Paradise",
+    fr: 'Fāṭima bint Muḥammad — Maîtresse des Femmes du Paradis',
+    ar: 'فاطمة بنت محمد ﷺ — سيدة نساء أهل الجنة',
+    en: 'Fāṭima bint Muḥammad — Mistress of the Women of Paradise',
   },
   content: {
     fr: contentFr,

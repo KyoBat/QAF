@@ -6,9 +6,9 @@ import { content as contentEn } from './en';
 export const lesson005: Lesson = {
   id: 'heroines-005-combattantes',
   title: {
-    fr: 'Les Femmes Guerrières — Nusayba et les Combattantes',
-    ar: 'النساء المحاربات — نُسَيْبة والمجاهدات',
-    en: 'The Warrior Women — Nusayba and the Fighters',
+    fr: 'Au Cœur des Batailles — Umm Sulaym, Umm Ḥarām et les Croyantes',
+    ar: 'في قلب المعارك — أم سليم وأم حرام والمؤمنات',
+    en: 'At the Heart of the Battles — Umm Sulaym, Umm Ḥarām and the Believing Women',
   },
   content: {
     fr: contentFr,

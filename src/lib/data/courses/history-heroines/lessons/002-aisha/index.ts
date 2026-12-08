@@ -6,9 +6,9 @@ import { content as contentEn } from './en';
 export const lesson002: Lesson = {
   id: 'heroines-002-aisha',
   title: {
-    fr: "'Āisha bint Abī Bakr — La Savante de l'Umma",
+    fr: "'Ā'isha bint Abī Bakr — La Savante de l'Umma",
     ar: 'عائشة بنت أبي بكر — عالمة الأمة',
-    en: "'Āisha bint Abī Bakr — The Scholar of the Umma",
+    en: "'Ā'isha bint Abī Bakr — The Scholar of the Umma",
   },
   content: {
     fr: contentFr,

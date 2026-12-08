@@ -6,9 +6,9 @@ import { content as contentEn } from './en';
 export const lesson004: Lesson = {
   id: 'heroines-004-martyres',
   title: {
-    fr: 'Les Premières Martyres — Sumayyah et les Opprimées',
-    ar: 'الشهيدات الأوائل — سُمَيَّة والمُستضعَفات',
-    en: 'The First Martyrs — Sumayyah and the Oppressed',
+    fr: 'Les Premières Croyantes — Sumayya et les Opprimées',
+    ar: 'المؤمنات الأوائل — سمية والمستضعفات',
+    en: 'The First Believing Women — Sumayya and the Oppressed',
   },
   content: {
     fr: contentFr,

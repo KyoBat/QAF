@@ -6,9 +6,9 @@ import { content as contentEn } from './en';
 export const lesson001: Lesson = {
   id: 'heroines-001-khadija',
   title: {
-    fr: 'Khadīja bint Khuwaylid — La Première Croyante',
+    fr: 'Khadīja bint Khuwaylid — La Première Mère des Croyants',
     ar: 'خديجة بنت خويلد — أم المؤمنين الأولى',
-    en: 'Khadīja bint Khuwaylid — The First Believer',
+    en: 'Khadīja bint Khuwaylid — The First Mother of the Believers',
   },
   content: {
     fr: contentFr,

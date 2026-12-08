@@ -6,9 +6,9 @@ import { content as contentEn } from './en';
 export const lesson006: Lesson = {
   id: 'heroines-006-savantes',
   title: {
-    fr: 'Les Femmes Savantes — Transmetteuses du Savoir',
-    ar: 'النساء العالمات — ناقلات العلم',
-    en: 'The Scholar Women — Transmitters of Knowledge',
+    fr: 'Les Savantes — Celles qui ont Transmis le Savoir',
+    ar: 'العالمات — اللواتي نقلن العلم',
+    en: 'The Women Scholars — Those Who Passed On Knowledge',
   },
   content: {
     fr: contentFr,
