@@ -1,361 +1,223 @@
 /**
  * Leçon 024 — L'Année des Délégations
  * Module 4 : Les Dernières Années
+ * Version française : scène authentique, récits des recueils authentiques numérotés
  */
 
 export const content = `# 🏛️ L'Année des Délégations : L'Islam s'étend dans toute l'Arabie
 
----
+> Le Prophète ﷺ est assis avec ses Compagnons dans la mosquée, accoudé parmi eux. Un homme entre sur son chameau, le fait s'agenouiller dans la mosquée même, l'entrave, puis lance : *« Lequel d'entre vous est Muhammad ? »* — *« Cet homme au teint clair, accoudé »*, lui répond-on. L'homme le prévient : *« Je vais t'interroger, et je serai dur dans mes questions : ne m'en veux pas. »* — *« Demande ce que tu veux. »* (al-Bukhārī 63)
 
-## 📅 Contexte Historique : L'An 9 de l'Hégire
+Alors les questions tombent, une à une, chacune par un serment : *« Je te le demande par ton Seigneur et le Seigneur de ceux qui t'ont précédé : est-ce Allah qui t'a envoyé à tous les hommes ? »* — *« Ô Allah, oui. »* Les cinq prières, le jeûne du mois, l'aumône prise aux riches pour les pauvres : à chaque fois, la même réponse. Puis l'homme dit :
 
-Après la conquête de La Mecque et la victoire de Hunayn, l'Islam atteint un point de non-retour. La Ka'ba est purifiée, Quraysh est vaincue, et les tribus arabes observent, attentives.
+> **« آمَنْتُ بِمَا جِئْتَ بِهِ، وَأَنَا رَسُولُ مَنْ وَرَائِي مِنْ قَوْمِي، وَأَنَا ضِمَامُ بْنُ ثَعْلَبَةَ أَخُو بَنِي سَعْدِ بْنِ بَكْرٍ »**
+>
+> *« J'ai cru en ce que tu apportes. Je suis l'envoyé de ceux de mon peuple que j'ai laissés derrière moi, et je suis Ḍimām ibn Tha'laba, des Banū Sa'd ibn Bakr. »*
+>
+> — **[Al-Bukhari (63)]**
 
-### Le Tournant Décisif
+Chez Muslim, il ajoute en partant : *« Par Celui qui t'a envoyé avec la vérité, je n'y ajouterai rien et n'en retrancherai rien. »* Et le Prophète ﷺ dit : *« S'il dit vrai, il entrera au Paradis. »* (Muslim 12)
 
-> 📜 **Scène** :
-> 
-> Les Arabes attendaient l'issue du conflit entre Muhammad ﷺ et Quraysh.
-> 
-> Ils disaient : **"Laissez-le avec son peuple. S'il les vainc, c'est un prophète véridique. S'ils le vainquent, c'est un prétendant."**
-> 
-> Quand La Mecque fut conquise, ils surent que c'était la vérité !
-> 
-> — **Source : Sîra d'Ibn Hisham**
-
-### Pourquoi "Année des Délégations" ?
-
-| Aspect | Détail |
-|--------|--------|
-| **Nom arabe** | عام الوفود (*'Am al-Wufud*) |
-| **Période** | An 9-10 de l'Hégire (630-631 EC) |
-| **Caractéristique** | Plus de 70 délégations viennent à Médine |
-| **Objectif** | Embrasser l'Islam et faire allégeance |
-
-> **﴿ Quand vient le secours d'Allah ainsi que la victoire, et que tu vois les gens entrer en foule dans la religion d'Allah, alors célèbre les louanges de ton Seigneur et implore Son pardon ﴾**
-> — **[Sourate An-Nasr : 1-3]**
+Ḍimām n'est pas venu pour lui seul : il porte la parole de sa tribu. Des hommes comme lui, envoyés de toute l'Arabie, ce sont les délégations (*wufūd*). Cette leçon les suit, telles que les recueils authentiques les ont gardées.
 
 ---
 
-## 👑 Les Grandes Délégations
+## ⏳ « Laissez-le avec son Peuple »
 
-### 📜 Délégation de Thaqif (Ta'if)
+Pourquoi tant de tribus arrivent-elles à ce moment-là ? 'Amr ibn Salama, qui n'était alors qu'un enfant, l'explique. Sa tribu vivait près d'un point d'eau où passaient les voyageurs ; il retenait par cœur ce qu'ils rapportaient de la révélation, *« comme si cela se gravait dans ma poitrine »*.
 
-La même tribu qui avait lapidé le Prophète ﷺ dix ans plus tôt vient maintenant humblement...
+> **« وَكَانَتِ الْعَرَبُ تَلَوَّمُ بِإِسْلاَمِهِمِ الْفَتْحَ، فَيَقُولُونَ اتْرُكُوهُ وَقَوْمَهُ، فَإِنَّهُ إِنْ ظَهَرَ عَلَيْهِمْ فَهْوَ نَبِيٌّ صَادِقٌ »**
+>
+> *« Les Arabes attendaient la conquête [de La Mecque] pour embrasser l'islam. Ils disaient : "Laissez-le avec son peuple : s'il l'emporte sur eux, c'est un prophète véridique." »*
+>
+> — **[Al-Bukhari (4302)]**
 
-> 📜 **Scène** :
-> 
-> Les chefs de Thaqif arrivèrent à Médine.
-> 
-> Parmi eux, 'Urwa ibn Mas'ud qui avait été tué par son propre peuple pour avoir appelé à l'Islam.
-> 
-> Maintenant, Thaqif venait supplier : **"Ô Messager d'Allah, nous acceptons l'Islam !"**
-> 
-> Mais ils tentèrent de négocier :
-> 
-> — "Laissez-nous garder al-Lat (notre idole) trois ans."
-> — Le Prophète ﷺ refusa.
-> — "Alors un an ?"
-> — Il refusa.
-> — "Alors un mois ?"
-> — **Il refusa catégoriquement.**
-> 
-> Ils demandèrent : "Dispensez-nous de la prière !"
-> 
-> Il ﷺ dit : **"Il n'y a pas de bien dans une religion sans prière."**
-> 
-> Ils acceptèrent tout.
-> 
-> — **Source : Sunan Abu Dawud**
-
-| Délégation | Chef | Demandes particulières | Réponse |
-|------------|------|------------------------|---------|
-| Thaqif | Multiple | Garder l'idole, pas de prière | Refus total |
+*« Quand vint la conquête, chaque peuple se hâta d'embrasser l'islam »*, poursuit 'Amr. Son père partit avec l'islam de sa tribu et revint en disant : *« Par Allah, je reviens de chez le Prophète ﷺ, en vérité ! »* Il rapportait ses consignes : prier telle prière à telle heure, et *« que celui d'entre vous qui connaît le plus de Coran vous dirige »*. On chercha : personne n'en connaissait plus que le petit 'Amr, à force de l'avoir appris des voyageurs. On le mit devant. Il avait six ou sept ans. Son manteau était trop court et se relevait quand il se prosternait ; une femme de la tribu s'écria : *« Ne couvrirez-vous pas le derrière de votre récitant ? »* On lui acheta de quoi tailler une chemise. *« Je ne me suis jamais réjoui de rien autant que de cette chemise »*, dit-il (al-Bukhārī 4302).
 
 ---
 
-### 📜 Délégation du Yémen (Najran)
+## 🌍 Ils Viennent de Toute l'Arabie
 
-Une délégation chrétienne de 60 personnes vint, vêtue de soie, avec des croix d'or...
+### Les Banū Tamīm et les gens du Yémen
 
-> 📜 **Scène** :
-> 
-> Ils entrèrent dans la mosquée du Prophète ﷺ à l'heure de leur prière.
-> 
-> Ils se tournèrent vers l'est et prièrent.
-> 
-> Certains Compagnons voulurent les en empêcher.
-> 
-> Le Prophète ﷺ dit : **"Laissez-les."**
-> 
-> — **Source : Sîra d'Ibn Hisham**
+'Imrān ibn Ḥuṣayn raconte qu'un groupe des Banū Tamīm vint au Prophète ﷺ :
 
-### Le Débat Théologique
+> **« يَا بَنِي تَمِيمٍ، أَبْشِرُوا. قَالُوا بَشَّرْتَنَا فَأَعْطِنَا. فَتَغَيَّرَ وَجْهُهُ، فَجَاءَهُ أَهْلُ الْيَمَنِ، فَقَالَ يَا أَهْلَ الْيَمَنِ، اقْبَلُوا الْبُشْرَى إِذْ لَمْ يَقْبَلْهَا بَنُو تَمِيمٍ. قَالُوا قَبِلْنَا »**
+>
+> *« "Banū Tamīm, réjouissez-vous de la bonne nouvelle !" Ils dirent : "Tu nous as annoncé une bonne nouvelle, alors donne-nous [quelque chose]." Son visage changea. Arrivèrent alors des gens du Yémen ; il leur dit : "Gens du Yémen, acceptez la bonne nouvelle, puisque les Banū Tamīm ne l'ont pas acceptée." Ils dirent : "Nous l'acceptons." »*
+>
+> — **[Al-Bukhari (3190)]**
 
-> 📜 **Scène** :
-> 
-> Le Prophète ﷺ les appela à l'Islam.
-> 
-> Ils dirent : "Nous adorons 'Isa (Jésus) parce qu'il est le fils de Dieu !"
-> 
-> Alors descendit la révélation (Sourate Al-'Imran) :
-> 
-> **﴿ Certes, pour Allah, l'exemple de 'Isa est comme l'exemple d'Adam. Il l'a créé de poussière, puis Il lui a dit : "Sois", et il fut ﴾**
-> — **[Al-'Imran : 59]**
-> 
-> Ils refusèrent d'accepter.
-> 
-> Le Prophète ﷺ les invita alors à la **Mubahala** (malédiction mutuelle) :
-> 
-> **﴿ Si quelqu'un te conteste après ce que tu as reçu comme science, dis : "Venez, appelons nos fils et vos fils, nos femmes et vos femmes, nous-mêmes et vous-mêmes, puis implorons la malédiction d'Allah sur les menteurs" ﴾**
-> — **[Al-'Imran : 61]**
+Et il se mit à leur parler du commencement de la création et du Trône. De ces Yéménites, il dira :
 
-### Le Moment de Vérité
+> **« أَتَاكُمْ أَهْلُ الْيَمَنِ، هُمْ أَرَقُّ أَفْئِدَةً وَأَلْيَنُ قُلُوبًا، الإِيمَانُ يَمَانٍ وَالْحِكْمَةُ يَمَانِيَةٌ »**
+>
+> *« Les gens du Yémen sont venus à vous : ils ont les cœurs les plus tendres et les plus doux. La foi est yéménite, et la sagesse est yéménite. »*
+>
+> — **[Al-Bukhari (4388) et Muslim (52)]**
 
-> 📜 **Scène** :
-> 
-> Le lendemain matin, le Prophète ﷺ sortit tenant la main d'al-Husayn, portant al-Hasan, suivi de Fatima et 'Ali.
-> 
-> L'évêque de Najran dit à son peuple :
-> 
-> **"Par Allah, je vois des visages... si ces gens invoquent Allah pour déplacer une montagne, elle sera déplacée ! N'entrez pas en Mubahala avec eux ou vous serez détruits !"**
-> 
-> Ils refusèrent la Mubahala et choisirent de payer la Jizya.
-> 
-> — **Source : Sahih Muslim**
+### Deux voix qui s'élèvent
 
-| Délégation | Religion | Issue |
-|------------|----------|-------|
-| Najran | Chrétiens | Jizya, pas de conversion |
+Pour les Banū Tamīm, il fallait désigner un chef. Abū Bakr proposa al-Qa'qā' ibn Ma'bad, 'Umar proposa al-Aqra' ibn Ḥābis. *« Tu ne voulais que me contredire »*, dit Abū Bakr. *« Je ne voulais pas te contredire »*, répondit 'Umar. Ils se disputèrent jusqu'à élever la voix (al-Bukhārī 4367). Ibn Abī Mulayka dit : *« Les deux meilleurs faillirent se perdre »* (al-Bukhārī 4845). Allah révéla :
 
----
+> **﴿ يَا أَيُّهَا الَّذِينَ آمَنُوا لَا تَرْفَعُوا أَصْوَاتَكُمْ فَوْقَ صَوْتِ النَّبِيِّ وَلَا تَجْهَرُوا لَهُ بِالْقَوْلِ كَجَهْرِ بَعْضِكُمْ لِبَعْضٍ أَنْ تَحْبَطَ أَعْمَالُكُمْ وَأَنْتُمْ لَا تَشْعُرُونَ ﴾**
+>
+> *« O vous qui avez cru ! N'élevez pas vos voix au-dessus de la voix du Prophète, et ne haussez pas le ton en lui parlant, comme vous le haussez les uns avec les autres, sinon vos œuvres deviendraient vaines sans que vous vous en rendiez compte. »*
+>
+> — **[Al-Hujurat : 2]**
 
-### 📜 Délégation de 'Abd al-Qays (Bahreïn)
+Après ce verset, 'Umar parlait au Prophète ﷺ si bas que celui-ci devait lui faire répéter (al-Bukhārī 4845).
 
-> 📜 **Scène** :
-> 
-> La délégation de 'Abd al-Qays arriva.
-> 
-> Leur chef, al-Ashajj, prit son temps pour arranger ses vêtements et son apparence avant de rencontrer le Prophète ﷺ.
-> 
-> Le Prophète ﷺ lui dit : **"Tu as en toi deux qualités qu'Allah aime : la patience (al-hilm) et la pondération (al-anat)."**
-> 
-> Al-Ashajj demanda : "Est-ce quelque chose que j'ai acquis ou avec lequel je suis né ?"
-> 
-> Il ﷺ répondit : **"C'est quelque chose avec lequel tu es né."**
-> 
-> Il dit : "Louange à Allah qui m'a créé avec deux qualités qu'Il aime !"
-> 
-> — **Source : Sahih Muslim**
+### 'Abd al-Qays : « Ni honte ni regret »
 
-### Leurs Questions
+Une autre délégation arrive. *« Qui sont ces gens ? »* demande le Prophète ﷺ. — *« Rabī'a. »* — *« Bienvenue à ces gens, sans honte ni regret ! »* Ils expliquent : entre eux et Médine vit une tribu de Muḍar encore mécréante ; ils ne peuvent venir que pendant les mois sacrés. *« Donne-nous un ordre décisif, que nous transmettrons à ceux que nous avons laissés et par lequel nous entrerons au Paradis. »* Il leur ordonna quatre choses et leur en interdit quatre :
 
-Ils demandèrent : "Ô Messager d'Allah, il y a les mécréants de Mudar entre nous et toi, nous ne pouvons venir que pendant les mois sacrés. Donne-nous un ordre clair que nous transmettrons."
+> **« أَتَدْرُونَ مَا الإِيمَانُ بِاللَّهِ وَحْدَهُ. قَالُوا اللَّهُ وَرَسُولُهُ أَعْلَمُ. قَالَ شَهَادَةُ أَنْ لاَ إِلَهَ إِلاَّ اللَّهُ وَأَنَّ مُحَمَّدًا رَسُولُ اللَّهِ، وَإِقَامُ الصَّلاَةِ، وَإِيتَاءُ الزَّكَاةِ، وَصِيَامُ رَمَضَانَ، وَأَنْ تُعْطُوا مِنَ الْمَغْنَمِ الْخُمُسَ. وَنَهَاهُمْ عَنْ أَرْبَعٍ عَنِ الْحَنْتَمِ وَالدُّبَّاءِ وَالنَّقِيرِ وَالْمُزَفَّتِ »**
+>
+> *« "Savez-vous ce qu'est la foi en Allah seul ?" Ils dirent : "Allah et Son Messager savent mieux." Il dit : "C'est l'attestation qu'il n'y a de divinité qu'Allah et que Muhammad est le Messager d'Allah, l'accomplissement de la prière, l'acquittement de l'aumône, le jeûne du Ramadan, et que vous donniez le cinquième du butin." Et il leur interdit quatre choses : la jarre verte, la calebasse, le tronc creusé et le récipient enduit de poix. »*
+>
+> — **[Al-Bukhari (53) et Muslim (17)]**
 
-Le Prophète ﷺ leur ordonna **quatre choses** et leur interdit **quatre choses** :
+Ce qui est visé, c'est la boisson que l'on fait macérer dans ces récipients (Muslim 17). Et il conclut : *« Retenez-les, et faites-les connaître à ceux que vous avez laissés. »*
 
-| Les 4 Ordres | Les 4 Interdictions |
-|--------------|---------------------|
-| Croire en Allah seul | Le Dubba' (récipient de courge) |
-| Établir la prière | Le Hantam (jarre verte) |
-| Donner la Zakat | Le Naqir (tronc de palmier creusé) |
-| Donner le cinquième du butin | Le Muzaffat (récipient goudronné) |
+À leur chef, al-Ashajj, il dit :
 
-> Ces récipients étaient utilisés pour faire des boissons enivrantes !
-> 
-> — **Source : Sahih al-Bukhari**
+> **« إِنَّ فِيكَ خَصْلَتَيْنِ يُحِبُّهُمَا اللَّهُ الْحِلْمُ وَالأَنَاةُ »**
+>
+> *« Il y a en toi deux qualités qu'Allah aime : la longanimité et la réflexion posée. »*
+>
+> — **[Muslim (17)]**
 
----
+### Thaqīf : une condition acceptée
 
-### 📜 Délégation de Tamim
+La tribu de Ṭā'if posa ses conditions. Wahb ibn Munabbih interrogea Jābir sur l'allégeance de Thaqīf :
 
-> 📜 **Scène** :
-> 
-> Les Banu Tamim arrivèrent et appelèrent bruyamment devant les appartements du Prophète ﷺ :
-> 
-> **"Ô Muhammad ! Sors vers nous !"**
-> 
-> Alors descendit :
-> 
-> **﴿ Ceux qui t'appellent de derrière les appartements, la plupart d'entre eux ne raisonnent pas. Et s'ils avaient patienté jusqu'à ce que tu sortes vers eux, cela aurait été meilleur pour eux ﴾**
-> — **[Al-Hujurat : 4-5]**
-> 
-> Ils voulurent faire un concours de poésie et d'éloquence.
-> 
-> Le Prophète ﷺ désigna Thabit ibn Qays comme orateur et Hassan ibn Thabit comme poète.
-> 
-> Les musulmans l'emportèrent et Tamim embrassa l'Islam !
-> 
-> — **Source : Sahih al-Bukhari**
+> **« اشْتَرَطَتْ عَلَى النَّبِيِّ ﷺ أَنْ لاَ صَدَقَةَ عَلَيْهَا وَلاَ جِهَادَ وَأَنَّهُ سَمِعَ النَّبِيَّ ﷺ بَعْدَ ذَلِكَ يَقُولُ سَيَتَصَدَّقُونَ وَيُجَاهِدُونَ إِذَا أَسْلَمُوا »**
+>
+> *« Ils posèrent au Prophète ﷺ comme condition de ne pas payer d'aumône et de ne pas combattre. Et il l'entendit dire ensuite : "Ils donneront l'aumône et combattront, une fois devenus musulmans." »*
+>
+> — **[Abu Dawud (3025), authentifié par al-Albānī et al-Arna'ūṭ]**
+
+Il accepta leur islam tel qu'ils le présentaient, sûr que la foi ferait le reste.
+
+### Les chrétiens de Najrān
+
+Deux chefs de Najrān, al-'Āqib et as-Sayyid, vinrent au Prophète ﷺ avec l'intention d'échanger avec lui une imprécation mutuelle : que la malédiction d'Allah tombe sur celui qui ment. Mais l'un des deux retint l'autre :
+
+> **« لاَ تَفْعَلْ، فَوَاللَّهِ لَئِنْ كَانَ نَبِيًّا فَلاَعَنَّا، لاَ نُفْلِحُ نَحْنُ وَلاَ عَقِبُنَا مِنْ بَعْدِنَا »**
+>
+> *« Ne fais pas cela ! Par Allah, s'il est prophète et que nous échangeons l'imprécation, nous ne réussirons jamais, ni nous ni nos descendants après nous. »*
+>
+> — **[Al-Bukhari (4380)]**
+
+Ils dirent alors : *« Nous te donnerons ce que tu nous demandes. Envoie avec nous un homme de confiance, rien qu'un homme de confiance. »* — *« J'enverrai avec vous un homme de confiance, vraiment digne de confiance. »* Les Compagnons tendirent le cou, chacun l'espérant pour soi. *« Lève-toi, Abū 'Ubayda ibn al-Jarrāḥ. »* Et quand il se leva : *« Voici l'homme de confiance de cette communauté. »* (al-Bukhārī 4380)
+
+L'imprécation mutuelle est celle que décrit ce verset :
+
+> **﴿ فَمَنْ حَاجَّكَ فِيهِ مِنْ بَعْدِ مَا جَاءَكَ مِنَ الْعِلْمِ فَقُلْ تَعَالَوْا نَدْعُ أَبْنَاءَنَا وَأَبْنَاءَكُمْ وَنِسَاءَنَا وَنِسَاءَكُمْ وَأَنْفُسَنَا وَأَنْفُسَكُمْ ثُمَّ نَبْتَهِلْ فَنَجْعَلْ لَعْنَتَ اللَّهِ عَلَى الْكَاذِبِينَ ﴾**
+>
+> *« A ceux qui te contredisent à son propos, maintenant que tu en es bien informé, tu n'as qu'à dire : “Venez, appelons nos fils et les vôtres, nos femmes et les vôtres, nos propres personnes et les vôtres, puis proférons exécration réciproque en appelant la malédiction d'Allah sur les menteurs.” »*
+>
+> — **[Al 'Imran : 61]**
+
+Sa'd ibn Abī Waqqāṣ rapporte que, lorsque ce verset fut révélé, le Prophète ﷺ appela 'Alī, Fāṭima, al-Ḥasan et al-Ḥusayn, et dit : *« Ô Allah, voici les miens. »* (Muslim 2404)
+
+### Musaylima : tous ne venaient pas sincères
+
+Musaylima arriva à Médine avec beaucoup des siens. Il disait : *« Si Muhammad me donne le pouvoir après lui, je le suivrai. »* Le Prophète ﷺ alla vers lui avec Thābit ibn Qays, un morceau de tige de palmier à la main, et s'arrêta devant lui :
+
+> **« لَوْ سَأَلْتَنِي هَذِهِ الْقِطْعَةَ مَا أَعْطَيْتُكَهَا وَلَنْ تَعْدُوَ أَمْرَ اللَّهِ فِيكَ، وَلَئِنْ أَدْبَرْتَ لَيَعْقِرَنَّكَ اللَّهُ »**
+>
+> *« Si tu me demandais ce morceau-ci, je ne te le donnerais pas. Tu n'échapperas pas à ce qu'Allah a décidé pour toi, et si tu tournes le dos, Allah t'abattra. »*
+>
+> — **[Al-Bukhari (4373) et Muslim (2273)]**
+
+Puis il ajouta : *« Voici Thābit, il te répondra pour moi »*, et s'en alla.
 
 ---
 
-### 📜 Délégation de Himyar (Yémen)
+## 🎓 Apprendre, puis Rentrer Enseigner
 
-Les rois du Yémen envoyèrent leur allégeance par lettre.
+### Vingt nuits à Médine
 
-> 📜 **Scène** :
-> 
-> Le Prophète ﷺ reçut la lettre des rois de Himyar annonçant leur Islam.
-> 
-> Il se prosterna en remerciement (Sujud ash-Shukr) !
-> 
-> Il leur envoya Mu'adh ibn Jabal pour leur enseigner l'Islam.
-> 
-> — **Source : Sîra d'Ibn Hisham**
+Mālik ibn al-Ḥuwayrith raconte :
 
-### Instructions à Mu'adh
+> **« أَتَيْنَا إِلَى النَّبِيِّ ﷺ وَنَحْنُ شَبَبَةٌ مُتَقَارِبُونَ، فَأَقَمْنَا عِنْدَهُ عِشْرِينَ يَوْمًا وَلَيْلَةً، وَكَانَ رَسُولُ اللَّهِ ﷺ رَحِيمًا رَفِيقًا، فَلَمَّا ظَنَّ أَنَّا قَدِ اشْتَهَيْنَا أَهْلَنَا أَوْ قَدِ اشْتَقْنَا سَأَلَنَا عَمَّنْ تَرَكْنَا بَعْدَنَا فَأَخْبَرْنَاهُ قَالَ ارْجِعُوا إِلَى أَهْلِيكُمْ فَأَقِيمُوا فِيهِمْ وَعَلِّمُوهُمْ وَمُرُوهُمْ ـ وَذَكَرَ أَشْيَاءَ أَحْفَظُهَا أَوْ لاَ أَحْفَظُهَا ـ وَصَلُّوا كَمَا رَأَيْتُمُونِي أُصَلِّي، فَإِذَا حَضَرَتِ الصَّلاَةُ فَلْيُؤَذِّنْ لَكُمْ أَحَدُكُمْ وَلْيَؤُمَّكُمْ أَكْبَرُكُمْ »**
+>
+> *« Nous vînmes au Prophète ﷺ, des jeunes gens d'âge proche, et nous restâmes auprès de lui vingt jours et vingt nuits. Le Messager d'Allah ﷺ était plein de miséricorde et de douceur. Quand il pensa que nos familles nous manquaient, il nous demanda qui nous avions laissé derrière nous, et nous le lui dîmes. Il dit : "Retournez auprès des vôtres, demeurez parmi eux, enseignez-les et donnez-leur des ordres", et il mentionna des choses dont je me souviens ou non, "et priez comme vous m'avez vu prier. Quand l'heure de la prière arrive, que l'un de vous fasse l'appel, et que le plus âgé d'entre vous vous dirige." »*
+>
+> — **[Al-Bukhari (631)]**
 
-> 📜 **Scène** :
-> 
-> Quand le Prophète ﷺ envoya Mu'adh au Yémen, il lui dit :
-> 
-> **"Tu vas vers des Gens du Livre. Que la première chose à laquelle tu les appelles soit l'unicité d'Allah (Tawhid).**
-> 
-> **S'ils acceptent, informe-les qu'Allah leur a prescrit cinq prières chaque jour et nuit.**
-> 
-> **S'ils acceptent, informe-les qu'Allah leur a prescrit une aumône (Zakat) prise de leurs riches et redistribuée à leurs pauvres.**
-> 
-> **Prends garde aux meilleurs de leurs biens (ne les prends pas pour la Zakat) !**
-> 
-> **Et crains l'invocation de l'opprimé, car il n'y a pas de voile entre elle et Allah !"**
-> 
-> — **Source : Sahih al-Bukhari**
+### Ceux qu'il envoie
 
-### La Question du Jugement
+Le Prophète ﷺ n'attend pas seulement les délégations : il envoie aussi des hommes.
 
-> 📜 **Scène** :
-> 
-> Le Prophète ﷺ demanda à Mu'adh :
-> 
-> **"Comment jugeras-tu ?"**
-> 
-> — "Par le Livre d'Allah."
-> 
-> **"Et si tu ne trouves pas ?"**
-> 
-> — "Par la Sunna du Messager d'Allah."
-> 
-> **"Et si tu ne trouves pas ?"**
-> 
-> — "Je ferai un effort de réflexion (Ijtihad) et je n'épargnerai aucun effort."
-> 
-> Le Prophète ﷺ **frappa la poitrine de Mu'adh** et dit :
-> 
-> **"Louange à Allah qui a guidé le messager du Messager d'Allah vers ce qui satisfait le Messager d'Allah !"**
-> 
-> — **Source : Sunan Abu Dawud**
+| Envoyé | Vers | Ce que disent les textes |
+|--------|------|--------------------------|
+| **Mu'ādh ibn Jabal** et **Abū Mūsā al-Ash'arī** | Le Yémen, chacun sur une province | *« Facilitez, ne rendez pas les choses difficiles ; annoncez la bonne nouvelle, ne faites pas fuir »* (al-Bukhārī 4341) |
+| **Al-'Alā' ibn al-Ḥaḍramī** | Bahreïn | Le Prophète ﷺ avait conclu la paix avec ses habitants et le leur donna pour gouverneur (al-Bukhārī 3158) |
+| **Abū 'Ubayda ibn al-Jarrāḥ** | Najrān ; Bahreïn | *« L'homme de confiance de cette communauté »* (al-Bukhārī 4380) ; il rapporta le tribut de Bahreïn (al-Bukhārī 3158) |
+
+### Les consignes de Mu'ādh
+
+En l'envoyant au Yémen, le Prophète ﷺ lui dit :
+
+> **« إِنَّكَ سَتَأْتِي قَوْمًا أَهْلَ كِتَابٍ، فَإِذَا جِئْتَهُمْ فَادْعُهُمْ إِلَى أَنْ يَشْهَدُوا أَنْ لاَ إِلَهَ إِلاَّ اللَّهُ وَأَنَّ مُحَمَّدًا رَسُولُ اللَّهِ، فَإِنْ هُمْ أَطَاعُوا لَكَ بِذَلِكَ، فَأَخْبِرْهُمْ أَنَّ اللَّهَ قَدْ فَرَضَ عَلَيْهِمْ خَمْسَ صَلَوَاتٍ فِي كُلِّ يَوْمٍ وَلَيْلَةٍ، فَإِنْ هُمْ أَطَاعُوا لَكَ بِذَلِكَ فَأَخْبِرْهُمْ أَنَّ اللَّهَ قَدْ فَرَضَ عَلَيْهِمْ صَدَقَةً تُؤْخَذُ مِنْ أَغْنِيَائِهِمْ فَتُرَدُّ عَلَى فُقَرَائِهِمْ، فَإِنْ هُمْ أَطَاعُوا لَكَ بِذَلِكَ فَإِيَّاكَ وَكَرَائِمَ أَمْوَالِهِمْ، وَاتَّقِ دَعْوَةَ الْمَظْلُومِ، فَإِنَّهُ لَيْسَ بَيْنَهُ وَبَيْنَ اللَّهِ حِجَابٌ »**
+>
+> *« Tu vas arriver chez des gens du Livre. Quand tu arriveras, appelle-les à attester qu'il n'y a de divinité qu'Allah et que Muhammad est le Messager d'Allah. S'ils t'obéissent en cela, apprends-leur qu'Allah leur a prescrit cinq prières chaque jour et chaque nuit. S'ils t'obéissent en cela, apprends-leur qu'Allah leur a prescrit une aumône, prise de leurs riches et rendue à leurs pauvres. S'ils t'obéissent en cela, garde-toi de prendre le meilleur de leurs biens. Et crains l'invocation de l'opprimé : il n'y a pas de voile entre elle et Allah. »*
+>
+> — **[Al-Bukhari (1496) et Muslim (19)]**
 
 ---
 
-## 🗺️ Carte des Délégations
+## 🔮 La Sourate de la Victoire
 
-| Région | Tribu/Peuple | Année | Issue |
-|--------|--------------|-------|-------|
-| Ta'if | Thaqif | 9 H | Islam complet |
-| Najran | Chrétiens | 9 H | Jizya |
-| Bahreïn | 'Abd al-Qays | 8-9 H | Islam |
-| Najd | Tamim | 9 H | Islam |
-| Yémen | Himyar, Hamdan | 9-10 H | Islam |
-| Oman | Azd | 8 H | Islam |
-| Hadramawt | Kinda | 10 H | Islam |
+> **﴿ إِذَا جَاءَ نَصْرُ اللَّهِ وَالْفَتْحُ وَرَأَيْتَ النَّاسَ يَدْخُلُونَ فِي دِينِ اللَّهِ أَفْوَاجًا فَسَبِّحْ بِحَمْدِ رَبِّكَ وَاسْتَغْفِرْهُ ۚ إِنَّهُ كَانَ تَوَّابًا ﴾**
+>
+> *« Lorsque vient le secours d'Allah ainsi que la victoire, et que tu vois les gens entrer en foule dans la religion d'Allah, alors, par la louange, célèbre la gloire de ton Seigneur et implore Son pardon. Car c'est Lui le grand Accueillant au repentir. »*
+>
+> — **[An-Nasr : 1-3]**
 
----
+Des gens qui entrent en foule : c'est ce que les délégations ont donné à voir. Mais que signifiait vraiment cette sourate ? 'Umar posa la question aux anciens de Badr, et fit entrer avec eux le jeune Ibn 'Abbās. Certains répondirent : *« Il nous est ordonné de louer Allah et de Lui demander pardon quand Il nous donne la victoire. »* D'autres se turent. Ibn 'Abbās dit :
 
-## 📤 Les Envoyés du Prophète ﷺ
+> **« هُوَ أَجَلُ رَسُولِ اللَّهِ ﷺ أَعْلَمَهُ لَهُ »**
+>
+> *« C'est le terme de la vie du Messager d'Allah ﷺ, qu'Allah lui a fait connaître. »*
+>
+> — **[Al-Bukhari (4970)]**
 
-Le Prophète ﷺ n'attendait pas seulement les délégations. Il envoyait aussi des enseignants et gouverneurs :
-
-| Envoyé | Destination | Mission |
-|--------|-------------|---------|
-| Mu'adh ibn Jabal | Yémen | Juge et enseignant |
-| Abu Musa al-Ash'ari | Yémen | Gouverneur |
-| 'Ali ibn Abi Talib | Yémen | Résoudre les conflits |
-| 'Amr ibn al-'As | Oman | Appeler à l'Islam |
-| Al-'Ala ibn al-Hadrami | Bahreïn | Gouverneur |
+*« Je n'en sais que ce que tu dis »*, conclut 'Umar. Et 'Ā'isha raconte que le Prophète ﷺ se mit à répéter souvent, en s'inclinant et en se prosternant : *« Gloire à Toi, ô Allah, notre Seigneur, et par Ta louange ; ô Allah, pardonne-moi »*, mettant ainsi en pratique le Coran (al-Bukhārī 4968).
 
 ---
 
-## 💎 Leçons de l'Année des Délégations
+## 📚 Ce que les Délégations Nous Apprennent
 
-### Première Leçon : La Patience Porte ses Fruits
-
-Après 21 ans de mission, les tribus viennent d'elles-mêmes !
-
-> **13 ans de persécution à La Mecque + 8 ans de lutte à Médine = L'Arabie entière embrasse l'Islam**
-
-### Deuxième Leçon : Pas de Compromis sur les Fondamentaux
-
-Thaqif voulait garder leur idole... **Refus !**
-Thaqif voulait être dispensés de la prière... **Refus !**
-
-> **"Il n'y a pas de bien dans une religion sans prière."**
-
-### Troisième Leçon : Le Respect des Différences
-
-Les chrétiens de Najran ont prié dans la mosquée. Le Prophète ﷺ les a laissés faire.
-
-### Quatrième Leçon : Enseigner avec Sagesse
-
-Les instructions à Mu'adh : étape par étape, Tawhid d'abord, puis la prière, puis la Zakat...
-
-### Cinquième Leçon : Former des Leaders
-
-Le Prophète ﷺ prépare la génération suivante : Mu'adh, Abu Musa, 'Ali, 'Amr...
+| Leçon | Le texte |
+|-------|----------|
+| 🧭 **Vérifier par soi-même** | Ḍimām vient poser ses questions en face, et repart convaincu (al-Bukhārī 63) |
+| 📖 **Le Coran avant l'âge** | Un enfant de six ou sept ans dirige la prière parce qu'il en sait le plus (al-Bukhārī 4302) |
+| 🤝 **Accueillir avec douceur** | *« Bienvenue, sans honte ni regret »* (al-Bukhārī 53) ; *« plein de miséricorde et de douceur »* (al-Bukhārī 631) |
+| 🪜 **Enseigner par étapes** | L'attestation, puis la prière, puis l'aumône (al-Bukhārī 1496) |
+| 🌱 **Faire confiance à la foi** | *« Ils donneront l'aumône et combattront, une fois devenus musulmans »* (Abu Dawud 3025) |
+| 🗣️ **La politesse envers le Prophète ﷺ** | ﴿ N'élevez pas vos voix au-dessus de la voix du Prophète ﴾ [Al-Hujurat : 2] |
 
 ---
 
-## 📊 Bilan de l'Année des Délégations
+## 💭 Réflexion
 
-| Statistique | Nombre |
-|-------------|--------|
-| Délégations reçues | Plus de 70 |
-| Nouvelles conversions | Des dizaines de milliers |
-| Enseignants envoyés | Plus de 20 |
-| Superficie islamisée | Toute la péninsule arabique |
+Ḍimām est venu du désert pour poser quelques questions, sans détour. Mālik ibn al-Ḥuwayrith et ses amis sont restés vingt nuits, puis sont rentrés enseigner les leurs. Chacun repartait avec une mission : transmettre à *« ceux que nous avons laissés derrière nous »*. Et vous, à qui transmettrez-vous ce que vous apprenez ?
 
 ---
 
-## 🔮 Ce que Cela Annonce
+## 📚 Sources et Références
 
-L'Année des Délégations marque l'achèvement de la mission du Prophète ﷺ.
-
-> **﴿ Quand vient le secours d'Allah ainsi que la victoire ﴾**
-
-Les savants disent que cette sourate annonçait au Prophète ﷺ la fin de sa mission... et l'approche de sa mort.
-
-> 📜 **Scène** :
-> 
-> Quand cette sourate fut révélée, 'Umar comprit et pleura.
-> 
-> Ibn 'Abbas dit : "C'était l'annonce de la mort du Prophète ﷺ."
-> 
-> — **Source : Sahih al-Bukhari**
+| Ouvrage | Auteur |
+|---------|--------|
+| **Sahih Al-Bukhari** — n° 53, 63, 631, 1496, 3158, 3190, 4302, 4341, 4367, 4373, 4380, 4388, 4845, 4968 et 4970 | Imam Al-Bukhari |
+| **Sahih Muslim** — n° 12, 17, 19, 52, 2273 et 2404 | Imam Muslim |
+| **Sunan Abi Dawud** — n° 3025 | Abu Dawud |
 
 ---
 
-## 💡 Résumé de la Leçon
-
-| Événement | Signification |
-|-----------|---------------|
-| L'Année des Délégations | L'Islam devient la religion de l'Arabie |
-| Conversion de Thaqif | Même les anciens ennemis se soumettent |
-| Dialogue avec Najran | Respect, débat, mais pas de compromis |
-| Envoi de Mu'adh | Formation des leaders pour l'avenir |
-| Sourate An-Nasr | Annonce de la fin de la mission prophétique |
-
----
-
-## 📖 Sources de cette leçon
-
-- Sahih al-Bukhari
-- Sahih Muslim
-- Sunan Abu Dawud
-- Sunan al-Tirmidhi
-- Sîra d'Ibn Hisham
-- Al-Raheeq al-Makhtum
-
----
-
-> **والله الموفق والهادي إلى سواء السبيل**
+**والله أعلم**
 `

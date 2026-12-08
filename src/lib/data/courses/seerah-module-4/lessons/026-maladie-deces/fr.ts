@@ -1,448 +1,261 @@
 /**
  * Leçon 026 — La Maladie et le Décès du Prophète ﷺ
  * Module 4 : Les Dernières Années
+ * Version française : scène authentique, récits des recueils authentiques numérotés
  */
 
 export const content = `# 🕯️ La Maladie et le Décès du Prophète ﷺ : Le Soleil s'éteint
 
----
+> Lundi, à l'aube. Depuis des jours, le Prophète ﷺ est trop malade pour venir à la mosquée ; c'est Abū Bakr qui dirige la prière. Les fidèles sont en rangs. Soudain, le rideau de la chambre se soulève : le Prophète ﷺ est là, debout, qui les regarde, *« le visage comme une page de Coran »*. Il sourit, puis rit doucement. Les Compagnons, fous de joie, manquent d'interrompre leur prière ; Abū Bakr recule pour rejoindre le rang, croyant qu'il va sortir. D'un geste, le Prophète ﷺ leur fait signe d'achever leur prière, et laisse retomber le rideau. *« Il mourut le jour même »*, dit Anas. (al-Bukhārī 680)
 
-## 📅 Contexte : Safar-Rabi' al-Awwal, An 11 H (Mai-Juin 632 CE)
-
-Trois mois après le Pèlerinage d'Adieu. Le Prophète ﷺ avait transmis le message, parachevé la religion, et préparé les successeurs. Le moment de retourner vers son Seigneur approchait.
+Ce sourire fut le dernier que ses Compagnons virent de lui. Cette leçon raconte ses derniers jours à travers ceux qui les ont vécus : 'Ā'isha, dans la chambre de qui il mourut, Anas, Ibn 'Abbās, Fāṭima, Abū Bakr et 'Umar. Tous ces récits viennent des recueils authentiques.
 
 ---
 
-## 🌙 Les Derniers Jours : Signes Avant-Coureurs
+## 🌙 Les Adieux
 
-### La Visite au Cimetière
+### Aux martyrs de Uḥud
 
-> 📜 **Scène** :
-> 
-> Une nuit, le Prophète ﷺ se leva secrètement et alla au cimetière d'al-Baqi'.
-> 
-> Abu Muwayhibah, son serviteur, l'accompagna.
-> 
-> Arrivé au cimetière, le Prophète ﷺ dit :
-> 
-> **"Paix sur vous, ô habitants des tombes ! Heureux êtes-vous dans ce que vous vivez comparé à ce que les gens vivent. Les épreuves arrivent comme des morceaux de la nuit obscure, les unes après les autres, chacune pire que la précédente."**
-> 
-> Puis il se tourna vers Abu Muwayhibah et dit :
-> 
-> **"Ô Abu Muwayhibah, on m'a offert les clés des trésors de ce monde et l'éternité en ce monde, puis le Paradis. Ou de rencontrer mon Seigneur et le Paradis."**
-> 
-> Abu Muwayhibah dit : "Prends les clés des trésors et l'éternité, puis le Paradis !"
-> 
-> Il ﷺ répondit : **"Non, par Allah, ô Abu Muwayhibah. J'ai choisi de rencontrer mon Seigneur et le Paradis."**
-> 
-> Le lendemain, la maladie commença.
-> 
-> — **Source : Musnad Ahmad, Ibn Hisham**
+Huit ans après la bataille de Uḥud, le Prophète ﷺ alla prier sur ceux qui y étaient tombés, *« comme quelqu'un qui fait ses adieux aux vivants et aux morts »*. Puis il monta en chaire :
 
-### Le Début de la Maladie
+> **« إِنِّي بَيْنَ أَيْدِيكُمْ فَرَطٌ، وَأَنَا عَلَيْكُمْ شَهِيدٌ، وَإِنَّ مَوْعِدَكُمُ الْحَوْضُ، وَإِنِّي لأَنْظُرُ إِلَيْهِ مِنْ مَقَامِي هَذَا، وَإِنِّي لَسْتُ أَخْشَى عَلَيْكُمْ أَنْ تُشْرِكُوا، وَلَكِنِّي أَخْشَى عَلَيْكُمُ الدُّنْيَا أَنْ تَنَافَسُوهَا »**
+>
+> *« Je vous précède, et je suis témoin à votre sujet. Votre rendez-vous est le Bassin, et je le vois d'ici même. Je ne crains pas pour vous que vous donniez des associés à Allah, mais je crains pour vous ce monde, que vous vous le disputiez. »*
+>
+> — **[Al-Bukhari (4042)]**
 
-La maladie commença par de violents maux de tête et une forte fièvre.
+*« Ce fut le dernier regard que je posai sur le Messager d'Allah ﷺ »*, dit 'Uqba ibn 'Āmir, qui rapporte la scène.
 
-| Symptôme | Description |
-|----------|-------------|
-| **Fièvre** | Si intense qu'on pouvait la sentir à travers le tissu |
-| **Douleur** | Maux de tête insupportables |
-| **Durée** | Environ 13-14 jours |
+### « Où serai-je demain ? »
 
-> 📜 **Scène** :
-> 
-> Le Prophète ﷺ avait un bandeau autour de la tête à cause de la douleur.
-> 
-> Abdullah ibn Mas'ud entra et le toucha. Il dit :
-> 
-> "Ô Messager d'Allah, tu as une fièvre très forte !"
-> 
-> Le Prophète ﷺ dit : **"Oui, j'ai la fièvre équivalente à celle de deux d'entre vous."**
-> 
-> Ibn Mas'ud demanda : "Est-ce pour avoir une double récompense ?"
-> 
-> Il ﷺ répondit : **"Oui, c'est ainsi. Il n'y a pas de musulman touché par une maladie ou autre sans qu'Allah n'efface ses péchés comme l'arbre perd ses feuilles."**
-> 
-> — **Source : Sahih al-Bukhari**
+La maladie s'installe. Chaque jour, il demande :
+
+> **« أَيْنَ أَنَا غَدًا أَيْنَ أَنَا غَدًا »**
+>
+> *« Où serai-je demain ? Où serai-je demain ? »*
+>
+> — **[Al-Bukhari (4450)]**
+
+Il attend le jour de 'Ā'isha. Ses épouses comprennent et lui permettent de rester où il veut. Il sort, soutenu entre deux hommes, al-'Abbās et un autre, *« les pieds traçant un sillon sur le sol »*. L'autre homme, précise Ibn 'Abbās, c'était 'Alī (al-Bukhārī 665).
+
+### Sept outres d'eau
+
+La douleur s'aggrave. Chez 'Ā'isha, il demande : *« Versez sur moi sept outres dont les liens n'ont pas été défaits : peut-être pourrai-je faire mes recommandations aux gens. »* On l'assoit dans un bassin et on verse l'eau sur lui, jusqu'à ce qu'il fasse signe que c'est assez. Puis il sort vers les gens, prie avec eux et leur parle (al-Bukhārī 4442).
 
 ---
 
-## 🏠 Chez Aisha : Les Derniers Moments
+## 📣 Le Dernier Sermon
 
-### La Permission des Épouses
+Il sort, la tête serrée dans un bandeau d'étoffe, et s'assoit sur la chaire (al-Bukhārī 467). Abū Sa'īd al-Khudrī raconte :
 
-> 📜 **Scène** :
-> 
-> Le Prophète ﷺ faisait le tour de ses épouses malgré sa maladie.
-> 
-> Mais il demandait constamment : **"Où serai-je demain ? Où serai-je demain ?"**
-> 
-> Ses épouses comprirent qu'il désirait être chez Aisha.
-> 
-> Elles lui permirent toutes de rester chez Aisha.
-> 
-> Il s'y installa, soutenu par 'Ali et al-'Abbas.
-> 
-> — **Source : Sahih al-Bukhari**
+> **« إِنَّ اللَّهَ خَيَّرَ عَبْدًا بَيْنَ الدُّنْيَا وَبَيْنَ مَا عِنْدَهُ فَاخْتَارَ ذَلِكَ الْعَبْدُ مَا عِنْدَ اللَّهِ. قَالَ فَبَكَى أَبُو بَكْرٍ، فَعَجِبْنَا لِبُكَائِهِ أَنْ يُخْبِرَ رَسُولُ اللَّهِ ﷺ عَنْ عَبْدٍ خُيِّرَ. فَكَانَ رَسُولُ اللَّهِ ﷺ هُوَ الْمُخَيَّرُ وَكَانَ أَبُو بَكْرٍ أَعْلَمَنَا »**
+>
+> *« "Allah a donné à un serviteur le choix entre ce monde et ce qui est auprès de Lui, et ce serviteur a choisi ce qui est auprès d'Allah." Abū Bakr se mit à pleurer, et nous nous étonnâmes de ses pleurs : le Messager d'Allah ﷺ parlait d'un serviteur à qui l'on avait donné le choix. Or c'était le Messager d'Allah ﷺ qui avait reçu ce choix, et Abū Bakr était le plus savant d'entre nous. »*
+>
+> — **[Al-Bukhari (3654)]**
 
-### Le Dernier Sermon à la Mosquée
-
-> 📜 **Scène** :
-> 
-> Quelques jours avant sa mort, le Prophète ﷺ rassembla ses dernières forces.
-> 
-> La tête bandée, il monta sur le minbar.
-> 
-> Il dit :
-> 
-> **"Allah a donné à un serviteur le choix entre ce monde et ce qui est auprès de Lui. Et ce serviteur a choisi ce qui est auprès d'Allah."**
-> 
-> Abu Bakr comprit et se mit à pleurer. Il dit : "Nous te rachèterions par nos pères et nos mères, ô Messager d'Allah !"
-> 
-> Les gens s'étonnèrent de ses larmes.
-> 
-> Le Prophète ﷺ dit : **"Le plus généreux envers moi par sa compagnie et ses biens a été Abu Bakr. Si je devais prendre un ami intime (khalil) autre qu'Allah, ce serait Abu Bakr. Mais la fraternité de l'Islam suffit."**
-> 
-> Puis il dit : **"Fermez toutes les portes qui donnent sur la mosquée, sauf celle d'Abu Bakr."**
-> 
-> — **Source : Sahih al-Bukhari**
-
-### L'Ordre de la Prière
-
-> 📜 **Scène** :
-> 
-> La maladie s'aggrava. Le Prophète ﷺ ne pouvait plus diriger la prière.
-> 
-> Il ordonna : **"Dites à Abu Bakr de diriger la prière."**
-> 
-> Aisha dit : "Ô Messager d'Allah, Abu Bakr est un homme au cœur tendre. S'il se tient à ta place, il pleurera et ne pourra pas."
-> 
-> Le Prophète ﷺ répéta : **"Dites à Abu Bakr de diriger la prière. Vous êtes comme les femmes de Yusuf !"**
-> 
-> Abu Bakr dirigea donc les prières pendant la maladie du Prophète ﷺ.
-> 
-> — **Source : Sahih al-Bukhari**
+Puis il dit : *« L'homme qui m'a le plus fait de bien par sa compagnie et par ses biens, c'est Abū Bakr. Si je devais prendre un ami intime autre que mon Seigneur, je prendrais Abū Bakr ; mais il y a la fraternité de l'islam et son affection. Qu'il ne reste dans la mosquée aucune porte qui ne soit fermée, sauf celle d'Abū Bakr. »* (al-Bukhārī 3654)
 
 ---
 
-## ☀️ Le Lundi 12 Rabi' al-Awwal : Le Jour du Départ
+## 🕌 « Dites à Abū Bakr de Diriger la Prière »
 
-### Le Dernier Regard sur la Mosquée
+L'heure de la prière arrive, l'appel est lancé. Il ne peut plus se lever :
 
-> 📜 **Scène** :
-> 
-> Le lundi matin, pendant la prière de Fajr, le Prophète ﷺ leva le rideau de la chambre d'Aisha.
-> 
-> Les Compagnons priaient derrière Abu Bakr.
-> 
-> Quand ils virent le visage du Prophète ﷺ, ils faillirent abandonner la prière de joie.
-> 
-> Son visage était lumineux **"comme une page du Mushaf"** (Coran).
-> 
-> Le Prophète ﷺ sourit et leur fit signe de continuer leur prière.
-> 
-> Puis il laissa retomber le rideau.
-> 
-> **C'était la dernière fois qu'ils voyaient son visage.**
-> 
-> — **Source : Sahih al-Bukhari**
+> **« مُرُوا أَبَا بَكْرٍ فَلْيُصَلِّ بِالنَّاسِ »**
+>
+> *« Dites à Abū Bakr de diriger la prière des gens. »*
+>
+> — **[Al-Bukhari (664) et Muslim (418)]**
 
-### Le Siwak et les Dernières Paroles
-
-> 📜 **Scène** :
-> 
-> La tête du Prophète ﷺ reposait sur la poitrine d'Aisha.
-> 
-> 'Abd ar-Rahman ibn Abi Bakr entra avec un siwak (bâtonnet de miswak).
-> 
-> Le Prophète ﷺ le regarda fixement.
-> 
-> Aisha comprit qu'il le voulait. Elle le prit, le ramollit avec ses dents, puis le lui donna.
-> 
-> Le Prophète ﷺ frotta ses dents avec une vigueur inhabituelle.
-> 
-> — **Source : Sahih al-Bukhari**
-
-### Les Toutes Dernières Paroles
-
-> 📜 **Scène** :
-> 
-> Un récipient d'eau était à côté du Prophète ﷺ.
-> 
-> Il y plongeait sa main et se passait l'eau sur le visage en disant :
-> 
-> **"لاَ إِلٰهَ إِلَّا اللهُ، إِنَّ لِلْمَوْتِ لَسَكَرَاتٍ"**
-> 
-> **"Il n'y a de dieu qu'Allah. Certes, la mort a des affres."**
-> 
-> Puis il leva son doigt vers le ciel et dit trois fois :
-> 
-> **"بَلْ الرَّفِيقَ الأَعْلَى... بَلْ الرَّفِيقَ الأَعْلَى... بَلْ الرَّفِيقَ الأَعْلَى"**
-> 
-> **"Plutôt le Compagnon le Plus Haut... Plutôt le Compagnon le Plus Haut... Plutôt le Compagnon le Plus Haut..."**
-> 
-> Sa main retomba. **Son âme bénie s'éleva vers son Seigneur.**
-> 
-> — **Source : Sahih al-Bukhari**
-
-### Le Moment Exact
-
-| Détail | Information |
-|--------|-------------|
-| **Date** | Lundi 12 Rabi' al-Awwal, An 11 H |
-| **Date grégorienne** | 8 juin 632 CE |
-| **Heure** | Milieu de matinée (Duha) |
-| **Lieu** | Chambre d'Aisha, Médine |
-| **Âge** | 63 ans |
-| **Position** | Tête sur la poitrine d'Aisha |
+*« Abū Bakr est un homme au cœur tendre »*, lui objecte-t-on : *« s'il se tient à ta place, il ne pourra pas diriger la prière. »* Il répète l'ordre ; on répète l'objection. La troisième fois, il dit : *« Vous êtes comme les femmes de Joseph ! Dites à Abū Bakr de diriger la prière. »* Abū Bakr dirige donc la prière. Un jour, le Prophète ﷺ se sent un peu mieux et sort, soutenu par deux hommes ; *« je vois encore ses pieds tracer le sol tant il souffrait »*, dit 'Ā'isha. Abū Bakr veut reculer ; d'un signe, il lui dit de rester, et vient s'asseoir à ses côtés (al-Bukhārī 664).
 
 ---
 
-## 😢 La Réaction des Compagnons
+## ⚠️ Ses Dernières Mises en Garde
 
-### La Nouvelle se Répand
+La douleur est forte. Il pose un pan de son manteau sur son visage, puis l'écarte quand il étouffe. Et, dans cet état, il dit :
 
-> 📜 **Scène** :
-> 
-> Aisha posa doucement la tête du Prophète ﷺ sur un oreiller.
-> 
-> Elle et les autres femmes commencèrent à se frapper le visage en pleurant.
-> 
-> La nouvelle se répandit dans Médine.
-> 
-> **"Le Prophète est mort... Le Prophète est mort..."**
-> 
-> — **Source : Sahih al-Bukhari**
+> **« لَعْنَةُ اللَّهِ عَلَى الْيَهُودِ وَالنَّصَارَى اتَّخَذُوا قُبُورَ أَنْبِيَائِهِمْ مَسَاجِدَ »**
+>
+> *« Que la malédiction d'Allah soit sur les juifs et les chrétiens : ils ont fait des tombes de leurs prophètes des lieux de prière. »*
+>
+> — **[Muslim (531) ; Al-Bukhari (1390)]**
 
-### 'Umar Refuse d'Accepter
-
-> 📜 **Scène** :
-> 
-> 'Umar ibn al-Khattab se leva, l'épée à la main, et dit :
-> 
-> **"Des hypocrites disent que le Messager d'Allah est mort ! Par Allah, il n'est pas mort ! Il est allé vers son Seigneur comme Musa y est allé, et il reviendra ! Je couperai les mains et les pieds de quiconque dit qu'il est mort !"**
-> 
-> Les gens étaient perdus, certains pleuraient, d'autres étaient assis, hébétés.
-> 
-> — **Source : Sahih al-Bukhari**
-
-### L'Arrivée d'Abu Bakr
-
-> 📜 **Scène** :
-> 
-> Abu Bakr était à al-Sunh (un quartier de Médine).
-> 
-> Quand il apprit la nouvelle, il accourut à cheval.
-> 
-> Il entra dans la chambre d'Aisha, découvrit le visage du Prophète ﷺ et l'embrassa sur le front.
-> 
-> Il dit en pleurant :
-> 
-> **"Que mon père et ma mère te soient sacrifiés ! Tu étais bon vivant et tu es bon mort. Par Celui qui tient mon âme en Sa main, Allah ne te fera pas goûter deux fois la mort."**
-> 
-> — **Source : Sahih al-Bukhari**
-
-### Le Discours d'Abu Bakr
-
-> 📜 **Scène** :
-> 
-> Abu Bakr sortit vers la mosquée.
-> 
-> 'Umar parlait encore, refusant d'accepter.
-> 
-> Abu Bakr dit : **"Assieds-toi, ô 'Umar."** 'Umar refusa.
-> 
-> Les gens se tournèrent vers Abu Bakr et laissèrent 'Umar.
-> 
-> Abu Bakr loua Allah, puis dit :
-> 
-> **"Ô gens !**
-> 
-> **Celui qui adorait Muhammad, que Muhammad est mort !**
-> 
-> **Et celui qui adorait Allah, qu'Allah est Vivant et ne meurt jamais !"**
-> 
-> Puis il récita :
-> 
-> **﴿ مُحَمَّدٌ إِلَّا رَسُولٌ قَدْ خَلَتْ مِن قَبْلِهِ الرُّسُلُ ۚ أَفَإِن مَّاتَ أَوْ قُتِلَ انقَلَبْتُمْ عَلَىٰ أَعْقَابِكُمْ ﴾**
-> 
-> **"Muhammad n'est qu'un messager ; des messagers avant lui sont passés. S'il mourait ou était tué, retourneriez-vous sur vos talons ?"**
-> — **[Al-'Imran : 144]**
-> 
-> 'Umar dit plus tard : **"Par Allah, quand j'ai entendu Abu Bakr réciter ce verset, mes jambes m'ont lâché et je suis tombé par terre. J'ai su alors que le Prophète ﷺ était vraiment mort."**
-> 
-> — **Source : Sahih al-Bukhari**
+*« Il mettait en garde contre ce qu'ils avaient fait »*, expliquent 'Ā'isha et Ibn 'Abbās. *« Le jeudi ! Et quel jeudi ! »*, s'écriait plus tard Ibn 'Abbās en évoquant le jour où sa douleur redoubla. Ce jour-là, il fit trois recommandations : *« Faites sortir les polythéistes de la péninsule des Arabes, et accordez aux délégations des présents comme je le faisais. »* De la troisième, Ibn 'Abbās ne dit rien, ou le transmetteur l'oublia (al-Bukhārī 4431).
 
 ---
 
-## ⚰️ La Préparation et l'Enterrement
+## ☀️ Le Dernier Jour
 
-### Le Lavage
+### Le secret de Fāṭima
 
-| Détail | Information |
-|--------|-------------|
-| **Qui l'a lavé ?** | 'Ali, al-'Abbas, ses fils al-Fadl et Qutham, Usama ibn Zayd, et Shuqran |
-| **Comment ?** | Avec ses vêtements (par pudeur) |
-| **Eau** | Eau du puits de Ghars |
+Pendant cette maladie, il appelle sa fille Fāṭima et lui dit quelque chose à l'oreille : elle pleure. Il l'appelle de nouveau, lui parle encore à l'oreille : elle rit. Plus tard, elle expliquera :
 
-> Le Prophète ﷺ avait dit de son vivant : **"Lavez-moi avec mes vêtements."**
-> 
-> — **Source : Sunan Abu Dawud**
+> **« سَارَّنِي فَأَخْبَرَنِي بِمَوْتِهِ فَبَكَيْتُ ثُمَّ سَارَّنِي فَأَخْبَرَنِي أَنِّي أَوَّلُ مَنْ يَتْبَعُهُ مِنْ أَهْلِهِ فَضَحِكْتُ »**
+>
+> *« Il me confia qu'il allait mourir, et je pleurai. Puis il me confia que je serais la première de sa famille à le suivre, et je ris. »*
+>
+> — **[Muslim (2450) ; Al-Bukhari (3625)]**
 
-### Le Linceul
+Quand la souffrance l'accable, elle s'écrie : *« Quelle détresse pour mon père ! »* Il lui répond : *« Ton père n'aura plus de détresse après ce jour. »* (al-Bukhārī 4462)
 
-| Détail | Information |
-|--------|-------------|
-| **Tissu** | 3 pièces de tissu blanc yéménite |
-| **Pas de chemise ni de turban** | Enveloppé simplement |
+### Le siwāk
 
-### La Prière sur le Prophète ﷺ
+Sa tête repose contre la poitrine de 'Ā'isha. Son frère 'Abd ar-Raḥmān entre, un bâtonnet de *siwāk* à la main. Le Prophète ﷺ le regarde. 'Ā'isha sait qu'il aime le siwāk : *« Je le prends pour toi ? »* Il fait signe de la tête que oui. Le bâtonnet est trop dur : *« Je te l'assouplis ? »* Il fait signe que oui. Elle le mâchonne, puis le lui donne, et il se frotte les dents (al-Bukhārī 4449).
 
-> 📜 **Scène** :
-> 
-> Les musulmans entrèrent par groupes dans la chambre.
-> 
-> Ils priaient sur lui sans imam, chacun individuellement.
-> 
-> D'abord les hommes, puis les femmes, puis les enfants.
-> 
-> Cela prit la nuit du lundi et celle du mardi.
-> 
-> — **Source : Ibn Hisham**
+### « Le Compagnon Très-Haut »
 
-### L'Enterrement
+Il avait dit, quand il était en bonne santé : *« Aucun prophète n'est rappelé avant d'avoir vu sa place au Paradis, puis de recevoir le choix. »* (al-Bukhārī 4437) Dans sa maladie, d'une voix enrouée, 'Ā'isha l'entend réciter : ﴿ avec ceux qu'Allah a comblés de Ses bienfaits : les prophètes, les véridiques, les martyrs, et les vertueux ﴾ [An-Nisa' : 69] ; *« je sus alors qu'il avait reçu le choix »*, dit-elle (al-Bukhārī 4586).
 
-| Détail | Information |
-|--------|-------------|
-| **Quand ?** | Nuit du mercredi |
-| **Où ?** | Dans la chambre d'Aisha, à l'endroit exact où il est mort |
-| **Qui a creusé ?** | Abu Talha al-Ansari |
-| **Type de tombe** | Lahd (niche latérale) |
+Un récipient d'eau est devant lui. Il y plonge les mains et s'essuie le visage :
 
-> Abu Bakr dit : **"J'ai entendu le Messager d'Allah ﷺ dire : 'Il n'y a pas de prophète qui meurt sans être enterré là où il est mort.'"**
-> 
-> Ils enlevèrent donc le lit et creusèrent sous lui.
-> 
-> — **Source : Sunan al-Tirmidhi**
+> **« لاَ إِلَهَ إِلاَّ اللَّهُ، إِنَّ لِلْمَوْتِ سَكَرَاتٍ. ثُمَّ نَصَبَ يَدَهُ فَجَعَلَ يَقُولُ فِي الرَّفِيقِ الأَعْلَى. حَتَّى قُبِضَ وَمَالَتْ يَدُهُ »**
+>
+> *« "Il n'y a de divinité qu'Allah. La mort a ses affres." Puis il leva la main et se mit à dire : "Parmi le Compagnon Très-Haut", jusqu'à ce que son âme fût reprise et que sa main retombât. »*
+>
+> — **[Al-Bukhari (4449)]**
+
+'Ā'isha l'avait entendu, adossé contre elle, dire aussi : *« Ô Allah, pardonne-moi, fais-moi miséricorde, et réunis-moi au Compagnon. »* (al-Bukhārī 4440) Quand il avait levé les yeux vers le plafond en disant *« Ô Allah, parmi le Compagnon Très-Haut »*, elle avait compris : *« Alors, il ne restera pas avec nous. »* (al-Bukhārī 4437)
+
+### Le jour, le lieu, l'âge
+
+| Ce que disent les textes | Source |
+|---------------------------|--------|
+| Un **lundi** | 'Ā'isha à Abū Bakr (al-Bukhārī 1387) |
+| Chez 'Ā'isha, *« dans ma maison, le jour qui m'était réservé, entre ma poitrine et ma gorge »* | al-Bukhārī 4449 |
+| À **soixante-trois ans** | 'Ā'isha (al-Bukhārī 3536) |
+
+*« Après le Prophète ﷺ, je ne trouve plus pénible pour personne une mort difficile »*, dira 'Ā'isha (al-Bukhārī 4446).
 
 ---
 
-## 💔 Impact sur la Oumma
+## 😢 « Il n'est pas Mort ! »
 
-### Fatima, Sa Fille Bien-Aimée
+### 'Umar
 
-> 📜 **Scène** :
-> 
-> Fatima dit après la mort de son père :
-> 
-> **"يَا أَبَتَاهُ، أَجَابَ رَبًّا دَعَاهُ... يَا أَبَتَاهُ، جَنَّةُ الْفِرْدَوْسِ مَأْوَاهُ... يَا أَبَتَاهُ، إِلَى جِبْرِيلَ نَنْعَاهُ..."**
-> 
-> **"Ô mon père, il a répondu à un Seigneur qui l'a appelé... Ô mon père, le Paradis de Firdaws est sa demeure... Ô mon père, c'est à Jibril que nous annonçons sa mort..."**
-> 
-> Puis elle dit : **"Comment vos âmes ont-elles supporté de jeter la terre sur le Messager d'Allah ﷺ ?"**
-> 
-> Elle mourut 6 mois plus tard.
-> 
-> — **Source : Sahih al-Bukhari**
+La nouvelle se répand. 'Umar se lève :
 
-### Anas ibn Malik
+> **« وَاللَّهِ مَا مَاتَ رَسُولُ اللَّهِ ﷺ »**
+>
+> *« Par Allah, le Messager d'Allah ﷺ n'est pas mort ! »*
+>
+> — **[Al-Bukhari (3667)]**
 
-> 📜 **Scène** :
-> 
-> Anas dit :
-> 
-> **"Le jour où le Messager d'Allah ﷺ est entré à Médine, tout était illuminé. Et le jour où il est mort, tout s'est assombri. Nous avions à peine fini de nous essuyer les mains de sa tombe que nous avons senti nos cœurs changés."**
-> 
-> — **Source : Sunan al-Tirmidhi**
+*« Par Allah, il ne me venait rien d'autre à l'esprit »*, avouera-t-il plus tard. Il jurait qu'Allah le ramènerait et qu'il couperait les mains et les pieds de certains hommes (al-Bukhārī 3667).
 
----
+### Abū Bakr
 
-## 📜 Les Dernières Recommandations
+Abū Bakr était chez lui, à as-Sunḥ. Il arrive à cheval, entre dans la mosquée sans parler à personne, et va droit chez 'Ā'isha. Le Prophète ﷺ est couvert d'un manteau rayé. Abū Bakr découvre son visage, se penche, l'embrasse et pleure (al-Bukhārī 1241) :
 
-Le Prophète ﷺ avait fait plusieurs recommandations dans ses derniers jours :
+> **« بِأَبِي أَنْتَ وَأُمِّي طِبْتَ حَيًّا وَمَيِّتًا، وَالَّذِي نَفْسِي بِيَدِهِ لاَ يُذِيقُكَ اللَّهُ الْمَوْتَتَيْنِ أَبَدًا »**
+>
+> *« Toi pour qui je donnerais mon père et ma mère ! Tu as été bon vivant, et tu es bon mort. Par Celui qui tient mon âme dans Sa main, Allah ne te fera jamais goûter deux morts. »*
+>
+> — **[Al-Bukhari (3667)]**
 
-| Recommandation | Citation |
-|----------------|----------|
-| **La prière** | "الصَّلاَةَ الصَّلاَةَ" — "La prière ! La prière !" |
-| **Les esclaves** | "وَمَا مَلَكَتْ أَيْمَانُكُمْ" — "Et ce que vos mains droites possèdent" |
-| **Ne pas prendre sa tombe comme lieu de culte** | "لَعَنَ اللهُ الْيَهُودَ وَالنَّصَارَى اتَّخَذُوا قُبُورَ أَنْبِيَائِهِمْ مَسَاجِدَ" |
-| **Expulser les polythéistes de la péninsule** | "أَخْرِجُوا الْمُشْرِكِينَ مِنْ جَزِيرَةِ الْعَرَبِ" |
+Il sort. 'Umar parle encore aux gens. *« Toi qui jures, doucement ! »* lui dit Abū Bakr. *« Assieds-toi. »* 'Umar refuse. Les gens se tournent vers Abū Bakr et laissent 'Umar. Abū Bakr loue Allah, puis dit :
 
----
+> **« أَلاَ مَنْ كَانَ يَعْبُدُ مُحَمَّدًا ﷺ فَإِنَّ مُحَمَّدًا قَدْ مَاتَ، وَمَنْ كَانَ يَعْبُدُ اللَّهَ فَإِنَّ اللَّهَ حَىٌّ لاَ يَمُوتُ »**
+>
+> *« Celui qui adorait Muhammad ﷺ, Muhammad est mort. Et celui qui adorait Allah, Allah est Vivant et ne meurt pas. »*
+>
+> — **[Al-Bukhari (3667)]**
 
-## 💎 Leçons de la Mort du Prophète ﷺ
+Et il récita :
 
-### Première Leçon : Le Prophète était Humain
+> **﴿ إِنَّكَ مَيِّتٌ وَإِنَّهُمْ مَيِّتُونَ ﴾**
+>
+> *« En vérité tu mourras et ils mourront eux aussi »*
+>
+> — **[Az-Zumar : 30]**
 
-> **"Muhammad n'est qu'un messager ; des messagers avant lui sont passés."**
+> **﴿ وَمَا مُحَمَّدٌ إِلَّا رَسُولٌ قَدْ خَلَتْ مِنْ قَبْلِهِ الرُّسُلُ ۚ أَفَإِنْ مَاتَ أَوْ قُتِلَ انْقَلَبْتُمْ عَلَىٰ أَعْقَابِكُمْ ۚ وَمَنْ يَنْقَلِبْ عَلَىٰ عَقِبَيْهِ فَلَنْ يَضُرَّ اللَّهَ شَيْئًا ۗ وَسَيَجْزِي اللَّهُ الشَّاكِرِينَ ﴾**
+>
+> *« Muhammad n'est qu'un messager - des messagers avant lui sont passés -. S'il mourait, donc, ou s'il était tué, retourneriez-vous sur vos talons ? Quiconque retourne sur ses talons ne nuira en rien à Allah ; et Allah récompensera bientôt les reconnaissants. »*
+>
+> — **[Al 'Imran : 144]**
 
-Il est né, a vécu, a souffert, et est mort — comme tout être humain.
-
-### Deuxième Leçon : L'Islam Continue
-
-La mort du Prophète ﷺ n'a pas mis fin à l'Islam. Le message est éternel.
-
-### Troisième Leçon : Nous Adorons Allah, Pas Muhammad
-
-> **"Celui qui adorait Muhammad, que Muhammad est mort ! Celui qui adorait Allah, qu'Allah est Vivant et ne meurt jamais !"**
-
-### Quatrième Leçon : La Mort est une Réalité
-
-Même le meilleur des hommes a dû goûter la mort. Personne n'est immortel.
-
-> **﴿ كُلُّ نَفْسٍ ذَائِقَةُ الْمَوْتِ ﴾**
-> — **[Al-'Imran : 185]**
-
-### Cinquième Leçon : L'Importance de la Prière
-
-Ses dernières paroles concernaient la prière : **"الصَّلاَةَ الصَّلاَةَ"** — "La prière ! La prière !"
-
-### Sixième Leçon : Le Choix du Prophète
-
-Il a choisi **"الرَّفِيقَ الأَعْلَى"** — le Compagnon le Plus Haut — plutôt que ce monde.
+Les gens éclatèrent en sanglots (al-Bukhārī 3667). *« C'était comme si les gens ne savaient pas qu'Allah avait révélé ce verset avant qu'Abū Bakr le récite »*, dit Ibn 'Abbās : *« tout le monde le reprit de sa bouche, et je n'entendais plus personne qui ne le récitât. »* Et 'Umar : *« Dès que j'entendis Abū Bakr le réciter, je fus terrassé : mes jambes ne me portaient plus, et je tombai à terre. J'avais compris que le Prophète ﷺ était mort. »* (al-Bukhārī 4454)
 
 ---
 
-## 📊 Chronologie des Derniers Jours
+## ⚰️ Le Linceul et la Tombe
 
-| Jour | Événement |
-|------|-----------|
-| ~15 jours avant | Visite au cimetière, début de la maladie |
-| ~10 jours avant | Installation chez Aisha |
-| ~5 jours avant | Dernier sermon à la mosquée |
-| Quelques jours avant | Abu Bakr dirige la prière |
-| Lundi matin | Dernier regard sur les Compagnons |
-| Lundi milieu de matinée | **Décès** |
-| Mardi | Préparation, prières individuelles |
-| Nuit du mercredi | **Enterrement** |
+> **« كُفِّنَ فِي ثَلاَثَةِ أَثْوَابٍ يَمَانِيَةٍ بِيضٍ سَحُولِيَّةٍ مِنْ كُرْسُفٍ، لَيْسَ فِيهِنَّ قَمِيصٌ وَلاَ عِمَامَةٌ »**
+>
+> *« Il fut enveloppé dans trois pièces de coton blanc du Yémen, sans chemise ni turban. »*
+>
+> — **[Al-Bukhari (1264) et Muslim (941)]**
+
+Il fut enterré dans la maison même. 'Ā'isha explique pourquoi sa tombe ne fut pas mise à découvert : il avait maudit ceux qui font des tombes de leurs prophètes des lieux de prière, *« sinon, on aurait dégagé sa tombe ; mais on craignit qu'elle ne soit prise pour lieu de prière »* (al-Bukhārī 1390).
 
 ---
 
-## 💡 Résumé de la Leçon
+## 💔 Après Lui
 
-| Moment | Signification |
-|--------|---------------|
-| Le choix du Prophète ﷺ | Il a préféré rencontrer Allah |
-| Les dernières paroles | "Plutôt le Compagnon le Plus Haut" |
-| La réaction de 'Umar | L'amour aveuglant |
-| Le discours d'Abu Bakr | Le leadership et la clarté |
-| L'enterrement | Sous l'endroit même de sa mort |
+### Fāṭima
+
+> **« يَا أَبَتَاهْ، أَجَابَ رَبًّا دَعَاهُ، يَا أَبَتَاهْ مَنْ جَنَّةُ الْفِرْدَوْسِ مَأْوَاهُ، يَا أَبَتَاهْ إِلَى جِبْرِيلَ نَنْعَاهْ »**
+>
+> *« Ô mon père, il a répondu à un Seigneur qui l'appelait ! Ô mon père, le Jardin du Firdaws est sa demeure ! Ô mon père, c'est à Gabriel que nous annonçons sa mort ! »*
+>
+> — **[Al-Bukhari (4462)]**
+
+Quand il fut enterré, elle dit : *« Anas, comment avez-vous pu accepter de jeter de la terre sur le Messager d'Allah ﷺ ? »* (al-Bukhārī 4462) Elle vécut six mois après lui (al-Bukhārī 4240) : elle fut bien la première de sa famille à le rejoindre.
+
+### Anas
+
+> **« لَمَّا كَانَ الْيَوْمُ الَّذِي دَخَلَ فِيهِ رَسُولُ اللَّهِ ﷺ الْمَدِينَةَ أَضَاءَ مِنْهَا كُلُّ شَيْءٍ فَلَمَّا كَانَ الْيَوْمُ الَّذِي مَاتَ فِيهِ أَظْلَمَ مِنْهَا كُلُّ شَيْءٍ وَمَا نَفَضْنَا عَنْ رَسُولِ اللَّهِ ﷺ الأَيْدِي وَإِنَّا لَفِي دَفْنِهِ حَتَّى أَنْكَرْنَا قُلُوبَنَا »**
+>
+> *« Le jour où le Messager d'Allah ﷺ entra à Médine, tout y fut illuminé. Le jour où il mourut, tout y devint obscur. Et nous n'avions pas encore secoué nos mains de la terre de sa tombe que nous ne reconnaissions plus nos cœurs. »*
+>
+> — **[At-Tirmidhi (3618), authentifié par al-Albānī]**
+
+### Umm Ayman
+
+Après sa mort, Abū Bakr dit à 'Umar : *« Allons rendre visite à Umm Ayman, comme le Messager d'Allah ﷺ lui rendait visite. »* En les voyant, elle pleura. *« Pourquoi pleures-tu ? Ce qui est auprès d'Allah est meilleur pour Son Messager ﷺ. »* Elle répondit :
+
+> **« مَا أَبْكِي أَنْ لاَ أَكُونَ أَعْلَمُ أَنَّ مَا عِنْدَ اللَّهِ خَيْرٌ لِرَسُولِهِ ﷺ وَلَكِنْ أَبْكِي أَنَّ الْوَحْىَ قَدِ انْقَطَعَ مِنَ السَّمَاءِ »**
+>
+> *« Je ne pleure pas parce que j'ignorerais que ce qui est auprès d'Allah est meilleur pour Son Messager ﷺ. Je pleure parce que la révélation s'est interrompue du ciel. »*
+>
+> — **[Muslim (2454)]**
+
+Et elle les fit pleurer avec elle.
 
 ---
 
-## 📖 Sources de cette leçon
+## 📚 Ce que ses Derniers Jours Nous Apprennent
 
-- Sahih al-Bukhari
-- Sahih Muslim
-- Sunan al-Tirmidhi
-- Sunan Abu Dawud
-- Musnad Ahmad
-- Sîra d'Ibn Hisham
-- Al-Raheeq al-Makhtum
+| Leçon | Le texte |
+|-------|----------|
+| 🧍 **Il était un homme, et il est mort** | ﴿ En vérité tu mourras et ils mourront eux aussi ﴾ [Az-Zumar : 30] |
+| 🕋 **On adore Allah, le Vivant** | *« Allah est Vivant et ne meurt pas »* (al-Bukhārī 3667) |
+| 🌍 **Le danger, c'est ce monde** | *« je crains pour vous ce monde, que vous vous le disputiez »* (al-Bukhārī 4042) |
+| 🚫 **Pas de tombe prise pour lieu de prière** | *« ils ont fait des tombes de leurs prophètes des lieux de prière »* (Muslim 531) |
+| 🤝 **La fidélité de ceux qu'il aimait** | Abū Bakr et 'Umar visitent Umm Ayman *« comme le Messager d'Allah ﷺ lui rendait visite »* (Muslim 2454) |
+| ⏳ **Toute âme goûtera la mort** | ﴿ Toute âme goûtera la mort ﴾ [Al 'Imran : 185] |
 
 ---
 
-> **صَلَّى اللهُ عَلَيْهِ وَعَلَى آلِهِ وَصَحْبِهِ وَسَلَّمَ تَسْلِيمًا كَثِيرًا**
-> 
-> **والله الموفق والهادي إلى سواء السبيل**
+## 💭 Réflexion
+
+Il aurait pu choisir ce monde ; il a choisi *« le Compagnon Très-Haut »*. Ses derniers jours sont faits de gestes très simples : un siwāk, un sourire à travers un rideau, un mot à l'oreille de sa fille. Umm Ayman ne pleurait pas sur lui, mais sur la révélation qui s'était tue. Ce qui en reste est entre nos mains : le Livre et la Sunna. Qu'en faites-vous ?
+
+---
+
+## 📚 Sources et Références
+
+| Ouvrage | Auteur |
+|---------|--------|
+| **Sahih Al-Bukhari** — n° 467, 664, 665, 680, 1241, 1264, 1387, 1390, 3536, 3625, 3654, 3667, 4042, 4240, 4431, 4437, 4440, 4442, 4446, 4449, 4450, 4454, 4462 et 4586 | Imam Al-Bukhari |
+| **Sahih Muslim** — n° 418, 531, 941, 2450 et 2454 | Imam Muslim |
+| **Jami' at-Tirmidhi** — n° 3618 | At-Tirmidhi |
+
+---
+
+**صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ**
+
+**والله أعلم**
 `

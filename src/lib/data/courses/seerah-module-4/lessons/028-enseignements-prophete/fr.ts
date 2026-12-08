@@ -1,533 +1,282 @@
 /**
  * Leçon 028 — Les Enseignements du Prophète ﷺ
  * Module 4 : Les Dernières Années
+ * Version française : scène authentique, hadiths des recueils authentiques numérotés
  */
 
 export const content = `# 📿 Les Enseignements du Prophète ﷺ : Un Guide Complet pour la Vie
 
----
+> Un jour, les Compagnons sont assis auprès du Messager d'Allah ﷺ. Surgit un homme aux vêtements d'une blancheur éclatante, aux cheveux d'un noir intense. Aucune trace de voyage sur lui, et pourtant personne ne le connaît. Il s'assoit face au Prophète ﷺ, genoux contre genoux, pose les mains sur ses cuisses : *« Ô Muhammad, informe-moi de l'islam. »* Il l'interroge ensuite sur la foi, puis sur l'excellence, puis sur l'Heure. Après les premières réponses, il dit : *« Tu as dit vrai. »* *« Nous nous étonnions qu'il l'interroge et lui donne raison »*, raconte 'Umar. Puis l'homme s'en va. Un long moment après, le Prophète ﷺ demande : *« 'Umar, sais-tu qui était celui qui interrogeait ? »* — *« Allah et Son Messager savent mieux. »* — *« C'était Gabriel, venu vous enseigner votre religion. »* (Muslim 8)
 
-## 📜 Introduction : La Sagesse Prophétique
+Toute la religion tient dans ce dialogue : l'islam (les actes), la foi (le cœur), et l'excellence, *« adorer Allah comme si tu Le voyais ; et si tu ne Le vois pas, Lui te voit »*. Cette leçon rassemble des enseignements du Prophète ﷺ sur ces trois plans : l'adoration, le caractère, les relations, et le cœur. Chaque parole citée vient d'un recueil authentique, avec son numéro.
 
-Le Prophète ﷺ n'est pas seulement un modèle par ses actes — il nous a laissé un **trésor d'enseignements** couvrant tous les aspects de l'existence humaine.
+Le Prophète ﷺ a lui-même décrit ce qu'il apportait :
 
-> **﴾ Et ce que le Messager vous donne, prenez-le ; et ce qu'il vous interdit, abstenez-vous-en ﴿**
+> **« مَثَلُ مَا بَعَثَنِي اللَّهُ بِهِ مِنَ الْهُدَى وَالْعِلْمِ كَمَثَلِ الْغَيْثِ الْكَثِيرِ أَصَابَ أَرْضًا »**
+>
+> *« Ce qu'Allah m'a envoyé apporter, de guidée et de science, est comme une pluie abondante qui tombe sur une terre. »*
+>
+> — **[Al-Bukhari (79) et Muslim (2282)]**
+
+Une partie de la terre la boit et fait pousser l'herbe ; une autre la retient, et les gens en boivent ; une autre ne retient rien et ne fait rien pousser. *« Tel est l'exemple de celui qui a compris la religion d'Allah, en a tiré profit, a appris et enseigné, et de celui qui n'y a pas prêté attention »* (al-Bukhārī 79). Et le Coran ordonne :
+
+> **﴿ وَمَا آتَاكُمُ الرَّسُولُ فَخُذُوهُ وَمَا نَهَاكُمْ عَنْهُ فَانْتَهُوا ﴾**
+>
+> *« Prenez ce que le Messager vous donne ; et ce qu'il vous interdit, abstenez-vous en »*
+>
 > — **[Al-Hashr : 7]**
 
-Ses paroles (hadiths) sont la deuxième source de législation en Islam, après le Coran.
+---
 
-> **Le Prophète ﷺ a dit :**
-> 
-> **« J'ai été envoyé pour parfaire les nobles caractères. »**
-> 
-> — **Source : Al-Muwatta de l'Imam Malik**
+## 🕌 1. L'Adoration
+
+### La prière
+
+Un homme dit un jour : *« J'aimerais avoir prié, pour être enfin reposé. »* Les gens le lui reprochèrent ; il répondit qu'il avait entendu le Messager d'Allah ﷺ dire :
+
+> **« يَا بِلاَلُ أَقِمِ الصَّلاَةَ أَرِحْنَا بِهَا »**
+>
+> *« Bilāl, fais l'appel au début de la prière : apporte-nous le repos par elle ! »*
+>
+> — **[Abu Dawud (4985), authentifié par al-Albānī]**
+
+| Ce qu'il a dit | Source |
+|----------------|--------|
+| *« La prière est lumière, l'aumône est une preuve, et la patience est une clarté »* | Muslim 223 |
+| *« Entre l'homme et l'associationnisme et la mécréance, il y a l'abandon de la prière »* | Muslim 82 |
+| *« Priez comme vous m'avez vu prier »* | al-Bukhārī 631 |
+| *« La prière en commun surpasse la prière seul de vingt-sept degrés »* | al-Bukhārī 645 |
+| *« La meilleure prière, après la prière prescrite, est la prière de la nuit »* | Muslim 1163 |
+
+### Le jeûne
+
+Abū Umāma lui demanda : *« Ordonne-moi quelque chose que je retienne de toi. »* Il répondit :
+
+> **« عَلَيْكَ بِالصَّوْمِ فَإِنَّهُ لاَ مِثْلَ لَهُ »**
+>
+> *« Attache-toi au jeûne : il n'a pas d'équivalent. »*
+>
+> — **[An-Nasa'i (2220), authentifié par al-Albānī]**
+
+| Ce qu'il a dit | Source |
+|----------------|--------|
+| *« Le jeûne est un bouclier »* | al-Bukhārī 1894 |
+| *« Celui qui jeûne le Ramadan avec foi et en espérant la récompense, ses péchés passés lui sont pardonnés »* | al-Bukhārī 38 |
+| Allah dit : *« Le jeûne est pour Moi, et c'est Moi qui en donne la récompense »* | al-Bukhārī 1904 |
+| *« Le jeûneur a deux joies : quand il rompt son jeûne, et quand il rencontre son Seigneur »* | al-Bukhārī 1904 ; Muslim 1151 |
+| *« Le meilleur jeûne après le Ramadan est celui du mois d'Allah, al-Muḥarram »* | Muslim 1163 |
+
+### L'aumône
+
+Du haut de la chaire, parlant de l'aumône, de la retenue et de la mendicité, il dit :
+
+> **« الْيَدُ الْعُلْيَا خَيْرٌ مِنَ الْيَدِ السُّفْلَى، فَالْيَدُ الْعُلْيَا هِيَ الْمُنْفِقَةُ، وَالسُّفْلَى هِيَ السَّائِلَةُ »**
+>
+> *« La main du dessus vaut mieux que la main du dessous : la main du dessus est celle qui donne, et celle du dessous, celle qui demande. »*
+>
+> — **[Al-Bukhari (1429)]**
+
+| Ce qu'il a dit | Source |
+|----------------|--------|
+| *« Une aumône n'a jamais diminué une richesse »* | Muslim 2588 |
+| *« Protégez-vous du Feu, ne serait-ce qu'avec la moitié d'une datte »* | al-Bukhārī 1417 |
+| *« Tout bienfait est une aumône »* | al-Bukhārī 6021 |
+| Chaque jour, chaque articulation doit une aumône : *« réconcilier deux personnes est une aumône, aider un homme à monter sur sa bête ou à y charger ses affaires est une aumône, la bonne parole est une aumône, chaque pas vers la prière est une aumône, et écarter ce qui gêne sur le chemin est une aumône »* | al-Bukhārī 2989 |
+
+### L'invocation et le rappel d'Allah
+
+> **« الدُّعَاءُ هُوَ الْعِبَادَةُ »**
+>
+> *« L'invocation, c'est l'adoration. »*
+>
+> — **[At-Tirmidhi (2969), authentifié par al-Albānī]**
+
+| Ce qu'il a dit | Source |
+|----------------|--------|
+| *« Deux paroles légères sur la langue, lourdes dans la balance, aimées du Tout Miséricordieux : Subḥān Allāh wa bi-ḥamdih, Subḥān Allāh al-'Aẓīm »* | al-Bukhārī 6406 |
+| Dire cent fois par jour *« Il n'y a de divinité qu'Allah, Seul, sans associé ; à Lui la royauté, à Lui la louange, et Il est capable de toute chose »* équivaut à affranchir dix esclaves | al-Bukhārī 3293 |
+| *« Celui qui mentionne son Seigneur et celui qui ne Le mentionne pas sont comme le vivant et le mort »* | al-Bukhārī 6407 |
+| Dire *« Subḥān Allāh wa bi-ḥamdih »* cent fois matin et soir : personne ne viendra le Jour de la Résurrection avec mieux, sauf qui en aura dit autant ou plus | Muslim 2692 |
 
 ---
 
-## 🕌 PARTIE 1 : L'ADORATION ('IBADA)
+## 💎 2. Le Caractère
 
-### 1.1 — La Prière (As-Salat)
+### La vérité
 
-La prière est le **pilier de la religion** et le premier acte jugé le Jour du Jugement.
+> **« إِنَّ الصِّدْقَ يَهْدِي إِلَى الْبِرِّ، وَإِنَّ الْبِرَّ يَهْدِي إِلَى الْجَنَّةِ، وَإِنَّ الرَّجُلَ لَيَصْدُقُ حَتَّى يَكُونَ صِدِّيقًا، وَإِنَّ الْكَذِبَ يَهْدِي إِلَى الْفُجُورِ، وَإِنَّ الْفُجُورَ يَهْدِي إِلَى النَّارِ، وَإِنَّ الرَّجُلَ لَيَكْذِبُ، حَتَّى يُكْتَبَ عِنْدَ اللَّهِ كَذَّابًا »**
+>
+> *« La vérité mène à la bonté, et la bonté mène au Paradis ; l'homme dit la vérité jusqu'à devenir un véridique. Le mensonge mène à la perversité, et la perversité mène au Feu ; l'homme ment jusqu'à être inscrit auprès d'Allah comme grand menteur. »*
+>
+> — **[Al-Bukhari (6094) et Muslim (2607)]**
 
-> 📜 **Scène** :
-> 
-> Bilal entre chez le Prophète ﷺ à l'aube.
-> 
-> Le Prophète ﷺ lui dit :
-> 
-> **« Ô Bilal, annonce la prière ! Apaise-nous par elle ! »**
-> 
-> — **Source : Sunan Abu Dawud**
+Et il a donné les signes de l'hypocrite : *« quand il parle, il ment ; quand il promet, il manque à sa promesse ; quand on lui confie quelque chose, il trahit »* (al-Bukhārī 33).
 
-#### Les enseignements sur la prière
+### La mère, puis la mère, puis la mère
 
-| Hadith | Source |
-|--------|--------|
-| **« La prière est la lumière. »** | Sahih Muslim |
-| **« Priez comme vous m'avez vu prier. »** | Sahih al-Bukhari |
-| **« La première chose dont le serviteur sera jugé est la prière. »** | Sunan al-Tirmidhi |
-| **« Entre l'homme et la mécréance : l'abandon de la prière. »** | Sahih Muslim |
-| **« La prière en groupe est 27 fois supérieure à la prière seul. »** | Sahih al-Bukhari |
+Un homme vient demander : *« Ô Messager d'Allah, qui a le plus droit à ma bonne compagnie ? »* — *« Ta mère. »* — *« Puis qui ? »* — *« Ta mère. »* — *« Puis qui ? »* — *« Ta mère. »* — *« Puis qui ? »* — *« Puis ton père. »* (al-Bukhārī 5971)
 
-#### La concentration dans la prière (Al-Khushu')
+### La colère
 
-> **Le Prophète ﷺ a dit :**
-> 
-> **« Prie la prière de celui qui fait ses adieux, comme si tu voyais Allah. Car si tu ne Le vois pas, Lui te voit. »**
-> 
-> — **Source : Sunan Ibn Majah**
+Un homme lui demande : *« Fais-moi une recommandation. »* — *« Ne te mets pas en colère. »* L'homme répète sa demande plusieurs fois ; la réponse ne change pas : *« Ne te mets pas en colère. »* (al-Bukhārī 6116)
 
-### 1.2 — Le Jeûne (As-Siyam)
+> **« لَيْسَ الشَّدِيدُ بِالصُّرَعَةِ، إِنَّمَا الشَّدِيدُ الَّذِي يَمْلِكُ نَفْسَهُ عِنْدَ الْغَضَبِ »**
+>
+> *« Le fort n'est pas celui qui terrasse les autres ; le fort est celui qui se maîtrise quand la colère le prend. »*
+>
+> — **[Al-Bukhari (6114) et Muslim (2609)]**
 
-> 📜 **Scène** :
-> 
-> Un compagnon demande au Prophète ﷺ un conseil.
-> 
-> Le Prophète ﷺ répond :
-> 
-> **« Je te recommande le jeûne, car il n'a pas d'équivalent. »**
-> 
-> — **Source : Sunan al-Nasa'i**
+Voyant deux hommes se disputer, l'un rouge de colère, il dit : *« Je connais une parole qui, s'il la disait, lui ôterait ce qu'il ressent : "Je cherche refuge auprès d'Allah contre le diable maudit". »* (al-Bukhārī 6115)
 
-#### Les enseignements sur le jeûne
+### Le pardon et l'humilité
 
-| Hadith | Source |
-|--------|--------|
-| **« Le jeûne est un bouclier [contre le feu]. »** | Sahih al-Bukhari |
-| **« Celui qui jeûne Ramadan avec foi et espoir se voit pardonner ses péchés passés. »** | Sahih al-Bukhari |
-| **« Toute œuvre du fils d'Adam lui appartient, sauf le jeûne : il est pour Moi et c'est Moi qui le récompense. »** | Hadith Qudsi, Sahih al-Bukhari |
-| **« Le jeûneur a deux joies : au moment de rompre, et quand il rencontre son Seigneur. »** | Sahih Muslim |
+> **« مَا نَقَصَتْ صَدَقَةٌ مِنْ مَالٍ وَمَا زَادَ اللَّهُ عَبْدًا بِعَفْوٍ إِلاَّ عِزًّا وَمَا تَوَاضَعَ أَحَدٌ لِلَّهِ إِلاَّ رَفَعَهُ اللَّهُ »**
+>
+> *« Une aumône n'a jamais diminué une richesse ; Allah n'a jamais fait gagner à un serviteur qui pardonne autre chose qu'en dignité ; et personne ne s'est fait humble pour Allah sans qu'Allah l'élève. »*
+>
+> — **[Muslim (2588)]**
 
-#### Le jeûne surérogatoire
+### La pudeur
 
-> **Le Prophète ﷺ a dit :**
-> 
-> **« Le meilleur jeûne après Ramadan est le mois d'Allah, Muharram. Et la meilleure prière après la prière obligatoire est la prière de nuit. »**
-> 
-> — **Source : Sahih Muslim**
-
-### 1.3 — La Charité (Az-Zakat / Sadaqa)
-
-> 📜 **Scène** :
-> 
-> Le Prophète ﷺ monte sur le minbar et dit :
-> 
-> **« La main haute est meilleure que la main basse. La main haute est celle qui donne, et la main basse est celle qui reçoit. »**
-> 
-> — **Source : Sahih al-Bukhari**
-
-#### Les enseignements sur la charité
-
-| Hadith | Source |
-|--------|--------|
-| **« La charité n'a jamais diminué une richesse. »** | Sahih Muslim |
-| **« Protégez-vous du feu, ne serait-ce qu'avec une moitié de datte. »** | Sahih al-Bukhari |
-| **« Ton sourire à ton frère est une charité. »** | Sunan al-Tirmidhi |
-| **« Chaque articulation a une charité due chaque jour. »** | Sahih al-Bukhari |
-| **« La main gauche ne doit pas savoir ce que donne la main droite. »** | Sahih al-Bukhari |
-
-#### Les formes de charité
-
-> **Le Prophète ﷺ a dit :**
-> 
-> **« Chaque bienfait est une charité : sourire, bon mot, retirer une nuisance du chemin, guider l'égaré, aider le faible. »**
-> 
-> — **Source : Sahih al-Bukhari**
-
-### 1.4 — L'Invocation (Ad-Du'a) et le Rappel (Adh-Dhikr)
-
-> 📜 **Scène** :
-> 
-> Le Prophète ﷺ dit :
-> 
-> **« L'invocation (du'a) est l'adoration même. »**
-> 
-> — **Source : Sunan al-Tirmidhi**
-
-#### Les enseignements sur le dhikr
-
-| Hadith | Source |
-|--------|--------|
-| **« Deux paroles légères sur la langue, lourdes dans la balance, aimées du Tout-Miséricordieux : "SubhanAllahi wa bihamdihi, SubhanAllahi-l-'Adhim" »** | Sahih al-Bukhari |
-| **« Celui qui dit 100 fois par jour "La ilaha illa-Allah" aura l'équivalent de l'affranchissement de 10 esclaves. »** | Sahih al-Bukhari |
-| **« La différence entre celui qui mentionne Allah et celui qui ne Le mentionne pas est comme la différence entre le vivant et le mort. »** | Sahih al-Bukhari |
-
-#### Les invocations quotidiennes
-
-> **Le Prophète ﷺ a dit :**
-> 
-> **« Celui qui dit le matin et le soir : "SubhanAllah wa bihamdihi" 100 fois, personne ne viendra le Jour du Jugement avec mieux que lui, sauf celui qui a dit la même chose ou plus. »**
-> 
-> — **Source : Sahih Muslim**
+Il passa près d'un homme des Anṣār qui reprochait à son frère d'être trop pudique : *« Laisse-le : la pudeur fait partie de la foi. »* (al-Bukhārī 24) Et il disait : *« La pudeur n'apporte que du bien. »* (al-Bukhārī 6117)
 
 ---
 
-## 💎 PARTIE 2 : LA MORALITÉ (AL-AKHLAQ)
+## 👨‍👩‍👧 3. Les Relations
 
-### 2.1 — L'Honnêteté (As-Sidq)
+### Le mariage, sans excès
 
-> 📜 **Scène** :
-> 
-> Le Prophète ﷺ enseigne :
-> 
-> **« La véracité mène à la piété, et la piété mène au Paradis. Un homme ne cesse de dire la vérité jusqu'à ce qu'il soit inscrit auprès d'Allah comme véridique (Siddiq).**
-> 
-> **Et le mensonge mène à la perversité, et la perversité mène au Feu. Un homme ne cesse de mentir jusqu'à ce qu'il soit inscrit auprès d'Allah comme menteur. »**
-> 
-> — **Source : Sahih al-Bukhari et Muslim**
+Trois hommes viennent aux maisons des épouses du Prophète ﷺ s'informer de ses actes d'adoration. Ils les trouvent peu de chose : *« Qui sommes-nous à côté du Prophète ﷺ ? Allah lui a pardonné ses péchés passés et futurs. »* L'un dit : *« Moi, je prierai toute la nuit, toujours. »* Un autre : *« Je jeûnerai sans jamais rompre. »* Le troisième : *« Je m'écarterai des femmes, je ne me marierai jamais. »* Le Prophète ﷺ vient les trouver :
 
-#### Les signes de l'hypocrite
+> **« أَمَا وَاللَّهِ إِنِّي لأَخْشَاكُمْ لِلَّهِ وَأَتْقَاكُمْ لَهُ، لَكِنِّي أَصُومُ وَأُفْطِرُ، وَأُصَلِّي وَأَرْقُدُ وَأَتَزَوَّجُ النِّسَاءَ، فَمَنْ رَغِبَ عَنْ سُنَّتِي فَلَيْسَ مِنِّي »**
+>
+> *« Par Allah, je suis celui d'entre vous qui craint le plus Allah et qui Le redoute le plus. Pourtant je jeûne et je romps le jeûne, je prie et je dors, et j'épouse des femmes. Celui qui se détourne de ma Sunna n'est pas des miens. »*
+>
+> — **[Al-Bukhari (5063) et Muslim (1401)]**
 
-> **Le Prophète ﷺ a dit :**
-> 
-> **« Les signes de l'hypocrite sont trois : quand il parle, il ment ; quand il promet, il ne tient pas ; quand on lui fait confiance, il trahit. »**
-> 
-> — **Source : Sahih al-Bukhari**
+| Ce qu'il a dit | Source |
+|----------------|--------|
+| *« On épouse une femme pour quatre raisons : sa fortune, sa lignée, sa beauté et sa religion. Choisis celle qui a la religion »* | al-Bukhārī 5090 |
+| *« Le meilleur d'entre vous est le meilleur envers sa famille, et je suis le meilleur d'entre vous envers ma famille »* | At-Tirmidhi 3895 |
+| *« Quand l'homme meurt, ses œuvres s'arrêtent, sauf trois : une aumône continue, une science dont on tire profit, ou un enfant vertueux qui invoque pour lui »* | Muslim 1631 |
 
-### 2.2 — Le Respect et la Bonté
+### La justice entre les enfants
 
-#### Envers les parents
+An-Nu'mān ibn Bashīr raconte, du haut de la chaire : son père lui avait fait un don, et sa mère exigea que le Prophète ﷺ en soit témoin. Le père alla le trouver. *« As-tu donné la même chose à tous tes autres enfants ? »* — *« Non. »* — *« Craignez Allah, et soyez justes entre vos enfants. »* Le père revint et reprit son don (al-Bukhārī 2587).
 
-> **Le Prophète ﷺ a dit :**
-> 
-> **« Le contentement d'Allah est dans le contentement des parents, et la colère d'Allah est dans la colère des parents. »**
-> 
-> — **Source : Sunan al-Tirmidhi**
+### Le voisin
 
-> 📜 **Scène** :
-> 
-> Un homme vient au Prophète ﷺ :
-> 
-> — « Ô Messager d'Allah, qui mérite le plus ma bonne compagnie ? »
-> 
-> — **« Ta mère. »**
-> 
-> — « Puis qui ? »
-> 
-> — **« Ta mère. »**
-> 
-> — « Puis qui ? »
-> 
-> — **« Ta mère. »**
-> 
-> — « Puis qui ? »
-> 
-> — **« Ton père. »**
-> 
-> — **Source : Sahih al-Bukhari**
+> **« مَا زَالَ يُوصِينِي جِبْرِيلُ بِالْجَارِ حَتَّى ظَنَنْتُ أَنَّهُ سَيُوَرِّثُهُ »**
+>
+> *« Gabriel n'a cessé de me recommander le voisin, au point que j'ai cru qu'il allait lui donner part à l'héritage. »*
+>
+> — **[Al-Bukhari (6014) et Muslim (2624)]**
 
-#### Envers les aînés et les jeunes
+Et il jura par trois fois : *« Par Allah, il n'est pas croyant ! »* — *« Qui donc, ô Messager d'Allah ? »* — *« Celui dont le voisin n'est pas à l'abri de ses méfaits. »* (al-Bukhārī 6016)
 
-> **Le Prophète ﷺ a dit :**
-> 
-> **« N'est pas des nôtres celui qui n'a pas de miséricorde pour nos petits et ne reconnaît pas le droit de nos aînés. »**
-> 
-> — **Source : Sunan al-Tirmidhi**
+### Un seul corps
 
-### 2.3 — Le Pardon (Al-'Afw)
+> **« تَرَى الْمُؤْمِنِينَ فِي تَرَاحُمِهِمْ وَتَوَادِّهِمْ وَتَعَاطُفِهِمْ كَمَثَلِ الْجَسَدِ إِذَا اشْتَكَى عُضْوًا تَدَاعَى لَهُ سَائِرُ جَسَدِهِ بِالسَّهَرِ وَالْحُمَّى »**
+>
+> *« Tu vois les croyants, dans leur miséricorde, leur affection et leur bienveillance les uns envers les autres, comme un seul corps : quand un membre souffre, le reste du corps partage son insomnie et sa fièvre. »*
+>
+> — **[Al-Bukhari (6011) et Muslim (2586)]**
 
-> 📜 **Scène** :
-> 
-> Le jour de la conquête de La Mecque, le Prophète ﷺ dit à Quraysh — qui l'avait persécuté pendant 20 ans :
-> 
-> **« Allez, vous êtes libres ! »**
-> 
-> — **Source : Sirat Ibn Hisham**
-
-> **Le Prophète ﷺ a dit :**
-> 
-> **« Le pardon n'augmente le serviteur qu'en honneur. Soyez humbles, et Allah vous élèvera. »**
-> 
-> — **Source : Sahih Muslim**
-
-### 2.4 — Le Contrôle de la Colère
-
-> 📜 **Scène** :
-> 
-> Un homme demande au Prophète ﷺ : « Donne-moi un conseil. »
-> 
-> Le Prophète ﷺ dit : **« Ne te mets pas en colère. »**
-> 
-> L'homme répète sa demande plusieurs fois. À chaque fois, le Prophète ﷺ répond :
-> 
-> **« Ne te mets pas en colère. »**
-> 
-> — **Source : Sahih al-Bukhari**
-
-> **Le Prophète ﷺ a dit :**
-> 
-> **« Le fort n'est pas celui qui terrasse les gens, mais le fort est celui qui se maîtrise lors de la colère. »**
-> 
-> — **Source : Sahih al-Bukhari**
-
-### 2.5 — La Pudeur (Al-Haya')
-
-> **Le Prophète ﷺ a dit :**
-> 
-> **« La pudeur fait partie de la foi. »**
-> 
-> — **Source : Sahih al-Bukhari**
-
-> **Le Prophète ﷺ a dit :**
-> 
-> **« La pudeur ne vient qu'avec le bien. »**
-> 
-> — **Source : Sahih Muslim**
+| Ce qu'il a dit | Source |
+|----------------|--------|
+| *« Le musulman est le frère du musulman : il ne lui fait pas de tort, ne l'abandonne pas et ne le méprise pas. La piété est ici »*, en montrant trois fois sa poitrine | Muslim 2564 |
+| *« La médisance, c'est mentionner ton frère par ce qu'il déteste. — Et si ce que je dis est vrai ? — Si c'est vrai, tu as médit de lui ; si c'est faux, tu l'as calomnié »* | Muslim 2589 |
 
 ---
 
-## 👨‍👩‍👧‍👦 PARTIE 3 : LES RELATIONS
+## 🌟 4. Le Cœur
 
-### 3.1 — La Famille
+### L'intention
 
-#### Le mariage
+> **« إِنَّمَا الْأَعْمَالُ بِالنِّيَّاتِ، وَإِنَّمَا لِكُلِّ امْرِئٍ مَا نَوَى »**
+>
+> *« Les actes ne valent que par les intentions, et chacun n'aura que ce qu'il a eu l'intention de faire. »*
+>
+> — **[Al-Bukhari (1) et Muslim (1907)]**
 
-> **Le Prophète ﷺ a dit :**
-> 
-> **« Le mariage fait partie de ma Sunna. Celui qui se détourne de ma Sunna n'est pas des miens. »**
-> 
-> — **Source : Sunan Ibn Majah**
+Et : *« Allah ne regarde ni vos corps ni vos apparences, mais Il regarde vos cœurs »*, en montrant sa poitrine du doigt (Muslim 2564).
 
-> **Le Prophète ﷺ a dit :**
-> 
-> **« Épousez la femme pour quatre choses : pour sa richesse, pour sa lignée, pour sa beauté, et pour sa religion. Choisis donc celle qui a la religion, que tes mains se couvrent de poussière ! »**
-> 
-> — **Source : Sahih al-Bukhari**
+### La confiance en Allah
 
-#### Les droits conjugaux
+> **« لَوْ أَنَّكُمْ كُنْتُمْ تَوَكَّلُونَ عَلَى اللَّهِ حَقَّ تَوَكُّلِهِ لَرُزِقْتُمْ كَمَا تُرْزَقُ الطَّيْرُ تَغْدُو خِمَاصًا وَتَرُوحُ بِطَانًا »**
+>
+> *« Si vous placiez en Allah la confiance qui Lui est due, Il vous nourrirait comme Il nourrit les oiseaux : ils partent le matin le ventre vide et rentrent le soir rassasiés. »*
+>
+> — **[At-Tirmidhi (2344), authentifié par al-Albānī]**
 
-> **Le Prophète ﷺ a dit :**
-> 
-> **« Le meilleur d'entre vous est le meilleur envers sa famille, et je suis le meilleur envers ma famille. »**
-> 
-> — **Source : Sunan al-Tirmidhi**
+Les oiseaux ne restent pas au nid : ils partent chercher. La confiance n'est pas l'inaction.
 
-> **Le Prophète ﷺ a dit :**
-> 
-> **« Qu'un croyant ne déteste pas une croyante : s'il déteste un de ses traits, il en aimera un autre. »**
-> 
-> — **Source : Sahih Muslim**
+### La patience et la gratitude
 
-#### Les enfants
+> **« عَجَبًا لأَمْرِ الْمُؤْمِنِ إِنَّ أَمْرَهُ كُلَّهُ خَيْرٌ وَلَيْسَ ذَاكَ لأَحَدٍ إِلاَّ لِلْمُؤْمِنِ إِنْ أَصَابَتْهُ سَرَّاءُ شَكَرَ فَكَانَ خَيْرًا لَهُ »**
+>
+> *« Étonnante est l'affaire du croyant : tout ce qui lui arrive est un bien, et cela n'appartient qu'au croyant. Si un bonheur le touche, il remercie, et c'est un bien pour lui. Si un malheur le touche, il patiente, et c'est un bien pour lui. »*
+>
+> — **[Muslim (2999)]**
 
-> **Le Prophète ﷺ a dit :**
-> 
-> **« Soyez justes entre vos enfants. Soyez justes entre vos enfants. Soyez justes entre vos enfants. »**
-> 
-> — **Source : Sunan Abu Dawud**
+Il priait la nuit jusqu'à ce que ses pieds se fendillent. 'Ā'isha lui demanda : *« Pourquoi fais-tu cela, alors qu'Allah t'a pardonné tes péchés passés et futurs ? »* — *« Ne devrais-je pas aimer être un serviteur reconnaissant ? »* (al-Bukhārī 4837)
 
-> **Le Prophète ﷺ a dit :**
-> 
-> **« Quand le fils d'Adam meurt, ses œuvres s'interrompent, sauf trois : une charité continue, une science profitable, ou un enfant pieux qui invoque pour lui. »**
-> 
-> — **Source : Sahih Muslim**
+### La piété en toute chose
 
-### 3.2 — Les Voisins
-
-> 📜 **Scène** :
-> 
-> Le Prophète ﷺ dit :
-> 
-> **« Jibril n'a cessé de me recommander le voisin, au point que j'ai cru qu'il allait lui donner une part d'héritage ! »**
-> 
-> — **Source : Sahih al-Bukhari**
-
-> **Le Prophète ﷺ a dit :**
-> 
-> **« Par Allah, il ne croit pas ! Par Allah, il ne croit pas ! Par Allah, il ne croit pas ! »**
-> 
-> On demanda : « Qui, ô Messager d'Allah ? »
-> 
-> Il dit : **« Celui dont le voisin n'est pas à l'abri de ses méfaits. »**
-> 
-> — **Source : Sahih al-Bukhari**
-
-### 3.3 — La Société
-
-#### La fraternité musulmane
-
-> **Le Prophète ﷺ a dit :**
-> 
-> **« L'exemple des croyants dans leur amour, leur miséricorde et leur compassion mutuels est celui d'un seul corps : si un membre souffre, tout le corps réagit par l'insomnie et la fièvre. »**
-> 
-> — **Source : Sahih al-Bukhari et Muslim**
-
-> **Le Prophète ﷺ a dit :**
-> 
-> **« Le musulman est le frère du musulman : il ne lui fait pas d'injustice, ne le livre pas [à l'ennemi], et ne le méprise pas. La piété est ici. »**
-> 
-> Et il pointa trois fois vers sa poitrine.
-> 
-> — **Source : Sahih Muslim**
-
-#### L'interdiction de la médisance
-
-> **Le Prophète ﷺ a dit :**
-> 
-> **« Savez-vous ce qu'est la médisance (ghiba) ? »**
-> 
-> Ils dirent : « Allah et Son Messager savent mieux. »
-> 
-> Il dit : **« C'est de mentionner ton frère par ce qu'il déteste. »**
-> 
-> On demanda : « Et si ce que je dis est vrai ? »
-> 
-> Il dit : **« Si c'est vrai, c'est de la médisance. Et si c'est faux, c'est de la calomnie (buhtan). »**
-> 
-> — **Source : Sahih Muslim**
+> **« اتَّقِ اللَّهَ حَيْثُمَا كُنْتَ وَأَتْبِعِ السَّيِّئَةَ الْحَسَنَةَ تَمْحُهَا وَخَالِقِ النَّاسَ بِخُلُقٍ حَسَنٍ »**
+>
+> *« Crains Allah où que tu sois, fais suivre la mauvaise action d'une bonne qui l'effacera, et comporte-toi avec les gens selon un beau caractère. »*
+>
+> — **[At-Tirmidhi (1987), jugé bon par al-Albānī]**
 
 ---
 
-## 🌟 PARTIE 4 : LA SPIRITUALITÉ
+## 💡 Dix Paroles à Retenir
 
-### 4.1 — La Sincérité (Al-Ikhlas)
-
-> **Le Prophète ﷺ a dit :**
-> 
-> **« Les actes ne valent que par les intentions, et chacun n'aura que ce qu'il a eu comme intention. »**
-> 
-> — **Source : Sahih al-Bukhari (premier hadith du recueil)**
-
-> **Le Prophète ﷺ a dit :**
-> 
-> **« Allah ne regarde ni vos corps ni vos apparences, mais Il regarde vos cœurs et vos actes. »**
-> 
-> — **Source : Sahih Muslim**
-
-### 4.2 — La Confiance en Allah (At-Tawakkul)
-
-> 📜 **Scène** :
-> 
-> Un bédouin demande : « Ô Messager d'Allah, dois-je attacher ma chamelle puis me fier à Allah, ou la laisser et me fier à Allah ? »
-> 
-> Le Prophète ﷺ dit :
-> 
-> **« Attache-la, puis fie-toi à Allah. »**
-> 
-> — **Source : Sunan al-Tirmidhi**
-
-> **Le Prophète ﷺ a dit :**
-> 
-> **« Si vous vous fiiez véritablement à Allah comme il se doit, Il vous accorderait votre subsistance comme Il l'accorde aux oiseaux : ils partent le matin le ventre vide et reviennent le soir le ventre plein. »**
-> 
-> — **Source : Sunan al-Tirmidhi**
-
-### 4.3 — La Patience (As-Sabr)
-
-> **Le Prophète ﷺ a dit :**
-> 
-> **« La patience est une lumière. »**
-> 
-> — **Source : Sahih Muslim**
-
-> **Le Prophète ﷺ a dit :**
-> 
-> **« Étonnante est l'affaire du croyant : tout lui est bénéfique, et cela n'est réservé qu'au croyant. S'il lui arrive un bonheur, il remercie, et c'est un bien pour lui. Et s'il lui arrive un malheur, il patiente, et c'est un bien pour lui. »**
-> 
-> — **Source : Sahih Muslim**
-
-### 4.4 — La Gratitude (Ash-Shukr)
-
-> 📜 **Scène** :
-> 
-> Aisha vit le Prophète ﷺ prier la nuit jusqu'à ce que ses pieds enflent.
-> 
-> Elle demanda : « Pourquoi fais-tu cela, alors qu'Allah t'a pardonné tous tes péchés ? »
-> 
-> Il répondit :
-> 
-> **« Ne devrais-je pas être un serviteur reconnaissant ? »**
-> 
-> — **Source : Sahih al-Bukhari**
-
-### 4.5 — La Crainte Révérencielle (At-Taqwa)
-
-> **Le Prophète ﷺ a dit :**
-> 
-> **« La Taqwa est ici. »**
-> 
-> Et il pointa vers sa poitrine trois fois.
-> 
-> — **Source : Sahih Muslim**
-
-> **Le Prophète ﷺ a dit :**
-> 
-> **« Crains Allah où que tu sois. Fais suivre la mauvaise action par une bonne, elle l'effacera. Et comporte-toi avec les gens avec un bon caractère. »**
-> 
-> — **Source : Sunan al-Tirmidhi**
+| # | Parole | Source |
+|---|--------|--------|
+| 1 | *« Les actes ne valent que par les intentions »* | al-Bukhārī 1 |
+| 2 | *« Adorer Allah comme si tu Le voyais »* | Muslim 8 |
+| 3 | *« Priez comme vous m'avez vu prier »* | al-Bukhārī 631 |
+| 4 | *« La vérité mène à la bonté »* | al-Bukhārī 6094 |
+| 5 | *« Le fort est celui qui se maîtrise quand la colère le prend »* | al-Bukhārī 6114 |
+| 6 | *« Ta mère, puis ta mère, puis ta mère, puis ton père »* | al-Bukhārī 5971 |
+| 7 | *« Le meilleur d'entre vous est le meilleur envers sa famille »* | At-Tirmidhi 3895 |
+| 8 | *« La pudeur fait partie de la foi »* | al-Bukhārī 24 |
+| 9 | *« Les croyants sont comme un seul corps »* | al-Bukhārī 6011 |
+| 10 | *« Crains Allah où que tu sois »* | At-Tirmidhi 1987 |
 
 ---
 
-## 📊 TABLEAU RÉCAPITULATIF : Les Grands Enseignements
+## 🎯 Pour Cette Semaine
 
-### Sur l'Adoration
-
-| Thème | Enseignement clé | Source |
-|-------|------------------|--------|
-| **Prière** | « Priez comme vous m'avez vu prier » | Bukhari |
-| **Jeûne** | « Le jeûne est un bouclier » | Bukhari |
-| **Charité** | « La charité n'a jamais diminué une richesse » | Muslim |
-| **Dhikr** | « SubhanAllah wa bihamdihi » 100 fois/jour | Bukhari |
-| **Du'a** | « L'invocation est l'adoration même » | Tirmidhi |
-
-### Sur la Moralité
-
-| Thème | Enseignement clé | Source |
-|-------|------------------|--------|
-| **Véracité** | « La véracité mène à la piété » | Bukhari/Muslim |
-| **Parents** | « Ta mère, ta mère, ta mère, puis ton père » | Bukhari |
-| **Colère** | « Le fort est celui qui se maîtrise » | Bukhari |
-| **Pardon** | « Le pardon n'augmente qu'en honneur » | Muslim |
-| **Pudeur** | « La pudeur fait partie de la foi » | Bukhari |
-
-### Sur les Relations
-
-| Thème | Enseignement clé | Source |
-|-------|------------------|--------|
-| **Famille** | « Le meilleur est le meilleur envers sa famille » | Tirmidhi |
-| **Voisins** | « Jibril m'a recommandé le voisin » | Bukhari |
-| **Fraternité** | « Comme un seul corps » | Bukhari/Muslim |
-| **Médisance** | « Mentionner ton frère par ce qu'il déteste » | Muslim |
-
-### Sur la Spiritualité
-
-| Thème | Enseignement clé | Source |
-|-------|------------------|--------|
-| **Sincérité** | « Les actes ne valent que par les intentions » | Bukhari |
-| **Tawakkul** | « Attache-la, puis fie-toi à Allah » | Tirmidhi |
-| **Patience** | « Tout lui est bénéfique au croyant » | Muslim |
-| **Gratitude** | « Ne devrais-je pas être reconnaissant ? » | Bukhari |
-| **Taqwa** | « Crains Allah où que tu sois » | Tirmidhi |
+1. **Intention** : avant chaque acte, se demander pour qui on le fait (al-Bukhārī 1).
+2. **Prière** : prier comme il priait, sans se presser (al-Bukhārī 631).
+3. **Rappel** : dire *Subḥān Allāh wa bi-ḥamdih* cent fois, matin et soir (Muslim 2692).
+4. **Aumône** : une bonne parole, un obstacle écarté du chemin (al-Bukhārī 2989).
+5. **Colère** : dire *« Je cherche refuge auprès d'Allah contre le diable maudit »* dès qu'elle monte (al-Bukhārī 6115).
+6. **Mère** : lui consacrer du temps, chaque jour (al-Bukhārī 5971).
+7. **Voisin** : lui faire du bien (al-Bukhārī 6014).
 
 ---
 
-## 💡 Les 10 Hadiths à Mémoriser
+## 💭 Réflexion
 
-| # | Hadith | Thème |
-|---|--------|-------|
-| 1 | **« Les actes ne valent que par les intentions. »** | Sincérité |
-| 2 | **« J'ai été envoyé pour parfaire les nobles caractères. »** | Moralité |
-| 3 | **« La véracité mène à la piété, et la piété mène au Paradis. »** | Vérité |
-| 4 | **« Le fort est celui qui se maîtrise lors de la colère. »** | Maîtrise |
-| 5 | **« Le meilleur d'entre vous est le meilleur envers sa famille. »** | Famille |
-| 6 | **« Ton sourire à ton frère est une charité. »** | Générosité |
-| 7 | **« La pudeur fait partie de la foi. »** | Pudeur |
-| 8 | **« Les croyants sont comme un seul corps. »** | Fraternité |
-| 9 | **« Attache-la, puis fie-toi à Allah. »** | Équilibre |
-| 10 | **« Crains Allah où que tu sois. »** | Taqwa |
+Gabriel est venu sous les traits d'un homme pour poser les questions que les Compagnons n'osaient pas poser, et le Prophète ﷺ y a répondu calmement, une à une. Ses enseignements sont cette pluie dont il parlait : la même pour tous, mais chaque terre en garde ce qu'elle peut. Quelle terre voulez-vous être ?
 
 ---
 
-## 🎯 Applications Pratiques
+## 📚 Sources et Références
 
-### Cette semaine, je m'engage à :
-
-1. **Prière** : Améliorer ma concentration (khushu')
-2. **Jeûne** : Jeûner les lundis et jeudis
-3. **Charité** : Sourire à chaque personne rencontrée
-4. **Dhikr** : Dire « SubhanAllahi wa bihamdihi » 100 fois/jour
-5. **Parents** : Appeler mes parents chaque jour
-6. **Colère** : Dire « A'udhu billah » avant de m'énerver
-7. **Voisins** : Offrir un cadeau à mon voisin
-8. **Sincérité** : Vérifier mon intention avant chaque acte
+| Ouvrage | Auteur |
+|---------|--------|
+| **Sahih Al-Bukhari** — n° 1, 24, 33, 38, 79, 631, 645, 1417, 1429, 1894, 1904, 2587, 2989, 3293, 4837, 5063, 5090, 5971, 6011, 6014, 6016, 6021, 6094, 6114, 6115, 6116, 6117, 6406 et 6407 | Imam Al-Bukhari |
+| **Sahih Muslim** — n° 8, 82, 223, 1151, 1163, 1401, 1631, 1907, 2282, 2564, 2586, 2588, 2589, 2607, 2609, 2624, 2692 et 2999 | Imam Muslim |
+| **Sunan Abi Dawud** — n° 4985 ; **Sunan an-Nasa'i** — n° 2220 ; **Jami' at-Tirmidhi** — n° 1987, 2344, 2969 et 3895 | Abu Dawud ; An-Nasa'i ; At-Tirmidhi |
 
 ---
 
-## 📖 Sources de cette Leçon
+**صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ**
 
-- Sahih al-Bukhari
-- Sahih Muslim
-- Sunan al-Tirmidhi
-- Sunan Abu Dawud
-- Sunan al-Nasa'i
-- Sunan Ibn Majah
-- Al-Muwatta de l'Imam Malik
-- Musnad Ahmad
-
----
-
-> **صَلَّى اللهُ عَلَيْهِ وَعَلَى آلِهِ وَصَحْبِهِ وَسَلَّمَ**
-> 
-> **والله الموفق والهادي إلى سواء السبيل**
+**والله أعلم**
 `

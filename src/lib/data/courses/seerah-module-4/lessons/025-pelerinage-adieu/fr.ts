@@ -1,353 +1,253 @@
 /**
  * Leçon 025 — Le Pèlerinage d'Adieu
  * Module 4 : Les Dernières Années
+ * Version française : scène authentique, récits des recueils authentiques numérotés
  */
 
 export const content = `# 🕋 Le Pèlerinage d'Adieu : Le Testament d'une Vie
 
----
+> À Médine, Jābir ibn 'Abd Allāh est devenu vieux et aveugle. Des visiteurs entrent ; il demande à chacun qui il est. Vient le tour d'un jeune homme : *« Je suis Muḥammad, fils de 'Alī, fils de Ḥusayn. »* Le vieil homme tend la main vers lui, défait le bouton du haut de sa chemise, puis celui du bas, et pose la paume sur sa poitrine : *« Bienvenue à toi, fils de mon frère. Demande ce que tu veux. »* L'heure de la prière arrive ; Jābir les dirige, drapé dans une petite étoffe dont les pans retombent dès qu'il les pose sur ses épaules. Puis le jeune homme demande : *« Raconte-moi le pèlerinage du Messager d'Allah ﷺ. »* Jābir replie ses doigts pour compter jusqu'à neuf… (Muslim 1218)
 
-## 📅 Contexte : L'An 10 de l'Hégire (632 EC)
-
-Dix ans après la Hijra. Le Prophète ﷺ, âgé de 63 ans, n'a jamais accompli le Hajj depuis l'établissement de l'Islam. Cette année, il annonce son intention de faire le pèlerinage.
-
-### L'Annonce
-
-> 📜 **Scène** :
-> 
-> Le Prophète ﷺ annonça à Médine son intention d'accomplir le Hajj.
-> 
-> La nouvelle se répandit comme une traînée de poudre dans toute l'Arabie.
-> 
-> Des dizaines de milliers de musulmans voulurent l'accompagner pour apprendre de lui les rites.
-> 
-> — **Source : Sahih Muslim**
-
-### Les Chiffres
-
-| Élément | Détail |
-|---------|--------|
-| **Nombre de pèlerins** | Plus de 100 000 |
-| **Date de départ** | 25 Dhul-Qi'da, an 10 H |
-| **Arrivée à La Mecque** | 4 Dhul-Hijja |
-| **Jour d'Arafat** | 9 Dhul-Hijja |
+Ce récit, le jeune homme le transmettra à son fils Ja'far, et Muslim l'a recueilli. L'imam an-Nawawī l'appelle *« un hadith immense, riche de nombreux enseignements »*, et rapporte d'al-Qāḍī 'Iyāḍ qu'Ibn al-Mundhir lui consacra tout un volume, où il en tira plus de cent questions de fiqh (*Sharḥ Ṣaḥīḥ Muslim*). Cette leçon suit Jābir pas à pas.
 
 ---
 
-## 🚶 Le Voyage vers La Mecque
+## 📢 « Le Messager d'Allah ﷺ Part en Pèlerinage »
 
-### Le Départ de Médine
+> **« إِنَّ رَسُولَ اللَّهِ ﷺ مَكَثَ تِسْعَ سِنِينَ لَمْ يَحُجَّ ثُمَّ أَذَّنَ فِي النَّاسِ فِي الْعَاشِرَةِ أَنَّ رَسُولَ اللَّهِ ﷺ حَاجٌّ فَقَدِمَ الْمَدِينَةَ بَشَرٌ كَثِيرٌ كُلُّهُمْ يَلْتَمِسُ أَنْ يَأْتَمَّ بِرَسُولِ اللَّهِ ﷺ وَيَعْمَلَ مِثْلَ عَمَلِهِ »**
+>
+> *« Le Messager d'Allah ﷺ resta neuf ans sans faire le pèlerinage. Puis, la dixième année, il fit annoncer aux gens que le Messager d'Allah ﷺ partait en pèlerinage. Une foule de gens vint à Médine, chacun cherchant à le suivre et à faire comme lui. »*
+>
+> — **[Muslim (1218)]**
 
-> 📜 **Scène** :
-> 
-> Le Prophète ﷺ fit le ghusl (bain rituel), se parfuma et revêtit l'ihram (deux pièces de tissu blanc) à Dhul-Hulayfa.
-> 
-> Il prononça la Talbiya :
-> 
-> **"لَبَّيْكَ اللَّهُمَّ لَبَّيْكَ، لَبَّيْكَ لاَ شَرِيكَ لَكَ لَبَّيْكَ، إِنَّ الْحَمْدَ وَالنِّعْمَةَ لَكَ وَالْمُلْكَ، لاَ شَرِيكَ لَكَ"**
-> 
-> **"Me voici, ô Allah, me voici ! Me voici, Tu n'as pas d'associé, me voici ! À Toi la louange, la grâce et la royauté. Tu n'as pas d'associé."**
-> 
-> — **Source : Sahih Muslim**
-
-### L'Océan Humain
-
-> 📜 **Scène** :
-> 
-> Jabir ibn 'Abdullah raconte :
-> 
-> "Je regardais aussi loin que mon œil pouvait voir : devant le Prophète ﷺ, derrière lui, à sa droite, à sa gauche... **une mer de gens à perte de vue !**"
-> 
-> "Et le Messager d'Allah ﷺ était parmi nous, et le Coran descendait sur lui. C'est lui qui en connaissait le sens. Tout ce qu'il faisait, nous le faisions."
-> 
-> — **Source : Sahih Muslim (Hadith de Jabir)**
+Ibn 'Abbās précise le départ : le Prophète ﷺ quitta Médine après s'être peigné et huilé les cheveux, vêtu de son pagne et de son manteau, *« cinq nuits avant la fin de Dhū al-Qa'da »*, et arriva à La Mecque *« au quatrième jour de Dhū al-Ḥijja »* (al-Bukhārī 1545). 'Ā'isha se souvient : *« Je parfumais le Messager d'Allah ﷺ pour sa sacralisation, quand il entrait en état de sacralisation. »* (al-Bukhārī 1539)
 
 ---
 
-## 🕋 L'Arrivée à La Mecque
+## 🐪 Dhū al-Ḥulayfa : une Marée Humaine
 
-### Le Tawaf et le Sa'i
+À Dhū al-Ḥulayfa, première halte, Asmā' bint 'Umays met au monde un enfant. Elle envoie demander au Prophète ﷺ ce qu'elle doit faire : *« Lave-toi, mets une garniture de tissu, et entre en état de sacralisation. »* Personne n'est laissé de côté.
 
-> 📜 **Scène** :
-> 
-> Le Prophète ﷺ entra par la porte des Banu Shayba.
-> 
-> Quand il vit la Ka'ba, il leva les mains et dit :
-> 
-> **"اللَّهُمَّ زِدْ هَذَا الْبَيْتَ تَشْرِيفًا وَتَعْظِيمًا وَتَكْرِيمًا وَمَهَابَةً"**
-> 
-> **"Ô Allah, augmente cette Maison en honneur, en grandeur, en noblesse et en révérence."**
-> 
-> — **Source : Al-Bayhaqi**
+Le Prophète ﷺ prie à la mosquée, puis monte sur sa chamelle al-Qaṣwā'. Quand elle se dresse sur le plateau d'al-Baydā', Jābir regarde autour de lui :
 
-### Les Rites Enseignés
+> **« نَظَرْتُ إِلَى مَدِّ بَصَرِي بَيْنَ يَدَيْهِ مِنْ رَاكِبٍ وَمَاشٍ وَعَنْ يَمِينِهِ مِثْلَ ذَلِكَ وَعَنْ يَسَارِهِ مِثْلَ ذَلِكَ وَمِنْ خَلْفِهِ مِثْلَ ذَلِكَ وَرَسُولُ اللَّهِ ﷺ بَيْنَ أَظْهُرِنَا وَعَلَيْهِ يَنْزِلُ الْقُرْآنُ وَهُوَ يَعْرِفُ تَأْوِيلَهُ وَمَا عَمِلَ بِهِ مِنْ شَىْءٍ عَمِلْنَا بِهِ »**
+>
+> *« Je regardai aussi loin que portait mon regard : devant lui, des cavaliers et des marcheurs ; à sa droite, de même ; à sa gauche, de même ; derrière lui, de même. Et le Messager d'Allah ﷺ était au milieu de nous ; c'est sur lui que descendait le Coran, il en connaissait l'interprétation, et tout ce qu'il faisait, nous le faisions. »*
+>
+> — **[Muslim (1218)]**
 
-| Rite | Enseignement du Prophète ﷺ |
-|------|----------------------------|
-| Tawaf | 7 tours, embrasser la Pierre Noire si possible |
-| Istilam | Toucher la Pierre Noire ou faire signe de loin |
-| Raml | Marche rapide dans les 3 premiers tours |
-| Sa'i | 7 allers-retours entre Safa et Marwa |
-| Maqam Ibrahim | Prier 2 rak'at derrière |
+Alors il proclama l'unicité d'Allah :
+
+> **« لَبَّيْكَ اللَّهُمَّ لَبَّيْكَ لَبَّيْكَ لاَ شَرِيكَ لَكَ لَبَّيْكَ إِنَّ الْحَمْدَ وَالنِّعْمَةَ لَكَ وَالْمُلْكَ لاَ شَرِيكَ لَكَ »**
+>
+> *« Me voici, ô Allah, me voici ! Me voici, Tu n'as pas d'associé, me voici ! La louange et le bienfait T'appartiennent, ainsi que la royauté. Tu n'as pas d'associé. »*
+>
+> — **[Muslim (1218)]**
+
+Autour de lui, les gens disaient leurs propres formules ; il ne leur en refusa aucune, et lui-même s'en tint à la sienne.
 
 ---
 
-## ⛰️ Le Jour d'Arafat : Le Sommet du Hajj
+## 🕋 Autour de la Maison
 
-### La Station sur le Mont de la Miséricorde
+À La Mecque, il touche l'angle de la Pierre, fait les trois premiers tours d'un pas pressé et les quatre suivants en marchant. Puis il se rend à la station d'Abraham et récite : ﴿ Adoptez donc pour lieu de prière, ce lieu où Abraham se tint debout ﴾ [Al-Baqarah : 125]. Il prie deux unités en plaçant la station entre lui et la Maison.
 
-> Le Prophète ﷺ dit : **"Le Hajj, c'est Arafat."**
-> — **Source : Sunan al-Tirmidhi**
+En approchant d'aṣ-Ṣafā, il récite ﴿ AS-Safâ et Al-Marwah sont vraiment parmi les lieux sacrés d'Allah ﴾ [Al-Baqarah : 158] et dit : *« Je commence par ce par quoi Allah a commencé. »* Il monte jusqu'à voir la Maison, se tourne vers la qibla et dit :
 
-### Le Sermon Historique (Khutbat al-Wada')
+> **« لاَ إِلَهَ إِلاَّ اللَّهُ وَحْدَهُ لاَ شَرِيكَ لَهُ لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ وَهُوَ عَلَى كَلِّ شَىْءٍ قَدِيرٌ لاَ إِلَهَ إِلاَّ اللَّهُ وَحْدَهُ أَنْجَزَ وَعْدَهُ وَنَصَرَ عَبْدَهُ وَهَزَمَ الأَحْزَابَ وَحْدَهُ »**
+>
+> *« Il n'y a de divinité qu'Allah, Seul, sans associé. À Lui la royauté, à Lui la louange, et Il est capable de toute chose. Il n'y a de divinité qu'Allah, Seul. Il a tenu Sa promesse, secouru Son serviteur, et mis en déroute, Lui seul, les coalisés. »*
+>
+> — **[Muslim (1218)]**
 
-Le 9 Dhul-Hijja, le Prophète ﷺ monta sur sa chamelle al-Qaswa' et délivra le sermon le plus important de l'histoire humaine.
+### « Pour toujours »
 
-> 📜 **Scène** :
-> 
-> Plus de 100 000 personnes se tenaient en silence.
-> 
-> Rabi'a ibn Umayya répétait les paroles du Prophète ﷺ pour que tous entendent.
-> 
-> Le ciel était clair, le soleil déclinait vers l'horizon.
-> 
-> Le Prophète ﷺ commença...
-> 
-> — **Source : Sahih Muslim**
+Au dernier passage sur al-Marwa, il annonce : ceux qui n'ont pas amené d'animal à sacrifier doivent sortir de l'état de sacralisation et faire de leur venue une *'umra*. Surāqa ibn Mālik se lève : *« Ô Messager d'Allah, est-ce pour cette année seulement, ou pour toujours ? »* Le Prophète ﷺ entrecroise les doigts d'une main dans ceux de l'autre :
+
+> **« دَخَلَتِ الْعُمْرَةُ فِي الْحَجِّ - مَرَّتَيْنِ - لاَ بَلْ لأَبَدٍ أَبَدٍ »**
+>
+> *« La 'umra est entrée dans le pèlerinage (il le dit deux fois). Non, pour toujours et à jamais ! »*
+>
+> — **[Muslim (1218)]**
+
+### 'Alī et Fāṭima
+
+'Alī arrive du Yémen avec des chameaux pour le sacrifice. Il trouve Fāṭima sortie de l'état de sacralisation, vêtue d'habits teints, les yeux maquillés de khôl. Il le lui reproche ; elle répond : *« C'est mon père qui me l'a ordonné. »* 'Alī va trouver le Prophète ﷺ pour se plaindre d'elle. *« Elle a dit vrai, elle a dit vrai »*, répond le Prophète ﷺ (Muslim 1218).
 
 ---
 
-## 📜 Le Sermon du Pèlerinage d'Adieu
+## ⛰️ Le Jour de 'Arafa
 
-### Introduction
+Le jour de la *tarwiya*, tous partent pour Minā. Le lendemain, au lever du soleil, le Prophète ﷺ se met en route. Quraysh ne doutait pas qu'il s'arrêterait à al-Mash'ar al-Ḥarām, comme Quraysh le faisait au temps de l'ignorance, à l'écart des autres. Il passa outre et alla jusqu'à 'Arafa, où une tente l'attendait à Namira. Quand le soleil eut décliné, il fit seller al-Qaṣwā', descendit au fond de la vallée, et s'adressa aux gens (Muslim 1218).
 
-> **"Ô gens ! Écoutez bien ce que je vais vous dire, car je ne sais pas si je vous rencontrerai encore après cette année, en ce lieu."**
+### Le sang et les biens sont sacrés
 
-### La Sacralité de la Vie et des Biens
+> **« إِنَّ دِمَاءَكُمْ وَأَمْوَالَكُمْ حَرَامٌ عَلَيْكُمْ كَحُرْمَةِ يَوْمِكُمْ هَذَا فِي شَهْرِكُمْ هَذَا فِي بَلَدِكُمْ هَذَا »**
+>
+> *« Votre sang et vos biens vous sont sacrés, comme est sacré ce jour-ci, en ce mois-ci, dans cette cité-ci. »*
+>
+> — **[Muslim (1218)]**
 
-> **"Ô gens !**
-> 
-> **Votre sang, vos biens et votre honneur sont sacrés, comme est sacré ce jour-ci, en ce mois-ci, dans cette cité-ci.**
-> 
-> **Vous rencontrerez votre Seigneur et Il vous interrogera sur vos actes.**
-> 
-> **Ne retournez pas après moi à l'égarement, vous entre-tuant les uns les autres !"**
+### L'ignorance sous ses pieds
 
-### L'Abolition des Pratiques Préislamiques
+> **« أَلاَ كُلُّ شَىْءٍ مِنْ أَمْرِ الْجَاهِلِيَّةِ تَحْتَ قَدَمَىَّ مَوْضُوعٌ وَدِمَاءُ الْجَاهِلِيَّةِ مَوْضُوعَةٌ وَإِنَّ أَوَّلَ دَمٍ أَضَعُ مِنْ دِمَائِنَا دَمُ ابْنِ رَبِيعَةَ بْنِ الْحَارِثِ كَانَ مُسْتَرْضِعًا فِي بَنِي سَعْدٍ فَقَتَلَتْهُ هُذَيْلٌ وَرِبَا الْجَاهِلِيَّةِ مَوْضُوعٌ وَأَوَّلُ رِبًا أَضَعُ رِبَانَا رِبَا عَبَّاسِ بْنِ عَبْدِ الْمُطَّلِبِ فَإِنَّهُ مَوْضُوعٌ كُلُّهُ »**
+>
+> *« Toute chose de l'époque de l'ignorance est posée sous mes pieds, abolie. Le sang versé au temps de l'ignorance est aboli, et le premier sang que j'abolis parmi les nôtres est celui d'Ibn Rabī'a ibn al-Ḥārith, qui était en nourrice chez les Banū Sa'd et que les Hudhayl tuèrent. L'usure de l'époque de l'ignorance est abolie, et la première usure que j'abolis est la nôtre, l'usure d'al-'Abbās ibn 'Abd al-Muṭṭalib : elle est abolie tout entière. »*
+>
+> — **[Muslim (1218)]**
 
-> **"Toute pratique de la Jahiliyya (ignorance préislamique) est abolie sous mes pieds !**
-> 
-> **L'usure de la Jahiliyya est abolie. La première usure que j'abolis est celle de mon oncle al-'Abbas ibn 'Abd al-Muttalib.**
-> 
-> **Le sang de la Jahiliyya est aboli. Le premier sang que j'abolis est celui d'Ibn Rabi'a ibn al-Harith."**
+Il commence par les siens : le sang d'un enfant de sa famille, les créances de son propre oncle.
 
-### L'Égalité des Races
+### Les femmes
 
-> **"Ô gens !**
-> 
-> **Votre Seigneur est Un, et votre père est un (Adam).**
-> 
-> **Pas de supériorité de l'Arabe sur le non-Arabe, ni du non-Arabe sur l'Arabe.**
-> 
-> **Ni du rouge sur le noir, ni du noir sur le rouge.**
-> 
-> **Si ce n'est par la piété (taqwa) !**
-> 
-> **Le plus noble d'entre vous auprès d'Allah est le plus pieux."**
+> **« فَاتَّقُوا اللَّهَ فِي النِّسَاءِ فَإِنَّكُمْ أَخَذْتُمُوهُنَّ بِأَمَانِ اللَّهِ وَاسْتَحْلَلْتُمْ فُرُوجَهُنَّ بِكَلِمَةِ اللَّهِ »**
+>
+> *« Craignez Allah au sujet des femmes : vous les avez prises sous la garantie d'Allah, et elles vous sont devenues licites par la parole d'Allah. »*
+>
+> — **[Muslim (1218)]**
 
-### Les Droits des Femmes
-
-> **"Ô gens !**
-> 
-> **Vous avez des droits sur vos femmes, et elles ont des droits sur vous.**
-> 
-> **Votre droit sur elles : qu'elles ne laissent entrer dans votre lit personne que vous n'aimez pas.**
-> 
-> **Leur droit sur vous : que vous les nourrissiez et les habilliez convenablement.**
-> 
-> **Traitez bien les femmes, car elles sont chez vous comme des prisonnières. Elles ne possèdent rien par elles-mêmes.**
-> 
-> **Craignez Allah concernant les femmes ! Je vous recommande de bien les traiter !"**
+Puis il énonce les droits de chacun des époux, et dit des épouses : *« Elles ont droit, de votre part, à leur subsistance et à leur habillement, selon l'usage. »* (Muslim 1218)
 
 ### Le Livre d'Allah
 
-> **"Ô gens !**
-> 
-> **Je vous ai laissé ce par quoi, si vous vous y accrochez, vous ne vous égarerez jamais : le Livre d'Allah."**
+> **« وَقَدْ تَرَكْتُ فِيكُمْ مَا لَنْ تَضِلُّوا بَعْدَهُ إِنِ اعْتَصَمْتُمْ بِهِ كِتَابَ اللَّهِ »**
+>
+> *« Je laisse parmi vous ce après quoi vous ne vous égarerez jamais, si vous vous y attachez : le Livre d'Allah. »*
+>
+> — **[Muslim (1218)]**
 
-### La Question Finale
+### « Ô Allah, sois témoin »
 
-> **"Ô gens ! On vous interrogera sur moi. Que direz-vous ?"**
-> 
-> Ils répondirent : **"Nous témoignons que tu as transmis le message, accompli la mission et conseillé la communauté !"**
-> 
-> Alors, le Prophète ﷺ leva son index vers le ciel, puis le pointa vers les gens, disant :
-> 
-> **"اللَّهُمَّ اشْهَدْ، اللَّهُمَّ اشْهَدْ، اللَّهُمَّ اشْهَدْ"**
-> 
-> **"Ô Allah, sois témoin ! Ô Allah, sois témoin ! Ô Allah, sois témoin !"**
-> 
-> — **Source : Sahih Muslim**
+> **« وَأَنْتُمْ تُسْأَلُونَ عَنِّي فَمَا أَنْتُمْ قَائِلُونَ. قَالُوا نَشْهَدُ أَنَّكَ قَدْ بَلَّغْتَ وَأَدَّيْتَ وَنَصَحْتَ. فَقَالَ بِإِصْبَعِهِ السَّبَّابَةِ يَرْفَعُهَا إِلَى السَّمَاءِ وَيَنْكُتُهَا إِلَى النَّاسِ اللَّهُمَّ اشْهَدِ اللَّهُمَّ اشْهَدْ »**
+>
+> *« "Et vous, on vous interrogera sur moi : que direz-vous ?" Ils dirent : "Nous témoignons que tu as transmis, que tu t'es acquitté [de ta mission] et que tu as bien conseillé." Alors, levant l'index vers le ciel puis l'abaissant vers les gens, il dit : "Ô Allah, sois témoin ! Ô Allah, sois témoin !" »*
+>
+> — **[Muslim (1218)]**
 
----
+Il le dit trois fois. Puis il fit prier le ẓuhr et l'aṣr, l'un après l'autre, et se tint debout, tourné vers la qibla, sur sa chamelle, près des rochers, jusqu'au coucher du soleil (Muslim 1218).
 
-## 🌅 La Révélation Finale
+### « Le pèlerinage, c'est 'Arafa »
 
-### Le Verset de l'Achèvement
+Des gens du Najd vinrent lui demander, à 'Arafa, comment faire le pèlerinage. Il fit crier par un homme :
 
-> 📜 **Scène** :
-> 
-> Ce jour-là, à Arafat, descendit le dernier verset révélé concernant le halal et le haram :
-> 
+> **« الْحَجُّ عَرَفَةُ مَنْ جَاءَ لَيْلَةَ جَمْعٍ قَبْلَ طُلُوعِ الْفَجْرِ فَقَدْ أَدْرَكَ الْحَجَّ »**
+>
+> *« Le pèlerinage, c'est 'Arafa. Celui qui arrive la nuit de Jam' [Muzdalifa] avant l'aube a accompli le pèlerinage. »*
+>
+> — **[At-Tirmidhi (889) et Abu Dawud (1949), authentifié par al-Albānī]**
+
+### Le verset de l'achèvement
+
+Des années plus tard, un juif dit à 'Umar : *« Commandeur des croyants, il y a dans votre Livre un verset que vous récitez ; s'il était descendu sur nous, les juifs, nous aurions fait de ce jour une fête. »* — *« Lequel ? »* — Il récita :
+
 > **﴿ الْيَوْمَ أَكْمَلْتُ لَكُمْ دِينَكُمْ وَأَتْمَمْتُ عَلَيْكُمْ نِعْمَتِي وَرَضِيتُ لَكُمُ الْإِسْلَامَ دِينًا ﴾**
-> 
-> **"Aujourd'hui, J'ai parachevé pour vous votre religion, J'ai accompli sur vous Mon bienfait, et J'agrée l'Islam comme religion pour vous."**
-> — **[Al-Ma'ida : 3]**
-> 
-> — **Source : Sahih al-Bukhari**
+>
+> *« Aujourd'hui, J'ai parachevé pour vous votre religion, et accompli sur vous Mon bienfait. Et J'agrée l'Islam comme religion pour vous. »*
+>
+> — **[Al-Ma'idah : 3]**
 
-### La Réaction de 'Umar
-
-> 📜 **Scène** :
-> 
-> Quand ce verset fut révélé, 'Umar ibn al-Khattab pleura.
-> 
-> On lui demanda : "Qu'est-ce qui te fait pleurer ?"
-> 
-> Il répondit : **"Ce qui suit la perfection, c'est la diminution."**
-> 
-> Il avait compris que ce verset annonçait la fin de la mission prophétique.
-> 
-> — **Source : Sahih al-Bukhari**
-
-### Témoignage d'un Juif
-
-> 📜 **Scène** :
-> 
-> Un juif dit à 'Umar après la mort du Prophète ﷺ :
-> 
-> **"Ô Commandeur des Croyants ! Il y a un verset dans votre Livre que vous récitez. S'il avait été révélé à nous, les Juifs, nous aurions fait de ce jour une fête."**
-> 
-> 'Umar demanda : "Lequel ?"
-> 
-> Il répondit : **"Aujourd'hui, J'ai parachevé pour vous votre religion..."**
-> 
-> 'Umar dit : **"Je connais le jour et le lieu où il a été révélé. C'était un vendredi, et nous étions à Arafat avec le Messager d'Allah ﷺ. Et c'est une double fête pour nous !"**
-> 
-> — **Source : Sahih al-Bukhari**
+'Umar répondit : *« Nous connaissons ce jour et le lieu où il est descendu sur le Prophète ﷺ : il se tenait debout à 'Arafa, un vendredi. »* (al-Bukhārī 45 ; Muslim 3017)
 
 ---
 
-## 🌙 Les Jours de Mina
+## 🌙 De Muzdalifa à Minā
 
-### Le Sacrifice
+### « Le calme ! »
 
-Le 10 Dhul-Hijja (Jour du Sacrifice), le Prophète ﷺ :
+Le soleil couché, il quitte 'Arafa, Usāma en croupe derrière lui. Il tire si fort la bride d'al-Qaṣwā' que la tête de la chamelle touche le pommeau de la selle, et de la main droite il fait signe aux gens :
 
-| Acte | Détail |
-|------|--------|
-| Lapidation | Jeta 7 pierres sur Jamrat al-'Aqaba |
-| Sacrifice | Sacrifia 100 chameaux de sa main (63 lui-même, 37 par 'Ali) |
-| Rasage | Se fit raser la tête, donna ses cheveux aux Compagnons |
-| Tawaf al-Ifada | Fit le Tawaf de l'Accomplissement |
+> **« أَيُّهَا النَّاسُ السَّكِينَةَ السَّكِينَةَ »**
+>
+> *« Ô gens, le calme ! Le calme ! »*
+>
+> — **[Muslim (1218)]**
 
-### Les Dernières Instructions
+À Muzdalifa, il prie le maghrib et l'ishā', puis s'allonge jusqu'à l'aube. Au matin, il invoque Allah à al-Mash'ar al-Ḥarām jusqu'à ce qu'il fasse grand jour, puis repart, al-Faḍl ibn 'Abbās en croupe. Des femmes passent ; al-Faḍl se met à les regarder. Le Prophète ﷺ pose la main sur son visage ; al-Faḍl tourne la tête de l'autre côté pour regarder encore ; le Prophète ﷺ passe la main de l'autre côté et lui détourne le visage (Muslim 1218).
 
-> 📜 **Scène** :
-> 
-> Pendant les jours de Mina, le Prophète ﷺ répéta plusieurs fois :
-> 
-> **"Que celui qui est présent informe celui qui est absent. Car peut-être celui qui est informé comprendra mieux que celui qui a entendu directement."**
-> 
-> Et il dit : **"Apprenez de moi vos rites, car je ne sais pas si je ferai le Hajj après cette année."**
-> 
-> — **Source : Sahih Muslim**
+### « Prenez de moi vos rites »
 
----
+Il lance sept petits cailloux sur la stèle, en disant *Allāhu akbar* à chacun. Jābir l'entend dire, du haut de sa monture :
 
-## 📊 Tableau Récapitulatif du Sermon
+> **« لِتَأْخُذُوا مَنَاسِكَكُمْ فَإِنِّي لاَ أَدْرِي لَعَلِّي لاَ أَحُجُّ بَعْدَ حَجَّتِي هَذِهِ »**
+>
+> *« Prenez [de moi] vos rites, car je ne sais pas : peut-être ne ferai-je plus de pèlerinage après celui-ci. »*
+>
+> — **[Muslim (1297)]**
 
-| Thème | Message clé |
-|-------|-------------|
-| **Sacralité** | Sang, biens et honneur sont sacrés |
-| **Jahiliyya** | Pratiques préislamiques abolies |
-| **Égalité** | Pas de supériorité sauf par la piété |
-| **Femmes** | Traiter les femmes avec bonté |
-| **Guidance** | S'accrocher au Coran |
-| **Responsabilité** | Transmettre le message |
+Puis il sacrifie de sa main soixante-trois chameaux, et confie le reste à 'Alī : ils sont cent en tout (Muslim 1218). Il se fait raser la tête, le côté droit puis le gauche, et fait distribuer ses cheveux aux gens (Muslim 1305).
 
----
+### Le sermon du jour du sacrifice
 
-## 💎 Leçons du Pèlerinage d'Adieu
+Abū Bakra raconte : *« Il nous demanda : "Savez-vous quel jour nous sommes ?" Nous dîmes : "Allah et Son Messager savent mieux." Il se tut si longtemps que nous pensâmes qu'il allait lui donner un autre nom. »* Il fit de même pour le mois, puis pour la cité, avant de rappeler que le sang et les biens sont sacrés comme ce jour, ce mois et cette cité. Puis :
 
-### Première Leçon : Le Testament d'un Leader
+> **« أَلاَ هَلْ بَلَّغْتُ. قَالُوا نَعَمْ. قَالَ اللَّهُمَّ اشْهَدْ، فَلْيُبَلِّغِ الشَّاهِدُ الْغَائِبَ، فَرُبَّ مُبَلَّغٍ أَوْعَى مِنْ سَامِعٍ، فَلاَ تَرْجِعُوا بَعْدِي كُفَّارًا يَضْرِبُ بَعْضُكُمْ رِقَابَ بَعْضٍ »**
+>
+> *« "N'ai-je pas transmis ?" Ils dirent : "Si." Il dit : "Ô Allah, sois témoin. Que celui qui est présent transmette à celui qui est absent : il se peut que celui à qui l'on transmet comprenne mieux que celui qui a entendu. Ne redevenez pas, après moi, des mécréants qui se frappent les nuques les uns les autres." »*
+>
+> — **[Al-Bukhari (1741)]**
 
-Le Prophète ﷺ savait que c'était ses derniers moments. Il a transmis l'essentiel.
+### Ni Arabe ni non-Arabe
 
-### Deuxième Leçon : L'Égalité Absolue
+Au milieu des jours de Tashrīq, un Compagnon l'entend dire :
 
-En ihram, tous égaux. Riches et pauvres, Arabes et non-Arabes, esclaves et libres — tous en blanc, tous humbles.
+> **« أَلَا إِنَّ رَبَّكُمْ وَاحِدٌ، وَإِنَّ أَبَاكُمْ وَاحِدٌ، أَلَا لَا فَضْلَ لِعَرَبِيٍّ عَلَى عَجَمِيٍّ، وَلَا لِعَجَمِيٍّ عَلَى عَرَبِيٍّ، وَلَا أَحْمَرَ عَلَى أَسْوَدَ، وَلَا أَسْوَدَ عَلَى أَحْمَرَ، إِلَّا بِالتَّقْوَى »**
+>
+> *« Votre Seigneur est un, et votre père est un. Un Arabe n'a aucun mérite sur un non-Arabe, ni un non-Arabe sur un Arabe, ni un homme au teint clair sur un noir, ni un noir sur un homme au teint clair, si ce n'est par la piété. »*
+>
+> — **[Ahmad (23489), chaîne authentique selon al-Arna'ūṭ]**
 
-> **"Pas de supériorité de l'Arabe sur le non-Arabe... si ce n'est par la piété !"**
+C'est l'écho du Coran : ﴿ Le plus noble d'entre vous, auprès d'Allah, est le plus pieux ﴾ [Al-Hujurat : 13].
 
-### Troisième Leçon : La Sacralité de la Vie Humaine
+### À Zamzam
 
-> **"Votre sang, vos biens et votre honneur sont sacrés."**
-
-L'Islam place la vie humaine au sommet des priorités.
-
-### Quatrième Leçon : La Protection des Femmes
-
-Dans une société où les femmes étaient enterrées vivantes, le Prophète ﷺ conclut en rappelant leurs droits.
-
-### Cinquième Leçon : Le Coran comme Guide Éternel
-
-> **"Je vous ai laissé ce par quoi vous ne vous égarerez jamais : le Livre d'Allah."**
-
-Le Coran reste la source de guidance jusqu'à la fin des temps.
-
-### Sixième Leçon : La Responsabilité de Transmettre
-
-> **"Que celui qui est présent informe celui qui est absent."**
-
-Chaque musulman est responsable de transmettre le message.
+Revenu à la Maison pour la circumambulation, il trouve les Banū 'Abd al-Muṭṭalib en train de puiser l'eau de Zamzam pour les pèlerins : *« Puisez, Banū 'Abd al-Muṭṭalib ! Si je ne craignais que les gens ne vous enlèvent votre charge, je puiserais avec vous. »* Ils lui tendent un seau, et il boit (Muslim 1218).
 
 ---
 
-## 🔮 Pourquoi "Pèlerinage d'Adieu" ?
+## 🔮 Pourquoi « d'Adieu » ?
 
-Le Prophète ﷺ laissa des indices tout au long du Hajj :
+Ibn 'Umar fait cet aveu :
 
-| Parole | Signification |
-|--------|---------------|
-| "Je ne sais pas si je vous rencontrerai après cette année" | Annonce voilée de sa mort |
-| "Apprenez de moi vos rites" | Transmission finale des enseignements |
-| "Ai-je transmis le message ?" | Clôture de la mission prophétique |
-| Sourate An-Nasr | Annonce de la fin |
+> **« كُنَّا نَتَحَدَّثُ بِحَجَّةِ الْوَدَاعِ وَالنَّبِيُّ ﷺ بَيْنَ أَظْهُرِنَا، وَلاَ نَدْرِي مَا حَجَّةُ الْوَدَاعِ »**
+>
+> *« Nous parlions du pèlerinage d'adieu alors que le Prophète ﷺ était parmi nous, et nous ne savions pas ce qu'était le pèlerinage d'adieu. »*
+>
+> — **[Al-Bukhari (4402)]**
 
----
-
-## 💡 Résumé de la Leçon
-
-| Événement | Importance |
-|-----------|------------|
-| Le Sermon d'Arafat | Testament final à l'humanité |
-| "Aujourd'hui J'ai parachevé votre religion" | La révélation est complète |
-| "Ô Allah, sois témoin !" | Le message a été transmis |
-| L'égalité proclamée | Fondement de la fraternité islamique |
-| Les droits des femmes | Protection dans une société patriarcale |
+Les signes étaient là : *« peut-être ne ferai-je plus de pèlerinage après celui-ci »*, *« Ô Allah, sois témoin »*, le verset de l'achèvement. Ils ne les comprirent que plus tard.
 
 ---
 
-## 📖 Sources de cette leçon
+## 📚 Ce que le Pèlerinage d'Adieu Nous Apprend
 
-- Sahih al-Bukhari
-- Sahih Muslim (surtout le Hadith de Jabir)
-- Sunan al-Tirmidhi
-- Musnad Ahmad
-- Al-Bayhaqi
+| Leçon | Le texte |
+|-------|----------|
+| 👣 **Suivre son exemple** | *« Tout ce qu'il faisait, nous le faisions »* (Muslim 1218) ; *« Prenez de moi vos rites »* (Muslim 1297) |
+| 🩸 **Le sang et les biens sont sacrés** | *« comme est sacré ce jour-ci, en ce mois-ci, dans cette cité-ci »* (Muslim 1218) |
+| ⚖️ **Commencer par soi** | Le premier sang et la première usure abolis sont ceux de sa propre famille (Muslim 1218) |
+| 🤲 **Craindre Allah au sujet des femmes** | *« vous les avez prises sous la garantie d'Allah »* (Muslim 1218) |
+| 🌍 **Aucune supériorité sinon par la piété** | ﴿ Le plus noble d'entre vous, auprès d'Allah, est le plus pieux ﴾ [Al-Hujurat : 13] |
+| 📣 **Transmettre** | *« Que celui qui est présent transmette à celui qui est absent »* (al-Bukhārī 1741) |
 
 ---
 
-> **والله الموفق والهادي إلى سواء السبيل**
+## 💭 Réflexion
+
+Une foule à perte de vue, et au milieu d'elle un homme qui calme sa chamelle, détourne le regard d'un jeune homme, donne raison à Fāṭima devant 'Alī, renonce à puiser l'eau pour que la foule n'enlève pas leur charge aux siens. Ce pèlerinage n'a pas seulement enseigné des rites : il a montré une manière d'être. *« Que celui qui est présent transmette à celui qui est absent »* : ce que vous venez de lire vous a été transmis. À qui le transmettrez-vous ?
+
+---
+
+## 📚 Sources et Références
+
+| Ouvrage | Auteur |
+|---------|--------|
+| **Sahih Al-Bukhari** — n° 45, 1539, 1545, 1741 et 4402 | Imam Al-Bukhari |
+| **Sahih Muslim** — n° 1218, 1297, 1305 et 3017 | Imam Muslim |
+| **Jami' at-Tirmidhi** — n° 889 ; **Sunan Abi Dawud** — n° 1949 | At-Tirmidhi ; Abu Dawud |
+| **Musnad Ahmad** — n° 23489 | Imam Ahmad |
+| **Sharḥ Ṣaḥīḥ Muslim** | An-Nawawī |
+
+---
+
+**والله أعلم**
 `
