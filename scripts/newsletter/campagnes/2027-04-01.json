@@ -1,0 +1,182 @@
+{
+  "id": "2027-04-01",
+  "cours": "mustalah-hadith",
+  "palette": "bordeaux",
+  "sources": [
+    "Verset : Al-Hujurât 6 (mustalah/005, cité par Muslim dans l'introduction de son Ṣaḥīḥ)",
+    "Hadith encadré : Introduction du Ṣaḥīḥ de Muslim, n° 5 (Abū Hurayra) — texte relu dans Shamela 1727, t. 1 p. 10 (mustalah/005)",
+    "Q1 : al-Bukhârî 6245 et 2062 (mustalah/005) ; Q2 : « Demande la source » (mustalah/006) ; Q3 : Muslim 223 (mustalah/005 et 006) ; Q4 : mustalah/006, FAQ Q2 (celui qui transmet sans savoir)",
+    "Ton : on n'accuse pas le lecteur d'avoir partagé de faux hadiths ; on donne le réflexe.",
+    "Textes vérifiés le 09/12/2026 : hadiths dans le corpus fawazahmed0 (numérotation 'Abd al-Bâqî pour Muslim), versets via api.alquran.cloud (quran-simple, Hamidullah, Sahih International) ; traductions françaises reprises des leçons."
+  ],
+  "fr": {
+    "objet": "1er avril : et si on vérifiait aussi les hadiths ? 🔎",
+    "preheader": "Un réflexe simple avant de partager un hadith, et quelques minutes pour apprendre à le vérifier.",
+    "badge": "🔎 1er avril · le jour des fausses nouvelles",
+    "verset": {
+      "texte": "﴿ يَا أَيُّهَا الَّذِينَ آمَنُوا إِنْ جَاءَكُمْ فَاسِقٌ بِنَبَإٍ فَتَبَيَّنُوا ﴾",
+      "source": "« Ô vous qui avez cru ! Si un pervers vous apporte une nouvelle, voyez bien clair. » — Al-Hujurât, 6",
+      "taille": 24
+    },
+    "titre": [
+      "Aujourd'hui, on se méfie des fausses infos…",
+      "et si on apprenait à vérifier les hadiths ?"
+    ],
+    "sousTitre": [
+      "Les savants ont bâti toute une science pour cela.",
+      "Quelques réflexes suffisent pour commencer."
+    ],
+    "bouton": "Apprendre à vérifier un hadith →",
+    "etiquettes": "Hadith · Vérification · Sources · Mustalah · TahaLearn",
+    "hadith": {
+      "intro": "Le Prophète ﷺ a dit :",
+      "texte": "كَفَى بِالْمَرْءِ كَذِبًا أَنْ يُحَدِّثَ بِكُلِّ مَا سَمِعَ",
+      "traduction": "« Il suffit comme mensonge à quelqu'un de rapporter tout ce qu'il entend. »",
+      "source": "Introduction du Ṣaḥīḥ de Muslim (5)"
+    },
+    "questions": [
+      {
+        "q": "Même 'Umar vérifiait-il ?",
+        "r": "Oui : quand Abū Mūsā lui rapporta un hadith, 'Umar demanda un témoin ; Abū Sa'īd confirma (al-Bukhârî). Et 'Umar dit avec humilité : « Le commerce dans les marchés m'en a distrait. » (al-Bukhârî)"
+      },
+      {
+        "q": "Quel est le premier réflexe ?",
+        "r": "Demander la source : al-Bukhârî ? Muslim ? Quel numéro ? Le cours te montre où chercher la réponse."
+      },
+      {
+        "q": "Une phrase célèbre est-elle forcément un hadith ?",
+        "r": "Pas toujours. « La propreté fait partie de la foi » n'est pas établie ainsi ; ce qui est authentique est encore plus beau : « La purification est la moitié de la foi » (Muslim)."
+      },
+      {
+        "q": "Et si on a déjà partagé sans savoir ?",
+        "r": "Celui qui transmet sans savoir n'est pas comme le menteur délibéré : il vérifie, et corrige quand il apprend la vérité. Le cours t'explique comment."
+      },
+      {
+        "q": "Et toi… quel réflexe adopteras-tu avant de partager un hadith ?",
+        "r": "Une question simple : « Quelle source ? » Puis quelques minutes pour vérifier."
+      }
+    ],
+    "partage": {
+      "intro": "Un groupe WhatsApp où circulent beaucoup de « hadiths » ? Un ami qui aime partager des rappels ?",
+      "fort": "Ce rappel peut aider tout le groupe à prendre le bon réflexe.",
+      "whatsapp": "🔎 Avant de partager un hadith…\n\nLe Prophète ﷺ a dit : « Il suffit comme mensonge à quelqu'un de rapporter tout ce qu'il entend. » (Introduction du Ṣaḥīḥ de Muslim)\n\nPrenons le réflexe de vérifier la source 🤍\n\nLe cours :",
+      "emailObjet": "Vérifier un hadith avant de le partager",
+      "emailCorps": "Salam, j'ai trouvé ce cours qui apprend à vérifier un hadith avant de le partager, très utile :"
+    },
+    "conclusion": "Vérifier avant de partager, c'est aussi aimer le Prophète ﷺ.",
+    "boutonFinal": "Je vérifie mes sources →"
+  },
+  "ar": {
+    "objet": "الأول من أبريل: لنتثبّت من الأحاديث أيضًا 🔎",
+    "preheader": "عادةٌ بسيطة قبل نشر حديث، ودقائق لتتعلّم كيف تتحقّق منه.",
+    "badge": "🔎 الأول من أبريل · يوم الأخبار الكاذبة",
+    "verset": {
+      "texte": "﴿ يَا أَيُّهَا الَّذِينَ آمَنُوا إِنْ جَاءَكُمْ فَاسِقٌ بِنَبَإٍ فَتَبَيَّنُوا ﴾",
+      "source": "[الحجرات: 6]",
+      "taille": 24
+    },
+    "titre": [
+      "اليوم نحذر من الأخبار الكاذبة…",
+      "فماذا لو تعلّمنا التثبّت من الأحاديث؟"
+    ],
+    "sousTitre": [
+      "بنى العلماء لذلك علمًا كاملًا.",
+      "وتكفي بعض العادات للبداية."
+    ],
+    "bouton": "تعلّم كيف تتحقّق من الحديث ←",
+    "etiquettes": "الحديث · التثبّت · المصادر · المصطلح · TahaLearn",
+    "hadith": {
+      "intro": "قال النبي ﷺ:",
+      "texte": "كَفَى بِالْمَرْءِ كَذِبًا أَنْ يُحَدِّثَ بِكُلِّ مَا سَمِعَ",
+      "source": "[مقدمة صحيح مسلم: 5]"
+    },
+    "questions": [
+      {
+        "q": "هل كان عمر يتثبّت؟",
+        "r": "نعم، لمّا حدّثه أبو موسى بحديث طلب شاهدًا، فشهد أبو سعيد (رواه البخاري). وقال عمر متواضعًا: «أَلْهَانِي الصَّفْقُ بِالأَسْوَاقِ» (رواه البخاري)."
+      },
+      {
+        "q": "ما أول ما تفعله؟",
+        "r": "أن تسأل عن المصدر: البخاري؟ مسلم؟ وما رقمه؟ والدورة تدلّك على مواضع البحث."
+      },
+      {
+        "q": "هل كل عبارة مشهورة حديث؟",
+        "r": "ليس دائمًا. «النظافة من الإيمان» لا تثبت بهذا اللفظ، والثابت أجمل: «الطُّهُورُ شَطْرُ الإِيمَانِ» (رواه مسلم)."
+      },
+      {
+        "q": "وإن كنتَ نشرتَ دون علم؟",
+        "r": "من نقل دون علم ليس كالكاذب المتعمّد، لكنه يتثبّت ويصحّح إذا عرف الحق. والدورة تشرح لك الطريقة."
+      },
+      {
+        "q": "وأنت… ما العادة التي ستلتزم بها قبل نشر حديث؟",
+        "r": "سؤالٌ بسيط: «ما المصدر؟» ثم دقائق للتحقّق."
+      }
+    ],
+    "partage": {
+      "intro": "مجموعة واتساب تنتشر فيها «أحاديث» كثيرة؟ أو صديق يحب نشر التذكير؟",
+      "fort": "قد يساعد هذا التذكير المجموعة كلّها على التثبّت.",
+      "whatsapp": "🔎 قبل أن تنشر حديثًا…\n\nقال النبي ﷺ: «كَفَى بِالْمَرْءِ كَذِبًا أَنْ يُحَدِّثَ بِكُلِّ مَا سَمِعَ» (مقدمة صحيح مسلم)\n\nلنتعوّد السؤال عن المصدر 🤍\n\nالدورة:",
+      "emailObjet": "التثبّت من الحديث قبل نشره",
+      "emailCorps": "السلام عليكم، وجدت هذه الدورة التي تعلّم التثبّت من الحديث قبل نشره، مفيدة جدًا:"
+    },
+    "conclusion": "التثبّت قبل النشر من محبة النبي ﷺ.",
+    "boutonFinal": "أتثبّت من المصادر ←"
+  },
+  "en": {
+    "objet": "April 1st: what if we checked hadiths too? 🔎",
+    "preheader": "A simple habit before sharing a hadith, and a few minutes to learn how to check it.",
+    "badge": "🔎 April 1st · the day of fake news",
+    "verset": {
+      "texte": "﴿ يَا أَيُّهَا الَّذِينَ آمَنُوا إِنْ جَاءَكُمْ فَاسِقٌ بِنَبَإٍ فَتَبَيَّنُوا ﴾",
+      "source": "“O you who have believed, if there comes to you a disobedient one with information, investigate.” — Al-Ḥujurāt, 6",
+      "taille": 24
+    },
+    "titre": [
+      "Today, we are wary of fake news…",
+      "what if we learned to check hadiths?"
+    ],
+    "sousTitre": [
+      "Scholars built a whole science for this.",
+      "A few habits are enough to start."
+    ],
+    "bouton": "Learn to check a hadith →",
+    "etiquettes": "Hadith · Verification · Sources · Mustalah · TahaLearn",
+    "hadith": {
+      "intro": "The Prophet ﷺ said:",
+      "texte": "كَفَى بِالْمَرْءِ كَذِبًا أَنْ يُحَدِّثَ بِكُلِّ مَا سَمِعَ",
+      "traduction": "“It is enough of a lie for a person to narrate everything he hears.”",
+      "source": "Introduction to Ṣaḥīḥ Muslim (5)"
+    },
+    "questions": [
+      {
+        "q": "Did even 'Umar check?",
+        "r": "Yes: when Abū Mūsā reported a hadith to him, 'Umar asked for a witness, and Abū Sa'īd confirmed it (al-Bukhārī). And 'Umar said humbly: “Trading in the markets kept me from it.” (al-Bukhārī)"
+      },
+      {
+        "q": "What is the first habit?",
+        "r": "Ask for the source: al-Bukhārī? Muslim? Which number? The course shows you where to find the answer."
+      },
+      {
+        "q": "Is a famous saying always a hadith?",
+        "r": "Not always. “Cleanliness is part of faith” is not established in those words; the authentic text is even more beautiful: “Purification is half of faith” (Muslim)."
+      },
+      {
+        "q": "What if you already shared without knowing?",
+        "r": "Someone who passes something on without knowing is not like a deliberate liar: he checks, and corrects when he learns the truth. The course explains how."
+      },
+      {
+        "q": "And you… what habit will you adopt before sharing a hadith?",
+        "r": "One simple question: “What is the source?” Then a few minutes to check."
+      }
+    ],
+    "partage": {
+      "intro": "A WhatsApp group where lots of “hadiths” circulate? A friend who loves sharing reminders?",
+      "fort": "This reminder could help the whole group adopt the right habit.",
+      "whatsapp": "🔎 Before sharing a hadith…\n\nThe Prophet ﷺ said: “It is enough of a lie for a person to narrate everything he hears.” (Introduction to Ṣaḥīḥ Muslim)\n\nLet's get into the habit of checking the source 🤍\n\nThe course:",
+      "emailObjet": "Checking a hadith before sharing it",
+      "emailCorps": "Salam, I found this course that teaches how to check a hadith before sharing it, very useful:"
+    },
+    "conclusion": "Checking before sharing is also a way of loving the Prophet ﷺ.",
+    "boutonFinal": "I'm checking my sources →"
+  }
+}

@@ -1,0 +1,182 @@
+{
+  "id": "2027-03-05",
+  "cours": "fiqh-siyam",
+  "palette": "ramadan",
+  "sources": [
+    "Verset : Al-Qadr 1-3 (siyam/009)",
+    "Hadith encadré : al-Bukhârî 1901, Muslim 760 (siyam/009)",
+    "Q1 : al-Bukhârî 2017 (« dans les nuits impaires des dix dernières ») ; Q2 : al-Bukhârî 2023 ; Q3 : règle de siyam/009 (le pardon promis à qui la veille, non à qui la reconnaît, al-Bukhârî 1901) ; Q4 : al-Bukhârî 1503, Muslim 984, al-Bukhârî 1509 et 1511 (siyam/010) ; Q5 : Âl 'Imrân 16 (invocation de siyam/009)",
+    "Date : 5 mars 2027 = 26 Ramadan 1448 (Umm al-Qura) : la 27e nuit commence le soir même, d'où « peut-être cette nuit ». Abū Dāwūd 1609 (nourriture pour les pauvres) volontairement non cité.",
+    "Textes vérifiés le 09/12/2026 : hadiths dans le corpus fawazahmed0 (numérotation 'Abd al-Bâqî pour Muslim), versets via api.alquran.cloud (quran-simple, Hamidullah, Sahih International) ; traductions françaises reprises des leçons."
+  ],
+  "fr": {
+    "objet": "Les dernières nuits de Ramadan : une nuit meilleure que mille mois 🌙",
+    "preheader": "La 27e nuit commence peut-être ce soir. Et avant l'Aïd, ta zakat al-fitr.",
+    "badge": "🌙 Les dix dernières nuits",
+    "verset": {
+      "texte": "﴿ إِنَّا أَنْزَلْنَاهُ فِي لَيْلَةِ الْقَدْرِ ۝ وَمَا أَدْرَاكَ مَا لَيْلَةُ الْقَدْرِ ۝ لَيْلَةُ الْقَدْرِ خَيْرٌ مِنْ أَلْفِ شَهْرٍ ﴾",
+      "source": "« Nous l'avons certes fait descendre pendant la nuit d'Al-Qadr. Et qui te dira ce qu'est la nuit d'Al-Qadr ? La nuit d'Al-Qadr est meilleure que mille mois. » — Al-Qadr, 1-3",
+      "taille": 22
+    },
+    "titre": [
+      "Une nuit meilleure que mille mois…",
+      "elle t'attend peut-être cette nuit."
+    ],
+    "sousTitre": [
+      "Les dernières nuits impaires de Ramadan sont là.",
+      "Quelques heures pour Allah, une récompense immense."
+    ],
+    "bouton": "Découvrir Laylat al-Qadr →",
+    "etiquettes": "Laylat al-Qadr · Dix dernières nuits · Zakat al-fitr · Aïd · TahaLearn",
+    "hadith": {
+      "intro": "Le Prophète ﷺ a dit :",
+      "texte": "مَنْ قَامَ لَيْلَةَ الْقَدْرِ إِيمَانًا وَاحْتِسَابًا غُفِرَ لَهُ مَا تَقَدَّمَ مِنْ ذَنْبِهِ",
+      "traduction": "« Quiconque veille Laylat al-Qadr avec foi et espérance de récompense, ses péchés passés lui seront pardonnés. »",
+      "source": "Rapporté par al-Bukhârî (1901) et Muslim (760)"
+    },
+    "questions": [
+      {
+        "q": "Où la chercher ?",
+        "r": "« Cherchez Laylat al-Qadr dans les nuits impaires des dix dernières nuits de Ramadan. » (al-Bukhârî)"
+      },
+      {
+        "q": "Pourquoi sa date exacte nous est-elle cachée ?",
+        "r": "Le Prophète ﷺ sortit pour l'annoncer, puis elle fut levée, et il dit : « peut-être est-ce mieux pour vous » (al-Bukhârî). Chaque nuit devient une chance."
+      },
+      {
+        "q": "Faut-il voir des signes pour en profiter ?",
+        "r": "Non : la promesse est faite à celui qui la veille « avec foi et espérance », pas à celui qui la reconnaît. Prie, invoque, récite, même un peu."
+      },
+      {
+        "q": "Ta zakat al-fitr est-elle prête ?",
+        "r": "Un ṣā' de nourriture par personne, petits et grands (al-Bukhârî, Muslim), à donner avant la prière de l'Aïd. Les Compagnons la donnaient un ou deux jours avant (al-Bukhârî)."
+      },
+      {
+        "q": "Et toi… que demanderas-tu à Allah cette nuit ?",
+        "r": "Prépare ta liste, pour toi et pour ceux que tu aimes. Tu peux commencer par l'invocation du Coran : « Ô notre Seigneur, nous avons la foi ; pardonne-nous donc nos péchés, et protège-nous du châtiment du Feu. » (Âl 'Imrân, 16)"
+      }
+    ],
+    "partage": {
+      "intro": "Un proche qui veut vivre pleinement ces dernières nuits ? Un ami qui cherche Laylat al-Qadr ?",
+      "fort": "Ce rappel peut lui ouvrir une nuit meilleure que mille mois.",
+      "whatsapp": "🌙 Les dernières nuits de Ramadan sont là.\n\nLe Prophète ﷺ a dit : « Quiconque veille Laylat al-Qadr avec foi et espérance de récompense, ses péchés passés lui seront pardonnés. » (al-Bukhârî, Muslim)\n\nCherchons-la ensemble, dans les nuits impaires 🤍\n\nLe cours :",
+      "emailObjet": "Les dernières nuits de Ramadan",
+      "emailCorps": "Salam, voici un beau rappel sur Laylat al-Qadr et la zakat al-fitr, pour bien vivre ces dernières nuits :"
+    },
+    "conclusion": "Qu'Allah nous fasse vivre Laylat al-Qadr et accepte nos prières.",
+    "boutonFinal": "Je vis les dernières nuits →"
+  },
+  "ar": {
+    "objet": "العشر الأواخر: ليلةٌ خيرٌ من ألف شهر 🌙",
+    "preheader": "لعلّ ليلة السابع والعشرين تبدأ الليلة، وقبل العيد زكاة الفطر.",
+    "badge": "🌙 العشر الأواخر",
+    "verset": {
+      "texte": "﴿ إِنَّا أَنْزَلْنَاهُ فِي لَيْلَةِ الْقَدْرِ ۝ وَمَا أَدْرَاكَ مَا لَيْلَةُ الْقَدْرِ ۝ لَيْلَةُ الْقَدْرِ خَيْرٌ مِنْ أَلْفِ شَهْرٍ ﴾",
+      "source": "[القدر: 1-3]",
+      "taille": 22
+    },
+    "titre": [
+      "ليلةٌ خيرٌ من ألف شهر…",
+      "لعلّها تنتظرك الليلة."
+    ],
+    "sousTitre": [
+      "أقبلت ليالي الوتر من العشر الأواخر.",
+      "ساعاتٌ لله، وأجرٌ عظيم."
+    ],
+    "bouton": "اكتشف ليلة القدر ←",
+    "etiquettes": "ليلة القدر · العشر الأواخر · زكاة الفطر · العيد · TahaLearn",
+    "hadith": {
+      "intro": "قال النبي ﷺ:",
+      "texte": "مَنْ قَامَ لَيْلَةَ الْقَدْرِ إِيمَانًا وَاحْتِسَابًا غُفِرَ لَهُ مَا تَقَدَّمَ مِنْ ذَنْبِهِ",
+      "source": "[رواه البخاري: 1901، ومسلم: 760]"
+    },
+    "questions": [
+      {
+        "q": "أين نلتمسها؟",
+        "r": "«تَحَرَّوْا لَيْلَةَ الْقَدْرِ فِي الْوِتْرِ مِنَ الْعَشْرِ الأَوَاخِرِ مِنْ رَمَضَانَ» (رواه البخاري)"
+      },
+      {
+        "q": "لماذا أُخفي تاريخها؟",
+        "r": "خرج النبي ﷺ ليُخبر بها فرُفعت، وقال: «وَعَسَى أَنْ يَكُونَ خَيْرًا لَكُمْ» (رواه البخاري). فكلّ ليلةٍ فرصة."
+      },
+      {
+        "q": "هل يلزم أن ترى علاماتها؟",
+        "r": "لا، الوعد لمن قامها إيمانًا واحتسابًا، لا لمن عرفها. صلِّ وادعُ واقرأ ولو قليلًا."
+      },
+      {
+        "q": "هل أعددتَ زكاة الفطر؟",
+        "r": "صاعٌ من طعام عن كل نفس، صغيرًا وكبيرًا (رواه البخاري ومسلم)، تُؤدّى قبل صلاة العيد، وكان الصحابة يعطونها قبل الفطر بيوم أو يومين (رواه البخاري)."
+      },
+      {
+        "q": "وأنت… ماذا ستسأل الله الليلة؟",
+        "r": "أعدّ قائمتك لك ولمن تحب، وابدأ بدعاء القرآن: ﴿ رَبَّنَا إِنَّنَا آمَنَّا فَاغْفِرْ لَنَا ذُنُوبَنَا وَقِنَا عَذَابَ النَّارِ ﴾ [آل عمران: 16]"
+      }
+    ],
+    "partage": {
+      "intro": "قريبٌ يريد أن يعيش هذه الليالي كاملة؟ أو صديق يتحرّى ليلة القدر؟",
+      "fort": "قد يفتح له هذا التذكير ليلةً خيرًا من ألف شهر.",
+      "whatsapp": "🌙 أقبلت العشر الأواخر.\n\nقال النبي ﷺ: «مَنْ قَامَ لَيْلَةَ الْقَدْرِ إِيمَانًا وَاحْتِسَابًا غُفِرَ لَهُ مَا تَقَدَّمَ مِنْ ذَنْبِهِ» (متفق عليه)\n\nلنتحرّاها معًا في ليالي الوتر 🤍\n\nالدورة:",
+      "emailObjet": "العشر الأواخر من رمضان",
+      "emailCorps": "السلام عليكم، هذا تذكير جميل بليلة القدر وزكاة الفطر، لنعيش هذه الليالي كما ينبغي:"
+    },
+    "conclusion": "نسأل الله أن يبلّغنا ليلة القدر ويتقبّل منّا.",
+    "boutonFinal": "أحيي العشر الأواخر ←"
+  },
+  "en": {
+    "objet": "The last nights of Ramadan: a night better than a thousand months 🌙",
+    "preheader": "The 27th night may begin tonight. And before Eid, your zakat al-fitr.",
+    "badge": "🌙 The last ten nights",
+    "verset": {
+      "texte": "﴿ إِنَّا أَنْزَلْنَاهُ فِي لَيْلَةِ الْقَدْرِ ۝ وَمَا أَدْرَاكَ مَا لَيْلَةُ الْقَدْرِ ۝ لَيْلَةُ الْقَدْرِ خَيْرٌ مِنْ أَلْفِ شَهْرٍ ﴾",
+      "source": "“Indeed, We sent the Qur'an down during the Night of Decree. And what can make you know what is the Night of Decree? The Night of Decree is better than a thousand months.” — Al-Qadr, 1-3",
+      "taille": 22
+    },
+    "titre": [
+      "A night better than a thousand months…",
+      "it may be waiting for you tonight."
+    ],
+    "sousTitre": [
+      "The odd nights of the last ten are here.",
+      "A few hours for Allah, an immense reward."
+    ],
+    "bouton": "Discover Laylat al-Qadr →",
+    "etiquettes": "Laylat al-Qadr · Last ten nights · Zakat al-fitr · Eid · TahaLearn",
+    "hadith": {
+      "intro": "The Prophet ﷺ said:",
+      "texte": "مَنْ قَامَ لَيْلَةَ الْقَدْرِ إِيمَانًا وَاحْتِسَابًا غُفِرَ لَهُ مَا تَقَدَّمَ مِنْ ذَنْبِهِ",
+      "traduction": "“Whoever stands in prayer on Laylat al-Qadr out of faith and seeking its reward, his previous sins will be forgiven.”",
+      "source": "Reported by al-Bukhārī (1901) and Muslim (760)"
+    },
+    "questions": [
+      {
+        "q": "Where should you look for it?",
+        "r": "“Seek Laylat al-Qadr in the odd nights of the last ten nights of Ramadan.” (al-Bukhārī)"
+      },
+      {
+        "q": "Why is its exact date hidden?",
+        "r": "The Prophet ﷺ came out to announce it, then it was lifted, and he said: “perhaps that is better for you” (al-Bukhārī). Every night becomes a chance."
+      },
+      {
+        "q": "Do you need to see signs to benefit from it?",
+        "r": "No: the promise is for whoever stands in it “out of faith and seeking its reward”, not for whoever recognises it. Pray, supplicate, recite, even a little."
+      },
+      {
+        "q": "Is your zakat al-fitr ready?",
+        "r": "One ṣā' of food per person, young and old (al-Bukhārī, Muslim), given before the Eid prayer. The Companions gave it a day or two before (al-Bukhārī)."
+      },
+      {
+        "q": "And you… what will you ask Allah tonight?",
+        "r": "Prepare your list, for yourself and those you love. You can start with the Qur'anic supplication: “Our Lord, indeed we have believed, so forgive us our sins and protect us from the punishment of the Fire.” (Āl 'Imrān, 16)"
+      }
+    ],
+    "partage": {
+      "intro": "Someone close who wants to live these last nights fully? A friend seeking Laylat al-Qadr?",
+      "fort": "This reminder could open for them a night better than a thousand months.",
+      "whatsapp": "🌙 The last nights of Ramadan are here.\n\nThe Prophet ﷺ said: “Whoever stands in prayer on Laylat al-Qadr out of faith and seeking its reward, his previous sins will be forgiven.” (al-Bukhārī, Muslim)\n\nLet's seek it together in the odd nights 🤍\n\nThe course:",
+      "emailObjet": "The last nights of Ramadan",
+      "emailCorps": "Salam, here is a beautiful reminder about Laylat al-Qadr and zakat al-fitr, to live these last nights well:"
+    },
+    "conclusion": "May Allah let us reach Laylat al-Qadr and accept our prayers.",
+    "boutonFinal": "I'm living the last nights →"
+  }
+}

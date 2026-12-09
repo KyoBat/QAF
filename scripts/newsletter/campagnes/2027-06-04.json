@@ -1,0 +1,183 @@
+{
+  "id": "2027-06-04",
+  "cours": "seerah-module-2",
+  "palette": "vert",
+  "sources": [
+    "Verset : At-Tawba 40 (seerah-2/013)",
+    "Hadith encadré : al-Bukhârî 3934 (seerah-2/013)",
+    "Q1 : al-Bukhârî 3905 ; Q2 : al-Bukhârî 3653 ; Q3 : al-Bukhârî 3906 ; Q4 : al-Bukhârî 3925 — tous dans seerah-2/013 ; Q5 : al-Bukhârî 10 (hadith/009)",
+    "P.S. 'Āshūrā' : Muslim 1162 et 1134 (siyam/008). Dates : 1er Muharram 1449 = dimanche 6 juin 2027, 'Āshūrā' = mardi 15 juin (Umm al-Qura ; ±1 jour en France).",
+    "Non cités (retirés du cours) : l'araignée et les colombes, Umm Ma'bad, « ṭala'a al-badru », les bracelets de Chosroès, 'Alī dans le lit.",
+    "Textes vérifiés le 09/12/2026 : hadiths dans le corpus fawazahmed0 (numérotation 'Abd al-Bâqî pour Muslim), versets via api.alquran.cloud (quran-simple, Hamidullah, Sahih International) ; traductions françaises reprises des leçons."
+  ],
+  "fr": {
+    "objet": "Nouvel an hégirien : l'histoire d'un départ 🌙",
+    "preheader": "Le calendrier musulman commence par la Hijra. Et toi, quel nouveau départ cette année ?",
+    "badge": "🌙 1449 · le nouvel an hégirien",
+    "verset": {
+      "texte": "﴿ إِذْ يَقُولُ لِصَاحِبِهِ لَا تَحْزَنْ إِنَّ اللَّهَ مَعَنَا ﴾",
+      "source": "« Quand ils étaient dans la grotte et qu'il disait à son compagnon : « Ne t'afflige pas, car Allah est avec nous. » » — At-Tawba, 40",
+      "taille": 25
+    },
+    "titre": [
+      "Le calendrier musulman ne commence pas par une victoire…",
+      "mais par un départ."
+    ],
+    "sousTitre": [
+      "La Hijra : préparer, partir, et s'en remettre à Allah.",
+      "Une année nouvelle pour un nouveau départ."
+    ],
+    "bouton": "Revivre la Hijra →",
+    "etiquettes": "Hijra · Nouvel an · Muharram · 'Āshūrā' · TahaLearn",
+    "hadith": {
+      "intro": "Sahl ibn Sa'd rapporte que, pour compter les années, les Compagnons ne partirent ni de la révélation ni de la mort du Prophète ﷺ :",
+      "texte": "مَا عَدُّوا مِنْ مَبْعَثِ النَّبِيِّ ﷺ وَلاَ مِنْ وَفَاتِهِ، مَا عَدُّوا إِلاَّ مِنْ مَقْدَمِهِ الْمَدِينَةَ",
+      "traduction": "« Ils ne comptèrent ni à partir de l'envoi du Prophète ﷺ, ni à partir de sa mort : ils ne comptèrent qu'à partir de son arrivée à Médine. »",
+      "source": "Rapporté par al-Bukhârî (3934)"
+    },
+    "questions": [
+      {
+        "q": "Comment ce voyage a-t-il été préparé ?",
+        "r": "Avec soin : deux chamelles nourries pendant quatre mois, un guide engagé, les provisions préparées par Asmā'… puis la confiance en Allah (al-Bukhârî)."
+      },
+      {
+        "q": "Que répondit-il dans la grotte, quand les poursuivants étaient si proches ?",
+        "r": "« Que penses-tu, Abū Bakr, de deux dont Allah est le troisième ? » (al-Bukhârî)"
+      },
+      {
+        "q": "Le poursuivant est-il devenu protecteur ?",
+        "r": "Surāqa partit pour la récompense promise ; il revint en leur offrant des provisions, et le Prophète ﷺ ne lui demanda qu'une chose : « Garde le secret sur nous. » (al-Bukhârî)"
+      },
+      {
+        "q": "Comment Médine l'a-t-elle accueilli ?",
+        "r": "« Je n'ai jamais vu les gens de Médine se réjouir de quelque chose autant qu'ils se réjouirent du Messager d'Allah ﷺ. » (al-Bukhârî)"
+      },
+      {
+        "q": "Et toi… quel nouveau départ prendras-tu cette année, pour Allah ?",
+        "r": "Le Prophète ﷺ a dit : « L'émigré est celui qui délaisse ce qu'Allah a interdit. » (al-Bukhârî) Une habitude à quitter, une autre à commencer."
+      }
+    ],
+    "partage": {
+      "intro": "Un proche qui aime les récits de la Sîra ? Des enfants à qui raconter la Hijra ?",
+      "fort": "Ce rappel peut ouvrir l'année avec une belle histoire.",
+      "whatsapp": "🌙 Nouvel an hégirien !\n\nDans la grotte, le Prophète ﷺ dit à Abū Bakr : « Que penses-tu de deux dont Allah est le troisième ? » (al-Bukhârî)\n\nL'histoire de la Hijra, authentique 🤍\n\nLe cours :",
+      "emailObjet": "Le nouvel an hégirien",
+      "emailCorps": "Salam, pour le nouvel an hégirien, voici le récit authentique de la Hijra :"
+    },
+    "conclusion": "P.S. 'Āshūrā' tombe vers le mardi 15 juin : son jeûne expie l'année passée (Muslim), et la Sunna est d'y joindre le 9 (Muslim).",
+    "boutonFinal": "Je revis la Hijra →"
+  },
+  "ar": {
+    "objet": "رأس السنة الهجرية: قصّة رحيل 🌙",
+    "preheader": "يبدأ التقويم الإسلامي بالهجرة، فما بدايتك الجديدة هذا العام؟",
+    "badge": "🌙 1449 · رأس السنة الهجرية",
+    "verset": {
+      "texte": "﴿ إِذْ يَقُولُ لِصَاحِبِهِ لَا تَحْزَنْ إِنَّ اللَّهَ مَعَنَا ﴾",
+      "source": "[التوبة: 40]",
+      "taille": 25
+    },
+    "titre": [
+      "لا يبدأ التقويم الإسلامي بنصر…",
+      "بل برحيل."
+    ],
+    "sousTitre": [
+      "الهجرة: إعداد، ثم رحيل، ثم توكّل على الله.",
+      "عامٌ جديد لبدايةٍ جديدة."
+    ],
+    "bouton": "عِش الهجرة من جديد ←",
+    "etiquettes": "الهجرة · رأس السنة · محرم · عاشوراء · TahaLearn",
+    "hadith": {
+      "intro": "روى سهل بن سعد أن الصحابة لمّا أرّخوا:",
+      "texte": "مَا عَدُّوا مِنْ مَبْعَثِ النَّبِيِّ ﷺ وَلاَ مِنْ وَفَاتِهِ، مَا عَدُّوا إِلاَّ مِنْ مَقْدَمِهِ الْمَدِينَةَ",
+      "source": "[رواه البخاري: 3934]"
+    },
+    "questions": [
+      {
+        "q": "كيف أُعدّ لهذه الرحلة؟",
+        "r": "بعناية: راحلتان عُلفتا أربعة أشهر، ودليلٌ استُؤجر، وزادٌ أعدّته أسماء… ثم التوكّل على الله (رواه البخاري)."
+      },
+      {
+        "q": "بماذا أجاب في الغار والطلب قريب؟",
+        "r": "«مَا ظَنُّكَ يَا أَبَا بَكْرٍ بِاثْنَيْنِ اللَّهُ ثَالِثُهُمَا» (رواه البخاري)"
+      },
+      {
+        "q": "هل صار الطالب حارسًا؟",
+        "r": "خرج سراقة طمعًا في الجُعل، ثم عرض عليهما الزاد، فلم يسأله النبي ﷺ إلا: «أَخْفِ عَنَّا» (رواه البخاري)."
+      },
+      {
+        "q": "كيف استقبلته المدينة؟",
+        "r": "«فَمَا رَأَيْتُ أَهْلَ الْمَدِينَةِ فَرِحُوا بِشَىْءٍ فَرَحَهُمْ بِرَسُولِ اللَّهِ ﷺ» (رواه البخاري)"
+      },
+      {
+        "q": "وأنت… ما البداية الجديدة التي ستبدؤها هذا العام لله؟",
+        "r": "قال النبي ﷺ: «وَالْمُهَاجِرُ مَنْ هَجَرَ مَا نَهَى اللَّهُ عَنْهُ» (رواه البخاري). عادةٌ تتركها، وأخرى تبدؤها."
+      }
+    ],
+    "partage": {
+      "intro": "قريبٌ يحب قصص السيرة؟ أو أطفال تحكي لهم الهجرة؟",
+      "fort": "قد يفتتح هذا التذكير العام بقصّةٍ جميلة.",
+      "whatsapp": "🌙 عامٌ هجريٌّ جديد!\n\nقال النبي ﷺ لأبي بكر في الغار: «مَا ظَنُّكَ يَا أَبَا بَكْرٍ بِاثْنَيْنِ اللَّهُ ثَالِثُهُمَا» (رواه البخاري)\n\nقصّة الهجرة الثابتة 🤍\n\nالدورة:",
+      "emailObjet": "رأس السنة الهجرية",
+      "emailCorps": "السلام عليكم، بمناسبة رأس السنة الهجرية، إليك قصّة الهجرة الثابتة:"
+    },
+    "conclusion": "تنبيه: عاشوراء يوافق نحو الثلاثاء 15 يونيو، وصيامه يكفّر السنة الماضية (رواه مسلم)، ومن السنّة صيام التاسع معه (رواه مسلم).",
+    "boutonFinal": "أعيش الهجرة ←"
+  },
+  "en": {
+    "objet": "Islamic New Year: the story of a departure 🌙",
+    "preheader": "The Muslim calendar begins with the Hijra. And you, what new start this year?",
+    "badge": "🌙 1449 · the Islamic New Year",
+    "verset": {
+      "texte": "﴿ إِذْ يَقُولُ لِصَاحِبِهِ لَا تَحْزَنْ إِنَّ اللَّهَ مَعَنَا ﴾",
+      "source": "“When they were in the cave and he said to his companion, ‘Do not grieve; indeed Allah is with us.’” — At-Tawbah, 40",
+      "taille": 25
+    },
+    "titre": [
+      "The Muslim calendar does not begin with a victory…",
+      "but with a departure."
+    ],
+    "sousTitre": [
+      "The Hijra: preparing, leaving, and relying on Allah.",
+      "A new year for a new start."
+    ],
+    "bouton": "Relive the Hijra →",
+    "etiquettes": "Hijra · New year · Muharram · 'Ashura · TahaLearn",
+    "hadith": {
+      "intro": "Sahl ibn Sa'd reports that, to count the years, the Companions started neither from the revelation nor from the Prophet's ﷺ death:",
+      "texte": "مَا عَدُّوا مِنْ مَبْعَثِ النَّبِيِّ ﷺ وَلاَ مِنْ وَفَاتِهِ، مَا عَدُّوا إِلاَّ مِنْ مَقْدَمِهِ الْمَدِينَةَ",
+      "traduction": "“They did not count from the Prophet's ﷺ mission, nor from his death: they counted only from his arrival in Madinah.”",
+      "source": "Reported by al-Bukhārī (3934)"
+    },
+    "questions": [
+      {
+        "q": "How was this journey prepared?",
+        "r": "With care: two camels fed for four months, a guide hired, provisions prepared by Asmā'… and then trust in Allah (al-Bukhārī)."
+      },
+      {
+        "q": "What did he say in the cave, when the pursuers were so close?",
+        "r": "“What do you think, Abū Bakr, of two whose third is Allah?” (al-Bukhārī)"
+      },
+      {
+        "q": "Did the pursuer become a protector?",
+        "r": "Surāqa set out for the promised reward; he came back offering them provisions, and the Prophet ﷺ asked him only one thing: “Keep our secret.” (al-Bukhārī)"
+      },
+      {
+        "q": "How did Madinah welcome him?",
+        "r": "“I never saw the people of Madinah rejoice at anything as they rejoiced at the Messenger of Allah ﷺ.” (al-Bukhārī)"
+      },
+      {
+        "q": "And you… what new start will you make this year, for Allah?",
+        "r": "The Prophet ﷺ said: “The emigrant is the one who abandons what Allah has forbidden.” (al-Bukhārī) One habit to leave, another to begin."
+      }
+    ],
+    "partage": {
+      "intro": "Someone close who loves Seerah stories? Children to tell the Hijra to?",
+      "fort": "This reminder could open the year with a beautiful story.",
+      "whatsapp": "🌙 Islamic New Year!\n\nIn the cave, the Prophet ﷺ said to Abū Bakr: “What do you think of two whose third is Allah?” (al-Bukhārī)\n\nThe authentic story of the Hijra 🤍\n\nThe course:",
+      "emailObjet": "The Islamic New Year",
+      "emailCorps": "Salam, for the Islamic New Year, here is the authentic story of the Hijra:"
+    },
+    "conclusion": "P.S. 'Ashura falls around Tuesday 15 June: fasting it expiates the past year (Muslim), and the Sunnah is to add the 9th (Muslim).",
+    "boutonFinal": "I'm reliving the Hijra →"
+  }
+}

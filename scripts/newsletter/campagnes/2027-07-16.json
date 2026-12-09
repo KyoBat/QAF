@@ -1,0 +1,182 @@
+{
+  "id": "2027-07-16",
+  "cours": "fiqh-famille",
+  "palette": "canard",
+  "sources": [
+    "Verset : Ar-Rûm 21 (fiqh-famille/001)",
+    "Hadith encadré : al-Bukhârî 676 (fiqh-famille/001)",
+    "Q1 : al-Bukhârî 5090, Muslim 1466 (fiqh-famille/001 et 002) ; Q2 : al-Bukhârî 5135 (fiqh-famille/001) ; Q3 : al-Bukhârî 3662, Muslim 2384, Muslim 2328 (fiqh-famille/001 et 005) ; Q4 : al-Bukhârî 5199, Al-Baqara 228 (fiqh-famille/005)",
+    "Non cité : « le meilleur d'entre vous est le meilleur envers sa famille » (at-Tirmidhî 3895), on s'en tient aux deux Ṣaḥīḥ dans la campagne.",
+    "Textes vérifiés le 09/12/2026 : hadiths dans le corpus fawazahmed0 (numérotation 'Abd al-Bâqî pour Muslim), versets via api.alquran.cloud (quran-simple, Hamidullah, Sahih International) ; traductions françaises reprises des leçons."
+  ],
+  "fr": {
+    "objet": "Saison des mariages : préparer la fête… et le foyer 💍",
+    "preheader": "La fête dure une journée, le mariage toute une vie. Ce que le Coran et la Sunna nous apprennent pour bien le préparer.",
+    "badge": "💍 Juillet · la saison des mariages",
+    "verset": {
+      "texte": "﴿ وَمِنْ آيَاتِهِ أَنْ خَلَقَ لَكُمْ مِنْ أَنْفُسِكُمْ أَزْوَاجًا لِتَسْكُنُوا إِلَيْهَا وَجَعَلَ بَيْنَكُمْ مَوَدَّةً وَرَحْمَةً ﴾",
+      "source": "« Et parmi Ses signes Il a créé de vous, pour vous, des épouses pour que vous viviez en tranquillité avec elles et Il a mis entre vous de l'affection et de la bonté. » — Ar-Rûm, 21",
+      "taille": 21
+    },
+    "titre": [
+      "Tu prépares la fête avec soin…",
+      "prépare aussi ton mariage avec le cœur."
+    ],
+    "sousTitre": [
+      "Tranquillité, affection et bonté : le projet d'Allah pour le couple.",
+      "Le Prophète ﷺ nous a montré comment le vivre."
+    ],
+    "bouton": "Découvrir le fiqh de la famille →",
+    "etiquettes": "Mariage · Famille · Couple · Sunna · TahaLearn",
+    "hadith": {
+      "intro": "On demanda à 'Āisha ce que faisait le Prophète ﷺ chez lui. Elle répondit :",
+      "texte": "كَانَ يَكُونُ فِي مِهْنَةِ أَهْلِهِ ـ تَعْنِي خِدْمَةَ أَهْلِهِ ـ فَإِذَا حَضَرَتِ الصَّلاَةُ خَرَجَ إِلَى الصَّلاَةِ",
+      "traduction": "« Il était au service de sa famille, et quand venait l'heure de la prière, il sortait pour la prière. »",
+      "source": "Rapporté par al-Bukhârî (676)"
+    },
+    "questions": [
+      {
+        "q": "Qu'est-ce qui compte le plus dans le choix ?",
+        "r": "La religion : « Choisis celle qui a la religion » (al-Bukhârî, Muslim). Le cours parle aussi de la douceur et de la capacité de chacun."
+      },
+      {
+        "q": "Faut-il une dot énorme ?",
+        "r": "Non : à un homme qui n'avait rien, le Prophète ﷺ dit : « Cherche, ne serait-ce qu'un anneau de fer », puis le maria pour ce qu'il savait du Coran (al-Bukhârî)."
+      },
+      {
+        "q": "Le Prophète ﷺ disait-il son affection ?",
+        "r": "Oui : on lui demanda qui il aimait le plus, il répondit : « 'Āisha » (al-Bukhârî, Muslim). Et il n'a jamais frappé une femme (Muslim)."
+      },
+      {
+        "q": "Les droits ne vont-ils que dans un sens ?",
+        "r": "Non : « Elles ont des droits équivalents à leurs obligations » (Al-Baqara, 228), et « ton épouse a un droit sur toi » (al-Bukhârî)."
+      },
+      {
+        "q": "Et toi… que veux-tu apporter de meilleur à ton foyer ?",
+        "r": "Un peu de son exemple : servir chez soi, dire son affection, ne jamais blesser. C'est ainsi que se prépare un foyer heureux, in shâ' Allâh."
+      }
+    ],
+    "partage": {
+      "intro": "Des fiancés autour de toi ? Un ami qui se marie cet été ?",
+      "fort": "Ce rappel peut être un beau cadeau de mariage.",
+      "whatsapp": "💍 Préparer la fête… et le foyer.\n\n« Il a mis entre vous de l'affection et de la bonté. » (Ar-Rûm, 21)\n\nCe que la Sunna nous apprend du mariage 🤍\n\nLe cours :",
+      "emailObjet": "Bien préparer son mariage",
+      "emailCorps": "Salam, pour ton mariage, voici un cours sur ce que le Coran et la Sunna nous apprennent du foyer :"
+    },
+    "conclusion": "Qu'Allah bénisse les foyers qui se fondent cet été.",
+    "boutonFinal": "Je prépare mon foyer →"
+  },
+  "ar": {
+    "objet": "موسم الأعراس: نعدّ الحفل… والبيت 💍",
+    "preheader": "الحفل يومٌ واحد، والزواج عمرٌ كامل. ما يعلّمنا القرآن والسنّة لنُحسن الاستعداد له.",
+    "badge": "💍 يوليو · موسم الأعراس",
+    "verset": {
+      "texte": "﴿ وَمِنْ آيَاتِهِ أَنْ خَلَقَ لَكُمْ مِنْ أَنْفُسِكُمْ أَزْوَاجًا لِتَسْكُنُوا إِلَيْهَا وَجَعَلَ بَيْنَكُمْ مَوَدَّةً وَرَحْمَةً ﴾",
+      "source": "[الروم: 21]",
+      "taille": 21
+    },
+    "titre": [
+      "تعدّ الحفل بعناية…",
+      "فأعدّ زواجك بقلبك أيضًا."
+    ],
+    "sousTitre": [
+      "سكنٌ ومودّةٌ ورحمة: هذا ما أراده الله للزوجين.",
+      "وقد أرانا النبي ﷺ كيف نعيشه."
+    ],
+    "bouton": "اكتشف فقه الأسرة ←",
+    "etiquettes": "الزواج · الأسرة · الزوجان · السنّة · TahaLearn",
+    "hadith": {
+      "intro": "سُئلت عائشة: ما كان النبي ﷺ يصنع في بيته؟ قالت:",
+      "texte": "كَانَ يَكُونُ فِي مِهْنَةِ أَهْلِهِ ـ تَعْنِي خِدْمَةَ أَهْلِهِ ـ فَإِذَا حَضَرَتِ الصَّلاَةُ خَرَجَ إِلَى الصَّلاَةِ",
+      "source": "[رواه البخاري: 676]"
+    },
+    "questions": [
+      {
+        "q": "ما أهمّ ما يُختار به؟",
+        "r": "الدين: «فَاظْفَرْ بِذَاتِ الدِّينِ» (رواه البخاري ومسلم). وتتناول الدورة أيضًا حسن الخلق والقدرة."
+      },
+      {
+        "q": "هل يلزم مهرٌ كبير؟",
+        "r": "لا، قال النبي ﷺ لرجلٍ لا يملك شيئًا: «الْتَمِسْ وَلَوْ خَاتَمًا مِنْ حَدِيدٍ»، ثم زوّجه بما معه من القرآن (رواه البخاري)."
+      },
+      {
+        "q": "هل كان النبي ﷺ يُظهر محبّته؟",
+        "r": "نعم، سُئل: أيّ الناس أحبّ إليك؟ قال: «عَائِشَةُ» (رواه البخاري ومسلم). وما ضرب امرأةً قطّ (رواه مسلم)."
+      },
+      {
+        "q": "هل الحقوق من طرفٍ واحد؟",
+        "r": "لا: ﴿ وَلَهُنَّ مِثْلُ الَّذِي عَلَيْهِنَّ بِالْمَعْرُوفِ ﴾ [البقرة: 228]، و«وَإِنَّ لِزَوْجِكَ عَلَيْكَ حَقًّا» (رواه البخاري)."
+      },
+      {
+        "q": "وأنت… ما أجمل ما تريد أن تهديه لبيتك؟",
+        "r": "شيئًا من هديه ﷺ: خدمة أهلك، وإظهار المودّة، وألّا تؤذي أبدًا. هكذا يُبنى بيتٌ سعيد بإذن الله."
+      }
+    ],
+    "partage": {
+      "intro": "خطيبان من حولك؟ أو صديق يتزوّج هذا الصيف؟",
+      "fort": "قد يكون هذا التذكير هديةَ زواجٍ جميلة.",
+      "whatsapp": "💍 نعدّ الحفل… والبيت.\n\n﴿ وَجَعَلَ بَيْنَكُمْ مَوَدَّةً وَرَحْمَةً ﴾ [الروم: 21]\n\nما تعلّمنا السنّة عن الزواج 🤍\n\nالدورة:",
+      "emailObjet": "الاستعداد للزواج",
+      "emailCorps": "السلام عليكم، بمناسبة زواجك، إليك دورةً عمّا يعلّمنا القرآن والسنّة عن البيت:"
+    },
+    "conclusion": "بارك الله في البيوت التي تُبنى هذا الصيف.",
+    "boutonFinal": "أعدّ بيتي ←"
+  },
+  "en": {
+    "objet": "Wedding season: preparing the party… and the home 💍",
+    "preheader": "The party lasts a day, the marriage a lifetime. What the Qur'an and Sunnah teach us to prepare it well.",
+    "badge": "💍 July · wedding season",
+    "verset": {
+      "texte": "﴿ وَمِنْ آيَاتِهِ أَنْ خَلَقَ لَكُمْ مِنْ أَنْفُسِكُمْ أَزْوَاجًا لِتَسْكُنُوا إِلَيْهَا وَجَعَلَ بَيْنَكُمْ مَوَدَّةً وَرَحْمَةً ﴾",
+      "source": "“And of His signs is that He created for you from yourselves mates that you may find tranquillity in them; and He placed between you affection and mercy.” — Ar-Rūm, 21",
+      "taille": 21
+    },
+    "titre": [
+      "You are preparing the party with care…",
+      "prepare your marriage with your heart too."
+    ],
+    "sousTitre": [
+      "Tranquillity, affection and mercy: Allah's plan for couples.",
+      "The Prophet ﷺ showed us how to live it."
+    ],
+    "bouton": "Discover family fiqh →",
+    "etiquettes": "Marriage · Family · Couple · Sunnah · TahaLearn",
+    "hadith": {
+      "intro": "'Āisha was asked what the Prophet ﷺ did at home. She replied:",
+      "texte": "كَانَ يَكُونُ فِي مِهْنَةِ أَهْلِهِ ـ تَعْنِي خِدْمَةَ أَهْلِهِ ـ فَإِذَا حَضَرَتِ الصَّلاَةُ خَرَجَ إِلَى الصَّلاَةِ",
+      "traduction": "“He would be in the service of his family, and when the time for prayer came, he would go out to pray.”",
+      "source": "Reported by al-Bukhārī (676)"
+    },
+    "questions": [
+      {
+        "q": "What matters most when choosing?",
+        "r": "Religion: “Choose the one with religion” (al-Bukhārī, Muslim). The course also speaks of gentleness and each person's means."
+      },
+      {
+        "q": "Is a huge dowry necessary?",
+        "r": "No: to a man who had nothing, the Prophet ﷺ said: “Look for something, even an iron ring”, then married him for what he knew of the Qur'an (al-Bukhārī)."
+      },
+      {
+        "q": "Did the Prophet ﷺ express his affection?",
+        "r": "Yes: asked who he loved most, he answered: “'Āisha” (al-Bukhārī, Muslim). And he never struck a woman (Muslim)."
+      },
+      {
+        "q": "Do rights go only one way?",
+        "r": "No: “they have rights similar to those over them” (Al-Baqarah, 228), and “your wife has a right over you” (al-Bukhārī)."
+      },
+      {
+        "q": "And you… what is the best thing you want to bring to your home?",
+        "r": "A little of his example: helping at home, expressing affection, never hurting. That is how a happy home is prepared, in shā' Allāh."
+      }
+    ],
+    "partage": {
+      "intro": "Engaged couples around you? A friend getting married this summer?",
+      "fort": "This reminder could be a beautiful wedding gift.",
+      "whatsapp": "💍 Preparing the party… and the home.\n\n“He placed between you affection and mercy.” (Ar-Rūm, 21)\n\nWhat the Sunnah teaches us about marriage 🤍\n\nThe course:",
+      "emailObjet": "Preparing for marriage well",
+      "emailCorps": "Salam, for your wedding, here is a course on what the Qur'an and Sunnah teach us about the home:"
+    },
+    "conclusion": "May Allah bless the homes being founded this summer.",
+    "boutonFinal": "I'm preparing my home →"
+  }
+}

@@ -1,0 +1,182 @@
+{
+  "id": "2027-09-17",
+  "cours": "les-4-grands-imams",
+  "palette": "terre",
+  "sources": [
+    "Verset : Al-Hujurât 10",
+    "Hadith encadré : al-Bukhârî 7352, Muslim 1716 (history/009)",
+    "Q1 : Siyar A'lām an-Nubalā' (éd. ar-Risāla) t. 6 p. 399 ; Q2 : t. 8 p. 57 ; Q3 : t. 10 p. 45 (history/003) ; Q4 : Raf' al-Malām t. 1 p. 9 et Siyar t. 8 p. 98 (history/008 et 009)",
+    "Règle « sources et savants » : chaque parole de savant porte ouvrage, tome et page, et la campagne invite à étudier auprès des savants (An-Nahl 43 dans la conclusion). Le fiqh du site reste malikite : la campagne parle de respect, pas d'écoles en croyance.",
+    "Textes vérifiés le 09/12/2026 : hadiths dans le corpus fawazahmed0 (numérotation 'Abd al-Bâqî pour Muslim), versets via api.alquran.cloud (quran-simple, Hamidullah, Sahih International) ; traductions françaises reprises des leçons."
+  ],
+  "fr": {
+    "objet": "Ils ne priaient pas tous pareil… et pourtant ils se respectaient 🤝",
+    "preheader": "Mālik, Abū Ḥanīfa, ash-Shāfi'ī, Aḥmad : ce qu'ils disaient les uns des autres, d'après les livres.",
+    "badge": "🤝 Septembre · le retour à la mosquée",
+    "verset": {
+      "texte": "﴿ إِنَّمَا الْمُؤْمِنُونَ إِخْوَةٌ ﴾",
+      "source": "« Les croyants ne sont que des frères. » — Al-Hujurât, 10",
+      "taille": 28
+    },
+    "titre": [
+      "Ils ne priaient pas tous exactement pareil…",
+      "et pourtant ils se respectaient."
+    ],
+    "sousTitre": [
+      "Ce que les quatre imams disaient les uns des autres.",
+      "Des paroles lues dans les livres, avec leurs références."
+    ],
+    "bouton": "Découvrir les 4 imams →",
+    "etiquettes": "4 imams · Respect · Divergence · Savants · TahaLearn",
+    "hadith": {
+      "intro": "Le Prophète ﷺ a dit :",
+      "texte": "إِذَا حَكَمَ الْحَاكِمُ فَاجْتَهَدَ ثُمَّ أَصَابَ فَلَهُ أَجْرَانِ، وَإِذَا حَكَمَ فَاجْتَهَدَ ثُمَّ أَخْطَأَ فَلَهُ أَجْرٌ",
+      "traduction": "« Quand le juge juge après avoir fait l'effort et qu'il a raison, il a deux récompenses ; quand il juge après avoir fait l'effort et qu'il se trompe, il a une récompense. »",
+      "source": "Rapporté par al-Bukhârî (7352) et Muslim (1716)"
+    },
+    "questions": [
+      {
+        "q": "Que disait Mālik d'Abū Ḥanīfa ?",
+        "r": "« J'ai vu un homme qui, s'il te parlait de changer cette colonne en or, saurait défendre sa preuve. » (Siyar A'lām an-Nubalā', t. 6 p. 399)"
+      },
+      {
+        "q": "Comment ash-Shāfi'ī parlait-il de son maître Mālik ?",
+        "r": "« Quand on cite les savants, Mālik est l'étoile. » Et adh-Dhahabī ajoute : il a dit vrai (Siyar, t. 8 p. 57)."
+      },
+      {
+        "q": "Aḥmad et ash-Shāfi'ī s'aimaient-ils ?",
+        "r": "Aḥmad disait : « Il y a six personnes pour qui je prie à l'aube ; l'une d'elles est ash-Shāfi'ī. » (Siyar, t. 10 p. 45)"
+      },
+      {
+        "q": "Alors pourquoi ne priaient-ils pas tous pareil ?",
+        "r": "Aucun ne contredisait volontairement la Sunna ; souvent, « le hadith ne lui était pas parvenu » (Ibn Taymiyya, Raf' al-Malām, t. 1 p. 9). Mālik refusa même qu'on impose son Muwaṭṭa' à tous (Siyar, t. 8 p. 98)."
+      },
+      {
+        "q": "Et toi… comment cultiver ce respect avec ceux qui pratiquent autrement ?",
+        "r": "En apprenant avant de juger, et en invoquant pour eux, comme Aḥmad pour ash-Shāfi'ī."
+      }
+    ],
+    "partage": {
+      "intro": "Un ami qui s'étonne de voir prier autrement à la mosquée ? Un groupe où l'on débat beaucoup ?",
+      "fort": "Ce rappel peut apporter un peu de douceur entre frères.",
+      "whatsapp": "🤝 Ils ne priaient pas tous pareil… et pourtant ils se respectaient.\n\nAḥmad disait : « Il y a six personnes pour qui je prie à l'aube ; l'une d'elles est ash-Shāfi'ī. » (Siyar, t. 10 p. 45)\n\nLe respect des grands imams 🤍\n\nLe cours :",
+      "emailObjet": "Le respect entre les grands imams",
+      "emailCorps": "Salam, j'ai trouvé ce cours sur les quatre imams et le respect qu'ils avaient les uns pour les autres :"
+    },
+    "conclusion": "Ces paroles viennent des livres des savants : pour aller plus loin, rapproche-toi d'eux. « Demandez donc aux gens du rappel si vous ne savez pas. » (An-Nahl, 43)",
+    "boutonFinal": "Je découvre les 4 imams →"
+  },
+  "ar": {
+    "objet": "لم يصلّوا كلّهم بالطريقة نفسها… ومع ذلك تحابّوا 🤝",
+    "preheader": "مالك وأبو حنيفة والشافعي وأحمد: ما قاله بعضهم في بعض، من الكتب.",
+    "badge": "🤝 سبتمبر · العودة إلى المسجد",
+    "verset": {
+      "texte": "﴿ إِنَّمَا الْمُؤْمِنُونَ إِخْوَةٌ ﴾",
+      "source": "[الحجرات: 10]",
+      "taille": 28
+    },
+    "titre": [
+      "لم يصلّوا كلّهم بالطريقة نفسها تمامًا…",
+      "ومع ذلك احترم بعضهم بعضًا."
+    ],
+    "sousTitre": [
+      "ما قاله الأئمة الأربعة بعضهم في بعض.",
+      "أقوالٌ من الكتب، بمراجعها."
+    ],
+    "bouton": "اكتشف الأئمة الأربعة ←",
+    "etiquettes": "الأئمة الأربعة · الاحترام · الخلاف · العلماء · TahaLearn",
+    "hadith": {
+      "intro": "قال النبي ﷺ:",
+      "texte": "إِذَا حَكَمَ الْحَاكِمُ فَاجْتَهَدَ ثُمَّ أَصَابَ فَلَهُ أَجْرَانِ، وَإِذَا حَكَمَ فَاجْتَهَدَ ثُمَّ أَخْطَأَ فَلَهُ أَجْرٌ",
+      "source": "[رواه البخاري: 7352، ومسلم: 1716]"
+    },
+    "questions": [
+      {
+        "q": "ماذا قال مالك عن أبي حنيفة؟",
+        "r": "قال: «نعم، رأيت رجلا لو كلمك في هذه السارية أن يجعلها ذهبا، لقام بحجته» (سير أعلام النبلاء، ج 6 ص 399)."
+      },
+      {
+        "q": "كيف تحدّث الشافعي عن شيخه مالك؟",
+        "r": "قال الذهبي: «وقال الشافعي - وصدق وبر -: إذا ذكر العلماء فمالك النجم» (السير، ج 8 ص 57)."
+      },
+      {
+        "q": "هل كان أحمد والشافعي متحابّين؟",
+        "r": "قال أحمد: «ستة أدعو لهم سحرا، أحدهم: الشافعي» (السير، ج 10 ص 45)."
+      },
+      {
+        "q": "فلماذا لم يصلّوا كلّهم بالطريقة نفسها؟",
+        "r": "لم يكن أحدهم يتعمّد مخالفة السنّة، وكثيرًا ما لم يبلغه الحديث (ابن تيمية، رفع الملام، ج 1 ص 8-9). وأبى مالك أن يُحمل الناس على موطّئه: «فإن الصحابة اختلفوا في الفروع، وتفرقوا، وكل عند نفسه مصيب» (السير، ج 8 ص 98)."
+      },
+      {
+        "q": "وأنت… كيف تنمّي هذا الاحترام مع من يعمل بغير ما تعمل؟",
+        "r": "بأن تتعلّم قبل أن تحكم، وأن تدعو لهم كما دعا أحمد للشافعي."
+      }
+    ],
+    "partage": {
+      "intro": "صديقٌ يستغرب صلاة غيره في المسجد؟ أو مجموعةٌ يكثر فيها الجدال؟",
+      "fort": "قد يُضفي هذا التذكير شيئًا من اللين بين الإخوة.",
+      "whatsapp": "🤝 لم يصلّوا كلّهم بالطريقة نفسها… ومع ذلك تحابّوا.\n\nقال أحمد: «ستة أدعو لهم سحرا، أحدهم: الشافعي» (السير، ج 10 ص 45)\n\nاحترام الأئمة الكبار 🤍\n\nالدورة:",
+      "emailObjet": "الاحترام بين الأئمة",
+      "emailCorps": "السلام عليكم، وجدت هذه الدورة عن الأئمة الأربعة واحترام بعضهم لبعض:"
+    },
+    "conclusion": "هذه الأقوال من كتب العلماء، فإن أردت المزيد فاقترب منهم: ﴿ فَاسْأَلُوا أَهْلَ الذِّكْرِ إِنْ كُنْتُمْ لَا تَعْلَمُونَ ﴾ [النحل: 43]",
+    "boutonFinal": "أكتشف الأئمة الأربعة ←"
+  },
+  "en": {
+    "objet": "They did not all pray the same way… and yet they respected each other 🤝",
+    "preheader": "Mālik, Abū Ḥanīfa, ash-Shāfi'ī, Aḥmad: what they said about one another, from the books.",
+    "badge": "🤝 September · back to the mosque",
+    "verset": {
+      "texte": "﴿ إِنَّمَا الْمُؤْمِنُونَ إِخْوَةٌ ﴾",
+      "source": "“The believers are but brothers.” — Al-Ḥujurāt, 10",
+      "taille": 28
+    },
+    "titre": [
+      "They did not all pray exactly the same way…",
+      "and yet they respected each other."
+    ],
+    "sousTitre": [
+      "What the four imams said about one another.",
+      "Words read in the books, with their references."
+    ],
+    "bouton": "Discover the 4 imams →",
+    "etiquettes": "4 imams · Respect · Difference of opinion · Scholars · TahaLearn",
+    "hadith": {
+      "intro": "The Prophet ﷺ said:",
+      "texte": "إِذَا حَكَمَ الْحَاكِمُ فَاجْتَهَدَ ثُمَّ أَصَابَ فَلَهُ أَجْرَانِ، وَإِذَا حَكَمَ فَاجْتَهَدَ ثُمَّ أَخْطَأَ فَلَهُ أَجْرٌ",
+      "traduction": "“When a judge rules after striving and is right, he has two rewards; when he rules after striving and errs, he has one reward.”",
+      "source": "Reported by al-Bukhārī (7352) and Muslim (1716)"
+    },
+    "questions": [
+      {
+        "q": "What did Mālik say about Abū Ḥanīfa?",
+        "r": "“I saw a man who, if he spoke to you about turning this pillar into gold, would be able to defend his argument.” (Siyar A'lām an-Nubalā', vol. 6 p. 399)"
+      },
+      {
+        "q": "How did ash-Shāfi'ī speak of his teacher Mālik?",
+        "r": "“When the scholars are mentioned, Mālik is the star.” And adh-Dhahabī adds: he spoke the truth (Siyar, vol. 8 p. 57)."
+      },
+      {
+        "q": "Did Aḥmad and ash-Shāfi'ī love each other?",
+        "r": "Aḥmad said: “There are six people I pray for before dawn; one of them is ash-Shāfi'ī.” (Siyar, vol. 10 p. 45)"
+      },
+      {
+        "q": "So why did they not all pray the same way?",
+        "r": "None of them deliberately contradicted the Sunnah; most often, “the hadith had not reached him” (Ibn Taymiyya, Raf' al-Malām, vol. 1 p. 9). Mālik even refused to have his Muwaṭṭa' imposed on everyone (Siyar, vol. 8 p. 98)."
+      },
+      {
+        "q": "And you… how can you cultivate this respect with those who practise differently?",
+        "r": "By learning before judging, and by praying for them, as Aḥmad did for ash-Shāfi'ī."
+      }
+    ],
+    "partage": {
+      "intro": "A friend surprised to see others pray differently at the mosque? A group where people argue a lot?",
+      "fort": "This reminder could bring a little gentleness between brothers.",
+      "whatsapp": "🤝 They did not all pray the same way… and yet they respected each other.\n\nAḥmad said: “There are six people I pray for before dawn; one of them is ash-Shāfi'ī.” (Siyar, vol. 10 p. 45)\n\nThe respect of the great imams 🤍\n\nThe course:",
+      "emailObjet": "Respect between the great imams",
+      "emailCorps": "Salam, I found this course on the four imams and the respect they had for one another:"
+    },
+    "conclusion": "These words come from the scholars' books: to go further, draw close to them. “So ask the people of knowledge if you do not know.” (An-Naḥl, 43)",
+    "boutonFinal": "I'm discovering the 4 imams →"
+  }
+}

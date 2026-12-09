@@ -1,0 +1,182 @@
+{
+  "id": "2027-11-05",
+  "cours": "aqeedah-niveau-2",
+  "palette": "indigo",
+  "sources": [
+    "Verset : Al-A'lâ 17 (aqeedah/008, « Dans ta vie »)",
+    "Hadith encadré : al-Bukhârî 3244 (aqeedah/008)",
+    "Q1 : Az-Zalzala 7 ; Q2 : al-Bukhârî 6579 ; Q3 : al-Bukhârî 7437 ; Q4 : Al-Qiyâma 22-23 — tous dans aqeedah/008 ; Q5 : Âl 'Imrân 195",
+    "Toussaint : la campagne parle d'espérance, sans rien dire des tombes ni des pratiques des autres. Non cités : at-Tirmidhî 2307 et 2639, Abū Dāwūd 4753 (hors des deux Ṣaḥīḥ).",
+    "Textes vérifiés le 09/12/2026 : hadiths dans le corpus fawazahmed0 (numérotation 'Abd al-Bâqî pour Muslim), versets via api.alquran.cloud (quran-simple, Hamidullah, Sahih International) ; traductions françaises reprises des leçons."
+  ],
+  "fr": {
+    "objet": "Ce qui t'attend auprès d'Allah est meilleur 🌅",
+    "preheader": "Penser à l'au-delà, ce n'est pas avoir peur : c'est espérer, et préparer dès aujourd'hui.",
+    "badge": "🌅 Novembre · penser à l'essentiel",
+    "verset": {
+      "texte": "﴿ وَالْآخِرَةُ خَيْرٌ وَأَبْقَىٰ ﴾",
+      "source": "« …alors que l'au-delà est meilleur et plus durable. » — Al-A'lâ, 17",
+      "taille": 30
+    },
+    "titre": [
+      "L'au-delà se prépare dès aujourd'hui…",
+      "avec espérance."
+    ],
+    "sousTitre": [
+      "Ce qu'Allah a préparé dépasse tout ce que l'on imagine.",
+      "Chaque bien, même minuscule, y sera retrouvé."
+    ],
+    "bouton": "Découvrir le Jour dernier →",
+    "etiquettes": "Au-delà · Espérance · Paradis · Bonnes œuvres · TahaLearn",
+    "hadith": {
+      "intro": "Le Prophète ﷺ a dit :",
+      "texte": "قَالَ اللَّهُ أَعْدَدْتُ لِعِبَادِي الصَّالِحِينَ مَا لاَ عَيْنٌ رَأَتْ، وَلاَ أُذُنٌ سَمِعَتْ، وَلاَ خَطَرَ عَلَى قَلْبِ بَشَرٍ",
+      "traduction": "« Allah a dit : J'ai préparé pour Mes serviteurs vertueux ce qu'aucun œil n'a vu, ce qu'aucune oreille n'a entendu et ce qui n'est jamais venu à l'esprit d'un être humain. »",
+      "source": "Rapporté par al-Bukhârî (3244)"
+    },
+    "questions": [
+      {
+        "q": "Un petit bien compte-t-il vraiment ?",
+        "r": "« Quiconque fait un bien fût-ce du poids d'un atome, le verra. » (Az-Zalzala, 7)"
+      },
+      {
+        "q": "Qu'est-ce que le Bassin du Prophète ﷺ ?",
+        "r": "« Son eau est plus blanche que le lait, son parfum meilleur que le musc… Qui y boit n'aura plus jamais soif. » (al-Bukhârî)"
+      },
+      {
+        "q": "Qui franchira le Pont en premier ?",
+        "r": "« Nous serons, moi et ma communauté, les premiers à le franchir. » (al-Bukhârî)"
+      },
+      {
+        "q": "Quelle sera la plus grande joie ?",
+        "r": "« Ce jour-là, il y aura des visages resplendissants qui regarderont leur Seigneur. » (Al-Qiyâma, 22-23)"
+      },
+      {
+        "q": "Et toi… quelle bonne action aimerais-tu laisser derrière toi ?",
+        "r": "Un savoir transmis, une aumône, une invocation : « Je ne laisse pas perdre le bien que quiconque parmi vous a fait. » (Âl 'Imrân, 195)"
+      }
+    ],
+    "partage": {
+      "intro": "Un proche en deuil ? Un ami qui a peur de la mort ?",
+      "fort": "Ce rappel peut lui apporter un peu d'espérance.",
+      "whatsapp": "🌅 Ce qui nous attend auprès d'Allah est meilleur.\n\nAllah a dit : « J'ai préparé pour Mes serviteurs vertueux ce qu'aucun œil n'a vu, ce qu'aucune oreille n'a entendu… » (al-Bukhârî)\n\nPenser à l'au-delà, avec espérance 🤍\n\nLe cours :",
+      "emailObjet": "L'au-delà, avec espérance",
+      "emailCorps": "Salam, j'ai trouvé ce cours qui parle de l'au-delà avec beaucoup d'espérance :"
+    },
+    "conclusion": "Ce que tu sèmes aujourd'hui, tu le retrouveras auprès d'Allah.",
+    "boutonFinal": "Je prépare mon au-delà →"
+  },
+  "ar": {
+    "objet": "ما عند الله خيرٌ وأبقى 🌅",
+    "preheader": "التفكير في الآخرة ليس خوفًا فقط: إنه رجاءٌ واستعدادٌ من اليوم.",
+    "badge": "🌅 نوفمبر · التفكير فيما يبقى",
+    "verset": {
+      "texte": "﴿ وَالْآخِرَةُ خَيْرٌ وَأَبْقَىٰ ﴾",
+      "source": "[الأعلى: 17]",
+      "taille": 30
+    },
+    "titre": [
+      "الآخرة تُعدّ من اليوم…",
+      "برجاء."
+    ],
+    "sousTitre": [
+      "ما أعدّه الله يفوق كل ما نتخيّل.",
+      "وكلّ خيرٍ ولو صغيرًا سنجده هناك."
+    ],
+    "bouton": "اكتشف اليوم الآخر ←",
+    "etiquettes": "الآخرة · الرجاء · الجنة · العمل الصالح · TahaLearn",
+    "hadith": {
+      "intro": "قال النبي ﷺ:",
+      "texte": "قَالَ اللَّهُ أَعْدَدْتُ لِعِبَادِي الصَّالِحِينَ مَا لاَ عَيْنٌ رَأَتْ، وَلاَ أُذُنٌ سَمِعَتْ، وَلاَ خَطَرَ عَلَى قَلْبِ بَشَرٍ",
+      "source": "[رواه البخاري: 3244]"
+    },
+    "questions": [
+      {
+        "q": "هل للخير الصغير وزن؟",
+        "r": "﴿ فَمَنْ يَعْمَلْ مِثْقَالَ ذَرَّةٍ خَيْرًا يَرَهُ ﴾ [الزلزلة: 7]"
+      },
+      {
+        "q": "ما حوض النبي ﷺ؟",
+        "r": "«مَاؤُهُ أَبْيَضُ مِنَ اللَّبَنِ، وَرِيحُهُ أَطْيَبُ مِنَ الْمِسْكِ… مَنْ شَرِبَ مِنْهَا فَلاَ يَظْمَأُ أَبَدًا» (رواه البخاري)"
+      },
+      {
+        "q": "من أوّل من يجوز الصراط؟",
+        "r": "«فَأَكُونُ أَنَا وَأُمَّتِي أَوَّلَ مَنْ يُجِيزُهَا» (رواه البخاري)"
+      },
+      {
+        "q": "ما أعظم الفرح يومئذ؟",
+        "r": "﴿ وُجُوهٌ يَوْمَئِذٍ نَاضِرَةٌ ۝ إِلَىٰ رَبِّهَا نَاظِرَةٌ ﴾ [القيامة: 22-23]"
+      },
+      {
+        "q": "وأنت… أيّ عملٍ صالح تحبّ أن تتركه بعدك؟",
+        "r": "علمٌ تعلّمه، أو صدقة، أو دعاء: ﴿ أَنِّي لَا أُضِيعُ عَمَلَ عَامِلٍ مِنْكُمْ ﴾ [آل عمران: 195]"
+      }
+    ],
+    "partage": {
+      "intro": "قريبٌ في حزن؟ أو صديقٌ يخاف الموت؟",
+      "fort": "قد يحمل إليه هذا التذكير شيئًا من الرجاء.",
+      "whatsapp": "🌅 ما عند الله خيرٌ وأبقى.\n\nقال الله تعالى: «أَعْدَدْتُ لِعِبَادِي الصَّالِحِينَ مَا لاَ عَيْنٌ رَأَتْ، وَلاَ أُذُنٌ سَمِعَتْ…» (رواه البخاري)\n\nالتفكير في الآخرة برجاء 🤍\n\nالدورة:",
+      "emailObjet": "الآخرة برجاء",
+      "emailCorps": "السلام عليكم، وجدت هذه الدورة التي تتحدّث عن الآخرة بكثيرٍ من الرجاء:"
+    },
+    "conclusion": "ما تزرعه اليوم تجده عند الله.",
+    "boutonFinal": "أستعدّ لآخرتي ←"
+  },
+  "en": {
+    "objet": "What awaits you with Allah is better 🌅",
+    "preheader": "Thinking about the Hereafter is not about fear: it is about hope, and preparing from today.",
+    "badge": "🌅 November · thinking about what lasts",
+    "verset": {
+      "texte": "﴿ وَالْآخِرَةُ خَيْرٌ وَأَبْقَىٰ ﴾",
+      "source": "“…while the Hereafter is better and more enduring.” — Al-A'lā, 17",
+      "taille": 30
+    },
+    "titre": [
+      "The Hereafter is prepared from today…",
+      "with hope."
+    ],
+    "sousTitre": [
+      "What Allah has prepared is beyond anything we imagine.",
+      "Every good, however tiny, will be found there."
+    ],
+    "bouton": "Discover the Last Day →",
+    "etiquettes": "Hereafter · Hope · Paradise · Good deeds · TahaLearn",
+    "hadith": {
+      "intro": "The Prophet ﷺ said:",
+      "texte": "قَالَ اللَّهُ أَعْدَدْتُ لِعِبَادِي الصَّالِحِينَ مَا لاَ عَيْنٌ رَأَتْ، وَلاَ أُذُنٌ سَمِعَتْ، وَلاَ خَطَرَ عَلَى قَلْبِ بَشَرٍ",
+      "traduction": "“Allah said: I have prepared for My righteous servants what no eye has seen, no ear has heard, and has never crossed the mind of a human being.”",
+      "source": "Reported by al-Bukhārī (3244)"
+    },
+    "questions": [
+      {
+        "q": "Does a small good deed really count?",
+        "r": "“So whoever does an atom's weight of good will see it.” (Az-Zalzalah, 7)"
+      },
+      {
+        "q": "What is the Prophet's ﷺ Basin?",
+        "r": "“Its water is whiter than milk, its scent better than musk… whoever drinks from it will never be thirsty again.” (al-Bukhārī)"
+      },
+      {
+        "q": "Who will cross the Bridge first?",
+        "r": "“My community and I will be the first to cross it.” (al-Bukhārī)"
+      },
+      {
+        "q": "What will be the greatest joy?",
+        "r": "“Some faces, that Day, will be radiant, looking at their Lord.” (Al-Qiyāmah, 22-23)"
+      },
+      {
+        "q": "And you… what good deed would you like to leave behind?",
+        "r": "Knowledge passed on, charity, a prayer: “Never will I allow to be lost the work of any worker among you.” (Āl 'Imrān, 195)"
+      }
+    ],
+    "partage": {
+      "intro": "Someone close who is grieving? A friend afraid of death?",
+      "fort": "This reminder could bring them a little hope.",
+      "whatsapp": "🌅 What awaits us with Allah is better.\n\nAllah said: “I have prepared for My righteous servants what no eye has seen, no ear has heard…” (al-Bukhārī)\n\nThinking about the Hereafter, with hope 🤍\n\nThe course:",
+      "emailObjet": "The Hereafter, with hope",
+      "emailCorps": "Salam, I found this course that speaks of the Hereafter with a lot of hope:"
+    },
+    "conclusion": "What you sow today, you will find with Allah.",
+    "boutonFinal": "I'm preparing my Hereafter →"
+  }
+}

@@ -1,0 +1,182 @@
+{
+  "id": "2027-10-22",
+  "cours": "les-compagnons-illustres",
+  "palette": "terre",
+  "sources": [
+    "Verset : Al-Kahf 13",
+    "Hadith encadré : al-Bukhârî 75 (history-companions/009)",
+    "Q1 : al-Bukhârî 143 ; Q2 : al-Bukhârî 4913 ; Q3 : al-Bukhârî 4970 ; Q4 : al-Bukhârî 2664 et 3739 — tous dans history-companions/009 ; Q5 : la « Réflexion » de la leçon",
+    "Public : ados, vacances de la Toussaint. Titre limité à ce que dit la leçon (Ibn 'Abbās, Ibn 'Umar).",
+    "Textes vérifiés le 09/12/2026 : hadiths dans le corpus fawazahmed0 (numérotation 'Abd al-Bâqî pour Muslim), versets via api.alquran.cloud (quran-simple, Hamidullah, Sahih International) ; traductions françaises reprises des leçons."
+  ],
+  "fr": {
+    "objet": "Ibn 'Abbās, Ibn 'Umar : si jeunes, et déjà passionnés de savoir ✨",
+    "preheader": "Deux jeunes Compagnons, une soif d'apprendre, et des histoires vraies qui parlent aux ados d'aujourd'hui.",
+    "badge": "✨ Vacances · les jeunes Compagnons",
+    "verset": {
+      "texte": "﴿ إِنَّهُمْ فِتْيَةٌ آمَنُوا بِرَبِّهِمْ وَزِدْنَاهُمْ هُدًى ﴾",
+      "source": "« Ce sont des jeunes gens qui croyaient en leur Seigneur ; et Nous leur avons accordé les plus grands moyens de se diriger. » — Al-Kahf, 13",
+      "taille": 24
+    },
+    "titre": [
+      "Ibn 'Abbās, Ibn 'Umar : si jeunes, et déjà passionnés de savoir…",
+      "et si c'était ton tour ?"
+    ],
+    "sousTitre": [
+      "Un service rendu, une question attendue un an, un conseil écouté.",
+      "Leur jeunesse a compté. La tienne aussi."
+    ],
+    "bouton": "Découvrir les jeunes Compagnons →",
+    "etiquettes": "Compagnons · Jeunesse · Savoir · Ibn 'Abbās · Ibn 'Umar · TahaLearn",
+    "hadith": {
+      "intro": "Ibn 'Abbās raconte que le Messager d'Allah ﷺ le serra contre lui et dit :",
+      "texte": "اللَّهُمَّ عَلِّمْهُ الْكِتَابَ",
+      "traduction": "« Ô Allah, enseigne-lui le Livre. »",
+      "source": "Rapporté par al-Bukhârî (75)"
+    },
+    "questions": [
+      {
+        "q": "Comment un petit service a-t-il changé sa vie ?",
+        "r": "Enfant, Ibn 'Abbās posa de l'eau pour les ablutions du Prophète ﷺ, qui invoqua pour lui : « Ô Allah, donne-lui la compréhension de la religion. » (al-Bukhârî)"
+      },
+      {
+        "q": "Combien de temps a-t-il attendu pour poser une question ?",
+        "r": "Un an, tant il respectait 'Umar, avant d'oser l'interroger sur un verset, en chemin, au retour du pèlerinage (al-Bukhârî)."
+      },
+      {
+        "q": "Un jeune pouvait-il éclairer les anciens ?",
+        "r": "'Umar interrogea l'assemblée sur la sourate an-Naṣr. Le jeune Ibn 'Abbās y vit l'annonce du terme du Prophète ﷺ, et 'Umar dit : « Je n'en sais que ce que tu dis. » (al-Bukhârî)"
+      },
+      {
+        "q": "Et Ibn 'Umar ?",
+        "r": "Trop jeune à quatorze ans pour Uḥud, accepté à quinze (al-Bukhârî). Et quand il apprit que le Prophète ﷺ avait dit « Quel homme excellent que 'Abd Allāh, s'il priait la nuit ! », il ne dormit plus que peu la nuit (al-Bukhârî)."
+      },
+      {
+        "q": "Et toi… quel Compagnon aimerais-tu prendre pour modèle ?",
+        "r": "Et quelle question de religion gardes-tu depuis longtemps ? Pose-la cette semaine à une personne de science de confiance."
+      }
+    ],
+    "partage": {
+      "intro": "Un ado autour de toi ? Un neveu, une petite sœur en vacances ?",
+      "fort": "Ce rappel peut lui donner des modèles de son âge.",
+      "whatsapp": "✨ Si jeunes, et déjà passionnés de savoir…\n\nLe Prophète ﷺ serra Ibn 'Abbās contre lui et dit : « Ô Allah, enseigne-lui le Livre. » (al-Bukhârî)\n\nL'histoire des jeunes Compagnons 🤍\n\nLe cours :",
+      "emailObjet": "Les jeunes Compagnons",
+      "emailCorps": "Salam, j'ai trouvé ces histoires vraies de jeunes Compagnons, parfaites pour les ados :"
+    },
+    "conclusion": "Leur jeunesse a compté pour Allah : la tienne aussi.",
+    "boutonFinal": "Je découvre leurs histoires →"
+  },
+  "ar": {
+    "objet": "ابن عباس وابن عمر: صغارٌ، ومولعون بالعلم ✨",
+    "preheader": "صحابيّان شابّان، وشغفٌ بالتعلّم، وقصصٌ حقيقية تخاطب شباب اليوم.",
+    "badge": "✨ العطلة · الصحابة الشباب",
+    "verset": {
+      "texte": "﴿ إِنَّهُمْ فِتْيَةٌ آمَنُوا بِرَبِّهِمْ وَزِدْنَاهُمْ هُدًى ﴾",
+      "source": "[الكهف: 13]",
+      "taille": 24
+    },
+    "titre": [
+      "ابن عباس وابن عمر: صغارٌ، ومولعون بالعلم…",
+      "فماذا لو جاء دورك؟"
+    ],
+    "sousTitre": [
+      "خدمةٌ صغيرة، وسؤالٌ انتظر عامًا، ونصيحةٌ سُمعت.",
+      "كان لشبابهم شأن، ولشبابك أيضًا."
+    ],
+    "bouton": "اكتشف الصحابة الشباب ←",
+    "etiquettes": "الصحابة · الشباب · العلم · ابن عباس · ابن عمر · TahaLearn",
+    "hadith": {
+      "intro": "قال ابن عباس: ضمّني رسول الله ﷺ وقال:",
+      "texte": "اللَّهُمَّ عَلِّمْهُ الْكِتَابَ",
+      "source": "[رواه البخاري: 75]"
+    },
+    "questions": [
+      {
+        "q": "كيف غيّرت خدمةٌ صغيرة حياته؟",
+        "r": "وضع ابن عباس وهو صغير وَضوءًا للنبي ﷺ، فدعا له: «اللَّهُمَّ فَقِّهْهُ فِي الدِّينِ» (رواه البخاري)."
+      },
+      {
+        "q": "كم انتظر ليسأل سؤالًا؟",
+        "r": "«مَكَثْتُ سَنَةً أُرِيدُ أَنْ أَسْأَلَ عُمَرَ بْنَ الْخَطَّابِ عَنْ آيَةٍ، فَمَا أَسْتَطِيعُ أَنْ أَسْأَلَهُ هَيْبَةً لَهُ» (رواه البخاري)"
+      },
+      {
+        "q": "هل يُفيد شابٌّ الكبار؟",
+        "r": "سأل عمر المجلس عن سورة النصر، فرأى فيها ابن عباس أجل النبي ﷺ، فقال عمر: «مَا أَعْلَمُ مِنْهَا إِلاَّ مَا تَقُولُ» (رواه البخاري)."
+      },
+      {
+        "q": "وابن عمر؟",
+        "r": "رُدّ يوم أحد وهو ابن أربع عشرة، وأُجيز يوم الخندق وهو ابن خمس عشرة (رواه البخاري). ولمّا بلغه قول النبي ﷺ: «نِعْمَ الرَّجُلُ عَبْدُ اللَّهِ، لَوْ كَانَ يُصَلِّي بِاللَّيْلِ» صار لا ينام من الليل إلا قليلًا (رواه البخاري)."
+      },
+      {
+        "q": "وأنت… أيّ صحابيٍّ تحب أن تتخذه قدوة؟",
+        "r": "وأيّ سؤالٍ في الدين تحمله منذ زمن؟ اسأله هذا الأسبوع أحد أهل العلم الثقات."
+      }
+    ],
+    "partage": {
+      "intro": "شابٌّ من حولك؟ أو ابن أخ، أو أختٌ صغيرة في العطلة؟",
+      "fort": "قد يمنحه هذا التذكير قدواتٍ من عمره.",
+      "whatsapp": "✨ صغارٌ، ومولعون بالعلم…\n\nضمّ النبي ﷺ ابن عباس وقال: «اللَّهُمَّ عَلِّمْهُ الْكِتَابَ» (رواه البخاري)\n\nقصص الصحابة الشباب 🤍\n\nالدورة:",
+      "emailObjet": "الصحابة الشباب",
+      "emailCorps": "السلام عليكم، وجدت هذه القصص الحقيقية عن الصحابة الشباب، مناسبة جدًا للشباب:"
+    },
+    "conclusion": "كان لشبابهم شأنٌ عند الله، ولشبابك أيضًا.",
+    "boutonFinal": "أكتشف قصصهم ←"
+  },
+  "en": {
+    "objet": "Ibn 'Abbās, Ibn 'Umar: so young, and already passionate about knowledge ✨",
+    "preheader": "Two young Companions, a thirst for learning, and true stories that speak to teenagers today.",
+    "badge": "✨ Holidays · the young Companions",
+    "verset": {
+      "texte": "﴿ إِنَّهُمْ فِتْيَةٌ آمَنُوا بِرَبِّهِمْ وَزِدْنَاهُمْ هُدًى ﴾",
+      "source": "“Indeed, they were youths who believed in their Lord, and We increased them in guidance.” — Al-Kahf, 13",
+      "taille": 24
+    },
+    "titre": [
+      "Ibn 'Abbās, Ibn 'Umar: so young, and already passionate about knowledge…",
+      "what if it were your turn?"
+    ],
+    "sousTitre": [
+      "A small service, a question held for a year, advice taken to heart.",
+      "Their youth mattered. So does yours."
+    ],
+    "bouton": "Discover the young Companions →",
+    "etiquettes": "Companions · Youth · Knowledge · Ibn 'Abbās · Ibn 'Umar · TahaLearn",
+    "hadith": {
+      "intro": "Ibn 'Abbās said that the Messenger of Allah ﷺ hugged him and said:",
+      "texte": "اللَّهُمَّ عَلِّمْهُ الْكِتَابَ",
+      "traduction": "“O Allah, teach him the Book.”",
+      "source": "Reported by al-Bukhārī (75)"
+    },
+    "questions": [
+      {
+        "q": "How did a small service change his life?",
+        "r": "As a child, Ibn 'Abbās put out water for the Prophet's ﷺ ablution, and he prayed for him: “O Allah, give him understanding of the religion.” (al-Bukhārī)"
+      },
+      {
+        "q": "How long did he wait to ask a question?",
+        "r": "A year, out of respect for 'Umar, before daring to ask him about a verse, on the road back from Hajj (al-Bukhārī)."
+      },
+      {
+        "q": "Could a young person enlighten the elders?",
+        "r": "'Umar asked the gathering about Surat an-Naṣr. Young Ibn 'Abbās saw in it the announcement of the Prophet's ﷺ passing, and 'Umar said: “I know nothing of it but what you say.” (al-Bukhārī)"
+      },
+      {
+        "q": "And Ibn 'Umar?",
+        "r": "Too young at fourteen for Uḥud, accepted at fifteen (al-Bukhārī). And when he learned that the Prophet ﷺ had said “What an excellent man 'Abd Allāh is, if only he prayed at night!”, he slept little at night from then on (al-Bukhārī)."
+      },
+      {
+        "q": "And you… which Companion would you like to take as a model?",
+        "r": "And which question about religion have you been holding on to for a long time? Ask a trusted person of knowledge this week."
+      }
+    ],
+    "partage": {
+      "intro": "A teenager around you? A nephew, a little sister on holiday?",
+      "fort": "This reminder could give them role models their own age.",
+      "whatsapp": "✨ So young, and already passionate about knowledge…\n\nThe Prophet ﷺ hugged Ibn 'Abbās and said: “O Allah, teach him the Book.” (al-Bukhārī)\n\nThe story of the young Companions 🤍\n\nThe course:",
+      "emailObjet": "The young Companions",
+      "emailCorps": "Salam, I found these true stories of young Companions, perfect for teenagers:"
+    },
+    "conclusion": "Their youth mattered to Allah: so does yours.",
+    "boutonFinal": "I'm discovering their stories →"
+  }
+}

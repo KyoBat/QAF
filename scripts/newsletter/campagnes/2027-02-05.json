@@ -1,0 +1,184 @@
+{
+  "id": "2027-02-05",
+  "cours": "fiqh-siyam",
+  "palette": "ramadan",
+  "sources": [
+    "Verset : Al-Baqara 183 — texte « quran-simple » (Tanzil), traductions Hamidullah (fr) et Sahih International (en), via api.alquran.cloud",
+    "Hadith encadré : al-Bukhârî 38 et Muslim 760 — sahîh (siyam/001, traduction de la leçon)",
+    "Q1 : al-Bukhârî 1933, Muslim 1155 ; Mālik : rattraper un jeûne obligatoire (Al-Muwaṭṭa' 18, 49) — siyam/004",
+    "Q2 : al-Bukhârî 1925-1926, Muslim 1109 — siyam/001, 003, 004, 005",
+    "Q3 : al-Bukhârî 1904 (et 1894), Muslim 1151 ; siwak : Al-Muwaṭṭa', livre du jeûne — siyam/005",
+    "Q4 : al-Bukhârî 1923 et Muslim 1095 ; al-Bukhârî 1957 et Muslim 1098 — siyam/003",
+    "Date : 1er Ramadan 1448 = lundi 8 février 2027 (Umm al-Qura) ; en France l'annonce peut décaler d'un jour, d'où « dans quelques jours ». Textes vérifiés le 09/12/2026 dans le corpus fawazahmed0 (numérotation 'Abd al-Bâqî pour Muslim)."
+  ],
+  "fr": {
+    "objet": "Ramadan arrive : accueille-le le cœur prêt 🌙",
+    "preheader": "Ce qui annule le jeûne, ce qui ne l'annule pas, ce qui l'embellit : quelques minutes pour bien commencer.",
+    "badge": "🌙 Ramadan arrive · bien connaître son jeûne",
+    "verset": {
+      "texte": "﴿ يَا أَيُّهَا الَّذِينَ آمَنُوا كُتِبَ عَلَيْكُمُ الصِّيَامُ كَمَا كُتِبَ عَلَى الَّذِينَ مِنْ قَبْلِكُمْ لَعَلَّكُمْ تَتَّقُونَ ﴾",
+      "source": "« Ô les croyants ! On vous a prescrit as-Siyâm comme on l'a prescrit à ceux d'avant vous, ainsi atteindrez-vous la piété. » — Al-Baqara, 183",
+      "taille": 22
+    },
+    "titre": [
+      "Ramadan arrive dans quelques jours…",
+      "accueille-le en connaissant mieux ton jeûne."
+    ],
+    "sousTitre": [
+      "Ce qui l'annule, ce qui ne l'annule pas, ce qui l'embellit.",
+      "Pour jeûner l'esprit tranquille et le cœur présent."
+    ],
+    "bouton": "Découvrir le cours sur le jeûne →",
+    "etiquettes": "Ramadan · Jeûne · Suhûr · Iftâr · TahaLearn",
+    "hadith": {
+      "intro": "Le Prophète ﷺ a dit :",
+      "texte": "مَنْ صَامَ رَمَضَانَ إِيمَانًا وَاحْتِسَابًا غُفِرَ لَهُ مَا تَقَدَّمَ مِنْ ذَنْبِهِ",
+      "traduction": "« Quiconque jeûne le Ramadan avec foi et en espérant la récompense d'Allah, ses péchés antérieurs lui seront pardonnés. »",
+      "source": "Rapporté par al-Bukhârî (38) et Muslim (760)"
+    },
+    "questions": [
+      {
+        "q": "Tu as mangé par oubli : que faire ?",
+        "r": "Continue ton jeûne, sans t'inquiéter : « c'est Allah qui l'a nourri et abreuvé » (al-Bukhârî, Muslim). Pour un jour de Ramadan, Mālik demande de le rattraper ensuite : le cours t'explique."
+      },
+      {
+        "q": "Réveillé après l'aube sans avoir fait le ghusl : peux-tu jeûner ?",
+        "r": "Oui. L'aube surprenait parfois le Prophète ﷺ dans cet état : il faisait le ghusl et jeûnait (al-Bukhârî, Muslim)."
+      },
+      {
+        "q": "L'haleine du jeûneur, une gêne ?",
+        "r": "Pour Allah, elle est « plus agréable que le parfum du musc » (al-Bukhârî, Muslim). Le cours t'explique aussi ce qui reste permis pour te rafraîchir."
+      },
+      {
+        "q": "Deux gestes simples, pleins de bénédiction ?",
+        "r": "Prendre le suhûr : « il y a dans le suhûr une bénédiction ». Et rompre le jeûne dès le coucher du soleil : « les gens ne cesseront d'être dans le bien tant qu'ils hâteront la rupture du jeûne » (al-Bukhârî, Muslim)."
+      },
+      {
+        "q": "Et toi… qu'aimerais-tu que ce Ramadan change en toi ?",
+        "r": "Le jeûne a un but : « ainsi atteindrez-vous la piété ». Choisis une seule chose à faire grandir ce mois-ci, et demande à Allah de t'aider."
+      }
+    ],
+    "partage": {
+      "intro": "Un proche qui vit son premier Ramadan ? Une amie qui se pose mille questions sur le jeûne ?",
+      "fort": "Ce rappel peut l'aider à bien commencer.",
+      "whatsapp": "🌙 Ramadan arrive dans quelques jours !\n\nLe Prophète ﷺ a dit : « Quiconque jeûne le Ramadan avec foi et en espérant la récompense d'Allah, ses péchés antérieurs lui seront pardonnés. » (al-Bukhârî, Muslim)\n\nPour jeûner l'esprit tranquille, un cours clair sur le jeûne 🤍\n\nLe cours :",
+      "emailObjet": "Pour bien commencer Ramadan",
+      "emailCorps": "Salam, Ramadan arrive : j'ai trouvé ce cours clair sur le jeûne, je pense qu'il t'aidera :"
+    },
+    "conclusion": "Qu'Allah nous fasse vivre ce Ramadan pleinement, le cœur présent.",
+    "boutonFinal": "Je prépare mon Ramadan →"
+  },
+  "ar": {
+    "objet": "أقبل رمضان: استقبله بقلبٍ مستعدّ 🌙",
+    "preheader": "ما يُفطِّر، وما لا يُفطِّر، وما يُجمِّل صيامك: دقائق قليلة لبداية موفّقة.",
+    "badge": "🌙 أقبل رمضان · لنعرف صيامنا",
+    "verset": {
+      "texte": "﴿ يَا أَيُّهَا الَّذِينَ آمَنُوا كُتِبَ عَلَيْكُمُ الصِّيَامُ كَمَا كُتِبَ عَلَى الَّذِينَ مِنْ قَبْلِكُمْ لَعَلَّكُمْ تَتَّقُونَ ﴾",
+      "source": "[البقرة: 183]",
+      "taille": 22
+    },
+    "titre": [
+      "رمضان على الأبواب…",
+      "فاستقبله وأنت أعلمُ بصيامك."
+    ],
+    "sousTitre": [
+      "ما يُفطِّر، وما لا يُفطِّر، وما يُجمِّله.",
+      "لتصوم مطمئنَّ النفس، حاضرَ القلب."
+    ],
+    "bouton": "اكتشف دورة فقه الصيام ←",
+    "etiquettes": "رمضان · الصيام · السحور · الإفطار · TahaLearn",
+    "hadith": {
+      "intro": "قال النبي ﷺ:",
+      "texte": "مَنْ صَامَ رَمَضَانَ إِيمَانًا وَاحْتِسَابًا غُفِرَ لَهُ مَا تَقَدَّمَ مِنْ ذَنْبِهِ",
+      "source": "[رواه البخاري: 38، ومسلم: 760]"
+    },
+    "questions": [
+      {
+        "q": "أكلتَ ناسيًا: ماذا تفعل؟",
+        "r": "أتمَّ صومك ولا تقلق: «فَإِنَّمَا أَطْعَمَهُ اللَّهُ وَسَقَاهُ» (رواه البخاري ومسلم). وفي يومٍ من رمضان يرى مالكٌ قضاءه بعد ذلك، والدورة تشرح لك."
+      },
+      {
+        "q": "استيقظتَ بعد الفجر ولم تغتسل: هل تصوم؟",
+        "r": "نعم، كان النبي ﷺ يدركه الفجر وهو جُنُب فيغتسل ويصوم (رواه البخاري ومسلم)."
+      },
+      {
+        "q": "رائحة فم الصائم: هل هي حرج؟",
+        "r": "«لَخُلُوفُ فَمِ الصَّائِمِ أَطْيَبُ عِنْدَ اللَّهِ مِنْ رِيحِ الْمِسْكِ» (رواه البخاري ومسلم). وتشرح لك الدورة أيضًا ما يُباح للتبرّد."
+      },
+      {
+        "q": "عملان يسيران فيهما بركة؟",
+        "r": "السحور: «تَسَحَّرُوا فَإِنَّ فِي السَّحُورِ بَرَكَةً»، وتعجيل الفطر عند غروب الشمس: «لاَ يَزَالُ النَّاسُ بِخَيْرٍ مَا عَجَّلُوا الْفِطْرَ» (رواه البخاري ومسلم)."
+      },
+      {
+        "q": "وأنت… ماذا تحبّ أن يغيّر فيك هذا الرمضان؟",
+        "r": "للصيام غاية: ﴿ لَعَلَّكُمْ تَتَّقُونَ ﴾. اختر أمرًا واحدًا تُنمّيه في هذا الشهر، واسأل الله العون."
+      }
+    ],
+    "partage": {
+      "intro": "قريبٌ يعيش رمضانه الأول؟ أو صديقة لديها أسئلة كثيرة عن الصيام؟",
+      "fort": "قد يساعده هذا التذكير على بداية موفّقة.",
+      "whatsapp": "🌙 رمضان على الأبواب!\n\nقال النبي ﷺ: «مَنْ صَامَ رَمَضَانَ إِيمَانًا وَاحْتِسَابًا غُفِرَ لَهُ مَا تَقَدَّمَ مِنْ ذَنْبِهِ» (متفق عليه)\n\nلنصوم مطمئنّين، دورة واضحة في فقه الصيام 🤍\n\nالدورة:",
+      "emailObjet": "لبداية موفّقة في رمضان",
+      "emailCorps": "السلام عليكم، أقبل رمضان: وجدت هذه الدورة الواضحة في فقه الصيام، أظنها ستفيدك:"
+    },
+    "conclusion": "نسأل الله أن يُبلّغنا رمضان ويعيننا على صيامه بقلوبٍ حاضرة.",
+    "boutonFinal": "أستعدّ لرمضان ←"
+  },
+  "en": {
+    "objet": "Ramadan is coming: welcome it with a ready heart 🌙",
+    "preheader": "What breaks the fast, what doesn't, and what makes it beautiful: a few minutes to start well.",
+    "badge": "🌙 Ramadan is coming · know your fast",
+    "verset": {
+      "texte": "﴿ يَا أَيُّهَا الَّذِينَ آمَنُوا كُتِبَ عَلَيْكُمُ الصِّيَامُ كَمَا كُتِبَ عَلَى الَّذِينَ مِنْ قَبْلِكُمْ لَعَلَّكُمْ تَتَّقُونَ ﴾",
+      "source": "“O you who have believed, decreed upon you is fasting as it was decreed upon those before you that you may become righteous.” — Al-Baqarah, 183",
+      "taille": 22
+    },
+    "titre": [
+      "Ramadan is only days away…",
+      "welcome it knowing your fast better."
+    ],
+    "sousTitre": [
+      "What breaks it, what doesn't, what makes it beautiful.",
+      "To fast with a calm mind and a present heart."
+    ],
+    "bouton": "Discover the fasting course →",
+    "etiquettes": "Ramadan · Fasting · Suhur · Iftar · TahaLearn",
+    "hadith": {
+      "intro": "The Prophet ﷺ said:",
+      "texte": "مَنْ صَامَ رَمَضَانَ إِيمَانًا وَاحْتِسَابًا غُفِرَ لَهُ مَا تَقَدَّمَ مِنْ ذَنْبِهِ",
+      "traduction": "“Whoever fasts Ramadan out of faith and seeking its reward from Allah, his previous sins will be forgiven.”",
+      "source": "Reported by al-Bukhārī (38) and Muslim (760)"
+    },
+    "questions": [
+      {
+        "q": "You ate by mistake: what now?",
+        "r": "Complete your fast, no need to worry: “it is Allah who fed him and gave him drink” (al-Bukhārī, Muslim). For a day of Ramadan, Mālik asks that it be made up later: the course explains."
+      },
+      {
+        "q": "Woke up after dawn without having done ghusl: can you fast?",
+        "r": "Yes. Dawn would sometimes come upon the Prophet ﷺ in that state: he performed ghusl and fasted (al-Bukhārī, Muslim)."
+      },
+      {
+        "q": "The fasting person's breath, something to be embarrassed about?",
+        "r": "To Allah, it is “more pleasant than the scent of musk” (al-Bukhārī, Muslim). The course also explains what remains allowed to cool down."
+      },
+      {
+        "q": "Two simple acts full of blessing?",
+        "r": "Taking suhur: “there is blessing in suhur”. And breaking the fast as soon as the sun sets: “people will remain in goodness as long as they hasten to break the fast” (al-Bukhārī, Muslim)."
+      },
+      {
+        "q": "And you… what would you like this Ramadan to change in you?",
+        "r": "Fasting has a purpose: “that you may become righteous”. Choose one thing to grow this month, and ask Allah to help you."
+      }
+    ],
+    "partage": {
+      "intro": "Someone close living their first Ramadan? A friend with a thousand questions about fasting?",
+      "fort": "This reminder could help them start well.",
+      "whatsapp": "🌙 Ramadan is only days away!\n\nThe Prophet ﷺ said: “Whoever fasts Ramadan out of faith and seeking its reward from Allah, his previous sins will be forgiven.” (al-Bukhārī, Muslim)\n\nTo fast with peace of mind, a clear course on fasting 🤍\n\nThe course:",
+      "emailObjet": "To start Ramadan well",
+      "emailCorps": "Salam, Ramadan is coming: I found this clear course on fasting, I think it will help you:"
+    },
+    "conclusion": "May Allah let us live this Ramadan fully, with present hearts.",
+    "boutonFinal": "I'm preparing my Ramadan →"
+  }
+}

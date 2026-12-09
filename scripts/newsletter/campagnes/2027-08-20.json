@@ -1,0 +1,182 @@
+{
+  "id": "2027-08-20",
+  "cours": "seerah-module-5",
+  "palette": "vert",
+  "sources": [
+    "Verset : Al-Ahzâb 21",
+    "Hadith encadré : al-Bukhârî 6203 (seerah-5/033)",
+    "Q1 : al-Bukhârî 3563 et 5376 ; Q2 : al-Bukhârî 6456 et 247 ; Q3 : al-Bukhârî 6092 et 3035 — seerah-5/033 ; Q4 : Muslim 728 (seerah-5/030)",
+    "Non cités (retirés du cours) : « son rire était un sourire » (Shamā'il), les lampes, le blanc comme vêtement préféré, « celui qui fait revivre ma sunna m'aime ».",
+    "Textes vérifiés le 09/12/2026 : hadiths dans le corpus fawazahmed0 (numérotation 'Abd al-Bâqî pour Muslim), versets via api.alquran.cloud (quran-simple, Hamidullah, Sahih International) ; traductions françaises reprises des leçons."
+  ],
+  "fr": {
+    "objet": "Une journée avec le Prophète ﷺ 🌿",
+    "preheader": "Comment mangeait-il, dormait-il, souriait-il ? Des gestes simples, rapportés par ceux qui vivaient avec lui.",
+    "badge": "🌿 Rabī' al-Awwal · ses gestes du quotidien",
+    "verset": {
+      "texte": "﴿ لَقَدْ كَانَ لَكُمْ فِي رَسُولِ اللَّهِ أُسْوَةٌ حَسَنَةٌ ﴾",
+      "source": "« En effet, vous avez dans le Messager d'Allah un excellent modèle [à suivre]. » — Al-Ahzâb, 21",
+      "taille": 26
+    },
+    "titre": [
+      "Une journée avec le Prophète ﷺ…",
+      "comment mangeait-il, dormait-il, souriait-il ?"
+    ],
+    "sousTitre": [
+      "Ses gestes du quotidien, rapportés par ceux qui l'ont vu.",
+      "Autant de sunnas faciles à vivre aujourd'hui."
+    ],
+    "bouton": "Découvrir son quotidien →",
+    "etiquettes": "Sîra · Shamā'il · Sunna · Quotidien · TahaLearn",
+    "hadith": {
+      "intro": "Anas avait un petit frère qui jouait avec un oiseau. Quand le Prophète ﷺ venait, il lui disait :",
+      "texte": "يَا أَبَا عُمَيْرٍ مَا فَعَلَ النُّغَيْرُ",
+      "traduction": "« Abū 'Umayr, qu'a fait le petit moineau ? »",
+      "source": "Rapporté par al-Bukhârî (6203)"
+    },
+    "questions": [
+      {
+        "q": "Comment mangeait-il ?",
+        "r": "« Il n'a jamais critiqué un plat : s'il en avait envie, il le mangeait ; sinon, il le laissait. » Et il enseignait : « Prononce le nom d'Allah, mange de ta main droite. » (al-Bukhârî)"
+      },
+      {
+        "q": "Sur quoi dormait-il ?",
+        "r": "Sur un matelas de cuir rembourré de fibres de palmier. Avant de dormir : les ablutions, puis s'allonger sur le côté droit (al-Bukhârî)."
+      },
+      {
+        "q": "Riait-il ?",
+        "r": "Il souriait : « il ne faisait que sourire », dit 'Āisha. Et Jarīr : « il ne m'a jamais vu sans me sourire. » (al-Bukhârî)"
+      },
+      {
+        "q": "Peut-on adopter une sunna pour toujours ?",
+        "r": "Umm Ḥabība entendit le mérite des douze rak'a quotidiennes et dit : « Je ne les ai plus jamais délaissées depuis. » (Muslim)"
+      },
+      {
+        "q": "Et toi… quelle sunna du quotidien adopteras-tu dès demain ?",
+        "r": "Manger de la main droite en disant Bismillāh, sourire à ceux que tu croises, t'endormir sur le côté droit : choisis-en une."
+      }
+    ],
+    "partage": {
+      "intro": "Des enfants à qui faire aimer le Prophète ﷺ ? Un ami qui veut suivre sa Sunna ?",
+      "fort": "Ce rappel peut faire entrer sa Sunna dans une journée ordinaire.",
+      "whatsapp": "🌿 Une journée avec le Prophète ﷺ…\n\nJarīr disait : « Il ne m'a jamais vu sans me sourire. » (al-Bukhârî)\n\nSes gestes du quotidien, authentiques 🤍\n\nLe cours :",
+      "emailObjet": "Une journée avec le Prophète ﷺ",
+      "emailCorps": "Salam, j'ai trouvé ce cours sur le quotidien du Prophète ﷺ, plein de sunnas faciles à vivre :"
+    },
+    "conclusion": "Une sunna de plus aujourd'hui, c'est un peu plus de lui dans ta journée.",
+    "boutonFinal": "J'adopte une sunna →"
+  },
+  "ar": {
+    "objet": "يومٌ مع النبي ﷺ 🌿",
+    "preheader": "كيف كان يأكل وينام ويبتسم؟ أفعالٌ يسيرة رواها من عاشوا معه.",
+    "badge": "🌿 ربيع الأول · هديه في يومه",
+    "verset": {
+      "texte": "﴿ لَقَدْ كَانَ لَكُمْ فِي رَسُولِ اللَّهِ أُسْوَةٌ حَسَنَةٌ ﴾",
+      "source": "[الأحزاب: 21]",
+      "taille": 26
+    },
+    "titre": [
+      "يومٌ مع النبي ﷺ…",
+      "كيف كان يأكل وينام ويبتسم؟"
+    ],
+    "sousTitre": [
+      "أفعاله اليومية كما رواها من رأوه.",
+      "سننٌ يسيرةٌ نعيشها اليوم."
+    ],
+    "bouton": "اكتشف هديه اليومي ←",
+    "etiquettes": "السيرة · الشمائل · السنّة · اليوميات · TahaLearn",
+    "hadith": {
+      "intro": "كان لأنس أخٌ صغير يلعب بطائر، فكان النبي ﷺ إذا جاء يقول:",
+      "texte": "يَا أَبَا عُمَيْرٍ مَا فَعَلَ النُّغَيْرُ",
+      "source": "[رواه البخاري: 6203]"
+    },
+    "questions": [
+      {
+        "q": "كيف كان يأكل؟",
+        "r": "«مَا عَابَ النَّبِيُّ ﷺ طَعَامًا قَطُّ، إِنِ اشْتَهَاهُ أَكَلَهُ، وَإِلاَّ تَرَكَهُ»، وكان يعلّم: «يَا غُلاَمُ سَمِّ اللَّهَ، وَكُلْ بِيَمِينِكَ» (رواه البخاري)"
+      },
+      {
+        "q": "على أيّ شيءٍ كان ينام؟",
+        "r": "«كَانَ فِرَاشُ رَسُولِ اللَّهِ ﷺ مِنْ أَدَمٍ، وَحَشْوُهُ مِنْ لِيفٍ»، وقبل النوم الوضوء ثم الاضطجاع على الشق الأيمن (رواه البخاري)."
+      },
+      {
+        "q": "هل كان يضحك؟",
+        "r": "كان يبتسم، قالت عائشة: «إِنَّمَا كَانَ يَتَبَسَّمُ»، وقال جرير: «وَلاَ رَآنِي إِلاَّ تَبَسَّمَ فِي وَجْهِي» (رواه البخاري)."
+      },
+      {
+        "q": "هل يمكن أن تلتزم سنّةً مدى العمر؟",
+        "r": "سمعت أم حبيبة فضل اثنتي عشرة ركعة في اليوم فقالت: «فَمَا تَرَكْتُهُنَّ مُنْذُ سَمِعْتُهُنَّ مِنْ رَسُولِ اللَّهِ ﷺ» (رواه مسلم)."
+      },
+      {
+        "q": "وأنت… أيّ سنّةٍ يومية ستبدأ بها من الغد؟",
+        "r": "الأكل باليمين مع التسمية، أو الابتسامة لمن تلقاه، أو النوم على الشق الأيمن: اختر واحدة."
+      }
+    ],
+    "partage": {
+      "intro": "أطفالٌ تحبّبهم في النبي ﷺ؟ أو صديقٌ يريد اتّباع سنّته؟",
+      "fort": "قد يُدخل هذا التذكير سنّته في يومٍ عادي.",
+      "whatsapp": "🌿 يومٌ مع النبي ﷺ…\n\nقال جرير: «وَلاَ رَآنِي إِلاَّ تَبَسَّمَ فِي وَجْهِي» (رواه البخاري)\n\nهديه اليومي الثابت 🤍\n\nالدورة:",
+      "emailObjet": "يومٌ مع النبي ﷺ",
+      "emailCorps": "السلام عليكم، وجدت هذه الدورة عن هدي النبي ﷺ في يومه، مليئة بسننٍ يسيرة:"
+    },
+    "conclusion": "سنّةٌ زائدة اليوم، شيءٌ أكثر من هديه في يومك.",
+    "boutonFinal": "أبدأ بسنّة ←"
+  },
+  "en": {
+    "objet": "A day with the Prophet ﷺ 🌿",
+    "preheader": "How did he eat, sleep, smile? Simple gestures, reported by those who lived with him.",
+    "badge": "🌿 Rabī' al-Awwal · his everyday ways",
+    "verset": {
+      "texte": "﴿ لَقَدْ كَانَ لَكُمْ فِي رَسُولِ اللَّهِ أُسْوَةٌ حَسَنَةٌ ﴾",
+      "source": "“There has certainly been for you in the Messenger of Allah an excellent pattern.” — Al-Aḥzāb, 21",
+      "taille": 26
+    },
+    "titre": [
+      "A day with the Prophet ﷺ…",
+      "how did he eat, sleep, smile?"
+    ],
+    "sousTitre": [
+      "His everyday gestures, reported by those who saw him.",
+      "So many sunnahs that are easy to live today."
+    ],
+    "bouton": "Discover his daily life →",
+    "etiquettes": "Seerah · Shamā'il · Sunnah · Daily life · TahaLearn",
+    "hadith": {
+      "intro": "Anas had a little brother who played with a bird. When the Prophet ﷺ came, he would say to him:",
+      "texte": "يَا أَبَا عُمَيْرٍ مَا فَعَلَ النُّغَيْرُ",
+      "traduction": "“Abū 'Umayr, what happened to the little sparrow?”",
+      "source": "Reported by al-Bukhārī (6203)"
+    },
+    "questions": [
+      {
+        "q": "How did he eat?",
+        "r": "“He never criticised food: if he liked it he ate it, otherwise he left it.” And he taught: “Mention the name of Allah and eat with your right hand.” (al-Bukhārī)"
+      },
+      {
+        "q": "What did he sleep on?",
+        "r": "A leather mattress stuffed with palm fibre. Before sleeping: ablution, then lying on the right side (al-Bukhārī)."
+      },
+      {
+        "q": "Did he laugh?",
+        "r": "He smiled: “he would only smile”, said 'Āisha. And Jarīr: “he never saw me without smiling at me.” (al-Bukhārī)"
+      },
+      {
+        "q": "Can you adopt a sunnah for life?",
+        "r": "Umm Ḥabība heard of the merit of the twelve daily rak'as and said: “I have never left them since.” (Muslim)"
+      },
+      {
+        "q": "And you… which everyday sunnah will you adopt from tomorrow?",
+        "r": "Eating with your right hand saying Bismillāh, smiling at those you meet, sleeping on your right side: choose one."
+      }
+    ],
+    "partage": {
+      "intro": "Children you'd like to help love the Prophet ﷺ? A friend who wants to follow his Sunnah?",
+      "fort": "This reminder could bring his Sunnah into an ordinary day.",
+      "whatsapp": "🌿 A day with the Prophet ﷺ…\n\nJarīr said: “He never saw me without smiling at me.” (al-Bukhārī)\n\nHis authentic daily ways 🤍\n\nThe course:",
+      "emailObjet": "A day with the Prophet ﷺ",
+      "emailCorps": "Salam, I found this course on the Prophet's ﷺ daily life, full of easy sunnahs:"
+    },
+    "conclusion": "One more sunnah today is a little more of him in your day.",
+    "boutonFinal": "I'm adopting a sunnah →"
+  }
+}

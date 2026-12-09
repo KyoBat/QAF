@@ -1,0 +1,182 @@
+{
+  "id": "2027-03-19",
+  "cours": "aqeedah-avancee",
+  "palette": "indigo",
+  "sources": [
+    "Verset : Al-Fath 4 (aqeedah-advanced/006, Réflexion)",
+    "Hadith encadré : Muslim 2750, Handhala (aqeedah-advanced/006, Récit des Salaf)",
+    "Q1 : Al-Anfâl 2 ; Q2 : Ar-Ra'd 28, al-Bukhârî 5534 et Muslim 2628 (le porteur de musc) ; Q3 : al-Bukhârî 6465, Muslim 783 (texte de Muslim en arabe), cas « l'élan de Ramadan qui s'estompe » ; Q4 : Az-Zumar 53 — tous dans aqeedah-advanced/006",
+    "Non cités : « renouvelez votre foi », « chaque chose a son ardeur » (retirés du cours).",
+    "Textes vérifiés le 09/12/2026 : hadiths dans le corpus fawazahmed0 (numérotation 'Abd al-Bâqî pour Muslim), versets via api.alquran.cloud (quran-simple, Hamidullah, Sahih International) ; traductions françaises reprises des leçons."
+  ],
+  "fr": {
+    "objet": "Après Ramadan : comment garder ta foi vivante 🌱",
+    "preheader": "Ta foi a grandi pendant Ramadan. Voici comment la garder, même un peu, chaque jour.",
+    "badge": "🌱 Après Ramadan · garder l'élan",
+    "verset": {
+      "texte": "﴿ هُوَ الَّذِي أَنْزَلَ السَّكِينَةَ فِي قُلُوبِ الْمُؤْمِنِينَ لِيَزْدَادُوا إِيمَانًا مَعَ إِيمَانِهِمْ ﴾",
+      "source": "« C'est Lui qui a fait descendre la quiétude dans les cœurs des croyants afin qu'ils ajoutent une foi à leur foi. » — Al-Fath, 4",
+      "taille": 23
+    },
+    "titre": [
+      "Ta foi a grandi pendant Ramadan…",
+      "voici comment la garder vivante."
+    ],
+    "sousTitre": [
+      "La foi augmente et diminue : c'est normal.",
+      "L'important, c'est de la nourrir, un peu, chaque jour."
+    ],
+    "bouton": "Comprendre la foi qui grandit →",
+    "etiquettes": "Foi · Constance · Après Ramadan · Dhikr · TahaLearn",
+    "hadith": {
+      "intro": "Handhala craignait d'être devenu hypocrite, parce que sa ferveur retombait une fois rentré chez lui. Le Prophète ﷺ lui dit :",
+      "texte": "وَلَكِنْ يَا حَنْظَلَةُ سَاعَةً وَسَاعَةً",
+      "traduction": "« Mais, ô Handhala : une heure et une heure. »",
+      "source": "Rapporté par Muslim (2750)"
+    },
+    "questions": [
+      {
+        "q": "Ta foi peut-elle grandir ?",
+        "r": "Oui : « Et quand Ses versets leur sont récités, cela fait augmenter leur foi. » (Al-Anfâl, 2)"
+      },
+      {
+        "q": "Qu'est-ce qui la nourrit au quotidien ?",
+        "r": "Le rappel d'Allah : « c'est par l'évocation d'Allah que les cœurs se tranquillisent » (Ar-Ra'd, 28), la lecture du Coran, et la compagnie des gens de bien, comme le porteur de musc (al-Bukhârî, Muslim)."
+      },
+      {
+        "q": "Faut-il garder tout ce que tu faisais en Ramadan ?",
+        "r": "« L'œuvre la plus aimée d'Allah est la plus régulière, même si elle est peu. » (al-Bukhârî, Muslim) Garde peu, mais garde-le."
+      },
+      {
+        "q": "Et si tu as relâché tes efforts ?",
+        "r": "« Ne désespérez pas de la miséricorde d'Allah. Car Allah pardonne tous les péchés. » (Az-Zumar, 53) On peut toujours reprendre, dès aujourd'hui."
+      },
+      {
+        "q": "Et toi… quelle habitude de Ramadan vas-tu garder, même petite ?",
+        "r": "Deux rak'a la nuit, une page de Coran, un dhikr du matin : choisis-en une, et tiens-la."
+      }
+    ],
+    "partage": {
+      "intro": "Un proche qui se sent moins motivé depuis l'Aïd ? Une amie qui aimerait garder l'élan ?",
+      "fort": "Ce rappel peut l'aider à garder la lumière de Ramadan.",
+      "whatsapp": "🌱 Ta foi a grandi pendant Ramadan…\n\nLe Prophète ﷺ a dit : « L'œuvre la plus aimée d'Allah est la plus régulière, même si elle est peu. » (al-Bukhârî, Muslim)\n\nGardons une habitude, même petite 🤍\n\nLe cours :",
+      "emailObjet": "Garder l'élan de Ramadan",
+      "emailCorps": "Salam, j'ai trouvé ce cours qui explique comment la foi grandit et comment la garder vivante après Ramadan :"
+    },
+    "conclusion": "Un peu, chaque jour : c'est ainsi que la foi reste vivante.",
+    "boutonFinal": "Je garde l'élan →"
+  },
+  "ar": {
+    "objet": "بعد رمضان: كيف تحافظ على إيمانك حيًّا 🌱",
+    "preheader": "زاد إيمانك في رمضان، فإليك كيف تحافظ عليه، ولو قليلًا كل يوم.",
+    "badge": "🌱 بعد رمضان · لنحافظ على الهمّة",
+    "verset": {
+      "texte": "﴿ هُوَ الَّذِي أَنْزَلَ السَّكِينَةَ فِي قُلُوبِ الْمُؤْمِنِينَ لِيَزْدَادُوا إِيمَانًا مَعَ إِيمَانِهِمْ ﴾",
+      "source": "[الفتح: 4]",
+      "taille": 23
+    },
+    "titre": [
+      "زاد إيمانك في رمضان…",
+      "فإليك كيف تحافظ عليه."
+    ],
+    "sousTitre": [
+      "الإيمان يزيد وينقص، وهذا أمرٌ طبيعي.",
+      "المهمّ أن تغذّيه، ولو قليلًا كل يوم."
+    ],
+    "bouton": "افهم زيادة الإيمان ←",
+    "etiquettes": "الإيمان · المداومة · بعد رمضان · الذكر · TahaLearn",
+    "hadith": {
+      "intro": "خشي حنظلة أن يكون قد نافق لأن حاله تفتر إذا رجع إلى أهله، فقال له النبي ﷺ:",
+      "texte": "وَلَكِنْ يَا حَنْظَلَةُ سَاعَةً وَسَاعَةً",
+      "source": "[رواه مسلم: 2750]"
+    },
+    "questions": [
+      {
+        "q": "هل يزيد إيمانك؟",
+        "r": "نعم: ﴿ وَإِذَا تُلِيَتْ عَلَيْهِمْ آيَاتُهُ زَادَتْهُمْ إِيمَانًا ﴾ [الأنفال: 2]"
+      },
+      {
+        "q": "ما الذي يغذّيه كل يوم؟",
+        "r": "ذكر الله: ﴿ أَلَا بِذِكْرِ اللَّهِ تَطْمَئِنُّ الْقُلُوبُ ﴾ [الرعد: 28]، وتلاوة القرآن، ومجالسة الصالحين كحامل المسك (رواه البخاري ومسلم)."
+      },
+      {
+        "q": "هل يلزمك أن تحافظ على كل ما كنت تفعله في رمضان؟",
+        "r": "«أَحَبُّ الأَعْمَالِ إِلَى اللَّهِ تَعَالَى أَدْوَمُهَا وَإِنْ قَلَّ» (رواه البخاري ومسلم، واللفظ لمسلم). حافظ على القليل، ولكن داوم عليه."
+      },
+      {
+        "q": "وإن فترتْ همّتك؟",
+        "r": "﴿ لَا تَقْنَطُوا مِنْ رَحْمَةِ اللَّهِ ۚ إِنَّ اللَّهَ يَغْفِرُ الذُّنُوبَ جَمِيعًا ﴾ [الزمر: 53]. يمكنك أن تبدأ من جديد، من اليوم."
+      },
+      {
+        "q": "وأنت… أيّ عادة من رمضان ستحافظ عليها ولو كانت صغيرة؟",
+        "r": "ركعتان في الليل، أو صفحة من القرآن، أو ذكر الصباح: اختر واحدة وداوم عليها."
+      }
+    ],
+    "partage": {
+      "intro": "قريبٌ فترت همّته بعد العيد؟ أو صديقة تحب أن تحافظ على الهمّة؟",
+      "fort": "قد يساعده هذا التذكير على أن يحفظ نور رمضان.",
+      "whatsapp": "🌱 زاد إيمانك في رمضان…\n\nقال النبي ﷺ: «أَحَبُّ الأَعْمَالِ إِلَى اللَّهِ تَعَالَى أَدْوَمُهَا وَإِنْ قَلَّ» (متفق عليه)\n\nلنحافظ على عادةٍ ولو صغيرة 🤍\n\nالدورة:",
+      "emailObjet": "لنحافظ على همّة رمضان",
+      "emailCorps": "السلام عليكم، وجدت هذه الدورة التي تشرح كيف يزيد الإيمان وكيف نحافظ عليه بعد رمضان:"
+    },
+    "conclusion": "قليلٌ كلَّ يوم: هكذا يبقى الإيمان حيًّا.",
+    "boutonFinal": "أحافظ على الهمّة ←"
+  },
+  "en": {
+    "objet": "After Ramadan: how to keep your faith alive 🌱",
+    "preheader": "Your faith grew during Ramadan. Here is how to keep it, even a little, every day.",
+    "badge": "🌱 After Ramadan · keeping the momentum",
+    "verset": {
+      "texte": "﴿ هُوَ الَّذِي أَنْزَلَ السَّكِينَةَ فِي قُلُوبِ الْمُؤْمِنِينَ لِيَزْدَادُوا إِيمَانًا مَعَ إِيمَانِهِمْ ﴾",
+      "source": "“It is He who sent down tranquillity into the hearts of the believers that they would increase in faith along with their faith.” — Al-Fatḥ, 4",
+      "taille": 23
+    },
+    "titre": [
+      "Your faith grew during Ramadan…",
+      "here is how to keep it alive."
+    ],
+    "sousTitre": [
+      "Faith increases and decreases: that is normal.",
+      "What matters is to nourish it, a little, every day."
+    ],
+    "bouton": "Understand how faith grows →",
+    "etiquettes": "Faith · Constancy · After Ramadan · Dhikr · TahaLearn",
+    "hadith": {
+      "intro": "Handhala feared he had become a hypocrite because his fervour faded once he was home. The Prophet ﷺ told him:",
+      "texte": "وَلَكِنْ يَا حَنْظَلَةُ سَاعَةً وَسَاعَةً",
+      "traduction": "“But, O Handhala, there is a time for this and a time for that.”",
+      "source": "Reported by Muslim (2750)"
+    },
+    "questions": [
+      {
+        "q": "Can your faith grow?",
+        "r": "Yes: “when His verses are recited to them, it increases them in faith.” (Al-Anfāl, 2)"
+      },
+      {
+        "q": "What nourishes it day by day?",
+        "r": "The remembrance of Allah: “by the remembrance of Allah hearts are assured” (Ar-Ra'd, 28), reciting the Qur'an, and the company of good people, like the one who carries musk (al-Bukhārī, Muslim)."
+      },
+      {
+        "q": "Do you have to keep everything you did in Ramadan?",
+        "r": "“The most beloved deeds to Allah are the most constant, even if they are few.” (al-Bukhārī, Muslim) Keep a little, but keep it."
+      },
+      {
+        "q": "What if you've slowed down?",
+        "r": "“Do not despair of the mercy of Allah. Indeed, Allah forgives all sins.” (Az-Zumar, 53) You can always start again, today."
+      },
+      {
+        "q": "And you… which Ramadan habit will you keep, even a small one?",
+        "r": "Two rak'as at night, one page of Qur'an, a morning dhikr: choose one, and hold on to it."
+      }
+    ],
+    "partage": {
+      "intro": "Someone close who has felt less motivated since Eid? A friend who would like to keep the momentum?",
+      "fort": "This reminder could help them keep the light of Ramadan.",
+      "whatsapp": "🌱 Your faith grew during Ramadan…\n\nThe Prophet ﷺ said: “The most beloved deeds to Allah are the most constant, even if they are few.” (al-Bukhārī, Muslim)\n\nLet's keep one habit, even a small one 🤍\n\nThe course:",
+      "emailObjet": "Keeping the Ramadan momentum",
+      "emailCorps": "Salam, I found this course explaining how faith grows and how to keep it alive after Ramadan:"
+    },
+    "conclusion": "A little, every day: that is how faith stays alive.",
+    "boutonFinal": "I'm keeping the momentum →"
+  }
+}

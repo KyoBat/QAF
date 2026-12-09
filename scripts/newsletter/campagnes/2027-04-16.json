@@ -1,0 +1,182 @@
+{
+  "id": "2027-04-16",
+  "cours": "seerah-module-4",
+  "palette": "vert",
+  "sources": [
+    "Verset : Al-Mâ'ida 3 (seerah-4/025, descendu à 'Arafa un vendredi : al-Bukhârî 45)",
+    "Hadith encadré : Muslim 1297 (seerah-4/025)",
+    "Q1-Q3 : Muslim 1218, sermon de 'Arafa (le sang et les biens ; les femmes ; le Livre d'Allah) ; Q4 : al-Bukhârî 45 ; Q5 : al-Bukhârî 1741 — tous dans seerah-4/025",
+    "Non cités (retirés des cours) : les « 100 000 pèlerins », « le Livre d'Allah et ma Sunna », 'Umar qui pleure. Présidentielle 2027 : rien de politique.",
+    "Textes vérifiés le 09/12/2026 : hadiths dans le corpus fawazahmed0 (numérotation 'Abd al-Bâqî pour Muslim), versets via api.alquran.cloud (quran-simple, Hamidullah, Sahih International) ; traductions françaises reprises des leçons."
+  ],
+  "fr": {
+    "objet": "Le pèlerinage d'adieu : ce qu'il a voulu qu'on retienne 🕋",
+    "preheader": "À 'Arafa, devant la foule, le Prophète ﷺ a laissé un message. Il nous est parvenu.",
+    "badge": "🕋 Dhul Qa'da · les pèlerins se préparent",
+    "verset": {
+      "texte": "﴿ الْيَوْمَ أَكْمَلْتُ لَكُمْ دِينَكُمْ وَأَتْمَمْتُ عَلَيْكُمْ نِعْمَتِي وَرَضِيتُ لَكُمُ الْإِسْلَامَ دِينًا ﴾",
+      "source": "« Aujourd'hui, J'ai parachevé pour vous votre religion, et accompli sur vous Mon bienfait. Et J'agrée l'Islam comme religion pour vous. » — Al-Mâ'ida, 3",
+      "taille": 23
+    },
+    "titre": [
+      "« Peut-être ne ferai-je plus de pèlerinage après celui-ci »…",
+      "découvre ce qu'il a voulu qu'on retienne."
+    ],
+    "sousTitre": [
+      "Le sermon de 'Arafa, d'après le récit de Jābir.",
+      "Quelques phrases pour toute une vie."
+    ],
+    "bouton": "Découvrir le pèlerinage d'adieu →",
+    "etiquettes": "Sîra · Pèlerinage d'adieu · 'Arafa · Sermon · TahaLearn",
+    "hadith": {
+      "intro": "Lors du pèlerinage d'adieu, Jābir l'entendit dire, du haut de sa monture :",
+      "texte": "لِتَأْخُذُوا مَنَاسِكَكُمْ فَإِنِّي لاَ أَدْرِي لَعَلِّي لاَ أَحُجُّ بَعْدَ حَجَّتِي هَذِهِ",
+      "traduction": "« Prenez [de moi] vos rites, car je ne sais pas : peut-être ne ferai-je plus de pèlerinage après celui-ci. »",
+      "source": "Rapporté par Muslim (1297)"
+    },
+    "questions": [
+      {
+        "q": "Qu'a-t-il dit de la vie et des biens des gens ?",
+        "r": "« Votre sang et vos biens vous sont sacrés, comme est sacré ce jour-ci, en ce mois-ci, dans cette cité-ci. » (Muslim)"
+      },
+      {
+        "q": "Qu'a-t-il demandé au sujet des femmes ?",
+        "r": "« Craignez Allah au sujet des femmes. » Puis il énonça les droits de chacun des époux (Muslim)."
+      },
+      {
+        "q": "Quel héritage nous a-t-il laissé ?",
+        "r": "« Je laisse parmi vous ce après quoi vous ne vous égarerez jamais, si vous vous y attachez : le Livre d'Allah. » (Muslim)"
+      },
+      {
+        "q": "Quel verset est descendu ce jour-là ?",
+        "r": "« Aujourd'hui, J'ai parachevé pour vous votre religion » : descendu alors qu'il se tenait à 'Arafa, un vendredi (al-Bukhârî)."
+      },
+      {
+        "q": "Et toi… quel message de ce sermon transmettras-tu autour de toi ?",
+        "r": "Il l'a demandé lui-même : « Que celui qui est présent transmette à celui qui est absent. » (al-Bukhârî)"
+      }
+    ],
+    "partage": {
+      "intro": "Un proche qui part au Hajj cette année ? Une famille qui aime les récits de la Sîra ?",
+      "fort": "Ce rappel peut lui faire vivre 'Arafa autrement.",
+      "whatsapp": "🕋 Le sermon de 'Arafa…\n\n« Je laisse parmi vous ce après quoi vous ne vous égarerez jamais, si vous vous y attachez : le Livre d'Allah. » (Muslim)\n\nUn message à transmettre 🤍\n\nLe cours :",
+      "emailObjet": "Le pèlerinage d'adieu",
+      "emailCorps": "Salam, j'ai trouvé ce beau récit du pèlerinage d'adieu, je pense qu'il te plaira :"
+    },
+    "conclusion": "Ce qu'il a transmis ce jour-là, c'est à nous de le transmettre.",
+    "boutonFinal": "Je découvre son message →"
+  },
+  "ar": {
+    "objet": "حجة الوداع: ما أراد أن نحفظه 🕋",
+    "preheader": "في عرفة، أمام الجموع، ترك النبي ﷺ وصيّة، وقد بلغتنا.",
+    "badge": "🕋 ذو القعدة · الحجّاج يستعدّون",
+    "verset": {
+      "texte": "﴿ الْيَوْمَ أَكْمَلْتُ لَكُمْ دِينَكُمْ وَأَتْمَمْتُ عَلَيْكُمْ نِعْمَتِي وَرَضِيتُ لَكُمُ الْإِسْلَامَ دِينًا ﴾",
+      "source": "[المائدة: 3]",
+      "taille": 23
+    },
+    "titre": [
+      "«لَعَلِّي لاَ أَحُجُّ بَعْدَ حَجَّتِي هَذِهِ»…",
+      "فاكتشف ما أراد أن نحفظه."
+    ],
+    "sousTitre": [
+      "خطبة عرفة كما رواها جابر.",
+      "كلماتٌ لعمرٍ كامل."
+    ],
+    "bouton": "اكتشف حجة الوداع ←",
+    "etiquettes": "السيرة · حجة الوداع · عرفة · الخطبة · TahaLearn",
+    "hadith": {
+      "intro": "في حجة الوداع سمعه جابر يقول وهو على راحلته:",
+      "texte": "لِتَأْخُذُوا مَنَاسِكَكُمْ فَإِنِّي لاَ أَدْرِي لَعَلِّي لاَ أَحُجُّ بَعْدَ حَجَّتِي هَذِهِ",
+      "source": "[رواه مسلم: 1297]"
+    },
+    "questions": [
+      {
+        "q": "ماذا قال عن دماء الناس وأموالهم؟",
+        "r": "«إِنَّ دِمَاءَكُمْ وَأَمْوَالَكُمْ حَرَامٌ عَلَيْكُمْ كَحُرْمَةِ يَوْمِكُمْ هَذَا فِي شَهْرِكُمْ هَذَا فِي بَلَدِكُمْ هَذَا» (رواه مسلم)"
+      },
+      {
+        "q": "بماذا أوصى في النساء؟",
+        "r": "«فَاتَّقُوا اللَّهَ فِي النِّسَاءِ»، ثم بيّن حقوق كلٍّ من الزوجين (رواه مسلم)."
+      },
+      {
+        "q": "ما الذي تركه لنا؟",
+        "r": "«وَقَدْ تَرَكْتُ فِيكُمْ مَا لَنْ تَضِلُّوا بَعْدَهُ إِنِ اعْتَصَمْتُمْ بِهِ كِتَابَ اللَّهِ» (رواه مسلم)"
+      },
+      {
+        "q": "أيّ آية نزلت يومئذ؟",
+        "r": "﴿ الْيَوْمَ أَكْمَلْتُ لَكُمْ دِينَكُمْ ﴾، نزلت وهو قائم بعرفة يوم جمعة (رواه البخاري)."
+      },
+      {
+        "q": "وأنت… أيّ وصيّة من هذه الخطبة ستبلّغها؟",
+        "r": "هو ﷺ طلب ذلك: «فَلْيُبَلِّغِ الشَّاهِدُ الْغَائِبَ» (رواه البخاري)."
+      }
+    ],
+    "partage": {
+      "intro": "قريبٌ يحجّ هذا العام؟ أو أسرة تحب قصص السيرة؟",
+      "fort": "قد يجعله هذا التذكير يعيش عرفة بقلبٍ آخر.",
+      "whatsapp": "🕋 خطبة عرفة…\n\n«وَقَدْ تَرَكْتُ فِيكُمْ مَا لَنْ تَضِلُّوا بَعْدَهُ إِنِ اعْتَصَمْتُمْ بِهِ كِتَابَ اللَّهِ» (رواه مسلم)\n\nوصيّةٌ نبلّغها 🤍\n\nالدورة:",
+      "emailObjet": "حجة الوداع",
+      "emailCorps": "السلام عليكم، وجدت هذا العرض الجميل لحجة الوداع، أظنه سيعجبك:"
+    },
+    "conclusion": "ما بلّغه يومئذ، علينا أن نبلّغه.",
+    "boutonFinal": "أكتشف وصيّته ←"
+  },
+  "en": {
+    "objet": "The Farewell Pilgrimage: what he wanted us to remember 🕋",
+    "preheader": "At 'Arafa, before the crowd, the Prophet ﷺ left a message. It has reached us.",
+    "badge": "🕋 Dhul Qa'dah · pilgrims are getting ready",
+    "verset": {
+      "texte": "﴿ الْيَوْمَ أَكْمَلْتُ لَكُمْ دِينَكُمْ وَأَتْمَمْتُ عَلَيْكُمْ نِعْمَتِي وَرَضِيتُ لَكُمُ الْإِسْلَامَ دِينًا ﴾",
+      "source": "“This day I have perfected for you your religion and completed My favor upon you and have approved for you Islam as religion.” — Al-Mā'idah, 3",
+      "taille": 23
+    },
+    "titre": [
+      "“Perhaps I will not perform Hajj after this one”…",
+      "discover what he wanted us to remember."
+    ],
+    "sousTitre": [
+      "The sermon of 'Arafa, as narrated by Jābir.",
+      "A few sentences for a whole life."
+    ],
+    "bouton": "Discover the Farewell Pilgrimage →",
+    "etiquettes": "Seerah · Farewell Pilgrimage · 'Arafa · Sermon · TahaLearn",
+    "hadith": {
+      "intro": "During the Farewell Pilgrimage, Jābir heard him say from his mount:",
+      "texte": "لِتَأْخُذُوا مَنَاسِكَكُمْ فَإِنِّي لاَ أَدْرِي لَعَلِّي لاَ أَحُجُّ بَعْدَ حَجَّتِي هَذِهِ",
+      "traduction": "“Take your rites [from me], for I do not know: perhaps I will not perform Hajj after this one.”",
+      "source": "Reported by Muslim (1297)"
+    },
+    "questions": [
+      {
+        "q": "What did he say about people's lives and property?",
+        "r": "“Your blood and your property are sacred to you, as sacred as this day of yours, in this month of yours, in this land of yours.” (Muslim)"
+      },
+      {
+        "q": "What did he ask regarding women?",
+        "r": "“Fear Allah regarding women.” Then he set out the rights of each spouse (Muslim)."
+      },
+      {
+        "q": "What legacy did he leave us?",
+        "r": "“I have left among you that after which you will never go astray if you hold fast to it: the Book of Allah.” (Muslim)"
+      },
+      {
+        "q": "Which verse was revealed that day?",
+        "r": "“This day I have perfected for you your religion”: revealed while he stood at 'Arafa, on a Friday (al-Bukhārī)."
+      },
+      {
+        "q": "And you… which message from this sermon will you pass on?",
+        "r": "He asked for it himself: “Let the one who is present convey it to the one who is absent.” (al-Bukhārī)"
+      }
+    ],
+    "partage": {
+      "intro": "Someone close going on Hajj this year? A family who loves the stories of the Seerah?",
+      "fort": "This reminder could help them live 'Arafa differently.",
+      "whatsapp": "🕋 The sermon of 'Arafa…\n\n“I have left among you that after which you will never go astray if you hold fast to it: the Book of Allah.” (Muslim)\n\nA message to pass on 🤍\n\nThe course:",
+      "emailObjet": "The Farewell Pilgrimage",
+      "emailCorps": "Salam, I found this beautiful account of the Farewell Pilgrimage, I think you'll like it:"
+    },
+    "conclusion": "What he conveyed that day, it is now ours to convey.",
+    "boutonFinal": "I'm discovering his message →"
+  }
+}

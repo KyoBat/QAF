@@ -1,0 +1,182 @@
+{
+  "id": "2027-05-21",
+  "cours": "femmes-heroiques-islam",
+  "palette": "terre",
+  "sources": [
+    "Verset : Âl 'Imrân 195 (début)",
+    "Hadith encadré : al-Bukhârî 3820, Muslim 2432, texte d'al-Bukhârî (heroines/001)",
+    "Q1 : al-Bukhârî 3 (heroines/001) ; Q2 : al-Bukhârî 520 (heroines/003) ; Q3 : al-Bukhârî 101 (heroines/006) ; Q4 : al-Bukhârî 4987 (heroines/006) ; Q5 : Al-Isrâ' 24",
+    "Fête des mères le 30 mai : la question miroir invite à remercier, sans culpabiliser.",
+    "Textes vérifiés le 09/12/2026 : hadiths dans le corpus fawazahmed0 (numérotation 'Abd al-Bâqî pour Muslim), versets via api.alquran.cloud (quran-simple, Hamidullah, Sahih International) ; traductions françaises reprises des leçons."
+  ],
+  "fr": {
+    "objet": "Fête des mères : à la rencontre des héroïnes de l'islam 🌷",
+    "preheader": "Khadīja, Fāṭima, Ḥafṣa… des femmes qui ont porté l'islam. Et celle qui te l'a transmis ?",
+    "badge": "🌷 Mai · les héroïnes de l'islam",
+    "verset": {
+      "texte": "﴿ أَنِّي لَا أُضِيعُ عَمَلَ عَامِلٍ مِنْكُمْ مِنْ ذَكَرٍ أَوْ أُنْثَىٰ ﴾",
+      "source": "« Je ne laisse pas perdre le bien que quiconque parmi vous a fait, homme ou femme. » — Âl 'Imrân, 195",
+      "taille": 25
+    },
+    "titre": [
+      "Les héros de l'islam, tu les connais…",
+      "pars à la rencontre de ses héroïnes."
+    ],
+    "sousTitre": [
+      "Elles ont rassuré, défendu, appris et transmis.",
+      "Leurs histoires sont authentiques, et elles nous parlent encore."
+    ],
+    "bouton": "Découvrir les héroïnes →",
+    "etiquettes": "Khadīja · Fāṭima · Ḥafṣa · Femmes savantes · TahaLearn",
+    "hadith": {
+      "intro": "Jibrīl vint au Prophète ﷺ alors que Khadīja arrivait, et dit :",
+      "texte": "فَاقْرَأْ عَلَيْهَا السَّلاَمَ مِنْ رَبِّهَا وَمِنِّي، وَبَشِّرْهَا بِبَيْتٍ فِي الْجَنَّةِ مِنْ قَصَبٍ، لاَ صَخَبَ فِيهِ وَلاَ نَصَبَ",
+      "traduction": "« Transmets-lui le salut de son Seigneur et le mien, et annonce-lui une maison au Paradis, de perles creuses, où il n'y a ni bruit ni fatigue. »",
+      "source": "Rapporté par al-Bukhârî (3820) et Muslim (2432)"
+    },
+    "questions": [
+      {
+        "q": "Qui l'a rassuré le soir de la première révélation ?",
+        "r": "Khadīja : « Jamais, par Allah ! Allah ne te couvrira jamais d'opprobre. Tu maintiens les liens de parenté… » (al-Bukhârî)"
+      },
+      {
+        "q": "Quelle petite fille a défendu son père devant la Ka'ba ?",
+        "r": "Fāṭima, encore enfant, accourut le débarrasser de ce qu'on avait jeté sur lui pendant sa prosternation (al-Bukhârî)."
+      },
+      {
+        "q": "Les femmes voulaient-elles apprendre ?",
+        "r": "Elles dirent au Prophète ﷺ : « Les hommes nous ont devancées auprès de toi : fixe-nous un jour à toi, pour nous. » Et il le fit (al-Bukhârî)."
+      },
+      {
+        "q": "À qui furent confiées les feuilles du Coran ?",
+        "r": "À Ḥafṣa : c'est chez elle que 'Uthmān les fit chercher pour les recopier dans les exemplaires (al-Bukhârî)."
+      },
+      {
+        "q": "Et toi… la femme qui t'a transmis ta foi, comment vas-tu la remercier ?",
+        "r": "Un appel, une visite, une invocation : « Ô mon Seigneur, fais-leur, à tous deux, miséricorde comme ils m'ont élevé tout petit. » (Al-Isrâ', 24)"
+      }
+    ],
+    "partage": {
+      "intro": "Une maman, une sœur, une amie qui mérite de connaître ces histoires ?",
+      "fort": "Ce rappel peut être un beau cadeau de fête des mères.",
+      "whatsapp": "🌷 À la rencontre des héroïnes de l'islam…\n\nJibrīl dit au Prophète ﷺ : « Transmets à Khadīja le salut de son Seigneur et le mien, et annonce-lui une maison au Paradis. » (al-Bukhârî, Muslim)\n\nLeurs histoires authentiques 🤍\n\nLe cours :",
+      "emailObjet": "Les héroïnes de l'islam",
+      "emailCorps": "Salam, j'ai trouvé ce cours sur les héroïnes de l'islam, je pense qu'il te touchera :"
+    },
+    "conclusion": "Elles ont porté l'islam avec leur cœur : à nous de le transmettre.",
+    "boutonFinal": "Je découvre leurs histoires →"
+  },
+  "ar": {
+    "objet": "عيد الأم: لنتعرّف على بطلات الإسلام 🌷",
+    "preheader": "خديجة، فاطمة، حفصة… نساءٌ حملن الإسلام. ومن نقلته إليك؟",
+    "badge": "🌷 مايو · بطلات الإسلام",
+    "verset": {
+      "texte": "﴿ أَنِّي لَا أُضِيعُ عَمَلَ عَامِلٍ مِنْكُمْ مِنْ ذَكَرٍ أَوْ أُنْثَىٰ ﴾",
+      "source": "[آل عمران: 195]",
+      "taille": 25
+    },
+    "titre": [
+      "تعرف أبطال الإسلام…",
+      "فتعرّف على بطلاته."
+    ],
+    "sousTitre": [
+      "طمأنّ ودافعن وتعلّمن وبلّغن.",
+      "قصصهنّ ثابتة، وما زالت تخاطبنا."
+    ],
+    "bouton": "اكتشف البطلات ←",
+    "etiquettes": "خديجة · فاطمة · حفصة · العالمات · TahaLearn",
+    "hadith": {
+      "intro": "أتى جبريل النبيَّ ﷺ وخديجة مقبلة، فقال:",
+      "texte": "فَاقْرَأْ عَلَيْهَا السَّلاَمَ مِنْ رَبِّهَا وَمِنِّي، وَبَشِّرْهَا بِبَيْتٍ فِي الْجَنَّةِ مِنْ قَصَبٍ، لاَ صَخَبَ فِيهِ وَلاَ نَصَبَ",
+      "source": "[رواه البخاري: 3820، ومسلم: 2432، واللفظ للبخاري]"
+    },
+    "questions": [
+      {
+        "q": "من طمأنه ليلة أول الوحي؟",
+        "r": "خديجة: «كَلاَّ وَاللَّهِ مَا يُخْزِيكَ اللَّهُ أَبَدًا، إِنَّكَ لَتَصِلُ الرَّحِمَ…» (رواه البخاري)"
+      },
+      {
+        "q": "أيّ صغيرة دافعت عن أبيها عند الكعبة؟",
+        "r": "فاطمة، وهي جويرية، أقبلت تسعى فألقت عنه ما وُضع عليه وهو ساجد (رواه البخاري)."
+      },
+      {
+        "q": "هل أرادت النساء أن يتعلّمن؟",
+        "r": "قلن للنبي ﷺ: «غَلَبَنَا عَلَيْكَ الرِّجَالُ، فَاجْعَلْ لَنَا يَوْمًا مِنْ نَفْسِكَ»، ففعل (رواه البخاري)."
+      },
+      {
+        "q": "عند من حُفظت صحف القرآن؟",
+        "r": "عند حفصة، ومنها طلبها عثمان لينسخها في المصاحف (رواه البخاري)."
+      },
+      {
+        "q": "وأنت… المرأة التي نقلت إليك إيمانك، كيف ستشكرها؟",
+        "r": "اتصالٌ، أو زيارة، أو دعاء: ﴿ رَبِّ ارْحَمْهُمَا كَمَا رَبَّيَانِي صَغِيرًا ﴾ [الإسراء: 24]"
+      }
+    ],
+    "partage": {
+      "intro": "أمٌّ، أو أخت، أو صديقة تستحق أن تعرف هذه القصص؟",
+      "fort": "قد يكون هذا التذكير هديةً جميلة في عيد الأم.",
+      "whatsapp": "🌷 لنتعرّف على بطلات الإسلام…\n\nقال جبريل للنبي ﷺ: «فَاقْرَأْ عَلَيْهَا السَّلاَمَ مِنْ رَبِّهَا وَمِنِّي، وَبَشِّرْهَا بِبَيْتٍ فِي الْجَنَّةِ» (متفق عليه)\n\nقصصهنّ الثابتة 🤍\n\nالدورة:",
+      "emailObjet": "بطلات الإسلام",
+      "emailCorps": "السلام عليكم، وجدت هذه الدورة عن بطلات الإسلام، أظنها ستؤثّر فيك:"
+    },
+    "conclusion": "حملن الإسلام بقلوبهنّ، وعلينا أن نبلّغه.",
+    "boutonFinal": "أكتشف قصصهنّ ←"
+  },
+  "en": {
+    "objet": "Mother's Day: meet the heroines of Islam 🌷",
+    "preheader": "Khadīja, Fāṭima, Ḥafṣa… women who carried Islam. And the one who passed it on to you?",
+    "badge": "🌷 May · the heroines of Islam",
+    "verset": {
+      "texte": "﴿ أَنِّي لَا أُضِيعُ عَمَلَ عَامِلٍ مِنْكُمْ مِنْ ذَكَرٍ أَوْ أُنْثَىٰ ﴾",
+      "source": "“Never will I allow to be lost the work of [any] worker among you, whether male or female.” — Āl 'Imrān, 195",
+      "taille": 25
+    },
+    "titre": [
+      "You know the heroes of Islam…",
+      "now meet its heroines."
+    ],
+    "sousTitre": [
+      "They reassured, defended, learned and passed on.",
+      "Their stories are authentic, and they still speak to us."
+    ],
+    "bouton": "Discover the heroines →",
+    "etiquettes": "Khadīja · Fāṭima · Ḥafṣa · Women scholars · TahaLearn",
+    "hadith": {
+      "intro": "Jibrīl came to the Prophet ﷺ as Khadīja was arriving, and said:",
+      "texte": "فَاقْرَأْ عَلَيْهَا السَّلاَمَ مِنْ رَبِّهَا وَمِنِّي، وَبَشِّرْهَا بِبَيْتٍ فِي الْجَنَّةِ مِنْ قَصَبٍ، لاَ صَخَبَ فِيهِ وَلاَ نَصَبَ",
+      "traduction": "“Convey to her the greeting of peace from her Lord and from me, and give her the good news of a house in Paradise made of hollow pearls, where there is neither noise nor fatigue.”",
+      "source": "Reported by al-Bukhārī (3820) and Muslim (2432)"
+    },
+    "questions": [
+      {
+        "q": "Who reassured him on the night of the first revelation?",
+        "r": "Khadīja: “Never, by Allah! Allah will never disgrace you. You keep the ties of kinship…” (al-Bukhārī)"
+      },
+      {
+        "q": "Which little girl defended her father at the Ka'ba?",
+        "r": "Fāṭima, still a child, ran to remove what had been thrown on him while he was in prostration (al-Bukhārī)."
+      },
+      {
+        "q": "Did the women want to learn?",
+        "r": "They said to the Prophet ﷺ: “The men have taken all your time: set a day for us.” And he did (al-Bukhārī)."
+      },
+      {
+        "q": "Who was entrusted with the sheets of the Qur'an?",
+        "r": "Ḥafṣa: it was from her that 'Uthmān requested them to copy them into the codices (al-Bukhārī)."
+      },
+      {
+        "q": "And you… the woman who passed on your faith, how will you thank her?",
+        "r": "A call, a visit, a prayer: “My Lord, have mercy upon them as they brought me up when I was small.” (Al-Isrā', 24)"
+      }
+    ],
+    "partage": {
+      "intro": "A mother, a sister, a friend who deserves to know these stories?",
+      "fort": "This reminder could be a beautiful Mother's Day gift.",
+      "whatsapp": "🌷 Meet the heroines of Islam…\n\nJibrīl said to the Prophet ﷺ: “Convey to Khadīja the greeting of peace from her Lord and from me, and give her the good news of a house in Paradise.” (al-Bukhārī, Muslim)\n\nTheir authentic stories 🤍\n\nThe course:",
+      "emailObjet": "The heroines of Islam",
+      "emailCorps": "Salam, I found this course on the heroines of Islam, I think it will touch you:"
+    },
+    "conclusion": "They carried Islam with their hearts: it is ours to pass it on.",
+    "boutonFinal": "I'm discovering their stories →"
+  }
+}

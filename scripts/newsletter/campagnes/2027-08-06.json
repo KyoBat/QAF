@@ -1,0 +1,182 @@
+{
+  "id": "2027-08-06",
+  "cours": "seerah-module-1",
+  "palette": "vert",
+  "sources": [
+    "Verset : Al-Qalam 4 (seerah-1/004)",
+    "Hadith encadré : al-Bukhârî 7, Abū Sufyān devant Héraclius (seerah-1/004)",
+    "Q1 : al-Bukhârî 7 ; Q2 : al-Bukhârî 4770 ; Q3 : al-Bukhârî 3 ; Q4 : Yūnus 16, al-Bukhârî 3851 — tous dans seerah-1/004",
+    "Le surnom « al-Amīn » (Musnad Aḥmad 15504, hors des deux Ṣaḥīḥ) n'est pas utilisé dans la campagne. Rabī' al-Awwal 1449 commence le 3 août (Umm al-Qura) ; aucune position sur le Mawlid. Non cités : naissance l'année de l'Éléphant, Ḥalīma, Baḥīrā.",
+    "Textes vérifiés le 09/12/2026 : hadiths dans le corpus fawazahmed0 (numérotation 'Abd al-Bâqî pour Muslim), versets via api.alquran.cloud (quran-simple, Hamidullah, Sahih International) ; traductions françaises reprises des leçons."
+  ],
+  "fr": {
+    "objet": "Rabī' al-Awwal : quarante ans de confiance 🌿",
+    "preheader": "Avant la révélation, même ses ennemis ne l'accusaient pas de mentir. Comment se construit une telle confiance ?",
+    "badge": "🌿 Rabī' al-Awwal · avant la révélation",
+    "verset": {
+      "texte": "﴿ وَإِنَّكَ لَعَلَىٰ خُلُقٍ عَظِيمٍ ﴾",
+      "source": "« Et tu es certes, d'une moralité éminente. » — Al-Qalam, 4",
+      "taille": 28
+    },
+    "titre": [
+      "Quarante ans parmi les siens, sans jamais être accusé de mentir…",
+      "la confiance se construit."
+    ],
+    "sousTitre": [
+      "Ce qu'ont dit de lui ceux qui l'ont connu,",
+      "même ses adversaires."
+    ],
+    "bouton": "Découvrir sa jeunesse →",
+    "etiquettes": "Sîra · Sincérité · Caractère · Rabī' al-Awwal · TahaLearn",
+    "hadith": {
+      "intro": "Héraclius interrogea Abū Sufyān, alors ennemi déclaré du Prophète ﷺ. Abū Sufyān raconte :",
+      "texte": "فَهَلْ كُنْتُمْ تَتَّهِمُونَهُ بِالْكَذِبِ قَبْلَ أَنْ يَقُولَ مَا قَالَ قُلْتُ لاَ",
+      "traduction": "« Il demanda : « L'accusiez-vous de mensonge avant qu'il ne dise ce qu'il a dit ? » Je dis : « Non. » »",
+      "source": "Rapporté par al-Bukhârî (7)"
+    },
+    "questions": [
+      {
+        "q": "Qu'en conclut Héraclius ?",
+        "r": "« J'ai compris qu'il ne pouvait pas s'abstenir de mentir aux gens, puis mentir sur Allah. » (al-Bukhârî)"
+      },
+      {
+        "q": "Que répondit Quraysh quand il les appela du haut d'aṣ-Ṣafā ?",
+        "r": "D'une seule voix : « Nous n'avons jamais connu de toi que la vérité. » (al-Bukhârî)"
+      },
+      {
+        "q": "Comment son épouse le décrivait-elle ?",
+        "r": "Khadīja : « Tu maintiens les liens de parenté, tu portes la charge de celui qui ne peut se suffire, tu donnes à celui qui n'a rien, tu honores ton hôte. » (al-Bukhârî)"
+      },
+      {
+        "q": "Combien de temps a-t-il vécu parmi eux avant la révélation ?",
+        "r": "Quarante ans (al-Bukhârî). Le Coran lui fait dire : « Je suis bien resté, avant cela, tout un âge parmi vous. » (Yūnus, 16)"
+      },
+      {
+        "q": "Et toi… quelle confiance veux-tu inspirer à tes proches ?",
+        "r": "Elle se construit jour après jour : une promesse tenue, une parole vraie, un service rendu. Commence par une seule aujourd'hui."
+      }
+    ],
+    "partage": {
+      "intro": "Un proche qui aime la Sîra ? Un jeune qui se construit ?",
+      "fort": "Ce rappel peut lui donner un modèle pour toute une vie.",
+      "whatsapp": "🌿 Quarante ans de confiance…\n\nHéraclius demanda à Abū Sufyān, son ennemi : « L'accusiez-vous de mensonge avant qu'il ne dise ce qu'il a dit ? » — « Non. » (al-Bukhârî)\n\nSa jeunesse, racontée par ceux qui l'ont connu 🤍\n\nLe cours :",
+      "emailObjet": "Sa jeunesse, avant la révélation",
+      "emailCorps": "Salam, pour Rabī' al-Awwal, voici sa jeunesse racontée par ceux qui l'ont connu :"
+    },
+    "conclusion": "« Il nous ordonne la prière, la sincérité, la chasteté et les liens de parenté » : ainsi le résumait Abū Sufyān (al-Bukhârî).",
+    "boutonFinal": "Je découvre sa jeunesse →"
+  },
+  "ar": {
+    "objet": "ربيع الأول: أربعون عامًا من الثقة 🌿",
+    "preheader": "قبل الوحي، لم يتّهمه حتى أعداؤه بالكذب. فكيف تُبنى هذه الثقة؟",
+    "badge": "🌿 ربيع الأول · قبل البعثة",
+    "verset": {
+      "texte": "﴿ وَإِنَّكَ لَعَلَىٰ خُلُقٍ عَظِيمٍ ﴾",
+      "source": "[القلم: 4]",
+      "taille": 28
+    },
+    "titre": [
+      "أربعون عامًا بين قومه، لم يُتّهم بالكذب قط…",
+      "فالثقة تُبنى."
+    ],
+    "sousTitre": [
+      "ما قاله عنه من عرفوه،",
+      "حتى خصومه."
+    ],
+    "bouton": "اكتشف شبابه ←",
+    "etiquettes": "السيرة · الصدق · الخلق · ربيع الأول · TahaLearn",
+    "hadith": {
+      "intro": "سأل هرقلُ أبا سفيان، وكان يومئذ عدوًّا للنبي ﷺ، فقال أبو سفيان:",
+      "texte": "فَهَلْ كُنْتُمْ تَتَّهِمُونَهُ بِالْكَذِبِ قَبْلَ أَنْ يَقُولَ مَا قَالَ قُلْتُ لاَ",
+      "source": "[رواه البخاري: 7]"
+    },
+    "questions": [
+      {
+        "q": "ماذا استنتج هرقل؟",
+        "r": "«فَقَدْ أَعْرِفُ أَنَّهُ لَمْ يَكُنْ لِيَذَرَ الْكَذِبَ عَلَى النَّاسِ وَيَكْذِبَ عَلَى اللَّهِ» (رواه البخاري)"
+      },
+      {
+        "q": "بماذا أجابت قريش حين ناداهم من الصفا؟",
+        "r": "بصوتٍ واحد: «مَا جَرَّبْنَا عَلَيْكَ إِلاَّ صِدْقًا» (رواه البخاري)"
+      },
+      {
+        "q": "كيف وصفته زوجته؟",
+        "r": "خديجة: «إِنَّكَ لَتَصِلُ الرَّحِمَ، وَتَحْمِلُ الْكَلَّ، وَتَكْسِبُ الْمَعْدُومَ، وَتَقْرِي الضَّيْفَ» (رواه البخاري)"
+      },
+      {
+        "q": "كم عاش بينهم قبل الوحي؟",
+        "r": "أربعين سنة (رواه البخاري)، وفي القرآن: ﴿ فَقَدْ لَبِثْتُ فِيكُمْ عُمُرًا مِنْ قَبْلِهِ ﴾ [يونس: 16]"
+      },
+      {
+        "q": "وأنت… أيّ ثقةٍ تريد أن تبنيها عند أهلك؟",
+        "r": "تُبنى يومًا بعد يوم: وعدٌ تفي به، وكلمةٌ صادقة، وخدمةٌ تقدّمها. ابدأ بواحدةٍ اليوم."
+      }
+    ],
+    "partage": {
+      "intro": "قريبٌ يحب السيرة؟ أو شابٌّ يبني شخصيته؟",
+      "fort": "قد يمنحه هذا التذكير قدوةً لعمرٍ كامل.",
+      "whatsapp": "🌿 أربعون عامًا من الثقة…\n\nسأل هرقل أبا سفيان: «فَهَلْ كُنْتُمْ تَتَّهِمُونَهُ بِالْكَذِبِ قَبْلَ أَنْ يَقُولَ مَا قَالَ» قال: «لاَ» (رواه البخاري)\n\nشبابه كما رواه من عرفوه 🤍\n\nالدورة:",
+      "emailObjet": "شبابه ﷺ قبل البعثة",
+      "emailCorps": "السلام عليكم، في ربيع الأول، إليك شبابه ﷺ كما رواه من عرفوه:"
+    },
+    "conclusion": "«يَأْمُرُنَا بِالصَّلاَةِ وَالصِّدْقِ وَالْعَفَافِ وَالصِّلَةِ»: هكذا لخّص أبو سفيان دعوته (رواه البخاري).",
+    "boutonFinal": "أكتشف شبابه ←"
+  },
+  "en": {
+    "objet": "Rabī' al-Awwal: forty years of trust 🌿",
+    "preheader": "Before the revelation, not even his enemies accused him of lying. How is such trust built?",
+    "badge": "🌿 Rabī' al-Awwal · before the revelation",
+    "verset": {
+      "texte": "﴿ وَإِنَّكَ لَعَلَىٰ خُلُقٍ عَظِيمٍ ﴾",
+      "source": "“And indeed, you are of a great moral character.” — Al-Qalam, 4",
+      "taille": 28
+    },
+    "titre": [
+      "Forty years among his people, never accused of lying…",
+      "trust is built."
+    ],
+    "sousTitre": [
+      "What those who knew him said about him,",
+      "even his opponents."
+    ],
+    "bouton": "Discover his youth →",
+    "etiquettes": "Seerah · Truthfulness · Character · Rabī' al-Awwal · TahaLearn",
+    "hadith": {
+      "intro": "Heraclius questioned Abū Sufyān, then a declared enemy of the Prophet ﷺ. Abū Sufyān recounts:",
+      "texte": "فَهَلْ كُنْتُمْ تَتَّهِمُونَهُ بِالْكَذِبِ قَبْلَ أَنْ يَقُولَ مَا قَالَ قُلْتُ لاَ",
+      "traduction": "“He asked: ‘Did you accuse him of lying before he said what he said?’ I said: ‘No.’”",
+      "source": "Reported by al-Bukhārī (7)"
+    },
+    "questions": [
+      {
+        "q": "What did Heraclius conclude?",
+        "r": "“I understood that he would not refrain from lying to people and then lie about Allah.” (al-Bukhārī)"
+      },
+      {
+        "q": "What did Quraysh answer when he called them from aṣ-Ṣafā?",
+        "r": "With one voice: “We have never experienced anything from you but the truth.” (al-Bukhārī)"
+      },
+      {
+        "q": "How did his wife describe him?",
+        "r": "Khadīja: “You keep the ties of kinship, you carry the burden of the weak, you give to the destitute, you honour your guest.” (al-Bukhārī)"
+      },
+      {
+        "q": "How long did he live among them before the revelation?",
+        "r": "Forty years (al-Bukhārī). The Qur'an has him say: “I had remained among you a lifetime before it.” (Yūnus, 16)"
+      },
+      {
+        "q": "And you… what trust do you want to inspire in those close to you?",
+        "r": "It is built day after day: a promise kept, a true word, a favour done. Start with one today."
+      }
+    ],
+    "partage": {
+      "intro": "Someone close who loves the Seerah? A young person building themselves?",
+      "fort": "This reminder could give them a model for a whole life.",
+      "whatsapp": "🌿 Forty years of trust…\n\nHeraclius asked Abū Sufyān, his enemy: “Did you accuse him of lying before he said what he said?” — “No.” (al-Bukhārī)\n\nHis youth, told by those who knew him 🤍\n\nThe course:",
+      "emailObjet": "His youth, before the revelation",
+      "emailCorps": "Salam, for Rabī' al-Awwal, here is his youth as told by those who knew him:"
+    },
+    "conclusion": "“He orders us to pray, to be truthful, chaste and to keep the ties of kinship”: that is how Abū Sufyān summed it up (al-Bukhārī).",
+    "boutonFinal": "I'm discovering his youth →"
+  }
+}

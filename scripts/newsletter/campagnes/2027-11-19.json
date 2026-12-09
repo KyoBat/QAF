@@ -1,0 +1,182 @@
+{
+  "id": "2027-11-19",
+  "cours": "fiqh-muamalat",
+  "palette": "canard",
+  "sources": [
+    "Verset : Al-Baqara 275 (fiqh-muamalat/001 et 002)",
+    "Hadith encadré : al-Bukhârî 2110, Muslim 1532 — texte d'al-Bukhârî (fiqh-muamalat/002)",
+    "Q1 : Muslim 1015 ; Q2 : al-Bukhârî 52, Muslim 1599 ; Q3 : al-Bukhârî 2076 ; Q4 : résolutions de l'Académie internationale du fiqh islamique n° 51 et 108 (fiqh-muamalat/003 et 006), sans en résumer le contenu ; Q5 : Al-Baqara 276",
+    "Non cités (retirés du cours) : Ibn Mājah 2139, at-Tirmidhî 614, « lā ḍarar wa lā ḍirār ». Black Friday le 26 novembre 2027.",
+    "Textes vérifiés le 09/12/2026 : hadiths dans le corpus fawazahmed0 (numérotation 'Abd al-Bâqî pour Muslim), versets via api.alquran.cloud (quran-simple, Hamidullah, Sahih International) ; traductions françaises reprises des leçons."
+  ],
+  "fr": {
+    "objet": "Black Friday : et si tu cherchais la baraka ? 🛍️",
+    "preheader": "Avant les promos, un rappel : ce qui rend un achat béni, et ce qui lui retire sa bénédiction.",
+    "badge": "🛍️ Novembre · avant Black Friday",
+    "verset": {
+      "texte": "﴿ وَأَحَلَّ اللَّهُ الْبَيْعَ وَحَرَّمَ الرِّبَا ﴾",
+      "source": "« Alors qu'Allah a rendu licite le commerce, et illicite l'intérêt. » — Al-Baqara, 275",
+      "taille": 28
+    },
+    "titre": [
+      "Black Friday arrive…",
+      "et si tu cherchais la baraka plutôt que la promo ?"
+    ],
+    "sousTitre": [
+      "Acheter, vendre, payer : l'islam éclaire chaque geste.",
+      "Pour consommer en paix avec sa conscience."
+    ],
+    "bouton": "Découvrir le fiqh des transactions →",
+    "etiquettes": "Transactions · Halal · Baraka · Consommation · TahaLearn",
+    "hadith": {
+      "intro": "Le Prophète ﷺ a dit :",
+      "texte": "الْبَيِّعَانِ بِالْخِيَارِ مَا لَمْ يَتَفَرَّقَا، فَإِنْ صَدَقَا وَبَيَّنَا بُورِكَ لَهُمَا فِي بَيْعِهِمَا، وَإِنْ كَذَبَا وَكَتَمَا مُحِقَتْ بَرَكَةُ بَيْعِهِمَا",
+      "traduction": "« Les deux parties à une vente ont le choix tant qu'elles ne se sont pas séparées. Si elles sont sincères et expliquent clairement, leur vente est bénie. Si elles mentent et cachent, la bénédiction de leur vente est effacée. »",
+      "source": "Rapporté par al-Bukhârî (2110) et Muslim (1532)"
+    },
+    "questions": [
+      {
+        "q": "Qu'est-ce qu'Allah accepte ?",
+        "r": "« Allah est bon et n'accepte que ce qui est bon. » (Muslim)"
+      },
+      {
+        "q": "Un doute sur un achat ?",
+        "r": "« Le licite est clair et l'illicite est clair. Entre les deux se trouvent des choses ambiguës… Celui qui se garde des choses ambiguës préserve sa religion et son honneur. » (al-Bukhârî, Muslim)"
+      },
+      {
+        "q": "Comment être un acheteur que l'on aime ?",
+        "r": "« Qu'Allah fasse miséricorde à un homme facile quand il vend, quand il achète et quand il réclame son dû. » (al-Bukhârî)"
+      },
+      {
+        "q": "Acheter à crédit, payer par carte ?",
+        "r": "Le cours présente ce qu'en a décidé l'Académie internationale du fiqh islamique (résolutions n° 51 et 108), pour acheter l'esprit tranquille."
+      },
+      {
+        "q": "Et toi… de quoi as-tu vraiment besoin cette année ?",
+        "r": "Avant de cliquer, pose-toi la question. Et si une part de ton budget devenait une aumône ? « Allah fait fructifier les aumônes. » (Al-Baqara, 276)"
+      }
+    ],
+    "partage": {
+      "intro": "Un proche qui attend les promos ? Un ami commerçant ?",
+      "fort": "Ce rappel peut mettre un peu de baraka dans ses achats.",
+      "whatsapp": "🛍️ Avant Black Friday…\n\nLe Prophète ﷺ a dit : « Si elles sont sincères et expliquent clairement, leur vente est bénie. » (al-Bukhârî, Muslim)\n\nCherchons la baraka 🤍\n\nLe cours :",
+      "emailObjet": "Black Friday et baraka",
+      "emailCorps": "Salam, avant Black Friday, voici un rappel sur ce qui rend un achat béni :"
+    },
+    "conclusion": "Un achat sincère et halal porte la baraka.",
+    "boutonFinal": "Je cherche la baraka →"
+  },
+  "ar": {
+    "objet": "الجمعة السوداء: ماذا لو بحثتَ عن البركة؟ 🛍️",
+    "preheader": "قبل التخفيضات، تذكير: ما الذي يبارك الشراء، وما الذي يمحق بركته.",
+    "badge": "🛍️ نوفمبر · قبل الجمعة السوداء",
+    "verset": {
+      "texte": "﴿ وَأَحَلَّ اللَّهُ الْبَيْعَ وَحَرَّمَ الرِّبَا ﴾",
+      "source": "[البقرة: 275]",
+      "taille": 28
+    },
+    "titre": [
+      "أقبلت الجمعة السوداء…",
+      "فماذا لو بحثتَ عن البركة لا عن التخفيض؟"
+    ],
+    "sousTitre": [
+      "البيع والشراء والدفع: الإسلام ينير كل خطوة.",
+      "لتشتري وضميرك مطمئن."
+    ],
+    "bouton": "اكتشف فقه المعاملات ←",
+    "etiquettes": "المعاملات · الحلال · البركة · الاستهلاك · TahaLearn",
+    "hadith": {
+      "intro": "قال النبي ﷺ:",
+      "texte": "الْبَيِّعَانِ بِالْخِيَارِ مَا لَمْ يَتَفَرَّقَا، فَإِنْ صَدَقَا وَبَيَّنَا بُورِكَ لَهُمَا فِي بَيْعِهِمَا، وَإِنْ كَذَبَا وَكَتَمَا مُحِقَتْ بَرَكَةُ بَيْعِهِمَا",
+      "source": "[رواه البخاري: 2110، ومسلم: 1532، واللفظ للبخاري]"
+    },
+    "questions": [
+      {
+        "q": "ماذا يقبل الله؟",
+        "r": "«إِنَّ اللَّهَ طَيِّبٌ لاَ يَقْبَلُ إِلاَّ طَيِّبًا» (رواه مسلم)"
+      },
+      {
+        "q": "تشكّ في شراءٍ ما؟",
+        "r": "«الْحَلاَلُ بَيِّنٌ وَالْحَرَامُ بَيِّنٌ»، وبينهما أمورٌ مشتبهة، فمن اتّقاها استبرأ لدينه وعرضه (رواه البخاري ومسلم)."
+      },
+      {
+        "q": "كيف تكون مشتريًا محبوبًا؟",
+        "r": "«رَحِمَ اللَّهُ رَجُلاً سَمْحًا إِذَا بَاعَ وَإِذَا اشْتَرَى وَإِذَا اقْتَضَى» (رواه البخاري)"
+      },
+      {
+        "q": "الشراء بالتقسيط، والدفع بالبطاقة؟",
+        "r": "تعرض الدورة ما قرّره مجمع الفقه الإسلامي الدولي (القراران 51 و108)، لتشتري مطمئنًّا."
+      },
+      {
+        "q": "وأنت… ما الذي تحتاجه حقًّا هذا العام؟",
+        "r": "اسأل نفسك قبل أن تنقر. وماذا لو جعلتَ جزءًا من ميزانيتك صدقة؟ ﴿ وَيُرْبِي الصَّدَقَاتِ ﴾ [البقرة: 276]"
+      }
+    ],
+    "partage": {
+      "intro": "قريبٌ ينتظر التخفيضات؟ أو صديقٌ تاجر؟",
+      "fort": "قد يضع هذا التذكير شيئًا من البركة في مشترياته.",
+      "whatsapp": "🛍️ قبل الجمعة السوداء…\n\nقال النبي ﷺ: «فَإِنْ صَدَقَا وَبَيَّنَا بُورِكَ لَهُمَا فِي بَيْعِهِمَا» (متفق عليه)\n\nلنبحث عن البركة 🤍\n\nالدورة:",
+      "emailObjet": "الجمعة السوداء والبركة",
+      "emailCorps": "السلام عليكم، قبل الجمعة السوداء، إليك تذكيرًا بما يبارك الشراء:"
+    },
+    "conclusion": "الشراء الصادق الحلال تحلّ فيه البركة.",
+    "boutonFinal": "أبحث عن البركة ←"
+  },
+  "en": {
+    "objet": "Black Friday: what if you looked for baraka? 🛍️",
+    "preheader": "Before the deals, a reminder: what makes a purchase blessed, and what takes its blessing away.",
+    "badge": "🛍️ November · before Black Friday",
+    "verset": {
+      "texte": "﴿ وَأَحَلَّ اللَّهُ الْبَيْعَ وَحَرَّمَ الرِّبَا ﴾",
+      "source": "“But Allah has permitted trade and has forbidden interest.” — Al-Baqarah, 275",
+      "taille": 28
+    },
+    "titre": [
+      "Black Friday is coming…",
+      "what if you looked for baraka rather than a bargain?"
+    ],
+    "sousTitre": [
+      "Buying, selling, paying: Islam guides every step.",
+      "To shop with a clear conscience."
+    ],
+    "bouton": "Discover the fiqh of transactions →",
+    "etiquettes": "Transactions · Halal · Baraka · Consumption · TahaLearn",
+    "hadith": {
+      "intro": "The Prophet ﷺ said:",
+      "texte": "الْبَيِّعَانِ بِالْخِيَارِ مَا لَمْ يَتَفَرَّقَا، فَإِنْ صَدَقَا وَبَيَّنَا بُورِكَ لَهُمَا فِي بَيْعِهِمَا، وَإِنْ كَذَبَا وَكَتَمَا مُحِقَتْ بَرَكَةُ بَيْعِهِمَا",
+      "traduction": "“The two parties to a sale have the option as long as they have not separated. If they are truthful and make things clear, their sale is blessed. If they lie and conceal, the blessing of their sale is erased.”",
+      "source": "Reported by al-Bukhārī (2110) and Muslim (1532)"
+    },
+    "questions": [
+      {
+        "q": "What does Allah accept?",
+        "r": "“Allah is good and accepts only what is good.” (Muslim)"
+      },
+      {
+        "q": "In doubt about a purchase?",
+        "r": "“The lawful is clear and the unlawful is clear. Between them are doubtful matters… Whoever guards against doubtful matters protects his religion and his honour.” (al-Bukhārī, Muslim)"
+      },
+      {
+        "q": "How can you be a buyer people love?",
+        "r": "“May Allah have mercy on a man who is easy-going when he sells, when he buys and when he asks for what is owed to him.” (al-Bukhārī)"
+      },
+      {
+        "q": "Buying on credit, paying by card?",
+        "r": "The course presents what the International Islamic Fiqh Academy decided (resolutions no. 51 and 108), so you can buy with peace of mind."
+      },
+      {
+        "q": "And you… what do you really need this year?",
+        "r": "Ask yourself before you click. And what if part of your budget became charity? “Allah gives increase for charities.” (Al-Baqarah, 276)"
+      }
+    ],
+    "partage": {
+      "intro": "Someone close waiting for the sales? A friend who runs a shop?",
+      "fort": "This reminder could bring some baraka to their purchases.",
+      "whatsapp": "🛍️ Before Black Friday…\n\nThe Prophet ﷺ said: “If they are truthful and make things clear, their sale is blessed.” (al-Bukhārī, Muslim)\n\nLet's look for baraka 🤍\n\nThe course:",
+      "emailObjet": "Black Friday and baraka",
+      "emailCorps": "Salam, before Black Friday, here is a reminder about what makes a purchase blessed:"
+    },
+    "conclusion": "A truthful, halal purchase carries baraka.",
+    "boutonFinal": "I'm looking for baraka →"
+  }
+}

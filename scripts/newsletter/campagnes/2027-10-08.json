@@ -1,0 +1,182 @@
+{
+  "id": "2027-10-08",
+  "cours": "invocations-spirituelles",
+  "palette": "bordeaux",
+  "sources": [
+    "Verset : Ar-Ra'd 28",
+    "Hadith encadré : al-Bukhârî 6406, Muslim 2694 — texte de Muslim (adia/013)",
+    "Q1 : al-Bukhârî 6405, Muslim 2691 ; Q2 : al-Bukhârî 6384, Muslim 2704 ; Q3 : Muslim 597 ; Q4 : Muslim 408 — tous dans adia/013",
+    "Journée de la santé mentale (10 oct.) : la campagne parle d'apaiser le cœur, sans rien promettre sur la santé ni opposer le dhikr aux soins.",
+    "Textes vérifiés le 09/12/2026 : hadiths dans le corpus fawazahmed0 (numérotation 'Abd al-Bâqî pour Muslim), versets via api.alquran.cloud (quran-simple, Hamidullah, Sahih International) ; traductions françaises reprises des leçons."
+  ],
+  "fr": {
+    "objet": "Deux paroles légères pour apaiser ton cœur 🌿",
+    "preheader": "Le dhikr tient dans une poche : quelques secondes, n'importe où, et une immense récompense.",
+    "badge": "🌿 Octobre · prendre soin de son cœur",
+    "verset": {
+      "texte": "﴿ أَلَا بِذِكْرِ اللَّهِ تَطْمَئِنُّ الْقُلُوبُ ﴾",
+      "source": "« Certes, c'est par l'évocation d'Allah que les cœurs se tranquillisent. » — Ar-Ra'd, 28",
+      "taille": 28
+    },
+    "titre": [
+      "Ton cœur cherche la paix…",
+      "elle se trouve dans le rappel d'Allah."
+    ],
+    "sousTitre": [
+      "Quelques mots, quelques secondes, n'importe où.",
+      "Le Prophète ﷺ nous a appris lesquels."
+    ],
+    "bouton": "Découvrir le dhikr →",
+    "etiquettes": "Dhikr · Cœur · Paix · Invocations · TahaLearn",
+    "hadith": {
+      "intro": "Le Prophète ﷺ a dit :",
+      "texte": "كَلِمَتَانِ خَفِيفَتَانِ عَلَى اللِّسَانِ، ثَقِيلَتَانِ فِي الْمِيزَانِ، حَبِيبَتَانِ إِلَى الرَّحْمَنِ: سُبْحَانَ اللَّهِ وَبِحَمْدِهِ، سُبْحَانَ اللَّهِ الْعَظِيمِ",
+      "traduction": "« Deux paroles légères sur la langue, lourdes dans la balance, aimées du Miséricordieux : « Subḥān Allāh wa bi-ḥamdih, Subḥān Allāh al-'Aẓīm ». »",
+      "source": "Rapporté par al-Bukhârî (6406) et Muslim (2694)"
+    },
+    "questions": [
+      {
+        "q": "Que gagne-t-on à dire « Subḥān Allāh wa bi-ḥamdih » ?",
+        "r": "Dite cent fois par jour, « ses fautes seront effacées même si elles sont aussi abondantes que l'écume de la mer » (al-Bukhârî, Muslim)."
+      },
+      {
+        "q": "Connais-tu un trésor du Paradis ?",
+        "r": "« Dis : Lā ḥawla wa lā quwwata illā billāh. » (al-Bukhârî, Muslim)"
+      },
+      {
+        "q": "Que dire après chaque prière ?",
+        "r": "Subḥān Allāh 33 fois, Al-ḥamdu lillāh 33 fois, Allāhu akbar 33 fois, puis « Lā ilāha illā Allāh waḥdahu lā sharīka lah… » pour compléter cent (Muslim)."
+      },
+      {
+        "q": "Et prier sur le Prophète ﷺ ?",
+        "r": "« Celui qui prie sur moi une fois, Allah prie sur lui dix fois. » (Muslim)"
+      },
+      {
+        "q": "Et toi… quel moment de ta journée offriras-tu au dhikr ?",
+        "r": "Dans les transports, en marchant, avant de dormir : deux paroles légères suffisent pour commencer."
+      }
+    ],
+    "partage": {
+      "intro": "Un proche fatigué, stressé, qui aurait besoin d'un peu de paix ?",
+      "fort": "Ce rappel peut lui offrir deux paroles qui allègent le cœur.",
+      "whatsapp": "🌿 Deux paroles légères…\n\nLe Prophète ﷺ a dit : « Deux paroles légères sur la langue, lourdes dans la balance, aimées du Miséricordieux : Subḥān Allāh wa bi-ḥamdih, Subḥān Allāh al-'Aẓīm. » (al-Bukhârî, Muslim)\n\nDes rappels authentiques pour le cœur 🤍\n\nLe cours :",
+      "emailObjet": "Deux paroles pour apaiser le cœur",
+      "emailCorps": "Salam, je pense à toi. Voici des rappels authentiques, simples à dire n'importe où :"
+    },
+    "conclusion": "Quelques mots pour Allah, et le cœur respire.",
+    "boutonFinal": "Je commence le dhikr →"
+  },
+  "ar": {
+    "objet": "كلمتان خفيفتان لطمأنينة قلبك 🌿",
+    "preheader": "الذكر يُحمل في الجيب: ثوانٍ قليلة، في أي مكان، وأجرٌ عظيم.",
+    "badge": "🌿 أكتوبر · العناية بالقلب",
+    "verset": {
+      "texte": "﴿ أَلَا بِذِكْرِ اللَّهِ تَطْمَئِنُّ الْقُلُوبُ ﴾",
+      "source": "[الرعد: 28]",
+      "taille": 28
+    },
+    "titre": [
+      "قلبك يبحث عن السكينة…",
+      "وهي في ذكر الله."
+    ],
+    "sousTitre": [
+      "كلماتٌ قليلة، في ثوانٍ، وفي أي مكان.",
+      "وقد علّمنا النبي ﷺ إيّاها."
+    ],
+    "bouton": "اكتشف الأذكار ←",
+    "etiquettes": "الذكر · القلب · السكينة · الأدعية · TahaLearn",
+    "hadith": {
+      "intro": "قال النبي ﷺ:",
+      "texte": "كَلِمَتَانِ خَفِيفَتَانِ عَلَى اللِّسَانِ، ثَقِيلَتَانِ فِي الْمِيزَانِ، حَبِيبَتَانِ إِلَى الرَّحْمَنِ: سُبْحَانَ اللَّهِ وَبِحَمْدِهِ، سُبْحَانَ اللَّهِ الْعَظِيمِ",
+      "source": "[رواه البخاري: 6406، ومسلم: 2694، واللفظ لمسلم]"
+    },
+    "questions": [
+      {
+        "q": "ما فضل «سبحان الله وبحمده»؟",
+        "r": "من قالها مائة مرة في يوم حُطّت خطاياه «وَإِنْ كَانَتْ مِثْلَ زَبَدِ الْبَحْرِ» (رواه البخاري ومسلم)."
+      },
+      {
+        "q": "هل تعرف كنزًا من كنوز الجنة؟",
+        "r": "«لاَ حَوْلَ وَلاَ قُوَّةَ إِلاَّ بِاللَّهِ»، فإنها «كَنْزٌ مِنْ كُنُوزِ الْجَنَّةِ» (رواه البخاري ومسلم)."
+      },
+      {
+        "q": "ماذا تقول بعد كل صلاة؟",
+        "r": "سبحان الله ثلاثًا وثلاثين، والحمد لله ثلاثًا وثلاثين، والله أكبر ثلاثًا وثلاثين، ثم تمام المائة: لا إله إلا الله وحده لا شريك له… (رواه مسلم)."
+      },
+      {
+        "q": "والصلاة على النبي ﷺ؟",
+        "r": "«مَنْ صَلَّى عَلَىَّ وَاحِدَةً صَلَّى اللَّهُ عَلَيْهِ عَشْرًا» (رواه مسلم)"
+      },
+      {
+        "q": "وأنت… أيّ وقتٍ من يومك ستهبه للذكر؟",
+        "r": "في المواصلات، أو في المشي، أو قبل النوم: كلمتان خفيفتان تكفيان للبداية."
+      }
+    ],
+    "partage": {
+      "intro": "قريبٌ متعب أو مهموم يحتاج شيئًا من السكينة؟",
+      "fort": "قد يهديه هذا التذكير كلمتين تخفّفان عن القلب.",
+      "whatsapp": "🌿 كلمتان خفيفتان…\n\nقال النبي ﷺ: «كَلِمَتَانِ خَفِيفَتَانِ عَلَى اللِّسَانِ، ثَقِيلَتَانِ فِي الْمِيزَانِ، حَبِيبَتَانِ إِلَى الرَّحْمَنِ: سُبْحَانَ اللَّهِ وَبِحَمْدِهِ، سُبْحَانَ اللَّهِ الْعَظِيمِ» (متفق عليه)\n\nأذكارٌ ثابتة للقلب 🤍\n\nالدورة:",
+      "emailObjet": "كلمتان لطمأنينة القلب",
+      "emailCorps": "السلام عليكم، أفكّر فيك. إليك أذكارًا ثابتة، يسيرةً في أي مكان:"
+    },
+    "conclusion": "كلماتٌ قليلة لله، فيتنفّس القلب.",
+    "boutonFinal": "أبدأ الذكر ←"
+  },
+  "en": {
+    "objet": "Two light words to soothe your heart 🌿",
+    "preheader": "Dhikr fits in your pocket: a few seconds, anywhere, and an immense reward.",
+    "badge": "🌿 October · caring for your heart",
+    "verset": {
+      "texte": "﴿ أَلَا بِذِكْرِ اللَّهِ تَطْمَئِنُّ الْقُلُوبُ ﴾",
+      "source": "“Unquestionably, by the remembrance of Allah hearts are assured.” — Ar-Ra'd, 28",
+      "taille": 28
+    },
+    "titre": [
+      "Your heart is looking for peace…",
+      "it is found in the remembrance of Allah."
+    ],
+    "sousTitre": [
+      "A few words, a few seconds, anywhere.",
+      "The Prophet ﷺ taught us which ones."
+    ],
+    "bouton": "Discover dhikr →",
+    "etiquettes": "Dhikr · Heart · Peace · Supplications · TahaLearn",
+    "hadith": {
+      "intro": "The Prophet ﷺ said:",
+      "texte": "كَلِمَتَانِ خَفِيفَتَانِ عَلَى اللِّسَانِ، ثَقِيلَتَانِ فِي الْمِيزَانِ، حَبِيبَتَانِ إِلَى الرَّحْمَنِ: سُبْحَانَ اللَّهِ وَبِحَمْدِهِ، سُبْحَانَ اللَّهِ الْعَظِيمِ",
+      "traduction": "“Two words light on the tongue, heavy on the scale, beloved to the Most Merciful: ‘Subḥān Allāh wa bi-ḥamdih, Subḥān Allāh al-'Aẓīm’.”",
+      "source": "Reported by al-Bukhārī (6406) and Muslim (2694)"
+    },
+    "questions": [
+      {
+        "q": "What do you gain by saying “Subḥān Allāh wa bi-ḥamdih”?",
+        "r": "Said a hundred times a day, “his sins will be wiped away even if they are like the foam of the sea” (al-Bukhārī, Muslim)."
+      },
+      {
+        "q": "Do you know a treasure of Paradise?",
+        "r": "“Say: Lā ḥawla wa lā quwwata illā billāh.” (al-Bukhārī, Muslim)"
+      },
+      {
+        "q": "What to say after each prayer?",
+        "r": "Subḥān Allāh 33 times, Al-ḥamdu lillāh 33 times, Allāhu akbar 33 times, then “Lā ilāha illā Allāh waḥdahu lā sharīka lah…” to complete a hundred (Muslim)."
+      },
+      {
+        "q": "And sending blessings on the Prophet ﷺ?",
+        "r": "“Whoever sends blessings on me once, Allah sends blessings on him ten times.” (Muslim)"
+      },
+      {
+        "q": "And you… which moment of your day will you give to dhikr?",
+        "r": "On public transport, while walking, before sleeping: two light words are enough to begin."
+      }
+    ],
+    "partage": {
+      "intro": "Someone close who is tired or stressed and could use some peace?",
+      "fort": "This reminder could give them two words that lighten the heart.",
+      "whatsapp": "🌿 Two light words…\n\nThe Prophet ﷺ said: “Two words light on the tongue, heavy on the scale, beloved to the Most Merciful: Subḥān Allāh wa bi-ḥamdih, Subḥān Allāh al-'Aẓīm.” (al-Bukhārī, Muslim)\n\nAuthentic reminders for the heart 🤍\n\nThe course:",
+      "emailObjet": "Two words to soothe the heart",
+      "emailCorps": "Salam, I'm thinking of you. Here are authentic reminders, easy to say anywhere:"
+    },
+    "conclusion": "A few words for Allah, and the heart breathes.",
+    "boutonFinal": "I'm starting dhikr →"
+  }
+}

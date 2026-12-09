@@ -1,0 +1,180 @@
+{
+  "id": "2027-01-04",
+  "cours": "bases-fiqh-ibadat-salat",
+  "palette": "canard",
+  "sources": [
+    "Verset : Al-Mu'minûn 1-2 — texte coranique « quran-simple » (Tanzil) et traductions Hamidullah / Sahih International via api.alquran.cloud ; hadiths vérifiés dans les recueils complets (corpus fawazahmed0/hadith-api), numérotation 'Abd al-Bâqî pour Muslim",
+    "Hadith : Muslim 162 (Anas, récit du Voyage nocturne) — sahîh",
+    "Questions : leçons Khushû', Erreurs courantes, Sujûd as-sahw, Adhkâr de la prière (bases-fiqh-ibadat-salat)"
+  ],
+  "fr": {
+    "objet": "Nouvelle année : et si tout commençait par ta prière ? 🕌",
+    "preheader": "Cinq prières par jour, et chacune en vaut dix : le cadeau du Voyage nocturne.",
+    "badge": "🕌 Nouvelle année · le don de la prière",
+    "verset": {
+      "texte": "﴿ قَدْ أَفْلَحَ الْمُؤْمِنُونَ ۝ الَّذِينَ هُمْ فِي صَلَاتِهِمْ خَاشِعُونَ ﴾",
+      "source": "« Bienheureux sont certes les croyants, ceux qui sont humbles dans leur Salât. » — Al-Mu'minûn, 1-2",
+      "taille": 25
+    },
+    "titre": [
+      "Un cadeau venu du ciel…",
+      "cinq fois par jour."
+    ],
+    "sousTitre": [
+      "2027 commence : et si ta première résolution était ta prière ?",
+      "Plus présente, plus juste, plus apaisée."
+    ],
+    "bouton": "Redécouvrir la prière →",
+    "etiquettes": "Prière · Khushû' · Voyage nocturne · Nouvelle année · TahaLearn",
+    "hadith": {
+      "intro": "Lors du Voyage nocturne, Allah dit au Prophète ﷺ :",
+      "texte": "يَا مُحَمَّدُ إِنَّهُنَّ خَمْسُ صَلَوَاتٍ كُلَّ يَوْمٍ وَلَيْلَةٍ لِكُلِّ صَلاَةٍ عَشْرٌ فَذَلِكَ خَمْسُونَ صَلاَةً",
+      "traduction": "« Ô Muhammad, ce sont cinq prières chaque jour et chaque nuit ; chaque prière en vaut dix : cela fait cinquante prières. »",
+      "source": "Rapporté par Muslim (162)"
+    },
+    "questions": [
+      {
+        "q": "Comment prier avec le cœur, et pas seulement avec le corps ?",
+        "r": "Le khushû' s'apprend : le cours rassemble ce que la Sunna enseigne sur ce qui distrait de la prière et ce qui aide à la présence du cœur."
+      },
+      {
+        "q": "Quelles petites erreurs corriger pour une prière plus juste ?",
+        "r": "Les plus fréquentes se corrigent facilement, une fois qu'on les connaît."
+      },
+      {
+        "q": "Un oubli pendant la prière : que faire ?",
+        "r": "Allah a prévu la prosternation de l'oubli. Le cours t'explique quand et comment la faire."
+      },
+      {
+        "q": "Que dire après la prière pour en garder la lumière ?",
+        "r": "Les invocations qui suivent la prière, pour prolonger ce moment avec Allah."
+      },
+      {
+        "q": "Et toi… quelle prière vas-tu soigner en premier cette année ?",
+        "r": "Une seule pour commencer, Fajr par exemple. Le reste suivra, in shâ' Allâh."
+      }
+    ],
+    "partage": {
+      "intro": "Un proche qui veut renouer avec la prière ? Un ami qui aimerait prier avec plus de présence ?",
+      "fort": "Ce rappel peut être le début de sa plus belle année.",
+      "whatsapp": "🕌 La prière, un cadeau venu du ciel… cinq fois par jour.\n\nLors du Voyage nocturne, Allah a dit au Prophète ﷺ : « Ce sont cinq prières chaque jour et chaque nuit ; chaque prière en vaut dix : cela fait cinquante prières. » (Muslim)\n\nEt si 2027 était l'année où l'on prie avec le cœur ? 🤍\n\nLe cours sur la prière :",
+      "emailObjet": "Un beau rappel pour commencer l'année",
+      "emailCorps": "Salam, j'ai trouvé ce cours pour mieux vivre la prière, je pense qu'il te plaira :"
+    },
+    "conclusion": "Chaque prière est un rendez-vous avec Allah.",
+    "boutonFinal": "Je soigne ma prière →"
+  },
+  "ar": {
+    "objet": "عام جديد: ماذا لو بدأ كل شيء بصلاتك؟ 🕌",
+    "preheader": "خمس صلوات في اليوم، لكل صلاة عشر: هدية رحلة الإسراء.",
+    "badge": "🕌 عام جديد · هدية الصلاة",
+    "verset": {
+      "texte": "﴿ قَدْ أَفْلَحَ الْمُؤْمِنُونَ ۝ الَّذِينَ هُمْ فِي صَلَاتِهِمْ خَاشِعُونَ ﴾",
+      "source": "[المؤمنون: 1-2]",
+      "taille": 25
+    },
+    "titre": [
+      "هديةٌ من السماء…",
+      "خمس مرات في اليوم."
+    ],
+    "sousTitre": [
+      "بدأ عام 2027: ماذا لو كانت صلاتك أول قراراتك؟",
+      "صلاةٌ أكثر حضورًا، وأصحّ أداءً، وأهدأ قلبًا."
+    ],
+    "bouton": "اكتشف الصلاة من جديد ←",
+    "etiquettes": "الصلاة · الخشوع · الإسراء · عام جديد · TahaLearn",
+    "hadith": {
+      "intro": "في رحلة الإسراء، قال الله تعالى لنبيّه ﷺ:",
+      "texte": "يَا مُحَمَّدُ إِنَّهُنَّ خَمْسُ صَلَوَاتٍ كُلَّ يَوْمٍ وَلَيْلَةٍ لِكُلِّ صَلاَةٍ عَشْرٌ فَذَلِكَ خَمْسُونَ صَلاَةً",
+      "source": "[رواه مسلم: 162]"
+    },
+    "questions": [
+      {
+        "q": "كيف تصلّي بقلبك، لا بجسدك فقط؟",
+        "r": "الخشوع يُتعلَّم: تجمع لك الدورة ما علّمته السنة عمّا يَشغَل عن الصلاة وما يُعين على حضور القلب."
+      },
+      {
+        "q": "ما الأخطاء الصغيرة التي تصحّحها لصلاة أصحّ؟",
+        "r": "أكثرها شيوعًا يسهل تصحيحه بعد معرفته."
+      },
+      {
+        "q": "سهوتَ في صلاتك: ماذا تفعل؟",
+        "r": "شرع الله سجود السهو، والدورة تشرح لك متى وكيف."
+      },
+      {
+        "q": "ماذا تقول بعد الصلاة لتحفظ نورها؟",
+        "r": "أذكار ما بعد الصلاة، لتطيل لحظتك مع الله."
+      },
+      {
+        "q": "وأنت… أيَّ صلاة ستعتني بها أولًا هذا العام؟",
+        "r": "صلاةٌ واحدة للبداية، الفجر مثلًا، والباقي يأتي بإذن الله."
+      }
+    ],
+    "partage": {
+      "intro": "قريب يريد أن يعود إلى الصلاة؟ أو صديق يحب أن يصلّي بحضور أكبر؟",
+      "fort": "قد يكون هذا التذكير بداية أجمل أعوامه.",
+      "whatsapp": "🕌 الصلاة هديةٌ من السماء… خمس مرات في اليوم.\n\nفي رحلة الإسراء قال الله تعالى لنبيّه ﷺ: «يَا مُحَمَّدُ إِنَّهُنَّ خَمْسُ صَلَوَاتٍ كُلَّ يَوْمٍ وَلَيْلَةٍ لِكُلِّ صَلاَةٍ عَشْرٌ فَذَلِكَ خَمْسُونَ صَلاَةً» (رواه مسلم)\n\nلنجعل 2027 عام الصلاة بالقلب 🤍\n\nدورة فقه الصلاة:",
+      "emailObjet": "تذكير جميل لبداية العام",
+      "emailCorps": "السلام عليكم، وجدت هذه الدورة لنعيش الصلاة بشكل أفضل، أظنها ستعجبك:"
+    },
+    "conclusion": "كل صلاة موعدٌ مع الله.",
+    "boutonFinal": "أعتني بصلاتي ←"
+  },
+  "en": {
+    "objet": "New year: what if everything started with your prayer? 🕌",
+    "preheader": "Five prayers a day, each counting as ten: the gift of the Night Journey.",
+    "badge": "🕌 New year · the gift of prayer",
+    "verset": {
+      "texte": "﴿ قَدْ أَفْلَحَ الْمُؤْمِنُونَ ۝ الَّذِينَ هُمْ فِي صَلَاتِهِمْ خَاشِعُونَ ﴾",
+      "source": "“Certainly will the believers have succeeded: they who are during their prayer humbly submissive.” — Al-Mu'minūn, 1-2",
+      "taille": 25
+    },
+    "titre": [
+      "A gift from the heavens…",
+      "five times a day."
+    ],
+    "sousTitre": [
+      "2027 begins: what if your first resolution were your prayer?",
+      "More present, more correct, more peaceful."
+    ],
+    "bouton": "Rediscover the prayer →",
+    "etiquettes": "Prayer · Khushu' · Night Journey · New year · TahaLearn",
+    "hadith": {
+      "intro": "During the Night Journey, Allah said to the Prophet ﷺ:",
+      "texte": "يَا مُحَمَّدُ إِنَّهُنَّ خَمْسُ صَلَوَاتٍ كُلَّ يَوْمٍ وَلَيْلَةٍ لِكُلِّ صَلاَةٍ عَشْرٌ فَذَلِكَ خَمْسُونَ صَلاَةً",
+      "traduction": "“O Muhammad, they are five prayers every day and night, each prayer counting as ten: that makes fifty prayers.”",
+      "source": "Reported by Muslim (162)"
+    },
+    "questions": [
+      {
+        "q": "How can you pray with your heart, not just your body?",
+        "r": "Khushu' can be learned: the course brings together what the Sunnah teaches about what distracts from prayer and what helps the heart stay present."
+      },
+      {
+        "q": "Which small mistakes can you fix for a more correct prayer?",
+        "r": "The most common ones are easy to correct once you know them."
+      },
+      {
+        "q": "You forgot something during the prayer: what now?",
+        "r": "Allah has provided the prostration of forgetfulness. The course explains when and how to do it."
+      },
+      {
+        "q": "What should you say after the prayer to keep its light?",
+        "r": "The adhkar after the prayer, to make this moment with Allah last."
+      },
+      {
+        "q": "And you… which prayer will you take care of first this year?",
+        "r": "Just one to begin with, Fajr perhaps. The rest will follow, in shā' Allāh."
+      }
+    ],
+    "partage": {
+      "intro": "Someone close who wants to reconnect with prayer? A friend who would love to pray with more presence?",
+      "fort": "This reminder could be the start of their best year.",
+      "whatsapp": "🕌 Prayer, a gift from the heavens… five times a day.\n\nDuring the Night Journey, Allah said to the Prophet ﷺ: “O Muhammad, they are five prayers every day and night, each prayer counting as ten: that makes fifty prayers.” (Muslim)\n\nLet's make 2027 the year we pray with our hearts. 🤍\n\nThe prayer course:",
+      "emailObjet": "A beautiful reminder to start the year",
+      "emailCorps": "Salam, I found this course to live the prayer better, I think you'll like it:"
+    },
+    "conclusion": "Every prayer is a meeting with Allah.",
+    "boutonFinal": "I'm taking care of my prayer →"
+  }
+}

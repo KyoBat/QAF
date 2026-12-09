@@ -1,0 +1,182 @@
+{
+  "id": "2027-09-03",
+  "cours": "aqeedah-islamique",
+  "palette": "indigo",
+  "sources": [
+    "Verset : At-Tûr 35 (aqeedah/010)",
+    "Hadith encadré : Muslim 8, hadith de Jibrīl (aqeedah/001)",
+    "Q1 : al-Bukhârî 1458, Muslim 19 (aqeedah/001) ; Q2 : al-Bukhârî 4854 et 4023 (aqeedah/010) ; Q3 : Muslim 35 (aqeedah/001) ; Q4 : al-Bukhârî 4993 (aqeedah/001)",
+    "Rentrée : le test de niveau du site peut être mentionné à part ; la campagne ne promet rien d'autre que le cours.",
+    "Textes vérifiés le 09/12/2026 : hadiths dans le corpus fawazahmed0 (numérotation 'Abd al-Bâqî pour Muslim), versets via api.alquran.cloud (quran-simple, Hamidullah, Sahih International) ; traductions françaises reprises des leçons."
+  ],
+  "fr": {
+    "objet": "Rentrée : et si tu commençais par les fondements de ta foi ? 📘",
+    "preheader": "Une nouvelle année pour apprendre. Pourquoi crois-tu ? Le cours d'Aqîda t'aide à comprendre.",
+    "badge": "📘 Septembre · la rentrée",
+    "verset": {
+      "texte": "﴿ أَمْ خُلِقُوا مِنْ غَيْرِ شَيْءٍ أَمْ هُمُ الْخَالِقُونَ ﴾",
+      "source": "« Ont-ils été créés à partir de rien, ou sont-ils eux les créateurs ? » — At-Tûr, 35",
+      "taille": 27
+    },
+    "titre": [
+      "Une année pour apprendre…",
+      "et si tu commençais par les fondements de ta foi ?"
+    ],
+    "sousTitre": [
+      "Ce que tu crois, et pourquoi tu le crois.",
+      "Avec le Coran, la Sunna, et des preuves claires."
+    ],
+    "bouton": "Commencer l'Aqîda →",
+    "etiquettes": "Aqîda · Foi · Tawhīd · Rentrée · TahaLearn",
+    "hadith": {
+      "intro": "Jibrīl demanda au Prophète ﷺ : « Informe-moi sur la foi. » Il répondit :",
+      "texte": "أَنْ تُؤْمِنَ بِاللَّهِ وَمَلاَئِكَتِهِ وَكُتُبِهِ وَرُسُلِهِ وَالْيَوْمِ الآخِرِ وَتُؤْمِنَ بِالْقَدَرِ خَيْرِهِ وَشَرِّهِ",
+      "traduction": "« C'est que tu croies en Allah, en Ses anges, en Ses Livres, en Ses messagers et au Jour dernier, et que tu croies au destin, en son bien et en son mal. »",
+      "source": "Rapporté par Muslim (8)"
+    },
+    "questions": [
+      {
+        "q": "Pourquoi commencer par la croyance ?",
+        "r": "En envoyant Mu'ādh au Yémen, le Prophète ﷺ lui dit : « Que la première chose à laquelle tu les appelles soit l'adoration d'Allah. » (al-Bukhârî, Muslim)"
+      },
+      {
+        "q": "Un verset peut-il toucher un cœur qui ne croyait pas ?",
+        "r": "Jubayr ibn Muṭ'im, encore polythéiste, entendit « Ont-ils été créés à partir de rien… ? » : son cœur faillit s'envoler. Il dira : ce fut la première fois que la foi s'installa dans son cœur (al-Bukhârî)."
+      },
+      {
+        "q": "La foi, c'est seulement croire ?",
+        "r": "Elle a « soixante-dix et quelques branches » : la meilleure est de dire « Lā ilāha illā Allāh », la plus humble d'écarter du chemin ce qui gêne, et la pudeur en est une branche (Muslim)."
+      },
+      {
+        "q": "Pourquoi le Coran a-t-il parlé d'abord du Paradis et de l'Enfer ?",
+        "r": "'Āisha l'explique : les premières sourates en parlaient ; puis, quand les cœurs se furent tournés vers l'islam, vinrent le licite et l'interdit (al-Bukhârî)."
+      },
+      {
+        "q": "Et toi… quelle question sur ta foi aimerais-tu enfin éclaircir ?",
+        "r": "Note-la, puis cherche la réponse dans le cours, ou pose-la à une personne de science de confiance."
+      }
+    ],
+    "partage": {
+      "intro": "Un étudiant qui reprend les cours ? Un ami qui se pose des questions sur la foi ?",
+      "fort": "Ce rappel peut lui offrir des bases solides pour l'année.",
+      "whatsapp": "📘 C'est la rentrée !\n\n« Ont-ils été créés à partir de rien, ou sont-ils eux les créateurs ? » (At-Tûr, 35)\n\nCommençons l'année par les fondements de la foi 🤍\n\nLe cours :",
+      "emailObjet": "Les fondements de la foi",
+      "emailCorps": "Salam, pour la rentrée, j'ai trouvé ce cours clair sur les fondements de la foi :"
+    },
+    "conclusion": "Une foi comprise est une foi qui tient.",
+    "boutonFinal": "Je commence l'Aqîda →"
+  },
+  "ar": {
+    "objet": "العودة: ماذا لو بدأتَ بأسس إيمانك؟ 📘",
+    "preheader": "عامٌ جديد للتعلّم. لماذا تؤمن؟ تساعدك دورة العقيدة على الفهم.",
+    "badge": "📘 سبتمبر · العودة",
+    "verset": {
+      "texte": "﴿ أَمْ خُلِقُوا مِنْ غَيْرِ شَيْءٍ أَمْ هُمُ الْخَالِقُونَ ﴾",
+      "source": "[الطور: 35]",
+      "taille": 27
+    },
+    "titre": [
+      "عامٌ للتعلّم…",
+      "فماذا لو بدأتَ بأسس إيمانك؟"
+    ],
+    "sousTitre": [
+      "ما تؤمن به، ولماذا تؤمن به.",
+      "بالقرآن والسنّة والأدلّة الواضحة."
+    ],
+    "bouton": "ابدأ العقيدة ←",
+    "etiquettes": "العقيدة · الإيمان · التوحيد · العودة · TahaLearn",
+    "hadith": {
+      "intro": "قال جبريل للنبي ﷺ: «فَأَخْبِرْنِي عَنِ الإِيمَانِ»، قال:",
+      "texte": "أَنْ تُؤْمِنَ بِاللَّهِ وَمَلاَئِكَتِهِ وَكُتُبِهِ وَرُسُلِهِ وَالْيَوْمِ الآخِرِ وَتُؤْمِنَ بِالْقَدَرِ خَيْرِهِ وَشَرِّهِ",
+      "source": "[رواه مسلم: 8]"
+    },
+    "questions": [
+      {
+        "q": "لماذا نبدأ بالعقيدة؟",
+        "r": "لمّا بعث النبي ﷺ معاذًا إلى اليمن قال له: «فَلْيَكُنْ أَوَّلَ مَا تَدْعُوهُمْ إِلَيْهِ عِبَادَةُ اللَّهِ» (رواه البخاري ومسلم)."
+      },
+      {
+        "q": "هل تلمس آيةٌ قلبًا لم يكن مؤمنًا؟",
+        "r": "سمع جبير بن مطعم وهو مشرك: ﴿ أَمْ خُلِقُوا مِنْ غَيْرِ شَيْءٍ ﴾ فقال: «كَادَ قَلْبِي أَنْ يَطِيرَ»، وقال: «وَذَلِكَ أَوَّلَ مَا وَقَرَ الإِيمَانُ فِي قَلْبِي» (رواه البخاري)."
+      },
+      {
+        "q": "هل الإيمان اعتقادٌ فقط؟",
+        "r": "«الإِيمَانُ بِضْعٌ وَسَبْعُونَ أَوْ بِضْعٌ وَسِتُّونَ شُعْبَةً، فَأَفْضَلُهَا قَوْلُ لاَ إِلَهَ إِلاَّ اللَّهُ، وَأَدْنَاهَا إِمَاطَةُ الأَذَى عَنِ الطَّرِيقِ، وَالْحَيَاءُ شُعْبَةٌ مِنَ الإِيمَانِ» (رواه مسلم)"
+      },
+      {
+        "q": "لماذا تحدّث القرآن أولًا عن الجنة والنار؟",
+        "r": "قالت عائشة: «إِنَّمَا نَزَلَ أَوَّلَ مَا نَزَلَ مِنْهُ سُورَةٌ مِنَ الْمُفَصَّلِ فِيهَا ذِكْرُ الْجَنَّةِ وَالنَّارِ»، ثم نزل الحلال والحرام (رواه البخاري)."
+      },
+      {
+        "q": "وأنت… أيّ سؤالٍ عن إيمانك تحبّ أن يتّضح لك؟",
+        "r": "اكتبه، ثم ابحث عن جوابه في الدورة، أو اسأل عنه أهل العلم الثقات."
+      }
+    ],
+    "partage": {
+      "intro": "طالبٌ يعود إلى الدراسة؟ أو صديق تشغله أسئلةٌ عن الإيمان؟",
+      "fort": "قد يمنحه هذا التذكير أساسًا متينًا لعامه.",
+      "whatsapp": "📘 أقبلت العودة!\n\n﴿ أَمْ خُلِقُوا مِنْ غَيْرِ شَيْءٍ أَمْ هُمُ الْخَالِقُونَ ﴾ [الطور: 35]\n\nلنبدأ العام بأسس الإيمان 🤍\n\nالدورة:",
+      "emailObjet": "أسس الإيمان",
+      "emailCorps": "السلام عليكم، بمناسبة العودة، وجدت هذه الدورة الواضحة في أسس الإيمان:"
+    },
+    "conclusion": "الإيمان المفهوم إيمانٌ راسخ.",
+    "boutonFinal": "أبدأ العقيدة ←"
+  },
+  "en": {
+    "objet": "Back to school: what if you started with the foundations of your faith? 📘",
+    "preheader": "A new year to learn. Why do you believe? The Aqeedah course helps you understand.",
+    "badge": "📘 September · back to school",
+    "verset": {
+      "texte": "﴿ أَمْ خُلِقُوا مِنْ غَيْرِ شَيْءٍ أَمْ هُمُ الْخَالِقُونَ ﴾",
+      "source": "“Or were they created by nothing, or were they the creators [of themselves]?” — Aṭ-Ṭūr, 35",
+      "taille": 27
+    },
+    "titre": [
+      "A year to learn…",
+      "what if you started with the foundations of your faith?"
+    ],
+    "sousTitre": [
+      "What you believe, and why you believe it.",
+      "With the Qur'an, the Sunnah and clear proofs."
+    ],
+    "bouton": "Start Aqeedah →",
+    "etiquettes": "Aqeedah · Faith · Tawhid · Back to school · TahaLearn",
+    "hadith": {
+      "intro": "Jibrīl asked the Prophet ﷺ: “Tell me about faith.” He replied:",
+      "texte": "أَنْ تُؤْمِنَ بِاللَّهِ وَمَلاَئِكَتِهِ وَكُتُبِهِ وَرُسُلِهِ وَالْيَوْمِ الآخِرِ وَتُؤْمِنَ بِالْقَدَرِ خَيْرِهِ وَشَرِّهِ",
+      "traduction": "“It is to believe in Allah, His angels, His Books, His messengers and the Last Day, and to believe in divine decree, its good and its bad.”",
+      "source": "Reported by Muslim (8)"
+    },
+    "questions": [
+      {
+        "q": "Why start with belief?",
+        "r": "When sending Mu'ādh to Yemen, the Prophet ﷺ told him: “Let the first thing you call them to be the worship of Allah.” (al-Bukhārī, Muslim)"
+      },
+      {
+        "q": "Can a verse touch a heart that did not believe?",
+        "r": "Jubayr ibn Muṭ'im, still a polytheist, heard “Or were they created by nothing…?”: his heart almost flew away. He later said it was the first time faith settled in his heart (al-Bukhārī)."
+      },
+      {
+        "q": "Is faith only belief?",
+        "r": "It has “seventy-odd branches”: the best is saying “Lā ilāha illā Allāh”, the least is removing harm from the road, and modesty is a branch of faith (Muslim)."
+      },
+      {
+        "q": "Why did the Qur'an first speak of Paradise and Hell?",
+        "r": "'Āisha explains: the first surahs spoke of them; then, once hearts had turned to Islam, the lawful and the unlawful came (al-Bukhārī)."
+      },
+      {
+        "q": "And you… which question about your faith would you love to clear up?",
+        "r": "Write it down, then look for the answer in the course, or ask a trusted person of knowledge."
+      }
+    ],
+    "partage": {
+      "intro": "A student starting classes again? A friend with questions about faith?",
+      "fort": "This reminder could give them solid foundations for the year.",
+      "whatsapp": "📘 Back to school!\n\n“Or were they created by nothing, or were they the creators [of themselves]?” (Aṭ-Ṭūr, 35)\n\nLet's start the year with the foundations of faith 🤍\n\nThe course:",
+      "emailObjet": "The foundations of faith",
+      "emailCorps": "Salam, for back to school, I found this clear course on the foundations of faith:"
+    },
+    "conclusion": "A faith that is understood is a faith that holds.",
+    "boutonFinal": "I'm starting Aqeedah →"
+  }
+}

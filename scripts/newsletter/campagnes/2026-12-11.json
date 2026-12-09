@@ -1,0 +1,163 @@
+{
+  "id": "2026-12-11",
+  "cours": "invocations-quotidiennes",
+  "palette": "bordeaux",
+  "sources": [
+    "Verset : Âl 'Imrân 41, choisi par Karim ; texte « quran-simple » (Tanzil), traductions Hamidullah (fr) et Sahih International (en), via api.alquran.cloud",
+    "Plan de 7 semaines : adia/001-sabah, « Plan pratique pour les débutants »",
+    "Bismillāhi alladhī lā yaḍurru ×3 matin et soir : Abū Dāwūd 5088, at-Tirmidhī 3388 (adia/001-sabah)",
+    "Invocation du réveil : al-Bukhārī 6312 (adia/004-istiyqadh)",
+    "Vérifié le 04/12 : Abū Dāwūd 5088 (sahîh, al-Albânî) et at-Tirmidhî 3388 (hasan sahîh) ; al-Bukhârî 6312 et Muslim 2711 ; « من دل على خير » Muslim 1893",
+    "Coucher : al-Bukhārī 5017 ('Ā'isha), chaîne complète — les trois dernières sourates soufflées dans les mains, trois fois. Remplace Āyat al-Kursī (al-Bukhārī 2311, forme mu'allaq) le 04/12 à la demande de Karim."
+  ],
+  "fr": {
+    "objet": "Rajab est là : ton plus beau Ramadan se prépare maintenant",
+    "preheader": "Un plan de 7 semaines, cinq minutes par jour. Ramadan est dans 8 semaines.",
+    "badge": "🌙 Rajab a commencé · le mois où l'on sème",
+    "verset": {
+      "texte": "﴿ وَاذْكُرْ رَبَّكَ كَثِيرًا وَسَبِّحْ بِالْعَشِيِّ وَالْإِبْكَارِ ﴾",
+      "source": "« Invoque beaucoup ton Seigneur et glorifie-Le en fin et en début de journée. » — Âl 'Imrân, 41"
+    },
+    "titre": [
+      "Ton plus beau Ramadan…",
+      "se prépare dès aujourd'hui."
+    ],
+    "sousTitre": [
+      "Rajab, on sème. Sha'bân, on arrose. Ramadan, on récolte.",
+      "Cinq minutes, matin et soir, pour bien commencer."
+    ],
+    "bouton": "Commencer les invocations →",
+    "etiquettes": "Invocations · Matin · Soir · Sommeil · Rajab · TahaLearn",
+    "questions": [
+      {
+        "q": "Comment faire durer tes bonnes résolutions de Ramadan ?",
+        "r": "Pas à pas : le cours propose un plan de 7 semaines, une invocation de plus chaque semaine. Ramadan est dans 8 semaines : c'est le moment idéal."
+      },
+      {
+        "q": "Quelle phrase te protège du matin jusqu'au soir ?",
+        "r": "Dix secondes, trois fois, matin et soir. Le Prophète ﷺ a dit que rien ne pourrait nuire à celui qui la dit."
+      },
+      {
+        "q": "Et si tes premiers mots du matin étaient « Al-ḥamdu lillāh » ?",
+        "r": "C'est ainsi que le Prophète ﷺ commençait sa journée : en louant Celui qui lui avait rendu la vie."
+      },
+      {
+        "q": "Que faisait le Prophète ﷺ chaque soir avant de dormir ?",
+        "r": "Il joignait ses mains, soufflait dessus en récitant les trois dernières sourates, puis les passait sur son corps, trois fois (al-Bukhārī)."
+      },
+      {
+        "q": "Et toi… quel Ramadan veux-tu vivre cette année ?",
+        "r": "Commence ce soir avec cinq minutes, le reste suivra, in shâ' Allâh."
+      }
+    ],
+    "partage": {
+      "intro": "Un proche qui veut bien préparer Ramadan sans savoir par où commencer ? Un ami avec qui avancer ensemble ?",
+      "fort": "Cinq minutes par jour peuvent changer son Ramadan.",
+      "whatsapp": "🌙 Ton plus beau Ramadan… se prépare dès aujourd'hui !\n\nN'attends pas l'arrivée de Ramadan pour commencer : dès maintenant, prépare ton cœur, prends l'habitude d'obéir à Allah, et multiplie le dhikr, l'istighfâr et la lecture du Coran.\n\nQui sème bien récolte la plus belle moisson. 🌱\n\nLe cours des invocations quotidiennes :",
+      "emailObjet": "Un rappel pour bien commencer Rajab",
+      "emailCorps": "Salam, j'ai trouvé ce cours pour prendre l'habitude des invocations du matin et du soir avant Ramadan :"
+    },
+    "conclusion": "Ce que tu sèmes en Rajab, tu le récoltes en Ramadan.",
+    "boutonFinal": "Je commence ce soir →"
+  },
+  "ar": {
+    "objet": "أقبل رجب: لنستعدّ لأجمل رمضان",
+    "preheader": "خطة من سبعة أسابيع، خمس دقائق في اليوم، ورمضان بعد ثمانية أسابيع.",
+    "badge": "🌙 بدأ رجب · شهر الزرع",
+    "verset": {
+      "texte": "﴿ وَاذْكُرْ رَبَّكَ كَثِيرًا وَسَبِّحْ بِالْعَشِيِّ وَالْإِبْكَارِ ﴾",
+      "source": "[آل عمران: 41]"
+    },
+    "titre": [
+      "رمضانك الأجمل…",
+      "يبدأ الاستعداد له من اليوم."
+    ],
+    "sousTitre": [
+      "لا تنتظر قدوم رمضان لتبدأ: هيّئ قلبك من الآن بالذكر والاستغفار.",
+      "فمن أحسن الزرع جنى أطيب الحصاد."
+    ],
+    "bouton": "ابدأ الأذكار ←",
+    "etiquettes": "الأذكار · الصباح · المساء · النوم · رجب · TahaLearn",
+    "questions": [
+      {
+        "q": "كيف تجعل قراراتك الرمضانية تدوم؟",
+        "r": "بالتدرّج: تقترح الدورة خطة من سبعة أسابيع، ذِكرٌ جديد كل أسبوع. ورمضان بعد ثمانية أسابيع: إنه الوقت المناسب."
+      },
+      {
+        "q": "ما الكلمات التي تحفظك من الصباح إلى المساء؟",
+        "r": "عشر ثوانٍ، ثلاث مرات، صباحًا ومساءً. أخبر النبي ﷺ أنه لا يضر قائلها شيء."
+      },
+      {
+        "q": "ماذا لو كانت أول كلماتك في الصباح «الحمد لله»؟",
+        "r": "هكذا كان النبي ﷺ يبدأ يومه: بحمد من أحياه بعد ما أماته."
+      },
+      {
+        "q": "ماذا كان النبي ﷺ يفعل كل ليلة قبل النوم؟",
+        "r": "كان يجمع كفّيه، ثم ينفث فيهما ويقرأ المعوّذات، ثم يمسح بهما ما استطاع من جسده، ثلاث مرات (رواه البخاري)."
+      },
+      {
+        "q": "وأنت… أيَّ رمضان تريد أن تعيش هذا العام؟",
+        "r": "ابدأ الليلة بخمس دقائق، والباقي يأتي بإذن الله."
+      }
+    ],
+    "partage": {
+      "intro": "قريب يريد أن يستعدّ لرمضان ولا يعرف من أين يبدأ؟ أو صديق تحب أن تتقدّم معه؟",
+      "fort": "خمس دقائق في اليوم قد تغيّر رمضانه.",
+      "whatsapp": "🌙 رمضانك الأجمل… يبدأ الاستعداد له من اليوم!\n\nفلا تنتظر قدوم رمضان لتبدأ، بل ابدأ من الآن بتهيئة قلبك، وتعويد نفسك على الطاعة، والإكثار من الذكر والاستغفار وتلاوة القرآن.\n\nفمن أحسن الزرع جنى أطيب الحصاد. 🌱\n\nدورة الأذكار اليومية:",
+      "emailObjet": "تذكير لبداية رجب",
+      "emailCorps": "السلام عليكم، وجدت هذه الدورة لنتعوّد أذكار الصباح والمساء قبل رمضان:"
+    },
+    "conclusion": "ما تزرعه في رجب تحصده في رمضان.",
+    "boutonFinal": "أبدأ الليلة ←"
+  },
+  "en": {
+    "objet": "Rajab is here: your best Ramadan starts now",
+    "preheader": "A 7-week plan, five minutes a day. Ramadan is 8 weeks away.",
+    "badge": "🌙 Rajab has begun · the month of sowing",
+    "verset": {
+      "texte": "﴿ وَاذْكُرْ رَبَّكَ كَثِيرًا وَسَبِّحْ بِالْعَشِيِّ وَالْإِبْكَارِ ﴾",
+      "source": "“And remember your Lord much and exalt [Him with praise] in the evening and the morning.” — Āl ʿImrān, 41"
+    },
+    "titre": [
+      "Your best Ramadan…",
+      "starts with today's preparation."
+    ],
+    "sousTitre": [
+      "Rajab is for sowing, Sha'ban for watering, Ramadan for harvest.",
+      "Five minutes, morning and evening, to get started."
+    ],
+    "bouton": "Start the daily adhkar →",
+    "etiquettes": "Supplications · Morning · Evening · Sleep · Rajab · TahaLearn",
+    "questions": [
+      {
+        "q": "How can you make your Ramadan resolutions last?",
+        "r": "Step by step: the course offers a 7-week plan, one new invocation each week. Ramadan is 8 weeks away: the timing is perfect."
+      },
+      {
+        "q": "Which words protect you from morning until evening?",
+        "r": "Ten seconds, three times, morning and evening. The Prophet ﷺ said nothing would harm the one who says them."
+      },
+      {
+        "q": "What if your first words each morning were “Al-ḥamdu lillāh”?",
+        "r": "That is how the Prophet ﷺ began his day: praising the One who had brought him back to life."
+      },
+      {
+        "q": "What did the Prophet ﷺ do every night before sleeping?",
+        "r": "He joined his palms, blew into them while reciting the last three surahs, then wiped them over his body, three times (al-Bukhārī)."
+      },
+      {
+        "q": "And you… what kind of Ramadan do you want this year?",
+        "r": "Start tonight with five minutes; the rest will follow, in shā' Allāh."
+      }
+    ],
+    "partage": {
+      "intro": "Someone close who wants to prepare for Ramadan but doesn't know where to start? A friend you'd like to grow with?",
+      "fort": "Five minutes a day can change their Ramadan.",
+      "whatsapp": "🌙 Your best Ramadan… starts with today's preparation!\n\nDon't wait for Ramadan to arrive before you begin: start now by preparing your heart, building the habit of obeying Allah, and increasing your dhikr, istighfar and recitation of the Quran.\n\nWhoever sows well reaps the finest harvest. 🌱\n\nThe daily adhkar course:",
+      "emailObjet": "A reminder to start Rajab well",
+      "emailCorps": "Salam, I found this course to build the habit of morning and evening adhkar before Ramadan:"
+    },
+    "conclusion": "What you sow in Rajab, you reap in Ramadan.",
+    "boutonFinal": "I'm starting tonight →"
+  }
+}

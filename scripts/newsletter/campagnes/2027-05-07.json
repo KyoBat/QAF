@@ -1,0 +1,183 @@
+{
+  "id": "2027-05-07",
+  "cours": "fiqh-hajj",
+  "palette": "sable",
+  "sources": [
+    "Leçon hajj/016 « les dix jours pour ceux qui restent » (commit 3c1a423) : elle couvre maintenant le mérite des dix jours, ce qui permet la campagne prévue au départ",
+    "Verset : Al-An'âm 162 (invocation de hajj/016)",
+    "Hadith encadré : al-Bukhârî 969 (hajj/016)",
+    "Q1 : Muslim 1977 ; Q2 : Muslim 1162 et al-Bukhârî 1988 ; Q3 : Muslim 1348 ; Q4 : al-Bukhârî 5545, Mālik (Al-Muwaṭṭa', livre des sacrifices) — tous dans hajj/016",
+    "Dates : 1er Dhul Hijja 1448 = vendredi 7 mai 2027, 'Arafa = samedi 15 mai, Aïd = dimanche 16 mai (Umm al-Qura ; en France, ±1 jour). Non cité : « la meilleure invocation est celle du jour de 'Arafa » (at-Tirmidhî 3585, discuté).",
+    "Textes vérifiés le 09/12/2026 : hadiths dans le corpus fawazahmed0 (numérotation 'Abd al-Bâqî pour Muslim), versets via api.alquran.cloud (quran-simple, Hamidullah, Sahih International) ; traductions françaises reprises des leçons."
+  ],
+  "fr": {
+    "objet": "Les dix meilleurs jours commencent : ils sont aussi les tiens ☀️",
+    "preheader": "Tu n'es pas parti au Hajj ? Ces dix jours sont aussi pour toi. Voici comment les vivre.",
+    "badge": "☀️ Dhul Hijja · les dix jours",
+    "verset": {
+      "texte": "﴿ قُلْ إِنَّ صَلَاتِي وَنُسُكِي وَمَحْيَايَ وَمَمَاتِي لِلَّهِ رَبِّ الْعَالَمِينَ ﴾",
+      "source": "« En vérité, ma Salât, mes actes de dévotion, ma vie et ma mort appartiennent à Allah, Seigneur de l'Univers. » — Al-An'âm, 162",
+      "taille": 23
+    },
+    "titre": [
+      "Les dix meilleurs jours de l'année commencent…",
+      "et ils sont aussi les tiens."
+    ],
+    "sousTitre": [
+      "Même loin de La Mecque, aucune œuvre n'est meilleure qu'en ces jours-là.",
+      "Jeûne de 'Arafa, sacrifice de l'Aïd : on t'explique tout."
+    ],
+    "bouton": "Vivre les dix jours →",
+    "etiquettes": "Dhul Hijja · Dix jours · 'Arafa · Aïd al-Adha · TahaLearn",
+    "hadith": {
+      "intro": "Le Prophète ﷺ a dit :",
+      "texte": "مَا الْعَمَلُ فِي أَيَّامِ الْعَشْرِ أَفْضَلَ مِنَ الْعَمَلِ فِي هَذِهِ",
+      "traduction": "« Aucune œuvre faite en d'autres jours n'est meilleure qu'en ces jours-ci. »",
+      "source": "Rapporté par al-Bukhârî (969)"
+    },
+    "questions": [
+      {
+        "q": "Tu veux sacrifier à l'Aïd : que faire dès le croissant ?",
+        "r": "« Quand vous voyez le croissant de Dhul-Hijja et que l'un de vous veut sacrifier, qu'il s'abstienne de couper ses cheveux et ses ongles. » (Muslim)"
+      },
+      {
+        "q": "Et le jour de 'Arafa, si tu n'es pas pèlerin ?",
+        "r": "Tu jeûnes : « Le jeûne du jour d'Arafat, j'espère d'Allah qu'il efface l'année qui le précède et l'année qui le suit. » (Muslim)"
+      },
+      {
+        "q": "Pourquoi ce jour est-il si précieux ?",
+        "r": "« Il n'est pas de jour où Allah affranchit du Feu plus de serviteurs que le jour d'Arafat. » (Muslim)"
+      },
+      {
+        "q": "Le matin de l'Aïd, par quoi commencer ?",
+        "r": "Par la prière, puis le sacrifice : « Celui qui fait ainsi a suivi notre Sunna. » (al-Bukhârî) Pour Mālik, le sacrifice est une Sunna que celui qui en a les moyens ne devrait pas délaisser."
+      },
+      {
+        "q": "Et toi… quelle œuvre vas-tu multiplier pendant ces dix jours ?",
+        "r": "Une seule, choisie dès ce soir : du dhikr, une aumône, une prière de plus. Ces jours sont faits pour ça."
+      }
+    ],
+    "partage": {
+      "intro": "Un proche qui pense que ces jours ne concernent que les pèlerins ? Une famille qui prépare l'Aïd ?",
+      "fort": "Ce rappel peut lui offrir dix jours lumineux.",
+      "whatsapp": "☀️ Les dix meilleurs jours commencent !\n\nLe Prophète ﷺ a dit : « Aucune œuvre faite en d'autres jours n'est meilleure qu'en ces jours-ci. » (al-Bukhârî)\n\nVivons-les, même loin de La Mecque 🤍\n\nLe cours :",
+      "emailObjet": "Les dix jours de Dhul Hijja",
+      "emailCorps": "Salam, voici comment vivre les dix jours de Dhul Hijja quand on ne part pas au Hajj :"
+    },
+    "conclusion": "Le Hajj de cette année n'est pas pour toi ? Ces dix jours, eux, le sont.",
+    "boutonFinal": "Je vis les dix jours →"
+  },
+  "ar": {
+    "objet": "أقبلت أفضل أيام السنة: وهي لك أيضًا ☀️",
+    "preheader": "لم تحجّ هذا العام؟ هذه الأيام العشر لك أيضًا، فإليك كيف تعيشها.",
+    "badge": "☀️ ذو الحجة · العشر الأوائل",
+    "verset": {
+      "texte": "﴿ قُلْ إِنَّ صَلَاتِي وَنُسُكِي وَمَحْيَايَ وَمَمَاتِي لِلَّهِ رَبِّ الْعَالَمِينَ ﴾",
+      "source": "[الأنعام: 162]",
+      "taille": 23
+    },
+    "titre": [
+      "أقبلت أفضل أيام السنة…",
+      "وهي لك أيضًا."
+    ],
+    "sousTitre": [
+      "ولو كنت بعيدًا عن مكة، فلكلّ عملٍ صالح فيها فضل.",
+      "صيام عرفة وأضحية العيد: نشرح لك كل شيء."
+    ],
+    "bouton": "عِش الأيام العشر ←",
+    "etiquettes": "ذو الحجة · العشر · عرفة · عيد الأضحى · TahaLearn",
+    "hadith": {
+      "intro": "قال النبي ﷺ:",
+      "texte": "مَا الْعَمَلُ فِي أَيَّامِ الْعَشْرِ أَفْضَلَ مِنَ الْعَمَلِ فِي هَذِهِ",
+      "source": "[رواه البخاري: 969]"
+    },
+    "questions": [
+      {
+        "q": "تريد أن تضحّي: ماذا تفعل من أول الشهر؟",
+        "r": "«إِذَا رَأَيْتُمْ هِلاَلَ ذِي الْحِجَّةِ وَأَرَادَ أَحَدُكُمْ أَنْ يُضَحِّيَ فَلْيُمْسِكْ عَنْ شَعْرِهِ وَأَظْفَارِهِ» (رواه مسلم)"
+      },
+      {
+        "q": "ويوم عرفة إن لم تكن حاجًّا؟",
+        "r": "تصومه: «صِيَامُ يَوْمِ عَرَفَةَ أَحْتَسِبُ عَلَى اللَّهِ أَنْ يُكَفِّرَ السَّنَةَ الَّتِي قَبْلَهُ وَالسَّنَةَ الَّتِي بَعْدَهُ» (رواه مسلم)"
+      },
+      {
+        "q": "لماذا هو يومٌ عظيم؟",
+        "r": "«مَا مِنْ يَوْمٍ أَكْثَرَ مِنْ أَنْ يُعْتِقَ اللَّهُ فِيهِ عَبْدًا مِنَ النَّارِ مِنْ يَوْمِ عَرَفَةَ» (رواه مسلم)"
+      },
+      {
+        "q": "صباح العيد، بماذا تبدأ؟",
+        "r": "بالصلاة ثم الذبح: «مَنْ فَعَلَهُ فَقَدْ أَصَابَ سُنَّتَنَا» (رواه البخاري). والأضحية عند مالك سنّة لا يحبّ أن يتركها القادر عليها."
+      },
+      {
+        "q": "وأنت… أيّ عمل ستُكثر منه في هذه الأيام العشر؟",
+        "r": "عملٌ واحد تختاره من الليلة: ذكرٌ، أو صدقة، أو صلاةٌ زائدة. هذه الأيام لذلك."
+      }
+    ],
+    "partage": {
+      "intro": "قريبٌ يظنّ أن هذه الأيام للحجّاج وحدهم؟ أو أسرة تستعدّ للعيد؟",
+      "fort": "قد يهديه هذا التذكير عشرةَ أيامٍ مضيئة.",
+      "whatsapp": "☀️ أقبلت أفضل أيام السنة!\n\nقال النبي ﷺ: «مَا الْعَمَلُ فِي أَيَّامِ الْعَشْرِ أَفْضَلَ مِنَ الْعَمَلِ فِي هَذِهِ» (رواه البخاري)\n\nلنعشها ولو كنّا بعيدين عن مكة 🤍\n\nالدورة:",
+      "emailObjet": "العشر الأوائل من ذي الحجة",
+      "emailCorps": "السلام عليكم، إليك كيف نعيش العشر الأوائل من ذي الحجة لمن لم يحجّ:"
+    },
+    "conclusion": "إن لم يكن حجّ هذا العام لك، فهذه الأيام العشر لك.",
+    "boutonFinal": "أعيش الأيام العشر ←"
+  },
+  "en": {
+    "objet": "The ten best days begin: they are yours too ☀️",
+    "preheader": "Not going on Hajj? These ten days are for you too. Here is how to live them.",
+    "badge": "☀️ Dhul Hijjah · the ten days",
+    "verset": {
+      "texte": "﴿ قُلْ إِنَّ صَلَاتِي وَنُسُكِي وَمَحْيَايَ وَمَمَاتِي لِلَّهِ رَبِّ الْعَالَمِينَ ﴾",
+      "source": "“Indeed, my prayer, my rites of sacrifice, my living and my dying are for Allah, Lord of the worlds.” — Al-An'ām, 162",
+      "taille": 23
+    },
+    "titre": [
+      "The ten best days of the year begin…",
+      "and they are yours too."
+    ],
+    "sousTitre": [
+      "Even far from Makkah, every good deed counts.",
+      "Fasting 'Arafa, the Eid sacrifice: we explain everything."
+    ],
+    "bouton": "Live the ten days →",
+    "etiquettes": "Dhul Hijjah · Ten days · 'Arafa · Eid al-Adha · TahaLearn",
+    "hadith": {
+      "intro": "The Prophet ﷺ said:",
+      "texte": "مَا الْعَمَلُ فِي أَيَّامِ الْعَشْرِ أَفْضَلَ مِنَ الْعَمَلِ فِي هَذِهِ",
+      "traduction": "“No deeds done on other days are better than those done on these days.”",
+      "source": "Reported by al-Bukhārī (969)"
+    },
+    "questions": [
+      {
+        "q": "You want to offer a sacrifice at Eid: what should you do from the new moon?",
+        "r": "“When you see the new moon of Dhul-Hijjah and one of you wants to sacrifice, let him refrain from cutting his hair and nails.” (Muslim)"
+      },
+      {
+        "q": "And the day of 'Arafa, if you are not a pilgrim?",
+        "r": "You fast: “Fasting the day of 'Arafa, I hope from Allah that it expiates the year before it and the year after it.” (Muslim)"
+      },
+      {
+        "q": "Why is this day so precious?",
+        "r": "“There is no day on which Allah frees more servants from the Fire than the day of 'Arafa.” (Muslim)"
+      },
+      {
+        "q": "On the morning of Eid, what comes first?",
+        "r": "The prayer, then the sacrifice: “Whoever does this has followed our Sunnah.” (al-Bukhārī) For Mālik, the sacrifice is a Sunnah that whoever can afford it should not leave."
+      },
+      {
+        "q": "And you… which deed will you increase during these ten days?",
+        "r": "Just one, chosen tonight: dhikr, charity, an extra prayer. These days are made for it."
+      }
+    ],
+    "partage": {
+      "intro": "Someone close who thinks these days are only for pilgrims? A family preparing for Eid?",
+      "fort": "This reminder could give them ten luminous days.",
+      "whatsapp": "☀️ The ten best days begin!\n\nThe Prophet ﷺ said: “No deeds done on other days are better than those done on these days.” (al-Bukhārī)\n\nLet's live them, even far from Makkah 🤍\n\nThe course:",
+      "emailObjet": "The ten days of Dhul Hijjah",
+      "emailCorps": "Salam, here is how to live the ten days of Dhul Hijjah when you are not going on Hajj:"
+    },
+    "conclusion": "If this year's Hajj is not for you, these ten days are.",
+    "boutonFinal": "I'm living the ten days →"
+  }
+}

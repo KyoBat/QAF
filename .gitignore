@@ -46,3 +46,6 @@ logs/
 
 # internal docs (chartes, guides, marketing)
 /docs
+
+# Aperçus HTML des campagnes newsletter (regénérables)
+scripts/newsletter/apercu/

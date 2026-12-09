@@ -1,0 +1,185 @@
+{
+  "id": "2027-02-19",
+  "cours": "bases-fiqh-zakat",
+  "palette": "ramadan",
+  "sources": [
+    "Verset : At-Tawba 103 (début) — texte « quran-simple » (Tanzil), traductions Hamidullah (fr) et Sahih International (en), via api.alquran.cloud ; verset d'ouverture de fiqh/028",
+    "Hadith encadré : Muslim 2588 — sahîh (fiqh/028, « Ce que la zakat apporte »)",
+    "Q1 : al-Bukhârî 1454 (le quart du dixième) et l'exemple 10 000 € ÷ 40 = 250 € — fiqh/030",
+    "Q2 : nisab al-Bukhârî 1447, année Al-Muwaṭṭa' 17, 6 ; mois lunaires Al-Baqara 189 — fiqh/029 ; la valeur du nisab en euros n'est pas donnée : le cours renvoie à une personne de science, la campagne aussi",
+    "Q3 : Mālik, Al-Muwaṭṭa' 17, 23 ; Académie internationale du fiqh islamique, résolutions n° 21 (billets) et 143 (comptes) — fiqh/030",
+    "Q4 : al-Bukhârî 1442, Muslim 1010 (seule la première invocation est citée) — fiqh/028",
+    "Q5 : al-Bukhârî 1395, Muslim 19 — fiqh/028 ; conclusion : al-Bukhârî 1410 (Allah fait croître l'aumône) — fiqh/028",
+    "Volontairement absent : aucune affirmation sur le fait de payer la zakat en Ramadan (elle est due au terme de l'année du bien ; le cours ne traite pas de l'avance). Textes vérifiés le 09/12/2026 dans le corpus fawazahmed0."
+  ],
+  "fr": {
+    "objet": "Ta zakat purifie ton bien : l'essentiel en quelques minutes 🌙",
+    "preheader": "Un seuil, une année, un quarantième : la zakat expliquée simplement.",
+    "badge": "🌙 Ramadan · la zakat qui purifie",
+    "verset": {
+      "texte": "﴿ خُذْ مِنْ أَمْوَالِهِمْ صَدَقَةً تُطَهِّرُهُمْ وَتُزَكِّيهِمْ بِهَا ﴾",
+      "source": "« Prélève de leurs biens une Sadaqa par laquelle tu les purifies et les bénis. » — At-Tawba, 103",
+      "taille": 25
+    },
+    "titre": [
+      "Ta zakat purifie ton bien…",
+      "et la calculer est plus simple que tu ne le crois."
+    ],
+    "sousTitre": [
+      "Un quarantième de ce que tu possèdes depuis un an.",
+      "Un don qui purifie, et qui ne diminue rien."
+    ],
+    "bouton": "Comprendre la zakat →",
+    "etiquettes": "Zakat · Purification · Générosité · Ramadan · TahaLearn",
+    "hadith": {
+      "intro": "Le Prophète ﷺ a dit :",
+      "texte": "مَا نَقَصَتْ صَدَقَةٌ مِنْ مَالٍ",
+      "traduction": "« Une aumône ne diminue en rien un bien. »",
+      "source": "Rapporté par Muslim (2588)"
+    },
+    "questions": [
+      {
+        "q": "Combien donner ?",
+        "r": "« Le quart du dixième » (al-Bukhârî), c'est-à-dire un quarantième : 2,5 %. L'exemple du cours : 10 000 € possédés depuis un an, au-dessus du seuil, donnent 10 000 ÷ 40 = 250 €."
+      },
+      {
+        "q": "À partir de quand la zakat est-elle due ?",
+        "r": "Quand ton bien atteint un seuil, le nisab, et qu'une année lunaire s'est écoulée sur lui. Pour connaître la valeur du nisab aujourd'hui, le cours t'invite à la demander à une personne de science."
+      },
+      {
+        "q": "Ton argent est réparti sur plusieurs comptes ?",
+        "r": "On additionne tout : compte courant, livret, espèces (Mālik, Al-Muwaṭṭa' ; Académie internationale du fiqh islamique). Le cours parle aussi de l'épargne bloquée et des bijoux."
+      },
+      {
+        "q": "Peur qu'il te reste moins ?",
+        "r": "Chaque matin, deux anges descendent, et l'un d'eux dit : « Ô Allah, donne à celui qui dépense une compensation. » (al-Bukhârî, Muslim)"
+      },
+      {
+        "q": "Et toi… à qui ta zakat fera-t-elle du bien cette année ?",
+        "r": "« Prise de leurs riches et rendue à leurs pauvres » (al-Bukhârî, Muslim) : ta zakat devient le soulagement de quelqu'un."
+      }
+    ],
+    "partage": {
+      "intro": "Un proche qui se demande comment calculer sa zakat ? Une amie qui aimerait s'y mettre ?",
+      "fort": "Ce rappel peut lui rendre les choses simples.",
+      "whatsapp": "🌙 La zakat purifie ton bien…\n\nLe Prophète ﷺ a dit : « Une aumône ne diminue en rien un bien. » (Muslim)\n\nUn seuil, une année, un quarantième : un cours qui explique la zakat simplement 🤍\n\nLe cours :",
+      "emailObjet": "La zakat, expliquée simplement",
+      "emailCorps": "Salam, j'ai trouvé ce cours qui explique la zakat simplement, je pense qu'il t'aidera :"
+    },
+    "conclusion": "Ce que tu donnes pour Allah, Il le fait grandir.",
+    "boutonFinal": "Je comprends ma zakat →"
+  },
+  "ar": {
+    "objet": "زكاتك تُطهّر مالك: الأساسيات في دقائق 🌙",
+    "preheader": "نصاب، وحول، وربع العشر: الزكاة بأسلوب ميسّر.",
+    "badge": "🌙 رمضان · الزكاة التي تُطهّر",
+    "verset": {
+      "texte": "﴿ خُذْ مِنْ أَمْوَالِهِمْ صَدَقَةً تُطَهِّرُهُمْ وَتُزَكِّيهِمْ بِهَا ﴾",
+      "source": "[التوبة: 103]",
+      "taille": 25
+    },
+    "titre": [
+      "زكاتك تُطهّر مالك…",
+      "وحسابها أيسر مما تظن."
+    ],
+    "sousTitre": [
+      "جزءٌ من أربعين مما ملكتَه منذ عام.",
+      "عطاءٌ يُطهّر، ولا يُنقص شيئًا."
+    ],
+    "bouton": "افهم الزكاة ←",
+    "etiquettes": "الزكاة · الطهارة · الكرم · رمضان · TahaLearn",
+    "hadith": {
+      "intro": "قال النبي ﷺ:",
+      "texte": "مَا نَقَصَتْ صَدَقَةٌ مِنْ مَالٍ",
+      "source": "[رواه مسلم: 2588]"
+    },
+    "questions": [
+      {
+        "q": "كم تُخرج؟",
+        "r": "«وَفِي الرِّقَةِ رُبْعُ الْعُشْرِ» (رواه البخاري)، أي جزء من أربعين. ومثال الدورة: 10000 يورو فوق النصاب حال عليها الحول: 10000 ÷ 40 = 250 يورو."
+      },
+      {
+        "q": "متى تجب الزكاة؟",
+        "r": "إذا بلغ مالك النصاب وحال عليه حولٌ قمري. ولمعرفة قيمة النصاب اليوم، تدعوك الدورة إلى سؤال أهل العلم."
+      },
+      {
+        "q": "مالُك موزَّع على عدّة حسابات؟",
+        "r": "يُجمَع كلُّه: الحساب الجاري، والادّخار، والنقد (مالك في الموطأ؛ ومجمع الفقه الإسلامي الدولي). وتتناول الدورة أيضًا المدّخرات المجمَّدة والحُليّ."
+      },
+      {
+        "q": "تخشى أن يقلّ مالك؟",
+        "r": "«مَا مِنْ يَوْمٍ يُصْبِحُ الْعِبَادُ فِيهِ إِلاَّ مَلَكَانِ يَنْزِلاَنِ فَيَقُولُ أَحَدُهُمَا اللَّهُمَّ أَعْطِ مُنْفِقًا خَلَفًا» (رواه البخاري ومسلم)"
+      },
+      {
+        "q": "وأنت… مَن ستُسعِد زكاتُك هذا العام؟",
+        "r": "«تُؤْخَذُ مِنْ أَغْنِيَائِهِمْ وَتُرَدُّ عَلَى فُقَرَائِهِمْ» (رواه البخاري ومسلم): زكاتك فرجٌ لأحدهم."
+      }
+    ],
+    "partage": {
+      "intro": "قريبٌ يتساءل كيف يحسب زكاته؟ أو صديقة تحب أن تبدأ؟",
+      "fort": "قد يُيسّر عليه هذا التذكير الأمر.",
+      "whatsapp": "🌙 الزكاة تُطهّر المال…\n\nقال النبي ﷺ: «مَا نَقَصَتْ صَدَقَةٌ مِنْ مَالٍ» (رواه مسلم)\n\nنصاب، وحول، وربع العشر: دورة تشرح الزكاة بأسلوب ميسّر 🤍\n\nالدورة:",
+      "emailObjet": "الزكاة بأسلوب ميسّر",
+      "emailCorps": "السلام عليكم، وجدت هذه الدورة التي تشرح الزكاة بأسلوب ميسّر، أظنها ستفيدك:"
+    },
+    "conclusion": "ما تُعطيه لله، يُنمّيه الله لك.",
+    "boutonFinal": "أفهم زكاتي ←"
+  },
+  "en": {
+    "objet": "Your zakat purifies your wealth: the essentials in a few minutes 🌙",
+    "preheader": "A threshold, a year, one fortieth: zakat explained simply.",
+    "badge": "🌙 Ramadan · the zakat that purifies",
+    "verset": {
+      "texte": "﴿ خُذْ مِنْ أَمْوَالِهِمْ صَدَقَةً تُطَهِّرُهُمْ وَتُزَكِّيهِمْ بِهَا ﴾",
+      "source": "“Take from their wealth a charity by which you purify them and cause them increase.” — At-Tawbah, 103",
+      "taille": 25
+    },
+    "titre": [
+      "Your zakat purifies your wealth…",
+      "and working it out is simpler than you think."
+    ],
+    "sousTitre": [
+      "One fortieth of what you have owned for a year.",
+      "A gift that purifies, and takes nothing away."
+    ],
+    "bouton": "Understand zakat →",
+    "etiquettes": "Zakat · Purification · Generosity · Ramadan · TahaLearn",
+    "hadith": {
+      "intro": "The Prophet ﷺ said:",
+      "texte": "مَا نَقَصَتْ صَدَقَةٌ مِنْ مَالٍ",
+      "traduction": "“Charity does not decrease wealth in any way.”",
+      "source": "Reported by Muslim (2588)"
+    },
+    "questions": [
+      {
+        "q": "How much to give?",
+        "r": "“A quarter of a tenth” (al-Bukhārī), that is one fortieth: 2.5%. The course's example: €10,000 owned for a year, above the threshold, gives 10,000 ÷ 40 = €250."
+      },
+      {
+        "q": "When does zakat become due?",
+        "r": "When your wealth reaches a threshold, the nisab, and a lunar year has passed over it. To know the value of the nisab today, the course invites you to ask a person of knowledge."
+      },
+      {
+        "q": "Your money is spread over several accounts?",
+        "r": "Everything is added together: current account, savings, cash (Mālik, Al-Muwaṭṭa'; International Islamic Fiqh Academy). The course also covers locked savings and jewellery."
+      },
+      {
+        "q": "Afraid you'll be left with less?",
+        "r": "Every morning two angels descend, and one of them says: “O Allah, give the one who spends a replacement.” (al-Bukhārī, Muslim)"
+      },
+      {
+        "q": "And you… whose life will your zakat brighten this year?",
+        "r": "“Taken from their rich and returned to their poor” (al-Bukhārī, Muslim): your zakat becomes someone's relief."
+      }
+    ],
+    "partage": {
+      "intro": "Someone close wondering how to work out their zakat? A friend who would like to get started?",
+      "fort": "This reminder could make it simple for them.",
+      "whatsapp": "🌙 Zakat purifies your wealth…\n\nThe Prophet ﷺ said: “Charity does not decrease wealth in any way.” (Muslim)\n\nA threshold, a year, one fortieth: a course that explains zakat simply 🤍\n\nThe course:",
+      "emailObjet": "Zakat, explained simply",
+      "emailCorps": "Salam, I found this course that explains zakat simply, I think it will help you:"
+    },
+    "conclusion": "What you give for Allah, He makes it grow.",
+    "boutonFinal": "I'm understanding my zakat →"
+  }
+}

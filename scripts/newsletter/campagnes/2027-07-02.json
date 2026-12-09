@@ -1,0 +1,182 @@
+{
+  "id": "2027-07-02",
+  "cours": "bases-fiqh-salawat-khassa",
+  "palette": "canard",
+  "sources": [
+    "Verset : An-Nisâ' 101 (fiqh/019)",
+    "Hadith encadré : Muslim 686 (fiqh/019)",
+    "Q1 : al-Bukhârî 1102 ; Q2 : al-Bukhârî 1089, Mālik (Al-Muwaṭṭa' 9, 17) ; Q3 : al-Bukhârî 1107 ; Q4 : Sa'īd ibn al-Musayyib et Mālik (Al-Muwaṭṭa' 9, 20), Ibn 'Umar (Al-Muwaṭṭa' 9, 18) — tous dans fiqh/019",
+    "La distance du voyage (quatre burud chez Mālik) n'est pas convertie en kilomètres : le cours ne le fait pas.",
+    "Textes vérifiés le 09/12/2026 : hadiths dans le corpus fawazahmed0 (numérotation 'Abd al-Bâqî pour Muslim), versets via api.alquran.cloud (quran-simple, Hamidullah, Sahih International) ; traductions françaises reprises des leçons."
+  ],
+  "fr": {
+    "objet": "Vacances : Allah a allégé ta prière en voyage ✈️",
+    "preheader": "Raccourcir, regrouper, savoir quand reprendre la prière complète : l'essentiel avant de partir.",
+    "badge": "✈️ Juillet · les départs en vacances",
+    "verset": {
+      "texte": "﴿ وَإِذَا ضَرَبْتُمْ فِي الْأَرْضِ فَلَيْسَ عَلَيْكُمْ جُنَاحٌ أَنْ تَقْصُرُوا مِنَ الصَّلَاةِ ﴾",
+      "source": "« Et quand vous parcourez la terre, ce n'est pas un péché pour vous de raccourcir la Salât. » — An-Nisâ', 101",
+      "taille": 24
+    },
+    "titre": [
+      "Tu pars en voyage…",
+      "Allah a allégé ta prière : accepte ce cadeau."
+    ],
+    "sousTitre": [
+      "Deux rak'a au lieu de quatre, des prières regroupées en route.",
+      "Ta prière part en vacances avec toi, plus légère."
+    ],
+    "bouton": "Préparer ma prière de voyage →",
+    "etiquettes": "Voyage · Prière · Raccourcir · Regrouper · TahaLearn",
+    "hadith": {
+      "intro": "'Umar s'étonnait que l'on raccourcisse la prière alors que les gens étaient en sécurité. Le Prophète ﷺ lui répondit :",
+      "texte": "صَدَقَةٌ تَصَدَّقَ اللَّهُ بِهَا عَلَيْكُمْ فَاقْبَلُوا صَدَقَتَهُ",
+      "traduction": "« C'est une aumône qu'Allah vous a faite, acceptez donc Son aumône. »",
+      "source": "Rapporté par Muslim (686)"
+    },
+    "questions": [
+      {
+        "q": "Combien de rak'a en voyage ?",
+        "r": "Deux au lieu de quatre pour Dhuhr, 'Asr et 'Ishā' : le Prophète ﷺ ne priait pas plus de deux rak'a en voyage (al-Bukhârî). Fajr et Maghrib ne changent pas."
+      },
+      {
+        "q": "À partir de quand raccourcir ?",
+        "r": "Une fois sorti de ta ville : Anas pria Dhuhr à Médine en quatre rak'a, et à Dhul-Hulayfa en deux (al-Bukhârî). Mālik : pas avant d'avoir quitté les maisons."
+      },
+      {
+        "q": "Peut-on regrouper deux prières ?",
+        "r": "Oui : il regroupait Dhuhr et 'Asr quand il était en route, ainsi que Maghrib et 'Ishā' (al-Bukhârî)."
+      },
+      {
+        "q": "Tu restes deux semaines au même endroit ?",
+        "r": "Si tu décides de séjourner quatre nuits ou plus, tu reprends la prière complète : c'est l'avis que préférait Mālik (Al-Muwaṭṭa'). Le cours détaille les autres cas."
+      },
+      {
+        "q": "Et toi… comment garderas-tu tes prières au cœur de tes vacances ?",
+        "r": "Repère la qibla en arrivant, garde les horaires à portée de main : une prière allégée reste un rendez-vous avec Allah."
+      }
+    ],
+    "partage": {
+      "intro": "Un proche qui prend la route cet été ? Une famille qui part au bled ?",
+      "fort": "Ce rappel peut l'accompagner pendant tout le voyage.",
+      "whatsapp": "✈️ Tu pars en voyage ?\n\nLe Prophète ﷺ a dit du raccourcissement de la prière : « C'est une aumône qu'Allah vous a faite, acceptez donc Son aumône. » (Muslim)\n\nL'essentiel de la prière du voyageur 🤍\n\nLe cours :",
+      "emailObjet": "La prière en voyage",
+      "emailCorps": "Salam, avant de partir, voici l'essentiel de la prière du voyageur :"
+    },
+    "conclusion": "Bon voyage : qu'Allah te garde, toi et les tiens.",
+    "boutonFinal": "Je prépare ma prière de voyage →"
+  },
+  "ar": {
+    "objet": "العطلة: خفّف الله عنك الصلاة في السفر ✈️",
+    "preheader": "القصر، والجمع، ومتى تُتمّ الصلاة: الأساسيات قبل أن تسافر.",
+    "badge": "✈️ يوليو · السفر في العطلة",
+    "verset": {
+      "texte": "﴿ وَإِذَا ضَرَبْتُمْ فِي الْأَرْضِ فَلَيْسَ عَلَيْكُمْ جُنَاحٌ أَنْ تَقْصُرُوا مِنَ الصَّلَاةِ ﴾",
+      "source": "[النساء: 101]",
+      "taille": 24
+    },
+    "titre": [
+      "تسافر…",
+      "وقد خفّف الله صلاتك: فاقبل هديته."
+    ],
+    "sousTitre": [
+      "ركعتان بدل أربع، وجمعٌ في الطريق.",
+      "صلاتك تسافر معك، أخفّ."
+    ],
+    "bouton": "أستعدّ لصلاة السفر ←",
+    "etiquettes": "السفر · الصلاة · القصر · الجمع · TahaLearn",
+    "hadith": {
+      "intro": "تعجّب عمر من قصر الصلاة والناس آمنون، فقال له النبي ﷺ:",
+      "texte": "صَدَقَةٌ تَصَدَّقَ اللَّهُ بِهَا عَلَيْكُمْ فَاقْبَلُوا صَدَقَتَهُ",
+      "source": "[رواه مسلم: 686]"
+    },
+    "questions": [
+      {
+        "q": "كم ركعة في السفر؟",
+        "r": "ركعتان بدل أربع في الظهر والعصر والعشاء، فقد كان النبي ﷺ لا يزيد في السفر على ركعتين (رواه البخاري). والفجر والمغرب لا يتغيّران."
+      },
+      {
+        "q": "متى تبدأ القصر؟",
+        "r": "إذا خرجتَ من بلدك: صلّى أنس الظهر مع النبي ﷺ بالمدينة أربعًا وبذي الحليفة ركعتين (رواه البخاري). وعند مالك لا يقصر حتى يجاوز البيوت."
+      },
+      {
+        "q": "هل يجوز الجمع بين صلاتين؟",
+        "r": "نعم، كان يجمع بين الظهر والعصر إذا كان على ظهر سير، وبين المغرب والعشاء (رواه البخاري)."
+      },
+      {
+        "q": "تقيم أسبوعين في مكانٍ واحد؟",
+        "r": "إذا نويتَ إقامة أربع ليالٍ فأكثر أتممتَ الصلاة، وهو أحبّ ما سمع مالك (الموطأ). وتفصّل الدورة بقية الحالات."
+      },
+      {
+        "q": "وأنت… كيف ستحافظ على صلاتك في عطلتك؟",
+        "r": "حدّد القبلة عند وصولك، واحتفظ بالمواقيت قريبًا منك: الصلاة المخفّفة تبقى موعدًا مع الله."
+      }
+    ],
+    "partage": {
+      "intro": "قريبٌ يسافر هذا الصيف؟ أو أسرة عائدة إلى البلد؟",
+      "fort": "قد يرافقه هذا التذكير طوال سفره.",
+      "whatsapp": "✈️ مسافر؟\n\nقال النبي ﷺ في قصر الصلاة: «صَدَقَةٌ تَصَدَّقَ اللَّهُ بِهَا عَلَيْكُمْ فَاقْبَلُوا صَدَقَتَهُ» (رواه مسلم)\n\nأساسيات صلاة المسافر 🤍\n\nالدورة:",
+      "emailObjet": "الصلاة في السفر",
+      "emailCorps": "السلام عليكم، قبل أن تسافر، إليك أساسيات صلاة المسافر:"
+    },
+    "conclusion": "سفرًا سعيدًا: حفظك الله وأهلك.",
+    "boutonFinal": "أستعدّ لصلاة السفر ←"
+  },
+  "en": {
+    "objet": "Holidays: Allah has lightened your prayer when travelling ✈️",
+    "preheader": "Shortening, combining, knowing when to pray in full again: the essentials before you leave.",
+    "badge": "✈️ July · holiday departures",
+    "verset": {
+      "texte": "﴿ وَإِذَا ضَرَبْتُمْ فِي الْأَرْضِ فَلَيْسَ عَلَيْكُمْ جُنَاحٌ أَنْ تَقْصُرُوا مِنَ الصَّلَاةِ ﴾",
+      "source": "“And when you travel throughout the land, there is no blame upon you for shortening the prayer.” — An-Nisā', 101",
+      "taille": 24
+    },
+    "titre": [
+      "You're setting off on a journey…",
+      "Allah has lightened your prayer: accept this gift."
+    ],
+    "sousTitre": [
+      "Two rak'as instead of four, prayers combined on the road.",
+      "Your prayer travels with you, lighter."
+    ],
+    "bouton": "Prepare my travel prayer →",
+    "etiquettes": "Travel · Prayer · Shortening · Combining · TahaLearn",
+    "hadith": {
+      "intro": "'Umar wondered why the prayer was still shortened when people were safe. The Prophet ﷺ answered him:",
+      "texte": "صَدَقَةٌ تَصَدَّقَ اللَّهُ بِهَا عَلَيْكُمْ فَاقْبَلُوا صَدَقَتَهُ",
+      "traduction": "“It is a charity that Allah has given you, so accept His charity.”",
+      "source": "Reported by Muslim (686)"
+    },
+    "questions": [
+      {
+        "q": "How many rak'as when travelling?",
+        "r": "Two instead of four for Dhuhr, 'Asr and 'Isha: the Prophet ﷺ did not pray more than two rak'as when travelling (al-Bukhārī). Fajr and Maghrib do not change."
+      },
+      {
+        "q": "When do you start shortening?",
+        "r": "Once you have left your town: Anas prayed Dhuhr in Madinah as four rak'as, and at Dhul-Hulayfa as two (al-Bukhārī). Mālik: not before leaving the houses behind."
+      },
+      {
+        "q": "Can two prayers be combined?",
+        "r": "Yes: he combined Dhuhr and 'Asr when on the road, and Maghrib and 'Isha (al-Bukhārī)."
+      },
+      {
+        "q": "Staying two weeks in the same place?",
+        "r": "If you decide to stay four nights or more, you go back to the full prayer: this is the view Mālik preferred (Al-Muwaṭṭa'). The course details the other cases."
+      },
+      {
+        "q": "And you… how will you keep your prayers at the heart of your holidays?",
+        "r": "Find the qibla when you arrive, keep the prayer times at hand: a lightened prayer is still a meeting with Allah."
+      }
+    ],
+    "partage": {
+      "intro": "Someone close hitting the road this summer? A family going back home for the holidays?",
+      "fort": "This reminder could accompany them throughout the journey.",
+      "whatsapp": "✈️ Travelling?\n\nThe Prophet ﷺ said of shortening the prayer: “It is a charity that Allah has given you, so accept His charity.” (Muslim)\n\nThe essentials of the traveller's prayer 🤍\n\nThe course:",
+      "emailObjet": "Prayer when travelling",
+      "emailCorps": "Salam, before you leave, here are the essentials of the traveller's prayer:"
+    },
+    "conclusion": "Safe travels: may Allah protect you and your loved ones.",
+    "boutonFinal": "I'm preparing my travel prayer →"
+  }
+}

@@ -1,0 +1,181 @@
+{
+  "id": "2027-01-15",
+  "cours": "sciences-hadith",
+  "palette": "bordeaux",
+  "sources": [
+    "Verset : Fâtir 10 — texte coranique « quran-simple » (Tanzil) et traductions Hamidullah / Sahih International via api.alquran.cloud ; hadiths vérifiés dans les recueils complets (corpus fawazahmed0/hadith-api), numérotation 'Abd al-Bâqî pour Muslim",
+    "Hadith encadré : al-Bukhârî 1 et Muslim 1907 (texte d'al-Bukhârî) — sahîh",
+    "Questions : Muslim 2564 (les cœurs), al-Bukhârî 6464 et Muslim 783 (la constance, texte de Muslim), Muslim 2999 (l'affaire du croyant) — sahîh",
+    "Sha'bân : jeûne du Prophète ﷺ, al-Bukhârî 1969 et Muslim 1156. Le hadith d'an-Nasâ'î sur l'élévation des œuvres en Sha'bân (hasan) n'est volontairement pas utilisé."
+  ],
+  "fr": {
+    "objet": "Tes actes montent vers Allah : soigne ton intention 🌿",
+    "preheader": "Sha'bân, le mois où le Prophète ﷺ jeûnait le plus après Ramadan : le moment idéal pour soigner tes intentions.",
+    "badge": "🌿 Sha'bân · le mois qui prépare Ramadan",
+    "verset": {
+      "texte": "﴿ إِلَيْهِ يَصْعَدُ الْكَلِمُ الطَّيِّبُ وَالْعَمَلُ الصَّالِحُ يَرْفَعُهُ ﴾",
+      "source": "« Vers Lui monte la bonne parole, et Il élève haut la bonne action. » — Fâtir, 10",
+      "taille": 25
+    },
+    "titre": [
+      "Tes actes montent vers Allah…",
+      "soigne ton intention."
+    ],
+    "sousTitre": [
+      "Sha'bân, le mois où le Prophète ﷺ jeûnait le plus après Ramadan.",
+      "Le moment idéal pour soigner tes intentions."
+    ],
+    "bouton": "Découvrir les hadiths essentiels →",
+    "etiquettes": "Hadiths · Intention · Cœur · Constance · Sha'bân · TahaLearn",
+    "hadith": {
+      "intro": "Le Prophète ﷺ a dit :",
+      "texte": "إِنَّمَا الْأَعْمَالُ بِالنِّيَّاتِ، وَإِنَّمَا لِكُلِّ امْرِئٍ مَا نَوَى",
+      "traduction": "« Les actes ne valent que par les intentions, et chacun n'aura que ce qu'il a eu réellement comme intention. »",
+      "source": "Rapporté par al-Bukhârî (1) et Muslim (1907)"
+    },
+    "questions": [
+      {
+        "q": "Comment un geste du quotidien peut-il devenir une adoration ?",
+        "r": "Manger, travailler, se reposer : avec la bonne intention, ton quotidien tout entier peut devenir une adoration."
+      },
+      {
+        "q": "Que regarde Allah en toi ?",
+        "r": "« Certes, Allah ne regarde pas vos apparences ni vos biens, mais Il regarde vos cœurs et vos actes. » (Muslim)"
+      },
+      {
+        "q": "Pourquoi une petite action régulière a-t-elle tant de valeur ?",
+        "r": "« Les œuvres les plus aimées d'Allah sont les plus constantes, même si elles sont peu nombreuses. » (al-Bukhârî, Muslim)"
+      },
+      {
+        "q": "Comment garder le cœur en paix, quoi qu'il arrive ?",
+        "r": "« Comme l'affaire du croyant est étonnante ! Tout son sort est un bien. » Le cours t'explique pourquoi. (Muslim)"
+      },
+      {
+        "q": "Et toi… quelle bonne action feras-tu cette semaine, pour Lui seul ?",
+        "r": "Une seule, discrète et sincère : Sha'bân est le moment idéal pour la semer."
+      }
+    ],
+    "partage": {
+      "intro": "Un proche qui veut donner plus de sens à ce qu'il fait ? Un ami avec qui préparer Ramadan ?",
+      "fort": "Partager un rappel sincère, c'est aussi une bonne action.",
+      "whatsapp": "🌿 Sha'bân est là : préparons Ramadan avec le cœur.\n\nLe Prophète ﷺ a dit : « Les actes ne valent que par les intentions, et chacun n'aura que ce qu'il a eu réellement comme intention. » (al-Bukhârî, Muslim)\n\nUne intention sincère fait grandir la plus petite action. 🌱\n\nLe cours sur les hadiths essentiels :",
+      "emailObjet": "Un rappel pour bien vivre Sha'bân",
+      "emailCorps": "Salam, j'ai trouvé ce cours sur les hadiths essentiels, idéal pour préparer Ramadan :"
+    },
+    "conclusion": "Une intention sincère fait grandir la plus petite action.",
+    "boutonFinal": "Je découvre les hadiths →"
+  },
+  "ar": {
+    "objet": "أعمالك تصعد إلى الله: فاجعل لها أجمل نية 🌿",
+    "preheader": "شعبان، الشهر الذي كان النبي ﷺ أكثر صيامًا فيه بعد رمضان: الوقت المناسب لتجديد النية.",
+    "badge": "🌿 شعبان · الشهر الذي يهيّئ لرمضان",
+    "verset": {
+      "texte": "﴿ إِلَيْهِ يَصْعَدُ الْكَلِمُ الطَّيِّبُ وَالْعَمَلُ الصَّالِحُ يَرْفَعُهُ ﴾",
+      "source": "[فاطر: 10]",
+      "taille": 25
+    },
+    "titre": [
+      "أعمالك تصعد إلى الله…",
+      "فاجعل لها أجمل نية."
+    ],
+    "sousTitre": [
+      "شعبان، الشهر الذي كان النبي ﷺ أكثر صيامًا فيه بعد رمضان.",
+      "الوقت المناسب لتجديد نيّتك."
+    ],
+    "bouton": "اكتشف الأحاديث الأساسية ←",
+    "etiquettes": "الحديث · النية · القلب · المداومة · شعبان · TahaLearn",
+    "hadith": {
+      "intro": "قال النبي ﷺ:",
+      "texte": "إِنَّمَا الْأَعْمَالُ بِالنِّيَّاتِ، وَإِنَّمَا لِكُلِّ امْرِئٍ مَا نَوَى",
+      "source": "[رواه البخاري: 1، ومسلم: 1907، واللفظ للبخاري]"
+    },
+    "questions": [
+      {
+        "q": "كيف تصبح عادتك اليومية عبادة؟",
+        "r": "الأكل والعمل والراحة: بالنية الصالحة يصير يومك كله عبادة."
+      },
+      {
+        "q": "إلى ماذا ينظر الله فيك؟",
+        "r": "«إِنَّ اللَّهَ لاَ يَنْظُرُ إِلَى صُوَرِكُمْ وَأَمْوَالِكُمْ وَلَكِنْ يَنْظُرُ إِلَى قُلُوبِكُمْ وَأَعْمَالِكُمْ» (رواه مسلم)"
+      },
+      {
+        "q": "لماذا للعمل القليل الدائم كل هذه القيمة؟",
+        "r": "«أَحَبُّ الأَعْمَالِ إِلَى اللَّهِ تَعَالَى أَدْوَمُهَا وَإِنْ قَلَّ» (رواه البخاري ومسلم، واللفظ لمسلم)"
+      },
+      {
+        "q": "كيف يبقى قلبك مطمئنًا مهما حدث؟",
+        "r": "«عَجَبًا لأَمْرِ الْمُؤْمِنِ إِنَّ أَمْرَهُ كُلَّهُ خَيْرٌ» (رواه مسلم)"
+      },
+      {
+        "q": "وأنت… أيَّ عمل صالح ستعمله هذا الأسبوع لله وحده؟",
+        "r": "عملٌ واحد، خفيّ وصادق: شعبان هو الوقت المناسب لزرعه."
+      }
+    ],
+    "partage": {
+      "intro": "قريب يريد أن يعطي لأعماله معنى أعمق؟ أو صديق تستعدّ معه لرمضان؟",
+      "fort": "مشاركة تذكير صادق عملٌ صالح أيضًا.",
+      "whatsapp": "🌿 أقبل شعبان: لنستعدّ لرمضان بقلوبنا.\n\nقال النبي ﷺ: «إِنَّمَا الْأَعْمَالُ بِالنِّيَّاتِ، وَإِنَّمَا لِكُلِّ امْرِئٍ مَا نَوَى» (متفق عليه)\n\nالنية الصادقة تُنمّي أصغر عمل 🌱\n\nدورة الأحاديث الأساسية:",
+      "emailObjet": "تذكير لنعيش شعبان كما ينبغي",
+      "emailCorps": "السلام عليكم، وجدت هذه الدورة عن الأحاديث الأساسية، مناسبة جدًا للاستعداد لرمضان:"
+    },
+    "conclusion": "النية الصادقة تُنمّي أصغر عمل.",
+    "boutonFinal": "أكتشف الأحاديث ←"
+  },
+  "en": {
+    "objet": "Your deeds rise to Allah: give them your best intention 🌿",
+    "preheader": "Sha'ban, the month in which the Prophet ﷺ fasted the most after Ramadan: the perfect time to renew your intentions.",
+    "badge": "🌿 Sha'ban · the month that prepares Ramadan",
+    "verset": {
+      "texte": "﴿ إِلَيْهِ يَصْعَدُ الْكَلِمُ الطَّيِّبُ وَالْعَمَلُ الصَّالِحُ يَرْفَعُهُ ﴾",
+      "source": "“To Him ascends good speech, and righteous work raises it.” — Fāṭir, 10",
+      "taille": 25
+    },
+    "titre": [
+      "Your deeds rise to Allah…",
+      "give them your best intention."
+    ],
+    "sousTitre": [
+      "Sha'ban, the month in which the Prophet ﷺ fasted the most after Ramadan.",
+      "The perfect time to renew your intentions."
+    ],
+    "bouton": "Discover the essential hadiths →",
+    "etiquettes": "Hadith · Intention · Heart · Constancy · Sha'ban · TahaLearn",
+    "hadith": {
+      "intro": "The Prophet ﷺ said:",
+      "texte": "إِنَّمَا الْأَعْمَالُ بِالنِّيَّاتِ، وَإِنَّمَا لِكُلِّ امْرِئٍ مَا نَوَى",
+      "traduction": "“Actions are only judged by intentions, and each person will only receive what they truly intended.”",
+      "source": "Reported by al-Bukhārī (1) and Muslim (1907)"
+    },
+    "questions": [
+      {
+        "q": "How can an everyday habit become an act of worship?",
+        "r": "Eating, working, resting: with the right intention, your whole day can become worship."
+      },
+      {
+        "q": "What does Allah look at in you?",
+        "r": "“Indeed, Allah does not look at your appearances or your wealth, but He looks at your hearts and your deeds.” (Muslim)"
+      },
+      {
+        "q": "Why does a small, regular deed matter so much?",
+        "r": "“The most beloved deeds to Allah are the most constant, even if they are few.” (al-Bukhārī, Muslim)"
+      },
+      {
+        "q": "How can your heart stay at peace, whatever happens?",
+        "r": "“How amazing is the affair of the believer: all of it is good for him.” The course explains why. (Muslim)"
+      },
+      {
+        "q": "And you… which good deed will you do this week, for Him alone?",
+        "r": "Just one, discreet and sincere: Sha'ban is the perfect time to sow it."
+      }
+    ],
+    "partage": {
+      "intro": "Someone close who wants to give more meaning to what they do? A friend to prepare Ramadan with?",
+      "fort": "Sharing a sincere reminder is a good deed too.",
+      "whatsapp": "🌿 Sha'ban is here: let's prepare Ramadan with our hearts.\n\nThe Prophet ﷺ said: “Actions are only judged by intentions, and each person will only receive what they truly intended.” (al-Bukhārī, Muslim)\n\nA sincere intention makes the smallest deed grow. 🌱\n\nThe essential hadiths course:",
+      "emailObjet": "A reminder to live Sha'ban well",
+      "emailCorps": "Salam, I found this course on essential hadiths, perfect to prepare for Ramadan:"
+    },
+    "conclusion": "A sincere intention makes the smallest deed grow.",
+    "boutonFinal": "I'm discovering the hadiths →"
+  }
+}
