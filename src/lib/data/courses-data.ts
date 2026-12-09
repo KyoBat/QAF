@@ -6,7 +6,6 @@
  * 
  * Structure:
  * - /src/lib/data/courses/types.ts        - Types partagés
- * - /src/lib/data/courses/tajweed/        - Cours Tajweed
  * - /src/lib/data/courses/fiqh/           - Cours Fiqh  
  * - /src/lib/data/courses/aqeedah/        - Cours Aqeedah
  * - /src/lib/data/courses/seerah/         - Cours Seerah

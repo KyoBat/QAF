@@ -75,10 +75,6 @@ export { quizSeerahModule4 };
 import quizSeerahModule5 from './seerah/quiz-seerah-module-5';
 export { quizSeerahModule5 };
 
-// Quizzes - Tajweed
-import quizTajweed from './tajweed/quiz-tajweed-basics';
-export { quizTajweed };
-
 // Quizzes - Hadith Sciences
 import quizHadithSciences from './hadith/quiz-hadith-sciences';
 export { quizHadithSciences };
@@ -135,8 +131,6 @@ const allQuizzes: Quiz[] = [
   quizSeerahModule3,
   quizSeerahModule4,
   quizSeerahModule5,
-  // Tajweed
-  quizTajweed,
   // Hadith
   quizHadithSciences,
   quizHadithsEssentiels,

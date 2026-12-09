@@ -4,7 +4,6 @@
  */
 
 import { Course } from './types'
-import { tajweedCourse } from './tajweed'
 import { fiqhPurificationCourse, fiqhSalatCourse, fiqhSalawatKhassaCourse, fiqhZakatCourse } from './fiqh'
 import { aqeedahCourse } from './aqeedah'
 import { aqeedah2Course } from './aqeedah-2'
@@ -33,7 +32,6 @@ import { adiaModule1Course, adiaModule2Course, adiaModule3Course, adiaModule4Cou
 export * from './types'
 
 // Export des cours individuels
-export { tajweedCourse } from './tajweed'
 export { fiqhPurificationCourse, fiqhSalatCourse, fiqhSalawatKhassaCourse, fiqhZakatCourse } from './fiqh'
 export { aqeedahCourse } from './aqeedah'
 export { aqeedah2Course } from './aqeedah-2'
@@ -71,7 +69,6 @@ export const coursesData: Course[] = [
   historyFiqhPratiqueCourse,
   historyCompanionsCourse,
   historyHeroinesCourse,
-  tajweedCourse,
   fiqhPurificationCourse,
   fiqhSalatCourse,
   fiqhSalawatKhassaCourse,

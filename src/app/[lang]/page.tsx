@@ -16,15 +16,15 @@ export async function generateStaticParams() {
 const metaMap: Record<Locale, { title: string; description: string }> = {
   fr: {
     title: 'TahaLearn - Plateforme Gratuite de Sciences Islamiques',
-    description: 'Apprenez les sciences islamiques gratuitement : Tajweed, Fiqh, Aqeedah, Seerah et Histoire. Cours en français, arabe et anglais.',
+    description: 'Apprenez les sciences islamiques gratuitement : Fiqh, Aqeedah, Seerah, Hadith et Histoire. Cours en français, arabe et anglais.',
   },
   ar: {
     title: 'طه للتعلم - منصة علوم إسلامية مجانية',
-    description: 'تعلم العلوم الإسلامية مجاناً: التجويد، الفقه، العقيدة، السيرة النبوية والتاريخ. دروس بالعربية والفرنسية والإنجليزية.',
+    description: 'تعلم العلوم الإسلامية مجاناً: الفقه، العقيدة، السيرة النبوية، الحديث والتاريخ. دروس بالعربية والفرنسية والإنجليزية.',
   },
   en: {
     title: 'TahaLearn - Free Islamic Sciences Platform',
-    description: 'Learn Islamic sciences for free: Tajweed, Fiqh, Aqeedah, Seerah and History. Courses in French, Arabic and English.',
+    description: 'Learn Islamic sciences for free: Fiqh, Aqeedah, Seerah, Hadith and History. Courses in French, Arabic and English.',
   },
 }
 

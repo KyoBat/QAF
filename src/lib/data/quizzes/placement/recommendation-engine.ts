@@ -329,25 +329,6 @@ const coursesCatalog: CourseRecommendation[] = [
     difficulty: 'intermediate',
   },
 
-  // Quran/Tajweed
-  {
-    courseSlug: 'introduction-tajweed',
-    title: {
-      fr: 'Introduction au Tajweed',
-      ar: 'مقدمة في التجويد',
-      en: 'Introduction to Tajweed',
-    },
-    priority: 'high',
-    reason: {
-      fr: 'Réciter le Coran correctement',
-      ar: 'تلاوة القرآن بشكل صحيح',
-      en: 'Recite Quran correctly',
-    },
-    category: 'quran',
-    estimatedDuration: '6 semaines',
-    difficulty: 'beginner',
-  },
-
   // Hadith
   {
     courseSlug: 'mustalah-hadith',
@@ -578,12 +559,12 @@ function generateLearningPath(
         ar: 'المرحلة 3: التعمق',
         en: 'Phase 3: Deepening',
       },
-      courses: ['introduction-tajweed', 'fiqh-siyam', 'bases-fiqh-zakat'],
+      courses: ['fiqh-siyam', 'bases-fiqh-zakat'],
       duration: '6-8 semaines',
       objectives: {
-        fr: ['Améliorer la récitation du Coran', 'Maîtriser le jeûne', 'Comprendre la Zakat'],
-        ar: ['تحسين تلاوة القرآن', 'إتقان الصيام', 'فهم الزكاة'],
-        en: ['Improve Quran recitation', 'Master fasting', 'Understand Zakat'],
+        fr: ['Maîtriser le jeûne', 'Comprendre la Zakat'],
+        ar: ['إتقان الصيام', 'فهم الزكاة'],
+        en: ['Master fasting', 'Understand Zakat'],
       },
     });
 
@@ -748,9 +729,9 @@ export const categoryLabels = {
     en: 'Prophetic Biography',
   },
   quran: {
-    fr: 'Coran & Tajweed',
-    ar: 'القرآن والتجويد',
-    en: 'Quran & Tajweed',
+    fr: 'Coran',
+    ar: 'القرآن',
+    en: 'Quran',
   },
   hadith: {
     fr: 'Sciences du Hadith',

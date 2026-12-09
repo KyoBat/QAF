@@ -38,9 +38,9 @@ describe('Course Data', () => {
 
   describe('getCourseBySlug', () => {
     it('should find a course by slug', () => {
-      const course = getCourseBySlug('introduction-tajweed')
+      const course = getCourseBySlug('fiqh-siyam')
       expect(course).toBeDefined()
-      expect(course?.slug).toBe('introduction-tajweed')
+      expect(course?.slug).toBe('fiqh-siyam')
     })
 
     it('should return undefined for unknown slug', () => {

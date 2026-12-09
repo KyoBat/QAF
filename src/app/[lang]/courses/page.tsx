@@ -16,15 +16,15 @@ export async function generateStaticParams() {
 const metaMap: Record<Locale, { title: string; description: string }> = {
   fr: {
     title: 'Tous les Cours - Sciences Islamiques Gratuites',
-    description: 'Catalogue de cours islamiques gratuits : Tajweed, Fiqh, Aqeedah, Seerah et Histoire. Cours en français, arabe et anglais.',
+    description: 'Catalogue de cours islamiques gratuits : Fiqh, Aqeedah, Seerah, Hadith et Histoire. Cours en français, arabe et anglais.',
   },
   ar: {
     title: 'جميع الدورات - علوم إسلامية مجانية',
-    description: 'كتالوج دورات إسلامية مجانية: التجويد، الفقه، العقيدة، السيرة والتاريخ.',
+    description: 'كتالوج دورات إسلامية مجانية: الفقه، العقيدة، السيرة، الحديث والتاريخ.',
   },
   en: {
     title: 'All Courses - Free Islamic Sciences',
-    description: 'Catalogue of free Islamic courses: Tajweed, Fiqh, Aqeedah, Seerah and History.',
+    description: 'Catalogue of free Islamic courses: Fiqh, Aqeedah, Seerah, Hadith and History.',
   },
 }
 

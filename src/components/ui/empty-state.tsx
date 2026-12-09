@@ -124,8 +124,8 @@ export function EmptyState({
       href: '/courses#category-fiqh' 
     },
     { 
-      label: locale === 'ar' ? 'التجويد' : locale === 'en' ? 'Tajweed' : 'Tajweed', 
-      href: '/courses#category-tajweed' 
+      label: locale === 'ar' ? 'الحديث' : locale === 'en' ? 'Hadith' : 'Hadith', 
+      href: '/courses#category-hadith' 
     },
     { 
       label: locale === 'ar' ? 'العقيدة' : locale === 'en' ? 'Aqeedah' : 'Aqeedah', 

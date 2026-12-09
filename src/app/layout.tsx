@@ -20,20 +20,20 @@ export const metadata: Metadata = {
     default: "TahaLearn - وَقُل رَّبِّ زِدْنِي عِلْمًا | Plateforme d'Apprentissage des Sciences Islamiques Gratuite",
     template: "%s | TahaLearn",
   },
-  description: "Apprenez les sciences islamiques gratuitement : Tajweed, Fiqh, Aqeedah, Seerah et Histoire. Cours en FR/AR/EN avec preuves du Coran et de la Sunna.",
+  description: "Apprenez les sciences islamiques gratuitement : Fiqh, Aqeedah, Seerah, Hadith et Histoire. Cours en FR/AR/EN avec preuves du Coran et de la Sunna.",
   keywords: [
     // Français
-    "Islam", "Quran", "Coran", "Tajweed", "Fiqh", "Aqeedah", "Hadith", "Seerah", 
+    "Islam", "Quran", "Coran", "Fiqh", "Aqeedah", "Hadith", "Seerah", 
     "Sciences islamiques", "Apprentissage Islam", "Cours gratuits", "TahaLearn", 
     "Prière", "Salat", "Zakat", "Jeûne", "Ramadan", "Pèlerinage", "Hajj",
     "Histoire islamique", "Compagnons", "Sahaba", "Prophète Muhammad",
     "Éducation islamique", "Étude Islam", "Religion musulmane",
     // English
     "Islamic studies", "Learn Islam free", "Quran learning", "Islamic courses online",
-    "Tajweed course", "Fiqh course", "Islamic history", "Prophet Muhammad biography",
+    "Fiqh course", "Islamic history", "Prophet Muhammad biography",
     "Free Islamic education", "Hadith studies", "Aqeedah course",
     // العربية
-    "تعلم الإسلام", "علوم شرعية", "دروس إسلامية مجانية", "تجويد القرآن",
+    "تعلم الإسلام", "علوم شرعية", "دروس إسلامية مجانية",
     "فقه العبادات", "عقيدة", "سيرة نبوية", "أحاديث صحيحة",
     "تاريخ إسلامي", "طه للتعلم",
   ],
@@ -64,7 +64,7 @@ export const metadata: Metadata = {
     url: "https://www.tahalearn.com",
     siteName: "TahaLearn",
     title: "TahaLearn - Plateforme d'Apprentissage des Sciences Islamiques Gratuite",
-    description: "Apprenez les sciences islamiques gratuitement : Tajweed, Fiqh, Aqeedah, Seerah et Histoire. Cours en français, arabe et anglais avec preuves authentiques du Coran et de la Sunna.",
+    description: "Apprenez les sciences islamiques gratuitement : Fiqh, Aqeedah, Seerah, Hadith et Histoire. Cours en français, arabe et anglais avec preuves authentiques du Coran et de la Sunna.",
     images: [
       {
         url: SHARE_IMAGE_URL,

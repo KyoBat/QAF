@@ -8,7 +8,7 @@
  * - Aqeedah (5 questions)
  * - Fiqh (5 questions)  
  * - Seerah (5 questions)
- * - Coran/Tajweed (5 questions)
+ * - Coran (5 questions)
  * - Hadith (5 questions)
  * - Histoire (5 questions)
  * 
@@ -413,7 +413,7 @@ const seerahQuestions: Question[] = [
 ];
 
 // ============================================
-// Questions Coran / Tajweed
+// Questions Coran
 // ============================================
 const quranQuestions: Question[] = [
   {

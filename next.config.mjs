@@ -134,6 +134,9 @@ const nextConfig = {
       { source: '/courses/mustalah-hadith/lessons/lesson-007', destination: '/fr/courses/mustalah-hadith/lessons/007-femmes-savantes', permanent: true },
       // Leçon retirée (« la croyance des quatre imams ») : retour à la page du cours
       { source: '/:lang(fr|ar|en)/courses/aqeedah-avancee/lessons/aqeedah-adv-011', destination: '/:lang/courses/aqeedah-avancee', permanent: true },
+      // Cours retiré (Tajwîd, jamais vérifié) : retour au catalogue
+      { source: '/:lang(fr|ar|en)/courses/introduction-tajweed/:path*', destination: '/:lang/courses', permanent: true },
+      { source: '/courses/introduction-tajweed/:path*', destination: '/fr/courses', permanent: true },
       // ─── Locale catch-all: redirect bare URLs to /fr/ for existing indexed pages ───
       { source: '/courses/:path*', destination: '/fr/courses/:path*', permanent: true },
       { source: '/about', destination: '/fr/about', permanent: true },

@@ -85,9 +85,9 @@ export function OnboardingModal() {
         en: 'Ready to learn!',
       },
       description: {
-        fr: 'Explorez nos cours de Fiqh, Tajweed, Aqeedah et plus encore. Votre progression sera sauvegardée automatiquement.',
-        ar: 'استكشف دوراتنا في الفقه والتجويد والعقيدة وغيرها. سيتم حفظ تقدمك تلقائياً.',
-        en: 'Explore our courses in Fiqh, Tajweed, Aqeedah and more. Your progress will be saved automatically.',
+        fr: 'Explorez nos cours de Fiqh, d\'Aqeedah, de Seerah et plus encore. Votre progression sera sauvegardée automatiquement.',
+        ar: 'استكشف دوراتنا في الفقه والعقيدة والسيرة وغيرها. سيتم حفظ تقدمك تلقائياً.',
+        en: 'Explore our courses in Fiqh, Aqeedah, Seerah and more. Your progress will be saved automatically.',
       },
     },
   ]
