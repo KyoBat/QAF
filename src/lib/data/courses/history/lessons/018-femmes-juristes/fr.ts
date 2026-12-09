@@ -37,7 +37,7 @@ Adh-Dhahabī l'appelle *« Umm al-Hudhayl, la juriste »*. Elle rapporta d'Umm '
 
 *« La dame, la savante, la juriste »* : orpheline, elle fut élevée chez Abū ad-Dardā', qu'elle épousa ensuite. Petite, elle l'accompagnait, priait dans les rangs des hommes et s'asseyait dans les cercles des récitateurs pour apprendre le Coran, jusqu'au jour où il lui dit de rejoindre les rangs des femmes (*Siyar*, t. 4 p. 277-278).
 
-Elle rapporta beaucoup de science d'Abū ad-Dardā', de Salmān, de 'Ā'isha et d'Abū Hurayra. Makḥūl disait : *« Umm ad-Dardā' était une juriste. »* Et 'Awn ibn 'Abd Allāh : *« Nous venions chez Umm ad-Dardā' pour évoquer Allah auprès d'elle. »* (*Siyar*, t. 4 p. 277-278). Parmi ceux qui ont rapporté d'elle : Makḥūl, Rajā' ibn Ḥaywa et Ibrāhīm ibn Abī 'Abla, dont Mālik a lui aussi rapporté (*Siyar*, t. 4 p. 277 ; t. 8 p. 52).
+Elle rapporta beaucoup de science d'Abū ad-Dardā', de Salmān, de 'Ā'isha et d'Abū Hurayra. Makḥūl disait : *« Umm ad-Dardā' était une juriste. »* Et 'Awn ibn 'Abd Allāh : *« Nous venions chez Umm ad-Dardā' pour évoquer Allah auprès d'elle. »* (*Siyar*, t. 4 p. 277-278). Parmi ceux qui ont rapporté d'elle : Makḥūl, Rajā' ibn Ḥaywa et Ibrāhīm ibn Abī 'Abla, dont Mālik a lui aussi rapporté (*Siyar*, t. 4 p. 277 ; t. 8 p. 51).
 
 ---
 
@@ -73,7 +73,7 @@ Une femme conseille le Prophète ﷺ dans un moment difficile ; une autre transm
 | Ouvrage | Auteur |
 |---------|--------|
 | **Sahih Al-Bukhari** — n° 869 et 2731 | Imam Al-Bukhari |
-| **Siyar A'lām an-Nubalā'** (éd. ar-Risāla) — t. 2 p. 139-140 ; t. 4 p. 277-278 et 507-508 ; t. 8 p. 52 ; t. 18 p. 233-234 | adh-Dhahabī |
+| **Siyar A'lām an-Nubalā'** (éd. ar-Risāla) — t. 2 p. 139-140 ; t. 4 p. 277-278 et 507-508 ; t. 8 p. 51 ; t. 18 p. 233-234 | adh-Dhahabī |
 
 > 💡 **D'où viennent ces paroles ?** Les paroles de savants de cette leçon ont été lues dans les ouvrages ci-dessus, aux tomes et pages indiqués. Pour aller plus loin, étudie ces sources auprès d'un maître : rapproche-toi des savants et des enseignants de confiance de ta ville, et pose-leur tes questions. ﴿ Demandez donc aux gens du rappel si vous ne savez pas ﴾ [An-Nahl : 43]
 `;

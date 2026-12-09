@@ -94,8 +94,8 @@ Its foundation is in the Book of Allah, in what He says to the Mothers of the Be
 
 | Scholar | What is reported about her |
 |---------|----------------------------|
-| **Shuhda bint Ahmad ad-Dinawari** | One of the transmitters of Baghdad in the 6th century, nicknamed **Fakhr an-Nisa'** (the pride of women); she appears in the chains of Siyar A'lam an-Nubala' (vol. 9 p. 467): "Fakhr an-Nisa' Shuhda informed us" |
-| **Zaynab bint al-Kamal** | Adh-Dhahabi (*Siyar A'lam an-Nubala'*, vol. 23 p. 236) mentions in the Siyar that she **was the only one to hold the ijaza** of certain teachers, and that she narrated from them |
+| **Shuhda bint Ahmad ad-Dinawari** | Adh-Dhahabi (*Siyar A'lam an-Nubala'*, vol. 20 p. 542-543) calls her **"the transmitter of Iraq, Fakhr an-Nisa'"** (the pride of women); in Baghdad, she lived nearly a hundred years and died in 574; she appears in the chains of Siyar A'lam an-Nubala' (vol. 9 p. 467): "Fakhr an-Nisa' Shuhda informed us" |
+| **Zaynab bint al-Kamal** | Adh-Dhahabi (*Siyar A'lam an-Nubala'*, vol. 23 p. 236) writes that she **was the only one to hold the ijaza** of the Baghdadi teacher Ibn al-Khayr (d. 648), and that she narrated many collections from him, including the *Muwaṭṭa'* |
 
 ---
 
@@ -116,7 +116,8 @@ Its foundation is in the Book of Allah, in what He says to the Mothers of the Be
 
 | Mode | Description |
 |------|-------------|
-| **Hearing** (sama') | Reading to her, or hearing from her |
+| **Hearing** (sama') | Hearing her recite herself: one says "sami'tu" or "haddathani" (Ibn Hajar, *Nukhbat al-Fikar*, p. 725) |
+| **Reading to her** (qira'a) | The student reads and she listens: one says "qara'tu 'alayha" (same page) |
 | **Authorisation** (ijaza) | Permission to narrate; Ibn Hajar writes in the Nukhba (p. 725) that **shafahani was used for the ijaza given orally, and kataba ilayya for the ijaza given in writing** |
 | **Correspondence** (mukataba) | Exchange in writing |
 | **The find** (wijada) | It too requires permission, as Ibn Hajar (*Nukhbat al-Fikar*, p. 725) says |
@@ -178,7 +179,7 @@ Its foundation is in the Book of Allah, in what He says to the Mothers of the Be
 | Book | Author | Use |
 |------|--------|-----|
 | *Al-Ijaba li-irad ma istadrakathu 'Aisha 'ala as-Sahaba* | Az-Zarkashi | 'Aisha's corrections |
-| *Siyar A'lam an-Nubala'* (ar-Risala ed.) — vol. 2 p. 139-140, 202 and 210; vol. 9 p. 467; vol. 23 p. 236 | Adh-Dhahabi | Biographies of female Companions and scholars |
+| *Siyar A'lam an-Nubala'* (ar-Risala ed.) — vol. 2 p. 139-140, 202 and 210; vol. 9 p. 467; vol. 20 p. 542-543; vol. 23 p. 236 | Adh-Dhahabi | Biographies of female Companions and scholars |
 | *At-Tabaqat al-Kubra* | Ibn Sa'd | Biographies of female Companions and Successors |
 | *Taqrib at-Tahdhib* (Muhammad 'Awwama ed., Dar ar-Rashid) — p. 745 and 750-752 | Ibn Hajar | Entries on the female transmitters of the six collections |
 | *Mizan al-I'tidal* (al-Bijawi ed., Dar al-Ma'rifa) — vol. 4 p. 604 | Adh-Dhahabi | Quoted in this lesson |

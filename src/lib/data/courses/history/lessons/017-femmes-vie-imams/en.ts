@@ -31,33 +31,33 @@ It is through her that we know what the imam of Medina did when no one could see
 
 ---
 
-## 💞 Aḥmad's Wives
+## 💞 Aḥmad's Household
 
 Aḥmad used to say: *"I married at forty, and Allah granted me much good."* (from Ḥanbal, *Siyar*, vol. 11 p. 185)
 
-His first wife, **'Abbāsa**, gave him his son Ṣāliḥ; after her death, he married **Rayḥāna**, mother of 'Abd Allāh (from his grandson Zuhayr, *Siyar*, vol. 11 p. 332). One day he mentioned 'Abbāsa, asked mercy for her, and said:
+His first wife, **'Abbāsa**, gave him his son Ṣāliḥ; after her death, he married **Rayḥāna**, mother of 'Abd Allāh (from his grandson Zuhayr, *Siyar*, vol. 11 p. 332). One day he mentioned his wife, asked mercy for her, and said (adh-Dhahabī does not say which of the two):
 
 *"We stayed together twenty years without disagreeing over a single word."* (from al-Marrūdhī, *Siyar*, vol. 11 p. 332)
 
-**Ḥusn**, the mother of his last children, told of their poverty: she suggested to him that he sell one of her anklets; he asked her: *"Are you willing?"* It was sold for eight and a half dinars, which he spent during her pregnancy. When their son was born, he said: *"Ḥusn, I own nothing but this dirham."* And she adds: *"When he had nothing, he was glad that day."* (*Siyar*, vol. 11 p. 332)
+**Ḥusn**, his *umm walad* (a slave woman he had bought after Rayḥāna's death), mother of his last children, told of their poverty: she suggested to him that he sell one of her anklets; he asked her: *"Are you willing?"* It was sold for eight and a half dinars, which he spent during her pregnancy. When their son was born, he said: *"Ḥusn, I own nothing but this dirham."* And she adds: *"When he had nothing, he was glad that day."* (*Siyar*, vol. 11 p. 332)
 
 ---
 
 ## 📚 A Woman among Mālik's Sources
 
-Among those from whom Mālik narrated sayings, adh-Dhahabī names a woman: **'Ā'isha bint Sa'd** (*Siyar*, vol. 8 p. 51-52). The next lesson presents other women scholars of those early centuries.
+Among those from whom Mālik narrated sayings, adh-Dhahabī names a woman: **'Ā'isha bint Sa'd** (*Siyar*, vol. 8 p. 51). The next lesson presents other women scholars of those early centuries.
 
 ---
 
 ## 🕊️ Sixty Thousand Women
 
-At Aḥmad's funeral, 'Abd al-Wahhāb al-Warrāq relates that nearly sixty thousand women were counted at the graves, come to pray for him (*Siyar*, vol. 11 p. 339).
+At Aḥmad's funeral, 'Abd al-Wahhāb al-Warrāq relates that the women at the graves were estimated at nearly sixty thousand (*Siyar*, vol. 11 p. 339).
 
 ---
 
 ## 💭 Reflection
 
-A mother who keeps two pearls for her son, a sister who knows what her brother does in private, a wife who sells her jewellery and rejoices with her husband on the days he has nothing: the history books keep only a few lines about them, and yet, without them, we would not have these imams. Who are, in your life, those discreet people without whom you would not be where you are?
+A mother who keeps two pearls for her son, a sister who knows what her brother does in private, a woman of his household who sells her jewellery and rejoices with her husband on the days he has nothing: the history books keep only a few lines about them, and yet, without them, we would not have these imams. Who are, in your life, those discreet people without whom you would not be where you are?
 
 ---
 
@@ -69,9 +69,9 @@ A mother who keeps two pearls for her son, a sister who knows what her brother d
 | 🤱 Aḥmad's mother | A widow, she raises him; the two pearls | *Siyar*, vol. 11 p. 179 |
 | 🤱 Mālik's mother | 'Āliya bint Sharīk al-Azdiyya | *Siyar*, vol. 8 p. 49 |
 | 🏠 Mālik's sister | "The Qur'an, recitation" | *Siyar*, vol. 8 p. 111 |
-| 💞 'Abbāsa | Twenty years without a word of disagreement | *Siyar*, vol. 11 p. 332 |
+| 💞 His wife | Twenty years without a word of disagreement | *Siyar*, vol. 11 p. 332 |
 | 💞 Ḥusn | The anklet sold, the dirham shared | *Siyar*, vol. 11 p. 332 |
-| 📚 'Ā'isha bint Sa'd | Among Mālik's sources | *Siyar*, vol. 8 p. 52 |
+| 📚 'Ā'isha bint Sa'd | Among Mālik's sources | *Siyar*, vol. 8 p. 51 |
 
 ---
 
@@ -79,7 +79,7 @@ A mother who keeps two pearls for her son, a sister who knows what her brother d
 
 | Work | Author |
 |------|--------|
-| **Siyar A'lām an-Nubalā'** (ar-Risāla ed.) — vol. 8 p. 49, 51-52 and 111; vol. 10 p. 6 and 11; vol. 11 p. 179, 185, 332 and 339 | adh-Dhahabī |
+| **Siyar A'lām an-Nubalā'** (ar-Risāla ed.) — vol. 8 p. 49, 51 and 111; vol. 10 p. 6 and 11; vol. 11 p. 179, 185, 332 and 339 | adh-Dhahabī |
 
 > 💡 **Where do these words come from?** The words in this lesson were read in the book above, at the volumes and pages given. To go further, study these sources with a teacher: draw close to the scholars and trusted teachers of your town, and put your questions to them. ﴿ So ask the people of the message if you do not know ﴾ [An-Nahl : 43]
 `;

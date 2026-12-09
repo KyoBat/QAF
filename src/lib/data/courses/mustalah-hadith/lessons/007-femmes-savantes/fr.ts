@@ -94,8 +94,8 @@ Le fondement en est dans le Livre d'Allah, dans ce qu'Il dit aux Mères des croy
 
 | Savante | Ce qu'on rapporte d'elle |
 |---------|--------------------------|
-| **Shuhda bint Ahmad ad-Dinawari** | L'une des transmettrices de Bagdad au 6ᵉ siècle, surnommée **Fakhr an-Nisa'** (la fierté des femmes) ; on la trouve dans les chaînes de Siyar A'lam an-Nubala' (t. 9 p. 467) : "Fakhr an-Nisa' Shuhda nous a informés" |
-| **Zaynab bint al-Kamal** | Adh-Dhahabi (*Siyar A'lam an-Nubala'*, t. 23 p. 236) mentionne dans les Siyar qu'elle **fut la seule à détenir l'autorisation (ijaza)** de certains maîtres, et qu'elle rapporta d'eux |
+| **Shuhda bint Ahmad ad-Dinawari** | Adh-Dhahabi (*Siyar A'lam an-Nubala'*, t. 20 p. 542-543) la nomme **« la transmettrice de l'Irak, Fakhr an-Nisa' »** (la fierté des femmes) ; à Bagdad, elle vécut près de cent ans et mourut en 574 ; on la trouve dans les chaînes de Siyar A'lam an-Nubala' (t. 9 p. 467) : "Fakhr an-Nisa' Shuhda nous a informés" |
+| **Zaynab bint al-Kamal** | Adh-Dhahabi (*Siyar A'lam an-Nubala'*, t. 23 p. 236) écrit qu'elle **fut la seule à détenir l'autorisation (ijaza)** du maître bagdadien Ibn al-Khayr (m. 648), et qu'elle rapporta de lui de nombreux recueils, dont le *Muwaṭṭa'* |
 
 ---
 
@@ -116,7 +116,8 @@ Le fondement en est dans le Livre d'Allah, dans ce qu'Il dit aux Mères des croy
 
 | Mode | Description |
 |------|-------------|
-| **L'audition** (sama') | Lire devant elle, ou l'entendre |
+| **L'audition** (sama') | L'entendre réciter elle-même : on dit « sami'tu » ou « haddathani » (Ibn Hajar, *Nukhbat al-Fikar*, p. 725) |
+| **La lecture devant elle** (qira'a) | L'élève lit et elle écoute : on dit « qara'tu 'alayha » (même page) |
 | **L'autorisation** (ijaza) | La permission de rapporter ; Ibn Hajar écrit dans la Nukhba (p. 725) qu'on a **appelé shafahani l'ijaza donnée oralement, et kataba ilayya l'ijaza donnée par écrit** |
 | **La correspondance** (mukataba) | L'échange par écrit |
 | **La trouvaille** (wijada) | Elle exige aussi la permission, comme le dit Ibn Hajar (*Nukhbat al-Fikar*, p. 725) |
@@ -178,7 +179,7 @@ Le fondement en est dans le Livre d'Allah, dans ce qu'Il dit aux Mères des croy
 | Ouvrage | Auteur | Intérêt |
 |---------|--------|---------|
 | *Al-Ijaba li-irad ma istadrakathu 'Aisha 'ala as-Sahaba* | Az-Zarkashi | Les corrections de 'Aisha |
-| *Siyar A'lam an-Nubala'* (éd. ar-Risala) — t. 2 p. 139-140, 202 et 210 ; t. 9 p. 467 ; t. 23 p. 236 | Adh-Dhahabi | Biographies des Compagnonnes et des savantes |
+| *Siyar A'lam an-Nubala'* (éd. ar-Risala) — t. 2 p. 139-140, 202 et 210 ; t. 9 p. 467 ; t. 20 p. 542-543 ; t. 23 p. 236 | Adh-Dhahabi | Biographies des Compagnonnes et des savantes |
 | *At-Tabaqat al-Kubra* | Ibn Sa'd | Biographies des Compagnonnes et des Successeures |
 | *Taqrib at-Tahdhib* (éd. Muhammad 'Awwama, Dar ar-Rashid) — p. 745 et 750-752 | Ibn Hajar | Notices des transmettrices des six recueils |
 | *Mizan al-I'tidal* (éd. al-Bijawi, Dar al-Ma'rifa) — t. 4 p. 604 | Adh-Dhahabi | Cité dans cette leçon |

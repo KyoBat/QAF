@@ -43,7 +43,7 @@ A man came to consult Ibn 'Abbās, while Abū Hurayra was sitting with him: what
 >
 > — **[Al-Bukhari (4909)]**
 
-Two great Companions had their opinions; a woman who knew the case brought the text.
+Ibn 'Abbās held his view, Abū Hurayra had sided with the other; it was a woman who knew the case who brought the text.
 
 ---
 
@@ -87,7 +87,7 @@ Adh-Dhahabī presents her as *"the lady, the scholar, the jurist"*: she recited 
 
 ## 📚 6. The Student of 'Ā'isha: 'Amra
 
-In Medina, 'Amra bint 'Abd ar-Raḥmān grew up with 'Ā'isha and became her student. Adh-Dhahabī says of her: *"She was a scholar, a jurist, an authority, of abundant knowledge"*, and: *"Her hadiths are many in the collections of Islam"*; great scholars of Medina, such as az-Zuhrī and Yaḥyā ibn Sa'īd al-Anṣārī, narrated from her (*Siyar A'lām an-Nubalā'*, vol. 4 p. 507-508). Her name appears some thirty times in the Muwaṭṭa' of Imam Mālik, who passes on her knowledge through her students.
+In Medina, 'Amra bint 'Abd ar-Raḥmān grew up with 'Ā'isha and became her student. Adh-Dhahabī says of her: *"She was a scholar, a jurist, an authority, of abundant knowledge"*, and: *"Her hadiths are many in the collections of Islam"*; great scholars of Medina, such as az-Zuhrī and Yaḥyā ibn Sa'īd al-Anṣārī, narrated from her (*Siyar A'lām an-Nubalā'*, vol. 4 p. 507-508). In the Muwaṭṭa' of Imam Mālik (recension of Yaḥyā al-Laythī), some thirty reports pass through her: Mālik passes on her knowledge through her students, such as her son Abū ar-Rijāl and Yaḥyā ibn Sa'īd.
 
 ---
 

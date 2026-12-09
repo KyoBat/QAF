@@ -43,7 +43,7 @@ Un homme vint consulter Ibn 'Abbās, Abū Hurayra étant assis près de lui : qu
 >
 > — **[Al-Bukhari (4909)]**
 
-Deux grands Compagnons avaient leur avis ; une femme qui connaissait le cas apporta le texte.
+Ibn 'Abbās avait son avis, Abū Hurayra s'était rangé à l'autre ; c'est une femme qui connaissait le cas qui apporta le texte.
 
 ---
 
@@ -87,7 +87,7 @@ Adh-Dhahabī la présente comme *« la dame, la savante, la juriste »* : elle r
 
 ## 📚 6. L'Élève de 'Ā'isha : 'Amra
 
-À Médine, 'Amra bint 'Abd ar-Raḥmān grandit auprès de 'Ā'isha et devint son élève. Adh-Dhahabī dit d'elle : *« Elle était savante, juriste, une autorité, d'une science abondante »*, et : *« Ses hadiths sont nombreux dans les recueils de l'Islam »* ; de grands savants de Médine, comme az-Zuhrī et Yaḥyā ibn Sa'īd al-Anṣārī, rapportèrent d'elle (*Siyar A'lām an-Nubalā'*, t. 4 p. 507-508). Son nom revient une trentaine de fois dans le Muwaṭṭa' de l'imam Mālik, qui rapporte sa science par l'intermédiaire de ses élèves.
+À Médine, 'Amra bint 'Abd ar-Raḥmān grandit auprès de 'Ā'isha et devint son élève. Adh-Dhahabī dit d'elle : *« Elle était savante, juriste, une autorité, d'une science abondante »*, et : *« Ses hadiths sont nombreux dans les recueils de l'Islam »* ; de grands savants de Médine, comme az-Zuhrī et Yaḥyā ibn Sa'īd al-Anṣārī, rapportèrent d'elle (*Siyar A'lām an-Nubalā'*, t. 4 p. 507-508). Dans le Muwaṭṭa' de l'imam Mālik (recension de Yaḥyā al-Laythī), une trentaine de récits passent par elle : Mālik rapporte sa science par l'intermédiaire de ses élèves, comme son fils Abū ar-Rijāl et Yaḥyā ibn Sa'īd.
 
 ---
 
