@@ -26,16 +26,16 @@ Sans eux, le contrôle automatique des citations hors corpus est impossible.
 | 4268 | جامع العلوم والحكم - ت الأرنؤوط | 45 | Hadiths essentiels | |
 | 21713 | زاد المعاد في هدي خير العباد - ت الرسالة الثاني | 34 | Sîra 1 à 3 | édition ar-Risāla à confirmer |
 | 23833 | سيرة ابن هشام - ت السقا ورفاقه | 19 | Compagnons, Sîra 1, Héroïnes | |
-| 11812 | الملل والنحل | 19 | Courants | éditeur non identifié |
+| 11812 | الملل والنحل | 19 | Courants | Mu'assasat al-Ḥalabī (fiche Shamela, pagination de l'imprimé) |
 | 4118 | رفع الملام عن الأئمة الأعلام | 17 | 4 imams | |
-| 9767 | الإصابة في تمييز الصحابة | 13 | Compagnons, Héroïnes | cours : éd. Dār al-Kutub al-'Ilmiyya, à confirmer |
+| 9767 | الإصابة في تمييز الصحابة | 13 | Compagnons, Héroïnes | Dār al-Kutub al-'Ilmiyya, Beyrouth, 1re éd. 1415 h, taḥqīq 'Ādil 'Abd al-Mawjūd et 'Alī Mu'awwaḍ (fiche Shamela, confirmé) |
 | 21739 | بداية المجتهد ونهاية المقتصد | 13 | 4 imams | |
 | 11381 | مجموعة رسائل في التوحيد والإيمان | 11 | Aqîda avancée | contient Nawāqiḍ al-Islām |
 | 21487 | مسائل الإمام أحمد رواية أبي داود السجستاني | 11 | 4 imams, Usul | |
 | 911 | الإبانة عن أصول الديانة - ت العصيمي | 9 | Courants (leçon 6) | |
 | 7289 | مجموع الفتاوى | 10 | Courants | |
 | 18128 | الوابل الصيب - ط عطاءات العلم | 9 | ADIA, Aqîda | |
-| 22649 | قاعدة جليلة في التوسل والوسيلة | 9 | Aqîda avancée | cours : éd. Rabī' al-Madkhalī, à confirmer |
+| 22649 | قاعدة جليلة في التوسل والوسيلة | 9 | Aqîda avancée | taḥqīq Rabī' al-Madkhalī, Maktabat al-Furqān, 'Ajmān, 1422 h / 2001 (fiche Shamela, confirmé) |
 | 1266 | المقاصد الحسنة | 9 | Mustalah | |
 | 2266 | المستدرك على الصحيحين - ط العلمية | 9 | Compagnons, Sîra 2, Mustalah | |
 | 205 | شفاء العليل في مسائل القضاء والقدر - ط عطاءات العلم | 8 | Aqîda, Courants | |
