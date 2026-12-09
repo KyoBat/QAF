@@ -63,9 +63,9 @@ Après lui, beaucoup de théologiens de l'école ont choisi l'interprétation. A
 
 **💭 AL-JUWAYNĪ (m. 478)**
 
-*Le juriste Ghānim al-Mūshīlī l'entendit dire : « Si j'avais su au début de ma vie ce que je sais à sa fin, je ne me serais pas occupé de kalām. » Et dans son épître* an-Niẓāmiyya *il écrit : « Ce que nous choisissons comme opinion et tenons pour religion devant Allah, c'est de suivre les Salaf de la communauté. »*
+*Ibn as-Sam'ānī rapporte, d'Abū Rawḥ al-Faraj al-Armawī, qui le tenait de son maître, le juriste Ghānim al-Mūshīlī : « J'ai entendu l'imam Abū al-Ma'ālī dire : Si j'avais su au début de ma vie ce que je sais à sa fin, je ne me serais pas occupé de kalām. »*
 
-*— Adh-Dhahabī, Siyar A'lām an-Nubalā', t. 18 p. 473*
+*— Adh-Dhahabī, Tārīkh al-Islām, t. 32 p. 234 ; Siyar A'lām an-Nubalā', t. 18 p. 473*
 
 </div>
 
@@ -75,11 +75,11 @@ Après lui, beaucoup de théologiens de l'école ont choisi l'interprétation. A
 
 *Adh-Dhahabī rapporte ce qu'il reconnut à la fin de sa vie : « J'ai examiné les méthodes du kalām et les voies de la philosophie : je ne les ai vues ni guérir un malade ni désaltérer un assoiffé. J'ai vu que la voie la plus proche est celle du Coran. Je lis, pour affirmer : « Le Tout Miséricordieux S'est établi sur le Trône », « vers Lui monte la bonne parole » ; et je lis, pour nier : « Il n'y a rien qui Lui ressemble ». Celui qui a fait la même expérience que moi saura ce que j'ai su. »*
 
-*— Adh-Dhahabī, Siyar A'lām an-Nubalā', t. 21 p. 501*
+*— Écrit dans plusieurs de ses livres, dont Aqsām al-Ladhdhāt, selon Ibn Taymiyya (Dar' Ta'āruḍ al-'Aql wa-n-Naql, t. 1 p. 159-160) ; adh-Dhahabī, Siyar A'lām an-Nubalā', t. 21 p. 501*
 
 </div>
 
-> 🎯 **Leçon :** ces deux grands esprits ont parcouru tout le kalām pour revenir, à la fin, à la méthode du Coran : affirmer ce qu'Allah affirme, nier ce qu'Il nie.
+> 🎯 **Leçon :** ces deux grands esprits ont parcouru tout le kalām : le premier aurait voulu ne jamais s'en occuper, le second a conclu que la voie la plus proche est celle du Coran : affirmer ce qu'Allah affirme, nier ce qu'Il nie.
 
 ---
 
@@ -149,9 +149,9 @@ Adh-Dhahabī dit avoir vu quatre ouvrages d'al-Ash'arī sur les fondements où i
 | **📜 AL-IBĀNA** | Le Livre, la Sunna, et la voie d'Aḥmad | al-Ibāna p. 201, 214, 410-413 |
 | **🌙 AL-MĀTURĪDĪ** | Hanafite, auteur du Kitāb at-Tawḥīd | Tāj at-Tarājim p. 249 |
 | **🔀 L'ÉVOLUTION** | L'interprétation choisie par beaucoup après lui | al-Milal t. 1 p. 101, Siyar t. 18 p. 473 |
-| **💭 LES REGRETS** | Al-Juwaynī et ar-Rāzī reviennent à la voie du Coran | Siyar t. 18 p. 473, t. 21 p. 501 |
+| **💭 LES REGRETS** | Al-Juwaynī regrette le kalām ; ar-Rāzī conclut à la voie du Coran | Tārīkh al-Islām t. 32 p. 234 ; Siyar t. 18 p. 473, t. 21 p. 501 |
 | **📖 LES SALAF** | Affirmer sans comment ni interprétation | Ta-Ha 5, Sad 75, Al-Bukhari 7420, 1145 |
 | **⚖️ LA JUSTICE** | Ne déclarer mécréant aucun des gens de la qibla | Siyar t. 15 p. 88 |
 
-> 💡 **D'où viennent ces paroles ?** Les biographies et les paroles d'al-Ash'arī, d'al-Juwaynī, d'ar-Rāzī, d'adh-Dhahabī et d'Ibn Taymiyya ont été lues dans *Siyar A'lām an-Nubalā'* d'adh-Dhahabī (éd. ar-Risāla, Beyrouth), t. 15 p. 85-88, t. 18 p. 473, t. 21 p. 501 ; le texte d'al-Ash'arī dans *al-Ibāna 'an Uṣūl ad-Diyāna* (éd. al-'Uṣaymī), p. 201, 214 et 410-413 ; la description d'ash-Shahrastānī dans *al-Milal wa-n-Niḥal* (texte de la bibliothèque Shamela, n° 11812), t. 1 p. 101 ; la notice d'al-Māturīdī dans *Tāj at-Tarājim* d'Ibn Quṭlūbughā (éd. Muḥammad Khayr Ramaḍān Yūsuf), p. 249. Pour aller plus loin, étudie ces sources auprès d'un maître : rapproche-toi des savants et des enseignants de confiance de ta ville, et pose-leur tes questions. ﴿ Demandez donc aux gens du rappel si vous ne savez pas ﴾ [An-Nahl : 43]
+> 💡 **D'où viennent ces paroles ?** Les biographies et les paroles d'al-Ash'arī, d'al-Juwaynī, d'ar-Rāzī, d'adh-Dhahabī et d'Ibn Taymiyya ont été lues dans *Siyar A'lām an-Nubalā'* d'adh-Dhahabī (éd. ar-Risāla, Beyrouth), t. 15 p. 85-88, t. 18 p. 473, t. 21 p. 501 ; la chaîne du récit de Ghānim al-Mūshīlī dans *Tārīkh al-Islām* d'adh-Dhahabī (éd. 'Umar 'Abd as-Salām Tadmurī, Dār al-Kitāb al-'Arabī), t. 32 p. 234, et la notice d'Abū Rawḥ al-Armawī dans *at-Taḥbīr fī al-Mu'jam al-Kabīr* d'Ibn as-Sam'ānī (texte de la bibliothèque Shamela, n° 1694), t. 2 p. 34 ; les mots d'ar-Rāzī tels qu'Ibn Taymiyya les cite de ses livres dans *Dar' Ta'āruḍ al-'Aql wa-n-Naql* (éd. Muḥammad Rashād Sālim, Université de l'imam Muḥammad ibn Sa'ūd, 1411/1991), t. 1 p. 159-160 ; le texte d'al-Ash'arī dans *al-Ibāna 'an Uṣūl ad-Diyāna* (éd. al-'Uṣaymī), p. 201, 214 et 410-413 ; la description d'ash-Shahrastānī dans *al-Milal wa-n-Niḥal* (texte de la bibliothèque Shamela, n° 11812), t. 1 p. 101 ; la notice d'al-Māturīdī dans *Tāj at-Tarājim* d'Ibn Quṭlūbughā (éd. Muḥammad Khayr Ramaḍān Yūsuf), p. 249. Pour aller plus loin, étudie ces sources auprès d'un maître : rapproche-toi des savants et des enseignants de confiance de ta ville, et pose-leur tes questions. ﴿ Demandez donc aux gens du rappel si vous ne savez pas ﴾ [An-Nahl : 43]
 `;

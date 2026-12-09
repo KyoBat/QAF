@@ -63,9 +63,9 @@ After him, many theologians of the school chose interpretation. Abū al-Ma'ālī
 
 **💭 AL-JUWAYNĪ (d. 478)**
 
-*The jurist Ghānim al-Mūshīlī heard him say: "Had I known at the start of my life what I know at its end, I would not have busied myself with kalām." And in his epistle* an-Niẓāmiyyah *he writes: "What we choose as our view and hold as our religion before Allah is to follow the Salaf of the community."*
+*Ibn as-Sam'ānī reports, from Abū Rawḥ al-Faraj al-Armawī, who had it from his teacher, the jurist Ghānim al-Mūshīlī: "I heard Imam Abū al-Ma'ālī say: Had I known at the start of my life what I know at its end, I would not have busied myself with kalām."*
 
-*— Adh-Dhahabī, Siyar A'lām an-Nubalā', vol. 18 p. 473*
+*— Adh-Dhahabī, Tārīkh al-Islām, vol. 32 p. 234; Siyar A'lām an-Nubalā', vol. 18 p. 473*
 
 </div>
 
@@ -75,11 +75,11 @@ After him, many theologians of the school chose interpretation. Abū al-Ma'ālī
 
 *Adh-Dhahabī reports what he acknowledged at the end of his life: "I have examined the methods of kalām and the ways of philosophy: I did not see them cure the sick or quench the thirsty. I saw that the closest way is the way of the Qur'an. I read, to affirm: 'The Most Merciful is above the Throne established', 'to Him ascends good speech'; and I read, to deny: 'There is nothing like unto Him'. Whoever has had the same experience as me will know what I have known."*
 
-*— Adh-Dhahabī, Siyar A'lām an-Nubalā', vol. 21 p. 501*
+*— Written in several of his books, including Aqsām al-Ladhdhāt, according to Ibn Taymiyyah (Dar' Ta'āruḍ al-'Aql wa-n-Naql, vol. 1 p. 159-160); adh-Dhahabī, Siyar A'lām an-Nubalā', vol. 21 p. 501*
 
 </div>
 
-> 🎯 **Lesson:** these two great minds went through the whole of kalām only to come back, in the end, to the method of the Qur'an: affirm what Allah affirms, deny what He denies.
+> 🎯 **Lesson:** these two great minds went through the whole of kalām: the first wished he had never busied himself with it, the second concluded that the closest way is the way of the Qur'an: affirm what Allah affirms, deny what He denies.
 
 ---
 
@@ -149,9 +149,9 @@ Adh-Dhahabī says he saw four works by al-Ash'arī on the foundations in which h
 | **📜 AL-IBĀNAH** | The Book, the Sunnah, and the way of Aḥmad | al-Ibānah p. 201, 214, 410-413 |
 | **🌙 AL-MĀTURĪDĪ** | Ḥanafī, author of the Kitāb at-Tawḥīd | Tāj at-Tarājim p. 249 |
 | **🔀 THE EVOLUTION** | Interpretation chosen by many after him | al-Milal vol. 1 p. 101, Siyar vol. 18 p. 473 |
-| **💭 THE REGRETS** | Al-Juwaynī and ar-Rāzī return to the way of the Qur'an | Siyar vol. 18 p. 473, vol. 21 p. 501 |
+| **💭 THE REGRETS** | Al-Juwaynī regrets kalām; ar-Rāzī concludes in favour of the way of the Qur'an | Tārīkh al-Islām vol. 32 p. 234; Siyar vol. 18 p. 473, vol. 21 p. 501 |
 | **📖 THE SALAF** | Affirming without asking how and without interpretation | Ta-Ha 5, Sad 75, Al-Bukhari 7420, 1145 |
 | **⚖️ JUSTICE** | Declaring none of the people of the qiblah a disbeliever | Siyar vol. 15 p. 88 |
 
-> 💡 **Where do these words come from?** The biographies and the words of al-Ash'arī, al-Juwaynī, ar-Rāzī, adh-Dhahabī and Ibn Taymiyyah were read in adh-Dhahabī's *Siyar A'lām an-Nubalā'* (ar-Risālah ed., Beirut), vol. 15 p. 85-88, vol. 18 p. 473, vol. 21 p. 501; al-Ash'arī's text in *al-Ibānah 'an Uṣūl ad-Diyānah* (al-'Uṣaymī ed.), p. 201, 214 and 410-413; ash-Shahrastānī's description in *al-Milal wa-n-Niḥal* (text of the Shamela library, no. 11812), vol. 1 p. 101; al-Māturīdī's entry in Ibn Quṭlūbughā's *Tāj at-Tarājim* (Muḥammad Khayr Ramaḍān Yūsuf ed.), p. 249. To go further, study these sources with a teacher: draw close to the scholars and trusted teachers of your town, and put your questions to them. ﴿ So ask the people of the message if you do not know ﴾ [An-Nahl : 43]
+> 💡 **Where do these words come from?** The biographies and the words of al-Ash'arī, al-Juwaynī, ar-Rāzī, adh-Dhahabī and Ibn Taymiyyah were read in adh-Dhahabī's *Siyar A'lām an-Nubalā'* (ar-Risālah ed., Beirut), vol. 15 p. 85-88, vol. 18 p. 473, vol. 21 p. 501; the chain of Ghānim al-Mūshīlī's report in adh-Dhahabī's *Tārīkh al-Islām* ('Umar 'Abd as-Salām Tadmurī ed., Dār al-Kitāb al-'Arabī), vol. 32 p. 234, and Abū Rawḥ al-Armawī's entry in Ibn as-Sam'ānī's *at-Taḥbīr fī al-Mu'jam al-Kabīr* (text of the Shamela library, no. 1694), vol. 2 p. 34; ar-Rāzī's words as Ibn Taymiyyah quotes them from his books in *Dar' Ta'āruḍ al-'Aql wa-n-Naql* (Muḥammad Rashād Sālim ed., Imam Muḥammad ibn Sa'ūd University, 1411/1991), vol. 1 p. 159-160; al-Ash'arī's text in *al-Ibānah 'an Uṣūl ad-Diyānah* (al-'Uṣaymī ed.), p. 201, 214 and 410-413; ash-Shahrastānī's description in *al-Milal wa-n-Niḥal* (text of the Shamela library, no. 11812), vol. 1 p. 101; al-Māturīdī's entry in Ibn Quṭlūbughā's *Tāj at-Tarājim* (Muḥammad Khayr Ramaḍān Yūsuf ed.), p. 249. To go further, study these sources with a teacher: draw close to the scholars and trusted teachers of your town, and put your questions to them. ﴿ So ask the people of the message if you do not know ﴾ [An-Nahl : 43]
 `;
