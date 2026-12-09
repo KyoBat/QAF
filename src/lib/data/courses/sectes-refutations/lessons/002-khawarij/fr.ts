@@ -187,7 +187,7 @@ Après avoir décrit ceux qui suivent l'équivoque, le Coran enseigne la prière
 | **🗣️ LE SLOGAN** | « Une parole de vérité par laquelle on veut le faux » | Muslim 1066 |
 | **📚 LA DOCTRINE** | Le grand pécheur déclaré mécréant | Fatḥ al-Bārī t. 12 p. 285, Ibn 'Umar chez al-Bukhārī |
 | **🛡️ LA RÉPONSE** | Le pécheur reste croyant, son sort revient à Allah | Al-Hujurat 9, An-Nisa 48, Al-Bukhari 1237, 18 |
-| **⚖️ LEUR STATUT** | La plupart des savants : pervers, mais musulmans | Fatḥ al-Bārī t. 12 p. 300 |
+| **⚖️ LEUR STATUT** | La plupart des spécialistes des fondements : pervers, mais musulmans | Fatḥ al-Bārī t. 12 p. 300 |
 
 > 💡 **D'où viennent ces paroles ?** Le résumé historique, les paroles d'Ibn al-'Arabī, d'Ibn Ḥazm, d'al-Khaṭṭābī et d'Ibn 'Abbās ont été lus dans *Fatḥ al-Bārī* d'Ibn Ḥajar (éd. as-Salafiyya, Le Caire), t. 12 p. 283-285 et 300 ; la parole d'Ibn 'Umar dans le *Ṣaḥīḥ* d'al-Bukhārī (éd. as-Sulṭāniyya), t. 9 p. 16. Pour aller plus loin, étudie ces sources auprès d'un maître : rapproche-toi des savants et des enseignants de confiance de ta ville, et pose-leur tes questions. ﴿ Demandez donc aux gens du rappel si vous ne savez pas ﴾ [An-Nahl : 43]
 `;

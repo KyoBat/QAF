@@ -71,7 +71,7 @@ Ibn al-Qayyim en compte cinq sortes (Madârij as-Sâlikîn, t. 1 p. 520) :
 | 2 | **Placer entre soi et Allah des intermédiaires** qu'on invoque, à qui on demande l'intercession et sur qui on s'en remet | — |
 | 3 | **Ne pas tenir les polythéistes pour mécréants**, douter de leur mécréance ou approuver leur doctrine | — |
 | 4 | **Croire qu'une autre guidée est plus parfaite que celle du Prophète ﷺ**, ou qu'un autre jugement est meilleur que le sien | — |
-| 5 | **Détester quelque chose de ce que le Messager ﷺ a apporté**, même en le pratiquant | Muhammad : 9 |
+| 5 | **Détester quelque chose de ce que le Messager ﷺ a apporté**, même en le pratiquant | — |
 | 6 | **Se moquer de quelque chose de la religion du Messager ﷺ**, de sa récompense ou de son châtiment | At-Tawbah : 65-66 |
 | 7 | **La magie** : la pratiquer ou l'agréer | Al-Baqarah : 102 |
 | 8 | **Soutenir les polythéistes et les aider contre les musulmans** | Al-Mâ'idah : 51 |

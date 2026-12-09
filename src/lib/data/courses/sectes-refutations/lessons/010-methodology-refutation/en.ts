@@ -133,7 +133,7 @@ The prayer of Moses before going to speak to Pharaoh:
 | **⚖️ JUSTICE** | Know the truth and have mercy on the creatures | Al-Ma'idah 8, Majmū' vol. 16 p. 96 |
 | **🌿 GENTLENESS** | Allah loves gentleness in all matters | Al-Bukhari 6927, Ta-Ha 44 |
 | **🗣️ THE ARGUMENT** | The best argument, without insult | An-Nahl 125, Al-An'am 108 |
-| **🧑‍⚖️ THE PERSON** | Judge the statement, leave the judgement of individuals to the scholars | Majmū' vol. 3 p. 229-231, Al-Bukhari 6104 |
+| **🧑‍⚖️ THE PERSON** | Judge the statement, do not judge the person until the proof has reached them | Majmū' vol. 3 p. 229-231, Al-Bukhari 6104 |
 
 > 💡 **Where do these words come from?** Ibn Taymiyyah's words were read in *Majmū' al-Fatāwā* (compiled by Ibn Qāsim, King Fahd Complex ed., Medina, 1425/2004), vol. 3 p. 229-231 and vol. 16 p. 96; Imam Aḥmad's words in *Siyar A'lām an-Nubalā'* (ar-Risālah ed.), vol. 11 p. 251. To go further, study these sources with a teacher: draw close to the scholars and trusted teachers of your town, and put your questions to them. ﴿ So ask the people of the message if you do not know ﴾ [An-Nahl : 43]
 `;

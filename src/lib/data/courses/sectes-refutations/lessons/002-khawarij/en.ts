@@ -187,7 +187,7 @@ After describing those who follow the ambiguous, the Qur'an teaches the prayer o
 | **🗣️ THE SLOGAN** | "A word of truth by which falsehood is intended" | Muslim 1066 |
 | **📚 THE CREED** | The major sinner declared a disbeliever | Fatḥ al-Bārī vol. 12 p. 285, Ibn 'Umar in al-Bukhārī |
 | **🛡️ THE ANSWER** | The sinner remains a believer, his fate is with Allah | Al-Hujurat 9, An-Nisa 48, Al-Bukhari 1237, 18 |
-| **⚖️ THEIR STATUS** | Most scholars: sinful, but Muslims | Fatḥ al-Bārī vol. 12 p. 300 |
+| **⚖️ THEIR STATUS** | Most scholars of the foundations: sinful, but Muslims | Fatḥ al-Bārī vol. 12 p. 300 |
 
 > 💡 **Where do these words come from?** The historical summary and the words of Ibn al-'Arabī, Ibn Ḥazm, al-Khaṭṭābī and Ibn 'Abbās were read in Ibn Ḥajar's *Fatḥ al-Bārī* (as-Salafiyyah ed., Cairo), vol. 12 p. 283-285 and 300; Ibn 'Umar's words in al-Bukhārī's *Ṣaḥīḥ* (as-Sulṭāniyyah ed.), vol. 9 p. 16. To go further, study these sources with a teacher: draw close to the scholars and trusted teachers of your town, and put your questions to them. ﴿ So ask the people of the message if you do not know ﴾ [An-Nahl : 43]
 `;

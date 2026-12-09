@@ -71,7 +71,7 @@ Ibn al-Qayyim counts five kinds (Madarij as-Salikin, vol. 1 p. 520):
 | 2 | **Placing intermediaries between oneself and Allah** whom one invokes, asks for intercession and relies upon | — |
 | 3 | **Not considering the polytheists disbelievers**, doubting their disbelief or approving their doctrine | — |
 | 4 | **Believing that another guidance is more perfect than that of the Prophet ﷺ**, or that another judgment is better than his | — |
-| 5 | **Hating something of what the Messenger ﷺ brought**, even while practising it | Muhammad: 9 |
+| 5 | **Hating something of what the Messenger ﷺ brought**, even while practising it | — |
 | 6 | **Mocking something of the religion of the Messenger ﷺ**, its reward or its punishment | At-Tawba: 65-66 |
 | 7 | **Magic**: practising it or approving of it | Al-Baqara: 102 |
 | 8 | **Supporting the polytheists and helping them against the Muslims** | Al-Ma'ida: 51 |

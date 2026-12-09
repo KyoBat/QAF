@@ -58,7 +58,7 @@ const content = `
 
 | Forme | Jugement |
 |-------|----------|
-| « Ô Allah, je Te demande par le rang de Ton Prophète » | Ibn Taymiyya : non rapporté des Compagnons (Qâ'ida Jalîla fî at-Tawassul wal-Wasîla, p. 274) |
+| « Ô Allah, je Te demande par le rang de Ton Prophète » | Ibn Taymiyya : les Compagnons ne le pratiquaient pas (Qâ'ida Jalîla fî at-Tawassul wal-Wasîla, p. 87 et 274) |
 
 ### 2. Invoquer les morts
 
@@ -133,7 +133,7 @@ const content = `
 
 | Critère | Application |
 |---------|-------------|
-| Fondement | Ibn Taymiyya : non rapporté des Compagnons (Qâ'ida Jalîla, p. 274) |
+| Fondement | Ibn Taymiyya : les Compagnons ne le pratiquaient pas (Qâ'ida Jalîla, p. 87 et 274) |
 | Alternative | Tawassul par les Noms d'Allah (Al-A'râf : 180) et les bonnes œuvres (Al-Bukhari 2272) |
 
 > 💡 **Règle:** On invoque Allah par Ses Noms et Attributs (Al-A'râf : 180) et par ses bonnes œuvres (Al-Bukhari 2272).
@@ -213,7 +213,7 @@ const content = `
 
 ### Q1 : Quel est le jugement du Tawassul par le rang du Prophète ﷺ ?
 
-**Réponse** : Ibn Taymiyya : il n'est pas rapporté des Compagnons (Qâ'ida Jalîla, p. 274). Le tawassul légitime se fait par les Noms d'Allah, la foi et les bonnes œuvres.
+**Réponse** : Ibn Taymiyya : les Compagnons ne le pratiquaient pas (Qâ'ida Jalîla, p. 87 et 274). Le tawassul légitime se fait par les Noms d'Allah, la foi et les bonnes œuvres.
 
 ### Q2 : Peut-on demander l'invocation au mort ?
 
@@ -265,7 +265,7 @@ Ils se dirent : **« Seul le fait d'invoquer Allah par vos bonnes œuvres peut v
 **Question** : Quel est le jugement ?
 
 **Réponse** :
-- ⚠️ Ibn Taymiyya : non rapporté des Compagnons (Qâ'ida Jalîla, p. 274)
+- ⚠️ Ibn Taymiyya : les Compagnons n'ont pas demandé l'intercession du Prophète ﷺ après sa mort, ni à sa tombe ni ailleurs (Qâ'ida Jalîla, p. 274)
 - ✅ **Le mieux** : invoquer Allah par Ses noms, ﴿ C'est à Allah qu'appartiennent les noms les plus beaux. Invoquez-Le par ces noms ﴾ (Al-A'râf : 180), ou par l'attestation de Son unicité (At-Tirmidhi 3475)
 
 ---

@@ -125,7 +125,7 @@ Les Compagnons eux-mêmes ont divergé, sans se diviser :
 
 </div>
 
-Les courants étudiés ici ont divergé sur d'autres questions : la foi et le statut du pécheur, le destin, les noms et attributs d'Allah, les Compagnons, l'imamat. Ibn Taymiyya note que la première de ces grandes questions de principe fut celle de la **menace divine** contre le pécheur (*al-wa'īd*), celle qui sépara les Khawārij et les Murji'a (*Majmū' al-Fatāwā*, t. 3 p. 230).
+Les courants étudiés ici ont divergé sur d'autres questions : la foi et le statut du pécheur, le destin, les noms et attributs d'Allah, les Compagnons, l'imamat. Ibn Taymiyya note que la première de ces grandes questions de principe fut celle de la **menace divine** contre le pécheur (*al-wa'īd*) (*Majmū' al-Fatāwā*, t. 3 p. 230).
 
 ---
 

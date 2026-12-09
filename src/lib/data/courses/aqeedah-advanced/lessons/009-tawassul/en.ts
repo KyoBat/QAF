@@ -58,7 +58,7 @@ const content = `
 
 | Form | Ruling |
 |------|--------|
-| "O Allah, I ask You by the status of Your Prophet" | Ibn Taymiyya: not reported from the Companions (Qa'ida Jalila fi at-Tawassul wal-Wasila, p. 274) |
+| "O Allah, I ask You by the status of Your Prophet" | Ibn Taymiyya: the Companions did not practise it (Qa'ida Jalila fi at-Tawassul wal-Wasila, p. 87 and 274) |
 
 ### 2. Invoking the dead
 
@@ -133,7 +133,7 @@ const content = `
 
 | Criterion | Application |
 |-----------|-------------|
-| Basis | Ibn Taymiyya: not reported from the Companions (Qa'ida Jalila, p. 274) |
+| Basis | Ibn Taymiyya: the Companions did not practise it (Qa'ida Jalila, p. 87 and 274) |
 | Alternative | Tawassul through the Names of Allah (Al-A'raf: 180) and good deeds (Al-Bukhari 2272) |
 
 > 💡 **Rule:** Allah is invoked by His Names and Attributes (Al-A'raf: 180) and by one's good deeds (Al-Bukhari 2272).
@@ -213,7 +213,7 @@ const content = `
 
 ### Q1: What is the ruling on Tawassul through the status of the Prophet ﷺ?
 
-**Answer**: Ibn Taymiyya: it is not reported from the Companions (Qa'ida Jalila, p. 274). Lawful tawassul is through the Names of Allah, faith and good deeds.
+**Answer**: Ibn Taymiyya: the Companions did not practise it (Qa'ida Jalila, p. 87 and 274). Lawful tawassul is through the Names of Allah, faith and good deeds.
 
 ### Q2: May one ask the dead to supplicate?
 
@@ -265,7 +265,7 @@ With each invocation, the rock moved aside a little, until they came out. (Al-Bu
 **Question**: What is the ruling?
 
 **Answer**:
-- ⚠️ Ibn Taymiyya: not reported from the Companions (Qa'ida Jalila, p. 274)
+- ⚠️ Ibn Taymiyya: the Companions did not seek the Prophet's ﷺ intercession after his death, neither at his grave nor elsewhere (Qa'ida Jalila, p. 274)
 - ✅ **Better**: invoking Allah by His names, ﴿ And to Allah belong the best names, so invoke Him by them ﴾ (Al-A'raf: 180), or by the testimony of His oneness (At-Tirmidhi 3475)
 
 ---

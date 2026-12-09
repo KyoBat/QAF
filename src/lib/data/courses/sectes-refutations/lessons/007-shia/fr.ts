@@ -55,7 +55,7 @@ export const contentFr = `# 🕌 Les Shi'a — Origine et Branches
 
 ## 📜 Qui Sont les Chiites ?
 
-Abū al-Ḥasan al-Ash'arī, dans son recensement des doctrines, classe les Chiites en trois groupes : les **extrémistes** (*ghulāt*), les **Rāfiḍa** et les **Zaydites** (*Maqālāt al-Islāmiyyīn*, t. 1 p. 33). Il décrit ainsi les Rāfiḍa, la branche principale :
+Abū al-Ḥasan al-Ash'arī, dans son recensement des doctrines, classe les Chiites en trois groupes : les **extrémistes** (*ghulāt*), les **Rāfiḍa** et les **Zaydites** (*Maqālāt al-Islāmiyyīn*, t. 1 p. 25). Il décrit ainsi les Rāfiḍa, qu'il divise en vingt-quatre sectes :
 
 > *« On les a appelés Rāfiḍa parce qu'ils ont rejeté l'imamat d'Abū Bakr et de 'Umar. Ils s'accordent pour dire que le Prophète ﷺ a désigné nommément 'Alī ibn Abī Ṭālib comme successeur, qu'il l'a manifesté et proclamé ; que la plupart des Compagnons se sont égarés en ne le suivant pas après la mort du Prophète ﷺ ; que l'imamat ne s'obtient que par désignation ; et qu'il est permis à l'imam, en état de dissimulation (taqiyya), de dire qu'il n'est pas imam. »*
 > — Al-Ash'arī, *Maqālāt al-Islāmiyyīn*, t. 1 p. 33
@@ -164,10 +164,10 @@ Le Prophète ﷺ a aussi interdit les gestes de la lamentation, quels que soient
 |:---|:---|:---|
 | **💬 LA PAROLE DE 'ALĪ** | Abū Bakr, puis 'Umar | Al-Bukhari 3671 |
 | **🏛️ LA SAQĪFA** | Allégeance à Abū Bakr, puis réconciliation de 'Alī | Al-Bukhari 3668, 4240 |
-| **📜 LES BRANCHES** | Extrémistes, Rāfiḍa, Zaydites ; douze imams | Maqālāt t. 1 p. 33-34, 68-69 |
+| **📜 LES BRANCHES** | Extrémistes, Rāfiḍa, Zaydites ; douze imams | Maqālāt t. 1 p. 25, 33-34, 68-69 |
 | **💚 AHL AL-BAYT** | Le Livre d'Allah, et « je vous rappelle Allah au sujet des gens de ma maison » | Muslim 2408, 78, Al-Bukhari 4416 |
 | **🔍 PAS DE SECRET** | Le Livre d'Allah et une feuille | Al-Bukhari 111, Fatḥ al-Bārī t. 1 p. 204 |
 | **🛡️ LES COMPAGNONS** | Agréés par Allah ; ne pas les insulter | Al-Fath 18, At-Tawbah 100, Al-Bukhari 3673 |
 
-> 💡 **D'où viennent ces paroles ?** La description des Chiites et le récit de Zayd ibn 'Alī ont été lus dans *Maqālāt al-Islāmiyyīn* d'Abū al-Ḥasan al-Ash'arī (éd. Nu'aym Zarzūr, al-Maktaba al-'Aṣriyya, 1426/2005), t. 1 p. 33-34 et 68-69 ; l'explication d'Ibn Ḥajar dans *Fatḥ al-Bārī* (éd. as-Salafiyya, Le Caire), t. 1 p. 204. Pour aller plus loin, étudie ces sources auprès d'un maître : rapproche-toi des savants et des enseignants de confiance de ta ville, et pose-leur tes questions. ﴿ Demandez donc aux gens du rappel si vous ne savez pas ﴾ [An-Nahl : 43]
+> 💡 **D'où viennent ces paroles ?** La description des Chiites et le récit de Zayd ibn 'Alī ont été lus dans *Maqālāt al-Islāmiyyīn* d'Abū al-Ḥasan al-Ash'arī (éd. Nu'aym Zarzūr, al-Maktaba al-'Aṣriyya, 1426/2005), t. 1 p. 25, 33-34 et 68-69 ; l'explication d'Ibn Ḥajar dans *Fatḥ al-Bārī* (éd. as-Salafiyya, Le Caire), t. 1 p. 204. Pour aller plus loin, étudie ces sources auprès d'un maître : rapproche-toi des savants et des enseignants de confiance de ta ville, et pose-leur tes questions. ﴿ Demandez donc aux gens du rappel si vous ne savez pas ﴾ [An-Nahl : 43]
 `;

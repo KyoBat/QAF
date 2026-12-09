@@ -133,7 +133,7 @@ La prière de Moïse avant d'aller parler à Pharaon :
 | **⚖️ LA JUSTICE** | Connaître la vérité et avoir pitié des créatures | Al-Ma'idah 8, Majmū' t. 16 p. 96 |
 | **🌿 LA DOUCEUR** | Allah aime la douceur en toute chose | Al-Bukhari 6927, Ta-Ha 44 |
 | **🗣️ L'ARGUMENT** | Le meilleur argument, sans insulte | An-Nahl 125, Al-An'am 108 |
-| **🧑‍⚖️ LA PERSONNE** | Juger la parole, laisser le jugement des personnes aux savants | Majmū' t. 3 p. 229-231, Al-Bukhari 6104 |
+| **🧑‍⚖️ LA PERSONNE** | Juger la parole, ne pas juger la personne tant que la preuve ne lui est pas parvenue | Majmū' t. 3 p. 229-231, Al-Bukhari 6104 |
 
 > 💡 **D'où viennent ces paroles ?** Les paroles d'Ibn Taymiyya ont été lues dans *Majmū' al-Fatāwā* (compilation d'Ibn Qāsim, éd. du Complexe du Roi Fahd, Médine, 1425/2004), t. 3 p. 229-231 et t. 16 p. 96 ; la parole de l'imam Aḥmad dans *Siyar A'lām an-Nubalā'* (éd. ar-Risāla), t. 11 p. 251. Pour aller plus loin, étudie ces sources auprès d'un maître : rapproche-toi des savants et des enseignants de confiance de ta ville, et pose-leur tes questions. ﴿ Demandez donc aux gens du rappel si vous ne savez pas ﴾ [An-Nahl : 43]
 `;

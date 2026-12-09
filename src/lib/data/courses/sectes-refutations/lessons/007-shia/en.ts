@@ -55,7 +55,7 @@ export const contentEn = `# 🕌 The Shi'a — Origin and Branches
 
 ## 📜 Who Are the Shi'ah?
 
-Abū al-Ḥasan al-Ash'arī, in his survey of doctrines, divides the Shi'ah into three groups: the **extremists** (*ghulāt*), the **Rāfiḍah** and the **Zaydīs** (*Maqālāt al-Islāmiyyīn*, vol. 1 p. 33). He describes the Rāfiḍah, the main branch, thus:
+Abū al-Ḥasan al-Ash'arī, in his survey of doctrines, divides the Shi'ah into three groups: the **extremists** (*ghulāt*), the **Rāfiḍah** and the **Zaydīs** (*Maqālāt al-Islāmiyyīn*, vol. 1 p. 25). He describes the Rāfiḍah, whom he divides into twenty-four sects, thus:
 
 > *"They were called the Rāfiḍah because they rejected the imamate of Abū Bakr and 'Umar. They agree that the Prophet ﷺ designated 'Alī ibn Abī Ṭālib by name as successor, made it manifest and proclaimed it; that most of the Companions went astray by not following him after the Prophet's ﷺ death; that the imamate is obtained only by designation; and that the imam, in a state of dissimulation (taqiyyah), may say that he is not the imam."*
 > — Al-Ash'arī, *Maqālāt al-Islāmiyyīn*, vol. 1 p. 33
@@ -164,10 +164,10 @@ The Prophet ﷺ also forbade the gestures of wailing, whatever the bereavement a
 |:---|:---|:---|
 | **💬 'ALĪ'S WORDS** | Abū Bakr, then 'Umar | Al-Bukhari 3671 |
 | **🏛️ THE SAQĪFAH** | Allegiance to Abū Bakr, then 'Alī's reconciliation | Al-Bukhari 3668, 4240 |
-| **📜 THE BRANCHES** | Extremists, Rāfiḍah, Zaydīs; twelve imams | Maqālāt vol. 1 p. 33-34, 68-69 |
+| **📜 THE BRANCHES** | Extremists, Rāfiḍah, Zaydīs; twelve imams | Maqālāt vol. 1 p. 25, 33-34, 68-69 |
 | **💚 AHL AL-BAYT** | The Book of Allah, and "I remind you of Allah concerning the people of my house" | Muslim 2408, 78, Al-Bukhari 4416 |
 | **🔍 NO SECRET** | The Book of Allah and a sheet | Al-Bukhari 111, Fatḥ al-Bārī vol. 1 p. 204 |
 | **🛡️ THE COMPANIONS** | Allah is pleased with them; do not insult them | Al-Fath 18, At-Tawbah 100, Al-Bukhari 3673 |
 
-> 💡 **Where do these words come from?** The description of the Shi'ah and the account of Zayd ibn 'Alī were read in Abū al-Ḥasan al-Ash'arī's *Maqālāt al-Islāmiyyīn* (Nu'aym Zarzūr ed., al-Maktabah al-'Aṣriyyah, 1426/2005), vol. 1 p. 33-34 and 68-69; Ibn Ḥajar's explanation in *Fatḥ al-Bārī* (as-Salafiyyah ed., Cairo), vol. 1 p. 204. To go further, study these sources with a teacher: draw close to the scholars and trusted teachers of your town, and put your questions to them. ﴿ So ask the people of the message if you do not know ﴾ [An-Nahl : 43]
+> 💡 **Where do these words come from?** The description of the Shi'ah and the account of Zayd ibn 'Alī were read in Abū al-Ḥasan al-Ash'arī's *Maqālāt al-Islāmiyyīn* (Nu'aym Zarzūr ed., al-Maktabah al-'Aṣriyyah, 1426/2005), vol. 1 p. 25, 33-34 and 68-69; Ibn Ḥajar's explanation in *Fatḥ al-Bārī* (as-Salafiyyah ed., Cairo), vol. 1 p. 204. To go further, study these sources with a teacher: draw close to the scholars and trusted teachers of your town, and put your questions to them. ﴿ So ask the people of the message if you do not know ﴾ [An-Nahl : 43]
 `;

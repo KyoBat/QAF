@@ -125,7 +125,7 @@ The Companions themselves disagreed, without dividing:
 
 </div>
 
-The groups studied here differed on other questions: faith and the status of the sinner, destiny, the names and attributes of Allah, the Companions, the imamate. Ibn Taymiyyah notes that the first of these major questions of principle was that of the **divine threat** against the sinner (*al-wa'īd*), the one that separated the Khawārij and the Murji'ah (*Majmū' al-Fatāwā*, vol. 3 p. 230).
+The groups studied here differed on other questions: faith and the status of the sinner, destiny, the names and attributes of Allah, the Companions, the imamate. Ibn Taymiyyah notes that the first of these major questions of principle was that of the **divine threat** against the sinner (*al-wa'īd*) (*Majmū' al-Fatāwā*, vol. 3 p. 230).
 
 ---
 
