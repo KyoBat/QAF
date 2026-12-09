@@ -30,6 +30,11 @@ python3 iifa.py index                   # une fois : les ~260 résolutions dans 
 python3 iifa.py cherche "التأمين"       # numéro, titre et lien
 python3 iifa.py lit 9 ["التأمين التجاري"]  # texte entier, ou les phrases qui contiennent le mot
 
+# Bibliothèque Shamela locale (livres listés dans LIVRES.md)
+python3 shamela_local.py compte 10906 1673         # pages sur le disque / dans l'index
+python3 shamela_local.py page 21713 3 460          # texte d'une page imprimée (tome, page)
+python3 shamela_local.py cherche 22649 "بجاه"      # pages qui contiennent le motif
+
 # Livres de référence hors corpus (turath.io = numéros de shamela.ws)
 python3 turath.py cherche "إن هذا العلم دين" muslim   # dans un livre (alias ou numéro)
 python3 turath.py page ibnsalah 96                   # texte entier d'une page
