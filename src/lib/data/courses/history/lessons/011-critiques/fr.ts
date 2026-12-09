@@ -41,7 +41,7 @@ La critique visait une idée que Mālik n'avait pas. Bien comprendre l'autre ava
 
 ## 🔵 Ash-Shāfi'ī : Débattre sans Vouloir Vaincre
 
-Ash-Shāfi'ī débattit beaucoup, avec Muḥammad ibn al-Ḥasan et d'autres. Il dit pourtant, à la fin de sa vie : *« Je n'ai jamais débattu avec quelqu'un pour l'emporter. J'aimerais que toutes les créatures apprennent ce savoir, sans que rien n'en soit attribué à moi. »* (*Siyar*, t. 10 p. 76)
+Ash-Shāfi'ī débattit beaucoup, avec Muḥammad ibn al-Ḥasan et d'autres. Il dit pourtant à ar-Rabī', venu le voir pendant sa dernière maladie, quatre jours avant sa mort : *« Je n'ai jamais débattu avec quelqu'un pour l'emporter. J'aimerais que toutes les créatures apprennent ce livre (il voulait dire ses livres), sans que rien n'en soit attribué à moi. »* (*Siyar*, t. 10 p. 76)
 
 ---
 

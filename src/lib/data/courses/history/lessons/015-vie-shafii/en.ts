@@ -52,7 +52,7 @@ Ar-Rabī' ibn Sulaymān, his student: *"Ash-Shāfi'ī had divided the night: in 
 
 Yūnus aṣ-Ṣadafī: *"I have never seen a man more sensible than ash-Shāfi'ī. I debated with him one day on a question, then we parted; he found me again, took my hand and said: O Abū Mūsā, can we not remain brothers, even if we do not agree on a question?"* (*Siyar*, vol. 10 p. 16)
 
-And on his sickbed, he said to ar-Rabī': *"I have never debated with anyone in order to win. I would like all creatures to learn this knowledge — he meant his books — without any of it being attributed to me."* (*Siyar*, vol. 10 p. 76)
+And on his sickbed, he said to ar-Rabī': *"I have never debated with anyone in order to win. I would like all creatures to learn this book — he meant his books — without any of it being attributed to me."* (*Siyar*, vol. 10 p. 76)
 
 ---
 

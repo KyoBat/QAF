@@ -15,7 +15,7 @@ Each school ended up with its lands. Why this one here, and that one elsewhere? 
 
 Ibn Khaldūn explains (*al-Muqaddima*, vol. 1 p. 568):
 
-*"The people of the Maghreb and Andalusia attached themselves to the school of Mālik… because their journeys mostly went to the Ḥijāz, the end of their route; and Medina was then the house of knowledge."* Iraq was not on their way: so they took from the scholars of Medina, whose imam was Mālik, with his teachers before him and his students after him.
+*"The people of the Maghreb and Andalusia attached themselves to the school of Mālik… because their journeys mostly went to the Ḥijāz, the end of their route; and Medina was then the house of knowledge."* Iraq was not on their way: so they took from the scholars of Medina, whose imam was Mālik, with his teachers before him and his students after him. He adds a second reason: Bedouin life prevailed in the Maghreb and al-Andalus, so they felt closer to the people of the Ḥijāz than to the urban life of Iraq.
 
 Adh-Dhahabī widens the map: *"His school has filled the Maghreb and Andalusia, a large part of Egypt, part of the Shām, Yemen, the Sudan; and it is found in Basra, Baghdad, Kufa and part of Khurasan."* (*Siyar*, vol. 8 p. 92)
 

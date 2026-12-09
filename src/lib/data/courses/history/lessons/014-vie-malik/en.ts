@@ -70,7 +70,7 @@ He paid the price for it: the governor of Medina had him flogged and his shoulde
 
 ## 🎓 His Students
 
-Adh-Dhahabī says he gathered the names of those who narrated from him *"in a large volume: close to one thousand four hundred"* (*Siyar*, vol. 8 p. 52). Among them: ash-Shāfi'ī, Muḥammad ibn al-Ḥasan, 'Abd ar-Raḥmān ibn al-Qāsim, 'Abd Allāh ibn Wahb, Ibn Mahdī, Yaḥyā al-Qaṭṭān and Wakī' (*Siyar*, vol. 8 p. 52).
+Adh-Dhahabī says he gathered the names of those who narrated from him *"in a large volume: close to one thousand four hundred"* (*Siyar*, vol. 8 p. 52). Among them: ash-Shāfi'ī, Muḥammad ibn al-Ḥasan, 'Abd ar-Raḥmān ibn al-Qāsim, 'Abd Allāh ibn Wahb, Ibn Mahdī, Yaḥyā al-Qaṭṭān and Wakī' (*Siyar*, vol. 8 p. 52-53).
 
 Aḥmad ibn Ḥanbal, asked whose hadiths to learn if one had to choose a single man, answered: *"Those of Mālik."* — *"And for opinion?"* — *"The opinion of Mālik."* (*Siyar*, vol. 8 p. 111)
 

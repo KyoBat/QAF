@@ -41,7 +41,7 @@ The criticism targeted an idea that Mālik did not hold. Understanding the other
 
 ## 🔵 Ash-Shāfi'ī: Debating without Seeking to Win
 
-Ash-Shāfi'ī debated a great deal, with Muḥammad ibn al-Ḥasan and others. Yet he said at the end of his life: *"I have never debated with anyone in order to win. I would like all creatures to learn this knowledge, without any of it being attributed to me."* (*Siyar*, vol. 10 p. 76)
+Ash-Shāfi'ī debated a great deal, with Muḥammad ibn al-Ḥasan and others. Yet he said to ar-Rabī', who visited him in his last illness, four days before his death: *"I have never debated with anyone in order to win. I would like all creatures to learn this book (he meant his books), without any of it being attributed to me."* (*Siyar*, vol. 10 p. 76)
 
 ---
 

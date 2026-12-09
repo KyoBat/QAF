@@ -41,7 +41,7 @@ Ses élèves continuèrent : al-Muzanī, par exemple, composa *« de nombreux li
 
 ## 🟣 Aḥmad : le Musnad
 
-Ibn al-Jawzī, cité par adh-Dhahabī, remarque qu'Aḥmad *« n'aimait pas qu'on écrive des livres, et interdisait qu'on mette par écrit ses paroles et ses réponses »* ; il composa pourtant le *Musnad* (*Siyar*, t. 11 p. 327). Ibn aṣ-Ṣalāḥ explique ce qu'est un *musnad* : on y range, *« sous le nom de chaque Compagnon, ce qu'on a de ses hadiths, sans s'astreindre à ce que ce soit un hadith qui serve de preuve »* ; c'est pourquoi ces livres viennent après les cinq grands recueils, *« même si leur rang est élevé par la grandeur de leurs auteurs »* (*Muqaddimat Ibn aṣ-Ṣalāḥ*, t. 1 p. 38).
+Ibn al-Jawzī, cité par adh-Dhahabī, remarque qu'Aḥmad *« n'était pas d'avis de composer des livres, et interdisait qu'on mette par écrit ses paroles et ses réponses »* ; il composa pourtant le *Musnad* (*Siyar*, t. 11 p. 327). Ibn aṣ-Ṣalāḥ explique ce qu'est un *musnad* : on y range, *« sous le nom de chaque Compagnon, ce qu'on a de ses hadiths, sans s'astreindre à ce que ce soit un hadith qui serve de preuve »* ; c'est pourquoi ces livres viennent après les cinq grands recueils, *« même si leur rang est élevé par la grandeur de leurs auteurs »* (*Muqaddimat Ibn aṣ-Ṣalāḥ*, t. 1 p. 38).
 
 Adh-Dhahabī, avec son honnêteté habituelle, nuance l'ambition d'Aḥmad : *« Il y a dans les deux Ṣaḥīḥ quelques hadiths qui ne sont pas dans le Musnad… Et il ne s'ensuit pas que tout ce qui s'y trouve soit une preuve : il contient un certain nombre de hadiths faibles, que l'on peut rapporter sans qu'on doive s'en servir comme preuve, et quelques hadiths qui ressemblent à des inventions ; mais ce n'est qu'une goutte dans un océan. »* (*Siyar*, t. 11 p. 329)
 

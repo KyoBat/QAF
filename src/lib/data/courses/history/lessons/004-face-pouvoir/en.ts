@@ -25,7 +25,7 @@ Adh-Dhahabī sums up: *"It has been reported through several routes that the ima
 
 ## 🟡 Mālik: the Dislocated Arm
 
-Ibn Sa'd relates that Mālik, consulted and listened to by all, became the object of envy. When Ja'far ibn Sulaymān became governor of Medina, envious people accused him: *"He does not consider your oaths of allegiance valid"*, because he narrated a hadith according to which a divorce pronounced under coercion does not count. The governor had him stripped and flogged, and his arm was pulled until it was dislocated from his shoulder. *"By Allah, Mālik never ceased, from then on, to rise in esteem and honour."* (*Siyar*, vol. 8 p. 80-81)
+Ibn Sa'd relates that Mālik, consulted and listened to by all, became the object of envy. When Ja'far ibn Sulaymān became governor of Medina, envious people accused him: *"He does not consider your oaths of allegiance valid"*, because he followed a report, transmitted by Thābit al-Aḥnaf, according to which a divorce pronounced under coercion does not count. The governor had him stripped and flogged, and his arm was pulled until it was dislocated from his shoulder. *"By Allah, Mālik never ceased, from then on, to rise in esteem and honour."* (*Siyar*, vol. 8 p. 80-81)
 
 Ibrāhīm ibn Ḥammād would see him afterwards, when he rose from his session, supporting one arm with the other (*Siyar*, vol. 8 p. 80).
 
@@ -51,7 +51,7 @@ At ar-Raqqa, people spoke to him about the excuses allowed to someone under coer
 
 After recounting Mālik's ordeal, adh-Dhahabī writes (*Siyar*, vol. 8 p. 81):
 
-*"This is the fruit of the praiseworthy trial: it raises the servant in the eyes of the believers. The believer, when tried, is patient, takes heed and seeks forgiveness; he does not busy himself with blaming the one who took revenge on him, for Allah is a just judge. Then he praises Allah for keeping his religion safe, and he knows that the punishment of this world is lighter and better for him."*
+*"This is the fruit of the praiseworthy trial: it raises the servant in the eyes of the believers; and in any case, it comes from what our hands have earned, and Allah pardons much. […] The believer, when tried, is patient, takes heed and seeks forgiveness; he does not busy himself with blaming the one who took revenge on him, for Allah is a just judge. Then he praises Allah for keeping his religion safe, and he knows that the punishment of this world is lighter and better for him."*
 
 He quotes this verse in support:
 

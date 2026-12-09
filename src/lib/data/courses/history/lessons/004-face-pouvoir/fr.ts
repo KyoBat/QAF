@@ -25,7 +25,7 @@ Adh-Dhahabī résume : *« Il a été rapporté par plusieurs voies que l'imam A
 
 ## 🟡 Mālik : le Bras Démis
 
-Ibn Sa'd rapporte que Mālik, consulté et écouté de tous, fut jalousé. Quand Ja'far ibn Sulaymān devint gouverneur de Médine, des envieux l'accusèrent : *« Il ne tient pas pour valables vos serments d'allégeance »*, parce qu'il rapportait un hadith selon lequel le divorce prononcé sous la contrainte ne compte pas. Le gouverneur le fit dévêtir et fouetter, et on lui tira le bras jusqu'à le démettre de l'épaule. *« Par Allah, Mālik ne cessa plus, depuis, de s'élever et d'être honoré. »* (*Siyar*, t. 8 p. 80-81)
+Ibn Sa'd rapporte que Mālik, consulté et écouté de tous, fut jalousé. Quand Ja'far ibn Sulaymān devint gouverneur de Médine, des envieux l'accusèrent : *« Il ne tient pas pour valables vos serments d'allégeance »*, parce qu'il suivait un récit, transmis par Thābit al-Aḥnaf, selon lequel le divorce prononcé sous la contrainte ne compte pas. Le gouverneur le fit dévêtir et fouetter, et on lui tira le bras jusqu'à le démettre de l'épaule. *« Par Allah, Mālik ne cessa plus, depuis, de s'élever et d'être honoré. »* (*Siyar*, t. 8 p. 80-81)
 
 Ibrāhīm ibn Ḥammād le voyait ensuite, quand il se levait de sa séance, soutenir un bras avec l'autre (*Siyar*, t. 8 p. 80).
 
@@ -51,7 +51,7 @@ En 218, Isḥāq ibn Ibrāhīm fit passer l'épreuve aux savants : le Coran éta
 
 Après avoir raconté l'épreuve de Mālik, adh-Dhahabī écrit (*Siyar*, t. 8 p. 81) :
 
-*« Voilà le fruit de l'épreuve louable : elle élève le serviteur auprès des croyants. Le croyant, quand il est éprouvé, patiente, en tire la leçon et demande pardon ; il ne s'occupe pas à blâmer celui qui s'est vengé de lui, car Allah est un juge équitable. Puis il loue Allah d'avoir gardé sa religion sauve, et il sait que la peine d'ici-bas est plus légère et meilleure pour lui. »*
+*« Voilà le fruit de l'épreuve louable : elle élève le serviteur auprès des croyants ; et de toute façon, elle vient de ce que nos mains ont acquis, et Allah pardonne beaucoup. […] Le croyant, quand il est éprouvé, patiente, en tire la leçon et demande pardon ; il ne s'occupe pas à blâmer celui qui s'est vengé de lui, car Allah est un juge équitable. Puis il loue Allah d'avoir gardé sa religion sauve, et il sait que la peine d'ici-bas est plus légère et meilleure pour lui. »*
 
 Il cite à l'appui ce verset :
 

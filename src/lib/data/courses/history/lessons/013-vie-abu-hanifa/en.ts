@@ -45,7 +45,7 @@ Adh-Dhahabī adds: *"He devoted himself to seeking the reports and travelled for
 
 Abū Yūsuf relates: *"I was walking with Abū Ḥanīfa when I heard a man say to another: Here is Abū Ḥanīfa, who does not sleep at night. Abū Ḥanīfa said: By Allah, it will not be said of me what I do not do."* And from then on, he spent his nights in prayer, humility and supplication (*Siyar*, vol. 6 p. 399).
 
-Al-Qāsim ibn Ma'n saw him spend an entire night repeating this verse, weeping, until dawn (*Siyar*, vol. 6 p. 401):
+Al-Qāsim ibn Ma'n reports that he spent an entire night repeating this verse, weeping, until dawn (*Siyar*, vol. 6 p. 401):
 
 > **﴿ بَلِ السَّاعَةُ مَوْعِدُهُمْ وَالسَّاعَةُ أَدْهَىٰ وَأَمَرُّ ﴾**
 >

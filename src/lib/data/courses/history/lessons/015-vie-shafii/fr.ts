@@ -52,7 +52,7 @@ Ar-Rabī' ibn Sulaymān, son élève : *« Ash-Shāfi'ī avait partagé la nuit 
 
 Yūnus aṣ-Ṣadafī : *« Je n'ai jamais vu d'homme plus sensé qu'ash-Shāfi'ī. Je débattis un jour avec lui sur une question, puis nous nous séparâmes ; il me retrouva, me prit la main et dit : Ô Abū Mūsā, ne pouvons-nous pas rester frères, même si nous ne sommes pas d'accord sur une question ? »* (*Siyar*, t. 10 p. 16)
 
-Et sur son lit de malade, il dit à ar-Rabī' : *« Je n'ai jamais débattu avec quelqu'un pour l'emporter. J'aimerais que toutes les créatures apprennent ce savoir — il voulait dire ses livres — sans que rien n'en soit attribué à moi. »* (*Siyar*, t. 10 p. 76)
+Et sur son lit de malade, il dit à ar-Rabī' : *« Je n'ai jamais débattu avec quelqu'un pour l'emporter. J'aimerais que toutes les créatures apprennent ce livre — il voulait dire ses livres — sans que rien n'en soit attribué à moi. »* (*Siyar*, t. 10 p. 76)
 
 ---
 

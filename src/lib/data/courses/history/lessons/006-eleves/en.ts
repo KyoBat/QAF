@@ -75,7 +75,7 @@ Abū Ḥanīfa paid for Abū Yūsuf's studies; ash-Shāfi'ī entrusted his circl
 | Point | Key takeaway |
 |-------|--------------|
 | 🟢 Abū Yūsuf | Supported by Abū Ḥanīfa, became judge of judges; Aḥmad began hadith with him |
-| 🟡 Ibn al-Qāsim and Ibn Wahb | Some ten years with Mālik, sharing the questions |
+| 🟡 Ibn al-Qāsim and Ibn Wahb | More than ten years with Mālik, sharing the questions |
 | 🔵 Al-Buwayṭī | Heir to ash-Shāfi'ī's circle, faithful unto death in his irons |
 | 🟣 'Abd Allāh ibn Aḥmad | Transmitted his father's *Musnad* |
 | 🔍 Checking | "Ash-Shāfi'ī's letter to Aḥmad" carried by ar-Rabī' is not authentic (adh-Dhahabī) |

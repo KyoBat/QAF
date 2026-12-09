@@ -53,7 +53,7 @@ When they wanted to force the scholars to say that the Qur'an is "created", Aḥ
 
 His son Ṣāliḥ relates: *"At the beginning of Rabī' al-Awwal of the year 241, my father came down with fever, on the eve of Wednesday."* (*Siyar*, vol. 11 p. 334). He died on Friday 12 Rabī' al-Awwal; *"people cried out, voices rose in weeping, until it was as though the world was shaking; the alleys and streets were filled"* (*Siyar*, vol. 11 p. 337).
 
-'Abd al-Wahhāb al-Warrāq relates that the crowd at his funeral was estimated at close to a million people, and that nearly sixty thousand women were counted; *"people opened the doors of their houses in the streets and alleys, calling out: Who wants to make ablution?"* (*Siyar*, vol. 11 p. 339)
+'Abd al-Wahhāb al-Warrāq relates that the crowd at his funeral was estimated at close to a million people, and the women at the graves at nearly sixty thousand; *"people opened the doors of their houses in the streets and alleys, calling out: Who wants to make ablution?"* (*Siyar*, vol. 11 p. 339)
 
 ---
 

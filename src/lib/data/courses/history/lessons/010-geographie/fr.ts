@@ -15,7 +15,7 @@ Chaque école a fini par avoir ses terres. Pourquoi celle-ci là, et celle-là a
 
 Ibn Khaldūn explique (*al-Muqaddima*, t. 1 p. 568) :
 
-*« Les gens du Maghreb et de l'Andalousie s'attachèrent à l'école de Mālik… parce que leurs voyages allaient le plus souvent au Ḥijāz, terme de leur route ; et Médine était alors la maison du savoir. »* L'Irak n'était pas sur leur chemin : ils prirent donc des savants de Médine, dont l'imam était Mālik, avec ses maîtres avant lui et ses élèves après lui.
+*« Les gens du Maghreb et de l'Andalousie s'attachèrent à l'école de Mālik… parce que leurs voyages allaient le plus souvent au Ḥijāz, terme de leur route ; et Médine était alors la maison du savoir. »* L'Irak n'était pas sur leur chemin : ils prirent donc des savants de Médine, dont l'imam était Mālik, avec ses maîtres avant lui et ses élèves après lui. Il ajoute une seconde raison : la vie bédouine dominait au Maghreb et en Andalousie, qui se sentaient donc plus proches des gens du Ḥijāz que de la vie citadine de l'Irak.
 
 Adh-Dhahabī élargit la carte : *« Son école a rempli le Maghreb et l'Andalousie, une grande partie de l'Égypte, une partie du Shām, le Yémen, le Soudan ; et on la trouve à Basra, à Bagdad, à Koufa et dans une partie du Khorassan. »* (*Siyar*, t. 8 p. 92)
 

@@ -45,7 +45,7 @@ Adh-Dhahabī ajoute : *« Il s'appliqua à chercher les traditions et voyagea po
 
 Abū Yūsuf raconte : *« Je marchais avec Abū Ḥanīfa quand j'entendis un homme dire à un autre : Voici Abū Ḥanīfa, qui ne dort pas la nuit. Abū Ḥanīfa dit : Par Allah, on ne dira pas de moi ce que je ne fais pas. »* Et depuis, il passait ses nuits en prière, en humilité et en invocation (*Siyar*, t. 6 p. 399).
 
-Al-Qāsim ibn Ma'n le vit passer une nuit entière à répéter ce verset en pleurant, jusqu'à l'aube (*Siyar*, t. 6 p. 401) :
+Al-Qāsim ibn Ma'n rapporte qu'il passa une nuit entière à répéter ce verset en pleurant, jusqu'à l'aube (*Siyar*, t. 6 p. 401) :
 
 > **﴿ بَلِ السَّاعَةُ مَوْعِدُهُمْ وَالسَّاعَةُ أَدْهَىٰ وَأَمَرُّ ﴾**
 >

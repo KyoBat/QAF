@@ -41,7 +41,7 @@ His students continued: al-Muzanī, for example, composed *"many books"*, includ
 
 ## 🟣 Aḥmad: the Musnad
 
-Ibn al-Jawzī, quoted by adh-Dhahabī, notes that Aḥmad *"did not like books to be written, and forbade his words and answers to be written down"*; yet he composed the *Musnad* (*Siyar*, vol. 11 p. 327). Ibn aṣ-Ṣalāḥ explains what a *musnad* is: in it are arranged, *"under the name of each Companion, the hadiths one has from him, without insisting that it be a hadith used as proof"*; this is why these books come after the five great collections, *"even if their rank is raised by the greatness of their authors"* (*Muqaddimat Ibn aṣ-Ṣalāḥ*, vol. 1 p. 38).
+Ibn al-Jawzī, quoted by adh-Dhahabī, notes that Aḥmad *"did not see fit to compose books, and forbade his words and answers to be written down"*; yet he composed the *Musnad* (*Siyar*, vol. 11 p. 327). Ibn aṣ-Ṣalāḥ explains what a *musnad* is: in it are arranged, *"under the name of each Companion, the hadiths one has from him, without insisting that it be a hadith used as proof"*; this is why these books come after the five great collections, *"even if their rank is raised by the greatness of their authors"* (*Muqaddimat Ibn aṣ-Ṣalāḥ*, vol. 1 p. 38).
 
 Adh-Dhahabī, with his usual honesty, qualifies Aḥmad's ambition: *"There are in the two Ṣaḥīḥs a few hadiths that are not in the Musnad… And it does not follow that everything in it is a proof: it contains a number of weak hadiths, which may be transmitted without being relied upon as proof, and a few hadiths that resemble fabrications; but it is only a drop in an ocean."* (*Siyar*, vol. 11 p. 329)
 

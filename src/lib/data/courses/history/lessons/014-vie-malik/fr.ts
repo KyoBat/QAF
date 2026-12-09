@@ -70,7 +70,7 @@ Il en paya le prix : le gouverneur de Médine le fit fouetter et on lui démit l
 
 ## 🎓 Ses Élèves
 
-Adh-Dhahabī dit avoir rassemblé les noms de ceux qui ont rapporté de lui *« dans un grand cahier : près de mille quatre cents »* (*Siyar*, t. 8 p. 52). Parmi eux : ash-Shāfi'ī, Muḥammad ibn al-Ḥasan, 'Abd ar-Raḥmān ibn al-Qāsim, 'Abd Allāh ibn Wahb, Ibn Mahdī, Yaḥyā al-Qaṭṭān et Wakī' (*Siyar*, t. 8 p. 52).
+Adh-Dhahabī dit avoir rassemblé les noms de ceux qui ont rapporté de lui *« dans un grand cahier : près de mille quatre cents »* (*Siyar*, t. 8 p. 52). Parmi eux : ash-Shāfi'ī, Muḥammad ibn al-Ḥasan, 'Abd ar-Raḥmān ibn al-Qāsim, 'Abd Allāh ibn Wahb, Ibn Mahdī, Yaḥyā al-Qaṭṭān et Wakī' (*Siyar*, t. 8 p. 52-53).
 
 Aḥmad ibn Ḥanbal, à qui l'on demandait quels hadiths apprendre si l'on devait choisir un seul homme, répondit : *« Ceux de Mālik. »* — *« Et pour l'opinion ? »* — *« L'opinion de Mālik. »* (*Siyar*, t. 8 p. 111)
 

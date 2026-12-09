@@ -25,7 +25,7 @@ Yaḥyā ibn Ma'īn disait : *« Parmi les gens de l'opinion, je n'ai vu personn
 
 **'Abd ar-Raḥmān ibn al-Qāsim** : *« le savant de l'Égypte et son mufti, compagnon de l'imam Mālik »*. *« Il avait des biens, et il les dépensa pour la science. »* Al-Ḥārith ibn Miskīn l'entendit invoquer : *« Ô Allah, éloigne de moi ce bas monde, et éloigne-moi de lui. »* (*Siyar*, t. 9 p. 120-121)
 
-**'Abd Allāh ibn Wahb** (né en 125) : *« l'imam, shaykh al-islām, le ḥāfiẓ »*, qui commença à chercher la science à dix-sept ans (*Siyar*, t. 9 p. 223). Il raconte : *« Ibn al-Qāsim et moi sommes allés chez Mālik pendant une dizaine d'années : une année, c'est moi qui interrogeais Mālik ; l'année suivante, c'était Ibn al-Qāsim. »* (d'après son neveu Aḥmad, *Siyar*, t. 9 p. 121)
+**'Abd Allāh ibn Wahb** (né en 125) : *« l'imam, shaykh al-islām, le ḥāfiẓ »*, qui commença à chercher la science à dix-sept ans (*Siyar*, t. 9 p. 223). Il raconte : *« Ibn al-Qāsim et moi sommes allés chez Mālik pendant plus de dix ans : une année, c'est moi qui interrogeais Mālik ; l'année suivante, c'était Ibn al-Qāsim. »* (d'après son neveu Aḥmad, *Siyar*, t. 9 p. 121)
 
 Deux élèves qui se partagent les questions, une année chacun : la science se recevait aussi à deux.
 
@@ -75,7 +75,7 @@ Abū Ḥanīfa a payé les études d'Abū Yūsuf ; ash-Shāfi'ī a confié son c
 | Point | À retenir |
 |-------|-----------|
 | 🟢 Abū Yūsuf | Soutenu par Abū Ḥanīfa, devenu juge des juges ; Aḥmad a commencé le hadith chez lui |
-| 🟡 Ibn al-Qāsim et Ibn Wahb | Une dizaine d'années auprès de Mālik, en se partageant les questions |
+| 🟡 Ibn al-Qāsim et Ibn Wahb | Plus de dix ans auprès de Mālik, en se partageant les questions |
 | 🔵 Al-Buwayṭī | Héritier du cercle d'ash-Shāfi'ī, mort fidèle dans ses fers |
 | 🟣 'Abd Allāh ibn Aḥmad | A transmis le *Musnad* de son père |
 | 🔍 Vérifier | La « lettre d'ash-Shāfi'ī à Aḥmad » portée par ar-Rabī' n'est pas authentique (adh-Dhahabī) |

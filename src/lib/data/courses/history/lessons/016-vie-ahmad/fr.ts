@@ -53,7 +53,7 @@ Quand on voulut imposer aux savants de dire que le Coran est « créé », Aḥm
 
 Son fils Ṣāliḥ raconte : *« Au début de Rabī' al-Awwal de l'an 241, mon père eut de la fièvre, la nuit du mercredi. »* (*Siyar*, t. 11 p. 334). Il mourut le vendredi 12 Rabī' al-Awwal ; *« les gens crièrent, les voix s'élevèrent en pleurs, au point qu'on aurait dit que le monde tremblait ; les ruelles et les rues furent pleines »* (*Siyar*, t. 11 p. 337).
 
-'Abd al-Wahhāb al-Warrāq rapporte qu'on estima la foule de ses funérailles à près d'un million de personnes, et qu'on compta près de soixante mille femmes ; *« les gens ouvrirent les portes de leurs maisons dans les rues et les ruelles, en appelant : Qui veut faire ses ablutions ? »* (*Siyar*, t. 11 p. 339)
+'Abd al-Wahhāb al-Warrāq rapporte qu'on estima la foule de ses funérailles à près d'un million de personnes, et celle des femmes, sur les tombes, à près de soixante mille ; *« les gens ouvrirent les portes de leurs maisons dans les rues et les ruelles, en appelant : Qui veut faire ses ablutions ? »* (*Siyar*, t. 11 p. 339)
 
 ---
 
