@@ -56,10 +56,6 @@ And one of these links is famous above all. Al-Bukhārī used to say:
 >
 > — narrated by Abū al-'Abbās as-Sarrāj, in the *Siyar*, vol. 8 p. 114
 
-Explore these links in the tree:
-
-<!-- MINDMAP -->
-
 ---
 
 ## 🤝 When the Imams Learn from One Another

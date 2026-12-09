@@ -6,7 +6,6 @@
 
 'use client'
 
-import dynamic from 'next/dynamic'
 import ReactMarkdown from 'react-markdown'
 import remarkGfm from 'remark-gfm'
 import remarkBreaks from 'remark-breaks'
@@ -14,215 +13,18 @@ import rehypeRaw from 'rehype-raw'
 import { useLocale } from '@/components/providers'
 import { cn } from '@/lib/utils'
 import type { Lesson } from '@/lib/schemas'
-import { getMindMapForLesson, generationalChainData } from '@/lib/data/mindmaps'
-import { 
-  getDiagramData, 
-  getLocalizedTreeBranches, 
-  getLocalizedComparisonColumns,
-  getLocalizedFlowSteps,
-  getLocalizedRulingItems,
-  getLocalizedSummaryRows,
-  getLocalizedString,
-  type TreeDiagramData,
-  type ComparisonTableData,
-  type FlowChartData,
-  type RulingCardData,
-  type SummaryTableData
-} from '@/lib/data/diagrams-data'
-import { TreeDiagram, ComparisonTable, FlowChart, RulingCard, SummaryTable } from '@/components/diagrams'
-
-// Import dynamique du TreeChart pour éviter les erreurs SSR
-const TreeChart = dynamic(
-  () => import('@/components/mindmap/TreeChart'),
-  { 
-    ssr: false,
-    loading: () => (
-      <div className="w-full h-[300px] bg-slate-100 dark:bg-slate-800 rounded-xl flex items-center justify-center my-6">
-        <div className="animate-pulse text-slate-500">جاري تحميل الشجرة...</div>
-      </div>
-    ),
-  }
-)
-
-// Import dynamique du GenerationalChain pour éviter les erreurs SSR
-const GenerationalChain = dynamic(
-  () => import('@/components/mindmap/GenerationalChain'),
-  { 
-    ssr: false,
-    loading: () => (
-      <div className="w-full h-[400px] bg-slate-100 dark:bg-slate-800 rounded-xl flex items-center justify-center my-6">
-        <div className="animate-pulse text-slate-500">جاري تحميل التسلسل...</div>
-      </div>
-    ),
-  }
-)
 
 interface LessonContentProps {
   lesson: Lesson
+  /** Conservé pour les appelants ; plus utilisé depuis le retrait des cartes mentales. */
   courseSlug?: string
   className?: string
 }
 
-export function LessonContent({ lesson, courseSlug, className }: LessonContentProps) {
+export function LessonContent({ lesson, className }: LessonContentProps) {
   const { locale, isRTL } = useLocale()
   const content = lesson.content[locale as keyof typeof lesson.content] || lesson.content.fr
-  
-  // Get MindMap data for this lesson with current locale and course context
-  const mindMapData = getMindMapForLesson(lesson.id, locale, courseSlug)
-  
-  // Dynamic title for mind map based on course type
-  const getMindMapTitle = () => {
-    // History of Imams course - Chain of Transmission
-    if (courseSlug === 'history') {
-      return locale === 'ar' 
-        ? 'شجرة الأسانيد' 
-        : locale === 'en' 
-          ? 'Chain of Transmission' 
-          : 'Arbre de Transmission'
-    }
-    // Fiqh course - Mind Map
-    if (courseSlug === 'fiqh') {
-      return locale === 'ar' 
-        ? 'الخريطة الذهنية' 
-        : locale === 'en' 
-          ? 'Mind Map' 
-          : 'Carte Mentale'
-    }
-    // Aqeedah course
-    if (courseSlug === 'aqeedah' || courseSlug === 'aqeedah-2') {
-      return locale === 'ar' 
-        ? 'الخريطة الذهنية' 
-        : locale === 'en' 
-          ? 'Mind Map' 
-          : 'Carte Mentale'
-    }
-    // Default - Mind Map
-    return locale === 'ar' 
-      ? 'الخريطة الذهنية' 
-      : locale === 'en' 
-        ? 'Mind Map' 
-        : 'Carte Mentale'
-  }
-  
-  const mindMapTitle = getMindMapTitle()
 
-  // Title for generational chain based on locale
-  const _chainTitle = locale === 'ar' 
-    ? 'التسلسل الجيلي للأئمة' 
-    : locale === 'en' 
-      ? 'Generational Chain of Imams' 
-      : 'Chaîne Générationnelle des Imams'
-
-  // Check if content has inline mindmap marker
-  const hasInlineMindMap = content.includes('<!-- MINDMAP -->')
-  
-  // Check if content has inline chain marker
-  const hasInlineChain = content.includes('<!-- CHAIN -->')
-  
-  // Check for diagram markers
-  const hasDiagramMarker = /<!-- DIAGRAM:([\w-]+) -->/.test(content)
-  
-  // Split content at mindmap marker if present
-  const contentParts = hasInlineMindMap 
-    ? content.split('<!-- MINDMAP -->') 
-    : [content]
-  
-  // Further split for chain marker
-  const splitForChain = (text: string) => {
-    if (text.includes('<!-- CHAIN -->')) {
-      return text.split('<!-- CHAIN -->')
-    }
-    return [text]
-  }
-  
-  // Split and render with diagram markers (NEW)
-  const renderWithDiagramMarkers = (text: string): React.ReactNode => {
-    const diagramRegex = /<!-- DIAGRAM:([\w-]+) -->/
-    const match = text.match(diagramRegex)
-    
-    if (!match) {
-      return renderMarkdown(text)
-    }
-    
-    const [before, after] = text.split(match[0])
-    const diagramKey = match[1]
-    const diagramData = getDiagramData(diagramKey)
-    
-    const renderDiagram = () => {
-      if (!diagramData) return null
-      
-      switch (diagramData.type) {
-        case 'tree': {
-          const data = diagramData as TreeDiagramData
-          return (
-            <TreeDiagram
-              title={getLocalizedString(data.title, locale) || ''}
-              root={getLocalizedString(data.root, locale)}
-              branches={getLocalizedTreeBranches(data.branches, locale)}
-              dir={isRTL ? 'rtl' : 'ltr'}
-            />
-          )
-        }
-        case 'comparison': {
-          const data = diagramData as ComparisonTableData
-          return (
-            <ComparisonTable
-              title={getLocalizedString(data.title, locale)}
-              columns={getLocalizedComparisonColumns(data.columns, locale)}
-              dir={isRTL ? 'rtl' : 'ltr'}
-            />
-          )
-        }
-        case 'flow': {
-          const data = diagramData as FlowChartData
-          return (
-            <FlowChart
-              title={getLocalizedString(data.title, locale)}
-              steps={getLocalizedFlowSteps(data.steps, locale)}
-              layout={data.layout}
-              dir={isRTL ? 'rtl' : 'ltr'}
-            />
-          )
-        }
-        case 'ruling': {
-          const data = diagramData as RulingCardData
-          return (
-            <RulingCard
-              title={getLocalizedString(data.title, locale) || ''}
-              type={data.rulingType}
-              items={getLocalizedRulingItems(data.items, locale)}
-              footer={getLocalizedString(data.footer, locale)}
-              numbered={data.numbered}
-              dir={isRTL ? 'rtl' : 'ltr'}
-            />
-          )
-        }
-        case 'summary': {
-          const data = diagramData as SummaryTableData
-          return (
-            <SummaryTable
-              title={getLocalizedString(data.title, locale)}
-              rows={getLocalizedSummaryRows(data.rows, locale)}
-              dir={isRTL ? 'rtl' : 'ltr'}
-            />
-          )
-        }
-        default:
-          return null
-      }
-    }
-    
-    return (
-      <>
-        {before && renderMarkdown(before)}
-        <div className="my-6">
-          {renderDiagram()}
-        </div>
-        {after && renderWithDiagramMarkers(after)}
-      </>
-    )
-  }
-  
   // Render markdown content
   const renderMarkdown = (markdownContent: string) => (
     <ReactMarkdown
@@ -362,70 +164,9 @@ export function LessonContent({ lesson, courseSlug, className }: LessonContentPr
       </ReactMarkdown>
   )
 
-  // Render content section with potential chain marker and diagram markers
-  const renderContentSection = (sectionContent: string): React.ReactNode => {
-    // Check for chain markers
-    const chainParts = splitForChain(sectionContent)
-    
-    if (chainParts.length > 1) {
-      return (
-        <>
-          {renderWithDiagramMarkers(chainParts[0])}
-          <div className="my-8">
-            <GenerationalChain 
-              data={generationalChainData}
-              locale={locale}
-            />
-          </div>
-          {chainParts[1] && renderWithDiagramMarkers(chainParts[1])}
-        </>
-      )
-    }
-    return renderWithDiagramMarkers(sectionContent)
-  }
-
   return (
     <div className={cn('prose-content', isRTL && 'text-right', className)}>
-      {hasInlineMindMap && mindMapData ? (
-        <>
-          {/* Content before mindmap marker */}
-          {renderContentSection(contentParts[0])}
-          
-          {/* Inline Tree Chart */}
-          <div className="my-8 max-w-full overflow-x-auto">
-            <TreeChart 
-              data={mindMapData}
-              title={mindMapTitle}
-              defaultExpanded={true}
-              locale={locale}
-            />
-          </div>
-          
-          {/* Content after mindmap marker */}
-          {contentParts[1] && renderContentSection(contentParts[1])}
-        </>
-      ) : hasInlineChain || hasDiagramMarker ? (
-        <>
-          {/* Content with chain marker or diagrams */}
-          {renderContentSection(content)}
-        </>
-      ) : (
-        <>
-          {renderMarkdown(content)}
-          
-          {/* Tree Chart at the end of lesson (fallback) */}
-          {mindMapData && (
-            <div className="mt-10 pt-8 border-t border-border max-w-full overflow-x-auto">
-              <TreeChart 
-                data={mindMapData}
-                title={mindMapTitle}
-                defaultExpanded={true}
-                locale={locale}
-              />
-            </div>
-          )}
-        </>
-      )}
+      {renderMarkdown(content)}
     </div>
   )
 }

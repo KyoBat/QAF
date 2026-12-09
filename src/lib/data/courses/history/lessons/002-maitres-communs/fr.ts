@@ -56,10 +56,6 @@ Et l'un des maillons est célèbre entre tous. Al-Bukhārī disait :
 >
 > — rapporté par Abū al-'Abbās as-Sarrāj, dans le *Siyar*, t. 8 p. 114
 
-Explore ces liens dans l'arbre :
-
-<!-- MINDMAP -->
-
 ---
 
 ## 🤝 Quand les Imams Apprennent les uns des Autres

@@ -59,12 +59,6 @@ Et Aḥmad, de son côté : *« Il y a six personnes pour qui je prie à l'aube 
 
 ---
 
-## 🔗 La Chaîne des Générations
-
-<!-- CHAIN -->
-
----
-
 ## 💭 Réflexion
 
 Muḥammad ibn al-Ḥasan pose une question piège ; ash-Shāfi'ī répond par des questions, et l'autre répond honnêtement « le vôtre », trois fois. Adh-Dhahabī, des siècles plus tard, rend à chacun sa part. Trois hommes équitables dans un débat qui aurait pu tourner à la querelle. Dans tes propres discussions, sais-tu dire « sur ce point, c'est toi qui as raison » ?

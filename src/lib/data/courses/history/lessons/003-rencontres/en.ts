@@ -59,12 +59,6 @@ And Aḥmad, for his part: *"There are six people for whom I pray before dawn; o
 
 ---
 
-## 🔗 The Chain of Generations
-
-<!-- CHAIN -->
-
----
-
 ## 💭 Reflection
 
 Muḥammad ibn al-Ḥasan asks a trick question; ash-Shāfi'ī answers with questions, and the other answers honestly "yours", three times. Adh-Dhahabī, centuries later, gives each his due. Three fair-minded men in a debate that could have turned into a quarrel. In your own discussions, can you say "on this point, you are right"?
