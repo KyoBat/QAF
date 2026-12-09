@@ -136,7 +136,7 @@ Ibn as-Salah (*Ma'rifat anwa' 'ulum al-hadith*, p. 73-74) écrit : **« Le tadli
 | **Le tadlis de l'isnad** | **« Rapporter de quelqu'un qu'il a rencontré ce qu'il n'a pas entendu de lui, en laissant croire qu'il l'a entendu ; ou de quelqu'un dont il était contemporain sans l'avoir rencontré, en laissant croire qu'il l'a rencontré et entendu »** |
 | **Le tadlis des maîtres** | **« Rapporter d'un maître un hadith qu'il a entendu de lui, mais en le nommant, en lui donnant une kunya, une filiation ou une description par lesquelles il n'est pas connu, pour qu'on ne le reconnaisse pas »** |
 
-> Ibn Hajar écrit dans la Nukhba, à propos du mudallis : , p. 723**« Il rapporte avec une formule qui peut signifier la rencontre, comme 'an et qala. »**
+> Ibn Hajar écrit dans la Nukhba (p. 723), à propos du mudallis : **« Il rapporte avec une formule qui peut signifier la rencontre, comme 'an et qala. »**
 
 ### 🔷 L'ikhtilat (la confusion)
 

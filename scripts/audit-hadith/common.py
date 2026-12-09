@@ -30,7 +30,18 @@ def load(edition):
     if not os.path.exists(path):
         raise SystemExit(f'Corpus absent : lancez d\'abord fetch_corpus.py ({path})')
     with open(path, encoding='utf-8') as f:
-        return json.load(f)['hadiths']
+        hadiths = json.load(f)['hadiths']
+    for h in hadiths:
+        for (ed, num), (avant, apres) in ERRATA.items():
+            if ed == edition and h.get('hadithnumber') == num:
+                h['text'] = h['text'].replace(avant, apres)
+    return hadiths
+
+
+# Caractères abîmés dans la copie du corpus (« \ufffd »), rétablis d'après les autres versions du hadith.
+ERRATA = {
+    ('ara-bukhari', 4913): ('تَظَاهَرَتَ\ufffd\ufffd', 'تَظَاهَرَتَا'),  # comme al-Bukhārī 4914
+}
 
 
 def muslim_numbers():

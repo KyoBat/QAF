@@ -22,6 +22,13 @@ Le déclencheur `.githooks/pre-push` le lance quand le push touche aux cours, qu
 scripts d'audit, et bloque le push en cas de constat nouveau (`git push --no-verify` pour passer
 outre). Il lui faut le corpus (`fetch_corpus.py`) et la bibliothèque Shamela locale.
 
+Affichage : `crawl_local.py` parcourt toutes les pages d'une version construite en local
+(`npx next build && npx next start -p 3917 &`, puis `python3 scripts/audit-hadith/crawl_local.py
+http://localhost:3917 .`) et relève code HTTP, langue et sens d'écriture, Markdown non rendu
+(gras collé à une lettre…), « undefined », caractère abîmé, liens internes cassés et leçons
+nettement plus courtes dans une langue. Le site en ligne est derrière le contrôle anti-robot de
+Vercel : on parcourt la version locale, construite depuis le même commit.
+
 ## Contrôles un par un
 
 ```bash

@@ -7,7 +7,7 @@ Usage :
 
 Contrôles : align_blocks, align_refs, align_arabic, arabic_text, check_numbers, refs_grades,
 check_verses (fr, en) sur chaque cours ; check_sources (bibliothèque Shamela locale) et musnad
-sur tout le site ; check_quiz sur chaque quiz et chaque examen.
+sur tout le site ; check_quiz sur chaque quiz et chaque examen ; aucun caractère abîmé (« \ufffd ») dans les données.
 Les constats déjà examinés (faux positifs connus, hadiths faibles cités pour expliquer leur
 retrait…) sont dans verifier_connus.txt : seul un constat nouveau fait échouer le contrôle.
 """
@@ -83,7 +83,15 @@ def main():
     ts = taches()
     with ThreadPoolExecutor(max_workers=os.cpu_count() or 4) as ex:
         resultats = list(ex.map(lance, ts))
-    actuels = sorted({c for r in resultats for c in constats(*r)})
+    actuels = {c for r in resultats for c in constats(*r)}
+    for dp, _, fs in os.walk(DATA):
+        for fn in fs:
+            if fn.endswith('.ts'):
+                p = os.path.join(dp, fn)
+                for i, l in enumerate(open(p, encoding='utf-8'), 1):
+                    if '\ufffd' in l:
+                        actuels.add(f'caractères | {os.path.relpath(p, DATA)} : caractère abîmé « \ufffd »')
+    actuels = sorted(actuels)
     if maj:
         with open(CONNUS, 'w', encoding='utf-8') as h:
             h.write('\n'.join(actuels) + '\n')
