@@ -48,7 +48,7 @@ Dans la version qui ouvre le Ṣaḥīḥ d'al-Bukhārī (n° 1), 'Umar précise
 | **'Abd ar-Raḥmān ibn Mahdī** رحمه الله | *« Si j'avais composé un livre classé par chapitres, j'aurais mis le hadith de 'Umar sur les actes et l'intention dans chaque chapitre. »* | Ibn Rajab, *Jāmi' al-'Ulūm wa-l-Ḥikam*, t. 1 p. 61 |
 | **Imam Ahmad** رحمه الله | *« Les fondements de l'Islam reposent sur trois hadiths : celui de 'Umar, "Les actes ne valent que par les intentions", celui de 'Ā'isha, "Quiconque introduit dans notre affaire ce qui n'en fait pas partie, cela est rejeté", et celui d'an-Nu'mān ibn Bashīr, "Le licite est clair et l'illicite est clair". »* | Ibn Rajab, *Jāmi' al-'Ulūm wa-l-Ḥikam*, t. 1 p. 61 |
 | **Imam An-Nawawi** رحمه الله | *« Les musulmans sont unanimes sur la grandeur de ce hadith, l'abondance de ses bénéfices et son authenticité. »* | *Sharḥ Ṣaḥīḥ Muslim*, hadith 1907, t. 13 p. 53 |
-| **Ibn Rajab Al-Hanbali** رحمه الله | Le hadith de 'Ā'isha est **la balance des actes dans leur apparence**, comme le hadith « Les actes ne valent que par les intentions » est **leur balance dans leur intérieur**. | *Jāmi' al-'Ulūm wa-l-Ḥikam*, t. 1 p. 176 |
+| **Ibn Rajab Al-Hanbali** رحمه الله | Le hadith de 'Ā'isha est **comme la balance des actes dans leur apparence**, comme le hadith « Les actes ne valent que par les intentions » est **leur balance dans leur intérieur**. | *Jāmi' al-'Ulūm wa-l-Ḥikam*, t. 1 p. 176 |
 
 ### 📌 Pourquoi ce Hadith est-il si Important ?
 
@@ -254,7 +254,7 @@ Le Prophète ﷺ rapporte qu'Allah a dit :
 
 ### « Que faire si plusieurs intentions se mélangent ? »
 
-Ibn Rajab répond dans *Jāmi' al-'Ulūm wa-l-Ḥikam* (t. 1 p. 79-81) :
+Ibn Rajab répond dans *Jāmi' al-'Ulūm wa-l-Ḥikam* (t. 1 p. 79-82) :
 
 | Cas | Jugement |
 |-----|----------|

@@ -47,7 +47,7 @@ In the version that opens al-Bukhārī's Ṣaḥīḥ (no. 1), 'Umar specifies t
 | **'Abd ar-Raḥmān ibn Mahdī** رحمه الله | *"Had I composed a book arranged by chapters, I would have put the hadith of 'Umar on deeds and intention in every chapter."* | Ibn Rajab, *Jāmi' al-'Ulūm wa-l-Ḥikam*, vol. 1 p. 61 |
 | **Imam Ahmad** رحمه الله | *"The foundations of Islam rest on three hadiths: that of 'Umar, 'Actions are only by intentions', that of 'Ā'isha, 'Whoever introduces into this affair of ours what is not part of it, it is rejected', and that of an-Nu'mān ibn Bashīr, 'The lawful is clear and the unlawful is clear'."* | Ibn Rajab, *Jāmi' al-'Ulūm wa-l-Ḥikam*, vol. 1 p. 61 |
 | **Imam An-Nawawi** رحمه الله | *"The Muslims are unanimous on the greatness of this hadith, the abundance of its benefits and its authenticity."* | *Sharḥ Ṣaḥīḥ Muslim*, hadith 1907, vol. 13 p. 53 |
-| **Ibn Rajab Al-Hanbali** رحمه الله | The hadith of 'Ā'isha is **the scale of deeds in their outward form**, just as the hadith "Actions are only by intentions" is **their scale in their inward reality**. | *Jāmi' al-'Ulūm wa-l-Ḥikam*, vol. 1 p. 176 |
+| **Ibn Rajab Al-Hanbali** رحمه الله | The hadith of 'Ā'isha is **like the scale of deeds in their outward form**, just as the hadith "Actions are only by intentions" is **their scale in their inward reality**. | *Jāmi' al-'Ulūm wa-l-Ḥikam*, vol. 1 p. 176 |
 
 ### 📌 Why is this Hadith so Important?
 
@@ -253,7 +253,7 @@ The Prophet ﷺ reported that Allah said:
 
 ### "What if several intentions are mixed?"
 
-Ibn Rajab answers in *Jāmi' al-'Ulūm wa-l-Ḥikam* (vol. 1 p. 79-81):
+Ibn Rajab answers in *Jāmi' al-'Ulūm wa-l-Ḥikam* (vol. 1 p. 79-82):
 
 | Case | Ruling |
 |------|--------|

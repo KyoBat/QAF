@@ -241,7 +241,7 @@ An-Nawawī lists them in *al-Adhkār* (p. 340). He specifies that there must be 
 | 3️⃣ | **Asking for a religious ruling** | "So-and-so did this to me, does he have the right?" (without naming is more prudent) |
 | 4️⃣ | **Warning** | Someone consults you about a marriage or a partnership: say what he needs to know, no more |
 | 5️⃣ | **The one who openly displays his sin** | Only regarding what he displays |
-| 6️⃣ | **Identifying someone** | By a known nickname, if he cannot be designated otherwise |
+| 6️⃣ | **Identifying someone** | By the nickname he is known by, to identify him and not to belittle him; identifying him otherwise is better when possible |
 
 > ⚠️ An-Nawawī (*al-Adhkār*, p. 341) warns about warning others: *"This is where people often go wrong"*; envy can disguise itself as advice.
 
@@ -334,7 +334,7 @@ Every evening, ask yourself:
 | **Ṣaḥīḥ al-Bukhārī** — no. 10 | Imam al-Bukhārī |
 | **Ṣaḥīḥ Muslim** — no. 40, 2581, 2589 | Imam Muslim |
 | **Fatḥ al-Bārī** (as-Salafiyya ed.) — vol. 1 p. 54 | Ibn Ḥajar al-'Asqalānī |
-| **Al-Adhkār** (Dār al-Fikr ed., al-Arna'ūṭ) — p. 340-341 | Imam an-Nawawī |
+| **Al-Adhkār** (Dār al-Fikr ed., al-Arna'ūṭ) — p. 340-342 | Imam an-Nawawī |
 
 > 💡 **Where do these words come from?** The scholars' words in this lesson were read in the books above, at the volumes and pages given. To go further, study these sources with a teacher: draw close to the scholars and trusted teachers of your town, and put your questions to them. ﴿ So ask the people of the message if you do not know ﴾ [An-Nahl : 43]
 

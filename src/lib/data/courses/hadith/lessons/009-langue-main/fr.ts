@@ -241,7 +241,7 @@ An-Nawawī les énumère dans *al-Adhkār* (p. 340). Il précise qu'il faut un *
 | 3️⃣ | **Demander un avis religieux** | « Untel m'a fait ceci, en a-t-il le droit ? » (sans nommer, c'est plus prudent) |
 | 4️⃣ | **Mettre en garde** | Quelqu'un te consulte pour un mariage ou une association : dis ce qu'il doit savoir, sans plus |
 | 5️⃣ | **Celui qui affiche publiquement son péché** | Seulement pour ce qu'il affiche |
-| 6️⃣ | **Identifier quelqu'un** | Par un surnom connu, si on ne peut le désigner autrement |
+| 6️⃣ | **Identifier quelqu'un** | Par le surnom sous lequel il est connu, pour le désigner et non pour le rabaisser ; le désigner autrement vaut mieux si c'est possible |
 
 > ⚠️ An-Nawawī (*al-Adhkār*, p. 341) avertit à propos de la mise en garde : *« C'est là qu'on se trompe souvent »* ; l'envie peut se déguiser en conseil.
 
@@ -334,7 +334,7 @@ Chaque soir, demande-toi :
 | **Ṣaḥīḥ al-Bukhārī** — n° 10 | Imam al-Bukhārī |
 | **Ṣaḥīḥ Muslim** — n° 40, 2581, 2589 | Imam Muslim |
 | **Fatḥ al-Bārī** (éd. as-Salafiyya) — t. 1 p. 54 | Ibn Ḥajar al-'Asqalānī |
-| **Al-Adhkār** (éd. Dār al-Fikr, taḥqīq al-Arna'ūṭ) — p. 340-341 | Imam an-Nawawī |
+| **Al-Adhkār** (éd. Dār al-Fikr, taḥqīq al-Arna'ūṭ) — p. 340-342 | Imam an-Nawawī |
 
 > 💡 **D'où viennent ces paroles ?** Les paroles de savants de cette leçon ont été lues dans les ouvrages ci-dessus, aux tomes et pages indiqués. Pour aller plus loin, étudie ces sources auprès d'un maître : rapproche-toi des savants et des enseignants de confiance de ta ville, et pose-leur tes questions. ﴿ Demandez donc aux gens du rappel si vous ne savez pas ﴾ [An-Nahl : 43]
 

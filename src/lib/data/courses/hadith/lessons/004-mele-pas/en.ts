@@ -44,7 +44,7 @@ Mu'āwiya wrote to **al-Mughīra ibn Shu'ba**: "Write to me something you heard 
 | Word of the hadith | An-Nawawī's explanation (*Sharḥ Ṣaḥīḥ Muslim*, vol. 12 p. 11) |
 |--------------------|-----------------------------------------------|
 | **قِيلَ وَقَالَ** | *"It is plunging into people's news and recounting what does not concern us of their situations and their doings."* |
-| **كَثْرَةَ السُّؤَالِ** | Three meanings: multiplying hair-splitting questions about rulings, asking people for their possessions, or **questioning someone about his situation and the details of his affairs** |
+| **كَثْرَةَ السُّؤَالِ** | Among the meanings given: multiplying hair-splitting questions about rulings, asking people for their possessions, or **questioning someone about his situation and the details of his affairs** |
 | **إِضَاعَةَ الْمَالِ** | *"Spending it outside its lawful uses and exposing it to loss."* |
 
 ### 📌 Why is this Hadith Fundamental?

@@ -44,7 +44,7 @@ Mu'āwiya écrivit à **al-Mughīra ibn Shu'ba** : « Écris-moi quelque chose q
 | Mot du hadith | Explication d'an-Nawawī (*Sharḥ Ṣaḥīḥ Muslim*, t. 12 p. 11) |
 |---------------|-----------------------------------------------|
 | **قِيلَ وَقَالَ** | *« C'est se plonger dans les nouvelles des gens et raconter ce qui ne nous concerne pas de leurs situations et de leurs faits et gestes. »* |
-| **كَثْرَةَ السُّؤَالِ** | Trois sens : multiplier les questions pointilleuses sur les règles, réclamer aux gens leurs biens, ou **interroger quelqu'un sur sa situation et le détail de ses affaires** |
+| **كَثْرَةَ السُّؤَالِ** | Parmi les sens donnés : multiplier les questions pointilleuses sur les règles, réclamer aux gens leurs biens, ou **interroger quelqu'un sur sa situation et le détail de ses affaires** |
 | **إِضَاعَةَ الْمَالِ** | *« Le dépenser hors de ses usages légitimes et l'exposer à la perte. »* |
 
 ### 📌 Pourquoi ce Hadith est-il Fondamental ?
