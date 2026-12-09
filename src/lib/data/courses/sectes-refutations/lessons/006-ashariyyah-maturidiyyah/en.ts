@@ -31,7 +31,7 @@ He died in Baghdad in 324. Adh-Dhahabī adds: *"A group of Ḥanbalīs and schol
 
 In *al-Ibānah*, al-Ash'arī sets out his creed:
 
-> *"Our word and our religion are to hold fast to the Book of our Lord, the Sunnah of our Prophet ﷺ, and what is reported from the Companions, the Successors and the imams of hadith. We cling to that. And we say what Abū 'Abdillāh Aḥmad ibn Ḥanbal used to say, and we oppose what contradicts his word."*
+> *"Our word and our religion are to hold fast to the Book of our Lord, the Sunnah of our Prophet ﷺ, and what is reported from the Companions, the Successors and the imams of hadith. We cling to that. And we say what Abū 'Abdillāh Aḥmad ibn Ḥanbal used to say (may Allah brighten his face, raise his rank and make his reward abundant), and we oppose what contradicts his word."*
 > — Al-Ash'arī, *al-Ibānah 'an Uṣūl ad-Diyānah*, p. 201
 
 He affirms the attributes as the Qur'an mentions them:
@@ -45,15 +45,13 @@ And he refutes those who explain the establishment over the Throne (*istiwā'*) 
 
 ## 🌙 Al-Māturīdī
 
-Abū Manṣūr al-Māturīdī, a Ḥanafī scholar nicknamed "the imam of guidance", wrote the *Kitāb at-Tawḥīd*, a refutation of the Mu'tazilah (*Bayān Wahm al-Mu'tazilah*) and the *Ta'wīlāt al-Qur'ān* (Ibn Quṭlūbughā, *Tāj at-Tarājim*, p. 249). Like al-Ash'arī, he fought the Mu'tazilah with the weapons of theological reasoning, *kalām*.
+Abū Manṣūr al-Māturīdī, a Ḥanafī scholar nicknamed "the imam of guidance", wrote the *Kitāb at-Tawḥīd*, a refutation of the Mu'tazilah (*Bayān Wahm al-Mu'tazilah*) and the *Ta'wīlāt al-Qur'ān* (Ibn Quṭlūbughā, *Tāj at-Tarājim*, p. 249). Like al-Ash'arī, he wrote against the Mu'tazilah.
 
 ---
 
-## 🔀 What Changed Afterwards
+## 🔀 Two Views on the Attributes
 
-Ash-Shahrastānī, himself an Ash'arī, describes al-Ash'arī's doctrine: he affirmed the two hands and the face as attributes reported by revelation, *"which must be acknowledged as they came"*, inclining to the way of the Salaf who did not interpret them, **"and he also has a view allowing interpretation"** (*al-Milal wa-n-Niḥal*, vol. 1 p. 101). On faith, he defined it as *"assent of the heart, speech of the tongue and deeds of the limbs being its branches"* (same page), which differs from the definition of the Salaf seen in lesson 3.
-
-After him, many theologians of the school chose interpretation. Abū al-Ma'ālī al-Juwaynī, one of the masters of the school, sums it up: *"The paths of the scholars diverged over the apparent texts of the Book and the Sunnah: some chose to interpret them, and applied that to the Qur'an and the authentic hadiths; the imams of the Salaf refrained from interpreting them."* (quoted by adh-Dhahabī, *Siyar*, vol. 18 p. 473)
+Ash-Shahrastānī, himself an Ash'arī, describes al-Ash'arī's doctrine: he affirmed the two hands and the face as attributes reported by revelation, *"which must be acknowledged as they came"*, inclining to the way of the Salaf who did not interpret them, **"and he also has a view allowing interpretation"** (*al-Milal wa-n-Niḥal*, vol. 1 p. 101). On faith, he defined it thus: *"faith is assent of the heart; as for speech of the tongue and deeds of the limbs, they are its branches"* (same page), which differs from the definition of the Salaf seen in lesson 3.
 
 ---
 
@@ -119,7 +117,7 @@ Adh-Dhahabī says he saw four works by al-Ash'arī on the foundations in which h
 
 *Zāhir ibn Aḥmad as-Sarakhsī relates: when al-Ash'arī's death drew near, in my house in Baghdad, he called me and said: "Bear witness that I do not declare anyone of the people of the qiblah a disbeliever, for all of them turn towards one single Worshipped; all of this is only a difference of expressions."*
 
-*Adh-Dhahabī comments: "That is what I hold as religion. And our master Ibn Taymiyyah, at the end of his life, used to say: I do not declare anyone of the community a disbeliever."*
+*Adh-Dhahabī comments: "Something like this is what I hold as religion. And our master Ibn Taymiyyah, at the end of his life, used to say: I do not declare anyone of the community a disbeliever."*
 
 *— Adh-Dhahabī, Siyar A'lām an-Nubalā', vol. 15 p. 88*
 
@@ -127,7 +125,7 @@ Adh-Dhahabī says he saw four works by al-Ash'arī on the foundations in which h
 
 | We acknowledge | We point out |
 |:--|:--|
-| Al-Ash'arī left the Mu'tazilah and refuted them (*Siyar* vol. 15 p. 86) | The interpretation of the attributes chosen by many after him (*Siyar* vol. 18 p. 473) |
+| Al-Ash'arī left the Mu'tazilah and refuted them (*Siyar* vol. 15 p. 86) | A view also allowing interpretation of the attributes (*al-Milal* vol. 1 p. 101) |
 | In al-Ibānah he affirms istiwā' and the hands "without asking how" (p. 214, 410-413) | Faith defined as assent of the heart, deeds being only its branches (*al-Milal* vol. 1 p. 101) |
 | Their great masters acknowledged the superiority of the Qur'an's way (*Siyar* vol. 18 p. 473, vol. 21 p. 501) | From everyone one takes and leaves (*Siyar* vol. 15 p. 86) |
 
@@ -148,10 +146,10 @@ Adh-Dhahabī says he saw four works by al-Ash'arī on the foundations in which h
 | **🕌 THE RETURN** | Al-Ash'arī leaves the Mu'tazilah and refutes them | Siyar vol. 15 p. 85-86 |
 | **📜 AL-IBĀNAH** | The Book, the Sunnah, and the way of Aḥmad | al-Ibānah p. 201, 214, 410-413 |
 | **🌙 AL-MĀTURĪDĪ** | Ḥanafī, author of the Kitāb at-Tawḥīd | Tāj at-Tarājim p. 249 |
-| **🔀 THE EVOLUTION** | Interpretation chosen by many after him | al-Milal vol. 1 p. 101, Siyar vol. 18 p. 473 |
+| **🔀 TWO VIEWS** | The attributes acknowledged as they came, and a view allowing interpretation | al-Milal vol. 1 p. 101 |
 | **💭 THE REGRETS** | Al-Juwaynī regrets kalām; ar-Rāzī concludes in favour of the way of the Qur'an | Tārīkh al-Islām vol. 32 p. 234; Siyar vol. 18 p. 473, vol. 21 p. 501 |
 | **📖 THE SALAF** | Affirming without asking how and without interpretation | Ta-Ha 5, Sad 75, Al-Bukhari 7420, 1145 |
 | **⚖️ JUSTICE** | Declaring none of the people of the qiblah a disbeliever | Siyar vol. 15 p. 88 |
 
-> 💡 **Where do these words come from?** The biographies and the words of al-Ash'arī, al-Juwaynī, ar-Rāzī, adh-Dhahabī and Ibn Taymiyyah were read in adh-Dhahabī's *Siyar A'lām an-Nubalā'* (ar-Risālah ed., Beirut), vol. 15 p. 85-88, vol. 18 p. 473, vol. 21 p. 501; the chain of Ghānim al-Mūshīlī's report in adh-Dhahabī's *Tārīkh al-Islām* ('Umar 'Abd as-Salām Tadmurī ed., Dār al-Kitāb al-'Arabī), vol. 32 p. 234, and Abū Rawḥ al-Armawī's entry in Ibn as-Sam'ānī's *at-Taḥbīr fī al-Mu'jam al-Kabīr* (text of the Shamela library, no. 1694), vol. 2 p. 34; ar-Rāzī's words as Ibn Taymiyyah quotes them from his books in *Dar' Ta'āruḍ al-'Aql wa-n-Naql* (Muḥammad Rashād Sālim ed., Imam Muḥammad ibn Sa'ūd University, 1411/1991), vol. 1 p. 159-160; al-Ash'arī's text in *al-Ibānah 'an Uṣūl ad-Diyānah* (al-'Uṣaymī ed.), p. 201, 214 and 410-413; ash-Shahrastānī's description in *al-Milal wa-n-Niḥal* (Mu'assasat al-Ḥalabī ed.), vol. 1 p. 101; al-Māturīdī's entry in Ibn Quṭlūbughā's *Tāj at-Tarājim* (Muḥammad Khayr Ramaḍān Yūsuf ed.), p. 249. To go further, study these sources with a teacher: draw close to the scholars and trusted teachers of your town, and put your questions to them. ﴿ So ask the people of the message if you do not know ﴾ [An-Nahl : 43]
+> 💡 **Where do these words come from?** The biographies and the words of al-Ash'arī, al-Juwaynī, ar-Rāzī, adh-Dhahabī and Ibn Taymiyyah were read in adh-Dhahabī's *Siyar A'lām an-Nubalā'* (ar-Risālah ed., Beirut), vol. 15 p. 85-88, vol. 18 p. 473, vol. 21 p. 501; the chain of Ghānim al-Mūshīlī's report in adh-Dhahabī's *Tārīkh al-Islām* ('Umar 'Abd as-Salām Tadmurī ed., Dār al-Kitāb al-'Arabī), vol. 32 p. 234, and Abū Rawḥ al-Armawī's entry in Ibn as-Sam'ānī's *at-Taḥbīr fī al-Mu'jam al-Kabīr* (text of the Shamela library, no. 1694), vol. 2 p. 34-35; ar-Rāzī's words as Ibn Taymiyyah quotes them from his books in *Dar' Ta'āruḍ al-'Aql wa-n-Naql* (Muḥammad Rashād Sālim ed., Imam Muḥammad ibn Sa'ūd University, 1411/1991), vol. 1 p. 159-160; al-Ash'arī's text in *al-Ibānah 'an Uṣūl ad-Diyānah* (al-'Uṣaymī ed.), p. 201, 214 and 410-413; ash-Shahrastānī's description in *al-Milal wa-n-Niḥal* (Mu'assasat al-Ḥalabī ed.), vol. 1 p. 101; al-Māturīdī's entry in Ibn Quṭlūbughā's *Tāj at-Tarājim* (Muḥammad Khayr Ramaḍān Yūsuf ed.), p. 249. To go further, study these sources with a teacher: draw close to the scholars and trusted teachers of your town, and put your questions to them. ﴿ So ask the people of the message if you do not know ﴾ [An-Nahl : 43]
 `;

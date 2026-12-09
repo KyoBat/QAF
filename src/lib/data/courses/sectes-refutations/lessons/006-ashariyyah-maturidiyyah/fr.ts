@@ -31,7 +31,7 @@ Il mourut à Bagdad en 324. Adh-Dhahabī ajoute : *« Des Ḥanbalites et des sa
 
 Dans *al-Ibāna*, al-Ash'arī expose sa croyance :
 
-> *« Notre parole et notre religion consistent à nous attacher au Livre de notre Seigneur, à la Sunna de notre Prophète ﷺ, et à ce qui est rapporté des Compagnons, des Successeurs et des imams du hadith. Nous nous y tenons fermement. Et nous disons ce que disait Abū 'Abd Allāh Aḥmad ibn Ḥanbal, et nous nous opposons à ce qui contredit sa parole. »*
+> *« Notre parole et notre religion consistent à nous attacher au Livre de notre Seigneur, à la Sunna de notre Prophète ﷺ, et à ce qui est rapporté des Compagnons, des Successeurs et des imams du hadith. Nous nous y tenons fermement. Et nous disons ce que disait Abū 'Abd Allāh Aḥmad ibn Ḥanbal (qu'Allah illumine son visage, élève son rang et lui accorde une large récompense), et nous nous opposons à ce qui contredit sa parole. »*
 > — Al-Ash'arī, *al-Ibāna 'an Uṣūl ad-Diyāna*, p. 201
 
 Il affirme les attributs tels que le Coran les mentionne :
@@ -45,15 +45,13 @@ Et il réfute ceux qui expliquent l'établissement sur le Trône (*istiwā'*) pa
 
 ## 🌙 Al-Māturīdī
 
-Abū Manṣūr al-Māturīdī, savant hanafite surnommé « l'imam de la guidance », écrivit le *Kitāb at-Tawḥīd*, une réfutation des Mu'tazila (*Bayān Wahm al-Mu'tazila*) et les *Ta'wīlāt al-Qur'ān* (Ibn Quṭlūbughā, *Tāj at-Tarājim*, p. 249). Comme al-Ash'arī, il a combattu les Mu'tazila avec les armes du raisonnement théologique, le *kalām*.
+Abū Manṣūr al-Māturīdī, savant hanafite surnommé « l'imam de la guidance », écrivit le *Kitāb at-Tawḥīd*, une réfutation des Mu'tazila (*Bayān Wahm al-Mu'tazila*) et les *Ta'wīlāt al-Qur'ān* (Ibn Quṭlūbughā, *Tāj at-Tarājim*, p. 249). Comme al-Ash'arī, il a écrit contre les Mu'tazila.
 
 ---
 
-## 🔀 Ce Qui a Changé Ensuite
+## 🔀 Deux Avis sur les Attributs
 
-Ash-Shahrastānī, lui-même ash'arite, décrit la doctrine d'al-Ash'arī : il affirmait les deux mains et le visage comme des attributs rapportés par la révélation, *« qu'il faut reconnaître tels qu'ils sont venus »*, penchant vers la voie des Salaf qui ne les interprétaient pas, **« et il a aussi un avis autorisant l'interprétation »** (*al-Milal wa-n-Niḥal*, t. 1 p. 101). Sur la foi, il la définissait comme *« l'adhésion du cœur, la parole de la langue et les actes des membres en étant les branches »* (même page), ce qui diffère de la définition des Salaf vue dans la leçon 3.
-
-Après lui, beaucoup de théologiens de l'école ont choisi l'interprétation. Abū al-Ma'ālī al-Juwaynī, l'un des maîtres de l'école, le résume : *« Les voies des savants ont divergé au sujet des textes apparents du Livre et de la Sunna : certains ont choisi de les interpréter, et l'ont appliqué au Coran et aux hadiths authentiques ; les imams des Salaf, eux, se sont abstenus de les interpréter. »* (cité par adh-Dhahabī, *Siyar*, t. 18 p. 473)
+Ash-Shahrastānī, lui-même ash'arite, décrit la doctrine d'al-Ash'arī : il affirmait les deux mains et le visage comme des attributs rapportés par la révélation, *« qu'il faut reconnaître tels qu'ils sont venus »*, penchant vers la voie des Salaf qui ne les interprétaient pas, **« et il a aussi un avis autorisant l'interprétation »** (*al-Milal wa-n-Niḥal*, t. 1 p. 101). Sur la foi, il la définissait ainsi : *« la foi, c'est l'adhésion du cœur ; quant à la parole de la langue et aux actes des membres, ce sont ses branches »* (même page), ce qui diffère de la définition des Salaf vue dans la leçon 3.
 
 ---
 
@@ -119,7 +117,7 @@ Adh-Dhahabī dit avoir vu quatre ouvrages d'al-Ash'arī sur les fondements où i
 
 *Zāhir ibn Aḥmad as-Sarakhsī raconte : quand la mort d'al-Ash'arī approcha, dans ma maison à Bagdad, il m'appela et dit : « Sois témoin que je ne déclare mécréant personne parmi les gens de la qibla, car tous se tournent vers un seul Adoré ; tout cela n'est que divergence d'expressions. »*
 
-*Adh-Dhahabī commente : « C'est ce que je tiens pour religion. Et notre maître Ibn Taymiyya, à la fin de sa vie, disait : je ne déclare mécréant personne de la communauté. »*
+*Adh-Dhahabī commente : « C'est quelque chose de semblable que je tiens pour religion. Et notre maître Ibn Taymiyya, à la fin de sa vie, disait : je ne déclare mécréant personne de la communauté. »*
 
 *— Adh-Dhahabī, Siyar A'lām an-Nubalā', t. 15 p. 88*
 
@@ -127,7 +125,7 @@ Adh-Dhahabī dit avoir vu quatre ouvrages d'al-Ash'arī sur les fondements où i
 
 | On reconnaît | On signale |
 |:--|:--|
-| Al-Ash'arī a quitté les Mu'tazila et les a réfutés (*Siyar* t. 15 p. 86) | L'interprétation des attributs choisie par beaucoup après lui (*Siyar* t. 18 p. 473) |
+| Al-Ash'arī a quitté les Mu'tazila et les a réfutés (*Siyar* t. 15 p. 86) | Un avis autorisant aussi l'interprétation des attributs (*al-Milal* t. 1 p. 101) |
 | Dans al-Ibāna il affirme l'istiwā' et les mains « sans comment » (p. 214, 410-413) | La foi définie comme l'adhésion du cœur, les actes n'en étant que les branches (*al-Milal* t. 1 p. 101) |
 | Leurs grands maîtres ont reconnu la supériorité de la voie du Coran (*Siyar* t. 18 p. 473, t. 21 p. 501) | De chacun on prend et on laisse (*Siyar* t. 15 p. 86) |
 
@@ -148,10 +146,10 @@ Adh-Dhahabī dit avoir vu quatre ouvrages d'al-Ash'arī sur les fondements où i
 | **🕌 LE RETOUR** | Al-Ash'arī quitte les Mu'tazila et les réfute | Siyar t. 15 p. 85-86 |
 | **📜 AL-IBĀNA** | Le Livre, la Sunna, et la voie d'Aḥmad | al-Ibāna p. 201, 214, 410-413 |
 | **🌙 AL-MĀTURĪDĪ** | Hanafite, auteur du Kitāb at-Tawḥīd | Tāj at-Tarājim p. 249 |
-| **🔀 L'ÉVOLUTION** | L'interprétation choisie par beaucoup après lui | al-Milal t. 1 p. 101, Siyar t. 18 p. 473 |
+| **🔀 DEUX AVIS** | Les attributs reconnus tels qu'ils sont venus, et un avis autorisant l'interprétation | al-Milal t. 1 p. 101 |
 | **💭 LES REGRETS** | Al-Juwaynī regrette le kalām ; ar-Rāzī conclut à la voie du Coran | Tārīkh al-Islām t. 32 p. 234 ; Siyar t. 18 p. 473, t. 21 p. 501 |
 | **📖 LES SALAF** | Affirmer sans comment ni interprétation | Ta-Ha 5, Sad 75, Al-Bukhari 7420, 1145 |
 | **⚖️ LA JUSTICE** | Ne déclarer mécréant aucun des gens de la qibla | Siyar t. 15 p. 88 |
 
-> 💡 **D'où viennent ces paroles ?** Les biographies et les paroles d'al-Ash'arī, d'al-Juwaynī, d'ar-Rāzī, d'adh-Dhahabī et d'Ibn Taymiyya ont été lues dans *Siyar A'lām an-Nubalā'* d'adh-Dhahabī (éd. ar-Risāla, Beyrouth), t. 15 p. 85-88, t. 18 p. 473, t. 21 p. 501 ; la chaîne du récit de Ghānim al-Mūshīlī dans *Tārīkh al-Islām* d'adh-Dhahabī (éd. 'Umar 'Abd as-Salām Tadmurī, Dār al-Kitāb al-'Arabī), t. 32 p. 234, et la notice d'Abū Rawḥ al-Armawī dans *at-Taḥbīr fī al-Mu'jam al-Kabīr* d'Ibn as-Sam'ānī (texte de la bibliothèque Shamela, n° 1694), t. 2 p. 34 ; les mots d'ar-Rāzī tels qu'Ibn Taymiyya les cite de ses livres dans *Dar' Ta'āruḍ al-'Aql wa-n-Naql* (éd. Muḥammad Rashād Sālim, Université de l'imam Muḥammad ibn Sa'ūd, 1411/1991), t. 1 p. 159-160 ; le texte d'al-Ash'arī dans *al-Ibāna 'an Uṣūl ad-Diyāna* (éd. al-'Uṣaymī), p. 201, 214 et 410-413 ; la description d'ash-Shahrastānī dans *al-Milal wa-n-Niḥal* (éd. Mu'assasat al-Ḥalabī), t. 1 p. 101 ; la notice d'al-Māturīdī dans *Tāj at-Tarājim* d'Ibn Quṭlūbughā (éd. Muḥammad Khayr Ramaḍān Yūsuf), p. 249. Pour aller plus loin, étudie ces sources auprès d'un maître : rapproche-toi des savants et des enseignants de confiance de ta ville, et pose-leur tes questions. ﴿ Demandez donc aux gens du rappel si vous ne savez pas ﴾ [An-Nahl : 43]
+> 💡 **D'où viennent ces paroles ?** Les biographies et les paroles d'al-Ash'arī, d'al-Juwaynī, d'ar-Rāzī, d'adh-Dhahabī et d'Ibn Taymiyya ont été lues dans *Siyar A'lām an-Nubalā'* d'adh-Dhahabī (éd. ar-Risāla, Beyrouth), t. 15 p. 85-88, t. 18 p. 473, t. 21 p. 501 ; la chaîne du récit de Ghānim al-Mūshīlī dans *Tārīkh al-Islām* d'adh-Dhahabī (éd. 'Umar 'Abd as-Salām Tadmurī, Dār al-Kitāb al-'Arabī), t. 32 p. 234, et la notice d'Abū Rawḥ al-Armawī dans *at-Taḥbīr fī al-Mu'jam al-Kabīr* d'Ibn as-Sam'ānī (texte de la bibliothèque Shamela, n° 1694), t. 2 p. 34-35 ; les mots d'ar-Rāzī tels qu'Ibn Taymiyya les cite de ses livres dans *Dar' Ta'āruḍ al-'Aql wa-n-Naql* (éd. Muḥammad Rashād Sālim, Université de l'imam Muḥammad ibn Sa'ūd, 1411/1991), t. 1 p. 159-160 ; le texte d'al-Ash'arī dans *al-Ibāna 'an Uṣūl ad-Diyāna* (éd. al-'Uṣaymī), p. 201, 214 et 410-413 ; la description d'ash-Shahrastānī dans *al-Milal wa-n-Niḥal* (éd. Mu'assasat al-Ḥalabī), t. 1 p. 101 ; la notice d'al-Māturīdī dans *Tāj at-Tarājim* d'Ibn Quṭlūbughā (éd. Muḥammad Khayr Ramaḍān Yūsuf), p. 249. Pour aller plus loin, étudie ces sources auprès d'un maître : rapproche-toi des savants et des enseignants de confiance de ta ville, et pose-leur tes questions. ﴿ Demandez donc aux gens du rappel si vous ne savez pas ﴾ [An-Nahl : 43]
 `;
