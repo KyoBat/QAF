@@ -1,0 +1,25 @@
+#!/usr/bin/env bash
+# Avant un push qui touche aux cours, aux quiz, aux examens ou aux scripts d'audit :
+# lance scripts/audit-hadith/verifier.py (≈ 1 min 30) et bloque le push s'il trouve
+# un constat nouveau. Activé par : git config core.hooksPath .githooks
+# Pour passer outre (déconseillé) : git push --no-verify
+z=0000000000000000000000000000000000000000
+motif='^(src/lib/data/(courses|quizzes|exams)/|scripts/audit-hadith/)'
+touche=0
+while read -r lref lsha rref rsha; do
+  [ "$lsha" = "$z" ] && continue
+  base=""
+  if [ "$rsha" != "$z" ] && git cat-file -e "$rsha" 2>/dev/null; then base=$rsha
+  else base=$(git merge-base "$lsha" origin/main 2>/dev/null); fi
+  if [ -z "$base" ] || git diff --name-only "$base" "$lsha" | grep -qE "$motif"; then touche=1; fi
+done
+[ "$touche" = 0 ] && exit 0
+if git status --porcelain -- src/lib/data/courses src/lib/data/quizzes src/lib/data/exams | grep -q .; then
+  echo "Attention : des leçons, quiz ou examens ont des modifications non commitées ; le contrôle lit les fichiers tels qu'ils sont sur le disque."
+fi
+echo "Contrôle d'authenticité avant le push (≈ 1 min 30)…"
+if ! python3 scripts/audit-hadith/verifier.py; then
+  echo
+  echo "Push bloqué. Pour passer outre (déconseillé) : git push --no-verify"
+  exit 1
+fi

@@ -1,0 +1,447 @@
+arabic_text adia | 001-sabah ar: أَلَمْ تَرَ آيَاتٍ أُنْزِلَتِ اللَّيْلَةَ لَمْ يُرَ مِثْلُهُنَّ قَطُّ: قُلْ أَعُوذُ بِرَبِ
+arabic_text adia | 001-sabah ar: أَنَّ النَّبِيَّ ﷺ كَانَ إِذَا أَوَى إِلَى فِرَاشِهِ كُلَّ لَيْلَةٍ جَمَعَ كَفَّيْهِ، ثُمَ
+arabic_text adia | 002-masaa ar: أَنَّ النَّبِيَّ ﷺ كَانَ إِذَا أَوَى إِلَى فِرَاشِهِ كُلَّ لَيْلَةٍ جَمَعَ كَفَّيْهِ، ثُمَ
+arabic_text adia | 003-nawm ar: أَنَّ النَّبِيَّ ﷺ كَانَ إِذَا أَوَى إِلَى فِرَاشِهِ كُلَّ لَيْلَةٍ جَمَعَ كَفَّيْهِ، ثُمَ
+arabic_text adia | 008-salat-apres ar: أجمع العلماء على استحباب الذكر بعد الصلاة، وجاءت فيه أحاديث كثيرة صحيحة في أنواع منه متعدد
+arabic_text adia | 009-karab ar: لَا إِلَٰهَ إِلَّا اللَّهُ الْعَظِيمُ الْحَلِيمُ، لَا إِلَٰهَ إِلَّا اللَّهُ رَبُّ الْعَرْ
+arabic_text adia | 012-usra ar: إِنَّ أَبَاكُمَا (يعني إبراهيم عليه السلام) كَانَ يُعَوِّذُ بِهَا إِسْمَاعِيلَ وَإِسْحَاقَ
+arabic_text adia | ABSENT : اجمع العلما علي استحباب الذكر بعد الصلاه / وجات فيه احاديث كثيره صحيحه في انواع منه متعدده
+arabic_text adia | ABSENT : ان اباكما يعني ابراهيم عليه السلام كان يعوذ بها اسماعيل واسح
+arabic_text adia | ABSENT : لا اله الا الله رب السماوات ورب الارض ورب العرش الكريم
+arabic_text adia | ABSENT : وقل اعوذ برب الفلق / وقل اعوذ برب الناس
+arabic_text adia | ABSENT : وقل اعوذ برب الناس
+arabic_text hadith | 003-verifier fr: إِنَّ الشَّيْطَانَ لَيَتَمَثَّلُ فِي صُورَةِ الرَّجُلِ، فَيَأْتِي الْقَوْمَ فَيُحَدِّثُهُم
+arabic_text hadith | 003-verifier fr: كَفَى بِالْمَرْءِ كَذِبًا أَنْ يُحَدِّثَ بِكُلِّ مَا سَمِعَ
+arabic_text hadith | ABSENT : ان الشيطان ليتمثل في صوره الرجل / فياتي القوم فيحدثهم بالحديث من الكذب
+arabic_text hadith | ABSENT : كفي بالمر كذبا ان يحدث بكل ما سمع
+arabic_text hajj | 001-introduction ar: الحج واجب كل عام
+arabic_text hajj | 001-introduction ar: العمرة تغني عن الحج
+arabic_text hajj | 002-conditions-obligation ar: حج الصبي لا قيمة له
+arabic_text hajj | 002-conditions-obligation ar: لا محرم لي فلا حج عليّ
+arabic_text hajj | ABSENT : الحج واجب كل عام
+arabic_text hajj | ABSENT : العمره تغني عن الحج
+arabic_text hajj | ABSENT : حج الصبي لا قيمه له
+arabic_text hajj | ABSENT : لا محرم لي فلا حج علي
+arabic_text history | 002-maitres-communs ar: فانظروا عمن تأخذون دينكم
+arabic_text history | 002-maitres-communs fr: إن هذا العلم دين، فانظروا عمن تأخذون دينكم
+arabic_text history | 012-heritage ar: إن هذا العلم دين، فانظروا عمن تأخذون دينكم
+arabic_text history | 019-choisir-madhab fr: إذا وجدتم في كتابي خلاف سنة رسول الله ﷺ فقولوا بسنة رسول الله ﷺ ودعوا ما قلت
+arabic_text history | 019-choisir-madhab fr: إن أخذت برخصة كل عالم اجتمع فيك الشر كله
+arabic_text history | 019-choisir-madhab fr: إنما أنا بشر أخطئ وأصيب، فانظروا في رأيي، فكلما وافق الكتاب والسنة فخذوا به، وكلما لم يواف
+arabic_text history | 019-choisir-madhab fr: فلو أراد الطالب اليوم أن يتمذهب في المغرب لأبي حنيفة، لعسر عليه، كما لو أراد أن يتمذهب لاب
+arabic_text history | 019-choisir-madhab fr: لا تقلد دينك أحدا من هؤلاء، ما جاء عن النبي ﷺ وأصحابه فخذ به
+arabic_text history | 019-choisir-madhab fr: لما أن رحلتهم كانت غالبا إلى الحجاز وهو منتهى سفرهم. والمدينة يومئذ دار العلم
+arabic_text history | 019-choisir-madhab fr: هذا إجماع لا أعلم فيه خلافا
+arabic_text history | 020-vivre-madhab-21e-siecle fr: إن هذا العلم دين، فانظروا عمن تأخذون دينكم
+arabic_text history | 021-au-dela-madhahib-unite fr: إذا ذكر العلماء فمالك النجم
+arabic_text history | 021-au-dela-madhahib-unite fr: الناس في الفقه عيال على أبي حنيفة
+arabic_text history | 021-au-dela-madhahib-unite fr: خرجت من بغداد، فما خلفت بها رجلا أفضل، ولا أعلم، ولا أفقه، ولا أتقى من أحمد بن حنبل
+arabic_text history | 021-au-dela-madhahib-unite fr: ستة أدعو لهم سحرا، أحدهم: الشافعي
+arabic_text history | 022-madhahib-disparus fr: وكذلك اشتهر مذهب الأوزاعي مدة، وتلاشى أصحابه، وتفانوا. وكذلك مذهب سفيان وغيره ممن سمينا، و
+arabic_text history | 022-madhahib-disparus fr: ولا بأس بمذهب داود، وفيه أقوال حسنة، ومتابعة للنصوص، مع أن جماعة من العلماء لا يعتدون بخلا
+arabic_text history | 022-madhahib-disparus fr: ووقف التقليد في الأمصار عند هؤلاء الأربعة ودرس المقلدون لمن سواهم
+arabic_text history | 023-madhab-jafari fr: ولدني أبو بكر الصديق مرتين
+arabic_text history | 023-madhab-jafari fr: يا سالم، أيسب الرجل جده؟ أبو بكر جدي، لا نالتني شفاعة محمد ﷺ يوم القيامة إن لم أكن أتولاهم
+arabic_text history | 023-madhab-jafari fr: يا سالم، تولهما، وابرأ من عدوهما، فإنهما كانا إمامي هدى
+arabic_text history | ABSENT : اذا ذكر العلما فمالك النجم
+arabic_text history | ABSENT : اذا وجدتم في كتابي خلاف سنه رسول الله فقولوا بسنه رسول الله
+arabic_text history | ABSENT : الناس في الفقه عيال علي ابي حنيفه
+arabic_text history | ABSENT : ان اخذت برخصه كل عالم اجتمع فيك الشر كله
+arabic_text history | ABSENT : ان هذا العلم دين / فانظروا عمن تاخذون دينكم
+arabic_text history | ABSENT : انما انا بشر اخط واصيب / فانظروا في رايي / فكلما وافق الكتاب والسنه فخذوا به / وكلما لم يوافق الكتاب والسنه فاتركوه
+arabic_text history | ABSENT : ايسب الرجل جده / ابو بكر جدي / لا نالتني شفاعه محمد يوم القيامه ان لم اكن اتولاهما / وابرا من عدوهما
+arabic_text history | ABSENT : خرجت من بغداد / فما خلفت بها رجلا افضل / ولا اتقي من احمد بن حنبل
+arabic_text history | ABSENT : سته ادعو لهم سحرا
+arabic_text history | ABSENT : فانظروا عمن تاخذون دينكم
+arabic_text history | ABSENT : فلو اراد الطالب اليوم ان يتمذهب في المغرب لابي حنيفه / كما لو اراد ان يتمذهب لابن حنبل ببخاري وسمرقند
+arabic_text history | ABSENT : لا تقلد دينك احدا من هلا / ما جا عن النبي واصحابه فخذ به
+arabic_text history | ABSENT : لما ان رحلتهم كانت غالبا الي الحجاز وهو منتهي سفرهم / والمدينه يومذ دار العلم
+arabic_text history | ABSENT : هذا اجماع لا اعلم فيه خلافا
+arabic_text history | ABSENT : وابرا من عدوهما / فانهما كانا امامي هدي
+arabic_text history | ABSENT : وكذلك اشتهر مذهب الاوزاعي مده / وكذلك مذهب سفيان وغيره ممن سمينا / ولم يبق اليوم الا هذه المذاهب الاربعه
+arabic_text history | ABSENT : ولا باس بمذهب داود / وفيه اقوال حسنه / مع ان جماعه من العلما لا يعتدون بخلافه / وله شذوذ في مسال شانت مذهبه
+arabic_text history | ABSENT : ولدني ابو بكر الصديق مرتين
+arabic_text history | ABSENT : ووقف التقليد في الامصار عند هلا الاربعه ودرس المقلدون لمن سو
+arabic_text history-heroines | 001-khadija fr: أَفْضَلُ نِسَاءِ أَهْلِ الْجَنَّةِ: خَدِيجَةُ بِنْتُ خُوَيْلِدٍ، وَفَاطِمَةُ بِنْتُ مُحَمَ
+arabic_text history-heroines | 001-khadija fr: مَا أَبْدَلَنِي اللَّهُ عَزَّ وَجَلَّ خَيْرًا مِنْهَا، قَدْ آمَنَتْ بِي إِذْ كَفَرَ بِي ال
+arabic_text history-heroines | 004-martyres-opprimees ar: أبشروا آل عمار، وآل ياسر
+arabic_text history-heroines | 004-martyres-opprimees ar: اللهم اغفر لآل ياسر
+arabic_text history-heroines | ABSENT : ابشروا ال عمار
+arabic_text history-heroines | ABSENT : افضل نسا اهل الجنه / واسيه بنت مزاحم امراه فرعون / ومريم ابنه عمران
+arabic_text history-heroines | ABSENT : اللهم اغفر لال ياسر
+arabic_text history-heroines | ABSENT : ما ابدلني الله عز وجل خيرا منها / قد امنت بي اذ كفر بي الناس / وصدقتني اذ كذبني الناس / وواستني بمالها اذ حرمني الناس / ورزقني الله عز وجل ولدها اذ حرمني اولاد النسا
+arabic_text mustalah-hadith | 001-introduction ar: مَنْ حَدَّثَ عَنِّي بِحَدِيثٍ يُرَى أَنَّهُ كَذِبٌ فَهُوَ أَحَدُ الْكَاذِبِينَ
+arabic_text mustalah-hadith | 005-verification ar: كَفَى بِالْمَرْءِ كَذِبًا أَنْ يُحَدِّثَ بِكُلِّ مَا سَمِعَ
+arabic_text mustalah-hadith | 006-mawdu ar: كَفَى بِالْمَرْءِ كَذِبًا أَنْ يُحَدِّثَ بِكُلِّ مَا سَمِعَ
+arabic_text mustalah-hadith | 006-mawdu ar: مَنْ حَدَّثَ عَنِّي بِحَدِيثٍ يُرَى أَنَّهُ كَذِبٌ فَهُوَ أَحَدُ الْكَاذِبِينَ
+arabic_text mustalah-hadith | ABSENT : كفي بالمر كذبا ان يحدث بكل ما سمع
+arabic_text mustalah-hadith | ABSENT : من حدث عني بحديث يري انه كذب فهو احد الكاذبين
+arabic_text seerah-module-1 | 003-enfance-jeunesse ar: فَمَا أُحِبُّ أَنَّ لِي حُمْرَ النَّعَمِ، وَأَنِّي أَنْكُثُهُ
+arabic_text seerah-module-1 | 003-enfance-jeunesse fr: شَهِدْتُ حِلْفَ الْمُطَيَّبِينَ مَعَ عُمُومَتِي وَأَنَا غُلامٌ، فَمَا أُحِبُّ أَنَّ لِي حُ
+arabic_text seerah-module-1 | 004-jeune-homme-veridique fr: فَجَاءَ النَّبِيُّ ﷺ فَقَالُوا: أَتَاكُمُ الْأَمِينُ، فَقَالُوا لَهُ، فَوَضَعَهُ فِي ثَوْب
+arabic_text seerah-module-1 | ABSENT : شهدت حلف المطيبين مع عمومتي وانا غلام / فما احب ان لي حمر النعم
+arabic_text seerah-module-1 | ABSENT : فجا النبي فقالوا / فوضعه في ثوب / ثم دعا بطونهم فاخذوا بنواحيه معه
+arabic_text seerah-module-1 | ABSENT : فما احب ان لي حمر النعم
+arabic_text seerah-module-2 | 009-persecution fr: أَيُّهَا الْمَلِكُ، كُنَّا قَوْمًا أَهْلَ جَاهِلِيَّةٍ نَعْبُدُ الْأَصْنَامَ، وَنَأْكُلُ ا
+arabic_text seerah-module-2 | ABSENT : كنا قوما اهل جاهليه نعبد الاصنام / وناكل الميته وناتي الفواحش / ونسي الجوار ياكل القوي منا الضعيف / فكنا علي ذلك حتي بعث الله الينا رسولا منا نعرف نسبه / فدعانا الي الله لنوحده / ونخلع ما كنا نحن نعبد وابانا من دونه من الحجاره والاوثان / وامرنا بصدق الحديث
+arabic_text seerah-module-3 | 016-bataille-badr fr: كَانَ نَاسٌ مِنَ الْأَسْرَى يَوْمَ بَدْرٍ لَمْ يَكُنْ لَهُمْ فِدَاءٌ، فَجَعَلَ رَسُولُ الل
+arabic_text seerah-module-3 | 021-lettres-rois ar: مزّق الله ملكه
+arabic_text seerah-module-3 | 022-conquete-mecque ar: اذهبوا فأنتم الطلقاء
+arabic_text seerah-module-3 | ABSENT : اذهبوا فانتم الطلقا
+arabic_text seerah-module-3 | ABSENT : كان ناس من الاسري يوم بدر لم يكن لهم فدا / فجعل رسول الله فداهم ان يعلموا اولاد الانصار الكتابه
+arabic_text seerah-module-3 | ABSENT : مزق الله ملكه
+arabic_text seerah-module-4 | 025-pelerinage-adieu fr: أَلَا إِنَّ رَبَّكُمْ وَاحِدٌ، وَإِنَّ أَبَاكُمْ وَاحِدٌ، أَلَا لَا فَضْلَ لِعَرَبِيٍّ عَل
+arabic_text seerah-module-4 | ABSENT : الا ان ربكم واحد / وان اباكم واحد / الا لا فضل لعربي علي عجمي / ولا لعجمي علي عربي / ولا احمر علي اسود / ولا اسود علي احمر
+arabic_text siyam | 001-introduction ar: الصيام ركن يقيمه ملايين المسلمين كل عام في كل الظروف. وما يجمع المسلم الجديد بالمسلم منذ و
+arabic_text siyam | 002-conditions-obligation ar: شروط وجوب الصيام تكشف حكمة الشريعة ورحمتها: فالله لا يكلّف إلا ما يُطاق؛ المسلم الجديد يبد
+arabic_text siyam | 003-piliers-validite ar: أركان الصيام وشروط صحته سياج يحمي عبادتنا: النية تربط القلب بالله، والإمساك يضبط الجسد، وم
+arabic_text siyam | 004-mufattirat ar: معرفة المفطرات حفظٌ لهذه العبادة النفيسة. والشريعة تفرّق بين الخطأ الصادق والفعل المتعمَّد
+arabic_text siyam | 005-actes-permis ar: يريد الله بنا اليسر. وما يُباح للصائم يدل على أن الإسلام دين توازن: يعتني المرء بصحته ونظا
+arabic_text siyam | 010-zakat-fitr-eid ar: الشق والفتح والابتداء
+arabic_text siyam | ABSENT : اركان الصيام وشروط صحته سياج يحمي عبادتنا / النيه تربط القلب بالله / والامساك يضبط الجسد / ومراعاه الوقت ترسخنا في الطاعه / وحتي اخطانا الصادقه تشملها رحمه الله
+arabic_text siyam | ABSENT : الشق والفتح والابتدا
+arabic_text siyam | ABSENT : الصيام ركن يقيمه ملايين المسلمين كل عام في كل الظروف / وما يجمع المسلم الجديد بالمسلم منذ ولادته / هو النيه الصادقه لابتغا مرضاه الله وتزكيه النفس
+arabic_text siyam | ABSENT : شروط وجوب الصيام تكشف حكمه الشريعه ورحمتها / فالله لا يكلف الا ما يطاق / المسلم الجديد يبدا حياته طاهرا / والصبي يتعلم تدريجيا / والشيخ يجد بديلا كريما
+arabic_text siyam | ABSENT : معرفه المفطرات حفظ لهذه العباده النفيسه / والشريعه تفرق بين الخطا الصادق والفعل المتعمد / وبين ما يصل الي الجوف وما لا يصل / وليست هذه الدقه تشددا / بل رحمه تبين الامور
+arabic_text siyam | ABSENT : يريد الله بنا اليسر / وما يباح للصام يدل علي ان الاسلام دين توازن / يعتني المر بصحته ونظافته ومسولياته مع حفظ صومه / وليست التقوي حرمانا مفرطا
+arabic_text usul-al-fiqh | 001-introduction fr: الأصل ما بني عليه غيره
+arabic_text usul-al-fiqh | 001-introduction fr: الفقه معرفة الأحكام الشرعية التي طريقها الاجتهاد
+arabic_text usul-al-fiqh | 001-introduction fr: مثل الذي يطلب العلم بلا حجة كمثل حاطب ليل يحمل حزمة حطب وفيه أفعى تلدغه وهو لا يدري
+arabic_text usul-al-fiqh | 001-introduction fr: والفرع ما يبنى على غيره
+arabic_text usul-al-fiqh | 001-introduction fr: وعلم أصول الفقه طرقه على سبيل الإجمال وكيفية الاستدلال بها
+arabic_text usul-al-fiqh | 002-quran fr: ليس لأحد أبدا أن يقول في شيء حل ولا حرم إلا من جهة العلم، وجهة العلم الخبر في الكتاب أو ال
+arabic_text usul-al-fiqh | 002-quran fr: ما نقل إلينا بين دفتي المصحف نقلا متواترا
+arabic_text usul-al-fiqh | 003-sunnah fr: أَمَّا الْحَدِيثُ الصَّحِيحُ : فَهُوَ الْحَدِيثُ الْمُسْنَدُ الَّذِي يَتَّصِلُ إِسْنَادُهُ
+arabic_text usul-al-fiqh | 003-sunnah fr: وإقرار صاحب الشريعة على القول الصادر من أحد هو قول صاحب الشريعة، وإقراره على الفعل كفعله
+arabic_text usul-al-fiqh | 004-ijma fr: بَابُ قَوْلِ النَّبِيِّ ﷺ : لَا تَزَالُ طَائِفَةٌ مِنْ أُمَّتِي ظَاهِرِينَ عَلَى الْحَقِّ…
+arabic_text usul-al-fiqh | 004-ijma fr: مثل الصلوات الخمس، وأن لله على الناس صوم شهر رمضان، وحج البيت إذا استطاعوه، وزكاة في أموال
+arabic_text usul-al-fiqh | 004-ijma fr: وأما الإجماع فهو اتفاق علماء العصر على حكم الحادثة
+arabic_text usul-al-fiqh | 004-ijma fr: ولا ينسب إلى ساكت قول قائل ولا عمل عامل، وإنما ينسب إلى قوله وعمله
+arabic_text usul-al-fiqh | 004-ijma fr: ومن قال بما تقول به جماعة المسلمين فقد لزم جماعتهم، ومن خالف ما تقول به جماعة المسلمين فقد
+arabic_text usul-al-fiqh | 005-qiyas fr: هما اسمان لمعنى واحد
+arabic_text usul-al-fiqh | 005-qiyas fr: وأما القياس فهو رد الفرع إلى الأصل بعلة تجمعهما في الحكم
+arabic_text usul-al-fiqh | 005-qiyas fr: والعلة هي الجالبة للحكم
+arabic_text usul-al-fiqh | 006-maslaha fr: ومجموع الضروريات خمسة، وهي : حفظ الدين، والنفس، والنسل، والمال، والعقل
+arabic_text usul-al-fiqh | 006-maslaha fr: وهذه الفتيا باطلة، لأن العلماء بين قائلين : قائل بالتخيير، وقائل بالترتيب فيقدم العتق على
+arabic_text usul-al-fiqh | 007-istihsan fr: الاستحسان في مذهب مالك : الأخذ بمصلحة جزئية في مقابلة دليل كلي
+arabic_text usul-al-fiqh | 007-istihsan fr: كان حلال الله وحرامه أولى أن لا يقال فيهما بالتعسف والاستحسان، وإنما الاستحسان تلذذ
+arabic_text usul-al-fiqh | 008-urf-sadd fr: اعلم أن الذريعة كما يجب سدها يجب فتحها، وتكره وتندب وتباح
+arabic_text usul-al-fiqh | 008-urf-sadd fr: اعْلَمْ أَنَّ اعْتِبَارَ الْعَادَةِ وَالْعُرْفِ رُجِعَ إلَيْهِ فِي الْفِقْهِ، فِي مَسَائِل
+arabic_text usul-al-fiqh | 008-urf-sadd fr: سد الذرائع، ومعناه حسم مادة وسائل الفساد دفعا لها
+arabic_text usul-al-fiqh | 009-ahkam fr: وحده في الشرع : مأمور لا يلحق بتركه ذم من حيث تركه من غير حاجة إلى بدل. وقيل : هو ما في فع
+arabic_text usul-al-fiqh | 010-ijtihad fr: وأما الاجتهاد فهو بذل الوسع في بلوغ الغرض
+arabic_text usul-al-fiqh | 011-taqlid fr: إذا وجدتم في كتابي خلاف سنة رسول الله ﷺ فقولوا بسنة رسول الله ﷺ ودعوا ما قلت
+arabic_text usul-al-fiqh | 011-taqlid fr: إنما أنا بشر أخطئ وأصيب، فانظروا في رأيي، فكلما وافق الكتاب والسنة فخذوا به، وكلما لم يواف
+arabic_text usul-al-fiqh | 011-taqlid fr: التقليد قبول قول القائل بلا حجة
+arabic_text usul-al-fiqh | 011-taqlid fr: التقليد معناه في الشرع الرجوع إلى قول لا حجة لقائله عليه… والاتباع ما ثبت عليه حجة
+arabic_text usul-al-fiqh | 011-taqlid fr: لا تقلد دينك أحدا من هؤلاء، ما جاء عن النبي ﷺ وأصحابه فخذ به
+arabic_text usul-al-fiqh | 011-taqlid fr: ومن شروط المستفتي أن يكون من أهل التقليد، وليس للعالم أن يقلد
+arabic_text usul-al-fiqh | 012-qawaid fr: الضروريات تبيح المحظورات بشرط عدم نقصانها عنها
+arabic_text usul-al-fiqh | ABSENT : اذا وجدتم في كتابي خلاف سنه رسول الله فقولوا بسنه رسول الله
+arabic_text usul-al-fiqh | ABSENT : اعلم ان اعتبار العاده والعرف رجع اليه في الفقه / في مسال لا تعد كثره
+arabic_text usul-al-fiqh | ABSENT : اعلم ان الذريعه كما يجب سدها يجب فتحها / وتكره وتندب وتباح
+arabic_text usul-al-fiqh | ABSENT : الاستحسان في مذهب مالك / الاخذ بمصلحه جزيه في مقابله دليل كلي
+arabic_text usul-al-fiqh | ABSENT : الاصل ما بني عليه غيره
+arabic_text usul-al-fiqh | ABSENT : التقليد قبول قول القال بلا حجه
+arabic_text usul-al-fiqh | ABSENT : التقليد معناه في الشرع الرجوع الي قول لا حجه لقاله عليه / والاتباع ما ثبت عليه حجه
+arabic_text usul-al-fiqh | ABSENT : الضروريات تبيح المحظورات بشرط عدم نقصانها عنها
+arabic_text usul-al-fiqh | ABSENT : الفقه معرفه الاحكام الشرعيه التي طريقها الاجتهاد
+arabic_text usul-al-fiqh | ABSENT : اما الحديث الصحيح / فهو الحديث المسند الذي يتصل اسناده بنقل العدل الضابط عن العد / ولا يكون شاذا
+arabic_text usul-al-fiqh | ABSENT : انما انا بشر اخط واصيب / فانظروا في رايي / فكلما وافق الكتاب والسنه فخذوا به / وكلما لم يوافق الكتاب والسنه فاتركوه
+arabic_text usul-al-fiqh | ABSENT : باب قول النبي / وهم اهل العلم
+arabic_text usul-al-fiqh | ABSENT : كان حلال الله وحرامه اولي ان لا يقال فيهما بالتعسف والاستحسا / وانما الاستحسان تلذذ
+arabic_text usul-al-fiqh | ABSENT : لا تقلد دينك احدا من هلا / ما جا عن النبي واصحابه فخذ به
+arabic_text usul-al-fiqh | ABSENT : ليس لاحد ابدا ان يقول في شي حل ولا حرم الا من جهه العلم / وجهه العلم الخبر في الكتاب او السنه او الاجماع او القياس
+arabic_text usul-al-fiqh | ABSENT : ما نقل الينا بين دفتي المصحف نقلا متواترا
+arabic_text usul-al-fiqh | ABSENT : مثل الذي يطلب العلم بلا حجه كمثل حاطب ليل يحمل حزمه حطب وفيه
+arabic_text usul-al-fiqh | ABSENT : هما اسمان لمعني واحد
+arabic_text usul-al-fiqh | ABSENT : واقرار صاحب الشريعه علي القول الصادر من احد هو قول صاحب الشر / واقراره علي الفعل كفعله
+arabic_text usul-al-fiqh | ABSENT : والعله هي الجالبه للحكم
+arabic_text usul-al-fiqh | ABSENT : والفرع ما يبني علي غيره
+arabic_text usul-al-fiqh | ABSENT : واما الاجتهاد فهو بذل الوسع في بلوغ الغرض
+arabic_text usul-al-fiqh | ABSENT : واما الاجماع فهو اتفاق علما العصر علي حكم الحادثه
+arabic_text usul-al-fiqh | ABSENT : واما القياس فهو رد الفرع الي الاصل بعله تجمعهما في الحكم
+arabic_text usul-al-fiqh | ABSENT : وان لله علي الناس صوم شهر رمضان / وحج البيت اذا استطاعوه / وزكاه في اموالهم / وانه حرم عليهم الزنا والقتل والسرقه والخمر
+arabic_text usul-al-fiqh | ABSENT : وحده في الشرع / مامور لا يلحق بتركه ذم من حيث تركه من غير حاجه الي بدل / هو ما في فعله ثواب / ولا عقاب في تركه
+arabic_text usul-al-fiqh | ABSENT : وعلم اصول الفقه طرقه علي سبيل الاجمال وكيفيه الاستدلال بها
+arabic_text usul-al-fiqh | ABSENT : ولا ينسب الي ساكت قول قال ولا عمل عامل / وانما ينسب الي قوله وعمله
+arabic_text usul-al-fiqh | ABSENT : ومجموع الضروريات خمسه
+arabic_text usul-al-fiqh | ABSENT : ومعناه حسم ماده وسال الفساد دفعا لها
+arabic_text usul-al-fiqh | ABSENT : ومن شروط المستفتي ان يكون من اهل التقليد / وليس للعالم ان يقلد
+arabic_text usul-al-fiqh | ABSENT : ومن قال بما تقول به جماعه المسلمين فقد لزم جماعتهم / ومن خالف ما تقول به جماعه المسلمين فقد خالف جماعتهم التي امر / وانما تكون الغفله في الفرقه / فاما الجماعه فلا يمكن فيها كافه غفله عن معني كتاب ولا سنه ول
+arabic_text usul-al-fiqh | ABSENT : وهذه الفتيا باطله / لان العلما بين قالين / وقال بالترتيب فيقدم العتق علي الصيام / فتقديم الصيام بالنسبه الي الغني لا قال به
+check_quiz exams/aqeedah/exam-aqeedah-final.ts | (rien)
+check_quiz exams/aqeedah/exam-aqeedah-final.ts | --- degrés (refs_grades) ---
+check_quiz exams/aqeedah/exam-aqeedah-final.ts | 65 questions, 42 remarque(s)
+check_quiz exams/aqeedah/exam-aqeedah-final.ts | aqeedah-akhira-003
+check_quiz exams/aqeedah/exam-aqeedah-final.ts | aqeedah-akhira-004
+check_quiz exams/aqeedah/exam-aqeedah-final.ts | aqeedah-asma-001
+check_quiz exams/aqeedah/exam-aqeedah-final.ts | aqeedah-asma-003
+check_quiz exams/aqeedah/exam-aqeedah-final.ts | aqeedah-asma-004
+check_quiz exams/aqeedah/exam-aqeedah-final.ts | aqeedah-eschatologie-004
+check_quiz exams/aqeedah/exam-aqeedah-final.ts | aqeedah-iman-003
+check_quiz exams/aqeedah/exam-aqeedah-final.ts | aqeedah-iman-004
+check_quiz exams/aqeedah/exam-aqeedah-final.ts | aqeedah-iman-005
+check_quiz exams/aqeedah/exam-aqeedah-final.ts | aqeedah-kutub-001
+check_quiz exams/aqeedah/exam-aqeedah-final.ts | aqeedah-kutub-002
+check_quiz exams/aqeedah/exam-aqeedah-final.ts | aqeedah-kutub-003
+check_quiz exams/aqeedah/exam-aqeedah-final.ts | aqeedah-kutub-004
+check_quiz exams/aqeedah/exam-aqeedah-final.ts | aqeedah-malaika-001
+check_quiz exams/aqeedah/exam-aqeedah-final.ts | aqeedah-malaika-002
+check_quiz exams/aqeedah/exam-aqeedah-final.ts | aqeedah-moderne-001
+check_quiz exams/aqeedah/exam-aqeedah-final.ts | aqeedah-moderne-002
+check_quiz exams/aqeedah/exam-aqeedah-final.ts | aqeedah-moderne-004
+check_quiz exams/aqeedah/exam-aqeedah-final.ts | aqeedah-moderne-005
+check_quiz exams/aqeedah/exam-aqeedah-final.ts | aqeedah-moderne-006
+check_quiz exams/aqeedah/exam-aqeedah-final.ts | aqeedah-moderne-007
+check_quiz exams/aqeedah/exam-aqeedah-final.ts | aqeedah-nubuwwah-001
+check_quiz exams/aqeedah/exam-aqeedah-final.ts | aqeedah-nubuwwah-002
+check_quiz exams/aqeedah/exam-aqeedah-final.ts | aqeedah-nubuwwah-003
+check_quiz exams/aqeedah/exam-aqeedah-final.ts | aqeedah-nubuwwah-004
+check_quiz exams/aqeedah/exam-aqeedah-final.ts | aqeedah-qadar-001
+check_quiz exams/aqeedah/exam-aqeedah-final.ts | aqeedah-qadar-002
+check_quiz exams/aqeedah/exam-aqeedah-final.ts | aqeedah-qadar-003
+check_quiz exams/aqeedah/exam-aqeedah-final.ts | aqeedah-qadar-004
+check_quiz exams/aqeedah/exam-aqeedah-final.ts | aqeedah-sectes-002
+check_quiz exams/aqeedah/exam-aqeedah-final.ts | aqeedah-sectes-004
+check_quiz exams/aqeedah/exam-aqeedah-final.ts | aqeedah-sectes-006
+check_quiz exams/aqeedah/exam-aqeedah-final.ts | aqeedah-soufisme-001
+check_quiz exams/aqeedah/exam-aqeedah-final.ts | aqeedah-soufisme-003
+check_quiz exams/aqeedah/exam-aqeedah-final.ts | aqeedah-soufisme-004
+check_quiz exams/aqeedah/exam-aqeedah-final.ts | aqeedah-soufisme-005
+check_quiz exams/aqeedah/exam-aqeedah-final.ts | aqeedah-takfir-001
+check_quiz exams/aqeedah/exam-aqeedah-final.ts | aqeedah-takfir-003
+check_quiz exams/aqeedah/exam-aqeedah-final.ts | aqeedah-tawhid-002
+check_quiz exams/aqeedah/exam-aqeedah-final.ts | aqeedah-tawhid-003
+check_quiz exams/aqeedah/exam-aqeedah-final.ts | aqeedah-tawhid-004
+check_quiz exams/aqeedah/exam-aqeedah-final.ts | aqeedah-tawhid-005
+check_quiz exams/aqeedah/exam-aqeedah-final.ts | références différentes : fr ['abudawud 1479', 'bukhari 4920', 'tirmidhi 2969'] / ar ['Q35:14', 'Q72:18', 'abudawud 1479', 'bukhari 4920', 'tirmidhi 2969'] / en ['abudawud 1479', 'bukhari 4920', 'tirmidhi 2969']
+check_quiz exams/aqeedah/exam-aqeedah-final.ts | références différentes : fr ['abudawud 4728'] / ar ['Q4:58', 'abudawud 4728'] / en ['abudawud 4728']
+check_quiz exams/aqeedah/exam-aqeedah-final.ts | références différentes : fr ['bukhari 1010', 'bukhari 1013', 'bukhari 2272', 'muslim 2542'] / ar ['Q3:16', 'Q3:53', 'Q7:180', 'bukhari 1010', 'bukhari 1013', 'bukhari 2272', 'muslim 2542'] / en ['bukhari 1010', 'bukhari 1013', 'bukhari 2272', 'muslim 2542']
+check_quiz exams/aqeedah/exam-aqeedah-final.ts | références différentes : fr ['bukhari 2736', 'muslim 2677'] / ar ['Q7:180', 'bukhari 2736', 'muslim 2677'] / en ['bukhari 2736', 'muslim 2677']
+check_quiz exams/aqeedah/exam-aqeedah-final.ts | références différentes : fr ['bukhari 3'] / ar ['Q2:97', 'bukhari 3'] / en ['bukhari 3']
+check_quiz exams/aqeedah/exam-aqeedah-final.ts | références différentes : fr ['bukhari 3045', 'bukhari 3805', 'bukhari 5762'] / ar ['Q10:63', 'Q18:25', 'Q3:37', 'bukhari 3045', 'bukhari 3805', 'bukhari 5762'] / en ['bukhari 3045', 'bukhari 3805', 'bukhari 5762']
+check_quiz exams/aqeedah/exam-aqeedah-final.ts | références différentes : fr ['bukhari 3050', 'bukhari 4023', 'bukhari 4854'] / ar ['Q52:35-36', 'bukhari 3050', 'bukhari 4023', 'bukhari 4854'] / en ['bukhari 3050', 'bukhari 4023', 'bukhari 4854']
+check_quiz exams/aqeedah/exam-aqeedah-final.ts | références différentes : fr ['bukhari 3232'] / ar ['Q21:20', 'Q35:1', 'Q43:19', 'Q66:6', 'bukhari 3232'] / en ['bukhari 3232']
+check_quiz exams/aqeedah/exam-aqeedah-final.ts | références différentes : fr ['bukhari 3244'] / ar ['Q75:22-23', 'bukhari 3244'] / en ['bukhari 3244']
+check_quiz exams/aqeedah/exam-aqeedah-final.ts | références différentes : fr ['bukhari 3455', 'bukhari 3535'] / ar ['Q33:40', 'bukhari 3455', 'bukhari 3535'] / en ['bukhari 3455', 'bukhari 3535']
+check_quiz exams/aqeedah/exam-aqeedah-final.ts | références différentes : fr ['bukhari 3481', 'ibnmajah 2045', 'muslim 126', 'tirmidhi 1423'] / ar ['Q16:106', 'Q17:15', 'bukhari 3481', 'ibnmajah 2045', 'muslim 126', 'tirmidhi 1423'] / en ['bukhari 3481', 'ibnmajah 2045', 'muslim 126', 'tirmidhi 1423']
+check_quiz exams/aqeedah/exam-aqeedah-final.ts | références différentes : fr ['bukhari 435'] / ar ['Q72:18', 'bukhari 435'] / en ['bukhari 435']
+check_quiz exams/aqeedah/exam-aqeedah-final.ts | références différentes : fr ['bukhari 4477', 'muslim 86'] / ar ['Q31:13', 'bukhari 4477', 'muslim 86'] / en ['bukhari 4477', 'muslim 86']
+check_quiz exams/aqeedah/exam-aqeedah-final.ts | références différentes : fr ['bukhari 4485'] / ar ['Q2:79', 'Q4:46', 'bukhari 4485'] / en ['bukhari 4485']
+check_quiz exams/aqeedah/exam-aqeedah-final.ts | références différentes : fr ['bukhari 4986', 'bukhari 4987'] / ar ['Q15:9', 'bukhari 4986', 'bukhari 4987'] / en ['bukhari 4986', 'bukhari 4987']
+check_quiz exams/aqeedah/exam-aqeedah-final.ts | références différentes : fr ['bukhari 5048'] / ar ['Q34:10', 'Q4:163', 'bukhari 5048'] / en ['bukhari 5048']
+check_quiz exams/aqeedah/exam-aqeedah-final.ts | références différentes : fr ['bukhari 7437'] / ar ['Q19:71', 'bukhari 7437'] / en ['bukhari 7437']
+check_quiz exams/aqeedah/exam-aqeedah-final.ts | références différentes : fr ['muslim 1185'] / ar ['Q20:50', 'muslim 1185'] / en ['muslim 1185']
+check_quiz exams/aqeedah/exam-aqeedah-final.ts | références différentes : fr ['muslim 2653'] / ar ['Q22:70', 'Q37:96', 'Q6:59', 'Q81:28-29', 'muslim 2653'] / en ['muslim 2653']
+check_quiz exams/aqeedah/exam-aqeedah-final.ts | références différentes : fr ['muslim 2653'] / ar ['Q22:70', 'muslim 2653'] / en ['muslim 2653']
+check_quiz exams/aqeedah/exam-aqeedah-final.ts | références différentes : fr ['muslim 2664'] / ar ['Q57:23', 'muslim 2664'] / en ['muslim 2664']
+check_quiz exams/aqeedah/exam-aqeedah-final.ts | références différentes : fr ['muslim 2985'] / ar ['Q4:48', 'Q5:72', 'muslim 2985'] / en ['muslim 2985']
+check_quiz exams/aqeedah/exam-aqeedah-final.ts | références différentes : fr ['muslim 2996'] / ar ['Q18:50', 'muslim 2996'] / en ['muslim 2996']
+check_quiz exams/aqeedah/exam-aqeedah-final.ts | références différentes : fr ['muslim 96'] / ar ['Q49:6', 'muslim 96'] / en ['muslim 96']
+check_quiz exams/aqeedah/exam-aqeedah-final.ts | références différentes : fr ['nasai 4067'] / ar ['Q29:65', 'nasai 4067'] / en ['nasai 4067']
+check_quiz exams/aqeedah/exam-aqeedah-final.ts | références différentes : fr ['tirmidhi 2639'] / ar ['Q21:47', 'tirmidhi 2639'] / en ['tirmidhi 2639']
+check_quiz exams/aqeedah/exam-aqeedah-final.ts | références différentes : fr [] / ar ['Q108:1', 'Q19:51', 'Q1:5', 'Q22:52'] / en []
+check_quiz exams/aqeedah/exam-aqeedah-final.ts | références différentes : fr [] / ar ['Q112:1', 'Q1:2', 'Q2:286', 'Q42:11'] / en []
+check_quiz exams/aqeedah/exam-aqeedah-final.ts | références différentes : fr [] / ar ['Q15:9', 'Q41:42', 'Q5:48'] / en []
+check_quiz exams/aqeedah/exam-aqeedah-final.ts | références différentes : fr [] / ar ['Q16:36', 'Q3:85'] / en []
+check_quiz exams/aqeedah/exam-aqeedah-final.ts | références différentes : fr [] / ar ['Q17:36', 'Q7:180'] / en []
+check_quiz exams/aqeedah/exam-aqeedah-final.ts | références différentes : fr [] / ar ['Q18:29', 'Q81:29'] / en []
+check_quiz exams/aqeedah/exam-aqeedah-final.ts | références différentes : fr [] / ar ['Q19:65', 'Q2:255'] / en []
+check_quiz exams/aqeedah/exam-aqeedah-final.ts | références différentes : fr [] / ar ['Q28:16', 'Q5:67', 'Q7:23'] / en []
+check_quiz exams/aqeedah/exam-aqeedah-final.ts | références différentes : fr [] / ar ['Q2:216', 'Q57:23'] / en []
+check_quiz exams/aqeedah/exam-aqeedah-final.ts | références différentes : fr [] / ar ['Q33:7', 'Q46:35'] / en []
+check_quiz exams/aqeedah/exam-aqeedah-final.ts | références différentes : fr [] / ar ['Q36:78-79'] / en []
+check_quiz exams/aqeedah/exam-aqeedah-final.ts | références différentes : fr [] / ar ['Q42:11'] / en []
+check_quiz exams/aqeedah/exam-aqeedah-final.ts | références différentes : fr [] / ar ['Q4:163', 'Q5:44', 'Q5:46', 'Q5:48', 'Q87:18-19'] / en []
+check_quiz exams/aqeedah/exam-aqeedah-final.ts | références différentes : fr [] / ar ['Q4:164'] / en []
+check_quiz exams/aqeedah/exam-aqeedah-final.ts | références différentes : fr [] / ar ['Q5:44', 'Q7:142', 'Q7:144'] / en []
+check_quiz exams/aqeedah/exam-aqeedah-final.ts | références différentes : fr [] / ar ['Q81:28-29'] / en []
+check_quiz exams/fiqh-famille/exam-fiqh-famille-final.ts | (rien)
+check_quiz exams/fiqh-famille/exam-fiqh-famille-final.ts | --- degrés (refs_grades) ---
+check_quiz exams/fiqh-muamalat/exam-fiqh-muamalat-final.ts | (rien)
+check_quiz exams/fiqh-muamalat/exam-fiqh-muamalat-final.ts | --- degrés (refs_grades) ---
+check_quiz exams/hadith/exam-hadith-final.ts | (rien)
+check_quiz exams/hadith/exam-hadith-final.ts | --- degrés (refs_grades) ---
+check_quiz exams/hadith/exam-hadith-final.ts | 60 questions, 1 remarque(s)
+check_quiz exams/hadith/exam-hadith-final.ts | ABSENT du corpus (ou sans numéro) : « مَنْ حَدَّثَ عَنِّي بِحَدِيثٍ يُرَى أَنَّهُ كَذِبٌ فَهُوَ أَحَدُ الْكَ »
+check_quiz exams/hadith/exam-hadith-final.ts | hadith-fabr-003
+check_quiz exams/hajj/exam-hajj-final.ts | (rien)
+check_quiz exams/hajj/exam-hajj-final.ts | --- degrés (refs_grades) ---
+check_quiz exams/history/exam-history-imams-final.ts | (rien)
+check_quiz exams/history/exam-history-imams-final.ts | --- degrés (refs_grades) ---
+check_quiz exams/placement/exam-placement-global.ts | (rien)
+check_quiz exams/placement/exam-placement-global.ts | --- degrés (refs_grades) ---
+check_quiz exams/salat/exam-salat-final.ts | (rien)
+check_quiz exams/salat/exam-salat-final.ts | --- degrés (refs_grades) ---
+check_quiz exams/salat/questions-special-prayers.ts | (rien)
+check_quiz exams/salat/questions-special-prayers.ts | --- degrés (refs_grades) ---
+check_quiz exams/seerah/exam-seerah-final.ts | (rien)
+check_quiz exams/seerah/exam-seerah-final.ts | --- degrés (refs_grades) ---
+check_quiz exams/siyam/exam-siyam-final.ts | (rien)
+check_quiz exams/siyam/exam-siyam-final.ts | --- degrés (refs_grades) ---
+check_quiz exams/usul-fiqh/exam-usul-fiqh-final.ts | (rien)
+check_quiz exams/usul-fiqh/exam-usul-fiqh-final.ts | --- degrés (refs_grades) ---
+check_quiz exams/usul-fiqh/exam-usul-fiqh-final.ts | 30 questions, 7 remarque(s)
+check_quiz exams/usul-fiqh/exam-usul-fiqh-final.ts | références différentes : fr ['Q17:32'] / ar ['Q17:32'] / en []
+check_quiz exams/usul-fiqh/exam-usul-fiqh-final.ts | références différentes : fr ['Q22:78'] / ar ['Q22:78'] / en []
+check_quiz exams/usul-fiqh/exam-usul-fiqh-final.ts | références différentes : fr ['Q2:173'] / ar ['Q2:173'] / en []
+check_quiz exams/usul-fiqh/exam-usul-fiqh-final.ts | références différentes : fr ['Q2:43'] / ar ['Q2:43'] / en []
+check_quiz exams/usul-fiqh/exam-usul-fiqh-final.ts | références différentes : fr ['Q4:115'] / ar ['Q4:115'] / en []
+check_quiz exams/usul-fiqh/exam-usul-fiqh-final.ts | références différentes : fr ['Q6:108', 'bukhari 4905'] / ar ['Q6:108', 'bukhari 4905'] / en ['bukhari 4905']
+check_quiz exams/usul-fiqh/exam-usul-fiqh-final.ts | usul-interp-001
+check_quiz exams/usul-fiqh/exam-usul-fiqh-final.ts | usul-interp-002
+check_quiz exams/usul-fiqh/exam-usul-fiqh-final.ts | usul-istidlal-002
+check_quiz exams/usul-fiqh/exam-usul-fiqh-final.ts | usul-qawaid-002
+check_quiz exams/usul-fiqh/exam-usul-fiqh-final.ts | usul-qawaid-003
+check_quiz exams/usul-fiqh/exam-usul-fiqh-final.ts | usul-sources-002
+check_quiz exams/usul-fiqh/exam-usul-fiqh-final.ts | usul-sources-003
+check_quiz exams/zakat/exam-zakat-final.ts | (rien)
+check_quiz exams/zakat/exam-zakat-final.ts | --- degrés (refs_grades) ---
+check_quiz quizzes/adia/quiz-invocations-quotidiennes.ts | (rien)
+check_quiz quizzes/adia/quiz-invocations-quotidiennes.ts | --- degrés (refs_grades) ---
+check_quiz quizzes/adia/quiz-invocations-salat.ts | (rien)
+check_quiz quizzes/adia/quiz-invocations-salat.ts | --- degrés (refs_grades) ---
+check_quiz quizzes/adia/quiz-invocations-situations-vie.ts | (rien)
+check_quiz quizzes/adia/quiz-invocations-situations-vie.ts | --- degrés (refs_grades) ---
+check_quiz quizzes/adia/quiz-invocations-spirituelles.ts | (rien)
+check_quiz quizzes/adia/quiz-invocations-spirituelles.ts | --- degrés (refs_grades) ---
+check_quiz quizzes/aqeedah/quiz-aqeedah-avancee.ts | (rien)
+check_quiz quizzes/aqeedah/quiz-aqeedah-avancee.ts | --- degrés (refs_grades) ---
+check_quiz quizzes/aqeedah/quiz-aqeedah-avancee.ts | 14 questions, 6 remarque(s)
+check_quiz quizzes/aqeedah/quiz-aqeedah-avancee.ts | aqeedah-adv-q002
+check_quiz quizzes/aqeedah/quiz-aqeedah-avancee.ts | aqeedah-adv-q003
+check_quiz quizzes/aqeedah/quiz-aqeedah-avancee.ts | aqeedah-adv-q006
+check_quiz quizzes/aqeedah/quiz-aqeedah-avancee.ts | aqeedah-adv-q008
+check_quiz quizzes/aqeedah/quiz-aqeedah-avancee.ts | aqeedah-adv-q011
+check_quiz quizzes/aqeedah/quiz-aqeedah-avancee.ts | aqeedah-adv-q014
+check_quiz quizzes/aqeedah/quiz-aqeedah-avancee.ts | références différentes : fr ['Q3:89'] / ar ['Q2:217', 'Q3:89'] / en ['Q3:89']
+check_quiz quizzes/aqeedah/quiz-aqeedah-avancee.ts | références différentes : fr ['Q7:182'] / ar ['Q10:63', 'Q7:182'] / en ['Q7:182']
+check_quiz quizzes/aqeedah/quiz-aqeedah-avancee.ts | références différentes : fr ['bukhari 2068', 'bukhari 2620'] / ar ['Q5:8', 'Q60:8', 'bukhari 2068', 'bukhari 2620'] / en ['bukhari 2068', 'bukhari 2620']
+check_quiz quizzes/aqeedah/quiz-aqeedah-avancee.ts | références différentes : fr ['bukhari 48', 'muslim 64'] / ar ['Q49:9', 'bukhari 48', 'muslim 64'] / en ['bukhari 48', 'muslim 64']
+check_quiz quizzes/aqeedah/quiz-aqeedah-avancee.ts | références différentes : fr ['bukhari 5762', 'muslim 2230'] / ar ['Q27:65', 'bukhari 5762', 'muslim 2230'] / en ['bukhari 5762', 'muslim 2230']
+check_quiz quizzes/aqeedah/quiz-aqeedah-avancee.ts | références différentes : fr ['bukhari 9', 'muslim 35'] / ar ['Q8:2', 'bukhari 9', 'muslim 35'] / en ['bukhari 9', 'muslim 35']
+check_quiz quizzes/aqeedah/quiz-aqeedah-niveau-2.ts | (rien)
+check_quiz quizzes/aqeedah/quiz-aqeedah-niveau-2.ts | --- degrés (refs_grades) ---
+check_quiz quizzes/aqeedah/quiz-aqeedah-niveau-2.ts | 15 questions, 4 remarque(s)
+check_quiz quizzes/aqeedah/quiz-aqeedah-niveau-2.ts | aqeedah2-q003
+check_quiz quizzes/aqeedah/quiz-aqeedah-niveau-2.ts | aqeedah2-q005
+check_quiz quizzes/aqeedah/quiz-aqeedah-niveau-2.ts | aqeedah2-q008
+check_quiz quizzes/aqeedah/quiz-aqeedah-niveau-2.ts | aqeedah2-q013
+check_quiz quizzes/aqeedah/quiz-aqeedah-niveau-2.ts | références différentes : fr ['Q11:70'] / ar ['Q11:69', 'Q11:70'] / en ['Q11:70']
+check_quiz quizzes/aqeedah/quiz-aqeedah-niveau-2.ts | références différentes : fr ['Q51:56'] / ar ['Q1:5', 'Q51:56'] / en ['Q51:56']
+check_quiz quizzes/aqeedah/quiz-aqeedah-niveau-2.ts | références différentes : fr ['bukhari 3688', 'muslim 2639'] / ar ['Q7:187', 'bukhari 3688', 'muslim 2639'] / en ['bukhari 3688', 'muslim 2639']
+check_quiz quizzes/aqeedah/quiz-aqeedah-niveau-2.ts | références différentes : fr ['muslim 537'] / ar ['Q20:5', 'Q67:16', 'muslim 537'] / en ['muslim 537']
+check_quiz quizzes/aqeedah/quiz-fondements-foi.ts | (rien)
+check_quiz quizzes/aqeedah/quiz-fondements-foi.ts | --- degrés (refs_grades) ---
+check_quiz quizzes/aqeedah/quiz-fondements-foi.ts | 15 questions, 1 remarque(s)
+check_quiz quizzes/aqeedah/quiz-fondements-foi.ts | aqeedah-q009
+check_quiz quizzes/aqeedah/quiz-fondements-foi.ts | références différentes : fr ['Q52:35-36', 'bukhari 3050', 'bukhari 4854'] / ar ['Q52:35', 'bukhari 3050', 'bukhari 4854'] / en ['Q52:35-36', 'bukhari 3050', 'bukhari 4854']
+check_quiz quizzes/aqeedah/quiz-sectes-refutations.ts | (rien)
+check_quiz quizzes/aqeedah/quiz-sectes-refutations.ts | --- degrés (refs_grades) ---
+check_quiz quizzes/fiqh/quiz-famille.ts | (rien)
+check_quiz quizzes/fiqh/quiz-famille.ts | --- degrés (refs_grades) ---
+check_quiz quizzes/fiqh/quiz-muamalat.ts | (rien)
+check_quiz quizzes/fiqh/quiz-muamalat.ts | --- degrés (refs_grades) ---
+check_quiz quizzes/fiqh/quiz-purification.ts | (rien)
+check_quiz quizzes/fiqh/quiz-purification.ts | --- degrés (refs_grades) ---
+check_quiz quizzes/fiqh/quiz-purification.ts | 15 questions, 1 remarque(s)
+check_quiz quizzes/fiqh/quiz-purification.ts | purif-q012
+check_quiz quizzes/fiqh/quiz-purification.ts | références différentes : fr ['bukhari 338', 'malik 2.91', 'muslim 368'] / ar ['bukhari 338', 'malik 2.90', 'malik 2.91', 'muslim 368'] / en ['bukhari 338', 'malik 2.91', 'muslim 368']
+check_quiz quizzes/fiqh/quiz-salat-module.ts | (rien)
+check_quiz quizzes/fiqh/quiz-salat-module.ts | --- degrés (refs_grades) ---
+check_quiz quizzes/fiqh/quiz-salawat-khassa.ts | (rien)
+check_quiz quizzes/fiqh/quiz-salawat-khassa.ts | --- degrés (refs_grades) ---
+check_quiz quizzes/fiqh/quiz-usul-fiqh.ts | (rien)
+check_quiz quizzes/fiqh/quiz-usul-fiqh.ts | --- degrés (refs_grades) ---
+check_quiz quizzes/fiqh/quiz-usul-fiqh.ts | 15 questions, 3 remarque(s)
+check_quiz quizzes/fiqh/quiz-usul-fiqh.ts | références différentes : fr ['Q16:43'] / ar ['Q16:43'] / en []
+check_quiz quizzes/fiqh/quiz-usul-fiqh.ts | références différentes : fr ['Q2:196'] / ar ['Q2:196'] / en []
+check_quiz quizzes/fiqh/quiz-usul-fiqh.ts | références différentes : fr ['Q59:7', 'abudawud 4604', 'bukhari 4886', 'muslim 2125'] / ar ['Q59:7', 'abudawud 4604', 'bukhari 4886', 'muslim 2125'] / en ['abudawud 4604', 'bukhari 4886', 'muslim 2125']
+check_quiz quizzes/fiqh/quiz-usul-fiqh.ts | usul-q007
+check_quiz quizzes/fiqh/quiz-usul-fiqh.ts | usul-q010
+check_quiz quizzes/fiqh/quiz-usul-fiqh.ts | usul-q012
+check_quiz quizzes/fiqh/quiz-zakat.ts | (rien)
+check_quiz quizzes/fiqh/quiz-zakat.ts | --- degrés (refs_grades) ---
+check_quiz quizzes/hadith/quiz-hadith-sciences.ts | --- degrés (refs_grades) ---
+check_quiz quizzes/hadith/quiz-hadith-sciences.ts | quiz abudawud 275 [ar,en,fr] DISCUTÉ Al-Albani: Sahih; Hamid: Sahih; Arnaut: Sahih Lighairihi; Zai: Daif
+check_quiz quizzes/hadith/quiz-hadiths-essentiels.ts | --- degrés (refs_grades) ---
+check_quiz quizzes/hadith/quiz-hadiths-essentiels.ts | quiz abudawud 4784 [ar,en,fr] DISCUTÉ Al-Albani: Daif; Hamid: Daif; Arnaut: Daif; Zai: Isnaad Hasan
+check_quiz quizzes/hajj/quiz-hajj-oumra.ts | (rien)
+check_quiz quizzes/hajj/quiz-hajj-oumra.ts | --- degrés (refs_grades) ---
+check_quiz quizzes/history/quiz-4-imams.ts | (rien)
+check_quiz quizzes/history/quiz-4-imams.ts | --- degrés (refs_grades) ---
+check_quiz quizzes/history/quiz-compagnons.ts | (rien)
+check_quiz quizzes/history/quiz-compagnons.ts | --- degrés (refs_grades) ---
+check_quiz quizzes/history/quiz-fiqh-pratique.ts | (rien)
+check_quiz quizzes/history/quiz-fiqh-pratique.ts | --- degrés (refs_grades) ---
+check_quiz quizzes/history/quiz-heroines.ts | (rien)
+check_quiz quizzes/history/quiz-heroines.ts | --- degrés (refs_grades) ---
+check_quiz quizzes/history/quiz-vies-des-savants.ts | (rien)
+check_quiz quizzes/history/quiz-vies-des-savants.ts | --- degrés (refs_grades) ---
+check_quiz quizzes/placement/quiz-placement.ts | (rien)
+check_quiz quizzes/placement/quiz-placement.ts | --- degrés (refs_grades) ---
+check_quiz quizzes/placement/recommendation-engine.ts | (rien)
+check_quiz quizzes/placement/recommendation-engine.ts | --- degrés (refs_grades) ---
+check_quiz quizzes/seerah/quiz-seerah-module-1.ts | (rien)
+check_quiz quizzes/seerah/quiz-seerah-module-1.ts | --- degrés (refs_grades) ---
+check_quiz quizzes/seerah/quiz-seerah-module-1.ts | 15 questions, 3 remarque(s)
+check_quiz quizzes/seerah/quiz-seerah-module-1.ts | références différentes : fr ['Q2:199', 'bukhari 4520'] / ar ['bukhari 4520'] / en ['Q2:199', 'bukhari 4520']
+check_quiz quizzes/seerah/quiz-seerah-module-1.ts | références différentes : fr ['ahmad 1655', 'muslim 2530'] / ar ['ahmad 1655'] / en ['ahmad 1655', 'muslim 2530']
+check_quiz quizzes/seerah/quiz-seerah-module-1.ts | références différentes : fr ['bukhari 3817', 'muslim 2436'] / ar ['muslim 2436'] / en ['bukhari 3817', 'muslim 2436']
+check_quiz quizzes/seerah/quiz-seerah-module-1.ts | seerah1-q004
+check_quiz quizzes/seerah/quiz-seerah-module-1.ts | seerah1-q012
+check_quiz quizzes/seerah/quiz-seerah-module-1.ts | seerah1-q013
+check_quiz quizzes/seerah/quiz-seerah-module-2.ts | (rien)
+check_quiz quizzes/seerah/quiz-seerah-module-2.ts | --- degrés (refs_grades) ---
+check_quiz quizzes/seerah/quiz-seerah-module-2.ts | 15 questions, 6 remarque(s)
+check_quiz quizzes/seerah/quiz-seerah-module-2.ts | références différentes : fr ['Q16:106', 'ibnmajah 150'] / ar ['ibnmajah 150'] / en ['Q16:106', 'ibnmajah 150']
+check_quiz quizzes/seerah/quiz-seerah-module-2.ts | références différentes : fr ['Q28:56', 'bukhari 3884', 'muslim 25'] / ar ['bukhari 3884', 'muslim 25'] / en ['Q28:56', 'bukhari 3884', 'muslim 25']
+check_quiz quizzes/seerah/quiz-seerah-module-2.ts | références différentes : fr ['bukhari 1245', 'bukhari 3877'] / ar ['bukhari 3877'] / en ['bukhari 1245', 'bukhari 3877']
+check_quiz quizzes/seerah/quiz-seerah-module-2.ts | références différentes : fr ['bukhari 3207', 'muslim 162'] / ar ['bukhari 3207'] / en ['bukhari 3207', 'muslim 162']
+check_quiz quizzes/seerah/quiz-seerah-module-2.ts | références différentes : fr ['bukhari 3886', 'muslim 172'] / ar ['muslim 172'] / en ['bukhari 3886', 'muslim 172']
+check_quiz quizzes/seerah/quiz-seerah-module-2.ts | références différentes : fr ['bukhari 4230', 'bukhari 4231'] / ar ['bukhari 4231'] / en ['bukhari 4230', 'bukhari 4231']
+check_quiz quizzes/seerah/quiz-seerah-module-2.ts | seerah2-q007
+check_quiz quizzes/seerah/quiz-seerah-module-2.ts | seerah2-q008
+check_quiz quizzes/seerah/quiz-seerah-module-2.ts | seerah2-q009
+check_quiz quizzes/seerah/quiz-seerah-module-2.ts | seerah2-q010
+check_quiz quizzes/seerah/quiz-seerah-module-2.ts | seerah2-q013
+check_quiz quizzes/seerah/quiz-seerah-module-2.ts | seerah2-q014
+check_quiz quizzes/seerah/quiz-seerah-module-3.ts | (rien)
+check_quiz quizzes/seerah/quiz-seerah-module-3.ts | --- degrés (refs_grades) ---
+check_quiz quizzes/seerah/quiz-seerah-module-3.ts | 15 questions, 1 remarque(s)
+check_quiz quizzes/seerah/quiz-seerah-module-3.ts | références différentes : fr ['bukhari 40'] / ar ['Q2:144', 'bukhari 40'] / en ['bukhari 40']
+check_quiz quizzes/seerah/quiz-seerah-module-3.ts | seerah3-q002
+check_quiz quizzes/seerah/quiz-seerah-module-4.ts | (rien)
+check_quiz quizzes/seerah/quiz-seerah-module-4.ts | --- degrés (refs_grades) ---
+check_quiz quizzes/seerah/quiz-seerah-module-5.ts | (rien)
+check_quiz quizzes/seerah/quiz-seerah-module-5.ts | --- degrés (refs_grades) ---
+check_quiz quizzes/seerah/quiz-seerah-module-5.ts | 15 questions, 4 remarque(s)
+check_quiz quizzes/seerah/quiz-seerah-module-5.ts | références différentes : fr ['bukhari 2079', 'muslim 102'] / ar ['muslim 102'] / en ['bukhari 2079', 'muslim 102']
+check_quiz quizzes/seerah/quiz-seerah-module-5.ts | références différentes : fr ['bukhari 3015', 'muslim 1731', 'tirmidhi 1408'] / ar ['muslim 1731', 'tirmidhi 1408'] / en ['bukhari 3015', 'muslim 1731', 'tirmidhi 1408']
+check_quiz quizzes/seerah/quiz-seerah-module-5.ts | références différentes : fr ['bukhari 3552', 'muslim 2344'] / ar ['bukhari 3552'] / en ['bukhari 3552', 'muslim 2344']
+check_quiz quizzes/seerah/quiz-seerah-module-5.ts | références différentes : fr ['bukhari 3623', 'bukhari 4240'] / ar ['bukhari 3623'] / en ['bukhari 3623', 'bukhari 4240']
+check_quiz quizzes/seerah/quiz-seerah-module-5.ts | seerah5-q007
+check_quiz quizzes/seerah/quiz-seerah-module-5.ts | seerah5-q010
+check_quiz quizzes/seerah/quiz-seerah-module-5.ts | seerah5-q013
+check_quiz quizzes/seerah/quiz-seerah-module-5.ts | seerah5-q014
+check_quiz quizzes/siyam/quiz-ramadan.ts | (rien)
+check_quiz quizzes/siyam/quiz-ramadan.ts | --- degrés (refs_grades) ---
+refs_grades adia | 014-tawba abudawud 1518 [ar,en,fr] DISCUTÉ Al-Albani: Daif; Hamid: Daif; Arnaut: Daif; Zai: Daif
+refs_grades hadith | 007-colere abudawud 4784 [ar,en,fr] DISCUTÉ Al-Albani: Daif; Hamid: Daif; Arnaut: Daif; Zai: Isnaad Hasan
+refs_grades history-companions | 001-abu-bakr ibnmajah 94 [ar,en,fr] DISCUTÉ Al-Albani: Sahih; al-Baqi: Sahih; Zai: Daif
+refs_grades history-companions | 001-abu-bakr tirmidhi 3661 [ar,en,fr] DISCUTÉ Shakir: Sahih; Al-Albani: Sahih; Zai: Daif
+refs_grades history-companions | 004-ali tirmidhi 3734 [ar,en,fr] DISCUTÉ Shakir: Sahih; Al-Albani: Daif; Zai: Hasan
+refs_grades history-heroines | 002-aisha tirmidhi 3884 [ar,en,fr] DISCUTÉ Shakir: Sahih; Al-Albani: Sahih; Maarouf: Hasan Sahih; Zai: Daif
+refs_grades seerah-module-1 | 001-arabie-avant-islam tirmidhi 3619 [ar,en,fr] DISCUTÉ Shakir: Daif Isnaad; Al-Albani: Daif Isnaad; Zai: Sahih
+refs_grades seerah-module-1 | 002-naissance-prophete tirmidhi 3619 [ar,en,fr] DISCUTÉ Shakir: Daif Isnaad; Al-Albani: Daif Isnaad; Zai: Sahih
+refs_grades seerah-module-1 | 003-enfance-jeunesse tirmidhi 3620 [ar,en,fr] DISCUTÉ Shakir: Munkar; Al-Albani: Munkar; Zai: Daif
+refs_grades seerah-module-1 | 004-jeune-homme-veridique abudawud 4836 [ar,en,fr] DISCUTÉ Al-Albani: Sahih; Hamid: Sahih; Arnaut: Daif; Zai: Daif
+refs_grades seerah-module-3 | 015-constitution-medine abudawud 3000 [ar,en,fr] DISCUTÉ Al-Albani: Sahih Isnaad; Hamid: Sahih Isnaad; Zai: Daif
+refs_grades seerah-module-3 | 015-constitution-medine ibnmajah 2233 [ar,en,fr] DISCUTÉ Al-Albani: Daif; al-Baqi: Daif; Arnaut: Daif; Zai: Daif
+refs_grades seerah-module-3 | 020b-epouses-prophete tirmidhi 3892 [ar,en,fr] DISCUTÉ Shakir: Daif Isnaad; Al-Albani: Daif Isnaad; Zai: Daif
+refs_grades seerah-module-3 | 023-hunayn-taif tirmidhi 3942 [ar,en,fr] DISCUTÉ Shakir: Daif; Al-Albani: Daif; Zai: Daif
+refs_grades seerah-module-5 | 030-suivre-prophete tirmidhi 1209 [ar,en,fr] DISCUTÉ Shakir: Daif; Al-Albani: Daif; Maarouf: Hasan
+refs_grades seerah-module-5 | 030-suivre-prophete tirmidhi 2678 [ar,en,fr] DISCUTÉ Shakir: Daif; Al-Albani: Daif; Zai: Daif
+refs_grades siyam | 003-piliers-validite abudawud 2454 [ar,en,fr] DISCUTÉ Al-Albani: Sahih; Hamid: Sahih; Zai: Daif
+refs_grades siyam | 004-mufattirat abudawud 2380 [ar,en,fr] DISCUTÉ Al-Albani: Sahih; Hamid: Sahih; Zai: Daif

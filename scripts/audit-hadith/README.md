@@ -5,6 +5,25 @@ Corpus : [fawazahmed0/hadith-api](https://github.com/fawazahmed0/hadith-api)
 (six recueils + Muwaṭṭa', degrés d'al-Albānī, al-Arna'ūṭ, Zubayr ‘Alī Zay,
 Abū Ghudda) et le Coran (api.alquran.cloud).
 
+## Contrôle complet (avant chaque push)
+
+```bash
+python3 scripts/audit-hadith/verifier.py         # tous les contrôles, tout le site, en parallèle (≈ 1 min 30)
+python3 scripts/audit-hadith/verifier.py --maj   # après examen à la main : les constats actuels deviennent la référence
+git config core.hooksPath .githooks              # une fois par clone : active le contrôle avant chaque push
+```
+
+`verifier.py` lance align_blocks, align_refs, align_arabic, arabic_text, check_numbers,
+refs_grades et check_verses (fr, en) sur chaque cours, check_sources et musnad sur tout le
+site, check_quiz sur chaque quiz et chaque examen. Les constats déjà examinés sont dans
+`verifier_connus.txt` (faux positifs connus, hadiths faibles nommés pour expliquer leur retrait,
+versets que check_quiz ne lit pas en fr/en) : seul un constat nouveau fait échouer le contrôle.
+Le déclencheur `.githooks/pre-push` le lance quand le push touche aux cours, quiz, examens ou
+scripts d'audit, et bloque le push en cas de constat nouveau (`git push --no-verify` pour passer
+outre). Il lui faut le corpus (`fetch_corpus.py`) et la bibliothèque Shamela locale.
+
+## Contrôles un par un
+
 ```bash
 cd scripts/audit-hadith
 python3 fetch_corpus.py                 # une fois (≈ 60 Mo, dans .corpus/)
