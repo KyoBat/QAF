@@ -191,7 +191,7 @@ Ils entravèrent leurs bêtes. Le vent se leva, violent. Un homme se mit debout 
 
 ### Le roi d'Ayla
 
-Le roi d'Ayla offrit au Prophète ﷺ une mule blanche. Le Prophète ﷺ le revêtit d'un manteau et lui écrivit un acte pour son pays (al-Bukhārī 1481). Ibn Ḥajar explique que le mot employé, *baḥrihim*, signifie ici *« leur pays »* (*Fatḥ al-Bārī*). Al-Bukhārī range ce récit sous le titre : *« Quand l'imam conclut une trêve avec le roi d'une cité, vaut-elle pour le reste de ses habitants ? »* (al-Bukhārī 3161)
+Le roi d'Ayla offrit au Prophète ﷺ une mule blanche. Le Prophète ﷺ le revêtit d'un manteau et lui écrivit un acte pour son pays (al-Bukhārī 1481). Ibn Ḥajar explique que le mot employé, *baḥrihim*, signifie ici *« leur pays »* (Ibn Ḥajar, *Fatḥ al-Bārī*, éd. as-Salafiyya, t. 3, p. 346). Al-Bukhārī range ce récit sous le titre : *« Quand l'imam conclut une trêve avec le roi d'une cité, vaut-elle pour le reste de ses habitants ? »* (al-Bukhārī 3161 ; titre du chapitre dans l'éd. as-Sulṭāniyya, t. 4, p. 97)
 
 ### Six signes avant l'Heure
 
@@ -341,7 +341,7 @@ Plus de quatre-vingts hommes sont venus s'excuser en jurant. Ka'b n'avait aucune
 |---------|--------|
 | **Sahih Al-Bukhari** — n° 1415, 1481, 2778, 2843, 3161, 3176, 3378, 3379, 4415, 4416, 4418, 4419 et 4423 | Imam Al-Bukhari |
 | **Sahih Muslim** — n° 27, 706, 1392, 1649, 1895, 2404 et 2769 | Imam Muslim |
-| **Fatḥ al-Bārī** | Ibn Ḥajar al-'Asqalānī |
+| **Fatḥ al-Bārī** (éd. as-Salafiyya) — t. 3, p. 346 | Ibn Ḥajar al-'Asqalānī |
 | **Zād al-Ma'ād** (éd. ar-Risāla) — t. 3, p. 460 et 463 | Ibn al-Qayyim |
 
 ---

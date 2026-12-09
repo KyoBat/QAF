@@ -191,7 +191,7 @@ They hobbled their animals. The wind rose, violent. One man stood up: the wind c
 
 ### The King of Ayla
 
-The king of Ayla gave the Prophet ﷺ a white mule. The Prophet ﷺ clothed him in a cloak and wrote him a deed for his land (al-Bukhārī 1481). Ibn Ḥajar explains that the word used, *baḥrihim*, here means *"their land"* (*Fatḥ al-Bārī*). Al-Bukhārī places this account under the heading: *"When the imam makes a truce with the king of a town, does it apply to the rest of its people?"* (al-Bukhārī 3161)
+The king of Ayla gave the Prophet ﷺ a white mule. The Prophet ﷺ clothed him in a cloak and wrote him a deed for his land (al-Bukhārī 1481). Ibn Ḥajar explains that the word used, *baḥrihim*, here means *"their land"* (Ibn Ḥajar, *Fatḥ al-Bārī*, as-Salafiyya ed., vol. 3, p. 346). Al-Bukhārī places this account under the heading: *"When the imam makes a truce with the king of a town, does it apply to the rest of its people?"* (al-Bukhārī 3161; chapter heading in the as-Sulṭāniyya ed., vol. 4, p. 97)
 
 ### Six Signs Before the Hour
 
@@ -341,7 +341,7 @@ More than eighty men came to excuse themselves under oath. Ka'b had no excuse, a
 |------|--------|
 | **Sahih Al-Bukhari** — no. 1415, 1481, 2778, 2843, 3161, 3176, 3378, 3379, 4415, 4416, 4418, 4419 and 4423 | Imam Al-Bukhari |
 | **Sahih Muslim** — no. 27, 706, 1392, 1649, 1895, 2404 and 2769 | Imam Muslim |
-| **Fatḥ al-Bārī** | Ibn Ḥajar al-'Asqalānī |
+| **Fatḥ al-Bārī** (as-Salafiyya ed.) — vol. 3, p. 346 | Ibn Ḥajar al-'Asqalānī |
 | **Zād al-Ma'ād** (ar-Risāla ed.) — vol. 3, p. 460 and 463 | Ibn al-Qayyim |
 
 ---
