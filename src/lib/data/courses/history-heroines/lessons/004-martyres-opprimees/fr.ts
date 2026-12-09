@@ -29,6 +29,10 @@ Et pour celui qu'on force à renier, Allah a dit :
 >
 > — **[An-Nahl : 106]**
 
+Sumayya, elle, n'en sortit pas vivante. Mujāhid rapporte qu'Abū Jahl vint à elle et la tua d'un coup de lance ; Ibn Ḥajar dit de ce récit : *« Il est mursal, avec une chaîne authentique »* (Mujāhid n'en fut pas témoin). Mujāhid disait aussi, par une autre chaîne authentique : *« La première martyre de l'islam fut Sumayya, la mère de 'Ammār »* (Ibn Ḥajar, *al-Iṣāba fī Tamyīz aṣ-Ṣaḥāba*, éd. Dār al-Kutub al-'Ilmiyya, t. 8, p. 190).
+
+D'autres croyantes, esclaves, furent rachetées et libérées. Ibn Isḥāq rapporte qu'avant l'émigration Abū Bakr affranchit, à cause de leur islam, six personnes en plus de Bilāl, dont Umm 'Ubays, Zinnīra, an-Nahdiyya et sa fille (Ibn Hishām, *as-Sīra an-Nabawiyya*, éd. as-Saqqā, t. 1, p. 318).
+
 ---
 
 ## 🪢 2. Ligotée par son Propre Frère
@@ -125,8 +129,10 @@ Asmā' aurait pu se taire devant 'Umar. Elle ne mangea pas avant d'avoir posé l
 |---------|--------|
 | **Sahih Al-Bukhari** — n° 763, 1357, 2711, 3660, 3678, 3867, 4230, 4231, 4588 et 4891 | Imam Al-Bukhari |
 | **Sunan Ibn Majah** — n° 150 | Ibn Majah |
+| **al-Iṣāba fī Tamyīz aṣ-Ṣaḥāba** (éd. Dār al-Kutub al-'Ilmiyya) — t. 8, p. 190 | Ibn Ḥajar |
+| **as-Sīra an-Nabawiyya** (éd. as-Saqqā) — t. 1, p. 318 | Ibn Hishām |
 
-> 💡 **D'où viennent ces paroles ?** Chaque récit de cette leçon vient du Coran ou des recueils de hadiths, avec son numéro. Nous avons retiré la parole « Patience, famille de Yāsir, votre rendez-vous est le Paradis », citée « al-Ḥākim, authentifié » : ses chaînes sont discutées, et al-Arna'ūṭ juge coupée celle du Musnad (n° 439, éd. ar-Risāla, t. 1 p. 493). Le récit de la mort de Sumayya sous la lance d'Abū Jahl, le titre de « première martyre », son âge et la mort de Yāsir ne figurent pas dans les recueils suivis par ce cours : ils viennent des livres de Sīra. Nous avons aussi retiré les récits d'Umm 'Ubays, de Zinnīra et de sa vue rendue, d'an-Nahdiyya et de sa fille, de Lubayna et d'Umm Sharīk (l'outre descendue du ciel), le dialogue d'Abū Bakr avec son père et la révélation de la sourate al-Layl à ce sujet, le récit de 'Ammār lié au verset 106 d'an-Nahl, le tableau des périodes de persécution et le schéma de la famille de Yāsir. Pour aller plus loin, étudiez la Sîra auprès d'un maître : rapprochez-vous des savants et des enseignants de confiance de votre ville, et posez-leur vos questions. ﴿ Demandez donc aux gens du rappel si vous ne savez pas ﴾ [An-Nahl : 43]
+> 💡 **D'où viennent ces paroles ?** Chaque récit de cette leçon vient du Coran ou des recueils de hadiths, avec son numéro, sauf ceux dont nous donnons l'ouvrage, l'édition, le tome et la page. Nous avons retiré la parole « Patience, famille de Yāsir, votre rendez-vous est le Paradis », citée « al-Ḥākim, authentifié » : ses chaînes sont discutées, et al-Arna'ūṭ juge coupée celle du Musnad (n° 439, éd. ar-Risāla, t. 1 p. 493). La mort de Sumayya sous la lance d'Abū Jahl et le titre de « première martyre » ne sont pas dans les recueils de hadiths, mais Mujāhid les rapporte, avec des chaînes qu'Ibn Ḥajar juge authentiques : nous les donnons d'après *al-Iṣāba*. Son âge et la mort de Yāsir viennent des livres de Sīra. Les noms des croyantes qu'Abū Bakr affranchit (Umm 'Ubays, Zinnīra, an-Nahdiyya et sa fille) viennent d'Ibn Isḥāq : nous les donnons avec leur source. Nous avons retiré ce qui s'y ajoute (la vue rendue à Zinnīra), le récit de Lubayna, celui d'Umm Sharīk (l'outre descendue du ciel), le dialogue d'Abū Bakr avec son père et la révélation de la sourate al-Layl à ce sujet, le récit de 'Ammār lié au verset 106 d'an-Nahl, le tableau des périodes de persécution et le schéma de la famille de Yāsir. Pour aller plus loin, étudiez la Sîra auprès d'un maître : rapprochez-vous des savants et des enseignants de confiance de votre ville, et posez-leur vos questions. ﴿ Demandez donc aux gens du rappel si vous ne savez pas ﴾ [An-Nahl : 43]
 
 ---
 

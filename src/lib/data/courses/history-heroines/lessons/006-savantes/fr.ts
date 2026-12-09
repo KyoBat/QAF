@@ -29,6 +29,8 @@ Abū Hurayra disait dans ses exhortations : *« Celui que l'aube surprend en ét
 
 Le grand transmetteur du hadith s'inclina devant celles qui vivaient dans la maison du Prophète ﷺ.
 
+Leur science se compte aussi : adh-Dhahabī dénombre deux mille deux cent dix hadiths transmis par 'Ā'isha, et trois cent soixante-dix-huit par Umm Salama (adh-Dhahabī, *Siyar A'lām an-Nubalā'*, éd. ar-Risāla, t. 2, p. 139 et 210).
+
 ---
 
 ## ⚖️ 2. La Réponse d'Umm Salama
@@ -147,12 +149,12 @@ Les spécialistes du hadith ont passé au crible des milliers de transmetteurs. 
 |---------|--------|
 | **Sahih Al-Bukhari** — n° 101, 324, 1925, 1926, 4909, 4986 et 4987 ; titre de chapitre cité d'après l'éd. as-Sulṭāniyya (t. 1 p. 165) | Imam Al-Bukhari |
 | **Sahih Muslim** — n° 1109 | Imam Muslim |
-| **Siyar A'lām an-Nubalā'** — éd. ar-Risāla, t. 4 p. 277-278 et 507-508, t. 18 p. 233-234 | Adh-Dhahabī |
+| **Siyar A'lām an-Nubalā'** — éd. ar-Risāla, t. 2 p. 139 et 210, t. 4 p. 277-278 et 507-508, t. 18 p. 233-234 | Adh-Dhahabī |
 | **Mīzān al-I'tidāl** — t. 4 p. 604 (texte de la Shamela n° 1692) | Adh-Dhahabī |
 | **al-Jawāhir al-Muḍiyya fī Ṭabaqāt al-Ḥanafiyya** — éd. al-Ḥulw, t. 4 p. 122-123 | 'Abd al-Qādir al-Qurashī |
 | **Taqrīb at-Tahdhīb** — n° 615, t. 1 p. 118 | Ibn Ḥajar |
 
-> 💡 **D'où viennent ces paroles ?** Les récits des Compagnons viennent des recueils de hadiths, avec leur numéro ; les paroles sur les générations suivantes ont été lues dans le Siyar et le Mīzān d'adh-Dhahabī et dans al-Jawāhir al-Muḍiyya, au tome et à la page indiqués. Nous avons retiré les chiffres sans source (« 2 210 hadiths » et « plus de 200 élèves » pour 'Ā'isha, « 378 » pour Umm Salama, « 60 » pour Ḥafṣa), les paroles de Masrūq et de 'Urwa citées sans référence, la parole d'Iyās ibn Mu'āwiya sur Ḥafṣa bint Sīrīn et son Coran appris à douze ans (adh-Dhahabī l'introduit par « on rapporte »), la phrase « une mer qu'on ne vide pas » sur 'Amra (sa chaîne passe par Ayyūb ibn Suwayd, « véridique, qui se trompe » selon Ibn Ḥajar, Taqrīb n° 615), l'affirmation que Mālik fut son élève et l'ordre de 'Umar ibn 'Abd al-'Azīz, la phrase prêtée à al-Kāsānī sur son épouse (absente de sa notice), les notices de Fāṭima bint al-Mundhir, de Fāṭima bint 'Abbās et de 'Ā'isha bint 'Abd al-Hādī, que nous n'avons pas pu vérifier dans leurs sources, et les tableaux et statistiques sur les ijāzas. Le hadith d'Umm Salama sur les règles (al-Bukhārī 298) relève du fiqh de la purification. L'histoire des savantes est vaste : étudiez-la auprès des savants, et posez-leur vos questions. ﴿ Demandez donc aux gens du rappel si vous ne savez pas ﴾ [An-Nahl : 43]
+> 💡 **D'où viennent ces paroles ?** Les récits des Compagnons viennent des recueils de hadiths, avec leur numéro ; les paroles sur les générations suivantes ont été lues dans le Siyar et le Mīzān d'adh-Dhahabī et dans al-Jawāhir al-Muḍiyya, au tome et à la page indiqués. Nous avons retiré les chiffres sans source (« plus de 200 élèves » pour 'Ā'isha, « 60 » pour Ḥafṣa), les paroles de Masrūq et de 'Urwa citées sans référence, la parole d'Iyās ibn Mu'āwiya sur Ḥafṣa bint Sīrīn et son Coran appris à douze ans (adh-Dhahabī l'introduit par « on rapporte »), la phrase « une mer qu'on ne vide pas » sur 'Amra (sa chaîne passe par Ayyūb ibn Suwayd, « véridique, qui se trompe » selon Ibn Ḥajar, Taqrīb n° 615), l'affirmation que Mālik fut son élève et l'ordre de 'Umar ibn 'Abd al-'Azīz, la phrase prêtée à al-Kāsānī sur son épouse (absente de sa notice), les notices de Fāṭima bint al-Mundhir, de Fāṭima bint 'Abbās et de 'Ā'isha bint 'Abd al-Hādī, que nous n'avons pas pu vérifier dans leurs sources, et les tableaux et statistiques sur les ijāzas. Le hadith d'Umm Salama sur les règles (al-Bukhārī 298) relève du fiqh de la purification. Le nombre des hadiths de 'Ā'isha et d'Umm Salama est donné d'après le *Siyar*, lu dans l'édition indiquée. L'histoire des savantes est vaste : étudiez-la auprès des savants, et posez-leur vos questions. ﴿ Demandez donc aux gens du rappel si vous ne savez pas ﴾ [An-Nahl : 43]
 
 ---
 

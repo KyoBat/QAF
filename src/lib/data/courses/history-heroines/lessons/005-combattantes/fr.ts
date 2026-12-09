@@ -85,6 +85,8 @@ Umm Ḥarām bint Milḥān, la tante maternelle d'Anas, raconte :
 
 Elle avait aussi entendu le Prophète ﷺ dire : *« La première armée de ma communauté qui fera campagne sur mer s'est rendu [le Paradis] obligatoire. »* Elle avait demandé : *« Messager d'Allah, en ferai-je partie ? »* Il avait dit : *« Tu en fais partie »* (al-Bukhārī 2924).
 
+Cette première expédition sur mer eut lieu en l'an 28 de l'hégire, sous le califat de 'Uthmān, Mu'āwiya étant gouverneur de la Syrie : ce fut la campagne de Chypre (Ibn Ḥajar, *Fatḥ al-Bārī*, éd. as-Salafiyya, t. 11, p. 75-76).
+
 ---
 
 ## 🙋‍♀️ 6. Umm 'Umāra : « Et les Femmes ? »
@@ -104,6 +106,8 @@ La réponse vint du ciel :
 > *« Les Musulmans et Musulmanes, croyants et croyantes, obéissants et obéissantes, loyaux et loyales, endurants et endurantes, craignants et craignantes, donneurs et donneuses d'aumône, jeûnants et jeûnantes, gardiens de leur chasteté et gardiennes, invocateurs souvent d'Allah et invocatrices: Allah a préparé pour eux un pardon et une énorme récompense. »*
 >
 > — **[Al-Ahzab : 35]**
+
+Umm 'Umāra, de son nom Nusayba bint Ka'b, avait été l'une des deux seules femmes présentes la nuit d'al-'Aqaba, quand les Anṣār prêtèrent allégeance au Prophète ﷺ avant l'émigration. Ka'b ibn Mālik raconte : *« Nous étions soixante-dix hommes, et avec nous deux de leurs femmes : Nusayba bint Ka'b, Umm 'Umāra, des femmes des Banū Māzin ibn an-Najjār, et Asmā' bint 'Amr ibn 'Adī, des femmes des Banū Salima »* ; al-Arna'ūṭ juge ce hadith solide (Musnad Aḥmad 15798). Ce qu'on raconte de ses combats à Uḥud, en revanche, n'est pas établi.
 
 ---
 
@@ -154,8 +158,10 @@ Umm Salīṭ recousait des outres ; 'Umar s'en souvenait encore des années apr�
 | **Sahih Al-Bukhari** — n° 1520, 2799, 2875, 2880, 2881, 2882, 2924, 2979 et 3679 | Imam Al-Bukhari |
 | **Sahih Muslim** — n° 1809, 1812 et 2545 | Imam Muslim |
 | **Jami' At-Tirmidhi** — n° 3211 | At-Tirmidhi |
+| **Fatḥ al-Bārī** (éd. as-Salafiyya) — t. 11, p. 75-76 | Ibn Ḥajar |
+| **Musnad Aḥmad** — n° 15798, éd. ar-Risāla (t. 25, p. 89-95), avec le jugement d'al-Arna'ūṭ | Imam Ahmad |
 
-> 💡 **D'où viennent ces paroles ?** Chaque récit de cette leçon vient du Coran ou des recueils de hadiths, avec son numéro. Les exploits de Nusayba bint Ka'b (Umm 'Umāra) à Uhud, ses douze blessures, Ibn Qami'a, la parole « où que je me tourne, je la voyais combattre », sa main perdue à al-Yamāma et la mort de son fils Ḥabīb viennent d'Ibn Sa'd et d'al-Wāqidī, et non des recueils suivis par ce cours : nous les avons retirés, comme le nombre des participants à al-'Aqaba et la liste de ses batailles. Nous avons retiré entièrement Khawla bint al-Azwar : ses exploits (le cavalier noir, la révolte des captives, la parole prêtée à Khālid) ne figurent dans aucun des recueils suivis par ce cours. Nous avons aussi retiré l'histoire de Ṣafiyya bint 'Abd al-Muṭṭalib et de l'espion au Fossé, la gifle d'Abū Jahl à Asmā', la phrase « Meurs libre plutôt que de te rendre », son âge, l'île de Chypre et la date de 649, et les tableaux sur le « courage sans genre ». Pour aller plus loin, étudiez la Sîra et le fiqh du jihad auprès d'un maître : rapprochez-vous des savants et des enseignants de confiance de votre ville, et posez-leur vos questions. ﴿ Demandez donc aux gens du rappel si vous ne savez pas ﴾ [An-Nahl : 43]
+> 💡 **D'où viennent ces paroles ?** Chaque récit de cette leçon vient du Coran ou des recueils de hadiths, avec son numéro, sauf ceux dont nous donnons l'ouvrage, l'édition, le tome et la page. Les exploits de Nusayba bint Ka'b (Umm 'Umāra) à Uhud, ses douze blessures, Ibn Qami'a, la parole « où que je me tourne, je la voyais combattre », sa main perdue à al-Yamāma et la mort de son fils Ḥabīb viennent d'Ibn Sa'd et d'al-Wāqidī, et non des recueils suivis par ce cours : nous les avons retirés, comme la liste de ses batailles. Nous avons retiré entièrement Khawla bint al-Azwar : ses exploits (le cavalier noir, la révolte des captives, la parole prêtée à Khālid) ne figurent dans aucun des recueils suivis par ce cours. Nous avons aussi retiré l'histoire de Ṣafiyya bint 'Abd al-Muṭṭalib et de l'espion au Fossé, la gifle d'Abū Jahl à Asmā', la phrase « Meurs libre plutôt que de te rendre », son âge, et les tableaux sur le « courage sans genre ». La date et le lieu de la campagne d'Umm Ḥarām (Chypre, en l'an 28, sous le califat de 'Uthmān) sont donnés d'après Ibn Ḥajar, et la présence d'Umm 'Umāra à al-'Aqaba d'après le *Musnad* d'Aḥmad. Pour aller plus loin, étudiez la Sîra et le fiqh du jihad auprès d'un maître : rapprochez-vous des savants et des enseignants de confiance de votre ville, et posez-leur vos questions. ﴿ Demandez donc aux gens du rappel si vous ne savez pas ﴾ [An-Nahl : 43]
 
 ---
 

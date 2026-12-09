@@ -85,6 +85,8 @@ Umm Ḥarām bint Milḥān, Anas's maternal aunt, relates:
 
 She had also heard the Prophet ﷺ say: *"The first army of my community to campaign by sea has made [Paradise] binding for itself."* She had asked: *"Messenger of Allah, will I be among them?"* He had said: *"You are among them"* (al-Bukhārī 2924).
 
+This first expedition by sea took place in the year 28 AH, under the caliphate of 'Uthmān, when Mu'āwiya was governor of Syria: it was the campaign of Cyprus (Ibn Ḥajar, *Fatḥ al-Bārī*, as-Salafiyya ed., vol. 11, p. 75-76).
+
 ---
 
 ## 🙋‍♀️ 6. Umm 'Umāra: "And the Women?"
@@ -104,6 +106,8 @@ The answer came from the heavens:
 > *"Indeed, the Muslim men and Muslim women, the believing men and believing women, the obedient men and obedient women, the truthful men and truthful women, the patient men and patient women, the humble men and humble women, the charitable men and charitable women, the fasting men and fasting women, the men who guard their private parts and the women who do so, and the men who remember Allah often and the women who do so - for them Allah has prepared forgiveness and a great reward."*
 >
 > — **[Al-Ahzab : 35]**
+
+Umm 'Umāra, whose name was Nusayba bint Ka'b, had been one of only two women present on the night of al-'Aqaba, when the Anṣār pledged allegiance to the Prophet ﷺ before the emigration. Ka'b ibn Mālik relates: *"We were seventy men, and with us two of their women: Nusayba bint Ka'b, Umm 'Umāra, of the women of the Banū Māzin ibn an-Najjār, and Asmā' bint 'Amr ibn 'Adī, of the women of the Banū Salima"*; al-Arna'ūṭ judges this hadith strong (Musnad Aḥmad 15798). What is told of her fighting at Uḥud, on the other hand, is not established.
 
 ---
 
@@ -154,8 +158,10 @@ Umm Salīṭ stitched waterskins; 'Umar still remembered it years later. What qu
 | **Sahih Al-Bukhari** — no. 1520, 2799, 2875, 2880, 2881, 2882, 2924, 2979 and 3679 | Imam Al-Bukhari |
 | **Sahih Muslim** — no. 1809, 1812 and 2545 | Imam Muslim |
 | **Jami' At-Tirmidhi** — no. 3211 | At-Tirmidhi |
+| **Fatḥ al-Bārī** (as-Salafiyya ed.) — vol. 11, p. 75-76 | Ibn Ḥajar |
+| **Musnad Aḥmad** — no. 15798, ar-Risāla ed. (vol. 25, p. 89-95), with al-Arna'ūṭ's verdict | Imam Ahmad |
 
-> 💡 **Where do these words come from?** Every account in this lesson comes from the Quran or the collections of hadith, with its number. The exploits of Nusayba bint Ka'b (Umm 'Umāra) at Uhud, her twelve wounds, Ibn Qami'a, the words "wherever I turned, I saw her fighting", the hand she lost at al-Yamāma and the killing of her son Ḥabīb were attributed to Ibn Sa'd and al-Wāqidī, not to the collections this course follows: we have removed them, as well as the number of those present at al-'Aqaba and the list of her battles. We have removed Khawla bint al-Azwar entirely: her exploits (the black knight, the revolt of the captives, the words attributed to Khālid) are not found in any of the collections this course follows. We have also removed the story of Ṣafiyya bint 'Abd al-Muṭṭalib and the spy at the Trench, Abū Jahl's slap to Asmā', the sentence "Die free rather than surrender", her age, the island of Cyprus and the date 649, and the tables about "courage that has no gender". To go further, study the Sīra and the fiqh of jihad with a teacher: draw close to the scholars and trusted teachers of your town, and put your questions to them. ﴿ So ask the people of the message if you do not know ﴾ [An-Nahl : 43]
+> 💡 **Where do these words come from?** Every account in this lesson comes from the Quran or the collections of hadith, with its number, except those for which we give the book, edition, volume and page. The exploits of Nusayba bint Ka'b (Umm 'Umāra) at Uhud, her twelve wounds, Ibn Qami'a, the words "wherever I turned, I saw her fighting", the hand she lost at al-Yamāma and the killing of her son Ḥabīb were attributed to Ibn Sa'd and al-Wāqidī, not to the collections this course follows: we have removed them, as well as the list of her battles. We have removed Khawla bint al-Azwar entirely: her exploits (the black knight, the revolt of the captives, the words attributed to Khālid) are not found in any of the collections this course follows. We have also removed the story of Ṣafiyya bint 'Abd al-Muṭṭalib and the spy at the Trench, Abū Jahl's slap to Asmā', the sentence "Die free rather than surrender", her age, and the tables about "courage that has no gender". The date and place of Umm Ḥarām's campaign (Cyprus, in the year 28, under the caliphate of 'Uthmān) are given after Ibn Ḥajar, and Umm 'Umāra's presence at al-'Aqaba after the *Musnad* of Aḥmad. To go further, study the Sīra and the fiqh of jihad with a teacher: draw close to the scholars and trusted teachers of your town, and put your questions to them. ﴿ So ask the people of the message if you do not know ﴾ [An-Nahl : 43]
 
 ---
 

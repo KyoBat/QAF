@@ -29,6 +29,10 @@ And for the one forced to renounce, Allah said:
 >
 > — **[An-Nahl : 106]**
 
+Sumayya did not come out of it alive. Mujāhid reports that Abū Jahl came to her and killed her with a thrust of his spear; Ibn Ḥajar says of this report: *"It is mursal, with an authentic chain"* (Mujāhid did not witness it). Mujāhid also said, through another authentic chain: *"The first martyr of Islam was Sumayya, the mother of 'Ammār"* (Ibn Ḥajar, *al-Iṣāba fī Tamyīz aṣ-Ṣaḥāba*, Dār al-Kutub al-'Ilmiyya ed., vol. 8, p. 190).
+
+Other believing women, who were slaves, were bought and freed. Ibn Isḥāq reports that before the emigration Abū Bakr freed, because of their Islam, six people besides Bilāl, among them Umm 'Ubays, Zinnīra, an-Nahdiyya and her daughter (Ibn Hishām, *as-Sīra an-Nabawiyya*, as-Saqqā ed., vol. 1, p. 318).
+
 ---
 
 ## 🪢 2. Tied Up by Her Own Brother
@@ -125,8 +129,10 @@ Asmā' could have kept silent before 'Umar. She would not eat until she had aske
 |------|--------|
 | **Sahih Al-Bukhari** — no. 763, 1357, 2711, 3660, 3678, 3867, 4230, 4231, 4588 and 4891 | Imam Al-Bukhari |
 | **Sunan Ibn Majah** — no. 150 | Ibn Majah |
+| **al-Iṣāba fī Tamyīz aṣ-Ṣaḥāba** (Dār al-Kutub al-'Ilmiyya ed.) — vol. 8, p. 190 | Ibn Ḥajar |
+| **as-Sīra an-Nabawiyya** (as-Saqqā ed.) — vol. 1, p. 318 | Ibn Hishām |
 
-> 💡 **Where do these words come from?** Every account in this lesson comes from the Quran or the collections of hadith, with its number. We have removed the saying "Patience, family of Yāsir, your appointment is Paradise", cited as "al-Ḥākim, authenticated": its chains are disputed, and al-Arna'ūṭ judges the one in the Musnad to be broken (no. 439, ar-Risāla edition, vol. 1 p. 493). The account of Sumayya's death by Abū Jahl's spear, the title of "first martyr", her age and the death of Yāsir are not found in the collections this course follows: they come from the books of Sīra. We have also removed the stories of Umm 'Ubays, of Zinnīra and her restored sight, of an-Nahdiyya and her daughter, of Lubayna and of Umm Sharīk (the waterskin sent down from the sky), Abū Bakr's dialogue with his father and the revelation of Surat al-Layl about it, the story of 'Ammār linked to verse 106 of an-Nahl, the table of the periods of persecution and the diagram of the family of Yāsir. To go further, study the Sīra with a teacher: draw close to the scholars and trusted teachers of your town, and put your questions to them. ﴿ So ask the people of the message if you do not know ﴾ [An-Nahl : 43]
+> 💡 **Where do these words come from?** Every account in this lesson comes from the Quran or the collections of hadith, with its number, except those for which we give the book, edition, volume and page. We have removed the saying "Patience, family of Yāsir, your appointment is Paradise", cited as "al-Ḥākim, authenticated": its chains are disputed, and al-Arna'ūṭ judges the one in the Musnad to be broken (no. 439, ar-Risāla edition, vol. 1 p. 493). Sumayya's death by Abū Jahl's spear and the title of "first martyr" are not in the collections of hadith, but Mujāhid reports them, with chains Ibn Ḥajar judges authentic: we give them after *al-Iṣāba*. Her age and the death of Yāsir come from the books of Sīra. The names of the believing women Abū Bakr freed (Umm 'Ubays, Zinnīra, an-Nahdiyya and her daughter) come from Ibn Isḥāq: we give them with their source. We have removed what is added to them (Zinnīra's restored sight), the story of Lubayna, that of Umm Sharīk (the waterskin sent down from the sky), Abū Bakr's dialogue with his father and the revelation of Surat al-Layl about it, the story of 'Ammār linked to verse 106 of an-Nahl, the table of the periods of persecution and the diagram of the family of Yāsir. To go further, study the Sīra with a teacher: draw close to the scholars and trusted teachers of your town, and put your questions to them. ﴿ So ask the people of the message if you do not know ﴾ [An-Nahl : 43]
 
 ---
 

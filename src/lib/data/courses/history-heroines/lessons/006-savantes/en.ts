@@ -29,6 +29,8 @@ Abū Hurayra used to say in his sermons: *"Whoever is overtaken by dawn in a sta
 
 The great narrator of hadith deferred to the women who had lived in the Prophet's ﷺ house.
 
+Their knowledge can also be counted: adh-Dhahabī numbers two thousand two hundred and ten hadiths transmitted by 'Ā'isha, and three hundred and seventy-eight by Umm Salama (adh-Dhahabī, *Siyar A'lām an-Nubalā'*, ar-Risāla ed., vol. 2, p. 139 and 210).
+
 ---
 
 ## ⚖️ 2. Umm Salama's Answer
@@ -147,12 +149,12 @@ The hadith specialists sifted through thousands of narrators. In his great book 
 |------|--------|
 | **Sahih Al-Bukhari** — no. 101, 324, 1925, 1926, 4909, 4986 and 4987; chapter title cited from the as-Sulṭāniyya edition (vol. 1 p. 165) | Imam Al-Bukhari |
 | **Sahih Muslim** — no. 1109 | Imam Muslim |
-| **Siyar A'lām an-Nubalā'** — ar-Risāla edition, vol. 4 p. 277-278 and 507-508, vol. 18 p. 233-234 | Adh-Dhahabī |
+| **Siyar A'lām an-Nubalā'** — ar-Risāla edition, vol. 2 p. 139 and 210, vol. 4 p. 277-278 and 507-508, vol. 18 p. 233-234 | Adh-Dhahabī |
 | **Mīzān al-I'tidāl** — vol. 4 p. 604 (Shamela text no. 1692) | Adh-Dhahabī |
 | **al-Jawāhir al-Muḍiyya fī Ṭabaqāt al-Ḥanafiyya** — al-Ḥulw edition, vol. 4 p. 122-123 | 'Abd al-Qādir al-Qurashī |
 | **Taqrīb at-Tahdhīb** — no. 615, vol. 1 p. 118 | Ibn Ḥajar |
 
-> 💡 **Where do these words come from?** The accounts of the women Companions come from the collections of hadith, with their numbers; the words about the following generations were read in adh-Dhahabī's Siyar and Mīzān and in al-Jawāhir al-Muḍiyya, at the volume and page given. We have removed the unsourced figures ("2,210 hadiths" and "more than 200 students" for 'Ā'isha, "378" for Umm Salama, "60" for Ḥafṣa), the words of Masrūq and 'Urwa quoted without a reference, the words of Iyās ibn Mu'āwiya on Ḥafṣa bint Sīrīn and her learning the Quran at twelve (adh-Dhahabī introduces them with "it is reported"), the phrase "a sea that is never drained" about 'Amra (its chain passes through Ayyūb ibn Suwayd, "truthful, makes mistakes" according to Ibn Ḥajar, Taqrīb no. 615), the claim that Mālik was her student and the order of 'Umar ibn 'Abd al-'Azīz, the sentence attributed to al-Kāsānī about his wife (absent from her entry), the entries on Fāṭima bint al-Mundhir, Fāṭima bint 'Abbās and 'Ā'isha bint 'Abd al-Hādī, which we could not verify in their sources, and the tables and statistics on ijāzas. Umm Salama's hadith on menstruation (al-Bukhārī 298) belongs to the fiqh of purification. The history of women scholars is vast: study it with the scholars, and put your questions to them. ﴿ So ask the people of the message if you do not know ﴾ [An-Nahl : 43]
+> 💡 **Where do these words come from?** The accounts of the women Companions come from the collections of hadith, with their numbers; the words about the following generations were read in adh-Dhahabī's Siyar and Mīzān and in al-Jawāhir al-Muḍiyya, at the volume and page given. We have removed the unsourced figures ("more than 200 students" for 'Ā'isha, "60" for Ḥafṣa), the words of Masrūq and 'Urwa quoted without a reference, the words of Iyās ibn Mu'āwiya on Ḥafṣa bint Sīrīn and her learning the Quran at twelve (adh-Dhahabī introduces them with "it is reported"), the phrase "a sea that is never drained" about 'Amra (its chain passes through Ayyūb ibn Suwayd, "truthful, makes mistakes" according to Ibn Ḥajar, Taqrīb no. 615), the claim that Mālik was her student and the order of 'Umar ibn 'Abd al-'Azīz, the sentence attributed to al-Kāsānī about his wife (absent from her entry), the entries on Fāṭima bint al-Mundhir, Fāṭima bint 'Abbās and 'Ā'isha bint 'Abd al-Hādī, which we could not verify in their sources, and the tables and statistics on ijāzas. Umm Salama's hadith on menstruation (al-Bukhārī 298) belongs to the fiqh of purification. The number of hadiths of 'Ā'isha and Umm Salama is given after the *Siyar*, read in the edition indicated. The history of women scholars is vast: study it with the scholars, and put your questions to them. ﴿ So ask the people of the message if you do not know ﴾ [An-Nahl : 43]
 
 ---
 

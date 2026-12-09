@@ -89,6 +89,8 @@ Son neveu 'Urwa vint un jour lui soumettre sa lecture d'un verset sur aṣ-Ṣaf
 
 Quand 'Urwa rapporta cette explication au savant Abū Bakr ibn 'Abd ar-Raḥmān, celui-ci dit : *« Voilà une science que je n'avais jamais entendue »* (al-Bukhārī 1643). Le verset en question : ﴿ AS-Safâ et Al-Marwah sont vraiment parmi les lieux sacrés d'Allah ﴾ [Al-Baqarah : 158].
 
+Adh-Dhahabī compte les hadiths qu'elle a transmis : *« Le recueil de 'Ā'isha atteint deux mille deux cent dix hadiths ; al-Bukhārī et Muslim s'accordent sur cent soixante-quatorze d'entre eux »* (adh-Dhahabī, *Siyar A'lām an-Nubalā'*, éd. ar-Risāla, t. 2, p. 139).
+
 ---
 
 ## 🤲 6. Une Main qui ne Retenait Rien
@@ -155,8 +157,9 @@ Quand on l'accusa, 'Ā'isha ne se défendit pas par mille arguments : elle remit
 | **Sahih Muslim** — n° 300 et 2384 | Imam Muslim |
 | **Jami' At-Tirmidhi** — n° 3883 | At-Tirmidhi |
 | **Sunan Abi Dawud** — n° 2578 | Abu Dawud |
+| **Siyar A'lām an-Nubalā'** (éd. ar-Risāla) — t. 2, p. 139 | Adh-Dhahabī |
 
-> 💡 **D'où viennent ces paroles ?** Chaque récit de cette leçon vient du Coran ou des recueils de hadiths, avec son numéro. Nous avons retiré le tableau des titres (dont « al-Ḥumayrā' »), les dates et les durées, le classement des rapporteurs avec le chiffre de « 2 210 hadiths », le tableau des domaines (médecine, poésie, généalogie), le tableau des Compagnons « corrigés » (le châtiment de la tombe ne fut pas un désaccord avec 'Umar), la parole attribuée à az-Zuhrī sans chaîne, celle de Mūsā ibn Ṭalḥa sur son éloquence (At-Tirmidhi 3884, chaîne jugée faible par Zubayr 'Alī Zay), les « 70 000 dirhams » de Ṣifat aṣ-Ṣafwa, le tableau de la bataille du Chameau et la phrase de regret qui l'accompagnait, la date de sa mort et le nom de celui qui pria sur elle. Les événements entre Compagnons sont un sujet que les savants ont traité avec leurs preuves et avec respect pour tous : étudiez-le auprès d'eux. Rapprochez-vous des savants et des enseignants de confiance de votre ville, et posez-leur vos questions. ﴿ Demandez donc aux gens du rappel si vous ne savez pas ﴾ [An-Nahl : 43]
+> 💡 **D'où viennent ces paroles ?** Chaque récit de cette leçon vient du Coran ou des recueils de hadiths, avec son numéro, sauf ceux dont nous donnons l'ouvrage, l'édition, le tome et la page. Nous avons retiré le tableau des titres (dont « al-Ḥumayrā' »), les dates et les durées, le classement des rapporteurs, le tableau des domaines (médecine, poésie, généalogie), le tableau des Compagnons « corrigés » (le châtiment de la tombe ne fut pas un désaccord avec 'Umar), la parole attribuée à az-Zuhrī sans chaîne, celle de Mūsā ibn Ṭalḥa sur son éloquence (At-Tirmidhi 3884, chaîne jugée faible par Zubayr 'Alī Zay), les « 70 000 dirhams » de Ṣifat aṣ-Ṣafwa, le tableau de la bataille du Chameau et la phrase de regret qui l'accompagnait, la date de sa mort et le nom de celui qui pria sur elle. Le nombre de ses hadiths est donné d'après le *Siyar* d'adh-Dhahabī, lu dans l'édition indiquée. Les événements entre Compagnons sont un sujet que les savants ont traité avec leurs preuves et avec respect pour tous : étudiez-le auprès d'eux. Rapprochez-vous des savants et des enseignants de confiance de votre ville, et posez-leur vos questions. ﴿ Demandez donc aux gens du rappel si vous ne savez pas ﴾ [An-Nahl : 43]
 
 ---
 

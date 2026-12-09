@@ -89,6 +89,8 @@ Her nephew 'Urwa once brought her his reading of a verse about aṣ-Ṣafā and 
 
 When 'Urwa reported this explanation to the scholar Abū Bakr ibn 'Abd ar-Raḥmān, he said: *"This is knowledge I had never heard"* (al-Bukhārī 1643). The verse in question: ﴿ Indeed, as-Safa and al-Marwah are among the symbols of Allah ﴾ [Al-Baqarah : 158].
 
+Adh-Dhahabī counts the hadiths she transmitted: *"The Musnad of 'Ā'isha reaches two thousand two hundred and ten hadiths; al-Bukhārī and Muslim agree on one hundred and seventy-four of them"* (adh-Dhahabī, *Siyar A'lām an-Nubalā'*, ar-Risāla ed., vol. 2, p. 139).
+
 ---
 
 ## 🤲 6. A Hand That Held Nothing Back
@@ -155,8 +157,9 @@ When she was accused, 'Ā'isha did not defend herself with a thousand arguments:
 | **Sahih Muslim** — no. 300 and 2384 | Imam Muslim |
 | **Jami' At-Tirmidhi** — no. 3883 | At-Tirmidhi |
 | **Sunan Abi Dawud** — no. 2578 | Abu Dawud |
+| **Siyar A'lām an-Nubalā'** (ar-Risāla ed.) — vol. 2, p. 139 | Adh-Dhahabī |
 
-> 💡 **Where do these words come from?** Every account in this lesson comes from the Quran or the collections of hadith, with its number. We have removed the table of titles (including "al-Ḥumayrā'"), the dates and durations, the ranking of narrators with the figure of "2,210 hadiths", the table of fields (medicine, poetry, genealogy), the table of Companions she "corrected" (the punishment of the grave was not a disagreement with 'Umar), the saying attributed to az-Zuhrī without a chain, that of Mūsā ibn Ṭalḥa about her eloquence (At-Tirmidhi 3884, chain judged weak by Zubair Ali Zai), the "70,000 dirhams" from Ṣifat aṣ-Ṣafwa, the table of the battle of the Camel with the sentence of regret that went with it, the date of her death and the name of the one who led her funeral prayer. The events between the Companions are a subject the scholars have treated with their evidence and with respect for all: study it with them. Draw close to the scholars and trusted teachers of your town, and put your questions to them. ﴿ So ask the people of the message if you do not know ﴾ [An-Nahl : 43]
+> 💡 **Where do these words come from?** Every account in this lesson comes from the Quran or the collections of hadith, with its number, except those for which we give the book, edition, volume and page. We have removed the table of titles (including "al-Ḥumayrā'"), the dates and durations, the ranking of narrators, the table of fields (medicine, poetry, genealogy), the table of Companions she "corrected" (the punishment of the grave was not a disagreement with 'Umar), the saying attributed to az-Zuhrī without a chain, that of Mūsā ibn Ṭalḥa about her eloquence (At-Tirmidhi 3884, chain judged weak by Zubair Ali Zai), the "70,000 dirhams" from Ṣifat aṣ-Ṣafwa, the table of the battle of the Camel with the sentence of regret that went with it, the date of her death and the name of the one who led her funeral prayer. The number of her hadiths is given after adh-Dhahabī's *Siyar*, read in the edition indicated. The events between the Companions are a subject the scholars have treated with their evidence and with respect for all: study it with them. Draw close to the scholars and trusted teachers of your town, and put your questions to them. ﴿ So ask the people of the message if you do not know ﴾ [An-Nahl : 43]
 
 ---
 

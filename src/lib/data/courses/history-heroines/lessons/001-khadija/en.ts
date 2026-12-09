@@ -43,6 +43,8 @@ The call began small. 'Ammār ibn Yāsir remembered those days:
 
 Through those hard years in Mecca, Khadīja was at his side. The Prophet ﷺ took no other wife as long as she lived: *"The Prophet ﷺ did not marry any other woman in Khadīja's lifetime, until she died"* (Muslim 2436).
 
+How this marriage came about, the scholars of the Sīra relate. Khadīja was a merchant of standing and wealth, who entrusted her goods to men. What she heard of the Prophet's ﷺ truthfulness, his trustworthiness and his character led her to entrust hers to him for Syria, with her servant Maysara (Ibn Hishām, *as-Sīra an-Nabawiyya*, as-Saqqā ed., vol. 1, p. 187-188). He was twenty-five; he went as far as Buṣrā, then married her on his return (Ibn al-Qayyim, *Zād al-Ma'ād*, ar-Risāla ed., vol. 1, p. 75-76). Khadīja's age, however, is disputed: forty has been said, but other figures have been put forward, and nothing authentic settles it.
+
 ---
 
 ## 🕊️ 3. The Greeting of Her Lord
@@ -134,8 +136,10 @@ On the night the Prophet ﷺ was afraid, Khadīja did not lecture him: she remin
 | **Sahih Al-Bukhari** — no. 3, 3432, 3660, 3818, 3819, 3820 and 3896 | Imam Al-Bukhari |
 | **Sahih Muslim** — no. 2430, 2432, 2435, 2436 and 2437 | Imam Muslim |
 | **Musnad Ahmad** — no. 2668, ar-Risāla edition, with al-Arna'ūṭ's verdicts | Imam Ahmad |
+| **as-Sīra an-Nabawiyya** (as-Saqqā ed.) — vol. 1, p. 187-188 | Ibn Hishām |
+| **Zād al-Ma'ād** (ar-Risāla ed.) — vol. 1, p. 75-76 | Ibn al-Qayyim |
 
-> 💡 **Where do these words come from?** Every account in this lesson comes from the Quran or the collections of hadith, with its number; the chain from the Musnad is judged by al-Arna'ūṭ (vol. 4 p. 409). We have removed what comes only from the books of Sīra: the journey to Syria with Maysara, the monk and the angels giving him shade, the ages at marriage (25 and 40), the dowry of twenty camels, Nafīsa as go-between, the guardian, the nickname "princess of Quraysh", her previous marriages, the table of children, the sale of her wealth during the boycott and the name "year of sorrow". We have also removed the sentence of Ibn Isḥāq, the one attributed to adh-Dhahabī without a reference, and the hadith "she believed in me when people disbelieved in me" (Musnad Aḥmad 24864): its chain passes through Mujālid ibn Sa'īd, a weak narrator, and al-Arna'ūṭ only accepts it as supporting evidence (vol. 41 p. 356). The hadith of the four women was cited as "Aḥmad 2903": its number is 2668. To go further, study the Sīra with a teacher: draw close to the scholars and trusted teachers of your town, and put your questions to them. ﴿ So ask the people of the message if you do not know ﴾ [An-Nahl : 43]
+> 💡 **Where do these words come from?** Every account in this lesson comes from the Quran or the collections of hadith, with its number, except those for which we give the book, edition, volume and page; the chain from the Musnad is judged by al-Arna'ūṭ (vol. 4 p. 409). We have removed what comes only from the books of Sīra: the monk and the angels giving him shade, Khadīja's age at marriage (forty according to one view, not established), the dowry of twenty camels, Nafīsa as go-between, the guardian, the nickname "princess of Quraysh", her previous marriages, the table of children, the sale of her wealth during the boycott and the name "year of sorrow". We have also removed the sentence of Ibn Isḥāq, the one attributed to adh-Dhahabī without a reference, and the hadith "she believed in me when people disbelieved in me" (Musnad Aḥmad 24864): its chain passes through Mujālid ibn Sa'īd, a weak narrator, and al-Arna'ūṭ only accepts it as supporting evidence (vol. 41 p. 356). The hadith of the four women was cited as "Aḥmad 2903": its number is 2668. The trading for Khadīja with Maysara and the Prophet's ﷺ age at his marriage are reported by the scholars of the Sīra: we give them after Ibn Hishām and Ibn al-Qayyim, read in the edition indicated. To go further, study the Sīra with a teacher: draw close to the scholars and trusted teachers of your town, and put your questions to them. ﴿ So ask the people of the message if you do not know ﴾ [An-Nahl : 43]
 
 ---
 
