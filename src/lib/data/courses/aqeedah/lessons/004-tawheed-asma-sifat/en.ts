@@ -11,7 +11,7 @@ export const content = `# 📜 Tawheed Al-Asma wa Sifat — His Names and Attrib
 
 ## 🔍 What Is the Tawḥīd of Names and Attributes?
 
-It is to believe in Allah as He has described Himself and as His Messenger ﷺ has described Him. Ibn Taymiyyah put it this way: *"Part of faith in Allah is to believe in what He has described Himself with in His Book and in what His Messenger Muhammad ﷺ has described Him with, without distortion or negation, and without asking how or likening Him [to anything]"* (Ibn Taymiyyah, *al-'Aqīdah al-Wāsiṭiyyah*, p. 57).
+It is to believe in Allah as He has described Himself and as His Messenger ﷺ has described Him. Ibn Taymiyyah put it this way: *"Part of faith in Allah is to believe in what He has described Himself with in His Book and in what His Messenger Muhammad ﷺ has described Him with, without distortion or negation, and without asking how or likening Him [to anything]"* (Ibn Taymiyyah, *al-'Aqīdah al-Wāsiṭiyyah*, in *Majmū' al-Fatāwā*, vol. 3 p. 129).
 
 | What we avoid | Meaning |
 |:--|:--|
@@ -182,11 +182,11 @@ One night, 'Ā'ishah looked for the Prophet ﷺ in the darkness; her hand fell o
 
 | 🎯 Point | 📋 Key takeaway | 📝 Proof |
 |:---|:---|:---|
-| **🔍 THE RULE** | Affirm without likening, deny any resemblance | Ash-Shura 11, al-Wāsiṭiyyah p. 57 |
+| **🔍 THE RULE** | Affirm without likening, deny any resemblance | Ash-Shura 11, al-Wāsiṭiyyah (*Majmū' al-Fatāwā*, vol. 3 p. 129) |
 | **✨ THE NAMES** | 99 names, all beautiful, call upon Him by them | Al-Bukhari 2736, Al-A'raf 180 |
 | **💎 THE ATTRIBUTES** | Hearing, sight, speech, Hands, Face, elevation, descent | Al-Mujadilah 1, An-Nisa' 164, Sad 75, Ta-Ha 5, Al-Bukhari 1145 |
 | **📜 THE RABBI** | Allah was not appraised with true appraisal | Al-Bukhari 4811, Az-Zumar 67 |
 | **🛡️ THE DOUBTS** | No likening, no denial, no "how" | Al-Ikhlas 4, Abu Dawud 4728 |
 
-> 💡 **Where do these words come from?** Ibn Taymiyyah's words were read in *al-'Aqīdah al-Wāsiṭiyyah* (Aḍwā' as-Salaf ed., Riyadh, p. 57). To go further, study these sources with a teacher: draw close to the scholars and trusted teachers of your town, and put your questions to them. ﴿ So ask the people of the message if you do not know ﴾ [An-Nahl : 43]
+> 💡 **Where do these words come from?** Ibn Taymiyyah's words were read in *al-'Aqīdah al-Wāsiṭiyyah*, as printed in *Majmū' al-Fatāwā* (compiled by Ibn Qāsim, King Fahd Complex ed., Medina, 1425/2004), vol. 3 p. 129. To go further, study these sources with a teacher: draw close to the scholars and trusted teachers of your town, and put your questions to them. ﴿ So ask the people of the message if you do not know ﴾ [An-Nahl : 43]
 `

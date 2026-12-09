@@ -21,7 +21,7 @@ const content = `
 ### Technical meaning
 | Term | Definition |
 |------|------------|
-| **Karama** | Ibn Taymiyya: the extraordinary things Allah brings about at the hands of His allies (Al-'Aqida al-Wasitiyya, p. 123) |
+| **Karama** | Ibn Taymiyya: the extraordinary things Allah brings about at the hands of His allies (Al-'Aqida al-Wasitiyya, in Majmu' al-Fatawa, vol. 3 p. 156) |
 | **The Wali (ally of Allah)** | ﴿ الَّذِينَ آمَنُوا وَكَانُوا يَتَّقُونَ ﴾ (Yunus: 63) |
 
 ---
@@ -30,7 +30,7 @@ const content = `
 
 ### Affirmation
 
-Ibn Taymiyya counts among the foundations of Ahl as-Sunnah belief in the karamat of the allies of Allah (Al-'Aqida al-Wasitiyya, p. 123).
+Ibn Taymiyya counts among the foundations of Ahl as-Sunnah belief in the karamat of the allies of Allah (Al-'Aqida al-Wasitiyya, in Majmu' al-Fatawa, vol. 3 p. 156).
 
 | Evidence | Meaning |
 |----------|---------|
@@ -203,7 +203,7 @@ Ibn Taymiyya counts among the foundations of Ahl as-Sunnah belief in the karamat
 | The Qur'an | — |
 | Sahih al-Bukhari, Sahih Muslim | — |
 | Sunan Abi Dawud, Jami' at-Tirmidhi | — |
-| Al-'Aqida al-Wasitiyya (Adwa' as-Salaf ed.) — p. 123 | Ibn Taymiyya |
+| Al-'Aqida al-Wasitiyya, in Majmu' al-Fatawa (compiled by Ibn Qasim, King Fahd Complex ed., 1425/2004) — vol. 3 p. 156 | Ibn Taymiyya |
 
 > 💡 **Where do these words come from?** The scholars' words in this lesson were read in the books above, at the volumes and pages given. To go further, study these sources with a teacher: draw close to the scholars and trusted teachers of your town, and put your questions to them. ﴿ So ask the people of the message if you do not know ﴾ [An-Nahl : 43]
 
