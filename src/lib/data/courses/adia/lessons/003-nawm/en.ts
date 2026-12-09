@@ -42,7 +42,36 @@ From Ḥudhayfah — may Allah be pleased with him — who said:
 
 ---
 
-## 🤲 ② Invocation 2: The Three Protecting Surahs (Al-Mu'awwidhāt)
+## 🤲 ② Invocation 2: Āyat al-Kursī (The Throne Verse)
+
+> **🟢 ﴿ اللَّهُ لَا إِلَٰهَ إِلَّا هُوَ الْحَيُّ الْقَيُّومُ ۚ لَا تَأْخُذُهُ سِنَةٌ وَلَا نَوْمٌ ۚ لَّهُ مَا فِي السَّمَاوَاتِ وَمَا فِي الْأَرْضِ ۗ مَن ذَا الَّذِي يَشْفَعُ عِندَهُ إِلَّا بِإِذْنِهِ ۚ يَعْلَمُ مَا بَيْنَ أَيْدِيهِمْ وَمَا خَلْفَهُمْ ۖ وَلَا يُحِيطُونَ بِشَيْءٍ مِّنْ عِلْمِهِ إِلَّا بِمَا شَاءَ ۚ وَسِعَ كُرْسِيُّهُ السَّمَاوَاتِ وَالْأَرْضَ ۖ وَلَا يَئُودُهُ حِفْظُهُمَا ۚ وَهُوَ الْعَلِيُّ الْعَظِيمُ ﴾ 🟢**
+>
+> **📖 Reference:** [Al-Baqarah: 255]
+>
+> **🔢 Repetitions:** 🟢 **Once (×1)**
+
+#### 📚 Source
+
+| Reference | Number | Authenticity |
+|-----------|--------|--------------|
+| **The Noble Qur'an** | Surah Al-Baqarah: 255 | ✅ Qur'an |
+| **Sahih al-Bukhārī** | 2311 | ✅ Authentic |
+
+#### 💎 Protection Throughout the Night
+
+The devil said to Abū Hurayrah — may Allah be pleased with him:
+
+> **« When you go to your bed, recite Āyat al-Kursī until the end of the verse. A guardian from Allah will remain with you, and no devil will approach you until morning. »**
+
+The Prophet ﷺ said: **« He spoke the truth to you, though he is a liar. »**
+
+[Reported by al-Bukhārī: 2311]
+
+> 📌 **On the chain**: al-Bukhārī cites this account from 'Uthmān ibn al-Haytham without saying "he narrated to us". An-Nasā'ī reports it with a complete chain through 'Uthmān ibn al-Haytham (*as-Sunan al-Kubrā*, ar-Risāla ed., no. 10729, vol. 9 p. 351), and Ibn Ḥajar names the other imams who reported it with its chain (*Fatḥ al-Bārī*, as-Salafiyya ed., vol. 4 p. 487-488).
+
+---
+
+## 🤲 ③ Invocation 3: The Three Protecting Surahs (Al-Mu'awwidhāt)
 
 > **🔵 ﴿ قُلْ هُوَ اللَّهُ أَحَدٌ • اللَّهُ الصَّمَدُ • لَمْ يَلِدْ وَلَمْ يُولَدْ • وَلَمْ يَكُن لَّهُ كُفُوًا أَحَدٌ ﴾ 🔵**
 >
@@ -86,7 +115,7 @@ From 'Ā'ishah — may Allah be pleased with her:
 
 ---
 
-## 🤲 ③ Invocation 3: Allāhumma qinī 'adhābaka
+## 🤲 ④ Invocation 4: Allāhumma qinī 'adhābaka
 
 > **🔵 اللَّهُمَّ قِنِي عَذَابَكَ يَوْمَ تَبْعَثُ عِبَادَكَ 🔵**
 >
@@ -111,7 +140,7 @@ From Ḥafṣah — may Allah be pleased with her:
 
 ---
 
-## 🤲 ④ Invocation 4: Tasbīḥ, Taḥmīd, and Takbīr
+## 🤲 ⑤ Invocation 5: Tasbīḥ, Taḥmīd, and Takbīr
 
 > **🔴 سُبْحَانَ اللَّهِ 🔴** (33 times)
 >
@@ -140,7 +169,7 @@ From 'Alī — may Allah be pleased with him:
 
 ---
 
-## 🤲 ⑤ Invocation 5: Allāhumma aslamtu nafsī ilayka
+## 🤲 ⑥ Invocation 6: Allāhumma aslamtu nafsī ilayka
 
 > **🟢 اللَّهُمَّ أَسْلَمْتُ نَفْسِي إِلَيْكَ، وَفَوَّضْتُ أَمْرِي إِلَيْكَ، وَوَجَّهْتُ وَجْهِي إِلَيْكَ، وَأَلْجَأْتُ ظَهْرِي إِلَيْكَ، رَغْبَةً وَرَهْبَةً إِلَيْكَ، لَا مَلْجَأَ وَلَا مَنْجَا مِنْكَ إِلَّا إِلَيْكَ، آمَنْتُ بِكِتَابِكَ الَّذِي أَنْزَلْتَ، وَبِنَبِيِّكَ الَّذِي أَرْسَلْتَ 🟢**
 >
@@ -167,7 +196,7 @@ Then the Prophet ﷺ said: **« If you should die that night, you will die upon 
 
 ---
 
-## 🤲 ⑥ Invocation 6: Al-ḥamdu lillāhi alladhī aṭ'amanā
+## 🤲 ⑦ Invocation 7: Al-ḥamdu lillāhi alladhī aṭ'amanā
 
 > **🟢 الْحَمْدُ لِلَّهِ الَّذِي أَطْعَمَنَا وَسَقَانَا، وَكَفَانَا، وَآوَانَا، فَكَمْ مِمَّنْ لَا كَافِيَ لَهُ وَلَا مُؤْوِيَ 🟢**
 >
@@ -192,7 +221,7 @@ From Anas ibn Mālik — may Allah be pleased with him:
 
 ---
 
-## 🤲 ⑦ Invocation 7: The Last Two Verses of Sūrat Al-Baqarah
+## 🤲 ⑧ Invocation 8: The Last Two Verses of Sūrat Al-Baqarah
 
 > **🟣 ﴿ آمَنَ الرَّسُولُ بِمَا أُنزِلَ إِلَيْهِ مِن رَّبِّهِ وَالْمُؤْمِنُونَ ۚ كُلٌّ آمَنَ بِاللَّهِ وَمَلَائِكَتِهِ وَكُتُبِهِ وَرُسُلِهِ لَا نُفَرِّقُ بَيْنَ أَحَدٍ مِّنْ رُّسُلِهِ ۚ وَقَالُوا سَمِعْنَا وَأَطَعْنَا ۖ غُفْرَانَكَ رَبَّنَا وَإِلَيْكَ الْمَصِيرُ • لَا يُكَلِّفُ اللَّهُ نَفْسًا إِلَّا وُسْعَهَا ۚ لَهَا مَا كَسَبَتْ وَعَلَيْهَا مَا اكْتَسَبَتْ ۗ رَبَّنَا لَا تُؤَاخِذْنَا إِن نَّسِينَا أَوْ أَخْطَأْنَا ۚ رَبَّنَا وَلَا تَحْمِلْ عَلَيْنَا إِصْرًا كَمَا حَمَلْتَهُ عَلَى الَّذِينَ مِن قَبْلِنَا ۚ رَبَّنَا وَلَا تُحَمِّلْنَا مَا لَا طَاقَةَ لَنَا بِهِ ۖ وَاعْفُ عَنَّا وَاغْفِرْ لَنَا وَارْحَمْنَا ۚ أَنتَ مَوْلَانَا فَانصُرْنَا عَلَى الْقَوْمِ الْكَافِرِينَ ﴾ 🟣**
 >
@@ -242,6 +271,7 @@ The Prophet ﷺ said:
 
 | Benefit | Evidence |
 |---------|----------|
+| 🌙 **A guardian until morning** | « A guardian from Allah will remain with you, and no devil will approach you until morning » |
 | 🛡️ **They will suffice him** | « Whoever recites the last two verses of Sūrat Al-Baqarah at night, they will suffice him » |
 | ✨ **Dying upon Fiṭrah** | « If you should die that night, you will die upon the Fiṭrah » |
 | 🌟 **Reward of dhikr** | Remembering Allah in one's last conscious words |
@@ -284,11 +314,12 @@ From Abū Hurayrah — may Allah be pleased with him — the Prophet ﷺ said:
 | 2️⃣ | Perform ablutions | Before sleep |
 | 3️⃣ | Lie on the right side | Sleeping position |
 | 4️⃣ | « Bismika Allāhumma amūtu wa aḥyā » | After lying down |
-| 5️⃣ | The three protecting surahs with blowing and wiping | Three times |
-| 6️⃣ | « Allāhumma qinī 'adhābaka... » | Three times |
-| 7️⃣ | Tasbīḥ, Taḥmīd, and Takbīr | 33+33+34 |
-| 8️⃣ | « Allāhumma aslamtu nafsī ilayka... » | As the last words |
-| 9️⃣ | Last two verses of Al-Baqarah | If able |
+| 5️⃣ | Āyat al-Kursī | Once |
+| 6️⃣ | The three protecting surahs with blowing and wiping | Three times |
+| 7️⃣ | « Allāhumma qinī 'adhābaka... » | Three times |
+| 8️⃣ | Tasbīḥ, Taḥmīd, and Takbīr | 33+33+34 |
+| 9️⃣ | « Allāhumma aslamtu nafsī ilayka... » | As the last words |
+| 🔟 | Last two verses of Al-Baqarah | If able |
 
 ⏱️ **Total time**: 5-10 minutes
 
@@ -339,12 +370,13 @@ From Abū Hurayrah — may Allah be pleased with him — the Prophet ﷺ said:
 | # | Invocation | Frequency |
 |---|------------|-----------|
 | 1️⃣ | **Bismika Allāhumma amūtu wa aḥyā** | 1 |
-| 2️⃣ | **The three protecting surahs** | 3 |
-| 3️⃣ | **Allāhumma qinī 'adhābaka** | 3 |
-| 4️⃣ | **Tasbīḥ, Taḥmīd, and Takbīr** | 100 |
-| 5️⃣ | **Allāhumma aslamtu nafsī** | 1 |
-| 6️⃣ | **Al-ḥamdu lillāhi alladhī aṭ'amanā** | 1 |
-| 7️⃣ | **Last two verses of Al-Baqarah** | 1 |
+| 2️⃣ | **Āyat al-Kursī** | 1 |
+| 3️⃣ | **The three protecting surahs** | 3 |
+| 4️⃣ | **Allāhumma qinī 'adhābaka** | 3 |
+| 5️⃣ | **Tasbīḥ, Taḥmīd, and Takbīr** | 100 |
+| 6️⃣ | **Allāhumma aslamtu nafsī** | 1 |
+| 7️⃣ | **Al-ḥamdu lillāhi alladhī aṭ'amanā** | 1 |
+| 8️⃣ | **Last two verses of Al-Baqarah** | 1 |
 
 ---
 
@@ -355,6 +387,8 @@ From Abū Hurayrah — may Allah be pleased with him — the Prophet ﷺ said:
 3. **Ḥiṣn al-Muslim** — Sa'īd ibn 'Alī al-Qaḥṭānī
 4. **Al-Adhkār** — Imām an-Nawawī
 5. **Sharḥ Ṣaḥīḥ Muslim** — Imām an-Nawawī (vol. 6 p. 91-92)
+6. **as-Sunan al-Kubrā** — Imām an-Nasā'ī (ar-Risāla ed., no. 10729, vol. 9 p. 351)
+7. **Fatḥ al-Bārī** — Ibn Ḥajar (as-Salafiyya ed., vol. 4 p. 487-488)
 
 ---
 

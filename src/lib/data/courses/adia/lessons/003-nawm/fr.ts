@@ -46,7 +46,38 @@ D'après Ḥudhayfah — qu'Allah l'agrée :
 
 ---
 
-## 🤲 ② Invocation 2 : Les Trois Dernières Sourates
+## 🤲 ② Invocation 2 : Āyat al-Kursī
+
+#### Texte Arabe avec Tashkīl Complet
+
+> **🟢 ﴿ اللَّهُ لَا إِلَٰهَ إِلَّا هُوَ الْحَيُّ الْقَيُّومُ ۚ لَا تَأْخُذُهُ سِنَةٌ وَلَا نَوْمٌ ۚ لَّهُ مَا فِي السَّمَاوَاتِ وَمَا فِي الْأَرْضِ ۗ مَن ذَا الَّذِي يَشْفَعُ عِندَهُ إِلَّا بِإِذْنِهِ ۚ يَعْلَمُ مَا بَيْنَ أَيْدِيهِمْ وَمَا خَلْفَهُمْ ۖ وَلَا يُحِيطُونَ بِشَيْءٍ مِّنْ عِلْمِهِ إِلَّا بِمَا شَاءَ ۚ وَسِعَ كُرْسِيُّهُ السَّمَاوَاتِ وَالْأَرْضَ ۖ وَلَا يَئُودُهُ حِفْظُهُمَا ۚ وَهُوَ الْعَلِيُّ الْعَظِيمُ ﴾ 🟢**
+>
+> **📖 Référence:** [Al-Baqarah: 255]
+>
+> **🔢 Répétitions:** 🟢 **Une fois (×1)**
+
+#### 📚 Source
+
+| Référence | Numéro | Authenticité |
+|-----------|--------|--------------|
+| **Le Saint Coran** | Sourate 2, verset 255 | ✅ Coran |
+| **Sahih al-Bukhārī** | 2311 | ✅ Authentique |
+
+#### 💎 Protection Toute la Nuit
+
+Le démon dit à Abū Hurayrah — qu'Allah l'agrée :
+
+> **« Lorsque tu vas te coucher, récite Āyat al-Kursī jusqu'à la fin du verset : un gardien venu d'Allah restera auprès de toi, et aucun démon ne t'approchera jusqu'au matin. »**
+
+Le Prophète ﷺ dit : **« Il t'a dit la vérité alors qu'il est menteur. »**
+
+[Rapporté par al-Bukhārī: 2311]
+
+> 📌 **Sur la chaîne** : al-Bukhārī cite ce récit d'après 'Uthmān ibn al-Haytham, sans dire « il nous a rapporté ». An-Nasā'ī le rapporte avec une chaîne complète qui passe par 'Uthmān ibn al-Haytham (*as-Sunan al-Kubrā*, éd. ar-Risāla, n° 10729, t. 9 p. 351), et Ibn Ḥajar nomme les autres imams qui l'ont rapporté avec sa chaîne (*Fatḥ al-Bārī*, éd. as-Salafiyya, t. 4 p. 487-488).
+
+---
+
+## 🤲 ③ Invocation 3 : Les Trois Dernières Sourates
 
 #### Texte Arabe avec Tashkīl Complet
 
@@ -92,7 +123,7 @@ D'après 'Ā'ishah — qu'Allah l'agrée :
 
 ---
 
-## 🤲 ③ Invocation 3 : Allāhumma qinī 'adhābaka
+## 🤲 ④ Invocation 4 : Allāhumma qinī 'adhābaka
 
 #### Texte Arabe avec Tashkīl Complet
 
@@ -121,7 +152,7 @@ D'après Ḥafṣah — qu'Allah l'agrée :
 
 ---
 
-## 🤲 ④ Invocation 4 : Tasbīḥ, Taḥmīd et Takbīr
+## 🤲 ⑤ Invocation 5 : Tasbīḥ, Taḥmīd et Takbīr
 
 #### Texte Arabe avec Tashkīl Complet
 
@@ -150,7 +181,7 @@ D'après 'Alī — qu'Allah l'agrée :
 
 ---
 
-## 🤲 ⑤ Invocation 5 : Allāhumma aslamtu nafsī ilayk
+## 🤲 ⑥ Invocation 6 : Allāhumma aslamtu nafsī ilayk
 
 #### Texte Arabe avec Tashkīl Complet
 
@@ -181,7 +212,7 @@ Puis le Prophète ﷺ dit : **« Si tu meurs cette nuit-là, tu meurs dans la Fi
 
 ---
 
-## 🤲 ⑥ Invocation 6 : Al-ḥamdu lillāhi alladhī aṭ'amanā
+## 🤲 ⑦ Invocation 7 : Al-ḥamdu lillāhi alladhī aṭ'amanā
 
 #### Texte Arabe avec Tashkīl Complet
 
@@ -210,7 +241,7 @@ D'après Anas ibn Mālik — qu'Allah l'agrée :
 
 ---
 
-## 🤲 ⑦ Invocation 7 : Les Deux Derniers Versets d'Al-Baqarah
+## 🤲 ⑧ Invocation 8 : Les Deux Derniers Versets d'Al-Baqarah
 
 #### Texte Arabe avec Tashkīl Complet
 
@@ -250,6 +281,7 @@ Le Prophète ﷺ a dit :
 
 | Bienfait | Preuve |
 |----------|--------|
+| 🌙 **Un gardien jusqu'au matin** | « Un gardien venu d'Allah restera auprès de toi, et aucun démon ne t'approchera jusqu'au matin » |
 | 🛡️ **Ils lui suffiront** | « Celui qui récite les deux derniers versets de la sourate Al-Baqarah la nuit, ils lui suffiront » |
 | ✨ **Sur la Fiṭrah** | « Si tu meurs cette nuit-là, tu meurs dans la Fiṭrah » |
 | 🌟 **Récompense du dhikr** | Évocation d'Allah dans tes dernières paroles |
@@ -292,11 +324,12 @@ D'après Abū Hurayrah — qu'Allah l'agrée — le Prophète ﷺ a dit :
 | 2️⃣ | Ablutions | Avant de dormir |
 | 3️⃣ | Se coucher sur le côté droit | Position pour dormir |
 | 4️⃣ | « Bismika Allāhumma amūtu wa aḥyā » | Après s'être allongé |
-| 5️⃣ | Les trois dernières sourates avec souffle | Trois fois |
-| 6️⃣ | « Allāhumma qinī 'adhābaka... » | Trois fois |
-| 7️⃣ | Tasbīḥ, Taḥmīd et Takbīr | 33+33+34 |
-| 8️⃣ | « Allāhumma aslamtu nafsī ilayk... » | Dernières paroles |
-| 9️⃣ | Deux derniers versets d'Al-Baqarah | Si possible |
+| 5️⃣ | Āyat al-Kursī | Une fois |
+| 6️⃣ | Les trois dernières sourates avec souffle | Trois fois |
+| 7️⃣ | « Allāhumma qinī 'adhābaka... » | Trois fois |
+| 8️⃣ | Tasbīḥ, Taḥmīd et Takbīr | 33+33+34 |
+| 9️⃣ | « Allāhumma aslamtu nafsī ilayk... » | Dernières paroles |
+| 🔟 | Deux derniers versets d'Al-Baqarah | Si possible |
 
 ⏱️ **Durée totale** : 5-10 minutes
 
@@ -347,12 +380,13 @@ D'après Abū Hurayrah — qu'Allah l'agrée — le Prophète ﷺ a dit :
 | # | Invocation | Nombre |
 |---|------------|--------|
 | 1️⃣ | **Bismika Allāhumma amūtu wa aḥyā** | 1 |
-| 2️⃣ | **Les trois dernières sourates** | 3 |
-| 3️⃣ | **Allāhumma qinī 'adhābaka** | 3 |
-| 4️⃣ | **Tasbīḥ, Taḥmīd et Takbīr** | 100 |
-| 5️⃣ | **Allāhumma aslamtu nafsī** | 1 |
-| 6️⃣ | **Al-ḥamdu lillāhi alladhī aṭ'amanā** | 1 |
-| 7️⃣ | **Deux derniers versets d'Al-Baqarah** | 1 |
+| 2️⃣ | **Āyat al-Kursī** | 1 |
+| 3️⃣ | **Les trois dernières sourates** | 3 |
+| 4️⃣ | **Allāhumma qinī 'adhābaka** | 3 |
+| 5️⃣ | **Tasbīḥ, Taḥmīd et Takbīr** | 100 |
+| 6️⃣ | **Allāhumma aslamtu nafsī** | 1 |
+| 7️⃣ | **Al-ḥamdu lillāhi alladhī aṭ'amanā** | 1 |
+| 8️⃣ | **Deux derniers versets d'Al-Baqarah** | 1 |
 
 ---
 
@@ -363,6 +397,8 @@ D'après Abū Hurayrah — qu'Allah l'agrée — le Prophète ﷺ a dit :
 3. **Ḥiṣn al-Muslim** — Sa'īd al-Qaḥṭānī
 4. **Al-Adhkār** — An-Nawawī
 5. **Sharḥ Ṣaḥīḥ Muslim** — An-Nawawī (t. 6 p. 91-92)
+6. **as-Sunan al-Kubrā** — An-Nasā'ī (éd. ar-Risāla, n° 10729, t. 9 p. 351)
+7. **Fatḥ al-Bārī** — Ibn Ḥajar (éd. as-Salafiyya, t. 4 p. 487-488)
 
 ---
 
