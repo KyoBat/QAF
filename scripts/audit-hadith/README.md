@@ -36,6 +36,8 @@ python3 shamela_local.py page 21713 3 460          # texte d'une page imprimée 
 python3 shamela_local.py cherche 22649 "بجاه"      # pages qui contiennent le motif
 python3 check_sources.py ../../src/lib/data/courses   # citations hors corpus vérifiées à leur page (Siyar, Fatḥ…)
 python3 check_sources.py <cours> --voir                # avec le passage le plus proche dans le livre
+python3 musnad.py                                    # hadiths du Musnad cités : jugement d'al-Arna'ūṭ, texte, tome et page
+python3 musnad.py 1655                               # lire un hadith du Musnad et ses notes
 
 # Livres de référence hors corpus (turath.io = numéros de shamela.ws)
 python3 turath.py cherche "إن هذا العلم دين" muslim   # dans un livre (alias ou numéro)

@@ -22,7 +22,7 @@ Sans eux, le contrôle automatique des citations hors corpus est impossible.
 | 6297 | الورقات | 59 | Usul | |
 | 1711 | شرح النووي على مسلم | 58 | Hadiths essentiels | |
 | 12320 | تاريخ ابن خلدون | 47 | 4 imams, Usul | la Muqaddima = tome 1 |
-| 25794 | مسند أحمد - ط الرسالة | 45 | Sîra, Héroïnes, 4 imams | avec les jugements d'al-Arna'ūṭ |
+| 25794 | مسند أحمد - ط الرسالة | 45 | Sîra, Héroïnes, Compagnons, Hadith | avec les jugements d'al-Arna'ūṭ ; contrôle : musnad.py |
 | 4268 | جامع العلوم والحكم - ت الأرنؤوط | 45 | Hadiths essentiels | |
 | 21713 | زاد المعاد في هدي خير العباد - ت الرسالة الثاني | 34 | Sîra 1 à 3 | édition ar-Risāla à confirmer |
 | 23833 | سيرة ابن هشام - ت السقا ورفاقه | 19 | Compagnons, Sîra 1, Héroïnes | |
@@ -56,6 +56,7 @@ Sans eux, le contrôle automatique des citations hors corpus est impossible.
 | 12397 | تاريخ الإسلام - ت تدمري | 2 | Fiqh pratique | |
 | 5963 | فتح المغيث بشرح ألفية الحديث | 2 | Compagnons | |
 | 5459 | المستصفى | 2 | Usul | |
+| 8361 | السنن الكبرى - النسائي - ط الرسالة | 2 | ADIA, Aqîda avancée | n° 10729 : Āyat al-Kursī au coucher, reliée (9/351) |
 | 8206 | الإبانة الكبرى - ابن بطة | 2 | Aqîda niveau 1 | |
 | 12762 | سلسلة الأحاديث الضعيفة والموضوعة | 2 | Mustalah | |
 | 8681 | تيسير مصطلح الحديث | 2 | Mustalah | |
