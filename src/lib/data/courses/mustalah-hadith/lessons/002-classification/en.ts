@@ -66,7 +66,7 @@ Then he adds: **"This is the hadith judged authentic without disagreement among 
 | 4️⃣ | **Absence of anomaly** (shudhudh) | That the reliable transmitter does not contradict someone more solid than him |
 | 5️⃣ | **Absence of hidden defect** ('illa) | That there is no hidden defect that ruins the hadith |
 
-### 🔷 The Ranks of the Sahih According to Ibn as-Salah (*Ma'rifat anwa' 'ulum al-hadith*, p. 27)
+### 🔷 The Ranks of the Sahih According to Ibn as-Salah (*Ma'rifat anwa' 'ulum al-hadith*, p. 27-28)
 
 | Rank | Description |
 |------|-------------|
@@ -124,7 +124,7 @@ Ibn as-Salah then brought the first two together (*Ma'rifat anwa' 'ulum al-hadit
 
 | Scholar | Saying | Source |
 |---------|--------|--------|
-| **Ibn as-Salah** | *"The book of Abu 'Isa at-Tirmidhi is a reference for knowing the hasan hadith: he is the one who made its name known and mentioned it often in his Jami'."* | Ma'rifat anwa' 'ulum al-hadith, p. 35 |
+| **Ibn as-Salah** | *"The book of Abu 'Isa at-Tirmidhi is a reference for knowing the hasan hadith: he is the one who made its name known and mentioned it often in his Jami'."* | Ma'rifat anwa' 'ulum al-hadith, p. 35-36 |
 
 <div class="scene-box">
 
@@ -303,7 +303,7 @@ Ibn as-Salah (*Ma'rifat anwa' 'ulum al-hadith*, p. 98-99) writes: **"A hadith is
 
 | Book | Author | Use |
 |------|--------|-----|
-| *Ma'rifat anwa' 'ulum al-hadith* (Nur ad-Din 'Itr ed., Dar al-Fikr) — p. 11-12, 27, 29-35, 40-41, 98-99 and 103-104 | Ibn as-Salah | The founding definitions |
+| *Ma'rifat anwa' 'ulum al-hadith* (Nur ad-Din 'Itr ed., Dar al-Fikr) — p. 11-12, 27-36, 40-41, 98-99 and 103-104 | Ibn as-Salah | The founding definitions |
 | *Nukhbat al-Fikar* (Dar al-Hadith ed., printed after Subul as-Salam, vol. 4) — p. 721-724 | Ibn Hajar | A complete summary |
 | *Ma'alim as-Sunan* (text of the Shamela library, no. 1442) — vol. 1 p. 6 | Al-Khattabi | The oldest definition of the hasan |
 | *Sharh 'Ilal at-Tirmidhi* (Hammam 'Abd ar-Rahim Sa'id ed., Maktabat al-Manar, 1407/1987) — vol. 2 p. 573 | Ibn Rajab | At-Tirmidhi's text in al-'Ilal as-Saghir |

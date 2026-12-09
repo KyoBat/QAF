@@ -107,7 +107,7 @@ Ibn as-Salah (*Ma'rifat anwa' 'ulum al-hadith*, p. 100) reports that Abu 'Isma, 
 
 **⚠️ A Mistake Without Intent**
 
-For the one who errs, Ibn as-Salah (*Ma'rifat anwa' 'ulum al-hadith*, p. 99-100) gives the example of **Thabit ibn Musa the ascetic** in the hadith: "Whoever prays much at night, his face becomes beautiful by day." A pious man who did not intend to lie, and yet a saying that is not the Prophet's ﷺ began to circulate in his name.
+For the one who errs, Ibn as-Salah (*Ma'rifat anwa' 'ulum al-hadith*, p. 100) gives the example of **Thabit ibn Musa the ascetic** in the hadith: "Whoever prays much at night, his face becomes beautiful by day." A pious man who did not intend to lie, and yet a saying that is not the Prophet's ﷺ began to circulate in his name.
 
 </div>
 
@@ -121,8 +121,8 @@ For the one who errs, Ibn as-Salah (*Ma'rifat anwa' 'ulum al-hadith*, p. 99-100)
 |------------|-------------|
 | "Seek knowledge even in China" | As-Sakhawi, in al-Maqasid al-Hasana (vol. 1 p. 390-391): **"It is weak through both routes; Ibn Hibban even said: it is false, without basis; and Ibn al-Jawzi included it among the fabricated hadiths"** |
 | "Love of the homeland is part of faith" | As-Sakhawi (*al-Maqasid al-Hasana*, vol. 2 p. 404): **"I have not found it"** |
-| "Whoever prays much at night, his face becomes beautiful by day" | Ibn as-Salah's example of an unintentional mistake (*Ma'rifat anwa' 'ulum al-hadith*, p. 99-100) |
-| The long hadith of Ubayy ibn Ka'b on the merits of the Qur'an, surah by surah | Cited by Ibn as-Salah (*Ma'rifat anwa' 'ulum al-hadith*, p. 99) as an example of a fabricated hadith |
+| "Whoever prays much at night, his face becomes beautiful by day" | Ibn as-Salah's example of an unintentional mistake (*Ma'rifat anwa' 'ulum al-hadith*, p. 100) |
+| The long hadith of Ubayy ibn Ka'b on the merits of the Qur'an, surah by surah | Cited by Ibn as-Salah (*Ma'rifat anwa' 'ulum al-hadith*, p. 100-101) as an example of a fabricated hadith |
 
 ### ⚠️ Common Phrases, and What Is Established
 
@@ -130,7 +130,7 @@ For the one who errs, Ibn as-Salah (*Ma'rifat anwa' 'ulum al-hadith*, p. 99-100)
 |--------------------|---------------------|
 | "Paradise lies under the feet of mothers" | "Stay with her, for Paradise is beneath her feet" [An-Nasa'i 3104] |
 | "Cleanliness is part of faith" | "Purification is half of faith" [Muslim 223] |
-| "The best of matters is the middle one" | As-Sakhawi (*al-Maqasid al-Hasana*, vol. 2 p. 540): reported **with an unknown chain** from 'Ali, attributed to the Prophet |
+| "The best of matters is the middle one" | As-Sakhawi (*al-Maqasid al-Hasana*, vol. 2 p. 540-541): reported **with an unknown chain** from 'Ali, attributed to the Prophet; in Ibn Jarir it is **a saying of Mutarrif ibn 'Abd Allah and Yazid ibn Murra al-Ju'fi** |
 
 ---
 
@@ -138,7 +138,7 @@ For the one who errs, Ibn as-Salah (*Ma'rifat anwa' 'ulum al-hadith*, p. 99-100)
 
 | Book | Author | Feature |
 |------|--------|---------|
-| **Al-Mawdu'at** | Ibn al-Jawzi (d. 597 AH) | Among the largest; Ibn as-Salah (*Ma'rifat anwa' 'ulum al-hadith*, p. 99) says of it: **"He put in it many hadiths with no proof that they are fabricated, whose place was among the weak hadiths in general"** |
+| **Al-Mawdu'at** | Ibn al-Jawzi (d. 597 AH) | Among the largest; Ibn as-Salah (*Ma'rifat anwa' 'ulum al-hadith*, p. 99) says of the one who compiled "the Mawdu'at" in his time, in about two volumes: **"He put in it many hadiths with no proof that they are fabricated, whose place was among the weak hadiths in general"** |
 | **Al-La'ali' al-Masnu'a** | As-Suyuti (d. 911 AH) | A review of Ibn al-Jawzi's book |
 | **Tanzih ash-Shari'a al-Marfu'a** | Ibn 'Arraq (d. 963 AH) | A collection arranged by chapters |
 | **Al-Fawa'id al-Majmu'a** | Ash-Shawkani (d. 1250 AH) | On fabricated hadiths |
@@ -267,9 +267,9 @@ For the one who errs, Ibn as-Salah (*Ma'rifat anwa' 'ulum al-hadith*, p. 99-100)
 
 | Book | Author | Use |
 |------|--------|-----|
-| *Ma'rifat anwa' 'ulum al-hadith* (Nur ad-Din 'Itr ed., Dar al-Fikr) — p. 98-100 and 268-269 | Ibn as-Salah | The twenty-first type: the mawdu' |
+| *Ma'rifat anwa' 'ulum al-hadith* (Nur ad-Din 'Itr ed., Dar al-Fikr) — p. 98-101 and 268-269 | Ibn as-Salah | The twenty-first type: the mawdu' |
 | *Al-Mawdu'at* | Ibn al-Jawzi | An early, extensive reference |
-| *Al-Maqasid al-Hasana* (Dar al-Maymana ed.) — vol. 1 p. 390-391; vol. 2 p. 404 and 540 | As-Sakhawi | Hadiths that circulate on people's tongues |
+| *Al-Maqasid al-Hasana* (Dar al-Maymana ed.) — vol. 1 p. 390-391; vol. 2 p. 404 and 540-541 | As-Sakhawi | Hadiths that circulate on people's tongues |
 | *Silsilat al-Ahadith ad-Da'ifa* | Al-Albani | A modern reference |
 | *Nukhbat al-Fikar* (Dar al-Hadith ed., printed after Subul as-Salam, vol. 4) — p. 723 | Ibn Hajar | Quoted in this lesson |
 

@@ -66,7 +66,7 @@ Puis il ajoute : **« Voilà le hadith que l'on juge authentique sans divergence
 | 4️⃣ | **L'absence d'anomalie** (shudhudh) | Que le transmetteur fiable ne contredise pas plus solide que lui |
 | 5️⃣ | **L'absence de défaut caché** ('illa) | Qu'il n'y ait pas de défaut caché qui ruine le hadith |
 
-### 🔷 Les rangs du sahih selon Ibn as-Salah (*Ma'rifat anwa' 'ulum al-hadith*, p. 27)
+### 🔷 Les rangs du sahih selon Ibn as-Salah (*Ma'rifat anwa' 'ulum al-hadith*, p. 27-28)
 
 | Rang | Description |
 |------|-------------|
@@ -124,7 +124,7 @@ Ibn as-Salah a ensuite réuni les deux premières (*Ma'rifat anwa' 'ulum al-hadi
 
 | Savant | Parole | Source |
 |--------|--------|--------|
-| **Ibn as-Salah** | *« Le livre d'Abu 'Isa at-Tirmidhi est une référence pour connaître le hadith hasan : c'est lui qui en a fait connaître le nom et l'a souvent mentionné dans son Jami'. »* | Ma'rifat anwa' 'ulum al-hadith, p. 35 |
+| **Ibn as-Salah** | *« Le livre d'Abu 'Isa at-Tirmidhi est une référence pour connaître le hadith hasan : c'est lui qui en a fait connaître le nom et l'a souvent mentionné dans son Jami'. »* | Ma'rifat anwa' 'ulum al-hadith, p. 35-36 |
 
 <div class="scene-box">
 
@@ -303,7 +303,7 @@ Ibn as-Salah (*Ma'rifat anwa' 'ulum al-hadith*, p. 98-99) écrit : **« On recon
 
 | Ouvrage | Auteur | Intérêt |
 |---------|--------|---------|
-| *Ma'rifat anwa' 'ulum al-hadith* (éd. Nur ad-Din 'Itr, Dar al-Fikr) — p. 11-12, 27, 29-35, 40-41, 98-99 et 103-104 | Ibn as-Salah | Les définitions fondatrices |
+| *Ma'rifat anwa' 'ulum al-hadith* (éd. Nur ad-Din 'Itr, Dar al-Fikr) — p. 11-12, 27-36, 40-41, 98-99 et 103-104 | Ibn as-Salah | Les définitions fondatrices |
 | *Nukhbat al-Fikar* (éd. Dar al-Hadith, imprimée à la suite de Subul as-Salam, t. 4) — p. 721-724 | Ibn Hajar | Un résumé complet |
 | *Ma'alim as-Sunan* (texte de la bibliothèque Shamela, n° 1442) — t. 1 p. 6 | Al-Khattabi | La plus ancienne définition du hasan |
 | *Sharh 'Ilal at-Tirmidhi* (éd. Hammam 'Abd ar-Rahim Sa'id, Maktabat al-Manar, 1407/1987) — t. 2 p. 573 | Ibn Rajab | Le texte d'at-Tirmidhi dans al-'Ilal as-Saghir |

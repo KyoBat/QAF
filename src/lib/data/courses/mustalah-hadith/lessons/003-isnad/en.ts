@@ -40,9 +40,9 @@ Then under this title he reported the story of Moses, peace be upon him, asking 
 
 | Term | Definition |
 |------|------------|
-| **The isnad** | Ibn Hajar, in Nuzhat an-Nazar (p. 105-106): **"The isnad is the path that leads to the text."** |
+| **The isnad** | Ibn Hajar, in Nuzhat an-Nazar (p. 106): **"The isnad is the path that leads to the text."** |
 | **The sanad** | Used in the sense of isnad: the chain of transmitters |
-| **The matn** | Ibn Hajar (*Nuzhat an-Nazar*, p. 105-106): **"It is the words at which the isnad ends."** |
+| **The matn** | Ibn Hajar (*Nuzhat an-Nazar*, p. 106): **"It is the words at which the isnad ends."** |
 
 ### 🔷 A Real Chain: The First Hadith of Sahih al-Bukhari
 
@@ -129,7 +129,7 @@ Ibn Hajar writes in the Nukhba (p. 725): **"The "'an" of a contemporary is under
 
 ### 🔷 Tadlis (Concealment)
 
-Ibn as-Salah (*Ma'rifat anwa' 'ulum al-hadith*, p. 72-74) writes: **"Tadlis is of two kinds"**:
+Ibn as-Salah (*Ma'rifat anwa' 'ulum al-hadith*, p. 73-74) writes: **"Tadlis is of two kinds"**:
 
 | Kind | Ibn as-Salah's definition |
 |------|---------------------------|
@@ -268,7 +268,7 @@ Ibn Hajar writes in the Nukhba (p. 723): **"If he is named and only one person n
 
 | Book | Author | Use |
 |------|--------|-----|
-| *Ma'rifat anwa' 'ulum al-hadith* (Nur ad-Din 'Itr ed., Dar al-Fikr) — p. 27 and 72-74 | Ibn as-Salah | Defining the types of chains |
+| *Ma'rifat anwa' 'ulum al-hadith* (Nur ad-Din 'Itr ed., Dar al-Fikr) — p. 27 and 73-74 | Ibn as-Salah | Defining the types of chains |
 | *Nukhbat al-Fikar* and *Nuzhat an-Nazar* — Nukhba: Dar al-Hadith ed., printed after Subul as-Salam, vol. 4, p. 721-725; Nuzha: Nur ad-Din 'Itr ed., p. 104-106 | Ibn Hajar | The summarised classification and its commentary |
 | *Taqrib at-Tahdhib* (Muhammad 'Awwama ed., Dar ar-Rashid) — author's introduction | Ibn Hajar | Short entries on the transmitters of the six collections |
 | *Tahdhib al-Kamal* | Al-Mizzi | Encyclopaedia of the transmitters of the six collections |

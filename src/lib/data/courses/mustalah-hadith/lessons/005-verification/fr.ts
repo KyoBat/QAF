@@ -202,8 +202,8 @@ Les jugements viennent d'*al-Maqasid al-Hasana fi bayan kathir min al-ahadith al
 | La phrase | Ce qu'en dit as-Sakhawi |
 |-----------|-------------------------|
 | "Cherchez la science, même en Chine" | **« Il est faible par les deux voies ; Ibn Hibban a même dit : il est faux, sans fondement ; et Ibn al-Jawzi l'a mis parmi les hadiths fabriqués »** (*al-Maqasid al-Hasana*, t. 1 p. 390-391) |
-| "L'amour de la patrie fait partie de la foi" | **« Je ne l'ai pas trouvé »** |
-| "La meilleure des choses est celle du milieu" | Rapportée **avec une chaîne inconnue** d'après 'Ali, attribuée au Prophète (*al-Maqasid al-Hasana*, t. 2 p. 540) |
+| "L'amour de la patrie fait partie de la foi" | **« Je ne l'ai pas trouvé »** (*al-Maqasid al-Hasana*, t. 2 p. 404) |
+| "La meilleure des choses est celle du milieu" | Rapportée **avec une chaîne inconnue** d'après 'Ali, attribuée au Prophète ; chez Ibn Jarir, c'est **une parole de Mutarrif ibn 'Abd Allah et de Yazid ibn Murra al-Ju'fi** (*al-Maqasid al-Hasana*, t. 2 p. 540-541) |
 
 ### ✅ Des phrases répandues, et le texte établi dans la Sunna
 
@@ -273,7 +273,7 @@ Les jugements viennent d'*al-Maqasid al-Hasana fi bayan kathir min al-ahadith al
 
 ### Q1 : Puis-je utiliser un hadith faible pour encourager au bien ?
 
-> **Réponse** : Certains gens du hadith ont été indulgents pour le rapporter dans les exhortations et les mérites des œuvres, comme le rapporte Ibn as-Salah (*Ma'rifat anwa' 'ulum al-hadith*, p. 103), à condition de ne pas l'attribuer avec certitude. Le plus sûr est de s'en tenir au sahih et au hasan : ils suffisent largement.
+> **Réponse** : Certains gens du hadith ont été indulgents pour le rapporter dans les exhortations et les mérites des œuvres, comme le rapporte Ibn as-Salah (*Ma'rifat anwa' 'ulum al-hadith*, p. 103-104), à condition de ne pas l'attribuer avec certitude. Le plus sûr est de s'en tenir au sahih et au hasan : ils suffisent largement.
 
 ### Q2 : Et si je ne trouve pas le hadith ?
 
@@ -314,5 +314,5 @@ Les jugements viennent d'*al-Maqasid al-Hasana fi bayan kathir min al-ahadith al
 >
 > — **Introduction du Sahih de Muslim**
 
-> 💡 **D'où viennent ces paroles ?** Les paroles de savants de cette leçon ont été lues dans *Ma'rifat anwa' 'ulum al-hadith* d'Ibn as-Salah (éd. Nur ad-Din 'Itr, Dar al-Fikr, p. 102-103 et 268-269), *Nuzhat an-Nazar* d'Ibn Hajar (éd. Nur ad-Din 'Itr, p. 72) et *al-Maqasid al-Hasana* d'as-Sakhawi (éd. Dar al-Maymana, t. 1 p. 390-391 ; t. 2 p. 540). Pour aller plus loin, étudie ces sources auprès d'un maître : rapproche-toi des savants et des enseignants de confiance de ta ville, et pose-leur tes questions. ﴿ Demandez donc aux gens du rappel si vous ne savez pas ﴾ [An-Nahl : 43]
+> 💡 **D'où viennent ces paroles ?** Les paroles de savants de cette leçon ont été lues dans *Ma'rifat anwa' 'ulum al-hadith* d'Ibn as-Salah (éd. Nur ad-Din 'Itr, Dar al-Fikr, p. 102-104 et 268-269), *Nuzhat an-Nazar* d'Ibn Hajar (éd. Nur ad-Din 'Itr, p. 72) et *al-Maqasid al-Hasana* d'as-Sakhawi (éd. Dar al-Maymana, t. 1 p. 390-391 ; t. 2 p. 404 et 540-541). Pour aller plus loin, étudie ces sources auprès d'un maître : rapproche-toi des savants et des enseignants de confiance de ta ville, et pose-leur tes questions. ﴿ Demandez donc aux gens du rappel si vous ne savez pas ﴾ [An-Nahl : 43]
 `;

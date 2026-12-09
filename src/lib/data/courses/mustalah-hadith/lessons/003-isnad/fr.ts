@@ -40,9 +40,9 @@ Puis il a rapporté sous ce titre l'histoire de Moïse, sur lui la paix, demanda
 
 | Terme | Définition |
 |-------|------------|
-| **L'isnad** | Ibn Hajar, dans Nuzhat an-Nazar (p. 105-106) : **« L'isnad, c'est le chemin qui mène au texte. »** |
+| **L'isnad** | Ibn Hajar, dans Nuzhat an-Nazar (p. 106) : **« L'isnad, c'est le chemin qui mène au texte. »** |
 | **Le sanad** | Employé au sens d'isnad : la chaîne des transmetteurs |
-| **Le matn** | Ibn Hajar (*Nuzhat an-Nazar*, p. 105-106) : **« Ce sont les paroles auxquelles aboutit l'isnad. »** |
+| **Le matn** | Ibn Hajar (*Nuzhat an-Nazar*, p. 106) : **« Ce sont les paroles auxquelles aboutit l'isnad. »** |
 
 ### 🔷 Une vraie chaîne : le premier hadith du Sahih d'al-Bukhari
 
@@ -129,7 +129,7 @@ Ibn Hajar écrit dans la Nukhba (p. 725) : **« Le "'an" d'un contemporain est c
 
 ### 🔷 Le tadlis (la dissimulation)
 
-Ibn as-Salah (*Ma'rifat anwa' 'ulum al-hadith*, p. 72-74) écrit : **« Le tadlis est de deux sortes »** :
+Ibn as-Salah (*Ma'rifat anwa' 'ulum al-hadith*, p. 73-74) écrit : **« Le tadlis est de deux sortes »** :
 
 | Sorte | Définition d'Ibn as-Salah |
 |-------|---------------------------|
@@ -268,7 +268,7 @@ Ibn Hajar écrit dans la Nukhba (p. 723) : **« S'il est nommé et qu'un seul ra
 
 | Ouvrage | Auteur | Intérêt |
 |---------|--------|---------|
-| *Ma'rifat anwa' 'ulum al-hadith* (éd. Nur ad-Din 'Itr, Dar al-Fikr) — p. 27 et 72-74 | Ibn as-Salah | La définition des types de chaînes |
+| *Ma'rifat anwa' 'ulum al-hadith* (éd. Nur ad-Din 'Itr, Dar al-Fikr) — p. 27 et 73-74 | Ibn as-Salah | La définition des types de chaînes |
 | *Nukhbat al-Fikar* et *Nuzhat an-Nazar* — Nukhba : éd. Dar al-Hadith, imprimée à la suite de Subul as-Salam, t. 4, p. 721-725 ; Nuzha : éd. Nur ad-Din 'Itr, p. 104-106 | Ibn Hajar | Le classement résumé et son commentaire |
 | *Taqrib at-Tahdhib* (éd. Muhammad 'Awwama, Dar ar-Rashid) — introduction de l'auteur | Ibn Hajar | Notices brèves des transmetteurs des six recueils |
 | *Tahdhib al-Kamal* | Al-Mizzi | Encyclopédie des transmetteurs des six recueils |

@@ -91,7 +91,7 @@ Muslim écrit : **« Tout homme fiable qui rapporte un hadith d'un autre comme l
 | Auteur | Parole |
 |--------|--------|
 | **Abu 'Ali an-Naysaburi** (maître d'al-Hakim) | *« Il n'y a pas sous la voûte du ciel de livre plus authentique que celui de Muslim ibn al-Hajjaj. »* |
-| **Ibn as-Salah** | *« Puis le livre d'al-Bukhari est le plus authentique des deux et le plus riche en enseignements. »* Il comprend la parole d'Abu 'Ali en ce sens que le livre de Muslim **« n'est mêlé de rien d'autre que l'authentique »** (*Ma'rifat anwa' 'ulum al-hadith*, p. 18) |
+| **Ibn as-Salah** | *« Puis le livre d'al-Bukhari est le plus authentique des deux et le plus riche en enseignements. »* Il ajoute : si l'on veut dire par la parole d'Abu 'Ali que le livre de Muslim **« n'est mêlé de rien d'autre que l'authentique »**, cela ne pose pas de problème (*Ma'rifat anwa' 'ulum al-hadith*, p. 18-19) |
 | **Muslim** lui-même | *« Je n'ai pas mis ici tout ce qui est authentique selon moi ; je n'ai mis ici que ce sur quoi ils se sont accordés. »* |
 
 ---
@@ -130,7 +130,7 @@ Ibn as-Salah (*Ma'rifat anwa' 'ulum al-hadith*, p. 36) rapporte d'Abu Dawud :
 | Particularité | Description |
 |---------------|-------------|
 | **Le jugement des hadiths** | Il juge la plupart des hadiths : sahih, hasan, gharib… |
-| **Une référence pour le hasan** | Ibn as-Salah (*Ma'rifat anwa' 'ulum al-hadith*, p. 35) : **« Le livre d'Abu 'Isa at-Tirmidhi est une référence pour connaître le hadith hasan : c'est lui qui en a fait connaître le nom et l'a souvent mentionné dans son Jami' »** |
+| **Une référence pour le hasan** | Ibn as-Salah (*Ma'rifat anwa' 'ulum al-hadith*, p. 35-36) : **« Le livre d'Abu 'Isa at-Tirmidhi est une référence pour connaître le hadith hasan : c'est lui qui en a fait connaître le nom et l'a souvent mentionné dans son Jami' »** |
 | **La pratique des savants** | Après les hadiths, il mentionne ceux qui les ont appliqués : Compagnons, Successeurs et juristes |
 
 ### 📌 La terminologie d'at-Tirmidhi
@@ -235,7 +235,7 @@ Ibn as-Salah (*Ma'rifat anwa' 'ulum al-hadith*, p. 36) rapporte d'Abu Dawud :
 
 ### Q3 : Pourquoi le Muwatta' n'est-il pas parmi les six ?
 
-> **Réponse** : Le Muwatta' est un livre éminent ; Ibn as-Salah (*Ma'rifat anwa' 'ulum al-hadith*, p. 17-18) rapporte qu'ash-Shafi'i a dit : **« Je ne connais pas sur terre de livre de science plus juste que le livre de Malik »**, puis il ajoute : **« Il ne l'a dit qu'avant l'existence des deux livres d'al-Bukhari et de Muslim. »** Le Muwatta' contient, avec les hadiths du Prophète ﷺ, des récits rapportés sans chaîne (balaghat), des paroles de Compagnons et de Successeurs, et le fiqh de Malik lui-même.
+> **Réponse** : Le Muwatta' est un livre éminent ; Ibn as-Salah (*Ma'rifat anwa' 'ulum al-hadith*, p. 18) rapporte qu'ash-Shafi'i a dit : **« Je ne connais pas sur terre de livre de science plus juste que le livre de Malik »**, puis il ajoute : **« Il ne l'a dit qu'avant l'existence des deux livres d'al-Bukhari et de Muslim. »** Le Muwatta' contient, avec les hadiths du Prophète ﷺ, des récits rapportés sans chaîne (balaghat), des paroles de Compagnons et de Successeurs, et le fiqh de Malik lui-même.
 
 ---
 

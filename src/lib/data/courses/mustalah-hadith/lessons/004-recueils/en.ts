@@ -91,7 +91,7 @@ Muslim writes: **"Every reliable man who narrates a hadith from someone like him
 | Speaker | Saying |
 |---------|--------|
 | **Abu 'Ali an-Naysaburi** (teacher of al-Hakim) | *"There is no book under the canopy of the sky more authentic than the book of Muslim ibn al-Hajjaj."* |
-| **Ibn as-Salah** | *"Then the book of al-Bukhari is the more authentic of the two and the richer in benefits."* He understands Abu 'Ali's words to mean that Muslim's book **"is mixed with nothing other than the authentic"** (*Ma'rifat anwa' 'ulum al-hadith*, p. 18) |
+| **Ibn as-Salah** | *"Then the book of al-Bukhari is the more authentic of the two and the richer in benefits."* He adds: if Abu 'Ali's words mean that Muslim's book **"is mixed with nothing other than the authentic"**, there is no harm in that (*Ma'rifat anwa' 'ulum al-hadith*, p. 18-19) |
 | **Muslim** himself | *"I have not put here everything that is authentic in my view; I have put here only what they agreed upon."* |
 
 ---
@@ -130,7 +130,7 @@ Ibn as-Salah (*Ma'rifat anwa' 'ulum al-hadith*, p. 36) reports from Abu Dawud:
 | Feature | Description |
 |---------|-------------|
 | **Grading the hadiths** | He grades most hadiths: sahih, hasan, gharib… |
-| **A reference for the hasan** | Ibn as-Salah (*Ma'rifat anwa' 'ulum al-hadith*, p. 35): **"The book of Abu 'Isa at-Tirmidhi is a reference for knowing the hasan hadith: he is the one who made its name known and mentioned it often in his Jami'"** |
+| **A reference for the hasan** | Ibn as-Salah (*Ma'rifat anwa' 'ulum al-hadith*, p. 35-36): **"The book of Abu 'Isa at-Tirmidhi is a reference for knowing the hasan hadith: he is the one who made its name known and mentioned it often in his Jami'"** |
 | **The practice of the scholars** | After the hadiths, he mentions those who acted on them: Companions, Successors and jurists |
 
 ### 📌 At-Tirmidhi's Terminology
@@ -235,7 +235,7 @@ Ibn as-Salah (*Ma'rifat anwa' 'ulum al-hadith*, p. 36) reports from Abu Dawud:
 
 ### Q3: Why is the Muwatta' not among the six?
 
-> **Answer**: The Muwatta' is an eminent book; Ibn as-Salah (*Ma'rifat anwa' 'ulum al-hadith*, p. 17-18) reports that ash-Shafi'i said: **"I know of no book of knowledge on earth more correct than the book of Malik"**, then adds: **"He only said that before the two books of al-Bukhari and Muslim existed."** Alongside the hadiths of the Prophet ﷺ, the Muwatta' contains reports without a chain (balaghat), sayings of Companions and Successors, and the fiqh of Malik himself.
+> **Answer**: The Muwatta' is an eminent book; Ibn as-Salah (*Ma'rifat anwa' 'ulum al-hadith*, p. 18) reports that ash-Shafi'i said: **"I know of no book of knowledge on earth more correct than the book of Malik"**, then adds: **"He only said that before the two books of al-Bukhari and Muslim existed."** Alongside the hadiths of the Prophet ﷺ, the Muwatta' contains reports without a chain (balaghat), sayings of Companions and Successors, and the fiqh of Malik himself.
 
 ---
 

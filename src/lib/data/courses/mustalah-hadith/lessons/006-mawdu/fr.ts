@@ -107,7 +107,7 @@ Ibn as-Salah (*Ma'rifat anwa' 'ulum al-hadith*, p. 100) rapporte qu'on demanda �
 
 **⚠️ Une erreur sans intention**
 
-Pour celui qui se trompe, Ibn as-Salah (*Ma'rifat anwa' 'ulum al-hadith*, p. 99-100) donne l'exemple de **Thabit ibn Musa l'ascète** dans le hadith : "Celui qui prie beaucoup la nuit, son visage devient beau le jour." Un homme pieux, qui ne voulait pas mentir, et pourtant une parole qui n'est pas du Prophète ﷺ s'est mise à circuler en son nom.
+Pour celui qui se trompe, Ibn as-Salah (*Ma'rifat anwa' 'ulum al-hadith*, p. 100) donne l'exemple de **Thabit ibn Musa l'ascète** dans le hadith : "Celui qui prie beaucoup la nuit, son visage devient beau le jour." Un homme pieux, qui ne voulait pas mentir, et pourtant une parole qui n'est pas du Prophète ﷺ s'est mise à circuler en son nom.
 
 </div>
 
@@ -121,8 +121,8 @@ Pour celui qui se trompe, Ibn as-Salah (*Ma'rifat anwa' 'ulum al-hadith*, p. 99-
 |-----------|--------------|
 | "Cherchez la science, même en Chine" | As-Sakhawi, dans al-Maqasid al-Hasana (t. 1 p. 390-391) : **« Il est faible par les deux voies ; Ibn Hibban a même dit : il est faux, sans fondement ; et Ibn al-Jawzi l'a mis parmi les hadiths fabriqués »** |
 | "L'amour de la patrie fait partie de la foi" | As-Sakhawi (*al-Maqasid al-Hasana*, t. 2 p. 404) : **« Je ne l'ai pas trouvé »** |
-| "Celui qui prie beaucoup la nuit, son visage devient beau le jour" | L'exemple d'Ibn as-Salah (*Ma'rifat anwa' 'ulum al-hadith*, p. 99-100) pour l'erreur involontaire |
-| Le long hadith d'Ubayy ibn Ka'b sur les mérites du Coran, sourate par sourate | Cité par Ibn as-Salah (*Ma'rifat anwa' 'ulum al-hadith*, p. 99) comme exemple de hadith fabriqué |
+| "Celui qui prie beaucoup la nuit, son visage devient beau le jour" | L'exemple d'Ibn as-Salah (*Ma'rifat anwa' 'ulum al-hadith*, p. 100) pour l'erreur involontaire |
+| Le long hadith d'Ubayy ibn Ka'b sur les mérites du Coran, sourate par sourate | Cité par Ibn as-Salah (*Ma'rifat anwa' 'ulum al-hadith*, p. 100-101) comme exemple de hadith fabriqué |
 
 ### ⚠️ Des phrases répandues, et ce qui est établi
 
@@ -130,7 +130,7 @@ Pour celui qui se trompe, Ibn as-Salah (*Ma'rifat anwa' 'ulum al-hadith*, p. 99-
 |-------------------------|-------------------|
 | "Le Paradis est sous les pieds des mères" | « Reste auprès d'elle, car le Paradis est sous ses pieds » [An-Nasa'i 3104] |
 | "La propreté fait partie de la foi" | « La purification est la moitié de la foi » [Muslim 223] |
-| "La meilleure des choses est celle du milieu" | As-Sakhawi (*al-Maqasid al-Hasana*, t. 2 p. 540) : rapportée **avec une chaîne inconnue** d'après 'Ali, attribuée au Prophète |
+| "La meilleure des choses est celle du milieu" | As-Sakhawi (*al-Maqasid al-Hasana*, t. 2 p. 540-541) : rapportée **avec une chaîne inconnue** d'après 'Ali, attribuée au Prophète ; chez Ibn Jarir, c'est **une parole de Mutarrif ibn 'Abd Allah et de Yazid ibn Murra al-Ju'fi** |
 
 ---
 
@@ -138,7 +138,7 @@ Pour celui qui se trompe, Ibn as-Salah (*Ma'rifat anwa' 'ulum al-hadith*, p. 99-
 
 | Livre | Auteur | Particularité |
 |-------|--------|---------------|
-| **Al-Mawdu'at** | Ibn al-Jawzi (m. 597 H) | Parmi les plus vastes ; Ibn as-Salah (*Ma'rifat anwa' 'ulum al-hadith*, p. 99) en dit : **« Il y a mis beaucoup de hadiths sans preuve qu'ils soient fabriqués, dont la place était parmi les hadiths faibles en général »** |
+| **Al-Mawdu'at** | Ibn al-Jawzi (m. 597 H) | Parmi les plus vastes ; Ibn as-Salah (*Ma'rifat anwa' 'ulum al-hadith*, p. 99) dit de celui qui a réuni de son temps « les Mawdu'at » en deux volumes environ : **« Il y a mis beaucoup de hadiths sans preuve qu'ils soient fabriqués, dont la place était parmi les hadiths faibles en général »** |
 | **Al-La'ali' al-Masnu'a** | As-Suyuti (m. 911 H) | Une révision du livre d'Ibn al-Jawzi |
 | **Tanzih ash-Shari'a al-Marfu'a** | Ibn 'Arraq (m. 963 H) | Un recueil classé par chapitres |
 | **Al-Fawa'id al-Majmu'a** | Ash-Shawkani (m. 1250 H) | Sur les hadiths fabriqués |
@@ -267,9 +267,9 @@ Pour celui qui se trompe, Ibn as-Salah (*Ma'rifat anwa' 'ulum al-hadith*, p. 99-
 
 | Ouvrage | Auteur | Intérêt |
 |---------|--------|---------|
-| *Ma'rifat anwa' 'ulum al-hadith* (éd. Nur ad-Din 'Itr, Dar al-Fikr) — p. 98-100 et 268-269 | Ibn as-Salah | Le vingt et unième type : le mawdu' |
+| *Ma'rifat anwa' 'ulum al-hadith* (éd. Nur ad-Din 'Itr, Dar al-Fikr) — p. 98-101 et 268-269 | Ibn as-Salah | Le vingt et unième type : le mawdu' |
 | *Al-Mawdu'at* | Ibn al-Jawzi | Une référence ancienne et vaste |
-| *Al-Maqasid al-Hasana* (éd. Dar al-Maymana) — t. 1 p. 390-391 ; t. 2 p. 404 et 540 | As-Sakhawi | Les hadiths qui circulent sur les langues |
+| *Al-Maqasid al-Hasana* (éd. Dar al-Maymana) — t. 1 p. 390-391 ; t. 2 p. 404 et 540-541 | As-Sakhawi | Les hadiths qui circulent sur les langues |
 | *Silsilat al-Ahadith ad-Da'ifa* | Al-Albani | Une référence moderne |
 | *Nukhbat al-Fikar* (éd. Dar al-Hadith, imprimée à la suite de Subul as-Salam, t. 4) — p. 723 | Ibn Hajar | Cité dans cette leçon |
 

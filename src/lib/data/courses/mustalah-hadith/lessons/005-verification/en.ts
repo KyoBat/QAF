@@ -202,8 +202,8 @@ The verdicts come from *al-Maqasid al-Hasana fi bayan kathir min al-ahadith al-m
 | The phrase | What as-Sakhawi says |
 |------------|----------------------|
 | "Seek knowledge even in China" | **"It is weak through both routes; Ibn Hibban even said: it is false, without basis; and Ibn al-Jawzi included it among the fabricated hadiths"** (*al-Maqasid al-Hasana*, vol. 1 p. 390-391) |
-| "Love of the homeland is part of faith" | **"I have not found it"** |
-| "The best of matters is the middle one" | Reported **with an unknown chain** from 'Ali, attributed to the Prophet (*al-Maqasid al-Hasana*, vol. 2 p. 540) |
+| "Love of the homeland is part of faith" | **"I have not found it"** (*al-Maqasid al-Hasana*, vol. 2 p. 404) |
+| "The best of matters is the middle one" | Reported **with an unknown chain** from 'Ali, attributed to the Prophet; in Ibn Jarir it is **a saying of Mutarrif ibn 'Abd Allah and Yazid ibn Murra al-Ju'fi** (*al-Maqasid al-Hasana*, vol. 2 p. 540-541) |
 
 ### ✅ Common Phrases, and the Text Established in the Sunnah
 
@@ -273,7 +273,7 @@ The verdicts come from *al-Maqasid al-Hasana fi bayan kathir min al-ahadith al-m
 
 ### Q1: Can I use a weak hadith to encourage good?
 
-> **Answer**: Some people of hadith were lenient in narrating it in exhortations and the merits of deeds, as Ibn as-Salah (*Ma'rifat anwa' 'ulum al-hadith*, p. 103) reports, provided it is not attributed with certainty. The safest is to keep to the sahih and the hasan: they are more than enough.
+> **Answer**: Some people of hadith were lenient in narrating it in exhortations and the merits of deeds, as Ibn as-Salah (*Ma'rifat anwa' 'ulum al-hadith*, p. 103-104) reports, provided it is not attributed with certainty. The safest is to keep to the sahih and the hasan: they are more than enough.
 
 ### Q2: And if I cannot find the hadith?
 
@@ -314,5 +314,5 @@ The verdicts come from *al-Maqasid al-Hasana fi bayan kathir min al-ahadith al-m
 >
 > — **Introduction to Sahih Muslim**
 
-> 💡 **Where do these words come from?** The scholars' words in this lesson were read in Ibn as-Salah's *Ma'rifat anwa' 'ulum al-hadith* (Nur ad-Din 'Itr ed., Dar al-Fikr, p. 102-103 and 268-269), Ibn Hajar's *Nuzhat an-Nazar* (Nur ad-Din 'Itr ed., p. 72) and as-Sakhawi's *al-Maqasid al-Hasana* (Dar al-Maymana ed., vol. 1 p. 390-391; vol. 2 p. 540). To go further, study these sources with a teacher: draw close to the scholars and trusted teachers of your town, and put your questions to them. ﴿ So ask the people of the message if you do not know ﴾ [An-Nahl : 43]
+> 💡 **Where do these words come from?** The scholars' words in this lesson were read in Ibn as-Salah's *Ma'rifat anwa' 'ulum al-hadith* (Nur ad-Din 'Itr ed., Dar al-Fikr, p. 102-104 and 268-269), Ibn Hajar's *Nuzhat an-Nazar* (Nur ad-Din 'Itr ed., p. 72) and as-Sakhawi's *al-Maqasid al-Hasana* (Dar al-Maymana ed., vol. 1 p. 390-391; vol. 2 p. 404 and 540-541). To go further, study these sources with a teacher: draw close to the scholars and trusted teachers of your town, and put your questions to them. ﴿ So ask the people of the message if you do not know ﴾ [An-Nahl : 43]
 `;
