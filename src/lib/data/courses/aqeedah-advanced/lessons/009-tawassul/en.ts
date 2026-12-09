@@ -277,7 +277,7 @@ With each invocation, the rock moved aside a little, until they came out. (Al-Bu
 **Question**: What is the ruling?
 
 **Answer**:
-- 🔴 **Placing intermediaries whom one invokes and asks for intercession**: second nullifier of the epistle Nawaqid al-Islam (p. 385; lesson 1)
+- 🔴 **Placing between oneself and Allah intermediaries whom one invokes, asks for intercession and relies upon**: second nullifier of the epistle Nawaqid al-Islam (p. 385; lesson 1)
 - ✅ Invoke Allah directly: ﴿ ادْعُونِي أَسْتَجِبْ لَكُمْ ﴾ (Ghafir: 60)
 
 ---

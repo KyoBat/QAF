@@ -35,7 +35,7 @@ And he was generous with what he earned. Al-Muthannā ibn Rajā' relates: *"Abū
 |---------|-----------------------|--------|
 | **'Aṭā' ibn Abī Rabāḥ** | *"His greatest teacher, and the best of them, as he himself said"* | *Siyar*, vol. 6 p. 391 |
 | **Ḥammād ibn Abī Sulaymān** | *"With him he learned fiqh"*; he stayed with him eighteen years | *Siyar*, vol. 6 p. 391 and 398 |
-| **Nāfi', az-Zuhrī, Hishām ibn 'Urwa…** | Among a long list of teachers; he even narrated from Mālik, who was younger than him | *Siyar*, vol. 6 p. 391-392 |
+| **'Aṭā' ibn Abī Rabāḥ, Nāfi' (the freedman of Ibn 'Umar), Hishām ibn 'Urwa…** | Among a long list of teachers; he even narrated from Mālik, who was younger than him | *Siyar*, vol. 6 p. 391-392 |
 
 Adh-Dhahabī adds: *"He devoted himself to seeking the reports and travelled for that. As for fiqh and subtlety in opinion and its intricacies, it all comes back to him; people depend on him for that."* (*Siyar*, vol. 6 p. 392)
 
@@ -111,7 +111,7 @@ Abū Ḥanīfa arrives in Basra sure of himself, and leaves convinced that he st
 | 👤 Identity | An-Nu'mān ibn Thābit, of Kufa, born in 80 | *Siyar*, vol. 6 p. 390-391 |
 | 🧵 Trade | Cloth merchant, generous in charity | *Siyar*, vol. 6 p. 394 and 400 |
 | 📚 Teachers | 'Aṭā', and above all Ḥammād, eighteen years | *Siyar*, vol. 6 p. 391 and 398 |
-| 🌙 Piety | His nights in prayer; "How much people need someone who tells them: Fear Allah" | *Siyar*, vol. 6 p. 399-401 |
+| 🌙 Piety | His nights in prayer; "Fear Allah!" — "How much people need, at all times, someone who tells them that!" | *Siyar*, vol. 6 p. 399-401 |
 | ⚖️ End | Refusal of the post of judge, death in 150 | *Siyar*, vol. 6 p. 401-403 |
 | 🌟 Rank | "In fiqh, people all depend on Abū Ḥanīfa" (ash-Shāfi'ī) | *Siyar*, vol. 6 p. 403 |
 

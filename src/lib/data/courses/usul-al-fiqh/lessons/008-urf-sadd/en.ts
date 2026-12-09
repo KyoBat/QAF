@@ -29,7 +29,7 @@ And he writes:
 >
 > *"Know that custom and usage have been referred to, in fiqh, in questions too many to be counted."*
 >
-> — as-Suyūṭī, *al-Ashbāh wa-n-Naẓā'ir*, p. 89
+> — as-Suyūṭī, *al-Ashbāh wa-n-Naẓā'ir*, p. 90
 
 ### The Qur'an refers to what is customary
 

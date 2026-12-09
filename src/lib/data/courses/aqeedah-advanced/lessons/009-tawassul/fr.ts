@@ -277,7 +277,7 @@ Ils se dirent : **« Seul le fait d'invoquer Allah par vos bonnes œuvres peut v
 **Question** : Quel est le jugement ?
 
 **Réponse** :
-- 🔴 **Placer des intermédiaires qu'on invoque et à qui l'on demande l'intercession** : deuxième annulateur de l'épître Nawâqid al-Islâm (p. 385 ; leçon 1)
+- 🔴 **Placer entre soi et Allah des intermédiaires qu'on invoque, à qui l'on demande l'intercession et en qui l'on place sa confiance** : deuxième annulateur de l'épître Nawâqid al-Islâm (p. 385 ; leçon 1)
 - ✅ Invoque Allah directement : ﴿ ادْعُونِي أَسْتَجِبْ لَكُمْ ﴾ (Ghâfir : 60)
 
 ---

@@ -41,7 +41,7 @@ D'après **'Umar ibn al-Khattāb** رضي الله عنه, le Messager d'Allah �
 |--------|-----------------|------------|
 | **Ibn Rajab al-Ḥanbalī** رحمه الله | *« Ce hadith est un fondement du tawakkul, et le tawakkul est l'une des plus grandes causes par lesquelles on attire la subsistance. »* | *Jāmi' al-'Ulūm wa-l-Ḥikam*, t. 2 p. 496 |
 | **Ibn Rajab al-Ḥanbalī** رحمه الله | *« Réaliser le tawakkul n'est pas contraire à l'effort dans les causes : s'efforcer dans les causes avec ses membres est une obéissance à Allah, et s'en remettre à Lui avec son cœur est une foi en Lui. »* | *Jāmi' al-'Ulūm wa-l-Ḥikam*, t. 2 p. 498 |
-| **Sahl at-Tustarī** رحمه الله | *« Celui qui critique l'effort s'en prend à la Sunna, et celui qui critique le tawakkul s'en prend à la foi. »* Ibn Rajab (*Jāmi' al-'Ulūm wa-l-Ḥikam*, t. 2 p. 498) commente : le tawakkul était l'état du Prophète ﷺ, et le gain sa Sunna. | Cité par Ibn Rajab |
+| **Sahl at-Tustarī** رحمه الله | *« Celui qui critique le mouvement, c'est-à-dire l'effort et le gain, s'en prend à la Sunna, et celui qui critique le tawakkul s'en prend à la foi. Le tawakkul était l'état du Prophète ﷺ, et le gain sa Sunna : que celui qui vit selon son état ne délaisse pas sa Sunna. »* | Cité par Ibn Rajab (*Jāmi' al-'Ulūm wa-l-Ḥikam*, t. 2 p. 498) |
 
 ### 📌 Pourquoi ce Hadith est-il Fondamental ?
 
@@ -197,7 +197,7 @@ Ibn 'Abbās dit : *« "Allah nous suffit, et quel excellent Garant !" : Ibrāhī
 |----------|-------------|
 | **L'effort est des membres** | C'est une obéissance à Allah (Ibn Rajab, *Jāmi' al-'Ulūm wa-l-Ḥikam*, t. 2 p. 498) |
 | **La confiance est du cœur** | C'est une foi en Allah (Ibn Rajab, *Jāmi' al-'Ulūm wa-l-Ḥikam*, t. 2 p. 498) |
-| **Les deux ensemble** | Le tawakkul était l'état du Prophète ﷺ, et le gain sa Sunna |
+| **Les deux ensemble** | Le tawakkul était l'état du Prophète ﷺ, et le gain sa Sunna (Sahl at-Tustarī) |
 
 ### « L'inquiétude est-elle contraire au tawakkul ? »
 

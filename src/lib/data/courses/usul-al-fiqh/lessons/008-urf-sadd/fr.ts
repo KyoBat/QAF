@@ -29,7 +29,7 @@ Et il écrit :
 >
 > *« Sache qu'on s'est référé à la coutume et à l'usage, en fiqh, dans des questions trop nombreuses pour être comptées. »*
 >
-> — as-Suyūṭī, *al-Ashbāh wa-n-Naẓā'ir*, p. 89
+> — as-Suyūṭī, *al-Ashbāh wa-n-Naẓā'ir*, p. 90
 
 ### Le Coran renvoie au convenable
 

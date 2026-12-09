@@ -68,7 +68,7 @@ Tous les versets n'ont pas le même degré de clarté. Al-Juwaynī distingue (*a
 
 | Type | Définition d'al-Juwaynī | Exemple |
 |------|-------------------------|---------|
-| 🔒 **Naṣṣ** (texte explicite) | *« Ce qui n'admet qu'un seul sens »* | ﴿ Soit en tout dix jours ﴾ [Al-Baqarah : 196], l'exemple que donne Ibn Qudāma (*Rawḍat an-Nāẓir*, t. 1 p. 506) |
+| 🔒 **Naṣṣ** (texte explicite) | *« Ce qui donne son sens par lui-même, sans autre possibilité »* | ﴿ Soit en tout dix jours ﴾ [Al-Baqarah : 196], l'exemple que donne Ibn Qudāma (*Rawḍat an-Nāẓir*, t. 1 p. 506) |
 | 🔓 **Ẓāhir** (sens apparent) | *« Ce qui admet deux sens, dont l'un est plus apparent que l'autre »* | Il se lit selon le sens le plus apparent, sauf si une preuve oblige à l'interpréter autrement |
 
 ### Un mot, deux lectures : les *qurū'*

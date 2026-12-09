@@ -13,7 +13,7 @@ Les uns ont suivi la lettre de l'ordre, les autres ce qu'ils ont compris de son 
 
 ## 📖 Définition de l'Ijtihād
 
-> **« الاجتهاد : بذل الوسع في بلوغ الغرض »**
+> **« وأما الاجتهاد فهو بذل الوسع في بلوغ الغرض »**
 >
 > *« L'ijtihād, c'est déployer tout son effort pour atteindre le but recherché. »*
 >

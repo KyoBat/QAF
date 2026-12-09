@@ -64,7 +64,7 @@ These imams debated, sometimes at length. Yet listen to what they said about one
 | **Ash-Shāfi'ī** | Aḥmad | **« خرجت من بغداد، فما خلفت بها رجلا أفضل، ولا أعلم، ولا أفقه، ولا أتقى من أحمد بن حنبل »** — *"I left Baghdad without leaving behind a man more virtuous, more learned, more versed in fiqh or more pious than Aḥmad ibn Ḥanbal."* (from Ḥarmala) | *Siyar*, vol. 11 p. 195 |
 | **Aḥmad** | Ash-Shāfi'ī | **« ستة أدعو لهم سحرا، أحدهم: الشافعي »** — *"There are six people I pray for before dawn; one of them is ash-Shāfi'ī."* (from al-Maymūnī) | *Siyar*, vol. 10 p. 45 |
 
-Abū Dāwūd adds: *"I never saw Aḥmad incline towards anyone as much as towards ash-Shāfi'ī"* (*Siyar*, vol. 10 p. 45). And adh-Dhahabī, after ash-Shāfi'ī's words about Abū Ḥanīfa: *"Leadership in fiqh and its subtleties belongs to this imam: there is no doubt about it."*
+Abū Dāwūd adds: *"I never saw Aḥmad incline towards anyone as much as towards ash-Shāfi'ī"* (*Siyar*, vol. 10 p. 45). And adh-Dhahabī, after ash-Shāfi'ī's words about Abū Ḥanīfa: *"Leadership in fiqh and its subtleties belongs to this imam: there is no doubt about it."* (*Siyar*, vol. 6 p. 403)
 
 ---
 

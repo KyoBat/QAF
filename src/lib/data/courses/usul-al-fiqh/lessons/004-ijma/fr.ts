@@ -15,7 +15,7 @@ Deux grands Compagnons commencent en désaccord. Ils finissent d'accord, non par
 
 ### Chez al-Juwaynī
 
-> **« الإجماع : اتفاق علماء العصر على حكم الحادثة »**
+> **« وأما الإجماع فهو اتفاق علماء العصر على حكم الحادثة »**
 >
 > *« Le consensus est l'accord des savants d'une époque sur le statut d'un cas. »*
 >

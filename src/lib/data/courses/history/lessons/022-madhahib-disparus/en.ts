@@ -77,7 +77,7 @@ Two centuries later, in Cordoba, Ibn Ḥazm first leaned towards the school of a
 
 ### 📜 Ibn Jarīr aṭ-Ṭabarī (d. 310)
 
-Adh-Dhahabī counts him among the imams who were followed, and his school lasted until after the year 400. He died in Baghdad in 310 and was buried in his house (*Siyar*, vol. 14 p. 282).
+Adh-Dhahabī counts him among the imams who were followed, and his school lasted until after the year 400 (*Siyar*, vol. 8 p. 92). He died in Baghdad in 310 and was buried in his house (*Siyar*, vol. 14 p. 282).
 
 ---
 

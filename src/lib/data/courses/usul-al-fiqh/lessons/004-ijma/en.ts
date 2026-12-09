@@ -15,7 +15,7 @@ Two great Companions begin in disagreement. They end in agreement, not because o
 
 ### According to al-Juwaynī
 
-> **« الإجماع : اتفاق علماء العصر على حكم الحادثة »**
+> **« وأما الإجماع فهو اتفاق علماء العصر على حكم الحادثة »**
 >
 > *"Consensus is the agreement of the scholars of an era on the ruling of a case."*
 >

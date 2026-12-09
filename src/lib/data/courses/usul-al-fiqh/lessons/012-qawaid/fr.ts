@@ -26,7 +26,7 @@ Al-Qarāfī ouvre son livre *al-Furūq* (t. 1 p. 2) par cette distinction. La Lo
 
 ## 🏛️ Les Cinq Grandes Maximes
 
-As-Suyūṭī consacre le premier livre de *al-Ashbāh wa-n-Naẓā'ir* (p. 7) aux cinq maximes *« auxquelles, selon nos compagnons, reviennent toutes les questions du fiqh »*. Il rapporte, d'après le juge Abū Sa'īd al-Harawī, que le juge Ḥusayn ramenait toute l'école d'ash-Shāfi'ī à quatre maximes, et que d'autres y ont ajouté une cinquième : *« les choses valent par leurs intentions »*.
+As-Suyūṭī consacre le premier livre de *al-Ashbāh wa-n-Naẓā'ir* (p. 7-8) aux cinq maximes *« auxquelles, selon nos compagnons, reviennent toutes les questions du fiqh »*. Il rapporte, d'après le juge Abū Sa'īd al-Harawī, que le juge Ḥusayn ramenait toute l'école d'ash-Shāfi'ī à quatre maximes, et que d'autres y ont ajouté une cinquième : *« les choses valent par leurs intentions »*.
 
 | # | Maxime | En arabe |
 |---|--------|----------|
@@ -94,7 +94,7 @@ As-Suyūṭī (*al-Ashbāh wa-n-Naẓā'ir*, p. 51) : *« De cette maxime relèv
 >
 > — **[Al-Bukhari (39)]**
 
-As-Suyūṭī (*al-Ashbāh wa-n-Naẓā'ir*, p. 77) rapporte que, selon les savants, *« toutes les dispenses de la Loi et ses allègements »* découlent de cette maxime. Parmi les causes d'allègement qu'il énumère : **le voyage, la maladie, la contrainte, l'oubli, l'ignorance, la difficulté et l'épreuve générale** (*al-Ashbāh*).
+As-Suyūṭī (*al-Ashbāh wa-n-Naẓā'ir*, p. 77) rapporte que, selon les savants, *« toutes les dispenses de la Loi et ses allègements »* découlent de cette maxime. Parmi les causes d'allègement qu'il énumère : le voyage, la maladie, la contrainte, l'oubli, l'ignorance, la difficulté et l'épreuve générale (*al-Ashbāh wa-n-Naẓā'ir*, p. 77-78).
 
 ---
 

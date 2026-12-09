@@ -94,7 +94,7 @@ Ibn as-Salah (*Ma'rifat anwa' 'ulum al-hadith*, p. 268-269) says of this hadith:
 
 ### 🔷 Step 4: Mind How You Quote
 
-Ibn as-Salah (*Ma'rifat anwa' 'ulum al-hadith*, p. 103) writes: **"If you want to narrate a weak hadith without its isnad, do not say: "The Messenger of Allah ﷺ said such-and-such"… Rather say: "It is narrated from the Messenger of Allah ﷺ such-and-such"… You only say "The Messenger of Allah ﷺ said" for what has become clear to you to be authentic."**
+Ibn as-Salah (*Ma'rifat anwa' 'ulum al-hadith*, p. 103-104) writes: **"If you want to narrate a weak hadith without its isnad, do not say: "The Messenger of Allah ﷺ said such-and-such"… Rather say: "It is narrated from the Messenger of Allah ﷺ such-and-such"… You only say "The Messenger of Allah ﷺ said" for what has become clear to you to be authentic."**
 
 ---
 

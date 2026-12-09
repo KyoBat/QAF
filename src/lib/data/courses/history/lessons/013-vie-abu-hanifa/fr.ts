@@ -35,7 +35,7 @@ Et il était généreux de ce qu'il gagnait. Al-Muthannā ibn Rajā' rapporte : 
 |--------|---------------------------|--------|
 | **'Aṭā' ibn Abī Rabāḥ** | *« Son plus grand maître, et le meilleur d'entre eux, selon ce qu'il disait »* | *Siyar*, t. 6 p. 391 |
 | **Ḥammād ibn Abī Sulaymān** | *« Auprès de lui, il apprit le fiqh »* ; il l'accompagna dix-huit ans | *Siyar*, t. 6 p. 391 et 398 |
-| **Nāfi', az-Zuhrī, Hishām ibn 'Urwa…** | Parmi une longue liste de maîtres ; il rapporta même de Mālik, plus jeune que lui | *Siyar*, t. 6 p. 391-392 |
+| **'Aṭā' ibn Abī Rabāḥ, Nāfi' (l'affranchi d'Ibn 'Umar), Hishām ibn 'Urwa…** | Parmi une longue liste de maîtres ; il rapporta même de Mālik, plus jeune que lui | *Siyar*, t. 6 p. 391-392 |
 
 Adh-Dhahabī ajoute : *« Il s'appliqua à chercher les traditions et voyagea pour cela. Quant au fiqh et à la finesse dans l'opinion et ses subtilités, c'est à lui qu'on aboutit ; les gens dépendent de lui en cela. »* (*Siyar*, t. 6 p. 392)
 
@@ -111,7 +111,7 @@ Abū Ḥanīfa arrive à Basra sûr de lui, et repart convaincu qu'il doit encor
 | 👤 Identité | An-Nu'mān ibn Thābit, de Koufa, né en 80 | *Siyar*, t. 6 p. 390-391 |
 | 🧵 Métier | Marchand d'étoffes, généreux en aumônes | *Siyar*, t. 6 p. 394 et 400 |
 | 📚 Maîtres | 'Aṭā', et surtout Ḥammād, dix-huit ans | *Siyar*, t. 6 p. 391 et 398 |
-| 🌙 Piété | Ses nuits en prière ; « Comme les gens ont besoin de qui leur dise : Crains Allah » | *Siyar*, t. 6 p. 399-401 |
+| 🌙 Piété | Ses nuits en prière ; « Crains Allah ! » — « Comme les gens ont besoin, en tout temps, de quelqu'un qui leur dise cela ! » | *Siyar*, t. 6 p. 399-401 |
 | ⚖️ Fin | Refus de la charge de juge, mort en 150 | *Siyar*, t. 6 p. 401-403 |
 | 🌟 Rang | « En fiqh, les gens dépendent tous d'Abū Ḥanīfa » (ash-Shāfi'ī) | *Siyar*, t. 6 p. 403 |
 

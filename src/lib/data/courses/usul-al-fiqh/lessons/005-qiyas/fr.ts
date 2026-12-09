@@ -15,7 +15,7 @@ L'homme connaissait ses chameaux. Le Prophète ﷺ l'a fait passer de ce qu'il s
 
 ### Chez al-Juwaynī
 
-> **« القياس رد الفرع إلى الأصل بعلة تجمعهما في الحكم »**
+> **« وأما القياس فهو رد الفرع إلى الأصل بعلة تجمعهما في الحكم »**
 >
 > *« L'analogie consiste à ramener la branche au fondement, par une cause qui les réunit dans le statut. »*
 >

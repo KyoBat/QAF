@@ -64,7 +64,7 @@ Ces imams ont débattu, parfois longuement. Écoute pourtant ce qu'ils disaient 
 | **Ash-Shāfi'ī** | Aḥmad | **« خرجت من بغداد، فما خلفت بها رجلا أفضل، ولا أعلم، ولا أفقه، ولا أتقى من أحمد بن حنبل »** — *« J'ai quitté Bagdad sans y laisser d'homme plus vertueux, plus savant, plus versé en fiqh ni plus pieux qu'Aḥmad ibn Ḥanbal. »* (d'après Ḥarmala) | *Siyar*, t. 11 p. 195 |
 | **Aḥmad** | Ash-Shāfi'ī | **« ستة أدعو لهم سحرا، أحدهم: الشافعي »** — *« Il y a six personnes pour qui je prie à l'aube ; l'une d'elles est ash-Shāfi'ī. »* (d'après al-Maymūnī) | *Siyar*, t. 10 p. 45 |
 
-Abū Dāwūd ajoute : *« Je n'ai jamais vu Aḥmad pencher vers quelqu'un autant que vers ash-Shāfi'ī »* (*Siyar*, t. 10 p. 45). Et adh-Dhahabī, après la parole d'ash-Shāfi'ī sur Abū Ḥanīfa : *« La primauté en fiqh et dans ses subtilités revient à cet imam : cela ne fait aucun doute. »*
+Abū Dāwūd ajoute : *« Je n'ai jamais vu Aḥmad pencher vers quelqu'un autant que vers ash-Shāfi'ī »* (*Siyar*, t. 10 p. 45). Et adh-Dhahabī, après la parole d'ash-Shāfi'ī sur Abū Ḥanīfa : *« La primauté en fiqh et dans ses subtilités revient à cet imam : cela ne fait aucun doute. »* (*Siyar*, t. 6 p. 403)
 
 ---
 

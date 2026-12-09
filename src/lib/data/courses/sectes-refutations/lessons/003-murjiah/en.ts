@@ -122,7 +122,7 @@ This hadith does not make the sinner a disbeliever (lesson 2 showed this); it sa
 
 ## 😟 The Fear of the Companions
 
-Al-Bukhārī titled a chapter: *"The believer's fear that his deeds may be nullified without his realising it"*. According to Ibn Ḥajar, this chapter is aimed specifically at refuting the Murji'ah (*Fatḥ al-Bārī*, vol. 1 p. 110). Al-Bukhārī quotes two sayings in it:
+Al-Bukhārī titled a chapter: *"The believer's fear that his deeds may be nullified without his realising it"*. According to Ibn Ḥajar, this chapter is aimed specifically at refuting the Murji'ah (*Fatḥ al-Bārī*, vol. 1 p. 109-110). Al-Bukhārī quotes two sayings in it:
 
 > *"I never compared my words with my deeds without fearing that I would be a liar."* — Ibrāhīm at-Taymī
 > *"I met thirty Companions of the Prophet ﷺ: all of them feared hypocrisy for themselves; none of them claimed to have the faith of Gabriel and Michael."* — Ibn Abī Mulaykah

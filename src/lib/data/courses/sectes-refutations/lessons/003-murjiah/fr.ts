@@ -122,7 +122,7 @@ Ce hadith ne fait pas du pécheur un mécréant (la leçon 2 l'a montré) ; il d
 
 ## 😟 La Crainte des Compagnons
 
-Al-Bukhārī a intitulé un chapitre : *« La crainte du croyant de voir ses œuvres anéanties sans qu'il s'en rende compte »*. Selon Ibn Ḥajar, ce chapitre vise spécialement à réfuter les Murji'a (*Fatḥ al-Bārī*, t. 1 p. 110). Al-Bukhārī y cite deux paroles :
+Al-Bukhārī a intitulé un chapitre : *« La crainte du croyant de voir ses œuvres anéanties sans qu'il s'en rende compte »*. Selon Ibn Ḥajar, ce chapitre vise spécialement à réfuter les Murji'a (*Fatḥ al-Bārī*, t. 1 p. 109-110). Al-Bukhārī y cite deux paroles :
 
 > *« Je n'ai jamais confronté ma parole à mes actes sans craindre d'être un menteur. »* — Ibrāhīm at-Taymī
 > *« J'ai connu trente Compagnons du Prophète ﷺ : tous craignaient l'hypocrisie pour eux-mêmes ; aucun d'eux ne disait avoir la foi de Gabriel et de Michel. »* — Ibn Abī Mulayka

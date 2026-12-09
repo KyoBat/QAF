@@ -94,7 +94,7 @@ Ibn as-Salah (*Ma'rifat anwa' 'ulum al-hadith*, p. 268-269) dit de ce hadith : *
 
 ### 🔷 Étape 4 : attention à la façon de citer
 
-Ibn as-Salah (*Ma'rifat anwa' 'ulum al-hadith*, p. 103) écrit : **« Si tu veux rapporter un hadith faible sans son isnad, ne dis pas : "Le Messager d'Allah ﷺ a dit ceci"… Dis plutôt : "Il est rapporté du Messager d'Allah ﷺ ceci"… Tu ne dis "Le Messager d'Allah ﷺ a dit" que pour ce dont l'authenticité t'est apparue. »**
+Ibn as-Salah (*Ma'rifat anwa' 'ulum al-hadith*, p. 103-104) écrit : **« Si tu veux rapporter un hadith faible sans son isnad, ne dis pas : "Le Messager d'Allah ﷺ a dit ceci"… Dis plutôt : "Il est rapporté du Messager d'Allah ﷺ ceci"… Tu ne dis "Le Messager d'Allah ﷺ a dit" que pour ce dont l'authenticité t'est apparue. »**
 
 ---
 

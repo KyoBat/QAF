@@ -162,7 +162,7 @@ Ibn as-Salah (*Ma'rifat anwa' 'ulum al-hadith*, p. 36) reports from Abu Dawud:
 | Version | Description |
 |---------|-------------|
 | **As-Sunan al-Kubra** | The larger book |
-| **Al-Mujtaba** (the smaller) | Adh-Dhahabi (*Siyar A'lam an-Nubala'*, vol. 14 p. 133): **"The book al-Mujtaba, drawn from it, a selection by Abu Bakr Ibn as-Sunni"**; it is the one in circulation today among the six collections |
+| **Al-Mujtaba** (the smaller) | Adh-Dhahabi (*Siyar A'lam an-Nubala'*, vol. 14 p. 133): **"The book (al-Mujtana), drawn from it, a selection by Abu Bakr Ibn as-Sunni"** (al-Mujtana is another name for al-Mujtaba); it is the one in circulation today among the six collections |
 
 ---
 

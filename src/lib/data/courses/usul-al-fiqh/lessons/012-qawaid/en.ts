@@ -26,7 +26,7 @@ Al-Qarāfī opens his book *al-Furūq* (vol. 1 p. 2) with this distinction. The 
 
 ## 🏛️ The Five Major Maxims
 
-As-Suyūṭī devotes the first book of *al-Ashbāh wa-n-Naẓā'ir* (p. 7) to the five maxims *"to which, according to our colleagues, all the questions of fiqh go back"*. He reports, from Judge Abū Sa'īd al-Harawī, that Judge Ḥusayn reduced the whole school of ash-Shāfi'ī to four maxims, and that others added a fifth: *"matters are judged by their purposes"*.
+As-Suyūṭī devotes the first book of *al-Ashbāh wa-n-Naẓā'ir* (p. 7-8) to the five maxims *"to which, according to our colleagues, all the questions of fiqh go back"*. He reports, from Judge Abū Sa'īd al-Harawī, that Judge Ḥusayn reduced the whole school of ash-Shāfi'ī to four maxims, and that others added a fifth: *"matters are judged by their purposes"*.
 
 | # | Maxim | In Arabic |
 |---|-------|-----------|
@@ -94,7 +94,7 @@ As-Suyūṭī (*al-Ashbāh wa-n-Naẓā'ir*, p. 51): *"Several maxims fall under
 >
 > — **[Al-Bukhari (39)]**
 
-As-Suyūṭī (*al-Ashbāh wa-n-Naẓā'ir*, p. 77) reports that, according to the scholars, *"all the concessions of the Law and its alleviations"* derive from this maxim. Among the causes of alleviation he lists: **travel, illness, coercion, forgetfulness, ignorance, hardship and widespread affliction** (*al-Ashbāh*).
+As-Suyūṭī (*al-Ashbāh wa-n-Naẓā'ir*, p. 77) reports that, according to the scholars, *"all the concessions of the Law and its alleviations"* derive from this maxim. Among the causes of alleviation he lists: travel, illness, coercion, forgetfulness, ignorance, hardship and widespread affliction (*al-Ashbāh wa-n-Naẓā'ir*, p. 77-78).
 
 ---
 

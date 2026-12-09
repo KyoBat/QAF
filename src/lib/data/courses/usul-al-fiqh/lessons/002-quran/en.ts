@@ -68,7 +68,7 @@ Not all verses have the same degree of clarity. Al-Juwaynī distinguishes (*al-W
 
 | Type | Al-Juwaynī's definition | Example |
 |------|-------------------------|---------|
-| 🔒 **Naṣṣ** (explicit text) | *"That which admits only one meaning"* | ﴿ Those are ten complete [days] ﴾ [Al-Baqarah : 196], the example given by Ibn Qudāma (*Rawḍat an-Nāẓir*, vol. 1 p. 506) |
+| 🔒 **Naṣṣ** (explicit text) | *"That which conveys its meaning by itself, without any other possibility"* | ﴿ Those are ten complete [days] ﴾ [Al-Baqarah : 196], the example given by Ibn Qudāma (*Rawḍat an-Nāẓir*, vol. 1 p. 506) |
 | 🔓 **Ẓāhir** (apparent meaning) | *"That which admits two meanings, one more apparent than the other"* | It is read according to the more apparent meaning, unless a proof requires interpreting it otherwise |
 
 ### One word, two readings: the *qurū'*

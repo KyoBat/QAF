@@ -77,7 +77,7 @@ Deux siècles plus tard, à Cordoue, Ibn Ḥazm penche d'abord vers l'école d'a
 
 ### 📜 Ibn Jarīr aṭ-Ṭabarī (m. 310)
 
-Adh-Dhahabī le compte parmi les imams que l'on suivait, et son école dura jusqu'après l'an 400. Il mourut à Bagdad en 310 et fut enterré dans sa maison (*Siyar*, t. 14 p. 282).
+Adh-Dhahabī le compte parmi les imams que l'on suivait, et son école dura jusqu'après l'an 400 (*Siyar*, t. 8 p. 92). Il mourut à Bagdad en 310 et fut enterré dans sa maison (*Siyar*, t. 14 p. 282).
 
 ---
 

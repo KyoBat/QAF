@@ -41,7 +41,7 @@ On the authority of **'Umar ibn al-Khaṭṭāb** رضي الله عنه, the Me
 |---------|--------------|------------------|
 | **Ibn Rajab al-Ḥanbalī** رحمه الله | *"This hadith is a foundation of tawakkul, and tawakkul is one of the greatest means by which provision is drawn."* | *Jāmi' al-'Ulūm wa-l-Ḥikam*, vol. 2 p. 496 |
 | **Ibn Rajab al-Ḥanbalī** رحمه الله | *"Realising tawakkul does not contradict striving in the means: striving in the means with one's limbs is obedience to Allah, and relying on Him with one's heart is faith in Him."* | *Jāmi' al-'Ulūm wa-l-Ḥikam*, vol. 2 p. 498 |
-| **Sahl at-Tustarī** رحمه الله | *"Whoever criticises striving attacks the Sunna, and whoever criticises tawakkul attacks faith."* Ibn Rajab (*Jāmi' al-'Ulūm wa-l-Ḥikam*, vol. 2 p. 498) comments: tawakkul was the state of the Prophet ﷺ, and earning was his Sunna. | Quoted by Ibn Rajab |
+| **Sahl at-Tustarī** رحمه الله | *"Whoever criticises movement, meaning striving and earning, attacks the Sunna, and whoever criticises tawakkul attacks faith. Tawakkul was the state of the Prophet ﷺ, and earning was his Sunna: let whoever lives by his state not abandon his Sunna."* | Quoted by Ibn Rajab (*Jāmi' al-'Ulūm wa-l-Ḥikam*, vol. 2 p. 498) |
 
 ### 📌 Why is this Hadith Fundamental?
 
@@ -197,7 +197,7 @@ Ibn 'Abbās said: *"'Allah is sufficient for us, and [He is] the best Disposer o
 |-----------|-------------|
 | **Effort belongs to the limbs** | It is obedience to Allah (Ibn Rajab, *Jāmi' al-'Ulūm wa-l-Ḥikam*, vol. 2 p. 498) |
 | **Trust belongs to the heart** | It is faith in Allah (Ibn Rajab, *Jāmi' al-'Ulūm wa-l-Ḥikam*, vol. 2 p. 498) |
-| **Both together** | Tawakkul was the state of the Prophet ﷺ, and earning his Sunna |
+| **Both together** | Tawakkul was the state of the Prophet ﷺ, and earning his Sunna (Sahl at-Tustarī) |
 
 ### "Is worry contrary to tawakkul?"
 

@@ -15,7 +15,7 @@ The man knew his camels. The Prophet ﷺ led him from what he knew to what he di
 
 ### According to al-Juwaynī
 
-> **« القياس رد الفرع إلى الأصل بعلة تجمعهما في الحكم »**
+> **« وأما القياس فهو رد الفرع إلى الأصل بعلة تجمعهما في الحكم »**
 >
 > *"Analogy is bringing the branch back to the foundation, by a cause that unites them in the ruling."*
 >
