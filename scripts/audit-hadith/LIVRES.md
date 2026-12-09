@@ -116,7 +116,11 @@ et pour vérifier à la source les savants que les cours citent déjà par un in
 | 10801 | الإحكام في أصول الأحكام - الآمدي | les avis comparés |
 | 11437 | إرشاد الفحول | ash-Shawkānī : synthèse des avis |
 
-### Fiqh : pour rétablir, avec leur source, les avis d'écoles retirés faute de source
+### Fiqh
+
+Décision de Karim (9 décembre 2026) : le fiqh des cours reste malikite ; les avis des autres écoles ne sont pas rétablis.
+Seuls les ouvrages malikites (al-Mudawwana, al-Istidhkār, al-Muntaqā, ar-Risāla d'Ibn Abī Zayd) servent aux cours ;
+les autres restent utiles pour vérifier un « consensus » (Ibn al-Mundhir, Ibn Ḥazm).
 
 | N° | Titre | Ce qu'il apporte |
 |---|---|---|

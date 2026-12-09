@@ -72,6 +72,9 @@ def arabic_digits(n):
 # (motif sur le texte normalisé de la référence, n° Shamela, nom court, autres éditions à essayer)
 _LIVRES = [
     (r'قاعده جليله', 22649, "Qā'ida Jalīla", []),
+    (r'شرح علل الترمذي', 9552, "Sharḥ 'Ilal at-Tirmidhī", []),
+    (r'معالم السنن', 1442, "Ma'ālim as-Sunan", []),
+    (r'شرح الاربعين', 11244, "Sharḥ al-Arba'īn (Ibn Daqīq al-'Īd)", []),
     (r'الواسطيه', 18098, 'al-Wāsiṭiyya', [7289]),
     (r'الابانه الكبري', 8206, 'al-Ibāna al-Kubrā', []),
     (r'الابانه', 911, 'al-Ibāna', [8178]),

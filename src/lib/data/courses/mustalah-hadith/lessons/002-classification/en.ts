@@ -107,11 +107,23 @@ Then he adds: **"This is the hadith judged authentic without disagreement among 
 | **Hasan in itself** (li-dhatihi) | Its transmitter is upright, of lighter precision, with the other conditions |
 | **Hasan through others** (li-ghayrihi) | Ibn Hajar, in the Nukhba (p. 724): **"When the one with poor memory is corroborated by a route that counts, and likewise the one of unknown condition (mastur), the mursal and the mudallas, their hadith becomes hasan, not in itself, but through the whole."** |
 
+### 🔷 Four Definitions That Complete Each Other
+
+| Scholar | His definition | Source |
+|---------|----------------|--------|
+| **At-Tirmidhi** (d. 279) | **"Every hadith narrated in whose chain there is no one accused of lying, which is not anomalous (shadhdh), and which is narrated through more than one route in a similar way: for us it is a hasan hadith."** | Al-'Ilal as-Saghir, quoted by Ibn Rajab (*Sharh 'Ilal at-Tirmidhi*, vol. 2 p. 573) |
+| **Al-Khattabi** (d. 388) | **"The hasan is the one whose origin is known and whose transmitters are well known. Most hadiths revolve around it; it is the one most scholars accept and the jurists generally use."** | *Ma'alim as-Sunan*, vol. 1 p. 6 |
+| **Ibn as-Salah** (d. 643) | **"The first: the hadith whose transmitters include a man of unknown condition (mastur) whose worth is not established, but who is neither a careless man who makes many mistakes nor one accused of lying… and whose text is known because a similar hadith is narrated through another route or more… The second: that its transmitter be among those known for truthfulness and honesty, without reaching the rank of the men of the sahih, because he falls short of them in memory and precision."** | *Ma'rifat anwa' 'ulum al-hadith*, p. 31 |
+| **Ibn Hajar** (d. 852) | **"If the precision is lighter: it is the hasan in itself"**; and **"their hadith becomes hasan, not in itself, but through the whole"** | *Nukhbat al-Fikar*, p. 722 and 724 |
+
+Ibn as-Salah then brought the first two together (*Ma'rifat anwa' 'ulum al-hadith*, p. 31-32): **"It is to this first kind that at-Tirmidhi's words apply… and to the second, al-Khattabi's… As if at-Tirmidhi had mentioned one of the two kinds of hasan, and al-Khattabi the other, each limiting himself to what seemed to him to need explaining."**
+
+> 💡 **How do they complete each other?** At-Tirmidhi describes the hasan that is strengthened by the multiplicity of its routes; al-Khattabi, the one that rests on well-known transmitters. Ibn as-Salah brought the two kinds together, then Ibn Hajar told them apart: the hasan in itself, and the hasan through the whole, also called hasan through others.
+
 ### 📌 The Standing of the Hasan
 
 | Scholar | Saying | Source |
 |---------|--------|--------|
-| **Al-Khattabi** | *"The hasan is the one whose origin is known and whose transmitters are well known. Most hadiths revolve around it; it is the one most scholars accept and the jurists generally use."* | Reported by Ibn as-Salah (*Ma'rifat anwa' 'ulum al-hadith*, p. 29-30) |
 | **Ibn as-Salah** | *"The book of Abu 'Isa at-Tirmidhi is a reference for knowing the hasan hadith: he is the one who made its name known and mentioned it often in his Jami'."* | Ma'rifat anwa' 'ulum al-hadith, p. 35 |
 
 <div class="scene-box">
@@ -291,8 +303,10 @@ Ibn as-Salah (*Ma'rifat anwa' 'ulum al-hadith*, p. 98-99) writes: **"A hadith is
 
 | Book | Author | Use |
 |------|--------|-----|
-| *Ma'rifat anwa' 'ulum al-hadith* (Nur ad-Din 'Itr ed., Dar al-Fikr) — p. 11-12, 27, 29-30, 33-35, 40-41, 98-99 and 103-104 | Ibn as-Salah | The founding definitions |
+| *Ma'rifat anwa' 'ulum al-hadith* (Nur ad-Din 'Itr ed., Dar al-Fikr) — p. 11-12, 27, 29-35, 40-41, 98-99 and 103-104 | Ibn as-Salah | The founding definitions |
 | *Nukhbat al-Fikar* (Dar al-Hadith ed., printed after Subul as-Salam, vol. 4) — p. 721-724 | Ibn Hajar | A complete summary |
+| *Ma'alim as-Sunan* (text of the Shamela library, no. 1442) — vol. 1 p. 6 | Al-Khattabi | The oldest definition of the hasan |
+| *Sharh 'Ilal at-Tirmidhi* (Hammam 'Abd ar-Rahim Sa'id ed., Maktabat al-Manar, 1407/1987) — vol. 2 p. 573 | Ibn Rajab | At-Tirmidhi's text in al-'Ilal as-Saghir |
 | *Taqrib at-Tahdhib* (Muhammad 'Awwama ed., Dar ar-Rashid) — author's introduction | Ibn Hajar | The twelve ranks of transmitters |
 | *Taysir Mustalah al-Hadith* | Mahmud at-Tahhan | A modern textbook |
 | *Ad-Durar as-Saniyya* (dorar.net) | Online encyclopaedia | Searching a hadith and its verdict |

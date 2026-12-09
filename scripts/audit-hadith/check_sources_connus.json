@@ -202,5 +202,17 @@
   "debut": "كل ما نزل بمسلم ففيه حكم لازم او علي سبيل الحق فيه دلاله موج",
   "etat": "PROCHE",
   "raison": "vérifié à la main le 9/12 : coquille, note de l'éditeur ou note de bas de page dans la copie Shamela ; le cours suit le texte imprimé"
+ },
+ {
+  "lecon": "mustalah-hadith/lessons/002-classification",
+  "debut": "فان خف الضبط فالحسن لذاته",
+  "etat": "AUTRE LIVRE",
+  "raison": "copie Shamela de la Nukhba (n° 5940) mêlée de gloses : texte du matn retrouvé dans la Nuzha (n° 1565)"
+ },
+ {
+  "lecon": "mustalah-hadith/lessons/002-classification",
+  "debut": "صار حديثهم حسنا لا لذاته بل بالمجموع",
+  "etat": "PROCHE",
+  "raison": "copie Shamela de la Nukhba (n° 5940) mêlée de gloses : texte du matn retrouvé dans la Nuzha (n° 1565) (« بل ب[اعتبار] المجموع »)"
  }
 ]

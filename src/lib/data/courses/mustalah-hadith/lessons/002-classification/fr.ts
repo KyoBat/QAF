@@ -107,11 +107,23 @@ Puis il ajoute : **« Voilà le hadith que l'on juge authentique sans divergence
 | **Hasan par lui-même** (li-dhatihi) | Son transmetteur est probe, de précision moindre, avec les autres conditions |
 | **Hasan par d'autres** (li-ghayrihi) | Ibn Hajar, dans la Nukhba (p. 724) : **« Quand celui qui a une mauvaise mémoire est corroboré par une voie qui compte, ainsi que l'inconnu de condition (mastur), le mursal et le mudallas, leur hadith devient hasan, non par lui-même, mais par l'ensemble. »** |
 
+### 🔷 Quatre définitions qui se complètent
+
+| Savant | Sa définition | Source |
+|--------|---------------|--------|
+| **At-Tirmidhi** (m. 279) | **« Tout hadith rapporté dont la chaîne ne contient personne d'accusé de mensonge, qui n'est pas anomal (shadhdh), et qui est rapporté par plus d'une voie de façon semblable : c'est pour nous un hadith hasan. »** | Al-'Ilal as-Saghir, cité par Ibn Rajab (*Sharh 'Ilal at-Tirmidhi*, t. 2 p. 573) |
+| **Al-Khattabi** (m. 388) | **« Le hasan est celui dont on connaît la provenance et dont les transmetteurs sont connus. C'est sur lui que repose la plupart des hadiths ; c'est lui que la plupart des savants acceptent et que l'ensemble des juristes utilisent. »** | *Ma'alim as-Sunan*, t. 1 p. 6 |
+| **Ibn as-Salah** (m. 643) | **« La première : le hadith dont les transmetteurs comptent un homme de condition inconnue (mastur), dont la valeur n'est pas établie, mais qui n'est ni un distrait aux nombreuses erreurs ni un accusé de mensonge… et dont le texte est connu parce qu'un hadith semblable est rapporté par une autre voie ou plus… La seconde : que son transmetteur soit de ceux qui sont connus pour leur véracité et leur honnêteté, sans atteindre le degré des hommes du sahih, parce qu'il leur est inférieur en mémoire et en précision. »** | *Ma'rifat anwa' 'ulum al-hadith*, p. 31 |
+| **Ibn Hajar** (m. 852) | **« Si la précision est moindre : c'est le hasan par lui-même »** ; et **« leur hadith devient hasan, non par lui-même, mais par l'ensemble »** | *Nukhbat al-Fikar*, p. 722 et 724 |
+
+Ibn as-Salah a ensuite réuni les deux premières (*Ma'rifat anwa' 'ulum al-hadith*, p. 31-32) : **« C'est à cette première sorte que s'applique la parole d'at-Tirmidhi… et à la seconde, celle d'al-Khattabi… Comme si at-Tirmidhi avait mentionné l'une des deux sortes du hasan, et al-Khattabi l'autre, chacun se limitant à ce qui lui semblait poser difficulté. »**
+
+> 💡 **Comment se complètent-elles ?** At-Tirmidhi décrit le hasan qui se renforce par la multiplicité de ses voies ; al-Khattabi, celui qui repose sur des transmetteurs connus. Ibn as-Salah a réuni les deux sortes, puis Ibn Hajar les a distinguées : le hasan par lui-même, et le hasan par l'ensemble, qu'on appelle aussi hasan par d'autres.
+
 ### 📌 La place du hasan
 
 | Savant | Parole | Source |
 |--------|--------|--------|
-| **Al-Khattabi** | *« Le hasan est celui dont on connaît la provenance et dont les transmetteurs sont connus. C'est sur lui que repose la plupart des hadiths ; c'est lui que la plupart des savants acceptent et que l'ensemble des juristes utilisent. »* | Rapporté par Ibn as-Salah (*Ma'rifat anwa' 'ulum al-hadith*, p. 29-30) |
 | **Ibn as-Salah** | *« Le livre d'Abu 'Isa at-Tirmidhi est une référence pour connaître le hadith hasan : c'est lui qui en a fait connaître le nom et l'a souvent mentionné dans son Jami'. »* | Ma'rifat anwa' 'ulum al-hadith, p. 35 |
 
 <div class="scene-box">
@@ -291,8 +303,10 @@ Ibn as-Salah (*Ma'rifat anwa' 'ulum al-hadith*, p. 98-99) écrit : **« On recon
 
 | Ouvrage | Auteur | Intérêt |
 |---------|--------|---------|
-| *Ma'rifat anwa' 'ulum al-hadith* (éd. Nur ad-Din 'Itr, Dar al-Fikr) — p. 11-12, 27, 29-30, 33-35, 40-41, 98-99 et 103-104 | Ibn as-Salah | Les définitions fondatrices |
+| *Ma'rifat anwa' 'ulum al-hadith* (éd. Nur ad-Din 'Itr, Dar al-Fikr) — p. 11-12, 27, 29-35, 40-41, 98-99 et 103-104 | Ibn as-Salah | Les définitions fondatrices |
 | *Nukhbat al-Fikar* (éd. Dar al-Hadith, imprimée à la suite de Subul as-Salam, t. 4) — p. 721-724 | Ibn Hajar | Un résumé complet |
+| *Ma'alim as-Sunan* (texte de la bibliothèque Shamela, n° 1442) — t. 1 p. 6 | Al-Khattabi | La plus ancienne définition du hasan |
+| *Sharh 'Ilal at-Tirmidhi* (éd. Hammam 'Abd ar-Rahim Sa'id, Maktabat al-Manar, 1407/1987) — t. 2 p. 573 | Ibn Rajab | Le texte d'at-Tirmidhi dans al-'Ilal as-Saghir |
 | *Taqrib at-Tahdhib* (éd. Muhammad 'Awwama, Dar ar-Rashid) — introduction de l'auteur | Ibn Hajar | Les douze rangs des transmetteurs |
 | *Taysir Mustalah al-Hadith* | Mahmud at-Tahhan | Un manuel moderne |
 | *Ad-Durar as-Saniyya* (dorar.net) | Encyclopédie en ligne | Chercher un hadith et son jugement |
