@@ -266,7 +266,7 @@ With each invocation, the rock moved aside a little, until they came out. (Al-Bu
 
 **Answer**:
 - ⚠️ Ibn Taymiyya: not reported from the Companions (Qa'ida Jalila, p. 274)
-- ✅ **Better**: "O Allah, I ask You by Your Beautiful Names…" (Al-A'raf: 180), or by the testimony of Your oneness (At-Tirmidhi 3475)
+- ✅ **Better**: invoking Allah by His names, ﴿ And to Allah belong the best names, so invoke Him by them ﴾ (Al-A'raf: 180), or by the testimony of His oneness (At-Tirmidhi 3475)
 
 ---
 

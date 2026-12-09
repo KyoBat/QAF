@@ -266,7 +266,7 @@ Ils se dirent : **« Seul le fait d'invoquer Allah par vos bonnes œuvres peut v
 
 **Réponse** :
 - ⚠️ Ibn Taymiyya : non rapporté des Compagnons (Qâ'ida Jalîla, p. 274)
-- ✅ **Le mieux** : « Ô Allah, je Te demande par Tes Beaux Noms… » (Al-A'râf : 180), ou par l'attestation de Ton unicité (At-Tirmidhi 3475)
+- ✅ **Le mieux** : invoquer Allah par Ses noms, ﴿ C'est à Allah qu'appartiennent les noms les plus beaux. Invoquez-Le par ces noms ﴾ (Al-A'râf : 180), ou par l'attestation de Son unicité (At-Tirmidhi 3475)
 
 ---
 
