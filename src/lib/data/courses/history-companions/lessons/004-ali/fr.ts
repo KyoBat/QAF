@@ -27,6 +27,8 @@ Toute une armée espérait cet honneur, et il revint à un homme absent, malade,
 | **Sa place** | *« Comme Aaron pour Moïse, sauf qu'il n'y a pas de prophète après moi »* (al-Bukhārī 4416) |
 | **Témoignage de 'Umar** | L'un de ceux dont le Prophète ﷺ était satisfait à sa mort (al-Bukhārī 3700) |
 
+Qui fut le premier à embrasser l'islam ? Les récits divergent, et les savants les ont conciliés. Ibn aṣ-Ṣalāḥ écrit : *« Le plus scrupuleux est de dire : le premier à embrasser l'islam parmi les hommes libres fut Abū Bakr ; parmi les enfants, ou les jeunes, 'Alī ; parmi les femmes, Khadīja ; parmi les affranchis, Zayd ibn Ḥāritha ; et parmi les esclaves, Bilāl »*. As-Sakhāwī, qui rapporte cette conciliation, ajoute : *« C'est ce qui a été dit de mieux, car elle réunit les avis »* (Ibn aṣ-Ṣalāḥ, *Muqaddima*, éd. 'Itr, p. 300 ; as-Sakhāwī, *Fatḥ al-Mughīth*, éd. Maktabat as-Sunna, t. 4, p. 126).
+
 ---
 
 ## ✍️ 1. « Non, par Allah, Je ne T'Effacerai Jamais »
@@ -127,6 +129,8 @@ Et quand on lui demandait qui était le meilleur après le Prophète ﷺ, il cit
 
 Ces gens, les Khawārij, sortirent en effet sous son califat, et 'Alī marcha contre eux avec son armée (Muslim 1066). Sa propre prudence avec les paroles rapportées est une leçon pour nous : on a beaucoup inventé sur 'Alī, et l'un des grands savants de la génération suivante, Muḥammad ibn Sīrīn, estimait que la plupart de ce qu'on rapportait de lui était mensonger (al-Bukhārī 3707).
 
+C'est l'un d'eux, 'Abd ar-Raḥmān ibn Muljam, qui tua 'Alī, après qu'il fut entré dans la prière de l'aube (Ibn Ḥajar, *Fatḥ al-Bārī*, éd. as-Salafiyya, t. 12, p. 284). Ibn Ḥajar date ce meurtre de la nuit du 17 Ramaḍān de l'an 40 de l'hégire, après un califat de près de cinq ans (Ibn Ḥajar, *al-Iṣāba fī Tamyīz aṣ-Ṣaḥāba*, éd. Dār al-Kutub al-'Ilmiyya, t. 4, p. 468).
+
 ---
 
 ## 📚 Ce que Cette Leçon Nous Apprend
@@ -153,8 +157,12 @@ Ces gens, les Khawārij, sortirent en effet sous son califat, et 'Alī marcha co
 |---------|--------|
 | **Sahih Al-Bukhari** — n° 1127, 2699, 3671, 3700, 3703, 3705, 3707, 4210, 4416, 4481 et 6930 ; titre de chapitre (éd. as-Sulṭāniyya, t. 5 p. 18) | Imam Al-Bukhari |
 | **Sahih Muslim** — n° 78 et 1066 | Imam Muslim |
+| **Muqaddimat Ibn aṣ-Ṣalāḥ** (éd. 'Itr) — p. 300 | Ibn aṣ-Ṣalāḥ |
+| **Fatḥ al-Mughīth** (éd. Maktabat as-Sunna) — t. 4, p. 126 | As-Sakhāwī |
+| **Fatḥ al-Bārī** (éd. as-Salafiyya) — t. 12, p. 284 | Ibn Ḥajar |
+| **al-Iṣāba fī Tamyīz aṣ-Ṣaḥāba** (éd. Dār al-Kutub al-'Ilmiyya) — t. 4, p. 468 | Ibn Ḥajar |
 
-> 💡 **D'où viennent ces paroles ?** Chaque récit de cette leçon vient du Coran ou des recueils de hadiths, avec son numéro ; le nom de 'Alī vient d'un titre de chapitre d'al-Bukhārī. Le savant Muḥammad ibn Sīrīn avertissait déjà que la plupart de ce qu'on rapportait de 'Alī était mensonger (al-Bukhārī 3707) : nous avons donc été particulièrement prudents. Nous avons retiré ce qui ne vient que des livres de Sîra et d'histoire, sans chaîne authentique : la nuit de l'Hégire dans le lit du Prophète ﷺ, la porte de Khaybar arrachée, ses fondements de la grammaire arabe, les dates, les détails de son califat et de son assassinat (dont sa recommandation au sujet de son meurtrier), et les paroles célèbres qu'on lui prête sans référence. La phrase « Sans 'Alī, 'Umar aurait péri » n'a pas de chaîne authentique ; ce que 'Umar a dit, d'après al-Bukhārī, c'est : *« le meilleur juge parmi nous est 'Alī »*. Nous n'avons pas repris non plus l'idée que 'Alī fut le premier à embrasser l'islam : cette parole de Zayd ibn Arqam est rapportée par at-Tirmidhī (at-Tirmidhī 3735), qui rapporte aussi qu'Ibrāhīm an-Nakha'ī l'a contestée, et at-Tirmidhī 3734 est jugé faible par al-Albānī. Pour aller plus loin, étudiez la vie des Compagnons auprès d'un maître : rapprochez-vous des savants et des enseignants de confiance de votre ville, et posez-leur vos questions. ﴿ Demandez donc aux gens du rappel si vous ne savez pas ﴾ [An-Nahl : 43]
+> 💡 **D'où viennent ces paroles ?** Chaque récit de cette leçon vient du Coran ou des recueils de hadiths, avec son numéro, sauf ceux dont nous donnons l'ouvrage, l'édition, le tome et la page ; le nom de 'Alī vient d'un titre de chapitre d'al-Bukhārī. Le savant Muḥammad ibn Sīrīn avertissait déjà que la plupart de ce qu'on rapportait de 'Alī était mensonger (al-Bukhārī 3707) : nous avons donc été particulièrement prudents. Nous avons retiré ce qui ne vient que des livres de Sîra et d'histoire, sans chaîne authentique : la nuit de l'Hégire dans le lit du Prophète ﷺ, la porte de Khaybar arrachée, ses fondements de la grammaire arabe, les détails de son califat et de son assassinat (dont sa recommandation au sujet de son meurtrier), et les paroles célèbres qu'on lui prête sans référence. La phrase « Sans 'Alī, 'Umar aurait péri » n'a pas de chaîne authentique ; ce que 'Umar a dit, d'après al-Bukhārī, c'est : *« le meilleur juge parmi nous est 'Alī »*. Nous n'avons pas repris les hadiths qui font de 'Alī le premier à embrasser l'islam : la parole de Zayd ibn Arqam est rapportée par at-Tirmidhī (at-Tirmidhī 3735), qui rapporte aussi qu'Ibrāhīm an-Nakha'ī l'a contestée, et at-Tirmidhī 3734 est jugé faible par al-Albānī. Nous donnons à la place la conciliation des savants, d'après Ibn aṣ-Ṣalāḥ, et la date de sa mort, d'après Ibn Ḥajar, lus dans l'édition indiquée. Pour aller plus loin, étudiez la vie des Compagnons auprès d'un maître : rapprochez-vous des savants et des enseignants de confiance de votre ville, et posez-leur vos questions. ﴿ Demandez donc aux gens du rappel si vous ne savez pas ﴾ [An-Nahl : 43]
 
 ---
 

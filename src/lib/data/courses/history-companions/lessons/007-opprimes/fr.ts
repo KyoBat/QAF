@@ -35,6 +35,10 @@ Ceux qui cédèrent sous la torture ne sont pas blâmés : le Coran excepte *« 
 >
 > — **[Al-Bukhari (3852)]**
 
+Ibn Isḥāq précise ce qu'endura Bilāl : son maître, Umayya ibn Khalaf, le sortait quand la chaleur de midi était à son comble, le jetait sur le dos dans la plaine caillouteuse de La Mecque, puis faisait poser sur sa poitrine un énorme rocher, en lui disant : tu resteras ainsi jusqu'à ce que tu meures, ou que tu renies Muḥammad et adores al-Lāt et al-'Uzzā. Et Bilāl, dans cette épreuve, disait : « Un ! Un ! » (Ibn Hishām, *as-Sīra an-Nabawiyya*, éd. as-Saqqā, t. 1, p. 317-318).
+
+Sumayya, elle, n'en sortit pas vivante. Mujāhid rapporte qu'Abū Jahl vint à elle et la tua d'un coup de lance ; Ibn Ḥajar dit de ce récit : *« Il est mursal, avec une chaîne authentique »* (Mujāhid n'en fut pas témoin). Mujāhid disait aussi, par une autre chaîne authentique : *« La première martyre de l'islam fut Sumayya, la mère de 'Ammār »* (Ibn Ḥajar, *al-Iṣāba fī Tamyīz aṣ-Ṣaḥāba*, éd. Dār al-Kutub al-'Ilmiyya, t. 8, p. 190).
+
 ---
 
 ## 🎵 2. Bilāl ibn Rabāḥ : « Un ! Un ! »
@@ -74,6 +78,8 @@ Un enfant volé, vendu, grandi loin des siens : c'est pourtant lui qui transmit 
 > *« Étonnante est l'affaire du croyant : toute son affaire est un bien pour lui, et cela n'appartient qu'au croyant. S'il lui arrive une joie, il remercie, et c'est un bien pour lui ; s'il lui arrive un malheur, il patiente, et c'est un bien pour lui. »*
 >
 > — **[Muslim (2999)]**
+
+Il émigra à son tour, et les Mecquois le poursuivirent ; il leur abandonna ses biens pour qu'on le laisse partir. Al-Ḥākim rapporte d'Anas, par une chaîne qu'il juge authentique selon la condition de Muslim, qu'alors descendit le verset : ﴿ Et il y a parmi les gens celui qui se sacrifie pour la recherche de l'agrément d'Allah ﴾ [Al-Baqarah : 207], et que le Prophète ﷺ, en le voyant arriver, lui dit : *« Abū Yaḥyā, la vente a été fructueuse ! »*, et lui récita le verset (al-Ḥākim, *al-Mustadrak*, éd. Dār al-Kutub al-'Ilmiyya, t. 3, p. 450, n° 5700).
 
 ---
 
@@ -117,8 +123,11 @@ Abū Bakr est allé demander pardon à d'anciens esclaves. Et vous, y a-t-il que
 | **Sahih Al-Bukhari** — n° 447, 604, 1149, 1889, 2219, 3660, 3742, 3754, 3755 et 3852 | Imam Al-Bukhari |
 | **Sahih Muslim** — n° 2504 et 2999 | Imam Muslim |
 | **Sunan Ibn Majah** — n° 150 | Imam Ibn Majah |
+| **as-Sīra an-Nabawiyya** (éd. as-Saqqā) — t. 1, p. 317-318 | Ibn Hishām |
+| **al-Iṣāba fī Tamyīz aṣ-Ṣaḥāba** (éd. Dār al-Kutub al-'Ilmiyya) — t. 8, p. 190 | Ibn Ḥajar |
+| **al-Mustadrak 'alā aṣ-Ṣaḥīḥayn** (éd. Dār al-Kutub al-'Ilmiyya, avec le résumé d'adh-Dhahabī) — t. 3, p. 450, n° 5700 | Al-Ḥākim |
 
-> 💡 **D'où viennent ces paroles ?** Chaque récit de cette leçon vient du Coran ou des recueils de hadiths, avec son numéro. Nous avons retiré ce qui ne vient que des livres de Sîra et d'histoire, sans chaîne authentique : les rochers brûlants et les dialogues avec Umayya ibn Khalaf, le prix de l'affranchissement de Bilāl, l'adhān sur la Ka'ba le jour de la conquête, son refus de faire l'adhān après la mort du Prophète ﷺ et l'adhān de Jérusalem, les dates. Pour Ṣuhayb : le récit de la fortune abandonnée aux Mecquois et la parole « Le commerce a été fructueux », ainsi que le verset d'Al-Baqara (207) qui y serait rattaché, ne sont pas rapportés par une chaîne authentique. Pour la famille de 'Ammār : la parole « Patience, famille de Yāsir, votre rendez-vous est le Paradis », la mort de Sumayya sous la lance d'Abū Jahl et le rattachement du verset d'An-Nahl (106) à 'Ammār viennent de récits dont la chaîne est discutée ; nous avons gardé le verset pour lui-même. Pour aller plus loin, étudiez la vie des Compagnons auprès d'un maître : rapprochez-vous des savants et des enseignants de confiance de votre ville, et posez-leur vos questions. ﴿ Demandez donc aux gens du rappel si vous ne savez pas ﴾ [An-Nahl : 43]
+> 💡 **D'où viennent ces paroles ?** Chaque récit de cette leçon vient du Coran ou des recueils de hadiths, avec son numéro, sauf ceux dont nous donnons l'ouvrage, l'édition, le tome et la page. Nous avons retiré ce qui ne vient que des livres de Sîra et d'histoire, sans chaîne authentique : le prix de l'affranchissement de Bilāl, l'adhān sur la Ka'ba le jour de la conquête, son refus de faire l'adhān après la mort du Prophète ﷺ et l'adhān de Jérusalem, les dates. Pour Ṣuhayb, la fortune abandonnée aux Mecquois, la parole « La vente a été fructueuse » et le verset d'Al-Baqara qui s'y rattache sont rapportés par al-Ḥākim, d'après Anas, avec une chaîne qu'il juge authentique selon la condition de Muslim : nous les donnons avec leur source. Pour la famille de 'Ammār : la parole « Patience, famille de Yāsir, votre rendez-vous est le Paradis » et le rattachement du verset d'An-Nahl (106) à 'Ammār viennent de récits dont la chaîne est discutée ; nous avons gardé le verset pour lui-même. La mort de Sumayya sous la lance d'Abū Jahl est rapportée par Mujāhid, avec une chaîne qu'Ibn Ḥajar juge authentique : nous la donnons, avec le récit d'Ibn Isḥāq sur le rocher posé sur la poitrine de Bilāl, d'après leur source. Pour aller plus loin, étudiez la vie des Compagnons auprès d'un maître : rapprochez-vous des savants et des enseignants de confiance de votre ville, et posez-leur vos questions. ﴿ Demandez donc aux gens du rappel si vous ne savez pas ﴾ [An-Nahl : 43]
 
 ---
 

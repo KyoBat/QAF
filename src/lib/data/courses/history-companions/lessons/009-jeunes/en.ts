@@ -37,6 +37,8 @@ Another time, the boy put out water for his ablutions without being asked:
 >
 > — **[Al-Bukhari (143)]**
 
+Imam Aḥmad reports this supplication with an addition. The Prophet ﷺ placed his hand on Ibn 'Abbās's shoulder and said: *"O Allah, give him understanding of the religion, and teach him interpretation"*; al-Arna'ūṭ judges its chain strong, by the standard of Muslim (Musnad Aḥmad 2397). As-Sindī, who commented on the *Musnad*, explains that this means the interpretation of the Quran: that is why Ibn 'Abbās was called "the sea" and "the interpreter of the Quran" (*Musnad Aḥmad*, ar-Risāla ed., vol. 4, p. 225-226).
+
 ---
 
 ## ⏳ 2. A Year to Ask a Question
@@ -127,8 +129,9 @@ Ibn 'Abbās waited a year to ask a question; Ibn 'Umar changed his nights for a 
 | Work | Author |
 |------|--------|
 | **Sahih Al-Bukhari** — no. 75, 143, 166, 2664, 3739, 4513, 4913, 4970 and 6416 | Imam Al-Bukhari |
+| **Musnad Aḥmad** — no. 2397, ar-Risāla ed. (vol. 4, p. 225-226), with al-Arna'ūṭ's verdict | Imam Ahmad |
 
-> 💡 **Where do these words come from?** Every account in this lesson comes from the Quran or the collections of hadith, with its number. We have removed what comes only from the books of biography and history, without a verified chain: Ibn 'Abbās sleeping at the doors of the Anṣār to learn, his advice to Ibn az-Zubayr, his death in Ṭā'if and his funeral, his last words (whose chain is disputed), the three caliphates Ibn 'Umar is said to have refused, the numbers of hadiths attributed to them and the dates. The addition "and teach him interpretation" to the supplication for Ibn 'Abbās comes from Imam Aḥmad, not al-Bukhārī: we have not included it. To go further, study the lives of the Companions with a teacher: draw close to the scholars and trusted teachers of your town, and put your questions to them. ﴿ So ask the people of the message if you do not know ﴾ [An-Nahl : 43]
+> 💡 **Where do these words come from?** Every account in this lesson comes from the Quran or the collections of hadith, with its number, except those for which we give the book, edition, volume and page. We have removed what comes only from the books of biography and history, without a verified chain: Ibn 'Abbās sleeping at the doors of the Anṣār to learn, his advice to Ibn az-Zubayr, his death in Ṭā'if and his funeral, his last words (whose chain is disputed), the three caliphates Ibn 'Umar is said to have refused, the numbers of hadiths attributed to them and the dates. The addition "and teach him interpretation" to the supplication for Ibn 'Abbās comes from Imam Aḥmad, not al-Bukhārī: al-Arna'ūṭ judges its chain strong, so we have included it with its number. To go further, study the lives of the Companions with a teacher: draw close to the scholars and trusted teachers of your town, and put your questions to them. ﴿ So ask the people of the message if you do not know ﴾ [An-Nahl : 43]
 
 ---
 

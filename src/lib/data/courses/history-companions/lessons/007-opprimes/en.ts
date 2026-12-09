@@ -35,6 +35,10 @@ Those who gave in under torture are not blamed: the Quran makes an exception for
 >
 > — **[Al-Bukhari (3852)]**
 
+Ibn Isḥāq describes what Bilāl endured: his master, Umayya ibn Khalaf, would take him out when the midday heat was at its height, throw him on his back on the stony plain of Mecca, then have a huge rock placed on his chest, saying to him: you will stay like this until you die, or deny Muḥammad and worship al-Lāt and al-'Uzzā. And Bilāl, in that trial, would say: "One! One!" (Ibn Hishām, *as-Sīra an-Nabawiyya*, as-Saqqā ed., vol. 1, p. 317-318).
+
+Sumayya did not come out of it alive. Mujāhid reports that Abū Jahl came to her and killed her with a thrust of his spear; Ibn Ḥajar says of this report: *"It is mursal, with an authentic chain"* (Mujāhid did not witness it). Mujāhid also said, through another authentic chain: *"The first martyr of Islam was Sumayya, the mother of 'Ammār"* (Ibn Ḥajar, *al-Iṣāba fī Tamyīz aṣ-Ṣaḥāba*, Dār al-Kutub al-'Ilmiyya ed., vol. 8, p. 190).
+
 ---
 
 ## 🎵 2. Bilāl ibn Rabāḥ: "One! One!"
@@ -74,6 +78,8 @@ A child stolen, sold, raised far from his people: yet it is he who passed on one
 > *"How wonderful is the affair of the believer: his whole affair is good for him, and that belongs to none but the believer. If something pleasing befalls him, he gives thanks, and that is good for him; if something harmful befalls him, he is patient, and that is good for him."*
 >
 > — **[Muslim (2999)]**
+
+He emigrated in turn, and the Meccans pursued him; he left them his wealth so that they would let him go. Al-Ḥākim reports from Anas, with a chain he judges authentic by the standard of Muslim, that the verse then came down: ﴿ And of the people is he who sells himself, seeking means to the approval of Allah ﴾ [Al-Baqarah : 207], and that the Prophet ﷺ, on seeing him arrive, said to him: *"Abū Yaḥyā, the sale has been profitable!"*, and recited the verse to him (al-Ḥākim, *al-Mustadrak*, Dār al-Kutub al-'Ilmiyya ed., vol. 3, p. 450, no. 5700).
 
 ---
 
@@ -117,8 +123,11 @@ Abū Bakr went to ask forgiveness of former slaves. And you, is there someone yo
 | **Sahih Al-Bukhari** — no. 447, 604, 1149, 1889, 2219, 3660, 3742, 3754, 3755 and 3852 | Imam Al-Bukhari |
 | **Sahih Muslim** — no. 2504 and 2999 | Imam Muslim |
 | **Sunan Ibn Majah** — no. 150 | Imam Ibn Majah |
+| **as-Sīra an-Nabawiyya** (as-Saqqā ed.) — vol. 1, p. 317-318 | Ibn Hishām |
+| **al-Iṣāba fī Tamyīz aṣ-Ṣaḥāba** (Dār al-Kutub al-'Ilmiyya ed.) — vol. 8, p. 190 | Ibn Ḥajar |
+| **al-Mustadrak 'alā aṣ-Ṣaḥīḥayn** (Dār al-Kutub al-'Ilmiyya ed., with adh-Dhahabī's summary) — vol. 3, p. 450, no. 5700 | Al-Ḥākim |
 
-> 💡 **Where do these words come from?** Every account in this lesson comes from the Quran or the collections of hadith, with its number. We have removed what comes only from the books of Sīra and history, without an authentic chain: the burning rocks and the dialogues with Umayya ibn Khalaf, the price of Bilāl's freedom, the adhān on the Ka'ba on the day of the conquest, his refusal to call the adhān after the death of the Prophet ﷺ and the adhān in Jerusalem, the dates. For Ṣuhayb: the account of the fortune left to the Meccans and the words "The trade has been profitable", and the verse of Al-Baqarah (207) said to be linked to it, are not reported with an authentic chain. For the family of 'Ammār: the words "Patience, family of Yāsir, your meeting place is Paradise", the death of Sumayya by Abū Jahl's spear and the linking of the verse of An-Nahl (106) to 'Ammār come from reports whose chains are disputed; we have kept the verse for its own sake. To go further, study the lives of the Companions with a teacher: draw close to the scholars and trusted teachers of your town, and put your questions to them. ﴿ So ask the people of the message if you do not know ﴾ [An-Nahl : 43]
+> 💡 **Where do these words come from?** Every account in this lesson comes from the Quran or the collections of hadith, with its number, except those for which we give the book, edition, volume and page. We have removed what comes only from the books of Sīra and history, without an authentic chain: the price of Bilāl's freedom, the adhān on the Ka'ba on the day of the conquest, his refusal to call the adhān after the death of the Prophet ﷺ and the adhān in Jerusalem, the dates. For Ṣuhayb, the fortune left to the Meccans, the words "The sale has been profitable" and the verse of Al-Baqarah linked to it are reported by al-Ḥākim from Anas, with a chain he judges authentic by the standard of Muslim: we give them with their source. For the family of 'Ammār: the words "Patience, family of Yāsir, your meeting place is Paradise" and the linking of the verse of An-Nahl (106) to 'Ammār come from reports whose chains are disputed; we have kept the verse for its own sake. The death of Sumayya by Abū Jahl's spear is reported by Mujāhid, with a chain Ibn Ḥajar judges authentic: we give it, with Ibn Isḥāq's account of the rock laid on Bilāl's chest, after their source. To go further, study the lives of the Companions with a teacher: draw close to the scholars and trusted teachers of your town, and put your questions to them. ﴿ So ask the people of the message if you do not know ﴾ [An-Nahl : 43]
 
 ---
 

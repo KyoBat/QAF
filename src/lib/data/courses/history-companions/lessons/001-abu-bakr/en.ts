@@ -98,6 +98,8 @@ The Prophet ﷺ did not forget it. In one of his last sermons, he said:
 
 The same sermon opened with these words: *"Allah gave a servant the choice between this world and what is with Him, and that servant chose what is with Allah."* Abū Bakr began to weep, and the people were surprised. Abū Sa'īd al-Khudrī explains: *"It was the Messenger of Allah ﷺ who had been given the choice, and Abū Bakr was the most knowledgeable of us"* (al-Bukhārī 3654).
 
+He had already given his wealth in Mecca, to buy back persecuted believers. Ibn Isḥāq reports that before the emigration he freed, besides Bilāl, six people because of their Islam, among them 'Āmir ibn Fuhayra, Umm 'Ubays, Zinnīra, an-Nahdiyya and her daughter (Ibn Hishām, *as-Sīra an-Nabawiyya*, as-Saqqā ed., vol. 1, p. 318). The exegetes link the end of Surat al-Layl to him: ﴿ But the righteous one will avoid it - [He] who gives [from] his wealth to purify himself ﴾ [Al-Layl : 17-18]. Ibn Kathīr writes: *"More than one exegete has mentioned that these verses came down about Abū Bakr aṣ-Ṣiddīq, to the point that some reported the agreement of the exegetes on it. There is no doubt that he is included in them, and that he is the first of the community to whom they apply, for their wording is general"* (Ibn Kathīr, *Tafsīr al-Qur'ān al-'Aẓīm*, Sāmī as-Salāma ed., vol. 8, p. 422).
+
 ---
 
 ## 🌟 4. What the Prophet ﷺ Said About Him
@@ -127,6 +129,8 @@ Another day, he asked his Companions which of them had fasted that day, followed
 > — **[Muslim (1028)]**
 
 And when the Prophet ﷺ spoke of the gates of Paradise, a gate for the people of prayer, one for those of jihad, one for those of charity, one for those of fasting, Abū Bakr asked whether anyone would be called from all of them. He answered: *"Yes, and I hope that you will be one of them"* (al-Bukhārī 3666).
+
+Where did his name aṣ-Ṣiddīq, "the Truthful", come from? Al-Ḥākim reports the account of 'Ā'isha with a chain he judges authentic, and adh-Dhahabī confirms it. On the morning after the Night Journey, people came to tell Abū Bakr that his companion claimed to have been taken by night to Jerusalem. He asked: *"Did he say that?"* They said: *"Yes."* He said: *"If he said it, he has spoken the truth."* They said: *"You believe that he went to Jerusalem tonight and came back before morning?"* He said: *"Yes. I believe him in what is farther than that: I believe him when he brings news from heaven, morning or evening."* That is why, 'Ā'isha said, Abū Bakr was called aṣ-Ṣiddīq (al-Ḥākim, *al-Mustadrak*, Dār al-Kutub al-'Ilmiyya ed., vol. 3, p. 65, no. 4407).
 
 ---
 
@@ -212,8 +216,11 @@ Abū Bakr came to complain about 'Umar, and he ended up defending him. And you, 
 | **Sahih Al-Bukhari** — no. 1387, 1400, 3653, 3654, 3660, 3661, 3662, 3666, 3668, 3671, 3675, 3678, 3754, 3905 and 4454; chapter title (as-Sulṭāniyya ed., vol. 5 p. 3) | Imam Al-Bukhari |
 | **Sahih Muslim** — no. 1028 and 2348 | Imam Muslim |
 | **Sunan Abi Dawud** — no. 1678 | Imam Abu Dawud |
+| **al-Mustadrak 'alā aṣ-Ṣaḥīḥayn** (Dār al-Kutub al-'Ilmiyya ed., with adh-Dhahabī's summary) — vol. 3, p. 65, no. 4407 | Al-Ḥākim |
+| **as-Sīra an-Nabawiyya** (as-Saqqā ed.) — vol. 1, p. 318 | Ibn Hishām |
+| **Tafsīr al-Qur'ān al-'Aẓīm** (Sāmī as-Salāma ed.) — vol. 8, p. 422 | Ibn Kathīr |
 
-> 💡 **Where do these words come from?** Every account in this lesson comes from the Quran or the collections of hadith, with its number; Abū Bakr's name comes from a chapter title of al-Bukhārī. We have removed what comes only from the books of Sīra and history, without an authentic chain: the scene in which Abū Bakr answers "You speak the truth" on the very day of the first revelation, the list of freed slaves and the dialogue with his father Abū Quḥāfa, the beating by 'Utba ibn Rabī'a, his answer about the Isrā', the inaugural speech ("I have been put in charge of you and I am not the best of you"), the dates of birth and of his caliphate, and the list of his wives. The verses of Al-Layl (17-18) are linked to Abū Bakr only by inauthentic reports: we have not included them. Two hadiths were also removed because Zubair 'Alī Zay judges their chain weak: Ibn Mājah 94 and at-Tirmidhī 3661; their meaning is already in al-Bukhārī 3654. To go further, study the lives of the Companions with a teacher: draw close to the scholars and trusted teachers of your town, and put your questions to them. ﴿ So ask the people of the message if you do not know ﴾ [An-Nahl : 43]
+> 💡 **Where do these words come from?** Every account in this lesson comes from the Quran or the collections of hadith, with its number, except those for which we give the book, edition, volume and page; Abū Bakr's name comes from a chapter title of al-Bukhārī. We have removed what comes only from the books of Sīra and history, without an authentic chain: the scene in which Abū Bakr answers "You speak the truth" on the very day of the first revelation, the dialogue with his father Abū Quḥāfa, the beating by 'Utba ibn Rabī'a, the inaugural speech ("I have been put in charge of you and I am not the best of you"), the dates of birth and of his caliphate, and the list of his wives. His answer about the Isrā' is reported by al-Ḥākim with an authentic chain; the list of those he freed comes from Ibn Isḥāq, and the exegetes link the end of Surat al-Layl to him: we give them with their source, read in the edition indicated. Two hadiths were also removed because Zubair 'Alī Zay judges their chain weak: Ibn Mājah 94 and at-Tirmidhī 3661; their meaning is already in al-Bukhārī 3654. To go further, study the lives of the Companions with a teacher: draw close to the scholars and trusted teachers of your town, and put your questions to them. ﴿ So ask the people of the message if you do not know ﴾ [An-Nahl : 43]
 
 ---
 

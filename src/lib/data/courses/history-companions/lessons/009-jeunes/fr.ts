@@ -37,6 +37,8 @@ Une autre fois, l'enfant prépara de l'eau pour ses ablutions sans qu'on le lui 
 >
 > — **[Al-Bukhari (143)]**
 
+L'imam Aḥmad rapporte cette invocation avec un ajout. Le Prophète ﷺ posa la main sur l'épaule d'Ibn 'Abbās et dit : *« Ô Allah, donne-lui la compréhension de la religion, et enseigne-lui l'interprétation »* ; al-Arna'ūṭ juge sa chaîne solide, selon la condition de Muslim (Musnad Aḥmad 2397). As-Sindī, qui commente le *Musnad*, explique qu'il s'agit de l'interprétation du Coran : on appelait pour cela Ibn 'Abbās « la mer » et « l'interprète du Coran » (*Musnad Aḥmad*, éd. ar-Risāla, t. 4, p. 225-226).
+
 ---
 
 ## ⏳ 2. Un An pour Poser une Question
@@ -127,8 +129,9 @@ Ibn 'Abbās a attendu un an pour poser une question ; Ibn 'Umar a changé ses nu
 | Ouvrage | Auteur |
 |---------|--------|
 | **Sahih Al-Bukhari** — n° 75, 143, 166, 2664, 3739, 4513, 4913, 4970 et 6416 | Imam Al-Bukhari |
+| **Musnad Aḥmad** — n° 2397, éd. ar-Risāla (t. 4, p. 225-226), avec le jugement d'al-Arna'ūṭ | Imam Ahmad |
 
-> 💡 **D'où viennent ces paroles ?** Chaque récit de cette leçon vient du Coran ou des recueils de hadiths, avec son numéro. Nous avons retiré ce qui ne vient que des livres de biographie et d'histoire, sans chaîne vérifiée : Ibn 'Abbās dormant à la porte des Anṣār pour apprendre, son conseil à Ibn az-Zubayr, sa mort à Ṭā'if et ses funérailles, ses dernières paroles (dont la chaîne est contestée), les trois califats qu'Ibn 'Umar aurait refusés, les nombres de hadiths qu'on leur attribue et les dates. L'ajout « et enseigne-lui l'interprétation » à l'invocation pour Ibn 'Abbās vient de l'imam Aḥmad, pas d'al-Bukhārī : nous ne l'avons pas repris. Pour aller plus loin, étudiez la vie des Compagnons auprès d'un maître : rapprochez-vous des savants et des enseignants de confiance de votre ville, et posez-leur vos questions. ﴿ Demandez donc aux gens du rappel si vous ne savez pas ﴾ [An-Nahl : 43]
+> 💡 **D'où viennent ces paroles ?** Chaque récit de cette leçon vient du Coran ou des recueils de hadiths, avec son numéro, sauf ceux dont nous donnons l'ouvrage, l'édition, le tome et la page. Nous avons retiré ce qui ne vient que des livres de biographie et d'histoire, sans chaîne vérifiée : Ibn 'Abbās dormant à la porte des Anṣār pour apprendre, son conseil à Ibn az-Zubayr, sa mort à Ṭā'if et ses funérailles, ses dernières paroles (dont la chaîne est contestée), les trois califats qu'Ibn 'Umar aurait refusés, les nombres de hadiths qu'on leur attribue et les dates. L'ajout « et enseigne-lui l'interprétation » à l'invocation pour Ibn 'Abbās vient de l'imam Aḥmad, pas d'al-Bukhārī : al-Arna'ūṭ juge sa chaîne solide, nous l'avons donc repris avec son numéro. Pour aller plus loin, étudiez la vie des Compagnons auprès d'un maître : rapprochez-vous des savants et des enseignants de confiance de votre ville, et posez-leur vos questions. ﴿ Demandez donc aux gens du rappel si vous ne savez pas ﴾ [An-Nahl : 43]
 
 ---
 

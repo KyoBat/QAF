@@ -37,6 +37,8 @@ Et 'Alī rapporte que le Prophète ﷺ disait :
 >
 > — **[Al-Bukhari (3815)]**
 
+Comment ce mariage se fit, les savants de la Sîra le racontent. Khadīja était une commerçante d'honneur et de fortune, qui confiait ses marchandises à des hommes. Ce qu'on lui rapportait de la véracité du Prophète ﷺ, de sa loyauté et de son caractère la décida à lui confier les siennes pour la Syrie, avec son serviteur Maysara (Ibn Hishām, *as-Sīra an-Nabawiyya*, éd. as-Saqqā, t. 1, p. 187-188). Il avait vingt-cinq ans ; il alla jusqu'à Buṣrā, puis l'épousa à son retour (Ibn al-Qayyim, *Zād al-Ma'ād*, éd. ar-Risāla, t. 1, p. 75-76). L'âge de Khadīja, lui, est discuté : on a dit quarante ans, mais d'autres chiffres ont été avancés, et rien d'authentique ne le tranche.
+
 ---
 
 ## 💐 2. Une Fidélité qui Survécut à la Mort
@@ -167,8 +169,10 @@ Zaynab aurait pu profiter de la rumeur contre sa co-épouse ; elle a préféré 
 | **Sahih Al-Bukhari** — n° 3, 3662, 3768, 3770, 3815, 3818, 3820, 3895, 3896, 4141 et 4450 | Imam Al-Bukhari |
 | **Sahih Muslim** — n° 2437 | Imam Muslim |
 | **Jami' At-Tirmidhi** — n° 3883 | Imam At-Tirmidhi |
+| **as-Sīra an-Nabawiyya** (éd. as-Saqqā) — t. 1, p. 187-188 | Ibn Hishām |
+| **Zād al-Ma'ād** (éd. ar-Risāla) — t. 1, p. 75-76 | Ibn al-Qayyim |
 
-> 💡 **D'où viennent ces paroles ?** Chaque récit de cette leçon vient du Coran ou des recueils de hadiths, avec son numéro. Nous avons retiré ce qui ne vient que des livres de Sîra et d'histoire, sans chaîne authentique : les dates de naissance, de mariage et de décès, l'âge de Khadīja à son mariage, son commerce et le voyage du serviteur Maysara, la demande en mariage par l'intermédiaire de Nafīsa et ses dialogues, le nombre d'années de mariage, l'« Année de la tristesse » et ses dates, et le tableau comparatif des deux épouses. Le récit de Hāla est aussi dans al-Bukhārī (al-Bukhārī 3821), mais sans chaîne complète : nous avons cité Muslim, qui le rapporte avec sa chaîne. Pour aller plus loin, étudiez la vie des Compagnons auprès d'un maître : rapprochez-vous des savants et des enseignants de confiance de votre ville, et posez-leur vos questions. ﴿ Demandez donc aux gens du rappel si vous ne savez pas ﴾ [An-Nahl : 43]
+> 💡 **D'où viennent ces paroles ?** Chaque récit de cette leçon vient du Coran ou des recueils de hadiths, avec son numéro, sauf ceux dont nous donnons l'ouvrage, l'édition, le tome et la page. Nous avons retiré ce qui ne vient que des livres de Sîra et d'histoire, sans chaîne authentique : les dates de naissance, de mariage et de décès, l'âge de Khadīja à son mariage, la demande en mariage par l'intermédiaire de Nafīsa et ses dialogues, le nombre d'années de mariage, l'« Année de la tristesse » et ses dates, et le tableau comparatif des deux épouses. Le récit de Hāla est aussi dans al-Bukhārī (al-Bukhārī 3821), mais sans chaîne complète : nous avons cité Muslim, qui le rapporte avec sa chaîne. Le commerce pour Khadīja avec Maysara et l'âge du Prophète ﷺ à son mariage ne sont pas dans les recueils, mais les savants de la Sîra les rapportent : nous les donnons d'après Ibn Hishām et Ibn al-Qayyim, lus dans l'édition indiquée. Pour aller plus loin, étudiez la vie des Compagnons auprès d'un maître : rapprochez-vous des savants et des enseignants de confiance de votre ville, et posez-leur vos questions. ﴿ Demandez donc aux gens du rappel si vous ne savez pas ﴾ [An-Nahl : 43]
 
 ---
 

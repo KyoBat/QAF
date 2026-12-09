@@ -97,6 +97,8 @@ Al-Ḥusayn fut tué. Anas ibn Mālik était présent quand on apporta sa tête 
 >
 > — **[Al-Bukhari (3753)]**
 
+Sur la date, les historiens s'accordent : al-Ḥusayn fut tué le jour de 'Āshūrā', le 10 Muḥarram de l'an 61 de l'hégire. Ibn Ḥajar, après l'avoir cité d'az-Zubayr ibn Bakkār, ajoute : *« Ainsi a dit la majorité ; qui a dit autre chose s'est écarté »* (Ibn Ḥajar, *al-Iṣāba fī Tamyīz aṣ-Ṣaḥāba*, éd. Dār al-Kutub al-'Ilmiyya, t. 2, p. 72).
+
 ---
 
 ## 📚 Ce que Cette Leçon Nous Apprend
@@ -125,8 +127,9 @@ Al-Ḥasan avait une armée et le droit pour lui, et il a choisi d'arrêter le s
 | **Sahih Muslim** — n° 2408 et 2424 | Imam Muslim |
 | **Sunan An-Nasa'i** — n° 3375 | Imam An-Nasa'i |
 | **Jami' At-Tirmidhi** — n° 3768 | Imam At-Tirmidhi |
+| **al-Iṣāba fī Tamyīz aṣ-Ṣaḥāba** (éd. Dār al-Kutub al-'Ilmiyya) — t. 2, p. 72 | Ibn Ḥajar |
 
-> 💡 **D'où viennent ces paroles ?** Chaque récit de cette leçon vient du Coran ou des recueils de hadiths, avec son numéro. Nous avons retiré ce qui ne vient que des livres de Sîra et d'histoire, sans chaîne authentique : les épreuves de l'enfance de Fāṭima, la vente de la cotte de mailles et son prix, les dialogues de la demande en mariage, sa dernière volonté, les dates, l'empoisonnement d'al-Ḥasan, et le récit détaillé de Karbalā' (le voyage, le 10 Muḥarram, les nombres de combattants). Selon le récit d'Anas (al-Bukhārī 3748), la tête d'al-Ḥusayn fut apportée au gouverneur 'Ubayd Allāh ibn Ziyād ; nous n'avons pas repris les autres récits. Aimer Ahl al-Bayt fait partie de la religion, sans exagération : le Prophète ﷺ a recommandé le Livre d'Allah d'abord, puis les gens de sa maison, et ses Compagnons, Abū Bakr en tête, les aimaient. Pour aller plus loin, étudiez la vie des Compagnons auprès d'un maître : rapprochez-vous des savants et des enseignants de confiance de votre ville, et posez-leur vos questions. ﴿ Demandez donc aux gens du rappel si vous ne savez pas ﴾ [An-Nahl : 43]
+> 💡 **D'où viennent ces paroles ?** Chaque récit de cette leçon vient du Coran ou des recueils de hadiths, avec son numéro, sauf ceux dont nous donnons l'ouvrage, l'édition, le tome et la page. Nous avons retiré ce qui ne vient que des livres de Sîra et d'histoire, sans chaîne authentique : les épreuves de l'enfance de Fāṭima, la vente de la cotte de mailles et son prix, les dialogues de la demande en mariage, sa dernière volonté, les dates, l'empoisonnement d'al-Ḥasan, et le récit détaillé de Karbalā' (le voyage, les nombres de combattants) ; la date de sa mort, le jour de 'Āshūrā' de l'an 61, est celle de la majorité des historiens, d'après Ibn Ḥajar. Selon le récit d'Anas (al-Bukhārī 3748), la tête d'al-Ḥusayn fut apportée au gouverneur 'Ubayd Allāh ibn Ziyād ; nous n'avons pas repris les autres récits. Aimer Ahl al-Bayt fait partie de la religion, sans exagération : le Prophète ﷺ a recommandé le Livre d'Allah d'abord, puis les gens de sa maison, et ses Compagnons, Abū Bakr en tête, les aimaient. Pour aller plus loin, étudiez la vie des Compagnons auprès d'un maître : rapprochez-vous des savants et des enseignants de confiance de votre ville, et posez-leur vos questions. ﴿ Demandez donc aux gens du rappel si vous ne savez pas ﴾ [An-Nahl : 43]
 
 ---
 

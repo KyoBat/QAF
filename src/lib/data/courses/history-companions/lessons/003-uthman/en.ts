@@ -117,6 +117,8 @@ Then came the fitna. Rebels besieged his house, and someone else was leading the
 
 Even under siege, he thought of the prayer of others and of the unity of the Muslims. He was killed. Sa'īd ibn Zayd, one of the ten promised Paradise, later said in Kufa: *"If Mount Uḥud were to crumble for what you did to 'Uthmān, it would have the right to"* (al-Bukhārī 3862). And the Prophet's ﷺ words on Uḥud came true: *"a prophet, a truthful one and two martyrs"* (al-Bukhārī 3675); the two martyrs were 'Umar and 'Uthmān.
 
+This was in the month of Dhū al-Ḥijja, at the end of the year 35 AH (Ibn Ḥajar, *al-Iṣāba fī Tamyīz aṣ-Ṣaḥāba*, Dār al-Kutub al-'Ilmiyya ed., vol. 4, p. 468; Ibn Ḥajar, *Fatḥ al-Bārī*, as-Salafiyya ed., vol. 11, p. 76).
+
 ---
 
 ## 📚 What This Lesson Teaches Us
@@ -144,8 +146,10 @@ The Prophet ﷺ covered himself before 'Uthmān, out of regard for his modesty. 
 | **Sahih Al-Bukhari** — no. 446, 695, 3655, 3675, 3695, 3698, 3862, 4987 and 5027; chapter title (as-Sulṭāniyya ed., vol. 5 p. 13) | Imam Al-Bukhari |
 | **Sahih Muslim** — no. 2401 | Imam Muslim |
 | **Jami' At-Tirmidhi** — no. 3699 and 3705 | Imam At-Tirmidhi |
+| **al-Iṣāba fī Tamyīz aṣ-Ṣaḥāba** (Dār al-Kutub al-'Ilmiyya ed.) — vol. 4, p. 468 | Ibn Ḥajar |
+| **Fatḥ al-Bārī** (as-Salafiyya ed.) — vol. 11, p. 76 | Ibn Ḥajar |
 
-> 💡 **Where do these words come from?** Every account in this lesson comes from the Quran or the collections of hadith, with its number; 'Uthmān's name comes from a chapter title of al-Bukhārī. We have removed what comes only from the books of Sīra and history, without an authentic chain: the dates of his birth and death, his age, his wealth before Islam, the bargaining with the owner of the well of Rūma, the number of camels and dinars given for Tabūk, the dream of the Prophet ﷺ on the eve of his death, the saying "I will not be the first to shed the blood of the Muslims", the blood that fell on a verse of the Quran, and the other details of his killing. The hadith of the thousand dinars ("Nothing 'Uthmān does after today will harm him", at-Tirmidhī 3701) has not been included: its narrator Kathīr, the freedman of Ibn Samura, is only "maqbūl" according to Ibn Ḥajar (*Taqrīb at-Tahdhīb*, no. 5626). 'Uthmān's words on Rūma and the army of hardship are also in the Ṣaḥīḥ of al-Bukhārī (al-Bukhārī 2778), but without a complete chain: we have quoted at-Tirmidhī, who reports them with their chain. To go further, study the lives of the Companions with a teacher: draw close to the scholars and trusted teachers of your town, and put your questions to them. ﴿ So ask the people of the message if you do not know ﴾ [An-Nahl : 43]
+> 💡 **Where do these words come from?** Every account in this lesson comes from the Quran or the collections of hadith, with its number, except those for which we give the book, edition, volume and page; 'Uthmān's name comes from a chapter title of al-Bukhārī. We have removed what comes only from the books of Sīra and history, without an authentic chain: the date of his birth, his age, his wealth before Islam, the bargaining with the owner of the well of Rūma, the number of camels and dinars given for Tabūk, the dream of the Prophet ﷺ on the eve of his death, the saying "I will not be the first to shed the blood of the Muslims", the blood that fell on a verse of the Quran, and the other details of his killing. The hadith of the thousand dinars ("Nothing 'Uthmān does after today will harm him", at-Tirmidhī 3701) has not been included: its narrator Kathīr, the freedman of Ibn Samura, is only "maqbūl" according to Ibn Ḥajar (*Taqrīb at-Tahdhīb*, no. 5626). 'Uthmān's words on Rūma and the army of hardship are also in the Ṣaḥīḥ of al-Bukhārī (al-Bukhārī 2778), but without a complete chain: we have quoted at-Tirmidhī, who reports them with their chain. The date of his death, at the end of the year 35, is the one the historians give: we quote it after Ibn Ḥajar. To go further, study the lives of the Companions with a teacher: draw close to the scholars and trusted teachers of your town, and put your questions to them. ﴿ So ask the people of the message if you do not know ﴾ [An-Nahl : 43]
 
 ---
 

@@ -101,6 +101,8 @@ Et l'on garde de lui une scène toute simple. Chez sa tante Maymūna, on servit 
 >
 > — **[Al-Bukhari (5391)]**
 
+Les livres de biographie ajoutent ce que les savants rapportent sans divergence notable. Khālid embrassa l'islam en l'an 7, après Khaybar, ou peu avant. Sous Abū Bakr, il fut envoyé contre Ṭulayḥa, qu'il mit en déroute, puis contre Musaylima, qu'Allah fit périr. 'Umar le releva ensuite de son commandement ; à sa mort, il dit : *« Je n'ai rien reproché à Khālid, sinon sa hardiesse et sa manière de disposer des biens »*. Khālid mourut à Ḥimṣ en l'an 21 de l'hégire, selon la plupart des savants (Ibn Ḥajar, *al-Iṣāba fī Tamyīz aṣ-Ṣaḥāba*, éd. Dār al-Kutub al-'Ilmiyya, t. 2, p. 215-219).
+
 ---
 
 ## 📚 Ce que Cette Leçon Nous Apprend
@@ -127,8 +129,9 @@ Le Prophète ﷺ a défendu Khālid quand on l'accusait à tort, et l'a désavou
 |---------|--------|
 | **Sahih Al-Bukhari** — n° 1468, 2731, 4262, 4265, 4339 et 5391 | Imam Al-Bukhari |
 | **Sahih Muslim** — n° 1780 et 2541 | Imam Muslim |
+| **al-Iṣāba fī Tamyīz aṣ-Ṣaḥāba** (éd. Dār al-Kutub al-'Ilmiyya) — t. 2, p. 215-219 | Ibn Ḥajar |
 
-> 💡 **D'où viennent ces paroles ?** Chaque récit de cette leçon vient des recueils de hadiths, avec son numéro. La plus grande partie de ce qu'on raconte sur Khālid vient des livres d'histoire et de maghāzī (al-Wāqidī, aṭ-Ṭabarī, Ibn 'Asākir…), sans chaîne authentique : nous l'avons retiré. Cela concerne la manœuvre de sa cavalerie à Uḥud, le récit de sa conversion et de son voyage vers Médine, la retraite de Mu'ta présentée comme un stratagème, les guerres de l'apostasie et Musaylima, la conquête de l'Irak, la traversée du désert, Yarmūk, sa destitution par 'Umar, ses dernières paroles sur son lit de mort, les dates et le « bilan militaire ». Pour aller plus loin, étudiez la vie des Compagnons auprès d'un maître : rapprochez-vous des savants et des enseignants de confiance de votre ville, et posez-leur vos questions. ﴿ Demandez donc aux gens du rappel si vous ne savez pas ﴾ [An-Nahl : 43]
+> 💡 **D'où viennent ces paroles ?** Chaque récit de cette leçon vient des recueils de hadiths, avec son numéro, sauf ceux dont nous donnons l'ouvrage, l'édition, le tome et la page. La plus grande partie de ce qu'on raconte sur Khālid vient des livres d'histoire et de maghāzī (al-Wāqidī, aṭ-Ṭabarī, Ibn 'Asākir…), sans chaîne authentique : nous l'avons retiré. Cela concerne la manœuvre de sa cavalerie à Uḥud, le récit de sa conversion et de son voyage vers Médine, la retraite de Mu'ta présentée comme un stratagème (al-Wāqidī seul la rapporte), la conquête de l'Irak, la traversée du désert, Yarmūk, ses dernières paroles sur son lit de mort et le « bilan militaire ». L'année de sa conversion, ses campagnes contre Ṭulayḥa et Musaylima, sa destitution par 'Umar et sa mort à Ḥimṣ sont admises par les savants : nous les donnons d'après Ibn Ḥajar, lu dans l'édition indiquée. Pour aller plus loin, étudiez la vie des Compagnons auprès d'un maître : rapprochez-vous des savants et des enseignants de confiance de votre ville, et posez-leur vos questions. ﴿ Demandez donc aux gens du rappel si vous ne savez pas ﴾ [An-Nahl : 43]
 
 ---
 

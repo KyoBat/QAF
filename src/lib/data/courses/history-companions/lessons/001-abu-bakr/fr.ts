@@ -98,6 +98,8 @@ Le Prophète ﷺ ne l'oublia pas. Dans l'un de ses derniers sermons, il dit :
 
 Le même sermon s'ouvrait sur ces mots : *« Allah a laissé un serviteur choisir entre ce bas monde et ce qui est auprès de Lui, et ce serviteur a choisi ce qui est auprès d'Allah. »* Abū Bakr se mit à pleurer, et les gens s'en étonnèrent. Abū Sa'īd al-Khudrī explique : *« C'était le Messager d'Allah ﷺ qui avait eu ce choix, et Abū Bakr était le plus savant d'entre nous »* (al-Bukhārī 3654).
 
+Ses biens, il les avait déjà donnés à La Mecque, pour racheter des croyants persécutés. Ibn Isḥāq rapporte qu'avant l'émigration il affranchit, en plus de Bilāl, six personnes à cause de leur islam, dont 'Āmir ibn Fuhayra, Umm 'Ubays, Zinnīra, an-Nahdiyya et sa fille (Ibn Hishām, *as-Sīra an-Nabawiyya*, éd. as-Saqqā, t. 1, p. 318). Les exégètes rattachent à lui la fin de la sourate al-Layl : ﴿ alors qu'en sera écarté le pieux, qui donne ses biens pour se purifier ﴾ [Al-Layl : 17-18]. Ibn Kathīr écrit : *« Plus d'un exégète a mentionné que ces versets sont descendus au sujet d'Abū Bakr aṣ-Ṣiddīq, au point que certains ont rapporté l'accord des exégètes sur ce point. Il ne fait pas de doute qu'il y entre, et qu'il est le premier de la communauté à qui ils s'appliquent, car leurs termes sont généraux »* (Ibn Kathīr, *Tafsīr al-Qur'ān al-'Aẓīm*, éd. Sāmī as-Salāma, t. 8, p. 422).
+
 ---
 
 ## 🌟 4. Ce que le Prophète ﷺ Disait de Lui
@@ -127,6 +129,8 @@ Un autre jour, il demanda à ses Compagnons qui d'entre eux avait jeûné ce jou
 > — **[Muslim (1028)]**
 
 Et quand le Prophète ﷺ parla des portes du Paradis, une porte pour les gens de la prière, une pour ceux du jihad, une pour ceux de l'aumône, une pour ceux du jeûne, Abū Bakr demanda si quelqu'un serait appelé par toutes. Il répondit : *« Oui, et j'espère que tu seras de ceux-là »* (al-Bukhārī 3666).
+
+D'où lui vint le nom d'aṣ-Ṣiddīq, « le Véridique » ? Al-Ḥākim rapporte le récit de 'Ā'isha par une chaîne qu'il juge authentique, et adh-Dhahabī le confirme. Au matin du Voyage nocturne, des gens vinrent dire à Abū Bakr que son compagnon prétendait avoir été transporté la nuit jusqu'à Jérusalem. Il demanda : *« L'a-t-il dit ? »* On lui dit : *« Oui. »* Il dit : *« S'il l'a dit, il a dit vrai. »* On lui dit : *« Tu le crois, qu'il soit allé cette nuit à Jérusalem et revenu avant le matin ? »* Il dit : *« Oui. Je le crois pour plus lointain que cela : je le crois quand il annonce une nouvelle du ciel, matin ou soir. »* C'est pour cela, dit 'Ā'isha, qu'Abū Bakr fut appelé aṣ-Ṣiddīq (al-Ḥākim, *al-Mustadrak*, éd. Dār al-Kutub al-'Ilmiyya, t. 3, p. 65, n° 4407).
 
 ---
 
@@ -212,8 +216,11 @@ Abū Bakr est venu se plaindre de 'Umar, et c'est lui qui a fini par le défendr
 | **Sahih Al-Bukhari** — n° 1387, 1400, 3653, 3654, 3660, 3661, 3662, 3666, 3668, 3671, 3675, 3678, 3754, 3905 et 4454 ; titre de chapitre (éd. as-Sulṭāniyya, t. 5 p. 3) | Imam Al-Bukhari |
 | **Sahih Muslim** — n° 1028 et 2348 | Imam Muslim |
 | **Sunan Abi Dawud** — n° 1678 | Imam Abu Dawud |
+| **al-Mustadrak 'alā aṣ-Ṣaḥīḥayn** (éd. Dār al-Kutub al-'Ilmiyya, avec le résumé d'adh-Dhahabī) — t. 3, p. 65, n° 4407 | Al-Ḥākim |
+| **as-Sīra an-Nabawiyya** (éd. as-Saqqā) — t. 1, p. 318 | Ibn Hishām |
+| **Tafsīr al-Qur'ān al-'Aẓīm** (éd. Sāmī as-Salāma) — t. 8, p. 422 | Ibn Kathīr |
 
-> 💡 **D'où viennent ces paroles ?** Chaque récit de cette leçon vient du Coran ou des recueils de hadiths, avec son numéro ; le nom d'Abū Bakr vient d'un titre de chapitre d'al-Bukhārī. Nous avons retiré ce qui ne vient que des livres de Sîra et d'histoire, sans chaîne authentique : la scène où Abū Bakr répond « Tu dis vrai » le jour même de la première révélation, la liste des esclaves affranchis et le dialogue avec son père Abū Quḥāfa, les coups de 'Utba ibn Rabī'a, sa réponse au sujet de l'Isrā', le discours d'investiture (« J'ai été mis à votre tête et je ne suis pas le meilleur d'entre vous »), les dates de naissance et de règne, et la liste de ses épouses. Le verset d'Al-Layl (17-18) n'est rattaché à Abū Bakr que par des récits non authentiques : nous ne l'avons pas repris. Deux hadiths ont aussi été retirés car Zubair 'Alī Zay juge leur chaîne faible : Ibn Mājah 94 et at-Tirmidhī 3661 ; leur sens est déjà dans al-Bukhārī 3654. Pour aller plus loin, étudiez la vie des Compagnons auprès d'un maître : rapprochez-vous des savants et des enseignants de confiance de votre ville, et posez-leur vos questions. ﴿ Demandez donc aux gens du rappel si vous ne savez pas ﴾ [An-Nahl : 43]
+> 💡 **D'où viennent ces paroles ?** Chaque récit de cette leçon vient du Coran ou des recueils de hadiths, avec son numéro, sauf ceux dont nous donnons l'ouvrage, l'édition, le tome et la page ; le nom d'Abū Bakr vient d'un titre de chapitre d'al-Bukhārī. Nous avons retiré ce qui ne vient que des livres de Sîra et d'histoire, sans chaîne authentique : la scène où Abū Bakr répond « Tu dis vrai » le jour même de la première révélation, le dialogue avec son père Abū Quḥāfa, les coups de 'Utba ibn Rabī'a, le discours d'investiture (« J'ai été mis à votre tête et je ne suis pas le meilleur d'entre vous »), les dates de naissance et de règne, et la liste de ses épouses. Sa réponse au sujet de l'Isrā' est rapportée par al-Ḥākim avec une chaîne authentique ; la liste de ceux qu'il affranchit vient d'Ibn Isḥāq, et les exégètes rattachent à lui la fin de la sourate al-Layl : nous les donnons avec leur source, lue dans l'édition indiquée. Deux hadiths ont aussi été retirés car Zubair 'Alī Zay juge leur chaîne faible : Ibn Mājah 94 et at-Tirmidhī 3661 ; leur sens est déjà dans al-Bukhārī 3654. Pour aller plus loin, étudiez la vie des Compagnons auprès d'un maître : rapprochez-vous des savants et des enseignants de confiance de votre ville, et posez-leur vos questions. ﴿ Demandez donc aux gens du rappel si vous ne savez pas ﴾ [An-Nahl : 43]
 
 ---
 

@@ -97,6 +97,8 @@ Al-Ḥusayn was killed. Anas ibn Mālik was present when his head was brought to
 >
 > — **[Al-Bukhari (3753)]**
 
+On the date, the historians agree: al-Ḥusayn was killed on the day of 'Āshūrā', the 10th of Muḥarram of the year 61 AH. Ibn Ḥajar, after quoting it from az-Zubayr ibn Bakkār, adds: *"So said the majority; whoever said otherwise departed from it"* (Ibn Ḥajar, *al-Iṣāba fī Tamyīz aṣ-Ṣaḥāba*, Dār al-Kutub al-'Ilmiyya ed., vol. 2, p. 72).
+
 ---
 
 ## 📚 What This Lesson Teaches Us
@@ -125,8 +127,9 @@ Al-Ḥasan had an army and right on his side, and he chose to stop the bloodshed
 | **Sahih Muslim** — no. 2408 and 2424 | Imam Muslim |
 | **Sunan An-Nasa'i** — no. 3375 | Imam An-Nasa'i |
 | **Jami' At-Tirmidhi** — no. 3768 | Imam At-Tirmidhi |
+| **al-Iṣāba fī Tamyīz aṣ-Ṣaḥāba** (Dār al-Kutub al-'Ilmiyya ed.) — vol. 2, p. 72 | Ibn Ḥajar |
 
-> 💡 **Where do these words come from?** Every account in this lesson comes from the Quran or the collections of hadith, with its number. We have removed what comes only from the books of Sīra and history, without an authentic chain: the hardships of Fāṭima's childhood, the sale of the coat of mail and its price, the dialogues of the marriage proposal, her last wish, the dates, the poisoning of al-Ḥasan, and the detailed account of Karbalā' (the journey, the 10th of Muḥarram, the numbers of fighters). According to the account of Anas (al-Bukhārī 3748), al-Ḥusayn's head was brought to the governor 'Ubayd Allāh ibn Ziyād; we have not included the other reports. Loving Ahl al-Bayt is part of the religion, without exaggeration: the Prophet ﷺ recommended the Book of Allah first, then the people of his house, and his Companions, Abū Bakr at their head, loved them. To go further, study the lives of the Companions with a teacher: draw close to the scholars and trusted teachers of your town, and put your questions to them. ﴿ So ask the people of the message if you do not know ﴾ [An-Nahl : 43]
+> 💡 **Where do these words come from?** Every account in this lesson comes from the Quran or the collections of hadith, with its number, except those for which we give the book, edition, volume and page. We have removed what comes only from the books of Sīra and history, without an authentic chain: the hardships of Fāṭima's childhood, the sale of the coat of mail and its price, the dialogues of the marriage proposal, her last wish, the dates, the poisoning of al-Ḥasan, and the detailed account of Karbalā' (the journey, the numbers of fighters); the date of his death, the day of 'Āshūrā' of the year 61, is that of most historians, according to Ibn Ḥajar. According to the account of Anas (al-Bukhārī 3748), al-Ḥusayn's head was brought to the governor 'Ubayd Allāh ibn Ziyād; we have not included the other reports. Loving Ahl al-Bayt is part of the religion, without exaggeration: the Prophet ﷺ recommended the Book of Allah first, then the people of his house, and his Companions, Abū Bakr at their head, loved them. To go further, study the lives of the Companions with a teacher: draw close to the scholars and trusted teachers of your town, and put your questions to them. ﴿ So ask the people of the message if you do not know ﴾ [An-Nahl : 43]
 
 ---
 

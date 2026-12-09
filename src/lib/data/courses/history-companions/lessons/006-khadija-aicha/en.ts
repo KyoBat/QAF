@@ -37,6 +37,8 @@ And 'Alī reports that the Prophet ﷺ said:
 >
 > — **[Al-Bukhari (3815)]**
 
+How this marriage came about, the scholars of the Sīra relate. Khadīja was a merchant of standing and wealth, who entrusted her goods to men. What she heard of the Prophet's ﷺ truthfulness, his trustworthiness and his character led her to entrust hers to him for Syria, with her servant Maysara (Ibn Hishām, *as-Sīra an-Nabawiyya*, as-Saqqā ed., vol. 1, p. 187-188). He was twenty-five; he went as far as Buṣrā, then married her on his return (Ibn al-Qayyim, *Zād al-Ma'ād*, ar-Risāla ed., vol. 1, p. 75-76). Khadīja's age, however, is disputed: forty has been said, but other figures have been put forward, and nothing authentic settles it.
+
 ---
 
 ## 💐 2. A Loyalty That Outlived Death
@@ -167,8 +169,10 @@ Zaynab could have taken advantage of the rumour against her co-wife; she chose t
 | **Sahih Al-Bukhari** — no. 3, 3662, 3768, 3770, 3815, 3818, 3820, 3895, 3896, 4141 and 4450 | Imam Al-Bukhari |
 | **Sahih Muslim** — no. 2437 | Imam Muslim |
 | **Jami' At-Tirmidhi** — no. 3883 | Imam At-Tirmidhi |
+| **as-Sīra an-Nabawiyya** (as-Saqqā ed.) — vol. 1, p. 187-188 | Ibn Hishām |
+| **Zād al-Ma'ād** (ar-Risāla ed.) — vol. 1, p. 75-76 | Ibn al-Qayyim |
 
-> 💡 **Where do these words come from?** Every account in this lesson comes from the Quran or the collections of hadith, with its number. We have removed what comes only from the books of Sīra and history, without an authentic chain: the dates of birth, marriage and death, Khadīja's age at her marriage, her trade and the journey of her servant Maysara, the proposal through Nafīsa and its dialogues, the number of years of marriage, the "Year of Sorrow" and its dates, and the table comparing the two wives. The account of Hāla is also in al-Bukhārī (al-Bukhārī 3821), but without a complete chain: we have quoted Muslim, who reports it with its chain. To go further, study the lives of the Companions with a teacher: draw close to the scholars and trusted teachers of your town, and put your questions to them. ﴿ So ask the people of the message if you do not know ﴾ [An-Nahl : 43]
+> 💡 **Where do these words come from?** Every account in this lesson comes from the Quran or the collections of hadith, with its number, except those for which we give the book, edition, volume and page. We have removed what comes only from the books of Sīra and history, without an authentic chain: the dates of birth, marriage and death, Khadīja's age at her marriage, the proposal through Nafīsa and its dialogues, the number of years of marriage, the "Year of Sorrow" and its dates, and the table comparing the two wives. The account of Hāla is also in al-Bukhārī (al-Bukhārī 3821), but without a complete chain: we have quoted Muslim, who reports it with its chain. The trading for Khadīja with Maysara and the Prophet's ﷺ age at his marriage are not in the collections, but the scholars of the Sīra report them: we give them after Ibn Hishām and Ibn al-Qayyim, read in the edition indicated. To go further, study the lives of the Companions with a teacher: draw close to the scholars and trusted teachers of your town, and put your questions to them. ﴿ So ask the people of the message if you do not know ﴾ [An-Nahl : 43]
 
 ---
 

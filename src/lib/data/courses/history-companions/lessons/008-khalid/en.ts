@@ -101,6 +101,8 @@ And we keep from him a very simple scene. At the house of his aunt Maymūna, a r
 >
 > — **[Al-Bukhari (5391)]**
 
+The books of biography add what the scholars report without notable disagreement. Khālid embraced Islam in the year 7, after Khaybar, or shortly before. Under Abū Bakr, he was sent against Ṭulayḥa, whom he routed, then against Musaylima, whom Allah destroyed. 'Umar later relieved him of his command; at his death, he said: *"I reproached Khālid for nothing but his boldness and the way he disposed of wealth"*. Khālid died in Ḥimṣ in the year 21 AH, according to most scholars (Ibn Ḥajar, *al-Iṣāba fī Tamyīz aṣ-Ṣaḥāba*, Dār al-Kutub al-'Ilmiyya ed., vol. 2, p. 215-219).
+
 ---
 
 ## 📚 What This Lesson Teaches Us
@@ -127,8 +129,9 @@ The Prophet ﷺ defended Khālid when he was wrongly accused, and disavowed what
 |------|--------|
 | **Sahih Al-Bukhari** — no. 1468, 2731, 4262, 4265, 4339 and 5391 | Imam Al-Bukhari |
 | **Sahih Muslim** — no. 1780 and 2541 | Imam Muslim |
+| **al-Iṣāba fī Tamyīz aṣ-Ṣaḥāba** (Dār al-Kutub al-'Ilmiyya ed.) — vol. 2, p. 215-219 | Ibn Ḥajar |
 
-> 💡 **Where do these words come from?** Every account in this lesson comes from the collections of hadith, with its number. Most of what is told about Khālid comes from the books of history and maghāzī (al-Wāqidī, aṭ-Ṭabarī, Ibn 'Asākir…), without an authentic chain: we have removed it. This concerns the manoeuvre of his cavalry at Uḥud, the account of his conversion and his journey to Medina, the retreat from Mu'ta presented as a stratagem, the wars of apostasy and Musaylima, the conquest of Iraq, the desert crossing, Yarmūk, his dismissal by 'Umar, his last words on his deathbed, the dates and the "military record". To go further, study the lives of the Companions with a teacher: draw close to the scholars and trusted teachers of your town, and put your questions to them. ﴿ So ask the people of the message if you do not know ﴾ [An-Nahl : 43]
+> 💡 **Where do these words come from?** Every account in this lesson comes from the collections of hadith, with its number, except those for which we give the book, edition, volume and page. Most of what is told about Khālid comes from the books of history and maghāzī (al-Wāqidī, aṭ-Ṭabarī, Ibn 'Asākir…), without an authentic chain: we have removed it. This concerns the manoeuvre of his cavalry at Uḥud, the account of his conversion and his journey to Medina, the retreat from Mu'ta presented as a stratagem (reported by al-Wāqidī alone), the conquest of Iraq, the desert crossing, Yarmūk, his last words on his deathbed and the "military record". The year of his conversion, his campaigns against Ṭulayḥa and Musaylima, his dismissal by 'Umar and his death in Ḥimṣ are accepted by the scholars: we give them after Ibn Ḥajar, read in the edition indicated. To go further, study the lives of the Companions with a teacher: draw close to the scholars and trusted teachers of your town, and put your questions to them. ﴿ So ask the people of the message if you do not know ﴾ [An-Nahl : 43]
 
 ---
 
