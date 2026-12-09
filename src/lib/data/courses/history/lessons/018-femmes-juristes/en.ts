@@ -37,7 +37,7 @@ Adh-Dhahabī calls her *"Umm al-Hudhayl, the jurist"*. She narrated from Umm 'A�
 
 *"The lady, the scholar, the jurist"*: an orphan, she was raised in the household of Abū ad-Dardā', whom she later married. As a girl she went about with him, prayed in the men's rows and sat in the reciters' circles to learn the Qur'an, until the day he told her to join the women's rows (*Siyar*, vol. 4 p. 277-278).
 
-She narrated a great deal of knowledge from Abū ad-Dardā', from Salmān, from 'Ā'isha and from Abū Hurayra. Makḥūl used to say: *"Umm ad-Dardā' was a jurist."* And 'Awn ibn 'Abd Allāh: *"We used to come to Umm ad-Dardā' to remember Allah with her."* (*Siyar*, vol. 4 p. 277-278). Among those who narrated from her: Makḥūl, Rajā' ibn Ḥaywa and Ibrāhīm ibn Abī 'Abla, from whom Mālik also narrated (*Siyar*, vol. 4 p. 277; vol. 8 p. 51).
+She narrated a great deal of knowledge from Abū ad-Dardā', from Salmān, from 'Ā'isha and from Abū Hurayra. Makḥūl used to say: *"Umm ad-Dardā' was a jurist."* And 'Awn ibn 'Abd Allāh: *"We used to come to Umm ad-Dardā' to remember Allah with her."* (*Siyar*, vol. 4 p. 277-278). Among those who narrated from her: Makḥūl, Rajā' ibn Ḥaywa and Ibrāhīm ibn Abī 'Abla, from whom Mālik also narrated (*Siyar*, vol. 4 p. 277; vol. 8 p. 52).
 
 ---
 
@@ -73,7 +73,7 @@ One woman advises the Prophet ﷺ at a difficult moment; another transmits 'Ā'i
 | Work | Author |
 |------|--------|
 | **Sahih Al-Bukhari** — no. 869 and 2731 | Imam Al-Bukhari |
-| **Siyar A'lām an-Nubalā'** (ar-Risāla ed.) — vol. 2 p. 139-140; vol. 4 p. 277-278 and 507-508; vol. 8 p. 51; vol. 18 p. 233-234 | adh-Dhahabī |
+| **Siyar A'lām an-Nubalā'** (ar-Risāla ed.) — vol. 2 p. 139-140; vol. 4 p. 277-278 and 507-508; vol. 8 p. 52; vol. 18 p. 233-234 | adh-Dhahabī |
 
 > 💡 **Where do these words come from?** The scholars' words in this lesson were read in the books above, at the volumes and pages given. To go further, study these sources with a teacher: draw close to the scholars and trusted teachers of your town, and put your questions to them. ﴿ So ask the people of the message if you do not know ﴾ [An-Nahl : 43]
 `;

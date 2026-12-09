@@ -45,7 +45,7 @@ Sa première épouse, **'Abbāsa**, lui donna son fils Ṣāliḥ ; après sa mo
 
 ## 📚 Une Femme parmi les Sources de Mālik
 
-Parmi ceux dont Mālik a rapporté des paroles, adh-Dhahabī nomme une femme : **'Ā'isha bint Sa'd** (*Siyar*, t. 8 p. 51). La leçon suivante présente d'autres femmes savantes de ces premiers siècles.
+Parmi ceux dont Mālik a rapporté des paroles, adh-Dhahabī nomme une femme : **'Ā'isha bint Sa'd** (*Siyar*, t. 8 p. 51-52). La leçon suivante présente d'autres femmes savantes de ces premiers siècles.
 
 ---
 
@@ -71,7 +71,7 @@ Une mère qui garde deux perles pour son fils, une sœur qui sait ce que son fr�
 | 🏠 La sœur de Mālik | « Le Coran, la récitation » | *Siyar*, t. 8 p. 111 |
 | 💞 Son épouse | Vingt ans sans un mot de désaccord | *Siyar*, t. 11 p. 332 |
 | 💞 Ḥusn | Le bracelet vendu, le dirham partagé | *Siyar*, t. 11 p. 332 |
-| 📚 'Ā'isha bint Sa'd | Parmi les sources de Mālik | *Siyar*, t. 8 p. 51 |
+| 📚 'Ā'isha bint Sa'd | Parmi les sources de Mālik | *Siyar*, t. 8 p. 52 |
 
 ---
 
@@ -79,7 +79,7 @@ Une mère qui garde deux perles pour son fils, une sœur qui sait ce que son fr�
 
 | Ouvrage | Auteur |
 |---------|--------|
-| **Siyar A'lām an-Nubalā'** (éd. ar-Risāla) — t. 8 p. 49, 51 et 111 ; t. 10 p. 6 et 11 ; t. 11 p. 179, 185, 332 et 339 | adh-Dhahabī |
+| **Siyar A'lām an-Nubalā'** (éd. ar-Risāla) — t. 8 p. 49, 51-52 et 111 ; t. 10 p. 6 et 11 ; t. 11 p. 179, 185, 332 et 339 | adh-Dhahabī |
 
 > 💡 **D'où viennent ces paroles ?** Les paroles de cette leçon ont été lues dans l'ouvrage ci-dessus, aux tomes et pages indiqués. Pour aller plus loin, étudie ces sources auprès d'un maître : rapproche-toi des savants et des enseignants de confiance de ta ville, et pose-leur tes questions. ﴿ Demandez donc aux gens du rappel si vous ne savez pas ﴾ [An-Nahl : 43]
 `;
