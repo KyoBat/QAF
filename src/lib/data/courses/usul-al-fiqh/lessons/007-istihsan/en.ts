@@ -7,7 +7,7 @@ export const contentEn = `# ⚖️ Istiḥsān — When the General Rule Admits 
 
 > Medina. The Messenger of Allah ﷺ forbade exchanging dates still on the palm for picked, dried dates. Then he makes an exception: the *'ariyya*, whose crop may be sold for dried dates, by estimation, *"so that its people may eat it fresh"*. Zayd ibn Thābit specifies: he allowed it *"and did not allow it for anything else"* (al-Bukhārī 2184, 2191; Muslim 1540).
 
-A general rule, a narrow exception, a reason of mercy. Ash-Shāṭibī cites the *'ariyya* precisely among the proofs of what jurists call *istiḥsān* (*al-Muwāfaqāt*, vol. 5 p. 194).
+A general rule, a narrow exception, a reason of mercy. Ash-Shāṭibī cites the *'ariyya* precisely among the proofs of what jurists call *istiḥsān* (*al-Muwāfaqāt*, vol. 5 p. 195).
 
 ---
 
@@ -86,7 +86,7 @@ Ash-Shāṭibī reports that Ibn al-'Arabī distinguished several (*al-Muwāfaq�
 
 ## 📜 Exceptions the Law Makes Itself
 
-Ash-Shāṭibī shows that the Law contains such exceptions, and that it is on them that Mālik and his companions built the rule (*al-Muwāfaqāt*, vol. 5 p. 194-195):
+Ash-Shāṭibī shows that the Law contains such exceptions, and that it is on them that Mālik and his companions built the rule (*al-Muwāfaqāt*, vol. 5 p. 194-196):
 
 | Exception | What ash-Shāṭibī says |
 |-----------|-----------------------|
@@ -103,7 +103,7 @@ Ash-Shāṭibī shows that the Law contains such exceptions, and that it is on t
 <details>
 <summary>📜 Click for the answer</summary>
 
-**An exception based on a text**: the Prophet ﷺ allowed it himself (al-Bukhārī 2191). Ash-Shāṭibī (*al-Muwāfaqāt*, vol. 5 p. 194) cites it among the proofs on which the rule of istiḥsān rests.
+**An exception based on a text**: the Prophet ﷺ allowed it himself (al-Bukhārī 2191). Ash-Shāṭibī (*al-Muwāfaqāt*, vol. 5 p. 195) cites it among the proofs on which the rule of istiḥsān rests.
 
 </details>
 
@@ -114,7 +114,7 @@ Someone lends a hundred dirhams, to be repaid to him in a month.
 <details>
 <summary>📜 Click for the answer</summary>
 
-**An exception the Law makes itself.** Ash-Shāṭibī (*al-Muwāfaqāt*, vol. 5 p. 194): *"It is riba in principle, since it is a dirham for a dirham deferred; but it was permitted for the ease and relief it brings to those in need"* (*al-Muwāfaqāt*).
+**An exception the Law makes itself.** Ash-Shāṭibī (*al-Muwāfaqāt*, vol. 5 p. 194-195): *"It is riba in principle, since it is a dirham for a dirham deferred; but it was permitted for the ease and relief it brings to those in need"* (*al-Muwāfaqāt*).
 
 </details>
 

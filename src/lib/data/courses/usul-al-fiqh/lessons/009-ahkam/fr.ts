@@ -71,7 +71,7 @@ Ibn Qudāma rapporte trois définitions (*Rawḍat an-Nāẓir*, t. 1 p. 101-102
 >
 > — **[Al-Bukhari (887) et Muslim (252)]**
 
-Ibn Qudāma (*Rawḍat an-Nāẓir*, t. 1 p. 125) cite ce hadith dans sa discussion du recommandé : le Prophète ﷺ encourage le siwāk, mais ne l'a pas imposé. Le recommandé est demandé, sans être exigé.
+Ibn Qudāma (*Rawḍat an-Nāẓir*, t. 1 p. 125-126) rapporte que certains s'appuyaient sur ce hadith pour dire que le recommandé n'est pas « ordonné » : le Prophète ﷺ a encouragé le siwāk sans l'ordonner. Il leur répond que l'ordre est une demande, et que le recommandé est demandé. Le recommandé est donc demandé, sans être exigé.
 
 ---
 

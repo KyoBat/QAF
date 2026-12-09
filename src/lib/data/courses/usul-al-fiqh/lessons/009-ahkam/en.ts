@@ -71,7 +71,7 @@ Ibn Qudāma reports three definitions (*Rawḍat an-Nāẓir*, vol. 1 p. 101-102
 >
 > — **[Al-Bukhari (887) and Muslim (252)]**
 
-Ibn Qudāma (*Rawḍat an-Nāẓir*, vol. 1 p. 125) cites this hadith in his discussion of the recommended: the Prophet ﷺ encouraged the siwāk, but did not impose it. The recommended is requested, without being required.
+Ibn Qudāma (*Rawḍat an-Nāẓir*, vol. 1 p. 125-126) reports that some relied on this hadith to say the recommended is not "commanded": the Prophet ﷺ encouraged the siwāk without commanding it. He answers that a command is a request, and the recommended is requested. So the recommended is requested, without being required.
 
 ---
 

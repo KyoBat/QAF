@@ -129,7 +129,7 @@ A Companion gives a view on a question; the position of the others is not known.
 <details>
 <summary>📜 Click for the answer</summary>
 
-**No consensus.** According to al-Juwaynī (*al-Waraqāt*, p. 24), *"the word of a single Companion is not a proof against the others"* (ash-Shāfi'ī's new view). And ash-Shāfi'ī (*Ikhtilāf al-Ḥadīth*, p. 88) refuses to ascribe to others a view they did not express (*Ikhtilāf al-Ḥadīth*).
+**No consensus.** According to al-Juwaynī (*al-Waraqāt*, p. 24), *"the word of a single Companion is not a proof against the others"* (ash-Shāfi'ī's new view). And ash-Shāfi'ī (*Ikhtilāf al-Ḥadīth*, p. 88) refuses to ascribe to others a view they did not express.
 
 </details>
 

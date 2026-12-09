@@ -129,7 +129,7 @@ Un Compagnon donne un avis sur une question ; on ne connaît pas la position des
 <details>
 <summary>📜 Cliquez pour la réponse</summary>
 
-**Pas de consensus.** Selon al-Juwaynī (*al-Waraqāt*, p. 24), *« la parole d'un seul Compagnon n'est pas une preuve contre les autres »* (nouvel avis d'ash-Shāfi'ī). Et ash-Shāfi'ī (*Ikhtilāf al-Ḥadīth*, p. 88) refuse d'attribuer aux autres un avis qu'ils n'ont pas exprimé (*Ikhtilāf al-Ḥadīth*).
+**Pas de consensus.** Selon al-Juwaynī (*al-Waraqāt*, p. 24), *« la parole d'un seul Compagnon n'est pas une preuve contre les autres »* (nouvel avis d'ash-Shāfi'ī). Et ash-Shāfi'ī (*Ikhtilāf al-Ḥadīth*, p. 88) refuse d'attribuer aux autres un avis qu'ils n'ont pas exprimé.
 
 </details>
 

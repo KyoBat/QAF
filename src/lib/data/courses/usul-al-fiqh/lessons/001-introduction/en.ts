@@ -5,7 +5,7 @@
 
 export const contentEn = `# ⚖️ Introduction to Usul al-Fiqh — The Science of Proofs
 
-> Basra, in the second century of the Hijra. 'Abd ar-Raḥmān ibn Mahdī, whom adh-Dhahabī (*Siyar A'lām an-Nubalā'*, vol. 9 p. 192-193) calls *"the master of the hadith memorisers"*, writes to a young scholar living in Baghdad, Muḥammad ibn Idrīs ash-Shāfi'ī. He does not ask him for a fatwa, but for a book: the meanings of the Qur'an, the conditions for accepting transmitted reports, the proof that consensus constitutes, and what has been abrogated in the Qur'an and the Sunna. Ash-Shāfi'ī composes *ar-Risāla* for him. Ibn Mahdī would later say: *"I do not pray a single prayer without supplicating for ash-Shāfi'ī in it."* (al-Bayhaqī, *Manāqib ash-Shāfi'ī*, vol. 2 p. 244; al-Khaṭīb, *Tārīkh Baghdād*, vol. 2 p. 404)
+> Basra, in the second century of the Hijra. 'Abd ar-Raḥmān ibn Mahdī, whom adh-Dhahabī (*Siyar A'lām an-Nubalā'*, vol. 9 p. 192-193) calls *"the master of the hadith memorisers"*, writes to a young scholar, Muḥammad ibn Idrīs ash-Shāfi'ī. He does not ask him for a fatwa, but for a book: the meanings of the Qur'an, the conditions for accepting transmitted reports, the proof that consensus constitutes, and what has been abrogated in the Qur'an and the Sunna. Ash-Shāfi'ī composes *ar-Risāla* for him. Ibn Mahdī would later say: *"I do not pray a single prayer without supplicating for ash-Shāfi'ī in it."* (al-Bayhaqī, *Manāqib ash-Shāfi'ī*, vol. 2 p. 244; al-Khaṭīb, *Tārīkh Baghdād*, vol. 2 p. 404)
 
 What Ibn Mahdī asked for is exactly the subject of this course: not *what* the ruling is, but *how* it is drawn from its proofs.
 

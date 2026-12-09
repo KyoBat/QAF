@@ -5,7 +5,7 @@
 
 export const contentFr = `# ⚖️ Introduction aux Usul al-Fiqh — La Science des Preuves
 
-> Bassora, au IIᵉ siècle de l'Hégire. 'Abd ar-Raḥmān ibn Mahdī, qu'adh-Dhahabī (*Siyar A'lām an-Nubalā'*, t. 9 p. 192-193) appelle *« le maître des mémorisateurs du hadith »*, écrit à un jeune savant installé à Bagdad, Muḥammad ibn Idrīs ash-Shāfi'ī. Il ne lui demande pas une fatwa, mais un livre : le sens du Coran, les conditions pour accepter les récits transmis, la preuve que constitue le consensus, ce qui est abrogé dans le Coran et la Sunna. Ash-Shāfi'ī lui compose *ar-Risāla*. Ibn Mahdī dira ensuite : *« Je ne fais pas une prière sans y invoquer Allah pour ash-Shāfi'ī. »* (al-Bayhaqī, *Manāqib ash-Shāfi'ī*, t. 2 p. 244 ; al-Khaṭīb, *Tārīkh Baghdād*, t. 2 p. 404)
+> Bassora, au IIᵉ siècle de l'Hégire. 'Abd ar-Raḥmān ibn Mahdī, qu'adh-Dhahabī (*Siyar A'lām an-Nubalā'*, t. 9 p. 192-193) appelle *« le maître des mémorisateurs du hadith »*, écrit à un jeune savant, Muḥammad ibn Idrīs ash-Shāfi'ī. Il ne lui demande pas une fatwa, mais un livre : le sens du Coran, les conditions pour accepter les récits transmis, la preuve que constitue le consensus, ce qui est abrogé dans le Coran et la Sunna. Ash-Shāfi'ī lui compose *ar-Risāla*. Ibn Mahdī dira ensuite : *« Je ne fais pas une prière sans y invoquer Allah pour ash-Shāfi'ī. »* (al-Bayhaqī, *Manāqib ash-Shāfi'ī*, t. 2 p. 244 ; al-Khaṭīb, *Tārīkh Baghdād*, t. 2 p. 404)
 
 Ce que demandait Ibn Mahdī, c'est exactement l'objet de ce cours : non pas *quelle* est la règle, mais *comment* on la tire de ses preuves.
 

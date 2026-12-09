@@ -7,7 +7,7 @@ export const contentFr = `# ⚖️ L'Istiḥsān — Quand la Règle Générale 
 
 > Médine. Le Messager d'Allah ﷺ a interdit d'échanger des dattes encore sur le palmier contre des dattes cueillies et séchées. Puis il fait une exception : la *'ariyya*, dont on peut vendre la récolte contre des dattes sèches, selon une estimation, *« pour que ses gens la mangent fraîche »*. Zayd ibn Thābit précise : il l'a permise *« et ne l'a permise pour rien d'autre »* (al-Bukhārī 2184, 2191 ; Muslim 1540).
 
-Une règle générale, une exception étroite, une raison de miséricorde. Ash-Shāṭibī cite justement la *'ariyya* parmi les preuves de ce que les juristes appellent l'*istiḥsān* (*al-Muwāfaqāt*, t. 5 p. 194).
+Une règle générale, une exception étroite, une raison de miséricorde. Ash-Shāṭibī cite justement la *'ariyya* parmi les preuves de ce que les juristes appellent l'*istiḥsān* (*al-Muwāfaqāt*, t. 5 p. 195).
 
 ---
 
@@ -86,7 +86,7 @@ Ash-Shāṭibī rapporte qu'Ibn al-'Arabī en distinguait plusieurs (*al-Muwāfa
 
 ## 📜 Des Exceptions que la Loi Fait Elle-Même
 
-Ash-Shāṭibī montre que la Loi contient de telles exceptions, et que c'est sur elles que Mālik et ses compagnons ont bâti la règle (*al-Muwāfaqāt*, t. 5 p. 194-195) :
+Ash-Shāṭibī montre que la Loi contient de telles exceptions, et que c'est sur elles que Mālik et ses compagnons ont bâti la règle (*al-Muwāfaqāt*, t. 5 p. 194-196) :
 
 | Exception | Ce qu'en dit ash-Shāṭibī |
 |-----------|---------------------------|
@@ -103,7 +103,7 @@ Ash-Shāṭibī montre que la Loi contient de telles exceptions, et que c'est su
 <details>
 <summary>📜 Cliquez pour la réponse</summary>
 
-**Une exception fondée sur un texte** : le Prophète ﷺ l'a permise lui-même (al-Bukhārī 2191). Ash-Shāṭibī (*al-Muwāfaqāt*, t. 5 p. 194) la cite parmi les preuves qui fondent la règle de l'istiḥsān.
+**Une exception fondée sur un texte** : le Prophète ﷺ l'a permise lui-même (al-Bukhārī 2191). Ash-Shāṭibī (*al-Muwāfaqāt*, t. 5 p. 195) la cite parmi les preuves qui fondent la règle de l'istiḥsān.
 
 </details>
 
@@ -114,7 +114,7 @@ Quelqu'un prête cent dirhams, qu'on lui rendra dans un mois.
 <details>
 <summary>📜 Cliquez pour la réponse</summary>
 
-**Une exception que la Loi fait elle-même.** Ash-Shāṭibī (*al-Muwāfaqāt*, t. 5 p. 194) : *« C'est du riba à l'origine, car c'est un dirham contre un dirham à terme ; mais il a été permis pour la facilité et l'aisance qu'il apporte aux nécessiteux »* (*al-Muwāfaqāt*).
+**Une exception que la Loi fait elle-même.** Ash-Shāṭibī (*al-Muwāfaqāt*, t. 5 p. 194-195) : *« C'est du riba à l'origine, car c'est un dirham contre un dirham à terme ; mais il a été permis pour la facilité et l'aisance qu'il apporte aux nécessiteux »* (*al-Muwāfaqāt*).
 
 </details>
 
