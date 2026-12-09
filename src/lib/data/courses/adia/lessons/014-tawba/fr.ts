@@ -120,7 +120,7 @@ Et d’après al-Agharr al-Muzanī (رضي الله عنه) : « Ô gens, repent
 
 D’après Ibn ‘Umar (رضي الله عنهما) : « Nous comptions que le Messager d’Allah ﷺ disait, dans une même assise, cent fois : “Rabbi ighfir lī wa tub ‘alayya, innaka anta at-tawwābu ar-raḥīm”. »
 
-[Rapporté par Abū Dāwūd et at-Tirmidhī, authentifié par al-Albānī]
+[Rapporté par Abū Dāwūd : 1516 et at-Tirmidhī : 3434]
 
 #### 🔍 Explications et bienfaits
 
@@ -155,7 +155,7 @@ D’après Ibn ‘Umar (رضي الله عنهما) : « Nous comptions que le M
 
 Abū Bakr (رضي الله عنه) demanda au Prophète ﷺ : « Enseigne-moi une invocation que je dirai dans ma prière. » Il répondit : « Dis : “Allāhumma innī ẓalamtu nafsī ẓulman kathīran…” »
 
-[Muttafaq ‘alayh]
+[Rapporté par al-Bukhārī : 834 et Muslim : 2705]
 
 #### 🔍 Explications et bienfaits
 
@@ -169,41 +169,7 @@ Abū Bakr (رضي الله عنه) demanda au Prophète ﷺ : « Enseigne-moi un
 
 ---
 
-## 🤲 ⑤ Le repentir d’un péché précis
-
-> **🟢 « Astaghfiru Allāha alladhī lā ilāha illā huwa al-ḥayyu al-qayyūmu wa atūbu ilayh » 🟢**
->
-> **🔢 Répétitions :** 🟢 Selon le besoin, après une faute
-
-#### Texte arabe
-
-**« أَسْتَغْفِرُ اللَّهَ الَّذِي لَا إِلَٰهَ إِلَّا هُوَ الْحَيُّ الْقَيُّومُ وَأَتُوبُ إِلَيْهِ »**
-
-#### 📚 Source
-
-| Source | Référence | Statut |
-|--------|-----------|--------|
-| **Sunan Abi Dawud** | 1517 | ✅ Authentique |
-| **Sunan At-Tirmidhi** | 3577 | ✅ Authentique |
-
-#### 💎 Mérite
-
-D’après Zayd, l’affranchi du Prophète ﷺ, le Prophète ﷺ a dit : « Celui qui dit : “Astaghfiru Allāha alladhī lā ilāha illā huwa al-ḥayyu al-qayyūmu wa atūbu ilayh” sera pardonné, même s’il a fui le combat. »
-
-[Rapporté par Abū Dāwūd et at-Tirmidhī, authentifié par al-Albānī]
-
-#### 🔍 Explications et bienfaits
-
-| Élément | Explication |
-|--------|-------------|
-| **Lā ilāha illā huwa** | Affirmer l’unicité d’Allah |
-| **Al-Ḥayy al-Qayyūm** | Le Vivant qui ne meurt pas, qui veille sur toute chose |
-| **Même s’il a fui le combat** | Même pour un grand péché |
-| **Usage** | Juste après la faute |
-
----
-
-## 🤲 ⑥ « Ô Allah, pardonne-moi tous mes péchés »
+## 🤲 ⑤ « Ô Allah, pardonne-moi tous mes péchés »
 
 > **🟢 « Ô Allah, pardonne-moi tous mes péchés, les petits et les grands, les premiers et les derniers, les apparents et les cachés. » 🟢**
 >
@@ -237,7 +203,7 @@ D’après Abū Hurayra (رضي الله عنه), le Prophète ﷺ disait dans s
 
 ---
 
-## 🤲 ⑦ « Notre Seigneur, nous nous sommes fait du tort »
+## 🤲 ⑥ « Notre Seigneur, nous nous sommes fait du tort »
 
 > **🟣 ﴿ Ô notre Seigneur, nous avons fait du tort à nous-mêmes. Et si Tu ne nous pardonnes pas et ne nous fais pas miséricorde, nous serons très certainement du nombre des perdants. ﴾ 🟣**
 >
@@ -275,9 +241,8 @@ L’invocation d’Adam et de Ḥawwā’ après avoir mangé de l’arbre : All
 | ② | Astaghfiru Allāha wa atūbu ilayh | Chaque jour | ×100 |
 | ③ | Rabbi ighfir lī wa tub ‘alayya | Dans une assise | ×100 |
 | ④ | Allāhumma innī ẓalamtu nafsī | Dans la prière | Selon le besoin |
-| ⑤ | Astaghfiru Allāha … al-Ḥayy al-Qayyūm | Après une faute | Selon le besoin |
-| ⑥ | Allāhumma ighfir lī dhanbī kullahu | En prosternation | Selon le besoin |
-| ⑦ | Rabbanā ẓalamnā anfusanā | Après une faute | Selon le besoin |
+| ⑤ | Allāhumma ighfir lī dhanbī kullahu | En prosternation | Selon le besoin |
+| ⑥ | Rabbanā ẓalamnā anfusanā | Après une faute | Selon le besoin |
 
 ---
 
@@ -294,7 +259,6 @@ L’invocation d’Adam et de Ḥawwā’ après avoir mangé de l’arbre : All
 - Allāhumma ighfir lī dhanbī kullahu (en prosternation)
 
 **Après une faute :**
-- Astaghfiru Allāha alladhī lā ilāha illā huwa al-ḥayyu al-qayyūmu wa atūbu ilayh
 - Rabbanā ẓalamnā anfusanā
 
 **Dans une assise :**

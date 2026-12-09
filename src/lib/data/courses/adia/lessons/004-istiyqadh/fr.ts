@@ -154,7 +154,7 @@ Le Prophète ﷺ a dit :
 
 > **« الرُّؤْيَا الْحَسَنَةُ مِنَ اللَّهِ، فَإِذَا رَأَى أَحَدُكُمْ مَا يُحِبُّ فَلَا يُحَدِّثْ بِهِ إِلَّا مَنْ يُحِبُّ »**
 
-> **« Le bon rêve vient d’Allah. Si l’un de vous voit ce qu’il aime, qu’il ne le raconte qu’à celui qu’il aime. »**
+> *« Le bon rêve vient d’Allah. Si l’un de vous voit ce qu’il aime, qu’il ne le raconte qu’à celui qu’il aime. »*
 
 [Rapporté par al-Bukhārī : 7044]
 
@@ -185,7 +185,7 @@ Le Prophète ﷺ a dit :
 
 > **« الرُّؤْيَا الصَّالِحَةُ مِنَ اللَّهِ، وَالْحُلْمُ مِنَ الشَّيْطَانِ، فَإِذَا رَأَى أَحَدُكُمْ شَيْئًا يَكْرَهُهُ، فَلْيَنْفُثْ عَنْ يَسَارِهِ ثَلَاثَ مَرَّاتٍ، وَلْيَتَعَوَّذْ بِاللَّهِ مِنَ الشَّيْطَانِ، فَإِنَّهَا لَا تَضُرُّهُ »**
 
-> **« Le bon rêve vient d’Allah et le mauvais rêve vient du diable. Si l’un de vous voit quelque chose qui lui déplaît, qu’il souffle trois fois vers sa gauche et qu’il cherche refuge auprès d’Allah contre le diable : il ne lui nuira pas. »**
+> *« Le bon rêve vient d’Allah et le mauvais rêve vient du diable. Si l’un de vous voit quelque chose qui lui déplaît, qu’il souffle trois fois vers sa gauche et qu’il cherche refuge auprès d’Allah contre le diable : il ne lui nuira pas. »*
 
 [Rapporté par Muslim : 2261]
 

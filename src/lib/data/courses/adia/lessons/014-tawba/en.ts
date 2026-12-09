@@ -120,7 +120,7 @@ And from al-Agharr al-Muzanī (may Allah be pleased with him): “O people, repe
 
 From Ibn ‘Umar (may Allah be pleased with them both): “We would count the Messenger of Allah ﷺ saying, in a single sitting, one hundred times: ‘Rabbi ighfir lī wa tub ‘alayya, innaka anta at-tawwābu ar-raḥīm’.”
 
-[Reported by Abū Dāwūd and at-Tirmidhī, authenticated by al-Albānī]
+[Reported by Abū Dāwūd: 1516 and at-Tirmidhī: 3434]
 
 #### 🔍 Explanation and benefits
 
@@ -155,7 +155,7 @@ From Ibn ‘Umar (may Allah be pleased with them both): “We would count the Me
 
 Abū Bakr (may Allah be pleased with him) asked the Prophet ﷺ: “Teach me a supplication to say in my prayer.” He said: “Say: ‘Allāhumma innī ẓalamtu nafsī ẓulman kathīran…’”
 
-[Agreed upon]
+[Reported by al-Bukhārī: 834 and Muslim: 2705]
 
 #### 🔍 Explanation and benefits
 
@@ -169,41 +169,7 @@ Abū Bakr (may Allah be pleased with him) asked the Prophet ﷺ: “Teach me a s
 
 ---
 
-## 🤲 ⑤ Repentance for a specific sin
-
-> **🟢 “Astaghfiru Allāha alladhī lā ilāha illā huwa al-ḥayyu al-qayyūmu wa atūbu ilayh” 🟢**
->
-> **🔢 Repetitions :** 🟢 As needed, after a sin
-
-#### Arabic text
-
-**« أَسْتَغْفِرُ اللَّهَ الَّذِي لَا إِلَٰهَ إِلَّا هُوَ الْحَيُّ الْقَيُّومُ وَأَتُوبُ إِلَيْهِ »**
-
-#### 📚 Source
-
-| Source | Reference | Status |
-|--------|-----------|--------|
-| **Sunan Abi Dawud** | 1517 | ✅ Authentic |
-| **Sunan At-Tirmidhi** | 3577 | ✅ Authentic |
-
-#### 💎 Merit
-
-From Zayd, the freed servant of the Prophet ﷺ, the Prophet ﷺ said: “Whoever says ‘Astaghfiru Allāha alladhī lā ilāha illā huwa al-ḥayyu al-qayyūmu wa atūbu ilayh’ will be forgiven, even if he fled from the battlefield.”
-
-[Reported by Abū Dāwūd and at-Tirmidhī, authenticated by al-Albānī]
-
-#### 🔍 Explanation and benefits
-
-| Element | Explanation |
-|--------|-------------|
-| **Lā ilāha illā huwa** | Affirming Allah’s oneness |
-| **Al-Ḥayy al-Qayyūm** | The Ever-Living who sustains all things |
-| **Even if he fled the battlefield** | Even for a major sin |
-| **Use** | Right after the sin |
-
----
-
-## 🤲 ⑥ “O Allah, forgive me all my sins”
+## 🤲 ⑤ “O Allah, forgive me all my sins”
 
 > **🟢 “O Allah, forgive me all my sins, the small and the great, the first and the last, the open and the hidden.” 🟢**
 >
@@ -237,7 +203,7 @@ From Abū Hurayrah (may Allah be pleased with him), the Prophet ﷺ would say in
 
 ---
 
-## 🤲 ⑦ “Our Lord, we have wronged ourselves”
+## 🤲 ⑥ “Our Lord, we have wronged ourselves”
 
 > **🟣 ﴿ Our Lord, we have wronged ourselves, and if You do not forgive us and have mercy upon us, we will surely be among the losers. ﴾ 🟣**
 >
@@ -275,9 +241,8 @@ The supplication of Ādam and Ḥawwā’ after they ate from the tree: Allah ac
 | ② | Astaghfiru Allāha wa atūbu ilayh | Every day | ×100 |
 | ③ | Rabbi ighfir lī wa tub ‘alayya | In a sitting | ×100 |
 | ④ | Allāhumma innī ẓalamtu nafsī | In the prayer | As needed |
-| ⑤ | Astaghfiru Allāha … al-Ḥayy al-Qayyūm | After a sin | As needed |
-| ⑥ | Allāhumma ighfir lī dhanbī kullahu | In prostration | As needed |
-| ⑦ | Rabbanā ẓalamnā anfusanā | After a sin | As needed |
+| ⑤ | Allāhumma ighfir lī dhanbī kullahu | In prostration | As needed |
+| ⑥ | Rabbanā ẓalamnā anfusanā | After a sin | As needed |
 
 ---
 
@@ -294,7 +259,6 @@ The supplication of Ādam and Ḥawwā’ after they ate from the tree: Allah ac
 - Allāhumma ighfir lī dhanbī kullahu (in prostration)
 
 **After a sin:**
-- Astaghfiru Allāha alladhī lā ilāha illā huwa al-ḥayyu al-qayyūmu wa atūbu ilayh
 - Rabbanā ẓalamnā anfusanā
 
 **In a sitting:**

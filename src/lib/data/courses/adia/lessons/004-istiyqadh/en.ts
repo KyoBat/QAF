@@ -152,7 +152,7 @@ The Prophet ﷺ said:
 
 > **« الرُّؤْيَا الْحَسَنَةُ مِنَ اللَّهِ، فَإِذَا رَأَى أَحَدُكُمْ مَا يُحِبُّ فَلَا يُحَدِّثْ بِهِ إِلَّا مَنْ يُحِبُّ »**
 
-> **« A good dream is from Allah. If one of you sees what he likes, let him tell it only to someone he loves. »**
+> *« A good dream is from Allah. If one of you sees what he likes, let him tell it only to someone he loves. »*
 
 [Reported by al-Bukhārī: 7044]
 
@@ -183,7 +183,7 @@ The Prophet ﷺ said:
 
 > **« الرُّؤْيَا الصَّالِحَةُ مِنَ اللَّهِ، وَالْحُلْمُ مِنَ الشَّيْطَانِ، فَإِذَا رَأَى أَحَدُكُمْ شَيْئًا يَكْرَهُهُ، فَلْيَنْفُثْ عَنْ يَسَارِهِ ثَلَاثَ مَرَّاتٍ، وَلْيَتَعَوَّذْ بِاللَّهِ مِنَ الشَّيْطَانِ، فَإِنَّهَا لَا تَضُرُّهُ »**
 
-> **« A good dream is from Allah and a bad dream is from the devil. If one of you sees something he dislikes, let him spit lightly to his left three times and seek refuge in Allah from the devil: it will not harm him. »**
+> *« A good dream is from Allah and a bad dream is from the devil. If one of you sees something he dislikes, let him spit lightly to his left three times and seek refuge in Allah from the devil: it will not harm him. »*
 
 [Reported by Muslim: 2261]
 
