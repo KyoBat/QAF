@@ -543,9 +543,9 @@ const dernieresAnneesQuestions: ExamQuestion[] = [
     ],
     correctAnswer: 0,
     explanation: {
-      fr: 'Abū Bakr demanda à \'Ā\'isha : « Quel jour le Messager d\'Allah ﷺ est-il mort ? » — « Le lundi » (al-Bukhārī 1387) ; il mourut chez elle (al-Bukhārī 4449), en Rabī\' al-Awwal de l\'an 11. Le 12 du mois est l\'avis le plus répandu, retenu par an-Nawawī ; as-Suhaylī l\'a jugé difficile à accorder avec le calendrier (Ibn Ḥajar, Fatḥ al-Bārī, éd. as-Salafiyya, 8/129-130).',
-      ar: 'سأل أبو بكر عائشة: في أي يوم توفي رسول الله ﷺ؟ قالت: يوم الاثنين (البخاري 1387)، وقالت: « تُوُفِّيَ فِي بَيْتِي » (البخاري 4449)، وذلك في ربيع الأول سنة إحدى عشرة، والمشهور أنه الثاني عشر منه، واستشكله السهيلي (فتح الباري، ط السلفية، 8/129-130).',
-      en: 'Abū Bakr asked \'Ā\'isha: "On which day did the Messenger of Allah ﷺ die?" — "Monday" (al-Bukhārī 1387); he died in her house (al-Bukhārī 4449), in Rabī\' al-Awwal of year 11. The 12th of the month is the most widespread view, held by an-Nawawī; as-Suhaylī found it hard to reconcile with the calendar (Ibn Ḥajar, Fatḥ al-Bārī, as-Salafiyya ed., 8/129-130).',
+      fr: 'Abū Bakr demanda à \'Ā\'isha : « Quel jour le Messager d\'Allah ﷺ est-il mort ? » — « Le lundi » (al-Bukhārī 1387) ; il mourut chez elle (al-Bukhārī 4449), en Rabī\' al-Awwal de l\'an 11. Le 12 du mois est l\'avis le plus répandu, retenu par an-Nawawī ; as-Suhaylī l\'a jugé difficile à accorder avec le calendrier, et Ibn Ḥajar retient le 2 (Fatḥ al-Bārī, éd. as-Salafiyya, 8/129-130).',
+      ar: 'سأل أبو بكر عائشة: في أي يوم توفي رسول الله ﷺ؟ قالت: يوم الاثنين (البخاري 1387)، وقالت: « تُوُفِّيَ فِي بَيْتِي » (البخاري 4449)، وذلك في ربيع الأول سنة إحدى عشرة، والمشهور أنه الثاني عشر منه، واستشكله السهيلي، واعتمد ابن حجر أنه الثاني منه (فتح الباري، ط السلفية، 8/129-130).',
+      en: 'Abū Bakr asked \'Ā\'isha: "On which day did the Messenger of Allah ﷺ die?" — "Monday" (al-Bukhārī 1387); he died in her house (al-Bukhārī 4449), in Rabī\' al-Awwal of year 11. The 12th of the month is the most widespread view, held by an-Nawawī; as-Suhaylī found it hard to reconcile with the calendar, and Ibn Ḥajar holds it was the 2nd (Fatḥ al-Bārī, as-Salafiyya ed., 8/129-130).',
     },
     points: 2,
     difficulty: 'medium',
