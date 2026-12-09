@@ -107,7 +107,13 @@ Un jour qu'elle l'avait fâché en parlant de Khadīja, il lui répondit simplem
 >
 > — **[Muslim (2437)]**
 
-Le hadith s'arrête là. Mais vous avez déjà lu, plus haut, la réponse qu'il faisait chaque fois : *« Elle était ceci, elle était cela »* (al-Bukhārī 3818).
+Le hadith s'arrête là. Mais vous avez déjà lu, plus haut, la réponse qu'il faisait chaque fois : *« Elle était ceci, elle était cela »* (al-Bukhārī 3818). Et un jour où 'Ā'isha lui avait dit « Allah t'a donné mieux qu'elle », il lui répondit, selon le Musnad :
+
+> **« مَا أَبْدَلَنِي اللَّهُ عَزَّ وَجَلَّ خَيْرًا مِنْهَا، قَدْ آمَنَتْ بِي إِذْ كَفَرَ بِي النَّاسُ، وَصَدَّقَتْنِي إِذْ كَذَّبَنِي النَّاسُ، وَوَاسَتْنِي بِمَالِهَا إِذْ حَرَمَنِي النَّاسُ، وَرَزَقَنِي اللَّهُ عَزَّ وَجَلَّ وَلَدَهَا إِذْ حَرَمَنِي أَوْلَادَ النِّسَاءِ »**
+>
+> *« Allah ne m'a pas donné mieux qu'elle. Elle a cru en moi quand les gens m'ont renié, elle m'a cru quand les gens m'ont traité de menteur, elle m'a soutenu de ses biens quand les gens m'en ont privé, et Allah m'a donné d'elle des enfants quand Il m'a privé de ceux des autres femmes. »*
+>
+> — **[Musnad Ahmad (24864), hadith jugé authentique par al-Arna'ūṭ]**
 
 ---
 
@@ -135,11 +141,11 @@ Le soir où le Prophète ﷺ eut peur, Khadīja ne lui fit pas de discours : ell
 |---------|--------|
 | **Sahih Al-Bukhari** — n° 3, 3432, 3660, 3818, 3819, 3820 et 3896 | Imam Al-Bukhari |
 | **Sahih Muslim** — n° 2430, 2432, 2435, 2436 et 2437 | Imam Muslim |
-| **Musnad Ahmad** — n° 2668, éd. ar-Risāla, avec les jugements d'al-Arna'ūṭ | Imam Ahmad |
+| **Musnad Ahmad** — n° 2668 et 24864, éd. ar-Risāla, avec les jugements d'al-Arna'ūṭ | Imam Ahmad |
 | **as-Sīra an-Nabawiyya** (éd. as-Saqqā) — t. 1, p. 187-188 | Ibn Hishām |
 | **Zād al-Ma'ād** (éd. ar-Risāla) — t. 1, p. 75-76 | Ibn al-Qayyim |
 
-> 💡 **D'où viennent ces paroles ?** Chaque récit de cette leçon vient du Coran ou des recueils de hadiths, avec son numéro, sauf ceux dont nous donnons l'ouvrage, l'édition, le tome et la page ; la chaîne du Musnad est jugée par al-Arna'ūṭ (t. 4 p. 409). Nous avons retiré ce qui ne vient que des livres de Sīra : le moine et les anges qui faisaient de l'ombre, l'âge de Khadīja au mariage (quarante ans selon un avis, non établi), la dot de vingt chamelles, l'intermédiaire Nafīsa, le tuteur, le surnom de « princesse de Quraysh », ses mariages précédents, le tableau des enfants, la vente de ses biens pendant le boycott et le nom d'« année de la tristesse ». Nous avons aussi retiré la phrase d'Ibn Isḥāq, celle attribuée à adh-Dhahabī sans référence, et le hadith « elle a cru en moi quand les gens m'ont renié » (Musnad Aḥmad 24864) : sa chaîne passe par Mujālid ibn Sa'īd, un rapporteur faible, et al-Arna'ūṭ ne la tient que pour un appui (t. 41 p. 356). La liste des quatre femmes était citée « Aḥmad 2903 » : son numéro est 2668. Le commerce pour Khadīja avec Maysara et l'âge du Prophète ﷺ à son mariage, eux, sont rapportés par les savants de la Sîra : nous les donnons d'après Ibn Hishām et Ibn al-Qayyim, lus dans l'édition indiquée. Pour aller plus loin, étudiez la Sîra auprès d'un maître : rapprochez-vous des savants et des enseignants de confiance de votre ville, et posez-leur vos questions. ﴿ Demandez donc aux gens du rappel si vous ne savez pas ﴾ [An-Nahl : 43]
+> 💡 **D'où viennent ces paroles ?** Chaque récit de cette leçon vient du Coran ou des recueils de hadiths, avec son numéro, sauf ceux dont nous donnons l'ouvrage, l'édition, le tome et la page ; al-Arna'ūṭ juge authentique la chaîne du n° 2668 du Musnad (t. 4 p. 409), et authentique le hadith n° 24864 : sa chaîne passe par Mujālid ibn Sa'īd, un rapporteur faible, mais une autre chaîne, chez aṭ-Ṭabarānī, la confirme (t. 41 p. 356). Nous avons retiré ce qui ne vient que des livres de Sīra : le moine et les anges qui faisaient de l'ombre, l'âge de Khadīja au mariage (quarante ans selon un avis, non établi), la dot de vingt chamelles, l'intermédiaire Nafīsa, le tuteur, le surnom de « princesse de Quraysh », ses mariages précédents, le tableau des enfants, la vente de ses biens pendant le boycott et le nom d'« année de la tristesse ». Nous avons aussi retiré la phrase d'Ibn Isḥāq et celle attribuée à adh-Dhahabī sans référence. La liste des quatre femmes était citée « Aḥmad 2903 » : son numéro est 2668. Le commerce pour Khadīja avec Maysara et l'âge du Prophète ﷺ à son mariage, eux, sont rapportés par les savants de la Sîra : nous les donnons d'après Ibn Hishām et Ibn al-Qayyim, lus dans l'édition indiquée. Pour aller plus loin, étudiez la Sîra auprès d'un maître : rapprochez-vous des savants et des enseignants de confiance de votre ville, et posez-leur vos questions. ﴿ Demandez donc aux gens du rappel si vous ne savez pas ﴾ [An-Nahl : 43]
 
 ---
 

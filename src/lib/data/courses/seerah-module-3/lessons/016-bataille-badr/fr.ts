@@ -118,7 +118,7 @@ Et ceux qui n'avaient pas de quoi payer ? Ibn 'Abbās raconte :
 >
 > *« Certains prisonniers de Badr n'avaient pas de quoi payer leur rançon : le Messager d'Allah ﷺ fixa leur rançon à apprendre l'écriture aux enfants des Anṣār. »*
 >
-> — **[Musnad Ahmad (2216), chaîne jugée bonne par al-Arna'ūṭ]**
+> — **[Musnad Ahmad (2216), hadith jugé bon (ḥasan) par al-Arna'ūṭ]**
 
 ---
 

@@ -118,7 +118,7 @@ And those who had nothing to pay? Ibn 'Abbās relates:
 >
 > *"Some of the prisoners of Badr had no ransom to pay: the Messenger of Allah ﷺ made their ransom teaching the children of the Anṣār to write."*
 >
-> — **[Musnad Ahmad (2216), chain graded good by al-Arna'ūṭ]**
+> — **[Musnad Ahmad (2216), hadith graded good (ḥasan) by al-Arna'ūṭ]**
 
 ---
 
