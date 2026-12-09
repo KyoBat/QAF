@@ -13,14 +13,14 @@ This young man is Muḥammad al-Bāqir, great-grandson of 'Alī. And the one who
 
 ## 👤 Who Was Ja'far aṣ-Ṣādiq?
 
-| Information | What adh-Dhahabī reports (*Siyar*, vol. 6) |
+| Information | What adh-Dhahabī reports (*Siyar*, vol. 6 p. 255-257 and 269) |
 |-------------|---------------------------------------------|
 | **Name** | Ja'far ibn Muḥammad ibn 'Alī ibn al-Ḥusayn ibn 'Alī ibn Abī Ṭālib |
 | **Titles** | *"The imam, the truthful (aṣ-ṣādiq), the shaykh of Banū Hāshim"* |
 | **Mother** | Umm Farwa, daughter of al-Qāsim ibn Muḥammad ibn Abī Bakr; Umm Farwa's mother was Asmā', daughter of 'Abd ar-Raḥmān ibn Abī Bakr |
 | **Birth and death** | Born in 80, died in 148 |
 | **His students** | Mālik, Abū Ḥanīfa, Sufyān ath-Thawrī, Shu'ba, Ibn Jurayj, Sufyān ibn 'Uyayna, Yaḥyā al-Qaṭṭān… |
-| **His reliability** | *"Trustworthy, reliable"* (Yaḥyā ibn Ma'īn); *"trustworthy"* (ash-Shāfi'ī) |
+| **His reliability** | *"Trustworthy, reliable"* (Yaḥyā ibn Ma'īn); *"trustworthy"* (ash-Shāfi'ī). Yaḥyā al-Qaṭṭān said: *"Mujālid is dearer to me than him"*; adh-Dhahabī calls this a slip of al-Qaṭṭān's: the imams of this science agree that Ja'far is more reliable than Mujālid |
 
 Through his mother, he descended twice from Abū Bakr. Hence his saying: **« ولدني أبو بكر الصديق مرتين »** — *"Abū Bakr aṣ-Ṣiddīq gave birth to me twice."* (*Siyar*, vol. 6 p. 255)
 

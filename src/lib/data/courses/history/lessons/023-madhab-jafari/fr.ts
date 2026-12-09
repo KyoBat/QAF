@@ -13,14 +13,14 @@ Ce jeune homme, c'est Muḥammad al-Bāqir, arrière-petit-fils de 'Alī. Et cel
 
 ## 👤 Qui Était Ja'far aṣ-Ṣādiq ?
 
-| Information | Ce qu'en rapporte adh-Dhahabī (*Siyar*, t. 6) |
+| Information | Ce qu'en rapporte adh-Dhahabī (*Siyar*, t. 6 p. 255-257 et 269) |
 |-------------|------------------------------------------------|
 | **Nom** | Ja'far ibn Muḥammad ibn 'Alī ibn al-Ḥusayn ibn 'Alī ibn Abī Ṭālib |
 | **Titres** | *« L'imam, le véridique (aṣ-ṣādiq), le shaykh des Banū Hāshim »* |
 | **Mère** | Umm Farwa, fille d'al-Qāsim ibn Muḥammad ibn Abī Bakr ; la mère d'Umm Farwa était Asmā', fille de 'Abd ar-Raḥmān ibn Abī Bakr |
 | **Naissance et mort** | Né en 80, mort en 148 |
 | **Ses élèves** | Mālik, Abū Ḥanīfa, Sufyān ath-Thawrī, Shu'ba, Ibn Jurayj, Sufyān ibn 'Uyayna, Yaḥyā al-Qaṭṭān… |
-| **Sa fiabilité** | *« Digne de confiance, sûr »* (Yaḥyā ibn Ma'īn) ; *« digne de confiance »* (ash-Shāfi'ī) |
+| **Sa fiabilité** | *« Digne de confiance, sûr »* (Yaḥyā ibn Ma'īn) ; *« digne de confiance »* (ash-Shāfi'ī). Yaḥyā al-Qaṭṭān a dit : *« Mujālid m'est plus cher que lui »* ; adh-Dhahabī y voit un faux pas d'al-Qaṭṭān : les imams de cette science s'accordent à tenir Ja'far pour plus sûr que Mujālid |
 
 Par sa mère, il descendait deux fois d'Abū Bakr. D'où sa parole : **« ولدني أبو بكر الصديق مرتين »** — *« Abū Bakr aṣ-Ṣiddīq m'a donné naissance deux fois. »* (*Siyar*, t. 6 p. 255)
 
