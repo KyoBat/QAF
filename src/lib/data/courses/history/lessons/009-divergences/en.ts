@@ -35,7 +35,7 @@ Ibn Rushd sets out three views (*Bidāyat al-Mujtahid*, vol. 1 p. 43-44):
 | It breaks it if accompanied by desire | Mālik and most of his disciples |
 | It does not break it | Abū Ḥanīfa |
 
-*"And each has predecessors among the Companions."* The cause of the divergence, he explains, is a word of the Qur'an:
+*"And each has predecessors among the Companions, except the condition of desire: I know of no Companion who laid it down."* The cause of the divergence, he explains, is a word of the Qur'an:
 
 > **﴿ أَوْ لَامَسْتُمُ النِّسَاءَ ﴾**
 >

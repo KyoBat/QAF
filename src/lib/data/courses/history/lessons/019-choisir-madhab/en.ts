@@ -46,13 +46,15 @@ In the eighth century of the Hijra, the historian Ibn Khaldūn described the map
 | **Mālikī** | *"The people of the Maghreb and al-Andalus"* |
 | **Ḥanbalī** | Followers *"few in number"*, mostly in the Shām and Iraq |
 
-Why is the Maghreb Mālikī? Ibn Khaldūn answers:
+Why is the Maghreb Mālikī? Ibn Khaldūn gives two reasons. The first:
 
 > **« لما أن رحلتهم كانت غالبا إلى الحجاز وهو منتهى سفرهم. والمدينة يومئذ دار العلم »**
 >
 > *"Because their journeys mostly went to the Hijaz, the end of their road; and Medina was then the house of knowledge."*
 >
 > — Ibn Khaldūn, *al-Muqaddima*, vol. 1 p. 568
+
+The second: Bedouin life prevailed in the Maghreb and al-Andalus, so they felt closer to the people of the Ḥijāz than to the urban life of Iraq (same page).
 
 Shortly before him, adh-Dhahabī made the same observation, not without regret: after the generation of Ibn Jarīr aṭ-Ṭabarī, jurists followed a school *"without looking for who was most learned, but according to chance, desire, veneration, habit and country"*. He adds:
 

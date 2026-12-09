@@ -46,13 +46,15 @@ Au VIIIᵉ siècle de l'hégire, l'historien Ibn Khaldūn décrit la carte des �
 | **Mālikite** | *« Les gens du Maghreb et de l'Andalousie »* |
 | **Ḥanbalite** | Des disciples *« peu nombreux »*, surtout au Shām et en Irak |
 
-Pourquoi le Maghreb est-il mālikite ? Ibn Khaldūn répond :
+Pourquoi le Maghreb est-il mālikite ? Ibn Khaldūn donne deux raisons. La première :
 
 > **« لما أن رحلتهم كانت غالبا إلى الحجاز وهو منتهى سفرهم. والمدينة يومئذ دار العلم »**
 >
 > *« Parce que leurs voyages allaient le plus souvent au Ḥijāz, terme de leur route ; et Médine était alors la maison du savoir. »*
 >
 > — Ibn Khaldūn, *al-Muqaddima*, t. 1 p. 568
+
+La seconde : la vie bédouine dominait au Maghreb et en Andalousie, qui se sentaient donc plus proches des gens du Ḥijāz que de la vie citadine de l'Irak (même page).
 
 Peu avant lui, adh-Dhahabī faisait le même constat, non sans regret : après la génération d'Ibn Jarīr aṭ-Ṭabarī, les juristes ont suivi une école *« sans chercher qui était le plus savant, mais selon le hasard, l'envie, la vénération, l'habitude et le pays »*. Il ajoute :
 

@@ -35,7 +35,7 @@ Ibn Rushd expose trois avis (*Bidāyat al-Mujtahid*, t. 1 p. 43-44) :
 | Il les annule s'il s'accompagne de désir | Mālik et la plupart de ses disciples |
 | Il ne les annule pas | Abū Ḥanīfa |
 
-*« Et chacun a des prédécesseurs parmi les Compagnons. »* La cause de la divergence, explique-t-il, est un mot du Coran :
+*« Et chacun a des prédécesseurs parmi les Compagnons, sauf la condition du désir : je ne connais aucun Compagnon qui l'ait posée. »* La cause de la divergence, explique-t-il, est un mot du Coran :
 
 > **﴿ أَوْ لَامَسْتُمُ النِّسَاءَ ﴾**
 >
