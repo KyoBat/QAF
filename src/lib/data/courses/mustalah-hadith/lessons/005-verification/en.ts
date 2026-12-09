@@ -202,7 +202,7 @@ The verdicts come from *al-Maqasid al-Hasana fi bayan kathir min al-ahadith al-m
 | The phrase | What as-Sakhawi says |
 |------------|----------------------|
 | "Seek knowledge even in China" | **"It is weak through both routes; Ibn Hibban even said: it is false, without basis; and Ibn al-Jawzi included it among the fabricated hadiths"** (*al-Maqasid al-Hasana*, vol. 1 p. 390-391) |
-| "Love of the homeland is part of faith" | **"I have not found it"** (*al-Maqasid al-Hasana*, vol. 2 p. 404) |
+| "Love of the homeland is part of faith" | **"I have not found it, and its meaning is sound"** (*al-Maqasid al-Hasana*, vol. 2 p. 404); in a note, the editor reports that as-Saghani judged it fabricated, that al-Qari said: "it has no basis among the hafiz", and that al-Manufi and al-Albani dispute that its meaning is sound |
 | "The best of matters is the middle one" | Reported **with an unknown chain** from 'Ali, attributed to the Prophet; in Ibn Jarir it is **a saying of Mutarrif ibn 'Abd Allah and Yazid ibn Murra al-Ju'fi** (*al-Maqasid al-Hasana*, vol. 2 p. 540-541) |
 
 ### ✅ Common Phrases, and the Text Established in the Sunnah

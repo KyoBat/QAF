@@ -340,7 +340,7 @@ Pose-toi cette question dans chaque situation :
 
 ### « Pourquoi Jibril a-t-il posé des questions dont il connaissait les réponses ? »
 
-**Pour enseigner** : le Prophète ﷺ le dit lui-même, *« il est venu vous enseigner votre religion »*. Ibn al-Munīr en tire une leçon, citée par Ibn Ḥajar dans *Fatḥ al-Bārī* (t. 1 p. 125) : Jibrīl n'a fait que poser des questions, et pourtant il est appelé « celui qui enseigne ». **Bien questionner, c'est déjà enseigner.** An-Nawawī (*Sharḥ Ṣaḥīḥ Muslim*, t. 1 p. 160) ajoute que celui qui assiste à un cours doit poser la question dont l'assemblée a besoin, même si personne n'ose la poser.
+**Pour enseigner** : le Prophète ﷺ le dit lui-même, *« il est venu vous enseigner votre religion »*. Ibn al-Munīr en tire une leçon, citée par Ibn Ḥajar dans *Fatḥ al-Bārī* (t. 1 p. 125) : Jibrīl n'a fait que poser des questions, et pourtant il est appelé « celui qui enseigne ». Ibn Ḥajar ajoute : *« Le dicton est connu : bien questionner, c'est la moitié du savoir. »* (*Fatḥ al-Bārī*, t. 1 p. 125) An-Nawawī (*Sharḥ Ṣaḥīḥ Muslim*, t. 1 p. 160) ajoute que celui qui assiste à un cours doit poser la question dont l'assemblée a besoin, même si personne n'ose la poser.
 
 ### « Peut-on être Muslim sans être Mu'min ? »
 

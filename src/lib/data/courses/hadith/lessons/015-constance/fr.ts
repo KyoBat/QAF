@@ -108,13 +108,10 @@ Dans une autre version de Muslim, le Prophète ﷺ dit : **« مَا دُووِ�
 
 ### 🔷 Pourquoi la Constance est Supérieure ? (an-Nawawī, *Sharḥ Ṣaḥīḥ Muslim*, t. 6 p. 71)
 
-| Ce qui dure avec l'œuvre constante | Explication |
-|------------------------------------|-------------|
-| **L'obéissance** | Elle ne s'arrête jamais |
-| **Le rappel d'Allah** | Il revient chaque jour |
-| **La vigilance et l'intention** | Elles sont renouvelées à chaque fois |
-| **La sincérité** | Elle s'installe dans la durée |
-| **Le fruit** | Le peu qui dure finit par dépasser de beaucoup le grand effort abandonné |
+| Point | Ce que dit an-Nawawī |
+|------|------|
+| **Ce qui dure avec le peu qui dure** | L'obéissance, le rappel d'Allah, la vigilance, l'intention, la sincérité et l'orientation vers le Créateur |
+| **Le fruit** | Le peu qui dure porte des fruits au point de dépasser de beaucoup le beaucoup qui s'interrompt |
 
 ### 🔷 L'Exemple du Prophète ﷺ
 

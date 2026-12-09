@@ -202,7 +202,7 @@ Les jugements viennent d'*al-Maqasid al-Hasana fi bayan kathir min al-ahadith al
 | La phrase | Ce qu'en dit as-Sakhawi |
 |-----------|-------------------------|
 | "Cherchez la science, même en Chine" | **« Il est faible par les deux voies ; Ibn Hibban a même dit : il est faux, sans fondement ; et Ibn al-Jawzi l'a mis parmi les hadiths fabriqués »** (*al-Maqasid al-Hasana*, t. 1 p. 390-391) |
-| "L'amour de la patrie fait partie de la foi" | **« Je ne l'ai pas trouvé »** (*al-Maqasid al-Hasana*, t. 2 p. 404) |
+| "L'amour de la patrie fait partie de la foi" | **« Je ne l'ai pas trouvé, et son sens est juste »** (*al-Maqasid al-Hasana*, t. 2 p. 404) ; en note, l'éditeur rapporte qu'as-Saghani l'a jugé fabriqué, qu'al-Qari a dit : « il n'a pas de fondement chez les hafiz », et qu'al-Manufi et al-Albani contestent que son sens soit juste |
 | "La meilleure des choses est celle du milieu" | Rapportée **avec une chaîne inconnue** d'après 'Ali, attribuée au Prophète ; chez Ibn Jarir, c'est **une parole de Mutarrif ibn 'Abd Allah et de Yazid ibn Murra al-Ju'fi** (*al-Maqasid al-Hasana*, t. 2 p. 540-541) |
 
 ### ✅ Des phrases répandues, et le texte établi dans la Sunna

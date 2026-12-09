@@ -120,7 +120,7 @@ For the one who errs, Ibn as-Salah (*Ma'rifat anwa' 'ulum al-hadith*, p. 100) gi
 | The phrase | Its verdict |
 |------------|-------------|
 | "Seek knowledge even in China" | As-Sakhawi, in al-Maqasid al-Hasana (vol. 1 p. 390-391): **"It is weak through both routes; Ibn Hibban even said: it is false, without basis; and Ibn al-Jawzi included it among the fabricated hadiths"** |
-| "Love of the homeland is part of faith" | As-Sakhawi (*al-Maqasid al-Hasana*, vol. 2 p. 404): **"I have not found it"** |
+| "Love of the homeland is part of faith" | As-Sakhawi (*al-Maqasid al-Hasana*, vol. 2 p. 404): **"I have not found it, and its meaning is sound"**; in a note, the editor reports that as-Saghani judged it fabricated, that al-Qari said: "it has no basis among the hafiz", and that al-Manufi and al-Albani dispute that its meaning is sound |
 | "Whoever prays much at night, his face becomes beautiful by day" | Ibn as-Salah's example of an unintentional mistake (*Ma'rifat anwa' 'ulum al-hadith*, p. 100) |
 | The long hadith of Ubayy ibn Ka'b on the merits of the Qur'an, surah by surah | Cited by Ibn as-Salah (*Ma'rifat anwa' 'ulum al-hadith*, p. 100-101) as an example of a fabricated hadith |
 

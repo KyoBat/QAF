@@ -340,7 +340,7 @@ Ask yourself this question in every situation:
 
 ### "Why did Jibril ask questions to which he knew the answers?"
 
-**To teach**: the Prophet ﷺ says it himself, *"he came to teach you your religion"*. Ibn al-Munīr draws a lesson from it, quoted by Ibn Ḥajar in *Fatḥ al-Bārī* (vol. 1 p. 125): Jibrīl did nothing but ask questions, and yet he is called "the one who teaches". **Asking well is already teaching.** An-Nawawī (*Sharḥ Ṣaḥīḥ Muslim*, vol. 1 p. 160) adds that whoever attends a lesson should ask the question the gathering needs, even if no one dares to ask it.
+**To teach**: the Prophet ﷺ says it himself, *"he came to teach you your religion"*. Ibn al-Munīr draws a lesson from it, quoted by Ibn Ḥajar in *Fatḥ al-Bārī* (vol. 1 p. 125): Jibrīl did nothing but ask questions, and yet he is called "the one who teaches". Ibn Ḥajar adds: *"The saying is well known: asking well is half of knowledge."* (*Fatḥ al-Bārī*, vol. 1 p. 125) An-Nawawī (*Sharḥ Ṣaḥīḥ Muslim*, vol. 1 p. 160) adds that whoever attends a lesson should ask the question the gathering needs, even if no one dares to ask it.
 
 ### "Can one be a Muslim without being a Mu'min?"
 

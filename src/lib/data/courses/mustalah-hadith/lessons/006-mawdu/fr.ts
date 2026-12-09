@@ -120,7 +120,7 @@ Pour celui qui se trompe, Ibn as-Salah (*Ma'rifat anwa' 'ulum al-hadith*, p. 100
 | La phrase | Son jugement |
 |-----------|--------------|
 | "Cherchez la science, même en Chine" | As-Sakhawi, dans al-Maqasid al-Hasana (t. 1 p. 390-391) : **« Il est faible par les deux voies ; Ibn Hibban a même dit : il est faux, sans fondement ; et Ibn al-Jawzi l'a mis parmi les hadiths fabriqués »** |
-| "L'amour de la patrie fait partie de la foi" | As-Sakhawi (*al-Maqasid al-Hasana*, t. 2 p. 404) : **« Je ne l'ai pas trouvé »** |
+| "L'amour de la patrie fait partie de la foi" | As-Sakhawi (*al-Maqasid al-Hasana*, t. 2 p. 404) : **« Je ne l'ai pas trouvé, et son sens est juste »** ; en note, l'éditeur rapporte qu'as-Saghani l'a jugé fabriqué, qu'al-Qari a dit : « il n'a pas de fondement chez les hafiz », et qu'al-Manufi et al-Albani contestent que son sens soit juste |
 | "Celui qui prie beaucoup la nuit, son visage devient beau le jour" | L'exemple d'Ibn as-Salah (*Ma'rifat anwa' 'ulum al-hadith*, p. 100) pour l'erreur involontaire |
 | Le long hadith d'Ubayy ibn Ka'b sur les mérites du Coran, sourate par sourate | Cité par Ibn as-Salah (*Ma'rifat anwa' 'ulum al-hadith*, p. 100-101) comme exemple de hadith fabriqué |
 

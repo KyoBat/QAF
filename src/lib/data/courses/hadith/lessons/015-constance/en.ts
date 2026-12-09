@@ -108,13 +108,10 @@ In another version in Muslim, the Prophet ﷺ says: **« مَا دُووِمَ �
 
 ### 🔷 Why is Constancy Superior? (an-Nawawī, *Sharḥ Ṣaḥīḥ Muslim*, vol. 6 p. 71)
 
-| What continues with the constant deed | Explanation |
-|---------------------------------------|-------------|
-| **Obedience** | It never stops |
-| **Remembrance of Allah** | It returns every day |
-| **Watchfulness and intention** | They are renewed every time |
-| **Sincerity** | It settles in over time |
-| **The fruit** | The little that lasts ends up far exceeding the great effort abandoned |
+| Point | What an-Nawawī says |
+|------|------|
+| **What lasts with the little that lasts** | Obedience, remembrance of Allah, watchfulness, intention, sincerity and turning towards the Creator |
+| **The fruit** | The little that lasts bears fruit until it far exceeds the much that is interrupted |
 
 ### 🔷 The Example of the Prophet ﷺ
 
