@@ -1,8 +1,8 @@
-import { notFound } from 'next/navigation'
 import { getLesson, coursesData } from '@/lib/data'
 import { LessonPageClient } from '@/app/courses/[slug]/lessons/[lessonId]/LessonPageClient'
 import { BreadcrumbJsonLd, LearningResourceJsonLd } from '@/components/seo'
 import type { Locale } from '@/locales'
+import { PageIntrouvable } from '@/components/PageIntrouvable'
 import { buildHreflangAlternates } from '@/lib/utils'
 import { ogImageUrl as buildOgImageUrl } from '@/lib/og'
 
@@ -76,7 +76,7 @@ export default async function LessonPage({ params }: LessonPageProps) {
   const locale = (LOCALES.includes(lang as Locale) ? lang : 'fr') as Locale
   const data = await getLesson(slug, lessonId)
 
-  if (!data) notFound()
+  if (!data) return <PageIntrouvable locale={locale} />
 
   const lightData = {
     ...data,

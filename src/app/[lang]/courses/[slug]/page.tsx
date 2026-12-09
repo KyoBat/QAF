@@ -1,8 +1,8 @@
-import { notFound } from 'next/navigation'
 import { getCourseBySlug, coursesData } from '@/lib/data'
 import { CourseDetailClient } from '@/app/courses/[slug]/CourseDetailClient'
 import { CourseJsonLd, BreadcrumbJsonLd } from '@/components/seo'
 import type { Locale } from '@/locales'
+import { PageIntrouvable } from '@/components/PageIntrouvable'
 import { buildHreflangAlternates } from '@/lib/utils'
 import { categoryLabel as getCategoryLabel, courseBadge, ogImageUrl as buildOgImageUrl } from '@/lib/og'
 
@@ -62,7 +62,7 @@ export default async function CoursePage({ params }: CoursePageProps) {
   const locale = (LOCALES.includes(lang as Locale) ? lang : 'fr') as Locale
   const course = await getCourseBySlug(slug)
 
-  if (!course) notFound()
+  if (!course) return <PageIntrouvable locale={locale} />
 
   const lightLessons = course.lessons.map(({ id, title, order, duration, videoUrl }) => ({
     id, title, order, duration,
