@@ -22,6 +22,7 @@
   ABSENT       introuvable : citation à revoir
   LIVRE ?      référence dont le livre n'est pas reconnu
   PAGE ?       tome ou page qui n'existent pas dans l'édition
+  CONNU        écart vérifié à la main, listé dans check_sources_connus.json (affiché avec --tout)
 Une référence sans texte arabe cité à côté est une paraphrase : comptée, pas vérifiée.
 """
 import bisect
@@ -36,6 +37,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import shamela_local as S  # noqa: E402
 
 CACHE = os.path.join(S.HERE, '.corpus', 'shamela-cache')
+CONNUS_F = os.path.join(S.HERE, 'check_sources_connus.json')     # écarts vérifiés à la main
 
 # ---------------------------------------------------------------- normalisation
 FORMULES = ['صلي الله عليه وعلي اله وسلم', 'صلي الله عليه وسلم', 'رضي الله عنهما', 'رضي الله عنهم',
@@ -442,6 +444,7 @@ def citations(line, refs):
             cible = avant[-1]
         if cible is None:
             continue
+        proche_avant = avant[-1] if avant and avant[-1] is not cible and m.start() - avant[-1]['end'] <= 80 else None
         chaine = [cible]
         i = toutes.index(cible)
         for r in toutes[i + 1:]:                            # références collées à la suite
@@ -452,6 +455,8 @@ def citations(line, refs):
             if chaine[0]['pos'] - r['end'] > 40 or CITATION.search(line[r['end']:chaine[0]['pos']]):
                 break
             chaine.insert(0, r)
+        if proche_avant is not None and proche_avant not in chaine:
+            chaine.append(proche_avant)                     # « (ج 1 ص 60) عن علي بن المديني أن … **…** »
         chaine = [r for r in chaine if r.get('livre')]
         frags = fragments(q)
         if chaine and frags:
@@ -526,6 +531,10 @@ def main():
     root = args[0] if args else os.path.join(S.HERE, '..', '..', 'src', 'lib', 'data', 'courses')
     fichiers = sorted(os.path.join(d, 'ar.ts') for d, _, fs in os.walk(root) if 'ar.ts' in fs)
     resultats, etats, paraphrases, par_livre = [], Counter(), Counter(), defaultdict(Counter)
+    connus = {}
+    if os.path.exists(CONNUS_F):
+        for c in json.load(open(CONNUS_F, encoding='utf-8')):
+            connus[(c['lecon'], c['debut'])] = c
     for f in fichiers:
         lecon = os.path.relpath(os.path.dirname(f), root)
         lignes = open(f, encoding='utf-8').read().split('\n')
@@ -549,11 +558,14 @@ def main():
                         paraphrases[NOM.get(r['livre'], r['livre'])] += 1
             for q, chaine, frags in cits:
                 etat, detail, r = meilleur(q, chaine, frags)
+                connu = connus.get((lecon, clean(q).strip()[:60]))
+                if etat != 'OK' and connu and connu['etat'] == etat:
+                    etat, detail = 'CONNU', connu['raison']
                 etats[etat] += 1
                 par_livre[NOM.get(r['livre'], r['livre'])][etat] += 1
                 resultats.append(dict(lecon=lecon, ligne=n, etat=etat, livre=r['livre'], ref=r['texte'],
                                       citation=q, detail=detail))
-                if etat != 'OK' or tout:
+                if etat not in ('OK', 'CONNU') or tout:
                     sortie.append((etat, n, r['texte'], q, detail))
         # comparaison des langues
         ar = pages_citees(f, 'ar')
@@ -586,7 +598,7 @@ def main():
     if jout:
         with open(jout, 'w', encoding='utf-8') as h:
             json.dump(resultats, h, ensure_ascii=False, indent=1)
-    graves = sum(v for k, v in etats.items() if k not in ('OK',))
+    graves = sum(v for k, v in etats.items() if k not in ('OK', 'CONNU'))
     sys.exit(1 if graves else 0)
 
 

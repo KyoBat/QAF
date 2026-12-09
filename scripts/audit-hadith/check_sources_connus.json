@@ -1,0 +1,206 @@
+[
+ {
+  "lecon": "hadith/lessons/001-niyyah",
+  "debut": "خيط واحد ثم جمع غفير",
+  "etat": "ABSENT",
+  "raison": "titre ou étiquette en gras, pas une citation"
+ },
+ {
+  "lecon": "hadith/lessons/003-verifier",
+  "debut": "الكذب الاخبار عن الشيء بخلاف ما هو ولا يشترط فيه التعمد لكن ",
+  "etat": "PROCHE",
+  "raison": "vérifié à la main le 9/12 : coquille, note de l'éditeur ou note de bas de page dans la copie Shamela ; le cours suit le texte imprimé"
+ },
+ {
+  "lecon": "hadith/lessons/007-colere",
+  "debut": "ترك ما يامر به الغضب",
+  "etat": "ABSENT",
+  "raison": "titre ou étiquette en gras, pas une citation"
+ },
+ {
+  "lecon": "hadith/lessons/008-aimer-frere",
+  "debut": "والمقصود ان من جمله خصال الايمان الواجبه ان يحب المرء لاخيه ",
+  "etat": "PROCHE",
+  "raison": "vérifié à la main le 9/12 : coquille, note de l'éditeur ou note de bas de page dans la copie Shamela ; le cours suit le texte imprimé"
+ },
+ {
+  "lecon": "hadith/lessons/010-nasiha",
+  "debut": "هذا حديث عظيم الشان وعليه مدار الاسلام واما ما قاله جماعات م",
+  "etat": "PROCHE",
+  "raison": "vérifié à la main le 9/12 : coquille, note de l'éditeur ou note de bas de page dans la copie Shamela ; le cours suit le texte imprimé"
+ },
+ {
+  "lecon": "hadith/lessons/010-nasiha",
+  "debut": "النصيحه كلمه جامعه معناها حيازه الحظ للمنصوح له وليس في كلام",
+  "etat": "PROCHE",
+  "raison": "vérifié à la main le 9/12 : coquille, note de l'éditeur ou note de bas de page dans la copie Shamela ; le cours suit le texte imprimé"
+ },
+ {
+  "lecon": "hadith/lessons/010-nasiha",
+  "debut": "ومعني الحديث عماد الدين وقوامه النصيحه كقوله الحج عرفه",
+  "etat": "PROCHE",
+  "raison": "vérifié à la main le 9/12 : coquille, note de l'éditeur ou note de bas de page dans la copie Shamela ; le cours suit le texte imprimé"
+ },
+ {
+  "lecon": "hadith/lessons/011-tawakkul",
+  "debut": "وهذا الحديث اصل في التوكل وانه من اعظم الاسباب التي يستجلب ب",
+  "etat": "PROCHE",
+  "raison": "vérifié à la main le 9/12 : coquille, note de l'éditeur ou note de bas de page dans la copie Shamela ; le cours suit le texte imprimé"
+ },
+ {
+  "lecon": "history/lessons/001-age-dor",
+  "debut": "الفقه العملي المذاهب الفقهيه في الحياه اليوميه",
+  "etat": "ABSENT",
+  "raison": "titre ou étiquette en gras, pas une citation"
+ },
+ {
+  "lecon": "history/lessons/023-madhab-jafari",
+  "debut": "المروي عنه باسناد صحيح عكس ذلك",
+  "etat": "ABSENT",
+  "raison": "titre ou étiquette en gras, pas une citation"
+ },
+ {
+  "lecon": "mustalah-hadith/lessons/002-classification",
+  "debut": "فان خف الضبط فالحسن لذاته وبكثره طرقه يصحح",
+  "etat": "AUTRE LIVRE",
+  "raison": "copie Shamela de la Nukhba (n° 5940) mêlée de gloses : texte du matn retrouvé dans la Nuzha (n° 1565)"
+ },
+ {
+  "lecon": "mustalah-hadith/lessons/002-classification",
+  "debut": "ومتي توبع السيي الحفظ بمعتبر وكذا المستور والمرسل والمدلس صا",
+  "etat": "AUTRE LIVRE",
+  "raison": "copie Shamela de la Nukhba (n° 5940) mêlée de gloses : texte du matn retrouvé dans la Nuzha (n° 1565)"
+ },
+ {
+  "lecon": "mustalah-hadith/lessons/002-classification",
+  "debut": "ثم المردود اما ان يكون لسقط او طعن",
+  "etat": "AUTRE LIVRE",
+  "raison": "copie Shamela de la Nukhba (n° 5940) mêlée de gloses : texte du matn retrouvé dans la Nuzha (n° 1565)"
+ },
+ {
+  "lecon": "mustalah-hadith/lessons/003-isnad",
+  "debut": "فالسقط اما ان يكون من مبادي السند من تصرف مصنف او من اخره بع",
+  "etat": "PROCHE",
+  "raison": "vérifié à la main le 9/12 : coquille, note de l'éditeur ou note de bas de page dans la copie Shamela ; le cours suit le texte imprimé"
+ },
+ {
+  "lecon": "mustalah-hadith/lessons/003-isnad",
+  "debut": "الخبر اما ان يكون له طرق بلا عدد معين او مع حصر بما فوق الاث",
+  "etat": "PROCHE",
+  "raison": "vérifié à la main le 9/12 : coquille, note de l'éditeur ou note de bas de page dans la copie Shamela ; le cours suit le texte imprimé"
+ },
+ {
+  "lecon": "mustalah-hadith/lessons/003-isnad",
+  "debut": "ويرد بصيغه تحتمل اللقي كعن وقال",
+  "etat": "AUTRE LIVRE",
+  "raison": "copie Shamela de la Nukhba (n° 5940) mêlée de gloses : texte du matn retrouvé dans la Nuzha (n° 1565)"
+ },
+ {
+  "lecon": "mustalah-hadith/lessons/003-isnad",
+  "debut": "ان كان لازما فهو الشاذ علي راي او طاريا فالمختلط",
+  "etat": "AUTRE LIVRE",
+  "raison": "copie Shamela de la Nukhba (n° 5940) mêlée de gloses : texte du matn retrouvé dans la Nuzha (n° 1565)"
+ },
+ {
+  "lecon": "mustalah-hadith/lessons/004-recueils",
+  "debut": "محمد بن عيسي بن سوره بن موسي بن الضحاك السلمي الترمذي ابو عي",
+  "etat": "PROCHE",
+  "raison": "vérifié à la main le 9/12 : coquille, note de l'éditeur ou note de bas de page dans la copie Shamela ; le cours suit le texte imprimé"
+ },
+ {
+  "lecon": "mustalah-hadith/lessons/004-recueils",
+  "debut": "فان جمعا فللتردد في الناقل حيث التفرد والا فباعتبار اسنادين",
+  "etat": "AUTRE LIVRE",
+  "raison": "copie Shamela de la Nukhba (n° 5940) mêlée de gloses : texte du matn retrouvé dans la Nuzha (n° 1565)"
+ },
+ {
+  "lecon": "mustalah-hadith/lessons/007-femmes-savantes",
+  "debut": "اطلقوا المشافهه في الاجازه المتلفظ بها والمكاتبه في الاجازه ",
+  "etat": "AUTRE LIVRE",
+  "raison": "copie Shamela de la Nukhba (n° 5940) mêlée de gloses : texte du matn retrouvé dans la Nuzha (n° 1565)"
+ },
+ {
+  "lecon": "sectes-refutations/lessons/005-jahmiyyah-mutazilah",
+  "debut": "منها قوله لا يجوز ان يوصف الباري تعالي بصفه يوصف بها خلقه لا",
+  "etat": "PROCHE",
+  "raison": "vérifié à la main le 9/12 : coquille, note de l'éditeur ou note de bas de page dans la copie Shamela ; le cours suit le texte imprimé"
+ },
+ {
+  "lecon": "sectes-refutations/lessons/006-ashariyyah-maturidiyyah",
+  "debut": "قولنا الذي نقول به وديانتنا التي ندين بها التمسك بكتاب ربنا ",
+  "etat": "PROCHE",
+  "raison": "vérifié à la main le 9/12 : coquille, note de l'éditeur ou note de bas de page dans la copie Shamela ; le cours suit le texte imprimé"
+ },
+ {
+  "lecon": "usul-al-fiqh/lessons/002-quran",
+  "debut": "ليس لاحد ابدا ان يقول في شيء حل ولا حرم الا من جهه العلم وجه",
+  "etat": "PROCHE",
+  "raison": "vérifié à la main le 9/12 : coquille, note de l'éditeur ou note de bas de page dans la copie Shamela ; le cours suit le texte imprimé"
+ },
+ {
+  "lecon": "usul-al-fiqh/lessons/004-ijma",
+  "debut": "ومن قال بما تقول به جماعه المسلمين فقد لزم جماعتهم ومن خالف ",
+  "etat": "PROCHE",
+  "raison": "vérifié à la main le 9/12 : coquille, note de l'éditeur ou note de bas de page dans la copie Shamela ; le cours suit le texte imprimé"
+ },
+ {
+  "lecon": "usul-al-fiqh/lessons/004-ijma",
+  "debut": "مثل الصلوات الخمس وان لله علي الناس صوم شهر رمضان وحج البيت ",
+  "etat": "PROCHE",
+  "raison": "vérifié à la main le 9/12 : coquille, note de l'éditeur ou note de bas de page dans la copie Shamela ; le cours suit le texte imprimé"
+ },
+ {
+  "lecon": "usul-al-fiqh/lessons/004-ijma",
+  "debut": "هذا من العلم الذي لا يسع احدا جهله",
+  "etat": "ABSENT",
+  "raison": "titre ou étiquette en gras, pas une citation"
+ },
+ {
+  "lecon": "usul-al-fiqh/lessons/007-istihsan",
+  "debut": "الاستحسان في مذهب مالك الاخذ بمصلحه جزييه في مقابله دليل كلي",
+  "etat": "PROCHE",
+  "raison": "vérifié à la main le 9/12 : coquille, note de l'éditeur ou note de bas de page dans la copie Shamela ; le cours suit le texte imprimé"
+ },
+ {
+  "lecon": "usul-al-fiqh/lessons/007-istihsan",
+  "debut": "ايثار ترك مقتضي الدليل علي طريق الاستثناء والترخص لمعارضه ما",
+  "etat": "PROCHE",
+  "raison": "vérifié à la main le 9/12 : coquille, note de l'éditeur ou note de bas de page dans la copie Shamela ; le cours suit le texte imprimé"
+ },
+ {
+  "lecon": "usul-al-fiqh/lessons/007-istihsan",
+  "debut": "فانه ربا في الاصل لانه الدرهم بالدرهم الي اجل ولكنه ابيح لما",
+  "etat": "PROCHE",
+  "raison": "vérifié à la main le 9/12 : coquille, note de l'éditeur ou note de bas de page dans la copie Shamela ; le cours suit le texte imprimé"
+ },
+ {
+  "lecon": "usul-al-fiqh/lessons/009-ahkam",
+  "debut": "فلله تعالي في الزاني حكمان احدهما وجوب الحد عليه والثاني جعل",
+  "etat": "PROCHE",
+  "raison": "vérifié à la main le 9/12 : coquille, note de l'éditeur ou note de bas de page dans la copie Shamela ; le cours suit le texte imprimé"
+ },
+ {
+  "lecon": "usul-al-fiqh/lessons/009-ahkam",
+  "debut": "وهو ما تركه خير من فعله وقد يطلق ذلك علي المحظور وقد يطلق عل",
+  "etat": "PROCHE",
+  "raison": "vérifié à la main le 9/12 : coquille, note de l'éditeur ou note de bas de page dans la copie Shamela ; le cours suit le texte imprimé"
+ },
+ {
+  "lecon": "usul-al-fiqh/lessons/009-ahkam",
+  "debut": "يكره المشي في نعل واحده او خف واحد او مداس واحد لا لعذر ودلي",
+  "etat": "PROCHE",
+  "raison": "vérifié à la main le 9/12 : coquille, note de l'éditeur ou note de bas de page dans la copie Shamela ; le cours suit le texte imprimé"
+ },
+ {
+  "lecon": "usul-al-fiqh/lessons/010-ijtihad",
+  "debut": "ومن شرط المفتي ان يكون عالما بالفقه اصلا وفرعا خلافا ومذهبا ",
+  "etat": "PROCHE",
+  "raison": "vérifié à la main le 9/12 : coquille, note de l'éditeur ou note de bas de page dans la copie Shamela ; le cours suit le texte imprimé"
+ },
+ {
+  "lecon": "usul-al-fiqh/lessons/010-ijtihad",
+  "debut": "كل ما نزل بمسلم ففيه حكم لازم او علي سبيل الحق فيه دلاله موج",
+  "etat": "PROCHE",
+  "raison": "vérifié à la main le 9/12 : coquille, note de l'éditeur ou note de bas de page dans la copie Shamela ; le cours suit le texte imprimé"
+ }
+]
