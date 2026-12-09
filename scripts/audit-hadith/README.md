@@ -34,6 +34,8 @@ python3 iifa.py lit 9 ["التأمين التجاري"]  # texte entier, ou les 
 python3 shamela_local.py compte 10906 1673         # pages sur le disque / dans l'index
 python3 shamela_local.py page 21713 3 460          # texte d'une page imprimée (tome, page)
 python3 shamela_local.py cherche 22649 "بجاه"      # pages qui contiennent le motif
+python3 check_sources.py ../../src/lib/data/courses   # citations hors corpus vérifiées à leur page (Siyar, Fatḥ…)
+python3 check_sources.py <cours> --voir                # avec le passage le plus proche dans le livre
 
 # Livres de référence hors corpus (turath.io = numéros de shamela.ws)
 python3 turath.py cherche "إن هذا العلم دين" muslim   # dans un livre (alias ou numéro)

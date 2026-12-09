@@ -2,7 +2,7 @@ import java.lang.reflect.*;
 import java.nio.file.*;
 import java.util.*;
 import java.io.*;
-// Usage : ShGet <index> ; lit sur stdin des lignes « count <book> » ou « get <book>-<page> »
+// Usage : ShGet <index> ; lit sur stdin des lignes « count <livre> », « dump <livre> » ou « get <livre>-<id page> »
 public class ShGet {
   static Object inv(Object o, String m, Object... args) throws Exception {
     Class<?> c = (o instanceof Class) ? (Class<?>) o : o.getClass();
@@ -27,6 +27,22 @@ public class ShGet {
       if (p[0].equals("count")) {
         Object q = tq.newInstance(term.newInstance("book_key", p[1]));
         out.println("COUNT\t" + p[1] + "\t" + inv(searcher, "count", q));
+      } else if (p[0].equals("dump")) {
+        Object q = tq.newInstance(term.newInstance("book_key", p[1]));
+        int total = (Integer) inv(searcher, "count", q);
+        if (total == 0) { out.println("DUMP\t" + p[1] + "\t0"); continue; }
+        Object td = inv(searcher, "search", q, total);
+        Object[] sd = (Object[]) td.getClass().getField("scoreDocs").get(td);
+        int[] docs = new int[sd.length];
+        for (int k = 0; k < sd.length; k++) docs[k] = (Integer) sd[k].getClass().getField("doc").get(sd[k]);
+        java.util.Arrays.sort(docs);
+        for (int doc : docs) {
+          Object d = inv(sf, "document", doc);
+          Object id = inv(d, "get", "id"), body = inv(d, "get", "body"), foot = inv(d, "get", "foot");
+          out.println("PAGE\t" + id + "\t" + String.valueOf(body).replace('\n', ' ').replace('\r', ' ').replace('\t', ' ')
+            + "\tFOOT\t" + String.valueOf(foot).replace('\n', ' ').replace('\r', ' ').replace('\t', ' '));
+        }
+        out.println("DUMP\t" + p[1] + "\t" + docs.length);
       } else if (p[0].equals("get")) {
         Object q = tq.newInstance(term.newInstance("id", p[1]));
         Object td = inv(searcher, "search", q, 50);
