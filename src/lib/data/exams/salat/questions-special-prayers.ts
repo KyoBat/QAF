@@ -12,6 +12,13 @@
  * - Tarawih et prières de nuit : 3 questions
  * 
  * Total : 30 questions
+ *
+ * Revu le 10 décembre 2026 sur la version malikite sourcée des leçons 019 à 027 :
+ * celui qui entre pendant le prêche s'assoit sans prier ; pas de prière sur l'absent ;
+ * l'imam au milieu de l'homme et aux épaules de la femme ; sept takbīr, takbīr d'entrée
+ * compris, puis cinq ; manteau retourné après la prière et les prêches ; trente-six
+ * rak'as et le Witr choisis par Mālik ; Witr non refait. Sources vagues remplacées
+ * par le numéro d'Al-Muwaṭṭa' ou le tome et la page.
  */
 
 import { ExamQuestion } from '../types';
@@ -93,21 +100,21 @@ export const jumuaQuestions: ExamQuestion[] = [
   {
     id: 'salat-juma-004',
     question: {
-      fr: 'Que doit faire celui qui arrive pendant la khutbah du vendredi ?',
-      ar: 'ماذا يفعل من دخل أثناء خطبة الجمعة؟',
-      en: 'What should one do when arriving during the Friday khutbah?',
+      fr: 'Selon Mālik, que fait celui qui arrive à la mosquée pendant la khutbah du vendredi ?',
+      ar: 'ماذا يفعل عند مالك من دخل المسجد والإمام يخطب يوم الجمعة؟',
+      en: 'According to Mālik, what does someone do who arrives at the mosque during the Friday khutbah?',
     },
     options: [
-      { id: 'a', text: { fr: 'S\'asseoir directement et écouter', ar: 'يجلس مباشرة ويستمع', en: 'Sit directly and listen' } },
+      { id: 'a', text: { fr: 'Il prie deux rak\'at légères, puis s\'assoit', ar: 'يصلي ركعتين خفيفتين ثم يجلس', en: 'He prays two light rak\'at, then sits' } },
       { id: 'b', text: { fr: 'Saluer les gens autour de lui', ar: 'يسلم على من حوله', en: 'Greet people around him' } },
       { id: 'c', text: { fr: 'Attendre dehors que la khutbah finisse', ar: 'ينتظر خارجاً حتى تنتهي الخطبة', en: 'Wait outside until khutbah ends' } },
-      { id: 'd', text: { fr: 'Prier deux rakaat légères (tahiyyat al-masjid) puis s\'asseoir', ar: 'يصلي ركعتين خفيفتين (تحية المسجد) ثم يجلس', en: 'Pray two light rakaat (tahiyyat al-masjid) then sit' } },
+      { id: 'd', text: { fr: 'Il s\'assoit sans prier et écoute', ar: 'يجلس ولا يركع، وينصت', en: 'He sits without praying and listens' } },
     ],
     correctAnswer: 3,
     explanation: {
-      fr: '« Ô Sulayk, lève-toi, prie deux rak\'at et fais-les courtes » ; puis : quand l\'un de vous vient le vendredi pendant que l\'imam prêche, qu\'il prie deux rak\'at courtes (Muslim 875).',
-      ar: 'قال النبي ﷺ: « يَا سُلَيْكُ قُمْ فَارْكَعْ رَكْعَتَيْنِ وَتَجَوَّزْ فِيهِمَا » (مسلم 875).',
-      en: '"O Sulayk, get up, pray two rak\'as and keep them short"; then: when one of you comes on Friday while the imam is preaching, let him pray two short rak\'as (Muslim 875).',
+      fr: 'Mālik : « Celui qui entre après que l\'imam est sorti s\'assoit et ne prie pas » (al-Mudawwana, t. 1, p. 229). Leur fondement : au temps de \'Umar, on priait jusqu\'à ce qu\'il sorte, et Ibn Shihāb dit : « La sortie de l\'imam interrompt la prière, et sa parole interrompt la parole » (Al-Muwaṭṭa\' 5, 7). Ibn \'Abd al-Barr cite le hadith de Sulayk (Muslim 875), puis rapporte que Mālik tient que celui qui vient pendant le prêche s\'assoit sans prier, à cause de ce que dit Ibn Shihāb, une pratique répandue au temps de \'Umar (Ibn \'Abd al-Barr, al-Istidhkār, t. 2, p. 24).',
+      ar: 'قال مالك: وَمَنْ دَخَلَ بَعْدَمَا خَرَجَ الْإِمَامُ فَلْيَجْلِسْ وَلَا يَرْكَعْ (المدونة، ج 1 ص 229). وأصله ما كانوا عليه زمن عمر، قال ابن شهاب: « فَخُرُوجُ الإِمَامِ يَقْطَعُ الصَّلاَةَ وَكَلاَمُهُ يَقْطَعُ الْكَلاَمَ » (الموطأ 5، 7). وذكر ابن عبد البر حديث سليك (مسلم 875)، ثم قال: فذهب مالك وأبو حنيفة وأصحابهما والثوري والليث بن سعد إلى أن من جاء يوم الجمعة والإمام يخطب ودخل المسجد أن يجلس ولا يركع لحديث ابن شهاب هذا وهو سنة وعمل مستفيض في زمن عمر وغيره (ابن عبد البر، الاستذكار، ج 2 ص 24).',
+      en: 'Mālik: "Whoever enters after the imam has come out sits and does not pray" (al-Mudawwana, vol. 1, p. 229). Their basis: in the time of \'Umar people prayed until he came out, and Ibn Shihāb said: "The imam\'s coming out ends the prayer, and his speaking ends the talk" (Al-Muwaṭṭa\' 5, 7). Ibn \'Abd al-Barr cites the hadith of Sulayk (Muslim 875), then reports that Mālik holds that whoever comes during the sermon sits without praying, because of what Ibn Shihāb said, a widespread practice in the time of \'Umar (Ibn \'Abd al-Barr, al-Istidhkār, vol. 2, p. 24).',
     },
     points: 3,
     difficulty: 'medium',
@@ -128,9 +135,9 @@ export const jumuaQuestions: ExamQuestion[] = [
     ],
     correctAnswer: 1,
     explanation: {
-      fr: '« Si tu dis à ton compagnon, le vendredi, « Tais-toi » pendant que l\'imam prêche, tu as parlé pour rien » (al-Bukhārī 934). Sous \'Umar, plus personne ne parlait quand il se levait pour prêcher (Al-Muwaṭṭa\', livre du vendredi).',
-      ar: 'قال النبي ﷺ: « إِذَا قُلْتَ لِصَاحِبِكَ يَوْمَ الْجُمُعَةِ أَنْصِتْ وَالإِمَامُ يَخْطُبُ فَقَدْ لَغَوْتَ » (البخاري 934).',
-      en: '"If you say to your companion on Friday \'Be quiet\' while the imam is preaching, you have spoken idly" (al-Bukhārī 934). Under \'Umar, no one spoke once he rose to preach (Al-Muwaṭṭa\', book of Friday).',
+      fr: '« Si tu dis à ton compagnon, le vendredi, « Tais-toi » pendant que l\'imam prêche, tu as parlé pour rien » (al-Bukhārī 934). Sous \'Umar, plus personne ne parlait quand il se levait pour prêcher (Al-Muwaṭṭa\' 5, 7). Mālik : le silence est obligatoire pour celui qui n\'entend pas l\'imam comme pour celui qui l\'entend (al-Mudawwana, t. 1, p. 230).',
+      ar: 'قال النبي ﷺ: « إِذَا قُلْتَ لِصَاحِبِكَ يَوْمَ الْجُمُعَةِ أَنْصِتْ وَالإِمَامُ يَخْطُبُ فَقَدْ لَغَوْتَ » (البخاري 934). وقال مالك: وَيَجِبُ عَلَى مَنْ لَمْ يَسْمَعْ الْإِمَامَ مِنْ الْإِنْصَاتِ مِثْلُ مَا يَجِبُ عَلَى مَنْ يَسْمَعُهُ (المدونة، ج 1 ص 230).',
+      en: '"If you say to your companion on Friday \'Be quiet\' while the imam is preaching, you have spoken idly" (al-Bukhārī 934). Under \'Umar, no one spoke once he rose to preach (Al-Muwaṭṭa\' 5, 7). Mālik: silence is obligatory for one who does not hear the imam just as for one who hears him (al-Mudawwana, vol. 1, p. 230).',
     },
     points: 2,
     difficulty: 'easy',
@@ -181,9 +188,9 @@ export const janazaQuestions: ExamQuestion[] = [
     ],
     correctAnswer: 2,
     explanation: {
-      fr: 'Il annonça la mort d\'an-Najāshī, sortit à l\'esplanade et dit quatre takbīr (al-Bukhārī 1245 ; Al-Muwaṭṭa\' 16, 14). Abū Hurayra : après le takbīr, il louait Allah, priait sur Son Prophète, puis invoquait pour le défunt (Al-Muwaṭṭa\', livre des funérailles) ; Ibn \'Umar n\'y récitait pas (Al-Muwaṭṭa\' 16, 19).',
-      ar: 'نعى النبي ﷺ النجاشي فخرج إلى المصلى « فَصَفَّ بِهِمْ وَكَبَّرَ أَرْبَعًا » (البخاري 1245؛ الموطأ 16، 14)، وكان أبو هريرة يكبر ويحمد الله ويصلي على نبيه ثم يدعو للميت (الموطأ، كتاب الجنائز)، وكان ابن عمر لا يقرأ في الصلاة على الجنازة (الموطأ 16، 19).',
-      en: 'He announced the death of an-Najāshī, went to the prayer ground and said four takbīrs (al-Bukhārī 1245; Al-Muwaṭṭa\' 16, 14). Abū Hurayra: after the takbīr he praised Allah, prayed on His Prophet, then supplicated for the deceased (Al-Muwaṭṭa\', book of funerals); Ibn \'Umar did not recite in it (Al-Muwaṭṭa\' 16, 19).',
+      fr: 'Il annonça la mort d\'an-Najāshī, sortit à l\'esplanade et dit quatre takbīr (al-Bukhārī 1245 ; Al-Muwaṭṭa\' 16, 14). Abū Hurayra : après le takbīr, il louait Allah, priait sur Son Prophète, puis invoquait pour le défunt (Al-Muwaṭṭa\' 16, 17) ; Ibn \'Umar n\'y récitait pas (Al-Muwaṭṭa\' 16, 19).',
+      ar: 'نعى النبي ﷺ النجاشي فخرج إلى المصلى « فَصَفَّ بِهِمْ وَكَبَّرَ أَرْبَعًا » (البخاري 1245؛ الموطأ 16، 14)، وكان أبو هريرة يكبر ويحمد الله ويصلي على نبيه ثم يدعو للميت (الموطأ 16، 17)، وكان ابن عمر لا يقرأ في الصلاة على الجنازة (الموطأ 16، 19).',
+      en: 'He announced the death of an-Najāshī, went to the prayer ground and said four takbīrs (al-Bukhārī 1245; Al-Muwaṭṭa\' 16, 14). Abū Hurayra: after the takbīr he praised Allah, prayed on His Prophet, then supplicated for the deceased (Al-Muwaṭṭa\' 16, 17); Ibn \'Umar did not recite in it (Al-Muwaṭṭa\' 16, 19).',
     },
     points: 2,
     difficulty: 'easy',
@@ -227,9 +234,9 @@ export const janazaQuestions: ExamQuestion[] = [
     ],
     correctAnswer: 3,
     explanation: {
-      fr: 'Samura ibn Jundab : « J\'ai prié derrière le Prophète ﷺ sur une femme morte en couches : il se tint à son milieu » (al-Bukhārī 1332).',
-      ar: 'قال سمرة بن جندب: صليت وراء النبي ﷺ على امرأة ماتت في نفاسها فقام عليها وسطها (البخاري 1332).',
-      en: 'Samura ibn Jundab: "I prayed behind the Prophet ﷺ over a woman who died in childbirth: he stood at her middle" (al-Bukhārī 1332).',
+      fr: 'Samura ibn Jundab : « J\'ai prié derrière le Prophète ﷺ sur une femme morte en couches : il se tint à son milieu » (al-Bukhārī 1332). Dans l\'école, on pratique ce que dit Ibn Abī Zayd : « L\'imam se tient, pour l\'homme, au niveau de son milieu, et pour la femme, au niveau de ses épaules » (Risāla d\'Ibn Abī Zayd, p. 55).',
+      ar: 'قال سمرة بن جندب: صليت وراء النبي ﷺ على امرأة ماتت في نفاسها فقام عليها وسطها (البخاري 1332). والعمل في المذهب على قول ابن أبي زيد: ويقف الإمام في الرجل عند وسطه وفي المرأة عند منكبيها (رسالة ابن أبي زيد، ص 55).',
+      en: 'Samura ibn Jundab: "I prayed behind the Prophet ﷺ over a woman who died in childbirth: he stood at her middle" (al-Bukhārī 1332). In the school, the practice follows Ibn Abī Zayd: "The imam stands, for a man, at the level of his middle, and for a woman, at the level of her shoulders" (Risāla of Ibn Abī Zayd, p. 55).',
     },
     points: 3,
     difficulty: 'medium',
@@ -238,21 +245,21 @@ export const janazaQuestions: ExamQuestion[] = [
   {
     id: 'salat-janaza-005',
     question: {
-      fr: 'Peut-on prier la salat al-janaza sur un absent (salat al-gha\'ib) ?',
-      ar: 'هل يجوز الصلاة على الغائب؟',
-      en: 'Can one pray funeral prayer for an absent person (salat al-gha\'ib)?',
+      fr: 'Dans l\'école de Mālik, prie-t-on la prière funéraire sur un mort absent (ṣalāt al-ghā\'ib) ?',
+      ar: 'هل يُصلّى في مذهب مالك على الميت الغائب؟',
+      en: 'In Mālik\'s school, is the funeral prayer performed over an absent deceased (salat al-gha\'ib)?',
     },
     options: [
-      { id: 'a', text: { fr: 'Non, ce n\'est pas permis', ar: 'لا، غير جائز', en: 'No, it is not permitted' } },
-      { id: 'b', text: { fr: 'Oui, c\'est permis selon plusieurs savants, comme le fit le Prophète pour le Négus', ar: 'نعم، جائز عند كثير من العلماء، كما فعل النبي للنجاشي', en: 'Yes, permitted according to many scholars, as the Prophet did for the Negus' } },
-      { id: 'c', text: { fr: 'Seulement pour les prophètes', ar: 'للأنبياء فقط', en: 'Only for prophets' } },
-      { id: 'd', text: { fr: 'Seulement pour les savants', ar: 'للعلماء فقط', en: 'Only for scholars' } },
+      { id: 'a', text: { fr: 'Oui, sur tout musulman mort au loin', ar: 'نعم، على كل مسلم مات بعيدًا', en: 'Yes, over every Muslim who died far away' } },
+      { id: 'b', text: { fr: 'Non : la prière du Prophète ﷺ sur le Négus lui était propre, selon la plupart des savants', ar: 'لا، وصلاة النبي ﷺ على النجاشي خصوصية له عند أكثر أهل العلم', en: 'No: the Prophet\'s ﷺ prayer over the Negus was particular to him, according to most scholars' } },
+      { id: 'c', text: { fr: 'Seulement sur les savants', ar: 'على العلماء فقط', en: 'Only over scholars' } },
+      { id: 'd', text: { fr: 'Seulement le vendredi', ar: 'يوم الجمعة فقط', en: 'Only on Friday' } },
     ],
     correctAnswer: 1,
     explanation: {
-      fr: 'Le Prophète ﷺ annonça la mort d\'an-Najāshī le jour même où il mourut en Abyssinie, sortit à l\'esplanade, aligna les gens et dit quatre takbīr (al-Bukhārī 1245).',
-      ar: 'نعى النبي ﷺ النجاشي في اليوم الذي مات فيه، « خَرَجَ إِلَى الْمُصَلَّى، فَصَفَّ بِهِمْ وَكَبَّرَ أَرْبَعًا » (البخاري 1245).',
-      en: 'The Prophet ﷺ announced the death of an-Najāshī on the very day he died in Abyssinia, went to the prayer ground, lined up the people and said four takbīrs (al-Bukhārī 1245).',
+      fr: 'Le Prophète ﷺ annonça la mort d\'an-Najāshī le jour même, sortit à l\'esplanade, aligna les gens et dit quatre takbīr (al-Bukhārī 1245). Ibn \'Abd al-Barr : « On y trouve la prière sur l\'absent ; et la plupart des savants disent que c\'était une particularité du Prophète ﷺ » (Ibn \'Abd al-Barr, al-Istidhkār, t. 3, p. 27) ; al-Bājī : « On n\'a pas retenu que le Prophète ﷺ ait prié sur un autre que lui parmi ceux qui étaient absents » (al-Bājī, al-Muntaqā, t. 2, p. 13). On invoque donc pour lui.',
+      ar: 'نعى النبي ﷺ النجاشي في اليوم الذي مات فيه، وخرج إلى المصلى فصفّ بهم وكبّر أربعا (البخاري 1245). قال ابن عبد البر: وَفِيهِ الصَّلَاةُ عَلَى الْغَائِبِ وَأَكْثَرُ أَهْلِ الْعِلْمِ يَقُولُونَ إِنَّ ذَلِكَ خُصُوصٌ لِلنَّبِيِّ ﷺ (ابن عبد البر، الاستذكار، ج 3 ص 27)، وقال الباجي: وَلَمْ يُحْفَظْ أَنَّ النَّبِيَّ ﷺ صَلَّى عَلَى غَيْرِهِ مِمَّنْ غَابَ عَنْهُ (المنتقى للباجي، ج 2 ص 13). فيُدعى له.',
+      en: 'The Prophet ﷺ announced the death of an-Najāshī on the very day, went out to the prayer ground, lined the people up and said four takbīrs (al-Bukhārī 1245). Ibn \'Abd al-Barr: "In it is the prayer over the absent; and most scholars say it was particular to the Prophet ﷺ" (Ibn \'Abd al-Barr, al-Istidhkār, vol. 3, p. 27); al-Bājī: "It is not recorded that the Prophet ﷺ prayed over anyone else among those who were absent" (al-Bājī, al-Muntaqā, vol. 2, p. 13). One therefore supplicates for him.',
     },
     points: 3,
     difficulty: 'medium',
@@ -268,21 +275,21 @@ export const eidQuestions: ExamQuestion[] = [
   {
     id: 'salat-eid-001',
     question: {
-      fr: 'Combien de takbirat supplémentaires y a-t-il dans chaque rakat de la prière de l\'Aïd ?',
-      ar: 'كم عدد التكبيرات الزائدة في كل ركعة من صلاة العيد؟',
-      en: 'How many extra takbirat are there in each rakat of Eid prayer?',
+      fr: 'Combien de takbīr dit-on avant la récitation dans les deux rak\'at de la prière de l\'Aïd ?',
+      ar: 'كم تكبيرة يكبّر قبل القراءة في ركعتي صلاة العيد؟',
+      en: 'How many takbīrs are said before the recitation in the two rak\'at of the Eid prayer?',
     },
     options: [
-      { id: 'a', text: { fr: '7 dans la première rak\'a avant la récitation, 5 dans la seconde avant la récitation', ar: 'سبع في الأولى قبل القراءة، وخمس في الثانية قبل القراءة', en: '7 in the first rak\'a before recitation, 5 in the second before recitation' } },
-      { id: 'b', text: { fr: '3 dans la première, 3 dans la deuxième', ar: '3 في الأولى، 3 في الثانية', en: '3 in the first, 3 in the second' } },
-      { id: 'c', text: { fr: '5 dans la première, 7 dans la deuxième', ar: '5 في الأولى، 7 في الثانية', en: '5 in the first, 7 in the second' } },
-      { id: 'd', text: { fr: 'Pas de takbirat supplémentaires', ar: 'لا تكبيرات زائدة', en: 'No extra takbirat' } },
+      { id: 'a', text: { fr: 'Sept dans la première, takbīr d\'entrée compris ; cinq dans la seconde, sans le takbīr du relèvement', ar: 'سبع في الأولى بتكبيرة الإحرام، وخمس في الثانية دون تكبيرة القيام', en: 'Seven in the first, including the opening takbīr; five in the second, not counting the takbīr of rising' } },
+      { id: 'b', text: { fr: 'Trois dans chacune', ar: 'ثلاث في كل ركعة', en: 'Three in each' } },
+      { id: 'c', text: { fr: 'Cinq dans la première, sept dans la seconde', ar: 'خمس في الأولى وسبع في الثانية', en: 'Five in the first, seven in the second' } },
+      { id: 'd', text: { fr: 'Aucun takbīr en plus de ceux des autres prières', ar: 'لا تكبير زائد على سائر الصلوات', en: 'No takbīr beyond those of other prayers' } },
     ],
     correctAnswer: 0,
     explanation: {
-      fr: 'Nāfi\' : « J\'ai assisté au Aḍḥā et au Fitr avec Abū Hurayra : il dit sept takbīr dans la première rak\'a avant la récitation, et cinq dans la seconde avant la récitation. » Mālik : c\'est la pratique chez nous (Al-Muwaṭṭa\', livre des deux fêtes).',
-      ar: 'قال نافع: شهدت الأضحى والفطر مع أبي هريرة فكبر في الركعة الأولى سبع تكبيرات قبل القراءة، وفي الآخرة خمس تكبيرات قبل القراءة، وقال مالك: وهو الأمر عندنا (الموطأ، كتاب العيدين).',
-      en: 'Nāfi\': "I attended the Aḍḥā and the Fitr with Abū Hurayra: he said seven takbīrs in the first rak\'a before recitation, and five in the second before recitation." Mālik: that is the practice with us (Al-Muwaṭṭa\', book of the two \'Eids).',
+      fr: 'Nāfi\' : « J\'ai assisté au Aḍḥā et au Fitr avec Abū Hurayra : il dit sept takbīr dans la première rak\'a avant la récitation, et cinq dans la seconde avant la récitation. » Mālik : c\'est la pratique chez nous (Al-Muwaṭṭa\' 10, 9). Ibn Abī Zayd précise : sept dans la première, « en y comptant le takbīr d\'entrée », et cinq dans la seconde, « sans y compter le takbīr du relèvement » (Risāla d\'Ibn Abī Zayd, p. 49).',
+      ar: 'قال نافع: شهدت الأضحى والفطر مع أبي هريرة فكبّر في الركعة الأولى سبع تكبيرات قبل القراءة، وفي الآخرة خمس تكبيرات قبل القراءة، قال مالك: وهو الأمر عندنا (الموطأ 10، 9). وقال ابن أبي زيد: ويكبر في الأولى سبعا قبل القراءة يعد فيها تكبيرة الإحرام وفي الثانية خمس تكبيرات لا يعد فيها تكبيرة القيام (رسالة ابن أبي زيد، ص 49).',
+      en: 'Nāfi\': "I attended the Aḍḥā and the Fitr with Abū Hurayra: he said seven takbīrs in the first rak\'a before the recitation, and five in the second before the recitation." Mālik: that is the practice among us (Al-Muwaṭṭa\' 10, 9). Ibn Abī Zayd specifies: seven in the first, "counting the opening takbīr among them", and five in the second, "not counting the takbīr of rising" (Risāla of Ibn Abī Zayd, p. 49).',
     },
     points: 3,
     difficulty: 'medium',
@@ -466,21 +473,21 @@ export const istisqaQuestions: ExamQuestion[] = [
   {
     id: 'salat-istisqa-002',
     question: {
-      fr: 'Que fait l\'imam avec son manteau (rida\') pendant la prière d\'Istisqa\' ?',
-      ar: 'ماذا يفعل الإمام بردائه في صلاة الاستسقاء؟',
-      en: 'What does the imam do with his cloak (rida\') during Istisqa\' prayer?',
+      fr: 'Que fait l\'imam avec son manteau (rida\') lors de l\'Istisqa\' ?',
+      ar: 'ماذا يفعل الإمام بردائه في الاستسقاء؟',
+      en: 'What does the imam do with his cloak (rida\') during the Istisqa\'?',
     },
     options: [
       { id: 'a', text: { fr: 'Il le retire', ar: 'يخلعه', en: 'He removes it' } },
-      { id: 'b', text: { fr: 'Il le retourne en se tournant vers la qibla', ar: 'يقلب رداءه حين يستقبل القبلة', en: 'He turns it inside out as he faces the qibla' } },
+      { id: 'b', text: { fr: 'Après la prière et les deux prêches, face à la qibla, il le retourne : la droite sur la gauche', ar: 'بعد الصلاة والخطبتين يستقبل القبلة ويحوّله: ما على يمينه على شماله', en: 'After the prayer and the two sermons, facing the qibla, he turns it around: right onto left' } },
       { id: 'c', text: { fr: 'Il le donne aux pauvres', ar: 'يعطيه للفقراء', en: 'He gives it to the poor' } },
       { id: 'd', text: { fr: 'Il le mouille', ar: 'يبلله', en: 'He wets it' } },
     ],
     correctAnswer: 1,
     explanation: {
-      fr: '« …il se tourna vers la qibla, retourna son manteau et pria deux rak\'at » (al-Bukhārī 1012) ; il tourna le dos aux gens, se tourna vers la qibla et invoqua (al-Bukhārī 1025). Le hadith ne donne pas la raison du geste.',
-      ar: 'قال عبد الله بن زيد: « فَاسْتَقْبَلَ الْقِبْلَةَ، وَقَلَبَ رِدَاءَهُ » (البخاري 1012)، وحوّل إلى الناس ظهره واستقبل القبلة يدعو (البخاري 1025).',
-      en: '"…he faced the qibla, turned his cloak and prayed two rak\'as" (al-Bukhārī 1012); he turned his back to the people, faced the qibla and supplicated (al-Bukhārī 1025). The hadith does not give the reason for the gesture.',
+      fr: '« …il se tourna vers la qibla, retourna son manteau et pria deux rak\'at » (al-Bukhārī 1012). Dans l\'école de Mālik, l\'imam prie d\'abord deux rak\'at, puis fait deux prêches ; ensuite il fait face à la qibla et retourne son manteau : « Il met ce qui est sur sa droite sur sa gauche, et ce qui est sur sa gauche sur sa droite […] ; il ne le renverse pas en mettant le bas en haut et le haut en bas » (al-Mudawwana, t. 1, p. 244 ; Ibn \'Abd al-Barr, al-Kāfī, t. 1, p. 268). Les gens retournent les leurs, assis (al-Mudawwana, t. 1, p. 244).',
+      ar: 'قال عبد الله بن زيد: « فَاسْتَقْبَلَ الْقِبْلَةَ، وَقَلَبَ رِدَاءَهُ، وَصَلَّى رَكْعَتَيْنِ » (البخاري 1012). وفي مذهب مالك يصلي الإمام ركعتين ثم يخطب خطبتين، ثم يستقبل القبلة ويحوّل رداءه، قال مالك: يَجْعَلُ الَّذِي عَلَى يَمِينِهِ عَلَى شِمَالِهِ وَاَلَّذِي عَلَى شِمَالِهِ عَلَى يَمِينِهِ حِينَ يَسْتَقْبِلُ الْقِبْلَةَ، وَلَا يَقْلِبْهُ فَيَجْعَلْ الْأَسْفَلَ الْأَعْلَى وَالْأَعْلَى الْأَسْفَلَ (المدونة، ج 1 ص 244؛ ابن عبد البر، الكافي، ج 1 ص 268)؛ وَيُحَوِّلُ الْقَوْمُ أَرْدِيَتَهُمْ وَهُمْ جُلُوسٌ (المدونة، ج 1 ص 244).',
+      en: '"…he faced the qibla, turned his cloak and prayed two rak\'as" (al-Bukhārī 1012). In Mālik\'s school the imam first prays two rak\'as, then gives two sermons; then he faces the qibla and turns his cloak around: "He puts what is on his right onto his left, and what is on his left onto his right […]; he does not turn it upside down, putting the bottom at the top and the top at the bottom" (al-Mudawwana, vol. 1, p. 244; Ibn \'Abd al-Barr, al-Kāfī, vol. 1, p. 268). The people turn theirs around, seated (al-Mudawwana, vol. 1, p. 244).',
     },
     points: 3,
     difficulty: 'medium',
@@ -600,9 +607,9 @@ export const musafirQuestions: ExamQuestion[] = [
     ],
     correctAnswer: 0,
     explanation: {
-      fr: 'Sa\'īd ibn al-Musayyib : « Le voyageur qui décide de séjourner quatre nuits complète la prière » ; Mālik : c\'est ce que je préfère de ce que j\'ai entendu (Al-Muwaṭṭa\', livre de la prière en voyage).',
-      ar: 'قال سعيد بن المسيب: من أجمع إقامة أربع ليال وهو مسافر أتم الصلاة، قال مالك: وذلك أحب ما سمعت إلي (الموطأ، كتاب قصر الصلاة في السفر).',
-      en: 'Sa\'īd ibn al-Musayyib: "The traveller who decides to stay four nights completes the prayer"; Mālik: that is what I prefer of what I have heard (Al-Muwaṭṭa\', book of shortening the prayer when travelling).',
+      fr: 'Sa\'īd ibn al-Musayyib : « Le voyageur qui décide de séjourner quatre nuits complète la prière » ; Mālik : c\'est ce que je préfère de ce que j\'ai entendu (Al-Muwaṭṭa\' 9, 20). Ibn Abī Zayd : « Si le voyageur a l\'intention de séjourner quatre jours en un lieu, ou le temps d\'y prier vingt prières, il prie en entier » (Risāla d\'Ibn Abī Zayd, p. 46).',
+      ar: 'قال سعيد بن المسيب: من أجمع إقامة أربع ليال وهو مسافر أتم الصلاة، قال مالك: وذلك أحب ما سمعت إلي (الموطأ 9، 20). وقال ابن أبي زيد: وإن نوى المسافر إقامة أربعة أيام بموضع أو ما يصلي فيه عشرين صلاة أتم الصلاة حتى يظعن من مكانه ذلك (رسالة ابن أبي زيد، ص 46).',
+      en: 'Sa\'īd ibn al-Musayyib: "The traveller who decides to stay four nights completes the prayer"; Mālik: that is what I prefer of what I have heard (Al-Muwaṭṭa\' 9, 20). Ibn Abī Zayd: "If the traveller intends to stay four days in a place, or long enough to pray twenty prayers there, he prays in full" (Risāla of Ibn Abī Zayd, p. 46).',
     },
     points: 4,
     difficulty: 'hard',
@@ -630,9 +637,9 @@ export const maridQuestions: ExamQuestion[] = [
     ],
     correctAnswer: 2,
     explanation: {
-      fr: '« Prie debout ; si tu ne peux pas, assis ; si tu ne peux pas, sur le côté » (al-Bukhārī 1117). « Craignez Allah, donc autant que vous pouvez » [At-Taghabun : 16].',
-      ar: 'قال النبي ﷺ: « صَلِّ قَائِمًا، فَإِنْ لَمْ تَسْتَطِعْ فَقَاعِدًا، فَإِنْ لَمْ تَسْتَطِعْ فَعَلَى جَنْبٍ » (البخاري 1117)، ﴿ فَاتَّقُوا اللَّهَ مَا اسْتَطَعْتُمْ ﴾ [التغابن: 16].',
-      en: '"Pray standing; if you cannot, sitting; if you cannot, on your side" (al-Bukhārī 1117). "So fear Allah as much as you are able" [At-Taghabun : 16].',
+      fr: '« Prie debout ; si tu ne peux pas, assis ; si tu ne peux pas, sur le côté » (al-Bukhārī 1117). « Craignez Allah, donc autant que vous pouvez » [At-Taghabun : 16]. Ibn Abī Zayd : s\'il ne peut se tenir debout, il prie assis en tailleur s\'il le peut ; s\'il ne peut se prosterner, il fait des signes, sa prosternation plus basse que son inclinaison ; sinon sur le côté droit, sinon sur le dos (Risāla d\'Ibn Abī Zayd, p. 42).',
+      ar: 'قال النبي ﷺ: « صَلِّ قَائِمًا، فَإِنْ لَمْ تَسْتَطِعْ فَقَاعِدًا، فَإِنْ لَمْ تَسْتَطِعْ فَعَلَى جَنْبٍ » (البخاري 1117)، ﴿ فَاتَّقُوا اللَّهَ مَا اسْتَطَعْتُمْ ﴾ [التغابن: 16]. وقال ابن أبي زيد: وصلاة المريض إن لم يقدر على القيام صلى جالسا إن قدر على التربع وإلا فبقدر طاقته وإن لم يقدر على السجود فليومىء بالركوع والسجود ويكون سجوده أخفض من ركوعه وإن لم يقدر صلى على جنبه الأيمن إيماء وإن لم يقدر إلا على ظهره فعل ذلك (رسالة ابن أبي زيد، ص 42).',
+      en: '"Pray standing; if you cannot, sitting; if you cannot, on your side" (al-Bukhārī 1117). "So fear Allah as much as you are able" [At-Taghabun : 16]. Ibn Abī Zayd: if he cannot stand, he prays seated cross-legged if he can; if he cannot prostrate, he makes signs, his prostration lower than his bowing; otherwise on his right side, otherwise on his back (Risāla of Ibn Abī Zayd, p. 42).',
     },
     points: 2,
     difficulty: 'easy',
@@ -676,9 +683,9 @@ export const maridQuestions: ExamQuestion[] = [
     ],
     correctAnswer: 1,
     explanation: {
-      fr: 'La maladie ne fait pas tomber la prière : elle se prie selon la capacité (al-Bukhārī 1117 ; At-Taghabun 16). La plume n\'est levée que du dormeur, de l\'enfant et de celui qui a perdu la raison (at-Tirmidhī 1423).',
-      ar: 'لا يسقط المرض الصلاة، بل تُصلى بحسب القدرة (البخاري 1117؛ التغابن 16)، ولا يُرفع القلم إلا عن النائم والصبي والمجنون (الترمذي 1423).',
-      en: 'Illness does not remove the prayer: it is prayed according to ability (al-Bukhārī 1117; At-Taghabun 16). The pen is lifted only from the sleeper, the child and one who has lost his reason (at-Tirmidhī 1423).',
+      fr: 'La maladie ne fait pas tomber la prière : elle se prie selon la capacité (al-Bukhārī 1117 ; At-Taghabun 16). La plume n\'est levée que du dormeur, de l\'enfant et de celui qui a perdu la raison (at-Tirmidhī 1423). Ibn Abī Zayd : « Il ne retarde pas la prière tant qu\'il a sa raison, et qu\'il la prie selon ce qu\'il peut » (Risāla d\'Ibn Abī Zayd, p. 42).',
+      ar: 'لا يسقط المرض الصلاة، بل تُصلى بحسب القدرة (البخاري 1117؛ التغابن 16)، ولا يُرفع القلم إلا عن النائم والصبي والمجنون (الترمذي 1423). وقال ابن أبي زيد: ولا يؤخر الصلاة إذا كان في عقله وليصلها بقدر ما يطيق (رسالة ابن أبي زيد، ص 42).',
+      en: 'Illness does not remove the prayer: it is prayed according to ability (al-Bukhārī 1117; At-Taghabun 16). The pen is lifted only from the sleeper, the child and one who has lost his reason (at-Tirmidhī 1423). Ibn Abī Zayd: "He does not delay the prayer as long as he has his reason, and let him pray it as he is able" (Risāla of Ibn Abī Zayd, p. 42).',
     },
     points: 2,
     difficulty: 'easy',
@@ -706,9 +713,9 @@ export const tarawihQuestions: ExamQuestion[] = [
     ],
     correctAnswer: 2,
     explanation: {
-      fr: '\'Ā\'isha : il ne dépassait pas onze rak\'at, en Ramadan ni en dehors (al-Bukhārī 1147) ; as-Sā\'ib ibn Yazīd : \'Umar ordonna à Ubayy ibn Ka\'b et à Tamīm ad-Dārī de diriger les gens en onze rak\'at (Al-Muwaṭṭa\' 6, 4).',
-      ar: 'قالت عائشة: ما كان يزيد في رمضان ولا في غيره على إحدى عشرة ركعة (البخاري 1147)، وأمر عمر أبي بن كعب وتميما الداري أن يقوما للناس بإحدى عشرة ركعة (الموطأ 6، 4).',
-      en: '\'Ā\'isha: he did not exceed eleven rak\'as, in Ramadan or outside it (al-Bukhārī 1147); as-Sā\'ib ibn Yazīd: \'Umar ordered Ubayy ibn Ka\'b and Tamīm ad-Dārī to lead the people in eleven rak\'as (Al-Muwaṭṭa\' 6, 4).',
+      fr: '\'Ā\'isha : il ne dépassait pas onze rak\'at, en Ramadan ni en dehors (al-Bukhārī 1147) ; as-Sā\'ib ibn Yazīd : \'Umar ordonna à Ubayy ibn Ka\'b et à Tamīm ad-Dārī de diriger les gens en onze rak\'at (Al-Muwaṭṭa\' 6, 4). Le nombre est large : Mālik a choisi trente-six rak\'as et le Witr, la pratique des gens de Médine qu\'il refusa de voir diminuer (Ibn \'Abd al-Barr, al-Kāfī, t. 1, p. 256 ; al-Mudawwana, t. 1, p. 287).',
+      ar: 'قالت عائشة: ما كان يزيد في رمضان ولا في غيره على إحدى عشرة ركعة (البخاري 1147)، وأمر عمر أبي بن كعب وتميما الداري أن يقوما للناس بإحدى عشرة ركعة (الموطأ 6، 4). والأمر في العدد واسع، واختار مالك ستا وثلاثين ركعة والوتر، وهو قيام أهل المدينة الذي نهى الأمير أن ينقص منه (ابن عبد البر، الكافي، ج 1 ص 256؛ المدونة، ج 1 ص 287).',
+      en: '\'Ā\'isha: he did not exceed eleven rak\'as, in Ramadan or outside it (al-Bukhārī 1147); as-Sā\'ib ibn Yazīd: \'Umar ordered Ubayy ibn Ka\'b and Tamīm ad-Dārī to lead the people in eleven rak\'as (Al-Muwaṭṭa\' 6, 4). The number is broad: Mālik chose thirty-six rak\'as and the Witr, the practice of the people of Medina which he refused to see reduced (Ibn \'Abd al-Barr, al-Kāfī, vol. 1, p. 256; al-Mudawwana, vol. 1, p. 287).',
     },
     points: 3,
     difficulty: 'medium',
@@ -729,9 +736,9 @@ export const tarawihQuestions: ExamQuestion[] = [
     ],
     correctAnswer: 1,
     explanation: {
-      fr: '« Faites du Witr la dernière de vos prières de la nuit » (al-Bukhārī 998) ; Abū Hurayra reçut la recommandation de prier le Witr avant de dormir (al-Bukhārī 1981).',
-      ar: 'قال النبي ﷺ: اجعلوا آخر صلاتكم بالليل وترا (البخاري 998)، وأوصى أبا هريرة أن يوتر قبل أن ينام (البخاري 1981).',
-      en: '"Make Witr the last of your prayers at night" (al-Bukhārī 998); Abū Hurayra was advised to pray Witr before sleeping (al-Bukhārī 1981).',
+      fr: '« Faites du Witr la dernière de vos prières de la nuit » (al-Bukhārī 998) ; Abū Hurayra reçut la recommandation de prier le Witr avant de dormir (al-Bukhārī 1981). Ibn \'Abd al-Barr : « Son heure va d\'après la prière de l\'Isha jusqu\'à ce qu\'on prie l\'aube » (Ibn \'Abd al-Barr, al-Kāfī, t. 1, p. 255).',
+      ar: 'قال النبي ﷺ: اجعلوا آخر صلاتكم بالليل وترا (البخاري 998)، وأوصى أبا هريرة أن يوتر قبل أن ينام (البخاري 1981). وقال ابن عبد البر: ووقته من بعد صلاة العشاء إلى أن يصلي الصبح (ابن عبد البر، الكافي، ج 1 ص 255).',
+      en: '"Make Witr the last of your prayers at night" (al-Bukhārī 998); Abū Hurayra was advised to pray Witr before sleeping (al-Bukhārī 1981). Ibn \'Abd al-Barr: "Its time runs from after the \'Isha prayer until the dawn prayer is prayed" (Ibn \'Abd al-Barr, al-Kāfī, vol. 1, p. 255).',
     },
     points: 2,
     difficulty: 'easy',
@@ -740,21 +747,21 @@ export const tarawihQuestions: ExamQuestion[] = [
   {
     id: 'salat-tarawih-003',
     question: {
-      fr: 'Quel est le nombre minimal de rakaat pour le Witr ?',
-      ar: 'ما أقل عدد لركعات الوتر؟',
-      en: 'What is the minimum number of rakaat for Witr?',
+      fr: 'Celui qui a fait le Witr au début de la nuit, puis se réveille à la fin de la nuit : que fait-il ?',
+      ar: 'من أوتر أول الليل ثم استيقظ آخره، ماذا يفعل؟',
+      en: 'Someone who prayed Witr at the beginning of the night, then wakes up at the end of the night: what does he do?',
     },
     options: [
-      { id: 'a', text: { fr: '1 rakat', ar: 'ركعة واحدة', en: '1 rakat' } },
-      { id: 'b', text: { fr: '2 rakaat', ar: 'ركعتان', en: '2 rakaat' } },
-      { id: 'c', text: { fr: '3 rakaat', ar: '3 ركعات', en: '3 rakaat' } },
-      { id: 'd', text: { fr: '5 rakaat', ar: '5 ركعات', en: '5 rakaat' } },
+      { id: 'a', text: { fr: 'Il prie ce qu\'il veut deux par deux, et ne refait pas le Witr', ar: 'يتنفل ما شاء مثنى مثنى ولا يعيد الوتر', en: 'He prays what he wishes two by two, and does not repeat the Witr' } },
+      { id: 'b', text: { fr: 'Il refait le Witr à la fin de ses prières', ar: 'يعيد الوتر في آخر صلاته', en: 'He repeats the Witr at the end of his prayers' } },
+      { id: 'c', text: { fr: 'Il ne prie plus rien jusqu\'à l\'aube', ar: 'لا يصلي شيئا حتى الفجر', en: 'He prays nothing more until dawn' } },
+      { id: 'd', text: { fr: 'Il rattrape le Witr après la prière de l\'aube', ar: 'يقضي الوتر بعد صلاة الصبح', en: 'He makes up the Witr after the dawn prayer' } },
     ],
     correctAnswer: 0,
     explanation: {
-      fr: '« La prière de la nuit se fait deux par deux ; si l\'un de vous craint l\'aube, qu\'il prie une rak\'a qui rend impair ce qu\'il a prié » (al-Bukhārī 990).',
-      ar: 'قال النبي ﷺ: صلاة الليل مثنى مثنى، فإذا خشي أحدكم الصبح صلى ركعة واحدة توتر له ما قد صلى (البخاري 990).',
-      en: '"Night prayer is two by two; if one of you fears dawn, let him pray one rak\'a that makes odd what he has prayed" (al-Bukhārī 990).',
+      fr: 'Ibn Abī Zayd, à propos de celui qui a avancé son Witr au début de la nuit : « Puis, s\'il le veut, quand il se réveille à la fin de la nuit, il prie ce qu\'il veut de prières surérogatoires deux par deux, et ne refait pas le Witr » (Risāla d\'Ibn Abī Zayd, p. 34). Le Prophète ﷺ a dit : « Pas deux Witr en une nuit » (Abū Dāwūd 1439, at-Tirmidhī 470).',
+      ar: 'قال ابن أبي زيد فيمن قدّم وتره أول الليل: ثم إن شاء إذا استيقظ في آخره تنفل ما شاء منها مثنى مثنى ولا يعيد الوتر (رسالة ابن أبي زيد، ص 34). وقال النبي ﷺ: « لاَ وِتْرَانِ فِي لَيْلَةٍ » (أبو داود 1439، الترمذي 470).',
+      en: 'Ibn Abī Zayd, about one who brought his Witr forward to the beginning of the night: "Then, if he wishes, when he wakes at the end of the night, he prays what he wishes of voluntary prayers two by two, and does not repeat the Witr" (Risāla of Ibn Abī Zayd, p. 34). The Prophet ﷺ said: "No two Witrs in one night" (Abū Dāwūd 1439, at-Tirmidhī 470).',
     },
     points: 2,
     difficulty: 'easy',
