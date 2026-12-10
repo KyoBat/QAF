@@ -16,9 +16,9 @@ export const lesson020: Lesson = {
     fr: 'La Prière du Malade',
   },
   description: {
-    fr: "Comment prier quand on est malade selon l'islam : prière assis, allongé, par signe de tête (ima'), dispense du wudu et du ghusl. Règles complètes du malékite avec comparaison des écoles.",
-    ar: "كيف يصلي المريض في الإسلام: الصلاة قاعدًا أو مضطجعًا أو بالإيماء، وأحكام طهارة المريض عند المالكية.",
-    en: "How to pray when sick in Islam: seated, lying down, or by gesture (ima'), purity dispensation for the sick, complete Maliki rules.",
+    fr: "La prière du malade selon l'école malikite, d'après la Risāla, al-Mudawwana et al-Kāfī : prière assis, sur le côté ou sur le dos, par signes (īmā'), tayammum, regroupement, perte de conscience et imam malade.",
+    ar: "صلاة المريض عند المالكية من الرسالة والمدونة والكافي: الصلاة قاعدًا أو على جنب أو على الظهر بالإيماء، وطهارة المريض، وجمعه، والمغمى عليه، والإمام المريض.",
+    en: "The prayer of the sick in the Maliki school, from the Risāla, al-Mudawwana and al-Kāfī: praying sitting, on the side or on the back by signs (ima'), tayammum, combining, loss of consciousness and the sick imam.",
   },
   duration: '25 min',
   content: {

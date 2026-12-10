@@ -16,9 +16,9 @@ export const lesson021: Lesson = {
     fr: 'La Prière du Vendredi',
   },
   description: {
-    fr: "Règles de la prière du vendredi (jumu'a) selon le rite malékite : conditions d'obligation, nombre de khutbas, nombre minimum de personnes, heure de la prière, et ce qui la remplace pour le voyageur.",
-    ar: "أحكام صلاة الجمعة عند المالكية: شروط وجوبها، شروط صحتها، عدد المصلين، خطبتا الجمعة وأحكامهما.",
-    en: "Rules of Friday prayer (jumu'a) in Maliki fiqh: conditions, minimum attendees, two khutbas, timing, and who is exempt.",
+    fr: "Règles de la prière du vendredi (jumu'a) selon le rite malékite : sur qui elle est obligatoire, ses conditions, le sermon et l'écoute en silence, celui qui entre pendant le sermon, et la fête tombant un vendredi.",
+    ar: "أحكام صلاة الجمعة عند المالكية: على من تجب، وشروطها، والخطبة والإنصات لها، ومن دخل والإمام يخطب، وإذا وافق العيد يوم الجمعة.",
+    en: "Rules of the Friday prayer (jumu'ah) in Maliki fiqh: on whom it is obligatory, its conditions, the sermon and listening in silence, one who enters during the sermon, and Eid falling on a Friday.",
   },
   duration: '30 min',
   content: {

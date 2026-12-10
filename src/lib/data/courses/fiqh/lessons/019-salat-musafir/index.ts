@@ -16,9 +16,9 @@ export const lesson019: Lesson = {
     fr: 'La Prière du Voyageur',
   },
   description: {
-    fr: "Durée et règles de la prière du voyageur selon le rite malékite : distance minimale, raccourcissement (qasr) à 2 rak'at, regroupement (jam') de Dhuhr/Asr et Maghrib/Isha, et durée maximale autorisée selon les 4 écoles.",
-    ar: "أحكام صلاة المسافر عند المالكية: مسافة القصر، عدد الركعات، الجمع بين الصلاتين، ومدة الترخص بالقصر والجمع مع الأدلة من القرآن والسنة.",
-    en: "Rules of the traveler's prayer in Maliki fiqh: minimum travel distance, shortening (qasr) to 2 rak'at, combining (jam') Dhuhr/Asr and Maghrib/Isha, and maximum duration of the concession.",
+    fr: "La prière du voyageur selon l'école malikite, d'après la Risāla, al-Mudawwana et al-Kāfī : distance de quatre burud, raccourcissement (qasr) à 2 rak'at, début et fin du voyage, séjour de quatre jours, regroupement (jam') et prière derrière un résident.",
+    ar: "أحكام صلاة المسافر عند المالكية من الرسالة والمدونة والكافي: مسافة القصر، ومتى يبدأ ومتى ينتهي، ومدة الإقامة، والجمع بين الصلاتين، والمسافر خلف المقيم.",
+    en: "The traveler's prayer in the Maliki school, from the Risāla, al-Mudawwana and al-Kāfī: the distance of four burud, shortening (qasr) to 2 rak'at, when travel begins and ends, the four-day stay, combining (jam') and praying behind a resident.",
   },
   duration: '30 min',
   content: {
