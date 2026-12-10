@@ -20,7 +20,7 @@ import sys
 import tempfile
 
 from align_refs import refs_of_line, strip
-from check_numbers import BOOKS, NAMES, TEXT, segments, where, MUW
+from check_numbers import BOOKS, NAMES, TEXT, segments, where, MUW, CITES_MUW
 from common import norm, quran_surahs
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -107,6 +107,9 @@ def main():
                 flat = seg.replace(' ', '')
                 if hits & refs:
                     found = True
+                    break
+                if hits and CITES_MUW.search(ar) and flat in MUW:
+                    found = True  # texte du Muwaṭṭa', cité comme tel (comme check_numbers)
                     break
                 if hits and len(seg.split()) >= 5:
                     msgs.append(f"ERREUR « {raw[:50]}… » est dans {', '.join(f'{NAMES[b]} {n}' for b, n in sorted(hits)[:4])}")

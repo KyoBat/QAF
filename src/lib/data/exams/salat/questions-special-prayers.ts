@@ -136,7 +136,7 @@ export const jumuaQuestions: ExamQuestion[] = [
     correctAnswer: 1,
     explanation: {
       fr: '« Si tu dis à ton compagnon, le vendredi, « Tais-toi » pendant que l\'imam prêche, tu as parlé pour rien » (al-Bukhārī 934). Sous \'Umar, plus personne ne parlait quand il se levait pour prêcher (Al-Muwaṭṭa\' 5, 7). Mālik : le silence est obligatoire pour celui qui n\'entend pas l\'imam comme pour celui qui l\'entend (al-Mudawwana, t. 1, p. 230).',
-      ar: 'قال النبي ﷺ: « إِذَا قُلْتَ لِصَاحِبِكَ يَوْمَ الْجُمُعَةِ أَنْصِتْ وَالإِمَامُ يَخْطُبُ فَقَدْ لَغَوْتَ » (البخاري 934). وقال مالك: وَيَجِبُ عَلَى مَنْ لَمْ يَسْمَعْ الْإِمَامَ مِنْ الْإِنْصَاتِ مِثْلُ مَا يَجِبُ عَلَى مَنْ يَسْمَعُهُ (المدونة، ج 1 ص 230).',
+      ar: 'قال النبي ﷺ: « إِذَا قُلْتَ لِصَاحِبِكَ يَوْمَ الْجُمُعَةِ أَنْصِتْ وَالإِمَامُ يَخْطُبُ فَقَدْ لَغَوْتَ » (البخاري 934). وقال ثعلبة بن أبي مالك في زمن عمر: « فَإِذَا سَكَتَ الْمُؤَذِّنُونَ وَقَامَ عُمَرُ يَخْطُبُ أَنْصَتْنَا فَلَمْ يَتَكَلَّمْ مِنَّا أَحَدٌ » (الموطأ 5، 7). وقال مالك: وَيَجِبُ عَلَى مَنْ لَمْ يَسْمَعْ الْإِمَامَ مِنْ الْإِنْصَاتِ مِثْلُ مَا يَجِبُ عَلَى مَنْ يَسْمَعُهُ (المدونة، ج 1 ص 230).',
       en: '"If you say to your companion on Friday \'Be quiet\' while the imam is preaching, you have spoken idly" (al-Bukhārī 934). Under \'Umar, no one spoke once he rose to preach (Al-Muwaṭṭa\' 5, 7). Mālik: silence is obligatory for one who does not hear the imam just as for one who hears him (al-Mudawwana, vol. 1, p. 230).',
     },
     points: 2,

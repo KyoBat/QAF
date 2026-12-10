@@ -92,18 +92,6 @@ arabic_text seerah-module-3 | ABSENT : كان ناس من الاسري يوم ب
 arabic_text seerah-module-3 | ABSENT : مزق الله ملكه
 arabic_text seerah-module-4 | 025-pelerinage-adieu fr: أَلَا إِنَّ رَبَّكُمْ وَاحِدٌ، وَإِنَّ أَبَاكُمْ وَاحِدٌ، أَلَا لَا فَضْلَ لِعَرَبِيٍّ عَل
 arabic_text seerah-module-4 | ABSENT : الا ان ربكم واحد / وان اباكم واحد / الا لا فضل لعربي علي عجمي / ولا لعجمي علي عربي / ولا احمر علي اسود / ولا اسود علي احمر
-arabic_text siyam | 001-introduction ar: الصيام ركن يقيمه ملايين المسلمين كل عام في كل الظروف. وما يجمع المسلم الجديد بالمسلم منذ و
-arabic_text siyam | 002-conditions-obligation ar: شروط وجوب الصيام تكشف حكمة الشريعة ورحمتها: فالله لا يكلّف إلا ما يُطاق؛ المسلم الجديد يبد
-arabic_text siyam | 003-piliers-validite ar: أركان الصيام وشروط صحته سياج يحمي عبادتنا: النية تربط القلب بالله، والإمساك يضبط الجسد، وم
-arabic_text siyam | 004-mufattirat ar: معرفة المفطرات حفظٌ لهذه العبادة النفيسة. والشريعة تفرّق بين الخطأ الصادق والفعل المتعمَّد
-arabic_text siyam | 005-actes-permis ar: يريد الله بنا اليسر. وما يُباح للصائم يدل على أن الإسلام دين توازن: يعتني المرء بصحته ونظا
-arabic_text siyam | 010-zakat-fitr-eid ar: الشق والفتح والابتداء
-arabic_text siyam | ABSENT : اركان الصيام وشروط صحته سياج يحمي عبادتنا / النيه تربط القلب بالله / والامساك يضبط الجسد / ومراعاه الوقت ترسخنا في الطاعه / وحتي اخطانا الصادقه تشملها رحمه الله
-arabic_text siyam | ABSENT : الشق والفتح والابتدا
-arabic_text siyam | ABSENT : الصيام ركن يقيمه ملايين المسلمين كل عام في كل الظروف / وما يجمع المسلم الجديد بالمسلم منذ ولادته / هو النيه الصادقه لابتغا مرضاه الله وتزكيه النفس
-arabic_text siyam | ABSENT : شروط وجوب الصيام تكشف حكمه الشريعه ورحمتها / فالله لا يكلف الا ما يطاق / المسلم الجديد يبدا حياته طاهرا / والصبي يتعلم تدريجيا / والشيخ يجد بديلا كريما
-arabic_text siyam | ABSENT : معرفه المفطرات حفظ لهذه العباده النفيسه / والشريعه تفرق بين الخطا الصادق والفعل المتعمد / وبين ما يصل الي الجوف وما لا يصل / وليست هذه الدقه تشددا / بل رحمه تبين الامور
-arabic_text siyam | ABSENT : يريد الله بنا اليسر / وما يباح للصام يدل علي ان الاسلام دين توازن / يعتني المر بصحته ونظافته ومسولياته مع حفظ صومه / وليست التقوي حرمانا مفرطا
 arabic_text usul-al-fiqh | 001-introduction fr: الأصل ما بني عليه غيره
 arabic_text usul-al-fiqh | 001-introduction fr: الفقه معرفة الأحكام الشرعية التي طريقها الاجتهاد
 arabic_text usul-al-fiqh | 001-introduction fr: مثل الذي يطلب العلم بلا حجة كمثل حاطب ليل يحمل حزمة حطب وفيه أفعى تلدغه وهو لا يدري
@@ -440,5 +428,3 @@ refs_grades seerah-module-3 | 020b-epouses-prophete tirmidhi 3892 [ar,en,fr] DIS
 refs_grades seerah-module-3 | 023-hunayn-taif tirmidhi 3942 [ar,en,fr] DISCUTÉ Shakir: Daif; Al-Albani: Daif; Zai: Daif
 refs_grades seerah-module-5 | 030-suivre-prophete tirmidhi 1209 [ar,en,fr] DISCUTÉ Shakir: Daif; Al-Albani: Daif; Maarouf: Hasan
 refs_grades seerah-module-5 | 030-suivre-prophete tirmidhi 2678 [ar,en,fr] DISCUTÉ Shakir: Daif; Al-Albani: Daif; Zai: Daif
-refs_grades siyam | 003-piliers-validite abudawud 2454 [ar,en,fr] DISCUTÉ Al-Albani: Sahih; Hamid: Sahih; Zai: Daif
-refs_grades siyam | 004-mufattirat abudawud 2380 [ar,en,fr] DISCUTÉ Al-Albani: Sahih; Hamid: Sahih; Zai: Daif
