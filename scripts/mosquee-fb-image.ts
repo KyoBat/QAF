@@ -30,6 +30,8 @@ import {
 import type { Locale } from '../src/locales'
 
 const SIZE = 1080
+/** En deçà, le titre ne se lit plus de loin : mieux vaut raccourcir la question. */
+const MIN_TITLE_SIZE = 56
 const LOCALES: Locale[] = ['fr', 'ar', 'en']
 const SITE = 'https://www.tahalearn.com'
 const PAGE_PATH = '/mosquees/ar-rayane-batna'
@@ -67,10 +69,11 @@ const ui = {
   },
 } satisfies Record<Locale, Record<string, string>>
 
+/** Seulement ce qui vaut chaque semaine : la leçon et le mois changent. */
 const hashtags: Record<Locale, string> = {
-  fr: '#TahaLearn #MosquéeArRayane #Batna #Seerah #RabiAlAwwal',
-  ar: '#طه_للتعلم #مسجد_الريان #باتنة #السيرة_النبوية #ربيع_الأول',
-  en: '#TahaLearn #ArRayaneMosque #Batna #Seerah #RabiAlAwwal',
+  fr: '#TahaLearn #MosquéeArRayane #Batna',
+  ar: '#طه_للتعلم #مسجد_الريان #باتنة',
+  en: '#TahaLearn #ArRayaneMosque #Batna',
 }
 
 /**
@@ -119,8 +122,10 @@ const qrDataUri = `data:image/svg+xml;base64,${readFileSync(
 ).toString('base64')}`
 
 /**
- * Le titre est la seule ligne qui déborde : trois paliers suffisent, mesurés
- * sur les titres réels du catalogue (le plus long fait 42 caractères).
+ * Taille de départ du titre, selon sa longueur. Un titre court peut encore
+ * passer sur deux lignes et pousser le bas de la carte hors du cadre
+ * (« Ne te mets pas en colère ») : le script de la page le réduit alors
+ * jusqu'à ce que tout tienne.
  */
 function titleSize(title: string): number {
   if (title.length > 34) return 66
@@ -266,6 +271,18 @@ function card(locale: Locale, lesson: WeeklyLesson, date: Date): string {
     </div>
   </div>
 </div>
+<script>
+  // Réduit le titre tant que la carte déborde, une fois les polices chargées
+  document.fonts.ready.then(() => {
+    const frame = document.querySelector('.frame')
+    const h1 = document.querySelector('h1')
+    let size = parseFloat(getComputedStyle(h1).fontSize)
+    while (frame.scrollHeight > frame.clientHeight && size > ${MIN_TITLE_SIZE}) {
+      size -= 2
+      h1.style.fontSize = size + 'px'
+    }
+  })
+</script>
 </html>`
 }
 
