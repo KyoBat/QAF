@@ -1,5 +1,5 @@
 /**
- * Fiqh - Leçon 014: واجبات الصلاة
+ * Fiqh - Leçon 014: سنن الصلاة المؤكدة
  * Index de la leçon
  */
 
@@ -13,9 +13,9 @@ export const lesson014: Lesson = {
   duration: '45 min',
   order: 4,
   title: {
-    fr: 'Les Obligations de la Salat',
-    ar: 'واجبات الصلاة',
-    en: 'The Obligatory Actions of Salah',
+    fr: 'Les Sunan confirmées de la Salat',
+    ar: 'سنن الصلاة المؤكدة',
+    en: 'The Confirmed Sunan of Salah',
   },
   content: {
     fr: contentFr,

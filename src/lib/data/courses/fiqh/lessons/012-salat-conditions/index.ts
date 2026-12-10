@@ -1,5 +1,5 @@
 /**
- * Fiqh - Leçon 012: شروط الصلاة السبعة
+ * Fiqh - Leçon 012: شروط الصلاة
  * Index de la leçon
  */
 
@@ -14,13 +14,13 @@ export const lesson012: Lesson = {
   order: 2,
   title: {
     fr: 'Les Conditions de la Salat',
-    ar: 'شروط الصلاة السبعة',
+    ar: 'شروط الصلاة',
     en: 'The Conditions of Salah',
   },
   description: {
-    fr: "Les 7 conditions de validité de la prière en islam selon le rite malékite : purification, couverture de la awra, orientation vers la qibla, intention, temps, et plus. Prière invalide si l'une manque.",
-    ar: "شروط الصلاة السبعة عند المالكية: الطهارة، ستر العورة، استقبال القبلة، النية، الوقت وغيرها، مع الأدلة.",
-    en: "The 7 conditions for a valid prayer in Maliki fiqh: ritual purity, covering the awra, facing the qibla, intention, prayer time, and more.",
+    fr: "Les conditions de la prière en islam selon le rite malékite, chacune avec sa preuve : purification, couverture de la awra, entrée du temps, orientation vers la qibla, et les deux avis de l'école sur la pureté du vêtement et du lieu.",
+    ar: "شروط الصلاة عند المالكية بأدلتها: الطهارة، ستر العورة، دخول الوقت، استقبال القبلة، والقولان في المذهب في طهارة الثوب والمكان.",
+    en: "The conditions of prayer in Maliki fiqh, each with its proof: ritual purity, covering the awra, prayer time, facing the qibla, and the school's two views on clean clothing and place.",
   },
   content: {
     fr: contentFr,

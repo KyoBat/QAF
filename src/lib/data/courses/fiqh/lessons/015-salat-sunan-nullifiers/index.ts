@@ -1,5 +1,5 @@
 /**
- * Fiqh - Leçon 015: سنن الصلاة ومبطلاتها
+ * Fiqh - Leçon 015: فضائل الصلاة ومبطلاتها
  * Index de la leçon
  */
 
@@ -13,9 +13,9 @@ export const lesson015: Lesson = {
   duration: '45 min',
   order: 5,
   title: {
-    fr: 'Les Sunan et Annulatifs de la Salat',
-    ar: 'سنن الصلاة ومبطلاتها',
-    en: 'Sunan and Nullifiers of Salah',
+    fr: 'Les Vertus et Annulatifs de la Salat',
+    ar: 'فضائل الصلاة ومبطلاتها',
+    en: 'Virtues and Nullifiers of Salah',
   },
   content: {
     fr: contentFr,
