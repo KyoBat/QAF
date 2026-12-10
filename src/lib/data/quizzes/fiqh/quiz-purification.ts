@@ -141,9 +141,9 @@ const questions: Question[] = [
     ],
     correctAnswer: 1,
     explanation: {
-      fr: 'Le ghusl est le bain qui lève l\'impureté majeure. Il est obligatoire après l\'union conjugale, même sans éjaculation (Al-Bukhari 291, Muslim 348), après l\'émission de sperme (Al-Bukhari 282) et à la fin des menstrues (Al-Bukhari 325).',
-      ar: 'الغسل هو الاغتسال الذي يرفع الحدث الأكبر. ويجب بالجماع ولو بلا إنزال (البخاري 291، مسلم 348)، وبخروج المني (البخاري 282)، وبانقطاع الحيض (البخاري 325).',
-      en: 'Ghusl is the bath that lifts major impurity. It is obligatory after marital intercourse, even without ejaculation (Al-Bukhari 291, Muslim 348), after emission of semen (Al-Bukhari 282) and at the end of menstruation (Al-Bukhari 325).',
+      fr: 'Le ghusl est le bain qui lève l\'impureté majeure. Il est obligatoire après l\'union conjugale, même sans éjaculation (Al-Bukhari 291, Muslim 348), après l\'émission de sperme avec plaisir, éveillé ou endormi (Al-Bukhari 282 ; *Risāla* d\'Ibn Abī Zayd al-Qayrawānī, p. 11), sans bain si elle survient sans plaisir (Ibn \'Abd al-Barr, *al-Kāfī fī fiqh ahl al-Madīna*, t. 1, p. 154), et à la fin des menstrues (Al-Bukhari 325).',
+      ar: 'الغسل هو الاغتسال الذي يرفع الحدث الأكبر. ويجب بالجماع ولو بلا إنزال (البخاري 291، مسلم 348)، وبخروج المني بلذة في نوم أو يقظة (البخاري 282؛ رسالة ابن أبي زيد القيرواني، ص 11)، فإن خرج من غير لذة فلا غسل (ابن عبد البر، الكافي في فقه أهل المدينة، ج 1 ص 154)، وبانقطاع الحيض (البخاري 325).',
+      en: 'Ghusl is the bath that lifts major impurity. It is obligatory after marital intercourse, even without ejaculation (Al-Bukhari 291, Muslim 348), after emission of semen with pleasure, awake or asleep (Al-Bukhari 282; Ibn Abī Zayd al-Qayrawānī, *ar-Risāla*, p. 11), with no bath if it comes out without pleasure (Ibn \'Abd al-Barr, *al-Kāfī*, vol. 1, p. 154), and at the end of menstruation (Al-Bukhari 325).',
     },
     reference: {
       courseSlug: 'bases-fiqh-ibadat-purification',
@@ -255,9 +255,9 @@ const questions: Question[] = [
     ],
     correctAnswer: 1,
     explanation: {
-      fr: 'Le Prophète ﷺ fit verser un seau d\'eau sur l\'urine du Bédouin dans la mosquée : « vous avez été envoyés pour faciliter, non pour compliquer » (Al-Bukhari 220). Pour le nourrisson qui ne mange pas encore, il versa de l\'eau sur son urine (Al-Bukhari 222), ou l\'aspergea sans la laver (Al-Bukhari 223).',
-      ar: 'أمر النبي ﷺ بصبّ دلو من ماء على بول الأعرابي في المسجد: « فَإِنَّمَا بُعِثْتُمْ مُيَسِّرِينَ، وَلَمْ تُبْعَثُوا مُعَسِّرِينَ » (البخاري 220). وفي الرضيع الذي لم يأكل الطعام: « فَدَعَا بِمَاءٍ فَأَتْبَعَهُ إِيَّاهُ » (البخاري 222)، و« فَدَعَا بِمَاءٍ فَنَضَحَهُ وَلَمْ يَغْسِلْهُ » (البخاري 223).',
-      en: 'The Prophet ﷺ had a bucket of water poured over the Bedouin\'s urine in the mosque: "you have been sent to make things easy, not to make them difficult" (Al-Bukhari 220). For an infant not yet eating food, he poured water over the urine (Al-Bukhari 222), or sprinkled it without washing it (Al-Bukhari 223).',
+      fr: 'Le Prophète ﷺ fit verser un seau d\'eau sur l\'urine du Bédouin dans la mosquée : « vous avez été envoyés pour faciliter, non pour compliquer » (Al-Bukhari 220). Pour le nourrisson qui ne mange pas encore, il versa de l\'eau sur son urine (Al-Bukhari 222) ; dans la version « il l\'aspergea (naḍaḥa) sans la laver » (Al-Bukhari 223), al-Bājī explique qu\'il versa assez d\'eau pour la recouvrir et en ôter couleur, goût et odeur, l\'urine du nourrisson étant impure chez Mālik (al-Bājī, *al-Muntaqā*, t. 1, p. 128).',
+      ar: 'أمر النبي ﷺ بصبّ دلو من ماء على بول الأعرابي في المسجد: « فَإِنَّمَا بُعِثْتُمْ مُيَسِّرِينَ، وَلَمْ تُبْعَثُوا مُعَسِّرِينَ » (البخاري 220). وفي الرضيع الذي لم يأكل الطعام: « فَدَعَا بِمَاءٍ فَأَتْبَعَهُ إِيَّاهُ » (البخاري 222)، و« فَدَعَا بِمَاءٍ فَنَضَحَهُ وَلَمْ يَغْسِلْهُ » (البخاري 223)، وفسّر الباجي النضح بأنه صبّ عليه من الماء ما غمره وأذهب لونه وطعمه وريحه، وبول الصبي نجس في مذهب مالك (الباجي، المنتقى، ج 1 ص 128).',
+      en: 'The Prophet ﷺ had a bucket of water poured over the Bedouin\'s urine in the mosque: "you have been sent to make things easy, not to make them difficult" (Al-Bukhari 220). For an infant not yet eating food, he poured water over the urine (Al-Bukhari 222); in the version "he sprinkled it (naḍaḥa) and did not wash it" (Al-Bukhari 223), al-Bājī explains that he poured enough water to cover it and remove its colour, taste and smell, since the infant\'s urine is impure for Mālik (al-Bājī, *al-Muntaqā*, vol. 1, p. 128).',
     },
     reference: {
       courseSlug: 'bases-fiqh-ibadat-purification',
@@ -283,9 +283,9 @@ const questions: Question[] = [
     ],
     correctAnswer: 0,
     explanation: {
-      fr: 'Condition : les avoir enfilés en état de pureté, « je les ai enfilés alors que mes pieds étaient purs » (Al-Bukhari 206). Durée : « trois jours et leurs nuits pour le voyageur, un jour et une nuit pour le résident » (Muslim 276).',
-      ar: 'شرطه لبسهما على طهارة: « دَعْهُمَا، فَإِنِّي أَدْخَلْتُهُمَا طَاهِرَتَيْنِ » (البخاري 206). ومدته: « ثَلاَثَةَ أَيَّامٍ وَلَيَالِيَهُنَّ لِلْمُسَافِرِ وَيَوْمًا وَلَيْلَةً لِلْمُقِيمِ » (مسلم 276).',
-      en: 'Condition: having put them on in a state of purity, "I put them on while my feet were pure" (Al-Bukhari 206). Duration: "three days and their nights for the traveller, and one day and one night for the resident" (Muslim 276).',
+      fr: 'Condition : les avoir enfilés en état de pureté, « je les ai enfilés alors que mes pieds étaient purs » (Al-Bukhari 206). Durée : chez Mālik, aucune durée n\'est fixée ; on essuie tant qu\'on ne les a pas ôtés et qu\'on n\'est pas en état de janaba (*Risāla* d\'Ibn Abī Zayd al-Qayrawānī, p. 22 ; Ibn \'Abd al-Barr, *al-Kāfī fī fiqh ahl al-Madīna*, t. 1, p. 176).',
+      ar: 'شرطه لبسهما على طهارة: « دَعْهُمَا، فَإِنِّي أَدْخَلْتُهُمَا طَاهِرَتَيْنِ » (البخاري 206). ولا توقيت له عند مالك: يمسح ما لم ينزعهما أو تصبه جنابة (رسالة ابن أبي زيد القيرواني، ص 22؛ ابن عبد البر، الكافي في فقه أهل المدينة، ج 1 ص 176).',
+      en: 'Condition: having put them on in a state of purity, "I put them on while my feet were pure" (Al-Bukhari 206). Duration: for Mālik there is no fixed limit; one wipes as long as one has not taken them off and is not in a state of janabah (Ibn Abī Zayd al-Qayrawānī, *ar-Risāla*, p. 22; Ibn \'Abd al-Barr, *al-Kāfī*, vol. 1, p. 176).',
     },
     reference: {
       courseSlug: 'bases-fiqh-ibadat-purification',
@@ -341,9 +341,9 @@ const questions: Question[] = [
     ],
     correctAnswer: 0,
     explanation: {
-      fr: 'Mālik : « On frappe une fois pour le visage et une fois pour les mains, et on les essuie jusqu\'aux coudes » (Al-Muwaṭṭa\' 2, 91) ; Ibn \'Umar faisait ainsi (2, 90). Le hadith de \'Ammar décrit une seule frappe pour le visage et les mains, et montre qu\'il était inutile de se rouler dans la terre (Al-Bukhari 338, Muslim 368).',
-      ar: 'قال مالك: « يَضْرِبُ ضَرْبَةً لِلْوَجْهِ وَضَرْبَةً لِلْيَدَيْنِ وَيَمْسَحُهُمَا إِلَى الْمِرْفَقَيْنِ » (الموطأ 2، 91)، وهكذا كان يفعل ابن عمر (الموطأ 2، 90). وفي حديث عمار ضربة واحدة للوجه والكفين، وأنه لم يكن يحتاج إلى التمرّغ: « إِنَّمَا كَانَ يَكْفِيكَ هَكَذَا » (البخاري 338، مسلم 368).',
-      en: 'Malik: "One strikes once for the face and once for the hands, and wipes them up to the elbows" (Al-Muwatta\' 2, 91); Ibn \'Umar did so (2, 90). The hadith of \'Ammar describes a single strike for the face and hands, and shows that rolling in the earth was unnecessary (Al-Bukhari 338, Muslim 368).',
+      fr: 'Mālik : « On frappe une fois pour le visage et une fois pour les mains, et on les essuie jusqu\'aux coudes » (Al-Muwaṭṭa\' 2, 91) ; Ibn \'Umar faisait ainsi (Al-Muwaṭṭa\' 2, 90). Dans cette description, l\'obligatoire est l\'intention, le visage entier et les mains jusqu\'aux poignets ; la deuxième frappe et les coudes sont recommandés (Ibn \'Abd al-Barr, *al-Istidhkār*, t. 1, p. 310-311). Le hadith de \'Ammar (une seule frappe, visage et mains, sans se rouler dans la terre : Al-Bukhari 338, Muslim 368) est, chez les malikites, la preuve de ce minimum.',
+      ar: 'قال مالك: « يَضْرِبُ ضَرْبَةً لِلْوَجْهِ وَضَرْبَةً لِلْيَدَيْنِ وَيَمْسَحُهُمَا إِلَى الْمِرْفَقَيْنِ » (الموطأ 2، 91)، وهكذا كان يفعل ابن عمر (الموطأ 2، 90). والواجب من ذلك عند مالك: النية، ومسح الوجه كله، واليدين إلى الكوعين؛ والضربة الثانية وبلوغ المرفقين مستحب (ابن عبد البر، الاستذكار، ج 1 ص 310-311). وحديث عمار، وفيه ضربة واحدة للوجه والكفين دون تمرّغ: « إِنَّمَا كَانَ يَكْفِيكَ هَكَذَا » (البخاري 338، مسلم 368)، هو عند المالكية دليل هذا القدر الواجب.',
+      en: 'Malik: "One strikes once for the face and once for the hands, and wipes them up to the elbows" (Al-Muwatta\' 2, 91); Ibn \'Umar did so (Al-Muwatta\' 2, 90). In this description, what is obligatory is the intention, the whole face and the hands up to the wrists; the second strike and the elbows are recommended (Ibn \'Abd al-Barr, *al-Istidhkār*, vol. 1, p. 310-311). The hadith of \'Ammar (a single strike for the face and hands, without rolling in the earth: Al-Bukhari 338, Muslim 368) is, for the Malikis, the proof of this minimum.',
     },
     reference: {
       courseSlug: 'bases-fiqh-ibadat-purification',
@@ -390,16 +390,16 @@ const questions: Question[] = [
       en: 'What is the difference between Istinja and Istijmar?',
     },
     options: [
-      { id: 'a', text: { fr: 'Istinja = se nettoyer après les besoins, notamment à l\'eau ; Istijmar = se nettoyer avec des pierres, au moins trois', ar: 'الاستنجاء = إزالة الخارج بعد قضاء الحاجة، ومنه الماء؛ الاستجمار = الإزالة بالحجارة، ثلاثة على الأقل', en: 'Istinja = cleaning oneself after relieving oneself, notably with water; Istijmar = cleaning with stones, at least three' } },
+      { id: 'a', text: { fr: 'Istinja = se nettoyer après les besoins, notamment à l\'eau ; Istijmar = se nettoyer avec des pierres, jusqu\'à ce que l\'endroit soit propre', ar: 'الاستنجاء = إزالة الخارج بعد قضاء الحاجة، ومنه الماء؛ الاستجمار = الإزالة بالحجارة حتى يَنقى المحل', en: 'Istinja = cleaning oneself after relieving oneself, notably with water; Istijmar = cleaning with stones, until the place is clean' } },
       { id: 'b', text: { fr: 'Ils sont identiques', ar: 'متماثلان', en: 'They are identical' } },
       { id: 'c', text: { fr: 'Istijmar = eau, Istinja = pierres', ar: 'الاستجمار = الماء، الاستنجاء = الحجارة', en: 'Istijmar = water, Istinja = stones' } },
       { id: 'd', text: { fr: 'Istinja est pour les hommes', ar: 'الاستنجاء للرجال', en: 'Istinja is for men' } },
     ],
     correctAnswer: 0,
     explanation: {
-      fr: 'Le Prophète ﷺ se nettoyait avec l\'eau (Muslim 271). Avec des pierres : pas moins de trois, ni crottin ni os (Muslim 262), en nombre impair (Al-Bukhari 161). Mālik : « J\'aime laver mon sexe de l\'urine » (Al-Muwaṭṭa\' 2, 111).',
-      ar: 'كان النبي ﷺ « فَيَسْتَنْجِي بِالْمَاءِ » (مسلم 271). وبالحجارة: « أَوْ أَنْ نَسْتَنْجِيَ بِأَقَلَّ مِنْ ثَلاَثَةِ أَحْجَارٍ أَوْ أَنْ نَسْتَنْجِيَ بِرَجِيعٍ أَوْ بِعَظْمٍ » (مسلم 262)، « وَمَنِ اسْتَجْمَرَ فَلْيُوتِرْ » (البخاري 161). وقال مالك: « وَأَنَا أُحِبُّ أَنْ أَغْسِلَ الْفَرْجَ مِنَ الْبَوْلِ » (الموطأ 2، 111).',
-      en: 'The Prophet ﷺ cleaned himself with water (Muslim 271). With stones: no fewer than three, neither dung nor bone (Muslim 262), in an odd number (Al-Bukhari 161). Malik: "I like to wash my private part of urine" (Al-Muwatta\' 2, 111).',
+      fr: 'Le Prophète ﷺ se nettoyait avec l\'eau (Muslim 271). Avec des pierres : ni crottin ni os, et le hadith dit « pas moins de trois » (Muslim 262), en nombre impair (Al-Bukhari 161) ; chez Mālik, c\'est la propreté obtenue qui compte, pas le nombre, et il est recommandé de compléter à trois (al-Bājī, *al-Muntaqā*, t. 1, p. 68). Mālik : « J\'aime laver mon sexe de l\'urine » (Al-Muwaṭṭa\' 2, 111).',
+      ar: 'كان النبي ﷺ « فَيَسْتَنْجِي بِالْمَاءِ » (مسلم 271). وبالحجارة: « أَوْ أَنْ نَسْتَنْجِيَ بِأَقَلَّ مِنْ ثَلاَثَةِ أَحْجَارٍ أَوْ أَنْ نَسْتَنْجِيَ بِرَجِيعٍ أَوْ بِعَظْمٍ » (مسلم 262)، « وَمَنِ اسْتَجْمَرَ فَلْيُوتِرْ » (البخاري 161). والمعتبر عند مالك الإنقاء لا العدد، ويُستحب أن يكمل ثلاثة أحجار (الباجي، المنتقى، ج 1 ص 68). وقال مالك: « وَأَنَا أُحِبُّ أَنْ أَغْسِلَ الْفَرْجَ مِنَ الْبَوْلِ » (الموطأ 2، 111).',
+      en: 'The Prophet ﷺ cleaned himself with water (Muslim 271). With stones: neither dung nor bone, and the hadith says "no fewer than three" (Muslim 262), in an odd number (Al-Bukhari 161); for Mālik what counts is the cleanliness obtained, not the number, and it is recommended to complete three (al-Bājī, *al-Muntaqā*, vol. 1, p. 68). Malik: "I like to wash my private part of urine" (Al-Muwatta\' 2, 111).',
     },
     reference: {
       courseSlug: 'bases-fiqh-ibadat-purification',
@@ -471,7 +471,7 @@ export const quizPurification: Quiz = {
   showExplanation: 'after_submit',
   allowReview: true,
   createdAt: '2026-01-31',
-  updatedAt: '2026-12-07',
+  updatedAt: '2026-12-10',
 };
 
 export default quizPurification;
