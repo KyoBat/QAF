@@ -7,7 +7,12 @@
  * de Mālik, résolutions n° 2, 21, 28, 121, 143, 165 et 237 de l'Académie
  * internationale du fiqh islamique). Retirés : grammes, kilos et euros (renvoyés
  * aux savants), « avis majoritaires » sans source, finance moderne non tranchée
- * (ETF, NFT, obligations, miles), détail des bovins tiré des récits de Mu'ādh.
+ * (ETF, NFT, obligations, miles).
+ *
+ * Revu le 10 décembre 2026 sur la version malikite sourcée du cours : explications
+ * accordées à la Risāla, à la Mudawwana, à al-Kāfī et à al-Muntaqā (zakat al-fiṭr le
+ * matin de l'Aïd, part des cœurs à gagner, « fī sabīli Llāh », détail des bovins,
+ * irrigation, légumes, espèces de grains, associés).
  */
 
 import { ExamConfig, ExamQuestion } from '../types';
@@ -421,9 +426,9 @@ const beneficiairesQuestions: ExamQuestion[] = [
     ],
     correctAnswer: 3,
     explanation: {
-      fr: 'Ils figurent parmi les huit catégories du verset : « ceux dont les cœurs sont à gagner (à l\'Islam) » [At-Tawba : 60].',
-      ar: 'هم من الأصناف الثمانية: ﴿ وَالْمُؤَلَّفَةِ قُلُوبُهُمْ ﴾ [التوبة: 60].',
-      en: 'They are among the eight categories of the verse: "for bringing hearts together [for Islam]" [At-Tawba : 60].',
+      fr: 'Ils figurent parmi les huit catégories du verset : « ceux dont les cœurs sont à gagner (à l\'Islam) » [At-Tawba : 60]. Dans l\'école malikite, leur part est tombée aujourd\'hui, car Allah a rendu l\'Islam puissant, sauf si l\'imam en a besoin (Ibn \'Abd al-Barr, al-Kāfī, t. 1, p. 325-326 ; al-Bājī, al-Muntaqā, t. 2, p. 153).',
+      ar: 'هم من الأصناف الثمانية: ﴿ وَالْمُؤَلَّفَةِ قُلُوبُهُمْ ﴾ [التوبة: 60]. وعند المالكية سقط حقهم اليوم لأن الله أغنى الإسلام وأهله، إلا أن يحتاج إليهم الإمام (الكافي لابن عبد البر 1/325-326؛ المنتقى للباجي 2/153).',
+      en: 'They are among the eight categories of the verse: "for bringing hearts together [for Islam]" [At-Tawba : 60]. In the Mālikī school their share has lapsed today, since Allah has made Islam strong, unless the imam needs it (Ibn \'Abd al-Barr, al-Kāfī, vol. 1, p. 325-326; al-Bājī, al-Muntaqā, vol. 2, p. 153).',
     },
     points: 2,
     difficulty: 'medium',
@@ -444,9 +449,9 @@ const beneficiairesQuestions: ExamQuestion[] = [
     ],
     correctAnswer: 0,
     explanation: {
-      fr: '« …dans le sentier d\'Allah » [At-Tawba : 60]. l\'Académie internationale du fiqh islamique (résolution n° 165, 18ᵉ session, Putrajaya, 2007) y range ceux qui combattent dans le sentier d\'Allah, ceux qui défendent leur pays, et les besoins légitimes de la guerre.',
-      ar: '﴿ وَفِي سَبِيلِ اللَّهِ ﴾ [التوبة: 60]، وقرر مجمع الفقه الإسلامي الدولي (القرار رقم 165، الدورة الثامنة عشرة، بوتراجايا، 2007) أنه يشمل المجاهدين والمدافعين عن بلادهم ومستلزمات الجهاد المشروع.',
-      en: '"…for the cause of Allah" [At-Tawba : 60]. the International Islamic Fiqh Academy (resolution no. 165, 18th session, Putrajaya, 2007) includes those who fight in the path of Allah, those who defend their land, and the legitimate needs of war.',
+      fr: '« …dans le sentier d\'Allah » [At-Tawba : 60]. l\'Académie internationale du fiqh islamique (résolution n° 165, 18ᵉ session, Putrajaya, 2007) y range ceux qui combattent dans le sentier d\'Allah, ceux qui défendent leur pays, et les besoins légitimes de la guerre. Pour Mālik, c\'est l\'expédition et le combat, et non le pèlerinage ni la construction des mosquées (al-Bājī, al-Muntaqā, t. 2, p. 154).',
+      ar: '﴿ وَفِي سَبِيلِ اللَّهِ ﴾ [التوبة: 60]، وقرر مجمع الفقه الإسلامي الدولي (القرار رقم 165، الدورة الثامنة عشرة، بوتراجايا، 2007) أنه يشمل المجاهدين والمدافعين عن بلادهم ومستلزمات الجهاد المشروع. وهو عند مالك الغزو والجهاد، لا الحج ولا بناء المساجد (المنتقى للباجي 2/154).',
+      en: '"…for the cause of Allah" [At-Tawba : 60]. the International Islamic Fiqh Academy (resolution no. 165, 18th session, Putrajaya, 2007) includes those who fight in the path of Allah, those who defend their land, and the legitimate needs of war. For Mālik it is military expedition and fighting, not pilgrimage nor building mosques (al-Bājī, al-Muntaqā, vol. 2, p. 154).',
     },
     points: 3,
     difficulty: 'hard',
@@ -583,15 +588,15 @@ const zakatFitrQuestions: ExamQuestion[] = [
     },
     options: [
       { id: 'a', text: { fr: 'N\'importe quand pendant Ramadan', ar: 'في أي وقت من رمضان', en: 'Anytime during Ramadan' } },
-      { id: 'b', text: { fr: 'Avant la prière de l\'Aïd (préférable : 1-2 jours avant)', ar: 'قبل صلاة العيد (يُستحب: قبلها بيوم أو يومين)', en: 'Before Eid prayer (preferred: 1-2 days before)' } },
+      { id: 'b', text: { fr: 'Avant la prière de l\'Aïd (recommandé : le matin de l\'Aïd, avant d\'aller à la prière ; permis un ou deux jours avant)', ar: 'قبل صلاة العيد (يُستحب: يوم العيد قبل الغدو إلى المصلى، ويجوز قبله بيوم أو يومين)', en: 'Before the Eid prayer (recommended: on the morning of Eid, before going to the prayer; allowed one or two days before)' } },
       { id: 'c', text: { fr: 'Après la prière de l\'Aïd', ar: 'بعد صلاة العيد', en: 'After Eid prayer' } },
       { id: 'd', text: { fr: 'Le 15ème jour de Ramadan', ar: 'في اليوم 15 من رمضان', en: 'On the 15th of Ramadan' } },
     ],
     correctAnswer: 1,
     explanation: {
-      fr: 'Il ordonna de la donner « avant que les gens ne sortent pour la prière » (al-Bukhārī 1503, Muslim 986) ; « on la donnait un jour ou deux avant le Fitr » (al-Bukhārī 1511) ; après la prière, c\'est « une aumône parmi les aumônes » (Abū Dāwūd 1609).',
-      ar: 'أمر بها « قَبْلَ خُرُوجِ النَّاسِ إِلَى الصَّلاَةِ » (البخاري 1503، مسلم 986)، وكانوا يعطونها قبل الفطر بيوم أو يومين (البخاري 1511)، ومن أداها بعد الصلاة فهي صدقة من الصدقات (أبو داود 1609).',
-      en: 'He ordered it given "before the people go out to the prayer" (al-Bukhārī 1503, Muslim 986); "it was given a day or two before the Fitr" (al-Bukhārī 1511); after the prayer it is "a charity among charities" (Abū Dāwūd 1609).',
+      fr: 'Il ordonna de la donner « avant que les gens ne sortent pour la prière » (al-Bukhārī 1503, Muslim 986) ; « on la donnait un jour ou deux avant le Fitr » (al-Bukhārī 1511) ; après la prière, c\'est « une aumône parmi les aumônes » (Abū Dāwūd 1609). Dans l\'école malikite, il est recommandé de la donner le jour de l\'Aïd avant d\'aller à la prière, et permis de l\'avancer d\'un ou deux jours seulement (al-Mudawwana, t. 1, p. 385 ; Ibn \'Abd al-Barr, al-Kāfī, t. 1, p. 321).',
+      ar: 'أمر بها « قَبْلَ خُرُوجِ النَّاسِ إِلَى الصَّلاَةِ » (البخاري 1503، مسلم 986)، وكانوا يعطونها قبل الفطر بيوم أو يومين (البخاري 1511)، ومن أداها بعد الصلاة فهي صدقة من الصدقات (أبو داود 1609). والمستحب عند المالكية إخراجها يوم الفطر قبل الغدو إلى المصلى، ويجوز تقديمها باليوم واليومين فقط (المدونة 1/385؛ الكافي لابن عبد البر 1/321).',
+      en: 'He ordered it given "before the people go out to the prayer" (al-Bukhārī 1503, Muslim 986); "it was given a day or two before the Fitr" (al-Bukhārī 1511); after the prayer it is "a charity among charities" (Abū Dāwūd 1609). In the Mālikī school it is recommended to give it on the day of Eid before going to the prayer, and it may be brought forward by only a day or two (al-Mudawwana, vol. 1, p. 385; Ibn \'Abd al-Barr, al-Kāfī, vol. 1, p. 321).',
     },
     points: 2,
     difficulty: 'medium',
@@ -936,9 +941,9 @@ const agricultureQuestions: ExamQuestion[] = [
   {
     id: 'zakat-agri-002',
     question: {
-      fr: 'Quel est le taux de Zakat sur les récoltes irriguées artificiellement (pompes, puits) ?',
-      ar: 'ما نسبة زكاة المحاصيل المروية صناعيا (مضخات، آبار)؟',
-      en: 'What is the Zakat rate on crops artificially irrigated (pumps, wells)?',
+      fr: 'Quel est le taux de Zakat sur les récoltes arrosées par l\'effort (puits, grand seau, noria) ?',
+      ar: 'ما نسبة زكاة المحاصيل المسقية بالنضح (الآبار، الغرب، السواني)؟',
+      en: 'What is the Zakat rate on crops watered by effort (wells, large bucket, water wheel)?',
     },
     options: [
       { id: 'a', text: { fr: '10%', ar: '10%', en: '10%' } },
@@ -948,9 +953,9 @@ const agricultureQuestions: ExamQuestion[] = [
     ],
     correctAnswer: 1,
     explanation: {
-      fr: '« …et sur ce qu\'on arrose par l\'effort : la moitié du dixième » (al-Bukhārī 1483).',
-      ar: 'قال النبي ﷺ: « وَمَا سُقِيَ بِالنَّضْحِ نِصْفُ الْعُشْرِ » (البخاري 1483).',
-      en: '"…and on what is watered by effort: half a tenth" (al-Bukhārī 1483).',
+      fr: '« …et sur ce qu\'on arrose par l\'effort : la moitié du dixième » (al-Bukhārī 1483). Mālik l\'applique à ce qui boit au grand seau, à la noria ou à la roue à eau (al-Mudawwana, t. 1, p. 377) ; pour les pompes modernes, demande à un savant de confiance de ta ville.',
+      ar: 'قال النبي ﷺ: « وَمَا سُقِيَ بِالنَّضْحِ نِصْفُ الْعُشْرِ » (البخاري 1483). وجعله مالك فيما يُسقى بالغرب والسواني والدوالي (المدونة 1/377)، وأما المضخات الحديثة فاسأل عالمًا موثوقًا في بلدك.',
+      en: '"…and on what is watered by effort: half a tenth" (al-Bukhārī 1483). Mālik applies it to what is watered by large bucket, noria or water wheel (al-Mudawwana, vol. 1, p. 377); for modern pumps, ask a trusted scholar in your country.',
     },
     points: 2,
     difficulty: 'easy',
@@ -1017,9 +1022,9 @@ const agricultureQuestions: ExamQuestion[] = [
     ],
     correctAnswer: 1,
     explanation: {
-      fr: 'Mālik : pas de zakat sur les légumes, les herbes ni le fourrage ; la zakat porte sur leur prix de vente, pas avant qu\'une année ne s\'écoule (Al-Muwaṭṭa\', livre de la zakat).',
-      ar: 'ذكر مالك أنه لا زكاة في الخضر والبقول والقضب، وإنما في أثمانها إذا حال عليها الحول من يوم قبضها (الموطأ، كتاب الزكاة).',
-      en: 'Mālik: no zakat on vegetables, herbs or fodder; zakat is on their sale price, not before a year has passed (Al-Muwaṭṭa\', book of zakat).',
+      fr: 'Mālik : pas de zakat sur les légumes, les herbes ni le fourrage ; la zakat porte sur leur prix de vente, pas avant qu\'une année ne s\'écoule (Al-Muwaṭṭa\', livre de la zakat ; Risāla d\'Ibn Abī Zayd, p. 66 ; al-Mudawwana, t. 1, p. 341-342).',
+      ar: 'ذكر مالك أنه لا زكاة في الخضر والبقول والقضب، وإنما في أثمانها إذا حال عليها الحول من يوم قبضها (الموطأ، كتاب الزكاة؛ رسالة ابن أبي زيد، ص 66؛ المدونة 1/341-342).',
+      en: 'Mālik: no zakat on vegetables, herbs or fodder; zakat is on their sale price, not before a year has passed (Al-Muwaṭṭa\', book of zakat; Risāla of Ibn Abī Zayd, p. 66; al-Mudawwana, vol. 1, p. 341-342).',
     },
     points: 3,
     difficulty: 'hard',
@@ -1109,9 +1114,9 @@ const agricultureQuestions: ExamQuestion[] = [
     ],
     correctAnswer: 2,
     explanation: {
-      fr: 'Mālik : quatre awsuq de dattes et quatre de blé ne s\'additionnent pas, ce sont des espèces différentes ; en revanche les variétés d\'une même espèce s\'additionnent (Al-Muwaṭṭa\', livre de la zakat).',
-      ar: 'قال مالك: لا يُضم التمر إلى الحنطة، فلا زكاة على من له أربعة أوسق من هذا وأربعة من ذاك (الموطأ، كتاب الزكاة).',
-      en: 'Mālik: four awsuq of dates and four of wheat do not add up, they are different kinds; varieties of the same kind do add up (Al-Muwaṭṭa\', book of zakat).',
+      fr: 'Mālik : quatre awsuq de dattes et quatre de blé ne s\'additionnent pas, ce sont des espèces différentes ; en revanche les variétés d\'une même espèce s\'additionnent (Al-Muwaṭṭa\', livre de la zakat ; Risāla d\'Ibn Abī Zayd, p. 65).',
+      ar: 'قال مالك: لا يُضم التمر إلى الحنطة، فلا زكاة على من له أربعة أوسق من هذا وأربعة من ذاك (الموطأ، كتاب الزكاة؛ رسالة ابن أبي زيد، ص 65).',
+      en: 'Mālik: four awsuq of dates and four of wheat do not add up, they are different kinds; varieties of the same kind do add up (Al-Muwaṭṭa\', book of zakat; Risāla of Ibn Abī Zayd, p. 65).',
     },
     points: 3,
     difficulty: 'medium',
@@ -1132,9 +1137,9 @@ const agricultureQuestions: ExamQuestion[] = [
     ],
     correctAnswer: 1,
     explanation: {
-      fr: 'Mālik : parmi les associés, seul celui dont la part atteint cinq awsuq paie la zakat (Al-Muwaṭṭa\', livre de la zakat).',
-      ar: 'قال مالك في الشركاء: من بلغت حصته منهم خمسة أوسق وجبت عليه الزكاة (الموطأ، كتاب الزكاة).',
-      en: 'Mālik: among partners, only the one whose share reaches five awsuq pays zakat (Al-Muwaṭṭa\', book of zakat).',
+      fr: 'Mālik : parmi les associés, seul celui dont la part atteint cinq awsuq paie la zakat (Al-Muwaṭṭa\', livre de la zakat ; al-Mudawwana, t. 1, p. 380).',
+      ar: 'قال مالك في الشركاء: من بلغت حصته منهم خمسة أوسق وجبت عليه الزكاة (الموطأ، كتاب الزكاة؛ المدونة 1/380).',
+      en: 'Mālik: among partners, only the one whose share reaches five awsuq pays zakat (Al-Muwaṭṭa\', book of zakat; al-Mudawwana, vol. 1, p. 380).',
     },
     points: 3,
     difficulty: 'hard',
@@ -1231,9 +1236,9 @@ const livestockQuestions: ExamQuestion[] = [
     ],
     correctAnswer: 2,
     explanation: {
-      fr: 'Le nisab des bovins est de trente, selon Mālik (Al-Muwaṭṭa\' 17, 23). Les récits de Mu\'ādh sur le détail des âges ont une chaîne discutée : le cours ne retient que ce seuil, et renvoie aux savants pour le détail.',
-      ar: 'نصاب البقر ثلاثون عند مالك (الموطأ 17، 23).',
-      en: 'The nisab of cattle is thirty, according to Mālik (Al-Muwaṭṭa\' 17, 23). The reports of Mu\'ādh on the details of ages have a disputed chain: the course keeps only this threshold, and refers to the scholars for the details.',
+      fr: 'Le nisab des bovins est de trente, selon Mālik (Al-Muwaṭṭa\' 17, 23). On y doit un tabī\' (veau de deux ans), et à quarante une musinna (vache de trois ans) (Risāla d\'Ibn Abī Zayd, p. 70 ; Ibn \'Abd al-Barr, al-Kāfī, t. 1, p. 313).',
+      ar: 'نصاب البقر ثلاثون عند مالك (الموطأ 17، 23)، وفيها تبيع، وفي أربعين مسنة (رسالة ابن أبي زيد، ص 70؛ الكافي لابن عبد البر 1/313).',
+      en: 'The nisab of cattle is thirty, according to Mālik (Al-Muwaṭṭa\' 17, 23). On it a tabī\' (two-year-old calf) is due, and at forty a musinna (three-year-old cow) (Risāla of Ibn Abī Zayd, p. 70; Ibn \'Abd al-Barr, al-Kāfī, vol. 1, p. 313).',
     },
     points: 2,
     difficulty: 'easy',

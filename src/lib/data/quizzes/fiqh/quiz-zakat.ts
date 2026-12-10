@@ -396,9 +396,9 @@ const questions: Question[] = [
     ],
     correctAnswer: 2,
     explanation: {
-      fr: '« On ne réunit pas ce qui est séparé, et l\'on ne sépare pas ce qui est réuni, par crainte de la zakat » (Al-Bukhari 1450). Mālik cite ce cas même : chacun devait une brebis, ils réunissent leurs troupeaux pour n\'en devoir qu\'une, et c\'est interdit (Al-Muwaṭṭa\', livre de la zakat).',
-      ar: '« وَلاَ يُجْمَعُ بَيْنَ مُتَفَرِّقٍ، وَلاَ يُفَرَّقُ بَيْنَ مُجْتَمِعٍ، خَشْيَةَ الصَّدَقَةِ » (البخاري 1450). وذكر مالك هذه الصورة نفسها: على كل واحد منهم شاة، فيجمعونها لتكون عليهم شاة واحدة، فنُهوا عن ذلك (الموطأ، كتاب الزكاة).',
-      en: '"Separate animals are not gathered together, and animals gathered together are not separated, for fear of the zakat" (Al-Bukhari 1450). Malik mentions this very case: each owed one ewe, they gather their flocks so as to owe only one, and this is forbidden (Al-Muwatta\', Book of Zakat).',
+      fr: '« On ne réunit pas ce qui est séparé, et l\'on ne sépare pas ce qui est réuni, par crainte de la zakat » (Al-Bukhari 1450). Mālik cite ce cas même : chacun devait une brebis, ils réunissent leurs troupeaux pour n\'en devoir qu\'une, et c\'est interdit (Al-Muwaṭṭa\', livre de la zakat ; Ibn \'Abd al-Barr, al-Kāfī, t. 1, p. 318).',
+      ar: '« وَلاَ يُجْمَعُ بَيْنَ مُتَفَرِّقٍ، وَلاَ يُفَرَّقُ بَيْنَ مُجْتَمِعٍ، خَشْيَةَ الصَّدَقَةِ » (البخاري 1450). وذكر مالك هذه الصورة نفسها: على كل واحد منهم شاة، فيجمعونها لتكون عليهم شاة واحدة، فنُهوا عن ذلك (الموطأ، كتاب الزكاة؛ الكافي لابن عبد البر 1/318).',
+      en: '"Separate animals are not gathered together, and animals gathered together are not separated, for fear of the zakat" (Al-Bukhari 1450). Malik mentions this very case: each owed one ewe, they gather their flocks so as to owe only one, and this is forbidden (Al-Muwatta\', Book of Zakat; Ibn \'Abd al-Barr, al-Kafi, vol. 1, p. 318).',
     },
     reference: {
       courseSlug: 'bases-fiqh-zakat',
