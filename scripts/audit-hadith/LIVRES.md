@@ -129,6 +129,7 @@ les autres restent utiles pour vérifier un « consensus » (Ibn al-Mundhir, Ibn
 | 1722 | الاستذكار | Ibn 'Abd al-Barr sur le Muwaṭṭa' |
 | 6684 | المنتقى شرح الموطإ | al-Bājī sur le Muwaṭṭa' |
 | 11373 | الرسالة لابن أبي زيد القيرواني | le manuel malikite |
+| 1430 | الرسالة لابن أبي زيد القيرواني - نسخة التتائي | la même Risāla, autre édition : complète le n° 11373 là où il saute une ligne (p. 37, début du sujūd as-sahw) |
 | 8183 | بدائع الصنائع | fiqh hanafite |
 | 5423 | المبسوط للسرخسي | fiqh hanafite |
 | 1655 | الأم للشافعي - ط الفكر | ash-Shāfi'ī lui-même |
