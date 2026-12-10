@@ -345,9 +345,6 @@ check_quiz quizzes/fiqh/quiz-muamalat.ts | (rien)
 check_quiz quizzes/fiqh/quiz-muamalat.ts | --- degrés (refs_grades) ---
 check_quiz quizzes/fiqh/quiz-purification.ts | (rien)
 check_quiz quizzes/fiqh/quiz-purification.ts | --- degrés (refs_grades) ---
-check_quiz quizzes/fiqh/quiz-purification.ts | 15 questions, 1 remarque(s)
-check_quiz quizzes/fiqh/quiz-purification.ts | purif-q012
-check_quiz quizzes/fiqh/quiz-purification.ts | références différentes : fr ['bukhari 338', 'malik 2.91', 'muslim 368'] / ar ['bukhari 338', 'malik 2.90', 'malik 2.91', 'muslim 368'] / en ['bukhari 338', 'malik 2.91', 'muslim 368']
 check_quiz quizzes/fiqh/quiz-salat-module.ts | (rien)
 check_quiz quizzes/fiqh/quiz-salat-module.ts | --- degrés (refs_grades) ---
 check_quiz quizzes/fiqh/quiz-salawat-khassa.ts | (rien)
