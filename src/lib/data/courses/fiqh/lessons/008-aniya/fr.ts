@@ -117,7 +117,7 @@ On lave le récipient sept fois : « Quand un chien boit dans le récipient de l
 
 ### 🟡 L'eau dont un chat a bu
 
-Mālik dit : il n'y a pas de mal à cela, sauf si l'on voit une impureté sur sa bouche — *Al-Muwaṭṭa'*, livre de la purification, chapitre de l'eau qui purifie pour les ablutions, à la suite du hadith d'Abū Qatāda sur la chatte
+Mālik dit : *« Il n'y a pas de mal à cela, sauf si l'on voit une impureté sur sa bouche »* (*Al-Muwaṭṭa'*, livre de la purification, chapitre de l'eau qui purifie pour les ablutions, à la suite du hadith d'Abū Qatāda sur la chatte : Al-Muwaṭṭa' 2, 11).
 
 ---
 

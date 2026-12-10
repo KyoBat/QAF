@@ -117,7 +117,7 @@ The vessel is washed seven times: "When a dog drinks from the vessel of one of y
 
 ### 🟡 Water a cat has drunk from
 
-Mālik said: there is no harm in it, unless impurity is seen on its mouth — *Al-Muwaṭṭa'*, book of purification, chapter on purifying water for ablution, after the hadith of Abū Qatāda about the cat
+Mālik said: *"There is no harm in it, unless impurity is seen on its mouth"* (*Al-Muwaṭṭa'*, book of purification, chapter on purifying water for ablution, after the hadith of Abū Qatāda about the cat: Al-Muwaṭṭa' 2, 11).
 
 ---
 
