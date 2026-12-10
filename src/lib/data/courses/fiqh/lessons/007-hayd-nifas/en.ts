@@ -1,6 +1,6 @@
 /**
  * Fiqh - Lesson 007: Menstruation and Postnatal Bleeding
- * English content - translation of the verified Arabic version (sources: Qur'an, Bukhari, Muslim, Muwatta, Ibn Abī Zayd's Risāla, al-Mudawwana, al-Kāfī, al-Istidhkār)
+ * English content - translation of the verified Arabic version (sources: Qur'an, Bukhari, Muslim, Muwatta, Ibn Abī Zayd's Risāla, al-Mudawwana, al-Kāfī, al-Istidhkār, al-Muntaqā)
  */
 
 export const content = `# 📜 الحَيْضُ وَالنِّفَاسُ — Menstruation and Postnatal Bleeding
@@ -145,7 +145,7 @@ The Prophet ﷺ called menstruation by the same name: "Perhaps you have your per
 
 ### 4. The Bath at the End of Menstruation
 
-- 🟡 The sign of purity: Ibn Abī Zayd said: *"When the woman sees the white qaṣṣa, she purifies herself; likewise, when she sees dryness (jufūf), she purifies herself at once, whether she sees it after a day, two days or an hour"* (Ibn Abī Zayd al-Qayrawānī, *ar-Risāla*, p. 11). Ibn al-Qāsim explained dryness: *"Dryness, in my view, is that she inserts the piece of cloth and takes it out dry"* (*al-Mudawwana*, vol. 1, p. 152).
+- 🟡 The sign of purity: Ibn Abī Zayd said: *"When the woman sees the white qaṣṣa, she purifies herself; likewise, when she sees dryness (jufūf), she purifies herself at once, whether she sees it after a day, two days or an hour"* (Ibn Abī Zayd al-Qayrawānī, *ar-Risāla*, p. 11). Al-Bājī explained the white qaṣṣa: *"The white qaṣṣa is a white fluid; 'Alī ibn Ziyād related from Mālik that it resembles semen, and Ibn al-Qāsim related from Mālik that it resembles urine"* (al-Bājī, *al-Muntaqā*, vol. 1, p. 119). Ibn al-Qāsim explained dryness: *"Dryness, in my view, is that she inserts the piece of cloth and takes it out dry"* (*al-Mudawwana*, vol. 1, p. 152).
 - It is obligatory: "then bathe and pray" (Al-Bukhari 325), and Ibn Abī Zayd said: *"The bath for janabah, for menstrual blood and for postnatal bleeding is an obligation (farīḍa)"* (Ibn Abī Zayd al-Qayrawānī, *ar-Risāla*, p. 146).
 - 🟡 Her husband does not approach her before the bath: Ibn 'Abd al-Barr said: *"Mālik said: he does not have intercourse with her, when she has seen purity, until she bathes"* (Ibn 'Abd al-Barr, *al-Kāfī*, vol. 1, p. 185), and in the verse: ﴿ And when they have purified themselves, then come to them from where Allah has ordained for you ﴾ (Al-Baqara: 222).
 - It is done like the bath of janabah (see the lesson on ghusl).

@@ -1,6 +1,6 @@
 /**
  * Fiqh - Leçon 007: Les Menstrues et les Lochies
- * Contenu en Français - traduction de la version arabe vérifiée (sources : Coran, Bukhari, Muslim, Muwatta, Risāla d'Ibn Abī Zayd, al-Mudawwana, al-Kāfī, al-Istidhkār)
+ * Contenu en Français - traduction de la version arabe vérifiée (sources : Coran, Bukhari, Muslim, Muwatta, Risāla d'Ibn Abī Zayd, al-Mudawwana, al-Kāfī, al-Istidhkār, al-Muntaqā)
  */
 
 export const content = `# 📜 الحَيْضُ وَالنِّفَاسُ — Les Menstrues et les Lochies
@@ -145,7 +145,7 @@ Le Prophète ﷺ a désigné les menstrues par ce même nom : « Peut-être as-t
 
 ### 4. Le Bain à la Fin des Menstrues
 
-- 🟡 Le signe de la pureté : Ibn Abī Zayd dit : *« Quand la femme voit la qaṣṣa blanche, elle se purifie ; de même, quand elle voit la sécheresse (jufūf), elle se purifie sur-le-champ, qu'elle l'ait vue après un jour, deux jours ou une heure »* (*Risāla* d'Ibn Abī Zayd al-Qayrawānī, p. 11). Ibn al-Qāsim a expliqué la sécheresse : *« La sécheresse, pour moi, c'est qu'elle introduise le morceau de tissu et le ressorte sec »* (*al-Mudawwana*, t. 1, p. 152).
+- 🟡 Le signe de la pureté : Ibn Abī Zayd dit : *« Quand la femme voit la qaṣṣa blanche, elle se purifie ; de même, quand elle voit la sécheresse (jufūf), elle se purifie sur-le-champ, qu'elle l'ait vue après un jour, deux jours ou une heure »* (*Risāla* d'Ibn Abī Zayd al-Qayrawānī, p. 11). Al-Bājī a expliqué la qaṣṣa blanche : *« La qaṣṣa blanche est une eau blanche ; 'Alī ibn Ziyād rapporte de Mālik qu'elle ressemble au sperme, et Ibn al-Qāsim rapporte de Mālik qu'elle ressemble à l'urine »* (al-Bājī, *al-Muntaqā*, t. 1, p. 119). Ibn al-Qāsim a expliqué la sécheresse : *« La sécheresse, pour moi, c'est qu'elle introduise le morceau de tissu et le ressorte sec »* (*al-Mudawwana*, t. 1, p. 152).
 - Il est obligatoire : « puis lave-toi et prie » (Al-Bukhari 325), et Ibn Abī Zayd dit : *« Le bain de la janaba, du sang des menstrues et des lochies est une obligation (farīḍa) »* (*Risāla* d'Ibn Abī Zayd al-Qayrawānī, p. 146).
 - 🟡 Son mari ne s'approche pas d'elle avant le bain : Ibn 'Abd al-Barr dit : *« Mālik dit : il n'a pas de rapports avec elle, quand elle a vu la pureté, jusqu'à ce qu'elle fasse le bain »* (Ibn 'Abd al-Barr, *al-Kāfī fī fiqh ahl al-Madīna*, t. 1, p. 185), et dans le verset : ﴿ Quand elles se sont purifiées, alors cohabitez avec elles suivant les prescriptions d'Allah ﴾ (Al-Baqara : 222).
 - Il se fait comme le bain de la janaba (voir la leçon sur le ghusl).
