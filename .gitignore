@@ -49,3 +49,6 @@ logs/
 
 # Aperçus HTML des campagnes newsletter (regénérables)
 scripts/newsletter/apercu/
+
+# Visuels et textes Facebook de la mosquée (npm run fb:mosquee, régénérés chaque semaine)
+/public/images/mosquees/fb/
