@@ -72,7 +72,7 @@ Le Prophète ﷺ sortit pour annoncer à ses Compagnons quelle nuit c'était ; o
 
 - **Veiller en prière :** c'est l'œuvre à laquelle le Prophète ﷺ a lié le pardon (Al-Bukhari 1901). Et Mālik a dit des nuits de Ramadan : *« Ce qui compte en Ramadan, c'est la prière ; non les récits ni les invocations, mais la prière »* (*al-Mudawwana*, t. 1, p. 288).
 - **L'effort sur les dix nuits entières :** 'Ā'isha dit : *« Quand arrivaient les dix dernières nuits, le Prophète ﷺ serrait son pagne, veillait la nuit entière et réveillait sa famille »* (Al-Bukhari 2024 ; Muslim 1174), et *« le Messager d'Allah ﷺ faisait dans les dix dernières nuits un effort qu'il ne faisait pas en d'autres temps »* (Muslim 1175). Remarque : « il réveillait sa famille ». Cette nuit n'est pas pour toi seul.
-- **Ne manque pas la prière de l'icha :** il est parvenu à Mālik que Sa'īd ibn al-Musayyib disait : *« Celui qui assiste à la prière de l'icha la nuit du Destin en a pris sa part »* (*al-Mudawwana*, t. 1, p. 301).
+- **Ne manque pas la prière de l'icha :** il est parvenu à Mālik que Sa'īd ibn al-Musayyib, un tābi'ī (de la génération qui suivit les Compagnons), disait : *« Celui qui assiste à la prière de l'icha la nuit du Destin en a pris sa part »* (*al-Mudawwana*, t. 1, p. 301). C'est la parole de Sa'īd ibn al-Musayyib, pas un hadith du Prophète ﷺ.
 - **Son signe :** Ubayy ibn Ka'b dit : *« Son signe est que le soleil se lève, au matin de ce jour, blanc et sans rayons »* (Muslim 762). Mais c'est un signe que l'on voit le matin, une fois la nuit passée ; n'attends donc pas le signe pour te lever prier.
 
 ---
@@ -283,7 +283,7 @@ Même les cercles de science ? Oui. La retraite est un tête-à-tête avec Allah
 <details>
 <summary>📜 Voir la réponse</summary>
 
-🟡 Elle s'attache aux nuits impaires où elle ne travaille pas : le Prophète ﷺ a précisé les nuits impaires *« pour que la recherche dans les nuits impaires celui qui n'a pas la force de veiller les dix en entier »* (al-Bājī, *al-Muntaqā*, t. 2, p. 87). Et les nuits de travail, elle tient à prier l'icha à son heure, car il est parvenu à Mālik qu'Ibn al-Musayyib disait : *« Celui qui assiste à la prière de l'icha la nuit du Destin en a pris sa part »* (*al-Mudawwana*, t. 1, p. 301).
+🟡 Elle s'attache aux nuits impaires où elle ne travaille pas : le Prophète ﷺ a précisé les nuits impaires *« pour que celui qui n'a pas la force de veiller les dix en entier la recherche dans les nuits impaires »* (al-Bājī, *al-Muntaqā*, t. 2, p. 87). Et les nuits de travail, elle tient à prier l'icha à son heure, car il est parvenu à Mālik que le tābi'ī Sa'īd ibn al-Musayyib disait : *« Celui qui assiste à la prière de l'icha la nuit du Destin en a pris sa part »* (*al-Mudawwana*, t. 1, p. 301) : une parole de Sa'īd, pas un hadith du Prophète ﷺ.
 
 </details>
 

@@ -72,7 +72,7 @@ The Prophet ﷺ came out to tell his Companions which night it was, but two men 
 
 - **Stand in prayer:** this is the deed the Prophet ﷺ tied forgiveness to (Al-Bukhari 1901). And Mālik said of the nights of Ramadan: *"What matters in Ramadan is prayer; not storytelling, not supplication, but prayer"* (*al-Mudawwana*, vol. 1, p. 288).
 - **Effort through all ten nights:** 'A'isha said: *"When the last ten began, the Prophet ﷺ would tighten his waist-wrapper, give life to his night and wake his family"* (Al-Bukhari 2024; Muslim 1174), and *"the Messenger of Allah ﷺ would strive in the last ten as he did not strive at other times"* (Muslim 1175). Notice: "and wake his family". This night is not for you alone.
-- **Do not miss the 'isha prayer:** it reached Mālik that Sa'id ibn al-Musayyib used to say: *"Whoever attends 'isha on the Night of Decree has taken his share of it"* (*al-Mudawwana*, vol. 1, p. 301).
+- **Do not miss the 'isha prayer:** it reached Mālik that Sa'id ibn al-Musayyib, one of the Tabi'un (the generation after the Companions), used to say: *"Whoever attends 'isha on the Night of Decree has taken his share of it"* (*al-Mudawwana*, vol. 1, p. 301). These are the words of Sa'id ibn al-Musayyib, not a hadith of the Prophet ﷺ.
 - **Its sign:** Ubayy ibn Ka'b said: *"Its sign is that the sun rises on the morning of that day white, without rays"* (Muslim 762). But it is a sign seen in the morning, once the night has passed; so do not wait for the sign before you rise to pray.
 
 ---
@@ -283,7 +283,7 @@ Even circles of knowledge? Yes. I'tikaf is time alone with Allah: prayer, Qur'an
 <details>
 <summary>📜 Show the answer</summary>
 
-🟡 She holds on to the odd nights she is not working: the Prophet ﷺ specified the odd nights *"so that whoever is unable to stand through all ten may seek it on the odd nights"* (al-Bājī, *al-Muntaqā*, vol. 2, p. 87). And on working nights she makes sure to pray 'isha on time, for it reached Mālik that Ibn al-Musayyib used to say: *"Whoever attends 'isha on the Night of Decree has taken his share of it"* (*al-Mudawwana*, vol. 1, p. 301).
+🟡 She holds on to the odd nights she is not working: the Prophet ﷺ specified the odd nights *"so that whoever is unable to stand through all ten may seek it on the odd nights"* (al-Bājī, *al-Muntaqā*, vol. 2, p. 87). And on working nights she makes sure to pray 'isha on time, for it reached Mālik that the Tabi'i Sa'id ibn al-Musayyib used to say: *"Whoever attends 'isha on the Night of Decree has taken his share of it"* (*al-Mudawwana*, vol. 1, p. 301): Sa'id's own words, not a hadith of the Prophet ﷺ.
 
 </details>
 
