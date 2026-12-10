@@ -808,9 +808,9 @@ const modernFinanceQuestions: ExamQuestion[] = [
     ],
     correctAnswer: 2,
     explanation: {
-      fr: 'Peu importe que l\'argent soit mis de côté pour un besoin ou un projet, sauf s\'il sert à rembourser des dettes : la zakat est due (l\'Académie internationale du fiqh islamique, résolution n° 143, 16ᵉ session, Dubaï, 2005).',
-      ar: 'قرر مجمع الفقه الإسلامي الدولي أنه لا أثر لادخار المال لحاجة أو مشروع في سقوط الزكاة، إلا ما خُصص لسداد الديون (القرار رقم 143، الدورة السادسة عشرة، دبي، 2005).',
-      en: 'It does not matter if money is saved for a need or a project, unless it is to pay off debts: zakat is due (the International Islamic Fiqh Academy, resolution no. 143, 16th session, Dubai, 2005).',
+      fr: 'Peu importe que l\'argent soit mis de côté pour un besoin ou un projet, sauf s\'il sert à rembourser des dettes : la zakat est due (l\'Académie internationale du fiqh islamique, résolution n° 143, 16ᵉ session, Dubaï, 2005). Dans l\'école de Mālik, on place d\'abord la dette sur les biens qui ne doivent pas de zakat (maison, voiture, meubles de valeur) ; on ne la retranche de l\'argent que pour la part que ces biens ne couvrent pas (Risāla d\'Ibn Abī Zayd, p. 67 ; al-Mudawwana, t. 1, p. 325).',
+      ar: 'قرر مجمع الفقه الإسلامي الدولي أنه لا أثر لادخار المال لحاجة أو مشروع في سقوط الزكاة، إلا ما خُصص لسداد الديون (القرار رقم 143، الدورة السادسة عشرة، دبي، 2005). وعند المالكية يُجعل الدين أولًا في العروض التي لا زكاة فيها (الدار والسيارة والأثاث النفيس)، ولا يُسقط من زكاة النقد إلا ما لم تفِ به (رسالة ابن أبي زيد، ص 67؛ المدونة 1/325).',
+      en: 'It does not matter if money is saved for a need or a project, unless it is to pay off debts: zakat is due (the International Islamic Fiqh Academy, resolution no. 143, 16th session, Dubai, 2005). In the school of Mālik, the debt is first set against the goods that owe no zakat (house, car, valuable furniture); it is only taken off the money for the part those goods do not cover (Risāla of Ibn Abī Zayd, p. 67; al-Mudawwana, vol. 1, p. 325).',
     },
     points: 3,
     difficulty: 'hard',
