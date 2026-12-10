@@ -397,9 +397,9 @@ export const lessonEntries: BankEntry[] = [
     lessonId: 'lesson-018',
     kind: 'lesson',
     question: {
-      fr: "Que faire si l'imam se trompe et que vous êtes le seul à vous en rendre compte ? La Sunna prévoit une réponse précise, différente pour les hommes et les femmes.",
-      ar: 'ماذا تصنع إذا سها الإمامُ وكنتَ وحدَك من انتبه؟ في السنّة جوابٌ محدَّد، ويختلف بين الرجال والنساء.',
-      en: 'What do you do if the imam makes a mistake and you are the only one who notices? The Sunnah gives a precise response — and it differs for men and women.',
+      fr: "Que faire si l'imam se trompe et que vous êtes le seul à vous en rendre compte ? Un mot suffit : lequel, et l'imam Mālik le demande-t-il aussi aux femmes ?",
+      ar: 'ماذا تصنع إذا سها الإمامُ وكنتَ وحدَك من انتبه؟ تكفي كلمةٌ واحدة: فما هي؟ وهل يقولها النساءُ أيضًا عند الإمام مالك؟',
+      en: 'What do you do if the imam makes a mistake and you are the only one who notices? A single word is enough: which one, and does Imam Mālik ask women to say it too?',
     },
   },
   {
@@ -452,9 +452,9 @@ export const lessonEntries: BankEntry[] = [
     lessonId: 'lesson-028',
     kind: 'lesson',
     question: {
-      fr: "Douze rak'a surérogatoires par jour, et une maison est bâtie pour vous au Paradis. Sauriez-vous dire lesquelles, et à quel moment de la journée chacune se place ?",
-      ar: 'ثنتا عشرة ركعةً تطوّعًا في اليوم، ويُبنى لك بها بيتٌ في الجنّة. أتعرف أيَّها هي؟ وفي أيِّ وقتٍ من اليوم موضعُ كلٍّ منها؟',
-      en: "Twelve voluntary rak'ah a day, and a house is built for you in Paradise. Can you say which ones they are, and where each falls in the day?",
+      fr: "Avant et après les prières obligatoires, le Prophète ﷺ priait des rak'a surérogatoires. Lesquelles, à quel moment, et pourquoi l'imam Mālik n'en fixait-il pas le nombre ?",
+      ar: 'قبل الفرائض وبعدها كان النبيُّ ﷺ يتطوّع بركعات. فأيُّها؟ وفي أيِّ وقت؟ ولماذا لم يكن الإمامُ مالك يحدّ في ذلك عددًا؟',
+      en: "Before and after the obligatory prayers, the Prophet ﷺ prayed voluntary rak'ah. Which ones, at what time, and why did Imam Mālik set no fixed number?",
     },
   },
   {

@@ -117,9 +117,9 @@ const questions: Question[] = [
     ],
     correctAnswer: 1, // Al-Fatiha
     explanation: {
-      fr: 'Le Prophète ﷺ a dit : « Pas de prière pour celui qui ne récite pas la Fatiha » (Al-Bukhari 756).',
-      ar: 'قال النبي ﷺ: « لاَ صَلاَةَ لِمَنْ لَمْ يَقْرَأْ بِفَاتِحَةِ الْكِتَابِ » (البخاري 756).',
-      en: 'The Prophet ﷺ said: "There is no prayer for the one who does not recite the Opening of the Book" (Al-Bukhari 756).',
+      fr: 'Le Prophète ﷺ a dit : « Pas de prière pour celui qui ne récite pas la Fatiha » (Al-Bukhari 756). Chez Mālik, réciter la Fatiha est une obligation, et ce qui s\'y ajoute une sunna appuyée (*Risāla* d\'Ibn Abī Zayd al-Qayrawānī, p. 146) ; celui qui prie derrière l\'imam ne récite pas avec lui quand l\'imam récite à voix haute (*Risāla* d\'Ibn Abī Zayd al-Qayrawānī, p. 35).',
+      ar: 'قال النبي ﷺ: « لاَ صَلاَةَ لِمَنْ لَمْ يَقْرَأْ بِفَاتِحَةِ الْكِتَابِ » (البخاري 756). وقال ابن أبي زيد: والقراءة بأم القرآن في الصلاة فريضة وما زاد عليها سنة واجبة (رسالة ابن أبي زيد القيرواني، ص 146)؛ والمأموم يقرأ مع الإمام فيما يسر فيه ولا يقرأ معه فيما يجهر فيه (رسالة ابن أبي زيد القيرواني، ص 35).',
+      en: 'The Prophet ﷺ said: "There is no prayer for the one who does not recite the Opening of the Book" (Al-Bukhari 756). For Mālik, reciting Al-Fatiha is an obligation, and what is added to it a stressed sunna (Ibn Abī Zayd al-Qayrawānī, *ar-Risāla*, p. 146); the one praying behind the imam does not recite with him when the imam recites aloud (Ibn Abī Zayd al-Qayrawānī, *ar-Risāla*, p. 35).',
     },
     reference: {
       courseSlug: 'bases-fiqh-ibadat-salat',
@@ -145,9 +145,9 @@ const questions: Question[] = [
     ],
     correctAnswer: 0,
     explanation: {
-      fr: 'Le Prophète ﷺ a dit : « Celui qui oublie une prière, qu\'il la prie quand il s\'en souvient » (Muslim 684).',
-      ar: 'قال النبي ﷺ: « مَنْ نَسِيَ صَلاَةً فَلْيُصَلِّهَا إِذَا ذَكَرَهَا » (مسلم 684).',
-      en: 'The Prophet ﷺ said: "Whoever forgets a prayer, let him pray it when he remembers it" (Muslim 684).',
+      fr: 'Le Prophète ﷺ a dit : « Celui qui oublie une prière, qu\'il la prie quand il s\'en souvient » (Muslim 684). Ibn Abī Zayd : celui qui se souvient d\'une prière la prie dès qu\'il s\'en souvient, telle qu\'elle lui a échappé (*Risāla* d\'Ibn Abī Zayd al-Qayrawānī, p. 39).',
+      ar: 'قال النبي ﷺ: « مَنْ نَسِيَ صَلاَةً فَلْيُصَلِّهَا إِذَا ذَكَرَهَا » (مسلم 684). وقال ابن أبي زيد: ومن ذكر صلاة صلاها متى ما ذكرها على نحو ما فاتته (رسالة ابن أبي زيد القيرواني، ص 39).',
+      en: 'The Prophet ﷺ said: "Whoever forgets a prayer, let him pray it when he remembers it" (Muslim 684). Ibn Abī Zayd: whoever remembers a prayer prays it whenever he remembers it, as it was missed (Ibn Abī Zayd al-Qayrawānī, *ar-Risāla*, p. 39).',
     },
     reference: {
       courseSlug: 'bases-fiqh-ibadat-salat',
@@ -217,9 +217,9 @@ const questions: Question[] = [
     type: 'single',
     difficulty: 'medium',
     question: {
-      fr: 'Que dit-on en se redressant de l\'inclinaison (ruku\') ?',
-      ar: 'ماذا يُقال عند الرفع من الركوع؟',
-      en: 'What is said when rising from the bowing (ruku\')?',
+      fr: 'Que dit l\'imam, ou celui qui prie seul, en se redressant de l\'inclinaison (ruku\') ?',
+      ar: 'ماذا يقول الإمام أو المصلي وحده عند الرفع من الركوع؟',
+      en: 'What does the imam, or one praying alone, say when rising from the bowing (ruku\')?',
     },
     options: [
       { id: 'a', text: { fr: 'Allahu akbar', ar: 'الله أكبر', en: 'Allahu akbar' } },
@@ -229,9 +229,9 @@ const questions: Question[] = [
     ],
     correctAnswer: 1,
     explanation: {
-      fr: 'Abu Hurayra : le Messager d\'Allah ﷺ faisait le takbir en se levant puis en s\'inclinant, « puis il disait : Sami\'a Allahu liman hamidah, en relevant son dos de l\'inclinaison » (Al-Bukhari 789, Muslim 392).',
-      ar: 'قال أبو هريرة: كان رسول الله ﷺ يكبّر حين يقوم ثم حين يركع، « ثُمَّ يَقُولُ سَمِعَ اللَّهُ لِمَنْ حَمِدَهُ. حِينَ يَرْفَعُ صُلْبَهُ مِنَ الرَّكْعَةِ » (البخاري 789، مسلم 392).',
-      en: 'Abu Hurayra: the Messenger of Allah ﷺ said the takbir when standing up and then when bowing, "then he would say: Sami\'a Allahu liman hamidah, when raising his back from the bowing" (Al-Bukhari 789, Muslim 392).',
+      fr: 'Abu Hurayra : le Messager d\'Allah ﷺ faisait le takbir en se levant puis en s\'inclinant, « puis il disait : Sami\'a Allahu liman hamidah, en relevant son dos de l\'inclinaison » (Al-Bukhari 789, Muslim 392). Chez Mālik, celui qui prie seul ajoute « Allahumma rabbana wa laka l-hamd » ; l\'imam ne le dit pas, et celui qui prie derrière lui ne dit pas « Sami\'a Allahu liman hamidah » mais seulement « Allahumma rabbana wa laka l-hamd » (*Risāla* d\'Ibn Abī Zayd al-Qayrawānī, p. 27).',
+      ar: 'قال أبو هريرة: كان رسول الله ﷺ يكبّر حين يقوم ثم حين يركع، « ثُمَّ يَقُولُ سَمِعَ اللَّهُ لِمَنْ حَمِدَهُ. حِينَ يَرْفَعُ صُلْبَهُ مِنَ الرَّكْعَةِ » (البخاري 789، مسلم 392). وقال ابن أبي زيد: ثم تقول اللهم ربنا ولك الحمد إن كنت وحدك ولا يقولها الإمام ولا يقول المأموم سمع الله لمن حمده ويقول اللهم ربنا ولك الحمد (رسالة ابن أبي زيد القيرواني، ص 27).',
+      en: 'Abu Hurayra: the Messenger of Allah ﷺ said the takbir when standing up and then when bowing, "then he would say: Sami\'a Allahu liman hamidah, when raising his back from the bowing" (Al-Bukhari 789, Muslim 392). For Mālik, one praying alone adds "Allahumma rabbana wa laka l-hamd"; the imam does not say it, and the one praying behind him does not say "Sami\'a Allahu liman hamidah" but only "Allahumma rabbana wa laka l-hamd" (Ibn Abī Zayd al-Qayrawānī, *ar-Risāla*, p. 27).',
     },
     reference: {
       courseSlug: 'bases-fiqh-ibadat-salat',
@@ -341,9 +341,9 @@ const questions: Question[] = [
     ],
     correctAnswer: 0, // 1 rak'a
     explanation: {
-      fr: 'Le Prophète ﷺ a dit : « Le Witr est une rak\'a à la fin de la nuit » (Muslim 752), et : « Faites du Witr la dernière de vos prières de la nuit » (Al-Bukhari 998).',
-      ar: 'قال النبي ﷺ: « الْوِتْرُ رَكْعَةٌ مِنْ آخِرِ اللَّيْلِ » (مسلم 752)، وقال: « اجْعَلُوا آخِرَ صَلاَتِكُمْ بِاللَّيْلِ وِتْرًا » (البخاري 998).',
-      en: 'The Prophet ﷺ said: "Witr is one rak\'a at the end of the night" (Muslim 752), and: "Make Witr the last of your prayers at night" (Al-Bukhari 998).',
+      fr: 'Le Prophète ﷺ a dit : « Le Witr est une rak\'a à la fin de la nuit » (Muslim 752), et : « Faites du Witr la dernière de vos prières de la nuit » (Al-Bukhari 998). Chez Mālik, le Witr est d\'une rak\'a, précédée d\'au moins deux rak\'at (le shaf\') : « nul ne doit faire le Witr d\'une seule rak\'a sans rien avant elle » (*al-Mudawwana*, t. 1, p. 212 ; *Risāla* d\'Ibn Abī Zayd al-Qayrawānī, p. 34).',
+      ar: 'قال النبي ﷺ: « الْوِتْرُ رَكْعَةٌ مِنْ آخِرِ اللَّيْلِ » (مسلم 752)، وقال: « اجْعَلُوا آخِرَ صَلاَتِكُمْ بِاللَّيْلِ وِتْرًا » (البخاري 998). والوتر عند مالك ركعة يسبقها شفع: لَا يَنْبَغِي لِأَحَدٍ أَنْ يُوتِرَ بِوَاحِدَةٍ لَيْسَ قَبْلَهَا شَيْءٌ لَا فِي حَضَرٍ وَلَا فِي سَفَرٍ (المدونة، ج 1 ص 212)؛ وقال ابن أبي زيد: وأقل الشفع ركعتان (رسالة ابن أبي زيد القيرواني، ص 34).',
+      en: 'The Prophet ﷺ said: "Witr is one rak\'a at the end of the night" (Muslim 752), and: "Make Witr the last of your prayers at night" (Al-Bukhari 998). For Mālik, Witr is one rak\'a preceded by at least two rak\'at (the shaf\'): "no one should pray Witr as a single rak\'a with nothing before it" (*al-Mudawwana*, vol. 1, p. 212; Ibn Abī Zayd al-Qayrawānī, *ar-Risāla*, p. 34).',
     },
     reference: {
       courseSlug: 'bases-fiqh-ibadat-salat',
@@ -481,9 +481,9 @@ const questions: Question[] = [
     ],
     correctAnswer: 1,
     explanation: {
-      fr: 'Le Prophète ﷺ dit à Mu\'awiya ibn al-Hakam : « Cette prière ne convient à rien des paroles des gens ; elle n\'est que glorification, takbir et récitation du Coran » (Muslim 537). Pour signaler une erreur : « Le tasbih est pour les hommes, et le battement des mains pour les femmes » (Al-Bukhari 1203).',
-      ar: 'قال النبي ﷺ لمعاوية بن الحكم: « إِنَّ هَذِهِ الصَّلاَةَ لاَ يَصْلُحُ فِيهَا شَىْءٌ مِنْ كَلاَمِ النَّاسِ إِنَّمَا هُوَ التَّسْبِيحُ وَالتَّكْبِيرُ وَقِرَاءَةُ الْقُرْآنِ » (مسلم 537). وللتنبيه على الخطأ: « التَّسْبِيحُ لِلرِّجَالِ وَالتَّصْفِيقُ لِلنِّسَاءِ » (البخاري 1203).',
-      en: 'The Prophet ﷺ said to Mu\'awiya ibn al-Hakam: "Nothing of people\'s speech is fitting in this prayer; it is only glorification, takbir and recitation of the Qur\'an" (Muslim 537). To point out a mistake: "Tasbih is for men, and clapping is for women" (Al-Bukhari 1203).',
+      fr: 'Le Prophète ﷺ dit à Mu\'awiya ibn al-Hakam : « Cette prière ne convient à rien des paroles des gens ; elle n\'est que glorification, takbir et récitation du Coran » (Muslim 537). Pour signaler une erreur : « Le tasbih est pour les hommes, et le battement des mains pour les femmes » (Al-Bukhari 1203) ; Mālik était d\'avis que la glorification vaut pour les hommes et les femmes ensemble, d\'après la parole « Que celui à qui il arrive quelque chose dans sa prière dise Subḥān Allāh » (*al-Mudawwana*, t. 1, p. 190).',
+      ar: 'قال النبي ﷺ لمعاوية بن الحكم: « إِنَّ هَذِهِ الصَّلاَةَ لاَ يَصْلُحُ فِيهَا شَىْءٌ مِنْ كَلاَمِ النَّاسِ إِنَّمَا هُوَ التَّسْبِيحُ وَالتَّكْبِيرُ وَقِرَاءَةُ الْقُرْآنِ » (مسلم 537). وللتنبيه على الخطأ: « التَّسْبِيحُ لِلرِّجَالِ وَالتَّصْفِيقُ لِلنِّسَاءِ » (البخاري 1203)؛ وقال ابن القاسم: كَانَ مَالِكٌ يُضَعِّفُ التَّصْفِيقَ لِلنِّسَاءِ… وَكَانَ يَرَى التَّسْبِيحَ لِلرِّجَالِ وَالنِّسَاءِ جَمِيعًا (المدونة، ج 1 ص 190).',
+      en: 'The Prophet ﷺ said to Mu\'awiya ibn al-Hakam: "Nothing of people\'s speech is fitting in this prayer; it is only glorification, takbir and recitation of the Qur\'an" (Muslim 537). To point out a mistake: "Tasbih is for men, and clapping is for women" (Al-Bukhari 1203); Mālik held that glorification applies to men and women alike, on the basis of the saying "Whoever is troubled by something in his prayer, let him say Subḥān Allāh" (*al-Mudawwana*, vol. 1, p. 190).',
     },
     reference: {
       courseSlug: 'bases-fiqh-ibadat-salat',
@@ -509,9 +509,9 @@ const questions: Question[] = [
     ],
     correctAnswer: 2, // Se baser sur le certain
     explanation: {
-      fr: 'Le Prophète ﷺ a dit : « Quand l\'un de vous doute dans sa prière et ne sait pas combien il a prié, trois ou quatre, qu\'il rejette le doute et se base sur ce dont il est certain, puis qu\'il se prosterne deux fois avant de faire le salam » (Muslim 571). Ibn \'Umar disait de même : prier ce que l\'on pense avoir oublié, puis les deux prosternations (Al-Muwaṭṭa\' 3, 46).',
-      ar: 'قال النبي ﷺ: « إِذَا شَكَّ أَحَدُكُمْ فِي صَلاَتِهِ فَلَمْ يَدْرِ كَمْ صَلَّى ثَلاَثًا أَمْ أَرْبَعًا فَلْيَطْرَحِ الشَّكَّ وَلْيَبْنِ عَلَى مَا اسْتَيْقَنَ ثُمَّ يَسْجُدُ سَجْدَتَيْنِ قَبْلَ أَنْ يُسَلِّمَ » (مسلم 571). وكذلك قال ابن عمر: يصلي ما ظنّ أنه نسيه ثم يسجد سجدتي السهو (الموطأ 3، 46).',
-      en: 'The Prophet ﷺ said: "When one of you doubts in his prayer and does not know how much he has prayed, three or four, let him cast aside the doubt and build on what he is certain of, then prostrate twice before saying the salam" (Muslim 571). Ibn \'Umar said likewise: pray what one thinks one has forgotten, then the two prostrations (Al-Muwatta\' 3, 46).',
+      fr: 'Le Prophète ﷺ a dit : « Quand l\'un de vous doute dans sa prière et ne sait pas combien il a prié, trois ou quatre, qu\'il rejette le doute et se base sur ce dont il est certain, puis qu\'il se prosterne deux fois avant de faire le salam » (Muslim 571). Ibn \'Umar disait de même : prier ce que l\'on pense avoir oublié, puis les deux prosternations (Al-Muwaṭṭa\' 3, 46). Chez Mālik, ces deux prosternations se font après le salam, car la rak\'a ajoutée est peut-être en trop : il se base sur le certain, ajoute une quatrième rak\'a et se prosterne après son salam (*Risāla* d\'Ibn Abī Zayd al-Qayrawānī, p. 38) ; al-Bājī comprend le « salam » du hadith comme celui du tashahhud (al-Bājī, *al-Muntaqā*, t. 1, p. 177).',
+      ar: 'قال النبي ﷺ: « إِذَا شَكَّ أَحَدُكُمْ فِي صَلاَتِهِ فَلَمْ يَدْرِ كَمْ صَلَّى ثَلاَثًا أَمْ أَرْبَعًا فَلْيَطْرَحِ الشَّكَّ وَلْيَبْنِ عَلَى مَا اسْتَيْقَنَ ثُمَّ يَسْجُدُ سَجْدَتَيْنِ قَبْلَ أَنْ يُسَلِّمَ » (مسلم 571). وكذلك قال ابن عمر: يصلي ما ظنّ أنه نسيه ثم يسجد سجدتي السهو (الموطأ 3، 46). والسجود عند مالك هنا بعد السلام، قال ابن أبي زيد: ومن لم يدر ما صلى أثلاث ركعات أم أربعا بنى على اليقين وصلى ما شك فيه وأتى برابعة وسجد بعد سلامه (رسالة ابن أبي زيد القيرواني، ص 38)؛ وقال الباجي: إنْ كَانَتْ رَابِعَةً فَالسَّجْدَتَانِ تَرْغِيمُ الشَّيْطَانِ دَلِيلٌ أَيْضًا عَلَى أَنَّ السَّهْوَ بَعْدَ السَّلَامِ (الباجي، المنتقى، ج 1 ص 177).',
+      en: 'The Prophet ﷺ said: "When one of you doubts in his prayer and does not know how much he has prayed, three or four, let him cast aside the doubt and build on what he is certain of, then prostrate twice before saying the salam" (Muslim 571). Ibn \'Umar said likewise: pray what one thinks one has forgotten, then the two prostrations (Al-Muwatta\' 3, 46). For Mālik, these two prostrations come after the salam, since the added rak\'a may be one too many: he builds on certainty, adds a fourth rak\'a and prostrates after his salam (Ibn Abī Zayd al-Qayrawānī, *ar-Risāla*, p. 38); al-Bājī understands the "salam" of the hadith as that of the tashahhud (al-Bājī, *al-Muntaqā*, vol. 1, p. 177).',
     },
     reference: {
       courseSlug: 'bases-fiqh-ibadat-salat',
