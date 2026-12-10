@@ -83,14 +83,58 @@ export function getHijriMonth(date: Date = new Date()): number {
   return Number(hijriMonthFormatter.format(date))
 }
 
+/**
+ * Noms des mois hégiriens en caractères latins, de Muharram à Dhul-Hijja.
+ *
+ * Intl rend « rabia al awal » en fr-DZ et « Rabiʻ I » en anglais, alors que
+ * les textes du plan écrivent « Rabi' al-Awwal » : la même page se
+ * contredisait. Ces graphies sont celles de weekly-plan.ts, et elles valent
+ * pour le français comme pour l'anglais.
+ */
+const HIJRI_MONTH_NAMES = [
+  'Muharram',
+  'Safar',
+  "Rabi' al-Awwal",
+  "Rabi' ath-Thani",
+  'Jumada al-Ula',
+  'Jumada ath-Thaniya',
+  'Rajab',
+  "Sha'ban",
+  'Ramadan',
+  'Shawwal',
+  "Dhul-Qa'da",
+  'Dhul-Hijja',
+] as const
+
+/** Suffixe d'ère : « 1448 H » en français, « 1448 AH » en anglais. */
+const HIJRI_ERA: Record<Exclude<Locale, 'ar'>, string> = { fr: 'H', en: 'AH' }
+
+// L'arabe n'a pas ce problème : Intl y donne déjà « ١ ربيع الأول ١٤٤٨ هـ »
+const hijriPartsFormatter = new Intl.DateTimeFormat('en-u-ca-islamic-umalqura', {
+  day: 'numeric',
+  month: 'numeric',
+  year: 'numeric',
+  timeZone: 'Africa/Algiers',
+})
+
 /** Date hégirienne complète, dans la langue de lecture. */
 export function formatHijriDate(locale: Locale, date: Date = new Date()): string {
-  return new Intl.DateTimeFormat(`${LOCALE_TAGS[locale]}-u-ca-islamic-umalqura`, {
-    day: 'numeric',
-    month: 'long',
-    year: 'numeric',
-    timeZone: 'Africa/Algiers',
-  }).format(date)
+  if (locale === 'ar') {
+    return new Intl.DateTimeFormat(`${LOCALE_TAGS.ar}-u-ca-islamic-umalqura`, {
+      day: 'numeric',
+      month: 'long',
+      year: 'numeric',
+      timeZone: 'Africa/Algiers',
+    }).format(date)
+  }
+
+  const parts = hijriPartsFormatter.formatToParts(date)
+  const value = (type: Intl.DateTimeFormatPartTypes) =>
+    parts.find(p => p.type === type)?.value ?? ''
+
+  const month = HIJRI_MONTH_NAMES[Number(value('month')) - 1]
+
+  return `${value('day')} ${month} ${value('year')} ${HIJRI_ERA[locale]}`
 }
 
 /** Bornes de la semaine courante : « vendredi 7 août → jeudi 13 août ». */

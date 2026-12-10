@@ -9,6 +9,7 @@
     "lint": "eslint .",
     "test": "vitest",
     "clean": "rm -rf .next",
+    "fb:mosquee": "esbuild scripts/mosquee-fb-image.ts --bundle --platform=node --format=esm --packages=external --outfile=.next/cache/mosquee-fb-image.mjs --log-level=warning && node .next/cache/mosquee-fb-image.mjs",
     "fb:post": "node scripts/facebook-daily-post.mjs",
     "fb:preview": "node scripts/facebook-daily-post.mjs --preview",
     "fb:reset": "node scripts/facebook-daily-post.mjs --reset"

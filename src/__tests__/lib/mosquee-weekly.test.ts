@@ -10,6 +10,7 @@ import {
   getWeekIndex,
   getHijriMonth,
   getWeeklyLesson,
+  formatHijriDate,
   getUpcomingLessons,
   resolveEntry,
   SEQUENCE_LENGTH,
@@ -136,6 +137,18 @@ describe('rotation hebdomadaire', () => {
     const afterSwitch = new Date('2026-08-13T23:30:00Z')
     expect(getWeekIndex(beforeSwitch)).toBe(0)
     expect(getWeekIndex(afterSwitch)).toBe(1)
+  })
+
+  // Intl rendait « 1 rabia al awal 1448 AH » en français, sur une page dont le
+  // texte dit « Nous sommes en Rabi' al-Awwal ».
+  it('écrit le mois hégirien comme les textes du plan', () => {
+    const rabiAwwal = new Date('2026-08-14T10:00:00Z')
+    expect(getHijriMonth(rabiAwwal)).toBe(3)
+
+    expect(formatHijriDate('fr', rabiAwwal)).toBe("1 Rabi' al-Awwal 1448 H")
+    expect(formatHijriDate('en', rabiAwwal)).toBe("1 Rabi' al-Awwal 1448 AH")
+    // L'arabe passe par Intl, qui est déjà correct
+    expect(formatHijriDate('ar', rabiAwwal)).toContain('ربيع الأول')
   })
 
   it("reste sur la semaine 0 avant la date d'origine", () => {
