@@ -5,7 +5,9 @@
  * leçons 019 à 027) : prière du voyageur et du malade, vendredi, deux fêtes,
  * prière funéraire, éclipse, demande de pluie, prosternations de récitation et
  * de gratitude, rattrapage des prières manquées. Chaque explication cite sa
- * preuve : Coran, hadith authentique numéroté ou Al-Muwaṭṭa' de Mālik.
+ * preuve : Coran, hadith authentique numéroté ou Al-Muwaṭṭa' de Mālik ; les
+ * réponses suivent la position malikite des leçons (al-Mudawwana, ar-Risāla,
+ * al-Kāfī, al-Istidhkār).
  *
  * Niveau : Intermédiaire
  * Questions : 15
@@ -215,28 +217,28 @@ const questions: Question[] = [
     type: 'single',
     difficulty: 'medium',
     question: {
-      fr: 'Sulayk entra le vendredi pendant le prêche et s\'assit sans prier. Que lui dit le Prophète ﷺ ?',
-      ar: 'دخل سليك يوم الجمعة والنبي ﷺ يخطب فجلس ولم يصل. فماذا قال له؟',
-      en: 'Sulayk came in on Friday during the sermon and sat down without praying. What did the Prophet ﷺ tell him?',
+      fr: 'Selon l\'imam Mālik, que fait celui qui entre à la mosquée le vendredi alors que l\'imam est sorti pour le prêche ?',
+      ar: 'على مذهب الإمام مالك، ماذا يفعل من دخل المسجد يوم الجمعة بعد خروج الإمام للخطبة؟',
+      en: 'According to Imam Mālik, what does someone do who enters the mosque on Friday after the imam has come out for the sermon?',
     },
     options: [
-      { id: 'a', text: { fr: '« Reste assis et écoute »', ar: 'اجلس واستمع', en: '"Stay seated and listen"' } },
-      { id: 'b', text: { fr: '« Prie quatre rak\'at après le prêche »', ar: 'صل أربعا بعد الخطبة', en: '"Pray four rak\'as after the sermon"' } },
-      { id: 'c', text: { fr: '« Sors et reviens plus tôt la prochaine fois »', ar: 'اخرج وبكّر في المرة القادمة', en: '"Go out and come earlier next time"' } },
-      { id: 'd', text: { fr: '« Lève-toi, prie deux rak\'at, et fais-les courtes »', ar: 'قم فاركع ركعتين وتجوّز فيهما', en: '"Get up, pray two rak\'as, and keep them short"' } },
+      { id: 'a', text: { fr: 'Il s\'assoit et ne prie pas', ar: 'يجلس ولا يركع', en: 'He sits and does not pray' } },
+      { id: 'b', text: { fr: 'Il prie quatre rak\'at avant de s\'asseoir', ar: 'يصلي أربعا ثم يجلس', en: 'He prays four rak\'as before sitting' } },
+      { id: 'c', text: { fr: 'Il reste debout au fond jusqu\'à la prière', ar: 'يبقى قائما في آخر المسجد حتى الصلاة', en: 'He stays standing at the back until the prayer' } },
+      { id: 'd', text: { fr: 'Il ressort et revient après le prêche', ar: 'يخرج ثم يرجع بعد الخطبة', en: 'He goes out and comes back after the sermon' } },
     ],
-    correctAnswer: 3,
+    correctAnswer: 0,
     explanation: {
-      fr: '« Ô Sulayk, lève-toi, prie deux rak\'at et fais-les courtes. » Puis il dit : quand l\'un de vous vient le vendredi pendant que l\'imam prêche, qu\'il prie deux rak\'at courtes (Muslim 875).',
-      ar: 'قال النبي ﷺ: « يَا سُلَيْكُ قُمْ فَارْكَعْ رَكْعَتَيْنِ وَتَجَوَّزْ فِيهِمَا » (مسلم 875).',
-      en: '"O Sulayk, get up, pray two rak\'as and keep them short." Then he said: when one of you comes on Friday while the imam is preaching, let him pray two short rak\'as (Muslim 875).',
+      fr: 'Mālik : « Celui qui entre après que l\'imam est sorti s\'assoit et ne prie pas » (*al-Mudawwana*, t. 1, p. 229). Leur fondement : au temps de \'Umar, on priait jusqu\'à ce qu\'il sorte, et Ibn Shihāb dit : « La sortie de l\'imam interrompt la prière, et sa parole interrompt la parole » (Al-Muwaṭṭa\' 5, 7). Ibn \'Abd al-Barr cite le hadith de Sulayk, puis rapporte que Mālik tient que celui qui vient pendant le prêche s\'assoit sans prier, à cause de ce que dit Ibn Shihāb, une pratique répandue au temps de \'Umar (Ibn \'Abd al-Barr, *al-Istidhkār*, t. 2, p. 24).',
+      ar: 'قال مالك: وَمَنْ دَخَلَ بَعْدَمَا خَرَجَ الْإِمَامُ فَلْيَجْلِسْ وَلَا يَرْكَعْ (المدونة، ج 1 ص 229). وأصله ما كانوا عليه زمن عمر، قال ابن شهاب: « فَخُرُوجُ الإِمَامِ يَقْطَعُ الصَّلاَةَ وَكَلاَمُهُ يَقْطَعُ الْكَلاَمَ » (الموطأ 5، 7). وذكر ابن عبد البر حديث سليك، ثم قال: فذهب مالك وأبو حنيفة وأصحابهما والثوري والليث بن سعد إلى أن من جاء يوم الجمعة والإمام يخطب ودخل المسجد أن يجلس ولا يركع لحديث ابن شهاب هذا وهو سنة وعمل مستفيض في زمن عمر وغيره (ابن عبد البر، الاستذكار، ج 2 ص 24).',
+      en: 'Mālik: "Whoever enters after the imam has come out sits and does not pray" (*al-Mudawwana*, vol. 1, p. 229). Their basis: in the time of \'Umar people prayed until he came out, and Ibn Shihāb said: "The imam\'s coming out ends the prayer, and his speaking ends the talk" (Al-Muwatta\' 5, 7). Ibn \'Abd al-Barr cites the hadith of Sulayk, then reports that Mālik holds that whoever comes during the sermon sits without praying, because of what Ibn Shihāb said, a widespread practice in the time of \'Umar (Ibn \'Abd al-Barr, *al-Istidhkār*, vol. 2, p. 24).',
     },
     reference: {
       courseSlug: 'bases-fiqh-salawat-khassa',
       lessonId: 'lesson-021',
     },
     points: 15,
-    tags: ['salat', 'jumua', 'tahiyyat-al-masjid'],
+    tags: ['salat', 'jumua', 'khutba'],
   },
   {
     id: 'salawat-q009',
@@ -304,16 +306,16 @@ const questions: Question[] = [
       en: 'When he went out to pray for rain, what did the Prophet ﷺ do as he turned towards the qibla?',
     },
     options: [
-      { id: 'a', text: { fr: 'Il retourna son manteau, puis pria deux rak\'at', ar: 'قلب رداءه وصلى ركعتين', en: 'He turned his cloak inside out, then prayed two rak\'as' } },
+      { id: 'a', text: { fr: 'Il retourna son manteau, puis pria deux rak\'at', ar: 'قلب رداءه وصلى ركعتين', en: 'He turned his cloak around, then prayed two rak\'as' } },
       { id: 'b', text: { fr: 'Il alluma un feu', ar: 'أوقد نارا', en: 'He lit a fire' } },
       { id: 'c', text: { fr: 'Il frappa la terre de son bâton', ar: 'ضرب الأرض بعصاه', en: 'He struck the ground with his staff' } },
       { id: 'd', text: { fr: 'Il fit l\'adhān lui-même', ar: 'أذّن بنفسه', en: 'He made the adhān himself' } },
     ],
     correctAnswer: 0,
     explanation: {
-      fr: '\'Abd Allāh ibn Zayd : il sortit à l\'esplanade et demanda la pluie ; il se tourna vers la qibla, retourna son manteau et pria deux rak\'at (al-Bukhārī 1012).',
-      ar: 'قال عبد الله بن زيد: « خَرَجَ إِلَى الْمُصَلَّى فَاسْتَسْقَى، فَاسْتَقْبَلَ الْقِبْلَةَ، وَقَلَبَ رِدَاءَهُ، وَصَلَّى رَكْعَتَيْنِ » (البخاري 1012).',
-      en: '\'Abd Allāh ibn Zayd: he went out to the prayer ground and prayed for rain; he turned towards the qibla, turned his cloak inside out and prayed two rak\'as (al-Bukhārī 1012).',
+      fr: '\'Abd Allāh ibn Zayd : il sortit à l\'esplanade et demanda la pluie ; il se tourna vers la qibla, retourna son manteau et pria deux rak\'at (al-Bukhārī 1012). Dans l\'école de Mālik, l\'imam prie d\'abord deux rak\'at, puis fait deux prêches ; ensuite il fait face à la qibla et retourne son manteau : « Il met ce qui est sur sa droite sur sa gauche, et ce qui est sur sa gauche sur sa droite […] ; il ne le renverse pas en mettant le bas en haut et le haut en bas » (*al-Mudawwana*, t. 1, p. 244 ; Ibn \'Abd al-Barr, *al-Kāfī fī fiqh ahl al-Madīna*, t. 1, p. 268).',
+      ar: 'قال عبد الله بن زيد: « خَرَجَ إِلَى الْمُصَلَّى فَاسْتَسْقَى، فَاسْتَقْبَلَ الْقِبْلَةَ، وَقَلَبَ رِدَاءَهُ، وَصَلَّى رَكْعَتَيْنِ » (البخاري 1012). وفي مذهب مالك يصلي الإمام ركعتين ثم يخطب خطبتين، ثم يستقبل القبلة ويحوّل رداءه، قال مالك: يَجْعَلُ الَّذِي عَلَى يَمِينِهِ عَلَى شِمَالِهِ وَاَلَّذِي عَلَى شِمَالِهِ عَلَى يَمِينِهِ حِينَ يَسْتَقْبِلُ الْقِبْلَةَ، وَلَا يَقْلِبْهُ فَيَجْعَلْ الْأَسْفَلَ الْأَعْلَى وَالْأَعْلَى الْأَسْفَلَ (المدونة، ج 1 ص 244؛ ابن عبد البر، الكافي في فقه أهل المدينة، ج 1 ص 268).',
+      en: '\'Abd Allāh ibn Zayd: he went out to the prayer ground and prayed for rain; he turned towards the qibla, turned his cloak around and prayed two rak\'as (al-Bukhārī 1012). In Mālik\'s school the imam first prays two rak\'as, then gives two sermons; then he faces the qibla and turns his cloak around: "He puts what is on his right onto his left, and what is on his left onto his right […]; he does not turn it upside down, putting the bottom at the top and the top at the bottom" (*al-Mudawwana*, vol. 1, p. 244; Ibn \'Abd al-Barr, *al-Kāfī*, vol. 1, p. 268).',
     },
     reference: {
       courseSlug: 'bases-fiqh-salawat-khassa',
@@ -396,9 +398,9 @@ const questions: Question[] = [
     ],
     correctAnswer: 3,
     explanation: {
-      fr: 'Jābir : « Il pria le \'Aṣr après le coucher du soleil, puis pria ensuite le Maghrib » (al-Bukhārī 596). La prière manquée se rattrape avant celle de l\'heure.',
-      ar: 'قال جابر: « فَصَلَّى الْعَصْرَ بَعْدَ مَا غَرَبَتِ الشَّمْسُ، ثُمَّ صَلَّى بَعْدَهَا الْمَغْرِبَ » (البخاري 596).',
-      en: 'Jābir: "He prayed \'Aṣr after the sun had set, then prayed Maghrib after it" (al-Bukhārī 596). The missed prayer is made up before the current one.',
+      fr: 'Jābir : « Il pria le \'Aṣr après le coucher du soleil, puis pria ensuite le Maghrib » (al-Bukhārī 596). Ibn Abī Zayd : si les prières manquées sont peu nombreuses, moins d\'un jour et une nuit, on commence par elles, même si le temps de la prière de l\'heure passe ; si elles sont nombreuses, on commence par celle dont on craint de manquer le temps (*Risāla* d\'Ibn Abī Zayd al-Qayrawānī, p. 39).',
+      ar: 'قال جابر: « فَصَلَّى الْعَصْرَ بَعْدَ مَا غَرَبَتِ الشَّمْسُ، ثُمَّ صَلَّى بَعْدَهَا الْمَغْرِبَ » (البخاري 596). وقال ابن أبي زيد: وإن كانت يسيرة أقل من صلاة يوم وليلة بدأ بهن وإن فات وقت ما هو في وقته وإن كثرت بدأ بما يخاف فوات وقته (رسالة ابن أبي زيد القيرواني، ص 39).',
+      en: 'Jābir: "He prayed \'Aṣr after the sun had set, then prayed Maghrib after it" (al-Bukhārī 596). Ibn Abī Zayd: if the missed prayers are few, less than a day and a night, one begins with them, even if the time of the current prayer passes; if they are many, one begins with the prayer whose time one fears to miss (Ibn Abī Zayd al-Qayrawānī, *ar-Risāla*, p. 39).',
     },
     reference: {
       courseSlug: 'bases-fiqh-salawat-khassa',
@@ -457,9 +459,9 @@ export const quizSalawatKhassa: Quiz = {
     en: 'Test your knowledge of the special prayers: travel, illness, Friday, the two \'Eids, funerals, eclipse, rain, prostrations, missed prayers.',
   },
   instructions: {
-    fr: 'Chaque explication cite sa preuve : le Coran, un hadith authentique avec son numéro, ou Al-Muwaṭṭa\' de Mālik.',
-    ar: 'كل شرح يذكر دليله: القرآن، أو حديثا صحيحا برقمه، أو موطأ مالك.',
-    en: 'Each explanation gives its proof: the Quran, an authentic hadith with its number, or Mālik\'s Al-Muwaṭṭa\'.',
+    fr: 'Chaque explication cite sa preuve : le Coran, un hadith authentique avec son numéro, Al-Muwaṭṭa\' de Mālik ou un livre de l\'école malikite.',
+    ar: 'كل شرح يذكر دليله: القرآن، أو حديثا صحيحا برقمه، أو موطأ مالك، أو كتابا من كتب المذهب المالكي.',
+    en: 'Each explanation gives its proof: the Quran, an authentic hadith with its number, Mālik\'s Al-Muwaṭṭa\' or a book of the Mālikī school.',
   },
   questions,
   duration: 12,
