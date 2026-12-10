@@ -125,6 +125,15 @@ _LIVRES = [
     (r'الجواهر المضيه|الحلو', 1163, 'al-Jawāhir al-Muḍiyya', [6725]),
     (r'مجموعه رسايل|نواقض الاسلام', 11381, "Majmū'at Rasā'il", []),
     (r'السلطانيه', 1681, 'Ṣaḥīḥ al-Bukhārī (as-Sulṭāniyya)', []),
+    # fiqh malikite (cours de fiqh) ; « رسالة ابن أبي زيد » sans article : pas confondue avec ar-Risāla d'ash-Shāfi'ī
+    (r'المدونه', 587, 'al-Mudawwana', []),
+    (r'الاستذكار', 1722, "al-Istidhkār", []),
+    (r'المنتقي', 6684, 'al-Muntaqā', []),
+    (r'رساله ابن ابي زيد', 11373, 'ar-Risāla (Ibn Abī Zayd)', []),
+    (r'الكافي في فقه اهل المدينه', 7367, 'al-Kāfī', []),
+    (r'التلقين', 7262, 'at-Talqīn', []),
+    (r'المعونه علي مذهب', 9627, "al-Ma'ūna", []),
+    (r'الذخيره', 1717, 'adh-Dhakhīra', []),
     (r'(?<!ط )(?<!مؤسسه )الرساله', 8180, 'ar-Risāla', []),
     (r'ابن خلدون|المقدمه', 12320, 'Muqaddima (Ibn Khaldūn)', [22870]),
 ]
