@@ -45,6 +45,8 @@ Quel en est le statut dans l'école ? Al-Bājī rapporte, d'après deux maîtres
 
 Et selon une autre version rapportée de Mālik par Ibn 'Abd al-Barr : *« Mālik a dit : il n'y a pas de mal à se raser la tête, à se couper les ongles et la moustache et à se raser le pubis pendant les dix jours de Dhū al-Ḥijja »* (Ibn 'Abd al-Barr, *al-Istidhkār*, t. 4, p. 85).
 
+Pourquoi Mālik était-il plus souple ? Parce que ce hadith a une histoire chez lui. Mālik lui-même l'a rapporté, puis, dit Ibn 'Abd al-Barr : *« Mālik a cessé de transmettre ce hadith à la fin de sa vie »* (Ibn 'Abd al-Barr, *al-Istidhkār*, t. 4, p. 85). Il signale aussi que certains rapporteurs l'ont transmis comme parole de Umm Salama elle-même, et non du Prophète ﷺ, et que pour cette raison un groupe de spécialistes du hadith a jugé faible son attribution au Prophète ﷺ ; d'autres l'ont jugé authentique : *« Quant à Aḥmad ibn Ḥanbal, il a dit : il est authentique dans la version de Mālik »* (Ibn 'Abd al-Barr, *al-Istidhkār*, t. 4, p. 85). Et le hadith figure dans le Ṣaḥīḥ de Muslim, comme tu l'as vu.
+
 En résumé, dans l'école : s'abstenir est recommandé, mais ce n'est pas interdit. Si tu t'abstiens, c'est bien ; et si tu coupes tes cheveux ou tes ongles, tu ne commets pas de péché.
 
 ---

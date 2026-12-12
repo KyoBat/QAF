@@ -45,6 +45,8 @@ What is its ruling in the school? Al-Bājī reports from two Mālikī masters: *
 
 And in another report from Mālik, mentioned by Ibn 'Abd al-Barr: *"Mālik said: there is no harm in shaving the head, trimming the nails and the moustache, and shaving the pubic hair during the ten days of Dhū al-Ḥijja"* (Ibn 'Abd al-Barr, *al-Istidhkār*, vol. 4, p. 85).
 
+Why was Mālik more lenient? Because this hadith has a story with him. Mālik himself narrated it, and then, says Ibn 'Abd al-Barr: *"Mālik stopped narrating this hadith at the end of his life"* (Ibn 'Abd al-Barr, *al-Istidhkār*, vol. 4, p. 85). He also notes that some narrators transmitted it as the words of Umm Salama herself, not of the Prophet ﷺ, and that for this reason a group of hadith scholars judged its attribution to the Prophet ﷺ weak, while others judged it authentic: *"As for Aḥmad ibn Ḥanbal, he said: it is authentic in Mālik's narration"* (Ibn 'Abd al-Barr, *al-Istidhkār*, vol. 4, p. 85). And the hadith is in Muslim's Ṣaḥīḥ, as you have seen.
+
 In short, in the school: refraining is recommended, but it is not forbidden. If you refrain, that is good; and if you cut your hair or nails, there is no sin on you.
 
 ---
