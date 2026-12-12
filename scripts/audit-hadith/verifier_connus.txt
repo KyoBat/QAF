@@ -255,6 +255,9 @@ check_quiz exams/fiqh-famille/exam-fiqh-famille-final.ts | (rien)
 check_quiz exams/fiqh-famille/exam-fiqh-famille-final.ts | --- degrés (refs_grades) ---
 check_quiz exams/fiqh-muamalat/exam-fiqh-muamalat-final.ts | (rien)
 check_quiz exams/fiqh-muamalat/exam-fiqh-muamalat-final.ts | --- degrés (refs_grades) ---
+check_quiz exams/fiqh-muamalat/exam-fiqh-muamalat-final.ts | 30 questions, 1 remarque(s)
+check_quiz exams/fiqh-muamalat/exam-fiqh-muamalat-final.ts | ABSENT du corpus (ou sans numéro) : « وَلَيْسَ لِهَذَا عِنْدَنَا حَدٌّ مَعْرُوفٌ، وَلَا أَمْرٌ مَعْمُولٌ بِه »
+check_quiz exams/fiqh-muamalat/exam-fiqh-muamalat-final.ts | muamalat-vente-002
 check_quiz exams/hadith/exam-hadith-final.ts | (rien)
 check_quiz exams/hadith/exam-hadith-final.ts | --- degrés (refs_grades) ---
 check_quiz exams/hadith/exam-hadith-final.ts | 60 questions, 1 remarque(s)
