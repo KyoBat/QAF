@@ -1,213 +1,244 @@
 /**
- * Hajj - Lesson 003: Ihram and the Miqat
- * English content - aligned on the verified French version
+ * Hajj - Lesson 003: Iḥrām and the mīqāts
+ * English content - translated from the sourced Arabic version (sources: Qur'an, Bukhari, Muslim, Muwatta, Ibn Abī Zayd's Risāla, al-Mudawwana, al-Kāfī, International Islamic Fiqh Academy)
  */
 
-export const content = `# 📜 الإِحْرَامُ وَالمَوَاقِيت — Ihram and the Miqat
+export const content = `# 📜 الْإِحْرَامُ وَالْمَوَاقِيتُ — Iḥrām and the Mīqāts
 
-> Ihram is the **entry** into the rites of Hajj and 'Umra. The Miqat are the places set by the Prophet ﷺ for entering it.
+> **"Here I am, O Allah, here I am! Here I am, You have no partner, here I am! Praise and blessing are Yours, and the dominion; You have no partner"** — the talbiyah of the Messenger of Allah ﷺ, reported by Ibn 'Umar (Al-Muwatta' 20, 29; Al-Bukhari 1549)
 
----
+> Jabir ibn 'Abd Allah tells of the first hours of the Farewell Hajj: *"We set out with him until we reached Dhu l-Hulayfah. There Asma' bint 'Umays gave birth to Muhammad ibn Abi Bakr; she sent to ask the Messenger of Allah ﷺ: 'What should I do?' He said: 'Bathe, bind yourself with a cloth, and enter iḥrām.' The Messenger of Allah ﷺ prayed in the mosque, then mounted al-Qaswa'; when his she-camel stood up with him on al-Bayda'... he declared the Oneness: 'Here I am, O Allah, here I am! Here I am, You have no partner, here I am! Praise and blessing are Yours, and the dominion; You have no partner.'"* (Muslim 1218).
 
-## 📖 Foundational Texts
+Picture the place: a valley near Madinah called Dhu l-Hulayfah. Thousands of people have camped there. And that night, a woman gives birth! She sends to ask: what should I do? Have I missed Hajj? And the merciful answer comes: "Bathe... and enter iḥrām." Even the woman who has just given birth has her place on this journey.
 
-### 🔷 The Hadith of the Miqat
+Then the Prophet ﷺ prays, mounts his she-camel, and when she stands up with him on the high ground, he raises his voice: "Here I am, O Allah, here I am!" As if the whole desert were repeating it with him.
 
-> **« وَقَّتَ رَسُولُ اللَّهِ ﷺ لأَهْلِ الْمَدِينَةِ ذَا الْحُلَيْفَةِ، وَلأَهْلِ الشَّأْمِ الْجُحْفَةَ، وَلأَهْلِ نَجْدٍ قَرْنَ الْمَنَازِلِ، وَلأَهْلِ الْيَمَنِ يَلَمْلَمَ، فَهُنَّ لَهُنَّ وَلِمَنْ أَتَى عَلَيْهِنَّ مِنْ غَيْرِ أَهْلِهِنَّ، لِمَنْ كَانَ يُرِيدُ الْحَجَّ وَالْعُمْرَةَ »**
->
-> *"The Messenger of Allah ﷺ fixed as Miqat: for the people of Madina, Dhul-Hulaifa; for the people of Sham, Al-Juhfa; for the people of Najd, Qarn Al-Manazil; for the people of Yemen, Yalamlam. These are for them and for whoever passes by them from elsewhere, if he intends Hajj or 'Umra."*
-> — [Al-Bukhari (1526), Muslim (1181); Al-Muwatta' 20, 24 (hadith of Ibn 'Umar)]
-
-### 🔷 The Verse of the Months of Hajj
-
-> **﴿ الْحَجُّ أَشْهُرٌ مَعْلُومَاتٌ فَمَن فَرَضَ فِيهِنَّ الْحَجَّ فَلَا رَفَثَ وَلَا فُسُوقَ وَلَا جِدَالَ فِي الْحَجِّ ﴾**
->
-> *"Hajj is [during] well-known months, so whoever has made Hajj obligatory upon himself therein [by entering the state of ihram], there is [to be for him] no sexual relations and no disobedience and no disputing during Hajj."* [Al-Baqara: 197]
+That moment is **iḥrām**: the door through which one enters Hajj. In this lesson we learn: where do we enter? When? And how?
 
 ---
 
-## 🔍 Linguistic Analysis (التحليل اللغوي)
+## 🔍 What is iḥrām?
 
-### 📜 Vocabulary of Ihram
+Many think iḥrām is the white garment. But the garment is only a sign. Iḥrām, in reality, is an **intention** you make in your heart. Ibn 'Abd al-Barr says: *"Iḥrām is the ihlāl and the intention of what one is setting out for, Hajj or 'Umrah; it makes no difference whether one says it aloud or not, as long as one believes it and intends it"* (Ibn 'Abd al-Barr, *al-Kāfī*, vol. 1, p. 358).
 
-| Term | Arabic | Root | Meaning |
-|------|--------|------|---------|
-| **الإِحْرَام** | Al-Ihram | ح ر م | Making sacred/forbidden; entering consecration |
-| **المِيقَات** | Al-Miqat | و ق ت | Limit of time or place (plural: مَوَاقِيت) |
-| **التَّلْبِيَة** | At-Talbiya | ل ب ب | Answering the call (from لَبَّى: to answer) |
-| **الإِزَار** | Al-Izar | أ ز ر | Waist wrap |
-| **الرِّدَاء** | Ar-Rida' | ر د ي | Cloth worn over the shoulders |
-| **النُّسُك** | An-Nusuk | ن س ك | Rite, act of worship |
+Must one say with the tongue: "O Allah, I want Hajj"? Ibn al-Qāsim said about Mālik: *"Mālik used to say: the talbiyah is enough for him, intending by it the iḥrām he wants, and he does not say: O Allah, I am in iḥrām for Hajj; and that was dearer to him than pronouncing Hajj or 'Umrah"* (*al-Mudawwana*, vol. 1, p. 394).
 
-### 📐 Grammatical Analysis
+So the intention is in the heart, the talbiyah on the tongue, and with both together Hajj begins.
 
-| Segment | Analysis |
-|---------|----------|
-| **وَقَّتَ** | فعل ماض مضعف — intensive past verb (to fix precisely) |
-| **لِأَهْلِ** | جار ومجرور — for the people of |
-| **فَهُنَّ لَهُنَّ** | ضمير عائد على المواقيت — pronoun referring to the Miqat |
-| **لِمَنْ كَانَ يُرِيدُ** | من الموصولة — relative pronoun "whoever intends" |
-
-> 💡 **« فَهُنَّ لَهُنَّ وَلِمَنْ أَتَى عَلَيْهِنَّ »**: each Miqat applies to its people and to whoever passes by it from elsewhere.
+| Arabic Term | Transliteration | Meaning in the texts |
+|-------------|------------------|---------------------|
+| **الإِحْرَام** | Al-Iḥrām | The intention of Hajj or 'Umrah, with the talbiyah (Ibn 'Abd al-Barr, *al-Kāfī*, vol. 1, p. 358) |
+| **المِيقَات** | Al-Mīqāt | The place that one heading for Hajj or 'Umrah does not pass except in iḥrām: "they are for their people and for those who come to them from elsewhere" (Al-Bukhari 1526) |
+| **الإِهْلَال** | Al-Ihlāl | Raising the voice with the talbiyah on entering iḥrām: "he declared the Oneness: Here I am, O Allah, here I am!" (Muslim 1218) |
+| **التَّلْبِيَة** | At-Talbiyah | Saying "Here I am, O Allah, here I am": "the talbiyah of the Messenger of Allah ﷺ" (Al-Muwatta' 20, 29) |
 
 ---
 
-## 📚 Detailed Explanation (الشرح المفصل)
+## 📍 The mīqāts of place: the gates of the sanctuary
 
-### 1️⃣ The Places of the Miqat (المواقيت المكانية)
+Picture the sanctuary as a great house with gates. Whoever is heading for Hajj or 'Umrah enters it only through a gate, and in iḥrām. These gates were set by the Prophet ﷺ: "The Messenger of Allah ﷺ set for the people of Madinah Dhu l-Hulayfah, for the people of Sham al-Juhfah, for the people of Najd Qarn al-Manazil, and for the people of Yemen Yalamlam. They are for their people and for those who come to them from elsewhere, for whoever wants Hajj and 'Umrah; and whoever is closer than them, his starting point is his home; and so on, even the people of Makkah start from Makkah" (Al-Bukhari 1526).
 
-| Miqat | For | Source |
-|-------|-----|--------|
-| **ذُو الحُلَيْفَة** | Madina | Al-Bukhari 1526 |
-| **الجُحْفَة** | Sham | Al-Bukhari 1526 |
-| **قَرْن المَنَازِل** | Najd | Al-Bukhari 1526 |
-| **يَلَمْلَم** | Yemen | Al-Bukhari 1526 |
-| **ذَات عِرْق** | Iraq | Set by 'Umar (Al-Bukhari 1531) |
+When Iraq was conquered, its people came to 'Umar ibn al-Khattab, and he told them: "Look for what lies level with it on your route. And he set Dhat 'Irq for them" (Al-Bukhari 1531). This was an act of 'Umar, may Allah be pleased with him: he reasoned by alignment.
 
-> Whoever lives inside the Miqat enters Ihram from his home, and so on down to the people of Makka, who enter Ihram from Makka (Al-Bukhari 1526).
+| The mīqāt | For which land? | Views of the school's scholars |
+|---------|---------------|------------------|
+| **Dhu l-Hulayfah** | Madinah | *"It is the mīqāt of its people and of everyone who passes it intending Hajj and heading for the House"* (Ibn 'Abd al-Barr, *al-Kāfī*, vol. 1, p. 379) |
+| **Al-Juhfah** | Sham, Egypt and the Maghreb | *"The mīqāt of the people of Sham, Egypt and the Maghreb is al-Juhfah"* (Ibn Abī Zayd al-Qayrawānī, *ar-Risāla*, p. 72) |
+| **Yalamlam** | Yemen | *"And the people of Yemen, Yalamlam"* (Ibn Abī Zayd al-Qayrawānī, *ar-Risāla*, p. 73) |
+| **Qarn** | Najd | *"And the people of Najd, from Qarn"* (Ibn Abī Zayd al-Qayrawānī, *ar-Risāla*, p. 73) |
+| **Dhat 'Irq** | Iraq | *"The mīqāt of the people of Iraq, Persia and what lies beyond, all the lands of Khurasan, is Dhat 'Irq"* (Ibn 'Abd al-Barr, *al-Kāfī*, vol. 1, p. 379) |
+| **From one's home** | Whoever lives closer than the mīqāts | *"Whoever's home is closer than the mīqāt, towards Makkah, starts from his home"* (Ibn 'Abd al-Barr, *al-Kāfī*, vol. 1, p. 380) |
 
-### 2️⃣ The Times of the Miqat (المواقيت الزمانية)
+### 🟡 A Maghrebi passing through Madinah: where does he enter iḥrām?
 
-| Element | Source |
-|---------|--------|
-| **The months of Hajj** | "Well-known months" (Al-Baqara: 197); Ibn 'Umar: Shawwal, Dhul-Qi'da and Dhul-Hijja (Al-Muwatta' 20, 61) |
-| **Last time for Arafat** | Ibn 'Umar: whoever has not stood at Arafat before dawn on the night of Muzdalifa has missed the Hajj (Al-Muwatta' 20, 171) |
-| **'Umra outside the months of Hajj** | 'Umar advised separating Hajj and 'Umra, doing 'Umra outside the months of Hajj (Al-Muwatta' 20, 65) |
+An important question for the people of the Maghreb and Egypt especially. Your mīqāt is al-Juhfah; but what if you visit Madinah first? Ibn Abī Zayd says: *"If they pass through Madinah, it is better for them to enter iḥrām from the mīqāt of its people, Dhu l-Hulayfah"* (Ibn Abī Zayd al-Qayrawānī, *ar-Risāla*, p. 72). And if they wait until al-Juhfah? *"If they delay their iḥrām until al-Juhfah, nothing is due from them"* (Ibn 'Abd al-Barr, *al-Kāfī*, vol. 1, p. 380), because it is their mīqāt.
 
-### 3️⃣ Before Ihram
+But someone whose mīqāt is not al-Juhfah, like the Iraqi or the Yemeni, does not pass Dhu l-Hulayfah if he goes by it: *"Whoever of these passes through Madinah must enter iḥrām from Dhu l-Hulayfah, since he does not pass it on to a mīqāt of his own"* (Ibn Abī Zayd al-Qayrawānī, *ar-Risāla*, p. 73).
 
-| Act | Source |
-|-----|--------|
-| **Ghusl** | The Prophet ﷺ told Asma' bint 'Umays, who had just given birth, to do Ghusl and enter Ihram (Muslim 1218); Ibn 'Umar did Ghusl for Ihram (Al-Muwatta', Book of Hajj) |
-| **Combing, oiling, putting on Izar and Rida'** | The Prophet ﷺ left Madina after combing his hair, oiling it and putting on his Izar and Rida' (Al-Bukhari 1545) |
-| **Perfume** | 'Aisha: "I perfumed the Messenger of Allah ﷺ for his Ihram before he entered it" (Al-Bukhari 1539, Muslim 1189); 🟡 Malik: no harm in oiling oneself before Ihram with an oil containing no perfume (Al-Muwatta', Book of Hajj) |
-| **Praying, then entering Ihram** | The Prophet ﷺ prayed two rak'as in the mosque of Dhul-Hulaifa, then began the Talbiya once his camel stood up (Al-Muwatta' 20, 30) |
+### 🟡 Before the mīqāt, or after it?
 
-### 4️⃣ The Garments of Ihram
+- **Before:** *"Mālik does not like anyone to enter iḥrām before his mīqāt; if he does, it binds him"* (Ibn 'Abd al-Barr, *al-Kāfī*, vol. 1, p. 380). So it is best to enter iḥrām at the mīqāt itself.
+- **After, without iḥrām:** *"Whoever passes the mīqāt intending Hajj or 'Umrah goes back to his mīqāt and enters iḥrām there; if he enters iḥrām after it, he owes a blood sacrifice (dam), whether he did it on purpose, forgot or did not know"* (Ibn 'Abd al-Barr, *al-Kāfī*, vol. 1, p. 380).
+- **A route without a mīqāt:** Ibn 'Abd al-Barr says, about someone who takes a route other than that of the mīqāts: *"by land or by sea, he enters iḥrām level with them"* (Ibn 'Abd al-Barr, *al-Kāfī*, vol. 1, p. 380), that is, when he is level with the mīqāt.
 
-#### 👨 For men:
+### ✈️ And on a plane?
 
-> The Prophet ﷺ said: the Muhrim wears no shirt, no turban, no trousers, no burnous, no leather socks, except one who finds no sandals: let him wear leather socks cut below the ankles; and no garment touched by saffron or wars. [Al-Bukhari (1542), Muslim (1177)]
+🏛️ The International Islamic Fiqh Academy (resolution no. 19, 3rd session, Amman, 1986) decided that the mīqāts of place set by the Sunnah are obligatory points of iḥrām for whoever wants Hajj or 'Umrah, whether passing them or level with them, **by land, air or sea**.
 
-#### 👩 For women:
-
-> "The woman in Ihram does not wear the niqab or gloves." [Al-Bukhari (1838)]
+🟡 This agrees with the school's principle of alignment: *"he enters iḥrām level with them"* (Ibn 'Abd al-Barr, *al-Kāfī*, vol. 1, p. 380). So the air traveller gets ready before boarding, then makes the intention and talbiyah when the plane is level with the mīqāt.
 
 ---
 
-## 5️⃣ The Talbiya (التلبية)
+## 🗓️ The mīqāt of time: the months of Hajj
 
-### 📌 The Formula
+Allah the Exalted says:
 
-> **« لَبَّيْكَ اللَّهُمَّ لَبَّيْكَ، لَبَّيْكَ لاَ شَرِيكَ لَكَ لَبَّيْكَ، إِنَّ الْحَمْدَ وَالنِّعْمَةَ لَكَ وَالْمُلْكَ، لاَ شَرِيكَ لَكَ »**
->
-> *"Here I am, O Allah, here I am! Here I am, You have no partner, here I am! Praise, grace and sovereignty are Yours. You have no partner."*
-> — [Al-Bukhari (1549), Muslim (1184); Al-Muwatta' 20, 29]
+> **﴿ الْحَجُّ أَشْهُرٌ مَعْلُومَاتٌ ۚ فَمَنْ فَرَضَ فِيهِنَّ الْحَجَّ فَلَا رَفَثَ وَلَا فُسُوقَ وَلَا جِدَالَ فِي الْحَجِّ ﴾**
+> *"Hajj is [during] well-known months, so whoever has made Hajj obligatory upon himself therein [by entering the state of ihram], there is [to be for him] no sexual relations and no disobedience and no disputing during Hajj."*
+> — [Al-Baqarah: 197]
 
-### 📌 Raising the Voice
+What are these months? Ibn 'Abd al-Barr says: *"The months of Hajj in which one may enter iḥrām for it are Shawwal, Dhu l-Qa'dah and Dhu l-Hijjah, up to the night of sacrifice, before dawn; no one may enter iḥrām for Hajj outside its months; if he does, he has done wrong, and it binds him according to Mālik"* (Ibn 'Abd al-Barr, *al-Kāfī*, vol. 1, p. 357).
 
-| Rule | Source |
-|------|--------|
-| **Men raise their voices** | "Jibril came and told me to order my companions to raise their voices in the Talbiya" (Al-Muwatta' 20, 35) |
-| **Women** | 🟡 Malik reports from the scholars: a woman says it only loudly enough to hear herself (Al-Muwatta', Book of Hajj) |
-| **After the prayers and when climbing a rise** | 🟡 Malik heard scholars recommend it (Al-Muwatta', Book of Hajj) |
-
-### 📌 When Does One Stop the Talbiya?
-
-| Case | Source |
-|------|--------|
-| **Hajj** | 🟡 When the sun passes the meridian on the day of Arafat; Malik: "This is what the scholars of our city still do" (Al-Muwatta' 20, 42) |
-| **'Umra** | 🟡 Malik: one who entered Ihram at a Miqat stops the Talbiya on reaching the Haram (Al-Muwatta' 20, 58) |
+As for 'Umrah, it has no particular month: *"It may be performed before Hajj, with it and after it, in the months of Hajj and outside them"* (Ibn 'Abd al-Barr, *al-Kāfī*, vol. 1, p. 416).
 
 ---
 
-## 🎯 Contemporary Cases
+## 🧭 How to enter iḥrām? Step by step
 
-### ✈️ Case 1: Direct Flight to Jeddah
+You have reached the mīqāt. What now? Here are the steps, in order:
 
-> **Situation:** Moussa takes a direct Paris-Jeddah flight for 'Umra. When should he enter Ihram?
+**1️⃣ Bathe.** Ibn 'Abd al-Barr says: *"Bathing at the mīqāt for iḥrām is an established sunnah; every muḥrim bathes for it, even the menstruating woman and the woman in post-natal bleeding"* (Ibn 'Abd al-Barr, *al-Kāfī*, vol. 1, p. 381). Ibn al-Qāsim was asked whether Mālik allowed leaving it; he said: *"No, except out of necessity"* (*al-Mudawwana*, vol. 1, p. 394). And remember Asma': the Prophet ﷺ said to Abu Bakr: "Tell her to bathe, then to begin the ihlāl" (Al-Muwatta' 20, 1).
 
-**❓ How does one determine the right moment for Ihram in flight?**
+**2️⃣ Put on the izar and rida'.** First take off sewn clothes. Ibn Abī Zayd says: *"He is told to bathe for iḥrām before entering iḥrām, and to strip off sewn clothes"* (Ibn Abī Zayd al-Qayrawānī, *ar-Risāla*, p. 73). And white is better: *"The best the muḥrim can wear is white clothes"* (Ibn 'Abd al-Barr, *al-Kāfī*, vol. 1, p. 388). The garment may be old, not necessarily new; these are Mālik's own words: *"I have a garment in which I have entered iḥrām for several Hajjs, and I have not washed it"* (*al-Mudawwana*, vol. 1, p. 395).
+
+**3️⃣ Avoid perfume.** You may apply an oil with no perfume in it. Mālik said: *"The muḥrim may oil himself at iḥrām and after shaving his head with olive oil and the like, and with plain ben oil, that is, unperfumed ben; but anything whose scent remains, I do not like"* (*al-Mudawwana*, vol. 1, p. 395). And in Al-Muwatta', 'Umar ibn al-Khattab smelt perfume while he was at ash-Shajarah; when he learned it came from Mu'awiyah, he said to him: "I firmly order you to go back and wash it off" (Al-Muwatta' 20, 21). This was an act of 'Umar, may Allah be pleased with him, not a hadith of the Prophet ﷺ.
+
+**4️⃣ Pray two rak'ahs.** *"Mālik preferred that he pray two rak'ahs, if it is a time when one may pray, then enter iḥrām"* (Ibn 'Abd al-Barr, *al-Kāfī*, vol. 1, p. 364).
+
+And in Al-Muwatta': "The Messenger of Allah ﷺ used to pray two rak'ahs in the mosque of Dhu l-Hulayfah, and when his mount stood up with him, he began the ihlāl" (Al-Muwatta' 20, 30).
+
+**5️⃣ Make the intention and the talbiyah as you set off.** *"When his mount stands up with him, he begins the ihlāl; and if he is on foot, when he starts walking, he enters iḥrām"* (Ibn 'Abd al-Barr, *al-Kāfī*, vol. 1, p. 364). Today: when the bus moves off with you, or when you start walking, make the intention and say: Here I am, O Allah, here I am.
+
+And for which rite do you enter iḥrām? Hajj alone, or 'Umrah then Hajj, or both together. The best, for Mālik, is Hajj alone (ifrād): *"It is the best according to Mālik; for him it is better than qirān and tamattu'"* (Ibn 'Abd al-Barr, *al-Kāfī*, vol. 1, p. 382). The details come in the lesson on choosing the rite.
+
+### 👗 And the woman?
+
+A woman enters iḥrām in her usual covering clothes. Ibn Abī Zayd says: *"The woman wears leather socks and clothes in her iḥrām, and she avoids everything else the man avoids; the woman's iḥrām is in her face and hands, and the man's iḥrām is in his face and head"* (Ibn Abī Zayd al-Qayrawānī, *ar-Risāla*, p. 76).
+
+And the Prophet ﷺ said: "The woman in iḥrām does not wear a face veil, nor gloves" (Al-Bukhari 1838).
+
+The details of what is forbidden to the muḥrim are in the sixth lesson.
+
+---
+
+## 📢 The talbiyah: the pilgrim's chant
+
+What does "labbayk" mean? It means: here I am, my Lord, answering Your call. Here is its wording as Ibn 'Umar preserved it: "The talbiyah of the Messenger of Allah ﷺ: Here I am, O Allah, here I am! Here I am, You have no partner, here I am! Praise and blessing are Yours, and the dominion; You have no partner" (Al-Muwatta' 20, 29).
+
+| Question | Views of the school's scholars |
+|---------|------------------|
+| **Its ruling** | *"The talbiyah in Hajj is a sunnah, not an obligation; whoever leaves it for his whole Hajj owes a blood sacrifice; if he leaves it for a while and says it at another time, nothing is due from him"* (Ibn 'Abd al-Barr, *al-Kāfī*, vol. 1, p. 359) |
+| **When to repeat it** | *"He keeps saying the talbiyah after the prayers, on every rise and on meeting fellow travellers, without having to insist on it too much"* (Ibn Abī Zayd al-Qayrawānī, *ar-Risāla*, p. 73) |
+| **Men raising their voices** | "Jibril came to me and ordered me to command my companions, or those with me, to raise their voices with the talbiyah, or with the ihlāl" (Al-Muwatta' 20, 35) |
+| **Women** | *"Women do not have to raise their voices with the talbiyah; it is enough for them to hear themselves, and it is disliked for them to raise their voices"* (Ibn 'Abd al-Barr, *al-Kāfī*, vol. 1, p. 365) |
+
+### 🟡 When does the talbiyah stop?
+
+Here is a view particular to the people of Madinah. In Hajj, the talbiyah stops twice:
+1. **On entering Makkah:** you hold back from it until you have done tawaf and sa'y, then you take it up again.
+2. **At midday on the day of 'Arafah:** you stop it for good when the sun has passed its zenith and you go to the place of prayer.
+
+Ibn Abī Zayd says: *"When he enters Makkah, he holds back from the talbiyah until he has done tawaf and sa'y, then he takes it up again until the sun passes its zenith on the day of 'Arafah and he goes to its place of prayer"* (Ibn Abī Zayd al-Qayrawānī, *ar-Risāla*, p. 73).
+
+The basis for this is what Mālik reported of 'Ali ibn Abi Talib, may Allah be pleased with him; it is 'Ali's practice, not a hadith of the Prophet ﷺ: "He used to say the talbiyah in Hajj, and when the sun declined on the day of 'Arafah he stopped the talbiyah. Yahya said: Mālik said: that is the practice the people of knowledge in our city have always followed" (Al-Muwatta' 20, 42).
+
+**And in 'Umrah?** Mālik said: "Whoever begins the ihlāl from the mīqāts stops the talbiyah when he reaches the sanctuary" (Al-Muwatta' 20, 58). And he said about someone who entered iḥrām at at-Tan'im: "he stops the talbiyah when he sees the House" (Al-Muwatta' 20, 58).
+
+---
+
+## 📌 Practical cases
+
+### ✈️ Case 1: a direct flight to Jeddah
+
+> **The case:** Musa is flying from Casablanca to Jeddah for 'Umrah, and the plane passes over the mīqāt of al-Juhfah or level with it.
+
+**❓ When does he enter iḥrām?**
 
 <details>
-<summary>📜 See the answer</summary>
+<summary>📜 Show the answer</summary>
 
-> 💡 **Rule:** The Miqat are "for whoever passes by them from elsewhere, if he intends Hajj or 'Umra" (Al-Bukhari 1526). Moussa therefore enters Ihram before passing the Miqat on his route.
+🏛️ He enters iḥrām when the plane is level with the mīqāt, as decided by the International Islamic Fiqh Academy (resolution no. 19, 3rd session, Amman, 1986).
+
+🟡 And on the school's principle: whoever does not pass the mīqāt itself enters iḥrām level with it (Ibn 'Abd al-Barr, *al-Kāfī*, vol. 1, p. 380). He bathes and puts on the iḥrām garments at the airport or before, then makes the intention and talbiyah when level with the mīqāt. He does not delay iḥrām until Jeddah; if he does, he owes a blood sacrifice (Ibn 'Abd al-Barr, *al-Kāfī*, vol. 1, p. 380).
 
 </details>
 
 ---
 
-### 🚿 Case 2: Ihram Garments Put On at the Hotel
+### 😓 Case 2: he forgot until he had passed the mīqāt
 
-> **Situation:** Abdallah wants to do Ghusl and put on his Ihram garments at the hotel before leaving for the airport, but he will make the intention and the Talbiya only at the Miqat.
+> **The case:** 'Ali is driving to 'Umrah; he fell asleep on the way and passed the mīqāt by twenty kilometres without iḥrām.
 
-**❓ Is this method correct?**
+**❓ What should he do?**
 
 <details>
-<summary>📜 See the answer</summary>
+<summary>📜 Show the answer</summary>
 
-> 💡 **Rule:** Yes. The Prophet ﷺ left Madina already wearing his Izar and Rida', and only entered Ihram at Dhul-Hulaifa (Al-Bukhari 1545).
+🟡 He goes back to the mīqāt, enters iḥrām there, and owes nothing, as long as he has not yet entered iḥrām. If he enters iḥrām where he is, he owes a blood sacrifice, whether he forgot or did not know: *"if he enters iḥrām after it, he owes a blood sacrifice, whether he did it on purpose, forgot or did not know"* (Ibn 'Abd al-Barr, *al-Kāfī*, vol. 1, p. 380).
 
 </details>
 
 ---
 
-## 💭 Reflection
+### 🌸 Case 3: perfume before iḥrām
 
-> *The Prophet ﷺ prayed at Dhul-Hulaifa, mounted his camel, and as soon as it stood up he answered his Lord: "Labbayka Allahumma labbayk" (Al-Muwatta' 20, 30).*
+> **The case:** Khalid bathed at the hotel, then put on a strong perfume whose scent lasts a whole day, then entered iḥrām.
 
----
+**❓ What is Mālik's view?**
 
-## ❓ Frequently Asked Questions (FAQ)
+<details>
+<summary>📜 Show the answer</summary>
 
-### Q1: Can I wear perfume during Ihram?
-**A:** No: the Muhrim wears no garment touched by saffron or wars (Al-Bukhari 1542). For perfume applied **before** Ihram, see the table above (🟡).
+🟡 Mālik allows oil with no perfume at iḥrām, and dislikes anything whose scent remains: *"but anything whose scent remains, I do not like"* (*al-Mudawwana*, vol. 1, p. 395). And in Al-Muwatta', 'Umar ordered Mu'awiyah to go back and wash off the perfume (Al-Muwatta' 20, 21). So it is better for him to wash it off before entering iḥrām.
 
-### Q2: May a woman wear her usual clothes?
-**A:** Yes; she does not wear the niqab or gloves (Al-Bukhari 1838).
-
-### Q3: Can children enter Ihram?
-**A:** Yes, a child's Hajj is valid (Muslim 1336).
+</details>
 
 ---
 
-## 🎯 Summary (الخلاصة)
+### 🧕 Case 4: when to stop the talbiyah?
 
-| Element | Summary |
-|---------|---------|
-| **5 Miqat** | Dhul-Hulaifa, Al-Juhfa, Qarn, Yalamlam (Al-Bukhari 1526), Dhat 'Irq (Al-Bukhari 1531) |
-| **Months of Hajj** | Shawwal, Dhul-Qi'da, Dhul-Hijja (Al-Muwatta' 20, 61) |
-| **Before Ihram** | Ghusl (Muslim 1218) |
-| **Men's garments** | No shirt, turban, trousers, burnous or leather socks (Al-Bukhari 1542) |
-| **Women's garments** | No niqab or gloves (Al-Bukhari 1838) |
-| **End of the Talbiya** | 🟡 When the sun passes the meridian on the day of Arafat (Al-Muwatta' 20, 42) |
+> **The case:** Pilgrims in their camp ask on the morning of the day of 'Arafah: do we keep saying the talbiyah?
 
----
+**❓ What is the answer?**
 
-## ✅ Practical Action / Challenge
+<details>
+<summary>📜 Show the answer</summary>
 
-**This week:**
-1. 📍 Identify the Miqat on your route (Al-Bukhari 1526)
-2. 📝 Memorise the Talbiya in Arabic (Al-Bukhari 1549)
+🟡 Yes, they keep going until the sun passes its zenith and they go to the place of prayer; then they stop it and occupy themselves with du'a and remembrance: *"until the sun passes its zenith on the day of 'Arafah and he goes to its place of prayer"* (Ibn Abī Zayd al-Qayrawānī, *ar-Risāla*, p. 73).
+
+</details>
 
 ---
 
-## 🤲 Supplication (دعاء)
+## 📚 Read for yourself
 
-> **لَبَّيْكَ اللَّهُمَّ لَبَّيْكَ، لَبَّيْكَ لاَ شَرِيكَ لَكَ لَبَّيْكَ، إِنَّ الْحَمْدَ وَالنِّعْمَةَ لَكَ وَالْمُلْكَ، لاَ شَرِيكَ لَكَ**
+What you have read here is written in books you can open yourself; here are three readings, from the shortest to the longest:
+
+1. **Your reading of the day (wird): Ibn Abī Zayd al-Qayrawānī's *ar-Risāla***, the **chapter on Hajj and 'Umrah** (Ibn Abī Zayd al-Qayrawānī, *ar-Risāla*, p. 72-73): the mīqāts, iḥrām and the talbiyah in two pages.
+2. **Al-Muwatta'**: the chapters on bathing for the ihlāl, the mīqāts, the talbiyah and when it stops (Al-Muwatta' 20, 1-58).
+3. **For those who want to go further:** Ibn 'Abd al-Barr's *al-Kāfī fī fiqh ahl al-Madīna*, the **chapter on the acts of Hajj** (Ibn 'Abd al-Barr, *al-Kāfī*, vol. 1, p. 364-365) and the **chapter on the mīqāts of Hajj and their rulings** (Ibn 'Abd al-Barr, *al-Kāfī*, vol. 1, p. 379-381); then Ibn al-Qāsim's questions about Mālik at the start of the **first book of Hajj** in *al-Mudawwana* (*al-Mudawwana*, vol. 1, p. 394-395).
+
+---
+
+## ❓ Self-assessment questions
+
+1. What did the Prophet ﷺ tell Asma' bint 'Umays when she gave birth at Dhu l-Hulayfah? What do we learn from it?
+2. What is iḥrām in reality? Must the intention be spoken according to Mālik?
+3. List the five mīqāts and their people. Where does the Maghrebi passing through Madinah enter iḥrām?
+4. What is the ruling of someone who passes the mīqāt without iḥrām while intending Hajj? And of iḥrām before the mīqāt?
+5. What did the International Islamic Fiqh Academy decide about iḥrām on a plane? And how does that agree with the school's principle?
+6. Put the steps of iḥrām in order, from the bath to the talbiyah.
+7. When does the talbiyah stop in Hajj? And in 'Umrah?
+
+---
+
+## 📝 Lesson Summary
+
+- Iḥrām is the intention of entering Hajj or 'Umrah, with the talbiyah; the intention in the heart is enough.
+- The mīqāts: Dhu l-Hulayfah for Madinah, al-Juhfah for Sham, Egypt and the Maghreb, Yalamlam for Yemen, Qarn for Najd, Dhat 'Irq for Iraq, and whoever lives closer enters iḥrām from his home.
+- Iḥrām before the mīqāt is disliked but binding; whoever passes it intending the rite goes back, and if he enters iḥrām after it he owes a blood sacrifice; whoever does not pass it enters iḥrām level with it, by land, sea or air.
+- The months of Hajj are Shawwal, Dhu l-Qa'dah and Dhu l-Hijjah up to the dawn of the day of sacrifice; 'Umrah is done all year round.
+- The sunnah: bathing, then stripping into an izar and rida', then two rak'ahs, then the intention and talbiyah on setting off, avoiding perfume whose scent remains.
+- The talbiyah is a sunnah; whoever leaves it for his whole Hajj owes a blood sacrifice; one holds back from it on entering Makkah until tawaf and sa'y, and stops it when the sun passes its zenith on the day of 'Arafah and one goes to the place of prayer.
+
+> 💡 **Where do these words come from?** The scholars' words in this lesson were quoted from their books, with volume and page: Ibn Abī Zayd al-Qayrawānī's *ar-Risāla* (Dār al-Fikr), *al-Mudawwana* (Dār al-Kutub al-'Ilmiyya, 1415 AH) and Ibn 'Abd al-Barr's *al-Kāfī fī fiqh ahl al-Madīna* (Maktabat ar-Riyāḍ al-Ḥadītha, 1400 AH); and the resolution of the International Islamic Fiqh Academy, from its journal. To go further, study these books with a teacher: draw close to the scholars and trusted teachers of your town, and put your questions to them. ﴿ So ask the people of the message if you do not know ﴾ [An-Nahl : 43]
+
+---
+
+## 🤲 Closing supplication
+
+> **﴿ وَأَتِمُّوا الْحَجَّ وَالْعُمْرَةَ لِلَّهِ ﴾**
 >
-> *The Talbiya of the Prophet ﷺ (Al-Bukhari 1549).*
-
----
-
-## 📚 Sources
-
-1. **Al-Muwaṭṭa'** — Imam Mālik (recension of Yaḥyā)
-2. **Ṣaḥīḥ al-Bukhārī**
-3. **Ṣaḥīḥ Muslim**
-
----
-
-**والله أعلم**
+> *"And complete the Hajj and 'umrah for Allah."*
+> — [Al-Baqarah: 196]
 `;

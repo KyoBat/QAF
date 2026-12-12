@@ -1,243 +1,268 @@
 /**
- * Hajj - Lesson 004: The Pillars of Hajj
- * English content - aligned on the verified French version
+ * Hajj - Lesson 004: The pillars of Hajj
+ * English content - translated from the sourced Arabic version (sources: Qur'an, Bukhari, Muslim, an-Nasa'i, Muwatta, Ibn Abī Zayd's Risāla, al-Mudawwana, al-Kāfī)
  */
 
-export const content = `# 📜 أَرْكَانُ الحَجّ — The Pillars of Hajj
+export const content = `# 📜 أَرْكَانُ الْحَجِّ — The Pillars of Hajj
 
-> The pillars (Arkan) are the **fundamental acts** of Hajj: Ihram, the standing at Arafat, Tawaf Al-Ifada and Sa'i. Whoever misses Arafat has missed the Hajj, and whoever forgets the Tawaf or the Sa'i must go back and perform it.
+> **"Hajj is 'Arafah: whoever catches the night of 'Arafah before dawn on the night of Jam' has completed his Hajj"** — 'Abd ar-Rahman ibn Ya'mar (An-Nasa'i 3016)
+
+> Jabir ibn 'Abd Allah describes the evening of 'Arafah during the Farewell Hajj: *"Then the Messenger of Allah ﷺ rode until he reached the place of standing; he turned the belly of his she-camel al-Qaswa' towards the rocks, put the path of those on foot in front of him and faced the qiblah. He remained standing until the sun set and the yellow glow had faded a little, until the disc had disappeared."* (Muslim 1218).
+
+Picture the scene: a wide plain under a burning sun. Thousands of pilgrims standing. And the Prophet ﷺ on his she-camel by the rocks, his face towards the qiblah. He does not move. Hour after hour. The sun sinks little by little... until the yellow glow fades and the whole disc disappears.
+
+Why did he wait until the disc disappeared? Keep this question in mind: its answer is among the most important things in this lesson. For standing at 'Arafah is a pillar, and the night is part of it according to Mālik.
+
+Hajj has many acts, but some are like columns: if one falls, the whole house falls. These are **the pillars**.
 
 ---
 
-## 📖 Foundational Texts
+## 🔍 What is a pillar? How does it differ from an obligatory act?
 
-### 🔷 The Hadith of Arafat
+A pillar is the act without which Hajj is not complete, and which no blood sacrifice can make up for. Ibn 'Abd al-Barr says: *"For whatever must be done and gone back for, and cannot be made up for by a blood sacrifice, is an obligation about which they have no doubt"* (Ibn 'Abd al-Barr, *al-Kāfī*, vol. 1, p. 361).
 
-> **« الْحَجُّ عَرَفَةُ، فَمَنْ أَدْرَكَ لَيْلَةَ عَرَفَةَ قَبْلَ طُلُوعِ الْفَجْرِ مِنْ لَيْلَةِ جَمْعٍ فَقَدْ تَمَّ حَجُّهُ »**
->
-> *"Hajj is Arafat. Whoever catches the night of Arafat before dawn on the night of Muzdalifa, his Hajj is complete."*
-> — [An-Nasa'i (3016), At-Tirmidhi (889), Abu Dawud (1949), Ibn Majah (3015)]
+The difference is simple:
+- **A pillar:** if you leave it, your Hajj is not valid, and no blood sacrifice repairs it. You must do it.
+- **An obligatory act (wājib):** if you leave it, your Hajj is valid, but you owe a blood sacrifice that makes up for it.
 
-### 🔷 The Verse of Tawaf
+| Arabic Term | Transliteration | Meaning in the texts |
+|-------------|------------------|---------------------|
+| **الرُّكْن** | Ar-Rukn | The obligation no blood sacrifice makes up for (Ibn 'Abd al-Barr, *al-Kāfī*, vol. 1, p. 361) |
+| **الوُقُوف** | Al-Wuqūf | Being present at 'Arafah: "He remained standing until the sun set" (Muslim 1218) |
+| **طَوَاف الإِفَاضَة** | Ṭawāf al-ifāḍa | The tawaf after 'Arafah on the day of sacrifice: "and perform Tawaf around the ancient House" [Al-Hajj: 29] |
+| **السَّعْي** | As-Sa'y | Walking between Safa and Marwah seven times: "Indeed, as-Safa and al-Marwah are among the symbols of Allah" [Al-Baqarah: 158] |
+
+---
+
+## 🏛️ The four pillars
+
+Ibn 'Abd al-Barr says: *"The obligations of Hajj are four: the first is iḥrām, as we described; the second, standing at 'Arafah by day or by night"* (Ibn 'Abd al-Barr, *al-Kāfī*, vol. 1, p. 359), then he says: *"the third, sa'y between Safa and Marwah; the fourth, Tawaf al-Ifadah on the day of sacrifice, after stoning Jamrat al-'Aqabah"* (Ibn 'Abd al-Barr, *al-Kāfī*, vol. 1, p. 359).
+
+Ibn Abī Zayd gathered them in a sentence: *"The intention of Hajj is an obligation, Tawaf al-Ifadah is an obligation, and sa'y between Safa and Marwah is an obligation"* (Ibn Abī Zayd al-Qayrawānī, *ar-Risāla*, p. 148), then he says: *"And standing at 'Arafah is an obligation"* (Ibn Abī Zayd al-Qayrawānī, *ar-Risāla*, p. 149).
+
+So the pillars are four: **iḥrām, standing at 'Arafah, Tawaf al-Ifadah and sa'y**. We saw iḥrām in the previous lesson; let us stop at the other three.
+
+---
+
+## 1️⃣ Standing at 'Arafah: the heart of Hajj
+
+### 🟡 When must one stand? And the night is a pillar!
+
+Here is the answer to our question at the start. For Mālik, the standing that is a pillar is **part of the night**, that is, after sunset. Ibn 'Abd al-Barr says: *"According to Mālik and his companions, standing by day does not suffice in place of standing by night; one must either combine both in the standing, or stand by night"* (Ibn 'Abd al-Barr, *al-Kāfī*, vol. 1, p. 359).
+
+That is how Ibn 'Umar, may Allah be pleased with him, understood it. These are his words, not a hadith of the Prophet ﷺ: "Whoever has not stood at 'Arafah during the night of Muzdalifah before dawn has missed Hajj; and whoever has stood at 'Arafah during the night of Muzdalifah before dawn has caught Hajj" (Al-Muwatta' 20, 171).
+
+### 🟡 And standing by day?
+
+Standing from after midday until sunset is the sunnah the Prophet ﷺ practised, and whoever leaves it while able owes a blood sacrifice. Ibn 'Abd al-Barr says: *"Nothing counts at 'Arafah before midday; the act of standing there is after midday until the sun sets while they are there; and whoever leaves before sunset must, according to Mālik, go back to it"* (Ibn 'Abd al-Barr, *al-Kāfī*, vol. 1, p. 372).
+
+And he says: *"Whoever missed standing by day after midday and stood by night owes a blood sacrifice, if he was able to stand"* (Ibn 'Abd al-Barr, *al-Kāfī*, vol. 1, p. 373).
+
+The summary in a table:
+
+| What the pilgrim did | Its ruling in the school |
+|----------------|----------------|
+| He stood after midday and stayed until sunset | ✅ His Hajj is complete, and this is the sunnah |
+| He stood by day, then left before sunset and did not come back at night | ❌ It does not suffice, because the night is the pillar (Ibn 'Abd al-Barr, *al-Kāfī*, vol. 1, p. 359) |
+| He missed the day, and stood part of the night before dawn | ✅ He caught Hajj, and owes a blood sacrifice if he was able to stand by day (Ibn 'Abd al-Barr, *al-Kāfī*, vol. 1, p. 373) |
+| He did not stand before dawn on the day of sacrifice | ❌ He missed Hajj (Al-Muwatta' 20, 171) |
+
+### 📍 Where to stand?
+
+All of 'Arafah is a place of standing, except the valley of 'Uranah. Ibn 'Abd al-Barr says: *"All of 'Arafah, its mountains and its plains, is a place of standing, except the bottom of 'Uranah"* (Ibn 'Abd al-Barr, *al-Kāfī*, vol. 1, p. 372). So you do not need to climb the mountain or push through the crowd at the rocks. Find a place within the boundaries of 'Arafah, sit down, and make du'a.
+
+### 😢 And whoever misses the standing?
+
+Imagine a man who miscounted the days and arrived on the day of sacrifice! That is what happened to Habbar ibn al-Aswad in the time of 'Umar. 'Umar ibn al-Khattab told him, and these are 'Umar's words, not a hadith of the Prophet ﷺ: "Go to Makkah and do tawaf, you and those with you, sacrifice an offering if you have one with you, then shave or shorten and go back; and next year perform Hajj and offer a sacrifice; whoever cannot find one fasts three days during Hajj and seven when he returns" (Al-Muwatta' 20, 158).
+
+So whoever misses 'Arafah leaves iḥrām by an 'Umrah (tawaf, sa'y and shaving), performs Hajj the following year, and offers a sacrifice. The details are in the lesson on fidyah, the offering and being prevented.
+
+---
+
+## 2️⃣ Tawaf al-Ifadah: the tawaf that never falls away
+
+Allah the Exalted says:
 
 > **﴿ ثُمَّ لْيَقْضُوا تَفَثَهُمْ وَلْيُوفُوا نُذُورَهُمْ وَلْيَطَّوَّفُوا بِالْبَيْتِ الْعَتِيقِ ﴾**
->
-> *"Then let them end their untidiness and fulfill their vows and perform Tawaf around the ancient House."* [Al-Hajj: 29]
+> *"Then let them end their untidiness and fulfill their vows and perform Tawaf around the ancient House."*
+> — [Al-Hajj: 29]
+
+Al-Qāḍī Ismā'īl ibn Isḥāq, one of the great Maliki scholars, said, as Ibn 'Abd al-Barr reports: *"The obligatory tawaf that does not fall away in any way is Tawaf al-Ifadah: it is the tawaf that comes after 'Arafah"* (Ibn 'Abd al-Barr, *al-Kāfī*, vol. 1, p. 360), then he said of the verse: *"This is the tawaf imposed in the Book of Allah; it is Tawaf al-Ifadah, and it is by it that the pilgrim leaves his iḥrām completely"* (Ibn 'Abd al-Barr, *al-Kāfī*, vol. 1, p. 360).
+
+### ✅ The conditions of a valid tawaf
+
+How do you know your tawaf is valid? Here are its conditions:
+
+1. **Start and direction:** begin at the Black Stone, and keep the House on your left. Ibn 'Abd al-Barr says: *"When he begins tawaf at the Black Stone or level with it, he goes to his right after touching it, and puts the House on his left"* (Ibn 'Abd al-Barr, *al-Kāfī*, vol. 1, p. 366).
+2. **Number and purity:** seven complete rounds, outside the Hijr, with wudu. And he says: *"Less than seven rounds does not suffice him, all of them outside the Hijr; he touches the Stone in all his rounds, and in all of them he is in complete purity that would allow him to pray"* (Ibn 'Abd al-Barr, *al-Kāfī*, vol. 1, p. 367).
+
+The Hijr is the semicircular low wall beside the Ka'bah. And whoever goes round inside it? Mālik said: *"That is not a tawaf; let him go back"* (*al-Mudawwana*, vol. 1, p. 425).
+
+### 🟡 He forgot it, or did it without wudu, then went home?
+
+This shows you what "pillar" means. A blood sacrifice is not enough: he goes back, even from the far end of the world:
+- **Forgetting:** *"If the obligatory tawaf is Tawaf al-Ifadah, let him go back from wherever he remembered it, even if from al-Andalus, until he does tawaf of the House and sa'y between Safa and Marwah, and let him offer a sacrifice"* (Ibn 'Abd al-Barr, *al-Kāfī*, vol. 1, p. 359).
+- **Without wudu:** *"Ibn al-Qāsim and others reported from Mālik, about someone who did Tawaf al-Ifadah without wudu, that he comes back from his country and performs the ifāḍa"* (Ibn 'Abd al-Barr, *al-Kāfī*, vol. 1, p. 362).
+
+### 🩸 And the menstruating woman?
+
+She does not do tawaf until she is pure. The Prophet ﷺ said to 'A'isha when her period came: "Do whatever the pilgrim does, except that you do not do tawaf of the House until you are pure" (Al-Bukhari 305).
+
+And see how Tawaf al-Ifadah held back the whole caravan. Safiyyah, the Prophet's ﷺ wife, got her period, and he said: "Is she going to hold us back? They said: She has done the ifāḍa. He said: Then no" (Al-Bukhari 1757). Had she not done Tawaf al-Ifadah, everyone would have waited for her.
+
+### ♿ The sick and the unable
+
+Whoever cannot walk is taken round carried, or riding. Umm Salamah complained to the Prophet ﷺ that she was ill, and he said: "Do tawaf behind the people, while riding" (Al-Bukhari 1619). And Mālik said about someone who does tawaf carried: *"carried because of an excuse, it suffices him"* (*al-Mudawwana*, vol. 1, p. 426).
 
 ---
 
-## 🔍 Linguistic Analysis (التحليل اللغوي)
+## 3️⃣ Sa'y between Safa and Marwah
 
-### 📜 Vocabulary of the Pillars
+> **﴿ إِنَّ الصَّفَا وَالْمَرْوَةَ مِنْ شَعَائِرِ اللَّهِ ۖ فَمَنْ حَجَّ الْبَيْتَ أَوِ اعْتَمَرَ فَلَا جُنَاحَ عَلَيْهِ أَنْ يَطَّوَّفَ بِهِمَا ﴾**
+> *"Indeed, as-Safa and al-Marwah are among the symbols of Allah. So whoever makes Hajj to the House or performs 'umrah - there is no blame upon him for walking between them."*
+> — [Al-Baqarah: 158]
 
-| Term | Arabic | Root | Meaning |
-|------|--------|------|---------|
-| **الرُّكْن** | Ar-Rukn | ر ك ن | Pillar, essential foundation (pl. أركان) |
-| **الوُقُوف** | Al-Wuquf | و ق ف | Standing, staying |
-| **الطَّوَاف** | At-Tawaf | ط و ف | Circumambulation, going around |
-| **الإِفَاضَة** | Al-Ifada | ف ي ض | Surging forth (departing en masse) |
-| **السَّعْي** | As-Sa'i | س ع ي | Brisk walking, effort |
+You may say: the verse says "no blame". How can it be a pillar? That is exactly what 'Urwah asked his maternal aunt 'A'isha. She replied, and these are 'A'isha's words, not a hadith of the Prophet ﷺ: "Allah has not completed the Hajj or the 'Umrah of anyone who did not go between Safa and Marwah" (Muslim 1277). Then she explained that the verse came down about the Ansar, who felt uneasy about going between the two.
 
-### 📐 Analysis of the Hadith
+And in the school, sa'y is a pillar, like Tawaf al-Ifadah; no blood sacrifice makes up for it. Ibn 'Abd al-Barr mentions Ibn al-Qāsim's report from Mālik, then says: *"On this report, both tawafs are obligatory for him, and sa'y too; for whatever must be done and gone back for, and cannot be made up for by a blood sacrifice, is an obligation about which they have no doubt"* (Ibn 'Abd al-Barr, *al-Kāfī*, vol. 1, p. 361).
 
-| Segment | Analysis |
-|---------|----------|
-| **الحَجُّ عَرَفَةُ** | جملة اسمية — nominal sentence of identification |
-| **عَرَفَةُ** | خبر مرفوع — predicate in the nominative (Hajj = Arafat) |
-| **فَمَنْ أَدْرَكَ** | اسم شرط — conditional pronoun (whoever catches) |
-| **فَقَدْ تَمَّ** | جواب الشرط — conditional answer (then it is complete) |
+### 🧭 How to do sa'y? Step by step
 
----
+1. **After tawaf:** as the Prophet ﷺ did when he finished his tawaf: "then he went back to the Corner and touched it, then went out through the gate to Safa" (Muslim 1218).
+2. **Start with Safa:** the Prophet ﷺ said as he went out to it: "We begin with what Allah began with" (Al-Muwatta' 20, 123).
+3. **Du'a and hurrying:** stop and make du'a, then walk, and hurry in the bottom of the valley. Ibn Abī Zayd says: *"Then he goes out to Safa and stands on it for du'a, then goes towards Marwah, jogging in the bottom of the watercourse; when he reaches Marwah he stands on it for du'a"* (Ibn Abī Zayd al-Qayrawānī, *ar-Risāla*, p. 74). The bottom of the watercourse today is what lies between the two green markers.
+4. **Seven trips, ending at Marwah:** *"Then he goes towards Safa; he does that seven times, and so stands four times on Safa and four on Marwah"* (Ibn Abī Zayd al-Qayrawānī, *ar-Risāla*, p. 74).
 
-## 📚 Detailed Explanation (الشرح المفصل)
+### 💧 Is wudu required for it?
 
-### 1️⃣ First Pillar: Ihram (الإحرام)
-
-Entering Hajj through intention: "Whoever has made Hajj obligatory upon himself therein (فَمَن فَرَضَ فِيهِنَّ الْحَجَّ)…" (Al-Baqara: 197); "Deeds are only by intentions" (Al-Bukhari 1). The Prophet ﷺ began the Talbiya once his camel stood up at Dhul-Hulaifa (Al-Muwatta' 20, 30).
+No. These are Mālik's own words in Al-Muwatta': "I do not think that someone who stones the pillars or goes between Safa and Marwah without wudu has to repeat it; but he should not do so on purpose" (Al-Muwatta' 20, 215).
 
 ---
 
-### 2️⃣ Second Pillar: The Standing at Arafat (الوقوف بعرفة)
+## ⚖️ Not every act of Hajj is a pillar
 
-| Element | Source |
-|---------|--------|
-| **Hajj is Arafat** | An-Nasa'i 3016 |
-| **Last moment** | Ibn 'Umar: whoever has not stood at Arafat on the night of Muzdalifa before dawn has missed the Hajj (Al-Muwatta' 20, 171) |
-| **The place** | "I stood here, and all of Arafat is a place of standing" (Muslim 1218); Ibn az-Zubayr: except the hollow of 'Urana (Al-Muwatta' 20, 170) |
-| **On one's mount** | Malik: one may stand at Arafat mounted (Al-Muwatta', Book of Hajj) |
-| **Without wudu** | 🟡 Malik: whatever a menstruating woman may do of the Hajj, a man without wudu may do; it is better to be in wudu (Al-Muwatta', Book of Hajj) |
+You may ask: and the night at Muzdalifah? And stoning the pillars? And shaving? These are important acts, but they are not pillars. Ibn Abī Zayd says: *"Spending the night at Muzdalifah is an obligatory sunnah, standing at al-Mash'ar al-Haram is commanded, stoning the pillars is an obligatory sunnah, and likewise shaving"* (Ibn Abī Zayd al-Qayrawānī, *ar-Risāla*, p. 149).
 
-#### 📌 One Who Misses Arafat
-
-> Ibn 'Umar used to say: "Is not the Sunna of the Messenger of Allah ﷺ enough for you? If one of you is held back from the Hajj, he performs Tawaf of the House and [goes] between Safa and Marwa, then leaves Ihram entirely, until he performs Hajj another year: he then offers a sacrifice, or fasts if he finds none." [Al-Bukhari 1810] 🟡 This is also Malik's rule for one held back by something other than an enemy (Al-Muwatta' 20, 100).
+And likewise the arrival tawaf: *"and the tawaf connected to it is obligatory"* (Ibn Abī Zayd al-Qayrawānī, *ar-Risāla*, p. 148), meaning the tawaf to which sa'y is joined when the pilgrim arrives in Makkah. It is an obligatory act that can be made up for, not a pillar. The details of the obligatory acts and what makes up for them are in the fifth lesson.
 
 ---
 
-### 3️⃣ Third Pillar: Tawaf Al-Ifada (طواف الإفاضة)
+## 📌 Practical cases
 
-| Element | Source |
-|---------|--------|
-| **Commanded by the Qur'an** | "And perform Tawaf around the Ancient House" (Al-Hajj: 29) |
-| **7 circuits, from the Black Stone** | The Prophet ﷺ touched the corner, walked briskly for three circuits and walked normally for four (Muslim 1218) |
-| **The Hijr is part of the House** | "Is the wall [of the Hijr] part of the House?" — "Yes" (Al-Bukhari 1584) |
-| **Purity** | "Do what the pilgrim does, except Tawaf of the House, until you are pure" (Al-Bukhari 305) |
-| **Forgetting it** | 🟡 Malik: one who forgot it until returning home goes back to perform it (Al-Muwatta' 20, 161) |
-| **Doubt about the number of circuits** | 🟡 Malik: one completes until certain (Al-Muwatta' 20, 113) |
+### 🚌 Case 1: the bus wants to leave before sunset
 
-#### 📌 Before Tawaf Al-Ifada
+> **The case:** The day of 'Arafah, four in the afternoon. The bus leader says: we are leaving now for Muzdalifah, to avoid the crowds.
 
-> 'Umar: after stoning the Jamra, shaving and sacrificing, everything that was forbidden becomes permitted, except women and perfume, until the Tawaf of the House. [Al-Muwatta' 20, 221]
-
----
-
-### 4️⃣ Fourth Pillar: Sa'i (السعي)
-
-The walk between **Safa** and **Marwa**. The Prophet ﷺ said of Hajar عليها السلام running between the two hills: "That is the Sa'i of the people between them" (Al-Bukhari 3364).
-
-| Element | Source |
-|---------|--------|
-| **Without it, Hajj is not complete** | 'Aisha: "Allah has not completed the Hajj or 'Umra of one who does not do Sa'i between Safa and Marwa" (Muslim 1277) |
-| **Begin with Safa** | "I begin with what Allah began with" (Muslim 1218) |
-| **End at Marwa** | His last lap ended on Marwa (Muslim 1218) |
-| **After Tawaf** | The Prophet ﷺ did Sa'i after his Tawaf (Muslim 1218) |
-| **Forgetting it** | 🟡 Malik: one who forgets the Sa'i of his 'Umra and remembers it far from Makka goes back to do it (Al-Muwatta' 20, 127) |
-
----
-
-## 🎯 Contemporary Cases
-
-### 🚗 Case 1: Traffic Jam on the Day of Arafat
-
-> **Situation:** Ahmad is stuck in traffic on the 9th of Dhul-Hijja. His bus only reaches Arafat after Maghrib.
-
-**❓ Is his Hajj valid if he arrives after Maghrib?**
+**❓ What does the pilgrim do?**
 
 <details>
-<summary>📜 See the answer</summary>
+<summary>📜 Show the answer</summary>
 
-> 💡 **Rule:** "Whoever catches the night of Arafat before dawn on the night of Muzdalifa, his Hajj is complete" (An-Nasa'i 3016; Ibn 'Umar, Al-Muwatta' 20, 171). Arriving at night, before dawn, Ahmad has caught the Hajj.
+🟡 He does not leave 'Arafah before sunset. If he leaves, he must go back to stand part of the night: *"and whoever leaves before sunset must, according to Mālik, go back to it"* (Ibn 'Abd al-Barr, *al-Kāfī*, vol. 1, p. 372). If he does not go back before dawn, he has missed the standing, because the night is the pillar (Ibn 'Abd al-Barr, *al-Kāfī*, vol. 1, p. 359).
 
 </details>
 
 ---
 
-### 📍 Case 2: Lost and Missed Arafat
+### 🕗 Case 2: he reached 'Arafah at night
 
-> **Situation:** Youssef, an elderly pilgrim, got lost in the crowd on the 9th of Dhul-Hijja and never reached Arafat before dawn on the 10th.
+> **The case:** Bilal's plane was delayed; he only reached 'Arafah at ten at night, stood there for an hour, then moved on to Muzdalifah.
 
-**❓ What recourse does he have?**
+**❓ Did he catch Hajj?**
 
 <details>
-<summary>📜 See the answer</summary>
+<summary>📜 Show the answer</summary>
 
-> 💡 **Rule:** He has missed the Hajj (Al-Muwatta' 20, 171). According to the Sunna reported by Ibn 'Umar, he performs Tawaf and Sa'i, leaves Ihram, then performs Hajj again another year with a sacrifice, or fasts if he finds none (Al-Bukhari 1810).
+🟡 Yes, he caught Hajj, because he stood part of the night before dawn: "and whoever has stood at 'Arafah during the night of Muzdalifah before dawn has caught Hajj" (Al-Muwatta' 20, 171). The blood sacrifice is owed only by someone who missed the day while able to stand: *"if he was able to stand"* (Ibn 'Abd al-Barr, *al-Kāfī*, vol. 1, p. 373). The plane's delay, beyond his control, is an excuse he should ask a scholar about, so his case can be assessed.
 
 </details>
 
 ---
 
-### 🌙 Case 3: Tawaf al-Ifada Delayed
+### ✈️ Case 3: he forgot Tawaf al-Ifadah and went home
 
-> **Situation:** Omar has stood at Arafat, stoned, sacrificed and shaved, but because of the crowd he has not yet done Tawaf al-Ifada.
+> **The case:** Hamzah went back to his country, then remembered a month later that he had not done Tawaf al-Ifadah, only the farewell tawaf.
 
-**❓ What remains forbidden for him in the meantime?**
+**❓ What is his ruling?**
 
 <details>
-<summary>📜 See the answer</summary>
+<summary>📜 Show the answer</summary>
 
-> 💡 **Rule:** 'Umar: everything is permitted to him except women and perfume, until the Tawaf of the House (Al-Muwatta' 20, 221).
+🟡 In the school, someone who did another tawaf after stoning Jamrat al-'Aqabah, such as the farewell tawaf, is covered for Tawaf al-Ifadah, because an act of Hajj done in its time counts for the obligation: *"Mālik and his companions agree that Tawaf al-Ifadah is an obligation, and that whoever forgot it or did it without wudu, then did a voluntary tawaf after it before leaving Makkah, his voluntary tawaf suffices him for the obligatory tawaf imposed on him"* (Ibn 'Abd al-Barr, *al-Kāfī*, vol. 1, p. 362). But had he done no tawaf at all after 'Arafah, he would have to go back, even from a distant country (Ibn 'Abd al-Barr, *al-Kāfī*, vol. 1, p. 359).
 
 </details>
 
 ---
 
-### 🏃 Case 4: Menstruation Before Tawaf al-Ifada
+### 🩸 Case 4: her period came before Tawaf al-Ifadah
 
-> **Situation:** Fatima has her period on the 10th of Dhul-Hijja and the following days. She has not yet done Tawaf al-Ifada, and her return flight is on the 14th.
+> **The case:** Maryam stood at 'Arafah and stoned Jamrat al-'Aqabah, then her period came before she did Tawaf al-Ifadah.
 
 **❓ What should she do?**
 
 <details>
-<summary>📜 See the answer</summary>
+<summary>📜 Show the answer</summary>
 
-> 💡 **Rule:** She does not do Tawaf before becoming pure (Al-Bukhari 305). 🟡 Malik: a woman menstruating at Mina stays until she has done Tawaf of the House: there is no escape from that for her; one who has already done Tawaf al-Ifada may leave (Al-Muwatta', Book of Hajj). Fatima must therefore postpone her return.
+🟡 She does not do tawaf until she is pure: "except that you do not do tawaf of the House until you are pure" (Al-Bukhari 305). And Tawaf al-Ifadah is a pillar that does not fall away (Ibn 'Abd al-Barr, *al-Kāfī*, vol. 1, p. 360): she waits for purity, then does it. If her travel date puts her in difficulty, let her ask a trusted scholar about her particular case.
 
 </details>
 
 ---
 
-### ♿ Case 5: Tawaf of a Sick Person
+### 🧓 Case 5: an old man who cannot walk
 
-> **Situation:** Ibrahim is ill and cannot walk around the Ka'ba.
+> **The case:** Al-Hajj Ibrahim is eighty; he cannot walk for tawaf and sa'y.
 
-**❓ How does he do his Tawaf?**
+**❓ Is his tawaf in a wheelchair valid?**
 
 <details>
-<summary>📜 See the answer</summary>
+<summary>📜 Show the answer</summary>
 
-> 💡 **Rule:** Umm Salama complained that she was ill; the Prophet ﷺ told her: "Do Tawaf behind the people, riding" (Al-Bukhari 464). Ibrahim may do Tawaf carried (in a wheelchair).
+🟡 Yes. The Prophet ﷺ said to Umm Salamah when she was ill: "Do tawaf behind the people, while riding" (Al-Bukhari 1619), and Mālik said about someone who does tawaf carried: *"carried because of an excuse, it suffices him"* (*al-Mudawwana*, vol. 1, p. 426). And the same goes for sa'y.
 
 </details>
 
 ---
 
-## 💭 Reflection
+## 📚 Read for yourself
 
-> *The Prophet ﷺ said of Hajar running between Safa and Marwa in search of water for her son: "That is the Sa'i of the people between them" (Al-Bukhari 3364). Every pilgrim retraces the steps of a mother who put her trust in Allah.*
+What you have read here is written in books you can open yourself; here are three readings, from the shortest to the longest:
 
----
-
-## ❓ Frequently Asked Questions (FAQ)
-
-### Q1: What if I miss the standing at Arafat?
-**A:** The Hajj is missed; one leaves Ihram through Tawaf and Sa'i, and performs Hajj again another year with a sacrifice, or a fast if one finds none (Ibn 'Umar, Al-Bukhari 1810).
-
-### Q2: Can Sa'i be done before Tawaf?
-**A:** The Prophet ﷺ did it after his Tawaf (Muslim 1218).
-
-### Q3: I forgot Tawaf Al-Ifada and went home.
-**A:** 🟡 Malik: one must go back and perform it (Al-Muwatta' 20, 161).
+1. **Your reading of the day (wird): Ibn Abī Zayd al-Qayrawānī's *ar-Risāla***, the **chapter on a summary of obligations and sunnahs** (Ibn Abī Zayd al-Qayrawānī, *ar-Risāla*, p. 146-149): a few of its lines separate obligation from sunnah in Hajj.
+2. **Al-Muwatta'**: Ibn 'Umar's words on catching 'Arafah, and 'Umar's words to Habbar ibn al-Aswad (Al-Muwatta' 20, 158-171).
+3. **For those who want to go further:** Ibn 'Abd al-Barr's *al-Kāfī fī fiqh ahl al-Madīna*, the obligations of Hajj and the rulings of Tawaf al-Ifadah (Ibn 'Abd al-Barr, *al-Kāfī*, vol. 1, p. 359-363), then the description of standing at 'Arafah (Ibn 'Abd al-Barr, *al-Kāfī*, vol. 1, p. 372-373).
 
 ---
 
-## 🎯 Summary (الخلاصة)
+## ❓ Self-assessment questions
 
-| Pillar | Source | If missed |
-|--------|--------|-----------|
-| **Ihram** | Al-Baqara: 197; Al-Bukhari 1 | Hajj has not begun |
-| **Arafat** | An-Nasa'i 3016 | Hajj missed (Al-Muwatta' 20, 171) |
-| **Tawaf Al-Ifada** | Al-Hajj: 29 | Go back and perform it (Al-Muwatta' 20, 161) |
-| **Sa'i** | Muslim 1277 | Go back and perform it (Al-Muwatta' 20, 127) |
-
----
-
-## ✅ Practical Action / Challenge
-
-**This week:**
-1. 📝 Memorise the 4 pillars and their evidence
-2. 🗺️ Visualise the route: Miqat → Arafat → Muzdalifa → Mina → Ka'ba → Safa-Marwa
+1. When did the Prophet ﷺ leave his place of standing at 'Arafah? And why does that matter in the school?
+2. What is the difference between a pillar and an obligatory act? What makes up for the obligatory act?
+3. List the four pillars of Hajj according to Mālik.
+4. Which part of standing at 'Arafah is the pillar according to Mālik? And what is the ruling of someone who missed standing by day while able?
+5. What are the conditions of a valid tawaf? And the ruling of someone who goes round inside the Hijr?
+6. What should someone do who forgot Tawaf al-Ifadah and went home?
+7. How do you do sa'y between Safa and Marwah? Is wudu required for sa'y?
 
 ---
 
-## 🤲 Supplication (دعاء)
+## 📝 Lesson Summary
 
-> **﴿ رَبَّنَا آتِنَا فِي الدُّنْيَا حَسَنَةً وَفِي الْآخِرَةِ حَسَنَةً وَقِنَا عَذَابَ النَّارِ ﴾**
+- The pillars of Hajj according to Mālik are four: iḥrām, standing at 'Arafah, Tawaf al-Ifadah and sa'y between Safa and Marwah; none of them is made up for by a blood sacrifice.
+- The pillar in standing at 'Arafah is part of the night of sacrifice before dawn; standing from after midday until sunset is obligatory, and whoever leaves it while able owes a blood sacrifice.
+- All of 'Arafah is a place of standing except the bottom of 'Uranah; whoever misses the standing leaves iḥrām by an 'Umrah, performs Hajj the following year and offers a sacrifice.
+- Tawaf al-Ifadah: seven rounds from the Black Stone, the House on the left, outside the Hijr, in purity; whoever forgets it goes back to it, even from his country.
+- Sa'y: seven trips after a tawaf, starting at Safa and ending at Marwah, with no requirement of wudu.
+- The night at Muzdalifah, stoning, shaving and the arrival tawaf are not pillars, but obligatory sunnahs that can be made up for.
+
+> 💡 **Where do these words come from?** The scholars' words in this lesson were quoted from their books, with volume and page: Ibn Abī Zayd al-Qayrawānī's *ar-Risāla* (Dār al-Fikr), *al-Mudawwana* (Dār al-Kutub al-'Ilmiyya, 1415 AH) and Ibn 'Abd al-Barr's *al-Kāfī fī fiqh ahl al-Madīna* (Maktabat ar-Riyāḍ al-Ḥadītha, 1400 AH). To go further, study these books with a teacher: draw close to the scholars and trusted teachers of your town, and put your questions to them. ﴿ So ask the people of the message if you do not know ﴾ [An-Nahl : 43]
+
+---
+
+## 🤲 Closing supplication
+
+> **﴿ رَبَّنَا تَقَبَّلْ مِنَّا ۖ إِنَّكَ أَنْتَ السَّمِيعُ الْعَلِيمُ ﴾**
 >
-> *"Our Lord, give us in this world [that which is] good and in the Hereafter [that which is] good and protect us from the punishment of the Fire."* [Al-Baqara: 201] — the supplication the Qur'an mentions at the end of the rites (Al-Baqara: 200-201)
-
----
-
-## 📚 Sources
-
-1. **Al-Muwaṭṭa'** — Imam Mālik (recension of Yaḥyā)
-2. **Ṣaḥīḥ al-Bukhārī**
-3. **Ṣaḥīḥ Muslim**
-4. **Sunan an-Nasā'ī**
-5. **Jāmi' at-Tirmidhī**
-6. **Sunan Abī Dāwūd**
-7. **Sunan Ibn Mājah**
-
----
-
-**والله أعلم**
+> *"Our Lord, accept [this] from us. Indeed You are the Hearing, the Knowing."*
+> — [Al-Baqarah: 127]
 `;

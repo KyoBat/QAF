@@ -1,263 +1,225 @@
 /**
- * Hajj - Lesson 001: Introduction to the Pilgrimage
- * English content - aligned on the verified French version
+ * Hajj - Lesson 001: Introduction to the pilgrimage
+ * English content - translated from the sourced Arabic version (sources: Qur'an, Bukhari, Muslim, Muwatta, Ibn Abī Zayd's Risāla, al-Kāfī, al-Muntaqā)
  */
 
-export const content = `# 📜 الحَجّ — Introduction to the Pilgrimage
+export const content = `# 📜 مَدْخَلٌ إِلَى الْحَجِّ — Introduction to the Pilgrimage
 
-> Hajj is the **fifth pillar of Islam**: the journey to the Sacred House of Allah, obligatory once in a lifetime for whoever has the means.
+> **"One 'Umrah to the next expiates what is between them, and the accepted Hajj has no reward but Paradise"** — Abu Hurayra (Al-Muwatta' 20, 63; Al-Bukhari 1773; Muslim 1349)
 
----
+> Jabir ibn 'Abd Allah, now an old blind man, tells a young man who came to ask him about the Prophet's ﷺ pilgrimage; he counts nine on his fingers, then says: *"The Messenger of Allah ﷺ stayed nine years without performing Hajj. Then, in the tenth year, it was announced to the people that the Messenger of Allah ﷺ was going on Hajj. A great many people came to Madinah, every one of them seeking to follow the Messenger of Allah ﷺ and to do as he did... I looked as far as my eyes could see in front of him: riders and people on foot; on his right the same, on his left the same, behind him the same. And the Messenger of Allah ﷺ was among us; the Qur'an was being revealed to him, he knew its meaning, and whatever he did, we did."* (Muslim 1218).
 
-## 📖 Foundational Texts
+Picture the scene: an old man who can no longer see, but whose memory sees everything. He raises his hand and counts nine years. Then the news arrives: the Messenger of Allah ﷺ is going on Hajj this year! Madinah fills with people from everywhere. They all want one thing: to see what the Prophet ﷺ does, and do the same.
 
-### 🔷 The Verse of Obligation
+Then Jabir stops in the desert and looks. Ahead of him, people as far as the eye can see; on his right the same, on his left the same, behind him the same. And in their midst, the Messenger of Allah ﷺ, to whom the Qur'an is being revealed.
 
-> **﴿ وَلِلَّهِ عَلَى النَّاسِ حِجُّ الْبَيْتِ مَنِ اسْتَطَاعَ إِلَيْهِ سَبِيلًا ۚ وَمَن كَفَرَ فَإِنَّ اللَّهَ غَنِيٌّ عَنِ الْعَالَمِينَ ﴾**
->
-> *"And [due] to Allah from the people is a pilgrimage to the House - for whoever is able to find thereto a way. But whoever disbelieves - then indeed, Allah is free from need of the worlds."* [Al 'Imran: 97]
-
-### 🔷 The Hadith of the Pillars
-
-> **« بُنِيَ الإِسْلاَمُ عَلَى خَمْسٍ: شَهَادَةِ أَنْ لاَ إِلَهَ إِلاَّ اللَّهُ وَأَنَّ مُحَمَّدًا رَسُولُ اللَّهِ، وَإِقَامِ الصَّلاَةِ، وَإِيتَاءِ الزَّكَاةِ، وَالْحَجِّ، وَصَوْمِ رَمَضَانَ »**
->
-> *"Islam is built on five [pillars]: testifying that there is no god but Allah and that Muhammad is the Messenger of Allah, establishing the prayer, paying the Zakat, Hajj and fasting Ramadan."*
-> — [Al-Bukhari (8), Muslim (16)]
+The secret is in the last sentence: "**whatever he did, we did**". That is how the rites are learned: step by step, in the footsteps of the Prophet ﷺ. And that is what we will do in this lesson and the ones after it.
 
 ---
 
-## 🎓 The Importance of Hajj
+## 🔍 What is Hajj? And 'Umrah?
 
-| Aspect | Source |
-|--------|--------|
-| **One of the five pillars** | Al-Bukhari 8, Muslim 16 |
-| **Paradise for an accepted Hajj** | "An accepted Hajj has no reward but Paradise" (Al-Bukhari 1773, Muslim 1349) |
-| **Forgiveness of sins** | The pilgrim who refrains from obscenity and wrongdoing returns as on the day he was born (Al-Bukhari 1521) |
-| **The best jihad** | "The best jihad is an accepted Hajj", the Prophet ﷺ told 'Aisha (Al-Bukhari 1520) |
-| **Answering the call of Ibrahim** عليه السلام | "And proclaim to the people the Hajj" (Al-Hajj: 27) |
+**Hajj, in the language:** heading for a goal. In the Law: a specific journey, to a specific place, at a specific time. Al-Bājī says: *"Ḥajj, in the speech of the Arabs, is heading for a goal; one says: ḥajja, yaḥujju, ḥajjan, with a fatḥa on the ḥā', and ḥijj, with a kasra, is the noun; but the Law has reserved this word and used it for a specific journey, to a specific place, at a specific time, under specific conditions"* (al-Bājī, *al-Muntaqā*, vol. 2, p. 268).
 
----
+**And 'Umrah?** It is also going to the House, but it is another rite. Al-Bājī says: *"One says: ḥajja l-rajulu l-bayta when he went to it, and i'tamarahu when he went to it; since their meaning is the same, she named one by the other, even though each of them, in the Law, refers to a specific kind of journey and rite"* (al-Bājī, *al-Muntaqā*, vol. 3, p. 26).
 
-## 🔍 Linguistic Analysis (التحليل اللغوي)
+So Hajj and 'Umrah are both a journey to the House of Allah. But Hajj has known days, with 'Arafah and Mina. 'Umrah is circling the House, walking between Safa and Marwah and shaving, and it is valid on the days of the year.
 
-### 📜 Hajj Vocabulary
-
-| Term | Arabic | Root | Meaning |
-|------|--------|------|---------|
-| **الحَجّ** | Al-Hajj | ح ج ج | Heading towards something venerated (القَصْد إلى مُعَظَّم) |
-| **العُمْرَة** | Al-'Umra | ع م ر | The visit (الزِّيَارَة) |
-| **المَنَاسِك** | Al-Manasik | ن س ك | The rites, acts of worship |
-| **الإِحْرَام** | Al-Ihram | ح ر م | Entering the state of consecration |
-| **الطَّوَاف** | At-Tawaf | ط و ف | Circling the Ka'ba |
-| **السَّعْي** | As-Sa'i | س ع ي | Walking between Safa and Marwa |
-| **الوُقُوف** | Al-Wuquf | و ق ف | The standing (at Arafat) |
-| **البَيْت الحَرَام** | Al-Bayt Al-Haram | ب ي ت | The Sacred House (the Ka'ba) |
-
-### 📐 Grammatical Analysis (الإعراب)
-
-| Segment | Analysis |
-|---------|----------|
-| **وَلِلَّهِ** | جار ومجرور خبر مقدم — Fronted predicate |
-| **عَلَى النَّاسِ** | جار ومجرور — Complement of "duty" |
-| **حِجُّ** | مبتدأ مؤخر — Delayed subject |
-| **الْبَيْتِ** | مضاف إليه — Genitive complement |
-| **مَنِ اسْتَطَاعَ** | بدل من الناس — Substitute specifying "the people" |
-
-> 💡 The verse ties the obligation to **ability**: « مَنِ اسْتَطَاعَ إِلَيْهِ سَبِيلًا », for whoever has the means.
+| Arabic Term | Transliteration | Meaning in the texts |
+|-------------|------------------|---------------------|
+| **الحَجّ** | Al-Ḥajj | Going to the House at its known time: "[due] to Allah from the people is a pilgrimage to the House" [Al 'Imran: 97] |
+| **العُمْرَة** | Al-'Umrah | Visiting the House by circling it, walking between the two hills and shaving; for Mālik, it is a sunnah (Al-Muwatta' 20, 66) |
+| **المَنَاسِك** | Al-Manāsik | The acts of Hajj: "Take your rites from me, for I do not know: perhaps I will not perform Hajj after this Hajj of mine" (Muslim 1297) |
+| **الحَجّ المَبْرُور** | Al-Ḥajj al-mabrūr | The Hajj kept free of sin: "Whoever performs Hajj for Allah without obscenity or wrongdoing" (Al-Bukhari 1521) |
 
 ---
 
-## 📚 Detailed Explanation (الشرح المفصل)
+## 🕋 A duty for whoever is able
 
-### 1️⃣ Definition of Hajj
+Allah the Exalted says:
 
-| Aspect | Definition |
-|--------|------------|
-| **Linguistically** | **القَصْدُ إلى مُعَظَّم** — Heading towards something venerated |
-| **Technically** | Going to the Sacred House of Allah to perform specific rites, in known months (Al-Baqara: 197) |
+> **﴿ وَلِلَّهِ عَلَى النَّاسِ حِجُّ الْبَيْتِ مَنِ اسْتَطَاعَ إِلَيْهِ سَبِيلًا ۚ وَمَنْ كَفَرَ فَإِنَّ اللَّهَ غَنِيٌّ عَنِ الْعَالَمِينَ ﴾**
+> *"And [due] to Allah from the people is a pilgrimage to the House - for whoever is able to find thereto a way. But whoever disbelieves - then indeed, Allah is free from need of the worlds."*
+> — [Al 'Imran: 97]
 
-### 2️⃣ Once in a Lifetime
+Look at the start of the verse: "**to Allah**". The pilgrimage is a right of Allah over His servants, like a debt paid back to its owner.
 
-> The Prophet ﷺ said: "O people! Allah has prescribed Hajj for you, so perform it." A man asked: "Every year?" He said: "Had I said yes, it would have become obligatory, and you would not have been able to." [Muslim (1337)]
+It is one of the five pillars of Islam: "Islam is built on five: testifying that there is no god but Allah and that Muhammad is the Messenger of Allah, establishing prayer, paying zakat, Hajj, and the fast of Ramadan" (Al-Bukhari 8).
 
-### 3️⃣ The 'Umra (العمرة)
+And Ibn Abī Zayd gathered the whole ruling in one sentence: *"The pilgrimage to the Sacred House of Allah, which is in Bakkah, is an obligation on every free, adult Muslim who is able to find a way to it, once in his life"* (Ibn Abī Zayd al-Qayrawānī, *ar-Risāla*, p. 72).
 
-| Aspect | Hajj | 'Umra |
-|--------|------|-------|
-| **Status** | A pillar of Islam (Al-Bukhari 8) | 🟡 Sunna: "'Umra is a sunna, and we know of no Muslim who has allowed it to be abandoned" (Malik, Al-Muwatta' 20, 66) |
-| **Standing at Arafat** | ✅ Included | ❌ Not included |
-| **Stoning** | ✅ Included | ❌ Not included |
-| **Merit** | Paradise for an accepted Hajj | One 'Umra to the next expiates what is between them (Al-Bukhari 1773, Muslim 1349) |
-
-### 4️⃣ Hastening When Able
-
-> **« مَنْ أَرَادَ الْحَجَّ فَلْيَتَعَجَّلْ، فَإِنَّهُ قَدْ يَمْرَضُ الْمَرِيضُ، وَتَضِلُّ الضَّالَّةُ، وَتَعْرِضُ الْحَاجَةُ »**
->
-> *"Whoever intends Hajj, let him hasten, for the healthy may fall ill, the mount may go astray and a need may arise."*
-> — [Ibn Majah (2883), Abu Dawud (1732)]
+And who is "able"? That is the subject of the next lesson, in detail.
 
 ---
 
-## 📖 Further Evidence (الشواهد)
+## 🟡 Once in a lifetime
 
-### From the Qur'an (من القرآن)
+One day the Prophet ﷺ gave a sermon, and a man asked him a heavy question: "'O people, Allah has prescribed Hajj for you, so perform Hajj.' A man said: 'Every year, O Messenger of Allah?' He kept silent until the man had said it three times; then the Messenger of Allah ﷺ said: 'Had I said yes, it would have become obligatory, and you would not have been able to do it.'" (Muslim 1337).
 
-**1. The command to complete the rites:**
+Imagine if he had said "yes"! A Hajj every year for every Muslim on earth. But Allah wanted ease. Al-Bājī says: *"It is obligatory only once in a lifetime, and there is no disagreement about that"* (al-Bājī, *al-Muntaqā*, vol. 2, p. 268).
 
-> **﴿ وَأَتِمُّوا الْحَجَّ وَالْعُمْرَةَ لِلَّهِ ﴾**
->
-> *"And complete the Hajj and 'umrah for Allah."* [Al-Baqara: 196]
-
-**2. The call of Ibrahim عليه السلام:**
-
-> **﴿ وَأَذِّن فِي النَّاسِ بِالْحَجِّ يَأْتُوكَ رِجَالًا وَعَلَىٰ كُلِّ ضَامِرٍ يَأْتِينَ مِن كُلِّ فَجٍّ عَمِيقٍ ﴾**
->
-> *"And proclaim to the people the Hajj [pilgrimage]; they will come to you on foot and on every lean camel; they will come from every distant pass…"* [Al-Hajj: 27]
-
-**3. The building of the Ka'ba:**
-
-> **﴿ وَإِذْ يَرْفَعُ إِبْرَاهِيمُ الْقَوَاعِدَ مِنَ الْبَيْتِ وَإِسْمَاعِيلُ رَبَّنَا تَقَبَّلْ مِنَّا ۖ إِنَّكَ أَنتَ السَّمِيعُ الْعَلِيمُ ﴾**
->
-> *"And [mention] when Abraham was raising the foundations of the House and [with him] Ishmael, [saying], 'Our Lord, accept [this] from us. Indeed You are the Hearing, the Knowing.'"* [Al-Baqara: 127]
-
-### From the Sunna (من السنة)
-
-**1. The immense merit:**
-
-> **« الْحَجُّ الْمَبْرُورُ لَيْسَ لَهُ جَزَاءٌ إِلاَّ الْجَنَّةُ »**
-> *"An accepted Hajj (mabrur) has no reward but Paradise."*
-> — [Al-Bukhari (1773), Muslim (1349)]
-
-**2. Forgiveness of sins:**
-
-> **« مَنْ حَجَّ لِلَّهِ فَلَمْ يَرْفُثْ وَلَمْ يَفْسُقْ رَجَعَ كَيَوْمِ وَلَدَتْهُ أُمُّهُ »**
-> *"Whoever performs Hajj for Allah without obscenity or wrongdoing returns as on the day his mother gave birth to him."*
-> — [Al-Bukhari (1521)]
-
-**3. Taking the rites from the Prophet ﷺ:**
-
-> **« لِتَأْخُذُوا مَنَاسِكَكُمْ، فَإِنِّي لاَ أَدْرِي لَعَلِّي لاَ أَحُجُّ بَعْدَ حَجَّتِي هَذِهِ »**
-> *"Take your rites [from me], for I do not know whether I will perform Hajj after this one."*
-> — [Muslim (1297)]
+Whatever comes after the first time is voluntary, with its great reward.
 
 ---
 
-## 🌍 Preparing for Hajj
+## 🟡 Hurry, or may one delay?
 
-| Preparation | Source |
-|-------------|--------|
-| **Learning the rites** | "Take your rites [from me]" (Muslim 1297) |
-| **Writing one's will** | "A Muslim who has something to bequeath should not spend two nights without his will written down with him" (Al-Bukhari 2738) |
-| **Setting out with a sincere intention** | "Whoever performs Hajj for Allah…" (Al-Bukhari 1521) |
+An important question: this year you have the money and the health. Must you perform Hajj now? Or may you put it off?
 
----
+There are two views in the school, reported by Ibn 'Abd al-Barr: *"The time of the obligation of Hajj, for us, runs from when it becomes obligatory on a person, by the ability we have described, until he dies; he is not judged negligent until he dies. And it has also been said that it is obligatory at the first possible moment, and that he is negligent if he does not hasten to fulfil his obligation as soon as he is able. Both views are reported from Mālik's companions"* (Ibn 'Abd al-Barr, *al-Kāfī*, vol. 1, p. 358).
 
-## ⚠️ Mistakes to Avoid (المحاذير)
+And those who allow delay did not make it an open door without limit. Al-Bājī says, explaining the view of al-Qāḍī Abū Bakr: *"What appears from the view of al-Qāḍī Abū Bakr is that it becomes obligatory according to his own estimate, when he thinks it most likely that he may miss it; if he delays it beyond that, he sins"* (al-Bājī, *al-Muntaqā*, vol. 2, p. 268).
 
-| Mistake | Correction |
-|---------|------------|
-| ❌ "Hajj is obligatory every year" | ✅ **Once** in a lifetime (Muslim 1337) |
-| ❌ "'Umra replaces Hajj" | ✅ They are **two distinct acts of worship**, mentioned one after the other (Al-Baqara: 196) |
-| ❌ "I cannot afford it" (when one can) | ✅ The obligation is on whoever has the means (Al 'Imran: 97) |
-| ❌ Delaying without reason | ✅ "Whoever intends Hajj, let him hasten" (Ibn Majah 2883) |
+In plain words: if you fear missing Hajj, through illness, old age or loss of money, you must hurry. And which of us knows what tomorrow holds?
 
 ---
 
-## 🎯 Contemporary Cases
+## 🟡 And 'Umrah: a sunnah one may not neglect
 
-### 🌟 Case 1: New Muslim and the Obligation of Hajj
+For Mālik, 'Umrah is not an obligation like Hajj, but it is a strongly emphasised sunnah. These are Mālik's own words in Al-Muwatta', not a hadith of the Prophet ﷺ: "'Umrah is a sunnah, and we do not know of any Muslim who allowed leaving it" (Al-Muwatta' 20, 66).
 
-> **Situation:** Ahmed, 32, embraced Islam six months ago. He has just learned that Hajj is one of the five pillars of Islam, but he does not yet have the financial means to perform it.
+| Question | Views of the school's scholars |
+|---------|------------------|
+| **Its ruling** | *"'Umrah is an emphasised sunnah, once in a lifetime"* (Ibn Abī Zayd al-Qayrawānī, *ar-Risāla*, p. 78) |
+| **Its rank** | *"'Umrah, for Mālik and his companions, is not an obligation; for him it is obligatory with the obligation of a sunnah: no one able to do it may leave it, and it is more emphasised than the witr"* (Ibn 'Abd al-Barr, *al-Kāfī*, vol. 1, p. 416) |
+| **Its time** | *"It may be performed before Hajj, with it and after it, in the months of Hajj and outside them"* (Ibn 'Abd al-Barr, *al-Kāfī*, vol. 1, p. 416) |
+| **Repeating it in a year** | Mālik said: "I do not think anyone should perform 'Umrah several times in a year" (Al-Muwatta' 20, 66) |
 
-**❓ Is Hajj immediately obligatory for him?**
+Do you see? 'Umrah is "more emphasised than the witr". So whoever is able and has never performed it has left a tremendous sunnah.
+
+---
+
+## 🌟 Why do Muslims long so much for Hajj?
+
+Because the reward is like no other. Listen to these three promises:
+
+| The promise | The text |
+|-------|------|
+| **Coming back without sins** | "Whoever performs Hajj for Allah without obscenity or wrongdoing returns like the day his mother gave birth to him" (Al-Bukhari 1521) |
+| **Paradise as reward** | "And the accepted Hajj has no reward but Paradise" (Al-Bukhari 1773) |
+| **The jihad of women** | 'A'isha asked: "O Messenger of Allah, we see jihad as the best of deeds; shall we not go on jihad? He said: No, but the best jihad is an accepted Hajj" (Al-Bukhari 1520) |
+
+"Like the day his mother gave birth to him": a blank page, as if you were born again. But pay attention to the condition: "**without obscenity or wrongdoing**". Hajj is not only a journey: it is good manners, patience and a guarded tongue.
+
+---
+
+## 🗺️ Hajj in six days
+
+Before going into details, take the whole map. Ibn Abī Zayd described Hajj from beginning to end in two pages (Ibn Abī Zayd al-Qayrawānī, *ar-Risāla*, p. 73-75); here is the summary:
+
+| The day | What does the pilgrim do? |
+|-------|-------------------|
+| **Before** | He enters iḥrām at the mīqāt, then enters Makkah, circles the House and walks between Safa and Marwah |
+| **8 Dhu l-Hijjah (day of Tarwiyah)** | He goes out to Mina and prays there ẓuhr, 'aṣr, maghrib, 'ishā' and ṣubḥ |
+| **9 Dhu l-Hijjah (day of 'Arafah)** | He stands at 'Arafah until sunset, then moves on to Muzdalifah |
+| **10 Dhu l-Hijjah (day of sacrifice)** | He stones Jamrat al-'Aqabah, then sacrifices his offering if he has one, then shaves, then performs Tawaf al-Ifadah |
+| **11-13 Dhu l-Hijjah (days of Mina)** | He stones the three pillars each day after midday, and he may hasten in two days |
+| **On leaving** | He performs the farewell Tawaf, then leaves |
+
+Only six days, yet they can change a whole life.
+
+---
+
+## 📌 Practical cases
+
+### 🌱 Case 1: a new Muslim without money
+
+> **The case:** Ahmad became Muslim a few months ago. He learned that Hajj is a pillar of Islam, but he cannot pay for the journey.
+
+**❓ Is he at fault?**
 
 <details>
-<summary>📜 See the answer</summary>
+<summary>📜 Show the answer</summary>
 
-> 💡 **Rule:** Hajj is due from "whoever is able to find thereto a way" (Al 'Imran: 97). As long as Ahmed does not have the means, it is not obligatory for him.
+🟡 No. Hajj is obligatory only on whoever is able, as Ibn Abī Zayd says: *"an obligation on every […] who is able to find a way to it"* (Ibn Abī Zayd al-Qayrawānī, *ar-Risāla*, p. 72). The day he is able, it becomes obligatory on him.
 
 </details>
 
 ---
 
-### ✈️ Case 2: Hajj Visa Refused
+### ⏳ Case 2: "I'll do Hajj when I retire"
 
-> **Situation:** Fatima applied for a Hajj visa three years in a row, but her application was refused each time because of her country's quotas.
+> **The case:** Karim is forty, healthy, and has the money. He says: I will perform Hajj in twenty years, when I retire.
 
-**❓ Is she at fault for not having performed Hajj?**
+**❓ What is your advice to him?**
 
 <details>
-<summary>📜 See the answer</summary>
+<summary>📜 Show the answer</summary>
 
-> 💡 **Rule:** The verse ties the obligation to having a way to the House (« مَنِ اسْتَطَاعَ إِلَيْهِ سَبِيلًا », Al 'Imran: 97). A visa refusal beyond her control closes that way: she is not at fault.
+🟡 There are two views in the school: one requires hurrying, the other allows delay (Ibn 'Abd al-Barr, *al-Kāfī*, vol. 1, p. 358). But even on the view of delay, whoever thinks it most likely that he may miss it and still delays it sins (al-Bājī, *al-Muntaqā*, vol. 2, p. 268). Twenty years is a long hope, and neither health nor money lasts. The advice: hurry.
 
 </details>
 
 ---
 
-## 💭 Reflection
+### 🔁 Case 3: an 'Umrah every month
 
-> *'Aisha رضي الله عنها said: "O Messenger of Allah, we see jihad as the best of deeds; should we not do jihad?" He said: "No, but the best jihad is an accepted Hajj."* [Al-Bukhari (1520)]
+> **The case:** Salma lives near Makkah and wants to perform 'Umrah every month of the year.
 
----
+**❓ What did Mālik say about this?**
 
-## ❓ Frequently Asked Questions
+<details>
+<summary>📜 Show the answer</summary>
 
-### "Does 'Umra replace Hajj?"
+🟡 Mālik said in Al-Muwatta': "I do not think anyone should perform 'Umrah several times in a year" (Al-Muwatta' 20, 66). And Ibn 'Abd al-Barr says: *"Mālik disliked performing 'Umrah several times in a single year"* (Ibn 'Abd al-Barr, *al-Kāfī*, vol. 1, p. 417). The school's view, then, is to perform 'Umrah once a year, and to circle the House often the rest of the time.
 
-**No.** They are two distinct acts of worship (Al-Baqara: 196).
-
-### "How many times is Hajj obligatory?"
-
-**Once** in a lifetime (Muslim 1337).
-
-### "What is Hajj Mabrur?"
-
-The one performed for Allah, without obscenity (رَفَث) or wrongdoing (فُسُوق) (Al-Bukhari 1521). It has no reward but Paradise (Al-Bukhari 1773).
+</details>
 
 ---
 
-## 🎯 Practical Action
+### 🕋 Case 4: "I performed 'Umrah, is Hajj lifted from me?"
 
-### 📌 Challenge of the Week
+> **The case:** Yusuf performed 'Umrah in Ramadan, and thinks 'Umrah is enough for him in place of Hajj.
 
-**If you have not yet performed Hajj:**
+**❓ Is that right?**
 
-1. Sincerely assess your ability (Al 'Imran: 97)
-2. If you have the means, **start planning** (Ibn Majah 2883)
-3. Learn the rites (Muslim 1297)
-4. Make this supplication:
+<details>
+<summary>📜 Show the answer</summary>
 
-### 📝 Supplication
+🟡 No. Hajj is an obligation once in a lifetime (Ibn Abī Zayd al-Qayrawānī, *ar-Risāla*, p. 72), and 'Umrah is an emphasised sunnah (Ibn Abī Zayd al-Qayrawānī, *ar-Risāla*, p. 78). They are two different acts of worship, and one does not replace the other.
 
-> **﴿ رَبَّنَا تَقَبَّلْ مِنَّا ۖ إِنَّكَ أَنتَ السَّمِيعُ الْعَلِيمُ ﴾**
+</details>
+
+---
+
+## 📚 Read for yourself
+
+What you have read here is written in books you can open yourself; here are three readings, from the shortest to the longest:
+
+1. **Your reading of the day (wird): Ibn Abī Zayd al-Qayrawānī's *ar-Risāla***, the **chapter on Hajj and 'Umrah** (Ibn Abī Zayd al-Qayrawānī, *ar-Risāla*, p. 72-78): seven pages holding the whole of Hajj, from the mīqāt to the farewell.
+2. **Al-Muwatta'**: the hadith "one 'Umrah to the next" and Mālik's words on 'Umrah (Al-Muwatta' 20, 63-66).
+3. **For those who want to go further:** Ibn 'Abd al-Barr's *al-Kāfī fī fiqh ahl al-Madīna*, the **chapter on the obligation of Hajj, on whom it is due and when** (Ibn 'Abd al-Barr, *al-Kāfī*, vol. 1, p. 356-358); then al-Bājī's commentary on the hadith of the woman from Khath'am in *al-Muntaqā* (al-Bājī, *al-Muntaqā*, vol. 2, p. 268-270).
+
+---
+
+## ❓ Self-assessment questions
+
+1. What did Jabir see when he looked as far as his eyes could see? And why did people come to Madinah?
+2. What does the word ḥajj mean in the language? And what did the Law add to that meaning?
+3. How many times is Hajj obligatory in a lifetime? What is the proof?
+4. What are the school's two views on hurrying to perform Hajj? And when does the one who delays it sin?
+5. What is the ruling of 'Umrah for Mālik? Does he approve of performing it several times a year?
+6. Name three promises made to the pilgrim in the authentic hadiths.
+7. Put the acts of the day of sacrifice in the order given by Ibn Abī Zayd.
+
+---
+
+## 📝 Lesson Summary
+
+- Ḥajj, in the language, is heading for a goal; in the Law, it is a specific journey to the House, at a specific time.
+- It is a pillar of Islam, obligatory on the free, adult, able Muslim, once in a lifetime.
+- On the duty to hurry there are two views in the school; whoever thinks it most likely that he may miss it and delays it sins.
+- 'Umrah is an emphasised sunnah, once in a lifetime, more emphasised than the witr; Mālik disliked repeating it within a year.
+- The accepted Hajj is rewarded with Paradise, and whoever avoids obscenity and wrongdoing returns like the day he was born.
+
+> 💡 **Where do these words come from?** The scholars' words in this lesson were quoted from their books, with volume and page: Ibn Abī Zayd al-Qayrawānī's *ar-Risāla* (Dār al-Fikr), Ibn 'Abd al-Barr's *al-Kāfī fī fiqh ahl al-Madīna* (Maktabat ar-Riyāḍ al-Ḥadītha, 1400 AH) and al-Bājī's *al-Muntaqā*, his commentary on Al-Muwatta' (Maṭba'at as-Sa'āda, 1332 AH). To go further, study these books with a teacher: draw close to the scholars and trusted teachers of your town, and put your questions to them. ﴿ So ask the people of the message if you do not know ﴾ [An-Nahl : 43]
+
+---
+
+## 🤲 Closing supplication
+
+> **﴿ رَبَّنَا تَقَبَّلْ مِنَّا ۖ إِنَّكَ أَنْتَ السَّمِيعُ الْعَلِيمُ ﴾**
 >
-> *"Our Lord, accept [this] from us. Indeed You are the Hearing, the Knowing."* [Al-Baqara: 127] — the supplication of Ibrahim and Isma'il while raising the House
-
----
-
-## 📝 Summary of Key Points
-
-| # | Key Point |
-|---|-----------|
-| 1️⃣ | Hajj is the **5th pillar** of Islam (Al-Bukhari 8) |
-| 2️⃣ | It is due **once** in a lifetime (Muslim 1337), from whoever has the means (Al 'Imran: 97) |
-| 3️⃣ | 🟡 'Umra is a **sunna** that no one has allowed to be abandoned (Malik, Al-Muwatta' 20, 66) |
-| 4️⃣ | An accepted Hajj has no reward but **Paradise** (Al-Bukhari 1773) |
-| 5️⃣ | The sincere pilgrim returns **as on the day he was born** (Al-Bukhari 1521) |
-| 6️⃣ | The rites are taken from the Prophet ﷺ (Muslim 1297) |
-
----
-
-## 📚 Sources
-
-1. **Al-Muwaṭṭa'** — Imam Mālik (recension of Yaḥyā)
-2. **Ṣaḥīḥ al-Bukhārī**
-3. **Ṣaḥīḥ Muslim**
-4. **Sunan Abī Dāwūd**
-5. **Sunan Ibn Mājah**
-
----
-
-**والله أعلم**
+> *"Our Lord, accept [this] from us. Indeed You are the Hearing, the Knowing."*
+> — [Al-Baqarah: 127]
 `;
