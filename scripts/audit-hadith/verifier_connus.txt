@@ -14,14 +14,6 @@ arabic_text hadith | 003-verifier fr: إِنَّ الشَّيْطَانَ لَي
 arabic_text hadith | 003-verifier fr: كَفَى بِالْمَرْءِ كَذِبًا أَنْ يُحَدِّثَ بِكُلِّ مَا سَمِعَ
 arabic_text hadith | ABSENT : ان الشيطان ليتمثل في صوره الرجل / فياتي القوم فيحدثهم بالحديث من الكذب
 arabic_text hadith | ABSENT : كفي بالمر كذبا ان يحدث بكل ما سمع
-arabic_text hajj | 001-introduction ar: الحج واجب كل عام
-arabic_text hajj | 001-introduction ar: العمرة تغني عن الحج
-arabic_text hajj | 002-conditions-obligation ar: حج الصبي لا قيمة له
-arabic_text hajj | 002-conditions-obligation ar: لا محرم لي فلا حج عليّ
-arabic_text hajj | ABSENT : الحج واجب كل عام
-arabic_text hajj | ABSENT : العمره تغني عن الحج
-arabic_text hajj | ABSENT : حج الصبي لا قيمه له
-arabic_text hajj | ABSENT : لا محرم لي فلا حج علي
 arabic_text history | 002-maitres-communs ar: فانظروا عمن تأخذون دينكم
 arabic_text history | 002-maitres-communs fr: إن هذا العلم دين، فانظروا عمن تأخذون دينكم
 arabic_text history | 012-heritage ar: إن هذا العلم دين، فانظروا عمن تأخذون دينكم
