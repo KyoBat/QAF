@@ -10,6 +10,20 @@ arabic_text adia | ABSENT : ان اباكما يعني ابراهيم عليه �
 arabic_text adia | ABSENT : لا اله الا الله رب السماوات ورب الارض ورب العرش الكريم
 arabic_text adia | ABSENT : وقل اعوذ برب الفلق / وقل اعوذ برب الناس
 arabic_text adia | ABSENT : وقل اعوذ برب الناس
+arabic_text fiqh-muamalat | 004-buyu-muharramah ar: أَكْرَهُ ثَمَنَ الْكَلْبِ الضَّارِي وَغَيْرِ الضَّارِي
+arabic_text fiqh-muamalat | 004-buyu-muharramah ar: أَنَّهُ إِنَّمَا نَهَى أَنْ يَسُومَ الرَّجُلُ عَلَى سَوْمِ أَخِيهِ، إِذَا رَكَنَ الْبَائِع
+arabic_text fiqh-muamalat | 004-buyu-muharramah ar: وَالنَّجْشُ أَنْ تُعْطِيَهُ بِسِلْعَتِهِ أَكْثَرَ مِنْ ثَمَنِهَا، وَلَيْسَ فِي نَفْسِكَ اش
+arabic_text fiqh-muamalat | 004-buyu-muharramah ar: وَالْمُلَامَسَةُ: أَنْ يَلْمِسَ الرَّجُلُ الثَّوْبَ، وَلَا يَنْشُرُهُ، وَلَا يَتَبَيَّنُ م
+arabic_text fiqh-muamalat | 004-buyu-muharramah ar: وَلَا بَأْسَ بِالسَّوْمِ بِالسِّلْعَةِ تُوقَفُ لِلْبَيْعِ، فَيَسُومُ بِهَا غَيْرُ وَاحِدٍ
+arabic_text fiqh-muamalat | 004-buyu-muharramah ar: وَلَا يَتَبَيَّنُ مَا فِيهِ
+arabic_text fiqh-muamalat | 005-khiyarat ar: وَلَيْسَ لِهَذَا عِنْدَنَا حَدٌّ مَعْرُوفٌ، وَلَا أَمْرٌ مَعْمُولٌ بِهِ فِيهِ
+arabic_text fiqh-muamalat | ABSENT : اكره ثمن الكلب الضاري وغير الضاري
+arabic_text fiqh-muamalat | ABSENT : ان يلمس الرجل الثوب / ولا يتبين ما فيه / او يبتاعه ليلا / ولا يعلم ما فيه / والمنابذه ان ينبذ الرجل الي الرجل ثوبه / وينبذ الاخر اليه ثوبه علي غير تامل منهما / ويقول كل واحد منهما هذا بهذا
+arabic_text fiqh-muamalat | ABSENT : انه انما نهي ان يسوم الرجل علي سوم اخيه / اذا ركن الباع الي السام وجعل يشترط وزن الذهب / ويتبرا من العيوب / وما اشبه هذا مما يعرف به ان الباع قد اراد مبايعه السام
+arabic_text fiqh-muamalat | ABSENT : والنجش ان تعطيه بسلعته اكثر من ثمنها / وليس في نفسك اشتراها فيقتدي بك غيرك
+arabic_text fiqh-muamalat | ABSENT : ولا باس بالسوم بالسلعه توقف للبيع / فيسوم بها غير واحد
+arabic_text fiqh-muamalat | ABSENT : ولا يتبين ما فيه
+arabic_text fiqh-muamalat | ABSENT : وليس لهذا عندنا حد معروف / ولا امر معمول به فيه
 arabic_text hadith | 003-verifier fr: إِنَّ الشَّيْطَانَ لَيَتَمَثَّلُ فِي صُورَةِ الرَّجُلِ، فَيَأْتِي الْقَوْمَ فَيُحَدِّثُهُم
 arabic_text hadith | 003-verifier fr: كَفَى بِالْمَرْءِ كَذِبًا أَنْ يُحَدِّثَ بِكُلِّ مَا سَمِعَ
 arabic_text hadith | ABSENT : ان الشيطان ليتمثل في صوره الرجل / فياتي القوم فيحدثهم بالحديث من الكذب
